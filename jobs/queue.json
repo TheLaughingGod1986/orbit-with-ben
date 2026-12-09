@@ -490609,13 +490609,13 @@
       "stage": "",
       "after": "",
       "eta_min": 20,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-09T22:23Z",
-      "eta": "2026-12-09T22:50Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-09T22:12Z",
-      "result": "",
+      "result": "Slot 1 recovered and back on main (verified working on J5283). Root cause: /Users/ben/_desk/worker/orbit-with-ben was stuck in an in-progress interactive rebase of main onto 3048eb863a from 7 Dec 09:51Z after local commit 12cad1cd07 ('ai_spend: record codex by macbook') conflicted on 05_Analytics/ai_spend/ledger.jsonl with macbook-2's 3048eb863a; exact git error on checkout: '05_Analytics/ai_spend/ledger.jsonl: needs merge / error: you need to resolve your current index first' (which also blocked macbook_worker.py autostash). Kept: pushed 12cad1cd07dc3f23613780f24054eb8a6945614a to origin branch rescue/macbook-slot1-2026-12-09, then ran git rebase --skip and stashed untracked 05_Analytics/ai_spend/ledger.jsonl.lock as stash@{0} ('slot1 rescue 2026-12-09'). Worktrees (board-wt/owb, J0979-wt) did not hold main and were untouched. Fast-forwarded main cleanly to origin/main; git -C /Users/ben/_desk/worker/orbit-with-ben branch --show-current prints main (history-of-science and ww2-channel also on main). Verified slot 1 heartbeat at 2026-12-09T22:43:33Z reads state='working' on J5283 (no longer error). No repo code changes / no PR needed.",
       "history": [
         {
           "at": "2026-12-09T22:12Z",
@@ -490661,6 +490661,11 @@
           "at": "2026-12-09T22:40Z",
           "by": "macbook-2",
           "what": "renewed to 2026-12-09T22:50Z"
+        },
+        {
+          "at": "2026-12-09T22:44Z",
+          "by": "macbook-2",
+          "what": "done: Slot 1 recovered and back on main (verified working on J5283). Root cause: /Users/ben/_desk/worker/orbit-with-ben was stuck in an in-progress interactive rebase of main onto 3048eb863a from 7 Dec 09:51Z after local commit 12cad1cd07 ('ai_spend: record codex by macbook') conflicted on 05_Analytics/ai_spend/ledger.jsonl with macbook-2's 3048eb863a; exact git error on checkout: '05_Analytics/ai_spend/ledger.jsonl: needs merge / error: you need to resolve your current index first' (which also blocked macbook_worker.py autostash). Kept: pushed 12cad1cd07dc3f23613780f24054eb8a6945614a to origin branch rescue/macbook-slot1-2026-12-09, then ran git rebase --skip and stashed untracked 05_Analytics/ai_spend/ledger.jsonl.lock as stash@{0} ('slot1 rescue 2026-12-09'). Worktrees (board-wt/owb, J0979-wt) did not hold main and were untouched. Fast-forwarded main cleanly to origin/main; git -C /Users/ben/_desk/worker/orbit-with-ben branch --show-current prints main (history-of-science and ww2-channel also on main). Verified slot 1 heartbeat at 2026-12-09T22:43:33Z reads state='working' on J5283 (no longer error). No repo code changes / no PR needed."
         }
       ],
       "remaining_action": "Waiting for next slot 1 heartbeat to confirm idle/working",
