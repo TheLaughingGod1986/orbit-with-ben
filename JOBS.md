@@ -50,7 +50,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4114 | mini | blocked | gemini | – | 021 thumbs · studio · Read back T048 Saturn v02 thumbnail-only test on 55AEQwvs36g (14-day) |  |
 | J4115 | mini | blocked | gemini | – | 022 thumbs · studio · Read back T049 Sun v02 thumbnail-only test on h8HGfyShEHI (14-day) |  |
 | J4155 | mini | blocked | codex | – | studio · J4151: Gliese description handoff once Betelgeuse is public | J4151 |
-| J4340 | mini | blocked | – | – | 033 upload · for gemini · studio · OWB 033 Short 3 (69v9sLTwkMI): set Related video to the 033 long once it is public |  |
+| J4340 | mini | open | – | – | 033 upload · for gemini · studio · OWB 033 Short 3 (69v9sLTwkMI): set Related video to the 033 long once it is public |  |
 | J4484 | mini | blocked | codex | – | 064 upload · studio · OWB 064 Short 3: set Related after parent long is public |  |
 | J4505 | mini | blocked | – | – | 009 picture · qa · WW2 009 Pedestal: non-producer watch and listen of first cut v01 |  |
 | J4536 | mini | blocked | codex | – | 005 upload · studio · WW2 005: hold scheduled Facebook clip pending required AI label |  |
@@ -92,6 +92,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5245 | mini | open (after J5243) | – | – | 019 script · for codex · review · WW2 019 P-38 Lightning: independent Rule-6 stranger read of script v04 (first 300 words, then ~1,200) |  |
 | J5248 | mini | open (after J5130) | – | – | 022 script · for gemini · script · WW2 022 Yamato: script v03 from the stranger read, with the title question in the first sentence |  |
 | J5262 | any | blocked | gemini | – | 011 picture · chief · HOS 011 / J4641: Independent non-producer Chief ruling on four pilot plates, merge PR #1014/#1015, and gate J4642 prerequisites (£0) | J4641 |
+| J5264 | mini | open | – | – | review · Verify condition for J2986 |  |
 
 Recently finished:
 

@@ -1,5 +1,5 @@
 {
-  "next_id": 5264,
+  "next_id": 5265,
   "jobs": [
     {
       "id": "J0001",
@@ -269646,6 +269646,11 @@
           "at": "2026-11-18T11:19Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-09T18:30:00Z"
+        },
+        {
+          "at": "2026-12-09T18:31Z",
+          "by": "relay",
+          "what": "condition verification queued: J5264"
         }
       ],
       "remaining_action": "Pinned comment and Shorts Related once oASsmqZfWU4 is public",
@@ -269686,7 +269691,8 @@
       "hold": {
         "type": "public",
         "condition": "oASsmqZfWU4 goes public at 2026-12-09T18:00Z; then post+pin the pinned comment and set Related video on Shorts J2895/J2896. Everything else done (upload, T&C T033, captions, language, altered content, end screen; read-back e7eac73a64). Do not re-upload or re-arm.",
-        "check_at": "2026-12-09T18:30:00Z"
+        "check_at": "2026-12-09T19:31:09+00:00",
+        "recheck_task": "J5264"
       }
     },
     {
@@ -404812,7 +404818,7 @@
       "stage": "upload",
       "after": "",
       "eta_min": 15,
-      "status": "blocked",
+      "status": "open",
       "by": "",
       "since": "",
       "eta": "",
@@ -404824,17 +404830,16 @@
           "at": "2026-12-01T19:44Z",
           "by": "claude",
           "what": "added for gemini"
+        },
+        {
+          "at": "2026-12-09T18:31Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-09T18:30:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "OWB 033 Short 3 (69v9sLTwkMI): set Related video to the 033 long once it is public",
       "for": "gemini",
-      "kind": "studio",
-      "hold": {
-        "type": "date",
-        "condition": "033 long oASsmqZfWU4 goes public Wed 9 Dec 18:00Z",
-        "check_at": "2026-12-09T18:30:00Z",
-        "release": "auto"
-      }
+      "kind": "studio"
     },
     {
       "id": "J4341",
@@ -489309,6 +489314,37 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J5264",
+      "title": "Verify condition for J2986",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J2986: oASsmqZfWU4 goes public at 2026-12-09T18:00Z; then post+pin the pinned comment and set Related video on Shorts J2895/J2896. Everything else done (upload, T&C T033, captions, language, altered content, end screen; read-back e7eac73a64). Do not re-upload or re-arm.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J2986 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-09T18:31Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-09T18:31Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Pinned comment and Shorts Related once oASsmqZfWU4 is public",
+      "kind": "review",
+      "recheck_of": "J2986",
+      "due": "2026-12-07T18:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
