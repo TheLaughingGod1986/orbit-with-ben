@@ -488430,9 +488430,14 @@
           "at": "2026-12-09T17:24Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-09T17:24Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: Audit PASS: Lite 720p via single Settings trigger only when no selected/visible non-720p control; Omni still needs selected 720p; REGISTRY sha 705e9a59 matches; CI 5/5 green; merged #1012"
         }
       ],
-      "remaining_action": "Audit HOS PR #1012",
+      "remaining_action": "Run tests, plan and check_all on merged main",
       "due": "2026-12-10T14:00:00Z",
       "kind": "review",
       "plain": "Independently review and merge the Veo 3.1 Lite fix and re-pin HOS 011 pilot runner approval so P1:01a and P1:01b can run",
@@ -488445,7 +488450,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
         "at": "2026-12-09T17:24Z",
         "by": "claudecode",
@@ -488455,7 +488460,8 @@
           "Write v04 pilot approval + REVIEW, verify gates",
           "Merge approval PR",
           "Reopen J4640 for P1:01a/P1:01b"
-        ]
+        ],
+        "note": "Audit PASS: Lite 720p via single Settings trigger only when no selected/visible non-720p control; Omni still needs selec"
       },
       "taskKeys": [
         "HOS:011"
