@@ -380,6 +380,23 @@ class Correlation(unittest.TestCase):
         self.assertEqual(scorecard.score_against(rows, "views28d"), {"r": 1.0, "n": 5})
 
 
+class RankGap(unittest.TestCase):
+    """ww2 rule 2 (Ben, 9 Dec 2026): the title question's page one needs 3+ results a new channel can beat."""
+
+    def test_gap_fails_a_passing_topic_and_is_ignored_when_unrecorded(self):
+        self.assertIsNone(scorecard.rank_gap(None))
+        self.assertTrue(scorecard.rank_gap({"phrase": "how many higgins boats were built", "weak": 4})["ok"])
+        self.assertFalse(scorecard.rank_gap({"phrase": "st nazaire raid", "weak": 2})["ok"])
+        base = {"id": "WW2:099", "channel": "ww2", "title": "t", "phrase": "p",
+                "score": {"at": "2026-12-09", "searchMonthly": 20000, "competition": 40, "busyPerDay": 1, "topMarkets": "US 30%"}}
+        reads, today = {}, dt.date(2026, 12, 9)
+        self.assertEqual(scorecard.grade(base, scorecard.RULES, reads, today)["verdict"], "pass")
+        weak = {**base, "score": {**base["score"], "gap": {"phrase": "p", "weak": 2, "at": "2026-12-09"}}}
+        self.assertEqual(scorecard.grade(weak, scorecard.RULES, reads, today)["verdict"], "fail")
+        good = {**base, "score": {**base["score"], "gap": {"phrase": "p", "weak": 3, "at": "2026-12-09"}}}
+        self.assertEqual(scorecard.grade(good, scorecard.RULES, reads, today)["verdict"], "pass")
+
+
 class Reach(unittest.TestCase):
     """Ben, 9 Dec 2026: search first, then does YouTube pick the film up by itself within a week."""
 
@@ -406,6 +423,18 @@ class Reach(unittest.TestCase):
         self.assertEqual(list(r["routes"].items()), [("Suggested", 29), ("Browse", 22), ("Other", 1)])
         self.assertEqual(scorecard.view_routes([films[0]])["routes"], {"Search": 3})
         self.assertIsNone(scorecard.view_routes([]))
+
+    def test_rank_and_search_terms(self):
+        reads = {"ww2": {"videos": {"vid00000002": {"windows": {
+            "48h": {"searchTerms": [{"term": "higgins boat d day", "views": 2}]},
+            "7d": {"searchTerms": [{"term": "higgins boat", "views": 3}, {"term": "lcvp", "views": None}]}}}}}}
+        item = {"channel": "ww2", "videoId": "vid00000002", "rankChecks": [
+            {"at": "2026-12-09", "phrase": "higgins boat", "position": None, "of": 50},
+            {"at": "2026-12-12", "phrase": "higgins boat", "position": 31, "of": 50}]}
+        r = scorecard.reach(item, reads)
+        self.assertEqual(r["searchTerms"]["window"], "7d")
+        self.assertEqual(r["searchTerms"]["terms"][1], {"term": "lcvp", "views": None})
+        self.assertEqual(r["rank"], {"at": "2026-12-12", "phrase": "higgins boat", "position": 31, "of": 50})
 
     def test_ledger_only_and_thresholds(self):
         item = {"channel": "ww2", "videoId": "", "outcome": {"reach": {"search": {"window": "7d", "impressions": 17, "ctr": 0}, "picks7d": 32}}}

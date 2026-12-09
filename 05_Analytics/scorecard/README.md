@@ -11,7 +11,10 @@ over time."*
   channel's long film in the last 7 days scores 0). **Needs 6/6**; 5 only with an angle few others used; 4 or
   less is not made. **Audience:** a topic fails whatever its points unless the US, UK, Canada, Australia, Ireland or
   New Zealand is in vidIQ's top three markets, or the US alone searches it 3,000+ times a month (`usMonthly`, vidIQ
-  country volume; Ben, 7 Dec: English-speaking viewers pay best). The latest lane check's busy number replaces the score's. It then adds each aired video's
+  country volume; Ben, 7 Dec: English-speaking viewers pay best). **Can rank (Field Order History rule 2, Ben 9 Dec):**
+  a score with `gap` (`phrase`, `weak`, `at`) fails unless 3+ of the title question's signed-out top 10 are old, small or
+  off-target. Launched films also show `rankChecks` (where they rank for their phrase), search terms, views by route and
+  Suggested + Browse by day 7. The latest lane check's busy number replaces the score's. It then adds each aired video's
   48-hour impressions from the channel's Studio read (or `outcome` in the ledger) and says whether the score
   called it. Run `python3 scripts/scorecard.py` for a terminal table.
 - **28-day views (Ben, 2 Dec: "justify that higher score does mean higher views").** Each aired film also gets its
