@@ -434167,14 +434167,19 @@
           "at": "2026-12-09T16:53Z",
           "by": "gemini",
           "what": "step 0 of 6 done: Claimed J4640; verified J4639 PILOT_RELEASE.md and J5250 v03 approval merged on HOS main (ce2e15e6); no Create clicks yet"
+        },
+        {
+          "at": "2026-12-09T16:53Z",
+          "by": "gemini",
+          "what": "step 1 of 6 done: Pre-pilot gates PASS: J5250 v03 approval, J4960 refs (4 NAS start frames + style/Explorer), SharedFlowAccounting open (liability=0, pending=False, unposted=0), CDP 9222 live"
         }
       ],
-      "remaining_action": "Verifying pre-pilot approvals, NAS references, Flow CDP 9222, and ledger state before submitting 4 pilot rows",
+      "remaining_action": "Running approved hybrid_runner_v02.py submit for 4 pilot rows (P1:01a, P1:01b, P1:02b, P2:03a; 58 cr cap)",
       "due": "2026-12-05T18:00:00Z",
       "kind": "video",
       "plain": "Make four anesthesia test scenes",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
         "at": "2026-12-09T16:53Z",
         "by": "gemini",
@@ -434186,7 +434191,7 @@
           "Commit J4640 evidence PR and update HOS 011 status",
           "Report completion on HOS desk and studio thread"
         ],
-        "note": "Claimed J4640; verified J4639 PILOT_RELEASE.md and J5250 v03 approval merged on HOS main (ce2e15e6); no Create clicks ye"
+        "note": "Pre-pilot gates PASS: J5250 v03 approval, J4960 refs (4 NAS start frames + style/Explorer), SharedFlowAccounting open (l"
       },
       "taskKeys": [
         "HOS:011"
