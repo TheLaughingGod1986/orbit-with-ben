@@ -489188,13 +489188,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-09T18:18Z",
-      "eta": "2026-12-09T20:18Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-09T18:18Z",
-      "result": "",
+      "result": "Waiting for non-producer Chief Claude to return at 2026-12-09T21:50:00Z (gemini produced J4640 / authored HOS PR #1014 so cannot self-merge or self-rule KEEP).",
       "history": [
         {
           "at": "2026-12-09T18:18Z",
@@ -489205,6 +489205,11 @@
           "at": "2026-12-09T18:18Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-09T18:19Z",
+          "by": "gemini",
+          "what": "blocked: Waiting for non-producer Chief Claude to return at 2026-12-09T21:50:00Z (gemini produced J4640 / authored HOS PR #1014 so cannot self-merge or self-rule KEEP)."
         }
       ],
       "remaining_action": "Independent Chief Claude (at 21:50Z): merge PR #1014/#1015, rule KEEP x4, resolve runner motion_input/schema gate, queue 63 free start frames",
@@ -489218,6 +489223,11 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "Waiting for non-producer Chief Claude to return at 2026-12-09T21:50:00Z (gemini produced J4640 / authored HOS PR #1014 so cannot self-merge or self-rule KEEP).",
+        "check_at": "2026-12-10T00:19:02+00:00"
       }
     },
     {
