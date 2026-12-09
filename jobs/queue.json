@@ -434227,9 +434227,14 @@
           "at": "2026-12-09T17:48Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Preflight PASS: J5253 v04 pilot approval, J4960 start refs, CDP 9222 live, SharedFlowAccounting pending=False liability=0 unposted=0, prior intents P1:02b+P2:03a (48 cr)"
+        },
+        {
+          "at": "2026-12-09T17:53Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: P1:01a and P1:01b generated on Veo 3.1 - Lite (exit 0 in 3m50s, 5 cr each); verifying receipts and accounting"
         }
       ],
-      "remaining_action": "Running hybrid_runner_v02 submit for P1:01a and P1:01b (Veo 3.1 - Lite, 5 cr each, 10 cr total)",
+      "remaining_action": "Building 0.5s contact sheets for P1:01a and P1:01b and writing complete 4/4 pilot manifest",
       "due": "2026-12-05T18:00:00Z",
       "kind": "video",
       "plain": "Make four anesthesia test scenes",
@@ -434237,9 +434242,9 @@
         "HOS:011"
       ],
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-09T17:48Z",
+        "at": "2026-12-09T17:53Z",
         "by": "gemini",
         "plan": [
           "Verify v04 approval, Flow lock & accounting",
@@ -434248,7 +434253,7 @@
           "Commit pilot records & status via clean worktree PR",
           "Verify CI, post desk/thread reports & release J4641"
         ],
-        "note": "Preflight PASS: J5253 v04 pilot approval, J4960 start refs, CDP 9222 live, SharedFlowAccounting pending=False liability="
+        "note": "P1:01a and P1:01b generated on Veo 3.1 - Lite (exit 0 in 3m50s, 5 cr each); verifying receipts and accounting"
       }
     },
     {
