@@ -373629,6 +373629,11 @@
           "at": "2026-12-09T18:05Z",
           "by": "relay",
           "what": "condition verification queued: J5259"
+        },
+        {
+          "at": "2026-12-09T18:11Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-20T18:05:00Z"
         }
       ],
       "remaining_action": "After oASsmqZfWU4 reads Public (check 9 Dec 18:05Z), verify vs J2986 and add Uranus end screen and next-film line to Titan T3cBBss1F60",
@@ -373657,9 +373662,11 @@
       },
       "hold": {
         "type": "public",
-        "condition": "Authenticated YouTube Data API v3 must show oASsmqZfWU4 (OWB 033 Uranus) privacyStatus=public and verify it is the intended OWB 033 Uranus long against J2986 before adding the third end-screen element (keeping Subscribe + PLOw2VKzGCOWU at 565.433-585.433 s, non-overlapping) and Next in the series description line above Sources on Titan T3cBBss1F60. Evidence 2026-11-29T19:01:59Z: oASsmqZfWU4 is private scheduled 2026-12-09T18:00:00Z. Gliese phase on 6bbbvfCx6zY is already complete and verified (PR #1467, thread #7260991802); J2986 untouched.",
-        "check_at": "2026-12-09T19:05:35+00:00",
-        "recheck_task": "J5259"
+        "condition": "Authenticated YouTube Data API v3 must show oASsmqZfWU4 (OWB 033 Uranus) privacyStatus=public and verify it is the intended OWB 033 Uranus long against J2986 before adding the third end-screen element (keeping Subscribe + PLOw2VKzGCOWU at 565.433-585.433 s, non-overlapping) and Next in the series description line above Sources on Titan T3cBBss1F60. Evidence 2026-12-09T18:11:20Z (J5259, Data API): oASsmqZfWU4 \"Uranus Facts: Why This Planet Has 21-Year Winters\", channel UC_esArsDKd3GJvOkeO0DUog, privacy=private, publishAt=2026-12-20T18:00:00Z (moved from 9 Dec by J5240). NOT MET. Gliese phase on 6bbbvfCx6zY already complete and verified (PR #1467, thread #7260991802); J2986 untouched.",
+        "check_at": "2026-12-20T18:05:00Z",
+        "last_recheck": "J5259",
+        "checked_at": "2026-12-09T18:11:26+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
