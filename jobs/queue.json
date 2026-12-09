@@ -487614,17 +487614,22 @@
           "at": "2026-12-09T11:11Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Diffed v02/v03/v04 (50/73 paragraphs changed from v02; 73/73 SCRIPT/NARRATION parity PASS; 60 spoken FLAGs + 7 UNVERIFIABLE from v02 mapped; 73 v04 visual cues extracted)"
+        },
+        {
+          "at": "2026-12-09T11:14Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Opened all 10 cited sources locally; caught HTTP 404 URL typo on NHHC in SOURCES.md v04 (h-gram-018-2.html vs real h-018-2.html) and Commons metadata flags on #63 (not photo-recon F-5, two-seat Droopsnoot ELINT / RAF 192 Sqn), #47 (worldwarphotos.info), and #36 (Flickr)"
         }
       ],
-      "remaining_action": "Fetching all 10 cited official sources and Commons metadata to verify exact quotes",
+      "remaining_action": "Verifying every v02-to-v04 changed spoken claim and open v02 row against extracted source texts",
       "due": "2026-12-11T12:00:00Z",
       "for": "gemini",
       "kind": "facts",
       "plain": "Double checking the facts in the rewritten P-38 script",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-09T11:11Z",
+        "at": "2026-12-09T11:14Z",
         "by": "gemini",
         "plan": [
           "Diff v02-v04 and audit open claims",
@@ -487633,7 +487638,7 @@
           "Write CLAIMS_CHECK_v04.md",
           "Run checks and open WW2 PR"
         ],
-        "note": "Diffed v02/v03/v04 (50/73 paragraphs changed from v02; 73/73 SCRIPT/NARRATION parity PASS; 60 spoken FLAGs + 7 UNVERIFIA"
+        "note": "Opened all 10 cited sources locally; caught HTTP 404 URL typo on NHHC in SOURCES.md v04 (h-gram-018-2.html vs real h-018"
       },
       "taskKeys": [
         "WW2:019"
