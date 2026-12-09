@@ -491431,9 +491431,14 @@
           "at": "2026-12-09T23:20Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-09T23:20Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Continuing on ww2 PR #389 in ~/_desk/J5285/wt"
         }
       ],
-      "remaining_action": "Pass 2 on ww2 PR #389 (j5285-020-claims-check): primary quote URLs for ~35 pending claims, mark PR ready, park for Chief",
+      "remaining_action": "Finding primary quote URLs for the pending claims",
       "due": "2026-12-13T12:00:00Z",
       "for": "claudecode",
       "kind": "facts",
@@ -491441,12 +491446,20 @@
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-09T23:20Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Re-read Pass 1 + pending list",
+          "Find primary quote URLs for pending claims",
+          "Update totals + mark PR #389 ready",
+          "Park for Chief + report"
+        ],
+        "note": "Continuing on ww2 PR #389 in ~/_desk/J5285/wt"
+      },
+      "taskKeys": [
+        "WW2:020"
+      ]
     }
   ],
   "focus": [
