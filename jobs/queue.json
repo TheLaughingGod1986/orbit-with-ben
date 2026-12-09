@@ -434145,13 +434145,13 @@
       "stage": "picture",
       "after": "J4639",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-09T16:51Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T20:02Z",
-      "result": "Waiting for: Wait for J5252 (non-producer Veo 3.1 - Lite post-5-Dec DOM fix PR) and J5253 (independent merge + J5253_RUNNER_APPROVAL_v04_PILOT.json) before running remaining 2 pilot rows P1:01a and P1:01b (10 cr)",
+      "result": "",
       "history": [
         {
           "at": "2026-12-03T20:02Z",
@@ -434207,38 +434207,20 @@
           "at": "2026-12-09T17:12Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-09T23:15:00Z"
+        },
+        {
+          "at": "2026-12-09T17:45Z",
+          "by": "gemini",
+          "what": "reopened: Verified 2026-12-09T17:45Z: non-producer audit by claudecode merged HOS PR #1012 (3c7fe6ac, CI 5/5 green) and HOS PR #1013 (d25da666, CI 5/5 green, J5253_RUNNER_APPROVAL_v04_PILOT.json + REVIEW.md); hybrid_runner_v02 approval(runner) PASS, phase_allowed(pilot) PASS, phase_allowed(remaining) REFUSED, plan exit 0 (caps 58/828/886), SharedFlowAccounting clean (unposted=0, liability=0, pending=False; P1:02b & P2:03a posted 48 cr), NAS has P1:02b/P2:03a only (zero duplicates). Remaining 63 rows stay held."
         }
       ],
       "remaining_action": "Run P1:01a and P1:01b (10 cr) with v04 pilot approval, archive 4-row manifest and 0.5s sheets for J4641",
       "due": "2026-12-05T18:00:00Z",
       "kind": "video",
       "plain": "Make four anesthesia test scenes",
-      "progress": {
-        "step": 2,
-        "of": 6,
-        "at": "2026-12-09T17:10Z",
-        "by": "gemini",
-        "plan": [
-          "Verify pre-pilot gates and live Flow state",
-          "Generate four pilot clips via approved runner",
-          "Verify receipts, hashes, and ledger settlement",
-          "Build 0.5-second contact sheets and delivery manifest",
-          "Commit J4640 evidence PR and update HOS 011 status",
-          "Report completion on HOS desk and studio thread"
-        ],
-        "note": "P1:02b (f1fea78e) and P2:03a (c9730b3e) delivered on Omni 1.2 Flash 720p (48/58 cr, bal 22500->22452, SharedFlowAccounti"
-      },
       "taskKeys": [
         "HOS:011"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "NOT MET (J5254 check 17:15Z 9 Dec): J5252 (Veo 3.1 Lite DOM fix PR) still open/unclaimed with no PR; J5253 (independent audit + J5253_RUNNER_APPROVAL_v04_PILOT.json) still open, no approval file in HOS. Keep P1:01a and P1:01b (10 cr) held until both are done; delivered rows P1:02b/P2:03a are not to be rerun.",
-        "check_at": "2026-12-09T23:15:00Z",
-        "last_recheck": "J5254",
-        "checked_at": "2026-12-09T17:12:50+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J4641",
