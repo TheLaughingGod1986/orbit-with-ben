@@ -421264,9 +421264,14 @@
           "at": "2026-12-09T03:38Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: 6 fps contact-sheet review of HOS 013 row 49 take-3 (b0b6c361...) complete, no motion faults seen in 0-5.36 s or full 8 s; worker recommends Chief consider KEEP with live motion left to Ben's phone watch. REVIEW.md in history-of-science PR #1003 (merge + KEEP are Chief calls); sheets on NAS archive_v01_retake2/sheets/J4513_6fps. Still-image input only; keep false; no spend."
+        },
+        {
+          "at": "2026-12-09T03:45Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-09T07:50:00Z"
         }
       ],
-      "remaining_action": "Chief: rule on row 49 take-3 KEEP from the 6 fps review",
+      "remaining_action": "Independent non-producer Chief (Claude >=07:50Z, or Codex/Grok): review & merge HOS PR #1003 (12501c2d) and rule KEEP/RETAKE on HOS 013 row 49 take-3 (P04_12_lyell_hooker_bundle_t3.mp4)",
       "for": "claudecode",
       "kind": "qa",
       "required_capabilities": [],
@@ -421287,7 +421292,12 @@
       "taskKeys": [
         "HOS:013"
       ],
-      "escalated_at": "2026-12-05T11:58Z"
+      "escalated_at": "2026-12-05T11:58Z",
+      "hold": {
+        "type": "dependency",
+        "condition": "Independent non-producer Chief required for HOS 013 row 49 take-3 KEEP ruling and HOS PR #1003 merge (gemini produced row 49 take-3 in J3759/J3760 and J4513 forbids Gemini approving its own take). PR #1003 (12501c2d, claudecode) is OPEN, MERGEABLE, CLEAN, CI green (no-desk-close/no-media/tests PASS), and all 6 NAS 6-fps sheets + archive clip b0b6c361... hash-match REVIEW.md. Recused without PASS/KEEP/merge; keep remains false. Recheck when independent Chief claude returns at 2026-12-09T07:50:00Z (or codex after 2026-12-10T07:38Z if claude also defers over claudecode PR authorship).",
+        "check_at": "2026-12-09T07:50:00Z"
+      }
     },
     {
       "id": "J4514",
