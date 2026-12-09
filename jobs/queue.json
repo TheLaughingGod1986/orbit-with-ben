@@ -261077,6 +261077,11 @@
           "at": "2026-12-09T18:05Z",
           "by": "relay",
           "what": "condition verification queued: J5257"
+        },
+        {
+          "at": "2026-12-09T18:07Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-20T18:10:00Z"
         }
       ],
       "remaining_action": "PLANNED 2027-01-22 11:30Z; parent oASsmqZfWU4 must be Public; new package/dry-run + full spacing recheck. CONDITIONAL on two approved non-Uranus buffers after 16 Jan.",
@@ -261116,9 +261121,11 @@
       ],
       "hold": {
         "type": "public",
-        "condition": "033 Uranus long is public (airs Wed 9 Dec 2026 18:00 London; currently awaiting Ben UAT watch on J2890; if not public by Fri 11 Dec, park for the Chief)",
-        "check_at": "2026-12-09T19:05:35+00:00",
-        "recheck_task": "J5257"
+        "condition": "033 Uranus long oASsmqZfWU4 is Public. NOT MET at 2026-12-09T18:07Z (J5257): Data API privacy=private, publishAt=2026-12-20T18:00:00Z (OWB channel UC_esArsDKd3GJvOkeO0DUog); oEmbed Forbidden. Air was moved from 9 Dec to Sun 20 Dec 18:00 London by J5240 (done, PR #1834), so the old \"park for Chief if not public by Fri 11 Dec\" deadline is superseded; recheck after 20 Dec 18:00. Ben watch/approval evidence (J2870 board OK) and J4755 PLANNED 22 Jan slot + buffer condition unchanged; upload still needs the new package/dry-run and full Rule 35 recheck.",
+        "check_at": "2026-12-20T18:10:00Z",
+        "last_recheck": "J5257",
+        "checked_at": "2026-12-09T18:07:10+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
