@@ -488732,9 +488732,14 @@
           "at": "2026-12-09T18:00Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-09T18:01Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J5256 (OWB:031 G5uMANXHtNU 7d autopsy); initial inspect shows 62 impressions, 3.2% CTR, 7 views, 14.0% avg%, curve suppressed."
         }
       ],
-      "remaining_action": "Run 7d RSI retention autopsy on G5uMANXHtNU, watch 3 steepest drop windows with video+audio, write 05_Analytics/owb/autopsy/G5uMANXHtNU_7d.md",
+      "remaining_action": "Inspect 7d RSI, snapshot data, 48h baseline, and read-only Studio state for G5uMANXHtNU",
       "due": "2026-12-10T06:00:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -488746,12 +488751,21 @@
       "plain": "Analyse why viewers stayed or left on \"What Happens When Earth's Magnetic Field Flips? (183 Tim\" (7d) and write up to 3 fixes",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-09T18:00Z",
+        "of": 5,
+        "at": "2026-12-09T18:01Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect 7d RSI and live Studio",
+          "Cut clips and verify video+audio input",
+          "Watch all 3 proxy clips with audio",
+          "Write 7d autopsy and commit via worktree",
+          "Post thread report and close job"
+        ],
+        "note": "Claimed J5256 (OWB:031 G5uMANXHtNU 7d autopsy); initial inspect shows 62 impressions, 3.2% CTR, 7 views, 14.0% avg%, cur"
+      },
+      "taskKeys": [
+        "OWB:031"
+      ]
     }
   ],
   "focus": [
