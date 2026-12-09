@@ -490479,9 +490479,14 @@
           "at": "2026-12-09T22:06Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: J5275 review 5/5 PASS (P3:03a P3:07a P4:02a P5:04b P5:13a). HOS PR #1021 (stacked on #1020) carries jobs/reviews/J5275/REVIEW.md + J5275_REFERENCES_APPROVAL_FIX01_v01.json; check_all PASS. Merge order #1018, #1019, #1020, #1021 by an independent non-author Chief."
+        },
+        {
+          "at": "2026-12-09T22:15Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-10T07:55:00Z"
         }
       ],
-      "remaining_action": "Park merge for independent Chief",
+      "remaining_action": "Wait for non-author Chief merge of HOS PR #1020 then #1021 via J5277, then close J5275",
       "due": "2026-12-10T12:00:00Z",
       "kind": "review",
       "plain": "Independently review 5 replacement HOS 011 start frames (J5273) and issue kind=references approval",
@@ -490508,7 +490513,12 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Strict non-author recusal (gemini acting Chief, 2026-12-09T22:14Z): gemini authored PR #1020 (J5273) and cannot self-merge PR #1020 or stacked PR #1021 (claudecode J5275 5/5 PASS). PRs #1016-#1019 are already merged on HOS main (22:10Z). Dedicated non-author Chief merge job J5277 is queued and auto-releases at 2026-12-10T07:50:00Z (Claude sweep / post-07:38Z Codex reset). Wait for J5277 to merge HOS PR #1020 (@42967317) then #1021 (@b788be56) and verify origin/main reference_approval + check_all.sh, then close J5275.",
+        "check_at": "2026-12-10T07:55:00Z"
+      }
     },
     {
       "id": "J5276",
