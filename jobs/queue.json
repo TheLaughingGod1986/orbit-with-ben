@@ -433898,10 +433898,10 @@
       "stage": "picture",
       "after": "J4638",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-09T16:44Z",
+      "eta": "2026-12-09T18:44Z",
       "created_by": "codex",
       "created_at": "2026-12-03T20:02Z",
       "result": "",
@@ -434075,6 +434075,11 @@
           "at": "2026-12-09T16:44Z",
           "by": "gemini",
           "what": "reopened: All three J4639 gates verified on HOS main e37d5697: (1) J5249 shared Flow ledger b50ed1ea OPEN (unposted=0, pending=0, liability=0); (2) J4960 references approval J4960_REFERENCES_APPROVAL_v02_PILOT.json (4bdf2882) PASS + all 4 NAS start frames verified; (3) J5250 independent runner approval J5250_RUNNER_APPROVAL_v03_PILOT.json (5aea2b7e, phases=['pilot'], pinning PR #1008 merge 2a03158a and cdp_tabs 5baf88ea) merged at e37d5697 and programmatically verified (pilot PASS, remaining REFUSED)."
+        },
+        {
+          "at": "2026-12-09T16:44Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Await J5250 HOS 011 pilot runner re-pin/repoint approval before closing J4639 and releasing J4640",
@@ -434084,7 +434089,15 @@
       "taskKeys": [
         "HOS:011"
       ],
-      "escalated_at": "2026-12-03T23:09Z"
+      "escalated_at": "2026-12-03T23:09Z",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-09T16:44Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J4640",
