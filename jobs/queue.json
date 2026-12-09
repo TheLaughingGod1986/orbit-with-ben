@@ -1,5 +1,5 @@
 {
-  "next_id": 5234,
+  "next_id": 5235,
   "jobs": [
     {
       "id": "J0001",
@@ -486555,13 +486555,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-09T06:43Z",
-      "eta": "2026-12-09T08:43Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-09T06:40Z",
-      "result": "",
+      "result": "parked for Chief: PR #1830 ready for review and merge (FOH 7d Studio read aW1cF9DPcY8, 1-7 Dec PT: 86 impr [43 search 0%, 22 browse 0%, 21 suggested 4.8%], CTR 1.2%, 10 Studio views / 9 API, returning 1 provisional, new null, T&C complete [stopped 8 Dec J5114, no shares], searchTerms missing with reason; no flags; vitest 351/351; read-only, £0; unblocks J5232)",
       "history": [
         {
           "at": "2026-12-09T06:40Z",
@@ -486582,16 +486582,26 @@
           "at": "2026-12-09T06:50Z",
           "by": "claudecode",
           "what": "step 2 of 4 done: Studio 1-7 Dec Custom read 06:46-06:48Z on 9222 (FOH channel checked): 86 impr (43 search, 22 browse, 21 suggested), 1.2% CTR, 10 views, returning 1 provisional, new none shown; test stopped 8 Dec"
+        },
+        {
+          "at": "2026-12-09T06:51Z",
+          "by": "claudecode",
+          "what": "step 4 of 4 done: PR #1830: 7d read imported (86 impr, 1.2% CTR, returning 1 provisional); no flags; vitest 351/351"
+        },
+        {
+          "at": "2026-12-09T06:51Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: PR #1830 ready for review and merge (FOH 7d Studio read aW1cF9DPcY8, 1-7 Dec PT: 86 impr [43 search 0%, 22 browse 0%, 21 suggested 4.8%], CTR 1.2%, 10 Studio views / 9 API, returning 1 provisional, new null, T&C complete [stopped 8 Dec J5114, no shares], searchTerms missing with reason; no flags; vitest 351/351; read-only, £0; unblocks J5232)"
         }
       ],
-      "remaining_action": "Importing the read into studio_read.json and opening a PR",
+      "remaining_action": "Waiting for Chief review and merge of PR #1830",
       "due": "2026-12-08T17:00:01Z",
       "kind": "studio",
       "plain": "Read how St Nazaire Raid: Disguised as a German Warship performed in its first seven days",
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-09T06:50Z",
+        "at": "2026-12-09T06:51Z",
         "by": "claudecode",
         "plan": [
           "Read rules and earlier 48h read",
@@ -486599,7 +486609,7 @@
           "Import and commit in a clean worktree",
           "Park PR for Chief and report"
         ],
-        "note": "Studio 1-7 Dec Custom read 06:46-06:48Z on 9222 (FOH channel checked): 86 impr (43 search, 22 browse, 21 suggested), 1.2"
+        "note": "PR #1830: 7d read imported (86 impr, 1.2% CTR, returning 1 provisional); no flags; vitest 351/351"
       },
       "taskKeys": [
         "WW2:005"
@@ -486616,13 +486626,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-09T06:44Z",
-      "eta": "2026-12-09T08:44Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-09T06:41Z",
-      "result": "",
+      "result": "ww2-channel PR #383 opened (awaiting Chief merge; merge OWB PR #1830 first/alongside; local pr_checks/channel_check/unit tests passed). Film 005 St Nazaire (aW1cF9DPcY8) strict 7d rules review on J5231 (1-7 Dec Pacific: 86 impr [43 Search 0%, 22 Browse 0%, 21 Suggested 4.8% = 1 click watching 14:46/99.9%], 1.2% CTR, 10 Studio / 9 API views [5 stranger, 5 External/Direct], retention suppressed, launch 3-arm T&C ended shareless 8 Dec via J5114 before J5082 swap to E v02 '4 TONS'): #20 day-7 execution half held, all CTR/retention/post-swap predictions not yet testable, no studio/RULES.md change (no CTR/retention causality, no new double failure), Row #42 + full section added to studio/LEARNINGS.md. Live film untouched (£0); proposed separate read-only post-J5082 Studio read covering completed 9-15 Dec Pacific days (due 16 Dec, or >=100 post-swap impr).",
       "history": [
         {
           "at": "2026-12-09T06:41Z",
@@ -486643,9 +486653,34 @@
           "at": "2026-12-09T06:45Z",
           "by": "macbook-2",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-09T06:54Z",
+          "by": "macbook-2",
+          "what": "step 1 of 4 done"
+        },
+        {
+          "at": "2026-12-09T06:55Z",
+          "by": "macbook-2",
+          "what": "step 2 of 4 done"
+        },
+        {
+          "at": "2026-12-09T06:56Z",
+          "by": "macbook-2",
+          "what": "step 3 of 4 done"
+        },
+        {
+          "at": "2026-12-09T06:57Z",
+          "by": "macbook-2",
+          "what": "step 4 of 4 done"
+        },
+        {
+          "at": "2026-12-09T06:57Z",
+          "by": "macbook-2",
+          "what": "done: ww2-channel PR #383 opened (awaiting Chief merge; merge OWB PR #1830 first/alongside; local pr_checks/channel_check/unit tests passed). Film 005 St Nazaire (aW1cF9DPcY8) strict 7d rules review on J5231 (1-7 Dec Pacific: 86 impr [43 Search 0%, 22 Browse 0%, 21 Suggested 4.8% = 1 click watching 14:46/99.9%], 1.2% CTR, 10 Studio / 9 API views [5 stranger, 5 External/Direct], retention suppressed, launch 3-arm T&C ended shareless 8 Dec via J5114 before J5082 swap to E v02 '4 TONS'): #20 day-7 execution half held, all CTR/retention/post-swap predictions not yet testable, no studio/RULES.md change (no CTR/retention causality, no new double failure), Row #42 + full section added to studio/LEARNINGS.md. Live film untouched (£0); proposed separate read-only post-J5082 Studio read covering completed 9-15 Dec Pacific days (due 16 Dec, or >=100 post-swap impr)."
         }
       ],
-      "remaining_action": "Waiting for J5231 (Field Order History analytics read aW1cF9DPcY8 7d, claimed by claudecode) to import 1-7 Dec numbers",
+      "remaining_action": "Opened ww2-channel PR #383; marking J5232 done and posting thread line",
       "due": "2026-12-09T05:00:01Z",
       "kind": "review",
       "plain": "Update the channel's rules from what St Nazaire Raid: Disguised as a German Warship's first seven days taught us",
@@ -486658,9 +486693,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-09T06:45Z",
+        "at": "2026-12-09T06:57Z",
         "by": "macbook-2",
         "plan": [
           "Wait for J5231 7d read",
@@ -486681,13 +486716,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-09T06:44Z",
-      "eta": "2026-12-09T08:44Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-09T06:41Z",
-      "result": "",
+      "result": "done",
       "history": [
         {
           "at": "2026-12-09T06:41Z",
@@ -486713,16 +486748,41 @@
           "at": "2026-12-09T06:49Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Avoiding port 9222 Studio tab collision while J5231 reads aW1cF9DPcY8"
+        },
+        {
+          "at": "2026-12-09T06:54Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Playwright connect_over_cdp timed out on port 9222; switching to direct page-level CDP WebSocket per J5162 precedent"
+        },
+        {
+          "at": "2026-12-09T06:56Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Read Field Order History (UCu94mInMFosxu3W0H6jlI6Q) Studio Analytics Overview Lifetime (18 Nov-7 Dec 2026) at 2026-12-09T06:55:46Z: subscribers=2, watchHours=15.0"
+        },
+        {
+          "at": "2026-12-09T06:57Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Imported and verified analytics in clean worktree; opened https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1831 (subscribers=2, watchHours=15.0)"
+        },
+        {
+          "at": "2026-12-09T06:57Z",
+          "by": "gemini",
+          "what": "step 4 of 4 done: Merged PR #1831 (f61620d2a2): subscribers=2, watchHours=15.0 (Lifetime 18 Nov-7 Dec 2026 at 2026-12-09T06:55:46Z)"
+        },
+        {
+          "at": "2026-12-09T06:58Z",
+          "by": "gemini",
+          "what": "done: done"
         }
       ],
-      "remaining_action": "Waiting for concurrent J5231 (claudecode) to finish reading aW1cF9DPcY8 on port 9222 Studio tab, then reading Lifetime totals",
+      "remaining_action": "Done; posting studio thread report",
       "due": "2026-12-09T06:40:51Z",
       "kind": "studio",
       "plain": "Read Field Order History’s subscribers and watch hours so the board stays current",
       "progress": {
-        "step": 1,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-09T06:49Z",
+        "at": "2026-12-09T06:57Z",
         "by": "gemini",
         "plan": [
           "Read rules and importer",
@@ -486730,8 +486790,38 @@
           "Import and verify analytics",
           "Commit and report"
         ],
-        "note": "Avoiding port 9222 Studio tab collision while J5231 reads aW1cF9DPcY8"
+        "note": "Merged PR #1831 (f61620d2a2): subscribers=2, watchHours=15.0 (Lifetime 18 Nov-7 Dec 2026 at 2026-12-09T06:55:46Z)"
       }
+    },
+    {
+      "id": "J5234",
+      "title": "Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Free, read-only. Runs daily after the 06:40 snapshot and must finish before 09:00 London (Ben, 12 Oct 22:19). 1) In YouTube Studio, read only, change nothing: Orbit With Ben in the Orbit Studio browser (CDP 9223); History of Science in its own signed-in Studio session (never the 9222 Flow browser for Orbit pages). 2) For every long film (format long in 05_Analytics/dashboard/data.json, both channels), open Analytics > Reach for the video, period Lifetime, and read Impressions and Impressions click-through rate (%), and on Overview/Engagement the lifetime Views, Average view duration (seconds) and Average percentage viewed (%; if Studio shows only duration, compute duration / video length x 100). 2b) For every Short (both channels), read lifetime Views, Average percentage viewed (%) and 'Stayed to watch' (%, Studio's Shorts engagement figure, viewed vs swiped away); write them under the same videos map as \"views\", \"avgViewPct\" and \"stayedToWatch\" (Ben, 12 Oct 22:50). 3) Write 05_Analytics/<owb|hos>/studio_ctr.json: {\"readAt\": <ISO UTC>, \"period\": \"lifetime\", \"videos\": {\"<videoId>\": {\"impressions\": <int>, \"impressionsCtr\": <number, % e.g. 3.8>, \"views\": <int>, \"avgViewSeconds\": <int>, \"avgViewPct\": <number, %>}}}. A film Studio can't show yet: leave it out. 3b) Run `python3 scripts/studio_reach.py morning --channel both` from the repo root (read-only, no YouTube writes). On the 1st of the month it copies each channel's studio_ctr.json to studio_ctr_YYYY-MM-01.json when that archive is absent, and writes the previous closed month (Long impressions and impressionsCtr, Short stayedToWatch) to studio_reach_monthly_YYYY-MM.json. It never overwrites an existing archive or a closed month file. 4) Rebuild: cd 07_Content-Ops && npx tsx scripts/analytics-report.ts (it merges studio_ctr.json into data.json; Studio values take priority on the tracker), then python3 scripts/board_publish.py so /tracker's 'Long films vs targets' panel fills in. 5) Commit only those files to main with a message naming the counts, then jobs.py done <id> --result \"<n> OWB + <m> HOS longs; CTR hits vs 4%: ...\" --git. Never: edit any video, title, thumbnail or setting; spend anything; paid API.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "refill",
+      "created_at": "2026-12-09T07:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-09T07:00Z",
+          "by": "refill",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Read the latest Studio performance figures",
+      "kind": "studio",
+      "backlog": "studio-ctr-daily",
+      "urgent": 0
     }
   ],
   "focus": [
@@ -486754,7 +486844,7 @@
     "hos-next-script": "2026-10-21T13:08Z",
     "hos-plate-prep": "2026-10-21T13:54Z",
     "both-qa-sweep": "2026-12-08T01:13Z",
-    "studio-ctr-daily": "2026-12-08T07:00Z",
+    "studio-ctr-daily": "2026-12-09T07:00Z",
     "owb-weekly-thumb-audit": "2026-12-05T16:19Z",
     "hos-weekly-thumb-audit": "2026-12-06T13:02Z",
     "monthly-improvement-hos": "2026-12-01T09:00Z",
