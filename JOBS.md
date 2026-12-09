@@ -91,7 +91,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5245 | mini | open (after J5243) | – | – | 019 script · for codex · review · WW2 019 P-38 Lightning: independent Rule-6 stranger read of script v04 (first 300 words, then ~1,200) |  |
 | J5248 | mini | open (after J5130) | – | – | 022 script · for gemini · script · WW2 022 Yamato: script v03 from the stranger read, with the title question in the first sentence |  |
 | J5267 | mini | blocked | claudecode | – | 011 picture · review · HOS 011 / J4642: Independent audit of runner waiver PR (J5266) and v05 remaining-phase runner approval | J4642 |
-| J5271 | any | open | – | – | 011 picture · chief · HOS 011 / J5267: Independent non-author Chief merge of HOS PR #1016/#1017 and v05 remaining runner approval handoff (£0) | J5267 |
+| J5271 | mini | open | – | – | 011 picture · chief · HOS 011 / J5267: Independent non-author Chief merge of HOS PR #1016/#1017 and v05 remaining runner approval handoff (£0) | J5267 |
 | J5274 | any | open | – | – | 011 picture · chief · HOS 011 / J4642: Chief merge of HOS PR #1018 then #1019 (J5269 references approval, 58/63 rows) | J4642 |
 | J5275 | mini | open (after J5273) | – | – | 011 picture · review · HOS 011 / J4642: Independent review of 5 replacement start frames (J5273) and kind=references approval | J4642 |
 
