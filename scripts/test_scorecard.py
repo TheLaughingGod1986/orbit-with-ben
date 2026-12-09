@@ -400,6 +400,33 @@ class RankGap(unittest.TestCase):
 class Reach(unittest.TestCase):
     """Ben, 9 Dec 2026: search first, then does YouTube pick the film up by itself within a week."""
 
+    def test_first_day_check_fills_the_48_hour_read_after_studio_and_before_the_ledger(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = pathlib.Path(d)
+            (root / "05_Analytics/scorecard").mkdir(parents=True)
+            launch = root / "05_Analytics/owb/launch"
+            launch.mkdir(parents=True)
+            (root / scorecard.LEDGER).write_text(json.dumps({"updatedAt": "x", "items": [
+                {"id": "OWB:034", "channel": "owb", "film": "034", "title": "A", "air": "2026-12-06", "videoId": "pluto",
+                 "score": {"searchMonthly": 0, "competition": 47, "busyPerDay": 1}, "outcome": {"impressions48h": 7}},
+                {"id": "OWB:035", "channel": "owb", "film": "035", "title": "B", "air": "2026-12-06", "videoId": "early",
+                 "score": {"searchMonthly": 0, "competition": 47, "busyPerDay": 1}, "outcome": {"impressions48h": 3}},
+                {"id": "OWB:036", "channel": "owb", "film": "036", "title": "C", "air": "2026-12-06", "videoId": "both",
+                 "score": {"searchMonthly": 0, "competition": 47, "busyPerDay": 1}},
+            ]}))
+            (launch / "pluto.json").write_text(json.dumps({"id": "pluto", "readings": [
+                {"hours": 6, "impressions": 9, "ctr": 0}, {"hours": 48, "impressions": 60, "ctr": 0}]}))
+            (launch / "early.json").write_text(json.dumps({"id": "early", "readings": [{"hours": 6, "impressions": 9}]}))
+            (launch / "both.json").write_text(json.dumps({"id": "both", "readings": [{"hours": 47, "impressions": 20}]}))
+            (root / "05_Analytics/owb/studio_read.json").write_text(json.dumps(
+                {"videos": {"both": {"windows": {"48h": {"impressions": 25, "ctr": 4.0}}}}}))
+            data = scorecard.build(root, today=dt.date(2026, 12, 9))
+        by = {i["id"]: i["outcome"] for i in data["items"]}
+        self.assertEqual((by["OWB:034"]["impressions48h"], by["OWB:034"]["source"]), (60, "first-day check at 48 h"))
+        self.assertEqual((by["OWB:035"]["impressions48h"], by["OWB:035"]["source"]), (3, "ledger"),
+                         "a 6-hour reading is not a 48-hour read")
+        self.assertEqual((by["OWB:036"]["impressions48h"], by["OWB:036"]["source"]), (25, "Studio 48-hour read"))
+
     def test_studio_read_comes_first_then_the_ledger_fills_gaps(self):
         reads = {"ww2": {"videos": {"vid00000001": {"windows": {
             "48h": {"reachBySource": {"search": {"impressions": 51, "ctr": 0}}},

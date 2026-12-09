@@ -50,6 +50,34 @@ def studio_reads(root: pathlib.Path = ROOT) -> dict:
     return out
 
 
+LAUNCH_WINDOW = (40, 56)   # hours after launch in which a first-day check reading counts as the 48-hour read
+
+
+def launch_reads(root: pathlib.Path = ROOT) -> dict:
+    """{slug: {videoId: {"impressions", "ctr", "hours"}}}: the 48-hour reading of each first-day check
+    (scripts/launch_check.py writes 05_Analytics/<slug>/launch/<videoId>.json), so a long's launch numbers reach the
+    Score tab without a ledger edit (9 Dec 2026: Pluto's 48-hour read sat in its launch file, missing from the tab).
+    The reading nearest 48 hours inside LAUNCH_WINDOW wins."""
+    out: dict = {}
+    for slug in studio_reads(root):
+        cached = root / f"channels/{slug}/05_Analytics/launch"
+        folder = cached if cached.is_dir() else root / f"05_Analytics/{slug}/launch"
+        for path in sorted(folder.glob("*.json")) if folder.is_dir() else []:
+            rec = _read(path)
+            if not isinstance(rec, dict) or not rec.get("id"):
+                continue
+            best = None
+            for r in rec.get("readings") or []:
+                hours, imp = _num(r.get("hours")), _num(r.get("impressions"))
+                if hours is None or imp is None or not LAUNCH_WINDOW[0] <= hours <= LAUNCH_WINDOW[1]:
+                    continue
+                if best is None or abs(hours - 48) < abs(best["hours"] - 48):
+                    best = {"impressions": imp, "ctr": _num(r.get("ctr")), "hours": hours}
+            if best:
+                out.setdefault(slug, {})[rec["id"]] = best
+    return out
+
+
 STUDIO_READS = studio_reads()
 VIEWS_DAYS = 28    # lasting views: a film's total views this many days after it went public
 MIN_CORR = 5       # fewer films than this and a correlation is not shown
@@ -167,14 +195,19 @@ def audience(top_markets, us_monthly=None, us_pass: int = RULES["usMonthlyPass"]
 
 
 def outcome(item: dict, reads: dict) -> dict:
-    """48-hour impressions and click rate: the Studio read first, then a value written in the ledger."""
+    """48-hour impressions and click rate: the Studio read first, then the first-day check's 48-hour reading, then a
+    value written in the ledger."""
     manual = item.get("outcome") or {}
     out = {"impressions48h": _num(manual.get("impressions48h")), "ctr48h": _num(manual.get("ctr48h")),
            "note": manual.get("note", "")}
     w = (((reads.get(item.get("channel")) or {}).get("videos") or {}).get(item.get("videoId") or "") or {})
     w = (w.get("windows") or {}).get("48h") or {}
+    first = (((reads.get(item.get("channel")) or {}).get("launch48h") or {}).get(item.get("videoId") or "") or {})
     if _num(w.get("impressions")) is not None:
         out.update(impressions48h=w["impressions"], ctr48h=_num(w.get("ctr")), source="Studio 48-hour read")
+    elif _num(first.get("impressions")) is not None:
+        out.update(impressions48h=first["impressions"], ctr48h=_num(first.get("ctr")),
+                   source=f"first-day check at {first['hours']:g} h")
     elif out["impressions48h"] is not None:
         out["source"] = "ledger"
     return out
@@ -488,6 +521,8 @@ def build(root: pathlib.Path = ROOT, today: dt.date | None = None, airs: dict | 
                 "calibration": calibration([]), "note": "No scores recorded yet.", "published": published(root)}
     rules = {**RULES, **(ledger.get("rules") or {})}
     reads = {ch: _read(root / rel) or {} for ch, rel in studio_reads(root).items()}
+    for slug, vids in launch_reads(root).items():
+        reads.setdefault(slug, {})["launch48h"] = vids
     items = [grade(i, rules, reads, today, airs) for i in ledger.get("items") or [] if isinstance(i, dict)]
     film_reads: dict = {}
     for slug, rel in FILM_READS.items():
