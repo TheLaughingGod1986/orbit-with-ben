@@ -434504,13 +434504,13 @@
       "stage": "picture",
       "after": "J4641",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-09T19:48Z",
-      "eta": "2026-12-09T21:48Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T20:03Z",
-      "result": "",
+      "result": "parked for Chief: J5262 released the 63 rows, but the reviewed runner (hybrid_runner_v02.py at 3c7fe6ac) still refuses phase=remaining. It needs (1) a merged runner approval with phases [pilot, remaining] (J5253 v04 is pilot-only and lists this hold), and (2) a kind=pilot PASS approval file whose four rows carry status KEEP, the exact sha256, motion_input=true and used_window_reviewed=true (runner lines 509-518). J4641 recorded motion_input false (stills only) and the ruling keeps motion with J4643, so I can't write true. Options for Chief: (a) a motion-capable non-maker review of the four pilots (not gemini, the maker) writes the pilot approval honestly, then a v05 runner approval adds remaining; or (b) Chief rules a runner change so a Chief KEEP with motion carried to J4643 passes, then independent re-review and a merged v05 approval. 0 Create clicks, 0 credits, GBP 0. Batches can start the same day the gates are merged.",
       "history": [
         {
           "at": "2026-12-03T20:03Z",
@@ -434531,6 +434531,11 @@
           "at": "2026-12-09T19:50Z",
           "by": "claudecode",
           "what": "step 1 of 3 done: Gates checked at HOS c2827c34: hybrid_runner_v02.py refuses phase=remaining without a kind=pilot PASS approval whose four rows have motion_input=true and used_window_reviewed=true (lines 509-518), and J5253 runner approval is phases=[pilot] only (line 121). Neither exists; J4641 records motion not perceived. 0 Create, 0 cr."
+        },
+        {
+          "at": "2026-12-09T19:50Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: J5262 released the 63 rows, but the reviewed runner (hybrid_runner_v02.py at 3c7fe6ac) still refuses phase=remaining. It needs (1) a merged runner approval with phases [pilot, remaining] (J5253 v04 is pilot-only and lists this hold), and (2) a kind=pilot PASS approval file whose four rows carry status KEEP, the exact sha256, motion_input=true and used_window_reviewed=true (runner lines 509-518). J4641 recorded motion_input false (stills only) and the ruling keeps motion with J4643, so I can't write true. Options for Chief: (a) a motion-capable non-maker review of the four pilots (not gemini, the maker) writes the pilot approval honestly, then a v05 runner approval adds remaining; or (b) Chief rules a runner change so a Chief KEEP with motion carried to J4643 passes, then independent re-review and a merged v05 approval. 0 Create clicks, 0 credits, GBP 0. Batches can start the same day the gates are merged."
         }
       ],
       "remaining_action": "Chief: clear the runner's remaining-phase gates (motion_input pilot approval + runner approval with remaining)",
