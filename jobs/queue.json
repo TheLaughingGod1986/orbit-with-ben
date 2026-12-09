@@ -489499,20 +489499,33 @@
           "at": "2026-12-09T19:50Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-09T19:50Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J5265; inspecting existing end-screen CDP helpers and CDP 9223"
         }
       ],
-      "remaining_action": "Change Pluto's end-screen video from the private Uranus film to Best for viewer",
+      "remaining_action": "Opening Pluto (jaAIgi5WuSM) in YouTube Studio on CDP 9223 and reading the live end screen",
       "due": "2026-12-10T12:00:00Z",
       "kind": "studio",
       "plain": "Fixing the Pluto film's end screen, which points to a video that isn't out yet",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-09T19:50Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read live Pluto end screen in Studio",
+          "Switch video element to Best for viewer",
+          "Reload and verify saved end screen",
+          "Record before and after and post report"
+        ],
+        "note": "Claimed J5265; inspecting existing end-screen CDP helpers and CDP 9223"
+      },
+      "taskKeys": [
+        "OWB:034"
+      ]
     }
   ],
   "focus": [
