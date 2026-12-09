@@ -1632,9 +1632,17 @@ def build_videos(
     except Exception:  # noqa: BLE001 — listing is display-only; never block the board
         pass
 
+    # Retired cuts (9 Dec 2026, Ben: "100's left" while To do held only private duplicates and Shorts stopped on
+    # purpose): a private copy kept only because YouTube videos are never deleted is not work. video_overrides.json
+    # "retired" {key: reason} hides it from the lanes and counts; the reason stays on the card.
+    retired = (overrides.get("retired") or {}) if overrides else {}
+    for video in videos:
+        if video["key"] in retired:
+            video["retired"] = str(retired[video["key"]] or "retired")
     videos.sort(key=lambda v: (LANES.index(v["lane"]), 0 if v.get("ask") else 1, (v.get("ask") or {}).get("due") or "9999",
                                (v.get("approved") or {}).get("airs") or v.get("air") or "9999", v["key"]))
-    counts = {lane: sum(1 for v in videos if v["lane"] == lane and not v.get("collapsed")) for lane in LANES}
+    counts = {lane: sum(1 for v in videos if v["lane"] == lane and not v.get("collapsed") and not v.get("retired"))
+              for lane in LANES}
     return {
         "updatedAt": now.astimezone(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"),
         "lanes": [{"id": lane, "label": LANE_LABELS[lane], "count": counts[lane]} for lane in LANES],

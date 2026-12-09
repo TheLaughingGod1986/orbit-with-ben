@@ -300,6 +300,8 @@
   }
   function videoLane(v) {
     if (v.collapsed && isLive(v)) return null;
+    // A retired private copy (video_overrides.json "retired") is not work for anyone (9 Dec 2026).
+    if (v.retired) return null;
     if (isLive(v) && (v.jobs || []).some(LIVE)) return "postlive";
     if (isLive(v)) return "live";
     if (needsBenWatch(v)) return "uat";
