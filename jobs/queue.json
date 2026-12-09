@@ -489796,10 +489796,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-09T21:18Z",
+      "eta": "2026-12-09T23:18Z",
       "created_by": "gemini",
       "created_at": "2026-12-09T20:06Z",
       "result": "",
@@ -489873,6 +489873,11 @@
           "at": "2026-12-09T21:13Z",
           "by": "gemini",
           "what": "released: Detached tmux session: J5268-stills | log: /Users/benjaminoats/_desk/logs/J5268-stills.log (part1: /Users/benjaminoats/_desk/logs/J5268-stills-part1.log) | done: /Users/benjaminoats/_desk/logs/J5268-stills.done | progress: 39/63 verified (P1:02a..P4:05a, including Explorer P3:07a with 3 pinned refs; all 1376x768, bal 22442->22442, 0 cr spent, ~44s/row, 24 rows left, ETA ~21:30Z). Fixed exact chip detection (img[alt='Ingredient image'] + pinned Flow /asb/ prefixes) and Search-assets ref re-attach in /Users/benjaminoats/_desk/scratch/j5268_mint_remaining_stills.py. Do NOT start a second copy while J5268-stills is running and .done is missing. Once .done==0, run /opt/homebrew/bin/python3 /Users/benjaminoats/_desk/scratch/j5268_package_sheets.py --out-edit-dir <clean-worktree>/02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project to verify 63/63 & build 6 labeled contact sheets under _start_frames_remaining_v01/sheets/, inspect all 6 sheets via read_file for honest producer observations, write J5268_DELIVERY.md, run check_all.sh 02_Video-Projects/011_Surgery-Before-Anaesthesia, and open the records-only PR on history-of-science (all rows PENDING_REVIEW, zero media in git, no self-approve/self-merge)."
+        },
+        {
+          "at": "2026-12-09T21:18Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Detached tmux J5268-stills running (39/63 verified incl. Explorer P3:07a, 0 cr spent, ETA ~21:30Z); next run checks .done then packages sheets & PR",
