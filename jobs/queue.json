@@ -490387,20 +490387,31 @@
           "at": "2026-12-09T22:04Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-09T22:04Z",
+          "by": "gemini",
+          "what": "step 0 of 2 done: Claimed J5274; auditing PR #1018/#1019 and checking non-author recusal requirement"
         }
       ],
-      "remaining_action": "HOS 011 / J4642: Chief merge of HOS PR #1018 then #1019 (J5269 references approval, 58/63 rows)",
+      "remaining_action": "Verify HOS PR #1018/#1019 state, CI, privacy, hashes, and Chief availability",
       "due": "2026-12-10T12:00:00Z",
       "kind": "chief",
       "plain": "Chief merges the 63 start-picture records and the 58-row approval so the HOS 011 scenes can be made",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 2,
         "at": "2026-12-09T22:04Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify PRs #1018/#1019 and Chief availability",
+          "Enforce non-author recusal and schedule next non-gemini Chief handoff"
+        ],
+        "note": "Claimed J5274; auditing PR #1018/#1019 and checking non-author recusal requirement"
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5275",
