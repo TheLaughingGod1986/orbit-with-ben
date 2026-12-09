@@ -487294,17 +487294,22 @@
           "at": "2026-12-09T09:50Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Data API videos.update part=status succeeded: oASsmqZfWU4 stays Private with publishAt=2026-12-20T18:00:00Z, title and all other status fields unchanged"
+        },
+        {
+          "at": "2026-12-09T09:53Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Read-back PASS: Data API private + publishAt=2026-12-20T18:00:00Z; Studio reload shows Scheduled 20 Dec 2026 18:00; Buffer GraphQL confirms IG/FB/Threads all scheduled for 2026-12-20T18:00:00.000Z"
         }
       ],
-      "remaining_action": "Move oASsmqZfWU4 Buffer posts to 2026-12-20T18:00:00Z via buffer-mirror.ts",
+      "remaining_action": "Commit UPLOADS.json, 033 status.json, and BUFFER_POSTS.json in one commit and post Lesson 6 thread update",
       "due": "2026-12-09T15:00:00Z",
       "kind": "studio",
       "mini_only": true,
       "urgent": 4,
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-09T09:50Z",
+        "at": "2026-12-09T09:53Z",
         "by": "gemini",
         "plan": [
           "Fresh read YouTube and Studio",
@@ -487313,7 +487318,7 @@
           "Read back YouTube, Studio, Buffer",
           "Commit records and post thread"
         ],
-        "note": "Data API videos.update part=status succeeded: oASsmqZfWU4 stays Private with publishAt=2026-12-20T18:00:00Z, title and a"
+        "note": "Read-back PASS: Data API private + publishAt=2026-12-20T18:00:00Z; Studio reload shows Scheduled 20 Dec 2026 18:00; Buff"
       },
       "taskKeys": [
         "OWB:033"
