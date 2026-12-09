@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T16:59:11Z",
+  "updatedAt": "2026-12-09T15:10Z",
   "about": "Topic score (Ben, 30 Nov 2026): search, competition and busy, 2 points each, out of 6. Needs 6 to pass; 5 only with an angle fewer than five recent videos used; 4 or less is not made. Search and competition: vidIQ keyword research on the searched name. Busy: English long videos (over 4 min) on the topic per day over the last 7 days (vidIQ YouTube search, newest first); a 100k+ subscriber channel's long film on it in those 7 days scores 0. searchMonthly null with belowFloor true means vidIQ shows under 750 (unmeasured), which scores 0. Lane checks 7 days and 48 hours before air replace the busy number. The board's Score tab reads this through scripts/scorecard.py, which adds each video's 48-hour result from the channel's Studio read. Rules: ww2-channel 00_Brand/PLAYBOOK.md section 7 step 5; HOS and Orbit studio/RULES.md.",
   "rules": {
     "searchPass": 10000,
@@ -29,6 +29,17 @@
         "busyPerDay": 3.0,
         "bigChannel": false,
         "basis": "Scored after launch: busy is the 2 days either side of air (12 English longs in 4 days)."
+      },
+      "outcome": {
+        "reach": {
+          "search": {
+            "window": "7d",
+            "impressions": 80,
+            "ctr": 0
+          },
+          "picks7d": 1904,
+          "note": "7 days 22-28 Nov (J4179): 1,900 Suggested at 0.8% + 4 Browse; 80 Search at 0%."
+        }
       }
     },
     {
@@ -46,6 +57,17 @@
         "busyPerDay": 1.75,
         "bigChannel": false,
         "basis": "Scored after launch: busy is the 2 days either side of air (7 English longs in 4 days)."
+      },
+      "outcome": {
+        "reach": {
+          "search": {
+            "window": "7d",
+            "impressions": 22,
+            "ctr": 0
+          },
+          "picks7d": 1449,
+          "note": "7 days 24-30 Nov (J4377): 1,471 impressions, 22 from Search at 0%; the other 1,449 almost all Suggested, at 1.1%."
+        }
       }
     },
     {
@@ -66,7 +88,16 @@
       },
       "outcome": {
         "impressions48h": null,
-        "note": "3 impressions at 17 h (J4081); the Studio 48-hour read is due 30 Nov 17:00 London."
+        "note": "3 impressions at 17 h (J4081); the Studio 48-hour read is due 30 Nov 17:00 London.",
+        "reach": {
+          "search": {
+            "window": "7d",
+            "impressions": 17,
+            "ctr": 0
+          },
+          "picks7d": 32,
+          "note": "7 days 28 Nov-4 Dec (J4954): 18 Suggested at 0%, 17 Search at 0%, 14 Browse at 14.3%."
+        }
       }
     },
     {
@@ -90,7 +121,18 @@
         "bigChannel": false,
         "basis": "About 11 English longs in 9 days; Shorts on the angle at 14k to 114k views. This launch tests whether search matters."
       },
-      "note": "7 Dec 2026 (J5071, Ben OK): retitled from 'Mark 14 Torpedo: Why Perfect Hits Failed' to 'WW2 Submarine Torpedoes: Why Perfect Hits Failed' (48 chars); new searched name phrase 'ww2 submarine' (~75,100/mo, competition 41, +56%, vidIQ 7 Dec; 'mark 14 torpedo' and variants under 750/mo; 6 impressions and 0 views in first 5 days). Original launch score kept for 48h calibration; read impressions again 7 days after the change (from 14 Dec 2026)."
+      "note": "7 Dec 2026 (J5071, Ben OK): retitled from 'Mark 14 Torpedo: Why Perfect Hits Failed' to 'WW2 Submarine Torpedoes: Why Perfect Hits Failed' (48 chars); new searched name phrase 'ww2 submarine' (~75,100/mo, competition 41, +56%, vidIQ 7 Dec; 'mark 14 torpedo' and variants under 750/mo; 6 impressions and 0 views in first 5 days). Original launch score kept for 48h calibration; read impressions again 7 days after the change (from 14 Dec 2026).",
+      "outcome": {
+        "reach": {
+          "search": {
+            "window": "48h",
+            "impressions": 6,
+            "ctr": 0
+          },
+          "picks7d": 1,
+          "note": "48 h 30 Nov-1 Dec (J4538): 6 Search, 0 clicks. By 5 days (J4452): 1 Suggested impression; the full 7-day split was not read."
+        }
+      }
     },
     {
       "id": "WW2:005",
@@ -132,8 +174,25 @@
       "outcome": {
         "impressions48h": 29,
         "ctr48h": 0.0,
-        "note": "Studio since-published read at 48 h (J3937, codex, 3 Dec 17:30Z): 29 impressions, 0.0% CTR, 4 views, 3 engaged, 2:10 average viewed (14%). At 17 h it had 15 impressions, 14 from search, 0 Suggested. 4/6 films at 48 h: Mark 14 5 impressions (all search), B-29 11. Suggested did not switch on."
-      }
+        "note": "Studio since-published read at 48 h (J3937, codex, 3 Dec 17:30Z): 29 impressions, 0.0% CTR, 4 views, 3 engaged, 2:10 average viewed (14%). At 17 h it had 15 impressions, 14 from search, 0 Suggested. 4/6 films at 48 h: Mark 14 5 impressions (all search), B-29 11. Suggested did not switch on.",
+        "reach": {
+          "search": {
+            "window": "48h",
+            "impressions": 27,
+            "ctr": 0
+          },
+          "note": "48 h 1-2 Dec (J4714): 27 Search at 0%, 1 Browse, 0 Suggested. 7 days: 89 impressions at 1.1% (J5082), split by source not read."
+        }
+      },
+      "rankChecks": [
+        {
+          "at": "2026-12-09",
+          "phrase": "st nazaire raid",
+          "position": null,
+          "of": 50,
+          "basis": "vidIQ YouTube search, US, relevance, top 50 (9 Dec 01:0xZ): not listed. Page one: 8 of 10 from 100k+ channels; long films of 0.5M-8.2M views."
+        }
+      ]
     },
     {
       "id": "WW2:006",
@@ -150,9 +209,9 @@
         "busyPerDay": 4.1,
         "bigChannel": false,
         "topMarkets": "none",
-        "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'de havilland mosquito' 14,972 searches a month, competition 45, top markets none. Busy from the latest lane check."
+        "basis": "Monday re-score, 7 Dec (vidIQ 'de havilland mosquito'; busy from the latest lane check)."
       },
-      "note": "3 Dec: held under the 6/6 rule. Renames tried: 'de havilland mosquito' <750 (comp 45), 'mosquito bomber' <750 (44), 'wooden wonder mosquito' <750 (17). No name reaches 6/6; unscheduled, kept Private. 7 Dec: 6/6 again (search 14,972, competition 45, busy 0.29 green); scheduled Sat 12 Dec by the FOH weekly check (first ready, first out).",
+      "note": "3 Dec: held under the 6/6 rule. Renames tried: 'de havilland mosquito' <750 (comp 45), 'mosquito bomber' <750 (44), 'wooden wonder mosquito' <750 (17). No name reaches 6/6; unscheduled, kept Private. 7 Dec: 6/6 again; scheduled Sat 12 Dec by the FOH weekly check (first ready, first out).",
       "score_previous": {
         "at": "2026-11-30",
         "searchMonthly": null,
@@ -206,6 +265,26 @@
           "lane": "green",
           "basis": "Launch-day check (Chief, 5 Dec 01:20Z) for Ben's move to Sat 5 Dec 17:00: vidIQ 'higgins boat' medium + long, newest first, 28 Nov-5 Dec. 18 on-topic uploads (2.6/day); English longs from 1k+ channels: Untold Battlefield 1.3k (28 Nov) and The Explainator 2.5k (30 Nov) = 0.29/day (War Documents 19.1k Guadalcanal rescue film excluded, not our subject). No 100k+ channel. Format wave: 6 'Every position inside a Higgins boat ranked' films, not our hook. Hook check: no title in 7 days uses 'plywood' or '23,000' (1 in 14 days); title kept."
         }
+      ],
+      "videoId": "FY9D-R2ORPo",
+      "outcome": {
+        "reach": {
+          "search": {
+            "window": "48h",
+            "impressions": 51,
+            "ctr": 0
+          },
+          "note": "48 h 5-6 Dec (J4893): 51 Search, 0 clicks; 1 Browse, 0 Suggested. Day-7 read due 12 Dec."
+        }
+      },
+      "rankChecks": [
+        {
+          "at": "2026-12-09",
+          "phrase": "higgins boat",
+          "position": null,
+          "of": 50,
+          "basis": "vidIQ YouTube search, US, relevance, top 50 (9 Dec 01:0xZ): not listed. Page one: 4 of 10 from channels under 50k, 5 of 10 over 3 years old."
+        }
       ]
     },
     {
@@ -221,7 +300,7 @@
         "busyPerDay": null,
         "bigChannel": false,
         "topMarkets": "none",
-        "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'the man who never was' 11,693 searches a month, competition 46, top markets none. Busy from the latest lane check."
+        "basis": "Monday re-score, 7 Dec (vidIQ 'the man who never was'; busy from the latest lane check)."
       },
       "note": "3 Dec score decision (Chief, claude): held at 4/6 under 'the man who never was'. Re-check after 7 Dec; 6/6 if no 100k+ channel posts again.",
       "score_previous": {
@@ -254,7 +333,7 @@
         "busyPerDay": null,
         "bigChannel": false,
         "topMarkets": "none",
-        "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'operation pedestal' 14,439 searches a month, competition 60, top markets none. Busy from the latest lane check."
+        "basis": "Monday re-score, 7 Dec (vidIQ 'operation pedestal'; busy from the latest lane check)."
       },
       "score_previous": {
         "at": "2026-12-03",
@@ -321,7 +400,7 @@
         "busyPerDay": 7.3,
         "bigChannel": false,
         "topMarkets": "IT 15%, US 15%, FR 9%",
-        "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'p-51 mustang' 103,661 searches a month, competition 66, top markets IT 15%, US 15%, FR 9%. Busy from the latest lane check. Phrase now 'p-51 mustang' (the title's searched name); 'p51 mustang' reads under 750 / competition 60 today (12,586 / 44 on 30 Nov)."
+        "basis": "Monday re-score, 7 Dec (vidIQ 'p-51 mustang'; busy from the latest lane check). Phrase now 'p-51 mustang' (the title's searched name); 'p51 mustang' reads under 750 / competition 60 today (12,586 / 44 on 30 Nov)."
       },
       "laneChecks": [
         {
@@ -365,7 +444,7 @@
         "busyPerDay": 8.3,
         "bigChannel": false,
         "topMarkets": "IN 30%, VN 20%, LK 10%",
-        "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'liberty ships' 25,094 searches a month, competition 43, top markets IN 30%, VN 20%, LK 10%. Busy from the latest lane check. US volume not reported; fails the English-audience check on today's top markets."
+        "basis": "Monday re-score, 7 Dec (vidIQ 'liberty ships'; busy from the latest lane check). US volume not reported; fails the English-audience check on today's top markets."
       },
       "laneChecks": [
         {
@@ -399,7 +478,7 @@
         "busyPerDay": 3.1,
         "bigChannel": false,
         "topMarkets": "US 22%, IN 12%, BR 9%",
-        "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'ghost army' 257,280 searches a month, competition 54, top markets US 22%, IN 12%, BR 9%. Busy from the latest lane check."
+        "basis": "Monday re-score, 7 Dec (vidIQ 'ghost army'; busy from the latest lane check)."
       },
       "note": "3 Dec score decision (Chief, claude): held. A 100k+ channel posted on topic 3 Dec and the top markets (DE, IN, KE) fail the audience gate. Re-check after 10 Dec with an English-market name.",
       "laneChecks": [
@@ -435,7 +514,7 @@
         "busyPerDay": 3.2,
         "bigChannel": false,
         "topMarkets": "none",
-        "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'dambusters' 24,533 searches a month, competition 44, top markets none. Busy from the latest lane check."
+        "basis": "Monday re-score, 7 Dec (vidIQ 'dambusters'; busy from the latest lane check)."
       },
       "note": "3 Dec score decision (Chief, claude): held, no date. Best name 'dambusters' 17,186/mo at competition 52 (1 point); 'bouncing bomb' 36,388/48 fails the audience gate (NG, PK, ID); 'operation chastise' 3,462; 'dambusters raid' under 750. Most it can reach is 5/6. Re-check competition at each research.",
       "score_previous": {
@@ -459,7 +538,7 @@
         "busyPerDay": 4.9,
         "bigChannel": false,
         "topMarkets": "US 13%, PK 12%, VN 10%",
-        "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'pearl harbor' 1,248,578 searches a month, competition 60, top markets US 13%, PK 12%, VN 10%. Busy from the latest lane check."
+        "basis": "Monday re-score, 7 Dec (vidIQ 'pearl harbor'; busy from the latest lane check)."
       },
       "note": "3 Dec score decision (Chief, claude): held. 'pearl harbor salvage' under 750 (competition 47); 'pearl harbor' competition 63 with PK/BR/VN markets.",
       "score_previous": {
@@ -485,7 +564,7 @@
         "busyPerDay": 15.6,
         "bigChannel": true,
         "topMarkets": "VN 30%, US 13%, NG 7%",
-        "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'battle of the bulge' 229,158 searches a month, competition 54, top markets VN 30%, US 13%, NG 7%. Busy from the latest lane check."
+        "basis": "Monday re-score, 7 Dec (vidIQ 'battle of the bulge'; busy from the latest lane check)."
       },
       "note": "3 Dec score decision (Chief, claude): held. Competition 59 and a 100k+ channel in the lane.",
       "score_previous": {
@@ -512,7 +591,7 @@
         "busyPerDay": 0.2,
         "bigChannel": false,
         "topMarkets": "none",
-        "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'ulithi' under 750 searches a month, competition 28, top markets none. Busy from the latest lane check."
+        "basis": "Monday re-score, 7 Dec (vidIQ 'ulithi'; busy from the latest lane check)."
       },
       "note": "3 Dec score decision (Chief, claude): held, no date. 'floating dry dock' and 'ulithi' under 750 searches a month, so the most it can reach is 4/6.",
       "score_previous": {
@@ -561,7 +640,8 @@
         "impressions48h": 29,
         "ctr48h": 3.4,
         "note": "First-day check at 48 h (J4502, 4 Dec): 29 impressions, 3.4% click rate, 3 views, 33% average viewed."
-      }
+      },
+      "videoId": "G5uMANXHtNU"
     },
     {
       "id": "OWB:028",
@@ -1174,11 +1254,11 @@
         "busyPerDay": 1.0,
         "bigChannel": false,
         "topMarkets": "DE 25%, PH 17%, PL 8%",
-        "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'ju 87 stuka' 51,680 searches a month, competition 46, top markets DE 25%, PH 17%, PL 8%. Busy from the latest lane check. US volume 3,975 a month (about 8%); passes the audience check on US demand (3,000+ a month, Ben 7 Dec).",
+        "basis": "Monday re-score, 7 Dec (vidIQ 'ju 87 stuka'; busy from the latest lane check). US volume 3,975 a month (about 8%); passes the audience check on US demand (3,000+ a month, Ben 7 Dec).",
         "usMonthly": 3975
       },
       "air": "2026-12-15",
-      "note": "Chief ruling (gemini, J5094, 7 Dec): kept YR4Hbvg5-iw on Sat 12 Dec 17:00 London (Rule 6 first ready, first out: 6/6, green lane 0.14/day, Ben OK J5077, uploaded/Studio-finished by J5086/J5088; duplicate J5094 cancelled). 48h lane & hook check due Thu 10 Dec (launch-morning check Sat 12 Dec).",
+      "note": "Moved from Sat 12 Dec to Tue 15 Dec 17:00 London (J5185, Chief ruling 8 Dec) to end the double booking with the Mosquito. Uploaded and scheduled as YR4Hbvg5-iw (Ben OK J5077). 2-day lane and hook check Sun 13 Dec; launch-morning check Tue 15 Dec.",
       "score_previous": {
         "at": "2026-12-01",
         "searchMonthly": 40984,
@@ -1206,7 +1286,8 @@
           "lane": "green",
           "basis": "7-day check (Chief sweep 8 Dec 14:41): vidIQ 'ju 87 stuka', all lengths, newest first, saturated at 50 in 2.7 days (5 Dec 21:32Z to 8 Dec 14:27Z), 9 over 4 min. No English long from a 1k+ channel (Experto en aviación 1.8k is Spanish; English ones all under 300 subs). No 100k+. Hook check at 2 days: two small channels and the Spanish film use the auto pull-out angle. ww2-channel 05_Analytics/LANE_CHECK_2026-12-08.md."
         }
-      ]
+      ],
+      "videoId": "YR4Hbvg5-iw"
     },
     {
       "id": "WW2:019",
@@ -1221,7 +1302,13 @@
         "busyPerDay": 2.3,
         "bigChannel": false,
         "topMarkets": "US 15%, ID 15%, PK 8%",
-        "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'p-38 lightning' 44,656 searches a month, competition 42, top markets US 15%, ID 15%, PK 8%. Busy from the latest lane check."
+        "basis": "Monday re-score, 7 Dec (vidIQ 'p-38 lightning'; busy from the latest lane check).",
+        "gap": {
+          "phrase": "p-38 lightning compressibility dive",
+          "weak": 9,
+          "at": "2026-12-09",
+          "basis": "vidIQ YouTube search, US, relevance, top 10 (9 Dec 11:xxZ): 9 of 10 beatable: Shorts or channels under 11k (The Envelope Files, 3 subs, posted the same angle on 3 Dec); the one strong result is Real Engineering's 2:46 clip (5.1M)."
+        }
       },
       "air": "2026-12-29",
       "note": "3 Dec score decision (Chief, claude): 6/6, slotted Tue 29 Dec 17:00 if finished in time.",
@@ -1248,7 +1335,13 @@
         "busyPerDay": 4.6,
         "bigChannel": false,
         "basis": "Topic research 1 Dec (Ben: 'research new films that do well on the current score'). About 16 English longs on Yamato in 3.5 days to 1 Dec (amber), none from a 100k+ channel; a 4.5k-subscriber channel's 3D gun film reached 18,419 views.",
-        "topMarkets": "US 24%, BR 13%, TR 13%"
+        "topMarkets": "US 24%, BR 13%, TR 13%",
+        "gap": {
+          "phrase": "how was the yamato sunk",
+          "weak": 7,
+          "at": "2026-12-09",
+          "basis": "vidIQ YouTube search, US, relevance, top 10 (9 Dec 11:xxZ): 7 of 10 beatable: two 3+ years old (Yarnhub 2022, FRANKIEonPC 2023, both millions of views), four Shorts or a game promo, one 7.9k channel. Strong: House of History 366k (2024), History of Everything 164k (2026), The Operations Room 1.45M (2025)."
+        }
       },
       "laneChecks": [
         {
@@ -1316,7 +1409,7 @@
         "busyPerDay": 8.3,
         "bigChannel": true,
         "topMarkets": "VN 43%, PK 9%, GB 9%",
-        "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'space documentary for sleep' 82,954 searches a month, competition 43, top markets VN 43%, PK 9%, GB 9%. Busy from the latest lane check."
+        "basis": "Monday re-score, 7 Dec (vidIQ 'space documentary for sleep'; busy from the latest lane check)."
       },
       "laneChecks": [
         {
@@ -1353,7 +1446,8 @@
         "bigChannel": true,
         "topMarkets": "VN 38%, GB 13%, BD 6%",
         "basis": "Added at its 7-day lane check; scheduled before the score existed. 'space documentary for sleep' 53,740/mo at 43 (VN 38%, GB 13%). The broad 'space documentary' is 995,692/mo but competition 60 and top markets PK/VN/IN (no English market)."
-      }
+      },
+      "videoId": "ileYnHpLLCU"
     },
     {
       "id": "OWB:029",
@@ -1369,7 +1463,7 @@
         "busyPerDay": null,
         "bigChannel": false,
         "topMarkets": "VN 30%, BR 20%, PK 20%",
-        "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'betelgeuse supernova' 26,499 searches a month, competition 56, top markets VN 30%, BR 20%, PK 20%. Busy from the latest lane check."
+        "basis": "Monday re-score, 7 Dec (vidIQ 'betelgeuse supernova'; busy from the latest lane check)."
       },
       "laneChecks": [
         {
@@ -1422,9 +1516,9 @@
       "id": "OWB:033",
       "channel": "owb",
       "film": "033",
-      "title": "Uranus Facts: Why This Planet Spins on Its Side",
+      "title": "Uranus Facts: Why This Planet Has 21-Year Winters",
       "phrase": "uranus facts",
-      "air": "2026-12-09",
+      "air": "2026-12-20",
       "score": {
         "at": "2026-12-07",
         "searchMonthly": 8503,
@@ -1432,7 +1526,7 @@
         "busyPerDay": null,
         "bigChannel": false,
         "topMarkets": "none",
-        "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'uranus facts' 8,503 searches a month, competition 48, top markets none. Busy from the latest lane check."
+        "basis": "Monday re-score, 7 Dec (vidIQ 'uranus facts'; busy from the latest lane check)."
       },
       "laneChecks": [
         {
@@ -1457,6 +1551,16 @@
           "bigChannel": false,
           "lane": "amber",
           "basis": "2-day check (Chief sweep 14:41): vidIQ 'uranus planet' medium (3 English 1k+ longs in 1.38 days) + long (3 in 3.16 days) = about 3.1/day; games, horoscopes and non-English filtered out. Biggest: Proof 90.1k (under 100k). Hook check: 'spins on its side' in 50+ titles in 14 days (3 longs, the rest tiny Shorts); '21-year winter' in 31 titles, 0 longs, biggest channel 3k: retitle proposed to Ben."
+        },
+        {
+          "at": "2026-12-09",
+          "daysBefore": 0,
+          "busyPerDay": 14.2,
+          "busyRealPerDay": 1.42,
+          "bigChannel": true,
+          "bigChannelUntil": "2026-12-15",
+          "lane": "red",
+          "basis": "Launch-morning check (Chief sweep 9 Dec 09:41): vidIQ 'uranus planet', medium (50 in 1.26 days) + long (50 in 3.52 days), newest first. English Uranus longs from 1k+ channels: Abismo Cósmico 7.6k, Space A2Z 1.2k, Proof 90.2k (6 Dec), and BRIGHT SIDE Series 393k twice ('Uranus Is NOT a Planet?' 7 Dec 22:30Z, 51 min; 'Uranus Is Eating an Earth-Like Moon' 8 Dec 12:38Z, 2 h 53) = about 1.4/day, but a 100k+ channel's long on the topic makes the lane red (rule). Its two films age out of the 7-day window by 15 Dec 12:38Z. Wed 16 Dec is taken (064 Solar System explainer, format test), so Uranus moves to the next free long slot, Sun 20 Dec 18:00."
         }
       ],
       "score_previous": {
@@ -1465,10 +1569,11 @@
         "competition": 48,
         "basis": "vidIQ 3 Dec. Renamed from 'uranus' (445,211/71). 'why is uranus tilted' under 750 (44)."
       },
-      "note": "3 Dec score decision (Chief, claude): 5/6 as 'uranus facts'. Keeps Wed 9 Dec; private video oASsmqZfWU4 retitled (J4619, vidIQ 94).",
+      "note": "3 Dec score decision (Chief, claude): 5/6 as 'uranus facts'. Keeps Wed 9 Dec; private video oASsmqZfWU4 retitled (J4619, vidIQ 94). 7 Dec 2-day hook check (Ben OK, J5095): retitled title-only to 'Uranus Facts: Why This Planet Has 21-Year Winters' (49 chars, Orbit Studio + API verified).",
       "videoId": "oASsmqZfWU4",
       "previousTitles": [
-        "Why Knocked-Sideways Uranus Has 21-Year Winters"
+        "Why Knocked-Sideways Uranus Has 21-Year Winters",
+        "Uranus Facts: Why This Planet Spins on Its Side"
       ]
     },
     {
@@ -1485,7 +1590,7 @@
         "busyPerDay": 8.3,
         "bigChannel": true,
         "topMarkets": "VN 43%, PK 9%, GB 9%",
-        "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'space documentary for sleep' 82,954 searches a month, competition 43, top markets VN 43%, PK 9%, GB 9%. Busy from the latest lane check."
+        "basis": "Monday re-score, 7 Dec (vidIQ 'space documentary for sleep'; busy from the latest lane check)."
       },
       "laneChecks": [
         {
@@ -1506,7 +1611,8 @@
         "bigChannel": true,
         "topMarkets": "VN 38%, GB 13%, BD 6%",
         "basis": "Same lane and data as J01's 1 Dec check (Format Test 2). Its own 7-day check is due 5 Dec."
-      }
+      },
+      "videoId": "13q4_EoLEN4"
     },
     {
       "id": "OWB:034",
@@ -1556,7 +1662,8 @@
           "basis": "Launch-morning check (Chief sweep 09:41): vidIQ 'pluto heart' long, 29 Nov-6 Dec, plus 5 Dec medium read. English longs from 1k+ channels: QUASARIA 2.0k (6 Dec, 8 h sleep video), Cosmic Discoveries 9.2k (2 Dec), Dale Brennan 3.0k (30 Nov), Another World Anatomy 28.9k and Kian Odyssey 5.1k (2 Dec, medium) = 0.71/day. No 100k+ channel."
         }
       ],
-      "note": "4 Dec: green; moved up to Sun 6 Dec in the swap with Betelgeuse (red)."
+      "note": "4 Dec: green; moved up to Sun 6 Dec in the swap with Betelgeuse (red).",
+      "videoId": "jaAIgi5WuSM"
     },
     {
       "id": "OWB:064",
@@ -1572,7 +1679,7 @@
         "busyPerDay": null,
         "bigChannel": false,
         "topMarkets": "PK 19%, US 11%, IN 7%",
-        "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'solar system explained' 82,514 searches a month, competition 48, top markets PK 19%, US 11%, IN 7%. Busy from the latest lane check."
+        "basis": "Monday re-score, 7 Dec (vidIQ 'solar system explained'; busy from the latest lane check)."
       },
       "score_previous": {
         "at": "2026-12-03",
@@ -1588,6 +1695,14 @@
           "bigChannel": true,
           "lane": "red",
           "basis": "vidIQ 'solar system explained', last 7 days: 5 English longs from 1k+ channels; Fact 123 Tv (402k) 'Every Moon in Our Solar System Explained' on 1 Dec counts as on topic, so busy scores 0."
+        },
+        {
+          "at": "2026-12-09",
+          "busyRealPerDay": 1.39,
+          "busyPerDay": 23.19,
+          "bigChannel": false,
+          "lane": "green",
+          "basis": "7-day check (airs Wed 16 Dec). vidIQ 'planets of the solar system explained' newest first, 4-20 min, 50 results over 2.2 days: 3 English longs from 1k+ channels (1.39 a day), none from a 100k+ channel; a broader 'solar system explained' search (mostly solar-power videos) gives 2 in 1.1 days. Fact 123 Tv's 1 Dec film is more than 7 days before launch, so it no longer counts."
         }
       ],
       "note": "3 Dec score decision (Chief, claude): 4/6 as 'solar system explained'. Keeps Wed 16 Dec; private video 7WOH8YGkPgU retitled in Studio (J4620, vidIQ 95).",
@@ -1610,7 +1725,7 @@
         "busyPerDay": null,
         "bigChannel": false,
         "topMarkets": "none",
-        "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'history of anesthesia' under 750 searches a month, competition 42, top markets none. Busy from the latest lane check.",
+        "basis": "Monday re-score, 7 Dec (vidIQ 'history of anesthesia'; busy from the latest lane check).",
         "belowFloor": true
       },
       "laneChecks": [
@@ -1646,7 +1761,7 @@
         "busyPerDay": null,
         "bigChannel": false,
         "topMarkets": "none",
-        "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'darwin and wallace' under 750 searches a month, competition 38, top markets none. Busy from the latest lane check."
+        "basis": "Monday re-score, 7 Dec (vidIQ 'darwin and wallace'; busy from the latest lane check)."
       },
       "laneChecks": [
         {

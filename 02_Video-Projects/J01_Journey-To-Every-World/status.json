@@ -44,12 +44,12 @@
       "note": "08_Thumbnail/j01_v01/thumb_{A,B,C}*.jpg ready for Ben UAT watch (J2222)"
     },
     "upload": {
-      "state": "doing",
-      "ref": "b799365dc9",
-      "ruling": "PASS (J2826 Chief PASS on 11_Upload-Package, 988-cue en-GB SRT, 51s vertical trailer f3565f50e2, and youtube:package --dry-run; Private YouTube upload waits on Ben UAT watch J2222 awaits_ben)",
+      "state": "done",
+      "ref": "7534564451",
+      "ruling": "PASS (J5222 acting Chief PASS on J01 upload completion after live YouTube Data API v3 verification 2026-12-08T23:30:37Z: ileYnHpLLCU Public since 2026-12-08T18:00:18Z [observed scheduled transition], J2222 Ben UAT GO, J2826 package PASS, T040 3-way thumb test Running, end screen Subscribe + VBaYRPp85Sw, playlist PLdoEpeiktw_Y pos 9, en captions serving, J5219 description v03 live sha256 e62b9754, and J2857 comment Ugy86p09tbIYwtQbYXF4AaABAg posted + pinned; J5220 Step 2 held until 029 vP1BbqZ_dnM is public)",
       "package_manifest": "11_Upload-Package/PACKAGE_MANIFEST.json",
       "trailer_sha256": "f3565f50e25061a28bc84e5e40a2a4a03748f024b91f6897e9e80a365aab749e",
-      "note": "ileYnHpLLCU Private, publishAt 2026-12-08T18:00:00Z (Tue 8 Dec 18:00 London), premiere off. Master sha256 bb93ea1343. Playlist PLdoEpeiktw_Y. processingStatus succeeded (J2885). 3-way thumbnail-only Test & Compare A/B/C set in Studio 18 Nov (J2857; ledger T040; shows Ineligible until public). Pinned comment: API 403 on the Private video, so post + pin after it is public. End screen saved 18 Nov (J2857): Subscribe + video VBaYRPp85Sw, 58:02-58:22. Do not upload again.",
+      "note": "Public ileYnHpLLCU since Tue 8 Dec 2026 18:00:18Z (observed scheduled publish transition, not an agent privacy change; originally scheduled 2026-12-08T18:00:00Z, premiere off). Master sha256 bb93ea1343. Playlist Real Worlds (PLdoEpeiktw_Y, pos 9). processingStatus succeeded (J2885); en captions serving. 3-way thumbnail-only Test & Compare A/B/C (T040) set 18 Nov and verified Running… live in Studio on 8 Dec (J2857). End screen saved 18 Nov (J2857): Subscribe + video VBaYRPp85Sw, 58:02-58:22. J5219 (8 Dec 21:47:58Z, J5218 Option A Step 1) updated live description in Studio (026 title updated, private 029 link removed; j01_description_v03.txt, sha256 e62b9754…5012; J5220 Step 2 held until 029 vP1BbqZ_dnM is verified Public). Pinned comment Ugy86p09tbIYwtQbYXF4AaABAg posted via update-pinned-comment.ts --create, pinned in Orbit Studio (CDP 9223), and verified 'Pinned by @OrbitWithBen' on watch page (8 Dec 2026 23:21Z, J2857). Reconciled and verified live in J5222.",
       "videoId": "ileYnHpLLCU",
       "publishAt": "2026-12-08T18:00:00Z",
       "abTest": {
@@ -68,9 +68,10 @@
           "subscribe",
           "video:VBaYRPp85Sw"
         ]
-      }
+      },
+      "pinnedCommentId": "Ugy86p09tbIYwtQbYXF4AaABAg"
     }
   },
   "claims": [],
-  "next": "ileYnHpLLCU is Private for Tue 8 Dec 2026 18:00 London. T040 3-way thumb test and end screen (Subscribe + VBaYRPp85Sw) are already saved (18 Nov, J2857); J2857 waits until 8 Dec 18:30Z to post + pin the comment once public. Do not upload again."
+  "next": "Public ileYnHpLLCU since Tue 8 Dec 2026 18:00:18Z (observed scheduled transition). Pinned comment Ugy86p09tbIYwtQbYXF4AaABAg live and pinned (8 Dec, J2857), description v03 live (J5219; J5220 Step 2 held until 029 vP1BbqZ_dnM is public, scheduled 13 Dec 18:00Z), end screen (Subscribe + VBaYRPp85Sw) and playlist set, T040 3-way thumb test Running… (read back Tue 22 Dec 2026 alongside the 14-day Journey format-test readout)."
 }

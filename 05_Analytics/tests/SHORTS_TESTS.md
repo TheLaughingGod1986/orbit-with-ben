@@ -27,8 +27,8 @@ It starts with 025, after the Familiar Danger four-week test (12 Oct – 6 Nov) 
 
 **Readouts:**
 - First: Wed 18 Nov (025, 7 days) — read below (`J3040`).
-- Then: Wed 9 Dec (025, 28 days, plus 026 at 7 days).
-- Final: early January (028 at 28 days).
+- Second: Wed 9 Dec (025, 28 days; 026) — read below (Claude, `#7546198731`).
+- Final: **Mon 18 Jan 2027** (settled 28-day YTA read across the 5-film cohort `025, 032, 031, 034, 028`, per Chief audit 9 Dec 2026 below).
 
 ### First readout — Wed 18 Nov 2026 (025 Mars, 7 days · J3040)
 
@@ -51,6 +51,56 @@ It starts with 025, after the Familiar Danger four-week test (12 Oct – 6 Nov) 
    - `Js6EQJ8qDi8` went public `Sun 8 Nov 2026 18:00:15Z`. In `2026-11-18.json` (`analytics.through: 2026-11-16`, covering `8–16 Nov` = its entire lifetime, including the whole `Mon 9 – Sun 15 Nov` week), its `20` YTA views (`23` public Data API views) break down as `SUBSCRIBER: 6`, `RELATED_VIDEO: 6`, `NO_LINK_OTHER: 4`, `YT_SEARCH: 2`, `EXT_URL: 2` — **`0` from `SHORTS` and `0` from `SHORTS_CONTENT_LINKS`** (Related video link on Shorts). Because non-negative cumulative `SHORTS` views across `8–16 Nov` are `0`, the exact `Mon 9 – Sun 15 Nov` count is **`0`** for each row without needing per-day disaggregation.
    - **Design & listing note for 9 Dec:** All three `025` Shorts aired inside the **same** `Mon 9 – Sun 15 Nov` calendar week, so a Mon–Sun weekly total cannot separate sibling Shorts when >0. Also, `Related video = Js6EQJ8qDi8` was set two days late on `iyvWYFP_ETA` (`Tue 10 Nov 14:03Z`, `J2504`, after its day-1 feed burst), whereas `B1z2dv7m7Vk` and `RT-ec4_GcOk` carried `Related video = Js6EQJ8qDi8` from go-public (`Js6EQJ8qDi8`'s `RELATED_VIDEO` ["Suggested"] count rose from `1` through `13 Nov` to `5` on `14 Nov` and `6` on `15 Nov`, distinct from `SHORTS` / `SHORTS_CONTENT_LINKS`).
 3. **Extra same-week Mars Short confounder:** A fourth `025` Short — the one-off `55 s` length test `uhZSRcvngvE` (*How Did Martian Wind Keep a 90-Day Rover Alive for 14 Years?*, `Thu 12 Nov 11:30:13Z`) — also ran in `9–15 Nov` (`57` views, `42.6%` day-1 feed share [`23 / 54`], `52.35%` YTA APV; `SHORT_LENGTH_TEST_2026-11/TEST_LOG.md`, Learning 33).
+
+### Second readout — Wed 9 Dec 2026 (025 at 28 days; 026; HOS 007 · Claude)
+
+**Source:** `05_Analytics/owb/snapshots/2026-12-09.json` and `05_Analytics/hos/snapshots/2026-12-09.json` (06:40Z, YouTube Analytics through 7 Dec); baseline Shorts from the snapshot nearest each one's 28th day; HOS long impressions from `05_Analytics/hos/studio_ctr.json` (Studio read 9 Dec 07:13Z).
+
+**Test A, 025 Mars at 28 days: the opening Short missed again.**
+
+| Role | Short | Views | Day-1 Shorts-feed share | Average % viewed | Share of views from YouTube search (28 d) |
+|---|---|---:|---:|---:|---:|
+| Sibling (Mon 9 Nov) | `iyvWYFP_ETA` | 1,079 | 95.7% | 67.6% | 1% |
+| **Opening Short (Wed 11 Nov)** | `B1z2dv7m7Vk` | **110** | **53.3%** | 72.7% | **48%** |
+| Sibling (Sat 14 Nov, 25 days) | `RT-ec4_GcOk` | 1,270 | 97.8% | 100.8% | 2% |
+
+- Long `Js6EQJ8qDi8` views from the `SHORTS` source: **0** in the last 28 days (8 search, 6 Suggested, 7 other). No 025 Short, opening or not, sent viewers to the long.
+- The opening Short was barely fed; nearly half its small audience came from search.
+
+**026: no opening Short aired.** All three 026 Shorts were written Shorts planned on 9 Oct, before Test A reached the film (`SHORTS_PLAN_v01.md`). Mon 16 Nov `aEfdxex__Bo` 481 views; Wed 18 Nov `dH_yCRmzkMo` 29; the Friday 'cherry' scale Short `aAUgIGEuPwQ` aired Fri 27 Nov with 278. Test A has one film read out of four. The next films must actually carry an opening Short, or the test closes on the evidence it has.
+
+**Test B, HOS 007's two search-titled Shorts at about 28 days: not passed.**
+
+| | Views | Search share | Average % viewed |
+|---|---:|---:|---:|
+| `cLKDiYP55J8` *What Was the Edward Jenner Experiment?* (26 d) | 48 | 94% | 68% |
+| `xgx2lYHhYZM` *Why Is It Called a Vaccine?* (22 d) | 7 | 86% | 37% |
+| J0087 baseline, Sep Shorts with a 28-day read (n=9), median | 28 | 82% | 53% |
+| HOS Shorts aired 13 Oct–3 Nov (n=14), median, for context | 139 | 28% | 76% |
+
+- The search share can't double: the baseline Shorts already drew most of their few views from search. A high search share on a Short means it wasn't fed. The fed Shorts (gold 1,226 views, Curie 274, cholera 231) drew only 9–15% from search.
+- 28-day views per Short: 48 and 7 against a median of 28: not higher.
+- 007 long `ETynHpIYLeY`: 79 impressions and 5.1% click rate lifetime (13 at 48 h); 11 views, 6 of them (55%) from search.
+
+**What we've learned:** Shorts get their views from the Shorts feed, not search. Neither an opening clip nor a search-style title got a Short fed, and no Short has yet sent measurable viewers to its long. The Chief's next step: close Test B as not passed (search titles stay allowed, but they don't stand in for a fed Short), and for Test A, check that 027 and 028 really carry opening Shorts before the January readout.
+
+### Chief audit & cohort update for Test A — Wed 9 Dec 2026 (Acting Chief `gemini`, re `#7546198731`)
+
+Live YouTube Data API + `UPLOADS.json` + project-folder audit of OWB `027`, `028`, and subsequent December longs (£0, zero schedule edits, zero rework):
+
+| Film | Long (`public` / `scheduled`) | Test A opening Short? | Video ID & live state (9 Dec 2026) | 28-day maturity |
+|---|---|---|---|---|
+| **025** Mars | `Js6EQJ8qDi8` (public 8 Nov) | **Yes** (Wed) | `B1z2dv7m7Vk` (public 11 Nov, 27 s, `110`v) | **Read 9 Dec (MISSED)** |
+| **026** Nearest Star | `c5AdqQsnnys` (public 15 Nov) | **No** | All 3 Shorts were 9 Oct written Shorts (`aEfdxex__Bo`, `dH_yCRmzkMo`, `aAUgIGEuPwQ`). No rework. | Excluded |
+| **027** Earth Spin | `6bbbvfCx6zY` (public 22 Nov) | **No** | None built or aired: `OVLv9dxTcpE` (public 26 Oct, 27 d pre-long) is Ch. 2 `lift_sudden_air`; `Dm4xsF1Ateg` (public 23 Nov) is Ch. 1 `lift_equator_weight`; `Dq4ixsL5GW8` (scheduled 4 Jan 2027) is `19 s` E1 cut. No rework. | Excluded |
+| **028** Gliese 710 | `F-jImX5h7ws` (public 29 Nov) | **Yes** (`028_short_wed02_opening_testA_v04.mp4`, 25 s) | `v6euXX2omz4` (*Is a Star Really Coming Towards Us?*) — **Private, scheduled Sat 19 Dec 11:30Z** (moved off Wed 2 Dec during spacing). Siblings `xvarZP2aYyE` (30 Nov, `355`v) & `BTuL_QBbEgY` (5 Dec, `1,276`v) live; `lsOCcIYCud0` (9 Dec), `f17XCtUmN-g` (16 Dec), `tE-rF6vK2zM` (26 Dec) scheduled. | **Sat 16 Jan 2027** (7 d: 26 Dec) |
+| **032** Titan *(replacement #1)* | `T3cBBss1F60` (public 25 Nov) | **Yes** (`032_short_fri27_opening_testA_v02.mp4`, 31 s) | `BLCuJ4EKic4` (*Could You Survive Stepping Onto Saturn's Moon Titan?*) — **Public Wed 2 Dec 11:30Z** (`645`v at 7 d). Siblings `McBNig_XScA` (18 Dec), `yDwDH-MV2wc` (21 Dec), `fZRMJoSjkhs` (25 Dec). | **Wed 30 Dec 2026** |
+| **031** Magnetic Field *(replacement #2)* | `G5uMANXHtNU` (public 2 Dec) | **Yes** (`031_short_testA_opening_flip_v02.mp4`, 34 s) | `5qw8oW5Pwpc` (*What Happens When Earth's Magnetic Field Flips?*) — **Public Fri 4 Dec 11:30Z** (`497`v at 5 d). Sibling `QEoYKIVvKBA` (scheduled Sat 12 Dec). | **Fri 1 Jan 2027** |
+| **034** Pluto *(replacement #3)* | `jaAIgi5WuSM` (public 6 Dec) | **Yes** (`034_short01_testA_opening_v02.mp4`, 37 s) | `HuPpNmB61HE` (*What Did New Horizons Discover Inside Pluto's Frozen Heart?*) — **Private, scheduled Fri 11 Dec 11:30Z**. Sibling `fpc_Z3RkN_U` public 7 Dec (`427`v); `Eb3FWvyzLys` scheduled 13 Jan 2027. | **Fri 8 Jan 2027** |
+| *029 Betelgeuse (context)* | `vP1BbqZ_dnM` (scheduled 13 Dec) | **Yes** (`029_short_fri11_opening_testA_v06.mp4`, 34 s) | `emKN9xjDswI` (*Is Betelgeuse Really About to Explode?*) — **Private, scheduled Wed 23 Dec 11:30Z**. | *Wed 20 Jan 2027* |
+
+- **Ruling (Test A):** Do not rework `026` or `027`, and do not move any scheduled Short. Because `032`, `031`, `034` and `028` already have genuine Test A opening Shorts live or scheduled across rotating weekdays (Wed / Fri / Sat), Test A's 4-film target is covered by the **5-film cohort `025, 032, 031, 034, 028`** (with `029` as supplementary context). Four films (`025, 032, 031, 034`) reach 28 days by `8 Jan 2027`, and all five reach settled 28-day YTA by **Mon 18 Jan 2027** (final Test A readout date). Keep existing Test A Keeper exemptions in force only for these already-built Test A cuts until the 18 Jan 2027 verdict.
+
 
 ## E1. `OWB-2026-12-E1`: native moving footage at frame 0, surprise by 1.20 s (Orbit With Ben)
 
@@ -78,9 +128,12 @@ Record each item's measured value in the cut's pack. A general gate PASS does no
 
 **Stop condition.** Pause and re-diagnose at once if 2 fully compliant Shorts in a row with `≥100` views score under 35% stayed or under 65% average viewed.
 
-## B. History of Science: fewer feed Shorts, more search-titled ones
+## B. History of Science: fewer feed Shorts, more search-titled ones — **CLOSED: NOT PASSED (9 Dec 2026)**
 
-**Change, from HOS 007 (airs 12 Nov):**
+> **Chief ruling (Acting Chief `gemini`, 9 Dec 2026, re `#7546198731`):** **Test B is CLOSED as NOT PASSED.** On HOS 007's two Test B Shorts (`cLKDiYP55J8`: 48 views, 94% search, 68% avg viewed at 26 d; `xgx2lYHhYZM`: 7 views, 86% search, 37% avg viewed at 22 d), neither half of the pass bar can be met: search share cannot double an 82% baseline because high search share on a Short simply reflects not being fed (fed HOS Shorts drew 9–15% search), and 28-day views (`48` and `7`, mean `27.5`) failed to beat the baseline median (`28`) and trailed fed Shorts (`139` median). Two search-titled Shorts do not do the work of three.
+> - **What stays / what changes:** Search-question titles **remain allowed** as a secondary lever, but they do not stand in for getting a Short fed in the Shorts feed, and there is no 2-Short-per-film Test B cap. Ben's 7 Nov 2026 **4 Shorts/week** cadence, Ben's 19 Nov 2026 **16–19 s Shorts house rules**, **Rules 32 / 41 / 43** (`J4029` readout 12 Dec 2026), **`E-HOS-12-1`** (3 Jan 2027 search-views benchmark, Learnings Row 48), and **`HOS-2026-11-E1`** (3 Jan 2027 anomaly-first open readout) all remain active and untouched. No live or scheduled HOS Short is changed.
+
+**Original test design (9 Oct 2026, now closed):**
 - **Two Shorts per film, not three.** This also saves about a third of the Shorts voice credits.
 - **Each Short is titled as the question people type.** For example "Why are vaccines named after a cow?", not a feed-style teaser. Check the title against signed-out YouTube autocomplete (`public_search.py`) before it's locked.
 - **The Short's first line answers the start of that question.**

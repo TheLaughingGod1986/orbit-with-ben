@@ -27,7 +27,8 @@ TRACKER = "05_Analytics/dashboard/data.json"             # the tracker's channel
 FILM_READS = {"ww2": "channels/ww2/05_Analytics/board.json"}  # 48-hour reads: views, impressions, click rate
 RULES = {"searchPass": 10000, "searchNear": 5000, "competitionPass": 50, "competitionNear": 55,
          "busyPass": 3, "busyNear": 6, "passMark": 6, "launchStrong": 1000, "launchFlat": 300,
-         "usMonthlyPass": 3000}   # Ben, 7 Dec: grow the English-speaking, best-paying audience; the US alone counts
+         "usMonthlyPass": 3000,   # Ben, 7 Dec: grow the English-speaking, best-paying audience; the US alone counts
+         "gapWeakMin": 3}         # Ben, 9 Dec: the title question's page one needs 3+ results a new channel can beat
 ENGLISH_MARKETS = {"US", "GB", "UK", "CA", "AU", "IE", "NZ"}   # Ben, 30 Nov: the audience must be English-speaking
 EXPECT = {"pass": "1,000+ impressions in 48 h", "amber": "300+ impressions in 48 h", "fail": "under 300 impressions in 48 h"}
 
@@ -46,6 +47,34 @@ def studio_reads(root: pathlib.Path = ROOT) -> dict:
     for slug in slugs:
         cached = f"channels/{slug}/05_Analytics/studio_read.json"
         out[slug] = cached if (root / cached).exists() else f"05_Analytics/{slug}/studio_read.json"
+    return out
+
+
+LAUNCH_WINDOW = (40, 56)   # hours after launch in which a first-day check reading counts as the 48-hour read
+
+
+def launch_reads(root: pathlib.Path = ROOT) -> dict:
+    """{slug: {videoId: {"impressions", "ctr", "hours"}}}: the 48-hour reading of each first-day check
+    (scripts/launch_check.py writes 05_Analytics/<slug>/launch/<videoId>.json), so a long's launch numbers reach the
+    Score tab without a ledger edit (9 Dec 2026: Pluto's 48-hour read sat in its launch file, missing from the tab).
+    The reading nearest 48 hours inside LAUNCH_WINDOW wins."""
+    out: dict = {}
+    for slug in studio_reads(root):
+        cached = root / f"channels/{slug}/05_Analytics/launch"
+        folder = cached if cached.is_dir() else root / f"05_Analytics/{slug}/launch"
+        for path in sorted(folder.glob("*.json")) if folder.is_dir() else []:
+            rec = _read(path)
+            if not isinstance(rec, dict) or not rec.get("id"):
+                continue
+            best = None
+            for r in rec.get("readings") or []:
+                hours, imp = _num(r.get("hours")), _num(r.get("impressions"))
+                if hours is None or imp is None or not LAUNCH_WINDOW[0] <= hours <= LAUNCH_WINDOW[1]:
+                    continue
+                if best is None or abs(hours - 48) < abs(best["hours"] - 48):
+                    best = {"impressions": imp, "ctr": _num(r.get("ctr")), "hours": hours}
+            if best:
+                out.setdefault(slug, {})[rec["id"]] = best
     return out
 
 
@@ -138,6 +167,18 @@ def verdict(points: dict, rules: dict) -> tuple[int | None, str]:
     return total, "pass" if total >= rules["passMark"] else "amber" if total == rules["passMark"] - 1 else "fail"
 
 
+def rank_gap(gap, rules: dict | None = None) -> dict | None:
+    """Can a new channel rank for the title question? (ww2 rule 2, Ben 9 Dec 2026: "search is our first opportunity to
+    demonstrate good video".) `gap` = {"phrase", "weak", "at"}: how many of the question's signed-out top 10 are old
+    (3 years+), from a channel under 50k subscribers, or off-target. Fewer than `gapWeakMin` fails the topic. A score with
+    no `gap` recorded is not judged on it (films scored before 9 Dec)."""
+    if not isinstance(gap, dict) or _num(gap.get("weak")) is None:
+        return None
+    need = (rules or {}).get("gapWeakMin", RULES["gapWeakMin"])
+    return {"phrase": gap.get("phrase", ""), "weak": _num(gap["weak"]), "need": need, "at": gap.get("at", ""),
+            "ok": _num(gap["weak"]) >= need}
+
+
 def audience(top_markets, us_monthly=None, us_pass: int = RULES["usMonthlyPass"]) -> tuple[str, list[str]]:
     """'english' when vidIQ's top markets include the US, UK, Canada, Australia, Ireland or New Zealand, or when the US
     alone searches the topic `us_pass`+ times a month (vidIQ country volume); 'other' when it lists markets, none is
@@ -154,17 +195,93 @@ def audience(top_markets, us_monthly=None, us_pass: int = RULES["usMonthlyPass"]
 
 
 def outcome(item: dict, reads: dict) -> dict:
-    """48-hour impressions and click rate: the Studio read first, then a value written in the ledger."""
+    """48-hour impressions and click rate: the Studio read first, then the first-day check's 48-hour reading, then a
+    value written in the ledger."""
     manual = item.get("outcome") or {}
     out = {"impressions48h": _num(manual.get("impressions48h")), "ctr48h": _num(manual.get("ctr48h")),
            "note": manual.get("note", "")}
     w = (((reads.get(item.get("channel")) or {}).get("videos") or {}).get(item.get("videoId") or "") or {})
     w = (w.get("windows") or {}).get("48h") or {}
+    first = (((reads.get(item.get("channel")) or {}).get("launch48h") or {}).get(item.get("videoId") or "") or {})
     if _num(w.get("impressions")) is not None:
         out.update(impressions48h=w["impressions"], ctr48h=_num(w.get("ctr")), source="Studio 48-hour read")
+    elif _num(first.get("impressions")) is not None:
+        out.update(impressions48h=first["impressions"], ctr48h=_num(first.get("ctr")),
+                   source=f"first-day check at {first['hours']:g} h")
     elif out["impressions48h"] is not None:
         out["source"] = "ledger"
     return out
+
+
+PICKS_ON = 100   # Suggested + Browse impressions by day 7 at which YouTube has clearly started showing a film itself
+
+
+def reach(item: dict, reads: dict) -> dict:
+    """Where a launched film's impressions came from (Ben, 9 Dec 2026: "search first, then the view quality we get from
+    search determines if it'll be suggested in future"). `search`: impressions from YouTube search and their click rate,
+    first 48 hours where read, else the first 7 days. `picks7d`: impressions YouTube chose to show by itself (Suggested +
+    Browse) in the first 7 days. The Studio read's `reachBySource` comes first; the ledger's `outcome.reach` fills gaps
+    for films read before Studio reads kept impressions by source."""
+    manual = (item.get("outcome") or {}).get("reach") or {}
+    v = ((reads.get(item.get("channel")) or {}).get("videos") or {}).get(item.get("videoId") or "") or {}
+    wins = v.get("windows") or {}
+    out: dict = {}
+    for label in ("48h", "7d"):
+        s = ((wins.get(label) or {}).get("reachBySource") or {}).get("search") or {}
+        if "search" not in out and _num(s.get("impressions")) is not None:
+            out["search"] = {"window": label, "impressions": _num(s["impressions"]), "ctr": _num(s.get("ctr"))}
+    week = (wins.get("7d") or {}).get("reachBySource") or {}
+    picks = [_num((week.get(k) or {}).get("impressions")) for k in ("suggested", "browse")]
+    if any(x is not None for x in picks):
+        out["picks7d"] = sum(x or 0 for x in picks)
+    m = manual.get("search") or {}
+    if "search" not in out and _num(m.get("impressions")) is not None:
+        out["search"] = {"window": m.get("window", "48h"), "impressions": _num(m["impressions"]), "ctr": _num(m.get("ctr"))}
+    if "picks7d" not in out and _num(manual.get("picks7d")) is not None:
+        out["picks7d"] = _num(manual["picks7d"])
+    if "picks7d" in out:
+        out["picked"] = "yes" if out["picks7d"] >= PICKS_ON else "a little" if out["picks7d"] > 0 else "no"
+    for label in ("7d", "48h"):
+        terms = (wins.get(label) or {}).get("searchTerms") or []
+        if terms:
+            out["searchTerms"] = {"window": label, "terms": [{"term": t.get("term", ""), "views": _num(t.get("views"))} for t in terms[:10]]}
+            break
+    # Where the film ranks for its title phrase (Ben, 9 Dec 2026): the latest dated check in the ledger.
+    ranks = [r for r in item.get("rankChecks") or [] if isinstance(r, dict) and r.get("phrase")]
+    if ranks:
+        last = sorted(ranks, key=lambda r: str(r.get("at", "")))[-1]
+        out["rank"] = {"at": last.get("at", ""), "phrase": last["phrase"], "position": _num(last.get("position")),
+                       "of": _num(last.get("of")) or 50}
+    if manual.get("note"):
+        out["note"] = manual["note"]
+    return out
+
+
+# YouTube Analytics traffic sources in plain words (insightTrafficSourceType).
+ROUTE_NAMES = {"RELATED_VIDEO": "Suggested", "SUBSCRIBER": "Browse", "YT_SEARCH": "Search", "EXT_URL": "External",
+               "NO_LINK_OTHER": "Direct", "PLAYLIST": "Playlists", "YT_CHANNEL": "Channel page", "END_SCREEN": "End screens",
+               "SHORTS": "Shorts", "NOTIFICATION": "Notifications", "YT_OTHER_PAGE": "Other YouTube"}
+
+
+def view_routes(films: list[dict]) -> dict | None:
+    """Where a film's views came from, from its widest API read (Ben, 9 Dec 2026: "Where are these views coming from
+    then"). Counts views by route, so a viewer who came from search shows even when Studio counted no click on a search
+    impression (Higgins Boat: 3 search views, 0 of 51 counted search impressions clicked)."""
+    best = None
+    for f in films:
+        if f.get("window") in ("7d", "48h") and (best is None or (f["window"] == "7d" and best["window"] != "7d")):
+            best = f
+    if not best:
+        return None
+    routes: dict = {}
+    for s in best.get("sources") or []:
+        n = _num(s.get("views"))
+        if n:
+            name = ROUTE_NAMES.get(s.get("insightTrafficSourceType", ""), "Other")
+            routes[name] = routes.get(name, 0) + n
+    if not routes:
+        return None
+    return {"window": best["window"], "routes": dict(sorted(routes.items(), key=lambda kv: -kv[1]))}
 
 
 def launch(impr, rules: dict) -> str | None:
@@ -201,6 +318,9 @@ def grade(item: dict, rules: dict, reads: dict, today: dt.date, airs: dict | Non
     aud, markets = audience(score.get("topMarkets"), score.get("usMonthly"), rules.get("usMonthlyPass", RULES["usMonthlyPass"]))
     if aud == "other" and v in ("pass", "amber"):
         v = "fail"   # a topic searched mostly outside English-speaking countries fails whatever its points
+    gap = rank_gap(score.get("gap"), rules)
+    if gap and not gap["ok"] and v in ("pass", "amber"):
+        v = "fail"   # page one for the title question has too few results we could beat (ww2 rule 2, Ben 9 Dec)
     air = item.get("air") or ""
     try:
         aired = bool(air) and dt.date.fromisoformat(air[:10]) <= today
@@ -221,10 +341,10 @@ def grade(item: dict, rules: dict, reads: dict, today: dt.date, airs: dict | Non
         "busyPerDay": _num((last or score).get("busyPerDay")), "busyRealPerDay": _num((last or score).get("busyRealPerDay")),
         "bigChannel": bool((last or score).get("bigChannel")),
         "busyFrom": f"lane check {last.get('at', '')}".strip() if last else f"score {score.get('at', '')}".strip(),
-        "topMarkets": score.get("topMarkets", ""), "audience": aud, "markets": markets,
+        "topMarkets": score.get("topMarkets", ""), "audience": aud, "markets": markets, "gap": gap,
         "basis": score.get("basis", ""), "note": item.get("note", ""),
         "points": pts, "total": total, "verdict": v, "expect": EXPECT.get(v, ""),
-        "outcome": res, "result": result, "prediction": prediction(v, result),
+        "outcome": res, "result": result, "prediction": prediction(v, result), "reach": reach(item, reads),
         "laneChecks": checks,
         **freshness(item, score, last, air, aired, today),
     }
@@ -288,11 +408,13 @@ def _so_far(item: dict, launched: list[dict]) -> str:
     vals = sorted(i["outcome"]["impressions48h"] for i in launched if i["verdict"] == item["verdict"]
                   and i["id"] != item["id"] and i["channel"] == item["channel"] and i["id"] not in TRIAL_LAUNCHES)
     if not vals:
-        return f"no estimate yet: no {item['verdict']} launch on this channel has a 48-hour read; a number once 3 do"
-    got = ", ".join(f"{v:,}" for v in vals)
+        return f"no guide yet: no {item['verdict']} launch on this channel has a 48-hour read; a firm number once 3 do"
+    # Ben, 8 Dec: "why no estimated [impressions]". Until 3 launches back a number, show what the earlier ones got as
+    # an early guide rather than nothing.
     one = len(vals) == 1
-    return (f"no estimate yet: {len(vals)} {item['verdict']} launch{'' if one else 'es'} on this channel "
-            f"{'has' if one else 'have'} a 48-hour read ({got} impressions); a number once 3 do")
+    guide = f"about {vals[0]:,}" if one else f"{vals[0]:,}–{vals[-1]:,}"
+    return (f"early guide: {guide} impressions in 48 h ({len(vals)} {item['verdict']} launch{'' if one else 'es'} "
+            f"on this channel so far); a firm number once 3 do")
 
 
 def add_estimates(items: list[dict]) -> None:
@@ -399,7 +521,17 @@ def build(root: pathlib.Path = ROOT, today: dt.date | None = None, airs: dict | 
                 "calibration": calibration([]), "note": "No scores recorded yet.", "published": published(root)}
     rules = {**RULES, **(ledger.get("rules") or {})}
     reads = {ch: _read(root / rel) or {} for ch, rel in studio_reads(root).items()}
+    for slug, vids in launch_reads(root).items():
+        reads.setdefault(slug, {})["launch48h"] = vids
     items = [grade(i, rules, reads, today, airs) for i in ledger.get("items") or [] if isinstance(i, dict)]
+    film_reads: dict = {}
+    for slug, rel in FILM_READS.items():
+        for f in (_read(root / rel) or {}).get("films") or []:
+            film_reads.setdefault((slug, f.get("id")), []).append(f)
+    for it in items:
+        routes = view_routes(film_reads.get((it["channel"], it.get("videoId")), []))
+        if routes:
+            it["reach"]["views"] = routes
     items.sort(key=lambda i: (i["air"] or "9999", i["id"]))
     add_estimates(items)
     pub = published(root)

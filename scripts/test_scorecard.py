@@ -190,7 +190,7 @@ class Build(unittest.TestCase):
         new = it("n", "pass", stage="upcoming")
         scorecard.add_estimates(two + [new])
         self.assertIsNone(new["estimate"])
-        self.assertIn("2 pass launches on this channel have a 48-hour read (1,000, 1,500 impressions)", new["expect"])
+        self.assertIn("early guide: 1,000–1,500 impressions in 48 h (2 pass launches on this channel so far)", new["expect"])
         three = two + [it("c", "pass", 2000, ch="xyz")]
         new = it("n", "pass", stage="upcoming")
         scorecard.add_estimates(three + [new])
@@ -220,7 +220,7 @@ class Build(unittest.TestCase):
         new = it("WW2:019", stage="upcoming")
         scorecard.add_estimates([it("WW2:001", 1561), it("WW2:005", 28), new])
         self.assertIsNone(new["estimate"])
-        self.assertIn("1 pass launch on this channel has a 48-hour read (28 impressions)", new["expect"])
+        self.assertIn("early guide: about 28 impressions in 48 h (1 pass launch on this channel so far)", new["expect"])
         new = it("WW2:019", stage="upcoming")
         scorecard.add_estimates([it("WW2:002", 1044), new])
         self.assertIn("no pass launch on this channel has a 48-hour read", new["expect"])
@@ -378,6 +378,98 @@ class Correlation(unittest.TestCase):
             return {"total": total, "outcome": {"views28d": views}}
         rows = [it(n, n * 10) for n in range(1, 6)] + [it(None, 500), it(6, None)]
         self.assertEqual(scorecard.score_against(rows, "views28d"), {"r": 1.0, "n": 5})
+
+
+class RankGap(unittest.TestCase):
+    """ww2 rule 2 (Ben, 9 Dec 2026): the title question's page one needs 3+ results a new channel can beat."""
+
+    def test_gap_fails_a_passing_topic_and_is_ignored_when_unrecorded(self):
+        self.assertIsNone(scorecard.rank_gap(None))
+        self.assertTrue(scorecard.rank_gap({"phrase": "how many higgins boats were built", "weak": 4})["ok"])
+        self.assertFalse(scorecard.rank_gap({"phrase": "st nazaire raid", "weak": 2})["ok"])
+        base = {"id": "WW2:099", "channel": "ww2", "title": "t", "phrase": "p",
+                "score": {"at": "2026-12-09", "searchMonthly": 20000, "competition": 40, "busyPerDay": 1, "topMarkets": "US 30%"}}
+        reads, today = {}, dt.date(2026, 12, 9)
+        self.assertEqual(scorecard.grade(base, scorecard.RULES, reads, today)["verdict"], "pass")
+        weak = {**base, "score": {**base["score"], "gap": {"phrase": "p", "weak": 2, "at": "2026-12-09"}}}
+        self.assertEqual(scorecard.grade(weak, scorecard.RULES, reads, today)["verdict"], "fail")
+        good = {**base, "score": {**base["score"], "gap": {"phrase": "p", "weak": 3, "at": "2026-12-09"}}}
+        self.assertEqual(scorecard.grade(good, scorecard.RULES, reads, today)["verdict"], "pass")
+
+
+class Reach(unittest.TestCase):
+    """Ben, 9 Dec 2026: search first, then does YouTube pick the film up by itself within a week."""
+
+    def test_first_day_check_fills_the_48_hour_read_after_studio_and_before_the_ledger(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = pathlib.Path(d)
+            (root / "05_Analytics/scorecard").mkdir(parents=True)
+            launch = root / "05_Analytics/owb/launch"
+            launch.mkdir(parents=True)
+            (root / scorecard.LEDGER).write_text(json.dumps({"updatedAt": "x", "items": [
+                {"id": "OWB:034", "channel": "owb", "film": "034", "title": "A", "air": "2026-12-06", "videoId": "pluto",
+                 "score": {"searchMonthly": 0, "competition": 47, "busyPerDay": 1}, "outcome": {"impressions48h": 7}},
+                {"id": "OWB:035", "channel": "owb", "film": "035", "title": "B", "air": "2026-12-06", "videoId": "early",
+                 "score": {"searchMonthly": 0, "competition": 47, "busyPerDay": 1}, "outcome": {"impressions48h": 3}},
+                {"id": "OWB:036", "channel": "owb", "film": "036", "title": "C", "air": "2026-12-06", "videoId": "both",
+                 "score": {"searchMonthly": 0, "competition": 47, "busyPerDay": 1}},
+            ]}))
+            (launch / "pluto.json").write_text(json.dumps({"id": "pluto", "readings": [
+                {"hours": 6, "impressions": 9, "ctr": 0}, {"hours": 48, "impressions": 60, "ctr": 0}]}))
+            (launch / "early.json").write_text(json.dumps({"id": "early", "readings": [{"hours": 6, "impressions": 9}]}))
+            (launch / "both.json").write_text(json.dumps({"id": "both", "readings": [{"hours": 47, "impressions": 20}]}))
+            (root / "05_Analytics/owb/studio_read.json").write_text(json.dumps(
+                {"videos": {"both": {"windows": {"48h": {"impressions": 25, "ctr": 4.0}}}}}))
+            data = scorecard.build(root, today=dt.date(2026, 12, 9))
+        by = {i["id"]: i["outcome"] for i in data["items"]}
+        self.assertEqual((by["OWB:034"]["impressions48h"], by["OWB:034"]["source"]), (60, "first-day check at 48 h"))
+        self.assertEqual((by["OWB:035"]["impressions48h"], by["OWB:035"]["source"]), (3, "ledger"),
+                         "a 6-hour reading is not a 48-hour read")
+        self.assertEqual((by["OWB:036"]["impressions48h"], by["OWB:036"]["source"]), (25, "Studio 48-hour read"))
+
+    def test_studio_read_comes_first_then_the_ledger_fills_gaps(self):
+        reads = {"ww2": {"videos": {"vid00000001": {"windows": {
+            "48h": {"reachBySource": {"search": {"impressions": 51, "ctr": 0}}},
+            "7d": {"reachBySource": {"suggested": {"impressions": 120, "ctr": 1.1}, "browse": {"impressions": 14, "ctr": 14.3}}}}}}}}
+        item = {"channel": "ww2", "videoId": "vid00000001",
+                "outcome": {"reach": {"search": {"window": "7d", "impressions": 9, "ctr": 5}, "picks7d": 3, "note": "old read"}}}
+        r = scorecard.reach(item, reads)
+        self.assertEqual(r["search"], {"window": "48h", "impressions": 51, "ctr": 0})
+        self.assertEqual(r["picks7d"], 134)
+        self.assertEqual(r["picked"], "yes")
+        self.assertEqual(r["note"], "old read")
+
+    def test_views_by_route_prefer_the_week_and_name_routes_plainly(self):
+        films = [{"window": "48h", "sources": [{"insightTrafficSourceType": "YT_SEARCH", "views": 3}]},
+                 {"window": "7d", "sources": [{"insightTrafficSourceType": "RELATED_VIDEO", "views": 29},
+                                              {"insightTrafficSourceType": "SUBSCRIBER", "views": 22},
+                                              {"insightTrafficSourceType": "NO_LINK_OTHER", "views": 0},
+                                              {"insightTrafficSourceType": "SOMETHING_NEW", "views": 1}]}]
+        r = scorecard.view_routes(films)
+        self.assertEqual(r["window"], "7d")
+        self.assertEqual(list(r["routes"].items()), [("Suggested", 29), ("Browse", 22), ("Other", 1)])
+        self.assertEqual(scorecard.view_routes([films[0]])["routes"], {"Search": 3})
+        self.assertIsNone(scorecard.view_routes([]))
+
+    def test_rank_and_search_terms(self):
+        reads = {"ww2": {"videos": {"vid00000002": {"windows": {
+            "48h": {"searchTerms": [{"term": "higgins boat d day", "views": 2}]},
+            "7d": {"searchTerms": [{"term": "higgins boat", "views": 3}, {"term": "lcvp", "views": None}]}}}}}}
+        item = {"channel": "ww2", "videoId": "vid00000002", "rankChecks": [
+            {"at": "2026-12-09", "phrase": "higgins boat", "position": None, "of": 50},
+            {"at": "2026-12-12", "phrase": "higgins boat", "position": 31, "of": 50}]}
+        r = scorecard.reach(item, reads)
+        self.assertEqual(r["searchTerms"]["window"], "7d")
+        self.assertEqual(r["searchTerms"]["terms"][1], {"term": "lcvp", "views": None})
+        self.assertEqual(r["rank"], {"at": "2026-12-12", "phrase": "higgins boat", "position": 31, "of": 50})
+
+    def test_ledger_only_and_thresholds(self):
+        item = {"channel": "ww2", "videoId": "", "outcome": {"reach": {"search": {"window": "7d", "impressions": 17, "ctr": 0}, "picks7d": 32}}}
+        r = scorecard.reach(item, {})
+        self.assertEqual(r["search"]["window"], "7d")
+        self.assertEqual(r["picked"], "a little")
+        self.assertEqual(scorecard.reach({"outcome": {"reach": {"picks7d": 0}}}, {})["picked"], "no")
+        self.assertEqual(scorecard.reach({}, {}), {})
 
 
 if __name__ == "__main__":

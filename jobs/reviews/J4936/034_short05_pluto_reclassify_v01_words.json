@@ -1,0 +1,609 @@
+{
+  "short": "034_short05_pluto_reclassify_v01",
+  "job": "J4936",
+  "parent_job": "J4931",
+  "film": "OWB:034",
+  "exact_long_title_records": "Why Does Pluto Have a Heart? (And Why It Has Zero Craters)",
+  "exact_long_video_id": "jaAIgi5WuSM",
+  "proposed_one_question_title": "Why Did Astronomers Reclassify Pluto?",
+  "audio_perception_claimed": false,
+  "moving_video_perception_claimed": false,
+  "vo_master": "pluto_frozen_heart_vo_v03.wav",
+  "vo_master_sha256": "2be8030b6c42b673530351014c71bca1a6c31a10af9746539bb2a1ce7dcf7685",
+  "stt_sha256": "af85f3b6fbcb4c0f549f19f0c526fed18f9454bdb9cfa27958ff5a2770d75df7",
+  "windows": [
+    [
+      "S1",
+      249.54,
+      251.94
+    ],
+    [
+      "S2",
+      283.32,
+      303.9
+    ]
+  ],
+  "lead_s": 0.04,
+  "join_s": 0.02,
+  "tail_pad_s": 0.627,
+  "frames": 710,
+  "duration_s": 23.667,
+  "first_word_alignment_s": 0.12,
+  "first_word_acoustic_onset_s": 0.07,
+  "last_word_end_s": 22.94,
+  "loop_tail_from_last_word_s": 0.727,
+  "named_subject": {
+    "word": "Pluto",
+    "onset_s": 1.88,
+    "end_s": 2.36,
+    "limit_s": 2.5,
+    "pass": true
+  },
+  "e1_surprise": {
+    "word": "reclassify",
+    "onset_s": 1.14,
+    "end_s": 1.78,
+    "onset_limit_s": 1.5,
+    "onset_pass": true,
+    "end_pass": false,
+    "note": "Passes at word onset <=1.5 s under J4117 convention; NOT an end-time pass (end 1.780 s > 1.5 s)."
+  },
+  "sentence_1_gaps": [
+    {
+      "after": "Why",
+      "before": "did",
+      "gap_s": 0.06,
+      "out_start_s": 0.28,
+      "out_end_s": 0.34
+    },
+    {
+      "after": "did",
+      "before": "astronomers",
+      "gap_s": 0.06,
+      "out_start_s": 0.44,
+      "out_end_s": 0.5
+    },
+    {
+      "after": "astronomers",
+      "before": "reclassify",
+      "gap_s": 0.04,
+      "out_start_s": 1.1,
+      "out_end_s": 1.14
+    },
+    {
+      "after": "reclassify",
+      "before": "Pluto",
+      "gap_s": 0.1,
+      "out_start_s": 1.78,
+      "out_end_s": 1.88
+    }
+  ],
+  "sentence_1_max_gap_s": 0.1,
+  "first_bridge_breath_alignment_s": 0.22,
+  "window_4_to_8s_max_gap": {
+    "after": "Belt,",
+    "before": "a",
+    "gap_s": 0.42,
+    "out_start_s": 5.38,
+    "out_end_s": 5.8
+  },
+  "payoff_70pct_threshold_s": 16.567,
+  "real_answer_markers": {
+    "reclassified_s": 17.12,
+    "reclassified_pct": 72.3,
+    "dwarf_planet_s": 18.74,
+    "dwarf_planet_pct": 79.2,
+    "because_clause_s": 20.04,
+    "because_clause_pct": 84.7,
+    "pass_after_70pct": true
+  },
+  "token_count": 51,
+  "spoken_word_count": 53,
+  "spoken_word_count_hyphen_split": 54,
+  "word_count_note": "Alignment/script derived (53 spoken, 54 hyphen-split, 51 tokens); matches J4936 precedent (do not pad). Final stem Scribe/caption check runs at build.",
+  "verbatim_text": "Why did astronomers reclassify Pluto? after astronomers found similar worlds in the Kuiper Belt, a disk-like zone beyond Neptune from 30 to 50 astronomical units from the Sun, formed 4.5 billion years ago, the International Astronomical Union reclassified Pluto as a dwarf planet because other objects might cross its orbital path.",
+  "loop_wording": "...because other objects might cross its orbital path. -> Why did astronomers reclassify Pluto?",
+  "splice_envelopes": [
+    {
+      "slice": "S1",
+      "in_edge": {
+        "source_s": 249.54,
+        "pre_40_to_20ms_dbfs": -82.97,
+        "pre_20_to_0ms_dbfs": -78.95,
+        "post_0_to_20ms_dbfs": -77.7,
+        "post_20_to_40ms_dbfs": -33.85
+      },
+      "out_edge": {
+        "source_s": 251.94,
+        "pre_40_to_20ms_dbfs": -32.6,
+        "pre_20_to_0ms_dbfs": -45.88,
+        "post_0_to_20ms_dbfs": -56.19,
+        "post_20_to_40ms_dbfs": -62.97
+      },
+      "output_start_s": 0.04,
+      "output_end_s": 2.44
+    },
+    {
+      "slice": "S2",
+      "in_edge": {
+        "source_s": 283.32,
+        "pre_40_to_20ms_dbfs": -81.72,
+        "pre_20_to_0ms_dbfs": -79.96,
+        "post_0_to_20ms_dbfs": -56.55,
+        "post_20_to_40ms_dbfs": -37.53
+      },
+      "out_edge": {
+        "source_s": 303.9,
+        "pre_40_to_20ms_dbfs": -77.79,
+        "pre_20_to_0ms_dbfs": -86.17,
+        "post_0_to_20ms_dbfs": -90.15,
+        "post_20_to_40ms_dbfs": -92.46
+      },
+      "output_start_s": 2.46,
+      "output_end_s": 23.04
+    }
+  ],
+  "stem_vo_path": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/034_Why-Plutos-Frozen-Heart-Has-Zero-Craters/10_Shorts/short05_pluto_reclassify/06_Final-Exports/034_short05_pluto_reclassify_v01_stem_vo.wav",
+  "stem_vo_sha256": "259ecfd7515367ac6812d140195d0cbf36082fa925fd4dd226358559461353fb",
+  "words": [
+    {
+      "word": "Why",
+      "start": 0.12,
+      "end": 0.28,
+      "slice": "S1",
+      "source_word_index": 477,
+      "source_start": 249.62,
+      "source_end": 249.78
+    },
+    {
+      "word": "did",
+      "start": 0.34,
+      "end": 0.44,
+      "slice": "S1",
+      "source_word_index": 478,
+      "source_start": 249.84,
+      "source_end": 249.94
+    },
+    {
+      "word": "astronomers",
+      "start": 0.5,
+      "end": 1.1,
+      "slice": "S1",
+      "source_word_index": 479,
+      "source_start": 250.0,
+      "source_end": 250.6
+    },
+    {
+      "word": "reclassify",
+      "start": 1.14,
+      "end": 1.78,
+      "slice": "S1",
+      "source_word_index": 480,
+      "source_start": 250.64,
+      "source_end": 251.28
+    },
+    {
+      "word": "Pluto",
+      "start": 1.88,
+      "end": 2.36,
+      "slice": "S1",
+      "source_word_index": 481,
+      "source_start": 251.38,
+      "source_end": 251.86
+    },
+    {
+      "word": "after",
+      "start": 2.58,
+      "end": 2.76,
+      "slice": "S2",
+      "source_word_index": 541,
+      "source_start": 283.44,
+      "source_end": 283.62
+    },
+    {
+      "word": "astronomers",
+      "start": 2.8,
+      "end": 3.3,
+      "slice": "S2",
+      "source_word_index": 542,
+      "source_start": 283.66,
+      "source_end": 284.16
+    },
+    {
+      "word": "found",
+      "start": 3.4,
+      "end": 3.56,
+      "slice": "S2",
+      "source_word_index": 543,
+      "source_start": 284.26,
+      "source_end": 284.42
+    },
+    {
+      "word": "similar",
+      "start": 3.72,
+      "end": 3.98,
+      "slice": "S2",
+      "source_word_index": 544,
+      "source_start": 284.58,
+      "source_end": 284.84
+    },
+    {
+      "word": "worlds",
+      "start": 4.06,
+      "end": 4.42,
+      "slice": "S2",
+      "source_word_index": 545,
+      "source_start": 284.92,
+      "source_end": 285.28
+    },
+    {
+      "word": "in",
+      "start": 4.48,
+      "end": 4.54,
+      "slice": "S2",
+      "source_word_index": 546,
+      "source_start": 285.34,
+      "source_end": 285.4
+    },
+    {
+      "word": "the",
+      "start": 4.58,
+      "end": 4.66,
+      "slice": "S2",
+      "source_word_index": 547,
+      "source_start": 285.44,
+      "source_end": 285.52
+    },
+    {
+      "word": "Kuiper",
+      "start": 4.7,
+      "end": 4.98,
+      "slice": "S2",
+      "source_word_index": 548,
+      "source_start": 285.56,
+      "source_end": 285.84
+    },
+    {
+      "word": "Belt,",
+      "start": 5.04,
+      "end": 5.38,
+      "slice": "S2",
+      "source_word_index": 549,
+      "source_start": 285.9,
+      "source_end": 286.24
+    },
+    {
+      "word": "a",
+      "start": 5.8,
+      "end": 5.9,
+      "slice": "S2",
+      "source_word_index": 550,
+      "source_start": 286.66,
+      "source_end": 286.76
+    },
+    {
+      "word": "disk-like",
+      "start": 5.94,
+      "end": 6.44,
+      "slice": "S2",
+      "source_word_index": 551,
+      "source_start": 286.8,
+      "source_end": 287.3
+    },
+    {
+      "word": "zone",
+      "start": 6.54,
+      "end": 6.84,
+      "slice": "S2",
+      "source_word_index": 552,
+      "source_start": 287.4,
+      "source_end": 287.7
+    },
+    {
+      "word": "beyond",
+      "start": 6.92,
+      "end": 7.16,
+      "slice": "S2",
+      "source_word_index": 553,
+      "source_start": 287.78,
+      "source_end": 288.02
+    },
+    {
+      "word": "Neptune",
+      "start": 7.2,
+      "end": 7.68,
+      "slice": "S2",
+      "source_word_index": 554,
+      "source_start": 288.06,
+      "source_end": 288.54
+    },
+    {
+      "word": "from",
+      "start": 7.78,
+      "end": 8.02,
+      "slice": "S2",
+      "source_word_index": 555,
+      "source_start": 288.64,
+      "source_end": 288.88
+    },
+    {
+      "word": "30",
+      "start": 8.08,
+      "end": 8.58,
+      "slice": "S2",
+      "source_word_index": 556,
+      "source_start": 288.94,
+      "source_end": 289.44
+    },
+    {
+      "word": "to",
+      "start": 8.62,
+      "end": 8.68,
+      "slice": "S2",
+      "source_word_index": 557,
+      "source_start": 289.48,
+      "source_end": 289.54
+    },
+    {
+      "word": "50",
+      "start": 9.02,
+      "end": 9.18,
+      "slice": "S2",
+      "source_word_index": 558,
+      "source_start": 289.88,
+      "source_end": 290.04
+    },
+    {
+      "word": "astronomical",
+      "start": 9.3,
+      "end": 9.9,
+      "slice": "S2",
+      "source_word_index": 559,
+      "source_start": 290.16,
+      "source_end": 290.76
+    },
+    {
+      "word": "units",
+      "start": 10.02,
+      "end": 10.3,
+      "slice": "S2",
+      "source_word_index": 560,
+      "source_start": 290.88,
+      "source_end": 291.16
+    },
+    {
+      "word": "from",
+      "start": 10.32,
+      "end": 10.44,
+      "slice": "S2",
+      "source_word_index": 561,
+      "source_start": 291.18,
+      "source_end": 291.3
+    },
+    {
+      "word": "the",
+      "start": 10.48,
+      "end": 10.56,
+      "slice": "S2",
+      "source_word_index": 562,
+      "source_start": 291.34,
+      "source_end": 291.42
+    },
+    {
+      "word": "Sun,",
+      "start": 10.6,
+      "end": 10.88,
+      "slice": "S2",
+      "source_word_index": 563,
+      "source_start": 291.46,
+      "source_end": 291.74
+    },
+    {
+      "word": "formed",
+      "start": 11.38,
+      "end": 11.64,
+      "slice": "S2",
+      "source_word_index": 564,
+      "source_start": 292.24,
+      "source_end": 292.5
+    },
+    {
+      "word": "4.5",
+      "start": 11.98,
+      "end": 12.78,
+      "slice": "S2",
+      "source_word_index": 565,
+      "source_start": 292.84,
+      "source_end": 293.64
+    },
+    {
+      "word": "billion",
+      "start": 13.0,
+      "end": 13.38,
+      "slice": "S2",
+      "source_word_index": 566,
+      "source_start": 293.86,
+      "source_end": 294.24
+    },
+    {
+      "word": "years",
+      "start": 13.48,
+      "end": 13.68,
+      "slice": "S2",
+      "source_word_index": 567,
+      "source_start": 294.34,
+      "source_end": 294.54
+    },
+    {
+      "word": "ago,",
+      "start": 13.74,
+      "end": 14.02,
+      "slice": "S2",
+      "source_word_index": 568,
+      "source_start": 294.6,
+      "source_end": 294.88
+    },
+    {
+      "word": "the",
+      "start": 14.62,
+      "end": 14.74,
+      "slice": "S2",
+      "source_word_index": 569,
+      "source_start": 295.48,
+      "source_end": 295.6
+    },
+    {
+      "word": "International",
+      "start": 14.82,
+      "end": 15.46,
+      "slice": "S2",
+      "source_word_index": 570,
+      "source_start": 295.68,
+      "source_end": 296.32
+    },
+    {
+      "word": "Astronomical",
+      "start": 15.6,
+      "end": 16.22,
+      "slice": "S2",
+      "source_word_index": 571,
+      "source_start": 296.46,
+      "source_end": 297.08
+    },
+    {
+      "word": "Union",
+      "start": 16.38,
+      "end": 16.72,
+      "slice": "S2",
+      "source_word_index": 572,
+      "source_start": 297.24,
+      "source_end": 297.58
+    },
+    {
+      "word": "reclassified",
+      "start": 17.12,
+      "end": 17.84,
+      "slice": "S2",
+      "source_word_index": 573,
+      "source_start": 297.98,
+      "source_end": 298.7
+    },
+    {
+      "word": "Pluto",
+      "start": 17.94,
+      "end": 18.44,
+      "slice": "S2",
+      "source_word_index": 574,
+      "source_start": 298.8,
+      "source_end": 299.3
+    },
+    {
+      "word": "as",
+      "start": 18.48,
+      "end": 18.56,
+      "slice": "S2",
+      "source_word_index": 575,
+      "source_start": 299.34,
+      "source_end": 299.42
+    },
+    {
+      "word": "a",
+      "start": 18.6,
+      "end": 18.7,
+      "slice": "S2",
+      "source_word_index": 576,
+      "source_start": 299.46,
+      "source_end": 299.56
+    },
+    {
+      "word": "dwarf",
+      "start": 18.74,
+      "end": 19.1,
+      "slice": "S2",
+      "source_word_index": 577,
+      "source_start": 299.6,
+      "source_end": 299.96
+    },
+    {
+      "word": "planet",
+      "start": 19.18,
+      "end": 19.66,
+      "slice": "S2",
+      "source_word_index": 578,
+      "source_start": 300.04,
+      "source_end": 300.52
+    },
+    {
+      "word": "because",
+      "start": 20.04,
+      "end": 20.36,
+      "slice": "S2",
+      "source_word_index": 579,
+      "source_start": 300.9,
+      "source_end": 301.22
+    },
+    {
+      "word": "other",
+      "start": 20.44,
+      "end": 20.64,
+      "slice": "S2",
+      "source_word_index": 580,
+      "source_start": 301.3,
+      "source_end": 301.5
+    },
+    {
+      "word": "objects",
+      "start": 20.7,
+      "end": 21.08,
+      "slice": "S2",
+      "source_word_index": 581,
+      "source_start": 301.56,
+      "source_end": 301.94
+    },
+    {
+      "word": "might",
+      "start": 21.26,
+      "end": 21.44,
+      "slice": "S2",
+      "source_word_index": 582,
+      "source_start": 302.12,
+      "source_end": 302.3
+    },
+    {
+      "word": "cross",
+      "start": 21.54,
+      "end": 21.8,
+      "slice": "S2",
+      "source_word_index": 583,
+      "source_start": 302.4,
+      "source_end": 302.66
+    },
+    {
+      "word": "its",
+      "start": 21.86,
+      "end": 22.06,
+      "slice": "S2",
+      "source_word_index": 584,
+      "source_start": 302.72,
+      "source_end": 302.92
+    },
+    {
+      "word": "orbital",
+      "start": 22.12,
+      "end": 22.44,
+      "slice": "S2",
+      "source_word_index": 585,
+      "source_start": 302.98,
+      "source_end": 303.3
+    },
+    {
+      "word": "path.",
+      "start": 22.54,
+      "end": 22.94,
+      "slice": "S2",
+      "source_word_index": 586,
+      "source_start": 303.4,
+      "source_end": 303.8
+    }
+  ]
+}

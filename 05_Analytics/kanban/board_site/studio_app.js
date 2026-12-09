@@ -2623,6 +2623,7 @@
     const p = it.points || {};
     const why = [];
     if (it.audience === "other") why.push("searched mostly outside English-speaking countries");
+    if (it.gap && !it.gap.ok) why.push(`page one for '${it.gap.phrase}' has only ${it.gap.weak} results a new channel can beat (needs ${it.gap.need}): pick a question with a weaker page one`);
     if (p.search === 1) why.push("search a little low: try a better-searched name");
     if (p.search === 0) why.push("too few searches: needs a better-searched name or another topic");
     if (p.competition === 1) why.push("competition a little high: a narrower angle");
@@ -2662,7 +2663,38 @@
     } else if (it.expect) {
       result = `<div class="mkt-stats"><span>Expect: <b>${esc(it.expect)}</b></span></div>`;
     }
-    const extra = [it.topMarkets ? `Top markets: ${it.topMarkets}` : "", it.basis || "", it.note || ""].filter(Boolean).join(" · ");
+    // Each fact once (Ben, 8 Dec: "Seems to repeated text"): the gates above already show search, competition and
+    // audience, so top markets are added only when the basis does not already name them, and never as "none".
+    const markets = it.topMarkets && !/^none$/i.test(it.topMarkets) && !/top markets/i.test(it.basis || "") ? `Top markets: ${it.topMarkets}` : "";
+    const extra = [markets, it.basis || "", it.note || ""].filter(Boolean).join(" · ");
+    // Ben, 9 Dec: "search first, then the view quality we get from search determines if it'll be suggested". Two
+    // checks per launched film: did searchers click, and did YouTube start showing it by itself within a week?
+    const rc = it.reach || {};
+    const reachBits = [];
+    if (it.aired && rc.search) {
+      const ctr = rc.search.ctr != null ? `${rc.search.ctr}% clicked` : "click rate not read";
+      reachBits.push(`<span>Search impressions Studio counted, first ${rc.search.window === "7d" ? "7 days" : "48 h"}: <b>${esc(fmtCompact(rc.search.impressions))}</b>, <b>${esc(ctr)}</b></span>`);
+    }
+    if (it.aired && rc.picks7d != null) {
+      const pc = rc.picked === "yes" ? "green" : rc.picked === "a little" ? "amber" : "red";
+      reachBits.push(`<span>Suggested + Browse by day 7: <b>${esc(fmtCompact(rc.picks7d))}</b> shown <span class="tag ${pc}">${esc(rc.picked === "yes" ? "Picked up" : rc.picked === "a little" ? "A little" : "Not picked up")}</span></span>`);
+    } else if (it.aired && it.air) {
+      const day7 = new Date(new Date(it.air.slice(0, 10) + "T12:00:00Z").getTime() + 7 * 864e5);
+      if (day7 > now) reachBits.push(`<span>Suggested + Browse: read on day 7 (${esc(scoreDate(day7.toISOString().slice(0, 10)))})</span>`);
+    }
+    if (it.aired && rc.views && rc.views.routes) {
+      const parts = Object.entries(rc.views.routes).map(([k, n]) => `${k} ${fmtCompact(n)}`).join(" · ");
+      reachBits.push(`<span>Views by route, first ${rc.views.window === "7d" ? "7 days" : "48 h"}: <b>${esc(parts)}</b></span>`);
+    }
+    if (it.aired && rc.rank) {
+      const where = rc.rank.position != null ? `#${rc.rank.position}` : `not in the top ${rc.rank.of || 50}`;
+      reachBits.push(`<span>Rank for '${esc(rc.rank.phrase)}' (${esc(scoreDate(rc.rank.at))}): <b>${esc(where)}</b></span>`);
+    }
+    if (it.aired && rc.searchTerms && (rc.searchTerms.terms || []).length) {
+      const terms = rc.searchTerms.terms.slice(0, 5).map(t => t.views != null ? `${t.term} (${fmtCompact(t.views)})` : t.term).join(", ");
+      reachBits.push(`<span>Searches that found it: <b>${esc(terms)}</b></span>`);
+    }
+    const reachLine = reachBits.length ? `<div class="mkt-stats score-reach">${reachBits.join("")}</div>` : "";
     // Ben, 30 Nov: "time stamp these and check them regularly, definitely before launch".
     const below = it.stage === "upcoming" && it.total != null && it.total < scoreBar(it)
       ? `<span class="tag red">Below the bar (needs ${esc(scoreBar(it))}/6): not going out unless a better name gets it there</span>` : "";
@@ -2680,10 +2712,12 @@
         ${scoreGate("Competition", it.competition != null ? it.competition : "?", p.competition)}
         ${scoreGate("Busy", busy, p.busy)}
         ${it.audience === "english" ? scoreGate("Audience", "English", 2) : it.audience === "other" ? scoreGate("Audience", `not English (${(it.markets || []).join(", ")})`, 0) : ""}
+        ${it.gap ? scoreGate("Can rank", `${it.gap.weak} beatable on page one`, it.gap.ok ? 2 : 0) : ""}
       </div>
       ${scoreFresh(it, now)}
       ${scoreFix(it)}
       ${result}
+      ${reachLine}
       ${extra ? `<p class="meta score-basis">${esc(extra)}</p>` : ""}
     </article>`;
   }
