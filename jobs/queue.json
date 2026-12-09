@@ -489509,16 +489509,21 @@
           "at": "2026-12-09T19:52Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Reloaded jaAIgi5WuSM in Studio CDP 9223: live end screen has Subscribe (Orbit With Ben, 10:25:28-10:46:28) + Video (Uranus Facts: Why This Planet Has 21-Year Winters, showing private warning); title/description/T044 untouched"
+        },
+        {
+          "at": "2026-12-09T19:54Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Switched ONLY the end-screen video element on jaAIgi5WuSM from VIDEO_TYPE_FIXED (Uranus Facts: Why This Planet Has 21-Year Winters / oASsmqZfWU4) to VIDEO_TYPE_BEST_FOR_VIEWER (Best for viewer), saved, reloaded Studio, and verified persisted state (Subscribe: Orbit With Ben + Video: Best for viewer; timing 10:25:28/10:26:28-10:46:28 and layout unchanged; title, 4601-char description, Public visibility, and running T044 A/B test untouched)"
         }
       ],
-      "remaining_action": "Switching only the end-screen video element from private Uranus (oASsmqZfWU4) to Best for viewer",
+      "remaining_action": "Recording before/after evidence, updating 034 status.json, posting thread report, and finishing J5265",
       "due": "2026-12-10T12:00:00Z",
       "kind": "studio",
       "plain": "Fixing the Pluto film's end screen, which points to a video that isn't out yet",
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-09T19:52Z",
+        "at": "2026-12-09T19:54Z",
         "by": "gemini",
         "plan": [
           "Read live Pluto end screen in Studio",
@@ -489526,7 +489531,7 @@
           "Reload and verify saved end screen",
           "Record before and after and post report"
         ],
-        "note": "Reloaded jaAIgi5WuSM in Studio CDP 9223: live end screen has Subscribe (Orbit With Ben, 10:25:28-10:46:28) + Video (Uran"
+        "note": "Switched ONLY the end-screen video element on jaAIgi5WuSM from VIDEO_TYPE_FIXED (Uranus Facts: Why This Planet Has 21-Ye"
       },
       "taskKeys": [
         "OWB:034"
