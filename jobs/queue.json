@@ -486190,19 +486190,35 @@
           "at": "2026-12-09T00:44Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-09T00:45Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J5228; verified J5217 Chief decision and THUMB_LEDGER rows T039, T037, T025."
         }
       ],
-      "remaining_action": "OWB: arm Round-1 thumbnail tests with the PASSed v02 Bs on ziKBPJ6FY0U, m09jUdwC5hk and Yk1tLh23rko",
+      "remaining_action": "Verify v02 file paths/sha256 and reload Studio pages on CDP 9223",
       "due": "2026-12-11T18:00:00Z",
       "kind": "studio",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-09T00:44Z",
+        "of": 5,
+        "at": "2026-12-09T00:45Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify v02 hashes and Studio pre-checks",
+          "Arm ziKBPJ6FY0U thumbnail test",
+          "Arm m09jUdwC5hk thumbnail test",
+          "Arm Yk1tLh23rko thumbnail test",
+          "Record ledger, PR and 14d readback"
+        ],
+        "note": "Claimed J5228; verified J5217 Chief decision and THUMB_LEDGER rows T039, T037, T025."
+      },
+      "taskKeys": [
+        "OWB:004",
+        "OWB:005",
+        "OWB:007"
+      ]
     }
   ],
   "focus": [
