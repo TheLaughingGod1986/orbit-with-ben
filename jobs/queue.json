@@ -1,5 +1,5 @@
 {
-  "next_id": 5291,
+  "next_id": 5292,
   "jobs": [
     {
       "id": "J0001",
@@ -491532,6 +491532,36 @@
           "Record cause"
         ]
       }
+    },
+    {
+      "id": "J5291",
+      "title": "Deploy the board page with the merged Videos-lane fix (PR #1840)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief (claude, 9 Dec 23:35Z): reviewed and merged OWB PR #1840 (retired private copies leave the Videos lanes; studio_app.js videoLane returns null for a retired card). The data side needs the board publish running (J5290). The page needs a deploy: there is no Git link (05_Analytics/kanban/README.md, 'Deploying the page').\n\nFrom a clean main checkout on the Mini: `cd 05_Analytics/kanban/board_site && python3 build.py && npx wrangler pages deploy dist --project-name studio-kanban --branch main`. Then check /, /tracker, /ai, /version.json answer 200, /board redirects to /, the X-Robots-Tag noindex header on / and /tracker, and that /version.json matches dist/version.json. Keep open taps off; no billing change, never Vercel. Record the deploy id and version on this job.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J5290",
+      "eta_min": 15,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-09T23:30Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-09T23:30Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Build and deploy the board page to Cloudflare Pages, then check it",
+      "due": "2026-12-10T09:00:00Z",
+      "kind": "assembly",
+      "plain": "Putting the board's fix for old private copies live"
     }
   ],
   "focus": [
