@@ -434217,9 +434217,14 @@
           "at": "2026-12-09T17:47Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-09T17:48Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J4640; PR #1012 and PR #1013 (v04 approval) merged on main; P1:02b and P2:03a already delivered (48 cr)"
         }
       ],
-      "remaining_action": "Run P1:01a and P1:01b (10 cr) with v04 pilot approval, archive 4-row manifest and 0.5s sheets for J4641",
+      "remaining_action": "Verifying v04 runner approval, shared Flow accounting, and existing P1:02b/P2:03a receipts before running P1:01a and P1:01b",
       "due": "2026-12-05T18:00:00Z",
       "kind": "video",
       "plain": "Make four anesthesia test scenes",
@@ -434228,11 +434233,17 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-09T17:47Z",
+        "of": 5,
+        "at": "2026-12-09T17:48Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify v04 approval, Flow lock & accounting",
+          "Run P1:01a & P1:01b via hybrid_runner_v02",
+          "Build 0.5s sheets & complete pilot manifest",
+          "Commit pilot records & status via clean worktree PR",
+          "Verify CI, post desk/thread reports & release J4641"
+        ],
+        "note": "Claimed J4640; PR #1012 and PR #1013 (v04 approval) merged on main; P1:02b and P2:03a already delivered (48 cr)"
       }
     },
     {
