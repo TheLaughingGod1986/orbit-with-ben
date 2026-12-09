@@ -1,5 +1,5 @@
 {
-  "next_id": 5242,
+  "next_id": 5243,
   "jobs": [
     {
       "id": "J0001",
@@ -436119,6 +436119,11 @@
           "at": "2026-12-07T10:45Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-09T08:00:00Z"
+        },
+        {
+          "at": "2026-12-09T10:47Z",
+          "by": "relay",
+          "what": "condition verification queued: J5242"
         }
       ],
       "remaining_action": "Complete reviewed reader cleanup, then verify compatibility before accounting correction",
@@ -436144,10 +436149,11 @@
       "hold": {
         "type": "input",
         "condition": "J4983 NAS sweep of stale HOS 009/010 Flow reader copies unfinished: 14 of 37 folders moved, 24 left, resumes 8 Dec 01:00Z window and needs 9 Dec window too. Latest stdin inventory 2026-12-07T06:13Z (J4983) REFUSES require_compatible with 206 blockers (95 incompatible consumers, 59 incompatible implementations, 52 unresolved), plus 2 new folders not in roots.json (J4989-hos, J4997-review). J4981 ruling and J4987/J4988 consumer repair+review are done. Needs: J4983 done, a fresh compatible inventory with 0 blockers, then original guarded-apply approvals (J4658 review, HOS PR 908 merged) re-checked. Account e29594f7 and spend 86205435 unchanged.",
-        "check_at": "2026-12-09T08:00:00Z",
+        "check_at": "2026-12-09T11:47:00+00:00",
         "last_recheck": "J5058",
         "checked_at": "2026-12-07T10:45:51+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5242"
       }
     },
     {
@@ -487405,6 +487411,38 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J5242",
+      "title": "Verify condition for J4659",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4659: J4983 NAS sweep of stale HOS 009/010 Flow reader copies unfinished: 14 of 37 folders moved, 24 left, resumes 8 Dec 01:00Z window and needs 9 Dec window too. Latest stdin inventory 2026-12-07T06:13Z (J4983) REFUSES require_compatible with 206 blockers (95 incompatible consumers, 59 incompatible implementations, 52 unresolved), plus 2 new folders not in roots.json (J4989-hos, J4997-review). J4981 ruling and J4987/J4988 consumer repair+review are done. Needs: J4983 done, a fresh compatible inventory with 0 blockers, then original guarded-apply approvals (J4658 review, HOS PR 908 merged) re-checked. Account e29594f7 and spend 86205435 unchanged.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4659 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-09T10:47Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-09T10:47Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Complete reviewed reader cleanup, then verify compatibility before accounting correction",
+      "kind": "review",
+      "recheck_of": "J4659",
+      "mini_only": true,
+      "due": "2026-12-05T12:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
