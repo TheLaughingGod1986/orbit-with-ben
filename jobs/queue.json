@@ -434536,9 +434536,14 @@
           "at": "2026-12-09T19:50Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: J5262 released the 63 rows, but the reviewed runner (hybrid_runner_v02.py at 3c7fe6ac) still refuses phase=remaining. It needs (1) a merged runner approval with phases [pilot, remaining] (J5253 v04 is pilot-only and lists this hold), and (2) a kind=pilot PASS approval file whose four rows carry status KEEP, the exact sha256, motion_input=true and used_window_reviewed=true (runner lines 509-518). J4641 recorded motion_input false (stills only) and the ruling keeps motion with J4643, so I can't write true. Options for Chief: (a) a motion-capable non-maker review of the four pilots (not gemini, the maker) writes the pilot approval honestly, then a v05 runner approval adds remaining; or (b) Chief rules a runner change so a Chief KEEP with motion carried to J4643 passes, then independent re-review and a merged v05 approval. 0 Create clicks, 0 credits, GBP 0. Batches can start the same day the gates are merged."
+        },
+        {
+          "at": "2026-12-09T20:06Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-09T23:00:00Z"
         }
       ],
-      "remaining_action": "Chief: clear the runner's remaining-phase gates (motion_input pilot approval + runner approval with remaining)",
+      "remaining_action": "Wait for J5267 (v05 remaining runner + J5262 pilot approval) and J5269 (63 remaining start frames references approval) merged on HOS origin/main, then reopen J4642",
       "due": "2026-12-11T18:00:00Z",
       "kind": "video",
       "plain": "Make the remaining anesthesia scenes",
@@ -434556,7 +434561,12 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling (gemini, 9 Dec 2026, Option B + parallel free start frames): J4642 stays held until BOTH Track 1 (J5266 minimal hybrid_runner_v02 capability-waiver + J5262_PILOT_APPROVAL_v01.json PR -> J5267 independent non-author audit/merge + v05 kind=runner PASS approval with phases=[pilot, remaining]) AND Track 2 (J5268 63 remaining 0-cr Nano Banana 2.1 start frames + START_REFERENCES_REMAINING_v01.json -> J5269 independent non-producer still review + merged kind=references PASS approval for clean remaining rows) are merged on HOS origin/main. Never fabricate motion_input=true; 828-cr cap / floor 0 / £0 cash unchanged.",
+        "check_at": "2026-12-09T23:00:00Z"
+      }
     },
     {
       "id": "J4643",
