@@ -488027,13 +488027,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-09T15:25Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-09T15:22Z",
-      "result": "Waiting for: Wait for J5251 (claudecode minimal HOS PR repointing hybrid_runner_v02.py & prepare_hybrid_v01.py to HYBRID_SCOPE_v02_J4959.json / PICTURE_PLAN_v05.json + live post-5-Dec Flow DOM fixes) to open with green CI; then gemini resumes J5250 as independent non-producer",
+      "result": "",
       "history": [
         {
           "at": "2026-12-09T15:22Z",
@@ -488074,6 +488074,11 @@
           "at": "2026-12-09T15:31Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-09T16:15:00Z"
+        },
+        {
+          "at": "2026-12-09T16:10Z",
+          "by": "gemini",
+          "what": "reopened: Verified J5251 done (15:43Z): HOS PR #1008 open at head 1238513598875d39632cc3cee293e7e7b6ac3690 with all 5 CI checks SUCCESS (tests, check, atempo, no-media, no-desk-close) and HOS desk #7556687936 posted; resuming independent non-producer review under J5250"
         }
       ],
       "remaining_action": "Independently review & merge J5251 PR, re-run hybrid tests/dry-run on HOS main, and merge new pilot-only runner approval",
@@ -488081,27 +488086,9 @@
       "for": "gemini",
       "kind": "review",
       "plain": "Re-check and re-pin the anesthesia pilot runner approval",
-      "progress": {
-        "step": 3,
-        "of": 4,
-        "at": "2026-12-09T15:31Z",
-        "by": "gemini",
-        "plan": [
-          "Read J4658/J4960 & 011 runner",
-          "Check scope/plan repoint need",
-          "Audit PR 908 & run tests/dry-run",
-          "Delegate repoint or merge pilot approval & report"
-        ],
-        "note": "Pre-audited 013 pass1 diff (2cb6b720..41f7100f: PR #908 + PR #928 clean), verified real shared ledger OPEN (account.json"
-      },
       "taskKeys": [
         "HOS:011"
-      ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Wait for J5251 (claudecode minimal HOS PR repointing hybrid_runner_v02.py & prepare_hybrid_v01.py to HYBRID_SCOPE_v02_J4959.json / PICTURE_PLAN_v05.json + live post-5-Dec Flow DOM fixes) to open with green CI; then gemini resumes J5250 as independent non-producer",
-        "check_at": "2026-12-09T16:15:00Z"
-      }
+      ]
     },
     {
       "id": "J5251",
