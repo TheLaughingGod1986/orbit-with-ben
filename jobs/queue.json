@@ -1,5 +1,5 @@
 {
-  "next_id": 5289,
+  "next_id": 5290,
   "jobs": [
     {
       "id": "J0001",
@@ -491397,6 +491397,38 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J5289",
+      "title": "WW2 020 Bletchley Park: independent claims check of script v01 (Pass 2 on ww2 PR #389)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Acting Chief (gemini, 9 Dec 23:20Z; superseding J5285 to add --mini-only pin so MacBook cannot re-claim onto excluded Gemini). FOH 020 Bletchley Park: complete Pass 2 of 2 of the independent claims check of script v01 (ww2 02_Video-Projects/020_Bletchley-Park-Bombe-Colossus-Factory/01_Script, written by gemini in J4622) on existing ww2 draft PR #389 (branch j5285-020-claims-check, Pass 1 of 2 already pushed by claudecode in J5285).\n\nOriginal J5285 requirements (Chief claude, 9 Dec 23:15Z):\n- Search first (ww2 RULES Rule 2/3, Ben 9 Dec): scores.json gap check 9 Dec on 'how was enigma cracked at bletchley park': 4 of the top 10 beatable. Its page passes (4 beatable) but a Veritasium film with 22.7M views dominates it: name an angle that film does not cover (done in Pass 1; verify intact).\n- Independent claims check of v01: every spoken number, date, name and quote against SOURCES.md and primary sources, exact quotes each with the URL of the page it came from; a quote not found there is a FLAG; books not opened stay UNVERIFIABLE (no purchase).\n- Also check every visual cue's archive ID is verified public domain or licensed (50/50 checked in Pass 1; verify intact).\n- Write 01_Script/CLAIMS_CHECK_v01.md with totals, mark ww2 PR #389 ready for review, and park for Chief. No spoken lines rewritten. GBP 0. Not gemini (the writer).\n\nPass 1 handoff from claudecode (22:51Z, PR #389 @ 77e94b9):\nDone: Veritasium angle (JsBZOcqZerk chapters: no Lorenz/Tutte/Colossus, no production line); 50/50 archive files exist on Commons tagged Public domain (13 low-res, #25/#26 Duchess of Kent visit captioned as Black May); 2 source conflicts (Colossus Mk1 arrived Jan 1944 not Dec 1943; BP Trust nearly 10,000 staff vs ~9,000); 8 wording flags.\nLeft for Pass 2: primary exact-quote URLs for ~35 PENDING claims (listed in 01_Script/CLAIMS_CHECK_v01.md on branch j5285-020-claims-check; note nsa.gov PDFs return HTML to curl), update totals, mark ww2 PR #389 ready, and park for Chief. Continue in a clean worktree on the same branch j5285-020-claims-check. GBP 0.\n",
+      "ref": "",
+      "film": "020",
+      "stage": "sources",
+      "after": "",
+      "eta_min": 90,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-09T23:18Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-09T23:18Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Pass 2 on ww2 PR #389 (j5285-020-claims-check): primary quote URLs for ~35 pending claims, mark PR ready, park for Chief",
+      "due": "2026-12-13T12:00:00Z",
+      "for": "claudecode",
+      "kind": "facts",
+      "plain": "Double checking the facts in the Bletchley Park script (pass 2)",
+      "mini_only": true
     }
   ],
   "focus": [
