@@ -487873,20 +487873,32 @@
           "at": "2026-12-09T15:11Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-09T15:11Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Post Flow ledger entry 8 at its quoted 100 credits, confirm nothing is unposted, release the anaesthesia picture chain",
+      "remaining_action": "Post Flow ledger entry 8 as a charge and clear the accounting wait on HOS 011's picture jobs",
       "due": "2026-12-10T12:00:00Z",
       "kind": "assembly",
       "plain": "Clearing an old credit record so the anaesthesia film's scenes can be made",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-09T15:11Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Find how entry 9 was posted",
+          "Post entry 8 under the lock",
+          "Read back zero unposted",
+          "Update the picture jobs' holds"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
