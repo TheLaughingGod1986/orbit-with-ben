@@ -491068,13 +491068,13 @@
       "stage": "sources",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-09T22:54Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-09T22:39Z",
-      "result": "parked for Chief: claims check done, ww2 PR #390 (01_Script/CLAIMS_CHECK_v01.md). 74 spoken claims: 25 VERIFIED / 24 PARTLY / 14 UNVERIFIED / 11 FLAG (Bobcat sailed Charleston; 290 KIA; Tassone MM2c; Laycock 1939; 'jewelry' not found; Tinian 11M cu yd unsupported; railway 26th vs 6th; 'barely four months'; ten-ton fighter; 'every single day'; Marston first test Langley 1940). Archive: 50/50 Commons PD tags, #49 Agnew private-collection source FLAGGED. Needs Chief ruling + writer v02; worker does not merge.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-09T22:39Z",
@@ -491115,11 +491115,16 @@
           "at": "2026-12-09T23:02Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: claims check done, ww2 PR #390 (01_Script/CLAIMS_CHECK_v01.md). 74 spoken claims: 25 VERIFIED / 24 PARTLY / 14 UNVERIFIED / 11 FLAG (Bobcat sailed Charleston; 290 KIA; Tassone MM2c; Laycock 1939; 'jewelry' not found; Tinian 11M cu yd unsupported; railway 26th vs 6th; 'barely four months'; ten-ton fighter; 'every single day'; Marston first test Langley 1940). Archive: 50/50 Commons PD tags, #49 Agnew private-collection source FLAGGED. Needs Chief ruling + writer v02; worker does not merge."
+        },
+        {
+          "at": "2026-12-09T23:11Z",
+          "by": "gemini",
+          "what": "rerouted to gemini: Chief review of parked ww2 PR #390 (merged at b43d394)"
         }
       ],
       "remaining_action": "Parked for Chief review of ww2 PR #390",
       "due": "2026-12-12T12:00:00Z",
-      "for": "claudecode",
+      "for": "gemini",
       "kind": "facts",
       "plain": "Double checking the facts in the Seabees script",
       "progress": {
@@ -491137,7 +491142,14 @@
       },
       "taskKeys": [
         "WW2:023"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "blocked",
+        "by": "claudecode"
+      }
     },
     {
       "id": "J5284",
