@@ -72,6 +72,11 @@ describe('Studio import contract',()=>{
   expect(studioSchema.safeParse({...valid,channelTotals:{subscribers:1,watchHours:1.36}}).success).toBe(true);
   expect(studioSchema.safeParse({...valid,channelTotals:{subscribers:-1,watchHours:1}}).success).toBe(false);
   expect(studioSchema.safeParse({...valid,channelTotals:{subscribers:1,watchHours:1,email:'x'}}).success).toBe(false);
+  const w=(reachBySource:unknown)=>({...valid,videos:{abcdefghijk:{windows:{'48h':{startDate:'2026-11-01',endDate:'2026-11-02',impressions:52,ctr:0,reachBySource}}}}});
+  expect(studioSchema.safeParse(w({search:{impressions:51,ctr:0},browse:{impressions:1,ctr:null}})).success).toBe(true);
+  expect(studioSchema.safeParse(w({search:{impressions:51,ctr:120}})).success).toBe(false);
+  expect(studioSchema.safeParse(w({shorts:{impressions:5,ctr:1}})).success).toBe(false);
+  expect(studioSchema.safeParse(w({search:{impressions:51,ctr:0,clicks:0}})).success).toBe(false);
  });
  it('stamps channel totals with their own read time and keeps them across later reads',async()=>{
   const {mergeStudio}=await import('../scripts/field-order-studio-import');
