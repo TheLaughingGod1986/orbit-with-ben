@@ -436124,6 +436124,11 @@
           "at": "2026-12-09T10:47Z",
           "by": "relay",
           "what": "condition verification queued: J5242"
+        },
+        {
+          "at": "2026-12-09T10:48Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-10T04:00:00Z"
         }
       ],
       "remaining_action": "Complete reviewed reader cleanup, then verify compatibility before accounting correction",
@@ -436148,12 +436153,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "J4983 NAS sweep of stale HOS 009/010 Flow reader copies unfinished: 14 of 37 folders moved, 24 left, resumes 8 Dec 01:00Z window and needs 9 Dec window too. Latest stdin inventory 2026-12-07T06:13Z (J4983) REFUSES require_compatible with 206 blockers (95 incompatible consumers, 59 incompatible implementations, 52 unresolved), plus 2 new folders not in roots.json (J4989-hos, J4997-review). J4981 ruling and J4987/J4988 consumer repair+review are done. Needs: J4983 done, a fresh compatible inventory with 0 blockers, then original guarded-apply approvals (J4658 review, HOS PR 908 merged) re-checked. Account e29594f7 and spend 86205435 unchanged.",
-        "check_at": "2026-12-09T11:47:00+00:00",
-        "last_recheck": "J5058",
-        "checked_at": "2026-12-07T10:45:51+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5242"
+        "condition": "NOT MET (J5242, 9 Dec 10:5xZ). J4983 NAS sweep of stale HOS 009/010 Flow reader copies is still unfinished: 33 of 37 folders moved after the 9 Dec window (exit 2 = window end at 06:19Z, full SHA match). J4983 is blocked on a date hold for the 10 Dec 01:00Z window, next is [34/37] j3810-hos-listing-audit, expected done (.done=0) by about 03:30Z. No J4983-sweep tmux running now. No fresh inventory since 2026-12-07T06:13Z, which REFUSES require_compatible with 206 blockers. Still needs: J4983 done, a fresh compatible inventory with 0 blockers (it must also cover J4989-hos and J4997-review), then the guarded-apply approvals re-checked. Rechecked now: J4658 done; HOS PR 908 MERGED 2026-12-03T23:53Z at 79c64a56. Account e29594f7 / spend 86205435 were last hashed at the 7 Dec inventory; not re-hashed in this check.",
+        "check_at": "2026-12-10T04:00:00Z",
+        "last_recheck": "J5242",
+        "checked_at": "2026-12-09T10:48:49+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
