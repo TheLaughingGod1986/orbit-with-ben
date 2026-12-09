@@ -16,7 +16,9 @@ export const studioSchema=z.object({
     windows:z.partialRecord(z.enum(['48h','7d']),z.object({startDate:date,endDate:date,impressions:count.nullable(),ctr:count.max(100).nullable(),newViewers:count.nullable().optional(),returningViewers:count.nullable().optional(),missing:missing.optional(),
       testCompare:z.object({status:z.enum(['running','complete','unavailable']),variants:z.array(z.object({label:z.string().max(30),watchTimeShare:count.max(100)}).strict())}).strict().optional(),
       // Studio Reach: impressions and click rate by traffic source (Ben, 9 Dec 2026: search clicks, then does YouTube pick it up).
-      reachBySource:z.partialRecord(z.enum(['search','suggested','browse','external','other']),z.object({impressions:count.nullable(),ctr:count.max(100).nullable()}).strict()).optional()
+      reachBySource:z.partialRecord(z.enum(['search','suggested','browse','external','other']),z.object({impressions:count.nullable(),ctr:count.max(100).nullable()}).strict()).optional(),
+      // Studio's YouTube search terms for the window (Ben, 9 Dec 2026: learn which searches find us). Top 10, with views.
+      searchTerms:z.array(z.object({term:z.string().min(1).max(120),views:count.nullable()}).strict()).max(10).optional()
     }).strict()).optional()
   }).strict())
 }).strict().refine(v=>!v.whenViewers || !!v.whenViewersTimezone, 'Viewer activity needs its displayed timezone');

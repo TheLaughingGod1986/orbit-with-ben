@@ -2623,6 +2623,7 @@
     const p = it.points || {};
     const why = [];
     if (it.audience === "other") why.push("searched mostly outside English-speaking countries");
+    if (it.gap && !it.gap.ok) why.push(`page one for '${it.gap.phrase}' has only ${it.gap.weak} results a new channel can beat (needs ${it.gap.need}): pick a question with a weaker page one`);
     if (p.search === 1) why.push("search a little low: try a better-searched name");
     if (p.search === 0) why.push("too few searches: needs a better-searched name or another topic");
     if (p.competition === 1) why.push("competition a little high: a narrower angle");
@@ -2685,6 +2686,14 @@
       const parts = Object.entries(rc.views.routes).map(([k, n]) => `${k} ${fmtCompact(n)}`).join(" · ");
       reachBits.push(`<span>Views by route, first ${rc.views.window === "7d" ? "7 days" : "48 h"}: <b>${esc(parts)}</b></span>`);
     }
+    if (it.aired && rc.rank) {
+      const where = rc.rank.position != null ? `#${rc.rank.position}` : `not in the top ${rc.rank.of || 50}`;
+      reachBits.push(`<span>Rank for '${esc(rc.rank.phrase)}' (${esc(scoreDate(rc.rank.at))}): <b>${esc(where)}</b></span>`);
+    }
+    if (it.aired && rc.searchTerms && (rc.searchTerms.terms || []).length) {
+      const terms = rc.searchTerms.terms.slice(0, 5).map(t => t.views != null ? `${t.term} (${fmtCompact(t.views)})` : t.term).join(", ");
+      reachBits.push(`<span>Searches that found it: <b>${esc(terms)}</b></span>`);
+    }
     const reachLine = reachBits.length ? `<div class="mkt-stats score-reach">${reachBits.join("")}</div>` : "";
     // Ben, 30 Nov: "time stamp these and check them regularly, definitely before launch".
     const below = it.stage === "upcoming" && it.total != null && it.total < scoreBar(it)
@@ -2703,6 +2712,7 @@
         ${scoreGate("Competition", it.competition != null ? it.competition : "?", p.competition)}
         ${scoreGate("Busy", busy, p.busy)}
         ${it.audience === "english" ? scoreGate("Audience", "English", 2) : it.audience === "other" ? scoreGate("Audience", `not English (${(it.markets || []).join(", ")})`, 0) : ""}
+        ${it.gap ? scoreGate("Can rank", `${it.gap.weak} beatable on page one`, it.gap.ok ? 2 : 0) : ""}
       </div>
       ${scoreFresh(it, now)}
       ${scoreFix(it)}

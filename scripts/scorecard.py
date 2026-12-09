@@ -27,7 +27,8 @@ TRACKER = "05_Analytics/dashboard/data.json"             # the tracker's channel
 FILM_READS = {"ww2": "channels/ww2/05_Analytics/board.json"}  # 48-hour reads: views, impressions, click rate
 RULES = {"searchPass": 10000, "searchNear": 5000, "competitionPass": 50, "competitionNear": 55,
          "busyPass": 3, "busyNear": 6, "passMark": 6, "launchStrong": 1000, "launchFlat": 300,
-         "usMonthlyPass": 3000}   # Ben, 7 Dec: grow the English-speaking, best-paying audience; the US alone counts
+         "usMonthlyPass": 3000,   # Ben, 7 Dec: grow the English-speaking, best-paying audience; the US alone counts
+         "gapWeakMin": 3}         # Ben, 9 Dec: the title question's page one needs 3+ results a new channel can beat
 ENGLISH_MARKETS = {"US", "GB", "UK", "CA", "AU", "IE", "NZ"}   # Ben, 30 Nov: the audience must be English-speaking
 EXPECT = {"pass": "1,000+ impressions in 48 h", "amber": "300+ impressions in 48 h", "fail": "under 300 impressions in 48 h"}
 
@@ -138,6 +139,18 @@ def verdict(points: dict, rules: dict) -> tuple[int | None, str]:
     return total, "pass" if total >= rules["passMark"] else "amber" if total == rules["passMark"] - 1 else "fail"
 
 
+def rank_gap(gap, rules: dict | None = None) -> dict | None:
+    """Can a new channel rank for the title question? (ww2 rule 2, Ben 9 Dec 2026: "search is our first opportunity to
+    demonstrate good video".) `gap` = {"phrase", "weak", "at"}: how many of the question's signed-out top 10 are old
+    (3 years+), from a channel under 50k subscribers, or off-target. Fewer than `gapWeakMin` fails the topic. A score with
+    no `gap` recorded is not judged on it (films scored before 9 Dec)."""
+    if not isinstance(gap, dict) or _num(gap.get("weak")) is None:
+        return None
+    need = (rules or {}).get("gapWeakMin", RULES["gapWeakMin"])
+    return {"phrase": gap.get("phrase", ""), "weak": _num(gap["weak"]), "need": need, "at": gap.get("at", ""),
+            "ok": _num(gap["weak"]) >= need}
+
+
 def audience(top_markets, us_monthly=None, us_pass: int = RULES["usMonthlyPass"]) -> tuple[str, list[str]]:
     """'english' when vidIQ's top markets include the US, UK, Canada, Australia, Ireland or New Zealand, or when the US
     alone searches the topic `us_pass`+ times a month (vidIQ country volume); 'other' when it lists markets, none is
@@ -195,6 +208,17 @@ def reach(item: dict, reads: dict) -> dict:
         out["picks7d"] = _num(manual["picks7d"])
     if "picks7d" in out:
         out["picked"] = "yes" if out["picks7d"] >= PICKS_ON else "a little" if out["picks7d"] > 0 else "no"
+    for label in ("7d", "48h"):
+        terms = (wins.get(label) or {}).get("searchTerms") or []
+        if terms:
+            out["searchTerms"] = {"window": label, "terms": [{"term": t.get("term", ""), "views": _num(t.get("views"))} for t in terms[:10]]}
+            break
+    # Where the film ranks for its title phrase (Ben, 9 Dec 2026): the latest dated check in the ledger.
+    ranks = [r for r in item.get("rankChecks") or [] if isinstance(r, dict) and r.get("phrase")]
+    if ranks:
+        last = sorted(ranks, key=lambda r: str(r.get("at", "")))[-1]
+        out["rank"] = {"at": last.get("at", ""), "phrase": last["phrase"], "position": _num(last.get("position")),
+                       "of": _num(last.get("of")) or 50}
     if manual.get("note"):
         out["note"] = manual["note"]
     return out
@@ -261,6 +285,9 @@ def grade(item: dict, rules: dict, reads: dict, today: dt.date, airs: dict | Non
     aud, markets = audience(score.get("topMarkets"), score.get("usMonthly"), rules.get("usMonthlyPass", RULES["usMonthlyPass"]))
     if aud == "other" and v in ("pass", "amber"):
         v = "fail"   # a topic searched mostly outside English-speaking countries fails whatever its points
+    gap = rank_gap(score.get("gap"), rules)
+    if gap and not gap["ok"] and v in ("pass", "amber"):
+        v = "fail"   # page one for the title question has too few results we could beat (ww2 rule 2, Ben 9 Dec)
     air = item.get("air") or ""
     try:
         aired = bool(air) and dt.date.fromisoformat(air[:10]) <= today
@@ -281,7 +308,7 @@ def grade(item: dict, rules: dict, reads: dict, today: dt.date, airs: dict | Non
         "busyPerDay": _num((last or score).get("busyPerDay")), "busyRealPerDay": _num((last or score).get("busyRealPerDay")),
         "bigChannel": bool((last or score).get("bigChannel")),
         "busyFrom": f"lane check {last.get('at', '')}".strip() if last else f"score {score.get('at', '')}".strip(),
-        "topMarkets": score.get("topMarkets", ""), "audience": aud, "markets": markets,
+        "topMarkets": score.get("topMarkets", ""), "audience": aud, "markets": markets, "gap": gap,
         "basis": score.get("basis", ""), "note": item.get("note", ""),
         "points": pts, "total": total, "verdict": v, "expect": EXPECT.get(v, ""),
         "outcome": res, "result": result, "prediction": prediction(v, result), "reach": reach(item, reads),
