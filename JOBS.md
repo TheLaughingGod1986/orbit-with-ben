@@ -93,6 +93,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5245 | mini | open (after J5243) | – | – | 019 script · for codex · review · WW2 019 P-38 Lightning: independent Rule-6 stranger read of script v04 (first 300 words, then ~1,200) |  |
 | J5248 | mini | open (after J5130) | – | – | 022 script · for gemini · script · WW2 022 Yamato: script v03 from the stranger read, with the title question in the first sentence |  |
 | J5253 | mini | blocked | claudecode | – | 011 picture · review · HOS 011 / J4640: Audit J5252 Veo Lite DOM PR and issue v04 pilot runner approval | J4640 |
+| J5255 | mini | open | – | – | studio · First-day check at 6 h: "What Will the Night Sky Look Like When Gliese 710 Arrives?" (lsOCcIYCud0) |  |
 
 Recently finished:
 
