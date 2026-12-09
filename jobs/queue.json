@@ -433898,13 +433898,13 @@
       "stage": "picture",
       "after": "J4638",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-09T16:44Z",
-      "eta": "2026-12-09T18:44Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T20:02Z",
-      "result": "",
+      "result": "PASS & PILOT RELEASED (Chief Gemini, HOS PR #1010 merged at ce2e15e6, jobs/reviews/J4639/PILOT_RELEASE.md): all three pre-pilot gates verified on HOS main (J5249 ledger b50ed1ea OPEN, J4960 references 4bdf2882 PASS + 4 NAS frames verified, J5250 pilot-only runner approval 5aea2b7e pinning PR #1008 2a03158a & cdp_tabs 5baf88ea PASS with remaining REFUSED). J4640 released for 4-scene pilot ONLY (P1:01a/P1:01b Lite, P1:02b/P2:03a Omni 1.2 Flash 720p, 58 cr cap; pass --runner-pass J5250_RUNNER_APPROVAL_v03_PILOT.json --references START_REFERENCES_J4950_v02.json --references-pass J4960_REFERENCES_APPROVAL_v02_PILOT.json). Remaining 63 rows (828 cr) stay hard-blocked until J4641 four-scene KEEP and a separate merged remaining runner approval. £0 / 0 cr / 0 Create clicks.",
       "history": [
         {
           "at": "2026-12-03T20:02Z",
@@ -434105,6 +434105,11 @@
           "at": "2026-12-09T16:48Z",
           "by": "gemini",
           "what": "step 4 of 4 done: HOS PR #1010 merged at ce2e15e6; closing J4639 now to release J4640 for the 4-scene pilot (remaining 63 rows stay blocked)."
+        },
+        {
+          "at": "2026-12-09T16:48Z",
+          "by": "gemini",
+          "what": "done: PASS & PILOT RELEASED (Chief Gemini, HOS PR #1010 merged at ce2e15e6, jobs/reviews/J4639/PILOT_RELEASE.md): all three pre-pilot gates verified on HOS main (J5249 ledger b50ed1ea OPEN, J4960 references 4bdf2882 PASS + 4 NAS frames verified, J5250 pilot-only runner approval 5aea2b7e pinning PR #1008 2a03158a & cdp_tabs 5baf88ea PASS with remaining REFUSED). J4640 released for 4-scene pilot ONLY (P1:01a/P1:01b Lite, P1:02b/P2:03a Omni 1.2 Flash 720p, 58 cr cap; pass --runner-pass J5250_RUNNER_APPROVAL_v03_PILOT.json --references START_REFERENCES_J4950_v02.json --references-pass J4960_REFERENCES_APPROVAL_v02_PILOT.json). Remaining 63 rows (828 cr) stay hard-blocked until J4641 four-scene KEEP and a separate merged remaining runner approval. £0 / 0 cr / 0 Create clicks."
         }
       ],
       "remaining_action": "Complete J4639 and release J4640 (4-scene pilot only, 58 cr cap)",
