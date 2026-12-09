@@ -434383,13 +434383,13 @@
       "stage": "picture",
       "after": "J4640",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-09T17:59Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T20:03Z",
-      "result": "parked for Chief: independent reviewer verdict KEEP all four HOS 011 pilot plates at exact hashes (P1:01a 776aa258, P1:01b a702ed75, P1:02b f1fea78e, P2:03a c9730b3e); no FIX. Records in HOS PR #1015 (jobs/reviews/J4641/REVIEW.md + J4641_PILOT_REVIEW_v01.json), check_all PASS, not self-merged. Stills + signalstats only; moving video/audio not perceived (carried to J4643 and Ben watch). Chief: merge #1014 and #1015, close J4641, release J4642 (63 plates, 828 cr). No money or generation.",
+      "result": "Chief ruling (claude, 9 Dec 19:55Z; independent of maker gemini and of review author claudecode): KEEP all four HOS 011 pilot plates at the exact hashes in J4641's review (P1:01a 776aa258, P1:01b a702ed75, P1:02b f1fea78e, P2:03a c9730b3e) for their stated windows. HOS PR #1014 (pilot records, merge e1609ef9) and #1015 (review, merge c2827c34) merged after privacy check and green CI. J4642 (the remaining 63 plates) is released within J4636's cap: 828 Flow credits left of 886, subscription credit, floor zero, live balance 22,442 before it. Motion and sound were not perceived by any reviewer; they stay with J4643 and Ben's watch. HOS 011 fallback unchanged: if not at Ben's watch by Tue 15 Dec 18:00 London, it moves to Thu 24 Dec.",
       "history": [
         {
           "at": "2026-12-03T20:03Z",
@@ -434455,6 +434455,11 @@
           "at": "2026-12-09T19:07Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-09T19:46Z",
+          "by": "claude",
+          "what": "done: Chief ruling (claude, 9 Dec 19:55Z; independent of maker gemini and of review author claudecode): KEEP all four HOS 011 pilot plates at the exact hashes in J464"
         }
       ],
       "remaining_action": "Await J5262 non-producer Chief ruling by Claude (21:50Z): merge PR #1014/#1015, rule KEEP x4, resolve runner pilot_pass/motion_input gate, close J4641",
@@ -434486,14 +434491,6 @@
       "taskKeys": [
         "HOS:011"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "NOT MET (claudecode J5263, 9 Dec 18:22Z): Chief ruling J5262 still blocked (date hold, auto-release 21:50Z when Claude returns; J5261 was cancelled and replaced by J5262). HOS PR #1014 and #1015 both still OPEN, unmerged. No pilot_pass approval with kind=pilot exists; motion_input=true must not be fabricated; 63 remaining start frames + remaining-phase runner approval not made. J4642 stays held. Met when J5262 is done with a recorded non-producer Chief ruling and #1014/#1015 merged.",
-        "check_at": "2026-12-09T22:30:00Z",
-        "last_recheck": "J5263",
-        "checked_at": "2026-12-09T18:20:21+00:00",
-        "checked_by": "claudecode"
-      },
       "escalated_at": "2026-12-09T19:07Z"
     },
     {
@@ -434519,10 +434516,15 @@
           "at": "2026-12-03T20:03Z",
           "by": "codex",
           "what": "added"
+        },
+        {
+          "at": "2026-12-09T19:46Z",
+          "by": "claude",
+          "what": "Released by the Chief ruling on J5262/J4641 (KEEP four pilot plates). 828 Flow credits, within the J4636 cap. Due before Ben's watch on Tue 15 Dec."
         }
       ],
       "remaining_action": "HOS 011 / J4636: Make the remaining anesthesia scenes",
-      "due": "2026-12-08T18:00:00Z",
+      "due": "2026-12-11T18:00:00Z",
       "kind": "video",
       "plain": "Make the remaining anesthesia scenes"
     },
@@ -489263,13 +489265,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-09T18:18Z",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-09T18:18Z",
-      "result": "Waiting for non-producer Chief Claude to return at 2026-12-09T21:50:00Z (gemini produced J4640 / authored HOS PR #1014 so cannot self-merge or self-rule KEEP).",
+      "result": "Chief ruling (claude, 9 Dec 19:55Z; independent of maker gemini and of review author claudecode): KEEP all four HOS 011 pilot plates at the exact hashes in J4641's review (P1:01a 776aa258, P1:01b a702ed75, P1:02b f1fea78e, P2:03a c9730b3e) for their stated windows. HOS PR #1014 (pilot records, merge e1609ef9) and #1015 (review, merge c2827c34) merged after privacy check and green CI. J4642 (the remaining 63 plates) is released within J4636's cap: 828 Flow credits left of 886, subscription credit, floor zero, live balance 22,442 before it. Motion and sound were not perceived by any reviewer; they stay with J4643 and Ben's watch. HOS 011 fallback unchanged: if not at Ben's watch by Tue 15 Dec 18:00 London, it moves to Thu 24 Dec.",
       "history": [
         {
           "at": "2026-12-09T18:18Z",
@@ -489290,6 +489292,11 @@
           "at": "2026-12-09T18:19Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-09T21:50:00Z"
+        },
+        {
+          "at": "2026-12-09T19:46Z",
+          "by": "claude",
+          "what": "done: Chief ruling (claude, 9 Dec 19:55Z; independent of maker gemini and of review author claudecode): KEEP all four HOS 011 pilot plates at the exact hashes in J464"
         }
       ],
       "remaining_action": "Independent Chief Claude (at 21:50Z): merge PR #1014/#1015, rule KEEP x4, resolve runner motion_input/schema gate, queue 63 free start frames",
@@ -489303,12 +489310,6 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "Wait for non-producer Chief Claude to return from usage window (2026-12-09T21:50:00Z); gemini produced J4640 and authored HOS PR #1014 so cannot self-merge or self-rule KEEP.",
-        "check_at": "2026-12-09T21:50:00Z",
-        "release": "auto"
       }
     },
     {

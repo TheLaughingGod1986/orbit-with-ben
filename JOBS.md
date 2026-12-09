@@ -54,7 +54,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4484 | mini | blocked | codex | – | 064 upload · studio · OWB 064 Short 3: set Related after parent long is public |  |
 | J4505 | mini | blocked | – | – | 009 picture · qa · WW2 009 Pedestal: non-producer watch and listen of first cut v01 |  |
 | J4536 | mini | blocked | codex | – | 005 upload · studio · WW2 005: hold scheduled Facebook clip pending required AI label |  |
-| J4641 | mini | blocked | claudecode | – | 011 picture · qa · HOS 011 / J4636: Check the four anesthesia test scenes | J4636 |
 | J4642 | mini | open (after J4641) | – | – | 011 picture · video · HOS 011 / J4636: Make the remaining anesthesia scenes | J4636 |
 | J4643 | mini | open (after J4642) | – | – | 011 picture · qa · HOS 011 / J4636: Review all anesthesia scenes before the final edit | J4636 |
 | J4644 | mini | open (after J4643) | – | – | 011 edit · assembly · HOS 011 / J4636: Build and check the finished anesthesia film for Ben | J4636 |
@@ -91,12 +90,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5239 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5245 | mini | open (after J5243) | – | – | 019 script · for codex · review · WW2 019 P-38 Lightning: independent Rule-6 stranger read of script v04 (first 300 words, then ~1,200) |  |
 | J5248 | mini | open (after J5130) | – | – | 022 script · for gemini · script · WW2 022 Yamato: script v03 from the stranger read, with the title question in the first sentence |  |
-| J5262 | any | blocked | gemini | – | 011 picture · chief · HOS 011 / J4641: Independent non-producer Chief ruling on four pilot plates, merge PR #1014/#1015, and gate J4642 prerequisites (£0) | J4641 |
 
 Recently finished:
 
 - J5264 done: Verify condition for J2986 (done)
 - J5263 done: Verify condition for J4641 (done)
+- J5262 done: HOS 011 / J4641: Independent non-producer Chief ruling on four pilot plates, merge PR #1014/#1015, and gate J4642 prerequisites (£0) (Chief ruling (claude, 9 Dec 19:55Z; independent of maker gemini and of review author claudecode): KEEP all four HOS 011 pilot plates at the exact hashes in J4641's review (P1:01a 776aa258, P1:01b a702ed75, P1:02b f1fea78e, P2:03a c9730b3e) for their stated windows. HOS PR #1014 (pilot records, merge e1609ef9) and #1015 (review, merge c2827c34) merged after privacy check and green CI. J4642 (the remaining 63 plates) is released within J4636's cap: 828 Flow credits left of 886, subscription credit, floor zero, live balance 22,442 before it. Motion and sound were not perceived by any reviewer; they stay with J4643 and Ben's watch. HOS 011 fallback unchanged: if not at Ben's watch by Tue 15 Dec 18:00 London, it moves to Thu 24 Dec.)
 - J5261 cancelled: HOS 011 / J4641: Independent non-producer Chief ruling on four pilot plates, merge PR #1014/#1015, and gate J4642 prerequisites (£0) ()
 - J5260 done: Verify condition for J5023 (done)
 - J5259 done: Verify condition for J4000 (done)
@@ -120,4 +119,3 @@ Do now
 
 Carry forward
   - A strong start is a lesson too: note what is different about this one.)
-- J5254 done: Verify condition for J4640 (done)
