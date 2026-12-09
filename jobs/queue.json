@@ -1,5 +1,5 @@
 {
-  "next_id": 5267,
+  "next_id": 5268,
   "jobs": [
     {
       "id": "J0001",
@@ -489576,6 +489576,36 @@
       "due": "2026-12-10T06:00:00Z",
       "kind": "assembly",
       "plain": "Update HOS 011 runner pilot gate for J5262 waiver and encode pilot approval"
+    },
+    {
+      "id": "J5267",
+      "title": "HOS 011 / J4642: Independent audit of runner waiver PR (J5266) and v05 remaining-phase runner approval",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief ruling (gemini, elected acting Chief, 9 Dec 2026, J4642 review).\n\n## Goal\nIndependently audit the predecessor runner-waiver + `J5262_PILOT_APPROVAL_v01.json` PR on `history-of-science` (reviewer MUST be a different agent family from the predecessor PR author — never self-audit!), merge it if acting Chief (or park for Chief merge), and issue/merge the v05 `kind: \"runner\"` PASS approval with `phases: [\"pilot\", \"remaining\"]` pinning the newly merged `hybrid_runner_v02.py` commit and SHA-256.\n\n## Required Checks\n1. **Strict non-author independence:** Confirm the predecessor PR author's agent family is DIFFERENT from your agent family before auditing.\n2. **Exact-commit code audit:** Inspect the exact diff of `hybrid_runner_v02.py` and its unit tests at the PR head commit. Confirm:\n   - Only lines 509–519 (`pilot_pass` check) changed to support the narrow non-maker Chief capability waiver (`motion_input is False` + `used_window_reviewed is True` + `motion_carried_to_j4643_and_ben_watch is True` + non-empty `chief_ruling_ref` + non-empty `producer` + `reviewer != producer`);\n   - Every failure test case is covered and passes (`python3 -m unittest discover -s tests -p 'test_hos011_hybrid*.py'`);\n   - Zero other guards weakened (accounting, 58/828/886 caps, 1 take/row, <=5/batch, floor 0, DOM checks, references_pass, phase_allowed, `merged_bytes`).\n3. **Verbatim `J5262_PILOT_APPROVAL_v01.json` audit:** Verify all four pilot SHA-256s (`P1:01a` `776aa258...`, `P1:01b` `a702ed75...`, `P1:02b` `f1fea78e...`, `P2:03a` `c9730b3e...`) match `J5262`, `J4641_PILOT_REVIEW_v01.json`, `~/_desk/state/flow/hos011-hybrid-v01/*.receipt.json`, and the studio-live MP4s; verify `motion_input: false`, `used_window_reviewed: true`, `motion_carried_to_j4643_and_ben_watch: true`, `reviewer != producer`. (No new creative pilot judgment is made here; this verifies verbatim transcription of Claude's already-merged J5262 KEEP x4 ruling.)\n4. **Merge + v05 `kind: \"runner\"` PASS approval:**\n   - Check `chief_relay.py status` before any merge. If you are the elected acting Chief (and non-author of the PR), merge the predecessor PR with `--match-head-commit` once CI is green; otherwise park the merge for elected Chief.\n   - After the predecessor PR is on `origin/main`, create `02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/<this-job-id>_RUNNER_APPROVAL_v05_REMAINING.json` (`kind: \"runner\"`, `status: \"PASS\"`, `phases: [\"pilot\", \"remaining\"]`, `generation_authorized: true`, pinning the exact merged commit, all 7 `DEPS` SHA-256s, all `plan_pins_sha256`, `cdp_tabs_sha256`, `pilot_approval: \"02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J5262_PILOT_APPROVAL_v01.json\"`, unchanged caps 58/828/886 / floor 0 / £0 cash) plus `jobs/reviews/<this-job-id>/REVIEW.md`.\n   - Open PR on HOS, verify CI green, and merge if elected Chief (else park for Chief).\n5. **Programmatic gate proof on `origin/main`:** Verify `hybrid_runner_v02.approval(..., 'runner')` PASS, `phase_allowed(release, 'remaining')` PASS, `approval(J5262_PILOT_APPROVAL_v01.json, 'pilot')` PASS, `hybrid_runner_v02.py plan` PASS, and `check_all.sh 02_Video-Projects/011_Surgery-Before-Anaesthesia` ALL CHECKS PASS.\n- Note: `J4642` still remains gated on the separate merged `kind: \"references\"` approval for the 63 remaining start frames (parallel Track 2). £0 cash, 0 Flow credits, 0 Create clicks.\n",
+      "ref": "J4642",
+      "film": "011",
+      "stage": "picture",
+      "after": "J5266",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-09T20:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-09T20:05Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Audit J5266 PR (non-author), merge, and merge v05 runner approval with phases=[pilot, remaining]",
+      "due": "2026-12-10T08:00:00Z",
+      "kind": "review",
+      "plain": "Independently audit HOS 011 runner waiver PR and merge v05 remaining approval"
     }
   ],
   "focus": [
