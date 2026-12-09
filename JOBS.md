@@ -54,7 +54,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4484 | mini | blocked | codex | – | 064 upload · studio · OWB 064 Short 3: set Related after parent long is public |  |
 | J4505 | mini | blocked | – | – | 009 picture · qa · WW2 009 Pedestal: non-producer watch and listen of first cut v01 |  |
 | J4536 | mini | blocked | codex | – | 005 upload · studio · WW2 005: hold scheduled Facebook clip pending required AI label |  |
-| J4640 | mini | open (after J4639) | – | – | 011 picture · video · HOS 011 / J4636: Make four anesthesia test scenes | J4636 |
+| J4640 | mini | claimed | gemini | 2026-12-09T19:47Z | 011 picture · video · HOS 011 / J4636: Make four anesthesia test scenes | J4636 |
 | J4641 | mini | open (after J4640) | – | – | 011 picture · qa · HOS 011 / J4636: Check the four anesthesia test scenes | J4636 |
 | J4642 | mini | open (after J4641) | – | – | 011 picture · video · HOS 011 / J4636: Make the remaining anesthesia scenes | J4636 |
 | J4643 | mini | open (after J4642) | – | – | 011 picture · qa · HOS 011 / J4636: Review all anesthesia scenes before the final edit | J4636 |
