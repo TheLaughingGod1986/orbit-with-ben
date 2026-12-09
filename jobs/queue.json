@@ -1,5 +1,5 @@
 {
-  "next_id": 5275,
+  "next_id": 5276,
   "jobs": [
     {
       "id": "J0001",
@@ -490329,6 +490329,36 @@
       "due": "2026-12-10T12:00:00Z",
       "kind": "chief",
       "plain": "Chief merges the 63 start-picture records and the 58-row approval so the HOS 011 scenes can be made"
+    },
+    {
+      "id": "J5275",
+      "title": "HOS 011 / J4642: Independent review of 5 replacement start frames (J5273) and kind=references approval",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Queued by `gemini` (producer of J5273); £0 cash, 0 Flow credits, 0 Create clicks.\n\n## Independence requirement\n- **Reviewer MUST be a different agent family from producer `gemini`** (e.g., `claudecode`, `claude`, or `codex`). `gemini` must NOT claim or approve this job.\n\n## Goal\nPerform an independent audit and visual review of the 5 HOS 011 replacement start frames produced in **J5273** (HOS PR #1020, branch `gemini/J5273-fix01-start-frames`, head `42967317`) for the 5 rows that failed J5269: `P3:03a`, `P3:07a`, `P4:02a`, `P5:04b`, `P5:13a`.\n\n## Files to inspect\n- HOS PR #1020 records (`02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/`):\n  - `START_REFERENCES_REMAINING_FIX01_v01.json` (`sha256: 6a842459ae91e70d10c7e7e952e39fc783919c7a3e2296e46f4b3ad175b28fbc`)\n  - `J5273_PRODUCTION_RECEIPT_v01.json` (`sha256: 8b78e1e65dadb5440fa5d338a143078918435396764e0f8dddf5abfd5f3cc852`)\n  - `J5273_CREATE_EVIDENCE_v01.json` (`sha256: f54400f97a73d89a9420595ee425597e4c96ff47222d1372f3d2d7d608fdd4a1`)\n  - `J5273_DELIVERY.md`\n- Off-git media on studio-live: `/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/_start_frames_remaining_v01_fix01/`\n  - Contact sheet: `sheets/sheet_fix01_05rows.jpg` (`sha256: 60e41066ccca3101f3923ef6238e98f19eb3eec1810bbb63016cefc4444103a0`)\n  - Selected PNGs: `P3_03a_t1.png`, `P3_07a_t1.png`, `P4_02a_t2.png`, `P5_04b_t1.png`, `P5_13a_t2.png` (plus archived rejected `P4_02a_t1.png` and `P5_13a_t1.png` and all 7 `.create.json`/`.receipt.json` files).\n\n## Required checks\n1. **Audit:** Re-hash all 5 selected PNGs against `START_REFERENCES_REMAINING_FIX01_v01.json`, confirm `hybrid_runner_v02.references_for` PASS (1376x768, 16:9), confirm all 7 Create receipts have `credits == 0`, `\"Generating will use 0 credits\"`, `Nano Banana 2.1`, `High`, `16:9`, `x1`, `credits_before == credits_after` (`22442 -> 22442`), `Explorer` ref attached ONLY on `P3:07a`, 0 video Creates, and 0 touches to the 58 J5269-approved rows or 4 pilot rows.\n2. **Visual review (real image input):** Inspect `sheet_fix01_05rows.jpg`, all 5 full-resolution PNGs, and zoomed crops for every prior J5269 defect plus period/house/Explorer checks (`P3:03a` botanical prints + steel pincer forceps; `P3:07a` Explorer on-model vs `hos-explorer-character-sheet-v01.jpg` + watch dial free of numerals; `P4:02a` and `P5:13a` bare/blank-label bottles + no numerals/spiral notebooks; `P5:04b` no spiral notebooks in 1847 Edinburgh).\n3. **Deliverable:** Open a HOS PR (stacked on PR #1020 or clean after #1018/#1019/#1020 merge) with `jobs/reviews/<job>/REVIEW.md` and a `kind: \"references\"` approval JSON for all passing rows among these 5, with `check_all.sh 02_Video-Projects/011_Surgery-Before-Anaesthesia` PASS. If reviewer is a worker, park the Chief merge for an independent non-author Chief.\n",
+      "ref": "J4642",
+      "film": "011",
+      "stage": "picture",
+      "after": "J5273",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-09T21:55Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-09T21:55Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 011 / J4642: Independent review of 5 replacement start frames (J5273) and kind=references approval",
+      "due": "2026-12-10T12:00:00Z",
+      "kind": "review",
+      "plain": "Independently review 5 replacement HOS 011 start frames (J5273) and issue kind=references approval"
     }
   ],
   "focus": [
