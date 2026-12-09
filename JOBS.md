@@ -94,10 +94,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5268 | mini | open | – | – | 011 picture · image · HOS 011 / J4642: Generate 63 remaining free start frames (0 cr Nano Banana 2.1, detached) | J4642 |
 | J5269 | mini | open (after J5268) | – | – | 011 picture · review · HOS 011 / J4642: Independent review of 63 remaining start frames (J5268) and kind=references approval | J4642 |
 | J5271 | any | blocked | gemini | – | 011 picture · chief · HOS 011 / J5267: Independent non-author Chief merge of HOS PR #1016/#1017 and v05 remaining runner approval handoff (£0) | J5267 |
-| J5272 | mini | claimed | claudecode | 2026-12-09T22:57Z | review · Verify condition for J5267 |  |
 
 Recently finished:
 
+- J5272 done: Verify condition for J5267 (done)
 - J5270 done: Verify condition for J4642 (done)
 - J5266 done: HOS 011 / J4642: Update hybrid_runner_v02 pilot waiver gate and write J5262_PILOT_APPROVAL_v01.json (done)
 - J5265 done: OWB 034 Pluto: point the end screen at a public video until Uranus goes live on 20 Dec (Switched ONLY the end-screen video element on OWB 034 Pluto (jaAIgi5WuSM) in Studio CDP 9223 from VIDEO_TYPE_FIXED (Uranus Facts: Why This Planet Has 21-Year Winters / oASsmqZfWU4, showing private warning) to VIDEO_TYPE_BEST_FOR_VIEWER (Best for viewer), saved, reloaded Studio, and verified persisted state (Subscribe: Orbit With Ben 10:25:28-10:46:28 + Video: Best for viewer 10:26:28-10:46:28; layout, title, 4601-char description, Public visibility, and running T044 A/B test all unchanged). Receipt + 034 status.json merged in OWB PR #1839 (0e453368ab); screenshots archived at ~/_desk/J5265/. J5023 restores Uranus once public on 20 Dec.)
@@ -107,4 +107,3 @@ Recently finished:
 - J5261 cancelled: HOS 011 / J4641: Independent non-producer Chief ruling on four pilot plates, merge PR #1014/#1015, and gate J4642 prerequisites (£0) ()
 - J5260 done: Verify condition for J5023 (done)
 - J5259 done: Verify condition for J4000 (done)
-- J5258 done: Verify condition for J2896 (done)
