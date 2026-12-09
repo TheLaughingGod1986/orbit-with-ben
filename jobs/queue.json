@@ -488131,17 +488131,22 @@
           "at": "2026-12-09T15:36Z",
           "by": "claudecode",
           "what": "step 2 of 5 done: Repoint done: build() reproduces HYBRID_SCOPE_v02_J4959 rows+pins exactly; 74/74 hybrid + 62 flow tests pass; branch claudecode/j5251-hos011-repoint-v05"
+        },
+        {
+          "at": "2026-12-09T15:41Z",
+          "by": "claudecode",
+          "what": "step 4 of 5 done: PR #1008 open at 12385135: repoint + entitlement two-step + FRAME_SLOTS_JS + strict Omni slider + model_scope; 82 hybrid tests, flow tests, plan, check_all all pass locally"
         }
       ],
-      "remaining_action": "Post-5-Dec Flow DOM fixes in hybrid_runner_v02 (entitlement, slot JS, Omni slider, model scoping)",
+      "remaining_action": "Waiting for HOS PR #1008 CI; optional read-only Veo Lite DOM read",
       "due": "2026-12-10T12:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Repoint HOS 011 hybrid runner to J4959 v02/v05 scope/plan and live post-5-Dec Flow DOM probes (PR only, no merge/spend)",
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-09T15:36Z",
+        "at": "2026-12-09T15:41Z",
         "by": "claudecode",
         "plan": [
           "Read runner + v02/v05 inputs",
@@ -488150,7 +488155,7 @@
           "Tests + checks",
           "Open PR, CI green"
         ],
-        "note": "Repoint done: build() reproduces HYBRID_SCOPE_v02_J4959 rows+pins exactly; 74/74 hybrid + 62 flow tests pass; branch cla"
+        "note": "PR #1008 open at 12385135: repoint + entitlement two-step + FRAME_SLOTS_JS + strict Omni slider + model_scope; 82 hybrid"
       },
       "taskKeys": [
         "HOS:011"
