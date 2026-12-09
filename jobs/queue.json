@@ -490948,13 +490948,13 @@
       "stage": "sources",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-09T22:40Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-09T22:39Z",
-      "result": "parked for Chief: ww2 PR #388 CLAIMS_CHECK_v01.md. 2 FLAG (Cherbourg wrongly in Fifteenth Army list and as having starved Normandy), 5 CHECK (mines 5-6M, tide 3h before HW, Spalding platoon vs section, E-1 midday, Frankford 800 yd), 9 VERIFIED vs Omaha Beachhead, 26 UNVERIFIABLE (books; Cross-Channel Attack blocked on history.army.mil). Archive 45/45 cited IDs in provenance, 50/50 Commons PD. Film answers WHY it broke; end line lacks Mulberry link. A second pass with Cross-Channel Attack would lift UNVERIFIABLE.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-09T22:39Z",
@@ -490980,11 +490980,16 @@
           "at": "2026-12-09T22:43Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: ww2 PR #388 CLAIMS_CHECK_v01.md. 2 FLAG (Cherbourg wrongly in Fifteenth Army list and as having starved Normandy), 5 CHECK (mines 5-6M, tide 3h before HW, Spalding platoon vs section, E-1 midday, Frankford 800 yd), 9 VERIFIED vs Omaha Beachhead, 26 UNVERIFIABLE (books; Cross-Channel Attack blocked on history.army.mil). Archive 45/45 cited IDs in provenance, 50/50 Commons PD. Film answers WHY it broke; end line lacks Mulberry link. A second pass with Cross-Channel Attack would lift UNVERIFIABLE."
+        },
+        {
+          "at": "2026-12-09T22:51Z",
+          "by": "gemini",
+          "what": "rerouted to gemini"
         }
       ],
       "remaining_action": "Checking spoken claims against sources",
       "due": "2026-12-11T18:00:00Z",
-      "for": "claudecode",
+      "for": "gemini",
       "kind": "facts",
       "plain": "Double checking the facts in the Atlantic Wall script",
       "progress": {
@@ -491002,7 +491007,14 @@
       },
       "taskKeys": [
         "WW2:021"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "blocked",
+        "by": "claudecode"
+      }
     },
     {
       "id": "J5282",
