@@ -434324,9 +434324,14 @@
           "at": "2026-12-09T18:03Z",
           "by": "claudecode",
           "what": "step 3 of 5 done: Sheets and frames inspected; Explorer on-model vs canonical sheet; signalstats: no freeze or light jumps in used windows; P1:01a second hand advances steadily frame to frame (no duplicate hand). Verdicts: KEEP x4 (stills+metrics; motion not perceived)."
+        },
+        {
+          "at": "2026-12-09T18:04Z",
+          "by": "claudecode",
+          "what": "step 5 of 5 done: HOS PR #1015 opened (records only); check_all 011 ALL CHECKS PASS. Reviewer verdict KEEP x4 at exact hashes; moving video/audio not perceived."
         }
       ],
-      "remaining_action": "Write the review record and open the HOS pull request",
+      "remaining_action": "Chief: merge HOS PR 1015 and PR 1014, then close J4641 and release J4642",
       "due": "2026-12-06T12:00:00Z",
       "kind": "qa",
       "plain": "Check the four anesthesia test scenes",
@@ -434339,9 +434344,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 3,
+        "step": 5,
         "of": 5,
-        "at": "2026-12-09T18:03Z",
+        "at": "2026-12-09T18:04Z",
         "by": "claudecode",
         "plan": [
           "Read Chief scope",
@@ -434350,7 +434355,7 @@
           "Write review verdicts",
           "Publish review and finish"
         ],
-        "note": "Sheets and frames inspected; Explorer on-model vs canonical sheet; signalstats: no freeze or light jumps in used windows"
+        "note": "HOS PR #1015 opened (records only); check_all 011 ALL CHECKS PASS. Reviewer verdict KEEP x4 at exact hashes; moving vide"
       },
       "taskKeys": [
         "HOS:011"
