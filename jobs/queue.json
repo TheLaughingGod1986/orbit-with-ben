@@ -489598,20 +489598,32 @@
           "at": "2026-12-09T20:09Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-09T20:09Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Open HOS PR with minimal hybrid_runner_v02 capability-waiver update, unit tests, and J5262_PILOT_APPROVAL_v01.json",
+      "remaining_action": "Inspecting hybrid_runner_v02.py, existing tests, J4641 review, J4640 manifest, and receipts",
       "due": "2026-12-10T06:00:00Z",
       "kind": "assembly",
       "plain": "Update HOS 011 runner pilot gate for J5262 waiver and encode pilot approval",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-09T20:09Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect runner and pilot files",
+          "Update pilot waiver gate and approval JSON",
+          "Add unit tests and verify",
+          "Open PR and await CI"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5267",
