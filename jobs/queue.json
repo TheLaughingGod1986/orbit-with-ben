@@ -487724,21 +487724,34 @@
           "at": "2026-12-09T15:05Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-09T15:05Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Claimed; worktree ready"
         }
       ],
-      "remaining_action": "Fix the 15 flagged facts in P-38 script v04, open a ww2 PR",
+      "remaining_action": "Read the claims check and fix the 15 flagged rows",
       "due": "2026-12-10T18:00:00Z",
       "for": "claudecode",
       "kind": "script",
       "plain": "Fixing the facts the check flagged in the P-38 script",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-09T15:05Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read the 15 flagged rows",
+          "Fix script and narration lines",
+          "Fix SOURCES and provenance",
+          "Check parity, open PR, park"
+        ],
+        "note": "Claimed; worktree ready"
+      },
+      "taskKeys": [
+        "WW2:019"
+      ]
     },
     {
       "id": "J5247",
