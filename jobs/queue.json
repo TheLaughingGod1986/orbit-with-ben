@@ -488344,23 +488344,29 @@
           "at": "2026-12-09T17:13Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-09T17:16Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Read rules, MINI_DOM_VEO_LITE.json, orbit_flow_veo_ui.py, hybrid_runner_v02.py, REGISTRY.json, and existing test suites"
         }
       ],
-      "remaining_action": "Reading studio rules, DOM evidence, and checking disk space",
+      "remaining_action": "Creating clean HOS worktree and applying surgical DOM fixes",
       "due": "2026-12-10T12:00:00Z",
       "kind": "assembly",
       "plain": "Fix two live Flow UI mismatches for Veo 3.1 Lite so HOS 011 pilot scenes P1:01a and P1:01b can run",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-09T17:13Z",
+        "at": "2026-12-09T17:16Z",
         "by": "gemini",
         "plan": [
           "Inspect DOM evidence and rules",
           "Patch orbit_flow_veo_ui, hybrid_runner_v02, and REGISTRY",
           "Add unit tests and run test suites + check_all",
           "Push branch, open HOS PR, verify CI green"
-        ]
+        ],
+        "note": "Read rules, MINI_DOM_VEO_LITE.json, orbit_flow_veo_ui.py, hybrid_runner_v02.py, REGISTRY.json, and existing test suites"
       },
       "taskKeys": [
         "HOS:011"
