@@ -434222,9 +434222,14 @@
           "at": "2026-12-09T17:48Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J4640; PR #1012 and PR #1013 (v04 approval) merged on main; P1:02b and P2:03a already delivered (48 cr)"
+        },
+        {
+          "at": "2026-12-09T17:48Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Preflight PASS: J5253 v04 pilot approval, J4960 start refs, CDP 9222 live, SharedFlowAccounting pending=False liability=0 unposted=0, prior intents P1:02b+P2:03a (48 cr)"
         }
       ],
-      "remaining_action": "Verifying v04 runner approval, shared Flow accounting, and existing P1:02b/P2:03a receipts before running P1:01a and P1:01b",
+      "remaining_action": "Running hybrid_runner_v02 submit for P1:01a and P1:01b (Veo 3.1 - Lite, 5 cr each, 10 cr total)",
       "due": "2026-12-05T18:00:00Z",
       "kind": "video",
       "plain": "Make four anesthesia test scenes",
@@ -434232,7 +434237,7 @@
         "HOS:011"
       ],
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
         "at": "2026-12-09T17:48Z",
         "by": "gemini",
@@ -434243,7 +434248,7 @@
           "Commit pilot records & status via clean worktree PR",
           "Verify CI, post desk/thread reports & release J4641"
         ],
-        "note": "Claimed J4640; PR #1012 and PR #1013 (v04 approval) merged on main; P1:02b and P2:03a already delivered (48 cr)"
+        "note": "Preflight PASS: J5253 v04 pilot approval, J4960 start refs, CDP 9222 live, SharedFlowAccounting pending=False liability="
       }
     },
     {
