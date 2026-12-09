@@ -486842,16 +486842,21 @@
           "at": "2026-12-09T07:11Z",
           "by": "gemini",
           "what": "step 1 of 5 done: CDP 9223 (OWB) and 9460 (HOS) verified signed in; today's 06:40 snapshots landed (OWB 23L/103S, HOS 9L/43S); yta_web/join lifetime schema verified"
+        },
+        {
+          "at": "2026-12-09T07:13Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: OWB read complete: 23/23 longs + 103/103 Shorts, 0 sanity drops, 4/23 OWB longs >= 4% CTR"
         }
       ],
-      "remaining_action": "Read all 23 OWB longs and 103 OWB Shorts lifetime metrics from Studio CDP 9223",
+      "remaining_action": "Read all 9 HOS longs and 43 HOS Shorts lifetime metrics from HOS Studio CDP 9460",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-09T07:11Z",
+        "at": "2026-12-09T07:13Z",
         "by": "gemini",
         "plan": [
           "Check Studio CDP sessions and video lists",
@@ -486860,7 +486865,7 @@
           "Run studio_reach, rebuild analytics report and board",
           "Commit, push and close J5234"
         ],
-        "note": "CDP 9223 (OWB) and 9460 (HOS) verified signed in; today's 06:40 snapshots landed (OWB 23L/103S, HOS 9L/43S); yta_web/joi"
+        "note": "OWB read complete: 23/23 longs + 103/103 Shorts, 0 sanity drops, 4/23 OWB longs >= 4% CTR"
       }
     }
   ],
