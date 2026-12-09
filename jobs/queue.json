@@ -488074,21 +488074,34 @@
           "at": "2026-12-09T15:32Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-09T15:32Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Open minimal HOS PR repointing hybrid_runner_v02.py/prepare_hybrid_v01.py to v02/v05 with post-5-Dec Flow DOM fixes and green CI",
+      "remaining_action": "Reading hybrid_runner_v02, prepare_hybrid_v01 and J4959 v02/v05 files",
       "due": "2026-12-10T12:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Repoint HOS 011 hybrid runner to J4959 v02/v05 scope/plan and live post-5-Dec Flow DOM probes (PR only, no merge/spend)",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-09T15:32Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read runner + v02/v05 inputs",
+          "Repoint scope/plan + prepare build",
+          "Flow DOM fixes",
+          "Tests + checks",
+          "Open PR, CI green"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
