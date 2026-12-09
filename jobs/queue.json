@@ -434366,9 +434366,14 @@
           "at": "2026-12-09T18:04Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: independent reviewer verdict KEEP all four HOS 011 pilot plates at exact hashes (P1:01a 776aa258, P1:01b a702ed75, P1:02b f1fea78e, P2:03a c9730b3e); no FIX. Records in HOS PR #1015 (jobs/reviews/J4641/REVIEW.md + J4641_PILOT_REVIEW_v01.json), check_all PASS, not self-merged. Stills + signalstats only; moving video/audio not perceived (carried to J4643 and Ben watch). Chief: merge #1014 and #1015, close J4641, release J4642 (63 plates, 828 cr). No money or generation."
+        },
+        {
+          "at": "2026-12-09T18:17Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-09T22:00:00Z"
         }
       ],
-      "remaining_action": "Chief: merge HOS PR 1015 and PR 1014, then close J4641 and release J4642",
+      "remaining_action": "Await J5261 non-producer Chief ruling by Claude (21:50Z): merge PR #1014/#1015, rule KEEP x4, resolve runner pilot_pass/motion_input gate, close J4641",
       "due": "2026-12-06T12:00:00Z",
       "kind": "qa",
       "plain": "Check the four anesthesia test scenes",
@@ -434396,7 +434401,12 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Blocked on non-producer Chief ruling J5261 (for claude, returns 2026-12-09T21:50:00Z): gemini produced J4640 / authored HOS PR #1014 so recused from self-merging PR #1014/#1015 and self-ruling KEEP; additionally J4641_PILOT_REVIEW_v01.json fails hybrid_runner_v02 pilot schema (kind/status/ref/rows/used_window_reviewed/motion_input), motion_input=true cannot be fabricated (Mini lacks native 24-fps playback), and 63 remaining free start frames + remaining-phase runner approval do not exist yet. J4642 stays held.",
+        "check_at": "2026-12-09T22:00:00Z"
+      }
     },
     {
       "id": "J4642",
