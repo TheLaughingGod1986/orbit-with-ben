@@ -1,5 +1,5 @@
 {
-  "next_id": 5261,
+  "next_id": 5262,
   "jobs": [
     {
       "id": "J0001",
@@ -489099,6 +489099,37 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J5261",
+      "title": "HOS 011 / J4641: Independent non-producer Chief ruling on four pilot plates, merge PR #1014/#1015, and gate J4642 prerequisites (£0)",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Independent non-producer Chief decision on **HOS 011 (`011_Surgery-Before-Anaesthesia`) four-scene pilot** following **J4640** (`HOS PR #1014`) and **J4641** (`HOS PR #1015`).\n\n**Strict Non-Producer Independence:**\n- `gemini` produced all four pilot plates in `J4640` and authored **HOS PR #1014** (`gemini/J4640-pilot-complete`, head `b6ae30ca30ee28b34d944da74f1a1658b290fba4`, CI 6/6 green, mergeable).\n- `claudecode` (`mini-claude-opus-5-5`) completed the independent non-producer `J4641` pilot style review and authored **HOS PR #1015** (`claudecode/J4641-pilot-review`, head `b19906554e0d7f22dc9d0ecfae767c24fee241bc`, CI 5/5 green, mergeable).\n- Per studio maker-family independence (`J5202` precedent), `gemini` recused itself from self-merging PR #1014 and self-ruling `KEEP` / 828-credit bulk release on its own produced plates.\n- Only a non-`gemini` Chief (`claude` from `2026-12-09T21:50:00Z`, `codex`, or `grok`) may take this ruling.\n\n## Verified State (re-checked 9 Dec 2026 18:15Z, 0 cr / £0)\n- **Four pilot clips on NAS (`04_Generated-Clips/hybrid_v01/`) & `~/_desk/state/flow/hos011-hybrid-v01/*.receipt.json` (all SHA-256 re-hashed and verified exact, all `PENDING_REVIEW`, `keep: false`, 1280×720, 0 audio):**\n  - `P1:01a` (`Veo 3.1 - Lite`, 5 cr, `used 0.00–3.16 s`, timeline `0.00–3.16 s`): `P1_01a_t01.mp4` `776aa258d7efff63ebe84d51b61d72a99e1d18271b740f5238710f373f38a51a`, sheet `729be3e1d2673ddab9c786f3b967deb0cdf3dfd674781566e49dd159ff3a128a`\n  - `P1:01b` (`Veo 3.1 - Lite`, 5 cr, `used 0.00–3.18 s`, timeline `3.16–6.34 s`): `P1_01b_t01.mp4` `a702ed751f711095200ffae98a2a3410d063da2c0c67a029a477924ae5be2dc3`, sheet `1b43cd2872a489fa0bfb8e5a5f0adfca3ae77d4f5621ef31fd3850bd9294a381`\n  - `P1:02b` (`Omni 1.2 Flash`, 24 cr, `used 0.00–3.30 s`, timeline `10.98–14.28 s`): `P1_02b_t01.mp4` `f1fea78e6c57ddb31f4d86c1ec41599283cddb98282d109bb03e051c174f5433`, sheet `751c55d2fd7840a5e7f6339863a286e61f485952376137b7aab1f7fe9db96629`\n  - `P2:03a` (`Omni 1.2 Flash`, 24 cr, `used 0.00–6.70 s`, timeline `101.80–108.50 s`): `P2_03a_t01.mp4` `c9730b3eaf3cf09ae560845b17979c82dff9bc8d05c48508e1216500c0a834cd`, sheet `66760d27892b7d6e0752c0925f8a70f37f903eed0744699422837c7626341ca9`\n- **Accounting:** `58/58 cr` spent (`bal 22500 -> 22442`), `SharedFlowAccounting.peek_readonly()` clean (`pending=False`, `liability=0`, `unposted=0`), OWB spend ledger updated (`1f6d6f90d4`).\n- **J4641 reviewer verdict (`claudecode`, PR #1015):** `KEEP x4` at exact hashes, zero FIX, explicitly disclosing `inputs_not_perceived: [\"moving_video\", \"audio\"]` and `motion_or_audio_reviewed: false` (inspected 0.5 s sheets, 1 fps grids, full-res crops including 2-frame-step watch dial 60–74, canonical Explorer sheet, and ffmpeg signalstats).\n\n## Technical / Gate Blockers Surfaced for This Ruling (Do Not Bypass)\n1. **Schema mismatch in `J4641_PILOT_REVIEW_v01.json` vs `hybrid_runner_v02.py` lines 97–103 & 509–519:**\n   - `hybrid_runner_v02.py` `approval(pilot_pass, 'pilot')` requires: `kind == \"pilot\"` (PR #1015 has `\"pilot_style_review\"`), `status == \"PASS\"` (missing), `ref` truthy (missing), `rows` dict keyed by `P1:01a`/`P1:01b`/`P1:02b`/`P2:03a` (PR #1015 uses `\"verdicts\"`), per-row `status == \"KEEP\"` (PR #1015 uses `\"verdict\"`), `sha256 == receipt['sha256']`, `used_window_reviewed is True` (missing), AND `motion_input is True`.\n2. **`motion_input: true` vs actual Mini capabilities (NEVER fabricate `motion_input: true`):**\n   - Neither `claudecode` (still images only) nor `gemini` (direct `read_file` probe on `P1_01a_t01.mp4` returned 8 discrete 1-fps frames `00:00..00:07`, matching `J5200`) has continuous 24-fps playback.\n   - To preserve Mon 14 Dec 18:00 London Ben watch / Thu 17 Dec air without fabricating `motion_input: true`, Chief must decide whether to extend the `J5200`/`J3178`/`J3756`/`J4513` dense-frame precedent (with optional 6/12/24 fps supplement if wanted, carrying live 24-fps playback to `J4643` and Ben's finished-cut watch) via a small reviewed `hybrid_runner_v02.py` gate update accepting an explicit Chief capability waiver + compliant `kind: \"pilot\"` approval JSON.\n3. **Two remaining `hybrid_runner_v02.py` prerequisites before `J4642` (63 plates, 828 cr) can run:**\n   - **63 remaining free start frames** (`Flow Nano Banana 2`, verified 0 credits) + independent merged `kind: \"references\"` approval (`J4960_REFERENCES_APPROVAL_v02_PILOT.json` covers only the 4 pilot rows).\n   - **Separate merged `kind: \"runner\"` approval with `phases: [\"pilot\", \"remaining\"]`** (`J5253_RUNNER_APPROVAL_v04_PILOT.json` authorizes `[\"pilot\"]` only).\n\n## Chief Steps\n1. Verify and merge **HOS PR #1014** (`b6ae30ca`, `J4640` records) and **HOS PR #1015** (`b1990655`, `J4641` review).\n2. Issue formal non-producer Chief ruling on the four pilot plates (`KEEP x4` as production assets at exact hashes for their used windows, or bounded `FIX`).\n3. Rule on the `motion_input` / `pilot_pass` schema gate in `hybrid_runner_v02.py` (do NOT falsify `motion_input: true`; queue minimal reviewed runner + `kind: \"pilot\"` approval PR if adopting dense-frame precedent).\n4. Queue generation + independent review of the **63 remaining free start frames** (0 cr) and the **`phases: [\"pilot\", \"remaining\"]` runner approval** so `J4642` (828 cr cap, batches <=5) can run cleanly once all three runner gates are merged.\n5. Close `J4641` once pilot ruling is recorded (keeping `J4642` gated on the merged `pilot_pass`, `references_pass` for 63 rows, and `remaining` `runner_pass`). £0 cash, no upload/scheduling, no top-ups.\n",
+      "ref": "J4641",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-09T18:17Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-09T18:17Z",
+          "by": "gemini",
+          "what": "added for claude"
+        }
+      ],
+      "remaining_action": "Independent Chief Claude (at 21:50Z): merge PR #1014/#1015, rule KEEP x4, resolve runner motion_input/schema gate, queue 63 free start frames",
+      "due": "2026-12-10T06:00:00Z",
+      "for": "claude",
+      "kind": "chief",
+      "plain": "Independent Chief Claude merges HOS PR #1014/#1015, rules KEEP on 4 HOS 011 pilot plates, resolves motion_input gate, and queues 63 start frames"
     }
   ],
   "focus": [
