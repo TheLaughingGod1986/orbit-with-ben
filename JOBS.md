@@ -102,6 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5289 | mini | blocked | claudecode | – | 020 sources · for claudecode · facts · WW2 020 Bletchley Park: independent claims check of script v01 (Pass 2 on ww2 PR #389) |  |
 | J5290 | mini | claimed | claudecode | 2026-12-09T23:47Z | assembly · Board data stopped updating at 20:12: find why the Mini's board publish fails and restart it |  |
 | J5291 | mini | open (after J5290) | – | – | assembly · Deploy the board page with the merged Videos-lane fix (PR #1840) |  |
+| J5292 | mini | open (after J5286) | – | – | 020 script · script · WW2 020 Bletchley Park: script v02 fixing J5289 claims check, archive #25/#26/#32, SOURCES URLs, Rule 2/4 and J5286 stranger read |  |
 
 Recently finished:
 
