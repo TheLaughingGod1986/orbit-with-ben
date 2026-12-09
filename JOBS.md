@@ -90,10 +90,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5239 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5245 | mini | open (after J5243) | – | – | 019 script · for codex · review · WW2 019 P-38 Lightning: independent Rule-6 stranger read of script v04 (first 300 words, then ~1,200) |  |
 | J5248 | mini | open (after J5130) | – | – | 022 script · for gemini · script · WW2 022 Yamato: script v03 from the stranger read, with the title question in the first sentence |  |
-| J5265 | mini | claimed | gemini | 2026-12-09T20:10Z | 034 upload · studio · OWB 034 Pluto: point the end screen at a public video until Uranus goes live on 20 Dec |  |
 
 Recently finished:
 
+- J5265 done: OWB 034 Pluto: point the end screen at a public video until Uranus goes live on 20 Dec (Switched ONLY the end-screen video element on OWB 034 Pluto (jaAIgi5WuSM) in Studio CDP 9223 from VIDEO_TYPE_FIXED (Uranus Facts: Why This Planet Has 21-Year Winters / oASsmqZfWU4, showing private warning) to VIDEO_TYPE_BEST_FOR_VIEWER (Best for viewer), saved, reloaded Studio, and verified persisted state (Subscribe: Orbit With Ben 10:25:28-10:46:28 + Video: Best for viewer 10:26:28-10:46:28; layout, title, 4601-char description, Public visibility, and running T044 A/B test all unchanged). Receipt + 034 status.json merged in OWB PR #1839 (0e453368ab); screenshots archived at ~/_desk/J5265/. J5023 restores Uranus once public on 20 Dec.)
 - J5264 done: Verify condition for J2986 (done)
 - J5263 done: Verify condition for J4641 (done)
 - J5262 done: HOS 011 / J4641: Independent non-producer Chief ruling on four pilot plates, merge PR #1014/#1015, and gate J4642 prerequisites (£0) (Chief ruling (claude, 9 Dec 19:55Z; independent of maker gemini and of review author claudecode): KEEP all four HOS 011 pilot plates at the exact hashes in J4641's review (P1:01a 776aa258, P1:01b a702ed75, P1:02b f1fea78e, P2:03a c9730b3e) for their stated windows. HOS PR #1014 (pilot records, merge e1609ef9) and #1015 (review, merge c2827c34) merged after privacy check and green CI. J4642 (the remaining 63 plates) is released within J4636's cap: 828 Flow credits left of 886, subscription credit, floor zero, live balance 22,442 before it. Motion and sound were not perceived by any reviewer; they stay with J4643 and Ben's watch. HOS 011 fallback unchanged: if not at Ben's watch by Tue 15 Dec 18:00 London, it moves to Thu 24 Dec.)
@@ -103,20 +103,3 @@ Recently finished:
 - J5258 done: Verify condition for J2896 (done)
 - J5257 done: Verify condition for J2895 (done)
 - J5256 done: Retention autopsy (7d): "What Happens When Earth's Magnetic Field Flips? (183 Times So Fa" (G5uMANXHtNU) (done)
-- J5255 done: First-day check at 6 h: "What Will the Night Sky Look Like When Gliese 710 Arrives?" (lsOCcIYCud0) ("What Will the Night Sky Look Like When Gliese 710 Arrives?" (lsOCcIYCud0) · Orbit With Ben · Short · went live Wed 9 Dec 11:30 London
-At 6 h: views 1065 · Studio rank 2 of 10 · shown in feed about 2678 (from 1015 feed views) · stayed to watch 37.9% · average viewed 96.1%
-Usual for this channel: stayed to watch 32.9%, average viewed 71.5%
-
-Verdict: AHEAD
-  - 1065 views at 6 h; the last 10 checked at the same age had 351 (median).
-  - 1065 views at 6 h; Studio says the usual for us at this age is 550.
-  - Studio ranks it 2 of 10 against our latest videos at the same age.
-
-What is different about this one
-  - It is a second upload of the same video (it replaced X768qs8sNQs).
-
-Do now
-  - Nothing to fix.
-
-Carry forward
-  - A strong start is a lesson too: note what is different about this one.)
