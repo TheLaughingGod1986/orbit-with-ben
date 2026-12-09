@@ -466072,20 +466072,32 @@
           "at": "2026-12-09T06:22Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-09T06:22Z",
+          "by": "claudecode",
+          "what": "step 3 of 6 done: 06:24Z: 9 Dec window stopped cleanly at 06:19Z (.done=2, window end). Moved [25/37]-[33/37] with full SHA match (9 folders, ~3.6 GB off MiniWork; rescue branch pushed for j3742-hos). Total 33 of 37 handled; 4 left, next [34/37] j3810-hos-listing-audit. .done/log/state kept as *.20261209"
         }
       ],
-      "remaining_action": "Read the 9 Dec sweep result after 06:00Z",
+      "remaining_action": "Run the last 4 folders ([34/37]-[37/37]) in the 10 Dec 01:00-06:00 UTC window, then the read-only inventory rerun",
       "plain": "Move old copies of HOS Flow scripts to the NAS overnight so the safety check can pass",
       "taskKeys": [
         "HOS:008"
       ],
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 3,
+        "of": 6,
         "at": "2026-12-09T06:22Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Run 7 Dec window",
+          "Run 8 Dec window",
+          "Run 9 Dec window",
+          "Run 10 Dec window (last 4 folders)",
+          "Stdin inventory rerun",
+          "Report and close"
+        ],
+        "note": "06:24Z: 9 Dec window stopped cleanly at 06:19Z (.done=2, window end). Moved [25/37]-[33/37] with full SHA match (9 folde"
       }
     },
     {
