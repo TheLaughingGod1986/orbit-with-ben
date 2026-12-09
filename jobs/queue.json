@@ -1,5 +1,5 @@
 {
-  "next_id": 5273,
+  "next_id": 5274,
   "jobs": [
     {
       "id": "J0001",
@@ -490211,6 +490211,36 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J5273",
+      "title": "HOS 011 / J4642: Replace 5 start frames failed in J5269 review (0 cr Nano Banana 2.1)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Queued by claudecode (worker) from J5269 review; £0 cash, 0 Flow credits.\n\n## Goal\nRegenerate ONLY the 5 HOS 011 remaining-phase start frames that failed independent review J5269 (HOS PR #1019, jobs/reviews/J5269/REVIEW.md): P3:03a, P3:07a, P4:02a, P5:04b, P5:13a. Never touch the other 58 J5269-approved rows or the 4 pilot rows.\n\n## Route and safeguards (same as J5268)\n- Same guarded zero-credit Flow Nano Banana 2.1 High 16:9 x1 still route as J5268 (~/_desk/scratch/j5268_mint_remaining_stills.py / _mint_flow_v01_pass1.py guarded_still_create): WriterLock + SharedFlowAccounting clean, live \"Generating will use 0 credits\", balance_before == balance_after on every Create, STOP on any non-zero price. Zero video Creates. At most 2 tries per row; a row still defective after 2 is reported, not retried.\n- Same pinned house refs on every row; the Explorer ref ONLY on P3:07a.\n- Per-row fixes (keep each row's PICTURE_PLAN_v05 action unchanged, add only these constraints):\n  - P3:03a: no framed certificates or diplomas; plain botanical prints or blank frames only. The colleague holds \"steel pincer-style dental forceps\", not a wrench.\n  - P3:07a: watch dial with NO numerals at all (plain ticks only), or show the watch case edge-on/closing so the dial isn't legible. Explorer on-model per the character sheet.\n  - P4:02a and P5:13a: unlabelled glass bottles, or plain blank paper labels with no marks.\n  - P5:04b: no spiral or wire-bound notebooks. Leather-bound or stitched notebooks, or none.\n- Archive under _start_frames_remaining_v01_fix01/ on studio-live (PNG + create + receipt JSON, one contact sheet). Commit records only (no media) in a HOS PR: START_REFERENCES_REMAINING_FIX01_v01.json (runner-compatible {row_id:{path,sha256}} for these 5 rows), <job>_PRODUCTION_RECEIPT_v01.json, <job>_DELIVERY.md with check_all.sh 02_Video-Projects/011_Surgery-Before-Anaesthesia PASS. Status PENDING_REVIEW. No self-approval or self-merge.\n- Then a separate independent non-producer kind=references review of the 5 rows (different agent family from the producer).\n",
+      "ref": "J4642",
+      "film": "011",
+      "stage": "picture",
+      "after": "J5269",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-09T21:42Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-09T21:42Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 011 / J4642: Replace 5 start frames failed in J5269 review (0 cr Nano Banana 2.1)",
+      "due": "2026-12-10T12:00:00Z",
+      "kind": "image",
+      "plain": "Remake 5 HOS 011 start pictures that failed review (stray text, numerals, wrong period notebooks), free route"
     }
   ],
   "focus": [
