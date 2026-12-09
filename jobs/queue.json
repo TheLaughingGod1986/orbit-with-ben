@@ -488089,9 +488089,14 @@
           "at": "2026-12-09T16:10Z",
           "by": "gemini",
           "what": "step 3 of 4 done: Resumed J5250 after J5251 completed (HOS PR #1008 head 12385135, all CI green); independently auditing PR #1008 diff line by line"
+        },
+        {
+          "at": "2026-12-09T16:17Z",
+          "by": "gemini",
+          "what": "step 4 of 4 done: Merged HOS PR #1008 (2a03158a) and PR #1009 (e37d5697, J5250_RUNNER_APPROVAL_v03_PILOT.json sha256 5aea2b7e, phases=['pilot']); programmatic approval() and reference_approval() PASS on origin/main; J4639/J4654/J4640 holds unchanged"
         }
       ],
-      "remaining_action": "Audit HOS PR #1008 diff, verify zero-spend tests/dry-run, merge PR #1008, and merge new pilot-only runner approval",
+      "remaining_action": "Done: HOS PR #1008 and PR #1009 merged; J5250_RUNNER_APPROVAL_v03_PILOT.json verified on HOS main",
       "due": "2026-12-10T12:00:00Z",
       "for": "gemini",
       "kind": "review",
@@ -488100,11 +488105,11 @@
         "HOS:011"
       ],
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-09T16:10Z",
+        "at": "2026-12-09T16:17Z",
         "by": "gemini",
-        "note": "Resumed J5250 after J5251 completed (HOS PR #1008 head 12385135, all CI green); independently auditing PR #1008 diff lin"
+        "note": "Merged HOS PR #1008 (2a03158a) and PR #1009 (e37d5697, J5250_RUNNER_APPROVAL_v03_PILOT.json sha256 5aea2b7e, phases=['pi"
       }
     },
     {
