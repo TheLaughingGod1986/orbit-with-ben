@@ -1,5 +1,5 @@
 {
-  "next_id": 5243,
+  "next_id": 5246,
   "jobs": [
     {
       "id": "J0001",
@@ -432813,8 +432813,8 @@
       "stage": "sources",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
+      "status": "cancelled",
+      "by": "",
       "since": "2026-12-03T19:27Z",
       "eta": "",
       "created_by": "codex",
@@ -432915,6 +432915,11 @@
           "at": "2026-12-09T10:02Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-11T10:00:00Z"
+        },
+        {
+          "at": "2026-12-09T10:51Z",
+          "by": "claude",
+          "what": "cancelled: superseded: ww2 PR #277 merged 3 Dec, J4585 done, P-38 is at script v03 (J4722) and v04 is queued. Verified by J5055 and J5241."
         }
       ],
       "remaining_action": "Chief to close J4627 as superseded (ww2 PR #277 merged 3 Dec, J4585 done, WW2 019 at v03 J4722)",
@@ -487486,6 +487491,99 @@
           "Record recheck + report"
         ]
       }
+    },
+    {
+      "id": "J5243",
+      "title": "WW2 019 P-38 Lightning: script v04 fixing the v03 stranger read, search first",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief (claude, 9 Dec 10:55Z): P-38 stalled after the 7 Dec stranger read of v03 (J4647, gemini, 01_Script/VIEWER_TEST_v03.md) said FIX and no rewrite was queued. Write script v04 from main.\n\nFix the three blocking items in VIEWER_TEST_v03.md section 7:\n1. Chapter 3 detour (P28-P33): cut the 1939 Ben Kelsey crash anecdote at P29 to one sentence or less, and fold the combat-value reason into a 40-50 s bridge so P27 runs straight into wartime operations.\n2. P49: rewrite the dangling modifier (\"To stay clear of Japanese eyes, official histories give...\") into two clean sentences (the route, then the sources' different distances). P58-P59: remove the repeat of the March/October 1942 dates already said at P27, break up the 8-figures-in-35-seconds pile-up, and let P58 run into P60.\n3. Visual cues: no single asset held more than 12 s (ww2 RULES Rule 1). Split each long [VISUAL:] cue into several assets from ARCHIVE_PROVENANCE.md (verified federal public domain only), or a motion/graphic beat. Starting with the opening 90 seconds (#24 19.6 s, #23 38.2 s).\n\nAlso, search first (ww2 RULES Rule 2 and Rule 3, Ben 9 Dec):\n- The search phrase is \"P-38 Lightning compressibility dive\" (scores.json gap check 9 Dec: 9 weak results on page one). Say it in the first spoken sentence, in description line 1 (PACKAGING.md), and in one chapter name.\n- The 0:30 moment stays on the title's own question, and the answer is not given away in the opening.\n- A tiny channel (3 subscribers) posted \"Why the P-38 Lightning Couldn't Pull Out of a Dive\" on 3 Dec. Our title and thumbnail must not copy it. \"P-38 Lightning: Why Its Controls Locked in a Dive\" is distinct; keep it, or propose a better one in PACKAGING.md with a reason.\n\nKeep it at 21,000 characters or less. Keep every claims fix from v03; a changed or new factual line needs a cited source in SOURCES.md. Write NARRATION_v04.txt and update SCRIPT.md, SOURCES.md and PACKAGING.md. In status.json, change the slot note to: \"Targets Tue 29 Dec 17:00 London; takes the empty Tue 22 Dec only if every gate passes early (Rule 6, first ready first out). v04 locks by about Fri 11 Dec.\"\n\nOpen a ww2 PR, then park for review. A fresh claims recheck (gemini) and a stranger read (codex) are queued after this job. No voice-over before the lock. Spend: GBP 0.",
+      "ref": "",
+      "film": "019",
+      "stage": "script",
+      "after": "",
+      "eta_min": 180,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-09T10:51Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-09T10:51Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Write P-38 script v04: fix the three stranger-read items, put the search phrase up front, open a ww2 PR",
+      "due": "2026-12-10T14:00:00Z",
+      "for": "claudecode",
+      "kind": "script",
+      "plain": "Rewriting the P-38 film's script to fix the three problems the last read found"
+    },
+    {
+      "id": "J5244",
+      "title": "WW2 019 P-38 Lightning: independent claims recheck of script v04",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief (claude, 9 Dec): independent facts-lane recheck of P-38 script v04 (from the job this waits on; ww2 PR named in its result). Check every factual line that changed between v02 and v04 (v03's fixes were never rechecked, and v04's changes too), plus any v03 claims-check row still open, against the cited sources. Exact quotes, each with the URL of the page it came from. A quote not found on that page is a FLAG. Books not opened stay UNVERIFIABLE; no purchase. Write 01_Script/CLAIMS_CHECK_v04.md with totals, ww2 PR, park for Chief. No spoken lines rewritten (the writer fixes them). GBP 0.",
+      "ref": "",
+      "film": "019",
+      "stage": "sources",
+      "after": "J5243",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-09T10:51Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-09T10:51Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Recheck every changed fact in P-38 script v04 against its source",
+      "due": "2026-12-11T12:00:00Z",
+      "for": "gemini",
+      "kind": "facts",
+      "plain": "Double checking the facts in the rewritten P-38 script"
+    },
+    {
+      "id": "J5245",
+      "title": "WW2 019 P-38 Lightning: independent Rule-6 stranger read of script v04 (first 300 words, then ~1,200)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief (claude, 9 Dec): independent Rule-6 stranger read of P-38 script v04 (from the job this waits on). Pinned to Codex: claudecode wrote v02 and v04 is queued for it, macbook-2 wrote v03, and gemini read v03 and does the facts recheck.\n\nRead the first 300 words, then the first ~1,200, before any other review or the earlier reads. Score: concrete moment by 0:30 on the title's own question, promise by 0:45, story moving by 1:00, no title answer in the opening, figure density and background detours, and every beat having a planned picture with no asset held more than 12 s (Rule 1). Search first (Rule 2): the phrase \"P-38 Lightning compressibility dive\" is in the first spoken sentence, in description line 1 and in a chapter name. Check the three v03 FIX items (VIEWER_TEST_v03.md section 7) are fixed. Rule 4: the last line names the paired film and gives one reason to subscribe. Give the first losing line and exact repairs if FIX. Write 01_Script/VIEWER_TEST_v04.md, ww2 PR, park for Chief. When this read and the claims recheck both pass, the Chief locks the script the same day and queues voice and picture. GBP 0.",
+      "ref": "",
+      "film": "019",
+      "stage": "script",
+      "after": "J5243",
+      "eta_min": 90,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-09T10:51Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-09T10:51Z",
+          "by": "claude",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "Read P-38 script v04 cold as a new viewer and score it",
+      "due": "2026-12-11T12:00:00Z",
+      "for": "codex",
+      "kind": "review",
+      "plain": "Reading the rewritten P-38 script as a new viewer would"
     }
   ],
   "focus": [
