@@ -489809,9 +489809,14 @@
           "at": "2026-12-09T20:42Z",
           "by": "gemini",
           "what": "step 2 of 4 done: 7/63 verified PNG+create+receipt under _start_frames_remaining_v01/ (all 1376x768, bal 22442->22442, 0 cr); tmux J5268-stills running cleanly (~40 min remaining)"
+        },
+        {
+          "at": "2026-12-09T20:47Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: 15/63 verified (P1:02a..P2:04b, 1376x768, bal 22442->22442, 0 cr); releasing ahead of 25-min turn limit while tmux J5268-stills completes remaining 48 rows"
         }
       ],
-      "remaining_action": "Monitoring detached tmux J5268-stills (7/63 verified, P1:07b in flight, ~43s/row, 0 credits spent)",
+      "remaining_action": "Detached tmux J5268-stills running (15/63 verified, 0 cr spent, ETA ~21:20Z); next run checks .done then packages sheets & PR",
       "due": "2026-12-10T10:00:00Z",
       "kind": "image",
       "plain": "Generate 63 free start frames for remaining HOS 011 anesthesia scenes",
@@ -489819,7 +489824,7 @@
       "progress": {
         "step": 2,
         "of": 4,
-        "at": "2026-12-09T20:42Z",
+        "at": "2026-12-09T20:47Z",
         "by": "gemini",
         "plan": [
           "Inspect refs & Flow readiness",
@@ -489827,7 +489832,7 @@
           "Run & verify detached batch",
           "Package sheets & PR records"
         ],
-        "note": "7/63 verified PNG+create+receipt under _start_frames_remaining_v01/ (all 1376x768, bal 22442->22442, 0 cr); tmux J5268-s"
+        "note": "15/63 verified (P1:02a..P2:04b, 1376x768, bal 22442->22442, 0 cr); releasing ahead of 25-min turn limit while tmux J5268"
       },
       "taskKeys": [
         "HOS:011"
