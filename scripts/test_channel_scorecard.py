@@ -114,7 +114,8 @@ class Recommendations(unittest.TestCase):
                 for j in range(n): (base/f'{j}.json').write_text('{"date":"x"}')
             (root/'studio').mkdir()
             (root/'studio/plan.json').write_text(json.dumps([{'id':'studio-portfolio-2026-12','scope':'studio','steps':[]}]))
-            with patch.object(c,'monthly',side_effect=month):
+            where=lambda slug: root/('channels/ww2/05_Analytics' if slug=='ww2' else '05_Analytics/'+slug)
+            with patch.object(c,'monthly',side_effect=month), patch.object(c.channels,'analytics_dir',side_effect=where):
                 r=c.section(root,dt.datetime(2027,3,1,10,tzinfo=UTC))
                 self.assertIn('stopping',r['channels'][0]['channelVerdict'])
                 self.assertIn('Keep four',r['channels'][0]['shortsVerdict'])
