@@ -487609,17 +487609,22 @@
           "at": "2026-12-09T11:10Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-09T11:11Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Diffed v02/v03/v04 (50/73 paragraphs changed from v02; 73/73 SCRIPT/NARRATION parity PASS; 60 spoken FLAGs + 7 UNVERIFIABLE from v02 mapped; 73 v04 visual cues extracted)"
         }
       ],
-      "remaining_action": "Diffing P-38 script v02, v03, and v04 (PR #384) and auditing open CLAIMS_CHECK_v02 rows",
+      "remaining_action": "Fetching all 10 cited official sources and Commons metadata to verify exact quotes",
       "due": "2026-12-11T12:00:00Z",
       "for": "gemini",
       "kind": "facts",
       "plain": "Double checking the facts in the rewritten P-38 script",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-09T11:10Z",
+        "at": "2026-12-09T11:11Z",
         "by": "gemini",
         "plan": [
           "Diff v02-v04 and audit open claims",
@@ -487627,7 +487632,8 @@
           "Verify cited web sources batch 2",
           "Write CLAIMS_CHECK_v04.md",
           "Run checks and open WW2 PR"
-        ]
+        ],
+        "note": "Diffed v02/v03/v04 (50/73 paragraphs changed from v02; 73/73 SCRIPT/NARRATION parity PASS; 60 spoken FLAGs + 7 UNVERIFIA"
       },
       "taskKeys": [
         "WW2:019"
