@@ -465535,13 +465535,13 @@
       "stage": "picture",
       "after": "J4994",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-09T06:22Z",
-      "eta": "2026-12-09T08:22Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-06T11:47Z",
-      "result": "",
+      "result": "Waiting for: Next NAS move window opens 10 Dec 01:00 UTC. Then: confirm tmux J4983-sweep is not running and ~/_desk/logs/J4983-sweep.done is absent (9 Dec files already moved aside as *.20261209), NAS mounted, and relaunch: tmux new -d -s J4983-sweep with python3 ~/_desk/J4983/run_sweep.py logging to ~/_desk/logs/J4983-sweep.log and exit code to ~/_desk/logs/J4983-sweep.done (resumes from sweep_state.json; next is [34/37] j3810-hos-listing-audit). 4 folders left at ~35 min each, so it should finish (.done=0) by about 03:30Z. Then run the read-only stdin inventory rerun (coverage, blocking by class, account sha unchanged), report and close",
       "history": [
         {
           "at": "2026-12-06T11:47Z",
@@ -466077,6 +466077,16 @@
           "at": "2026-12-09T06:22Z",
           "by": "claudecode",
           "what": "step 3 of 6 done: 06:24Z: 9 Dec window stopped cleanly at 06:19Z (.done=2, window end). Moved [25/37]-[33/37] with full SHA match (9 folders, ~3.6 GB off MiniWork; rescue branch pushed for j3742-hos). Total 33 of 37 handled; 4 left, next [34/37] j3810-hos-listing-audit. .done/log/state kept as *.20261209"
+        },
+        {
+          "at": "2026-12-09T06:22Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: Next NAS move window opens 10 Dec 01:00 UTC. Then: confirm tmux J4983-sweep is not running and ~/_desk/logs/J4983-sweep.done is absent (9 Dec files already moved aside as *.20261209), NAS mounted, and relaunch: tmux new -d -s J4983-sweep with python3 ~/_desk/J4983/run_sweep.py logging to ~/_desk/logs/J4983-sweep.log and exit code to ~/_desk/logs/J4983-sweep.done (resumes from sweep_state.json; next is [34/37] j3810-hos-listing-audit). 4 folders left at ~35 min each, so it should finish (.done=0) by about 03:30Z. Then run the read-only stdin inventory rerun (coverage, blocking by class, account sha unchanged), report and close"
+        },
+        {
+          "at": "2026-12-09T06:22Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-10T01:00:00Z"
         }
       ],
       "remaining_action": "Run the last 4 folders ([34/37]-[37/37]) in the 10 Dec 01:00-06:00 UTC window, then the read-only inventory rerun",
@@ -466098,6 +466108,12 @@
           "Report and close"
         ],
         "note": "06:24Z: 9 Dec window stopped cleanly at 06:19Z (.done=2, window end). Moved [25/37]-[33/37] with full SHA match (9 folde"
+      },
+      "hold": {
+        "type": "date",
+        "condition": "Next NAS move window opens 10 Dec 01:00 UTC. Then: confirm tmux J4983-sweep is not running and ~/_desk/logs/J4983-sweep.done is absent (9 Dec files already moved aside as *.20261209), NAS mounted, and relaunch: tmux new -d -s J4983-sweep with python3 ~/_desk/J4983/run_sweep.py logging to ~/_desk/logs/J4983-sweep.log and exit code to ~/_desk/logs/J4983-sweep.done (resumes from sweep_state.json; next is [34/37] j3810-hos-listing-audit). 4 folders left at ~35 min each, so it should finish (.done=0) by about 03:30Z. Then run the read-only stdin inventory rerun (coverage, blocking by class, account sha unchanged), report and close",
+        "check_at": "2026-12-10T01:00:00Z",
+        "release": "auto"
       }
     },
     {
