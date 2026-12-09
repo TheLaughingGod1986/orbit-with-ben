@@ -94,6 +94,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5235 | mini | blocked | gemini | – | 005 upload · studio · FOH 005: 7-day post-swap read for St Nazaire (aW1cF9DPcY8) on Challenger E v02 '4 TONS' (9-15 Dec Pacific) | J5232,J5082,ww2#383 |
 | J5239 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5245 | mini | open (after J5243) | – | – | 019 script · for codex · review · WW2 019 P-38 Lightning: independent Rule-6 stranger read of script v04 (first 300 words, then ~1,200) |  |
+| J5246 | mini | open | – | – | 019 script · for claudecode · script · WW2 019 P-38 Lightning: script v04b fixing the v04 claims check (13 FLAG, 2 UNVERIFIABLE) |  |
+| J5247 | mini | open (after J5246) | – | – | 019 sources · for gemini · facts · WW2 019 P-38 Lightning: recheck of the rows changed in script v04b |  |
 
 Recently finished:
 
