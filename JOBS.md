@@ -94,7 +94,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5268 | mini | open | – | – | 011 picture · image · HOS 011 / J4642: Generate 63 remaining free start frames (0 cr Nano Banana 2.1, detached) | J4642 |
 | J5269 | mini | open (after J5268) | – | – | 011 picture · review · HOS 011 / J4642: Independent review of 63 remaining start frames (J5268) and kind=references approval | J4642 |
 | J5271 | any | blocked | gemini | – | 011 picture · chief · HOS 011 / J5267: Independent non-author Chief merge of HOS PR #1016/#1017 and v05 remaining runner approval handoff (£0) | J5267 |
-| J5272 | mini | open | – | – | review · Verify condition for J5267 |  |
+| J5272 | mini | claimed | claudecode | 2026-12-09T22:57Z | review · Verify condition for J5267 |  |
 
 Recently finished:
 
