@@ -435644,9 +435644,14 @@
           "at": "2026-12-09T15:08Z",
           "by": "claude",
           "what": "Chief (9 Dec): J5249 posts Flow entry 8 at its quoted charge to clear the J4659 accounting wait. Fallback: if HOS 011 is not at Ben's watch by Tue 15 Dec 18:00 London, it moves to Thu 24 Dec 18:00."
+        },
+        {
+          "at": "2026-12-09T15:23Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-10T06:00:00Z"
         }
       ],
-      "remaining_action": "Await HOS 011 score confirmation, Chief J4960 review/merge of HOS PR 947 + kind=references approval, J4679 runner re-pin, and J4659 accounting settlement",
+      "remaining_action": "Await J5250 HOS 011 pilot runner re-pin/repoint approval (J4659 accounting hold cleared by J5249)",
       "due": "2026-12-05T08:00:00Z",
       "kind": "image",
       "plain": "Make free start frames for the anesthesia test scenes",
@@ -435667,11 +435672,8 @@
       },
       "hold": {
         "type": "input",
-        "condition": "PARTLY MET at 2026-12-09T08:40Z (J5236): (1) MET HOS PR 947 MERGED at 877f4f7f (HOS main now c5264bf0); PR 996 MERGED; (2) MET J4960 done (gemini acting Chief, 8 Dec 09:54Z); (3) MET HOS 011 07_Edit-Project/J4960_REFERENCES_APPROVAL_v02_PILOT.json kind=references status=PASS sha256 4bdf2882 present beside J4639_RUNNER_APPROVAL_v02_PILOT.json. STILL UNMET (4): J4679 runner re-pin after PR 908 still OPEN and unclaimed (no progress); J4659 guarded accounting apply still BLOCKED (J4983 NAS sweep/compatible-inventory hold, check_at 2026-12-09T08:00Z passed, recheck not yet run). Needs J4679 done and J4659 resolved, then reopen. No release, no generation, no spend.",
-        "check_at": "2026-12-09T14:30:00Z",
-        "last_recheck": "J5236",
-        "checked_at": "2026-12-09T08:33:30+00:00",
-        "checked_by": "claudecode"
+        "condition": "J4659 ACCOUNTING CONDITION REMOVED (J5249 Chief ruling, 2026-12-09T15:22Z): Flow ledger entry 8 (HOS:008:P05:13_rods_spread:J2241:t1, 100 cr) posted under WriterLock (account.jsonl b8edeb51 -> b50ed1eaf14361e51d3effcd888c263b5f234025a4c3103ea7d96fe41fb00843; spend ledger unchanged 90264edd; HOS PR #1007 merged at 41f7100fcd2549e87f17d14d4bb1fa7d8b23de78). Independent read-back: unposted=0, liability=0, pending=False; hybrid_runner_v02.py line-414 gate OPEN. Previously MET: (1) HOS PR #947 merged at 877f4f7f; (2) J4960 done; (3) J4960_REFERENCES_APPROVAL_v02_PILOT.json (4bdf2882) merged covering all four pilot start frames. ONLY REMAINING CONDITION: J5250 (replaces J4679 without stale after:J4659) independent non-producer pilot runner re-pin / v02-v05 scope alignment check. No release, no generation, no spend.",
+        "check_at": "2026-12-10T06:00:00Z"
       }
     },
     {
