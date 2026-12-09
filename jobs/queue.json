@@ -487624,17 +487624,22 @@
           "at": "2026-12-09T11:17Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Major spoken/visual catch on PTM p. 74 scan: Dive Limits placard states 20 M.P.H. (not 35 mph as claimed in P58 and V58 — OCR garbled '20' as '3f'); also flagged #48 Commons caption noting 5 swastikas vs ARCHIVE_PROVENANCE 'zero swastikas' claim, and #37 undated/assumed-USAAF metadata"
+        },
+        {
+          "at": "2026-12-09T11:19Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Completed audit of all 50 changed paragraphs, 67 v02 open rows, 10 source URLs, and 73 visual cues/36 Commons IDs. Verdict: FIXES REQUIRED BEFORE LOCK (1 spoken FLAG: P58 35 mph vs PTM p.74 scan 20 M.P.H.; 3 SOURCES.md FLAGs incl. NHHC 404 URL; 9 visual/provenance FLAGs incl. V58, V10, V70, #63 ELINT Droopsnoot, #47/#36/#37 provenance, #48 swastikas, #15 V69 label)"
         }
       ],
-      "remaining_action": "Auditing all 50 changed paragraphs, 73 visual cues, and PACKAGING.md against opened primary sources",
+      "remaining_action": "Writing 01_Script/CLAIMS_CHECK_v04.md in clean ww2 worktree and machine-verifying every quote",
       "due": "2026-12-11T12:00:00Z",
       "for": "gemini",
       "kind": "facts",
       "plain": "Double checking the facts in the rewritten P-38 script",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-09T11:17Z",
+        "at": "2026-12-09T11:19Z",
         "by": "gemini",
         "plan": [
           "Diff v02-v04 and audit open claims",
@@ -487643,7 +487648,7 @@
           "Write CLAIMS_CHECK_v04.md",
           "Run checks and open WW2 PR"
         ],
-        "note": "Major spoken/visual catch on PTM p. 74 scan: Dive Limits placard states 20 M.P.H. (not 35 mph as claimed in P58 and V58 "
+        "note": "Completed audit of all 50 changed paragraphs, 67 v02 open rows, 10 source URLs, and 73 visual cues/36 Commons IDs. Verdi"
       },
       "taskKeys": [
         "WW2:019"
