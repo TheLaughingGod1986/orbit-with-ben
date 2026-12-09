@@ -291,6 +291,22 @@ class RealYouTubeState(unittest.TestCase):
         self.assertEqual(by["HOS:009"]["version"], "")  # v02 was the Shorts scripts, not a cut
         self.assertEqual((by["HOS:006"]["lane"], by["HOS:006"]["version"]), ("ready", "v06"))
 
+    def test_retired_cut_is_marked_and_left_out_of_the_counts(self):
+        # 9 Dec 2026: private duplicates and Shorts stopped on purpose sat in To do and read as work.
+        args = dict(
+            hos={"films": [{"id": "004", "title": "What's Really Inside an Atom?", "air": "2026-10-15"}]},
+            owb=[{"film": "022", "title": "Is the Sun Getting Brighter?", "air": "2026-10-18"}],
+            briefs={}, jobs=[], checks={}, now=self.NOW, public=self.PUBLIC, titles={},
+            uploads={"OWB:022": [{"videoId": "h8HGfyShEHI", "privacyStatus": "private", "publishAt": "2026-10-18T17:00:00Z"}]},
+            overrides={"retired": {"HOS:004": "Duplicate of a public copy"}},
+        )
+        doc = vt.build_videos(**args)
+        by = {v["key"]: v for v in doc["videos"]}
+        self.assertEqual(by["HOS:004"]["retired"], "Duplicate of a public copy")
+        self.assertNotIn("retired", by["OWB:022"])
+        counted = sum(l["count"] for l in doc["lanes"])
+        self.assertEqual(counted, sum(1 for v in doc["videos"] if not v.get("collapsed") and not v.get("retired")))
+
     def test_short_slug_titles_are_clean(self):
         self.assertEqual(vt.clean_short_slug("friday_2026-10-16_last_star"), "Last star")
         self.assertEqual(vt.clean_short_slug("mon30_comets"), "Comets")
