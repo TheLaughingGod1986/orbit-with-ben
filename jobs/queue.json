@@ -491594,22 +491594,28 @@
           "at": "2026-12-09T23:33Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-09T23:34Z",
+          "by": "claudecode",
+          "what": "step 3 of 3 done: Deployed board page from clean origin/main 7f03081 (includes PR #1840). Cloudflare Pages deployment 16fcd93f-9ff5-4bf0-bd49-38d80fa1e711 (Production, branch main), version aff7d0139428fd1b (was 43ca675a549c7869). Checks on board.oppti.dev: / /tracker /ai /version.json 200; /board 302 to /; X-Robots-Tag noindex, nofollow on / and /tracker; live version.json = dist version.json; live / carries the v.retired videoLane guard. No billing change, no Vercel."
         }
       ],
-      "remaining_action": "Build the board site from clean main",
+      "remaining_action": "Done",
       "due": "2026-12-10T09:00:00Z",
       "kind": "assembly",
       "plain": "Putting the board's fix for old private copies live",
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-09T23:33Z",
+        "at": "2026-12-09T23:34Z",
         "by": "claudecode",
         "plan": [
           "Build from clean main",
           "Deploy to Cloudflare Pages",
           "Check live routes and record"
-        ]
+        ],
+        "note": "Deployed board page from clean origin/main 7f03081 (includes PR #1840). Cloudflare Pages deployment 16fcd93f-9ff5-4bf0-b"
       }
     },
     {
