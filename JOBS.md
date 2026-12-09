@@ -95,6 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5229 | mini | blocked | gemini | – | studio · Read back Round-1 thumbnail tests T055, T056, T057 on ziKBPJ6FY0U, m09jUdwC5hk and Yk1tLh23rko (14-day) |  |
 | J5231 | mini | open | – | – | studio · Field Order History analytics read aW1cF9DPcY8 7d |  |
 | J5232 | any | open | – | – | review · Field Order History rules review aW1cF9DPcY8 7d |  |
+| J5233 | mini | open | – | – | studio · Field Order History channel totals read 2026-12-09 |  |
 
 Recently finished:
 
