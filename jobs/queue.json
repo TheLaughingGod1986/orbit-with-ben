@@ -491171,13 +491171,13 @@
       "stage": "sources",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "macbook",
       "since": "2026-12-09T22:54Z",
-      "eta": "2026-12-10T00:54Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-09T22:39Z",
-      "result": "",
+      "result": "parked for Chief: J5285 brief explicitly excludes Gemini ('Not gemini (the writer)', authored WW2 020 script v01 in J4622). macbook claimed J5285 via macbook_portable (stripping for=claudecode) and fell back to gemini because MacBook claude (paused until 2026-12-10T00:17:30Z) and codex (paused until 2026-12-10T00:14:55Z) are down. Stopped with no script/PR files read or changed and ww2 draft PR #389 (branch j5285-020-claims-check, Pass 1 of 2 by claudecode) untouched; all checkouts remain clean on main. Please reopen pinned to Mini (--mini-only) for claudecode (or codex) to complete Pass 2 on PR #389 so macbook does not re-claim on Gemini in a loop. GBP 0.",
       "history": [
         {
           "at": "2026-12-09T22:39Z",
@@ -491213,6 +491213,11 @@
           "at": "2026-12-09T22:54Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-09T23:01Z",
+          "by": "macbook",
+          "what": "blocked: parked for Chief: J5285 brief explicitly excludes Gemini ('Not gemini (the writer)', authored WW2 020 script v01 in J4622). macbook claimed J5285 via macbook_portable (stripping for=claudecode) and fell back to gemini because MacBook claude (paused until 2026-12-10T00:17:30Z) and codex (paused until 2026-12-10T00:14:55Z) are down. Stopped with no script/PR files read or changed and ww2 draft PR #389 (branch j5285-020-claims-check, Pass 1 of 2 by claudecode) untouched; all checkouts remain clean on main. Please reopen pinned to Mini (--mini-only) for claudecode (or codex) to complete Pass 2 on PR #389 so macbook does not re-claim on Gemini in a loop. GBP 0."
         }
       ],
       "remaining_action": "Pass 2: primary quote URLs for ~35 pending claims, then park for Chief",
