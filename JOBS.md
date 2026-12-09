@@ -93,6 +93,9 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5202 | any | blocked | gemini | – | HOS:013 picture · chief · HOS 013 row 63: independent Chief review, merge J5201 VIDEO_PASS (HOS PR #997), rule KEEP on take 8 & OWB PR #1810 cleanup (£0) | J5201 |
 | J5217 | cloud | blocked | gemini | – | for claude · chief · Non-producer Chief sign-off: merge repaired PR #1745, PASS v02 hashes, close J4876, decide Round-1 arming | PR#1745 |
 | J5220 | mini | blocked | claudecode | – | studio · OWB J01 (ileYnHpLLCU): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5218 Option A step 2) | J5218 |
+| J5225 | mini | blocked | – | – | 015 upload · studio · FOH 015 Higgins Boat (FY9D-R2ORPo): 7-day read with impressions by source (5-11 Dec Pacific) |  |
+| J5226 | mini | blocked | – | – | 006 upload · studio · FOH 006 Mosquito (9YeKm3e2xto): 48-hour and 7-day reads with impressions by source |  |
+| J5227 | mini | blocked | – | – | 018 upload · studio · FOH 018 Stuka (YR4Hbvg5-iw): 7-day read with impressions by source (15-21 Dec Pacific) |  |
 
 Recently finished:
 

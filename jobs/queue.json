@@ -1,5 +1,5 @@
 {
-  "next_id": 5225,
+  "next_id": 5228,
   "jobs": [
     {
       "id": "J0001",
@@ -473692,7 +473692,7 @@
       "title": "FOH 004: 7-day post-retitle impressions read for 54sAav3iMQw ('WW2 Submarine Torpedoes')",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Follow-up from J5071 (7 Dec 2026 12:37Z retitle of 54sAav3iMQw from 'Mark 14 Torpedo: Why Perfect Hits Failed' to 'WW2 Submarine Torpedoes: Why Perfect Hits Failed', searched phrase 'ww2 submarine'). Read-only FOH Studio CDP 9222 + YouTube Data/Analytics API check of completed post-retitle Pacific days (8-14 Dec / available completed days, explicitly noting data availability and 3-way T&C status per Rule 8; never straddle the 7 Dec retitle). Compare against pre-retitle baseline (6 Search impr, 0% CTR, 0 views in first 5 days). Write dated report in 02_Video-Projects/004_Why-US-Submarine-Torpedoes-Failed-21-Months/12_Analytics/ and record outcome in status.json. £0.",
+      "body": "Follow-up from J5071 (7 Dec 2026 12:37Z retitle of 54sAav3iMQw from 'Mark 14 Torpedo: Why Perfect Hits Failed' to 'WW2 Submarine Torpedoes: Why Perfect Hits Failed', searched phrase 'ww2 submarine'). Read-only FOH Studio CDP 9222 + YouTube Data/Analytics API check of completed post-retitle Pacific days (8-14 Dec / available completed days, explicitly noting data availability and 3-way T&C status per Rule 8; never straddle the 7 Dec retitle). Compare against pre-retitle baseline (6 Search impr, 0% CTR, 0 views in first 5 days). Write dated report in 02_Video-Projects/004_Why-US-Submarine-Torpedoes-Failed-21-Months/12_Analytics/ and record outcome in status.json. £0.\n\nChief (claude, 9 Dec): Record impressions by traffic source (Ben, 9 Dec 2026: does search get clicks, then does YouTube pick the film up). In FOH Studio (CDP 9222, channel UCu94mInMFosxu3W0H6jlI6Q, reuse the tab, never play the video), Analytics > Reach > 'Impressions and how they led to watch time' / traffic sources for the exact Pacific window: impressions and click rate for YouTube search, Suggested videos, Browse features, External and Other. Import with 07_Content-Ops/scripts/field-order-studio-import.ts, putting them in that window's `reachBySource` (search, suggested, browse, external, other: {impressions, ctr}); a value Studio hides is null with a `missing` reason, never 0. The Score tab card shows them. Read-only, £0.",
       "ref": "J5071",
       "film": "004",
       "stage": "upload",
@@ -473725,6 +473725,11 @@
           "at": "2026-12-07T12:43Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-14T13:00:00Z"
+        },
+        {
+          "at": "2026-12-09T00:25Z",
+          "by": "claude",
+          "what": "add impressions by traffic source to the read"
         }
       ],
       "remaining_action": "Read completed post-retitle Pacific-day impressions, CTR, traffic sources, AVD and views for 54sAav3iMQw in FOH Studio and Data/Analytics API, 7 days after J5071 retitle",
@@ -475111,7 +475116,7 @@
       "title": "Field Order History analytics read YR4Hbvg5-iw 48h",
       "needs": "mini",
       "repo": "ww2",
-      "body": "J5088 post-launch handoff & J3006 read-only learning loop. Channel UCu94mInMFosxu3W0H6jlI6Q (Field Order History); video YR4Hbvg5-iw (WW2 018 — Ju 87 Stuka: How Auto Pull-Out Beat 6-G Blackouts); 48h read due at 2026-12-14T17:05:00Z (48 hours after scheduled normal go-public at 2026-12-12T17:00:00Z).\n\nRead ww2/studio/RULES.md and ww2/00_Brand/PLAYBOOK.md. Use the configured Studio browser (port 9222) and reuse existing Studio tab under desk-lock studio; verify CHANNEL_ID = UCu94mInMFosxu3W0H6jlI6Q before reading. Never play the public watch page. No saves, account switching, publishing, title or thumbnail changes, spend or sign-in.\n\nCollect and report:\n- Stranger impressions, CTR percent, views, watch hours, AVD, average percentage viewed, 0:30 retention, full retention curve/checkpoints, traffic-source breakdown (Suggested, Browse, Search), and new/returning viewers.\n- Confirm single C launch thumbnail (6-G DIVE) intact (no Test & Compare running).\n- Analytics period must be 2026-12-12 through 2026-12-13, inclusive (Pacific dates matching the API); wait for reporting lag with a typed input wait rather than substituting lifetime. Keep API views, hours, average seconds/percentage, subscribers, sources and retention/checkpoints.\n\nImport a strict dated read using 07_Content-Ops/scripts/field-order-studio-import.ts, merging with earlier windows. For suppressed or unavailable fields, use null and a missing reason, never zero. Record the video/window as attempted. Do not persist raw browser responses, credentials or account identity. Commit generated analytics from a clean worktree and report collection evidence on the studio thread. READS.md and board.json rebuild automatically.\n\nIf CTR/impressions triggers fire under Rule 8, recommend the single fix (never change live packaging in this read-only job). £0.\n\nChief (claude, 8 Dec): Stuka now goes public Tue 15 Dec 17:00 London (J5185), so every date above moves 3 days later: this one is due 2026-12-17T17:05:00Z (was 2026-12-14T17:05:00Z).",
+      "body": "J5088 post-launch handoff & J3006 read-only learning loop. Channel UCu94mInMFosxu3W0H6jlI6Q (Field Order History); video YR4Hbvg5-iw (WW2 018 — Ju 87 Stuka: How Auto Pull-Out Beat 6-G Blackouts); 48h read due at 2026-12-14T17:05:00Z (48 hours after scheduled normal go-public at 2026-12-12T17:00:00Z).\n\nRead ww2/studio/RULES.md and ww2/00_Brand/PLAYBOOK.md. Use the configured Studio browser (port 9222) and reuse existing Studio tab under desk-lock studio; verify CHANNEL_ID = UCu94mInMFosxu3W0H6jlI6Q before reading. Never play the public watch page. No saves, account switching, publishing, title or thumbnail changes, spend or sign-in.\n\nCollect and report:\n- Stranger impressions, CTR percent, views, watch hours, AVD, average percentage viewed, 0:30 retention, full retention curve/checkpoints, traffic-source breakdown (Suggested, Browse, Search), and new/returning viewers.\n- Confirm single C launch thumbnail (6-G DIVE) intact (no Test & Compare running).\n- Analytics period must be 2026-12-12 through 2026-12-13, inclusive (Pacific dates matching the API); wait for reporting lag with a typed input wait rather than substituting lifetime. Keep API views, hours, average seconds/percentage, subscribers, sources and retention/checkpoints.\n\nImport a strict dated read using 07_Content-Ops/scripts/field-order-studio-import.ts, merging with earlier windows. For suppressed or unavailable fields, use null and a missing reason, never zero. Record the video/window as attempted. Do not persist raw browser responses, credentials or account identity. Commit generated analytics from a clean worktree and report collection evidence on the studio thread. READS.md and board.json rebuild automatically.\n\nIf CTR/impressions triggers fire under Rule 8, recommend the single fix (never change live packaging in this read-only job). £0.\n\nChief (claude, 8 Dec): Stuka now goes public Tue 15 Dec 17:00 London (J5185), so every date above moves 3 days later: this one is due 2026-12-17T17:05:00Z (was 2026-12-14T17:05:00Z).\n\nChief (claude, 9 Dec): Record impressions by traffic source (Ben, 9 Dec 2026: does search get clicks, then does YouTube pick the film up). In FOH Studio (CDP 9222, channel UCu94mInMFosxu3W0H6jlI6Q, reuse the tab, never play the video), Analytics > Reach > 'Impressions and how they led to watch time' / traffic sources for the exact Pacific window: impressions and click rate for YouTube search, Suggested videos, Browse features, External and Other. Import with 07_Content-Ops/scripts/field-order-studio-import.ts, putting them in that window's `reachBySource` (search, suggested, browse, external, other: {impressions, ctr}); a value Studio hides is null with a `missing` reason, never 0. The Score tab card shows them. Read-only, £0.",
       "ref": "",
       "film": "018",
       "stage": "upload",
@@ -475134,6 +475139,11 @@
           "at": "2026-12-08T09:24Z",
           "by": "claude",
           "what": "due 2026-12-17T17:05:00Z (Stuka rescheduled)"
+        },
+        {
+          "at": "2026-12-09T00:25Z",
+          "by": "claude",
+          "what": "add impressions by traffic source to the read"
         }
       ],
       "remaining_action": "Wait until 2026-12-14T17:05:00Z, then collect and import YR4Hbvg5-iw 48h analytics for Pacific 2026-12-12..2026-12-13",
@@ -486049,6 +486059,111 @@
           "Record figures and run judge"
         ],
         "note": "Saved 05_Analytics/owb/launch/ileYnHpLLCU.json; verdict USUAL, 0 faults"
+      }
+    },
+    {
+      "id": "J5225",
+      "title": "FOH 015 Higgins Boat (FY9D-R2ORPo): 7-day read with impressions by source (5-11 Dec Pacific)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Day-7 read for the first single-thumbnail launch (prediction #26's 7-day half, #36). Window 5-11 Dec Pacific (Studio custom range).\n\nRecord impressions by traffic source (Ben, 9 Dec 2026: does search get clicks, then does YouTube pick the film up). In FOH Studio (CDP 9222, channel UCu94mInMFosxu3W0H6jlI6Q, reuse the tab, never play the video), Analytics > Reach > 'Impressions and how they led to watch time' / traffic sources for the exact Pacific window: impressions and click rate for YouTube search, Suggested videos, Browse features, External and Other. Import with 07_Content-Ops/scripts/field-order-studio-import.ts, putting them in that window's `reachBySource` (search, suggested, browse, external, other: {impressions, ctr}); a value Studio hides is null with a `missing` reason, never 0. The Score tab card shows them. Read-only, £0.",
+      "ref": "",
+      "film": "015",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 25,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-09T00:25Z",
+      "result": "Waiting for: 2026-12-12",
+      "history": [
+        {
+          "at": "2026-12-09T00:25Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "FOH 015 Higgins Boat (FY9D-R2ORPo): 7-day read with impressions by source (5-11 Dec Pacific)",
+      "due": "2026-12-13T12:00:00Z",
+      "kind": "studio",
+      "hold": {
+        "type": "date",
+        "condition": "the read window has closed and Studio has reported it (2026-12-12T17:10:00Z)",
+        "check_at": "2026-12-12T17:10:00Z",
+        "release": "auto"
+      }
+    },
+    {
+      "id": "J5226",
+      "title": "FOH 006 Mosquito (9YeKm3e2xto): 48-hour and 7-day reads with impressions by source",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Mosquito goes public Sat 12 Dec 17:00 London. 48-hour read for 12-13 Dec Pacific on or after 14 Dec 17:05Z (this job), then hold again with --type date --release-at-time to 2026-12-19T17:10:00Z for the 7-day read (12-18 Dec Pacific). Its 48-hour read is the third pass launch, which gives the Score tab its first firm impressions estimate.\n\nRecord impressions by traffic source (Ben, 9 Dec 2026: does search get clicks, then does YouTube pick the film up). In FOH Studio (CDP 9222, channel UCu94mInMFosxu3W0H6jlI6Q, reuse the tab, never play the video), Analytics > Reach > 'Impressions and how they led to watch time' / traffic sources for the exact Pacific window: impressions and click rate for YouTube search, Suggested videos, Browse features, External and Other. Import with 07_Content-Ops/scripts/field-order-studio-import.ts, putting them in that window's `reachBySource` (search, suggested, browse, external, other: {impressions, ctr}); a value Studio hides is null with a `missing` reason, never 0. The Score tab card shows them. Read-only, £0.",
+      "ref": "",
+      "film": "006",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 25,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-09T00:25Z",
+      "result": "Waiting for: 2026-12-14",
+      "history": [
+        {
+          "at": "2026-12-09T00:25Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "FOH 006 Mosquito (9YeKm3e2xto): 48-hour and 7-day reads with impressions by source",
+      "due": "2026-12-15T12:00:00Z",
+      "kind": "studio",
+      "hold": {
+        "type": "date",
+        "condition": "the read window has closed and Studio has reported it (2026-12-14T17:10:00Z)",
+        "check_at": "2026-12-14T17:10:00Z",
+        "release": "auto"
+      }
+    },
+    {
+      "id": "J5227",
+      "title": "FOH 018 Stuka (YR4Hbvg5-iw): 7-day read with impressions by source (15-21 Dec Pacific)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Stuka goes public Tue 15 Dec 17:00 London; its 48-hour read is J5092. This is the day-7 read, window 15-21 Dec Pacific.\n\nRecord impressions by traffic source (Ben, 9 Dec 2026: does search get clicks, then does YouTube pick the film up). In FOH Studio (CDP 9222, channel UCu94mInMFosxu3W0H6jlI6Q, reuse the tab, never play the video), Analytics > Reach > 'Impressions and how they led to watch time' / traffic sources for the exact Pacific window: impressions and click rate for YouTube search, Suggested videos, Browse features, External and Other. Import with 07_Content-Ops/scripts/field-order-studio-import.ts, putting them in that window's `reachBySource` (search, suggested, browse, external, other: {impressions, ctr}); a value Studio hides is null with a `missing` reason, never 0. The Score tab card shows them. Read-only, £0.",
+      "ref": "",
+      "film": "018",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 25,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-09T00:25Z",
+      "result": "Waiting for: 2026-12-22",
+      "history": [
+        {
+          "at": "2026-12-09T00:25Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "FOH 018 Stuka (YR4Hbvg5-iw): 7-day read with impressions by source (15-21 Dec Pacific)",
+      "due": "2026-12-23T12:00:00Z",
+      "kind": "studio",
+      "hold": {
+        "type": "date",
+        "condition": "the read window has closed and Studio has reported it (2026-12-22T17:10:00Z)",
+        "check_at": "2026-12-22T17:10:00Z",
+        "release": "auto"
       }
     }
   ],
