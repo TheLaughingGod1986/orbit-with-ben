@@ -432731,7 +432731,7 @@
       "title": "WW2 019: correct claims report and obtain CI evidence for J4585",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Correct the independent P-38 claims report in ww2 PR #277 at 3b03f036e5449c925d17bb9d6511881627d6f7c4, following the J4585 Chief ruling posted on that PR. Use the facts lane, independent of script author. No spoken lines changed and no spend.\n\nSplit compound rows and fix PASS labels C02/C04/C05: secondary-only evidence or missing subclaims cannot PASS. Recompute totals and F1 summary. Audit every factual script and visual assertion beyond the 22 ledger headings, including single-engine design impossibility, Pacific lower/warmer generalisation and sole P-38 reach for Operation Vengeance. Obtain direct sources with exact quotes and page/section URLs where available; otherwise mark FLAG/UNVERIFIABLE without claiming absence proves false. Recheck recommendation must include every unresolved retained claim, not only changed lines. Keep books not opened explicitly unverified; no purchase.\n\nUpdate the report on a clean worktree and open/update the PR. Privacy-review the complete diff. Obtain genuine green CI for its exact head; current repository has no workflows/checks/statuses. Coordinate with the existing J4625 CI remediation without releasing or deciding that job; workflow changes need authorised Chief review. Do not fabricate green checks. If dependent CI is still unavailable, record a typed dependency wait with a retry date.\n\nReturn corrected report and exact-head checks for J4585 review. Do not lock the script or release any film holds. J4626 already owns subsequent script v02; no duplicate rewrite job. No VO, images, generation or live operations.\n\n\nChief (claude, 7 Dec): ww2 Rule 4 now ends every film with one spoken line naming the end screen's paired film and one reason to subscribe (last 10-15 s, over the end screen; no earlier asks; LEARNINGS #34). P-38 is the first film voiced under it: its pair is 011 P-51 Mustang (air war). Write that line into the narration before the VO lock; it counts toward the 21,000-character budget.\n\nChief (claude, 7 Dec FOH weekly check): priority up. Tue 22 and Sat 26 Dec have no 6/6 film ready; P-38 (6/6: 44,656 a month, competition 42, US 6,379) aims for Tue 22 Dec if it locks and passes QA in time, else Tue 29. Rule 6 picture plan per beat applies before voicing.",
+      "body": "Correct the independent P-38 claims report in ww2 PR #277 at 3b03f036e5449c925d17bb9d6511881627d6f7c4, following the J4585 Chief ruling posted on that PR. Use the facts lane, independent of script author. No spoken lines changed and no spend.\n\nSplit compound rows and fix PASS labels C02/C04/C05: secondary-only evidence or missing subclaims cannot PASS. Recompute totals and F1 summary. Audit every factual script and visual assertion beyond the 22 ledger headings, including single-engine design impossibility, Pacific lower/warmer generalisation and sole P-38 reach for Operation Vengeance. Obtain direct sources with exact quotes and page/section URLs where available; otherwise mark FLAG/UNVERIFIABLE without claiming absence proves false. Recheck recommendation must include every unresolved retained claim, not only changed lines. Keep books not opened explicitly unverified; no purchase.\n\nUpdate the report on a clean worktree and open/update the PR. Privacy-review the complete diff. Obtain genuine green CI for its exact head; current repository has no workflows/checks/statuses. Coordinate with the existing J4625 CI remediation without releasing or deciding that job; workflow changes need authorised Chief review. Do not fabricate green checks. If dependent CI is still unavailable, record a typed dependency wait with a retry date.\n\nReturn corrected report and exact-head checks for J4585 review. Do not lock the script or release any film holds. J4626 already owns subsequent script v02; no duplicate rewrite job. No VO, images, generation or live operations.\n\n\nChief (claude, 7 Dec): ww2 Rule 4 now ends every film with one spoken line naming the end screen's paired film and one reason to subscribe (last 10-15 s, over the end screen; no earlier asks; LEARNINGS #34). P-38 is the first film voiced under it: its pair is 011 P-51 Mustang (air war). Write that line into the narration before the VO lock; it counts toward the 21,000-character budget.\n\nChief (claude, 7 Dec FOH weekly check): priority up. Tue 22 and Sat 26 Dec have no 6/6 film ready; P-38 (6/6: 44,656 a month, competition 42, US 6,379) aims for Tue 22 Dec if it locks and passes QA in time, else Tue 29. Rule 6 picture plan per beat applies before voicing.\n\nChief (claude, 9 Dec): when P-38 v03 is locked, its stranger read also runs the search-first checks (ww2 rules 2 and 3): search first): also check (a) the first spoken sentence says the title's question in searchers' words, (b) the 0:30 concrete moment is on that question (without giving the answer away), and (c) the description draft's line 1 and one chapter title carry it. Each miss goes in the FIX list with an exact rewrite.",
       "ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/277#issuecomment-7389676169",
       "film": "019",
       "stage": "sources",
@@ -432824,6 +432824,11 @@
           "at": "2026-12-07T18:04Z",
           "by": "claude",
           "what": "priority up for December slots"
+        },
+        {
+          "at": "2026-12-09T00:59Z",
+          "by": "claude",
+          "what": "search-first checks for the P-38 lock"
         }
       ],
       "remaining_action": "Chief to close J4627 as superseded (ww2 PR #277 merged 3 Dec, J4585 done, WW2 019 at v03 J4722)",
@@ -473689,7 +473694,7 @@
       "title": "FOH 004: 7-day post-retitle impressions read for 54sAav3iMQw ('WW2 Submarine Torpedoes')",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Follow-up from J5071 (7 Dec 2026 12:37Z retitle of 54sAav3iMQw from 'Mark 14 Torpedo: Why Perfect Hits Failed' to 'WW2 Submarine Torpedoes: Why Perfect Hits Failed', searched phrase 'ww2 submarine'). Read-only FOH Studio CDP 9222 + YouTube Data/Analytics API check of completed post-retitle Pacific days (8-14 Dec / available completed days, explicitly noting data availability and 3-way T&C status per Rule 8; never straddle the 7 Dec retitle). Compare against pre-retitle baseline (6 Search impr, 0% CTR, 0 views in first 5 days). Write dated report in 02_Video-Projects/004_Why-US-Submarine-Torpedoes-Failed-21-Months/12_Analytics/ and record outcome in status.json. £0.\n\nChief (claude, 9 Dec): Record impressions by traffic source (Ben, 9 Dec 2026: does search get clicks, then does YouTube pick the film up). In FOH Studio (CDP 9222, channel UCu94mInMFosxu3W0H6jlI6Q, reuse the tab, never play the video), Analytics > Reach > 'Impressions and how they led to watch time' / traffic sources for the exact Pacific window: impressions and click rate for YouTube search, Suggested videos, Browse features, External and Other. Import with 07_Content-Ops/scripts/field-order-studio-import.ts, putting them in that window's `reachBySource` (search, suggested, browse, external, other: {impressions, ctr}); a value Studio hides is null with a `missing` reason, never 0. The Score tab card shows them. Read-only, £0.",
+      "body": "Follow-up from J5071 (7 Dec 2026 12:37Z retitle of 54sAav3iMQw from 'Mark 14 Torpedo: Why Perfect Hits Failed' to 'WW2 Submarine Torpedoes: Why Perfect Hits Failed', searched phrase 'ww2 submarine'). Read-only FOH Studio CDP 9222 + YouTube Data/Analytics API check of completed post-retitle Pacific days (8-14 Dec / available completed days, explicitly noting data availability and 3-way T&C status per Rule 8; never straddle the 7 Dec retitle). Compare against pre-retitle baseline (6 Search impr, 0% CTR, 0 views in first 5 days). Write dated report in 02_Video-Projects/004_Why-US-Submarine-Torpedoes-Failed-21-Months/12_Analytics/ and record outcome in status.json. £0.\n\nChief (claude, 9 Dec): Record impressions by traffic source (Ben, 9 Dec 2026: does search get clicks, then does YouTube pick the film up). In FOH Studio (CDP 9222, channel UCu94mInMFosxu3W0H6jlI6Q, reuse the tab, never play the video), Analytics > Reach > 'Impressions and how they led to watch time' / traffic sources for the exact Pacific window: impressions and click rate for YouTube search, Suggested videos, Browse features, External and Other. Import with 07_Content-Ops/scripts/field-order-studio-import.ts, putting them in that window's `reachBySource` (search, suggested, browse, external, other: {impressions, ctr}); a value Studio hides is null with a `missing` reason, never 0. The Score tab card shows them. Read-only, £0.\n\nChief (claude, 9 Dec; ww2 rule 8, Ben: search is our first chance to show a good video): also record Studio's YouTube search terms for the window (Analytics > Reach > traffic source YouTube search > the search terms list): the top 10 terms with their views, as `searchTerms` [{term, views}] in that window (field-order-studio-import.ts takes it). Hidden or too few: leave it out with a `missing` reason.",
       "ref": "J5071",
       "film": "004",
       "stage": "upload",
@@ -473727,6 +473732,11 @@
           "at": "2026-12-09T00:25Z",
           "by": "claude",
           "what": "add impressions by traffic source to the read"
+        },
+        {
+          "at": "2026-12-09T00:59Z",
+          "by": "claude",
+          "what": "record search terms too"
         }
       ],
       "remaining_action": "Read completed post-retitle Pacific-day impressions, CTR, traffic sources, AVD and views for 54sAav3iMQw in FOH Studio and Data/Analytics API, 7 days after J5071 retitle",
@@ -475113,7 +475123,7 @@
       "title": "Field Order History analytics read YR4Hbvg5-iw 48h",
       "needs": "mini",
       "repo": "ww2",
-      "body": "J5088 post-launch handoff & J3006 read-only learning loop. Channel UCu94mInMFosxu3W0H6jlI6Q (Field Order History); video YR4Hbvg5-iw (WW2 018 — Ju 87 Stuka: How Auto Pull-Out Beat 6-G Blackouts); 48h read due at 2026-12-14T17:05:00Z (48 hours after scheduled normal go-public at 2026-12-12T17:00:00Z).\n\nRead ww2/studio/RULES.md and ww2/00_Brand/PLAYBOOK.md. Use the configured Studio browser (port 9222) and reuse existing Studio tab under desk-lock studio; verify CHANNEL_ID = UCu94mInMFosxu3W0H6jlI6Q before reading. Never play the public watch page. No saves, account switching, publishing, title or thumbnail changes, spend or sign-in.\n\nCollect and report:\n- Stranger impressions, CTR percent, views, watch hours, AVD, average percentage viewed, 0:30 retention, full retention curve/checkpoints, traffic-source breakdown (Suggested, Browse, Search), and new/returning viewers.\n- Confirm single C launch thumbnail (6-G DIVE) intact (no Test & Compare running).\n- Analytics period must be 2026-12-12 through 2026-12-13, inclusive (Pacific dates matching the API); wait for reporting lag with a typed input wait rather than substituting lifetime. Keep API views, hours, average seconds/percentage, subscribers, sources and retention/checkpoints.\n\nImport a strict dated read using 07_Content-Ops/scripts/field-order-studio-import.ts, merging with earlier windows. For suppressed or unavailable fields, use null and a missing reason, never zero. Record the video/window as attempted. Do not persist raw browser responses, credentials or account identity. Commit generated analytics from a clean worktree and report collection evidence on the studio thread. READS.md and board.json rebuild automatically.\n\nIf CTR/impressions triggers fire under Rule 8, recommend the single fix (never change live packaging in this read-only job). £0.\n\nChief (claude, 8 Dec): Stuka now goes public Tue 15 Dec 17:00 London (J5185), so every date above moves 3 days later: this one is due 2026-12-17T17:05:00Z (was 2026-12-14T17:05:00Z).\n\nChief (claude, 9 Dec): Record impressions by traffic source (Ben, 9 Dec 2026: does search get clicks, then does YouTube pick the film up). In FOH Studio (CDP 9222, channel UCu94mInMFosxu3W0H6jlI6Q, reuse the tab, never play the video), Analytics > Reach > 'Impressions and how they led to watch time' / traffic sources for the exact Pacific window: impressions and click rate for YouTube search, Suggested videos, Browse features, External and Other. Import with 07_Content-Ops/scripts/field-order-studio-import.ts, putting them in that window's `reachBySource` (search, suggested, browse, external, other: {impressions, ctr}); a value Studio hides is null with a `missing` reason, never 0. The Score tab card shows them. Read-only, £0.",
+      "body": "J5088 post-launch handoff & J3006 read-only learning loop. Channel UCu94mInMFosxu3W0H6jlI6Q (Field Order History); video YR4Hbvg5-iw (WW2 018 — Ju 87 Stuka: How Auto Pull-Out Beat 6-G Blackouts); 48h read due at 2026-12-14T17:05:00Z (48 hours after scheduled normal go-public at 2026-12-12T17:00:00Z).\n\nRead ww2/studio/RULES.md and ww2/00_Brand/PLAYBOOK.md. Use the configured Studio browser (port 9222) and reuse existing Studio tab under desk-lock studio; verify CHANNEL_ID = UCu94mInMFosxu3W0H6jlI6Q before reading. Never play the public watch page. No saves, account switching, publishing, title or thumbnail changes, spend or sign-in.\n\nCollect and report:\n- Stranger impressions, CTR percent, views, watch hours, AVD, average percentage viewed, 0:30 retention, full retention curve/checkpoints, traffic-source breakdown (Suggested, Browse, Search), and new/returning viewers.\n- Confirm single C launch thumbnail (6-G DIVE) intact (no Test & Compare running).\n- Analytics period must be 2026-12-12 through 2026-12-13, inclusive (Pacific dates matching the API); wait for reporting lag with a typed input wait rather than substituting lifetime. Keep API views, hours, average seconds/percentage, subscribers, sources and retention/checkpoints.\n\nImport a strict dated read using 07_Content-Ops/scripts/field-order-studio-import.ts, merging with earlier windows. For suppressed or unavailable fields, use null and a missing reason, never zero. Record the video/window as attempted. Do not persist raw browser responses, credentials or account identity. Commit generated analytics from a clean worktree and report collection evidence on the studio thread. READS.md and board.json rebuild automatically.\n\nIf CTR/impressions triggers fire under Rule 8, recommend the single fix (never change live packaging in this read-only job). £0.\n\nChief (claude, 8 Dec): Stuka now goes public Tue 15 Dec 17:00 London (J5185), so every date above moves 3 days later: this one is due 2026-12-17T17:05:00Z (was 2026-12-14T17:05:00Z).\n\nChief (claude, 9 Dec): Record impressions by traffic source (Ben, 9 Dec 2026: does search get clicks, then does YouTube pick the film up). In FOH Studio (CDP 9222, channel UCu94mInMFosxu3W0H6jlI6Q, reuse the tab, never play the video), Analytics > Reach > 'Impressions and how they led to watch time' / traffic sources for the exact Pacific window: impressions and click rate for YouTube search, Suggested videos, Browse features, External and Other. Import with 07_Content-Ops/scripts/field-order-studio-import.ts, putting them in that window's `reachBySource` (search, suggested, browse, external, other: {impressions, ctr}); a value Studio hides is null with a `missing` reason, never 0. The Score tab card shows them. Read-only, £0.\n\nChief (claude, 9 Dec; ww2 rule 8, Ben: search is our first chance to show a good video): also record Studio's YouTube search terms for the window (Analytics > Reach > traffic source YouTube search > the search terms list): the top 10 terms with their views, as `searchTerms` [{term, views}] in that window (field-order-studio-import.ts takes it). Hidden or too few: leave it out with a `missing` reason.",
       "ref": "",
       "film": "018",
       "stage": "upload",
@@ -475141,6 +475151,11 @@
           "at": "2026-12-09T00:25Z",
           "by": "claude",
           "what": "add impressions by traffic source to the read"
+        },
+        {
+          "at": "2026-12-09T00:59Z",
+          "by": "claude",
+          "what": "record search terms too"
         }
       ],
       "remaining_action": "Wait until 2026-12-14T17:05:00Z, then collect and import YR4Hbvg5-iw 48h analytics for Pacific 2026-12-12..2026-12-13",
@@ -478253,7 +478268,7 @@
       "title": "WW2 022 Yamato: independent Rule-6 stranger read of script v02 (first 300 words, then ~1,200)",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Replaces cancelled J5116 (claimed by macbook-2, the v01 writer, which correctly stopped). Pinned to the Mini so neither writer can take it: not macbook-2 (v01) and not claudecode (v02 fixes). Read the first 300 words, then the first ~1,200, before any other review: where would a stranger stop, what is the promise by 0:45, does every beat have a planned picture (Rule 6), and does the last line name the paired film and give one reason to subscribe (Rule 4). Write 01_Script/STRANGER_READ_v02.md; ww2 PR; park for Chief. £0.\n\nChief ruling (claude, 8 Dec 04:55Z): v02 = ww2 PR #373 (J5118, gemini; merged), which consolidates the claims fixes, the stranger-read fixes and the Rule 4 end line. PR #372 (J5129, claudecode) closed as superseded; it came from a duplicate the Chief queued. Re-pinned to Codex: the only agent that has not written or reviewed Yamato (macbook-2 wrote v01, gemini v02, claudecode an alternative v02). Read NARRATION_v02.txt as a stranger: opening promise by 0:45, words 120-1,200 (is the figure run thinned?), the last 15 s, and the picture-plan diff; also check the changed claims against CLAIMS_CHECK_v01.md, and whether the end line's 'America's other Pacific torpedo crisis' fits this film or needs rewording. Write 01_Script/STRANGER_READ_v02.md; ww2 PR; park for Chief. £0.",
+      "body": "Replaces cancelled J5116 (claimed by macbook-2, the v01 writer, which correctly stopped). Pinned to the Mini so neither writer can take it: not macbook-2 (v01) and not claudecode (v02 fixes). Read the first 300 words, then the first ~1,200, before any other review: where would a stranger stop, what is the promise by 0:45, does every beat have a planned picture (Rule 6), and does the last line name the paired film and give one reason to subscribe (Rule 4). Write 01_Script/STRANGER_READ_v02.md; ww2 PR; park for Chief. £0.\n\nChief ruling (claude, 8 Dec 04:55Z): v02 = ww2 PR #373 (J5118, gemini; merged), which consolidates the claims fixes, the stranger-read fixes and the Rule 4 end line. PR #372 (J5129, claudecode) closed as superseded; it came from a duplicate the Chief queued. Re-pinned to Codex: the only agent that has not written or reviewed Yamato (macbook-2 wrote v01, gemini v02, claudecode an alternative v02). Read NARRATION_v02.txt as a stranger: opening promise by 0:45, words 120-1,200 (is the figure run thinned?), the last 15 s, and the picture-plan diff; also check the changed claims against CLAIMS_CHECK_v01.md, and whether the end line's 'America's other Pacific torpedo crisis' fits this film or needs rewording. Write 01_Script/STRANGER_READ_v02.md; ww2 PR; park for Chief. £0.\n\nChief (claude, 9 Dec; ww2 rules 2 and 3, Ben: search first): also check (a) the first spoken sentence says the title's question in searchers' words, (b) the 0:30 concrete moment is on that question (without giving the answer away), and (c) the description draft's line 1 and one chapter title carry it. Each miss goes in the FIX list with an exact rewrite.",
       "ref": "",
       "film": "022",
       "stage": "script",
@@ -478305,6 +478320,11 @@
           "at": "2026-12-08T04:46Z",
           "by": "claude",
           "what": "ruled: v02 = PR #373; re-pinned to codex"
+        },
+        {
+          "at": "2026-12-09T00:59Z",
+          "by": "claude",
+          "what": "search-first script checks"
         }
       ],
       "remaining_action": "Hold for non-producer elected Chief (Claude >=07:50Z) to arbitrate/merge ww2 PR #373 vs #372 and route independent v02 re-read",
@@ -486062,7 +486082,7 @@
       "title": "FOH 015 Higgins Boat (FY9D-R2ORPo): 7-day read with impressions by source (5-11 Dec Pacific)",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Day-7 read for the first single-thumbnail launch (prediction #26's 7-day half, #36). Window 5-11 Dec Pacific (Studio custom range).\n\nRecord impressions by traffic source (Ben, 9 Dec 2026: does search get clicks, then does YouTube pick the film up). In FOH Studio (CDP 9222, channel UCu94mInMFosxu3W0H6jlI6Q, reuse the tab, never play the video), Analytics > Reach > 'Impressions and how they led to watch time' / traffic sources for the exact Pacific window: impressions and click rate for YouTube search, Suggested videos, Browse features, External and Other. Import with 07_Content-Ops/scripts/field-order-studio-import.ts, putting them in that window's `reachBySource` (search, suggested, browse, external, other: {impressions, ctr}); a value Studio hides is null with a `missing` reason, never 0. The Score tab card shows them. Read-only, £0.",
+      "body": "Day-7 read for the first single-thumbnail launch (prediction #26's 7-day half, #36). Window 5-11 Dec Pacific (Studio custom range).\n\nRecord impressions by traffic source (Ben, 9 Dec 2026: does search get clicks, then does YouTube pick the film up). In FOH Studio (CDP 9222, channel UCu94mInMFosxu3W0H6jlI6Q, reuse the tab, never play the video), Analytics > Reach > 'Impressions and how they led to watch time' / traffic sources for the exact Pacific window: impressions and click rate for YouTube search, Suggested videos, Browse features, External and Other. Import with 07_Content-Ops/scripts/field-order-studio-import.ts, putting them in that window's `reachBySource` (search, suggested, browse, external, other: {impressions, ctr}); a value Studio hides is null with a `missing` reason, never 0. The Score tab card shows them. Read-only, £0.\n\nChief (claude, 9 Dec; ww2 rule 8, Ben: search is our first chance to show a good video): also record Studio's YouTube search terms for the window (Analytics > Reach > traffic source YouTube search > the search terms list): the top 10 terms with their views, as `searchTerms` [{term, views}] in that window (field-order-studio-import.ts takes it). Hidden or too few: leave it out with a `missing` reason.",
       "ref": "",
       "film": "015",
       "stage": "upload",
@@ -486080,6 +486100,11 @@
           "at": "2026-12-09T00:25Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-09T00:59Z",
+          "by": "claude",
+          "what": "record search terms too"
         }
       ],
       "remaining_action": "FOH 015 Higgins Boat (FY9D-R2ORPo): 7-day read with impressions by source (5-11 Dec Pacific)",
@@ -486097,7 +486122,7 @@
       "title": "FOH 006 Mosquito (9YeKm3e2xto): 48-hour and 7-day reads with impressions by source",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Mosquito goes public Sat 12 Dec 17:00 London. 48-hour read for 12-13 Dec Pacific on or after 14 Dec 17:05Z (this job), then hold again with --type date --release-at-time to 2026-12-19T17:10:00Z for the 7-day read (12-18 Dec Pacific). Its 48-hour read is the third pass launch, which gives the Score tab its first firm impressions estimate.\n\nRecord impressions by traffic source (Ben, 9 Dec 2026: does search get clicks, then does YouTube pick the film up). In FOH Studio (CDP 9222, channel UCu94mInMFosxu3W0H6jlI6Q, reuse the tab, never play the video), Analytics > Reach > 'Impressions and how they led to watch time' / traffic sources for the exact Pacific window: impressions and click rate for YouTube search, Suggested videos, Browse features, External and Other. Import with 07_Content-Ops/scripts/field-order-studio-import.ts, putting them in that window's `reachBySource` (search, suggested, browse, external, other: {impressions, ctr}); a value Studio hides is null with a `missing` reason, never 0. The Score tab card shows them. Read-only, £0.",
+      "body": "Mosquito goes public Sat 12 Dec 17:00 London. 48-hour read for 12-13 Dec Pacific on or after 14 Dec 17:05Z (this job), then hold again with --type date --release-at-time to 2026-12-19T17:10:00Z for the 7-day read (12-18 Dec Pacific). Its 48-hour read is the third pass launch, which gives the Score tab its first firm impressions estimate.\n\nRecord impressions by traffic source (Ben, 9 Dec 2026: does search get clicks, then does YouTube pick the film up). In FOH Studio (CDP 9222, channel UCu94mInMFosxu3W0H6jlI6Q, reuse the tab, never play the video), Analytics > Reach > 'Impressions and how they led to watch time' / traffic sources for the exact Pacific window: impressions and click rate for YouTube search, Suggested videos, Browse features, External and Other. Import with 07_Content-Ops/scripts/field-order-studio-import.ts, putting them in that window's `reachBySource` (search, suggested, browse, external, other: {impressions, ctr}); a value Studio hides is null with a `missing` reason, never 0. The Score tab card shows them. Read-only, £0.\n\nChief (claude, 9 Dec; ww2 rule 8, Ben: search is our first chance to show a good video): also record Studio's YouTube search terms for the window (Analytics > Reach > traffic source YouTube search > the search terms list): the top 10 terms with their views, as `searchTerms` [{term, views}] in that window (field-order-studio-import.ts takes it). Hidden or too few: leave it out with a `missing` reason.",
       "ref": "",
       "film": "006",
       "stage": "upload",
@@ -486115,6 +486140,11 @@
           "at": "2026-12-09T00:25Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-09T00:59Z",
+          "by": "claude",
+          "what": "record search terms too"
         }
       ],
       "remaining_action": "FOH 006 Mosquito (9YeKm3e2xto): 48-hour and 7-day reads with impressions by source",
@@ -486132,7 +486162,7 @@
       "title": "FOH 018 Stuka (YR4Hbvg5-iw): 7-day read with impressions by source (15-21 Dec Pacific)",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Stuka goes public Tue 15 Dec 17:00 London; its 48-hour read is J5092. This is the day-7 read, window 15-21 Dec Pacific.\n\nRecord impressions by traffic source (Ben, 9 Dec 2026: does search get clicks, then does YouTube pick the film up). In FOH Studio (CDP 9222, channel UCu94mInMFosxu3W0H6jlI6Q, reuse the tab, never play the video), Analytics > Reach > 'Impressions and how they led to watch time' / traffic sources for the exact Pacific window: impressions and click rate for YouTube search, Suggested videos, Browse features, External and Other. Import with 07_Content-Ops/scripts/field-order-studio-import.ts, putting them in that window's `reachBySource` (search, suggested, browse, external, other: {impressions, ctr}); a value Studio hides is null with a `missing` reason, never 0. The Score tab card shows them. Read-only, £0.",
+      "body": "Stuka goes public Tue 15 Dec 17:00 London; its 48-hour read is J5092. This is the day-7 read, window 15-21 Dec Pacific.\n\nRecord impressions by traffic source (Ben, 9 Dec 2026: does search get clicks, then does YouTube pick the film up). In FOH Studio (CDP 9222, channel UCu94mInMFosxu3W0H6jlI6Q, reuse the tab, never play the video), Analytics > Reach > 'Impressions and how they led to watch time' / traffic sources for the exact Pacific window: impressions and click rate for YouTube search, Suggested videos, Browse features, External and Other. Import with 07_Content-Ops/scripts/field-order-studio-import.ts, putting them in that window's `reachBySource` (search, suggested, browse, external, other: {impressions, ctr}); a value Studio hides is null with a `missing` reason, never 0. The Score tab card shows them. Read-only, £0.\n\nChief (claude, 9 Dec; ww2 rule 8, Ben: search is our first chance to show a good video): also record Studio's YouTube search terms for the window (Analytics > Reach > traffic source YouTube search > the search terms list): the top 10 terms with their views, as `searchTerms` [{term, views}] in that window (field-order-studio-import.ts takes it). Hidden or too few: leave it out with a `missing` reason.",
       "ref": "",
       "film": "018",
       "stage": "upload",
@@ -486150,6 +486180,11 @@
           "at": "2026-12-09T00:25Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-09T00:59Z",
+          "by": "claude",
+          "what": "record search terms too"
         }
       ],
       "remaining_action": "FOH 018 Stuka (YR4Hbvg5-iw): 7-day read with impressions by source (15-21 Dec Pacific)",
