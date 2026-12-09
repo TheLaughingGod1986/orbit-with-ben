@@ -122,6 +122,21 @@ class NeverEmpty(unittest.TestCase):
         self.assertEqual(refill.do_refill(d, weekly, T0 + 48 * H), [])  # only weekly items left: wait for the week
         self.assertEqual(len(refill.do_refill(d, weekly, T0 + 169 * H)), 1)
 
+    def test_live_listing_fixes_respect_strict_cooldown_when_queue_empty(self):
+        items = [it for it in refill.load_backlog()
+                 if it["key"] in ("owb-live-listing-fixes", "hos-live-listing-fixes")]
+        self.assertEqual({it["key"] for it in items}, {"owb-live-listing-fixes", "hos-live-listing-fixes"})
+        for it in items:
+            self.assertGreaterEqual(it["every_h"], refill.STRICT_EVERY_H)
+        d = empty()
+        self.assertEqual(len(refill.do_refill(d, items, T0)), 2)
+        for j in d["jobs"]:
+            j["status"] = "done"
+        # Even when nothing is ready (have == 0), neither listing check churns at 6 h or 48 h.
+        self.assertEqual(refill.do_refill(d, items, T0 + 6 * H), [])
+        self.assertEqual(refill.do_refill(d, items, T0 + 48 * H), [])
+        self.assertEqual(len(refill.do_refill(d, items, T0 + 73 * H)), 2)
+
     def test_nothing_ready_and_every_key_busy_adds_nothing(self):
         d = empty()
         refill.do_refill(d, ITEMS[:2], T0)
