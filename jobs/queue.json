@@ -489766,9 +489766,14 @@
           "at": "2026-12-09T22:16Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-09T22:17Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done: HOS #1016 (3e1473da) and #1017 (95d939e6) merged by Chief claude"
         }
       ],
-      "remaining_action": "Wait for J5271 non-author Chief merge of HOS PR #1016/#1017, then finish v05 remaining runner approval and origin/main proof",
+      "remaining_action": "Write J5267_RUNNER_APPROVAL_v05_REMAINING.json pinning merged 3e1473da runner",
       "due": "2026-12-10T09:00:00Z",
       "kind": "review",
       "plain": "Independently audit HOS 011 runner waiver PR and merge v05 remaining approval",
@@ -489787,10 +489792,14 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-09T22:16Z",
+        "at": "2026-12-09T22:17Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Write v05 runner approval pinning merged runner",
+          "Prove gates on origin/main + review note",
+          "Open HOS PR, CI, park merge for non-gemini Chief"
+        ],
+        "note": "HOS #1016 (3e1473da) and #1017 (95d939e6) merged by Chief claude"
       }
     },
     {
