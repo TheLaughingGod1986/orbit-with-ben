@@ -486195,15 +486195,20 @@
           "at": "2026-12-09T00:45Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J5228; verified J5217 Chief decision and THUMB_LEDGER rows T039, T037, T025."
+        },
+        {
+          "at": "2026-12-09T00:47Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Step 1 done: all 3 v02 sha256s match J5217; reloaded Studio CDP 9223 confirmed T039, T037, T025 still FINISHED (exp 2, NOT_ENOUGH_DATA, ARM_1) with unchanged titles and live A thumbnails."
         }
       ],
-      "remaining_action": "Verify v02 file paths/sha256 and reload Studio pages on CDP 9223",
+      "remaining_action": "Arm thumbnail-only Test & Compare on ziKBPJ6FY0U (live A vs exact B_v02)",
       "due": "2026-12-11T18:00:00Z",
       "kind": "studio",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-09T00:45Z",
+        "at": "2026-12-09T00:47Z",
         "by": "gemini",
         "plan": [
           "Verify v02 hashes and Studio pre-checks",
@@ -486212,7 +486217,7 @@
           "Arm Yk1tLh23rko thumbnail test",
           "Record ledger, PR and 14d readback"
         ],
-        "note": "Claimed J5228; verified J5217 Chief decision and THUMB_LEDGER rows T039, T037, T025."
+        "note": "Step 1 done: all 3 v02 sha256s match J5217; reloaded Studio CDP 9223 confirmed T039, T037, T025 still FINISHED (exp 2, N"
       },
       "taskKeys": [
         "OWB:004",
