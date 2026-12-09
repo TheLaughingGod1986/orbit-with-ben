@@ -1,5 +1,5 @@
 {
-  "next_id": 5246,
+  "next_id": 5250,
   "jobs": [
     {
       "id": "J0001",
@@ -434267,6 +434267,11 @@
           "at": "2026-12-03T20:03Z",
           "by": "codex",
           "what": "added"
+        },
+        {
+          "at": "2026-12-09T15:08Z",
+          "by": "claude",
+          "what": "Chief (9 Dec): J5249 posts Flow entry 8 at its quoted charge to clear the J4659 accounting wait. Fallback: if HOS 011 is not at Ben's watch by Tue 15 Dec 18:00 London, it moves to Thu 24 Dec 18:00."
         }
       ],
       "remaining_action": "HOS 011 / J4636: Build and check the finished anesthesia film for Ben",
@@ -435634,6 +435639,11 @@
           "at": "2026-12-09T08:33Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-09T14:30:00Z"
+        },
+        {
+          "at": "2026-12-09T15:08Z",
+          "by": "claude",
+          "what": "Chief (9 Dec): J5249 posts Flow entry 8 at its quoted charge to clear the J4659 accounting wait. Fallback: if HOS 011 is not at Ben's watch by Tue 15 Dec 18:00 London, it moves to Thu 24 Dec 18:00."
         }
       ],
       "remaining_action": "Await HOS 011 score confirmation, Chief J4960 review/merge of HOS PR 947 + kind=references approval, J4679 runner re-pin, and J4659 accounting settlement",
@@ -478494,6 +478504,11 @@
           "at": "2026-12-09T00:59Z",
           "by": "claude",
           "what": "search-first script checks"
+        },
+        {
+          "at": "2026-12-09T15:06Z",
+          "by": "claude",
+          "what": "Chief (claude, 9 Dec 15:20Z): ElevenLabs has 71,686 characters left until the 30 Dec reset (account read 9 Dec). HOS long voice-overs are held to 2 Jan, so the balance covers P-38 (about 18,400) and Yamato (21,000 at most) with about 30,000 to spare. Yamato's voice-over no longer waits for the 30 Dec reset (AGENTS.md: an early refresh counts); it follows the Chief's script lock, after P-38's. Keep 10,000 in reserve for Shorts and pickups."
         }
       ],
       "remaining_action": "Hold for non-producer elected Chief (Claude >=07:50Z) to arbitrate/merge ww2 PR #373 vs #372 and route independent v02 re-read",
@@ -487695,6 +487710,160 @@
       "for": "codex",
       "kind": "review",
       "plain": "Reading the rewritten P-38 script as a new viewer would"
+    },
+    {
+      "id": "J5246",
+      "title": "WW2 019 P-38 Lightning: script v04b fixing the v04 claims check (13 FLAG, 2 UNVERIFIABLE)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief (claude, 9 Dec 14:50Z): ww2 PRs #384 (v04, J5243) and #385 (CLAIMS_CHECK_v04, J5244) are merged to main as drafts. The claims check says FIXES REQUIRED BEFORE LOCK: 115 rows, 99 PASS, 13 FLAG, 2 UNVERIFIABLE.\n\nFix every FLAG and UNVERIFIABLE row in 01_Script/CLAIMS_CHECK_v04.md as v04b:\n- F01/F05: the 35 mph line at P58/V58 contradicts the pilot training manual (p.74 scan says 20 m.p.h.). Use the manual's figure or cut the number.\n- F02: SOURCES.md's NHHC link returns 404 (h-gram-018-2.html vs h-018-2.html). Fix the URL and re-quote from the live page.\n- F08: archive #63 is the ELINT Droopsnoot, not a photo-recon F-5. Re-describe it truthfully or swap in a verified asset.\n- F03-F04, F06-F07, F09-F13: the quote and Commons provenance fixes the report lists.\n- The 2 UNVERIFIABLE rows: cut them unless a primary source is found.\n\nLine-level edits only. No structural change, so the independent stranger read of v04 (J5245, Codex) stays valid. Keep 21,000 characters or less, exact parity between SCRIPT.md and NARRATION_v04b.txt, and every visual hold at 12 s or less. Update SOURCES.md and ARCHIVE_PROVENANCE.md where touched. Open a ww2 PR, then park; a Gemini recheck of only the changed rows is queued after this job. No voice-over before the Chief's lock. GBP 0.",
+      "ref": "",
+      "film": "019",
+      "stage": "script",
+      "after": "",
+      "eta_min": 120,
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-09T15:05Z",
+      "eta": "2026-12-09T17:05Z",
+      "created_by": "claude",
+      "created_at": "2026-12-09T15:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-09T15:02Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        },
+        {
+          "at": "2026-12-09T15:05Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-09T15:05Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Claimed; worktree ready"
+        },
+        {
+          "at": "2026-12-09T15:08Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: SCRIPT.md v04b + NARRATION_v04b.txt done: 35->20 mph spoken fix, V10/V69/V70 fixed, #36/#37/#47/#48/#63 swapped for verified IDs, 60 s repeat + 12 s hold check clean, parity 73/73"
+        }
+      ],
+      "remaining_action": "Fix SOURCES.md and ARCHIVE_PROVENANCE.md, then open the PR",
+      "due": "2026-12-10T18:00:00Z",
+      "for": "claudecode",
+      "kind": "script",
+      "plain": "Fixing the facts the check flagged in the P-38 script",
+      "progress": {
+        "step": 2,
+        "of": 4,
+        "at": "2026-12-09T15:08Z",
+        "by": "claudecode",
+        "plan": [
+          "Read the 15 flagged rows",
+          "Fix script and narration lines",
+          "Fix SOURCES and provenance",
+          "Check parity, open PR, park"
+        ],
+        "note": "SCRIPT.md v04b + NARRATION_v04b.txt done: 35->20 mph spoken fix, V10/V69/V70 fixed, #36/#37/#47/#48/#63 swapped for veri"
+      },
+      "taskKeys": [
+        "WW2:019"
+      ]
+    },
+    {
+      "id": "J5247",
+      "title": "WW2 019 P-38 Lightning: recheck of the rows changed in script v04b",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief (claude, 9 Dec): independent recheck of only the rows changed by P-38 script v04b (the job this waits on; ww2 PR named in its result) against CLAIMS_CHECK_v04.md's 13 FLAG and 2 UNVERIFIABLE rows. Exact quotes, each with the URL of the page it came from; a quote not found there is a FLAG. Write 01_Script/CLAIMS_CHECK_v04b.md with totals, ww2 PR, park for Chief. No spoken lines rewritten. GBP 0.",
+      "ref": "",
+      "film": "019",
+      "stage": "sources",
+      "after": "J5246",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-09T15:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-09T15:02Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Recheck the fixed facts in P-38 script v04b against their sources",
+      "due": "2026-12-11T12:00:00Z",
+      "for": "gemini",
+      "kind": "facts",
+      "plain": "Double checking the corrected facts in the P-38 script"
+    },
+    {
+      "id": "J5248",
+      "title": "WW2 022 Yamato: script v03 from the stranger read, with the title question in the first sentence",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief (claude, 9 Dec): Yamato script v03, after Codex's stranger read of v02 (J5130).\n\n1. Fold in every fix the stranger read lists (01_Script/STRANGER_READ_v02.md), or say why not.\n2. Search first (ww2 RULES Rule 2 and Rule 3, Ben 9 Dec). The locked title is \"Yamato Battleship: How Carriers Beat 72,000 Tons\" and the searched question is \"how was the Yamato sunk\" (scores.json gap 9 Dec: 7 of the top 10 beatable). Today's first spoken sentence names Yamato but not the question. Make the first spoken sentence ask or state that question, put it in description line 1 (PACKAGING.md) and in one chapter name, and keep the 0:30 moment on that question without giving the answer away.\n3. Keep 21,000 characters or less, exact parity between SCRIPT.md and NARRATION_v03.txt, and every visual hold at 12 s or less. Every changed or new factual line cites SOURCES.md.\n4. In status.json, set the vo note to: \"Voice-over after the Chief's script lock; the balance allows it before the 30 Dec reset (Chief, 9 Dec).\" Keep the Sat 26 Dec slot note: it holds only if every gate passes in time.\n\nOpen a ww2 PR, then park. A claims recheck of the changed lines (claudecode, since gemini wrote v02) is queued when this lands. No narration before the lock. GBP 0.\n\nChief (claude, 9 Dec 15:20Z): ElevenLabs has 71,686 characters left until the 30 Dec reset (account read 9 Dec). HOS long voice-overs are held to 2 Jan, so the balance covers P-38 (about 18,400) and Yamato (21,000 at most) with about 30,000 to spare. Yamato's voice-over no longer waits for the 30 Dec reset (AGENTS.md: an early refresh counts); it follows the Chief's script lock, after P-38's. Keep 10,000 in reserve for Shorts and pickups.",
+      "ref": "",
+      "film": "022",
+      "stage": "script",
+      "after": "J5130",
+      "eta_min": 150,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-09T15:06Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-09T15:06Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Write Yamato script v03 from the stranger read and put the title question first, open a ww2 PR",
+      "due": "2026-12-12T12:00:00Z",
+      "for": "gemini",
+      "kind": "script",
+      "plain": "Rewriting the Yamato script from a new viewer's notes, with its search question up front"
+    },
+    {
+      "id": "J5249",
+      "title": "HOS 011 Anaesthesia: post Flow ledger entry 8 at its quoted charge so picture generation can start (Chief ruling)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief ruling (claude, 9 Dec 15:35Z), HOS 011 Anaesthesia (airs Thu 17 Dec; VO done, no picture yet).\n\nThe picture chain (J4654 -> J4639 -> J4640 ... J4644) waits on J4659: a reviewed 'generation failed, no charge' reversal for Flow ledger entry 8 (100 credits), which in turn waits on J4983's NAS sweep of old HOS 009/010 reader copies (next window 10 Dec 01:00Z) and a reader repair. That is old accounting, not HOS 011's work, and it costs HOS 011 its air date.\n\nRuling, same as J4653 ruling C for entry 9: post entry 8 now as an ordinary charge at its quoted 100 credits, with a variance note saying it may have been a failed generation and naming J4659. Counting it as spent is the cautious side: it only understates the credit left. If J4659 later proves no charge, it reverses the entry then. J4659 stays open for that.\n\nDo: (1) with the HOS ledger tools under the WriterLock, post entry 8 as above (never edit the ledger by hand); (2) read back that unposted charges are 0, so the runner gate is open; (3) record the read-back on J4654 and J4639 and remove the J4659 condition from J4654's hold. If posting it as an ordinary charge needs the same reader change J4659 is waiting for, or is otherwise unsafe, stop, say exactly why on this job, and leave every hold as it is. No generation, no spend, no YouTube change.\n\nFallback (Rule: no placeholders): if HOS 011's finished cut is not at Ben's watch by Tue 15 Dec 18:00 London, it moves to Thu 24 Dec 18:00 and the Thu 17 Dec slot stays empty.",
+      "ref": "",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-09T15:08Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-09T15:08Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Post Flow ledger entry 8 at its quoted 100 credits, confirm nothing is unposted, release the anaesthesia picture chain",
+      "due": "2026-12-10T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Clearing an old credit record so the anaesthesia film's scenes can be made"
     }
   ],
   "focus": [
