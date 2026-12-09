@@ -76,3 +76,33 @@ never moved silently. The next audit re-checks the change on the newer films and
 - **Next (Wednesday 9 Dec):** breakout rate (vidIQ outliers: how often small channels beat their own average on the film's searched
   name) on the 27 Orbit/HOS films plus Higgins and Pluto. At 5 credits a call that is about 145 credits, so Wednesday's audit runs it
   as a one-off above the 40-credit cap (1,083 credits left on 7 Dec, renews 30 Dec); if it falls short, stop.
+
+## 9 Dec 2026: three new reads; a linked Short tested; vidIQ credits rationed; no change
+
+- **New reads.** Pluto (OWB 034, 4/6, aired 6 Dec): 60 impressions at 48 h, 0 clicks, 5 views, 6 s average. The 29 Nov star film
+  (OWB 028, 2/6): 53 at 48 h, 0 clicks; both sat in their first-day check files and never reached the tab (fixed, PR #1836).
+  Higgins Boat (FOH 015, 6/6): 52 at 48 h (51 from search, 0 clicks). The Journey film (J01) aired 8 Dec; its 48-hour read lands
+  10 Dec, so it goes in Friday's audit.
+- **Benchmark (29 Orbit + HOS longs).** Score vs 48-hour impressions **+0.27** (shuffle p 0.08), down from +0.33; +0.20 to +0.38
+  leaving out any one film. Parts: competition +0.25, busy +0.25, search **-0.15** (was -0.02). Median impressions by step: 2/6 8,
+  3/6 14.5, 4/6 17, 5/6 19.5, 6/6 21, still rising step by step. The 4/6 bar keeps 7 of the top 8 (53+) and lets through 11 of 18
+  flops (under 20). Orbit +0.58 (n 21, p 0.005), was +0.69; HOS -0.54 (n 8, no new read); FOH +0.68 (n 6), was +0.79. All three
+  pooled +0.37 (n 35). 28-day views -0.07 (n 13): still no link.
+- **What the new Orbit reads say.** Both scored 0 for search (their phrases are under 750 searches a month), yet both got more
+  impressions than most, and neither got a click. Impressions are not views: Pluto made 5. If the next reads repeat this, the audit
+  also benchmarks against 48-hour views, not impressions alone.
+- **Input tested: a linked Short near launch** (a Short whose Related video is the long, public from 3 days before to 2 days after;
+  UPLOADS.json and the daily snapshots, 28 films, no credits). Against impressions -0.08; those Shorts' day-2 views +0.09 (n 16).
+  Adding it at any weight lowers +0.31 to +0.25-0.29. Not kept. (025 had 1,025 Short views near launch and 53 impressions; 026 had
+  307 and 9.)
+- **Breakout rate not run.** vidIQ had 833 credits on 9 Dec (1,083 on 7 Dec; the 7 Dec full re-score of every film cost about 175,
+  the daily lane and search checks about 50 a day). At that pace it runs out before the 30 Dec renewal, and the search-first rank
+  and gap checks (FOH rules 2 and 8) need them first. Audits use no vidIQ credits until the renewal; breakout rate is the first test
+  after it.
+- **Method fix.** The Score tab now reads each long's 48-hour first-day check (PR #1836): Studio read first, then the first-day
+  check nearest 48 h, then the ledger. Video ids added for OWB 031, J01, the sleep film and Stuka.
+- **Last change re-checked.** The 2 Dec 4/6 bar: Pluto (4/6) passed and landed in the top quarter; the star film (2/6) failed and
+  landed there too. One each way. Bar kept.
+- **Change:** none. Three new reads since the change, but the input tested did not add 0.05.
+- **Next (Friday 11 Dec):** the Journey film's 48-hour read; a no-credit test of whether a title that states a number or the stakes
+  (LEARNINGS rules 15 and 26) goes with more impressions and clicks.
