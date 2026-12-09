@@ -152,6 +152,20 @@ def ranking(rows, key):
     return vals[0][0], vals[-1][0]
 
 
+def numbers_dir(root: Path, slug: str) -> Path:
+    """Where a channel's numbers sit under `root`. In the resident layout that is the registry's analytics folder taken
+    relative to this repo. In the split layout (the studio in its own repo, J3012) the registry points into the channel's
+    own checkout, so a `root` laid out like the resident repo (a test, a worktree) is used when it has the folder."""
+    where = channels.analytics_dir(slug)
+    try:
+        return root / where.relative_to(channels.ROOT)
+    except ValueError:
+        for rel in (Path("channels") / slug / "05_Analytics", Path("05_Analytics") / slug):
+            if (root / rel).exists():
+                return root / rel
+        return where
+
+
 def section(root, now=None, videos=None):
     root = Path(root)
     now = now or dt.datetime.now(dt.timezone.utc)
@@ -174,11 +188,7 @@ def section(root, now=None, videos=None):
     rows = []
     for slug in channels.slugs():
         name = channels.name(slug)
-        where = channels.analytics_dir(slug)
-        try:
-            base = root / where.relative_to(channels.ROOT)
-        except ValueError:
-            base = where
+        base = numbers_dir(root, slug)
         snapshots = [s for p in sorted((base/'snapshots').glob('*.json')) if (s := read(p))]
         channel = next((c for c in tracker.get('channels', []) if c.get('channel') == slug), {})
         daily = channel.get('daily', [])
