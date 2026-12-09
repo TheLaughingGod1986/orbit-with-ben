@@ -94,6 +94,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5227 | mini | blocked | – | – | 018 upload · studio · FOH 018 Stuka (YR4Hbvg5-iw): 7-day read with impressions by source (15-21 Dec Pacific) |  |
 | J5229 | mini | blocked | gemini | – | studio · Read back Round-1 thumbnail tests T055, T056, T057 on ziKBPJ6FY0U, m09jUdwC5hk and Yk1tLh23rko (14-day) |  |
 | J5231 | mini | blocked | claudecode | – | studio · Field Order History analytics read aW1cF9DPcY8 7d |  |
+| J5234 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
 
 Recently finished:
 
