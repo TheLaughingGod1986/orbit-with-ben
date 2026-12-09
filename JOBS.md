@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537, J5290.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -100,6 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5287 | mini | open (after J5282) | – | – | 021 script · script · WW2 021 Atlantic Wall: script v02 fixing J5281 claims check, SOURCES URLs, Rule 2/4 and J5282 stranger read |  |
 | J5288 | mini | open (after J5284) | – | – | 023 script · script · WW2 023 Seabees: script v02 fixing J5283 claims check, archive #49, SOURCES URLs, Rule 2/4 and J5284 stranger read |  |
 | J5289 | mini | blocked | claudecode | – | 020 sources · for claudecode · facts · WW2 020 Bletchley Park: independent claims check of script v01 (Pass 2 on ww2 PR #389) |  |
+| J5290 | mini | open | – | – | assembly · Board data stopped updating at 20:12: find why the Mini's board publish fails and restart it |  |
 
 Recently finished:
 

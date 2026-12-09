@@ -1,5 +1,5 @@
 {
-  "next_id": 5290,
+  "next_id": 5291,
   "jobs": [
     {
       "id": "J0001",
@@ -491480,6 +491480,37 @@
       "taskKeys": [
         "WW2:020"
       ]
+    },
+    {
+      "id": "J5290",
+      "title": "Board data stopped updating at 20:12: find why the Mini's board publish fails and restart it",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief (claude, 9 Dec 23:30Z). URGENT: the board's data stopped updating at 20:12Z (branch board-data last commit 20:13Z; board.json publishedAt 2026-12-09T20:12:12Z), so Ben's phone shows 'Attention needed' and three-hour-old numbers. The Mini itself is fine (mini-heartbeat 22:05Z). The data builds cleanly: kanban_snapshot.py run from main in a cloud checkout at 23:25Z wrote all sections with no error. So it is the publish step on the Mini.\n\nOn the Mini:\n1. `tail -60 ~/_desk/state/board/publish.log` and `launchctl list | grep board-publish` (com.owb.board-publish, every minute). Note the last good run and the first error.\n2. Look for a stuck run or lock: `pgrep -fl board_publish`; any `index.lock` or `*.lock` under ~/_desk/scratch/chief/board-wt/ (and the repos it fetches). Remove a lock only when no git process is running; `git worktree prune` in the repos it uses.\n3. Run `python3 scripts/board_publish.py --force` from the studio checkout and confirm `git log -1 origin/board-data` moves to now.\n4. If the launchd job is unloaded or erroring, reload it as scripts/README or the plist says (never touch Ben's own settings beyond that).\n5. Record on this job: the cause (exact error line), what you changed, and the new board-data commit time. If it needs Ben (a permission dialog, a password), stop and say so in one line.\n\nNo YouTube, Buffer or spend. Do not change board code; if the cause is a code bug, describe it and park for the Chief.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 20,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-09T23:26Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-09T23:26Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Restart the board's data publishing on the Mini and record the cause",
+      "due": "2026-12-10T00:30:00Z",
+      "kind": "assembly",
+      "plain": "Getting the studio board updating again (it froze at 8pm)",
+      "urgent": 4
     }
   ],
   "focus": [
