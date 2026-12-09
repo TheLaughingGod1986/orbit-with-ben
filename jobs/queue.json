@@ -489863,9 +489863,14 @@
           "at": "2026-12-09T21:06Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Fixed exact chip detection (img[alt='Ingredient image'] + pinned /asb/ prefixes) and Search-assets ref re-attach. Verified P3:07a (30/63, 3 refs incl. Explorer, 1376x768, bal 22442->22442, on-model) and P3:08a (31/63, 2 house refs only, bal 22442->22442). Relaunched detached tmux J5268-stills for final 32 rows."
+        },
+        {
+          "at": "2026-12-09T21:13Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: 39/63 verified (P1:02a..P4:05a incl. sole Explorer P3:07a, all 1376x768, bal 22442->22442, 0 cr); tmux J5268-stills healthy (~44s/row, 24 rows left, ETA ~21:30Z). Releasing ahead of 25-min turn limit."
         }
       ],
-      "remaining_action": "Monitor detached tmux J5268-stills for remaining 32 rows (31/63 verified including Explorer P3:07a, 0 cr spent)",
+      "remaining_action": "Detached tmux J5268-stills running (39/63 verified incl. Explorer P3:07a, 0 cr spent, ETA ~21:30Z); next run checks .done then packages sheets & PR",
       "due": "2026-12-10T10:00:00Z",
       "kind": "image",
       "plain": "Generate 63 free start frames for remaining HOS 011 anesthesia scenes",
@@ -489873,7 +489878,7 @@
       "progress": {
         "step": 2,
         "of": 4,
-        "at": "2026-12-09T21:06Z",
+        "at": "2026-12-09T21:13Z",
         "by": "gemini",
         "plan": [
           "Inspect refs & Flow readiness",
@@ -489881,7 +489886,7 @@
           "Run & verify detached batch",
           "Package sheets & PR records"
         ],
-        "note": "Fixed exact chip detection (img[alt='Ingredient image'] + pinned /asb/ prefixes) and Search-assets ref re-attach. Verifi"
+        "note": "39/63 verified (P1:02a..P4:05a incl. sole Explorer P3:07a, all 1376x768, bal 22442->22442, 0 cr); tmux J5268-stills heal"
       },
       "taskKeys": [
         "HOS:011"
