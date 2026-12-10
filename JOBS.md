@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5315 | mini | claimed | gemini | 2026-12-10T11:43Z | 019 vo · vo · WW2 019 P-38: generate locked v04b narration and verify timing |  |
 | J5316 | mini | open (after J5245) | – | – | 019 picture · assembly · WW2 019 P-38: archive harvest, visual inspection and picture plan |  |
 | J5317 | mini | open (after J5248) | – | – | 022 script · for claudecode · review · WW2 022 Yamato: independent v03 opening read and changed-claims check |  |
-| J5318 | mini | open | – | – | 021 script · for gemini · script · WW2 021 Atlantic Wall: script v02 from the claims check and stranger read |  |
+| J5318 | mini | claimed | macbook | 2026-12-10T12:19Z | 021 script · for gemini · script · WW2 021 Atlantic Wall: script v02 from the claims check and stranger read |  |
 | J5319 | mini | open (after J5318) | – | – | 021 sources · for claudecode · facts · WW2 021 Atlantic Wall: claims recheck of the lines changed in script v02 |  |
 | J5320 | mini | open (after J5318) | – | – | 021 script · for codex · review · WW2 021 Atlantic Wall: stranger read of script v02 |  |
 | J5321 | mini | open | – | – | 023 script · for gemini · script · WW2 023 Seabees: script v02 from the claims check and stranger read |  |
