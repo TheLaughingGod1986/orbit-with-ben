@@ -497982,9 +497982,14 @@
           "at": "2026-12-10T13:49Z",
           "by": "codex",
           "what": "blocked: parked for Chief: advisory v04 FIX report complete; decide B066, B086 and B099 repairs and independent claims verification; no script lock or merge authorized by this review"
+        },
+        {
+          "at": "2026-12-10T14:09Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-10T20:00:00Z"
         }
       ],
-      "remaining_action": "Chief reviews the Atlantic Wall advisory report and decides the three picture fixes",
+      "remaining_action": "Await the three picture repairs and independent check of the revised Atlantic Wall plan",
       "for": "codex",
       "kind": "review",
       "plain": "Read the Atlantic Wall v04 script fresh as a viewer and check the picture plan",
@@ -498002,7 +498007,12 @@
       },
       "taskKeys": [
         "WW2:021"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief FIX recorded 10 Dec: accept PR422 report as completed evidence, not script lock. B066/P30, B086/P38 and B099/P43 must be repaired by J5364 after J5359 claims/all-label/packaging dispositions. Require exact-head independent non-writer/non-Gemini verification of the resulting revision and Chief acceptance before closing this hold. Ruling commit 131ff904ef on codex/j5360-chief-ruling. J5319 and existing packaging/credit/date/Ben-watch holds unchanged; no production authorization.",
+        "check_at": "2026-12-10T20:00:00Z"
+      }
     },
     {
       "id": "J5361",
