@@ -494906,9 +494906,14 @@
           "at": "2026-12-10T11:57Z",
           "by": "relay",
           "what": "condition verification queued: J5346"
+        },
+        {
+          "at": "2026-12-10T12:48Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-10T19:00:00Z"
         }
       ],
-      "remaining_action": "Await J5323 Chief review, J5288 consolidated v03 revision, and independent v03 claims recheck before script lock",
+      "remaining_action": "Await Chief review of J5323 (WW2 PR #415), J5288 ruling publication + consolidated v03 revision, and independent non-writer v03 claims recheck before script lock",
       "for": "claudecode",
       "kind": "facts",
       "plain": "Double checking the corrected facts in the Seabees script",
@@ -494930,10 +494935,12 @@
       ],
       "escalated_at": "2026-12-10T11:45Z",
       "hold": {
-        "type": "dependency",
-        "condition": "Chief ruling FIX recorded (OWB PR #1851 acde33c84d, jobs/reviews/J5322/REVIEW.md; WW2 PR #405 comment 7585136942). Both PR #401 and PR #405 stay open/unmerged; no script lock or VO. Confirmed G1-G5, P1-P8, R12 site-root, low-risk UNVERIFIEDs; added missed FLAG M1 (Marston 'following November' 1940 vs 1941); overturned false-positive G6 (22 Dec 1944 VERIFIED on BB-28); downgraded G7 to PARTLY wording; clarified P9, Tassone blade-as-shield, and NHHC-75 Pacific scope. Waits on: (1) Chief review of J5323 (v02 stranger read), (2) J5288 consolidated v03 folding in J5288/J5322/J5323 rulings, and (3) independent non-writer changed-claims recheck of v03 before lock. Existing J5288/VO/credit holds untouched.",
-        "check_at": "2026-12-10T12:57:48+00:00",
-        "recheck_task": "J5346"
+        "type": "input",
+        "condition": "NOT MET (verified J5346, 10 Dec 12:48Z): J5322 Chief FIX ruling stands on main (OWB PR #1851 merged 11:56Z, jobs/reviews/J5322/REVIEW.md; WW2 PR #405 open with comment 7585136942). All three prerequisites remain unmet: (1) J5323 (v02 stranger read, WW2 PR #415 head 6693e5d) is still blocked in Chief duties with 0 PR comments and no jobs/reviews/J5323/; (2) J5288 is still blocked until 2026-12-10T16:30:00Z with its FIX ruling local-only at /Volumes/MiniWork/scratch/j5288-chief-review (codex/j5288-chief-review, ahead 2, not pushed to origin; WW2 PRs #400 and #401 open/unmerged; no v03 branch, PR, or job); (3) no independent non-writer changed-claims recheck of v03 exists yet. Keep PR #401/#405 open/unmerged; no script lock, VO, or spend; existing J5288/VO/credit holds untouched.",
+        "check_at": "2026-12-10T19:00:00Z",
+        "last_recheck": "J5346",
+        "checked_at": "2026-12-10T12:48:08+00:00",
+        "checked_by": "gemini"
       }
     },
     {
