@@ -499973,13 +499973,25 @@
           "at": "2026-12-10T17:04Z",
           "by": "codex",
           "what": "reopened: Elected-Chief review: PR1863 whole diff privacy-clean, exact head confirmed and mechanical audit reproduced byte-for-byte. Reopen publication job only for merge and closure; parent J5364 remains held."
+        },
+        {
+          "at": "2026-12-10T17:04Z",
+          "by": "codex",
+          "what": "rerouted to codex: Publication by Claude Code is complete; elected Codex now owns only the explicitly assigned Chief merge review."
         }
       ],
       "remaining_action": "Privacy-review and publish J5364's commit, then park the PR for merge",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "publish_key": "owb@60f1626192",
-      "mini_only": true
+      "mini_only": true,
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "open",
+        "by": ""
+      }
     }
   ],
   "focus": [
