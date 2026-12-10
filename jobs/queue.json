@@ -496965,13 +496965,13 @@
       "stage": "script",
       "after": "J5348",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-10T12:34Z",
-      "eta": "2026-12-10T14:34Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-10T12:12Z",
-      "result": "",
+      "result": "parked for Chief: self-review refused, reroute to a non-producer reviewer (not claudecode, not macbook-2). Author history: claudecode wrote v04 (J5333, ww2 commit ba7514cddb, author claudecode) and v02 (J5129), and ran the v03 review (J5317). v05 (J5348, PR #418 head f5c2ba63a5) is a bounded repair of v04: 30/35 paragraphs byte-identical to NARRATION_v04, 1212 of 1271 v05 words carried from v04, 276 of the first 300 words. A stranger read and claims check by claudecode would be review of its own text. Also noted: OWB jobs/reviews/J5334/REVIEW.md is still not on main (J5351 open), J5349 demand is open. Nothing written, no spend/VO/live action, P-38-first, fresh balance and 10000 reserve untouched.",
       "history": [
         {
           "at": "2026-12-10T12:12Z",
@@ -496987,6 +496987,11 @@
           "at": "2026-12-10T12:34Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T12:35Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: self-review refused, reroute to a non-producer reviewer (not claudecode, not macbook-2). Author history: claudecode wrote v04 (J5333, ww2 commit ba7514cddb, author claudecode) and v02 (J5129), and ran the v03 review (J5317). v05 (J5348, PR #418 head f5c2ba63a5) is a bounded repair of v04: 30/35 paragraphs byte-identical to NARRATION_v04, 1212 of 1271 v05 words carried from v04, 276 of the first 300 words. A stranger read and claims check by claudecode would be review of its own text. Also noted: OWB jobs/reviews/J5334/REVIEW.md is still not on main (J5351 open), J5349 demand is open. Nothing written, no spend/VO/live action, P-38-first, fresh balance and 10000 reserve untouched."
         }
       ],
       "remaining_action": "Review the repaired revision independently and return a lock recommendation",
