@@ -501140,9 +501140,14 @@
           "at": "2026-12-10T18:09Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T18:10Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Run 7d RSI retention autopsy on wiyfRnsTfTY, watch 3 steepest drop windows with video+audio, write 05_Analytics/hos/autopsy/wiyfRnsTfTY_7d.md",
+      "remaining_action": "Inspecting 7d RSI metrics, snapshots, Studio reach, and 48h baseline for wiyfRnsTfTY",
       "due": "2026-12-11T06:00:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -501154,12 +501159,20 @@
       "plain": "Analyse why viewers stayed or left on \"How Isaac Newton Proved Gravity Using the Moon\" (7d) and write up to 3 fixes",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-10T18:09Z",
+        "of": 5,
+        "at": "2026-12-10T18:10Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect metrics and Studio data",
+          "Cut and watch 3 video clips",
+          "Diagnose 5-step funnel",
+          "Write 7d autopsy and learnings",
+          "Verify and publish report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:009"
+      ]
     },
     {
       "id": "J5398",
