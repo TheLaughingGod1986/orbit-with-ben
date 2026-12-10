@@ -499307,9 +499307,14 @@
           "at": "2026-12-10T16:17Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T16:17Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Collect verified Mini, MacBook and cloud migration receipts, then publish the cleanup evidence for final review",
+      "remaining_action": "Re-check that the receipts for the Mini repo swap are still in place",
       "kind": "review",
       "recheck_of": "J5305",
       "mini_only": true,
@@ -499328,8 +499333,11 @@
         "of": 3,
         "at": "2026-12-10T16:17Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Re-check the receipts",
+          "Record the result on the held job",
+          "Report to the Chief"
+        ]
       }
     }
   ],
