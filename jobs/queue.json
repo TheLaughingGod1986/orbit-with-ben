@@ -1,5 +1,5 @@
 {
-  "next_id": 5342,
+  "next_id": 5343,
   "jobs": [
     {
       "id": "J0001",
@@ -495928,6 +495928,36 @@
       "due": "2026-12-13T12:00:00Z",
       "kind": "review",
       "plain": "Checking the Bletchley Park facts, story and search promise before recording"
+    },
+    {
+      "id": "J5342",
+      "title": "Publish J5292 via Claude Code after privacy review (d89a841c79)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Codex finished J5292 but could not push it. Standing route (AGENTS.md, Ben 24 Nov 2026), queued by the relay.\nworktree: /Volumes/MiniWork/scratch/j5292-chief-review\nbranch: codex/j5292-chief-review\ncommit: d89a841c79c33908e5f655ce69904612f7fcee80\nrepo: ww2 (treat it as PUBLIC)\n1. Read J5292. If it is cancelled, or this commit is already on origin or in a PR, record that and close this job without pushing.\n2. Check the branch head is that commit and read the WHOLE diff against origin/main: a privacy review for a PUBLIC repo (no email, account id, token, key, password, revenue or payment figure, personal detail, private hostname or raw Studio export). A diff that fails is parked for the Chief with the reason, never pushed.\n3. Push that branch without force and open a PR to main, or update the PR it already has.\n4. Block this job as: parked for Chief: merge PR #<n> (head <sha>, privacy review clean). No ruling, no generation, no spend, no live video change.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-10T11:30Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T11:30Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Privacy-review and publish the completed Bletchley Park ruling, then return the pull request for merge",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Publishing the Bletchley Park review for the final decision"
     }
   ],
   "focus": [
