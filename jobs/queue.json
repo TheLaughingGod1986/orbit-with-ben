@@ -434576,9 +434576,14 @@
           "at": "2026-12-10T00:47Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-10T00:49Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Gates PASS on HOS origin/main 9b48355b: v05 runner (pilot+remaining), J5262 pilot, J5269 58 rows + J5275 fix01 5 rows = 63/63 covered, 828 credits, no prior state for any remaining row"
         }
       ],
-      "remaining_action": "Checking v05 runner gates and approvals on HOS main",
+      "remaining_action": "Start the 13 detached Flow batches (63 rows, max 828 credits)",
       "due": "2026-12-11T18:00:00Z",
       "kind": "video",
       "plain": "Make the remaining anesthesia scenes",
@@ -434587,16 +434592,17 @@
       ],
       "escalated_at": "2026-12-09T20:50Z",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-10T00:47Z",
+        "at": "2026-12-10T00:49Z",
         "by": "claudecode",
         "plan": [
           "Check runner gates",
           "Dry-run remaining batch",
           "Start detached batches",
           "Archive + receipts PR"
-        ]
+        ],
+        "note": "Gates PASS on HOS origin/main 9b48355b: v05 runner (pilot+remaining), J5262 pilot, J5269 58 rows + J5275 fix01 5 rows = "
       }
     },
     {
