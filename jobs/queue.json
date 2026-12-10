@@ -494825,9 +494825,14 @@
           "at": "2026-12-10T11:00Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Demonstrated audio_input on ch00.mp3 (42.88s); split p38_vo_v01.mp3 into 11 overlapping lossless 120s chunks + 3 priority zoom/0.70x slow clips in scratch."
+        },
+        {
+          "at": "2026-12-10T11:02Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Completed 100% full-track audio_input listen (0:00-21:36.28 across 11 overlapping chunks + 4 forensic zoom/0.70x slow pairs). All 6 chapter joins CLEAN. Ear-only catch: P06 01:21.26 'tail-buffet' pronounced 'tail buh-FAY' (/bʊˈfeɪ/). Priority checks: #04/#05 Gilke spoken 1-syllable 'Gilk'; #49 P65 19:07.23 'to' omitted ('helped keep')."
         }
       ],
-      "remaining_action": "Listen to full narration 0:00-21:36.28 across 11 overlapping chunks plus priority zooms",
+      "remaining_action": "Resolve all 62 Scribe diffs, check proper names, and draft LISTENING_REVIEW.md/.json",
       "kind": "qa",
       "required_capabilities": [
         "audio_input"
@@ -494842,9 +494847,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-10T11:00Z",
+        "at": "2026-12-10T11:02Z",
         "by": "gemini",
         "plan": [
           "Verify NAS hashes and load PR 396 audit",
@@ -494853,7 +494858,7 @@
           "Resolve all 62 Scribe diffs and proper names",
           "Commit listening review PR, park for Chief, report"
         ],
-        "note": "Demonstrated audio_input on ch00.mp3 (42.88s); split p38_vo_v01.mp3 into 11 overlapping lossless 120s chunks + 3 priorit"
+        "note": "Completed 100% full-track audio_input listen (0:00-21:36.28 across 11 overlapping chunks + 4 forensic zoom/0.70x slow pa"
       },
       "taskKeys": [
         "WW2:019"
