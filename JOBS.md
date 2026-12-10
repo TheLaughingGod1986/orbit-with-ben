@@ -95,7 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5287 | mini | open (after J5282) | – | – | 021 script · script · WW2 021 Atlantic Wall: script v02 fixing J5281 claims check, SOURCES URLs, Rule 2/4 and J5282 stranger read |  |
 | J5288 | mini | open (after J5284) | – | – | 023 script · script · WW2 023 Seabees: script v02 fixing J5283 claims check, archive #49, SOURCES URLs, Rule 2/4 and J5284 stranger read |  |
 | J5292 | mini | open (after J5286) | – | – | 020 script · script · WW2 020 Bletchley Park: script v02 fixing J5289 claims check, archive #25/#26/#32, SOURCES URLs, Rule 2/4 and J5286 stranger read |  |
-| J5295 | any | open | – | – | 011 picture · chief · HOS 011 / J4643: Non-gemini Chief merge of HOS PR #1023 (J4642 63 plates) and J4643 review-route ruling | J4643 |
+| J5295 | any | claimed | gemini | 2026-12-10T05:04Z | 011 picture · chief · HOS 011 / J4643: Non-gemini Chief merge of HOS PR #1023 (J4642 63 plates) and J4643 review-route ruling | J4643 |
 
 Recently finished:
 
