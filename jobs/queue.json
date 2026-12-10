@@ -501886,9 +501886,14 @@
           "at": "2026-12-10T19:03Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T19:04Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for J4101 to resume FOH Shorts, a live Short to pass the 7-day 10+ long-view referral check (Rule 1), and WW2:009 to reach 6/6 with a confirmed air date; the",
+      "remaining_action": "Check whether the second Operation Pedestal Short can restart",
       "kind": "review",
       "recheck_of": "J3582",
       "due": "2026-12-10T20:02:05+00:00",
@@ -501904,11 +501909,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-10T19:03Z",
+        "at": "2026-12-10T19:04Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read the original hold",
+          "Verify current evidence",
+          "Record the result and report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:009"
+      ]
     },
     {
       "id": "J5405",
