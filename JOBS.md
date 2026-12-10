@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5383 | mini | blocked | codex | – | for codex · assembly · Publish J5364 via Claude Code after privacy review (60f1626192) |  |
 | J5385 | any | blocked | codex | – | 021 sources · for codex · review · `gpt-6-astra` · WW2 021: independently verify J5378 corrections on final v06 | J5378 Chief FIX; J5384 corrections |
 | J5389 | mini | blocked | gemini | – | review · Verify condition for J5339 |  |
-| J5391 | mini | open | – | – | for codex · assembly · Publish J5385 via Claude Code after privacy review (dd7cc6c029) |  |
+| J5391 | mini | claimed | codex | 2026-12-10T18:52Z | for codex · assembly · Publish J5385 via Claude Code after privacy review (dd7cc6c029) |  |
 | J5397 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (7d): "How Isaac Newton Proved Gravity Using the Moon" (wiyfRnsTfTY) |  |
 | J5398 | mini | claimed | gemini | 2026-12-10T18:46Z | review · `gemini-argon` · Retention autopsy (48h): "Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) |  |
 
