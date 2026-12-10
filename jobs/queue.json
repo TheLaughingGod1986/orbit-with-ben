@@ -499652,13 +499652,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-10T16:45Z",
-      "eta": "2026-12-10T18:45Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-10T16:44Z",
-      "result": "",
+      "result": "Waiting for: Time is the whole condition: the kickstart bar (Mosquito 9YeKm3e2xto airs Sat 12 Dec, Stuka YR4Hbvg5-iw Tue 15 Dec) can only be judged on Sat 19 Dec after the 06:40 tracker run. Reopen at 07:30Z 19 Dec, then check the four tests in the brief (300+ impressions in 48 h for either film, 50+ Mosquito views in week 1, 20+ views/day 12-18 Dec, 10 subscribers). If any test passes, post a note to Ben. If none does, write the strategy review by Mon 21 Dec 18:00 London. No vidIQ credits spent so far (0/100).",
       "history": [
         {
           "at": "2026-12-10T16:44Z",
@@ -499679,9 +499679,19 @@
           "at": "2026-12-10T16:46Z",
           "by": "claudecode",
           "what": "step 0 of 3 done: Claimed 16:45Z 10 Dec. Mosquito airs 12 Dec, Stuka 15 Dec; the bar can only be judged on 19 Dec, so this job goes on a date hold that reopens by itself."
+        },
+        {
+          "at": "2026-12-10T16:46Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: Time is the whole condition: the kickstart bar (Mosquito 9YeKm3e2xto airs Sat 12 Dec, Stuka YR4Hbvg5-iw Tue 15 Dec) can only be judged on Sat 19 Dec after the 06:40 tracker run. Reopen at 07:30Z 19 Dec, then check the four tests in the brief (300+ impressions in 48 h for either film, 50+ Mosquito views in week 1, 20+ views/day 12-18 Dec, 10 subscribers). If any test passes, post a note to Ben. If none does, write the strategy review by Mon 21 Dec 18:00 London. No vidIQ credits spent so far (0/100)."
+        },
+        {
+          "at": "2026-12-10T16:46Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-19T07:30:00Z"
         }
       ],
-      "remaining_action": "Wait until Sat 19 Dec 07:30 UTC, after the 06:40 tracker run, then judge the four kickstart tests",
+      "remaining_action": "Judge Mosquito and Stuka against the kickstart bar on Sat 19 Dec; if all four tests miss, write the growth strategy review by Mon 21 Dec",
       "due": "2026-12-21T18:00:00Z",
       "kind": "review",
       "plain": "Checks whether the next two Field Order History films got the channel growing, and if not, works out a better growth plan for Ben",
@@ -499704,6 +499714,12 @@
           "Note to Ben, or strategy review by Mon 21 Dec"
         ],
         "note": "Claimed 16:45Z 10 Dec. Mosquito airs 12 Dec, Stuka 15 Dec; the bar can only be judged on 19 Dec, so this job goes on a d"
+      },
+      "hold": {
+        "type": "date",
+        "condition": "Time is the whole condition: the kickstart bar (Mosquito 9YeKm3e2xto airs Sat 12 Dec, Stuka YR4Hbvg5-iw Tue 15 Dec) can only be judged on Sat 19 Dec after the 06:40 tracker run. Reopen at 07:30Z 19 Dec, then check the four tests in the brief (300+ impressions in 48 h for either film, 50+ Mosquito views in week 1, 20+ views/day 12-18 Dec, 10 subscribers). If any test passes, post a note to Ben. If none does, write the strategy review by Mon 21 Dec 18:00 London. No vidIQ credits spent so far (0/100).",
+        "check_at": "2026-12-19T07:30:00Z",
+        "release": "auto"
       }
     }
   ],
