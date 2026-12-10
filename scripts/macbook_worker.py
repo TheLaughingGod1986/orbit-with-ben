@@ -754,6 +754,14 @@ def rescue_diverged(repo: pathlib.Path) -> bool:
     ahead = sh(git + ["rev-list", "--count", "origin/main..main"]).stdout.strip()
     if not ahead or ahead == "0":
         return False
+    if sh(git + ["merge-base", "main", "origin/main"]).returncode:
+        # 10 Dec 2026 (J3532/J5305): GitHub's history was rewritten, so main and origin/main share no commit. Pushing a
+        # rescue branch here put the whole OLD history back on GitHub (08:26Z). Never push or reset: this clone is stale
+        # and needs a fresh clone; its local work stays where it is.
+        RESCUE_WHY = "main shares no history with origin main (history rewritten?): stale clone, needs a fresh clone; " \
+                     "nothing pushed"
+        log(f"{repo.name}: {RESCUE_WHY}")
+        return False
     stamp = time.strftime("%Y%m%dT%H%MZ", time.gmtime())
     clear_stale_index_lock(repo)
     if sh(git + ["status", "--porcelain"]).stdout.strip():
