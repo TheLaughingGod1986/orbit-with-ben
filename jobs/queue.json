@@ -496129,9 +496129,14 @@
           "at": "2026-12-10T12:22Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Verified 103/103 SHA256SUMS_v02 hashes on NAS, 32/32 Commons SHA-1 matches, 0 held/excluded IDs, exact 1296.28s continuity (160 segs, 64.55% archive, max hold 12.00s, min same-ID gap 66.67s #22, 0 VO cue mismatches)"
+        },
+        {
+          "at": "2026-12-10T12:23Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Reviewed all 4 original contact sheets, 3 crop sheets, and 64_detail.png; confirmed #20 wrong single-fuselage model, #12 low-res, #64 recon camera windows/no guns; spotted portrait/framing issues on #11, #25, #39, #40, #51 to verify at full resolution"
         }
       ],
-      "remaining_action": "Verifying script alignment, graphic specifications, and commons provenance",
+      "remaining_action": "Inspecting full-resolution crop previews for portraits, small sources, and Rule 13 nose art",
       "kind": "review",
       "plain": "Checking the P-38 photographs and picture plan before editing",
       "rerouted_from": {
@@ -496143,9 +496148,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-10T12:22Z",
+        "at": "2026-12-10T12:23Z",
         "by": "gemini",
         "plan": [
           "Check PR #402 diff, checksums, and provenance",
@@ -496154,7 +496159,7 @@
           "Audit substitutions, graphics specs, and Rule 5/13 compliance",
           "Write review verdict, comment on PR #402, and report"
         ],
-        "note": "Verified 103/103 SHA256SUMS_v02 hashes on NAS, 32/32 Commons SHA-1 matches, 0 held/excluded IDs, exact 1296.28s continui"
+        "note": "Reviewed all 4 original contact sheets, 3 crop sheets, and 64_detail.png; confirmed #20 wrong single-fuselage model, #12"
       },
       "for": "gemini",
       "model": "gemini-argon",
