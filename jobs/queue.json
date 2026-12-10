@@ -496627,13 +496627,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-10T12:34Z",
-      "eta": "2026-12-10T13:04Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-10T11:46Z",
-      "result": "",
+      "result": "Chief APPROVE publication of existing J5320 v02 FIX ruling only. Owner PR1852 to main, checked head 1eb58a6319, full diff privacy-clean; merged bc4ace8b713c3fdb8d4bdea796ff90bb4f9749a8 and verified on origin/main. No GitHub checks reported. Follow-up: close J5320 historical review; existing J5340 v03 FIX review awaits separate Chief disposition. J5319 and all production holds unchanged; no script PASS.",
       "history": [
         {
           "at": "2026-12-10T11:46Z",
@@ -496679,6 +496679,11 @@
           "at": "2026-12-10T12:34Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T12:34Z",
+          "by": "codex",
+          "what": "done: Chief APPROVE publication of existing J5320 v02 FIX ruling only. Owner PR1852 to main, checked head 1eb58a6319, full diff privacy-clean; merged bc4ace8b713c3fdb8d4bdea796ff90bb4f9749a8 and verified on origin/main. No GitHub checks reported. Follow-up: close J5320 historical review; existing J5340 v03 FIX review awaits separate Chief disposition. J5319 and all production holds unchanged; no script PASS."
         }
       ],
       "remaining_action": "Parking the pull request for the Chief to merge",
@@ -496703,7 +496708,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1852"
     },
     {
       "id": "J5346",
