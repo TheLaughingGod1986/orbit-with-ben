@@ -1,5 +1,5 @@
 {
-  "next_id": 5404,
+  "next_id": 5410,
   "jobs": [
     {
       "id": "J0001",
@@ -331999,6 +331999,11 @@
           "at": "2026-12-07T18:04Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-10T19:00:00Z"
+        },
+        {
+          "at": "2026-12-10T19:02Z",
+          "by": "relay",
+          "what": "condition verification queued: J5404"
         }
       ],
       "remaining_action": "Wait for J4101 to resume FOH Shorts, a live Short to pass the 7-day 10+ long-view referral check (Rule 1), and WW2:009 to reach 6/6 with a confirmed air date; then cut 009-S2 from pedestal_vo_v06b and put on Ben watch",
@@ -332008,10 +332013,11 @@
       "hold": {
         "type": "input",
         "condition": "Not lifted (J5107 recheck 7 Dec 18:05Z): ww2 studio/RULES.md rule 1 keeps new Field Order History Shorts paused until the 004/005/015 channel verdict (J4101, still blocked; its next check is 10 Dec 18:00Z after 015's 48-hour read; 015 replaces held 006, J4693). No single film read resumes them. Also unmet: (1) 009-S2 is a reserve second Short needing a live Short to pass the 7-day 10+ long-view referral bar; J4105 (U-boat Short, 0 attributed long views) and J3648 (Mulberry Short, 0 SHORTS views on the long, done 7 Dec) both fail it; (2) parent WW2:009 Pedestal is still held with no air date (status.json air empty; Chief 3 Dec, J4621 / ww2 PR #287), so the Sun 13 Dec slot and Fri 11 Dec watch are void. Restart needs J4101's verdict to lift the pause plus a new 009 air date.",
-        "check_at": "2026-12-10T19:00:00Z",
+        "check_at": "2026-12-10T20:02:05+00:00",
         "last_recheck": "J5107",
         "checked_at": "2026-12-07T18:04:24+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5404"
       }
     },
     {
@@ -332072,6 +332078,11 @@
           "at": "2026-12-07T18:06Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-10T19:00:00Z"
+        },
+        {
+          "at": "2026-12-10T19:02Z",
+          "by": "relay",
+          "what": "condition verification queued: J5405"
         }
       ],
       "remaining_action": "Wait for J4101 verdict resuming FOH Shorts, WW2:010 6/6 clearance with a new air date, and 010 archive picture harvest (J3517 VO is done); then cut Ch 2 Sherman DD excerpt, assemble 1080x1920 vertical Short, and stage for Ben watch",
@@ -332081,10 +332092,11 @@
       "hold": {
         "type": "input",
         "condition": "Not lifted (J5108 recheck 7 Dec 18:06Z): (1) ww2 studio/RULES.md rule 1 keeps new Field Order History Shorts paused until the 004/005/015 channel verdict (J4101, rescoped by J4693 / ww2 PR #305 so 015 replaces held 006; J4101 is still blocked with check_at 2026-12-10T18:00:00Z; note 015 FY9D-R2ORPo aired Sat 5 Dec 17:00Z and its 48h read J4893 is blocked until 2026-12-08T06:55:00Z for the daily snapshot). No single film read resumes them. (2) While J3517 VO is done (PASS 30 Nov), parent film WW2:010 (Hobart's Funnies) is still held with no air date (status.json air empty; 3 Dec Chief score decision, <=4/6 under Rule 6; Tue 15 Dec slot cleared, voiding the brief's Mon 14 Dec air / Sat 12 Dec watch dates). (3) WW2:010 archive picture harvest is still not done (only 02_Voiceover exists on studio-live and starter ARCHIVE_PROVENANCE.md in repo; no 010 picture harvest job queued). Needs: J4101 verdict resuming FOH Shorts, WW2:010 cleared to 6/6 with a confirmed air date, and 010 archive picture harvest completed.",
-        "check_at": "2026-12-10T19:00:00Z",
+        "check_at": "2026-12-10T20:02:05+00:00",
         "last_recheck": "J5108",
         "checked_at": "2026-12-07T18:06:34+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J5405"
       }
     },
     {
@@ -332165,6 +332177,11 @@
           "at": "2026-12-07T18:08Z",
           "by": "macbook-2",
           "what": "condition recorded; next verification 2026-12-10T19:00:00Z"
+        },
+        {
+          "at": "2026-12-10T19:02Z",
+          "by": "relay",
+          "what": "condition verification queued: J5406"
         }
       ],
       "remaining_action": "Wait for J4101 to resume FOH Shorts, a Chief ruling lifting or satisfying the second-Short 10+ long-views gate (failed 0/10 on both pilot 7d reads J4105/J3648), WW2:010 6/6 clearance with a confirmed air date, and 010 archive picture harvest (J3517 VO is done); then cut Ch 3 Sherman Crab excerpt, assemble 1080x1920 vertical Short, and put on Ben watch",
@@ -332174,10 +332191,11 @@
       "hold": {
         "type": "input",
         "condition": "Not lifted (J5109 recheck 7 Dec 18:09Z): (1) ww2 studio/RULES.md rule 1 keeps new Field Order History Shorts paused until the 004/005/015 channel verdict (J4101, rescoped by J4693/ww2 PR #305/J4700 so 015 replaces held 006; still blocked to 2026-12-10T18:00:00Z; 015 FY9D-R2ORPo aired Sat 5 Dec 17:00Z per J4798 and its strict 48h read J4893 is blocked to 2026-12-08T06:55:00Z for the daily snapshot). No single film read resumes them. (2) 010-S2 is a second Short requiring a live Short to send 10+ viewers to its long in 7 days (SHORTS_PLAN s0 / LEARNINGS row 15): both pilot 7-day reads have now failed independently with 0/10 attributed long views — U-boat 002-S1 ZCnSldSJzME (J4105/ww2 PR #311; Chief J4740/PR #312 closed experiment FAILED) and Mulberry 001-S1 NoQQqrW2meM (J3648/ww2 PR #351 merged b6febf7, non-producer Chief ruling pending in J5049 at 7 Dec 21:55Z, recommends 0 new Shorts per film). (3) While J3517 VO is done (PASS 30 Nov), parent film WW2:010 (Hobart's Funnies) stays held with no air date (status.json air empty; 3 Dec Chief score decision, <=4/6 under Rule 6; Tue 15 Dec cleared; J3584 13 Dec due / 15 Dec air slot are stale). (4) WW2:010 archive picture harvest is not done (only 02_Voiceover on studio-live and starter ARCHIVE_PROVENANCE.md in repo; no 010 picture harvest job queued).",
-        "check_at": "2026-12-10T19:00:00Z",
+        "check_at": "2026-12-10T20:02:05+00:00",
         "last_recheck": "J5109",
         "checked_at": "2026-12-07T18:08:45+00:00",
-        "checked_by": "macbook-2"
+        "checked_by": "macbook-2",
+        "recheck_task": "J5406"
       }
     },
     {
@@ -332258,6 +332276,11 @@
           "at": "2026-12-07T18:12Z",
           "by": "macbook-2",
           "what": "condition recorded; next verification 2026-12-10T19:00:00Z"
+        },
+        {
+          "at": "2026-12-10T19:02Z",
+          "by": "relay",
+          "what": "condition verification queued: J5407"
         }
       ],
       "remaining_action": "Wait for J4101 to resume FOH Shorts, a Chief ruling lifting or satisfying the 10+ long-views referral gate for a third Short (failed 0/10 on both pilot 7d reads J4105/J3648), WW2:010 6/6 clearance with a confirmed air date, and 010 archive picture harvest (J3517 VO is done); then cut Ch 3 Petard mortar excerpt, assemble 1080x1920 vertical Short 010-S3, and stage for Ben watch",
@@ -332267,10 +332290,11 @@
       "hold": {
         "type": "input",
         "condition": "Not lifted (J5110 recheck 7 Dec 18:13Z): (1) ww2 studio/RULES.md rule 1 keeps new Field Order History Shorts paused until the 004/005/015 channel verdict (J4101, rescoped by J4693/ww2 PR #305/J4700 so 015 replaces held 006; still blocked to 2026-12-10T18:00:00Z; 015 FY9D-R2ORPo aired Sat 5 Dec 17:00Z per J4798/J4649, 48h check J5098 saw 60 impr/4 views, and strict 5-6 Dec PT 48h read J4893 is blocked to 2026-12-08T06:55:00Z for the daily snapshot). No single film read resumes them. (2) 010-S3 is a reserve third Short requiring a live Short to send 10+ viewers to its long in 7 days (SHORTS_PLAN s0 / LEARNINGS row 15): both pilot 7-day reads have now failed independently with 0/10 attributed long views -- U-boat 002-S1 ZCnSldSJzME (J4105/ww2 PR #311; Chief J4740/PR #312 closed failed) and Mulberry 001-S1 NoQQqrW2meM (J3648/ww2 PR #351 merged b6febf7, non-producer Chief ruling pending in J5049 at 7 Dec 21:55Z, recommends 0 new Shorts per film). (3) While J3517 VO is done (PASS 30 Nov), parent film WW2:010 (Hobart's Funnies) stays held with no air date (status.json air empty; 3 Dec Chief score decision, <=4/6 under Rule 6; Tue 15 Dec cleared; J3585 15 Dec due / 17 Dec air slot are stale). (4) WW2:010 archive picture harvest is not done (only 02_Voiceover on studio-live and starter ARCHIVE_PROVENANCE.md in repo; no 010 picture harvest job queued).",
-        "check_at": "2026-12-10T19:00:00Z",
+        "check_at": "2026-12-10T20:02:05+00:00",
         "last_recheck": "J5110",
         "checked_at": "2026-12-07T18:12:57+00:00",
-        "checked_by": "macbook-2"
+        "checked_by": "macbook-2",
+        "recheck_task": "J5407"
       }
     },
     {
@@ -493723,6 +493747,11 @@
           "at": "2026-12-10T16:18Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-10T19:00:00Z"
+        },
+        {
+          "at": "2026-12-10T19:02Z",
+          "by": "relay",
+          "what": "condition verification queued: J5408"
         }
       ],
       "remaining_action": "Collect verified Mini, MacBook and cloud migration receipts, then publish the cleanup evidence for final review",
@@ -493751,10 +493780,11 @@
       "hold": {
         "type": "input",
         "condition": "MET (claudecode J5376, 16:25Z; first recorded J5365 14:12Z): all three continuation receipts still in. J5311 Mini fresh checkout done 09:13Z (receipts ~/_desk/J3532/J5311/J5311_RECEIPT_PUBLIC.json + PRIVATE). J5312 both MacBook slots done 09:17Z, OWB PR1846 MERGED 09:51Z. J5313 cloud sessions done 09:51Z, HOS desk #694 comment 7582000659. PR1845 safeguard MERGED 09:01Z. J3532-guard tmux alive (created 08:29Z). Not yet reopened by any Chief; no HOS evidence PR yet (latest HOS PR #1024). CHIEF (codex, elected) TO REOPEN J5305 so it publishes the privacy-checked rewrite/backup/scan/support-draft evidence plus Chief scan, then returns for final Chief acceptance: python3 scripts/jobs.py reopen J5305 --agent codex --reason \"J5365/J5376: all receipts in\" --git. No HOS hold release or J3532 closure before that acceptance. Bounded guard expires about 20:29Z; unresolved isolation must reach elected Chief by 19:30Z.",
-        "check_at": "2026-12-10T19:00:00Z",
+        "check_at": "2026-12-10T20:02:05+00:00",
         "last_recheck": "J5376",
         "checked_at": "2026-12-10T16:18:19+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5408"
       },
       "escalated_at": "2026-12-10T10:46Z"
     },
@@ -500364,6 +500394,11 @@
           "at": "2026-12-10T18:23Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-10T20:00:00Z"
+        },
+        {
+          "at": "2026-12-10T19:02Z",
+          "by": "relay",
+          "what": "condition verification queued: J5409"
         }
       ],
       "remaining_action": "Await the recorded review merge and bounded label acceptance in J5399",
@@ -500385,7 +500420,8 @@
       "hold": {
         "type": "dependency",
         "condition": "J5391 Chief KEEP recorded: ruling PR1864 exact dd7cc6c029 merged as 2bc586f768defe114802fae7ffe14563cfe0966c. J5388 correction already delivered; J5399 after J5388 owns bounded acceptance of WW2 PR432 and merge of accepted report PR431, then closes J5385. No repeated publication or full-script review; no production release.",
-        "check_at": "2026-12-10T20:00:00Z"
+        "check_at": "2026-12-10T20:02:05+00:00",
+        "recheck_task": "J5409"
       }
     },
     {
@@ -501812,6 +501848,193 @@
       "taskKeys": [
         "HOS:013"
       ]
+    },
+    {
+      "id": "J5404",
+      "title": "Verify condition for J3582",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3582: Not lifted (J5107 recheck 7 Dec 18:05Z): ww2 studio/RULES.md rule 1 keeps new Field Order History Shorts paused until the 004/005/015 channel verdict (J4101, still blocked; its next check is 10 Dec 18:00Z after 015's 48-hour read; 015 replaces held 006, J4693). No single film read resumes them. Also unmet: (1) 009-S2 is a reserve second Short needing a live Short to pass the 7-day 10+ long-view referral bar; J4105 (U-boat Short, 0 attributed long views) and J3648 (Mulberry Short, 0 SHORTS views on the long, done 7 Dec) both fail it; (2) parent WW2:009 Pedestal is still held with no air date (status.json air empty; Chief 3 Dec, J4621 / ww2 PR #287), so the Sun 13 Dec slot and Fri 11 Dec watch are void. Restart needs J4101's verdict to lift the pause plus a new 009 air date.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3582 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-10T19:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T19:02Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for J4101 to resume FOH Shorts, a live Short to pass the 7-day 10+ long-view referral check (Rule 1), and WW2:009 to reach 6/6 with a confirmed air date; the",
+      "kind": "review",
+      "recheck_of": "J3582",
+      "due": "2026-12-10T20:02:05+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5405",
+      "title": "Verify condition for J3583",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3583: Not lifted (J5108 recheck 7 Dec 18:06Z): (1) ww2 studio/RULES.md rule 1 keeps new Field Order History Shorts paused until the 004/005/015 channel verdict (J4101, rescoped by J4693 / ww2 PR #305 so 015 replaces held 006; J4101 is still blocked with check_at 2026-12-10T18:00:00Z; note 015 FY9D-R2ORPo aired Sat 5 Dec 17:00Z and its 48h read J4893 is blocked until 2026-12-08T06:55:00Z for the daily snapshot). No single film read resumes them. (2) While J3517 VO is done (PASS 30 Nov), parent film WW2:010 (Hobart's Funnies) is still held with no air date (status.json air empty; 3 Dec Chief score decision, <=4/6 under Rule 6; Tue 15 Dec slot cleared, voiding the brief's Mon 14 Dec air / Sat 12 Dec watch dates). (3) WW2:010 archive picture harvest is still not done (only 02_Voiceover exists on studio-live and starter ARCHIVE_PROVENANCE.md in repo; no 010 picture harvest job queued). Needs: J4101 verdict resuming FOH Shorts, WW2:010 cleared to 6/6 with a confirmed air date, and 010 archive picture harvest completed.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3583 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-10T19:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T19:02Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for J4101 verdict resuming FOH Shorts, WW2:010 6/6 clearance with a new air date, and 010 archive picture harvest (J3517 VO is done); then cut Ch 2 Sherman D",
+      "kind": "review",
+      "recheck_of": "J3583",
+      "due": "2026-12-10T20:02:05+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5406",
+      "title": "Verify condition for J3584",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3584: Not lifted (J5109 recheck 7 Dec 18:09Z): (1) ww2 studio/RULES.md rule 1 keeps new Field Order History Shorts paused until the 004/005/015 channel verdict (J4101, rescoped by J4693/ww2 PR #305/J4700 so 015 replaces held 006; still blocked to 2026-12-10T18:00:00Z; 015 FY9D-R2ORPo aired Sat 5 Dec 17:00Z per J4798 and its strict 48h read J4893 is blocked to 2026-12-08T06:55:00Z for the daily snapshot). No single film read resumes them. (2) 010-S2 is a second Short requiring a live Short to send 10+ viewers to its long in 7 days (SHORTS_PLAN s0 / LEARNINGS row 15): both pilot 7-day reads have now failed independently with 0/10 attributed long views — U-boat 002-S1 ZCnSldSJzME (J4105/ww2 PR #311; Chief J4740/PR #312 closed experiment FAILED) and Mulberry 001-S1 NoQQqrW2meM (J3648/ww2 PR #351 merged b6febf7, non-producer Chief ruling pending in J5049 at 7 Dec 21:55Z, recommends 0 new Shorts per film). (3) While J3517 VO is done (PASS 30 Nov), parent film WW2:010 (Hobart's Funnies) stays held with no air date (status.json air empty; 3 Dec Chief score decision, <=4/6 under Rule 6; Tue 15 Dec cleared; J3584 13 Dec due / 15 Dec air slot are stale). (4) WW2:010 archive picture harvest is not done (only 02_Voiceover on studio-live and starter ARCHIVE_PROVENANCE.md in repo; no 010 picture harvest job queued).. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3584 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-10T19:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T19:02Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for J4101 to resume FOH Shorts, a Chief ruling lifting or satisfying the second-Short 10+ long-views gate (failed 0/10 on both pilot 7d reads J4105/J3648), W",
+      "kind": "review",
+      "recheck_of": "J3584",
+      "due": "2026-12-10T20:02:05+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5407",
+      "title": "Verify condition for J3585",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3585: Not lifted (J5110 recheck 7 Dec 18:13Z): (1) ww2 studio/RULES.md rule 1 keeps new Field Order History Shorts paused until the 004/005/015 channel verdict (J4101, rescoped by J4693/ww2 PR #305/J4700 so 015 replaces held 006; still blocked to 2026-12-10T18:00:00Z; 015 FY9D-R2ORPo aired Sat 5 Dec 17:00Z per J4798/J4649, 48h check J5098 saw 60 impr/4 views, and strict 5-6 Dec PT 48h read J4893 is blocked to 2026-12-08T06:55:00Z for the daily snapshot). No single film read resumes them. (2) 010-S3 is a reserve third Short requiring a live Short to send 10+ viewers to its long in 7 days (SHORTS_PLAN s0 / LEARNINGS row 15): both pilot 7-day reads have now failed independently with 0/10 attributed long views -- U-boat 002-S1 ZCnSldSJzME (J4105/ww2 PR #311; Chief J4740/PR #312 closed failed) and Mulberry 001-S1 NoQQqrW2meM (J3648/ww2 PR #351 merged b6febf7, non-producer Chief ruling pending in J5049 at 7 Dec 21:55Z, recommends 0 new Shorts per film). (3) While J3517 VO is done (PASS 30 Nov), parent film WW2:010 (Hobart's Funnies) stays held with no air date (status.json air empty; 3 Dec Chief score decision, <=4/6 under Rule 6; Tue 15 Dec cleared; J3585 15 Dec due / 17 Dec air slot are stale). (4) WW2:010 archive picture harvest is not done (only 02_Voiceover on studio-live and starter ARCHIVE_PROVENANCE.md in repo; no 010 picture harvest job queued).. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3585 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-10T19:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T19:02Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for J4101 to resume FOH Shorts, a Chief ruling lifting or satisfying the 10+ long-views referral gate for a third Short (failed 0/10 on both pilot 7d reads J",
+      "kind": "review",
+      "recheck_of": "J3585",
+      "due": "2026-12-10T20:02:05+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5408",
+      "title": "Verify condition for J5305",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5305: MET (claudecode J5376, 16:25Z; first recorded J5365 14:12Z): all three continuation receipts still in. J5311 Mini fresh checkout done 09:13Z (receipts ~/_desk/J3532/J5311/J5311_RECEIPT_PUBLIC.json + PRIVATE). J5312 both MacBook slots done 09:17Z, OWB PR1846 MERGED 09:51Z. J5313 cloud sessions done 09:51Z, HOS desk #694 comment 7582000659. PR1845 safeguard MERGED 09:01Z. J3532-guard tmux alive (created 08:29Z). Not yet reopened by any Chief; no HOS evidence PR yet (latest HOS PR #1024). CHIEF (codex, elected) TO REOPEN J5305 so it publishes the privacy-checked rewrite/backup/scan/support-draft evidence plus Chief scan, then returns for final Chief acceptance: python3 scripts/jobs.py reopen J5305 --agent codex --reason \"J5365/J5376: all receipts in\" --git. No HOS hold release or J3532 closure before that acceptance. Bounded guard expires about 20:29Z; unresolved isolation must reach elected Chief by 19:30Z.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5305 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-10T19:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T19:02Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Collect verified Mini, MacBook and cloud migration receipts, then publish the cleanup evidence for final review",
+      "kind": "review",
+      "recheck_of": "J5305",
+      "mini_only": true,
+      "due": "2026-12-10T10:00:00+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5409",
+      "title": "Verify condition for J5385",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5385: J5391 Chief KEEP recorded: ruling PR1864 exact dd7cc6c029 merged as 2bc586f768defe114802fae7ffe14563cfe0966c. J5388 correction already delivered; J5399 after J5388 owns bounded acceptance of WW2 PR432 and merge of accepted report PR431, then closes J5385. No repeated publication or full-script review; no production release.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5385 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-10T19:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T19:02Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await the recorded review merge and bounded label acceptance in J5399",
+      "kind": "review",
+      "recheck_of": "J5385",
+      "due": "2026-12-10T20:02:05+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
