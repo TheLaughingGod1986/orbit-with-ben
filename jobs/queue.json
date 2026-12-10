@@ -493868,15 +493868,20 @@
           "at": "2026-12-10T09:46Z",
           "by": "gemini",
           "what": "step 1 of 6 done: Verified NARRATION_v04b.txt SHA-256, 7-chapter parity (18,359 chars, 3,115 words), live balance 71,686/128,179, and vo_take.py --dry-run PASS"
+        },
+        {
+          "at": "2026-12-10T09:51Z",
+          "by": "gemini",
+          "what": "step 1 of 6 done: vo_take.py running cleanly under elevenlabs lock; ch00-ch04 WAV/MP3 written on NAS"
         }
       ],
-      "remaining_action": "Generating locked v04b narration take via guarded vo_take.py under elevenlabs pool lock",
+      "remaining_action": "Generating locked v04b narration take via guarded vo_take.py (5/7 chapters rendered on NAS; ch05-ch06 and Scribe v2 pending)",
       "kind": "vo",
       "plain": "Recording the P-38 narration and checking its opening timing",
       "progress": {
         "step": 1,
         "of": 6,
-        "at": "2026-12-10T09:46Z",
+        "at": "2026-12-10T09:51Z",
         "by": "gemini",
         "plan": [
           "Verify locked script and credits",
@@ -493886,7 +493891,7 @@
           "Open WW2 PR with receipts and status",
           "Queue listening review and post report"
         ],
-        "note": "Verified NARRATION_v04b.txt SHA-256, 7-chapter parity (18,359 chars, 3,115 words), live balance 71,686/128,179, and vo_t"
+        "note": "vo_take.py running cleanly under elevenlabs lock; ch00-ch04 WAV/MP3 written on NAS"
       },
       "taskKeys": [
         "WW2:019"
