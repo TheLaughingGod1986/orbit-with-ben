@@ -500170,13 +500170,13 @@
       "stage": "sources",
       "after": "J5384",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-10T17:44Z",
-      "eta": "2026-12-10T19:44Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-10T17:13Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j5385-chief-ruling codex/j5385-chief-ruling",
       "history": [
         {
           "at": "2026-12-10T17:13Z",
@@ -500227,6 +500227,11 @@
           "at": "2026-12-10T17:44Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T17:45Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/j5385-chief-ruling codex/j5385-chief-ruling"
         }
       ],
       "remaining_action": "Review the independent report and resolve the Cherbourg label qualification",
@@ -500244,6 +500249,11 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j5385-chief-ruling codex/j5385-chief-ruling",
+        "check_at": "2026-12-10T23:45:11+00:00"
       }
     },
     {
