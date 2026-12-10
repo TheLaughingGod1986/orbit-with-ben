@@ -101,10 +101,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5397 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (7d): "How Isaac Newton Proved Gravity Using the Moon" (wiyfRnsTfTY) |  |
 | J5398 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (48h): "Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) |  |
 | J5422 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5329 via Claude Code after privacy review (475ad1874c) |  |
-| J5425 | mini | claimed | claudecode | 2026-12-11T00:47Z | review · Verify condition for J5288 |  |
 
 Recently finished:
 
+- J5425 done: Verify condition for J5288 (done)
 - J5424 done: Verify condition for J3581 (NOT MET: J4101 verdict in (channel problem) but Ben chose Mosquito+Stuka test then J5380 review 19 Dec; Shorts pause stays (REVIEW.md, ww2 RULES.md Rule 1). 009 still air='' 4/6, J4505 blocked to 13 Dec. Brief still mismatches NARRATION_v06. J3581 recheck recorded, check_at 2026-12-19T12:00Z.)
 - J5423 done: Verify condition for J4536 (done)
 - J5421 done: Verify condition for J5329 (done)
@@ -114,4 +114,3 @@ Recently finished:
 - J5417 done: Verify condition for J3577 (done)
 - J5416 done: Verify condition for J3532 (done)
 - J5415 done: Publish J5412 via Claude Code after privacy review (3f895c7a82) (Chief ACCEPT: full diff/evidence privacy reviewed; owner same-repo PR to main, head 3f895c7a82, no required checks. PR #1868 merged as a73af6c584. J5412 evidence accepted; close verification. J3481 stays blocked: all three phrases below 750 monthly searches; next check 2026-12-14T18:00:00Z. No production approval or live change.)
-- J5414 done: Verify condition for J5364 (done)
