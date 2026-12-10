@@ -1,5 +1,5 @@
 {
-  "next_id": 5400,
+  "next_id": 5403,
   "jobs": [
     {
       "id": "J0001",
@@ -331705,6 +331705,11 @@
           "at": "2026-12-07T18:02Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-10T18:30:00Z"
+        },
+        {
+          "at": "2026-12-10T18:34Z",
+          "by": "relay",
+          "what": "condition verification queued: J5400"
         }
       ],
       "remaining_action": "Wait for J4101 to resume Shorts and for 008's 6/6 clearance and v02 VO (J3823); then cut [S13]-[S14], assemble the vertical Short, put on Ben watch",
@@ -331714,10 +331719,11 @@
       "hold": {
         "type": "input",
         "condition": "Not lifted (J5104, 7 Dec 18:05Z). Both still unmet: (1) J4101 channel verdict still blocked, no Chief/Ben decision resuming FOH Shorts; it was based on J3947, which was cancelled 3 Dec, and its next recheck is 10 Dec 18:00Z; (2) film 008 narration J3823 is still held at score 2/6 with no v02 VO and no confirmed air date; its next recheck is 12 Dec 13:05Z. Recheck after the J4101 recheck.",
-        "check_at": "2026-12-10T18:30:00Z",
+        "check_at": "2026-12-10T19:34:01+00:00",
         "last_recheck": "J5104",
         "checked_at": "2026-12-07T18:02:18+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5400"
       }
     },
     {
@@ -331803,6 +331809,11 @@
           "at": "2026-12-07T18:05Z",
           "by": "macbook-2",
           "what": "condition recorded; next verification 2026-12-10T18:30:00Z"
+        },
+        {
+          "at": "2026-12-10T18:34Z",
+          "by": "relay",
+          "what": "condition verification queued: J5401"
         }
       ],
       "remaining_action": "Wait for J4101 to resume FOH Shorts, 008 6/6 clearance and v02 VO (J3823), and 008-S1 (J3579) to pass the 7-day 10+ long-view referral check; then cut [S20]+[S28], assemble vertical Short, put on Ben watch",
@@ -331812,10 +331823,11 @@
       "hold": {
         "type": "input",
         "condition": "Not lifted (J5105, 7 Dec 18:05Z). Three unmet gates: (1) New FOH Shorts stay paused (ww2 Rule 1, J4096/J4693/J4700): J4101 (004/005/015 verdict; 015 replaced cancelled 006/J3947) is still blocked (check_at 10 Dec 18:00Z; 015 strict 48h read J4893 still held to 8 Dec 06:55Z for API lag; J4894 open), with no Chief/Ben decision resuming Shorts; (2) reserve second-Short gate unmet: 008-S1 (J3579) is still blocked (J5104, check_at 10 Dec 18:30Z), unbuilt/unaired, and both live pilot Shorts failed 7d referrals 0/10 (J3648, J4105/J4740); (3) 008 post-reset VO (J3823) is still blocked at 4/6 (J5060, bigChannelUntil 12 Dec, check_at 12 Dec 13:05Z) with air: null. Recheck after J4101.",
-        "check_at": "2026-12-10T18:30:00Z",
+        "check_at": "2026-12-10T19:34:01+00:00",
         "last_recheck": "J5105",
         "checked_at": "2026-12-07T18:05:09+00:00",
-        "checked_by": "macbook-2"
+        "checked_by": "macbook-2",
+        "recheck_task": "J5401"
       }
     },
     {
@@ -434961,6 +434973,11 @@
           "at": "2026-12-10T14:33Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-10T16:35:00Z"
+        },
+        {
+          "at": "2026-12-10T18:34Z",
+          "by": "relay",
+          "what": "condition verification queued: J5402"
         }
       ],
       "remaining_action": "Wait for J5305 evidence PR and elected-Chief acceptance of J3532/J5305 to lift HOS holds before codex reviews the plates",
@@ -434982,10 +434999,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (claudecode J5369, 14:36Z): J3532 and J5305 remain BLOCKED. J5305 receipt hold recorded MET by J5365 (14:12Z; J5311/J5312/J5313 done, OWB PR1845+PR1846 merged) but no Chief has reopened J5305, no privacy-checked rewrite/migration evidence PR exists (HOS open PRs only #1024 and #180; HOS main 170afffd), no HOS #694 comment since 14:00Z, and no elected-Chief acceptance lifting HOS holds (J4643/J5202/J5296) is recorded. J3532 re-checked NOT MET by J5368 14:25Z (next 16:20Z); J5305 next check 16:10Z. Chief next: python3 scripts/jobs.py reopen J5305 --agent codex --reason \"J5365: all receipts in\" --git, then accept J5305 evidence PR, reopen J3532, lift HOS holds. Carry: once lifted, J4643 runs as independent non-producer review by codex gpt-6-astra (not claude/claudecode/gemini), stills-and-tools method per claude 04:44Z ruling (J4636 scope 9f04a61a, J4642 manifest 32b5fc5c / HOS PR1023 merged 45cb8a45); native motion and sound carried to Ben watch. Bounded J3532-guard expires ~20:29Z (unresolved isolation to Chief by 19:30Z). 0 credits; no upload, schedule or spend.",
-        "check_at": "2026-12-10T16:35:00Z",
+        "check_at": "2026-12-10T19:34:01+00:00",
         "last_recheck": "J5369",
         "checked_at": "2026-12-10T14:33:08+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5402"
       }
     },
     {
@@ -501437,6 +501455,99 @@
         "WW2:021"
       ],
       "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1867"
+    },
+    {
+      "id": "J5400",
+      "title": "Verify condition for J3579",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3579: Not lifted (J5104, 7 Dec 18:05Z). Both still unmet: (1) J4101 channel verdict still blocked, no Chief/Ben decision resuming FOH Shorts; it was based on J3947, which was cancelled 3 Dec, and its next recheck is 10 Dec 18:00Z; (2) film 008 narration J3823 is still held at score 2/6 with no v02 VO and no confirmed air date; its next recheck is 12 Dec 13:05Z. Recheck after the J4101 recheck.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3579 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-10T18:34Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T18:34Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for J4101 to resume Shorts and for 008's 6/6 clearance and v02 VO (J3823); then cut [S13]-[S14], assemble the vertical Short, put on Ben watch",
+      "kind": "review",
+      "recheck_of": "J3579",
+      "due": "2026-12-07T18:00:00+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5401",
+      "title": "Verify condition for J3580",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3580: Not lifted (J5105, 7 Dec 18:05Z). Three unmet gates: (1) New FOH Shorts stay paused (ww2 Rule 1, J4096/J4693/J4700): J4101 (004/005/015 verdict; 015 replaced cancelled 006/J3947) is still blocked (check_at 10 Dec 18:00Z; 015 strict 48h read J4893 still held to 8 Dec 06:55Z for API lag; J4894 open), with no Chief/Ben decision resuming Shorts; (2) reserve second-Short gate unmet: 008-S1 (J3579) is still blocked (J5104, check_at 10 Dec 18:30Z), unbuilt/unaired, and both live pilot Shorts failed 7d referrals 0/10 (J3648, J4105/J4740); (3) 008 post-reset VO (J3823) is still blocked at 4/6 (J5060, bigChannelUntil 12 Dec, check_at 12 Dec 13:05Z) with air: null. Recheck after J4101.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3580 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-10T18:34Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T18:34Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for J4101 to resume FOH Shorts, 008 6/6 clearance and v02 VO (J3823), and 008-S1 (J3579) to pass the 7-day 10+ long-view referral check; then cut [S20]+[S28]",
+      "kind": "review",
+      "recheck_of": "J3580",
+      "due": "2026-12-10T18:00:00+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5402",
+      "title": "Verify condition for J4643",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4643: NOT MET (claudecode J5369, 14:36Z): J3532 and J5305 remain BLOCKED. J5305 receipt hold recorded MET by J5365 (14:12Z; J5311/J5312/J5313 done, OWB PR1845+PR1846 merged) but no Chief has reopened J5305, no privacy-checked rewrite/migration evidence PR exists (HOS open PRs only #1024 and #180; HOS main 170afffd), no HOS #694 comment since 14:00Z, and no elected-Chief acceptance lifting HOS holds (J4643/J5202/J5296) is recorded. J3532 re-checked NOT MET by J5368 14:25Z (next 16:20Z); J5305 next check 16:10Z. Chief next: python3 scripts/jobs.py reopen J5305 --agent codex --reason \"J5365: all receipts in\" --git, then accept J5305 evidence PR, reopen J3532, lift HOS holds. Carry: once lifted, J4643 runs as independent non-producer review by codex gpt-6-astra (not claude/claudecode/gemini), stills-and-tools method per claude 04:44Z ruling (J4636 scope 9f04a61a, J4642 manifest 32b5fc5c / HOS PR1023 merged 45cb8a45); native motion and sound carried to Ben watch. Bounded J3532-guard expires ~20:29Z (unresolved isolation to Chief by 19:30Z). 0 credits; no upload, schedule or spend.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4643 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-10T18:34Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T18:34Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for J5305 evidence PR and elected-Chief acceptance of J3532/J5305 to lift HOS holds before codex reviews the plates",
+      "kind": "review",
+      "recheck_of": "J4643",
+      "due": "2026-12-10T19:34:01+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
