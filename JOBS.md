@@ -108,6 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5340 | mini | open | – | – | 021 script · for codex · review · WW2 021 Atlantic Wall: fresh independent Rule-6 stranger read of script v03 | WW2 PR #411 (fd1f19a) |
 | J5341 | any | open (after J5329) | – | – | 020 script · review · WW2 020: resolve independent v02 checks and search evidence before script lock |  |
 | J5342 | mini | open | – | – | for claudecode · assembly · Publish J5292 via Claude Code after privacy review (d89a841c79) |  |
+| J5343 | mini | open | – | – | review · Verify condition for J5292 |  |
 
 Recently finished:
 
