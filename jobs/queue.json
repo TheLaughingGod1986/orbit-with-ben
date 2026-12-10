@@ -500541,9 +500541,14 @@
           "at": "2026-12-10T17:53Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Verified OWB PR #1854 merge commit 05ffabd79ab7 on origin/main containing J5339 ruling commit 2c28790fdf"
+        },
+        {
+          "at": "2026-12-10T17:54Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Confirmed OWB PR #1854 merged (05ffabd79ab7), WW2 PRs #417/#420/#411/#422 merged, J5353/J5354/J5355/J5319 done, PR #412 open/stacked unmerged per ruling"
         }
       ],
-      "remaining_action": "Check OWB PR #1854, WW2 PRs (#411/#412/#417/#420/#427/#430/#432), and reopen vs wait semantics",
+      "remaining_action": "Verify downstream rulings, WW2:021 status.json, and scratch worktree state before parking for Chief",
       "kind": "review",
       "recheck_of": "J5339",
       "due": "2026-12-10T18:45:53+00:00",
@@ -500557,9 +500562,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-10T17:53Z",
+        "at": "2026-12-10T17:54Z",
         "by": "gemini",
         "plan": [
           "Inspect J5339 wait condition and related job records",
@@ -500567,7 +500572,7 @@
           "Check J5353, J5354, J5319, and WW2 PRs for WW2:021",
           "Update J5339 state and close J5389 with thread report"
         ],
-        "note": "Verified OWB PR #1854 merge commit 05ffabd79ab7 on origin/main containing J5339 ruling commit 2c28790fdf"
+        "note": "Confirmed OWB PR #1854 merged (05ffabd79ab7), WW2 PRs #417/#420/#411/#422 merged, J5353/J5354/J5355/J5319 done, PR #412 "
       },
       "taskKeys": [
         "WW2:021"
