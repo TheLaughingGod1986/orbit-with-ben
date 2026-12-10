@@ -496181,6 +496181,11 @@
           "at": "2026-12-10T12:49Z",
           "by": "relay",
           "what": "condition verification queued: J5358"
+        },
+        {
+          "at": "2026-12-10T12:56Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-10T18:00:00Z"
         }
       ],
       "remaining_action": "Await corrected P-38 pictures and independent recheck before Chief acceptance",
@@ -496214,10 +496219,12 @@
         "WW2:019"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Chief ruling 10 Dec: BOUNDED FIX, no picture PASS or PR 402 merge. Complete J5356 crop/identity/caption and nose-art replacements, then independent J5357 KEEP on exact head before Chief acceptance. Codex/Claude Code cannot self-approve. J5324 Chief VO acceptance remains separately required before timing lock/assembly. Ready repair work is queued now; no time-based release.",
-        "check_at": "2026-12-10T13:49:06+00:00",
-        "recheck_task": "J5358"
+        "type": "input",
+        "condition": "NOT MET (J5358 check 10 Dec 12:58Z by claudecode): Chief ruling 10 Dec BOUNDED FIX, no picture PASS or PR 402 merge. J5356 crop/identity/caption + nose-art repair still claimed by codex (step 1 of 4, until 14:50Z); J5357 independent KEEP on exact head still open/unclaimed; WW2 PR #402 OPEN at b5ddb81 (no repair head yet); J5324 Chief VO acceptance still pending (blocked, parked for Chief after Gemini listening review PR #410, EAR-01 tail-buffet). Met when J5356 done with repair head, J5357 KEEP on that exact head, then Chief acceptance; J5324 Chief VO acceptance separately required before timing lock/assembly. No time-based release.",
+        "check_at": "2026-12-10T18:00:00Z",
+        "last_recheck": "J5358",
+        "checked_at": "2026-12-10T12:56:03+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
