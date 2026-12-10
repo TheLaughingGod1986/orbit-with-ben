@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5334 | mini | blocked | gemini | – | 022 script · review · WW2 022 Yamato: independent v04 recheck and lock recommendation |  |
 | J5338 | mini | blocked | gemini | – | 019 picture · for gemini · review · `gemini-argon` · WW2 019 P-38: review inspected archive and provisional picture plan | https://github.com/TheLaughingGod1986/ww2-channel/pull/402 |
 | J5339 | mini | blocked | codex | – | 021 sources · for codex · facts · WW2 021 Atlantic Wall: independent v03 changed-line claims verification | WW2 PR #411 (fd1f19a) |
-| J5340 | mini | open | – | – | 021 script · for codex · review · WW2 021 Atlantic Wall: fresh independent Rule-6 stranger read of script v03 | WW2 PR #411 (fd1f19a) |
+| J5340 | mini | open | – | – | 021 script · for claudecode · review · WW2 021 Atlantic Wall: fresh independent Rule-6 stranger read of script v03 | WW2 PR #411 (fd1f19a) |
 | J5341 | mini | open (after J5329) | – | – | 020 script · review · WW2 020: resolve independent v02 checks and search evidence before script lock |  |
 | J5349 | cloud | open | – | – | 022 sources · facts · WW2 022 Yamato: exact-question demand evidence |  |
 | J5350 | mini | claimed | codex | 2026-12-10T15:25Z | 022 script · for codex · review · `gpt-6-astra` · WW2 022 Yamato: independent v05 repair recheck |  |
