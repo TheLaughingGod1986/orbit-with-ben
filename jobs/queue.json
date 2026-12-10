@@ -502574,9 +502574,14 @@
           "at": "2026-12-10T20:15Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T20:15Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: WW2 film 007: Claude Rule-6 viewer test (first 300 words), topic/script lock, and queue post-reset VO",
+      "remaining_action": "Check whether floating dry docks now meet the search-demand requirement",
       "kind": "review",
       "recheck_of": "J3481",
       "due": "2026-12-10T21:13:17+00:00",
@@ -502594,9 +502599,15 @@
         "of": 3,
         "at": "2026-12-10T20:15Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read the hold and latest evidence",
+          "Check current search demand",
+          "Record the decision and next check"
+        ]
+      },
+      "taskKeys": [
+        "WW2:007"
+      ]
     },
     {
       "id": "J5413",
