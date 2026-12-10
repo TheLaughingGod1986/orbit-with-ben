@@ -332186,20 +332186,24 @@
           "at": "2026-12-10T19:02Z",
           "by": "relay",
           "what": "condition verification queued: J5406"
+        },
+        {
+          "at": "2026-12-10T19:09Z",
+          "by": "macbook",
+          "what": "condition recorded; next verification 2026-12-11T19:00:00Z"
         }
       ],
-      "remaining_action": "Wait for J4101 to resume FOH Shorts, a Chief ruling lifting or satisfying the second-Short 10+ long-views gate (failed 0/10 on both pilot 7d reads J4105/J3648), WW2:010 6/6 clearance with a confirmed air date, and 010 archive picture harvest (J3517 VO is done); then cut Ch 3 Sherman Crab excerpt, assemble 1080x1920 vertical Short, and put on Ben watch",
+      "remaining_action": "Wait for J4101 verdict resuming FOH Shorts, a Chief ruling lifting or satisfying the second-Short 10+ long-views gate (both pilot Shorts closed FAILED 0/10 in J4740 and J5049), WW2:010 6/6 clearance with a confirmed air date, and 010 archive picture harvest (J3517 VO is done); then cut Ch 3 Sherman Crab excerpt, assemble 1080x1920 vertical Short, and put on Ben watch",
       "due": "2026-12-13T18:00:00Z",
       "kind": "assembly",
       "plain": "Build the second Hobart's Funnies Short about the Sherman Crab tank spinning 43 steel chains to detonate mines on D-Day",
       "hold": {
         "type": "input",
-        "condition": "Not lifted (J5109 recheck 7 Dec 18:09Z): (1) ww2 studio/RULES.md rule 1 keeps new Field Order History Shorts paused until the 004/005/015 channel verdict (J4101, rescoped by J4693/ww2 PR #305/J4700 so 015 replaces held 006; still blocked to 2026-12-10T18:00:00Z; 015 FY9D-R2ORPo aired Sat 5 Dec 17:00Z per J4798 and its strict 48h read J4893 is blocked to 2026-12-08T06:55:00Z for the daily snapshot). No single film read resumes them. (2) 010-S2 is a second Short requiring a live Short to send 10+ viewers to its long in 7 days (SHORTS_PLAN s0 / LEARNINGS row 15): both pilot 7-day reads have now failed independently with 0/10 attributed long views — U-boat 002-S1 ZCnSldSJzME (J4105/ww2 PR #311; Chief J4740/PR #312 closed experiment FAILED) and Mulberry 001-S1 NoQQqrW2meM (J3648/ww2 PR #351 merged b6febf7, non-producer Chief ruling pending in J5049 at 7 Dec 21:55Z, recommends 0 new Shorts per film). (3) While J3517 VO is done (PASS 30 Nov), parent film WW2:010 (Hobart's Funnies) stays held with no air date (status.json air empty; 3 Dec Chief score decision, <=4/6 under Rule 6; Tue 15 Dec cleared; J3584 13 Dec due / 15 Dec air slot are stale). (4) WW2:010 archive picture harvest is not done (only 02_Voiceover on studio-live and starter ARCHIVE_PROVENANCE.md in repo; no 010 picture harvest job queued).",
-        "check_at": "2026-12-10T20:02:05+00:00",
-        "last_recheck": "J5109",
-        "checked_at": "2026-12-07T18:08:45+00:00",
-        "checked_by": "macbook-2",
-        "recheck_task": "J5406"
+        "condition": "Not lifted (J5406 recheck 10 Dec 19:09Z): (1) ww2 studio/RULES.md rule 1 still pauses new Field Order History Shorts until the 004/005/015 channel verdict (J4101). 015 FY9D-R2ORPo 48h read J4893 is done (52 impr, 51 Search/1 Browse/0 Suggested, OWB PR #1811 a5c03869de), LEARNINGS #29 failed (J4894), and J4101 reopened 10 Dec 18:06Z (J5392, deadline 2026-12-10T22:00:00Z), but J4101 is still open with no Chief/Ben verdict resuming Shorts. (2) 010-S2 is a second Short requiring a live Short to send 10+ viewers to its long in 7 days (SHORTS_PLAN s0 / LEARNINGS #15): both pilot 7d reads failed 0/10 and are now closed by Chief rulings — U-boat 002-S1 ZCnSldSJzME (J4105/ww2 PR #311, Chief J4740/PR #312 FAILED) and Mulberry 001-S1 NoQQqrW2meM (J3648/ww2 PR #351 b6febf7, non-producer Chief Claude J5049 closed 8 Dec 09:44Z as failed bridge: 0 Shorts-source views, 0 subs); 010-S1 J3583 also remains blocked. (3) While J3517 VO is done (PASS 30 Nov), parent film WW2:010 (Hobart's Funnies) stays held with no air date (status.json air empty; 3 Dec Chief score decision & 7 Dec scores.json re-score <750/mo, competition 61, top markets none, max 4/6 under Rule 6; Tue 15 Dec cleared; J3584 13 Dec due / 15 Dec air slot stale). (4) WW2:010 archive picture harvest is not done (only 02_Voiceover on studio-live and starter ARCHIVE_PROVENANCE.md in repo; no 010 picture harvest job queued).",
+        "check_at": "2026-12-11T19:00:00Z",
+        "last_recheck": "J5406",
+        "checked_at": "2026-12-10T19:09:15+00:00",
+        "checked_by": "macbook"
       }
     },
     {
