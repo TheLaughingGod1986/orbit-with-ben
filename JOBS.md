@@ -86,7 +86,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5235 | mini | blocked | gemini | – | 005 upload · studio · FOH 005: 7-day post-swap read for St Nazaire (aW1cF9DPcY8) on Challenger E v02 '4 TONS' (9-15 Dec Pacific) | J5232,J5082,ww2#383 |
 | J5285 | mini | blocked | claudecode | – | 020 sources · for claudecode · facts · WW2 020 Bletchley Park: independent claims check of script v01 |  |
 | J5286 | mini | blocked | codex | – | 020 script · for codex · review · WW2 020 Bletchley Park: independent Rule-6 stranger read of script v01 (first 300 words, then ~1,200) |  |
-| J5288 | mini | open (after J5284) | – | – | 023 script · script · WW2 023 Seabees: script v02 fixing J5283 claims check, archive #49, SOURCES URLs, Rule 2/4 and J5284 stranger read |  |
+| J5288 | mini | claimed | claudecode | 2026-12-10T12:03Z | 023 script · script · WW2 023 Seabees: script v02 fixing J5283 claims check, archive #49, SOURCES URLs, Rule 2/4 and J5284 stranger read |  |
 | J5292 | mini | open (after J5286) | – | – | 020 script · script · WW2 020 Bletchley Park: script v02 fixing J5289 claims check, archive #25/#26/#32, SOURCES URLs, Rule 2/4 and J5286 stranger read |  |
 | J5296 | mini | blocked | gemini | – | HOS:008 picture · assembly · J4983 follow-up: register 18 HOS main scripts in REGISTRY.json and stage Round-2 stale-worktree cleanup manifest | J4983 |
 | J5301 | mini | open (after J4944) | – | – | 034 edit · assembly · J4944 follow-up: reconcile authorized Short duration with terminal-loop validation |  |
