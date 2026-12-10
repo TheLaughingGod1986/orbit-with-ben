@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5305 | mini | blocked | claudecode | – | for claudecode · assembly · J3532 continuation: refresh and isolate HOS writers, publish rewrite receipts | J3532 |
 | J5313 | cloud | open | – | – | assembly · J5305 continuation: verify fresh cloud HOS writer sessions | J5305 |
 | J5314 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J5315 | mini | open (after J5245) | – | – | 019 vo · vo · WW2 019 P-38: generate locked v04b narration and verify timing |  |
+| J5315 | mini | claimed | gemini | 2026-12-10T11:43Z | 019 vo · vo · WW2 019 P-38: generate locked v04b narration and verify timing |  |
 | J5316 | mini | open (after J5245) | – | – | 019 picture · assembly · WW2 019 P-38: archive harvest, visual inspection and picture plan |  |
 
 Recently finished:
