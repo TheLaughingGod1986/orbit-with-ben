@@ -466750,20 +466750,29 @@
           "at": "2026-12-10T03:05Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T03:05Z",
+          "by": "claudecode",
+          "what": "step 1 of 3 done: Sweep finished 02:49Z exit 0: last 3 folders moved with full SHA match"
         }
       ],
-      "remaining_action": "Wait for the last old work folders to finish copying to the NAS, then recount what is left",
+      "remaining_action": "Run the read-only stdin inventory and record coverage and blocking counts",
       "plain": "Move old copies of HOS Flow scripts to the NAS overnight so the safety check can pass",
       "taskKeys": [
         "HOS:008"
       ],
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
         "at": "2026-12-10T03:05Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check overnight sweep result",
+          "Read-only inventory rerun",
+          "Report and close"
+        ],
+        "note": "Sweep finished 02:49Z exit 0: last 3 folders moved with full SHA match"
       }
     },
     {
