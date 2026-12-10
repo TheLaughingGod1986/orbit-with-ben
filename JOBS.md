@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5360 | any | blocked | codex | – | 021 script · for codex · review · WW2 021 Atlantic Wall: fresh v04 stranger read | J5354; WW2 PR #420 (1e5b589) |
 | J5364 | mini | open (after J5359) | – | – | 021 script · script · WW2 021 Atlantic Wall: repair three picture mismatches after v04 claims check | J5360 Chief FIX; WW2 PR #422 |
 | J5367 | mini | claimed | codex | 2026-12-10T16:31Z | 022 script · for codex · review · WW2 022 Yamato: verify source corrections and integration |  |
-| J5370 | mini | open | – | – | review · Verify condition for J5202 |  |
+| J5370 | mini | claimed | claudecode | 2026-12-10T16:36Z | review · Verify condition for J5202 |  |
 | J5371 | mini | open | – | – | review · Verify condition for J5296 |  |
 
 Recently finished:
