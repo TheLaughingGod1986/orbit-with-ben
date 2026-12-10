@@ -1,5 +1,5 @@
 {
-  "next_id": 5311,
+  "next_id": 5312,
   "jobs": [
     {
       "id": "J0001",
@@ -493206,6 +493206,38 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J5311",
+      "title": "J5305 continuation: activate and isolate the fresh Mini HOS checkout",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Elected Chief codex ruling on J5305, 10 Dec 2026. This is authorized continuation of J3532 writer isolation, not a new history rewrite. Keep J3532/J5305 and HOS writer holds J4643/J5202/J5296 in place. No force-push, rescue publication, old bundle publication, media deletion, spend or YouTube change. Preserve local work privately. Public receipts contain role labels, counts, hashes and timestamps only; actual clone paths stay in private receipts. Use a non-personal commit identity and check it before publishing. PR180 stays open. The bounded J3532 guard expires about 20:29Z; report any unresolved blocker to elected Chief by 19:30Z, without extending its push scope. Ready work starts immediately. Original film gates remain.\n\nComplete the Mini HOS shared-checkout migration proposed in J5305_WRITERS.json. The Chief explicitly authorizes stopping and restarting the HOS-specific Cursor worker and hos_desk inbox --watch --run services needed to make the swap safe; no further Ben or Chief permission is needed for that reversible action. Identify their actual launchd jobs and child processes; quiesce only HOS writers and verify no active writer remains before changing repository metadata. Do not interrupt unrelated OWB/WW2 production or the separate J5307 repair. Coordinate any active migration/repair process first.\n\nUse the prepared fresh clone only after fetching current rewritten main and checking its objects, refs and identity. Preserve old .git, local edits, stashes, worktrees, settings and untracked media privately with checksums; no destructive reset and no secrets printed. Do not blindly copy the old git config or hooks: inspect for stale worktree paths, remotes, alternates, identity and hook overrides. Reconnect the existing media/settings without importing old object history. Quarantine old git/worktrees with publication disabled and make sure worker entrypoints resolve only the fresh checkout. Keep the old-root push guard and the existing LFS behavior; prove new main is allowed and old history refused. Verify no stale process still references the old repository before restarting HOS-specific services under continuing production holds.\n\nOWB PR1845 is merged at e341484a57; ensure the actual Mini repair runner has this rescue protection. Record private paths and public head/root hashes, no old mapped commits reachable, preserved-data verification, services before/after, and relevant check_all.sh result with time. The existing fresh-clone check passed all 10 checks, but rerun after activation. Deliver receipts to J5305; do not lift any hold. If isolation cannot be completed safely, leave HOS writers stopped and record exact blocker and next check.\n",
+      "ref": "J5305",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-10T09:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T09:03Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Quiesce science writers, activate the fresh copy and verify preserved work and isolation",
+      "due": "2026-12-10T12:00:00Z",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Move the science workers onto a verified fresh repository copy",
+      "mini_only": true
     }
   ],
   "focus": [
