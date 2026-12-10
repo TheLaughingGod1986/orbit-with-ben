@@ -1,5 +1,5 @@
 {
-  "next_id": 5379,
+  "next_id": 5380,
   "jobs": [
     {
       "id": "J0001",
@@ -492319,6 +492319,11 @@
           "at": "2026-12-10T10:25Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-10T16:30:00Z"
+        },
+        {
+          "at": "2026-12-10T16:38Z",
+          "by": "relay",
+          "what": "condition verification queued: J5379"
         }
       ],
       "remaining_action": "Publish the completed Chief ruling, then finish the independent checks before one consolidated Seabees revision",
@@ -492352,10 +492357,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (J5327, 10 Dec 10:3xZ): Chief FIX ruling still local only: /Volumes/MiniWork/scratch/j5288-chief-review on codex/j5288-chief-review, commits 0d31e9d598 + b84a6e136e (jobs/reviews/J5288/REVIEW.md, 31 lines) not on origin (git ls-remote: no j5288 branch), no OWB PR, and no \"Publish J5288 via Claude Code\" job in the queue. Both commits carry a personal author email (likely why the automatic push was rejected); publication needs a re-authored commit with the role identity plus the independent Claude Code privacy review. J5322 and J5323 still open. No script lock, no VO. Met when the REVIEW.md is on origin/main or in an open OWB PR that passed privacy review.",
-        "check_at": "2026-12-10T16:30:00Z",
+        "check_at": "2026-12-10T17:38:19+00:00",
         "last_recheck": "J5327",
         "checked_at": "2026-12-10T10:25:48+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5379"
       }
     },
     {
@@ -499524,6 +499530,37 @@
       "for": "codex",
       "kind": "review",
       "plain": "Independent check of the Atlantic Wall script v05 before the Chief rules"
+    },
+    {
+      "id": "J5379",
+      "title": "Verify condition for J5288",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5288: NOT MET (J5327, 10 Dec 10:3xZ): Chief FIX ruling still local only: /Volumes/MiniWork/scratch/j5288-chief-review on codex/j5288-chief-review, commits 0d31e9d598 + b84a6e136e (jobs/reviews/J5288/REVIEW.md, 31 lines) not on origin (git ls-remote: no j5288 branch), no OWB PR, and no \"Publish J5288 via Claude Code\" job in the queue. Both commits carry a personal author email (likely why the automatic push was rejected); publication needs a re-authored commit with the role identity plus the independent Claude Code privacy review. J5322 and J5323 still open. No script lock, no VO. Met when the REVIEW.md is on origin/main or in an open OWB PR that passed privacy review.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5288 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-10T16:38Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T16:38Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Publish the completed Chief ruling, then finish the independent checks before one consolidated Seabees revision",
+      "kind": "review",
+      "recheck_of": "J5288",
+      "due": "2026-12-10T17:38:19+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
