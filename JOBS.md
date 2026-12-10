@@ -109,7 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5353 | mini | open | – | – | 021 sources · for claudecode · facts · WW2 021 Atlantic Wall: finish v03 labels and source-or-cut dispositions | J5339 Chief FIX; WW2 PR412 |
 | J5354 | mini | open (after J5353) | – | – | 021 script · script · WW2 021 Atlantic Wall: v04 from completed claims and label corrections | J5339 Chief FIX; follows J5353 |
 | J5355 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5339 via Claude Code after privacy review (2c28790fdf) |  |
-| J5356 | mini | open | – | – | 019 picture · assembly · WW2 019 P-38: repair reviewed crops, captions and archive substitutions | J5338; https://github.com/TheLaughingGod1986/ww2-channel/pull/402#issuecomment-7585945037 |
+| J5356 | mini | claimed | codex | 2026-12-10T14:50Z | 019 picture · assembly · WW2 019 P-38: repair reviewed crops, captions and archive substitutions | J5338; https://github.com/TheLaughingGod1986/ww2-channel/pull/402#issuecomment-7585945037 |
 | J5357 | mini | open (after J5356) | – | – | 019 picture · for gemini · review · WW2 019 P-38: independently recheck repaired picture plan | J5338 |
 | J5358 | mini | open | – | – | review · Verify condition for J5338 |  |
 
