@@ -1,5 +1,5 @@
 {
-  "next_id": 5372,
+  "next_id": 5373,
   "jobs": [
     {
       "id": "J0001",
@@ -463013,6 +463013,11 @@
           "at": "2026-12-10T08:44Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-10T14:45:00Z"
+        },
+        {
+          "at": "2026-12-10T14:46Z",
+          "by": "relay",
+          "what": "condition verification queued: J5372"
         }
       ],
       "remaining_action": "Publishing the completed review through the required privacy review handoff",
@@ -463039,10 +463044,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (J5303, 10 Dec 08:47Z): branch codex/j4944-independent-review head 538c575aa1 (Codex independent FIX f8f4ad0c68 + handoff) exists only in /Volumes/MiniWork/scratch/owb-j4944; git ls-remote shows no origin branch and gh pr list shows no PR. Publish job J5304 (privacy review + push + PR) is open and unclaimed. MET when J5304 has pushed it and a PR is open/merged with head 538c575aa1; then Chief reopens/closes J4944 (review verdict FIX; follow-ups J5301, J5302 already queued).",
-        "check_at": "2026-12-10T14:45:00Z",
+        "check_at": "2026-12-10T15:46:38+00:00",
         "last_recheck": "J5303",
         "checked_at": "2026-12-10T08:44:51+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5372"
       }
     },
     {
@@ -498820,6 +498826,37 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J5372",
+      "title": "Verify condition for J4944",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4944: NOT MET (J5303, 10 Dec 08:47Z): branch codex/j4944-independent-review head 538c575aa1 (Codex independent FIX f8f4ad0c68 + handoff) exists only in /Volumes/MiniWork/scratch/owb-j4944; git ls-remote shows no origin branch and gh pr list shows no PR. Publish job J5304 (privacy review + push + PR) is open and unclaimed. MET when J5304 has pushed it and a PR is open/merged with head 538c575aa1; then Chief reopens/closes J4944 (review verdict FIX; follow-ups J5301, J5302 already queued).. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4944 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-10T14:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T14:46Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Publishing the completed review through the required privacy review handoff",
+      "kind": "review",
+      "recheck_of": "J4944",
+      "due": "2026-12-10T15:46:38+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
