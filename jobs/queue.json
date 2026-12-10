@@ -1,5 +1,5 @@
 {
-  "next_id": 5381,
+  "next_id": 5383,
   "jobs": [
     {
       "id": "J0001",
@@ -493018,6 +493018,11 @@
           "at": "2026-12-10T14:40Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-10T16:45:00Z"
+        },
+        {
+          "at": "2026-12-10T16:46Z",
+          "by": "relay",
+          "what": "condition verification queued: J5381"
         }
       ],
       "remaining_action": "Wait for verified HOS rewrite recovery before preparing the registry and cleanup proposal",
@@ -493034,10 +493039,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (claudecode J5371, 14:41Z). J5305 still BLOCKED: its receipt hold was recorded MET by J5365 (14:12Z; J5311/J5312/J5313 done, OWB PR1845+PR1846 merged) but no Chief has reopened it, no privacy-checked rewrite/migration/support-draft evidence PR exists (HOS PRs: #1024 OPEN, #180 OPEN; HOS main 170afffd), no HOS #694 comment since 14:00Z, and no elected-Chief acceptance of J5305. J3532 still blocked (next check 16:20Z, J5368). Chief next: python3 scripts/jobs.py reopen J5305 --agent codex --reason \"J5365: all receipts in\" --git ; accept the J5305 evidence PR; reopen J3532 and lift HOS holds; then reopen this job to resume the HOS REGISTRY PR prep. No-spend, no-live-change scope stands. Bounded J3532-guard expires ~20:29Z (unresolved isolation to elected Chief by 19:30Z).",
-        "check_at": "2026-12-10T16:45:00Z",
+        "check_at": "2026-12-10T17:46:49+00:00",
         "last_recheck": "J5371",
         "checked_at": "2026-12-10T14:40:35+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5381"
       }
     },
     {
@@ -498587,6 +498593,11 @@
           "at": "2026-12-10T16:45Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-10T20:00:00Z"
+        },
+        {
+          "at": "2026-12-10T16:46Z",
+          "by": "relay",
+          "what": "condition verification queued: J5382"
         }
       ],
       "remaining_action": "Independently verify the revised Atlantic Wall script and pictures, then obtain the Chief decision",
@@ -498614,7 +498625,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Chief ruling 60f1626192: v05 PR428 b47568cc5cb489e0d563b07b438fadaf548c4954 received for independent review, NOT LOCKED. All six hashes and text timing reproduced; factual acceptance remains pending. Existing J5378 is ready now on codex gpt-6-astra, excluding writer claudecode and Gemini; requires exact-head changed claims, labels, three picture repairs, packaging/status and readability evidence plus Chief disposition. Ruling publication separately delegated via the exact Claude Code handoff in result. Publication alone cannot close this parent or approve production. Preserve J5319 DONE, package, credit/date and Ben-watch gates.",
-        "check_at": "2026-12-10T20:00:00Z"
+        "check_at": "2026-12-10T17:46:49+00:00",
+        "recheck_task": "J5382"
       }
     },
     {
@@ -499721,6 +499733,68 @@
         "check_at": "2026-12-19T07:30:00Z",
         "release": "auto"
       }
+    },
+    {
+      "id": "J5381",
+      "title": "Verify condition for J5296",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5296: NOT MET (claudecode J5371, 14:41Z). J5305 still BLOCKED: its receipt hold was recorded MET by J5365 (14:12Z; J5311/J5312/J5313 done, OWB PR1845+PR1846 merged) but no Chief has reopened it, no privacy-checked rewrite/migration/support-draft evidence PR exists (HOS PRs: #1024 OPEN, #180 OPEN; HOS main 170afffd), no HOS #694 comment since 14:00Z, and no elected-Chief acceptance of J5305. J3532 still blocked (next check 16:20Z, J5368). Chief next: python3 scripts/jobs.py reopen J5305 --agent codex --reason \"J5365: all receipts in\" --git ; accept the J5305 evidence PR; reopen J3532 and lift HOS holds; then reopen this job to resume the HOS REGISTRY PR prep. No-spend, no-live-change scope stands. Bounded J3532-guard expires ~20:29Z (unresolved isolation to elected Chief by 19:30Z).. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5296 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-10T16:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T16:46Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for verified HOS rewrite recovery before preparing the registry and cleanup proposal",
+      "kind": "review",
+      "recheck_of": "J5296",
+      "due": "2026-12-10T17:46:49+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5382",
+      "title": "Verify condition for J5364",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5364: Chief ruling 60f1626192: v05 PR428 b47568cc5cb489e0d563b07b438fadaf548c4954 received for independent review, NOT LOCKED. All six hashes and text timing reproduced; factual acceptance remains pending. Existing J5378 is ready now on codex gpt-6-astra, excluding writer claudecode and Gemini; requires exact-head changed claims, labels, three picture repairs, packaging/status and readability evidence plus Chief disposition. Ruling publication separately delegated via the exact Claude Code handoff in result. Publication alone cannot close this parent or approve production. Preserve J5319 DONE, package, credit/date and Ben-watch gates.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5364 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-10T16:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T16:46Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Independently verify the revised Atlantic Wall script and pictures, then obtain the Chief decision",
+      "kind": "review",
+      "recheck_of": "J5364",
+      "due": "2026-12-10T17:46:49+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
