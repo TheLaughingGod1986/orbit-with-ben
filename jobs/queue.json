@@ -1,5 +1,5 @@
 {
-  "next_id": 5309,
+  "next_id": 5311,
   "jobs": [
     {
       "id": "J0001",
@@ -381515,6 +381515,11 @@
           "at": "2026-12-07T09:03Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-10T09:00:00Z"
+        },
+        {
+          "at": "2026-12-10T09:02Z",
+          "by": "relay",
+          "what": "condition verification queued: J5309"
         }
       ],
       "remaining_action": "Recheck iyvWYFP_ETA 23 Nov anomaly and watch-minute reconciliation on 2026-12-07 09:00Z (14 days post-anomaly & MScK2CK2ZFg 7d YTA settled); if unchanged, Chief may decide permanent-quarantine closeout",
@@ -381551,10 +381556,11 @@
       "hold": {
         "type": "input",
         "condition": "Observed 2026-12-07 09:05Z (J5043, read-only YTA API, populated through 2026-12-04; no Studio CDP read this pass): iyvWYFP_ETA 23 Nov anomaly persists unchanged (5 views, 1 engagedView, 9 min, 583 s AVD, 2,242.75% APV; no views on any later day; lifetime 1,079v / 441 eng / 147m / 17s / 67.60%). Channel vs per-video watch-minute gaps remain unresolved: 2026-11-23 16 channel vs 13 per-video (10 videos); 29 Nov-5 Dec 194 channel agg / 192 daily sum / 188 per-video (22 videos); 8 Nov-5 Dec 1,509 channel agg / 1,494 daily sum / 1,488 per-video (55 videos); views and engagedViews match with 0 gap. The 23 Nov figures are settled history and have not moved across three reads (1, 3, 7 Dec), so waiting alone is unlikely to clear it: un-quarantine needs an independent Chief reconciliation ruling. Quarantine intact; no rule promotion; GBP0 spend.",
-        "check_at": "2026-12-10T09:00:00Z",
+        "check_at": "2026-12-10T10:02:56+00:00",
         "last_recheck": "J5043",
         "checked_at": "2026-12-07T09:03:19+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5309"
       }
     },
     {
@@ -424027,6 +424033,11 @@
           "at": "2026-12-03T05:14Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-10T09:00:00Z"
+        },
+        {
+          "at": "2026-12-10T09:02Z",
+          "by": "relay",
+          "what": "condition verification queued: J5310"
         }
       ],
       "remaining_action": "Resolve approved record publication and review Facebook AI-label support without posting",
@@ -424051,7 +424062,8 @@
       "hold": {
         "type": "input",
         "condition": "Facebook clip 6b107d4506e10dd98ff77e63 is verified draft with caption/media/approval preserved. Requires supported Facebook API AI label or separately reviewed verifiable platform workflow; next read-only schema review only, no posting probes. Records ready locally on codex/J4536-fb-hold: /Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4536-owb b54daa659c and J4536-ww2 495196f. Public push rejected by automatic approval review as sensitive egress; explicit approval required before publication. No substitute push attempted.",
-        "check_at": "2026-12-10T09:00:00Z"
+        "check_at": "2026-12-10T10:02:56+00:00",
+        "recheck_task": "J5310"
       }
     },
     {
@@ -488020,13 +488032,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-09T09:08Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-09T09:08Z",
-      "result": "Waiting for: Daily Orbit With Ben viewer comments check scheduled for 09:00 London on Thu 10 Dec 2026 (Wed 9 Dec check already completed in J5178)",
+      "result": "",
       "history": [
         {
           "at": "2026-12-09T09:08Z",
@@ -488047,26 +488059,17 @@
           "at": "2026-12-09T09:08Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-10T09:00:00Z"
+        },
+        {
+          "at": "2026-12-10T09:02Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-10T09:00:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Reply to new viewer comments on Orbit With Ben (daily)",
       "due": "2026-12-10T20:00:00Z",
       "kind": "studio",
-      "plain": "Read new Orbit viewer comments and reply to simple questions and thanks",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-09T09:08Z",
-        "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "Daily Orbit With Ben viewer comments check scheduled for 09:00 London on Thu 10 Dec 2026 (Wed 9 Dec check already completed in J5178)",
-        "check_at": "2026-12-10T09:00:00Z",
-        "release": "auto"
-      }
+      "plain": "Read new Orbit viewer comments and reply to simple questions and thanks"
     },
     {
       "id": "J5240",
@@ -493102,6 +493105,68 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J5309",
+      "title": "Verify condition for J4089",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4089: Observed 2026-12-07 09:05Z (J5043, read-only YTA API, populated through 2026-12-04; no Studio CDP read this pass): iyvWYFP_ETA 23 Nov anomaly persists unchanged (5 views, 1 engagedView, 9 min, 583 s AVD, 2,242.75% APV; no views on any later day; lifetime 1,079v / 441 eng / 147m / 17s / 67.60%). Channel vs per-video watch-minute gaps remain unresolved: 2026-11-23 16 channel vs 13 per-video (10 videos); 29 Nov-5 Dec 194 channel agg / 192 daily sum / 188 per-video (22 videos); 8 Nov-5 Dec 1,509 channel agg / 1,494 daily sum / 1,488 per-video (55 videos); views and engagedViews match with 0 gap. The 23 Nov figures are settled history and have not moved across three reads (1, 3, 7 Dec), so waiting alone is unlikely to clear it: un-quarantine needs an independent Chief reconciliation ruling. Quarantine intact; no rule promotion; GBP0 spend.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4089 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-10T09:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T09:02Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Recheck iyvWYFP_ETA 23 Nov anomaly and watch-minute reconciliation on 2026-12-07 09:00Z (14 days post-anomaly & MScK2CK2ZFg 7d YTA settled); if unchanged, Chief m",
+      "kind": "review",
+      "recheck_of": "J4089",
+      "due": "2026-12-01T09:00:00+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5310",
+      "title": "Verify condition for J4536",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4536: Facebook clip 6b107d4506e10dd98ff77e63 is verified draft with caption/media/approval preserved. Requires supported Facebook API AI label or separately reviewed verifiable platform workflow; next read-only schema review only, no posting probes. Records ready locally on codex/J4536-fb-hold: /Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4536-owb b54daa659c and J4536-ww2 495196f. Public push rejected by automatic approval review as sensitive egress; explicit approval required before publication. No substitute push attempted.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4536 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-10T09:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T09:02Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Resolve approved record publication and review Facebook AI-label support without posting",
+      "kind": "review",
+      "recheck_of": "J4536",
+      "due": "2026-12-03T17:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
