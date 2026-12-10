@@ -501598,9 +501598,14 @@
           "at": "2026-12-10T18:38Z",
           "by": "gemini",
           "what": "step 2 of 3 done: Verified WW2 008 local/NAS paths (no 02_Voiceover dir, status.json air: null, shorts[1] state: reserve), scores.json (4/6 under 'the man who never was'), and ww2 RULES.md Rule 1 (Shorts paused pending J4101). All three J3580 gates remain unmet."
+        },
+        {
+          "at": "2026-12-10T18:39Z",
+          "by": "gemini",
+          "what": "step 3 of 3 done: Recorded unmet condition on J3580 via jobs.py wait --type input --recheck J5401 --check-at 2026-12-12T13:35:00Z"
         }
       ],
-      "remaining_action": "Update J3580 hold via jobs.py wait --recheck J5401, finish J5401, and post thread report",
+      "remaining_action": "Finish J5401 and post studio thread report",
       "kind": "review",
       "recheck_of": "J3580",
       "due": "2026-12-10T18:00:00+00:00",
@@ -501614,16 +501619,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-10T18:38Z",
+        "at": "2026-12-10T18:39Z",
         "by": "gemini",
         "plan": [
           "Check J3580 gates and upstream jobs",
           "Verify WW2 008 status and Shorts policy",
           "Update J3580 hold or reopen and finish J5401"
         ],
-        "note": "Verified WW2 008 local/NAS paths (no 02_Voiceover dir, status.json air: null, shorts[1] state: reserve), scores.json (4/"
+        "note": "Recorded unmet condition on J3580 via jobs.py wait --type input --recheck J5401 --check-at 2026-12-12T13:35:00Z"
       },
       "taskKeys": [
         "WW2:008"
