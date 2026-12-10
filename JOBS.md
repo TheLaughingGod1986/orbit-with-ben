@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5339 | mini | blocked | codex | – | 021 sources · for codex · facts · WW2 021 Atlantic Wall: independent v03 changed-line claims verification | WW2 PR #411 (fd1f19a) |
 | J5341 | mini | open (after J5329) | – | – | 020 script · review · WW2 020: resolve independent v02 checks and search evidence before script lock |  |
 | J5349 | cloud | open | – | – | 022 sources · facts · WW2 022 Yamato: exact-question demand evidence |  |
-| J5350 | mini | open (after J5348) | – | – | 022 script · for codex · review · `gpt-6-astra` · WW2 022 Yamato: independent v05 repair recheck |  |
+| J5350 | mini | claimed | codex | 2026-12-10T15:40Z | 022 script · for codex · review · `gpt-6-astra` · WW2 022 Yamato: independent v05 repair recheck |  |
 | J5351 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5334 Chief ruling via Claude Code after privacy review (4b46715914) |  |
 | J5355 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5339 via Claude Code after privacy review (2c28790fdf) |  |
 | J5359 | any | open | – | – | 021 sources · for claude · review · WW2 021 Atlantic Wall: independent v04 changed-line, all-label and packaging check | J5354; WW2 PR #420 (1e5b589) |

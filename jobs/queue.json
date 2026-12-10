@@ -497118,10 +497118,10 @@
       "stage": "script",
       "after": "J5348",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-10T13:40Z",
+      "eta": "2026-12-10T15:40Z",
       "created_by": "codex",
       "created_at": "2026-12-10T12:12Z",
       "result": "",
@@ -497190,6 +497190,11 @@
           "at": "2026-12-10T13:40Z",
           "by": "codex",
           "what": "reopened: Chief decision recorded: FIX, ruling commit 3ab916958c / OWB PR 1858. Bounded repair J5361 and independent recheck J5362 queued. Reopening only to claim and close this completed review; no script lock or production release. J5334 stays held."
+        },
+        {
+          "at": "2026-12-10T13:40Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Chief to review the findings and assign the remaining repairs",
@@ -497207,7 +497212,15 @@
       "model": "gpt-6-astra",
       "taskKeys": [
         "WW2:022"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-10T13:40Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J5351",
