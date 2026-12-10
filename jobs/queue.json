@@ -493408,19 +493408,28 @@
           "at": "2026-12-10T09:08Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T09:10Z",
+          "by": "macbook-2",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Install the rescue safeguard and verify fresh copies and isolation on both MacBook slots",
+      "remaining_action": "Inspecting writer processes and preserving local work",
       "due": "2026-12-10T12:00:00Z",
       "kind": "assembly",
       "plain": "Refresh both science repository copies on the MacBook",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-10T09:08Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-10T09:10Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect writers",
+          "Isolate old copies",
+          "Verify fresh copies",
+          "Publish receipts"
+        ]
       }
     },
     {
