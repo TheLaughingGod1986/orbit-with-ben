@@ -498520,13 +498520,13 @@
       "stage": "script",
       "after": "J5359",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-10T16:45Z",
-      "eta": "2026-12-10T18:45Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-10T14:08Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j5364-chief-review codex/j5364-chief-review",
       "history": [
         {
           "at": "2026-12-10T14:08Z",
@@ -498577,6 +498577,11 @@
           "at": "2026-12-10T16:45Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T16:45Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/j5364-chief-review codex/j5364-chief-review"
         }
       ],
       "remaining_action": "Parked for independent review J5378 and Chief",
@@ -498600,6 +498605,11 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j5364-chief-review codex/j5364-chief-review",
+        "check_at": "2026-12-10T22:45:48+00:00"
       }
     },
     {
