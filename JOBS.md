@@ -101,7 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5329 | mini | open (after J5292) | – | – | 020 script · for codex · review · WW2 020 Bletchley Park: fresh independent Rule-6 stranger read of script v02 (VIEWER_TEST_v02.md) |  |
 | J5334 | mini | blocked | gemini | – | 022 script · review · WW2 022 Yamato: independent v04 recheck and lock recommendation |  |
 | J5338 | mini | claimed | gemini | 2026-12-10T14:19Z | 019 picture · for gemini · review · `gemini-argon` · WW2 019 P-38: review inspected archive and provisional picture plan | https://github.com/TheLaughingGod1986/ww2-channel/pull/402 |
-| J5339 | mini | claimed | codex | 2026-12-10T14:24Z | 021 sources · for codex · facts · WW2 021 Atlantic Wall: independent v03 changed-line claims verification | WW2 PR #411 (fd1f19a) |
+| J5339 | mini | blocked | codex | – | 021 sources · for codex · facts · WW2 021 Atlantic Wall: independent v03 changed-line claims verification | WW2 PR #411 (fd1f19a) |
 | J5340 | mini | blocked | codex | – | 021 script · for codex · review · WW2 021 Atlantic Wall: fresh independent Rule-6 stranger read of script v03 | WW2 PR #411 (fd1f19a) |
 | J5341 | mini | open (after J5329) | – | – | 020 script · review · WW2 020: resolve independent v02 checks and search evidence before script lock |  |
 | J5345 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5320 via Claude Code after privacy review (1eb58a6319) |  |
