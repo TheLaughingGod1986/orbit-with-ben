@@ -500170,13 +500170,13 @@
       "stage": "sources",
       "after": "J5384",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-10T17:25Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-10T17:13Z",
-      "result": "parked for Chief: independent v06 verification delivered in WW2 PR 431 at 73388d0; required corrections verified, SC191331 precise object label qualified for resolution before use; REVIEW SHA256 4fb4ee2b0c7064a56f923983a2e869a87410be3c728755cb49c8895097a016da. J5364 and all production holds unchanged.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-10T17:13Z",
@@ -500217,6 +500217,11 @@
           "at": "2026-12-10T17:32Z",
           "by": "codex",
           "what": "blocked: parked for Chief: independent v06 verification delivered in WW2 PR 431 at 73388d0; required corrections verified, SC191331 precise object label qualified for resolution before use; REVIEW SHA256 4fb4ee2b0c7064a56f923983a2e869a87410be3c728755cb49c8895097a016da. J5364 and all production holds unchanged."
+        },
+        {
+          "at": "2026-12-10T17:44Z",
+          "by": "codex",
+          "what": "reopened: Chief disposition recorded locally at dd7cc6c029: accept qualified independent review, J5388 applies neutral Cherbourg label; J5364 remains dependency-held to 20:00Z. Reopen only to record required Claude Code publication handoff after automatic review refused the completed ruling push; no production release."
         }
       ],
       "remaining_action": "Review the independent report and resolve the Cherbourg label qualification",
@@ -500224,19 +500229,6 @@
       "kind": "review",
       "model": "gpt-6-astra",
       "plain": "Checking the corrected Atlantic Wall script before a final decision",
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-10T17:31Z",
-        "by": "codex",
-        "plan": [
-          "Resolve exact correction",
-          "Verify sources and labels",
-          "Recompute timing and read script",
-          "Publish independent report"
-        ],
-        "note": "Independent report committed and published on codex/J5385-review at 73388d0. REVIEW SHA256 4fb4ee2b0c7064a56f923983a2e86"
-      },
       "taskKeys": [
         "WW2:021"
       ]
