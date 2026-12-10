@@ -1,5 +1,5 @@
 {
-  "next_id": 5328,
+  "next_id": 5329,
   "jobs": [
     {
       "id": "J0001",
@@ -494825,6 +494825,36 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J5328",
+      "title": "WW2 020 Bletchley Park: independent non-writer claims recheck of script v02 (CLAIMS_CHECK_v02.md)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Independent non-writer claims recheck of WW2:020 Bletchley Park script v02 (delivered in J5292, ww2 PR #404, commit 1886fd5062b2b226d7bc8c8b63154b8ad195a707, writer: gemini). Dependent on J5292 (runs after Chief merges ww2 PR #404 to main).\n\nNON-WRITER REQUIREMENT (CHIEF_RULING_J5286.md): Writer was gemini. Pinned to claudecode; do NOT reroute or fall back to gemini.\n\nTasks (GBP 0, no book purchases, no narration/VO):\n1. Verify every changed claim in 01_Script/NARRATION_v02.txt and 01_Script/SCRIPT.md against 01_Script/SOURCES.md v02 (13 live-verified URLs W1-W13) and live fetched pages:\n   - Source-conflict fixes: V3 (Colossus Mk 1 Dollis Hill test Dec 1943, delivered 18 Jan 1944 Block F, first Lorenz decrypt 5 Feb 1944), V4 (nearly 10,000 staff, ~3/4 women), P7 (standard British production Bombe 36 Enigma equivalents / 108 spinning drums in SCRIPT, SOURCES C04, PACKAGING B3), P27-speed (Heath Robinson 1,000 chars/s long tapes, up to 2,000 short loops).\n   - Wording/attribution fixes: F1 (postwar British authorities, 8 of 10 dismantled, 2 kept at GCHQ), F2 (Lorenz dedicated high-volume teleprinter link), F3 (Mk 1 Block F + Mk 2 Block H = 10 across Newmanry), F4 (Mortain separated as Army/Air Force Enigma short-notice warning), F5 (Enigma self-exclusion, no 'ten different letters'), F6 (no '30 seconds', no universal naval midnight reset, no 'yesterday's messages turned back to gibberish'), F8 (5 chi + 5 psi + 2 motor wheels), F9/P11 ('British destroyers, including HMS Petard'; Brown passing books up ladder to whaler), P21 (balanced Ultra + Lorenz + Enigma + diplomatic intercepts on Pas-de-Calais).\n   - Cleared/softened items: V11/V12 (Ellsbury 24 Nov / 13 Dec 1942), P25 (IWM Black May 34 Atlantic U-boats / 24 May Donitz withdrawal), P24 (uboat.net 1,322 ships hit in 1942), P23 (BP Trust 'long shifts'), P26 (WAVES without unverified Washington D.C.), P27-date ('In 1943'), P28/V15/P2 cut from VO, P3 ('about twenty minutes').\n   - Archive provenance v02: #25/#26 (IWM A 16552/16553 honestly re-captioned as Duchess of Kent royal visit and absent from SCRIPT.md v02), #32 (clarified single UK Crown expired Royal Navy official basis via NHHC), #50 (balanced Overlord caption), honest context for IWM A 13709 / CH 10298 / A 28350, 13 low-res IWM preview flags carried forward.\n2. Check 1:1 parity between SCRIPT.md and NARRATION_v02.txt and confirm stripped spoken chars <= 21,000 (Rule 9) and Rule 13 ad-safety.\n3. Write 01_Script/CLAIMS_CHECK_v02.md in a clean ww2 worktree PR (passing pr_checks.py) with exact quotes, URLs, SHA-256 hashes of inputs, and a clear PASS/FIX recommendation for Chief script lock. Never rewrite spoken lines; park for Chief.\n",
+      "ref": "",
+      "film": "020",
+      "stage": "script",
+      "after": "J5292",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-10T10:33Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T10:33Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "WW2 020 Bletchley Park: independent non-writer claims recheck of script v02 (CLAIMS_CHECK_v02.md)",
+      "for": "claudecode",
+      "kind": "facts",
+      "plain": "Independently checking every changed claim and source URL in the Bletchley Park v02 script"
     }
   ],
   "focus": [
