@@ -491822,9 +491822,14 @@
           "at": "2026-12-10T01:05Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T01:06Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Await operator confirmation and fresh-session acceptance evidence for the Mini Codex permission settings; verify again 5 Dec 13:00 UTC, then resolve draft PR490.",
+      "remaining_action": "Inspect J2040/J5131 history and verify Mini ~/.codex version, config, rules, and bin hashes",
       "kind": "review",
       "recheck_of": "J2040",
       "due": "2026-12-10T02:01:01+00:00",
@@ -491840,10 +491845,13 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-10T01:05Z",
+        "at": "2026-12-10T01:06Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check Mini ~/.codex state and hashes",
+          "Check PR #490 and GitHub threads",
+          "Update J2040 wait state and close J5294"
+        ]
       }
     }
   ],
