@@ -491678,13 +491678,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-10T00:15Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-10T00:11Z",
-      "result": "parked for Chief: PR #1842 (stale worktree lock recovery, sparse-set skip, Homebrew PATH) ready for review/merge; CI green; 52 unit tests OK; board_publish --dry-run OK",
+      "result": "",
       "history": [
         {
           "at": "2026-12-10T00:11Z",
@@ -491720,24 +491720,16 @@
           "at": "2026-12-10T00:27Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: PR #1842 (stale worktree lock recovery, sparse-set skip, Homebrew PATH) ready for review/merge; CI green; 52 unit tests OK; board_publish --dry-run OK"
+        },
+        {
+          "at": "2026-12-10T00:34Z",
+          "by": "gemini",
+          "what": "reopened: Chief PASS (gemini, non-producer acting Chief): verified and merged PR #1842 (head 0e452ed6e6 -> main 6792a39f5a; PR comment #7570637605); closing J5293"
         }
       ],
       "remaining_action": "Chief review and merge of PR #1842",
       "kind": "assembly",
-      "plain": "Make the board publisher recover automatically if a git timeout leaves stale lock files",
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-10T00:26Z",
-        "by": "claudecode",
-        "plan": [
-          "Read board_publish worktree code",
-          "Add lock recovery, sparse skip, PATH fix",
-          "Tests and dry run",
-          "PR, CI, park for Chief"
-        ],
-        "note": "CI green on PR #1842"
-      }
+      "plain": "Make the board publisher recover automatically if a git timeout leaves stale lock files"
     }
   ],
   "focus": [
