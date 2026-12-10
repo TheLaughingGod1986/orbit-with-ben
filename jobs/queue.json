@@ -498534,16 +498534,21 @@
           "at": "2026-12-10T14:36Z",
           "by": "codex",
           "what": "step 3 of 4 done: Accepted F1/F2 corrections and merged PR 425 at checked head 720f9c2 after fresh Codex Chief status and green CI. Script remains unlocked pending J5349; now verifying merged bytes and recording outcome."
+        },
+        {
+          "at": "2026-12-10T14:38Z",
+          "by": "codex",
+          "what": "step 4 of 4 done: All 36 merged files exactly match reviewed head. Review receipts and unlocked status committed at 218ac03 and pushed. J5334 hold refresh was guard-refused; existing 11 Dec 12:00Z check intact, missing J5349 evidence documented."
         }
       ],
-      "remaining_action": "Verify merged bytes and preserve the search-demand hold",
+      "remaining_action": "Publish completed review record and close this review task",
       "for": "codex",
       "kind": "review",
       "plain": "Check Yamato source corrections before approving the script",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-10T14:36Z",
+        "at": "2026-12-10T14:38Z",
         "by": "codex",
         "plan": [
           "Check authors and correction scope",
@@ -498551,7 +498556,7 @@
           "Review full diff and integration",
           "Record outcome and remaining dependency"
         ],
-        "note": "Accepted F1/F2 corrections and merged PR 425 at checked head 720f9c2 after fresh Codex Chief status and green CI. Script"
+        "note": "All 36 merged files exactly match reviewed head. Review receipts and unlocked status committed at 218ac03 and pushed. J5"
       },
       "taskKeys": [
         "WW2:022"
