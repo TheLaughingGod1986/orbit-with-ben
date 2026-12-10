@@ -434504,10 +434504,10 @@
       "stage": "picture",
       "after": "J4641",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-10T00:56Z",
+      "eta": "2026-12-10T02:56Z",
       "created_by": "codex",
       "created_at": "2026-12-03T20:03Z",
       "result": "",
@@ -434586,6 +434586,11 @@
           "at": "2026-12-10T00:51Z",
           "by": "claudecode",
           "what": "released: Detached run started 10 Dec 00:49Z: tmux J4642-flow, driver ~/_desk/J4642/scripts/drive.py (13 batches, <=5 rows each, 63 rows, cap 828 cr), worktree /Volumes/MiniWork/scratch/J4642-hos-wt at HOS 9b48355b, log ~/_desk/logs/J4642-flow.log, per-batch status ~/_desk/J4642/drive_status.jsonl, exit code ~/_desk/logs/J4642-flow.done. Row 1 P1:02a delivered PENDING_REVIEW (sha 67320a8b), charge reconciled. Next run: if .done missing, leave it running (never start a second copy); if present, read exit + log: 0 = archive receipts/SHA + ledger lines into data PRs (OWB ledger diff saved in ~/_desk/J4642/*.patch; the runner re-dirties OWB 05_Analytics/ai_spend/ledger.jsonl after every row) then hand to J4643; non-zero = rerun drive.py only if no intent-without-receipt, else park the defect row for a bounded Chief recovery/retake decision."
+        },
+        {
+          "at": "2026-12-10T00:56Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Start the 13 detached Flow batches (63 rows, max 828 credits)",
