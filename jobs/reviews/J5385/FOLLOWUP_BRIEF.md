@@ -1,0 +1,11 @@
+# Atlantic Wall: settle the SC 191331 label only
+
+Acting Chief codex, 10 December 2026. GBP 0. J5385 independent review is accepted within its bounded text/record scope. This is one ready-now records correction and exact-delta verification, not a fresh historical research or script-writing cycle.
+
+Start from WW2 PR 430 exact head 7a5643d49524b4641a87630b11b9434cf7c8ecd0. Preserve all spoken narration byte-for-byte (NARRATION_v06 SHA256 dbeed997c5eb3b45e82cbb04d4a031f0391d51a733ceb70be9d1e91209e7c85f). Keep existing narrator version; identify the record-only revision separately.
+
+Chief chooses the neutral wording: "Unfinished bunker, Cherbourg, photographed 30 June 1944". Apply consistently to SC 191331 at P12/B024 and P19/B039 and current source/provenance summaries (including AP#3 and current use notes). Keep B119/P52 unlabelled. Do not alter labels belonging to other archive IDs. Preserve original catalogue titles/filenames and labelled historical records as quotations/history, while explicitly distinguishing the neutral approved production wording. NHHC indexes this item as a submarine pen, whereas the supplied E-boat wording is not settled; do not silently assert either specific craft type. URL: https://www.history.navy.mil/our-collections/photography/numerical-list-of-images/nara-series/sc-series/SC-100000/SC-191331.html . Full-page access was unavailable; this decision does not certify image rights or pixels.
+
+Record J5385 acceptance and this residual correction in current SCRIPT/SOURCES/PACKAGING/status/provenance notes without marking any film stage PASS or locked. Keep exact-query demand, true outlier baseline, title/thumbnail selection, 2,400-mile hold, image/rights/render checks and all credit/date/Ben-watch gates open. J5319 DONE unchanged. Keep J5364 held.
+
+Deliver a consolidated main-targeted WW2 PR superseding PR 430 (and 428), or update 430 safely with an additive commit if its branch remains exclusively available. Do not merge. Report exact head, full diff, six artifact hashes; prove narration is unchanged, 52/52 parity and unchanged timing/row allocations using J5385 audit. Return a bounded checklist for Chief acceptance of this label correction and writer deliverable; no duplicate full-script claims/readability task. Completion here means delivered correction only. No VO, generation, spend or YouTube change.
