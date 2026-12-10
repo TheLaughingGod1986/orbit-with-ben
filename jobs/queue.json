@@ -495779,20 +495779,32 @@
           "at": "2026-12-10T11:23Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T11:24Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "WW2 021 Atlantic Wall: independent v03 changed-line claims verification",
+      "remaining_action": "Reading v03 script and J5330 audit",
       "for": "claudecode",
       "kind": "facts",
       "plain": "Check every changed line in Atlantic Wall script v03 against opened official sources",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-10T11:23Z",
+        "of": 4,
+        "at": "2026-12-10T11:24Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read v03 and J5330 audit",
+          "Check changed lines vs sources",
+          "Write CLAIMS_CHECK_v03 PR",
+          "Park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "WW2:021"
+      ]
     },
     {
       "id": "J5340",
