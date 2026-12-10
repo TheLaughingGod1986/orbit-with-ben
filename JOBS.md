@@ -106,10 +106,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5389 | mini | blocked | gemini | – | review · Verify condition for J5339 |  |
 | J5397 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (7d): "How Isaac Newton Proved Gravity Using the Moon" (wiyfRnsTfTY) |  |
 | J5398 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (48h): "Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) |  |
-| J5399 | any | claimed | codex | 2026-12-10T20:27Z | 021 sources · chief · WW2 021: accept delivered Cherbourg label correction and review record | J5391; merged OWB PR1864; WW2 PR432 and PR431 |
 
 Recently finished:
 
+- J5399 done: WW2 021: accept delivered Cherbourg label correction and review record (KEEP bounded v06-r1 correction and qualified review: WW2 PR432 merged d098fb6; PR431 merged 493126a; PR428/430 resolved through ancestry. Six hashes, unchanged narration, 52/52 parity and identical timing verified. OWB ruling PR1867 merged d359bb5. J5364 acceptance recorded, 20:00Z reconciliation retained; all production gates unchanged.)
 - J5396 done: First-day check at 48 h: "Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) ("Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) · Orbit With Ben · long · went live Tue 8 Dec 18:00 London
 At 48 h: views 6 · impressions 19 · click rate 0.0% · average viewed 0.0%
 Usual for this channel: click rate 2.2%, average viewed 15.7%
@@ -141,4 +141,3 @@ Verdict: USUAL
 
 Do now
   - Nothing to fix.)
-- J5386 done: Verify condition for J5383 (done)
