@@ -488485,9 +488485,14 @@
           "at": "2026-12-10T08:54Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T08:54Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Read P-38 script v04 cold as a new viewer and score it",
+      "remaining_action": "Read the P-38 opening independently, then check the required fixes",
       "due": "2026-12-11T12:00:00Z",
       "for": "codex",
       "kind": "review",
@@ -488497,9 +488502,15 @@
         "of": 3,
         "at": "2026-12-10T08:54Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read the opening independently",
+          "Check rules and prior fixes",
+          "Publish review for Chief"
+        ]
+      },
+      "taskKeys": [
+        "WW2:019"
+      ]
     },
     {
       "id": "J5246",
