@@ -434514,13 +434514,13 @@
       "stage": "picture",
       "after": "J4641",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-10T02:45Z",
-      "eta": "2026-12-10T04:45Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T20:03Z",
-      "result": "",
+      "result": "63/63 remaining HOS 011 plates complete PENDING_REVIEW (36 Lite + 27 Omni, 828/828 cr, bal 22442->21614, 886/886 total, SharedFlowAccounting settled, 63 0.5s sheets + manifest 32b5fc5c on studio-live). HOS PR #1023 (f4ec6d4b) open for independent Chief merge; J4643 unlocked.",
       "history": [
         {
           "at": "2026-12-03T20:03Z",
@@ -434666,6 +434666,11 @@
           "at": "2026-12-10T02:53Z",
           "by": "gemini",
           "what": "step 4 of 4 done: 63/63 remaining plates verified (828/828 cr, bal 22442->21614, 886/886 total, 0 anomalies), 63 0.5s sheets & manifest 32b5fc5c archived, HOS PR #1023 (f4ec6d4b) opened, check_all PASS."
+        },
+        {
+          "at": "2026-12-10T02:53Z",
+          "by": "gemini",
+          "what": "done: 63/63 remaining HOS 011 plates complete PENDING_REVIEW (36 Lite + 27 Omni, 828/828 cr, bal 22442->21614, 886/886 total, SharedFlowAccounting settled, 63 0.5s sheets + manifest 32b5fc5c on studio-live). HOS PR #1023 (f4ec6d4b) open for independent Chief merge; J4643 unlocked."
         }
       ],
       "remaining_action": "Done — closing J4642 and unlocking J4643 independent picture review",
@@ -434682,7 +434687,8 @@
         "at": "2026-12-10T02:53Z",
         "by": "gemini",
         "note": "63/63 remaining plates verified (828/828 cr, bal 22442->21614, 886/886 total, 0 anomalies), 63 0.5s sheets & manifest 32"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1023"
     },
     {
       "id": "J4643",
