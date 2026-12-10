@@ -102,11 +102,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5385 | any | blocked | codex | – | 021 sources · for codex · review · `gpt-6-astra` · WW2 021: independently verify J5378 corrections on final v06 | J5378 Chief FIX; J5384 corrections |
 | J5397 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (7d): "How Isaac Newton Proved Gravity Using the Moon" (wiyfRnsTfTY) |  |
 | J5398 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (48h): "Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) |  |
-| J5417 | mini | claimed | claudecode | 2026-12-10T22:31Z | review · Verify condition for J3577 |  |
 | J5418 | mini | open | – | – | review · Verify condition for J3578 |  |
 
 Recently finished:
 
+- J5417 done: Verify condition for J3577 (done)
 - J5416 done: Verify condition for J3532 (done)
 - J5415 done: Publish J5412 via Claude Code after privacy review (3f895c7a82) (Chief ACCEPT: full diff/evidence privacy reviewed; owner same-repo PR to main, head 3f895c7a82, no required checks. PR #1868 merged as a73af6c584. J5412 evidence accepted; close verification. J3481 stays blocked: all three phrases below 750 monthly searches; next check 2026-12-14T18:00:00Z. No production approval or live change.)
 - J5414 done: Verify condition for J5364 (done)
@@ -116,4 +116,3 @@ Recently finished:
 - J5410 done: Verify condition for J5292 (done)
 - J5409 done: Verify condition for J5385 (J5385 hold MET: J5391/J5388/J5399 done; WW2 PR432+431 and OWB PR1864+1867 merged. wait --recheck recorded; Chief to reopen+close J5385.)
 - J5408 done: Verify condition for J5305 (done)
-- J5407 done: Verify condition for J3585 (done)
