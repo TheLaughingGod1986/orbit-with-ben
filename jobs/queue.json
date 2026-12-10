@@ -420830,6 +420830,11 @@
           "at": "2026-12-10T20:13Z",
           "by": "relay",
           "what": "condition verification queued: J5413"
+        },
+        {
+          "at": "2026-12-10T20:15Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-13T21:00:00Z"
         }
       ],
       "remaining_action": "WW2 009 Pedestal: non-producer watch and listen of first cut v01",
@@ -420840,11 +420845,12 @@
       ],
       "due": "2026-12-06T12:00:00Z",
       "hold": {
-        "type": "date",
-        "condition": "Pedestal held again (Chief correction 3 Dec 19:55): 'siege of malta' failed the search-intent check; best WW2 name 'operation pedestal' is 4/6 (competition 60). Re-check competition at each research; release this QA when Pedestal reaches 6/6.",
-        "check_at": "2026-12-10T21:13:17+00:00",
-        "release": "manual",
-        "recheck_task": "J5413"
+        "type": "input",
+        "condition": "Not met (J5413, 10 Dec 21:20Z): Pedestal still 4/6 under the 3 Dec 19:55 Chief correction ('siege of malta' failed search intent; 'operation pedestal' 11,121/mo, competition 60). No newer score research in ww2 (009 status.json, lane checks to 10 Dec) or the queue; the Mini has no vidIQ competition connector. Release this QA only when a fresh research pass puts Pedestal at 6/6 and the Chief re-dates it.",
+        "check_at": "2026-12-13T21:00:00Z",
+        "last_recheck": "J5413",
+        "checked_at": "2026-12-10T20:15:09+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
