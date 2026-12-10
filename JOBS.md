@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5341 | mini | open (after J5329) | – | – | 020 script · review · WW2 020: resolve independent v02 checks and search evidence before script lock |  |
 | J5346 | mini | open | – | – | review · Verify condition for J5322 |  |
 | J5349 | cloud | open | – | – | 022 sources · facts · WW2 022 Yamato: exact-question demand evidence |  |
-| J5350 | mini | open (after J5348) | – | – | 022 script · review · WW2 022 Yamato: independent v05 repair recheck |  |
+| J5350 | mini | claimed | claudecode | 2026-12-10T14:34Z | 022 script · review · WW2 022 Yamato: independent v05 repair recheck |  |
 | J5351 | mini | open | – | – | for claudecode · assembly · Publish J5334 Chief ruling via Claude Code after privacy review (4b46715914) |  |
 | J5353 | mini | open | – | – | 021 sources · for claudecode · facts · WW2 021 Atlantic Wall: finish v03 labels and source-or-cut dispositions | J5339 Chief FIX; WW2 PR412 |
 | J5354 | mini | open (after J5353) | – | – | 021 script · script · WW2 021 Atlantic Wall: v04 from completed claims and label corrections | J5339 Chief FIX; follows J5353 |
