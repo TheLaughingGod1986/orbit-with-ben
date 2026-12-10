@@ -1,5 +1,5 @@
 {
-  "next_id": 5330,
+  "next_id": 5331,
   "jobs": [
     {
       "id": "J0001",
@@ -494938,6 +494938,36 @@
       "for": "codex",
       "kind": "review",
       "plain": "Reading the revised Bletchley Park v02 script as a new viewer and checking its timed picture plan"
+    },
+    {
+      "id": "J5330",
+      "title": "WW2 021: repair claims audit and resolve unsupported v02 facts",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Acting-Chief codex ruling on J5319, 10 Dec 2026: FIX, no script lock. Read orbit-with-ben jobs/reviews/J5319/CHIEF_RULING.md (codex/j5319-chief-review if not yet on main). Input WW2 PR403 head 37886d2ab76aba4c96e0f5cbc85b9a813555e921 and v02 PR399 head c102df934c6ef0f10e279ea099fe2771356accf3. Independent checker claudecode, not Gemini (original writer exclusion). GBP 0, no spoken edits.\nRepair CLAIMS_CHECK_v02.md in PR403 or a clearly superseding WW2 PR. Confirm F1; F2 must use source-matched day-or-two wording. C7/K4 currently joins separate OB4 passages incorrectly: approach gap about 1000 followed by two hours of work is not 1130 plus two hours. Recheck actual infantry/approach/vehicle milestones; remove the unsupported 1330 inference and six-to-seven-hour recommendation. Open primary/official pages for all 17 UNVERIFIABLE entries and C1-C6; split compound entries, exact quotes and URLs, no standard-history waiver. Audit every factual claim in all 52 narration paragraphs, including P44 rear-wall/door assertions and categorical obstacle/reconnaissance claims omitted from the current table. Preserve valid existing evidence, but do not blanket-pass unexamined details.\nDeliver an explicit row-by-row VERIFIED / FIX / REMOVE disposition and source-backed replacement guidance for the writer, not spoken-line edits. If a claim has no support after a bounded source search, recommend removal or a supported broader statement; do not leave the writer waiting on another generic sources pass. Keep J5319 held. No narration, credit use, publishing, or changes to existing date/credit holds. Follow-on writer job depends on this deliverable; final independent recheck remains mandatory before script lock.",
+      "ref": "",
+      "film": "021",
+      "stage": "sources",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-10T10:40Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T10:40Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Repair the timing audit and source or recommend cutting every unsupported claim",
+      "for": "claudecode",
+      "kind": "facts",
+      "plain": "Checking the remaining Atlantic Wall facts and correcting the timing evidence"
     }
   ],
   "focus": [
