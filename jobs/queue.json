@@ -434701,13 +434701,13 @@
       "stage": "picture",
       "after": "J4642",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-10T02:55Z",
-      "eta": "2026-12-10T04:55Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T20:03Z",
-      "result": "",
+      "result": "Waiting for: J4643 must perceive native motion of 67 generated plates (J4641 Chief ruling: motion stays with J4643). claudecode tested its tools: Read shows stills only, no video viewer; capability recorded as image_input. Gemini made the plates (J4642), so it is not a non-producer reviewer. Needs a non-producer worker with moving_video_input. Plates are on unmerged HOS PR 1023 (f4ec6d4b), sheets + manifest 32b5fc5c on studio-live. 0 credits, no files changed.",
       "history": [
         {
           "at": "2026-12-03T20:03Z",
@@ -434728,9 +434728,19 @@
           "at": "2026-12-10T02:56Z",
           "by": "claudecode",
           "what": "step 0 of 3 done: Inputs checked: plates on unmerged HOS PR 1023 (maker gemini). claudecode has image_input only; J4641 ruling keeps motion with J4643, so a stills-only pass cannot close it."
+        },
+        {
+          "at": "2026-12-10T02:56Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: J4643 must perceive native motion of 67 generated plates (J4641 Chief ruling: motion stays with J4643). claudecode tested its tools: Read shows stills only, no video viewer; capability recorded as image_input. Gemini made the plates (J4642), so it is not a non-producer reviewer. Needs a non-producer worker with moving_video_input. Plates are on unmerged HOS PR 1023 (f4ec6d4b), sheets + manifest 32b5fc5c on studio-live. 0 credits, no files changed."
+        },
+        {
+          "at": "2026-12-10T02:56Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-10T06:00:00Z"
         }
       ],
-      "remaining_action": "Needs a non-producer reviewer who can watch moving video",
+      "remaining_action": "Review all 93 HOS 011 rows with a reviewer who can watch motion",
       "due": "2026-12-09T18:00:00Z",
       "kind": "qa",
       "plain": "Review all anesthesia scenes before the final edit",
@@ -434756,6 +434766,17 @@
       },
       "taskKeys": [
         "HOS:011"
+      ],
+      "hold": {
+        "type": "capability",
+        "condition": "J4643 must perceive native motion of 67 generated plates (J4641 Chief ruling: motion stays with J4643). claudecode tested its tools: Read shows stills only, no video viewer; capability recorded as image_input. Gemini made the plates (J4642), so it is not a non-producer reviewer. Needs a non-producer worker with moving_video_input. Plates are on unmerged HOS PR 1023 (f4ec6d4b), sheets + manifest 32b5fc5c on studio-live. 0 credits, no files changed.",
+        "check_at": "2026-12-10T06:00:00Z",
+        "requires": [
+          "moving_video_input"
+        ]
+      },
+      "required_capabilities": [
+        "moving_video_input"
       ]
     },
     {
