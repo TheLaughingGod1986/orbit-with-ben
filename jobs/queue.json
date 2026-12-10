@@ -1,5 +1,5 @@
 {
-  "next_id": 5296,
+  "next_id": 5297,
   "jobs": [
     {
       "id": "J0001",
@@ -492066,6 +492066,35 @@
         "check_at": "2026-12-10T07:50:00Z",
         "release": "auto"
       }
+    },
+    {
+      "id": "J5296",
+      "title": "J4983 follow-up: register 18 HOS main scripts in REGISTRY.json and stage Round-2 stale-worktree cleanup manifest",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Elected acting Chief ruling (gemini, 2026-12-10, replying to Claude Code's J4983 escalation on #1775 comment 7573614456). PR-only preparation job; runs after the Thu 10 Dec 08:00-10:00 London J3532 HOS history rewrite window. Zero file moves, zero NAS/account/spend/YouTube writes, and zero credit spend in this job.\n\nEvidence: post-J4983 read-only stdin inventory on HOS main 9b48355b at 2026-12-10T03:06:02Z (~/_desk/J4983/inventory_result_1210.json and ~/_desk/J4983/blocking_1210.json; coverage_complete=True, errors=[], processes=[], account sha bc043a87 unchanged):\n- All 37 J4981/J4983 stale folders are gone: 0 incompatible_consumer and 0 incompatible_implementation rows remain.\n- 202 blocking rows remain, all class=unresolved (\"consumer not in the hash-pinned registry\"):\n  - 190 rows are copies of 18 live files already merged to HOS main (9b48355b).\n  - 12 rows (9 unique SHAs) are NOT on HOS main and live solely in stale worktrees or loose scratch scripts belonging to 17 completed (status=done) jobs.\n\nRequired changes (PR only on a clean worktree after J3532 finishes; independent non-producer review + elected-Chief merge required before any Round-2 sweep runs):\n\n1. Register the 18 live HOS-main scripts in jobs/reviews/J4682/REGISTRY.json (clears 190 of 202 blocking rows):\n   - 02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v04.py (1c14ea6a7907...)\n   - 02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v05.py (6207ed9307a2...)\n   - 02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v06.py (472245a65175...)\n   - 02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v07.py (b2effbbffb3d...)\n   - 02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_build_retake_board_v08.py (0fdb29940e78...)\n   - 02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake3.py (f5dddaebb11c...)\n   - 02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake4.py (6ef7bfa2780f...)\n   - 02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake5.py (d84de9ef73ea...)\n   - 02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake6.py (41dd61a8e34c...)\n   - 02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake7.py (4defc29a0b59...)\n   - 02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/_mint_flow_v01_retake8.py (3a6206c97dbe...)\n   - 02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake3.py (86eec46c0d28...)\n   - 02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake4.py (33778490093b...)\n   - 02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake5.py (f4516b9a99fc...)\n   - 02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake6.py (117b21692d50...)\n   - 02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake7.py (92ccf9e053a0...)\n   - 02_Video-Projects/013_Darwin-Wallace-Evolution/07_Edit-Project/test_mint_flow_v01_retake8.py (bfec4587ef30...)\n   - jobs/reviews/J5249/post_entry8.py (f30cc7f24c18...)\n   Verify each file's exact current SHA-256 on post-J3532 HOS main, classify each accurately (dynamic_consumer vs read_only_test vs non-mutating helper per readers.py), and verify tests/test_j4682_flow_compatibility.py, jobs/reviews/J4682/review_check.py (read-only, live_sources_unchanged=true), and check_all.sh all PASS. Do NOT edit readers.py, guarded_apply.py, review_check.py, SKIP or replay checks.\n\n2. Add a reviewed Round-2 stale-copy cleanup manifest (jobs/reviews/J4981/roots_r2.json + addendum in jobs/reviews/J4981/RULING.md) for the remaining 12 non-main blocking rows (9 unique SHAs) AND the stale finished-job worktrees holding them (do NOT register stale/pre-retirement hashes such as J2598/runner.py in REGISTRY.json):\n   - Worktrees to archive + unregister (re-verify each job is done, no active process/open PR needs the branch, rescue any unpushed commits first):\n     - ~/_desk/J5133/wt, ~/_desk/J5154/wt, ~/_desk/J5158/hos, ~/_desk/J5171/wt, ~/_desk/J5183_wt, ~/_desk/J5207/hos, ~/_desk/J5249/hos, ~/_desk/J5267-hos, ~/_desk/J5269/wt, ~/_desk/J5275/wt\n     - /Volumes/MiniWork/desk/wt/J5151, /Volumes/MiniWork/desk/wt/J5168\n     - /Volumes/MiniWork/scratch/J4642-hos-wt, /Volumes/MiniWork/scratch/J4989-hos, /Volumes/MiniWork/scratch/J4997-review\n   - File-only move guards (never move parent directory wholesale):\n     - ~/_desk/J5151/take6_class.py (file-only)\n     - /Volumes/MiniWork/desk/scratch/j5268_mint_remaining_stills.py (file-only)\n     - /Volumes/MiniWork/desk/scratch/j5273_mint_fix01_stills.py (file-only)\n     - /Volumes/MiniWork/desk/scratch/j5273_package_fix01.py (file-only)\n   - Any subsequent Round-2 sweep runs in the 01:00-06:00 NAS window (rsync + SHA256SUMS.txt verified before removing local copy; never delete on the NAS).\n\nOpen the HOS PR and park for independent non-producer Chief review and merge. Do not touch J4659 or the live Flow account/spend ledgers.\n",
+      "ref": "J4983",
+      "film": "HOS:008",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 90,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-10T03:25Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T03:25Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "After J3532 (10 Dec 08:00-10:00 London), open HOS PR registering 18 HOS main scripts in REGISTRY.json and staging Round-2 cleanup manifest roots_r2.json",
+      "kind": "assembly",
+      "plain": "Register 18 merged HOS main scripts in the Flow compatibility registry and prepare a reviewed Round-2 cleanup manifest for stale finished-job worktrees"
     }
   ],
   "focus": [
