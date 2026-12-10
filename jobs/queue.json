@@ -424038,6 +424038,11 @@
           "at": "2026-12-10T09:02Z",
           "by": "relay",
           "what": "condition verification queued: J5310"
+        },
+        {
+          "at": "2026-12-10T09:06Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-10T16:00:00Z"
         }
       ],
       "remaining_action": "Resolve approved record publication and review Facebook AI-label support without posting",
@@ -424061,9 +424066,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Facebook clip 6b107d4506e10dd98ff77e63 is verified draft with caption/media/approval preserved. Requires supported Facebook API AI label or separately reviewed verifiable platform workflow; next read-only schema review only, no posting probes. Records ready locally on codex/J4536-fb-hold: /Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4536-owb b54daa659c and J4536-ww2 495196f. Public push rejected by automatic approval review as sensitive egress; explicit approval required before publication. No substitute push attempted.",
-        "check_at": "2026-12-10T10:02:56+00:00",
-        "recheck_task": "J5310"
+        "condition": "SUPERSEDED / MET in substance (J5310 check 10 Dec 09:10Z): the supported Facebook API AI-label workflow now exists (J4564, PR #1681 merged 3 Dec) and J4674 (done by Chief claude 4 Dec) deleted Buffer draft 6b107d4506e10dd98ff77e63 and sent St Nazaire clip cc6507acaf8 through the Meta Reels API as meta:2961724417539439 on Field Order History with is_ai_generated true (OWB PR #1702, ww2 PR #303). main social/ww2/BUFFER_POSTS.json cc6507acaf8.channels.facebook.postId = meta:2961724417539439. The draft named in this hold no longer exists, so do NOT publish codex/J4536-fb-hold (OWB b54daa659c, WW2 495196f): it would record a deleted draft over the live record. Chief to run: jobs.py done J4536 --note 'superseded by J4564/J4674; local branch codex/J4536-fb-hold abandoned unpublished'. Minor follow-up for Chief: the ledger disclosure.decision text still says Facebook is caption-only via Buffer; whether Ben confirmed the AI info label on the Page is not recorded in the queue.",
+        "check_at": "2026-12-10T16:00:00Z",
+        "last_recheck": "J5310",
+        "checked_at": "2026-12-10T09:06:07+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
