@@ -327119,17 +327119,22 @@
           "at": "2026-12-10T08:23Z",
           "by": "claudecode",
           "what": "step 0 of 6 done: Old NAS bundles unchanged (d88b84f2, ac66d8c7, 0c0a4342); 152 refs moved since 7 Dec; fresh bundle repo-backups/J3532-20261210 sha256 563744a1 local=NAS"
+        },
+        {
+          "at": "2026-12-10T08:27Z",
+          "by": "claudecode",
+          "what": "step 3 of 6 done: Rehearsal passed (0 left, 3,722 mapped/0 dropped, fsck ok, main tree 4272c151 unchanged, 211/211 pins). Lease push 869 heads+tags 08:25-08:27Z, drift 0, live = rewrite (0 mismatches); new main 170afffd"
         }
       ],
-      "remaining_action": "Re-rehearsal running; gated lease push follows automatically (tmux J3532-live)",
+      "remaining_action": "Fresh-clone address scan, then fresh HOS copies on each machine and the PR 997 carry",
       "due": "2026-11-30T12:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 6,
-        "at": "2026-12-10T08:23Z",
+        "at": "2026-12-10T08:27Z",
         "by": "claudecode",
         "plan": [
           "Drift check, fresh bundle, re-rehearsal",
@@ -327139,7 +327144,7 @@
           "Fresh copies on every machine",
           "Reopen PR 997, support draft, report"
         ],
-        "note": "Old NAS bundles unchanged (d88b84f2, ac66d8c7, 0c0a4342); 152 refs moved since 7 Dec; fresh bundle repo-backups/J3532-20"
+        "note": "Rehearsal passed (0 left, 3,722 mapped/0 dropped, fsck ok, main tree 4272c151 unchanged, 211/211 pins). Lease push 869 h"
       }
     },
     {
