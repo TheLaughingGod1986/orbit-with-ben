@@ -495245,9 +495245,14 @@
           "at": "2026-12-10T11:09Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T11:11Z",
+          "by": "macbook-2",
+          "what": "step 1 of 6 done"
         }
       ],
-      "remaining_action": "Write the corrected script and arrange final independent checks",
+      "remaining_action": "Reading PR #399, PR #408 (J5330 claims repair), and PR #407 (J5320 stranger read)",
       "kind": "script",
       "plain": "Correcting the Atlantic Wall narration using the checked sources",
       "rerouted_from": {
@@ -495259,12 +495264,18 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-10T11:09Z",
+        "step": 1,
+        "of": 6,
+        "at": "2026-12-10T11:11Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Audit v02, J5330 claims report, and J5320 stranger read",
+          "Revise SCRIPT.md and NARRATION_v03.txt",
+          "Update SOURCES.md, PACKAGING.md, and status.json",
+          "Verify parity, char budget, picture plan, and CI checks",
+          "Push branch and open PR superseding PR399",
+          "Queue recheck and v03 stranger read and report"
+        ]
       }
     },
     {
