@@ -492835,9 +492835,14 @@
           "at": "2026-12-10T08:52Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T08:52Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Verify fresh HOS writer copies; require J5307 clean repair before publishing recovery evidence and seeking hold release",
+      "remaining_action": "Check the guard log and live branches, then give each HOS writer a fresh copy",
       "due": "2026-12-10T10:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -492845,11 +492850,16 @@
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-10T08:52Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check guard log and live refs",
+          "Mini fresh HOS copy",
+          "MacBook slots and cloud copies",
+          "Evidence PR from new history",
+          "Park for Chief"
+        ]
       }
     },
     {
