@@ -495048,9 +495048,14 @@
           "at": "2026-12-10T11:30Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T11:30Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for verified HOS rewrite recovery before preparing the registry and cleanup proposal",
+      "remaining_action": "Check J3532 and J5305 status",
       "kind": "review",
       "recheck_of": "J5296",
       "due": "2026-12-10T11:00:07+00:00",
@@ -495068,8 +495073,11 @@
         "of": 3,
         "at": "2026-12-10T11:30Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J5296 hold and J3532/J5305 state",
+          "Record recheck on J5296",
+          "Finish and report"
+        ]
       }
     },
     {
