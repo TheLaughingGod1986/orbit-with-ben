@@ -503061,13 +503061,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-10T20:32Z",
-      "eta": "2026-12-10T22:32Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-10T20:30Z",
-      "result": "",
+      "result": "Condition not satisfied: J3578 stays blocked, re-held via jobs.py wait (type=input, --recheck J5418, next check 2026-12-19T12:00:00Z). Verified 10 Dec 20:35Z: (1) J4101 is now done (claude, 10 Dec 19:47Z, jobs/reviews/J4101/REVIEW.md) with a channel-level verdict (004: 6, 005: 28, 015: 52 48h impr vs pilots 1,561/1,044); Ben chose Mosquito (12 Dec) + Stuka (15 Dec) as the last test and the pause on new Field Order History Shorts explicitly stays until J5380 (date-held to 2026-12-19T07:30:00Z). (2) 007-S2 second-Short 7d 10+ long-views gate (SHORTS_PLAN s0, LEARNINGS #15) remains unmet: both live pilot Shorts failed 0/10 at 7d (002-S1 ZCnSldSJzME J4105/J4740 ww2 PR #312; 001-S1 NoQQqrW2meM J3648/J5049 ww2 PR #351), no newer Short has aired, and 007-S1 (J3577) is blocked to 2026-12-19T12:00:00Z (J5417). (3) Parent WW2:007 remains undated and held (J3481 blocked to 2026-12-14T18:00:00Z after J5412/J5415, OWB PR #1868 a73af6c584: floating dry dock, floating dry dock ww2, ulithi all <750/mo vs 10,000 req, markets unknown); status.json air empty, script not locked, no 02_Voiceover/words.srt or NAS 007 folder, picture todo. Queue-only update; zero spend, uploads or schedule changes.",
       "history": [
         {
           "at": "2026-12-10T20:30Z",
@@ -503103,6 +503103,11 @@
           "at": "2026-12-10T20:35Z",
           "by": "gemini",
           "what": "step 4 of 4 done: Updated J3578 typed input hold (--recheck J5418, next check 2026-12-19T12:00:00Z)"
+        },
+        {
+          "at": "2026-12-10T20:35Z",
+          "by": "gemini",
+          "what": "done: Condition not satisfied: J3578 stays blocked, re-held via jobs.py wait (type=input, --recheck J5418, next check 2026-12-19T12:00:00Z). Verified 10 Dec 20:35Z: (1) J4101 is now done (claude, 10 Dec 19:47Z, jobs/reviews/J4101/REVIEW.md) with a channel-level verdict (004: 6, 005: 28, 015: 52 48h impr vs pilots 1,561/1,044); Ben chose Mosquito (12 Dec) + Stuka (15 Dec) as the last test and the pause on new Field Order History Shorts explicitly stays until J5380 (date-held to 2026-12-19T07:30:00Z). (2) 007-S2 second-Short 7d 10+ long-views gate (SHORTS_PLAN s0, LEARNINGS #15) remains unmet: both live pilot Shorts failed 0/10 at 7d (002-S1 ZCnSldSJzME J4105/J4740 ww2 PR #312; 001-S1 NoQQqrW2meM J3648/J5049 ww2 PR #351), no newer Short has aired, and 007-S1 (J3577) is blocked to 2026-12-19T12:00:00Z (J5417). (3) Parent WW2:007 remains undated and held (J3481 blocked to 2026-12-14T18:00:00Z after J5412/J5415, OWB PR #1868 a73af6c584: floating dry dock, floating dry dock ww2, ulithi all <750/mo vs 10,000 req, markets unknown); status.json air empty, script not locked, no 02_Voiceover/words.srt or NAS 007 folder, picture todo. Queue-only update; zero spend, uploads or schedule changes."
         }
       ],
       "remaining_action": "Close J5418 and post report to studio thread",
