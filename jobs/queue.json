@@ -495625,9 +495625,14 @@
           "at": "2026-12-10T11:37Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T11:38Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Check the repaired story and sources before a script-lock decision",
+      "remaining_action": "Inspecting author history and doing blind stranger read of exact v04 narration (first 300 then first 1200 words) before reading prior findings",
       "due": "2026-12-11T12:00:00Z",
       "kind": "review",
       "plain": "Independently check the repaired Yamato story and its sources",
@@ -495641,12 +495646,21 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-10T11:04Z",
-        "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "of": 6,
+        "at": "2026-12-10T11:38Z",
+        "by": "gemini",
+        "plan": [
+          "Verify author history and blind stranger read of v04",
+          "Mechanical parity, length, chapter, and picture-plan checks",
+          "Direct independent verification of claims and sources",
+          "Check Rule 2 demand/autocomplete and packaging/provenance",
+          "Write STRANGER_READ_v04 and CLAIMS_CHECK_v04 on clean worktree",
+          "Open PR and submit pre-merge lock recommendation for Chief"
+        ]
+      },
+      "taskKeys": [
+        "WW2:022"
+      ]
     },
     {
       "id": "J5335",
