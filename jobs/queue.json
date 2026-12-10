@@ -499582,13 +499582,13 @@
       "stage": "sources",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-10T16:49Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-10T16:37Z",
-      "result": "parked for Chief: independent v05 FIX review complete; WW2 PR 429, head 210285d665bf75b5288dd3e77ca5648d3c40328a. Correct P11 Juno tide claim, visible source keys and stale current summaries; no script lock.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-10T16:37Z",
@@ -499634,6 +499634,11 @@
           "at": "2026-12-10T16:58Z",
           "by": "codex",
           "what": "blocked: parked for Chief: independent v05 FIX review complete; WW2 PR 429, head 210285d665bf75b5288dd3e77ca5648d3c40328a. Correct P11 Juno tide claim, visible source keys and stale current summaries; no script lock."
+        },
+        {
+          "at": "2026-12-10T17:16Z",
+          "by": "codex",
+          "what": "reopened: Chief ruling recorded at 140e2a8b2b: accept FIX; corrections J5384 and independent verification J5385 queued; J5364 held to 20:00Z dependency check. Reopen only to record completed-review publication handoff, not production approval."
         }
       ],
       "remaining_action": "Chief must disposition the published FIX review and bounded corrections",
@@ -499648,19 +499653,6 @@
         "by": ""
       },
       "model": "gpt-6-astra",
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-10T16:58Z",
-        "by": "codex",
-        "plan": [
-          "Verify exact inputs",
-          "Check claims and picture repairs",
-          "Check timing and readability",
-          "Publish independent review"
-        ],
-        "note": "Completed independent FIX review published as WW2 PR 429, head 210285d665bf75b5288dd3e77ca5648d3c40328a. Input PR 428 re"
-      },
       "taskKeys": [
         "WW2:021"
       ]
