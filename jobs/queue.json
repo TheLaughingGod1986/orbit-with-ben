@@ -493164,13 +493164,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-10T09:03Z",
-      "eta": "2026-12-10T11:03Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-10T09:02Z",
-      "result": "",
+      "result": "Condition NOT met: J4089 stays blocked on a typed input wait (recheck J5309, next check 2026-12-14T09:00:00Z). Verified via Mini daily snapshots 2026-12-10.json (06:40:11Z, through 2026-12-08), channel_daily.json (populated through 2026-12-07), and studio_ctr.json (07:05:08Z); no live YTA API .env or Studio CDP 9223 on MacBook. iyvWYFP_ETA 23 Nov anomaly persists unchanged: lifetime 1,079v / 147m / 17s AVD / 67.60% APV (Studio 1,079v / 38.9% stayed / 18s / 67.6%), last7 absent (0 views), last28 (11 Nov-7 Dec) 18v / 11m / 87s AVD / 336.29% APV (matching 9 on 11 Nov + 4 on 12 Nov + 5 on 23 Nov). channel_daily 2026-11-23 remains 61v / 16m. Watch-minute gaps persist with 0 view gap: last7 (2-7 Dec, 20 videos) 3,165v match, 554 daily sum vs 547 per-video (7m gap); last28 (11 Nov-7 Dec, 56 videos) 11,026v match, 1,765 daily sum vs 1,756 per-video (9m gap). Unchanged across 4 reads over 17 days (1, 3, 7, 10 Dec); needs an independent Chief permanent-quarantine/reconciliation ruling. Quarantine intact; no rule promotion; GBP0 spend; queue-only changes (no PR).",
       "history": [
         {
           "at": "2026-12-10T09:02Z",
@@ -493201,6 +493201,11 @@
           "at": "2026-12-10T09:08Z",
           "by": "macbook-2",
           "what": "step 3 of 4 done"
+        },
+        {
+          "at": "2026-12-10T09:08Z",
+          "by": "macbook-2",
+          "what": "done: Condition NOT met: J4089 stays blocked on a typed input wait (recheck J5309, next check 2026-12-14T09:00:00Z). Verified via Mini daily snapshots 2026-12-10.json (06:40:11Z, through 2026-12-08), channel_daily.json (populated through 2026-12-07), and studio_ctr.json (07:05:08Z); no live YTA API .env or Studio CDP 9223 on MacBook. iyvWYFP_ETA 23 Nov anomaly persists unchanged: lifetime 1,079v / 147m / 17s AVD / 67.60% APV (Studio 1,079v / 38.9% stayed / 18s / 67.6%), last7 absent (0 views), last28 (11 Nov-7 Dec) 18v / 11m / 87s AVD / 336.29% APV (matching 9 on 11 Nov + 4 on 12 Nov + 5 on 23 Nov). channel_daily 2026-11-23 remains 61v / 16m. Watch-minute gaps persist with 0 view gap: last7 (2-7 Dec, 20 videos) 3,165v match, 554 daily sum vs 547 per-video (7m gap); last28 (11 Nov-7 Dec, 56 videos) 11,026v match, 1,765 daily sum vs 1,756 per-video (9m gap). Unchanged across 4 reads over 17 days (1, 3, 7, 10 Dec); needs an independent Chief permanent-quarantine/reconciliation ruling. Quarantine intact; no rule promotion; GBP0 spend; queue-only changes (no PR)."
         }
       ],
       "remaining_action": "Finish J5309 and post [MacBook] report on the studio thread",
