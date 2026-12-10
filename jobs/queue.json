@@ -495750,20 +495750,33 @@
           "at": "2026-12-10T20:52Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T20:53Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "WW2 020 Bletchley Park: independent non-writer claims recheck of script v02 (CLAIMS_CHECK_v02.md)",
+      "remaining_action": "Reading script v02, sources and Chief rulings",
       "for": "claudecode",
       "kind": "facts",
       "plain": "Independently checking every changed claim and source URL in the Bletchley Park v02 script",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-10T20:52Z",
+        "of": 5,
+        "at": "2026-12-10T20:53Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read inputs and rulings",
+          "Fetch live sources",
+          "Check each claim",
+          "Parity, length, ad-safety",
+          "Write CLAIMS_CHECK_v02 PR and park"
+        ]
+      },
+      "taskKeys": [
+        "WW2:020"
+      ]
     },
     {
       "id": "J5329",
