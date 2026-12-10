@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5341 | mini | open (after J5329) | – | – | 020 script · review · WW2 020: resolve independent v02 checks and search evidence before script lock |  |
 | J5360 | any | blocked | codex | – | 021 script · for codex · review · WW2 021 Atlantic Wall: fresh v04 stranger read | J5354; WW2 PR #420 (1e5b589) |
 | J5364 | mini | blocked | codex | – | 021 script · script · WW2 021 Atlantic Wall: repair three picture mismatches after v04 claims check | J5360 Chief FIX; WW2 PR #422 |
-| J5378 | mini | open | – | – | 021 sources · for codex · review · `gpt-6-astra` · WW2 021 Atlantic Wall: independent v05 final-version review (claims, labels, picture repairs, packaging, readability) | J5364; WW2 PR #428 (b47568c) |
+| J5378 | mini | claimed | codex | 2026-12-10T18:49Z | 021 sources · for codex · review · `gpt-6-astra` · WW2 021 Atlantic Wall: independent v05 final-version review (claims, labels, picture repairs, packaging, readability) | J5364; WW2 PR #428 (b47568c) |
 | J5380 | mini | blocked | claudecode | – | review · Field Order History: did Mosquito and Stuka kickstart growth? If not, strategy review for Ben |  |
 | J5381 | mini | open | – | – | review · Verify condition for J5296 |  |
 | J5382 | mini | open | – | – | review · Verify condition for J5364 |  |
