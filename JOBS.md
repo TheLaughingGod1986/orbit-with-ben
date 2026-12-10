@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5328 | mini | open (after J5292) | – | – | 020 script · for claudecode · facts · WW2 020 Bletchley Park: independent non-writer claims recheck of script v02 (CLAIMS_CHECK_v02.md) |  |
 | J5329 | mini | open (after J5292) | – | – | 020 script · for codex · review · WW2 020 Bletchley Park: fresh independent Rule-6 stranger read of script v02 (VIEWER_TEST_v02.md) |  |
 | J5334 | mini | blocked | gemini | – | 022 script · review · WW2 022 Yamato: independent v04 recheck and lock recommendation |  |
-| J5335 | mini | open | – | – | review · Verify condition for J5317 |  |
+| J5335 | mini | claimed | claudecode | 2026-12-10T14:09Z | review · Verify condition for J5317 |  |
 | J5337 | mini | claimed | macbook-2 | 2026-12-10T14:05Z | review · Verify condition for J5202 |  |
 | J5338 | mini | open (after J5316) | – | – | 019 picture · for gemini · review · `gemini-argon` · WW2 019 P-38: review inspected archive and provisional picture plan | https://github.com/TheLaughingGod1986/ww2-channel/pull/402 |
 | J5339 | mini | blocked | claudecode | – | 021 sources · for claudecode · facts · WW2 021 Atlantic Wall: independent v03 changed-line claims verification | WW2 PR #411 (fd1f19a) |
