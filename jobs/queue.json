@@ -466069,10 +466069,10 @@
       "stage": "picture",
       "after": "J4994",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-10T01:03Z",
+      "eta": "2026-12-10T03:03Z",
       "created_by": "claudecode",
       "created_at": "2026-12-06T11:47Z",
       "result": "",
@@ -466626,13 +466626,26 @@
           "at": "2026-12-10T01:01Z",
           "by": "relay",
           "what": "reopened: its start time 2026-12-10T01:00:00Z has come (release-at-time hold)"
+        },
+        {
+          "at": "2026-12-10T01:03Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Run the last 4 folders ([34/37]-[37/37]) in the 10 Dec 01:00-06:00 UTC window, then the read-only inventory rerun",
       "plain": "Move old copies of HOS Flow scripts to the NAS overnight so the safety check can pass",
       "taskKeys": [
         "HOS:008"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-10T01:03Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J4984",
