@@ -103,10 +103,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5397 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (7d): "How Isaac Newton Proved Gravity Using the Moon" (wiyfRnsTfTY) |  |
 | J5398 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (48h): "Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) |  |
 | J5412 | mini | claimed | codex | 2026-12-10T22:15Z | review · Verify condition for J3481 |  |
-| J5413 | mini | claimed | claudecode | 2026-12-10T22:14Z | review · Verify condition for J4505 |  |
 
 Recently finished:
 
+- J5413 done: Verify condition for J4505 (Condition not met; J4505 stays blocked, re-held (type=input, recheck J5413, next check 2026-12-13T21:00Z). Pedestal is still 4/6 under the 3 Dec 19:55 Chief correction ('operation pedestal' 11,121/mo, competition 60; 'siege of malta' failed search intent). No newer score research in ww2 009 status.json, ww2 lane-check commits to 10 Dec, or the queue (J5404 10 Dec 19:02Z also saw 009 held at 4/6). Mini has no vidIQ competition connector to re-pull. No spend, no live changes.)
 - J5411 done: Verify condition for J5360 (done)
 - J5410 done: Verify condition for J5292 (done)
 - J5409 done: Verify condition for J5385 (J5385 hold MET: J5391/J5388/J5399 done; WW2 PR432+431 and OWB PR1864+1867 merged. wait --recheck recorded; Chief to reopen+close J5385.)
@@ -116,4 +116,3 @@ Recently finished:
 - J5405 done: Verify condition for J3583 (Condition not met; J3583 stays blocked (type=input, --recheck J5405, next check 2026-12-11T19:00:00Z). Verified 10 Dec ~19:16Z: (1) ww2 studio/RULES.md rule 1 still pauses new Field Order History Shorts until J4101 verdict — 015 FY9D-R2ORPo 48h read J4893 is done (52 impr, PR #1811), J4894 rules review done (004/005/015 all <100 impr), and J4101 reopened 10 Dec 18:06Z (J5392, due 10 Dec 22:00Z), but J4101 is still open with no verdict lifting the pause (pilot Shorts 002-S1/001-S1 also closed as 0/10 failed bridges in J4740/J5049). (2) J3517 VO is done (PASS 30 Nov), but WW2:010 status.json air is empty (held <=4/6 under Rule 6; Tue 15 Dec cleared; brief Mon 14 Dec air / Sat 12 Dec watch dates void). (3) WW2:010 archive picture harvest is not done (only 02_Voiceover on studio-live, starter ARCHIVE_PROVENANCE.md in repo, no harvest job queued). Queue-only update; no PR, build, upload, schedule change, or spend.)
 - J5404 done: Verify condition for J3582 (Verified hold NOT MET: Rule 1 Shorts pause remains, J4101 now open without verdict, both pilot Shorts failed referral gate (J4740/J5049), and WW2:009 remains held at 4/6 with no air date. Updated J3582 input hold via --recheck J5404; next check 10 Dec 22:15Z after verdict deadline. No spend or live changes.)
 - J5403 done: Verify condition for J5202 (done)
-- J5402 done: Verify condition for J4643 (done)
