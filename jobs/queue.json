@@ -499586,9 +499586,14 @@
           "at": "2026-12-10T16:49Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T16:50Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "WW2 021 Atlantic Wall: independent v05 final-version review (claims, labels, picture repairs, packaging, readability)",
+      "remaining_action": "Review the Atlantic Wall script and its source evidence",
       "for": "codex",
       "kind": "review",
       "plain": "Independent check of the Atlantic Wall script v05 before the Chief rules",
@@ -499602,12 +499607,19 @@
       "model": "gpt-6-astra",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-10T16:49Z",
+        "of": 4,
+        "at": "2026-12-10T16:50Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify exact inputs",
+          "Check claims and picture repairs",
+          "Check timing and readability",
+          "Publish independent review"
+        ]
+      },
+      "taskKeys": [
+        "WW2:021"
+      ]
     },
     {
       "id": "J5379",
