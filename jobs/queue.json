@@ -434656,9 +434656,14 @@
           "at": "2026-12-10T02:45Z",
           "by": "gemini",
           "what": "step 2 of 4 done: 02:45Z check: Batches 1-12 exited 0 (58/63 remaining done); Batch 13 (final 5 rows) actively running in tmux J4642-flow."
+        },
+        {
+          "at": "2026-12-10T02:50Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: 02:50Z: J4642-flow.done=0 (all_done=true, 13/13 batches exit=0). 63/63 remaining plates delivered PENDING_REVIEW (828/828 cr, bal 22442->21614, 886/886 total, 0 anomalies). Building final sheet & opening HOS records PR."
         }
       ],
-      "remaining_action": "Monitor final Batch 13 (5 rows) of detached Flow run, then verify all 63 plates, sheets, accounting, and open records PR",
+      "remaining_action": "Commit verified 63-plate manifest + status.json PR on HOS, run check_all.sh, and hand off to J4643 independent picture review",
       "due": "2026-12-11T18:00:00Z",
       "kind": "video",
       "plain": "Make the remaining anesthesia scenes",
@@ -434667,11 +434672,11 @@
       ],
       "escalated_at": "2026-12-09T20:50Z",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-10T02:45Z",
+        "at": "2026-12-10T02:50Z",
         "by": "gemini",
-        "note": "02:45Z check: Batches 1-12 exited 0 (58/63 remaining done); Batch 13 (final 5 rows) actively running in tmux J4642-flow."
+        "note": "02:50Z: J4642-flow.done=0 (all_done=true, 13/13 batches exit=0). 63/63 remaining plates delivered PENDING_REVIEW (828/82"
       }
     },
     {
