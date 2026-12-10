@@ -106,12 +106,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5398 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (48h): "Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) |  |
 | J5405 | mini | open | – | – | review · Verify condition for J3583 |  |
 | J5406 | mini | claimed | macbook | 2026-12-10T21:05Z | review · Verify condition for J3584 |  |
-| J5407 | mini | claimed | claudecode | 2026-12-10T21:07Z | review · Verify condition for J3585 |  |
 | J5409 | mini | open | – | – | review · Verify condition for J5385 |  |
 
 Recently finished:
 
 - J5408 done: Verify condition for J5305 (done)
+- J5407 done: Verify condition for J3585 (done)
 - J5404 done: Verify condition for J3582 (Verified hold NOT MET: Rule 1 Shorts pause remains, J4101 now open without verdict, both pilot Shorts failed referral gate (J4740/J5049), and WW2:009 remains held at 4/6 with no air date. Updated J3582 input hold via --recheck J5404; next check 10 Dec 22:15Z after verdict deadline. No spend or live changes.)
 - J5403 done: Verify condition for J5202 (done)
 - J5402 done: Verify condition for J4643 (done)
@@ -132,4 +132,3 @@ What is different about this one
 Do now
   - Nothing to fix.)
 - J5395 done: Verify condition for J5364 (done)
-- J5394 done: Verify condition for J5066 (J5066 condition NOT MET: live YT Analytics API (WW2) has no retention rows for RqYjADxvJy8 (9 views) or aW1cF9DPcY8 (10 views); control qfc6EBStOfo returns 100 rows. Snapshot 10 Dec agrees. J5066 kept blocked, recheck recorded (last_recheck J5394), next check 2026-12-14T18:00Z. Evidence ~/_desk/J5394/curves_2026-12-10.json.)
