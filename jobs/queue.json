@@ -498525,16 +498525,21 @@
           "at": "2026-12-10T14:34Z",
           "by": "codex",
           "what": "step 2 of 4 done: Fresh strict-TLS source reads confirm F1 shell dimensions and F2 corrected archived article identity. Both script hashes match; all prior reports preserved. J5349 remains open with no result."
+        },
+        {
+          "at": "2026-12-10T14:36Z",
+          "by": "codex",
+          "what": "step 3 of 4 done: Accepted F1/F2 corrections and merged PR 425 at checked head 720f9c2 after fresh Codex Chief status and green CI. Script remains unlocked pending J5349; now verifying merged bytes and recording outcome."
         }
       ],
-      "remaining_action": "Finish full-diff review and decide unlocked-draft integration",
+      "remaining_action": "Verify merged bytes and preserve the search-demand hold",
       "for": "codex",
       "kind": "review",
       "plain": "Check Yamato source corrections before approving the script",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-10T14:34Z",
+        "at": "2026-12-10T14:36Z",
         "by": "codex",
         "plan": [
           "Check authors and correction scope",
@@ -498542,7 +498547,7 @@
           "Review full diff and integration",
           "Record outcome and remaining dependency"
         ],
-        "note": "Fresh strict-TLS source reads confirm F1 shell dimensions and F2 corrected archived article identity. Both script hashes"
+        "note": "Accepted F1/F2 corrections and merged PR 425 at checked head 720f9c2 after fresh Codex Chief status and green CI. Script"
       },
       "taskKeys": [
         "WW2:022"
