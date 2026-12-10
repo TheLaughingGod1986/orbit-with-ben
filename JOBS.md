@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5324 | mini | blocked | gemini | – | 019 vo · qa · WW2 019 P-38: direct audio_input listening review of locked v04b narration (p38_vo_v01) | J5315; ww2-channel PR #396; p38_vo_v01.wav 337f500d |
 | J5328 | mini | open (after J5292) | – | – | 020 script · for claudecode · facts · WW2 020 Bletchley Park: independent non-writer claims recheck of script v02 (CLAIMS_CHECK_v02.md) |  |
 | J5329 | mini | open (after J5292) | – | – | 020 script · for codex · review · WW2 020 Bletchley Park: fresh independent Rule-6 stranger read of script v02 (VIEWER_TEST_v02.md) |  |
-| J5334 | mini | open (after J5333) | – | – | 022 script · review · WW2 022 Yamato: independent v04 recheck and lock recommendation |  |
+| J5334 | mini | claimed | gemini | 2026-12-10T13:37Z | 022 script · review · WW2 022 Yamato: independent v04 recheck and lock recommendation |  |
 | J5335 | mini | open | – | – | review · Verify condition for J5317 |  |
 | J5337 | mini | open | – | – | review · Verify condition for J5202 |  |
 | J5338 | mini | open (after J5316) | – | – | 019 picture · for gemini · review · `gemini-argon` · WW2 019 P-38: review inspected archive and provisional picture plan | https://github.com/TheLaughingGod1986/ww2-channel/pull/402 |
