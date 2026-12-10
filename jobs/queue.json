@@ -492497,9 +492497,9 @@
       "stage": "script",
       "after": "J5286",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-10T10:20Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-09T23:31Z",
@@ -492559,6 +492559,11 @@
           "at": "2026-12-10T10:34Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: WW2:020 script v02 delivered in ww2 PR #404 (https://github.com/TheLaughingGod1986/ww2-channel/pull/404, commit 1886fd5062b2b226d7bc8c8b63154b8ad195a707, CI green, pr_checks clean). Preserves SCRIPT_v01.md; 2,395 words / 15,180 chars (<=21,000, 1:1 parity); timed picture plan 80.3% archive, max hold 11.6s@135 / 10.4s@150, 0s opening-minute diagrams, min same-ID reuse gap 68.4s@135 / 61.6s@150; fixes all J5289 conflicts/flags, #25/#26/#32/#50 provenance, 13 live URLs in SOURCES.md v02, J5286/CHIEF_RULING_J5286 repairs, Rule 2/4. Queued dependent non-writer follow-up checks J5328 (CLAIMS_CHECK_v02.md, for claudecode, --after J5292) and J5329 (VIEWER_TEST_v02.md, for codex, --after J5292). Chief review/merge of PR #404 and close of J5292 unblocks J5328 & J5329. GBP 0, no VO."
+        },
+        {
+          "at": "2026-12-10T11:29Z",
+          "by": "codex",
+          "what": "rerouted to codex: Chief ruling recorded at local WW2 b5cabec: accept 1886fd5 only as unlocked draft for J5328/J5329 checks; no script/VO/picture/package PASS. J5341 owns final lock decision after both checks and exact-question evidence. Public push rejected; claim only to record required Claude Code publication handoff; PR404 remains unmerged and production remains held."
         }
       ],
       "remaining_action": "Parked for Chief review and merge of ww2 PR #404, which unblocks J5328 and J5329",
@@ -492589,7 +492594,8 @@
       },
       "taskKeys": [
         "WW2:020"
-      ]
+      ],
+      "for": "codex"
     },
     {
       "id": "J5293",
