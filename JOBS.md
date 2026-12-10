@@ -111,6 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5349 | cloud | open | – | – | 022 sources · facts · WW2 022 Yamato: exact-question demand evidence |  |
 | J5350 | mini | open (after J5348) | – | – | 022 script · review · WW2 022 Yamato: independent v05 repair recheck |  |
 | J5351 | mini | open | – | – | for claudecode · assembly · Publish J5334 Chief ruling via Claude Code after privacy review (4b46715914) |  |
+| J5352 | mini | open | – | – | review · Verify condition for J5334 |  |
 
 Recently finished:
 
