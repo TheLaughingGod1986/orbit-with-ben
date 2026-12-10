@@ -488574,13 +488574,13 @@
       "stage": "script",
       "after": "J5243",
       "eta_min": 90,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-10T08:54Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-09T10:51Z",
-      "result": "parked for Chief: independent stranger-read PASS for current P-38 v04b; review PR 391 ready to combine with J5247 claims PASS for script lock, as required by brief",
+      "result": "",
       "history": [
         {
           "at": "2026-12-09T10:51Z",
@@ -488616,6 +488616,11 @@
           "at": "2026-12-10T08:58Z",
           "by": "codex",
           "what": "blocked: parked for Chief: independent stranger-read PASS for current P-38 v04b; review PR 391 ready to combine with J5247 claims PASS for script lock, as required by brief"
+        },
+        {
+          "at": "2026-12-10T09:39Z",
+          "by": "codex",
+          "what": "reopened: Chief decision recorded in merged WW2 PR 395: KEEP/LOCK v04b. Reopening only to claim and close this resolved review; follow-ups J5315/J5316 depend on completion."
         }
       ],
       "remaining_action": "Chief to combine the stranger read with the claims recheck and lock the P-38 script",
@@ -488623,18 +488628,6 @@
       "for": "codex",
       "kind": "review",
       "plain": "Reading the rewritten P-38 script as a new viewer would",
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2026-12-10T08:57Z",
-        "by": "codex",
-        "plan": [
-          "Read the opening independently",
-          "Check rules and prior fixes",
-          "Publish review for Chief"
-        ],
-        "note": "Completed independent PASS review at a00958a; privacy and record checks passed; branch pushed for the requested WW2 PR. "
-      },
       "taskKeys": [
         "WW2:019"
       ]
