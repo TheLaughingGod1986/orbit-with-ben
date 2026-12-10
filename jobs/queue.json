@@ -492785,10 +492785,10 @@
       "stage": "script",
       "after": "J5286",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-10T20:47Z",
+      "eta": "2026-12-10T22:47Z",
       "created_by": "gemini",
       "created_at": "2026-12-09T23:31Z",
       "result": "",
@@ -492892,6 +492892,11 @@
           "at": "2026-12-10T20:47Z",
           "by": "codex",
           "what": "reopened: Verified 2026-12-10T20:47:07Z: GitHub PR 413 MERGED into main at 4aea408a682e685f58c28395bbff2fbd9574f1b8, exact reviewed head 8f38ac5b7b944a0b1ed0e7d8d2baf0371b1eeb47; CI check PASS and local pr_checks clean: 2 files, privacy scan clean. PR 404 already merged. Condition met; draft delivery only, all independent review and VO gates retained."
+        },
+        {
+          "at": "2026-12-10T20:47Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Publish the completed ruling through Claude Code, then verify the draft and ruling merges before releasing independent checks",
@@ -492909,7 +492914,15 @@
       "taskKeys": [
         "WW2:020"
       ],
-      "for": "codex"
+      "for": "codex",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-10T20:47Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J5293",
