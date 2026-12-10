@@ -500555,6 +500555,11 @@
           "at": "2026-12-10T23:31Z",
           "by": "relay",
           "what": "condition verification queued: J5429"
+        },
+        {
+          "at": "2026-12-10T23:34Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-10T23:59:00Z"
         }
       ],
       "remaining_action": "Retry the approved review-record merge after GitHub recovers and verify it completed",
@@ -500586,12 +500591,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "MET (J5386, 17:3xZ): gh pr view 1863 reads state MERGED at 2026-12-10T17:06:13Z, headRefOid 60f162619224efb4ddf414ec317d8a36ea5e2a7b (the reviewed head), merge commit 9b223b16, and 60f16261 is an ancestor of origin/main. Codex 17:06Z merge attempt did land despite the error. Nothing left to push or merge. Chief: close with jobs.py reopen J5383 then done J5383 (or done directly). Parent J5364 stays held on its own J5384/J5385 dependency.",
-        "check_at": "2026-12-11T00:31:40+00:00",
-        "last_recheck": "J5386",
-        "checked_at": "2026-12-10T17:30:10+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5429"
+        "condition": "MET (J5429, 2026-12-10): PR 1863 MERGED 2026-12-10T17:06:13Z at reviewed head 60f16261 (merge 9b223b16), head is ancestor of origin/main. Nothing left to push or merge. Chief to reopen/done J5383.",
+        "check_at": "2026-12-10T23:59:00Z",
+        "last_recheck": "J5429",
+        "checked_at": "2026-12-10T23:34:48+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
