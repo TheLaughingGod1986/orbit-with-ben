@@ -492886,18 +492886,23 @@
           "at": "2026-12-10T08:54Z",
           "by": "claudecode",
           "what": "step 0 of 5 done: Mini push block installed in shared HOS checkout hooks (old-history push refused, tested dry run); MacBook rescue fix PR #1845; Mini fresh clone running"
+        },
+        {
+          "at": "2026-12-10T08:57Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: Mini: shared HOS checkout guarded by old-history pre-push block (838/839 local branches and 30 worktrees still on old history); fresh clone verified (new root only, check_all 10/10 PASS); no live head reaches old history; recurrence fix PR #1845 (macbook_worker + mini_repair). MacBook slots + cloud: no receipt (no access from Mini)"
         }
       ],
-      "remaining_action": "Finish the Mini fresh HOS copy, then MacBook slots and cloud copies",
+      "remaining_action": "MacBook slot copies, swap the Mini's shared copy, then the evidence PR after the carry fix",
       "due": "2026-12-10T10:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Refresh every working copy after removing personal details from repository history",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-10T08:54Z",
+        "at": "2026-12-10T08:57Z",
         "by": "claudecode",
         "plan": [
           "Check guard log and live refs",
@@ -492906,7 +492911,7 @@
           "Evidence PR from new history",
           "Park for Chief"
         ],
-        "note": "Mini push block installed in shared HOS checkout hooks (old-history push refused, tested dry run); MacBook rescue fix PR"
+        "note": "Mini: shared HOS checkout guarded by old-history pre-push block (838/839 local branches and 30 worktrees still on old hi"
       },
       "taskKeys": [
         "HOS:000"
