@@ -106,7 +106,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5389 | mini | blocked | gemini | – | review · Verify condition for J5339 |  |
 | J5391 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5385 via Claude Code after privacy review (dd7cc6c029) |  |
 | J5393 | mini | open | – | – | review · Verify condition for J4861 |  |
-| J5394 | mini | claimed | claudecode | 2026-12-10T20:04Z | review · Verify condition for J5066 |  |
 | J5395 | mini | open | – | – | review · Verify condition for J5364 |  |
 | J5396 | mini | claimed | gemini | 2026-12-10T18:21Z | studio · First-day check at 48 h: "Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) |  |
 | J5397 | mini | open | – | – | review · `gemini-argon` · Retention autopsy (7d): "How Isaac Newton Proved Gravity Using the Moon" (wiyfRnsTfTY) |  |
@@ -114,6 +113,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 Recently finished:
 
+- J5394 done: Verify condition for J5066 (J5066 condition NOT MET: live YT Analytics API (WW2) has no retention rows for RqYjADxvJy8 (9 views) or aW1cF9DPcY8 (10 views); control qfc6EBStOfo returns 100 rows. Snapshot 10 Dec agrees. J5066 kept blocked, recheck recorded (last_recheck J5394), next check 2026-12-14T18:00Z. Evidence ~/_desk/J5394/curves_2026-12-10.json.)
 - J5392 done: Verify condition for J4101 (done)
 - J5390 done: Verify condition for J5385 (J5385 condition PART MET: codex/j5385-chief-ruling at dd7cc6c029 already pushed, OWB PR #1864 open (J5391), records-only (jobs/reviews/J5385), unmerged. Recorded wait J5385 --type input --recheck J5390, next check 2026-12-10T20:00Z. UNMET: elected Chief merge of #1864, then done J5385 and queue FOLLOWUP_BRIEF.)
 - J5388 done: WW2 021: apply neutral Cherbourg label and verify the record-only delta (done)
@@ -133,4 +133,3 @@ Do now
 - J5382 done: Verify condition for J5364 (Condition NOT met: J5378 independent v05 review of WW2 PR #428 (b47568c) still claimed by codex until 18:49Z, no report or Chief disposition. J5364 kept blocked; wait --type input --recheck J5382 recorded (last_recheck set), check-at 2026-12-10T19:00Z. No reopen; J5319/package/credit/date/Ben-watch gates untouched.)
 - J5381 done: Verify condition for J5296 (done)
 - J5379 done: Verify condition for J5288 (done)
-- J5377 done: Verify condition for J3532 (done)

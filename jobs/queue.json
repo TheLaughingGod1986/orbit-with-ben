@@ -500902,13 +500902,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-10T18:04Z",
-      "eta": "2026-12-10T20:04Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-10T18:00Z",
-      "result": "",
+      "result": "J5066 condition NOT MET: live YT Analytics API (WW2) has no retention rows for RqYjADxvJy8 (9 views) or aW1cF9DPcY8 (10 views); control qfc6EBStOfo returns 100 rows. Snapshot 10 Dec agrees. J5066 kept blocked, recheck recorded (last_recheck J5394), next check 2026-12-14T18:00Z. Evidence ~/_desk/J5394/curves_2026-12-10.json.",
       "history": [
         {
           "at": "2026-12-10T18:00Z",
@@ -500934,6 +500934,11 @@
           "at": "2026-12-10T18:05Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: Live YT Analytics API 10 Dec 18:1xZ (WW2 token, 1 Nov-10 Dec): RqYjADxvJy8 0 retention rows (9 views, 10.25% avg), aW1cF9DPcY8 0 rows (10 views, 22.49%); control qfc6EBStOfo 100 rows. Snapshot 2026-12-10 (data through 8 Dec) also has no curve for either."
+        },
+        {
+          "at": "2026-12-10T18:06Z",
+          "by": "claudecode",
+          "what": "done: J5066 condition NOT MET: live YT Analytics API (WW2) has no retention rows for RqYjADxvJy8 (9 views) or aW1cF9DPcY8 (10 views); control qfc6EBStOfo returns 100 rows. Snapshot 10 Dec agrees. J5066 kept blocked, recheck recorded (last_recheck J5394), next check 2026-12-14T18:00Z. Evidence ~/_desk/J5394/curves_2026-12-10.json."
         }
       ],
       "remaining_action": "Record the unmet condition on J5066 and finish",
