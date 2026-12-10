@@ -496226,6 +496226,11 @@
           "at": "2026-12-10T13:11Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-10T13:16:00Z"
+        },
+        {
+          "at": "2026-12-10T13:33Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Elected Chief: reopen J5338 and rule on PR #419 acceptance/merge (J5356 done + J5357 KEEP)",
@@ -496262,7 +496267,8 @@
         "type": "input",
         "condition": "CONDITION MET FOR ELECTED CHIEF (J5356 done + J5357 independent non-producer KEEP 10 Dec on WW2 PR #419 fab2b9b45b43e16d4e1efdd296895574b37a7e8e, comment https://github.com/TheLaughingGod1986/ww2-channel/pull/419#issuecomment-7587111847): all FIX-1..5, #40 Bong identity, #11/#25/#39/#51 full-res crops, #49/#52 removals, V66.1 diagram_spec, 7 captions, 103/103 v02+v03 NAS hashes, 160 segs 1296.28s 63.89% archive max 12s min gap 66.67s, PR #396 vo:review preserved, CI PASS verified. Worker gemini cannot call Chief-only reopen; ready for elected Chief to reopen J5338 and rule on PR #419 acceptance/merge (leave PR #402 unmerged). Separate J5324/Chief VO acceptance still required before timing lock/assembly.",
         "check_at": "2026-12-10T13:16:00Z"
-      }
+      },
+      "escalated_at": "2026-12-10T13:33Z"
     },
     {
       "id": "J5339",
