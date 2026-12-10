@@ -494678,13 +494678,13 @@
       "stage": "script",
       "after": "J5318",
       "eta_min": 90,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-10T12:34Z",
-      "eta": "2026-12-10T14:04Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-10T09:46Z",
-      "result": "",
+      "result": "Historical v02 reader review complete; existing Chief FIX ruling published via OWB PR1852, merged bc4ace8b713c3fdb8d4bdea796ff90bb4f9749a8 and verified on main. WW2 PR407 already merged e833c222. Publication condition met. Existing J5340 v03 reader FIX in WW2 PR416 awaits separate Chief disposition; J5319 and claims/query-volume/credit/date holds unchanged. No script-stage PASS or production authorisation.",
       "history": [
         {
           "at": "2026-12-10T09:46Z",
@@ -494750,6 +494750,11 @@
           "at": "2026-12-10T12:34Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T12:35Z",
+          "by": "codex",
+          "what": "done: Historical v02 reader review complete; existing Chief FIX ruling published via OWB PR1852, merged bc4ace8b713c3fdb8d4bdea796ff90bb4f9749a8 and verified on main. WW2 PR407 already merged e833c222. Publication condition met. Existing J5340 v03 reader FIX in WW2 PR416 awaits separate Chief disposition; J5319 and claims/query-volume/credit/date holds unchanged. No script-stage PASS or production authorisation."
         }
       ],
       "remaining_action": "Publish the committed Chief ruling; J5340 checks the revised script before final lock",
@@ -494766,7 +494771,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1852"
     },
     {
       "id": "J5321",
