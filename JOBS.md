@@ -108,6 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5344 | mini | open | – | – | review · Verify condition for J5320 |  |
 | J5345 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5320 via Claude Code after privacy review (1eb58a6319) |  |
 | J5346 | mini | open | – | – | review · Verify condition for J5322 |  |
+| J5348 | mini | open | – | – | 022 script · script · WW2 022 Yamato: bounded v05 repair after J5334 ruling |  |
 
 Recently finished:
 

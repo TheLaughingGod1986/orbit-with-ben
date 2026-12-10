@@ -1,5 +1,5 @@
 {
-  "next_id": 5348,
+  "next_id": 5349,
   "jobs": [
     {
       "id": "J0001",
@@ -496659,6 +496659,35 @@
       "taskKeys": [
         "WW2:013"
       ]
+    },
+    {
+      "id": "J5348",
+      "title": "WW2 022 Yamato: bounded v05 repair after J5334 ruling",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Implement the J5334 Chief ruling in OWB jobs/reviews/J5334/REVIEW.md in full. Bounded v05 repair only, no spend/VO/live actions. Branch from immutable ww2 #414 head 0be97686726b9d76c03efab7dfa0db46dd2b700d; keep historical reviews/narrations, produce replacement PR to main. Fix P10 <=100 words and AA-count conflict; P25 disputed time/sequence; P30 and P08 figure runs (do not copy the still-dense F3 replacement); CODE_12A text-only card, P18/P27 subject mismatch and P09 timing margin. Rebuild current source ledger, marking removed claims inactive and retaining sources still used. Exact page URLs, current metadata, bytes/chars, full parity/hashes and duration-weighted picture checks required. Preserve question/title/ending, <=384-word Chapter 5 and <=21000 narration chars. Do not wait for demand evidence to complete these repairs: demand is a separate task. Leave script unlocked, submit exact head for a non-producer checker. Preserve P-38-first, fresh balance and 10000 reserve. No merge or closure of old PRs by producer.",
+      "ref": "",
+      "film": "022",
+      "stage": "script",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-10T12:11Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T12:11Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Repair the Yamato draft and submit an exact revision for independent review",
+      "kind": "script",
+      "plain": "Repair the remaining Yamato story and picture-plan faults"
     }
   ],
   "focus": [
