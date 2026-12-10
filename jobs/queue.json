@@ -331710,6 +331710,11 @@
           "at": "2026-12-10T18:34Z",
           "by": "relay",
           "what": "condition verification queued: J5400"
+        },
+        {
+          "at": "2026-12-10T18:36Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-12T13:30:00Z"
         }
       ],
       "remaining_action": "Wait for J4101 to resume Shorts and for 008's 6/6 clearance and v02 VO (J3823); then cut [S13]-[S14], assemble the vertical Short, put on Ben watch",
@@ -331718,12 +331723,11 @@
       "plain": "Build the first Operation Mincemeat Short about the fake bills, theatre stubs and worn ID card planted in Major Martin's pockets",
       "hold": {
         "type": "input",
-        "condition": "Not lifted (J5104, 7 Dec 18:05Z). Both still unmet: (1) J4101 channel verdict still blocked, no Chief/Ben decision resuming FOH Shorts; it was based on J3947, which was cancelled 3 Dec, and its next recheck is 10 Dec 18:00Z; (2) film 008 narration J3823 is still held at score 2/6 with no v02 VO and no confirmed air date; its next recheck is 12 Dec 13:05Z. Recheck after the J4101 recheck.",
-        "check_at": "2026-12-10T19:34:01+00:00",
-        "last_recheck": "J5104",
-        "checked_at": "2026-12-07T18:02:18+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5400"
+        "condition": "Not lifted (J5400, 10 Dec 18:36Z). Both still unmet: (1) J4101 (FOH channel verdict) was reopened 10 Dec 18:06Z after J5392 found its 015 48-hour-read condition MET, but it is open with no verdict yet (deadline 10 Dec 22:00Z) and there is no Chief/Ben decision resuming FOH Shorts (J4095 pause stands); (2) film 008 narration J3823 is still held: FOH 6/6 rule, 008 at 4/6 under 'the man who never was', no v02 VO, no air date (ww2 status.json: 'No air date', J4167); its next recheck is 12 Dec 13:05Z. The Short can't be built before the long's VO exists, so recheck after the J3823 recheck.",
+        "check_at": "2026-12-12T13:30:00Z",
+        "last_recheck": "J5400",
+        "checked_at": "2026-12-10T18:36:10+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
