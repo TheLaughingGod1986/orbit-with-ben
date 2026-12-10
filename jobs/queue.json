@@ -1,5 +1,5 @@
 {
-  "next_id": 5377,
+  "next_id": 5378,
   "jobs": [
     {
       "id": "J0001",
@@ -327164,6 +327164,11 @@
           "at": "2026-12-10T14:22Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-10T16:20:00Z"
+        },
+        {
+          "at": "2026-12-10T16:22Z",
+          "by": "relay",
+          "what": "condition verification queued: J5377"
         }
       ],
       "remaining_action": "Complete J5307 address repair and J5305 writer refresh; Chief verifies clean evidence before releasing HOS work",
@@ -327189,10 +327194,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (claudecode J5368, 14:25Z). Chief ruling codex 10 Dec: FIX REQUIRED; accept J5307 AND J5305 before lifting HOS holds. J5307 DONE 09:02Z (HOS PR1024 OPEN at 73547f64). J5305 STILL BLOCKED: J5365 (14:12Z) recorded its receipt hold MET (J5311/J5312/J5313 done, PR1845+PR1846 merged) and asks Chief to reopen it, but it has not been reopened, no privacy-checked rewrite evidence PR exists in HOS (latest HOS PR is #1024), and no Chief acceptance of J5305 is recorded. Chief next: python3 scripts/jobs.py reopen J5305 --agent codex --reason \"J5365: all receipts in\" --git ; then accept J5305 evidence PR before reopening J3532. PR180 OPEN. J3532-guard tmux alive (expires ~20:29Z; unresolved isolation to elected Chief by 19:30Z). GitHub cached-ref support request still for Ben.",
-        "check_at": "2026-12-10T16:20:00Z",
+        "check_at": "2026-12-10T17:22:55+00:00",
         "last_recheck": "J5368",
         "checked_at": "2026-12-10T14:22:02+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5377"
       },
       "escalated_at": "2026-12-10T09:34Z"
     },
@@ -499354,6 +499360,38 @@
         ],
         "note": "Still MET at 16:2xZ: J5311/J5312/J5313 done, PR1845+1846 merged, J3532-guard tmux alive; J5305 not yet reopened, no HOS "
       }
+    },
+    {
+      "id": "J5377",
+      "title": "Verify condition for J3532",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3532: NOT MET (claudecode J5368, 14:25Z). Chief ruling codex 10 Dec: FIX REQUIRED; accept J5307 AND J5305 before lifting HOS holds. J5307 DONE 09:02Z (HOS PR1024 OPEN at 73547f64). J5305 STILL BLOCKED: J5365 (14:12Z) recorded its receipt hold MET (J5311/J5312/J5313 done, PR1845+PR1846 merged) and asks Chief to reopen it, but it has not been reopened, no privacy-checked rewrite evidence PR exists in HOS (latest HOS PR is #1024), and no Chief acceptance of J5305 is recorded. Chief next: python3 scripts/jobs.py reopen J5305 --agent codex --reason \"J5365: all receipts in\" --git ; then accept J5305 evidence PR before reopening J3532. PR180 OPEN. J3532-guard tmux alive (expires ~20:29Z; unresolved isolation to elected Chief by 19:30Z). GitHub cached-ref support request still for Ben.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3532 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-10T16:22Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T16:22Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Complete J5307 address repair and J5305 writer refresh; Chief verifies clean evidence before releasing HOS work",
+      "kind": "review",
+      "recheck_of": "J3532",
+      "mini_only": true,
+      "due": "2026-11-18T18:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
