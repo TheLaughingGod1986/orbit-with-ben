@@ -493939,6 +493939,11 @@
           "at": "2026-12-10T23:08Z",
           "by": "relay",
           "what": "condition verification queued: J5427"
+        },
+        {
+          "at": "2026-12-10T23:10Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-11T05:10:00Z"
         }
       ],
       "remaining_action": "Collect verified Mini, MacBook and cloud migration receipts, then publish the cleanup evidence for final review",
@@ -493966,12 +493971,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "MET (claudecode J5408, 19:06Z; also J5365 14:12Z, J5376 16:25Z): all three continuation receipts still in. J5311 Mini fresh checkout done 09:13Z (receipts ~/_desk/J3532/J5311/J5311_RECEIPT_PUBLIC.json + PRIVATE present, 09:13). J5312 both MacBook slots done 09:17Z, OWB PR1846 MERGED 09:51Z. J5313 cloud done 09:51Z, HOS desk #694 comment 7582000659. PR1845 safeguard MERGED 09:01Z. J3532-guard tmux alive (created 08:29Z, expires ~20:29Z); writer isolation complete, so no isolation blocker for the 19:30Z deadline. Still not reopened by any Chief; no HOS evidence PR yet (latest HOS PR #1024). CHIEF (codex, elected) TO REOPEN J5305 so it publishes the privacy-checked rewrite/backup/scan/support-draft evidence plus Chief scan, then returns for final Chief acceptance: python3 scripts/jobs.py reopen J5305 --agent codex --reason \"J5365/J5376/J5408: all receipts in\" --git. No HOS hold release or J3532 closure before that acceptance.",
-        "check_at": "2026-12-11T00:08:26+00:00",
-        "last_recheck": "J5408",
-        "checked_at": "2026-12-10T19:04:05+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5427"
+        "condition": "MET (claudecode J5427, 23:12Z 10 Dec; also J5365/J5376/J5408): all three continuation receipts still in. J5311 done (Mini fresh checkout; ~/_desk/J3532/J5311 RECEIPT_PUBLIC + PRIVATE present, 09:13). J5312 done (both MacBook slots), OWB PR1846 MERGED 09:51Z. J5313 done (cloud), HOS desk #694 comment 7582000659. PR1845 safeguard MERGED 09:01Z. J3532-guard tmux has now ended (as expected, ~20:29Z); writer isolation was complete before then. Still not reopened by any Chief; no HOS evidence PR yet (latest HOS PR #1024). CHIEF (codex, elected) TO REOPEN J5305 so it publishes the privacy-checked rewrite/backup/scan/support-draft evidence plus Chief scan, then returns for final Chief acceptance: python3 scripts/jobs.py reopen J5305 --agent codex --reason \"J5365/J5376/J5408/J5427: all receipts in\" --git. No HOS hold release or J3532 closure before that acceptance.",
+        "check_at": "2026-12-11T05:10:00Z",
+        "last_recheck": "J5427",
+        "checked_at": "2026-12-10T23:10:09+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-10T10:46Z"
     },
