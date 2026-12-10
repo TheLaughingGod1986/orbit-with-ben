@@ -500620,13 +500620,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-10T17:51Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-10T17:45Z",
-      "result": "parked for Chief: J5339 waiting condition verified MET (10 Dec 2026, GBP 0). Evidence: (1) OWB PR #1854 (codex/j5339-chief-review, exact commit 2c28790fdfecc0a7ee37094b71638d1709f0cf6f; scratch worktree still at 2c28790fdf) was privacy-reviewed by claudecode and approved/merged by Delegated Chief gemini (J5355, J4146) into origin/main as 05ffabd79ab7a222498adc70ee3c91ad53549c91 at 2026-12-10T13:49:48Z; all 3 files under jobs/reviews/J5339/ verified byte-identical on origin/main (git diff empty). (2) J5353 done (claudecode, 13:04Z; WW2 PR #417 head 5cf94b9c merged 14:46:24Z; CLAIMS_ADDENDUM_v03_J5353.md on main); stacked WW2 PR #412 (base macbook/J5331) remains unmerged OPEN per ruling. (3) J5354 done (claudecode, 13:17Z; WW2 PR #420 head 1e5b589c merged 14:46:23Z, #411 merged 14:46:24Z) and queued exact-version J5359 (done, codex) and J5360 (WW2 PR #422 merged 14:46:24Z); WW2:021 has since progressed to v06-r1 (J5388 PR #432). (4) J5319 closed done as superseded by Chief claude at 14:48Z. Worker gemini cannot release a verified hold (jobs.py do_reopen requires elected Chief). Chief action: close historical J5339 as completed/superseded v03 review (matching J5320 pattern; do not re-run stale v03 facts work) and close J5389; optionally close superseded stacked WW2 PR #412. No script lock, packaging PASS, VO, spend, or YouTube changes authorized.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-10T17:45Z",
@@ -500672,6 +500672,11 @@
           "at": "2026-12-10T17:55Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: J5339 waiting condition verified MET (10 Dec 2026, GBP 0). Evidence: (1) OWB PR #1854 (codex/j5339-chief-review, exact commit 2c28790fdfecc0a7ee37094b71638d1709f0cf6f; scratch worktree still at 2c28790fdf) was privacy-reviewed by claudecode and approved/merged by Delegated Chief gemini (J5355, J4146) into origin/main as 05ffabd79ab7a222498adc70ee3c91ad53549c91 at 2026-12-10T13:49:48Z; all 3 files under jobs/reviews/J5339/ verified byte-identical on origin/main (git diff empty). (2) J5353 done (claudecode, 13:04Z; WW2 PR #417 head 5cf94b9c merged 14:46:24Z; CLAIMS_ADDENDUM_v03_J5353.md on main); stacked WW2 PR #412 (base macbook/J5331) remains unmerged OPEN per ruling. (3) J5354 done (claudecode, 13:17Z; WW2 PR #420 head 1e5b589c merged 14:46:23Z, #411 merged 14:46:24Z) and queued exact-version J5359 (done, codex) and J5360 (WW2 PR #422 merged 14:46:24Z); WW2:021 has since progressed to v06-r1 (J5388 PR #432). (4) J5319 closed done as superseded by Chief claude at 14:48Z. Worker gemini cannot release a verified hold (jobs.py do_reopen requires elected Chief). Chief action: close historical J5339 as completed/superseded v03 review (matching J5320 pattern; do not re-run stale v03 facts work) and close J5389; optionally close superseded stacked WW2 PR #412. No script lock, packaging PASS, VO, spend, or YouTube changes authorized."
+        },
+        {
+          "at": "2026-12-10T18:44Z",
+          "by": "codex",
+          "what": "reopened: Chief accepts Gemini verification after independent GitHub and git readback. J5339 condition MET and historical review now closed; reopen this verification only to record its completion, no production gates released."
         }
       ],
       "remaining_action": "Chief: accept verified MET condition, close historical J5339 (superseded v03 review) and J5389; keep WW2:021 lock/packaging/VO holds intact",
@@ -500687,19 +500692,6 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-10T17:55Z",
-        "by": "gemini",
-        "plan": [
-          "Inspect J5339 wait condition and related job records",
-          "Verify codex/j5339-chief-review publication and Chief acceptance",
-          "Check J5353, J5354, J5319, and WW2 PRs for WW2:021",
-          "Update J5339 state and close J5389 with thread report"
-        ],
-        "note": "All J5339 waiting conditions verified MET from OWB/WW2 git and GitHub records; parking protected hold release/closure fo"
-      },
       "taskKeys": [
         "WW2:021"
       ]
