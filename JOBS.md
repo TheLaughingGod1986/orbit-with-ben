@@ -102,10 +102,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5385 | any | blocked | codex | – | 021 sources · for codex · review · `gpt-6-astra` · WW2 021: independently verify J5378 corrections on final v06 | J5378 Chief FIX; J5384 corrections |
 | J5397 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (7d): "How Isaac Newton Proved Gravity Using the Moon" (wiyfRnsTfTY) |  |
 | J5398 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (48h): "Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) |  |
-| J5411 | mini | claimed | claudecode | 2026-12-10T22:05Z | review · Verify condition for J5360 |  |
 
 Recently finished:
 
+- J5411 done: Verify condition for J5360 (done)
 - J5410 done: Verify condition for J5292 (done)
 - J5409 done: Verify condition for J5385 (J5385 hold MET: J5391/J5388/J5399 done; WW2 PR432+431 and OWB PR1864+1867 merged. wait --recheck recorded; Chief to reopen+close J5385.)
 - J5408 done: Verify condition for J5305 (done)
@@ -115,4 +115,3 @@ Recently finished:
 - J5404 done: Verify condition for J3582 (Verified hold NOT MET: Rule 1 Shorts pause remains, J4101 now open without verdict, both pilot Shorts failed referral gate (J4740/J5049), and WW2:009 remains held at 4/6 with no air date. Updated J3582 input hold via --recheck J5404; next check 10 Dec 22:15Z after verdict deadline. No spend or live changes.)
 - J5403 done: Verify condition for J5202 (done)
 - J5402 done: Verify condition for J4643 (done)
-- J5401 done: Verify condition for J3580 (Condition not satisfied: J3580 stays blocked, re-held (type=input, recheck J5401, next check 2026-12-12T13:35:00Z). Verified 10 Dec 18:38Z: (1) FOH Shorts remain paused (ww2 Rule 1, J4095/J4096/J4693/J4700): J4893/J4894 are done and J4101 reopened 10 Dec 18:06Z (J5392, deadline 10 Dec 22:00Z) but J4101 is still open with no Chief/Ben verdict resuming Shorts; (2) reserve second-Short 7d referral gate unmet: 008-S1 (J3579) is still blocked (re-held by J5400 to 12 Dec 13:30Z), unbuilt/unaired, and both live pilot Shorts failed 7d referrals 0/10 (J3648, J4105/J4740); (3) 008 post-reset v02 VO (J3823) is still blocked at 4/6 (J5060, bigChannelUntil 12 Dec, next check 12 Dec 13:05Z) with no 02_Voiceover files on disk/NAS and status.json air: null. Queue-only update; zero spend, uploads or schedule changes.)
