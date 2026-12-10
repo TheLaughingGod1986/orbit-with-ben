@@ -495795,9 +495795,14 @@
           "at": "2026-12-10T12:14Z",
           "by": "relay",
           "what": "condition verification queued: J5352"
+        },
+        {
+          "at": "2026-12-10T12:17Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-12-11T12:00:00Z"
         }
       ],
-      "remaining_action": "Await bounded Yamato repairs, exact-question demand and independent recheck before lock",
+      "remaining_action": "Await J5351 ruling PR/merge, J5348 v05 repair, J5349 demand evidence, J5350 independent recheck, and elected-Chief post-merge verification before lock",
       "due": "2026-12-11T12:00:00Z",
       "kind": "review",
       "plain": "Independently check the repaired Yamato story and its sources",
@@ -495828,10 +495833,12 @@
         "WW2:022"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Chief ruling FIX/no script lock on exact v04 head ba7514cddb99da72213219a4613ad33dc7d05e67. Ruling commit 4b46715914 awaits privacy-reviewed publication via Claude Code. J5348 repairs text/cues/current source ledger; J5349 obtains exact-question demand; J5350 independently rechecks after J5348. Require these results and elected-Chief exact-content verification after merge before lock. P-38-first, fresh balance and 10000 reserve unchanged.",
-        "check_at": "2026-12-10T13:14:14+00:00",
-        "recheck_task": "J5352"
+        "type": "input",
+        "condition": "NOT MET (verified J5352, 10 Dec 12:18Z): Chief FIX/no-script-lock ruling on exact v04 head ba7514cddb99da72213219a4613ad33dc7d05e67 (reviewed in ww2 PR #414 head 0be97686726b9d76c03efab7dfa0db46dd2b700d; both ww2 PR #409 and PR #414 remain OPEN/unmerged). All four follow-up dependencies are still open/unclaimed: J5351 (privacy-reviewed publication of ruling commit 4b46715914 on codex/J5334-chief-ruling; no OWB branch/PR or jobs/reviews/J5334/ on main yet), J5348 (bounded v05 repair), J5349 (cloud exact-question demand for 'how was the yamato sunk'), and J5350 (independent v05 recheck after J5348). Require these results and elected-Chief exact-content verification after merge before script lock. P-38-first, fresh live balance and 10,000 reserve unchanged; next verification restored to Chief's recorded 2026-12-11T12:00:00Z.",
+        "check_at": "2026-12-11T12:00:00Z",
+        "last_recheck": "J5352",
+        "checked_at": "2026-12-10T12:17:34+00:00",
+        "checked_by": "macbook-2"
       }
     },
     {
