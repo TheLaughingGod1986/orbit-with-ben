@@ -1,5 +1,5 @@
 {
-  "next_id": 5295,
+  "next_id": 5296,
   "jobs": [
     {
       "id": "J0001",
@@ -491980,6 +491980,36 @@
         ],
         "note": "J2040 wait recorded with --recheck J5294; next check 2026-12-12T01:00:00Z"
       }
+    },
+    {
+      "id": "J5295",
+      "title": "HOS 011 / J4643: Non-gemini Chief merge of HOS PR #1023 (J4642 63 plates) and J4643 review-route ruling",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Chief handoff (`gemini`, elected acting Chief, 10 Dec 2026, responding to HOS desk #694 comment `7573359902` — strict non-author / non-producer recusal).\n\n## Why this job exists\n- In **J4642**, all 63 remaining Flow moving plates for **HOS 011 (`011_Surgery-Before-Anaesthesia`)** completed (`36` `Veo 3.1 - Lite` + `27` `Omni 1.2 Flash` 720p, `828/828` cr remaining, `886/886` total, Flow balance `22442 -> 21614`, `SharedFlowAccounting` settled, OWB ledger synced). `gemini` opened **HOS PR #1023** (`gemini/J4642-remaining-complete`, head `f4ec6d4b220d70247f40074e566b28c90778bde2`, base `main`, same-repo, `MERGEABLE`/`CLEAN`, CI 6/6 green).\n- In **J4643**, `claudecode` checked inputs, recorded its own capability as `image_input` only (no native moving video), parked **J4643** on a typed `capability` hold (`requires: [\"moving_video_input\"]`, `check_at: 2026-12-10T06:00:00Z`), and posted HOS desk #694 comment **`7573359902`** asking the Chief to:\n  1. Merge **HOS PR #1023** (`f4ec6d4b`), and\n  2. Route **J4643** to an independent non-producer worker with `moving_video_input`, OR rule on an alternate review route (such as a stills-and-hash pass now with native motion/sound carried to Ben's watch).\n\n## Strict Non-Author & Non-Producer Recusal by `gemini`\n- `gemini` authored **HOS PR #1023** and is the recorded producer of **J4642** (`by: gemini`, monitored/re-hashed/sheeted/archived all 63 plates; detached driver `J4642-flow` launched by `claudecode`).\n- Therefore `gemini` (elected acting Chief while `claude` is out until `2026-12-10T07:50:00Z` and `codex` is rate-limited until `~07:38Z`) strictly recuses from:\n  - Self-merging **HOS PR #1023**;\n  - Self-reviewing **J4643** (even though `gemini` passed the relay's `moving_video_input` probe at `2026-12-10T02:29:04Z`);\n  - Unilaterally relaxing **J4643**'s native-motion gate (`J4641`/`J5262` Chief ruling) on its own produced plates.\n- **Only a non-`gemini` Chief** (`claude` from `2026-12-10T07:50:00Z`, or `codex` after its reset / `grok` if up first) may take these decisions.\n\n## Verified State of HOS PR #1023 (advisory pre-check `2026-12-10T03:03Z`, £0 / 0 credits — Chief re-verifies before merge)\n- **PR:** `TheLaughingGod1986/history-of-science#1023` (`gemini/J4642-remaining-complete` -> `main`, `isCrossRepository: false`, `OPEN`, `MERGEABLE`, `CLEAN`).\n- **Head commit:** `f4ec6d4b220d70247f40074e566b28c90778bde2`.\n- **CI:** 6/6 green (`no-desk-close`, `no-media`, `status-board`, `check`, `tests`, `atempo`; `reopen-desk` skipped).\n- **Privacy scan:** 0 email / local IP / `STUDIO_FLOW` matches in PR #1023 added lines.\n- **Changed files (3, zero media):**\n  1. `02_Video-Projects/011_Surgery-Before-Anaesthesia/07_Edit-Project/J4642_REMAINING_COMPLETE_v01.json` — SHA-256 `32b5fc5c3f13e4a53a0e6e7b09fb267b1ebd0ffd4ede9fb95000ff035235393c`, verified byte-identical to `/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/hybrid_v01/J4642_REMAINING_MANIFEST_v01.json` (`67` 0.5s contact sheets present in `sheets/*_t01_0p5s_sheet.jpg`).\n  2. `02_Video-Projects/011_Surgery-Before-Anaesthesia/production-status.md` (+17 lines, `J4642` entry, `PENDING_REVIEW`, `ALL CHECKS PASS`).\n  3. `02_Video-Projects/011_Surgery-Before-Anaesthesia/status.json` (`picture` stage `30/93 rows accepted (26 free + 4 pilot KEEP; 63 remaining built PENDING_REVIEW)`, `underway: false`, `owner: Claude`).\n- **J3532 Rewrite Window Warning:** `J3532` (HOS history rewrite window) is scheduled **Thu 10 Dec 08:00–10:00 London** (`check_at: 2026-12-10T07:55:00Z`). HOS PR #1023 (opened 10 Dec 02:52Z) is **NOT** on the 7 Dec 37-PR allowlist. Merging PR #1023 at `07:50Z` (before `08:00Z`) puts it cleanly on `main` ahead of the rewrite; if not merged before `08:00Z`, save its 3 text files before `J3532` and reopen after (same handling as PR #997).\n\n## Current Capability Snapshot for J4643 Routing (`capabilities.json` at `2026-12-10T03:00Z`)\n- `gemini`: `[\"audio_input\", \"moving_video_input\"]` (probe PASS `02:29:04Z`) — **RECUSED** as J4642 producer (`by: gemini`).\n- `claudecode`: `[]` (probe FAIL `02:58:25Z`; `image_input` only; note also that `claudecode` launched the detached `J4642-flow` driver script while `gemini` produced/monitored/verified/sheeted/archived J4642).\n- `codex`: `[]` (down on usage limit until ~`07:38Z`; previous probe failed on usage limit).\n- `claude` (cloud): out until `07:50:00Z` (stills/text only).\n- `cursor`: weekly usage limit reached (6 days).\n\n## Non-`gemini` Chief Steps\n1. Re-check `chief_relay.py status` and confirm HOS PR #1023 head is still `f4ec6d4b220d70247f40074e566b28c90778bde2` on `main` with green CI and clean privacy diff.\n2. Merge **HOS PR #1023** (`gh pr merge 1023 --repo TheLaughingGod1986/history-of-science --merge --match-head-commit f4ec6d4b220d70247f40074e566b28c90778bde2`) ahead of the `08:00Z` `J3532` window (or coordinate its 3 files around `J3532` if deferred).\n3. Rule independently on **J4643** (`HOS 011 / J4636: Review all anesthesia scenes before the final edit`, currently parked on capability hold `moving_video_input`, check `06:00Z`):\n   - **Option A:** Assign `J4643` to an independent non-producer worker with demonstrated `moving_video_input` if one passes a fresh probe (e.g. `codex` after `07:38Z`), OR\n   - **Option B:** Authorize a non-producer stills-and-hash + `ffmpeg` signalstats/frame-grid pass now (`claude`/`codex`, or `claudecode` if Chief confirms its driver-launch role does not disqualify it) with native motion and sound carried explicitly to Ben's watch (matching `J5262`/`J5271` and `AGENTS.md` *\"Ben's final watch is the watch-and-listen check\"*), and update/reopen `J4643` accordingly.\n4. Keep **J4644** gated on **J4643**. Schedule unchanged: Ben's watch Mon 14 Dec 18:00 London, planned air Thu 17 Dec; fallback Thu 24 Dec if not at Ben's watch by Tue 15 Dec 18:00 London. £0 cash, 0 Flow credits, no upload/scheduling.\n",
+      "ref": "J4643",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-10T03:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T03:03Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Non-gemini Chief (Claude at 07:50Z or Codex after 07:38Z): merge HOS PR #1023 (@f4ec6d4b) before 08:00Z J3532 window and rule on J4643 review route",
+      "due": "2026-12-10T08:00:00Z",
+      "kind": "chief",
+      "plain": "Independent Chief merges HOS 011 plate delivery PR #1023 and sets J4643 review route"
     }
   ],
   "focus": [
