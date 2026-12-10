@@ -492870,9 +492870,14 @@
           "at": "2026-12-10T08:52Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-10T08:54Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: Mini push block installed in shared HOS checkout hooks (old-history push refused, tested dry run); MacBook rescue fix PR #1845; Mini fresh clone running"
         }
       ],
-      "remaining_action": "Check the guard log and live branches, then give each HOS writer a fresh copy",
+      "remaining_action": "Finish the Mini fresh HOS copy, then MacBook slots and cloud copies",
       "due": "2026-12-10T10:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -492881,7 +492886,7 @@
       "progress": {
         "step": 0,
         "of": 5,
-        "at": "2026-12-10T08:52Z",
+        "at": "2026-12-10T08:54Z",
         "by": "claudecode",
         "plan": [
           "Check guard log and live refs",
@@ -492889,8 +492894,12 @@
           "MacBook slots and cloud copies",
           "Evidence PR from new history",
           "Park for Chief"
-        ]
-      }
+        ],
+        "note": "Mini push block installed in shared HOS checkout hooks (old-history push refused, tested dry run); MacBook rescue fix PR"
+      },
+      "taskKeys": [
+        "HOS:000"
+      ]
     },
     {
       "id": "J5306",
