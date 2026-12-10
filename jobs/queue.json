@@ -498673,6 +498673,11 @@
           "at": "2026-12-10T18:00Z",
           "by": "relay",
           "what": "condition verification queued: J5395"
+        },
+        {
+          "at": "2026-12-10T18:14Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-10T20:00:00Z"
         }
       ],
       "remaining_action": "Await the bounded Cherbourg label correction and Chief acceptance",
@@ -498698,10 +498703,12 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "J5385 independent review accepted with residual label FIX. Await J5388 neutral SC 191331 records correction, unchanged narration and exact-head evidence, then Chief acceptance of writer deliverable. Keep PRs 428/430 unmerged and script unlocked; all other holds unchanged.",
-        "check_at": "2026-12-10T19:00:18+00:00",
-        "recheck_task": "J5395"
+        "type": "input",
+        "condition": "NOT MET (J5395, 18:1xZ): J5385 independent review accepted with residual label FIX (Chief ruling OWB PR #1864 head dd7cc6c029 still OPEN/unmerged; J5385 blocked). J5388 DONE: neutral SC 191331 label, unchanged narration (dbeed997, 52/52) and exact-head evidence on WW2 PR #432 head 73bfba4 (OPEN). UNMET: Chief acceptance of the J5388 writer deliverable (no ruling in J5388/J5364 history, PR #432 unreviewed). PRs 428/430 still unmerged, script unlocked; all other holds unchanged.",
+        "check_at": "2026-12-10T20:00:00Z",
+        "last_recheck": "J5395",
+        "checked_at": "2026-12-10T18:14:10+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
