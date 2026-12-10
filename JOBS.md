@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5334 | mini | open (after J5333) | – | – | 022 script · review · WW2 022 Yamato: independent v04 recheck and lock recommendation |  |
 | J5335 | mini | open | – | – | review · Verify condition for J5317 |  |
 | J5336 | mini | open | – | – | review · Verify condition for J4643 |  |
-| J5337 | any | open | – | – | review · Verify condition for J5202 |  |
+| J5337 | mini | open | – | – | review · Verify condition for J5202 |  |
 
 Recently finished:
 
