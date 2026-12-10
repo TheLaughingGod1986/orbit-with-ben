@@ -498412,15 +498412,20 @@
           "at": "2026-12-10T14:21Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Created clean worktree from d513d241c4bd; inspected CLAIMS_CHECK_v06 F1/F2, SOURCES.md, ARCHIVE_PROVENANCE.md, PACKAGING.md, SCRIPT.md, status.json; confirmed active defects are in SOURCES.md R1, R3, A18 and active references in status.json"
+        },
+        {
+          "at": "2026-12-10T14:23Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Directly fetched NavWeaps Type 94 (HTTP 200: APC Type 1 = 81.0 in / 206 cm vs Type 91 = 76.9 in / 195.35 cm; footnote 2a marks 3,219 vs 3,215 lb split as author deduction) & Mark 7 (HTTP 200: AP Mark 8 = 72.0 in / 182.9 cm); fetched corrected NHHC Wayback h-044-3.html (HTTP 200, H-044-3 Death of Battleship Yamato, Cox Apr 2020), tested canonical h-044-3.html with strict TLS (SSLCertVerificationError, no HTTP status) and old typo archive h-gram-044-3.html (HTTP 404)"
         }
       ],
-      "remaining_action": "Fetch and directly verify NavWeaps Type 1 AP / AP Mark 8 tables and corrected NHHC h-044-3.html URLs",
+      "remaining_action": "Edit active records (SOURCES.md, ARCHIVE_PROVENANCE.md, status.json) and write J5366 correction receipt",
       "kind": "facts",
       "plain": "Correct the Yamato shell dimensions and source links",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-10T14:21Z",
+        "at": "2026-12-10T14:23Z",
         "by": "gemini",
         "plan": [
           "Inspect review head and defects",
@@ -498429,7 +498434,7 @@
           "Verify hashes, refs, and privacy",
           "Push branch, open PR, and report"
         ],
-        "note": "Created clean worktree from d513d241c4bd; inspected CLAIMS_CHECK_v06 F1/F2, SOURCES.md, ARCHIVE_PROVENANCE.md, PACKAGING"
+        "note": "Directly fetched NavWeaps Type 94 (HTTP 200: APC Type 1 = 81.0 in / 206 cm vs Type 91 = 76.9 in / 195.35 cm; footnote 2a"
       },
       "taskKeys": [
         "WW2:022"
