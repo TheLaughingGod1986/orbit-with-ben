@@ -495650,9 +495650,14 @@
           "at": "2026-12-10T11:41Z",
           "by": "gemini",
           "what": "step 2 of 6 done: Mechanical audit complete: 35/35 exact SCRIPT/NARRATION parity; NARRATION_v04 sha256 9cc8d266..., 1,272 words, 7,958 chars (7,982 UTF-8 bytes <=21,000); Ch2 armour=101w (1w over 100 + figure run); Ch5=245w excl P35 / 271w incl P35 (<=384w); picture plan 83.1% archive, max hold 11.72s, min gap 65.86s, 0s first-min CODE; flagged 3-CODE consecutive stack in P10, CODE_12A text-only date card, PBM Mariner on TF 58 losses beat, and stale v03 metadata in status.json/ARCHIVE_PROVENANCE/PACKAGING."
+        },
+        {
+          "at": "2026-12-10T11:45Z",
+          "by": "gemini",
+          "what": "step 4 of 6 done: Direct source verification complete against NHHC H-Gram 044-3 (Wayback), CombinedFleet yamato.htm, NavWeaps 18-in & Dahlgren tech-040, Budge Yamato_class, HyperWar 1944/1945, and live YouTube autocomplete. N14 (Samar) and N15 (26-in turret face/deck) PASS directly. Verdict: FIX / DO NOT LOCK YET (pre-merge evidence): hard blockers are missing Rule-2 question-level monthly volume (needs signed-in vidIQ) and PR #409 unmerged, plus bounded fixes on P10 (101w + X18 162-triple AA conflict + spec run), P25 (X14 14:30 vs 14:23), P30 (figure run), visual cues (CODE_12A text-only card, P18/P27 photo swap, P09 12s hold margin), and stale v03 metadata."
         }
       ],
-      "remaining_action": "Directly verifying all changed and retained historical claims against primary/authoritative sources (H-Gram 044-3, NavWeaps, CombinedFleet, NHHC)",
+      "remaining_action": "Writing STRANGER_READ_v04.md and CLAIMS_CHECK_v04.md in a clean worktree branched from exact PR #409 head ba7514cddb",
       "due": "2026-12-11T12:00:00Z",
       "kind": "review",
       "plain": "Independently check the repaired Yamato story and its sources",
@@ -495665,9 +495670,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 6,
-        "at": "2026-12-10T11:41Z",
+        "at": "2026-12-10T11:45Z",
         "by": "gemini",
         "plan": [
           "Verify author history and blind stranger read of v04",
@@ -495677,7 +495682,7 @@
           "Write STRANGER_READ_v04 and CLAIMS_CHECK_v04 on clean worktree",
           "Open PR and submit pre-merge lock recommendation for Chief"
         ],
-        "note": "Mechanical audit complete: 35/35 exact SCRIPT/NARRATION parity; NARRATION_v04 sha256 9cc8d266..., 1,272 words, 7,958 cha"
+        "note": "Direct source verification complete against NHHC H-Gram 044-3 (Wayback), CombinedFleet yamato.htm, NavWeaps 18-in & Dahl"
       },
       "taskKeys": [
         "WW2:022"
