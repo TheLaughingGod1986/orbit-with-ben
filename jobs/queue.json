@@ -494228,13 +494228,13 @@
       "stage": "picture",
       "after": "J5245",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-10T11:07Z",
-      "eta": "2026-12-10T13:07Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-10T09:38Z",
-      "result": "",
+      "result": "Completed archive inspection and provisional measured-take plan in WW2 PR #402, head b5ddb81. All 32 originals inspected and source-hash matched; 103 NAS files SHA-256 verified; #20 wrong source image rejected, #12 replaced for resolution; #64 camera nose confirmed. 30 full-bleed crop recipes reviewed; 160 segments, archive 64.5%, max hold 12s, minimum same-ID gap 66.67s, V59 9.97+9.97s. Parse/privacy checks clean. J5338 owns independent picture review; J5324 and Chief VO acceptance still gate timing lock and assembly. No spend or live changes.",
       "history": [
         {
           "at": "2026-12-10T09:38Z",
@@ -494295,6 +494295,11 @@
           "at": "2026-12-10T11:19Z",
           "by": "codex",
           "what": "step 4 of 4 done: Finished and pushed clean worktree branch j5316-p38-harvest, head b5ddb81, WW2 PR #402 ready for review. 14-file parse/privacy checks pass; J5338 queued for non-producer picture review. Assembly remains gated by J5338 and J5324/Chief VO acceptance."
+        },
+        {
+          "at": "2026-12-10T11:20Z",
+          "by": "codex",
+          "what": "done: Completed archive inspection and provisional measured-take plan in WW2 PR #402, head b5ddb81. All 32 originals inspected and source-hash matched; 103 NAS files SHA-256 verified; #20 wrong source image rejected, #12 replaced for resolution; #64 camera nose confirmed. 30 full-bleed crop recipes reviewed; 160 segments, archive 64.5%, max hold 12s, minimum same-ID gap 66.67s, V59 9.97+9.97s. Parse/privacy checks clean. J5338 owns independent picture review; J5324 and Chief VO acceptance still gate timing lock and assembly. No spend or live changes."
         }
       ],
       "remaining_action": "Completed archive inspection and picture plan; review continues in the follow-up job",
@@ -494315,7 +494320,8 @@
       },
       "taskKeys": [
         "WW2:019"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/402"
     },
     {
       "id": "J5317",
