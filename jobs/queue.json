@@ -498622,9 +498622,14 @@
           "at": "2026-12-10T17:14Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-10T20:00:00Z"
+        },
+        {
+          "at": "2026-12-10T17:43Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-10T20:00:00Z"
         }
       ],
-      "remaining_action": "Await corrected script, independent verification and Chief acceptance",
+      "remaining_action": "Await the bounded Cherbourg label correction and Chief acceptance",
       "kind": "script",
       "plain": "Match three Atlantic Wall pictures to the narration and apply the finished fact check",
       "rerouted_from": {
@@ -498648,7 +498653,7 @@
       },
       "hold": {
         "type": "dependency",
-        "condition": "J5378 Chief FIX accepted. J5384 must deliver corrected v06, J5385 must independently verify its exact head, then Chief must accept. Keep PR 428 unmerged and script unlocked.",
+        "condition": "J5385 independent review accepted with residual label FIX. Await J5388 neutral SC 191331 records correction, unchanged narration and exact-head evidence, then Chief acceptance of writer deliverable. Keep PRs 428/430 unmerged and script unlocked; all other holds unchanged.",
         "check_at": "2026-12-10T20:00:00Z"
       }
     },
