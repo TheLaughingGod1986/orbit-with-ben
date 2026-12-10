@@ -500030,6 +500030,11 @@
           "at": "2026-12-10T17:26Z",
           "by": "relay",
           "what": "condition verification queued: J5386"
+        },
+        {
+          "at": "2026-12-10T17:30Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-10T23:30:00Z"
         }
       ],
       "remaining_action": "Retry the approved review-record merge after GitHub recovers and verify it completed",
@@ -500061,9 +500066,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "GitHub accepts merging PR1863 at reviewed head 60f162619224efb4ddf414ec317d8a36ea5e2a7b and read-back shows MERGED. Two API merge attempts failed; last read OPEN/MERGEABLE. Approved for merge only, fresh Chief authority/head/check read required. Parent J5364 remains held independently.",
-        "check_at": "2026-12-10T18:26:47+00:00",
-        "recheck_task": "J5386"
+        "condition": "MET (J5386, 17:3xZ): gh pr view 1863 reads state MERGED at 2026-12-10T17:06:13Z, headRefOid 60f162619224efb4ddf414ec317d8a36ea5e2a7b (the reviewed head), merge commit 9b223b16, and 60f16261 is an ancestor of origin/main. Codex 17:06Z merge attempt did land despite the error. Nothing left to push or merge. Chief: close with jobs.py reopen J5383 then done J5383 (or done directly). Parent J5364 stays held on its own J5384/J5385 dependency.",
+        "check_at": "2026-12-10T23:30:00Z",
+        "last_recheck": "J5386",
+        "checked_at": "2026-12-10T17:30:10+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
