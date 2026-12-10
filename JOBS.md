@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5380 | mini | blocked | claudecode | – | review · Field Order History: did Mosquito and Stuka kickstart growth? If not, strategy review for Ben |  |
 | J5381 | mini | open | – | – | review · Verify condition for J5296 |  |
 | J5382 | mini | open | – | – | review · Verify condition for J5364 |  |
-| J5383 | mini | claimed | claudecode | 2026-12-10T17:19Z | for claudecode · assembly · Publish J5364 via Claude Code after privacy review (60f1626192) |  |
+| J5383 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5364 via Claude Code after privacy review (60f1626192) |  |
 
 Recently finished:
 
