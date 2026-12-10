@@ -93,9 +93,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5296 | mini | blocked | gemini | – | HOS:008 picture · assembly · J4983 follow-up: register 18 HOS main scripts in REGISTRY.json and stage Round-2 stale-worktree cleanup manifest | J4983 |
 | J5301 | mini | open (after J4944) | – | – | 034 edit · assembly · J4944 follow-up: reconcile authorized Short duration with terminal-loop validation |  |
 | J5302 | mini | open (after J5301) | – | – | 034 edit · assembly · J4944 FIX: repair replacement Pluto Short loop and teaching timing |  |
-| J5304 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J4944 via Claude Code after privacy review (538c575aa1) |  |
 | J5305 | mini | blocked | claudecode | – | for claudecode · assembly · J3532 continuation: refresh and isolate HOS writers, publish rewrite receipts | J3532 |
-| J5313 | cloud | open | – | – | assembly · J5305 continuation: verify fresh cloud HOS writer sessions | J5305 |
 | J5314 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5315 | mini | claimed | gemini | 2026-12-10T11:43Z | 019 vo · vo · WW2 019 P-38: generate locked v04b narration and verify timing |  |
 | J5316 | mini | open (after J5245) | – | – | 019 picture · assembly · WW2 019 P-38: archive harvest, visual inspection and picture plan |  |
@@ -109,6 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 Recently finished:
 
+- J5313 done: J5305 continuation: verify fresh cloud HOS writer sessions (Cloud receipt posted on HOS desk: https://github.com/TheLaughingGod1986/history-of-science/issues/694#issuecomment-7582000659. One cloud session (the Chief sweep session) had a HOS clone: old copy clean, 0 unpushed commits, push disabled and set aside privately; fresh clone head 170afffd, only root b7ea5cfd, 0 of 873 refs reach old root 253a41e9; identity non-personal; check_all 011 PASS except contract tests and package-lint, which could not run (no node modules in the fresh clone). Next cloud session: fresh clone and identity check before its first HOS write.)
 - J5312 done: J5305 continuation: refresh both MacBook HOS writer slots (Both MacBook HOS slots refreshed from rewritten history; old copies and one linked worktree quarantined privately with publication disabled. Both check_all.sh runs and unrelated-history guard regressions pass. Updated runners restarted under pause and exited. Receipts for J5305: OWB PR1846 (open, not merged). All six active checkouts clean on main. HOS holds J4643/J5202/J5296, J3532 and J5305 unchanged; Chief verification still required.)
 - J5311 done: J5305 continuation: activate and isolate the fresh Mini HOS checkout (Mini shared HOS checkout activated on fresh git 09:10Z (head 170afffd, only new root, 0/3722 old mapped commits); old .git, worktrees, 28 stashes, untracked media preserved privately with matching checksums; stricter new-root pre-push guard proven (new main allowed, old refused); check_all 10/10 PASS 09:11:38Z; HOS desk + Cursor HOS worker stopped 09:09 and restarted 09:12; mini_repair has PR1845. Receipts ~/_desk/J3532/J5311/J5311_RECEIPT_{PUBLIC,PRIVATE}.json for J5305; no hold lifted.)
 - J5310 done: Verify condition for J4536 (done)
@@ -116,6 +115,5 @@ Recently finished:
 - J5308 done: Verify condition for J5202 (done)
 - J5307 done: J3532 FIX: sanitize personal identity reintroduced by PR1024 carry commit (Sanitized HOS carry: claudecode/J3532-carry-pr997 = 73547f64a04779d3199c90ac9976c0d36df508d5 (was 17e22117, old commit kept privately in MiniWork j3532-backup-20261210/carry-pr997-old-17e22117.git). Same tree 0007010e and parent 170afffd; REVIEW.md b5782ad8.., VIDEO_PASS.json 80b593fe.. unchanged. One leased push at 09:00:06Z; fresh full fetch + scan at 09:00:53Z: 0 matches, 0 ref-name hits; main 170afffd unchanged; PR1024 OPEN at 73547f64, PR180 OPEN. Repo-local role identity set on Mini shared HOS checkout, carry wt, verify2 and j5305-hos-fresh (global email still personal). For Chief: J5202 hold still names 17e22117; please update it to 73547f64 (a worker can't edit that hold). J5305 is notified via #1775 comment 7580782783: carry repair proven clean. Evidence: ~/_desk/J3532/J5307_RESULT.md, SANITIZE_RESULT.json, J5307_VERIFY.json.)
 - J5306 done: Verify condition for J4643 (done)
+- J5304 done: Publish J4944 via Claude Code after privacy review (538c575aa1) (Chief (claude, 10 Dec 10:10Z): merged OWB PR #1844 (J4944 review records, head 538c575a) after the privacy review; no CI runs for jobs/reviews-only changes.)
 - J5303 done: Verify condition for J4944 (done)
-- J5300 done: Verify condition for J4931 (done)
-- J5299 done: Verify condition for J3532 (J3532 condition MET for the 10 Dec 08:00-10:00 London window (all 4 parts); recorded on J3532 via wait --recheck; Chief to reopen J3532)
