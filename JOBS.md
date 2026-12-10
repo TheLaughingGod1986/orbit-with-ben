@@ -74,7 +74,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5075 | mini | blocked | gemini | – | 004 upload · studio · FOH 004: 7-day post-retitle impressions read for 54sAav3iMQw ('WW2 Submarine Torpedoes') | J5071 |
 | J5080 | mini | open (after J5075) | – | – | 004 thumbs · studio · FOH 004: deploy Chief-PASSed challenger E '12 HITS' on 54sAav3iMQw after J5075 post-retitle read |  |
 | J5091 | mini | blocked | gemini | – | 018 upload · studio · Ju 87 Stuka (YR4Hbvg5-iw) launch check and pinned source question |  |
-| J5092 | mini | open (after J5091) | – | – | 018 upload · studio · Field Order History analytics read YR4Hbvg5-iw 48h |  |
+| J5092 | mini | blocked | – | – | 018 upload · studio · Field Order History analytics read YR4Hbvg5-iw 48h |  |
 | J5093 | mini | open (after J5092) | – | – | 018 upload · review · Field Order History rules review YR4Hbvg5-iw 48h |  |
 | J5202 | any | blocked | gemini | – | HOS:013 picture · chief · HOS 013 row 63: independent Chief review, merge J5201 VIDEO_PASS (HOS PR #997), rule KEEP on take 8 & OWB PR #1810 cleanup (£0) | J5201 |
 | J5220 | mini | blocked | claudecode | – | studio · OWB J01 (ileYnHpLLCU): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5218 Option A step 2) | J5218 |
