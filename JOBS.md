@@ -102,6 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5328 | mini | open (after J5292) | – | – | 020 script · for claudecode · facts · WW2 020 Bletchley Park: independent non-writer claims recheck of script v02 (CLAIMS_CHECK_v02.md) |  |
 | J5329 | mini | open (after J5292) | – | – | 020 script · for codex · review · WW2 020 Bletchley Park: fresh independent Rule-6 stranger read of script v02 (VIEWER_TEST_v02.md) |  |
 | J5330 | mini | open | – | – | 021 sources · for claudecode · facts · WW2 021: repair claims audit and resolve unsupported v02 facts |  |
+| J5331 | mini | open (after J5330) | – | – | 021 script · script · WW2 021: revise Atlantic Wall script after the corrected claims audit |  |
 
 Recently finished:
 
