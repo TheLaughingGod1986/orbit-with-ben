@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5397 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (7d): "How Isaac Newton Proved Gravity Using the Moon" (wiyfRnsTfTY) |  |
 | J5398 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (48h): "Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) |  |
 | J5404 | mini | claimed | codex | 2026-12-10T21:03Z | review · Verify condition for J3582 |  |
-| J5405 | mini | open | – | – | review · Verify condition for J3583 |  |
+| J5405 | mini | claimed | macbook | 2026-12-10T21:05Z | review · Verify condition for J3583 |  |
 | J5406 | mini | open | – | – | review · Verify condition for J3584 |  |
 | J5407 | mini | open | – | – | review · Verify condition for J3585 |  |
 | J5409 | mini | open | – | – | review · Verify condition for J5385 |  |
