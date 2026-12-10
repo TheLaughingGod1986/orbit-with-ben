@@ -466631,20 +466631,32 @@
           "at": "2026-12-10T01:03Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T01:06Z",
+          "by": "claudecode",
+          "what": "step 3 of 6 done: 01:04Z 10 Dec: relaunched run_sweep.py in tmux J4983-sweep (log ~/_desk/logs/J4983-sweep.log, exit ~/_desk/logs/J4983-sweep.done); [34/37] j3810 was already moved; now on [35/37]"
         }
       ],
-      "remaining_action": "Run the last 4 folders ([34/37]-[37/37]) in the 10 Dec 01:00-06:00 UTC window, then the read-only inventory rerun",
+      "remaining_action": "Copy the last three old work folders to the NAS overnight, check them, then recount what is left",
       "plain": "Move old copies of HOS Flow scripts to the NAS overnight so the safety check can pass",
       "taskKeys": [
         "HOS:008"
       ],
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-10T01:03Z",
+        "step": 3,
+        "of": 6,
+        "at": "2026-12-10T01:06Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check roots and prechecks",
+          "First night moves",
+          "Second night moves",
+          "Last folders moved",
+          "Read-only inventory rerun",
+          "Report and close"
+        ],
+        "note": "01:04Z 10 Dec: relaunched run_sweep.py in tmux J4983-sweep (log ~/_desk/logs/J4983-sweep.log, exit ~/_desk/logs/J4983-sw"
       }
     },
     {
