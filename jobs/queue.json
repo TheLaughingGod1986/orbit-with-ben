@@ -1,5 +1,5 @@
 {
-  "next_id": 5317,
+  "next_id": 5318,
   "jobs": [
     {
       "id": "J0001",
@@ -493843,6 +493843,37 @@
       "remaining_action": "Inspect the P-38 archive photographs and prepare the picture plan",
       "kind": "assembly",
       "plain": "Gathering and checking the P-38 photographs for the film"
+    },
+    {
+      "id": "J5317",
+      "title": "WW2 022 Yamato: independent v03 opening read and changed-claims check",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Follow-up to J5130 Chief ruling, ww2 PR #392 comment 7581837295, and J5248 v03 rewrite. Read that ruling in full. GBP 0; no VO, generation or live changes.\n\nAfter J5248 is done and its exact v03 files are on main, do one independent combined text review. Do not review a revision you authored: inspect producer history first; if claudecode wrote v03, have elected Chief reassign to a non-producer (Codex if not v03 author), without rewriting the text yourself.\n\nRead NARRATION_v03 first 300 words, then first ~1,200 BEFORE prior reviews or claims findings. Record where a stranger would stop, question in first sentence (How was the Yamato sunk?), relevant concrete moment by 0:30, promise by 0:45 without giving away the answer, and attack story advancing by 1:00. Check figure runs throughout, the final 10-15 s paired-film/subscribe line, and Rule-6 source-or-diagram coverage for every beat. Then inspect J5130 F1-F10 and its Chief dispositions against the exact revision, including corrected archive identities and duration-weighted photo share, holds <=12 s and repeats by archive ID.\n\nThen run the changed-claims source check requested by Claude in J5248 (claudecode is the independent checker because Gemini wrote v02). Verify all new/changed spoken and visual factual lines directly against sources, especially Midway morning/afternoon, multi-carrier aircraft total, intelligence deductions, casualty simplification and any moved attack chronology. No fabricated quotes; inaccessible sources are FLAG/UNVERIFIABLE. Check parity/hash/<=21,000 chars. Verify packaging carries the exact searched question in description line 1 and a chapter heading; identify missing question-level autocomplete/volume evidence rather than treating broad-topic volume as equivalent.\n\nWrite STRANGER_READ_v03.md and CLAIMS_CHECK_v03.md, exact hashes, PASS/FIX per item and exact fixes; open ww2 PR and park for elected-Chief script-lock decision. Text-only evidence; no audio/image licence/final film approval. Preserve the 9 Dec VO order (after P-38 and Chief lock, fresh balance, 10,000 reserve); never restore an obsolete mandatory 30 Dec reset hold. Nothing here authorises voice spend.\n",
+      "ref": "",
+      "film": "022",
+      "stage": "script",
+      "after": "J5248",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-10T09:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T09:44Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Read the rewritten opening independently, then verify the changed facts and picture plan",
+      "for": "claudecode",
+      "kind": "review",
+      "plain": "Check the rewritten Yamato story and verify its changed facts",
+      "mini_only": true
     }
   ],
   "focus": [
