@@ -494810,9 +494810,14 @@
           "at": "2026-12-10T10:58Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T10:59Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J5324; reading WW2 rules, thread, PR #396 audit files, and verifying NAS masters."
         }
       ],
-      "remaining_action": "Listen to full p38_vo_v01 (21:36.28), check 62 Scribe diffs (esp. Gilke and P65 to) and 6 chapter joins, then park for Chief VO PASS",
+      "remaining_action": "Verify NAS SHA-256 hashes and load PR #396 audit files",
       "kind": "qa",
       "required_capabilities": [
         "audio_input"
@@ -494828,12 +494833,21 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-10T10:58Z",
+        "of": 5,
+        "at": "2026-12-10T10:59Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify NAS hashes and load PR 396 audit",
+          "Probe audio_input and split full-track listening segments",
+          "Listen to full narration 0:00-21:36.28 and joins",
+          "Resolve all 62 Scribe diffs and proper names",
+          "Commit listening review PR, park for Chief, report"
+        ],
+        "note": "Claimed J5324; reading WW2 rules, thread, PR #396 audit files, and verifying NAS masters."
+      },
+      "taskKeys": [
+        "WW2:019"
+      ]
     },
     {
       "id": "J5325",
