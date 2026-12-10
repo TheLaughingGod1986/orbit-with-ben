@@ -494280,15 +494280,20 @@
           "at": "2026-12-10T11:11Z",
           "by": "codex",
           "what": "step 1 of 4 done: Recovered previous handoff and all three missing originals; inspected all 32 stills. #20 is a wrong-image download and requires repair. J5315 take exists; approval is pending J5324."
+        },
+        {
+          "at": "2026-12-10T11:13Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: All 32 originals inspected and source hashes matched; #20 source itself is wrong, #12 unsuitable for dense factory detail. Bounded replacements selected. Provisional actual-take allocation is 64.5% archive, #22 repeat gap 66.67 s, with two hold repairs needed."
         }
       ],
-      "remaining_action": "Repair the wrong image and record the visual inspection",
+      "remaining_action": "Repair two overlong picture beats and verify the shared-store checksums",
       "kind": "assembly",
       "plain": "Gathering and checking the P-38 photographs for the film",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-10T11:11Z",
+        "at": "2026-12-10T11:13Z",
         "by": "codex",
         "plan": [
           "Read locked inputs",
@@ -494296,7 +494301,7 @@
           "Build picture plan",
           "Commit and report"
         ],
-        "note": "Recovered previous handoff and all three missing originals; inspected all 32 stills. #20 is a wrong-image download and r"
+        "note": "All 32 originals inspected and source hashes matched; #20 source itself is wrong, #12 unsuitable for dense factory detai"
       },
       "taskKeys": [
         "WW2:019"
