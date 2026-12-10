@@ -101,7 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5305 | mini | claimed | claudecode | 2026-12-10T10:52Z | for claudecode · assembly · J3532 continuation: refresh and isolate HOS writers, publish rewrite receipts | J3532 |
 | J5306 | mini | open | – | – | review · Verify condition for J4643 |  |
 | J5307 | mini | open | – | – | for claudecode · assembly · J3532 FIX: sanitize personal identity reintroduced by PR1024 carry commit | J3532 |
-| J5308 | any | open | – | – | review · Verify condition for J5202 |  |
+| J5308 | mini | open | – | – | review · Verify condition for J5202 |  |
 
 Recently finished:
 
