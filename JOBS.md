@@ -101,10 +101,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5359 | mini | blocked | codex | – | 021 sources · for codex · review · `gpt-6-astra` · WW2 021 Atlantic Wall: independent v04 changed-line, all-label and packaging check | J5354; WW2 PR #420 (1e5b589) |
 | J5360 | any | blocked | codex | – | 021 script · for codex · review · WW2 021 Atlantic Wall: fresh v04 stranger read | J5354; WW2 PR #420 (1e5b589) |
 | J5364 | mini | open (after J5359) | – | – | 021 script · script · WW2 021 Atlantic Wall: repair three picture mismatches after v04 claims check | J5360 Chief FIX; WW2 PR #422 |
-| J5377 | mini | claimed | claudecode | 2026-12-10T18:23Z | review · Verify condition for J3532 |  |
 
 Recently finished:
 
+- J5377 done: Verify condition for J3532 (done)
 - J5376 done: Verify condition for J5305 (done)
 - J5375 done: Verify condition for J4536 (J4536 re-verified SUPERSEDED: Meta post meta:2961724417539439 live in ledger since 4 Dec; codex/J4536-fb-hold local only, do not publish; Chief to close J4536 (exact command in its hold))
 - J5374 done: Publish J5359 via Claude Code after privacy review (ae3fa9b43e) (Chief publication review complete: upheld existing J5359 routing ruling, full diff and trusted thread read; 13 privacy tests pass, diff whitespace clean. PR1861 exact head ae3fa9b43e5906850647e0db91a409dff8b6d7a5 merged to main as 054a335b9c7c1f192131b441ca6e514000105a40 at 15:43:31Z. GitHub merge CLEAN, no CI checks emitted for this head. Follow-up recorded: J5359 reopened now pinned to codex gpt-6-astra for original independent check, excluding writers claudecode and Gemini. No external wait, claims PASS, script lock, spend or live action; film gates preserved.)
@@ -114,4 +114,3 @@ Recently finished:
 - J5370 done: Verify condition for J5202 (done)
 - J5369 done: Verify condition for J4643 (done)
 - J5368 done: Verify condition for J3532 (done)
-- J5367 done: WW2 022 Yamato: verify source corrections and integration (Completed non-producer F1/F2 correction review and acting-Chief integration: WW2 PR 425 merged e9f098f, all 36 files match exact reviewed 720f9c2; review/status PR 426 merged d6e156c, all 4 files match 218ac03. Fresh source receipts, unchanged narration/script hashes, prior-review disclosure and full-diff privacy/check evidence in 01_Script/REVIEW_J5367.md and evidence_J5367. No script lock: J5349 OPEN with no exact-question monthly demand result. J5334 remains blocked with 2026-12-11T12:00:00Z verification; hold refresh guard-refused, no override, current dependencies recorded in merged status/report. J5351 done. Thread report 7589633879. No spend, VO or live change; P-38-first, fresh balance and 10000 reserve preserved.)
