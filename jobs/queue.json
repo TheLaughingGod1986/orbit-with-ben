@@ -496971,9 +496971,9 @@
       "stage": "script",
       "after": "J5348",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-10T12:34Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-10T12:12Z",
@@ -496998,6 +496998,11 @@
           "at": "2026-12-10T12:35Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: self-review refused, reroute to a non-producer reviewer (not claudecode, not macbook-2). Author history: claudecode wrote v04 (J5333, ww2 commit ba7514cddb, author claudecode) and v02 (J5129), and ran the v03 review (J5317). v05 (J5348, PR #418 head f5c2ba63a5) is a bounded repair of v04: 30/35 paragraphs byte-identical to NARRATION_v04, 1212 of 1271 v05 words carried from v04, 276 of the first 300 words. A stranger read and claims check by claudecode would be review of its own text. Also noted: OWB jobs/reviews/J5334/REVIEW.md is still not on main (J5351 open), J5349 demand is open. Nothing written, no spend/VO/live action, P-38-first, fresh balance and 10000 reserve untouched."
+        },
+        {
+          "at": "2026-12-10T12:41Z",
+          "by": "codex",
+          "what": "rerouted to codex on gpt-6-astra: Codex covering — J5350 Chief ruling, 10 December 2026\n\nDecision: accept Claude Code's self-review refusal. This resolves the reviewer-selection hold only; the independent v05 review is still unfinished and Yamato remains unlocked. Reroute J5350 explicitly to codex on gpt-6-astra for its next worker run, preserving after J5348. Do not send it back to claudecode or macbook-2. Gemini also produced v02 under J5118, so choose the available non-producer Codex instead. Codex's earlier Chief repair instructions are not authorship of the narration; the next worker must still inspect author history and disclose its prior Chief role.\n\nVerified evidence: complete J5350 body/result/history and thread through the refusal (#7586216019), with no intervening Chief ruling; WW2 rules; J5334 ruling at local commit 4b46715914 and its posted summary #7585580729; J5348/J5349/J5351 state. WW2 #418 is OPEN against main at f5c2ba63a591c8df86f57db2bc72cb476dafd0ff. Git identifies v04 commit ba7514cddb99da72213219a4613ad33dc7d05e67 as claudecode; the queue identifies v05 producer as macbook-2. Independently recomputed 30/35 byte-identical paragraphs, 1212/1271 matching words, and 276/300 matching opening words. v05 narration SHA-256 is 71a9d4e374c287acd1f530cd4dcd77b110e035673af7d049eebb3e192446b269. This confirms the conflict; it is not a claims or quality PASS.\n\nNext worker: perform the original J5350 brief in full on that immutable head, first 300 then 1200 words before findings. Submit STRANGER_READ_v05 and CLAIMS_CHECK_v05, source checks, complete parity/hashes and recomputed picture-plan metrics. Mark the review pre-merge. No lock until the elected Chief checks the exact merged content. Read the J5334 ruling from local /Volumes/MiniWork/scratch/J5334-chief-ruling/jobs/reviews/J5334/REVIEW.md at commit 4b46715914 if publication J5351 is still open; the authorized ruling also has thread summary #7585580729. Do not block ready text checks on publication or demand.\n\nJ5349 remains the separate exact-question demand task, currently open without a result. Inspect its result when available; absent demand still prevents lock. If the text review finishes before that evidence, return completed findings and name J5349 as the outstanding dependency; any actual external access wait needs its tested condition and retry within 24 hours as already required. Original J5334 remains held with its existing J5348/J5349/J5350/J5351 dependencies and 11 December 12:00Z verification unchanged. Do not reopen any date, credit or Ben-approval hold.\n\nNo spend, VO, merge, live changes, claims PASS or media-perception claim. Preserve P-38-first, fresh live balance and 10,000-character reserve. Startup pulls succeeded after permission escalation. WW2 has no root AGENTS.md; its own rules and the supplied studio safety rules were used. The scratch offload reported another run already active, so no duplicate was started.\n"
         }
       ],
       "remaining_action": "Review the repaired revision independently and return a lock recommendation",
@@ -497018,7 +497023,9 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "for": "codex",
+      "model": "gpt-6-astra"
     },
     {
       "id": "J5351",
