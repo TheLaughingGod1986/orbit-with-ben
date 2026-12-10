@@ -496547,9 +496547,14 @@
           "at": "2026-12-10T12:02Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T12:03Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for the Chief's score decision on Ghost Army; narrate only if it reaches 6/6",
+      "remaining_action": "Re-check Ghost Army lane and audience gate",
       "kind": "review",
       "recheck_of": "J3537",
       "mini_only": true,
@@ -496566,11 +496571,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-10T12:02Z",
+        "at": "2026-12-10T12:03Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read hold + score",
+          "Lane + audience re-check",
+          "Record recheck and report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:013"
+      ]
     }
   ],
   "focus": [
