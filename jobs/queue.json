@@ -496754,9 +496754,14 @@
           "at": "2026-12-10T12:44Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T12:45Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Await J5323 Chief review, J5288 consolidated v03 revision, and independent v03 claims recheck before script lock",
+      "remaining_action": "Inspect J5322, J5323, J5288, and WW2 PRs",
       "kind": "review",
       "recheck_of": "J5322",
       "mini_only": true,
@@ -496773,11 +496778,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-10T12:44Z",
+        "at": "2026-12-10T12:45Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J5322, J5323, J5288, and WW2 PRs #401/#405/#406",
+          "Verify all three waiting conditions and original gates",
+          "Update J5322 wait or reopen and finish J5346"
+        ]
+      },
+      "taskKeys": [
+        "WW2:023"
+      ]
     },
     {
       "id": "J5347",
