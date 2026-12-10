@@ -492080,13 +492080,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 90,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-10T03:26Z",
-      "eta": "2026-12-10T04:56Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-10T03:25Z",
-      "result": "",
+      "result": "Waiting for: Wait until after the Thu 10 Dec 08:00-10:00 London J3532 History of Science history rewrite window so no new HOS PR opens before/during the rewrite.",
       "history": [
         {
           "at": "2026-12-10T03:25Z",
@@ -492097,9 +492097,19 @@
           "at": "2026-12-10T03:26Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T03:26Z",
+          "by": "gemini",
+          "what": "blocked: Waiting for: Wait until after the Thu 10 Dec 08:00-10:00 London J3532 History of Science history rewrite window so no new HOS PR opens before/during the rewrite."
+        },
+        {
+          "at": "2026-12-10T03:26Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-10T10:30:00Z"
         }
       ],
-      "remaining_action": "After J3532 (10 Dec 08:00-10:00 London), open HOS PR registering 18 HOS main scripts in REGISTRY.json and staging Round-2 cleanup manifest roots_r2.json",
+      "remaining_action": "After J3532 (10 Dec 10:30Z), open HOS PR registering 18 HOS main scripts in REGISTRY.json and staging Round-2 cleanup manifest roots_r2.json",
       "kind": "assembly",
       "plain": "Register 18 merged HOS main scripts in the Flow compatibility registry and prepare a reviewed Round-2 cleanup manifest for stale finished-job worktrees",
       "progress": {
@@ -492109,6 +492119,12 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "date",
+        "condition": "Wait until after the Thu 10 Dec 08:00-10:00 London J3532 History of Science history rewrite window so no new HOS PR opens before/during the rewrite.",
+        "check_at": "2026-12-10T10:30:00Z",
+        "release": "auto"
       }
     }
   ],
