@@ -107,6 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5364 | mini | open (after J5359) | – | – | 021 script · script · WW2 021 Atlantic Wall: repair three picture mismatches after v04 claims check | J5360 Chief FIX; WW2 PR #422 |
 | J5366 | gemini | claimed | gemini | 2026-12-10T16:19Z | 022 script · facts · WW2 022 Yamato: correct v06 source records |  |
 | J5367 | mini | open (after J5366) | – | – | 022 script · for codex · review · WW2 022 Yamato: verify source corrections and integration |  |
+| J5368 | mini | open | – | – | review · Verify condition for J3532 |  |
 
 Recently finished:
 
