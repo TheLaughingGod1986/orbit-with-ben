@@ -495959,9 +495959,14 @@
           "at": "2026-12-10T12:05Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T12:09Z",
+          "by": "macbook-2",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: After HOS rewrite recovery, independently review replacement PR #1024 and decide row 63 take 8",
+      "remaining_action": "Inspect J5202, J3532, J5305, J5311-J5313 and latest desk/thread rulings",
       "kind": "review",
       "recheck_of": "J5202",
       "due": "2026-12-10T12:03:46+00:00",
@@ -495975,12 +495980,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-10T12:05Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-10T12:09Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J5202 and blocker jobs",
+          "Check HOS PRs and desk/thread evidence",
+          "Verify all conditions and gates",
+          "Update J5202 wait or reopen and report"
+        ]
       }
     },
     {
