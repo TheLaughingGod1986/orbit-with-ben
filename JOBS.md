@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5359 | any | open | – | – | 021 sources · for claude · review · WW2 021 Atlantic Wall: independent v04 changed-line, all-label and packaging check | J5354; WW2 PR #420 (1e5b589) |
 | J5360 | any | blocked | codex | – | 021 script · for codex · review · WW2 021 Atlantic Wall: fresh v04 stranger read | J5354; WW2 PR #420 (1e5b589) |
 | J5364 | mini | open (after J5359) | – | – | 021 script · script · WW2 021 Atlantic Wall: repair three picture mismatches after v04 claims check | J5360 Chief FIX; WW2 PR #422 |
-| J5371 | mini | open | – | – | review · Verify condition for J5296 |  |
+| J5371 | mini | claimed | claudecode | 2026-12-10T16:40Z | review · Verify condition for J5296 |  |
 
 Recently finished:
 
