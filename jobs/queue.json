@@ -498040,9 +498040,14 @@
           "at": "2026-12-10T15:49Z",
           "by": "codex",
           "what": "step 0 of 4 done: Independent review started; no production approval."
+        },
+        {
+          "at": "2026-12-10T15:51Z",
+          "by": "codex",
+          "what": "step 1 of 4 done: PR420 head confirmed merged and unchanged; all four hashes match. Exact 52-paragraph parity and timing bounds independently reproduced; 119 rows include 47 code rows. Checking factual scope and packaging discrepancies."
         }
       ],
-      "remaining_action": "Verify the Atlantic Wall source claims and picture plan",
+      "remaining_action": "Check changed claims and every picture label against the sources",
       "kind": "review",
       "plain": "Check every changed line, every picture label and the packaging of the Atlantic Wall v04 script against sources",
       "rerouted_from": {
@@ -498056,9 +498061,9 @@
       "for": "codex",
       "model": "gpt-6-astra",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-10T15:49Z",
+        "at": "2026-12-10T15:51Z",
         "by": "codex",
         "plan": [
           "Verify exact inputs",
@@ -498066,7 +498071,7 @@
           "Check every picture row and timing",
           "Check packaging and publish review"
         ],
-        "note": "Independent review started; no production approval."
+        "note": "PR420 head confirmed merged and unchanged; all four hashes match. Exact 52-paragraph parity and timing bounds independen"
       },
       "taskKeys": [
         "WW2:021"
