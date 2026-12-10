@@ -501976,13 +501976,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-10T19:13Z",
-      "eta": "2026-12-10T21:13Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-10T19:02Z",
-      "result": "",
+      "result": "Condition not met; J3583 stays blocked (type=input, --recheck J5405, next check 2026-12-11T19:00:00Z). Verified 10 Dec ~19:16Z: (1) ww2 studio/RULES.md rule 1 still pauses new Field Order History Shorts until J4101 verdict — 015 FY9D-R2ORPo 48h read J4893 is done (52 impr, PR #1811), J4894 rules review done (004/005/015 all <100 impr), and J4101 reopened 10 Dec 18:06Z (J5392, due 10 Dec 22:00Z), but J4101 is still open with no verdict lifting the pause (pilot Shorts 002-S1/001-S1 also closed as 0/10 failed bridges in J4740/J5049). (2) J3517 VO is done (PASS 30 Nov), but WW2:010 status.json air is empty (held <=4/6 under Rule 6; Tue 15 Dec cleared; brief Mon 14 Dec air / Sat 12 Dec watch dates void). (3) WW2:010 archive picture harvest is not done (only 02_Voiceover on studio-live, starter ARCHIVE_PROVENANCE.md in repo, no harvest job queued). Queue-only update; no PR, build, upload, schedule change, or spend.",
       "history": [
         {
           "at": "2026-12-10T19:02Z",
@@ -502028,6 +502028,11 @@
           "at": "2026-12-10T19:15Z",
           "by": "gemini",
           "what": "step 3 of 3 done: Updated J3583 input hold via --recheck J5405 (next check 2026-12-11T19:00:00Z, aligned with J3584/J3585 after J4101 deadline). No production, spend, or YouTube changes."
+        },
+        {
+          "at": "2026-12-10T19:16Z",
+          "by": "gemini",
+          "what": "done: Condition not met; J3583 stays blocked (type=input, --recheck J5405, next check 2026-12-11T19:00:00Z). Verified 10 Dec ~19:16Z: (1) ww2 studio/RULES.md rule 1 still pauses new Field Order History Shorts until J4101 verdict — 015 FY9D-R2ORPo 48h read J4893 is done (52 impr, PR #1811), J4894 rules review done (004/005/015 all <100 impr), and J4101 reopened 10 Dec 18:06Z (J5392, due 10 Dec 22:00Z), but J4101 is still open with no verdict lifting the pause (pilot Shorts 002-S1/001-S1 also closed as 0/10 failed bridges in J4740/J5049). (2) J3517 VO is done (PASS 30 Nov), but WW2:010 status.json air is empty (held <=4/6 under Rule 6; Tue 15 Dec cleared; brief Mon 14 Dec air / Sat 12 Dec watch dates void). (3) WW2:010 archive picture harvest is not done (only 02_Voiceover on studio-live, starter ARCHIVE_PROVENANCE.md in repo, no harvest job queued). Queue-only update; no PR, build, upload, schedule change, or spend."
         }
       ],
       "remaining_action": "All verification steps complete; closing J5405",
