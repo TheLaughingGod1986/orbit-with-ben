@@ -101,7 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5398 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (48h): "Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) |  |
 | J5422 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5329 via Claude Code after privacy review (475ad1874c) |  |
 | J5430 | mini | claimed | codex | 2026-12-11T01:55Z | 018 upload · studio · FOH 018 Stuka: switch to the test title before it goes public on 15 Dec |  |
-| J5431 | mini | open | – | – | 014 picture · assembly · FOH 014 Dambusters: finish the picture edit for Ben's watch (test 2) |  |
+| J5431 | mini | claimed | macbook-2 | 2026-12-11T01:59Z | 014 picture · assembly · FOH 014 Dambusters: finish the picture edit for Ben's watch (test 2) |  |
 | J5432 | mini | open | – | – | 014 thumbs · thumb · FOH 014 Dambusters: thumbnail for the person-led test title |  |
 | J5433 | mini | open | – | – | 010 picture · assembly · FOH 010 Hobart's Funnies: picture edit for Ben's watch (test 3) |  |
 | J5434 | mini | open | – | – | 010 thumbs · thumb · FOH 010 Hobart's Funnies: thumbnail for the person-led test title |  |
