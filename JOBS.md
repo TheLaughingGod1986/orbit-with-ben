@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5378 | mini | blocked | codex | – | 021 sources · for codex · review · `gpt-6-astra` · WW2 021 Atlantic Wall: independent v05 final-version review (claims, labels, picture repairs, packaging, readability) | J5364; WW2 PR #428 (b47568c) |
 | J5380 | mini | blocked | claudecode | – | review · Field Order History: did Mosquito and Stuka kickstart growth? If not, strategy review for Ben |  |
 | J5383 | mini | blocked | codex | – | for codex · assembly · Publish J5364 via Claude Code after privacy review (60f1626192) |  |
-| J5384 | any | open | – | – | 021 script · script · WW2 021: correct residual v05 findings from J5378 | J5378 Chief FIX; WW2 PR 429 |
+| J5384 | mini | open | – | – | 021 script · for claudecode · script · `mini-claude-opus-5-5` · WW2 021: correct residual v05 findings from J5378 | J5378 Chief FIX; WW2 PR 429 |
 | J5385 | any | open (after J5384) | – | – | 021 sources · for codex · review · `gpt-6-astra` · WW2 021: independently verify J5378 corrections on final v06 | J5378 Chief FIX; J5384 corrections |
 
 Recently finished:
