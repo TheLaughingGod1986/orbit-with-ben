@@ -106,6 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5388 | mini | open | – | – | 021 sources · review · WW2 021: apply neutral Cherbourg label and verify the record-only delta | J5385 Chief ruling; WW2 PR 431 accepted qualified review; writer PR 430 |
 | J5389 | mini | open | – | – | review · Verify condition for J5339 |  |
 | J5390 | mini | open | – | – | review · Verify condition for J5385 |  |
+| J5391 | mini | open | – | – | for claudecode · assembly · Publish J5385 via Claude Code after privacy review (dd7cc6c029) |  |
 
 Recently finished:
 
