@@ -461755,9 +461755,14 @@
           "at": "2026-12-10T08:03Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-10T18:30:00Z"
+        },
+        {
+          "at": "2026-12-10T08:42Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-10T18:30:00Z"
         }
       ],
-      "remaining_action": "Await J4944 independent review of J4936 replacement; Short 4 remains FIX under PR 1764 plus J4942 title defect.",
+      "remaining_action": "Await the corrected replacement Pluto Short and independent approval; both current candidates remain FIX",
       "kind": "assembly",
       "backlog": "owb-short-from-locked",
       "progress": {
@@ -461777,12 +461782,9 @@
         "OWB:034"
       ],
       "hold": {
-        "type": "input",
-        "condition": "Recheck 2026-12-10T08:05Z (J5300): NOT MET. J4944 independent review still open and unclaimed (history: added by codex 6 Dec, pinned to codex by claude 8 Dec, due 10 Dec 18:00Z; codex back from 10 Dec 07:38Z); no jobs/reviews/J4944 note and no Chief ruling on Short 5 v02. Change since last check: PR #1765 (034 Short 5 v02, head b5a41f9690) is now MERGED (9 Dec 15:03Z, by a sweep, 0 reviews) - that is a merge of worker files, not a review or PASS. Chief FIX (PR #1764 + PR #1768) stands on Short 4 v01. J4944 must stay with codex (gemini and claudecode made J4936). Wait for J4944 independent review and Chief ruling. Preserve v01, PR #1763 and worker 4/4 history; no upload or spend.",
-        "check_at": "2026-12-10T18:30:00Z",
-        "last_recheck": "J5300",
-        "checked_at": "2026-12-10T08:03:30+00:00",
-        "checked_by": "claudecode"
+        "type": "dependency",
+        "condition": "J4944 independent review completed locally: replacement Short 5 remains FIX. Await privacy-reviewed publication, J5301 loop-validator repair and its downstream Short repair, then independent review and explicit Short PASS. Short 4 FIX and worker 4/4 history remain unchanged.",
+        "check_at": "2026-12-10T18:30:00Z"
       },
       "escalated_at": "2026-12-06T03:04Z"
     },
