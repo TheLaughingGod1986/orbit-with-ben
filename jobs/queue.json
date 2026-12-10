@@ -498392,19 +498392,33 @@
           "at": "2026-12-10T14:19Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T14:20Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J5366; read J5362 Chief ruling and confirmed exact review head d513d241c4bd1d28248025e06eaaf4c7923f8bd0 (PR #424)"
         }
       ],
-      "remaining_action": "Verify and correct the two source records without changing narration",
+      "remaining_action": "Create clean WW2 worktree from d513d24 and inspect CLAIMS_CHECK_v06 F1/F2 and active Yamato records",
       "kind": "facts",
       "plain": "Correct the Yamato shell dimensions and source links",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-10T14:19Z",
+        "of": 5,
+        "at": "2026-12-10T14:20Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect review head and defects",
+          "Verify Type 1 AP and R1 URLs",
+          "Fix active records and add receipt",
+          "Verify hashes, refs, and privacy",
+          "Push branch, open PR, and report"
+        ],
+        "note": "Claimed J5366; read J5362 Chief ruling and confirmed exact review head d513d241c4bd1d28248025e06eaaf4c7923f8bd0 (PR #424"
+      },
+      "taskKeys": [
+        "WW2:022"
+      ]
     },
     {
       "id": "J5367",
