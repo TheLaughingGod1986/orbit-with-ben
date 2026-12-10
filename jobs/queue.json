@@ -496749,13 +496749,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-10T12:44Z",
-      "eta": "2026-12-10T14:44Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-10T11:57Z",
-      "result": "",
+      "result": "Condition NOT MET (verified 10 Dec 12:48Z): J5322 remains blocked on typed input wait (--recheck J5346, commit 0345ce0b79, next check 2026-12-10T19:00:00Z). OWB PR #1851 (J5322 Chief FIX ruling) is merged and WW2 PR #405 remains open with comment 7585136942, but all 3 prerequisites are unmet: (1) J5323 blocked in Chief duties (WW2 PR #415 open, 0 comments, no jobs/reviews/J5323/); (2) J5288 blocked until 2026-12-10T16:30:00Z with local-only ruling in /Volumes/MiniWork/scratch/j5288-chief-review (PRs #400/#401 open, no v03); (3) no v03 claims recheck yet. No script lock, VO, upload, or spend.",
       "history": [
         {
           "at": "2026-12-10T11:57Z",
@@ -496791,6 +496791,11 @@
           "at": "2026-12-10T12:48Z",
           "by": "gemini",
           "what": "step 3 of 3 done: Recorded unmet input wait on J5322 (--recheck J5346, commit 0345ce0b79, next check 2026-12-10T19:00:00Z)"
+        },
+        {
+          "at": "2026-12-10T12:48Z",
+          "by": "gemini",
+          "what": "done: Condition NOT MET (verified 10 Dec 12:48Z): J5322 remains blocked on typed input wait (--recheck J5346, commit 0345ce0b79, next check 2026-12-10T19:00:00Z). OWB PR #1851 (J5322 Chief FIX ruling) is merged and WW2 PR #405 remains open with comment 7585136942, but all 3 prerequisites are unmet: (1) J5323 blocked in Chief duties (WW2 PR #415 open, 0 comments, no jobs/reviews/J5323/); (2) J5288 blocked until 2026-12-10T16:30:00Z with local-only ruling in /Volumes/MiniWork/scratch/j5288-chief-review (PRs #400/#401 open, no v03); (3) no v03 claims recheck yet. No script lock, VO, upload, or spend."
         }
       ],
       "remaining_action": "Complete J5346 and post studio thread report",
