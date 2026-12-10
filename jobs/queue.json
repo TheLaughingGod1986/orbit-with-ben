@@ -498862,6 +498862,11 @@
           "at": "2026-12-10T20:15Z",
           "by": "relay",
           "what": "condition verification queued: J5414"
+        },
+        {
+          "at": "2026-12-10T20:19Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-11T02:30:00Z"
         }
       ],
       "remaining_action": "Reconcile accepted Atlantic Wall repair with the remaining packaging and production gates",
@@ -498887,10 +498892,12 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "J5399 accepted v06-r1 writer correction: WW2 PR432 merged d098fb6ba461104441f44785fbb0da5b4c415d28; qualified review PR431 merged 493126a4bd9383022e8986f8b98fb2781801968c. Label-review dependency satisfied; no rewrite or repeat research needed. Script and packaging remain unlocked: exact-query demand, true outlier baseline, title/thumbnail selection, 2400-mile, image/rights/render and credit/date/Ben-watch gates unchanged. Preserve 20:00Z verification to reconcile completed repair with remaining gates.",
-        "check_at": "2026-12-10T21:15:48+00:00",
-        "recheck_task": "J5414"
+        "type": "input",
+        "condition": "MET (J5414 claudecode 20:2xZ): J5399 done 18:33Z (KEEP v06-r1); WW2 PR432 MERGED d098fb6ba461 and PR431 MERGED 493126a4bd93, both ancestors of ww2 origin/main; PR428 b47568c + PR430 7a5643d merged; OWB ruling PR1867 MERGED d359bb5. Label-review dependency satisfied. Unchanged and NOT part of this check: exact-query demand, outlier baseline, title/thumbnail selection, 2400-mile, image/rights/render, credit/date/Ben-watch gates (script/packaging still unlocked). Chief: reconcile repair with remaining gates, then python3 scripts/jobs.py reopen J5364 (or done J5364 if the picture repair is complete). J5360 and J5385 still blocked.",
+        "check_at": "2026-12-11T02:30:00Z",
+        "last_recheck": "J5414",
+        "checked_at": "2026-12-10T20:19:06+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
