@@ -101,7 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5305 | mini | blocked | claudecode | – | for claudecode · assembly · J3532 continuation: refresh and isolate HOS writers, publish rewrite receipts | J3532 |
 | J5306 | mini | open | – | – | review · Verify condition for J4643 |  |
 | J5308 | mini | open | – | – | review · Verify condition for J5202 |  |
-| J5309 | mini | open | – | – | review · Verify condition for J4089 |  |
+| J5309 | mini | claimed | macbook-2 | 2026-12-10T11:03Z | review · Verify condition for J4089 |  |
 | J5310 | mini | open | – | – | review · Verify condition for J4536 |  |
 
 Recently finished:
