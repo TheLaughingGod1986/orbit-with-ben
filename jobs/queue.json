@@ -504095,9 +504095,14 @@
           "at": "2026-12-10T23:34Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T23:34Z",
+          "by": "claudecode",
+          "what": "step 0 of 2 done"
         }
       ],
-      "remaining_action": "Verify readiness: Retry the approved review-record merge after GitHub recovers and verify it completed",
+      "remaining_action": "Verifying PR 1863 merge for J5383",
       "kind": "review",
       "recheck_of": "J5383",
       "mini_only": true,
@@ -504113,11 +504118,13 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 2,
         "at": "2026-12-10T23:34Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify PR 1863 merge",
+          "Record recheck and park for Chief"
+        ]
       }
     }
   ],
