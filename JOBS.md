@@ -98,6 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5301 | mini | open (after J4944) | – | – | 034 edit · assembly · J4944 follow-up: reconcile authorized Short duration with terminal-loop validation |  |
 | J5302 | mini | open (after J5301) | – | – | 034 edit · assembly · J4944 FIX: repair replacement Pluto Short loop and teaching timing |  |
 | J5303 | mini | open | – | – | review · Verify condition for J4944 |  |
+| J5304 | mini | open | – | – | for claudecode · assembly · Publish J4944 via Claude Code after privacy review (538c575aa1) |  |
 
 Recently finished:
 
