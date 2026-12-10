@@ -327012,13 +327012,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-10T08:18Z",
-      "eta": "2026-12-10T10:18Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-11-24T12:25Z",
-      "result": "",
+      "result": "parked for Chief: rewrite LIVE and verified 08:27Z (869 heads/tags lease-pushed, drift 0, new main 170afffd, main tree 4272c151 unchanged, PR180 OPEN; fresh-clone scan 0 addresses on 870 refs after repointing macbook-worker/rescue-20261210T0826Z, which a MacBook slot pushed at old main mid-push). Fresh bundle NAS repo-backups/J3532-20261210 sha256 563744a1. Guard tmux J3532-guard (12 h, ~/_desk/logs/J3532-guard.log) repoints any mapped old commit. Left: fresh clones on MacBook slots 1+2 and cloud sessions; repoint J5202 to HOS PR #1024 (carry of closed #997); lift HOS hold; Ben sends SUPPORT_REQUEST_DRAFT.md. Evidence ~/_desk/J3532/*.json; report on #99.",
       "history": [
         {
           "at": "2026-11-24T12:25Z",
@@ -327129,6 +327129,11 @@
           "at": "2026-12-10T08:32Z",
           "by": "claudecode",
           "what": "step 4 of 6 done: Second fresh-clone scan 0 addresses on 870 refs after repointing MacBook rescue branch; guard tmux J3532-guard 12 h; HOS #1024 carries #997"
+        },
+        {
+          "at": "2026-12-10T08:32Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: rewrite LIVE and verified 08:27Z (869 heads/tags lease-pushed, drift 0, new main 170afffd, main tree 4272c151 unchanged, PR180 OPEN; fresh-clone scan 0 addresses on 870 refs after repointing macbook-worker/rescue-20261210T0826Z, which a MacBook slot pushed at old main mid-push). Fresh bundle NAS repo-backups/J3532-20261210 sha256 563744a1. Guard tmux J3532-guard (12 h, ~/_desk/logs/J3532-guard.log) repoints any mapped old commit. Left: fresh clones on MacBook slots 1+2 and cloud sessions; repoint J5202 to HOS PR #1024 (carry of closed #997); lift HOS hold; Ben sends SUPPORT_REQUEST_DRAFT.md. Evidence ~/_desk/J3532/*.json; report on #99."
         }
       ],
       "remaining_action": "Fresh clones on MacBook slots + cloud, J5202 repoint to HOS #1024, lift hold, support request (Chief/Ben)",
