@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5337 | mini | open | – | – | review · Verify condition for J5202 |  |
 | J5338 | mini | open (after J5316) | – | – | 019 picture · for gemini · review · `gemini-argon` · WW2 019 P-38: review inspected archive and provisional picture plan | https://github.com/TheLaughingGod1986/ww2-channel/pull/402 |
 | J5339 | mini | blocked | claudecode | – | 021 sources · for claudecode · facts · WW2 021 Atlantic Wall: independent v03 changed-line claims verification | WW2 PR #411 (fd1f19a) |
-| J5340 | mini | claimed | codex | 2026-12-10T13:57Z | 021 script · for codex · review · WW2 021 Atlantic Wall: fresh independent Rule-6 stranger read of script v03 | WW2 PR #411 (fd1f19a) |
+| J5340 | mini | blocked | codex | – | 021 script · for codex · review · WW2 021 Atlantic Wall: fresh independent Rule-6 stranger read of script v03 | WW2 PR #411 (fd1f19a) |
 | J5341 | mini | open (after J5329) | – | – | 020 script · review · WW2 020: resolve independent v02 checks and search evidence before script lock |  |
 | J5344 | mini | open | – | – | review · Verify condition for J5320 |  |
 | J5345 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5320 via Claude Code after privacy review (1eb58a6319) |  |
