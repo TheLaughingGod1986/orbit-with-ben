@@ -327149,6 +327149,11 @@
           "at": "2026-12-10T10:00Z",
           "by": "relay",
           "what": "condition verification queued: J5325"
+        },
+        {
+          "at": "2026-12-10T10:02Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-10T14:20:00Z"
         }
       ],
       "remaining_action": "Complete J5307 address repair and J5305 writer refresh; Chief verifies clean evidence before releasing HOS work",
@@ -327172,10 +327177,12 @@
         "note": "Second fresh-clone scan 0 addresses on 870 refs after repointing MacBook rescue branch; guard tmux J3532-guard 12 h; HOS"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Chief ruling codex 10 Dec: FIX REQUIRED, not complete. Independent 08:48Z scan of 871 refs found 2 personal-address matches in author/committer of PR1024 carry commit 17e22117; main tree unchanged. J5307 owns scoped identity repair and zero-match rescan inside existing window; J5305 owns verified fresh Mini/MacBook/cloud writer copies and evidence PR. Accept both before lifting HOS holds. PR180 stays open; GitHub cached PR refs need Ben-account support request. Recheck 10:00Z.",
-        "check_at": "2026-12-10T11:00:07+00:00",
-        "recheck_task": "J5325"
+        "type": "input",
+        "condition": "NOT MET (claudecode J5325, 10:03Z). Chief ruling codex 10 Dec: FIX REQUIRED; accept J5307 AND J5305 before lifting HOS holds. J5307 DONE 09:02Z (carry rebuilt 73547f64, fresh scan 0 matches; HOS PR1024 OPEN at 73547f64). J5305 STILL BLOCKED: its continuation receipts are all in (J5311 Mini done 09:13Z; J5312 MacBooks done 09:17Z, OWB PR1846 merged 09:51Z; J5313 cloud done 09:51Z, HOS desk #694 comment 7582000659; PR1845 merged), but J5305 itself has not resumed to publish the privacy-checked evidence PR, and no final Chief acceptance of J5305 is recorded (J5305 recheck 14:10Z). PR180 stays OPEN. GitHub cached-ref support request still for Ben. Recheck after J5305 evidence PR + Chief acceptance; bounded guard expires about 20:29Z, unresolved isolation to elected Chief by 19:30Z.",
+        "check_at": "2026-12-10T14:20:00Z",
+        "last_recheck": "J5325",
+        "checked_at": "2026-12-10T10:02:01+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-10T09:34Z"
     },
