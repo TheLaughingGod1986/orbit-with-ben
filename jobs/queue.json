@@ -491695,18 +491695,27 @@
           "at": "2026-12-10T00:15Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T00:16Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Add safe private-worktree stale-lock recovery, skip unchanged sparse-checkout, quiet git-lfs warnings, add tests, open PR",
+      "remaining_action": "Reading board_publish.py worktree refresh code",
       "kind": "assembly",
       "plain": "Make the board publisher recover automatically if a git timeout leaves stale lock files",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-10T00:15Z",
+        "of": 4,
+        "at": "2026-12-10T00:16Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read board_publish worktree code",
+          "Add lock recovery, sparse skip, PATH fix",
+          "Tests and dry run",
+          "PR, CI, park for Chief"
+        ]
       }
     }
   ],
