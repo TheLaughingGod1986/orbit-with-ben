@@ -492263,9 +492263,14 @@
           "at": "2026-12-10T03:26Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-10T10:30:00Z"
+        },
+        {
+          "at": "2026-12-10T08:49Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-10T10:00:00Z"
         }
       ],
-      "remaining_action": "After J3532 (10 Dec 10:30Z), open HOS PR registering 18 HOS main scripts in REGISTRY.json and staging Round-2 cleanup manifest roots_r2.json",
+      "remaining_action": "Wait for verified HOS rewrite recovery before preparing the registry and cleanup proposal",
       "kind": "assembly",
       "plain": "Register 18 merged HOS main scripts in the Flow compatibility registry and prepare a reviewed Round-2 cleanup manifest for stale finished-job worktrees",
       "progress": {
@@ -492277,10 +492282,9 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "date",
-        "condition": "Wait until after the Thu 10 Dec 08:00-10:00 London J3532 History of Science history rewrite window so no new HOS PR opens before/during the rewrite.",
-        "check_at": "2026-12-10T10:30:00Z",
-        "release": "auto"
+        "type": "dependency",
+        "condition": "J3532 remains incomplete. J5305 must verify fresh HOS writer copies and a fresh zero-match address scan, accepted by elected Chief, before this HOS PR preparation resumes. Existing no-spend and no-live-change scope stands.",
+        "check_at": "2026-12-10T10:00:00Z"
       }
     },
     {
