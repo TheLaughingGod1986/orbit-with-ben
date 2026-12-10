@@ -1,5 +1,5 @@
 {
-  "next_id": 5369,
+  "next_id": 5372,
   "jobs": [
     {
       "id": "J0001",
@@ -434921,6 +434921,11 @@
           "at": "2026-12-10T11:08Z",
           "by": "macbook-2",
           "what": "condition recorded; next verification 2026-12-10T14:30:00Z"
+        },
+        {
+          "at": "2026-12-10T14:31Z",
+          "by": "relay",
+          "what": "condition verification queued: J5369"
         }
       ],
       "remaining_action": "Wait for J5305 evidence PR and elected-Chief acceptance of J3532/J5305 to lift HOS holds before codex reviews the plates",
@@ -434942,10 +434947,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (J5336 check 11:08Z): J3532 and J5305 remain blocked awaiting J5305 privacy-checked rewrite/migration evidence PR and final elected-Chief acceptance before lifting HOS holds (codex 10 Dec rulings HOS #694 comments 7580545875 and 7580881828; J5305 escalated 10:46Z, check_at 14:10Z; J3532 J5325 check 10:02Z, check_at 14:20Z). Progress since J5306: all three writer-isolation receipts are now complete (J5311 Mini done 09:13Z; J5312 MacBook slots done 09:17Z, OWB PR #1846 merged 09:51Z; J5313 cloud done 09:51Z, HOS #694 comment 7582000659; OWB PR #1845 merged 09:01Z; J5307 carry repair done 09:02Z, HOS PR #1024 open at 73547f64; HOS PR #180 open; HOS main 170afffd), but J5305 has not resumed to publish its evidence PR and no Chief acceptance lifting HOS holds (J4643/J5202/J5296) is recorded. Carry: once Chief accepts J3532/J5305 and lifts HOS holds, J4643 runs as independent non-producer review by codex gpt-6-astra (not claude/claudecode/gemini), stills-and-tools method per claude 04:44Z ruling (J4636 scope 9f04a61a, J4642 manifest 32b5fc5c / HOS PR #1023 merged 45cb8a45); native motion and sound carried to Ben watch. Bounded J3532-guard expires ~20:29Z (unresolved isolation to Chief by 19:30Z). 0 credits; no upload, schedule or spend.",
-        "check_at": "2026-12-10T14:30:00Z",
+        "check_at": "2026-12-10T15:31:35+00:00",
         "last_recheck": "J5336",
         "checked_at": "2026-12-10T11:08:20+00:00",
-        "checked_by": "macbook-2"
+        "checked_by": "macbook-2",
+        "recheck_task": "J5369"
       }
     },
     {
@@ -485403,6 +485409,11 @@
           "at": "2026-12-10T12:11Z",
           "by": "macbook-2",
           "what": "condition recorded; next verification 2026-12-10T14:30:00Z"
+        },
+        {
+          "at": "2026-12-10T14:31Z",
+          "by": "relay",
+          "what": "condition verification queued: J5370"
         }
       ],
       "remaining_action": "Wait for J5305 evidence PR and elected-Chief acceptance of J3532/J5305 to lift HOS holds, then independent Chief (codex or grok) reviews replacement HOS PR #1024 (73547f64) and rules on row 63 take 8",
@@ -485427,10 +485438,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (J5337 check 12:12Z): J3532 and J5305 remain blocked awaiting J5305 privacy-checked rewrite/migration/support-draft evidence PR and final elected-Chief acceptance before lifting HOS holds (codex 10 Dec rulings HOS #694 comments 7580545875 and 7580881828; J5305 escalated 10:46Z, check_at 14:10Z; J3532 J5325 check 10:02Z, check_at 14:20Z). Progress since J5308 (09:20Z): all three writer-isolation receipts are now done (J5311 Mini 09:13Z; J5312 MacBook slots 09:17Z, OWB PR #1846 merged 09:51Z; J5313 cloud 09:51Z, HOS #694 comment 7582000659), OWB PR #1845 merged 09:01Z, J5307 carry repair done 09:02Z, HOS PR #1024 OPEN/MERGEABLE at sanitized 73547f64 (parent 170afffd, tree 0007010e matching closed #997, CI no-desk-close/no-media/tests SUCCESS, 0 reviews), HOS PR #180 OPEN, HOS main 170afffd, OWB PR #1810 already merged 8 Dec. Still unmet: no J5305 evidence PR exists in HOS or OWB and no Chief ruling lifting HOS holds (J4643/J5202/J5296) is recorded on #1775 (read to #7585339477) or HOS #694/#180. Once Chief accepts J3532/J5305 and lifts HOS holds, independent Chief (codex or grok; not claude/claudecode maker family or gemini reviewer) rules on HOS PR #1024 at 73547f64; independence, media, KEEP, J5200 and unchanged-hold gates remain intact. Bounded J3532-guard expires ~20:29Z (unresolved isolation to elected Chief by 19:30Z). £0 / 0 credits; no upload, spend or schedule change.",
-        "check_at": "2026-12-10T14:30:00Z",
+        "check_at": "2026-12-10T15:31:35+00:00",
         "last_recheck": "J5337",
         "checked_at": "2026-12-10T12:11:23+00:00",
-        "checked_by": "macbook-2"
+        "checked_by": "macbook-2",
+        "recheck_task": "J5370"
       },
       "escalated_at": "2026-12-08T14:34Z"
     },
@@ -492936,6 +492948,11 @@
           "at": "2026-12-10T11:30Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-10T14:30:00Z"
+        },
+        {
+          "at": "2026-12-10T14:31Z",
+          "by": "relay",
+          "what": "condition verification queued: J5371"
         }
       ],
       "remaining_action": "Wait for verified HOS rewrite recovery before preparing the registry and cleanup proposal",
@@ -492952,10 +492969,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (claudecode J5326, 11:33Z). J3532 still blocked (hold check_at 14:20Z). J5305 still BLOCKED: sub-receipts J5311 (Mini, done 09:13Z), J5312 (MacBooks, done 09:17Z, OWB PR1846), J5313 (cloud, done 09:51Z, HOS desk #694 comment 7582000659) are all in, but J5305 has not resumed to publish the privacy-checked rewrite evidence PR (no J5305 PR in OWB or HOS) and no elected-Chief acceptance of J5305 is recorded. Resume this HOS PR prep only after J5305 evidence PR + Chief acceptance. No-spend, no-live-change scope stands.",
-        "check_at": "2026-12-10T14:30:00Z",
+        "check_at": "2026-12-10T15:31:35+00:00",
         "last_recheck": "J5326",
         "checked_at": "2026-12-10T11:30:56+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5371"
       }
     },
     {
@@ -498552,6 +498570,99 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J5369",
+      "title": "Verify condition for J4643",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4643: NOT MET (J5336 check 11:08Z): J3532 and J5305 remain blocked awaiting J5305 privacy-checked rewrite/migration evidence PR and final elected-Chief acceptance before lifting HOS holds (codex 10 Dec rulings HOS #694 comments 7580545875 and 7580881828; J5305 escalated 10:46Z, check_at 14:10Z; J3532 J5325 check 10:02Z, check_at 14:20Z). Progress since J5306: all three writer-isolation receipts are now complete (J5311 Mini done 09:13Z; J5312 MacBook slots done 09:17Z, OWB PR #1846 merged 09:51Z; J5313 cloud done 09:51Z, HOS #694 comment 7582000659; OWB PR #1845 merged 09:01Z; J5307 carry repair done 09:02Z, HOS PR #1024 open at 73547f64; HOS PR #180 open; HOS main 170afffd), but J5305 has not resumed to publish its evidence PR and no Chief acceptance lifting HOS holds (J4643/J5202/J5296) is recorded. Carry: once Chief accepts J3532/J5305 and lifts HOS holds, J4643 runs as independent non-producer review by codex gpt-6-astra (not claude/claudecode/gemini), stills-and-tools method per claude 04:44Z ruling (J4636 scope 9f04a61a, J4642 manifest 32b5fc5c / HOS PR #1023 merged 45cb8a45); native motion and sound carried to Ben watch. Bounded J3532-guard expires ~20:29Z (unresolved isolation to Chief by 19:30Z). 0 credits; no upload, schedule or spend.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4643 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-10T14:31Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T14:31Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for J5305 evidence PR and elected-Chief acceptance of J3532/J5305 to lift HOS holds before codex reviews the plates",
+      "kind": "review",
+      "recheck_of": "J4643",
+      "due": "2026-12-10T15:31:35+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5370",
+      "title": "Verify condition for J5202",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5202: NOT MET (J5337 check 12:12Z): J3532 and J5305 remain blocked awaiting J5305 privacy-checked rewrite/migration/support-draft evidence PR and final elected-Chief acceptance before lifting HOS holds (codex 10 Dec rulings HOS #694 comments 7580545875 and 7580881828; J5305 escalated 10:46Z, check_at 14:10Z; J3532 J5325 check 10:02Z, check_at 14:20Z). Progress since J5308 (09:20Z): all three writer-isolation receipts are now done (J5311 Mini 09:13Z; J5312 MacBook slots 09:17Z, OWB PR #1846 merged 09:51Z; J5313 cloud 09:51Z, HOS #694 comment 7582000659), OWB PR #1845 merged 09:01Z, J5307 carry repair done 09:02Z, HOS PR #1024 OPEN/MERGEABLE at sanitized 73547f64 (parent 170afffd, tree 0007010e matching closed #997, CI no-desk-close/no-media/tests SUCCESS, 0 reviews), HOS PR #180 OPEN, HOS main 170afffd, OWB PR #1810 already merged 8 Dec. Still unmet: no J5305 evidence PR exists in HOS or OWB and no Chief ruling lifting HOS holds (J4643/J5202/J5296) is recorded on #1775 (read to #7585339477) or HOS #694/#180. Once Chief accepts J3532/J5305 and lifts HOS holds, independent Chief (codex or grok; not claude/claudecode maker family or gemini reviewer) rules on HOS PR #1024 at 73547f64; independence, media, KEEP, J5200 and unchanged-hold gates remain intact. Bounded J3532-guard expires ~20:29Z (unresolved isolation to elected Chief by 19:30Z). £0 / 0 credits; no upload, spend or schedule change.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5202 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-10T14:31Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T14:31Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for J5305 evidence PR and elected-Chief acceptance of J3532/J5305 to lift HOS holds, then independent Chief (codex or grok) reviews replacement HOS PR #1024 ",
+      "kind": "review",
+      "recheck_of": "J5202",
+      "due": "2026-12-10T15:31:35+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5371",
+      "title": "Verify condition for J5296",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5296: NOT MET (claudecode J5326, 11:33Z). J3532 still blocked (hold check_at 14:20Z). J5305 still BLOCKED: sub-receipts J5311 (Mini, done 09:13Z), J5312 (MacBooks, done 09:17Z, OWB PR1846), J5313 (cloud, done 09:51Z, HOS desk #694 comment 7582000659) are all in, but J5305 has not resumed to publish the privacy-checked rewrite evidence PR (no J5305 PR in OWB or HOS) and no elected-Chief acceptance of J5305 is recorded. Resume this HOS PR prep only after J5305 evidence PR + Chief acceptance. No-spend, no-live-change scope stands.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5296 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-10T14:31Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T14:31Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for verified HOS rewrite recovery before preparing the registry and cleanup proposal",
+      "kind": "review",
+      "recheck_of": "J5296",
+      "due": "2026-12-10T15:31:35+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
