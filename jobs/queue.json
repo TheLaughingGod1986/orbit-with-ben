@@ -500655,23 +500655,29 @@
           "at": "2026-12-10T17:54Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-10T17:55Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: J5385 blocked by codex, commit not on origin, no PR; diff 2 files under jobs/reviews/J5385, privacy clean"
         }
       ],
-      "remaining_action": "Check J5385 and the branch, review the diff, push and open a PR",
+      "remaining_action": "Push the branch and open a PR, then park for Chief",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "owb@dd7cc6c029",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-10T17:54Z",
+        "at": "2026-12-10T17:55Z",
         "by": "claudecode",
         "plan": [
           "Check job and branch",
           "Privacy review of diff",
           "Push, open PR, park for Chief"
-        ]
+        ],
+        "note": "J5385 blocked by codex, commit not on origin, no PR; diff 2 files under jobs/reviews/J5385, privacy clean"
       }
     }
   ],
