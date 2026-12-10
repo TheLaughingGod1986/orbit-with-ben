@@ -1,5 +1,5 @@
 {
-  "next_id": 5329,
+  "next_id": 5330,
   "jobs": [
     {
       "id": "J0001",
@@ -494855,6 +494855,36 @@
       "for": "claudecode",
       "kind": "facts",
       "plain": "Independently checking every changed claim and source URL in the Bletchley Park v02 script"
+    },
+    {
+      "id": "J5329",
+      "title": "WW2 020 Bletchley Park: fresh independent Rule-6 stranger read of script v02 (VIEWER_TEST_v02.md)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Fresh independent Rule-6 stranger read (first 300 words, then first ~1,200 words, then full check) of WW2:020 Bletchley Park script v02 (delivered in J5292, ww2 PR #404, commit 1886fd5062b2b226d7bc8c8b63154b8ad195a707, writer: gemini). Dependent on J5292 (runs after Chief merges ww2 PR #404 to main).\n\nNON-WRITER REQUIREMENT (CHIEF_RULING_J5286.md): Writer was gemini. Pinned to codex; do NOT reroute or fall back to gemini. No blind reuse of v01 approval.\n\nRequired method & checks (GBP 0, no narration/VO, no YouTube changes):\n1. Read 01_Script/NARRATION_v02.txt BEFORE reading previous reviews (VIEWER_TEST_v01.md / CLAIMS_CHECK_v01.md) or visual cues: first 300 words, then words 301-1,200, recording exact first losing line if any.\n2. Check every CHIEF_RULING_J5286.md & Rule 1/2/3/4/6/9 requirement across 135 wpm and 150 wpm:\n   - Title-question alignment (PACKAGING.md v02 candidate reconciliation, search question in first spoken sentence, description line 1, and Chapter 1 title; no broad-volume substitution; no unwatched-transcript Veritasium exclusivity claim).\n   - Concrete moment on title question by 0:30, promise completed by 0:45, main factory action moving by 1:00, no background detour before main story, clean figure density, explicit Enigma vs Lorenz cipher separation.\n   - Beat-by-beat timed picture coverage in SCRIPT.md v02: narration ranges, identified archive assets or named diagrams, honest contexts, planned archive share (>=50%, aim >=66.7%), continuous holds <=12 s, opening schematics <=8 s (0 s in first 60 s), same-ID reuse gaps >=60 s across 135-150 wpm, zero #25/#26 Duchess of Kent photos.\n   - Rule 4 spoken end-line (10-15 s over end screen naming paired WW2:002 qfc6EBStOfo + one subscribe reason; zero earlier asks).\n   - Exact 1:1 SCRIPT.md / NARRATION_v02.txt parity, stripped spoken chars <= 21,000, v01 preserved as SCRIPT_v01.md / NARRATION_v01.txt, and SHA-256 hashes of all inputs.\n3. Write 01_Script/VIEWER_TEST_v02.md in a clean ww2 worktree PR (passing pr_checks.py) with an explicit Verdict (PASS or FIX) for Chief script lock. Do not rewrite spoken lines.\n",
+      "ref": "",
+      "film": "020",
+      "stage": "script",
+      "after": "J5292",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-10T10:33Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T10:33Z",
+          "by": "gemini",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "WW2 020 Bletchley Park: fresh independent Rule-6 stranger read of script v02 (VIEWER_TEST_v02.md)",
+      "for": "codex",
+      "kind": "review",
+      "plain": "Reading the revised Bletchley Park v02 script as a new viewer and checking its timed picture plan"
     }
   ],
   "focus": [
