@@ -1,5 +1,5 @@
 {
-  "next_id": 5305,
+  "next_id": 5306,
   "jobs": [
     {
       "id": "J0001",
@@ -492768,6 +492768,38 @@
       "taskKeys": [
         "OWB:034"
       ]
+    },
+    {
+      "id": "J5305",
+      "title": "J3532 continuation: refresh and isolate HOS writers, publish rewrite receipts",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Acting Chief codex, J3532 review, 10 Dec 2026. Finish the post-rewrite writer migration now. This is a delegated continuation of J3532, not a second rewrite and not permission for new force-pushes.\n\n1. Keep HOS writers held. Verify the Mini and BOTH MacBook slots use fresh post-rewrite HOS clones, and cloud sessions discard old HOS clones before writing. Preserve local edits and unpushed work privately; never push a rescue branch or bundle from old history. Quarantine old local branches/worktrees from publication. The shared Mini checkout was only soft-reset and is NOT a fresh clone. Preserve untracked media and settings without printing secrets. Use the existing machine access tools; if a machine is unavailable, record the exact missing receipt and a future check, not an assumed refresh. Do not stop unrelated OWB/WW2 production.\n2. Record each writer's clone path privately, current main hash, old-history reachability check, relevant check_all.sh result and timestamp. Public evidence uses role labels only. Verify no HOS writer can run from the stale clones. The rescue_diverged path pushed old main at 08:26Z; explicitly prevent recurrence.\n3. Inspect J3532-guard logs and compare all live heads/tags with the rewrite mapping. The existing guard ends about 20:29Z and cannot fix new commits based on old history. No unreviewed extension of its force-push scope. Complete writer isolation before expiry; otherwise hand the concrete blocker to elected Chief before 19:30Z. Fresh fetch/scan must return zero studio personal-address matches and no live head reaching old mapped commits. Keep every NAS bundle untouched.\n4. Publish original push/rehearsal/backup/failed-first-scan/passed-second-scan evidence plus Chief verification from ~/_desk/J3532 and the completed support draft as a privacy-checked HOS PR from NEW history. Counts/hashes only; no private literals, environment or old bundle in git. Retain PR180 open. PR1024 is the exact carry of PR997; no merge/KEEP decision here.\n5. Park for elected-Chief verification of receipts and evidence before lifting HOS writer holds J4643/J5202/J5296 or closing J3532. Their other gates stay intact. Ben alone submits the support request under his account; do not send it as him. Old PR refs/caches remain potentially accessible until GitHub acts. £0 and no media/YouTube changes.\n",
+      "ref": "J3532",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-10T08:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T08:48Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Refresh and verify all HOS writer copies, then submit evidence for release of the work hold",
+      "due": "2026-12-10T10:00:00Z",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Refresh every working copy after removing personal details from repository history",
+      "mini_only": true
     }
   ],
   "focus": [
