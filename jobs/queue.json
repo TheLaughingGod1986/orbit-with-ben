@@ -332004,20 +332004,24 @@
           "at": "2026-12-10T19:02Z",
           "by": "relay",
           "what": "condition verification queued: J5404"
+        },
+        {
+          "at": "2026-12-10T19:05Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-10T22:15:00Z"
         }
       ],
-      "remaining_action": "Wait for J4101 to resume FOH Shorts, a live Short to pass the 7-day 10+ long-view referral check (Rule 1), and WW2:009 to reach 6/6 with a confirmed air date; then cut 009-S2 from pedestal_vo_v06b and put on Ben watch",
+      "remaining_action": "Wait for the channel Shorts verdict, referral gate clearance and an approved Operation Pedestal air date before building its reserve Short",
       "due": "2026-12-11T18:00:00Z",
       "kind": "assembly",
       "plain": "Build the second Operation Pedestal Short about lashing two destroyers alongside broken-backed SS Ohio to push her into Malta",
       "hold": {
         "type": "input",
-        "condition": "Not lifted (J5107 recheck 7 Dec 18:05Z): ww2 studio/RULES.md rule 1 keeps new Field Order History Shorts paused until the 004/005/015 channel verdict (J4101, still blocked; its next check is 10 Dec 18:00Z after 015's 48-hour read; 015 replaces held 006, J4693). No single film read resumes them. Also unmet: (1) 009-S2 is a reserve second Short needing a live Short to pass the 7-day 10+ long-view referral bar; J4105 (U-boat Short, 0 attributed long views) and J3648 (Mulberry Short, 0 SHORTS views on the long, done 7 Dec) both fail it; (2) parent WW2:009 Pedestal is still held with no air date (status.json air empty; Chief 3 Dec, J4621 / ww2 PR #287), so the Sun 13 Dec slot and Fri 11 Dec watch are void. Restart needs J4101's verdict to lift the pause plus a new 009 air date.",
-        "check_at": "2026-12-10T20:02:05+00:00",
-        "last_recheck": "J5107",
-        "checked_at": "2026-12-07T18:04:24+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5404"
+        "condition": "J5404 verified 10 Dec 2026: new Field Order History Shorts remain paused by studio/RULES.md Rule 1. J4101 is now OPEN after J5392, but has no channel verdict lifting the pause (due 10 Dec 22:00Z). Reserve second-Short referral gate remains unmet: J4740 and J5049 closed both pilot Shorts as failed bridges, with zero attributed long referrals against the 10+ within 7 days bar. WW2:009 status.json still has empty air and Chief hold at 4/6 (J4621); old 11 Dec watch and 13 Dec Short slot are void. Restart requires an explicit pause-lifting verdict, referral gate clearance, and parent 6/6 with a newly confirmed air date; existing Ben watch gates remain.",
+        "check_at": "2026-12-10T22:15:00Z",
+        "last_recheck": "J5404",
+        "checked_at": "2026-12-10T19:05:16+00:00",
+        "checked_by": "codex"
       }
     },
     {
