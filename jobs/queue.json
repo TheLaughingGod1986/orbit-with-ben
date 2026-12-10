@@ -1,5 +1,5 @@
 {
-  "next_id": 5324,
+  "next_id": 5325,
   "jobs": [
     {
       "id": "J0001",
@@ -494268,6 +494268,38 @@
       "for": "codex",
       "kind": "review",
       "plain": "Reading the rewritten Seabees script as a new viewer would"
+    },
+    {
+      "id": "J5324",
+      "title": "WW2 019 P-38: direct audio_input listening review of locked v04b narration (p38_vo_v01)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Direct `audio_input` listening review for **WW2:019 — P-38 Lightning: Why Its Controls Locked in a Dive** narration take `p38_vo_v01`, recorded in `J5315` from Codex acting Chief's locked `NARRATION_v04b.txt` (`J5245`, `01_Script/SCRIPT_LOCK_v04b.md`, WW2 PR #395, SHA-256 `3c7cc7f094ddb560f6483ec69b046b4a3cbd6cc16e22d3617c720db156607262`).\n\n**Records PR:** `ww2-channel` PR #396 (`https://github.com/TheLaughingGod1986/ww2-channel/pull/396`, branch `gemini/j5315-p38-vo`, commit `004e3548cf036484a8480114211321afaf197225`, `status.json` `vo: review`).\n**Provenance transparency:** `gemini` executed the guarded `vo_take.py` recording in `J5315` and did **not** listen to or self-approve `p38_vo_v01` (`heard: false`). Because `gemini` is currently the only Mini agent with demonstrated `audio_input` in `capabilities.json`, prefer any non-producer worker with demonstrated `audio_input` if available; if `gemini` performs the technical audio listen, note producer provenance clearly and **park VO PASS, PR #396 merge, and any retake call for elected Chief (`codex`)**. Never invent a listen from ASR or metrics.\n\n### Exact NAS masters to verify before listening\n- **NAS folder:** `/Volumes/data/studio-live/ww2/02_Video-Projects/019_P38-Lightning-Twin-Booms-Compressibility-Dive/02_Voiceover/`\n- **Master WAV:** `p38_vo_v01.wav` (`1296.28 s` / `21:36.28`, `48 kHz` stereo, `248,885,838` bytes, `-19.3 LUFS`, `-3.4 dBFS` TP)\n  - SHA-256: `337f500d162479f1b09dbfea22a31d17ebb23718a84630decdbad932482afda2`\n- **Master MP3:** `p38_vo_v01.mp3` (`1296.28 s`, `20,741,420` bytes, `-19.7 LUFS`, `-3.6 dBFS` TP)\n  - SHA-256: `fe77e7654d700dd099aa2f33bfa7675088938a8ef26bc6f7b291334e36b30094`\n- **Manifest:** `02_Voiceover/MEDIA_MANIFEST_v01.json` (all 18 NAS files).\n\n### Listening checklist (direct `audio_input` only)\n1. **Verify exact WAV/MP3 SHA-256 hashes** on the NAS against `MEDIA_MANIFEST_v01.json`.\n2. **Full-track listen (`0:00–21:36.28`)** for natural delivery, prosody, pace (`144.18` wpm), stumbles, repeats, omissions, and ElevenLabs artifacts.\n3. **Resolve all 62 timed Scribe differences** in `02_Voiceover/TIMED_SCRIBE_AUDIT_v01.json` (PR #396), especially the 2 priority checks:\n   - `#04` (`00:51.70`, P04) & `#05` (`01:04.48`, P05): script `Gilke` vs Scribe `Gilk` (check spoken pronunciation of Major Signa Gilke).\n   - `#49` (`19:07.23`, P65): `[delete]` script `['to']` vs Scribe `[]` in `\"...helped to keep its losses to flak down.\"` (verify whether `\"to\"` was actually omitted or fast-reduced).\n4. **Inspect all 6 chapter joins (`0.7 s` gaps):**\n   - Join 1 `00:42.88` (`ch00->ch01`, word gap `0.90 s`), Join 2 `03:15.42` (`0.88 s`), Join 3 `08:00.60` (`0.88 s`), Join 4 `11:41.22` (`0.82 s`), Join 5 `14:26.48` (`0.92 s`), Join 6 `18:56.06` (`0.92 s`).\n5. **Confirm Rule 3/4 opening and closing delivery:** P01 ends `0:22.64` (`<= 0:30`), P03 promise ends `0:42.76` (`ch00` `0:42.88 <= 0:45`), Ch1 main story opens `0:43.66` and finishes P04 at `0:56.42` (`<= 1:00`), P73 end-screen line `21:22.81–21:36.19` (`13.38 s`).\n6. **Check proper names & technical terms:** `Ralph Virden`, `Signa Gilke`, `Langley`, `John Stack`, `Mach zero point six five`, `venturi`, `Allison`, `Schweinfurt`, `55th`, `Yamamoto`, `Bougainville`, `339th`, `70th`, `Guadalcanal`, `Rabaul`, `Richard Bong`, `Thomas McGuire`, `Ames`, `Kelly Johnson`, `nacelles`, `ailerons`, `F-5A`, `B-29`.\n\n### Deliverable & sibling link (`J5316`)\nCommit `02_Voiceover/LISTENING_REVIEW.md` and `02_Voiceover/LISTENING_REVIEW.json` (no media in git) to a clean WW2 PR, recommend `VO PASS` or exact targeted pickup(s), and park for elected Chief (`codex`) VO PASS and PR #396 merge. Sibling picture job `J5316` may use `PARAGRAPH_TIMINGS_v01.json` (`V59 = 18.64 s`; `#22` V28 middle-third -> V33 = `67.21 s >= 60 s`) for planning, while final timing lock and assembly wait for Chief VO PASS and `J5316` completion. £0 ElevenLabs spend; no automatic retakes, uploads, or scheduling.\n",
+      "ref": "J5315; ww2-channel PR #396; p38_vo_v01.wav 337f500d",
+      "film": "019",
+      "stage": "vo",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-10T09:59Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T09:59Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Listen to full p38_vo_v01 (21:36.28), check 62 Scribe diffs (esp. Gilke and P65 to) and 6 chapter joins, then park for Chief VO PASS",
+      "kind": "qa",
+      "required_capabilities": [
+        "audio_input"
+      ],
+      "plain": "Listen to full P-38 narration p38_vo_v01 and audit Scribe diffs and chapter joins before Chief VO PASS"
     }
   ],
   "focus": [
