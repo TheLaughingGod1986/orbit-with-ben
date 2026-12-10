@@ -494121,19 +494121,32 @@
           "at": "2026-12-10T10:09Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T10:10Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Claimed; 16 GB free, NAS offload already running"
         }
       ],
-      "remaining_action": "Inspect the P-38 archive photographs and prepare the picture plan",
+      "remaining_action": "Downloading the 32 active P-38 archive photos",
       "kind": "assembly",
       "plain": "Gathering and checking the P-38 photographs for the film",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-10T10:09Z",
+        "of": 4,
+        "at": "2026-12-10T10:10Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Harvest 32 archive photos to NAS with hashes",
+          "Visually inspect each photo",
+          "Build beat-level picture plan",
+          "Commit WW2 PR and status"
+        ],
+        "note": "Claimed; 16 GB free, NAS offload already running"
+      },
+      "taskKeys": [
+        "WW2:019"
+      ]
     },
     {
       "id": "J5317",
