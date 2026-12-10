@@ -494579,21 +494579,33 @@
           "at": "2026-12-10T10:34Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T10:34Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Recheck the changed facts in Seabees script v02",
+      "remaining_action": "Diff script v01 against PR #401 v02 at 1bd49e5",
       "for": "claudecode",
       "kind": "facts",
       "plain": "Double checking the corrected facts in the Seabees script",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-10T10:34Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Diff v01 to v02 at PR 401 head",
+          "Fetch sources and quote each changed line",
+          "Write CLAIMS_CHECK_v02.md",
+          "Open ww2 PR and park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "WW2:023"
+      ]
     },
     {
       "id": "J5323",
