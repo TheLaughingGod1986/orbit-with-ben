@@ -501580,9 +501580,14 @@
           "at": "2026-12-10T18:37Z",
           "by": "gemini",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-10T18:37Z",
+          "by": "gemini",
+          "what": "step 1 of 3 done: Checked QUEUE.json: J4101 reopened 10 Dec 18:06Z (open, no verdict yet); J3579 re-held by J5400 to 12 Dec 13:30Z; J3823 still blocked at 4/6 until 12 Dec 13:05Z"
         }
       ],
-      "remaining_action": "Inspect J3580, J4101, J3579, J3823, 015 48h read, and WW2 008 status/policy",
+      "remaining_action": "Verify WW2 008 local files/scorecard and Shorts policy before updating J3580 hold",
       "kind": "review",
       "recheck_of": "J3580",
       "due": "2026-12-10T18:00:00+00:00",
@@ -501596,7 +501601,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
         "at": "2026-12-10T18:37Z",
         "by": "gemini",
@@ -501604,7 +501609,8 @@
           "Check J3580 gates and upstream jobs",
           "Verify WW2 008 status and Shorts policy",
           "Update J3580 hold or reopen and finish J5401"
-        ]
+        ],
+        "note": "Checked QUEUE.json: J4101 reopened 10 Dec 18:06Z (open, no verdict yet); J3579 re-held by J5400 to 12 Dec 13:30Z; J3823 "
       },
       "taskKeys": [
         "WW2:008"
