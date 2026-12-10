@@ -502586,13 +502586,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-10T20:15Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-10T20:13Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J5412-wt codex/J5412-demand-recheck",
+      "result": "",
       "history": [
         {
           "at": "2026-12-10T20:13Z",
@@ -502633,6 +502633,11 @@
           "at": "2026-12-10T20:17Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J5412-wt codex/J5412-demand-recheck"
+        },
+        {
+          "at": "2026-12-10T20:29Z",
+          "by": "codex",
+          "what": "reopened: Chief review J5415 accepted evidence and verified PR #1868 merged as a73af6c584. Release publication-only hold to close verification; J3481 remains blocked with 14 Dec 18:00Z retry."
         }
       ],
       "remaining_action": "Publish the completed demand-check evidence through Claude Code",
@@ -502648,26 +502653,9 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2026-12-10T20:17Z",
-        "by": "codex",
-        "plan": [
-          "Read the hold and latest evidence",
-          "Check current search demand",
-          "Record the decision and next check"
-        ],
-        "note": "J3481 retains typed input hold with recheck J5412 and next check 14 Dec 18:00Z. Evidence complete at 3f895c7a82; publica"
-      },
       "taskKeys": [
         "WW2:007"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J5412-wt codex/J5412-demand-recheck",
-        "check_at": "2026-12-11T02:17:57+00:00"
-      }
+      ]
     },
     {
       "id": "J5413",
