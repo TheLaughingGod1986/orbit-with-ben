@@ -91,7 +91,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5302 | mini | open (after J5301) | – | – | 034 edit · assembly · J4944 FIX: repair replacement Pluto Short loop and teaching timing |  |
 | J5305 | mini | blocked | claudecode | – | for claudecode · assembly · J3532 continuation: refresh and isolate HOS writers, publish rewrite receipts | J3532 |
 | J5314 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J5316 | mini | open (after J5245) | – | – | 019 picture · assembly · WW2 019 P-38: archive harvest, visual inspection and picture plan |  |
+| J5316 | mini | claimed | codex | 2026-12-10T13:07Z | 019 picture · assembly · WW2 019 P-38: archive harvest, visual inspection and picture plan |  |
 | J5317 | mini | blocked | claudecode | – | 022 script · for claudecode · review · WW2 022 Yamato: independent v03 opening read and changed-claims check |  |
 | J5319 | mini | blocked | claudecode | – | 021 sources · for claudecode · facts · WW2 021 Atlantic Wall: claims recheck of the lines changed in script v02 |  |
 | J5320 | mini | blocked | codex | – | 021 script · for codex · review · WW2 021 Atlantic Wall: stranger read of script v02 |  |
