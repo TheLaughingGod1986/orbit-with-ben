@@ -1,5 +1,5 @@
 {
-  "next_id": 5294,
+  "next_id": 5295,
   "jobs": [
     {
       "id": "J0001",
@@ -180598,6 +180598,11 @@
           "at": "2026-12-08T01:08Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-10T01:00:00Z"
+        },
+        {
+          "at": "2026-12-10T01:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J5294"
         }
       ],
       "remaining_action": "Await operator confirmation and fresh-session acceptance evidence for the Mini Codex permission settings; verify again 5 Dec 13:00 UTC, then resolve draft PR490.",
@@ -180622,10 +180627,11 @@
       "hold": {
         "type": "input",
         "condition": "J5131 (8 Dec 01:15Z, claudecode): NOT MET. All eight Mini ~/.codex hashes unchanged (codex-cli 0.160.0; config.toml efa1987b, rules default b6d57758 / studio e3b8c84f, five bin scripts 6a78c350/fd28bb4e/d701467a/6635f535/5e5d238b unchanged since 4-6 Nov); PR490 OPEN draft f521bcd3f1 (last update 17 Nov, no new comments/reviews); OWB #1353 through 7454187761, OWB #954, HOS #694 through 7488267679, HOS #180 and ww2-channel issues/comments since 6 Dec contain no operator confirmation or fresh-session scoped acceptance evidence. Authorized operator must confirm Mini configuration and supply that evidence; then resolve draft PR490. Retain approval controls and fallback routing; never retry J2007.",
-        "check_at": "2026-12-10T01:00:00Z",
+        "check_at": "2026-12-10T02:01:01+00:00",
         "last_recheck": "J5131",
         "checked_at": "2026-12-08T01:08:49+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5294"
       },
       "plain": "Let Codex run the studio's routine commands on the Mac mini without asking each time (needs you at the Mini)"
     },
@@ -466063,13 +466069,13 @@
       "stage": "picture",
       "after": "J4994",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-09T06:22Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-06T11:47Z",
-      "result": "Waiting for: Next NAS move window opens 10 Dec 01:00 UTC. Then: confirm tmux J4983-sweep is not running and ~/_desk/logs/J4983-sweep.done is absent (9 Dec files already moved aside as *.20261209), NAS mounted, and relaunch: tmux new -d -s J4983-sweep with python3 ~/_desk/J4983/run_sweep.py logging to ~/_desk/logs/J4983-sweep.log and exit code to ~/_desk/logs/J4983-sweep.done (resumes from sweep_state.json; next is [34/37] j3810-hos-listing-audit). 4 folders left at ~35 min each, so it should finish (.done=0) by about 03:30Z. Then run the read-only stdin inventory rerun (coverage, blocking by class, account sha unchanged), report and close",
+      "result": "",
       "history": [
         {
           "at": "2026-12-06T11:47Z",
@@ -466615,34 +466621,18 @@
           "at": "2026-12-09T06:22Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-10T01:00:00Z"
+        },
+        {
+          "at": "2026-12-10T01:01Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-10T01:00:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Run the last 4 folders ([34/37]-[37/37]) in the 10 Dec 01:00-06:00 UTC window, then the read-only inventory rerun",
       "plain": "Move old copies of HOS Flow scripts to the NAS overnight so the safety check can pass",
       "taskKeys": [
         "HOS:008"
-      ],
-      "progress": {
-        "step": 3,
-        "of": 6,
-        "at": "2026-12-09T06:22Z",
-        "by": "claudecode",
-        "plan": [
-          "Run 7 Dec window",
-          "Run 8 Dec window",
-          "Run 9 Dec window",
-          "Run 10 Dec window (last 4 folders)",
-          "Stdin inventory rerun",
-          "Report and close"
-        ],
-        "note": "06:24Z: 9 Dec window stopped cleanly at 06:19Z (.done=2, window end). Moved [25/37]-[33/37] with full SHA match (9 folde"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "Next NAS move window opens 10 Dec 01:00 UTC. Then: confirm tmux J4983-sweep is not running and ~/_desk/logs/J4983-sweep.done is absent (9 Dec files already moved aside as *.20261209), NAS mounted, and relaunch: tmux new -d -s J4983-sweep with python3 ~/_desk/J4983/run_sweep.py logging to ~/_desk/logs/J4983-sweep.log and exit code to ~/_desk/logs/J4983-sweep.done (resumes from sweep_state.json; next is [34/37] j3810-hos-listing-audit). 4 folders left at ~35 min each, so it should finish (.done=0) by about 03:30Z. Then run the read-only stdin inventory rerun (coverage, blocking by class, account sha unchanged), report and close",
-        "check_at": "2026-12-10T01:00:00Z",
-        "release": "auto"
-      }
+      ]
     },
     {
       "id": "J4984",
@@ -491785,6 +491775,37 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "done_ref": "6792a39f5a"
+    },
+    {
+      "id": "J5294",
+      "title": "Verify condition for J2040",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J2040: J5131 (8 Dec 01:15Z, claudecode): NOT MET. All eight Mini ~/.codex hashes unchanged (codex-cli 0.160.0; config.toml efa1987b, rules default b6d57758 / studio e3b8c84f, five bin scripts 6a78c350/fd28bb4e/d701467a/6635f535/5e5d238b unchanged since 4-6 Nov); PR490 OPEN draft f521bcd3f1 (last update 17 Nov, no new comments/reviews); OWB #1353 through 7454187761, OWB #954, HOS #694 through 7488267679, HOS #180 and ww2-channel issues/comments since 6 Dec contain no operator confirmation or fresh-session scoped acceptance evidence. Authorized operator must confirm Mini configuration and supply that evidence; then resolve draft PR490. Retain approval controls and fallback routing; never retry J2007.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J2040 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-10T01:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T01:01Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await operator confirmation and fresh-session acceptance evidence for the Mini Codex permission settings; verify again 5 Dec 13:00 UTC, then resolve draft PR490.",
+      "kind": "review",
+      "recheck_of": "J2040",
+      "due": "2026-12-10T02:01:01+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
