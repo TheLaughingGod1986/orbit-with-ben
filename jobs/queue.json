@@ -500415,6 +500415,11 @@
           "at": "2026-12-10T19:02Z",
           "by": "relay",
           "what": "condition verification queued: J5409"
+        },
+        {
+          "at": "2026-12-10T19:11Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-11T02:00:00Z"
         }
       ],
       "remaining_action": "Await the recorded review merge and bounded label acceptance in J5399",
@@ -500434,10 +500439,12 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "J5391 Chief KEEP recorded: ruling PR1864 exact dd7cc6c029 merged as 2bc586f768defe114802fae7ffe14563cfe0966c. J5388 correction already delivered; J5399 after J5388 owns bounded acceptance of WW2 PR432 and merge of accepted report PR431, then closes J5385. No repeated publication or full-script review; no production release.",
-        "check_at": "2026-12-10T20:02:05+00:00",
-        "recheck_task": "J5409"
+        "type": "input",
+        "condition": "MET (J5409, 19:14Z): J5391 done (PR1864 MERGED 2bc586f768 18:21Z); J5388 done (WW2 PR432 head 73bfba4); J5399 done 18:33Z: WW2 PR432 MERGED d098fb6 18:30Z, PR431 MERGED 493126a 18:30Z, OWB ruling PR1867 MERGED d359bb5. Only step left is J5399s own close of J5385, which is Chief-only. Chief: python3 scripts/jobs.py reopen J5385 --agent codex --reason \"J5399 KEEP; PR432/431 merged\" --git then done J5385. No production release, VO, spend or YouTube change.",
+        "check_at": "2026-12-11T02:00:00Z",
+        "last_recheck": "J5409",
+        "checked_at": "2026-12-10T19:11:25+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
