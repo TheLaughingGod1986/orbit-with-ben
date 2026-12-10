@@ -1,5 +1,5 @@
 {
-  "next_id": 5361,
+  "next_id": 5362,
   "jobs": [
     {
       "id": "J0001",
@@ -497867,6 +497867,35 @@
       "for": "codex",
       "kind": "review",
       "plain": "Read the Atlantic Wall v04 script fresh as a viewer and check the picture plan"
+    },
+    {
+      "id": "J5361",
+      "title": "WW2 022 Yamato: bounded v06 repair after J5350",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Follow the J5350 v05 Chief decision (recorded in J5350 result/thread; jobs/reviews/J5350/REVIEW.md). Required bounded v06 repair:\n1. P30 CODE_03A_SHELL_COMPARE: retain one useful physical comparison with correctly identified AP shell types. Remove the unnecessary calibre/range/specification pile-up from the cue, provenance and active claim ledger. Do not restore removed spoken clutter on screen. Keep the rounded AA statement; do not invent a disputed exact mount distribution.\n2. P34: remove the universal outrange-any-battleship assertion. Preserve the carrier stand-off explanation using a narrower directly supported claim, mapped explicitly in A19. The producer writes the wording; the independent reviewer verifies it.\n3. P15-P17: thin the wave clocks and aircraft/hit/list quantities around the causal point of concentrated hits on one side. Keep only numbers needed to explain the event, separated by explanation. Do not replace this with a new specification list or pad the story.\n4. Reconcile PACKAGING's Chapter 1 estimate (68-word opening: 31.875 seconds at 128 wpm, rounded 0:32). Update SCRIPT, new NARRATION_v06, active SOURCES, provenance, packaging and status together; preserve earlier versions and review history.\n5. Recompute full parity/hashes, <=21000 characters, <=100-word armour, <=384-word Chapter 5 including ending, source-or-diagram coverage, duration-weighted archive share >=50% (aim two-thirds), <=12-second holds, archive-ID gaps >=60 seconds and <=8 seconds of opening schematics. The v05 figures (83.27%, 11.48 s, 65.86 s, 0 s at 128 wpm) are planning evidence only and expire after trims. Recheck again against actual VO; no image/licence, heard-audio or moving-video approval follows.\n\nIntegration: keep #418/#421 and their superseded stack unmerged for now. Build one replacement v06 PR against main from exact review head cffc6e2, preserving prior evidence, identifying superseded PRs and distinguishing the repair delta from the full main-relative diff. No self-merge. After independent exact-head recheck, the elected Chief reviews the whole diff and green checks and verifies exact merged bytes before any positive script lock. This is not a separate authorization to merge or close existing PRs now.\n\n\nDo not take the independent review job. No spend, VO or live actions. Preserve P-38-first, fresh live balance and 10000 reserve. Demand J5349 is separate and does not block ready repair. Submit exact head and full-diff privacy checks; no self-merge or script lock.\n",
+      "ref": "",
+      "film": "022",
+      "stage": "script",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-10T13:38Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T13:38Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Repair the remaining text, diagram and metadata issues",
+      "kind": "script",
+      "plain": "Fix the remaining crowded figures and unsupported claim in the Yamato story"
     }
   ],
   "focus": [
