@@ -493942,15 +493942,20 @@
           "at": "2026-12-10T09:55Z",
           "by": "gemini",
           "what": "step 3 of 6 done: Verified masters: WAV 248,885,838 B (-19.3 LUFS, TP -3.4 dBFS, decode rc=0), MP3 20,741,420 B (-19.7 LUFS, TP -3.6 dBFS, decode rc=0); P3 ends 0:42.76 (ch00 0:42.88 <= 0:45 PASS), Ch1 main story starts 0:43.66 and finishes P4 at 0:56.42 (<= 1:00 PASS)"
+        },
+        {
+          "at": "2026-12-10T09:57Z",
+          "by": "gemini",
+          "what": "step 4 of 6 done: Built TIMED_SCRIBE_AUDIT_v01.json (62 runs, 2 priority checks: Gilke and P65 to), PARAGRAPH_TIMINGS_v01.json (73 paras), MEDIA_MANIFEST_v01.json (18 NAS files), and VO_REPORT.md"
         }
       ],
-      "remaining_action": "Building timed 62-run Scribe mismatch audit, paragraph timings, MEDIA_MANIFEST_v01.json, and VO_REPORT.md",
+      "remaining_action": "Creating clean WW2 worktree, committing verified VO receipts/audit/status, running pr_checks.py, and opening PR",
       "kind": "vo",
       "plain": "Recording the P-38 narration and checking its opening timing",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 6,
-        "at": "2026-12-10T09:55Z",
+        "at": "2026-12-10T09:57Z",
         "by": "gemini",
         "plan": [
           "Verify locked script and credits",
@@ -493960,7 +493965,7 @@
           "Open WW2 PR with receipts and status",
           "Queue listening review and post report"
         ],
-        "note": "Verified masters: WAV 248,885,838 B (-19.3 LUFS, TP -3.4 dBFS, decode rc=0), MP3 20,741,420 B (-19.7 LUFS, TP -3.6 dBFS,"
+        "note": "Built TIMED_SCRIBE_AUDIT_v01.json (62 runs, 2 priority checks: Gilke and P65 to), PARAGRAPH_TIMINGS_v01.json (73 paras),"
       },
       "taskKeys": [
         "WW2:019"
