@@ -1,5 +1,5 @@
 {
-  "next_id": 5356,
+  "next_id": 5357,
   "jobs": [
     {
       "id": "J0001",
@@ -497324,6 +497324,35 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J5356",
+      "title": "WW2 019 P-38: repair reviewed crops, captions and archive substitutions",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief ruling on J5338, Codex, 10 December 2026: BOUNDED FIX upheld. Repair WW2 019 PR #402 (b5ddb81) before independent recheck. This authorises reversible picture-plan/crop corrections only; no script/VO changes, paid generation, upload, scheduling or merge. Work in your own clean worktree. Preserve originals and v02 evidence; write v03 manifests, previews, checksums and plan beside them, and update the PR or open a clearly linked successor without deleting evidence.\n\nEvidence: Gemini's independent review https://github.com/TheLaughingGod1986/ww2-channel/pull/402#issuecomment-7585945037. Chief directly inspected full-size crop previews 11,25,40,49,51,52 and checked script lock, harvest notes, plan and provenance. Codex/Claude Code produced the input and cannot provide independent sign-off.\n\n1. Replace #40 in V47: use cleared Pacific landscape #33 at V47.1, #39 Bong at V47.2 and #38 McGuire/Lindbergh at V47.3, with labels matching actual identity and spoken timing. Recheck all same-ID gaps. #40 is Richard Bong in provenance/Commons, not Thomas McGuire as HARVEST_INSPECTION_v02 and ARCHIVE_HARVEST_v02 visual_note wrongly say. Correct the identity in v03 and explicitly document the superseded error. No portrait composite exception is granted.\n2. Test Gemini's crop proposals: #11 [15,55,2985,1726], #25 [0,820,3713,2909], #51 [0,320,6162,3786]. Inspect rendered full-resolution crops for head/aircraft/boots preservation, scan borders and damage; the proposed coordinates are not automatic KEEP. Update all effective segment rectangles and manifest hashes consistently.\n3. Chief editorial ruling: remove #49 from all five slots and #52 from V66.1. Their pin-up art need not carry this engineering story; do not treat this as a blanket policy prohibition or change to Rule 13. Retain original bytes as evidence. Replace #49 with already-cleared suitable aircraft photos #50/#51/#26/#58/#25/#59 only when subject, period and >=60s same-ID gap work. For #52 use a distinct source-backed code diagram of camera-equipped reconnaissance nose versus gun nose, followed by #64's actual reconnaissance photograph and the existing distinct V66.3 explanatory view. Specify geometry and source, no invented internal camera detail, no text-only filler. This scopes the diagram plan only; full rendering remains downstream. Never substitute a fighter photo labelled F-5, repeat #64 back-to-back, or restore held IDs. Keep archive share >=50%, aiming for two-thirds.\n4. Replace all seven 'Contextual archive:' captions with documentary location/type/date text supported by each replacement's provenance. Never imply #59 J-10 is proof of factory dive flaps. Source cues remain reference only.\n5. Correct #51 Texas Jewell II, #60 328650 and #39 medal-below-crop notes, plus #40 identity above. Preserve concurrent PR #396 vo:review or any newer valid Chief VO state; do not restore vo:todo from PR #402.\n6. Deliver v03 exact source rectangles, full-resolution previews/contact sheets, hash receipt, change list and recomputed continuity/hold/repeat/archive-share checks. Retain #20 rejection, #12 replacement and #64 AFHRA attribution limits. Small originals permit no detail zoom. Check every replacement for Rule 13 and historical context.\n\nTiming remains provisional on p38_vo_v01 1296.28s. J5324's pending Chief ruling on pronunciation and VO acceptance is separate, not waived here. Any approved take/pickup change requires re-timing and rechecking <=12s holds, >=60s same-ID gaps and <=8s opening schematics. No assembly until independent picture acceptance/merge AND J5324/Chief VO acceptance. When repair is complete, hand to the dependent independent Gemini review; do not self-approve or mark the film picture stage done.\n",
+      "ref": "J5338; https://github.com/TheLaughingGod1986/ww2-channel/pull/402#issuecomment-7585945037",
+      "film": "019",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-10T12:47Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T12:47Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Repair the P-38 picture plan and deliver corrected previews for independent review",
+      "kind": "assembly",
+      "plain": "Fixing the P-38 photographs and captions before editing"
     }
   ],
   "focus": [
