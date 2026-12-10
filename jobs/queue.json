@@ -491710,15 +491710,20 @@
           "at": "2026-12-10T00:23Z",
           "by": "claudecode",
           "what": "step 3 of 4 done: PR #1842 opened; 52 unit tests OK; dry run OK (3 rounds, would push)"
+        },
+        {
+          "at": "2026-12-10T00:26Z",
+          "by": "claudecode",
+          "what": "step 4 of 4 done: CI green on PR #1842"
         }
       ],
-      "remaining_action": "Waiting for CI on PR #1842, then park for Chief",
+      "remaining_action": "Chief review and merge of PR #1842",
       "kind": "assembly",
       "plain": "Make the board publisher recover automatically if a git timeout leaves stale lock files",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-10T00:23Z",
+        "at": "2026-12-10T00:26Z",
         "by": "claudecode",
         "plan": [
           "Read board_publish worktree code",
@@ -491726,7 +491731,7 @@
           "Tests and dry run",
           "PR, CI, park for Chief"
         ],
-        "note": "PR #1842 opened; 52 unit tests OK; dry run OK (3 rounds, would push)"
+        "note": "CI green on PR #1842"
       }
     }
   ],
