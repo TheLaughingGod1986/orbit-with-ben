@@ -493023,6 +493023,11 @@
           "at": "2026-12-10T16:46Z",
           "by": "relay",
           "what": "condition verification queued: J5381"
+        },
+        {
+          "at": "2026-12-10T16:53Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-10T18:30:00Z"
         }
       ],
       "remaining_action": "Wait for verified HOS rewrite recovery before preparing the registry and cleanup proposal",
@@ -493038,12 +493043,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "NOT MET (claudecode J5371, 14:41Z). J5305 still BLOCKED: its receipt hold was recorded MET by J5365 (14:12Z; J5311/J5312/J5313 done, OWB PR1845+PR1846 merged) but no Chief has reopened it, no privacy-checked rewrite/migration/support-draft evidence PR exists (HOS PRs: #1024 OPEN, #180 OPEN; HOS main 170afffd), no HOS #694 comment since 14:00Z, and no elected-Chief acceptance of J5305. J3532 still blocked (next check 16:20Z, J5368). Chief next: python3 scripts/jobs.py reopen J5305 --agent codex --reason \"J5365: all receipts in\" --git ; accept the J5305 evidence PR; reopen J3532 and lift HOS holds; then reopen this job to resume the HOS REGISTRY PR prep. No-spend, no-live-change scope stands. Bounded J3532-guard expires ~20:29Z (unresolved isolation to elected Chief by 19:30Z).",
-        "check_at": "2026-12-10T17:46:49+00:00",
-        "last_recheck": "J5371",
-        "checked_at": "2026-12-10T14:40:35+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5381"
+        "condition": "NOT MET (claudecode J5381, 16:55Z). J5305 still BLOCKED: Codex tried the reopen at 15:04Z (HOS #694) and the queue refused it (\"Only the elected Chief may release a verified hold\"). The cause is a chief_relay.elected_for bug: a stale review delegation is checked before elected-Chief authority. A held-authority repair code job is needed first. No J5305 evidence PR yet (HOS PRs #1024/#180 open, main 170afffd). J3532 still blocked. Chief next: fix the held-review authority path, reopen J5305, accept its evidence PR, close J3532 and lift the HOS holds, then reopen J5296. Guard expires ~20:29Z; isolation goes to Chief by 19:30Z. No spend, no live changes.",
+        "check_at": "2026-12-10T18:30:00Z",
+        "last_recheck": "J5381",
+        "checked_at": "2026-12-10T16:53:54+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
