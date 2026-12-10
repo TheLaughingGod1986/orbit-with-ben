@@ -495862,6 +495862,11 @@
           "at": "2026-12-10T20:59Z",
           "by": "relay",
           "what": "condition verification queued: J5421"
+        },
+        {
+          "at": "2026-12-10T21:01Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-11T03:00:00Z"
         }
       ],
       "remaining_action": "Publish the finished review through Claude Code, then send it for the final script decision",
@@ -495884,10 +495889,12 @@
         "WW2:020"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j5329-viewer-v02 codex/j5329-viewer-v02",
-        "check_at": "2026-12-10T21:59:44+00:00",
-        "recheck_task": "J5421"
+        "type": "input",
+        "condition": "NOT MET (J5421, 21:01Z): review commit 475ad18 (VIEWER_TEST_v02.md, verdict FIX) sits unpushed in /Volumes/MiniWork/scratch/j5329-viewer-v02; ww2 origin has no codex/j5329-viewer-v02 branch and no PR. Waits on publish job J5422 (Claude Code privacy review + push + PR). MET when J5422 is done and the ww2 PR exists; then Chief reopens J5329 to close it and route to the script decision.",
+        "check_at": "2026-12-11T03:00:00Z",
+        "last_recheck": "J5421",
+        "checked_at": "2026-12-10T21:01:35+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
