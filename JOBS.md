@@ -100,6 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5304 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J4944 via Claude Code after privacy review (538c575aa1) |  |
 | J5305 | mini | open | – | – | for claudecode · assembly · J3532 continuation: refresh and isolate HOS writers, publish rewrite receipts | J3532 |
 | J5306 | mini | open | – | – | review · Verify condition for J4643 |  |
+| J5307 | mini | open | – | – | for claudecode · assembly · J3532 FIX: sanitize personal identity reintroduced by PR1024 carry commit | J3532 |
 
 Recently finished:
 
