@@ -108,11 +108,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5405 | mini | open | – | – | review · Verify condition for J3583 |  |
 | J5406 | mini | open | – | – | review · Verify condition for J3584 |  |
 | J5407 | mini | open | – | – | review · Verify condition for J3585 |  |
-| J5408 | mini | claimed | claudecode | 2026-12-10T21:03Z | review · Verify condition for J5305 |  |
 | J5409 | mini | open | – | – | review · Verify condition for J5385 |  |
 
 Recently finished:
 
+- J5408 done: Verify condition for J5305 (done)
 - J5403 done: Verify condition for J5202 (done)
 - J5402 done: Verify condition for J4643 (done)
 - J5401 done: Verify condition for J3580 (Condition not satisfied: J3580 stays blocked, re-held (type=input, recheck J5401, next check 2026-12-12T13:35:00Z). Verified 10 Dec 18:38Z: (1) FOH Shorts remain paused (ww2 Rule 1, J4095/J4096/J4693/J4700): J4893/J4894 are done and J4101 reopened 10 Dec 18:06Z (J5392, deadline 10 Dec 22:00Z) but J4101 is still open with no Chief/Ben verdict resuming Shorts; (2) reserve second-Short 7d referral gate unmet: 008-S1 (J3579) is still blocked (re-held by J5400 to 12 Dec 13:30Z), unbuilt/unaired, and both live pilot Shorts failed 7d referrals 0/10 (J3648, J4105/J4740); (3) 008 post-reset v02 VO (J3823) is still blocked at 4/6 (J5060, bigChannelUntil 12 Dec, next check 12 Dec 13:05Z) with no 02_Voiceover files on disk/NAS and status.json air: null. Queue-only update; zero spend, uploads or schedule changes.)
@@ -134,4 +134,3 @@ Do now
 - J5395 done: Verify condition for J5364 (done)
 - J5394 done: Verify condition for J5066 (J5066 condition NOT MET: live YT Analytics API (WW2) has no retention rows for RqYjADxvJy8 (9 views) or aW1cF9DPcY8 (10 views); control qfc6EBStOfo returns 100 rows. Snapshot 10 Dec agrees. J5066 kept blocked, recheck recorded (last_recheck J5394), next check 2026-12-14T18:00Z. Evidence ~/_desk/J5394/curves_2026-12-10.json.)
 - J5393 done: Verify condition for J4861 (done)
-- J5392 done: Verify condition for J4101 (done)
