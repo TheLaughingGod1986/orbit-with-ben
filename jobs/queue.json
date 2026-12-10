@@ -327124,17 +327124,22 @@
           "at": "2026-12-10T08:27Z",
           "by": "claudecode",
           "what": "step 3 of 6 done: Rehearsal passed (0 left, 3,722 mapped/0 dropped, fsck ok, main tree 4272c151 unchanged, 211/211 pins). Lease push 869 heads+tags 08:25-08:27Z, drift 0, live = rewrite (0 mismatches); new main 170afffd"
+        },
+        {
+          "at": "2026-12-10T08:32Z",
+          "by": "claudecode",
+          "what": "step 4 of 6 done: Second fresh-clone scan 0 addresses on 870 refs after repointing MacBook rescue branch; guard tmux J3532-guard 12 h; HOS #1024 carries #997"
         }
       ],
-      "remaining_action": "Fresh-clone address scan, then fresh HOS copies on each machine and the PR 997 carry",
+      "remaining_action": "Fresh clones on MacBook slots + cloud, J5202 repoint to HOS #1024, lift hold, support request (Chief/Ben)",
       "due": "2026-11-30T12:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "mini_only": true,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 6,
-        "at": "2026-12-10T08:27Z",
+        "at": "2026-12-10T08:32Z",
         "by": "claudecode",
         "plan": [
           "Drift check, fresh bundle, re-rehearsal",
@@ -327144,7 +327149,7 @@
           "Fresh copies on every machine",
           "Reopen PR 997, support draft, report"
         ],
-        "note": "Rehearsal passed (0 left, 3,722 mapped/0 dropped, fsck ok, main tree 4272c151 unchanged, 211/211 pins). Lease push 869 h"
+        "note": "Second fresh-clone scan 0 addresses on 870 refs after repointing MacBook rescue branch; guard tmux J3532-guard 12 h; HOS"
       }
     },
     {
