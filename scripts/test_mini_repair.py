@@ -85,6 +85,18 @@ class Repos(unittest.TestCase):
         self.assertEqual(sh(self.mini, "rev-parse", "HEAD"), sh(self.mini, "rev-parse", "origin/main"))
         self.assertEqual(sh(self.origin, "rev-parse", "refs/heads/rescue/mini-2026-10-14-mini"), local)
 
+    def test_rewritten_origin_history_is_never_pushed(self):
+        # J3532/J5305: origin's history rewritten (no shared commit); a rescue push would bring the old history back
+        sh(self.seed, "checkout", "-q", "--orphan", "rewritten")
+        sh(self.seed, "commit", "-qm", "rewritten root")
+        sh(self.seed, "push", "-q", "-f", "origin", "rewritten:main")
+        before = sh(self.mini, "rev-parse", "HEAD")
+        res = mr.unblock(self.mini, True, "2026-12-10")
+        self.assertFalse(res["ok"], res)
+        self.assertIn("fresh clone", " ".join(res["actions"]))
+        self.assertEqual(sh(self.mini, "rev-parse", "HEAD"), before)
+        self.assertNotIn("rescue", sh(self.origin, "for-each-ref", "--format=%(refname)"))
+
     def test_clean_checkout_just_fast_forwards(self):
         res = mr.unblock(self.mini, True, "2026-10-14")
         self.assertTrue(res["ok"])

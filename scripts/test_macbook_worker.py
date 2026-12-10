@@ -496,6 +496,24 @@ class Diverged(unittest.TestCase):
             self.assertIn("macbook-worker/rescue-", kept)
             self.assertFalse(mw.rescue_diverged(t / "b"))  # nothing left to rescue
 
+    def test_unrelated_history_is_never_pushed_or_reset(self):
+        with tempfile.TemporaryDirectory() as t:
+            t = pathlib.Path(t)
+            g = lambda *a, cwd: subprocess.run(["git", *a], cwd=cwd, check=True, capture_output=True, text=True).stdout  # noqa: E731
+            g("init", "-q", "--bare", "-b", "main", str(t / "origin.git"), cwd=t)
+            g("clone", "-q", str(t / "origin.git"), str(t / "a"), cwd=t)
+            g("config", "user.email", "x@y", cwd=t / "a"); g("config", "user.name", "x", cwd=t / "a")
+            (t / "a" / "f").write_text("1"); g("add", "f", cwd=t / "a"); g("commit", "-qm", "old", cwd=t / "a")
+            g("push", "-q", "origin", "main", cwd=t / "a")
+            g("clone", "-q", str(t / "origin.git"), str(t / "b"), cwd=t)   # stale clone on the old history
+            g("checkout", "-q", "--orphan", "new", cwd=t / "a"); g("commit", "-qm", "rewritten", cwd=t / "a")
+            g("push", "-q", "-f", "origin", "new:main", cwd=t / "a")        # history rewrite on the remote
+            before = g("rev-parse", "main", cwd=t / "b")
+            self.assertFalse(mw.rescue_diverged(t / "b"))
+            self.assertIn("no history", mw.RESCUE_WHY)
+            self.assertEqual(g("rev-parse", "main", cwd=t / "b"), before)
+            self.assertNotIn("rescue", g("ls-remote", str(t / "origin.git"), cwd=t))
+
     def _diverged_clone(self, t):
         g = lambda *a, cwd: subprocess.run(["git", *a], cwd=cwd, check=True, capture_output=True, text=True).stdout  # noqa: E731
         g("init", "-q", "--bare", "-b", "main", str(t / "origin.git"), cwd=t)
