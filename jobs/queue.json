@@ -494174,10 +494174,10 @@
       "stage": "picture",
       "after": "J5245",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-10T10:09Z",
-      "eta": "2026-12-10T12:09Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-10T09:38Z",
       "result": "",
@@ -494206,6 +494206,11 @@
           "at": "2026-12-10T10:23Z",
           "by": "claudecode",
           "what": "step 0 of 4 done: 6/32 harvested and viewed (#12 low-res conditional; #10/#11 border crops). Estimated plan: 159 segs, 64.4% archive, V59 over 12 s at 135 wpm. Draft WW2 PR #402"
+        },
+        {
+          "at": "2026-12-10T10:23Z",
+          "by": "claudecode",
+          "what": "released: Harvest still running detached: tmux J5316-harvest, log ~/_desk/logs/J5316-harvest.log, exit file ~/_desk/logs/J5316-harvest.done (0 = masters copied to NAS studio-live 019/03_Picture and SHA-256 verified). Wikimedia is rate-limiting originals; rerun /Volumes/MiniWork/scratch/J5316-run.sh for any harvest_failed ID (evidence cached, existing files skipped). Worktree /Volumes/MiniWork/scratch/J5316-wt branch j5316-p38-harvest, draft WW2 PR #402: tools, HARVEST_INSPECTION_v01.md (6/32 viewed), PICTURE_PLAN_v01.json (estimate only). Next: view the other 26 incl. #64, write visual_result, rebuild plan with --harvest, Chief review."
         }
       ],
       "remaining_action": "Finish harvest of the remaining P-38 photos, view all 26 left (incl. #64 F-5A), then finalise the plan",
