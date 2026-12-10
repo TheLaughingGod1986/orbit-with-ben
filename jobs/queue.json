@@ -1,5 +1,5 @@
 {
-  "next_id": 5430,
+  "next_id": 5437,
   "jobs": [
     {
       "id": "J0001",
@@ -504198,6 +504198,227 @@
       "taskKeys": [
         "WW2:021"
       ]
+    },
+    {
+      "id": "J5430",
+      "title": "FOH 018 Stuka: switch to the test title before it goes public on 15 Dec",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Ben, 10 Dec 2026 in chat: 'Ok let's do some test', after the breakout-channel study (orbit-with-ben 05_Analytics/BREAKOUT_CHANNELS_2026-12-10.md). Test plan and pass marks: orbit-with-ben 05_Analytics/tests/BREAKOUT_TESTS_2026-12.md.\n\nTest 1: the curiosity title. YR4Hbvg5-iw is scheduled Private for Tue 15 Dec 2026 17:00Z.\n\n1. **Read the live listing first** (AGENTS.md lesson 8). Use the FOH Studio browser (CDP 9222, reuse_page) and check the channel id is UCu94mInMFosxu3W0H6jlI6Q. If the title or description differs from 11_Upload-Package, someone edited it by hand: keep that edit, copy it into the records, and make only this change on top.\n2. **If a title Test & Compare is set on this video, change nothing.** Changing the title would delete the test, which is on the Never list. Park the job for the Chief with the test's state.\n3. **Set the title to** \"The Dive Bomber Built to Pull Out Even If Its Pilot Blacked Out\". It is backed by NARRATION_v01 line 3: \"fly itself back into the sky even if its pilot blacked out at six G\".\n4. **Start description line 1 with** \"Ju 87 Stuka: how the automatic dive pull-out worked, and how it could save a pilot who blacked out at 6 G.\" Keep the rest of DESCRIPTION_v01 after it.\n5. **Change nothing else:** thumbnail, privacy and schedule stay as they are. No public playback.\n6. **Records, in the same commit:** 11_Upload-Package TITLE/DESCRIPTION v02, status.json title, a PACKAGING.md note naming this test, and a line in the results table of orbit-with-ben 05_Analytics/tests/BREAKOUT_TESTS_2026-12.md. Read the change back in Studio and through the Data API.\n\nMosquito (12 Dec) keeps its search-led title as the control.",
+      "ref": "",
+      "film": "018",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-10T23:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T23:54Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Reload Studio, confirm no title test is set, set the test title and description line 1, update the records",
+      "due": "2026-12-14T18:00:00Z",
+      "kind": "studio",
+      "plain": "Changes the Stuka film's title to a curiosity-style test title before it goes public on Tuesday"
+    },
+    {
+      "id": "J5431",
+      "title": "FOH 014 Dambusters: finish the picture edit for Ben's watch (test 2)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Ben, 10 Dec 2026 in chat: 'Ok let's do some test', after the breakout-channel study (orbit-with-ben 05_Analytics/BREAKOUT_CHANNELS_2026-12-10.md). Test plan and pass marks: orbit-with-ben 05_Analytics/tests/BREAKOUT_TESTS_2026-12.md.\n\nChief exception (claude, 10 Dec, on Ben's instruction): this film is released from the 3 Dec 6/6 score hold as a deliberate test of whether search demand matters. It covers this film only. FOH Shorts stay paused (rule 1). Every other gate stands: claims, picture rules, QA, and Ben's watch before upload.\n\nTest 2: a person-led hook. The narration passed (J3586; 02_Voiceover/LISTENING_REVIEW.md, J4460). The archive is 36 official UK public-domain photos (03_Picture/ARCHIVE_PROVENANCE.md v02).\n\n- Build the picture edit to the timed narration under ww2 studio/RULES.md rule 1 (holds and repeat limits). Then assemble, mix to about -14 LUFS, and run every gate the channel uses.\n- Send the cut to Ben's watch with `jobs.py awaits`.\n- **Target air: Sat 19 Dec 2026 17:00 London**, if Ben passes it by Thu 17 Dec 18:00. Otherwise Sat 2 Jan.\n- Use real moving or archive picture where it exists. Mark AI reconstructions as such.\n- Planned title: \"The Engineer Who Tested a Dam-Busting Bomb With His Children's Marbles\" (narration line 25). The thumbnail and listing follow it.\n- Long work runs detached, with a .done file.",
+      "ref": "",
+      "film": "014",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-10T23:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T23:54Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Cut the picture to the passed narration, assemble, run every gate, send the cut to Ben's watch",
+      "due": "2026-12-17T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Finishes the Dambusters film's pictures and edit so Ben can watch it, as one of the new title tests"
+    },
+    {
+      "id": "J5432",
+      "title": "FOH 014 Dambusters: thumbnail for the person-led test title",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Ben, 10 Dec 2026 in chat: 'Ok let's do some test', after the breakout-channel study (orbit-with-ben 05_Analytics/BREAKOUT_CHANNELS_2026-12-10.md). Test plan and pass marks: orbit-with-ben 05_Analytics/tests/BREAKOUT_TESTS_2026-12.md.\n\nChief exception (claude, 10 Dec, on Ben's instruction): this film is released from the 3 Dec 6/6 score hold as a deliberate test of whether search demand matters. It covers this film only. FOH Shorts stay paused (rule 1). Every other gate stands: claims, picture rules, QA, and Ben's watch before upload.\n\nMake two thumbnails for the title \"The Engineer Who Tested a Dam-Busting Bomb With His Children's Marbles\".\n\n- Base each one on one strong real image: the 1943 bouncing-bomb trial photographs or a breached dam (03_Picture/ARCHIVE_PROVENANCE.md v02). Hook text is 2 to 3 words and never repeats the title (e.g. KIDS' MARBLES?).\n- Check each one at 168 px (thumb_preview.py) and keep the text clear of the duration badge.\n- Record both in 08_Thumbs with their sources. Add a THUMB_LEDGER row when one goes live.",
+      "ref": "",
+      "film": "014",
+      "stage": "thumbs",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-10T23:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T23:54Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Build two thumbnail options that match the Barnes Wallis hook, check them at phone size, record them",
+      "due": "2026-12-16T18:00:00Z",
+      "kind": "thumb",
+      "plain": "Makes a thumbnail for the Dambusters test film that matches its new story-style title"
+    },
+    {
+      "id": "J5433",
+      "title": "FOH 010 Hobart's Funnies: picture edit for Ben's watch (test 3)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Ben, 10 Dec 2026 in chat: 'Ok let's do some test', after the breakout-channel study (orbit-with-ben 05_Analytics/BREAKOUT_CHANNELS_2026-12-10.md). Test plan and pass marks: orbit-with-ben 05_Analytics/tests/BREAKOUT_TESTS_2026-12.md.\n\nChief exception (claude, 10 Dec, on Ben's instruction): this film is released from the 3 Dec 6/6 score hold as a deliberate test of whether search demand matters. It covers this film only. FOH Shorts stay paused (rule 1). Every other gate stands: claims, picture rules, QA, and Ben's watch before upload.\n\nTest 3: a person-led hook. The narration is on file: 02_Voiceover/hobarts_funnies_vo_v01_TAKE.json, VO_REPORT.md and AUDIO_REVIEW_J4213.md. The stage shows done (J3517). Don't regenerate it. If any audio fault is still open, patch only that part, within the existing rules.\n\n- Use the sources in 03_Picture/ARCHIVE_PROVENANCE.md. Build the picture plan and the edit to the timed narration under ww2 studio/RULES.md rule 1. Then assemble, mix and run every gate.\n- Send the cut to Ben's watch with `jobs.py awaits`.\n- **Target air: Tue 22 Dec 2026 17:00 London**, if Ben passes it by Sun 20 Dec 18:00. Otherwise Tue 5 Jan.\n- Planned title: \"Britain Forced Out Its Best Tank General. Then It Needed Him for D-Day\" (narration lines 15 and 17: retired in March 1940, Home Guard lance-corporal, recalled by Churchill).\n- Long work runs detached, with a .done file.",
+      "ref": "",
+      "film": "010",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-10T23:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T23:54Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Plan and cut the picture to the existing narration, assemble, run every gate, send the cut to Ben's watch",
+      "due": "2026-12-20T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Builds the pictures and edit for the Hobart's Funnies film so Ben can watch it, as another title test"
+    },
+    {
+      "id": "J5434",
+      "title": "FOH 010 Hobart's Funnies: thumbnail for the person-led test title",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Ben, 10 Dec 2026 in chat: 'Ok let's do some test', after the breakout-channel study (orbit-with-ben 05_Analytics/BREAKOUT_CHANNELS_2026-12-10.md). Test plan and pass marks: orbit-with-ben 05_Analytics/tests/BREAKOUT_TESTS_2026-12.md.\n\nChief exception (claude, 10 Dec, on Ben's instruction): this film is released from the 3 Dec 6/6 score hold as a deliberate test of whether search demand matters. It covers this film only. FOH Shorts stay paused (rule 1). Every other gate stands: claims, picture rules, QA, and Ben's watch before upload.\n\nMake two thumbnails for \"Britain Forced Out Its Best Tank General. Then It Needed Him for D-Day\".\n\n- Base each one on one strong real image: a Hobart portrait or one of the specialist tanks, sourced in 03_Picture/ARCHIVE_PROVENANCE.md. Hook text is 2 to 3 words and never repeats the title (e.g. FIRED. THEN NEEDED.).\n- Check each one at 168 px and keep the text clear of the duration badge. Record both in 08_Thumbs with their sources.",
+      "ref": "",
+      "film": "010",
+      "stage": "thumbs",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-10T23:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T23:54Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Build two thumbnail options that match the Hobart hook, check them at phone size, record them",
+      "due": "2026-12-19T18:00:00Z",
+      "kind": "thumb",
+      "plain": "Makes a thumbnail for the Hobart's Funnies test film that matches its story-style title"
+    },
+    {
+      "id": "J5435",
+      "title": "HOS 011 Anesthesia: human-story test title and description line 1",
+      "needs": "cloud",
+      "repo": "hos",
+      "body": "Ben, 10 Dec 2026 in chat: 'Ok let's do some test', after the breakout-channel study (orbit-with-ben 05_Analytics/BREAKOUT_CHANNELS_2026-12-10.md). Test plan and pass marks: orbit-with-ben 05_Analytics/tests/BREAKOUT_TESTS_2026-12.md.\n\nTest 4. HOS 011 Anesthesia airs Thu 17 Dec 18:00 London, with Thu 24 Dec as the fallback. Its current title is \"Anesthesia: The Day Surgery Stopped Hurting\".\n\n- Write a title that leads with the human story the script actually tells: who it was, what they risked or suffered, and what changed. Take every word from the locked narration and SOURCES.md. No invented drama, no fear framing, no hedges.\n- Keep the search phrase (\"anesthesia\" or \"first anesthesia\") in description line 1.\n- Score the new title and the current one with vidIQ title score (10 credits at most) and record both. The new title goes up anyway: this is the test.\n- Write it into the 011 upload package in history-of-science (a PR from a fresh clone with a non-personal identity, never the old history). Add it to the results table in orbit-with-ben 05_Analytics/tests/BREAKOUT_TESTS_2026-12.md.\n- No change to a live video.",
+      "ref": "",
+      "film": "011",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-10T23:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T23:54Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Pick the human hook from the 011 script, write the title and description line 1, record them in the package and the test plan",
+      "due": "2026-12-14T18:00:00Z",
+      "kind": "listing",
+      "plain": "Writes a story-style title for the History of Science anesthesia film, as one of the new title tests"
+    },
+    {
+      "id": "J5436",
+      "title": "Breakout tests: read the results and report to Ben",
+      "needs": "cloud",
+      "repo": "owb",
+      "body": "Ben, 10 Dec 2026 in chat: 'Ok let's do some test', after the breakout-channel study (orbit-with-ben 05_Analytics/BREAKOUT_CHANNELS_2026-12-10.md). Test plan and pass marks: orbit-with-ben 05_Analytics/tests/BREAKOUT_TESTS_2026-12.md.\n\nReadout on Thu 24 Dec, after the 48-hour reads for SLEEP01, Mosquito, Stuka, Every Planet, HOS 011 and Dambusters. Add Hobart's Funnies on 24 Dec if it aired on the 22nd.\n\n- Fill the results table in orbit-with-ben 05_Analytics/tests/BREAKOUT_TESTS_2026-12.md from the first-day and 48-hour Studio reads: times shown, click rate, and 7-day views where available.\n- Judge each film against its pass mark (300+ shown in 48 h, 3%+ click rate, 100+ views in 7 days) and against the channel's baseline.\n- Tell Ben in plain words what passed and what it changes: titles, the 6/6 search rule, people-led topics, Orbit formats.\n- Rule changes go to the Chief as LEARNINGS rows with the evidence.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-10T23:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T23:54Z",
+          "by": "claude",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-10T23:54Z",
+          "by": "claude",
+          "what": "date hold to 2026-12-24T19:00Z (time is the whole condition)"
+        }
+      ],
+      "remaining_action": "Fill the results table from the 48-hour Studio reads, judge each against its pass mark, tell Ben what changes",
+      "due": "2026-12-24T21:00:00Z",
+      "kind": "review",
+      "plain": "Collects the first results of the new title and format tests across all three channels and reports them to Ben",
+      "hold": {
+        "type": "date",
+        "condition": "The 48-hour reads for the December breakout tests are in (Thu 24 Dec 2026 19:00Z)",
+        "check_at": "2026-12-24T19:00:00Z",
+        "release": "auto"
+      }
     }
   ],
   "focus": [
