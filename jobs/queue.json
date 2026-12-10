@@ -499946,13 +499946,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-10T17:04Z",
-      "eta": "2026-12-10T17:34Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-10T16:47Z",
-      "result": "",
+      "result": "Chief ruling: APPROVE merge of OWB PR1863 at 60f162619224efb4ddf414ec317d8a36ea5e2a7b as historical J5364 hold evidence only. Whole three-file diff privacy-clean; owner branch, main target, no fork; mechanical audit reproduced byte-for-byte from WW2 b47568c. No CI triggered because jobs paths are excluded. GraphQL merge failed 17:05Z; REST retry returned invalid/empty JSON; read-back still OPEN, MERGEABLE, exact head, no merge commit. Retry GitHub merge after fresh authority/head/check read; never infer merged. Parent J5364 stays held for separate J5378 FIX disposition (WW2 PR429 head 210285d665bf75b5288dd3e77ca5648d3c40328a). No script lock, production PASS, spend or live changes.",
       "history": [
         {
           "at": "2026-12-10T16:47Z",
@@ -499988,6 +499988,11 @@
           "at": "2026-12-10T17:05Z",
           "by": "codex",
           "what": "step 2 of 3 done: Reviewed all three files and reproduced audit exactly. Merge request returned a GitHub error; reading back before retry."
+        },
+        {
+          "at": "2026-12-10T17:06Z",
+          "by": "codex",
+          "what": "blocked: Chief ruling: APPROVE merge of OWB PR1863 at 60f162619224efb4ddf414ec317d8a36ea5e2a7b as historical J5364 hold evidence only. Whole three-file diff privacy-clean; owner branch, main target, no fork; mechanical audit reproduced byte-for-byte from WW2 b47568c. No CI triggered because jobs paths are excluded. GraphQL merge failed 17:05Z; REST retry returned invalid/empty JSON; read-back still OPEN, MERGEABLE, exact head, no merge commit. Retry GitHub merge after fresh authority/head/check read; never infer merged. Parent J5364 stays held for separate J5378 FIX disposition (WW2 PR429 head 210285d665bf75b5288dd3e77ca5648d3c40328a). No script lock, production PASS, spend or live changes."
         }
       ],
       "remaining_action": "Verify the merge and record the continuing Atlantic Wall hold",
@@ -500016,7 +500021,12 @@
       },
       "taskKeys": [
         "WW2:021"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "Chief ruling: APPROVE merge of OWB PR1863 at 60f162619224efb4ddf414ec317d8a36ea5e2a7b as historical J5364 hold evidence only. Whole three-file diff privacy-clean; owner branch, main target, no fork; mechanical audit reproduced byte-for-byte from WW2 b47568c. No CI triggered because jobs paths are excluded. GraphQL merge failed 17:05Z; REST retry returned invalid/empty JSON; read-back still OPEN, MERGEABLE, exact head, no merge commit. Retry GitHub merge after fresh authority/head/check read; never infer merged. Parent J5364 stays held for separate J5378 FIX disposition (WW2 PR429 head 210285d665bf75b5288dd3e77ca5648d3c40328a). No script lock, production PASS, spend or live changes.",
+        "check_at": "2026-12-10T23:06:05+00:00"
+      }
     }
   ],
   "focus": [
