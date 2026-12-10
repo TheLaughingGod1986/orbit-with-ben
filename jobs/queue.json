@@ -496778,9 +496778,14 @@
           "at": "2026-12-10T12:18Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T12:21Z",
+          "by": "macbook-2",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "Repair the Yamato draft and submit an exact revision for independent review",
+      "remaining_action": "Branching from #414 head 0be9768672 and auditing v04 files + J5334 ruling items",
       "kind": "script",
       "plain": "Repair the remaining Yamato story and picture-plan faults",
       "rerouted_from": {
@@ -496792,12 +496797,17 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-10T12:18Z",
+        "step": 1,
+        "of": 5,
+        "at": "2026-12-10T12:21Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Branch from #414 and audit v04",
+          "Repair narration and script cues (v05)",
+          "Rebuild SOURCES ledger and metadata",
+          "Verify parity, hashes, picture plan and checks",
+          "Push PR to main and post report"
+        ]
       }
     },
     {
