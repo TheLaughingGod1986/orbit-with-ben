@@ -105,10 +105,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5397 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (7d): "How Isaac Newton Proved Gravity Using the Moon" (wiyfRnsTfTY) |  |
 | J5398 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (48h): "Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) |  |
 | J5405 | mini | open | – | – | review · Verify condition for J3583 |  |
-| J5409 | mini | claimed | claudecode | 2026-12-10T21:10Z | review · Verify condition for J5385 |  |
 
 Recently finished:
 
+- J5409 done: Verify condition for J5385 (J5385 hold MET: J5391/J5388/J5399 done; WW2 PR432+431 and OWB PR1864+1867 merged. wait --recheck recorded; Chief to reopen+close J5385.)
 - J5408 done: Verify condition for J5305 (done)
 - J5407 done: Verify condition for J3585 (done)
 - J5406 done: Verify condition for J3584 (Condition not satisfied; J3584 stays blocked (type=input, recheck J5406, next check 2026-12-11T19:00:00Z). Verified 10 Dec ~19:09Z: (1) New Field Order History Shorts remain paused under ww2 studio/RULES.md rule 1 until J4101's 004/005/015 channel verdict (015 FY9D-R2ORPo 48h read J4893 done, 52 impr / 51 Search / 1 Browse / 0 Suggested, OWB PR #1811 a5c03869de; LEARNINGS #29 failed in J4894; J4101 reopened 10 Dec 18:06Z via J5392 with deadline 2026-12-10T22:00:00Z, still open with no verdict lifting Shorts). (2) 010-S2 second-Short 7d 10+ long-views gate unmet (SHORTS_PLAN s0 / LEARNINGS #15): both pilot Shorts failed 0/10 and are closed by Chief rulings — U-boat 002-S1 ZCnSldSJzME (J4105/ww2 PR #311, Chief J4740/PR #312 FAILED) and Mulberry 001-S1 NoQQqrW2meM (J3648/ww2 PR #351 b6febf7, non-producer Chief Claude J5049 closed 8 Dec 09:44Z as failed bridge: 0 Shorts-source views, 0 subs); 010-S1 J3583 also stays blocked. (3) While J3517 VO is done (PASS 30 Nov), parent film WW2:010 stays held with no air date (status.json air empty; 3 Dec Chief score decision & 7 Dec scores.json re-score <750/mo, competition 61, top markets none, <=4/6 under Rule 6; Tue 15 Dec cleared; J3584 13 Dec due / 15 Dec air slot stale). (4) WW2:010 archive picture harvest is not done (only 02_Voiceover on studio-live and starter ARCHIVE_PROVENANCE.md in repo; no harvest job queued). Queue-only update; no PR, build, upload, schedule change or spend (£0).)
@@ -118,16 +118,3 @@ Recently finished:
 - J5401 done: Verify condition for J3580 (Condition not satisfied: J3580 stays blocked, re-held (type=input, recheck J5401, next check 2026-12-12T13:35:00Z). Verified 10 Dec 18:38Z: (1) FOH Shorts remain paused (ww2 Rule 1, J4095/J4096/J4693/J4700): J4893/J4894 are done and J4101 reopened 10 Dec 18:06Z (J5392, deadline 10 Dec 22:00Z) but J4101 is still open with no Chief/Ben verdict resuming Shorts; (2) reserve second-Short 7d referral gate unmet: 008-S1 (J3579) is still blocked (re-held by J5400 to 12 Dec 13:30Z), unbuilt/unaired, and both live pilot Shorts failed 7d referrals 0/10 (J3648, J4105/J4740); (3) 008 post-reset v02 VO (J3823) is still blocked at 4/6 (J5060, bigChannelUntil 12 Dec, next check 12 Dec 13:05Z) with no 02_Voiceover files on disk/NAS and status.json air: null. Queue-only update; zero spend, uploads or schedule changes.)
 - J5400 done: Verify condition for J3579 (done)
 - J5399 done: WW2 021: accept delivered Cherbourg label correction and review record (KEEP bounded v06-r1 correction and qualified review: WW2 PR432 merged d098fb6; PR431 merged 493126a; PR428/430 resolved through ancestry. Six hashes, unchanged narration, 52/52 parity and identical timing verified. OWB ruling PR1867 merged d359bb5. J5364 acceptance recorded, 20:00Z reconciliation retained; all production gates unchanged.)
-- J5396 done: First-day check at 48 h: "Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) ("Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) · Orbit With Ben · long · went live Tue 8 Dec 18:00 London
-At 48 h: views 6 · impressions 19 · click rate 0.0% · average viewed 0.0%
-Usual for this channel: click rate 2.2%, average viewed 15.7%
-
-Verdict: USUAL
-  - 6 views at 48 h; the last 7 checked at the same age had 5 (median).
-  - By the next morning it had 1 views; the 10 before it had 2 (median).
-
-What is different about this one
-  - It is 3503 s long; the last 10 longs were 447 to 2858 s.
-
-Do now
-  - Nothing to fix.)
