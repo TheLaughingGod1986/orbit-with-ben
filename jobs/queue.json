@@ -485298,6 +485298,11 @@
           "at": "2026-12-10T09:05Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-10T09:52:36Z"
+        },
+        {
+          "at": "2026-12-10T09:17Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-10T11:00:00Z"
         }
       ],
       "remaining_action": "After HOS rewrite recovery, independently review replacement PR #1024 and decide row 63 take 8",
@@ -485320,9 +485325,12 @@
         "HOS:013"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "J3532 remains incomplete: fresh HOS writer copies and zero-match scan require Chief acceptance. Replacement review PR is HOS #1024 at 73547f64a04779d3199c90ac9976c0d36df508d5, carrying closed #997. J5307 repair independently verified clean at 09:02Z; rule on #1024 after writer-migration acceptance; existing independence, media and KEEP gates remain unchanged.",
-        "check_at": "2026-12-10T09:52:36Z"
+        "type": "input",
+        "condition": "NOT MET (J5308 check 09:20Z): J3532 still blocked awaiting Chief acceptance of fresh HOS writer copies + zero-match scan. J5307 carry repair done (HOS PR #1024 OPEN at 73547f64, same tree as #997, CI no-desk-close/no-media/tests SUCCESS, 0 reviews). J5305 still blocked: J5311 Mini fresh checkout done 09:13Z; J5312 MacBook slots claimed by macbook-2 at step 3/4; J5313 cloud sessions open/unclaimed. Once Chief accepts J3532/J5305, independent Chief (codex or grok; not claude/claudecode/gemini) rules on #1024 at 73547f64; independence, media and KEEP gates unchanged.",
+        "check_at": "2026-12-10T11:00:00Z",
+        "last_recheck": "J5308",
+        "checked_at": "2026-12-10T09:17:07+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-08T14:34Z"
     },
