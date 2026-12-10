@@ -434514,13 +434514,13 @@
       "stage": "picture",
       "after": "J4641",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-10T01:45Z",
-      "eta": "2026-12-10T03:45Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T20:03Z",
-      "result": "",
+      "result": "Waiting for: Detached Flow batch run J4642-flow (tmux, driver ~/_desk/J4642/scripts/drive.py, log ~/_desk/logs/J4642-flow.log, done ~/_desk/logs/J4642-flow.done) is healthy on Batch 6/13 (Batches 1-5 exited 0; 29/63 remaining receipts verified on NAS, P3:08b in flight; 431/886 cr total, 22,074 cr left). Recheck progress/completion at 02:45Z (~65m est remaining) without launching a second copy.",
       "history": [
         {
           "at": "2026-12-03T20:03Z",
@@ -434631,9 +434631,19 @@
           "at": "2026-12-10T01:46Z",
           "by": "gemini",
           "what": "step 2 of 4 done: 01:46Z check: tmux J4642-flow healthy (PID 52995/51166), .done absent. Batches 1-5 exited 0; Batch 6 on row 5/5 (P3:08b in flight). 29/63 remaining receipts verified on NAS (all decode_ok, 0 audio, PENDING_REVIEW, keep=false); Flow spend 431/886 cr (58 pilot + 373 remaining), 22,074 cr left. No second copy launched."
+        },
+        {
+          "at": "2026-12-10T01:47Z",
+          "by": "gemini",
+          "what": "blocked: Waiting for: Detached Flow batch run J4642-flow (tmux, driver ~/_desk/J4642/scripts/drive.py, log ~/_desk/logs/J4642-flow.log, done ~/_desk/logs/J4642-flow.done) is healthy on Batch 6/13 (Batches 1-5 exited 0; 29/63 remaining receipts verified on NAS, P3:08b in flight; 431/886 cr total, 22,074 cr left). Recheck progress/completion at 02:45Z (~65m est remaining) without launching a second copy."
+        },
+        {
+          "at": "2026-12-10T01:47Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-10T02:45:00Z"
         }
       ],
-      "remaining_action": "Wait for detached tmux J4642-flow to finish remaining batches 6-13 (~65m est), then archive receipts/SHA + ledger PR and hand to J4643",
+      "remaining_action": "Check ~/_desk/logs/J4642-flow.done and ~/_desk/J4642/drive_status.jsonl at 02:45Z; if still running update progress and extend check-at, if exit 0 archive receipts/SHA + ledger PR and hand to J4643, if non-zero handle defect per J4636.",
       "due": "2026-12-11T18:00:00Z",
       "kind": "video",
       "plain": "Make the remaining anesthesia scenes",
@@ -434653,6 +434663,12 @@
           "Archive + receipts PR"
         ],
         "note": "01:46Z check: tmux J4642-flow healthy (PID 52995/51166), .done absent. Batches 1-5 exited 0; Batch 6 on row 5/5 (P3:08b "
+      },
+      "hold": {
+        "type": "date",
+        "condition": "Detached Flow batch run J4642-flow (tmux, driver ~/_desk/J4642/scripts/drive.py, log ~/_desk/logs/J4642-flow.log, done ~/_desk/logs/J4642-flow.done) is healthy on Batch 6/13 (Batches 1-5 exited 0; 29/63 remaining receipts verified on NAS, P3:08b in flight; 431/886 cr total, 22,074 cr left). Recheck progress/completion at 02:45Z (~65m est remaining) without launching a second copy.",
+        "check_at": "2026-12-10T02:45:00Z",
+        "release": "auto"
       }
     },
     {
