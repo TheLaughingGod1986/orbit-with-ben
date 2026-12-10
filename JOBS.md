@@ -104,6 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5309 | mini | claimed | macbook-2 | 2026-12-10T11:03Z | review · Verify condition for J4089 |  |
 | J5310 | mini | open | – | – | review · Verify condition for J4536 |  |
 | J5311 | mini | open | – | – | for claudecode · assembly · J5305 continuation: activate and isolate the fresh Mini HOS checkout | J5305 |
+| J5312 | macbook | open | – | – | assembly · J5305 continuation: refresh both MacBook HOS writer slots | J5305 |
 
 Recently finished:
 
