@@ -488879,20 +488879,30 @@
           "at": "2026-12-10T09:49Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T09:49Z",
+          "by": "macbook-2",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "Write Yamato script v03 from the stranger read and put the title question first, open a ww2 PR",
+      "remaining_action": "Read v02 script, sources, provenance and scorecard",
       "due": "2026-12-12T12:00:00Z",
       "for": "gemini",
       "kind": "script",
       "plain": "Rewriting the Yamato script from a new viewer's notes, with its search question up front",
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 1,
+        "of": 5,
         "at": "2026-12-10T09:49Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read v02 files and stranger read",
+          "Restructure script v03 & narration",
+          "Update SOURCES, provenance & PACKAGING",
+          "Verify parity, caps, holds & status.json",
+          "Push PR, return to main & report"
+        ]
       }
     },
     {
