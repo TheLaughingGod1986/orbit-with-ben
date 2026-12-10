@@ -504077,13 +504077,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-10T23:34Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-10T23:31Z",
-      "result": "parked for Chief: condition MET. gh pr view 1863 = MERGED 2026-12-10T17:06:13Z, headRefOid 60f162619224 (reviewed head), merge 9b223b16, head is ancestor of origin/main. wait J5383 --recheck J5429 recorded. Chief run: jobs.py reopen J5383 then done J5383 (or done J5383 directly), then done J5429. J5364 stays held on J5384/J5385.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-10T23:31Z",
@@ -504114,6 +504114,11 @@
           "at": "2026-12-10T23:35Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: condition MET. gh pr view 1863 = MERGED 2026-12-10T17:06:13Z, headRefOid 60f162619224 (reviewed head), merge 9b223b16, head is ancestor of origin/main. wait J5383 --recheck J5429 recorded. Chief run: jobs.py reopen J5383 then done J5383 (or done J5383 directly), then done J5429. J5364 stays held on J5384/J5385."
+        },
+        {
+          "at": "2026-12-10T23:37Z",
+          "by": "codex",
+          "what": "reopened: Taking the elected-Chief review: verify merged PR1863, close its completed publication task, preserve parent production holds."
         }
       ],
       "remaining_action": "Chief to reopen/done J5383",
@@ -504129,18 +504134,7 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true,
-      "progress": {
-        "step": 2,
-        "of": 2,
-        "at": "2026-12-10T23:35Z",
-        "by": "claudecode",
-        "plan": [
-          "Verify PR 1863 merge",
-          "Record recheck and park for Chief"
-        ],
-        "note": "PR 1863 MERGED 17:06:13Z at 60f16261 (merge 9b223b16), ancestor of origin/main; wait --recheck J5429 recorded on J5383"
-      }
+      "open_claim": true
     }
   ],
   "focus": [
