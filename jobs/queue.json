@@ -494595,6 +494595,11 @@
           "at": "2026-12-10T10:41Z",
           "by": "relay",
           "what": "condition verification queued: J5332"
+        },
+        {
+          "at": "2026-12-10T11:36Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-10T17:45:00Z"
         }
       ],
       "remaining_action": "FIX: await J5330 source repair, J5331 script revision and final independent checks; no narration",
@@ -494619,10 +494624,12 @@
         "WW2:021"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Chief FIX 10 Dec: PR403 is not an accepted claims pass. J5330 repairs C7/K4 timing and all unsupported claims; J5331 after J5330 revises script. Require final independent changed-line check and current-version J5320 stranger read before closure or lock. See jobs/reviews/J5319/CHIEF_RULING.md. No source waiver; existing credit/date holds retained.",
-        "check_at": "2026-12-10T11:41:51+00:00",
-        "recheck_task": "J5332"
+        "type": "input",
+        "condition": "NOT MET (J5332, 10 Dec 11:40Z). Chief FIX 10 Dec (jobs/reviews/J5319/CHIEF_RULING.md): J5330 done (claims repair WW2 PR #408, open) and J5331 done (script v03 WW2 PR #411, open). Still unmet: (1) final independent changed-line check: J5339 delivered WW2 PR #412 CLAIMS_CHECK_v03 = NOT CLEAN (7 FIX N1-N7 + 2 open O1/O2), job blocked for Chief; a further v03 repair and clean recheck are needed; (2) current-version stranger read: J5340 (Rule-6 read of v03) is open and unclaimed. Not closure or lock. No source waiver; existing credit/date holds retained.",
+        "check_at": "2026-12-10T17:45:00Z",
+        "last_recheck": "J5332",
+        "checked_at": "2026-12-10T11:36:53+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
