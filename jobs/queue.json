@@ -496764,9 +496764,14 @@
           "at": "2026-12-10T12:46Z",
           "by": "gemini",
           "what": "step 1 of 3 done: Inspected J5322 (blocked), J5323 (blocked, WW2 PR #415 open), J5288 (blocked, local ruling), WW2 PRs #400/#401/#405/#415, and jobs/reviews/J5322/REVIEW.md"
+        },
+        {
+          "at": "2026-12-10T12:47Z",
+          "by": "gemini",
+          "what": "step 2 of 3 done: Verified all 3 J5322 conditions UNMET: (1) J5323 blocked in Chief duties (WW2 PR #415 open, 0 comments, no jobs/reviews/J5323); (2) J5288 blocked until 16:30Z with local-only ruling in scratch (PRs #400/#401 open, no v03); (3) no v03 claims recheck yet (PR #405 open with FIX comment 7585136942)"
         }
       ],
-      "remaining_action": "Verify J5323 Chief review, J5288 consolidated v03, and v03 claims recheck status",
+      "remaining_action": "Record unmet input wait on J5322 (--recheck J5346), finish J5346, and post studio thread report",
       "kind": "review",
       "recheck_of": "J5322",
       "mini_only": true,
@@ -496781,16 +496786,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-10T12:46Z",
+        "at": "2026-12-10T12:47Z",
         "by": "gemini",
         "plan": [
           "Inspect J5322, J5323, J5288, and WW2 PRs #401/#405/#406",
           "Verify all three waiting conditions and original gates",
           "Update J5322 wait or reopen and finish J5346"
         ],
-        "note": "Inspected J5322 (blocked), J5323 (blocked, WW2 PR #415 open), J5288 (blocked, local ruling), WW2 PRs #400/#401/#405/#415"
+        "note": "Verified all 3 J5322 conditions UNMET: (1) J5323 blocked in Chief duties (WW2 PR #415 open, 0 comments, no jobs/reviews/"
       },
       "taskKeys": [
         "WW2:023"
