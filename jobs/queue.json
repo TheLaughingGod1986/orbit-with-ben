@@ -1,5 +1,5 @@
 {
-  "next_id": 5293,
+  "next_id": 5294,
   "jobs": [
     {
       "id": "J0001",
@@ -491666,6 +491666,35 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J5293",
+      "title": "Board publish: recover stale worktree locks after timeout and stop git-lfs log spam (J5290 follow-up)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief ruling on J5290 (#7569393209, 2026-12-09T23:32:18Z): approved as a scoped code fix in `orbit-with-ben` via PR (do not self-merge; Chief reviews and merges).\n\n### Background\nIn J5290, a slow `git sparse-checkout set` inside `~/_desk/scratch/chief/board-wt/owb` hit the 120 s timeout in `scripts/board_publish.py` and was killed (`TimeoutExpired`), leaving empty `.git/worktrees/owb/index.lock` and `info/sparse-checkout.lock`. Because `board_publish.py` never cleared stale locks in its private worktree, every run for ~3 hours failed with git exit 128 until manual recovery. Also, `publish.log` receives repeated harmless `git-lfs` hook warnings when `/opt/homebrew/bin` is missing from a caller's `PATH`.\n\n### Scope (strictly bounded, £0, no board deploy, no launchd changes unless strictly needed)\n1. **Safe private-worktree stale-lock recovery in `scripts/board_publish.py`:**\n   - Resolve the worktree's private gitdir from `<worktree>/.git` (`gitdir: ...`) and verify it sits inside `<repo>/.git/worktrees/` (never touch the main repo's `.git/index.lock` or any other worktree).\n   - Because `board_publish.py` already holds an exclusive `STATE / \"publish.lock\"` flock across `run_once()`, check that no live `git` process is still referencing that worktree path/gitdir, then remove stale lock files (`index.lock`, `info/sparse-checkout.lock`, `HEAD.lock`) inside that private worktree gitdir both before refreshing the worktree (when older than a short safety threshold or clearly orphaned) and on `subprocess.TimeoutExpired` cleanup.\n   - Log every stale lock removal to `publish.log` with the path so it is auditable.\n2. **Avoid redundant `sparse-checkout set` work:**\n   - Only run `git sparse-checkout set --no-cone ...` when the private worktree is newly created or its current `info/sparse-checkout` file differs from the requested `sparse` pattern list (preserving the guarantee that any new pattern in `board_publish.py` reaches existing worktrees immediately).\n3. **Eliminate harmless `git-lfs` hook warning spam in `board_publish.py`:**\n   - Ensure `board_publish.py`'s `git()` helper includes `/opt/homebrew/bin` (if present) on `PATH` (or avoids triggering the missing-`git-lfs` post-checkout hook warning in the read-only metadata-only board worktrees) without modifying the main checkout's hooks or git config.\n4. **Tests & verification:**\n   - Add unit tests in `scripts/test_board_publish.py` covering:\n     - stale `index.lock` and `info/sparse-checkout.lock` in a private worktree gitdir are cleaned and recovery succeeds;\n     - locks in the main repo `.git` (outside `.git/worktrees/<name>`) are never touched;\n     - a lock with an active/live git process is not removed;\n     - unchanged `info/sparse-checkout` skips redundant `sparse-checkout set`, while a changed pattern list triggers it.\n   - Run `python3 -m unittest scripts/test_board_publish.py` (and any related board tests) and `python3 scripts/board_publish.py --dry-run`.\n5. **Deliverable:**\n   - Commit from a clean detached/branch worktree (`git worktree add -b <branch> <dir> origin/main`), push, open a PR against `orbit-with-ben` `main`, confirm CI is green, and park for Chief review/merge (no self-merge).\n",
+      "ref": "J5290 / #7569393209",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-10T00:11Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T00:11Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Add safe private-worktree stale-lock recovery, skip unchanged sparse-checkout, quiet git-lfs warnings, add tests, open PR",
+      "kind": "assembly",
+      "plain": "Make the board publisher recover automatically if a git timeout leaves stale lock files"
     }
   ],
   "focus": [
