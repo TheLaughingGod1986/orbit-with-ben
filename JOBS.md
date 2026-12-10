@@ -77,7 +77,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5091 | mini | blocked | gemini | – | 018 upload · studio · Ju 87 Stuka (YR4Hbvg5-iw) launch check and pinned source question |  |
 | J5092 | mini | open (after J5091) | – | – | 018 upload · studio · Field Order History analytics read YR4Hbvg5-iw 48h |  |
 | J5093 | mini | open (after J5092) | – | – | 018 upload · review · Field Order History rules review YR4Hbvg5-iw 48h |  |
-| J5130 | mini | blocked | codex | – | 022 script · for codex · review · WW2 022 Yamato: independent Rule-6 stranger read of script v02 (first 300 words, then ~1,200) |  |
+| J5130 | mini | open | – | – | 022 script · for codex · review · WW2 022 Yamato: independent Rule-6 stranger read of script v02 (first 300 words, then ~1,200) |  |
 | J5202 | any | blocked | gemini | – | HOS:013 picture · chief · HOS 013 row 63: independent Chief review, merge J5201 VIDEO_PASS (HOS PR #997), rule KEEP on take 8 & OWB PR #1810 cleanup (£0) | J5201 |
 | J5220 | mini | blocked | claudecode | – | studio · OWB J01 (ileYnHpLLCU): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5218 Option A step 2) | J5218 |
 | J5225 | mini | blocked | – | – | 015 upload · studio · FOH 015 Higgins Boat (FY9D-R2ORPo): 7-day read with impressions by source (5-11 Dec Pacific) |  |
