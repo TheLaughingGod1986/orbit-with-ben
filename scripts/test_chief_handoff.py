@@ -4,12 +4,15 @@ import unittest
 from unittest import mock
 import chief_relay as cr
 import workflow_state as flow
+import jobs
+import copy
 
 AT = dt.datetime(2026, 11, 29, 20, tzinfo=dt.timezone.utc)
 
 class StaleHandoff(unittest.TestCase):
     def job(self, minutes=61, **kw):
         return dict(dict(id="J1", kind="chief", status="open", needs="mini", title="Review the cut",
+                         created_at=(AT-dt.timedelta(minutes=minutes)).isoformat(),
                          history=[dict(at=(AT-dt.timedelta(minutes=minutes)).isoformat(), by="claude", what="added")]), **kw)
 
     def pick(self, j, rows=None, available=None, capabilities=None):
@@ -67,6 +70,41 @@ class StaleHandoff(unittest.TestCase):
     def test_no_safe_delegate_does_not_fall_back_to_producer_chief(self):
         j=self.job()
         self.assertIsNone(flow.select_dispatch({"jobs":[j]},AT,"codex",{"codex"},lambda j,w:"codex",delegate=lambda j:""))
+
+
+    def test_elected_chief_reopens_verified_hold_without_review_delegation(self):
+        for kind in ("assembly", "chief"):
+            with self.subTest(kind=kind):
+                j = self.job(kind=kind, repo="hos", status="blocked",
+                             result="parked for Chief: receipts need verification",
+                             hold={"type": "input", "condition": "writer receipts",
+                                   "check_at": (AT-dt.timedelta(minutes=1)).isoformat()})
+                with mock.patch.object(cr, "is_elected_chief", return_value=True) as elected, \
+                     mock.patch.object(cr, "delegated_from", side_effect=AssertionError("hold release is not a review")):
+                    jobs.do_reopen(j, "codex", "Verified all writer receipts; evidence publication remains", AT)
+                elected.assert_called_once_with("codex", AT, "hos")
+                self.assertEqual(j["status"], "open")
+                self.assertNotIn("hold", j)
+                self.assertEqual(j["result"], "")
+
+    def test_hold_release_refuses_worker_or_returned_chief_and_requires_evidence(self):
+        original = self.job(status="blocked", result="parked for Chief: receipts",
+                            hold={"type": "input", "condition": "writer receipts"})
+        for agent, elected, note in (("gemini", False, "verified"),
+                                     ("codex", False, "verified"), ("codex", True, "")):
+            j = copy.deepcopy(original)
+            with self.subTest(agent=agent, elected=elected, note=note), \
+                 mock.patch.object(cr, "is_elected_chief", return_value=elected), \
+                 mock.patch.object(cr, "delegated_from", return_value="claude"):
+                with self.assertRaises(ValueError):
+                    jobs.do_reopen(j, agent, note, AT)
+            self.assertEqual(j, original)
+
+    def test_unheld_stale_review_still_requires_independent_delegate(self):
+        j = self.job(status="blocked", result="parked for Chief: review")
+        with mock.patch.object(cr, "is_elected_chief", return_value=True), \
+             mock.patch.object(cr, "delegated_from", return_value=""):
+            self.assertFalse(cr.elected_for("codex", AT, j))
 
     def test_idle_summary_uses_queue_holds(self):
         self.assertEqual(cr.idle_reason([self.job(80),dict(status="blocked",hold={"type":"credits"})],AT,air_gaps=[]),
