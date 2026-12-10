@@ -107,7 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5391 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5385 via Claude Code after privacy review (dd7cc6c029) |  |
 | J5393 | mini | claimed | claudecode | 2026-12-10T20:09Z | review · Verify condition for J4861 |  |
 | J5395 | mini | open | – | – | review · Verify condition for J5364 |  |
-| J5397 | mini | open | – | – | review · `gemini-argon` · Retention autopsy (7d): "How Isaac Newton Proved Gravity Using the Moon" (wiyfRnsTfTY) |  |
+| J5397 | mini | claimed | gemini | 2026-12-10T18:34Z | review · `gemini-argon` · Retention autopsy (7d): "How Isaac Newton Proved Gravity Using the Moon" (wiyfRnsTfTY) |  |
 | J5398 | mini | open (after J5396) | – | – | review · `gemini-argon` · Retention autopsy (48h): "Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) |  |
 
 Recently finished:
