@@ -102,11 +102,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5398 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (48h): "Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) |  |
 | J5422 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5329 via Claude Code after privacy review (475ad1874c) |  |
 | J5426 | mini | open | – | – | review · Verify condition for J3582 |  |
-| J5427 | mini | claimed | claudecode | 2026-12-11T01:09Z | review · Verify condition for J5305 |  |
 | J5428 | cloud | open | – | – | review · All three channels: why none of our videos take off; shared cause and a fix plan for Ben |  |
 
 Recently finished:
 
+- J5427 done: Verify condition for J5305 (done)
 - J5425 done: Verify condition for J5288 (done)
 - J5424 done: Verify condition for J3581 (NOT MET: J4101 verdict in (channel problem) but Ben chose Mosquito+Stuka test then J5380 review 19 Dec; Shorts pause stays (REVIEW.md, ww2 RULES.md Rule 1). 009 still air='' 4/6, J4505 blocked to 13 Dec. Brief still mismatches NARRATION_v06. J3581 recheck recorded, check_at 2026-12-19T12:00Z.)
 - J5423 done: Verify condition for J4536 (done)
@@ -116,4 +116,3 @@ Recently finished:
 - J5418 done: Verify condition for J3578 (Condition not satisfied: J3578 stays blocked, re-held via jobs.py wait (type=input, --recheck J5418, next check 2026-12-19T12:00:00Z). Verified 10 Dec 20:35Z: (1) J4101 is now done (claude, 10 Dec 19:47Z, jobs/reviews/J4101/REVIEW.md) with a channel-level verdict (004: 6, 005: 28, 015: 52 48h impr vs pilots 1,561/1,044); Ben chose Mosquito (12 Dec) + Stuka (15 Dec) as the last test and the pause on new Field Order History Shorts explicitly stays until J5380 (date-held to 2026-12-19T07:30:00Z). (2) 007-S2 second-Short 7d 10+ long-views gate (SHORTS_PLAN s0, LEARNINGS #15) remains unmet: both live pilot Shorts failed 0/10 at 7d (002-S1 ZCnSldSJzME J4105/J4740 ww2 PR #312; 001-S1 NoQQqrW2meM J3648/J5049 ww2 PR #351), no newer Short has aired, and 007-S1 (J3577) is blocked to 2026-12-19T12:00:00Z (J5417). (3) Parent WW2:007 remains undated and held (J3481 blocked to 2026-12-14T18:00:00Z after J5412/J5415, OWB PR #1868 a73af6c584: floating dry dock, floating dry dock ww2, ulithi all <750/mo vs 10,000 req, markets unknown); status.json air empty, script not locked, no 02_Voiceover/words.srt or NAS 007 folder, picture todo. Queue-only update; zero spend, uploads or schedule changes.)
 - J5417 done: Verify condition for J3577 (done)
 - J5416 done: Verify condition for J3532 (done)
-- J5415 done: Publish J5412 via Claude Code after privacy review (3f895c7a82) (Chief ACCEPT: full diff/evidence privacy reviewed; owner same-repo PR to main, head 3f895c7a82, no required checks. PR #1868 merged as a73af6c584. J5412 evidence accepted; close verification. J3481 stays blocked: all three phrases below 750 monthly searches; next check 2026-12-14T18:00:00Z. No production approval or live change.)
