@@ -498617,9 +498617,14 @@
           "at": "2026-12-10T17:06Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-10T19:00:00Z"
+        },
+        {
+          "at": "2026-12-10T17:14Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-10T20:00:00Z"
         }
       ],
-      "remaining_action": "Resolve the independent Atlantic Wall review findings before accepting the revision",
+      "remaining_action": "Await corrected script, independent verification and Chief acceptance",
       "kind": "script",
       "plain": "Match three Atlantic Wall pictures to the narration and apply the finished fact check",
       "rerouted_from": {
@@ -498643,8 +498648,8 @@
       },
       "hold": {
         "type": "dependency",
-        "condition": "J5378 has returned FIX evidence in WW2 PR429 head 210285d665bf75b5288dd3e77ca5648d3c40328a; its separate Chief disposition and any required corrections remain outstanding. J5383 approves historical intake record PR1863 only; merge currently fails at GitHub. No script lock or production release.",
-        "check_at": "2026-12-10T19:00:00Z"
+        "condition": "J5378 Chief FIX accepted. J5384 must deliver corrected v06, J5385 must independently verify its exact head, then Chief must accept. Keep PR 428 unmerged and script unlocked.",
+        "check_at": "2026-12-10T20:00:00Z"
       }
     },
     {
