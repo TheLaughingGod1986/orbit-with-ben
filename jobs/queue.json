@@ -1,5 +1,5 @@
 {
-  "next_id": 5366,
+  "next_id": 5367,
   "jobs": [
     {
       "id": "J0001",
@@ -498352,6 +498352,35 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J5366",
+      "title": "WW2 022 Yamato: correct v06 source records",
+      "needs": "gemini",
+      "repo": "ww2",
+      "body": "Chief ruling J5362: FIX only two Yamato v06 source-record defects; no narration rewrite. Work in WW2 from exact review head d513d241c4bd1d28248025e06eaaf4c7923f8bd0 (PR 424), preserving review history. Read CLAIMS_CHECK_v06 F1/F2 and OWB jobs/reviews/J5362/REVIEW.md or J5362 result. Run source verification through Gemini agy for this facts job; do not rewrite its findings or spoken lines. Verify selected Type 1 AP dimensions directly: review found 206 cm, not Type 91 195.35 cm, against AP Mark 8 182.9 cm. Correct R3/A18 and derived active render specs consistently, keeping bookkeeping off screen and specialist/inferred source limitations explicit. Fix both R1 paths to h-044-3.html; fetch exact corrected archive URL, identify article, record dated status/hash; do not turn TLS failure into HTTP status or bypass TLS. Preserve narration and SCRIPT bytes; hashes must remain 49f6971947d8a7b8795ff4d56da753981b5bf4f82129e24c52150d6a56de179b and 2218d955b0d4a918ae2d7dda2142d6b07fbf72bac648891f892327d7ebb38dbe. Add correction receipt and synchronize active status/review references without lock. Keep prior reports untouched. Check active occurrences, derived specs, privacy and complete main-relative replacement diff. Open a replacement PR preserving the stack and naming superseded PRs; do not merge or close those PRs. Return immutable head for non-producer review. J5349 demand remains separate; keep J5334 held and 11 Dec 12:00Z verification. J5351 publication is done. No spend, VO, lock or live changes; P-38-first, fresh balance and 10000 reserve remain.\n",
+      "ref": "",
+      "film": "022",
+      "stage": "script",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-10T14:18Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T14:18Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify and correct the two source records without changing narration",
+      "kind": "facts",
+      "plain": "Correct the Yamato shell dimensions and source links"
     }
   ],
   "focus": [
