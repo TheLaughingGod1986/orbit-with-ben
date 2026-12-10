@@ -496241,6 +496241,11 @@
           "at": "2026-12-10T14:00Z",
           "by": "relay",
           "what": "condition verification queued: J5363"
+        },
+        {
+          "at": "2026-12-10T14:03Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-10T20:10:00Z"
         }
       ],
       "remaining_action": "Elected Chief: reopen J5338 and rule on PR #419 acceptance/merge (J5356 done + J5357 KEEP)",
@@ -496275,9 +496280,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "CONDITION MET FOR ELECTED CHIEF (J5356 done + J5357 independent non-producer KEEP 10 Dec on WW2 PR #419 fab2b9b45b43e16d4e1efdd296895574b37a7e8e, comment https://github.com/TheLaughingGod1986/ww2-channel/pull/419#issuecomment-7587111847): all FIX-1..5, #40 Bong identity, #11/#25/#39/#51 full-res crops, #49/#52 removals, V66.1 diagram_spec, 7 captions, 103/103 v02+v03 NAS hashes, 160 segs 1296.28s 63.89% archive max 12s min gap 66.67s, PR #396 vo:review preserved, CI PASS verified. Worker gemini cannot call Chief-only reopen; ready for elected Chief to reopen J5338 and rule on PR #419 acceptance/merge (leave PR #402 unmerged). Separate J5324/Chief VO acceptance still required before timing lock/assembly.",
-        "check_at": "2026-12-10T15:00:21+00:00",
-        "recheck_task": "J5363"
+        "condition": "CONDITION MET (re-verified by claudecode J5363, 10 Dec 14:05Z): J5356 done; J5357 done with independent non-producer KEEP on WW2 PR #419 exact head fab2b9b45b43e16d4e1efdd296895574b37a7e8e (issuecomment-7587111847, 13:10Z); PR #419 OPEN, CI check SUCCESS, head unchanged; PR #402 OPEN/unmerged. Elected Chief to run: jobs.py reopen J5338, then rule on PR #419 acceptance/merge (leave #402 unmerged). Separate: J5324 VO listening review is still blocked for a Chief ruling (PR #410: EAR-01 P06 tail-buffet, Gilke, #49 waiver), and this is required before timing lock/assembly.",
+        "check_at": "2026-12-10T20:10:00Z",
+        "last_recheck": "J5363",
+        "checked_at": "2026-12-10T14:03:27+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-10T13:33Z"
     },
