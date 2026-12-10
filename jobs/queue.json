@@ -493348,18 +493348,23 @@
           "at": "2026-12-10T09:08Z",
           "by": "claudecode",
           "what": "step 0 of 6 done"
+        },
+        {
+          "at": "2026-12-10T09:09Z",
+          "by": "claudecode",
+          "what": "step 2 of 6 done: 09:09Z: com.hos.desk (hos_desk inbox --watch --run) and com.cursor.mac-mini-hos-worker booted out; no HOS writer process left (both idle at stop). OWB/WW2 workers and J3532-guard untouched."
         }
       ],
-      "remaining_action": "Find HOS writer services and processes",
+      "remaining_action": "Preserve old git + local work, then swap in fresh git",
       "due": "2026-12-10T12:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Move the science workers onto a verified fresh repository copy",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 6,
-        "at": "2026-12-10T09:08Z",
+        "at": "2026-12-10T09:09Z",
         "by": "claudecode",
         "plan": [
           "Find HOS writer services",
@@ -493368,7 +493373,8 @@
           "Swap in fresh git",
           "Verify guard, check_all, old history",
           "Restart services + receipts"
-        ]
+        ],
+        "note": "09:09Z: com.hos.desk (hos_desk inbox --watch --run) and com.cursor.mac-mini-hos-worker booted out; no HOS writer process"
       },
       "taskKeys": [
         "HOS:007"
