@@ -493333,9 +493333,14 @@
           "at": "2026-12-10T09:07Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T09:08Z",
+          "by": "claudecode",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Quiesce science writers, activate the fresh copy and verify preserved work and isolation",
+      "remaining_action": "Find HOS writer services and processes",
       "due": "2026-12-10T12:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -493343,12 +493348,21 @@
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-10T09:07Z",
+        "of": 6,
+        "at": "2026-12-10T09:08Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Find HOS writer services",
+          "Stop HOS writers",
+          "Preserve old git + local work",
+          "Swap in fresh git",
+          "Verify guard, check_all, old history",
+          "Restart services + receipts"
+        ]
+      },
+      "taskKeys": [
+        "HOS:007"
+      ]
     },
     {
       "id": "J5312",
