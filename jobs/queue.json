@@ -500645,9 +500645,14 @@
           "at": "2026-12-10T17:54Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T17:54Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Privacy-review and publish J5385's commit, then park the PR for merge",
+      "remaining_action": "Check J5385 and the branch, review the diff, push and open a PR",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "owb@dd7cc6c029",
@@ -500657,8 +500662,11 @@
         "of": 3,
         "at": "2026-12-10T17:54Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check job and branch",
+          "Privacy review of diff",
+          "Push, open PR, park for Chief"
+        ]
       }
     }
   ],
