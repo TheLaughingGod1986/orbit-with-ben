@@ -279,6 +279,12 @@ def unblock(repo: pathlib.Path, apply: bool, today: str) -> dict:
             res["actions"].append(f"stashed local edits as {msg!r} (git stash list)")
         else:
             res["actions"].append(f"would stash {len(changed.splitlines())} local edit(s) as {msg!r}")
+    if ahead and git(repo, "merge-base", "HEAD", "origin/main").returncode != 0:
+        # 10 Dec 2026 (J3532/J5305): origin's history was rewritten, so HEAD shares no commit with origin/main. A
+        # rescue push would put the whole old history back on GitHub. Push and reset nothing: needs a fresh clone.
+        res["actions"].append(f"{ahead} local commit(s) share no history with origin/main (history rewritten?): "
+                              f"nothing pushed or reset; this checkout needs a fresh clone")
+        return res
     if ahead:
         rescue = f"rescue/mini-{today}-{name}"
         if apply:
