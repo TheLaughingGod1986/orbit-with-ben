@@ -503435,9 +503435,14 @@
           "at": "2026-12-10T21:01Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T21:01Z",
+          "by": "claudecode",
+          "what": "step 0 of 2 done"
         }
       ],
-      "remaining_action": "Verify readiness: Publish the finished review through Claude Code, then send it for the final script decision",
+      "remaining_action": "Check whether J5329's review branch has been published",
       "kind": "review",
       "recheck_of": "J5329",
       "due": "2026-12-10T21:59:44+00:00",
@@ -503452,12 +503457,17 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 2,
         "at": "2026-12-10T21:01Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check publish condition",
+          "Record recheck"
+        ]
+      },
+      "taskKeys": [
+        "WW2:020"
+      ]
     },
     {
       "id": "J5422",
