@@ -94,7 +94,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5316 | mini | open (after J5245) | – | – | 019 picture · assembly · WW2 019 P-38: archive harvest, visual inspection and picture plan |  |
 | J5317 | mini | blocked | claudecode | – | 022 script · for claudecode · review · WW2 022 Yamato: independent v03 opening read and changed-claims check |  |
 | J5319 | mini | blocked | claudecode | – | 021 sources · for claudecode · facts · WW2 021 Atlantic Wall: claims recheck of the lines changed in script v02 |  |
-| J5320 | mini | claimed | codex | 2026-12-10T12:14Z | 021 script · for codex · review · WW2 021 Atlantic Wall: stranger read of script v02 |  |
+| J5320 | mini | blocked | codex | – | 021 script · for codex · review · WW2 021 Atlantic Wall: stranger read of script v02 |  |
 | J5322 | mini | blocked | claudecode | – | 023 sources · for claudecode · facts · WW2 023 Seabees: claims recheck of the lines changed in script v02 |  |
 | J5323 | mini | open (after J5321) | – | – | 023 script · for codex · review · WW2 023 Seabees: stranger read of script v02 |  |
 | J5324 | mini | open | – | – | 019 vo · qa · WW2 019 P-38: direct audio_input listening review of locked v04b narration (p38_vo_v01) | J5315; ww2-channel PR #396; p38_vo_v01.wav 337f500d |
