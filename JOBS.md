@@ -104,10 +104,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5385 | any | blocked | codex | – | 021 sources · for codex · review · `gpt-6-astra` · WW2 021: independently verify J5378 corrections on final v06 | J5378 Chief FIX; J5384 corrections |
 | J5397 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (7d): "How Isaac Newton Proved Gravity Using the Moon" (wiyfRnsTfTY) |  |
 | J5398 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (48h): "Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) |  |
-| J5403 | mini | claimed | claudecode | 2026-12-10T20:44Z | review · Verify condition for J5202 |  |
 
 Recently finished:
 
+- J5403 done: Verify condition for J5202 (done)
 - J5402 done: Verify condition for J4643 (done)
 - J5401 done: Verify condition for J3580 (Condition not satisfied: J3580 stays blocked, re-held (type=input, recheck J5401, next check 2026-12-12T13:35:00Z). Verified 10 Dec 18:38Z: (1) FOH Shorts remain paused (ww2 Rule 1, J4095/J4096/J4693/J4700): J4893/J4894 are done and J4101 reopened 10 Dec 18:06Z (J5392, deadline 10 Dec 22:00Z) but J4101 is still open with no Chief/Ben verdict resuming Shorts; (2) reserve second-Short 7d referral gate unmet: 008-S1 (J3579) is still blocked (re-held by J5400 to 12 Dec 13:30Z), unbuilt/unaired, and both live pilot Shorts failed 7d referrals 0/10 (J3648, J4105/J4740); (3) 008 post-reset v02 VO (J3823) is still blocked at 4/6 (J5060, bigChannelUntil 12 Dec, next check 12 Dec 13:05Z) with no 02_Voiceover files on disk/NAS and status.json air: null. Queue-only update; zero spend, uploads or schedule changes.)
 - J5400 done: Verify condition for J3579 (done)
@@ -129,4 +129,3 @@ Do now
 - J5394 done: Verify condition for J5066 (J5066 condition NOT MET: live YT Analytics API (WW2) has no retention rows for RqYjADxvJy8 (9 views) or aW1cF9DPcY8 (10 views); control qfc6EBStOfo returns 100 rows. Snapshot 10 Dec agrees. J5066 kept blocked, recheck recorded (last_recheck J5394), next check 2026-12-14T18:00Z. Evidence ~/_desk/J5394/curves_2026-12-10.json.)
 - J5393 done: Verify condition for J4861 (done)
 - J5392 done: Verify condition for J4101 (done)
-- J5391 done: Publish J5385 via Claude Code after privacy review (dd7cc6c029) (Chief KEEP: whole two-file diff privacy-clean; owner/main exact dd7cc6c029 merged in PR1864 as 2bc586f768defe114802fae7ffe14563cfe0966c at 18:21:35Z. No applicable CI for jobs documentation paths; no failed checks. Follow-up J5399 after completed J5388 owns bounded WW2 PR432 acceptance and accepted PR431 record merge. J5385/J5364 dependency holds updated, 20:00Z check preserved. No production PASS, spend or YouTube change.)
