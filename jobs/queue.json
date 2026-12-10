@@ -434514,13 +434514,13 @@
       "stage": "picture",
       "after": "J4641",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-10T00:56Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T20:03Z",
-      "result": "Waiting for: Detached Flow batch run J4642-flow (tmux, driver ~/_desk/J4642/scripts/drive.py, log ~/_desk/logs/J4642-flow.log, done ~/_desk/logs/J4642-flow.done) is actively running Batch 2/13 (5/63 remaining plates done, Batch 1 exit 0 at 00:59Z, 9/9 intents matched by receipts). Recheck progress/completion at 01:45Z (~110m est total remaining) without launching a second copy.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-03T20:03Z",
@@ -434616,6 +434616,11 @@
           "at": "2026-12-10T01:00Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-10T01:45:00Z"
+        },
+        {
+          "at": "2026-12-10T01:45Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-10T01:45:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Check ~/_desk/logs/J4642-flow.done and ~/_desk/J4642/drive_status.jsonl at 01:45Z; if still running update progress and extend check-at, if exit 0 archive receipts/SHA + ledger PR and hand to J4643, if non-zero handle defect per J4636.",
@@ -434625,26 +434630,7 @@
       "taskKeys": [
         "HOS:011"
       ],
-      "escalated_at": "2026-12-09T20:50Z",
-      "progress": {
-        "step": 2,
-        "of": 4,
-        "at": "2026-12-10T00:59Z",
-        "by": "gemini",
-        "plan": [
-          "Check runner gates",
-          "Dry-run remaining batch",
-          "Start detached batches",
-          "Archive + receipts PR"
-        ],
-        "note": "Verified detached tmux J4642-flow healthy at 00:59Z: Batch 1 (P1:02a..P1:05a, 5/5) exited 0 in 9m31s; 9/9 intents matche"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "Detached Flow batch run J4642-flow (tmux, driver ~/_desk/J4642/scripts/drive.py, log ~/_desk/logs/J4642-flow.log, done ~/_desk/logs/J4642-flow.done) is actively running Batch 2/13 (5/63 remaining plates done, Batch 1 exit 0 at 00:59Z, 9/9 intents matched by receipts). Recheck progress/completion at 01:45Z (~110m est total remaining) without launching a second copy.",
-        "check_at": "2026-12-10T01:45:00Z",
-        "release": "auto"
-      }
+      "escalated_at": "2026-12-09T20:50Z"
     },
     {
       "id": "J4643",
