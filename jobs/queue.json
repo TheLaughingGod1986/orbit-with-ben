@@ -503929,7 +503929,7 @@
     {
       "id": "J5428",
       "title": "All three channels: why none of our videos take off; shared cause and a fix plan for Ben",
-      "needs": "cloud",
+      "needs": "mini",
       "repo": "owb",
       "body": "All three channels: why none of our videos take off. Find the shared cause and give Ben a plan to fix the channels we have.\n\n**Why (Ben, 10 Dec 2026, in chat):** \"So a 4th channel can we not fix this one, I don't understand why non of our videos are taking off\". Ben does not want another channel. He wants to fix the ones we have.\n\n## The pattern is the same on all three channels (Studio lifetime reads to 1 Dec, tracker 10 Dec)\n\n| | Orbit With Ben | History of Science | Field Order History |\n|---|---|---|---|\n| Subscribers | 23 | 7 | 2 |\n| Videos | 127 (23 longs, 104 Shorts) | 52 (9 longs, 43 Shorts) | 8 (6 longs, 2 Shorts) |\n| Median views, long | 9 | 12 | about 10 |\n| Times long films were shown, all-time total | 4,430 across 20 longs | 2,344 across 8 longs | about 2,800 across 6 (pilots 1,561 and 1,044) |\n| Click rate on longs, weighted | 2.1% | 3.0% | about 1% |\n| Average % of a long watched | 3 to 26% | 21 to 43% | about 28% |\n| Shorts: share who stayed rather than swiped away (median) | 33% | 30% | n/a |\n\nBenchmarks: a healthy click rate is about 4 to 10%; a long is usually watched 35 to 50%; Shorts that YouTube pushes usually keep 60% or more. Our own rule asks for 60%.\n\nSo YouTube rarely shows our films, few people click, those who click leave early, and almost nobody subscribes: 32 subscribers across about 190 videos. Topics, channels and lanes differ, but the result doesn't, which points to something every video shares: how we make and package them.\n\n## Do\n\nUse only data we already hold: `05_Analytics/<channel>/studio_ctr_*.json`, `studio_reach_monthly_*.json`, the `snapshots/` folders, `channel_daily.json`, `channels/ww2/05_Analytics/READS.md`, the retention curves in board.json and detail.json, and `05_Analytics/LEARNINGS.md`. Use vidIQ only to compare against peers.\n\n1. **Find where viewers drop, step by step, for each channel.** The steps are: shown, clicked, still watching at 30 s and at 1 minute, watched to the end, subscribed. Name the step that loses the most, comparing each channel with a small peer channel in its niche.\n2. **Peer comparison.** For each channel, take 3 small channels (under 50k subscribers) that grew in the last 12 months, using vidIQ outliers. Compare their thumbnails, titles, first 30 seconds (transcript only, never play the video), length, how much real footage against generated pictures, narration style and posting rate with ours.\n3. **What every one of our videos has in common.** List the shared traits: generated pictures, the narration voice, thumbnail style, title shape, opening style, length, upload rate. Mark which ones the peers don't share.\n4. **What worked.** Look at our few videos that did better: Orbit Shorts at 1,200+ views, Venus 232 and Saturn 218, the Periodic Table at 162, the U-Boats Short at 793, and the FOH pilots' reach. What do they share that the rest don't?\n5. **The plan.** Give 3 to 5 changes, ranked by likely effect. Each one needs a cheap test on the channels we have (one or two videos, a pass mark and a date). Include whether to make fewer videos and put all effort into one channel until something works. Be blunt about anything that looks machine-made, if the evidence points there.\n\n## Output\n\nWrite `05_Analytics/WHY_NO_TAKEOFF_2026-12.md` in orbit-with-ben: one page of plain English for Ben, then the evidence. Tell Ben the answer in chat or on the thread.\n\n## Rules\n\n- At most 100 vidIQ credits, with each call recorded. The balance renews on 30 Dec.\n- Never play a public video. Use Studio, the API and transcripts only.\n- No spend and no changes to any live video. Production continues as planned meanwhile.\n- J5380 (the FOH kickstart check on 19 Dec) builds on this diagnosis instead of repeating it.\n- A change of direction is Ben's decision. This job recommends.\n",
       "ref": "",
@@ -503949,12 +503949,25 @@
           "at": "2026-12-10T23:09Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-10T23:10Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-11T07:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Find where viewers drop on each channel, compare with small channels that grew, and give Ben 3-5 ranked changes with cheap tests",
       "due": "2026-12-14T18:00:00Z",
       "kind": "review",
-      "plain": "Works out why videos on all three channels aren't taking off and what to change on the channels we already have"
+      "plain": "Works out why videos on all three channels aren't taking off and what to change on the channels we already have",
+      "rerouted_from": {
+        "needs": "cloud",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [
