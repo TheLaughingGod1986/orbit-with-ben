@@ -1,5 +1,5 @@
 {
-  "next_id": 5316,
+  "next_id": 5317,
   "jobs": [
     {
       "id": "J0001",
@@ -493789,6 +493789,35 @@
       "remaining_action": "Record the locked P-38 narration and check the actual take",
       "kind": "vo",
       "plain": "Recording the P-38 narration and checking its opening timing"
+    },
+    {
+      "id": "J5316",
+      "title": "WW2 019 P-38: archive harvest, visual inspection and picture plan",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Codex acting Chief, J5245 ruling, 10 December 2026: harvest and visually inspect all 32 active archive IDs for WW2 019 P-38 from locked SCRIPT.md v04b and ARCHIVE_PROVENANCE.md. Read SCRIPT_LOCK_v04b.md for the exact review boundaries. Verify actual image identity/variant, framing, resolution, borders, Rule-5 rights and Rule-13 ad safety, especially #64 F-5A camera-nose reconnaissance configuration. Keep all held/excluded IDs out; record source URL, file hash, dimensions and visual result for every asset. No image-generation purchase or credit spend. Keep masters in the approved shared film store with checksums. Build the beat-level picture plan from 73 cues/159 planned segments and carry V59 actual-duration allocation, #22 repeat spacing and archive share constraints. Harvest may proceed while the sibling voice job runs, but final timing waits for its approved take: holds <=12s, same archive ID gaps >=60s after every trim, opening schematics <=8s, at least half archive runtime aiming two-thirds, no filler cards. Never claim actual-take or moving-picture QA from estimates/stills. Commit findings and plan in a WW2 PR, update status and link the sibling VO dependency; queue assembly only after both inputs pass. Missing/unsuitable assets get a bounded concrete repair, not indefinite retries. No uploads or scheduling.\n",
+      "ref": "",
+      "film": "019",
+      "stage": "picture",
+      "after": "J5245",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-10T09:38Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T09:38Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Inspect the P-38 archive photographs and prepare the picture plan",
+      "kind": "assembly",
+      "plain": "Gathering and checking the P-38 photographs for the film"
     }
   ],
   "focus": [
