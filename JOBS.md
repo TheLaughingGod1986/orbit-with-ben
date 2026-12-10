@@ -101,10 +101,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5360 | any | blocked | codex | – | 021 script · for codex · review · WW2 021 Atlantic Wall: fresh v04 stranger read | J5354; WW2 PR #420 (1e5b589) |
 | J5364 | mini | blocked | claudecode | – | 021 script · script · WW2 021 Atlantic Wall: repair three picture mismatches after v04 claims check | J5360 Chief FIX; WW2 PR #422 |
 | J5378 | any | open | – | – | 021 sources · for codex · review · WW2 021 Atlantic Wall: independent v05 final-version review (claims, labels, picture repairs, packaging, readability) | J5364; WW2 PR #428 (b47568c) |
-| J5379 | mini | claimed | claudecode | 2026-12-10T18:39Z | review · Verify condition for J5288 |  |
 
 Recently finished:
 
+- J5379 done: Verify condition for J5288 (done)
 - J5377 done: Verify condition for J3532 (done)
 - J5376 done: Verify condition for J5305 (done)
 - J5375 done: Verify condition for J4536 (J4536 re-verified SUPERSEDED: Meta post meta:2961724417539439 live in ledger since 4 Dec; codex/J4536-fb-hold local only, do not publish; Chief to close J4536 (exact command in its hold))
@@ -114,4 +114,3 @@ Recently finished:
 - J5371 done: Verify condition for J5296 (done)
 - J5370 done: Verify condition for J5202 (done)
 - J5369 done: Verify condition for J4643 (done)
-- J5368 done: Verify condition for J3532 (done)
