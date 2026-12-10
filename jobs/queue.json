@@ -500175,21 +500175,33 @@
           "at": "2026-12-10T17:25Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T17:27Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Verify the corrected final version against sources and timing limits",
+      "remaining_action": "Verify the corrected Atlantic Wall script against its sources and timing rules",
       "for": "codex",
       "kind": "review",
       "model": "gpt-6-astra",
       "plain": "Checking the corrected Atlantic Wall script before a final decision",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-10T17:25Z",
+        "of": 4,
+        "at": "2026-12-10T17:27Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Resolve exact correction",
+          "Verify sources and labels",
+          "Recompute timing and read script",
+          "Publish independent report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:021"
+      ]
     },
     {
       "id": "J5386",
