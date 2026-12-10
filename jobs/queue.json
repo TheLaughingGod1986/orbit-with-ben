@@ -434514,10 +434514,10 @@
       "stage": "picture",
       "after": "J4641",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-10T01:45Z",
+      "eta": "2026-12-10T03:45Z",
       "created_by": "codex",
       "created_at": "2026-12-03T20:03Z",
       "result": "",
@@ -434621,6 +434621,11 @@
           "at": "2026-12-10T01:45Z",
           "by": "relay",
           "what": "reopened: its start time 2026-12-10T01:45:00Z has come (release-at-time hold)"
+        },
+        {
+          "at": "2026-12-10T01:45Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Check ~/_desk/logs/J4642-flow.done and ~/_desk/J4642/drive_status.jsonl at 01:45Z; if still running update progress and extend check-at, if exit 0 archive receipts/SHA + ledger PR and hand to J4643, if non-zero handle defect per J4636.",
@@ -434630,7 +434635,15 @@
       "taskKeys": [
         "HOS:011"
       ],
-      "escalated_at": "2026-12-09T20:50Z"
+      "escalated_at": "2026-12-09T20:50Z",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-10T01:45Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J4643",
