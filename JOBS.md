@@ -101,10 +101,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5397 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (7d): "How Isaac Newton Proved Gravity Using the Moon" (wiyfRnsTfTY) |  |
 | J5398 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (48h): "Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) |  |
 | J5422 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5329 via Claude Code after privacy review (475ad1874c) |  |
-| J5423 | mini | claimed | claudecode | 2026-12-11T00:08Z | review · Verify condition for J4536 |  |
 
 Recently finished:
 
+- J5423 done: Verify condition for J4536 (done)
 - J5421 done: Verify condition for J5329 (done)
 - J5420 done: Verify condition for J5296 (done)
 - J5419 done: Verify condition for J4944 (J4944 hold still MET: PR #1844 merged (538c575aa1), J5304 done, FIX follow-ups J5301/J5302 open; recheck recorded; Chief to close J4944)
@@ -114,4 +114,3 @@ Recently finished:
 - J5415 done: Publish J5412 via Claude Code after privacy review (3f895c7a82) (Chief ACCEPT: full diff/evidence privacy reviewed; owner same-repo PR to main, head 3f895c7a82, no required checks. PR #1868 merged as a73af6c584. J5412 evidence accepted; close verification. J3481 stays blocked: all three phrases below 750 monthly searches; next check 2026-12-14T18:00:00Z. No production approval or live change.)
 - J5414 done: Verify condition for J5364 (done)
 - J5413 done: Verify condition for J4505 (Condition not met; J4505 stays blocked, re-held (type=input, recheck J5413, next check 2026-12-13T21:00Z). Pedestal is still 4/6 under the 3 Dec 19:55 Chief correction ('operation pedestal' 11,121/mo, competition 60; 'siege of malta' failed search intent). No newer score research in ww2 009 status.json, ww2 lane-check commits to 10 Dec, or the queue (J5404 10 Dec 19:02Z also saw 009 held at 4/6). Mini has no vidIQ competition connector to re-pull. No spend, no live changes.)
-- J5412 done: Verify condition for J3481 (Accepted by Chief review J5415; evidence PR #1868 merged as a73af6c584. Verification complete. J3481 stays blocked on insufficient demand with check 2026-12-14T18:00:00Z; all original production gates retained.)
