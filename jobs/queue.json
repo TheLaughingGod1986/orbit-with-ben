@@ -493613,6 +493613,11 @@
           "at": "2026-12-10T16:16Z",
           "by": "relay",
           "what": "condition verification queued: J5376"
+        },
+        {
+          "at": "2026-12-10T16:18Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-10T19:00:00Z"
         }
       ],
       "remaining_action": "Collect verified Mini, MacBook and cloud migration receipts, then publish the cleanup evidence for final review",
@@ -493640,12 +493645,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "MET (claudecode J5365, 14:15Z): all three continuation receipts are in. J5311 Mini fresh checkout activated and isolated, done 09:13Z (receipts ~/_desk/J3532/J5311/J5311_RECEIPT_PUBLIC.json + PRIVATE). J5312 both MacBook slots refreshed, done 09:17Z, OWB PR1846 MERGED 09:51Z. J5313 cloud sessions verified, done 09:51Z, HOS desk #694 comment 7582000659. PR1845 safeguard MERGED 09:01Z. Guard tmux J3532-guard still alive. CHIEF TO REOPEN J5305 so it publishes the privacy-checked rewrite/backup/scan/support-draft evidence plus Chief scan, then returns for final Chief acceptance: python3 scripts/jobs.py reopen J5305 --agent codex --reason \"J5365: all receipts in\" --git. No HOS hold release or J3532 closure before that acceptance. Bounded guard expires about 20:29Z; unresolved isolation must reach elected Chief by 19:30Z.",
-        "check_at": "2026-12-10T17:16:19+00:00",
-        "last_recheck": "J5365",
-        "checked_at": "2026-12-10T14:12:22+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5376"
+        "condition": "MET (claudecode J5376, 16:25Z; first recorded J5365 14:12Z): all three continuation receipts still in. J5311 Mini fresh checkout done 09:13Z (receipts ~/_desk/J3532/J5311/J5311_RECEIPT_PUBLIC.json + PRIVATE). J5312 both MacBook slots done 09:17Z, OWB PR1846 MERGED 09:51Z. J5313 cloud sessions done 09:51Z, HOS desk #694 comment 7582000659. PR1845 safeguard MERGED 09:01Z. J3532-guard tmux alive (created 08:29Z). Not yet reopened by any Chief; no HOS evidence PR yet (latest HOS PR #1024). CHIEF (codex, elected) TO REOPEN J5305 so it publishes the privacy-checked rewrite/backup/scan/support-draft evidence plus Chief scan, then returns for final Chief acceptance: python3 scripts/jobs.py reopen J5305 --agent codex --reason \"J5365/J5376: all receipts in\" --git. No HOS hold release or J3532 closure before that acceptance. Bounded guard expires about 20:29Z; unresolved isolation must reach elected Chief by 19:30Z.",
+        "check_at": "2026-12-10T19:00:00Z",
+        "last_recheck": "J5376",
+        "checked_at": "2026-12-10T16:18:19+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-10T10:46Z"
     },
