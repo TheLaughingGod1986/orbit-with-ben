@@ -494285,15 +494285,20 @@
           "at": "2026-12-10T11:13Z",
           "by": "codex",
           "what": "step 2 of 4 done: All 32 originals inspected and source hashes matched; #20 source itself is wrong, #12 unsuitable for dense factory detail. Bounded replacements selected. Provisional actual-take allocation is 64.5% archive, #22 repeat gap 66.67 s, with two hold repairs needed."
+        },
+        {
+          "at": "2026-12-10T11:16Z",
+          "by": "codex",
+          "what": "step 3 of 4 done: Provisional measured-take plan repaired: 160 segments, 64.5% archive, 12.00 s maximum hold, #22 gap 66.67 s; V59 9.97+9.97 s. Reviewed 30 full-bleed crop recipes; NAS verified 103 files including 32 originals and 32 source records."
         }
       ],
-      "remaining_action": "Repair two overlong picture beats and verify the shared-store checksums",
+      "remaining_action": "Commit the review package and queue the picture review",
       "kind": "assembly",
       "plain": "Gathering and checking the P-38 photographs for the film",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-10T11:13Z",
+        "at": "2026-12-10T11:16Z",
         "by": "codex",
         "plan": [
           "Read locked inputs",
@@ -494301,7 +494306,7 @@
           "Build picture plan",
           "Commit and report"
         ],
-        "note": "All 32 originals inspected and source hashes matched; #20 source itself is wrong, #12 unsuitable for dense factory detai"
+        "note": "Provisional measured-take plan repaired: 160 segments, 64.5% archive, 12.00 s maximum hold, #22 gap 66.67 s; V59 9.97+9."
       },
       "taskKeys": [
         "WW2:019"
