@@ -496669,16 +496669,28 @@
           "at": "2026-12-10T12:33Z",
           "by": "codex",
           "what": "reopened: Elected-Chief publication decision: approve and close. PR1852 at checked head 1eb58a6319 merged into main as bc4ace8b713c3fdb8d4bdea796ff90bb4f9749a8; full diff privacy-clean and ruling verified on origin/main. Reopening solely to record completion; no new publication work."
+        },
+        {
+          "at": "2026-12-10T12:33Z",
+          "by": "relay",
+          "what": "rerouted to codex: Elected Chief completing verified publication review after merge of PR1852; no worker publication remains."
         }
       ],
       "remaining_action": "Parking the pull request for the Chief to merge",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "publish_key": "owb@1eb58a6319",
       "mini_only": true,
       "taskKeys": [
         "WW2:021"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "open",
+        "by": ""
+      }
     },
     {
       "id": "J5346",
