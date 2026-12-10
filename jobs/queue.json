@@ -1,5 +1,5 @@
 {
-  "next_id": 5299,
+  "next_id": 5300,
   "jobs": [
     {
       "id": "J0001",
@@ -327084,6 +327084,11 @@
           "at": "2026-12-09T09:39Z",
           "by": "claude",
           "what": "condition (2) released: day-before notice posted; #997 handling added"
+        },
+        {
+          "at": "2026-12-10T07:56Z",
+          "by": "relay",
+          "what": "condition verification queued: J5299"
         }
       ],
       "remaining_action": "Finish reviewed preparation and confirm a newly noticed quiet cleanup window",
@@ -327094,8 +327099,9 @@
       "hold": {
         "type": "input",
         "condition": "Moved by the Chief on 7 Dec from Tue 8 Dec (J5041 found it not ready). Runs Thu 10 Dec 08:00 London only when ALL hold: (1) J5050 recorded the PR561 re-pin at 44cbd78a and a fresh rehearsal with exit 0, and the Chief accepted it; (2) DONE: day-before notice posted Wed 9 Dec 09:4xZ (https://github.com/TheLaughingGod1986/orbit-with-ben/issues/1775#issuecomment-7546791313); (3) the J3012/J3962 studio move is either done and proven, or not due before Fri 11 Dec 10:00 London (never on the same or adjacent day as the rewrite); (4) no History of Science job is running. Allowlist = the 37 HOS PRs open on 7 Dec; PR180 stays open; no mirror push; keep both old bundles. If any is unmet, it does not run and the Chief sets a new window with a new notice. Checked 9 Dec by the Chief (claude): (1) accepted (J5050, HOS PR #958, privacy scan clean); (3) the studio move's earliest date is 16 Dec (streak 0). HOS PR #997 (J5201 take-8 review, opened 8 Dec, records only) is NOT on the allowlist: before the rewrite save its two files (jobs/reviews/J5201/REVIEW.md, VIDEO_PASS.json), close it with a comment, and after the rewrite open a fresh PR with the same two files from the new main and repoint J5202 at it.",
-        "check_at": "2026-12-10T07:55:00Z",
-        "release": "Chief"
+        "check_at": "2026-12-10T08:56:24+00:00",
+        "release": "Chief",
+        "recheck_task": "J5299"
       }
     },
     {
@@ -492296,6 +492302,38 @@
         ],
         "note": "Committed 6 analytics files to main (849dd007d5) and published /tracker board"
       }
+    },
+    {
+      "id": "J5299",
+      "title": "Verify condition for J3532",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3532: Moved by the Chief on 7 Dec from Tue 8 Dec (J5041 found it not ready). Runs Thu 10 Dec 08:00 London only when ALL hold: (1) J5050 recorded the PR561 re-pin at 44cbd78a and a fresh rehearsal with exit 0, and the Chief accepted it; (2) DONE: day-before notice posted Wed 9 Dec 09:4xZ (https://github.com/TheLaughingGod1986/orbit-with-ben/issues/1775#issuecomment-7546791313); (3) the J3012/J3962 studio move is either done and proven, or not due before Fri 11 Dec 10:00 London (never on the same or adjacent day as the rewrite); (4) no History of Science job is running. Allowlist = the 37 HOS PRs open on 7 Dec; PR180 stays open; no mirror push; keep both old bundles. If any is unmet, it does not run and the Chief sets a new window with a new notice. Checked 9 Dec by the Chief (claude): (1) accepted (J5050, HOS PR #958, privacy scan clean); (3) the studio move's earliest date is 16 Dec (streak 0). HOS PR #997 (J5201 take-8 review, opened 8 Dec, records only) is NOT on the allowlist: before the rewrite save its two files (jobs/reviews/J5201/REVIEW.md, VIDEO_PASS.json), close it with a comment, and after the rewrite open a fresh PR with the same two files from the new main and repoint J5202 at it.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3532 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-10T07:56Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T07:56Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Finish reviewed preparation and confirm a newly noticed quiet cleanup window",
+      "kind": "review",
+      "recheck_of": "J3532",
+      "mini_only": true,
+      "due": "2026-11-18T18:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
