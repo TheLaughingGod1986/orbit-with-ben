@@ -1,0 +1,11 @@
+# MacBook HOS writer migration receipts
+
+J5312 supplies both MacBook writer receipts to J5305. Both slots have genuinely fresh network clones of rewritten main; the former clones, their stashes, refs, settings and media remain private. One linked worktree was also quarantined. Old publication is disabled with a refusing hook and disabled remote URLs. Fresh clones have an old-history push guard and non-personal commit identities. No old object directory, alternates, stash or refs were transferred.
+
+Both main heads are `170afffd41d6f6ee5f6c5afb76fb822051d11850`; the sole reachable root is `b7ea5cfde8b62354aa1faeacf8cc54913178f84f`. The old root object is absent. Old-history graphs retained through refs and reflogs contained 421 commits for slot 1 and 1,827 for slot 2; neither intersects its fresh clone's reachable commits. This checks locally retained old graphs, not GitHub PR refs or caches.
+
+Both actual runner sources already contained the merged safeguard. The prior runner processes were stopped individually before migration. Each updated runner was started once under a temporary pause, completed checkout recovery against the fresh copies, and exited without taking a job. The unrelated-history regression passed independently in both actual runner copies: no rescue branch is pushed and no reset occurs on unrelated history. All configured worker HOS paths now resolve to fresh clones; the former linked-worktree path is absent. The existing launchd service remains the normal worker entry point.
+
+Both fresh clones: **ALL CHECKS PASS**. Initial checks lacked installed JavaScript dependencies and hit a sandbox cache restriction; installing the locked dependencies with a private cache resolved those failures. No tracked source was changed to obtain a passing result. Raw logs and clone paths are private; hashes and outcomes are in `RECEIPTS.json`.
+
+J3532, J5305 and HOS writer holds J4643/J5202/J5296 remain in place. The Chief alone verifies these receipts and lifts holds. PR180 remains open. No force-push, rescue publication, old bundle publication, NAS deletion, spend or YouTube change occurred. The bounded guard scope and expiry were not changed. Original film gates remain.
