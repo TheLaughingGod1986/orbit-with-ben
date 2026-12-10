@@ -494449,9 +494449,14 @@
           "at": "2026-12-10T10:33Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: ww2 PR #403 adds 01_Script/CLAIMS_CHECK_v02.md for FOH 021 v02 (PR #399). Sources opened: Cross-Channel Attack ch I-X, Omaha Beachhead, Utah Beach to Cherbourg (HyperWar). 29 VERIFIED with exact quotes; v01 X1/X2/K1-K5 all closed. 2 FLAGS: F1 P43 Spalding 'unguarded bluff' (OB-4: mined, under fire from E-3); F2 P27 Rommel 'first twenty-four hours' (CCA-7: 'forty-eight hours'; 24 h is Ryan/Lang). 7 CHECK wording notes; 17 UNVERIFIABLE (British actions, OT totals, Fortitude, Tallboy, 2,400 miles), none contradicted. Chief: rule on F1/F2, then accept the 17 or queue a British-source pass. GBP 0."
+        },
+        {
+          "at": "2026-12-10T10:40Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-11T10:40:00Z"
         }
       ],
-      "remaining_action": "Chief ruling on PR #403 flags",
+      "remaining_action": "FIX: await J5330 source repair, J5331 script revision and final independent checks; no narration",
       "for": "claudecode",
       "kind": "facts",
       "plain": "Double checking the corrected facts in the Atlantic Wall script",
@@ -494471,7 +494476,12 @@
       },
       "taskKeys": [
         "WW2:021"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief FIX 10 Dec: PR403 is not an accepted claims pass. J5330 repairs C7/K4 timing and all unsupported claims; J5331 after J5330 revises script. Require final independent changed-line check and current-version J5320 stranger read before closure or lock. See jobs/reviews/J5319/CHIEF_RULING.md. No source waiver; existing credit/date holds retained.",
+        "check_at": "2026-12-11T10:40:00Z"
+      }
     },
     {
       "id": "J5320",
