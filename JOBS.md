@@ -103,6 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5422 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5329 via Claude Code after privacy review (475ad1874c) |  |
 | J5426 | mini | open | – | – | review · Verify condition for J3582 |  |
 | J5427 | mini | claimed | claudecode | 2026-12-11T01:09Z | review · Verify condition for J5305 |  |
+| J5428 | cloud | open | – | – | review · All three channels: why none of our videos take off; shared cause and a fix plan for Ben |  |
 
 Recently finished:
 
