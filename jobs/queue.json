@@ -497974,13 +497974,13 @@
       "stage": "script",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-10T13:38Z",
-      "eta": "2026-12-10T15:38Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-10T13:38Z",
-      "result": "",
+      "result": "Bounded v06 repair opened on ww2 PR #423 (branch macbook/J5361, exact head 3aa2dd035242d1466776e2f0f5b0f4b6da83e670, branched from exact J5350 review head cffc6e290568ce53e6bdc07d3f1700a04b7fdb95; supersedes unmerged #397/#406/#409/#414/#418/#421 without merging or closing any PR; repair delta 9 files vs full main-relative diff 30 Yamato files from merge-base 0db85eb22c92). NARRATION_v06.txt SHA-256 49f6971947d8a7b8795ff4d56da753981b5bf4f82129e24c52150d6a56de179b (35 paras, 1269 words, 7892 Unicode chars / 7891 stripped / 7910 UTF-8 bytes <=21000); SCRIPT.md SHA-256 2218d955b0d4a918ae2d7dda2142d6b07fbf72bac648891f892327d7ebb38dbe (35/35 byte-identical parity). Implemented J5350 Chief decision items 1-5: (1) stripped calibre/exact-weight-list/range clutter from P30 CODE_03A_SHELL_COMPARE while retaining one true-scale AP shell comparison (Yamato Type 1 AP vs U.S. AP Mark 8; added HTTP-200 NavWeaps WNUS_16-50_mk7.php to R3) and kept P10 rounded AA (96w <=100) with no invented mount split in CODE_05E_AA_LAYOUT; (2) removed universal outrange-any-battleship claim in P34, preserving carrier stand-off with directly supported >20-mile battleship-duel wording mapped verbatim in A19; (3) thinned P15-P17 from 102w/8 quantities to 95w/2 causal figures (Three torpedoes, seven degrees) separated by explanation and removed trimmed 13:33 clock from CODE_16B_PORT_ATTACK; (4) reconciled PACKAGING Chapter 1 estimate to rounded 0:32 @128 wpm (68w = 31.875 s; all §5 timestamps rounded consistently) and synced SCRIPT/NARRATION_v06/SOURCES/ARCHIVE_PROVENANCE/PACKAGING/status.json while preserving all prior versions/reviews; (5) recomputed planning-only picture plan (expires after trims; recheck against actual VO; no image/licence/heard-audio/moving-video approval): 72 shots / 51 unique IDs (39 US Federal PD photo IDs + 12 CODE; 35/35 coverage; 0 held assets), 83.21% archive photo share, max hold 11.48 s, min gap 65.86 s (60.21 s @140 wpm), first 60 s 100% archive / 0.0 s schematics, Ch5 250w excl / 276w incl P35 (<=384). Checks clean: test_pr_checks (2/2), pr_checks cffc6e2..HEAD (9 files) and main..HEAD (30 files) privacy clean, channel_check clean. Script remains UNLOCKED for independent review J5362 (codex); demand J5349 separate/open; no self-merge, GBP 0, no VO/live actions; P-38-first, fresh live balance and 10000 reserve preserved. All checkouts restored to main.",
       "history": [
         {
           "at": "2026-12-10T13:38Z",
@@ -498016,6 +498016,11 @@
           "at": "2026-12-10T13:50Z",
           "by": "macbook-2",
           "what": "step 5 of 5 done"
+        },
+        {
+          "at": "2026-12-10T13:51Z",
+          "by": "macbook-2",
+          "what": "done: Bounded v06 repair opened on ww2 PR #423 (branch macbook/J5361, exact head 3aa2dd035242d1466776e2f0f5b0f4b6da83e670, branched from exact J5350 review head cffc6e290568ce53e6bdc07d3f1700a04b7fdb95; supersedes unmerged #397/#406/#409/#414/#418/#421 without merging or closing any PR; repair delta 9 files vs full main-relative diff 30 Yamato files from merge-base 0db85eb22c92). NARRATION_v06.txt SHA-256 49f6971947d8a7b8795ff4d56da753981b5bf4f82129e24c52150d6a56de179b (35 paras, 1269 words, 7892 Unicode chars / 7891 stripped / 7910 UTF-8 bytes <=21000); SCRIPT.md SHA-256 2218d955b0d4a918ae2d7dda2142d6b07fbf72bac648891f892327d7ebb38dbe (35/35 byte-identical parity). Implemented J5350 Chief decision items 1-5: (1) stripped calibre/exact-weight-list/range clutter from P30 CODE_03A_SHELL_COMPARE while retaining one true-scale AP shell comparison (Yamato Type 1 AP vs U.S. AP Mark 8; added HTTP-200 NavWeaps WNUS_16-50_mk7.php to R3) and kept P10 rounded AA (96w <=100) with no invented mount split in CODE_05E_AA_LAYOUT; (2) removed universal outrange-any-battleship claim in P34, preserving carrier stand-off with directly supported >20-mile battleship-duel wording mapped verbatim in A19; (3) thinned P15-P17 from 102w/8 quantities to 95w/2 causal figures (Three torpedoes, seven degrees) separated by explanation and removed trimmed 13:33 clock from CODE_16B_PORT_ATTACK; (4) reconciled PACKAGING Chapter 1 estimate to rounded 0:32 @128 wpm (68w = 31.875 s; all §5 timestamps rounded consistently) and synced SCRIPT/NARRATION_v06/SOURCES/ARCHIVE_PROVENANCE/PACKAGING/status.json while preserving all prior versions/reviews; (5) recomputed planning-only picture plan (expires after trims; recheck against actual VO; no image/licence/heard-audio/moving-video approval): 72 shots / 51 unique IDs (39 US Federal PD photo IDs + 12 CODE; 35/35 coverage; 0 held assets), 83.21% archive photo share, max hold 11.48 s, min gap 65.86 s (60.21 s @140 wpm), first 60 s 100% archive / 0.0 s schematics, Ch5 250w excl / 276w incl P35 (<=384). Checks clean: test_pr_checks (2/2), pr_checks cffc6e2..HEAD (9 files) and main..HEAD (30 files) privacy clean, channel_check clean. Script remains UNLOCKED for independent review J5362 (codex); demand J5349 separate/open; no self-merge, GBP 0, no VO/live actions; P-38-first, fresh live balance and 10000 reserve preserved. All checkouts restored to main."
         }
       ],
       "remaining_action": "Push macbook/J5361, open PR, restore main, mark J5361 done, post thread report",
