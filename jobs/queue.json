@@ -492251,16 +492251,21 @@
           "at": "2026-12-10T07:03Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Verified CDP 9223 (OWB UC_esArsDKd3GJvOkeO0DUog) and CDP 9460 (HOS UCXp7HkBIl1LgaznXuZHJyRg) both signed in; 23 OWB longs + 104 Shorts, 9 HOS longs + 43 Shorts in data.json"
+        },
+        {
+          "at": "2026-12-10T07:05Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: OWB read complete: 23 longs + 104 Shorts (127/127, 0 omitted)"
         }
       ],
-      "remaining_action": "Reading OWB longs and Shorts from YouTube Studio (CDP 9223)",
+      "remaining_action": "Reading HOS longs and Shorts from YouTube Studio (CDP 9460)",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-10T07:03Z",
+        "at": "2026-12-10T07:05Z",
         "by": "gemini",
         "plan": [
           "Check Studio CDP sessions",
@@ -492269,7 +492274,7 @@
           "Run studio_reach & rebuild tracker/board",
           "Commit & push updates"
         ],
-        "note": "Verified CDP 9223 (OWB UC_esArsDKd3GJvOkeO0DUog) and CDP 9460 (HOS UCXp7HkBIl1LgaznXuZHJyRg) both signed in; 23 OWB long"
+        "note": "OWB read complete: 23 longs + 104 Shorts (127/127, 0 omitted)"
       }
     }
   ],
