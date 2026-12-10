@@ -91,14 +91,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5302 | mini | open (after J5301) | – | – | 034 edit · assembly · J4944 FIX: repair replacement Pluto Short loop and teaching timing |  |
 | J5305 | mini | blocked | claudecode | – | for claudecode · assembly · J3532 continuation: refresh and isolate HOS writers, publish rewrite receipts | J3532 |
 | J5314 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J5317 | mini | blocked | claudecode | – | 022 script · for claudecode · review · WW2 022 Yamato: independent v03 opening read and changed-claims check |  |
-| J5319 | mini | blocked | claudecode | – | 021 sources · for claudecode · facts · WW2 021 Atlantic Wall: claims recheck of the lines changed in script v02 |  |
-| J5322 | mini | blocked | claudecode | – | 023 sources · for claudecode · facts · WW2 023 Seabees: claims recheck of the lines changed in script v02 |  |
 | J5324 | mini | blocked | gemini | – | 019 vo · qa · WW2 019 P-38: direct audio_input listening review of locked v04b narration (p38_vo_v01) | J5315; ww2-channel PR #396; p38_vo_v01.wav 337f500d |
 | J5328 | mini | open (after J5292) | – | – | 020 script · for claudecode · facts · WW2 020 Bletchley Park: independent non-writer claims recheck of script v02 (CLAIMS_CHECK_v02.md) |  |
 | J5329 | mini | open (after J5292) | – | – | 020 script · for codex · review · WW2 020 Bletchley Park: fresh independent Rule-6 stranger read of script v02 (VIEWER_TEST_v02.md) |  |
 | J5334 | mini | blocked | gemini | – | 022 script · review · WW2 022 Yamato: independent v04 recheck and lock recommendation |  |
-| J5338 | mini | blocked | gemini | – | 019 picture · for gemini · review · `gemini-argon` · WW2 019 P-38: review inspected archive and provisional picture plan | https://github.com/TheLaughingGod1986/ww2-channel/pull/402 |
 | J5339 | mini | blocked | codex | – | 021 sources · for codex · facts · WW2 021 Atlantic Wall: independent v03 changed-line claims verification | WW2 PR #411 (fd1f19a) |
 | J5341 | mini | open (after J5329) | – | – | 020 script · review · WW2 020: resolve independent v02 checks and search evidence before script lock |  |
 | J5349 | cloud | open | – | – | 022 sources · facts · WW2 022 Yamato: exact-question demand evidence |  |

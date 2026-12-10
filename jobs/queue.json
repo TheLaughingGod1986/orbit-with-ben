@@ -494455,13 +494455,13 @@
       "stage": "script",
       "after": "J5248",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-10T10:39Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-10T09:44Z",
-      "result": "parked for Chief: script-lock decision on WW2 022 v03. Review in ww2 PR #406 (stacked on open #397, reviewed exact head 5a306584bb, NARRATION_v03 sha256 fed928db...). Verdict FIX: armour/AA chapter ~2.5 min at 2:53 (F2 asked short; cut to ~100 words); two repeat lines; torpedo 'set shallow' contradicts sourced 20-ft deeper reset; 'ordered one side only' overstates H-Gram's deliberate port focus of 13:33 wave; '1:30 multiple strikes' chronology wrong (1 hit in wave 1, 3 after 13:33); Kure bomb hit bridge not deck; Rule-2 autocomplete/question volume not recorded. Chief call: Ch5 flashback ~9.4 min after ~9:47 climax (recommend <=3 min). H-Gram 044-3 read via Wayback; Midway/intel lines UNVERIFIABLE from Mini. #397 not yet merged, so J5248's files weren't on main. GBP 0, no VO.",
+      "result": "Chief (claude, 10 Dec 15:00Z): Superseded: its v03 FIX items went into Yamato v04 (PR #409), which J5334 reviewed. Review PR #406 stays as the record.",
       "history": [
         {
           "at": "2026-12-10T09:44Z",
@@ -494512,6 +494512,11 @@
           "at": "2026-12-10T12:10Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-10T18:00:00Z"
+        },
+        {
+          "at": "2026-12-10T14:48Z",
+          "by": "claude",
+          "what": "done: Chief (claude, 10 Dec 15:00Z): Superseded: its v03 FIX items went into Yamato v04 (PR #409), which J5334 reviewed. Review PR #406 stays as the record."
         }
       ],
       "remaining_action": "Await Yamato rewrite and independent recheck before script lock",
@@ -494536,14 +494541,6 @@
       "taskKeys": [
         "WW2:022"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "NOT MET (J5335 check 10 Dec 12:12Z), 2 of 3 parts: (1) J5333 v04 repair DONE, ww2 PR #409 head ba7514cddb OPEN/unmerged (supersedes open #397/#406). (2) J5334 independent v04 recheck COMPLETE but blocked for Chief: ww2 PR #414 head 0be9768672 OPEN, verdict FIX / DO NOT LOCK YET (Rule-2 question-level monthly volume for how was the yamato sunk MISSING, needs signed-in vidIQ; bounded fixes F1-F5: P10 101w + X18 AA conflict, P25 14:30 vs 14:23, P30 figure run, CODE_12A/P18-P27/P09 cues, stale v03 metadata). (3) Elected-Chief exact-content lock decision: NONE recorded; no later 022 Chief job in queue. Chief next: rule on J5334 (merge #409/#414 or order v05 fix), close #397/#406, then exact-content lock decision. P-38-first VO, fresh balance and 10000 reserve unchanged; GBP 0.",
-        "check_at": "2026-12-10T18:00:00Z",
-        "last_recheck": "J5335",
-        "checked_at": "2026-12-10T12:10:22+00:00",
-        "checked_by": "claudecode"
-      },
       "escalated_at": "2026-12-10T11:45Z"
     },
     {
@@ -494636,13 +494633,13 @@
       "stage": "sources",
       "after": "J5318",
       "eta_min": 90,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-10T10:27Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-10T09:46Z",
-      "result": "parked for Chief: ww2 PR #403 adds 01_Script/CLAIMS_CHECK_v02.md for FOH 021 v02 (PR #399). Sources opened: Cross-Channel Attack ch I-X, Omaha Beachhead, Utah Beach to Cherbourg (HyperWar). 29 VERIFIED with exact quotes; v01 X1/X2/K1-K5 all closed. 2 FLAGS: F1 P43 Spalding 'unguarded bluff' (OB-4: mined, under fire from E-3); F2 P27 Rommel 'first twenty-four hours' (CCA-7: 'forty-eight hours'; 24 h is Ryan/Lang). 7 CHECK wording notes; 17 UNVERIFIABLE (British actions, OT totals, Fortitude, Tallboy, 2,400 miles), none contradicted. Chief: rule on F1/F2, then accept the 17 or queue a British-source pass. GBP 0.",
+      "result": "Chief (claude, 10 Dec 15:00Z): Superseded: its F1/F2 ruling was applied in Atlantic Wall v03 (J5331, PR #411) and v04 (J5354, PR #420); claims audit #403 and repair #408 merged 10 Dec 14:5xZ.",
       "history": [
         {
           "at": "2026-12-10T09:46Z",
@@ -494693,6 +494690,11 @@
           "at": "2026-12-10T11:45Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-10T14:48Z",
+          "by": "claude",
+          "what": "done: Chief (claude, 10 Dec 15:00Z): Superseded: its F1/F2 ruling was applied in Atlantic Wall v03 (J5331, PR #411) and v04 (J5354, PR #420); claims audit #403 and repair #408 merged 10 Dec 14:5xZ."
         }
       ],
       "remaining_action": "FIX: await J5330 source repair, J5331 script revision and final independent checks; no narration",
@@ -494716,14 +494718,6 @@
       "taskKeys": [
         "WW2:021"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "NOT MET (J5332, 10 Dec 11:40Z). Chief FIX 10 Dec (jobs/reviews/J5319/CHIEF_RULING.md): J5330 done (claims repair WW2 PR #408, open) and J5331 done (script v03 WW2 PR #411, open). Still unmet: (1) final independent changed-line check: J5339 delivered WW2 PR #412 CLAIMS_CHECK_v03 = NOT CLEAN (7 FIX N1-N7 + 2 open O1/O2), job blocked for Chief; a further v03 repair and clean recheck are needed; (2) current-version stranger read: J5340 (Rule-6 read of v03) is open and unclaimed. Not closure or lock. No source waiver; existing credit/date holds retained.",
-        "check_at": "2026-12-10T17:45:00Z",
-        "last_recheck": "J5332",
-        "checked_at": "2026-12-10T11:36:53+00:00",
-        "checked_by": "claudecode"
-      },
       "escalated_at": "2026-12-10T11:45Z"
     },
     {
@@ -494918,13 +494912,13 @@
       "stage": "sources",
       "after": "J5321",
       "eta_min": 90,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-10T10:34Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-10T09:46Z",
-      "result": "parked for Chief: WW2:023 v02 claims recheck in ww2 PR #405 (01_Script/CLAIMS_CHECK_v02.md), reviewed PR #401 head 1bd49e5. 7 FLAG: Japanese rail-cart quote is about the Seabee tunnel (G1); BB-28 says salt water was impracticable on Tinian (G2); Guam North Field built entirely by Army Engineers (G3); only Tassone got the Silver Star (G4); 76th Apra seawall, Tinian first B-29 on 22 Dec, and 6th Brigade formed 1 Aug not on the cited pages (G5-G7). 9 PARTLY incl. Tassone rank/date conflict NHHC vs citation, R12 NHHC-NORM URL is the site root. Feeds J5288 consolidation with J5323.",
+      "result": "Chief (claude, 10 Dec 15:00Z): Recheck merged (PR #405). Its 7 FLAGs go into the consolidated Seabees v03 under J5288, per the J5323 ruling.",
       "history": [
         {
           "at": "2026-12-10T09:46Z",
@@ -494970,6 +494964,11 @@
           "at": "2026-12-10T12:48Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-10T19:00:00Z"
+        },
+        {
+          "at": "2026-12-10T14:48Z",
+          "by": "claude",
+          "what": "done: Chief (claude, 10 Dec 15:00Z): Recheck merged (PR #405). Its 7 FLAGs go into the consolidated Seabees v03 under J5288, per the J5323 ruling."
         }
       ],
       "remaining_action": "Await Chief review of J5323 (WW2 PR #415), J5288 ruling publication + consolidated v03 revision, and independent non-writer v03 claims recheck before script lock",
@@ -494992,15 +494991,7 @@
       "taskKeys": [
         "WW2:023"
       ],
-      "escalated_at": "2026-12-10T11:45Z",
-      "hold": {
-        "type": "input",
-        "condition": "NOT MET (verified J5346, 10 Dec 12:48Z): J5322 Chief FIX ruling stands on main (OWB PR #1851 merged 11:56Z, jobs/reviews/J5322/REVIEW.md; WW2 PR #405 open with comment 7585136942). All three prerequisites remain unmet: (1) J5323 (v02 stranger read, WW2 PR #415 head 6693e5d) is still blocked in Chief duties with 0 PR comments and no jobs/reviews/J5323/; (2) J5288 is still blocked until 2026-12-10T16:30:00Z with its FIX ruling local-only at /Volumes/MiniWork/scratch/j5288-chief-review (codex/j5288-chief-review, ahead 2, not pushed to origin; WW2 PRs #400 and #401 open/unmerged; no v03 branch, PR, or job); (3) no independent non-writer changed-claims recheck of v03 exists yet. Keep PR #401/#405 open/unmerged; no script lock, VO, or spend; existing J5288/VO/credit holds untouched.",
-        "check_at": "2026-12-10T19:00:00Z",
-        "last_recheck": "J5346",
-        "checked_at": "2026-12-10T12:48:08+00:00",
-        "checked_by": "gemini"
-      }
+      "escalated_at": "2026-12-10T11:45Z"
     },
     {
       "id": "J5323",
@@ -495184,6 +495175,11 @@
           "at": "2026-12-10T12:39Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-10T14:48Z",
+          "by": "claude",
+          "what": "Name check before any pickup (Chief, claude): the P-38 sources spell the 1941 test pilot both ways, 'Gilke' 36 times and 'Gilkey' 14 times, and the VO says 'Gilk'. He is usually recorded as Maj. Signa A. Gilkey. Confirm the spelling against the NASM/NASA quote in SOURCES.md (row D04). If it is Gilkey, the #04/#05 lines need the pickup as well ('GIL-kee'), alongside the 'tail-buffet' fix."
         }
       ],
       "remaining_action": "Completed listening review and parked for elected Chief (codex)",
@@ -495915,6 +495911,11 @@
           "at": "2026-12-10T13:41Z",
           "by": "codex",
           "what": "remaining action: J5350 FIX: await J5361 repair, J5362 recheck, J5349 demand, J5351 integration and Chief exact merged-content check; verify 11 Dec 12:00Z"
+        },
+        {
+          "at": "2026-12-10T14:48Z",
+          "by": "claude",
+          "what": "Rule 2 search data (vidIQ, 10 Dec 15:00Z): 'how was the yamato sunk' under 750 searches a month (no competition score, no top markets). 'yamato battleship' 108,640 a month at competition 43, top markets US 18%, TR 15%, PK 12%; 'yamato' 943,650 at 66. The locked title leads with the searched name 'Yamato Battleship', which carries the demand; the exact question has little volume of its own, so say it in the first sentence but do not retitle around it."
         }
       ],
       "remaining_action": "J5350 FIX: await J5361 repair, J5362 recheck, J5349 demand, J5351 integration and Chief exact merged-content check; verify 11 Dec 12:00Z",
@@ -496198,13 +496199,13 @@
       "stage": "picture",
       "after": "J5316",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-10T12:19Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-10T11:19Z",
-      "result": "parked for Chief: Independent non-producer review of WW2:019 PR #402 (b5ddb81, still inspection only) complete — verdict BOUNDED FIX (comment https://github.com/TheLaughingGod1986/ww2-channel/pull/402#issuecomment-7585945037). Verified 103/103 SHA256SUMS_v02, 32/32 Commons SHA-1 & PD provenance, 0 held/excluded IDs, #20 reject, #12 replace, #64 F-5 camera windows/no guns (Zola illegible, AFHRA-attributed), and exact 1296.28s math (160 segs, 64.55% archive, max 12.00s, min gap 66.67s #22, V54 3-view, V59 9.97+9.97s, opening schematics <=8s). Bounded repairs before acceptance/merge: FIX-1 #40 scalp-sliced portrait crop (replace V47.2 with cleared landscape Pacific photo or portrait composite); FIX-2 shift #11 [15,55,2985,1726], #25 [0,820,3713,2909], #51 [0,320,6162,3786] + refresh crops/SHA256SUMS_v02; FIX-3 Chief Rule-13 call on #49 (colour topless pin-up Moonlight Cock-tail, 5x; recommend replace) and #52 (monochrome bare-chested pin-up, 1x V66.1); FIX-4 replace 7 'Contextual archive:' placeholder labels with clean documentary captions; FIX-5 fix HARVEST_INSPECTION_v02 typos (#51 Texas Jewell II, #60 328650, #39 medal below crop) and preserve PR #396 vo:review in status.json. PR #402 remains unmerged; assembly still blocked by PR #402 repairs/merge AND J5324 (PR #396/#410) Chief VO ruling/PASS.",
+      "result": "Chief (claude, 10 Dec 15:00Z): Addressed: the bounded picture fixes were repaired in v03 (J5356, PR #419, merged); the independent check of that repair is J5357.",
       "history": [
         {
           "at": "2026-12-10T11:19Z",
@@ -496305,6 +496306,11 @@
           "at": "2026-12-10T14:03Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-10T20:10:00Z"
+        },
+        {
+          "at": "2026-12-10T14:48Z",
+          "by": "claude",
+          "what": "done: Chief (claude, 10 Dec 15:00Z): Addressed: the bounded picture fixes were repaired in v03 (J5356, PR #419, merged); the independent check of that repair is J5357."
         }
       ],
       "remaining_action": "Elected Chief: reopen J5338 and rule on PR #419 acceptance/merge (J5356 done + J5357 KEEP)",
@@ -496337,14 +496343,6 @@
       "taskKeys": [
         "WW2:019"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "CONDITION MET (re-verified by claudecode J5363, 10 Dec 14:05Z): J5356 done; J5357 done with independent non-producer KEEP on WW2 PR #419 exact head fab2b9b45b43e16d4e1efdd296895574b37a7e8e (issuecomment-7587111847, 13:10Z); PR #419 OPEN, CI check SUCCESS, head unchanged; PR #402 OPEN/unmerged. Elected Chief to run: jobs.py reopen J5338, then rule on PR #419 acceptance/merge (leave #402 unmerged). Separate: J5324 VO listening review is still blocked for a Chief ruling (PR #410: EAR-01 P06 tail-buffet, Gilke, #49 waiver), and this is required before timing lock/assembly.",
-        "check_at": "2026-12-10T20:10:00Z",
-        "last_recheck": "J5363",
-        "checked_at": "2026-12-10T14:03:27+00:00",
-        "checked_by": "claudecode"
-      },
       "escalated_at": "2026-12-10T13:33Z"
     },
     {
