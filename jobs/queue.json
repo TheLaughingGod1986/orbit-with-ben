@@ -434626,9 +434626,14 @@
           "at": "2026-12-10T01:45Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T01:46Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: 01:46Z check: tmux J4642-flow healthy (PID 52995/51166), .done absent. Batches 1-5 exited 0; Batch 6 on row 5/5 (P3:08b in flight). 29/63 remaining receipts verified on NAS (all decode_ok, 0 audio, PENDING_REVIEW, keep=false); Flow spend 431/886 cr (58 pilot + 373 remaining), 22,074 cr left. No second copy launched."
         }
       ],
-      "remaining_action": "Check ~/_desk/logs/J4642-flow.done and ~/_desk/J4642/drive_status.jsonl at 01:45Z; if still running update progress and extend check-at, if exit 0 archive receipts/SHA + ledger PR and hand to J4643, if non-zero handle defect per J4636.",
+      "remaining_action": "Wait for detached tmux J4642-flow to finish remaining batches 6-13 (~65m est), then archive receipts/SHA + ledger PR and hand to J4643",
       "due": "2026-12-11T18:00:00Z",
       "kind": "video",
       "plain": "Make the remaining anesthesia scenes",
@@ -434637,12 +434642,17 @@
       ],
       "escalated_at": "2026-12-09T20:50Z",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-10T01:45Z",
+        "step": 2,
+        "of": 4,
+        "at": "2026-12-10T01:46Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check runner gates",
+          "Dry-run remaining batch",
+          "Start detached batches",
+          "Archive + receipts PR"
+        ],
+        "note": "01:46Z check: tmux J4642-flow healthy (PID 52995/51166), .done absent. Batches 1-5 exited 0; Batch 6 on row 5/5 (P3:08b "
       }
     },
     {
