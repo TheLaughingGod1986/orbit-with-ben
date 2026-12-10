@@ -496759,9 +496759,14 @@
           "at": "2026-12-10T12:45Z",
           "by": "gemini",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-10T12:46Z",
+          "by": "gemini",
+          "what": "step 1 of 3 done: Inspected J5322 (blocked), J5323 (blocked, WW2 PR #415 open), J5288 (blocked, local ruling), WW2 PRs #400/#401/#405/#415, and jobs/reviews/J5322/REVIEW.md"
         }
       ],
-      "remaining_action": "Inspect J5322, J5323, J5288, and WW2 PRs",
+      "remaining_action": "Verify J5323 Chief review, J5288 consolidated v03, and v03 claims recheck status",
       "kind": "review",
       "recheck_of": "J5322",
       "mini_only": true,
@@ -496776,15 +496781,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-10T12:45Z",
+        "at": "2026-12-10T12:46Z",
         "by": "gemini",
         "plan": [
           "Inspect J5322, J5323, J5288, and WW2 PRs #401/#405/#406",
           "Verify all three waiting conditions and original gates",
           "Update J5322 wait or reopen and finish J5346"
-        ]
+        ],
+        "note": "Inspected J5322 (blocked), J5323 (blocked, WW2 PR #415 open), J5288 (blocked, local ruling), WW2 PRs #400/#401/#405/#415"
       },
       "taskKeys": [
         "WW2:023"
