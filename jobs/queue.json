@@ -496478,9 +496478,14 @@
           "at": "2026-12-10T12:13Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T12:13Z",
+          "by": "claudecode",
+          "what": "step 1 of 2 done: Predecessor J5345 (publish J5320 ruling) blocked for Chief: OWB PR #1852 OPEN, unmerged; WW2 PR #407 merged e833c222"
         }
       ],
-      "remaining_action": "Verify readiness: Publish the committed Chief ruling; J5340 checks the revised script before final lock",
+      "remaining_action": "Record NOT MET recheck on J5320",
       "kind": "review",
       "recheck_of": "J5320",
       "due": "2026-12-10T12:45:45+00:00",
@@ -496494,12 +496499,15 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 1,
+        "of": 2,
         "at": "2026-12-10T12:13Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J5320 + predecessor state",
+          "Record recheck and finish"
+        ],
+        "note": "Predecessor J5345 (publish J5320 ruling) blocked for Chief: OWB PR #1852 OPEN, unmerged; WW2 PR #407 merged e833c222"
       }
     },
     {
