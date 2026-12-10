@@ -434651,9 +434651,14 @@
           "at": "2026-12-10T02:45Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T02:45Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: 02:45Z check: Batches 1-12 exited 0 (58/63 remaining done); Batch 13 (final 5 rows) actively running in tmux J4642-flow."
         }
       ],
-      "remaining_action": "Check ~/_desk/logs/J4642-flow.done and ~/_desk/J4642/drive_status.jsonl at 02:45Z; if still running update progress and extend check-at, if exit 0 archive receipts/SHA + ledger PR and hand to J4643, if non-zero handle defect per J4636.",
+      "remaining_action": "Monitor final Batch 13 (5 rows) of detached Flow run, then verify all 63 plates, sheets, accounting, and open records PR",
       "due": "2026-12-11T18:00:00Z",
       "kind": "video",
       "plain": "Make the remaining anesthesia scenes",
@@ -434662,12 +434667,11 @@
       ],
       "escalated_at": "2026-12-09T20:50Z",
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 2,
+        "of": 4,
         "at": "2026-12-10T02:45Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "note": "02:45Z check: Batches 1-12 exited 0 (58/63 remaining done); Batch 13 (final 5 rows) actively running in tmux J4642-flow."
       }
     },
     {
