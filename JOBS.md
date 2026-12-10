@@ -107,12 +107,24 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5391 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5385 via Claude Code after privacy review (dd7cc6c029) |  |
 | J5393 | mini | open | – | – | review · Verify condition for J4861 |  |
 | J5395 | mini | open | – | – | review · Verify condition for J5364 |  |
-| J5396 | mini | claimed | gemini | 2026-12-10T18:21Z | studio · First-day check at 48 h: "Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) |  |
 | J5397 | mini | open | – | – | review · `gemini-argon` · Retention autopsy (7d): "How Isaac Newton Proved Gravity Using the Moon" (wiyfRnsTfTY) |  |
 | J5398 | mini | open (after J5396) | – | – | review · `gemini-argon` · Retention autopsy (48h): "Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) |  |
 
 Recently finished:
 
+- J5396 done: First-day check at 48 h: "Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) ("Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) · Orbit With Ben · long · went live Tue 8 Dec 18:00 London
+At 48 h: views 6 · impressions 19 · click rate 0.0% · average viewed 0.0%
+Usual for this channel: click rate 2.2%, average viewed 15.7%
+
+Verdict: USUAL
+  - 6 views at 48 h; the last 7 checked at the same age had 5 (median).
+  - By the next morning it had 1 views; the 10 before it had 2 (median).
+
+What is different about this one
+  - It is 3503 s long; the last 10 longs were 447 to 2858 s.
+
+Do now
+  - Nothing to fix.)
 - J5394 done: Verify condition for J5066 (J5066 condition NOT MET: live YT Analytics API (WW2) has no retention rows for RqYjADxvJy8 (9 views) or aW1cF9DPcY8 (10 views); control qfc6EBStOfo returns 100 rows. Snapshot 10 Dec agrees. J5066 kept blocked, recheck recorded (last_recheck J5394), next check 2026-12-14T18:00Z. Evidence ~/_desk/J5394/curves_2026-12-10.json.)
 - J5392 done: Verify condition for J4101 (done)
 - J5390 done: Verify condition for J5385 (J5385 condition PART MET: codex/j5385-chief-ruling at dd7cc6c029 already pushed, OWB PR #1864 open (J5391), records-only (jobs/reviews/J5385), unmerged. Recorded wait J5385 --type input --recheck J5390, next check 2026-12-10T20:00Z. UNMET: elected Chief merge of #1864, then done J5385 and queue FOLLOWUP_BRIEF.)
@@ -132,4 +144,3 @@ Do now
 - J5384 done: WW2 021: correct residual v05 findings from J5378 (Delivered (no PASS): WW2 PR #430 head 7a5643d49524b4641a87630b11b9434cf7c8ecd0 supersedes #428. P11 rewritten from Stacey ch.V pp.106-107 (Juno obstacle clearance waited for the receding tide; East Courseulles exits separate; no new clock; 50 words so timestamps unchanged); P31/B067 caption without SV codes/calibre; P19/P21/SC 189899 record clarifications; PACKAGING/status/SOURCES/provenance summaries reconciled (UNFINISHED, pending image checks, AAF coastal-battery selection, 41 active). 52/52 parity, 14,102 chars, all bounds pass at 128/135/150. NARRATION_v06 sha256 dbeed997...; six hashes + checklist in PR body. FIX/unlocked pending independent review.)
 - J5382 done: Verify condition for J5364 (Condition NOT met: J5378 independent v05 review of WW2 PR #428 (b47568c) still claimed by codex until 18:49Z, no report or Chief disposition. J5364 kept blocked; wait --type input --recheck J5382 recorded (last_recheck set), check-at 2026-12-10T19:00Z. No reopen; J5319/package/credit/date/Ben-watch gates untouched.)
 - J5381 done: Verify condition for J5296 (done)
-- J5379 done: Verify condition for J5288 (done)
