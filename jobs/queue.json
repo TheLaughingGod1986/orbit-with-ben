@@ -332087,6 +332087,11 @@
           "at": "2026-12-10T19:02Z",
           "by": "relay",
           "what": "condition verification queued: J5405"
+        },
+        {
+          "at": "2026-12-10T19:15Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-11T19:00:00Z"
         }
       ],
       "remaining_action": "Wait for J4101 verdict resuming FOH Shorts, WW2:010 6/6 clearance with a new air date, and 010 archive picture harvest (J3517 VO is done); then cut Ch 2 Sherman DD excerpt, assemble 1080x1920 vertical Short, and stage for Ben watch",
@@ -332095,12 +332100,11 @@
       "plain": "Build the first Hobart's Funnies Short about the waterproof canvas skirt and stern propellers that let a 30-ton Sherman tank swim",
       "hold": {
         "type": "input",
-        "condition": "Not lifted (J5108 recheck 7 Dec 18:06Z): (1) ww2 studio/RULES.md rule 1 keeps new Field Order History Shorts paused until the 004/005/015 channel verdict (J4101, rescoped by J4693 / ww2 PR #305 so 015 replaces held 006; J4101 is still blocked with check_at 2026-12-10T18:00:00Z; note 015 FY9D-R2ORPo aired Sat 5 Dec 17:00Z and its 48h read J4893 is blocked until 2026-12-08T06:55:00Z for the daily snapshot). No single film read resumes them. (2) While J3517 VO is done (PASS 30 Nov), parent film WW2:010 (Hobart's Funnies) is still held with no air date (status.json air empty; 3 Dec Chief score decision, <=4/6 under Rule 6; Tue 15 Dec slot cleared, voiding the brief's Mon 14 Dec air / Sat 12 Dec watch dates). (3) WW2:010 archive picture harvest is still not done (only 02_Voiceover exists on studio-live and starter ARCHIVE_PROVENANCE.md in repo; no 010 picture harvest job queued). Needs: J4101 verdict resuming FOH Shorts, WW2:010 cleared to 6/6 with a confirmed air date, and 010 archive picture harvest completed.",
-        "check_at": "2026-12-10T20:02:05+00:00",
-        "last_recheck": "J5108",
-        "checked_at": "2026-12-07T18:06:34+00:00",
-        "checked_by": "gemini",
-        "recheck_task": "J5405"
+        "condition": "Not lifted (J5405 recheck 10 Dec 19:16Z): (1) ww2 studio/RULES.md rule 1 (main 493126a) keeps new Field Order History Shorts paused until the 004/005/015 channel verdict (J4101). Film 015 FY9D-R2ORPo 48h read J4893 is done (52 impr: 51 YT Search, 1 Browse, 0 Suggested; OWB PR #1811 a5c03869de), J4894 rules review is done (004/005/015 = 5/28/52 impr, all <100; LEARNINGS #29 failed), and J4101 reopened 10 Dec 18:06Z via J5392 (deadline 2026-12-10T22:00:00Z), but J4101 is still open with no Chief/Ben verdict resuming Shorts (both pilot Shorts also closed as 0/10 failed bridges in J4740 and J5049). (2) While J3517 VO is done (PASS 30 Nov), parent film WW2:010 (Hobart's Funnies) remains held with no air date (status.json air empty; 3 Dec Chief score decision, <750 searches/mo, <=4/6 under Rule 6; Tue 15 Dec slot cleared, voiding J3583's Mon 14 Dec air and Sat 12 Dec watch dates). (3) WW2:010 archive picture harvest is not done (only 02_Voiceover exists on studio-live and starter ARCHIVE_PROVENANCE.md in repo; no 010 picture harvest job queued). Needs: J4101 verdict resuming FOH Shorts, WW2:010 cleared to 6/6 with a confirmed air date, and 010 archive picture harvest completed.",
+        "check_at": "2026-12-11T19:00:00Z",
+        "last_recheck": "J5405",
+        "checked_at": "2026-12-10T19:15:49+00:00",
+        "checked_by": "gemini"
       }
     },
     {
