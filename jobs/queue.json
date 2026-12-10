@@ -492195,9 +492195,14 @@
           "at": "2026-12-10T10:08Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: WW2:023 script v02 in ww2 PR #400 (branch j5288-seabees-v02). Fixes all 11 J5283 FLAGs, strikes archive #49, softens/cuts every non-VERIFIED hard number (SOURCES.md v02 per-paragraph map), applies J5284 FIX (search question first sentence + chapter + description line 1, Henderson repair drill first, origins one beat, timed per-beat picture plan), Rule 4 end line to WW2:003. 1,260 words / ~7,450 chars (~9.3 min, down from 2,928 words) - length call for Chief. Needs independent non-writer v02 claims recheck before lock; GBP 0, no VO."
+        },
+        {
+          "at": "2026-12-10T10:18Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-11T10:20:00Z"
         }
       ],
-      "remaining_action": "Parked for Chief: v02 claims recheck and script lock",
+      "remaining_action": "Publish the completed Chief ruling, then finish the independent checks before one consolidated Seabees revision",
       "due": "2026-12-13T12:00:00Z",
       "kind": "script",
       "plain": "Rewriting the Seabees script to fix the fact-check flags and stranger-read notes",
@@ -492224,7 +492229,12 @@
       },
       "taskKeys": [
         "WW2:023"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling FIX recorded locally at /Volumes/MiniWork/scratch/j5288-chief-review on codex/j5288-chief-review. Publication needs independent Claude Code privacy review following automatic push rejection. Existing J5322 and J5323 checks precede a consolidated revision; no script lock or VO.",
+        "check_at": "2026-12-11T10:20:00Z"
+      }
     },
     {
       "id": "J5289",
