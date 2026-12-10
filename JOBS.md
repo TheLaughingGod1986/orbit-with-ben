@@ -105,13 +105,13 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5397 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (7d): "How Isaac Newton Proved Gravity Using the Moon" (wiyfRnsTfTY) |  |
 | J5398 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (48h): "Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) |  |
 | J5405 | mini | open | – | – | review · Verify condition for J3583 |  |
-| J5406 | mini | claimed | macbook | 2026-12-10T21:05Z | review · Verify condition for J3584 |  |
 | J5409 | mini | open | – | – | review · Verify condition for J5385 |  |
 
 Recently finished:
 
 - J5408 done: Verify condition for J5305 (done)
 - J5407 done: Verify condition for J3585 (done)
+- J5406 done: Verify condition for J3584 (Condition not satisfied; J3584 stays blocked (type=input, recheck J5406, next check 2026-12-11T19:00:00Z). Verified 10 Dec ~19:09Z: (1) New Field Order History Shorts remain paused under ww2 studio/RULES.md rule 1 until J4101's 004/005/015 channel verdict (015 FY9D-R2ORPo 48h read J4893 done, 52 impr / 51 Search / 1 Browse / 0 Suggested, OWB PR #1811 a5c03869de; LEARNINGS #29 failed in J4894; J4101 reopened 10 Dec 18:06Z via J5392 with deadline 2026-12-10T22:00:00Z, still open with no verdict lifting Shorts). (2) 010-S2 second-Short 7d 10+ long-views gate unmet (SHORTS_PLAN s0 / LEARNINGS #15): both pilot Shorts failed 0/10 and are closed by Chief rulings — U-boat 002-S1 ZCnSldSJzME (J4105/ww2 PR #311, Chief J4740/PR #312 FAILED) and Mulberry 001-S1 NoQQqrW2meM (J3648/ww2 PR #351 b6febf7, non-producer Chief Claude J5049 closed 8 Dec 09:44Z as failed bridge: 0 Shorts-source views, 0 subs); 010-S1 J3583 also stays blocked. (3) While J3517 VO is done (PASS 30 Nov), parent film WW2:010 stays held with no air date (status.json air empty; 3 Dec Chief score decision & 7 Dec scores.json re-score <750/mo, competition 61, top markets none, <=4/6 under Rule 6; Tue 15 Dec cleared; J3584 13 Dec due / 15 Dec air slot stale). (4) WW2:010 archive picture harvest is not done (only 02_Voiceover on studio-live and starter ARCHIVE_PROVENANCE.md in repo; no harvest job queued). Queue-only update; no PR, build, upload, schedule change or spend (£0).)
 - J5404 done: Verify condition for J3582 (Verified hold NOT MET: Rule 1 Shorts pause remains, J4101 now open without verdict, both pilot Shorts failed referral gate (J4740/J5049), and WW2:009 remains held at 4/6 with no air date. Updated J3582 input hold via --recheck J5404; next check 10 Dec 22:15Z after verdict deadline. No spend or live changes.)
 - J5403 done: Verify condition for J5202 (done)
 - J5402 done: Verify condition for J4643 (done)
@@ -131,4 +131,3 @@ What is different about this one
 
 Do now
   - Nothing to fix.)
-- J5395 done: Verify condition for J5364 (done)
