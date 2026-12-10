@@ -474080,6 +474080,11 @@
           "at": "2026-12-10T18:00Z",
           "by": "relay",
           "what": "condition verification queued: J5394"
+        },
+        {
+          "at": "2026-12-10T18:05Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-14T18:00:00Z"
         }
       ],
       "remaining_action": "FOH: drop-off read for B-29 (RqYjADxvJy8) and St Nazaire (aW1cF9DPcY8) once Studio shows their retention curves",
@@ -474087,10 +474092,11 @@
       "kind": "review",
       "hold": {
         "type": "input",
-        "condition": "Studio shows a retention curve for RqYjADxvJy8 or aW1cF9DPcY8 (needs more views; ~5 each on 5 Dec). Checked at each FOH checkpoint (Chief) and the J4101 reads on 10 Dec.",
-        "check_at": "2026-12-10T19:00:18+00:00",
-        "release": "Chief",
-        "recheck_task": "J5394"
+        "condition": "NOT MET (J5394, claudecode, 10 Dec 18:1xZ): YouTube Analytics API (WW2 channel, 1 Nov-10 Dec) returns no audienceWatchRatio rows for RqYjADxvJy8 (9 views, avg 10.25%) or aW1cF9DPcY8 (10 views, avg 22.49%); control qfc6EBStOfo returns a 100-point curve with the same token. Snapshot 2026-12-10 (data through 8 Dec) has no curve for either. Curves in this channel exist at 48+ views. Waiting for: a retention curve for either film (watch the daily snapshot analytics.retention or Studio Engagement). Evidence ~/_desk/J5394/curves_2026-12-10.json.",
+        "check_at": "2026-12-14T18:00:00Z",
+        "last_recheck": "J5394",
+        "checked_at": "2026-12-10T18:05:51+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
