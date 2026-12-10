@@ -1,5 +1,5 @@
 {
-  "next_id": 5325,
+  "next_id": 5327,
   "jobs": [
     {
       "id": "J0001",
@@ -327144,6 +327144,11 @@
           "at": "2026-12-10T09:34Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-10T10:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J5325"
         }
       ],
       "remaining_action": "Complete J5307 address repair and J5305 writer refresh; Chief verifies clean evidence before releasing HOS work",
@@ -327169,7 +327174,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Chief ruling codex 10 Dec: FIX REQUIRED, not complete. Independent 08:48Z scan of 871 refs found 2 personal-address matches in author/committer of PR1024 carry commit 17e22117; main tree unchanged. J5307 owns scoped identity repair and zero-match rescan inside existing window; J5305 owns verified fresh Mini/MacBook/cloud writer copies and evidence PR. Accept both before lifting HOS holds. PR180 stays open; GitHub cached PR refs need Ben-account support request. Recheck 10:00Z.",
-        "check_at": "2026-12-10T10:00:00Z"
+        "check_at": "2026-12-10T11:00:07+00:00",
+        "recheck_task": "J5325"
       },
       "escalated_at": "2026-12-10T09:34Z"
     },
@@ -492664,6 +492670,11 @@
           "at": "2026-12-10T08:49Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-10T10:00:00Z"
+        },
+        {
+          "at": "2026-12-10T10:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J5326"
         }
       ],
       "remaining_action": "Wait for verified HOS rewrite recovery before preparing the registry and cleanup proposal",
@@ -492680,7 +492691,8 @@
       "hold": {
         "type": "dependency",
         "condition": "J3532 remains incomplete. J5305 must verify fresh HOS writer copies and a fresh zero-match address scan, accepted by elected Chief, before this HOS PR preparation resumes. Existing no-spend and no-live-change scope stands.",
-        "check_at": "2026-12-10T10:00:00Z"
+        "check_at": "2026-12-10T11:00:07+00:00",
+        "recheck_task": "J5326"
       }
     },
     {
@@ -494321,6 +494333,69 @@
         "audio_input"
       ],
       "plain": "Listen to full P-38 narration p38_vo_v01 and audit Scribe diffs and chapter joins before Chief VO PASS"
+    },
+    {
+      "id": "J5325",
+      "title": "Verify condition for J3532",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3532: Chief ruling codex 10 Dec: FIX REQUIRED, not complete. Independent 08:48Z scan of 871 refs found 2 personal-address matches in author/committer of PR1024 carry commit 17e22117; main tree unchanged. J5307 owns scoped identity repair and zero-match rescan inside existing window; J5305 owns verified fresh Mini/MacBook/cloud writer copies and evidence PR. Accept both before lifting HOS holds. PR180 stays open; GitHub cached PR refs need Ben-account support request. Recheck 10:00Z.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3532 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-10T10:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T10:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Complete J5307 address repair and J5305 writer refresh; Chief verifies clean evidence before releasing HOS work",
+      "kind": "review",
+      "recheck_of": "J3532",
+      "mini_only": true,
+      "due": "2026-11-18T18:00:00+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5326",
+      "title": "Verify condition for J5296",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5296: J3532 remains incomplete. J5305 must verify fresh HOS writer copies and a fresh zero-match address scan, accepted by elected Chief, before this HOS PR preparation resumes. Existing no-spend and no-live-change scope stands.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5296 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-10T10:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T10:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for verified HOS rewrite recovery before preparing the registry and cleanup proposal",
+      "kind": "review",
+      "recheck_of": "J5296",
+      "due": "2026-12-10T11:00:07+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
