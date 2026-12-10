@@ -493818,15 +493818,20 @@
           "at": "2026-12-10T09:45Z",
           "by": "gemini",
           "what": "step 0 of 6 done: Claimed J5315; confirmed NARRATION_v04b.txt SHA-256 matches lock (18,371 stripped chars, 73 paragraphs) and live ElevenLabs balance is 71,686 remaining of 128,179"
+        },
+        {
+          "at": "2026-12-10T09:46Z",
+          "by": "gemini",
+          "what": "step 1 of 6 done: Verified NARRATION_v04b.txt SHA-256, 7-chapter parity (18,359 chars, 3,115 words), live balance 71,686/128,179, and vo_take.py --dry-run PASS"
         }
       ],
-      "remaining_action": "Verifying locked NARRATION_v04b.txt hash, live ElevenLabs credits, and dry-run plan",
+      "remaining_action": "Generating locked v04b narration take via guarded vo_take.py under elevenlabs pool lock",
       "kind": "vo",
       "plain": "Recording the P-38 narration and checking its opening timing",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
-        "at": "2026-12-10T09:45Z",
+        "at": "2026-12-10T09:46Z",
         "by": "gemini",
         "plan": [
           "Verify locked script and credits",
@@ -493836,7 +493841,7 @@
           "Open WW2 PR with receipts and status",
           "Queue listening review and post report"
         ],
-        "note": "Claimed J5315; confirmed NARRATION_v04b.txt SHA-256 matches lock (18,371 stripped chars, 73 paragraphs) and live ElevenL"
+        "note": "Verified NARRATION_v04b.txt SHA-256, 7-chapter parity (18,359 chars, 3,115 words), live balance 71,686/128,179, and vo_t"
       },
       "taskKeys": [
         "WW2:019"
