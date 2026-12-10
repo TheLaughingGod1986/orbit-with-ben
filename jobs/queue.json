@@ -501575,9 +501575,14 @@
           "at": "2026-12-10T18:36Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T18:37Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for J4101 to resume FOH Shorts, 008 6/6 clearance and v02 VO (J3823), and 008-S1 (J3579) to pass the 7-day 10+ long-view referral check; then cut [S20]+[S28]",
+      "remaining_action": "Inspect J3580, J4101, J3579, J3823, 015 48h read, and WW2 008 status/policy",
       "kind": "review",
       "recheck_of": "J3580",
       "due": "2026-12-10T18:00:00+00:00",
@@ -501593,11 +501598,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-10T18:36Z",
+        "at": "2026-12-10T18:37Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check J3580 gates and upstream jobs",
+          "Verify WW2 008 status and Shorts policy",
+          "Update J3580 hold or reopen and finish J5401"
+        ]
+      },
+      "taskKeys": [
+        "WW2:008"
+      ]
     },
     {
       "id": "J5402",
