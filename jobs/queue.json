@@ -1,5 +1,5 @@
 {
-  "next_id": 5373,
+  "next_id": 5374,
   "jobs": [
     {
       "id": "J0001",
@@ -462500,6 +462500,11 @@
           "at": "2026-12-07T19:46Z",
           "by": "claude",
           "what": "v02e sha recorded"
+        },
+        {
+          "at": "2026-12-10T15:05Z",
+          "by": "relay",
+          "what": "condition verification queued: J5373"
         }
       ],
       "remaining_action": "Package and upload WW2 011 long v02c (P-51 Mustang: Why It Needed a British Engine) Private, Sat 12 Dec 17:00 London",
@@ -462508,8 +462513,9 @@
       "hold": {
         "type": "input",
         "condition": "Mustang v02e (J5051) built and rechecked KEEP (J5052), Chief PASS, AND the Thu 10 Dec 14:41 re-check scores it 6/6 again (re-scored 4/6 on 7 Dec: 'p-51 mustang' competition 66). Target moved to Sat 19 Dec 17:00 London (Mosquito, 6/6 and ready, takes Sat 12). If it is still under 6/6, it stays held (Private, unscheduled).",
-        "check_at": "2026-12-10T15:00:00Z",
-        "release": "manual"
+        "check_at": "2026-12-10T16:05:05+00:00",
+        "release": "manual",
+        "recheck_task": "J5373"
       },
       "approved_from": {
         "what": "Watch at least the first three minutes on your phone; your watch is the sound and motion check. If you OK it and its checks pass, it can go out Sat 12 or Tue 15 Dec (first ready, first out). Exact v02c SHA-256 6bf23d74d6d4b78404092f07fb296e0750b6676d8788eeab4fa2a90b65f9361b",
@@ -498896,6 +498902,37 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J5373",
+      "title": "Verify condition for J4938",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4938: Mustang v02e (J5051) built and rechecked KEEP (J5052), Chief PASS, AND the Thu 10 Dec 14:41 re-check scores it 6/6 again (re-scored 4/6 on 7 Dec: 'p-51 mustang' competition 66). Target moved to Sat 19 Dec 17:00 London (Mosquito, 6/6 and ready, takes Sat 12). If it is still under 6/6, it stays held (Private, unscheduled).. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4938 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-10T15:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T15:05Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Package and upload WW2 011 long v02c (P-51 Mustang: Why It Needed a British Engine) Private, Sat 12 Dec 17:00 London",
+      "kind": "review",
+      "recheck_of": "J4938",
+      "due": "2026-12-10T16:05:05+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
