@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5323 | mini | open (after J5321) | – | – | 023 script · for codex · review · WW2 023 Seabees: stranger read of script v02 |  |
 | J5324 | mini | open | – | – | 019 vo · qa · WW2 019 P-38: direct audio_input listening review of locked v04b narration (p38_vo_v01) | J5315; ww2-channel PR #396; p38_vo_v01.wav 337f500d |
 | J5326 | mini | open | – | – | review · Verify condition for J5296 |  |
-| J5327 | mini | open | – | – | review · Verify condition for J5288 |  |
+| J5327 | mini | claimed | claudecode | 2026-12-10T12:25Z | review · Verify condition for J5288 |  |
 
 Recently finished:
 
