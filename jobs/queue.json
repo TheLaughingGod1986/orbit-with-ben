@@ -502004,9 +502004,14 @@
           "at": "2026-12-10T19:13Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T19:13Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for J4101 verdict resuming FOH Shorts, WW2:010 6/6 clearance with a new air date, and 010 archive picture harvest (J3517 VO is done); then cut Ch 2 Sherman D",
+      "remaining_action": "Inspect J3583, J4101, and WW2:010 state",
       "kind": "review",
       "recheck_of": "J3583",
       "due": "2026-12-10T20:02:05+00:00",
@@ -502022,11 +502027,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-10T19:05Z",
-        "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "at": "2026-12-10T19:13Z",
+        "by": "gemini",
+        "plan": [
+          "Inspect J3583, J4101, and WW2:010 state",
+          "Verify Shorts pause, air date, and archive harvest",
+          "Update J3583 wait/reopen and finish J5405"
+        ]
+      },
+      "taskKeys": [
+        "WW2:010"
+      ]
     },
     {
       "id": "J5406",
