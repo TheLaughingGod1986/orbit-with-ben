@@ -496119,9 +496119,14 @@
           "at": "2026-12-10T12:19Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T12:20Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J5338 as independent non-producer reviewer for WW2 019 PR #402 (b5ddb81)"
         }
       ],
-      "remaining_action": "Review the P-38 archive replacements and picture plan",
+      "remaining_action": "Inspecting PR #402 diff, SHA256SUMS_v02, and harvest/plan docs",
       "kind": "review",
       "plain": "Checking the P-38 photographs and picture plan before editing",
       "rerouted_from": {
@@ -496134,14 +496139,23 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-10T11:21Z",
-        "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "of": 5,
+        "at": "2026-12-10T12:20Z",
+        "by": "gemini",
+        "plan": [
+          "Check PR #402 diff, checksums, and provenance",
+          "Verify script alignment and allocation math",
+          "Inspect archive originals and full-bleed crops visually",
+          "Audit substitutions, graphics specs, and Rule 5/13 compliance",
+          "Write review verdict, comment on PR #402, and report"
+        ],
+        "note": "Claimed J5338 as independent non-producer reviewer for WW2 019 PR #402 (b5ddb81)"
       },
       "for": "gemini",
-      "model": "gemini-argon"
+      "model": "gemini-argon",
+      "taskKeys": [
+        "WW2:019"
+      ]
     },
     {
       "id": "J5339",
