@@ -498422,15 +498422,20 @@
           "at": "2026-12-10T14:26Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Edited SOURCES.md (R1, R3, A18, receipt summary & review refs), ARCHIVE_PROVENANCE.md (CODE_03A off-screen 206 cm vs 182.9 cm spec), and status.json (synced for J5362/J5366/J5367 without lock); added V06_SOURCE_CORRECTION_J5366.md and evidence_J5366/source_correction_receipt.json; verified NARRATION_v06.txt and SCRIPT.md hashes byte-identical"
+        },
+        {
+          "at": "2026-12-10T14:27Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Committed 720f9c2cf2bc84772121a233fd2a9ddb563be5e5 (5 files). Verified exact committed hashes for NARRATION_v06.txt and SCRIPT.md unchanged; unit tests 2/2 OK; channel_check OK; pr_checks.py clean on both 5-file J5366 delta and 36-file origin/main merge-base diff (privacy scan clean)."
         }
       ],
-      "remaining_action": "Commit corrections, verify hashes, active occurrences, privacy and complete main-relative diff",
+      "remaining_action": "Push branch gemini/J5366-yamato-v06-records, open replacement PR against main, post thread report, and complete J5366",
       "kind": "facts",
       "plain": "Correct the Yamato shell dimensions and source links",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-10T14:26Z",
+        "at": "2026-12-10T14:27Z",
         "by": "gemini",
         "plan": [
           "Inspect review head and defects",
@@ -498439,7 +498444,7 @@
           "Verify hashes, refs, and privacy",
           "Push branch, open PR, and report"
         ],
-        "note": "Edited SOURCES.md (R1, R3, A18, receipt summary & review refs), ARCHIVE_PROVENANCE.md (CODE_03A off-screen 206 cm vs 182"
+        "note": "Committed 720f9c2cf2bc84772121a233fd2a9ddb563be5e5 (5 files). Verified exact committed hashes for NARRATION_v06.txt and "
       },
       "taskKeys": [
         "WW2:022"
