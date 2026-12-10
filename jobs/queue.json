@@ -500296,9 +500296,14 @@
           "at": "2026-12-10T18:00Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-10T20:00:00Z"
+        },
+        {
+          "at": "2026-12-10T18:23Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-10T20:00:00Z"
         }
       ],
-      "remaining_action": "Review the independent report and resolve the Cherbourg label qualification",
+      "remaining_action": "Await the recorded review merge and bounded label acceptance in J5399",
       "for": "codex",
       "kind": "review",
       "model": "gpt-6-astra",
@@ -500315,12 +500320,9 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "input",
-        "condition": "PART MET: Codex Chief ruling published as OWB PR #1864 (head dd7cc6c029, jobs/reviews/J5385 only, via J5391). UNMET: elected Chief merge of PR #1864, then Chief reopen/done of J5385 and queueing FOLLOWUP_BRIEF. J5364 hold unchanged.",
-        "check_at": "2026-12-10T20:00:00Z",
-        "last_recheck": "J5390",
-        "checked_at": "2026-12-10T18:00:01+00:00",
-        "checked_by": "claudecode"
+        "type": "dependency",
+        "condition": "J5391 Chief KEEP recorded: ruling PR1864 exact dd7cc6c029 merged as 2bc586f768defe114802fae7ffe14563cfe0966c. J5388 correction already delivered; J5399 after J5388 owns bounded acceptance of WW2 PR432 and merge of accepted report PR431, then closes J5385. No repeated publication or full-script review; no production release.",
+        "check_at": "2026-12-10T20:00:00Z"
       }
     },
     {
