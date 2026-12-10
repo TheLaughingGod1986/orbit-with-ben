@@ -85,8 +85,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5229 | mini | blocked | gemini | – | studio · Read back Round-1 thumbnail tests T055, T056, T057 on ziKBPJ6FY0U, m09jUdwC5hk and Yk1tLh23rko (14-day) |  |
 | J5235 | mini | blocked | gemini | – | 005 upload · studio · FOH 005: 7-day post-swap read for St Nazaire (aW1cF9DPcY8) on Challenger E v02 '4 TONS' (9-15 Dec Pacific) | J5232,J5082,ww2#383 |
 | J5248 | mini | open (after J5130) | – | – | 022 script · for gemini · script · WW2 022 Yamato: script v03 from the stranger read, with the title question in the first sentence |  |
-| J5282 | mini | blocked | codex | – | 021 script · for codex · review · WW2 021 Atlantic Wall: independent Rule-6 stranger read of script v01 (first 300 words, then ~1,200) |  |
-| J5284 | mini | blocked | codex | – | 023 script · for codex · review · WW2 023 Seabees: independent Rule-6 stranger read of script v01 (first 300 words, then ~1,200) |  |
+| J5285 | mini | open | – | – | 020 sources · for claudecode · facts · WW2 020 Bletchley Park: independent claims check of script v01 |  |
 | J5286 | mini | open | – | – | 020 script · for codex · review · WW2 020 Bletchley Park: independent Rule-6 stranger read of script v01 (first 300 words, then ~1,200) |  |
 | J5287 | mini | open (after J5282) | – | – | 021 script · script · WW2 021 Atlantic Wall: script v02 fixing J5281 claims check, SOURCES URLs, Rule 2/4 and J5282 stranger read |  |
 | J5288 | mini | open (after J5284) | – | – | 023 script · script · WW2 023 Seabees: script v02 fixing J5283 claims check, archive #49, SOURCES URLs, Rule 2/4 and J5284 stranger read |  |
@@ -101,6 +100,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5315 | mini | claimed | gemini | 2026-12-10T11:43Z | 019 vo · vo · WW2 019 P-38: generate locked v04b narration and verify timing |  |
 | J5316 | mini | open (after J5245) | – | – | 019 picture · assembly · WW2 019 P-38: archive harvest, visual inspection and picture plan |  |
 | J5317 | mini | open (after J5248) | – | – | 022 script · for claudecode · review · WW2 022 Yamato: independent v03 opening read and changed-claims check |  |
+| J5318 | mini | open | – | – | 021 script · for gemini · script · WW2 021 Atlantic Wall: script v02 from the claims check and stranger read |  |
+| J5319 | mini | open (after J5318) | – | – | 021 sources · for claudecode · facts · WW2 021 Atlantic Wall: claims recheck of the lines changed in script v02 |  |
+| J5320 | mini | open (after J5318) | – | – | 021 script · for codex · review · WW2 021 Atlantic Wall: stranger read of script v02 |  |
+| J5321 | mini | open | – | – | 023 script · for gemini · script · WW2 023 Seabees: script v02 from the claims check and stranger read |  |
+| J5322 | mini | open (after J5321) | – | – | 023 sources · for claudecode · facts · WW2 023 Seabees: claims recheck of the lines changed in script v02 |  |
+| J5323 | mini | open (after J5321) | – | – | 023 script · for codex · review · WW2 023 Seabees: stranger read of script v02 |  |
 
 Recently finished:
 
