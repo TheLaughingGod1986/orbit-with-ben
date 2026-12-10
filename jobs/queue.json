@@ -497507,20 +497507,33 @@
           "at": "2026-12-10T13:03Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T13:04Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Independently review the corrected P-38 picture plan after repairs",
+      "remaining_action": "Inspecting PR #402 diff, J5356 delivery note, Gemini original review and vo status",
       "for": "gemini",
       "kind": "review",
       "plain": "Checking the corrected P-38 photographs and captions",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-10T13:03Z",
+        "of": 5,
+        "at": "2026-12-10T13:04Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read PR #402 diff and J5356/J5338 evidence",
+          "Run independent v03 manifest, hash and continuity checks",
+          "Visually inspect v03 crop previews and replacements",
+          "Verify V66 diagram spec, captions, notes and Rule 13",
+          "Post recheck report, update J5338 and close J5357"
+        ]
+      },
+      "taskKeys": [
+        "WW2:019"
+      ]
     },
     {
       "id": "J5358",
