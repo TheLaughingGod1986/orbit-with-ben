@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5334 | mini | open (after J5333) | – | – | 022 script · review · WW2 022 Yamato: independent v04 recheck and lock recommendation |  |
 | J5335 | mini | open | – | – | review · Verify condition for J5317 |  |
 | J5337 | mini | open | – | – | review · Verify condition for J5202 |  |
-| J5338 | mini | open (after J5316) | – | – | 019 picture · review · WW2 019 P-38: review inspected archive and provisional picture plan | https://github.com/TheLaughingGod1986/ww2-channel/pull/402 |
+| J5338 | mini | claimed | claudecode | 2026-12-10T13:21Z | 019 picture · review · WW2 019 P-38: review inspected archive and provisional picture plan | https://github.com/TheLaughingGod1986/ww2-channel/pull/402 |
 
 Recently finished:
 
