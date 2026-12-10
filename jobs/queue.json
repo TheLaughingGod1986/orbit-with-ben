@@ -321596,19 +321596,25 @@
           "at": "2026-12-10T20:13Z",
           "by": "relay",
           "what": "condition verification queued: J5412"
+        },
+        {
+          "at": "2026-12-10T20:17Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-14T18:00:00Z"
         }
       ],
-      "remaining_action": "WW2 film 007: Claude Rule-6 viewer test (first 300 words), topic/script lock, and queue post-reset VO",
+      "remaining_action": "Recheck floating dry docks search demand at the next weekly research before script lock or voice-over",
       "due": "2026-12-14T18:00:00Z",
       "kind": "review",
       "plain": "Run Claude's viewer test on WW2 film 007 opening, confirm vidIQ keyword demand, lock topic and script, and queue voice-over for after 30 Nov reset.",
       "cloud_only": true,
       "hold": {
-        "type": "date",
-        "condition": "Held by the 3 Dec score decision: 'floating dry dock' and 'ulithi' are under 750 searches a month, so 007 can reach 4/6 at most and FOH needs 6/6. Tue 29 Dec cleared. Re-check names at each weekly research.",
-        "check_at": "2026-12-10T21:13:17+00:00",
-        "release": "manual",
-        "recheck_task": "J5412"
+        "type": "input",
+        "condition": "J5412 fresh vidIQ exact-name research on 10 Dec: floating dry dock, floating dry dock ww2 and ulithi each remain <750 estimated monthly searches; >=10000 demand requirement unmet. Markets not returned. Keep 007 undated and production held; script fixes and all original gates still apply. Evidence commit 3f895c7a82 on codex/J5412-demand-recheck awaits publication via Claude Code.",
+        "check_at": "2026-12-14T18:00:00Z",
+        "last_recheck": "J5412",
+        "checked_at": "2026-12-10T20:17:23+00:00",
+        "checked_by": "codex"
       }
     },
     {
