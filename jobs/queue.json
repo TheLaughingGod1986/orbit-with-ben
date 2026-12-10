@@ -492909,9 +492909,14 @@
           "at": "2026-12-10T08:57Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: Mini done as far as is safe. (1) Shared Mini HOS checkout: new main 170afffd but NOT fresh (838/839 local branches, 30 worktrees on old history); old-history pre-push block installed (dry-run tested: old sha refused, new main allowed). Fresh clone verified at MiniWork scratch j5305-hos-fresh (new root only, check_all 10/10 PASS); swapping it in needs the Cursor HOS worker and hos_desk inbox --watch --run stopped first (they run in that checkout): Chief call. (2) MacBook slots 1+2 and cloud: receipts MISSING, no access from the Mini; needs a macbook-lane job to fresh-clone HOS and report head/roots/check_all. (3) Recurrence fix OWB PR #1845 (macbook_worker rescue + mini_repair push nothing on unrelated history; tests pass), not merged. (4) Live refs: no head/tag reaches old history at 08:53Z; guard log only flags the J5307 carry commit. (5) Evidence PR waits for J5307 clean repair. Private receipts ~/_desk/J3532/J5305_WRITERS.json. HOS holds J4643/J5202/J5296 stay."
+        },
+        {
+          "at": "2026-12-10T09:05Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-10T14:10:00Z"
         }
       ],
-      "remaining_action": "MacBook slot copies, swap the Mini's shared copy, then the evidence PR after the carry fix",
+      "remaining_action": "Collect verified Mini, MacBook and cloud migration receipts, then publish the cleanup evidence for final review",
       "due": "2026-12-10T10:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -492933,7 +492938,12 @@
       },
       "taskKeys": [
         "HOS:000"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling codex 10 Dec: FIX REQUIRED; original remains held. Accept PR1845 recurrence safeguard, merged e341484a57 after 100 tests; independent 09:02Z scan of 871 refs found zero personal-address matches and zero reachable old mapped commits, carry 73547f64. Remaining: J5311 activates and isolates Mini fresh checkout (Chief authorizes HOS-only service quiescence); J5312 verifies both MacBook slots and deployed safeguard; J5313 verifies cloud sessions. On all receipts, resume J5305 to publish privacy-checked original rewrite/backup/failed-and-passed scans/support-draft evidence plus Chief scan, then return for final Chief acceptance. No HOS production hold release or J3532 closure before that acceptance. Recheck 14:10Z; unresolved isolation must reach elected Chief by 19:30Z before bounded guard expires about 20:29Z. No new force-push scope.",
+        "check_at": "2026-12-10T14:10:00Z"
+      }
     },
     {
       "id": "J5306",
