@@ -84,7 +84,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5227 | mini | blocked | – | – | 018 upload · studio · FOH 018 Stuka (YR4Hbvg5-iw): 7-day read with impressions by source (15-21 Dec Pacific) |  |
 | J5229 | mini | blocked | gemini | – | studio · Read back Round-1 thumbnail tests T055, T056, T057 on ziKBPJ6FY0U, m09jUdwC5hk and Yk1tLh23rko (14-day) |  |
 | J5235 | mini | blocked | gemini | – | 005 upload · studio · FOH 005: 7-day post-swap read for St Nazaire (aW1cF9DPcY8) on Challenger E v02 '4 TONS' (9-15 Dec Pacific) | J5232,J5082,ww2#383 |
-| J5286 | mini | claimed | codex | 2026-12-10T11:42Z | 020 script · for codex · review · WW2 020 Bletchley Park: independent Rule-6 stranger read of script v01 (first 300 words, then ~1,200) |  |
 | J5288 | mini | blocked | claudecode | – | 023 script · script · WW2 023 Seabees: script v02 fixing J5283 claims check, archive #49, SOURCES URLs, Rule 2/4 and J5284 stranger read |  |
 | J5292 | mini | open (after J5286) | – | – | 020 script · script · WW2 020 Bletchley Park: script v02 fixing J5289 claims check, archive #25/#26/#32, SOURCES URLs, Rule 2/4 and J5286 stranger read |  |
 | J5296 | mini | blocked | gemini | – | HOS:008 picture · assembly · J4983 follow-up: register 18 HOS main scripts in REGISTRY.json and stage Round-2 stale-worktree cleanup manifest | J4983 |
