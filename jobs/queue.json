@@ -485268,6 +485268,11 @@
           "at": "2026-12-10T08:52Z",
           "by": "relay",
           "what": "condition verification queued: J5308"
+        },
+        {
+          "at": "2026-12-10T09:05Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-10T09:52:36Z"
         }
       ],
       "remaining_action": "After HOS rewrite recovery, independently review replacement PR #1024 and decide row 63 take 8",
@@ -485291,9 +485296,8 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "J3532 remains incomplete: fresh HOS writer copies and zero-match scan require Chief acceptance. Replacement review PR is HOS #1024 at 17e2211761a38ed59a46249a4b63cf846fc3d13c, carrying closed #997. Rule on #1024 after clean repair; existing independence, media and KEEP gates remain unchanged.",
-        "check_at": "2026-12-10T09:52:36+00:00",
-        "recheck_task": "J5308"
+        "condition": "J3532 remains incomplete: fresh HOS writer copies and zero-match scan require Chief acceptance. Replacement review PR is HOS #1024 at 73547f64a04779d3199c90ac9976c0d36df508d5, carrying closed #997. J5307 repair independently verified clean at 09:02Z; rule on #1024 after writer-migration acceptance; existing independence, media and KEEP gates remain unchanged.",
+        "check_at": "2026-12-10T09:52:36Z"
       },
       "escalated_at": "2026-12-08T14:34Z"
     },
