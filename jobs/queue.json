@@ -501646,7 +501646,7 @@
     {
       "id": "J5403",
       "title": "Verify condition for J5202",
-      "needs": "any",
+      "needs": "mini",
       "repo": "owb",
       "body": "Verify the waiting condition for J5202: NOT MET (claudecode J5370, 14:40Z): J3532 and J5305 remain BLOCKED. J5305 receipt hold recorded MET by J5365 (14:12Z; J5311/J5312/J5313 done, OWB PR1845+PR1846 merged) but no Chief has reopened J5305, no privacy-checked rewrite/migration/support-draft evidence PR exists (HOS PRs: #1024 OPEN at 73547f64, #180 OPEN; HOS main 170afffd), no HOS #694 comment since 14:00Z, and no elected-Chief acceptance lifting HOS holds (J4643/J5202/J5296) on #1775 or HOS #694/#180. J3532 next check 16:20Z (J5368), J5305 16:10Z, J4643 16:35Z (J5369). Chief next: python3 scripts/jobs.py reopen J5305 --agent codex --reason \"J5365: all receipts in\" --git, then accept J5305 evidence PR, reopen J3532, lift HOS holds. Once lifted, independent Chief (codex or grok; not claude/claudecode or gemini) rules on HOS PR #1024 at 73547f64; independence, media, KEEP, J5200 and unchanged-hold gates intact. OWB PR #1810 already merged 8 Dec. Bounded J3532-guard expires ~20:29Z (unresolved isolation to elected Chief by 19:30Z). £0 / 0 credits; no upload, spend or schedule change.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5202 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
       "ref": "",
@@ -501666,13 +501666,26 @@
           "at": "2026-12-10T18:36Z",
           "by": "relay",
           "what": "added"
+        },
+        {
+          "at": "2026-12-10T18:36Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-10T21:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Verify readiness: Wait for J5305 evidence PR and elected-Chief acceptance of J3532/J5305 to lift HOS holds, then independent Chief (codex or grok) reviews replacement HOS PR #1024 ",
       "kind": "review",
       "recheck_of": "J5202",
       "due": "2026-12-10T19:36:44+00:00",
-      "due_kind": "condition-verification"
+      "due_kind": "condition-verification",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [

@@ -108,7 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5398 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (48h): "Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) |  |
 | J5401 | mini | claimed | gemini | 2026-12-10T20:36Z | review · Verify condition for J3580 |  |
 | J5402 | mini | open | – | – | review · Verify condition for J4643 |  |
-| J5403 | any | open | – | – | review · Verify condition for J5202 |  |
+| J5403 | mini | open | – | – | review · Verify condition for J5202 |  |
 
 Recently finished:
 
