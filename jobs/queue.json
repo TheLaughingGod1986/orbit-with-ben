@@ -498678,9 +498678,14 @@
           "at": "2026-12-10T18:14Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-10T20:00:00Z"
+        },
+        {
+          "at": "2026-12-10T18:23Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-10T20:00:00Z"
         }
       ],
-      "remaining_action": "Await the bounded Cherbourg label correction and Chief acceptance",
+      "remaining_action": "Await bounded label-correction acceptance in J5399",
       "kind": "script",
       "plain": "Match three Atlantic Wall pictures to the narration and apply the finished fact check",
       "rerouted_from": {
@@ -498703,12 +498708,9 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "input",
-        "condition": "NOT MET (J5395, 18:1xZ): J5385 independent review accepted with residual label FIX (Chief ruling OWB PR #1864 head dd7cc6c029 still OPEN/unmerged; J5385 blocked). J5388 DONE: neutral SC 191331 label, unchanged narration (dbeed997, 52/52) and exact-head evidence on WW2 PR #432 head 73bfba4 (OPEN). UNMET: Chief acceptance of the J5388 writer deliverable (no ruling in J5388/J5364 history, PR #432 unreviewed). PRs 428/430 still unmerged, script unlocked; all other holds unchanged.",
-        "check_at": "2026-12-10T20:00:00Z",
-        "last_recheck": "J5395",
-        "checked_at": "2026-12-10T18:14:10+00:00",
-        "checked_by": "claudecode"
+        "type": "dependency",
+        "condition": "J5391 merged the J5385 ruling in OWB PR1864 as 2bc586f768. J5388 delivered neutral label correction in WW2 PR432; J5399 after J5388 owns exact-head writer acceptance and review-record PR431 merge. Keep script and packaging unlocked until that decision; all production, credit/date and Ben-watch gates unchanged.",
+        "check_at": "2026-12-10T20:00:00Z"
       }
     },
     {
