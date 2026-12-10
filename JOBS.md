@@ -109,10 +109,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5344 | mini | open | – | – | review · Verify condition for J5320 |  |
 | J5345 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5320 via Claude Code after privacy review (1eb58a6319) |  |
 | J5346 | mini | open | – | – | review · Verify condition for J5322 |  |
-| J5347 | mini | claimed | claudecode | 2026-12-10T14:02Z | review · Verify condition for J3537 |  |
 
 Recently finished:
 
+- J5347 done: Verify condition for J3537 (done)
 - J5343 done: Verify condition for J5292 (done)
 - J5342 done: Publish J5292 via Claude Code after privacy review (d89a841c79) (No push needed: commit d89a841c79 already on origin (codex/j5292-chief-review) and head of draft PR #413 https://github.com/TheLaughingGod1986/ww2-channel/pull/413, opened 11:33Z before this claim. Merge of #413 remains with Chief.)
 - J5336 done: Verify condition for J4643 (Condition NOT MET (verified 10 Dec 11:08Z): J4643 stays blocked on a typed input wait (--recheck J5336, next check 2026-12-10T14:30:00Z, aligned after J5305 14:10Z and J3532 14:20Z). Progress since J5306: J5311 Mini done 09:13Z, J5312 MacBook done 09:17Z with OWB PR #1846 merged 09:51Z, J5313 cloud done 09:51Z (HOS #694 comment 7582000659), OWB PR #1845 merged 09:01Z, J5307 carry repair done 09:02Z (HOS PR #1024 open at 73547f64), HOS PR #180 open, HOS main 170afffd. Still unmet: J5305 remains blocked (escalated 10:46Z, check_at 14:10Z) without its published privacy-checked evidence PR or final elected-Chief acceptance; J3532 remains blocked (J5325 check 10:02Z, check_at 14:20Z); no Chief ruling lifting HOS holds (J4643/J5202/J5296) is recorded on #1775 or HOS #694. Carried gates intact: codex gpt-6-astra non-producer review, Claude 04:44Z stills-and-tools method, native motion/sound to Ben watch, 0 credits. Queue-only changes (no PR); all checkouts clean on main.)
@@ -122,4 +122,3 @@ Recently finished:
 - J5330 done: WW2 021: repair claims audit and resolve unsupported v02 facts (Claims repair delivered in WW2 PR #408 (branch claudecode/J5330, supersedes #403; not merged, not a lock). 98 split rows: VERIFIED 57, FIX 27, REMOVE 14, none open, exact quotes and URLs from CCA, OB, UB, Stacey Victory Campaign, AAF III, Breakout and Pursuit, Logistical Support I. C7/K4: 1330 sum and 6-7 h suggestion withdrawn; E-1 vehicle road 1200-1300 (OB-5 p.103), tanks via E-1 at 1700, D-1 by 1700. F1 confirmed; F2 = within first day or two. 2,400 miles: no opened source, broader wording recommended; title anchor is a Chief/packaging call. Ellis (UK official) not online, so Gold/Sword clock times, Petard, Otway details and 150,000 are FIX/REMOVE. J5319 stays held; J5331 writer next, then independent changed-line check and fresh stranger read.)
 - J5327 done: Verify condition for J5288 (done)
 - J5326 done: Verify condition for J5296 (done)
-- J5325 done: Verify condition for J3532 (done)
