@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5329 | mini | open (after J5292) | – | – | 020 script · for codex · review · WW2 020 Bletchley Park: fresh independent Rule-6 stranger read of script v02 (VIEWER_TEST_v02.md) |  |
 | J5331 | mini | open (after J5330) | – | – | 021 script · script · WW2 021: revise Atlantic Wall script after the corrected claims audit |  |
 | J5332 | mini | open | – | – | review · Verify condition for J5319 |  |
-| J5333 | mini | open | – | – | 022 script · script · WW2 022 Yamato: bounded v04 repair after J5317 ruling |  |
+| J5333 | mini | claimed | claudecode | 2026-12-10T12:55Z | 022 script · script · WW2 022 Yamato: bounded v04 repair after J5317 ruling |  |
 | J5334 | mini | open (after J5333) | – | – | 022 script · review · WW2 022 Yamato: independent v04 recheck and lock recommendation |  |
 
 Recently finished:
