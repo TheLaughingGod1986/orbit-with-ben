@@ -494248,20 +494248,30 @@
           "at": "2026-12-10T10:01Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T10:01Z",
+          "by": "macbook-2",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "Write Seabees script v02 folding both reviews, open a ww2 PR",
+      "remaining_action": "Reading 023 claims check, stranger read, script v01, sources, and packaging",
       "due": "2026-12-13T12:00:00Z",
       "for": "gemini",
       "kind": "script",
       "plain": "Rewriting the Seabees script from its fact check and reader notes",
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 1,
+        "of": 5,
         "at": "2026-12-10T10:01Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read claims check, stranger read, script v01, sources, and packaging",
+          "Revise SCRIPT.md, NARRATION_v02.txt, PACKAGING.md, and SOURCES.md",
+          "Verify parity, length, holds, and repo checks",
+          "Commit on macbook/J5321 branch and open PR",
+          "Mark done and post report on studio thread"
+        ]
       }
     },
     {
