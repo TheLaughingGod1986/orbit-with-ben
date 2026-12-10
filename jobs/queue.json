@@ -1,5 +1,5 @@
 {
-  "next_id": 5362,
+  "next_id": 5363,
   "jobs": [
     {
       "id": "J0001",
@@ -497896,6 +497896,37 @@
       "remaining_action": "Repair the remaining text, diagram and metadata issues",
       "kind": "script",
       "plain": "Fix the remaining crowded figures and unsupported claim in the Yamato story"
+    },
+    {
+      "id": "J5362",
+      "title": "WW2 022 Yamato: independent v06 repair recheck",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Independent non-producer v06 recheck after the repair assigned by J5350. Read J5350 Chief ruling and original v05 evidence at ww2 cffc6e2. Inspect actual author history; refuse self-review. Codex has prior review/Chief involvement but no narration authorship so far; disclose it. Read exact new narration first 300 then 1200 words before findings. Check all five bounded repair requirements: shell diagram clutter and types; P34 universal removal and A19 mapping; P15-P17 figure density; synchronized metadata; parity/hashes, source/diagram coverage and all timing/archive metrics after trims. Directly verify changed/unresolved spoken and diagram claims. Write STRANGER_READ_v06 and CLAIMS_CHECK_v06 against immutable head, explicitly pre-merge. Inspect J5349 exact-question demand result; finish text checks without waiting and name missing evidence with 11 Dec 12:00Z dependency verification if still outstanding. Return to elected Chief for whole-diff integration and exact merged-content verification before lock. Do not self-merge, spend, voice or change live state. Preserve P-38-first, fresh live balance and 10000 reserve.\n",
+      "ref": "",
+      "film": "022",
+      "stage": "script",
+      "after": "J5361",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-10T13:38Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T13:38Z",
+          "by": "codex",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "Independently verify the repaired story and exact evidence",
+      "for": "codex",
+      "kind": "review",
+      "model": "gpt-6-astra",
+      "plain": "Check the repaired Yamato story and diagrams before approval"
     }
   ],
   "focus": [

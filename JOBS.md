@@ -108,6 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5359 | any | open | – | – | 021 sources · for claude · review · WW2 021 Atlantic Wall: independent v04 changed-line, all-label and packaging check | J5354; WW2 PR #420 (1e5b589) |
 | J5360 | any | open | – | – | 021 script · for codex · review · WW2 021 Atlantic Wall: fresh v04 stranger read | J5354; WW2 PR #420 (1e5b589) |
 | J5361 | mini | open | – | – | 022 script · script · WW2 022 Yamato: bounded v06 repair after J5350 |  |
+| J5362 | mini | open (after J5361) | – | – | 022 script · for codex · review · `gpt-6-astra` · WW2 022 Yamato: independent v06 repair recheck |  |
 
 Recently finished:
 
