@@ -500621,9 +500621,14 @@
           "at": "2026-12-10T17:59Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T17:59Z",
+          "by": "claudecode",
+          "what": "step 1 of 3 done: Publication verified: branch codex/j5385-chief-ruling at dd7cc6c029 pushed; OWB PR #1864 open (J5391), records-only, unmerged"
         }
       ],
-      "remaining_action": "Verify readiness: Review the independent report and resolve the Cherbourg label qualification",
+      "remaining_action": "Record J5385 hold recheck and report",
       "kind": "review",
       "recheck_of": "J5385",
       "due": "2026-12-10T18:45:53+00:00",
@@ -500637,13 +500642,20 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
         "at": "2026-12-10T17:59Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check publication",
+          "Record hold recheck",
+          "Report"
+        ],
+        "note": "Publication verified: branch codex/j5385-chief-ruling at dd7cc6c029 pushed; OWB PR #1864 open (J5391), records-only, unm"
+      },
+      "taskKeys": [
+        "WW2:021"
+      ]
     },
     {
       "id": "J5391",
