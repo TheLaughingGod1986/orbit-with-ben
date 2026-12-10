@@ -493153,9 +493153,14 @@
           "at": "2026-12-10T09:03Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T09:05Z",
+          "by": "macbook-2",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Recheck iyvWYFP_ETA 23 Nov anomaly and watch-minute reconciliation on 2026-12-07 09:00Z (14 days post-anomaly & MScK2CK2ZFg 7d YTA settled); if unchanged, Chief m",
+      "remaining_action": "Verify iyvWYFP_ETA 23 Nov anomaly and channel watch-minute reconciliation in 10 Dec data and thread history",
       "kind": "review",
       "recheck_of": "J4089",
       "due": "2026-12-01T09:00:00+00:00",
@@ -493169,12 +493174,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-10T09:03Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-10T09:05Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J4089 history and 10 Dec data",
+          "Check Mars anomaly and watch-minute gaps",
+          "Update J4089 hold or reopen",
+          "Finish J5309 and report on thread"
+        ]
       }
     },
     {
