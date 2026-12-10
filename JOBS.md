@@ -106,12 +106,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5389 | mini | blocked | gemini | – | review · Verify condition for J5339 |  |
 | J5397 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (7d): "How Isaac Newton Proved Gravity Using the Moon" (wiyfRnsTfTY) |  |
 | J5398 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (48h): "Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) |  |
-| J5400 | mini | claimed | claudecode | 2026-12-10T20:35Z | review · Verify condition for J3579 |  |
 | J5401 | mini | open | – | – | review · Verify condition for J3580 |  |
 | J5402 | mini | open | – | – | review · Verify condition for J4643 |  |
 
 Recently finished:
 
+- J5400 done: Verify condition for J3579 (done)
 - J5399 done: WW2 021: accept delivered Cherbourg label correction and review record (KEEP bounded v06-r1 correction and qualified review: WW2 PR432 merged d098fb6; PR431 merged 493126a; PR428/430 resolved through ancestry. Six hashes, unchanged narration, 52/52 parity and identical timing verified. OWB ruling PR1867 merged d359bb5. J5364 acceptance recorded, 20:00Z reconciliation retained; all production gates unchanged.)
 - J5396 done: First-day check at 48 h: "Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) ("Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) · Orbit With Ben · long · went live Tue 8 Dec 18:00 London
 At 48 h: views 6 · impressions 19 · click rate 0.0% · average viewed 0.0%
@@ -133,14 +133,3 @@ Do now
 - J5391 done: Publish J5385 via Claude Code after privacy review (dd7cc6c029) (Chief KEEP: whole two-file diff privacy-clean; owner/main exact dd7cc6c029 merged in PR1864 as 2bc586f768defe114802fae7ffe14563cfe0966c at 18:21:35Z. No applicable CI for jobs documentation paths; no failed checks. Follow-up J5399 after completed J5388 owns bounded WW2 PR432 acceptance and accepted PR431 record merge. J5385/J5364 dependency holds updated, 20:00Z check preserved. No production PASS, spend or YouTube change.)
 - J5390 done: Verify condition for J5385 (J5385 condition PART MET: codex/j5385-chief-ruling at dd7cc6c029 already pushed, OWB PR #1864 open (J5391), records-only (jobs/reviews/J5385), unmerged. Recorded wait J5385 --type input --recheck J5390, next check 2026-12-10T20:00Z. UNMET: elected Chief merge of #1864, then done J5385 and queue FOLLOWUP_BRIEF.)
 - J5388 done: WW2 021: apply neutral Cherbourg label and verify the record-only delta (done)
-- J5387 done: First-day check at 6 h: "How Many Geminids Can You See on December 13?" (8A81QH9kNAA) ("How Many Geminids Can You See on December 13?" (8A81QH9kNAA) · Orbit With Ben · Short · went live Thu 10 Dec 11:30 London
-At 6 h: views 339 · Studio rank 5 of 10 · shown in feed about 1019 (from 325 feed views) · stayed to watch 31.9% · average viewed 61.3%
-Usual for this channel: stayed to watch 32.9%, average viewed 72.7%
-
-Verdict: USUAL
-  - 339 views at 6 h; the last 10 checked at the same age had 351 (median).
-  - 339 views at 6 h; Studio says the usual for us at this age is 348.
-  - Studio ranks it 5 of 10 against our latest videos at the same age.
-
-Do now
-  - Nothing to fix.)
