@@ -107,11 +107,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5397 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (7d): "How Isaac Newton Proved Gravity Using the Moon" (wiyfRnsTfTY) |  |
 | J5398 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (48h): "Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) |  |
 | J5401 | mini | claimed | gemini | 2026-12-10T20:36Z | review · Verify condition for J3580 |  |
-| J5402 | mini | claimed | claudecode | 2026-12-10T20:37Z | review · Verify condition for J4643 |  |
 | J5403 | mini | open | – | – | review · Verify condition for J5202 |  |
 
 Recently finished:
 
+- J5402 done: Verify condition for J4643 (done)
 - J5400 done: Verify condition for J3579 (done)
 - J5399 done: WW2 021: accept delivered Cherbourg label correction and review record (KEEP bounded v06-r1 correction and qualified review: WW2 PR432 merged d098fb6; PR431 merged 493126a; PR428/430 resolved through ancestry. Six hashes, unchanged narration, 52/52 parity and identical timing verified. OWB ruling PR1867 merged d359bb5. J5364 acceptance recorded, 20:00Z reconciliation retained; all production gates unchanged.)
 - J5396 done: First-day check at 48 h: "Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) ("Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) · Orbit With Ben · long · went live Tue 8 Dec 18:00 London
@@ -133,4 +133,3 @@ Do now
 - J5392 done: Verify condition for J4101 (done)
 - J5391 done: Publish J5385 via Claude Code after privacy review (dd7cc6c029) (Chief KEEP: whole two-file diff privacy-clean; owner/main exact dd7cc6c029 merged in PR1864 as 2bc586f768defe114802fae7ffe14563cfe0966c at 18:21:35Z. No applicable CI for jobs documentation paths; no failed checks. Follow-up J5399 after completed J5388 owns bounded WW2 PR432 acceptance and accepted PR431 record merge. J5385/J5364 dependency holds updated, 20:00Z check preserved. No production PASS, spend or YouTube change.)
 - J5390 done: Verify condition for J5385 (J5385 condition PART MET: codex/j5385-chief-ruling at dd7cc6c029 already pushed, OWB PR #1864 open (J5391), records-only (jobs/reviews/J5385), unmerged. Recorded wait J5385 --type input --recheck J5390, next check 2026-12-10T20:00Z. UNMET: elected Chief merge of #1864, then done J5385 and queue FOLLOWUP_BRIEF.)
-- J5388 done: WW2 021: apply neutral Cherbourg label and verify the record-only delta (done)
