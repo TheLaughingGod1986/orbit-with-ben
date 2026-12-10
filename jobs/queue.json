@@ -492210,6 +492210,11 @@
           "at": "2026-12-10T10:19Z",
           "by": "relay",
           "what": "condition verification queued: J5327"
+        },
+        {
+          "at": "2026-12-10T10:25Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-10T16:30:00Z"
         }
       ],
       "remaining_action": "Publish the completed Chief ruling, then finish the independent checks before one consolidated Seabees revision",
@@ -492241,10 +492246,12 @@
         "WW2:023"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Chief ruling FIX recorded locally at /Volumes/MiniWork/scratch/j5288-chief-review on codex/j5288-chief-review. Publication needs independent Claude Code privacy review following automatic push rejection. Existing J5322 and J5323 checks precede a consolidated revision; no script lock or VO.",
-        "check_at": "2026-12-10T11:19:28+00:00",
-        "recheck_task": "J5327"
+        "type": "input",
+        "condition": "NOT MET (J5327, 10 Dec 10:3xZ): Chief FIX ruling still local only: /Volumes/MiniWork/scratch/j5288-chief-review on codex/j5288-chief-review, commits 0d31e9d598 + b84a6e136e (jobs/reviews/J5288/REVIEW.md, 31 lines) not on origin (git ls-remote: no j5288 branch), no OWB PR, and no \"Publish J5288 via Claude Code\" job in the queue. Both commits carry a personal author email (likely why the automatic push was rejected); publication needs a re-authored commit with the role identity plus the independent Claude Code privacy review. J5322 and J5323 still open. No script lock, no VO. Met when the REVIEW.md is on origin/main or in an open OWB PR that passed privacy review.",
+        "check_at": "2026-12-10T16:30:00Z",
+        "last_recheck": "J5327",
+        "checked_at": "2026-12-10T10:25:48+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
