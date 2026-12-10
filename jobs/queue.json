@@ -1,5 +1,5 @@
 {
-  "next_id": 5350,
+  "next_id": 5351,
   "jobs": [
     {
       "id": "J0001",
@@ -496728,6 +496728,35 @@
       "kind": "facts",
       "plain": "Check how many people search the Yamato sinking question",
       "cloud_only": true
+    },
+    {
+      "id": "J5350",
+      "title": "WW2 022 Yamato: independent v05 repair recheck",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Independent non-producer recheck of the bounded v05 repair following OWB jobs/reviews/J5334/REVIEW.md. Inspect actual author history; refuse self-review. Read exact narration first 300 then first 1200 words before findings. Verify every changed/unresolved spoken and diagram claim directly, including whole sinking sequence, AA rounding and comparisons. Check current source ledger (obsolete PASS claims inactive), exact URLs, <=100-word armour, <=384-word Chapter 5, <=21000 chars, figure runs, ending, complete parity/hashes and source-or-diagram beat coverage. Recompute archive share, <=12s holds, same-ID gaps >=60s and opening schematics <=8s after trims. Demand evidence is independently queued: inspect its result; finish text checks even if data unavailable, with specific outstanding condition and retry. Write immutable-head STRANGER_READ_v05 and CLAIMS_CHECK_v05 and return to elected Chief. A pre-merge review must say so; no lock until elected Chief verifies exact merged content. No self-merge, spend/VO/live actions. Preserve P-38-first, fresh live balance and 10000 reserve.",
+      "ref": "",
+      "film": "022",
+      "stage": "script",
+      "after": "J5348",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-10T12:12Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T12:12Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Review the repaired revision independently and return a lock recommendation",
+      "kind": "review",
+      "plain": "Independently check the final Yamato repairs and evidence"
     }
   ],
   "focus": [
