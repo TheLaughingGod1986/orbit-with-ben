@@ -103,10 +103,20 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5380 | mini | blocked | claudecode | – | review · Field Order History: did Mosquito and Stuka kickstart growth? If not, strategy review for Ben |  |
 | J5383 | mini | blocked | codex | – | for codex · assembly · Publish J5364 via Claude Code after privacy review (60f1626192) |  |
 | J5385 | any | blocked | codex | – | 021 sources · for codex · review · `gpt-6-astra` · WW2 021: independently verify J5378 corrections on final v06 | J5378 Chief FIX; J5384 corrections |
-| J5387 | mini | claimed | gemini | 2026-12-10T17:51Z | studio · First-day check at 6 h: "How Many Geminids Can You See on December 13?" (8A81QH9kNAA) |  |
 
 Recently finished:
 
+- J5387 done: First-day check at 6 h: "How Many Geminids Can You See on December 13?" (8A81QH9kNAA) ("How Many Geminids Can You See on December 13?" (8A81QH9kNAA) · Orbit With Ben · Short · went live Thu 10 Dec 11:30 London
+At 6 h: views 339 · Studio rank 5 of 10 · shown in feed about 1019 (from 325 feed views) · stayed to watch 31.9% · average viewed 61.3%
+Usual for this channel: stayed to watch 32.9%, average viewed 72.7%
+
+Verdict: USUAL
+  - 339 views at 6 h; the last 10 checked at the same age had 351 (median).
+  - 339 views at 6 h; Studio says the usual for us at this age is 348.
+  - Studio ranks it 5 of 10 against our latest videos at the same age.
+
+Do now
+  - Nothing to fix.)
 - J5386 done: Verify condition for J5383 (done)
 - J5384 done: WW2 021: correct residual v05 findings from J5378 (Delivered (no PASS): WW2 PR #430 head 7a5643d49524b4641a87630b11b9434cf7c8ecd0 supersedes #428. P11 rewritten from Stacey ch.V pp.106-107 (Juno obstacle clearance waited for the receding tide; East Courseulles exits separate; no new clock; 50 words so timestamps unchanged); P31/B067 caption without SV codes/calibre; P19/P21/SC 189899 record clarifications; PACKAGING/status/SOURCES/provenance summaries reconciled (UNFINISHED, pending image checks, AAF coastal-battery selection, 41 active). 52/52 parity, 14,102 chars, all bounds pass at 128/135/150. NARRATION_v06 sha256 dbeed997...; six hashes + checklist in PR body. FIX/unlocked pending independent review.)
 - J5382 done: Verify condition for J5364 (Condition NOT met: J5378 independent v05 review of WW2 PR #428 (b47568c) still claimed by codex until 18:49Z, no report or Chief disposition. J5364 kept blocked; wait --type input --recheck J5382 recorded (last_recheck set), check-at 2026-12-10T19:00Z. No reopen; J5319/package/credit/date/Ben-watch gates untouched.)
@@ -116,4 +126,3 @@ Recently finished:
 - J5376 done: Verify condition for J5305 (done)
 - J5375 done: Verify condition for J4536 (J4536 re-verified SUPERSEDED: Meta post meta:2961724417539439 live in ledger since 4 Dec; codex/J4536-fb-hold local only, do not publish; Chief to close J4536 (exact command in its hold))
 - J5374 done: Publish J5359 via Claude Code after privacy review (ae3fa9b43e) (Chief publication review complete: upheld existing J5359 routing ruling, full diff and trusted thread read; 13 privacy tests pass, diff whitespace clean. PR1861 exact head ae3fa9b43e5906850647e0db91a409dff8b6d7a5 merged to main as 054a335b9c7c1f192131b441ca6e514000105a40 at 15:43:31Z. GitHub merge CLEAN, no CI checks emitted for this head. Follow-up recorded: J5359 reopened now pinned to codex gpt-6-astra for original independent check, excluding writers claudecode and Gemini. No external wait, claims PASS, script lock, spend or live action; film gates preserved.)
-- J5373 done: Verify condition for J4938 (done)
