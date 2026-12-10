@@ -497975,7 +497975,7 @@
     {
       "id": "J5359",
       "title": "WW2 021 Atlantic Wall: independent v04 changed-line, all-label and packaging check",
-      "needs": "any",
+      "needs": "mini",
       "repo": "ww2",
       "body": "Independent final-version check of WW2:021 Atlantic Wall script v04 (J5354 writer: claudecode). GBP 0. Checker must not be claudecode (writer) or Gemini. Required by acting-Chief ruling J5339 (OWB jobs/reviews/J5339/CHIEF_RULING.md, Codex branch codex/j5339-chief-review if not yet on main).\n\nExact input: WW2 PR #420, branch claudecode/J5354, head 1e5b589cc5dcd47ce87c38ce804ae9c331b2839d (supersedes #411 at fd1f19a). Confirm these SHA-256 before starting:\n- 01_Script/NARRATION_v04.txt 5b3c205fb5438d31f4d038cdaebb229a792acc205c63eccbf57c0008190d9d14\n- 01_Script/SCRIPT.md 365b7ff08024d4d152860dabd840e657fde52fa4af4f4f4823cd192124306508\n- 01_Script/SOURCES.md 1f7c692df0b84a4ee4d7e994d48b7cb97e5d97aa08ec194b30c9f791741971cb\n- PACKAGING.md 294053eacfaa23843e08425d6ccade0bf9576f7e93332d43951d467ff399aa87\nIf the head has moved, check the new head and record it.\n\nCheck, with explicit VERIFIED / FIX / REMOVE per row and exact quotes + URLs from opened official pages:\n1. Every changed spoken line v03 -> v04 (diff NARRATION_v03.txt vs NARRATION_v04.txt) against the J5339 ruling and the J5353 addendum (WW2 PR #417, CLAIMS_ADDENDUM_v03_J5353.md, head 5cf94b9). No new unsupported claim (watch: \"by mid-morning\" for Utah/Juno/Gold, \"six-inch\", \"far lighter field guns\", 18%/5% radar scope, \"low river valleys lay flooded\", \"half a dozen points\").\n2. Every inline [VISUAL:] cue and every timed-table row (all 119), not only changed ones: labels, diagram assertions and archive subjects vs 03_Picture/ARCHIVE_PROVENANCE.md (including its new \"v04 Use Changes\" list).\n3. Packaging: PACKAGING.md and status.json claims (title candidates, chapter times vs table, outlier correction, thumbnail provenance). 2,400 miles stays held; no source waiver.\n4. Exact parity SCRIPT.md vs NARRATION_v04.txt and the recomputed timing numbers (holds <=12 s, first-minute code <=8 s, archive >=50%, same-ID repeat >=60 s at 128/135/150 wpm).\nWrite the report on a WW2 PR targeting main (do not merge, do not stack on #420). Record report hash and the PR/head checked. No script lock, no J5319 release, no VO, spend, generation or YouTube change. Park for Chief.\n",
       "ref": "J5354; WW2 PR #420 (1e5b589)",
@@ -497995,12 +497995,24 @@
           "at": "2026-12-10T13:16Z",
           "by": "claudecode",
           "what": "added for claude"
+        },
+        {
+          "at": "2026-12-10T15:18Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): pin to claude reopened: Claude said it's out of usage until 2026-12-10T17:50:00Z: four runs a day to save usage (Ben, 11 Nov); out since 2026-12-10T13:18:38Z; next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "WW2 021 Atlantic Wall: independent v04 changed-line, all-label and packaging check",
-      "for": "claude",
       "kind": "review",
-      "plain": "Check every changed line, every picture label and the packaging of the Atlantic Wall v04 script against sources"
+      "plain": "Check every changed line, every picture label and the packaging of the Atlantic Wall v04 script against sources",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "claude",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     },
     {
       "id": "J5360",
