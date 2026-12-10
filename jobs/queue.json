@@ -500488,13 +500488,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-10T23:43Z",
-      "eta": "2026-12-11T00:13Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-10T16:47Z",
-      "result": "",
+      "result": "Publication complete: fresh GitHub read verifies PR1863 MERGED 2026-12-10T17:06:13Z into main, reviewed head 60f162619224efb4ddf414ec317d8a36ea5e2a7b, merge commit 9b223b163cb2b809ff9bc783b636cde7e3dc3205. Git confirms reviewed head is ancestor of origin/main. No further push needed. J5364 remains blocked for separate J5378 FIX disposition; no script lock or production PASS granted.",
       "history": [
         {
           "at": "2026-12-10T16:47Z",
@@ -500580,6 +500580,11 @@
           "at": "2026-12-10T23:46Z",
           "by": "codex",
           "what": "step 3 of 3 done: Publication satisfied by already-merged PR1863; no additional push or merge needed. Parent J5364 holds remain in force."
+        },
+        {
+          "at": "2026-12-10T23:47Z",
+          "by": "codex",
+          "what": "done: Publication complete: fresh GitHub read verifies PR1863 MERGED 2026-12-10T17:06:13Z into main, reviewed head 60f162619224efb4ddf414ec317d8a36ea5e2a7b, merge commit 9b223b163cb2b809ff9bc783b636cde7e3dc3205. Git confirms reviewed head is ancestor of origin/main. No further push needed. J5364 remains blocked for separate J5378 FIX disposition; no script lock or production PASS granted."
         }
       ],
       "remaining_action": "Publication verified; no publication work remains",
@@ -500608,7 +500613,8 @@
           "Close publication job"
         ],
         "note": "Publication satisfied by already-merged PR1863; no additional push or merge needed. Parent J5364 holds remain in force."
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1863"
     },
     {
       "id": "J5384",
