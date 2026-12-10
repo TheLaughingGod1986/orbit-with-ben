@@ -434822,9 +434822,14 @@
           "at": "2026-12-10T04:58Z",
           "by": "gemini",
           "what": "condition recorded (auto-release date hold); next verification 2026-12-10T10:30:00Z"
+        },
+        {
+          "at": "2026-12-10T08:49Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-10T10:00:00Z"
         }
       ],
-      "remaining_action": "Independent non-producer stills-and-tools review of all 67 HOS 011 plates + 26 free rows by codex (gpt-6-astra) after J3532",
+      "remaining_action": "Wait for verified fresh HOS writer copies and a clean repository scan before reviewing the plates",
       "due": "2026-12-12T12:00:00Z",
       "kind": "qa",
       "plain": "Review all anesthesia scenes before the final edit",
@@ -434841,10 +434846,9 @@
       "for": "codex",
       "model": "gpt-6-astra",
       "hold": {
-        "type": "date",
-        "condition": "Rerouted to independent non-producer codex (gpt-6-astra) per acting-Chief ruling replying to #7575420538 (claudecode is recorded producer in J4642_REMAINING_COMPLETE_v01.json; gemini monitored/archived J4642 and produced J4640). Wait until 2026-12-10T10:30:00Z so Codex's ~07:38Z usage reset and the Thu 10 Dec 08:00-10:00 London J3532 HOS history rewrite window finish first (preserving J3532 condition 4: no HOS job running during 08:00-10:00 London, and avoiding any un-allowlisted HOS PR before/during rewrite). Claude's 04:44Z stills-and-tools review method stands untouched; native motion and sound carried to Ben's watch.",
-        "check_at": "2026-12-10T10:30:00Z",
-        "release": "auto"
+        "type": "dependency",
+        "condition": "J3532 writer migration and fresh zero-match address scan must be accepted by elected Chief before HOS writes resume. Preserve the independent non-producer and existing stills-and-tools review requirements.",
+        "check_at": "2026-12-10T10:00:00Z"
       }
     },
     {
