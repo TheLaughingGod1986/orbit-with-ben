@@ -494820,9 +494820,14 @@
           "at": "2026-12-10T11:00Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Verified all 18/18 NAS files against PR #396 MEDIA_MANIFEST_v01.json (p38_vo_v01.wav 337f500d, p38_vo_v01.mp3 fe77e765), script SHA-256 3c7cc7f0, and 62-diff audit parity."
+        },
+        {
+          "at": "2026-12-10T11:00Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Demonstrated audio_input on ch00.mp3 (42.88s); split p38_vo_v01.mp3 into 11 overlapping lossless 120s chunks + 3 priority zoom/0.70x slow clips in scratch."
         }
       ],
-      "remaining_action": "Probe audio_input capability and split full-track listening chunks",
+      "remaining_action": "Listen to full narration 0:00-21:36.28 across 11 overlapping chunks plus priority zooms",
       "kind": "qa",
       "required_capabilities": [
         "audio_input"
@@ -494837,7 +494842,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
         "at": "2026-12-10T11:00Z",
         "by": "gemini",
@@ -494848,7 +494853,7 @@
           "Resolve all 62 Scribe diffs and proper names",
           "Commit listening review PR, park for Chief, report"
         ],
-        "note": "Verified all 18/18 NAS files against PR #396 MEDIA_MANIFEST_v01.json (p38_vo_v01.wav 337f500d, p38_vo_v01.mp3 fe77e765),"
+        "note": "Demonstrated audio_input on ch00.mp3 (42.88s); split p38_vo_v01.mp3 into 11 overlapping lossless 120s chunks + 3 priorit"
       },
       "taskKeys": [
         "WW2:019"
