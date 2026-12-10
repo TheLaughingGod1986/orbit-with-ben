@@ -497126,9 +497126,14 @@
           "at": "2026-12-10T13:25Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T13:25Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Review the repaired revision independently and return a lock recommendation",
+      "remaining_action": "Read the repaired Yamato narration and verify independent authorship",
       "kind": "review",
       "plain": "Independently check the final Yamato repairs and evidence",
       "rerouted_from": {
@@ -497141,14 +497146,21 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-10T12:34Z",
-        "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "of": 4,
+        "at": "2026-12-10T13:25Z",
+        "by": "codex",
+        "plan": [
+          "Check authorship and read narration",
+          "Verify claims and picture plan",
+          "Write exact-head review reports",
+          "Publish findings and hand back"
+        ]
       },
       "for": "codex",
-      "model": "gpt-6-astra"
+      "model": "gpt-6-astra",
+      "taskKeys": [
+        "WW2:022"
+      ]
     },
     {
       "id": "J5351",
