@@ -492892,6 +492892,11 @@
           "at": "2026-12-10T10:00Z",
           "by": "relay",
           "what": "condition verification queued: J5326"
+        },
+        {
+          "at": "2026-12-10T11:30Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-10T14:30:00Z"
         }
       ],
       "remaining_action": "Wait for verified HOS rewrite recovery before preparing the registry and cleanup proposal",
@@ -492906,10 +492911,12 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "J3532 remains incomplete. J5305 must verify fresh HOS writer copies and a fresh zero-match address scan, accepted by elected Chief, before this HOS PR preparation resumes. Existing no-spend and no-live-change scope stands.",
-        "check_at": "2026-12-10T11:00:07+00:00",
-        "recheck_task": "J5326"
+        "type": "input",
+        "condition": "NOT MET (claudecode J5326, 11:33Z). J3532 still blocked (hold check_at 14:20Z). J5305 still BLOCKED: sub-receipts J5311 (Mini, done 09:13Z), J5312 (MacBooks, done 09:17Z, OWB PR1846), J5313 (cloud, done 09:51Z, HOS desk #694 comment 7582000659) are all in, but J5305 has not resumed to publish the privacy-checked rewrite evidence PR (no J5305 PR in OWB or HOS) and no elected-Chief acceptance of J5305 is recorded. Resume this HOS PR prep only after J5305 evidence PR + Chief acceptance. No-spend, no-live-change scope stands.",
+        "check_at": "2026-12-10T14:30:00Z",
+        "last_recheck": "J5326",
+        "checked_at": "2026-12-10T11:30:56+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
