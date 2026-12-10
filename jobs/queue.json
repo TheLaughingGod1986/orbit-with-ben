@@ -492854,13 +492854,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-10T08:52Z",
-      "eta": "2026-12-10T10:52Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-10T08:48Z",
-      "result": "",
+      "result": "parked for Chief: Mini done as far as is safe. (1) Shared Mini HOS checkout: new main 170afffd but NOT fresh (838/839 local branches, 30 worktrees on old history); old-history pre-push block installed (dry-run tested: old sha refused, new main allowed). Fresh clone verified at MiniWork scratch j5305-hos-fresh (new root only, check_all 10/10 PASS); swapping it in needs the Cursor HOS worker and hos_desk inbox --watch --run stopped first (they run in that checkout): Chief call. (2) MacBook slots 1+2 and cloud: receipts MISSING, no access from the Mini; needs a macbook-lane job to fresh-clone HOS and report head/roots/check_all. (3) Recurrence fix OWB PR #1845 (macbook_worker rescue + mini_repair push nothing on unrelated history; tests pass), not merged. (4) Live refs: no head/tag reaches old history at 08:53Z; guard log only flags the J5307 carry commit. (5) Evidence PR waits for J5307 clean repair. Private receipts ~/_desk/J3532/J5305_WRITERS.json. HOS holds J4643/J5202/J5296 stay.",
       "history": [
         {
           "at": "2026-12-10T08:48Z",
@@ -492891,6 +492891,11 @@
           "at": "2026-12-10T08:57Z",
           "by": "claudecode",
           "what": "step 2 of 5 done: Mini: shared HOS checkout guarded by old-history pre-push block (838/839 local branches and 30 worktrees still on old history); fresh clone verified (new root only, check_all 10/10 PASS); no live head reaches old history; recurrence fix PR #1845 (macbook_worker + mini_repair). MacBook slots + cloud: no receipt (no access from Mini)"
+        },
+        {
+          "at": "2026-12-10T08:57Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: Mini done as far as is safe. (1) Shared Mini HOS checkout: new main 170afffd but NOT fresh (838/839 local branches, 30 worktrees on old history); old-history pre-push block installed (dry-run tested: old sha refused, new main allowed). Fresh clone verified at MiniWork scratch j5305-hos-fresh (new root only, check_all 10/10 PASS); swapping it in needs the Cursor HOS worker and hos_desk inbox --watch --run stopped first (they run in that checkout): Chief call. (2) MacBook slots 1+2 and cloud: receipts MISSING, no access from the Mini; needs a macbook-lane job to fresh-clone HOS and report head/roots/check_all. (3) Recurrence fix OWB PR #1845 (macbook_worker rescue + mini_repair push nothing on unrelated history; tests pass), not merged. (4) Live refs: no head/tag reaches old history at 08:53Z; guard log only flags the J5307 carry commit. (5) Evidence PR waits for J5307 clean repair. Private receipts ~/_desk/J3532/J5305_WRITERS.json. HOS holds J4643/J5202/J5296 stay."
         }
       ],
       "remaining_action": "MacBook slot copies, swap the Mini's shared copy, then the evidence PR after the carry fix",
