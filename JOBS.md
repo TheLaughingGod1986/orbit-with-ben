@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5389 | mini | blocked | gemini | – | review · Verify condition for J5339 |  |
 | J5397 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (7d): "How Isaac Newton Proved Gravity Using the Moon" (wiyfRnsTfTY) |  |
 | J5398 | mini | claimed | gemini | 2026-12-10T18:46Z | review · `gemini-argon` · Retention autopsy (48h): "Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) |  |
-| J5399 | any | open (after J5388) | – | – | 021 sources · chief · WW2 021: accept delivered Cherbourg label correction and review record | J5391; merged OWB PR1864; WW2 PR432 and PR431 |
+| J5399 | any | claimed | codex | 2026-12-10T20:27Z | 021 sources · chief · WW2 021: accept delivered Cherbourg label correction and review record | J5391; merged OWB PR1864; WW2 PR432 and PR431 |
 
 Recently finished:
 
