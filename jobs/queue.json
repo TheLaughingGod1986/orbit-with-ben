@@ -498631,7 +498631,7 @@
     {
       "id": "J5370",
       "title": "Verify condition for J5202",
-      "needs": "any",
+      "needs": "mini",
       "repo": "owb",
       "body": "Verify the waiting condition for J5202: NOT MET (J5337 check 12:12Z): J3532 and J5305 remain blocked awaiting J5305 privacy-checked rewrite/migration/support-draft evidence PR and final elected-Chief acceptance before lifting HOS holds (codex 10 Dec rulings HOS #694 comments 7580545875 and 7580881828; J5305 escalated 10:46Z, check_at 14:10Z; J3532 J5325 check 10:02Z, check_at 14:20Z). Progress since J5308 (09:20Z): all three writer-isolation receipts are now done (J5311 Mini 09:13Z; J5312 MacBook slots 09:17Z, OWB PR #1846 merged 09:51Z; J5313 cloud 09:51Z, HOS #694 comment 7582000659), OWB PR #1845 merged 09:01Z, J5307 carry repair done 09:02Z, HOS PR #1024 OPEN/MERGEABLE at sanitized 73547f64 (parent 170afffd, tree 0007010e matching closed #997, CI no-desk-close/no-media/tests SUCCESS, 0 reviews), HOS PR #180 OPEN, HOS main 170afffd, OWB PR #1810 already merged 8 Dec. Still unmet: no J5305 evidence PR exists in HOS or OWB and no Chief ruling lifting HOS holds (J4643/J5202/J5296) is recorded on #1775 (read to #7585339477) or HOS #694/#180. Once Chief accepts J3532/J5305 and lifts HOS holds, independent Chief (codex or grok; not claude/claudecode maker family or gemini reviewer) rules on HOS PR #1024 at 73547f64; independence, media, KEEP, J5200 and unchanged-hold gates remain intact. Bounded J3532-guard expires ~20:29Z (unresolved isolation to elected Chief by 19:30Z). £0 / 0 credits; no upload, spend or schedule change.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5202 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
       "ref": "",
@@ -498651,13 +498651,26 @@
           "at": "2026-12-10T14:31Z",
           "by": "relay",
           "what": "added"
+        },
+        {
+          "at": "2026-12-10T14:31Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-10T17:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Verify readiness: Wait for J5305 evidence PR and elected-Chief acceptance of J3532/J5305 to lift HOS holds, then independent Chief (codex or grok) reviews replacement HOS PR #1024 ",
       "kind": "review",
       "recheck_of": "J5202",
       "due": "2026-12-10T15:31:35+00:00",
-      "due_kind": "condition-verification"
+      "due_kind": "condition-verification",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     },
     {
       "id": "J5371",
