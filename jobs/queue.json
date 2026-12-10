@@ -492533,9 +492533,14 @@
           "at": "2026-12-10T10:32Z",
           "by": "gemini",
           "what": "step 4 of 5 done: Updated SOURCES.md v02, ARCHIVE_PROVENANCE.md v02, PACKAGING.md v02, and status.json in clean worktree"
+        },
+        {
+          "at": "2026-12-10T10:34Z",
+          "by": "gemini",
+          "what": "step 5 of 5 done: Opened ww2 PR #404 (1886fd5, CI green), queued non-writer v02 claims recheck J5328 (claudecode) and fresh stranger read J5329 (codex) dependent on J5292"
         }
       ],
-      "remaining_action": "Running pr_checks, pushing ww2 PR, queuing independent v02 claims & stranger-read checks, parking J5292 for Chief, and posting report",
+      "remaining_action": "Parked for Chief review and merge of ww2 PR #404, which unblocks J5328 and J5329",
       "due": "2026-12-13T12:00:00Z",
       "kind": "script",
       "plain": "Rewriting the Bletchley Park script to fix the fact-check flags and stranger-read notes",
@@ -492548,9 +492553,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 5,
-        "at": "2026-12-10T10:32Z",
+        "at": "2026-12-10T10:34Z",
         "by": "gemini",
         "plan": [
           "Read v01 script, rulings and provenance",
@@ -492559,7 +492564,7 @@
           "Update SOURCES, ARCHIVE_PROVENANCE, PACKAGING and status",
           "Verify checks, open ww2 PR and report"
         ],
-        "note": "Updated SOURCES.md v02, ARCHIVE_PROVENANCE.md v02, PACKAGING.md v02, and status.json in clean worktree"
+        "note": "Opened ww2 PR #404 (1886fd5, CI green), queued non-writer v02 claims recheck J5328 (claudecode) and fresh stranger read "
       },
       "taskKeys": [
         "WW2:020"
