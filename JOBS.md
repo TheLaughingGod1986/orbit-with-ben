@@ -103,13 +103,13 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5380 | mini | blocked | claudecode | – | review · Field Order History: did Mosquito and Stuka kickstart growth? If not, strategy review for Ben |  |
 | J5383 | mini | blocked | codex | – | for codex · assembly · Publish J5364 via Claude Code after privacy review (60f1626192) |  |
 | J5385 | any | blocked | codex | – | 021 sources · for codex · review · `gpt-6-astra` · WW2 021: independently verify J5378 corrections on final v06 | J5378 Chief FIX; J5384 corrections |
-| J5388 | mini | claimed | claudecode | 2026-12-10T19:48Z | 021 sources · review · WW2 021: apply neutral Cherbourg label and verify the record-only delta | J5385 Chief ruling; WW2 PR 431 accepted qualified review; writer PR 430 |
 | J5389 | mini | claimed | gemini | 2026-12-10T19:51Z | review · Verify condition for J5339 |  |
 | J5390 | mini | open | – | – | review · Verify condition for J5385 |  |
 | J5391 | mini | open | – | – | for claudecode · assembly · Publish J5385 via Claude Code after privacy review (dd7cc6c029) |  |
 
 Recently finished:
 
+- J5388 done: WW2 021: apply neutral Cherbourg label and verify the record-only delta (done)
 - J5387 done: First-day check at 6 h: "How Many Geminids Can You See on December 13?" (8A81QH9kNAA) ("How Many Geminids Can You See on December 13?" (8A81QH9kNAA) · Orbit With Ben · Short · went live Thu 10 Dec 11:30 London
 At 6 h: views 339 · Studio rank 5 of 10 · shown in feed about 1019 (from 325 feed views) · stayed to watch 31.9% · average viewed 61.3%
 Usual for this channel: stayed to watch 32.9%, average viewed 72.7%
@@ -129,4 +129,3 @@ Do now
 - J5377 done: Verify condition for J3532 (done)
 - J5376 done: Verify condition for J5305 (done)
 - J5375 done: Verify condition for J4536 (J4536 re-verified SUPERSEDED: Meta post meta:2961724417539439 live in ledger since 4 Dec; codex/J4536-fb-hold local only, do not publish; Chief to close J4536 (exact command in its hold))
-- J5374 done: Publish J5359 via Claude Code after privacy review (ae3fa9b43e) (Chief publication review complete: upheld existing J5359 routing ruling, full diff and trusted thread read; 13 privacy tests pass, diff whitespace clean. PR1861 exact head ae3fa9b43e5906850647e0db91a409dff8b6d7a5 merged to main as 054a335b9c7c1f192131b441ca6e514000105a40 at 15:43:31Z. GitHub merge CLEAN, no CI checks emitted for this head. Follow-up recorded: J5359 reopened now pinned to codex gpt-6-astra for original independent check, excluding writers claudecode and Gemini. No external wait, claims PASS, script lock, spend or live action; film gates preserved.)
