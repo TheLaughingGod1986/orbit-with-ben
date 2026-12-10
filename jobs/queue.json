@@ -492961,6 +492961,11 @@
           "at": "2026-12-10T14:31Z",
           "by": "relay",
           "what": "condition verification queued: J5371"
+        },
+        {
+          "at": "2026-12-10T14:40Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-10T16:45:00Z"
         }
       ],
       "remaining_action": "Wait for verified HOS rewrite recovery before preparing the registry and cleanup proposal",
@@ -492976,12 +492981,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "NOT MET (claudecode J5326, 11:33Z). J3532 still blocked (hold check_at 14:20Z). J5305 still BLOCKED: sub-receipts J5311 (Mini, done 09:13Z), J5312 (MacBooks, done 09:17Z, OWB PR1846), J5313 (cloud, done 09:51Z, HOS desk #694 comment 7582000659) are all in, but J5305 has not resumed to publish the privacy-checked rewrite evidence PR (no J5305 PR in OWB or HOS) and no elected-Chief acceptance of J5305 is recorded. Resume this HOS PR prep only after J5305 evidence PR + Chief acceptance. No-spend, no-live-change scope stands.",
-        "check_at": "2026-12-10T15:31:35+00:00",
-        "last_recheck": "J5326",
-        "checked_at": "2026-12-10T11:30:56+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5371"
+        "condition": "NOT MET (claudecode J5371, 14:41Z). J5305 still BLOCKED: its receipt hold was recorded MET by J5365 (14:12Z; J5311/J5312/J5313 done, OWB PR1845+PR1846 merged) but no Chief has reopened it, no privacy-checked rewrite/migration/support-draft evidence PR exists (HOS PRs: #1024 OPEN, #180 OPEN; HOS main 170afffd), no HOS #694 comment since 14:00Z, and no elected-Chief acceptance of J5305. J3532 still blocked (next check 16:20Z, J5368). Chief next: python3 scripts/jobs.py reopen J5305 --agent codex --reason \"J5365: all receipts in\" --git ; accept the J5305 evidence PR; reopen J3532 and lift HOS holds; then reopen this job to resume the HOS REGISTRY PR prep. No-spend, no-live-change scope stands. Bounded J3532-guard expires ~20:29Z (unresolved isolation to elected Chief by 19:30Z).",
+        "check_at": "2026-12-10T16:45:00Z",
+        "last_recheck": "J5371",
+        "checked_at": "2026-12-10T14:40:35+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
