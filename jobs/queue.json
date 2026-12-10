@@ -494444,6 +494444,11 @@
           "at": "2026-12-10T11:45Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-10T12:10Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-10T18:00:00Z"
         }
       ],
       "remaining_action": "Await Yamato rewrite and independent recheck before script lock",
@@ -494469,10 +494474,12 @@
         "WW2:022"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Chief ruling FIX, no script lock (OWB PR #1850; WW2 #406 comment 7583661938). J5333 repairs armour/flashback length and torpedo/chronology facts and supplies missing question evidence; J5334 independently rechecks after J5333. Require elected-Chief exact-content lock decision after those results. P-38-first VO, fresh balance and 10000 reserve unchanged.",
-        "check_at": "2026-12-10T11:57:36+00:00",
-        "recheck_task": "J5335"
+        "type": "input",
+        "condition": "NOT MET (J5335 check 10 Dec 12:12Z), 2 of 3 parts: (1) J5333 v04 repair DONE, ww2 PR #409 head ba7514cddb OPEN/unmerged (supersedes open #397/#406). (2) J5334 independent v04 recheck COMPLETE but blocked for Chief: ww2 PR #414 head 0be9768672 OPEN, verdict FIX / DO NOT LOCK YET (Rule-2 question-level monthly volume for how was the yamato sunk MISSING, needs signed-in vidIQ; bounded fixes F1-F5: P10 101w + X18 AA conflict, P25 14:30 vs 14:23, P30 figure run, CODE_12A/P18-P27/P09 cues, stale v03 metadata). (3) Elected-Chief exact-content lock decision: NONE recorded; no later 022 Chief job in queue. Chief next: rule on J5334 (merge #409/#414 or order v05 fix), close #397/#406, then exact-content lock decision. P-38-first VO, fresh balance and 10000 reserve unchanged; GBP 0.",
+        "check_at": "2026-12-10T18:00:00Z",
+        "last_recheck": "J5335",
+        "checked_at": "2026-12-10T12:10:22+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-10T11:45Z"
     },
