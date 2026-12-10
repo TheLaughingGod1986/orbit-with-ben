@@ -109,7 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5351 | mini | open | – | – | for claudecode · assembly · Publish J5334 Chief ruling via Claude Code after privacy review (4b46715914) |  |
 | J5353 | mini | open | – | – | 021 sources · for claudecode · facts · WW2 021 Atlantic Wall: finish v03 labels and source-or-cut dispositions | J5339 Chief FIX; WW2 PR412 |
 | J5354 | mini | open (after J5353) | – | – | 021 script · script · WW2 021 Atlantic Wall: v04 from completed claims and label corrections | J5339 Chief FIX; follows J5353 |
-| J5355 | mini | open | – | – | for claudecode · assembly · Publish J5339 via Claude Code after privacy review (2c28790fdf) |  |
+| J5355 | mini | claimed | claudecode | 2026-12-10T13:12Z | for claudecode · assembly · Publish J5339 via Claude Code after privacy review (2c28790fdf) |  |
 
 Recently finished:
 
