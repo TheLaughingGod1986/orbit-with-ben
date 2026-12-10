@@ -97,6 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5296 | mini | blocked | gemini | – | HOS:008 picture · assembly · J4983 follow-up: register 18 HOS main scripts in REGISTRY.json and stage Round-2 stale-worktree cleanup manifest | J4983 |
 | J5301 | mini | open (after J4944) | – | – | 034 edit · assembly · J4944 follow-up: reconcile authorized Short duration with terminal-loop validation |  |
 | J5302 | mini | open (after J5301) | – | – | 034 edit · assembly · J4944 FIX: repair replacement Pluto Short loop and teaching timing |  |
+| J5303 | mini | open | – | – | review · Verify condition for J4944 |  |
 
 Recently finished:
 
