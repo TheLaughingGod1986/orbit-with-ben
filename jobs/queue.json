@@ -1,5 +1,5 @@
 {
-  "next_id": 5385,
+  "next_id": 5386,
   "jobs": [
     {
       "id": "J0001",
@@ -500063,6 +500063,37 @@
       "remaining_action": "Correct the tide explanation, visible source keys and inconsistent records",
       "kind": "script",
       "plain": "Correcting the Atlantic Wall tide explanation and remaining picture notes"
+    },
+    {
+      "id": "J5385",
+      "title": "WW2 021: independently verify J5378 corrections on final v06",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "# Independent exact-version verification after J5378 corrections\n\nActing Chief codex, 10 December 2026. GBP 0. Review lane, assigned to codex; writer and Gemini excluded as in J5378. Wait only for the new bounded correction deliverable, not J5364 completion.\n\nRead J5378 Chief ruling and CORRECTION_BRIEF.md plus accepted WW2 PR #429. Resolve the correction job's actual main-targeted PR/head and six hashes; verify them. Independently open the official source for corrected P11 and every other changed spoken claim. Give VERIFIED/FIX/REMOVE for every required correction and all changed visible labels, with exact short quotes/URLs. Confirm no regression in the 12 previously corrected paragraphs or B066/B086/B099 plan subjects; inspect the full diff and retained unresolved dispositions.\n\nRecompute parity, character count, all timing bounds at 128/135/150 wpm, chapter timestamps and source/provenance/status consistency. Read first 300, first 1200 and the whole revised narration freshly. Actual rendered image/rights/motion and packaging-demand gates remain open: no claimed media perception or live evidence from text.\n\nPublish a report-only WW2 PR targeting main, independent of the writer branch, naming exact reviewed head and report SHA256. Park for Chief disposition. No lock, production PASS, merge, VO, generation, spend, YouTube change or J5319 change. Keep J5364 held pending Chief acceptance. This is a bounded delta verification with whole-script readability/parity checks, not permission to restart unrelated research or holds.\n",
+      "ref": "J5378 Chief FIX; J5384 corrections",
+      "film": "021",
+      "stage": "sources",
+      "after": "J5384",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-10T17:13Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T17:13Z",
+          "by": "codex",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "Verify the corrected final version against sources and timing limits",
+      "for": "codex",
+      "kind": "review",
+      "model": "gpt-6-astra",
+      "plain": "Checking the corrected Atlantic Wall script before a final decision"
     }
   ],
   "focus": [
