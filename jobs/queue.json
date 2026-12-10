@@ -502014,9 +502014,14 @@
           "at": "2026-12-10T19:14Z",
           "by": "gemini",
           "what": "step 1 of 3 done: Inspected J3583 brief/history, J4101 (now open after J5392, no verdict yet), J4893 (done), J5380, and WW2:010 repo/NAS layout"
+        },
+        {
+          "at": "2026-12-10T19:15Z",
+          "by": "gemini",
+          "what": "step 2 of 3 done: Verified all 3 conditions unmet: (1) RULES rule 1 pauses FOH Shorts & J4101 is open with no verdict (due 10 Dec 22:00Z); (2) WW2:010 status.json air is empty (held <=4/6); (3) only 02_Voiceover exists on studio-live, no 010 archive picture harvest done or queued"
         }
       ],
-      "remaining_action": "Verify Shorts pause, WW2:010 air date, and archive harvest",
+      "remaining_action": "Update J3583 input hold with --recheck J5405 and finish J5405",
       "kind": "review",
       "recheck_of": "J3583",
       "due": "2026-12-10T20:02:05+00:00",
@@ -502030,16 +502035,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-10T19:14Z",
+        "at": "2026-12-10T19:15Z",
         "by": "gemini",
         "plan": [
           "Inspect J3583, J4101, and WW2:010 state",
           "Verify Shorts pause, air date, and archive harvest",
           "Update J3583 wait/reopen and finish J5405"
         ],
-        "note": "Inspected J3583 brief/history, J4101 (now open after J5392, no verdict yet), J4893 (done), J5380, and WW2:010 repo/NAS l"
+        "note": "Verified all 3 conditions unmet: (1) RULES rule 1 pauses FOH Shorts & J4101 is open with no verdict (due 10 Dec 22:00Z);"
       },
       "taskKeys": [
         "WW2:010"
