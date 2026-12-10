@@ -46,3 +46,5 @@ Polish reports 0/8 failures, one R02 warning. SFX reports VO -21.1 LUFS, SFX -43
 ## Handoff
 
 Queue the loop-contract code review/repair first, then the bounded Short 5 repair and independent review. No second source-selection search and no title-only rebuild of rejected Short 4. No spend, upload, scheduling, Buffer change, media overwrite or UAT release. J4931 remains held, its completed 4/4 worker history retained and existing **2026-12-10T18:30:00Z** check preserved. The new work is actionable immediately; that check time is not its start time.
+
+Publication: automatic approval review rejected the branch push because it would disclose internal NAS paths and workflow details to an unverified remote. No retry or alternate push was attempted. J4944 carries the prescribed Claude Code privacy-review publication hold; publication must not be treated as Short PASS. Follow-ups are J5301 (separate loop-validator code review) and its dependent Short repair. J4931 now records this FIX as a dependency hold with its 18:30Z check unchanged.
