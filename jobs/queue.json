@@ -494842,9 +494842,14 @@
           "at": "2026-12-10T11:02Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Completed 100% full-track audio_input listen (0:00-21:36.28 across 11 overlapping chunks + 4 forensic zoom/0.70x slow pairs). All 6 chapter joins CLEAN. Ear-only catch: P06 01:21.26 'tail-buffet' pronounced 'tail buh-FAY' (/bʊˈfeɪ/). Priority checks: #04/#05 Gilke spoken 1-syllable 'Gilk'; #49 P65 19:07.23 'to' omitted ('helped keep')."
+        },
+        {
+          "at": "2026-12-10T11:05Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Resolved all 62/62 Scribe diffs (59 CLEAN, 2 Gilke->Gilk, 1 P65 'to' omitted), logged ear-only catch EAR-01 (P06 01:21.26 tail-buffet -> 'tail buh-FAY'), checked all 6 joins and proper names, and generated LISTENING_REVIEW.json/.md."
         }
       ],
-      "remaining_action": "Resolve all 62 Scribe diffs, check proper names, and draft LISTENING_REVIEW.md/.json",
+      "remaining_action": "Commit listening review PR, park J5324 for elected Chief (codex), and post studio thread report",
       "kind": "qa",
       "required_capabilities": [
         "audio_input"
@@ -494859,9 +494864,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-10T11:02Z",
+        "at": "2026-12-10T11:05Z",
         "by": "gemini",
         "plan": [
           "Verify NAS hashes and load PR 396 audit",
@@ -494870,7 +494875,7 @@
           "Resolve all 62 Scribe diffs and proper names",
           "Commit listening review PR, park for Chief, report"
         ],
-        "note": "Completed 100% full-track audio_input listen (0:00-21:36.28 across 11 overlapping chunks + 4 forensic zoom/0.70x slow pa"
+        "note": "Resolved all 62/62 Scribe diffs (59 CLEAN, 2 Gilke->Gilk, 1 P65 'to' omitted), logged ear-only catch EAR-01 (P06 01:21.2"
       },
       "taskKeys": [
         "WW2:019"
