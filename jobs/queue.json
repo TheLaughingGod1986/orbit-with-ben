@@ -499613,7 +499613,7 @@
     {
       "id": "J5380",
       "title": "Field Order History: did Mosquito and Stuka kickstart growth? If not, strategy review for Ben",
-      "needs": "cloud",
+      "needs": "mini",
       "repo": "ww2",
       "body": "Field Order History: did Mosquito and Stuka kickstart the channel? If not, run a full growth-strategy review for Ben.\n\n**Why (Ben, 10 Dec 2026, in chat):** \"if the next 2 videos don't really kickstart and help grow the channel, I think we need to potentially analyse the strategy here and work out how we're going to grow the channel better.\"\n\n## Where the channel stands (10 Dec 2026, tracker snapshot)\n\n- 1,040 lifetime views and 2 subscribers (none since 29 Nov). 8 public videos: 6 longs and 2 Shorts.\n- 793 of those views came from one Short (U-Boats, 27 Nov). It has had 0 views in the last 7 days.\n- Last 7 days (3 to 10 Dec): 56 views, about 8 a day. Longs got 53 (49 the week before), Shorts 3.\n- Watch time is about 3.3 hours a week. Longs hold about 28% (Atlantic 364 s average, Mulberry 395 s).\n- Times each film was shown in its first 48 hours: B-29 11, Mark 14 6, St Nazaire 28, Higgins 52 (the best yet).\n- Longs get most of their views from suggested videos and the home page. Search is about 2 views a film so far.\n- Peer benchmark (`channels/ww2/05_Analytics/niche_benchmarks.json`, small WW2 channels that broke out): about 20,000 impressions and 1,000 views in 48 h.\n\n## The bar: \"kickstart\" means any ONE of these, judged on Sat 19 Dec after the 06:40 tracker run\n\n1. Mosquito (`9YeKm3e2xto`, Sat 12 Dec) or Stuka (`YR4Hbvg5-iw`, Tue 15 Dec) is shown **300 or more times in its first 48 hours**. The best FOH film so far is 52. Use the Studio 48-hour reads from the first-day checks.\n2. Mosquito gets **50 or more views in its first week** (12 to 19 Dec). No FOH long has passed 15 in its first week except Atlantic.\n3. The channel averages **20 or more views a day** across 12 to 18 Dec (about 8 now).\n4. The channel reaches **10 subscribers** (2 now).\n\n## If the bar is met\n\nPost a short note to Ben on the studio thread: which test passed, with the numbers. Keep the plan as it is and close this job.\n\n## If none is met: the strategy review (to Ben by Mon 21 Dec 18:00 London, before Yamato on Sat 26 Dec)\n\nWrite `05_Analytics/STRATEGY_REVIEW_2026-12.md` in ww2-channel. Plain English, with one page of numbers and then the options. Cover:\n\n1. **Showing, clicking or watching?** Is YouTube not showing the films (impressions), are people not clicking (click rate against the 4.5% benchmark), or are they not staying (28% against 35%)? Use the Studio reads. This decides what to fix first.\n2. **Topics.** Machines and engineering \"how/why\" films against battles, people and events. Which of our films got suggested traffic, and next to what videos?\n3. **Small WW2 channels that grew in the last 12 months.** Use vidIQ outliers: channels under 50k subscribers with 5x or more their usual views. Record what they did: topic, length, title shape, thumbnail style, Shorts or no Shorts, how often they post.\n4. **Length.** Our longs run 20 to 25 minutes and hold 28%. Do the peers that break out run shorter or longer?\n5. **Titles and thumbnails.** Score ours against the breakout films' titles and thumbnails.\n6. **Shorts.** Ben stopped FOH Shorts on 29 Nov. They brought 76% of all views but 1 subscriber. State the evidence both ways, including the J4101 verdict. Restarting is Ben's call.\n7. **How often we post.** Two longs a week against fewer, stronger films.\n8. **Two or three options**, each with a 3-week test, what it costs, a pass mark, and a recommendation.\n\n**Rules:**\n- Spend no more than 100 vidIQ credits (about 20 calls). The balance renews on 30 Dec. Record what was spent.\n- Never play a public video. Use Studio and API reads only.\n- Production does not stop while the review runs. Yamato (26 Dec) and P-38 (29 Dec) keep their slots.\n- A change of direction is Ben's decision (AGENTS.md, \"Stop and ask Ben\", item 4). The review recommends; Ben decides.\n",
       "ref": "",
@@ -499633,12 +499633,25 @@
           "at": "2026-12-10T16:44Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-10T16:45Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-10T17:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Judge Mosquito and Stuka against the kickstart bar on Sat 19 Dec; if missed, write the growth strategy review for Ben by Mon 21 Dec",
       "due": "2026-12-21T18:00:00Z",
       "kind": "review",
-      "plain": "Checks whether the next two Field Order History films got the channel growing, and if not, works out a better growth plan for Ben"
+      "plain": "Checks whether the next two Field Order History films got the channel growing, and if not, works out a better growth plan for Ben",
+      "rerouted_from": {
+        "needs": "cloud",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [
