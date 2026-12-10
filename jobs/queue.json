@@ -1,5 +1,5 @@
 {
-  "next_id": 5363,
+  "next_id": 5364,
   "jobs": [
     {
       "id": "J0001",
@@ -496236,6 +496236,11 @@
           "at": "2026-12-10T13:33Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-10T14:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J5363"
         }
       ],
       "remaining_action": "Elected Chief: reopen J5338 and rule on PR #419 acceptance/merge (J5356 done + J5357 KEEP)",
@@ -496271,7 +496276,8 @@
       "hold": {
         "type": "input",
         "condition": "CONDITION MET FOR ELECTED CHIEF (J5356 done + J5357 independent non-producer KEEP 10 Dec on WW2 PR #419 fab2b9b45b43e16d4e1efdd296895574b37a7e8e, comment https://github.com/TheLaughingGod1986/ww2-channel/pull/419#issuecomment-7587111847): all FIX-1..5, #40 Bong identity, #11/#25/#39/#51 full-res crops, #49/#52 removals, V66.1 diagram_spec, 7 captions, 103/103 v02+v03 NAS hashes, 160 segs 1296.28s 63.89% archive max 12s min gap 66.67s, PR #396 vo:review preserved, CI PASS verified. Worker gemini cannot call Chief-only reopen; ready for elected Chief to reopen J5338 and rule on PR #419 acceptance/merge (leave PR #402 unmerged). Separate J5324/Chief VO acceptance still required before timing lock/assembly.",
-        "check_at": "2026-12-10T13:16:00Z"
+        "check_at": "2026-12-10T15:00:21+00:00",
+        "recheck_task": "J5363"
       },
       "escalated_at": "2026-12-10T13:33Z"
     },
@@ -498134,6 +498140,37 @@
       "taskKeys": [
         "WW2:022"
       ]
+    },
+    {
+      "id": "J5363",
+      "title": "Verify condition for J5338",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5338: CONDITION MET FOR ELECTED CHIEF (J5356 done + J5357 independent non-producer KEEP 10 Dec on WW2 PR #419 fab2b9b45b43e16d4e1efdd296895574b37a7e8e, comment https://github.com/TheLaughingGod1986/ww2-channel/pull/419#issuecomment-7587111847): all FIX-1..5, #40 Bong identity, #11/#25/#39/#51 full-res crops, #49/#52 removals, V66.1 diagram_spec, 7 captions, 103/103 v02+v03 NAS hashes, 160 segs 1296.28s 63.89% archive max 12s min gap 66.67s, PR #396 vo:review preserved, CI PASS verified. Worker gemini cannot call Chief-only reopen; ready for elected Chief to reopen J5338 and rule on PR #419 acceptance/merge (leave PR #402 unmerged). Separate J5324/Chief VO acceptance still required before timing lock/assembly.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5338 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-10T14:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T14:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Elected Chief: reopen J5338 and rule on PR #419 acceptance/merge (J5356 done + J5357 KEEP)",
+      "kind": "review",
+      "recheck_of": "J5338",
+      "due": "2026-12-10T15:00:21+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
