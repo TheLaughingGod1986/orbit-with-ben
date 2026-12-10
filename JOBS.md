@@ -104,7 +104,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5383 | mini | blocked | codex | – | for codex · assembly · Publish J5364 via Claude Code after privacy review (60f1626192) |  |
 | J5385 | any | blocked | codex | – | 021 sources · for codex · review · `gpt-6-astra` · WW2 021: independently verify J5378 corrections on final v06 | J5378 Chief FIX; J5384 corrections |
 | J5389 | mini | blocked | gemini | – | review · Verify condition for J5339 |  |
-| J5391 | mini | claimed | codex | 2026-12-10T18:52Z | for codex · assembly · Publish J5385 via Claude Code after privacy review (dd7cc6c029) |  |
 | J5397 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (7d): "How Isaac Newton Proved Gravity Using the Moon" (wiyfRnsTfTY) |  |
 | J5398 | mini | claimed | gemini | 2026-12-10T18:46Z | review · `gemini-argon` · Retention autopsy (48h): "Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) |  |
 | J5399 | any | open (after J5388) | – | – | 021 sources · chief · WW2 021: accept delivered Cherbourg label correction and review record | J5391; merged OWB PR1864; WW2 PR432 and PR431 |
@@ -128,6 +127,7 @@ Do now
 - J5394 done: Verify condition for J5066 (J5066 condition NOT MET: live YT Analytics API (WW2) has no retention rows for RqYjADxvJy8 (9 views) or aW1cF9DPcY8 (10 views); control qfc6EBStOfo returns 100 rows. Snapshot 10 Dec agrees. J5066 kept blocked, recheck recorded (last_recheck J5394), next check 2026-12-14T18:00Z. Evidence ~/_desk/J5394/curves_2026-12-10.json.)
 - J5393 done: Verify condition for J4861 (done)
 - J5392 done: Verify condition for J4101 (done)
+- J5391 done: Publish J5385 via Claude Code after privacy review (dd7cc6c029) (Chief KEEP: whole two-file diff privacy-clean; owner/main exact dd7cc6c029 merged in PR1864 as 2bc586f768defe114802fae7ffe14563cfe0966c at 18:21:35Z. No applicable CI for jobs documentation paths; no failed checks. Follow-up J5399 after completed J5388 owns bounded WW2 PR432 acceptance and accepted PR431 record merge. J5385/J5364 dependency holds updated, 20:00Z check preserved. No production PASS, spend or YouTube change.)
 - J5390 done: Verify condition for J5385 (J5385 condition PART MET: codex/j5385-chief-ruling at dd7cc6c029 already pushed, OWB PR #1864 open (J5391), records-only (jobs/reviews/J5385), unmerged. Recorded wait J5385 --type input --recheck J5390, next check 2026-12-10T20:00Z. UNMET: elected Chief merge of #1864, then done J5385 and queue FOLLOWUP_BRIEF.)
 - J5388 done: WW2 021: apply neutral Cherbourg label and verify the record-only delta (done)
 - J5387 done: First-day check at 6 h: "How Many Geminids Can You See on December 13?" (8A81QH9kNAA) ("How Many Geminids Can You See on December 13?" (8A81QH9kNAA) · Orbit With Ben · Short · went live Thu 10 Dec 11:30 London
@@ -142,4 +142,3 @@ Verdict: USUAL
 Do now
   - Nothing to fix.)
 - J5386 done: Verify condition for J5383 (done)
-- J5384 done: WW2 021: correct residual v05 findings from J5378 (Delivered (no PASS): WW2 PR #430 head 7a5643d49524b4641a87630b11b9434cf7c8ecd0 supersedes #428. P11 rewritten from Stacey ch.V pp.106-107 (Juno obstacle clearance waited for the receding tide; East Courseulles exits separate; no new clock; 50 words so timestamps unchanged); P31/B067 caption without SV codes/calibre; P19/P21/SC 189899 record clarifications; PACKAGING/status/SOURCES/provenance summaries reconciled (UNFINISHED, pending image checks, AAF coastal-battery selection, 41 active). 52/52 parity, 14,102 chars, all bounds pass at 128/135/150. NARRATION_v06 sha256 dbeed997...; six hashes + checklist in PR body. FIX/unlocked pending independent review.)
