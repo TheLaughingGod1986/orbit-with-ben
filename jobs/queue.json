@@ -466069,13 +466069,13 @@
       "stage": "picture",
       "after": "J4994",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-10T01:03Z",
-      "eta": "2026-12-10T03:03Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-06T11:47Z",
-      "result": "",
+      "result": "Waiting for: 10 Dec window sweep running in tmux J4983-sweep (started 01:03Z; [34/37] was already moved, now copying [35/37] j4215-batch2-close; log ~/_desk/logs/J4983-sweep.log, exit code ~/_desk/logs/J4983-sweep.done). At 03:00Z: if .done is missing it is still copying, leave it and hold again; if present read the exit code (0 = all 37 done, 2 = window end) and log, move .done/log/state aside as *.20261210. When all 37 are done: stdin read-only inventory rerun (coverage, blocking by class, account sha unchanged), report, close",
       "history": [
         {
           "at": "2026-12-06T11:47Z",
@@ -466636,9 +466636,19 @@
           "at": "2026-12-10T01:06Z",
           "by": "claudecode",
           "what": "step 3 of 6 done: 01:04Z 10 Dec: relaunched run_sweep.py in tmux J4983-sweep (log ~/_desk/logs/J4983-sweep.log, exit ~/_desk/logs/J4983-sweep.done); [34/37] j3810 was already moved; now on [35/37]"
+        },
+        {
+          "at": "2026-12-10T01:06Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: 10 Dec window sweep running in tmux J4983-sweep (started 01:03Z; [34/37] was already moved, now copying [35/37] j4215-batch2-close; log ~/_desk/logs/J4983-sweep.log, exit code ~/_desk/logs/J4983-sweep.done). At 03:00Z: if .done is missing it is still copying, leave it and hold again; if present read the exit code (0 = all 37 done, 2 = window end) and log, move .done/log/state aside as *.20261210. When all 37 are done: stdin read-only inventory rerun (coverage, blocking by class, account sha unchanged), report, close"
+        },
+        {
+          "at": "2026-12-10T01:06Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-10T03:00:00Z"
         }
       ],
-      "remaining_action": "Copy the last three old work folders to the NAS overnight, check them, then recount what is left",
+      "remaining_action": "Wait for the last old work folders to finish copying to the NAS, then recount what is left",
       "plain": "Move old copies of HOS Flow scripts to the NAS overnight so the safety check can pass",
       "taskKeys": [
         "HOS:008"
@@ -466657,6 +466667,12 @@
           "Report and close"
         ],
         "note": "01:04Z 10 Dec: relaunched run_sweep.py in tmux J4983-sweep (log ~/_desk/logs/J4983-sweep.log, exit ~/_desk/logs/J4983-sw"
+      },
+      "hold": {
+        "type": "date",
+        "condition": "10 Dec window sweep running in tmux J4983-sweep (started 01:03Z; [34/37] was already moved, now copying [35/37] j4215-batch2-close; log ~/_desk/logs/J4983-sweep.log, exit code ~/_desk/logs/J4983-sweep.done). At 03:00Z: if .done is missing it is still copying, leave it and hold again; if present read the exit code (0 = all 37 done, 2 = window end) and log, move .done/log/state aside as *.20261210. When all 37 are done: stdin read-only inventory rerun (coverage, blocking by class, account sha unchanged), report, close",
+        "check_at": "2026-12-10T03:00:00Z",
+        "release": "auto"
       }
     },
     {
