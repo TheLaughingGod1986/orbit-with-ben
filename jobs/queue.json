@@ -494735,6 +494735,11 @@
           "at": "2026-12-10T11:45Z",
           "by": "relay",
           "what": "condition verification queued: J5344"
+        },
+        {
+          "at": "2026-12-10T12:14Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-10T14:00:00Z"
         }
       ],
       "remaining_action": "Publish the committed Chief ruling; J5340 checks the revised script before final lock",
@@ -494757,10 +494762,12 @@
         "WW2:021"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Required predecessor is complete; verify remaining gates and approvals",
-        "check_at": "2026-12-10T12:45:45+00:00",
-        "recheck_task": "J5344"
+        "type": "input",
+        "condition": "NOT MET (J5344, 10 Dec 12:15Z). The v02 review itself is complete: WW2 PR #407 merged e833c222 and the Chief FIX ruling for v02 was accepted. Unmet predecessor: J5345 (publish the J5320 Chief ruling commit 1eb58a6319) is blocked for Chief; OWB PR #1852 (head 1eb58a6319967b1266996efbbadefdfa9c629e47, privacy review clean) is OPEN and unmerged. Chief: merge PR #1852, then close J5320 (done). The current-version reader follow-up is J5340 (v03 read, WW2 PR #416, blocked for Chief, FIX). No script-stage PASS; holds unchanged.",
+        "check_at": "2026-12-10T14:00:00Z",
+        "last_recheck": "J5344",
+        "checked_at": "2026-12-10T12:14:00+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
