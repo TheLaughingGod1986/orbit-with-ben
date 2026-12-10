@@ -498068,21 +498068,33 @@
           "at": "2026-12-10T13:54Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T13:54Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Independently verify the repaired story and exact evidence",
+      "remaining_action": "Checking the Yamato repair scope and author history",
       "for": "codex",
       "kind": "review",
       "model": "gpt-6-astra",
       "plain": "Check the repaired Yamato story and diagrams before approval",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-10T13:54Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check authorship and repair scope",
+          "Read narration and verify claims",
+          "Check timing and metadata",
+          "Publish independent review"
+        ]
+      },
+      "taskKeys": [
+        "WW2:022"
+      ]
     }
   ],
   "focus": [
