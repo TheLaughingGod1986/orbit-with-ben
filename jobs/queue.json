@@ -502023,9 +502023,14 @@
           "at": "2026-12-10T19:15Z",
           "by": "gemini",
           "what": "step 2 of 3 done: Verified all 3 conditions unmet: (1) RULES rule 1 pauses FOH Shorts & J4101 is open with no verdict (due 10 Dec 22:00Z); (2) WW2:010 status.json air is empty (held <=4/6); (3) only 02_Voiceover exists on studio-live, no 010 archive picture harvest done or queued"
+        },
+        {
+          "at": "2026-12-10T19:15Z",
+          "by": "gemini",
+          "what": "step 3 of 3 done: Updated J3583 input hold via --recheck J5405 (next check 2026-12-11T19:00:00Z, aligned with J3584/J3585 after J4101 deadline). No production, spend, or YouTube changes."
         }
       ],
-      "remaining_action": "Update J3583 input hold with --recheck J5405 and finish J5405",
+      "remaining_action": "All verification steps complete; closing J5405",
       "kind": "review",
       "recheck_of": "J3583",
       "due": "2026-12-10T20:02:05+00:00",
@@ -502039,7 +502044,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
         "at": "2026-12-10T19:15Z",
         "by": "gemini",
@@ -502048,7 +502053,7 @@
           "Verify Shorts pause, air date, and archive harvest",
           "Update J3583 wait/reopen and finish J5405"
         ],
-        "note": "Verified all 3 conditions unmet: (1) RULES rule 1 pauses FOH Shorts & J4101 is open with no verdict (due 10 Dec 22:00Z);"
+        "note": "Updated J3583 input hold via --recheck J5405 (next check 2026-12-11T19:00:00Z, aligned with J3584/J3585 after J4101 dead"
       },
       "taskKeys": [
         "WW2:010"
