@@ -492807,6 +492807,11 @@
           "at": "2026-12-10T19:38Z",
           "by": "relay",
           "what": "condition verification queued: J5410"
+        },
+        {
+          "at": "2026-12-10T19:39Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-11T01:40:00Z"
         }
       ],
       "remaining_action": "Publish the completed ruling through Claude Code, then verify the draft and ruling merges before releasing independent checks",
@@ -492841,12 +492846,11 @@
       "for": "codex",
       "hold": {
         "type": "input",
-        "condition": "PART MET (J5343, 13:0xZ): Claude Code published local d89a841 unchanged to ww2 branch codex/j5292-chief-review as draft PR #413 (https://github.com/TheLaughingGod1986/ww2-channel/pull/413); it contains #404's 1886fd5 plus CHIEF_RULING_J5292.md (b5cabec, d89a841). UNMET: elected-Chief review/merge. Chief: check PR #413 CI, mark it ready and merge it (this also merges #404), then run jobs.py done J5292 as draft delivery only, which releases J5328/J5329. No VO release; J5341 still owns lock.",
-        "check_at": "2026-12-10T20:38:29+00:00",
-        "last_recheck": "J5343",
-        "checked_at": "2026-12-10T11:33:25+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5410"
+        "condition": "NOT MET (J5410, 19:39Z): PR #404 (1886fd5) is now MERGED to ww2 main (14:46Z), but draft PR #413 (head d89a841, CI check SUCCESS 11:33Z) is still OPEN/draft with no review; CHIEF_RULING_J5292.md is not on ww2 origin/main. UNMET: elected-Chief review/merge of #413. Chief: mark #413 ready and merge it (now only adds CHIEF_RULING_J5292.md; rebase if GitHub reports a conflict), then jobs.py done J5292 as draft delivery only, which releases J5328/J5329 (both still open). No VO release; J5341 (open) still owns lock.",
+        "check_at": "2026-12-11T01:40:00Z",
+        "last_recheck": "J5410",
+        "checked_at": "2026-12-10T19:39:43+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
