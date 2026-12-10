@@ -496029,9 +496029,14 @@
           "at": "2026-12-10T11:32Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T11:32Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done: Condition unmet at start: d89a841 local only; PR #404 open, unmerged"
         }
       ],
-      "remaining_action": "Verify readiness: Publish the completed ruling through Claude Code, then verify the draft and ruling merges before releasing independent checks",
+      "remaining_action": "Publish Codex's local Chief ruling d89a841 for J5292",
       "kind": "review",
       "recheck_of": "J5292",
       "due": "2026-12-10T12:31:23+00:00",
@@ -496049,9 +496054,16 @@
         "of": 3,
         "at": "2026-12-10T11:32Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check publication + PR state",
+          "Publish d89a841 as draft PR",
+          "Record recheck and report"
+        ],
+        "note": "Condition unmet at start: d89a841 local only; PR #404 open, unmerged"
+      },
+      "taskKeys": [
+        "WW2:020"
+      ]
     }
   ],
   "focus": [
