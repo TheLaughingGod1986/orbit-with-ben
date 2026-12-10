@@ -424093,6 +424093,11 @@
           "at": "2026-12-10T16:00Z",
           "by": "relay",
           "what": "condition verification queued: J5375"
+        },
+        {
+          "at": "2026-12-10T16:02Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-10T22:05:00Z"
         }
       ],
       "remaining_action": "Resolve approved record publication and review Facebook AI-label support without posting",
@@ -424116,12 +424121,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "SUPERSEDED / MET in substance (J5310 check 10 Dec 09:10Z): the supported Facebook API AI-label workflow now exists (J4564, PR #1681 merged 3 Dec) and J4674 (done by Chief claude 4 Dec) deleted Buffer draft 6b107d4506e10dd98ff77e63 and sent St Nazaire clip cc6507acaf8 through the Meta Reels API as meta:2961724417539439 on Field Order History with is_ai_generated true (OWB PR #1702, ww2 PR #303). main social/ww2/BUFFER_POSTS.json cc6507acaf8.channels.facebook.postId = meta:2961724417539439. The draft named in this hold no longer exists, so do NOT publish codex/J4536-fb-hold (OWB b54daa659c, WW2 495196f): it would record a deleted draft over the live record. Chief to run: jobs.py done J4536 --note 'superseded by J4564/J4674; local branch codex/J4536-fb-hold abandoned unpublished'. Minor follow-up for Chief: the ledger disclosure.decision text still says Facebook is caption-only via Buffer; whether Ben confirmed the AI info label on the Page is not recorded in the queue.",
-        "check_at": "2026-12-10T17:00:21+00:00",
-        "last_recheck": "J5310",
-        "checked_at": "2026-12-10T09:06:07+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5375"
+        "condition": "SUPERSEDED / MET in substance (re-verified by J5375 10 Dec 16:05Z; first found by J5310 09:10Z): J4674 (done by Chief claude 4 Dec) deleted Buffer draft 6b107d4506e10dd98ff77e63 and sent St Nazaire clip cc6507acaf8 through the Meta Reels API with is_ai_generated true (J4564 workflow, PR #1681 merged). main 00_Brand/Channel-Setup/social/ww2/BUFFER_POSTS.json videos.cc6507acaf8.channels.facebook.postId = meta:2961724417539439 (recordedAt 2026-12-04T00:16Z, unchanged since 522a29c490). Branch codex/J4536-fb-hold exists only locally (not on origin, no PR): do NOT publish it, it would write a deleted draft over the live record. Chief to run: jobs.py done J4536 --note 'superseded by J4564/J4674; local branch codex/J4536-fb-hold abandoned unpublished'. Until a Chief closes it the relay will keep queueing these checks. Minor follow-up for Chief: ledger disclosure.decision text still says Facebook is caption-only via Buffer; whether Ben confirmed the AI info label on the Page is not recorded.",
+        "check_at": "2026-12-10T22:05:00Z",
+        "last_recheck": "J5375",
+        "checked_at": "2026-12-10T16:02:01+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
