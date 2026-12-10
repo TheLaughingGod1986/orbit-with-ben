@@ -495495,9 +495495,14 @@
           "at": "2026-12-10T11:05Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T11:05Z",
+          "by": "macbook-2",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for verified fresh HOS writer copies and a clean repository scan before reviewing the plates",
+      "remaining_action": "Inspect J4643 and dependency jobs",
       "kind": "review",
       "recheck_of": "J4643",
       "due": "2026-12-10T12:03:46+00:00",
@@ -495511,12 +495516,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 1,
+        "of": 4,
         "at": "2026-12-10T11:05Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J4643 and dependency jobs",
+          "Verify HOS holds, PRs, and Chief rulings",
+          "Update J4643 state (reopen or wait)",
+          "Finish J5336 and post thread report"
+        ]
       }
     },
     {
