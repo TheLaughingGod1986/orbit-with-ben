@@ -101,11 +101,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5385 | any | blocked | codex | – | 021 sources · for codex · review · `gpt-6-astra` · WW2 021: independently verify J5378 corrections on final v06 | J5378 Chief FIX; J5384 corrections |
 | J5397 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (7d): "How Isaac Newton Proved Gravity Using the Moon" (wiyfRnsTfTY) |  |
 | J5398 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (48h): "Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) |  |
-| J5420 | mini | claimed | claudecode | 2026-12-10T22:59Z | review · Verify condition for J5296 |  |
 | J5421 | mini | open | – | – | review · Verify condition for J5329 |  |
 
 Recently finished:
 
+- J5420 done: Verify condition for J5296 (done)
 - J5419 done: Verify condition for J4944 (J4944 hold still MET: PR #1844 merged (538c575aa1), J5304 done, FIX follow-ups J5301/J5302 open; recheck recorded; Chief to close J4944)
 - J5418 done: Verify condition for J3578 (Condition not satisfied: J3578 stays blocked, re-held via jobs.py wait (type=input, --recheck J5418, next check 2026-12-19T12:00:00Z). Verified 10 Dec 20:35Z: (1) J4101 is now done (claude, 10 Dec 19:47Z, jobs/reviews/J4101/REVIEW.md) with a channel-level verdict (004: 6, 005: 28, 015: 52 48h impr vs pilots 1,561/1,044); Ben chose Mosquito (12 Dec) + Stuka (15 Dec) as the last test and the pause on new Field Order History Shorts explicitly stays until J5380 (date-held to 2026-12-19T07:30:00Z). (2) 007-S2 second-Short 7d 10+ long-views gate (SHORTS_PLAN s0, LEARNINGS #15) remains unmet: both live pilot Shorts failed 0/10 at 7d (002-S1 ZCnSldSJzME J4105/J4740 ww2 PR #312; 001-S1 NoQQqrW2meM J3648/J5049 ww2 PR #351), no newer Short has aired, and 007-S1 (J3577) is blocked to 2026-12-19T12:00:00Z (J5417). (3) Parent WW2:007 remains undated and held (J3481 blocked to 2026-12-14T18:00:00Z after J5412/J5415, OWB PR #1868 a73af6c584: floating dry dock, floating dry dock ww2, ulithi all <750/mo vs 10,000 req, markets unknown); status.json air empty, script not locked, no 02_Voiceover/words.srt or NAS 007 folder, picture todo. Queue-only update; zero spend, uploads or schedule changes.)
 - J5417 done: Verify condition for J3577 (done)
@@ -115,4 +115,3 @@ Recently finished:
 - J5413 done: Verify condition for J4505 (Condition not met; J4505 stays blocked, re-held (type=input, recheck J5413, next check 2026-12-13T21:00Z). Pedestal is still 4/6 under the 3 Dec 19:55 Chief correction ('operation pedestal' 11,121/mo, competition 60; 'siege of malta' failed search intent). No newer score research in ww2 009 status.json, ww2 lane-check commits to 10 Dec, or the queue (J5404 10 Dec 19:02Z also saw 009 held at 4/6). Mini has no vidIQ competition connector to re-pull. No spend, no live changes.)
 - J5412 done: Verify condition for J3481 (Accepted by Chief review J5415; evidence PR #1868 merged as a73af6c584. Verification complete. J3481 stays blocked on insufficient demand with check 2026-12-14T18:00:00Z; all original production gates retained.)
 - J5411 done: Verify condition for J5360 (done)
-- J5410 done: Verify condition for J5292 (done)
