@@ -1,5 +1,5 @@
 {
-  "next_id": 5338,
+  "next_id": 5339,
   "jobs": [
     {
       "id": "J0001",
@@ -495659,6 +495659,35 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J5338",
+      "title": "WW2 019 P-38: review inspected archive and provisional picture plan",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "Review J5316's completed WW2 019 archive inspection and provisional picture plan, WW2 PR #402 (branch j5316-p38-harvest, latest b5ddb81). Read SCRIPT_LOCK_v04b.md, HARVEST_INSPECTION_v02.md, ARCHIVE_HARVEST_v02.json, PICTURE_PLAN_v02.md/json and SHA256SUMS_v02.txt. Review the full diff and the actual stills/crop previews in the shared film store, not metadata alone. Non-producer review: Codex produced v02; do not self-approve it.\n\nAll 32 active originals are downloaded and source-SHA1 matched. #20 is rejected: its original and fresh downloaded image are a wrong single-fuselage tunnel model even though Commons metadata describes a P-38J. #12 is replaced for inadequate factory detail. Effective plan segments substitute federal-cleared contextual #11/#59/#25 and use their own labels; source_cues_for_reference_only must never override replacements. Confirm #64 camera-nose windows/no projecting gun barrels; exact F-5A subtype/serial remains AFHRA-attributed. Inspect small-source crop quality, borders, portrait framing and Rule-13 nose-art context.\n\nProvisional allocation uses J5315's real 1296.28s take, but J5324 independent listening review and Chief VO acceptance are still prerequisites for timing lock. 73 cues become 160 segments after V54's three distinct explanatory diagrams. Allocation checks: archive 64.5%, hold max 12.00s, same-ID minimum #22 V28→V33 66.67s, V59 9.97+9.97s, opening schematics <=8s. Check substitutions and new graphic specifications for historical accuracy and subject relevance. Review all exact source-pixel crop rectangles. NAS SHA256SUMS_v02 verifies 103 files; older v01 partial-file checksum failure is superseded. Do not call still inspection moving-video QA.\n\nRecord an actionable verdict and bounded repairs if needed. If the elected Chief, re-read chief_relay.py status before acceptance/merge; preserve the concurrent J5315 PR #396 voice status rather than overwriting it when reconciling status.json. Merge only after review and required checks pass. Queue assembly only after picture input and approved VO both pass; otherwise name the exact pending dependency. No upload, scheduling, generation or spend.\n",
+      "ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/402",
+      "film": "019",
+      "stage": "picture",
+      "after": "J5316",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-10T11:19Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T11:19Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Review the P-38 archive replacements and picture plan",
+      "kind": "review",
+      "plain": "Checking the P-38 photographs and picture plan before editing"
     }
   ],
   "focus": [
