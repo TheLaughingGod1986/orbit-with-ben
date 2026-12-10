@@ -88,7 +88,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5245 | mini | blocked | codex | – | 019 script · for codex · review · WW2 019 P-38 Lightning: independent Rule-6 stranger read of script v04 (first 300 words, then ~1,200) |  |
 | J5248 | mini | open (after J5130) | – | – | 022 script · for gemini · script · WW2 022 Yamato: script v03 from the stranger read, with the title question in the first sentence |  |
 | J5282 | mini | blocked | codex | – | 021 script · for codex · review · WW2 021 Atlantic Wall: independent Rule-6 stranger read of script v01 (first 300 words, then ~1,200) |  |
-| J5284 | mini | open | – | – | 023 script · for codex · review · WW2 023 Seabees: independent Rule-6 stranger read of script v01 (first 300 words, then ~1,200) |  |
+| J5284 | mini | claimed | codex | 2026-12-10T10:58Z | 023 script · for codex · review · WW2 023 Seabees: independent Rule-6 stranger read of script v01 (first 300 words, then ~1,200) |  |
 | J5286 | mini | open | – | – | 020 script · for codex · review · WW2 020 Bletchley Park: independent Rule-6 stranger read of script v01 (first 300 words, then ~1,200) |  |
 | J5287 | mini | open (after J5282) | – | – | 021 script · script · WW2 021 Atlantic Wall: script v02 fixing J5281 claims check, SOURCES URLs, Rule 2/4 and J5282 stranger read |  |
 | J5288 | mini | open (after J5284) | – | – | 023 script · script · WW2 023 Seabees: script v02 fixing J5283 claims check, archive #49, SOURCES URLs, Rule 2/4 and J5284 stranger read |  |
