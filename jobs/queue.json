@@ -500243,6 +500243,11 @@
           "at": "2026-12-10T17:45Z",
           "by": "relay",
           "what": "condition verification queued: J5390"
+        },
+        {
+          "at": "2026-12-10T18:00Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-10T20:00:00Z"
         }
       ],
       "remaining_action": "Review the independent report and resolve the Cherbourg label qualification",
@@ -500262,10 +500267,12 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j5385-chief-ruling codex/j5385-chief-ruling",
-        "check_at": "2026-12-10T18:45:53+00:00",
-        "recheck_task": "J5390"
+        "type": "input",
+        "condition": "PART MET: Codex Chief ruling published as OWB PR #1864 (head dd7cc6c029, jobs/reviews/J5385 only, via J5391). UNMET: elected Chief merge of PR #1864, then Chief reopen/done of J5385 and queueing FOLLOWUP_BRIEF. J5364 hold unchanged.",
+        "check_at": "2026-12-10T20:00:00Z",
+        "last_recheck": "J5390",
+        "checked_at": "2026-12-10T18:00:01+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
