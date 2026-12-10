@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5341 | mini | open (after J5329) | – | – | 020 script · review · WW2 020: resolve independent v02 checks and search evidence before script lock |  |
 | J5349 | cloud | open | – | – | 022 sources · facts · WW2 022 Yamato: exact-question demand evidence |  |
 | J5351 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5334 Chief ruling via Claude Code after privacy review (4b46715914) |  |
-| J5355 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5339 via Claude Code after privacy review (2c28790fdf) |  |
+| J5355 | mini | open | – | – | for claudecode · assembly · Publish J5339 via Claude Code after privacy review (2c28790fdf) |  |
 | J5359 | any | open | – | – | 021 sources · for claude · review · WW2 021 Atlantic Wall: independent v04 changed-line, all-label and packaging check | J5354; WW2 PR #420 (1e5b589) |
 | J5360 | any | blocked | codex | – | 021 script · for codex · review · WW2 021 Atlantic Wall: fresh v04 stranger read | J5354; WW2 PR #420 (1e5b589) |
 | J5361 | mini | claimed | macbook-2 | 2026-12-10T15:38Z | 022 script · script · WW2 022 Yamato: bounded v06 repair after J5350 |  |
