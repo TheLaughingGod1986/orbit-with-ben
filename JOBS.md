@@ -90,7 +90,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5305 | mini | blocked | claudecode | – | for claudecode · assembly · J3532 continuation: refresh and isolate HOS writers, publish rewrite receipts | J3532 |
 | J5314 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5324 | mini | blocked | gemini | – | 019 vo · qa · WW2 019 P-38: direct audio_input listening review of locked v04b narration (p38_vo_v01) | J5315; ww2-channel PR #396; p38_vo_v01.wav 337f500d |
-| J5328 | mini | claimed | claudecode | 2026-12-10T22:52Z | 020 script · for claudecode · facts · WW2 020 Bletchley Park: independent non-writer claims recheck of script v02 (CLAIMS_CHECK_v02.md) |  |
+| J5328 | mini | blocked | claudecode | – | 020 script · for claudecode · facts · WW2 020 Bletchley Park: independent non-writer claims recheck of script v02 (CLAIMS_CHECK_v02.md) |  |
 | J5329 | mini | claimed | codex | 2026-12-10T22:52Z | 020 script · for codex · review · WW2 020 Bletchley Park: fresh independent Rule-6 stranger read of script v02 (VIEWER_TEST_v02.md) |  |
 | J5334 | mini | blocked | gemini | – | 022 script · review · WW2 022 Yamato: independent v04 recheck and lock recommendation |  |
 | J5341 | mini | open (after J5329) | – | – | 020 script · review · WW2 020: resolve independent v02 checks and search evidence before script lock |  |
