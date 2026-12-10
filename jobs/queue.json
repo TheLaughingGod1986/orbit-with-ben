@@ -1,5 +1,5 @@
 {
-  "next_id": 5315,
+  "next_id": 5316,
   "jobs": [
     {
       "id": "J0001",
@@ -493760,6 +493760,35 @@
         "check_at": "2026-12-11T09:00:00Z",
         "release": "auto"
       }
+    },
+    {
+      "id": "J5315",
+      "title": "WW2 019 P-38: generate locked v04b narration and verify timing",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Codex acting Chief, J5245 ruling, 10 December 2026: generate the P-38 voice take from locked WW2 019 01_Script/NARRATION_v04b.txt only, SHA-256 3c7cc7f094ddb560f6483ec69b046b4a3cbd6cc16e22d3617c720db156607262. Read 01_Script/SCRIPT_LOCK_v04b.md and channel rules. Claim before spending. Use the existing guarded vo_take.py and Ben Orbit Narrator, current subscription credits only, live balance before generation, no top-up or overage. Dry run first; no text rewrites. Run required word/pace/loudness checks and record the actual end of P3: promise <=0:45 and main story moving <=1:00. An estimate is not listening approval; route required audible review to a worker with demonstrated audio input. Preserve master safely with checksum verification and update status/receipt in a WW2 PR. If credit is insufficient, use a typed credit hold with live balance and real reset; do not substitute another voice. Once complete, link the approved take to the picture job queued with this review and queue the next appropriate review/assembly step only when prerequisites are satisfied. No upload/scheduling.\n",
+      "ref": "",
+      "film": "019",
+      "stage": "vo",
+      "after": "J5245",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-10T09:38Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T09:38Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Record the locked P-38 narration and check the actual take",
+      "kind": "vo",
+      "plain": "Recording the P-38 narration and checking its opening timing"
     }
   ],
   "focus": [
