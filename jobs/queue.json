@@ -1,5 +1,5 @@
 {
-  "next_id": 5347,
+  "next_id": 5348,
   "jobs": [
     {
       "id": "J0001",
@@ -327703,6 +327703,11 @@
           "at": "2026-12-03T18:59Z",
           "by": "claude",
           "what": "hold updated by the 3 Dec score decision"
+        },
+        {
+          "at": "2026-12-10T12:02Z",
+          "by": "relay",
+          "what": "condition verification queued: J5347"
         }
       ],
       "remaining_action": "Wait for the Chief's score decision on Ghost Army; narrate only if it reaches 6/6",
@@ -327737,8 +327742,9 @@
       "hold": {
         "type": "date",
         "condition": "FOH 6/6 rule: 013 Ghost Army held. The Survival Logs (727k) posted 'The Ghost Army — WWII' on 3 Dec (busy 0 until 10 Dec) and the topic's top markets (DE, IN, KE) fail the audience gate. Re-check after 10 Dec with an English-market name.",
-        "check_at": "2026-12-10T12:00:00Z",
-        "release": "manual"
+        "check_at": "2026-12-10T13:02:01+00:00",
+        "release": "manual",
+        "recheck_task": "J5347"
       },
       "urgent": 3,
       "not_before": "2026-12-03T18:00Z"
@@ -496497,6 +496503,38 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J5347",
+      "title": "Verify condition for J3537",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3537: FOH 6/6 rule: 013 Ghost Army held. The Survival Logs (727k) posted 'The Ghost Army — WWII' on 3 Dec (busy 0 until 10 Dec) and the topic's top markets (DE, IN, KE) fail the audience gate. Re-check after 10 Dec with an English-market name.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3537 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-10T12:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T12:02Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for the Chief's score decision on Ghost Army; narrate only if it reaches 6/6",
+      "kind": "review",
+      "recheck_of": "J3537",
+      "mini_only": true,
+      "due": "2026-12-10T13:02:01+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
