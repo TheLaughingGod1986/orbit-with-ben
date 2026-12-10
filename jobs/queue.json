@@ -500918,9 +500918,14 @@
           "at": "2026-12-10T18:04Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T18:04Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: FOH: drop-off read for B-29 (RqYjADxvJy8) and St Nazaire (aW1cF9DPcY8) once Studio shows their retention curves",
+      "remaining_action": "Check Studio for a retention curve on RqYjADxvJy8 / aW1cF9DPcY8",
       "kind": "review",
       "recheck_of": "J5066",
       "due": "2026-12-10T19:00:18+00:00",
@@ -500938,8 +500943,11 @@
         "of": 3,
         "at": "2026-12-10T18:04Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read hold + history",
+          "Read Studio retention for both films",
+          "Record recheck and finish"
+        ]
       }
     },
     {
