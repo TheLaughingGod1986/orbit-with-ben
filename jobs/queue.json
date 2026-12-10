@@ -502586,10 +502586,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-10T20:29Z",
+      "eta": "2026-12-10T22:29Z",
       "created_by": "relay",
       "created_at": "2026-12-10T20:13Z",
       "result": "",
@@ -502638,6 +502638,11 @@
           "at": "2026-12-10T20:29Z",
           "by": "codex",
           "what": "reopened: Chief review J5415 accepted evidence and verified PR #1868 merged as a73af6c584. Release publication-only hold to close verification; J3481 remains blocked with 14 Dec 18:00Z retry."
+        },
+        {
+          "at": "2026-12-10T20:29Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Publish the completed demand-check evidence through Claude Code",
@@ -502655,7 +502660,15 @@
       "open_claim": true,
       "taskKeys": [
         "WW2:007"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-10T20:29Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J5413",
