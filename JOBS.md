@@ -86,7 +86,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5229 | mini | blocked | gemini | – | studio · Read back Round-1 thumbnail tests T055, T056, T057 on ziKBPJ6FY0U, m09jUdwC5hk and Yk1tLh23rko (14-day) |  |
 | J5235 | mini | blocked | gemini | – | 005 upload · studio · FOH 005: 7-day post-swap read for St Nazaire (aW1cF9DPcY8) on Challenger E v02 '4 TONS' (9-15 Dec Pacific) | J5232,J5082,ww2#383 |
 | J5239 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J5245 | mini | claimed | codex | 2026-12-10T10:24Z | 019 script · for codex · review · WW2 019 P-38 Lightning: independent Rule-6 stranger read of script v04 (first 300 words, then ~1,200) |  |
+| J5245 | mini | blocked | codex | – | 019 script · for codex · review · WW2 019 P-38 Lightning: independent Rule-6 stranger read of script v04 (first 300 words, then ~1,200) |  |
 | J5248 | mini | open (after J5130) | – | – | 022 script · for gemini · script · WW2 022 Yamato: script v03 from the stranger read, with the title question in the first sentence |  |
 | J5282 | mini | open | – | – | 021 script · for codex · review · WW2 021 Atlantic Wall: independent Rule-6 stranger read of script v01 (first 300 words, then ~1,200) |  |
 | J5284 | mini | open | – | – | 023 script · for codex · review · WW2 023 Seabees: independent Rule-6 stranger read of script v01 (first 300 words, then ~1,200) |  |
