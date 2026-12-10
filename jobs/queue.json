@@ -382671,6 +382671,11 @@
           "at": "2026-12-10T18:00Z",
           "by": "relay",
           "what": "condition verification queued: J5392"
+        },
+        {
+          "at": "2026-12-10T18:03Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-10T18:05:00Z"
         }
       ],
       "remaining_action": "Compare 004, 005 and 015 48 h reach with pilots and B-29; give Ben the channel verdict",
@@ -382679,9 +382684,12 @@
       "for": "claude",
       "hold": {
         "type": "date",
-        "condition": "After film 015 Higgins Boat's 48-hour read (FY9D-R2ORPo, airs Tue 8 Dec 17:00Z, read 10 Dec 17:05Z, queued by J4649). J4693: 015 replaces held 006; compare 004, 005 and 015. If 015's date moves, record a new date first; if it isn't public by 8 Dec 18:00Z, the Chief re-decides",
-        "check_at": "2026-12-10T19:00:18+00:00",
-        "recheck_task": "J5392"
+        "condition": "MET (J5392, claudecode, 10 Dec 18:1xZ): film 015 Higgins Boat's date moved earlier, to Sat 5 Dec 17:00 London (J4798, Ben's OK ~01:35Z 5 Dec), so its 48-hour read is 5-6 Dec PT, not 10 Dec. FY9D-R2ORPo went Public 5 Dec 17:00:06Z (J4649 receipt) and is public now (oEmbed: Field Order History). 48h read J4893 done 8 Dec: 52 impressions (51 YT Search, 1 Browse, 0 Suggested), 0% CTR, 3 views; imported in PR #1811, a5c03869de on origin/main (studio_read.json/READS.md). J5098 48h check: 60 impressions, 4 views. All parts of the condition are met; J4101 can run now: compare 004, 005 and 015 at 48 h (deadline 10 Dec 22:00Z).",
+        "check_at": "2026-12-10T18:05:00Z",
+        "release": "auto",
+        "last_recheck": "J5392",
+        "checked_at": "2026-12-10T18:03:06+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
