@@ -492173,16 +492173,21 @@
           "at": "2026-12-10T06:44Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Confirmed importer schema, J5233 precedent, ports 9223 (OWB), 9224/9460 (HOS), and 9222 (FOH profile, currently Flow tab only; no other studio job claimed)"
+        },
+        {
+          "at": "2026-12-10T06:45Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Verified UCu94mInMFosxu3W0H6jlI6Q (Field Order History) in Studio Overview Lifetime (18 Nov 2026 - 8 Dec 2026, aria-selected=true) at 2026-12-10T06:45:17Z: subscribers=2, watchHours=16.7; restored tab to dashboard"
         }
       ],
-      "remaining_action": "Opening/reusing studio.youtube.com tab on port 9222, verifying channel UCu94mInMFosxu3W0H6jlI6Q, and reading Lifetime subscribers and watch hours",
+      "remaining_action": "Creating clean worktree, running strict dated importer field-order-studio-import.ts, testing, and opening/merging PR",
       "due": "2026-12-10T06:40:58Z",
       "kind": "studio",
       "plain": "Read Field Order History’s subscribers and watch hours so the board stays current",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-10T06:44Z",
+        "at": "2026-12-10T06:45Z",
         "by": "gemini",
         "plan": [
           "Inspect importer and Studio CDP config",
@@ -492190,7 +492195,7 @@
           "Import and commit analytics in clean worktree",
           "Report numbers and close job"
         ],
-        "note": "Confirmed importer schema, J5233 precedent, ports 9223 (OWB), 9224/9460 (HOS), and 9222 (FOH profile, currently Flow tab"
+        "note": "Verified UCu94mInMFosxu3W0H6jlI6Q (Field Order History) in Studio Overview Lifetime (18 Nov 2026 - 8 Dec 2026, aria-sele"
       }
     }
   ],
