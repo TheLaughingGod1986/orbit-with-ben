@@ -502877,9 +502877,14 @@
           "at": "2026-12-10T20:26Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T20:27Z",
+          "by": "claudecode",
+          "what": "step 0 of 2 done"
         }
       ],
-      "remaining_action": "Verify readiness: Complete J5307 address repair and J5305 writer refresh; Chief verifies clean evidence before releasing HOS work",
+      "remaining_action": "Checking J5305 reopen and HOS evidence PR",
       "kind": "review",
       "recheck_of": "J3532",
       "mini_only": true,
@@ -502895,11 +502900,13 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-10T20:26Z",
+        "of": 2,
+        "at": "2026-12-10T20:27Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check J5305 + HOS evidence",
+          "Record J3532 hold"
+        ]
       }
     }
   ],
