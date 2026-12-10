@@ -500630,13 +500630,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-10T17:59Z",
-      "eta": "2026-12-10T19:59Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-10T17:45Z",
-      "result": "",
+      "result": "J5385 condition PART MET: codex/j5385-chief-ruling at dd7cc6c029 already pushed, OWB PR #1864 open (J5391), records-only (jobs/reviews/J5385), unmerged. Recorded wait J5385 --type input --recheck J5390, next check 2026-12-10T20:00Z. UNMET: elected Chief merge of #1864, then done J5385 and queue FOLLOWUP_BRIEF.",
       "history": [
         {
           "at": "2026-12-10T17:45Z",
@@ -500657,6 +500657,11 @@
           "at": "2026-12-10T17:59Z",
           "by": "claudecode",
           "what": "step 1 of 3 done: Publication verified: branch codex/j5385-chief-ruling at dd7cc6c029 pushed; OWB PR #1864 open (J5391), records-only, unmerged"
+        },
+        {
+          "at": "2026-12-10T18:00Z",
+          "by": "claudecode",
+          "what": "done: J5385 condition PART MET: codex/j5385-chief-ruling at dd7cc6c029 already pushed, OWB PR #1864 open (J5391), records-only (jobs/reviews/J5385), unmerged. Recorded wait J5385 --type input --recheck J5390, next check 2026-12-10T20:00Z. UNMET: elected Chief merge of #1864, then done J5385 and queue FOLLOWUP_BRIEF."
         }
       ],
       "remaining_action": "Record J5385 hold recheck and report",
@@ -500686,7 +500691,8 @@
       },
       "taskKeys": [
         "WW2:021"
-      ]
+      ],
+      "done_ref": "452eba49ee"
     },
     {
       "id": "J5391",

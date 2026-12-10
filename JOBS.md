@@ -104,7 +104,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5383 | mini | blocked | codex | – | for codex · assembly · Publish J5364 via Claude Code after privacy review (60f1626192) |  |
 | J5385 | any | blocked | codex | – | 021 sources · for codex · review · `gpt-6-astra` · WW2 021: independently verify J5378 corrections on final v06 | J5378 Chief FIX; J5384 corrections |
 | J5389 | mini | blocked | gemini | – | review · Verify condition for J5339 |  |
-| J5390 | mini | claimed | claudecode | 2026-12-10T19:59Z | review · Verify condition for J5385 |  |
 | J5391 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5385 via Claude Code after privacy review (dd7cc6c029) |  |
 | J5392 | any | open | – | – | review · Verify condition for J4101 |  |
 | J5393 | mini | open | – | – | review · Verify condition for J4861 |  |
@@ -113,6 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 Recently finished:
 
+- J5390 done: Verify condition for J5385 (J5385 condition PART MET: codex/j5385-chief-ruling at dd7cc6c029 already pushed, OWB PR #1864 open (J5391), records-only (jobs/reviews/J5385), unmerged. Recorded wait J5385 --type input --recheck J5390, next check 2026-12-10T20:00Z. UNMET: elected Chief merge of #1864, then done J5385 and queue FOLLOWUP_BRIEF.)
 - J5388 done: WW2 021: apply neutral Cherbourg label and verify the record-only delta (done)
 - J5387 done: First-day check at 6 h: "How Many Geminids Can You See on December 13?" (8A81QH9kNAA) ("How Many Geminids Can You See on December 13?" (8A81QH9kNAA) · Orbit With Ben · Short · went live Thu 10 Dec 11:30 London
 At 6 h: views 339 · Studio rank 5 of 10 · shown in feed about 1019 (from 325 feed views) · stayed to watch 31.9% · average viewed 61.3%
@@ -132,4 +132,3 @@ Do now
 - J5379 done: Verify condition for J5288 (done)
 - J5377 done: Verify condition for J3532 (done)
 - J5376 done: Verify condition for J5305 (done)
-- J5375 done: Verify condition for J4536 (J4536 re-verified SUPERSEDED: Meta post meta:2961724417539439 live in ledger since 4 Dec; codex/J4536-fb-hold local only, do not publish; Chief to close J4536 (exact command in its hold))
