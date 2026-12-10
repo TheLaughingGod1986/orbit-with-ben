@@ -499582,13 +499582,13 @@
       "stage": "sources",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-10T17:16Z",
-      "eta": "2026-12-10T19:16Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-10T16:37Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J5378-chief-ruling codex/J5378-chief-ruling",
       "history": [
         {
           "at": "2026-12-10T16:37Z",
@@ -499649,6 +499649,11 @@
           "at": "2026-12-10T17:17Z",
           "by": "codex",
           "what": "remaining action: FIX ruling recorded at 140e2a8b2b; publish via Claude Code. Corrections J5384 then review J5385; J5364 stays held."
+        },
+        {
+          "at": "2026-12-10T17:17Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J5378-chief-ruling codex/J5378-chief-ruling"
         }
       ],
       "remaining_action": "FIX ruling recorded at 140e2a8b2b; publish via Claude Code. Corrections J5384 then review J5385; J5364 stays held.",
@@ -499673,6 +499678,11 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J5378-chief-ruling codex/J5378-chief-ruling",
+        "check_at": "2026-12-10T23:17:17+00:00"
       }
     },
     {
