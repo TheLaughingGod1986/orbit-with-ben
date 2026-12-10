@@ -500795,9 +500795,14 @@
           "at": "2026-12-10T18:02Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T18:02Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: MET: 015 moved to Sat 5 Dec 17:00 London (J4798, Ben OK); public (oEmbed, Field Order History); 48h read J4893 done, PR #1811 a5c03869de on main"
         }
       ],
-      "remaining_action": "Verify readiness: Compare 004, 005 and 015 48 h reach with pilots and B-29; give Ben the channel verdict",
+      "remaining_action": "Record the MET recheck on J4101 and finish",
       "kind": "review",
       "recheck_of": "J4101",
       "due": "2026-12-10T19:00:18+00:00",
@@ -500811,12 +500816,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
         "at": "2026-12-10T18:02Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J4101 hold + history",
+          "Verify 015 public + 48h read",
+          "Record recheck and finish"
+        ],
+        "note": "MET: 015 moved to Sat 5 Dec 17:00 London (J4798, Ben OK); public (oEmbed, Field Order History); 48h read J4893 done, PR "
       }
     },
     {
