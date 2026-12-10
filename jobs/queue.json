@@ -492506,9 +492506,14 @@
           "at": "2026-12-10T10:20Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J5292; starting review of WW2:020 files"
+        },
+        {
+          "at": "2026-12-10T10:21Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Read SCRIPT.md v01, CLAIMS_CHECK_v01.md, VIEWER_TEST_v01.md, CHIEF_RULING_J5286.md, SOURCES.md, PACKAGING.md, ARCHIVE_PROVENANCE.md, status.json, and scores.json"
         }
       ],
-      "remaining_action": "Reading v01 script, claims check, J5286 stranger read, Chief ruling, packaging and scores",
+      "remaining_action": "Verifying live source URLs, open/unverifiable claims, and #32/#25/#26 archive provenance",
       "due": "2026-12-13T12:00:00Z",
       "kind": "script",
       "plain": "Rewriting the Bletchley Park script to fix the fact-check flags and stranger-read notes",
@@ -492521,9 +492526,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-10T10:20Z",
+        "at": "2026-12-10T10:21Z",
         "by": "gemini",
         "plan": [
           "Read v01 script, rulings and provenance",
@@ -492532,7 +492537,7 @@
           "Update SOURCES, ARCHIVE_PROVENANCE, PACKAGING and status",
           "Verify checks, open ww2 PR and report"
         ],
-        "note": "Claimed J5292; starting review of WW2:020 files"
+        "note": "Read SCRIPT.md v01, CLAIMS_CHECK_v01.md, VIEWER_TEST_v01.md, CHIEF_RULING_J5286.md, SOURCES.md, PACKAGING.md, ARCHIVE_PR"
       },
       "taskKeys": [
         "WW2:020"
