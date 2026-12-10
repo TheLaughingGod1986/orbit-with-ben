@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5385 | any | blocked | codex | – | 021 sources · for codex · review · `gpt-6-astra` · WW2 021: independently verify J5378 corrections on final v06 | J5378 Chief FIX; J5384 corrections |
 | J5389 | mini | blocked | gemini | – | review · Verify condition for J5339 |  |
 | J5391 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5385 via Claude Code after privacy review (dd7cc6c029) |  |
-| J5392 | any | open | – | – | review · Verify condition for J4101 |  |
+| J5392 | mini | open | – | – | review · Verify condition for J4101 |  |
 | J5393 | mini | open | – | – | review · Verify condition for J4861 |  |
 | J5394 | mini | open | – | – | review · Verify condition for J5066 |  |
 | J5395 | mini | open | – | – | review · Verify condition for J5364 |  |
