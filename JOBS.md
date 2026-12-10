@@ -97,7 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5320 | mini | blocked | codex | – | 021 script · for codex · review · WW2 021 Atlantic Wall: stranger read of script v02 |  |
 | J5322 | mini | blocked | claudecode | – | 023 sources · for claudecode · facts · WW2 023 Seabees: claims recheck of the lines changed in script v02 |  |
 | J5323 | mini | open (after J5321) | – | – | 023 script · for codex · review · WW2 023 Seabees: stranger read of script v02 |  |
-| J5324 | mini | open | – | – | 019 vo · qa · WW2 019 P-38: direct audio_input listening review of locked v04b narration (p38_vo_v01) | J5315; ww2-channel PR #396; p38_vo_v01.wav 337f500d |
+| J5324 | mini | claimed | gemini | 2026-12-10T12:58Z | 019 vo · qa · WW2 019 P-38: direct audio_input listening review of locked v04b narration (p38_vo_v01) | J5315; ww2-channel PR #396; p38_vo_v01.wav 337f500d |
 | J5326 | mini | open | – | – | review · Verify condition for J5296 |  |
 | J5328 | mini | open (after J5292) | – | – | 020 script · for claudecode · facts · WW2 020 Bletchley Park: independent non-writer claims recheck of script v02 (CLAIMS_CHECK_v02.md) |  |
 | J5329 | mini | open (after J5292) | – | – | 020 script · for codex · review · WW2 020 Bletchley Park: fresh independent Rule-6 stranger read of script v02 (VIEWER_TEST_v02.md) |  |
