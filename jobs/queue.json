@@ -498417,15 +498417,20 @@
           "at": "2026-12-10T14:23Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Directly fetched NavWeaps Type 94 (HTTP 200: APC Type 1 = 81.0 in / 206 cm vs Type 91 = 76.9 in / 195.35 cm; footnote 2a marks 3,219 vs 3,215 lb split as author deduction) & Mark 7 (HTTP 200: AP Mark 8 = 72.0 in / 182.9 cm); fetched corrected NHHC Wayback h-044-3.html (HTTP 200, H-044-3 Death of Battleship Yamato, Cox Apr 2020), tested canonical h-044-3.html with strict TLS (SSLCertVerificationError, no HTTP status) and old typo archive h-gram-044-3.html (HTTP 404)"
+        },
+        {
+          "at": "2026-12-10T14:26Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Edited SOURCES.md (R1, R3, A18, receipt summary & review refs), ARCHIVE_PROVENANCE.md (CODE_03A off-screen 206 cm vs 182.9 cm spec), and status.json (synced for J5362/J5366/J5367 without lock); added V06_SOURCE_CORRECTION_J5366.md and evidence_J5366/source_correction_receipt.json; verified NARRATION_v06.txt and SCRIPT.md hashes byte-identical"
         }
       ],
-      "remaining_action": "Edit active records (SOURCES.md, ARCHIVE_PROVENANCE.md, status.json) and write J5366 correction receipt",
+      "remaining_action": "Commit corrections, verify hashes, active occurrences, privacy and complete main-relative diff",
       "kind": "facts",
       "plain": "Correct the Yamato shell dimensions and source links",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-10T14:23Z",
+        "at": "2026-12-10T14:26Z",
         "by": "gemini",
         "plan": [
           "Inspect review head and defects",
@@ -498434,7 +498439,7 @@
           "Verify hashes, refs, and privacy",
           "Push branch, open PR, and report"
         ],
-        "note": "Directly fetched NavWeaps Type 94 (HTTP 200: APC Type 1 = 81.0 in / 206 cm vs Type 91 = 76.9 in / 195.35 cm; footnote 2a"
+        "note": "Edited SOURCES.md (R1, R3, A18, receipt summary & review refs), ARCHIVE_PROVENANCE.md (CODE_03A off-screen 206 cm vs 182"
       },
       "taskKeys": [
         "WW2:022"
