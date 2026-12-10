@@ -631,6 +631,125 @@ class TenMinuteChecksGuard(unittest.TestCase):
         self.assertEqual(health["checksAlertedFor"], "")
 
 
+class WorktreeLocks(unittest.TestCase):
+    """J5293: a killed git in a board worktree must not wedge every later run (J5290)."""
+
+    def setUp(self):
+        import subprocess
+        self.sp = subprocess
+        self.tmp = Path(tempfile.mkdtemp())
+        self.addCleanup(__import__("shutil").rmtree, self.tmp, True)
+        run = lambda *a, cwd=None: subprocess.run(["git", *a], cwd=cwd, check=True, capture_output=True)
+        seed = self.tmp / "seed"
+        run("init", "-q", "-b", "main", str(seed))
+        (seed / "scripts").mkdir()
+        (seed / "scripts" / "a.py").write_text("x\n")
+        (seed / "other.txt").write_text("y\n")
+        run("-c", "user.name=t", "-c", "user.email=t@t", "add", ".", cwd=seed)
+        run("-c", "user.name=t", "-c", "user.email=t@t", "commit", "-qm", "seed", cwd=seed)
+        self.repo = self.tmp / "repo"
+        run("clone", "-q", str(seed), str(self.repo))
+        self.path = self.tmp / "wt" / "owb"
+        patcher = unittest.mock.patch.object(bp, "STATE", self.tmp / "state")
+        patcher.start()
+        self.addCleanup(patcher.stop)
+        bp.worktree(self.repo, self.path, ["/scripts/"])
+        self.gitdir = bp.private_gitdir(self.repo, self.path)
+
+    def lock(self, f: Path, age: float = 3600) -> Path:
+        f.parent.mkdir(parents=True, exist_ok=True)
+        f.write_text("")
+        t = __import__("time").time() - age
+        os.utime(f, (t, t))
+        return f
+
+    def test_private_gitdir_is_inside_repo_worktrees(self):
+        self.assertEqual(self.gitdir, (self.repo / ".git" / "worktrees" / "owb").resolve())
+        self.assertTrue((self.path / "scripts" / "a.py").exists())
+        self.assertFalse((self.path / "other.txt").exists())
+
+    def test_stale_index_and_sparse_locks_are_cleared_and_refresh_recovers(self):
+        idx = self.lock(self.gitdir / "index.lock")
+        sp = self.lock(self.gitdir / "info" / "sparse-checkout.lock")
+        bp.worktree(self.repo, self.path, ["/scripts/", "/other.txt"])  # would exit 128 with the locks in place
+        self.assertFalse(idx.exists())
+        self.assertFalse(sp.exists())
+        self.assertTrue((self.path / "other.txt").exists())
+        logged = (self.tmp / "state" / "publish.log").read_text()
+        self.assertIn(f"removed stale lock {idx}", logged)
+        self.assertIn(f"removed stale lock {sp}", logged)
+
+    def test_main_repo_locks_are_never_touched(self):
+        main_lock = self.lock(self.repo / ".git" / "index.lock")
+        bp.worktree(self.repo, self.path, ["/scripts/"])
+        self.assertTrue(main_lock.exists())
+        # a worktree whose .git points at the main repo (or anywhere outside .git/worktrees/) is refused outright
+        fake = self.tmp / "wt" / "fake"
+        fake.mkdir(parents=True)
+        (fake / ".git").write_text(f"gitdir: {self.repo / '.git'}\n")
+        self.assertIsNone(bp.private_gitdir(self.repo, fake))
+        self.assertEqual(bp.clear_stale_locks(self.repo, fake, min_age=0, live=lambda *a: []), [])
+        self.assertTrue(main_lock.exists())
+
+    def test_lock_with_a_live_git_process_is_kept(self):
+        idx = self.lock(self.gitdir / "index.lock")
+        kept = bp.clear_stale_locks(self.repo, self.path, min_age=0, live=lambda *a: [f"4242 git -C {self.path} status"])
+        self.assertEqual(kept, [])
+        self.assertTrue(idx.exists())
+        self.assertIn("stale lock kept", (self.tmp / "state" / "publish.log").read_text())
+
+    def test_live_git_sees_a_running_git_in_the_worktree(self):
+        p = self.sp.Popen(["git", "-C", str(self.path), "cat-file", "--batch"], stdin=self.sp.PIPE,
+                          stdout=self.sp.DEVNULL)
+        try:
+            self.assertTrue(bp.live_git(self.path))
+        finally:
+            p.stdin.close()
+            p.wait()
+        self.assertEqual(bp.live_git(self.path), [])
+
+    def test_a_fresh_lock_waits_for_the_safety_threshold(self):
+        idx = self.lock(self.gitdir / "index.lock", age=1)
+        self.assertEqual(bp.clear_stale_locks(self.repo, self.path, live=lambda *a: []), [])
+        self.assertTrue(idx.exists())
+
+    def test_timeout_clears_the_locks_it_left(self):
+        real = bp.git
+
+        def slow(repo, *args, **kw):
+            if args[:1] == ("checkout",):
+                self.lock(self.gitdir / "index.lock", age=0)
+                raise self.sp.TimeoutExpired(["git", *args], 120)
+            return real(repo, *args, **kw)
+        with unittest.mock.patch.object(bp, "git", slow):
+            with self.assertRaises(self.sp.TimeoutExpired):
+                bp.worktree(self.repo, self.path, ["/scripts/"])
+        self.assertFalse((self.gitdir / "index.lock").exists())
+
+    def test_sparse_set_runs_only_when_the_patterns_change(self):
+        real, calls = bp.git, []
+
+        def spy(repo, *args, **kw):
+            calls.append(args[0])
+            return real(repo, *args, **kw)
+        with unittest.mock.patch.object(bp, "git", spy):
+            self.assertTrue(bp.sparse_current(self.repo, self.path, ["/scripts/"]))
+            bp.worktree(self.repo, self.path, ["/scripts/"])
+            self.assertNotIn("sparse-checkout", calls)
+            bp.worktree(self.repo, self.path, ["/scripts/", "/other.txt"])
+            self.assertIn("sparse-checkout", calls)
+        self.assertTrue((self.path / "other.txt").exists())
+        self.assertTrue(bp.sparse_current(self.repo, self.path, ["/scripts/", "/other.txt"]))
+
+    def test_git_env_adds_homebrew_once(self):
+        brew = self.tmp / "brew"
+        brew.mkdir()
+        env = bp.git_env({"PATH": "/usr/bin:/bin"}, brew)
+        self.assertEqual(env["PATH"], f"/usr/bin:/bin:{brew}")
+        self.assertEqual(bp.git_env(env, brew)["PATH"], env["PATH"])
+        self.assertEqual(bp.git_env({"PATH": "/usr/bin"}, self.tmp / "missing")["PATH"], "/usr/bin")
+
+
 if __name__ == "__main__":
     unittest.main()
 

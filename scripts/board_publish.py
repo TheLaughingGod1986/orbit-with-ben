@@ -52,6 +52,7 @@ import re
 import pathlib
 import subprocess
 import sys
+import time
 import urllib.request
 from zoneinfo import ZoneInfo
 
@@ -139,9 +140,22 @@ def log(msg: str) -> None:
         pass
 
 
+HOMEBREW_BIN = pathlib.Path("/opt/homebrew/bin")
+
+
+def git_env(base: dict | None = None, brew: pathlib.Path = HOMEBREW_BIN) -> dict:
+    """The caller's environment with Homebrew's bin on PATH (when it exists), so the repos' git-lfs post-checkout hook
+    finds git-lfs instead of logging a warning on every board refresh (J5293). Hooks and git config stay untouched."""
+    env = dict(os.environ if base is None else base)
+    parts = [p for p in env.get("PATH", "").split(os.pathsep) if p]
+    if brew.is_dir() and str(brew) not in parts:
+        env["PATH"] = os.pathsep.join([*parts, str(brew)])
+    return env
+
+
 def git(repo: pathlib.Path, *args: str, inp: str | None = None, timeout: int = 120) -> str:
     return subprocess.run(["git", "-C", str(repo), *args], input=inp, capture_output=True, text=True,
-                          timeout=timeout, check=True).stdout.strip()
+                          timeout=timeout, check=True, env=git_env()).stdout.strip()
 
 
 def digest(obj) -> str:
@@ -324,15 +338,114 @@ def stable(section: str, doc: dict) -> dict:
     return d
 
 
+# Lock files git leaves in a board worktree's private gitdir when it is killed mid-command (J5290: a timed-out
+# `sparse-checkout set` left index.lock + info/sparse-checkout.lock and every run failed with exit 128 for ~3 hours).
+WORKTREE_LOCKS = ("index.lock", "info/sparse-checkout.lock", "HEAD.lock")
+STALE_LOCK_SEC = 60     # before a refresh, a lock younger than this is left alone (publish.lock already serialises us)
+
+
+def private_gitdir(repo: pathlib.Path, path: pathlib.Path) -> pathlib.Path | None:
+    """The worktree's own gitdir (from `<path>/.git`: `gitdir: ...`), only if it sits directly inside
+    `<repo>/.git/worktrees/`. Anything else (the main repo's .git, another layout, a missing file) gives None."""
+    try:
+        line = (path / ".git").read_text().strip()
+    except OSError:
+        return None
+    if not line.startswith("gitdir:"):
+        return None
+    gitdir = pathlib.Path(line[len("gitdir:"):].strip())
+    if not gitdir.is_absolute():
+        gitdir = path / gitdir
+    try:
+        gitdir = gitdir.resolve()
+        worktrees = (repo / ".git" / "worktrees").resolve()
+    except OSError:
+        return None
+    if gitdir.parent != worktrees or not gitdir.is_dir():
+        return None
+    return gitdir
+
+
+def live_git(*needles: pathlib.Path) -> list[str]:
+    """Running git commands that name this worktree or its gitdir (`ps`); on any ps failure, assume one is live."""
+    try:
+        out = subprocess.run(["ps", "-axww", "-o", "pid=,command="], capture_output=True, text=True,
+                             timeout=10, check=True).stdout
+    except (OSError, subprocess.SubprocessError):
+        return ["ps unavailable"]
+    keys = [str(n) for n in needles if n]
+    hits = []
+    for row in out.splitlines():
+        pid, _, cmd = row.strip().partition(" ")
+        if pid == str(os.getpid()) or "git" not in cmd:
+            continue
+        if any(k in cmd for k in keys):
+            hits.append(row.strip())
+    return hits
+
+
+def clear_stale_locks(repo: pathlib.Path, path: pathlib.Path, min_age: float = STALE_LOCK_SEC,
+                      live=live_git) -> list[pathlib.Path]:
+    """Remove orphaned git locks in this board worktree's private gitdir only (never the main repo's .git or another
+    worktree's). Called while holding publish.lock, so no other board run can own them; a lock is still kept if it is
+    younger than min_age or a live git process names the worktree. Every removal is logged to publish.log."""
+    gitdir = private_gitdir(repo, path)
+    if gitdir is None:
+        return []
+    locks = [gitdir / name for name in WORKTREE_LOCKS if (gitdir / name).is_file()]
+    if not locks:
+        return []
+    t = time.time()
+    old = [f for f in locks if t - f.stat().st_mtime >= min_age]
+    if not old:
+        return []
+    busy = live(path, path.resolve(), gitdir)
+    if busy:
+        log(f"stale lock kept, git still running for {path}: {busy[0][:200]}")
+        return []
+    removed = []
+    for f in old:
+        try:
+            f.unlink()
+        except OSError as e:
+            log(f"stale lock not removed {f}: {e!r}")
+            continue
+        removed.append(f)
+        log(f"removed stale lock {f}")
+    return removed
+
+
+def sparse_current(repo: pathlib.Path, path: pathlib.Path, sparse: list[str]) -> bool:
+    """True when the worktree's info/sparse-checkout already lists exactly these patterns, in order."""
+    gitdir = private_gitdir(repo, path)
+    if gitdir is None:
+        return False
+    try:
+        have = [ln.strip() for ln in (gitdir / "info" / "sparse-checkout").read_text().splitlines() if ln.strip()]
+    except OSError:
+        return False
+    return have == list(sparse)
+
+
 def worktree(repo: pathlib.Path, path: pathlib.Path, sparse: list[str]) -> None:
     """A sparse, detached worktree of origin/main, refreshed each run. Read-only use; never committed from."""
     git(repo, "fetch", "-q", "origin", "main")
-    if not (path / ".git").exists():
-        path.parent.mkdir(parents=True, exist_ok=True)
-        git(repo, "worktree", "prune")
-        git(repo, "worktree", "add", "-q", "--detach", "--no-checkout", str(path), "origin/main")
-    git(path, "sparse-checkout", "set", "--no-cone", *sparse)  # every run, so a new pattern reaches old worktrees
-    git(path, "checkout", "-q", "-f", "--detach", "origin/main")
+    try:
+        if not (path / ".git").exists():
+            path.parent.mkdir(parents=True, exist_ok=True)
+            git(repo, "worktree", "prune")
+            git(repo, "worktree", "add", "-q", "--detach", "--no-checkout", str(path), "origin/main")
+            fresh = True
+        else:
+            clear_stale_locks(repo, path)
+            fresh = False
+        # Only when new or the pattern list changed, so a new pattern still reaches old worktrees at once.
+        if fresh or not sparse_current(repo, path, sparse):
+            git(path, "sparse-checkout", "set", "--no-cone", *sparse)
+        git(path, "checkout", "-q", "-f", "--detach", "origin/main")
+    except subprocess.TimeoutExpired:
+        clear_stale_locks(repo, path, min_age=0)  # the killed git cannot finish; next run starts clean
+        raise
 
 
 def chief_args() -> list[str]:
