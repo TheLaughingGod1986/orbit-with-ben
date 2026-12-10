@@ -493236,9 +493236,14 @@
           "at": "2026-12-10T09:06Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: Condition superseded: J4674 deleted Buffer draft 6b107d4506e10dd98ff77e63 on 4 Dec and sent the clip through the Meta Reels API (meta:2961724417539439, is_ai_generated true); main ledger records it. J4536 local commits b54daa659c/495196f are stale."
+        },
+        {
+          "at": "2026-12-10T09:06Z",
+          "by": "claudecode",
+          "what": "step 3 of 3 done: wait --recheck J5310 accepted on J4536 (commit 8c8be8e3b5), check_at 16:00Z"
         }
       ],
-      "remaining_action": "Record the superseded hold on J4536 and report to the Chief",
+      "remaining_action": "Finish and report",
       "kind": "review",
       "recheck_of": "J4536",
       "due": "2026-12-03T17:00:00+00:00",
@@ -493252,7 +493257,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
         "at": "2026-12-10T09:06Z",
         "by": "claudecode",
@@ -493261,7 +493266,7 @@
           "Read-only Buffer draft + schema check",
           "Record hold and report"
         ],
-        "note": "Condition superseded: J4674 deleted Buffer draft 6b107d4506e10dd98ff77e63 on 4 Dec and sent the clip through the Meta Re"
+        "note": "wait --recheck J5310 accepted on J4536 (commit 8c8be8e3b5), check_at 16:00Z"
       }
     },
     {
