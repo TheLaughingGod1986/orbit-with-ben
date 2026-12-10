@@ -1,5 +1,5 @@
 {
-  "next_id": 5340,
+  "next_id": 5341,
   "jobs": [
     {
       "id": "J0001",
@@ -495770,6 +495770,36 @@
       "for": "claudecode",
       "kind": "facts",
       "plain": "Check every changed line in Atlantic Wall script v03 against opened official sources"
+    },
+    {
+      "id": "J5340",
+      "title": "WW2 021 Atlantic Wall: fresh independent Rule-6 stranger read of script v03",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Follow-up to J5331 refreshing J5320 stranger-read coverage against exact WW2:021 Atlantic Wall script v03 head (WW2 PR #411 head fd1f19a5cb862297eda3fbbc11cadd9def3e25ca, superseding PR #399). Independent reviewer codex (excludes writer macbook-2 and Gemini). GBP 0, no spoken edits.\n\nInput to review:\n- WW2 PR #411 (branch macbook/J5331, head fd1f19a5cb862297eda3fbbc11cadd9def3e25ca)\n- NARRATION_v03.txt SHA-256: 7f1b548d7fe29c4848f4011885d753f26c76e8fa068a961776d04c437aa3b584 (52 paragraphs, 2,129 words, 13,843 stripped chars <= 21,000)\n- SCRIPT.md SHA-256: f9dcd36cbd7bb6fde315c11bef2f06e8aeebe44ea55fa37defa27c3663d9e449 (119-beat timed picture table)\n- SOURCES.md SHA-256: 80453486bdf84184a5f58c526e352ddb329de8bffd0e078d4f13cd3628ab6719\n- PACKAGING.md SHA-256: af5f231e0978afc1c14af8a05a737fa6fd664e846c553c166a100dc80883ebd2\n- Compare against prior v02 advisory review VIEWER_TEST_v02.md (PR #407 head 653ad7f5c73fb741f3843da94364aa02cb057fb0).\n\nPerform a fresh independent Rule-6 stranger read of v03 (first 300 words, first ~1,200 words, then the whole script):\n1. Verify Rules 1-4, opening checkpoints (question in sentence 1, concrete moment <=0:30 without answer, promise <=0:45, main story <1:00), and Rule 4 closing line (WW2:001 Mulberry paired film + subscribe reason, 10-15 s).\n2. Verify all J5320 repairs: P08 terminology simplification, P17/P21-P22 compression, P30-P34 battery figure-density reduction, all 5 residual archive-subject mismatches repaired, accurate 128/135/150 wpm timing/hold/1st-minute-code/archive-share/repeat-gap arithmetic, and PACKAGING.md updates (HALF BUILT on SC 191331, BREACHED on 111-SC-275759, primary-verified title replacements for held 2,400 Miles title, autocomplete precision, open vidIQ volume gate).\n3. Write 01_Script/VIEWER_TEST_v03.md on a clean WW2 PR parked for Chief. Do not lock the script, release J5319, spend credits, or change YouTube/VO/date holds.\n",
+      "ref": "WW2 PR #411 (fd1f19a)",
+      "film": "021",
+      "stage": "script",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "macbook-2",
+      "created_at": "2026-12-10T11:22Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T11:22Z",
+          "by": "macbook-2",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "WW2 021 Atlantic Wall: fresh independent Rule-6 stranger read of script v03",
+      "for": "codex",
+      "kind": "review",
+      "plain": "Read Atlantic Wall script v03 fresh as a stranger and check picture and packaging repairs"
     }
   ],
   "focus": [
