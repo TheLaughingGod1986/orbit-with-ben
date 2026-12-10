@@ -105,6 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5332 | mini | open | – | – | review · Verify condition for J5319 |  |
 | J5333 | mini | claimed | claudecode | 2026-12-10T12:55Z | 022 script · script · WW2 022 Yamato: bounded v04 repair after J5317 ruling |  |
 | J5334 | mini | open (after J5333) | – | – | 022 script · review · WW2 022 Yamato: independent v04 recheck and lock recommendation |  |
+| J5335 | mini | open | – | – | review · Verify condition for J5317 |  |
 
 Recently finished:
 
