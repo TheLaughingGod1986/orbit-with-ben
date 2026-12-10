@@ -492497,13 +492497,13 @@
       "stage": "script",
       "after": "J5286",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-10T11:29Z",
-      "eta": "2026-12-10T13:29Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-09T23:31Z",
-      "result": "parked for Chief: WW2:020 script v02 delivered in ww2 PR #404 (https://github.com/TheLaughingGod1986/ww2-channel/pull/404, commit 1886fd5062b2b226d7bc8c8b63154b8ad195a707, CI green, pr_checks clean). Preserves SCRIPT_v01.md; 2,395 words / 15,180 chars (<=21,000, 1:1 parity); timed picture plan 80.3% archive, max hold 11.6s@135 / 10.4s@150, 0s opening-minute diagrams, min same-ID reuse gap 68.4s@135 / 61.6s@150; fixes all J5289 conflicts/flags, #25/#26/#32/#50 provenance, 13 live URLs in SOURCES.md v02, J5286/CHIEF_RULING_J5286 repairs, Rule 2/4. Queued dependent non-writer follow-up checks J5328 (CLAIMS_CHECK_v02.md, for claudecode, --after J5292) and J5329 (VIEWER_TEST_v02.md, for codex, --after J5292). Chief review/merge of PR #404 and close of J5292 unblocks J5328 & J5329. GBP 0, no VO.",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j5292-chief-review codex/j5292-chief-review",
       "history": [
         {
           "at": "2026-12-09T23:31Z",
@@ -492569,6 +492569,11 @@
           "at": "2026-12-10T11:29Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T11:29Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/j5292-chief-review codex/j5292-chief-review"
         }
       ],
       "remaining_action": "Parked for Chief review and merge of ww2 PR #404, which unblocks J5328 and J5329",
@@ -492600,7 +492605,12 @@
       "taskKeys": [
         "WW2:020"
       ],
-      "for": "codex"
+      "for": "codex",
+      "hold": {
+        "type": "dependency",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j5292-chief-review codex/j5292-chief-review",
+        "check_at": "2026-12-10T17:29:48+00:00"
+      }
     },
     {
       "id": "J5293",
