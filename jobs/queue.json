@@ -462505,6 +462505,11 @@
           "at": "2026-12-10T15:05Z",
           "by": "relay",
           "what": "condition verification queued: J5373"
+        },
+        {
+          "at": "2026-12-10T15:06Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-14T15:00:00Z"
         }
       ],
       "remaining_action": "Package and upload WW2 011 long v02c (P-51 Mustang: Why It Needed a British Engine) Private, Sat 12 Dec 17:00 London",
@@ -462512,10 +462517,11 @@
       "kind": "studio",
       "hold": {
         "type": "input",
-        "condition": "Mustang v02e (J5051) built and rechecked KEEP (J5052), Chief PASS, AND the Thu 10 Dec 14:41 re-check scores it 6/6 again (re-scored 4/6 on 7 Dec: 'p-51 mustang' competition 66). Target moved to Sat 19 Dec 17:00 London (Mosquito, 6/6 and ready, takes Sat 12). If it is still under 6/6, it stays held (Private, unscheduled).",
-        "check_at": "2026-12-10T16:05:05+00:00",
-        "release": "manual",
-        "recheck_task": "J5373"
+        "condition": "NOT MET (J5373, 10 Dec 15:1xZ). Parts 1-2 MET: v02e built (J5051, NAS sha 300a6ada...) and J5052 3/3 KEEP; ww2 PRs #365 + #366 merged 7 Dec 19:45Z. Part 3 NOT MET: the Thu 10 Dec re-check (commit 4f206c6b38) scored 'p-51 mustang' 4/6 again (109,082/mo, competition 66) with a red lane (TJ3 History 321k long 9 Dec); scorecard.py now shows WW2:011 2/6 with busy 9.6+big. scores.json air set to null, plan.json no longer holds Sat 19 Dec. Stays held: Private, unscheduled, no upload. Re-check after the Monday 14 Dec re-score; publish only at 6/6 (Rule 6) and with a fresh slot from the Chief.",
+        "check_at": "2026-12-14T15:00:00Z",
+        "last_recheck": "J5373",
+        "checked_at": "2026-12-10T15:06:27+00:00",
+        "checked_by": "claudecode"
       },
       "approved_from": {
         "what": "Watch at least the first three minutes on your phone; your watch is the sound and motion check. If you OK it and its checks pass, it can go out Sat 12 or Tue 15 Dec (first ready, first out). Exact v02c SHA-256 6bf23d74d6d4b78404092f07fb296e0750b6676d8788eeab4fa2a90b65f9361b",
