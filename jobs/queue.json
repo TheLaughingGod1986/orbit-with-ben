@@ -493342,13 +493342,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-10T09:07Z",
-      "eta": "2026-12-10T11:07Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-10T09:03Z",
-      "result": "",
+      "result": "Mini shared HOS checkout activated on fresh git 09:10Z (head 170afffd, only new root, 0/3722 old mapped commits); old .git, worktrees, 28 stashes, untracked media preserved privately with matching checksums; stricter new-root pre-push guard proven (new main allowed, old refused); check_all 10/10 PASS 09:11:38Z; HOS desk + Cursor HOS worker stopped 09:09 and restarted 09:12; mini_repair has PR1845. Receipts ~/_desk/J3532/J5311/J5311_RECEIPT_{PUBLIC,PRIVATE}.json for J5305; no hold lifted.",
       "history": [
         {
           "at": "2026-12-10T09:03Z",
@@ -493369,6 +493369,11 @@
           "at": "2026-12-10T09:09Z",
           "by": "claudecode",
           "what": "step 2 of 6 done: 09:09Z: com.hos.desk (hos_desk inbox --watch --run) and com.cursor.mac-mini-hos-worker booted out; no HOS writer process left (both idle at stop). OWB/WW2 workers and J3532-guard untouched."
+        },
+        {
+          "at": "2026-12-10T09:13Z",
+          "by": "claudecode",
+          "what": "done: Mini shared HOS checkout activated on fresh git 09:10Z (head 170afffd, only new root, 0/3722 old mapped commits); old .git, worktrees, 28 stashes, untracked media preserved privately with matching checksums; stricter new-root pre-push guard proven (new main allowed, old refused); check_all 10/10 PASS 09:11:38Z; HOS desk + Cursor HOS worker stopped 09:09 and restarted 09:12; mini_repair has PR1845. Receipts ~/_desk/J3532/J5311/J5311_RECEIPT_{PUBLIC,PRIVATE}.json for J5305; no hold lifted."
         }
       ],
       "remaining_action": "Preserve old git + local work, then swap in fresh git",
