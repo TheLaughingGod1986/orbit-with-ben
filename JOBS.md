@@ -105,7 +105,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5385 | any | blocked | codex | – | 021 sources · for codex · review · `gpt-6-astra` · WW2 021: independently verify J5378 corrections on final v06 | J5378 Chief FIX; J5384 corrections |
 | J5389 | mini | blocked | gemini | – | review · Verify condition for J5339 |  |
 | J5391 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5385 via Claude Code after privacy review (dd7cc6c029) |  |
-| J5392 | mini | claimed | claudecode | 2026-12-10T20:02Z | review · Verify condition for J4101 |  |
 | J5393 | mini | open | – | – | review · Verify condition for J4861 |  |
 | J5394 | mini | open | – | – | review · Verify condition for J5066 |  |
 | J5395 | mini | open | – | – | review · Verify condition for J5364 |  |
@@ -115,6 +114,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 Recently finished:
 
+- J5392 done: Verify condition for J4101 (done)
 - J5390 done: Verify condition for J5385 (J5385 condition PART MET: codex/j5385-chief-ruling at dd7cc6c029 already pushed, OWB PR #1864 open (J5391), records-only (jobs/reviews/J5385), unmerged. Recorded wait J5385 --type input --recheck J5390, next check 2026-12-10T20:00Z. UNMET: elected Chief merge of #1864, then done J5385 and queue FOLLOWUP_BRIEF.)
 - J5388 done: WW2 021: apply neutral Cherbourg label and verify the record-only delta (done)
 - J5387 done: First-day check at 6 h: "How Many Geminids Can You See on December 13?" (8A81QH9kNAA) ("How Many Geminids Can You See on December 13?" (8A81QH9kNAA) · Orbit With Ben · Short · went live Thu 10 Dec 11:30 London
@@ -134,4 +134,3 @@ Do now
 - J5381 done: Verify condition for J5296 (done)
 - J5379 done: Verify condition for J5288 (done)
 - J5377 done: Verify condition for J3532 (done)
-- J5376 done: Verify condition for J5305 (done)
