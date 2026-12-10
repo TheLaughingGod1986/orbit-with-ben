@@ -103,6 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5380 | mini | blocked | claudecode | – | review · Field Order History: did Mosquito and Stuka kickstart growth? If not, strategy review for Ben |  |
 | J5383 | mini | blocked | codex | – | for codex · assembly · Publish J5364 via Claude Code after privacy review (60f1626192) |  |
 | J5385 | any | claimed | codex | 2026-12-10T19:25Z | 021 sources · for codex · review · `gpt-6-astra` · WW2 021: independently verify J5378 corrections on final v06 | J5378 Chief FIX; J5384 corrections |
+| J5387 | mini | open | – | – | studio · First-day check at 6 h: "How Many Geminids Can You See on December 13?" (8A81QH9kNAA) |  |
 
 Recently finished:
 
