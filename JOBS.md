@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5311 | mini | claimed | claudecode | 2026-12-10T11:07Z | for claudecode · assembly · J5305 continuation: activate and isolate the fresh Mini HOS checkout | J5305 |
 | J5312 | macbook | claimed | macbook-2 | 2026-12-10T11:08Z | assembly · J5305 continuation: refresh both MacBook HOS writer slots | J5305 |
 | J5313 | cloud | open | – | – | assembly · J5305 continuation: verify fresh cloud HOS writer sessions | J5305 |
-| J5314 | mini | open | – | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
+| J5314 | mini | claimed | gemini | 2026-12-10T11:12Z | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 
 Recently finished:
 
