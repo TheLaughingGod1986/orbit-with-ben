@@ -500570,9 +500570,14 @@
           "at": "2026-12-10T23:43Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T23:46Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Fresh GitHub read confirms PR1863 MERGED at 2026-12-10T17:06:13Z, reviewed head 60f162619224efb4ddf414ec317d8a36ea5e2a7b, merge 9b223b163cb2b809ff9bc783b636cde7e3dc3205; git confirms head is ancestor of origin/main. J5364 remains blocked."
         }
       ],
-      "remaining_action": "Retry the approved review-record merge after GitHub recovers and verify it completed",
+      "remaining_action": "Record the verified publication and close this job",
       "for": "codex",
       "kind": "assembly",
       "publish_key": "owb@60f1626192",
@@ -500588,12 +500593,16 @@
         "WW2:021"
       ],
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-10T23:43Z",
+        "at": "2026-12-10T23:46Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check publication",
+          "Verify merged commit",
+          "Close publication job"
+        ],
+        "note": "Fresh GitHub read confirms PR1863 MERGED at 2026-12-10T17:06:13Z, reviewed head 60f162619224efb4ddf414ec317d8a36ea5e2a7b"
       }
     },
     {
