@@ -497912,18 +497912,28 @@
           "at": "2026-12-10T13:38Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T13:42Z",
+          "by": "macbook-2",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "Repair the remaining text, diagram and metadata issues",
+      "remaining_action": "Inspect J5350 review files and v05 Yamato assets at cffc6e2",
       "kind": "script",
       "plain": "Fix the remaining crowded figures and unsupported claim in the Yamato story",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-10T13:38Z",
+        "step": 1,
+        "of": 5,
+        "at": "2026-12-10T13:42Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J5350 review & v05 files",
+          "Apply bounded v06 script & cue repairs",
+          "Sync sources, provenance, packaging & status",
+          "Recompute metrics, hashes & run checks",
+          "Push PR, restore main & post report"
+        ]
       }
     },
     {
