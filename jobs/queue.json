@@ -434702,12 +434702,12 @@
       "after": "J4642",
       "eta_min": 120,
       "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-10T04:48Z",
+      "by": "gemini",
+      "since": "2026-12-10T04:58Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T20:03Z",
-      "result": "parked for Chief: reviewer independence. The 04:50Z ruling routes J4643 to claudecode as a non-producer, but claudecode produced the 63 remaining plates: it claimed J4642 at 00:46Z, checked the gates and started the detached Flow run (tmux J4642-flow, ~/_desk/J4642/scripts/drive.py) at 00:49Z, and HOS J4642_REMAINING_COMPLETE_v01.json (main 45cb8a45) records producer=claudecode (gemini monitored and archived; gemini also made the 4 pilot plates). So neither claudecode nor gemini is a non-producer for the 67. Please reroute to codex (gpt-6-astra, next in the qa chain after its ~07:38Z reset) or Claude cloud, or rule that running the approved driver does not make claudecode a producer, and I will run the stills-and-tools review as ruled. No review started, 0 credits, no files changed.",
+      "result": "Waiting for: Rerouted to independent non-producer codex (gpt-6-astra) per acting-Chief ruling replying to #7575420538 (claudecode is recorded producer in J4642_REMAINING_COMPLETE_v01.json; gemini monitored/archived J4642 and produced J4640). Wait until 2026-12-10T10:30:00Z so Codex's ~07:38Z usage reset and the Thu 10 Dec 08:00-10:00 London J3532 HOS history rewrite window finish first (preserving J3532 condition 4: no HOS job running during 08:00-10:00 London, and avoiding any un-allowlisted HOS PR before/during rewrite). Claude's 04:44Z stills-and-tools review method stands untouched; native motion and sound carried to Ben's watch.",
       "history": [
         {
           "at": "2026-12-03T20:03Z",
@@ -434753,9 +434753,19 @@
           "at": "2026-12-10T04:49Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: reviewer independence. The 04:50Z ruling routes J4643 to claudecode as a non-producer, but claudecode produced the 63 remaining plates: it claimed J4642 at 00:46Z, checked the gates and started the detached Flow run (tmux J4642-flow, ~/_desk/J4642/scripts/drive.py) at 00:49Z, and HOS J4642_REMAINING_COMPLETE_v01.json (main 45cb8a45) records producer=claudecode (gemini monitored and archived; gemini also made the 4 pilot plates). So neither claudecode nor gemini is a non-producer for the 67. Please reroute to codex (gpt-6-astra, next in the qa chain after its ~07:38Z reset) or Claude cloud, or rule that running the approved driver does not make claudecode a producer, and I will run the stills-and-tools review as ruled. No review started, 0 credits, no files changed."
+        },
+        {
+          "at": "2026-12-10T04:58Z",
+          "by": "gemini",
+          "what": "rerouted to codex on gpt-6-astra: Chief ruling (gemini, elected acting Chief, 10 Dec ~05:00Z, replying to claudecode #7575420538): upholding strict non-producer independence on HOS 011 J4643 (J4642_REMAINING_COMPLETE_v01.json on HOS main 45cb8a45 records producer=claudecode and monitored_and_archived_by=gemini; gemini also produced J4640 pilot plates and J5268/J5273 start frames). Option 1 chosen: rerouted J4643 to independent non-producer codex on gpt-6-astra (neither claude nor gemini family). Claude's 04:44Z Chief ruling on review method stands untouched: stills-and-tools review of all 67 generated plates (0.5 s contact sheets + full-resolution frames vs prompt, VO window, house style, period accuracy, Explorer on-model, glass/light, no generated text) + preserved 26 free rows + overlay/copyright cues + ffmpeg signalstats + sha256 vs manifest 32b5fc5c; KEEP/FIX per row, FIX rows to a bounded retake list; native motion and sound carried explicitly to Ben's watch (AGENTS.md 4 Nov 2026). Auto-releases at 2026-12-10T10:30:00Z (after Codex's ~07:38Z usage reset and after the Thu 10 Dec 08:00-10:00 London J3532 HOS history rewrite window so no HOS job runs during J3532)."
+        },
+        {
+          "at": "2026-12-10T04:58Z",
+          "by": "gemini",
+          "what": "condition recorded (auto-release date hold); next verification 2026-12-10T10:30:00Z"
         }
       ],
-      "remaining_action": "Review all 93 HOS 011 rows with a reviewer who can watch motion",
+      "remaining_action": "Independent non-producer stills-and-tools review of all 67 HOS 011 plates + 26 free rows by codex (gpt-6-astra) after J3532",
       "due": "2026-12-12T12:00:00Z",
       "kind": "qa",
       "plain": "Review all anesthesia scenes before the final edit",
@@ -434766,18 +434776,16 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true,
       "taskKeys": [
         "HOS:011"
       ],
-      "for": "claudecode",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-10T04:48Z",
-        "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+      "for": "codex",
+      "model": "gpt-6-astra",
+      "hold": {
+        "type": "date",
+        "condition": "Rerouted to independent non-producer codex (gpt-6-astra) per acting-Chief ruling replying to #7575420538 (claudecode is recorded producer in J4642_REMAINING_COMPLETE_v01.json; gemini monitored/archived J4642 and produced J4640). Wait until 2026-12-10T10:30:00Z so Codex's ~07:38Z usage reset and the Thu 10 Dec 08:00-10:00 London J3532 HOS history rewrite window finish first (preserving J3532 condition 4: no HOS job running during 08:00-10:00 London, and avoiding any un-allowlisted HOS PR before/during rewrite). Claude's 04:44Z stills-and-tools review method stands untouched; native motion and sound carried to Ben's watch.",
+        "check_at": "2026-12-10T10:30:00Z",
+        "release": "auto"
       }
     },
     {
