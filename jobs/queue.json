@@ -498683,9 +498683,14 @@
           "at": "2026-12-10T18:23Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-10T20:00:00Z"
+        },
+        {
+          "at": "2026-12-10T18:30Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-10T20:00:00Z"
         }
       ],
-      "remaining_action": "Await bounded label-correction acceptance in J5399",
+      "remaining_action": "Reconcile accepted Atlantic Wall repair with the remaining packaging and production gates",
       "kind": "script",
       "plain": "Match three Atlantic Wall pictures to the narration and apply the finished fact check",
       "rerouted_from": {
@@ -498709,7 +498714,7 @@
       },
       "hold": {
         "type": "dependency",
-        "condition": "J5391 merged the J5385 ruling in OWB PR1864 as 2bc586f768. J5388 delivered neutral label correction in WW2 PR432; J5399 after J5388 owns exact-head writer acceptance and review-record PR431 merge. Keep script and packaging unlocked until that decision; all production, credit/date and Ben-watch gates unchanged.",
+        "condition": "J5399 accepted v06-r1 writer correction: WW2 PR432 merged d098fb6ba461104441f44785fbb0da5b4c415d28; qualified review PR431 merged 493126a4bd9383022e8986f8b98fb2781801968c. Label-review dependency satisfied; no rewrite or repeat research needed. Script and packaging remain unlocked: exact-query demand, true outlier baseline, title/thumbnail selection, 2400-mile, image/rights/render and credit/date/Ben-watch gates unchanged. Preserve 20:00Z verification to reconcile completed repair with remaining gates.",
         "check_at": "2026-12-10T20:00:00Z"
       }
     },
