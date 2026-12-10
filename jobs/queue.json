@@ -1,5 +1,5 @@
 {
-  "next_id": 5327,
+  "next_id": 5328,
   "jobs": [
     {
       "id": "J0001",
@@ -492205,6 +492205,11 @@
           "at": "2026-12-10T10:18Z",
           "by": "codex",
           "what": "Chief ruling FIX recorded in local commit b84a6e136e, jobs/reviews/J5288/REVIEW.md. Automatic approval review rejected publication; independent privacy-reviewed publication is required. Original remains held. J5322 and J5323 are the existing follow-ups; no lock or VO."
+        },
+        {
+          "at": "2026-12-10T10:19Z",
+          "by": "relay",
+          "what": "condition verification queued: J5327"
         }
       ],
       "remaining_action": "Publish the completed Chief ruling, then finish the independent checks before one consolidated Seabees revision",
@@ -492238,7 +492243,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Chief ruling FIX recorded locally at /Volumes/MiniWork/scratch/j5288-chief-review on codex/j5288-chief-review. Publication needs independent Claude Code privacy review following automatic push rejection. Existing J5322 and J5323 checks precede a consolidated revision; no script lock or VO.",
-        "check_at": "2026-12-11T10:20:00Z"
+        "check_at": "2026-12-10T11:19:28+00:00",
+        "recheck_task": "J5327"
       }
     },
     {
@@ -494652,6 +494658,37 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J5327",
+      "title": "Verify condition for J5288",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5288: Chief ruling FIX recorded locally at /Volumes/MiniWork/scratch/j5288-chief-review on codex/j5288-chief-review. Publication needs independent Claude Code privacy review following automatic push rejection. Existing J5322 and J5323 checks precede a consolidated revision; no script lock or VO.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5288 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-10T10:19Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T10:19Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Publish the completed Chief ruling, then finish the independent checks before one consolidated Seabees revision",
+      "kind": "review",
+      "recheck_of": "J5288",
+      "due": "2026-12-10T11:19:28+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
