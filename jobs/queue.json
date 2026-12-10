@@ -1,5 +1,5 @@
 {
-  "next_id": 5421,
+  "next_id": 5422,
   "jobs": [
     {
       "id": "J0001",
@@ -495853,6 +495853,11 @@
           "at": "2026-12-10T20:59Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/j5329-viewer-v02 codex/j5329-viewer-v02"
+        },
+        {
+          "at": "2026-12-10T20:59Z",
+          "by": "relay",
+          "what": "condition verification queued: J5421"
         }
       ],
       "remaining_action": "Publish the finished review through Claude Code, then send it for the final script decision",
@@ -495877,7 +495882,8 @@
       "hold": {
         "type": "dependency",
         "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j5329-viewer-v02 codex/j5329-viewer-v02",
-        "check_at": "2026-12-11T02:59:14+00:00"
+        "check_at": "2026-12-10T21:59:44+00:00",
+        "recheck_task": "J5421"
       }
     },
     {
@@ -503386,6 +503392,37 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J5421",
+      "title": "Verify condition for J5329",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5329: publish via Claude Code: /Volumes/MiniWork/scratch/j5329-viewer-v02 codex/j5329-viewer-v02. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5329 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-10T20:59Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T20:59Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Publish the finished review through Claude Code, then send it for the final script decision",
+      "kind": "review",
+      "recheck_of": "J5329",
+      "due": "2026-12-10T21:59:44+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
