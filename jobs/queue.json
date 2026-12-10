@@ -434504,10 +434504,10 @@
       "stage": "picture",
       "after": "J4641",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-10T00:46Z",
+      "eta": "2026-12-10T02:46Z",
       "created_by": "codex",
       "created_at": "2026-12-03T20:03Z",
       "result": "",
@@ -434566,6 +434566,11 @@
           "at": "2026-12-10T00:44Z",
           "by": "claude",
           "what": "reopened: All gates for phase=remaining are now on HOS main: pilot approval + waiver gate (#1016, 3e1473da), v05 runner approval phases [pilot, remaining] (#1022, 9b48355b), start-frame references for all 63 rows (58 via #1019, 5 replacements via #1021), Flow accounting unposted=0 (J5249). Generate the remaining 63 plates within the J4636 cap (828 Flow credits, subscription credit, floor zero), then hand to J4643 for the full picture review. Fallback stands: not at Ben's watch by Tue 15 Dec 18:00 London -> Thu 24 Dec."
+        },
+        {
+          "at": "2026-12-10T00:46Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Wait for J5267 (v05 remaining runner + J5262 pilot approval) and J5269 (63 remaining start frames references approval) merged on HOS origin/main, then reopen J4642",
@@ -434575,7 +434580,15 @@
       "taskKeys": [
         "HOS:011"
       ],
-      "escalated_at": "2026-12-09T20:50Z"
+      "escalated_at": "2026-12-09T20:50Z",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-10T00:46Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J4643",
