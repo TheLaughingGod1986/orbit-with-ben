@@ -108,7 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5405 | mini | open | – | – | review · Verify condition for J3583 |  |
 | J5406 | mini | open | – | – | review · Verify condition for J3584 |  |
 | J5407 | mini | open | – | – | review · Verify condition for J3585 |  |
-| J5408 | mini | open | – | – | review · Verify condition for J5305 |  |
+| J5408 | mini | claimed | claudecode | 2026-12-10T21:03Z | review · Verify condition for J5305 |  |
 | J5409 | mini | open | – | – | review · Verify condition for J5385 |  |
 
 Recently finished:
