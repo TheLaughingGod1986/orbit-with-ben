@@ -503440,9 +503440,14 @@
           "at": "2026-12-10T21:01Z",
           "by": "claudecode",
           "what": "step 0 of 2 done"
+        },
+        {
+          "at": "2026-12-10T21:01Z",
+          "by": "claudecode",
+          "what": "step 1 of 2 done: NOT MET at 21:01Z: ww2 origin has no codex/j5329-viewer-v02 branch, no PR; worktree holds unpushed 475ad18 (clean); publish job J5422 still open"
         }
       ],
-      "remaining_action": "Check whether J5329's review branch has been published",
+      "remaining_action": "Record that J5329 is still waiting on publish job J5422",
       "kind": "review",
       "recheck_of": "J5329",
       "due": "2026-12-10T21:59:44+00:00",
@@ -503456,14 +503461,15 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 2,
         "at": "2026-12-10T21:01Z",
         "by": "claudecode",
         "plan": [
           "Check publish condition",
           "Record recheck"
-        ]
+        ],
+        "note": "NOT MET at 21:01Z: ww2 origin has no codex/j5329-viewer-v02 branch, no PR; worktree holds unpushed 475ad18 (clean); publ"
       },
       "taskKeys": [
         "WW2:020"
