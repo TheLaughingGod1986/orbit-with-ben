@@ -492501,9 +492501,14 @@
           "at": "2026-12-10T10:20Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T10:20Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J5292; starting review of WW2:020 files"
         }
       ],
-      "remaining_action": "Rewrite Bletchley Park using the accepted reader and claims repairs, then queue independent checks before script lock",
+      "remaining_action": "Reading v01 script, claims check, J5286 stranger read, Chief ruling, packaging and scores",
       "due": "2026-12-13T12:00:00Z",
       "kind": "script",
       "plain": "Rewriting the Bletchley Park script to fix the fact-check flags and stranger-read notes",
@@ -492517,12 +492522,21 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-10T10:20Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read v01 script, rulings and provenance",
+          "Verify live source URLs and IWM replacements",
+          "Write SCRIPT.md v02 and NARRATION_v02.txt",
+          "Update SOURCES, ARCHIVE_PROVENANCE, PACKAGING and status",
+          "Verify checks, open ww2 PR and report"
+        ],
+        "note": "Claimed J5292; starting review of WW2:020 files"
+      },
+      "taskKeys": [
+        "WW2:020"
+      ]
     },
     {
       "id": "J5293",
