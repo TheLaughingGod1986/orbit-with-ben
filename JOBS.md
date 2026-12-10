@@ -91,7 +91,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5314 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5324 | mini | blocked | gemini | – | 019 vo · qa · WW2 019 P-38: direct audio_input listening review of locked v04b narration (p38_vo_v01) | J5315; ww2-channel PR #396; p38_vo_v01.wav 337f500d |
 | J5328 | mini | blocked | claudecode | – | 020 script · for claudecode · facts · WW2 020 Bletchley Park: independent non-writer claims recheck of script v02 (CLAIMS_CHECK_v02.md) |  |
-| J5329 | mini | claimed | codex | 2026-12-10T22:52Z | 020 script · for codex · review · WW2 020 Bletchley Park: fresh independent Rule-6 stranger read of script v02 (VIEWER_TEST_v02.md) |  |
+| J5329 | mini | blocked | codex | – | 020 script · for codex · review · WW2 020 Bletchley Park: fresh independent Rule-6 stranger read of script v02 (VIEWER_TEST_v02.md) |  |
 | J5334 | mini | blocked | gemini | – | 022 script · review · WW2 022 Yamato: independent v04 recheck and lock recommendation |  |
 | J5341 | mini | open (after J5329) | – | – | 020 script · review · WW2 020: resolve independent v02 checks and search evidence before script lock |  |
 | J5360 | any | blocked | codex | – | 021 script · for codex · review · WW2 021 Atlantic Wall: fresh v04 stranger read | J5354; WW2 PR #420 (1e5b589) |
