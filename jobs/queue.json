@@ -491705,15 +491705,20 @@
           "at": "2026-12-10T00:17Z",
           "by": "claudecode",
           "what": "step 2 of 4 done: Lock recovery (private gitdir only, live-git check, logged), sparse skip and Homebrew PATH added to board_publish.py"
+        },
+        {
+          "at": "2026-12-10T00:23Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: PR #1842 opened; 52 unit tests OK; dry run OK (3 rounds, would push)"
         }
       ],
-      "remaining_action": "Writing unit tests, then dry run",
+      "remaining_action": "Waiting for CI on PR #1842, then park for Chief",
       "kind": "assembly",
       "plain": "Make the board publisher recover automatically if a git timeout leaves stale lock files",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-10T00:17Z",
+        "at": "2026-12-10T00:23Z",
         "by": "claudecode",
         "plan": [
           "Read board_publish worktree code",
@@ -491721,7 +491726,7 @@
           "Tests and dry run",
           "PR, CI, park for Chief"
         ],
-        "note": "Lock recovery (private gitdir only, live-git check, logged), sparse skip and Homebrew PATH added to board_publish.py"
+        "note": "PR #1842 opened; 52 unit tests OK; dry run OK (3 rounds, would push)"
       }
     }
   ],
