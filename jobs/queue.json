@@ -493801,19 +493801,34 @@
           "at": "2026-12-10T09:43Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T09:45Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done: Claimed J5315; confirmed NARRATION_v04b.txt SHA-256 matches lock (18,371 stripped chars, 73 paragraphs) and live ElevenLabs balance is 71,686 remaining of 128,179"
         }
       ],
-      "remaining_action": "Record the locked P-38 narration and check the actual take",
+      "remaining_action": "Verifying locked NARRATION_v04b.txt hash, live ElevenLabs credits, and dry-run plan",
       "kind": "vo",
       "plain": "Recording the P-38 narration and checking its opening timing",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-10T09:43Z",
+        "of": 6,
+        "at": "2026-12-10T09:45Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify locked script and credits",
+          "Generate v04b narration take",
+          "Verify master hashes and timing",
+          "Build timed Scribe audit and report",
+          "Open WW2 PR with receipts and status",
+          "Queue listening review and post report"
+        ],
+        "note": "Claimed J5315; confirmed NARRATION_v04b.txt SHA-256 matches lock (18,371 stripped chars, 73 paragraphs) and live ElevenL"
+      },
+      "taskKeys": [
+        "WW2:019"
+      ]
     },
     {
       "id": "J5316",
