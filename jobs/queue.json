@@ -499071,16 +499071,29 @@
           "at": "2026-12-10T15:44Z",
           "by": "codex",
           "what": "reopened: Chief review accepts published routing ruling: PR1861 exact head ae3fa9b43e merged to main as 054a335b9c7c1f192131b441ca6e514000105a40. Reopen only to record the completed publication review and immediate J5359 follow-up."
+        },
+        {
+          "at": "2026-12-10T15:44Z",
+          "by": "codex",
+          "what": "rerouted to codex on gpt-6.1-sol: Elected Chief taking only final closure of reviewed and merged PR1861; publication worker finished. No new production task."
         }
       ],
       "remaining_action": "Park for Chief merge of PR #1861",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "publish_key": "owb@ae3fa9b43e",
       "mini_only": true,
       "taskKeys": [
         "WW2:021"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "model": "gpt-6.1-sol"
     }
   ],
   "focus": [
