@@ -496171,9 +496171,14 @@
           "at": "2026-12-10T12:27Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: Independent non-producer review of WW2:019 PR #402 (b5ddb81, still inspection only) complete — verdict BOUNDED FIX (comment https://github.com/TheLaughingGod1986/ww2-channel/pull/402#issuecomment-7585945037). Verified 103/103 SHA256SUMS_v02, 32/32 Commons SHA-1 & PD provenance, 0 held/excluded IDs, #20 reject, #12 replace, #64 F-5 camera windows/no guns (Zola illegible, AFHRA-attributed), and exact 1296.28s math (160 segs, 64.55% archive, max 12.00s, min gap 66.67s #22, V54 3-view, V59 9.97+9.97s, opening schematics <=8s). Bounded repairs before acceptance/merge: FIX-1 #40 scalp-sliced portrait crop (replace V47.2 with cleared landscape Pacific photo or portrait composite); FIX-2 shift #11 [15,55,2985,1726], #25 [0,820,3713,2909], #51 [0,320,6162,3786] + refresh crops/SHA256SUMS_v02; FIX-3 Chief Rule-13 call on #49 (colour topless pin-up Moonlight Cock-tail, 5x; recommend replace) and #52 (monochrome bare-chested pin-up, 1x V66.1); FIX-4 replace 7 'Contextual archive:' placeholder labels with clean documentary captions; FIX-5 fix HARVEST_INSPECTION_v02 typos (#51 Texas Jewell II, #60 328650, #39 medal below crop) and preserve PR #396 vo:review in status.json. PR #402 remains unmerged; assembly still blocked by PR #402 repairs/merge AND J5324 (PR #396/#410) Chief VO ruling/PASS."
+        },
+        {
+          "at": "2026-12-10T12:48Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-11T12:00:00Z"
         }
       ],
-      "remaining_action": "Completed independent non-producer review and parked J5338 for elected Chief (codex)",
+      "remaining_action": "Await corrected P-38 pictures and independent recheck before Chief acceptance",
       "kind": "review",
       "plain": "Checking the P-38 photographs and picture plan before editing",
       "rerouted_from": {
@@ -496202,7 +496207,12 @@
       "model": "gemini-argon",
       "taskKeys": [
         "WW2:019"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling 10 Dec: BOUNDED FIX, no picture PASS or PR 402 merge. Complete J5356 crop/identity/caption and nose-art replacements, then independent J5357 KEEP on exact head before Chief acceptance. Codex/Claude Code cannot self-approve. J5324 Chief VO acceptance remains separately required before timing lock/assembly. Ready repair work is queued now; no time-based release.",
+        "check_at": "2026-12-11T12:00:00Z"
+      }
     },
     {
       "id": "J5339",
