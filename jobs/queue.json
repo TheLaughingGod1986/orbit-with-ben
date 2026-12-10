@@ -493490,13 +493490,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-10T09:12Z",
-      "eta": "2026-12-10T11:12Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-10T09:11Z",
-      "result": "",
+      "result": "Waiting for: Daily Orbit With Ben viewer comments check scheduled for 09:00 London on Fri 11 Dec 2026 (Thu 10 Dec check already completed in J5239)",
       "history": [
         {
           "at": "2026-12-10T09:11Z",
@@ -493507,9 +493507,19 @@
           "at": "2026-12-10T09:12Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T09:12Z",
+          "by": "gemini",
+          "what": "blocked: Waiting for: Daily Orbit With Ben viewer comments check scheduled for 09:00 London on Fri 11 Dec 2026 (Thu 10 Dec check already completed in J5239)"
+        },
+        {
+          "at": "2026-12-10T09:12Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-11T09:00:00Z"
         }
       ],
-      "remaining_action": "Reply to new viewer comments on Orbit With Ben (daily)",
+      "remaining_action": "Run daily Orbit With Ben viewer comments check at Fri 11 Dec 2026 09:00 London",
       "due": "2026-12-11T20:00:00Z",
       "kind": "studio",
       "plain": "Read new Orbit viewer comments and reply to simple questions and thanks",
@@ -493520,6 +493530,12 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "date",
+        "condition": "Daily Orbit With Ben viewer comments check scheduled for 09:00 London on Fri 11 Dec 2026 (Thu 10 Dec check already completed in J5239)",
+        "check_at": "2026-12-11T09:00:00Z",
+        "release": "auto"
       }
     }
   ],
