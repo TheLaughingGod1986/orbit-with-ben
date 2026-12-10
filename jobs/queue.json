@@ -382619,13 +382619,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "claude",
-      "since": "2026-11-29T12:20Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-11-29T12:20Z",
-      "result": "Waiting for: After film 006's 48-hour read (J3947, 7 Dec 17:05Z)",
+      "result": "",
       "history": [
         {
           "at": "2026-11-29T12:20Z",
@@ -382676,21 +382676,17 @@
           "at": "2026-12-10T18:03Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-10T18:05:00Z"
+        },
+        {
+          "at": "2026-12-10T18:06Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-10T18:05:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Compare 004, 005 and 015 48 h reach with pilots and B-29; give Ben the channel verdict",
       "due": "2026-12-10T22:00:00Z",
       "kind": "review",
-      "for": "claude",
-      "hold": {
-        "type": "date",
-        "condition": "MET (J5392, claudecode, 10 Dec 18:1xZ): film 015 Higgins Boat's date moved earlier, to Sat 5 Dec 17:00 London (J4798, Ben's OK ~01:35Z 5 Dec), so its 48-hour read is 5-6 Dec PT, not 10 Dec. FY9D-R2ORPo went Public 5 Dec 17:00:06Z (J4649 receipt) and is public now (oEmbed: Field Order History). 48h read J4893 done 8 Dec: 52 impressions (51 YT Search, 1 Browse, 0 Suggested), 0% CTR, 3 views; imported in PR #1811, a5c03869de on origin/main (studio_read.json/READS.md). J5098 48h check: 60 impressions, 4 views. All parts of the condition are met; J4101 can run now: compare 004, 005 and 015 at 48 h (deadline 10 Dec 22:00Z).",
-        "check_at": "2026-12-10T18:05:00Z",
-        "release": "auto",
-        "last_recheck": "J5392",
-        "checked_at": "2026-12-10T18:03:06+00:00",
-        "checked_by": "claudecode"
-      }
+      "for": "claude"
     },
     {
       "id": "J4102",
