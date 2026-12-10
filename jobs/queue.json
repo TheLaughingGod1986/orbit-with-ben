@@ -501021,9 +501021,14 @@
           "at": "2026-12-10T18:13Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-10T18:14Z",
+          "by": "claudecode",
+          "what": "step 1 of 2 done: J5388 done (WW2 PR 432 head 73bfba4 open); no Chief acceptance recorded; OWB PR 1864 J5385 ruling still open; PRs 428/430 open"
         }
       ],
-      "remaining_action": "Verify readiness: Await the bounded Cherbourg label correction and Chief acceptance",
+      "remaining_action": "Record the unmet condition on the Atlantic Wall script repair",
       "kind": "review",
       "recheck_of": "J5364",
       "due": "2026-12-10T19:00:18+00:00",
@@ -501037,12 +501042,15 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-10T18:13Z",
+        "step": 1,
+        "of": 2,
+        "at": "2026-12-10T18:14Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check dependency jobs and PRs",
+          "Record result on J5364"
+        ],
+        "note": "J5388 done (WW2 PR 432 head 73bfba4 open); no Chief acceptance recorded; OWB PR 1864 J5385 ruling still open; PRs 428/43"
       }
     },
     {
