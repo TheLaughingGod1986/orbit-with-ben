@@ -327708,6 +327708,11 @@
           "at": "2026-12-10T12:02Z",
           "by": "relay",
           "what": "condition verification queued: J5347"
+        },
+        {
+          "at": "2026-12-10T12:04Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-14T13:00:00Z"
         }
       ],
       "remaining_action": "Wait for the Chief's score decision on Ghost Army; narrate only if it reaches 6/6",
@@ -327740,11 +327745,12 @@
         "WW2:013"
       ],
       "hold": {
-        "type": "date",
-        "condition": "FOH 6/6 rule: 013 Ghost Army held. The Survival Logs (727k) posted 'The Ghost Army — WWII' on 3 Dec (busy 0 until 10 Dec) and the topic's top markets (DE, IN, KE) fail the audience gate. Re-check after 10 Dec with an English-market name.",
-        "check_at": "2026-12-10T13:02:01+00:00",
-        "release": "manual",
-        "recheck_task": "J5347"
+        "type": "input",
+        "condition": "FOH 6/6 rule: 013 Ghost Army held at 5/6. J5347 re-check 10 Dec 12:03Z (Data API search, not vidIQ; ~/_desk/J5347/lane_raw.json): audience now PASSES (7 Dec re-score top markets US 22%, IN 12%, BR 9%); busy clears (Survival Logs 727k window ended 10 Dec, no new 100k+ on-topic long; 6 English 1k+ longs 4-10 Dec = 0.86/day, busy 2). Still unmet: competition 54 under 'ghost army' scores 1, so max 5/6. Needs the Chief to add the 10 Dec lane check to scores.json and either re-score under a name with competition <=50 or rule 5/6 with an angle; Can-rank gap check (rule 2) also not yet recorded. No VO spend until then.",
+        "check_at": "2026-12-14T13:00:00Z",
+        "last_recheck": "J5347",
+        "checked_at": "2026-12-10T12:04:10+00:00",
+        "checked_by": "claudecode"
       },
       "urgent": 3,
       "not_before": "2026-12-03T18:00Z"
