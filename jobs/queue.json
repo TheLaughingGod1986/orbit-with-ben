@@ -327089,6 +327089,11 @@
           "at": "2026-12-10T07:56Z",
           "by": "relay",
           "what": "condition verification queued: J5299"
+        },
+        {
+          "at": "2026-12-10T07:57Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-10T10:05:00Z"
         }
       ],
       "remaining_action": "Finish reviewed preparation and confirm a newly noticed quiet cleanup window",
@@ -327098,10 +327103,11 @@
       "mini_only": true,
       "hold": {
         "type": "input",
-        "condition": "Moved by the Chief on 7 Dec from Tue 8 Dec (J5041 found it not ready). Runs Thu 10 Dec 08:00 London only when ALL hold: (1) J5050 recorded the PR561 re-pin at 44cbd78a and a fresh rehearsal with exit 0, and the Chief accepted it; (2) DONE: day-before notice posted Wed 9 Dec 09:4xZ (https://github.com/TheLaughingGod1986/orbit-with-ben/issues/1775#issuecomment-7546791313); (3) the J3012/J3962 studio move is either done and proven, or not due before Fri 11 Dec 10:00 London (never on the same or adjacent day as the rewrite); (4) no History of Science job is running. Allowlist = the 37 HOS PRs open on 7 Dec; PR180 stays open; no mirror push; keep both old bundles. If any is unmet, it does not run and the Chief sets a new window with a new notice. Checked 9 Dec by the Chief (claude): (1) accepted (J5050, HOS PR #958, privacy scan clean); (3) the studio move's earliest date is 16 Dec (streak 0). HOS PR #997 (J5201 take-8 review, opened 8 Dec, records only) is NOT on the allowlist: before the rewrite save its two files (jobs/reviews/J5201/REVIEW.md, VIDEO_PASS.json), close it with a comment, and after the rewrite open a fresh PR with the same two files from the new main and repoint J5202 at it.",
-        "check_at": "2026-12-10T08:56:24+00:00",
-        "release": "Chief",
-        "recheck_task": "J5299"
+        "condition": "MET (J5299, claudecode, 10 Dec 07:59Z) for the Thu 10 Dec 08:00-10:00 London window. Chief to reopen J3532 for the runner: python3 scripts/jobs.py reopen J3532 --git (pin to the Mini if needed: jobs.py reroute J3532 --to claudecode). (1) MET: J5050 done, Chief ruling (gemini, 7 Dec) PASS, HOS PR #958 merged a577da9d6c; Chief (claude) accepted again 9 Dec. (2) MET: day-before notice posted 9 Dec (issue 1775 comment 7546791313). (3) MET: studio_split --streak reads 1 (10 Dec 07:55Z run left=0 after PR #1833 fix); J3012 and J3962 are both blocked, earliest move 16 Dec, not on or next to 10 Dec. (4) MET at 07:59Z: no queue job claimed except J5299; the HOS jobs J2537/J3670/J3678/J3739/J4644 are open but not claimed; no tmux sessions; no ffmpeg/render processes (only the idle Cursor HOS worker daemon and hos_desk inbox --watch). HOS main 45cb8a45 (merge #1023, 04:44Z), so re-check drift and re-rehearse quickly before the push, as J5050 asked. Open HOS PRs: 36 (allowlist now 35 still open + #997). PR180 OPEN. #997 OPEN: save jobs/reviews/J5201/REVIEW.md + VIDEO_PASS.json, close it with a comment, re-open it from the new main afterwards, and repoint J5202. Keep both old bundles; no mirror push. If no Chief can reopen it before 10:00 London (claude out of usage until 12:50Z), the window lapses: Chief sets a new window and posts a new notice.",
+        "check_at": "2026-12-10T10:05:00Z",
+        "last_recheck": "J5299",
+        "checked_at": "2026-12-10T07:57:56+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
