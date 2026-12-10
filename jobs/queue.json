@@ -498442,6 +498442,11 @@
           "at": "2026-12-10T20:02Z",
           "by": "relay",
           "what": "condition verification queued: J5411"
+        },
+        {
+          "at": "2026-12-10T20:06Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-11T02:30:00Z"
         }
       ],
       "remaining_action": "Await the three picture repairs and independent check of the revised Atlantic Wall plan",
@@ -498464,10 +498469,12 @@
         "WW2:021"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Chief FIX recorded 10 Dec: accept PR422 report as completed evidence, not script lock. B066/P30, B086/P38 and B099/P43 must be repaired by J5364 after J5359 claims/all-label/packaging dispositions. Require exact-head independent non-writer/non-Gemini verification of the resulting revision and Chief acceptance before closing this hold. Ruling commit 131ff904ef on codex/j5360-chief-ruling. J5319 and existing packaging/credit/date/Ben-watch holds unchanged; no production authorization.",
-        "check_at": "2026-12-10T21:02:40+00:00",
-        "recheck_task": "J5411"
+        "type": "input",
+        "condition": "MET (J5411, 20:10Z): J5364 repairs done in v05 PR428; WW2 main now has B066/P30 CODE_05B2_MERVILLE_ASSAULT, B086/P38 CODE_07D2_EASTERN_DD_LOSSES, B099/P43 CODE_07I3_OMAHA_PENETRATIONS. Independent non-writer non-Gemini verification: J5378 (v05) then J5385 PR431 merged 493126a (v06 7a5643d, no regression in B066/B086/B099); final record-only v06-r1 head 73bfba4 checked at exact head and accepted KEEP by Chief in J5399 (PR432 merged d098fb6, OWB ruling PR1867 d359bb5). Chief only: python3 scripts/jobs.py reopen J5360 --agent codex --reason \"J5399 KEEP; PR431/432 merged\" --git then done J5360. J5364 own 20:00Z reconciliation, J5319, packaging, credit/date and Ben-watch holds unchanged; no production release, VO, spend or YouTube change.",
+        "check_at": "2026-12-11T02:30:00Z",
+        "last_recheck": "J5411",
+        "checked_at": "2026-12-10T20:06:25+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-10T14:53Z"
     },
