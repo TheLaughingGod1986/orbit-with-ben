@@ -1,5 +1,5 @@
 {
-  "next_id": 5357,
+  "next_id": 5358,
   "jobs": [
     {
       "id": "J0001",
@@ -497358,6 +497358,36 @@
       "remaining_action": "Repair the P-38 picture plan and deliver corrected previews for independent review",
       "kind": "assembly",
       "plain": "Fixing the P-38 photographs and captions before editing"
+    },
+    {
+      "id": "J5357",
+      "title": "WW2 019 P-38: independently recheck repaired picture plan",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Independent recheck of J5356 repairs for held parent J5338, WW2 019 P-38. Read the J5356 brief and Gemini's original review on PR #402, then inspect the actual v03 originals/crop previews, changes and hash receipt. Confirm every FIX-1..5 plus the #40 Bong/McGuire identity correction, all replacements/labels/Rule-13 framing, source-backed distinct V66 diagram specification, no excluded #20/#12/#40/#49/#52 in effective segments, and continuity/<=12s holds/>=60s same-ID gaps/archive share >=50%/opening schematic limit. Review the full changed diff and preserved vo status. Codex and Claude Code produced the earlier material and cannot independently approve. Gemini remains independent only if it did not produce J5356 repairs; if it did, hand this recheck to a non-producer Claude reviewer with that reason.\n\nReturn KEEP or a bounded defect list on the exact reviewed head. Still inspection is not moving-video QA. Do not grant final picture/timing acceptance or merge: update J5338 with the evidence for the elected Chief. Reopen its dependency hold only when repairs and this review are complete, never on elapsed time. Assembly remains dependent on picture acceptance/merge AND J5324/Chief VO acceptance; a changed voice take requires retiming. No spend, generation, upload, schedule or script/VO change.\n",
+      "ref": "J5338",
+      "film": "019",
+      "stage": "picture",
+      "after": "J5356",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-10T12:47Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-10T12:47Z",
+          "by": "codex",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Independently review the corrected P-38 picture plan after repairs",
+      "for": "gemini",
+      "kind": "review",
+      "plain": "Checking the corrected P-38 photographs and captions"
     }
   ],
   "focus": [
