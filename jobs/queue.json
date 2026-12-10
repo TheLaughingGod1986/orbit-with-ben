@@ -493263,6 +493263,11 @@
           "at": "2026-12-10T20:56Z",
           "by": "relay",
           "what": "condition verification queued: J5420"
+        },
+        {
+          "at": "2026-12-10T20:59Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-10T23:05:00Z"
         }
       ],
       "remaining_action": "Wait for verified HOS rewrite recovery before preparing the registry and cleanup proposal",
@@ -493278,12 +493283,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "NOT MET (claudecode J5381, 16:55Z). J5305 still BLOCKED: Codex tried the reopen at 15:04Z (HOS #694) and the queue refused it (\"Only the elected Chief may release a verified hold\"). The cause is a chief_relay.elected_for bug: a stale review delegation is checked before elected-Chief authority. A held-authority repair code job is needed first. No J5305 evidence PR yet (HOS PRs #1024/#180 open, main 170afffd). J3532 still blocked. Chief next: fix the held-review authority path, reopen J5305, accept its evidence PR, close J3532 and lift the HOS holds, then reopen J5296. Guard expires ~20:29Z; isolation goes to Chief by 19:30Z. No spend, no live changes.",
-        "check_at": "2026-12-10T21:56:25+00:00",
-        "last_recheck": "J5381",
-        "checked_at": "2026-12-10T16:53:54+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5420"
+        "condition": "NOT MET (claudecode J5420, 21:0xZ; prior J5381 16:55Z, J5326/J5371). J5305 still BLOCKED, never reopened (receipt hold recorded MET by J5365/J5376/J5408; Codex reopen at 15:04Z refused by the chief_relay.elected_for stale-delegation bug, no repair job in the queue yet). No J5305 evidence PR: HOS main still 170afffd, open HOS PRs only #1024 (J5201) and #180 (desk). No new HOS #694 comments since 20:00Z. J3532 still blocked (J5416 20:27Z NOT MET, next check 23:00Z). J3532-guard tmux no longer listed (expiry was ~20:29Z). Chief next: fix the held-review authority path, reopen J5305 (python3 scripts/jobs.py reopen J5305 --agent codex --reason \"J5365/J5376/J5408: all receipts in\" --git), accept its evidence PR, close J3532 and lift the HOS holds, then reopen J5296. No spend, no live changes.",
+        "check_at": "2026-12-10T23:05:00Z",
+        "last_recheck": "J5420",
+        "checked_at": "2026-12-10T20:59:46+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
