@@ -498385,13 +498385,13 @@
       "stage": "script",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-10T14:19Z",
-      "eta": "2026-12-10T16:19Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-10T14:18Z",
-      "result": "",
+      "result": "Completed J5366 bounded v06 source-record corrections per J5362 Chief ruling from exact review head d513d241c4bd1d28248025e06eaaf4c7923f8bd0 (PR #424). Immutable head: 720f9c2cf2bc84772121a233fd2a9ddb563be5e5 on branch gemini/J5366-yamato-v06-records, WW2 PR #425 (OPEN against main; PR checks SUCCESS; supersedes open/unmerged #397, #406, #409, #414, #418, #421, #423, #424 without merging or closing them). Fixed F1: directly verified NavWeaps Type 94 (HTTP 200: APC Type 1 = 81.0 in / 206 cm vs Type 91 = 76.9 in / 195.35 cm; footnote 2a marks 3,219 vs 3,215 lb split as author deduction) and Mark 7 (HTTP 200: AP Mark 8 = 72.0 in / 182.9 cm); updated SOURCES.md R3/A18 and ARCHIVE_PROVENANCE.md CODE_03A_SHELL_COMPARE off-screen render inputs consistently with bookkeeping off screen and specialist/inferred caveats explicit. Fixed F2: corrected both R1 NHHC paths to h-044-3.html; verified corrected Wayback capture HTTP 200 (article H-044-3: Death of Battleship Yamato, H-Gram 044 Attachment 3, Samuel J. Cox, Apr 2020; text SHA-256 ceddaa158072406d1a4b9d283b3c3f161e97ab19bf1426b28bb6c6df18e307be), recorded strict-TLS failure on canonical history.navy.mil without bypassing TLS or turning it into an HTTP code, and confirmed old typo archive URL returns HTTP 404. Added V06_SOURCE_CORRECTION_J5366.md and evidence_J5366/source_correction_receipt.json; synchronized status.json without lock. Prior reports untouched. Recomputed committed hashes unchanged: NARRATION_v06.txt 49f6971947d8a7b8795ff4d56da753981b5bf4f82129e24c52150d6a56de179b and SCRIPT.md 2218d955b0d4a918ae2d7dda2142d6b07fbf72bac648891f892327d7ebb38dbe. Local test_pr_checks.py (2/2), channel_check.py, and pr_checks.py clean on 5-file delta and full 36-file merge-base diff (privacy scan clean). Ready for non-producer review J5367. J5349 remains separate, J5334 held with 2026-12-11T12:00:00Z check, J5351 done; no spend (GBP 0), VO, lock, or live changes; P-38-first, fresh live balance and 10000 reserve preserved.",
       "history": [
         {
           "at": "2026-12-10T14:18Z",
@@ -498432,6 +498432,11 @@
           "at": "2026-12-10T14:28Z",
           "by": "gemini",
           "what": "step 5 of 5 done: Pushed gemini/J5366-yamato-v06-records @ 720f9c2cf2bc84772121a233fd2a9ddb563be5e5, opened WW2 PR #425 (PR checks SUCCESS), posted report to studio thread"
+        },
+        {
+          "at": "2026-12-10T14:28Z",
+          "by": "gemini",
+          "what": "done: Completed J5366 bounded v06 source-record corrections per J5362 Chief ruling from exact review head d513d241c4bd1d28248025e06eaaf4c7923f8bd0 (PR #424). Immutable head: 720f9c2cf2bc84772121a233fd2a9ddb563be5e5 on branch gemini/J5366-yamato-v06-records, WW2 PR #425 (OPEN against main; PR checks SUCCESS; supersedes open/unmerged #397, #406, #409, #414, #418, #421, #423, #424 without merging or closing them). Fixed F1: directly verified NavWeaps Type 94 (HTTP 200: APC Type 1 = 81.0 in / 206 cm vs Type 91 = 76.9 in / 195.35 cm; footnote 2a marks 3,219 vs 3,215 lb split as author deduction) and Mark 7 (HTTP 200: AP Mark 8 = 72.0 in / 182.9 cm); updated SOURCES.md R3/A18 and ARCHIVE_PROVENANCE.md CODE_03A_SHELL_COMPARE off-screen render inputs consistently with bookkeeping off screen and specialist/inferred caveats explicit. Fixed F2: corrected both R1 NHHC paths to h-044-3.html; verified corrected Wayback capture HTTP 200 (article H-044-3: Death of Battleship Yamato, H-Gram 044 Attachment 3, Samuel J. Cox, Apr 2020; text SHA-256 ceddaa158072406d1a4b9d283b3c3f161e97ab19bf1426b28bb6c6df18e307be), recorded strict-TLS failure on canonical history.navy.mil without bypassing TLS or turning it into an HTTP code, and confirmed old typo archive URL returns HTTP 404. Added V06_SOURCE_CORRECTION_J5366.md and evidence_J5366/source_correction_receipt.json; synchronized status.json without lock. Prior reports untouched. Recomputed committed hashes unchanged: NARRATION_v06.txt 49f6971947d8a7b8795ff4d56da753981b5bf4f82129e24c52150d6a56de179b and SCRIPT.md 2218d955b0d4a918ae2d7dda2142d6b07fbf72bac648891f892327d7ebb38dbe. Local test_pr_checks.py (2/2), channel_check.py, and pr_checks.py clean on 5-file delta and full 36-file merge-base diff (privacy scan clean). Ready for non-producer review J5367. J5349 remains separate, J5334 held with 2026-12-11T12:00:00Z check, J5351 done; no spend (GBP 0), VO, lock, or live changes; P-38-first, fresh live balance and 10000 reserve preserved."
         }
       ],
       "remaining_action": "Completed bounded v06 source-record corrections; handed off PR #425 to J5367",
