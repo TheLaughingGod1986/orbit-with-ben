@@ -106,3 +106,33 @@ never moved silently. The next audit re-checks the change on the newer films and
 - **Change:** none. Three new reads since the change, but the input tested did not add 0.05.
 - **Next (Friday 11 Dec):** the Journey film's 48-hour read; a no-credit test of whether a title that states a number or the stakes
   (LEARNINGS rules 15 and 26) goes with more impressions and clicks.
+
+## 11 Dec 2026: one new read; stakes words in the title look promising; no change
+
+- **New read.** The Journey film (OWB J01, 5/6, aired 8 Dec): 19 impressions at 48 h, 0% click rate, 6 views. That is below the 5/6
+  median. By about day 3, Ben's Studio screenshot showed 47 impressions at 6.4% click rate, but average view duration was 0:25 of 58:23.
+  The J5398 autopsy traced the early exits to the cold open, and J5489 trims it in Studio Editor. No other long aired since 9 Dec.
+  The HOS compilation (10 Dec) reads 12 Dec.
+- **Benchmark (30 Orbit + HOS longs with a score and a 48 h read).** Score vs 48 h impressions **+0.27** (shuffle p 0.07), unchanged
+  from 9 Dec; +0.21 to +0.38 leaving out any one film. By channel: Orbit +0.56 (n 22), HOS -0.54 (n 8), FOH +0.68 (n 6); all three
+  pooled +0.37 (n 36). By part: competition +0.25, busy +0.24, search -0.14. Median impressions by step: 2/6 8, 3/6 14.5, 4/6 17,
+  5/6 19, 6/6 21. The 4/6 bar keeps 7 of the top 8 (53+) and lets through 12 of 19 flops (under 20). 28-day views -0.08 (n 14):
+  still no link.
+- **Input tested: the title states a number or the stakes** (LEARNINGS rules 15 and 26; no credits).
+  - *A number in the title:* 2 films, too few to judge (+0.18 alone; adding it gives +0.28 to +0.29).
+  - *Stakes words in the title:* the frozen list is `survive, lost, left, die(s), stop(s), flip(s), explode, melt(s), kill, danger,
+    disappear, never, impossible, zero, beat, fail(ed)`. Five films have one: Last Star (76), Saturn's rings (466), robot on Mars
+    (53), magnetic field flips (29) and Pluto (60). Median 60 against 13 for the other 25. Alone it scores +0.50 against impressions
+    and +0.28 against 48 h click rate. Adding 1 point gives **+0.40** (from +0.27), a gain of +0.11 to +0.15 leaving out any one film.
+  - *Caution:* the word list was written after looking at our titles and covers only 5 films, so this is a candidate, not proof. It
+    matches the breakout-channel study (05_Analytics/BREAKOUT_CHANNELS_2026-12-10.md): the winners sell stakes or a story, not a
+    subject label.
+- **Breakout Score (J5437, MacBook, PR #1872, open).** It is a 10-point format score built on 645 longs from 14 breakout channels,
+  weakly predictive on the held-out channels (mean r +0.09, AUC 0.56). On our own 39 longs it separates nothing, because none broke
+  out. The Chief reviews it before Monday. It stays a shadow score; its blind scores for the December test films are in
+  05_Analytics/tests/BREAKOUT_TESTS_2026-12.md.
+- **Last change re-checked.** The 2 Dec 4/6 bar: J01 (5/6) passed and landed below the median. Bar kept.
+- **Change:** none. Only one new read since the last change (3 needed). The stakes-word candidate is frozen as written above and
+  tested forward, unchanged, on the next launches: Mosquito, the sleep film, Stuka, Every Planet, HOS 011, Dambusters and Hobart's
+  Funnies. If it still adds 0.05 or more with 3+ new reads, it becomes the next change, through a PR to `scorecard.py`.
+- **Next (Monday 14 Dec):** the Mosquito and sleep-film 48 h reads; the stakes-word forward check; the Monday re-score at the 14:41 sweep.
