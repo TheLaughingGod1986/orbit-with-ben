@@ -506589,13 +506589,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-11T02:42Z",
-      "eta": "2026-12-11T04:42Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-11T02:38Z",
-      "result": "",
+      "result": "parked for Chief: v01b done. WW2 PR #449 head b51de68134ca9d4349e71cbbe85e078a4330a3c8 (base #448). Master NAS 07_Edit/J5456-cut-v01b/p38_cut_captions_v01b.mp4 sha256 20c3f9d19809cc9c7e72f14c3bfc9d5ff57a20276455133e4306c034707d2633. Only row 66 frames 13319-13583 differ from v01; audio+captions bit-identical; polish 0/160 fail (8 warn: archive_30 x7, archive_01 end); Rule 1 PASS; raw picture_qa 72 = 55 reuse + 17 diagram (Orbit defaults). NEW: with provable upscale recorded, row 88 archive_35 (800 px) is 2.40x, over the 2.35x limit (row 144 archive_64 2.23x warn) - Chief to decide repair before independent review (not gemini, not claudecode). No merge, no PASS.",
       "history": [
         {
           "at": "2026-12-11T02:38Z",
@@ -506626,6 +506626,11 @@
           "at": "2026-12-11T03:01Z",
           "by": "claudecode",
           "what": "step 5 of 5 done: v01b on NAS J5456-cut-v01b (sha 20c3f9d1...); WW2 PR #449 head b51de681 on top of #448; polish 0/160 fail; row 88 2.40x upscale found"
+        },
+        {
+          "at": "2026-12-11T03:01Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: v01b done. WW2 PR #449 head b51de68134ca9d4349e71cbbe85e078a4330a3c8 (base #448). Master NAS 07_Edit/J5456-cut-v01b/p38_cut_captions_v01b.mp4 sha256 20c3f9d19809cc9c7e72f14c3bfc9d5ff57a20276455133e4306c034707d2633. Only row 66 frames 13319-13583 differ from v01; audio+captions bit-identical; polish 0/160 fail (8 warn: archive_30 x7, archive_01 end); Rule 1 PASS; raw picture_qa 72 = 55 reuse + 17 diagram (Orbit defaults). NEW: with provable upscale recorded, row 88 archive_35 (800 px) is 2.40x, over the 2.35x limit (row 144 archive_64 2.23x warn) - Chief to decide repair before independent review (not gemini, not claudecode). No merge, no PASS."
         }
       ],
       "remaining_action": "Chief: rule on the row 88 enlarged photo and queue independent review",
