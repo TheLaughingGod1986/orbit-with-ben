@@ -514741,9 +514741,14 @@
           "at": "2026-12-11T20:30Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T20:30Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Inspect the changed pictures, warning frames and current watch feedback",
+      "remaining_action": "Reading J5535 change records and Ben's current feedback",
       "due": "2026-12-15T12:00:00Z",
       "kind": "review",
       "plain": "Checks the corrected Dambusters pictures and source credits before the film is accepted",
@@ -514757,12 +514762,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-11T20:30Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J5535 records + Ben feedback",
+          "Check 15 changed rows on stills + sources",
+          "Check 7 warn rows, hash, MAP note",
+          "Write recommendation + hand to Chief"
+        ]
+      },
+      "taskKeys": [
+        "WW2:014"
+      ]
     }
   ],
   "focus": [
