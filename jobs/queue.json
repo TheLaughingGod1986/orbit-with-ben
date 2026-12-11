@@ -504997,24 +504997,29 @@
           "at": "2026-12-11T04:15Z",
           "by": "claudecode",
           "what": "step 0 of 4 done: Render v02 done: exit 0, polish_gate rc 0, 35419/35419 frames, A/V diff 0.013 s; on NAS 07_Edit/J5433-cut-v02/."
+        },
+        {
+          "at": "2026-12-11T04:19Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: v02 render receipt OK (exit 0, polish rc 0, frames match). Checked all 130 archive cuts' source captions against the words spoken: 11 rows fixed in timeline v03 (Montgomery 1945 over Dieppe and over Hobart's retirement, Hobart's portrait over Brooke's name, Winston Churchill over 'Churchill AVRE' and over Eisenhower/Bradley and the closing lance-corporal line, LCT Sword over Dieppe losses, Crocodile row). 0 rule errors, max 2 uses, upscale <=2.13x. 6 weaker mismatches listed for a look."
         }
       ],
-      "remaining_action": "Read render v02 receipt and gates, then check source captions against narration",
+      "remaining_action": "Render v03 (11 rows re-cut, 141 reused) running in tmux J5433-render-v03; then gates, picture_qa, Ben's watch",
       "due": "2026-12-20T18:00:00Z",
       "kind": "assembly",
       "plain": "Builds the pictures and edit for the Hobart's Funnies film so Ben can watch it, as another title test",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-11T04:15Z",
+        "at": "2026-12-11T04:19Z",
         "by": "claudecode",
         "plan": [
           "Read render v02 gates",
-          "Check source-caption conflicts",
-          "Video picture_qa",
+          "Fix source-caption conflicts",
+          "Render v03 and run gates",
           "Stage for Ben's watch"
         ],
-        "note": "Render v02 done: exit 0, polish_gate rc 0, 35419/35419 frames, A/V diff 0.013 s; on NAS 07_Edit/J5433-cut-v02/."
+        "note": "v02 render receipt OK (exit 0, polish rc 0, frames match). Checked all 130 archive cuts' source captions against the wor"
       },
       "taskKeys": [
         "WW2:010"
