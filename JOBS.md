@@ -108,6 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5435 | cloud | open | – | – | 011 upload · listing · HOS 011 Anesthesia: human-story test title and description line 1 |  |
 | J5436 | cloud | blocked | – | – | review · Breakout tests: read the results and report to Ben |  |
 | J5437 | cloud | open | – | – | review · Breakout score: build and prove a pre-publish score that predicts which films take off |  |
+| J5438 | mini | open | – | – | review · Verify condition for J4931 |  |
 
 Recently finished:
 
