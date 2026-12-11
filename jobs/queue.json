@@ -504698,9 +504698,14 @@
           "at": "2026-12-11T00:11Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T00:14Z",
+          "by": "macbook",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "Gather hit and dud videos from breakout channels and ours, find which pre-publish signals separate them, score the test films blind",
+      "remaining_action": "Pull breakout channel videos and own 39 longs",
       "due": "2026-12-14T12:00:00Z",
       "kind": "review",
       "plain": "Builds a score we can check before publishing that predicts which videos will take off, and tests it on this month's films",
@@ -504713,12 +504718,17 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-11T00:04Z",
-        "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "step": 1,
+        "of": 5,
+        "at": "2026-12-11T00:14Z",
+        "by": "macbook",
+        "plan": [
+          "Pull breakout channels and own longs",
+          "Compute pre-publish and thumbnail signals",
+          "Test within-channel separation and held-out validation",
+          "Build score and write report + JSON",
+          "Score December test films blind and open PR"
+        ]
       }
     },
     {
