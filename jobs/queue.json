@@ -504987,23 +504987,29 @@
           "at": "2026-12-11T04:14Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T04:15Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Render v02 done: exit 0, polish_gate rc 0, 35419/35419 frames, A/V diff 0.013 s; on NAS 07_Edit/J5433-cut-v02/."
         }
       ],
-      "remaining_action": "Fix six source-caption conflicts in the existing Mini timeline, verify its render receipt, then render and run QA",
+      "remaining_action": "Read render v02 receipt and gates, then check source captions against narration",
       "due": "2026-12-20T18:00:00Z",
       "kind": "assembly",
       "plain": "Builds the pictures and edit for the Hobart's Funnies film so Ben can watch it, as another title test",
       "progress": {
-        "step": 2,
+        "step": 0,
         "of": 4,
-        "at": "2026-12-11T04:03Z",
-        "by": "macbook-2",
+        "at": "2026-12-11T04:15Z",
+        "by": "claudecode",
         "plan": [
-          "Check source files",
-          "Build timed picture plan",
-          "Assemble and check cut",
-          "Submit finished cut"
-        ]
+          "Read render v02 gates",
+          "Check source-caption conflicts",
+          "Video picture_qa",
+          "Stage for Ben's watch"
+        ],
+        "note": "Render v02 done: exit 0, polish_gate rc 0, 35419/35419 frames, A/V diff 0.013 s; on NAS 07_Edit/J5433-cut-v02/."
       },
       "taskKeys": [
         "WW2:010"
