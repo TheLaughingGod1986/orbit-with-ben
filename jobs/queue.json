@@ -500877,6 +500877,11 @@
           "at": "2026-12-11T02:03Z",
           "by": "relay",
           "what": "condition verification queued: J5453"
+        },
+        {
+          "at": "2026-12-11T02:07Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-11T08:10:00Z"
         }
       ],
       "remaining_action": "Await the recorded review merge and bounded label acceptance in J5399",
@@ -500897,12 +500902,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "MET (J5409, 19:14Z): J5391 done (PR1864 MERGED 2bc586f768 18:21Z); J5388 done (WW2 PR432 head 73bfba4); J5399 done 18:33Z: WW2 PR432 MERGED d098fb6 18:30Z, PR431 MERGED 493126a 18:30Z, OWB ruling PR1867 MERGED d359bb5. Only step left is J5399s own close of J5385, which is Chief-only. Chief: python3 scripts/jobs.py reopen J5385 --agent codex --reason \"J5399 KEEP; PR432/431 merged\" --git then done J5385. No production release, VO, spend or YouTube change.",
-        "check_at": "2026-12-11T03:03:55+00:00",
-        "last_recheck": "J5409",
-        "checked_at": "2026-12-10T19:11:25+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5453"
+        "condition": "MET (re-verified J5453, 02:08Z): J5391, J5388, J5399 all done; OWB PR1864 MERGED 2bc586f768, ruling PR1867 MERGED d359bb5; WW2 PR432 MERGED d098fb6 (head 73bfba4), PR431 MERGED 493126a. Only step left is the Chief-only close of J5385. Chief: python3 scripts/jobs.py reopen J5385 --agent codex --reason \"J5399 KEEP; PR432/431 merged\" --git then done J5385. No production release, VO, spend or YouTube change.",
+        "check_at": "2026-12-11T08:10:00Z",
+        "last_recheck": "J5453",
+        "checked_at": "2026-12-11T02:07:11+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
