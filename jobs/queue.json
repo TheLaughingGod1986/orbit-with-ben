@@ -1,5 +1,5 @@
 {
-  "next_id": 5549,
+  "next_id": 5550,
   "jobs": [
     {
       "id": "J0001",
@@ -506627,6 +506627,11 @@
           "at": "2026-12-11T14:11Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-11T20:15:00Z"
+        },
+        {
+          "at": "2026-12-11T22:13Z",
+          "by": "relay",
+          "what": "condition verification queued: J5549"
         }
       ],
       "remaining_action": "Complete J5457 independent non-producer review of corrected P-38 v01c film (pinned to codex), then obtain elected-Chief final edit ruling before Ben watch delivery",
@@ -506639,10 +506644,11 @@
       "hold": {
         "type": "input",
         "condition": "Rechecked 11 Dec 14:15Z by claudecode (J5502): J5491/J5456/J5462 and WW2 PRs #448/#450 complete (#449 still open, b51de681 on main), but J5457 (independent exact-v01c review, pinned to codex) is still open/unclaimed with no REVIEW artifact or PR, and no elected-Chief final edit PASS (ww2 019 status edit=doing). Await J5457 KEEP and Chief final edit PASS before internal watch delivery to Ben.",
-        "check_at": "2026-12-11T20:15:00Z",
+        "check_at": "2026-12-11T23:13:22+00:00",
         "last_recheck": "J5502",
         "checked_at": "2026-12-11T14:11:21+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5549"
       }
     },
     {
@@ -515344,6 +515350,37 @@
       "remaining_action": "Read the current listing, correct its first line and verify the saved description",
       "kind": "studio",
       "plain": "Correct the linked film name in the Gliese night-sky Short description"
+    },
+    {
+      "id": "J5549",
+      "title": "Verify condition for J5443",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5443: Rechecked 11 Dec 14:15Z by claudecode (J5502): J5491/J5456/J5462 and WW2 PRs #448/#450 complete (#449 still open, b51de681 on main), but J5457 (independent exact-v01c review, pinned to codex) is still open/unclaimed with no REVIEW artifact or PR, and no elected-Chief final edit PASS (ww2 019 status edit=doing). Await J5457 KEEP and Chief final edit PASS before internal watch delivery to Ben.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5443 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-11T22:13Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T22:13Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Complete J5457 independent non-producer review of corrected P-38 v01c film (pinned to codex), then obtain elected-Chief final edit ruling before Ben watch deliver",
+      "kind": "review",
+      "recheck_of": "J5443",
+      "due": "2026-12-11T23:13:22+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
