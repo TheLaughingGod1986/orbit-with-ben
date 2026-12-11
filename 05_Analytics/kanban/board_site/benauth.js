@@ -13,7 +13,7 @@
 // The cookie is "v1.<issued unix>.<HMAC-SHA256(HMAC-SHA256(BOARD_KEY, "studio-session-v1"), "v1.<issued>")>":
 // nothing secret in it, and rotating BOARD_KEY in Cloudflare Pages logs every phone out. An anonymous visitor to the public board
 // has neither, and their taps are refused (401) unless BOARD_OPEN_TAPS=1 (see the end of this file; off since 9 Nov 2026).
-import { createHmac, timingSafeEqual } from "node:crypto";
+import { createHmac, randomBytes, timingSafeEqual } from "node:crypto";
 
 export const COOKIE = "studio_ben";
 export const COOKIE_MAX_AGE_S = 400 * 86400;     // the longest any browser keeps a cookie; renewed on each load
@@ -122,4 +122,49 @@ export function tapAuth(req, env = process.env) {
 export function setBenCookie(res, req, how, env = process.env) {
   if (!how || how === "open" || !env.BOARD_KEY) return;
   return renewCookie(res, req, how, env);
+}
+
+// ---- one-time link codes (J5551, 11 Dec 2026). On iOS the Home Screen web app keeps its own cookies, apart from
+// Safari, and board.oppti.dev and studio-kanban.pages.dev are separate sites too. So a pair link opened in Safari
+// linked Safari only, and the Home Screen app still said "not linked". Now opening the pair link also shows a short
+// code (8 characters, 10 minutes, works once); typing it into the board's "Link this phone" box sets the same
+// studio_ben cookie in whichever browser or app the board is open in. The store (a public issue body) keeps only a
+// keyed hash of each code, never the code. Wrong guesses are capped for everyone together (CODE_FAILS_PER_WINDOW).
+export const CODE_TTL_S = 600;
+export const CODE_FAILS_PER_WINDOW = 5;
+export const CODE_FAIL_WINDOW_S = 600;
+const CODE_ALPHABET = "ABCDEFGHJKMNPQRSTUVWXYZ23456789";   // no 0/O, 1/I/L: easy to read off one screen, type on another
+export function makeCode() {
+  const bytes = randomBytes(8);
+  return Array.from(bytes, b => CODE_ALPHABET[b % CODE_ALPHABET.length]).join("");
+}
+export function normCode(s) { return String(s || "").toUpperCase().replace(/[^A-Z0-9]/g, ""); }
+export function showCode(code) { return `${code.slice(0, 4)}-${code.slice(4)}`; }
+export function codeHash(code, boardKey) {
+  return createHmac("sha256", String(boardKey || "")).update("link-code-v1:" + normCode(code)).digest("base64url").slice(0, 32);
+}
+// Issue a code into the store state; returns the code (shown once, never stored).
+export function issueCode(state, boardKey, nowS = Math.floor(Date.now() / 1000)) {
+  const code = makeCode();
+  state.codes = [...(state.codes || []).filter(c => c && Number(c.e) > nowS), { h: codeHash(code, boardKey), e: nowS + CODE_TTL_S }];
+  return code;
+}
+// Try a typed code. Returns "ok" (used up now), "limited" (too many wrong codes lately) or "bad". Mutates state.
+export function redeemCode(state, typed, boardKey, nowS = Math.floor(Date.now() / 1000)) {
+  state.codeFails = (state.codeFails || []).filter(t => Number(t) > nowS - CODE_FAIL_WINDOW_S);
+  if (state.codeFails.length >= CODE_FAILS_PER_WINDOW) return "limited";
+  state.codes = (state.codes || []).filter(c => c && Number(c.e) > nowS);
+  const code = normCode(typed);
+  const h = code.length === 8 ? codeHash(code, boardKey) : "";
+  const hit = h ? state.codes.findIndex(c => same(c.h, h)) : -1;
+  if (hit < 0) { state.codeFails.push(nowS); return "bad"; }
+  state.codes.splice(hit, 1);
+  return "ok";
+}
+
+// "web app" when the page told us it runs as the Home Screen app, "Safari"/other browser from the user agent.
+export function deviceKind(req, app) {
+  const name = deviceName(req.headers && req.headers["user-agent"]);
+  return app === "webapp" ? name.replace(/ (Safari|web app \/ in-app browser)$/, "") + " Home Screen app"
+    : app === "browser" ? name.replace(/ web app \/ in-app browser$/, " browser") : name;
 }

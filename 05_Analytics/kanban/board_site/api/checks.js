@@ -11,7 +11,7 @@
 // The change stamp: the issue's updated_at is the version. GET ?stamp=1 answers {version} only, and GET returns
 // stampUrl pointing there, so the Mini's every-minute check stays one small read (scripts/board_publish.py).
 
-import { tapAuth, setBenCookie, deviceName, clientIp, ipTag, OPEN_TAPS_PER_HOUR } from "../benauth.js";
+import { tapAuth, setBenCookie, deviceName, deviceKind, clientIp, ipTag, OPEN_TAPS_PER_HOUR } from "../benauth.js";
 
 const STORE = ["TheLaughingGod1986/orbit-with-ben", 219];
 const HISTORY_KEEP = 150;
@@ -96,7 +96,8 @@ export function parseStore(body) {
   const m = String(body || "").match(/```json\s*([\s\S]*?)```/);
   const j = m ? JSON.parse(m[1]) : {};
   return { checks: j.checks && typeof j.checks === "object" ? j.checks : {}, history: Array.isArray(j.history) ? j.history : [],
-    pairs: Array.isArray(j.pairs) ? j.pairs : [], audit: Array.isArray(j.audit) ? j.audit : [] };
+    pairs: Array.isArray(j.pairs) ? j.pairs : [], audit: Array.isArray(j.audit) ? j.audit : [],
+    codes: Array.isArray(j.codes) ? j.codes : [], codeFails: Array.isArray(j.codeFails) ? j.codeFails : [] };
 }
 
 // Keeps the body under GitHub's cap: drop handled ticks older than HANDLED_KEEP_DAYS, then trim history, then fail loudly.
@@ -110,7 +111,10 @@ export function pruneState(state, now = Date.now()) {
   const pairs = (state.pairs || []).filter(p => p && Number(p.e) * 1000 > now).slice(-50);
   // audit: taps from browsers without the studio_ben cookie ("open" taps, ../benauth.js): when, card, device, hashed IP
   const audit = (state.audit || []).slice(-AUDIT_KEEP);
-  return { checks, history: state.history.slice(-HISTORY_KEEP), pairs, audit };
+  // codes: hashes of unexpired one-time link codes (api/pair.js, J5551); codeFails: times of wrong codes, last hour
+  const codes = (state.codes || []).filter(c => c && Number(c.e) * 1000 > now).slice(-10);
+  const codeFails = (state.codeFails || []).filter(t => Number(t) * 1000 > now - 3600000).slice(-50);
+  return { checks, history: state.history.slice(-HISTORY_KEEP), pairs, audit, codes, codeFails };
 }
 
 export function renderStore(state, now = Date.now()) {
@@ -165,8 +169,28 @@ export default async function handler(req, res) {
       return res.status(200).json({ checks: state.checks, at: new Date().toISOString(), version, stampUrl, ben: !!how });
     }
     if (req.method !== "POST") return res.status(405).json({ error: "GET or POST" });
-    if (!how) return res.status(401).json({ error: "This phone isn't linked to the board yet. Open your board link once, or ask for a new link.", linked: false });
-    const b = await readBody(req);
+    const b = await readBody(req).catch(() => ({}));
+    if (!how) {
+      // J5551: say which jar refused (Home Screen app or a browser) and log a real refused tap in the audit, with the
+      // device kind and a hashed IP only. Dry runs and anything over the hourly cap are not written.
+      const app = b && b.app === "webapp" ? "webapp" : b && b.app === "browser" ? "browser" : "";
+      const device = deviceKind(req, app);
+      if (!b.dryRun && ID.test(String(b.id || ""))) {
+        try {
+          const { state } = await load();
+          const hourAgo = Date.now() - 3600000;
+          if ((state.audit || []).filter(a => Date.parse(a.at) > hourAgo).length < OPEN_TAPS_PER_HOUR) {
+            state.audit = [...(state.audit || []), { at: new Date().toISOString(), id: b.id, op: "refused", device,
+              host: String(req.headers.host || "").slice(0, 40), ip: ipTag(clientIp(req), process.env.BOARD_KEY) }];
+            await save(state);
+          }
+        } catch (e) { console.log(`checks: refused tap not audited: ${String(e && e.message || e).slice(0, 120)}`); }
+      }
+      console.log(`checks ${String(b.id || "").slice(0, 48)} refused: not linked (${device})`);
+      const where = app === "webapp" ? "the Home Screen app" : `this browser (${device})`;
+      return res.status(401).json({ linked: false, device, app,
+        error: `Not linked in ${where} yet. Open the link file, then type the code it shows in the Link this phone box.` });
+    }
     if (!ID.test(String(b.id || ""))) return res.status(400).json({ error: "bad id" });
     // dryRun: proves this phone can post (auth + id + the line it would post) without saving or posting anything.
     if (b.dryRun) {

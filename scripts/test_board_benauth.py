@@ -22,9 +22,11 @@ class PageNeverAsksForACode(unittest.TestCase):
     def test_checks_api_uses_benauth_and_has_dry_run(self):
         js = (SITE / "api/checks.js").read_text()
         self.assertIn("const how = tapAuth(req);", js)
-        self.assertIn("if (!how) return res.status(401)", js)
+        self.assertIn("if (!how) {", js)
+        self.assertLess(js.index("if (!how) {"), js.index("return res.status(401)"))
+        self.assertLess(js.index("return res.status(401)"), js.index("if (b.dryRun) {"))
         self.assertIn("b.dryRun", js)
-        self.assertLess(js.index("if (b.dryRun)"), js.index("await save(state)"))
+        self.assertLess(js.index("if (b.dryRun) {"), js.rindex("await save(state)"))   # a tick is never saved before a dry run returns
 
     def test_no_dialogs_on_the_buttons(self):
         # Ben, 25 Oct 13:34: Approve / Request changes / comment / Send to the Chief just go, with a toast, never a dialog
@@ -75,7 +77,30 @@ console.log(JSON.stringify({ status: out.status, json: out.json, cookie: out.hea
         for body in ({"id": "OWB-S3", "dryRun": True, "doc": self.doc}, {"id": "OWB-S3", "doc": self.doc}, {"id": "!"}):
             r = self.run_handler(body)
             self.assertEqual(r["status"], 401, body); self.assertEqual(r["cookie"], "")
-            self.assertEqual(r["posted"], []); self.assertEqual(r["patched"], [])
+            self.assertEqual(r["posted"], [])
+            self.assertFalse(r["json"]["linked"])
+            # J5551: only a real tap is written to the audit, as "refused", never a dry run or a bad id
+            if body.get("dryRun") or body["id"] == "!": self.assertEqual(r["patched"], [])
+            else:
+                self.assertEqual(len(r["patched"]), 1); self.assertIn('"op":"refused"', r["patched"][0])
+                self.assertNotIn('"checks":{"OWB-S3"', r["patched"][0])
+
+    def test_refused_tap_says_which_jar_and_logs_device_without_ip(self):
+        r = self.run_handler({"id": "OWB-S3", "doc": self.doc, "app": "webapp"})
+        self.assertEqual(r["status"], 401)
+        self.assertIn("Home Screen app", r["json"]["error"]); self.assertIn("type the code", r["json"]["error"])
+        self.assertIn('"device":"iPhone Home Screen app"', r["patched"][0])
+        self.assertNotIn("203.0.113.7", json.dumps(r))
+        safari = {"user-agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1"}
+        r = self.run_handler({"id": "OWB-S3", "doc": self.doc, "app": "browser"}, safari)
+        self.assertIn("iPhone Safari", r["json"]["error"]); self.assertIn('"device":"iPhone Safari"', r["patched"][0])
+
+    def test_refused_taps_stop_writing_at_the_hourly_cap(self):
+        import datetime
+        now = datetime.datetime.now(datetime.timezone.utc).isoformat()
+        audit = json.dumps([{"at": now, "id": "OWB-001", "op": "refused"}] * 20)
+        r = self.run_handler({"id": "OWB-S3", "doc": self.doc}, audit=audit)
+        self.assertEqual(r["status"], 401); self.assertEqual(r["patched"], [])
 
     def test_dry_run_from_uncookied_phone_succeeds_when_open_taps_are_on(self):
         r = self.run_handler({"id": "OWB-S3", "dryRun": True, "doc": self.doc}, env=self.OPEN)
@@ -123,6 +148,76 @@ console.log(JSON.stringify({ status: out.status, json: out.json, cookie: out.hea
         audit = json.dumps([{"at": now, "id": "OWB-001", "op": "ok"}] * 20)
         r = self.run_handler({"id": "OWB-S3", "doc": self.doc}, audit=audit, env=self.OPEN)
         self.assertEqual(r["status"], 429); self.assertEqual(r["posted"], [])
+
+
+@unittest.skipUnless(shutil.which("node"), "node not installed")
+class LinkCode(unittest.TestCase):
+    """J5551: the pair link shows a one-time code; typing it in the Home Screen app links that app's own cookie jar."""
+    RUN = """import pair from "./api/pair.js";
+import { makeSession, signPair, codeHash } from "./benauth.js";
+let body = "x\\n\\n```json\\n" + JSON.stringify(__STORE__) + "\\n```\\n";
+const patched = [];
+globalThis.fetch = async (url, init = {}) => {
+  if (init.method === "PATCH") { body = JSON.parse(init.body).body; patched.push(body); return { ok: true, json: async () => ({ updated_at: "t2" }) }; }
+  return { ok: true, json: async () => ({ updated_at: "t1", body }) };
+};
+process.env.BOARD_KEY = "k1"; process.env.BOARD_GH_TOKEN = "t"; process.env.WATCH_LINK_SECRET = "w1";
+const now = Math.floor(Date.now() / 1000);
+async function call(query, reqBody, cookie = "") {
+  const out = { headers: {} };
+  const res = { setHeader(k, v) { out.headers[k.toLowerCase()] = v; }, status(c) { out.status = c; return this; },
+    json(j) { out.json = j; return this; }, send(b) { out.body = b; return this; } };
+  await pair({ method: "POST", headers: { host: "board.example", cookie }, query, body: reqBody === undefined ? undefined : JSON.stringify(reqBody) }, res);
+  return { status: out.status, json: out.json, cookie: out.headers["set-cookie"] || "" };
+}
+const link = { n: "abcdefghijklmnopqrstuv", e: String(now + 3600) }; link.s = signPair("w1", link.n, link.e);
+const out = [];
+__STEPS__
+console.log(JSON.stringify({ out, patched, hash: codeHash("ABCDEFGH", "k1") }));"""
+
+    def run_steps(self, steps, store=None):
+        st = store or {"checks": {}, "history": [], "pairs": [], "audit": []}
+        code = self.RUN.replace("__STORE__", json.dumps(st)).replace("__STEPS__", steps)
+        r = subprocess.run(["node", "--input-type=module", "-e", code], cwd=SITE, capture_output=True, text=True)
+        self.assertEqual(r.returncode, 0, r.stderr)
+        return json.loads(r.stdout.strip().splitlines()[-1])
+
+    def test_link_shows_code_and_code_links_another_jar_once(self):
+        r = self.run_steps("""const a = await call(link); out.push(a);
+out.push(await call({}, { code: a.json.code.toLowerCase() }));
+out.push(await call({}, { code: a.json.code }));""")
+        a, b, c = r["out"]
+        self.assertEqual(a["status"], 200); self.assertRegex(a["json"]["code"], r"^[A-HJKMNP-Z2-9]{4}-[A-HJKMNP-Z2-9]{4}$")
+        self.assertTrue(a["cookie"].startswith("studio_ben=v1."))
+        self.assertEqual(b["status"], 200); self.assertTrue(b["json"]["ok"])               # typed in another jar
+        self.assertTrue(b["cookie"].startswith("studio_ben=v1.")); self.assertIn("HttpOnly", b["cookie"])
+        self.assertEqual(c["status"], 401); self.assertEqual(c["cookie"], "")              # single use
+        code = a["json"]["code"].replace("-", "")
+        for body in r["patched"]: self.assertNotIn(code, body)                             # only a hash is stored
+
+    def test_expired_code_refused(self):
+        store = {"checks": {}, "history": [], "pairs": [], "audit": [], "codes": [{"h": "__H__", "e": 1}]}
+        r = self.run_steps("""out.push(await call({}, { code: "ABCD-EFGH" }));""", store)
+        self.assertEqual(r["out"][0]["status"], 401)
+        live = dict(store, codes=[{"h": r["hash"], "e": 9999999999}])
+        r = self.run_steps("""out.push(await call({}, { code: "abcd efgh" }));""", live)
+        self.assertEqual(r["out"][0]["status"], 200); self.assertTrue(r["out"][0]["cookie"].startswith("studio_ben="))
+
+    def test_rate_limit_blocks_even_a_right_code(self):
+        import time
+        fails = [int(time.time()) - 30] * 5
+        r0 = self.run_steps("out.push(1);")
+        store = {"checks": {}, "history": [], "pairs": [], "audit": [], "codes": [{"h": r0["hash"], "e": 9999999999}], "codeFails": fails}
+        r = self.run_steps("""out.push(await call({}, { code: "ABCDEFGH" }));""", store)
+        self.assertEqual(r["out"][0]["status"], 429); self.assertEqual(r["out"][0]["cookie"], "")
+        r = self.run_steps("""for (let i = 0; i < 6; i++) out.push(await call({}, { code: "ZZZZZZZZ" }));""")
+        self.assertEqual([x["status"] for x in r["out"]], [401] * 5 + [429])
+
+    def test_used_link_gives_no_code_and_linked_browser_gets_one(self):
+        r = self.run_steps("""const a = await call(link); out.push(a); out.push(await call(link));
+out.push(await call(link, undefined, "studio_ben=" + makeSession("k1")));""")
+        self.assertEqual(r["out"][1]["status"], 401); self.assertNotIn("code", r["out"][1]["json"])
+        self.assertEqual(r["out"][2]["status"], 200); self.assertIn("code", r["out"][2]["json"])
 
 
 @unittest.skipUnless(shutil.which("node"), "node not installed")
