@@ -1,5 +1,5 @@
 {
-  "next_id": 5548,
+  "next_id": 5549,
   "jobs": [
     {
       "id": "J0001",
@@ -515288,6 +515288,35 @@
         "OWB:034",
         "OWB:031"
       ]
+    },
+    {
+      "id": "J5548",
+      "title": "OWB 028: correct night-sky Short description parent title after J5547",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief approval: Codex acting Chief, J5547 review, 11 Dec 2026. PR #1896 audit accepted and merged. Perform only the following live description correction on OWB Short lsOCcIYCud0 (film 028).\n\nClaim before work. Use Orbit Studio CDP 9223 and reuse_page; acquire the normal shared Studio lock, do not bypass another writer with a newly named lock. Reload the Short and parent F-jImX5h7ws, confirm channel UC_esArsDKd3GJvOkeO0DUog, Public state and current descriptions/title. Preserve and sync any newer hand edits into versioned listing records, status.json and UPLOADS.json as applicable. If the proposed correction conflicts with a newer edit or parent title, stop with both versions for Chief.\n\nApproved replacement of description line 1 only:\nWhat Happens When a Star Enters Our Solar System?\n\nExpected old line:\nWhat Happens When a Star Passes Through Our Solar System?\n\nKeep all bytes after the first newline identical to the fresh live description, including parent link https://www.youtube.com/watch?v=F-jImX5h7ws. If already corrected, record verified no-op. Preserve Short title, tags, thumbnail/tests, Related F-jImX5h7ws, privacy and schedule. Do not play any public video. No other changes or spend authorised.\n\nAfter saving, reload Studio and read Data API to prove exact description, unchanged tail hash and protected fields. Commit sanitised before/after receipt plus versioned listing records from a clean worktree; never rewrite uploaded manifests. Report on studio thread from file. Do not close until records are merged and readback is verified.\n\nExisting unrelated waits remain J5023 (20 Dec 18:05Z), J5220 (13 Dec 18:05Z) and J5522 (12 Dec 21:30Z). No duplicate work on these. Audit evidence: 05_Analytics/live_fixes/2026-12-11_J5547.md and accompanying JSON. DOI HTTP 403s are unresolved accessibility checks, not proof of broken links or successful source verification.\n",
+      "ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1896",
+      "film": "028",
+      "stage": "upload",
+      "after": "J5547",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-11T21:38Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T21:38Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Read the current listing, correct its first line and verify the saved description",
+      "kind": "studio",
+      "plain": "Correct the linked film name in the Gliese night-sky Short description"
     }
   ],
   "focus": [
