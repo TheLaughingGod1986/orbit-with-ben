@@ -1,5 +1,5 @@
 {
-  "next_id": 5466,
+  "next_id": 5467,
   "jobs": [
     {
       "id": "J0001",
@@ -507634,6 +507634,35 @@
       "taskKeys": [
         "WW2:021"
       ]
+    },
+    {
+      "id": "J5466",
+      "title": "WW2 021: Chief ruling on pre-lock topic/title feasibility (J5465 review, PR #452)",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "# WW2 021 Atlantic Wall: Chief ruling on pre-lock feasibility (from J5465)\n\nRead the worker review note in OWB PR #1877 (`jobs/reviews/J5465/REVIEW.md`) and WW2 PR #452 (head `f6102000ec73c253676d99f39187b3ef58a1e12a`, CI green).\n\nChief calls needed:\n1. Merge WW2 PR #452 (records verified by J5465: hashes match, J5399 KEEP files left as they were) and OWB PR #1877 (review note).\n2. Rule E go/no-go on the failure angle. Worker recommendation: GO. The hook question `why did the atlantic wall fail` / `why the atlantic wall fail so quickly` is long-tail (vidIQ Very low), but it meets Rule 2 through signed-out autocomplete and the 6/10 page-one gap. The searched name `atlantic wall` carries the demand (43,905/mo, comp 47). No 5-credit lookup, because it cannot change the call.\n3. Title choice from PACKAGING section 2. The 2,400-mile title stays held (J5339).\n4. If GO: release the queued thumbnail-lane job (three archive thumbnail builds and checks) that waits on this job.\n\nNo package or script lock is requested; thumbnails are still unbuilt. Keep J5319 DONE, the 30 Dec ElevenLabs hold and Ben's watch gate as they are.\n",
+      "ref": "J5465; OWB PR #1877; WW2 PR #452",
+      "film": "021",
+      "stage": "topic",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-11T04:11Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T04:11Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Rule on topic go/no-go, title and merges for the Atlantic Wall film",
+      "kind": "chief",
+      "plain": "Decide whether the Atlantic Wall film goes ahead on its 'why did it fail' angle and pick its title"
     }
   ],
   "focus": [
