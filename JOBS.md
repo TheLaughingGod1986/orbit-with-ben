@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5516 | mini | blocked | claudecode | – | studio · Package and upload WW2 010 long v03 (Hobart's Funnies: Why D-Day Needed Custom Tanks) Private, 2026-12-22T17:00Z |  |
 | J5522 | mini | blocked | – | – | studio · OWB calm films: link the sleep film and the Journey film to each other once the sleep film is live |  |
 | J5526 | mini | blocked | – | – | 064 upload · studio · OWB 064 Every Planet: post and pin its comment once it is Public (Wed 16 Dec 18:00Z) |  |
-| J5528 | mini | open | – | – | review · Verify condition for J3583 |  |
+| J5528 | mini | claimed | claudecode | 2026-12-11T21:01Z | review · Verify condition for J3583 |  |
 | J5529 | mini | open | – | – | review · Verify condition for J3584 |  |
 | J5530 | mini | open | – | – | review · Verify condition for J3585 |  |
 
