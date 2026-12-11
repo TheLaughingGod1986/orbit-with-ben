@@ -1,5 +1,5 @@
 {
-  "next_id": 5469,
+  "next_id": 5470,
   "jobs": [
     {
       "id": "J0001",
@@ -507815,6 +507815,35 @@
       "taskKeys": [
         "WW2:005"
       ]
+    },
+    {
+      "id": "J5469",
+      "title": "WW2 005: Chief closeout of superseded J4536 hold and leftover doc items",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "Close superseded blocked job J4536 (\"WW2 005: hold scheduled Facebook clip pending required AI label\") so the relay stops queueing repeated worker verification checks (J5310, J5375, J5423, J5468).\n\nVerified current state (11 Dec 2026, J5468):\n- J4564 (PR #1681 merged 3 Dec) added direct Meta Graph API Reels publishing with `is_ai_generated: true`.\n- J4674 (done by Chief claude 4 Dec; OWB PR #1702, WW2 PR #303 merged) deleted Buffer draft `6b107d4506e10dd98ff77e63` (verified `null` post-delete) and sent St Nazaire clip `cc6507acaf8` via Meta Reels API (`meta:2961724417539439`, Field Order History Page `1402202226319594`, `is_ai_generated: true` sent and accepted on finish). J4684 confirmed `published=true` at `2026-12-04T00:47:01Z`.\n- On `origin/main`, `00_Brand/Channel-Setup/social/ww2/BUFFER_POSTS.json` (last commit `522a29c490`) records `videos.cc6507acaf8.channels.facebook.postId = \"meta:2961724417539439\"` (`recordedAt: 2026-12-04T00:16:41.976Z`).\n- Local branch `codex/J4536-fb-hold` exists only on the Mini (OWB `b54daa659c`, WW2 `495196f`, NAS worktrees `/Volumes/data/mac-mini-archive/mini-tmp-scratch/2026-12-03/J4536-owb` and `J4536-ww2`); `origin` has no `J4536` branch and no PR in either repo. Do NOT publish `codex/J4536-fb-hold`: OWB `b54daa659c` would overwrite the live Meta Reels ledger record with the deleted Buffer draft.\n\nChief actions needed:\n1. Close J4536 directly:\n   `python3 scripts/jobs.py cancel J4536 --agent <chief> --note \"Superseded by J4564/J4674 (meta:2961724417539439); local branch codex/J4536-fb-hold abandoned unpublished\" --git`\n   (Note: `jobs.py done` requires a claimed job, so use `cancel` directly or `reopen` -> claim -> `done`.)\n2. Decide disposition of two concrete leftover doc items verified on `main`:\n   - `ww2/00_Brand/Channel-Setup/social/SOCIAL_PLAYBOOK.md` (commit `819731f`): line 48 worked Facebook example still reads `#WW2 #RoyalNavy #StNazaire` (missing `#WorldWar2` or `#MilitaryHistory` required by line 33's Always rule — J4536's requested fix never landed because `495196f` stayed local), and line 5 still describes Buffer-only posting without noting Meta Reels API (`J4564`/PR #1681).\n   - `orbit-with-ben/00_Brand/Channel-Setup/social/ww2/BUFFER_POSTS.json`: `videos.cc6507acaf8.clip.disclosure.decision` still says Facebook is caption-only via Buffer (from J4455), and Ben's visual confirmation of Meta's public AI info label on `meta:2961724417539439` (flagged by J4684) is still unrecorded.\n3. Optional hygiene: authorize cleanup/removal of stale local branch/worktrees `codex/J4536-fb-hold` (OWB + WW2) once J4536 is closed.\n\nNo spend, no YouTube/social changes.\n",
+      "ref": "",
+      "film": "005",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-11T04:27Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T04:27Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Close superseded J4536 and decide SOCIAL_PLAYBOOK.md hashtag fix and ledger disclosure wording",
+      "kind": "chief",
+      "plain": "Close superseded Facebook-clip hold J4536 and rule on two leftover social doc items"
     }
   ],
   "focus": [
