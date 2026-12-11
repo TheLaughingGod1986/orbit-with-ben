@@ -508718,9 +508718,14 @@
           "at": "2026-12-11T06:40Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T06:40Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Reconcile the final Atlantic Wall text checks and record the accepted outside read",
+      "remaining_action": "Reading J5385 PR #431 and OWB J5385 ruling to determine whether changed-line claims check and fresh stranger read already exist",
       "kind": "review",
       "plain": "Check the final Atlantic Wall script has had its fresh outside read before the package is locked",
       "rerouted_from": {
@@ -508735,12 +508740,19 @@
       "model": "gemini-argon",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-11T06:40Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J5385 reports and v04-to-v06 diff",
+          "Perform independent stranger read of NARRATION_v06",
+          "Perform changed-line claims check against SOURCES and CLAIMS_CHECK_v02",
+          "Write VIEWER_TEST_v06, update status.json, open WW2 PR and report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:021"
+      ]
     },
     {
       "id": "J5476",
