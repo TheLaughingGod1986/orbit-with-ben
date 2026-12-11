@@ -515563,19 +515563,29 @@
           "at": "2026-12-11T23:31Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T23:31Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Find why the phone unlinked, add code-based linking inside the Home Screen app, deploy, then deliver a fresh link file to iCloud",
+      "remaining_action": "Finding why the phone lost its link, then adding a typed code to link the Home Screen app",
       "due": "2026-12-12T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixes the board so Ben's phone stays linked when he opens it from the Home Screen, and sends him a fresh link",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-11T23:31Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Find why the phone shows not linked",
+          "Add the typed one-time code and clearer message",
+          "Tests",
+          "Preview deploy and pull request",
+          "Park for Chief review, then fresh link"
+        ]
       }
     }
   ],
