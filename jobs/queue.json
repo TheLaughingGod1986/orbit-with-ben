@@ -506493,9 +506493,14 @@
           "at": "2026-12-11T02:47Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T02:47Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Reconcile accepted Atlantic Wall repair with the remaining packaging and production gates",
+      "remaining_action": "Pull WW2/HOS, check capabilities, and inspect J5364/J5414/J5399/J5360/J5385",
       "kind": "review",
       "recheck_of": "J5364",
       "due": "2026-12-11T03:32:04+00:00",
@@ -506510,12 +506515,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-11T02:47Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read rules and J5364 history",
+          "Verify WW2 and OWB git evidence",
+          "Update J5364 and close J5455",
+          "Report outcome on studio thread"
+        ]
+      },
+      "taskKeys": [
+        "WW2:021"
+      ]
     },
     {
       "id": "J5456",
