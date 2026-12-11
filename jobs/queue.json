@@ -514529,13 +514529,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-11T20:13Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-11T19:59Z",
-      "result": "parked for Chief: merge PR #468 (head 01e2afd595b4743b3a9aaea91ef10667fc6cdce9, privacy review clean)",
+      "result": "",
       "history": [
         {
           "at": "2026-12-11T19:59Z",
@@ -514566,10 +514566,15 @@
           "at": "2026-12-11T20:14Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge PR #468 (head 01e2afd595b4743b3a9aaea91ef10667fc6cdce9, privacy review clean)"
+        },
+        {
+          "at": "2026-12-11T20:27Z",
+          "by": "codex",
+          "what": "rerouted to codex: Elected Chief taking publication completion after exact-head PR 468 merge; original J5535 remains held."
         }
       ],
       "remaining_action": "Park for Chief merge",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "publish_key": "ww2@01e2afd595",
       "mini_only": true,
@@ -514588,7 +514593,14 @@
       },
       "taskKeys": [
         "WW2:014"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "blocked",
+        "by": "claudecode"
+      }
     },
     {
       "id": "J5540",

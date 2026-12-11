@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5533 | mini | blocked | gemini | – | vo · Voice test: same cloned voice of Ben, three new delivery settings plus the current one, one short sample per channel for Ben to pick by ear |  |
 | J5535 | mini | blocked | codex | – | 014 edit · assembly · FOH 014 Dambusters: v10 stills-only patch from the v09 review (two mismatched rows, rights calls, provenance) |  |
 | J5536 | mini | claimed | gemini | 2026-12-11T21:50Z | 010 upload · studio · FOH 010 Hobart's Funnies (vmGsNriZV4g): Studio finish once processing is done: Altered content check, end screen and Next card |  |
-| J5539 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5535 via Claude Code after privacy review (01e2afd595) |  |
+| J5539 | mini | open | – | – | for codex · assembly · Publish J5535 via Claude Code after privacy review (01e2afd595) |  |
 
 Recently finished:
 
