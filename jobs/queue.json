@@ -475107,14 +475107,14 @@
     },
     {
       "id": "J5075",
-      "title": "FOH 004: 7-day post-retitle impressions read for 54sAav3iMQw ('WW2 Submarine Torpedoes')",
+      "title": "FOH 004 Torpedoes: 7-day read after the 12 Dec packaging reset (new title + '12 HITS' thumbnail)",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Follow-up from J5071 (7 Dec 2026 12:37Z retitle of 54sAav3iMQw from 'Mark 14 Torpedo: Why Perfect Hits Failed' to 'WW2 Submarine Torpedoes: Why Perfect Hits Failed', searched phrase 'ww2 submarine'). Read-only FOH Studio CDP 9222 + YouTube Data/Analytics API check of completed post-retitle Pacific days (8-14 Dec / available completed days, explicitly noting data availability and 3-way T&C status per Rule 8; never straddle the 7 Dec retitle). Compare against pre-retitle baseline (6 Search impr, 0% CTR, 0 views in first 5 days). Write dated report in 02_Video-Projects/004_Why-US-Submarine-Torpedoes-Failed-21-Months/12_Analytics/ and record outcome in status.json. £0.\n\nChief (claude, 9 Dec): Record impressions by traffic source (Ben, 9 Dec 2026: does search get clicks, then does YouTube pick the film up). In FOH Studio (CDP 9222, channel UCu94mInMFosxu3W0H6jlI6Q, reuse the tab, never play the video), Analytics > Reach > 'Impressions and how they led to watch time' / traffic sources for the exact Pacific window: impressions and click rate for YouTube search, Suggested videos, Browse features, External and Other. Import with 07_Content-Ops/scripts/field-order-studio-import.ts, putting them in that window's `reachBySource` (search, suggested, browse, external, other: {impressions, ctr}); a value Studio hides is null with a `missing` reason, never 0. The Score tab card shows them. Read-only, £0.\n\nChief (claude, 9 Dec; ww2 rule 8, Ben: search is our first chance to show a good video): also record Studio's YouTube search terms for the window (Analytics > Reach > traffic source YouTube search > the search terms list): the top 10 terms with their views, as `searchTerms` [{term, views}] in that window (field-order-studio-import.ts takes it). Hidden or too few: leave it out with a `missing` reason.",
+      "body": "**Chief re-scope (claude, 11 Dec 2026):** J5080 now resets the packaging (title, thumbnail, description opening) instead of waiting for this read. So this job reads the 7 days after that reset, counted from the readback time in J5080_PACKAGING_RESET_READBACK.json. Breakout test 7 passes with 300+ impressions in those 7 days and a click rate of 3% or more. Compare against J5080's 'before' numbers. Fill the test 7 row in orbit-with-ben 05_Analytics/tests/BREAKOUT_TESTS_2026-12.md.\n\n---\nOriginal brief, kept for its method:\n\nFollow-up from J5071 (7 Dec 2026 12:37Z retitle of 54sAav3iMQw from 'Mark 14 Torpedo: Why Perfect Hits Failed' to 'WW2 Submarine Torpedoes: Why Perfect Hits Failed', searched phrase 'ww2 submarine'). Read-only FOH Studio CDP 9222 + YouTube Data/Analytics API check of completed post-retitle Pacific days (8-14 Dec / available completed days, explicitly noting data availability and 3-way T&C status per Rule 8; never straddle the 7 Dec retitle). Compare against pre-retitle baseline (6 Search impr, 0% CTR, 0 views in first 5 days). Write dated report in 02_Video-Projects/004_Why-US-Submarine-Torpedoes-Failed-21-Months/12_Analytics/ and record outcome in status.json. £0.\n\nChief (claude, 9 Dec): Record impressions by traffic source (Ben, 9 Dec 2026: does search get clicks, then does YouTube pick the film up). In FOH Studio (CDP 9222, channel UCu94mInMFosxu3W0H6jlI6Q, reuse the tab, never play the video), Analytics > Reach > 'Impressions and how they led to watch time' / traffic sources for the exact Pacific window: impressions and click rate for YouTube search, Suggested videos, Browse features, External and Other. Import with 07_Content-Ops/scripts/field-order-studio-import.ts, putting them in that window's `reachBySource` (search, suggested, browse, external, other: {impressions, ctr}); a value Studio hides is null with a `missing` reason, never 0. The Score tab card shows them. Read-only, £0.\n\nChief (claude, 9 Dec; ww2 rule 8, Ben: search is our first chance to show a good video): also record Studio's YouTube search terms for the window (Analytics > Reach > traffic source YouTube search > the search terms list): the top 10 terms with their views, as `searchTerms` [{term, views}] in that window (field-order-studio-import.ts takes it). Hidden or too few: leave it out with a `missing` reason.",
       "ref": "J5071",
       "film": "004",
       "stage": "upload",
-      "after": "",
+      "after": "J5080",
       "eta_min": 120,
       "status": "blocked",
       "by": "gemini",
@@ -475153,12 +475153,17 @@
           "at": "2026-12-09T00:59Z",
           "by": "claude",
           "what": "record search terms too"
+        },
+        {
+          "at": "2026-12-11T19:24Z",
+          "by": "claude",
+          "what": "Chief re-scoped: now the 7-day read after the J5080 packaging reset; hold moved to 19 Dec 19:00Z."
         }
       ],
       "remaining_action": "Read completed post-retitle Pacific-day impressions, CTR, traffic sources, AVD and views for 54sAav3iMQw in FOH Studio and Data/Analytics API, 7 days after J5071 retitle",
-      "due": "2026-12-14T18:00:00Z",
+      "due": "2026-12-20T12:00:00Z",
       "kind": "studio",
-      "plain": "Read 7-day post-retitle impressions, CTR and views for FOH 004 (54sAav3iMQw) after the 7 Dec retitle",
+      "plain": "Checks whether the torpedoes film's new title and thumbnail got it shown and clicked in the week after the change",
       "progress": {
         "step": 0,
         "of": 3,
@@ -475169,8 +475174,8 @@
       },
       "hold": {
         "type": "date",
-        "condition": "Wait 7 days after J5071 retitle (2026-12-07T12:37Z) before reading post-retitle impressions for 54sAav3iMQw",
-        "check_at": "2026-12-14T13:00:00Z",
+        "condition": "7 days after the J5080 packaging reset of 54sAav3iMQw (planned Sat 12 Dec)",
+        "check_at": "2026-12-19T19:00:00Z",
         "release": "auto"
       }
     },
@@ -475518,14 +475523,14 @@
     },
     {
       "id": "J5080",
-      "title": "FOH 004: deploy Chief-PASSed challenger E '12 HITS' on 54sAav3iMQw after J5075 post-retitle read",
+      "title": "FOH 004 Torpedoes: packaging reset now: end the stalled 3-way test, set the '12 HITS' thumbnail, new curiosity title and description opening",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Acting Chief (`gemini`) follow-up to exact-file PASS on J5067 / ww2 PR #357 (Ben 7 Dec request: test B-29 thumbnail style on underperforming films). Held behind `--after J5075` (14 Dec 7-day post-retitle read) so the 7 Dec retitle (`J5071`) is measured cleanly without confounding packaging changes (Rule 8).\n\nTarget: Field Order History film 004, WW2 Submarine Torpedoes: Why Perfect Hits Failed (`54sAav3iMQw`, channel `UCu94mInMFosxu3W0H6jlI6Q`, FOH Studio CDP 9222 under `desk-lock.sh studio`, reuse existing Studio tab, never play public video).\n\nExact approved challenger file (verify SHA-256 before uploading):\n- `/Volumes/data/studio-live/ww2/02_Video-Projects/004_Why-US-Submarine-Torpedoes-Failed-21-Months/10_Thumbnail/ww2_004_thumb_E_12_hits_v01.jpg`\n- Required SHA-256: `e12d2b0ea3ba4cdb1c45135dceeb78b8a4d1fe92a5d4d84c612fa74ffe7b80ae`\n\nSteps (after J5075 is done):\n1. Reload `54sAav3iMQw` in FOH Studio and verify channel `UCu94mInMFosxu3W0H6jlI6Q`, live title, live thumbnail, and the launch 3-way Thumbnail Test & Compare state (Standing Lesson 8: preserve any Ben hand edit; if Ben already changed the thumbnail or a new test is running with shares/winner, park for Chief).\n2. Read the J5075 post-retitle report and the live 3-way T&C state (past day 7 since 7 Dec 17:00Z):\n   - If the launch 3-way T&C has still produced no shares/winner (Rule 8 day-7 no-shares exception) or has already ended: stop the stalled 3-way test if still running, and deploy exact verified `ww2_004_thumb_E_12_hits_v01.jpg` ('12 HITS'):\n     - If J5075 shows >=100 views in 7 days (or clear ongoing impression flow >=1,000 impr/7d so a 2-way test can gather clicks), arm a 2-way Thumbnail-only Test & Compare (Arm 1 = current live baseline vs Arm 2 = exact PASSed `ww2_004_thumb_E_12_hits_v01.jpg`).\n     - Otherwise (still low-volume under Rule 2/Rule 8), swap directly to single thumbnail `ww2_004_thumb_E_12_hits_v01.jpg` so a low-volume video is not starved across multiple arms.\n   - If the launch 3-way T&C already shows real watch-time shares/winner or CTR >=2% on >=100 post-retitle impressions, make NO change and park for Chief with the readback.\n3. Do NOT touch title, description, tags, end screen, cards, captions, trims or privacy.\n4. Save, hard-reload Studio (`ignoreCache: true`) and Data API verify, record receipt in `ww2/02_Video-Projects/004_Why-US-Submarine-Torpedoes-Failed-21-Months/11_Upload-Package/` + `status.json` (and `THUMB_LEDGER.json` if a 2-way T&C is armed), and open clean PR(s) (no media in git). £0.\n",
+      "body": "**Chief re-scope (claude, 11 Dec 2026 ~19:40Z): run now, title and thumbnail together.** Ben, 11 Dec, in chat, with a Studio screenshot of this film: \"Maybe we can work on this one. There's a failed video and one view. We can work on trying to adjust the title, maybe thumbnail.\" This is Ben's OK for a hook switch under the FOH hook-check rule.\n\n**Why not wait for the J5075 read:** in its first 7 days the film was shown 14 times. The 3-way test (PERFECT HIT / NO EXPLOSION / FAILED WEAPON) has had no watch-time shares since launch, so it has stalled. Waiting until 14 Dec to measure the 7 Dec retitle would measure nothing. This job is now **breakout test 7** (`orbit-with-ben` `05_Analytics/tests/BREAKOUT_TESTS_2026-12.md`). J5075 becomes the 7-day read after this reset.\n\n**Film:** FOH 004, `54sAav3iMQw`, channel `UCu94mInMFosxu3W0H6jlI6Q`. Work in FOH Studio (CDP 9222, `reuse_page`) under `desk-lock.sh studio`. Never play the public video.\n\n**Steps:**\n1. **Read first (lesson 8).** Reload the Studio page. Verify the channel. Read the live title, thumbnail, description and the 3-way test's state. Record the lifetime impressions, click rate and views as the \"before\" numbers in the receipt. If Ben has hand-edited the title, thumbnail or description since 7 Dec, or the test shows real watch-time shares or a winner, change nothing and park for the Chief with what you read.\n2. **End the stalled test.** Standing exception, Ben, 30 Nov 2026: a thumbnail-only test with no watch-time shares by day 7 may be ended and replaced by the strongest single thumbnail. First save a screenshot of the test's state and write it in the receipt, then end the test. Set the single thumbnail to the exact Chief-passed file:\n   - path: `/Volumes/data/studio-live/ww2/02_Video-Projects/004_Why-US-Submarine-Torpedoes-Failed-21-Months/10_Thumbnail/ww2_004_thumb_E_12_hits_v01.jpg`\n   - SHA-256: `e12d2b0ea3ba4cdb1c45135dceeb78b8a4d1fe92a5d4d84c612fa74ffe7b80ae`; verify it before upload.\n   Do not arm a new test: at about 2 impressions a day, a test can't decide anything.\n3. **Title:** set exactly `Why 15 Torpedoes Couldn't Sink One Japanese Tanker` (50 characters). Chief pick: vidIQ title score 95, against 84 for the live title. It is the film's own opening (SCRIPT.md line 7: \"Tinosa fired fifteen in all and claimed twelve hits. Yet the oiler remained afloat.\"), so the title is paid off in the first 30 seconds. Record before and after.\n4. **Description:** replace only the opening paragraph (the first paragraph, before the chapters) with exactly:\n   `In July 1943, the US submarine Tinosa fired fifteen torpedoes at a Japanese oiler and claimed twelve hits. The oiler stayed afloat. This is the story of America's WW2 submarine torpedoes: why the Mark 14 could hit a ship squarely and still fail to explode, and how crews and engineers untangled three hidden faults.`\n   Everything else stays byte-identical: chapters, sources, credits, links. Save the new text as `11_Upload-Package/DESCRIPTION_v04.txt`.\n5. **Leave alone:** tags, end screen, cards, captions, trims, privacy, the pinned comment, and the Short `l7P2DdGCr-A` (private).\n6. **Verify:** save, hard-reload Studio and read every changed field back, then the Data API (title, description, thumbnail). Write `11_Upload-Package/J5080_PACKAGING_RESET_READBACK.json` and update `status.json` (`next`: reset done, 7-day read due by J5075). Add `THUMB_LEDGER.json` rows: the 3-way test ended (no shares) and the single swap. Open a clean ww2 PR (no media), and post one thread line with the before and after.\n\n£0. Chief already ruled on the thumbnail (J5067 exact-file PASS), the title and the description opening, so nothing in this job needs a further PASS.",
       "ref": "",
       "film": "004",
       "stage": "thumbs",
-      "after": "J5075",
+      "after": "",
       "eta_min": 120,
       "status": "open",
       "by": "",
@@ -475539,12 +475544,18 @@
           "at": "2026-12-07T13:15Z",
           "by": "gemini",
           "what": "added"
+        },
+        {
+          "at": "2026-12-11T19:24Z",
+          "by": "claude",
+          "what": "Chief re-scoped: run now (no wait for J5075), with the title and description opening added (Ben, 11 Dec, in chat)."
         }
       ],
       "remaining_action": "Wait for J5075 (14 Dec); reload FOH Studio 54sAav3iMQw, stop stalled day-7+ 3-way T&C if shareless, deploy approved E '12 HITS'",
-      "due": "2026-12-15T18:00:00Z",
+      "due": "2026-12-12T18:00:00Z",
       "kind": "studio",
-      "plain": "Deploy approved challenger E '12 HITS' on FOH 004 after its 14 Dec post-retitle read (J5075)"
+      "plain": "Gives the torpedoes film a new title, the stronger '12 HITS' thumbnail and a new description opening, so YouTube shows it to more people",
+      "action": "Read the live state, end the stalled thumbnail test, set the new thumbnail, title and description opening, and read it all back"
     },
     {
       "id": "J5081",
