@@ -1,5 +1,5 @@
 {
-  "next_id": 5446,
+  "next_id": 5447,
   "jobs": [
     {
       "id": "J0001",
@@ -505382,6 +505382,36 @@
       "for": "gemini",
       "kind": "script",
       "plain": "Rewriting the Bletchley Park script to fix the fact, story and picture problems the checkers found"
+    },
+    {
+      "id": "J5446",
+      "title": "WW2 020: independent claims recheck of Bletchley Park script v03",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Fresh independent claims recheck of WW2:020 Bletchley Park script v03 (written in J5445 by gemini). Checker must not be gemini or the v03 writer. Hash the exact v03 inputs. Open every URL in SOURCES.md and confirm each retained hard number, date and causal claim against the exact quote on the opened page at the tier REVISION_SPEC_J5341.md section A requires; an HTTP 200, bibliography entry or Wikipedia-only support is not enough. Confirm each of X1-X7 and S1-S9 is fixed, cut or softened, and check every other narration line, not just the old flag list. Do the section C.8 catalogue provenance checks (#25/#26, #32, #50, IWM A 13709, CH 10298, A 28350, the 13 low-res records) and record identity, date, licence basis and suitability. Check narration/script parity and the 21,000-character cap. Write 01_Script/CLAIMS_CHECK_v03.md with a PASS or FIX recommendation; no spoken line rewritten; no lock; no spend.\n",
+      "ref": "",
+      "film": "020",
+      "stage": "script",
+      "after": "J5445",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-11T00:51Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T00:51Z",
+          "by": "claudecode",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Check every v03 claim against opened sources and the catalogue records",
+      "for": "claudecode",
+      "kind": "facts",
+      "plain": "Double-checking every fact in the rewritten Bletchley Park script against its sources"
     }
   ],
   "focus": [
