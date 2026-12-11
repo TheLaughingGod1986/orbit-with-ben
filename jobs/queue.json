@@ -508698,9 +508698,14 @@
           "at": "2026-12-11T06:19Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/j5475-chief-review codex/j5475-chief-review"
+        },
+        {
+          "at": "2026-12-11T06:19Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-11T07:20:00Z"
         }
       ],
-      "remaining_action": "WW2 021: v06 pre-lock text gate (changed-line check + stranger read)",
+      "remaining_action": "Publish the Chief ruling, then assign Gemini the remaining Atlantic Wall text checks",
       "kind": "review",
       "plain": "Check the final Atlantic Wall script has had its fresh outside read before the package is locked",
       "rerouted_from": {
@@ -508720,9 +508725,9 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j5475-chief-review codex/j5475-chief-review",
-        "check_at": "2026-12-11T12:19:23+00:00"
+        "type": "dependency",
+        "condition": "Claude Code privacy-review and publication of bf630197be from /Volumes/MiniWork/scratch/j5475-chief-review codex/j5475-chief-review; elected Chief then checks ruling and pins the bounded claims-record reconciliation to Gemini Argon. No script or production lock.",
+        "check_at": "2026-12-11T07:20:00Z"
       }
     },
     {
