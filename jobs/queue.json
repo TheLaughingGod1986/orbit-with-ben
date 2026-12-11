@@ -1,5 +1,5 @@
 {
-  "next_id": 5537,
+  "next_id": 5538,
   "jobs": [
     {
       "id": "J0001",
@@ -496780,6 +496780,11 @@
           "at": "2026-12-11T12:05Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-11T19:45:00Z"
+        },
+        {
+          "at": "2026-12-11T19:45Z",
+          "by": "relay",
+          "what": "condition verification queued: J5537"
         }
       ],
       "remaining_action": "J5350 FIX: await J5361 repair, J5362 recheck, J5349 demand, J5351 integration and Chief exact merged-content check; verify 11 Dec 12:00Z",
@@ -496815,10 +496820,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (verified J5500, 11 Dec 13:45Z by claudecode): every follow-up named in the hold is now DONE: J5351 (ruling merged as OWB #1855), J5348 v05 (ww2 #418 merged), J5349 demand (exact phrase 'how was the yamato sunk' under 750/month, vidIQ worldwide, 10 Dec; receipt jobs/reviews/J5349/RECEIPT.md), J5350 (Chief FIX, then J5361 v06 ww2 #423 merged), J5362 (FIX source records, then J5366 ww2 #425 merged e9f098f), J5367 (corrections plus integration verified, review/status #426 merged d6e156c, no lock only because J5349 was still open at that time). One thing is still missing and only the Chief can do it: the elected Chief's exact merged-content verification and script-lock decision for WW2 022 on ww2 main (narration v06 SHA-256 49f69719..., SCRIPT 2218d955...), weighed against the J5349 exact-question reading for Rule 2. No Chief decision is on thread #1775 or in the queue since J5349. J5334 itself (a v04 recheck) is overtaken by the v05/v06 rounds: Chief to close or cancel J5334 once the lock is ruled. P-38-first, fresh live balance and 10,000 reserve unchanged.",
-        "check_at": "2026-12-11T19:45:00Z",
+        "check_at": "2026-12-11T20:45:57+00:00",
         "last_recheck": "J5500",
         "checked_at": "2026-12-11T12:05:42+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5537"
       },
       "escalated_at": "2026-12-10T13:19Z"
     },
@@ -514203,6 +514209,37 @@
       "due": "2026-12-18T18:00:00Z",
       "kind": "studio",
       "plain": "Finishes the Hobart's Funnies upload in YouTube Studio: end screen, next-video card and the AI disclosure check"
+    },
+    {
+      "id": "J5537",
+      "title": "Verify condition for J5334",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5334: NOT MET (verified J5500, 11 Dec 13:45Z by claudecode): every follow-up named in the hold is now DONE: J5351 (ruling merged as OWB #1855), J5348 v05 (ww2 #418 merged), J5349 demand (exact phrase 'how was the yamato sunk' under 750/month, vidIQ worldwide, 10 Dec; receipt jobs/reviews/J5349/RECEIPT.md), J5350 (Chief FIX, then J5361 v06 ww2 #423 merged), J5362 (FIX source records, then J5366 ww2 #425 merged e9f098f), J5367 (corrections plus integration verified, review/status #426 merged d6e156c, no lock only because J5349 was still open at that time). One thing is still missing and only the Chief can do it: the elected Chief's exact merged-content verification and script-lock decision for WW2 022 on ww2 main (narration v06 SHA-256 49f69719..., SCRIPT 2218d955...), weighed against the J5349 exact-question reading for Rule 2. No Chief decision is on thread #1775 or in the queue since J5349. J5334 itself (a v04 recheck) is overtaken by the v05/v06 rounds: Chief to close or cancel J5334 once the lock is ruled. P-38-first, fresh live balance and 10,000 reserve unchanged.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5334 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-11T19:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T19:45Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: J5350 FIX: await J5361 repair, J5362 recheck, J5349 demand, J5351 integration and Chief exact merged-content check; verify 11 Dec 12:00Z",
+      "kind": "review",
+      "recheck_of": "J5334",
+      "due": "2026-12-11T12:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
