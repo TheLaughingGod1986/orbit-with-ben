@@ -512286,9 +512286,14 @@
           "at": "2026-12-11T17:21Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Verified NAS master hobarts_funnies_cut_captions_v03.mp4 (sha256 ab762316..., 1,272,295,632 bytes, 1920x1080 25fps, 1416.76s, mov_text captions), chapters, sources, and live FOH YouTube Data API (13 uploads; only 12 Dec and 15 Dec scheduled; 2026-12-22T17:00:00Z confirmed empty)."
+        },
+        {
+          "at": "2026-12-11T17:23Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Visually verified J5434 Options A (FIRED. RECALLED., IWM H 20697) and B (43 STEEL CHAINS, IWM H 38079), added Option C (120-YARD FLAME, IWM TR 2313 1944 official colour) and unified 3-crop 168x94 phone comparison sheet on NAS (J5516_3crop_v01)."
         }
       ],
-      "remaining_action": "Inspect J5434 thumbnails A/B and add close-crop Option C so Chief has all 3 Rule-2 options",
+      "remaining_action": "Build complete 11_Upload-Package (manifest, title, description, chapters, captions, pinned comment, review) and run youtube:package --dry-run",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -512311,9 +512316,9 @@
         "handled": true
       },
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-11T17:21Z",
+        "at": "2026-12-11T17:23Z",
         "by": "gemini",
         "plan": [
           "Verify v03 master, sources, chapters and live YouTube slots",
@@ -512321,7 +512326,7 @@
           "Build listing package and run youtube:package dry-run",
           "Open listing PR and park Chief selection/merge before upload"
         ],
-        "note": "Verified NAS master hobarts_funnies_cut_captions_v03.mp4 (sha256 ab762316..., 1,272,295,632 bytes, 1920x1080 25fps, 1416"
+        "note": "Visually verified J5434 Options A (FIRED. RECALLED., IWM H 20697) and B (43 STEEL CHAINS, IWM H 38079), added Option C ("
       },
       "taskKeys": [
         "WW2:010"
