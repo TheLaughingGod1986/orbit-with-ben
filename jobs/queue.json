@@ -513891,16 +513891,21 @@
           "at": "2026-12-11T19:23Z",
           "by": "gemini",
           "what": "step 0 of 6 done"
+        },
+        {
+          "at": "2026-12-11T19:25Z",
+          "by": "gemini",
+          "what": "step 1 of 6 done: Balance 62,455 chars left (reset 30 Dec); HOS open VO reserve ~25,252 chars; targets FOH:006, OWB:064, HOS:011 located"
         }
       ],
-      "remaining_action": "Check ElevenLabs live balance, HOS open VO estimates, and locate channel scripts and VO stems",
+      "remaining_action": "Design and add sampler mode + tests to orbit_voice.py and vo_take.py in clean worktree",
       "due": "2026-12-14T12:00:00Z",
       "kind": "vo",
       "plain": "Records a short sample of Ben's narrator voice in a few different styles for each channel, so Ben can pick the one that sounds best",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
-        "at": "2026-12-11T19:23Z",
+        "at": "2026-12-11T19:25Z",
         "by": "gemini",
         "plan": [
           "Check balance and locate scripts",
@@ -513909,8 +513914,14 @@
           "Record and verify B/C/D takes",
           "Render shuffled A-D watch cards",
           "Write report, awaits, and commit"
-        ]
-      }
+        ],
+        "note": "Balance 62,455 chars left (reset 30 Dec); HOS open VO reserve ~25,252 chars; targets FOH:006, OWB:064, HOS:011 located"
+      },
+      "taskKeys": [
+        "OWB:064",
+        "HOS:011",
+        "WW2:006"
+      ]
     }
   ],
   "focus": [
