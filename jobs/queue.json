@@ -514940,13 +514940,13 @@
       "stage": "edit",
       "after": "J5541",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-11T20:45Z",
-      "eta": "2026-12-11T22:45Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-11T20:42Z",
-      "result": "",
+      "result": "parked for independent acceptance J5544: v11 delivered and SHA-verified e5e3d5d12911fc04182ad15562916fb9eca2465b1b01822d34bb878828fdfc73; PR470 green, commit 1ab294e. J5535 stays held; no production PASS or v08 approval inheritance.",
       "history": [
         {
           "at": "2026-12-11T20:42Z",
@@ -514987,6 +514987,11 @@
           "at": "2026-12-11T20:56Z",
           "by": "codex",
           "what": "step 4 of 4 done: Delivered v11 SHA e5e3d5d12911fc04; v09/v10/v11 watch order verified; PR470 green, commit 1ab294e pushed; independent acceptance J5544 open for Gemini. No production PASS claimed"
+        },
+        {
+          "at": "2026-12-11T20:56Z",
+          "by": "codex",
+          "what": "blocked: parked for independent acceptance J5544: v11 delivered and SHA-verified e5e3d5d12911fc04182ad15562916fb9eca2465b1b01822d34bb878828fdfc73; PR470 green, commit 1ab294e. J5535 stays held; no production PASS or v08 approval inheritance."
         }
       ],
       "remaining_action": "Await independent acceptance of the two corrected captions and the delivered hash",
@@ -515008,7 +515013,12 @@
       },
       "taskKeys": [
         "WW2:014"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "parked for independent acceptance J5544: v11 delivered and SHA-verified e5e3d5d12911fc04182ad15562916fb9eca2465b1b01822d34bb878828fdfc73; PR470 green, commit 1ab294e. J5535 stays held; no production PASS or v08 approval inheritance.",
+        "check_at": "2026-12-12T02:56:34+00:00"
+      }
     },
     {
       "id": "J5544",
