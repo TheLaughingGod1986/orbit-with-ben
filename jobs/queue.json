@@ -514523,13 +514523,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-11T20:06Z",
-      "eta": "2026-12-11T22:06Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-11T20:04Z",
-      "result": "",
+      "result": "parked for Chief: merge ww2 PR #467 at 7e31255f9fbdf625ba8fe91a2885ad45125530d6 (PR checks SUCCESS) and OWB PR #1895 at 9634e53ca61cc449e23eb78f953d7b656a806d6f (data-only: no CI by path rules; JSON + thumb_ledger verdict validated locally). After merge, apply the J5075 remaining_action with: jobs.py metadata --file jobs/reviews/J5540/J5075_metadata.json (Chief/relay only). Ledger replaces 330ee0e4c2: makers corrected codex->gemini (A/B/C, J3430 v02) and claudecode (12 HITS, J5067); winner none->draw so codex is not counted as 3 losses; single swap is status single-swap with a null result; no Unicode rewrite. Screenshots copied to NAS 004/evidence/J5080 with SHA-256 match. J5080 and J5534 are still held.",
       "history": [
         {
           "at": "2026-12-11T20:04Z",
@@ -514555,6 +514555,11 @@
           "at": "2026-12-11T20:10Z",
           "by": "claudecode",
           "what": "step 5 of 5 done: ww2 PR 467 head 7e31255f9f (check green); OWB PR 1895 head 9634e53ca6 (data-only, no CI by path rules; JSON/verdict validated locally); J5075 corrected action is in jobs/reviews/J5540 for Chief metadata; screenshots on NAS, SHA-256 verified"
+        },
+        {
+          "at": "2026-12-11T20:10Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: merge ww2 PR #467 at 7e31255f9fbdf625ba8fe91a2885ad45125530d6 (PR checks SUCCESS) and OWB PR #1895 at 9634e53ca61cc449e23eb78f953d7b656a806d6f (data-only: no CI by path rules; JSON + thumb_ledger verdict validated locally). After merge, apply the J5075 remaining_action with: jobs.py metadata --file jobs/reviews/J5540/J5075_metadata.json (Chief/relay only). Ledger replaces 330ee0e4c2: makers corrected codex->gemini (A/B/C, J3430 v02) and claudecode (12 HITS, J5067); winner none->draw so codex is not counted as 3 losses; single swap is status single-swap with a null result; no Unicode rewrite. Screenshots copied to NAS 004/evidence/J5080 with SHA-256 match. J5080 and J5534 are still held."
         }
       ],
       "remaining_action": "Elected Chief reviews and merges ww2 PR 467 and OWB PR 1895, and applies the J5075 metadata file",
