@@ -509690,9 +509690,14 @@
           "at": "2026-12-11T08:47Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-11T08:52Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: Checked 0:00-2:04 of master v02: no severe fault; one moderate mismatch at 1:25-1:32; report in PR #1886 (sleep film has no OWB:NNN id, so no --films link)"
         }
       ],
-      "remaining_action": "Finding the private sleep master on the NAS",
+      "remaining_action": "Post the report and close the job",
       "due": "2026-12-12T12:00:00Z",
       "kind": "qa",
       "plain": "Checks the start of tomorrow's sleep film for the same problems that make people leave the Journey film early",
@@ -509705,16 +509710,17 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-11T08:47Z",
+        "at": "2026-12-11T08:52Z",
         "by": "claudecode",
         "plan": [
           "Find master + transcript",
           "Extract 1 s stills 0:00-2:00",
           "Check pictures vs words, tone, audio",
           "Write OPENING_CHECK.md and report"
-        ]
+        ],
+        "note": "Checked 0:00-2:04 of master v02: no severe fault; one moderate mismatch at 1:25-1:32; report in PR #1886 (sleep film has"
       }
     },
     {
