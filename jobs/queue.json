@@ -504766,10 +504766,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-11T03:19Z",
-      "eta": "2026-12-11T05:19Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-10T23:54Z",
       "result": "",
@@ -504913,6 +504913,11 @@
           "at": "2026-12-11T03:25Z",
           "by": "claudecode",
           "what": "step 3 of 5 done: v03 audited (41 on-subject). Timeline v02: 152 cuts, 0 errors, 86% archive, <=2 uses, upscale <=2.13x; cut-list picture_qa 0 fails. Render v02 started (tmux J5433-render-v02). ww2 PR #445."
+        },
+        {
+          "at": "2026-12-11T03:25Z",
+          "by": "claudecode",
+          "what": "released: Render v02 running detached: tmux J5433-render-v02, log ~/_desk/logs/J5433-render-v02.log, done file ~/_desk/logs/J5433-render-v02.done (about 40 min, then mix, captions, polish_gate, and a SHA-checked copy to NAS 07_Edit/J5433-cut-v02/). Do not start a second copy; a rerun resumes from the existing parts. Timeline v02 has 0 errors and cut-list picture_qa has 0 fails. Look at the closing slot (MH 26392 Churchill instead of Hobart: H 20697 is at its 2-use cap). Next: read TECHNICAL_CHECK_v02 + POLISH_GATE_v02, picture_qa with the video and --pool, then stage for Ben's watch with jobs.py awaits. Details: ww2 PR #445 03_Picture/GATE_PRECHECK_J5433.md 'Run 4'."
         }
       ],
       "remaining_action": "Render v02 running detached; then read its gates, run picture_qa with the video, and send to Ben's watch",
