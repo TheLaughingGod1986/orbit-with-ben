@@ -1,5 +1,5 @@
 {
-  "next_id": 5498,
+  "next_id": 5499,
   "jobs": [
     {
       "id": "J0001",
@@ -463320,6 +463320,11 @@
           "at": "2026-12-11T03:03Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-11T09:05:00Z"
+        },
+        {
+          "at": "2026-12-11T11:09Z",
+          "by": "relay",
+          "what": "condition verification queued: J5498"
         }
       ],
       "remaining_action": "Publishing the completed review through the required privacy review handoff",
@@ -463346,10 +463351,11 @@
       "hold": {
         "type": "input",
         "condition": "MET (re-verified J5461, 11 Dec 03:05Z): OWB PR #1844 MERGED 2026-12-10 09:47Z, head 538c575aa1 = branch codex/j4944-independent-review; J5304 done; review verdict FIX; follow-ups J5301 and J5302 still open. Chief to close: python3 scripts/jobs.py done J4944 --agent <chief> --result \"independent review FIX recorded, PR #1844 merged; repair in J5302/J5301\" --git",
-        "check_at": "2026-12-11T09:05:00Z",
+        "check_at": "2026-12-11T12:09:10+00:00",
         "last_recheck": "J5461",
         "checked_at": "2026-12-11T03:03:40+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5498"
       }
     },
     {
@@ -510633,6 +510639,37 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J5498",
+      "title": "Verify condition for J4944",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4944: MET (re-verified J5461, 11 Dec 03:05Z): OWB PR #1844 MERGED 2026-12-10 09:47Z, head 538c575aa1 = branch codex/j4944-independent-review; J5304 done; review verdict FIX; follow-ups J5301 and J5302 still open. Chief to close: python3 scripts/jobs.py done J4944 --agent <chief> --result \"independent review FIX recorded, PR #1844 merged; repair in J5302/J5301\" --git. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4944 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-11T11:09Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T11:09Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Publishing the completed review through the required privacy review handoff",
+      "kind": "review",
+      "recheck_of": "J4944",
+      "due": "2026-12-10T18:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
