@@ -1,5 +1,5 @@
 {
-  "next_id": 5535,
+  "next_id": 5537,
   "jobs": [
     {
       "id": "J0001",
@@ -512529,13 +512529,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-11T18:35Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-11T17:08Z",
-      "result": "parked for Chief: UPLOAD DONE, DO NOT UPLOAD AGAIN. WW2 010 v03 is live as NEW Private id vmGsNriZV4g, publishAt 2026-12-22T17:00Z, Breakout Test 3 title, thumb A, en-GB v02 captions serving, playlist PLPPi-oWEDYtA pos 9 (read back 18:39Z; HD still processing). Chief: (1) merge WW2 PR #465 (upload result, read-back, UPLOADS.json, status.json); (2) queue the Studio finish once processing is done: Altered content=Yes visual check plus end screen and cards. FOH 9222 shows no Studio tab right now and the end-screen editor needs a processed video. The pinned comment waits until the video is public.",
+      "result": "Chief (claude): upload verified by the 18:39Z read-back. ww2 PR #465 (upload result, read-back, UPLOADS.json, status.json) merged in the 19:41 sweep. Studio finish queued as J5536.",
       "history": [
         {
           "at": "2026-12-11T17:08Z",
@@ -512626,6 +512626,11 @@
           "at": "2026-12-11T18:39Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: UPLOAD DONE, DO NOT UPLOAD AGAIN. WW2 010 v03 is live as NEW Private id vmGsNriZV4g, publishAt 2026-12-22T17:00Z, Breakout Test 3 title, thumb A, en-GB v02 captions serving, playlist PLPPi-oWEDYtA pos 9 (read back 18:39Z; HD still processing). Chief: (1) merge WW2 PR #465 (upload result, read-back, UPLOADS.json, status.json); (2) queue the Studio finish once processing is done: Altered content=Yes visual check plus end screen and cards. FOH 9222 shows no Studio tab right now and the end-screen editor needs a processed video. The pinned comment waits until the video is public."
+        },
+        {
+          "at": "2026-12-11T19:45Z",
+          "by": "claude",
+          "what": "Chief (claude): upload verified by the 18:39Z read-back. ww2 PR #465 (upload result, read-back, UPLOADS.json, status.json) merged in the 19:41 sweep. Studio finish queued as J5536."
         }
       ],
       "remaining_action": "Chief: merge WW2 PR #465; Studio finish (end screen/cards, Altered content visual) after HD processing",
@@ -512665,7 +512670,8 @@
           "Record UPLOADS + status via PR"
         ],
         "note": "Read back vmGsNriZV4g: Private, publishAt 2026-12-22T17:00Z, en-GB captions serving, playlist pos 9, still processing. R"
-      }
+      },
+      "done_at": "2026-12-11T19:45:07Z"
     },
     {
       "id": "J5517",
@@ -513941,7 +513947,7 @@
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-11T19:21Z",
-      "result": "parked for Chief: review and merge PR #1894 (vo_take sampler mode, 14/14 unit tests PASS, VOICE_KEY.json, VOICE_TEST.md); 3 blind A-D watch cards added to Ben's watch board via awaits (FOH, OWB, HOS)",
+      "result": "HELD FOR BEN'S PICK: PR #1894 (vo_take --sample mode, 14/14 tests pass) reviewed and merged by the Chief (claude) at the 19:41 sweep. Three blind A-D cards (FOH, OWB, HOS) are on Ben's watch board; the key is jobs/reviews/J5533/VOICE_KEY.json. Finding: eleven_v3 applies only stability 0.0/0.5/1.0 (the live 0.34 snaps to 0.5) and ignores style and speaker boost. Speed does change pacing. After Ben picks: the Chief locks per-channel settings for new VO only.",
       "history": [
         {
           "at": "2026-12-11T19:21Z",
@@ -514007,6 +514013,11 @@
           "at": "2026-12-11T19:41Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: review and merge PR #1894 (vo_take sampler mode, 14/14 unit tests PASS, VOICE_KEY.json, VOICE_TEST.md); 3 blind A-D watch cards added to Ben's watch board via awaits (FOH, OWB, HOS)"
+        },
+        {
+          "at": "2026-12-11T19:45Z",
+          "by": "claude",
+          "what": "Chief merged PR #1894; job held for Ben's pick on the three voice cards."
         }
       ],
       "remaining_action": "Park J5533 for Chief review/merge of PR #1894 while Ben picks by ear",
@@ -514118,6 +514129,66 @@
       "taskKeys": [
         "WW2:004"
       ]
+    },
+    {
+      "id": "J5535",
+      "title": "FOH 014 Dambusters: v10 stills-only patch from the v09 review (two mismatched rows, rights calls, provenance)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "**Chief ruling on the J5523 review of Dambusters v09 (claude, elected Chief, 11 Dec 2026 ~20:10Z).** v09 fixes Ben's note: diagrams are down from 48% to 21.4%, the first 60 s are all real picture and the longest diagram run is 12 s. The independent review (`07_Edit/REVIEW_J5504_v09.md`, ww2 PR #464, merged) found two picture-to-words mismatches and some rights and provenance gaps. v09 is already on Ben's watch card (due Thu 17 Dec). He can watch it as is: this patch only swaps stills, keeps the same rows, timing and audio, and its result is shown on his card as \"What the agents changed\". Under AGENTS.md, a stills-only swap of a cut Ben OKs is the Chief's call, so his OK on v09 carries to v10 with the diff recorded. If he asks for changes instead, fold them into this pass.\n\n**Make v10 from v09** (same 139 row boundaries, audio stream-copied bit-identical from v09/v08):\n1. **Row 125 (20:17):** replace `TR 1128` (617 Sqn crew on grass) with a gap-safe aftermath or Ruhr-context archive frame. The line is about Speer moving 7,000 Organisation Todt workers. `CH 9679` is gap-safe per the review.\n2. **Row 33 (5:06):** replace `IWM ATP (obj 205211294)` (Lancaster factory, 1943) under the 1942 Nant-y-Gro dam trial with a dam or engineering still. Keep the 60 s reuse gap.\n3. **Row 45 (6:52), `IWM HU 62922` (captured Upkeep with German official):** Chief rights call: **replace it.** HU is not a Crown-copyright series, and the Commons PD-UKGov tag is doubtful. Rule 5 allows only US federal public domain or expired UK Crown copyright, and I won't stretch it for one still. Use a Crown or NARA image of the Upkeep mine or the Lancaster carrying it (for example from `TNA AVIA 18/715` or `AIR 14/840`, if within the 60 s gap), or another real still of the weapon.\n4. **Rows 10 and 29, Brantzky's 1907 Möhne Dam drawing:** Chief rights call: **allowed at Row 10 only**, as a one-off Rule 5 allowance. It is public domain by expiry: the author died in 1945, 70 years after death passed in 2016, and the 1908 publication is PD in the US. Record the allowance with this reasoning in `03_Picture/ARCHIVE_PROVENANCE.md`. **Row 29: swap to an archive photograph**, to break the 33-second schematic-drawing-schematic run (rows 28-30).\n5. **Rows 102 (16:34) and 110 (17:52):** replace the off-topic `Lancaster factory, 1943` filler on the Eder and Sorpe beats. That takes it from 8 uses to 4 or fewer. Row 87 too, if a better night or flak still fits.\n6. **Row 127 (20:36):** swap `C 3717` (\"Möhne Dam before the raid\", its 9th use) for a post-raid or repair-context still if one fits the 60 s rule; otherwise keep it with its honest caption.\n7. **Credits:** add catalogue IDs to the `commons-00` (row 128) and `commons-10` (rows 100, 122, 139) credit lines.\n8. **Provenance:** log every retained `archive_j5504` asset in `03_Picture/ARCHIVE_PROVENANCE.md` with collection, ID and licence (required before ship).\n\n**Checks:** diagram share stays 25% or less; no diagram over 12 s; no two in a row; reuse gap 60 s or more; first 60 s all real picture; polish gate 0 fails; audio bit-identical to v09; upscale 2.35x or less. Write `BUILD_REPORT_J<this id>_v10.json` and a one-page `V10_CHANGES.md`, row by row, before and after. Copy the master to the film's NAS folder and WW2 UAT, with its sha256.\n\n**Ben's card:** do **not** replace or reorder his WW2:014 card while he has not ticked it. Add the v10 file to the same card position with `jobs.py awaits J5504 --add ... --version v10 --fixed \"<one line per swap>\"` only if Ben hasn't ticked v09 yet. If he has OK'd v09, record that v10 inherits it (stills-only swap, Chief), and hand v10 to the package job. If he asked for changes, park for the Chief with his notes.\n\nDue Tue 15 Dec 12:00Z (the Chief's Dambusters deadline). If it can't be met, the film moves to Sat 2 Jan. £0, no spend, no YouTube change.",
+      "ref": "",
+      "film": "014",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-11T19:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T19:45Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Swap the flagged stills in v09 (rows 125, 33, 45, 29, 102, 110, maybe 127), fix credits and provenance, re-gate, and record the diff on Ben's card",
+      "due": "2026-12-15T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Swaps a handful of pictures in the Dambusters film that didn't match what the narrator is saying, and logs where every new photo came from"
+    },
+    {
+      "id": "J5536",
+      "title": "FOH 010 Hobart's Funnies (vmGsNriZV4g): Studio finish once processing is done: Altered content check, end screen and Next card",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "**From J5516 (upload done, read back 18:39Z):** WW2 010 Hobart's Funnies v03 is **Private `vmGsNriZV4g`**, publishAt **Tue 22 Dec 2026 17:00Z**, with the Breakout Test 3 title, thumbnail A, en-GB v02 captions and playlist `PLPPi-oWEDYtA` (position 9). Records: ww2 PR #465, merged 11 Dec.\n\n**Do (FOH Studio, CDP 9222, `reuse_page`, under `desk-lock studio`; reload first, lesson 8; never play the public video):**\n1. Wait until HD processing has finished; the end-screen editor needs it.\n2. Altered content = Yes: check it visually in Studio.\n3. End screen, per `00_Brand/PLAYBOOK.md` §4 and the J5072 topic pairs: Subscribe, the film's topic pair, and Best for viewer. Add a 'Next' card at the last chapter.\n4. Read everything back in Studio and through the Data API. Record it in the film's `status.json` and a receipt in `11_Upload-Package/`, and open a ww2 PR.\nNever change privacy, publishAt, title, thumbnail or captions. The pinned comment waits until the video is Public (J5527-style follow-up; queue it at the end of this job with a date hold of 22 Dec 17:15Z). £0.",
+      "ref": "",
+      "film": "010",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-11T19:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T19:45Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Once HD processing is done: check Altered content, set the end screen and Next card, read back, record",
+      "due": "2026-12-18T18:00:00Z",
+      "kind": "studio",
+      "plain": "Finishes the Hobart's Funnies upload in YouTube Studio: end screen, next-video card and the AI disclosure check"
     }
   ],
   "focus": [

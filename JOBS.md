@@ -102,11 +102,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5503 | mini | blocked | gemini | – | studio · Board: put a fresh one-time phone link in Ben's iCloud so his review buttons work (iPhone) |  |
 | J5508 | any | open (after J5506) | – | – | 020 picture · for codex · review · WW2 020: v04 reader and picture-plan recheck |  |
 | J5509 | any | open (after J5508) | – | – | 020 script · chief · WW2 020: Chief decision on repaired v04 and both checks |  |
-| J5516 | mini | blocked | claudecode | – | studio · Package and upload WW2 010 long v03 (Hobart's Funnies: Why D-Day Needed Custom Tanks) Private, 2026-12-22T17:00Z |  |
 | J5522 | mini | blocked | – | – | studio · OWB calm films: link the sleep film and the Journey film to each other once the sleep film is live |  |
 | J5526 | mini | blocked | – | – | 064 upload · studio · OWB 064 Every Planet: post and pin its comment once it is Public (Wed 16 Dec 18:00Z) |  |
 | J5533 | mini | blocked | gemini | – | vo · Voice test: same cloned voice of Ben, three new delivery settings plus the current one, one short sample per channel for Ben to pick by ear |  |
 | J5534 | mini | claimed | claudecode | 2026-12-11T20:14Z | for claudecode · assembly · Publish J5080 via Claude Code after privacy review (4e1300771c) |  |
+| J5535 | mini | open | – | – | 014 edit · assembly · FOH 014 Dambusters: v10 stills-only patch from the v09 review (two mismatched rows, rights calls, provenance) |  |
+| J5536 | mini | open | – | – | 010 upload · studio · FOH 010 Hobart's Funnies (vmGsNriZV4g): Studio finish once processing is done: Altered content check, end screen and Next card |  |
 
 Recently finished:
 
