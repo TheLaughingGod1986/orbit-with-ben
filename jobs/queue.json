@@ -512823,16 +512823,21 @@
           "at": "2026-12-11T18:17Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Updated DESCRIPTION_v01.txt Dieppe wording (matching SOURCES.md C01) and recorded Chief-selected Thumbnail A in THUMBNAIL_RECIPES_v01.json."
+        },
+        {
+          "at": "2026-12-11T18:18Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Created corrected ww2_010_en-GB_v02.srt (43 cues fixed, 501/501 timings preserved, SHA 54d8fd96...), logged all corrections in CAPTION_CORRECTIONS_v02.md, updated PACKAGE_MANIFEST.json and J5516_PACKAGE_REVIEW.md."
         }
       ],
-      "remaining_action": "Correcting caption sidecar, manifest, and review documentation",
+      "remaining_action": "Running package dry-run, hash parity, and repo checks",
       "due": "2026-12-12T12:00:00Z",
       "kind": "listing",
       "plain": "Corrects the Hobart film description and captions before its upload",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-11T18:17Z",
+        "at": "2026-12-11T18:18Z",
         "by": "gemini",
         "plan": [
           "Inspect PR 462, sources, narration and captions",
@@ -512841,7 +512846,7 @@
           "Re-run package dry-run, lint and repo checks",
           "Push PR 462 update and return for Chief review"
         ],
-        "note": "Updated DESCRIPTION_v01.txt Dieppe wording (matching SOURCES.md C01) and recorded Chief-selected Thumbnail A in THUMBNAI"
+        "note": "Created corrected ww2_010_en-GB_v02.srt (43 cues fixed, 501/501 timings preserved, SHA 54d8fd96...), logged all correcti"
       },
       "rerouted_from": {
         "needs": "any",
