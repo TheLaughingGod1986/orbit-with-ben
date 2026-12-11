@@ -505680,9 +505680,14 @@
           "at": "2026-12-11T02:41Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-11T12:00:00Z"
+        },
+        {
+          "at": "2026-12-11T02:44Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-12-11T12:00:00Z"
         }
       ],
-      "remaining_action": "Repair the P-38 map border, independently check the corrected cut and record edit acceptance before watch delivery",
+      "remaining_action": "Repair the P-38 map border (J5456), independently check the corrected cut (J5457) and record Chief edit acceptance before watch delivery",
       "due": "2026-12-23T18:00:00Z",
       "kind": "assembly",
       "plain": "Builds the finished P-38 film for Ben to watch once its narration fix is in",
@@ -505690,9 +505695,12 @@
         "WW2:019"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Chief FIX: J5456 repairs R066 at 532.76-543.32s (frames 13319-13583); J5457 independent KEEP and elected-Chief edit acceptance/records merge required. Local ruling commit 37d3016954 needs privacy-reviewed publication; its publication grants no cut approval.",
-        "check_at": "2026-12-11T12:00:00Z"
+        "type": "input",
+        "condition": "Chief FIX on WW2 PR #448 (f59b001): J5456 (claimed by claudecode, eta 04:42Z) must repair R066/V31_1 gutter (532.76-543.32s, frames 13319-13583) and validate v01b; then J5457 (open, after J5456) non-producer KEEP (not gemini or claudecode) on corrected head/hash plus elected-Chief edit acceptance and records merge. Local ruling commit 37d3016954 also needs privacy-reviewed publication (grants no cut approval). v01 remains unapproved; no Ben-watch delivery yet.",
+        "check_at": "2026-12-11T12:00:00Z",
+        "last_recheck": "J5459",
+        "checked_at": "2026-12-11T02:44:34+00:00",
+        "checked_by": "macbook-2"
       }
     },
     {
