@@ -508656,13 +508656,13 @@
       "stage": "script",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-11T06:19Z",
-      "eta": "2026-12-11T08:19Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-11T06:03Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j5475-chief-review codex/j5475-chief-review",
       "history": [
         {
           "at": "2026-12-11T06:03Z",
@@ -508693,6 +508693,11 @@
           "at": "2026-12-11T06:19Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T06:19Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/j5475-chief-review codex/j5475-chief-review"
         }
       ],
       "remaining_action": "WW2 021: v06 pre-lock text gate (changed-line check + stranger read)",
@@ -508714,6 +508719,11 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j5475-chief-review codex/j5475-chief-review",
+        "check_at": "2026-12-11T12:19:23+00:00"
       }
     },
     {
