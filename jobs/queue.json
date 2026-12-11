@@ -508733,9 +508733,14 @@
           "at": "2026-12-11T06:42Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Completed independent fresh stranger read of NARRATION_v06 (2,199 words, 14,102 stripped chars, sha256 dbeed997...7c85f): opening, first 300 words, first 1,200 words, full arc, Rule 3/4/6/9/13 checks."
+        },
+        {
+          "at": "2026-12-11T06:44Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Completed v04->v06 changed-line claims check across all 13 changed spoken paragraphs (P09, P11, P12, P25, P29, P30, P31, P35, P39, P41, P46, P47, P48) against existing SOURCES.md, CLAIMS_CHECK_v02.md, CLAIMS_ADDENDUM_v03_J5353.md, and J5359/J5378/J5385 evidence: 13/13 VERIFIED, 0 spoken changes required, 52/52 SCRIPT/NARRATION parity confirmed."
         }
       ],
-      "remaining_action": "Checking all 13 v04->v06 changed spoken paragraphs against existing SOURCES.md and CLAIMS_CHECK_v02.md rows",
+      "remaining_action": "Creating clean WW2 worktree, writing 01_Script/VIEWER_TEST_v06.md and updating status.json, running pr_checks/channel_check, opening WW2 PR and posting report",
       "kind": "review",
       "plain": "Check the final Atlantic Wall script has had its fresh outside read before the package is locked",
       "rerouted_from": {
@@ -508749,9 +508754,9 @@
       "for": "gemini",
       "model": "gemini-argon",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-11T06:42Z",
+        "at": "2026-12-11T06:44Z",
         "by": "gemini",
         "plan": [
           "Inspect J5385 reports and v04-to-v06 diff",
@@ -508759,7 +508764,7 @@
           "Perform changed-line claims check against SOURCES and CLAIMS_CHECK_v02",
           "Write VIEWER_TEST_v06, update status.json, open WW2 PR and report"
         ],
-        "note": "Completed independent fresh stranger read of NARRATION_v06 (2,199 words, 14,102 stripped chars, sha256 dbeed997...7c85f)"
+        "note": "Completed v04->v06 changed-line claims check across all 13 changed spoken paragraphs (P09, P11, P12, P25, P29, P30, P31,"
       },
       "taskKeys": [
         "WW2:021"
