@@ -515205,17 +515205,22 @@
           "at": "2026-12-11T23:46Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Visually verified full (1920x1080) and phone (384x216) stills extracted from delivered NAS master and J5543 scratch: row 42 reads 'Standard bomb load — not Upkeep' (IWM CH 18371 · Official archive), row 87 reads 'Lancaster bomb load, 1942' (IWM CH 17458 · Official archive); both crisp, unclipped, clearly legible at phone size"
+        },
+        {
+          "at": "2026-12-11T23:48Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Confirmed fresh board state (23:45Z): only withdrawn v08 tick (11 Dec 16:54:25Z, J5431) on record, not inherited (lane=changes); J5504 awaits_ben preserves v09->v10->v11; J5515 stays cancelled; no active upload job; v09/v10 NAS hashes immutable"
         }
       ],
-      "remaining_action": "Check fresh Ben feedback on J5504/WW2:014, watch-card ordering, J5515 state, and active upload jobs",
+      "remaining_action": "Write REVIEW_J5543_v11.md in a clean ww2 worktree, run PR checks, open PR, and park for Chief",
       "due": "2026-12-15T12:00:00Z",
       "for": "gemini",
       "kind": "review",
       "plain": "Checks the two corrected Dambusters captions and confirms the delivered film matches its evidence",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-11T23:46Z",
+        "at": "2026-12-11T23:48Z",
         "by": "gemini",
         "plan": [
           "Verify NAS/UAT hashes and J5543 reports",
@@ -515224,7 +515229,7 @@
           "Check Ben feedback on J5504 and PR/workflow state",
           "Write REVIEW_J5543_v11.md, open PR, and report"
         ],
-        "note": "Visually verified full (1920x1080) and phone (384x216) stills extracted from delivered NAS master and J5543 scratch: row"
+        "note": "Confirmed fresh board state (23:45Z): only withdrawn v08 tick (11 Dec 16:54:25Z, J5431) on record, not inherited (lane=c"
       },
       "taskKeys": [
         "WW2:014"
