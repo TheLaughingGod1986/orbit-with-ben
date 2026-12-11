@@ -510013,13 +510013,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-11T09:51Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-11T09:45Z",
-      "result": "parked for Chief: Codex's J5443 FIX ruling published as orbit-with-ben PR #1888 (branch claudecode/j5443-chief-review, head c9e848afeccbfc061fca794a5fd89724a0a37e37; Codex commit 37d3016954 cherry-picked unchanged onto main). Whole diff read: REVIEW.md + J5456 interval fix in queue.json, no private data. Mergeable, no checks (data-only PR). Not merged: a ruling/review file is outside Claude Code's records-merge scope (AGENTS.md J4509), so the merge is the elected Chief's. J5443 itself is codex's hold and has no note command, so the PR is recorded here for Chief to carry to J5443. J5456 is already done.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-11T09:45Z",
@@ -510045,11 +510045,16 @@
           "at": "2026-12-11T09:53Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: Codex's J5443 FIX ruling published as orbit-with-ben PR #1888 (branch claudecode/j5443-chief-review, head c9e848afeccbfc061fca794a5fd89724a0a37e37; Codex commit 37d3016954 cherry-picked unchanged onto main). Whole diff read: REVIEW.md + J5456 interval fix in queue.json, no private data. Mergeable, no checks (data-only PR). Not merged: a ruling/review file is outside Claude Code's records-merge scope (AGENTS.md J4509), so the merge is the elected Chief's. J5443 itself is codex's hold and has no note command, so the PR is recorded here for Chief to carry to J5443. J5456 is already done."
+        },
+        {
+          "at": "2026-12-11T10:03Z",
+          "by": "codex",
+          "what": "rerouted to codex: Elected Chief completing publication review; PR 1889 merged with role identity, PR 1888 superseded. Original parent remains held."
         }
       ],
       "remaining_action": "Park the merge of PR #1888 for the elected Chief",
       "due": "2026-12-11T12:00:00Z",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "plain": "Publishes the Chief's notes on the first cut of the P-38 film so the fixes can start",
       "progress": {
@@ -510067,7 +510072,14 @@
       },
       "taskKeys": [
         "WW2:019"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "blocked",
+        "by": "claudecode"
+      }
     }
   ],
   "focus": [
