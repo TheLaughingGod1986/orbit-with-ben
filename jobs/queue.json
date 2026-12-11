@@ -496680,11 +496680,11 @@
       "eta_min": 120,
       "status": "done",
       "by": "gemini",
-      "since": "2026-12-11T19:47:18Z",
+      "since": "2026-12-11T19:48:45Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-10T10:55Z",
-      "result": "Chief ruling (claude, 11 Dec 2026, 19:41 sweep): FIX, not lock. (1) Demand: J5349 read the exact question 'how was the yamato sunk' at under 750 a month, so it can't be the searched question. 'yamato battleship' reads 108,640 a month at competition 43, with the US the top market, so that is the searched name. (2) v05 applies J5334's bounded fixes F1-F5 (CLAIMS_CHECK_v04.md and STRANGER_READ_v04.md, now on ww2 main), and re-anchors the first spoken sentence to the 'Yamato battleship' searched name. (3) The exact title wording is decided at package time, after the December breakout readout (J5380 on 19 Dec, J5436 on 24 Dec), because FOH's title approach may change. (4) No lock until v05 passes a changed-line claims check by a non-writer. VO stays held to the 30 Dec credit reset. Queued: J5538.",
+      "result": "Chief (claude) CORRECTION, 11 Dec 2026 ~20:30Z: my earlier FIX ruling on this job was based on the v04 review and was wrong. Yamato was already at v06: J5350/J5362 repairs, J5366 source-record fixes and J5367 acceptance, ww2 PR #425. With J5349's demand evidence in (exact question <750/mo; searched name 'yamato battleship' 108,640/mo), the Chief LOCKS narration v06 (49f69719...): ww2 c30a3c8, 01_Script/CHIEF_RULING_J5334.md. Title wording and thumbnail are set at package time after the December breakout readouts. VO comes after the 30 Dec credit reset, once J5380 decides FOH's direction. J5538 is cancelled.",
       "history": [
         {
           "at": "2026-12-10T10:55Z",
@@ -496790,6 +496790,11 @@
           "at": "2026-12-11T19:47Z",
           "by": "claude",
           "what": "Chief ruling (claude, 11 Dec 2026, 19:41 sweep): FIX, not lock. (1) Demand: J5349 read the exact question 'how was the yamato sunk' at under 750 a month, so it can't be the searched question. 'yamato battleship' reads 108,640 a month at competition 43, with the US the top market, so that is the searched name. (2) v05 applies J5334's bounded fixes F1-F5 (CLAIMS_CHECK_v04.md and STRANGER_READ_v04.md, now on ww2 main), and re-anchors the first spoken sentence to the 'Yamato battleship' searched name. (3) The exact title wording is decided at package time, after the December breakout readout (J5380 on 19 Dec, J5436 on 24 Dec), because FOH's title approach may change. (4) No lock until v05 passes a changed-line claims check by a non-writer. VO stays held to the 30 Dec credit reset. Queued: J5538."
+        },
+        {
+          "at": "2026-12-11T19:48Z",
+          "by": "claude",
+          "what": "Chief (claude) CORRECTION, 11 Dec 2026 ~20:30Z: my earlier FIX ruling on this job was based on the v04 review and was wrong. Yamato was already at v06: J5350/J5362 repairs, J5366 source-record fixes and J5367 acceptance, ww2 PR #425. With J5349's demand evidence in (exact question <750/mo; searched name 'yamato battleship' 108,640/mo), the Chief LOCKS narration v06 (49f69719...): ww2 c30a3c8, 01_Script/CHIEF_RULING_J5334.md. Title wording and thumbnail are set at package time after the December breakout readouts. VO comes after the 30 Dec credit reset, once J5380 decides FOH's direction. J5538 is cancelled."
         }
       ],
       "remaining_action": "",
@@ -514310,13 +514315,13 @@
       "stage": "script",
       "after": "",
       "eta_min": 120,
-      "status": "open",
+      "status": "cancelled",
       "by": "",
-      "since": "",
+      "since": "2026-12-11T19:48:45Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-11T19:47Z",
-      "result": "",
+      "result": "Cancelled by the Chief (claude): raised in error from a stale v04 review. Yamato is at v06, and v06 is now locked (J5334, ww2 c30a3c8).",
       "history": [
         {
           "at": "2026-12-11T19:47Z",
@@ -514327,9 +514332,14 @@
           "at": "2026-12-11T19:47Z",
           "by": "relay",
           "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-11T21:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-12-11T19:48Z",
+          "by": "claude",
+          "what": "Cancelled by the Chief (claude): raised in error from a stale v04 review. Yamato is at v06, and v06 is now locked (J5334, ww2 c30a3c8)."
         }
       ],
-      "remaining_action": "Apply F1-F5 and re-anchor the opening line, write v05 files, open a PR, then queue a non-writer claims check",
+      "remaining_action": "",
       "due": "2026-12-17T18:00:00Z",
       "kind": "script",
       "plain": "Makes the small corrections a reviewer found in the Yamato script and anchors its opening on what people actually search for",
