@@ -509560,19 +509560,28 @@
           "at": "2026-12-11T08:31Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T08:31Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Fix merge validation and obtain current writer receipts before Chief authorizes repair",
+      "remaining_action": "Harden safe_merge.py per Chief ruling",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Make repository repairs safe and verify every working copy",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-11T08:31Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Harden merge helper",
+          "Offline regression tests",
+          "Writer inventory + reject hook",
+          "Update PR1884 and park for Chief"
+        ]
       }
     }
   ],
