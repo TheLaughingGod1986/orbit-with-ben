@@ -60,3 +60,9 @@ For Orbit and HOS, compare with each channel's median long. Orbit's 48-hour read
 | 5 | SLEEP01 | | | | |
 | 6 | Every Planet | | | | |
 | 7 | Torpedoes reset (7 d after, not 48 h) | | | | |
+
+## Test 8 — next FOH long, storyteller voice (Ben, 11 Dec 2026 · J5550)
+
+Ben: “Yes add the storyteller test on the next FOH film”. The next new FOH long without a legacy take uses A/storyteller (Creative 0.0, speed 1.00, approved audio tags, words unchanged). The same Ben voice remains locked. `04_Audio/tools/voice_tests.json` starts with one remaining take; its film commit records zero after recording, and the take receipt marks `J5550 test 8`. Later FOH longs use D/natural, speed 0.98.
+
+Record the test film here when voiced. At its 48-hour and 7-day retention reads, compare viewers still watching at 0:30 and average percentage viewed with FOH longs voiced in D or the legacy voice; report audience, views and data availability alongside the figures. No result is claimed before that read.

@@ -12,13 +12,23 @@ VOICE_ACCENT = "British (Ben IVC)"
 MODEL_ID = "eleven_v3"
 
 # Production lock (V003 / V004)
-VOICE_SETTINGS = {
+LEGACY_VOICE_SETTINGS = {
     "stability": 0.34,
     "similarity_boost": 0.78,
     "style": 0.42,
     "speed": 1.04,
     "use_speaker_boost": True,
 }
+# Existing generators and pickups retain their historical pace.
+VOICE_SETTINGS = LEGACY_VOICE_SETTINGS
+# Ben, 11 Dec 2026 (J5550): Orbit A; HOS and Field Order History D.
+NATURAL_VOICE_SETTINGS = {**LEGACY_VOICE_SETTINGS, "stability": 0.5, "style": 0.30, "speed": 0.98}
+STORYTELLER_VOICE_SETTINGS = {**LEGACY_VOICE_SETTINGS, "stability": 0.0, "style": 0.55, "speed": 1.00}
+CHANNEL_LONG_SETTINGS = {"owb": STORYTELLER_VOICE_SETTINGS, "ww2": NATURAL_VOICE_SETTINGS,
+                         "hos": NATURAL_VOICE_SETTINGS}
+
+LONG_VOICE_SETTINGS = CHANNEL_LONG_SETTINGS["owb"]
+
 
 # Eleven v3 discrete TTD stability modes: 0.0 (Creative), 0.5 (Natural), 1.0 (Robust).
 # Non-discrete values (e.g. 0.34) are snapped by the API; style/speaker_boost are

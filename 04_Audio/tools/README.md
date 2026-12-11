@@ -97,3 +97,7 @@ All long-form VO uses **Ben Orbit Narrator** (`kDch6ACCIpqgQ0NsU9kk`) — Ben’
 British Instant Voice Clone. Constants: `orbit_voice.py`. Do not substitute
 another ElevenLabs voice unless the channel voice is explicitly redesigned.
 
+
+**11 Dec 2026 · Ben's blind voice picks (J5533/J5550):** Orbit **A**, “Actually a for orbit”; History of Science **D**, “D on history of science”; Field Order History **D**, “FOH D”. New `vo_take.py --script` longs use Orbit storyteller (stability 0.0, speed 1.00) or HOS/FOH natural (stability 0.5, speed 0.98). `--text` and `--text-file` keep legacy speed 1.04, as do films with a legacy `_TAKE.json`. Use `--channel owb|ww2|hos` when the output path does not identify the channel; `--voice-preset long|legacy` is an explicit override. The voice and model stay locked. Sent settings and API-history applied settings are recorded in take receipts and the ledger; missing API history remains unknown, never inferred.
+
+**J5550 additions, 11 Dec 2026:** Ben: “Yes add the storyteller test on the next FOH film”. The next new FOH long uses storyteller once (`voice_tests.json`, test 8); legacy films are skipped, receipts mark the test, and the film worker commits the consumed counter. The test film's pickups must explicitly use storyteller. Ben also agreed: “Sleep films: never A. They need steady and slow; D, or even C. I like this”. Orbit sleep/calm/Journey films default to natural, allow `--voice-preset warm_slower`, and refuse storyteller. FOH tags favour serious, quietly or thoughtful for loss or danger.
