@@ -96,14 +96,14 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5443 | mini | blocked | codex | – | 019 edit · assembly · WW2 019 P-38: assemble the film for Ben's watch on the patched narration |  |
 | J5448 | any | open (after J5447) | – | – | 020 script · chief · WW2 020: Chief script-lock decision on Bletchley Park v03 |  |
 | J5451 | cloud | open | – | – | 020 script · review · WW2 020: reconcile exact-query search evidence before package lock |  |
-| J5456 | mini | blocked | claudecode | – | 019 edit · assembly · WW2 019 P-38: repair row 66 map and validate corrected cut | J5443 |
-| J5457 | mini | open (after J5456) | – | – | 019 edit · review · WW2 019 P-38: independently review corrected film before watch | J5443 |
+| J5457 | mini | open (after J5456) | – | – | 019 edit · for codex · review · WW2 019 P-38: independently review corrected film before watch | J5443 |
 | J5476 | gemini | blocked | claudecode | – | 021 topic · facts · WW2 021: lane, hook and top-market refresh after bigChannelUntil | J5472 ruling; J5471 |
 | J5477 | any | open (after J5476) | – | – | 021 topic · chief · WW2 021: exact package and script lock decision (after text gate + lane refresh) | J5472 ruling; J5475; J5476 |
 | J5485 | mini | blocked | claudecode | – | for claudecode · assembly · J5305: prepare merge-identity repair and prevent recurrence; no force push | J5305 |
 | J5486 | mini | blocked | claudecode | – | for claudecode · assembly · J5485: harden merge helper and refresh affected writer receipts | J5485 |
 | J5489 | mini | claimed | gemini | 2026-12-11T11:31Z | studio · OWB J01 Journey film: trim the faulty cold open in Studio Editor (live, same video) |  |
 | J5490 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
+| J5491 | mini | open | – | – | 019 edit · for claudecode · assembly · Publish J5443 via Claude Code: Codex's P-38 first-cut FIX ruling (codex/j5443-chief-review) |  |
 
 Recently finished:
 

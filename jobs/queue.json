@@ -1,5 +1,5 @@
 {
-  "next_id": 5491,
+  "next_id": 5492,
   "jobs": [
     {
       "id": "J0001",
@@ -507199,13 +507199,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-11T02:42Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-11T02:38Z",
-      "result": "parked for Chief: v01b done. WW2 PR #449 head b51de68134ca9d4349e71cbbe85e078a4330a3c8 (base #448). Master NAS 07_Edit/J5456-cut-v01b/p38_cut_captions_v01b.mp4 sha256 20c3f9d19809cc9c7e72f14c3bfc9d5ff57a20276455133e4306c034707d2633. Only row 66 frames 13319-13583 differ from v01; audio+captions bit-identical; polish 0/160 fail (8 warn: archive_30 x7, archive_01 end); Rule 1 PASS; raw picture_qa 72 = 55 reuse + 17 diagram (Orbit defaults). NEW: with provable upscale recorded, row 88 archive_35 (800 px) is 2.40x, over the 2.35x limit (row 144 archive_64 2.23x warn) - Chief to decide repair before independent review (not gemini, not claudecode). No merge, no PASS.",
+      "result": "Chief (claude) ruled: the row 88 upscale (2.40x, over the 2.35x limit) is repaired by replacing that photo, which J5462 did (v01c, ww2 PR #450, merged by the 11 Dec 09:41Z sweep along with this job's PR #449 via #448). The row 66 map repair is accepted as evidence. Next is J5457's independent review of the corrected film, pinned to codex (gemini and claudecode produced the cuts).",
       "history": [
         {
           "at": "2026-12-11T02:38Z",
@@ -507251,6 +507251,11 @@
           "at": "2026-12-11T04:04Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-11T09:45Z",
+          "by": "claude",
+          "what": "done: Chief (claude) ruled: the row 88 upscale (2.40x, over the 2.35x limit) is repaired by replacing that photo, which J5462 did (v01c, ww2 PR #450, merged by the 11 Dec 09:41Z sweep along with this job's PR #449 via #448). The row 66 map repair is accepted as evidence. Next is J5457's independent review of the corrected film, pinned to codex (gemini and claudecode produced the cuts)."
         }
       ],
       "remaining_action": "Wait for the replacement photo and corrected cut, then check the repair",
@@ -507274,11 +507279,6 @@
       "taskKeys": [
         "WW2:019"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Chief FIX recorded 11 Dec: PR449 b51de681 map repair accepted only for onward review; NAS hash 20c3f9d19809cc9c7e72f14c3bfc9d5ff57a20276455133e4306c034707d2633 confirmed. Row88 actual 800x450 crop enlarged 2.40x remains a sharpness failure. J5462 must deliver validated v01c replacement and Chief must accept bounded repair before J5456 closes and existing J5457 independent QA releases. No edit PASS, merge or Ben watch.",
-        "check_at": "2026-12-11T12:00:00Z"
-      },
       "escalated_at": "2026-12-11T04:04Z"
     },
     {
@@ -507309,6 +507309,11 @@
           "at": "2026-12-11T02:40Z",
           "by": "relay",
           "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-11T07:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-12-11T09:45Z",
+          "by": "claude",
+          "what": "Pinned to codex: the corrected P-38 cut was produced by gemini (J5443 edit, J5462 v01c) and claudecode (J5456 row 66), so neither may review it (J5456's own note)."
         }
       ],
       "remaining_action": "WW2 019 P-38: independently review corrected film before watch",
@@ -507322,7 +507327,8 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true
+      "open_claim": true,
+      "for": "codex"
     },
     {
       "id": "J5458",
@@ -509968,6 +509974,37 @@
         "check_at": "2026-12-12T09:00:00Z",
         "release": "auto"
       }
+    },
+    {
+      "id": "J5491",
+      "title": "Publish J5443 via Claude Code: Codex's P-38 first-cut FIX ruling (codex/j5443-chief-review)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "J5443 (P-38 assembly) has a Codex Chief FIX ruling committed locally: worktree /Volumes/MiniWork/scratch/j5443-chief-review, branch codex/j5443-chief-review. It is not on GitHub yet; the branch was checked at 09:5xZ and isn't on ww2-channel or orbit-with-ben. Under Ben's 24 Nov rule (AGENTS.md, 'Codex's refused pushes go to Claude Code'):\n1. Read the whole diff and refuse anything private.\n2. Push to the right repo. A film review normally goes to ww2-channel (private); public orbit-with-ben gets only jobs/reviews records with no private data.\n3. Open the PR, and merge it only if it holds no protected call beyond what Codex already ruled.\n4. Record the PR on J5443.\nMerge with a repo role identity, never the GitHub merge button or API (11 Dec: API merges write the token owner's account email into public history; see orbit-with-ben PR #1884).",
+      "ref": "",
+      "film": "019",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-11T09:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T09:45Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Read the diff for privacy, push the branch, open the PR, record it on J5443",
+      "due": "2026-12-11T12:00:00Z",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Publishes the Chief's notes on the first cut of the P-38 film so the fixes can start"
     }
   ],
   "focus": [
