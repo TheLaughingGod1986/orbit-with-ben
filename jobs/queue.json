@@ -492682,6 +492682,11 @@
           "at": "2026-12-11T18:07Z",
           "by": "relay",
           "what": "condition verification queued: J5520"
+        },
+        {
+          "at": "2026-12-11T18:09Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-12T06:00:00Z"
         }
       ],
       "remaining_action": "Publish the completed Chief ruling, then finish the independent checks before one consolidated Seabees revision",
@@ -492714,12 +492719,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "NOT MET (J5492, 11 Dec 10:1xZ): Chief FIX ruling jobs/reviews/J5288/REVIEW.md still local only: /Volumes/MiniWork/scratch/j5288-chief-review on codex/j5288-chief-review (0d31e9d598 + b84a6e136e, ahead 2 / behind 1551 of origin/main). Not in origin/main (git ls-tree), no j5288 branch on origin (git ls-remote), no OWB PR open or closed mentioning J5288 (gh pr list --state all), no Publish J5288 job in the queue. No change since J5425. Chief to do: queue a publish job (re-author with the role identity + independent privacy review), or reopen J5288 for the consolidated v03 if REVIEW.md no longer needs publishing. Met when REVIEW.md is on origin/main or in an open OWB PR that passed privacy review. No lock, no VO, GBP 0.",
-        "check_at": "2026-12-11T19:07:57+00:00",
-        "last_recheck": "J5492",
-        "checked_at": "2026-12-11T10:06:36+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5520"
+        "condition": "NOT MET (J5520, 11 Dec 18:09Z): Chief FIX ruling jobs/reviews/J5288/REVIEW.md still local only: /Volumes/MiniWork/scratch/j5288-chief-review on codex/j5288-chief-review (0d31e9d598 + b84a6e136e, ahead 2 / behind 1788 of origin/main). Not in origin/main (git ls-tree), no j5288 branch on origin (git ls-remote), no OWB PR open or closed mentioning J5288 (gh pr list --state all), no Publish J5288 job in the queue; WW2 PRs for J5288 unchanged (#400 closed). No change since J5492. Chief to do: queue a publish job (re-author with the role identity + independent privacy review), or reopen J5288 for the consolidated v03 if REVIEW.md no longer needs publishing. Met when REVIEW.md is on origin/main or in an open OWB PR that passed privacy review. No lock, no VO, GBP 0.",
+        "check_at": "2026-12-12T06:00:00Z",
+        "last_recheck": "J5520",
+        "checked_at": "2026-12-11T18:09:20+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
