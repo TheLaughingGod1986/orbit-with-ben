@@ -509816,10 +509816,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-11T09:31Z",
+      "eta": "2026-12-11T11:31Z",
       "created_by": "claude",
       "created_at": "2026-12-11T08:51Z",
       "result": "",
@@ -509868,12 +509868,25 @@
           "at": "2026-12-11T09:31Z",
           "by": "relay",
           "what": "reopened: its start time 2026-12-11T09:30:00Z has come (release-at-time hold)"
+        },
+        {
+          "at": "2026-12-11T09:31Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Check Studio Editor/API for PT57M30S completion, shift live description chapters (0:00..56:50, preserving J5220 links), verify auto-retimed en-GB captions vs expected_retimed_en-GB.srt and shifted Pluto end screen, read back live state, and commit trim_J5489 PR (state in NAS trim_receipt_J5489/handoff_state.json)",
       "due": "2026-12-11T18:00:00Z",
       "kind": "studio",
-      "plain": "Cuts the confusing first minute off the live Journey film in YouTube's own editor, so viewers start on Earth instead of leaving"
+      "plain": "Cuts the confusing first minute off the live Journey film in YouTube's own editor, so viewers start on Earth instead of leaving",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-11T09:31Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J5490",
