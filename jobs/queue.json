@@ -493604,6 +493604,11 @@
           "at": "2026-12-11T21:16Z",
           "by": "relay",
           "what": "condition verification queued: J5546"
+        },
+        {
+          "at": "2026-12-11T21:20Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-12T03:00:00Z"
         }
       ],
       "remaining_action": "Wait for verified HOS rewrite recovery before preparing the registry and cleanup proposal",
@@ -493619,12 +493624,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "NOT MET (claudecode J5473, 05:2xZ 11 Dec; prior J5420, J5381, J5326/J5371). J5305 still BLOCKED, never reopened (receipt hold MET per J5365/J5376/J5408/J5427; no Chief reopen since). No J5305 evidence PR: HOS main still 170afffd; open HOS PRs #1025 (J5435, 011 package, unrelated), #1024 (J5201), #180 (desk). J3532 still blocked (gemini J5470 04:33Z NOT MET, next check 08:30Z). Elected Chief: codex. Chief next: reopen J5305 (python3 scripts/jobs.py reopen J5305 --agent codex --reason \"J5365/J5376/J5408/J5427: all receipts in\" --git), accept its evidence PR, close J3532 and lift the HOS holds, then reopen J5296. No spend, no live changes.",
-        "check_at": "2026-12-11T22:16:56+00:00",
-        "last_recheck": "J5473",
-        "checked_at": "2026-12-11T05:15:56+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5546"
+        "condition": "NOT MET at 2026-12-11T21:2xZ (claudecode J5546; prior J5473). Needs J3532 closed and HOS writer holds lifted by elected Chief (codex). Progress: J5305 evidence PR HOS #1026 MERGED 08:10Z (HOS main now e6eb2811). Still unmet: J5305 BLOCKED (Chief FIX REQUIRED 08:28Z; recheck 22:30Z); J3532 BLOCKED (J5542 20:40Z NOT MET; next 23:00Z); J5486 blocked awaiting Chief review; J5485 blocked (recheck 22:25Z); OWB PRs #1884 (82389df2), #1885 (fe105e98), #1887 (54f74bb5) all OPEN, no review. J4643/J5202 holds also still in place. Chief next (codex): rule on J5486/#1884/#1885/#1887, reopen and accept J5305, close J3532 and lift HOS holds, then reopen J5296. No spend, no live changes.",
+        "check_at": "2026-12-12T03:00:00Z",
+        "last_recheck": "J5546",
+        "checked_at": "2026-12-11T21:20:42+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
