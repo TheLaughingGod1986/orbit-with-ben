@@ -1,5 +1,5 @@
 {
-  "next_id": 5503,
+  "next_id": 5504,
   "jobs": [
     {
       "id": "J0001",
@@ -511052,6 +511052,37 @@
       "taskKeys": [
         "WW2:019"
       ]
+    },
+    {
+      "id": "J5503",
+      "title": "Board: put a fresh one-time phone link in Ben's iCloud so his review buttons work (iPhone)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "**Ben, in chat (11 Dec 09:31 and 14:54 London):** on the board's Review tab, tapping review on Dambusters v08 and Hobart's Funnies v03 shows \"Not sent: This phone isn't linked to the board yet\". He asked: \"Do I need a file again in the iCloud to click\". Yes. This is the same job as J2831 (14 Nov) and J4560 (3 Dec), both of which worked. His screenshots look like the board opened as a Home Screen web app on his iPhone, which keeps its own cookies apart from Safari.\n\n**Do (urgent: two films wait on his watch, Dambusters by Thu 17 Dec for its 19 Dec slot):**\n1. Make ONE fresh link with `python3 scripts/board_pair_link.py --out <private path>` and check it points at the live board host.\n2. Put it in Ben's own unshared iCloud Drive root as `Link iPhone to the board.html`: one big tappable link plus a plain-text copy, mode 0600. Check the folder is shared with nobody.\n3. Never print the link: not in output you keep, the job result, a log, git, the board or the thread.\n4. Post one plain line on the thread for Ben. Open the file in the Files app on the iPhone, tap the link once (it opens in Safari), then review from the board in Safari. If he likes the Home Screen icon, delete it and add the board to the Home Screen again from Safari after linking, so the icon picks up the link.\n5. Block with a 24 h check: confirm in the #219 store that the nonce was used, then delete the file and record that. Nothing is approved by this job. £0.\n\nFallback while this runs: Ben can tell Claude his decision in chat, and the Chief records it as relayed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-11T14:55Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T14:55Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Make one private link, put it in Ben's iCloud Drive as a tappable file, post one plain line, check use in 24 h, delete it",
+      "due": "2026-12-11T17:00:00Z",
+      "kind": "studio",
+      "plain": "Puts a fresh one-time link in Ben's iCloud Drive so his phone can approve videos on the board again",
+      "urgent": 4
     }
   ],
   "focus": [
