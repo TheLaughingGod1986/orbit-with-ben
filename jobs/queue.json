@@ -511649,6 +511649,11 @@
           "at": "2026-12-11T18:26Z",
           "by": "claudecode",
           "what": "done: Cut v09 (SHA 1a413d5b2282..., 32,366 frames / 22:28.58, same row boundaries as v08 so v08 sound is stream-copied: audio packets identical, -14.41 LUFS / -1.15 dBTP, 7 chapters). Diagrams 48% -> 21.4% (29 rows, 288.9 s), longest diagram 11.96 s, none adjacent, first 60 s 100% real picture, max upscale 1.99x, 0 repeats under 60 s, polish gate PASS 0/139 fail (7 warns: 6 flat schematics also in v08 + CH 13618 portrait). Beside v08 on NAS 07_Edit/J5504-final-v09/ and iCloud WW2 UAT (SHA checked), R2 watch ww2-014-v09-1a413d5b2282cc05eeea, card WW2:014 v09 due Thu 17 Dec 18:00 London (prev WW2-014). Independent review J5523 queued (gemini; codex and claudecode barred). ww2 PR #463 open for the Chief's merge. Reviewer flags: row 127 C 3717 pre-raid photo over the repair line; Brantzky 1907 drawing rights (PD by expiry); heavy legal reuse. No motion or listening review claimed by the worker."
+        },
+        {
+          "at": "2026-12-11T19:56Z",
+          "by": "codex",
+          "what": "waits on Ben: Watch the Dambusters stills patch; the agents corrected the mismatched pictures and rights records (by 2026-12-17 18:00 London)"
         }
       ],
       "remaining_action": "Done: v09 on Ben's watch; independent review J5523 queued",
@@ -511673,22 +511678,43 @@
         ],
         "note": "v09 SHA 1a413d5b2282 (32,366 frames, audio = v08), diagrams 21.4%, polish PASS 0/139; NAS J5504-final-v09 + iCloud WW2 U"
       },
-      "awaits_ben": {
-        "what": "Watch the Dambusters film (cut v09, far fewer diagrams) and say OK or what to change",
-        "file": "WW2 UAT/014_Dambusters-Bouncing-Bomb-Operation-Chastise/dambusters_final_v09.mp4",
-        "version": "v09",
-        "due": "2026-12-17T18:00Z",
-        "airs": "2026-12-19T17:00Z",
-        "ifNot": "airs Sat 2 Jan instead",
-        "card": "WW2:014",
-        "type": "long",
-        "prev": [
-          "WW2-014"
-        ],
-        "fixed": [
-          "Diagrams cut from 48% to 21%; real 1943 photos and Reculver trial-film stills in their place"
-        ]
-      },
+      "awaits_ben": [
+        {
+          "what": "Watch the Dambusters film (cut v09, far fewer diagrams) and say OK or what to change",
+          "file": "WW2 UAT/014_Dambusters-Bouncing-Bomb-Operation-Chastise/dambusters_final_v09.mp4",
+          "version": "v09",
+          "due": "2026-12-17T18:00Z",
+          "airs": "2026-12-19T17:00Z",
+          "ifNot": "airs Sat 2 Jan instead",
+          "card": "WW2:014",
+          "type": "long",
+          "prev": [
+            "WW2-014"
+          ],
+          "fixed": [
+            "Diagrams cut from 48% to 21%; real 1943 photos and Reculver trial-film stills in their place"
+          ]
+        },
+        {
+          "what": "Watch the Dambusters stills patch; the agents corrected the mismatched pictures and rights records",
+          "file": "WW2 UAT/014_Dambusters-Bouncing-Bomb-Operation-Chastise/dambusters_final_v10.mp4",
+          "version": "v10",
+          "due": "2026-12-17T18:00Z",
+          "airs": "2026-12-19T17:00Z",
+          "ifNot": "airs Sat 2 Jan instead",
+          "card": "WW2:014",
+          "type": "long",
+          "fixed": [
+            "Row 125: relaxed aircrew replaced by dam context under the Speer recovery line",
+            "Row 33: Lancaster factory replaced by an honestly dated masonry dam still",
+            "Row 45: disputed captured Upkeep photograph replaced by cleared TNA practice Upkeep",
+            "Row 29: drawing replaced by a real photograph; Brantzky drawing retained at row 10 only",
+            "Rows 87, 102 and 110: factory filler replaced by ground-operation and bomb-aimer context; factory uses reduced to four",
+            "Rows 34, 37, 42 and 50: companion swaps preserve every 60-second reuse gap",
+            "Rows 100, 122, 128 and 139: source credits corrected; retained-source provenance logged"
+          ]
+        }
+      ],
       "done_ref": "ww2 PR #463"
     },
     {
