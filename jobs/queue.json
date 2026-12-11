@@ -1,5 +1,5 @@
 {
-  "next_id": 5465,
+  "next_id": 5466,
   "jobs": [
     {
       "id": "J0001",
@@ -507542,6 +507542,35 @@
         "WW2:019"
       ],
       "done_ref": "7609184916"
+    },
+    {
+      "id": "J5465",
+      "title": "WW2 021: pre-lock topic/title feasibility decision and thumbnail-lane routing (PR #452)",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "# WW2 021 Atlantic Wall: reviewer-lane pre-lock feasibility decision & thumbnail routing\n\nQueued after `J5463` (`gemini`, `2026-12-11`, `GBP 0`). Read `WW2 PR #452` (`gemini/J5463-021-evidence`, exact head `f6102000ec73c253676d99f39187b3ef58a1e12a`, base `9f60a6d25141bd0eccb43b684b95417992beb674`) alongside `jobs/reviews/J5399/CHIEF_RULING.md` and `studio/RULES.md`.\n\n## Exact evidence & hashes delivered in WW2 PR #452\n- **Accepted `J5399` KEEP files untouched (byte-identical):**\n  - `01_Script/NARRATION_v06.txt`: `dbeed997c5eb3b45e82cbb04d4a031f0391d51a733ceb70be9d1e91209e7c85f`\n  - `01_Script/SCRIPT.md`: `ac75c83c26036e440b8aaff8d29c3d1808692781fb42fb4038a82f96351befff`\n  - `01_Script/SOURCES.md`: `9923bde06c68f0ce0227941f9a9fc3b569c64a1a1e4066569a96f12d32a42fe0`\n  - `03_Picture/ARCHIVE_PROVENANCE.md`: `793cefaeccda7f82e62652620d84525a71a44458833090680d291c2efcc044f3`\n- **Updated/added record files (output SHA256 at `f6102000ec73c253676d99f39187b3ef58a1e12a`):**\n  - `status.json`: `c4611fcba17352d4166bc5dabed8d6feb0bcfa74d39d625023c536d528dee2cd`\n  - `PACKAGING.md`: `5289eb9674a7f64a18c0c92117073869df98ec26a9d774e504e2f91217a26636`\n  - `TOPIC.md`: `89b8f91d86a4b3bd4f7347f99d5cc0836ed324fca203cca12619a16d9a95882b`\n  - `FAILURE_QUERY_EVIDENCE_J5463.md`: `968ab5dbfff7c3eb1f46247bd2b200aca2efa7960ba8feddf6f79744420830da`\n- **Read-only vidIQ Search Companion (`2026-12-11`, Chrome `:9223`, `0` credits spent; `app.vidiq.com` credit balance unchanged `232 of 250`):**\n  - Exact failure question `\"why did the atlantic wall fail\"`: Keyword Score `26` (`Overall LOW`), **`VOLUME: Very low`**, `COMPETITION: Low`, VPH **`Not enough search data available for this keyword`** (`In Title 0/20`, `In Desc 0/20`, `Last 7d 2/20`).\n  - Related autocomplete `\"why the atlantic wall fail so quickly\"`: Keyword Score `31` (`Overall LOW`), **`VOLUME: Very low`**, `COMPETITION: Low`, VPH `Not enough search data available for this keyword`.\n  - Calibration control `\"atlantic wall\"` (NOT substituted): Keyword Score `62` (`Overall HIGH`), `VOLUME: High`, `COMPETITION: Medium` (`scores.json` broad `43,905/mo`, comp `47`, `6/6`).\n  - Live signed-out US YouTube autocomplete (`2026-12-11`): `\"why did the atlantic wall fail\"` -> `[\"why the atlantic wall fail so quickly\"]`; `\"why did the atlantic wall\"` -> `[]`.\n  - **Missing exact integer:** Exact numeric monthly search volume for the failure question is unavailable without a 5-credit vidIQ keyword/MCP lookup (barred under `J5463` zero-spend rule).\n- **Verified usual-view outlier baseline (`2026-12-11`, replacing invalid `views/subs` ratios):**\n  - Primary `<50k` outlier: **`WW2 Flavin`** (`UC-FueKHxgZc3Aeb22HDfy6w`, `10.6K` subs), `ngllrhnECMs` (*\"Why the Atlantic Wall Failed So Quickly\"*, `2026-07-11`, `179,004` exact views): vidIQ inline **`10.6x`**, **`37.3x`** channel median (`4,800`, `n=174` other `/videos` uploads), **`5.54x`** mean (`32,297.3`), **`36.9x`** `+/-10` cohort median (`4,850`), **`5.34x`** cohort mean (`33,518.5`), **`162.7x`** recent-30 median (`1,100`).\n  - Secondary check: `Pillows of the Past` (`UCx0MJWyAm_KhzB5BN4tY8EA`, `19.8K` subs), `ou13nK0vvIo` (`37,260` views, `2026-09-20`, 3.7 h sleep doc): vidIQ inline `4.7x` / `12.8x` channel median (`2,900`, `n=788`).\n\n## Reviewer tasks\n1. Verify `WW2 PR #452` (`f6102000ec73c253676d99f39187b3ef58a1e12a`) records and reconciliation against `J5399` KEEP (`PR #432` `d098fb6` / `PR #431` `493126a`). Do not repeat the completed `J5385`/`J5399` script or label review.\n2. Decide **topic/title feasibility** under `studio/RULES.md` Rule 2 given the verified `>=5x` usual-view outlier (`WW2 Flavin` `10.6x` vidIQ / `37.3x` median), `6/10` page-one gap, and direct read-only vidIQ `VOLUME: Very low` / `Not enough search data available` readout on both exact failure queries (with exact integer unavailable at `0` credits):\n   - If demand requirements fail on `\"why did the atlantic wall fail\"`, make a concrete **Rule-E go/no-go decision** (or explicitly recommend/route a bounded authorized 5-credit lookup only if an exact integer would change the decision — no indefinite retry).\n   - Keep `\"Atlantic Wall: Why 2,400 Miles Broke in Hours\"` unsupported/held (`J5339`).\n3. If the topic/angle remains feasible, **route actual three-option archive thumbnail builds (`SC 191331`, `26-G-2398`, `111-SC-275759`) and full-size + `168 px` / rights / insignia / body / crop inspection to the thumbnail lane** before any package lock.\n4. Park Chief-only rulings (merge of PR #452, package/script lock, credit authorization, or Rule-E go/no-go) for the elected Chief if acting as a worker. Only real external unavailable input gets a typed hold with an observable condition and retry within 24 hours.\n\n**Hard guards:** This is NOT permission to lock from incomplete evidence. No spoken rewrite, VO, credit spend, generation, upload, scheduling, or YouTube change. Preserve `J5319` DONE, `30 Dec` ElevenLabs credit/date hold, image/rights/render gates, and Ben's watch gate. No audio/motion perception claim.\n",
+      "ref": "J5463; WW2 PR #452 (f6102000ec73c253676d99f39187b3ef58a1e12a); J5399 KEEP",
+      "film": "021",
+      "stage": "topic",
+      "after": "J5463",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-11T04:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T04:05Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Review WW2 PR #452 evidence and decide topic/title feasibility, Rule-E go/no-go, and thumbnail-lane routing",
+      "kind": "review",
+      "plain": "Review WW2 021 failure-query vidIQ and outlier evidence on PR #452 and decide topic/title feasibility and thumbnail-lane routing"
     }
   ],
   "focus": [

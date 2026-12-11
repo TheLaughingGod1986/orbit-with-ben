@@ -103,6 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5456 | mini | blocked | claudecode | – | 019 edit · assembly · WW2 019 P-38: repair row 66 map and validate corrected cut | J5443 |
 | J5457 | mini | open (after J5456) | – | – | 019 edit · review · WW2 019 P-38: independently review corrected film before watch | J5443 |
 | J5463 | any | claimed | gemini | 2026-12-11T05:54Z | 021 topic · facts · WW2 021: resolve remaining failure-query evidence and reconcile accepted repair records | J5455; J5399 accepted repair; WW2 PR432 and PR431 |
+| J5465 | any | open (after J5463) | – | – | 021 topic · review · WW2 021: pre-lock topic/title feasibility decision and thumbnail-lane routing (PR #452) | J5463; WW2 PR #452 (f6102000ec73c253676d99f39187b3ef58a1e12a); J5399 KEEP |
 
 Recently finished:
 
