@@ -475579,17 +475579,22 @@
           "at": "2026-12-11T19:39Z",
           "by": "codex",
           "what": "step 3 of 4 done: Hard reload verified title, description and 12 HITS thumbnail; API title/description match; all description text after first paragraph is byte-identical. Seven-day read resets to 18 December."
+        },
+        {
+          "at": "2026-12-11T19:40Z",
+          "by": "codex",
+          "what": "step 4 of 4 done: Live reset verified in Studio and Data API including downloaded 12 HITS thumbnail. Receipt and ledger committed locally; automatic review refused GitHub publication. FOH branch codex/J5080-reset at /private/tmp/J5080-ww2; ledger branch codex/J5080-ledger at /private/tmp/J5080-owb. J5075 read due 18 Dec."
         }
       ],
-      "remaining_action": "Committing the packaging receipt and thumbnail ledger, then opening review requests",
+      "remaining_action": "Publishing the completed receipt through Claude Code privacy review",
       "due": "2026-12-12T18:00:00Z",
       "kind": "studio",
       "plain": "Gives the torpedoes film a new title, the stronger '12 HITS' thumbnail and a new description opening, so YouTube shows it to more people",
       "action": "Read the live state, end the stalled thumbnail test, set the new thumbnail, title and description opening, and read it all back",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-11T19:39Z",
+        "at": "2026-12-11T19:40Z",
         "by": "codex",
         "plan": [
           "Read live listing and baseline",
@@ -475597,7 +475602,7 @@
           "Verify Studio and API",
           "Record and publish receipt"
         ],
-        "note": "Hard reload verified title, description and 12 HITS thumbnail; API title/description match; all description text after f"
+        "note": "Live reset verified in Studio and Data API including downloaded 12 HITS thumbnail. Receipt and ledger committed locally;"
       },
       "taskKeys": [
         "WW2:004"
