@@ -509158,14 +509158,19 @@
           "at": "2026-12-11T07:09Z",
           "by": "gemini",
           "what": "step 2 of 6 done: OWB Studio read complete: 23/23 longs and 105/105 shorts (128 total) read via yta_web/join"
+        },
+        {
+          "at": "2026-12-11T07:09Z",
+          "by": "gemini",
+          "what": "step 3 of 6 done: HOS Studio read complete: 9/10 longs and 42/43 shorts (51 total); omitted uAomPaOBrM8 (no Studio data yet) and OhdDVA9kWBk (0 views / undefined Shorts metrics)"
         }
       ],
-      "remaining_action": "Read HOS Studio lifetime metrics (10 longs + 43 shorts) via CDP 9460",
+      "remaining_action": "Run studio_reach.py morning --channel both and validate studio_ctr diffs",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 6,
         "at": "2026-12-11T07:09Z",
         "by": "gemini",
@@ -509177,7 +509182,7 @@
           "Rebuild tracker and publish board",
           "Commit, report, and close job"
         ],
-        "note": "OWB Studio read complete: 23/23 longs and 105/105 shorts (128 total) read via yta_web/join"
+        "note": "HOS Studio read complete: 9/10 longs and 42/43 shorts (51 total); omitted uAomPaOBrM8 (no Studio data yet) and OhdDVA9kW"
       }
     }
   ],
