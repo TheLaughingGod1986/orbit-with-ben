@@ -105,6 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5507 | any | open (after J5506) | – | – | 020 sources · for claudecode · facts · WW2 020: independent v04 claims and catalogue check |  |
 | J5508 | any | open (after J5506) | – | – | 020 picture · for codex · review · WW2 020: v04 reader and picture-plan recheck |  |
 | J5509 | any | open (after J5508) | – | – | 020 script · chief · WW2 020: Chief decision on repaired v04 and both checks |  |
+| J5511 | any | open | – | – | review · Verify condition for J5385 |  |
 
 Recently finished:
 
