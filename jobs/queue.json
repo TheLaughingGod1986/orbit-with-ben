@@ -1,5 +1,5 @@
 {
-  "next_id": 5519,
+  "next_id": 5520,
   "jobs": [
     {
       "id": "J0001",
@@ -512417,6 +512417,36 @@
       "kind": "studio",
       "launch": "HuPpNmB61HE@6",
       "plain": "Check how \"What Did New Horizons Discover Inside Pluto's Frozen Heart?\" is doing 6 hours after it went live"
+    },
+    {
+      "id": "J5519",
+      "title": "Fix withdrawn approval being restored by tracker overlays; retire J5515 safely",
+      "needs": "any",
+      "repo": "owb",
+      "body": "J5515 Chief review: uphold owner-authored ruling https://github.com/TheLaughingGod1986/orbit-with-ben/issues/1775#issuecomment-7628111495. Dambusters v08 is NOT approved. No packaging, upload, schedule or social action on it. J5504 owns v09, independent review and a fresh Ben watch.\n\nFix the approval-revocation bug in the tracker/delivery path, with a regression test and reviewed PR. Keep J5515 held as the duplicate guard until the fix is merged and verified; then the elected Chief cancels J5515 with this ruling, never reopens it for upload.\n\nEvidence from this review on 11 Dec 17:33Z: approved_deliver.load_delivery_videos() returns the Dambusters card lane=approved/version=v08 although video_overrides.json has a changes lane override for Dambusters. plan_actions currently returns wait (missing listing) because J5515 is blocked. The worker suggested simply passing overrides, but video_tracker.build_videos() ALREADY defaults to load_overrides(). Later add_asks/add_approved/mark_approved can replace the computed changes lane. Investigate precedence and root-relative override loading; do not assume the suggested one-line fix is enough.\n\nAcceptance: explicit changes/revocation hold wins over stale handled/unhandled board OK and approved_from metadata, including after cancellation and after the cancelled-card retention window. Live/scheduled readbacks must remain truthful; unrelated approvals must keep working. Test both build_videos and load_delivery_videos/plan_actions; use fixtures without uploading anything. Reproduce the Dambusters card from current records, then show no create/unblock action for v08 both with J5515 blocked and cancelled. Preserve the original mistaken OK as audit evidence; do not forge or delete Ben checks. Preserve J5504 and all other approvals/date/credit holds. Any future v09 delivery requires its own actual watch approval, current listing decision and normal gates.\n\nAfter PR checks and elected-Chief merge, verify the running checkout reads corrected code, cancel J5515, and record the outcome on its queue history and studio thread. If worker authority prevents merge/cancel, park this repair for elected Chief with the exact PR and test evidence. No YouTube operation is authorised by this repair.\n",
+      "ref": "7628111495",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-11T17:34Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T17:34Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Fix approval hold precedence and prove the Dambusters upload cannot restart",
+      "due": "2026-12-11T20:00:00Z",
+      "kind": "assembly",
+      "plain": "Stop a withdrawn film approval from creating an upload task"
     }
   ],
   "focus": [

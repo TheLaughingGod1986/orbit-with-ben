@@ -107,6 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5516 | mini | blocked | gemini | – | studio · Package and upload WW2 010 long v03 (Hobart's Funnies: Why D-Day Needed Custom Tanks) Private, 2026-12-22T17:00Z |  |
 | J5517 | mini | open | – | – | studio · First-day check at 6 h: "When Did Halley's Comet Come Back?" (FZTj5Pt8ae4) |  |
 | J5518 | mini | open | – | – | studio · First-day check at 6 h: "What Did New Horizons Discover Inside Pluto's Frozen Heart?" (HuPpNmB61HE) |  |
+| J5519 | any | open | – | – | assembly · Fix withdrawn approval being restored by tracker overlays; retire J5515 safely | 7628111495 |
 
 Recently finished:
 
