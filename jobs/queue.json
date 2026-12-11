@@ -508414,13 +508414,13 @@
       "stage": "topic",
       "after": "J5471",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-11T05:59Z",
-      "eta": "2026-12-11T07:59Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-11T04:57Z",
-      "result": "",
+      "result": "FIX/HOLD: thumbnail B (26-G-2398) selected; package/script not locked (lane RED until 2026-12-17, direct topMarkets missing, v06 text gate open). WW2 #453 merged 1594445, #456 ruling merged 604f4d9, #454 superseded; OWB #1881 ruling record. Follow-ups J5475, J5476 (not before 18 Dec), J5477.",
       "history": [
         {
           "at": "2026-12-11T04:57Z",
@@ -508436,6 +508436,11 @@
           "at": "2026-12-11T06:05Z",
           "by": "claudecode",
           "what": "step 4 of 4 done: Thumb B 26-G-2398 selected; no lock (lane RED to 17 Dec, top markets missing, v06 stranger read open); WW2 #453+#456 merged, #454 superseded; J5475/J5476/J5477 queued"
+        },
+        {
+          "at": "2026-12-11T06:05Z",
+          "by": "claudecode",
+          "what": "done: FIX/HOLD: thumbnail B (26-G-2398) selected; package/script not locked (lane RED until 2026-12-17, direct topMarkets missing, v06 text gate open). WW2 #453 merged 1594445, #456 ruling merged 604f4d9, #454 superseded; OWB #1881 ruling record. Follow-ups J5475, J5476 (not before 18 Dec), J5477."
         }
       ],
       "remaining_action": "Done: ruling recorded",
@@ -508456,7 +508461,8 @@
       },
       "taskKeys": [
         "WW2:021"
-      ]
+      ],
+      "done_ref": "jobs/reviews/J5472/CHIEF_RULING.md"
     },
     {
       "id": "J5473",
