@@ -103,7 +103,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5430 | mini | blocked | codex | – | 018 upload · studio · FOH 018 Stuka: switch to the test title before it goes public on 15 Dec |  |
 | J5431 | mini | open | – | – | 014 picture · assembly · FOH 014 Dambusters: finish the picture edit for Ben's watch (test 2) |  |
 | J5433 | mini | open | – | – | 010 picture · assembly · FOH 010 Hobart's Funnies: picture edit for Ben's watch (test 3) |  |
-| J5434 | mini | claimed | gemini | 2026-12-11T02:13Z | 010 thumbs · thumb · FOH 010 Hobart's Funnies: thumbnail for the person-led test title |  |
 | J5435 | mini | blocked | macbook-2 | – | 011 upload · listing · HOS 011 Anesthesia: human-story test title and description line 1 |  |
 | J5436 | cloud | blocked | – | – | review · Breakout tests: read the results and report to Ben |  |
 | J5437 | mini | claimed | macbook | 2026-12-11T02:11Z | review · Breakout score: build and prove a pre-publish score that predicts which films take off |  |
@@ -113,6 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 Recently finished:
 
 - J5440 done: FOH 014: review the two person-led thumbnail options (Selected A IT BOUNCED for the person-led test; B retained. Reviewed native phone and duration previews, source records and all 10 NAS hashes. Decision and status on main via merged FOH PR 437 (2d2bb661705344399d3c9d1f3d2010017a76046f), checks green. Third crop remains at packaging; J5431 owns edit and Ben watch. No live changes or ledger start.)
+- J5434 done: FOH 010 Hobart's Funnies: thumbnail for the person-led test title (done)
 - J5432 done: FOH 014 Dambusters: thumbnail for the person-led test title (Built both requested archive thumbnails; 168px and duration-badge visual checks complete; masters and originals on NAS with matching SHA-256. FOH PR 437 checks green. Chief selection and merge queued as J5440. No live changes or ledger start.)
 - J5429 done: Verify condition for J5383 (Condition MET: PR1863 merged into main at 2026-12-10T17:06:13Z, exact reviewed head 60f162619224efb4ddf414ec317d8a36ea5e2a7b, merge 9b223b163cb2b809ff9bc783b636cde7e3dc3205; ancestry verified. Reopened J5383 with this evidence per verification brief. J5364 remains held on separate production/approval conditions. No new merge, spend or live changes.)
 - J5428 done: All three channels: why none of our videos take off; shared cause and a fix plan for Ben (done)
@@ -121,4 +121,3 @@ Recently finished:
 - J5425 done: Verify condition for J5288 (done)
 - J5424 done: Verify condition for J3581 (NOT MET: J4101 verdict in (channel problem) but Ben chose Mosquito+Stuka test then J5380 review 19 Dec; Shorts pause stays (REVIEW.md, ww2 RULES.md Rule 1). 009 still air='' 4/6, J4505 blocked to 13 Dec. Brief still mismatches NARRATION_v06. J3581 recheck recorded, check_at 2026-12-19T12:00Z.)
 - J5423 done: Verify condition for J4536 (done)
-- J5421 done: Verify condition for J5329 (done)
