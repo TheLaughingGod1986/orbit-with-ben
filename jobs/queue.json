@@ -505028,16 +505028,21 @@
           "at": "2026-12-11T04:19Z",
           "by": "claudecode",
           "what": "step 2 of 4 done: v02 render receipt OK (exit 0, polish rc 0, frames match). Checked all 130 archive cuts' source captions against the words spoken: 11 rows fixed in timeline v03 (Montgomery 1945 over Dieppe and over Hobart's retirement, Hobart's portrait over Brooke's name, Winston Churchill over 'Churchill AVRE' and over Eisenhower/Bradley and the closing lance-corporal line, LCT Sword over Dieppe losses, Crocodile row). 0 rule errors, max 2 uses, upscale <=2.13x. 6 weaker mismatches listed for a look."
+        },
+        {
+          "at": "2026-12-11T04:30Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: Render v03 done: exit 0, 35419/35419 frames, A/V 0.013 s, polish_gate 0 of 152 fail, SHA ab762316... on NAS 07_Edit/J5433-cut-v03/. 11 new frames checked by eye, all on-subject. picture_qa (video) and watch staging running detached."
         }
       ],
-      "remaining_action": "Render v03 (11 rows re-cut, 141 reused) running in tmux J5433-render-v03; then gates, picture_qa, Ben's watch",
+      "remaining_action": "Read picture_qa v03 result, then set Ben's watch card (jobs.py awaits) once staging is done",
       "due": "2026-12-20T18:00:00Z",
       "kind": "assembly",
       "plain": "Builds the pictures and edit for the Hobart's Funnies film so Ben can watch it, as another title test",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-11T04:19Z",
+        "at": "2026-12-11T04:30Z",
         "by": "claudecode",
         "plan": [
           "Read render v02 gates",
@@ -505045,7 +505050,7 @@
           "Render v03 and run gates",
           "Stage for Ben's watch"
         ],
-        "note": "v02 render receipt OK (exit 0, polish rc 0, frames match). Checked all 130 archive cuts' source captions against the wor"
+        "note": "Render v03 done: exit 0, 35419/35419 frames, A/V 0.013 s, polish_gate 0 of 152 fail, SHA ab762316... on NAS 07_Edit/J543"
       },
       "taskKeys": [
         "WW2:010"
