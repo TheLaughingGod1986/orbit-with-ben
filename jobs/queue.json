@@ -512223,9 +512223,14 @@
           "at": "2026-12-11T17:16Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: WW2 014 Dambusters v08 is NOT approved (Chief ruling #7628111495, 17:03Z, and commit 17484105b1 holding WW2:014 in changes after Ben's mistaken 16:54Z OK; J5504 v09 is in progress). Do not package, upload or schedule v08. Note: approved_deliver.py:load_delivery_videos() does not pass overrides from 05_Analytics/kanban/video_overrides.json to video_tracker.build_videos(), which caused J5515 to be auto-created at 17:08Z despite 17484105b1. Recommend Chief cancel J5515 and fix load_delivery_videos() to load video_overrides.json so it is not re-created."
+        },
+        {
+          "at": "2026-12-11T17:35Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-11T20:00:00Z"
         }
       ],
-      "remaining_action": "Parked for Chief: cancel J5515 (WW2:014 v08 unapproved per #7628111495) and pass overrides in approved_deliver.py",
+      "remaining_action": "Wait for J5519 safety repair, verify no automatic recreation, then cancel this withdrawn v08 upload",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -512261,7 +512266,12 @@
       },
       "taskKeys": [
         "WW2:014"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief review upholds ruling 7628111495: v08 approval was withdrawn; no package, upload, schedule or social post. Keep this job held as duplicate guard pending J5519 merged approval-precedence repair and dry-run proof that cancellation cannot recreate v08 delivery. Then cancel J5515, never reopen it for upload. J5504 owns v09 and fresh Ben watch; other holds unchanged.",
+        "check_at": "2026-12-11T20:00:00Z"
+      }
     },
     {
       "id": "J5516",
