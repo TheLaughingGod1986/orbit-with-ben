@@ -504865,6 +504865,11 @@
           "at": "2026-12-11T06:08Z",
           "by": "gemini",
           "what": "step 3 of 4 done: J5431-final-v08 exited 0: 32,366 frames (22:28.58), 139 shots, 51.84% archive, -14.41 LUFS / -1.15 dBTP, decode 0, 7 chapters, polish_gate PASS (0/139 fail, 11 warnings visually inspected on actual v08 frames), NAS master SHA f1debf6d... verified."
+        },
+        {
+          "at": "2026-12-11T06:10Z",
+          "by": "gemini",
+          "what": "waits on Ben: Watch the Dambusters film (cut v08) and say OK or what to change (by 2026-12-17 18:00 London)"
         }
       ],
       "remaining_action": "Stage v08 master for Ben's watch, verify Play link, commit records and set awaits",
@@ -504894,7 +504899,17 @@
         "status": "claimed",
         "by": "codex"
       },
-      "open_claim": true
+      "open_claim": true,
+      "awaits_ben": {
+        "what": "Watch the Dambusters film (cut v08) and say OK or what to change",
+        "file": "WW2 UAT/014_Dambusters-Bouncing-Bomb-Operation-Chastise/dambusters_final_v08.mp4",
+        "version": "v08",
+        "due": "2026-12-17T18:00Z",
+        "airs": "2026-12-19T17:00Z",
+        "ifNot": "airs Sat 2 Jan instead",
+        "card": "WW2:014",
+        "type": "long"
+      }
     },
     {
       "id": "J5432",
