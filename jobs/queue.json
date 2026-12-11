@@ -511735,10 +511735,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-11T16:45Z",
+      "eta": "2026-12-11T18:45Z",
       "created_by": "relay",
       "created_at": "2026-12-11T16:19Z",
       "result": "",
@@ -511802,6 +511802,11 @@
           "at": "2026-12-11T16:45Z",
           "by": "codex",
           "what": "reopened: Chief verification completed and parent J5385 now DONE. Relay cancelled this verification while the parent closure was in progress; reopen only to record the completed review outcome."
+        },
+        {
+          "at": "2026-12-11T16:45Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Parking J5511 for elected Chief (codex) to reopen/close J5385 and close J5511",
@@ -511819,7 +511824,15 @@
       "open_claim": true,
       "taskKeys": [
         "WW2:021"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-11T16:45Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J5512",
