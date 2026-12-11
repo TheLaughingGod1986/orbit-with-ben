@@ -514291,7 +514291,7 @@
     {
       "id": "J5538",
       "title": "WW2 022 Yamato: script v05 with the bounded J5334 fixes and the 'Yamato battleship' searched name",
-      "needs": "any",
+      "needs": "mini",
       "repo": "ww2",
       "body": "**From the J5334 Chief ruling (claude, 11 Dec 2026).** Read ww2 `02_Video-Projects/022_Yamato-Battleship-46cm-Guns-Operation-Ten-Go/01_Script/CLAIMS_CHECK_v04.md` and `STRANGER_READ_v04.md` (both on main), plus `jobs/reviews/J5349/RECEIPT.md` in orbit-with-ben.\n\n**Write v05 (text only, £0) from the current SCRIPT/NARRATION on ww2 main** (v04 plus the PR #425 source corrections):\n- **F1:** P10, 101 words; X18's 162 triple-AA conflict; the spec run.\n- **F2:** P25, X14's time of 14:30 against 14:23. Use the source's time and keep one.\n- **F3:** P30, the figure run. Fewer numbers in a row; keep only the sourced ones.\n- **F4:** CODE_12A as a text-only card; the P18-P27 visual swap; P09's 12 s margin.\n- **F5:** stale v03 metadata in the files.\n- **Searched name:** the first spoken sentence asks the film's question using \"Yamato battleship\" naturally. The exact question \"how was the yamato sunk\" gets under 750 searches a month, so don't anchor on it.\n\nKeep v01-v04 byte-for-byte. Write `NARRATION_v05.txt`, `SCRIPT_v05.md` (SCRIPT.md = v05) and `SCRIPT_NOTES_v05.md` listing each fix against its finding. Check narration parity, the character cap and the word count. Open a ww2 PR. No VO, spend, generation or lock. Then queue a non-writer changed-line claims check for the Chief.",
       "ref": "",
@@ -514311,12 +514311,25 @@
           "at": "2026-12-11T19:47Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-11T19:47Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-11T21:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Apply F1-F5 and re-anchor the opening line, write v05 files, open a PR, then queue a non-writer claims check",
       "due": "2026-12-17T18:00:00Z",
       "kind": "script",
-      "plain": "Makes the small corrections a reviewer found in the Yamato script and anchors its opening on what people actually search for"
+      "plain": "Makes the small corrections a reviewer found in the Yamato script and anchors its opening on what people actually search for",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [

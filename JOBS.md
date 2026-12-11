@@ -107,7 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5535 | mini | open | – | – | 014 edit · assembly · FOH 014 Dambusters: v10 stills-only patch from the v09 review (two mismatched rows, rights calls, provenance) |  |
 | J5536 | mini | open | – | – | 010 upload · studio · FOH 010 Hobart's Funnies (vmGsNriZV4g): Studio finish once processing is done: Altered content check, end screen and Next card |  |
 | J5537 | mini | claimed | claudecode | 2026-12-11T21:46Z | review · Verify condition for J5334 |  |
-| J5538 | any | open | – | – | 022 script · script · WW2 022 Yamato: script v05 with the bounded J5334 fixes and the 'Yamato battleship' searched name |  |
+| J5538 | mini | open | – | – | 022 script · script · WW2 022 Yamato: script v05 with the bounded J5334 fixes and the 'Yamato battleship' searched name |  |
 
 Recently finished:
 
