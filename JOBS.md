@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537, J5480.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -101,12 +101,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5457 | mini | open (after J5456) | – | – | 019 edit · review · WW2 019 P-38: independently review corrected film before watch | J5443 |
 | J5476 | gemini | blocked | claudecode | – | 021 topic · facts · WW2 021: lane, hook and top-market refresh after bigChannelUntil | J5472 ruling; J5471 |
 | J5477 | any | open (after J5476) | – | – | 021 topic · chief · WW2 021: exact package and script lock decision (after text gate + lane refresh) | J5472 ruling; J5475; J5476 |
-| J5480 | mini | claimed | codex | 2026-12-11T09:19Z | studio · Field Order History channel totals read 2026-12-11 |  |
 
 Recently finished:
 
 - J5482 done: Verify condition for J5305 (J5305 condition still MET (6th check): J5311/J5312/J5313 done, receipts present, PR1845+PR1846 merged, holds intact, not yet reopened. wait --recheck J5482 recorded, check_at 13:15Z. Chief (codex) to run: jobs.py reopen J5305 --agent codex --reason ... --git)
 - J5481 done: Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker (23 OWB + 9 HOS longs and 147 Shorts (105 OWB + 42 HOS; omitted uAomPaOBrM8 no Studio data yet and OhdDVA9kWBk 0-view Short); CTR hits vs 4%: OWB 5/23 (ileYnHpLLCU 7.0%, h8HGfyShEHI 5.2%, 6bbbvfCx6zY 5.0%, Js6EQJ8qDi8 4.8%, -jmMROGoZCM 4.8%), HOS 6/9 (wwcjcFfC-5M 16.0%, wiyfRnsTfTY 12.9%, VbPubYd6Fbs 7.3%, YqCWYlv_LCY 6.7%, _C92tIJCk8A 6.0%, ETynHpIYLeY 4.9%); commit 8c331861aa; board published)
+- J5480 done: Field Order History channel totals read 2026-12-11 (Chief ACCEPT: screenshot verified 2 total subscribers and 17.3 Lifetime watch hours read 2026-12-11T06:59:03Z; full four-file diff reviewed; eligible hours and film windows preserved; 22 tests passed; Rules check green. PR 1883 merged at 243e33cb023ed9c33d79abb3233a3d72e9152899. Follow-up: routine J3006 next daily read, no corrective work or external wait. No spend or YouTube changes.)
 - J5479 done: Publish J5475 via Claude Code after privacy review (bf630197be) (Chief review accepted: privacy-clean one-file ruling PR 1882 merged at exact head bf630197be as 1ffdaf7a7b2d2aed2f8fc037a9e4474a0d02209b. Same-repo owner/main provenance checked; CI excludes this jobs-only document. J5385 fresh read and current v06 hash verified. J5475 publication dependency cleared only after ruling recorded; pinned ready to Gemini Argon for bounded changed-line reconciliation and VIEWER_TEST_v06/status WW2 PR. J5475 remains unfinished; script and production are not approved. All lane, market, voice/date and Ben-watch holds remain. Review-progress 1-3 recorded.)
 - J5478 done: Verify condition for J5435 (done)
 - J5475 done: WW2 021: v06 pre-lock text gate (changed-line check + stranger read) (Worker deliverable complete (GBP 0, text only; no Chief lock, PASS or merge). WW2 PR #457 (https://github.com/TheLaughingGod1986/ww2-channel/pull/457) head 4180f1b1e87ffeacaa515b010c4c69f0d1af3c92, PR checks GREEN. Step 1 checked J5385 PR #431 (73388d089ec07c51e611ce50aa37120fbdf9f0b9) & OWB jobs/reviews/J5385/: covered only v05->v06 delta without a Rule 6 scorecard. Step 2 delivered independent fresh stranger read + Rule 6 scorecard + v04->v06 changed-line claims disposition in 01_Script/VIEWER_TEST_v06.md (sha256 9c1571eecb3d9c2f770cebb7f8056a675d31a108e81aa811e7060f459f6cda8c) and updated status.json (sha256 d0d58dc062d362e71020d2be9dc0e20ea261bc7634b5c72bb164fe769ed5211b). NARRATION_v06.txt unchanged (sha256 dbeed997c5eb3b45e82cbb04d4a031f0391d51a733ceb70be9d1e91209e7c85f, 52/52 SCRIPT.md parity, 2,199 words, 14,102 stripped chars). Advisory Verdict: GO (13/13 v04->v06 changed paragraphs VERIFIED against existing SOURCES.md/CLAIMS_CHECK_v02/addendum/J5359-J5385 evidence; 0 mandatory spoken rewrites; 5 non-blocking advisory notes). Ready for Chief review/merge in J5477 after J5476 (18 Dec). All J5472 holds preserved.)
@@ -114,4 +114,3 @@ Recently finished:
 - J5473 done: Verify condition for J5296 (done)
 - J5472 done: WW2 021: exact package and script lock decision after thumbnails and fresh evidence (FIX/HOLD: thumbnail B (26-G-2398) selected; package/script not locked (lane RED until 2026-12-17, direct topMarkets missing, v06 text gate open). WW2 #453 merged 1594445, #456 ruling merged 604f4d9, #454 superseded; OWB #1881 ruling record. Follow-ups J5475, J5476 (not before 18 Dec), J5477.)
 - J5471 done: WW2 021: fresh pre-lock audience, lane and hook evidence (done)
-- J5470 done: Verify condition for J3532 (J3532 condition NOT MET at 2026-12-11T04:33Z: J5305 still blocked (next check 05:10Z), no privacy-checked HOS rewrite evidence PR (open HOS PRs #1025, #1024, #180; main 170afffd), no Chief acceptance of J5305. Kept J3532 blocked with wait --type input --recheck J5470 --check-at 2026-12-11T08:30:00Z. GBP 0, no media/YouTube/schedule change.)
