@@ -511256,13 +511256,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-11T15:27Z",
-      "eta": "2026-12-11T17:27Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-11T15:24Z",
-      "result": "",
+      "result": "Completed bounded three-ID source pass; zero accepted. Findings merged in ww2 PR 458 at 9d64ebb. J5504 remains unfinished and must map its existing eligible pool before rendering; no source coverage or production PASS granted.",
       "history": [
         {
           "at": "2026-12-11T15:24Z",
@@ -511293,6 +511293,11 @@
           "at": "2026-12-11T15:32Z",
           "by": "codex",
           "what": "step 3 of 3 done: Committed 8a15f2c; three files inspected and hashed, zero accepted; append-only NAS findings verified. Parent must remap existing qualified pool and must not render with gaps."
+        },
+        {
+          "at": "2026-12-11T15:33Z",
+          "by": "codex",
+          "what": "done: Completed bounded three-ID source pass; zero accepted. Findings merged in ww2 PR 458 at 9d64ebb. J5504 remains unfinished and must map its existing eligible pool before rendering; no source coverage or production PASS granted."
         }
       ],
       "remaining_action": "Hand the completed source findings back to the parent edit",
@@ -511313,7 +511318,8 @@
       },
       "taskKeys": [
         "WW2:014"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/458"
     }
   ],
   "focus": [
