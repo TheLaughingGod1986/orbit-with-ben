@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5455 | mini | open | – | – | review · Verify condition for J5364 |  |
 | J5456 | mini | open | – | – | 019 edit · assembly · WW2 019 P-38: repair row 66 map and validate corrected cut | J5443 |
 | J5457 | mini | open (after J5456) | – | – | 019 edit · review · WW2 019 P-38: independently review corrected film before watch | J5443 |
-| J5458 | mini | claimed | macbook-2 | 2026-12-11T04:38Z | review · Verify condition for J4643 |  |
+| J5458 | mini | open | – | – | review · Verify condition for J4643 |  |
 | J5459 | mini | open | – | – | review · Verify condition for J5443 |  |
 
 Recently finished:
