@@ -508723,9 +508723,14 @@
           "at": "2026-12-11T06:40Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-11T06:41Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Read J5385 PR #431 (head 73388d089ec07c51e611ce50aa37120fbdf9f0b9) and OWB jobs/reviews/J5385/CHIEF_RULING.md. J5385 checked only the v05->v06 delta (P11) and had a brief readability note without a Rule 6 scorecard or full v04->v06 changed-line claims check against SOURCES.md/CLAIMS_CHECK_v02. Proceeding to branch 2: independent stranger read of NARRATION_v06 + v04->v06 changed-line claims disposition."
         }
       ],
-      "remaining_action": "Reading J5385 PR #431 and OWB J5385 ruling to determine whether changed-line claims check and fresh stranger read already exist",
+      "remaining_action": "Performing independent fresh stranger read of NARRATION_v06 (first 300 words, first 1,200 words, full narration, Rule 6 scorecard)",
       "kind": "review",
       "plain": "Check the final Atlantic Wall script has had its fresh outside read before the package is locked",
       "rerouted_from": {
@@ -508739,16 +508744,17 @@
       "for": "gemini",
       "model": "gemini-argon",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-11T06:40Z",
+        "at": "2026-12-11T06:41Z",
         "by": "gemini",
         "plan": [
           "Inspect J5385 reports and v04-to-v06 diff",
           "Perform independent stranger read of NARRATION_v06",
           "Perform changed-line claims check against SOURCES and CLAIMS_CHECK_v02",
           "Write VIEWER_TEST_v06, update status.json, open WW2 PR and report"
-        ]
+        ],
+        "note": "Read J5385 PR #431 (head 73388d089ec07c51e611ce50aa37120fbdf9f0b9) and OWB jobs/reviews/J5385/CHIEF_RULING.md. J5385 che"
       },
       "taskKeys": [
         "WW2:021"
