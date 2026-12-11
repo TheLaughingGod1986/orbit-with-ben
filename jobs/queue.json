@@ -505419,13 +505419,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-11T01:55Z",
-      "eta": "2026-12-11T03:55Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-11T00:46Z",
-      "result": "",
+      "result": "Completed after J5452 Chief review. Repair evidence accepted in J5449 and merged in WW2 PR 442 as 9f60a6d25141bd0eccb43b684b95417992beb674; companion ledger PR 1875 reviewed and merged as ed356f2fc9e19e4a6c2f07d340c27337f841ab6e. Existing tool-evidence VO ruling retained, heard=false; no new picture PASS. J5443 alone owns assembly: use p38_vo_v01b, NARRATION_v04c, stt/p38_vo_v01b and PARAGRAPH_TIMINGS_v01b; retime picture and rerun hold/repeat checks before the finished-film watch. No new recording, spend or live changes.",
       "history": [
         {
           "at": "2026-12-11T00:46Z",
@@ -505481,6 +505481,11 @@
           "at": "2026-12-11T01:56Z",
           "by": "codex",
           "what": "step 4 of 4 done: Prior steps preserved from J5442 history. J5449 accepted repair evidence; WW2 PR 442 and companion OWB PR 1875 are merged. J5452 review accepted."
+        },
+        {
+          "at": "2026-12-11T01:56Z",
+          "by": "codex",
+          "what": "done: Completed after J5452 Chief review. Repair evidence accepted in J5449 and merged in WW2 PR 442 as 9f60a6d25141bd0eccb43b684b95417992beb674; companion ledger PR 1875 reviewed and merged as ed356f2fc9e19e4a6c2f07d340c27337f841ab6e. Existing tool-evidence VO ruling retained, heard=false; no new picture PASS. J5443 alone owns assembly: use p38_vo_v01b, NARRATION_v04c, stt/p38_vo_v01b and PARAGRAPH_TIMINGS_v01b; retime picture and rerun hold/repeat checks before the finished-film watch. No new recording, spend or live changes."
         }
       ],
       "remaining_action": "Repair complete; the existing assembly job can use the patched narration",
@@ -505502,7 +505507,8 @@
           "Publish repair evidence"
         ],
         "note": "Prior steps preserved from J5442 history. J5449 accepted repair evidence; WW2 PR 442 and companion OWB PR 1875 are merge"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1875"
     },
     {
       "id": "J5443",
