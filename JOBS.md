@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5436 | cloud | blocked | – | – | review · Breakout tests: read the results and report to Ben |  |
 | J5442 | mini | blocked | codex | – | 019 vo · vo · WW2 019 P-38: bundled Ch1 pickup P04-P06 (tail-buffet and Gilkey), splice and re-audit |  |
 | J5443 | mini | open (after J5442) | – | – | 019 edit · assembly · WW2 019 P-38: assemble the film for Ben's watch on the patched narration |  |
-| J5446 | mini | open (after J5445) | – | – | 020 script · for claudecode · facts · WW2 020: independent claims recheck of Bletchley Park script v03 |  |
+| J5446 | mini | claimed | claudecode | 2026-12-11T03:54Z | 020 script · for claudecode · facts · WW2 020: independent claims recheck of Bletchley Park script v03 |  |
 | J5447 | any | open (after J5445) | – | – | 020 script · for claude · review · WW2 020: fresh reader and picture recheck of Bletchley Park script v03 |  |
 | J5448 | any | open (after J5447) | – | – | 020 script · chief · WW2 020: Chief script-lock decision on Bletchley Park v03 |  |
 | J5451 | cloud | open | – | – | 020 script · review · WW2 020: reconcile exact-query search evidence before package lock |  |
