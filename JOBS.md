@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5522 | mini | blocked | – | – | studio · OWB calm films: link the sleep film and the Journey film to each other once the sleep film is live |  |
 | J5526 | mini | blocked | – | – | 064 upload · studio · OWB 064 Every Planet: post and pin its comment once it is Public (Wed 16 Dec 18:00Z) |  |
 | J5535 | mini | blocked | codex | – | 014 edit · assembly · FOH 014 Dambusters: v10 stills-only patch from the v09 review (two mismatched rows, rights calls, provenance) |  |
-| J5536 | mini | **stalled** | gemini | 2026-12-11T21:50Z | 010 upload · studio · FOH 010 Hobart's Funnies (vmGsNriZV4g): Studio finish once processing is done: Altered content check, end screen and Next card |  |
+| J5536 | mini | open | – | – | 010 upload · studio · FOH 010 Hobart's Funnies (vmGsNriZV4g): Studio finish once processing is done: Altered content check, end screen and Next card |  |
 | J5543 | mini | blocked | codex | – | 014 edit · assembly · FOH 014: clarify conventional bomb-load captions in Dambusters v11 |  |
 | J5544 | mini | open | – | – | 014 edit · for gemini · review · FOH 014: independent acceptance of Dambusters v11 caption corrections |  |
 | J5548 | mini | open (after J5547) | – | – | 028 upload · studio · OWB 028: correct night-sky Short description parent title after J5547 | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1896 |
