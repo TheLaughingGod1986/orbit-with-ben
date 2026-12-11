@@ -505826,9 +505826,14 @@
           "at": "2026-12-11T03:47Z",
           "by": "relay",
           "what": "condition verification queued: J5464"
+        },
+        {
+          "at": "2026-12-11T03:51Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-11T12:00:00Z"
         }
       ],
-      "remaining_action": "Wait for the photo repair and independent review before preparing the P-38 film for Ben",
+      "remaining_action": "Wait for Chief acceptance of v01c repair (J5456/PR #450), independent QA (J5457), and Chief edit acceptance/merge before Ben-watch delivery",
       "due": "2026-12-23T18:00:00Z",
       "kind": "assembly",
       "plain": "Builds the finished P-38 film for Ben to watch once its narration fix is in",
@@ -505836,10 +505841,12 @@
         "WW2:019"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Chief FIX on J5456, 11 Dec: J5462 replaces row88 soft archive photo in v01c from PR449 b51de681; J5456 remains held until corrected exact-head/hash evidence is accepted. Then J5457 independent non-producer KEEP and elected-Chief edit acceptance plus evidence merge onto main are required before Ben-watch delivery. v01 and v01b unapproved. Earlier ruling publication requirement retained; no upload or other live action.",
-        "check_at": "2026-12-11T04:47:17+00:00",
-        "recheck_task": "J5464"
+        "type": "input",
+        "condition": "Condition UNMET at 2026-12-11T03:52Z: J5462 completed bounded row-88 v01c repair (WW2 PR #450 head 36f5d3dccdf29ad2e23fb3819fba583d13eef8a2, open/unmerged; NAS v01c master SHA-256 cdc252673884f777c14358ebe04eeae9db2499582dc9b369c7d7dc70e1833c2f verified), but J5456 remains blocked awaiting elected-Chief acceptance of v01c evidence; J5457 independent non-producer QA (excluding gemini and claudecode) remains open after J5456; WW2 PRs #448/#449/#450 remain open/unmerged (v01/v01b/v01c unapproved; status.json edit=todo); OWB PR #1876 open and earlier codex/j5443-chief-review ruling publication remains local/unpublished. No edit PASS, Ben-watch delivery, upload or live action.",
+        "check_at": "2026-12-11T12:00:00Z",
+        "last_recheck": "J5464",
+        "checked_at": "2026-12-11T03:51:30+00:00",
+        "checked_by": "gemini"
       }
     },
     {
