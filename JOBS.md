@@ -105,10 +105,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5516 | mini | blocked | claudecode | – | studio · Package and upload WW2 010 long v03 (Hobart's Funnies: Why D-Day Needed Custom Tanks) Private, 2026-12-22T17:00Z |  |
 | J5522 | mini | blocked | – | – | studio · OWB calm films: link the sleep film and the Journey film to each other once the sleep film is live |  |
 | J5526 | mini | blocked | – | – | 064 upload · studio · OWB 064 Every Planet: post and pin its comment once it is Public (Wed 16 Dec 18:00Z) |  |
-| J5527 | mini | claimed | claudecode | 2026-12-11T20:58Z | review · Verify condition for J5202 |  |
 
 Recently finished:
 
+- J5527 done: Verify condition for J5202 (J5202 condition NOT MET at 19:05Z: J5305/J3532/J5485/J5486 still blocked; OWB PRs 1884/1885/1887 open; HOS PR 1024 open at 73547f64 (PR 997 closed, superseded); no Chief acceptance or hold lift on #1775/HOS #694. Kept J5202 held: wait --type input --recheck J5527, check_at 22:45Z. GBP 0, nothing merged, no YouTube/NAS/media change.)
 - J5525 done: OWB 064 Every Planet: pre-air check of the opening, diagram share, outro and listing before it airs Wed 16 Dec (PRE_AIR_CHECK.md in PR #1892 (parked for Chief merge). No severe fault; opening passes (MESSENGER frame 0, answer at 0:07, stills all move). Graphics 28/61/11 confirmed on v05; 9 of 10 runs over 10 s build then hold still 6.5-10.5 s (moderate, Chief: recommend air as is). Chapter joins <=1.6 LU. Outro: 18 s wordless quiet bed, no silence >2.1 s, no goodbye. Studio: title, line 1, chapters (within 0.2 s), en-GB captions, end screen, Altered Yes, Real Worlds playlist all pass; T045 INITIALIZED (NOT_PUBLIC), untouched.)
 - J5524 done: Verify condition for J5435 (done)
 - J5523 done: FOH 014 Dambusters v09: independent review (not codex, not claudecode) (done)
@@ -144,4 +144,3 @@ Do now
 
 Read-only Studio check (CDP 9224, UCXp7HkBIl1LgaznXuZHJyRg; £0, no edits): 0 faults (Public under Shorts, Notices empty, no copyright claim, Not Made for Kids, no age restriction, processed matching sibling HOS Shorts, Related=wiyfRnsTfTY, verbatim package description). Overview typical band: About the same as the usual 2-70 (no single usual figure; --typical omitted). Reach: 20 Shorts feed (87.0%), 3 YouTube search (13.0%), no Shown in feed card (--shown omitted). Engagement: 9 engaged views, 40.9% stayed, 61.0% APV (0:11 AVD), 0 likes. Saved 05_Analytics/hos/launch/FZTj5Pt8ae4.json (commit 47af2aad2c).)
 - J5515 cancelled: Package and upload WW2 014 long v08 (Dambusters: How the Bouncing Bomb Worked) Private, 2026-12-19T17:00Z (parked for Chief: WW2 014 Dambusters v08 is NOT approved (Chief ruling #7628111495, 17:03Z, and commit 17484105b1 holding WW2:014 in changes after Ben's mistaken 16:54Z OK; J5504 v09 is in progress). Do not package, upload or schedule v08. Note: approved_deliver.py:load_delivery_videos() does not pass overrides from 05_Analytics/kanban/video_overrides.json to video_tracker.build_videos(), which caused J5515 to be auto-created at 17:08Z despite 17484105b1. Recommend Chief cancel J5515 and fix load_delivery_videos() to load video_overrides.json so it is not re-created.)
-- J5514 done: Verify condition for J5360 (done)
