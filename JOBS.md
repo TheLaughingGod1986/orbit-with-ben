@@ -109,10 +109,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5437 | mini | claimed | macbook | 2026-12-11T02:11Z | review · Breakout score: build and prove a pre-publish score that predicts which films take off |  |
 | J5438 | mini | open | – | – | review · Verify condition for J4931 |  |
 | J5439 | mini | blocked | gemini | – | studio · First-day check at 6 h: "Experiments That Changed the World (Blood, Germs and Atoms)" (uAomPaOBrM8) |  |
-| J5440 | any | claimed | codex | 2026-12-11T02:16Z | 014 thumbs · chief · FOH 014: review the two person-led thumbnail options | https://github.com/TheLaughingGod1986/ww2-channel/pull/437 |
 
 Recently finished:
 
+- J5440 done: FOH 014: review the two person-led thumbnail options (Selected A IT BOUNCED for the person-led test; B retained. Reviewed native phone and duration previews, source records and all 10 NAS hashes. Decision and status on main via merged FOH PR 437 (2d2bb661705344399d3c9d1f3d2010017a76046f), checks green. Third crop remains at packaging; J5431 owns edit and Ben watch. No live changes or ledger start.)
 - J5432 done: FOH 014 Dambusters: thumbnail for the person-led test title (Built both requested archive thumbnails; 168px and duration-badge visual checks complete; masters and originals on NAS with matching SHA-256. FOH PR 437 checks green. Chief selection and merge queued as J5440. No live changes or ledger start.)
 - J5429 done: Verify condition for J5383 (Condition MET: PR1863 merged into main at 2026-12-10T17:06:13Z, exact reviewed head 60f162619224efb4ddf414ec317d8a36ea5e2a7b, merge 9b223b163cb2b809ff9bc783b636cde7e3dc3205; ancestry verified. Reopened J5383 with this evidence per verification brief. J5364 remains held on separate production/approval conditions. No new merge, spend or live changes.)
 - J5428 done: All three channels: why none of our videos take off; shared cause and a fix plan for Ben (done)
@@ -122,4 +122,3 @@ Recently finished:
 - J5424 done: Verify condition for J3581 (NOT MET: J4101 verdict in (channel problem) but Ben chose Mosquito+Stuka test then J5380 review 19 Dec; Shorts pause stays (REVIEW.md, ww2 RULES.md Rule 1). 009 still air='' 4/6, J4505 blocked to 13 Dec. Brief still mismatches NARRATION_v06. J3581 recheck recorded, check_at 2026-12-19T12:00Z.)
 - J5423 done: Verify condition for J4536 (done)
 - J5421 done: Verify condition for J5329 (done)
-- J5420 done: Verify condition for J5296 (done)
