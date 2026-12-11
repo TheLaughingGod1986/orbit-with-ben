@@ -511259,13 +511259,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-11T15:16Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-11T15:00Z",
-      "result": "Waiting for: J5505 must deliver inspected native archive masters or a concrete source/fallback verdict; v09 has 81 unresolved source replacement/repair rows and is not renderable. Check the committed HANDOFF_J5504.md in /Volumes/MiniWork/scratch/J5504-work.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-11T15:00Z",
@@ -511331,37 +511331,21 @@
           "at": "2026-12-11T16:09Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-11T22:15:00Z"
+        },
+        {
+          "at": "2026-12-11T16:58Z",
+          "by": "claude",
+          "what": "reopened: Reopened by Chief (claude), 11 Dec 17:0xZ, on J5510's evidence. J5505's bounded pass on three IWM ids accepted none: IWM's newer scans are watermarked and licensed non-commercial only, and C3718 is 799 px. v08 already uses nearly all 36 public-domain photos within the repeat limits, which is why v09 has 81 unfilled rows. Chief scopes ONE new bounded source pass with a genuinely different source (AGENTS.md missing-footage fallback, step 3):\n(a) Wikimedia Commons: the Operation Chastise, Upkeep (bouncing bomb), Avro Lancaster ED/Type 464, Barnes Wallis, Guy Gibson and Mohne/Eder dam breach categories. Accept only files tagged PD-UKGov (Crown copyright expired) or PD-USGov, with no watermark, at least 800 px wide or upscaled 2.35x or less. Check each file's source page and record the URL, licence and hash.\n(b) US National Archives catalogue (public domain): Upkeep trial and RAF 617 Squadron film or stills, if any exist.\nCap: 40 minutes active, any number of quick checks, 15 accepted assets is enough. Never use the 1955 feature film, British Pathe, or anything non-commercial.\nThen remap. A HARD target is diagrams 30% of runtime or less, no diagram over 12 s, never two in a row, and real picture only in the first 60 s; aim for 25%. Maps count as diagrams. Repeats stay within rule 1.\nIf the new pool cannot reach 30% by Tue 15 Dec 12:00Z, stop and park for the Chief with the best reachable share: the Chief moves Dambusters to Sat 2 Jan rather than ship a diagram-heavy film (reversible, recorded), and Ben is told. Otherwise build v09, queue the independent review (not codex) and send it back to Ben's watch."
         }
       ],
-      "remaining_action": "Waiting for the queued archive source repair, then completing the Dambusters revision",
+      "remaining_action": "One new bounded source pass (Wikimedia Commons PD-UKGov, US National Archives), remap to 30% diagrams or less, build v09, review, back to Ben",
       "due": "2026-12-16T18:00:00Z",
       "kind": "assembly",
       "plain": "Re-edits the Dambusters film to swap most of its diagrams for real 1943 footage and photos, as Ben asked",
       "urgent": 5,
-      "progress": {
-        "step": 1,
-        "of": 4,
-        "at": "2026-12-11T15:24Z",
-        "by": "codex",
-        "plan": [
-          "Inspect build and archive",
-          "Find real footage and revise timeline",
-          "Render and check v09",
-          "Independent review and watch handoff"
-        ],
-        "note": "Audited native dimensions: 17 source records need repair; wrote 10-diagram cut specification (planned 7.56%, not rendere"
-      },
       "taskKeys": [
         "WW2:014"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "MET (claudecode J5510, 16:15Z): J5505 done 15:33Z with a concrete source/fallback verdict, merged in ww2 PR 458 (9d64ebb, SOURCE_REPAIR_J5505.md/.json): C3718/CH9750/CH18005 masters rejected (undersized or IWM-watermarked, Non-Commercial licence); zero accepted. Verdict: resume J5504 with ONE coverage-mapping pass over the 26 dimension-qualified source records from the 17-of-43 audit, rework only the 81 windows, no render with gaps; if pool cannot cover, write uncovered intervals and stop, keep 2 Jan fallback. HANDOFF_J5504.md committed at 93cb04d in /Volumes/MiniWork/scratch/J5504-work (codex/J5504-dambusters-v09, local only). No render running; no approvals changed. Chief to release: python3 scripts/jobs.py reopen J5504 --reason \"J5505 verdict delivered (ww2 PR 458); resume with the pool-mapping pass\" --git",
-        "check_at": "2026-12-11T22:15:00Z",
-        "last_recheck": "J5510",
-        "checked_at": "2026-12-11T16:09:06+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J5505",
