@@ -101,7 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5451 | cloud | open | – | – | 020 script · review · WW2 020: reconcile exact-query search evidence before package lock |  |
 | J5456 | mini | blocked | claudecode | – | 019 edit · assembly · WW2 019 P-38: repair row 66 map and validate corrected cut | J5443 |
 | J5457 | mini | open (after J5456) | – | – | 019 edit · review · WW2 019 P-38: independently review corrected film before watch | J5443 |
-| J5467 | any | open (after J5466) | – | – | 021 picture · thumb · WW2 021: build and check three archive thumbnail options (after Chief GO in J5466) | J5465; J5466 |
+| J5467 | any | claimed | gemini | 2026-12-11T07:02Z | 021 picture · thumb · WW2 021: build and check three archive thumbnail options (after Chief GO in J5466) | J5465; J5466 |
 | J5469 | any | open | – | – | 005 upload · chief · WW2 005: Chief closeout of superseded J4536 hold and leftover doc items |  |
 | J5471 | gemini | open (after J5467) | – | – | 021 topic · facts · WW2 021: fresh pre-lock audience, lane and hook evidence | J5465/J5466 qualified development GO; J5467 thumbnails |
 | J5472 | any | open (after J5471) | – | – | 021 topic · chief · WW2 021: exact package and script lock decision after thumbnails and fresh evidence | J5465/J5466 ruling; J5467 thumbnails; J5471 facts |
