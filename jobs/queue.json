@@ -494071,9 +494071,14 @@
           "at": "2026-12-11T08:12Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-11T10:15:00Z"
+        },
+        {
+          "at": "2026-12-11T08:28Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-11T10:15:00Z"
         }
       ],
-      "remaining_action": "Verify J5485 repair preparation and authorize a bounded privacy repair before writer release",
+      "remaining_action": "Wait for J5486 fixes and a verified Chief-authorized repair before releasing writers",
       "due": "2026-12-10T10:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -494098,7 +494103,7 @@
       },
       "hold": {
         "type": "dependency",
-        "condition": "FIX REQUIRED: Codex merged evidence PR1026 at clean reviewed head dc816f5c after CI PASS, but GitHub generated merge e6eb2811 with personal author metadata. J5485 must prepare tree-identical private repair, fresh live-ref/descendant inventory and recurrence prevention; no new force push authorized. Chief must authorize and verify repair before lifting J3532/J4643/J5202/J5296 holds. All 19 receipts matched and premerge remote scan was clean; acceptance withdrawn by postmerge failure. Support draft remains unsent.",
+        "condition": "J5485 Chief review FIX REQUIRED recorded: rebuilt object verified, but safe merge method and writer refresh plan not accepted. Immediate follow-up J5486 must complete prevention regression tests and current Mini/both MacBook/cloud receipts, then elected Chief must record a bounded repair ruling and verify repair. No force push authorized. J3532/J4643/J5202/J5296 remain held; support draft unsent.",
         "check_at": "2026-12-11T10:15:00Z"
       }
     },
