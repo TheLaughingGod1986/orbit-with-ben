@@ -515159,15 +515159,20 @@
           "at": "2026-12-11T23:44Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J5544; starting independent stills acceptance of Dambusters v11"
+        },
+        {
+          "at": "2026-12-11T23:44Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified exact NAS and scratch SHA-256 e5e3d5d12911fc04182ad15562916fb9eca2465b1b01822d34bb878828fdfc73 and v10 9a9340b8ab92093d890e7ee45b2dc9738bf61c512f8cd65dce790b6272a1b9cf; WW2 UAT v11 present at 91922027 B (evicted dataless); ww2 PR #470 open"
         }
       ],
-      "remaining_action": "Verify NAS/UAT master SHA-256 hashes and read J5543 v11 build reports",
+      "remaining_action": "Audit all 139 timeline rows, stream-copy/audio parity, decode, polish gate, and MAP metrics",
       "due": "2026-12-15T12:00:00Z",
       "for": "gemini",
       "kind": "review",
       "plain": "Checks the two corrected Dambusters captions and confirms the delivered film matches its evidence",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
         "at": "2026-12-11T23:44Z",
         "by": "gemini",
@@ -515178,7 +515183,7 @@
           "Check Ben feedback on J5504 and PR/workflow state",
           "Write REVIEW_J5543_v11.md, open PR, and report"
         ],
-        "note": "Claimed J5544; starting independent stills acceptance of Dambusters v11"
+        "note": "Verified exact NAS and scratch SHA-256 e5e3d5d12911fc04182ad15562916fb9eca2465b1b01822d34bb878828fdfc73 and v10 9a9340b8"
       },
       "taskKeys": [
         "WW2:014"
