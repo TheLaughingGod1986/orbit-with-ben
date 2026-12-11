@@ -506542,16 +506542,21 @@
           "at": "2026-12-11T02:44Z",
           "by": "claudecode",
           "what": "step 1 of 5 done: Polish-gate flag is the empty band between heading and sub-heading against a bright framed map, not the map spine; v01b map drops the box frame and uses the house darker land tone, same geography and labels; local check now clear. Rebuild + gates running detached (tmux J5456-v01b)"
+        },
+        {
+          "at": "2026-12-11T02:46Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: Rebuild done (row 66 only, audio+captions stream-copied); frame-by-frame compare vs v01 and polish/picture checks running in tmux J5456-v01b. Found: archive_35 on row 88 is an 800 px photo enlarged 2.40x, over the 2.35x sharpness limit; v01 QA never recorded upscale so it was not caught"
         }
       ],
-      "remaining_action": "Rebuild the cut as v01b and rerun all checks",
+      "remaining_action": "Finish checks on v01b, copy to NAS, open PR",
       "due": "2026-12-22T12:00:00Z",
       "kind": "assembly",
       "plain": "Fixes the map border in the P-38 film and checks the corrected cut",
       "progress": {
         "step": 1,
         "of": 5,
-        "at": "2026-12-11T02:44Z",
+        "at": "2026-12-11T02:46Z",
         "by": "claudecode",
         "plan": [
           "Find the map fault and how the cut was built",
@@ -506560,7 +506565,7 @@
           "Copy to NAS with checksums",
           "Open the pull request and hand to review"
         ],
-        "note": "Polish-gate flag is the empty band between heading and sub-heading against a bright framed map, not the map spine; v01b "
+        "note": "Rebuild done (row 66 only, audio+captions stream-copied); frame-by-frame compare vs v01 and polish/picture checks runnin"
       },
       "taskKeys": [
         "WW2:019"
