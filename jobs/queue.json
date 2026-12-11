@@ -504840,6 +504840,11 @@
           "at": "2026-12-11T00:29Z",
           "by": "macbook",
           "what": "done: Built and validated the 10-point Breakout Score in PR #1872 (05_Analytics/scorecard/BREAKOUT_SCORE_2026-12.md + BREAKOUT_SCORE_2026-12.json, 645 longs across 14 breakout channels [8 train / 6 strictly held-out] + 39 own longs). Train mean r=+0.193 (6/8 positive, p=0.001); unseen holdout replicates on 5/6 channels (mean r=+0.091, median +0.142, WC-AUC=0.561, p=0.099; 8-10/10 hit 62.5% 2x breakouts vs 24.4% at 0-3/10); 9/9 clean separation on Claude's validation set. On our own 39 longs neither 6/6 nor 10-pt separates past views because none broke out. Verdict: keep as shadow score only (scorecard.py untouched), test blind December predictions in J5436 (24 Dec). Blind scores recorded in 05_Analytics/tests/BREAKOUT_TESTS_2026-12.md: Every Planet 8/10, SLEEP01 7/10, Stuka 7/10, Mosquito control 6/10, Dambusters 6/10 (7 w/ thumb B), Hobart's Funnies 5/10, HOS 011 3/10 provisional (6 w/ thumb). 0 additional vidIQ credits spent (50/100 used by Claude, 50 left); 0 public videos played."
+        },
+        {
+          "at": "2026-12-11T00:42Z",
+          "by": "claude",
+          "what": "Progress 11 Dec. Dataset: 243 videos from 7 breakout channels (05_Analytics/scorecard/breakout_data/videos_2026-12-10.json; 3 to build, 4 held out). Results: no title-word signal ranks hits above flops reliably on both sets (American angle closest). Subject fame went 9/9 on the first sample but only 3/8 on held-out channels (BREAKOUT_VALIDATION file). Rebuild the score as a format-fit score (does the film fit a format working for small channels now) rather than a hit-picker. Still to do: openings (transcripts), thumbnails (vidIQ get images, free), blind scores for the December test films, report. vidIQ spent 110 of 200 (50 validation, 20 held-out lists, 40 held-out fame)."
         }
       ],
       "remaining_action": "Screen signals within train channels, freeze 10-point score, validate on 6 held-out channels and 39 own longs",
