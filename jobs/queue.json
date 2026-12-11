@@ -511508,20 +511508,33 @@
           "at": "2026-12-11T16:21Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T16:21Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Claimed; worktree on PR460 head 4d5d248; CHIEF_RULING_J5448 read in full"
         }
       ],
-      "remaining_action": "WW2 020: independent v04 claims and catalogue check",
+      "remaining_action": "Hashing v04 inputs on PR460 head 4d5d248 and checking narration/script parity",
       "for": "claudecode",
       "kind": "facts",
       "plain": "Checking the revised Bletchley Park facts and archive sources",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-11T16:21Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Hash v04 inputs and check narration parity",
+          "Reopen sources, verify quotes, N1-N12 S7 S9",
+          "C.8 catalogue and low-res checks",
+          "Findings report PR"
+        ],
+        "note": "Claimed; worktree on PR460 head 4d5d248; CHIEF_RULING_J5448 read in full"
+      },
+      "taskKeys": [
+        "WW2:020"
+      ]
     },
     {
       "id": "J5508",
