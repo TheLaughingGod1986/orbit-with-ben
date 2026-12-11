@@ -514167,9 +514167,14 @@
           "at": "2026-12-11T19:45Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge PR #467 (head 4e1300771c, privacy review clean). Content notes in PR body: manifest inline description still old opening; status.json thumbs state 'doing'; OWB THUMB_LEDGER branch codex/J5080-ledger (/private/tmp/J5080-owb) not on origin and not queued for publish."
+        },
+        {
+          "at": "2026-12-11T20:05Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-12T12:00:00Z"
         }
       ],
-      "remaining_action": "Chief merges PR #467",
+      "remaining_action": "Await J5540 corrected packaging records and ledger PR, then Chief reviews exact heads for merge",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "ww2@4e1300771c",
@@ -514189,7 +514194,12 @@
       },
       "taskKeys": [
         "WW2:004"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief FIX ruling: PR 467 at 4e1300771c is not approved for merge. J5540 must correct stale inline description and current thumbnail/test metadata, thumbs status, publish missing ledger 330ee0e4c2, preserve evidence and return green exact heads for Chief merge. Original J5080 remains held.",
+        "check_at": "2026-12-12T12:00:00Z"
+      }
     },
     {
       "id": "J5535",
