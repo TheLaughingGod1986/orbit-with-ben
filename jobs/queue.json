@@ -514545,18 +514545,23 @@
           "at": "2026-12-11T20:06Z",
           "by": "claudecode",
           "what": "step 0 of 5 done: Claimed; reading PR 467 head and ledger commit"
+        },
+        {
+          "at": "2026-12-11T20:08Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: PR 467 records fixed at 7e31255f (manifest desc/thumbnail/history, status title+thumbs, receipt evidence copies); local pr_checks clean. Screenshots preserved to NAS 004/evidence/J5080 with SHA-256 match."
         }
       ],
-      "remaining_action": "Correct PR 467 description/thumbnail/status records",
+      "remaining_action": "Publish the J5080 thumbnail ledger rows in a separate OWB PR",
       "due": "2026-12-12T12:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Corrects the torpedoes film records and saves the missing thumbnail test history",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-11T20:06Z",
+        "at": "2026-12-11T20:08Z",
         "by": "claudecode",
         "plan": [
           "Fix PR 467 records",
@@ -514565,7 +514570,7 @@
           "Preserve screenshots",
           "Validate and park for Chief"
         ],
-        "note": "Claimed; reading PR 467 head and ledger commit"
+        "note": "PR 467 records fixed at 7e31255f (manifest desc/thumbnail/history, status title+thumbs, receipt evidence copies); local "
       },
       "taskKeys": [
         "WW2:004"
