@@ -98,7 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5433 | mini | open | – | – | 010 picture · assembly · FOH 010 Hobart's Funnies: picture edit for Ben's watch (test 3) |  |
 | J5435 | mini | blocked | macbook-2 | – | 011 upload · listing · HOS 011 Anesthesia: human-story test title and description line 1 |  |
 | J5436 | cloud | blocked | – | – | review · Breakout tests: read the results and report to Ben |  |
-| J5442 | mini | open | – | – | 019 vo · vo · WW2 019 P-38: bundled Ch1 pickup P04-P06 (tail-buffet and Gilkey), splice and re-audit |  |
+| J5442 | mini | claimed | codex | 2026-12-11T03:55Z | 019 vo · vo · WW2 019 P-38: bundled Ch1 pickup P04-P06 (tail-buffet and Gilkey), splice and re-audit |  |
 | J5443 | mini | open (after J5442) | – | – | 019 edit · assembly · WW2 019 P-38: assemble the film for Ben's watch on the patched narration |  |
 | J5446 | mini | claimed | claudecode | 2026-12-11T03:54Z | 020 script · for claudecode · facts · WW2 020: independent claims recheck of Bletchley Park script v03 |  |
 | J5447 | any | open (after J5445) | – | – | 020 script · for claude · review · WW2 020: fresh reader and picture recheck of Bletchley Park script v03 |  |

@@ -505419,10 +505419,10 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-11T01:55Z",
+      "eta": "2026-12-11T03:55Z",
       "created_by": "claude",
       "created_at": "2026-12-11T00:46Z",
       "result": "",
@@ -505471,6 +505471,11 @@
           "at": "2026-12-11T01:55Z",
           "by": "codex",
           "what": "reopened: Dependency verified satisfied: WW2 PR 442 merged 9f60a6d25141bd0eccb43b684b95417992beb674 and companion OWB PR 1875 merged ed356f2fc9e19e4a6c2f07d340c27337f841ab6e after J5452 Chief privacy/schema/evidence review. Prior J5449 deliverable acceptance retained; no new audio perception or picture approval. Reopen solely to close completed repair; J5443 already owns assembly with p38_vo_v01b, NARRATION_v04c and PARAGRAPH_TIMINGS_v01b plus fresh hold/repeat checks."
+        },
+        {
+          "at": "2026-12-11T01:55Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Waiting for the repaired P-38 recording records to be published and checked",
@@ -505479,7 +505484,15 @@
       "plain": "Re-records one short passage of the P-38 narration to fix two mispronounced words, then checks the joins",
       "taskKeys": [
         "WW2:019"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-11T01:55Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J5443",
