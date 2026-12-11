@@ -504339,9 +504339,14 @@
           "at": "2026-12-11T01:01Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T01:01Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Verify the Stuka title-test state in responsive Studio, then apply and record the approved title test",
+      "remaining_action": "Reading FOH 018 local records and live Studio listing on CDP 9222",
       "due": "2026-12-14T18:00:00Z",
       "kind": "studio",
       "plain": "Changes the Stuka film's title to a curiosity-style test title before it goes public on Tuesday",
@@ -504350,11 +504355,16 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-11T01:01Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read live listing & local records",
+          "Verify no Title Test & Compare",
+          "Update title & description in Studio",
+          "Read back Studio & Data API",
+          "Update records, commit & report"
+        ]
       }
     },
     {
