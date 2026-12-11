@@ -509767,16 +509767,21 @@
           "at": "2026-12-11T08:56Z",
           "by": "gemini",
           "what": "step 1 of 6 done: Reloaded live Studio (Lesson 8): PT58M23S, Public, desc v03 sha256 e62b9754 (no hand edits), T040 Running, en-GB serving (J5444), Pluto end screen intact, Add trim enabled. Source 24fps frame analysis: Part 1 card->DSCOVR Earth xfade starts 00:52:16 (52.667s), audio silence -46.6 dBFS at 00:52:18 (52.750s), VO 'Right' begins 00:52:19 (52.800s)."
+        },
+        {
+          "at": "2026-12-11T09:00Z",
+          "by": "gemini",
+          "what": "step 2 of 6 done: Cut A (00:00:00-00:52:18, 52.75s exact, 24fps) previewed on DSCOVR Earth and saved in Studio Editor at 2026-12-11T08:59:56Z (new length dialog: 57:29; no T040 warning; permanent edit with Google Takeout backup, no Revert to original button). Processing in progress."
         }
       ],
-      "remaining_action": "Open Studio Editor Trim & cut, verify exact Cut A frame (~00:52:18), preview and save",
+      "remaining_action": "Wait for YouTube Studio Editor processing to finish, then retime chapters and verify captions/end screen",
       "due": "2026-12-11T18:00:00Z",
       "kind": "studio",
       "plain": "Cuts the confusing first minute off the live Journey film in YouTube's own editor, so viewers start on Earth instead of leaving",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 6,
-        "at": "2026-12-11T08:56Z",
+        "at": "2026-12-11T09:00Z",
         "by": "gemini",
         "plan": [
           "Inspect source frame & reload Studio",
@@ -509786,7 +509791,7 @@
           "Read back live Studio & API state",
           "Commit trim receipt & open PR"
         ],
-        "note": "Reloaded live Studio (Lesson 8): PT58M23S, Public, desc v03 sha256 e62b9754 (no hand edits), T040 Running, en-GB serving"
+        "note": "Cut A (00:00:00-00:52:18, 52.75s exact, 24fps) previewed on DSCOVR Earth and saved in Studio Editor at 2026-12-11T08:59:"
       }
     }
   ],
