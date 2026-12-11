@@ -504528,13 +504528,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-11T04:53Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-10T23:54Z",
-      "result": "parked for Chief: v02 polish gate FAIL 25/137 (POLISH_V02_DIAGNOSIS_J5431.md, PR 439 at 9fcc6d5). Rule (A) static holds for all diagrams, or (B) keep diagram animation with --reviewed-ok push jitter after a motion-capable watch; also rule raid title-band gutter (rows 20,91,94,96,97,105,112,114) and CH 9129 photographed cable (67/74); camp wording VO edit still open. v03 exact-frame renderer ready; not started until ruled. No PASS, no awaits.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-10T23:54Z",
@@ -504790,32 +504790,37 @@
           "at": "2026-12-11T05:08Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-11T08:15:00Z"
+        },
+        {
+          "at": "2026-12-11T05:33Z",
+          "by": "codex",
+          "what": "reopened: Chief FIX adopted: privacy-reviewed OWB PR 1879 merged d5d343633b4c6567750ef63ea9e8059154247eba; all six evidence hashes verified. Follow jobs/reviews/J5431/REVIEW.md: static diagrams, raid layout repair, hash-scoped CH 9129 split-panel exception, versioned deletion of unsupported camp clause, final mix and all gates. Resume existing WW2 worktree and PR 439 at 1/4. No film PASS or watch approval; deadline unchanged."
+        },
+        {
+          "at": "2026-12-11T05:33Z",
+          "by": "codex",
+          "what": "step 1 of 4 done: Published repair ruling adopted; existing edit remains incomplete, no film PASS."
         }
       ],
-      "remaining_action": "Chief review FIX recorded locally at 0e336f0beb; J5474 publishes it after privacy review, then the Chief releases the existing picture repair job",
+      "remaining_action": "Repair the Dambusters diagrams and narration, finish the mix, then run final checks before Ben watches",
       "due": "2026-12-17T18:00:00Z",
       "kind": "assembly",
       "plain": "Finishes the Dambusters film's pictures and edit so Ben can watch it, as one of the new title tests",
+      "taskKeys": [
+        "WW2:014"
+      ],
       "progress": {
         "step": 1,
         "of": 4,
-        "at": "2026-12-11T04:57Z",
-        "by": "claudecode",
+        "at": "2026-12-11T05:33Z",
+        "by": "codex",
         "plan": [
           "Inspect narration and archive",
           "Build timed picture edit",
           "Render and run gates",
           "Prepare watch handoff"
         ],
-        "note": "v02 render exit 0 (NAS SHA match); measure: decode clean, -14.15 LUFS, polish FAIL 25/137 (22 animated diagrams jitter, "
-      },
-      "taskKeys": [
-        "WW2:014"
-      ],
-      "hold": {
-        "type": "dependency",
-        "condition": "J5474 must privacy-review and publish completed Chief ruling 0e336f0beb from /Volumes/MiniWork/scratch/J5431-chief-review branch codex/J5431-chief-review; elected Chief then checks the ruling and reopens assembly. Original film stays held; no PASS or awaits. Publication route: publish via Claude Code: /Volumes/MiniWork/scratch/J5431-chief-review codex/J5431-chief-review",
-        "check_at": "2026-12-11T08:15:00Z"
+        "note": "Published repair ruling adopted; existing edit remains incomplete, no film PASS."
       }
     },
     {
@@ -508422,13 +508427,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-11T05:11Z",
+      "status": "done",
+      "by": "codex",
+      "since": "2026-12-11T05:33Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-11T05:08Z",
-      "result": "parked for Chief: privacy review clean, PR #1879 (codex/J5431-chief-review @0e336f0beb) opened for Chief review/merge. Chief then records the J5431 FIX ruling and reopens J5431 assembly lane at 1/4 with its four-step plan. WW2 PR 439 untouched; no media/live action.",
+      "result": "Chief FIX adopted: privacy-reviewed OWB PR 1879 merged d5d343633b4c6567750ef63ea9e8059154247eba; all six evidence hashes verified. Follow jobs/reviews/J5431/REVIEW.md: static diagrams, raid layout repair, hash-scoped CH 9129 split-panel exception, versioned deletion of unsupported camp clause, final mix and all gates. Resume existing WW2 worktree and PR 439 at 1/4. No film PASS or watch approval; deadline unchanged.",
       "history": [
         {
           "at": "2026-12-11T05:08Z",
@@ -508454,9 +508459,19 @@
           "at": "2026-12-11T05:12Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: privacy review clean, PR #1879 (codex/J5431-chief-review @0e336f0beb) opened for Chief review/merge. Chief then records the J5431 FIX ruling and reopens J5431 assembly lane at 1/4 with its four-step plan. WW2 PR 439 untouched; no media/live action."
+        },
+        {
+          "at": "2026-12-11T05:33Z",
+          "by": "codex",
+          "what": "Elected Chief takes completed publication for final ruling; publication worker assignment preserved"
+        },
+        {
+          "at": "2026-12-11T05:33Z",
+          "by": "codex",
+          "what": "done: Chief FIX adopted: privacy-reviewed OWB PR 1879 merged d5d343633b4c6567750ef63ea9e8059154247eba; all six evidence hashes verified. Follow jobs/reviews/J5431/REVIEW.md: static diagrams, raid layout repair, hash-scoped CH 9129 split-panel exception, versioned deletion of unsupported camp clause, final mix and all gates. Resume existing WW2 worktree and PR 439 at 1/4. No film PASS or watch approval; deadline unchanged."
         }
       ],
-      "remaining_action": "Park for elected Chief",
+      "remaining_action": "Review complete; original Dambusters edit reopened for the recorded repairs",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Publishes the Dambusters repair decision so editing can resume",
@@ -508474,7 +508489,8 @@
       },
       "taskKeys": [
         "WW2:014"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1879"
     }
   ],
   "focus": [
