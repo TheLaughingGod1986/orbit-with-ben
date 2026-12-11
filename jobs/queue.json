@@ -515194,17 +515194,22 @@
           "at": "2026-12-11T23:45Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Verified all 139 rows/boundaries/sources/credits retained; 137 video segments stream-copied (packet-identical outside rows 42/87); audio SHA256 identical (0ddb5172...); decode clean; polish PASS (0 fail, 7 warn); diagrams 21.42%, holds <=11.96s, first60 0% diag, min gap 60.33s, upscale 1.986, 31 distinct assets, MAP updated"
+        },
+        {
+          "at": "2026-12-11T23:46Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Visually verified full (1920x1080) and phone (384x216) stills extracted from delivered NAS master and J5543 scratch: row 42 reads 'Standard bomb load — not Upkeep' (IWM CH 18371 · Official archive), row 87 reads 'Lancaster bomb load, 1942' (IWM CH 17458 · Official archive); both crisp, unclipped, clearly legible at phone size"
         }
       ],
-      "remaining_action": "Inspect full and phone-size finished stills for rows 42 and 87 from NAS master and scratch",
+      "remaining_action": "Check fresh Ben feedback on J5504/WW2:014, watch-card ordering, J5515 state, and active upload jobs",
       "due": "2026-12-15T12:00:00Z",
       "for": "gemini",
       "kind": "review",
       "plain": "Checks the two corrected Dambusters captions and confirms the delivered film matches its evidence",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-11T23:45Z",
+        "at": "2026-12-11T23:46Z",
         "by": "gemini",
         "plan": [
           "Verify NAS/UAT hashes and J5543 reports",
@@ -515213,7 +515218,7 @@
           "Check Ben feedback on J5504 and PR/workflow state",
           "Write REVIEW_J5543_v11.md, open PR, and report"
         ],
-        "note": "Verified all 139 rows/boundaries/sources/credits retained; 137 video segments stream-copied (packet-identical outside ro"
+        "note": "Visually verified full (1920x1080) and phone (384x216) stills extracted from delivered NAS master and J5543 scratch: row"
       },
       "taskKeys": [
         "WW2:014"
