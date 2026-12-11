@@ -504768,16 +504768,21 @@
           "at": "2026-12-11T02:19Z",
           "by": "claudecode",
           "what": "step 4 of 6 done: Picked up from GATE_PRECHECK_J5433: sourcing larger copies of the 800-px IWM photos."
+        },
+        {
+          "at": "2026-12-11T02:22Z",
+          "by": "claudecode",
+          "what": "step 4 of 6 done: Searched Commons for all 22 800-px IWM IDs at width >1400: no larger copy exists for any of them. The passing pool (37 photos x 2 uses + 21 graphics x 2) cannot fill 1,417 s at 12 s holds, so a wider pool is needed. Topic search running detached (tmux J5433-pool)."
         }
       ],
-      "remaining_action": "Find larger copies of 22 800-px IWM photos, rebuild timeline v02 within gates, render detached",
+      "remaining_action": "Widen the photo pool (Commons topic search, width >= 1000, PD), harvest picks, then rebuild timeline v02",
       "due": "2026-12-20T18:00:00Z",
       "kind": "assembly",
       "plain": "Builds the pictures and edit for the Hobart's Funnies film so Ben can watch it, as another title test",
       "progress": {
         "step": 4,
         "of": 6,
-        "at": "2026-12-11T02:19Z",
+        "at": "2026-12-11T02:22Z",
         "by": "claudecode",
         "plan": [
           "Inspect inputs",
@@ -504787,7 +504792,7 @@
           "Assemble, mix and run gates",
           "Send to Ben's watch"
         ],
-        "note": "Picked up from GATE_PRECHECK_J5433: sourcing larger copies of the 800-px IWM photos."
+        "note": "Searched Commons for all 22 800-px IWM IDs at width >1400: no larger copy exists for any of them. The passing pool (37 p"
       },
       "taskKeys": [
         "WW2:010"
