@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5447 | any | open (after J5445) | – | – | 020 script · for claude · review · WW2 020: fresh reader and picture recheck of Bletchley Park script v03 |  |
 | J5448 | any | open (after J5447) | – | – | 020 script · chief · WW2 020: Chief script-lock decision on Bletchley Park v03 |  |
 | J5449 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5442 via Claude Code after privacy review (f76d5e46a5) |  |
-| J5450 | mini | open | – | – | qa · Backlog: QA sweep of the newest packs on both channels (picture_qa, polish_gate, music_gate) |  |
+| J5450 | mini | claimed | claudecode | 2026-12-11T02:14Z | qa · Backlog: QA sweep of the newest packs on both channels (picture_qa, polish_gate, music_gate) |  |
 
 Recently finished:
 
