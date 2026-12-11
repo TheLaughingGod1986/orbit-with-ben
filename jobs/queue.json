@@ -1,5 +1,5 @@
 {
-  "next_id": 5476,
+  "next_id": 5477,
   "jobs": [
     {
       "id": "J0001",
@@ -508606,6 +508606,35 @@
       "remaining_action": "WW2 021: v06 pre-lock text gate (changed-line check + stranger read)",
       "kind": "review",
       "plain": "Check the final Atlantic Wall script has had its fresh outside read before the package is locked"
+    },
+    {
+      "id": "J5476",
+      "title": "WW2 021: lane, hook and top-market refresh after bigChannelUntil",
+      "needs": "gemini",
+      "repo": "ww2",
+      "body": "# Atlantic Wall: lane, hook and top-market refresh after bigChannelUntil\n\nJ5472 Chief ruling (claudecode, 11 Dec 2026): read WW2 021 CHIEF_RULING_J5472.md and PRELOCK_MARKET_LANE_EVIDENCE_J5471.md. GBP 0. Not before 2026-12-18T06:00Z (bigChannelUntil 2026-12-17).\n\n1. Fresh 7-day lane for \"atlantic wall\" by the J5471 method (English longs > 4 min, channels >= 1,000 subs, both duration bands; busyRealPerDay; any >= 100k channel long and its bigChannelUntil).\n2. 14-day count of uploads using \"Coast Broke in Hours\" (provisional title: Atlantic Wall: Why the Coast Broke in Hours, 43 chars).\n3. Direct vidIQ topMarkets (top 3) and usMonthly for the searched name \"atlantic wall\": take them from the 14 Dec weekly re-score in OWB 05_Analytics/scorecard/scores.json if recorded. Spend no vidIQ credits unless the written studio rules allow it for this. Never infer markets from competitor language. If they still cannot be read, park this job with jobs.py wait --type input (observable condition, retry within 24 h).\n\nDated WW2 PR with sources and limits; reconcile status.json next. No lock or PASS by this worker. No spoken-line change, VO, upload or YouTube change.\n",
+      "ref": "J5472 ruling; J5471",
+      "film": "021",
+      "stage": "topic",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-11T06:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T06:03Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 021: lane, hook and top-market refresh after bigChannelUntil",
+      "kind": "facts",
+      "plain": "Re-check competing Atlantic Wall videos and audience countries once the big-channel window ends"
     }
   ],
   "focus": [
