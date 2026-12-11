@@ -504841,10 +504841,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-11T04:14Z",
-      "eta": "2026-12-11T06:14Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-10T23:54Z",
       "result": "",
@@ -505033,6 +505033,11 @@
           "at": "2026-12-11T04:30Z",
           "by": "claudecode",
           "what": "step 3 of 4 done: Render v03 done: exit 0, 35419/35419 frames, A/V 0.013 s, polish_gate 0 of 152 fail, SHA ab762316... on NAS 07_Edit/J5433-cut-v03/. 11 new frames checked by eye, all on-subject. picture_qa (video) and watch staging running detached."
+        },
+        {
+          "at": "2026-12-11T04:30Z",
+          "by": "claudecode",
+          "what": "released: Cut v03 rendered and passing technical + polish gates (SHA ab7623162ad5..., NAS 07_Edit/J5433-cut-v03/). v03 fixes 11 source-caption conflicts in v02 (Montgomery 1945 over Dieppe/Hobart's retirement, Hobart over Brooke's name, Winston Churchill over 'Churchill AVRE', Eisenhower/Bradley line and the closing line, etc.); v02 is superseded. Detached now: picture_qa tmux J5433-pqa-v03 (log ~/_desk/logs/J5433-pqa-v03.log, done ~/_desk/logs/J5433-pqa-v03.done, out ~/_desk/J5433/pqa_v03/) and watch staging tmux J5433-stage-v03 (log ~/_desk/logs/J5433-stage-v03.log, done ~/_desk/logs/J5433-stage-v03.done: iCloud WW2 UAT copy + R2 + register). Next: picture_qa fails must be 0, then jobs.py awaits with the exact command in ww2 PR #445 03_Picture/GATE_PRECHECK_J5433.md 'Run 5' / Next."
         }
       ],
       "remaining_action": "Read picture_qa v03 result, then set Ben's watch card (jobs.py awaits) once staging is done",
