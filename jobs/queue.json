@@ -509600,6 +509600,11 @@
           "at": "2026-12-11T10:16Z",
           "by": "relay",
           "what": "condition verification queued: J5496"
+        },
+        {
+          "at": "2026-12-11T10:17Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-11T16:20:00Z"
         }
       ],
       "remaining_action": "Wait for J5486 merge-safety fixes and writer receipts, then obtain a new Chief repair decision",
@@ -509624,10 +509629,12 @@
         "HOS:011"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Chief FIX REQUIRED 11 Dec: rebuilt commit preserves tree/parents/message and removes the detected pattern, but PR1884 merge helper fails safety review (wrong-repository lookup, missing owner/fork checks, offline --push bypass, false OK after rejected push). J5486 must harden it with offline tests and refresh Mini/both MacBook/cloud receipts; Mini local main now contains affected merge. No force push authorized, PR1884 not merged, all original holds retained. Review ruling fe105e985b.",
-        "check_at": "2026-12-11T11:16:20+00:00",
-        "recheck_task": "J5496"
+        "type": "input",
+        "condition": "Not met at 10:30Z 11 Dec: J5486 (merge-helper hardening) is still blocked awaiting Chief review. PR1884 head 82389df2 holds hardened safe_merge.py with 25 offline tests and the Mini receipt, but PR1884 is OPEN, unmerged and unreviewed; MacBook slot receipts sit in open PR #1887 (J5487 done); cloud writer receipt not yet seen. Needs Chief review/ruling on J5486 + PR1884/#1887 before J5485 can reopen. No force push authorized; all original holds retained.",
+        "check_at": "2026-12-11T16:20:00Z",
+        "last_recheck": "J5496",
+        "checked_at": "2026-12-11T10:17:58+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-11T09:20Z"
     },
