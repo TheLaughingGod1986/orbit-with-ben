@@ -1,5 +1,5 @@
 {
-  "next_id": 5544,
+  "next_id": 5545,
   "jobs": [
     {
       "id": "J0001",
@@ -514979,6 +514979,37 @@
       "taskKeys": [
         "WW2:014"
       ]
+    },
+    {
+      "id": "J5544",
+      "title": "FOH 014: independent acceptance of Dambusters v11 caption corrections",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Independent stills acceptance of J5543 Dambusters v11. Producer codex must not review its own work. This narrow review follows the J5541 Chief FIX ruling and retains the 15-row/source evidence in ww2 PR 469, REVIEW_J5541_v10.md (its earlier ACCEPT recommendation was superseded only on captions). J5535 remains held until independent acceptance; no new spend or YouTube mutation.\n\nReview exact master SHA-256 e5e3d5d12911fc04182ad15562916fb9eca2465b1b01822d34bb878828fdfc73 at /Volumes/data/studio-live/ww2/02_Video-Projects/014_Dambusters-Bouncing-Bomb-Operation-Chastise/07_Edit/J5543-final-v11/dambusters_final_v11.mp4 and WW2 UAT. Read V11_CHANGES.md, BUILD_REPORT_J5543_v11.json, TIMELINE_J5543_v11.json, MAP_J5543_v11.json and POLISH_GATE_J5543_v11.json in the J5543 worktree /Volumes/MiniWork/scratch/J5543-wt (publication may be pending). Inspect finished stills for rows 42 and 87 at full and phone size: row 42 must read Standard bomb load — not Upkeep and clearly disclaim the comparison image, row 87 Lancaster bomb load, 1942. No source swaps were made; check no extra picture/caption changes. Phone stills are /Volumes/MiniWork/scratch/J5543-v11/FINAL_CAPTIONS_PHONE.png and FINAL_ROW42.png / FINAL_ROW87.png. No listening or moving-video perception is implied.\n\nVerify all 139 boundaries/sources/credits retained from v10; 137 unchanged picture segments stream-copied; audio packets identical to v10; decode clean, polish zero fails, diagram fraction <=25%, holds <=12 seconds, no adjacent diagrams, first60 all real pictures, canonical end-to-start reuse >=60 seconds, upscale <=2.35. MAP stale planning status and asset count corrected to 31. Confirm exact delivery hash, NAS and UAT receipts, and fresh Ben feedback on J5504/WW2:014. Last producer read showed only v08 OK at 11 Dec 16:54:25Z; no newer tick. Never inherit that withdrawn v08 tick.\n\nWrite an independent acceptance or precise FIX recommendation in 07_Edit/REVIEW_J5543_v11.md; elected Chief records acceptance on J5535 and the original producer job. J5504 remains existing watch workflow, with v09 then v10 then appended v11 entries preserved. J5515 is the cancelled withdrawn-v08 upload; never reopen it. No current active package/upload job existed at build time: use the existing watch/approval workflow to create any later delivery only for the accepted version, without duplicate upload tasks. No upload/schedule authorization here. Patch deadline 15 Dec 12:00Z, Ben watch 17 Dec 18:00Z, missed-slot fallback 2 Jan.\n",
+      "ref": "",
+      "film": "014",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-11T20:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T20:54Z",
+          "by": "codex",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Review the two corrected captions and exact delivered cut independently",
+      "due": "2026-12-15T12:00:00Z",
+      "for": "gemini",
+      "kind": "review",
+      "plain": "Checks the two corrected Dambusters captions and confirms the delivered film matches its evidence"
     }
   ],
   "focus": [
