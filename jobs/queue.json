@@ -475589,9 +475589,14 @@
           "at": "2026-12-11T19:40Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /private/tmp/J5080-ww2 codex/J5080-reset"
+        },
+        {
+          "at": "2026-12-11T20:05Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-12T12:00:00Z"
         }
       ],
-      "remaining_action": "Publishing the completed receipt through Claude Code privacy review",
+      "remaining_action": "Await J5540 records repair and ledger publication, then Chief merge and deliverable verification",
       "due": "2026-12-12T18:00:00Z",
       "kind": "studio",
       "plain": "Gives the torpedoes film a new title, the stronger '12 HITS' thumbnail and a new description opening, so YouTube shows it to more people",
@@ -475613,9 +475618,9 @@
         "WW2:004"
       ],
       "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /private/tmp/J5080-ww2 codex/J5080-reset",
-        "check_at": "2026-12-12T01:40:46+00:00"
+        "type": "dependency",
+        "condition": "Chief review J5534 ruled FIX before merge of PR 467 at 4e1300771c. Await J5540 repair/publication of matching description, current thumbnail/status and missing ledger, then elected Chief review and both record PRs merged. Live reset receipt retained; do not repeat live changes.",
+        "check_at": "2026-12-12T12:00:00Z"
       }
     },
     {
