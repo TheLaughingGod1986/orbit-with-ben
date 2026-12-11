@@ -504513,16 +504513,21 @@
           "at": "2026-12-11T00:17Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Selected Option A (IWM H 20697 Hobart portrait, FIRED. RECALLED.) and Option B (IWM H 38079 Sherman Crab, 43 STEEL CHAINS) after visually comparing 4 prototypes"
+        },
+        {
+          "at": "2026-12-11T00:18Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Built 1280x720 masters on NAS, ran thumb_preview.py long, and visually verified both options at 168x94 with simulated 23:37 badge; all hashes match"
         }
       ],
-      "remaining_action": "Creating clean worktree, running deterministic builder to NAS, and checking 168 px phone sheets and duration-badge clearance",
+      "remaining_action": "Writing SOURCES_J5434.md, REVIEW_J5434.md, and updating 010/status.json in clean worktree",
       "due": "2026-12-19T18:00:00Z",
       "kind": "thumb",
       "plain": "Makes a thumbnail for the Hobart's Funnies test film that matches its story-style title",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-11T00:17Z",
+        "at": "2026-12-11T00:18Z",
         "by": "gemini",
         "plan": [
           "Source and verify archive photos",
@@ -504531,7 +504536,7 @@
           "Record sources, hashes, and status",
           "Run checks, open PR, and report"
         ],
-        "note": "Selected Option A (IWM H 20697 Hobart portrait, FIRED. RECALLED.) and Option B (IWM H 38079 Sherman Crab, 43 STEEL CHAIN"
+        "note": "Built 1280x720 masters on NAS, ran thumb_preview.py long, and visually verified both options at 168x94 with simulated 23"
       },
       "taskKeys": [
         "WW2:010"
