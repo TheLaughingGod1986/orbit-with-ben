@@ -512808,16 +512808,21 @@
           "at": "2026-12-11T18:14Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J5521; setting up clean worktree on PR #462 branch."
+        },
+        {
+          "at": "2026-12-11T18:15Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Inspected PR #462, SOURCES.md C01, NARRATION_v02.txt, AUDIO_REVIEW_J4213.md, and all 501 SRT cues; catalogued all proper-name, technical-term, capitalization, and en-GB spelling ASR errors."
         }
       ],
-      "remaining_action": "Inspecting WW2 PR #462, SOURCES.md, NARRATION_v02.txt, and caption sidecar",
+      "remaining_action": "Fixing DESCRIPTION_v01.txt, PACKAGE_MANIFEST.json, and THUMBNAIL_RECIPES_v01.json",
       "due": "2026-12-12T12:00:00Z",
       "kind": "listing",
       "plain": "Corrects the Hobart film description and captions before its upload",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-11T18:14Z",
+        "at": "2026-12-11T18:15Z",
         "by": "gemini",
         "plan": [
           "Inspect PR 462, sources, narration and captions",
@@ -512826,7 +512831,7 @@
           "Re-run package dry-run, lint and repo checks",
           "Push PR 462 update and return for Chief review"
         ],
-        "note": "Claimed J5521; setting up clean worktree on PR #462 branch."
+        "note": "Inspected PR #462, SOURCES.md C01, NARRATION_v02.txt, AUDIO_REVIEW_J4213.md, and all 501 SRT cues; catalogued all proper"
       },
       "rerouted_from": {
         "needs": "any",
