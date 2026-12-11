@@ -507710,13 +507710,13 @@
       "stage": "topic",
       "after": "J5463",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-11T04:08Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-11T04:05Z",
-      "result": "parked for Chief: Rule E go/no-go, title, merges of WW2 PR #452 + OWB PR #1877 (review note jobs/reviews/J5465/REVIEW.md); worker recommends GO, no 5-credit lookup; queued as J5466, thumbnail builds queued as J5467 after it",
+      "result": "",
       "history": [
         {
           "at": "2026-12-11T04:05Z",
@@ -507747,6 +507747,11 @@
           "at": "2026-12-11T04:11Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: Rule E go/no-go, title, merges of WW2 PR #452 + OWB PR #1877 (review note jobs/reviews/J5465/REVIEW.md); worker recommends GO, no 5-credit lookup; queued as J5466, thumbnail builds queued as J5467 after it"
+        },
+        {
+          "at": "2026-12-11T04:59Z",
+          "by": "codex",
+          "what": "reopened: Chief decision recorded and merged in OWB PR1878 d8b4888; J5466 completed. Reopen solely to close accepted worker review, not new production. J5467 -> J5471 -> J5472 owns remaining work; all production holds preserved."
         }
       ],
       "remaining_action": "Waiting for the Chief's ruling",
@@ -507760,19 +507765,6 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-11T04:11Z",
-        "by": "claudecode",
-        "plan": [
-          "Verify PR 452 records",
-          "Rule 2 feasibility check",
-          "Write review note",
-          "Park ruling for Chief"
-        ],
-        "note": "PR 452 records verified; recommendation GO (long-tail question, no credit lookup); review note OWB PR 1877; Chief ruling"
-      },
       "taskKeys": [
         "WW2:021"
       ]
