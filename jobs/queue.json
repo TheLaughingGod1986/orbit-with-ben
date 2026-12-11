@@ -512304,8 +512304,8 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
+      "status": "cancelled",
+      "by": "",
       "since": "2026-12-11T17:12Z",
       "eta": "",
       "created_by": "relay",
@@ -512351,6 +512351,11 @@
           "at": "2026-12-11T18:22Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-11T18:57Z",
+          "by": "codex",
+          "what": "cancelled: Cancelled under owner ruling 7628111495 after J5519 PR1891 merged as 976cf7362c and running-checkout proof: withdrawn v08 stays changes, with no delivery action blocked/cancelled/+4d/+30d. Never reopen v08 for upload; J5504 v09 requires its own fresh Ben watch and existing gates. Original OK audit evidence retained."
         }
       ],
       "remaining_action": "Wait for J5519 safety repair, verify no automatic recreation, then cancel this withdrawn v08 upload",
