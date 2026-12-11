@@ -105,6 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5444 | mini | claimed | gemini | 2026-12-11T02:50Z | studio · OWB J01 Journey film: upload en-GB captions and fix the end screen (live listing fix) |  |
 | J5445 | mini | open (after J5341) | – | – | 020 script · for gemini · script · WW2 020: write Bletchley Park script v03 from the J5341 revision spec |  |
 | J5446 | mini | open (after J5445) | – | – | 020 script · for claudecode · facts · WW2 020: independent claims recheck of Bletchley Park script v03 |  |
+| J5447 | any | open (after J5445) | – | – | 020 script · for claude · review · WW2 020: fresh reader and picture recheck of Bletchley Park script v03 |  |
 
 Recently finished:
 

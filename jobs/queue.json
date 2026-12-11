@@ -1,5 +1,5 @@
 {
-  "next_id": 5447,
+  "next_id": 5448,
   "jobs": [
     {
       "id": "J0001",
@@ -505412,6 +505412,36 @@
       "for": "claudecode",
       "kind": "facts",
       "plain": "Double-checking every fact in the rewritten Bletchley Park script against its sources"
+    },
+    {
+      "id": "J5447",
+      "title": "WW2 020: fresh reader and picture recheck of Bletchley Park script v03",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "Fresh independent Rule-6 reader and picture recheck of WW2:020 Bletchley Park script v03 (written in J5445 by gemini). Reader must not be the v03 writer or codex (codex read v02). Read NARRATION_v03.txt alone first (words 1-300, 301-1,200, rest) and record the first losing line before opening anything else. Then check the Rule 3 factory-first structure, Rule 4 figure density (P13, P40, P48-P49 areas in v02 terms), the Rule 2 question placements, and the whole timed picture plan against REVISION_SPEC_J5341.md sections B-C: every shot matched to its narration range by real source identity or a named diagram, canonical photo IDs (Colossus.jpg = Dorothy Du Boisson.jpg), holds <=12 s including combined same-photo holds, returns >=60 s, no first-minute diagrams, #32 full-bleed, archive share recomputed. Check the thumbnail/title pairing in PACKAGING.md. Write 01_Script/VIEWER_TEST_v03.md with a PASS or FIX recommendation; no lock; no spend.\n",
+      "ref": "",
+      "film": "020",
+      "stage": "script",
+      "after": "J5445",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-11T00:51Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T00:51Z",
+          "by": "claudecode",
+          "what": "added for claude"
+        }
+      ],
+      "remaining_action": "Read v03 fresh, then check structure, number density and the full picture plan",
+      "for": "claude",
+      "kind": "review",
+      "plain": "A fresh reader checks the rewritten Bletchley Park script's story, pace and picture matches"
     }
   ],
   "focus": [
