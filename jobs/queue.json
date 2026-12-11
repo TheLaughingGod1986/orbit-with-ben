@@ -505260,13 +505260,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-11T00:53Z",
-      "eta": "2026-12-11T02:53Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-11T00:46Z",
-      "result": "",
+      "result": "publish via Claude Code: /private/tmp/J5442-p38 codex/J5442-p38-pickup",
       "history": [
         {
           "at": "2026-12-11T00:46Z",
@@ -505297,6 +505297,11 @@
           "at": "2026-12-11T00:59Z",
           "by": "codex",
           "what": "step 3 of 4 done: Fresh full Scribe audit: 97.79%; P04-P06 only thirty thousand/30 000 formatting. Patched master 1296.08s, -19.3 LUFS. Opened Army Register p348 visually confirms Gilkey spelling. Spend-ledger push refused by automatic review; local publication handoff required."
+        },
+        {
+          "at": "2026-12-11T01:01Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /private/tmp/J5442-p38 codex/J5442-p38-pickup"
         }
       ],
       "remaining_action": "Saving and documenting the repaired P-38 narration for publication",
@@ -505318,7 +505323,12 @@
       },
       "taskKeys": [
         "WW2:019"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /private/tmp/J5442-p38 codex/J5442-p38-pickup",
+        "check_at": "2026-12-11T07:01:11+00:00"
+      }
     },
     {
       "id": "J5443",
