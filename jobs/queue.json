@@ -505603,13 +505603,13 @@
       "stage": "edit",
       "after": "J5442",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
+      "status": "blocked",
+      "by": "codex",
       "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-11T00:46Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j5443-chief-review codex/j5443-chief-review",
       "history": [
         {
           "at": "2026-12-11T00:46Z",
@@ -505670,15 +505670,30 @@
           "at": "2026-12-11T02:40Z",
           "by": "codex",
           "what": "reopened: Chief FIX ruling recorded; reopen solely to record completed-review publication handoff, not to accept or render the film. J5456 repair and J5457 independent QA still required."
+        },
+        {
+          "at": "2026-12-11T02:41Z",
+          "by": "codex",
+          "what": "Chief FIX ruling: restored held state after exact-id administrative claim returned nothing; no film acceptance. publish via Claude Code: /Volumes/MiniWork/scratch/j5443-chief-review codex/j5443-chief-review"
+        },
+        {
+          "at": "2026-12-11T02:41Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-11T12:00:00Z"
         }
       ],
-      "remaining_action": "Fix the P-38 map border, independently check the corrected film, then obtain the edit ruling before delivery",
+      "remaining_action": "Repair the P-38 map border, independently check the corrected cut and record edit acceptance before watch delivery",
       "due": "2026-12-23T18:00:00Z",
       "kind": "assembly",
       "plain": "Builds the finished P-38 film for Ben to watch once its narration fix is in",
       "taskKeys": [
         "WW2:019"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief FIX: J5456 repairs R066 at 532.76-543.32s (frames 13319-13583); J5457 independent KEEP and elected-Chief edit acceptance/records merge required. Local ruling commit 37d3016954 needs privacy-reviewed publication; its publication grants no cut approval.",
+        "check_at": "2026-12-11T12:00:00Z"
+      }
     },
     {
       "id": "J5444",
