@@ -508102,13 +508102,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-11T05:32Z",
-      "eta": "2026-12-11T07:32Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-11T04:27Z",
-      "result": "",
+      "result": "Chief ruling (claudecode, delegated from codex for J5469): J4536 cancelled as superseded by J4564/J4674 (meta:2961724417539439, published 2026-12-04T00:47:01Z per J4684); this stops the J5310/J5375/J5423/J5468 recheck loop. Local branch codex/J4536-fb-hold stays unpublished and abandoned; its OWB commit b54daa659c would overwrite the live Meta ledger record. Doc items fixed: WW2 PR #455 (merge 582eb930) changes the FOH playbook Facebook example to #WW2 #WorldWar2 #StNazaire and says Facebook clips go as Meta Graph API Reels (J4564). OWB PR #1880 (merge 7b9479a1) rewords the cc6507acaf8 disclosure decision to the Meta Reels route and records that the visible AI info label still needs Ben's Meta sign-in (J4684). CI green on both, privacy scan clean. Hygiene: no deletion authorised; the stale local branch and NAS worktrees are left in place (never delete on the NAS). No spend, no social or YouTube changes.",
       "history": [
         {
           "at": "2026-12-11T04:27Z",
@@ -508134,6 +508134,11 @@
           "at": "2026-12-11T05:34Z",
           "by": "claudecode",
           "what": "step 3 of 4 done: J4536 cancelled. PRs open: WW2 #455 (playbook hashtag example + Meta Reels note), OWB #1880 (ledger disclosure wording). Waiting on CI."
+        },
+        {
+          "at": "2026-12-11T05:35Z",
+          "by": "claudecode",
+          "what": "done: Chief ruling (claudecode, delegated from codex for J5469): J4536 cancelled as superseded by J4564/J4674 (meta:2961724417539439, published 2026-12-04T00:47:01Z per J4684); this stops the J5310/J5375/J5423/J5468 recheck loop. Local branch codex/J4536-fb-hold stays unpublished and abandoned; its OWB commit b54daa659c would overwrite the live Meta ledger record. Doc items fixed: WW2 PR #455 (merge 582eb930) changes the FOH playbook Facebook example to #WW2 #WorldWar2 #StNazaire and says Facebook clips go as Meta Graph API Reels (J4564). OWB PR #1880 (merge 7b9479a1) rewords the cc6507acaf8 disclosure decision to the Meta Reels route and records that the visible AI info label still needs Ben's Meta sign-in (J4684). CI green on both, privacy scan clean. Hygiene: no deletion authorised; the stale local branch and NAS worktrees are left in place (never delete on the NAS). No spend, no social or YouTube changes."
         }
       ],
       "remaining_action": "Check privacy and CI on PRs #455 and #1880, merge, record ruling, report",
