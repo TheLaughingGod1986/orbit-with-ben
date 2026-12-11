@@ -105,6 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5469 | any | open | – | – | 005 upload · chief · WW2 005: Chief closeout of superseded J4536 hold and leftover doc items |  |
 | J5471 | gemini | open (after J5467) | – | – | 021 topic · facts · WW2 021: fresh pre-lock audience, lane and hook evidence | J5465/J5466 qualified development GO; J5467 thumbnails |
 | J5472 | any | open (after J5471) | – | – | 021 topic · chief · WW2 021: exact package and script lock decision after thumbnails and fresh evidence | J5465/J5466 ruling; J5467 thumbnails; J5471 facts |
+| J5473 | mini | open | – | – | review · Verify condition for J5296 |  |
 
 Recently finished:
 
