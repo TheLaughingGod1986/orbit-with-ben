@@ -506537,16 +506537,21 @@
           "at": "2026-12-11T02:42Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-11T02:44Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: Polish-gate flag is the empty band between heading and sub-heading against a bright framed map, not the map spine; v01b map drops the box frame and uses the house darker land tone, same geography and labels; local check now clear. Rebuild + gates running detached (tmux J5456-v01b)"
         }
       ],
-      "remaining_action": "Redraw the Schweinfurt map frame, rebuild the cut as v01b and rerun all checks",
+      "remaining_action": "Rebuild the cut as v01b and rerun all checks",
       "due": "2026-12-22T12:00:00Z",
       "kind": "assembly",
       "plain": "Fixes the map border in the P-38 film and checks the corrected cut",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-11T02:42Z",
+        "at": "2026-12-11T02:44Z",
         "by": "claudecode",
         "plan": [
           "Find the map fault and how the cut was built",
@@ -506554,7 +506559,8 @@
           "Rerun every check on the new cut",
           "Copy to NAS with checksums",
           "Open the pull request and hand to review"
-        ]
+        ],
+        "note": "Polish-gate flag is the empty band between heading and sub-heading against a bright framed map, not the map spine; v01b "
       },
       "taskKeys": [
         "WW2:019"
