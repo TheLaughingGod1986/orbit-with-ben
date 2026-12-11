@@ -505322,19 +505322,30 @@
           "at": "2026-12-11T00:50Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T00:51Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J5444; reviewing J5398 autopsy, package manifest, and public OWB longs"
         }
       ],
-      "remaining_action": "Reload Studio, upload the en-GB captions, change the end-screen video, read both back",
+      "remaining_action": "Inspecting live Studio listing, API captions, and Public OWB longs to choose end-screen target",
       "due": "2026-12-12T18:00:00Z",
       "kind": "studio",
       "plain": "Adds the missing English captions to the Journey film and fixes its end screen, which points at part of itself",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-11T00:50Z",
+        "of": 5,
+        "at": "2026-12-11T00:51Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect live Studio state and pick target film",
+          "Upload en-GB captions to ileYnHpLLCU",
+          "Update end screen target off VBaYRPp85Sw",
+          "Reload and verify live Studio and API state",
+          "Record changes in package, status, and thread"
+        ],
+        "note": "Claimed J5444; reviewing J5398 autopsy, package manifest, and public OWB longs"
       }
     }
   ],
