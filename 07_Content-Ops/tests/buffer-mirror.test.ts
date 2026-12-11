@@ -45,6 +45,19 @@ describe("buffer mirror: text", () => {
   it("takes the opening paragraph without links or sources", () => {
     expect(openingParagraph(video().description)).toBe("One teaspoon of it weighs as much as a mountain.");
     expect(openingParagraph("0:00 Intro\n0:40 Fall\n\nThe real hook.")).toBe("The real hook.");
+    const newShape = [
+      "Every big moon in the Solar System orbits the same way its planet spins — except Triton. Neptune's largest moon orbits backwards, and that single clue points to a violent capture from the Kuiper Belt.",
+      "Watch next:\n- Why Does Pluto Have a Heart? → https://youtu.be/jaAIgi5WuSM",
+      "Chapters\n0:00 A Moon Going the Wrong Way\n1:45 Captured From the Kuiper Belt\n4:10 Nitrogen Geysers on an Ice World",
+      "If Triton really was a twin of Pluto, would you send a probe there or to Uranus first?",
+      "Sources:\nNASA Science (2024), Triton Facts — retrograde orbit and nitrogen geysers\nAgnor & Hamilton (2006), Nature 441 — binary capture model",
+      "Image credits: NASA/JPL-Caltech (Voyager 2).",
+      "Pictures: AI-generated scenes alongside NASA/ESA imagery. Facts: every number is checked against the sources listed above.",
+      "#Triton #Neptune #Space",
+    ].join("\n\n");
+    expect(openingParagraph(newShape)).toBe(
+      "Every big moon in the Solar System orbits the same way its planet spins — except Triton. Neptune's largest moon orbits backwards, and that single clue points to a violent capture from the Kuiper Belt.",
+    );
   });
 
   it("turns tags into hashtags within each platform's limit", () => {

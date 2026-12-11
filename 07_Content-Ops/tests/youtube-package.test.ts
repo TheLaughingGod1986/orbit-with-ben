@@ -155,4 +155,36 @@ describe("shared metadata fallback compatibility", () => {
       expect(loadYouTubePackage({ packageDir: root, videoPath: video }).title).toBe("Manifest title");
     } finally { fs.rmSync(root, { recursive: true, force: true }); }
   });
+
+  it("preserves the new-shape long description with Watch next, Chapters, question and multi-line Sources without duplicating Chapters", () => {
+    const root = fs.mkdtempSync(path.join(os.tmpdir(), "yt-new-desc-"));
+    try {
+      const video = path.join(root, "video.mp4");
+      fs.writeFileSync(video, "offline fixture");
+      fs.mkdirSync(path.join(root, "Descriptions"));
+      fs.mkdirSync(path.join(root, "Chapters"));
+      const desc = [
+        "Every big moon orbits the way its planet spins — except Triton. Neptune's largest moon orbits backwards.",
+        "Watch next:\n- Why Does Pluto Have a Heart? → https://youtu.be/jaAIgi5WuSM",
+        "Chapters\n0:00 A Moon Going the Wrong Way\n1:45 Captured From the Kuiper Belt\n4:10 Frozen Geysers",
+        "Would you send the next outer-planet orbiter to Neptune and Triton or to Uranus?",
+        "Sources:\nNASA Science (2024), Triton Facts — retrograde orbit and radius\nAgnor & Hamilton (2006), Nature 441 — binary capture model",
+        "Image credits: NASA/JPL-Caltech (Voyager 2).",
+        "Pictures: AI-generated scenes alongside NASA/ESA imagery. Facts: every number is checked against the sources listed above.",
+        "#Triton #Neptune #Space",
+      ].join("\n\n");
+      fs.writeFileSync(path.join(root, "Descriptions", "triton_long_description_v01.txt"), desc);
+      fs.writeFileSync(path.join(root, "Chapters", "triton_chapters_v01.txt"), "0:00 A Moon Going the Wrong Way\n1:45 Captured From the Kuiper Belt\n4:10 Frozen Geysers");
+      fs.writeFileSync(path.join(root, "PACKAGE_MANIFEST.json"), JSON.stringify({
+        format: "longform",
+        title: "Why Neptune's Largest Moon Orbits Backwards",
+        tags: ["triton", "neptune"],
+      }));
+      const pkg = loadYouTubePackage({ packageDir: root, videoPath: video });
+      expect(pkg.description).toBe(desc);
+      expect(pkg.description.match(/\bChapters\b/g)).toHaveLength(1);
+      expect(pkg.description).toContain("Watch next:");
+      expect(pkg.description).toContain("Sources:\nNASA Science (2024)");
+    } finally { fs.rmSync(root, { recursive: true, force: true }); }
+  });
 });

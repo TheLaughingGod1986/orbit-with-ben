@@ -412,7 +412,16 @@ Tools:
    - Until the Data API thumbnail refusal on the new Cloud project is sorted, after each `youtube:package` upload, check for "thumbnail skipped" and set the thumbnail in Studio.
 2. **Long:**
    - normal publish, Sunday 18:00, **no Premiere** until subscribers are in the hundreds;
-   - description: opens on the real subject, then chapters named as story beats, then sources, image credits and one honest line on how the film is made (AI-generated scenes with NASA/ESA imagery, numbers checked against the sources; never "no AI", never naming the AI checkers; AGENTS.md → *Reference lessons*);
+   - description (`templates/LONG_DESCRIPTION_TEMPLATE.txt`; Ben, 11 Dec 2026):
+     1. **Opening (2–4 sentences):** a real scene, person or question taken from the film's own narration, with the stakes. The film's search phrase (the title's plain words, LEARNINGS rule 26) appears naturally within the first two sentences. No keyword-stuffed first line, no "fact-checked tour", no hype words, no fear framing.
+     2. **Watch next:** 1–2 links to our own matching films (same series or playlist; public videos only; never `/go/` links).
+     3. **Chapters** named as story beats (`0:00` first).
+     4. **One question for the comments**, matching the pinned comment's question where there is one.
+     5. **Sources:** block of 4–6 sources, one per line, plain (`Author (year), title — what it backs`), from `SOURCES.md` rows with an exact quote; never name the AI checkers.
+     6. **Image credits:** keep every credit a licence requires (CC BY/BY-SA attribution, ESO's terms, etc.), grouped by agency on as few lines as the licences allow; never drop a required attribution to save space. Everything else goes to the production provenance file.
+     7. **Honest how-it-was-made line** (AI-generated scenes alongside NASA/ESA imagery, numbers checked against the sources; never "no AI").
+     8. **1–3 hashtags.**
+     *(Shorts keep their current description rule: question line plus a link to the matching long.)*
    - Test & Compare with 3 thumbs;
    - end screen: the best related long + Subscribe;
    - captions: Studio auto-sync from the VO script;

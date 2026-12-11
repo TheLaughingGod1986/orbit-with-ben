@@ -46,7 +46,7 @@ Rules: `00_Brand/Channel-Setup/STUDIO_PLAYBOOK.md` · `FAMILIAR_DANGER_STRATEGY.
 
 - [ ] Title: one of the six shapes. No hashtags, suffix, hedged claim or repeat title.
 - [ ] Thumbs: 2–4 words, readable at 168×94 (`thumb_preview.py`), add to the title, no Orbit. 3 variants for the long.
-- [ ] Description: real subject first · chapters · sources · affiliate only if named in the film
+- [ ] Description (`templates/LONG_DESCRIPTION_TEMPLATE.txt`): 2–4 sentence scene-first opening (search phrase naturally in lines 1–2) · `Watch next:` (1–2 public films, no `/go/`) · story-beat chapters · comment question (matching pinned comment) · `Sources:` block (4–6 plain lines) · licence-required image credits grouped by agency · honest how-it-was-made line · 1–3 hashtags
 - [ ] Upload private with `publishAt`. Long = normal publish, Sunday 18:00 UK (no Premiere). Altered content: yes.
 - [ ] Long: Test & Compare · end screen (best related long + Subscribe) · captions auto-synced · pinned comment posted with `update-pinned-comment.ts --create` and pinned in Studio
 - [ ] Shorts: Related → the long each promotes · no new pin · zero `/go/`
