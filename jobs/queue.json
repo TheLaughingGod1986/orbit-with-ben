@@ -1,5 +1,5 @@
 {
-  "next_id": 5533,
+  "next_id": 5534,
   "jobs": [
     {
       "id": "J0001",
@@ -513822,6 +513822,36 @@
       "due": "2026-12-15T12:00:00Z",
       "kind": "listing",
       "plain": "Rewrites the template for video descriptions on all three channels so they open with a story, point to the next film and ask viewers a question"
+    },
+    {
+      "id": "J5533",
+      "title": "Voice test: same cloned voice of Ben, three new delivery settings plus the current one, one short sample per channel for Ben to pick by ear",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "**Why (Ben, 11 Dec 2026, in chat: \"With my voice, I believe you have access to 11 Labs count. Maybe we can tweak the voice.\").** Gemini's J5428 diagnosis (`05_Analytics/WHY_NO_TAKEOFF_2026-12.md`) found the same calm, formal voice on all three channels, \"an essay reader rather than a storyteller\". Every channel uses one voice: Ben Orbit Narrator (`kDch6ACCIpqgQ0NsU9kk`, an Instant Voice Clone of Ben) on `eleven_v3`, locked in `04_Audio/tools/orbit_voice.py` at stability 0.34, similarity 0.78, style 0.42, speed 1.04. This job tests delivery settings on that same voice. Ben picks by ear: no agent can listen, so his pick is the check.\n\n**Account read (Claude, 11 Dec ~19:20Z, via the ElevenLabs usage read):** Creator plan, 65,724 of 128,179 characters used this month (62,455 left); the reset is about 30 Dec. 1 of 1 Professional Voice Clone slot is used (by the July 2026 clone rejected on the first Orbit film). £0 overage.\n\n**Rules that stay:**\n- Voice `kDch6ACCIpqgQ0NsU9kk` only, the API only, one take at a time, under `desk-lock elevenlabs`.\n- No website generation, no other voice, no top-up or overage.\n- Read the live balance first. Spend at most 8,000 characters in total, and keep enough for the open HOS voice-overs (J3670, J3678, J3739); estimate them from their scripts and say what you kept.\n- Nothing already recorded or uploaded is re-voiced.\n\n**Do:**\n1. **Excerpts:** take the first ~45 s (about 100-120 words) of one finished, locked script per channel:\n   - the FOH Mosquito film, its opening chapter;\n   - the OWB Every Planet film, from the Mercury opening;\n   - HOS: the most recent long that has a recorded VO.\n   Never change a word.\n2. **Code:** add a sampler mode to `04_Audio/tools/vo_take.py` (for example `--sample <preset>` with presets in `orbit_voice.py`). It must keep the voice id locked, refuse to write into a film's `02_Voiceover`, write to a `voice_test/` folder, log to the ledger and run Scribe. Add a test. Do not copy a new `_generate_*.py`. Check the API's accepted stability values for `eleven_v3`, and record the settings the API actually applied, not just the ones sent.\n3. **Variants per channel**, on the same voice and model:\n   - **A Control:** no new spend; cut the same excerpt from the film's existing VO stem.\n   - **B Storyteller:** v3's most expressive stability setting, style about 0.55, speed 1.00. Add v3 audio tags to the excerpt, at most one per sentence, from `[curious]`, `[thoughtful]`, `[quietly]`, `[warmly]`, `[serious]`, `[short pause]`. Tags only; never change, add or drop a word.\n   - **C Natural:** v3's natural (middle) stability, style about 0.30, speed 0.98, no tags.\n   - **D Warm and slower:** natural stability, style about 0.30, speed 0.95, no tags.\n4. **Checks a tool can prove:** Scribe word match against the excerpt (tags excluded), loudness to -14 LUFS, no clipping. A take with a dropped or changed word is redone once; if it fails again, record that.\n5. **Ben's card:** for each channel, make one mp4 with the four variants back to back. Use a plain dark backdrop with a large label `A` to `D`, about 1 s of silence between variants, and the channel name at the top. Shuffle which letter is which variant per channel. Keep the key in `jobs/reviews/<this id>/VOICE_KEY.json` and leave it off the card. Put the three files on Ben's watch card with `jobs.py awaits` (`--add` for each). What to ask: \"Voice test: pick the letter that sounds best for this channel (or say none)\". No placeholder dates.\n6. **Write-up:** `jobs/reviews/<this id>/VOICE_TEST.md` with the settings sent and applied, the character counts and credits spent, the Scribe results, and the file hashes. Media stays on the NAS, never in git.\n\n**After Ben picks (a follow-up job; not this one):** the Chief sets the winning settings per channel for new voice-overs only. Any channel where Ben says \"none\" stays as it is.\n\nSpend: plan credits only, at most 8,000 characters. No other spend.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-11T19:21Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T19:21Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Add a sampler mode to vo_take, record three new delivery variants per channel from a locked excerpt, and put the blind A-D files on Ben's card",
+      "due": "2026-12-14T12:00:00Z",
+      "kind": "vo",
+      "plain": "Records a short sample of Ben's narrator voice in a few different styles for each channel, so Ben can pick the one that sounds best"
     }
   ],
   "focus": [
