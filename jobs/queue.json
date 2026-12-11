@@ -515788,9 +515788,14 @@
           "at": "2026-12-11T23:41Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T23:41Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for Chief review/ruling on J5486, OWB PR #1884/#1887, and cloud HOS writer receipt before bounded repair decision",
+      "remaining_action": "Reading J5485 history",
       "kind": "review",
       "recheck_of": "J5485",
       "due": "2026-12-11T10:00:00+00:00",
@@ -515808,8 +515813,11 @@
         "of": 3,
         "at": "2026-12-11T23:41Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J5485 history",
+          "Check PRs and receipts",
+          "Record recheck"
+        ]
       }
     }
   ],
