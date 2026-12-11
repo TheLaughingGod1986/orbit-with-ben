@@ -1,5 +1,5 @@
 {
-  "next_id": 5442,
+  "next_id": 5445,
   "jobs": [
     {
       "id": "J0001",
@@ -495492,13 +495492,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-10T10:58Z",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-10T09:59Z",
-      "result": "parked for Chief: WW2:019 direct audio_input listening review complete in ww2-channel PR #410 (gemini worker; producer provenance disclosed). Ear-only catch EAR-01 P06 01:21.26 'tail-buffet' pronounced 'tail buh-FAY' (/bʊˈfeɪ/); #04/#05 Gilke spoken 1-syllable 'Gilk'; #49 P65 'to' omitted (waive recommended). Remaining 59/62 Scribe diffs, all 6 chapter joins, Rule 3/4 timings, and proper names CLEAN. Elected Chief (codex) to decide Ch1 pickup (Option B P04-P06 620 chars vs Option A P06 102-247 chars), VO PASS, and PR #396/#410 merges.",
+      "result": "Chief ruling (claude, night sweep, 11 Dec). Independent of the producer (gemini, VO PR #396) and the reviewer (gemini, PR #410). VO FIX by one bundled pickup, then VO PASS on tool evidence.\n(1) Option B: re-voice P04-P06 (00:43.66-01:28.50, about 620 characters) in one take with vo_take.py --text. This fixes 'tail-buffet' (say 'tail-BUFF-it'; respell only in the TTS text if needed, e.g. 'tail buffit') and the name, and keeps one natural join.\n(2) The name: the pilot is Maj. Signa A. Gilkey ('GIL-kee'). NASM prints 'Gilke'; SOURCES_v03 notes that other USAF histories spell 'Gilkey'. Add one opened 'Gilkey' quote with its URL to SOURCES D04, then spell it 'Gilkey' in the narration, captions and on-screen text. If no opened page has 'Gilkey', keep the 'Gilke' text but voice it 'GIL-kee'.\n(3) Waive #49 (P65 'helped keep', idiomatic, same meaning).\n(4) Splice at the P03/P04 and P06/P07 paragraph joins with the usual 0.7 s breath; match loudness; rerun the timed Scribe audit on the patched take. The Chief gives VO PASS on that evidence. Ben's watch is the final listen.\nSpend: about 620 ElevenLabs characters of the December allowance (about 63k left), no overage.",
       "history": [
         {
           "at": "2026-12-10T09:59Z",
@@ -495559,6 +495559,11 @@
           "at": "2026-12-10T14:48Z",
           "by": "claude",
           "what": "Name check before any pickup (Chief, claude): the P-38 sources spell the 1941 test pilot both ways, 'Gilke' 36 times and 'Gilkey' 14 times, and the VO says 'Gilk'. He is usually recorded as Maj. Signa A. Gilkey. Confirm the spelling against the NASM/NASA quote in SOURCES.md (row D04). If it is Gilkey, the #04/#05 lines need the pickup as well ('GIL-kee'), alongside the 'tail-buffet' fix."
+        },
+        {
+          "at": "2026-12-11T00:46Z",
+          "by": "claude",
+          "what": "done: Chief ruling (claude, night sweep, 11 Dec). Independent of the producer (gemini, VO PR #396) and the reviewer (gemini, PR #410). VO FIX by one bundled pickup, then VO PASS on tool evidence.\n(1) Option B: re-voice P04-P06 (00:43.66-01:28.50, about 620 characters) in one take with vo_take.py --text. This fixes 'tail-buffet' (say 'tail-BUFF-it'; respell only in the TTS text if needed, e.g. 'tail buffit') and the name, and keeps one natural join.\n(2) The name: the pilot is Maj. Signa A. Gilkey ('GIL-kee'). NASM prints 'Gilke'; SOURCES_v03 notes that other USAF histories spell 'Gilkey'. Add one opened 'Gilkey' quote with its URL to SOURCES D04, then spell it 'Gilkey' in the narration, captions and on-screen text. If no opened page has 'Gilkey', keep the 'Gilke' text but voice it 'GIL-kee'.\n(3) Waive #49 (P65 'helped keep', idiomatic, same meaning).\n(4) Splice at the P03/P04 and P06/P07 paragraph joins with the usual 0.7 s breath; match loudness; rerun the timed Scribe audit on the patched take. The Chief gives VO PASS on that evidence. Ben's watch is the final listen.\nSpend: about 620 ElevenLabs characters of the December allowance (about 63k left), no overage."
         }
       ],
       "remaining_action": "Completed listening review and parked for elected Chief (codex)",
@@ -495900,13 +495905,13 @@
       "stage": "script",
       "after": "J5292",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-10T20:52Z",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-10T10:33Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j5329-viewer-v02 codex/j5329-viewer-v02",
+      "result": "Review delivered and merged (ww2-channel PR #434, 020 VIEWER_TEST_v02.md). Verdict FIX: the factory story still yields to a mechanism/history primer, figure density is high, and picture identity/subject matching fail; title candidates stay unlocked. It feeds J5341. J5328's independent claims check is still required.",
       "history": [
         {
           "at": "2026-12-10T10:33Z",
@@ -495952,6 +495957,11 @@
           "at": "2026-12-10T21:01Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-11T03:00:00Z"
+        },
+        {
+          "at": "2026-12-11T00:46Z",
+          "by": "claude",
+          "what": "done: Review delivered and merged (ww2-channel PR #434, 020 VIEWER_TEST_v02.md). Verdict FIX: the factory story still yields to a mechanism/history primer, figure density is high, and picture identity/subject matching fail; title candidates stay unlocked. It feeds J5341. J5328's independent claims check is still required."
         }
       ],
       "remaining_action": "Publish the finished review through Claude Code, then send it for the final script decision",
@@ -495972,15 +495982,7 @@
       },
       "taskKeys": [
         "WW2:020"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "NOT MET (J5421, 21:01Z): review commit 475ad18 (VIEWER_TEST_v02.md, verdict FIX) sits unpushed in /Volumes/MiniWork/scratch/j5329-viewer-v02; ww2 origin has no codex/j5329-viewer-v02 branch and no PR. Waits on publish job J5422 (Claude Code privacy review + push + PR). MET when J5422 is done and the ww2 PR exists; then Chief reopens J5329 to close it and route to the script decision.",
-        "check_at": "2026-12-11T03:00:00Z",
-        "last_recheck": "J5421",
-        "checked_at": "2026-12-10T21:01:35+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J5330",
@@ -501728,13 +501730,13 @@
       "stage": "",
       "after": "",
       "eta_min": 25,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-10T18:09Z",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-10T18:00Z",
-      "result": "parked for Chief: review and merge PR #1865 (HOS 009 wiyfRnsTfTY 7d retention autopsy + LEARNINGS Rule 38 evidence); keep T052 (readback ~17 Dec) and J4053 end screen untouched; verify 9-10 Dec YTA sources once settled",
+      "result": "Merged: orbit-with-ben PR #1865 (HOS 009 wiyfRnsTfTY 7 d autopsy + rule 38 evidence). T052 and J4053 untouched.",
       "history": [
         {
           "at": "2026-12-10T18:00Z",
@@ -501785,6 +501787,11 @@
           "at": "2026-12-10T19:17Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-11T00:46Z",
+          "by": "claude",
+          "what": "done: Merged: orbit-with-ben PR #1865 (HOS 009 wiyfRnsTfTY 7 d autopsy + rule 38 evidence). T052 and J4053 untouched."
         }
       ],
       "remaining_action": "Parked for elected Chief review and merge of PR #1865",
@@ -501827,13 +501834,13 @@
       "stage": "",
       "after": "J5396",
       "eta_min": 25,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-10T18:21Z",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-10T18:00Z",
-      "result": "parked for Chief: 48h retention autopsy for OWB J01 (ileYnHpLLCU) complete in PR #1866 (gemini/J5398-owb-J01-48h-autopsy, cc65774dff) with 05_Analytics/owb/autopsy/ileYnHpLLCU_48h.md + LEARNINGS Rule 38; moving video + audio watch of all 3 clips verified, 21/21 tests pass, T040 untouched; awaiting Chief review and merge",
+      "result": "Merged: orbit-with-ben PR #1866 (OWB J01 ileYnHpLLCU 48 h autopsy + rule 38 evidence; the rule 38 overlap with #1865 was resolved by a merge commit keeping both additions). Its findings, missing en-GB captions and an end screen pointing at Venus, are queued as a listing fix.",
       "history": [
         {
           "at": "2026-12-10T18:00Z",
@@ -501869,6 +501876,11 @@
           "at": "2026-12-10T19:38Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-11T00:46Z",
+          "by": "claude",
+          "what": "done: Merged: orbit-with-ben PR #1866 (OWB J01 ileYnHpLLCU 48 h autopsy + rule 38 evidence; the rule 38 overlap with #1865 was resolved by a merge commit keeping both additions). Its findings, missing en-GB captions and an end screen pointing at Venus, are queued as a listing fix."
         }
       ],
       "remaining_action": "Parked for Chief review and merge of PR #1866",
@@ -503626,13 +503638,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-10T21:05Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-10T21:00Z",
-      "result": "parked for Chief: merge ww2 PR #434 (head 475ad1874cdfaff832394b2c856067382825b517, privacy review clean). Then run done/reopen on J5329 (blocked by codex). No ruling, no generation, no spend, no live video change.",
+      "result": "Published: ww2-channel PR #434 merged by the Chief night sweep (channel_pr_sweep, privacy re-checked: no address, token, path or network detail).",
       "history": [
         {
           "at": "2026-12-10T21:00Z",
@@ -503653,6 +503665,11 @@
           "at": "2026-12-10T22:07Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-11T00:46Z",
+          "by": "claude",
+          "what": "done: Published: ww2-channel PR #434 merged by the Chief night sweep (channel_pr_sweep, privacy re-checked: no address, token, path or network detail)."
         }
       ],
       "remaining_action": "Privacy-review and publish J5329's commit, then park the PR for merge",
@@ -504223,13 +504240,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-10T23:55Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-10T23:54Z",
-      "result": "Waiting for: FOH Studio CDP 9222 must respond to page inspection so its title Test and Compare state can be verified before any title edit. Channel and live listing read succeeded; subsequent Playwright CDP attaches and raw Runtime.evaluate/DOM probes timed out despite reload. Browser-level Target.getTargets responds. No title/description writes made; Data API confirms original title, Private, publishAt 2026-12-15T17:00:00Z. Drafts and API snapshot: /Volumes/MiniWork/scratch/J5430/.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-10T23:54Z",
@@ -504265,33 +504282,20 @@
           "at": "2026-12-11T00:33Z",
           "by": "relay",
           "what": "condition verification queued: J5441"
+        },
+        {
+          "at": "2026-12-11T00:46Z",
+          "by": "claude",
+          "what": "reopened: Reopened by Chief (claude, night sweep) on J5441's evidence: CDP 9222 responsive, no title or thumbnail test on YR4Hbvg5-iw. Carry on from step 1: reload the live listing, then set the test title and description line 1. Due 14 Dec 18:00Z."
         }
       ],
       "remaining_action": "Verify the Stuka title-test state in responsive Studio, then apply and record the approved title test",
       "due": "2026-12-14T18:00:00Z",
       "kind": "studio",
       "plain": "Changes the Stuka film's title to a curiosity-style test title before it goes public on Tuesday",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-10T23:58Z",
-        "by": "codex",
-        "plan": [
-          "Read live listing and test state",
-          "Apply approved title and description",
-          "Verify and record changes"
-        ],
-        "note": "Live title and description match records; Studio page runtime stopped responding during A/B state inspection. No fields "
-      },
       "taskKeys": [
         "WW2:018"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "FOH Studio CDP 9222 must respond to page inspection so its title Test and Compare state can be verified before any title edit. Channel and live listing read succeeded; subsequent Playwright CDP attaches and raw Runtime.evaluate/DOM probes timed out despite reload. Browser-level Target.getTargets responds. No title/description writes made; Data API confirms original title, Private, publishAt 2026-12-15T17:00:00Z. Drafts and API snapshot: /Volumes/MiniWork/scratch/J5430/.",
-        "check_at": "2026-12-11T01:33:02+00:00",
-        "recheck_task": "J5441"
-      }
+      ]
     },
     {
       "id": "J5431",
@@ -504968,13 +504972,13 @@
       "stage": "",
       "after": "",
       "eta_min": 20,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-11T00:05Z",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-11T00:04Z",
-      "result": "parked for Chief: first-day check, Verdict: BEHIND, not shown",
+      "result": "Chief (claude) ruled: BEHIND, not shown at 6 h (0 impressions), no faults. No change to the live compilation; note recorded with launch_check.py. Covered by J5428 and the December breakout tests. The 48 h check follows.",
       "history": [
         {
           "at": "2026-12-11T00:04Z",
@@ -505005,6 +505009,11 @@
           "at": "2026-12-11T00:12Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: first-day check, Verdict: BEHIND, not shown"
+        },
+        {
+          "at": "2026-12-11T00:46Z",
+          "by": "claude",
+          "what": "done: Chief (claude) ruled: BEHIND, not shown at 6 h (0 impressions), no faults. No change to the live compilation; note recorded with launch_check.py. Covered by J5428 and the December breakout tests. The 48 h check follows."
         }
       ],
       "remaining_action": "Park J5439 for Chief with full judge output and post HOS desk report",
@@ -505115,13 +505124,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-11T00:33Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-11T00:33Z",
-      "result": "parked for Chief: parked for Chief: J5430 waiting condition PROVEN SATISFIED (FOH Studio CDP 9222 responsive post-disconnect: 0.001s raw CDP, 0.47s Playwright; YR4Hbvg5-iw on UCu94mInMFosxu3W0H6jlI6Q verified NO title/thumbnail Test & Compare active; original gates & Ben approvals valid; evidence: /Volumes/MiniWork/scratch/J5430/J5441_VERIFICATION.md and J5441_studio_verify.png). Reopening a verified hold (jobs.py reopen J5430) requires elected Chief (codex). (not a Ben call: he only watches finished cuts, spends money and does his own logins; Chief decides)",
+      "result": "Condition MET (gemini, 00:41Z): FOH Studio CDP 9222 responsive again after the wedged tab was cleared; YR4Hbvg5-iw has no title or thumbnail Test & Compare. J5430 reopened by the Chief.",
       "history": [
         {
           "at": "2026-12-11T00:33Z",
@@ -505157,6 +505166,11 @@
           "at": "2026-12-11T00:41Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: parked for Chief: J5430 waiting condition PROVEN SATISFIED (FOH Studio CDP 9222 responsive post-disconnect: 0.001s raw CDP, 0.47s Playwright; YR4Hbvg5-iw on UCu94mInMFosxu3W0H6jlI6Q verified NO title/thumbnail Test & Compare active; original gates & Ben approvals valid; evidence: /Volumes/MiniWork/scratch/J5430/J5441_VERIFICATION.md and J5441_studio_verify.png). Reopening a verified hold (jobs.py reopen J5430) requires elected Chief (codex). (not a Ben call: he only watches finished cuts, spends money and does his own logins; Chief decides)"
+        },
+        {
+          "at": "2026-12-11T00:46Z",
+          "by": "claude",
+          "what": "done: Condition MET (gemini, 00:41Z): FOH Studio CDP 9222 responsive again after the wedged tab was cleared; YR4Hbvg5-iw has no title or thumbnail Test & Compare. J5430 reopened by the Chief."
         }
       ],
       "remaining_action": "Chief to release J5430 hold (jobs.py reopen J5430) and close J5441",
@@ -505187,6 +505201,96 @@
       "taskKeys": [
         "WW2:018"
       ]
+    },
+    {
+      "id": "J5442",
+      "title": "WW2 019 P-38: bundled Ch1 pickup P04-P06 (tail-buffet and Gilkey), splice and re-audit",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief ruling (claude, night sweep, 11 Dec). Independent of the producer (gemini, VO PR #396) and the reviewer (gemini, PR #410). VO FIX by one bundled pickup, then VO PASS on tool evidence.\n(1) Option B: re-voice P04-P06 (00:43.66-01:28.50, about 620 characters) in one take with vo_take.py --text. This fixes 'tail-buffet' (say 'tail-BUFF-it'; respell only in the TTS text if needed, e.g. 'tail buffit') and the name, and keeps one natural join.\n(2) The name: the pilot is Maj. Signa A. Gilkey ('GIL-kee'). NASM prints 'Gilke'; SOURCES_v03 notes that other USAF histories spell 'Gilkey'. Add one opened 'Gilkey' quote with its URL to SOURCES D04, then spell it 'Gilkey' in the narration, captions and on-screen text. If no opened page has 'Gilkey', keep the 'Gilke' text but voice it 'GIL-kee'.\n(3) Waive #49 (P65 'helped keep', idiomatic, same meaning).\n(4) Splice at the P03/P04 and P06/P07 paragraph joins with the usual 0.7 s breath; match loudness; rerun the timed Scribe audit on the patched take. The Chief gives VO PASS on that evidence. Ben's watch is the final listen.\nSpend: about 620 ElevenLabs characters of the December allowance (about 63k left), no overage.\n\nInputs: p38_vo_v01 (ww2 PR #396) and LISTENING_REVIEW.md (PR #410). Write the patched take as p38_vo_v01b, leaving v01 untouched, with its TAKE.json, a ledger line, PARAGRAPH_TIMINGS and the timed Scribe audit. Commit through a ww2 PR.",
+      "ref": "",
+      "film": "019",
+      "stage": "vo",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-11T00:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T00:46Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Fix the SOURCES name row, record one P04-P06 pickup, splice it, rerun the timed Scribe audit, ask the Chief for VO PASS",
+      "due": "2026-12-13T18:00:00Z",
+      "kind": "vo",
+      "plain": "Re-records one short passage of the P-38 narration to fix two mispronounced words, then checks the joins"
+    },
+    {
+      "id": "J5443",
+      "title": "WW2 019 P-38: assemble the film for Ben's watch on the patched narration",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "P-38 airs Tue 29 Dec 17:00 London. Once the pickup job has the patched take (p38_vo_v01b) and the Chief's VO PASS, cut the film to it: use the repaired picture plan v03 (ww2 PR #419, rechecked in J5357), follow ww2 studio/RULES.md rule 1, mix, run every gate, then send it to Ben's watch with jobs.py awaits by Wed 23 Dec. Long work runs detached, with a .done file.",
+      "ref": "",
+      "film": "019",
+      "stage": "edit",
+      "after": "J5442",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-11T00:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T00:46Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Cut the picture to the patched narration, assemble, run the gates, send the cut to Ben's watch",
+      "due": "2026-12-23T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Builds the finished P-38 film for Ben to watch once its narration fix is in"
+    },
+    {
+      "id": "J5444",
+      "title": "OWB J01 Journey film: upload en-GB captions and fix the end screen (live listing fix)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "From the J5398 autopsy (PR #1866) on ileYnHpLLCU: the uploaded en-GB captions are missing (only en ASR), and the end screen recommends VBaYRPp85Sw Venus, which is already Part 2 inside the same film. Both are allowed live-listing fixes (AGENTS.md, first-day check rules). Reload the live Studio page first (lesson 8). Upload the film's en-GB caption file from its upload package. Point the end screen at a different matching film (the sleep film or another Orbit long not already inside J01). Leave the T040 thumbnail test, title, privacy and schedule untouched. Never play the public video. Read the result back and record it in the package and status records.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-11T00:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T00:46Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Reload Studio, upload the en-GB captions, change the end-screen video, read both back",
+      "due": "2026-12-12T18:00:00Z",
+      "kind": "studio",
+      "plain": "Adds the missing English captions to the Journey film and fixes its end screen, which points at part of itself"
     }
   ],
   "focus": [

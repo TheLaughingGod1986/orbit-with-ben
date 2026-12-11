@@ -89,28 +89,26 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5302 | mini | open (after J5301) | – | – | 034 edit · assembly · J4944 FIX: repair replacement Pluto Short loop and teaching timing |  |
 | J5305 | mini | blocked | claudecode | – | for claudecode · assembly · J3532 continuation: refresh and isolate HOS writers, publish rewrite receipts | J3532 |
 | J5314 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J5324 | mini | blocked | gemini | – | 019 vo · qa · WW2 019 P-38: direct audio_input listening review of locked v04b narration (p38_vo_v01) | J5315; ww2-channel PR #396; p38_vo_v01.wav 337f500d |
-| J5329 | mini | blocked | codex | – | 020 script · for codex · review · WW2 020 Bletchley Park: fresh independent Rule-6 stranger read of script v02 (VIEWER_TEST_v02.md) |  |
 | J5334 | mini | blocked | gemini | – | 022 script · review · WW2 022 Yamato: independent v04 recheck and lock recommendation |  |
 | J5341 | mini | open (after J5329) | – | – | 020 script · review · WW2 020: resolve independent v02 checks and search evidence before script lock |  |
 | J5360 | any | blocked | codex | – | 021 script · for codex · review · WW2 021 Atlantic Wall: fresh v04 stranger read | J5354; WW2 PR #420 (1e5b589) |
 | J5364 | mini | blocked | codex | – | 021 script · script · WW2 021 Atlantic Wall: repair three picture mismatches after v04 claims check | J5360 Chief FIX; WW2 PR #422 |
 | J5380 | mini | blocked | claudecode | – | review · Field Order History: did Mosquito and Stuka kickstart growth? If not, strategy review for Ben |  |
 | J5385 | any | blocked | codex | – | 021 sources · for codex · review · `gpt-6-astra` · WW2 021: independently verify J5378 corrections on final v06 | J5378 Chief FIX; J5384 corrections |
-| J5397 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (7d): "How Isaac Newton Proved Gravity Using the Moon" (wiyfRnsTfTY) |  |
-| J5398 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (48h): "Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) |  |
-| J5422 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5329 via Claude Code after privacy review (475ad1874c) |  |
-| J5430 | mini | blocked | codex | – | 018 upload · studio · FOH 018 Stuka: switch to the test title before it goes public on 15 Dec |  |
+| J5430 | mini | open | – | – | 018 upload · studio · FOH 018 Stuka: switch to the test title before it goes public on 15 Dec |  |
 | J5431 | mini | open | – | – | 014 picture · assembly · FOH 014 Dambusters: finish the picture edit for Ben's watch (test 2) |  |
 | J5433 | mini | open | – | – | 010 picture · assembly · FOH 010 Hobart's Funnies: picture edit for Ben's watch (test 3) |  |
 | J5435 | mini | blocked | macbook-2 | – | 011 upload · listing · HOS 011 Anesthesia: human-story test title and description line 1 |  |
 | J5436 | cloud | blocked | – | – | review · Breakout tests: read the results and report to Ben |  |
-| J5439 | mini | blocked | gemini | – | studio · First-day check at 6 h: "Experiments That Changed the World (Blood, Germs and Atoms)" (uAomPaOBrM8) |  |
-| J5441 | mini | blocked | gemini | – | review · Verify condition for J5430 |  |
+| J5442 | mini | open | – | – | 019 vo · vo · WW2 019 P-38: bundled Ch1 pickup P04-P06 (tail-buffet and Gilkey), splice and re-audit |  |
+| J5443 | mini | open (after J5442) | – | – | 019 edit · assembly · WW2 019 P-38: assemble the film for Ben's watch on the patched narration |  |
+| J5444 | mini | open | – | – | studio · OWB J01 Journey film: upload en-GB captions and fix the end screen (live listing fix) |  |
 
 Recently finished:
 
+- J5441 done: Verify condition for J5430 (Condition MET (gemini, 00:41Z): FOH Studio CDP 9222 responsive again after the wedged tab was cleared; YR4Hbvg5-iw has no title or thumbnail Test & Compare. J5430 reopened by the Chief.)
 - J5440 done: FOH 014: review the two person-led thumbnail options (Selected A IT BOUNCED for the person-led test; B retained. Reviewed native phone and duration previews, source records and all 10 NAS hashes. Decision and status on main via merged FOH PR 437 (2d2bb661705344399d3c9d1f3d2010017a76046f), checks green. Third crop remains at packaging; J5431 owns edit and Ben watch. No live changes or ledger start.)
+- J5439 done: First-day check at 6 h: "Experiments That Changed the World (Blood, Germs and Atoms)" (uAomPaOBrM8) (Chief (claude) ruled: BEHIND, not shown at 6 h (0 impressions), no faults. No change to the live compilation; note recorded with launch_check.py. Covered by J5428 and the December breakout tests. The 48 h check follows.)
 - J5438 done: Verify condition for J4931 (J4931 condition unmet: J4944 FIX published (PR #1844 merged) but J5301 loop-validator repair and J5302 Short repair open/unclaimed, no Short PASS. Recheck recorded on J4931, next 2026-12-11T07:00Z.)
 - J5437 done: Breakout score: build and prove a pre-publish score that predicts which films take off (Built and validated the 10-point Breakout Score in PR #1872 (05_Analytics/scorecard/BREAKOUT_SCORE_2026-12.md + BREAKOUT_SCORE_2026-12.json, 645 longs across 14 breakout channels [8 train / 6 strictly held-out] + 39 own longs). Train mean r=+0.193 (6/8 positive, p=0.001); unseen holdout replicates on 5/6 channels (mean r=+0.091, median +0.142, WC-AUC=0.561, p=0.099; 8-10/10 hit 62.5% 2x breakouts vs 24.4% at 0-3/10); 9/9 clean separation on Claude's validation set. On our own 39 longs neither 6/6 nor 10-pt separates past views because none broke out. Verdict: keep as shadow score only (scorecard.py untouched), test blind December predictions in J5436 (24 Dec). Blind scores recorded in 05_Analytics/tests/BREAKOUT_TESTS_2026-12.md: Every Planet 8/10, SLEEP01 7/10, Stuka 7/10, Mosquito control 6/10, Dambusters 6/10 (7 w/ thumb B), Hobart's Funnies 5/10, HOS 011 3/10 provisional (6 w/ thumb). 0 additional vidIQ credits spent (50/100 used by Claude, 50 left); 0 public videos played.)
 - J5434 done: FOH 010 Hobart's Funnies: thumbnail for the person-led test title (done)
@@ -118,5 +116,3 @@ Recently finished:
 - J5429 done: Verify condition for J5383 (Condition MET: PR1863 merged into main at 2026-12-10T17:06:13Z, exact reviewed head 60f162619224efb4ddf414ec317d8a36ea5e2a7b, merge 9b223b163cb2b809ff9bc783b636cde7e3dc3205; ancestry verified. Reopened J5383 with this evidence per verification brief. J5364 remains held on separate production/approval conditions. No new merge, spend or live changes.)
 - J5428 done: All three channels: why none of our videos take off; shared cause and a fix plan for Ben (done)
 - J5427 done: Verify condition for J5305 (done)
-- J5426 done: Verify condition for J3582 (done)
-- J5425 done: Verify condition for J5288 (done)
