@@ -107,7 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5434 | mini | open | – | – | 010 thumbs · thumb · FOH 010 Hobart's Funnies: thumbnail for the person-led test title |  |
 | J5435 | mini | claimed | macbook-2 | 2026-12-11T02:04Z | 011 upload · listing · HOS 011 Anesthesia: human-story test title and description line 1 |  |
 | J5436 | cloud | blocked | – | – | review · Breakout tests: read the results and report to Ben |  |
-| J5437 | mini | open | – | – | review · Breakout score: build and prove a pre-publish score that predicts which films take off |  |
+| J5437 | mini | claimed | macbook | 2026-12-11T02:11Z | review · Breakout score: build and prove a pre-publish score that predicts which films take off |  |
 | J5438 | mini | open | – | – | review · Verify condition for J4931 |  |
 | J5439 | mini | claimed | gemini | 2026-12-11T00:25Z | studio · First-day check at 6 h: "Experiments That Changed the World (Blood, Germs and Atoms)" (uAomPaOBrM8) |  |
 
