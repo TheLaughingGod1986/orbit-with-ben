@@ -1,0 +1,76 @@
+{
+  "job": "J5444",
+  "sourceAutopsy": "J5398 (PR #1866, 05_Analytics/owb/autopsy/ileYnHpLLCU_48h.md)",
+  "videoId": "ileYnHpLLCU",
+  "film": "OWB:J01",
+  "performedBy": "gemini",
+  "performedAt": "2026-12-11T00:58:00Z",
+  "lesson8PreReloadCheck": {
+    "studioUrl": "https://studio.youtube.com/video/ileYnHpLLCU/edit",
+    "title": "Space Documentary: A Calm 600-Light-Year Journey From Earth",
+    "descriptionLength": 4483,
+    "descriptionSha256": "e62b9754bcebea9fcde4f811701159314570fbad4b68c234a7b0a9808d575012",
+    "matchesLocalDescriptionV03": true,
+    "privacyStatus": "public",
+    "publishAt": null,
+    "t040State": "CREATOR_EXPERIMENT_STATE_STARTED (thumbnail only, 3 arms)",
+    "handEditsDetected": false
+  },
+  "captionsFix": {
+    "method": "YouTube Data API v3 captions.insert (multipart)",
+    "before": {
+      "contentDetailsCaption": "false",
+      "tracks": [
+        {
+          "id": "AUieDaa9wHaCj3spiaHCJikq-mHV1p1i0meen-Bu6VscFHrpHG0",
+          "language": "en",
+          "trackKind": "asr",
+          "status": "serving"
+        }
+      ]
+    },
+    "uploadedFile": "02_Video-Projects/J01_Journey-To-Every-World/11_Upload-Package/Captions/J01_Journey_v03_en-GB.srt",
+    "uploadedFileSha256": "c01c3e825ade7d50b4fd0235c3d42e274361ba72c3859eb570fa280e72a19f77",
+    "uploadedCues": 988,
+    "after": {
+      "contentDetailsCaption": "true",
+      "addedTrack": {
+        "id": "AUieDaaZw7VA51Tz9-bs5yhPsh7FZfgptz2WMtHP7K9JdNUhXJKxeZPwzhHxdx_MM4Y",
+        "language": "en-GB",
+        "name": "English (UK)",
+        "trackKind": "standard",
+        "isDraft": false,
+        "status": "serving",
+        "lastUpdated": "2026-12-11T00:53:37.646638Z"
+      },
+      "tracksCount": 2
+    }
+  },
+  "endScreenFix": {
+    "method": "Orbit Studio desktop UI (CDP 9223)",
+    "before": {
+      "elements": [
+        "Subscribe: Orbit With Ben",
+        "Video: What Happened to Venus? (VBaYRPp85Sw, already Part 2 inside J01)"
+      ],
+      "window": "58:02:07-58:22:07"
+    },
+    "targetSelectionRationale": "Sleep film 13q4_EoLEN4 is still private (scheduled 2026-12-12T21:00:00Z), and YouTube hides private end-screen targets; selected Public OWB:034 jaAIgi5WuSM (Why Does Pluto Have a Heart? (And Why It Has Zero Craters), 10:47, caption=true, outside J01, outer Solar System fit, suggested in J5398 autopsy).",
+    "after": {
+      "elements": [
+        "Subscribe: Orbit With Ben",
+        "Video: Why Does Pluto Have a Heart? (And Why It Has Zero Craters) (jaAIgi5WuSM)"
+      ],
+      "window": "58:02:07-58:22:07",
+      "reloadVerified": true
+    }
+  },
+  "untouchedChecks": {
+    "t040ThumbnailTest": "CREATOR_EXPERIMENT_STATE_STARTED (hasThumbnails=true, hasTitles=false)",
+    "title": "Space Documentary: A Calm 600-Light-Year Journey From Earth",
+    "descriptionSha256": "e62b9754bcebea9fcde4f811701159314570fbad4b68c234a7b0a9808d575012",
+    "privacyStatus": "public",
+    "publishAt": null,
+    "publicVideoPlayed": false
+  }
+}
