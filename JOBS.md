@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537, J5479.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -102,10 +102,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5475 | mini | open | – | – | 021 script · for gemini · review · `gemini-argon` · WW2 021: v06 pre-lock text gate (changed-line check + stranger read) | J5472 ruling |
 | J5476 | gemini | blocked | claudecode | – | 021 topic · facts · WW2 021: lane, hook and top-market refresh after bigChannelUntil | J5472 ruling; J5471 |
 | J5477 | any | open (after J5476) | – | – | 021 topic · chief · WW2 021: exact package and script lock decision (after text gate + lane refresh) | J5472 ruling; J5475; J5476 |
-| J5479 | mini | claimed | codex | 2026-12-11T07:05Z | for codex · assembly · `gpt-6.1-sol` · Publish J5475 via Claude Code after privacy review (bf630197be) |  |
 
 Recently finished:
 
+- J5479 done: Publish J5475 via Claude Code after privacy review (bf630197be) (Chief review accepted: privacy-clean one-file ruling PR 1882 merged at exact head bf630197be as 1ffdaf7a7b2d2aed2f8fc037a9e4474a0d02209b. Same-repo owner/main provenance checked; CI excludes this jobs-only document. J5385 fresh read and current v06 hash verified. J5475 publication dependency cleared only after ruling recorded; pinned ready to Gemini Argon for bounded changed-line reconciliation and VIEWER_TEST_v06/status WW2 PR. J5475 remains unfinished; script and production are not approved. All lane, market, voice/date and Ben-watch holds remain. Review-progress 1-3 recorded.)
 - J5478 done: Verify condition for J5435 (done)
 - J5474 done: Publish completed J5431 Chief review after privacy review (Chief FIX adopted: privacy-reviewed OWB PR 1879 merged d5d343633b4c6567750ef63ea9e8059154247eba; all six evidence hashes verified. Follow jobs/reviews/J5431/REVIEW.md: static diagrams, raid layout repair, hash-scoped CH 9129 split-panel exception, versioned deletion of unsupported camp clause, final mix and all gates. Resume existing WW2 worktree and PR 439 at 1/4. No film PASS or watch approval; deadline unchanged.)
 - J5473 done: Verify condition for J5296 (done)
@@ -115,4 +115,3 @@ Recently finished:
 - J5469 done: WW2 005: Chief closeout of superseded J4536 hold and leftover doc items (Chief ruling (claudecode, delegated from codex for J5469): J4536 cancelled as superseded by J4564/J4674 (meta:2961724417539439, published 2026-12-04T00:47:01Z per J4684); this stops the J5310/J5375/J5423/J5468 recheck loop. Local branch codex/J4536-fb-hold stays unpublished and abandoned; its OWB commit b54daa659c would overwrite the live Meta ledger record. Doc items fixed: WW2 PR #455 (merge 582eb930) changes the FOH playbook Facebook example to #WW2 #WorldWar2 #StNazaire and says Facebook clips go as Meta Graph API Reels (J4564). OWB PR #1880 (merge 7b9479a1) rewords the cc6507acaf8 disclosure decision to the Meta Reels route and records that the visible AI info label still needs Ben's Meta sign-in (J4684). CI green on both, privacy scan clean. Hygiene: no deletion authorised; the stale local branch and NAS worktrees are left in place (never delete on the NAS). No spend, no social or YouTube changes.)
 - J5468 done: Verify condition for J4536 (Verified J4536 still superseded (main BUFFER_POSTS.json meta:2961724417539439 unchanged since 522a29c490; codex/J4536-fb-hold local-only, not on origin, do not publish). Recorded wait --recheck J5468 on J4536 (check_at 2026-12-13T04:30:00Z) and queued Chief closeout job J5469 to stop the 6-hour worker recheck loop and rule on unpatched ww2 SOCIAL_PLAYBOOK.md line 48 hashtag example and ledger disclosure wording.)
 - J5467 done: WW2 021: build and check three archive thumbnail options (after Chief GO in J5466) (done)
-- J5466 done: WW2 021: Chief ruling on pre-lock topic/title feasibility (J5465 review, PR #452) (Qualified GO for failure-angle thumbnail development only. Provisional title: Atlantic Wall: Why the Coast Broke in Hours (43 chars). WW2 PR452 merged 4130f9a; OWB PR1877 merged cd0021a; ruling PR1878. J5467 builds/checks three archive thumbnails, J5471 refreshes direct audience/lane/hook evidence, J5472 decides final lock. No package/script/topic lock; 2,400-mile, credit/date, rights/render and Ben-watch gates unchanged.)
