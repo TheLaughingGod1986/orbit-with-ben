@@ -507174,16 +507174,21 @@
           "at": "2026-12-11T03:17Z",
           "by": "gemini",
           "what": "step 2 of 6 done: Verified no higher-res federal original of 475fg-p-38-1.jpg exists on NARA/Commons; selected NARA NAID 74237473 (127-GR-8-72001, Official USMC photo, Unrestricted US Federal PD; clean 5701x4610 Commons mirror verified against NARA front/back scans) as archive_65, caption 'USAAF P-38 Lightning, Guadalcanal, 1943', 0.3368x scale (no upscaling)"
+        },
+        {
+          "at": "2026-12-11T03:24Z",
+          "by": "gemini",
+          "what": "step 2 of 6 done: v01c build and validation still running at 5 min mark (frame-md5/polish/picture_qa on delivered NAS file)"
         }
       ],
-      "remaining_action": "Rendering row 88 replacement plate, proving concat compatibility, and building v01c master in new NAS folder",
+      "remaining_action": "Running build_p38_cut_v01c.py (NAS copy, frame-by-frame MD5 compare, polish_gate, picture_qa)",
       "due": "2026-12-22T12:00:00Z",
       "kind": "assembly",
       "plain": "Replaces one soft photo in the P-38 film and checks the corrected cut",
       "progress": {
         "step": 2,
         "of": 6,
-        "at": "2026-12-11T03:17Z",
+        "at": "2026-12-11T03:24Z",
         "by": "gemini",
         "plan": [
           "Inspect PR 449 and row 88",
@@ -507193,7 +507198,7 @@
           "Inspect stills and verify SHA256",
           "Open evidence PR and report"
         ],
-        "note": "Verified no higher-res federal original of 475fg-p-38-1.jpg exists on NARA/Commons; selected NARA NAID 74237473 (127-GR-"
+        "note": "v01c build and validation still running at 5 min mark (frame-md5/polish/picture_qa on delivered NAS file)"
       },
       "taskKeys": [
         "WW2:019"
