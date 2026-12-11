@@ -505583,16 +505583,21 @@
           "at": "2026-12-11T02:11Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Step 3 done: rendered p38_cut_captions_v01.mp4 (1920x1080 25fps CFR, 32,402 frames, 1296.08s, -15.5 LUFS, bed 19.1 LU under VO, cold-open 3s silence -91.0 dB, mov_text en-GB subs, moov=32, decode exit 0)."
+        },
+        {
+          "at": "2026-12-11T02:14Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: polish_gate.py running across all 160 cuts (~3.5m elapsed); cut rendered and mixed cleanly."
         }
       ],
-      "remaining_action": "Running polish_gate, picture_qa, rendered frame/audio verification, and SHA-256 NAS delivery",
+      "remaining_action": "Waiting for full polish_gate.py (with jitter) and picture_qa.py on rendered p38_cut_captions_v01.mp4",
       "due": "2026-12-23T18:00:00Z",
       "kind": "assembly",
       "plain": "Builds the finished P-38 film for Ben to watch once its narration fix is in",
       "progress": {
         "step": 3,
         "of": 5,
-        "at": "2026-12-11T02:11Z",
+        "at": "2026-12-11T02:14Z",
         "by": "gemini",
         "plan": [
           "Retime plan v03 to p38_vo_v01b",
@@ -505601,7 +505606,7 @@
           "Run all QA/polish/Rule-1 gates",
           "Deliver PR & handoff for watch"
         ],
-        "note": "Step 3 done: rendered p38_cut_captions_v01.mp4 (1920x1080 25fps CFR, 32,402 frames, 1296.08s, -15.5 LUFS, bed 19.1 LU un"
+        "note": "polish_gate.py running across all 160 cuts (~3.5m elapsed); cut rendered and mixed cleanly."
       },
       "taskKeys": [
         "WW2:019"
