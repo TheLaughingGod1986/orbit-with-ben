@@ -36,7 +36,14 @@ TOOLS = Path(__file__).resolve().parent
 LEDGER = TOOLS.parent / "elevenlabs_ledger.jsonl"
 sys.path.insert(0, str(TOOLS))
 
-from orbit_voice import MODEL_ID, VOICE_ID, VOICE_NAME, VOICE_SETTINGS  # noqa: E402
+from orbit_voice import (  # noqa: E402
+    MODEL_ID,
+    SAMPLE_PRESETS,
+    V3_STABILITY_VALUES,
+    VOICE_ID,
+    VOICE_NAME,
+    VOICE_SETTINGS,
+)
 
 
 # ---------- pure helpers (tested in test_vo_take.py) ----------
@@ -62,6 +69,25 @@ def spoken_chapters(markdown: str) -> list[dict]:
         if text:
             out.append({"title": ch["title"], "text": text})
     return out
+
+
+def strip_v3_audio_tags(text: str) -> str:
+    """Remove inline Eleven v3 bracketed audio tags (e.g. [curious], [short pause]) without changing spoken words."""
+    cleaned = re.sub(r"\[[^\[\]]+\]", " ", text)
+    cleaned = re.sub(r"[ \t]+", " ", cleaned)
+    cleaned = re.sub(r" ?\n ?", "\n", cleaned)
+    return cleaned.strip()
+
+
+def resolve_sample_out(out: Path) -> Path:
+    """Enforce sampler-mode output guardrails: never write into 02_Voiceover; always write inside a voice_test/ folder."""
+    raw_parts = [p.lower() for p in out.parts]
+    resolved_parts = [p.lower() for p in out.resolve().parts]
+    if "02_voiceover" in raw_parts or "02_voiceover" in resolved_parts:
+        raise ValueError(f"sampler mode refuses to write into 02_Voiceover: {out}")
+    if "voice_test" in raw_parts or "voice_test" in resolved_parts:
+        return out
+    return out / "voice_test"
 
 
 def norm_words(text: str) -> list[str]:
@@ -153,14 +179,64 @@ def credits(token, mode):
     return {"used": used, "limit": limit, "remaining": None if used is None or limit is None else limit - used}
 
 
-def speak(token, mode, text: str, dest: Path):
+def fetch_applied_settings(token, mode, history_item_id: str, *, retries: int = 4, delay_s: float = 2.0) -> dict:
+    """Query ElevenLabs /v1/history/{id} to capture the exact settings the API actually applied."""
+    if not history_item_id:
+        return {}
     from el_client import request
-    code, body, _ = request("POST", f"/v1/text-to-speech/{VOICE_ID}", token, mode,
-                            data={"text": text, "model_id": MODEL_ID, "voice_settings": VOICE_SETTINGS},
-                            query="output_format=mp3_44100_128", accept="audio/mpeg", timeout=600)
+    last_code = None
+    for attempt in range(retries):
+        code, body, _ = request(
+            "GET",
+            f"/v1/history/{history_item_id}",
+            token,
+            mode,
+            accept="application/json",
+            timeout=60,
+        )
+        last_code = code
+        if code == 200:
+            item = json.loads(body)
+            chg_from = item.get("character_count_change_from")
+            chg_to = item.get("character_count_change_to")
+            return {
+                "history_item_id": history_item_id,
+                "request_id": item.get("request_id"),
+                "model_id": item.get("model_id"),
+                "output_format": item.get("output_format"),
+                "settings": item.get("settings"),
+                "character_count_change": None
+                if None in (chg_from, chg_to)
+                else chg_to - chg_from,
+            }
+        if code in (400, 404) and attempt + 1 < retries:
+            time.sleep(delay_s)
+            continue
+        break
+    return {"history_item_id": history_item_id, "history_fetch_status": last_code}
+
+
+def speak(token, mode, text: str, dest: Path, voice_settings: dict | None = None) -> dict:
+    from el_client import request
+    sent = dict(voice_settings if voice_settings is not None else VOICE_SETTINGS)
+    code, body, hdrs = request("POST", f"/v1/text-to-speech/{VOICE_ID}", token, mode,
+                               data={"text": text, "model_id": MODEL_ID, "voice_settings": sent},
+                               query="output_format=mp3_44100_128", accept="audio/mpeg", timeout=600)
     if code != 200:
         raise SystemExit(f"TTS failed {code}: {body[:300]!r}")
     dest.write_bytes(body)
+    history_id = hdrs.get("history-item-id") or ""
+    applied = fetch_applied_settings(token, mode, history_id) if history_id else {}
+    return {
+        "settings_sent": sent,
+        "history_item_id": history_id or None,
+        "request_id": hdrs.get("request-id") or applied.get("request_id"),
+        "character_cost_header": hdrs.get("character-cost"),
+        "applied_settings": applied.get("settings"),
+        "history_char_delta": applied.get("character_count_change"),
+        "history_model_id": applied.get("model_id"),
+        "history_record": applied or None,
+    }
 
 
 def scribe(token, mode, audio: Path, stt_dir: Path) -> str:
@@ -191,6 +267,8 @@ def main(argv=None) -> int:
     ap.add_argument("--gap", type=float, default=0.7, help="seconds of silence between chapters")
     ap.add_argument("--floor", type=int, default=0)
     ap.add_argument("--retake", metavar="CLAUDE_COMMENT_ID", help="allow replacing an existing stem")
+    ap.add_argument("--sample", choices=sorted(SAMPLE_PRESETS.keys()),
+                    help="voice-test sampler preset from orbit_voice.SAMPLE_PRESETS (writes only to voice_test/, never 02_Voiceover)")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--rescore", action="store_true", help="re-measure loudness + verdict of an existing --stem; no spend")
     a = ap.parse_args(argv)
@@ -199,14 +277,29 @@ def main(argv=None) -> int:
         return rescore(a.out, a.stem)
     if not (a.script or a.text is not None or a.text_file):
         ap.error("one of --script, --text or --text-file is required")
+
+    if a.sample:
+        try:
+            a.out = resolve_sample_out(a.out)
+        except ValueError as err:
+            print(f"vo_take: {err}", file=sys.stderr)
+            return 2
+        preset = SAMPLE_PRESETS[a.sample]
+        active_settings = dict(preset["settings"])
+    else:
+        preset = None
+        active_settings = dict(VOICE_SETTINGS)
+
     if a.script:
         chapters = spoken_chapters(a.script.read_text())
     else:
         chapters = [{"title": "take", "text": (a.text if a.text is not None else a.text_file.read_text()).strip()}]
     full = "\n\n".join(c["text"] for c in chapters)
+    expected_for_scribe = strip_v3_audio_tags(full) if (preset and preset.get("allows_tags")) else full
     chars = sum(len(c["text"]) for c in chapters)
-    print(f"{VOICE_NAME} / {MODEL_ID} / speed {VOICE_SETTINGS['speed']}: {len(chapters)} chapter(s), "
-          f"{chars} chars, {len(full.split())} words -> {a.out / a.stem}.wav")
+    mode_tag = f" [sample:{a.sample}]" if a.sample else ""
+    print(f"{VOICE_NAME} / {MODEL_ID} / stability {active_settings['stability']} / speed {active_settings['speed']}{mode_tag}: "
+          f"{len(chapters)} chapter(s), {chars} chars, {len(expected_for_scribe.split())} words -> {a.out / a.stem}.wav")
     for c in chapters:
         print(f"  {c['title'][:40]:<40} {len(c['text']):>5} chars  {c['text'][:60]!r}")
     if not a.order:
@@ -233,40 +326,60 @@ def main(argv=None) -> int:
     gap = parts / "gap.wav"
     ff("-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-t", str(a.gap), "-c:a", "pcm_s16le", str(gap))
     pieces, meta = [], []
+    api_calls = []
     for i, c in enumerate(chapters):
         cm, cw = parts / f"ch{i:02d}.mp3", parts / f"ch{i:02d}.wav"
+        call_meta = None
         if not (cm.exists() and cm.stat().st_size > 10_000):  # an interrupted run reuses finished chapters
-            speak(token, mode, c["text"], cm)
+            call_meta = speak(token, mode, c["text"], cm, voice_settings=active_settings)
+            api_calls.append(call_meta)
         ff("-i", str(cm), "-c:a", "pcm_s16le", "-ar", "48000", "-ac", "2", str(cw))
-        meta.append({"title": c["title"], "chars": len(c["text"]), "duration_s": round(duration(cw), 3)})
+        row = {"title": c["title"], "chars": len(c["text"]), "duration_s": round(duration(cw), 3)}
+        if call_meta:
+            row["history_item_id"] = call_meta.get("history_item_id")
+            row["request_id"] = call_meta.get("request_id")
+            row["applied_settings"] = call_meta.get("applied_settings")
+            row["history_char_delta"] = call_meta.get("history_char_delta")
+        meta.append(row)
         pieces += [cw] + ([gap] if i < len(chapters) - 1 else [])
     (parts / "concat.txt").write_text("".join(f"file '{p.name}'\n" for p in pieces))
     ff("-f", "concat", "-safe", "0", "-i", "concat.txt", "-c:a", "pcm_s16le", str(wav.resolve()), cwd=str(parts))
     ff("-i", str(wav), "-c:a", "libmp3lame", "-b:a", "128k", str(mp3))
 
     heard = scribe(token, mode, mp3, a.out / "stt" / a.stem)
-    diff = script_diff(full, heard)
+    diff = script_diff(expected_for_scribe, heard)
     loud = loudness(wav)
     time.sleep(4)
     after = credits(token, mode)
+    applied_list = [c["applied_settings"] for c in api_calls if c.get("applied_settings") is not None]
+    applied_summary = applied_list[0] if len(applied_list) == 1 else (applied_list or None)
     take = {
-        "stem": a.stem, "voice": VOICE_NAME, "voice_id": VOICE_ID, "model_id": MODEL_ID, "settings": VOICE_SETTINGS,
+        "stem": a.stem, "voice": VOICE_NAME, "voice_id": VOICE_ID, "model_id": MODEL_ID,
+        "sample_preset": a.sample, "settings": active_settings, "settings_sent": active_settings,
+        "settings_applied": applied_summary, "v3_accepted_stability_values": list(V3_STABILITY_VALUES),
+        "api_calls": api_calls,
         "orders": a.order, "retake_of": a.retake, "chapters": meta, "gap_s": a.gap,
-        "spoken_chars": chars, "words": len(full.split()), "duration_s": round(duration(wav), 3), "loudness": loud,
-        "sha256_mp3": hashlib.sha256(mp3.read_bytes()).hexdigest(),
-        "scribe": {"transcript": heard, **diff}, "vo_check": verdict(diff, loud["lufs_integrated"]),
+        "spoken_chars": chars, "words": len(expected_for_scribe.split()), "duration_s": round(duration(wav), 3),
+        "loudness": loud, "sha256_mp3": hashlib.sha256(mp3.read_bytes()).hexdigest(),
+        "scribe": {"transcript": heard, "audio_tags_stripped": bool(preset and preset.get("allows_tags")), **diff},
+        "vo_check": verdict(diff, loud["lufs_integrated"]),
         "credits": {"before": before, "after": after, "counter_delta": None if None in (before["used"], after["used"])
                     else after["used"] - before["used"]},
-        "text": full, "made_at": time.strftime("%Y-%m-%dT%H:%M:%S%z"),
+        "text": full, "text_for_scribe": expected_for_scribe, "made_at": time.strftime("%Y-%m-%dT%H:%M:%S%z"),
     }
     (a.out / f"{a.stem}_TAKE.json").write_text(json.dumps(take, indent=2, ensure_ascii=False) + "\n")
+    ledger_row = {"at": take["made_at"], "stem": a.stem, "chars": chars, "orders": a.order,
+                  "remaining_before": before["remaining"]}
+    if a.sample:
+        ledger_row["sample_preset"] = a.sample
+        ledger_row["settings_applied"] = applied_summary
     with LEDGER.open("a") as f:
-        f.write(json.dumps({"at": take["made_at"], "stem": a.stem, "chars": chars, "orders": a.order,
-                            "remaining_before": before["remaining"]}) + "\n")
+        f.write(json.dumps(ledger_row) + "\n")
     film = re.search(r"02_Video-Projects/(\d{3})_", str(a.out.resolve()))
+    what = f"VO sample ({a.sample}) {a.stem}" if a.sample else f"VO take {a.stem}"
     subprocess.run([sys.executable, str(TOOLS.parents[1] / "scripts" / "ai_spend.py"), "spend", "--pool", "elevenlabs",
                     "--amount", str(chars), "--film", f"OWB:{film.group(1)}" if film else "",
-                    "--what", f"VO take {a.stem}", "--by", "vo_take"])
+                    "--what", what, "--by", "vo_take"])
     print(f"{take['vo_check']}: {a.stem} {take['duration_s']} s, LUFS {loud['lufs_integrated']}, "
           f"Scribe {diff['match_rate_pct']}% ({len(diff['mismatches'])} mismatch runs), {chars} chars spent")
     return 0 if take["vo_check"] != "FAIL (silent or near-silent)" else 1

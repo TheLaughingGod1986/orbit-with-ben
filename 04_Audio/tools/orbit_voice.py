@@ -20,6 +20,63 @@ VOICE_SETTINGS = {
     "use_speaker_boost": True,
 }
 
+# Eleven v3 discrete TTD stability modes: 0.0 (Creative), 0.5 (Natural), 1.0 (Robust).
+# Non-discrete values (e.g. 0.34) are snapped by the API; style/speaker_boost are
+# reported as unsupported on eleven_v3 by /v1/models. Always record applied settings
+# from /v1/history/<history_item_id> alongside the settings sent.
+V3_STABILITY_VALUES = (0.0, 0.5, 1.0)
+V3_AUDIO_TAGS = (
+    "[curious]",
+    "[thoughtful]",
+    "[quietly]",
+    "[warmly]",
+    "[serious]",
+    "[short pause]",
+)
+
+# Sampler presets for voice tests (vo_take.py --sample <preset>).
+# VOICE_ID and MODEL_ID stay locked; production VOICE_SETTINGS above is unchanged.
+SAMPLE_PRESETS = {
+    "control": {
+        "label": "Control (current production lock)",
+        "settings": dict(VOICE_SETTINGS),
+        "allows_tags": False,
+    },
+    "storyteller": {
+        "label": "Storyteller (v3 Creative stability 0.0, style 0.55, speed 1.00, v3 tags)",
+        "settings": {
+            "stability": 0.0,
+            "similarity_boost": VOICE_SETTINGS["similarity_boost"],
+            "style": 0.55,
+            "speed": 1.00,
+            "use_speaker_boost": VOICE_SETTINGS["use_speaker_boost"],
+        },
+        "allows_tags": True,
+    },
+    "natural": {
+        "label": "Natural (v3 Natural stability 0.5, style 0.30, speed 0.98)",
+        "settings": {
+            "stability": 0.5,
+            "similarity_boost": VOICE_SETTINGS["similarity_boost"],
+            "style": 0.30,
+            "speed": 0.98,
+            "use_speaker_boost": VOICE_SETTINGS["use_speaker_boost"],
+        },
+        "allows_tags": False,
+    },
+    "warm_slower": {
+        "label": "Warm and slower (v3 Natural stability 0.5, style 0.30, speed 0.95)",
+        "settings": {
+            "stability": 0.5,
+            "similarity_boost": VOICE_SETTINGS["similarity_boost"],
+            "style": 0.30,
+            "speed": 0.95,
+            "use_speaker_boost": VOICE_SETTINGS["use_speaker_boost"],
+        },
+        "allows_tags": False,
+    },
+}
+
 DESCRIPTION = (
     "Warm, articulate British educational narrator with calm authority, "
     "cinematic curiosity and restrained mystery. Quietly dramatic — never "
