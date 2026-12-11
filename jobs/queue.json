@@ -505608,16 +505608,21 @@
           "at": "2026-12-11T02:14Z",
           "by": "gemini",
           "what": "step 3 of 5 done: polish_gate.py running across all 160 cuts (~3.5m elapsed); cut rendered and mixed cleanly."
+        },
+        {
+          "at": "2026-12-11T02:21Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Step 4 done: gates run (polish_gate 159/160 PASS, 1 fail R066 V31_1 map top border gutter), 7/7 files SHA-256 verified on NAS 07_Edit/J5443-cut-v01/, WW2 PR #448 opened."
         }
       ],
-      "remaining_action": "Waiting for full polish_gate.py (with jitter) and picture_qa.py on rendered p38_cut_captions_v01.mp4",
+      "remaining_action": "Parked for Chief: 1-row V31_1 map-border polish fix (v01b), independent non-producer QA, and Chief PASS before Ben's watch",
       "due": "2026-12-23T18:00:00Z",
       "kind": "assembly",
       "plain": "Builds the finished P-38 film for Ben to watch once its narration fix is in",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-11T02:14Z",
+        "at": "2026-12-11T02:21Z",
         "by": "gemini",
         "plan": [
           "Retime plan v03 to p38_vo_v01b",
@@ -505626,7 +505631,7 @@
           "Run all QA/polish/Rule-1 gates",
           "Deliver PR & handoff for watch"
         ],
-        "note": "polish_gate.py running across all 160 cuts (~3.5m elapsed); cut rendered and mixed cleanly."
+        "note": "Step 4 done: gates run (polish_gate 159/160 PASS, 1 fail R066 V31_1 map top border gutter), 7/7 files SHA-256 verified o"
       },
       "taskKeys": [
         "WW2:019"
