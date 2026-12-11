@@ -507788,9 +507788,14 @@
           "at": "2026-12-11T04:25Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Verified live BUFFER_POSTS.json (meta:2961724417539439 unchanged since 522a29c490), local-only codex/J4536-fb-hold branches, WW2 SOCIAL_PLAYBOOK.md hashtag example still unpatched on main, and confirmed zero open Chief jobs exist for J4536 closeout"
+        },
+        {
+          "at": "2026-12-11T04:27Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Queued Chief closeout job J5469 and recorded wait --recheck J5468 on J4536 (check_at 2026-12-13T04:30:00Z)"
         }
       ],
-      "remaining_action": "Record J5468 condition check on J4536 and queue a Chief job to close J4536",
+      "remaining_action": "Mark J5468 done and post verification report to studio thread",
       "kind": "review",
       "recheck_of": "J4536",
       "due": "2026-12-03T17:00:00+00:00",
@@ -507804,9 +507809,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-11T04:25Z",
+        "at": "2026-12-11T04:27Z",
         "by": "gemini",
         "plan": [
           "Inspect J4536 ledger, WW2 playbook, and branch state",
@@ -507814,7 +507819,7 @@
           "Update J4536 hold/recheck and flag Chief closeout",
           "Finish J5468 and post report"
         ],
-        "note": "Verified live BUFFER_POSTS.json (meta:2961724417539439 unchanged since 522a29c490), local-only codex/J4536-fb-hold branc"
+        "note": "Queued Chief closeout job J5469 and recorded wait --recheck J5468 on J4536 (check_at 2026-12-13T04:30:00Z)"
       },
       "taskKeys": [
         "WW2:005"
