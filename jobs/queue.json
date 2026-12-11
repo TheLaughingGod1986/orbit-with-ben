@@ -504749,24 +504749,30 @@
           "at": "2026-12-11T00:06Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-11T00:10Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Studio status clean (0 faults: Public, Notices empty, SD+HD finished, description exact match to DESCRIPTION_LIVE_v02.txt, End screen Subscribe + GHZDsiH7L7A + PLEbpfUzWzcXU verified); 6h Studio numbers read on port 9460 (0 views, rank 3 of 10, 0 impressions, 0 likes)"
         }
       ],
-      "remaining_action": "Verify HOS 099 (uAomPaOBrM8) Studio status, restrictions, HD processing, and description against upload package",
+      "remaining_action": "Record 6 h Studio numbers with launch_check.py and run judge",
       "due": "2026-12-11T02:04:00Z",
       "kind": "studio",
       "launch": "uAomPaOBrM8@6",
       "plain": "Check how \"Experiments That Changed the World (Blood, Germs and Atoms)\" is doing 6 hours after it went live",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-11T00:06Z",
+        "at": "2026-12-11T00:10Z",
         "by": "gemini",
         "plan": [
           "Check Studio video status vs upload package",
           "Read 6 h Analytics numbers in Studio",
           "Record figures and run launch_check judge",
           "Close or park for Chief and post desk report"
-        ]
+        ],
+        "note": "Studio status clean (0 faults: Public, Notices empty, SD+HD finished, description exact match to DESCRIPTION_LIVE_v02.tx"
       },
       "taskKeys": [
         "HOS:099"
