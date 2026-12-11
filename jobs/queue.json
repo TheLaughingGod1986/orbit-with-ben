@@ -506863,6 +506863,11 @@
           "at": "2026-12-11T03:10Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-11T12:00:00Z"
+        },
+        {
+          "at": "2026-12-11T04:04Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Wait for the replacement photo and corrected cut, then check the repair",
@@ -506890,7 +506895,8 @@
         "type": "dependency",
         "condition": "Chief FIX recorded 11 Dec: PR449 b51de681 map repair accepted only for onward review; NAS hash 20c3f9d19809cc9c7e72f14c3bfc9d5ff57a20276455133e4306c034707d2633 confirmed. Row88 actual 800x450 crop enlarged 2.40x remains a sharpness failure. J5462 must deliver validated v01c replacement and Chief must accept bounded repair before J5456 closes and existing J5457 independent QA releases. No edit PASS, merge or Ben watch.",
         "check_at": "2026-12-11T12:00:00Z"
-      }
+      },
+      "escalated_at": "2026-12-11T04:04Z"
     },
     {
       "id": "J5457",
