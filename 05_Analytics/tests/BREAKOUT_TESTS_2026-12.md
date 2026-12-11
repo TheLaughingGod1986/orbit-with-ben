@@ -17,6 +17,7 @@ Ben, 10 Dec 2026: *"Ok let's do some test"*. This came after `05_Analytics/BREAK
 | 5 | Orbit | SLEEP01 sleep film | Sat 12 Dec 18:00 | Already the sleep-channel format (The Cosmographer, The Sleepy Space Channel) | Orbit's single-question longs |
 | 6 | Orbit | 064 "Solar System Explained: Every Planet in 12 Minutes" | Wed 16 Dec 18:00 | Already the Bluntly Explained format | as above |
 | 7 | FOH | 004 Torpedoes `54sAav3iMQw` (live since 30 Nov; 14 impressions and 1 view in its first 11 days) | Packaging reset done Fri 11 Dec, verified 19:39Z (J5080; planned for Sat 12 Dec, run a day early) | A curiosity title from the film's opening, "Why 15 Torpedoes Couldn't Sink One Japanese Tanker" (vidIQ title score 95, against 84 for the live title), plus the Chief-passed '12 HITS' submarine thumbnail. The stalled 3-way test ends under Ben's 30 Nov rule. The description gets a new opening with the search phrase. Ben, 11 Dec, in chat: "Maybe we can work on this one ... trying to adjust the title, maybe thumbnail." | its own first 11 days |
+| 8 | FOH | The next Field Order History long narrated after the voice change (J5550; most likely after the 30 Dec credit reset) | its normal slot | Narrated in the **storyteller** voice (Ben's Orbit pick A: the most expressive setting plus delivery cues, words unchanged) instead of FOH's pick D. Ben, 11 Dec, in chat: "Yes add the storyteller test on the next FOH film" | FOH longs narrated in D or today's voice |
 
 Tests 2 and 3 publish films below the FOH 6/6 score rule (Ben, 2 Dec). That is deliberate: the rule's reliance on search demand is one of the things being tested.
 
@@ -41,6 +42,7 @@ For Orbit and HOS, compare with each channel's median long. Orbit's 48-hour read
 
 ## Readout
 
+- Test 8 compares viewers still watching at 0:30 and average % viewed (48 h and 7 d retention autopsies) with the FOH films narrated in D or today's voice, at a similar number of views. If it does better, storyteller becomes FOH's voice; if it does worse or the same, FOH stays on D.
 - Test 7 is a dead video brought back, not a launch. It passes if YouTube shows it to 300+ people in the 7 days after the reset (J5075 reads this about 19 Dec) with a click rate of 3% or more.
   - Reset recorded: J5080 set the new title, the single '12 HITS' cover and the new description opening, and stopped the shareless launch test, verified in Studio and the Data API at 11 Dec 19:39Z (receipt `ww2-channel/02_Video-Projects/004_.../11_Upload-Package/J5080_PACKAGING_RESET_READBACK.json`). Baseline before the reset, since published: 46 impressions, 2.2% click rate, 1 view (Studio's funnel shows 45 impressions). J5075 reads the 7 completed post-change Pacific days, 12 to 18 Dec, at its 19 Dec 19:00Z hold and notes any analytics lag; 11 Dec is left out so the read never straddles the reset.
 
@@ -60,9 +62,6 @@ For Orbit and HOS, compare with each channel's median long. Orbit's 48-hour read
 | 5 | SLEEP01 | | | | |
 | 6 | Every Planet | | | | |
 | 7 | Torpedoes reset (7 d after, not 48 h) | | | | |
+| 8 | FOH storyteller voice (0:30 retention vs D films) | | | | |
 
-## Test 8 — next FOH long, storyteller voice (Ben, 11 Dec 2026 · J5550)
-
-Ben: “Yes add the storyteller test on the next FOH film”. The next new FOH long without a legacy take uses A/storyteller (Creative 0.0, speed 1.00, approved audio tags, words unchanged). The same Ben voice remains locked. `04_Audio/tools/voice_tests.json` starts with one remaining take; its film commit records zero after recording, and the take receipt marks `J5550 test 8`. Later FOH longs use D/natural, speed 0.98.
-
-Record the test film here when voiced. At its 48-hour and 7-day retention reads, compare viewers still watching at 0:30 and average percentage viewed with FOH longs voiced in D or the legacy voice; report audience, views and data availability alongside the figures. No result is claimed before that read.
+Test 8 implementation (J5550): `04_Audio/tools/voice_tests.json` starts with one eligible film remaining. The film worker commits its consumed counter after recording; the take receipt records `J5550 test 8`. Existing legacy films are skipped.
