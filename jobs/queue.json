@@ -504452,7 +504452,7 @@
     {
       "id": "J5435",
       "title": "HOS 011 Anesthesia: human-story test title and description line 1",
-      "needs": "cloud",
+      "needs": "mini",
       "repo": "hos",
       "body": "Ben, 10 Dec 2026 in chat: 'Ok let's do some test', after the breakout-channel study (orbit-with-ben 05_Analytics/BREAKOUT_CHANNELS_2026-12-10.md). Test plan and pass marks: orbit-with-ben 05_Analytics/tests/BREAKOUT_TESTS_2026-12.md.\n\nTest 4. HOS 011 Anesthesia airs Thu 17 Dec 18:00 London, with Thu 24 Dec as the fallback. Its current title is \"Anesthesia: The Day Surgery Stopped Hurting\".\n\n- Write a title that leads with the human story the script actually tells: who it was, what they risked or suffered, and what changed. Take every word from the locked narration and SOURCES.md. No invented drama, no fear framing, no hedges.\n- Keep the search phrase (\"anesthesia\" or \"first anesthesia\") in description line 1.\n- Score the new title and the current one with vidIQ title score (10 credits at most) and record both. The new title goes up anyway: this is the test.\n- Write it into the 011 upload package in history-of-science (a PR from a fresh clone with a non-personal identity, never the old history). Add it to the results table in orbit-with-ben 05_Analytics/tests/BREAKOUT_TESTS_2026-12.md.\n- No change to a live video.",
       "ref": "",
@@ -504472,12 +504472,25 @@
           "at": "2026-12-10T23:54Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-11T00:03Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-11T07:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Pick the human hook from the 011 script, write the title and description line 1, record them in the package and the test plan",
       "due": "2026-12-14T18:00:00Z",
       "kind": "listing",
-      "plain": "Writes a story-style title for the History of Science anesthesia film, as one of the new title tests"
+      "plain": "Writes a story-style title for the History of Science anesthesia film, as one of the new title tests",
+      "rerouted_from": {
+        "needs": "cloud",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     },
     {
       "id": "J5436",
