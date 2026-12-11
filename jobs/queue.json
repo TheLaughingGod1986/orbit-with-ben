@@ -504860,9 +504860,14 @@
           "at": "2026-12-11T06:04Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Gemini picked up J5431 after Codex usage limit; detached J5431-final-v08 is running polish_gate and NAS verification on the 139-shot ending-extended master."
+        },
+        {
+          "at": "2026-12-11T06:08Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: J5431-final-v08 exited 0: 32,366 frames (22:28.58), 139 shots, 51.84% archive, -14.41 LUFS / -1.15 dBTP, decode 0, 7 chapters, polish_gate PASS (0/139 fail, 11 warnings visually inspected on actual v08 frames), NAS master SHA f1debf6d... verified."
         }
       ],
-      "remaining_action": "Verify finished v08 final master, gates, and prepare watch handoff",
+      "remaining_action": "Stage v08 master for Ben's watch, verify Play link, commit records and set awaits",
       "due": "2026-12-17T18:00:00Z",
       "kind": "assembly",
       "plain": "Finishes the Dambusters film's pictures and edit so Ben can watch it, as one of the new title tests",
@@ -504870,9 +504875,9 @@
         "WW2:014"
       ],
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-11T06:04Z",
+        "at": "2026-12-11T06:08Z",
         "by": "gemini",
         "plan": [
           "Inspect narration and archive",
@@ -504880,7 +504885,7 @@
           "Render and run gates",
           "Prepare watch handoff"
         ],
-        "note": "Gemini picked up J5431 after Codex usage limit; detached J5431-final-v08 is running polish_gate and NAS verification on "
+        "note": "J5431-final-v08 exited 0: 32,366 frames (22:28.58), 139 shots, 51.84% archive, -14.41 LUFS / -1.15 dBTP, decode 0, 7 cha"
       },
       "rerouted_from": {
         "needs": "mini",
