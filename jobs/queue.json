@@ -1,5 +1,5 @@
 {
-  "next_id": 5522,
+  "next_id": 5523,
   "jobs": [
     {
       "id": "J0001",
@@ -512849,6 +512849,47 @@
       "taskKeys": [
         "WW2:010"
       ]
+    },
+    {
+      "id": "J5522",
+      "title": "OWB calm films: link the sleep film and the Journey film to each other once the sleep film is live",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "**Why (Ben, 11 Dec ~17:50 London, in chat: \"Best way to improve now\", about the Journey film):**\n- J01 ileYnHpLLCU has grown since the J5489 trim: 105 impressions, 4.8% click rate, 20 views, 65% from home-page and recommended traffic, average 0:35.\n- The sleep channels that broke out (The Cosmographer, The Sleepy Space Channel; 05_Analytics/BREAKOUT_CHANNELS_2026-12-10.md) grow by binge: one calm long film leads straight to the next.\n- Our two calm films should feed each other.\n\n**When:** after the sleep film 13q4_EoLEN4 goes Public (Sat 12 Dec 21:00Z). Check it is Public first; never change its privacy or schedule.\n\n**Do (allowed live-listing fixes; reload each Studio page first, lesson 8):**\n1. Create one public playlist, \"Calm Space Documentaries for Sleep\", holding the sleep film first, then J01. If a fitting playlist already exists, reuse it.\n2. J01's end screen video element: point it at the sleep film instead of Pluto. Keep Subscribe and the end-screen timing.\n3. The sleep film's end screen: point it at J01, with Subscribe.\n4. One line near the top of each description, after line 1: \"Next: <the other film's title> <link>\". Line 1 stays unchanged, the J5220 Betelgeuse link stays intact, and no /go/ links.\n5. Leave the T040 thumbnail test, titles, privacy and schedule untouched. Never play the public videos.\n6. Read every change back in Studio and through the API. Record it in each film's records and UPLOADS.json if it carries these fields, plus one thread line.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-11T18:17Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T18:17Z",
+          "by": "claude",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-11T18:17Z",
+          "by": "claude",
+          "what": "date hold to 2026-12-12T21:30Z (after the sleep film goes public)"
+        }
+      ],
+      "remaining_action": "After the sleep film is live: a shared playlist, end screens pointing at each other, a 'Next:' line in both descriptions",
+      "due": "2026-12-13T12:00:00Z",
+      "kind": "studio",
+      "plain": "Links Orbit's two calm long films to each other, so anyone who enjoys one is offered the other",
+      "hold": {
+        "type": "date",
+        "condition": "The sleep film 13q4_EoLEN4 has gone public at its scheduled time (Sat 12 Dec 2026 21:00Z)",
+        "check_at": "2026-12-12T21:30:00Z",
+        "release": "auto"
+      }
     }
   ],
   "focus": [
