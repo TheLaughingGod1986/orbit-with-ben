@@ -508618,13 +508618,13 @@
       "stage": "script",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-11T06:10Z",
-      "eta": "2026-12-11T08:10Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-11T06:03Z",
-      "result": "",
+      "result": "parked for Chief: reviewer independence. NARRATION_v06 (dbeed997...7c85f) was written by claudecode (J5384, WW2 7a5643d co-authored Claude; J5385 REVIEW.md line 3 'Writer: claudecode; reviewer: codex'). J5385/PR #431 holds only Codex's bounded delta verification, no stranger read of v06, so brief step 2 (independent stranger read + changed-line claims disposition) is needed and claudecode cannot do it. Please reroute to gemini, cursor or Claude cloud (codex already reviewed the v06 deltas, so not a fresh stranger). No files changed.",
       "history": [
         {
           "at": "2026-12-11T06:03Z",
@@ -508640,6 +508640,11 @@
           "at": "2026-12-11T06:10Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T06:10Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: reviewer independence. NARRATION_v06 (dbeed997...7c85f) was written by claudecode (J5384, WW2 7a5643d co-authored Claude; J5385 REVIEW.md line 3 'Writer: claudecode; reviewer: codex'). J5385/PR #431 holds only Codex's bounded delta verification, no stranger read of v06, so brief step 2 (independent stranger read + changed-line claims disposition) is needed and claudecode cannot do it. Please reroute to gemini, cursor or Claude cloud (codex already reviewed the v06 deltas, so not a fresh stranger). No files changed."
         }
       ],
       "remaining_action": "WW2 021: v06 pre-lock text gate (changed-line check + stranger read)",
