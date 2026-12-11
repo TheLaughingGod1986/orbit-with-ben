@@ -513120,9 +513120,14 @@
           "at": "2026-12-11T18:29Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T18:29Z",
+          "by": "claudecode",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Check the private master's first minute, diagram runs, chapter joins and outro, read the Studio listing, and write the fix list",
+      "remaining_action": "Extract stills, transcript and loudness from the private v05 master",
       "due": "2026-12-14T12:00:00Z",
       "kind": "qa",
       "plain": "Checks the Every Planet film before it airs on Wednesday for anything that makes viewers leave early, and lists fixes",
@@ -513136,12 +513141,21 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 6,
         "at": "2026-12-11T18:29Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Stills + transcript + loudness from master",
+          "Opening 0:00-1:05",
+          "Diagram share and runs (v04+v05)",
+          "Chapter joins + outro",
+          "Studio listing read",
+          "Write PRE_AIR_CHECK.md"
+        ]
+      },
+      "taskKeys": [
+        "OWB:064"
+      ]
     },
     {
       "id": "J5526",
