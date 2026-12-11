@@ -509456,13 +509456,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-11T08:15Z",
-      "eta": "2026-12-11T10:15Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-11T08:12Z",
-      "result": "",
+      "result": "parked for Chief: repair prepared, NOT executed. Private rebuilt merge 8a4e8bb3 (tree/parents/message = e6eb2811, 0 personal matches) is in ~/_desk/J5485/hos-repair.git. Only refs/heads/main descends from e6eb2811. Lease plan, writer refresh plan, safe_merge.py prevention and Ben's email-privacy steps are in OWB PR #1884 jobs/reviews/J5485. The repair needs an explicitly authorised force-with-lease window, which this job does not grant. MacBook slot receipts are unknown.",
       "history": [
         {
           "at": "2026-12-11T08:12Z",
@@ -509488,6 +509488,11 @@
           "at": "2026-12-11T08:19Z",
           "by": "claudecode",
           "what": "step 4 of 4 done: Prevention tested offline (safe_merge.py replay tree = GitHub tree, 0 matches; personal identity refused; non-FF dry push rejected). Receipt + plan in OWB PR #1884"
+        },
+        {
+          "at": "2026-12-11T08:19Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: repair prepared, NOT executed. Private rebuilt merge 8a4e8bb3 (tree/parents/message = e6eb2811, 0 personal matches) is in ~/_desk/J5485/hos-repair.git. Only refs/heads/main descends from e6eb2811. Lease plan, writer refresh plan, safe_merge.py prevention and Ben's email-privacy steps are in OWB PR #1884 jobs/reviews/J5485. The repair needs an explicitly authorised force-with-lease window, which this job does not grant. MacBook slot receipts are unknown."
         }
       ],
       "remaining_action": "Chief: authorise repair window and rule on PR #1884",
