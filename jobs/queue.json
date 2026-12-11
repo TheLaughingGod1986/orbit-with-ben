@@ -514734,13 +514734,13 @@
       "stage": "",
       "after": "J5539",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-11T20:42Z",
-      "eta": "2026-12-11T22:42Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-11T20:28Z",
-      "result": "parked for Chief: worker review done, recommendation ACCEPT v10 stills patch. Review note ww2 PR #469 (claudecode/J5541-v10-acceptance, REVIEW_J5541_v10.md): merge it and record acceptance on J5535. NAS master SHA 9a9340b8...b9cf matches; iCloud UAT copy evicted locally (size matches, hash not re-read). All 15 changed rows honest on full-frame stills vs narration; 16 source SHAs match; TR 999 and Fray/542 Sqn/ISBN 1571451617 confirmed on Commons; HU 62922 absent; Brantzky row 10 only; 31 distinct assets; 7 warn rows identical to v09. No Ben v09/v10 note found; card order v09 then v10 kept. Optional non-blocking caption polish: rows 42/87 'Lancaster maintenance context' on bomb-bay loads (row 42 under 'This was ... Upkeep' could read as Upkeep). Stills only, no listening/motion claimed.",
+      "result": "Chief ruling FIX, not acceptance. Merged independent evidence PR 469 at a32a066da2066eee742d4d8ecfa9920df0ce96c6; retain source/provenance and unchanged warning checks, but override optional caption advice: row 42 conventional load under This was Upkeep needs Standard bomb load — not Upkeep; row 87 needs Lancaster bomb load, 1942. Assigned no-spend v11 correction and independent acceptance to J5543 after this review. J5535 stays dependency-held with 12 Dec 12:00Z verification. Independently matched NAS SHA 9a9340b8ab92093d890e7ee45b2dc9738bf61c512f8cd65dce790b6272a1b9cf and inspected finished stills 34/42/87 against narration. Wider row/source findings rely on independent worker evidence; no listening/motion claim; iCloud hash relies on builder receipt. Fresh healthy board shows v08 OK only, no v09/v10 verdict; card positions unchanged. Patch due 15 Dec 12:00Z, watch due 17 Dec 18:00Z, fallback 2 Jan. No upload, schedule or spend approval.",
       "history": [
         {
           "at": "2026-12-11T20:28Z",
@@ -514791,6 +514791,11 @@
           "at": "2026-12-11T20:42Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T20:43Z",
+          "by": "codex",
+          "what": "done: Chief ruling FIX, not acceptance. Merged independent evidence PR 469 at a32a066da2066eee742d4d8ecfa9920df0ce96c6; retain source/provenance and unchanged warning checks, but override optional caption advice: row 42 conventional load under This was Upkeep needs Standard bomb load — not Upkeep; row 87 needs Lancaster bomb load, 1942. Assigned no-spend v11 correction and independent acceptance to J5543 after this review. J5535 stays dependency-held with 12 Dec 12:00Z verification. Independently matched NAS SHA 9a9340b8ab92093d890e7ee45b2dc9738bf61c512f8cd65dce790b6272a1b9cf and inspected finished stills 34/42/87 against narration. Wider row/source findings rely on independent worker evidence; no listening/motion claim; iCloud hash relies on builder receipt. Fresh healthy board shows v08 OK only, no v09/v10 verdict; card positions unchanged. Patch due 15 Dec 12:00Z, watch due 17 Dec 18:00Z, fallback 2 Jan. No upload, schedule or spend approval."
         }
       ],
       "remaining_action": "Chief: merge PR 469, record acceptance on J5535",
@@ -514821,7 +514826,8 @@
       "taskKeys": [
         "WW2:014"
       ],
-      "for": "codex"
+      "for": "codex",
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/469"
     },
     {
       "id": "J5542",
