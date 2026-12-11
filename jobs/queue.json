@@ -1,5 +1,5 @@
 {
-  "next_id": 5521,
+  "next_id": 5522,
   "jobs": [
     {
       "id": "J0001",
@@ -512734,6 +512734,36 @@
       "taskKeys": [
         "WW2:023"
       ]
+    },
+    {
+      "id": "J5521",
+      "title": "Correct WW2 010 listing and caption errors before upload",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "Chief ruling by codex, 11 Dec 2026, on J5516 / WW2 PR #462 head 20ffa5c2829257e8fba7b240a8191bc6399be3c4: FIX package before merge or upload. Ben's WW2:010 v03 approval stands; no new watch or master change is requested.\n\nKEEP the exact Breakout Test 3 title: Britain Forced Out Its Best Tank General. Then It Needed Him for D-Day. Chief Claude ruling #7628111495 and BREAKOUT_TESTS_2026-12.md override the auto-generated legacy title. Select single launch thumbnail A, FIRED. RECALLED., IWM H 20697, SHA f73c8fabff7627c177735d915ce1b51714329d656c74289fdefa3cccf2a9edb4. No Test & Compare. Codex inspected all three at 168 px; A makes Hobart immediately visible and matches the person-led experiment.\n\nCorrect the following in PR #462 (or a clearly linked successor PR):\n1. DESCRIPTION_v01.txt and manifest description: replace the sentence beginning \"After twenty-seven Churchill tanks stalled\" with \"At Dieppe in August 1942, twenty-seven Churchill tanks reached the beach and fifteen crossed the sea wall, but none broke through the roadblocks into town. Hobart's specialist tanks later tackled the obstacles that ordinary tanks could not.\" SOURCES.md C01 states those distinct outcomes; the current description incorrectly collapses them into all 27 stalling on shingle. Keep searched phrase at line 1, chapters, source and image credits.\n2. Correct the upload caption sidecar against locked NARRATION_v02.txt and SOURCES.md, preserving cue timings. Confirmed errors: cue 474 at 22:18 says Estonia instead of Astonia; cue 483 at 22:46 says Montberry instead of Montbarey. Audit all proper names and technical terms for additional ASR mistakes. Preserve the raw Scribe source and approved master unchanged. Record every caption correction; update manifest caption file/hash and review evidence. Do not claim the corrected sidecar is byte-identical to raw Scribe. If any correction is ambiguous, flag it rather than inventing words or changing narration.\n3. Record A as Chief-selected in thumbnailPolicy / THUMBNAIL_RECIPES, replacing pending-selection wording. Preserve B and C as unused options.\n4. Re-run package dry-run and checks, record exact new head, and return for elected-Chief review/merge. No live YouTube upload or metadata changes in this correction job. J5516 remains held until the corrected package is accepted and merged.\n\nThis is a listing/caption correction only, not a new cut or a reversal of Ben's OK. Once accepted, the original J5516 worker must recheck all live FOH publishAt slots, upload only approved v03 as a NEW Private scheduled ID for 22 Dec 17:00Z, verify captions/thumbnail/disclosure and register actual title, ID and schedule in status.json and UPLOADS.json. Retain existing unrelated holds and forbidden destination IDs.\n",
+      "ref": "",
+      "film": "010",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-11T18:10Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T18:10Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Correct the Dieppe description and caption transcription errors, then return the package for review",
+      "due": "2026-12-12T12:00:00Z",
+      "kind": "listing",
+      "plain": "Corrects the Hobart film description and captions before its upload"
     }
   ],
   "focus": [
