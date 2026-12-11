@@ -506678,9 +506678,14 @@
           "at": "2026-12-11T03:01Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: v01b done. WW2 PR #449 head b51de68134ca9d4349e71cbbe85e078a4330a3c8 (base #448). Master NAS 07_Edit/J5456-cut-v01b/p38_cut_captions_v01b.mp4 sha256 20c3f9d19809cc9c7e72f14c3bfc9d5ff57a20276455133e4306c034707d2633. Only row 66 frames 13319-13583 differ from v01; audio+captions bit-identical; polish 0/160 fail (8 warn: archive_30 x7, archive_01 end); Rule 1 PASS; raw picture_qa 72 = 55 reuse + 17 diagram (Orbit defaults). NEW: with provable upscale recorded, row 88 archive_35 (800 px) is 2.40x, over the 2.35x limit (row 144 archive_64 2.23x warn) - Chief to decide repair before independent review (not gemini, not claudecode). No merge, no PASS."
+        },
+        {
+          "at": "2026-12-11T03:10Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-11T12:00:00Z"
         }
       ],
-      "remaining_action": "Chief: rule on the row 88 enlarged photo and queue independent review",
+      "remaining_action": "Wait for the replacement photo and corrected cut, then check the repair",
       "due": "2026-12-22T12:00:00Z",
       "kind": "assembly",
       "plain": "Fixes the map border in the P-38 film and checks the corrected cut",
@@ -506700,7 +506705,12 @@
       },
       "taskKeys": [
         "WW2:019"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief FIX recorded 11 Dec: PR449 b51de681 map repair accepted only for onward review; NAS hash 20c3f9d19809cc9c7e72f14c3bfc9d5ff57a20276455133e4306c034707d2633 confirmed. Row88 actual 800x450 crop enlarged 2.40x remains a sharpness failure. J5462 must deliver validated v01c replacement and Chief must accept bounded repair before J5456 closes and existing J5457 independent QA releases. No edit PASS, merge or Ben watch.",
+        "check_at": "2026-12-11T12:00:00Z"
+      }
     },
     {
       "id": "J5457",
