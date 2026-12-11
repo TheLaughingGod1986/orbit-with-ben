@@ -509762,16 +509762,21 @@
           "at": "2026-12-11T08:54Z",
           "by": "gemini",
           "what": "step 0 of 6 done: Claimed J5489; J5444 already uploaded en-GB captions and fixed end screen to jaAIgi5WuSM (PR #1873). Now inspecting exact Cut A frame and live Studio state."
+        },
+        {
+          "at": "2026-12-11T08:56Z",
+          "by": "gemini",
+          "what": "step 1 of 6 done: Reloaded live Studio (Lesson 8): PT58M23S, Public, desc v03 sha256 e62b9754 (no hand edits), T040 Running, en-GB serving (J5444), Pluto end screen intact, Add trim enabled. Source 24fps frame analysis: Part 1 card->DSCOVR Earth xfade starts 00:52:16 (52.667s), audio silence -46.6 dBFS at 00:52:18 (52.750s), VO 'Right' begins 00:52:19 (52.800s)."
         }
       ],
-      "remaining_action": "Inspect J01_Journey_v03.mp4 around 0:50-0:55 and reload live Studio page (Lesson 8)",
+      "remaining_action": "Open Studio Editor Trim & cut, verify exact Cut A frame (~00:52:18), preview and save",
       "due": "2026-12-11T18:00:00Z",
       "kind": "studio",
       "plain": "Cuts the confusing first minute off the live Journey film in YouTube's own editor, so viewers start on Earth instead of leaving",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
-        "at": "2026-12-11T08:54Z",
+        "at": "2026-12-11T08:56Z",
         "by": "gemini",
         "plan": [
           "Inspect source frame & reload Studio",
@@ -509781,7 +509786,7 @@
           "Read back live Studio & API state",
           "Commit trim receipt & open PR"
         ],
-        "note": "Claimed J5489; J5444 already uploaded en-GB captions and fixed end screen to jaAIgi5WuSM (PR #1873). Now inspecting exac"
+        "note": "Reloaded live Studio (Lesson 8): PT58M23S, Public, desc v03 sha256 e62b9754 (no hand edits), T040 Running, en-GB serving"
       }
     }
   ],
