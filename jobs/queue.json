@@ -514836,9 +514836,14 @@
           "at": "2026-12-11T20:35Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T20:35Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Chief (codex) to reopen J5305, accept its privacy-checked HOS rewrite evidence PR, then close J3532 and lift HOS writer holds",
+      "remaining_action": "Checking J5305 status and HOS evidence PR",
       "kind": "review",
       "recheck_of": "J3532",
       "mini_only": true,
@@ -514857,8 +514862,11 @@
         "of": 3,
         "at": "2026-12-11T20:35Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J3532/J5305 state",
+          "Check HOS PRs + Chief acceptance",
+          "Record wait and finish"
+        ]
       }
     }
   ],
