@@ -505592,6 +505592,11 @@
           "at": "2026-12-11T12:21Z",
           "by": "relay",
           "what": "condition verification queued: J5501"
+        },
+        {
+          "at": "2026-12-11T12:22Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-11T18:25:00Z"
         }
       ],
       "remaining_action": "HOS PR #1025 and OWB PR #1871 opened; park for Claude cloud vidIQ title score (<=10 cr, unavailable on macbook-2) and Chief merge",
@@ -505621,12 +505626,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "rechecked by claudecode J5478 at 06:20Z: still unmet. HOS PR #1025 and OWB PR #1871 both OPEN (unmerged, Chief merge). vidIQ title score (new 'The Dentist Who Proved Anesthesia After Students Called It a Fake' vs current 'Anesthesia: The Day Surgery Stopped Hurting', <=10 cr) not recorded anywhere (PR #1871 diff + both PR comments say pending; 0/10 cr spent); vidIQ MCP unavailable on the Mini too. Needs Claude cloud vidIQ run, then Chief merges. No live video changed.",
-        "check_at": "2026-12-11T13:21:04+00:00",
-        "last_recheck": "J5478",
-        "checked_at": "2026-12-11T06:16:50+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5501"
+        "condition": "rechecked by claudecode J5501 at 12:22Z: still unmet. HOS PR #1025 and OWB PR #1871 both still OPEN (unmerged, last update 00:12Z; Chief merge). vidIQ title score (new 'The Dentist Who Proved Anesthesia After Students Called It a Fake' vs current 'Anesthesia: The Day Surgery Stopped Hurting', <=10 cr) still not recorded: PR #1871 diff says pending, no PR comments, no OWB/HOS commits since 06:00Z; vidIQ MCP unavailable on the Mini. Needs Claude cloud vidIQ run, then Chief merges before the 14 Dec due date. No live video changed.",
+        "check_at": "2026-12-11T18:25:00Z",
+        "last_recheck": "J5501",
+        "checked_at": "2026-12-11T12:22:25+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
