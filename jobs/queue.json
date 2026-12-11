@@ -513987,6 +513987,11 @@
           "at": "2026-12-11T19:41Z",
           "by": "gemini",
           "what": "waits on Ben: Voice test: pick the letter that sounds best for this channel (or say none)"
+        },
+        {
+          "at": "2026-12-11T19:41Z",
+          "by": "gemini",
+          "what": "waits on Ben: Voice test: pick the letter that sounds best for this channel (or say none)"
         }
       ],
       "remaining_action": "Write VOICE_KEY.json and VOICE_TEST.md, add 3 Ben watch awaits, open PR, and report",
@@ -514013,13 +514018,22 @@
         "HOS:011",
         "WW2:006"
       ],
-      "awaits_ben": {
-        "what": "Voice test: pick the letter that sounds best for this channel (or say none)",
-        "file": "/Volumes/data/studio-live/orbit-with-ben/voice_test/J5533/cards/J5533_FOH_voice_test_v01.mp4",
-        "version": "v01",
-        "title": "Field Order History — Voice Test (A-D)",
-        "number": "FOH"
-      }
+      "awaits_ben": [
+        {
+          "what": "Voice test: pick the letter that sounds best for this channel (or say none)",
+          "file": "/Volumes/data/studio-live/orbit-with-ben/voice_test/J5533/cards/J5533_FOH_voice_test_v01.mp4",
+          "version": "v01",
+          "title": "Field Order History — Voice Test (A-D)",
+          "number": "FOH"
+        },
+        {
+          "what": "Voice test: pick the letter that sounds best for this channel (or say none)",
+          "file": "/Volumes/data/studio-live/orbit-with-ben/voice_test/J5533/cards/J5533_OWB_voice_test_v01.mp4",
+          "version": "v01",
+          "title": "Orbit With Ben — Voice Test (A-D)",
+          "number": "OWB"
+        }
+      ]
     }
   ],
   "focus": [
