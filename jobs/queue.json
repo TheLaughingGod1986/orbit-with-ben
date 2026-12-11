@@ -510198,13 +510198,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-11T10:07Z",
-      "eta": "2026-12-11T12:07Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-11T10:05Z",
-      "result": "",
+      "result": "Condition UNMET at 2026-12-11T10:10Z: verified J5491 (OWB PR #1889 merged at bbfe6661a9aba1f6d96bbcc0e49be409cb817fb4; PR #1888 closed), J5456, J5462, and WW2 PRs #448/#450 (with PR #449 commit b51de68134ca9d4349e71cbbe85e078a4330a3c8 verified ancestor of ww2 main, though PR #449 remains open on GitHub) are complete and NAS v01c master exists, but J5457 (independent non-producer exact-v01c review, pinned for codex) remains open/unclaimed with no review artifacts or PR, and no elected-Chief final edit ruling exists (ww2 019 status.json edit=doing). Kept J5443 blocked via jobs.py wait --type input --recheck J5493 --check-at 2026-12-11T12:00:00Z. Posted studio thread report #7617002158. No repo files edited outside queue state, no PR merged, £0 spend, no live/YouTube action.",
       "history": [
         {
           "at": "2026-12-11T10:05Z",
@@ -510235,6 +510235,11 @@
           "at": "2026-12-11T10:10Z",
           "by": "gemini",
           "what": "step 3 of 3 done: Kept J5443 blocked via jobs.py wait --type input --recheck J5493 --check-at 2026-12-11T12:00:00Z; posted studio thread report #7617002158."
+        },
+        {
+          "at": "2026-12-11T10:10Z",
+          "by": "gemini",
+          "what": "done: Condition UNMET at 2026-12-11T10:10Z: verified J5491 (OWB PR #1889 merged at bbfe6661a9aba1f6d96bbcc0e49be409cb817fb4; PR #1888 closed), J5456, J5462, and WW2 PRs #448/#450 (with PR #449 commit b51de68134ca9d4349e71cbbe85e078a4330a3c8 verified ancestor of ww2 main, though PR #449 remains open on GitHub) are complete and NAS v01c master exists, but J5457 (independent non-producer exact-v01c review, pinned for codex) remains open/unclaimed with no review artifacts or PR, and no elected-Chief final edit ruling exists (ww2 019 status.json edit=doing). Kept J5443 blocked via jobs.py wait --type input --recheck J5493 --check-at 2026-12-11T12:00:00Z. Posted studio thread report #7617002158. No repo files edited outside queue state, no PR merged, £0 spend, no live/YouTube action."
         }
       ],
       "remaining_action": "Completed condition verification for J5443",
