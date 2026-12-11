@@ -494066,9 +494066,14 @@
           "at": "2026-12-11T07:49Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: evidence published as HOS PR #1026 (branch claudecode/J5305-rewrite-evidence, 2084f932, descends from new root b7ea5cfd, role identity). jobs/reviews/J3532/EVIDENCE.md+EVIDENCE.json: backup (bundle 563744a1, NAS equal, 3 earlier bundles unchanged), 10 Dec rehearsal, leased push (869 refs, 0 mismatch), FAILED 08:29 scan, PASSED 08:31 scan, Chief 08:48 FAIL, J5307 repair, Chief 09:02 PASS, guard (0 repoints, ended 20:30Z), J5311/J5312/J5313 writer receipts, PR1845 fix, and a fresh worker re-scan at 07:47Z 11 Dec: 872 heads/tags, 0 address matches, 0 ref-name hits, 0 old mapped commits reachable, main 170afffd, tree 4272c151. Private receipt SHA-256s listed for matching (~/_desk/J3532). SUPPORT_REQUEST.md completed with final scans, NOT SENT; Ben sends it from his own account. Privacy: studio pattern 0 and any-address 0 in all files and commit identity; no paths, fingerprints or old commit ids. check_all 10/10 PASS. Chief to verify and merge or rule; J3532/J4643/J5202/J5296 holds unchanged, PR180 open, PR1024 untouched. GBP0, no media/YouTube/NAS change."
+        },
+        {
+          "at": "2026-12-11T08:12Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-11T10:15:00Z"
         }
       ],
-      "remaining_action": "Park for elected-Chief acceptance",
+      "remaining_action": "Verify J5485 repair preparation and authorize a bounded privacy repair before writer release",
       "due": "2026-12-10T10:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -494090,6 +494095,11 @@
           "Park for Chief"
         ],
         "note": "HOS PR #1026 open (2084f932, new root): EVIDENCE.md/json + SUPPORT_REQUEST.md (NOT SENT). Worker re-scan 07:47Z: 872 ref"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "FIX REQUIRED: Codex merged evidence PR1026 at clean reviewed head dc816f5c after CI PASS, but GitHub generated merge e6eb2811 with personal author metadata. J5485 must prepare tree-identical private repair, fresh live-ref/descendant inventory and recurrence prevention; no new force push authorized. Chief must authorize and verify repair before lifting J3532/J4643/J5202/J5296 holds. All 19 receipts matched and premerge remote scan was clean; acceptance withdrawn by postmerge failure. Support draft remains unsent.",
+        "check_at": "2026-12-11T10:15:00Z"
       }
     },
     {
