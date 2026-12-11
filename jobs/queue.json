@@ -504713,16 +504713,21 @@
           "at": "2026-12-11T01:47Z",
           "by": "claudecode",
           "what": "step 4 of 6 done: Picked up: harvest v02 done (28 of 29 downloaded, exit 0). Checking output and rebuilding the timeline."
+        },
+        {
+          "at": "2026-12-11T01:49Z",
+          "by": "claudecode",
+          "what": "step 4 of 6 done: Harvest v02 checked (28/29, all on-subject, Hobart portrait H 20697 at 1920 px). Timeline v01 NOT rendered: it would fail picture_qa (wrong-subject B_5110/MH_2011 still cut in, 22 photos upscale >2.35x, 18 assets used 3-5x vs cap 2). Findings in ww2 PR #445 GATE_PRECHECK_J5433.md."
         }
       ],
-      "remaining_action": "Check harvest v02, rebuild timeline, render cut detached, run gates",
+      "remaining_action": "Find larger copies of 22 800-px photos, rebuild timeline v02 under gate limits, then render",
       "due": "2026-12-20T18:00:00Z",
       "kind": "assembly",
       "plain": "Builds the pictures and edit for the Hobart's Funnies film so Ben can watch it, as another title test",
       "progress": {
         "step": 4,
         "of": 6,
-        "at": "2026-12-11T01:47Z",
+        "at": "2026-12-11T01:49Z",
         "by": "claudecode",
         "plan": [
           "Inspect inputs",
@@ -504732,7 +504737,7 @@
           "Assemble, mix and run gates",
           "Send to Ben's watch"
         ],
-        "note": "Picked up: harvest v02 done (28 of 29 downloaded, exit 0). Checking output and rebuilding the timeline."
+        "note": "Harvest v02 checked (28/29, all on-subject, Hobart portrait H 20697 at 1920 px). Timeline v01 NOT rendered: it would fai"
       },
       "taskKeys": [
         "WW2:010"
