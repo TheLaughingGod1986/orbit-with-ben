@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537, J5449.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -104,13 +104,13 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5446 | mini | open (after J5445) | – | – | 020 script · for claudecode · facts · WW2 020: independent claims recheck of Bletchley Park script v03 |  |
 | J5447 | any | open (after J5445) | – | – | 020 script · for claude · review · WW2 020: fresh reader and picture recheck of Bletchley Park script v03 |  |
 | J5448 | any | open (after J5447) | – | – | 020 script · chief · WW2 020: Chief script-lock decision on Bletchley Park v03 |  |
-| J5449 | mini | claimed | codex | 2026-12-11T02:10Z | for codex · assembly · `gpt-6.1-sol` · Publish J5442 via Claude Code after privacy review (f76d5e46a5) |  |
 | J5451 | cloud | open | – | – | 020 script · review · WW2 020: reconcile exact-query search evidence before package lock |  |
 | J5452 | mini | open | – | – | for claudecode · assembly · Publish J5442 companion spend records after privacy review |  |
 
 Recently finished:
 
 - J5450 done: Backlog: QA sweep of the newest packs on both channels (picture_qa, polish_gate, music_gate) (Inventory since J5132 (8 Dec): no pack rendered since then on either channel. OWB 034 short01_testA_opening only gained its 11_Upload-Package (8 Dec); its newest render v02 (17 Nov) was gated at build, picture_qa/polish_gate/music_gate all PASS. HOS changes are 013/011 Generated-Clips only (not packs). No local Mini renders since 8 Dec. No FAIL, no fix jobs, zero spend. Report #1775 7606393789)
+- J5449 done: Publish J5442 via Claude Code after privacy review (f76d5e46a5) (Chief review accepted: PR 442 merged to ww2 main as 9f60a6d25141bd0eccb43b684b95417992beb674 from f76d5e46a5 after green CI, owner/base checks, clean 21-file privacy/schema scan and four matching NAS hashes. Existing J5324/J5442 tool-evidence VO ruling retained; heard=false. J5452 owns companion OWB ledger privacy review/publication via claudecode; J5442 remains held on J5452 with 07:00Z recheck; existing J5443 remains after J5442. No new spend or live action. Claim diagnostic correction: Codex own early-out pacing, not Cursor, blocked next; urgent records the explicit user Chief review priority.)
 - J5444 done: OWB J01 Journey film: upload en-GB captions and fix the end screen (live listing fix) (Uploaded en-GB standard captions (J01_Journey_v03_en-GB.srt, 988 cues, track id AUieDaaZw7VA51Tz9-bs5yhPsh7FZfgptz2WMtHP7K9JdNUhXJKxeZPwzhHxdx_MM4Y, English (UK), serving; API caption=true) and swapped live end screen on ileYnHpLLCU off VBaYRPp85Sw (Part 2 inside J01) to Public OWB:034 jaAIgi5WuSM Pluto (58:02:07-58:22:07, Subscribe kept; Sleep 13q4_EoLEN4 still private until 12 Dec 21:00Z). Reload-verified in Studio CDP 9223 and Data API v3; T040/title/desc v03/Public untouched; public video never played. Records PR #1873 open for Chief merge. £0.)
 - J5441 done: Verify condition for J5430 (Condition MET (gemini, 00:41Z): FOH Studio CDP 9222 responsive again after the wedged tab was cleared; YR4Hbvg5-iw has no title or thumbnail Test & Compare. J5430 reopened by the Chief.)
 - J5440 done: FOH 014: review the two person-led thumbnail options (Selected A IT BOUNCED for the person-led test; B retained. Reviewed native phone and duration previews, source records and all 10 NAS hashes. Decision and status on main via merged FOH PR 437 (2d2bb661705344399d3c9d1f3d2010017a76046f), checks green. Third crop remains at packaging; J5431 owns edit and Ben watch. No live changes or ledger start.)
@@ -119,4 +119,3 @@ Recently finished:
 - J5437 done: Breakout score: build and prove a pre-publish score that predicts which films take off (Built and validated the 10-point Breakout Score in PR #1872 (05_Analytics/scorecard/BREAKOUT_SCORE_2026-12.md + BREAKOUT_SCORE_2026-12.json, 645 longs across 14 breakout channels [8 train / 6 strictly held-out] + 39 own longs). Train mean r=+0.193 (6/8 positive, p=0.001); unseen holdout replicates on 5/6 channels (mean r=+0.091, median +0.142, WC-AUC=0.561, p=0.099; 8-10/10 hit 62.5% 2x breakouts vs 24.4% at 0-3/10); 9/9 clean separation on Claude's validation set. On our own 39 longs neither 6/6 nor 10-pt separates past views because none broke out. Verdict: keep as shadow score only (scorecard.py untouched), test blind December predictions in J5436 (24 Dec). Blind scores recorded in 05_Analytics/tests/BREAKOUT_TESTS_2026-12.md: Every Planet 8/10, SLEEP01 7/10, Stuka 7/10, Mosquito control 6/10, Dambusters 6/10 (7 w/ thumb B), Hobart's Funnies 5/10, HOS 011 3/10 provisional (6 w/ thumb). 0 additional vidIQ credits spent (50/100 used by Claude, 50 left); 0 public videos played.)
 - J5434 done: FOH 010 Hobart's Funnies: thumbnail for the person-led test title (done)
 - J5432 done: FOH 014 Dambusters: thumbnail for the person-led test title (Built both requested archive thumbnails; 168px and duration-badge visual checks complete; masters and originals on NAS with matching SHA-256. FOH PR 437 checks green. Chief selection and merge queued as J5440. No live changes or ledger start.)
-- J5430 done: FOH 018 Stuka: switch to the test title before it goes public on 15 Dec (done)

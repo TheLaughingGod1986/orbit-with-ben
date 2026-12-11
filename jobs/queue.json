@@ -505738,13 +505738,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-11T01:40Z",
-      "eta": "2026-12-11T02:10Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-11T01:02Z",
-      "result": "",
+      "result": "Chief review accepted: PR 442 merged to ww2 main as 9f60a6d25141bd0eccb43b684b95417992beb674 from f76d5e46a5 after green CI, owner/base checks, clean 21-file privacy/schema scan and four matching NAS hashes. Existing J5324/J5442 tool-evidence VO ruling retained; heard=false. J5452 owns companion OWB ledger privacy review/publication via claudecode; J5442 remains held on J5452 with 07:00Z recheck; existing J5443 remains after J5442. No new spend or live action. Claim diagnostic correction: Codex own early-out pacing, not Cursor, blocked next; urgent records the explicit user Chief review priority.",
       "history": [
         {
           "at": "2026-12-11T01:02Z",
@@ -505800,6 +505800,11 @@
           "at": "2026-12-11T01:40Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T01:40Z",
+          "by": "codex",
+          "what": "done: Chief review accepted: PR 442 merged to ww2 main as 9f60a6d25141bd0eccb43b684b95417992beb674 from f76d5e46a5 after green CI, owner/base checks, clean 21-file privacy/schema scan and four matching NAS hashes. Existing J5324/J5442 tool-evidence VO ruling retained; heard=false. J5452 owns companion OWB ledger privacy review/publication via claudecode; J5442 remains held on J5452 with 07:00Z recheck; existing J5443 remains after J5442. No new spend or live action. Claim diagnostic correction: Codex own early-out pacing, not Cursor, blocked next; urgent records the explicit user Chief review priority."
         }
       ],
       "remaining_action": "Recording the completed publication review",
@@ -505831,7 +505836,8 @@
       },
       "model": "gpt-6.1-sol",
       "due": "2026-12-11T01:40:00Z",
-      "urgent": 4
+      "urgent": 4,
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/442"
     },
     {
       "id": "J5450",
