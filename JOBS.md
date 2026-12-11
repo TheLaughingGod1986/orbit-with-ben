@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5486 | mini | blocked | claudecode | – | for claudecode · assembly · J5485: harden merge helper and refresh affected writer receipts | J5485 |
 | J5490 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5503 | mini | blocked | gemini | – | studio · Board: put a fresh one-time phone link in Ben's iCloud so his review buttons work (iPhone) |  |
-| J5504 | mini | claimed | claudecode | 2026-12-11T18:59Z | 014 edit · assembly · FOH 014 Dambusters v09: cut the diagrams (Ben's watch note) and use real 1943 picture |  |
+| J5504 | mini | open | – | – | 014 edit · assembly · FOH 014 Dambusters v09: cut the diagrams (Ben's watch note) and use real 1943 picture |  |
 | J5508 | any | open (after J5506) | – | – | 020 picture · for codex · review · WW2 020: v04 reader and picture-plan recheck |  |
 | J5509 | any | open (after J5508) | – | – | 020 script · chief · WW2 020: Chief decision on repaired v04 and both checks |  |
 
