@@ -511740,9 +511740,14 @@
           "at": "2026-12-11T16:22Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T16:22Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J5512; inspecting waiting condition for J5485"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for J5486 merge-safety fixes and writer receipts, then obtain a new Chief repair decision",
+      "remaining_action": "Inspect J5485, J5486, J5487, PR #1884, PR #1887, and thread/queue state",
       "kind": "review",
       "recheck_of": "J5485",
       "due": "2026-12-11T10:00:00+00:00",
@@ -511757,11 +511762,16 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-11T16:22Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J5485/J5486/J5487 and open PRs",
+          "Check Chief rulings, thread, and cloud writer receipt",
+          "Update J5485 wait or reopen and close J5512",
+          "Post verification report to studio thread"
+        ],
+        "note": "Claimed J5512; inspecting waiting condition for J5485"
       }
     }
   ],
