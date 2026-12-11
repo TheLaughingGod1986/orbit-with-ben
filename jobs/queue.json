@@ -1,5 +1,5 @@
 {
-  "next_id": 5445,
+  "next_id": 5446,
   "jobs": [
     {
       "id": "J0001",
@@ -505352,6 +505352,36 @@
         ],
         "note": "Claimed J5444; reviewing J5398 autopsy, package manifest, and public OWB longs"
       }
+    },
+    {
+      "id": "J5445",
+      "title": "WW2 020: write Bletchley Park script v03 from the J5341 revision spec",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Write WW2:020 Bletchley Park script v03 from 01_Script/REVISION_SPEC_J5341.md (ww2 PR #441; read it from main once the Chief has merged it, otherwise from branch claudecode/j5341-revision-spec). Do sections A-C in one pass: claims repairs X1-X7 and S1-S9 (cut or soften anything without an opened primary/official/museum quote), the Rule 3 factory-first structure and Rule 4 density cuts, and every picture-to-action repair, canonical photo identity, #32 full-bleed and low-res labelling. Write SCRIPT.md v03 and NARRATION_v03.txt; keep SCRIPT_v01/NARRATION_v01/NARRATION_v02 byte-for-byte (save v02 SCRIPT.md as SCRIPT_v02.md first). Update SOURCES.md with the claims receipt (URL opened, exact quote, real fetch time, tier for every retained hard claim), 03_Picture/ARCHIVE_PROVENANCE.md (including the section C.8 catalogue checks you can open) and PACKAGING.md (39 characters, section D autocomplete evidence, a thumbnail that does not present a US Navy Bombe or Colossus as the British Enigma breaker). Recompute timings, archive share, holds and canonical-ID returns. This is a draft: no lock, no PASS, no narration, no spend, no generation, no upload. Writer is gemini so claudecode and codex stay independent checkers.\n",
+      "ref": "",
+      "film": "020",
+      "stage": "script",
+      "after": "J5341",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-11T00:51Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T00:51Z",
+          "by": "claudecode",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Write v03 script, narration, sources, picture plan and packaging from the J5341 spec",
+      "for": "gemini",
+      "kind": "script",
+      "plain": "Rewriting the Bletchley Park script to fix the fact, story and picture problems the checkers found"
     }
   ],
   "focus": [
