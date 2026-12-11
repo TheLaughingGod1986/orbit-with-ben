@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5436 | cloud | blocked | – | – | review · Breakout tests: read the results and report to Ben |  |
 | J5442 | mini | open | – | – | 019 vo · vo · WW2 019 P-38: bundled Ch1 pickup P04-P06 (tail-buffet and Gilkey), splice and re-audit |  |
 | J5443 | mini | open (after J5442) | – | – | 019 edit · assembly · WW2 019 P-38: assemble the film for Ben's watch on the patched narration |  |
-| J5444 | mini | open | – | – | studio · OWB J01 Journey film: upload en-GB captions and fix the end screen (live listing fix) |  |
+| J5444 | mini | claimed | gemini | 2026-12-11T02:50Z | studio · OWB J01 Journey film: upload en-GB captions and fix the end screen (live listing fix) |  |
 
 Recently finished:
 
