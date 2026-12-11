@@ -109,7 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5436 | cloud | blocked | – | – | review · Breakout tests: read the results and report to Ben |  |
 | J5437 | mini | open | – | – | review · Breakout score: build and prove a pre-publish score that predicts which films take off |  |
 | J5438 | mini | open | – | – | review · Verify condition for J4931 |  |
-| J5439 | mini | open | – | – | studio · First-day check at 6 h: "Experiments That Changed the World (Blood, Germs and Atoms)" (uAomPaOBrM8) |  |
+| J5439 | mini | claimed | gemini | 2026-12-11T00:25Z | studio · First-day check at 6 h: "Experiments That Changed the World (Blood, Germs and Atoms)" (uAomPaOBrM8) |  |
 
 Recently finished:
 
