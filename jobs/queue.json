@@ -510389,13 +510389,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-11T10:17Z",
-      "eta": "2026-12-11T12:17Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-11T10:16Z",
-      "result": "",
+      "result": "Condition UNMET at 2026-12-11T10:21Z: verified J5486 remains blocked parked for Chief review with OWB PR #1884 (head 82389df2, hardened safe_merge.py + 25 offline tests + Mini receipt/inactive guard) and OWB PR #1887 (head 54f74bb5, J5487 MacBook slot 1+2 receipts) both OPEN/unmerged (OWB PR #1885 also OPEN); no cloud HOS clone-discard receipt recorded yet (Claude #7616447754 acknowledged local-merge policy only; out until 12:50Z); J5485 remains blocked (recheck 16:20Z via J5496); no elected-Chief bounded repair ruling after 08:28Z FIX REQUIRED (#7614623539/#7614625116); HOS origin/main and Mini shared HOS main still at e6eb281188315056d2652a3024e61239afb50233; J3532/J4643/J5202/J5296 remain blocked, HOS PR #180 OPEN, PR #1024 untouched, support draft unsent. Kept J5305 blocked via jobs.py wait --type input --recheck J5495 --check-at 2026-12-11T16:25:00Z. Posted studio thread report #7617278674. No force push, no repo file edits outside queue state, no PR merged, £0 spend, no media/YouTube/NAS changes.",
       "history": [
         {
           "at": "2026-12-11T10:16Z",
@@ -510436,6 +510436,11 @@
           "at": "2026-12-11T10:21Z",
           "by": "gemini",
           "what": "step 4 of 4 done: Recorded J5305 wait condition (--type input --recheck J5495 --check-at 2026-12-11T16:25:00Z) and posted studio thread #1775 report #7617278674"
+        },
+        {
+          "at": "2026-12-11T10:22Z",
+          "by": "gemini",
+          "what": "done: Condition UNMET at 2026-12-11T10:21Z: verified J5486 remains blocked parked for Chief review with OWB PR #1884 (head 82389df2, hardened safe_merge.py + 25 offline tests + Mini receipt/inactive guard) and OWB PR #1887 (head 54f74bb5, J5487 MacBook slot 1+2 receipts) both OPEN/unmerged (OWB PR #1885 also OPEN); no cloud HOS clone-discard receipt recorded yet (Claude #7616447754 acknowledged local-merge policy only; out until 12:50Z); J5485 remains blocked (recheck 16:20Z via J5496); no elected-Chief bounded repair ruling after 08:28Z FIX REQUIRED (#7614623539/#7614625116); HOS origin/main and Mini shared HOS main still at e6eb281188315056d2652a3024e61239afb50233; J3532/J4643/J5202/J5296 remain blocked, HOS PR #180 OPEN, PR #1024 untouched, support draft unsent. Kept J5305 blocked via jobs.py wait --type input --recheck J5495 --check-at 2026-12-11T16:25:00Z. Posted studio thread report #7617278674. No force push, no repo file edits outside queue state, no PR merged, £0 spend, no media/YouTube/NAS changes."
         }
       ],
       "remaining_action": "Completed condition verification for J5305",
@@ -510464,7 +510469,8 @@
           "Update J5305 wait/reopen and finish J5495"
         ],
         "note": "Recorded J5305 wait condition (--type input --recheck J5495 --check-at 2026-12-11T16:25:00Z) and posted studio thread #1"
-      }
+      },
+      "done_ref": "7617278674"
     },
     {
       "id": "J5496",
