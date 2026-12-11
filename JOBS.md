@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5477 | any | open (after J5476) | – | – | 021 topic · chief · WW2 021: exact package and script lock decision (after text gate + lane refresh) | J5472 ruling; J5475; J5476 |
 | J5485 | mini | blocked | claudecode | – | for claudecode · assembly · J5305: prepare merge-identity repair and prevent recurrence; no force push | J5305 |
 | J5486 | mini | blocked | claudecode | – | for claudecode · assembly · J5485: harden merge helper and refresh affected writer receipts | J5485 |
-| J5487 | macbook | open | – | – | qa · J5486: HOS writer receipt from both MacBook slots (read-only) | J5486 |
+| J5487 | macbook | claimed | macbook-2 | 2026-12-11T11:06Z | qa · J5486: HOS writer receipt from both MacBook slots (read-only) | J5486 |
 | J5489 | mini | claimed | gemini | 2026-12-11T10:53Z | studio · OWB J01 Journey film: trim the faulty cold open in Studio Editor (live, same video) |  |
 
 Recently finished:
