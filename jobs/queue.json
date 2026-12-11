@@ -504616,10 +504616,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "gemini",
-      "since": "2026-12-11T01:19Z",
-      "eta": "2026-12-11T03:19Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-10T23:54Z",
       "result": "",
@@ -504678,6 +504678,11 @@
           "at": "2026-12-11T01:33Z",
           "by": "gemini",
           "what": "step 4 of 6 done: Harvest v01 visually audited (33 kept, 2 wrong CC hits quarantined); curated v02 harvest (29 PD photos) running detached in tmux J5433-harvest-v02 (22/29 downloaded); all 18 code maps/diagrams/endcards drawn & visually verified; 152-cut word-timed EDIT_TIMELINE_v01.json validated (0 Rule-1 errors, 86.34% archive) + render_cut_v01.py committed in ww2 PR #445."
+        },
+        {
+          "at": "2026-12-11T01:33Z",
+          "by": "gemini",
+          "what": "released: Detached harvest v02 running: tmux J5433-harvest-v02, log ~/_desk/logs/J5433-harvest-v02.log, done file ~/_desk/logs/J5433-harvest-v02.done (22/29 downloaded). ww2 PR #445 (branch gemini/j5433-010-picture) holds HARVEST_AUDIT_v01.md, TIMED_BEATS_v01.json, draw_explainers_v01.py (18 verified graphics on NAS code_graphics_v01/), build_timeline_v01.py (152 cuts, 0 errors), and render_cut_v01.py. Next: check .done, visually inspect v02 contact sheets, re-run build_timeline_v01.py without --allow-pending, launch render_cut_v01.py detached, check gates, queue QA/Ben watch."
         }
       ],
       "remaining_action": "Verify v02 harvest contact sheets once J5433-harvest-v02.done appears, run render_cut_v01.py (assemble, mix, polish_gate), and send cut to Ben's watch",
