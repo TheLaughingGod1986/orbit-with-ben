@@ -1,5 +1,5 @@
 {
-  "next_id": 5487,
+  "next_id": 5488,
   "jobs": [
     {
       "id": "J0001",
@@ -509589,6 +509589,35 @@
         ],
         "note": "safe_merge.py hardened (repo binding, fork/owner/thread refusal, offline --push ban, strict checks, head/main recheck, r"
       }
+    },
+    {
+      "id": "J5487",
+      "title": "J5486: HOS writer receipt from both MacBook slots (read-only)",
+      "needs": "macbook",
+      "repo": "hos",
+      "body": "J5486 follow-up (Chief ruling J5485 FIX REQUIRED, 11 Dec): READ-ONLY writer receipt for the HOS repo on THIS MacBook. Needed from BOTH MacBook worker slots (slot 1 and slot 2); run once per slot checkout. No push, no reset, no rebase, no rescue ref, no branch delete, no hook change. Do not run macbook_worker rescue logic during this job. Print hashes, counts and paths only; never print an identity literal.\n\nIn each HOS checkout/worktree/clone used by the MacBook workers:\n1. git fetch origin (fetch only)\n2. git rev-parse HEAD main origin/main ; git status --porcelain | wc -l ; git stash list | wc -l\n3. git cat-file -e e6eb281188315056d2652a3024e61239afb50233^{commit} && echo HAS || echo ABSENT\n4. If HAS: git for-each-ref --contains e6eb281188315056d2652a3024e61239afb50233 --format='%(refname) %(objectname:short)'  (list local branches and any macbook-worker/rescue-* refs separately from refs/remotes)\n5. Name any unpushed local commits on a branch that contains e6eb2811 (git log --oneline origin/main..<branch> | wc -l per branch). Preserve them as-is; do not move them.\n6. Write the receipt as jobs/reviews/J5486/MACBOOK_SLOT<n>.json (path, slot, head, main, origin_main, has_object, local_refs_containing, rescue_refs_containing, unpushed_counts, dirty_count, stash_count, fetched_at UTC) in a PR, and finish this job with the PR number.\nAfter repair (8a4e8bb3 replaces e6eb2811 on HOS main) each branch that contains e6eb2811 will need a rebase onto 8a4e8bb3; that is a later Chief-authorised step, not this job.\n",
+      "ref": "J5486",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-11T08:36Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T08:36Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "J5486: HOS writer receipt from both MacBook slots (read-only)",
+      "kind": "qa",
+      "plain": "Check both MacBook worker slots for the bad HOS merge e6eb2811 and report, without changing anything"
     }
   ],
   "focus": [
