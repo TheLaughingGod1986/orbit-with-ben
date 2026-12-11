@@ -514248,20 +514248,34 @@
           "at": "2026-12-11T19:50Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T19:51Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J5536; inspected WW2 010 upload package and J5072/PLAYBOOK rules"
         }
       ],
-      "remaining_action": "Once HD processing is done: check Altered content, set the end screen and Next card, read back, record",
+      "remaining_action": "Verify HD processing and check Altered content in FOH Studio",
       "due": "2026-12-18T18:00:00Z",
       "kind": "studio",
       "plain": "Finishes the Hobart's Funnies upload in YouTube Studio: end screen, next-video card and the AI disclosure check",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-11T19:50Z",
+        "of": 5,
+        "at": "2026-12-11T19:51Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check processing & Altered content",
+          "Set end screen & Next card",
+          "Reload & Data API readback",
+          "Commit ww2 PR & status",
+          "Queue pinned comment & report"
+        ],
+        "note": "Claimed J5536; inspected WW2 010 upload package and J5072/PLAYBOOK rules"
+      },
+      "taskKeys": [
+        "WW2:010"
+      ]
     },
     {
       "id": "J5537",
