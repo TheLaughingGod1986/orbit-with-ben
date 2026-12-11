@@ -511268,6 +511268,11 @@
           "at": "2026-12-11T16:07Z",
           "by": "relay",
           "what": "condition verification queued: J5510"
+        },
+        {
+          "at": "2026-12-11T16:09Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-11T22:15:00Z"
         }
       ],
       "remaining_action": "Waiting for the queued archive source repair, then completing the Dambusters revision",
@@ -511292,10 +511297,12 @@
         "WW2:014"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "J5505 must deliver inspected native archive masters or a concrete source/fallback verdict; v09 has 81 unresolved source replacement/repair rows and is not renderable. Check the committed HANDOFF_J5504.md in /Volumes/MiniWork/scratch/J5504-work.",
-        "check_at": "2026-12-11T17:07:42+00:00",
-        "recheck_task": "J5510"
+        "type": "input",
+        "condition": "MET (claudecode J5510, 16:15Z): J5505 done 15:33Z with a concrete source/fallback verdict, merged in ww2 PR 458 (9d64ebb, SOURCE_REPAIR_J5505.md/.json): C3718/CH9750/CH18005 masters rejected (undersized or IWM-watermarked, Non-Commercial licence); zero accepted. Verdict: resume J5504 with ONE coverage-mapping pass over the 26 dimension-qualified source records from the 17-of-43 audit, rework only the 81 windows, no render with gaps; if pool cannot cover, write uncovered intervals and stop, keep 2 Jan fallback. HANDOFF_J5504.md committed at 93cb04d in /Volumes/MiniWork/scratch/J5504-work (codex/J5504-dambusters-v09, local only). No render running; no approvals changed. Chief to release: python3 scripts/jobs.py reopen J5504 --reason \"J5505 verdict delivered (ww2 PR 458); resume with the pool-mapping pass\" --git",
+        "check_at": "2026-12-11T22:15:00Z",
+        "last_recheck": "J5510",
+        "checked_at": "2026-12-11T16:09:06+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
