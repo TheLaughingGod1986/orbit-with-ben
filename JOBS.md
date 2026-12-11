@@ -102,6 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5475 | mini | claimed | gemini | 2026-12-11T08:40Z | 021 script · for gemini · review · `gemini-argon` · WW2 021: v06 pre-lock text gate (changed-line check + stranger read) | J5472 ruling |
 | J5476 | gemini | blocked | claudecode | – | 021 topic · facts · WW2 021: lane, hook and top-market refresh after bigChannelUntil | J5472 ruling; J5471 |
 | J5477 | any | open (after J5476) | – | – | 021 topic · chief · WW2 021: exact package and script lock decision (after text gate + lane refresh) | J5472 ruling; J5475; J5476 |
+| J5480 | mini | open | – | – | studio · Field Order History channel totals read 2026-12-11 |  |
 
 Recently finished:
 
