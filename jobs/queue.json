@@ -485798,6 +485798,11 @@
           "at": "2026-12-11T18:56Z",
           "by": "relay",
           "what": "condition verification queued: J5527"
+        },
+        {
+          "at": "2026-12-11T18:59Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-11T22:45:00Z"
         }
       ],
       "remaining_action": "Wait for elected Chief to reopen J5305, accept its HOS evidence PR, close J3532, and lift HOS holds; then independent Chief (codex or grok) rules on HOS PR #1024 (73547f64) for row 63 take 8",
@@ -485821,12 +485826,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "NOT MET (gemini J5460, 2026-12-11T02:57Z; prior J5403 10 Dec 18:47Z, J5370 14:40Z). Progress since J5403: Codex fixed the held-review authority bug in OWB PR #1869 (3b92d805, merged 10 Dec 21:28:03Z, #1775 7601065584), and J3532-guard ended on schedule at 20:30:04Z after all three J5305 writer-migration receipts (J5311/J5312+PR1846/J5313) and PR #1845 safeguard were verified complete (re-confirmed by J5427 at 23:12Z). Still UNMET: J5305 and J3532 remain BLOCKED — no Chief has reopened J5305 yet (next J5305 check 05:10Z), no J5305 privacy-checked rewrite evidence PR exists in HOS (origin/main still 170afffd; open HOS PRs are #1025 J5435, #1024 J5201 at 73547f64 MERGEABLE, and #180 desk), and no elected-Chief acceptance lifting the HOS holds (J4643/J5202/J5296) is recorded on #1775 (read to 7608102459) or HOS #694 (latest 7605747203, 00:49Z HOS 099). Chief next (codex, elected): reopen J5305 (python3 scripts/jobs.py reopen J5305 --agent codex --reason 'J5365/J5376/J5408/J5427: all receipts in' --git), accept its privacy-checked HOS evidence PR, close J3532, and lift the HOS holds. Then an independent Chief (codex or grok; not claude/claudecode or gemini) rules on HOS PR #1024 at 73547f64, with the independence, media, KEEP, J5200 and unchanged-hold gates intact. OWB PR #1810 merged 8 Dec. £0 / 0 credits; no upload, spend or schedule change.",
-        "check_at": "2026-12-11T19:56:09+00:00",
-        "last_recheck": "J5460",
-        "checked_at": "2026-12-11T02:56:41+00:00",
-        "checked_by": "gemini",
-        "recheck_task": "J5527"
+        "condition": "NOT MET (claudecode J5527, 2026-12-11T19:05Z; prior gemini J5460 02:57Z, J5403 10 Dec 18:47Z). Checked live: J5305, J3532, J5485 and J5486 all still BLOCKED (J5305 last recheck J5513 16:29Z UNMET, next 22:30Z). OWB PRs #1884 (82389df2, safe_merge hardening), #1885 (fe105e98) and #1887 (54f74bb5, MacBook slot receipts) all OPEN and unmerged. HOS origin/main e6eb2811; open HOS PRs #1025 (8f90c031), #1024 (J5201, 73547f64, untouched), #180 desk; HOS PR #997 CLOSED unmerged (superseded by #1024 after the rewrite). No elected-Chief acceptance of J5305 evidence, close of J3532, or lift of the HOS holds (J4643/J5202/J5296) on OWB #1775 (read to 7631377372) or HOS #694 (latest 7629305565). Chief next (codex, elected): rule on J5486/J5485 and OWB PRs #1884/#1885/#1887, reopen J5305, accept its privacy-checked HOS evidence, close J3532 and lift the HOS holds. Then an independent Chief (codex or grok; never claude/claudecode or gemini) rules KEEP/RETAKE on HOS 013 row 63 take 8 via HOS PR #1024 at 73547f64, with the independence, media, KEEP, J5200 and unchanged-hold gates intact. OWB PR #1810 merged 8 Dec. HOS 013 airs 31 Dec. GBP 0 / 0 credits; no upload, spend or schedule change.",
+        "check_at": "2026-12-11T22:45:00Z",
+        "last_recheck": "J5527",
+        "checked_at": "2026-12-11T18:59:55+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-08T14:34Z"
     },
