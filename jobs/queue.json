@@ -504495,9 +504495,14 @@
           "at": "2026-12-11T00:04Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T00:07Z",
+          "by": "macbook-2",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "Pick the human hook from the 011 script, write the title and description line 1, record them in the package and the test plan",
+      "remaining_action": "Draft the human-story title and description line 1 from locked narration v02 and SOURCES_v01.md",
       "due": "2026-12-14T18:00:00Z",
       "kind": "listing",
       "plain": "Writes a story-style title for the History of Science anesthesia film, as one of the new title tests",
@@ -504510,12 +504515,17 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-11T00:04Z",
+        "step": 1,
+        "of": 5,
+        "at": "2026-12-11T00:07Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read 011 script, sources and rules",
+          "Draft human-story title and description line 1",
+          "Update HOS 011 upload package and lint",
+          "Update BREAKOUT_TESTS_2026-12.md and open PRs",
+          "Record vidIQ cloud-only gap and post report"
+        ]
       }
     },
     {
