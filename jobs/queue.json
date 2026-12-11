@@ -513560,9 +513560,14 @@
           "at": "2026-12-11T19:02Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T19:02Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for J4101 verdict resuming FOH Shorts, a Chief ruling lifting or satisfying the second-Short 10+ long-views gate (both pilot Shorts closed FAILED 0/10 in J47",
+      "remaining_action": "Verify whether J3584 waiting conditions are satisfied",
       "kind": "review",
       "recheck_of": "J3584",
       "due": "2026-12-11T20:00:31+00:00",
@@ -513580,9 +513585,15 @@
         "of": 3,
         "at": "2026-12-11T19:02Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read thread, rules, and J3584/J4101 history",
+          "Check WW2:010 status, Shorts policy, and archive harvest",
+          "Update J3584, finish J5529, and post report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:010"
+      ]
     },
     {
       "id": "J5530",
