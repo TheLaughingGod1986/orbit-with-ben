@@ -505645,9 +505645,14 @@
           "at": "2026-12-11T02:21Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: WW2 019 P-38 first cut v01 delivered (WW2 PR #448, NAS 07_Edit/J5443-cut-v01/); polish_gate 159/160 PASS, 1 fail on R066 V31_1 map top-border gutter (trivial 1-row surgical fix -> v01b), then independent non-producer QA and Chief PASS before Ben's watch"
+        },
+        {
+          "at": "2026-12-11T02:39Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-11T12:00:00Z"
         }
       ],
-      "remaining_action": "Parked for Chief: 1-row V31_1 map-border polish fix (v01b), independent non-producer QA, and Chief PASS before Ben's watch",
+      "remaining_action": "Fix the P-38 map border, independently check the corrected film, then obtain the edit ruling before delivery",
       "due": "2026-12-23T18:00:00Z",
       "kind": "assembly",
       "plain": "Builds the finished P-38 film for Ben to watch once its narration fix is in",
@@ -505667,7 +505672,12 @@
       },
       "taskKeys": [
         "WW2:019"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling FIX on PR448 f59b001: R066/V31_1 gutter must be repaired by J5456 (exact interval 532.76-543.32s, frames 13319-13583; supersedes preliminary interval in repair brief). Then J5457 non-producer KEEP on corrected head/hash plus elected-Chief edit acceptance and records merge. v01 remains unapproved; no Ben-watch delivery yet. Recheck these linked jobs, never release by time alone.",
+        "check_at": "2026-12-11T12:00:00Z"
+      }
     },
     {
       "id": "J5444",
