@@ -507943,15 +507943,20 @@
           "at": "2026-12-11T05:08Z",
           "by": "gemini",
           "what": "step 3 of 6 done: Built final A (SC 191331 UNFINISHED), B (26-G-2398 clean archive), and C (111-SC-275759 BREACHED + arrow) renders, 168x94 tiles, simulated 16:17 badge checks, 3-up phone sheet, and studio thumb_preview.py sheets on NAS J5467_v01/."
+        },
+        {
+          "at": "2026-12-11T05:09Z",
+          "by": "gemini",
+          "what": "step 4 of 6 done: Visually verified all 3 final 1280x720 renders, 168x94 tiles, simulated 16:17 badge renders, 3-up phone sheet, and thumb_preview.py sheets. All pass WW2 luma (near-black <28: A 6.14%/7.54%, B 9.15%, C 5.04%/5.82%), insignia, no-bodies, close-crop, and duration-badge checks. Caught and fixed a 2-char right-edge label clip on the 3-up comparison sheet."
         }
       ],
-      "remaining_action": "Visually inspecting final 1280x720 masters, 168x94 phone renders, duration-badge sheets, and luma metrics",
+      "remaining_action": "Writing inspection/source records and reconciling J5465/J5466 ruling into status.json, PACKAGING.md, and TOPIC.md",
       "kind": "thumb",
       "plain": "Make and check three photo thumbnail options for the Atlantic Wall film once the Chief says go",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 6,
-        "at": "2026-12-11T05:08Z",
+        "at": "2026-12-11T05:09Z",
         "by": "gemini",
         "plan": [
           "Download & verify NARA/Commons records",
@@ -507961,7 +507966,7 @@
           "Reconcile ruling in status/PACKAGING/TOPIC",
           "Run pr_checks, push PR & report"
         ],
-        "note": "Built final A (SC 191331 UNFINISHED), B (26-G-2398 clean archive), and C (111-SC-275759 BREACHED + arrow) renders, 168x9"
+        "note": "Visually verified all 3 final 1280x720 renders, 168x94 tiles, simulated 16:17 badge renders, 3-up phone sheet, and thumb"
       },
       "taskKeys": [
         "WW2:021"
