@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5504 | mini | blocked | codex | – | 014 edit · assembly · FOH 014 Dambusters v09: cut the diagrams (Ben's watch note) and use real 1943 picture |  |
 | J5508 | any | open (after J5506) | – | – | 020 picture · for codex · review · WW2 020: v04 reader and picture-plan recheck |  |
 | J5509 | any | open (after J5508) | – | – | 020 script · chief · WW2 020: Chief decision on repaired v04 and both checks |  |
-| J5511 | mini | open | – | – | review · Verify condition for J5385 |  |
+| J5511 | mini | claimed | codex | 2026-12-11T18:42Z | review · Verify condition for J5385 |  |
 | J5514 | mini | open | – | – | review · Verify condition for J5360 |  |
 
 Recently finished:
