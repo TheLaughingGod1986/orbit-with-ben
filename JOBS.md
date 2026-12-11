@@ -106,6 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5536 | mini | claimed | gemini | 2026-12-11T21:50Z | 010 upload · studio · FOH 010 Hobart's Funnies (vmGsNriZV4g): Studio finish once processing is done: Altered content check, end screen and Next card |  |
 | J5543 | mini | blocked | codex | – | 014 edit · assembly · FOH 014: clarify conventional bomb-load captions in Dambusters v11 |  |
 | J5544 | mini | open | – | – | 014 edit · for gemini · review · FOH 014: independent acceptance of Dambusters v11 caption corrections |  |
+| J5545 | mini | open | – | – | review · Verify condition for J5543 |  |
 
 Recently finished:
 

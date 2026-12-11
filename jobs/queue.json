@@ -1,5 +1,5 @@
 {
-  "next_id": 5545,
+  "next_id": 5546,
   "jobs": [
     {
       "id": "J0001",
@@ -514992,6 +514992,11 @@
           "at": "2026-12-11T20:56Z",
           "by": "codex",
           "what": "blocked: parked for independent acceptance J5544: v11 delivered and SHA-verified e5e3d5d12911fc04182ad15562916fb9eca2465b1b01822d34bb878828fdfc73; PR470 green, commit 1ab294e. J5535 stays held; no production PASS or v08 approval inheritance."
+        },
+        {
+          "at": "2026-12-11T20:57Z",
+          "by": "relay",
+          "what": "condition verification queued: J5545"
         }
       ],
       "remaining_action": "Await independent acceptance of the two corrected captions and the delivered hash",
@@ -515017,7 +515022,8 @@
       "hold": {
         "type": "dependency",
         "condition": "parked for independent acceptance J5544: v11 delivered and SHA-verified e5e3d5d12911fc04182ad15562916fb9eca2465b1b01822d34bb878828fdfc73; PR470 green, commit 1ab294e. J5535 stays held; no production PASS or v08 approval inheritance.",
-        "check_at": "2026-12-12T02:56:34+00:00"
+        "check_at": "2026-12-11T21:57:19+00:00",
+        "recheck_task": "J5545"
       }
     },
     {
@@ -515050,6 +515056,37 @@
       "for": "gemini",
       "kind": "review",
       "plain": "Checks the two corrected Dambusters captions and confirms the delivered film matches its evidence"
+    },
+    {
+      "id": "J5545",
+      "title": "Verify condition for J5543",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5543: parked for independent acceptance J5544: v11 delivered and SHA-verified e5e3d5d12911fc04182ad15562916fb9eca2465b1b01822d34bb878828fdfc73; PR470 green, commit 1ab294e. J5535 stays held; no production PASS or v08 approval inheritance.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5543 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-11T20:57Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T20:57Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await independent acceptance of the two corrected captions and the delivered hash",
+      "kind": "review",
+      "recheck_of": "J5543",
+      "due": "2026-12-11T21:57:19+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
