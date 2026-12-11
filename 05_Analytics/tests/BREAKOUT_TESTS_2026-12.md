@@ -63,3 +63,5 @@ For Orbit and HOS, compare with each channel's median long. Orbit's 48-hour read
 | 6 | Every Planet | | | | |
 | 7 | Torpedoes reset (7 d after, not 48 h) | | | | |
 | 8 | FOH storyteller voice (0:30 retention vs D films) | | | | |
+
+Test 8 implementation (J5550): `04_Audio/tools/voice_tests.json` starts with one eligible film remaining. The film worker commits its consumed counter after recording; the take receipt records `J5550 test 8`. Existing legacy films are skipped.

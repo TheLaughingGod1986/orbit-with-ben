@@ -34,6 +34,8 @@ When two docs disagree, the one higher in this list wins. Anything not listed he
 | `docs/ORBIT_PLAYBOOK_LESSONS.md` | Tonight's standing rules (neighbour, edit, production locks, thread protocol) |
 | `studio/plan.json` | The plan for this channel's long videos: the words, the dates and the decisions. The Chief keeps it current. The board shows it. |
 
+**Orbit long voice lock (Ben, 11 Dec 2026 · J5550: “Actually a for orbit”, blind A/storyteller).** Sleep/calm films (including `_sleep_video_*`, `J0*` Journey films and `status.json` format `sleep`/`calm`) use D/natural, allow C/warm_slower and never use storyteller or added tags (Ben: “Sleep films: never A. They need steady and slow; D, or even C. I like this”). For storyteller VO, add v3 audio tags only—never change a spoken word—at most one per sentence, from `[curious]`, `[thoughtful]`, `[quietly]`, `[warmly]`, `[serious]`, `[short pause]`; captions and Scribe matching use untagged words. Check Scribe match and loudness chapter by chapter; retake a weak chapter once with the existing VO order, a new stem and `--voice-preset long`, then re-check it before lock. A second weak result returns for review. Existing legacy films and Shorts keep their pace.
+
 ## Standing lessons (this channel's)
 
 Read **`docs/ORBIT_PLAYBOOK_LESSONS.md`** in full before topic lock, assembly, or acting on the PR #99 thread. Short form:
