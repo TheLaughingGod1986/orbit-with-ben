@@ -1,5 +1,5 @@
 {
-  "next_id": 5485,
+  "next_id": 5486,
   "jobs": [
     {
       "id": "J0001",
@@ -509396,6 +509396,37 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J5485",
+      "title": "J5305: prepare merge-identity repair and prevent recurrence; no force push",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "J5305 final Chief review, codex 11 Dec 2026: FIX REQUIRED. PR1026 at dc816f5c passed checks and was merged by Codex using GitHub API at 08:10:44Z, creating e6eb281188315056d2652a3024e61239afb50233. The reviewed PR commits and files are clean, but post-merge API verification found the account personal address in the generated merge AUTHOR (committer has no studio-pattern match). Do not print the literal. Private receipt: ~/_desk/J3532/J5305_POSTMERGE_FAILURE.json; fresh raw-object rescan receipt J5305_CHIEF_POSTMERGE_SCAN.json.\n\nPrepare a bounded repair, do NOT execute any history rewrite or force push. In a fresh private clone, reconstruct the merge commit using a non-personal role identity while preserving its exact tree, both parents and message; record old/new hashes and verify zero personal-address matches and unchanged tree. Keep the old commit privately, never publish a rescue ref. Inspect all current live heads/tags for descendants and all writer copies that fetched the affected main; prepare exact leases and a refresh plan without changing live refs. Prepare a prevention patch or documented merge method that ensures future GitHub merges cannot introduce personal author metadata; test it without public writes. Provide a privacy-checked counts/hashes-only repair receipt and return to elected Chief for an explicitly authorized repair window. J5305 grants NO new force-push authority; do not infer it from this job. If account settings are the needed remedy, prepare concrete steps for Ben, who alone controls his account. Do not change those settings as him.\n\nJ5305/J3532 and rewrite-specific HOS holds J4643/J5202/J5296 remain. PR180 stays OPEN; no PR1024 KEEP or merge; no NAS bundle changes, no spend, no YouTube/media work. Preserve all other gates. This is an actionable preparation task, not permission to wait for an absent Chief.",
+      "ref": "J5305",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-11T08:12Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T08:12Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Prepare a tree-identical private repair and a safe future merge method",
+      "due": "2026-12-11T10:00:00Z",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Prepare a fix for personal details added by the GitHub merge"
     }
   ],
   "focus": [
