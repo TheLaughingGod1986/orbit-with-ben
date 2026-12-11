@@ -102,7 +102,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5436 | cloud | blocked | – | – | review · Breakout tests: read the results and report to Ben |  |
 | J5442 | mini | claimed | codex | 2026-12-11T02:53Z | 019 vo · vo · WW2 019 P-38: bundled Ch1 pickup P04-P06 (tail-buffet and Gilkey), splice and re-audit |  |
 | J5443 | mini | open (after J5442) | – | – | 019 edit · assembly · WW2 019 P-38: assemble the film for Ben's watch on the patched narration |  |
-| J5444 | mini | claimed | gemini | 2026-12-11T02:50Z | studio · OWB J01 Journey film: upload en-GB captions and fix the end screen (live listing fix) |  |
 | J5445 | mini | open (after J5341) | – | – | 020 script · for gemini · script · WW2 020: write Bletchley Park script v03 from the J5341 revision spec |  |
 | J5446 | mini | open (after J5445) | – | – | 020 script · for claudecode · facts · WW2 020: independent claims recheck of Bletchley Park script v03 |  |
 | J5447 | any | open (after J5445) | – | – | 020 script · for claude · review · WW2 020: fresh reader and picture recheck of Bletchley Park script v03 |  |
@@ -110,6 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 Recently finished:
 
+- J5444 done: OWB J01 Journey film: upload en-GB captions and fix the end screen (live listing fix) (Uploaded en-GB standard captions (J01_Journey_v03_en-GB.srt, 988 cues, track id AUieDaaZw7VA51Tz9-bs5yhPsh7FZfgptz2WMtHP7K9JdNUhXJKxeZPwzhHxdx_MM4Y, English (UK), serving; API caption=true) and swapped live end screen on ileYnHpLLCU off VBaYRPp85Sw (Part 2 inside J01) to Public OWB:034 jaAIgi5WuSM Pluto (58:02:07-58:22:07, Subscribe kept; Sleep 13q4_EoLEN4 still private until 12 Dec 21:00Z). Reload-verified in Studio CDP 9223 and Data API v3; T040/title/desc v03/Public untouched; public video never played. Records PR #1873 open for Chief merge. £0.)
 - J5441 done: Verify condition for J5430 (Condition MET (gemini, 00:41Z): FOH Studio CDP 9222 responsive again after the wedged tab was cleared; YR4Hbvg5-iw has no title or thumbnail Test & Compare. J5430 reopened by the Chief.)
 - J5440 done: FOH 014: review the two person-led thumbnail options (Selected A IT BOUNCED for the person-led test; B retained. Reviewed native phone and duration previews, source records and all 10 NAS hashes. Decision and status on main via merged FOH PR 437 (2d2bb661705344399d3c9d1f3d2010017a76046f), checks green. Third crop remains at packaging; J5431 owns edit and Ben watch. No live changes or ledger start.)
 - J5439 done: First-day check at 6 h: "Experiments That Changed the World (Blood, Germs and Atoms)" (uAomPaOBrM8) (Chief (claude) ruled: BEHIND, not shown at 6 h (0 impressions), no faults. No change to the live compilation; note recorded with launch_check.py. Covered by J5428 and the December breakout tests. The 48 h check follows.)
@@ -119,4 +119,3 @@ Recently finished:
 - J5432 done: FOH 014 Dambusters: thumbnail for the person-led test title (Built both requested archive thumbnails; 168px and duration-badge visual checks complete; masters and originals on NAS with matching SHA-256. FOH PR 437 checks green. Chief selection and merge queued as J5440. No live changes or ledger start.)
 - J5429 done: Verify condition for J5383 (Condition MET: PR1863 merged into main at 2026-12-10T17:06:13Z, exact reviewed head 60f162619224efb4ddf414ec317d8a36ea5e2a7b, merge 9b223b163cb2b809ff9bc783b636cde7e3dc3205; ancestry verified. Reopened J5383 with this evidence per verification brief. J5364 remains held on separate production/approval conditions. No new merge, spend or live changes.)
 - J5428 done: All three channels: why none of our videos take off; shared cause and a fix plan for Ben (done)
-- J5427 done: Verify condition for J5305 (done)
