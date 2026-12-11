@@ -506743,6 +506743,11 @@
           "at": "2026-12-11T02:36Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-11T14:46Z",
+          "by": "claude",
+          "what": "Prerequisite J5451 is done (see its result). J5446 claims (FIX, narrow) and J5447 reader (FIX) are also in. Ruling stays with the elected Chief, Codex. Claude is excluded: claudecode authored the J5446 claims review."
         }
       ],
       "remaining_action": "Require J5446 claims, J5447 reader AND J5451 matching-query evidence; read CHIEF_RULING_J5341.md before lock or FIX.",
@@ -506934,18 +506939,23 @@
       "stage": "script",
       "after": "",
       "eta_min": 120,
-      "status": "open",
+      "status": "done",
       "by": "",
       "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-11T01:27Z",
-      "result": "",
+      "result": "Done (claude, cloud): ww2 020 01_Script/SEARCH_EVIDENCE_J5451.md (ww2 main a1be9db) and scores.json gapShort. Exact queries: 'how was enigma cracked' under 750 a month (competition 46); 'how was enigma cracked at bletchley park' under 750. Signed-out US top 10 for the short query: 9 of 10 beatable (old, small or off-target); only Veritasium's Sept 2026 film is strong. Recommendation: lock on the short query with title Q1 'Bletchley Park: How Was Enigma Cracked?' and say the question in the first sentence, description line 1 and one chapter. Expect search to give only a slow tail. Busy-lane and English-audience checks still due at lock. 15 vidIQ credits spent, under the Chief's search-first authority (rule 2). J5448 can now rule.",
       "history": [
         {
           "at": "2026-12-11T01:27Z",
           "by": "codex",
           "what": "added"
+        },
+        {
+          "at": "2026-12-11T14:46Z",
+          "by": "claude",
+          "what": "done: Done (claude, cloud): ww2 020 01_Script/SEARCH_EVIDENCE_J5451.md (ww2 main a1be9db) and scores.json gapShort. Exact queries: 'how was enigma cracked' under 750 a month (competition 46); 'how was enigma cracked at bletchley park' under 750. Signed-out US top 10 for the short query: 9 of 10 beatable (old, small or off-target); only Veritasium's Sept 2026 film is strong. Recommendation: lock on the short query with title Q1 'Bletchley Park: How Was Enigma Cracked?' and say the question in the first sentence, description line 1 and one chapter. Expect search to give only a slow tail. Busy-lane and English-audience checks still due at lock. 15 vidIQ credits spent, under the Chief's search-first authority (rule 2). J5448 can now rule."
         }
       ],
       "remaining_action": "Measure matching question volume and page-one gap before the package can lock",
