@@ -402,7 +402,9 @@ Video: "{name}" (`{vid}`), {channels.name(slug)}, long. Went live {_when(item['a
 
 4. Write `{out_rel}` from a clean worktree: RSI one-liner + table, funnel diagnosis, watched drop-point findings, and at most three concrete fixes each marked `this video` (title/thumbnail Test & Compare only if none is running, description, end screen) or `next film` (hook, pacing, picture, length). Add any repeatable lesson with evidence to `05_Analytics/LEARNINGS.md` (or the channel's own LEARNINGS).
 
-Guards: Never replace a running Test & Compare, never edit privacy/schedule/video, never delete anything, £0."""
+5. Retention trim (AGENTS.md, "Retention trims on live longs"; Ben, 11 Dec 2026): propose one ONLY when all three hold: (a) about 100+ views, or 300+ impressions in this window; (b) one clear drop in the graph (a cliff in the first 60 s, a dead stretch, or viewers leaving through the outro), not a slow slide; (c) the cut removes whole sentences and the narration still reads across it. Write `Trim proposal:` in the report with the graph's drop, the exact in and out times, the lines removed, and what the chapters, captions and end screen need. Then block this job with `parked for Chief: trim proposal`. Never trim yourself. If any of (a)-(c) fails, write `Trim: none (reason)`.
+
+Guards: Never replace a running Test & Compare, never edit privacy/schedule, never edit the video except a Chief-approved trim in a separate job, never delete anything, £0."""
     return {
         "title": f"Retention autopsy ({label}): \"{name[:64]}\" ({vid})",
         "body": body,
