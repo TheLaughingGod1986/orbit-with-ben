@@ -504776,9 +504776,14 @@
           "at": "2026-12-11T04:57Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: v02 polish gate FAIL 25/137 (POLISH_V02_DIAGNOSIS_J5431.md, PR 439 at 9fcc6d5). Rule (A) static holds for all diagrams, or (B) keep diagram animation with --reviewed-ok push jitter after a motion-capable watch; also rule raid title-band gutter (rows 20,91,94,96,97,105,112,114) and CH 9129 photographed cable (67/74); camp wording VO edit still open. v03 exact-frame renderer ready; not started until ruled. No PASS, no awaits."
+        },
+        {
+          "at": "2026-12-11T05:08Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-11T08:15:00Z"
         }
       ],
-      "remaining_action": "Chief ruling on animated-diagram jitter and title-band gutters, then v03 render and gates",
+      "remaining_action": "Chief review FIX recorded locally at 0e336f0beb; J5474 publishes it after privacy review, then the Chief releases the existing picture repair job",
       "due": "2026-12-17T18:00:00Z",
       "kind": "assembly",
       "plain": "Finishes the Dambusters film's pictures and edit so Ben can watch it, as one of the new title tests",
@@ -504797,7 +504802,12 @@
       },
       "taskKeys": [
         "WW2:014"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "J5474 must privacy-review and publish completed Chief ruling 0e336f0beb from /Volumes/MiniWork/scratch/J5431-chief-review branch codex/J5431-chief-review; elected Chief then checks the ruling and reopens assembly. Original film stays held; no PASS or awaits. Publication route: publish via Claude Code: /Volumes/MiniWork/scratch/J5431-chief-review codex/J5431-chief-review",
+        "check_at": "2026-12-11T08:15:00Z"
+      }
     },
     {
       "id": "J5432",
