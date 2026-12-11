@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5490 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5503 | mini | blocked | gemini | – | studio · Board: put a fresh one-time phone link in Ben's iCloud so his review buttons work (iPhone) |  |
 | J5504 | mini | blocked | codex | – | 014 edit · assembly · FOH 014 Dambusters v09: cut the diagrams (Ben's watch note) and use real 1943 picture |  |
-| J5505 | mini | open | – | – | 014 picture · image · FOH 014: recover native archive masters for v09 source gaps |  |
+| J5505 | mini | claimed | codex | 2026-12-11T17:27Z | 014 picture · image · FOH 014: recover native archive masters for v09 source gaps |  |
 
 Recently finished:
 
