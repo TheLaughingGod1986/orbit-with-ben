@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5543 | mini | blocked | codex | – | 014 edit · assembly · FOH 014: clarify conventional bomb-load captions in Dambusters v11 |  |
 | J5544 | mini | open | – | – | 014 edit · for gemini · review · FOH 014: independent acceptance of Dambusters v11 caption corrections |  |
 | J5548 | mini | open (after J5547) | – | – | 028 upload · studio · OWB 028: correct night-sky Short description parent title after J5547 | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1896 |
-| J5550 | any | open | – | – | assembly · Voice: lock Ben's pick C ('warm and slower') for new long films on all three channels; Shorts and pickups keep today's pace |  |
+| J5550 | any | open | – | – | assembly · Voice: lock Ben's per-channel picks for new long films (Orbit A storyteller, HOS D natural, FOH C warm and slower); Shorts and pickups keep today's pace |  |
 | J5551 | mini | open | – | – | assembly · Board: let Ben link the Home Screen app (one-time code), clearer 'not linked' message, then mint a fresh pair link |  |
 
 Recently finished:
