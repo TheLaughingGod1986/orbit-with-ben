@@ -509772,16 +509772,21 @@
           "at": "2026-12-11T09:00Z",
           "by": "gemini",
           "what": "step 2 of 6 done: Cut A (00:00:00-00:52:18, 52.75s exact, 24fps) previewed on DSCOVR Earth and saved in Studio Editor at 2026-12-11T08:59:56Z (new length dialog: 57:29; no T040 warning; permanent edit with Google Takeout backup, no Revert to original button). Processing in progress."
+        },
+        {
+          "at": "2026-12-11T09:05Z",
+          "by": "gemini",
+          "what": "step 2 of 6 done: 09:05:37Z heartbeat (+5.7 min post-save): Studio Editor still shows 'Video editing is in progress…' and Data API still serves PT58M23S / en-GB 2026-12-11T00:53:37Z. Waiting before updating chapters."
         }
       ],
-      "remaining_action": "Wait for YouTube Studio Editor processing to finish, then retime chapters and verify captions/end screen",
+      "remaining_action": "Wait for YouTube Studio Editor processing to finish (saved 08:59:56Z; still processing at 09:05:37Z)",
       "due": "2026-12-11T18:00:00Z",
       "kind": "studio",
       "plain": "Cuts the confusing first minute off the live Journey film in YouTube's own editor, so viewers start on Earth instead of leaving",
       "progress": {
         "step": 2,
         "of": 6,
-        "at": "2026-12-11T09:00Z",
+        "at": "2026-12-11T09:05Z",
         "by": "gemini",
         "plan": [
           "Inspect source frame & reload Studio",
@@ -509791,7 +509796,7 @@
           "Read back live Studio & API state",
           "Commit trim receipt & open PR"
         ],
-        "note": "Cut A (00:00:00-00:52:18, 52.75s exact, 24fps) previewed on DSCOVR Earth and saved in Studio Editor at 2026-12-11T08:59:"
+        "note": "09:05:37Z heartbeat (+5.7 min post-save): Studio Editor still shows 'Video editing is in progress…' and Data API still s"
       }
     }
   ],
