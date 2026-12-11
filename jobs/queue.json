@@ -505421,9 +505421,14 @@
           "at": "2026-12-11T01:01Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /private/tmp/J5442-p38 codex/J5442-p38-pickup"
+        },
+        {
+          "at": "2026-12-11T01:37Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-11T07:00:00Z"
         }
       ],
-      "remaining_action": "Saving and documenting the repaired P-38 narration for publication",
+      "remaining_action": "Waiting for the repaired P-38 recording records to be published and checked",
       "due": "2026-12-13T18:00:00Z",
       "kind": "vo",
       "plain": "Re-records one short passage of the P-38 narration to fix two mispronounced words, then checks the joins",
@@ -505444,9 +505449,9 @@
         "WW2:019"
       ],
       "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /private/tmp/J5442-p38 codex/J5442-p38-pickup",
-        "check_at": "2026-12-11T07:01:11+00:00"
+        "type": "dependency",
+        "condition": "J5449 deliverable review accepted; WW2 PR 442 merged at 9f60a6d25141bd0eccb43b684b95417992beb674. Remaining dependency J5452: Claude Code privacy-reviewed companion ledger publication, then elected-Chief merge or private-retention disposition. J5443 stays dependent on J5442; no new VO or picture approval.",
+        "check_at": "2026-12-11T07:00:00Z"
       }
     },
     {
