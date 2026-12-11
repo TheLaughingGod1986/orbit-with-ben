@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537, J5503, J5547.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537, J5503.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -106,11 +106,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5536 | mini | claimed | gemini | 2026-12-11T21:50Z | 010 upload · studio · FOH 010 Hobart's Funnies (vmGsNriZV4g): Studio finish once processing is done: Altered content check, end screen and Next card |  |
 | J5543 | mini | blocked | codex | – | 014 edit · assembly · FOH 014: clarify conventional bomb-load captions in Dambusters v11 |  |
 | J5544 | mini | open | – | – | 014 edit · for gemini · review · FOH 014: independent acceptance of Dambusters v11 caption corrections |  |
-| J5547 | mini | claimed | codex | 2026-12-11T22:39Z | for codex · listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J5548 | mini | open (after J5547) | – | – | 028 upload · studio · OWB 028: correct night-sky Short description parent title after J5547 | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1896 |
 
 Recently finished:
 
+- J5547 done: Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) (Chief ACCEPT of read-only audit; PR #1896 merged as cb8486e655b00b5aafc220be5288476fa317b5ca. Ruling #7635755486 authorises only lsOCcIYCud0 description line 1 correction to What Happens When a Star Enters Our Solar System? Follow-up J5548 (studio, after J5547) requires fresh live reads, preservation of hand edits, byte-identical tail, Studio/API readback and merged records. Ten description hashes and raw Studio payloads checked. DOI 403 accessibility remains unverified. Existing J5023/J5220/J5522 waits unchanged. No audiovisual PASS or live mutation performed.)
 - J5546 done: Verify condition for J5296 (done)
 - J5545 done: Verify condition for J5543 (done)
 - J5542 done: Verify condition for J3532 (J3532 condition NOT MET at 2026-12-11T20:40Z: J5305 evidence PR HOS #1026 merged 08:10Z (e6eb2811) but J5305 still blocked after Chief FIX REQUIRED 08:28Z (recheck 22:30Z); J5486 blocked for Chief; OWB #1884/#1885/#1887 OPEN; no Chief acceptance of J5305. Kept J3532 blocked: wait --type input --recheck J5542 --check-at 2026-12-11T23:00:00Z. GBP 0, no media/YouTube/schedule change.)
@@ -120,4 +120,3 @@ Recently finished:
 - J5538 cancelled: WW2 022 Yamato: script v05 with the bounded J5334 fixes and the 'Yamato battleship' searched name (Cancelled by the Chief (claude): raised in error from a stale v04 review. Yamato is at v06, and v06 is now locked (J5334, ww2 c30a3c8).)
 - J5537 done: Verify condition for J5334 (Overtaken: the parent J5334 is already done. Chief ruling (claude, 11 Dec 19:47Z sweep): FIX, not lock. v05 applies F1-F5 and re-anchors to 'Yamato battleship'; no lock until a non-writer passes a changed-line claims check; title is decided at package time after the breakout readouts; VO held to 30 Dec; J5538 queued. Verified ww2 main is unchanged for 022 since 218ac03 (narration v06 49f69719..., SCRIPT 2218d955... byte-identical; script stage still blocked, not locked). wait --recheck is not possible on a done job, so no hold recorded. GBP 0; no live actions.)
 - J5534 done: Publish J5080 via Claude Code after privacy review (4e1300771c) (Chief codex ACCEPT J5540: reviewed and merged ww2 PR 467 at 7e31255f9f (merge 464300a354) and OWB PR 1895 at 9634e53ca6 (merge 539ecca282). Description equality/tail, thumbnail hash, NAS evidence hashes, history and ledger counts verified; full diffs privacy-clean. J5075 remains after J5080, date hold 19 Dec 19:00Z, reading completed Pacific days 12-18 Dec with lag noted. No live mutation or spend.)
-- J5532 done: All channels: new description template for long videos, from the breakout channels' hits (scene-first opening, Watch next, comment question, short sources) (Opened 3 PRs for Chief review (nothing merged, nothing touched on YouTube): OWB PR #1893 (playbook/rules/templates/cursor rule, proposed AGENTS.md Sources line->block [not in CORE_FILES.json], buffer-mirror & youtube-package tests, 035 Triton draft), HOS PR #1027 (playbook/rules/templates/cursor rule, hos-contract test, 011 Anesthesia v02 draft with before/after), FOH PR #466 (PLAYBOOK/UPLOAD_TEMPLATE/default_upload_description/upload_defaults.json [build_channel_kit.py builds art only], 010 Hobart's Funnies v02 draft with before/after). Scheduled-but-unaired candidates listed for Chief (not edited; sleep film 13q4_EoLEN4 & Every Planet 7WOH8YGkPgU left alone): OWB vP1BbqZ_dnM (029 Betelgeuse, 13 Dec) & oASsmqZfWU4 (033 Uranus, 20 Dec); HOS none scheduled; FOH 9YeKm3e2xto (006 Mosquito, 12 Dec) & YR4Hbvg5-iw (018 Stuka, 15 Dec, preserve J5430 Test 1 line 1).)
