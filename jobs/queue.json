@@ -508655,13 +508655,13 @@
       "stage": "topic",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-11T06:07Z",
-      "eta": "2026-12-11T08:07Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-11T06:03Z",
-      "result": "",
+      "result": "Waiting for: Brief (J5472 Chief ruling) says not before 2026-12-18T06:00Z: bigChannelUntil 2026-12-17 must pass before the fresh 7-day atlantic wall lane is valid. Dispatched 11 Dec 06:07Z, 7 days early. No work done.",
       "history": [
         {
           "at": "2026-12-11T06:03Z",
@@ -508677,9 +508677,19 @@
           "at": "2026-12-11T06:07Z",
           "by": "claudecode",
           "what": "step 0 of 3 done: Claimed 11 Dec 06:07Z; brief's not-before 2026-12-18T06:00Z (bigChannelUntil 17 Dec) not reached; parking on a date hold"
+        },
+        {
+          "at": "2026-12-11T06:07Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: Brief (J5472 Chief ruling) says not before 2026-12-18T06:00Z: bigChannelUntil 2026-12-17 must pass before the fresh 7-day atlantic wall lane is valid. Dispatched 11 Dec 06:07Z, 7 days early. No work done."
+        },
+        {
+          "at": "2026-12-11T06:07Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-18T06:00:00Z"
         }
       ],
-      "remaining_action": "Wait for 2026-12-18T06:00Z, then run the lane, hook and market refresh",
+      "remaining_action": "Run the 7-day lane, 14-day hook count and vidIQ markets read once 18 Dec 06:00Z passes",
       "kind": "facts",
       "plain": "Re-check competing Atlantic Wall videos and audience countries once the big-channel window ends",
       "progress": {
@@ -508696,7 +508706,13 @@
       },
       "taskKeys": [
         "WW2:021"
-      ]
+      ],
+      "hold": {
+        "type": "date",
+        "condition": "Brief (J5472 Chief ruling) says not before 2026-12-18T06:00Z: bigChannelUntil 2026-12-17 must pass before the fresh 7-day atlantic wall lane is valid. Dispatched 11 Dec 06:07Z, 7 days early. No work done.",
+        "check_at": "2026-12-18T06:00:00Z",
+        "release": "auto"
+      }
     },
     {
       "id": "J5477",
