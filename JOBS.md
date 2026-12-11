@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5455 | mini | blocked | gemini | – | review · Verify condition for J5364 |  |
 | J5456 | mini | blocked | claudecode | – | 019 edit · assembly · WW2 019 P-38: repair row 66 map and validate corrected cut | J5443 |
 | J5457 | mini | open (after J5456) | – | – | 019 edit · review · WW2 019 P-38: independently review corrected film before watch | J5443 |
-| J5462 | mini | open | – | – | 019 edit · assembly · WW2 019 P-38: replace soft row 88 archive photo and validate v01c | J5456 |
+| J5462 | mini | claimed | gemini | 2026-12-11T05:12Z | 019 edit · assembly · WW2 019 P-38: replace soft row 88 archive photo and validate v01c | J5456 |
 
 Recently finished:
 
