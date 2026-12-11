@@ -1,5 +1,5 @@
 {
-  "next_id": 5497,
+  "next_id": 5498,
   "jobs": [
     {
       "id": "J0001",
@@ -498999,6 +498999,11 @@
           "at": "2026-12-11T02:39Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-11T10:30:00Z"
+        },
+        {
+          "at": "2026-12-11T10:30Z",
+          "by": "relay",
+          "what": "condition verification queued: J5497"
         }
       ],
       "remaining_action": "Await the three picture repairs and independent check of the revised Atlantic Wall plan",
@@ -499023,10 +499028,11 @@
       "hold": {
         "type": "input",
         "condition": "MET (J5454, 04:1xZ re-verify): WW2 PR428 b47568c, PR430 7a5643d, PR431 493126a (head 73388d0), PR432 d098fb6 (head 73bfba4) all MERGED; WW2 origin/main 9f60a6d SCRIPT.md has B066/P30 CODE_05B2_MERVILLE_ASSAULT, B086/P38 CODE_07D2_EASTERN_DD_LOSSES, B099/P43 CODE_07I3_OMAHA_PENETRATIONS; J5399 done by codex (KEEP); OWB PR1867 MERGED d359bb5. Chief only: python3 scripts/jobs.py reopen J5360 --agent codex --reason \"J5399 KEEP; PR431/432 merged\" --git then done J5360. J5364, J5319, packaging, credit/date and Ben-watch holds unchanged; no production release, VO, spend or YouTube change.",
-        "check_at": "2026-12-11T10:30:00Z",
+        "check_at": "2026-12-11T11:30:06+00:00",
         "last_recheck": "J5454",
         "checked_at": "2026-12-11T02:39:23+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5497"
       },
       "escalated_at": "2026-12-10T14:53Z"
     },
@@ -510561,6 +510567,37 @@
           "Record recheck"
         ]
       }
+    },
+    {
+      "id": "J5497",
+      "title": "Verify condition for J5360",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5360: MET (J5454, 04:1xZ re-verify): WW2 PR428 b47568c, PR430 7a5643d, PR431 493126a (head 73388d0), PR432 d098fb6 (head 73bfba4) all MERGED; WW2 origin/main 9f60a6d SCRIPT.md has B066/P30 CODE_05B2_MERVILLE_ASSAULT, B086/P38 CODE_07D2_EASTERN_DD_LOSSES, B099/P43 CODE_07I3_OMAHA_PENETRATIONS; J5399 done by codex (KEEP); OWB PR1867 MERGED d359bb5. Chief only: python3 scripts/jobs.py reopen J5360 --agent codex --reason \"J5399 KEEP; PR431/432 merged\" --git then done J5360. J5364, J5319, packaging, credit/date and Ben-watch holds unchanged; no production release, VO, spend or YouTube change.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5360 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-11T10:30Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T10:30Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await the three picture repairs and independent check of the revised Atlantic Wall plan",
+      "kind": "review",
+      "recheck_of": "J5360",
+      "due": "2026-12-11T11:30:06+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
