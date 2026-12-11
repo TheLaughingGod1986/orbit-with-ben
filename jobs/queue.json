@@ -504354,9 +504354,14 @@
           "at": "2026-12-11T01:08Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Confirmed zero Title or Thumbnail Test & Compare in FOH Studio (titleEditable=true, pre_edit screenshot verified) and NARRATION_v01 line 3 / NARRATION_v03 backing."
+        },
+        {
+          "at": "2026-12-11T01:09Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Updated YR4Hbvg5-iw title and description line 1 via Data API PUT videos?part=snippet under desk-lock youtube-buffer; Data API readback confirms exact new title (63 chars), 2716-char description, and unchanged status/publishAt/tags/thumbnail."
         }
       ],
-      "remaining_action": "Updating YR4Hbvg5-iw title and description line 1 (preserving all other fields)",
+      "remaining_action": "Reading back YR4Hbvg5-iw live in FOH Studio (CDP 9222) and saving full Data API verification",
       "due": "2026-12-14T18:00:00Z",
       "kind": "studio",
       "plain": "Changes the Stuka film's title to a curiosity-style test title before it goes public on Tuesday",
@@ -504364,9 +504369,9 @@
         "WW2:018"
       ],
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-11T01:08Z",
+        "at": "2026-12-11T01:09Z",
         "by": "gemini",
         "plan": [
           "Read live listing & local records",
@@ -504375,7 +504380,7 @@
           "Read back Studio & Data API",
           "Update records, commit & report"
         ],
-        "note": "Confirmed zero Title or Thumbnail Test & Compare in FOH Studio (titleEditable=true, pre_edit screenshot verified) and NA"
+        "note": "Updated YR4Hbvg5-iw title and description line 1 via Data API PUT videos?part=snippet under desk-lock youtube-buffer; Da"
       }
     },
     {
