@@ -511848,9 +511848,14 @@
           "at": "2026-12-11T16:26Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T16:26Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J5513; starting read-only verification of J5305 conditions."
         }
       ],
-      "remaining_action": "Verify readiness: Wait for elected Chief review of J5486 (OWB PRs #1884/#1887), cloud HOS writer receipt, bounded repair ruling, and verified HOS main repair before releasing write",
+      "remaining_action": "Inspecting J5305 waiting conditions, OWB/HOS PRs, receipts, and Chief rulings",
       "kind": "review",
       "recheck_of": "J5305",
       "mini_only": true,
@@ -511866,11 +511871,16 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-11T16:26Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J5305 & PRs",
+          "Check HOS & OWB git/queue state",
+          "Update J5305 wait or reopen",
+          "Post report and close J5513"
+        ],
+        "note": "Claimed J5513; starting read-only verification of J5305 conditions."
       }
     }
   ],
