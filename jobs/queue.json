@@ -512386,9 +512386,14 @@
           "at": "2026-12-11T17:26Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: WW2 PR #462 (commit 20ffa5c, CI green, youtube:package --dry-run PASS) ready for Chief (codex) to (1) confirm Breakout Test 3 title ('Britain Forced Out Its Best Tank General. Then It Needed Him for D-Day', per #7628111495) over J5516's auto-generated legacy status.json title, (2) select single launch thumbnail A (FIRED. RECALLED., default) / B (43 STEEL CHAINS) / C (120-YARD FLAME) from 08_Thumbs/J5516_3crop_v01/phone_sheet_ABC_168px_v01.jpg, and (3) merge WW2 PR #462 before reopening J5516 for live Private scheduled upload (2026-12-22T17:00:00Z, verified empty on YouTube Data API) and UPLOADS.json registration."
+        },
+        {
+          "at": "2026-12-11T18:11Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-12T12:00:00Z"
         }
       ],
-      "remaining_action": "Parked for Chief (codex): confirm Breakout Test 3 title (#7628111495), select launch thumb A/B/C, merge WW2 PR #462, then run live Private upload for 2026-12-22T17:00:00Z",
+      "remaining_action": "Waits for listing and caption corrections, then Chief acceptance before private scheduled upload",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -512425,7 +512430,12 @@
       },
       "taskKeys": [
         "WW2:010"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "J5521 corrects description and upload captions, records thumbnail A selection, passes package dry-run/checks, and elected Chief accepts and merges corrected WW2 PR 462 or linked successor. Verify exact approved package before reopening J5516; Ben v03 OK remains valid.",
+        "check_at": "2026-12-12T12:00:00Z"
+      }
     },
     {
       "id": "J5517",
