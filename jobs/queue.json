@@ -507762,9 +507762,14 @@
           "at": "2026-12-11T04:59Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T04:59Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: Separate Chief review progress completed 1/2/3; merged ruling PR1878 d8b4888. J5466 done and J5467 -> J5471 -> J5472 queued; worker review accepted with qualified development GO, no lock."
         }
       ],
-      "remaining_action": "Waiting for the Chief's ruling",
+      "remaining_action": "Chief ruling complete; follow-up work is linked",
       "kind": "review",
       "plain": "Review WW2 021 failure-query vidIQ and outlier evidence on PR #452 and decide topic/title feasibility and thumbnail-lane routing",
       "rerouted_from": {
@@ -507780,12 +507785,16 @@
       ],
       "due": "2026-12-11T05:00:00Z",
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 3,
         "at": "2026-12-11T04:59Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check Chief review inputs",
+          "Decide from evidence",
+          "Record ruling and follow-up"
+        ],
+        "note": "Separate Chief review progress completed 1/2/3; merged ruling PR1878 d8b4888. J5466 done and J5467 -> J5471 -> J5472 que"
       }
     },
     {
