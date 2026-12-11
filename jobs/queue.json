@@ -514982,16 +514982,21 @@
           "at": "2026-12-11T20:54Z",
           "by": "codex",
           "what": "step 3 of 4 done: Polish PASS zero failures; same seven warnings. NAS and WW2 UAT SHA verified e5e3d5d12911fc04; independent acceptance J5544 queued immediately after delivery"
+        },
+        {
+          "at": "2026-12-11T20:56Z",
+          "by": "codex",
+          "what": "step 4 of 4 done: Delivered v11 SHA e5e3d5d12911fc04; v09/v10/v11 watch order verified; PR470 green, commit 1ab294e pushed; independent acceptance J5544 open for Gemini. No production PASS claimed"
         }
       ],
-      "remaining_action": "Committing the delivery evidence and completing the independent-review handoff",
+      "remaining_action": "Await independent acceptance of the two corrected captions and the delivered hash",
       "due": "2026-12-15T12:00:00Z",
       "kind": "assembly",
       "plain": "Corrects two Dambusters captions so an ordinary bomb load cannot be mistaken for the bouncing bomb",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-11T20:54Z",
+        "at": "2026-12-11T20:56Z",
         "by": "codex",
         "plan": [
           "Check inputs and feedback",
@@ -514999,7 +515004,7 @@
           "Validate and deliver",
           "Hand off independent review"
         ],
-        "note": "Polish PASS zero failures; same seven warnings. NAS and WW2 UAT SHA verified e5e3d5d12911fc04; independent acceptance J5"
+        "note": "Delivered v11 SHA e5e3d5d12911fc04; v09/v10/v11 watch order verified; PR470 green, commit 1ab294e pushed; independent ac"
       },
       "taskKeys": [
         "WW2:014"
