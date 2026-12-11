@@ -513875,19 +513875,30 @@
           "at": "2026-12-11T19:23Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T19:23Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Add a sampler mode to vo_take, record three new delivery variants per channel from a locked excerpt, and put the blind A-D files on Ben's card",
+      "remaining_action": "Check ElevenLabs live balance, HOS open VO estimates, and locate channel scripts and VO stems",
       "due": "2026-12-14T12:00:00Z",
       "kind": "vo",
       "plain": "Records a short sample of Ben's narrator voice in a few different styles for each channel, so Ben can pick the one that sounds best",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 6,
         "at": "2026-12-11T19:23Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check balance and locate scripts",
+          "Add sampler mode and tests",
+          "Extract excerpts and control cuts",
+          "Record and verify B/C/D takes",
+          "Render shuffled A-D watch cards",
+          "Write report, awaits, and commit"
+        ]
       }
     }
   ],
