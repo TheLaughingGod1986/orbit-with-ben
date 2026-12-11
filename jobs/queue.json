@@ -511069,13 +511069,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-11T14:59Z",
-      "eta": "2026-12-11T16:59Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-11T14:55Z",
-      "result": "",
+      "result": "Waiting for: Link placed in unshared iCloud Drive root as 'Link iPhone to the board.html' (mode 0600; private source ~/.config/studio-kanban/ben_pair_link_J5503, mode 0600, host https://board.oppti.dev/api/pair, e=1797606041); instructions posted on #1775 (#7624584513). Confirm in GitHub issue #219 pairs that the nonce from ~/.config/studio-kanban/ben_pair_link_J5503 was used, or that 24h cutoff 2026-12-12T15:05Z has passed, then delete only '~/Library/Mobile Documents/com~apple~CloudDocs/Link iPhone to the board.html' and ~/.config/studio-kanban/ben_pair_link_J5503 and record cleanup on #1775. Never print the link; do not delete anything else; nothing approved; £0.",
       "history": [
         {
           "at": "2026-12-11T14:55Z",
@@ -511106,6 +511106,16 @@
           "at": "2026-12-11T15:02Z",
           "by": "gemini",
           "what": "step 4 of 5 done: Posted plain-English iPhone instructions on studio thread #1775 (#7624584513); no link printed"
+        },
+        {
+          "at": "2026-12-11T15:03Z",
+          "by": "gemini",
+          "what": "blocked: Waiting for: Link placed in unshared iCloud Drive root as 'Link iPhone to the board.html' (mode 0600; private source ~/.config/studio-kanban/ben_pair_link_J5503, mode 0600, host https://board.oppti.dev/api/pair, e=1797606041); instructions posted on #1775 (#7624584513). Confirm in GitHub issue #219 pairs that the nonce from ~/.config/studio-kanban/ben_pair_link_J5503 was used, or that 24h cutoff 2026-12-12T15:05Z has passed, then delete only '~/Library/Mobile Documents/com~apple~CloudDocs/Link iPhone to the board.html' and ~/.config/studio-kanban/ben_pair_link_J5503 and record cleanup on #1775. Never print the link; do not delete anything else; nothing approved; £0."
+        },
+        {
+          "at": "2026-12-11T15:03Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-12T15:05:00Z"
         }
       ],
       "remaining_action": "Confirm nonce in #219 pairs (or 24h cutoff 2026-12-12T15:05Z), delete iCloud file and private link, and record cleanup",
@@ -511126,6 +511136,11 @@
           "Queue 24h cleanup check and park/block J5503"
         ],
         "note": "Posted plain-English iPhone instructions on studio thread #1775 (#7624584513); no link printed"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "Link placed in unshared iCloud Drive root as 'Link iPhone to the board.html' (mode 0600; private source ~/.config/studio-kanban/ben_pair_link_J5503, mode 0600, host https://board.oppti.dev/api/pair, e=1797606041); instructions posted on #1775 (#7624584513). Confirm in GitHub issue #219 pairs that the nonce from ~/.config/studio-kanban/ben_pair_link_J5503 was used, or that 24h cutoff 2026-12-12T15:05Z has passed, then delete only '~/Library/Mobile Documents/com~apple~CloudDocs/Link iPhone to the board.html' and ~/.config/studio-kanban/ben_pair_link_J5503 and record cleanup on #1775. Never print the link; do not delete anything else; nothing approved; £0.",
+        "check_at": "2026-12-12T15:05:00Z"
       }
     },
     {
