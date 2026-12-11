@@ -101,12 +101,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5457 | mini | open (after J5456) | – | – | 019 edit · review · WW2 019 P-38: independently review corrected film before watch | J5443 |
 | J5476 | gemini | blocked | claudecode | – | 021 topic · facts · WW2 021: lane, hook and top-market refresh after bigChannelUntil | J5472 ruling; J5471 |
 | J5477 | any | open (after J5476) | – | – | 021 topic · chief · WW2 021: exact package and script lock decision (after text gate + lane refresh) | J5472 ruling; J5475; J5476 |
-| J5483 | any | open | – | – | chief · HOS rewrite: track owner support request and GitHub cache cleanup | J5305 |
 | J5484 | mini | open | – | – | review · Verify condition for J5385 |  |
 | J5485 | mini | open | – | – | for claudecode · assembly · J5305: prepare merge-identity repair and prevent recurrence; no force push | J5305 |
 
 Recently finished:
 
+- J5483 cancelled: HOS rewrite: track owner support request and GitHub cache cleanup ()
 - J5482 done: Verify condition for J5305 (J5305 condition still MET (6th check): J5311/J5312/J5313 done, receipts present, PR1845+PR1846 merged, holds intact, not yet reopened. wait --recheck J5482 recorded, check_at 13:15Z. Chief (codex) to run: jobs.py reopen J5305 --agent codex --reason ... --git)
 - J5481 done: Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker (23 OWB + 9 HOS longs and 147 Shorts (105 OWB + 42 HOS; omitted uAomPaOBrM8 no Studio data yet and OhdDVA9kWBk 0-view Short); CTR hits vs 4%: OWB 5/23 (ileYnHpLLCU 7.0%, h8HGfyShEHI 5.2%, 6bbbvfCx6zY 5.0%, Js6EQJ8qDi8 4.8%, -jmMROGoZCM 4.8%), HOS 6/9 (wwcjcFfC-5M 16.0%, wiyfRnsTfTY 12.9%, VbPubYd6Fbs 7.3%, YqCWYlv_LCY 6.7%, _C92tIJCk8A 6.0%, ETynHpIYLeY 4.9%); commit 8c331861aa; board published)
 - J5480 done: Field Order History channel totals read 2026-12-11 (Chief ACCEPT: screenshot verified 2 total subscribers and 17.3 Lifetime watch hours read 2026-12-11T06:59:03Z; full four-file diff reviewed; eligible hours and film windows preserved; 22 tests passed; Rules check green. PR 1883 merged at 243e33cb023ed9c33d79abb3233a3d72e9152899. Follow-up: routine J3006 next daily read, no corrective work or external wait. No spend or YouTube changes.)
@@ -116,4 +116,3 @@ Recently finished:
 - J5474 done: Publish completed J5431 Chief review after privacy review (Chief FIX adopted: privacy-reviewed OWB PR 1879 merged d5d343633b4c6567750ef63ea9e8059154247eba; all six evidence hashes verified. Follow jobs/reviews/J5431/REVIEW.md: static diagrams, raid layout repair, hash-scoped CH 9129 split-panel exception, versioned deletion of unsupported camp clause, final mix and all gates. Resume existing WW2 worktree and PR 439 at 1/4. No film PASS or watch approval; deadline unchanged.)
 - J5473 done: Verify condition for J5296 (done)
 - J5472 done: WW2 021: exact package and script lock decision after thumbnails and fresh evidence (FIX/HOLD: thumbnail B (26-G-2398) selected; package/script not locked (lane RED until 2026-12-17, direct topMarkets missing, v06 text gate open). WW2 #453 merged 1594445, #456 ruling merged 604f4d9, #454 superseded; OWB #1881 ruling record. Follow-ups J5475, J5476 (not before 18 Dec), J5477.)
-- J5471 done: WW2 021: fresh pre-lock audience, lane and hook evidence (done)
