@@ -508656,13 +508656,13 @@
       "stage": "script",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-11T06:10Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-11T06:03Z",
-      "result": "parked for Chief: reviewer independence. NARRATION_v06 (dbeed997...7c85f) was written by claudecode (J5384, WW2 7a5643d co-authored Claude; J5385 REVIEW.md line 3 'Writer: claudecode; reviewer: codex'). J5385/PR #431 holds only Codex's bounded delta verification, no stranger read of v06, so brief step 2 (independent stranger read + changed-line claims disposition) is needed and claudecode cannot do it. Please reroute to gemini, cursor or Claude cloud (codex already reviewed the v06 deltas, so not a fresh stranger). No files changed.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-11T06:03Z",
@@ -508683,6 +508683,11 @@
           "at": "2026-12-11T06:10Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: reviewer independence. NARRATION_v06 (dbeed997...7c85f) was written by claudecode (J5384, WW2 7a5643d co-authored Claude; J5385 REVIEW.md line 3 'Writer: claudecode; reviewer: codex'). J5385/PR #431 holds only Codex's bounded delta verification, no stranger read of v06, so brief step 2 (independent stranger read + changed-line claims disposition) is needed and claudecode cannot do it. Please reroute to gemini, cursor or Claude cloud (codex already reviewed the v06 deltas, so not a fresh stranger). No files changed."
+        },
+        {
+          "at": "2026-12-11T06:17Z",
+          "by": "codex",
+          "what": "reopened: Chief ruling recorded at local commit bf630197be, jobs/reviews/J5475/CHIEF_RULING.md. J5385 Fresh readability and its Chief ruling already accept the v06 stranger read; current narration hash matches. Preserve that evidence. Gemini Argon must reconcile the complete v04-to-v06 changed-line disposition chain against accepted J5378/J5385 and J5330 sources, record VIEWER_TEST_v06 and status, and perform only uncovered checks. No rewrite, lock, claims PASS or production release; all J5472 lane/market and voice/date holds remain. Reopen only to transfer custody and record the required Claude Code publication hold after automatic push rejection; do not dispatch production."
         }
       ],
       "remaining_action": "WW2 021: v06 pre-lock text gate (changed-line check + stranger read)",
@@ -508695,15 +508700,7 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true,
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-11T06:10Z",
-        "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      "open_claim": true
     },
     {
       "id": "J5476",
