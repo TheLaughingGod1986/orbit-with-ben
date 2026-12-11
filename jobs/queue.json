@@ -332400,20 +332400,24 @@
           "at": "2026-12-11T19:00Z",
           "by": "relay",
           "what": "condition verification queued: J5530"
+        },
+        {
+          "at": "2026-12-11T19:06Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-12-21T19:00:00Z"
         }
       ],
-      "remaining_action": "Wait for J4101 to resume FOH Shorts, a Chief ruling lifting or satisfying the 10+ long-views referral gate for a third Short (failed 0/10 on both pilot 7d reads J4105/J3648), WW2:010 6/6 clearance with a confirmed air date, and 010 archive picture harvest (J3517 VO is done); then cut Ch 3 Petard mortar excerpt, assemble 1080x1920 vertical Short 010-S3, and stage for Ben watch",
+      "remaining_action": "Wait for a J5380 or Chief/Ben ruling resuming FOH Shorts (amending ww2 rule 1), a Chief/Ben ruling satisfying or lifting the third-Short 10+ long-views referral gate (both pilots closed FAILED 0/10 in J4740/J5049; 010-S1 J3583 and 010-S2 J3584 still blocked), WW2 PR #465 merge, and updated post-22 Dec dates (J3517 VO and J5433 picture harvest/edit are done; long v03 uploaded Private vmGsNriZV4g publishAt 2026-12-22T17:00Z); then cut Ch 3 Petard mortar excerpt, assemble 1080x1920 vertical Short 010-S3, and stage for Ben watch",
       "due": "2026-12-15T18:00:00Z",
       "kind": "assembly",
       "plain": "Build the third Hobart's Funnies Short about the Churchill AVRE tank's 290mm spigot mortar firing 40-pound demolition bombs",
       "hold": {
         "type": "input",
-        "condition": "Not lifted (J5407 recheck 10 Dec 19:10Z): (1) ww2 studio/RULES.md rule 1 still pauses new Field Order History Shorts until the 004/005/015 channel verdict J4101; its hold expired 10 Dec 18:00Z and J4101 is now OPEN with no verdict given. (2) 010-S3 reserve-Short test failed on both pilots (0/10 long views; J4740, J5049 done) and those rulings recommend 0 new Shorts per film. (3) WW2:010 status.json air is still empty, so the film is held with no air date (the 15 Dec / 17 Dec slots are stale). (4) No WW2:010 archive picture harvest is done or queued. Recheck after the J4101 verdict lands.",
-        "check_at": "2026-12-11T20:00:31+00:00",
-        "last_recheck": "J5407",
-        "checked_at": "2026-12-10T19:07:47+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5530"
+        "condition": "Not lifted (J5530 recheck 11 Dec 19:08Z): (1) UNMET - ww2 studio/RULES.md rule 1 (main 1e771a4) still pauses new Field Order History Shorts. J4101 closed 10 Dec 19:47Z with a channel-level-problem verdict (004: 6, 005: 28, 015: 52 48h impr vs pilots 1,561/1,044); Ben chose the Mosquito (12 Dec) and Stuka (15 Dec) test, then the J5380 growth strategy review (reopens 19 Dec 07:30Z, due Mon 21 Dec 18:00 London), explicitly keeping the Shorts pause until then; no Chief or Ben ruling resumes Shorts. (2) UNMET - 010-S3 is a reserve third Short requiring a live Short to send 10+ viewers to its long in 7 days (SHORTS_PLAN s0 / LEARNINGS #15) or a Chief/Ben lift: both pilot 7d reads failed 0/10 and are closed by Chief rulings (002-S1 ZCnSldSJzME J4105/J4740 FAILED; 001-S1 NoQQqrW2meM J3648/J5049 closed 8 Dec failed bridge: 0 Shorts-source views, 0 subs, recommending 0 new Shorts per film); earlier Shorts 010-S1 (J3583, J5528) and 010-S2 (J3584, J5529) also stay blocked to 2026-12-21T19:00:00Z. (3) SUPERSEDED PREREQUISITES - J3517 VO is PASS (30 Nov), WW2:010 picture harvest and cut v03 are now done (J5433, studio-live J5433_harvest + J5433-cut-v03, Ben watch OK'd), and the long v03 is uploaded Private as vmGsNriZV4g with publishAt 2026-12-22T17:00Z under the Breakout Test 3 title (J5516; WW2 PR #465 recording status.json air is still OPEN, so main status.json air is still empty). J3585 old Tue 15 Dec watch / Thu 17 Dec air dates are void and need new post-22 Dec dates if Shorts ever resume. Needs: J5380 or Chief/Ben ruling restarting FOH Shorts + amending ww2 rule 1, a Chief/Ben ruling satisfying or lifting the 10+ long-views referral gate for a third Short, WW2 PR #465 merged, and updated post-22 Dec dates.",
+        "check_at": "2026-12-21T19:00:00Z",
+        "last_recheck": "J5530",
+        "checked_at": "2026-12-11T19:06:43+00:00",
+        "checked_by": "macbook-2"
       }
     },
     {
