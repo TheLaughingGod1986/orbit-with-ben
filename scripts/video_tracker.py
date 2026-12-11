@@ -1107,7 +1107,8 @@ def mark_approved(card: dict, e: dict, now: datetime, jobs_by_id: dict | None = 
 
 def approved_card(e: dict) -> dict:
     airs = e.get("airs") or ""
-    return {"key": f"{e['channel']}:OK:{e['job']}", "checkId": f"{e['channel']}-{e['job']}", "channel": e["channel"],
+    return {"key": f"{e['channel']}:OK:{e['job']}", "aliases": [e["card"]] if e.get("card") else [],
+            "checkId": f"{e['channel']}-{e['job']}", "channel": e["channel"],
             "number": e.get("number") or "", "title": e.get("title") or e.get("what") or e["job"], "type": e["type"],
             "version": e.get("version") or "", "air": airs[:10], "airText": london_slot(airs) if airs else "",
             "lane": "approved", "line": "", "waitingOn": "", "readyFor": "", "notes": [], "flags": [], "okNote": "",
@@ -1371,6 +1372,32 @@ def handled_checks(checks: dict, alljobs: list[dict]) -> dict:
     return result
 
 
+def enforce_approval_holds(videos: list[dict], overrides: dict) -> None:
+    """Explicit changes holds survive every ask/approval overlay and job retention window.
+
+    Keep the original board check and queue approval as audit evidence. A hold is
+    cleared explicitly in the overrides, never by another stale OK or delivering
+    job. Actual live/scheduled readbacks still describe YouTube truthfully.
+    """
+    lanes = overrides.get("lanes") or {}
+    for card in videos:
+        names = [card["key"], *(card.get("aliases") or [])]
+        held = next((name for name in names if lanes.get(name) == "changes"), None)
+        if not held:
+            continue
+        card["approvalHold"] = {"card": held, "lane": "changes"}
+        card.pop("approved", None)
+        yt = card.get("youtube") or {}
+        delivered = yt.get("state") == "live" or (
+            yt.get("state") == "scheduled" and bool(yt.get("publishAt")))
+        card.update(lane="done" if delivered else "changes", readyFor="",
+                    waitingOn="YouTube" if delivered else "worker", collapsed=False,
+                    okNote="", line=on_youtube_text(yt) if delivered else
+                    "Changes requested; approval is on hold. A fresh review is required.")
+        card["flags"] = [f for f in card.get("flags") or []
+                         if f.get("kind") not in ("approved", "deadline", "nofile")]
+
+
 def build_videos(
     *,
     briefs: dict,
@@ -1604,6 +1631,7 @@ def build_videos(
     add_approved(videos, approved or [], {j.get("id"): j for j in (alljobs or jobs)}, now, files)
     settle_ready(videos, now)
     settle_on_youtube(videos, files, now)
+    enforce_approval_holds(videos, overrides)
     for video in videos:   # a swap's card takes the real title of the video in its slot (see snapshot_slots)
         real = title_from_slot(video, scheduled_slots) if ":OK:" in str(video.get("key") or "") else ""
         if real:

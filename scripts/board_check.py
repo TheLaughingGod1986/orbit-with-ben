@@ -189,6 +189,8 @@ def check(queue_jobs: list[dict], board: dict, site_status=status_of, files: dic
     approved = vt.approved_entries(queue_jobs)
     for e in approved:
         card = by_key.get(e.get("card") or "") or by_key.get(f"{e['channel']}:OK:{e['job']}")
+        if card and (card.get("approvalHold") or {}).get("lane") == "changes":
+            continue  # explicit revocation, not a missing delivery card
         if e.get("jobStatus") == "cancelled" or cut_on_youtube(e, vids, files, card):
             continue  # on YouTube (Done), or cancelled: that card carries its own warning while it's shown
         v = by_job.get(e["job"])
