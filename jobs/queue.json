@@ -512291,9 +512291,14 @@
           "at": "2026-12-11T17:23Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Visually verified J5434 Options A (FIRED. RECALLED., IWM H 20697) and B (43 STEEL CHAINS, IWM H 38079), added Option C (120-YARD FLAME, IWM TR 2313 1944 official colour) and unified 3-crop 168x94 phone comparison sheet on NAS (J5516_3crop_v01)."
+        },
+        {
+          "at": "2026-12-11T17:25Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Built 11_Upload-Package (TITLE_v01.txt, DESCRIPTION_v01.txt, CHAPTERS_v01.txt, PINNED_COMMENT_v01.txt, ww2_010_en-GB_v01.srt, THUMBNAIL_RECIPES_v01.json, PACKAGE_MANIFEST.json, J5516_PACKAGE_REVIEW.md) and passed youtube:package --dry-run (UCu94mInMFosxu3W0H6jlI6Q, Private, 2026-12-22T17:00:00Z)."
         }
       ],
-      "remaining_action": "Build complete 11_Upload-Package (manifest, title, description, chapters, captions, pinned comment, review) and run youtube:package --dry-run",
+      "remaining_action": "Run WW2 PR checks, push branch, open listing PR, and park J5516 for Chief selection/merge before live upload",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -512316,9 +512321,9 @@
         "handled": true
       },
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-11T17:23Z",
+        "at": "2026-12-11T17:25Z",
         "by": "gemini",
         "plan": [
           "Verify v03 master, sources, chapters and live YouTube slots",
@@ -512326,7 +512331,7 @@
           "Build listing package and run youtube:package dry-run",
           "Open listing PR and park Chief selection/merge before upload"
         ],
-        "note": "Visually verified J5434 Options A (FIRED. RECALLED., IWM H 20697) and B (43 STEEL CHAINS, IWM H 38079), added Option C ("
+        "note": "Built 11_Upload-Package (TITLE_v01.txt, DESCRIPTION_v01.txt, CHAPTERS_v01.txt, PINNED_COMMENT_v01.txt, ww2_010_en-GB_v01"
       },
       "taskKeys": [
         "WW2:010"
