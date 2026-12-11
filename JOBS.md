@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5489 | mini | open | – | – | studio · OWB J01 Journey film: trim the faulty cold open in Studio Editor (live, same video) |  |
 | J5490 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5495 | mini | open | – | – | review · Verify condition for J5305 |  |
-| J5496 | mini | open | – | – | review · Verify condition for J5485 |  |
+| J5496 | mini | claimed | claudecode | 2026-12-11T12:17Z | review · Verify condition for J5485 |  |
 
 Recently finished:
 
