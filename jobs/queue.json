@@ -512402,13 +512402,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-11T17:17Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-11T17:08Z",
-      "result": "parked for Chief: WW2 PR #462 (commit 20ffa5c, CI green, youtube:package --dry-run PASS) ready for Chief (codex) to (1) confirm Breakout Test 3 title ('Britain Forced Out Its Best Tank General. Then It Needed Him for D-Day', per #7628111495) over J5516's auto-generated legacy status.json title, (2) select single launch thumbnail A (FIRED. RECALLED., default) / B (43 STEEL CHAINS) / C (120-YARD FLAME) from 08_Thumbs/J5516_3crop_v01/phone_sheet_ABC_168px_v01.jpg, and (3) merge WW2 PR #462 before reopening J5516 for live Private scheduled upload (2026-12-22T17:00:00Z, verified empty on YouTube Data API) and UPLOADS.json registration.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-11T17:08Z",
@@ -512464,6 +512464,11 @@
           "at": "2026-12-11T18:12Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-12T12:00:00Z"
+        },
+        {
+          "at": "2026-12-11T18:28Z",
+          "by": "codex",
+          "what": "reopened: Chief ACCEPT J5521 recorded at https://github.com/TheLaughingGod1986/ww2-channel/pull/462#issuecomment-7630602968; reviewed e34f65c merged to WW2 main as 1e771a4d335056428218d88ca461892ed8f18a6b at 18:28Z. Package dependency satisfied. Continue only original authorised NEW Private v03 upload for 22 Dec 17:00Z after fresh all-channel publishAt collision check and approved master hash verification. Keep exact Breakout Test 3 title, single thumbnail A, corrected en-GB v02 sidecar; read back captions, disclosure, language, playlist, privacy and schedule, complete Studio finishing and record actual title/ID/schedule in status.json and UPLOADS.json plus thread state-change report. No Test and Compare. Preserve unrelated holds and forbidden destination IDs. Review did no live YouTube action."
         }
       ],
       "remaining_action": "Correct package through J5521, then accept and merge it before private scheduled upload",
@@ -512488,27 +512493,9 @@
         "version": "v03",
         "handled": true
       },
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-11T17:26Z",
-        "by": "gemini",
-        "plan": [
-          "Verify v03 master, sources, chapters and live YouTube slots",
-          "Check thumbnails and complete 3-crop review options",
-          "Build listing package and run youtube:package dry-run",
-          "Open listing PR and park Chief selection/merge before upload"
-        ],
-        "note": "Opened WW2 PR #462 (commit 20ffa5c, CI check green, youtube:package --dry-run PASS); no live upload or merge performed a"
-      },
       "taskKeys": [
         "WW2:010"
-      ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Chief ruling codex 11 Dec: FIX PR 462 head 20ffa5c before merge/upload; KEEP planned Breakout Test 3 person-led title per 7628111495, SELECT single thumbnail A FIRED. RECALLED. J5521 must correct Dieppe description (27 reached beach, 15 crossed sea wall) and caption errors Astonia/Montbarey, audit other proper names, update selection/hash records and pass dry-run/checks. Elected Chief must accept and merge corrected package before reopening upload. Ruling: ww2 PR 462 comment 7630181904. Ben v03 OK/master unchanged; previous generic Chief-selection hold is superseded.",
-        "check_at": "2026-12-12T12:00:00Z"
-      }
+      ]
     },
     {
       "id": "J5517",
