@@ -107,10 +107,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5526 | mini | blocked | – | – | 064 upload · studio · OWB 064 Every Planet: post and pin its comment once it is Public (Wed 16 Dec 18:00Z) |  |
 | J5529 | mini | claimed | gemini | 2026-12-11T21:02Z | review · Verify condition for J3584 |  |
 | J5530 | mini | claimed | macbook-2 | 2026-12-11T21:04Z | review · Verify condition for J3585 |  |
-| J5531 | mini | claimed | claudecode | 2026-12-11T21:04Z | review · Verify condition for J4643 |  |
 
 Recently finished:
 
+- J5531 done: Verify condition for J4643 (done)
 - J5528 done: Verify condition for J3583 (done)
 - J5527 done: Verify condition for J5202 (J5202 condition NOT MET at 19:05Z: J5305/J3532/J5485/J5486 still blocked; OWB PRs 1884/1885/1887 open; HOS PR 1024 open at 73547f64 (PR 997 closed, superseded); no Chief acceptance or hold lift on #1775/HOS #694. Kept J5202 held: wait --type input --recheck J5527, check_at 22:45Z. GBP 0, nothing merged, no YouTube/NAS/media change.)
 - J5525 done: OWB 064 Every Planet: pre-air check of the opening, diagram share, outro and listing before it airs Wed 16 Dec (PRE_AIR_CHECK.md in PR #1892 (parked for Chief merge). No severe fault; opening passes (MESSENGER frame 0, answer at 0:07, stills all move). Graphics 28/61/11 confirmed on v05; 9 of 10 runs over 10 s build then hold still 6.5-10.5 s (moderate, Chief: recommend air as is). Chapter joins <=1.6 LU. Outro: 18 s wordless quiet bed, no silence >2.1 s, no goodbye. Studio: title, line 1, chapters (within 0.2 s), en-GB captions, end screen, Altered Yes, Real Worlds playlist all pass; T045 INITIALIZED (NOT_PUBLIC), untouched.)
@@ -135,15 +135,3 @@ Do now
   - Nothing to fix.
 
 Read-only Studio check (CDP 9223, UC_esArsDKd3GJvOkeO0DUog; £0, no edits): 0 faults (Public under Shorts tab, Notices empty, no copyright claim, Not Made for Kids, no age restriction, altered/synthetic disclosure Yes, HD+SD processed, Related=jaAIgi5WuSM, exact title & description match to PACKAGE_MANIFEST.json). Dashboard/Overview typical range: 180-550 (green check, within typical range; no single "N more/less than usual" figure, --typical omitted). Reach (Since published): 394 Shorts feed (96.1%), 9 YouTube search (2.2%), 6 Other YouTube features (1.5%), 1 Channel pages (0.2%) = 410 total; no Shown in feed card (--shown omitted). Engagement: 164 engaged views, 43.2% stayed / 56.8% swiped, 73.7% APV (0:27 AVD), 5 likes, 2 shares. Saved 05_Analytics/owb/launch/HuPpNmB61HE.json (commit c82fb5013a).)
-- J5517 done: First-day check at 6 h: "When Did Halley's Comet Come Back?" (FZTj5Pt8ae4) ("When Did Halley's Comet Come Back?" (FZTj5Pt8ae4) · History of Science · Short · went live Fri 11 Dec 11:30 London
-At 6 h: views 23 · Studio rank 6 of 10 · shown in feed about 49 (from 20 feed views) · stayed to watch 40.9% · average viewed 61.0%
-Usual for this channel: stayed to watch 29.6%, average viewed 72.4%
-
-Verdict: USUAL
-  - 23 views at 6 h; the last 10 checked at the same age had 22 (median).
-  - Studio ranks it 6 of 10 against our latest videos at the same age.
-
-Do now
-  - Nothing to fix.
-
-Read-only Studio check (CDP 9224, UCXp7HkBIl1LgaznXuZHJyRg; £0, no edits): 0 faults (Public under Shorts, Notices empty, no copyright claim, Not Made for Kids, no age restriction, processed matching sibling HOS Shorts, Related=wiyfRnsTfTY, verbatim package description). Overview typical band: About the same as the usual 2-70 (no single usual figure; --typical omitted). Reach: 20 Shorts feed (87.0%), 3 YouTube search (13.0%), no Shown in feed card (--shown omitted). Engagement: 9 engaged views, 40.9% stayed, 61.0% APV (0:11 AVD), 0 likes. Saved 05_Analytics/hos/launch/FZTj5Pt8ae4.json (commit 47af2aad2c).)
