@@ -510001,16 +510001,21 @@
           "at": "2026-12-11T10:25Z",
           "by": "codex",
           "what": "step 5 of 6 done: All 977 serving en-GB captions now exactly match prepared cue times/text. End screen Subscribe + jaAIgi5WuSM at 3429.506–3449.458s ends exactly at new duration. Chapters API-verified. Writing receipt and records."
+        },
+        {
+          "at": "2026-12-11T10:26Z",
+          "by": "codex",
+          "what": "step 6 of 6 done: Completed receipt committed b982b6759a and pushed codex/j5489-trim-receipt; final Studio reload verified T040 Running, Public, 57:30 and exact v04. API/caption/end-screen and JSON/diff checks passed."
         }
       ],
-      "remaining_action": "Commit and publish verified Journey trim records",
+      "remaining_action": "Publish the completed trim receipt and close the job",
       "due": "2026-12-11T18:00:00Z",
       "kind": "studio",
       "plain": "Cuts the confusing first minute off the live Journey film in YouTube's own editor, so viewers start on Earth instead of leaving",
       "progress": {
-        "step": 5,
+        "step": 6,
         "of": 6,
-        "at": "2026-12-11T10:25Z",
+        "at": "2026-12-11T10:26Z",
         "by": "codex",
         "plan": [
           "Read live state",
@@ -510020,7 +510025,7 @@
           "Verify captions and end screen",
           "Record and publish receipt"
         ],
-        "note": "All 977 serving en-GB captions now exactly match prepared cue times/text. End screen Subscribe + jaAIgi5WuSM at 3429.506"
+        "note": "Completed receipt committed b982b6759a and pushed codex/j5489-trim-receipt; final Studio reload verified T040 Running, P"
       }
     },
     {
