@@ -511279,13 +511279,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-11T18:12Z",
-      "eta": "2026-12-11T20:12Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-11T15:00Z",
-      "result": "",
+      "result": "Cut v09 (SHA 1a413d5b2282..., 32,366 frames / 22:28.58, same row boundaries as v08 so v08 sound is stream-copied: audio packets identical, -14.41 LUFS / -1.15 dBTP, 7 chapters). Diagrams 48% -> 21.4% (29 rows, 288.9 s), longest diagram 11.96 s, none adjacent, first 60 s 100% real picture, max upscale 1.99x, 0 repeats under 60 s, polish gate PASS 0/139 fail (7 warns: 6 flat schematics also in v08 + CH 13618 portrait). Beside v08 on NAS 07_Edit/J5504-final-v09/ and iCloud WW2 UAT (SHA checked), R2 watch ww2-014-v09-1a413d5b2282cc05eeea, card WW2:014 v09 due Thu 17 Dec 18:00 London (prev WW2-014). Independent review J5523 queued (gemini; codex and claudecode barred). ww2 PR #463 open for the Chief's merge. Reviewer flags: row 127 C 3717 pre-raid photo over the repair line; Brantzky 1907 drawing rights (PD by expiry); heavy legal reuse. No motion or listening review claimed by the worker.",
       "history": [
         {
           "at": "2026-12-11T15:00Z",
@@ -511491,6 +511491,11 @@
           "at": "2026-12-11T18:26Z",
           "by": "claudecode",
           "what": "step 5 of 5 done: v09 SHA 1a413d5b2282 (32,366 frames, audio = v08), diagrams 21.4%, polish PASS 0/139; NAS J5504-final-v09 + iCloud WW2 UAT + R2 ww2-014-v09-1a413d5b2282cc05eeea; ww2 PR #463 (builder commit 5310052, not 2a1); review J5523 (gemini)"
+        },
+        {
+          "at": "2026-12-11T18:26Z",
+          "by": "claudecode",
+          "what": "done: Cut v09 (SHA 1a413d5b2282..., 32,366 frames / 22:28.58, same row boundaries as v08 so v08 sound is stream-copied: audio packets identical, -14.41 LUFS / -1.15 dBTP, 7 chapters). Diagrams 48% -> 21.4% (29 rows, 288.9 s), longest diagram 11.96 s, none adjacent, first 60 s 100% real picture, max upscale 1.99x, 0 repeats under 60 s, polish gate PASS 0/139 fail (7 warns: 6 flat schematics also in v08 + CH 13618 portrait). Beside v08 on NAS 07_Edit/J5504-final-v09/ and iCloud WW2 UAT (SHA checked), R2 watch ww2-014-v09-1a413d5b2282cc05eeea, card WW2:014 v09 due Thu 17 Dec 18:00 London (prev WW2-014). Independent review J5523 queued (gemini; codex and claudecode barred). ww2 PR #463 open for the Chief's merge. Reviewer flags: row 127 C 3717 pre-raid photo over the repair line; Brantzky 1907 drawing rights (PD by expiry); heavy legal reuse. No motion or listening review claimed by the worker."
         }
       ],
       "remaining_action": "Done: v09 on Ben's watch; independent review J5523 queued",
@@ -511530,7 +511535,8 @@
         "fixed": [
           "Diagrams cut from 48% to 21%; real 1943 photos and Reculver trial-film stills in their place"
         ]
-      }
+      },
+      "done_ref": "ww2 PR #463"
     },
     {
       "id": "J5505",
