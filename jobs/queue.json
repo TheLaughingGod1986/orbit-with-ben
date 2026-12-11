@@ -507137,20 +507137,34 @@
           "at": "2026-12-11T03:12Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T03:12Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Replace the enlarged photo and validate the corrected P-38 cut",
+      "remaining_action": "Creating worktree from PR #449 head b51de681 and inspecting row 88 archive_35 provenance and narration",
       "due": "2026-12-22T12:00:00Z",
       "kind": "assembly",
       "plain": "Replaces one soft photo in the P-38 film and checks the corrected cut",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 6,
         "at": "2026-12-11T03:12Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect PR 449 and row 88",
+          "Source Rule-5 replacement photo",
+          "Build v01c in new NAS folder",
+          "Run full validation suite",
+          "Inspect stills and verify SHA256",
+          "Open evidence PR and report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:019"
+      ]
     }
   ],
   "focus": [
