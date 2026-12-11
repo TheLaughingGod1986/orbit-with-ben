@@ -515519,20 +515519,29 @@
           "at": "2026-12-11T23:31Z",
           "by": "claude",
           "what": "Chief: Ben, in chat: \"D on orbit to\". Final pick: D (natural) on all three channels; no storyteller and no tag step."
+        },
+        {
+          "at": "2026-12-11T23:32Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Add long and legacy voice settings to both voice-tool copies, pick them automatically in vo_take, add tests, open a PR per repo",
+      "remaining_action": "Inspect both voice tools and the final channel selections",
       "due": "2026-12-12T18:00:00Z",
       "kind": "assembly",
       "plain": "Switches new long films on all three channels to the slightly slower narration Ben picked, keeping Shorts and repairs at the old pace",
       "action": "Add long and legacy voice settings to both voice-tool copies, choose them automatically in vo_take, add tests, open a PR per repo",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-11T23:31Z",
+        "of": 4,
+        "at": "2026-12-11T23:32Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect both voice tools",
+          "Implement channel presets and records",
+          "Test and document behavior",
+          "Publish both changes and report"
+        ]
       }
     },
     {
