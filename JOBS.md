@@ -102,10 +102,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5475 | mini | blocked | claudecode | – | 021 script · review · WW2 021: v06 pre-lock text gate (changed-line check + stranger read) | J5472 ruling |
 | J5476 | gemini | blocked | claudecode | – | 021 topic · facts · WW2 021: lane, hook and top-market refresh after bigChannelUntil | J5472 ruling; J5471 |
 | J5477 | any | open (after J5476) | – | – | 021 topic · chief · WW2 021: exact package and script lock decision (after text gate + lane refresh) | J5472 ruling; J5475; J5476 |
-| J5478 | mini | claimed | claudecode | 2026-12-11T08:16Z | review · Verify condition for J5435 |  |
 
 Recently finished:
 
+- J5478 done: Verify condition for J5435 (done)
 - J5474 done: Publish completed J5431 Chief review after privacy review (Chief FIX adopted: privacy-reviewed OWB PR 1879 merged d5d343633b4c6567750ef63ea9e8059154247eba; all six evidence hashes verified. Follow jobs/reviews/J5431/REVIEW.md: static diagrams, raid layout repair, hash-scoped CH 9129 split-panel exception, versioned deletion of unsupported camp clause, final mix and all gates. Resume existing WW2 worktree and PR 439 at 1/4. No film PASS or watch approval; deadline unchanged.)
 - J5473 done: Verify condition for J5296 (done)
 - J5472 done: WW2 021: exact package and script lock decision after thumbnails and fresh evidence (FIX/HOLD: thumbnail B (26-G-2398) selected; package/script not locked (lane RED until 2026-12-17, direct topMarkets missing, v06 text gate open). WW2 #453 merged 1594445, #456 ruling merged 604f4d9, #454 superseded; OWB #1881 ruling record. Follow-ups J5475, J5476 (not before 18 Dec), J5477.)
@@ -115,4 +115,3 @@ Recently finished:
 - J5468 done: Verify condition for J4536 (Verified J4536 still superseded (main BUFFER_POSTS.json meta:2961724417539439 unchanged since 522a29c490; codex/J4536-fb-hold local-only, not on origin, do not publish). Recorded wait --recheck J5468 on J4536 (check_at 2026-12-13T04:30:00Z) and queued Chief closeout job J5469 to stop the 6-hour worker recheck loop and rule on unpatched ww2 SOCIAL_PLAYBOOK.md line 48 hashtag example and ledger disclosure wording.)
 - J5467 done: WW2 021: build and check three archive thumbnail options (after Chief GO in J5466) (done)
 - J5466 done: WW2 021: Chief ruling on pre-lock topic/title feasibility (J5465 review, PR #452) (Qualified GO for failure-angle thumbnail development only. Provisional title: Atlantic Wall: Why the Coast Broke in Hours (43 chars). WW2 PR452 merged 4130f9a; OWB PR1877 merged cd0021a; ruling PR1878. J5467 builds/checks three archive thumbnails, J5471 refreshes direct audience/lane/hook evidence, J5472 decides final lock. No package/script/topic lock; 2,400-mile, credit/date, rights/render and Ben-watch gates unchanged.)
-- J5465 done: WW2 021: pre-lock topic/title feasibility decision and thumbnail-lane routing (PR #452) (Accepted independent review with qualified development GO recorded in merged OWB PR1878 d8b4888. WW2 PR452 and advisory OWB PR1877 merged; eight hashes verified, KEEP files unchanged. Provisional Coast Broke in Hours title, no 5-credit lookup. J5467 builds thumbnails; J5471 fresh direct audience/lane/hook evidence; J5472 final lock/FIX. J5466 resolved. No package/script/topic lock or spend; 2,400-mile and all production holds remain.)
