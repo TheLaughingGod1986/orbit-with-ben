@@ -504528,10 +504528,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2026-12-11T05:50Z",
-      "eta": "2026-12-11T07:50Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-10T23:54Z",
       "result": "",
@@ -504845,6 +504845,11 @@
           "at": "2026-12-11T06:01Z",
           "by": "codex",
           "what": "step 2 of 4 done: Chapter music mixed; independent Gemini passed the new Rule 4 closing line. One 150-character take passed Scribe at 100 percent and lasts 10.72 seconds. Detached ending mix J5431-ending-v07 then final-master checks J5431-final-v08; no final-film PASS yet."
+        },
+        {
+          "at": "2026-12-11T06:02Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Codex out of usage; next in its chain: claudecode"
         }
       ],
       "remaining_action": "Check the finished Dambusters mix and closing link before watch delivery",
@@ -504866,7 +504871,15 @@
           "Prepare watch handoff"
         ],
         "note": "Chapter music mixed; independent Gemini passed the new Rule 4 closing line. One 150-character take passed Scribe at 100 "
-      }
+      },
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "claimed",
+        "by": "codex"
+      },
+      "open_claim": true
     },
     {
       "id": "J5432",
