@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537, J5503.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537, J5503, J5504.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -102,6 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5486 | mini | blocked | claudecode | – | for claudecode · assembly · J5485: harden merge helper and refresh affected writer receipts | J5485 |
 | J5490 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5503 | mini | claimed | gemini | 2026-12-11T16:59Z | studio · Board: put a fresh one-time phone link in Ben's iCloud so his review buttons work (iPhone) |  |
+| J5504 | mini | open | – | – | 014 edit · assembly · FOH 014 Dambusters v09: cut the diagrams (Ben's watch note) and use real 1943 picture |  |
 
 Recently finished:
 

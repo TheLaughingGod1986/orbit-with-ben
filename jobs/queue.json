@@ -1,5 +1,5 @@
 {
-  "next_id": 5504,
+  "next_id": 5505,
   "jobs": [
     {
       "id": "J0001",
@@ -505049,6 +505049,11 @@
           "at": "2026-12-11T06:11Z",
           "by": "gemini",
           "what": "done: Cut v08 (SHA f1debf6d272b..., 32,366 frames / 22:28.58, 139 shots, 51.84% archive, -14.41 LUFS / -1.15 dBTP, 7 chapters, polish_gate PASS 0/139 fail, 11 warned frames visually inspected) verified on NAS 07_Edit/J5431-final-v08/ and staged for Ben's watch: iCloud WW2 UAT SHA OK, R2 watch ww2-014-v08-adcff777b4e069155db8 (HTTP 200), card WW2:014 v08 due Thu 17 Dec 18:00 London for Sat 19 Dec 17:00 air (else Sat 2 Jan). ww2 PR #439 (a523443, CI green) is open for Chief quality pass and merge; no listening/motion perception claimed by worker."
+        },
+        {
+          "at": "2026-12-11T15:00Z",
+          "by": "claude",
+          "what": "Ben's watch note relayed by the Chief (claude), 11 Dec ~15:10 London, in chat: \"Dan Bustard seems to have quite a lot of diagrams.\" Changes requested on v08; fix queued."
         }
       ],
       "remaining_action": "Done: staged for Ben's watch and Chief PR #439 review",
@@ -511106,6 +511111,37 @@
           "Queue 24h cleanup check and park/block J5503"
         ]
       }
+    },
+    {
+      "id": "J5504",
+      "title": "FOH 014 Dambusters v09: cut the diagrams (Ben's watch note) and use real 1943 picture",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "**Ben's watch note on Dambusters v08 (11 Dec ~15:10 London, in chat with Claude; his phone isn't linked to the board yet, so the Chief relays it word for word):** \"Dan Bustard seems to have quite a lot of diagrams.\" He is still watching, and any further notes will be added to this job.\n\n**He is right; the numbers from TIMELINE_J5431_v08.json:**\n- 65 of 139 rows are diagrams: 650 s of 22.5 min, **48%**;\n- 5:00-10:00 is **67%** diagrams;\n- the longest unbroken diagram stretch is **76 s from 6:33**;\n- the first 2 minutes are 33% diagrams.\n\nThe breakout-channel study (orbit-with-ben 05_Analytics/BREAKOUT_CHANNELS_2026-12-10.md, WHY_NO_TAKEOFF_2026-12.md) found winners lean on real picture: faces, real places and machines.\n\n**v09 targets (no VO change; narration p38-style PASS stays):**\n1. **Diagrams 25% of runtime or less.** Keep only those that explain something the archive can't show: backspin, the spotlight altimeter, the bomb sight, the run-in geometry. That is about 6-10 diagrams.\n2. **No diagram longer than 12 s, and never two in a row.** Real picture goes between them.\n3. **First 60 s: real picture only**, with at most one diagram.\n4. **Fill the freed time with real material:**\n   - the 36 official UK public-domain photos already in 03_Picture/ARCHIVE_PROVENANCE.md v02;\n   - real moving footage. Search first for the 1943 Upkeep trial films at Reculver, Lancaster type 464 Provisioning footage, aircrew and Gibson film, and Mohne/Eder breach reconnaissance film and photos (IWM/official, Crown copyright expired). Follow AGENTS.md \"Missing footage fallback\": 20 minutes, 3 candidates in depth, record terms and provenance. Never use the 1955 feature film.\n   - Faces where the narration names people: Wallis, Gibson, crews.\n5. **Keep all other gates:** rule 1 holds and repeat limits, the upscale limit of 2.35x, polish/picture checks, loudness and the claims already passed.\n6. **Write v09 beside v08 and never overwrite it.** Report the new diagram share, the longest run and the first-60 s share in the build report. Then queue an independent non-producer review (not codex, which built v08), and send the cut back to Ben's watch with `jobs.py awaits --prev <J5431 card> --fixed \"Diagrams cut from 48% to N%; real 1943 footage and photos in their place\"`.\n\n**Deadline:** Ben's watch by Thu 17 Dec 18:00 for the Sat 19 Dec 17:00 slot. Otherwise Sat 2 Jan. Long renders run detached, with a .done file.",
+      "ref": "",
+      "film": "014",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-11T15:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T15:00Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Search real 1943 footage, replace most diagrams, rebuild v09, check, send back to Ben's watch",
+      "due": "2026-12-16T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Re-edits the Dambusters film to swap most of its diagrams for real 1943 footage and photos, as Ben asked",
+      "urgent": 5
     }
   ],
   "focus": [
