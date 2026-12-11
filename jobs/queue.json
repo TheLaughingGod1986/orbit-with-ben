@@ -514937,20 +514937,32 @@
           "at": "2026-12-11T20:45Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T20:45Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Correct the two captions and deliver a checked cut for independent acceptance",
+      "remaining_action": "Checking the Dambusters source cut and latest feedback",
       "due": "2026-12-15T12:00:00Z",
       "kind": "assembly",
       "plain": "Corrects two Dambusters captions so an ordinary bomb load cannot be mistaken for the bouncing bomb",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-11T20:45Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check inputs and feedback",
+          "Correct captions and render",
+          "Validate and deliver",
+          "Hand off independent review"
+        ]
+      },
+      "taskKeys": [
+        "WW2:014"
+      ]
     }
   ],
   "focus": [
