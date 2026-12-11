@@ -53,3 +53,22 @@ After that, any GitHub-generated merge uses his `…@users.noreply.github.com` a
 
 ## Gates unchanged
 J5305 and J3532 stay held, as do J4643, J5202 and J5296. PR180 stays OPEN, PR1024 is untouched, and the NAS was not touched. No spend and no media or YouTube work.
+
+## 5. J5486 follow-up (Chief FIX REQUIRED on PR1884, 11 Dec)
+**safe_merge.py hardened** (now needs `--expect-repo OWNER/NAME`):
+- Every `gh` query uses `-R OWNER/NAME`. That repo must equal the raw `remote.<name>.url`, and GitHub's answer must carry the same URL and number. A wrong cwd or repository stops before any query.
+- It refuses forks, foreign-owner heads and the protected threads (OWB #99, HOS #694).
+- `--base-sha/--head-sha` with `--push` is refused. Offline replay never runs a push, not even a dry run.
+- Checks: it refuses empty, pending, failed or missing `--expect-check` results, and it refuses when no expected check is named. `--chief-exception '<ref>'` is the only override, and it is recorded in the receipt.
+- Just before the push it re-reads the PR head/state and `ls-remote` main. Any change stops it.
+- A rejected push exits 3 with verdict STOP. After a push, remote main must equal the new merge (rc 4 if not).
+- Identity gate: every commit in base..merge must have a role (`acct-…@example.invalid`) or GitHub noreply author and committer. Diff gate: lines added in base..merge are scanned with the email-ratchet domain set. Raw objects are scanned too.
+- `test_safe_merge.py`: **25 fully offline tests pass**. A local bare repo stands in for GitHub via `insteadOf`, and gh is a fake. Covered: wrong repo/cwd, foreign answer, fork, owner, thread, empty/pending/failed/missing checks, Chief exception, changed head, main moved, offline --push, rejected push, verified push, personal/unapproved/noreply identities, personal address in diff. Email ratchet OK.
+
+**Writers** (receipt `jobs/reviews/J5486/RECEIPT.json`):
+- Remote: main is still e6eb2811. 873 heads and tags. Main is still the only ref that contains it, and nothing descends from it since 08:17Z. The exact lease is still valid.
+- Mini: 10 HOS git dirs scanned. The shared checkout's local main = e6eb2811 with no local commits, 0 stashes and 245 untracked files (kept). The board worktree is detached at e6eb2811. The other worktrees are clean. Two private scan repos hold the object (never push from them). The proposed refresh is in the receipt: a compare-and-swap update-ref, with the same tree, so the files are untouched.
+- MacBook slots 1 and 2: **pending** in delegated read-only job J5487. Cloud acknowledgement: **pending**, and it needs the Chief (the Mini worker has no channel to cloud sessions).
+- Guard: a refuse-e6eb2811-and-descendants block is installed in the Mini shared HOS pre-push hook. It stays **inactive** until `.git/J5486-guard-active` is created at the repair window. Tested (`guard_test.txt`): when active it refuses e6eb2811 and its children, and allows 8a4e8bb3, its children and 170afffd. MacBook hooks are not installed yet; that is part of the J5487 follow-up or the repair window.
+
+Still not done: no force push, no ref repair, no hold released, PR1884 unmerged, NAS untouched.

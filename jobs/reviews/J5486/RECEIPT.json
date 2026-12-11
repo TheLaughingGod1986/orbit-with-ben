@@ -1,0 +1,131 @@
+{
+ "job": "J5486",
+ "worker": "claudecode",
+ "scanned_utc": "2026-12-11T08:37Z",
+ "remote_inventory": {
+  "live_heads_and_tags": 873,
+  "remote_main": "e6eb281188315056d2652a3024e61239afb50233",
+  "refs_containing_e6eb2811": [
+   "refs/heads/main"
+  ],
+  "new_descendants_since_0817Z": 0,
+  "exact_lease_still_valid": "refs/heads/main:e6eb281188315056d2652a3024e61239afb50233"
+ },
+ "mini_writers": {
+  "hos_git_dirs_found": 10,
+  "dirs": [
+   {
+    "path": "~/YouTube/History Of Science",
+    "has_object": true,
+    "local_refs_containing": [
+     "refs/heads/main"
+    ],
+    "remote_refs_containing": 2,
+    "head": "e6eb2811"
+   },
+   {
+    "path": "~/_desk/J3532/J5311/mini-old-git",
+    "has_object": false,
+    "local_refs_containing": [],
+    "remote_refs_containing": 0,
+    "head": "170afffd"
+   },
+   {
+    "path": "~/_desk/J5485/hos-repair.git",
+    "has_object": true,
+    "local_refs_containing": [
+     "refs/heads/main",
+     "refs/inv/heads/main",
+     "refs/live/heads/main",
+     "refs/private/J5485-old-merge"
+    ],
+    "remote_refs_containing": 0,
+    "head": "e6eb2811"
+   },
+   {
+    "path": "/Volumes/MiniWork/scratch/j3532-carry997-wt",
+    "has_object": false,
+    "local_refs_containing": [],
+    "remote_refs_containing": 0,
+    "head": "17e22117"
+   },
+   {
+    "path": "/Volumes/MiniWork/scratch/j3532-verify-20261210",
+    "has_object": false,
+    "local_refs_containing": [],
+    "remote_refs_containing": 0,
+    "head": "170afffd"
+   },
+   {
+    "path": "/Volumes/MiniWork/scratch/j3532-verify2-20261210",
+    "has_object": false,
+    "local_refs_containing": [],
+    "remote_refs_containing": 0,
+    "head": "170afffd"
+   },
+   {
+    "path": "/Volumes/MiniWork/scratch/j5305-chief-scan.git",
+    "has_object": false,
+    "local_refs_containing": [],
+    "remote_refs_containing": 0,
+    "head": "170afffd"
+   },
+   {
+    "path": "/Volumes/MiniWork/scratch/j5305-hos-fresh",
+    "has_object": false,
+    "local_refs_containing": [],
+    "remote_refs_containing": 0,
+    "head": "170afffd"
+   },
+   {
+    "path": "/Volumes/MiniWork/scratch/j5305-worker-scan.git",
+    "has_object": true,
+    "local_refs_containing": [],
+    "remote_refs_containing": 0,
+    "head": "170afffd"
+   },
+   {
+    "path": "/private/tmp/j5305-chief-11dec-scan.git",
+    "has_object": true,
+    "local_refs_containing": [
+     "refs/heads/main"
+    ],
+    "remote_refs_containing": 0,
+    "head": "e6eb2811"
+   }
+  ],
+  "shared_checkout": {
+   "local_main": "e6eb2811",
+   "untracked": 245,
+   "tracked_changes": 0,
+   "stashes": 0,
+   "local_branches_containing": [
+    "main"
+   ],
+   "safe_refresh_after_repair": "git fetch origin; then git update-ref refs/heads/main 8a4e8bb31c3e5e01b0ec16f957c88ce531ff28af e6eb281188315056d2652a3024e61239afb50233 (compare-and-swap; same tree 1e4bbd48 so index and working files are unchanged; valid only while main has no local commits, true today; untracked files untouched)"
+  },
+  "worktrees": {
+   "chief_review": "clean (dc816f5c)",
+   "board_wt": "detached at e6eb2811: re-checkout --detach origin/main after repair",
+   "evidence_wt": "clean (2084f932)"
+  },
+  "private_scan_dirs": "hos-repair.git, /private/tmp/j5305-chief-11dec-scan.git hold e6eb2811 privately; never push from them except the authorised lease"
+ },
+ "macbook_slots": "PENDING: delegated read-only receipt job J5487 (needs macbook, both slots)",
+ "cloud": "PENDING: cloud sessions use fresh clones; acknowledgement to be requested by Chief (no cloud channel from the Mini worker)",
+ "guard": {
+  "installed": "Mini shared HOS .git/hooks/pre-push (backup kept privately), INACTIVE until flag file .git/J5486-guard-active is created at the repair window",
+  "test": "guard_test.txt: refuses e6eb2811 and descendants when active; allows 8a4e8bb3, its children and 170afffd; inactive = no effect"
+ },
+ "safe_merge": {
+  "tests": "test_safe_merge.py 25/25 offline OK",
+  "email_ratchet": "OK"
+ },
+ "not_done": [
+  "no force push",
+  "no ref repair",
+  "no hold released",
+  "PR1884 not merged",
+  "NAS untouched"
+ ]
+}
