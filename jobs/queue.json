@@ -507913,19 +507913,34 @@
           "at": "2026-12-11T05:02Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T05:03Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done: Claimed J5467; read J5465/J5466 Chief ruling, WW2 RULES.md, PACKAGING.md, TOPIC.md, status.json, and 014/018 build patterns."
         }
       ],
-      "remaining_action": "Build three archive thumbnails and check rights, insignia and phone size",
+      "remaining_action": "Downloading three archive photos and verifying official NARA/NHHC/Commons catalogue rights",
       "kind": "thumb",
       "plain": "Make and check three photo thumbnail options for the Atlantic Wall film once the Chief says go",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-11T05:02Z",
+        "of": 6,
+        "at": "2026-12-11T05:03Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Download & verify NARA/Commons records",
+          "Visually inspect full-res sources",
+          "Build 3 close-crop thumbnails + 168px renders",
+          "Visual, luma, badge & ad-safety inspection",
+          "Reconcile ruling in status/PACKAGING/TOPIC",
+          "Run pr_checks, push PR & report"
+        ],
+        "note": "Claimed J5467; read J5465/J5466 Chief ruling, WW2 RULES.md, PACKAGING.md, TOPIC.md, status.json, and 014/018 build patte"
+      },
+      "taskKeys": [
+        "WW2:021"
+      ]
     },
     {
       "id": "J5468",
