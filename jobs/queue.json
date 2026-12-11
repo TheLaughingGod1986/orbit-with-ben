@@ -475564,17 +475564,22 @@
           "at": "2026-12-11T19:34Z",
           "by": "codex",
           "what": "step 0 of 4 done: Live title and description match the 7 December receipt; all three test watch-time shares are dashes. Approved thumbnail SHA-256 matches exactly."
+        },
+        {
+          "at": "2026-12-11T19:35Z",
+          "by": "codex",
+          "what": "step 1 of 4 done: Verified FOH channel ID; lifetime Studio baseline 46 impressions, 2.2% CTR, 1 view (funnel separately shows 45). No hand edits; description hash matches prior receipt."
         }
       ],
-      "remaining_action": "Reading lifetime impressions before applying the approved reset",
+      "remaining_action": "Ending the shareless test and setting the approved title, cover and description opening",
       "due": "2026-12-12T18:00:00Z",
       "kind": "studio",
       "plain": "Gives the torpedoes film a new title, the stronger '12 HITS' thumbnail and a new description opening, so YouTube shows it to more people",
       "action": "Read the live state, end the stalled thumbnail test, set the new thumbnail, title and description opening, and read it all back",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-11T19:34Z",
+        "at": "2026-12-11T19:35Z",
         "by": "codex",
         "plan": [
           "Read live listing and baseline",
@@ -475582,7 +475587,7 @@
           "Verify Studio and API",
           "Record and publish receipt"
         ],
-        "note": "Live title and description match the 7 December receipt; all three test watch-time shares are dashes. Approved thumbnail"
+        "note": "Verified FOH channel ID; lifetime Studio baseline 46 impressions, 2.2% CTR, 1 view (funnel separately shows 45). No hand"
       },
       "taskKeys": [
         "WW2:004"
