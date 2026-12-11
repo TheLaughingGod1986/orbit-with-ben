@@ -512146,13 +512146,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-11T17:12Z",
-      "eta": "2026-12-11T19:12Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-11T17:08Z",
-      "result": "",
+      "result": "parked for Chief: WW2 014 Dambusters v08 is NOT approved (Chief ruling #7628111495, 17:03Z, and commit 17484105b1 holding WW2:014 in changes after Ben's mistaken 16:54Z OK; J5504 v09 is in progress). Do not package, upload or schedule v08. Note: approved_deliver.py:load_delivery_videos() does not pass overrides from 05_Analytics/kanban/video_overrides.json to video_tracker.build_videos(), which caused J5515 to be auto-created at 17:08Z despite 17484105b1. Recommend Chief cancel J5515 and fix load_delivery_videos() to load video_overrides.json so it is not re-created.",
       "history": [
         {
           "at": "2026-12-11T17:08Z",
@@ -512178,6 +512178,11 @@
           "at": "2026-12-11T17:16Z",
           "by": "gemini",
           "what": "step 1 of 3 done: Stopped before packaging or upload: Chief ruling #7628111495 and commit 17484105b1 state Ben's 16:54Z OK on WW2:014 v08 was a mistake; v08 is NOT approved and J5504 (v09) is active."
+        },
+        {
+          "at": "2026-12-11T17:16Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: WW2 014 Dambusters v08 is NOT approved (Chief ruling #7628111495, 17:03Z, and commit 17484105b1 holding WW2:014 in changes after Ben's mistaken 16:54Z OK; J5504 v09 is in progress). Do not package, upload or schedule v08. Note: approved_deliver.py:load_delivery_videos() does not pass overrides from 05_Analytics/kanban/video_overrides.json to video_tracker.build_videos(), which caused J5515 to be auto-created at 17:08Z despite 17484105b1. Recommend Chief cancel J5515 and fix load_delivery_videos() to load video_overrides.json so it is not re-created."
         }
       ],
       "remaining_action": "Parked for Chief: cancel J5515 (WW2:014 v08 unapproved per #7628111495) and pass overrides in approved_deliver.py",
