@@ -514540,9 +514540,14 @@
           "at": "2026-12-11T20:06Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T20:06Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: Claimed; reading PR 467 head and ledger commit"
         }
       ],
-      "remaining_action": "Repair inconsistent packaging records, publish the ledger and return both PRs for Chief merge",
+      "remaining_action": "Correct PR 467 description/thumbnail/status records",
       "due": "2026-12-12T12:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -514550,12 +514555,21 @@
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-11T20:06Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Fix PR 467 records",
+          "Publish OWB ledger PR",
+          "Breakout test 7 + J5075 wording",
+          "Preserve screenshots",
+          "Validate and park for Chief"
+        ],
+        "note": "Claimed; reading PR 467 head and ledger commit"
+      },
+      "taskKeys": [
+        "WW2:004"
+      ]
     }
   ],
   "focus": [
