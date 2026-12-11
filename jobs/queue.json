@@ -509483,17 +509483,22 @@
           "at": "2026-12-11T08:17Z",
           "by": "claudecode",
           "what": "step 2 of 4 done: Rebuilt merge privately: e6eb2811 -> 8a4e8bb3, tree/parents/message identical, 0 personal matches, fsck clean. Live refs 873: only main descends from e6eb2811; Mini shared checkout has it only in origin/main remote-tracking refs; fresh clone lacks it"
+        },
+        {
+          "at": "2026-12-11T08:19Z",
+          "by": "claudecode",
+          "what": "step 4 of 4 done: Prevention tested offline (safe_merge.py replay tree = GitHub tree, 0 matches; personal identity refused; non-FF dry push rejected). Receipt + plan in OWB PR #1884"
         }
       ],
-      "remaining_action": "Prevention method for GitHub merge identity, then receipt",
+      "remaining_action": "Chief: authorise repair window and rule on PR #1884",
       "due": "2026-12-11T10:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Prepare a fix for personal details added by the GitHub merge",
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-11T08:17Z",
+        "at": "2026-12-11T08:19Z",
         "by": "claudecode",
         "plan": [
           "Rebuild merge privately",
@@ -509501,7 +509506,7 @@
           "Prevention method + test",
           "Receipt and park for Chief"
         ],
-        "note": "Rebuilt merge privately: e6eb2811 -> 8a4e8bb3, tree/parents/message identical, 0 personal matches, fsck clean. Live refs"
+        "note": "Prevention tested offline (safe_merge.py replay tree = GitHub tree, 0 matches; personal identity refused; non-FF dry pus"
       },
       "taskKeys": [
         "HOS:011"
