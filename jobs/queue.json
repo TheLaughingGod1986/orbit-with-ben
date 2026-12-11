@@ -494106,9 +494106,14 @@
           "at": "2026-12-11T10:16Z",
           "by": "relay",
           "what": "condition verification queued: J5495"
+        },
+        {
+          "at": "2026-12-11T10:21Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-11T16:25:00Z"
         }
       ],
-      "remaining_action": "Wait for J5486 fixes and a verified Chief-authorized repair before releasing writers",
+      "remaining_action": "Wait for elected Chief review of J5486 (OWB PRs #1884/#1887), cloud HOS writer receipt, bounded repair ruling, and verified HOS main repair before releasing writers",
       "due": "2026-12-10T10:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -494132,10 +494137,12 @@
         "note": "HOS PR #1026 open (2084f932, new root): EVIDENCE.md/json + SUPPORT_REQUEST.md (NOT SENT). Worker re-scan 07:47Z: 872 ref"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "J5485 Chief review FIX REQUIRED recorded: rebuilt object verified, but safe merge method and writer refresh plan not accepted. Immediate follow-up J5486 must complete prevention regression tests and current Mini/both MacBook/cloud receipts, then elected Chief must record a bounded repair ruling and verify repair. No force push authorized. J3532/J4643/J5202/J5296 remain held; support draft unsent.",
-        "check_at": "2026-12-11T11:16:20+00:00",
-        "recheck_task": "J5495"
+        "type": "input",
+        "condition": "UNMET at 2026-12-11T10:21Z (recheck J5495): J5486 remains blocked awaiting Chief review (OWB PR #1884 head 82389df2 with hardened safe_merge.py, 25 offline tests, Mini receipt/inactive guard is OPEN/unmerged; J5487 MacBook slot 1+2 receipts in OWB PR #1887 head 54f74bb5 are OPEN/unmerged; OWB PR #1885 Chief review of J5485 OPEN); no cloud HOS writer clone-discard receipt recorded yet (Claude comment #7616447754 acknowledged local-merge policy only; Claude out until 12:50Z); J5485 stays blocked (recheck 16:20Z via J5496); no elected-Chief bounded repair ruling recorded; HOS origin/main remains e6eb281188315056d2652a3024e61239afb50233 (no force push authorized or run). J3532/J4643/J5202/J5296 remain held; HOS PR #180 OPEN, PR #1024 untouched, support draft unsent.",
+        "check_at": "2026-12-11T16:25:00Z",
+        "last_recheck": "J5495",
+        "checked_at": "2026-12-11T10:21:05+00:00",
+        "checked_by": "gemini"
       }
     },
     {
