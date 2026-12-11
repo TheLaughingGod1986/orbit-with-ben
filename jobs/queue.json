@@ -515971,9 +515971,14 @@
           "at": "2026-12-11T23:51Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-11T23:56Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Data API 23:52Z: 87 videos, 54 public = videoCount, 3 scheduled; diffs vs J5223 = uAomPaOBrM8 (099) and Short FZTj5Pt8ae4 went public; studio lock held by a hung 4h gemini 9222 script, reading 9460 in own temp tab"
         }
       ],
-      "remaining_action": "Reading HOS live listings via Data API",
+      "remaining_action": "Reading Studio end screens and Related for 22 videos",
       "kind": "listing",
       "backlog": "hos-live-listing-fixes",
       "rerouted_from": {
@@ -515985,17 +515990,21 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-11T23:51Z",
+        "at": "2026-12-11T23:56Z",
         "by": "claudecode",
         "plan": [
           "Data API read + diff",
           "Studio read (end screens, Related)",
           "channel:audit + fix list",
           "Report and close"
-        ]
-      }
+        ],
+        "note": "Data API 23:52Z: 87 videos, 54 public = videoCount, 3 scheduled; diffs vs J5223 = uAomPaOBrM8 (099) and Short FZTj5Pt8ae"
+      },
+      "taskKeys": [
+        "HOS:099"
+      ]
     }
   ],
   "focus": [
