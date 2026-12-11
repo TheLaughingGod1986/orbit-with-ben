@@ -507157,16 +507157,21 @@
           "at": "2026-12-11T03:13Z",
           "by": "gemini",
           "what": "step 1 of 6 done: Created worktree from PR #449 head b51de681; confirmed row 88 (archive_35, frames 17992-18172, 719.68-726.88s) is sole use of 800x570 File:475fg-p-38-1.jpg under 'Here, the second engine was everything / round-trip ticket'"
+        },
+        {
+          "at": "2026-12-11T03:17Z",
+          "by": "gemini",
+          "what": "step 2 of 6 done: Verified no higher-res federal original of 475fg-p-38-1.jpg exists on NARA/Commons; selected NARA NAID 74237473 (127-GR-8-72001, Official USMC photo, Unrestricted US Federal PD; clean 5701x4610 Commons mirror verified against NARA front/back scans) as archive_65, caption 'USAAF P-38 Lightning, Guadalcanal, 1943', 0.3368x scale (no upscaling)"
         }
       ],
-      "remaining_action": "Searching for higher-res original of 475th FG P-38 photo or Rule-5-cleared Pacific P-38 replacement",
+      "remaining_action": "Rendering row 88 replacement plate, proving concat compatibility, and building v01c master in new NAS folder",
       "due": "2026-12-22T12:00:00Z",
       "kind": "assembly",
       "plain": "Replaces one soft photo in the P-38 film and checks the corrected cut",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 6,
-        "at": "2026-12-11T03:13Z",
+        "at": "2026-12-11T03:17Z",
         "by": "gemini",
         "plan": [
           "Inspect PR 449 and row 88",
@@ -507176,7 +507181,7 @@
           "Inspect stills and verify SHA256",
           "Open evidence PR and report"
         ],
-        "note": "Created worktree from PR #449 head b51de681; confirmed row 88 (archive_35, frames 17992-18172, 719.68-726.88s) is sole u"
+        "note": "Verified no higher-res federal original of 475fg-p-38-1.jpg exists on NARA/Commons; selected NARA NAID 74237473 (127-GR-"
       },
       "taskKeys": [
         "WW2:019"
