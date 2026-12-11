@@ -87,8 +87,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5301 | mini | open (after J4944) | – | – | 034 edit · assembly · J4944 follow-up: reconcile authorized Short duration with terminal-loop validation |  |
 | J5302 | mini | open (after J5301) | – | – | 034 edit · assembly · J4944 FIX: repair replacement Pluto Short loop and teaching timing |  |
 | J5305 | mini | blocked | claudecode | – | for claudecode · assembly · J3532 continuation: refresh and isolate HOS writers, publish rewrite receipts | J3532 |
-| J5334 | mini | blocked | gemini | – | 022 script · review · WW2 022 Yamato: independent v04 recheck and lock recommendation |  |
-| J5360 | any | blocked | codex | – | 021 script · for codex · review · WW2 021 Atlantic Wall: fresh v04 stranger read | J5354; WW2 PR #420 (1e5b589) |
 | J5380 | mini | blocked | claudecode | – | review · Field Order History: did Mosquito and Stuka kickstart growth? If not, strategy review for Ben |  |
 | J5435 | mini | blocked | macbook-2 | – | 011 upload · listing · HOS 011 Anesthesia: human-story test title and description line 1 |  |
 | J5436 | cloud | blocked | – | – | review · Breakout tests: read the results and report to Ben |  |
@@ -109,6 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5535 | mini | open | – | – | 014 edit · assembly · FOH 014 Dambusters: v10 stills-only patch from the v09 review (two mismatched rows, rights calls, provenance) |  |
 | J5536 | mini | open | – | – | 010 upload · studio · FOH 010 Hobart's Funnies (vmGsNriZV4g): Studio finish once processing is done: Altered content check, end screen and Next card |  |
 | J5537 | mini | claimed | claudecode | 2026-12-11T21:46Z | review · Verify condition for J5334 |  |
+| J5538 | any | open | – | – | 022 script · script · WW2 022 Yamato: script v05 with the bounded J5334 fixes and the 'Yamato battleship' searched name |  |
 
 Recently finished:
 

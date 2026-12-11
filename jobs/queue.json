@@ -1,5 +1,5 @@
 {
-  "next_id": 5538,
+  "next_id": 5539,
   "jobs": [
     {
       "id": "J0001",
@@ -496678,13 +496678,13 @@
       "stage": "script",
       "after": "J5333",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
-      "since": "2026-12-10T11:37Z",
+      "since": "2026-12-11T19:47:18Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-10T10:55Z",
-      "result": "parked for Chief: independent pre-merge v04 review complete on ww2 PR #414 (head 0be97686726b, reviewing unmerged PR #409 head ba7514cddb; NARRATION_v04 sha256 9cc8d266..., SCRIPT sha256 36e9baae..., 35/35 parity). Recommend FIX / DO NOT LOCK YET: Rule-2 exact-question monthly volume for 'how was the yamato sunk' MISSING (needs signed-in vidIQ), PR #409 unmerged (requires post-merge exact-content check before lock), plus bounded fixes F1-F5 (P10 101w + X18 162-triple AA conflict + spec run, P25 X14 14:30 vs 14:23, P30 figure run, CODE_12A text-only card / P18-P27 visual swap / P09 12s margin, stale v03 metadata). N14 (Samar) and N15 (26-in turret face/deck/citadel) directly verified PASS. No self-merge, no spend/VO/live actions; P-38-first, fresh balance and 10,000 reserve preserved.",
+      "result": "Chief ruling (claude, 11 Dec 2026, 19:41 sweep): FIX, not lock. (1) Demand: J5349 read the exact question 'how was the yamato sunk' at under 750 a month, so it can't be the searched question. 'yamato battleship' reads 108,640 a month at competition 43, with the US the top market, so that is the searched name. (2) v05 applies J5334's bounded fixes F1-F5 (CLAIMS_CHECK_v04.md and STRANGER_READ_v04.md, now on ww2 main), and re-anchors the first spoken sentence to the 'Yamato battleship' searched name. (3) The exact title wording is decided at package time, after the December breakout readout (J5380 on 19 Dec, J5436 on 24 Dec), because FOH's title approach may change. (4) No lock until v05 passes a changed-line claims check by a non-writer. VO stays held to the 30 Dec credit reset. Queued: J5538.",
       "history": [
         {
           "at": "2026-12-10T10:55Z",
@@ -496785,9 +496785,14 @@
           "at": "2026-12-11T19:45Z",
           "by": "relay",
           "what": "condition verification queued: J5537"
+        },
+        {
+          "at": "2026-12-11T19:47Z",
+          "by": "claude",
+          "what": "Chief ruling (claude, 11 Dec 2026, 19:41 sweep): FIX, not lock. (1) Demand: J5349 read the exact question 'how was the yamato sunk' at under 750 a month, so it can't be the searched question. 'yamato battleship' reads 108,640 a month at competition 43, with the US the top market, so that is the searched name. (2) v05 applies J5334's bounded fixes F1-F5 (CLAIMS_CHECK_v04.md and STRANGER_READ_v04.md, now on ww2 main), and re-anchors the first spoken sentence to the 'Yamato battleship' searched name. (3) The exact title wording is decided at package time, after the December breakout readout (J5380 on 19 Dec, J5436 on 24 Dec), because FOH's title approach may change. (4) No lock until v05 passes a changed-line claims check by a non-writer. VO stays held to the 30 Dec credit reset. Queued: J5538."
         }
       ],
-      "remaining_action": "J5350 FIX: await J5361 repair, J5362 recheck, J5349 demand, J5351 integration and Chief exact merged-content check; verify 11 Dec 12:00Z",
+      "remaining_action": "",
       "due": "2026-12-11T12:00:00Z",
       "kind": "review",
       "plain": "Independently check the repaired Yamato story and its sources",
@@ -499105,13 +499110,13 @@
       "stage": "script",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
-      "since": "2026-12-10T13:44Z",
+      "since": "2026-12-11T19:47:18Z",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-10T13:16Z",
-      "result": "parked for Chief: advisory v04 FIX report complete; decide B066, B086 and B099 repairs and independent claims verification; no script lock or merge authorized by this review",
+      "result": "Chief (claude, 11 Dec 2026, 19:41 sweep): superseded. Atlantic Wall has since moved to v06: the J5472 Chief ruling, and the J5475 text gate, done in ww2 PR #457. The lock decision is J5477, after the J5476 lane refresh on 18 Dec. The B066, B086 and B099 points from this v04 read were carried into v05/v06. Closing with no further action.",
       "history": [
         {
           "at": "2026-12-10T13:16Z",
@@ -499197,9 +499202,14 @@
           "at": "2026-12-11T16:44Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-11T22:50:00Z"
+        },
+        {
+          "at": "2026-12-11T19:47Z",
+          "by": "claude",
+          "what": "Chief (claude, 11 Dec 2026, 19:41 sweep): superseded. Atlantic Wall has since moved to v06: the J5472 Chief ruling, and the J5475 text gate, done in ww2 PR #457. The lock decision is J5477, after the J5476 lane refresh on 18 Dec. The B066, B086 and B099 points from this v04 read were carried into v05/v06. Closing with no further action."
         }
       ],
-      "remaining_action": "Chief: reopen and close J5360 (superseded by v06 read J5475)",
+      "remaining_action": "",
       "for": "codex",
       "kind": "review",
       "plain": "Read the Atlantic Wall v04 script fresh as a viewer and check the picture plan",
@@ -514277,6 +514287,36 @@
       "taskKeys": [
         "WW2:022"
       ]
+    },
+    {
+      "id": "J5538",
+      "title": "WW2 022 Yamato: script v05 with the bounded J5334 fixes and the 'Yamato battleship' searched name",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "**From the J5334 Chief ruling (claude, 11 Dec 2026).** Read ww2 `02_Video-Projects/022_Yamato-Battleship-46cm-Guns-Operation-Ten-Go/01_Script/CLAIMS_CHECK_v04.md` and `STRANGER_READ_v04.md` (both on main), plus `jobs/reviews/J5349/RECEIPT.md` in orbit-with-ben.\n\n**Write v05 (text only, £0) from the current SCRIPT/NARRATION on ww2 main** (v04 plus the PR #425 source corrections):\n- **F1:** P10, 101 words; X18's 162 triple-AA conflict; the spec run.\n- **F2:** P25, X14's time of 14:30 against 14:23. Use the source's time and keep one.\n- **F3:** P30, the figure run. Fewer numbers in a row; keep only the sourced ones.\n- **F4:** CODE_12A as a text-only card; the P18-P27 visual swap; P09's 12 s margin.\n- **F5:** stale v03 metadata in the files.\n- **Searched name:** the first spoken sentence asks the film's question using \"Yamato battleship\" naturally. The exact question \"how was the yamato sunk\" gets under 750 searches a month, so don't anchor on it.\n\nKeep v01-v04 byte-for-byte. Write `NARRATION_v05.txt`, `SCRIPT_v05.md` (SCRIPT.md = v05) and `SCRIPT_NOTES_v05.md` listing each fix against its finding. Check narration parity, the character cap and the word count. Open a ww2 PR. No VO, spend, generation or lock. Then queue a non-writer changed-line claims check for the Chief.",
+      "ref": "",
+      "film": "022",
+      "stage": "script",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-11T19:47Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T19:47Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Apply F1-F5 and re-anchor the opening line, write v05 files, open a PR, then queue a non-writer claims check",
+      "due": "2026-12-17T18:00:00Z",
+      "kind": "script",
+      "plain": "Makes the small corrections a reviewer found in the Yamato script and anchors its opening on what people actually search for"
     }
   ],
   "focus": [
