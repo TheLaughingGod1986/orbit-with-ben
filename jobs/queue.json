@@ -499004,6 +499004,11 @@
           "at": "2026-12-11T10:30Z",
           "by": "relay",
           "what": "condition verification queued: J5497"
+        },
+        {
+          "at": "2026-12-11T10:33Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-11T16:40:00Z"
         }
       ],
       "remaining_action": "Await the three picture repairs and independent check of the revised Atlantic Wall plan",
@@ -499027,12 +499032,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "MET (J5454, 04:1xZ re-verify): WW2 PR428 b47568c, PR430 7a5643d, PR431 493126a (head 73388d0), PR432 d098fb6 (head 73bfba4) all MERGED; WW2 origin/main 9f60a6d SCRIPT.md has B066/P30 CODE_05B2_MERVILLE_ASSAULT, B086/P38 CODE_07D2_EASTERN_DD_LOSSES, B099/P43 CODE_07I3_OMAHA_PENETRATIONS; J5399 done by codex (KEEP); OWB PR1867 MERGED d359bb5. Chief only: python3 scripts/jobs.py reopen J5360 --agent codex --reason \"J5399 KEEP; PR431/432 merged\" --git then done J5360. J5364, J5319, packaging, credit/date and Ben-watch holds unchanged; no production release, VO, spend or YouTube change.",
-        "check_at": "2026-12-11T11:30:06+00:00",
-        "last_recheck": "J5454",
-        "checked_at": "2026-12-11T02:39:23+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5497"
+        "condition": "MET (J5497, 10:3xZ re-verify): WW2 PR428 b47568c, PR430 7a5643d, PR431 493126a (head 73388d0), PR432 d098fb6 (head 73bfba4) all MERGED; WW2 origin/main now 49f7873, 021 SCRIPT.md unchanged since 9f60a6d and still has B066/P30 CODE_05B2_MERVILLE_ASSAULT, B086/P38 CODE_07D2_EASTERN_DD_LOSSES, B099/P43 CODE_07I3_OMAHA_PENETRATIONS; J5399 done by codex (KEEP); OWB PR1867 MERGED d359bb5. New since last check: J5475 (gemini) delivered the fresh v06 stranger read VIEWER_TEST_v06.md, WW2 PR457 merged 49f7873, advisory GO, so this v04 read is superseded. Chief only: python3 scripts/jobs.py reopen J5360 --agent codex --reason \"J5399 KEEP; PR431/432 merged; v06 read J5475 supersedes\" --git then done J5360. J5364, J5319, J5472 holds, packaging, credit/date and Ben-watch holds unchanged; no production release, VO, spend or YouTube change.",
+        "check_at": "2026-12-11T16:40:00Z",
+        "last_recheck": "J5497",
+        "checked_at": "2026-12-11T10:33:29+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-10T14:53Z"
     },
