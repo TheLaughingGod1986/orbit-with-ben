@@ -499222,9 +499222,14 @@
           "at": "2026-12-11T02:32Z",
           "by": "relay",
           "what": "condition verification queued: J5455"
+        },
+        {
+          "at": "2026-12-11T02:51Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-11T09:00:00Z"
         }
       ],
-      "remaining_action": "Reconcile accepted Atlantic Wall repair with the remaining packaging and production gates",
+      "remaining_action": "Chief codex to reconcile accepted J5364 repair with remaining gates and close or reopen J5364",
       "kind": "script",
       "plain": "Match three Atlantic Wall pictures to the narration and apply the finished fact check",
       "rerouted_from": {
@@ -499248,12 +499253,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "MET (J5414 claudecode 20:2xZ): J5399 done 18:33Z (KEEP v06-r1); WW2 PR432 MERGED d098fb6ba461 and PR431 MERGED 493126a4bd93, both ancestors of ww2 origin/main; PR428 b47568c + PR430 7a5643d merged; OWB ruling PR1867 MERGED d359bb5. Label-review dependency satisfied. Unchanged and NOT part of this check: exact-query demand, outlier baseline, title/thumbnail selection, 2400-mile, image/rights/render, credit/date/Ben-watch gates (script/packaging still unlocked). Chief: reconcile repair with remaining gates, then python3 scripts/jobs.py reopen J5364 (or done J5364 if the picture repair is complete). J5360 and J5385 still blocked.",
-        "check_at": "2026-12-11T03:32:04+00:00",
-        "last_recheck": "J5414",
-        "checked_at": "2026-12-10T20:19:06+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5455"
+        "condition": "MET (re-verified J5455 by gemini at 2026-12-11T02:50Z): J5399 done (KEEP v06-r1) and J5383 done; WW2 PR428 (b47568cc5cb4), PR430 (7a5643d49524), PR431 (head 73388d089ec0, merge 493126a4bd93), PR432 (head 73bfba4c45c0, merge d098fb6ba461) all MERGED and ancestors of ww2 origin/main (9f60a6d25141); NARRATION_v06.txt sha256 dbeed997c5eb3b45e82cbb04d4a031f0391d51a733ceb70be9d1e91209e7c85f and SCRIPT.md B066/B086/B099/B024/B039/B119 match; OWB PR1863 (9b223b163cb2), PR1864 (2bc586f768de), PR1867 (d359bb546e03) all MERGED and ancestors of owb origin/main (2e3be49f3ba2). J5455 parked for Chief codex to reconcile remaining unlocked gates (exact-query volume, outlier baseline, title/thumbnail selection, 2400-mile, image/rights/render, 30 Dec credit/date, Ben-watch) and close or reopen J5364. J5360 and J5385 remain blocked.",
+        "check_at": "2026-12-11T09:00:00Z",
+        "last_recheck": "J5455",
+        "checked_at": "2026-12-11T02:51:58+00:00",
+        "checked_by": "gemini"
       }
     },
     {
