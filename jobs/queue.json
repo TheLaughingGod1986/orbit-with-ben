@@ -1,5 +1,5 @@
 {
-  "next_id": 5532,
+  "next_id": 5533,
   "jobs": [
     {
       "id": "J0001",
@@ -513792,6 +513792,36 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J5532",
+      "title": "All channels: new description template for long videos, from the breakout channels' hits (scene-first opening, Watch next, comment question, short sources)",
+      "needs": "any",
+      "repo": "owb",
+      "body": "**Why (Ben, 11 Dec 2026, in chat: \"Yes queue the description template update\").** On 11 Dec I compared our long descriptions with the top hit of 7 breakout channels (vidIQ read, 5 credits):\n- Bluntly Explained, black holes, 1.9M;\n- Ravelin, 1.4M;\n- Okeanos History, Castro/Guantanamo, 808k;\n- History in Minutes, India, 667k;\n- WW2 Escape Stories, Chuck Yeager, 523k;\n- WWII, Black Dragon gun, 327k;\n- War Monger, 268k.\n\nDescriptions matter far less than the thumbnail, the title or the first minute: these channels are found on the home page and in \"up next\". So this is a cheap tidy-up, not a fix for views. What the hits do that ours mostly don't:\n1. **They open on a scene, a person or a question from the film, in plain English.** \"In February 1964, Fidel Castro cut off the water to Guantanamo Bay … Why not?\" \"In March 1944, in a village in southwest France, a woman … asked …\" Ours often open on a search line: 064's \"Solar system explained: every planet in 12 minutes — a fact-checked tour of all eight worlds …\". FOH Mosquito's opening is already good (\"On 30 January 1943, unarmed RAF bombers …\").\n2. **They send people to the next film.** \"Check out Every Type Of Star Explained →\". Most of ours don't, apart from the sleep film's list.\n3. **They ask one question for the comments.** \"Was cutting off the water in 1964 a smart move by Castro, or a mistake …?\"\n4. **Their sources are short and plain**, one per line. Ours are dense academic strings, and the image credits run to hundreds of words (sleep film, Mosquito).\n5. **Chapters are story beats** (\"Cornwallis Fires Into His Own Men\"). We already do this on most films; keep it.\n\n**The new description shape for long uploads (all three channels):**\n1. **Opening, 2-4 sentences:** a real scene, person or question taken from the film's own narration, with the stakes. The film's search phrase (the title's plain words, LEARNINGS rule 26) appears naturally within the first two sentences, because search still reads line 1. No keyword-stuffed first line, no \"fact-checked tour\", no hype words, no fear framing.\n2. **\"Watch next:\"** 1-2 links to our own matching films (same series or playlist; public videos only; never /go/ links).\n3. **Chapters** as story beats (unchanged).\n4. **One question for the comments**, matching the pinned comment's question where there is one.\n5. **Sources:** 4-6, one per line, plain: \"Author (year), title — what it backs\". These still come from SOURCES.md rows with an exact quote (AGENTS.md rule unchanged), and the AI checkers are never named.\n6. **Image credits:** keep every credit a licence requires (CC BY/BY-SA attribution, ESO's terms, IWM Crown-copyright lines, and so on), grouped by agency on as few lines as the licences allow. Never drop a required attribution to save space. Everything else goes to the production provenance file, not the description.\n7. **The honest how-it-was-made line** (unchanged: AI-generated scenes alongside real imagery, numbers checked against the sources; never \"no AI\").\n8. 1-3 hashtags.\nShorts keep their current description rule (question line plus a link to the matching long).\n\n**Do:**\n1. **Orbit With Ben:** update the description part of `00_Brand/Channel-Setup/STUDIO_PLAYBOOK.md` (the upload section, which says \"description: opens on the real subject, then chapters…\"), any description template or example in `00_Brand/Channel-Setup/templates/`, and the matching Cursor rule if there is one.\n2. **History of Science:** the same in its playbook and templates.\n3. **Field Order History:** the same in `00_Brand/PLAYBOOK.md`, `00_Brand/Channel-Kit/UPLOAD_TEMPLATE.md`, `00_Brand/Channel-Kit/templates/upload_defaults.json` and `00_Brand/tools/build_channel_kit.py`, wherever descriptions are built.\n4. **AGENTS.md:** its Sources wording says \"one 'Sources:' line\". Propose the one-word change to \"block\" (4-6 lines) in your PR for the Chief; do not merge a change to AGENTS.md yourself. If AGENTS.md is a core file (`studio-core/CORE_FILES.json`), say so; the Chief syncs it.\n5. **Package checks:** read `07_Content-Ops/scripts/youtube-package-upload.ts` and any description check or lint in the three repos. If one would fail the new shape (for example by requiring a single Sources line), update it with a test.\n6. **Examples:** write the new-shape description, as a draft file in that film's `11_Upload-Package/Descriptions/` (next version number), for one upcoming film per channel that is not yet uploaded. Do not apply any of them to YouTube.\n7. **List scheduled videos:** list the scheduled-but-unaired longs whose live description could take the new opening, Watch next and question lines (a live description edit is an allowed listing fix). Do not edit them; the Chief decides. Leave the sleep film and Every Planet as they are this week.\n\n**Never:** change a live or scheduled video, touch a Test & Compare, add /go/ links, write an email address, or name a channel or creator in our listings. One PR per repo, for the Chief to merge.\n\n**Done when:** the three PRs are open, with a before-and-after for each channel's example, and the job notes their numbers.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-11T19:18Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T19:18Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Update the description template and rules in all three channel repos, write one example per channel, and open a PR per repo",
+      "due": "2026-12-15T12:00:00Z",
+      "kind": "listing",
+      "plain": "Rewrites the template for video descriptions on all three channels so they open with a story, point to the next film and ask viewers a question"
     }
   ],
   "focus": [
