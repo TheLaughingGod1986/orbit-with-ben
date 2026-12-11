@@ -509663,13 +509663,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-11T08:47Z",
-      "eta": "2026-12-11T10:47Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-11T08:45Z",
-      "result": "",
+      "result": "No severe fault in sleep film 0:00-2:00 (master v02). 0:00-0:40 clean on all five Journey checks. One moderate fault: 1:25-1:32 molten-Earth/debris-ring plate under the calm 'It does not slam a door' line (mismatch + visual jolt); fix in a later re-cut, not parked; airs as scheduled unless Chief decides otherwise. Report jobs/reviews/J5488/OPENING_CHECK.md in PR #1886 (unmerged, for Chief sweep). Audio not listened to (stills-only session); loudness steady -24..-19 LUFS.",
       "history": [
         {
           "at": "2026-12-11T08:45Z",
@@ -509695,6 +509695,11 @@
           "at": "2026-12-11T08:52Z",
           "by": "claudecode",
           "what": "step 3 of 4 done: Checked 0:00-2:04 of master v02: no severe fault; one moderate mismatch at 1:25-1:32; report in PR #1886 (sleep film has no OWB:NNN id, so no --films link)"
+        },
+        {
+          "at": "2026-12-11T08:53Z",
+          "by": "claudecode",
+          "what": "done: No severe fault in sleep film 0:00-2:00 (master v02). 0:00-0:40 clean on all five Journey checks. One moderate fault: 1:25-1:32 molten-Earth/debris-ring plate under the calm 'It does not slam a door' line (mismatch + visual jolt); fix in a later re-cut, not parked; airs as scheduled unless Chief decides otherwise. Report jobs/reviews/J5488/OPENING_CHECK.md in PR #1886 (unmerged, for Chief sweep). Audio not listened to (stills-only session); loudness steady -24..-19 LUFS."
         }
       ],
       "remaining_action": "Post the report and close the job",
@@ -509721,7 +509726,8 @@
           "Write OPENING_CHECK.md and report"
         ],
         "note": "Checked 0:00-2:04 of master v02: no severe fault; one moderate mismatch at 1:25-1:32; report in PR #1886 (sleep film has"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1886"
     },
     {
       "id": "J5489",
