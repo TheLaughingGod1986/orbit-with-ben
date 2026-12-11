@@ -511476,6 +511476,11 @@
           "at": "2026-12-11T18:17Z",
           "by": "claudecode",
           "what": "step 2 of 5 done: Builder 2a1 committed; preflight: diagrams 21.4%, first 60 s all real picture, longest diagram 11.96 s, max upscale 1.99x, 0 repeats <60 s; 139 plates crop-checked. Render in tmux J5504-render"
+        },
+        {
+          "at": "2026-12-11T18:25Z",
+          "by": "claudecode",
+          "what": "waits on Ben: Watch the Dambusters film (cut v09, far fewer diagrams) and say OK or what to change (by 2026-12-17 18:00 London)"
         }
       ],
       "remaining_action": "Render v09 (running detached), then gates and build report",
@@ -511499,6 +511504,22 @@
           "Queue review + Ben watch"
         ],
         "note": "Builder 2a1 committed; preflight: diagrams 21.4%, first 60 s all real picture, longest diagram 11.96 s, max upscale 1.99"
+      },
+      "awaits_ben": {
+        "what": "Watch the Dambusters film (cut v09, far fewer diagrams) and say OK or what to change",
+        "file": "WW2 UAT/014_Dambusters-Bouncing-Bomb-Operation-Chastise/dambusters_final_v09.mp4",
+        "version": "v09",
+        "due": "2026-12-17T18:00Z",
+        "airs": "2026-12-19T17:00Z",
+        "ifNot": "airs Sat 2 Jan instead",
+        "card": "WW2:014",
+        "type": "long",
+        "prev": [
+          "WW2-014"
+        ],
+        "fixed": [
+          "Diagrams cut from 48% to 21%; real 1943 footage and photos in their place"
+        ]
       }
     },
     {
