@@ -1,0 +1,76 @@
+{
+ "job": "J5485",
+ "ref": "J5305",
+ "by": "claudecode",
+ "at": "2026-12-11T08:19Z",
+ "literals_recorded": false,
+ "repo": "TheLaughingGod1986/history-of-science",
+ "repair": {
+  "old": "e6eb281188315056d2652a3024e61239afb50233",
+  "new": "8a4e8bb31c3e5e01b0ec16f957c88ce531ff28af",
+  "tree": "1e4bbd48f427b1b90d0c368090b143f6d9b1369c",
+  "parents": [
+   "170afffd41d6f6ee5f6c5afb76fb822051d11850",
+   "dc816f5c2430a3154ec5c85e33c0372892b1bd03"
+  ],
+  "message_sha256": "6d3013548e6930e5203ea1da7b8a4c5226c5727a47ccccf4204872e241640369",
+  "tree_equal": true,
+  "parents_equal": true,
+  "message_equal": true,
+  "author_dates_kept": true,
+  "committer_kept": "GitHub noreply (as merge 170afffd)",
+  "gpgsig_dropped": true,
+  "personal_matches_old": 1,
+  "personal_matches_new": 0,
+  "fsck_rc": 0,
+  "private_clone": "~/_desk/J5485/hos-repair.git (bare, blob:none, no remote writes)",
+  "private_refs": [
+   "refs/private/J5485-old-merge",
+   "refs/private/J5485-new-merge"
+  ],
+  "rescue_ref_published": false
+ },
+ "live_refs": {
+  "scanned_at": "2026-12-11T08:17Z",
+  "heads_and_tags": 873,
+  "tags": 3,
+  "descendants_of_old": [
+   "refs/heads/main"
+  ],
+  "main_at_scan": "e6eb281188315056d2652a3024e61239afb50233"
+ },
+ "writers": {
+  "mini_shared_checkout": {
+   "has_object": true,
+   "refs_containing": [
+    "refs/remotes/origin/main",
+    "refs/remotes/origin/HEAD"
+   ],
+   "local_branches_containing": 0
+  },
+  "mini_fresh_clone_j5305": {
+   "has_object": false
+  },
+  "macbook_slot1": "UNKNOWN (no remote access)",
+  "macbook_slot2": "UNKNOWN (no remote access)",
+  "cloud": "fresh clone per session"
+ },
+ "prevention": {
+  "method": "safe_merge.py: local merge-tree + commit-tree with repo-local role identity, raw scan, plain non-force push",
+  "replay_pr": 1026,
+  "replay_tree": "1e4bbd48f427b1b90d0c368090b143f6d9b1369c",
+  "replay_tree_equals_github": true,
+  "replay_personal_matches": 0,
+  "negative_test_personal_identity": "refused rc=1",
+  "non_ff_dry_run_push": "rejected (non-fast-forward), main unchanged",
+  "public_writes": 0
+ },
+ "github_settings": {
+  "main_protected": false,
+  "rulesets": 0,
+  "allow_merge_commit": true,
+  "allow_squash": true,
+  "allow_rebase": true,
+  "user_email_privacy": "UNREADABLE (token lacks user scope)"
+ }
+}
