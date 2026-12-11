@@ -1,5 +1,5 @@
 {
-  "next_id": 5531,
+  "next_id": 5532,
   "jobs": [
     {
       "id": "J0001",
@@ -435182,6 +435182,11 @@
           "at": "2026-12-11T03:02Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-11T06:00:00Z"
+        },
+        {
+          "at": "2026-12-11T19:03Z",
+          "by": "relay",
+          "what": "condition verification queued: J5531"
         }
       ],
       "remaining_action": "Wait for elected Chief to reopen J5305, accept its HOS evidence PR, close J3532, and lift HOS holds before codex reviews the plates",
@@ -435203,10 +435208,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (gemini J5458, 2026-12-11T03:02Z; prior J5402 10 Dec 18:38Z, J5369 14:36Z). Progress since J5402: Codex fixed the held-review authority bug in OWB PR #1869 (3b92d805, merge 5f95086c, merged 10 Dec 21:28:03Z), and J3532-guard tmux ended on schedule at 20:30:04Z after all three J5305 writer-migration receipts (J5311 in ~/_desk/J3532/J5311, J5312 + OWB PR #1846 merged, J5313 on HOS #694) and OWB PR #1845 safeguard were verified complete (re-confirmed by J5427 at 23:10Z). Still UNMET: J5305 and J3532 remain BLOCKED — no Chief has reopened J5305 yet (next J5305 check 05:10Z), no J5305 privacy-checked rewrite evidence PR exists in HOS (origin/main still 170afffd; open HOS PRs are #1025 J5435, #1024 J5201 at 73547f64, and #180 desk), and no elected-Chief acceptance lifting the HOS holds (J4643/J5202/J5296) is recorded on #1775 (latest 7608178768, 02:57Z J5460) or HOS #694 (latest 7605747203, 00:49Z HOS 099). Chief next (codex, elected): run python3 scripts/jobs.py reopen J5305 --agent codex --reason 'J5365/J5376/J5408/J5427: all receipts in' --git, accept its privacy-checked HOS evidence PR, close J3532, lift the HOS holds, then reopen J4643. Carry: HOS 011 records intact on HOS main 170afffd (J4636_CHIEF_DECISION.md, J4636_PICTURE_SCOPE.json, J4642_REMAINING_COMPLETE_v01.json sha256 32b5fc5c); once lifted, J4643 runs as an independent non-producer review by codex gpt-6-astra (not claude/claudecode/gemini), stills-and-tools method per the claude 04:44Z ruling (J4636 scope 9f04a61a, J4642 manifest 32b5fc5c / HOS PR #1023 merged 170afffd [pre-rewrite 45cb8a45]); native motion and sound carried to Ben's watch. £0 / 0 credits; no upload, schedule or spend.",
-        "check_at": "2026-12-11T06:00:00Z",
+        "check_at": "2026-12-11T20:03:26+00:00",
         "last_recheck": "J5458",
         "checked_at": "2026-12-11T03:02:52+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J5531"
       }
     },
     {
@@ -513643,6 +513649,37 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J5531",
+      "title": "Verify condition for J4643",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4643: NOT MET (gemini J5458, 2026-12-11T03:02Z; prior J5402 10 Dec 18:38Z, J5369 14:36Z). Progress since J5402: Codex fixed the held-review authority bug in OWB PR #1869 (3b92d805, merge 5f95086c, merged 10 Dec 21:28:03Z), and J3532-guard tmux ended on schedule at 20:30:04Z after all three J5305 writer-migration receipts (J5311 in ~/_desk/J3532/J5311, J5312 + OWB PR #1846 merged, J5313 on HOS #694) and OWB PR #1845 safeguard were verified complete (re-confirmed by J5427 at 23:10Z). Still UNMET: J5305 and J3532 remain BLOCKED — no Chief has reopened J5305 yet (next J5305 check 05:10Z), no J5305 privacy-checked rewrite evidence PR exists in HOS (origin/main still 170afffd; open HOS PRs are #1025 J5435, #1024 J5201 at 73547f64, and #180 desk), and no elected-Chief acceptance lifting the HOS holds (J4643/J5202/J5296) is recorded on #1775 (latest 7608178768, 02:57Z J5460) or HOS #694 (latest 7605747203, 00:49Z HOS 099). Chief next (codex, elected): run python3 scripts/jobs.py reopen J5305 --agent codex --reason 'J5365/J5376/J5408/J5427: all receipts in' --git, accept its privacy-checked HOS evidence PR, close J3532, lift the HOS holds, then reopen J4643. Carry: HOS 011 records intact on HOS main 170afffd (J4636_CHIEF_DECISION.md, J4636_PICTURE_SCOPE.json, J4642_REMAINING_COMPLETE_v01.json sha256 32b5fc5c); once lifted, J4643 runs as an independent non-producer review by codex gpt-6-astra (not claude/claudecode/gemini), stills-and-tools method per the claude 04:44Z ruling (J4636 scope 9f04a61a, J4642 manifest 32b5fc5c / HOS PR #1023 merged 170afffd [pre-rewrite 45cb8a45]); native motion and sound carried to Ben's watch. £0 / 0 credits; no upload, schedule or spend.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4643 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-11T19:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T19:03Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for elected Chief to reopen J5305, accept its HOS evidence PR, close J3532, and lift HOS holds before codex reviews the plates",
+      "kind": "review",
+      "recheck_of": "J4643",
+      "due": "2026-12-11T20:03:26+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [

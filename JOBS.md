@@ -107,6 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5526 | mini | blocked | – | – | 064 upload · studio · OWB 064 Every Planet: post and pin its comment once it is Public (Wed 16 Dec 18:00Z) |  |
 | J5529 | mini | claimed | gemini | 2026-12-11T21:02Z | review · Verify condition for J3584 |  |
 | J5530 | mini | open | – | – | review · Verify condition for J3585 |  |
+| J5531 | mini | open | – | – | review · Verify condition for J4643 |  |
 
 Recently finished:
 
