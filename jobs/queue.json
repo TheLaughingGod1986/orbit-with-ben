@@ -515482,10 +515482,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-11T23:31Z",
+      "eta": "2026-12-12T01:31Z",
       "created_by": "claude",
       "created_at": "2026-12-11T23:29Z",
       "result": "",
@@ -515504,13 +515504,26 @@
           "at": "2026-12-11T23:30Z",
           "by": "claude",
           "what": "Chief: Ben corrected FOH to D (\"FOH D\"); FOH long setting is natural, not warm_slower."
+        },
+        {
+          "at": "2026-12-11T23:31Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Add long and legacy voice settings to both voice-tool copies, pick them automatically in vo_take, add tests, open a PR per repo",
       "due": "2026-12-12T18:00:00Z",
       "kind": "assembly",
       "plain": "Switches each channel's new long films to the narration style Ben picked, keeping Shorts and repairs at the old pace",
-      "action": "Add per-channel long voice settings to both voice-tool copies, the Orbit tag step and tests, then open a PR per repo"
+      "action": "Add per-channel long voice settings to both voice-tool copies, the Orbit tag step and tests, then open a PR per repo",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-11T23:31Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J5551",
