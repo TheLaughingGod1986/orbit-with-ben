@@ -504348,13 +504348,13 @@
       "stage": "thumbs",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-11T00:07Z",
-      "eta": "2026-12-11T02:07Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-10T23:54Z",
-      "result": "",
+      "result": "Built both requested archive thumbnails; 168px and duration-badge visual checks complete; masters and originals on NAS with matching SHA-256. FOH PR 437 checks green. Chief selection and merge queued as J5440. No live changes or ledger start.",
       "history": [
         {
           "at": "2026-12-10T23:54Z",
@@ -504385,6 +504385,11 @@
           "at": "2026-12-11T00:13Z",
           "by": "codex",
           "what": "step 3 of 3 done: Two 1280x720 masters and phone/badge previews saved on NAS with verified hashes; source records and builder in FOH PR 437, all checks green. A recommended; stage remains review."
+        },
+        {
+          "at": "2026-12-11T00:14Z",
+          "by": "codex",
+          "what": "done: Built both requested archive thumbnails; 168px and duration-badge visual checks complete; masters and originals on NAS with matching SHA-256. FOH PR 437 checks green. Chief selection and merge queued as J5440. No live changes or ledger start."
         }
       ],
       "remaining_action": "Thumbnail build finished; Chief selection is handed off",
@@ -504405,7 +504410,8 @@
       },
       "taskKeys": [
         "WW2:014"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/437"
     },
     {
       "id": "J5433",
