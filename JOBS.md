@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5485 | mini | blocked | claudecode | – | for claudecode · assembly · J5305: prepare merge-identity repair and prevent recurrence; no force push | J5305 |
 | J5486 | mini | blocked | claudecode | – | for claudecode · assembly · J5485: harden merge helper and refresh affected writer receipts | J5485 |
 | J5490 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J5501 | mini | open | – | – | review · Verify condition for J5435 |  |
+| J5501 | mini | claimed | claudecode | 2026-12-11T14:21Z | review · Verify condition for J5435 |  |
 
 Recently finished:
 
