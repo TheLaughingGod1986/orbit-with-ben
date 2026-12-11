@@ -102,6 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5475 | mini | blocked | claudecode | – | 021 script · review · WW2 021: v06 pre-lock text gate (changed-line check + stranger read) | J5472 ruling |
 | J5476 | gemini | blocked | claudecode | – | 021 topic · facts · WW2 021: lane, hook and top-market refresh after bigChannelUntil | J5472 ruling; J5471 |
 | J5477 | any | open (after J5476) | – | – | 021 topic · chief · WW2 021: exact package and script lock decision (after text gate + lane refresh) | J5472 ruling; J5475; J5476 |
+| J5478 | mini | open | – | – | review · Verify condition for J5435 |  |
 
 Recently finished:
 
