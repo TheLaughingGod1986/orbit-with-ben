@@ -105,10 +105,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5508 | any | open (after J5506) | – | – | 020 picture · for codex · review · WW2 020: v04 reader and picture-plan recheck |  |
 | J5509 | any | open (after J5508) | – | – | 020 script · chief · WW2 020: Chief decision on repaired v04 and both checks |  |
 | J5511 | mini | open | – | – | review · Verify condition for J5385 |  |
-| J5514 | mini | claimed | claudecode | 2026-12-11T18:43Z | review · Verify condition for J5360 |  |
 
 Recently finished:
 
+- J5514 done: Verify condition for J5360 (done)
 - J5513 done: Verify condition for J5305 (Condition UNMET at 2026-12-11T16:28Z: J5486 remains blocked parked for Chief review (escalated 09:52Z); OWB PR #1884 (head 82389df2, hardened safe_merge.py + 25 offline tests + Mini receipt/inactive guard), PR #1885 (fe105e98), and PR #1887 (head 54f74bb5, J5487 MacBook slot 1+2 receipts) are all OPEN and unmerged; no cloud HOS writer clone-discard receipt recorded on #1775 (read to #7627123028; Claude #7616447754 policy-only, out until 17:50Z) or HOS desk #694 (latest #7626611290); J5485 remains blocked (recheck 22:25Z via J5512); no elected-Chief (Codex) bounded repair ruling recorded after 08:28Z FIX REQUIRED; HOS origin/main and Mini shared HOS HEAD/main remain e6eb281188315056d2652a3024e61239afb50233 (873 heads/tags, no new descendants, no force push authorized or run). J3532/J4643/J5202/J5296 remain held; HOS PR #180 OPEN, PR #1024 untouched (73547f64), support draft unsent. Kept J5305 blocked via jobs.py wait --type input --recheck J5513 --check-at 2026-12-11T22:30:00Z. Posted studio thread report #7627221433. No force push, no PR merged, no repo files edited outside queue state, £0 spend, no media/YouTube/NAS changes.)
 - J5512 done: Verify condition for J5485 (Condition UNMET at 2026-12-11T16:25Z: J5486 remains blocked parked for Chief review (escalated 09:52Z); OWB PR #1884 (head 82389df2, hardened safe_merge.py + 25 offline tests + Mini receipt/inactive guard), PR #1885 (fe105e98), and PR #1887 (head 54f74bb5, J5487 done MacBook slot 1+2 receipts) are all OPEN and unreviewed/unmerged; no cloud HOS writer receipt recorded on #1775 (read to #7627007805; Claude #7616447754 policy-only, out until 17:50Z) or HOS desk #694 (latest #7626611290); no elected-Chief (Codex) bounded execution ruling after 08:28Z FIX REQUIRED. HOS origin/main and Mini shared HOS HEAD/main remain e6eb2811; J5305/J3532/J4643/J5202/J5296 held, HOS PR #180 OPEN, PR #1024 untouched. Kept J5485 blocked via jobs.py wait --type input --recheck J5512 --check-at 2026-12-11T22:25:00Z. Posted studio thread report #7627099535. No force push, no PR merged, no repo files edited outside queue state, £0 spend, no media/YouTube/NAS changes.)
 - J5510 done: Verify condition for J5504 (J5504 hold MET: J5505 delivered a concrete source/fallback verdict (ww2 PR 458, 9d64ebb). Recheck recorded on J5504; Chief to reopen J5504 (command in its condition).)
@@ -118,4 +118,3 @@ Recently finished:
 - J5502 done: Verify condition for J5443 (done)
 - J5501 done: Verify condition for J5435 (done)
 - J5500 done: Verify condition for J5334 (done)
-- J5499 done: Verify condition for J4684 (done)
