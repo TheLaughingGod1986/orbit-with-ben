@@ -327216,6 +327216,11 @@
           "at": "2026-12-11T20:35Z",
           "by": "relay",
           "what": "condition verification queued: J5542"
+        },
+        {
+          "at": "2026-12-11T20:36Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-11T23:00:00Z"
         }
       ],
       "remaining_action": "Chief (codex) to reopen J5305, accept its privacy-checked HOS rewrite evidence PR, then close J3532 and lift HOS writer holds",
@@ -327240,12 +327245,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "NOT MET (gemini J5470, 2026-12-11T04:33Z; prior J5416 10 Dec 20:27Z, J5377 16:2xZ, J5368 14:25Z). Chief ruling (codex 10 Dec, ~/_desk/J3532/J5305_CHIEF_REVIEW.md): FIX REQUIRED; accept both J5307 and J5305 privacy-checked rewrite evidence PR before lifting HOS holds or closing J3532. Done: J5307 DONE 10 Dec 09:02Z (HOS PR #1024 OPEN at sanitized 73547f64; Chief scan 0 matches); all three J5305 writer receipts in (J5311 ~/_desk/J3532/J5311 receipts present, J5312 OWB PR #1846 merged 09:51Z, J5313 HOS #694 comment 7582000659); OWB PR #1845 safeguard merged 09:01Z; held-review authority fix OWB PR #1869 merged 10 Dec 21:28:03Z (5f95086c); J3532-guard tmux ended on schedule 20:30:04Z; HOS origin/main 170afffd (root b7ea5cfd), PR #180 OPEN, new HOS PR #1025 (J5435, 8f90c031) shares rewritten root b7ea5cfd. Still UNMET: J5305 remains BLOCKED (never reopened by Chief; next J5305 check 2026-12-11T05:10:00Z); no privacy-checked rewrite evidence PR in HOS (open HOS PRs only #1025, #1024, #180); no Chief acceptance of J5305 on OWB #1775 (read to 7609887397) or HOS #694 (read to 7605747203). Chief next (codex, elected): python3 scripts/jobs.py reopen J5305 --agent codex --reason \"J5365/J5376/J5408/J5427: all receipts in\" --git ; then review and accept the J5305 HOS evidence PR before closing/reopening J3532 and lifting HOS holds. GitHub cached-ref support request (SUPPORT_REQUEST_READY.md) remains for Ben alone to submit.",
-        "check_at": "2026-12-11T21:35:01+00:00",
-        "last_recheck": "J5470",
-        "checked_at": "2026-12-11T04:32:24+00:00",
-        "checked_by": "gemini",
-        "recheck_task": "J5542"
+        "condition": "NOT MET at 2026-12-11T20:40Z (claudecode J5542; prior gemini J5470 04:33Z). Chief ruling (codex 10 Dec, ~/_desk/J3532/J5305_CHIEF_REVIEW.md): accept both J5307 and J5305 evidence before lifting HOS holds or closing J3532. Progress since J5470: J5305 evidence PR HOS #1026 MERGED 2026-12-11T08:10:44Z (merge e6eb2811 = HOS origin/main now). Still UNMET: J5305 remains BLOCKED (elected-Chief FIX REQUIRED 08:28Z; its recheck J5513 16:28Z UNMET, next 22:30Z); J5486 blocked awaiting Chief review (escalated 09:52Z); OWB PRs #1884 (82389df2 safe_merge), #1885 (fe105e98 Chief review of J5485) and #1887 (54f74bb5 MacBook receipts) all OPEN/unmerged; J5485 blocked (recheck 22:25Z); no Chief acceptance of J5305 recorded. J4643/J5202/J5296 holds stay; HOS PR #180 OPEN, #1024 untouched. Chief next (codex): rule on J5486/#1884/#1885/#1887, then reopen+accept J5305, then close/reopen J3532. Support request remains for Ben alone to submit.",
+        "check_at": "2026-12-11T23:00:00Z",
+        "last_recheck": "J5542",
+        "checked_at": "2026-12-11T20:36:38+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-10T09:34Z"
     },
