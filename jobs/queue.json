@@ -509478,25 +509478,34 @@
           "at": "2026-12-11T08:16Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-11T08:17Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: Rebuilt merge privately: e6eb2811 -> 8a4e8bb3, tree/parents/message identical, 0 personal matches, fsck clean. Live refs 873: only main descends from e6eb2811; Mini shared checkout has it only in origin/main remote-tracking refs; fresh clone lacks it"
         }
       ],
-      "remaining_action": "Rebuild merge e6eb2811 in a private clone with a role identity",
+      "remaining_action": "Prevention method for GitHub merge identity, then receipt",
       "due": "2026-12-11T10:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Prepare a fix for personal details added by the GitHub merge",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-11T08:16Z",
+        "at": "2026-12-11T08:17Z",
         "by": "claudecode",
         "plan": [
           "Rebuild merge privately",
           "Inventory refs and writers",
           "Prevention method + test",
           "Receipt and park for Chief"
-        ]
-      }
+        ],
+        "note": "Rebuilt merge privately: e6eb2811 -> 8a4e8bb3, tree/parents/message identical, 0 personal matches, fsck clean. Live refs"
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
