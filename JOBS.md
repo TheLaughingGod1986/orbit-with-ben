@@ -101,6 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5456 | mini | blocked | claudecode | – | 019 edit · assembly · WW2 019 P-38: repair row 66 map and validate corrected cut | J5443 |
 | J5457 | mini | open (after J5456) | – | – | 019 edit · review · WW2 019 P-38: independently review corrected film before watch | J5443 |
 | J5472 | any | claimed | claudecode | 2026-12-11T07:59Z | 021 topic · chief · WW2 021: exact package and script lock decision after thumbnails and fresh evidence | J5465/J5466 ruling; J5467 thumbnails; J5471 facts |
+| J5475 | any | open | – | – | 021 script · review · WW2 021: v06 pre-lock text gate (changed-line check + stranger read) | J5472 ruling |
 
 Recently finished:
 

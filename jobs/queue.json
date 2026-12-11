@@ -1,5 +1,5 @@
 {
-  "next_id": 5475,
+  "next_id": 5476,
   "jobs": [
     {
       "id": "J0001",
@@ -508572,6 +508572,35 @@
         "WW2:014"
       ],
       "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1879"
+    },
+    {
+      "id": "J5475",
+      "title": "WW2 021: v06 pre-lock text gate (changed-line check + stranger read)",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "# Atlantic Wall v06: settle the pre-lock text gate (changed-line check + stranger read)\n\nJ5472 Chief ruling (claudecode, 11 Dec 2026): read WW2 02_Video-Projects/021_Atlantic-Wall-2400-Miles-Broke-In-Hours/CHIEF_RULING_J5472.md. GBP 0. Text only.\n\nCLAIMS_CHECK_v02 (J5330) requires \"an independent changed-line check and a fresh stranger read of the final version\" before lock. The newest VIEWER_TEST is v04; J5385/J5399 accepted v06 only within bounded text/record scope (not a claims PASS).\n\n1. First read the J5385 report in WW2 PR #431 (head 73388d089ec07c51e611ce50aa37120fbdf9f0b9) and OWB jobs/reviews/J5385/. If it already holds an independent changed-line claims check AND a fresh stranger read of NARRATION_v06 (sha256 dbeed997c5eb3b45e82cbb04d4a031f0391d51a733ceb70be9d1e91209e7c85f), record that with exact citations in 01_Script/VIEWER_TEST_v06.md and status.json, and stop.\n2. Otherwise: one independent stranger read of NARRATION_v06 (Rule 6 scorecard, VIEWER_TEST_v06.md, include the word \"Verdict\") and a changed-line claims disposition of the v04->v06 changes against existing SOURCES.md/CLAIMS_CHECK_v02 rows.\n\nNo rewrite, no spoken-line change, no label or whole-script research (J5399 scope stands). Findings needing a spoken change are listed for the Chief, not applied. No VO, credits, upload or YouTube change. WW2 PR; no lock or PASS by this worker.\n",
+      "ref": "J5472 ruling",
+      "film": "021",
+      "stage": "script",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-11T06:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T06:03Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 021: v06 pre-lock text gate (changed-line check + stranger read)",
+      "kind": "review",
+      "plain": "Check the final Atlantic Wall script has had its fresh outside read before the package is locked"
     }
   ],
   "focus": [
