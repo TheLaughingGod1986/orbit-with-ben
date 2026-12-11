@@ -506145,9 +506145,14 @@
           "at": "2026-12-11T03:57Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T03:57Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Read v03 fresh, then check structure, number density and the full picture plan",
+      "remaining_action": "Cold read of NARRATION_v03 then structure and picture checks",
       "kind": "review",
       "plain": "A fresh reader checks the rewritten Bletchley Park script's story, pace and picture matches",
       "rerouted_from": {
@@ -506160,12 +506165,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-11T03:57Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Cold read of v03",
+          "Structure, density, questions",
+          "Picture plan vs spec B-C",
+          "Write viewer test + PR"
+        ]
+      },
+      "taskKeys": [
+        "WW2:020"
+      ]
     },
     {
       "id": "J5448",
