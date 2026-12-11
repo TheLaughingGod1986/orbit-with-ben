@@ -513008,9 +513008,14 @@
           "at": "2026-12-11T18:30Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T18:31Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "FOH 014 Dambusters v09: independent review (not codex, not claudecode)",
+      "remaining_action": "Inspecting v09 build files, timeline, polish gate and J5504 handoff notes",
       "due": "2026-12-16T18:00:00Z",
       "for": "gemini",
       "kind": "review",
@@ -513020,12 +513025,20 @@
       "plain": "An independent check of the Dambusters re-edit with fewer diagrams, before Ben watches it",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-11T18:30Z",
+        "of": 5,
+        "at": "2026-12-11T18:31Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect v09 build files and handoff",
+          "Watch moving cut with audio (first half)",
+          "Watch moving cut with audio (second half)",
+          "Audit rights, reuse, captions and polish warnings",
+          "Write REVIEW_J5504_v09.md and open ww2 PR"
+        ]
+      },
+      "taskKeys": [
+        "WW2:014"
+      ]
     },
     {
       "id": "J5524",
