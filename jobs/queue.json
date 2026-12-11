@@ -424277,9 +424277,14 @@
           "at": "2026-12-11T04:22Z",
           "by": "relay",
           "what": "condition verification queued: J5468"
+        },
+        {
+          "at": "2026-12-11T04:27Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-13T04:30:00Z"
         }
       ],
-      "remaining_action": "Resolve approved record publication and review Facebook AI-label support without posting",
+      "remaining_action": "Chief closeout queued as J5469; do not publish local codex/J4536-fb-hold",
       "due": "2026-12-03T17:00:00Z",
       "kind": "studio",
       "plain": "Hold the St Nazaire Facebook clip until its required AI label can be set",
@@ -424300,12 +424305,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "SUPERSEDED / MET in substance (re-verified by J5423 10 Dec 22:10Z; before that J5375 16:05Z, J5310 09:10Z): J4674 (done by Chief claude 4 Dec) deleted Buffer draft 6b107d4506e10dd98ff77e63 and sent St Nazaire clip cc6507acaf8 through the Meta Reels API with is_ai_generated true (J4564 workflow, PR #1681 merged). main 00_Brand/Channel-Setup/social/ww2/BUFFER_POSTS.json videos.cc6507acaf8.channels.facebook.postId = meta:2961724417539439 (recordedAt 2026-12-04T00:16Z, file last changed 522a29c490). Branch codex/J4536-fb-hold exists only locally (not on origin, no PR): do NOT publish it, it would write a deleted draft over the live record. Chief to run: jobs.py done J4536 --note 'superseded by J4564/J4674; local branch codex/J4536-fb-hold abandoned unpublished'. Until a Chief closes it the relay will keep queueing these checks. Minor follow-up for Chief: ledger disclosure.decision text still says Facebook is caption-only via Buffer; whether Ben confirmed the AI info label on the Page is not recorded.",
-        "check_at": "2026-12-11T05:22:22+00:00",
-        "last_recheck": "J5423",
-        "checked_at": "2026-12-10T22:09:05+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5468"
+        "condition": "SUPERSEDED (re-verified by J5468 11 Dec 04:28Z; prior J5310/J5375/J5423): J4674 deleted Buffer draft 6b107d4506e10dd98ff77e63 and delivered St Nazaire clip cc6507acaf8 via Meta Reels API as meta:2961724417539439 (is_ai_generated=true sent on finish; J4684 Graph GET confirmed published=true at 2026-12-04T00:47:01Z). main BUFFER_POSTS.json still holds meta:2961724417539439 (commit 522a29c490). Local branch codex/J4536-fb-hold (OWB b54daa659c, WW2 495196f) is not on origin and has no PR: do NOT publish. Chief closeout job J5469 queued to cancel/close J4536 and dispose of two verified doc items: (1) ww2 main SOCIAL_PLAYBOOK.md line 48 still has #WW2 #RoyalNavy #StNazaire (violates line 33 Always rule) and Buffer-only wording; (2) BUFFER_POSTS.json disclosure.decision still says Buffer caption-only and Ben visual AI-label check (J4684) is unrecorded.",
+        "check_at": "2026-12-13T04:30:00Z",
+        "last_recheck": "J5468",
+        "checked_at": "2026-12-11T04:27:27+00:00",
+        "checked_by": "gemini"
       }
     },
     {
