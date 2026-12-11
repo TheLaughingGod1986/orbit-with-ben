@@ -507311,19 +507311,33 @@
           "at": "2026-12-11T03:54Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T03:54Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J5463; read J5399 ruling and WW2 021 status.json, PACKAGING.md, TOPIC.md, studio/RULES.md."
         }
       ],
-      "remaining_action": "Verify exact-question demand and usual-view outlier evidence, then queue the pre-lock decision",
+      "remaining_action": "Inspect scorecard, vidIQ tooling, and current WW2 021 records",
       "kind": "facts",
       "plain": "Check search demand for the Atlantic Wall film and update its completed review notes",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-11T03:54Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect scorecard and vidIQ tools",
+          "Run read-only vidIQ failure-query lookup",
+          "Verify WW2 Flavin usual-view outlier baseline",
+          "Reconcile WW2 021 status/PACKAGING/TOPIC records in PR",
+          "Queue next reviewer-lane pre-lock decision and report"
+        ],
+        "note": "Claimed J5463; read J5399 ruling and WW2 021 status.json, PACKAGING.md, TOPIC.md, studio/RULES.md."
+      },
+      "taskKeys": [
+        "WW2:021"
+      ]
     },
     {
       "id": "J5464",
