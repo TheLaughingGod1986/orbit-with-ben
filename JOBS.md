@@ -103,6 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5490 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5503 | mini | blocked | gemini | – | studio · Board: put a fresh one-time phone link in Ben's iCloud so his review buttons work (iPhone) |  |
 | J5504 | mini | blocked | codex | – | 014 edit · assembly · FOH 014 Dambusters v09: cut the diagrams (Ben's watch note) and use real 1943 picture |  |
+| J5506 | any | open (after J5448) | – | – | 020 script · for gemini · script · WW2 020: consolidated v04 repairs after Chief FIX |  |
 
 Recently finished:
 
