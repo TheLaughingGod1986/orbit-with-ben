@@ -511154,13 +511154,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-11T15:16Z",
-      "eta": "2026-12-11T17:16Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-11T15:00Z",
-      "result": "",
+      "result": "Waiting for: J5505 must deliver inspected native archive masters or a concrete source/fallback verdict; v09 has 81 unresolved source replacement/repair rows and is not renderable. Check the committed HANDOFF_J5504.md in /Volumes/MiniWork/scratch/J5504-work.",
       "history": [
         {
           "at": "2026-12-11T15:00Z",
@@ -511206,9 +511206,19 @@
           "at": "2026-12-11T15:24Z",
           "by": "codex",
           "what": "step 1 of 4 done: Audited native dimensions: 17 source records need repair; wrote 10-diagram cut specification (planned 7.56%, not rendered). Actual AWM screener rejected for watermark/timecode. J5505 now owns a bounded official-master source pass."
+        },
+        {
+          "at": "2026-12-11T15:25Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: J5505 must deliver inspected native archive masters or a concrete source/fallback verdict; v09 has 81 unresolved source replacement/repair rows and is not renderable. Check the committed HANDOFF_J5504.md in /Volumes/MiniWork/scratch/J5504-work."
+        },
+        {
+          "at": "2026-12-11T15:25Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-11T16:00:00Z"
         }
       ],
-      "remaining_action": "Recover native archive masters through the source prerequisite, then build the Dambusters revision",
+      "remaining_action": "Waiting for the queued archive source repair, then completing the Dambusters revision",
       "due": "2026-12-16T18:00:00Z",
       "kind": "assembly",
       "plain": "Re-edits the Dambusters film to swap most of its diagrams for real 1943 footage and photos, as Ben asked",
@@ -511228,7 +511238,12 @@
       },
       "taskKeys": [
         "WW2:014"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "J5505 must deliver inspected native archive masters or a concrete source/fallback verdict; v09 has 81 unresolved source replacement/repair rows and is not renderable. Check the committed HANDOFF_J5504.md in /Volumes/MiniWork/scratch/J5504-work.",
+        "check_at": "2026-12-11T16:00:00Z"
+      }
     },
     {
       "id": "J5505",
