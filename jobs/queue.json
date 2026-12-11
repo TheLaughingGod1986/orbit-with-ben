@@ -504536,7 +504536,7 @@
     {
       "id": "J5437",
       "title": "Breakout score: build and prove a pre-publish score that predicts which films take off",
-      "needs": "cloud",
+      "needs": "mini",
       "repo": "owb",
       "body": "**Why (Ben, 10 Dec 2026, in chat):** \"Also is there a scoring system we can use to test against before publishing\".\n\n**What we have now doesn't predict.** The current pre-launch score (`scripts/scorecard.py`, 6 checks: search 10k+, competition 50 or less, a quiet lane, no 100k+ channel, an English-speaking audience, a beatable top 10) correlates +0.37 with 48-hour impressions and -0.07 with 28-day views across our launches. Its 6/6 films launched worst of all: St Nazaire 28, Higgins 52, HOS 009 5. The script score (`review:script` 90+) passes every film, so it separates nothing.\n\n## Build a breakout score and prove it before it gates anything\n\n1. **Training data, where the answers are known.** Each breakout channel in `05_Analytics/BREAKOUT_CHANNELS_2026-12-10.md` has both hits and duds on the same channel, with the same voice, style and audience:\n   - Okeanos: Guantanamo 801k, Swiss neutrality 4.8k;\n   - WW2 Escape Stories: Chuck Yeager 519k, Joseph Beyrle 2k;\n   - Bluntly Explained: 1.9M down to 18k.\n\n   Pull the most-viewed and the latest uploads for about 8 breakout channels in our three subjects, plus all 39 of our own published longs. Use vidIQ channel videos, 5 credits per call. Ten channels give about 400 videos.\n2. **Candidate signals, all knowable before publishing and mostly free to compute:**\n   - the title's shape: curiosity or human hook, or a subject label;\n   - a named person and their stakes;\n   - a number or contrast;\n   - title length;\n   - whether the channel repeats a formula;\n   - outlier evidence for the angle, i.e. small channels that recently got 5x their usual views on it (vidIQ outliers, one call per topic);\n   - our existing six checks;\n   - thumbnail checks from `thumb_preview.py --score`.\n3. **Test each signal for whether it ranks hits above duds within the same channel.** That removes the channel's size and style from the comparison. Keep only signals that do.\n4. **Combine the survivors into a score out of 10** with a pass mark, and write down how often it would have been right on the training data.\n5. **Score the six December test films blind, before their numbers are in.** Mosquito and SLEEP01 must be scored before their 48-hour reads come back on 14 Dec. Stuka, Every Planet, HOS 011, Dambusters and Hobart's Funnies must be scored before they air. Record each score in `05_Analytics/tests/BREAKOUT_TESTS_2026-12.md`. J5436's readout on 24 Dec then shows whether the score predicted real results.\n6. **Only a score that predicts becomes a gate.** If it does, the Chief proposes it to replace or join the 6/6 rule, as a LEARNINGS row with the evidence. If it doesn't, say so plainly.\n\n**Output:** `05_Analytics/scorecard/BREAKOUT_SCORE_2026-12.md` (method, data, accuracy) and the dataset as JSON beside it.\n\n**Rules:**\n- Spend no more than 100 vidIQ credits, with each call recorded. The balance is about 700 and renews on 30 Dec.\n- Never play a public video.\n- No change to `scorecard.py`'s live gate in this job. A code change comes later, as a reviewed PR.\n",
       "ref": "",
@@ -504556,12 +504556,25 @@
           "at": "2026-12-10T23:56Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-11T00:03Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-11T07:50:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Gather hit and dud videos from breakout channels and ours, find which pre-publish signals separate them, score the test films blind",
       "due": "2026-12-14T12:00:00Z",
       "kind": "review",
-      "plain": "Builds a score we can check before publishing that predicts which videos will take off, and tests it on this month's films"
+      "plain": "Builds a score we can check before publishing that predicts which videos will take off, and tests it on this month's films",
+      "rerouted_from": {
+        "needs": "cloud",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     },
     {
       "id": "J5438",
