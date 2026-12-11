@@ -1,5 +1,5 @@
 {
-  "next_id": 5501,
+  "next_id": 5502,
   "jobs": [
     {
       "id": "J0001",
@@ -505587,6 +505587,11 @@
           "at": "2026-12-11T06:16Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-11T12:20:00Z"
+        },
+        {
+          "at": "2026-12-11T12:21Z",
+          "by": "relay",
+          "what": "condition verification queued: J5501"
         }
       ],
       "remaining_action": "HOS PR #1025 and OWB PR #1871 opened; park for Claude cloud vidIQ title score (<=10 cr, unavailable on macbook-2) and Chief merge",
@@ -505617,10 +505622,11 @@
       "hold": {
         "type": "input",
         "condition": "rechecked by claudecode J5478 at 06:20Z: still unmet. HOS PR #1025 and OWB PR #1871 both OPEN (unmerged, Chief merge). vidIQ title score (new 'The Dentist Who Proved Anesthesia After Students Called It a Fake' vs current 'Anesthesia: The Day Surgery Stopped Hurting', <=10 cr) not recorded anywhere (PR #1871 diff + both PR comments say pending; 0/10 cr spent); vidIQ MCP unavailable on the Mini too. Needs Claude cloud vidIQ run, then Chief merges. No live video changed.",
-        "check_at": "2026-12-11T12:20:00Z",
+        "check_at": "2026-12-11T13:21:04+00:00",
         "last_recheck": "J5478",
         "checked_at": "2026-12-11T06:16:50+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5501"
       }
     },
     {
@@ -510881,6 +510887,37 @@
       "taskKeys": [
         "WW2:022"
       ]
+    },
+    {
+      "id": "J5501",
+      "title": "Verify condition for J5435",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5435: rechecked by claudecode J5478 at 06:20Z: still unmet. HOS PR #1025 and OWB PR #1871 both OPEN (unmerged, Chief merge). vidIQ title score (new 'The Dentist Who Proved Anesthesia After Students Called It a Fake' vs current 'Anesthesia: The Day Surgery Stopped Hurting', <=10 cr) not recorded anywhere (PR #1871 diff + both PR comments say pending; 0/10 cr spent); vidIQ MCP unavailable on the Mini too. Needs Claude cloud vidIQ run, then Chief merges. No live video changed.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5435 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-11T12:21Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T12:21Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: HOS PR #1025 and OWB PR #1871 opened; park for Claude cloud vidIQ title score (<=10 cr, unavailable on macbook-2) and Chief merge",
+      "kind": "review",
+      "recheck_of": "J5435",
+      "due": "2026-12-11T13:21:04+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
