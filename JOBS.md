@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5430 | mini | claimed | codex | 2026-12-11T01:55Z | 018 upload · studio · FOH 018 Stuka: switch to the test title before it goes public on 15 Dec |  |
 | J5431 | mini | claimed | macbook-2 | 2026-12-11T01:59Z | 014 picture · assembly · FOH 014 Dambusters: finish the picture edit for Ben's watch (test 2) |  |
 | J5432 | mini | open | – | – | 014 thumbs · thumb · FOH 014 Dambusters: thumbnail for the person-led test title |  |
-| J5433 | mini | open | – | – | 010 picture · assembly · FOH 010 Hobart's Funnies: picture edit for Ben's watch (test 3) |  |
+| J5433 | mini | claimed | macbook | 2026-12-11T01:59Z | 010 picture · assembly · FOH 010 Hobart's Funnies: picture edit for Ben's watch (test 3) |  |
 | J5434 | mini | open | – | – | 010 thumbs · thumb · FOH 010 Hobart's Funnies: thumbnail for the person-led test title |  |
 | J5435 | cloud | open | – | – | 011 upload · listing · HOS 011 Anesthesia: human-story test title and description line 1 |  |
 | J5436 | cloud | blocked | – | – | review · Breakout tests: read the results and report to Ben |  |
