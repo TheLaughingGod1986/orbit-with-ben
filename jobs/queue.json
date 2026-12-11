@@ -504720,13 +504720,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook",
       "since": "2026-12-11T00:11Z",
-      "eta": "2026-12-11T02:11Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-10T23:56Z",
-      "result": "",
+      "result": "Built and validated the 10-point Breakout Score in PR #1872 (05_Analytics/scorecard/BREAKOUT_SCORE_2026-12.md + BREAKOUT_SCORE_2026-12.json, 645 longs across 14 breakout channels [8 train / 6 strictly held-out] + 39 own longs). Train mean r=+0.193 (6/8 positive, p=0.001); unseen holdout replicates on 5/6 channels (mean r=+0.091, median +0.142, WC-AUC=0.561, p=0.099; 8-10/10 hit 62.5% 2x breakouts vs 24.4% at 0-3/10); 9/9 clean separation on Claude's validation set. On our own 39 longs neither 6/6 nor 10-pt separates past views because none broke out. Verdict: keep as shadow score only (scorecard.py untouched), test blind December predictions in J5436 (24 Dec). Blind scores recorded in 05_Analytics/tests/BREAKOUT_TESTS_2026-12.md: Every Planet 8/10, SLEEP01 7/10, Stuka 7/10, Mosquito control 6/10, Dambusters 6/10 (7 w/ thumb B), Hobart's Funnies 5/10, HOS 011 3/10 provisional (6 w/ thumb). 0 additional vidIQ credits spent (50/100 used by Claude, 50 left); 0 public videos played.",
       "history": [
         {
           "at": "2026-12-10T23:56Z",
@@ -504787,6 +504787,11 @@
           "at": "2026-12-11T00:27Z",
           "by": "claude",
           "what": "Ben, 11 Dec: 'And we score the hook, thumbnail and the rest that helps?' Yes. Add, with the same hit-versus-flop test:\n(7) Opening hook, from transcripts only (vidIQ video transcript; never play a video): does line 1 state the stakes or question in the title's words, is there a concrete payoff hint by 0:20, does every sentence to 0:30 add a new fact, and is there no meta-promise or restated hook? Score our scripts the same way before VO.\n(8) Thumbnail, from images (vidIQ get images or thumbnail score, plus thumb_preview.py --score): one clear real subject, a person or face where the story has one, 2-3 words that don't repeat the title, strong contrast, readable at 168 px.\n(9) Anything else measurable before publishing that separates hits from flops, e.g. chapter titles as story beats, or description line 1. Keep only what predicts.\nvidIQ cap raised from 100 to 200 credits, for transcripts and thumbnails. Balance about 650, renewing 30 Dec."
+        },
+        {
+          "at": "2026-12-11T00:29Z",
+          "by": "macbook",
+          "what": "done: Built and validated the 10-point Breakout Score in PR #1872 (05_Analytics/scorecard/BREAKOUT_SCORE_2026-12.md + BREAKOUT_SCORE_2026-12.json, 645 longs across 14 breakout channels [8 train / 6 strictly held-out] + 39 own longs). Train mean r=+0.193 (6/8 positive, p=0.001); unseen holdout replicates on 5/6 channels (mean r=+0.091, median +0.142, WC-AUC=0.561, p=0.099; 8-10/10 hit 62.5% 2x breakouts vs 24.4% at 0-3/10); 9/9 clean separation on Claude's validation set. On our own 39 longs neither 6/6 nor 10-pt separates past views because none broke out. Verdict: keep as shadow score only (scorecard.py untouched), test blind December predictions in J5436 (24 Dec). Blind scores recorded in 05_Analytics/tests/BREAKOUT_TESTS_2026-12.md: Every Planet 8/10, SLEEP01 7/10, Stuka 7/10, Mosquito control 6/10, Dambusters 6/10 (7 w/ thumb B), Hobart's Funnies 5/10, HOS 011 3/10 provisional (6 w/ thumb). 0 additional vidIQ credits spent (50/100 used by Claude, 50 left); 0 public videos played."
         }
       ],
       "remaining_action": "Screen signals within train channels, freeze 10-point score, validate on 6 held-out channels and 39 own longs",
