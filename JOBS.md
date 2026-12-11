@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5509 | any | open (after J5508) | – | – | 020 script · chief · WW2 020: Chief decision on repaired v04 and both checks |  |
 | J5515 | mini | blocked | gemini | – | studio · Package and upload WW2 014 long v08 (Dambusters: How the Bouncing Bomb Worked) Private, 2026-12-19T17:00Z |  |
 | J5516 | mini | blocked | claudecode | – | studio · Package and upload WW2 010 long v03 (Hobart's Funnies: Why D-Day Needed Custom Tanks) Private, 2026-12-22T17:00Z |  |
-| J5519 | any | open | – | – | assembly · Fix withdrawn approval being restored by tracker overlays; retire J5515 safely | 7628111495 |
+| J5519 | any | claimed | codex | 2026-12-11T20:54Z | assembly · Fix withdrawn approval being restored by tracker overlays; retire J5515 safely | 7628111495 |
 | J5522 | mini | blocked | – | – | studio · OWB calm films: link the sleep film and the Journey film to each other once the sleep film is live |  |
 | J5526 | mini | blocked | – | – | 064 upload · studio · OWB 064 Every Planet: post and pin its comment once it is Public (Wed 16 Dec 18:00Z) |  |
 
