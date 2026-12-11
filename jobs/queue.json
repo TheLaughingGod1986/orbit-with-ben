@@ -508656,10 +508656,10 @@
       "stage": "script",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-11T06:40Z",
+      "eta": "2026-12-11T08:40Z",
       "created_by": "claudecode",
       "created_at": "2026-12-11T06:03Z",
       "result": "",
@@ -508713,6 +508713,11 @@
           "at": "2026-12-11T06:36Z",
           "by": "codex",
           "what": "reopened: J5479 Chief ruling: publication dependency satisfied. PR 1882 is MERGED at reviewed head bf630197be, merge 1ffdaf7a7b2d2aed2f8fc037a9e4474a0d02209b. Full ruling accepted after checking J5385 fresh-read evidence and unchanged v06 narration hash. Gemini Argon now performs only the bounded reconciliation in jobs/reviews/J5475/CHIEF_RULING.md. No script/claims/production PASS; all separate market, lane, voice/date and Ben-watch holds preserved."
+        },
+        {
+          "at": "2026-12-11T06:40Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Reconcile the final Atlantic Wall text checks and record the accepted outside read",
@@ -508727,7 +508732,15 @@
       },
       "open_claim": true,
       "for": "gemini",
-      "model": "gemini-argon"
+      "model": "gemini-argon",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-11T06:40Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J5476",
