@@ -505072,6 +505072,11 @@
           "at": "2026-12-11T04:38Z",
           "by": "claudecode",
           "what": "step 3 of 4 done: picture_qa v03 PASS: 0 of 152 cuts fail, 28 to look at (mostly our graphics with no pool title). Staging done: iCloud copy SHA ab762316 OK, R2 upload, watch registered."
+        },
+        {
+          "at": "2026-12-11T04:39Z",
+          "by": "claudecode",
+          "what": "waits on Ben: Watch the Hobart's Funnies film (cut v03) and say OK or what to change (by 2026-12-20 18:00 London)"
         }
       ],
       "remaining_action": "Look at picture_qa v03 review sheet, then set Ben's watch card",
@@ -505093,7 +505098,17 @@
       },
       "taskKeys": [
         "WW2:010"
-      ]
+      ],
+      "awaits_ben": {
+        "what": "Watch the Hobart's Funnies film (cut v03) and say OK or what to change",
+        "file": "WW2 UAT/010_Hobarts-Funnies-Specialist-Assault-Tanks-D-Day/hobarts_funnies_cut_captions_v03.mp4",
+        "version": "v03",
+        "due": "2026-12-20T18:00Z",
+        "airs": "2026-12-22T17:00Z",
+        "ifNot": "airs Tue 5 Jan instead",
+        "card": "WW2:010",
+        "type": "long"
+      }
     },
     {
       "id": "J5434",
