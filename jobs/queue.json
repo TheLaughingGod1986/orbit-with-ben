@@ -462083,6 +462083,11 @@
           "at": "2026-12-11T00:03Z",
           "by": "relay",
           "what": "condition verification queued: J5438"
+        },
+        {
+          "at": "2026-12-11T00:24Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-11T07:00:00Z"
         }
       ],
       "remaining_action": "Await the corrected replacement Pluto Short and independent approval; both current candidates remain FIX",
@@ -462105,10 +462110,12 @@
         "OWB:034"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "J4944 independent review completed locally: replacement Short 5 remains FIX. Await privacy-reviewed publication, J5301 loop-validator repair and its downstream Short repair, then independent review and explicit Short PASS. Short 4 FIX and worker 4/4 history remain unchanged.",
-        "check_at": "2026-12-11T01:03:26+00:00",
-        "recheck_task": "J5438"
+        "type": "input",
+        "condition": "J4944 FIX published (PR #1844 merged 10 Dec 09:47Z). Still unmet (J5438, 11 Dec 00:27Z): J5301 loop-validator repair and J5302 replacement Short repair both open and unclaimed, no PRs; then independent review and explicit Short PASS. Short 4 FIX and worker 4/4 history unchanged.",
+        "check_at": "2026-12-11T07:00:00Z",
+        "last_recheck": "J5438",
+        "checked_at": "2026-12-11T00:24:06+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-06T03:04Z"
     },
