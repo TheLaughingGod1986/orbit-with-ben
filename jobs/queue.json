@@ -1,5 +1,5 @@
 {
-  "next_id": 5534,
+  "next_id": 5535,
   "jobs": [
     {
       "id": "J0001",
@@ -514056,6 +514056,37 @@
           "number": "HOS"
         }
       ]
+    },
+    {
+      "id": "J5534",
+      "title": "Publish J5080 via Claude Code after privacy review (4e1300771c)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Codex finished J5080 but could not push it. Standing route (AGENTS.md, Ben 24 Nov 2026), queued by the relay.\nworktree: /private/tmp/J5080-ww2\nbranch: codex/J5080-reset\ncommit: 4e1300771cedc38562948e0df673dfcc14a807c8\nrepo: ww2 (treat it as PUBLIC)\n1. Read J5080. If it is cancelled, or this commit is already on origin or in a PR, record that and close this job without pushing.\n2. Check the branch head is that commit and read the WHOLE diff against origin/main: a privacy review for a PUBLIC repo (no email, account id, token, key, password, revenue or payment figure, personal detail, private hostname or raw Studio export). A diff that fails is parked for the Chief with the reason, never pushed.\n3. Push that branch without force and open a PR to main, or update the PR it already has.\n4. Block this job as: parked for Chief: merge PR #<n> (head <sha>, privacy review clean). No ruling, no generation, no spend, no live video change.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-11T19:41Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T19:41Z",
+          "by": "relay",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Privacy-review and publish J5080's commit, then park the PR for merge",
+      "for": "claudecode",
+      "kind": "assembly",
+      "publish_key": "ww2@4e1300771c",
+      "mini_only": true
     }
   ],
   "focus": [
