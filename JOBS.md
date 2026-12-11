@@ -95,7 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5380 | mini | blocked | claudecode | – | review · Field Order History: did Mosquito and Stuka kickstart growth? If not, strategy review for Ben |  |
 | J5385 | any | blocked | codex | – | 021 sources · for codex · review · `gpt-6-astra` · WW2 021: independently verify J5378 corrections on final v06 | J5378 Chief FIX; J5384 corrections |
 | J5431 | mini | open | – | – | 014 picture · assembly · FOH 014 Dambusters: finish the picture edit for Ben's watch (test 2) |  |
-| J5433 | mini | open | – | – | 010 picture · assembly · FOH 010 Hobart's Funnies: picture edit for Ben's watch (test 3) |  |
+| J5433 | mini | claimed | macbook-2 | 2026-12-11T05:06Z | 010 picture · assembly · FOH 010 Hobart's Funnies: picture edit for Ben's watch (test 3) |  |
 | J5435 | mini | blocked | macbook-2 | – | 011 upload · listing · HOS 011 Anesthesia: human-story test title and description line 1 |  |
 | J5436 | cloud | blocked | – | – | review · Breakout tests: read the results and report to Ben |  |
 | J5443 | mini | blocked | codex | – | 019 edit · assembly · WW2 019 P-38: assemble the film for Ben's watch on the patched narration |  |
