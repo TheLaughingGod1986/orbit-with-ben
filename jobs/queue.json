@@ -509878,26 +509878,31 @@
           "at": "2026-12-11T09:35Z",
           "by": "gemini",
           "what": "step 0 of 6 done: Verified J01_Journey_v03.mp4 (24fps, 3502.30s): Part 1 card ends 00:52:15, crossfade 00:52:16-00:53:03, full DSCOVR Earth 00:53:04, VO 'Right now, you are moving.' starts 52.78s. Live API shows PT58M23S and en-GB standard serving (J5444)."
+        },
+        {
+          "at": "2026-12-11T09:37Z",
+          "by": "gemini",
+          "what": "step 2 of 6 done: Resumed J5489 from NAS handoff_state.json; reloaded live Studio 9223 + Data API at 09:36Z (+36m post-save): still VIDEO_PROCESSING_STATUS_PROCESSING, API PT58M23S, T040 still Running (13 views since test start), en-GB serving. Monitoring for completion."
         }
       ],
-      "remaining_action": "Reloading live Studio 9223 for ileYnHpLLCU to inspect T040, duration, chapters, captions, end screen, and Editor trim availability",
+      "remaining_action": "Waiting for YouTube Studio Editor processing of Cut A (saved 08:59:56Z; still VIDEO_PROCESSING_STATUS_PROCESSING at 09:36Z, +36m)",
       "due": "2026-12-11T18:00:00Z",
       "kind": "studio",
       "plain": "Cuts the confusing first minute off the live Journey film in YouTube's own editor, so viewers start on Earth instead of leaving",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 6,
-        "at": "2026-12-11T09:35Z",
+        "at": "2026-12-11T09:37Z",
         "by": "gemini",
         "plan": [
-          "Inspect live Studio state and exact Cut A frame",
-          "Apply Cut A in Studio Editor and save",
-          "Wait for YouTube processing to finish",
-          "Shift description chapters and verify captions/end screen",
-          "Read back live state and record trim_J5489",
-          "Open PR and report on studio thread"
+          "Inspect source frame & reload Studio",
+          "Cut A in Studio Editor & save",
+          "Wait for Studio processing",
+          "Retime description chapters & verify captions/end screen",
+          "Read back live Studio & API state",
+          "Commit trim receipt & open PR"
         ],
-        "note": "Verified J01_Journey_v03.mp4 (24fps, 3502.30s): Part 1 card ends 00:52:15, crossfade 00:52:16-00:53:03, full DSCOVR Eart"
+        "note": "Resumed J5489 from NAS handoff_state.json; reloaded live Studio 9223 + Data API at 09:36Z (+36m post-save): still VIDEO_"
       }
     },
     {
