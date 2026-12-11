@@ -1,5 +1,5 @@
 {
-  "next_id": 5451,
+  "next_id": 5452,
   "jobs": [
     {
       "id": "J0001",
@@ -505784,6 +505784,36 @@
         ],
         "note": "Since J5132: only OWB 034 short01_testA_opening touched (upload package only); v02 render 17 Nov gated PASS x3. HOS chan"
       }
+    },
+    {
+      "id": "J5451",
+      "title": "WW2 020: reconcile exact-query search evidence before package lock",
+      "needs": "cloud",
+      "repo": "ww2",
+      "body": "Before WW2:020 package/script lock, reconcile Rule 2 using one exact query consistently. Read REVISION_SPEC_J5341.md and CHIEF_RULING_J5341.md. Q1 Bletchley Park: How Was Enigma Cracked? is editorially preferred, not locked. Measure BOTH how was enigma cracked and how was enigma cracked at bletchley park: exact-query monthly volume, geography, autocomplete and signed-out first ten results with URLs/dates/channel size and justified old/small/off-target count. The shorter query's autocomplete cannot inherit the longer query's dated 4/10 gap or broad bletchley park volume. Require >=3 beatable results for the chosen query; record unknown/zero exactly, never invent demand. Check existing topic/busy/English-market requirements at lock. Use available no-incremental-cost research access only; no paid/credit-consuming tool calls, top-up, playback or live edits under this job. If metrics cannot be obtained without spend, record exact access failure and return a specific alternative query/package recommendation to the elected Chief; do not claim absence of demand from tool unavailability. Save a dated evidence receipt in the film, with a Rule 2 recommendation. J5448 must read this result as an additional mandatory prerequisite alongside J5446 and J5447. If an external access condition is genuinely changing, use a typed hold with a named condition and check within 24 hours; no generic retry loop. No narration/VO or production permission; existing 30 December credit condition unchanged.\n",
+      "ref": "",
+      "film": "020",
+      "stage": "script",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-11T01:27Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T01:27Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Measure matching question volume and page-one gap before the package can lock",
+      "kind": "review",
+      "plain": "Checking which Enigma question people search for and whether the film can rank for it",
+      "cloud_only": true
     }
   ],
   "focus": [
