@@ -510993,9 +510993,14 @@
           "at": "2026-12-11T14:10Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T14:10Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Complete J5457 independent non-producer review of corrected P-38 v01c film (pinned to codex), then obtain elected-Chief final edit ruling before Ben watch deliver",
+      "remaining_action": "Checking whether J5457 review and Chief edit PASS exist",
       "kind": "review",
       "recheck_of": "J5443",
       "due": "2026-12-11T15:10:04+00:00",
@@ -511013,9 +511018,15 @@
         "of": 3,
         "at": "2026-12-11T14:10Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J5443 history",
+          "Check J5457 and edit ruling",
+          "Record recheck"
+        ]
+      },
+      "taskKeys": [
+        "WW2:010"
+      ]
     }
   ],
   "focus": [
