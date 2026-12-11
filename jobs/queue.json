@@ -1,5 +1,5 @@
 {
-  "next_id": 5477,
+  "next_id": 5478,
   "jobs": [
     {
       "id": "J0001",
@@ -508635,6 +508635,35 @@
       "remaining_action": "WW2 021: lane, hook and top-market refresh after bigChannelUntil",
       "kind": "facts",
       "plain": "Re-check competing Atlantic Wall videos and audience countries once the big-channel window ends"
+    },
+    {
+      "id": "J5477",
+      "title": "WW2 021: exact package and script lock decision (after text gate + lane refresh)",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "# Atlantic Wall: exact package and script lock decision (after text gate and lane refresh)\n\nRequires J5475 (v06 text gate) and J5476 (lane/markets refresh) both done. Follows J5472 (claudecode, 11 Dec 2026; WW2 021 CHIEF_RULING_J5472.md). Inspect both prerequisite deliverables at exact heads; incomplete = not accepted.\n\nLock title (Atlantic Wall: Why the Coast Broke in Hours, 43 chars) + thumbnail B (26-G-2398, 021_J5467_B_pak43_clean_v01.jpg sha256 d21ffde086fbd6cd4f89cb7ed582055edc0fbb96294dda5a60c18f21e321ac25) + script NARRATION_v06 (dbeed997c5eb3b45e82cbb04d4a031f0391d51a733ceb70be9d1e91209e7c85f) only if: lane not RED (no >=100k long inside 7 days), Rule 2 direct markets pass (US/UK/CA/AU/IE/NZ in top 3 or US >= 3,000/mo), hook crowding < 5, and the v06 text gate is met. Otherwise concrete FIX (later slot for a red lane) or no-go if markets fail; no parked-for-Chief loop.\n\nMerge only owner/main same-repo clean diffs at checked heads with green checks. Preserve J5319 DONE, 2,400-mile title hold, 30 Dec ElevenLabs credit/date hold, image/rights/render gates and Ben watch. No VO, credit spend, generation, upload, schedule or YouTube change.\n",
+      "ref": "J5472 ruling; J5475; J5476",
+      "film": "021",
+      "stage": "topic",
+      "after": "J5476",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-11T06:04Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T06:04Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 021: exact package and script lock decision (after text gate + lane refresh)",
+      "kind": "chief",
+      "plain": "Decide whether the Atlantic Wall title, thumbnail and script can be locked"
     }
   ],
   "focus": [
