@@ -504518,16 +504518,21 @@
           "at": "2026-12-11T00:18Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Built 1280x720 masters on NAS, ran thumb_preview.py long, and visually verified both options at 168x94 with simulated 23:37 badge; all hashes match"
+        },
+        {
+          "at": "2026-12-11T00:19Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Recorded SOURCES_J5434.md, REVIEW_J5434.md, BUILD_MANIFEST.json, NAS_MANIFEST.json, build_j5434.py, and status.json in clean worktree; byte-exact repro and pr_checks.py PASS"
         }
       ],
-      "remaining_action": "Writing SOURCES_J5434.md, REVIEW_J5434.md, and updating 010/status.json in clean worktree",
+      "remaining_action": "Pushing branch, opening WW2 PR, posting report to studio thread, and finishing J5434",
       "due": "2026-12-19T18:00:00Z",
       "kind": "thumb",
       "plain": "Makes a thumbnail for the Hobart's Funnies test film that matches its story-style title",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-11T00:18Z",
+        "at": "2026-12-11T00:19Z",
         "by": "gemini",
         "plan": [
           "Source and verify archive photos",
@@ -504536,7 +504541,7 @@
           "Record sources, hashes, and status",
           "Run checks, open PR, and report"
         ],
-        "note": "Built 1280x720 masters on NAS, ran thumb_preview.py long, and visually verified both options at 168x94 with simulated 23"
+        "note": "Recorded SOURCES_J5434.md, REVIEW_J5434.md, BUILD_MANIFEST.json, NAS_MANIFEST.json, build_j5434.py, and status.json in c"
       },
       "taskKeys": [
         "WW2:010"
