@@ -239,14 +239,15 @@ Studio reads for Shorts aired in the last 14 days. Stayed to watch: PASS 60%+, W
 
 | Short | Age | Studio views | Stayed | Verdict | Avg viewed | Verdict |
 |---|---:|---:|---:|---|---:|---|
-| [What Will the Night Sky Look Like When Gliese 710 Arrives?](https://youtu.be/lsOCcIYCud0) | 43 h (early) | 1104 | 38.6% | MISS | 94.7% | PASS |
-| [Was Pluto a Frozen Fossil Where Nothing Changes?](https://youtu.be/fpc_Z3RkN_U) | 3 d | 427 | 32.9% | MISS | 70.2% | PASS |
-| [How Close Will Gliese 710 Come to the Sun?](https://youtu.be/BTuL_QBbEgY) | 5 d | 1285 | 35.0% | MISS | 175.0% | LOOP |
-| [What Happens When Earth's Magnetic Field Flips?](https://youtu.be/5qw8oW5Pwpc) | 6 d | 497 | 47.4% | WATCH | 75.8% | PASS |
+| [How Many Geminids Can You See on December 13?](https://youtu.be/8A81QH9kNAA) | 20 h (early) | 384 | 33.8% | MISS | 67.0% | WATCH |
+| [What Will the Night Sky Look Like When Gliese 710 Arrives?](https://youtu.be/lsOCcIYCud0) | 44 h (early) | 1190 | 39.0% | MISS | 97.5% | PASS |
+| [Was Pluto a Frozen Fossil Where Nothing Changes?](https://youtu.be/fpc_Z3RkN_U) | 3 d | 431 | 33.1% | MISS | 70.5% | PASS |
+| [How Close Will Gliese 710 Come to the Sun?](https://youtu.be/BTuL_QBbEgY) | 5 d | 1290 | 35.2% | MISS | 174.0% | LOOP |
+| [What Happens When Earth's Magnetic Field Flips?](https://youtu.be/5qw8oW5Pwpc) | 6 d | 501 | 47.5% | WATCH | 75.8% | PASS |
 | [What Will NASA's Roman Telescope Reveal on Dec 7?](https://youtu.be/71tXqugE-AI) | 7 d | 283 | 30.0% | MISS | 116.4% | LOOP |
 | [Could You Survive Stepping Onto Saturn's Moon Titan?](https://youtu.be/BLCuJ4EKic4) | 8 d | 645 | 11.9% | MISS | 47.2% | MISS |
 | [Why Will Gliese 710's Comets Arrive After It Has Gone?](https://youtu.be/xvarZP2aYyE) | 10 d | 355 | 32.6% | MISS | 62.5% | WATCH |
 | [Where Will the 2027 Total Solar Eclipse Last Over Six Minutes?](https://youtu.be/MScK2CK2ZFg) | 12 d | 534 | 30.3% | MISS | 76.4% | PASS |
 | [The Nearest Star Is a Cherry Past Cairo. How Do We Know?](https://youtu.be/aAUgIGEuPwQ) | 13 d | 278 | 29.1% | MISS | 74.5% | PASS |
 
-Stayed to watch: 0 of 9 judged Shorts at 60%+. Average viewed: 7 of 9 at 70%+.
+Stayed to watch: 0 of 10 judged Shorts at 60%+. Average viewed: 7 of 10 at 70%+.
