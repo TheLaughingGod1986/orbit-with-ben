@@ -512484,9 +512484,14 @@
           "at": "2026-12-11T18:37Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: No earlier 010 upload (UPLOADS.json, results, live FOH list of 13). FOH 22 Dec 17:00Z free (only 12 and 15 Dec scheduled). Master SHA ab762316... and thumb A SHA f73c8fab... match the manifest."
+        },
+        {
+          "at": "2026-12-11T18:38Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: UPLOADED as vmGsNriZV4g (Private, publishAt 2026-12-22T17:00Z, thumb A, playlist PLPPi-oWEDYtA). DO NOT UPLOAD AGAIN."
         }
       ],
-      "remaining_action": "Uploading v03 as NEW Private video scheduled 22 Dec 17:00Z (tmux j5516-upload); DO NOT UPLOAD AGAIN, check ~/_desk/logs/J5516-upload.log",
+      "remaining_action": "Read back vmGsNriZV4g; add en-GB captions if missing; record UPLOADS + status.json via PR",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -512512,9 +512517,9 @@
         "WW2:010"
       ],
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-11T18:37Z",
+        "at": "2026-12-11T18:38Z",
         "by": "claudecode",
         "plan": [
           "Check no earlier upload + slot + master hash",
@@ -512522,7 +512527,7 @@
           "Read back + finish captions/lang/playlist",
           "Record UPLOADS + status via PR"
         ],
-        "note": "No earlier 010 upload (UPLOADS.json, results, live FOH list of 13). FOH 22 Dec 17:00Z free (only 12 and 15 Dec scheduled"
+        "note": "UPLOADED as vmGsNriZV4g (Private, publishAt 2026-12-22T17:00Z, thumb A, playlist PLPPi-oWEDYtA). DO NOT UPLOAD AGAIN."
       }
     },
     {
