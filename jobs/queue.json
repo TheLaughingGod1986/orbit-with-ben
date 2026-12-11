@@ -512584,16 +512584,21 @@
           "at": "2026-12-11T17:44Z",
           "by": "codex",
           "what": "step 1 of 4 done: Traced the changes override being overwritten by ask and approved_from overlays; Dambusters is WW2:014. Implementing a final durable hold after overlays, plus root-relative delivery overrides."
+        },
+        {
+          "at": "2026-12-11T17:47Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: 107 related tests passed (1 optional live fixture skipped), with unrelated UAT history enrichment isolated. Current-record dry plans produce no v08 action blocked/cancelled/+4d/+30d. Independent Gemini review rejected by automatic approval review; J5515 remains held."
         }
       ],
-      "remaining_action": "Fix final approval precedence and exercise tracker and delivery regressions",
+      "remaining_action": "Commit repair and obtain reviewed publication before retiring the withdrawn upload",
       "due": "2026-12-11T20:00:00Z",
       "kind": "assembly",
       "plain": "Stop a withdrawn film approval from creating an upload task",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-11T17:44Z",
+        "at": "2026-12-11T17:47Z",
         "by": "codex",
         "plan": [
           "Reproduce withdrawn approval",
@@ -512601,7 +512606,7 @@
           "Review and merge repair",
           "Verify running tracker and retire duplicate guard"
         ],
-        "note": "Traced the changes override being overwritten by ask and approved_from overlays; Dambusters is WW2:014. Implementing a f"
+        "note": "107 related tests passed (1 optional live fixture skipped), with unrelated UAT history enrichment isolated. Current-reco"
       },
       "taskKeys": [
         "WW2:014"
