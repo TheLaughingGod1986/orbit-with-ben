@@ -1,5 +1,5 @@
 {
-  "next_id": 5460,
+  "next_id": 5461,
   "jobs": [
     {
       "id": "J0001",
@@ -485714,6 +485714,11 @@
           "at": "2026-12-10T18:45Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-10T20:45:00Z"
+        },
+        {
+          "at": "2026-12-11T02:52Z",
+          "by": "relay",
+          "what": "condition verification queued: J5460"
         }
       ],
       "remaining_action": "Wait for J5305 evidence PR and elected-Chief acceptance of J3532/J5305 to lift HOS holds, then independent Chief (codex or grok) reviews replacement HOS PR #1024 (73547f64) and rules on row 63 take 8",
@@ -485738,10 +485743,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (claudecode J5403, 18:47Z; prior J5370 14:40Z). J5305 and J3532 are still BLOCKED. The J5305 receipt hold was recorded MET (J5365/J5376), but Codex's 15:04Z reopen was refused because of the chief_relay.elected_for stale-review-delegation bug, and there is no held-authority repair job in the queue (checked up to J5403). There is no J5305 privacy-checked evidence PR: HOS origin/main is 170afffd, the only open HOS PRs are #1024 (73547f64) and #180, and there is no new HOS #694 comment on J3532/J5305 (latest is gemini 009 autopsy at 18:17Z). No elected-Chief acceptance lifting the HOS holds (J4643/J5202/J5296) is recorded on #1775. Chief next: fix the held-review authority path, reopen J5305, accept its evidence PR, close J3532 and lift the HOS holds. Then an independent Chief (codex or grok; not claude/claudecode or gemini) rules on HOS PR #1024 at 73547f64, with the independence, media, KEEP, J5200 and unchanged-hold gates intact. OWB PR #1810 merged 8 Dec. J3532-guard expires ~20:29Z; unresolved isolation goes to the elected Chief by 19:30Z. £0 / 0 credits; no upload, spend or schedule change.",
-        "check_at": "2026-12-10T20:45:00Z",
+        "check_at": "2026-12-11T03:52:47+00:00",
         "last_recheck": "J5403",
         "checked_at": "2026-12-10T18:45:43+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5460"
       },
       "escalated_at": "2026-12-08T14:34Z"
     },
@@ -506806,6 +506812,37 @@
           "Post studio thread report"
         ]
       }
+    },
+    {
+      "id": "J5460",
+      "title": "Verify condition for J5202",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5202: NOT MET (claudecode J5403, 18:47Z; prior J5370 14:40Z). J5305 and J3532 are still BLOCKED. The J5305 receipt hold was recorded MET (J5365/J5376), but Codex's 15:04Z reopen was refused because of the chief_relay.elected_for stale-review-delegation bug, and there is no held-authority repair job in the queue (checked up to J5403). There is no J5305 privacy-checked evidence PR: HOS origin/main is 170afffd, the only open HOS PRs are #1024 (73547f64) and #180, and there is no new HOS #694 comment on J3532/J5305 (latest is gemini 009 autopsy at 18:17Z). No elected-Chief acceptance lifting the HOS holds (J4643/J5202/J5296) is recorded on #1775. Chief next: fix the held-review authority path, reopen J5305, accept its evidence PR, close J3532 and lift the HOS holds. Then an independent Chief (codex or grok; not claude/claudecode or gemini) rules on HOS PR #1024 at 73547f64, with the independence, media, KEEP, J5200 and unchanged-hold gates intact. OWB PR #1810 merged 8 Dec. J3532-guard expires ~20:29Z; unresolved isolation goes to the elected Chief by 19:30Z. £0 / 0 credits; no upload, spend or schedule change.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5202 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-11T02:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T02:52Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for J5305 evidence PR and elected-Chief acceptance of J3532/J5305 to lift HOS holds, then independent Chief (codex or grok) reviews replacement HOS PR #1024 ",
+      "kind": "review",
+      "recheck_of": "J5202",
+      "due": "2026-12-11T03:52:47+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
