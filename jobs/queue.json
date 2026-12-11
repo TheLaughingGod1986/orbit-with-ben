@@ -509620,13 +509620,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-11T09:06Z",
-      "eta": "2026-12-11T11:06Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-11T08:36Z",
-      "result": "",
+      "result": "Opened OWB PR #1887 (branch macbook/J5487, commit 54f74bb571) with read-only HOS writer receipts jobs/reviews/J5486/MACBOOK_SLOT1.json and jobs/reviews/J5486/MACBOOK_SLOT2.json. Slot 1 (~/_desk/worker/history-of-science): HEAD/main=170afffd, origin/main=e6eb2811, has_object=true post-fetch (false pre-fetch), local_refs_containing=[], rescue_refs_containing=[], unpushed_counts={}, dirty=0, stash=0. Slot 2 (~/_desk/worker/slot2/history-of-science): HEAD/main/origin_main=e6eb2811, has_object=true, local_refs_containing=[refs/heads/main e6eb2811], rescue_refs_containing=[], unpushed_counts={main: 0}, dirty=0, stash=0 (macbook/J5435 at 8f90c031 clean). test_email_ratchet.py 8/8 OK; all checkouts clean on main; no HOS mutations.",
       "history": [
         {
           "at": "2026-12-11T08:36Z",
@@ -509667,6 +509667,11 @@
           "at": "2026-12-11T09:13Z",
           "by": "macbook-2",
           "what": "step 4 of 5 done"
+        },
+        {
+          "at": "2026-12-11T09:14Z",
+          "by": "macbook-2",
+          "what": "done: Opened OWB PR #1887 (branch macbook/J5487, commit 54f74bb571) with read-only HOS writer receipts jobs/reviews/J5486/MACBOOK_SLOT1.json and jobs/reviews/J5486/MACBOOK_SLOT2.json. Slot 1 (~/_desk/worker/history-of-science): HEAD/main=170afffd, origin/main=e6eb2811, has_object=true post-fetch (false pre-fetch), local_refs_containing=[], rescue_refs_containing=[], unpushed_counts={}, dirty=0, stash=0. Slot 2 (~/_desk/worker/slot2/history-of-science): HEAD/main/origin_main=e6eb2811, has_object=true, local_refs_containing=[refs/heads/main e6eb2811], rescue_refs_containing=[], unpushed_counts={main: 0}, dirty=0, stash=0 (macbook/J5435 at 8f90c031 clean). test_email_ratchet.py 8/8 OK; all checkouts clean on main; no HOS mutations."
         }
       ],
       "remaining_action": "Writing MACBOOK_SLOT1.json and MACBOOK_SLOT2.json receipts and opening PR",
