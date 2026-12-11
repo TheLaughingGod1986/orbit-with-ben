@@ -52,7 +52,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4340 | mini | blocked | gemini | – | 033 upload · for gemini · studio · OWB 033 Short 3 (69v9sLTwkMI): set Related video to the 033 long once it is public |  |
 | J4484 | mini | blocked | codex | – | 064 upload · studio · OWB 064 Short 3: set Related after parent long is public |  |
 | J4505 | mini | blocked | – | – | 009 picture · qa · WW2 009 Pedestal: non-producer watch and listen of first cut v01 |  |
-| J4536 | mini | blocked | codex | – | 005 upload · studio · WW2 005: hold scheduled Facebook clip pending required AI label |  |
 | J4643 | mini | blocked | gemini | – | 011 picture · for codex · qa · `gpt-6-astra` · HOS 011 / J4636: Review all anesthesia scenes before the final edit | J4636 |
 | J4644 | mini | open (after J4643) | – | – | 011 edit · assembly · HOS 011 / J4636: Build and check the finished anesthesia film for Ben | J4636 |
 | J4659 | mini | blocked | codex | – | chief · J4656 guarded failed-generation accounting apply after reviewed merge | J4656 |
