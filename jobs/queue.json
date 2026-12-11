@@ -1,5 +1,5 @@
 {
-  "next_id": 5543,
+  "next_id": 5544,
   "jobs": [
     {
       "id": "J0001",
@@ -514897,6 +514897,36 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J5543",
+      "title": "FOH 014: clarify conventional bomb-load captions in Dambusters v11",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief ruling by codex on J5541, 11 December 2026: FIX before acceptance. Worker evidence is retained in merged ww2 PR 469 (a32a066da2066eee742d4d8ecfa9920df0ce96c6), but its ACCEPT recommendation is superseded on the narrow caption issue below. J5535 remains held. No new spend, VO, or YouTube change.\n\nMake a minimal v11 from the hash-verified v10 master (9a9340b8ab92093d890e7ee45b2dc9738bf61c512f8cd65dce790b6272a1b9cf). Preserve all 139 boundaries, sources, credits and audio packets. At row 42 (385.333-393.417s), the spoken introduction names Upkeep while CH 18371 shows a conventional load. The existing caption Lancaster maintenance context leaves the cylinder liable to be read as Upkeep. Required caption: Standard bomb load — not Upkeep. This is an explicit comparison image, not a representation of the named mine. At row 87 (840.667-852.000s), change the same inaccurate maintenance caption to Lancaster bomb load, 1942. No other picture swaps required by this ruling. Confirm both labels remain readable and unclipped at phone size; if the row-42 distinction is still unclear, use a rights-cleared real Upkeep view and revalidate all canonical reuse gaps before rendering, never waive the gap.\n\nWrite V11_CHANGES.md and updated timeline/build report with exact changed rows and new master hash; fix the stale planning status/distinct-asset count in the new MAP (31 if sources unchanged). Keep v09/v10 immutable. Check 139 unchanged boundaries, audio packet identity to v10, decode, polish 0 fails, diagram fraction <=25%, holds <=12s, no consecutive diagrams, first60 all real picture, canonical end-to-start reuse >=60s, upscale <=2.35. Copy and SHA-verify NAS plus WW2 UAT delivery. No listening or moving-video perception is implied.\n\nQueue independent stills acceptance immediately after delivery, citing J5541 and the retained 15-row/source review; its narrow new review covers changed captions and any extra source swaps, technical regressions, current Ben feedback and exact delivery hash. Keep J5535 held until that acceptance. The worker does not give itself PASS. The existing package/watch workflow follows only the accepted version; locate its existing job rather than making a duplicate upload task.\n\nRead fresh Ben feedback on J5504/WW2:014. On the Chief read the only board tick was v08 (11 Dec 16:54:25Z), not v09/v10. Preserve v09 then v10 card positions; append the corrected v11 with explicit fixed notes, never reorder or overwrite old entries. If Ben has since requested changes, include the concrete notes in the handoff. Do not inherit the v08 tick. No upload or schedule authorisation here.\n\nPatch deadline stays 15 Dec 12:00Z; existing watch deadline 17 Dec 18:00Z and missed-slot fallback 2 Jan remain. Use detached rendering if needed. No date hold: inputs are ready now.\n",
+      "ref": "",
+      "film": "014",
+      "stage": "edit",
+      "after": "J5541",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-11T20:42Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T20:42Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Correct the two captions and deliver a checked cut for independent acceptance",
+      "due": "2026-12-15T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Corrects two Dambusters captions so an ordinary bomb load cannot be mistaken for the bouncing bomb"
     }
   ],
   "focus": [
