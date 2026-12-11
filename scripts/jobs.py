@@ -1133,11 +1133,19 @@ def do_progress(job: dict, agent: str, step: int, of: int, at: dt.datetime, note
 
 
 def do_reopen(job: dict, agent: str, note: str, at: dt.datetime) -> None:
-    require_chief(job,agent,at)
+    # Hold release is an elected-role decision, not a stale independent review.
+    # elected_for intentionally delegates stale reviews and can return false for
+    # their elected Chief; an external hold cannot be delegated at all (J4146).
+    if job.get("hold"):
+        slug = chief_relay.job_chain(job)
+        elected = (chief_relay.is_elected_chief(agent, at, slug) if slug
+                   else chief_relay.is_elected_chief(agent, at))
+        if not elected:
+            raise ValueError("Only the elected Chief may release a verified hold")
+    else:
+        require_chief(job,agent,at)
     if job["status"] not in ("blocked", "done", "cancelled"):
         raise ValueError(f"{job['id']} is {job['status']}; only blocked, done or cancelled jobs reopen")
-    if job.get("hold") and not chief_relay.elected_for(agent, at, job):
-        raise ValueError("Only the elected Chief may release a verified hold")
     if job.get("hold") and not str(note or "").strip():
         raise ValueError("Reopening a hold requires current verification evidence in --note")
     job.pop("hold", None)

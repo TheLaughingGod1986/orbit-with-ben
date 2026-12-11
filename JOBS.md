@@ -45,7 +45,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4000 | mini | blocked | gemini | – | studio · J3998 next-film links after Gliese and Uranus become public |  |
 | J4029 | mini | blocked | gemini | – | review · HOS Rule 41 / Learning 43 12 Dec readout (mature 7d windows + immature status) | J4023 |
 | J4089 | mini | blocked | gemini | – | review · Learning 40 December 1 readout and Mars anomaly recheck | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1450 |
-| J4101 | cloud | open | – | – | for claude · review · Chief: Field Order History channel verdict for Ben: films 004-006's first 48 hours with no new Shorts |  |
 | J4111 | mini | blocked | gemini | – | 023 thumbs · studio · Read back T047 Venus v02 thumbnail-only test on VBaYRPp85Sw (14-day) |  |
 | J4114 | mini | blocked | gemini | – | 021 thumbs · studio · Read back T048 Saturn v02 thumbnail-only test on 55AEQwvs36g (14-day) |  |
 | J4115 | mini | blocked | gemini | – | 022 thumbs · studio · Read back T049 Sun v02 thumbnail-only test on h8HGfyShEHI (14-day) |  |
@@ -75,7 +74,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5075 | mini | blocked | gemini | – | 004 upload · studio · FOH 004: 7-day post-retitle impressions read for 54sAav3iMQw ('WW2 Submarine Torpedoes') | J5071 |
 | J5080 | mini | open (after J5075) | – | – | 004 thumbs · studio · FOH 004: deploy Chief-PASSed challenger E '12 HITS' on 54sAav3iMQw after J5075 post-retitle read |  |
 | J5091 | mini | blocked | gemini | – | 018 upload · studio · Ju 87 Stuka (YR4Hbvg5-iw) launch check and pinned source question |  |
-| J5092 | mini | open (after J5091) | – | – | 018 upload · studio · Field Order History analytics read YR4Hbvg5-iw 48h |  |
+| J5092 | mini | blocked | – | – | 018 upload · studio · Field Order History analytics read YR4Hbvg5-iw 48h |  |
 | J5093 | mini | open (after J5092) | – | – | 018 upload · review · Field Order History rules review YR4Hbvg5-iw 48h |  |
 | J5202 | any | blocked | gemini | – | HOS:013 picture · chief · HOS 013 row 63: independent Chief review, merge J5201 VIDEO_PASS (HOS PR #997), rule KEEP on take 8 & OWB PR #1810 cleanup (£0) | J5201 |
 | J5220 | mini | blocked | claudecode | – | studio · OWB J01 (ileYnHpLLCU): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5218 Option A step 2) | J5218 |
@@ -85,60 +84,39 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5229 | mini | blocked | gemini | – | studio · Read back Round-1 thumbnail tests T055, T056, T057 on ziKBPJ6FY0U, m09jUdwC5hk and Yk1tLh23rko (14-day) |  |
 | J5235 | mini | blocked | gemini | – | 005 upload · studio · FOH 005: 7-day post-swap read for St Nazaire (aW1cF9DPcY8) on Challenger E v02 '4 TONS' (9-15 Dec Pacific) | J5232,J5082,ww2#383 |
 | J5288 | mini | blocked | claudecode | – | 023 script · script · WW2 023 Seabees: script v02 fixing J5283 claims check, archive #49, SOURCES URLs, Rule 2/4 and J5284 stranger read |  |
-| J5292 | mini | blocked | codex | – | 020 script · for codex · script · WW2 020 Bletchley Park: script v02 fixing J5289 claims check, archive #25/#26/#32, SOURCES URLs, Rule 2/4 and J5286 stranger read |  |
 | J5296 | mini | blocked | gemini | – | HOS:008 picture · assembly · J4983 follow-up: register 18 HOS main scripts in REGISTRY.json and stage Round-2 stale-worktree cleanup manifest | J4983 |
 | J5301 | mini | open (after J4944) | – | – | 034 edit · assembly · J4944 follow-up: reconcile authorized Short duration with terminal-loop validation |  |
 | J5302 | mini | open (after J5301) | – | – | 034 edit · assembly · J4944 FIX: repair replacement Pluto Short loop and teaching timing |  |
 | J5305 | mini | blocked | claudecode | – | for claudecode · assembly · J3532 continuation: refresh and isolate HOS writers, publish rewrite receipts | J3532 |
 | J5314 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5324 | mini | blocked | gemini | – | 019 vo · qa · WW2 019 P-38: direct audio_input listening review of locked v04b narration (p38_vo_v01) | J5315; ww2-channel PR #396; p38_vo_v01.wav 337f500d |
-| J5328 | mini | open (after J5292) | – | – | 020 script · for claudecode · facts · WW2 020 Bletchley Park: independent non-writer claims recheck of script v02 (CLAIMS_CHECK_v02.md) |  |
-| J5329 | mini | open (after J5292) | – | – | 020 script · for codex · review · WW2 020 Bletchley Park: fresh independent Rule-6 stranger read of script v02 (VIEWER_TEST_v02.md) |  |
+| J5329 | mini | blocked | codex | – | 020 script · for codex · review · WW2 020 Bletchley Park: fresh independent Rule-6 stranger read of script v02 (VIEWER_TEST_v02.md) |  |
 | J5334 | mini | blocked | gemini | – | 022 script · review · WW2 022 Yamato: independent v04 recheck and lock recommendation |  |
-| J5339 | mini | blocked | codex | – | 021 sources · for codex · facts · WW2 021 Atlantic Wall: independent v03 changed-line claims verification | WW2 PR #411 (fd1f19a) |
 | J5341 | mini | open (after J5329) | – | – | 020 script · review · WW2 020: resolve independent v02 checks and search evidence before script lock |  |
 | J5360 | any | blocked | codex | – | 021 script · for codex · review · WW2 021 Atlantic Wall: fresh v04 stranger read | J5354; WW2 PR #420 (1e5b589) |
 | J5364 | mini | blocked | codex | – | 021 script · script · WW2 021 Atlantic Wall: repair three picture mismatches after v04 claims check | J5360 Chief FIX; WW2 PR #422 |
-| J5378 | mini | blocked | codex | – | 021 sources · for codex · review · `gpt-6-astra` · WW2 021 Atlantic Wall: independent v05 final-version review (claims, labels, picture repairs, packaging, readability) | J5364; WW2 PR #428 (b47568c) |
 | J5380 | mini | blocked | claudecode | – | review · Field Order History: did Mosquito and Stuka kickstart growth? If not, strategy review for Ben |  |
-| J5383 | mini | blocked | codex | – | for codex · assembly · Publish J5364 via Claude Code after privacy review (60f1626192) |  |
 | J5385 | any | blocked | codex | – | 021 sources · for codex · review · `gpt-6-astra` · WW2 021: independently verify J5378 corrections on final v06 | J5378 Chief FIX; J5384 corrections |
-| J5389 | mini | blocked | gemini | – | review · Verify condition for J5339 |  |
 | J5397 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (7d): "How Isaac Newton Proved Gravity Using the Moon" (wiyfRnsTfTY) |  |
-| J5398 | mini | claimed | gemini | 2026-12-10T18:46Z | review · `gemini-argon` · Retention autopsy (48h): "Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) |  |
-| J5399 | any | open (after J5388) | – | – | 021 sources · chief · WW2 021: accept delivered Cherbourg label correction and review record | J5391; merged OWB PR1864; WW2 PR432 and PR431 |
+| J5398 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (48h): "Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) |  |
+| J5422 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5329 via Claude Code after privacy review (475ad1874c) |  |
+| J5430 | mini | blocked | codex | – | 018 upload · studio · FOH 018 Stuka: switch to the test title before it goes public on 15 Dec |  |
+| J5431 | mini | open | – | – | 014 picture · assembly · FOH 014 Dambusters: finish the picture edit for Ben's watch (test 2) |  |
+| J5433 | mini | open | – | – | 010 picture · assembly · FOH 010 Hobart's Funnies: picture edit for Ben's watch (test 3) |  |
+| J5435 | mini | blocked | macbook-2 | – | 011 upload · listing · HOS 011 Anesthesia: human-story test title and description line 1 |  |
+| J5436 | cloud | blocked | – | – | review · Breakout tests: read the results and report to Ben |  |
+| J5439 | mini | blocked | gemini | – | studio · First-day check at 6 h: "Experiments That Changed the World (Blood, Germs and Atoms)" (uAomPaOBrM8) |  |
+| J5441 | mini | blocked | gemini | – | review · Verify condition for J5430 |  |
 
 Recently finished:
 
-- J5396 done: First-day check at 48 h: "Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) ("Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) · Orbit With Ben · long · went live Tue 8 Dec 18:00 London
-At 48 h: views 6 · impressions 19 · click rate 0.0% · average viewed 0.0%
-Usual for this channel: click rate 2.2%, average viewed 15.7%
-
-Verdict: USUAL
-  - 6 views at 48 h; the last 7 checked at the same age had 5 (median).
-  - By the next morning it had 1 views; the 10 before it had 2 (median).
-
-What is different about this one
-  - It is 3503 s long; the last 10 longs were 447 to 2858 s.
-
-Do now
-  - Nothing to fix.)
-- J5395 done: Verify condition for J5364 (done)
-- J5394 done: Verify condition for J5066 (J5066 condition NOT MET: live YT Analytics API (WW2) has no retention rows for RqYjADxvJy8 (9 views) or aW1cF9DPcY8 (10 views); control qfc6EBStOfo returns 100 rows. Snapshot 10 Dec agrees. J5066 kept blocked, recheck recorded (last_recheck J5394), next check 2026-12-14T18:00Z. Evidence ~/_desk/J5394/curves_2026-12-10.json.)
-- J5393 done: Verify condition for J4861 (done)
-- J5392 done: Verify condition for J4101 (done)
-- J5391 done: Publish J5385 via Claude Code after privacy review (dd7cc6c029) (Chief KEEP: whole two-file diff privacy-clean; owner/main exact dd7cc6c029 merged in PR1864 as 2bc586f768defe114802fae7ffe14563cfe0966c at 18:21:35Z. No applicable CI for jobs documentation paths; no failed checks. Follow-up J5399 after completed J5388 owns bounded WW2 PR432 acceptance and accepted PR431 record merge. J5385/J5364 dependency holds updated, 20:00Z check preserved. No production PASS, spend or YouTube change.)
-- J5390 done: Verify condition for J5385 (J5385 condition PART MET: codex/j5385-chief-ruling at dd7cc6c029 already pushed, OWB PR #1864 open (J5391), records-only (jobs/reviews/J5385), unmerged. Recorded wait J5385 --type input --recheck J5390, next check 2026-12-10T20:00Z. UNMET: elected Chief merge of #1864, then done J5385 and queue FOLLOWUP_BRIEF.)
-- J5388 done: WW2 021: apply neutral Cherbourg label and verify the record-only delta (done)
-- J5387 done: First-day check at 6 h: "How Many Geminids Can You See on December 13?" (8A81QH9kNAA) ("How Many Geminids Can You See on December 13?" (8A81QH9kNAA) · Orbit With Ben · Short · went live Thu 10 Dec 11:30 London
-At 6 h: views 339 · Studio rank 5 of 10 · shown in feed about 1019 (from 325 feed views) · stayed to watch 31.9% · average viewed 61.3%
-Usual for this channel: stayed to watch 32.9%, average viewed 72.7%
-
-Verdict: USUAL
-  - 339 views at 6 h; the last 10 checked at the same age had 351 (median).
-  - 339 views at 6 h; Studio says the usual for us at this age is 348.
-  - Studio ranks it 5 of 10 against our latest videos at the same age.
-
-Do now
-  - Nothing to fix.)
-- J5386 done: Verify condition for J5383 (done)
+- J5440 done: FOH 014: review the two person-led thumbnail options (Selected A IT BOUNCED for the person-led test; B retained. Reviewed native phone and duration previews, source records and all 10 NAS hashes. Decision and status on main via merged FOH PR 437 (2d2bb661705344399d3c9d1f3d2010017a76046f), checks green. Third crop remains at packaging; J5431 owns edit and Ben watch. No live changes or ledger start.)
+- J5438 done: Verify condition for J4931 (J4931 condition unmet: J4944 FIX published (PR #1844 merged) but J5301 loop-validator repair and J5302 Short repair open/unclaimed, no Short PASS. Recheck recorded on J4931, next 2026-12-11T07:00Z.)
+- J5437 done: Breakout score: build and prove a pre-publish score that predicts which films take off (Built and validated the 10-point Breakout Score in PR #1872 (05_Analytics/scorecard/BREAKOUT_SCORE_2026-12.md + BREAKOUT_SCORE_2026-12.json, 645 longs across 14 breakout channels [8 train / 6 strictly held-out] + 39 own longs). Train mean r=+0.193 (6/8 positive, p=0.001); unseen holdout replicates on 5/6 channels (mean r=+0.091, median +0.142, WC-AUC=0.561, p=0.099; 8-10/10 hit 62.5% 2x breakouts vs 24.4% at 0-3/10); 9/9 clean separation on Claude's validation set. On our own 39 longs neither 6/6 nor 10-pt separates past views because none broke out. Verdict: keep as shadow score only (scorecard.py untouched), test blind December predictions in J5436 (24 Dec). Blind scores recorded in 05_Analytics/tests/BREAKOUT_TESTS_2026-12.md: Every Planet 8/10, SLEEP01 7/10, Stuka 7/10, Mosquito control 6/10, Dambusters 6/10 (7 w/ thumb B), Hobart's Funnies 5/10, HOS 011 3/10 provisional (6 w/ thumb). 0 additional vidIQ credits spent (50/100 used by Claude, 50 left); 0 public videos played.)
+- J5434 done: FOH 010 Hobart's Funnies: thumbnail for the person-led test title (done)
+- J5432 done: FOH 014 Dambusters: thumbnail for the person-led test title (Built both requested archive thumbnails; 168px and duration-badge visual checks complete; masters and originals on NAS with matching SHA-256. FOH PR 437 checks green. Chief selection and merge queued as J5440. No live changes or ledger start.)
+- J5429 done: Verify condition for J5383 (Condition MET: PR1863 merged into main at 2026-12-10T17:06:13Z, exact reviewed head 60f162619224efb4ddf414ec317d8a36ea5e2a7b, merge 9b223b163cb2b809ff9bc783b636cde7e3dc3205; ancestry verified. Reopened J5383 with this evidence per verification brief. J5364 remains held on separate production/approval conditions. No new merge, spend or live changes.)
+- J5428 done: All three channels: why none of our videos take off; shared cause and a fix plan for Ben (done)
+- J5427 done: Verify condition for J5305 (done)
+- J5426 done: Verify condition for J3582 (done)
+- J5425 done: Verify condition for J5288 (done)
