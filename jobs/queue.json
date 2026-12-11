@@ -510750,9 +510750,14 @@
           "at": "2026-12-11T11:41Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-11T11:41Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: 11:41:25Z read-only CDP Storage.getCookies (names only): no c_user/xs in 9222/9223/9224 (9223 only datr, sb)"
         }
       ],
-      "remaining_action": "Check Meta sign-in cookies on the Mini",
+      "remaining_action": "Record unmet condition on J4684 and finish",
       "kind": "review",
       "recheck_of": "J4684",
       "mini_only": true,
@@ -510767,7 +510772,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
         "at": "2026-12-11T11:41Z",
         "by": "claudecode",
@@ -510775,7 +510780,8 @@
           "Read job history",
           "Read Meta cookie names",
           "Record wait + finish"
-        ]
+        ],
+        "note": "11:41:25Z read-only CDP Storage.getCookies (names only): no c_user/xs in 9222/9223/9224 (9223 only datr, sb)"
       }
     }
   ],
