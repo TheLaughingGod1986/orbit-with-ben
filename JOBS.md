@@ -108,7 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5521 | mini | blocked | gemini | – | 010 upload · listing · Correct WW2 010 listing and caption errors before upload |  |
 | J5522 | mini | blocked | – | – | studio · OWB calm films: link the sleep film and the Journey film to each other once the sleep film is live |  |
 | J5523 | mini | open | – | – | 014 edit · for gemini · review · FOH 014 Dambusters v09: independent review (not codex, not claudecode) | ww2 PR #463 |
-| J5524 | mini | open | – | – | review · Verify condition for J5435 |  |
+| J5524 | mini | claimed | claudecode | 2026-12-11T20:27Z | review · Verify condition for J5435 |  |
 
 Recently finished:
 
