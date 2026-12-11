@@ -512479,9 +512479,14 @@
           "at": "2026-12-11T18:36Z",
           "by": "claudecode",
           "what": "step 0 of 4 done: Package PR #462 merged (1e771a4); only a dry-run result exists so far"
+        },
+        {
+          "at": "2026-12-11T18:37Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: No earlier 010 upload (UPLOADS.json, results, live FOH list of 13). FOH 22 Dec 17:00Z free (only 12 and 15 Dec scheduled). Master SHA ab762316... and thumb A SHA f73c8fab... match the manifest."
         }
       ],
-      "remaining_action": "Check for an earlier upload, the 22 Dec slot and the master hash",
+      "remaining_action": "Uploading v03 as NEW Private video scheduled 22 Dec 17:00Z (tmux j5516-upload); DO NOT UPLOAD AGAIN, check ~/_desk/logs/J5516-upload.log",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -512507,9 +512512,9 @@
         "WW2:010"
       ],
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-11T18:36Z",
+        "at": "2026-12-11T18:37Z",
         "by": "claudecode",
         "plan": [
           "Check no earlier upload + slot + master hash",
@@ -512517,7 +512522,7 @@
           "Read back + finish captions/lang/playlist",
           "Record UPLOADS + status via PR"
         ],
-        "note": "Package PR #462 merged (1e771a4); only a dry-run result exists so far"
+        "note": "No earlier 010 upload (UPLOADS.json, results, live FOH list of 13). FOH 22 Dec 17:00Z free (only 12 and 15 Dec scheduled"
       }
     },
     {
