@@ -512766,10 +512766,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "macbook-2",
-      "since": "2026-12-11T18:09Z",
-      "eta": "2026-12-11T20:09Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-11T18:10Z",
       "result": "",
@@ -512783,6 +512783,11 @@
           "at": "2026-12-11T18:09Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T18:12Z",
+          "by": "macbook-2",
+          "what": "released: MacBook worker run on claude ended (exit 1) with the job still open; picked up again next run; claude paused on the MacBook until 2026-12-11T20:12:40Z, so the next run uses the next agent in the chain"
         }
       ],
       "remaining_action": "Correct the Dieppe description and caption transcription errors, then return the package for review",
