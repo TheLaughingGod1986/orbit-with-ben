@@ -104,10 +104,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5489 | mini | open | – | – | studio · OWB J01 Journey film: trim the faulty cold open in Studio Editor (live, same video) |  |
 | J5490 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5495 | mini | claimed | gemini | 2026-12-11T12:17Z | review · Verify condition for J5305 |  |
-| J5496 | mini | claimed | claudecode | 2026-12-11T12:17Z | review · Verify condition for J5485 |  |
 
 Recently finished:
 
+- J5496 done: Verify condition for J5485 (done)
 - J5494 done: Verify condition for J4861 (done)
 - J5493 done: Verify condition for J5443 (Condition UNMET at 2026-12-11T10:10Z: verified J5491 (OWB PR #1889 merged at bbfe6661a9aba1f6d96bbcc0e49be409cb817fb4; PR #1888 closed), J5456, J5462, and WW2 PRs #448/#450 (with PR #449 commit b51de68134ca9d4349e71cbbe85e078a4330a3c8 verified ancestor of ww2 main, though PR #449 remains open on GitHub) are complete and NAS v01c master exists, but J5457 (independent non-producer exact-v01c review, pinned for codex) remains open/unclaimed with no review artifacts or PR, and no elected-Chief final edit ruling exists (ww2 019 status.json edit=doing). Kept J5443 blocked via jobs.py wait --type input --recheck J5493 --check-at 2026-12-11T12:00:00Z. Posted studio thread report #7617002158. No repo files edited outside queue state, no PR merged, £0 spend, no live/YouTube action.)
 - J5492 done: Verify condition for J5288 (done)
@@ -117,4 +117,3 @@ Recently finished:
 - J5484 done: Verify condition for J5385 (done)
 - J5483 cancelled: HOS rewrite: track owner support request and GitHub cache cleanup ()
 - J5482 done: Verify condition for J5305 (J5305 condition still MET (6th check): J5311/J5312/J5313 done, receipts present, PR1845+PR1846 merged, holds intact, not yet reopened. wait --recheck J5482 recorded, check_at 13:15Z. Chief (codex) to run: jobs.py reopen J5305 --agent codex --reason ... --git)
-- J5481 done: Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker (23 OWB + 9 HOS longs and 147 Shorts (105 OWB + 42 HOS; omitted uAomPaOBrM8 no Studio data yet and OhdDVA9kWBk 0-view Short); CTR hits vs 4%: OWB 5/23 (ileYnHpLLCU 7.0%, h8HGfyShEHI 5.2%, 6bbbvfCx6zY 5.0%, Js6EQJ8qDi8 4.8%, -jmMROGoZCM 4.8%), HOS 6/9 (wwcjcFfC-5M 16.0%, wiyfRnsTfTY 12.9%, VbPubYd6Fbs 7.3%, YqCWYlv_LCY 6.7%, _C92tIJCk8A 6.0%, ETynHpIYLeY 4.9%); commit 8c331861aa; board published)
