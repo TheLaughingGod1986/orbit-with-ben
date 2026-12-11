@@ -509632,6 +509632,11 @@
           "at": "2026-12-11T08:38Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: PR1884 head 82389df2 has the hardened safe_merge.py (25 offline tests pass), the Mini writer receipt (remote main still e6eb2811, nothing new descends from it, exact lease valid) and an inactive e6eb2811 pre-push guard installed and tested on the Mini shared HOS checkout. Pending: MacBook slot receipts (J5487, read-only, needs macbook) and cloud acknowledgement (Chief channel). Needs: Chief review and a new bounded execution ruling. No force push, repair, merge or hold release done. Note: the identity gate refuses OWB's personal-address commits, so the helper is HOS-only unless the Chief rules otherwise."
+        },
+        {
+          "at": "2026-12-11T09:52Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Chief review of PR1884 head 82389df2; MacBook receipts (J5487) and cloud ack pending",
@@ -509650,7 +509655,8 @@
           "Update PR1884 and park for Chief"
         ],
         "note": "PR1884 updated: hardened helper + 25 offline tests, Mini inventory, inactive guard installed+tested, J5487 queued for bo"
-      }
+      },
+      "escalated_at": "2026-12-11T09:52Z"
     },
     {
       "id": "J5487",
