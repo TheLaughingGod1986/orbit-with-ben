@@ -1,5 +1,5 @@
 {
-  "next_id": 5525,
+  "next_id": 5527,
   "jobs": [
     {
       "id": "J0001",
@@ -512929,7 +512929,7 @@
       "title": "OWB calm films: link the sleep film and the Journey film to each other once the sleep film is live",
       "needs": "mini",
       "repo": "owb",
-      "body": "**Why (Ben, 11 Dec ~17:50 London, in chat: \"Best way to improve now\", about the Journey film):**\n- J01 ileYnHpLLCU has grown since the J5489 trim: 105 impressions, 4.8% click rate, 20 views, 65% from home-page and recommended traffic, average 0:35.\n- The sleep channels that broke out (The Cosmographer, The Sleepy Space Channel; 05_Analytics/BREAKOUT_CHANNELS_2026-12-10.md) grow by binge: one calm long film leads straight to the next.\n- Our two calm films should feed each other.\n\n**When:** after the sleep film 13q4_EoLEN4 goes Public (Sat 12 Dec 21:00Z). Check it is Public first; never change its privacy or schedule.\n\n**Do (allowed live-listing fixes; reload each Studio page first, lesson 8):**\n1. Create one public playlist, \"Calm Space Documentaries for Sleep\", holding the sleep film first, then J01. If a fitting playlist already exists, reuse it.\n2. J01's end screen video element: point it at the sleep film instead of Pluto. Keep Subscribe and the end-screen timing.\n3. The sleep film's end screen: point it at J01, with Subscribe.\n4. One line near the top of each description, after line 1: \"Next: <the other film's title> <link>\". Line 1 stays unchanged, the J5220 Betelgeuse link stays intact, and no /go/ links.\n5. Leave the T040 thumbnail test, titles, privacy and schedule untouched. Never play the public videos.\n6. Read every change back in Studio and through the API. Record it in each film's records and UPLOADS.json if it carries these fields, plus one thread line.",
+      "body": "**Why (Ben, 11 Dec ~17:50 London, in chat: \"Best way to improve now\", about the Journey film):**\n- J01 ileYnHpLLCU has grown since the J5489 trim: 105 impressions, 4.8% click rate, 20 views, 65% from home-page and recommended traffic, average 0:35.\n- The sleep channels that broke out (The Cosmographer, The Sleepy Space Channel; 05_Analytics/BREAKOUT_CHANNELS_2026-12-10.md) grow by binge: one calm long film leads straight to the next.\n- Our two calm films should feed each other.\n\n**When:** after the sleep film 13q4_EoLEN4 goes Public (Sat 12 Dec 21:00Z). Check it is Public first; never change its privacy or schedule.\n\n**Do (allowed live-listing fixes; reload each Studio page first, lesson 8):**\n1. Create one public playlist, \"Calm Space Documentaries for Sleep\", holding the sleep film first, then J01. If a fitting playlist already exists, reuse it.\n2. J01's end screen video element: point it at the sleep film instead of Pluto. Keep Subscribe and the end-screen timing.\n3. The sleep film's end screen: point it at J01, with Subscribe.\n4. One line near the top of each description, after line 1: \"Next: <the other film's title> <link>\". Line 1 stays unchanged, the J5220 Betelgeuse link stays intact, and no /go/ links.\n5. Leave the T040 thumbnail test, titles, privacy and schedule untouched. Never play the public videos.\n6. Read every change back in Studio and through the API. Record it in each film's records and UPLOADS.json if it carries these fields, plus one thread line.\n\n**Added 11 Dec (Chief, J5488 ruling):**\n7. Also post and pin the sleep film's pinned comment from `00_Brand/Channel-Setup/PINNED_COMMENTS.json` (the 13q4_EoLEN4 entry; text in `02_Video-Projects/_sleep_video_01/11_Upload-Package/Pinned-Comments/sleep_video_01_pinned_v01.txt`) with `update-pinned-comment.ts --create --video 13q4_EoLEN4 --question \"…\"`. Then pin it in Studio, read it back and record the comment id.",
       "ref": "",
       "film": "",
       "stage": "",
@@ -512952,6 +512952,11 @@
           "at": "2026-12-11T18:17Z",
           "by": "claude",
           "what": "date hold to 2026-12-12T21:30Z (after the sleep film goes public)"
+        },
+        {
+          "at": "2026-12-11T18:27Z",
+          "by": "claude",
+          "what": "Chief added step 7: post and pin the sleep film comment after it goes Public (J5488 ruling)."
         }
       ],
       "remaining_action": "After the sleep film is live: a shared playlist, end screens pointing at each other, a 'Next:' line in both descriptions",
@@ -513054,6 +513059,72 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      }
+    },
+    {
+      "id": "J5525",
+      "title": "OWB 064 Every Planet: pre-air check of the opening, diagram share, outro and listing before it airs Wed 16 Dec",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "**Why (Ben, 11 Dec 2026, in chat: \"Great let's perfect the sleep film and the every planet video\"):** the Journey film J01 lost most viewers in its first 40 seconds (J5398 autopsy: off-topic frame 0, pictures that didn't match the words, a repeated plain card, a tone jolt). The sleep film's check (J5488, `jobs/reviews/J5488/OPENING_CHECK.md`) is the model for this one.\n\n**Film:** OWB:064 \"Solar System Explained: Every Planet in 12 Minutes\", `7WOH8YGkPgU`, Private, scheduled Wed 16 Dec 2026 18:00Z. Ben watched and passed it. Uploaded master: `09_Final-Export/064_every_planet_explained_master_v05.mp4` in the film's studio-live folder on the NAS (11:42). Use that private master only; never play the public or Studio-preview video.\n\n**Check, from one still per second plus a timed transcript (faster_whisper on the master's audio, as in J5488):**\n1. **Opening 0:00-1:05:** frame 0 is a striking real picture of the subject; every picture matches the line being spoken; no repeated plain card; no tone jolt; the first concrete answer before 0:30. From the cut list, frame 0 is the MESSENGER Mercury globe on navy; code graphics run at 0:15, 0:22, 0:33 (10.5 s) and 0:57, about 25 s of the first 64 s. Say whether that reads as a slideshow.\n2. **Whole film, diagram share and runs:** from `07_Edit-Project/cuts_064_j4298_v04.json` plus the v05 patch (`patch_j4298_v05_fixes.py`). My read of v04: graphics 28% (196 s of 702 s), stills 61%, moving video 11%. The longest graphic runs are 13.2 s at 4:33, 11.0 s at 9:14, 11.0 s at 10:53, 10.9 s at 7:58 and 10.5 s at 0:33. Confirm these against v05. For each run over 10 s, say whether the graphic keeps moving (builds, draws, counts) or sits still. Ben's Dambusters note this week was \"quite a lot of diagrams\".\n3. **Chapter joins:** check each of the 7 chapter cards for a tone or loudness jump (EBU R128 short-term every 5 s).\n4. **Outro:** the time from the last spoken word to the end. Flag any silent or dead tail over 3 s, and any goodbye or subscribe ask at the end (on the Never list).\n5. **Studio read only (lesson 8; reload the page first):** title, description line 1 and chapter stamps against the master's real chapter times, en-GB captions serving, the end screen (Subscribe + 034 `jaAIgi5WuSM`, 11:21-11:41) not pointing inside this film, Altered content Yes, playlist Real Worlds. T045 (3-way thumbnail test) is set: read its state and leave it alone.\n\n**Report only:** write `jobs/reviews/<this id>/PRE_AIR_CHECK.md` with timestamps, the stills for anything flagged, and a fix list graded severe, moderate or minor. Change nothing in Studio. For a listing fault (a wrong chapter stamp, a missing caption), give the exact corrected text. For a severe picture fault in the first 40 s, park for the Chief by Mon 14 Dec 18:00Z with the evidence. The Chief decides on a Studio trim of the private video before air, or airing as is; a new upload would mean Ben's watch again and a new date. Spend nothing. Never touch T045, the title, privacy or the schedule.",
+      "ref": "",
+      "film": "064",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-11T18:27Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T18:27Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Check the private master's first minute, diagram runs, chapter joins and outro, read the Studio listing, and write the fix list",
+      "due": "2026-12-14T12:00:00Z",
+      "kind": "qa",
+      "plain": "Checks the Every Planet film before it airs on Wednesday for anything that makes viewers leave early, and lists fixes"
+    },
+    {
+      "id": "J5526",
+      "title": "OWB 064 Every Planet: post and pin its comment once it is Public (Wed 16 Dec 18:00Z)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "**When:** after OWB:064 `7WOH8YGkPgU` goes Public (scheduled Wed 16 Dec 2026 18:00Z). Check it is Public first (Data API read). Never change privacy or schedule. Never play the public video.\n\n**Do:**\n1. Post and pin the film's pinned comment from `00_Brand/Channel-Setup/PINNED_COMMENTS.json` (the 7WOH8YGkPgU entry): `cd 07_Content-Ops && npx tsx --env-file=.env scripts/update-pinned-comment.ts --create --video 7WOH8YGkPgU --question \"<the entry's question>\"`. Then pin it in Orbit Studio (CDP 9223, `reuse_page`) and read it back.\n2. Record the comment id in PINNED_COMMENTS.json and the film's status.json in the same commit, plus one thread line.\n3. Leave T045, the title, the description and the end screen untouched. The Shorts' Related links are their own jobs (J4484, J4678, J4690, J4721).",
+      "ref": "",
+      "film": "064",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-11T18:27Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T18:27Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Wait for Public, then post, pin and read back the comment",
+      "due": "2026-12-17T12:00:00Z",
+      "kind": "studio",
+      "plain": "Posts and pins the Every Planet film's comment once it goes live on Wednesday",
+      "hold": {
+        "type": "date",
+        "condition": "OWB:064 7WOH8YGkPgU is scheduled to go Public Wed 16 Dec 2026 18:00Z",
+        "check_at": "2026-12-16T18:15:00Z",
+        "release": "auto"
       }
     }
   ],

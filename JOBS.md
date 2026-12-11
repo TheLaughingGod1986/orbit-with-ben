@@ -109,6 +109,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5522 | mini | blocked | – | – | studio · OWB calm films: link the sleep film and the Journey film to each other once the sleep film is live |  |
 | J5523 | mini | open | – | – | 014 edit · for gemini · review · FOH 014 Dambusters v09: independent review (not codex, not claudecode) | ww2 PR #463 |
 | J5524 | mini | claimed | claudecode | 2026-12-11T20:27Z | review · Verify condition for J5435 |  |
+| J5525 | mini | open | – | – | 064 upload · qa · OWB 064 Every Planet: pre-air check of the opening, diagram share, outro and listing before it airs Wed 16 Dec |  |
+| J5526 | mini | blocked | – | – | 064 upload · studio · OWB 064 Every Planet: post and pin its comment once it is Public (Wed 16 Dec 18:00Z) |  |
 
 Recently finished:
 
