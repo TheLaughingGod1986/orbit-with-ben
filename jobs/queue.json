@@ -1,5 +1,5 @@
 {
-  "next_id": 5523,
+  "next_id": 5524,
   "jobs": [
     {
       "id": "J0001",
@@ -511476,6 +511476,16 @@
           "at": "2026-12-11T18:17Z",
           "by": "claudecode",
           "what": "step 2 of 5 done: Builder 2a1 committed; preflight: diagrams 21.4%, first 60 s all real picture, longest diagram 11.96 s, max upscale 1.99x, 0 repeats <60 s; 139 plates crop-checked. Render in tmux J5504-render"
+        },
+        {
+          "at": "2026-12-11T18:25Z",
+          "by": "claudecode",
+          "what": "waits on Ben: Watch the Dambusters film (cut v09, far fewer diagrams) and say OK or what to change (by 2026-12-17 18:00 London)"
+        },
+        {
+          "at": "2026-12-11T18:25Z",
+          "by": "claudecode",
+          "what": "waits on Ben: Watch the Dambusters film (cut v09, far fewer diagrams) and say OK or what to change (by 2026-12-17 18:00 London)"
         }
       ],
       "remaining_action": "Render v09 (running detached), then gates and build report",
@@ -511499,6 +511509,22 @@
           "Queue review + Ben watch"
         ],
         "note": "Builder 2a1 committed; preflight: diagrams 21.4%, first 60 s all real picture, longest diagram 11.96 s, max upscale 1.99"
+      },
+      "awaits_ben": {
+        "what": "Watch the Dambusters film (cut v09, far fewer diagrams) and say OK or what to change",
+        "file": "WW2 UAT/014_Dambusters-Bouncing-Bomb-Operation-Chastise/dambusters_final_v09.mp4",
+        "version": "v09",
+        "due": "2026-12-17T18:00Z",
+        "airs": "2026-12-19T17:00Z",
+        "ifNot": "airs Sat 2 Jan instead",
+        "card": "WW2:014",
+        "type": "long",
+        "prev": [
+          "WW2-014"
+        ],
+        "fixed": [
+          "Diagrams cut from 48% to 21%; real 1943 photos and Reculver trial-film stills in their place"
+        ]
       }
     },
     {
@@ -512921,6 +512947,40 @@
         "check_at": "2026-12-12T21:30:00Z",
         "release": "auto"
       }
+    },
+    {
+      "id": "J5523",
+      "title": "FOH 014 Dambusters v09: independent review (not codex, not claudecode)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "**Independent non-producer review of FOH 014 Dambusters v09** (J5504). Producers barred from this review: codex (built v08) and claudecode (built v09). The brief for v09 is J5504; Ben's note on v08 was \"Dan Bustard seems to have quite a lot of diagrams.\"\n\n**Cut:** `/Volumes/MiniWork/scratch/J5504-v09/dambusters_final_v09.mp4` (NAS copy: `studio-live/ww2/02_Video-Projects/014_Dambusters-Bouncing-Bomb-Operation-Chastise/07_Edit/J5504-final-v09/`). Its BUILD_REPORT.json, TIMELINE.json, QA_CUTS.json and POLISH_GATE.json are beside it. Sound is v08's, stream-copied unchanged (VO PASS J3586); only the picture changed.\n**Record:** ww2 branch `claudecode/J5504-map-draft`, `07_Edit/HANDOFF_J5504.md` (last sections), `build_v09_j5504.py`, `map_v09_hand_j5504.py`.\n\nCheck, on the actual moving cut (not stills or text), and say PASS or the exact rows to change:\n1. **Ben's note fixed?** Diagrams ~21% of runtime (v08: 48%), none over 12 s, never two in a row, first 60 s all real picture. Does it still *feel* diagram-heavy anywhere?\n2. **Picture against narration and date guards.** Trial frames never stand in for raid night; aftermath only after the breach; portraits match the people named. Rows to judge in particular:\n   - Row 127 (20:36): C 3717, captioned \"Möhne Dam before the raid\", over \"both breaches plugged and refilling by late September 1943\".\n   - Rows 10 and 29: Franz Brantzky's 1907 Möhne design drawing (public domain by expiry, author d. 1945). That is not one of the PD-UKGov/PD-USGov tags the source pass named, so it needs a rights call.\n   - Row 45: IWM HU 62922, the captured Upkeep (German photo, 1943, Commons PD-UKGov).\n   - Rows 26, 33, 39/40, 125: weak but allowed picks, listed in the handoff.\n3. **Reuse.** No asset repeats within 60 s, but some are used often: TNA AVIA 18/715 x10, C 3717 x9, CH 9679 x9, AIR 14/840 x9. Does it read as repetitive?\n4. **Picture quality.** Max upscale is 1.99x. Check the captions, crops and the polish-gate warnings.\n\nWrite the verdict to the ww2 repo as `07_Edit/REVIEW_J5504_v09.md` via a PR. If it fails, list the rows to change. A PASS here is not Ben's OK: the cut is already on Ben's watch board (card WW2:014 v09), and the Chief rules on any disagreement.\n",
+      "ref": "ww2 PR #463",
+      "film": "014",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-11T18:25Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T18:25Z",
+          "by": "claudecode",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "FOH 014 Dambusters v09: independent review (not codex, not claudecode)",
+      "due": "2026-12-16T18:00:00Z",
+      "for": "gemini",
+      "kind": "review",
+      "required_capabilities": [
+        "moving_video_input"
+      ],
+      "plain": "An independent check of the Dambusters re-edit with fewer diagrams, before Ben watches it"
     }
   ],
   "focus": [
