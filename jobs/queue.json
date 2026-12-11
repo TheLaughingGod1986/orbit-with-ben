@@ -509226,13 +509226,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-11T07:12Z",
-      "eta": "2026-12-11T09:12Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-11T07:11Z",
-      "result": "",
+      "result": "J5305 condition still MET (6th check): J5311/J5312/J5313 done, receipts present, PR1845+PR1846 merged, holds intact, not yet reopened. wait --recheck J5482 recorded, check_at 13:15Z. Chief (codex) to run: jobs.py reopen J5305 --agent codex --reason ... --git",
       "history": [
         {
           "at": "2026-12-11T07:11Z",
@@ -509253,6 +509253,11 @@
           "at": "2026-12-11T07:12Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-11T07:13Z",
+          "by": "claudecode",
+          "what": "done: J5305 condition still MET (6th check): J5311/J5312/J5313 done, receipts present, PR1845+PR1846 merged, holds intact, not yet reopened. wait --recheck J5482 recorded, check_at 13:15Z. Chief (codex) to run: jobs.py reopen J5305 --agent codex --reason ... --git"
         }
       ],
       "remaining_action": "Re-checking J5305 receipts and whether the Chief has reopened it",
