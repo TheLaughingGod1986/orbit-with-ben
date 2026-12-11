@@ -509822,13 +509822,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-11T09:31Z",
-      "eta": "2026-12-11T11:31Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-11T08:51Z",
-      "result": "",
+      "result": "Waiting for: YouTube Studio Editor still processing Cut A (00:00:00-00:52:18, 52.75s, saved 2026-12-11T08:59:56Z) on ileYnHpLLCU at 09:50:01Z (+50.1m; VIDEO_PROCESSING_STATUS_PROCESSING, API PT58M23S, T040 Running)",
       "history": [
         {
           "at": "2026-12-11T08:51Z",
@@ -509899,9 +509899,19 @@
           "at": "2026-12-11T09:46Z",
           "by": "gemini",
           "what": "step 2 of 6 done: 09:46:32Z heartbeat (+46.6m post-save): Studio Editor still VIDEO_PROCESSING_STATUS_PROCESSING, API still PT58M23S and en-GB updated 2026-12-11T00:53:37Z. One final check at 09:49Z before parking if still processing."
+        },
+        {
+          "at": "2026-12-11T09:50Z",
+          "by": "gemini",
+          "what": "blocked: Waiting for: YouTube Studio Editor still processing Cut A (00:00:00-00:52:18, 52.75s, saved 2026-12-11T08:59:56Z) on ileYnHpLLCU at 09:50:01Z (+50.1m; VIDEO_PROCESSING_STATUS_PROCESSING, API PT58M23S, T040 Running)"
+        },
+        {
+          "at": "2026-12-11T09:50Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-11T10:15:00Z"
         }
       ],
-      "remaining_action": "Waiting for YouTube Studio Editor processing of Cut A (saved 08:59:56Z; still VIDEO_PROCESSING_STATUS_PROCESSING at 09:46Z, +46.6m)",
+      "remaining_action": "Check Studio Editor/API for PT57M30S completion, shift live description chapters (0:00, 7:43, 16:17, 24:24, 32:17, 40:30, 48:35, 56:50; preserving J5220 links), verify auto-retimed en-GB captions vs expected_retimed_en-GB.srt and shifted Pluto end screen (jaAIgi5WuSM), read back live state, and commit trim_J5489 PR (state in NAS 07_Edit-Project/trim_receipt_J5489/handoff_state.json)",
       "due": "2026-12-11T18:00:00Z",
       "kind": "studio",
       "plain": "Cuts the confusing first minute off the live Journey film in YouTube's own editor, so viewers start on Earth instead of leaving",
@@ -509919,6 +509929,12 @@
           "Commit trim receipt & open PR"
         ],
         "note": "09:46:32Z heartbeat (+46.6m post-save): Studio Editor still VIDEO_PROCESSING_STATUS_PROCESSING, API still PT58M23S and e"
+      },
+      "hold": {
+        "type": "date",
+        "condition": "YouTube Studio Editor still processing Cut A (00:00:00-00:52:18, 52.75s, saved 2026-12-11T08:59:56Z) on ileYnHpLLCU at 09:50:01Z (+50.1m; VIDEO_PROCESSING_STATUS_PROCESSING, API PT58M23S, T040 Running)",
+        "check_at": "2026-12-11T10:15:00Z",
+        "release": "auto"
       }
     },
     {
