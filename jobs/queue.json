@@ -506621,16 +506621,21 @@
           "at": "2026-12-11T02:46Z",
           "by": "claudecode",
           "what": "step 1 of 5 done: Rebuild done (row 66 only, audio+captions stream-copied); frame-by-frame compare vs v01 and polish/picture checks running in tmux J5456-v01b. Found: archive_35 on row 88 is an 800 px photo enlarged 2.40x, over the 2.35x sharpness limit; v01 QA never recorded upscale so it was not caught"
+        },
+        {
+          "at": "2026-12-11T03:01Z",
+          "by": "claudecode",
+          "what": "step 5 of 5 done: v01b on NAS J5456-cut-v01b (sha 20c3f9d1...); WW2 PR #449 head b51de681 on top of #448; polish 0/160 fail; row 88 2.40x upscale found"
         }
       ],
-      "remaining_action": "Finish checks on v01b, copy to NAS, open PR",
+      "remaining_action": "Chief: rule on the row 88 enlarged photo and queue independent review",
       "due": "2026-12-22T12:00:00Z",
       "kind": "assembly",
       "plain": "Fixes the map border in the P-38 film and checks the corrected cut",
       "progress": {
-        "step": 1,
+        "step": 5,
         "of": 5,
-        "at": "2026-12-11T02:46Z",
+        "at": "2026-12-11T03:01Z",
         "by": "claudecode",
         "plan": [
           "Find the map fault and how the cut was built",
@@ -506639,7 +506644,7 @@
           "Copy to NAS with checksums",
           "Open the pull request and hand to review"
         ],
-        "note": "Rebuild done (row 66 only, audio+captions stream-copied); frame-by-frame compare vs v01 and polish/picture checks runnin"
+        "note": "v01b on NAS J5456-cut-v01b (sha 20c3f9d1...); WW2 PR #449 head b51de681 on top of #448; polish 0/160 fail; row 88 2.40x "
       },
       "taskKeys": [
         "WW2:019"
