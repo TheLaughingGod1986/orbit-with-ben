@@ -508656,13 +508656,13 @@
       "stage": "script",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-11T06:40Z",
-      "eta": "2026-12-11T08:40Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-11T06:03Z",
-      "result": "",
+      "result": "Worker deliverable complete (GBP 0, text only; no Chief lock, PASS or merge). WW2 PR #457 (https://github.com/TheLaughingGod1986/ww2-channel/pull/457) head 4180f1b1e87ffeacaa515b010c4c69f0d1af3c92, PR checks GREEN. Step 1 checked J5385 PR #431 (73388d089ec07c51e611ce50aa37120fbdf9f0b9) & OWB jobs/reviews/J5385/: covered only v05->v06 delta without a Rule 6 scorecard. Step 2 delivered independent fresh stranger read + Rule 6 scorecard + v04->v06 changed-line claims disposition in 01_Script/VIEWER_TEST_v06.md (sha256 9c1571eecb3d9c2f770cebb7f8056a675d31a108e81aa811e7060f459f6cda8c) and updated status.json (sha256 d0d58dc062d362e71020d2be9dc0e20ea261bc7634b5c72bb164fe769ed5211b). NARRATION_v06.txt unchanged (sha256 dbeed997c5eb3b45e82cbb04d4a031f0391d51a733ceb70be9d1e91209e7c85f, 52/52 SCRIPT.md parity, 2,199 words, 14,102 stripped chars). Advisory Verdict: GO (13/13 v04->v06 changed paragraphs VERIFIED against existing SOURCES.md/CLAIMS_CHECK_v02/addendum/J5359-J5385 evidence; 0 mandatory spoken rewrites; 5 non-blocking advisory notes). Ready for Chief review/merge in J5477 after J5476 (18 Dec). All J5472 holds preserved.",
       "history": [
         {
           "at": "2026-12-11T06:03Z",
@@ -508743,6 +508743,11 @@
           "at": "2026-12-11T06:47Z",
           "by": "gemini",
           "what": "step 4 of 4 done: Opened WW2 PR #457 (head 4180f1b1e87ffeacaa515b010c4c69f0d1af3c92) with 01_Script/VIEWER_TEST_v06.md (sha256 9c1571ee...9f6cda8c) and updated status.json (sha256 d0d58dc0...9ed5211b). GitHub Actions PR checks PASSED."
+        },
+        {
+          "at": "2026-12-11T06:47Z",
+          "by": "gemini",
+          "what": "done: Worker deliverable complete (GBP 0, text only; no Chief lock, PASS or merge). WW2 PR #457 (https://github.com/TheLaughingGod1986/ww2-channel/pull/457) head 4180f1b1e87ffeacaa515b010c4c69f0d1af3c92, PR checks GREEN. Step 1 checked J5385 PR #431 (73388d089ec07c51e611ce50aa37120fbdf9f0b9) & OWB jobs/reviews/J5385/: covered only v05->v06 delta without a Rule 6 scorecard. Step 2 delivered independent fresh stranger read + Rule 6 scorecard + v04->v06 changed-line claims disposition in 01_Script/VIEWER_TEST_v06.md (sha256 9c1571eecb3d9c2f770cebb7f8056a675d31a108e81aa811e7060f459f6cda8c) and updated status.json (sha256 d0d58dc062d362e71020d2be9dc0e20ea261bc7634b5c72bb164fe769ed5211b). NARRATION_v06.txt unchanged (sha256 dbeed997c5eb3b45e82cbb04d4a031f0391d51a733ceb70be9d1e91209e7c85f, 52/52 SCRIPT.md parity, 2,199 words, 14,102 stripped chars). Advisory Verdict: GO (13/13 v04->v06 changed paragraphs VERIFIED against existing SOURCES.md/CLAIMS_CHECK_v02/addendum/J5359-J5385 evidence; 0 mandatory spoken rewrites; 5 non-blocking advisory notes). Ready for Chief review/merge in J5477 after J5476 (18 Dec). All J5472 holds preserved."
         }
       ],
       "remaining_action": "Closing J5475 as worker deliverable for Chief lock decision (J5477) and posting studio thread report",
