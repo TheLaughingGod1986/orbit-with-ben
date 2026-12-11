@@ -506262,9 +506262,14 @@
           "at": "2026-12-11T10:05Z",
           "by": "relay",
           "what": "condition verification queued: J5493"
+        },
+        {
+          "at": "2026-12-11T10:09Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-11T12:00:00Z"
         }
       ],
-      "remaining_action": "Complete independent review of the corrected P-38 film, then obtain the final edit ruling before delivery to Ben",
+      "remaining_action": "Complete J5457 independent non-producer review of corrected P-38 v01c film (pinned to codex), then obtain elected-Chief final edit ruling before Ben watch delivery",
       "due": "2026-12-23T18:00:00Z",
       "kind": "assembly",
       "plain": "Builds the finished P-38 film for Ben to watch once its narration fix is in",
@@ -506272,10 +506277,12 @@
         "WW2:019"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "J5491 publication review accepted: unchanged original FIX ruling is on main via OWB PR 1889, commit bbfe6661a9aba1f6d96bbcc0e49be409cb817fb4; PR 1888 superseded for role-only commit metadata. Claude already accepted J5456 repair and merged WW2 448/449/450. J5457 remains open, assigned to codex as non-producer, after completed J5456. Await its independent exact-v01c KEEP and elected-Chief final edit ruling before internal watch delivery. No edit PASS or Ben-watch delivery from this publication review.",
-        "check_at": "2026-12-11T11:05:07+00:00",
-        "recheck_task": "J5493"
+        "type": "input",
+        "condition": "J5491 (OWB PR #1889, bbfe6661), J5456, J5462, and WW2 PRs #448/#450 (including #449 commit b51de681 on main; PR #449 itself still open) are complete, but J5457 (independent non-producer exact-v01c review, pinned to codex) remains open/unclaimed with no review artifacts or PR, and no elected-Chief final edit ruling exists (ww2 status.json edit=doing). Await J5457 exact-v01c KEEP and elected-Chief final edit PASS before internal watch delivery to Ben.",
+        "check_at": "2026-12-11T12:00:00Z",
+        "last_recheck": "J5493",
+        "checked_at": "2026-12-11T10:09:44+00:00",
+        "checked_by": "gemini"
       }
     },
     {
