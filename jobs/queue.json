@@ -497120,9 +497120,14 @@
           "at": "2026-12-11T00:48Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T00:48Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Combine J5328 Chief FIX ruling with J5329 reader findings; commission one revision, omitted provenance checks and independent rechecks before lock.",
+      "remaining_action": "Read J5328 claims FIX and J5329 reader FIX, then write one revision spec",
       "due": "2026-12-13T12:00:00Z",
       "kind": "review",
       "plain": "Checking the Bletchley Park facts, story and search promise before recording",
@@ -497136,12 +497141,20 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-11T00:48Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read both checks",
+          "Fresh exact-question search evidence",
+          "Write consolidated revision spec",
+          "Publish and queue follow-ups",
+          "Report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:020"
+      ]
     },
     {
       "id": "J5342",
