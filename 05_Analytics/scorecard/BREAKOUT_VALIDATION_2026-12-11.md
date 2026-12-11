@@ -30,3 +30,24 @@ Ben, 11 Dec 2026: *"The channel's that had brake out videos can ver validate the
 ## Limits
 
 This is 9 judgeable videos from 3 channels, using vidIQ estimates. It is a first check, not proof. J5437 repeats it on about 8 channels and keeps some channels aside that the score never sees while it is being built. It then scores December's test films blind, before launch.
+
+## Held-out check (11 Dec, later): subject fame does not hold up
+
+The same check, run on four channels the first pass never saw (Ravelin, WWII After Action, History in Minutes, War Monger), cost 40 vidIQ credits.
+
+| Channel | Video | Views | Subject searched | Searches/month | Fame predicts | Right? |
+|---|---|---:|---|---:|---|---|
+| War Monger | Midway (two films) | 204k, 189k | battle of midway | 267,069 | hit | yes |
+| War Monger | 70,000 British war brides | 251k | war brides | under 750 | flop | **no** |
+| War Monger | Kwajalein admiral | 27k | kwajalein | 21,022 | hit | **no** |
+| WWII After Action | Corsair, "Ensign Eliminator" | 726 | f4u corsair | 27,431 | hit | **no** |
+| History in Minutes | Entire history of Egypt | 663k | history of egypt | 651,694 | hit | yes |
+| History in Minutes | Entire history of Japan | 3.5k | history of japan | 1,127,981 | hit | **no** |
+| Ravelin | Trace italienne | 16.6k | trace italienne | under 750 | flop | yes |
+| Ravelin | Britain lost an army at Saratoga | 371k | battle of saratoga | 4,775 | flop | **no** |
+
+**Fame was right on 3 of 8** held-out videos, against 9 of 9 on the first channels. That first result was luck on a small sample.
+
+The title-wording signals were also tested within each channel across 243 videos: an American angle, a person, contrast words, numbers, big words, a curiosity frame, a subject label and title length. None ranked hits above flops reliably on both the first and the held-out channels. "American" came closest (+0.15 on the first channels, +0.06 held out, positive in 4 of 5 channels that had data).
+
+**What this means:** within a channel that already works, which video becomes the hit is mostly not predictable from its subject or title words. The big difference is between channels. A typical video on these breakout channels gets 4,600 to 170,000 views, and a typical long on ours gets about 10. So the score has to measure whether a film fits a format that is working for small channels now, not try to pick individual hits. J5437 builds it that way. It still adds openings and thumbnails, then checks itself against December's test films.
