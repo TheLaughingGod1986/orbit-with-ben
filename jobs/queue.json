@@ -509565,23 +509565,29 @@
           "at": "2026-12-11T08:31Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-11T08:34Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: safe_merge.py hardened (repo binding, fork/owner/thread refusal, offline --push ban, strict checks, head/main recheck, rejected-push rc 3, post-push verify, identity+diff gates); 25 offline tests pass"
         }
       ],
-      "remaining_action": "Harden safe_merge.py per Chief ruling",
+      "remaining_action": "Fresh HOS writer inventory, guard hook, MacBook/cloud receipts",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Make repository repairs safe and verify every working copy",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-11T08:31Z",
+        "at": "2026-12-11T08:34Z",
         "by": "claudecode",
         "plan": [
           "Harden merge helper",
           "Offline regression tests",
           "Writer inventory + reject hook",
           "Update PR1884 and park for Chief"
-        ]
+        ],
+        "note": "safe_merge.py hardened (repo binding, fork/owner/thread refusal, offline --push ban, strict checks, head/main recheck, r"
       }
     }
   ],
