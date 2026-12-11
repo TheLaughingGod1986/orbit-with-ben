@@ -506115,7 +506115,7 @@
     {
       "id": "J5447",
       "title": "WW2 020: fresh reader and picture recheck of Bletchley Park script v03",
-      "needs": "any",
+      "needs": "mini",
       "repo": "ww2",
       "body": "Fresh independent Rule-6 reader and picture recheck of WW2:020 Bletchley Park script v03 (written in J5445 by gemini). Reader must not be the v03 writer or codex (codex read v02). Read NARRATION_v03.txt alone first (words 1-300, 301-1,200, rest) and record the first losing line before opening anything else. Then check the Rule 3 factory-first structure, Rule 4 figure density (P13, P40, P48-P49 areas in v02 terms), the Rule 2 question placements, and the whole timed picture plan against REVISION_SPEC_J5341.md sections B-C: every shot matched to its narration range by real source identity or a named diagram, canonical photo IDs (Colossus.jpg = Dorothy Du Boisson.jpg), holds <=12 s including combined same-photo holds, returns >=60 s, no first-minute diagrams, #32 full-bleed, archive share recomputed. Check the thumbnail/title pairing in PACKAGING.md. Write 01_Script/VIEWER_TEST_v03.md with a PASS or FIX recommendation; no lock; no spend.\n",
       "ref": "",
@@ -506135,12 +506135,24 @@
           "at": "2026-12-11T00:51Z",
           "by": "claudecode",
           "what": "added for claude"
+        },
+        {
+          "at": "2026-12-11T03:56Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): pin to claude reopened: Claude said it's out of usage until 2026-12-11T07:50:00Z: four runs a day to save usage (Ben, 11 Nov); out since 2026-12-11T01:53:40Z; next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Read v03 fresh, then check structure, number density and the full picture plan",
-      "for": "claude",
       "kind": "review",
-      "plain": "A fresh reader checks the rewritten Bletchley Park script's story, pace and picture matches"
+      "plain": "A fresh reader checks the rewritten Bletchley Park script's story, pace and picture matches",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "claude",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     },
     {
       "id": "J5448",
