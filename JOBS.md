@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5466 | any | open | – | – | 021 topic · chief · WW2 021: Chief ruling on pre-lock topic/title feasibility (J5465 review, PR #452) | J5465; OWB PR #1877; WW2 PR #452 |
 | J5467 | any | open (after J5466) | – | – | 021 picture · thumb · WW2 021: build and check three archive thumbnail options (after Chief GO in J5466) | J5465; J5466 |
 | J5469 | any | open | – | – | 005 upload · chief · WW2 005: Chief closeout of superseded J4536 hold and leftover doc items |  |
-| J5470 | mini | open | – | – | review · Verify condition for J3532 |  |
+| J5470 | mini | claimed | gemini | 2026-12-11T06:29Z | review · Verify condition for J3532 |  |
 
 Recently finished:
 
