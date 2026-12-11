@@ -515154,21 +515154,35 @@
           "at": "2026-12-11T23:43Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T23:44Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J5544; starting independent stills acceptance of Dambusters v11"
         }
       ],
-      "remaining_action": "Review the two corrected captions and exact delivered cut independently",
+      "remaining_action": "Verify NAS/UAT master SHA-256 hashes and read J5543 v11 build reports",
       "due": "2026-12-15T12:00:00Z",
       "for": "gemini",
       "kind": "review",
       "plain": "Checks the two corrected Dambusters captions and confirms the delivered film matches its evidence",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-11T23:43Z",
+        "of": 5,
+        "at": "2026-12-11T23:44Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify NAS/UAT hashes and J5543 reports",
+          "Audit 139 rows, stream-copy/audio parity, and metrics",
+          "Inspect full and phone stills for rows 42 and 87",
+          "Check Ben feedback on J5504 and PR/workflow state",
+          "Write REVIEW_J5543_v11.md, open PR, and report"
+        ],
+        "note": "Claimed J5544; starting independent stills acceptance of Dambusters v11"
+      },
+      "taskKeys": [
+        "WW2:014"
+      ]
     },
     {
       "id": "J5545",
