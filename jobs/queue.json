@@ -508728,9 +508728,14 @@
           "at": "2026-12-11T06:41Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Read J5385 PR #431 (head 73388d089ec07c51e611ce50aa37120fbdf9f0b9) and OWB jobs/reviews/J5385/CHIEF_RULING.md. J5385 checked only the v05->v06 delta (P11) and had a brief readability note without a Rule 6 scorecard or full v04->v06 changed-line claims check against SOURCES.md/CLAIMS_CHECK_v02. Proceeding to branch 2: independent stranger read of NARRATION_v06 + v04->v06 changed-line claims disposition."
+        },
+        {
+          "at": "2026-12-11T06:42Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Completed independent fresh stranger read of NARRATION_v06 (2,199 words, 14,102 stripped chars, sha256 dbeed997...7c85f): opening, first 300 words, first 1,200 words, full arc, Rule 3/4/6/9/13 checks."
         }
       ],
-      "remaining_action": "Performing independent fresh stranger read of NARRATION_v06 (first 300 words, first 1,200 words, full narration, Rule 6 scorecard)",
+      "remaining_action": "Checking all 13 v04->v06 changed spoken paragraphs against existing SOURCES.md and CLAIMS_CHECK_v02.md rows",
       "kind": "review",
       "plain": "Check the final Atlantic Wall script has had its fresh outside read before the package is locked",
       "rerouted_from": {
@@ -508744,9 +508749,9 @@
       "for": "gemini",
       "model": "gemini-argon",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-11T06:41Z",
+        "at": "2026-12-11T06:42Z",
         "by": "gemini",
         "plan": [
           "Inspect J5385 reports and v04-to-v06 diff",
@@ -508754,7 +508759,7 @@
           "Perform changed-line claims check against SOURCES and CLAIMS_CHECK_v02",
           "Write VIEWER_TEST_v06, update status.json, open WW2 PR and report"
         ],
-        "note": "Read J5385 PR #431 (head 73388d089ec07c51e611ce50aa37120fbdf9f0b9) and OWB jobs/reviews/J5385/CHIEF_RULING.md. J5385 che"
+        "note": "Completed independent fresh stranger read of NARRATION_v06 (2,199 words, 14,102 stripped chars, sha256 dbeed997...7c85f)"
       },
       "taskKeys": [
         "WW2:021"
