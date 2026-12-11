@@ -1,5 +1,5 @@
 {
-  "next_id": 5452,
+  "next_id": 5453,
   "jobs": [
     {
       "id": "J0001",
@@ -505873,6 +505873,37 @@
       "kind": "review",
       "plain": "Checking which Enigma question people search for and whether the film can rank for it",
       "cloud_only": true
+    },
+    {
+      "id": "J5452",
+      "title": "Publish J5442 companion spend records after privacy review",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Follow-up from elected-Chief review J5449. Parent J5442 remains held. WW2 PR 442 is merged at 9f60a6d25141bd0eccb43b684b95417992beb674; the companion studio spend records were outside J5449 publication scope.\n\nReview the complete diff in /private/tmp/J5442-owb, branch codex/J5442-spend, exact commit 91ea710867115f6bbc263788ca3d7a3a26986d11. It contains two guarded-tool ledger additions only. This repository is public. Prior automatic approval review refused the push as potentially sensitive usage data. Apply the standing Claude Code publication route: independently review every added field for privacy; do not publish anything private or bypass an approval denial. If clean and permitted, push without force and open a PR against main, then park for the elected Chief to review and merge. Do not use records-merge: spend ledgers are excluded. If it is already published, give the exact PR and head instead of duplicating it. If unsafe, identify the fields needing removal or private retention for the elected Chief.\n\nNo new recording, credit use, live action, media change or film-stage approval. After the ledger publication has been decided and the parent deliverable is fully recorded, the elected Chief closes J5442; existing assembly J5443 already depends on J5442 and must use p38_vo_v01b/NARRATION_v04c/PARAGRAPH_TIMINGS_v01b with fresh hold/repeat checks. Do not create another assembly job.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-11T01:37Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T01:37Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Publish J5442 companion spend records after privacy review",
+      "due": "2026-12-11T07:00:00Z",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Reviews and publishes the recording-cost records for the repaired P-38 narration"
     }
   ],
   "focus": [
