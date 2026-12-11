@@ -504689,21 +504689,33 @@
           "at": "2026-12-11T00:05Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T00:06Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Read the long's Studio numbers 6 h after it went live, record them and give the verdict",
+      "remaining_action": "Verify HOS 099 (uAomPaOBrM8) Studio status, restrictions, HD processing, and description against upload package",
       "due": "2026-12-11T02:04:00Z",
       "kind": "studio",
       "launch": "uAomPaOBrM8@6",
       "plain": "Check how \"Experiments That Changed the World (Blood, Germs and Atoms)\" is doing 6 hours after it went live",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-11T00:05Z",
+        "of": 4,
+        "at": "2026-12-11T00:06Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check Studio video status vs upload package",
+          "Read 6 h Analytics numbers in Studio",
+          "Record figures and run launch_check judge",
+          "Close or park for Chief and post desk report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:099"
+      ]
     }
   ],
   "focus": [
