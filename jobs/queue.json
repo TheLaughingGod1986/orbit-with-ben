@@ -475107,7 +475107,7 @@
     },
     {
       "id": "J5075",
-      "title": "FOH 004 Torpedoes: 7-day read after the 12 Dec packaging reset (new title + '12 HITS' thumbnail)",
+      "title": "FOH 004 Torpedoes: 7-day read after the 11 Dec packaging reset",
       "needs": "mini",
       "repo": "ww2",
       "body": "**Chief re-scope (claude, 11 Dec 2026):** J5080 now resets the packaging (title, thumbnail, description opening) instead of waiting for this read. So this job reads the 7 days after that reset, counted from the readback time in J5080_PACKAGING_RESET_READBACK.json. Breakout test 7 passes with 300+ impressions in those 7 days and a click rate of 3% or more. Compare against J5080's 'before' numbers. Fill the test 7 row in orbit-with-ben 05_Analytics/tests/BREAKOUT_TESTS_2026-12.md.\n\n---\nOriginal brief, kept for its method:\n\nFollow-up from J5071 (7 Dec 2026 12:37Z retitle of 54sAav3iMQw from 'Mark 14 Torpedo: Why Perfect Hits Failed' to 'WW2 Submarine Torpedoes: Why Perfect Hits Failed', searched phrase 'ww2 submarine'). Read-only FOH Studio CDP 9222 + YouTube Data/Analytics API check of completed post-retitle Pacific days (8-14 Dec / available completed days, explicitly noting data availability and 3-way T&C status per Rule 8; never straddle the 7 Dec retitle). Compare against pre-retitle baseline (6 Search impr, 0% CTR, 0 views in first 5 days). Write dated report in 02_Video-Projects/004_Why-US-Submarine-Torpedoes-Failed-21-Months/12_Analytics/ and record outcome in status.json. £0.\n\nChief (claude, 9 Dec): Record impressions by traffic source (Ben, 9 Dec 2026: does search get clicks, then does YouTube pick the film up). In FOH Studio (CDP 9222, channel UCu94mInMFosxu3W0H6jlI6Q, reuse the tab, never play the video), Analytics > Reach > 'Impressions and how they led to watch time' / traffic sources for the exact Pacific window: impressions and click rate for YouTube search, Suggested videos, Browse features, External and Other. Import with 07_Content-Ops/scripts/field-order-studio-import.ts, putting them in that window's `reachBySource` (search, suggested, browse, external, other: {impressions, ctr}); a value Studio hides is null with a `missing` reason, never 0. The Score tab card shows them. Read-only, £0.\n\nChief (claude, 9 Dec; ww2 rule 8, Ben: search is our first chance to show a good video): also record Studio's YouTube search terms for the window (Analytics > Reach > traffic source YouTube search > the search terms list): the top 10 terms with their views, as `searchTerms` [{term, views}] in that window (field-order-studio-import.ts takes it). Hidden or too few: leave it out with a `missing` reason.",
@@ -475168,6 +475168,11 @@
           "at": "2026-12-11T20:21Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-19T19:00:00Z"
+        },
+        {
+          "at": "2026-12-11T20:21Z",
+          "by": "codex",
+          "what": "Corrected title to actual reset date; original 19 Dec 19:00Z hold and J5080 dependency retained"
         }
       ],
       "remaining_action": "Read 54sAav3iMQw impressions, CTR, sources, search terms, AVD, views for Pacific days 12-18 Dec after J5080 reset (11 Dec 19:39Z); note lag; exclude 11 Dec",
@@ -475542,13 +475547,13 @@
       "stage": "thumbs",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
-      "since": "2026-12-11T19:29Z",
+      "since": "2026-12-11T20:21Z",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-07T13:15Z",
-      "result": "publish via Claude Code: /private/tmp/J5080-ww2 codex/J5080-reset",
+      "result": "Chief codex ACCEPT J5540: reviewed and merged ww2 PR 467 at 7e31255f9f (merge 464300a354) and OWB PR 1895 at 9634e53ca6 (merge 539ecca282). Description equality/tail, thumbnail hash, NAS evidence hashes, history and ledger counts verified; full diffs privacy-clean. J5075 remains after J5080, date hold 19 Dec 19:00Z, reading completed Pacific days 12-18 Dec with lag noted. No live mutation or spend.",
       "history": [
         {
           "at": "2026-12-07T13:15Z",
@@ -475604,9 +475609,24 @@
           "at": "2026-12-11T20:05Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-12T12:00:00Z"
+        },
+        {
+          "at": "2026-12-11T20:21Z",
+          "by": "codex",
+          "what": "Chief codex ACCEPT J5540: reviewed and merged ww2 PR 467 at 7e31255f9f (merge 464300a354) and OWB PR 1895 at 9634e53ca6 (merge 539ecca282). Description equality/tail, thumbnail hash, NAS evidence hashes, history and ledger counts verified; full diffs privacy-clean. J5075 remains after J5080, date hold 19 Dec 19:00Z, reading completed Pacific days 12-18 Dec with lag noted. No live mutation or spend."
+        },
+        {
+          "at": "2026-12-11T20:21Z",
+          "by": "codex",
+          "what": "claimed for elected-Chief acceptance of the verified merged deliverable; worker progress retained"
+        },
+        {
+          "at": "2026-12-11T20:21Z",
+          "by": "codex",
+          "what": "done: Chief codex ACCEPT J5540: reviewed and merged ww2 PR 467 at 7e31255f9f (merge 464300a354) and OWB PR 1895 at 9634e53ca6 (merge 539ecca282). Description equality/tail, thumbnail hash, NAS evidence hashes, history and ledger counts verified; full diffs privacy-clean. J5075 remains after J5080, date hold 19 Dec 19:00Z, reading completed Pacific days 12-18 Dec with lag noted. No live mutation or spend."
         }
       ],
-      "remaining_action": "Await J5540 records repair and ledger publication, then Chief merge and deliverable verification",
+      "remaining_action": "Complete; J5075 owns the dated post-reset read",
       "due": "2026-12-12T18:00:00Z",
       "kind": "studio",
       "plain": "Gives the torpedoes film a new title, the stronger '12 HITS' thumbnail and a new description opening, so YouTube shows it to more people",
@@ -475627,11 +475647,7 @@
       "taskKeys": [
         "WW2:004"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Chief review J5534 ruled FIX before merge of PR 467 at 4e1300771c. Await J5540 repair/publication of matching description, current thumbnail/status and missing ledger, then elected Chief review and both record PRs merged. Live reset receipt retained; do not repeat live changes.",
-        "check_at": "2026-12-12T12:00:00Z"
-      }
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1895"
     },
     {
       "id": "J5081",
@@ -514140,13 +514156,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-11T19:44Z",
+      "status": "done",
+      "by": "codex",
+      "since": "2026-12-11T20:21Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-11T19:41Z",
-      "result": "parked for Chief: merge PR #467 (head 4e1300771c, privacy review clean). Content notes in PR body: manifest inline description still old opening; status.json thumbs state 'doing'; OWB THUMB_LEDGER branch codex/J5080-ledger (/private/tmp/J5080-owb) not on origin and not queued for publish.",
+      "result": "Chief codex ACCEPT J5540: reviewed and merged ww2 PR 467 at 7e31255f9f (merge 464300a354) and OWB PR 1895 at 9634e53ca6 (merge 539ecca282). Description equality/tail, thumbnail hash, NAS evidence hashes, history and ledger counts verified; full diffs privacy-clean. J5075 remains after J5080, date hold 19 Dec 19:00Z, reading completed Pacific days 12-18 Dec with lag noted. No live mutation or spend.",
       "history": [
         {
           "at": "2026-12-11T19:41Z",
@@ -514187,9 +514203,24 @@
           "at": "2026-12-11T20:05Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-12T12:00:00Z"
+        },
+        {
+          "at": "2026-12-11T20:21Z",
+          "by": "codex",
+          "what": "Chief codex ACCEPT J5540: reviewed and merged ww2 PR 467 at 7e31255f9f (merge 464300a354) and OWB PR 1895 at 9634e53ca6 (merge 539ecca282). Description equality/tail, thumbnail hash, NAS evidence hashes, history and ledger counts verified; full diffs privacy-clean. J5075 remains after J5080, date hold 19 Dec 19:00Z, reading completed Pacific days 12-18 Dec with lag noted. No live mutation or spend."
+        },
+        {
+          "at": "2026-12-11T20:21Z",
+          "by": "codex",
+          "what": "claimed for elected-Chief acceptance of the verified merged deliverable; worker progress retained"
+        },
+        {
+          "at": "2026-12-11T20:21Z",
+          "by": "codex",
+          "what": "done: Chief codex ACCEPT J5540: reviewed and merged ww2 PR 467 at 7e31255f9f (merge 464300a354) and OWB PR 1895 at 9634e53ca6 (merge 539ecca282). Description equality/tail, thumbnail hash, NAS evidence hashes, history and ledger counts verified; full diffs privacy-clean. J5075 remains after J5080, date hold 19 Dec 19:00Z, reading completed Pacific days 12-18 Dec with lag noted. No live mutation or spend."
         }
       ],
-      "remaining_action": "Await J5540 corrected packaging records and ledger PR, then Chief reviews exact heads for merge",
+      "remaining_action": "Complete; J5075 owns the dated post-reset read",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "ww2@4e1300771c",
@@ -514210,11 +514241,7 @@
       "taskKeys": [
         "WW2:004"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Chief FIX ruling: PR 467 at 4e1300771c is not approved for merge. J5540 must correct stale inline description and current thumbnail/test metadata, thumbs status, publish missing ledger 330ee0e4c2, preserve evidence and return green exact heads for Chief merge. Original J5080 remains held.",
-        "check_at": "2026-12-12T12:00:00Z"
-      }
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1895"
     },
     {
       "id": "J5535",
@@ -514574,13 +514601,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-11T20:06Z",
+      "status": "done",
+      "by": "codex",
+      "since": "2026-12-11T20:21Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-11T20:04Z",
-      "result": "parked for Chief: merge ww2 PR #467 at 7e31255f9fbdf625ba8fe91a2885ad45125530d6 (PR checks SUCCESS) and OWB PR #1895 at 9634e53ca61cc449e23eb78f953d7b656a806d6f (data-only: no CI by path rules; JSON + thumb_ledger verdict validated locally). After merge, apply the J5075 remaining_action with: jobs.py metadata --file jobs/reviews/J5540/J5075_metadata.json (Chief/relay only). Ledger replaces 330ee0e4c2: makers corrected codex->gemini (A/B/C, J3430 v02) and claudecode (12 HITS, J5067); winner none->draw so codex is not counted as 3 losses; single swap is status single-swap with a null result; no Unicode rewrite. Screenshots copied to NAS 004/evidence/J5080 with SHA-256 match. J5080 and J5534 are still held.",
+      "result": "Chief codex ACCEPT J5540: reviewed and merged ww2 PR 467 at 7e31255f9f (merge 464300a354) and OWB PR 1895 at 9634e53ca6 (merge 539ecca282). Description equality/tail, thumbnail hash, NAS evidence hashes, history and ledger counts verified; full diffs privacy-clean. J5075 remains after J5080, date hold 19 Dec 19:00Z, reading completed Pacific days 12-18 Dec with lag noted. No live mutation or spend.",
       "history": [
         {
           "at": "2026-12-11T20:04Z",
@@ -514611,9 +514638,24 @@
           "at": "2026-12-11T20:10Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge ww2 PR #467 at 7e31255f9fbdf625ba8fe91a2885ad45125530d6 (PR checks SUCCESS) and OWB PR #1895 at 9634e53ca61cc449e23eb78f953d7b656a806d6f (data-only: no CI by path rules; JSON + thumb_ledger verdict validated locally). After merge, apply the J5075 remaining_action with: jobs.py metadata --file jobs/reviews/J5540/J5075_metadata.json (Chief/relay only). Ledger replaces 330ee0e4c2: makers corrected codex->gemini (A/B/C, J3430 v02) and claudecode (12 HITS, J5067); winner none->draw so codex is not counted as 3 losses; single swap is status single-swap with a null result; no Unicode rewrite. Screenshots copied to NAS 004/evidence/J5080 with SHA-256 match. J5080 and J5534 are still held."
+        },
+        {
+          "at": "2026-12-11T20:21Z",
+          "by": "codex",
+          "what": "Chief codex ACCEPT J5540: reviewed and merged ww2 PR 467 at 7e31255f9f (merge 464300a354) and OWB PR 1895 at 9634e53ca6 (merge 539ecca282). Description equality/tail, thumbnail hash, NAS evidence hashes, history and ledger counts verified; full diffs privacy-clean. J5075 remains after J5080, date hold 19 Dec 19:00Z, reading completed Pacific days 12-18 Dec with lag noted. No live mutation or spend."
+        },
+        {
+          "at": "2026-12-11T20:21Z",
+          "by": "codex",
+          "what": "claimed for elected-Chief acceptance of the verified merged deliverable; worker progress retained"
+        },
+        {
+          "at": "2026-12-11T20:21Z",
+          "by": "codex",
+          "what": "done: Chief codex ACCEPT J5540: reviewed and merged ww2 PR 467 at 7e31255f9f (merge 464300a354) and OWB PR 1895 at 9634e53ca6 (merge 539ecca282). Description equality/tail, thumbnail hash, NAS evidence hashes, history and ledger counts verified; full diffs privacy-clean. J5075 remains after J5080, date hold 19 Dec 19:00Z, reading completed Pacific days 12-18 Dec with lag noted. No live mutation or spend."
         }
       ],
-      "remaining_action": "Elected Chief reviews and merges ww2 PR 467 and OWB PR 1895, and applies the J5075 metadata file",
+      "remaining_action": "Complete; J5075 owns the dated post-reset read",
       "due": "2026-12-12T12:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -514635,7 +514677,8 @@
       },
       "taskKeys": [
         "WW2:004"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1895"
     }
   ],
   "focus": [
