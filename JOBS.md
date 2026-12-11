@@ -105,11 +105,26 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5509 | any | open (after J5508) | – | – | 020 script · chief · WW2 020: Chief decision on repaired v04 and both checks |  |
 | J5515 | mini | blocked | gemini | – | studio · Package and upload WW2 014 long v08 (Dambusters: How the Bouncing Bomb Worked) Private, 2026-12-19T17:00Z |  |
 | J5516 | mini | blocked | gemini | – | studio · Package and upload WW2 010 long v03 (Hobart's Funnies: Why D-Day Needed Custom Tanks) Private, 2026-12-22T17:00Z |  |
-| J5518 | mini | claimed | gemini | 2026-12-11T18:04Z | studio · First-day check at 6 h: "What Did New Horizons Discover Inside Pluto's Frozen Heart?" (HuPpNmB61HE) |  |
 | J5519 | any | claimed | codex | 2026-12-11T19:41Z | assembly · Fix withdrawn approval being restored by tracker overlays; retire J5515 safely | 7628111495 |
 
 Recently finished:
 
+- J5518 done: First-day check at 6 h: "What Did New Horizons Discover Inside Pluto's Frozen Heart?" (HuPpNmB61HE) ("What Did New Horizons Discover Inside Pluto's Frozen Heart?" (HuPpNmB61HE) · Orbit With Ben · Short · went live Fri 11 Dec 11:30 London
+At 6 h: views 410 · Studio rank 4 of 10 · shown in feed about 912 (from 394 feed views) · stayed to watch 43.2% · average viewed 73.7%
+Usual for this channel: stayed to watch 33.5%, average viewed 71.6%
+
+Verdict: USUAL
+  - 410 views at 6 h; the last 10 checked at the same age had 332 (median).
+  - Studio ranks it 4 of 10 against our latest videos at the same age.
+
+What is different about this one
+  - It is 37 s long; the last 10 Shorts were 18 to 34 s.
+  - The title starts with "What", like 6 earlier Shorts: they had 588 views by the next morning (median), against 239 for all Shorts.
+
+Do now
+  - Nothing to fix.
+
+Read-only Studio check (CDP 9223, UC_esArsDKd3GJvOkeO0DUog; £0, no edits): 0 faults (Public under Shorts tab, Notices empty, no copyright claim, Not Made for Kids, no age restriction, altered/synthetic disclosure Yes, HD+SD processed, Related=jaAIgi5WuSM, exact title & description match to PACKAGE_MANIFEST.json). Dashboard/Overview typical range: 180-550 (green check, within typical range; no single "N more/less than usual" figure, --typical omitted). Reach (Since published): 394 Shorts feed (96.1%), 9 YouTube search (2.2%), 6 Other YouTube features (1.5%), 1 Channel pages (0.2%) = 410 total; no Shown in feed card (--shown omitted). Engagement: 164 engaged views, 43.2% stayed / 56.8% swiped, 73.7% APV (0:27 AVD), 5 likes, 2 shares. Saved 05_Analytics/owb/launch/HuPpNmB61HE.json (commit c82fb5013a).)
 - J5517 done: First-day check at 6 h: "When Did Halley's Comet Come Back?" (FZTj5Pt8ae4) ("When Did Halley's Comet Come Back?" (FZTj5Pt8ae4) · History of Science · Short · went live Fri 11 Dec 11:30 London
 At 6 h: views 23 · Studio rank 6 of 10 · shown in feed about 49 (from 20 feed views) · stayed to watch 40.9% · average viewed 61.0%
 Usual for this channel: stayed to watch 29.6%, average viewed 72.4%
@@ -130,4 +145,3 @@ Read-only Studio check (CDP 9224, UCXp7HkBIl1LgaznXuZHJyRg; £0, no edits): 0 fa
 - J5507 done: WW2 020: independent v04 claims and catalogue check (FIX (small), findings only, in ww2 PR #461 (CLAIMS_CHECK_v04.md, unmerged) on PR460 head 4d5d248. Hashes and 38/38 narration parity match the writer. N1-N12 and S7 resolved; S9 resolved except the U-110 causal line (A4). All 23 sources HTTP 200; 58/67 quotes exact (4 cosmetic, 4 stitched, 1 paraphrase in W8). Open: A1-A5 claims beyond source/tier (Colossus 'broke first message' Crypto Museum only; Heath Robinson 'optical readers/loops'; 'no public celebration'; U-110 to Naval Enigma readable; 'surfaced'/'North Atlantic' additions) and B1-B4 unreceipted process lines (P03-P06, P10, P12). C.8: 19 active IWM records read via Chrome (curl gets 403); FL 1817 not found; H 42531 has no date or Fortitude link; A 11796 and CH 7504 are context, so direct share would fall to ~46.2% if J5508 agrees. Licence basis is Commons tags or Crown expiry, not a catalogue licence statement; TNA/NSA/NARA/GC&CS items uncleared at item level; 4 low-res 800px records unresolved including S01 full-bleed opener. No spoken-line rewrite, lock, VO or spend. Next: J5508 reader/picture, then J5509 Chief. Nothing for Ben.)
 - J5506 done: WW2 020: consolidated v04 repairs after Chief FIX (Completed WW2:020 consolidated v04 draft under CHIEF_RULING_J5448.md in ww2 PR #460 (branch gemini/J5506-ww2-020-v04, commit 4d5d248, unmerged). Preserved v01-v03 byte-for-byte (including new SCRIPT_v03.md 3707877f...); wrote NARRATION_v04.txt (e2e03af9...), SCRIPT_v04.md/SCRIPT.md (d934a795..., 38/38 parity, 1,408 words, 8,766 stripped chars <= 21,000), SOURCES.md (e16b103b...), ARCHIVE_PROVENANCE.md (ec08f3ca...), PACKAGING.md (92b3b622...), status.json (32e492aa...). Resolved all J5446 N1-N12/S7/S9 via live-opened 11 Dec museum/official pages or cuts (uboat.net/Ellsbury removed); removed all 19 J5447 mismatched shots + S09 NARA 80-G-324336 (visually inspected: no Enigma visible) + SC 195881 (16 June Mulberry); added TNA HW 25/4-5 fiver panel (#51), IWM H 38987 (2 June 1944, #52), IWM H 42531 (Fortitude inflatable Sherman, #53). Recomputed 135/150 wpm metrics: 50.39% direct + 15.32% approved context = 65.71% total lawful archive (0.00% mismatched), 0.00s first-60s diagrams, <=8.00s opening diagrams, <=12.00s max hold, >=60.72s min canonical gap. Opened IWM C.8 catalogue pages via browser UA without inferring commercial permission; retained all 13 low-res warnings (4 active). £0 spend, no lock/VO/generation/live change. Ready for non-writer J5507 claims, separate non-writer J5508 reader/picture, then J5509 Chief decision.)
 - J5505 done: FOH 014: recover native archive masters for v09 source gaps (Completed bounded three-ID source pass; zero accepted. Findings merged in ww2 PR 458 at 9d64ebb. J5504 remains unfinished and must map its existing eligible pool before rendering; no source coverage or production PASS granted.)
-- J5502 done: Verify condition for J5443 (done)
