@@ -48,7 +48,7 @@ For Orbit and HOS, compare with each channel's median long. Orbit's 48-hour read
 
 | # | Film | 48 h shown | Click rate | 7 d views | Pass? |
 |---|---|---:|---:|---:|---|
-| 1 | Stuka | | | | |
+| 1 | Stuka `YR4Hbvg5-iw` — "The Dive Bomber Built to Pull Out Even If Its Pilot Blacked Out" (live 11 Dec, `J5430`, WW2 PR #443; `DESCRIPTION_v02` starts "Ju 87 Stuka:"; Studio + Data API verified; scheduled Private Tue 15 Dec 17:00Z, thumbnail unchanged) | | | | pending 48 h read (`J5092`, 17 Dec) |
 | 1c | Mosquito (control) | | | | |
 | 2 | Dambusters | | | | |
 | 3 | Hobart's Funnies | | | | |
