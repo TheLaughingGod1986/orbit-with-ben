@@ -16,7 +16,7 @@ Ben, 10 Dec 2026: *"Ok let's do some test"*. This came after `05_Analytics/BREAK
 | 4 | HOS | 011 Anesthesia | Thu 17 Dec 18:00 (fallback Thu 24 Dec) | The human story behind the discovery as the title hook, taken from the film's own script | HOS 008 to 010 |
 | 5 | Orbit | SLEEP01 sleep film | Sat 12 Dec 18:00 | Already the sleep-channel format (The Cosmographer, The Sleepy Space Channel) | Orbit's single-question longs |
 | 6 | Orbit | 064 "Solar System Explained: Every Planet in 12 Minutes" | Wed 16 Dec 18:00 | Already the Bluntly Explained format | as above |
-| 7 | FOH | 004 Torpedoes `54sAav3iMQw` (live since 30 Nov; 14 impressions and 1 view in its first 11 days) | Packaging reset Sat 12 Dec (J5080) | A curiosity title from the film's opening, "Why 15 Torpedoes Couldn't Sink One Japanese Tanker" (vidIQ title score 95, against 84 for the live title), plus the Chief-passed '12 HITS' submarine thumbnail. The stalled 3-way test ends under Ben's 30 Nov rule. The description gets a new opening with the search phrase. Ben, 11 Dec, in chat: "Maybe we can work on this one ... trying to adjust the title, maybe thumbnail." | its own first 11 days |
+| 7 | FOH | 004 Torpedoes `54sAav3iMQw` (live since 30 Nov; 14 impressions and 1 view in its first 11 days) | Packaging reset done Fri 11 Dec, verified 19:39Z (J5080; planned for Sat 12 Dec, run a day early) | A curiosity title from the film's opening, "Why 15 Torpedoes Couldn't Sink One Japanese Tanker" (vidIQ title score 95, against 84 for the live title), plus the Chief-passed '12 HITS' submarine thumbnail. The stalled 3-way test ends under Ben's 30 Nov rule. The description gets a new opening with the search phrase. Ben, 11 Dec, in chat: "Maybe we can work on this one ... trying to adjust the title, maybe thumbnail." | its own first 11 days |
 
 Tests 2 and 3 publish films below the FOH 6/6 score rule (Ben, 2 Dec). That is deliberate: the rule's reliance on search demand is one of the things being tested.
 
@@ -42,6 +42,7 @@ For Orbit and HOS, compare with each channel's median long. Orbit's 48-hour read
 ## Readout
 
 - Test 7 is a dead video brought back, not a launch. It passes if YouTube shows it to 300+ people in the 7 days after the reset (J5075 reads this about 19 Dec) with a click rate of 3% or more.
+  - Reset recorded: J5080 set the new title, the single '12 HITS' cover and the new description opening, and stopped the shareless launch test, verified in Studio and the Data API at 11 Dec 19:39Z (receipt `ww2-channel/02_Video-Projects/004_.../11_Upload-Package/J5080_PACKAGING_RESET_READBACK.json`). Baseline before the reset, since published: 46 impressions, 2.2% click rate, 1 view (Studio's funnel shows 45 impressions). J5075 reads the 7 completed post-change Pacific days, 12 to 18 Dec, at its 19 Dec 19:00Z hold and notes any analytics lag; 11 Dec is left out so the read never straddles the reset.
 
 - Each launch's first-day and 48-hour checks fill in the results below.
 - J5380 (19 Dec) uses the Stuka and Mosquito reads.

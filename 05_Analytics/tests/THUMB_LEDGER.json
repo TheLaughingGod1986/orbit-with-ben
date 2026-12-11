@@ -2616,6 +2616,88 @@
       },
       "evidence": "jobs/reviews/J5228/REPORT.md",
       "note": "J5228 armed 2026-12-09T00:52:58Z (experimentId=3, CREATOR_EXPERIMENT_STATE_STARTED, thumbnail-only, 2 arms: unchanged live A CRUSHED FLAT sha256 557d2e88...f2510aa vs J5217-PASSed v02 B 1 SUN, 20 KM sha256 1f4d1e4a...bd83513; reloaded and verified Test running 13d 23h left; title/desc/Public/Not-MFK unchanged; prior FINISHED T025 exp 2 preserved in jobs/reviews/J5228/; 14-day readback queued as J5229 for 2026-12-23; F-jImX5h7ws T054 untouched)."
+    },
+    {
+      "id": "T058",
+      "status": "done",
+      "started": "2026-11-30",
+      "channel": "ww2",
+      "film": "004",
+      "video": "54sAav3iMQw",
+      "title": "WW2 Submarine Torpedoes: Why Perfect Hits Failed",
+      "job": "J3919",
+      "mode": "thumbnail_only",
+      "test_type": "thumbnail_only",
+      "arm_count": 3,
+      "a": {
+        "maker": "gemini",
+        "file": "10_Thumbnail/ww2_004_thumb_A_v02.jpg",
+        "text": "PERFECT HIT",
+        "sha256": "799b0880ef255e488a7b8f9d29dc9ef49fea53477a1748ea1289c7e3f4039402"
+      },
+      "b": {
+        "maker": "gemini",
+        "file": "10_Thumbnail/ww2_004_thumb_B_v02.jpg",
+        "text": "NO EXPLOSION",
+        "sha256": "8fa6cc777a35ab6116ce1dde0849526942fd0b5c7e2e2a40db19332df7465f1a"
+      },
+      "c": {
+        "maker": "gemini",
+        "file": "10_Thumbnail/ww2_004_thumb_C_v02.jpg",
+        "text": "FAILED WEAPON",
+        "sha256": "258a1b73fe9e9db7963338d6091110bff07a1ba241dd1346901c926c49b30970"
+      },
+      "result": {
+        "winner": "draw",
+        "read": "2026-12-11",
+        "wt_a": null,
+        "wt_b": null,
+        "wt_c": null,
+        "impressions": 46,
+        "ctr": 2.2,
+        "views": 1,
+        "funnel_impressions": 45,
+        "metrics_period": "since published, read 2026-12-11T19:34:53Z (before the reset)",
+        "studio_verdict": "No winner. Test running, all three watch-time shares shown as dashes, 1 view since test start, 2 days 21 hours left; stopped by J5080 under the written shareless day-7 exception.",
+        "evidence": "ww2-channel/02_Video-Projects/004_Why-US-Submarine-Torpedoes-Failed-21-Months/11_Upload-Package/J5080_PACKAGING_RESET_READBACK.json",
+        "screenshot": "/Volumes/data/studio-live/ww2/02_Video-Projects/004_Why-US-Submarine-Torpedoes-Failed-21-Months/evidence/J5080/J5080-test-state.png",
+        "screenshot_sha256": "1de905d72249c9b1fbc853aa6d46e3e5e3f9ffe84b03b276607eb76ecca9e50d"
+      },
+      "readBack": "2026-12-11",
+      "ended": "2026-12-11",
+      "note": "Launch 3-way thumbnail-only Test & Compare saved by J3919 and running from publication (30 Nov 2026). Makers from J3430: gemini built the refined v02 A/B/C (THUMBNAIL_RECIPES_v02.json) from codex's first drafts. Ended 2026-12-11 ~19:36Z by J5080 under Ben's 30 Nov shareless exception with no watch-time shares on any arm: recorded as a draw (no winner), not a decided maker test. Back-filled by J5540 from codex's J5080 ledger commit 330ee0e4c2, with maker attribution corrected from codex to the original thumbnail records and winner 'none' changed to the ledger's 'draw' so thumb_ledger.py does not count it as a decided loss."
+    },
+    {
+      "id": "T059",
+      "status": "single-swap",
+      "started": "2026-12-11",
+      "channel": "ww2",
+      "film": "004",
+      "video": "54sAav3iMQw",
+      "title": "Why 15 Torpedoes Couldn't Sink One Japanese Tanker",
+      "job": "J5080",
+      "mode": "single_swap",
+      "a": {
+        "maker": "gemini",
+        "file": "10_Thumbnail/ww2_004_thumb_A_v02.jpg",
+        "text": "PERFECT HIT",
+        "sha256": "799b0880ef255e488a7b8f9d29dc9ef49fea53477a1748ea1289c7e3f4039402",
+        "role": "previous live"
+      },
+      "b": {
+        "maker": "claudecode",
+        "file": "10_Thumbnail/ww2_004_thumb_E_12_hits_v01.jpg",
+        "text": "12 HITS",
+        "sha256": "e12d2b0ea3ba4cdb1c45135dceeb78b8a4d1fe92a5d4d84c612fa74ffe7b80ae",
+        "role": "current live",
+        "approval": "J5067 Chief exact-file PASS, ww2 PR #357"
+      },
+      "result": null,
+      "evidence": "ww2-channel/02_Video-Projects/004_Why-US-Submarine-Torpedoes-Failed-21-Months/11_Upload-Package/J5080_PACKAGING_RESET_READBACK.json",
+      "verified_at_utc": "2026-12-11T19:39:28.384339Z",
+      "screenshot": "/Volumes/data/studio-live/ww2/02_Video-Projects/004_Why-US-Submarine-Torpedoes-Failed-21-Months/evidence/J5080/J5080-final.png",
+      "screenshot_sha256": "6e607bc8f05e5ae79ff1629653ebd355299fa865e38468ef226c3110a62f4a49",
+      "note": "Single thumbnail swap, not a Test & Compare: no arm, no winner, no watch-time shares. Kept out of maker win counts (status is not 'done' and result is null). Made together with the Ben-authorised title and description-opening reset (Breakout Test 7). J5075 reads completed post-change Pacific days 12-18 Dec at its 19 Dec 19:00Z hold; before-and-after reach is a packaging comparison, not a maker result."
     }
   ]
 }
