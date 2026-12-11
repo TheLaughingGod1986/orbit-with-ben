@@ -1,5 +1,5 @@
 {
-  "next_id": 5456,
+  "next_id": 5457,
   "jobs": [
     {
       "id": "J0001",
@@ -506451,6 +506451,36 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J5456",
+      "title": "WW2 019 P-38: repair row 66 map and validate corrected cut",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief ruling by codex, 11 Dec 2026, parent J5443: FIX, no edit PASS or Ben watch yet. Review exact WW2 PR #448 head f59b001a02ca331065ac1d377138170ca260edb8 and 07_Edit/FIRST_CUT_v01.md. The parent stays held for this repair plus independent QA.\n\nMake a bounded v01b patch to R066/V31_1 at 533.24–542.84 seconds (verify exact interval in EDIT_TIMELINE_v01.json): remove the distracting map-frame gutter/seam, preserving the actual geography and labels. Inspect the rendered output; do not merely tune the detector or shrink a line to evade it. Preserve all other picture timings, approved p38_vo_v01b narration, selectable subtitles and audio. Use a new filename and NAS folder; keep v01 and its manifest untouched. Re-encode the changed segment only if concat compatibility is proven, otherwise safely rebuild without timing changes. Run long work detached with a log and .done file; never duplicate an active render.\n\nRerun full polish, raw picture QA, decode, stream/frame counts, A/V sync, captions and exact integer-frame Rule-1 checks against the delivered v01b, with SHA-256 verified NAS copy and manifest. Required: zero unresolved applicable polish failures; archive >=50%, max hold <=12 seconds, same-ID gap >=60 seconds, first-60-second schematics <=8 seconds. Report all warnings, particularly archive_30 and end archive_01. Keep raw picture QA results: its 17 diagram-kind and 55 total-reuse failures on v01 are Orbit defaults, not FOH Rule-1 failures; explicitly map each remaining raw failure to the applicable FOH rule, never call the raw run PASS. Populate missing upscale/crop metadata where provable.\n\nOpen/update a WW2 PR based on PR #448 preserving its evidence; do not merge or award final acceptance. Record exact head, master hash, gate results and paths for the dependent independent review. Correct any unsupported producer claim of having heard/watched media to say which tools actually perceived it; Ben performs the final watch/listen. No new VO, spend, generation, upload, schedule or live changes. The independent reviewer must not be the repair producer or original assembler (gemini).",
+      "ref": "J5443",
+      "film": "019",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-11T02:38Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T02:38Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 019 P-38: repair row 66 map and validate corrected cut",
+      "due": "2026-12-22T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Fixes the map border in the P-38 film and checks the corrected cut"
     }
   ],
   "focus": [
