@@ -514306,9 +514306,14 @@
           "at": "2026-12-11T19:57Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J5535-work codex/J5535-v10"
+        },
+        {
+          "at": "2026-12-11T20:29Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-12T12:00:00Z"
         }
       ],
-      "remaining_action": "Publish the completed stills patch through Claude Code privacy review",
+      "remaining_action": "Await independent acceptance of the corrected Dambusters stills in J5541",
       "due": "2026-12-15T12:00:00Z",
       "kind": "assembly",
       "plain": "Swaps a handful of pictures in the Dambusters film that didn't match what the narrator is saying, and logs where every new photo came from",
@@ -514329,9 +514334,9 @@
         "WW2:014"
       ],
       "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J5535-work codex/J5535-v10",
-        "check_at": "2026-12-12T01:57:57+00:00"
+        "type": "dependency",
+        "condition": "J5539 merged PR 468 as 911445fae7400d18460c990f02f38e1297e1f973; publication complete. Keep held until independent acceptance J5541 is recorded and elected Chief checks its findings and current Ben watch feedback. No film PASS from publication.",
+        "check_at": "2026-12-12T12:00:00Z"
       }
     },
     {
