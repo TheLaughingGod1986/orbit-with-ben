@@ -512773,9 +512773,14 @@
           "at": "2026-12-11T18:54Z",
           "by": "codex",
           "what": "step 2 of 4 done: Read the complete five-file diff at 55ec536; reran all six regressions and 107 related tests (one optional fixture skipped). Core check passes; green CI confirmed. No independent media or Gemini review claimed."
+        },
+        {
+          "at": "2026-12-11T18:56Z",
+          "by": "codex",
+          "what": "step 3 of 4 done: PR1891 exact green head reviewed and merged as 976cf7362c using generic merge identity; remote main contains reviewed head."
         }
       ],
-      "remaining_action": "Review and merge the approval repair, then verify it prevents the withdrawn upload",
+      "remaining_action": "Verify the running tracker rejects the withdrawn upload, then retire its duplicate task",
       "due": "2026-12-11T20:00:00Z",
       "kind": "assembly",
       "plain": "Stop a withdrawn film approval from creating an upload task",
@@ -512783,9 +512788,9 @@
         "WW2:014"
       ],
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-11T18:54Z",
+        "at": "2026-12-11T18:56Z",
         "by": "codex",
         "plan": [
           "Reproduce withdrawn approval",
@@ -512793,7 +512798,7 @@
           "Review and merge repair",
           "Verify running tracker and retire duplicate guard"
         ],
-        "note": "Read the complete five-file diff at 55ec536; reran all six regressions and 107 related tests (one optional fixture skipp"
+        "note": "PR1891 exact green head reviewed and merged as 976cf7362c using generic merge identity; remote main contains reviewed he"
       }
     },
     {
