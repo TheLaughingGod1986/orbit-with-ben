@@ -504828,9 +504828,14 @@
           "at": "2026-12-11T00:23Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T00:23Z",
+          "by": "claudecode",
+          "what": "step 1 of 3 done: J4944 publication MET (PR #1844 merged 10 Dec 09:47Z); J5301 loop-validator repair and J5302 Short repair both open, unclaimed, no PRs; no Short PASS"
         }
       ],
-      "remaining_action": "Verify readiness: Await the corrected replacement Pluto Short and independent approval; both current candidates remain FIX",
+      "remaining_action": "Record the unmet condition on J4931",
       "kind": "review",
       "recheck_of": "J4931",
       "due": "2026-12-11T01:03:26+00:00",
@@ -504844,13 +504849,20 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
         "at": "2026-12-11T00:23Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J4931 hold and follow-ups",
+          "Record recheck on J4931",
+          "Finish verification"
+        ],
+        "note": "J4944 publication MET (PR #1844 merged 10 Dec 09:47Z); J5301 loop-validator repair and J5302 Short repair both open, unc"
+      },
+      "taskKeys": [
+        "OWB:034"
+      ]
     },
     {
       "id": "J5439",
