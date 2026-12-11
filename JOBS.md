@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5522 | mini | blocked | – | – | studio · OWB calm films: link the sleep film and the Journey film to each other once the sleep film is live |  |
 | J5526 | mini | blocked | – | – | 064 upload · studio · OWB 064 Every Planet: post and pin its comment once it is Public (Wed 16 Dec 18:00Z) |  |
 | J5533 | mini | blocked | gemini | – | vo · Voice test: same cloned voice of Ben, three new delivery settings plus the current one, one short sample per channel for Ben to pick by ear |  |
-| J5534 | mini | open | – | – | for claudecode · assembly · Publish J5080 via Claude Code after privacy review (4e1300771c) |  |
+| J5534 | mini | claimed | claudecode | 2026-12-11T20:14Z | for claudecode · assembly · Publish J5080 via Claude Code after privacy review (4e1300771c) |  |
 
 Recently finished:
 
