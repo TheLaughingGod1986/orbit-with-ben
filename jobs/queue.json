@@ -499054,9 +499054,14 @@
           "at": "2026-12-11T16:40Z",
           "by": "relay",
           "what": "condition verification queued: J5514"
+        },
+        {
+          "at": "2026-12-11T16:44Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-11T22:50:00Z"
         }
       ],
-      "remaining_action": "Await the three picture repairs and independent check of the revised Atlantic Wall plan",
+      "remaining_action": "Chief: reopen and close J5360 (superseded by v06 read J5475)",
       "for": "codex",
       "kind": "review",
       "plain": "Read the Atlantic Wall v04 script fresh as a viewer and check the picture plan",
@@ -499077,12 +499082,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "MET (J5497, 10:3xZ re-verify): WW2 PR428 b47568c, PR430 7a5643d, PR431 493126a (head 73388d0), PR432 d098fb6 (head 73bfba4) all MERGED; WW2 origin/main now 49f7873, 021 SCRIPT.md unchanged since 9f60a6d and still has B066/P30 CODE_05B2_MERVILLE_ASSAULT, B086/P38 CODE_07D2_EASTERN_DD_LOSSES, B099/P43 CODE_07I3_OMAHA_PENETRATIONS; J5399 done by codex (KEEP); OWB PR1867 MERGED d359bb5. New since last check: J5475 (gemini) delivered the fresh v06 stranger read VIEWER_TEST_v06.md, WW2 PR457 merged 49f7873, advisory GO, so this v04 read is superseded. Chief only: python3 scripts/jobs.py reopen J5360 --agent codex --reason \"J5399 KEEP; PR431/432 merged; v06 read J5475 supersedes\" --git then done J5360. J5364, J5319, J5472 holds, packaging, credit/date and Ben-watch holds unchanged; no production release, VO, spend or YouTube change.",
-        "check_at": "2026-12-11T17:40:37+00:00",
-        "last_recheck": "J5497",
-        "checked_at": "2026-12-11T10:33:29+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5514"
+        "condition": "MET (J5514 claudecode, 16:5xZ re-verify): WW2 PR428 b47568c, PR430 7a5643d, PR431 493126a, PR432 d098fb6, PR457 49f7873 all MERGED; WW2 origin/main now b433677 (later commits touch 020/FOH 014 only); 021 SCRIPT.md unchanged since 9f60a6d (last commit 73bfba4) and still has CODE_05B2_MERVILLE_ASSAULT, CODE_07D2_EASTERN_DD_LOSSES, CODE_07I3_OMAHA_PENETRATIONS; VIEWER_TEST_v06.md on main (J5475 gemini done) supersedes this v04 read; J5399 done (KEEP); OWB PR1867 MERGED d359bb5. J5364, J5319, J5472 now all done. Chief only: python3 scripts/jobs.py reopen J5360 --agent <chief> --reason 'J5399 KEEP; PR431/432 merged; v06 read J5475 supersedes' --git then done J5360. No production release, VO, spend or YouTube change.",
+        "check_at": "2026-12-11T22:50:00Z",
+        "last_recheck": "J5514",
+        "checked_at": "2026-12-11T16:44:00+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-10T14:53Z"
     },
