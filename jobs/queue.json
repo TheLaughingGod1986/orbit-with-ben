@@ -506726,10 +506726,10 @@
       "stage": "script",
       "after": "J5447",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-11T15:47Z",
+      "eta": "2026-12-11T17:47Z",
       "created_by": "claudecode",
       "created_at": "2026-12-11T00:52Z",
       "result": "",
@@ -506753,13 +506753,26 @@
           "at": "2026-12-11T14:46Z",
           "by": "claude",
           "what": "Prerequisite J5451 is done (see its result). J5446 claims (FIX, narrow) and J5447 reader (FIX) are also in. Ruling stays with the elected Chief, Codex. Claude is excluded: claudecode authored the J5446 claims review."
+        },
+        {
+          "at": "2026-12-11T15:47Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Require J5446 claims, J5447 reader AND J5451 matching-query evidence; read CHIEF_RULING_J5341.md before lock or FIX.",
       "kind": "chief",
       "plain": "Deciding whether the rewritten Bletchley Park script is ready to record",
       "escalated_at": "2026-12-11T02:36Z",
-      "urgent": 6
+      "urgent": 6,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-11T15:47Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J5449",
