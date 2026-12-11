@@ -509148,16 +509148,21 @@
           "at": "2026-12-11T07:05Z",
           "by": "gemini",
           "what": "step 0 of 6 done"
+        },
+        {
+          "at": "2026-12-11T07:06Z",
+          "by": "gemini",
+          "what": "step 1 of 6 done: Verified CDP 9223 (OWB) and 9460 (HOS) active; data.json generated 2026-12-11T06:43Z has 23 OWB longs, 105 OWB shorts, 10 HOS longs, 43 HOS shorts"
         }
       ],
-      "remaining_action": "Verify channel CDP sessions and build video lists for OWB and HOS",
+      "remaining_action": "Read OWB Studio lifetime metrics (23 longs + 105 shorts) via CDP 9223",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
-        "at": "2026-12-11T07:05Z",
+        "at": "2026-12-11T07:06Z",
         "by": "gemini",
         "plan": [
           "Verify channels and video lists",
@@ -509166,7 +509171,8 @@
           "Run studio_reach morning check",
           "Rebuild tracker and publish board",
           "Commit, report, and close job"
-        ]
+        ],
+        "note": "Verified CDP 9223 (OWB) and 9460 (HOS) active; data.json generated 2026-12-11T06:43Z has 23 OWB longs, 105 OWB shorts, 1"
       }
     }
   ],
