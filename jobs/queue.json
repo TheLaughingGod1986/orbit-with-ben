@@ -463280,6 +463280,11 @@
           "at": "2026-12-11T03:02Z",
           "by": "relay",
           "what": "condition verification queued: J5461"
+        },
+        {
+          "at": "2026-12-11T03:03Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-11T09:05:00Z"
         }
       ],
       "remaining_action": "Publishing the completed review through the required privacy review handoff",
@@ -463305,12 +463310,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "MET (re-verified J5419, 10 Dec 20:53Z): OWB PR #1844 MERGED 09:47Z, head 538c575aa1 = branch codex/j4944-independent-review; J5304 done; review verdict FIX; follow-ups J5301 and J5302 still open. Chief to close: python3 scripts/jobs.py done J4944 --agent <chief> --result \"independent review FIX recorded, PR #1844 merged; repair in J5302/J5301\" --git",
-        "check_at": "2026-12-11T04:02:24+00:00",
-        "last_recheck": "J5419",
-        "checked_at": "2026-12-10T20:51:26+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5461"
+        "condition": "MET (re-verified J5461, 11 Dec 03:05Z): OWB PR #1844 MERGED 2026-12-10 09:47Z, head 538c575aa1 = branch codex/j4944-independent-review; J5304 done; review verdict FIX; follow-ups J5301 and J5302 still open. Chief to close: python3 scripts/jobs.py done J4944 --agent <chief> --result \"independent review FIX recorded, PR #1844 merged; repair in J5302/J5301\" --git",
+        "check_at": "2026-12-11T09:05:00Z",
+        "last_recheck": "J5461",
+        "checked_at": "2026-12-11T03:03:40+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
