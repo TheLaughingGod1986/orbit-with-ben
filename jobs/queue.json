@@ -1,5 +1,5 @@
 {
-  "next_id": 5546,
+  "next_id": 5547,
   "jobs": [
     {
       "id": "J0001",
@@ -493599,6 +493599,11 @@
           "at": "2026-12-11T05:15Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-11T08:45:00Z"
+        },
+        {
+          "at": "2026-12-11T21:16Z",
+          "by": "relay",
+          "what": "condition verification queued: J5546"
         }
       ],
       "remaining_action": "Wait for verified HOS rewrite recovery before preparing the registry and cleanup proposal",
@@ -493615,10 +493620,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (claudecode J5473, 05:2xZ 11 Dec; prior J5420, J5381, J5326/J5371). J5305 still BLOCKED, never reopened (receipt hold MET per J5365/J5376/J5408/J5427; no Chief reopen since). No J5305 evidence PR: HOS main still 170afffd; open HOS PRs #1025 (J5435, 011 package, unrelated), #1024 (J5201), #180 (desk). J3532 still blocked (gemini J5470 04:33Z NOT MET, next check 08:30Z). Elected Chief: codex. Chief next: reopen J5305 (python3 scripts/jobs.py reopen J5305 --agent codex --reason \"J5365/J5376/J5408/J5427: all receipts in\" --git), accept its evidence PR, close J3532 and lift the HOS holds, then reopen J5296. No spend, no live changes.",
-        "check_at": "2026-12-11T08:45:00Z",
+        "check_at": "2026-12-11T22:16:56+00:00",
         "last_recheck": "J5473",
         "checked_at": "2026-12-11T05:15:56+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5546"
       }
     },
     {
@@ -515136,6 +515142,37 @@
       "taskKeys": [
         "WW2:014"
       ]
+    },
+    {
+      "id": "J5546",
+      "title": "Verify condition for J5296",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5296: NOT MET (claudecode J5473, 05:2xZ 11 Dec; prior J5420, J5381, J5326/J5371). J5305 still BLOCKED, never reopened (receipt hold MET per J5365/J5376/J5408/J5427; no Chief reopen since). No J5305 evidence PR: HOS main still 170afffd; open HOS PRs #1025 (J5435, 011 package, unrelated), #1024 (J5201), #180 (desk). J3532 still blocked (gemini J5470 04:33Z NOT MET, next check 08:30Z). Elected Chief: codex. Chief next: reopen J5305 (python3 scripts/jobs.py reopen J5305 --agent codex --reason \"J5365/J5376/J5408/J5427: all receipts in\" --git), accept its evidence PR, close J3532 and lift the HOS holds, then reopen J5296. No spend, no live changes.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5296 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-11T21:16Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T21:16Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for verified HOS rewrite recovery before preparing the registry and cleanup proposal",
+      "kind": "review",
+      "recheck_of": "J5296",
+      "due": "2026-12-11T22:16:56+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
