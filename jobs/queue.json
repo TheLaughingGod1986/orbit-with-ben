@@ -1,5 +1,5 @@
 {
-  "next_id": 5505,
+  "next_id": 5506,
   "jobs": [
     {
       "id": "J0001",
@@ -511223,6 +511223,36 @@
       "taskKeys": [
         "WW2:014"
       ]
+    },
+    {
+      "id": "J5505",
+      "title": "FOH 014: recover native archive masters for v09 source gaps",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "J5504 prerequisite: recover production-resolution real archive picture for Dambusters v09. No generation, no purchase, no login, no VO or live change.\n\nRead /Volumes/MiniWork/scratch/J5504-work/02_Video-Projects/014_Dambusters-Bouncing-Bomb-Operation-Chastise/07_Edit/HANDOFF_J5504.md and INPUT_AUDIT_J5504.json. The amended audit uses native metadata dimensions, so 17 sources fail a new full-bleed 1080 crop at 2.35x even where the delivered thumbnail is 1920px. The parent cut specification has 81 replacement/repair windows and cannot render honestly yet.\n\nCodex acting Chief scopes ONE new 20-minute source-repair pass, maximum three candidate masters in depth, using a genuinely new approach: follow the original official collection/media master behind the Commons mirror instead of re-downloading the same 800px file or enlarged thumbnail. Prioritise IWM C 3718 (Eder before), CH 9750 (Eder aftermath), and CH 18005 (Gibson crew boarding). Use exact source IDs, official master/IIIF/media metadata and current rights. Need effective native width at least 818 and height at least 460 for a 16:9 cover crop (actual crop must still pass), no watermark/timecode. Do not treat a renamed or interpolated 1920px derivative as native detail. Existing IWM catalogue urllib request returned HTTP 403; use the signed-in existing browser only if it is a public page, reusing its tab, without account changes. Do not buy an IWM screener.\n\nWrite append-only new source files under the film's NAS 03_Picture/archive_j5504 with exact catalogue URL, official delivery URL, dimensions, SHA256, rights and identity findings; preserve archive_j5431 untouched. Inspect accepted stills at full size. Sources are candidates, not production KEEP. Record each failed candidate and elapsed search budget. If none passes, make a concrete finite source/fallback recommendation for the elected Chief; do not reset the same investigation. The moving-footage search's original allowance is exhausted: MTE3438 supplied screener terms; AWM F02178 downloaded copy has a visible watermark and burnt-in timecode (reject regardless of its catalogue public-domain label); RAF Museum Bouncing Bomb Tests page has a drawing, not footage. No 1955 feature film and no Highball as Upkeep.\n\nCommit findings from an isolated worktree. Link the parent J5504; the parent remains unfinished and must resume the edit only with adequate source coverage. No need for Ben: source/fallback decisions belong to the studio. Deadline for parent Ben watch is 17 Dec 18:00 London.\n",
+      "ref": "",
+      "film": "014",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-11T15:24Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T15:24Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Check three official archive masters and record usable source files for the Dambusters edit",
+      "due": "2026-12-17T18:00:00Z",
+      "kind": "image",
+      "plain": "Finding sharper real photographs for the Dambusters revision"
     }
   ],
   "focus": [
