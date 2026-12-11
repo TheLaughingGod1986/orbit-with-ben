@@ -504908,16 +504908,21 @@
           "at": "2026-12-11T03:20Z",
           "by": "claudecode",
           "what": "step 1 of 5 done: Harvest v03 done: 41/41 PD IWM photos downloaded, exit 0."
+        },
+        {
+          "at": "2026-12-11T03:25Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: v03 audited (41 on-subject). Timeline v02: 152 cuts, 0 errors, 86% archive, <=2 uses, upscale <=2.13x; cut-list picture_qa 0 fails. Render v02 started (tmux J5433-render-v02). ww2 PR #445."
         }
       ],
-      "remaining_action": "Contact-sheet the 41 v03 photos, then build timeline v02",
+      "remaining_action": "Render v02 running detached; then read its gates, run picture_qa with the video, and send to Ben's watch",
       "due": "2026-12-20T18:00:00Z",
       "kind": "assembly",
       "plain": "Builds the pictures and edit for the Hobart's Funnies film so Ben can watch it, as another title test",
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-11T03:20Z",
+        "at": "2026-12-11T03:25Z",
         "by": "claudecode",
         "plan": [
           "Source pool harvested",
@@ -504926,7 +504931,7 @@
           "Render and run gates",
           "Send to Ben's watch"
         ],
-        "note": "Harvest v03 done: 41/41 PD IWM photos downloaded, exit 0."
+        "note": "v03 audited (41 on-subject). Timeline v02: 152 cuts, 0 errors, 86% archive, <=2 uses, upscale <=2.13x; cut-list picture_"
       },
       "taskKeys": [
         "WW2:010"
