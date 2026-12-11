@@ -505568,16 +505568,21 @@
           "at": "2026-12-11T02:07Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Step 2 done: rendered and visually inspected all 58 bespoke 1920x1080 code graphics (min mean luma 65.71, min p95 68.64, Natural Earth maps, V66_1_recon_nose traced from #11/#64, 7 minor label overlaps fixed and re-verified)."
+        },
+        {
+          "at": "2026-12-11T02:11Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Step 3 done: rendered p38_cut_captions_v01.mp4 (1920x1080 25fps CFR, 32,402 frames, 1296.08s, -15.5 LUFS, bed 19.1 LU under VO, cold-open 3s silence -91.0 dB, mov_text en-GB subs, moov=32, decode exit 0)."
         }
       ],
-      "remaining_action": "Rendering archive plates, 160-segment 1080p CFR video, 7-chapter music mix, and selectable en-GB subtitles",
+      "remaining_action": "Running polish_gate, picture_qa, rendered frame/audio verification, and SHA-256 NAS delivery",
       "due": "2026-12-23T18:00:00Z",
       "kind": "assembly",
       "plain": "Builds the finished P-38 film for Ben to watch once its narration fix is in",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-11T02:07Z",
+        "at": "2026-12-11T02:11Z",
         "by": "gemini",
         "plan": [
           "Retime plan v03 to p38_vo_v01b",
@@ -505586,7 +505591,7 @@
           "Run all QA/polish/Rule-1 gates",
           "Deliver PR & handoff for watch"
         ],
-        "note": "Step 2 done: rendered and visually inspected all 58 bespoke 1920x1080 code graphics (min mean luma 65.71, min p95 68.64,"
+        "note": "Step 3 done: rendered p38_cut_captions_v01.mp4 (1920x1080 25fps CFR, 32,402 frames, 1296.08s, -15.5 LUFS, bed 19.1 LU un"
       },
       "taskKeys": [
         "WW2:019"
