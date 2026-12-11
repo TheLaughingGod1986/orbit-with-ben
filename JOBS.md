@@ -107,7 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5543 | mini | blocked | codex | – | 014 edit · assembly · FOH 014: clarify conventional bomb-load captions in Dambusters v11 |  |
 | J5544 | mini | open | – | – | 014 edit · for gemini · review · FOH 014: independent acceptance of Dambusters v11 caption corrections |  |
 | J5548 | mini | open (after J5547) | – | – | 028 upload · studio · OWB 028: correct night-sky Short description parent title after J5547 | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1896 |
-| J5549 | mini | open | – | – | review · Verify condition for J5443 |  |
+| J5549 | mini | claimed | claudecode | 2026-12-12T00:14Z | review · Verify condition for J5443 |  |
 
 Recently finished:
 
