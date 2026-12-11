@@ -105,12 +105,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5516 | mini | blocked | claudecode | – | studio · Package and upload WW2 010 long v03 (Hobart's Funnies: Why D-Day Needed Custom Tanks) Private, 2026-12-22T17:00Z |  |
 | J5522 | mini | blocked | – | – | studio · OWB calm films: link the sleep film and the Journey film to each other once the sleep film is live |  |
 | J5526 | mini | blocked | – | – | 064 upload · studio · OWB 064 Every Planet: post and pin its comment once it is Public (Wed 16 Dec 18:00Z) |  |
-| J5529 | mini | claimed | gemini | 2026-12-11T21:02Z | review · Verify condition for J3584 |  |
 | J5530 | mini | claimed | macbook-2 | 2026-12-11T21:04Z | review · Verify condition for J3585 |  |
 
 Recently finished:
 
 - J5531 done: Verify condition for J4643 (done)
+- J5529 done: Verify condition for J3584 (Condition not satisfied; J3584 stays blocked (type=input, recheck J5529, next check 2026-12-21T19:00:00Z). Verified 11 Dec ~19:05Z: (1) UNMET - ww2 studio/RULES.md rule 1 (main 1e771a4) still pauses new FOH Shorts; J4101 closed 10 Dec 19:47Z (channel-level problem: 004 6 / 005 28 / 015 52 48h impr), Ben chose Mosquito (12 Dec) + Stuka (15 Dec) test then J5380 growth review (reopens 19 Dec 07:30Z, due Mon 21 Dec 18:00 London), keeping the Shorts pause until then. (2) UNMET - 010-S2 second-Short 10+ long-views referral gate (SHORTS_PLAN s0 / LEARNINGS #15) still unmet: both pilots closed FAILED 0/10 by Chief rulings (002-S1 J4105/J4740; 001-S1 J3648/J5049); 010-S1 J3583 also stays blocked (J5528, next check 2026-12-21T19:00:00Z). (3) Superseded production prerequisites noted: J3517 VO PASS (30 Nov), WW2:010 archive harvest & cut v03 done (J5433), and long uploaded Private vmGsNriZV4g publishAt 2026-12-22T17:00Z (J5516, WW2 PR #465 unmerged), voiding J3584 old 15 Dec air / 13 Dec watch dates. Queue-only update; no PR, build, upload, schedule change or spend (£0).)
 - J5528 done: Verify condition for J3583 (done)
 - J5527 done: Verify condition for J5202 (J5202 condition NOT MET at 19:05Z: J5305/J3532/J5485/J5486 still blocked; OWB PRs 1884/1885/1887 open; HOS PR 1024 open at 73547f64 (PR 997 closed, superseded); no Chief acceptance or hold lift on #1775/HOS #694. Kept J5202 held: wait --type input --recheck J5527, check_at 22:45Z. GBP 0, nothing merged, no YouTube/NAS/media change.)
 - J5525 done: OWB 064 Every Planet: pre-air check of the opening, diagram share, outro and listing before it airs Wed 16 Dec (PRE_AIR_CHECK.md in PR #1892 (parked for Chief merge). No severe fault; opening passes (MESSENGER frame 0, answer at 0:07, stills all move). Graphics 28/61/11 confirmed on v05; 9 of 10 runs over 10 s build then hold still 6.5-10.5 s (moderate, Chief: recommend air as is). Chapter joins <=1.6 LU. Outro: 18 s wordless quiet bed, no silence >2.1 s, no goodbye. Studio: title, line 1, chapters (within 0.2 s), en-GB captions, end screen, Altered Yes, Real Worlds playlist all pass; T045 INITIALIZED (NOT_PUBLIC), untouched.)
@@ -119,19 +119,3 @@ Recently finished:
 - J5521 done: Correct WW2 010 listing and caption errors before upload (Chief ACCEPT: description corrected, 43 caption cues checked against locked narration, all 501 timings preserved, raw Scribe unchanged, hashes/dry-run/privacy checks PASS. Ruling WW2 PR 462 comment 7630602968. Reviewed head e34f65c merged as 1e771a4d335056428218d88ca461892ed8f18a6b. J5516 reopened for original authorised Private v03 upload after fresh live slot and master checks, with exact Breakout Test 3 title, thumbnail A and corrected en-GB sidecar. No live YouTube action in this review.)
 - J5520 done: Verify condition for J5288 (done)
 - J5519 done: Fix withdrawn approval being restored by tracker overlays; retire J5515 safely (Chief reviewed and merged PR1891 at exact head 55ec536 as 976cf7362c. Six regressions and 107 related tests pass (one optional fixture skipped); core check passes. Running-checkout actual-record dry plans preserve changes hold with no withdrawn-v08 delivery blocked/cancelled/+4d/+30d. J5515 cancelled under ruling 7628111495; original approval audit and J5504 v09 fresh-watch gate preserved. Board check PASS (5 cards, 0 problems, site 200). No YouTube/social operation or spend.)
-- J5518 done: First-day check at 6 h: "What Did New Horizons Discover Inside Pluto's Frozen Heart?" (HuPpNmB61HE) ("What Did New Horizons Discover Inside Pluto's Frozen Heart?" (HuPpNmB61HE) · Orbit With Ben · Short · went live Fri 11 Dec 11:30 London
-At 6 h: views 410 · Studio rank 4 of 10 · shown in feed about 912 (from 394 feed views) · stayed to watch 43.2% · average viewed 73.7%
-Usual for this channel: stayed to watch 33.5%, average viewed 71.6%
-
-Verdict: USUAL
-  - 410 views at 6 h; the last 10 checked at the same age had 332 (median).
-  - Studio ranks it 4 of 10 against our latest videos at the same age.
-
-What is different about this one
-  - It is 37 s long; the last 10 Shorts were 18 to 34 s.
-  - The title starts with "What", like 6 earlier Shorts: they had 588 views by the next morning (median), against 239 for all Shorts.
-
-Do now
-  - Nothing to fix.
-
-Read-only Studio check (CDP 9223, UC_esArsDKd3GJvOkeO0DUog; £0, no edits): 0 faults (Public under Shorts tab, Notices empty, no copyright claim, Not Made for Kids, no age restriction, altered/synthetic disclosure Yes, HD+SD processed, Related=jaAIgi5WuSM, exact title & description match to PACKAGE_MANIFEST.json). Dashboard/Overview typical range: 180-550 (green check, within typical range; no single "N more/less than usual" figure, --typical omitted). Reach (Since published): 394 Shorts feed (96.1%), 9 YouTube search (2.2%), 6 Other YouTube features (1.5%), 1 Channel pages (0.2%) = 410 total; no Shown in feed card (--shown omitted). Engagement: 164 engaged views, 43.2% stayed / 56.8% swiped, 73.7% APV (0:27 AVD), 5 likes, 2 shares. Saved 05_Analytics/owb/launch/HuPpNmB61HE.json (commit c82fb5013a).)
