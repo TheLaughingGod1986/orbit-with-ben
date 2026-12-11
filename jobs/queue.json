@@ -508672,9 +508672,14 @@
           "at": "2026-12-11T06:07Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T06:07Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done: Claimed 11 Dec 06:07Z; brief's not-before 2026-12-18T06:00Z (bigChannelUntil 17 Dec) not reached; parking on a date hold"
         }
       ],
-      "remaining_action": "WW2 021: lane, hook and top-market refresh after bigChannelUntil",
+      "remaining_action": "Wait for 2026-12-18T06:00Z, then run the lane, hook and market refresh",
       "kind": "facts",
       "plain": "Re-check competing Atlantic Wall videos and audience countries once the big-channel window ends",
       "progress": {
@@ -508682,9 +508687,16 @@
         "of": 3,
         "at": "2026-12-11T06:07Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "7-day atlantic wall lane",
+          "14-day hook count",
+          "vidIQ markets from 14 Dec re-score"
+        ],
+        "note": "Claimed 11 Dec 06:07Z; brief's not-before 2026-12-18T06:00Z (bigChannelUntil 17 Dec) not reached; parking on a date hold"
+      },
+      "taskKeys": [
+        "WW2:021"
+      ]
     },
     {
       "id": "J5477",
