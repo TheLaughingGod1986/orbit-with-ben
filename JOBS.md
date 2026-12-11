@@ -98,7 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5435 | mini | blocked | macbook-2 | – | 011 upload · listing · HOS 011 Anesthesia: human-story test title and description line 1 |  |
 | J5436 | cloud | blocked | – | – | review · Breakout tests: read the results and report to Ben |  |
 | J5443 | mini | blocked | codex | – | 019 edit · assembly · WW2 019 P-38: assemble the film for Ben's watch on the patched narration |  |
-| J5447 | mini | open (after J5445) | – | – | 020 script · review · WW2 020: fresh reader and picture recheck of Bletchley Park script v03 |  |
+| J5447 | mini | claimed | claudecode | 2026-12-11T05:57Z | 020 script · review · WW2 020: fresh reader and picture recheck of Bletchley Park script v03 |  |
 | J5448 | any | open (after J5447) | – | – | 020 script · chief · WW2 020: Chief script-lock decision on Bletchley Park v03 |  |
 | J5451 | cloud | open | – | – | 020 script · review · WW2 020: reconcile exact-query search evidence before package lock |  |
 | J5456 | mini | blocked | claudecode | – | 019 edit · assembly · WW2 019 P-38: repair row 66 map and validate corrected cut | J5443 |
