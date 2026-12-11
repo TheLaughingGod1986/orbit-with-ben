@@ -512276,9 +512276,14 @@
           "at": "2026-12-11T17:17Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T17:20Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J5516; verified Ben's 16:54Z OK stands per Chief ruling #7628111495 (Breakout Test 3 title) and Codex is elected Chief (worker cannot merge PR or select launch thumb)."
         }
       ],
-      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "remaining_action": "Verify approved WW2:010 v03 master hash, chapters, sources, and live YouTube publishAt slots",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -512302,12 +512307,20 @@
       },
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-11T17:17Z",
+        "of": 4,
+        "at": "2026-12-11T17:20Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify v03 master, sources, chapters and live YouTube slots",
+          "Check thumbnails and complete 3-crop review options",
+          "Build listing package and run youtube:package dry-run",
+          "Open listing PR and park Chief selection/merge before upload"
+        ],
+        "note": "Claimed J5516; verified Ben's 16:54Z OK stands per Chief ruling #7628111495 (Breakout Test 3 title) and Codex is elected"
+      },
+      "taskKeys": [
+        "WW2:010"
+      ]
     }
   ],
   "focus": [
