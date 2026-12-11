@@ -509143,19 +509143,30 @@
           "at": "2026-12-11T07:04Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T07:05Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Read the latest Studio performance figures",
+      "remaining_action": "Verify channel CDP sessions and build video lists for OWB and HOS",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-11T07:04Z",
+        "of": 6,
+        "at": "2026-12-11T07:05Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify channels and video lists",
+          "Read OWB Studio lifetime metrics",
+          "Read HOS Studio lifetime metrics",
+          "Run studio_reach morning check",
+          "Rebuild tracker and publish board",
+          "Commit, report, and close job"
+        ]
       }
     }
   ],
