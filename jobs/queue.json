@@ -514818,13 +514818,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-11T20:35Z",
-      "eta": "2026-12-11T22:35Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-11T20:35Z",
-      "result": "",
+      "result": "J3532 condition NOT MET at 2026-12-11T20:40Z: J5305 evidence PR HOS #1026 merged 08:10Z (e6eb2811) but J5305 still blocked after Chief FIX REQUIRED 08:28Z (recheck 22:30Z); J5486 blocked for Chief; OWB #1884/#1885/#1887 OPEN; no Chief acceptance of J5305. Kept J3532 blocked: wait --type input --recheck J5542 --check-at 2026-12-11T23:00:00Z. GBP 0, no media/YouTube/schedule change.",
       "history": [
         {
           "at": "2026-12-11T20:35Z",
@@ -514850,6 +514850,11 @@
           "at": "2026-12-11T20:36Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: NOT MET: J5305 still blocked (recheck 22:30Z); evidence PR HOS #1026 merged 08:10Z (e6eb2811) but Chief FIX REQUIRED 08:28Z; J5486 blocked for Chief; OWB #1884/#1885/#1887 OPEN"
+        },
+        {
+          "at": "2026-12-11T20:36Z",
+          "by": "claudecode",
+          "what": "done: J3532 condition NOT MET at 2026-12-11T20:40Z: J5305 evidence PR HOS #1026 merged 08:10Z (e6eb2811) but J5305 still blocked after Chief FIX REQUIRED 08:28Z (recheck 22:30Z); J5486 blocked for Chief; OWB #1884/#1885/#1887 OPEN; no Chief acceptance of J5305. Kept J3532 blocked: wait --type input --recheck J5542 --check-at 2026-12-11T23:00:00Z. GBP 0, no media/YouTube/schedule change."
         }
       ],
       "remaining_action": "Record J3532 wait hold and finish",
