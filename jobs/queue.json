@@ -435130,9 +435130,14 @@
           "at": "2026-12-11T02:39Z",
           "by": "relay",
           "what": "condition verification queued: J5458"
+        },
+        {
+          "at": "2026-12-11T03:02Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-11T06:00:00Z"
         }
       ],
-      "remaining_action": "Wait for J5305 evidence PR and elected-Chief acceptance of J3532/J5305 to lift HOS holds before codex reviews the plates",
+      "remaining_action": "Wait for elected Chief to reopen J5305, accept its HOS evidence PR, close J3532, and lift HOS holds before codex reviews the plates",
       "due": "2026-12-12T12:00:00Z",
       "kind": "qa",
       "plain": "Review all anesthesia scenes before the final edit",
@@ -435150,12 +435155,11 @@
       "model": "gpt-6-astra",
       "hold": {
         "type": "input",
-        "condition": "NOT MET (claudecode J5402, 18:4xZ; prior J5369 14:36Z). Nothing changed since J5381 (16:55Z). J5305 still BLOCKED: Codex's 15:04Z reopen attempt was refused (\"Only the elected Chief may release a verified hold\") because of the chief_relay.elected_for stale-review-delegation bug. There is still no held-authority repair job in the queue (checked J5378-J5403). No J5305 evidence PR exists: HOS open PRs are only #1024 (73547f64) and #180, HOS origin/main is 170afffd, and there has been no HOS #694 comment on J3532/J5305 since 16:00Z (only gemini J5397 at 18:17Z). J3532 is still blocked. No elected-Chief acceptance lifting the HOS holds (J4643/J5202/J5296) is recorded, and #1775 has no new messages. J3532-guard tmux is alive (created 08:29Z, expires ~20:29Z; isolation goes to Chief by 19:30Z). Chief next: fix the held-review authority path, then python3 scripts/jobs.py reopen J5305 --agent codex --reason \"J5365/J5376: all receipts in\" --git, accept the J5305 evidence PR, close J3532, lift the HOS holds, then reopen J4643. Carry: once lifted, J4643 runs as an independent non-producer review by codex gpt-6-astra (not claude/claudecode/gemini), stills-and-tools method per the claude 04:44Z ruling (J4636 scope 9f04a61a, J4642 manifest 32b5fc5c / HOS PR1023 merged 45cb8a45); native motion and sound carried to Ben's watch. 0 credits; no upload, schedule or spend.",
-        "check_at": "2026-12-11T03:39:55+00:00",
-        "last_recheck": "J5402",
-        "checked_at": "2026-12-10T18:38:29+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5458"
+        "condition": "NOT MET (gemini J5458, 2026-12-11T03:02Z; prior J5402 10 Dec 18:38Z, J5369 14:36Z). Progress since J5402: Codex fixed the held-review authority bug in OWB PR #1869 (3b92d805, merge 5f95086c, merged 10 Dec 21:28:03Z), and J3532-guard tmux ended on schedule at 20:30:04Z after all three J5305 writer-migration receipts (J5311 in ~/_desk/J3532/J5311, J5312 + OWB PR #1846 merged, J5313 on HOS #694) and OWB PR #1845 safeguard were verified complete (re-confirmed by J5427 at 23:10Z). Still UNMET: J5305 and J3532 remain BLOCKED — no Chief has reopened J5305 yet (next J5305 check 05:10Z), no J5305 privacy-checked rewrite evidence PR exists in HOS (origin/main still 170afffd; open HOS PRs are #1025 J5435, #1024 J5201 at 73547f64, and #180 desk), and no elected-Chief acceptance lifting the HOS holds (J4643/J5202/J5296) is recorded on #1775 (latest 7608178768, 02:57Z J5460) or HOS #694 (latest 7605747203, 00:49Z HOS 099). Chief next (codex, elected): run python3 scripts/jobs.py reopen J5305 --agent codex --reason 'J5365/J5376/J5408/J5427: all receipts in' --git, accept its privacy-checked HOS evidence PR, close J3532, lift the HOS holds, then reopen J4643. Carry: HOS 011 records intact on HOS main 170afffd (J4636_CHIEF_DECISION.md, J4636_PICTURE_SCOPE.json, J4642_REMAINING_COMPLETE_v01.json sha256 32b5fc5c); once lifted, J4643 runs as an independent non-producer review by codex gpt-6-astra (not claude/claudecode/gemini), stills-and-tools method per the claude 04:44Z ruling (J4636 scope 9f04a61a, J4642 manifest 32b5fc5c / HOS PR #1023 merged 170afffd [pre-rewrite 45cb8a45]); native motion and sound carried to Ben's watch. £0 / 0 credits; no upload, schedule or spend.",
+        "check_at": "2026-12-11T06:00:00Z",
+        "last_recheck": "J5458",
+        "checked_at": "2026-12-11T03:02:52+00:00",
+        "checked_by": "gemini"
       }
     },
     {
