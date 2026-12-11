@@ -515976,9 +515976,14 @@
           "at": "2026-12-11T23:56Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: Data API 23:52Z: 87 videos, 54 public = videoCount, 3 scheduled; diffs vs J5223 = uAomPaOBrM8 (099) and Short FZTj5Pt8ae4 went public; studio lock held by a hung 4h gemini 9222 script, reading 9460 in own temp tab"
+        },
+        {
+          "at": "2026-12-11T23:58Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Studio pass 1 read 19/22 then hit timeout; temp tab closed; pass 2 running, log ~/_desk/J5554/studio_ws2.log"
         }
       ],
-      "remaining_action": "Reading Studio end screens and Related for 22 videos",
+      "remaining_action": "Re-running Studio read (first pass timed out at 240 s with 3 left)",
       "kind": "listing",
       "backlog": "hos-live-listing-fixes",
       "rerouted_from": {
@@ -515992,7 +515997,7 @@
       "progress": {
         "step": 1,
         "of": 4,
-        "at": "2026-12-11T23:56Z",
+        "at": "2026-12-11T23:58Z",
         "by": "claudecode",
         "plan": [
           "Data API read + diff",
@@ -516000,7 +516005,7 @@
           "channel:audit + fix list",
           "Report and close"
         ],
-        "note": "Data API 23:52Z: 87 videos, 54 public = videoCount, 3 scheduled; diffs vs J5223 = uAomPaOBrM8 (099) and Short FZTj5Pt8ae"
+        "note": "Studio pass 1 read 19/22 then hit timeout; temp tab closed; pass 2 running, log ~/_desk/J5554/studio_ws2.log"
       },
       "taskKeys": [
         "HOS:099"
