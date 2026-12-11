@@ -511396,20 +511396,33 @@
           "at": "2026-12-11T15:57Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T15:58Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "WW2 020: consolidated v04 repairs after Chief FIX",
+      "remaining_action": "Reading Chief ruling J5448, J5446/J5447 checks, v03 script, sources, provenance, and packaging",
       "for": "gemini",
       "kind": "script",
       "plain": "Fixing the Bletchley Park facts and matching pictures",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-11T15:57Z",
+        "of": 5,
+        "at": "2026-12-11T15:58Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read ruling and v03 audit files",
+          "Verify retained sources and replace unsuitable archive",
+          "Draft consolidated v04 narration and script",
+          "Update SOURCES ARCHIVE_PROVENANCE PACKAGING and status",
+          "Verify parity char limit timing and commit"
+        ]
+      },
+      "taskKeys": [
+        "WW2:020"
+      ]
     },
     {
       "id": "J5507",
