@@ -507323,13 +507323,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-11T03:48Z",
-      "eta": "2026-12-11T05:48Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-11T03:47Z",
-      "result": "",
+      "result": "Condition UNMET at 2026-12-11T03:52Z: J5462 completed bounded row-88 v01c repair (WW2 PR #450 head 36f5d3dccdf29ad2e23fb3819fba583d13eef8a2 open/unmerged, green check; NAS v01c master SHA-256 cdc252673884f777c14358ebe04eeae9db2499582dc9b369c7d7dc70e1833c2f verified), but J5456 remains blocked awaiting elected-Chief acceptance of v01c evidence, J5457 independent non-producer QA (excluding gemini and claudecode) remains open after J5456, WW2 PRs #448/#449/#450 remain open/unmerged (v01/v01b/v01c unapproved; status.json edit=todo), and OWB PR #1876 / codex/j5443-chief-review ruling publication remain unmerged/local. Kept J5443 blocked via jobs.py wait --type input --recheck J5464 --check-at 2026-12-11T12:00:00Z. Posted thread report #7609184916. No repo files edited outside queue state, no PR merged, £0 spend, no live/YouTube action.",
       "history": [
         {
           "at": "2026-12-11T03:47Z",
@@ -507370,6 +507370,11 @@
           "at": "2026-12-11T03:52Z",
           "by": "gemini",
           "what": "step 4 of 4 done: Posted thread report #7609184916; J5443 remains blocked with updated unmet wait (--recheck J5464, check-at 2026-12-11T12:00:00Z)"
+        },
+        {
+          "at": "2026-12-11T03:52Z",
+          "by": "gemini",
+          "what": "done: Condition UNMET at 2026-12-11T03:52Z: J5462 completed bounded row-88 v01c repair (WW2 PR #450 head 36f5d3dccdf29ad2e23fb3819fba583d13eef8a2 open/unmerged, green check; NAS v01c master SHA-256 cdc252673884f777c14358ebe04eeae9db2499582dc9b369c7d7dc70e1833c2f verified), but J5456 remains blocked awaiting elected-Chief acceptance of v01c evidence, J5457 independent non-producer QA (excluding gemini and claudecode) remains open after J5456, WW2 PRs #448/#449/#450 remain open/unmerged (v01/v01b/v01c unapproved; status.json edit=todo), and OWB PR #1876 / codex/j5443-chief-review ruling publication remain unmerged/local. Kept J5443 blocked via jobs.py wait --type input --recheck J5464 --check-at 2026-12-11T12:00:00Z. Posted thread report #7609184916. No repo files edited outside queue state, no PR merged, £0 spend, no live/YouTube action."
         }
       ],
       "remaining_action": "Completed J5464 condition verification for J5443",
@@ -507400,7 +507405,8 @@
       },
       "taskKeys": [
         "WW2:019"
-      ]
+      ],
+      "done_ref": "7609184916"
     }
   ],
   "focus": [
