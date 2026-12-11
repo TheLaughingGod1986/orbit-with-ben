@@ -515619,17 +515619,22 @@
           "at": "2026-12-11T23:38Z",
           "by": "codex",
           "what": "step 3 of 4 done: OWB 24 tests pass; HOS 16 tests pass with one historical fixture skipped. Added tests for FOH one-shot test, calm/sleep exclusions and sent/applied history in take and ledger. No ElevenLabs calls made."
+        },
+        {
+          "at": "2026-12-11T23:44Z",
+          "by": "codex",
+          "what": "step 4 of 4 done: Merged CI-green OWB PR 1898 and HOS PR 1028 after confirming Codex Chief status and matching tested heads. HOS shared checkout updated. No voice credits spent."
         }
       ],
-      "remaining_action": "Publish the tested changes in one pull request per voice-tool repository",
+      "remaining_action": "Report the completed voice change and close this job",
       "due": "2026-12-12T18:00:00Z",
       "kind": "assembly",
       "plain": "Switches each channel's new long films to the narration style Ben picked, keeping Shorts and repairs at the old pace",
       "action": "Add per-channel long voice settings to both voice-tool copies, the Orbit tag step and tests, then open a PR per repo",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-11T23:38Z",
+        "at": "2026-12-11T23:44Z",
         "by": "codex",
         "plan": [
           "Inspect both voice tools",
@@ -515637,7 +515642,7 @@
           "Test and document behavior",
           "Publish both changes and report"
         ],
-        "note": "OWB 24 tests pass; HOS 16 tests pass with one historical fixture skipped. Added tests for FOH one-shot test, calm/sleep "
+        "note": "Merged CI-green OWB PR 1898 and HOS PR 1028 after confirming Codex Chief status and matching tested heads. HOS shared ch"
       }
     },
     {
