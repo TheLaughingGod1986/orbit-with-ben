@@ -509979,19 +509979,31 @@
           "at": "2026-12-11T10:19Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T10:21Z",
+          "by": "codex",
+          "what": "step 2 of 6 done: Resuming Gemini six-step handoff: Cut A 52.75s saved 08:59:56Z; prior two steps complete. No second trim will be made."
         }
       ],
-      "remaining_action": "Check Studio Editor/API for PT57M30S completion, shift live description chapters (0:00, 7:43, 16:17, 24:24, 32:17, 40:30, 48:35, 56:50; preserving J5220 links), verify auto-retimed en-GB captions vs expected_retimed_en-GB.srt and shifted Pluto end screen (jaAIgi5WuSM), read back live state, and commit trim_J5489 PR (state in NAS 07_Edit-Project/trim_receipt_J5489/handoff_state.json)",
+      "remaining_action": "Check whether the saved Journey trim has finished processing, then retime chapters and verify captions and end screen",
       "due": "2026-12-11T18:00:00Z",
       "kind": "studio",
       "plain": "Cuts the confusing first minute off the live Journey film in YouTube's own editor, so viewers start on Earth instead of leaving",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-11T10:19Z",
+        "step": 2,
+        "of": 6,
+        "at": "2026-12-11T10:21Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read live state",
+          "Save Cut A",
+          "Confirm processing finished",
+          "Shift chapters",
+          "Verify captions and end screen",
+          "Record and publish receipt"
+        ],
+        "note": "Resuming Gemini six-step handoff: Cut A 52.75s saved 08:59:56Z; prior two steps complete. No second trim will be made."
       }
     },
     {
