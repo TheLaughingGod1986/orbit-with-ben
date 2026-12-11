@@ -104,6 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5457 | mini | open (after J5456) | – | – | 019 edit · review · WW2 019 P-38: independently review corrected film before watch | J5443 |
 | J5465 | mini | claimed | claudecode | 2026-12-11T06:08Z | 021 topic · review · WW2 021: pre-lock topic/title feasibility decision and thumbnail-lane routing (PR #452) | J5463; WW2 PR #452 (f6102000ec73c253676d99f39187b3ef58a1e12a); J5399 KEEP |
 | J5466 | any | open | – | – | 021 topic · chief · WW2 021: Chief ruling on pre-lock topic/title feasibility (J5465 review, PR #452) | J5465; OWB PR #1877; WW2 PR #452 |
+| J5467 | any | open (after J5466) | – | – | 021 picture · thumb · WW2 021: build and check three archive thumbnail options (after Chief GO in J5466) | J5465; J5466 |
 
 Recently finished:
 
