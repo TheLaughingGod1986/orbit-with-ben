@@ -1,5 +1,5 @@
 {
-  "next_id": 5488,
+  "next_id": 5489,
   "jobs": [
     {
       "id": "J0001",
@@ -509646,6 +509646,36 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J5488",
+      "title": "OWB sleep film: check its first two minutes against the Journey film's opening faults before it airs Sat 12 Dec",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Ben, 11 Dec 08:40 London, sent the Journey film's Studio numbers: \"Getting views but dropping off early\". J01 ileYnHpLLCU has a 6.4% click rate on 47 impressions, but viewers stay an average of 0:25 of 58:23.\n\nThe J5398 autopsy (05_Analytics/owb/autopsy/ileYnHpLLCU_48h.md) found the cause in the first 40 seconds:\n- it opens on Greenland ice, not space;\n- five pictures don't match the words;\n- a plain distance map is repeated for about half the cold open;\n- at 1:15 a calm film jumps into a borrowed \"Now imagine the impossible\" catastrophe hook.\n\nThe sleep film 13q4_EoLEN4 airs Sat 12 Dec 21:00Z. Ben watched and passed the whole 108-minute cut. Check its first 2:00 from the private master on the NAS (sleep_video_01_master_v02; never the public video) for the same faults:\n- frame 0 is a striking real space picture;\n- every picture matches the line being spoken;\n- no repeated plain card or map;\n- no tone jolt or \"Now imagine\";\n- a calm, consistent voice and music.\n\nUse frame stills every second plus the timed transcript. Report only: write jobs/reviews/<this id>/OPENING_CHECK.md with timestamps. If there is a severe fault, park for the Chief with the evidence by Sat 12:00Z. The Chief decides whether it airs as is or moves a week to be fixed (a reversible schedule change, recorded under lesson 6). Change nothing in Studio yourself.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-11T08:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T08:45Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Check the sleep film's first two minutes from the private master and report any opening faults before it airs",
+      "due": "2026-12-12T12:00:00Z",
+      "kind": "qa",
+      "plain": "Checks the start of tomorrow's sleep film for the same problems that make people leave the Journey film early"
     }
   ],
   "focus": [

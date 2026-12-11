@@ -104,6 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5485 | mini | blocked | claudecode | – | for claudecode · assembly · J5305: prepare merge-identity repair and prevent recurrence; no force push | J5305 |
 | J5486 | mini | blocked | claudecode | – | for claudecode · assembly · J5485: harden merge helper and refresh affected writer receipts | J5485 |
 | J5487 | macbook | open | – | – | qa · J5486: HOS writer receipt from both MacBook slots (read-only) | J5486 |
+| J5488 | mini | open | – | – | qa · OWB sleep film: check its first two minutes against the Journey film's opening faults before it airs Sat 12 Dec |  |
 
 Recently finished:
 
