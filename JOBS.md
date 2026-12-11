@@ -71,7 +71,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5023 | mini | blocked | gemini | – | 034 upload · studio · OWB 034 Pluto (jaAIgi5WuSM): update Uranus series line + link after oASsmqZfWU4 is public (J5022) | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1784 |
 | J5066 | mini | blocked | – | – | review · FOH: drop-off read for B-29 (RqYjADxvJy8) and St Nazaire (aW1cF9DPcY8) once Studio shows their retention curves |  |
 | J5075 | mini | blocked | gemini | – | 004 upload · studio · FOH 004 Torpedoes: 7-day read after the 12 Dec packaging reset (new title + '12 HITS' thumbnail) | J5071 |
-| J5080 | mini | claimed | codex | 2026-12-11T21:29Z | 004 thumbs · studio · FOH 004 Torpedoes: packaging reset now: end the stalled 3-way test, set the '12 HITS' thumbnail, new curiosity title and description opening |  |
+| J5080 | mini | blocked | codex | – | 004 thumbs · studio · FOH 004 Torpedoes: packaging reset now: end the stalled 3-way test, set the '12 HITS' thumbnail, new curiosity title and description opening |  |
 | J5091 | mini | blocked | gemini | – | 018 upload · studio · Ju 87 Stuka (YR4Hbvg5-iw) launch check and pinned source question |  |
 | J5092 | mini | blocked | – | – | 018 upload · studio · Field Order History analytics read YR4Hbvg5-iw 48h |  |
 | J5093 | mini | open (after J5092) | – | – | 018 upload · review · Field Order History rules review YR4Hbvg5-iw 48h |  |
