@@ -505732,9 +505732,14 @@
           "at": "2026-12-11T01:14Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T01:14Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Check the newest video packs and record any missing checks",
+      "remaining_action": "Find OWB and HOS packs rendered since 8 Dec without gate output",
       "kind": "qa",
       "backlog": "both-qa-sweep",
       "progress": {
@@ -505742,8 +505747,11 @@
         "of": 3,
         "at": "2026-12-11T01:14Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inventory packs since J5132",
+          "Gate any ungated packs",
+          "Post results"
+        ]
       }
     }
   ],
