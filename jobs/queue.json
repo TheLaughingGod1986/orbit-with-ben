@@ -509163,14 +509163,19 @@
           "at": "2026-12-11T07:09Z",
           "by": "gemini",
           "what": "step 3 of 6 done: HOS Studio read complete: 9/10 longs and 42/43 shorts (51 total); omitted uAomPaOBrM8 (no Studio data yet) and OhdDVA9kWBk (0 views / undefined Shorts metrics)"
+        },
+        {
+          "at": "2026-12-11T07:09Z",
+          "by": "gemini",
+          "what": "step 4 of 6 done: studio_reach.py morning ran cleanly (non-1st: archive=False); validated 0 drops and 0 view decreases across 128 OWB + 51 HOS videos"
         }
       ],
-      "remaining_action": "Run studio_reach.py morning --channel both and validate studio_ctr diffs",
+      "remaining_action": "Rebuild tracker via analytics-report.ts, commit to main, and publish board",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 6,
         "at": "2026-12-11T07:09Z",
         "by": "gemini",
@@ -509182,7 +509187,7 @@
           "Rebuild tracker and publish board",
           "Commit, report, and close job"
         ],
-        "note": "HOS Studio read complete: 9/10 longs and 42/43 shorts (51 total); omitted uAomPaOBrM8 (no Studio data yet) and OhdDVA9kW"
+        "note": "studio_reach.py morning ran cleanly (non-1st: archive=False); validated 0 drops and 0 view decreases across 128 OWB + 51"
       }
     }
   ],
