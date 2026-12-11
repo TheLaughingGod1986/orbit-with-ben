@@ -109,7 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5437 | mini | claimed | macbook | 2026-12-11T02:11Z | review · Breakout score: build and prove a pre-publish score that predicts which films take off |  |
 | J5438 | mini | open | – | – | review · Verify condition for J4931 |  |
 | J5439 | mini | blocked | gemini | – | studio · First-day check at 6 h: "Experiments That Changed the World (Blood, Germs and Atoms)" (uAomPaOBrM8) |  |
-| J5440 | any | open | – | – | 014 thumbs · chief · FOH 014: review the two person-led thumbnail options | https://github.com/TheLaughingGod1986/ww2-channel/pull/437 |
+| J5440 | any | claimed | codex | 2026-12-11T02:16Z | 014 thumbs · chief · FOH 014: review the two person-led thumbnail options | https://github.com/TheLaughingGod1986/ww2-channel/pull/437 |
 
 Recently finished:
 
