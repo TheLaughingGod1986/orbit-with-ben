@@ -16,6 +16,7 @@ Ben, 10 Dec 2026: *"Ok let's do some test"*. This came after `05_Analytics/BREAK
 | 4 | HOS | 011 Anesthesia | Thu 17 Dec 18:00 (fallback Thu 24 Dec) | The human story behind the discovery as the title hook, taken from the film's own script | HOS 008 to 010 |
 | 5 | Orbit | SLEEP01 sleep film | Sat 12 Dec 18:00 | Already the sleep-channel format (The Cosmographer, The Sleepy Space Channel) | Orbit's single-question longs |
 | 6 | Orbit | 064 "Solar System Explained: Every Planet in 12 Minutes" | Wed 16 Dec 18:00 | Already the Bluntly Explained format | as above |
+| 7 | FOH | 004 Torpedoes `54sAav3iMQw` (live since 30 Nov; 14 impressions and 1 view in its first 11 days) | Packaging reset Sat 12 Dec (J5080) | A curiosity title from the film's opening, "Why 15 Torpedoes Couldn't Sink One Japanese Tanker" (vidIQ title score 95, against 84 for the live title), plus the Chief-passed '12 HITS' submarine thumbnail. The stalled 3-way test ends under Ben's 30 Nov rule. The description gets a new opening with the search phrase. Ben, 11 Dec, in chat: "Maybe we can work on this one ... trying to adjust the title, maybe thumbnail." | its own first 11 days |
 
 Tests 2 and 3 publish films below the FOH 6/6 score rule (Ben, 2 Dec). That is deliberate: the rule's reliance on search demand is one of the things being tested.
 
@@ -40,6 +41,8 @@ For Orbit and HOS, compare with each channel's median long. Orbit's 48-hour read
 
 ## Readout
 
+- Test 7 is a dead video brought back, not a launch. It passes if YouTube shows it to 300+ people in the 7 days after the reset (J5075 reads this about 19 Dec) with a click rate of 3% or more.
+
 - Each launch's first-day and 48-hour checks fill in the results below.
 - J5380 (19 Dec) uses the Stuka and Mosquito reads.
 - The final readout to Ben is on Thu 24 Dec, with Hobart's Funnies added after its 48 hours if it airs on 22 Dec.
@@ -55,3 +58,4 @@ For Orbit and HOS, compare with each channel's median long. Orbit's 48-hour read
 | 4 | HOS 011 | | | | |
 | 5 | SLEEP01 | | | | |
 | 6 | Every Planet | | | | |
+| 7 | Torpedoes reset (7 d after, not 48 h) | | | | |
