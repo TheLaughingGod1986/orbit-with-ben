@@ -505597,19 +505597,30 @@
           "at": "2026-12-11T01:34Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T01:36Z",
+          "by": "macbook-2",
+          "what": "step 1 of 6 done"
         }
       ],
-      "remaining_action": "Write v03 from CHIEF_RULING_J5341.md and REVISION_SPEC_J5341.md; keep source/picture/package locks held.",
+      "remaining_action": "Reading revision spec, chief ruling, and current v02 files",
       "for": "gemini",
       "kind": "script",
       "plain": "Rewriting the Bletchley Park script to fix the fact, story and picture problems the checkers found",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-11T01:34Z",
+        "step": 1,
+        "of": 6,
+        "at": "2026-12-11T01:36Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read revision spec and v02 files",
+          "Verify primary sources and archive records",
+          "Write SCRIPT.md v03 and NARRATION_v03.txt",
+          "Update SOURCES.md and ARCHIVE_PROVENANCE.md",
+          "Update PACKAGING.md and status.json",
+          "Verify counts, commit, PR and report"
+        ]
       }
     },
     {
