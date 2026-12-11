@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5431 | mini | open | – | – | 014 picture · assembly · FOH 014 Dambusters: finish the picture edit for Ben's watch (test 2) |  |
 | J5432 | mini | claimed | codex | 2026-12-11T02:07Z | 014 thumbs · thumb · FOH 014 Dambusters: thumbnail for the person-led test title |  |
 | J5433 | mini | open | – | – | 010 picture · assembly · FOH 010 Hobart's Funnies: picture edit for Ben's watch (test 3) |  |
-| J5434 | mini | open | – | – | 010 thumbs · thumb · FOH 010 Hobart's Funnies: thumbnail for the person-led test title |  |
+| J5434 | mini | claimed | gemini | 2026-12-11T02:13Z | 010 thumbs · thumb · FOH 010 Hobart's Funnies: thumbnail for the person-led test title |  |
 | J5435 | mini | blocked | macbook-2 | – | 011 upload · listing · HOS 011 Anesthesia: human-story test title and description line 1 |  |
 | J5436 | cloud | blocked | – | – | review · Breakout tests: read the results and report to Ben |  |
 | J5437 | mini | claimed | macbook | 2026-12-11T02:11Z | review · Breakout score: build and prove a pre-publish score that predicts which films take off |  |
