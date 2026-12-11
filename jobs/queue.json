@@ -512798,19 +512798,30 @@
           "at": "2026-12-11T18:13Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T18:14Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J5521; setting up clean worktree on PR #462 branch."
         }
       ],
-      "remaining_action": "Correct the Dieppe description and caption transcription errors, then return the package for review",
+      "remaining_action": "Inspecting WW2 PR #462, SOURCES.md, NARRATION_v02.txt, and caption sidecar",
       "due": "2026-12-12T12:00:00Z",
       "kind": "listing",
       "plain": "Corrects the Hobart film description and captions before its upload",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-11T18:09Z",
-        "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "of": 5,
+        "at": "2026-12-11T18:14Z",
+        "by": "gemini",
+        "plan": [
+          "Inspect PR 462, sources, narration and captions",
+          "Fix description Dieppe wording and record Thumbnail A",
+          "Audit and correct caption sidecar against locked narration",
+          "Re-run package dry-run, lint and repo checks",
+          "Push PR 462 update and return for Chief review"
+        ],
+        "note": "Claimed J5521; setting up clean worktree on PR #462 branch."
       },
       "rerouted_from": {
         "needs": "any",
@@ -512819,7 +512830,10 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true
+      "open_claim": true,
+      "taskKeys": [
+        "WW2:010"
+      ]
     }
   ],
   "focus": [
