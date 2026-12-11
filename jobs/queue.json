@@ -507793,9 +507793,14 @@
           "at": "2026-12-11T04:27Z",
           "by": "gemini",
           "what": "step 3 of 4 done: Queued Chief closeout job J5469 and recorded wait --recheck J5468 on J4536 (check_at 2026-12-13T04:30:00Z)"
+        },
+        {
+          "at": "2026-12-11T04:27Z",
+          "by": "gemini",
+          "what": "step 4 of 4 done: Closing J5468 after recording wait --recheck J5468 on J4536 and queueing Chief closeout job J5469"
         }
       ],
-      "remaining_action": "Mark J5468 done and post verification report to studio thread",
+      "remaining_action": "Post verification report to studio thread",
       "kind": "review",
       "recheck_of": "J4536",
       "due": "2026-12-03T17:00:00+00:00",
@@ -507809,7 +507814,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
         "at": "2026-12-11T04:27Z",
         "by": "gemini",
@@ -507819,7 +507824,7 @@
           "Update J4536 hold/recheck and flag Chief closeout",
           "Finish J5468 and post report"
         ],
-        "note": "Queued Chief closeout job J5469 and recorded wait --recheck J5468 on J4536 (check_at 2026-12-13T04:30:00Z)"
+        "note": "Closing J5468 after recording wait --recheck J5468 on J4536 and queueing Chief closeout job J5469"
       },
       "taskKeys": [
         "WW2:005"
