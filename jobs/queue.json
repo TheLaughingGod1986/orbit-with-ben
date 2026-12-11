@@ -512726,13 +512726,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-11T18:54Z",
-      "eta": "2026-12-11T20:54Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-11T17:34Z",
-      "result": "",
+      "result": "Chief reviewed and merged PR1891 at exact head 55ec536 as 976cf7362c. Six regressions and 107 related tests pass (one optional fixture skipped); core check passes. Running-checkout actual-record dry plans preserve changes hold with no withdrawn-v08 delivery blocked/cancelled/+4d/+30d. J5515 cancelled under ruling 7628111495; original approval audit and J5504 v09 fresh-watch gate preserved. Board check PASS (5 cards, 0 problems, site 200). No YouTube/social operation or spend.",
       "history": [
         {
           "at": "2026-12-11T17:34Z",
@@ -512788,6 +512788,11 @@
           "at": "2026-12-11T18:57Z",
           "by": "codex",
           "what": "step 4 of 4 done: Running checkout imports repaired modules; actual-record dry plans PASS blocked/cancelled/+4d/+30d with no withdrawn-v08 create/unblock. J5515 cancelled under 7628111495. Board check PASS: five expected cards, no problems, site 200."
+        },
+        {
+          "at": "2026-12-11T18:57Z",
+          "by": "codex",
+          "what": "done: Chief reviewed and merged PR1891 at exact head 55ec536 as 976cf7362c. Six regressions and 107 related tests pass (one optional fixture skipped); core check passes. Running-checkout actual-record dry plans preserve changes hold with no withdrawn-v08 delivery blocked/cancelled/+4d/+30d. J5515 cancelled under ruling 7628111495; original approval audit and J5504 v09 fresh-watch gate preserved. Board check PASS (5 cards, 0 problems, site 200). No YouTube/social operation or spend."
         }
       ],
       "remaining_action": "Record completed repair and close the job",
@@ -512809,7 +512814,8 @@
           "Verify running tracker and retire duplicate guard"
         ],
         "note": "Running checkout imports repaired modules; actual-record dry plans PASS blocked/cancelled/+4d/+30d with no withdrawn-v08"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1891"
     },
     {
       "id": "J5520",
