@@ -509543,6 +509543,11 @@
           "at": "2026-12-11T08:27Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-11T10:15:00Z"
+        },
+        {
+          "at": "2026-12-11T09:20Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Wait for J5486 merge-safety fixes and writer receipts, then obtain a new Chief repair decision",
@@ -509570,7 +509575,8 @@
         "type": "dependency",
         "condition": "Chief FIX REQUIRED 11 Dec: rebuilt commit preserves tree/parents/message and removes the detected pattern, but PR1884 merge helper fails safety review (wrong-repository lookup, missing owner/fork checks, offline --push bypass, false OK after rejected push). J5486 must harden it with offline tests and refresh Mini/both MacBook/cloud receipts; Mini local main now contains affected merge. No force push authorized, PR1884 not merged, all original holds retained. Review ruling fe105e985b.",
         "check_at": "2026-12-11T10:15:00Z"
-      }
+      },
+      "escalated_at": "2026-12-11T09:20Z"
     },
     {
       "id": "J5486",
