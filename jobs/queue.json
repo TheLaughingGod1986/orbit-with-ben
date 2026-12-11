@@ -512828,16 +512828,21 @@
           "at": "2026-12-11T18:18Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Created corrected ww2_010_en-GB_v02.srt (43 cues fixed, 501/501 timings preserved, SHA 54d8fd96...), logged all corrections in CAPTION_CORRECTIONS_v02.md, updated PACKAGE_MANIFEST.json and J5516_PACKAGE_REVIEW.md."
+        },
+        {
+          "at": "2026-12-11T18:19Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Dry-run PASS (PACKAGE_UPLOAD_RESULT_2026-12-11T18-18-37-114Z.json), pr_checks clean (11 files), channel_check & unit tests PASS; pushed e34f65cddd4aea15417a8c7c6fee2c833650123e to WW2 PR #462."
         }
       ],
-      "remaining_action": "Running package dry-run, hash parity, and repo checks",
+      "remaining_action": "Posting PR #462 update, studio thread report, and returning for Chief review",
       "due": "2026-12-12T12:00:00Z",
       "kind": "listing",
       "plain": "Corrects the Hobart film description and captions before its upload",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-11T18:18Z",
+        "at": "2026-12-11T18:19Z",
         "by": "gemini",
         "plan": [
           "Inspect PR 462, sources, narration and captions",
@@ -512846,7 +512851,7 @@
           "Re-run package dry-run, lint and repo checks",
           "Push PR 462 update and return for Chief review"
         ],
-        "note": "Created corrected ww2_010_en-GB_v02.srt (43 cues fixed, 501/501 timings preserved, SHA 54d8fd96...), logged all correcti"
+        "note": "Dry-run PASS (PACKAGE_UPLOAD_RESULT_2026-12-11T18-18-37-114Z.json), pr_checks clean (11 files), channel_check & unit tes"
       },
       "rerouted_from": {
         "needs": "any",
