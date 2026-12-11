@@ -1,5 +1,5 @@
 {
-  "next_id": 5515,
+  "next_id": 5517,
   "jobs": [
     {
       "id": "J0001",
@@ -505102,6 +505102,11 @@
           "at": "2026-12-11T15:00Z",
           "by": "claude",
           "what": "Ben's watch note relayed by the Chief (claude), 11 Dec ~15:10 London, in chat: \"Dan Bustard seems to have quite a lot of diagrams.\" Changes requested on v08; fix queued."
+        },
+        {
+          "at": "2026-12-11T17:08Z",
+          "by": "relay",
+          "what": "no longer waits on Ben: OK'd, delivered by J5515"
         }
       ],
       "remaining_action": "Done: staged for Ben's watch and Chief PR #439 review",
@@ -505132,7 +505137,7 @@
         "by": "codex"
       },
       "open_claim": true,
-      "awaits_ben": {
+      "awaits_was": {
         "what": "Watch the Dambusters film (cut v08) and say OK or what to change",
         "file": "WW2 UAT/014_Dambusters-Bouncing-Bomb-Operation-Chastise/dambusters_final_v08.mp4",
         "version": "v08",
@@ -505452,6 +505457,11 @@
           "at": "2026-12-11T04:46Z",
           "by": "claudecode",
           "what": "done: Cut v03 (SHA ab7623162ad5...) passed technical, polish and picture QA (0 of 152 fail) and is staged for Ben's watch: card WW2:010 v03, Play link checked (302), due 20 Dec 18:00 London for air on 22 Dec 17:00, otherwise 5 Jan. Open for the quality pass: 6 weaker picture matches + 4 low-detail photos (ww2 PR #445 GATE_PRECHECK_J5433.md Run 5/6). PR #445 is open for the Chief."
+        },
+        {
+          "at": "2026-12-11T17:08Z",
+          "by": "relay",
+          "what": "no longer waits on Ben: OK'd, delivered by J5516"
         }
       ],
       "remaining_action": "Cut v03 waits for Ben's watch",
@@ -505474,7 +505484,7 @@
       "taskKeys": [
         "WW2:010"
       ],
-      "awaits_ben": {
+      "awaits_was": {
         "what": "Watch the Hobart's Funnies film (cut v03) and say OK or what to change",
         "file": "WW2 UAT/010_Hobarts-Funnies-Specialist-Assault-Tanks-D-Day/hobarts_funnies_cut_captions_v03.mp4",
         "version": "v03",
@@ -512118,6 +512128,112 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      }
+    },
+    {
+      "id": "J5515",
+      "title": "Package and upload WW2 014 long v08 (Dambusters: How the Bouncing Bomb Worked) Private, 2026-12-19T17:00Z",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Ben OK'd this cut on the board, but it has no complete listing package yet (missing: title, thumbnail, description, tags).\n1. Build its own listing package in the channel's repo, in the layout its other films' packages already use: PACKAGE_MANIFEST.json with title, thumbnail (the custom cover), description and tags, by that channel's studio/RULES.md. Keep the title Ben OK'd: \"Dambusters: How the Bouncing Bomb Worked\". Merge it through a pull request.\n2. Upload the file Ben OK'd to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations.\n3. Read back Private + scheduled and record it in the channel's UPLOADS register.\nApproved board card: WW2:014; cut: v08.\nApproval/watch job: J5431.\nWatch file: WW2 UAT/014_Dambusters-Bouncing-Bomb-Operation-Chastise/dambusters_final_v08.mp4.\nListing package: to build in step 1.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-11T17:08Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T17:08Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-11T17:08Z",
+          "by": "relay",
+          "what": "approved by Ben: Passed cut — deliver listing package v08 (asked in J5431)"
+        }
+      ],
+      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "kind": "studio",
+      "approved_from": {
+        "what": "Passed cut — deliver listing package",
+        "file": "WW2 UAT/014_Dambusters-Bouncing-Bomb-Operation-Chastise/dambusters_final_v08.mp4",
+        "version": "v08",
+        "airs": "2026-12-19T17:00Z",
+        "card": "WW2:014",
+        "type": "long",
+        "channel": "WW2",
+        "title": "Package and upload WW2 014 long v08 (Dambusters: How the Bouncing Bomb Worked) Private, 2026-12-19T17:00Z",
+        "number": "014",
+        "destination": "youtube",
+        "job": "J5431",
+        "okAt": "2026-12-11T16:54:25.310Z"
+      },
+      "board_ok": {
+        "id": "WW2-014",
+        "at": "2026-12-11T16:54:25.310Z",
+        "version": "v08",
+        "handled": true
+      }
+    },
+    {
+      "id": "J5516",
+      "title": "Package and upload WW2 010 long v03 (Hobart's Funnies: Why D-Day Needed Custom Tanks) Private, 2026-12-22T17:00Z",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Ben OK'd this cut on the board, but it has no complete listing package yet (missing: title, thumbnail, description, tags).\n1. Build its own listing package in the channel's repo, in the layout its other films' packages already use: PACKAGE_MANIFEST.json with title, thumbnail (the custom cover), description and tags, by that channel's studio/RULES.md. Keep the title Ben OK'd: \"Hobart's Funnies: Why D-Day Needed Custom Tanks\". Merge it through a pull request.\n2. Upload the file Ben OK'd to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations.\n3. Read back Private + scheduled and record it in the channel's UPLOADS register.\nApproved board card: WW2:010; cut: v03.\nApproval/watch job: J5433.\nWatch file: WW2 UAT/010_Hobarts-Funnies-Specialist-Assault-Tanks-D-Day/hobarts_funnies_cut_captions_v03.mp4.\nListing package: to build in step 1.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-11T17:08Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T17:08Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-11T17:08Z",
+          "by": "relay",
+          "what": "approved by Ben: Passed cut — deliver listing package v03 (asked in J5433)"
+        }
+      ],
+      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "kind": "studio",
+      "approved_from": {
+        "what": "Passed cut — deliver listing package",
+        "file": "WW2 UAT/010_Hobarts-Funnies-Specialist-Assault-Tanks-D-Day/hobarts_funnies_cut_captions_v03.mp4",
+        "version": "v03",
+        "airs": "2026-12-22T17:00Z",
+        "card": "WW2:010",
+        "type": "long",
+        "channel": "WW2",
+        "title": "Package and upload WW2 010 long v03 (Hobart's Funnies: Why D-Day Needed Custom Tanks) Private, 2026-12-22T17:00Z",
+        "number": "010",
+        "destination": "youtube",
+        "job": "J5433",
+        "okAt": "2026-12-11T16:54:07.372Z"
+      },
+      "board_ok": {
+        "id": "WW2-010",
+        "at": "2026-12-11T16:54:07.372Z",
+        "version": "v03",
+        "handled": true
       }
     }
   ],
