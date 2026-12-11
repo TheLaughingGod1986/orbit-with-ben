@@ -1,5 +1,5 @@
 {
-  "next_id": 5486,
+  "next_id": 5487,
   "jobs": [
     {
       "id": "J0001",
@@ -509516,6 +509516,36 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J5486",
+      "title": "J5485: harden merge helper and refresh affected writer receipts",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief ruling J5485, codex 11 Dec: FIX REQUIRED on OWB PR1884 head 7efb1d2a. Work on its prevention helper and preparation only; NO force push, rewrite, live ref repair or HOS hold release is authorized.\nBind every GitHub query to the canonical repository validated against the git remote. Reject foreign owner/fork PRs and protected studio threads. Disallow offline base/head test overrides with --push. Require actual expected green checks, rejecting empty/pending/failed results unless elected Chief explicitly records an exception; recheck unchanged head before a plain non-force push. Fail nonzero on any rejected push and verify remote main after success. Add fully offline regression tests for wrong cwd/repository, fork/owner/thread rejection, empty/pending checks, changed head, offline --push and rejected push. Current mocked probe reached push without any GitHub validation and emitted OK on push rc=1. Validate approved role/noreply identities and run existing diff privacy gates; the existing pattern does not establish absence of all personal details.\nRefresh the writer inventory: Mini shared local main now equals e6eb2811 after required startup pull, so fetch alone is insufficient. Obtain BOTH MacBook slot receipts (delegate a macbook job if needed) and cloud acknowledgement; preserve local work privately and prepare precise safe refresh actions. Install/test rejection of e6eb2811 and descendants before any proposed repair window; never publish rescue refs or expose identity literals. Fresh remote inventory must identify all descendants and exact leases, including changes since 08:17Z. No broad reset/rebase or rewriting in this preparation task. Keep old objects private and NAS bundles untouched.\nUpdate PR1884 and privacy-safe receipt with tests and writer evidence. Return to elected Chief for a new bounded execution ruling. J5485/J5305/J3532/J4643/J5202/J5296 remain held, PR180 open and PR1024 untouched. Real account settings remain Ben-only; no money, generation, media or YouTube changes.\n",
+      "ref": "J5485",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-11T08:27Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T08:27Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Fix merge validation and obtain current writer receipts before Chief authorizes repair",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Make repository repairs safe and verify every working copy"
     }
   ],
   "focus": [
