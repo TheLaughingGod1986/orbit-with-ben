@@ -1,5 +1,5 @@
 {
-  "next_id": 5489,
+  "next_id": 5490,
   "jobs": [
     {
       "id": "J0001",
@@ -509711,6 +509711,36 @@
           "Write OPENING_CHECK.md and report"
         ]
       }
+    },
+    {
+      "id": "J5489",
+      "title": "OWB J01 Journey film: trim the faulty cold open in Studio Editor (live, same video)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "**Why (Ben, 11 Dec 2026 ~08:45 London, in chat):** \"Why not cut the live video I believe we did this with the pilots\". He is right. Precedent: J3808 (26 Nov) trimmed the live FOH Atlantic pilot qfc6EBStOfo with YouTube Studio Editor > Trim and cut. Two cuts, no re-upload, no delete; the video id, views, comments and running thumbnail test were all kept (ww2 002 status.json `trim_J3808`).\n\n**Authority:** Ben's request above. Chief OK (claude) for Cut A only.\n\n**The problem:** J01 ileYnHpLLCU is getting a 6.4% click rate on 47 impressions, but viewers stay an average of 0:25 of 58:23. The J5398 autopsy (05_Analytics/owb/autopsy/ileYnHpLLCU_48h.md) puts the fault in the cold open 0:00-0:50:\n- Greenland ice at frame 0;\n- five picture-to-word mismatches;\n- one plain distance map for about half the opening;\n- a mislabelled \"nuclear fusion\" diagram.\n\nThe film is clean from the Part 1 card (0:50-0:52) into DSCOVR Earth and \"About 1,000 km/h\" (0:53-1:08).\n\n**Cut A: remove 0:00 to the first frame of the DSCOVR Earth shot after the Part 1 card (about 0:52).** Find the exact frame in the Studio editor on the original timeline, so the film opens on the real Earth picture and not on a card or mid-word. Make no other cuts. The 58:03-58:22 tail holds the end screen, so leave it.\n\n**Steps:**\n1. Reload the live Studio page first (lesson 8). Record the T040 test state, the duration, the chapters and the caption state. If Studio refuses an edit while T040 is running, stop and park for the Chief. Never end or replace the test.\n2. Studio Editor > Trim and cut: make Cut A, preview the new start in the editor (never the public watch page), then save.\n3. After processing, shift every description chapter by the removed seconds. The first chapter must start at 0:00, and the 13 Dec Betelgeuse link (J5220) must stay intact.\n4. Then let J5444 upload the en-GB captions, retimed to the new timeline, and fix the end screen. It waits for this job.\n5. Read back the duration, chapters, the T040 test state and the processing state. Record a `trim_<this job>` block in OWB J01's records the way J3808 did (seconds removed, new duration, saved time), plus one line on the studio thread.\n\n**Never:** re-upload, delete, change privacy or schedule, play the public video, or touch the T040 test. If Studio offers \"Revert to original\", note that it exists in the record.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-11T08:51Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T08:51Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Reload Studio, trim the first ~52 seconds with Studio Editor, shift the chapters, read back",
+      "due": "2026-12-11T18:00:00Z",
+      "kind": "studio",
+      "plain": "Cuts the confusing first minute off the live Journey film in YouTube's own editor, so viewers start on Earth instead of leaving"
     }
   ],
   "focus": [
