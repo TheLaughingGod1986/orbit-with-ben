@@ -816,6 +816,7 @@ def load_delivery_videos(root: Path, alljobs: list[dict], *, now: dt.datetime,
     saved = _saved_checks() if checks is None else checks
     doc = vt.build_videos(
         documents=documents,
+        overrides=vt.load_overrides(root / "05_Analytics" / "kanban" / "video_overrides.json"),
         briefs=briefs,
         jobs=live,
         checks=saved,
