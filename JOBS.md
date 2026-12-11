@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5446 | mini | open (after J5445) | – | – | 020 script · for claudecode · facts · WW2 020: independent claims recheck of Bletchley Park script v03 |  |
 | J5447 | any | open (after J5445) | – | – | 020 script · for claude · review · WW2 020: fresh reader and picture recheck of Bletchley Park script v03 |  |
 | J5448 | any | open (after J5447) | – | – | 020 script · chief · WW2 020: Chief script-lock decision on Bletchley Park v03 |  |
-| J5449 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5442 via Claude Code after privacy review (f76d5e46a5) |  |
+| J5449 | mini | open | – | – | for claudecode · assembly · Publish J5442 via Claude Code after privacy review (f76d5e46a5) |  |
 | J5451 | cloud | open | – | – | 020 script · review · WW2 020: reconcile exact-query search evidence before package lock |  |
 | J5452 | mini | open | – | – | for claudecode · assembly · Publish J5442 companion spend records after privacy review |  |
 
