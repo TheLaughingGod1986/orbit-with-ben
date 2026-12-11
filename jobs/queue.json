@@ -509680,9 +509680,14 @@
           "at": "2026-12-11T08:47Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T08:47Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Check the sleep film's first two minutes from the private master and report any opening faults before it airs",
+      "remaining_action": "Finding the private sleep master on the NAS",
       "due": "2026-12-12T12:00:00Z",
       "kind": "qa",
       "plain": "Checks the start of tomorrow's sleep film for the same problems that make people leave the Journey film early",
@@ -509696,11 +509701,15 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-11T08:47Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Find master + transcript",
+          "Extract 1 s stills 0:00-2:00",
+          "Check pictures vs words, tone, audio",
+          "Write OPENING_CHECK.md and report"
+        ]
       }
     }
   ],
