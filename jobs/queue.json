@@ -505603,13 +505603,13 @@
       "stage": "edit",
       "after": "J5442",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-11T01:57Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-11T00:46Z",
-      "result": "parked for Chief: WW2 019 P-38 first cut v01 delivered (WW2 PR #448, NAS 07_Edit/J5443-cut-v01/); polish_gate 159/160 PASS, 1 fail on R066 V31_1 map top-border gutter (trivial 1-row surgical fix -> v01b), then independent non-producer QA and Chief PASS before Ben's watch",
+      "result": "",
       "history": [
         {
           "at": "2026-12-11T00:46Z",
@@ -505665,35 +505665,20 @@
           "at": "2026-12-11T02:39Z",
           "by": "relay",
           "what": "condition verification queued: J5459"
+        },
+        {
+          "at": "2026-12-11T02:40Z",
+          "by": "codex",
+          "what": "reopened: Chief FIX ruling recorded; reopen solely to record completed-review publication handoff, not to accept or render the film. J5456 repair and J5457 independent QA still required."
         }
       ],
       "remaining_action": "Fix the P-38 map border, independently check the corrected film, then obtain the edit ruling before delivery",
       "due": "2026-12-23T18:00:00Z",
       "kind": "assembly",
       "plain": "Builds the finished P-38 film for Ben to watch once its narration fix is in",
-      "progress": {
-        "step": 4,
-        "of": 5,
-        "at": "2026-12-11T02:21Z",
-        "by": "gemini",
-        "plan": [
-          "Retime plan v03 to p38_vo_v01b",
-          "Render & verify 58 code graphics",
-          "Assemble 1080p cut & music mix",
-          "Run all QA/polish/Rule-1 gates",
-          "Deliver PR & handoff for watch"
-        ],
-        "note": "Step 4 done: gates run (polish_gate 159/160 PASS, 1 fail R066 V31_1 map top border gutter), 7/7 files SHA-256 verified o"
-      },
       "taskKeys": [
         "WW2:019"
-      ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Chief ruling FIX on PR448 f59b001: R066/V31_1 gutter must be repaired by J5456 (exact interval 532.76-543.32s, frames 13319-13583; supersedes preliminary interval in repair brief). Then J5457 non-producer KEEP on corrected head/hash plus elected-Chief edit acceptance and records merge. v01 remains unapproved; no Ben-watch delivery yet. Recheck these linked jobs, never release by time alone.",
-        "check_at": "2026-12-11T03:39:55+00:00",
-        "recheck_task": "J5459"
-      }
+      ]
     },
     {
       "id": "J5444",
