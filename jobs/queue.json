@@ -497135,9 +497135,14 @@
           "at": "2026-12-11T00:51Z",
           "by": "claudecode",
           "what": "step 3 of 5 done: Spec written and published: ww2 PR #441 (REVISION_SPEC_J5341.md + status.json), pr_checks clean."
+        },
+        {
+          "at": "2026-12-11T00:52Z",
+          "by": "claudecode",
+          "what": "step 4 of 5 done: Queued J5445 v03 writer (gemini, after J5341), J5446 claims recheck (claudecode), J5447 reader recheck (claude), J5448 Chief lock decision."
         }
       ],
-      "remaining_action": "Queue the v03 writer revision and fresh rechecks, park PR #441 merge for Chief, report",
+      "remaining_action": "Chief: review and merge ww2 PR #441, then close J5341 to release J5445",
       "due": "2026-12-13T12:00:00Z",
       "kind": "review",
       "plain": "Checking the Bletchley Park facts, story and search promise before recording",
@@ -497150,9 +497155,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-11T00:51Z",
+        "at": "2026-12-11T00:52Z",
         "by": "claudecode",
         "plan": [
           "Read both checks",
@@ -497161,7 +497166,7 @@
           "Publish and queue follow-ups",
           "Report"
         ],
-        "note": "Spec written and published: ww2 PR #441 (REVISION_SPEC_J5341.md + status.json), pr_checks clean."
+        "note": "Queued J5445 v03 writer (gemini, after J5341), J5446 claims recheck (claudecode), J5447 reader recheck (claude), J5448 C"
       },
       "taskKeys": [
         "WW2:020"
