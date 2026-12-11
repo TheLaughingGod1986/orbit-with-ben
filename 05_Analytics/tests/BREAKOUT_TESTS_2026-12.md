@@ -44,14 +44,28 @@ For Orbit and HOS, compare with each channel's median long. Orbit's 48-hour read
 - J5380 (19 Dec) uses the Stuka and Mosquito reads.
 - The final readout to Ben is on Thu 24 Dec, with Hobart's Funnies added after its 48 hours if it airs on 22 Dec.
 
+## Blind pre-launch Breakout Scores (recorded 11 Dec 2026, `J5437`)
+
+Scored strictly blind before any 48-hour reads exist (method and validation in `05_Analytics/scorecard/BREAKOUT_SCORE_2026-12.md`; pass mark >= 6/10, strong >= 7/10; shadow score only, not a live gate):
+
+| # | Film | Breakout Score | Blind call | Key drivers / gaps |
+|---|---|---:|---|---|
+| 1 | Stuka | **7/10** | Strong pass | Famous subject (51.7k), autocomplete, hook title (no colon), clean 168px thumb; misses formula (0/1), >60 chars (63), B&W sat 0 |
+| 1c | Mosquito (control) | **6/10** | Borderline pass | Moderate search (15.0k), concise (46ch), clean 168px thumb; loses hook point for colon-prefix search title, no formula, B&W sat 0 |
+| 2 | Dambusters | **6/10** *(7/10 w/ thumb B)* | Pass | Famous subject (24.5k), autocomplete, hook title, clean 168px thumb; thumb A nb 26.1% (thumb B 18.9% -> 7/10), 70 chars, sepia sat 12.5 |
+| 3 | Hobart's Funnies | **5/10** | Below pass | Good hook title & clean thumb, but low subject fame (<750 vidIQ / 5.0k Wiki), 69 chars, no formula, sepia sat 12.4 |
+| 4 | HOS 011 | **3/10*** *(provisional; 6/10 w/ thumb)* | Provisional below pass | Hook title + autocomplete + runtime, but `<750` vidIQ on 'history of anesthesia' (12.5k Wiki on 'Anesthesia'), 65 chars, and thumbnail not built yet (0/3 thumb pts) |
+| 5 | SLEEP01 | **7/10** | Strong pass | High search (83.0k), autocomplete, 108m runtime, vibrant clean thumb (sat 169, nb 2.7%, edge 17.6); misses colon prefix, 70 chars, no OWB formula |
+| 6 | Every Planet | **8/10** | Strongest pass | High search (82.5k / 109.6k Wiki), autocomplete, concise 50 chars, clean vibrant thumb (sat 172, nb 18.1%, edge 19.3); misses colon prefix & no OWB formula |
+
 ## Results
 
-| # | Film | 48 h shown | Click rate | 7 d views | Pass? |
-|---|---|---:|---:|---:|---|
-| 1 | Stuka | | | | |
-| 1c | Mosquito (control) | | | | |
-| 2 | Dambusters | | | | |
-| 3 | Hobart's Funnies | | | | |
-| 4 | HOS 011 | | | | |
-| 5 | SLEEP01 | | | | |
-| 6 | Every Planet | | | | |
+| # | Film | Blind score | 48 h shown | Click rate | 7 d views | Pass? |
+|---|---|---:|---:|---:|---:|---|
+| 1 | Stuka | 7/10 | | | | |
+| 1c | Mosquito (control) | 6/10 | | | | |
+| 2 | Dambusters | 6/10 (7 w/ B) | | | | |
+| 3 | Hobart's Funnies | 5/10 | | | | |
+| 4 | HOS 011 | 3/10* (6 w/ thumb) | | | | |
+| 5 | SLEEP01 | 7/10 | | | | |
+| 6 | Every Planet | 8/10 | | | | |
