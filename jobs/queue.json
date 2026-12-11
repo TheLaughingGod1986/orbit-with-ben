@@ -507895,13 +507895,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-11T04:29Z",
-      "eta": "2026-12-11T06:29Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-11T04:28Z",
-      "result": "",
+      "result": "J3532 condition NOT MET at 2026-12-11T04:33Z: J5305 still blocked (next check 05:10Z), no privacy-checked HOS rewrite evidence PR (open HOS PRs #1025, #1024, #180; main 170afffd), no Chief acceptance of J5305. Kept J3532 blocked with wait --type input --recheck J5470 --check-at 2026-12-11T08:30:00Z. GBP 0, no media/YouTube/schedule change.",
       "history": [
         {
           "at": "2026-12-11T04:28Z",
@@ -507937,6 +507937,11 @@
           "at": "2026-12-11T04:32Z",
           "by": "gemini",
           "what": "step 3 of 3 done: Recorded J3532 wait hold (NOT MET, --recheck J5470, next check 2026-12-11T08:30:00Z)"
+        },
+        {
+          "at": "2026-12-11T04:32Z",
+          "by": "gemini",
+          "what": "done: J3532 condition NOT MET at 2026-12-11T04:33Z: J5305 still blocked (next check 05:10Z), no privacy-checked HOS rewrite evidence PR (open HOS PRs #1025, #1024, #180; main 170afffd), no Chief acceptance of J5305. Kept J3532 blocked with wait --type input --recheck J5470 --check-at 2026-12-11T08:30:00Z. GBP 0, no media/YouTube/schedule change."
         }
       ],
       "remaining_action": "Closing J5470 and posting report to #1775",
