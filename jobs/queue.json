@@ -511548,13 +511548,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-11T16:08Z",
-      "eta": "2026-12-11T18:08Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-11T16:07Z",
-      "result": "",
+      "result": "J5504 hold MET: J5505 delivered a concrete source/fallback verdict (ww2 PR 458, 9d64ebb). Recheck recorded on J5504; Chief to reopen J5504 (command in its condition).",
       "history": [
         {
           "at": "2026-12-11T16:07Z",
@@ -511570,6 +511570,11 @@
           "at": "2026-12-11T16:08Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T16:09Z",
+          "by": "claudecode",
+          "what": "done: J5504 hold MET: J5505 delivered a concrete source/fallback verdict (ww2 PR 458, 9d64ebb). Recheck recorded on J5504; Chief to reopen J5504 (command in its condition)."
         }
       ],
       "remaining_action": "Verify readiness: Waiting for the queued archive source repair, then completing the Dambusters revision",
@@ -511592,7 +511597,8 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/458"
     }
   ],
   "focus": [

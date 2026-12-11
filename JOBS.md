@@ -106,10 +106,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5507 | any | open (after J5506) | – | – | 020 sources · for claudecode · facts · WW2 020: independent v04 claims and catalogue check |  |
 | J5508 | any | open (after J5506) | – | – | 020 picture · for codex · review · WW2 020: v04 reader and picture-plan recheck |  |
 | J5509 | any | open (after J5508) | – | – | 020 script · chief · WW2 020: Chief decision on repaired v04 and both checks |  |
-| J5510 | mini | claimed | claudecode | 2026-12-11T18:08Z | review · Verify condition for J5504 |  |
 
 Recently finished:
 
+- J5510 done: Verify condition for J5504 (J5504 hold MET: J5505 delivered a concrete source/fallback verdict (ww2 PR 458, 9d64ebb). Recheck recorded on J5504; Chief to reopen J5504 (command in its condition).)
 - J5505 done: FOH 014: recover native archive masters for v09 source gaps (Completed bounded three-ID source pass; zero accepted. Findings merged in ww2 PR 458 at 9d64ebb. J5504 remains unfinished and must map its existing eligible pool before rendering; no source coverage or production PASS granted.)
 - J5502 done: Verify condition for J5443 (done)
 - J5501 done: Verify condition for J5435 (done)
@@ -119,4 +119,3 @@ Recently finished:
 - J5497 done: Verify condition for J5360 (done)
 - J5496 done: Verify condition for J5485 (done)
 - J5495 done: Verify condition for J5305 (Condition UNMET at 2026-12-11T10:21Z: verified J5486 remains blocked parked for Chief review with OWB PR #1884 (head 82389df2, hardened safe_merge.py + 25 offline tests + Mini receipt/inactive guard) and OWB PR #1887 (head 54f74bb5, J5487 MacBook slot 1+2 receipts) both OPEN/unmerged (OWB PR #1885 also OPEN); no cloud HOS clone-discard receipt recorded yet (Claude #7616447754 acknowledged local-merge policy only; out until 12:50Z); J5485 remains blocked (recheck 16:20Z via J5496); no elected-Chief bounded repair ruling after 08:28Z FIX REQUIRED (#7614623539/#7614625116); HOS origin/main and Mini shared HOS main still at e6eb281188315056d2652a3024e61239afb50233; J3532/J4643/J5202/J5296 remain blocked, HOS PR #180 OPEN, PR #1024 untouched, support draft unsent. Kept J5305 blocked via jobs.py wait --type input --recheck J5495 --check-at 2026-12-11T16:25:00Z. Posted studio thread report #7617278674. No force push, no repo file edits outside queue state, no PR merged, £0 spend, no media/YouTube/NAS changes.)
-- J5494 done: Verify condition for J4861 (done)
