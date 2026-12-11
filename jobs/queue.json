@@ -512293,6 +512293,11 @@
           "at": "2026-12-11T17:35Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-11T20:00:00Z"
+        },
+        {
+          "at": "2026-12-11T18:22Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Wait for J5519 safety repair, verify no automatic recreation, then cancel this withdrawn v08 upload",
@@ -512336,7 +512341,8 @@
         "type": "dependency",
         "condition": "Chief review upholds ruling 7628111495: v08 approval was withdrawn; no package, upload, schedule or social post. Keep this job held as duplicate guard pending J5519 merged approval-precedence repair and dry-run proof that cancellation cannot recreate v08 delivery. Then cancel J5515, never reopen it for upload. J5504 owns v09 and fresh Ben watch; other holds unchanged.",
         "check_at": "2026-12-11T20:00:00Z"
-      }
+      },
+      "escalated_at": "2026-12-11T18:22Z"
     },
     {
       "id": "J5516",
