@@ -510372,9 +510372,14 @@
           "at": "2026-12-11T10:17Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T10:17Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for J5486 fixes and a verified Chief-authorized repair before releasing writers",
+      "remaining_action": "Inspecting J5305, J5485, J5486, studio thread, HOS desk, PRs, and private receipts",
       "kind": "review",
       "recheck_of": "J5305",
       "mini_only": true,
@@ -510390,11 +510395,15 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-11T10:17Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J5305, J5485, J5486 and related jobs",
+          "Check studio thread, HOS desk, PRs and receipts",
+          "Verify waiting condition and gates",
+          "Update J5305 wait/reopen and finish J5495"
+        ]
       }
     },
     {
