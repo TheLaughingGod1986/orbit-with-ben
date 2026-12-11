@@ -514550,18 +514550,23 @@
           "at": "2026-12-11T20:08Z",
           "by": "claudecode",
           "what": "step 1 of 5 done: PR 467 records fixed at 7e31255f (manifest desc/thumbnail/history, status title+thumbs, receipt evidence copies); local pr_checks clean. Screenshots preserved to NAS 004/evidence/J5080 with SHA-256 match."
+        },
+        {
+          "at": "2026-12-11T20:10Z",
+          "by": "claudecode",
+          "what": "step 5 of 5 done: ww2 PR 467 head 7e31255f9f (check green); OWB PR 1895 head 9634e53ca6 (data-only, no CI by path rules; JSON/verdict validated locally); J5075 corrected action is in jobs/reviews/J5540 for Chief metadata; screenshots on NAS, SHA-256 verified"
         }
       ],
-      "remaining_action": "Publish the J5080 thumbnail ledger rows in a separate OWB PR",
+      "remaining_action": "Elected Chief reviews and merges ww2 PR 467 and OWB PR 1895, and applies the J5075 metadata file",
       "due": "2026-12-12T12:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Corrects the torpedoes film records and saves the missing thumbnail test history",
       "mini_only": true,
       "progress": {
-        "step": 1,
+        "step": 5,
         "of": 5,
-        "at": "2026-12-11T20:08Z",
+        "at": "2026-12-11T20:10Z",
         "by": "claudecode",
         "plan": [
           "Fix PR 467 records",
@@ -514570,7 +514575,7 @@
           "Preserve screenshots",
           "Validate and park for Chief"
         ],
-        "note": "PR 467 records fixed at 7e31255f (manifest desc/thumbnail/history, status title+thumbs, receipt evidence copies); local "
+        "note": "ww2 PR 467 head 7e31255f9f (check green); OWB PR 1895 head 9634e53ca6 (data-only, no CI by path rules; JSON/verdict vali"
       },
       "taskKeys": [
         "WW2:004"
