@@ -107,6 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5519 | any | claimed | codex | 2026-12-11T20:54Z | assembly · Fix withdrawn approval being restored by tracker overlays; retire J5515 safely | 7628111495 |
 | J5522 | mini | blocked | – | – | studio · OWB calm films: link the sleep film and the Journey film to each other once the sleep film is live |  |
 | J5526 | mini | blocked | – | – | 064 upload · studio · OWB 064 Every Planet: post and pin its comment once it is Public (Wed 16 Dec 18:00Z) |  |
+| J5527 | any | open | – | – | review · Verify condition for J5202 |  |
 
 Recently finished:
 
