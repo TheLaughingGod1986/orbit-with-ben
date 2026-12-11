@@ -512762,9 +512762,14 @@
           "at": "2026-12-11T18:54Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T18:54Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: Read the complete five-file diff at 55ec536; reran all six regressions and 107 related tests (one optional fixture skipped). Core check passes; green CI confirmed. No independent media or Gemini review claimed."
         }
       ],
-      "remaining_action": "Commit repair and obtain reviewed publication before retiring the withdrawn upload",
+      "remaining_action": "Review and merge the approval repair, then verify it prevents the withdrawn upload",
       "due": "2026-12-11T20:00:00Z",
       "kind": "assembly",
       "plain": "Stop a withdrawn film approval from creating an upload task",
@@ -512772,12 +512777,17 @@
         "WW2:014"
       ],
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 2,
+        "of": 4,
         "at": "2026-12-11T18:54Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Reproduce withdrawn approval",
+          "Fix precedence and add regression tests",
+          "Review and merge repair",
+          "Verify running tracker and retire duplicate guard"
+        ],
+        "note": "Read the complete five-file diff at 55ec536; reran all six regressions and 107 related tests (one optional fixture skipp"
       }
     },
     {
