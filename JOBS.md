@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5535 | mini | blocked | codex | – | 014 edit · assembly · FOH 014 Dambusters: v10 stills-only patch from the v09 review (two mismatched rows, rights calls, provenance) |  |
 | J5536 | mini | open | – | – | 010 upload · studio · FOH 010 Hobart's Funnies (vmGsNriZV4g): Studio finish once processing is done: Altered content check, end screen and Next card |  |
 | J5543 | mini | blocked | codex | – | 014 edit · assembly · FOH 014: clarify conventional bomb-load captions in Dambusters v11 |  |
-| J5544 | mini | claimed | gemini | 2026-12-12T01:43Z | 014 edit · for gemini · review · FOH 014: independent acceptance of Dambusters v11 caption corrections |  |
+| J5544 | mini | blocked | gemini | – | 014 edit · for gemini · review · FOH 014: independent acceptance of Dambusters v11 caption corrections |  |
 | J5548 | mini | open (after J5547) | – | – | 028 upload · studio · OWB 028: correct night-sky Short description parent title after J5547 | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1896 |
 | J5551 | mini | blocked | claudecode | – | assembly · Board: let Ben link the Home Screen app (one-time code), clearer 'not linked' message, then mint a fresh pair link |  |
 
