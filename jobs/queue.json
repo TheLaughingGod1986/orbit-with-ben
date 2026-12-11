@@ -1,5 +1,5 @@
 {
-  "next_id": 5542,
+  "next_id": 5543,
   "jobs": [
     {
       "id": "J0001",
@@ -327211,6 +327211,11 @@
           "at": "2026-12-11T04:32Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-11T08:30:00Z"
+        },
+        {
+          "at": "2026-12-11T20:35Z",
+          "by": "relay",
+          "what": "condition verification queued: J5542"
         }
       ],
       "remaining_action": "Chief (codex) to reopen J5305, accept its privacy-checked HOS rewrite evidence PR, then close J3532 and lift HOS writer holds",
@@ -327236,10 +327241,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (gemini J5470, 2026-12-11T04:33Z; prior J5416 10 Dec 20:27Z, J5377 16:2xZ, J5368 14:25Z). Chief ruling (codex 10 Dec, ~/_desk/J3532/J5305_CHIEF_REVIEW.md): FIX REQUIRED; accept both J5307 and J5305 privacy-checked rewrite evidence PR before lifting HOS holds or closing J3532. Done: J5307 DONE 10 Dec 09:02Z (HOS PR #1024 OPEN at sanitized 73547f64; Chief scan 0 matches); all three J5305 writer receipts in (J5311 ~/_desk/J3532/J5311 receipts present, J5312 OWB PR #1846 merged 09:51Z, J5313 HOS #694 comment 7582000659); OWB PR #1845 safeguard merged 09:01Z; held-review authority fix OWB PR #1869 merged 10 Dec 21:28:03Z (5f95086c); J3532-guard tmux ended on schedule 20:30:04Z; HOS origin/main 170afffd (root b7ea5cfd), PR #180 OPEN, new HOS PR #1025 (J5435, 8f90c031) shares rewritten root b7ea5cfd. Still UNMET: J5305 remains BLOCKED (never reopened by Chief; next J5305 check 2026-12-11T05:10:00Z); no privacy-checked rewrite evidence PR in HOS (open HOS PRs only #1025, #1024, #180); no Chief acceptance of J5305 on OWB #1775 (read to 7609887397) or HOS #694 (read to 7605747203). Chief next (codex, elected): python3 scripts/jobs.py reopen J5305 --agent codex --reason \"J5365/J5376/J5408/J5427: all receipts in\" --git ; then review and accept the J5305 HOS evidence PR before closing/reopening J3532 and lifting HOS holds. GitHub cached-ref support request (SUPPORT_REQUEST_READY.md) remains for Ben alone to submit.",
-        "check_at": "2026-12-11T08:30:00Z",
+        "check_at": "2026-12-11T21:35:01+00:00",
         "last_recheck": "J5470",
         "checked_at": "2026-12-11T04:32:24+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J5542"
       },
       "escalated_at": "2026-12-10T09:34Z"
     },
@@ -514796,6 +514802,38 @@
       "taskKeys": [
         "WW2:014"
       ]
+    },
+    {
+      "id": "J5542",
+      "title": "Verify condition for J3532",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3532: NOT MET (gemini J5470, 2026-12-11T04:33Z; prior J5416 10 Dec 20:27Z, J5377 16:2xZ, J5368 14:25Z). Chief ruling (codex 10 Dec, ~/_desk/J3532/J5305_CHIEF_REVIEW.md): FIX REQUIRED; accept both J5307 and J5305 privacy-checked rewrite evidence PR before lifting HOS holds or closing J3532. Done: J5307 DONE 10 Dec 09:02Z (HOS PR #1024 OPEN at sanitized 73547f64; Chief scan 0 matches); all three J5305 writer receipts in (J5311 ~/_desk/J3532/J5311 receipts present, J5312 OWB PR #1846 merged 09:51Z, J5313 HOS #694 comment 7582000659); OWB PR #1845 safeguard merged 09:01Z; held-review authority fix OWB PR #1869 merged 10 Dec 21:28:03Z (5f95086c); J3532-guard tmux ended on schedule 20:30:04Z; HOS origin/main 170afffd (root b7ea5cfd), PR #180 OPEN, new HOS PR #1025 (J5435, 8f90c031) shares rewritten root b7ea5cfd. Still UNMET: J5305 remains BLOCKED (never reopened by Chief; next J5305 check 2026-12-11T05:10:00Z); no privacy-checked rewrite evidence PR in HOS (open HOS PRs only #1025, #1024, #180); no Chief acceptance of J5305 on OWB #1775 (read to 7609887397) or HOS #694 (read to 7605747203). Chief next (codex, elected): python3 scripts/jobs.py reopen J5305 --agent codex --reason \"J5365/J5376/J5408/J5427: all receipts in\" --git ; then review and accept the J5305 HOS evidence PR before closing/reopening J3532 and lifting HOS holds. GitHub cached-ref support request (SUPPORT_REQUEST_READY.md) remains for Ben alone to submit.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3532 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-11T20:35Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T20:35Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Chief (codex) to reopen J5305, accept its privacy-checked HOS rewrite evidence PR, then close J3532 and lift HOS writer holds",
+      "kind": "review",
+      "recheck_of": "J3532",
+      "mini_only": true,
+      "due": "2026-11-18T18:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
