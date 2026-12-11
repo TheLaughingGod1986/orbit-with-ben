@@ -515608,16 +515608,21 @@
           "at": "2026-12-11T23:31Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-11T23:36Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: Cause: the board answers on two addresses (board.oppti.dev, where pair links point, and studio-kanban.pages.dev) with no redirect, and iOS Home Screen apps keep their own cookies; built the typed one-time code, clearer refusal message and refused-tap audit; new tests pass"
         }
       ],
-      "remaining_action": "Finding why the phone lost its link, then adding a typed code to link the Home Screen app",
+      "remaining_action": "Run the full board tests, open the pull request with a preview, then park for Chief review",
       "due": "2026-12-12T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixes the board so Ben's phone stays linked when he opens it from the Home Screen, and sends him a fresh link",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-11T23:31Z",
+        "at": "2026-12-11T23:36Z",
         "by": "claudecode",
         "plan": [
           "Find why the phone shows not linked",
@@ -515625,7 +515630,8 @@
           "Tests",
           "Preview deploy and pull request",
           "Park for Chief review, then fresh link"
-        ]
+        ],
+        "note": "Cause: the board answers on two addresses (board.oppti.dev, where pair links point, and studio-kanban.pages.dev) with no"
       }
     }
   ],
