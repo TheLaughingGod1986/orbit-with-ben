@@ -505476,9 +505476,14 @@
           "at": "2026-12-11T01:55Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T01:56Z",
+          "by": "codex",
+          "what": "step 4 of 4 done: Prior steps preserved from J5442 history. J5449 accepted repair evidence; WW2 PR 442 and companion OWB PR 1875 are merged. J5452 review accepted."
         }
       ],
-      "remaining_action": "Waiting for the repaired P-38 recording records to be published and checked",
+      "remaining_action": "Repair complete; the existing assembly job can use the patched narration",
       "due": "2026-12-13T18:00:00Z",
       "kind": "vo",
       "plain": "Re-records one short passage of the P-38 narration to fix two mispronounced words, then checks the joins",
@@ -505486,12 +505491,17 @@
         "WW2:019"
       ],
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-11T01:55Z",
+        "step": 4,
+        "of": 4,
+        "at": "2026-12-11T01:56Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check source and original take",
+          "Generate bundled pickup",
+          "Splice and run timed audit",
+          "Publish repair evidence"
+        ],
+        "note": "Prior steps preserved from J5442 history. J5449 accepted repair evidence; WW2 PR 442 and companion OWB PR 1875 are merge"
       }
     },
     {
