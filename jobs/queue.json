@@ -504287,10 +504287,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-11T01:01Z",
+      "eta": "2026-12-11T03:01Z",
       "created_by": "claude",
       "created_at": "2026-12-10T23:54Z",
       "result": "",
@@ -504334,6 +504334,11 @@
           "at": "2026-12-11T00:46Z",
           "by": "claude",
           "what": "reopened: Reopened by Chief (claude, night sweep) on J5441's evidence: CDP 9222 responsive, no title or thumbnail test on YR4Hbvg5-iw. Carry on from step 1: reload the live listing, then set the test title and description line 1. Due 14 Dec 18:00Z."
+        },
+        {
+          "at": "2026-12-11T01:01Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Verify the Stuka title-test state in responsive Studio, then apply and record the approved title test",
@@ -504342,7 +504347,15 @@
       "plain": "Changes the Stuka film's title to a curiosity-style test title before it goes public on Tuesday",
       "taskKeys": [
         "WW2:018"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-11T01:01Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J5431",
