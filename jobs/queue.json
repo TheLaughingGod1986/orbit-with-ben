@@ -515586,13 +515586,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-11T23:31Z",
-      "eta": "2026-12-12T01:31Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-11T23:29Z",
-      "result": "",
+      "result": "parked for Chief: board site code change PR #1897 (one-time code links the Home Screen app; clearer refusal; refused-tap audit; tests 101 pass; preview https://j5551-link-code.studio-kanban.pages.dev). Cause: the J5503 link set the cookie only in the jar it opened in (Safari on board.oppti.dev); the Home Screen app keeps its own cookies and studio-kanban.pages.dev is a separate site with no redirect; no BOARD_KEY rotation (no production deploy since 9 Dec). Needs Chief review, merge and production deploy (README rule). Step 5 is deliberately not done: a pair link minted before the deploy would be used up in Safari without showing a code. After the deploy, reopen for claudecode to mint it into Link iPhone to the board.html.",
       "history": [
         {
           "at": "2026-12-11T23:29Z",
@@ -515618,6 +515618,11 @@
           "at": "2026-12-11T23:37Z",
           "by": "claudecode",
           "what": "step 4 of 5 done: PR #1897 open with preview j5551-link-code.studio-kanban.pages.dev; board tests 101 passed; key rotation ruled out (no production deploy since 9 Dec)"
+        },
+        {
+          "at": "2026-12-11T23:38Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: board site code change PR #1897 (one-time code links the Home Screen app; clearer refusal; refused-tap audit; tests 101 pass; preview https://j5551-link-code.studio-kanban.pages.dev). Cause: the J5503 link set the cookie only in the jar it opened in (Safari on board.oppti.dev); the Home Screen app keeps its own cookies and studio-kanban.pages.dev is a separate site with no redirect; no BOARD_KEY rotation (no production deploy since 9 Dec). Needs Chief review, merge and production deploy (README rule). Step 5 is deliberately not done: a pair link minted before the deploy would be used up in Safari without showing a code. After the deploy, reopen for claudecode to mint it into Link iPhone to the board.html."
         }
       ],
       "remaining_action": "Chief review, merge and production deploy of PR 1897; then mint a fresh pair link into Ben's iCloud file",
