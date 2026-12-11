@@ -515177,17 +515177,22 @@
           "at": "2026-12-11T23:44Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Verified exact NAS and scratch SHA-256 e5e3d5d12911fc04182ad15562916fb9eca2465b1b01822d34bb878828fdfc73 and v10 9a9340b8ab92093d890e7ee45b2dc9738bf61c512f8cd65dce790b6272a1b9cf; WW2 UAT v11 present at 91922027 B (evicted dataless); ww2 PR #470 open"
+        },
+        {
+          "at": "2026-12-11T23:45Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Verified all 139 rows/boundaries/sources/credits retained; 137 video segments stream-copied (packet-identical outside rows 42/87); audio SHA256 identical (0ddb5172...); decode clean; polish PASS (0 fail, 7 warn); diagrams 21.42%, holds <=11.96s, first60 0% diag, min gap 60.33s, upscale 1.986, 31 distinct assets, MAP updated"
         }
       ],
-      "remaining_action": "Audit all 139 timeline rows, stream-copy/audio parity, decode, polish gate, and MAP metrics",
+      "remaining_action": "Inspect full and phone-size finished stills for rows 42 and 87 from NAS master and scratch",
       "due": "2026-12-15T12:00:00Z",
       "for": "gemini",
       "kind": "review",
       "plain": "Checks the two corrected Dambusters captions and confirms the delivered film matches its evidence",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-11T23:44Z",
+        "at": "2026-12-11T23:45Z",
         "by": "gemini",
         "plan": [
           "Verify NAS/UAT hashes and J5543 reports",
@@ -515196,7 +515201,7 @@
           "Check Ben feedback on J5504 and PR/workflow state",
           "Write REVIEW_J5543_v11.md, open PR, and report"
         ],
-        "note": "Verified exact NAS and scratch SHA-256 e5e3d5d12911fc04182ad15562916fb9eca2465b1b01822d34bb878828fdfc73 and v10 9a9340b8"
+        "note": "Verified all 139 rows/boundaries/sources/credits retained; 137 video segments stream-copied (packet-identical outside ro"
       },
       "taskKeys": [
         "WW2:014"
