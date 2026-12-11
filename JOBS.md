@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5471 | gemini | open (after J5467) | – | – | 021 topic · facts · WW2 021: fresh pre-lock audience, lane and hook evidence | J5465/J5466 qualified development GO; J5467 thumbnails |
 | J5472 | any | open (after J5471) | – | – | 021 topic · chief · WW2 021: exact package and script lock decision after thumbnails and fresh evidence | J5465/J5466 ruling; J5467 thumbnails; J5471 facts |
 | J5473 | mini | open | – | – | review · Verify condition for J5296 |  |
-| J5474 | mini | open | – | – | for claudecode · assembly · Publish completed J5431 Chief review after privacy review |  |
+| J5474 | mini | claimed | claudecode | 2026-12-11T07:11Z | for claudecode · assembly · Publish completed J5431 Chief review after privacy review |  |
 
 Recently finished:
 
