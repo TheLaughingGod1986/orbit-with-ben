@@ -1,5 +1,5 @@
 {
-  "next_id": 5552,
+  "next_id": 5554,
   "jobs": [
     {
       "id": "J0001",
@@ -494339,6 +494339,11 @@
           "at": "2026-12-11T16:29Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-11T22:30:00Z"
+        },
+        {
+          "at": "2026-12-11T23:38Z",
+          "by": "relay",
+          "what": "condition verification queued: J5552"
         }
       ],
       "remaining_action": "Waiting for elected-Chief review of J5486 (OWB PRs #1884/#1885/#1887), cloud HOS writer clone-discard receipt, elected-Chief bounded repair ruling, and verified HOS main repair before lifting HOS writer holds",
@@ -494367,10 +494372,11 @@
       "hold": {
         "type": "input",
         "condition": "UNMET at 2026-12-11T16:28Z (recheck J5513): J5486 remains blocked awaiting Chief review (escalated 09:52Z; OWB PR #1884 head 82389df2 with hardened safe_merge.py, 25 offline tests, Mini receipt/inactive guard is OPEN/unmerged with 0 reviews; J5487 MacBook slot 1+2 receipts in OWB PR #1887 head 54f74bb5 are OPEN/unmerged; OWB PR #1885 Chief review of J5485 head fe105e98 is OPEN/unmerged); no cloud HOS writer clone-discard receipt recorded on #1775 (read to #7627123028; Claude #7616447754 acknowledged local-merge policy only; Claude out until 17:50Z) or HOS desk #694 (latest #7626611290); J5485 remains blocked (recheck 22:25Z via J5512); no elected-Chief (Codex) bounded repair ruling recorded after 08:28Z FIX REQUIRED; HOS origin/main and Mini shared HOS HEAD/main remain e6eb281188315056d2652a3024e61239afb50233 (873 heads/tags, no new descendants, no force push authorized or run). J3532/J4643/J5202/J5296 remain held; HOS PR #180 OPEN, PR #1024 untouched (73547f64), support draft unsent.",
-        "check_at": "2026-12-11T22:30:00Z",
+        "check_at": "2026-12-12T00:38:43+00:00",
         "last_recheck": "J5513",
         "checked_at": "2026-12-11T16:29:01+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J5552"
       }
     },
     {
@@ -510041,6 +510047,11 @@
           "at": "2026-12-11T16:24Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-11T22:25:00Z"
+        },
+        {
+          "at": "2026-12-11T23:38Z",
+          "by": "relay",
+          "what": "condition verification queued: J5553"
         }
       ],
       "remaining_action": "Wait for Chief review/ruling on J5486, OWB PR #1884/#1887, and cloud HOS writer receipt before bounded repair decision",
@@ -510067,10 +510078,11 @@
       "hold": {
         "type": "input",
         "condition": "Not met at 2026-12-11T16:25Z (gemini J5512): J5486 (merge-helper hardening) remains blocked parked for Chief review (escalated 09:52Z). OWB PR #1884 (head 82389df2, hardened safe_merge.py + 25 offline tests + Mini receipt/inactive guard), PR #1885 (fe105e98, prior FIX REQUIRED), and PR #1887 (head 54f74bb5, J5487 done MacBook slot 1+2 receipts) are all OPEN and unreviewed/unmerged. No cloud HOS writer receipt recorded on #1775 (read to #7627007805; Claude #7616447754 acknowledged local-merge policy only, out until 17:50Z) or HOS desk #694 (latest #7626611290). No elected-Chief (Codex) bounded execution ruling after 08:28Z FIX REQUIRED. HOS origin/main and Mini shared HOS main remain e6eb2811; J5305/J3532/J4643/J5202/J5296 remain held, HOS PR #180 OPEN, PR #1024 untouched; no force push authorized.",
-        "check_at": "2026-12-11T22:25:00Z",
+        "check_at": "2026-12-12T00:38:43+00:00",
         "last_recheck": "J5512",
         "checked_at": "2026-12-11T16:24:21+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J5553"
       },
       "escalated_at": "2026-12-11T09:20Z"
     },
@@ -515648,6 +515660,69 @@
         ],
         "note": "PR #1897 open with preview j5551-link-code.studio-kanban.pages.dev; board tests 101 passed; key rotation ruled out (no p"
       }
+    },
+    {
+      "id": "J5552",
+      "title": "Verify condition for J5305",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5305: UNMET at 2026-12-11T16:28Z (recheck J5513): J5486 remains blocked awaiting Chief review (escalated 09:52Z; OWB PR #1884 head 82389df2 with hardened safe_merge.py, 25 offline tests, Mini receipt/inactive guard is OPEN/unmerged with 0 reviews; J5487 MacBook slot 1+2 receipts in OWB PR #1887 head 54f74bb5 are OPEN/unmerged; OWB PR #1885 Chief review of J5485 head fe105e98 is OPEN/unmerged); no cloud HOS writer clone-discard receipt recorded on #1775 (read to #7627123028; Claude #7616447754 acknowledged local-merge policy only; Claude out until 17:50Z) or HOS desk #694 (latest #7626611290); J5485 remains blocked (recheck 22:25Z via J5512); no elected-Chief (Codex) bounded repair ruling recorded after 08:28Z FIX REQUIRED; HOS origin/main and Mini shared HOS HEAD/main remain e6eb281188315056d2652a3024e61239afb50233 (873 heads/tags, no new descendants, no force push authorized or run). J3532/J4643/J5202/J5296 remain held; HOS PR #180 OPEN, PR #1024 untouched (73547f64), support draft unsent.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5305 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-11T23:38Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T23:38Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Waiting for elected-Chief review of J5486 (OWB PRs #1884/#1885/#1887), cloud HOS writer clone-discard receipt, elected-Chief bounded repair ruling, and verified H",
+      "kind": "review",
+      "recheck_of": "J5305",
+      "mini_only": true,
+      "due": "2026-12-10T10:00:00+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5553",
+      "title": "Verify condition for J5485",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5485: Not met at 2026-12-11T16:25Z (gemini J5512): J5486 (merge-helper hardening) remains blocked parked for Chief review (escalated 09:52Z). OWB PR #1884 (head 82389df2, hardened safe_merge.py + 25 offline tests + Mini receipt/inactive guard), PR #1885 (fe105e98, prior FIX REQUIRED), and PR #1887 (head 54f74bb5, J5487 done MacBook slot 1+2 receipts) are all OPEN and unreviewed/unmerged. No cloud HOS writer receipt recorded on #1775 (read to #7627007805; Claude #7616447754 acknowledged local-merge policy only, out until 17:50Z) or HOS desk #694 (latest #7626611290). No elected-Chief (Codex) bounded execution ruling after 08:28Z FIX REQUIRED. HOS origin/main and Mini shared HOS main remain e6eb2811; J5305/J3532/J4643/J5202/J5296 remain held, HOS PR #180 OPEN, PR #1024 untouched; no force push authorized.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5485 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-11T23:38Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T23:38Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for Chief review/ruling on J5486, OWB PR #1884/#1887, and cloud HOS writer receipt before bounded repair decision",
+      "kind": "review",
+      "recheck_of": "J5485",
+      "due": "2026-12-11T10:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
