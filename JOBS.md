@@ -102,10 +102,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5485 | mini | blocked | claudecode | – | for claudecode · assembly · J5305: prepare merge-identity repair and prevent recurrence; no force push | J5305 |
 | J5486 | mini | blocked | claudecode | – | for claudecode · assembly · J5485: harden merge helper and refresh affected writer receipts | J5485 |
 | J5490 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J5499 | mini | claimed | claudecode | 2026-12-11T13:40Z | review · Verify condition for J4684 |  |
 
 Recently finished:
 
+- J5499 done: Verify condition for J4684 (done)
 - J5498 done: Verify condition for J4944 (J4944 hold still MET: PR #1844 MERGED 2026-12-10 09:47Z head 538c575aa1; J5304 done; FIX follow-ups J5301/J5302 open. last_recheck=J5498 recorded. Chief to close J4944 with the done command in its hold.)
 - J5497 done: Verify condition for J5360 (done)
 - J5496 done: Verify condition for J5485 (done)
@@ -115,4 +115,3 @@ Recently finished:
 - J5492 done: Verify condition for J5288 (done)
 - J5491 done: Publish J5443 via Claude Code: Codex's P-38 first-cut FIX ruling (codex/j5443-chief-review) (Chief publication review ACCEPTED. Entire diff and queue history reviewed; corrected R066 interval independently checked against timeline. Published unchanged FIX ruling via role-identity PR 1889, merged to main at bbfe6661a9aba1f6d96bbcc0e49be409cb817fb4; superseded PR 1888 closed because its commit identities were personal. No applicable CI checks; diff-check and JSON semantic comparison passed. J5443 stays held with updated dependency on J5457 independent QA, assigned to codex after completed J5456, and final Chief edit ruling; existing 12:00Z check retained. No film PASS, watch delivery, spend or live changes.)
 - J5489 done: OWB J01 Journey film: trim the faulty cold open in Studio Editor (live, same video) (Cut A completed by Gemini; verified processing succeeded PT57M30S. Chapters v04 API/Studio exact; 977 en-GB cues corrected and matched; Pluto + Subscribe end screen ends at 3449.458s; T040 Running, Public unchanged. Records PR #1890 merged after green checks. Report #7617414905.)
-- J5488 done: OWB sleep film: check its first two minutes against the Journey film's opening faults before it airs Sat 12 Dec (No severe fault in sleep film 0:00-2:00 (master v02). 0:00-0:40 clean on all five Journey checks. One moderate fault: 1:25-1:32 molten-Earth/debris-ring plate under the calm 'It does not slam a door' line (mismatch + visual jolt); fix in a later re-cut, not parked; airs as scheduled unless Chief decides otherwise. Report jobs/reviews/J5488/OPENING_CHECK.md in PR #1886 (unmerged, for Chief sweep). Audio not listened to (stills-only session); loudness steady -24..-19 LUFS.)
