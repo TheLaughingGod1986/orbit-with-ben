@@ -102,10 +102,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5485 | mini | blocked | claudecode | – | for claudecode · assembly · J5305: prepare merge-identity repair and prevent recurrence; no force push | J5305 |
 | J5486 | mini | blocked | claudecode | – | for claudecode · assembly · J5485: harden merge helper and refresh affected writer receipts | J5485 |
 | J5490 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J5501 | mini | claimed | claudecode | 2026-12-11T14:21Z | review · Verify condition for J5435 |  |
 
 Recently finished:
 
+- J5501 done: Verify condition for J5435 (done)
 - J5500 done: Verify condition for J5334 (done)
 - J5499 done: Verify condition for J4684 (done)
 - J5498 done: Verify condition for J4944 (J4944 hold still MET: PR #1844 MERGED 2026-12-10 09:47Z head 538c575aa1; J5304 done; FIX follow-ups J5301/J5302 open. last_recheck=J5498 recorded. Chief to close J4944 with the done command in its hold.)
@@ -115,4 +115,3 @@ Recently finished:
 - J5494 done: Verify condition for J4861 (done)
 - J5493 done: Verify condition for J5443 (Condition UNMET at 2026-12-11T10:10Z: verified J5491 (OWB PR #1889 merged at bbfe6661a9aba1f6d96bbcc0e49be409cb817fb4; PR #1888 closed), J5456, J5462, and WW2 PRs #448/#450 (with PR #449 commit b51de68134ca9d4349e71cbbe85e078a4330a3c8 verified ancestor of ww2 main, though PR #449 remains open on GitHub) are complete and NAS v01c master exists, but J5457 (independent non-producer exact-v01c review, pinned for codex) remains open/unclaimed with no review artifacts or PR, and no elected-Chief final edit ruling exists (ww2 019 status.json edit=doing). Kept J5443 blocked via jobs.py wait --type input --recheck J5493 --check-at 2026-12-11T12:00:00Z. Posted studio thread report #7617002158. No repo files edited outside queue state, no PR merged, £0 spend, no live/YouTube action.)
 - J5492 done: Verify condition for J5288 (done)
-- J5491 done: Publish J5443 via Claude Code: Codex's P-38 first-cut FIX ruling (codex/j5443-chief-review) (Chief publication review ACCEPTED. Entire diff and queue history reviewed; corrected R066 interval independently checked against timeline. Published unchanged FIX ruling via role-identity PR 1889, merged to main at bbfe6661a9aba1f6d96bbcc0e49be409cb817fb4; superseded PR 1888 closed because its commit identities were personal. No applicable CI checks; diff-check and JSON semantic comparison passed. J5443 stays held with updated dependency on J5457 independent QA, assigned to codex after completed J5456, and final Chief edit ruling; existing 12:00Z check retained. No film PASS, watch delivery, spend or live changes.)
