@@ -511081,20 +511081,30 @@
           "at": "2026-12-11T14:59Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T15:00Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Make one private link, put it in Ben's iCloud Drive as a tappable file, post one plain line, check use in 24 h, delete it",
+      "remaining_action": "Inspecting prior J4560/J2831 pattern and iCloud Drive root",
       "due": "2026-12-11T17:00:00Z",
       "kind": "studio",
       "plain": "Puts a fresh one-time link in Ben's iCloud Drive so his phone can approve videos on the board again",
       "urgent": 4,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-11T14:59Z",
+        "of": 5,
+        "at": "2026-12-11T15:00Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Mint fresh one-time link and verify host",
+          "Write iCloud Drive HTML file (0600, unshared)",
+          "Verify file permissions and iCloud sharing",
+          "Post plain instruction on studio thread",
+          "Queue 24h cleanup check and park/block J5503"
+        ]
       }
     }
   ],
