@@ -509058,13 +509058,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-11T06:48Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-11T06:40Z",
-      "result": "parked for Chief: review and merge PR #1883 (https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1883, commit b5b32bed5d, Rules check green; Field Order History 2026-12-11 Lifetime channel totals at 2026-12-11T06:59:03Z: subscribers=2, watchHours=17.3; field-order tests 22/22 passed; evidence in jobs/reviews/J5480/EVIDENCE.md and ~/_desk/J5480/overview_lifetime.png)",
+      "result": "",
       "history": [
         {
           "at": "2026-12-11T06:40Z",
@@ -509105,25 +509105,17 @@
           "at": "2026-12-11T07:01Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: review and merge PR #1883 (https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1883, commit b5b32bed5d, Rules check green; Field Order History 2026-12-11 Lifetime channel totals at 2026-12-11T06:59:03Z: subscribers=2, watchHours=17.3; field-order tests 22/22 passed; evidence in jobs/reviews/J5480/EVIDENCE.md and ~/_desk/J5480/overview_lifetime.png)"
+        },
+        {
+          "at": "2026-12-11T07:18Z",
+          "by": "codex",
+          "what": "reopened: Chief ACCEPT: independently inspected Lifetime screenshot confirming Field Order History, 2 total subscribers and 17.3 watch hours at 2026-12-11T06:59:03Z. Full diff privacy/scope review; eligible watch hours and film windows preserved; 22 tests passed and Rules check green. PR 1883 merged at 243e33cb023ed9c33d79abb3233a3d72e9152899. Follow-up: close completed daily read; next collection is routine J3006 daily read; no corrective work or external wait."
         }
       ],
       "remaining_action": "Reporting Field Order History 2026-12-11 channel totals on studio thread and parking PR #1883 for Chief review/merge",
       "due": "2026-12-11T06:40:56Z",
       "kind": "studio",
-      "plain": "Read Field Order History’s subscribers and watch hours so the board stays current",
-      "progress": {
-        "step": 3,
-        "of": 4,
-        "at": "2026-12-11T07:00Z",
-        "by": "gemini",
-        "plan": [
-          "Inspect Studio config and previous reads",
-          "Read Lifetime totals in Studio",
-          "Import and commit analytics in clean worktree",
-          "Report numbers and finish job"
-        ],
-        "note": "Imported via field-order-studio-import.ts (field-order tests 22/22 passed), committed cleanly as b5b32bed5d, pushed gemi"
-      }
+      "plain": "Read Field Order History’s subscribers and watch hours so the board stays current"
     },
     {
       "id": "J5481",
