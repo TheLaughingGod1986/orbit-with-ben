@@ -1,5 +1,5 @@
 {
-  "next_id": 5457,
+  "next_id": 5458,
   "jobs": [
     {
       "id": "J0001",
@@ -506481,6 +506481,36 @@
       "due": "2026-12-22T12:00:00Z",
       "kind": "assembly",
       "plain": "Fixes the map border in the P-38 film and checks the corrected cut"
+    },
+    {
+      "id": "J5457",
+      "title": "WW2 019 P-38: independently review corrected film before watch",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Independent non-producer review after J5456 repairs the P-38 cut held in J5443. Original assembler is gemini. Do not claim if you made the repair or its graphics; hand this review to another non-producer using the review routing chain. Review the exact corrected WW2 PR head and SHA-256 master, not v01 or just producer summaries.\n\nRead FOH studio/RULES.md (Orbit creative rules do not apply). Recheck corrected R066 map at full resolution, all eight v01 polish-warning rows (3,16,29,49,73,92,138,160), every raw QA warning including crop/upscale evidence, graphics contact sheets/full-resolution flagged labels and arrows, archive identities including Bong/McGuire and V66 reconnaissance diagram, opening/full-bleed framing and captions versus approved p38_vo_v01b/NARRATION_v04c. Independently verify frame continuity, archive share >=50%, max holds <=12s, canonical same-ID gaps >=60s, <=8s schematics in first 60s, actual master hashes, decode, A/V sync and mix measurements. Preserve the raw picture QA FAIL output and map its Orbit-only kind/reuse flags to FOH Rule 1; the map gutter and any other applicable defect must be resolved, never waived as an Orbit default.\n\nWrite KEEP or a bounded FIX list with exact head/hash, tool results, inspected stills, and honest perception limits. No claim of audio/motion perception from ffmpeg, ASR or stills. The studio rule makes Ben’s final watch the actual listen; lack of such input alone is not a reason to park an otherwise tool-checked cut. No edits, no spend or live changes. Post findings to parent J5443 and notify the elected Chief for the final edit ruling and records merge. Do not mark the film Passed or send a failing cut to Ben. If KEEP and Chief acceptance are recorded, parent J5443 can resume delivery of the verified NAS/internal watch copy by 23 Dec; his approval remains required before any upload.",
+      "ref": "J5443",
+      "film": "019",
+      "stage": "edit",
+      "after": "J5456",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-11T02:38Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-11T02:38Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 019 P-38: independently review corrected film before watch",
+      "due": "2026-12-23T12:00:00Z",
+      "kind": "review",
+      "plain": "Independently checks the corrected P-38 film before Ben watches it"
     }
   ],
   "focus": [
