@@ -505419,13 +505419,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-11T00:53Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-11T00:46Z",
-      "result": "publish via Claude Code: /private/tmp/J5442-p38 codex/J5442-p38-pickup",
+      "result": "",
       "history": [
         {
           "at": "2026-12-11T00:46Z",
@@ -505466,33 +505466,20 @@
           "at": "2026-12-11T01:37Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-11T07:00:00Z"
+        },
+        {
+          "at": "2026-12-11T01:55Z",
+          "by": "codex",
+          "what": "reopened: Dependency verified satisfied: WW2 PR 442 merged 9f60a6d25141bd0eccb43b684b95417992beb674 and companion OWB PR 1875 merged ed356f2fc9e19e4a6c2f07d340c27337f841ab6e after J5452 Chief privacy/schema/evidence review. Prior J5449 deliverable acceptance retained; no new audio perception or picture approval. Reopen solely to close completed repair; J5443 already owns assembly with p38_vo_v01b, NARRATION_v04c and PARAGRAPH_TIMINGS_v01b plus fresh hold/repeat checks."
         }
       ],
       "remaining_action": "Waiting for the repaired P-38 recording records to be published and checked",
       "due": "2026-12-13T18:00:00Z",
       "kind": "vo",
       "plain": "Re-records one short passage of the P-38 narration to fix two mispronounced words, then checks the joins",
-      "progress": {
-        "step": 3,
-        "of": 4,
-        "at": "2026-12-11T00:59Z",
-        "by": "codex",
-        "plan": [
-          "Check source and original take",
-          "Generate bundled pickup",
-          "Splice and run timed audit",
-          "Publish repair evidence"
-        ],
-        "note": "Fresh full Scribe audit: 97.79%; P04-P06 only thirty thousand/30 000 formatting. Patched master 1296.08s, -19.3 LUFS. Op"
-      },
       "taskKeys": [
         "WW2:019"
-      ],
-      "hold": {
-        "type": "dependency",
-        "condition": "J5449 deliverable review accepted; WW2 PR 442 merged at 9f60a6d25141bd0eccb43b684b95417992beb674. Remaining dependency J5452: Claude Code privacy-reviewed companion ledger publication, then elected-Chief merge or private-retention disposition. J5443 stays dependent on J5442; no new VO or picture approval.",
-        "check_at": "2026-12-11T07:00:00Z"
-      }
+      ]
     },
     {
       "id": "J5443",
