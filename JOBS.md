@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5486 | mini | blocked | claudecode | – | for claudecode · assembly · J5485: harden merge helper and refresh affected writer receipts | J5485 |
 | J5489 | mini | blocked | gemini | – | studio · OWB J01 Journey film: trim the faulty cold open in Studio Editor (live, same video) |  |
 | J5490 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J5493 | mini | open | – | – | review · Verify condition for J5443 |  |
+| J5493 | mini | claimed | gemini | 2026-12-11T12:07Z | review · Verify condition for J5443 |  |
 
 Recently finished:
 
