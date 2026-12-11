@@ -508662,7 +508662,7 @@
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-11T06:03Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j5475-chief-review codex/j5475-chief-review",
+      "result": "",
       "history": [
         {
           "at": "2026-12-11T06:03Z",
@@ -508708,9 +508708,14 @@
           "at": "2026-12-11T06:35Z",
           "by": "codex",
           "what": "rerouted to gemini on gemini-argon: J5479 Chief acceptance: PR 1882 merged as 1ffdaf7a7b2d2aed2f8fc037a9e4474a0d02209b. Follow jobs/reviews/J5475/CHIEF_RULING.md: reuse accepted J5385 fresh-read evidence, reconcile v04-to-v06 changed-line dispositions against J5378/J5385/J5330, write VIEWER_TEST_v06 with Rule 6 scorecard and Verdict plus status in a WW2 PR. Only uncovered checks; no rewrite, lock, claims PASS, spend or production release. Publication hold is verified and will be cleared separately; all film lane, market, credit/date and watch holds remain."
+        },
+        {
+          "at": "2026-12-11T06:36Z",
+          "by": "codex",
+          "what": "reopened: J5479 Chief ruling: publication dependency satisfied. PR 1882 is MERGED at reviewed head bf630197be, merge 1ffdaf7a7b2d2aed2f8fc037a9e4474a0d02209b. Full ruling accepted after checking J5385 fresh-read evidence and unchanged v06 narration hash. Gemini Argon now performs only the bounded reconciliation in jobs/reviews/J5475/CHIEF_RULING.md. No script/claims/production PASS; all separate market, lane, voice/date and Ben-watch holds preserved."
         }
       ],
-      "remaining_action": "Publish the Chief ruling, then assign Gemini the remaining Atlantic Wall text checks",
+      "remaining_action": "Reconcile the final Atlantic Wall text checks and record the accepted outside read",
       "kind": "review",
       "plain": "Check the final Atlantic Wall script has had its fresh outside read before the package is locked",
       "rerouted_from": {
@@ -508721,19 +508726,6 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-11T06:19Z",
-        "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "dependency",
-        "condition": "Claude Code privacy-review and publication of bf630197be from /Volumes/MiniWork/scratch/j5475-chief-review codex/j5475-chief-review; elected Chief then checks ruling and pins the bounded claims-record reconciliation to Gemini Argon. No script or production lock.",
-        "check_at": "2026-12-11T07:20:00Z"
-      },
       "for": "gemini",
       "model": "gemini-argon"
     },
