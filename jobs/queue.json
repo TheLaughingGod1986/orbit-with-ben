@@ -497130,9 +497130,14 @@
           "at": "2026-12-11T00:49Z",
           "by": "claudecode",
           "what": "step 2 of 5 done: Both checks read (J5328 claims FIX, J5329 reader FIX). Fresh YouTube autocomplete 00:49Z: 'how was enigma cracked' is a suggestion in GB and US; full 'how was enigma cracked at bletchley park' returns none. No volume tool on the Mini."
+        },
+        {
+          "at": "2026-12-11T00:51Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: Spec written and published: ww2 PR #441 (REVISION_SPEC_J5341.md + status.json), pr_checks clean."
         }
       ],
-      "remaining_action": "Write the one consolidated revision spec, then queue the writer revision and fresh checks",
+      "remaining_action": "Queue the v03 writer revision and fresh rechecks, park PR #441 merge for Chief, report",
       "due": "2026-12-13T12:00:00Z",
       "kind": "review",
       "plain": "Checking the Bletchley Park facts, story and search promise before recording",
@@ -497145,9 +497150,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-11T00:49Z",
+        "at": "2026-12-11T00:51Z",
         "by": "claudecode",
         "plan": [
           "Read both checks",
@@ -497156,7 +497161,7 @@
           "Publish and queue follow-ups",
           "Report"
         ],
-        "note": "Both checks read (J5328 claims FIX, J5329 reader FIX). Fresh YouTube autocomplete 00:49Z: 'how was enigma cracked' is a "
+        "note": "Spec written and published: ww2 PR #441 (REVISION_SPEC_J5341.md + status.json), pr_checks clean."
       },
       "taskKeys": [
         "WW2:020"
