@@ -504673,16 +504673,21 @@
           "at": "2026-12-11T01:24Z",
           "by": "gemini",
           "what": "step 2 of 6 done: Harvest v01 audited visually across 3 contact sheets: 33 valid IWM/NARA PD photos kept, 2 wrong-subject CC hits (B5110/MH2011) quarantined. Curated 29 verified Rule-5 PD photos (fixes B5110/MH2011/H35169 + all find beats) running detached in tmux J5433-harvest-v02."
+        },
+        {
+          "at": "2026-12-11T01:33Z",
+          "by": "gemini",
+          "what": "step 4 of 6 done: Harvest v01 visually audited (33 kept, 2 wrong CC hits quarantined); curated v02 harvest (29 PD photos) running detached in tmux J5433-harvest-v02 (22/29 downloaded); all 18 code maps/diagrams/endcards drawn & visually verified; 152-cut word-timed EDIT_TIMELINE_v01.json validated (0 Rule-1 errors, 86.34% archive) + render_cut_v01.py committed in ww2 PR #445."
         }
       ],
-      "remaining_action": "Finish curated v02 archive harvest (29 verified PD photos), build word-timed picture plan, and draw code maps/diagrams",
+      "remaining_action": "Verify v02 harvest contact sheets once J5433-harvest-v02.done appears, run render_cut_v01.py (assemble, mix, polish_gate), and send cut to Ben's watch",
       "due": "2026-12-20T18:00:00Z",
       "kind": "assembly",
       "plain": "Builds the pictures and edit for the Hobart's Funnies film so Ben can watch it, as another title test",
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 6,
-        "at": "2026-12-11T01:24Z",
+        "at": "2026-12-11T01:33Z",
         "by": "gemini",
         "plan": [
           "Inspect inputs",
@@ -504692,7 +504697,7 @@
           "Assemble, mix and run gates",
           "Send to Ben's watch"
         ],
-        "note": "Harvest v01 audited visually across 3 contact sheets: 33 valid IWM/NARA PD photos kept, 2 wrong-subject CC hits (B5110/M"
+        "note": "Harvest v01 visually audited (33 kept, 2 wrong CC hits quarantined); curated v02 harvest (29 PD photos) running detached"
       },
       "taskKeys": [
         "WW2:010"
