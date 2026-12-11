@@ -475554,21 +475554,33 @@
           "at": "2026-12-11T19:29Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T19:29Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Wait for J5075 (14 Dec); reload FOH Studio 54sAav3iMQw, stop stalled day-7+ 3-way T&C if shareless, deploy approved E '12 HITS'",
+      "remaining_action": "Checking the torpedo film’s live listing and stalled test",
       "due": "2026-12-12T18:00:00Z",
       "kind": "studio",
       "plain": "Gives the torpedoes film a new title, the stronger '12 HITS' thumbnail and a new description opening, so YouTube shows it to more people",
       "action": "Read the live state, end the stalled thumbnail test, set the new thumbnail, title and description opening, and read it all back",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-11T19:29Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read live listing and baseline",
+          "Apply approved packaging",
+          "Verify Studio and API",
+          "Record and publish receipt"
+        ]
+      },
+      "taskKeys": [
+        "WW2:004"
+      ]
     },
     {
       "id": "J5081",
