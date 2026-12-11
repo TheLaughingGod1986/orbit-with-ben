@@ -505538,20 +505538,33 @@
           "at": "2026-12-11T01:57Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-11T01:59Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Cut the picture to the patched narration, assemble, run the gates, send the cut to Ben's watch",
+      "remaining_action": "Inspecting existing WW2 assembly pipeline, gates, and p38_vo_v01b timings",
       "due": "2026-12-23T18:00:00Z",
       "kind": "assembly",
       "plain": "Builds the finished P-38 film for Ben to watch once its narration fix is in",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-11T01:57Z",
+        "of": 5,
+        "at": "2026-12-11T01:59Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Retime plan v03 to p38_vo_v01b",
+          "Render & verify 58 code graphics",
+          "Assemble 1080p cut & music mix",
+          "Run all QA/polish/Rule-1 gates",
+          "Deliver PR & handoff for watch"
+        ]
+      },
+      "taskKeys": [
+        "WW2:019"
+      ]
     },
     {
       "id": "J5444",
