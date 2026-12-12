@@ -1,5 +1,5 @@
 {
-  "next_id": 5632,
+  "next_id": 5633,
   "jobs": [
     {
       "id": "J0001",
@@ -523191,6 +523191,36 @@
       "due": "2026-12-14T18:00:00Z",
       "kind": "script",
       "plain": "Fixing the Venus flyby Short before its facts check"
+    },
+    {
+      "id": "J5632",
+      "title": "J5616 Gemini check: revised Venus flyby claims and source receipts",
+      "needs": "gemini",
+      "repo": "owb",
+      "body": "Run through Gemini using agy, as a facts specialist, after the J5616 correction dependency. Read Chief ruling 7658550861 in full and the exact corrected v02 draft/PR evidence. Independently check F1-F7 and every revised spoken/caption/description claim against official sources. Reproduce JPL query parameters and save raw receipts; verify UTC/TDB, observer versus geometric vectors, closest-approach minimization and precision, altitude/radius, ISS comparison, solar-equator inclination, date/time, dawn visibility by named locations. Verify exact source quotes and per-asset identity/licence; source metadata is not motion KEEP. Report every row OK/FLAG/UNVERIFIABLE with evidence, do not rewrite spoken lines. No spend, generation, VO, Studio or publish change. Commit Gemini findings unchanged and report any missing evidence explicitly. Deliver by 15 December 12:00 UTC for the dependent lock review. Original J5616 stays held; the Sunday target is conditional only.",
+      "ref": "7658550861",
+      "film": "",
+      "stage": "",
+      "after": "J5631",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-12T19:43Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-12T19:43Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Independently check the corrected words and source receipts",
+      "due": "2026-12-15T12:00:00Z",
+      "kind": "facts",
+      "plain": "Checking the Venus flyby dates and science against official sources"
     }
   ],
   "focus": [
