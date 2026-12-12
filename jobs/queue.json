@@ -331905,20 +331905,24 @@
           "at": "2026-12-12T13:35Z",
           "by": "relay",
           "what": "condition verification queued: J5582"
+        },
+        {
+          "at": "2026-12-12T13:38Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-12-21T19:00:00Z"
         }
       ],
-      "remaining_action": "Wait for J4101 to resume FOH Shorts, 008 6/6 clearance and v02 VO (J3823), and 008-S1 (J3579) to pass the 7-day 10+ long-view referral check; then cut [S20]+[S28], assemble vertical Short, put on Ben watch",
+      "remaining_action": "Wait for Chief/Ben decision resuming FOH Shorts (post-J5380), 008 new air slot and v02 VO (J3823), and 008-S1 (J3579) to pass the 7-day 10+ long-view referral check; then cut [S20]+[S28], assemble vertical Short, put on Ben watch",
       "due": "2026-12-10T18:00:00Z",
       "kind": "assembly",
       "plain": "Build the second Operation Mincemeat Short about the single black eyelash placed inside the letter fold to prove Germany read it",
       "hold": {
         "type": "input",
-        "condition": "Not lifted (J5401, 10 Dec 18:40Z). Three unmet gates: (1) New FOH Shorts stay paused (ww2 Rule 1, J4095/J4096/J4693/J4700): 015 48h read J4893 (52 impr, PR #1811) and rules review J4894 (Row #29 failed: 004/005/015 = 5/28/52 impr) are done and J4101 reopened 10 Dec 18:06Z (via J5392, deadline 10 Dec 22:00Z), but J4101 is still open with no Chief/Ben verdict resuming FOH Shorts; (2) reserve second-Short 7d referral gate unmet (008/status.json shorts[1], SHORTS_PLAN_2026-12.md §0, LEARNINGS Row #15): 008-S1 (J3579) is still blocked (re-held by J5400 on 10 Dec 18:36Z to 12 Dec 13:30Z), unbuilt and unaired, and both live pilot Shorts failed 7d referrals 0/10 (J3648, J4105/J4740); (3) 008 post-reset v02 VO (J3823) is still blocked under FOH 6/6 rule at 4/6 under 'the man who never was' (J5060, bigChannelUntil 12 Dec, next check 12 Dec 13:05Z), with no 02_Voiceover files on disk/NAS and status.json air: null. Recheck after J4101, J3823 (12 Dec 13:05Z) and J3579 (12 Dec 13:30Z).",
-        "check_at": "2026-12-12T14:35:10+00:00",
-        "last_recheck": "J5401",
-        "checked_at": "2026-12-10T18:38:31+00:00",
-        "checked_by": "gemini",
-        "recheck_task": "J5582"
+        "condition": "Not lifted (J5582, 12 Dec ~13:40Z). All three gates remain unmet: (1) New FOH Shorts stay paused (ww2 studio/RULES.md rule 1, main 37b690d): J4101 closed 10 Dec 19:47Z (jobs/reviews/J4101/REVIEW.md) with a channel-level verdict (004: 6, 005: 28, 015: 52 48h impr vs pilots 1,561/1,044); Ben chose to run Mosquito (12 Dec) + Stuka (15 Dec) as the test, then J5380 growth strategy review (reopens 19 Dec 07:30Z, due Mon 21 Dec 18:00 London, building on J5428 WHY_NO_TAKEOFF_2026-12.md), keeping the Shorts pause until then with no Chief/Ben decision resuming Shorts; (2) reserve second-Short 7d 10+ long-view referral gate unmet (008/status.json shorts[1], SHORTS_PLAN_2026-12.md §0, LEARNINGS Row #15): 008-S1 (J3579) is still blocked (last recheck J5400, check_at 12 Dec 13:30Z), unbuilt and unaired (air: null, held_for_vo), and both live pilot Shorts failed 7d referrals 0/10 (002-S1 J4105/J4740; 001-S1 J3648/J5049); (3) 008 post-reset v02 VO (J3823) has not been recorded: J5581 (12 Dec 13:06Z) found the lane busy rule MET pending Chief (busyRealPerDay 0.86, no new 100k+ long since Explained Hub 5 Dec, bigChannelUntil 12 Dec), but J3823 stays blocked (check_at 12 Dec 19:10Z) awaiting Chief scorecard row, new air slot (original 10 Dec passed; status.json air: null), and reopen; zero 02_Voiceover files exist on disk or /Volumes/data/studio-live/ww2/02_Video-Projects/. Recheck after J5380 strategy review deadline (Mon 21 Dec 18:00 London).",
+        "check_at": "2026-12-21T19:00:00Z",
+        "last_recheck": "J5582",
+        "checked_at": "2026-12-12T13:38:29+00:00",
+        "checked_by": "macbook-2"
       }
     },
     {
