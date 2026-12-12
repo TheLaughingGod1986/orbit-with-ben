@@ -1,5 +1,5 @@
 {
-  "next_id": 5617,
+  "next_id": 5618,
   "jobs": [
     {
       "id": "J0001",
@@ -521853,6 +521853,35 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J5617",
+      "title": "J4029: repair Rule 41 readout evidence before merge",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Acting Chief Codex ruling on J4029, 12 Dec 2026: FIX REQUIRED before merging OWB PR #1914 (head a816615f09f2ed0450230a86f36cf1feabbef4a8). This is a read-only evidence repair, no spend or YouTube edits.\n\nRetain the four pre-outcome classifications and the separate outside-cohort group. Rule 41 remains undecided, Learning 43 inconclusive. Submitted traffic sums agree (Lightning Rod 27 search + 73 feed = 100; Newton 47 + 161 + 1 = 209), and OWB studio_ctr.json readAt 2026-12-12T17:12:08Z corroborates lifetime stayed figures 28.1% and 37.4%. Do not claim a title advantage or promote either test to a rule.\n\nRepair the existing PR on its named branch in a clean worktree:\n1. Add endpoint, exact query parameters/filters/metrics and inclusive Pacific dates, retrieval UTC time, column definitions and unmodified returned rows for each report. Existing JSON has daily arrays without headers and ts/tot7 objects without request dates or retrieval times. Recover original receipts if available; otherwise make explicitly dated fresh read-only reads, retaining the submitted original values.\n2. Support the claimed Analytics settled-through date independently. Last nonzero per-video daily row is not proof that subsequent zero-row days are unsettled. If the API/Studio does not expose availability, label maturity unverified and explain the conservative lag assumption rather than claiming exactly five settled days.\n3. Preserve dated Data API status receipts for both dinosaur Shorts (privacy, publishAt presence/absence) and the dated Studio observations used for the <100 floor. Do not treat empty analytics as proof of private status. Cite the exact studio_ctr commit. Distinguish first-seven-day totals from lifetime Studio figures (kite 10 window vs 13 lifetime; patent 78 window vs 79 lifetime). Moon zero is a 26-hour historical observation, not a fresh 12 Dec lifetime count; obtain a current read if available or state unavailable.\n4. Keep Lightning Rod as reported mature search-threshold miss, subject to documented window verification; lifetime stayed also below threshold but not a matched-window measure. State zero confirmed passes, one reported mature miss, one immature/unverified and two unscheduled, rather than implying four completed observations.\n5. Run relevant privacy/data checks, post corrected PR head and complete receipt paths to HOS desk replying to J4029 ruling. Park for Chief re-review; do not merge or close J4029 yourself. No new film, recut, title change, schedule change, or replacement cohort.\n",
+      "ref": "J4029",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-12T18:25Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-12T18:25Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Complete the dated analytics receipts and correct the readout labels",
+      "kind": "review",
+      "plain": "Verify the evidence behind the science Shorts title experiment"
     }
   ],
   "focus": [
