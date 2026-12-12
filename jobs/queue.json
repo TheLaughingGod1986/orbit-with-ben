@@ -521625,9 +521625,14 @@
           "at": "2026-12-12T18:34Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-13T18:00:00Z"
+        },
+        {
+          "at": "2026-12-12T18:58Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-13T18:00:00Z"
         }
       ],
-      "remaining_action": "Await corrected weekly audit from J5620, then review its evidence and proposed opening-line test",
+      "remaining_action": "Await J5625 corrections and Chief review of the corrected audit",
       "kind": "review",
       "backlog": "owb-weekly-audit",
       "rerouted_from": {
@@ -521661,7 +521666,7 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "Chief ruling codex 12 Dec: FIX REQUIRED on PR1913 a8c6fc2afc. Verified growth totals accepted, audit not approved or merged. Learning51 remains proposed: no opening-line rule exception or production change. Correct six-of-nine APV count, obsolete J4746 hold, detector-only cuts, mixed-age cohort and unsupported sentence-boundary conclusions; shorten to one page. J5620 owns corrections and defined prospective test, due 13 Dec 18:00Z; return its corrected PR for Chief review before closing J5611. Independent J5621 owns bounded Related fix for QEoYKIVvKBA; J4746 remains done and J5608 retains its own review.",
+        "condition": "Chief review of J5620 at PR1913 e515712290 is FIX REQUIRED. J5625 owns final evidence consistency and opener eligibility corrections due 13 Dec 18:00Z. J5620 ruling publication goes through Claude Code privacy review. Keep J5611 held until corrected audit is independently reviewed and merged; no opener exception or production approval.",
         "check_at": "2026-12-13T18:00:00Z"
       }
     },
