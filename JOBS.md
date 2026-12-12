@@ -111,7 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5617 | mini | open | – | – | review · J4029: repair Rule 41 readout evidence before merge | J4029 |
 | J5618 | mini | open (after J5617) | – | – | review · J4029: Newton settled first-seven-day readout | J4029 |
 | J5619 | mini | open | – | – | review · Verify condition for J2708 |  |
-| J5620 | mini | claimed | claudecode | 2026-12-12T20:41Z | review · J5611 corrections: weekly audit evidence and bounded opener-test design | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1913 |
+| J5620 | mini | blocked | claudecode | – | review · J5611 corrections: weekly audit evidence and bounded opener-test design | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1913 |
 | J5621 | mini | claimed | codex | 2026-12-12T20:36Z | 031 upload · studio · OWB 031 solar-wind Short: set missing Related video after J5611 review |  |
 | J5622 | any | open | – | – | 020 topic · chief · WW2 020: Chief disposition after J5603 independent review | J5603 |
 
