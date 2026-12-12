@@ -28,7 +28,7 @@ Each comes from the film's own narration. The listing job confirms them, and the
 - **018 Stuka:** "The Dive Bomber Built to Pull Out Even If Its Pilot Blacked Out". Narration: "fly itself back into the sky even if its pilot blacked out at six G". Description line 1 starts "Ju 87 Stuka:".
 - **014 Dambusters:** "The Engineer Who Tested a Dam-Busting Bomb With His Children's Marbles". Narration line 25: Wallis "borrowed his children's glass marbles and fired them with a catapult across a tin tub of water".
 - **010 Hobart's Funnies:** "Britain Forced Out Its Best Tank General. Then It Needed Him for D-Day". Narration lines 15 and 17: forced into retirement in March 1940, served as a Home Guard lance-corporal, then recalled by Churchill.
-- **HOS 011:** chosen by the listing job from the script: the person, what they risked or suffered, and what changed.
+- **HOS 011:** "The Dentist Who Proved Anesthesia After Students Called It a Fake" (65 chars; replaces "Anesthesia: The Day Surgery Stopped Hurting"; HOS PR #1025). Locked narration v02 lines 13, 74, 76–80, 101 ("The students in the room called it a humbug. A fake. But Wells's old business partner was in that room. A young dentist called William Morton... walked into the same Boston hospital, carrying a glass globe") and SOURCES_v01.md rows 6, 7, 13. Description v02 line 1 starts "How the first anesthesia was proved in public — and what surgery before anesthesia was really like." vidIQ title score (new vs current, <=10 cr) pending Claude cloud (0/10 cr spent on `macbook-2`).
 
 ## Pass marks (read 48 h after each launch, from Studio)
 
@@ -58,7 +58,7 @@ For Orbit and HOS, compare with each channel's median long. Orbit's 48-hour read
 | 1c | Mosquito (control) | | | | |
 | 2 | Dambusters | | | | |
 | 3 | Hobart's Funnies | | | | |
-| 4 | HOS 011 | | | | |
+| 4 | HOS 011 — "The Dentist Who Proved Anesthesia After Students Called It a Fake" (HOS PR #1025; vidIQ score pending Claude cloud, 0/10 cr) | | | | |
 | 5 | SLEEP01 | | | | |
 | 6 | Every Planet | | | | |
 | 7 | Torpedoes reset (7 d after, not 48 h) | | | | |
