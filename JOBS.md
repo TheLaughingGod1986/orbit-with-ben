@@ -114,7 +114,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5667 | gemini | open (after J5661) | – | – | 011 picture · facts · HOS 011: Resolve scene references for bounded repairs | J5661 |
 | J5668 | mini | open (after J5667) | – | – | 011 picture · for claudecode · assembly · HOS 011: Correct the 38 scoped scene windows with cleared media | J5661 |
 | J5669 | mini | open (after J5668) | – | – | 011 picture · for codex · qa · HOS 011: Independently accept corrected windows and combined cues | J4643 |
-| J5670 | any | open | – | – | review · Verify condition for J5661 |  |
+| J5670 | mini | open | – | – | review · Verify condition for J5661 |  |
 
 Recently finished:
 
