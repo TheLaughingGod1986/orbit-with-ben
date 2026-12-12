@@ -515087,16 +515087,21 @@
           "at": "2026-12-12T18:06Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Saved End screen (23:16:19-23:36:19: Subscribe Field Order History + Higgins Boat FY9D-R2ORPo + Best for viewer) and Next Video card at 21:21:00 (-> Higgins Boat FY9D-R2ORPo)."
+        },
+        {
+          "at": "2026-12-12T18:07Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Post-reload Studio (18:06:59Z) and Data API (18:07:04Z) readbacks confirmed End screen (23:16:19-23:36:19), 21:21:00 Next card, Altered content=Yes, HD processed, and zero unintended edits."
         }
       ],
-      "remaining_action": "Hard-reload Studio and run Data API readback to verify persistence",
+      "remaining_action": "Write STUDIO_READBACK_v03.json, update status.json & UPLOADS.json, and open ww2 PR",
       "due": "2026-12-18T18:00:00Z",
       "kind": "studio",
       "plain": "Finishes the Hobart's Funnies upload in YouTube Studio: end screen, next-video card and the AI disclosure check",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-12T18:06Z",
+        "at": "2026-12-12T18:07Z",
         "by": "gemini",
         "plan": [
           "Check processing & Altered content",
@@ -515105,7 +515110,7 @@
           "Commit ww2 PR & status",
           "Queue pinned comment & report"
         ],
-        "note": "Saved End screen (23:16:19-23:36:19: Subscribe Field Order History + Higgins Boat FY9D-R2ORPo + Best for viewer) and Nex"
+        "note": "Post-reload Studio (18:06:59Z) and Data API (18:07:04Z) readbacks confirmed End screen (23:16:19-23:36:19), 21:21:00 Nex"
       },
       "taskKeys": [
         "WW2:010"
