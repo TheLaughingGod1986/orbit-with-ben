@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5633 | mini | blocked | codex | – | review · J5616 lock decision after corrections and Gemini facts | 7658550861 |
 | J5636 | mini | blocked | – | – | review · HOS Rule 41: re-read Newton's search window once its 7 days have settled (from 14 Dec) |  |
 | J5638 | mini | blocked | gemini | – | review · Verify condition for J2708 |  |
-| J5641 | any | open (after J5640) | – | – | chief · J5624: review corrected audit and resolve original hold |  |
+| J5641 | any | claimed | gemini | 2026-12-12T23:57Z | chief · J5624: review corrected audit and resolve original hold |  |
 | J5643 | mini | blocked | codex | – | 009 thumbs · studio · HOS 009: T052 read-only result check |  |
 | J5644 | mini | open | – | – | for codex · review · Packaging panel (codex): OWB weekly thumbnail audit 12 Dec 2026: three new Test & Compare B thumbnails (Jupiter -jmMROGoZCM, Andromeda ojk-dfOpAmw, black hole 3xrxdmaOwJI) versus their live A |  |
 | J5646 | mini | open | – | – | review · Packaging panel (cursor): OWB weekly thumbnail audit 12 Dec 2026: three new Test & Compare B thumbnails (Jupiter -jmMROGoZCM, Andromeda ojk-dfOpAmw, black hole 3xrxdmaOwJI) versus their live A |  |
