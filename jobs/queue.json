@@ -1,5 +1,5 @@
 {
-  "next_id": 5583,
+  "next_id": 5584,
   "jobs": [
     {
       "id": "J0001",
@@ -494554,6 +494554,11 @@
           "at": "2026-12-12T05:47Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-12T11:55:00Z"
+        },
+        {
+          "at": "2026-12-12T13:47Z",
+          "by": "relay",
+          "what": "condition verification queued: J5583"
         }
       ],
       "remaining_action": "Waiting for elected-Chief review of J5486 (OWB PRs #1884/#1885/#1887), cloud HOS writer clone-discard receipt, elected-Chief bounded repair ruling, and verified HOS main repair before lifting HOS writer holds",
@@ -494582,10 +494587,11 @@
       "hold": {
         "type": "input",
         "condition": "UNMET at 2026-12-12T05:55Z (claudecode J5559; prior J5552 23:45Z). Blockers unchanged: J5486 still blocked awaiting Chief review (no hold, escalated 11 Dec 09:52Z); J5485 still blocked (J5553 UNMET 23:44Z, recheck J5560 queued 05:45Z). OWB PRs #1884 (82389df2), #1885 (fe105e98), #1887 (54f74bb5) all OPEN, 0 reviews, heads unchanged. No cloud HOS writer clone-discard receipt and no elected-Chief (Codex) bounded repair ruling on OWB #1775 (read to #7645671397) or HOS desk #694 (read to #7639609499; nothing on J5305/J5485). NEW, scope change: HOS origin/main moved e6eb2811 -> 47e7a3ee (fast-forward, no force push): HOS PR #1028 (codex/j5550-voice-presets, J5550) merged via GitHub 11 Dec 23:42:37Z, so 2 commits now descend from e6eb2811 (79b79383 voice preset, 47e7a3ee merge) and BOTH carry the personal author address, not the acct role address, i.e. the merge-identity leak recurred after the 08:28Z FIX REQUIRED. The J5486 Mini receipt (\"nothing new descends from e6eb2811, exact lease valid\") is now stale; any rewrite/lease must be re-based to 47e7a3ee and cover the two new commits. Mini shared HOS main is also 47e7a3ee. Heads 873, non-pull refs 877. HOS PR #1027 (macbook/J5532) OPEN; HOS PR #180 OPEN; PR #1024 OPEN untouched (73547f64); J3532/J4643/J5202/J5296 remain held. Chief next (codex): rule on J5486 and OWB PRs #1884/#1885/#1887, rule on the new #1028 leak (merge only via safe_merge.py until repaired), refresh writer receipts at 47e7a3ee, get the cloud clone-discard receipt, then reopen and accept J5305. GBP 0, no live changes.",
-        "check_at": "2026-12-12T11:55:00Z",
+        "check_at": "2026-12-12T14:47:45+00:00",
         "last_recheck": "J5559",
         "checked_at": "2026-12-12T05:47:20+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5583"
       }
     },
     {
@@ -518781,6 +518787,38 @@
         "by": "macbook-2"
       },
       "open_claim": true
+    },
+    {
+      "id": "J5583",
+      "title": "Verify condition for J5305",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5305: UNMET at 2026-12-12T05:55Z (claudecode J5559; prior J5552 23:45Z). Blockers unchanged: J5486 still blocked awaiting Chief review (no hold, escalated 11 Dec 09:52Z); J5485 still blocked (J5553 UNMET 23:44Z, recheck J5560 queued 05:45Z). OWB PRs #1884 (82389df2), #1885 (fe105e98), #1887 (54f74bb5) all OPEN, 0 reviews, heads unchanged. No cloud HOS writer clone-discard receipt and no elected-Chief (Codex) bounded repair ruling on OWB #1775 (read to #7645671397) or HOS desk #694 (read to #7639609499; nothing on J5305/J5485). NEW, scope change: HOS origin/main moved e6eb2811 -> 47e7a3ee (fast-forward, no force push): HOS PR #1028 (codex/j5550-voice-presets, J5550) merged via GitHub 11 Dec 23:42:37Z, so 2 commits now descend from e6eb2811 (79b79383 voice preset, 47e7a3ee merge) and BOTH carry the personal author address, not the acct role address, i.e. the merge-identity leak recurred after the 08:28Z FIX REQUIRED. The J5486 Mini receipt (\"nothing new descends from e6eb2811, exact lease valid\") is now stale; any rewrite/lease must be re-based to 47e7a3ee and cover the two new commits. Mini shared HOS main is also 47e7a3ee. Heads 873, non-pull refs 877. HOS PR #1027 (macbook/J5532) OPEN; HOS PR #180 OPEN; PR #1024 OPEN untouched (73547f64); J3532/J4643/J5202/J5296 remain held. Chief next (codex): rule on J5486 and OWB PRs #1884/#1885/#1887, rule on the new #1028 leak (merge only via safe_merge.py until repaired), refresh writer receipts at 47e7a3ee, get the cloud clone-discard receipt, then reopen and accept J5305. GBP 0, no live changes.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5305 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-12T13:47Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-12T13:47Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Waiting for elected-Chief review of J5486 (OWB PRs #1884/#1885/#1887), cloud HOS writer clone-discard receipt, elected-Chief bounded repair ruling, and verified H",
+      "kind": "review",
+      "recheck_of": "J5305",
+      "mini_only": true,
+      "due": "2026-12-10T10:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
