@@ -526314,13 +526314,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-12T22:53Z",
-      "eta": "2026-12-13T00:53Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-12T22:53Z",
-      "result": "",
+      "result": "Condition NOT met: J5661 commit d4bb1e3ec04f not on HOS origin, no PR (checked 22:55Z); publish job J5671 still open. Hold kept on J5661 with recheck J5670, next check 2026-12-13T00:00Z. No reopen.",
       "history": [
         {
           "at": "2026-12-12T22:53Z",
@@ -526336,6 +526336,11 @@
           "at": "2026-12-12T22:53Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T22:54Z",
+          "by": "claudecode",
+          "what": "done: Condition NOT met: J5661 commit d4bb1e3ec04f not on HOS origin, no PR (checked 22:55Z); publish job J5671 still open. Hold kept on J5661 with recheck J5670, next check 2026-12-13T00:00Z. No reopen."
         }
       ],
       "remaining_action": "Verify readiness: Publish the completed scene repair scope through Claude Code privacy review",
