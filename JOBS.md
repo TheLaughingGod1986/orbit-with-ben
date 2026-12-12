@@ -105,11 +105,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5548 | mini | open (after J5547) | – | – | 028 upload · studio · OWB 028: correct night-sky Short description parent title after J5547 | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1896 |
 | J5561 | mini | open | – | – | studio · Field Order History channel totals read 2026-12-12 |  |
 | J5562 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
-| J5565 | mini | claimed | claudecode | 2026-12-12T11:05Z | review · Verify condition for J3611 |  |
 | J5566 | mini | claimed | gemini | 2026-12-12T11:01Z | review · Verify condition for J3739 |  |
 
 Recently finished:
 
+- J5565 done: Verify condition for J3611 (done)
 - J5564 done: Verify condition for J3610 (Condition not met. Live HOS channel:audit 12 Dec 09:1xZ: 87 videos, 0 errors, no 010 long; Shorts sMPlMuxK3YU and mpK3D6S7WLk still Private, no publishAt. HOS:010 is #2 in next_hos (not active), picture 12/65, air 4 Feb 2027. J3610 kept blocked; wait --recheck J5564 recorded, next check 2026-12-26T09:00Z.)
 - J5563 done: Verify condition for J5435 (J5435 condition still unmet at 08:36Z 12 Dec: HOS PR #1025 and OWB PR #1871 OPEN, unmerged, no new commits/comments; vidIQ title score not recorded; no thread reply. Hold recorded via wait --recheck J5563 (last_recheck J5563), next check 12 Dec 17:00Z. Needs Claude cloud vidIQ run + Chief merges before 14 Dec 18:00Z due. No live video changed.)
 - J5560 done: Verify condition for J5485 (Condition for J5485 UNMET at 2026-12-12T05:50Z; recorded wait on J5485 (--type input --recheck J5560, next check 2026-12-12T12:00:00Z). J5486 still blocked parked for Chief; OWB PRs #1884/#1885/#1887 still OPEN/unchanged/0 reviews; no new Codex Chief ruling on #1775 or HOS #694. NEW DRIFT: HOS PR #1028 merged onto e6eb2811 -> main=47e7a3ee with personal author address recurring on 79b79383 and 47e7a3ee; 4 live remote HOS branches now descend from e6eb2811 (main 47e7a3ee, codex/j5550-voice-presets 79b79383, codex/J3739-hos137-vo d6cd9c1e, macbook/J5532 b612b290). Report posted on #1775.)
@@ -119,4 +119,3 @@ Recently finished:
 - J5556 done: Verify condition for J5435 (done)
 - J5555 done: Verify condition for J4931 (J4931 condition unmet: J5301 and J5302 open/unclaimed, no PRs; J5301 waits --after J4944, still blocked pending the Chief close. Recheck recorded on J4931, next 2026-12-13T00:30Z.)
 - J5554 done: Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) (done)
-- J5553 done: Verify condition for J5485 (done)
