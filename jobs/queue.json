@@ -522433,9 +522433,14 @@
           "at": "2026-12-12T18:51Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J5621-wt codex/J5621-related"
+        },
+        {
+          "at": "2026-12-12T19:10Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-12T23:00:00Z"
         }
       ],
-      "remaining_action": "Publish the failure receipt, then recheck Studio and finish the Related link",
+      "remaining_action": "Await the fresh Studio link verification and Chief review from J5628",
       "due": "2026-12-12T23:00:00Z",
       "kind": "studio",
       "plain": "Connect the solar-wind Short to the magnetic-field film",
@@ -522455,9 +522460,9 @@
         "OWB:031"
       ],
       "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J5621-wt codex/J5621-related",
-        "check_at": "2026-12-13T00:51:36+00:00"
+        "type": "dependency",
+        "condition": "J5623 ruling: PR 1916 merged as 629cf23cb4; failure receipt accepted only. Await J5628 fresh Studio Related read-back and Chief acceptance before J5621 can close. No verified live fix yet; original 23:00 UTC deadline retained.",
+        "check_at": "2026-12-12T23:00:00Z"
       }
     },
     {
