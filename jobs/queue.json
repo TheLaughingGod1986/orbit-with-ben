@@ -519852,20 +519852,35 @@
           "at": "2026-12-12T16:24Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T16:24Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done: Claimed J5594 as gemini worker; pulling PR #477 and #478 artifacts"
         }
       ],
-      "remaining_action": "Correct the Bletchley script and source receipts",
+      "remaining_action": "Inspecting PR #477 and #478 files and creating a clean worktree on PR #477's branch",
       "for": "gemini",
       "kind": "script",
       "plain": "Corrects the remaining attribution and source receipts in the Bletchley Park script",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 6,
         "at": "2026-12-12T16:24Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect PR 477/478 & create worktree",
+          "Verify W8/W18/W20 retrievable receipts",
+          "Edit P06/P07/P10 & update v05b script/narration",
+          "Update SOURCES.md & V05B_CHANGES.md receipts",
+          "Recalculate timing/counts/hashes & verify gates",
+          "Push to PR 477 & report to thread"
+        ],
+        "note": "Claimed J5594 as gemini worker; pulling PR #477 and #478 artifacts"
+      },
+      "taskKeys": [
+        "WW2:020"
+      ]
     },
     {
       "id": "J5595",
