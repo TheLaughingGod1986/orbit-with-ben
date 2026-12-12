@@ -519868,16 +519868,21 @@
           "at": "2026-12-12T16:34Z",
           "by": "gemini",
           "what": "step 4 of 6 done: Generated NARRATION_v05b.txt, SCRIPT_v05b.md, and byte-identical SCRIPT.md (1,287 words, 8,088 raw / 8,051 collapsed chars)"
+        },
+        {
+          "at": "2026-12-12T16:35Z",
+          "by": "gemini",
+          "what": "step 5 of 6 done: Updated SOURCES.md, ARCHIVE_PROVENANCE.md, PACKAGING.md, status.json, and wrote V05B_CHANGES.md with exact SHA-256 hashes"
         }
       ],
-      "remaining_action": "Updating SOURCES.md, ARCHIVE_PROVENANCE.md, PACKAGING.md, status.json, and writing V05B_CHANGES.md",
+      "remaining_action": "Running mechanical parity, timing, immutability, hash, and repo gate checks on v05b",
       "for": "gemini",
       "kind": "script",
       "plain": "Corrects the remaining attribution and source receipts in the Bletchley Park script",
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 6,
-        "at": "2026-12-12T16:34Z",
+        "at": "2026-12-12T16:35Z",
         "by": "gemini",
         "plan": [
           "Inspect PR 477/478 & create worktree",
@@ -519887,7 +519892,7 @@
           "Recalculate timing/counts/hashes & verify gates",
           "Push to PR 477 & report to thread"
         ],
-        "note": "Generated NARRATION_v05b.txt, SCRIPT_v05b.md, and byte-identical SCRIPT.md (1,287 words, 8,088 raw / 8,051 collapsed cha"
+        "note": "Updated SOURCES.md, ARCHIVE_PROVENANCE.md, PACKAGING.md, status.json, and wrote V05B_CHANGES.md with exact SHA-256 hashe"
       },
       "taskKeys": [
         "WW2:020"
