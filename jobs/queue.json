@@ -1,5 +1,5 @@
 {
-  "next_id": 5569,
+  "next_id": 5570,
   "jobs": [
     {
       "id": "J0001",
@@ -517232,6 +517232,36 @@
           "Publish proof and handoff"
         ]
       }
+    },
+    {
+      "id": "J5569",
+      "title": "Repair J5567 identity and local-merge safeguards before approval",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Acting-Chief FIX ruling on J5567 / PR #1900, reviewed head 26fd2d753e23ba1694a79792d809fcbac02588fc. Keep J5567 held; this repair job has no dependency on the held parent. Amend the existing PR, do not merge it yourself unless separately elected and reviewed.\n\n1. Before local_merge and channel_pr_sweep push main, validate both author and committer of EVERY commit newly reachable from the candidate compared with the exact target main base, including topic-side commits (no --first-parent). A local bare-remote probe on the reviewed head allowed a topic commit with an unapproved fixture author while commit_problem correctly rejected that same commit. Add a regression proving main remains unchanged.\n2. Make the Python push scanner and installed shell hooks fail closed on failed git/object/range reads, including their fallback. A nonexistent outgoing object currently returns an empty bad list. Test missing objects and failed reads with nonzero hook exit, without printing addresses. Keep old-remote history outside the new outgoing range; no history rewrite.\n3. Restore records_merge's post-push GitHub readback: require the same reviewed head, base main, confirmed MERGED state and matching merge SHA before records-merged closes the publication job. API unavailability, moved head/base or unconfirmed merge must leave it held with a concrete retry. Test these cases. The J4509 closed-schema and Chief delegation restrictions remain unchanged.\n4. Finish pre-push built-commit checks for ai_spend, settle_spend_rows and relay heartbeat, including any retry/rebase path. The current diff checks only configured identity in these paths, despite the receipt saying the built commits are checked. Test that a disallowed built commit cannot be sent.\n5. Run sync_rules.py and its check: PR #1900 Rules check is red at run 48960176521 because .cursor/rules/orbit-studio.mdc is stale. Preserve the source Never rule. Get required checks green.\n6. Update RECEIPT to distinguish verified evidence from claims: remove the account username (receipt asked for counts only); inventory hook coverage including the documented hooksPath=/dev/null exception, and either protect that studio checkout or explicitly remove it from active publishing use. Keep addresses and private details out. The shared three checkout role configs and API proof 9c9109ef were independently verified by this review; the full 13-repo/257-worktree inventory was not independently repeated.\n\nRun focused guard, metadata transaction, relay merge, sweep, spend and rules/privacy checks. Record actual results. Return the revised PR and exact head to the elected Chief for review; no force push, history rewrite, YouTube change or spend.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-12T09:58Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-12T09:58Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Repair outgoing commit checks, merge confirmation and failing rules check",
+      "due": "2026-12-12T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Fixes gaps in the checks that keep personal details out of public code history"
     }
   ],
   "focus": [
