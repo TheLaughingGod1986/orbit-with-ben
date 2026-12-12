@@ -517147,23 +517147,29 @@
           "at": "2026-12-12T17:26Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-12T17:27Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Confirmed Field Order History Studio tab on CDP 9222 and strict importer schema"
         }
       ],
-      "remaining_action": "Inspecting configured Field Order History Studio browser and importer",
+      "remaining_action": "Checking locks and reading Field Order History Lifetime totals on CDP 9222",
       "due": "2026-12-12T06:40:57Z",
       "kind": "studio",
       "plain": "Read Field Order History’s subscribers and watch hours so the board stays current",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-12T17:26Z",
+        "at": "2026-12-12T17:27Z",
         "by": "gemini",
         "plan": [
           "Inspect CDP Studio config",
           "Read FOH Lifetime totals",
           "Import and commit analytics",
           "Post report and finish"
-        ]
+        ],
+        "note": "Confirmed Field Order History Studio tab on CDP 9222 and strict importer schema"
       }
     },
     {
