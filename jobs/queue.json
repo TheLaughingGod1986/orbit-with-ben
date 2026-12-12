@@ -516394,9 +516394,14 @@
           "at": "2026-12-12T01:01Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T01:01Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for Ben to confirm Mini Codex approval settings and supply fresh-session scoped acceptance evidence, then resolve draft PR490 (retain approval controls and f",
+      "remaining_action": "Inspect J2040 history and current Mini ~/.codex state",
       "kind": "review",
       "recheck_of": "J2040",
       "due": "2026-12-12T02:00:08+00:00",
@@ -516411,11 +516416,15 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-12T01:01Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J2040 history and Mini ~/.codex state",
+          "Check PR490 and docs/CODEX_ALLOWLIST.md",
+          "Scan studio threads and issues for operator confirmation",
+          "Update J2040 status and finish J5557"
+        ]
       }
     }
   ],
