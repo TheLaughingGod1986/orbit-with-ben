@@ -523410,19 +523410,27 @@
           "at": "2026-12-12T19:48Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T19:51Z",
+          "by": "macbook-2",
+          "what": "step 1 of 3 done"
         }
       ],
-      "remaining_action": "Add a REST fallback to _pr_meta with check-runs mapping, keep every trust rule, add tests, open a PR",
+      "remaining_action": "Inspect PR metadata and trust checks",
       "due": "2026-12-14T12:00:00Z",
       "kind": "assembly",
       "plain": "Fixes the merge tool so the cloud Chief can merge finished work again",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-12T19:48Z",
+        "at": "2026-12-12T19:51Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect trust checks",
+          "Add REST fallback and tests",
+          "Open PR and report"
+        ]
       }
     },
     {
