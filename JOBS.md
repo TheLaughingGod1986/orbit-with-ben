@@ -109,6 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5651 | macbook | blocked | macbook | – | assembly · MacBook: remove ~100 GB of broken temporary fetch files from the slot 1 Orbit clone (found by J5588) |  |
 | J5661 | any | open (after J4643) | – | – | 011 picture · chief · HOS 011: Scope generated-scene repairs from J4643 | J4643 |
 | J5662 | mini | open (after J4643) | – | – | 011 picture · chart · HOS 011: Repair graphics and credit conflicts from J4643 | J4643 |
+| J5663 | any | open (after J4643) | – | – | 011 script · chief · HOS 011: Resolve opening milestones from J4643 | J4643 |
 
 Recently finished:
 
