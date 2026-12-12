@@ -1,5 +1,5 @@
 {
-  "next_id": 5637,
+  "next_id": 5638,
   "jobs": [
     {
       "id": "J0001",
@@ -243074,6 +243074,11 @@
           "at": "2026-11-26T00:44Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-12T20:00:00Z"
+        },
+        {
+          "at": "2026-12-12T20:03Z",
+          "by": "relay",
+          "what": "condition verification queued: J5637"
         }
       ],
       "remaining_action": "Run hosted Preview build and auth/home smoke checks once J2708 provisions isolated Neon free_v3 Preview DB after 2026-12-12T18:13:01Z unpause",
@@ -243090,10 +243095,11 @@
       "hold": {
         "type": "dependency",
         "condition": "Waiting on J2708 (blocked until 2026-12-12T18:30:00Z): Vercel Hobby team team_UPErYpfb3ww71LYTIWUoKvcH still has active softBlock FAIR_USE_LIMITS_EXCEEDED (fluidCpuDuration) until 2026-12-12T18:13:01Z, and history-of-science-content-ops has 0 env vars (verified live via read-only Vercel API 2026-11-26T00:42Z). Local Next 16.4.6 validation and home-500 root cause are preserved on HOS main (PR #641, docs/validation/J2704). Production remains HELD.",
-        "check_at": "2026-12-12T20:00:00Z",
+        "check_at": "2026-12-12T21:03:49+00:00",
         "last_recheck": "J3469",
         "checked_at": "2026-11-26T00:44:03+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J5637"
       }
     },
     {
@@ -523560,6 +523566,38 @@
         "check_at": "2026-12-14T12:00:00Z",
         "release": "auto"
       }
+    },
+    {
+      "id": "J5637",
+      "title": "Verify condition for J2704",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J2704: Waiting on J2708 (blocked until 2026-12-12T18:30:00Z): Vercel Hobby team team_UPErYpfb3ww71LYTIWUoKvcH still has active softBlock FAIR_USE_LIMITS_EXCEEDED (fluidCpuDuration) until 2026-12-12T18:13:01Z, and history-of-science-content-ops has 0 env vars (verified live via read-only Vercel API 2026-11-26T00:42Z). Local Next 16.4.6 validation and home-500 root cause are preserved on HOS main (PR #641, docs/validation/J2704). Production remains HELD.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J2704 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-12T20:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-12T20:03Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Run hosted Preview build and auth/home smoke checks once J2708 provisions isolated Neon free_v3 Preview DB after 2026-12-12T18:13:01Z unpause",
+      "kind": "review",
+      "recheck_of": "J2704",
+      "mini_only": true,
+      "due": "2026-12-12T21:03:49+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
