@@ -512126,20 +512126,31 @@
           "at": "2026-12-12T21:28Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T21:28Z",
+          "by": "codex",
+          "what": "step 5 of 5 done: J5654 ruling accepts completed delivery and verified old-link cleanup; newer J5551 link preserved."
         }
       ],
-      "remaining_action": "Confirm nonce in #219 pairs (or 24h cutoff 2026-12-12T15:05Z), delete iCloud file and private link, and record cleanup",
+      "remaining_action": "Record completion of the verified old phone-link cleanup",
       "due": "2026-12-11T17:00:00Z",
       "kind": "studio",
       "plain": "Puts a fresh one-time link in Ben's iCloud Drive so his phone can approve videos on the board again",
       "urgent": 4,
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 5,
+        "of": 5,
         "at": "2026-12-12T21:28Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Mint fresh one-time link and verify host",
+          "Write iCloud Drive HTML file (0600, unshared)",
+          "Verify file permissions and iCloud sharing",
+          "Post plain instruction on studio thread",
+          "Verify use and close cleanup"
+        ],
+        "note": "J5654 ruling accepts completed delivery and verified old-link cleanup; newer J5551 link preserved."
       }
     },
     {
