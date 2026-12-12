@@ -517199,6 +517199,11 @@
           "at": "2026-12-12T10:39Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-12T18:00:00Z"
+        },
+        {
+          "at": "2026-12-12T10:55Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Await the two remaining identity safeguards and fresh Chief approval of the revised pull request",
@@ -517224,7 +517229,8 @@
         "type": "dependency",
         "condition": "Chief FIX bb3649eccd: J5569 must repair masked shell batch-object failure and pending-merge deletion when a successful push loses acknowledgement and main advances, then obtain fresh elected-Chief approval of PR1900. No merge approved.",
         "check_at": "2026-12-12T18:00:00Z"
-      }
+      },
+      "escalated_at": "2026-12-12T10:55Z"
     },
     {
       "id": "J5568",
