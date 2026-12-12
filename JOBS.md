@@ -107,10 +107,26 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5603 | mini | open (after J5601) | – | – | 020 topic · for gemini · review · WW2 020: independent audience verdict and crop review | J5601 |
 | J5607 | mini | claimed | codex | 2026-12-12T18:15Z | for codex · assembly · Publish J5587 via Claude Code after privacy review (ffba580315) |  |
 | J5608 | mini | blocked | gemini | – | studio · First-day check at 6 h: "What If the Solar Wind Blew Earth's Atmosphere Into Space?" (QEoYKIVvKBA) |  |
-| J5609 | mini | claimed | gemini | 2026-12-12T17:59Z | studio · First-day check at 6 h: "Who Proved Lightning Is Electricity?" (WFg4FpyoEkE) |  |
 
 Recently finished:
 
+- J5609 done: First-day check at 6 h: "Who Proved Lightning Is Electricity?" (WFg4FpyoEkE) ("Who Proved Lightning Is Electricity?" (WFg4FpyoEkE) · History of Science · Short · went live Sat 12 Dec 11:30 London
+At 6 h: views 220 · Studio rank 2 of 10 · shown in feed about 778 (from 210 feed views) · stayed to watch 27.0% · average viewed 396.7%
+Usual for this channel: stayed to watch 29.6%, average viewed 72.8%
+
+Verdict: AHEAD
+  - 220 views at 6 h; the last 10 checked at the same age had 27 (median).
+  - 220 views at 6 h; Studio says the usual for us at this age is 70.
+  - Studio ranks it 2 of 10 against our latest videos at the same age.
+
+What is different about this one
+  - It is a second upload of the same video (it replaced Q06JznmpgyE).
+
+Do now
+  - Nothing to fix.
+
+Carry forward
+  - A strong start is a lesson too: note what is different about this one.)
 - J5606 done: Publish J5562 via Claude Code after privacy review (b1602491e8) (Chief APPROVE: full six-file privacy review and all 182 Studio-to-tracker records checked; HTML embed exact, diff clean. Owner PR 1910 targets main, unchanged b1602491e8, mergeable clean, no CI checks registered. Merged and verified 58e58048e0. Follow-up J5562: refresh board and verify tracker; original held until this ruling, not complete.)
 - J5605 done: Publish J5601 via Claude Code after privacy review (708abae31f) (Chief review APPROVED records integration only. Read complete 3-file diff; validated 86 unique candidate rows and 5-7 qualifying sample; privacy clean. PR 483 expected head 708abae31fdd37ae04676507a210eff15d70d046 passed check and merged locally under role identity as ff64270cd624ceb597c0aa0edca732fcde91f8af; GitHub confirms MERGED. FIX retained: no script/package lock, art clearance, VO or production advance. Concrete follow-up J5603 remains pinned to Gemini after J5601; complete parent decision to release that dependency. No external wait or Ben decision required.)
 - J5604 done: Verify condition for J5601 (J5601 publish condition PART MET: codex/j5601-package-review 708abae is ww2 PR #483 (open, mergeable, check SUCCESS, privacy scan clean). Recorded wait --type input --recheck J5604; UNMET: Chief merge of #483, then Chief reopen+done J5601.)
@@ -120,4 +136,3 @@ Recently finished:
 - J5599 done: Preserve Cursor dispatcher when installing the studio identity guard (Chief KEEP: PR 1907 exact head ed03320c96 accepted and merged c7918e211c; 50 tests passed. Ruling PR 1908 records evidence and publication. J5587 reopened for Gemini Mini-only independent installer verification and actual relay-slot 0/1 proof supplement to PR 1905, due 13 Dec 12:00 UTC, then Chief review. No rollout PASS, spend or live deployment.)
 - J5598 done: Publish J5593 via Claude Code after privacy review (9ab58a75cd) (Chief review: approved and merged ww2 PR #479 into main at 5146addba09a91f5917e88971a1092d8d165faef (head 9ab58a75cdea8dc1c2d1508f68a9242d48189c32). Whole diff privacy-clean; check SUCCESS; safe local role-identity merge verified GitHub MERGED. Existing FIX ruling retained. Follow-up: close J5593 publication hold to release J5594 -> J5595 -> J5596. PRs #477/#478 remain open; no script lock, VO or spend authorised.)
 - J5597 done: Verify condition for J5593 (J5593 condition MET: ww2 PR #479 (codex/j5593-bletchley-ruling, 9ab58a7) open, mergeable, CI SUCCESS. Recheck recorded on J5593. Chief: merge PR #479, then jobs.py done J5593.)
-- J5596 done: WW2 020: decide v05b and Bletchley PRs after narrow recheck (Accepted bounded v05b corrections; ww2 PRs 477/478/480 merged at exact green heads with whole-diff privacy review and role-identity merges. Ruling/status PR 481 merged, main aead1af. Recomputed parity/counts/timings. Script/package unlocked; J5600 thumbnails then J5601 fresh evidence and lock decision. No VO, spend or live action.)
