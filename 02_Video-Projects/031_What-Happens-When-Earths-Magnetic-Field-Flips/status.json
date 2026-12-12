@@ -60,7 +60,7 @@
       "short1_v02_sha256": "6cce94c4499aff1c9994b433629fbb379acfd264e637d6236e36c2ea96ea13d0"
     },
     "upload": {
-      "state": "doing",
+      "state": "review",
       "ref": "f4907f9b1d",
       "package_manifest": "11_Upload-Package/PACKAGE_MANIFEST.json",
       "short1_manifest": "10_Shorts/testA_opening_flip/07_Upload-Package/PACKAGE_MANIFEST.json",
@@ -69,14 +69,6 @@
       "note": "Release upload packages built & dry-run verified PASS (J2401: gate:episode PASS, Long v02 + Active Shorts 1 & 2 v02 youtube:package --dry-run PASS); Private YouTube upload (J2402: Wed 2 Dec 18:00 London long + Sat 5 / Sat 12 Dec 11:30 London Shorts) held on Ben's UAT watch (J2395.1-J2395.3, due 2026-12-01T18:00Z)"
     }
   },
-  "claims": [
-    {
-      "stage": "upload",
-      "by": "gemini",
-      "at": "2026-12-12T19:22Z",
-      "eta": "2026-12-12T21:21Z",
-      "note": "J5628 OWB 031: verify and finish solar-wind Related link after J5623"
-    }
-  ],
-  "next": "Long G5uMANXHtNU observed public since 2026-12-02T18:00:08Z; Short 1 v02 (5qw8oW5Pwpc, supersedes C8lPx5N2DwM) observed public since 2026-12-04T11:30:33Z via scheduled publish (no agent privacy change). J4746 complete: description link to G5uMANXHtNU verified (1,876 chars, SHA-256 d927001fa1a3..., 4 Dec PR #1712) and Studio Related video G5uMANXHtNU saved and hard-reload verified (8 Dec 14:58:48Z, relatedStatus=set). Short 2 (QEoYKIVvKBA) stays scheduled Sat 12 Dec 11:30Z. J5621: Short 2 observed Public, Related None at 2026-12-12T18:45:28.477263+00:00. Related save not verified (first reload reverted, later CDP timeout); retry after fresh Studio read. Live description preserved in DESCRIPTION_LIVE_J5621.txt; no privacy or schedule change."
+  "claims": [],
+  "next": "Long G5uMANXHtNU observed public since 2026-12-02T18:00:08Z (live title: What Happens When Earth's Magnetic Field Flips? (183 Times So Far)); Short 1 v02 (5qw8oW5Pwpc, supersedes C8lPx5N2DwM) observed public since 2026-12-04T11:30:33Z via scheduled publish (no agent privacy change). J4746 complete: description link to G5uMANXHtNU verified (1,876 chars, SHA-256 d927001fa1a3..., 4 Dec PR #1712) and Studio Related video G5uMANXHtNU saved and hard-reload verified (8 Dec 14:58:48Z, relatedStatus=set). Short 2 (QEoYKIVvKBA) observed Public (scheduled 12 Dec 11:30Z); J5628 (gemini) verified Related None at 2026-12-12T19:37:54Z, set Related video to G5uMANXHtNU (metadata_update 200 UPDATE_SUCCESS at 19:38:01Z), and hard-reload verified persistence in UI and get_creator_videos targetExternalVideoId at 19:38:09Z (jobs/reviews/J5628/RECEIPT.json). Live title, description (raw SHA-256 deee1898...901a; DESCRIPTION_LIVE_J5621.txt adds 1 trailing LF), privacy and schedule preserved unchanged; parked for Chief acceptance and J5621 closure."
 }
