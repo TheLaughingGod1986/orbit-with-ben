@@ -517284,13 +517284,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-12T10:01Z",
-      "eta": "2026-12-12T12:01Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T09:58Z",
-      "result": "",
+      "result": "parked for Chief: review PR #1900 at exact head ad59755ce2c99459a689f8c81bcd7a3b4f83e76e (items 1-6 done, required check green run 48961653183); J5567 stays held",
       "history": [
         {
           "at": "2026-12-12T09:58Z",
@@ -517321,6 +517321,11 @@
           "at": "2026-12-12T10:10Z",
           "by": "claudecode",
           "what": "step 6 of 7 done: pushed ad59755c to PR #1900: items 1-6 done; 23+47+130+19 focused tests OK, sync_rules --check OK; fail-closed hook installed in all 20 studio clones (7 had none, j5491-records protected)"
+        },
+        {
+          "at": "2026-12-12T10:12Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: review PR #1900 at exact head ad59755ce2c99459a689f8c81bcd7a3b4f83e76e (items 1-6 done, required check green run 48961653183); J5567 stays held"
         }
       ],
       "remaining_action": "Waiting for PR #1900 checks on ad59755c, then hand back to Chief",
