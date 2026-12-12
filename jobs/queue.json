@@ -1,5 +1,5 @@
 {
-  "next_id": 5599,
+  "next_id": 5600,
   "jobs": [
     {
       "id": "J0001",
@@ -520025,6 +520025,36 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J5599",
+      "title": "Preserve Cursor dispatcher when installing the studio identity guard",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "J5587 Chief review follow-up: repair install_git_identity.py handling of Cursor-managed hook dispatchers. Gemini independently found and worked around the defect; Chief confirmed the installer renames pre-push to pre-push.before-studio-role while Cursor dispatches on basename($0), breaking its original-hook lookup and pre-push stdin handling.\n\nDetect the managed dispatcher and install/chains the studio guard at the verified original hooks target while leaving the dispatcher intact. Handle relative paths and refuse missing, recursive or ambiguous targets without modifying them. Preserve ordinary hook chaining and existing HOS hooks. Add meaningful regression tests proving the dispatcher and original hook receive identical stdin and argv, disallowed identity blocks the push, installation is idempotent, and malformed configurations fail safely. Do not print addresses, private paths or secrets in tracked evidence.\n\nUse an isolated worktree, open a small code PR, run the identity/installer tests and privacy checks, and park for elected Chief review before deployment. No blanket installer rerun on live Cursor-managed clones until the fix is accepted. Existing manually guarded deployment stays in place. This task does not grant J5587 rollout PASS. No spend, history rewrite, force push or YouTube action. Due 13 December 2026 12:00 UTC.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-12T16:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-12T16:05Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Repair dispatcher handling and prove safe hook chaining with regression tests",
+      "due": "2026-12-13T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Fixes the identity guard installer so it keeps existing editor hooks working"
     }
   ],
   "focus": [

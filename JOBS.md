@@ -109,6 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5595 | mini | open (after J5594) | – | – | 020 script · for claudecode · review · WW2 020: narrow non-writer v05b recheck | J5593 bounded ruling; J5594 correction |
 | J5596 | any | open (after J5595) | – | – | 020 script · chief · WW2 020: decide v05b and Bletchley PRs after narrow recheck | J5593 ruling; J5594 and J5595 |
 | J5598 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5593 via Claude Code after privacy review (9ab58a75cd) |  |
+| J5599 | mini | open | – | – | assembly · Preserve Cursor dispatcher when installing the studio identity guard |  |
 
 Recently finished:
 
