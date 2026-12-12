@@ -115,6 +115,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5631 | mini | open | – | – | script · J5616 corrections: Solar Orbiter dated Short script and truthful picture plan | 7658550861 |
 | J5632 | gemini | open (after J5631) | – | – | facts · J5616 Gemini check: revised Venus flyby claims and source receipts | 7658550861 |
 | J5633 | mini | open (after J5632) | – | – | review · J5616 lock decision after corrections and Gemini facts | 7658550861 |
+| J5634 | mini | open | – | – | for claudecode · assembly · Publish J5616 via Claude Code after privacy review (f41f2be8fe) |  |
 
 Recently finished:
 
