@@ -522535,13 +522535,13 @@
       "stage": "topic",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-12T19:18Z",
-      "eta": "2026-12-12T21:18Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-12T18:39Z",
-      "result": "",
+      "result": "NO-GO: WW2 020 returned to backlog; independent review, formal ruling/status and scorecard merged. No art approval or production; all snapshots and downstream gates preserved.",
       "history": [
         {
           "at": "2026-12-12T18:39Z",
@@ -522572,6 +522572,11 @@
           "at": "2026-12-12T19:25Z",
           "by": "codex",
           "what": "step 3 of 3 done: WW2 PRs 486/487 and OWB 1919 merged. CI and privacy checks passed; script files unchanged; scorecard audience other / fail."
+        },
+        {
+          "at": "2026-12-12T19:25Z",
+          "by": "codex",
+          "what": "done: NO-GO: WW2 020 returned to backlog; independent review, formal ruling/status and scorecard merged. No art approval or production; all snapshots and downstream gates preserved."
         }
       ],
       "remaining_action": "Completed: Bletchley Park returned to backlog",
@@ -522591,7 +522596,8 @@
       },
       "taskKeys": [
         "WW2:020"
-      ]
+      ],
+      "done_ref": "ww2 PR 487; OWB PR 1919; independent ww2 PR 486"
     },
     {
       "id": "J5623",
