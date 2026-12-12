@@ -519620,20 +519620,32 @@
           "at": "2026-12-12T15:41Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T15:41Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Verify WW2 020 v05 changed-line claims/quotes and reader/picture plan on PR #477 (non-writer check for Chief)",
+      "remaining_action": "Verify PR #477 hashes and parity",
       "for": "claudecode",
       "kind": "review",
       "plain": "Check changed lines, new museum receipts, reader clarity, and recomputed picture plan on WW2 020 v05 (PR #477) for the Chief",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-12T15:41Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify hashes, immutability, parity, counts",
+          "Check claims and quotes vs sources",
+          "Reader + timed picture plan",
+          "Packaging gates, report PR, queue Chief job"
+        ]
+      },
+      "taskKeys": [
+        "WW2:020"
+      ]
     }
   ],
   "focus": [
