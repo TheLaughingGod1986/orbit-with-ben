@@ -519917,9 +519917,14 @@
           "at": "2026-12-12T15:56Z",
           "by": "claudecode",
           "what": "step 1 of 2 done: MET: codex/j5593-bletchley-ruling pushed at 9ab58a7; ww2 PR #479 open, mergeable, CI check SUCCESS; J5598 parked for Chief merge"
+        },
+        {
+          "at": "2026-12-12T15:57Z",
+          "by": "claudecode",
+          "what": "step 2 of 2 done: wait --recheck J5597 recorded on J5593 (last_recheck set), condition MET with Chief commands"
         }
       ],
-      "remaining_action": "Record the recheck on J5593 and report to the Chief",
+      "remaining_action": "None: Chief merges PR #479 and closes J5593",
       "kind": "review",
       "recheck_of": "J5593",
       "due": "2026-12-12T16:54:08+00:00",
@@ -519933,15 +519938,15 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 2,
-        "at": "2026-12-12T15:56Z",
+        "at": "2026-12-12T15:57Z",
         "by": "claudecode",
         "plan": [
           "Verify publish condition",
           "Record recheck and report"
         ],
-        "note": "MET: codex/j5593-bletchley-ruling pushed at 9ab58a7; ww2 PR #479 open, mergeable, CI check SUCCESS; J5598 parked for Chi"
+        "note": "wait --recheck J5597 recorded on J5593 (last_recheck set), condition MET with Chief commands"
       },
       "taskKeys": [
         "WW2:020"
