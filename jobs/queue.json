@@ -519487,23 +519487,29 @@
           "at": "2026-12-12T15:14Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-12T15:15Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: J5587 live and held for this publish; bf536c78d9 not on origin, no PR. Diff = 1 file jobs/reviews/J5587/HOST_ROUTING_REVIEW.md (+42): privacy review clean"
         }
       ],
-      "remaining_action": "Checking J5587 and whether bf536c78d9 is already on origin",
+      "remaining_action": "Push branch, open PR, park for Chief",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "owb@bf536c78d9",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-12T15:14Z",
+        "at": "2026-12-12T15:15Z",
         "by": "claudecode",
         "plan": [
           "Check J5587 state and existing PR",
           "Privacy review of the diff",
           "Push branch, open PR, park for Chief"
-        ]
+        ],
+        "note": "J5587 live and held for this publish; bf536c78d9 not on origin, no PR. Diff = 1 file jobs/reviews/J5587/HOST_ROUTING_REV"
       }
     }
   ],
