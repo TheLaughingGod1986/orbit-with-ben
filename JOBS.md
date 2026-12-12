@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5618 | mini | blocked | gemini | – | review · J4029: Newton settled first-seven-day readout | J4029 |
 | J5620 | mini | blocked | codex | – | review · J5611 corrections: weekly audit evidence and bounded opener-test design | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1913 |
 | J5624 | mini | blocked | gemini | – | review · Weekly HOS audit: our YouTube numbers + competitors -> next-video improvements |  |
-| J5626 | mini | open | – | – | review · Verify condition for J5202 |  |
+| J5626 | mini | claimed | gemini | 2026-12-12T22:32Z | review · Verify condition for J5202 |  |
 | J5630 | mini | claimed | claudecode | 2026-12-12T23:21Z | thumb · Weekly OWB thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest |  |
 | J5633 | mini | blocked | claudecode | – | review · J5616 lock decision after corrections and Gemini facts | 7658550861 |
 | J5634 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5616 via Claude Code after privacy review (f41f2be8fe) |  |
