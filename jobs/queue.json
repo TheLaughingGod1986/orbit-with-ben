@@ -516166,15 +516166,20 @@
           "at": "2026-12-12T18:26Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Line-1 edit saved directly in Studio CDP 9223 (metadata_update HTTP 200 at 2026-12-12T18:26:46Z, saveDisabledAfter=true, tabs 5->5, no reauth)"
+        },
+        {
+          "at": "2026-12-12T18:27Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Reload and Data API v3 readback verified: after desc 1,337 chars / 1,352 bytes (SHA 84b53cf6...), -8/-8 delta, tail byte-identical (SHA 1f0bfc0f...), Related F-jImX5h7ws and all protected fields unchanged across Studio DOM, Creator API, and Data API v3"
         }
       ],
-      "remaining_action": "Hard-reload Studio CDP 9223 and read Data API v3 to verify exact after description, unchanged tail hash, and protected fields",
+      "remaining_action": "Release 028 upload claim, build sanitized receipts and versioned listing records in clean worktree, verify and open PR",
       "kind": "studio",
       "plain": "Correct the linked film name in the Gliese night-sky Short description",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-12T18:26Z",
+        "at": "2026-12-12T18:27Z",
         "by": "gemini",
         "plan": [
           "Claim 028 and verify preconditions",
@@ -516183,7 +516188,7 @@
           "Commit sanitized records and open PR",
           "Report on thread and park for Chief"
         ],
-        "note": "Line-1 edit saved directly in Studio CDP 9223 (metadata_update HTTP 200 at 2026-12-12T18:26:46Z, saveDisabledAfter=true,"
+        "note": "Reload and Data API v3 readback verified: after desc 1,337 chars / 1,352 bytes (SHA 84b53cf6...), -8/-8 delta, tail byte"
       },
       "taskKeys": [
         "OWB:028"
