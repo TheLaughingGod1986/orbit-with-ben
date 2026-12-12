@@ -516969,9 +516969,14 @@
           "at": "2026-12-12T09:01Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T09:02Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Audio review of flagged sentences and new Short deliveries within 16–19 seconds",
+      "remaining_action": "Check rules, J3739 history, PR #1029 evidence, and test actual audio_input capability",
       "kind": "review",
       "recheck_of": "J3739",
       "mini_only": true,
@@ -516982,12 +516987,19 @@
       "due_kind": "condition-verification",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-12T09:01Z",
+        "of": 4,
+        "at": "2026-12-12T09:02Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check rules, J3739 history & audio capability",
+          "Locate & audit HOS:137 VO takes & vo_check flags",
+          "Update J3739 wait/reopen state & commit any evidence",
+          "Post report and finish J5566"
+        ]
+      },
+      "taskKeys": [
+        "HOS:137"
+      ]
     }
   ],
   "focus": [
