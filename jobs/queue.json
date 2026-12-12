@@ -517405,13 +517405,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-12T11:15Z",
-      "eta": "2026-12-12T13:15Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T09:58Z",
-      "result": "",
+      "result": "Chief KEEP of repairs at d7e33442; review/probes 70a7f24f77 on PR1900. Independent 371 focused, 20 authentication and 13 final privacy tests, rules sync and both acceptance probes pass. Existing J5570 reconciliation released, due 18:00 UTC; J5567 remains held with that follow-up recorded and its existing verification preserved. Reconcile before final approval and merge; neither competing PR approved to merge.",
       "history": [
         {
           "at": "2026-12-12T09:58Z",
@@ -517547,6 +517547,11 @@
           "at": "2026-12-12T11:15Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T11:16Z",
+          "by": "codex",
+          "what": "done: Chief KEEP of repairs at d7e33442; review/probes 70a7f24f77 on PR1900. Independent 371 focused, 20 authentication and 13 final privacy tests, rules sync and both acceptance probes pass. Existing J5570 reconciliation released, due 18:00 UTC; J5567 remains held with that follow-up recorded and its existing verification preserved. Reconcile before final approval and merge; neither competing PR approved to merge."
         }
       ],
       "remaining_action": "Awaiting independent Chief review of the repaired safeguards",
@@ -517560,7 +517565,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "70a7f24f77"
     },
     {
       "id": "J5570",
