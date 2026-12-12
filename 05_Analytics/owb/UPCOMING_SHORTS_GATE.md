@@ -1,10 +1,9 @@
 # Upcoming Shorts: gate check
 
-Written by `gate_upcoming.py` at 2026-12-11 06:41 London for Shorts scheduled in the next 14 days. Don't edit by hand.
+Written by `gate_upcoming.py` at 2026-12-12 06:41 London for Shorts scheduled in the next 14 days. Don't edit by hand.
 
 | Airs (London) | Short | In library | Gate |
 |---|---|---|---|
-| 2026-12-11 11:30 | [What Did New Horizons Discover Inside Pluto's Frozen Heart?](https://youtu.be/HuPpNmB61HE) `HuPpNmB61HE` | yes | PASS |
 | 2026-12-12 11:30 | [What If the Solar Wind Blew Earth's Atmosphere Into Space?](https://youtu.be/QEoYKIVvKBA) `QEoYKIVvKBA` | yes | PASS |
 | 2026-12-14 11:30 | [Why Did Betelgeuse Suddenly Lose Two-Thirds of Its Light?](https://youtu.be/rXKIOUoZSGg) `rXKIOUoZSGg` | yes | PASS |
 | 2026-12-16 11:30 | [What Happens When Gliese 710 Passes Through the Oort Cloud?](https://youtu.be/f17XCtUmN-g) `f17XCtUmN-g` | yes | PASS |
@@ -12,4 +11,5 @@ Written by `gate_upcoming.py` at 2026-12-11 06:41 London for Shorts scheduled in
 | 2026-12-19 11:30 | [Is a Star Really Coming Towards Us?](https://youtu.be/v6euXX2omz4) `v6euXX2omz4` | yes | PASS |
 | 2026-12-21 11:30 | [Is Titan Just a Dry Desert?](https://youtu.be/yDwDH-MV2wc) `yDwDH-MV2wc` | yes | PASS |
 | 2026-12-23 11:30 | [Is Betelgeuse Really About to Explode?](https://youtu.be/emKN9xjDswI) `emKN9xjDswI` | yes | PASS |
+| 2026-12-25 11:30 | [Why Is Flying on Titan 28 Times Easier Than on Earth?](https://youtu.be/fZRMJoSjkhs) `fZRMJoSjkhs` | yes | PASS |
 
