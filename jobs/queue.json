@@ -1,5 +1,5 @@
 {
-  "next_id": 5577,
+  "next_id": 5578,
   "jobs": [
     {
       "id": "J0001",
@@ -518075,6 +518075,37 @@
       "taskKeys": [
         "WW2:019"
       ]
+    },
+    {
+      "id": "J5577",
+      "title": "WW2 P-38: independently verify caption remux and obtain final edit ruling",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "J5576 Chief ruling: WW2 PR 473 (79929fd813) merged at f9e7a724d634098f87a92ed6c68ce05f9d9eacf9. J5457 independent review is accepted as a completed FIX review; it grants no film PASS. Parent J5443 stays held.\n\nIndependently verify J5574 caption-only v01d repair, WW2 PR 472 head 132ceedf1bf296e966ed33a37c176efd032f0bef. Producer claudecode must not review its own repair; codex is the non-producer reviewer. Read FOH studio/RULES.md and merged jobs/reviews/J5457/REVIEW.md. Pin actual PR head and NAS master 07_Edit/J5574-cut-v01d/p38_cut_captions_v01d.mp4, expected SHA256 53c46ce5a911f3ebbee956d92f65e46a9c35df85ac5c393f4e25cf4aed67b38f.\n\nFreshly hash the NAS master, extract embedded subtitles, verify exactly the five cue-text corrections (109,123,270,303,305), unchanged cue timing and every other cue. Compare all video/audio packet payload hashes and timestamps against v01c cdc252673884f777c14358ebe04eeae9db2499582dc9b369c7d7dc70e1833c2f. Confirm full decode, frame count, stream start/duration and manifest. Carry forward J5457 picture findings only if video is byte-identical; do not repeat full picture QA without a changed input. Record honest perception limits; measurements are not listening or motion perception.\n\nWrite exact head/hash and KEEP or bounded FIX. Obtain elected-Chief final edit ruling and PR472 records merge under role identity after checks pass. Only after recorded acceptance may J5443 resume verified internal watch delivery by 23 Dec. Ben must approve before upload. No spend, new render, upload, scheduling or live change. If verification fails, preserve J5443 hold and queue bounded repair with exact evidence.\n",
+      "ref": "J5576",
+      "film": "019",
+      "stage": "edit",
+      "after": "J5574",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-12T11:22Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-12T11:22Z",
+          "by": "codex",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "Verify the corrected P-38 file and record the final edit decision",
+      "due": "2026-12-23T12:00:00Z",
+      "for": "codex",
+      "kind": "review",
+      "plain": "Checks the corrected P-38 captions before the film goes to Ben"
     }
   ],
   "focus": [
