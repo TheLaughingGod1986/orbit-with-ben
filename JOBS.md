@@ -111,6 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5637 | mini | open | – | – | review · Verify condition for J2704 |  |
 | J5638 | mini | open | – | – | review · Verify condition for J2708 |  |
 | J5640 | mini | open | – | – | review · J5624: correct audit evidence and prospective test design |  |
+| J5641 | any | open (after J5640) | – | – | chief · J5624: review corrected audit and resolve original hold |  |
 
 Recently finished:
 
