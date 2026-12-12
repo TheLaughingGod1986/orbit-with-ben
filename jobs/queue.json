@@ -519158,7 +519158,7 @@
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-12T14:48Z",
-      "result": "parked for Chief: J5587 is the Mac mini host rollout check, but it was claimed by macbook-2 on the MacBook because mini_only is unset and macbook_portable() returned True (needs=mini, kind=review, for=gemini, and no MINI_HARD/MINI_SOFT match). Releasing without pinning would let the MacBook re-claim it in a loop; the MacBook already has its own separate rollout job J5588. Please pin J5587 to the Mini (mini_only=true, or re-queue with --mini-only) and reopen for Mini gemini (gemini-argon). No work done on the Mini; nothing changed.",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/codex-j5587-mini-pin codex/j5587-mini-pin",
       "history": [
         {
           "at": "2026-12-12T14:48Z",
@@ -519204,6 +519204,16 @@
           "at": "2026-12-12T15:12Z",
           "by": "codex",
           "what": "Chief ruling bf536c78d9: wrong-host objection upheld; mini_only=true. Gemini-only independence and 13 Dec 12:00 UTC deadline retained. No rollout PASS. Keep held for publication, then reopen for Gemini; no MacBook execution."
+        },
+        {
+          "at": "2026-12-12T15:12Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/codex-j5587-mini-pin codex/j5587-mini-pin"
+        },
+        {
+          "at": "2026-12-12T15:12Z",
+          "by": "codex",
+          "what": "Chief review publication hold replaces wrong-host hold; worker assignment and progress unchanged. Automatic approval review rejected branch push; no retry. After privacy-reviewed publication, elected Chief checks ruling and reopens for Gemini only."
         }
       ],
       "remaining_action": "Publish the Chief routing ruling, then reopen for Gemini to independently check the Mini identity rollout.",
