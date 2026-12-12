@@ -519284,9 +519284,14 @@
           "at": "2026-12-12T15:55Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Refreshed all 15 non-primary OWB main clones onto PR #1902 scripts and upgraded identity config + J5568 hooks across all 26 studio clones (0 errors); primary OWB Cursor dispatcher preserved and wired to J5568 guard; HOS J3532/J5486/LFS hook preserved and chained"
+        },
+        {
+          "at": "2026-12-12T15:56Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Post-rollout inventory complete: 316/316 checkouts (26 clones, 290 worktrees) on exact role identity and PR #1902 studio_git_identity.py hash 4fd1495899ee4e0b; 16/16 OWB clones on all 4 PR #1902 scripts; 0 anomalies; slot2 proof commit from retained slot2 clone"
         }
       ],
-      "remaining_action": "Run fresh post-rollout inventory of all checkouts, hooks, and code hashes",
+      "remaining_action": "Verify per-slot GitHub API commit identity readback and 3 main checkout checks",
       "due": "2026-12-13T12:00:00Z",
       "kind": "review",
       "plain": "Checks every copy of the studio code on the Mac mini now saves work under the anonymous studio identity",
@@ -519302,9 +519307,9 @@
       "model": "gemini-argon",
       "mini_only": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-12T15:55Z",
+        "at": "2026-12-12T15:56Z",
         "by": "gemini",
         "plan": [
           "Refresh retained clones & run installer",
@@ -519313,7 +519318,7 @@
           "Check 3 main checkouts",
           "Write ROLLOUT.md, open PR & report"
         ],
-        "note": "Refreshed all 15 non-primary OWB main clones onto PR #1902 scripts and upgraded identity config + J5568 hooks across all"
+        "note": "Post-rollout inventory complete: 316/316 checkouts (26 clones, 290 worktrees) on exact role identity and PR #1902 studio"
       }
     },
     {
