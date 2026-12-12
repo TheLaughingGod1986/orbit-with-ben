@@ -110,6 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5661 | any | open (after J4643) | – | – | 011 picture · chief · HOS 011: Scope generated-scene repairs from J4643 | J4643 |
 | J5662 | mini | open (after J4643) | – | – | 011 picture · chart · HOS 011: Repair graphics and credit conflicts from J4643 | J4643 |
 | J5663 | any | open (after J4643) | – | – | 011 script · chief · HOS 011: Resolve opening milestones from J4643 | J4643 |
+| J5664 | mini | open | – | – | for claudecode · assembly · Publish J4643 via Claude Code after privacy review (a6a3cb178a) |  |
 
 Recently finished:
 
