@@ -522892,9 +522892,14 @@
           "at": "2026-12-12T20:18Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T20:18Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Review HOS performance and identify improvements",
+      "remaining_action": "Gather launch_check report, YouTube Analytics (28d/7d), studio_ctr.json, and prior HOS audit",
       "kind": "review",
       "backlog": "hos-weekly-audit",
       "rerouted_from": {
@@ -522907,11 +522912,16 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-12T20:18Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Gather first-day checks & YouTube Analytics",
+          "Fetch competitor last-30d metadata",
+          "Update Shorts lab & LEARNINGS.md",
+          "Write HOS weekly audit & commit PR/worktree",
+          "Post desk #180 summary & park for Chief"
+        ]
       }
     },
     {
