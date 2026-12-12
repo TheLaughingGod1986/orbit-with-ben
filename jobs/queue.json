@@ -526398,9 +526398,14 @@
           "at": "2026-12-12T23:37Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T23:37Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Resolve the historical and scientific references for the surgery scene repairs",
+      "remaining_action": "Building the facts packet for Gemini (26 rows)",
       "due": "2026-12-13T12:00:00Z",
       "kind": "facts",
       "plain": "Check the people, medical equipment and vapour in the surgery scenes",
@@ -526409,9 +526414,15 @@
         "of": 3,
         "at": "2026-12-12T23:37Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Build facts packet and run Gemini agy",
+          "Check Gemini output is complete",
+          "Commit FACTS_REFERENCE_DECISIONS.json PR and park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5668",
