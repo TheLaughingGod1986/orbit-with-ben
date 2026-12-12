@@ -462295,9 +462295,14 @@
           "at": "2026-12-12T00:24Z",
           "by": "relay",
           "what": "condition verification queued: J5555"
+        },
+        {
+          "at": "2026-12-12T00:26Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-13T00:30:00Z"
         }
       ],
-      "remaining_action": "Await the corrected replacement Pluto Short and independent approval; both current candidates remain FIX",
+      "remaining_action": "Wait for the two Charon Short repairs, their review and a Short pass",
       "kind": "assembly",
       "backlog": "owb-short-from-locked",
       "progress": {
@@ -462318,12 +462323,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "J4944 FIX published (PR #1844 merged 10 Dec 09:47Z). Still unmet (J5438, 11 Dec 00:27Z): J5301 loop-validator repair and J5302 replacement Short repair both open and unclaimed, no PRs; then independent review and explicit Short PASS. Short 4 FIX and worker 4/4 history unchanged.",
-        "check_at": "2026-12-12T01:24:20+00:00",
-        "last_recheck": "J5438",
-        "checked_at": "2026-12-11T00:24:06+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5555"
+        "condition": "Unmet (J5555, 12 Dec 00:30Z): J5301 loop-validator repair and J5302 replacement Short repair still open and unclaimed, no PRs. J5301 is gated --after J4944, which is still blocked awaiting the Chief close (review FIX recorded, PR #1844 merged). Then independent review and explicit Short PASS. Short 4 FIX and worker 4/4 history unchanged.",
+        "check_at": "2026-12-13T00:30:00Z",
+        "last_recheck": "J5555",
+        "checked_at": "2026-12-12T00:26:27+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-06T03:04Z"
     },
