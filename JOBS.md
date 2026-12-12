@@ -110,6 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5569 | mini | blocked | codex | – | assembly · Repair J5567 identity and local-merge safeguards before approval |  |
 | J5570 | macbook | open (after J5569) | – | – | assembly · Reconcile J5568 identity guards and verify rollout in both MacBook slots |  |
 | J5574 | mini | open | – | – | 019 edit · for claudecode · assembly · WW2 019 P-38: correct five caption strings and verify remux | J5443 |
+| J5575 | mini | open | – | – | review · Verify condition for J5457 |  |
 
 Recently finished:
 
