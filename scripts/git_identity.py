@@ -9,7 +9,7 @@ for cloud Claude. Nothing here prints or stores the address it refuses.
     refuse_reason(repo)          # before a commit: None, or why the configured identity is refused
     commit_problem(repo, sha)    # before a push: None, or why that commit's author/committer is refused
 
-The pre-push hook (`python3 scripts/git_identity.py pre-push`, stdin = git's ref lines) refuses pushed commits whose
+The pre-push hook (`python3 scripts/git_identity.py pre-push <remote> <url>`, stdin = git's ref lines) refuses pushed commits whose
 author or committer email is on a personal mail domain.
 """
 import os, pathlib, re, subprocess, sys
@@ -91,11 +91,36 @@ def range_problems(repo, base, tip):
     return None
 
 
-def personal_in_push(repo, lines):
+def destination_tips(repo, dest):
+    """Commit ids of every ref the push destination reports right now (`git ls-remote <dest>`), kept only when this
+    clone has the commit (branches and tags). These are the only exclusions a new-branch push may use (J5569): local remote-tracking refs
+    can be stale or name another remote. No destination, or a failed read, raises ReadFailed (fail closed)."""
+    if not dest:
+        raise ReadFailed("the push destination is unknown, so its history could not be verified")
+    r = subprocess.run(["git", "-C", str(repo), "ls-remote", "--heads", "--tags", "--", dest], capture_output=True,
+                       text=True, stdin=subprocess.DEVNULL)
+    if r.returncode:
+        raise ReadFailed("the push destination's refs could not be read")
+    shas = sorted({row.split("\t", 1)[0].strip() for row in r.stdout.splitlines()}
+                  - {""})
+    shas = [x for x in shas if re.fullmatch(r"[0-9a-f]{40}", x)]
+    if not shas:
+        return []
+    b = subprocess.run(["git", "-C", str(repo), "cat-file", "--batch-check=%(objectname) %(objecttype)"],
+                       input="\n".join(shas) + "\n", capture_output=True, text=True)
+    if b.returncode:
+        raise ReadFailed("the push destination's refs could not be checked")
+    return [row.split()[0] for row in b.stdout.splitlines() if row.endswith(" commit")]
+
+
+def personal_in_push(repo, lines, dest=None):
     """Commits about to be pushed (pre-push stdin lines) whose author or committer is on a personal mail domain.
-    Raises ReadFailed when an outgoing object, the range or its fallback cannot be read (fail closed). A remote tip
-    this clone lacks falls back to "not on any remote", so old-remote history stays outside the outgoing range."""
-    bad = []
+    `dest` is the push destination (the hook's URL argument). Only history verified to be at that destination is
+    skipped: the destination tip git reports for an update, or for a new branch the refs `git ls-remote <dest>` reports
+    (J5569). Raises ReadFailed when an outgoing object, the destination tip, the destination's refs or the range cannot
+    be read (fail closed); a destination tip this clone lacks is refused too (fetch first). Unchanged destination
+    history, including old-remote history, stays outside the outgoing range."""
+    bad, tips = [], None
     for line in lines:
         if not line.strip():
             continue
@@ -107,10 +132,14 @@ def personal_in_push(repo, lines):
             continue                                  # a branch deletion sends no commits
         if not _is_commit(repo, local):
             raise ReadFailed("an outgoing commit could not be read")
-        if remote != ZERO and _is_commit(repo, remote):
+        if remote != ZERO:
+            if not _is_commit(repo, remote):
+                raise ReadFailed("the destination tip is not in this clone (fetch first)")
             rng = [f"{remote}..{local}"]
         else:
-            rng = [local, "--not", "--remotes"]
+            if tips is None:
+                tips = destination_tips(repo, dest)
+            rng = [local, "--not", *tips] if tips else [local]
         r = _git(repo, "log", "--format=%H %ae %ce", *rng)
         if r.returncode:
             raise ReadFailed("the outgoing commits could not be read")
@@ -128,7 +157,8 @@ def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
     if argv[:1] == ["pre-push"]:
         try:
-            bad = personal_in_push(".", sys.stdin.read().splitlines())
+            dest = argv[2] if len(argv) > 2 else (argv[1] if len(argv) > 1 else None)   # git passes <name> <url>
+            bad = personal_in_push(".", sys.stdin.read().splitlines(), dest)
         except ReadFailed as e:
             print(f"\nJ5567 identity guard: refusing to push: {e} (fail closed).\n", file=sys.stderr)
             return 1

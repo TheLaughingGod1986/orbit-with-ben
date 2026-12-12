@@ -41,12 +41,13 @@ What changed, then which statements are **verified** (re-run in this revision, r
    refuses.
 2. **Fail closed.** `personal_in_push` raises on a malformed pre-push line, a missing outgoing object, or a failed
    range or fallback read; the Python `pre-push` entry exits 1. The canonical shell hook is now in the repo
-   (`scripts/git_identity_pre_push.sh`) with the same rules. A remote tip this clone lacks still falls back to
-   "not on any remote", so old-remote history stays outside the outgoing range. No history rewrite.
+   (`scripts/git_identity_pre_push.sh`) with the same rules. ~~A remote tip this clone lacks still falls back to
+   "not on any remote"~~ (that fallback was unsafe; replaced in round 2 below). No history rewrite.
 3. **GitHub readback.** `records_merge` now calls `merge_readback` after the local push: same reviewed head, base
    `main`, state `MERGED`, and GitHub's merge commit equal to the pushed one, read up to 6 times 5 s apart. API
    unavailable, moved head or base, or no confirmed merge leaves the job parked and prints the retry command
    (`chief_relay.py records-merge --agent <a> --job <id>`, which re-reads and closes only on a confirmed merge).
+   (Round 2 below makes the pushed merge durable across retries.)
    J4509 closed schema and the Chief delegation gate are unchanged.
 4. **Built commits.** `ai_spend.py --git` checks the commits `HEAD:main` would send (origin/main..HEAD) before every
    push attempt, including after its `pull --rebase` retry. `studio.settle_spend_rows` checks the built commit
@@ -85,3 +86,51 @@ What changed, then which statements are **verified** (re-run in this revision, r
 - The J5567 count of 13 repos / 257 checkouts and worktrees with repo-local role config, and "0 left on another
   address". This revision counted clones and hooks (above), not per-worktree config.
 - No `GIT_AUTHOR_*`/`GIT_COMMITTER_*` overrides in the shell profile or LaunchAgents.
+
+## J5569 round 2 (claudecode, 12 Dec 2026): Chief FIX on ad59755c (review `152b73f28d`)
+
+### Changes
+
+1. **Destination-verified exclusions.** The Python scanner (`personal_in_push(repo, lines, dest)`, hook entry
+   `git_identity.py pre-push <name> <url>`) and the shell hook skip only history verified at the push destination:
+   for an update, the destination tip git itself reports (must be in this clone, else refused: "fetch first"); for a
+   new branch, the branch and tag tips `git ls-remote <url>` reports at push time that this clone has. Local
+   remote-tracking refs are never trusted, so another remote or a stale tracking ref cannot hide a commit. No
+   destination argument, a failed `ls-remote`, an unknown destination tip, or a failed range read refuses (exit 1,
+   "fail closed", no address printed). Unchanged destination history (including old remote history already at the
+   destination) is still outside the range. Hook time on the shared OWB and HOS checkouts for a new-branch line:
+   about 0.4 s.
+2. **Durable merge attempt.** `records_merge` saves a pending attempt keyed by job/repository/PR (reviewed head,
+   exact main base, merge commit) through `local_merge(before_push=...)` before the push; the push does not happen
+   if the save fails. Every later run validates GitHub against that attempt (same head, base `main`, `MERGED`, same
+   merge SHA) and never merges again. API unavailable, moved head or base, not yet merged, or a different merge SHA
+   keeps it held: the attempt records the condition and `retry_at` (15 min), the dispatcher does not wake the
+   delegate before then, and the retry command is printed. `records_proof` (inside `jobs.py records-merged`) also
+   refuses a merge SHA or head that differs from a pending attempt. A push verified not to have landed (destination
+   main readable and not at our merge) drops the attempt; an ambiguous failure keeps it held. A PR already merged
+   with no local attempt is still closed through the existing proof. The attempt is cleared only after the job
+   closes. J4509 closed schema and Chief delegation are unchanged.
+
+### Verified in this round
+
+- `test_git_identity` 27 OK (4 new: another remote and a stale destination tracking ref cannot hide an unsafe author
+  or committer, for a new branch and an unknown tip; unknown tip, no destination and unreadable destination refs
+  refuse in all three scanners; legitimate destination history is not rescanned for an update or a new branch,
+  while an empty destination does scan it; an installed hook blocks a real `git push` of a new branch whose unsafe
+  commit sits under another remote's ref, and lets a clean one through). One earlier assertion (unknown tip passes)
+  is now the opposite, as the review required.
+- `test_relay_handoffs` 50 OK (3 new: run 1 pushes B, readback unconfirmed, attempt saved with head/base/B, condition
+  and retry time, dispatch held; restart run 2 sees MERGED at C and does not close or merge again, and a direct
+  `records-merged` naming C is refused by the real proof; moved head, base not main and API unavailable stay held;
+  run 3 at B closes through the real gate and proof and clears the attempt. Independent merge with no attempt
+  still closes. A verified non-landed push drops the attempt).
+- `test_chief_relay` 130, `test_metadata_git` 19, `test_channel_pr_sweep` 5, `test_ai_spend` 22,
+  `test_ai_spend_writer` 5, `test_studio` 25, `test_email_ratchet` 8, `test_no_private_network` 5, `test_jobs` 74:
+  all OK. `sync_rules.py --check`: rules OK.
+- **Hook redeploy.** The 20 studio clones from the round-1 inventory: 21 hook files held the round-1 canonical body
+  (`j5491-records` has two: its own hooks dir and the `/dev/null` replacement dir) and all 21 now hold the round-2
+  body, re-read by sha256 afterwards (21 current). HOS's chained `pre-push.before-j5567` is untouched; the shared OWB
+  checkout reaches the hook through its Cursor dispatcher, which passes git's arguments through. Backups kept outside
+  the repo. The hook was run against the real destinations of the shared OWB and HOS checkouts with a new-branch
+  line (exit 0) without pushing anything.
+- The push of this revision itself went through the new hook (shared OWB hooks).

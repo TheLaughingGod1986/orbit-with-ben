@@ -211,8 +211,12 @@ class J5569(Fixture):
         self.assertTrue(out.get("pushed"), out)
         self.assertEqual(git(self.remote, "rev-parse", "main^2"), head)
 
-    def _hook(self, stdin, runner):
-        return subprocess.run(runner, cwd=self.work, input=stdin, capture_output=True, text=True)
+    def _hook(self, stdin, runner, dest=None):
+        dest = [] if dest == "" else ["origin", str(dest or self.remote)]
+        return subprocess.run(runner + dest, cwd=self.work, input=stdin, capture_output=True, text=True)
+
+    def _runners(self):
+        return (["sh", str(git_identity.HOOK)], [sys.executable, str(pathlib.Path(git_identity.__file__)), "pre-push"])
 
     def test_push_scanner_and_hooks_fail_closed(self):
         base = git(self.work, "rev-parse", "HEAD")
@@ -247,14 +251,91 @@ class J5569(Fixture):
         good = commit_as(self.work, "g1")
         for runner in (["sh", str(git_identity.HOOK)], [sys.executable, str(pathlib.Path(git_identity.__file__)), "pre-push"]):
             self.assertEqual(self._hook(f"refs/heads/main {good} refs/heads/main {base}\n", runner).returncode, 0, runner)
-            # deletion and an old remote tip this clone lacks (old history stays outside the range)
+            # a deletion sends no commits
             self.assertEqual(self._hook(f"(delete) {'0' * 40} refs/heads/x {base}\n", runner).returncode, 0, runner)
-            self.assertEqual(self._hook(f"refs/heads/main {good} refs/heads/main {'c' * 40}\n", runner).returncode, 0)
         bad = commit_as(self.work, "p1", PERSONAL)
         for runner in (["sh", str(git_identity.HOOK)], [sys.executable, str(pathlib.Path(git_identity.__file__)), "pre-push"]):
             r = self._hook(f"refs/heads/main {bad} refs/heads/main {base}\n", runner)
             self.assertEqual(r.returncode, 1, runner)
             self.assertNotIn("@", r.stderr)
+
+    # J5569 Chief FIX (152b73f28d): only history verified at the push destination is skipped.
+    def _both_refuse(self, stdin, dest=None, lines_dest="__remote__", msg=""):
+        d = str(self.remote) if lines_dest == "__remote__" else lines_dest
+        try:
+            got = git_identity.personal_in_push(self.work, stdin.splitlines(), d)
+            self.assertNotEqual(got, [], msg)
+        except git_identity.ReadFailed:
+            pass
+        for runner in self._runners():
+            r = self._hook(stdin, runner, dest)
+            self.assertEqual(r.returncode, 1, (msg, runner[-1], r.stderr))
+            self.assertNotIn("@", r.stderr, msg)
+
+    def test_other_remote_cannot_hide_unsafe_author_or_committer(self):
+        git(self.work, "checkout", "-qb", "topic")
+        for who in ("author", "committer"):
+            unsafe = commit_as(self.work, f"o-{who}", **({"email": PERSONAL} if who == "author" else {"committer": PERSONAL}))
+            git(self.work, "update-ref", "refs/remotes/other/topic", unsafe)     # another remote "has" it locally
+            git(self.work, "update-ref", f"refs/remotes/origin/{who}", unsafe)   # a stale tracking ref of the destination too
+            new_branch = f"refs/heads/topic {unsafe} refs/heads/topic {'0' * 40}\n"
+            self.assertIn(unsafe, git_identity.personal_in_push(self.work, new_branch.splitlines(), str(self.remote)))
+            self._both_refuse(new_branch, msg=f"new branch, {who}")
+            self._both_refuse(f"refs/heads/topic {unsafe} refs/heads/topic {'c' * 40}\n", msg=f"unknown tip, {who}")
+
+    def test_unknown_destination_tip_and_failed_reads_refuse(self):
+        good = commit_as(self.work, "u1")
+        unknown_tip = f"refs/heads/main {good} refs/heads/main {'c' * 40}\n"
+        with self.assertRaises(git_identity.ReadFailed):
+            git_identity.personal_in_push(self.work, unknown_tip.splitlines(), str(self.remote))
+        self._both_refuse(unknown_tip, msg="destination tip this clone lacks")
+        new_branch = f"refs/heads/n {good} refs/heads/n {'0' * 40}\n"
+        gone = str(pathlib.Path(self.tmp.name) / "no-such-remote.git")
+        for dest, why in (("", "no destination given"), (gone, "destination refs unreadable")):
+            with self.assertRaises(git_identity.ReadFailed, msg=why):
+                git_identity.personal_in_push(self.work, new_branch.splitlines(), dest or None)
+            for runner in self._runners():
+                r = self._hook(new_branch, runner, dest)
+                self.assertEqual(r.returncode, 1, (why, runner[-1]))
+                self.assertIn("fail closed", r.stderr, why)
+                self.assertNotIn("@", r.stderr)
+
+    def test_legitimate_old_destination_history_is_not_rescanned(self):
+        old = commit_as(self.work, "legacy", PERSONAL)          # already at the destination before the guard
+        git(self.work, "push", "-q", "origin", "main")          # fixture has no hook installed
+        git(self.work, "update-ref", "-d", "refs/remotes/origin/main")  # no local tracking ref needed
+        good = commit_as(self.work, "new1")
+        for stdin in (f"refs/heads/main {good} refs/heads/main {old}\n",        # update: tip git reports
+                      f"refs/heads/feat {good} refs/heads/feat {'0' * 40}\n"):  # new branch: ls-remote tips
+            self.assertEqual(git_identity.personal_in_push(self.work, stdin.splitlines(), str(self.remote)), [], stdin)
+            for runner in self._runners():
+                r = self._hook(stdin, runner)
+                self.assertEqual(r.returncode, 0, (stdin, runner[-1], r.stderr))
+        # the same history is NOT skipped when the destination does not have it (an empty repo)
+        empty = pathlib.Path(self.tmp.name) / "empty.git"
+        subprocess.run(["git", "init", "--bare", "-q", str(empty)], check=True)
+        stdin = f"refs/heads/main {good} refs/heads/main {'0' * 40}\n"
+        self.assertEqual(git_identity.personal_in_push(self.work, stdin.splitlines(), str(empty)), [old])
+        for runner in self._runners():
+            self.assertEqual(self._hook(stdin, runner, empty).returncode, 1, runner[-1])
+
+    def test_installed_hook_blocks_real_push_to_new_branch(self):
+        hook = self.work / ".git" / "hooks" / "pre-push"
+        hook.write_text(git_identity.HOOK.read_text())
+        hook.chmod(0o755)
+        git(self.work, "checkout", "-qb", "leak")
+        unsafe = commit_as(self.work, "leak1", committer=PERSONAL)
+        git(self.work, "update-ref", "refs/remotes/other/leak", unsafe)
+        r = subprocess.run(["git", "-C", str(self.work), "push", "origin", "leak"], capture_output=True, text=True)
+        self.assertNotEqual(r.returncode, 0)
+        self.assertNotIn(PERSONAL, r.stderr)
+        self.assertEqual(subprocess.run(["git", "-C", str(self.remote), "rev-parse", "-q", "--verify", "leak"],
+                                        capture_output=True, text=True).stdout, "")
+        git(self.work, "checkout", "-q", "main")
+        git(self.work, "checkout", "-qb", "ok")
+        commit_as(self.work, "ok1")
+        r = subprocess.run(["git", "-C", str(self.work), "push", "-q", "origin", "ok"], capture_output=True, text=True)
+        self.assertEqual(r.returncode, 0, r.stderr)
 
     def test_heartbeat_refuses_disallowed_built_commit(self):
         import chief_relay
