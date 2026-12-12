@@ -519300,7 +519300,7 @@
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-12T14:48Z",
-      "result": "parked for Chief: J5587 post-J5599 supplement complete on PR #1905 (head d03cd4ef0c4e661abdf9198788d338198501a17e, MERGEABLE, privacy 13/13 OK). Refreshed 15 retained OWB clones onto PR #1907 install_git_identity.py (16/16 match f1b4630ae69b0676); 50/50 identity/installer/privacy tests PASS; 2x live idempotent installer + functional probes PASS 6/6 (primary OWB Cursor dispatcher & HOS chained J3532/J5486/LFS hook preserved byte-for-byte); 3/3 main checkouts ok. GitHub-API-verified actual relay slot 1 post-installer proof 77ace39aef79c57651da6ea189aaf18fce44d009 (gemini J5587) and concurrent actual relay slot 0 post-installer proof 70f6d7a5a81a567160d1ab3977548bfbe67ca670 (codex J5596), plus post-PR-#1907 slot 0 proofs e491d80cadf5011a749e72954b6dc86293bd98ac (gemini J5594) and fa38e5ab84ce39c77423df6bb4713faaf9bbd4e7 (claudecode J5595); retained slot2 (462b10d1) and isolated (3a87ea09) proofs reused. Needs elected Chief review, local role-identity merge of PR #1905, and rollout PASS/closure ruling; J5567/J5568/MacBook remain untouched.",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/codex-j5587-final-review codex/j5587-final-review",
       "history": [
         {
           "at": "2026-12-12T14:48Z",
@@ -519446,9 +519446,24 @@
           "at": "2026-12-12T16:51Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: J5587 post-J5599 supplement complete on PR #1905 (head d03cd4ef0c4e661abdf9198788d338198501a17e, MERGEABLE, privacy 13/13 OK). Refreshed 15 retained OWB clones onto PR #1907 install_git_identity.py (16/16 match f1b4630ae69b0676); 50/50 identity/installer/privacy tests PASS; 2x live idempotent installer + functional probes PASS 6/6 (primary OWB Cursor dispatcher & HOS chained J3532/J5486/LFS hook preserved byte-for-byte); 3/3 main checkouts ok. GitHub-API-verified actual relay slot 1 post-installer proof 77ace39aef79c57651da6ea189aaf18fce44d009 (gemini J5587) and concurrent actual relay slot 0 post-installer proof 70f6d7a5a81a567160d1ab3977548bfbe67ca670 (codex J5596), plus post-PR-#1907 slot 0 proofs e491d80cadf5011a749e72954b6dc86293bd98ac (gemini J5594) and fa38e5ab84ce39c77423df6bb4713faaf9bbd4e7 (claudecode J5595); retained slot2 (462b10d1) and isolated (3a87ea09) proofs reused. Needs elected Chief review, local role-identity merge of PR #1905, and rollout PASS/closure ruling; J5567/J5568/MacBook remain untouched."
+        },
+        {
+          "at": "2026-12-12T17:21Z",
+          "by": "codex",
+          "what": "Chief rollout PASS: reviewed PR 1905 d03cd4ef0c, 316-row inventory, distinct actual slot 0/1 proofs with exact-role GitHub identities, repaired installer and 50 passing local tests. Exact-head Rules run 49002908517 succeeded. Final ruling on codex/j5587-final-review. No J5567/J5568/MacBook closure."
+        },
+        {
+          "at": "2026-12-12T17:21Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/codex-j5587-final-review codex/j5587-final-review"
+        },
+        {
+          "at": "2026-12-12T17:21Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-12T18:30:00Z"
         }
       ],
-      "remaining_action": "Parked for elected Chief review of supplemented PR #1905",
+      "remaining_action": "Publish the accepted Mini rollout ruling, then Chief merges the evidence and ruling and closes this job.",
       "due": "2026-12-13T12:00:00Z",
       "kind": "review",
       "plain": "Checks every copy of the studio code on the Mac mini now saves work under the anonymous studio identity",
@@ -519476,6 +519491,11 @@
           "Write ROLLOUT.md & report"
         ],
         "note": "Supplemented PR #1905 (head d03cd4ef0c4e661abdf9198788d338198501a17e, MERGEABLE, GitHub API exact role identity, 13/13 p"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "Claude Code privacy-publishes the completed J5587 ruling; elected Chief verifies it and merges PR 1905 plus ruling PR under role identity, with unchanged reviewed heads and green checks. Close original only after GitHub confirms both on main.",
+        "check_at": "2026-12-12T18:30:00Z"
       }
     },
     {
