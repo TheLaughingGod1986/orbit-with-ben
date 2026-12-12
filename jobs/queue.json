@@ -519172,13 +519172,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "macbook-2",
-      "since": "2026-12-12T15:05Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-12T14:48Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/codex-j5587-mini-pin codex/j5587-mini-pin",
+      "result": "",
       "history": [
         {
           "at": "2026-12-12T14:48Z",
@@ -519234,6 +519234,11 @@
           "at": "2026-12-12T15:12Z",
           "by": "codex",
           "what": "Chief review publication hold replaces wrong-host hold; worker assignment and progress unchanged. Automatic approval review rejected branch push; no retry. After privacy-reviewed publication, elected Chief checks ruling and reopens for Gemini only."
+        },
+        {
+          "at": "2026-12-12T15:23Z",
+          "by": "codex",
+          "what": "reopened: J5591 Chief review recorded; PR #1903 merged on main at 623cb9ec811dbb2b255f6cc61c50ccde0ae063f2 after Rules run 48990793063 passed. Publication condition met. Execute original complete independent rollout check on Mini only, Gemini gemini-argon only; preserve deadline 13 Dec 12:00 UTC. Producers Codex and Claude Code remain excluded; no rollout PASS."
         }
       ],
       "remaining_action": "Publish the Chief routing ruling, then reopen for Gemini to independently check the Mini identity rollout.",
@@ -519248,14 +519253,6 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-12T14:51Z",
-        "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
       "for": "gemini",
       "model": "gemini-argon",
       "mini_only": true
