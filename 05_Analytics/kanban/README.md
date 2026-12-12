@@ -14,7 +14,7 @@ Channel and Longs/Shorts filters sit above the models and live work panel. One c
 
 Approve / Request changes still post `[Ben] OK/changes …` via `/api/checks` (OWB desk issue **#954**, HOS **#694**).
 
-**One tap, no code (25 Oct 2026, Ben: "Just need to approve no need for code"):** the page never asks for a code. Ben's
+**One tap, no code (25 Oct 2026, Ben: "Just need to approve no need for code"):** approving never asks for a code. The one exception is linking another browser or the Home Screen app, once (below). Ben's
 phone is recognised by an HttpOnly cookie `studio_ben` (400 days, renewed on every board load; `board_site/benauth.js`).
 It's set once by a one-time "link this phone" link from `python3 scripts/board_pair_link.py` on the Mini (written to
 `~/.config/studio-kanban/ben_pair_link`, 0600, never printed; works once, expires in 7 days; send it only in Ben's private
