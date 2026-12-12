@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5526 | mini | blocked | – | – | 064 upload · studio · OWB 064 Every Planet: post and pin its comment once it is Public (Wed 16 Dec 18:00Z) |  |
 | J5548 | mini | blocked | gemini | – | 028 upload · studio · OWB 028: correct night-sky Short description parent title after J5547 | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1896 |
 | J5577 | mini | blocked | codex | – | 019 edit · for codex · review · WW2 P-38: independently verify caption remux and obtain final edit ruling | J5576 |
-| J5608 | mini | blocked | gemini | – | studio · First-day check at 6 h: "What If the Solar Wind Blew Earth's Atmosphere Into Space?" (QEoYKIVvKBA) |  |
+| J5608 | mini | open | – | – | studio · First-day check at 6 h: "What If the Solar Wind Blew Earth's Atmosphere Into Space?" (QEoYKIVvKBA) |  |
 | J5610 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5611 | mini | blocked | claudecode | – | review · Weekly OWB audit: our YouTube numbers + competitors -> next-video improvements |  |
 | J5613 | mini | blocked | gemini | – | studio · First-day check at 48 h: "Experiments That Changed the World (Blood, Germs and Atoms)" (uAomPaOBrM8) |  |
