@@ -1,0 +1,981 @@
+{
+  "job": "J5649",
+  "checker": "Gemini",
+  "checked_at_utc": "2026-12-12T21:44:07Z",
+  "draft_path": "in/02_Video-Projects/_dated_shorts/2026-12-24_solar-orbiter-venus-flyby_v03.md",
+  "draft_pr_commit": "PR #1917, branch macbook/J5616, commit ada0c1d3b5",
+  "draft_sha256": "524ab91f56c8468cac63dfcfb6dfcd635298a9d2918ea8e07e87da1166b3c329",
+  "spend_gbp": 0,
+  "hard_error_count": 2,
+  "flag_count": 9,
+  "unchanged_f1_f2_f3_f7_from_J5632": {
+    "f1_geometric_min_ut_bracket": "2026-12-24 22:57:48 to 22:57:49 UTC (interpolated 22:57:48.3666 UTC, RG_min 6996.8000 km; rounds to ~22:58 UTC)",
+    "f1_geometric_min_tdb_bracket": "2026-12-24 22:58:57 to 22:58:58 TDB (interpolated 22:58:57.5503 TDB)",
+    "f1_tdb_minus_utc_s": 69.183718,
+    "f2_altitude_above_mean_radius_km": 944.9637,
+    "f2_altitude_above_eq_radius_km": 944.9107,
+    "f3_iss_band_km": [
+      370,
+      460
+    ],
+    "f3_ratio_min": 2.0543,
+    "f3_ratio_max": 2.554,
+    "f7_utc_plus_1_local": "2026-12-24 23:57:48",
+    "f7_utc_plus_2_local": "2026-12-25 00:57:48",
+    "f7_rollover_from_utc_plus_2_eastward_holds": true
+  },
+  "f6_visibility_20_to_25_dec_2026_refracted": {
+    "london": {
+      "coords": [
+        -0.1276,
+        51.5072,
+        0
+      ],
+      "tz_label": "GMT (UTC+0)",
+      "range_1h_before_upper_limb_sunrise": {
+        "venus_alt_min_deg": 21.1,
+        "venus_alt_max_deg": 21.94,
+        "venus_az_min_deg": 152.03,
+        "venus_az_max_deg": 153.33,
+        "compass_16_all_days": [
+          "SSE"
+        ]
+      },
+      "range_1h_before_horizons_r_flag": {
+        "venus_alt_min_deg": 21.17,
+        "venus_alt_max_deg": 22.04
+      },
+      "range_at_v03_fixed_sample_time": {
+        "minutes_before_upper_limb_sunrise_min": 62.7,
+        "minutes_before_upper_limb_sunrise_max": 64.9,
+        "venus_alt_min_deg": 20.75,
+        "venus_alt_max_deg": 21.74
+      },
+      "daily": [
+        {
+          "local_date": "2026-12-20",
+          "sunrise_apparent_upper_limb_utc": "08:02 UTC",
+          "sunrise_apparent_upper_limb_local": "08:02",
+          "sunrise_horizons_r_flag_utc": "08:04 UTC",
+          "sunrise_horizons_r_flag_local": "08:04",
+          "at_1h_before_upper_limb_sunrise": {
+            "utc": "2026-12-20 07:02 UTC",
+            "local": "2026-12-20 07:02",
+            "venus_az_deg": 152.03,
+            "venus_compass_16": "SSE",
+            "venus_alt_deg": 21.94,
+            "sun_alt_deg": -8.1,
+            "venus_mag": -4.69,
+            "venus_elong_deg": 46.09
+          },
+          "at_1h_before_horizons_r_flag": {
+            "utc": "2026-12-20 07:04 UTC",
+            "local": "2026-12-20 07:04",
+            "venus_az_deg": 152.36,
+            "venus_compass_16": "SSE",
+            "venus_alt_deg": 22.04,
+            "sun_alt_deg": -7.92,
+            "venus_mag": -4.69,
+            "venus_elong_deg": 46.09
+          },
+          "at_v03_fixed_sample_time": {
+            "utc": "2026-12-20 07:00 UTC",
+            "local": "2026-12-20 07:00",
+            "minutes_before_upper_limb_sunrise": 62.7,
+            "venus_az_deg": 151.36,
+            "venus_compass_16": "SSE",
+            "venus_alt_deg": 21.74,
+            "sun_alt_deg": -8.48,
+            "venus_mag": -4.69,
+            "venus_elong_deg": 46.09
+          }
+        },
+        {
+          "local_date": "2026-12-21",
+          "sunrise_apparent_upper_limb_utc": "08:03 UTC",
+          "sunrise_apparent_upper_limb_local": "08:03",
+          "sunrise_horizons_r_flag_utc": "08:04 UTC",
+          "sunrise_horizons_r_flag_local": "08:04",
+          "at_1h_before_upper_limb_sunrise": {
+            "utc": "2026-12-21 07:03 UTC",
+            "local": "2026-12-21 07:03",
+            "venus_az_deg": 152.35,
+            "venus_compass_16": "SSE",
+            "venus_alt_deg": 21.8,
+            "sun_alt_deg": -8.1,
+            "venus_mag": -4.68,
+            "venus_elong_deg": 46.22
+          },
+          "at_1h_before_horizons_r_flag": {
+            "utc": "2026-12-21 07:04 UTC",
+            "local": "2026-12-21 07:04",
+            "venus_az_deg": 152.53,
+            "venus_compass_16": "SSE",
+            "venus_alt_deg": 21.85,
+            "sun_alt_deg": -8.0,
+            "venus_mag": -4.68,
+            "venus_elong_deg": 46.22
+          },
+          "at_v03_fixed_sample_time": {
+            "utc": "2026-12-21 07:00 UTC",
+            "local": "2026-12-21 07:00",
+            "minutes_before_upper_limb_sunrise": 63.3,
+            "venus_az_deg": 151.53,
+            "venus_compass_16": "SSE",
+            "venus_alt_deg": 21.56,
+            "sun_alt_deg": -8.55,
+            "venus_mag": -4.68,
+            "venus_elong_deg": 46.22
+          }
+        },
+        {
+          "local_date": "2026-12-22",
+          "sunrise_apparent_upper_limb_utc": "08:03 UTC",
+          "sunrise_apparent_upper_limb_local": "08:03",
+          "sunrise_horizons_r_flag_utc": "08:06 UTC",
+          "sunrise_horizons_r_flag_local": "08:06",
+          "at_1h_before_upper_limb_sunrise": {
+            "utc": "2026-12-22 07:03 UTC",
+            "local": "2026-12-22 07:03",
+            "venus_az_deg": 152.63,
+            "venus_compass_16": "SSE",
+            "venus_alt_deg": 21.64,
+            "sun_alt_deg": -8.1,
+            "venus_mag": -4.67,
+            "venus_elong_deg": 46.33
+          },
+          "at_1h_before_horizons_r_flag": {
+            "utc": "2026-12-22 07:06 UTC",
+            "local": "2026-12-22 07:06",
+            "venus_az_deg": 153.19,
+            "venus_compass_16": "SSE",
+            "venus_alt_deg": 21.79,
+            "sun_alt_deg": -7.79,
+            "venus_mag": -4.67,
+            "venus_elong_deg": 46.33
+          },
+          "at_v03_fixed_sample_time": {
+            "utc": "2026-12-22 07:00 UTC",
+            "local": "2026-12-22 07:00",
+            "minutes_before_upper_limb_sunrise": 63.8,
+            "venus_az_deg": 151.69,
+            "venus_compass_16": "SSE",
+            "venus_alt_deg": 21.36,
+            "sun_alt_deg": -8.62,
+            "venus_mag": -4.67,
+            "venus_elong_deg": 46.33
+          }
+        },
+        {
+          "local_date": "2026-12-23",
+          "sunrise_apparent_upper_limb_utc": "08:04 UTC",
+          "sunrise_apparent_upper_limb_local": "08:04",
+          "sunrise_horizons_r_flag_utc": "08:06 UTC",
+          "sunrise_horizons_r_flag_local": "08:06",
+          "at_1h_before_upper_limb_sunrise": {
+            "utc": "2026-12-23 07:04 UTC",
+            "local": "2026-12-23 07:04",
+            "venus_az_deg": 152.88,
+            "venus_compass_16": "SSE",
+            "venus_alt_deg": 21.47,
+            "sun_alt_deg": -8.1,
+            "venus_mag": -4.66,
+            "venus_elong_deg": 46.43
+          },
+          "at_1h_before_horizons_r_flag": {
+            "utc": "2026-12-23 07:06 UTC",
+            "local": "2026-12-23 07:06",
+            "venus_az_deg": 153.34,
+            "venus_compass_16": "SSE",
+            "venus_alt_deg": 21.59,
+            "sun_alt_deg": -7.85,
+            "venus_mag": -4.66,
+            "venus_elong_deg": 46.43
+          },
+          "at_v03_fixed_sample_time": {
+            "utc": "2026-12-23 07:00 UTC",
+            "local": "2026-12-23 07:00",
+            "minutes_before_upper_limb_sunrise": 64.2,
+            "venus_az_deg": 151.84,
+            "venus_compass_16": "SSE",
+            "venus_alt_deg": 21.17,
+            "sun_alt_deg": -8.69,
+            "venus_mag": -4.66,
+            "venus_elong_deg": 46.43
+          }
+        },
+        {
+          "local_date": "2026-12-24",
+          "sunrise_apparent_upper_limb_utc": "08:04 UTC",
+          "sunrise_apparent_upper_limb_local": "08:04",
+          "sunrise_horizons_r_flag_utc": "08:06 UTC",
+          "sunrise_horizons_r_flag_local": "08:06",
+          "at_1h_before_upper_limb_sunrise": {
+            "utc": "2026-12-24 07:04 UTC",
+            "local": "2026-12-24 07:04",
+            "venus_az_deg": 153.12,
+            "venus_compass_16": "SSE",
+            "venus_alt_deg": 21.29,
+            "sun_alt_deg": -8.11,
+            "venus_mag": -4.65,
+            "venus_elong_deg": 46.53
+          },
+          "at_1h_before_horizons_r_flag": {
+            "utc": "2026-12-24 07:06 UTC",
+            "local": "2026-12-24 07:06",
+            "venus_az_deg": 153.48,
+            "venus_compass_16": "SSE",
+            "venus_alt_deg": 21.39,
+            "sun_alt_deg": -7.91,
+            "venus_mag": -4.65,
+            "venus_elong_deg": 46.53
+          },
+          "at_v03_fixed_sample_time": {
+            "utc": "2026-12-24 07:00 UTC",
+            "local": "2026-12-24 07:00",
+            "minutes_before_upper_limb_sunrise": 64.6,
+            "venus_az_deg": 151.98,
+            "venus_compass_16": "SSE",
+            "venus_alt_deg": 20.96,
+            "sun_alt_deg": -8.74,
+            "venus_mag": -4.65,
+            "venus_elong_deg": 46.53
+          }
+        },
+        {
+          "local_date": "2026-12-25",
+          "sunrise_apparent_upper_limb_utc": "08:04 UTC",
+          "sunrise_apparent_upper_limb_local": "08:04",
+          "sunrise_horizons_r_flag_utc": "08:06 UTC",
+          "sunrise_horizons_r_flag_local": "08:06",
+          "at_1h_before_upper_limb_sunrise": {
+            "utc": "2026-12-25 07:04 UTC",
+            "local": "2026-12-25 07:04",
+            "venus_az_deg": 153.33,
+            "venus_compass_16": "SSE",
+            "venus_alt_deg": 21.1,
+            "sun_alt_deg": -8.11,
+            "venus_mag": -4.64,
+            "venus_elong_deg": 46.61
+          },
+          "at_1h_before_horizons_r_flag": {
+            "utc": "2026-12-25 07:06 UTC",
+            "local": "2026-12-25 07:06",
+            "venus_az_deg": 153.6,
+            "venus_compass_16": "SSE",
+            "venus_alt_deg": 21.17,
+            "sun_alt_deg": -7.96,
+            "venus_mag": -4.64,
+            "venus_elong_deg": 46.61
+          },
+          "at_v03_fixed_sample_time": {
+            "utc": "2026-12-25 07:00 UTC",
+            "local": "2026-12-25 07:00",
+            "minutes_before_upper_limb_sunrise": 64.9,
+            "venus_az_deg": 152.11,
+            "venus_compass_16": "SSE",
+            "venus_alt_deg": 20.75,
+            "sun_alt_deg": -8.79,
+            "venus_mag": -4.64,
+            "venus_elong_deg": 46.61
+          }
+        }
+      ]
+    },
+    "newyork": {
+      "coords": [
+        -74.006,
+        40.7128,
+        0
+      ],
+      "tz_label": "EST (UTC-5)",
+      "range_1h_before_upper_limb_sunrise": {
+        "venus_alt_min_deg": 26.06,
+        "venus_alt_max_deg": 26.61,
+        "venus_az_min_deg": 138.86,
+        "venus_az_max_deg": 140.39,
+        "compass_16_all_days": [
+          "SE"
+        ]
+      },
+      "range_1h_before_horizons_r_flag": {
+        "venus_alt_min_deg": 26.24,
+        "venus_alt_max_deg": 26.89
+      },
+      "range_at_v03_fixed_sample_time": {
+        "minutes_before_upper_limb_sunrise_min": 45.7,
+        "minutes_before_upper_limb_sunrise_max": 48.0,
+        "venus_alt_min_deg": 27.46,
+        "venus_alt_max_deg": 28.32
+      },
+      "daily": [
+        {
+          "local_date": "2026-12-20",
+          "sunrise_apparent_upper_limb_utc": "12:15 UTC",
+          "sunrise_apparent_upper_limb_local": "07:15",
+          "sunrise_horizons_r_flag_utc": "12:18 UTC",
+          "sunrise_horizons_r_flag_local": "07:18",
+          "at_1h_before_upper_limb_sunrise": {
+            "utc": "2026-12-20 11:15 UTC",
+            "local": "2026-12-20 06:15",
+            "venus_az_deg": 138.86,
+            "venus_compass_16": "SE",
+            "venus_alt_deg": 26.61,
+            "sun_alt_deg": -10.44,
+            "venus_mag": -4.69,
+            "venus_elong_deg": 46.12
+          },
+          "at_1h_before_horizons_r_flag": {
+            "utc": "2026-12-20 11:18 UTC",
+            "local": "2026-12-20 06:18",
+            "venus_az_deg": 139.4,
+            "venus_compass_16": "SE",
+            "venus_alt_deg": 26.89,
+            "sun_alt_deg": -10.04,
+            "venus_mag": -4.69,
+            "venus_elong_deg": 46.12
+          },
+          "at_v03_fixed_sample_time": {
+            "utc": "2026-12-20 11:30 UTC",
+            "local": "2026-12-20 06:30",
+            "minutes_before_upper_limb_sunrise": 45.7,
+            "venus_az_deg": 142.28,
+            "venus_compass_16": "SE",
+            "venus_alt_deg": 28.32,
+            "sun_alt_deg": -7.94,
+            "venus_mag": -4.69,
+            "venus_elong_deg": 46.12
+          }
+        },
+        {
+          "local_date": "2026-12-21",
+          "sunrise_apparent_upper_limb_utc": "12:16 UTC",
+          "sunrise_apparent_upper_limb_local": "07:16",
+          "sunrise_horizons_r_flag_utc": "12:18 UTC",
+          "sunrise_horizons_r_flag_local": "07:18",
+          "at_1h_before_upper_limb_sunrise": {
+            "utc": "2026-12-21 11:16 UTC",
+            "local": "2026-12-21 06:16",
+            "venus_az_deg": 139.2,
+            "venus_compass_16": "SE",
+            "venus_alt_deg": 26.52,
+            "sun_alt_deg": -10.45,
+            "venus_mag": -4.68,
+            "venus_elong_deg": 46.24
+          },
+          "at_1h_before_horizons_r_flag": {
+            "utc": "2026-12-21 11:18 UTC",
+            "local": "2026-12-21 06:18",
+            "venus_az_deg": 139.62,
+            "venus_compass_16": "SE",
+            "venus_alt_deg": 26.74,
+            "sun_alt_deg": -10.13,
+            "venus_mag": -4.68,
+            "venus_elong_deg": 46.24
+          },
+          "at_v03_fixed_sample_time": {
+            "utc": "2026-12-21 11:30 UTC",
+            "local": "2026-12-21 06:30",
+            "minutes_before_upper_limb_sunrise": 46.2,
+            "venus_az_deg": 142.5,
+            "venus_compass_16": "SE",
+            "venus_alt_deg": 28.17,
+            "sun_alt_deg": -8.03,
+            "venus_mag": -4.68,
+            "venus_elong_deg": 46.24
+          }
+        },
+        {
+          "local_date": "2026-12-22",
+          "sunrise_apparent_upper_limb_utc": "12:16 UTC",
+          "sunrise_apparent_upper_limb_local": "07:16",
+          "sunrise_horizons_r_flag_utc": "12:18 UTC",
+          "sunrise_horizons_r_flag_local": "07:18",
+          "at_1h_before_upper_limb_sunrise": {
+            "utc": "2026-12-22 11:16 UTC",
+            "local": "2026-12-22 06:16",
+            "venus_az_deg": 139.52,
+            "venus_compass_16": "SE",
+            "venus_alt_deg": 26.42,
+            "sun_alt_deg": -10.45,
+            "venus_mag": -4.67,
+            "venus_elong_deg": 46.35
+          },
+          "at_1h_before_horizons_r_flag": {
+            "utc": "2026-12-22 11:18 UTC",
+            "local": "2026-12-22 06:18",
+            "venus_az_deg": 139.83,
+            "venus_compass_16": "SE",
+            "venus_alt_deg": 26.58,
+            "sun_alt_deg": -10.22,
+            "venus_mag": -4.67,
+            "venus_elong_deg": 46.35
+          },
+          "at_v03_fixed_sample_time": {
+            "utc": "2026-12-22 11:30 UTC",
+            "local": "2026-12-22 06:30",
+            "minutes_before_upper_limb_sunrise": 46.7,
+            "venus_az_deg": 142.7,
+            "venus_compass_16": "SE",
+            "venus_alt_deg": 28.0,
+            "sun_alt_deg": -8.12,
+            "venus_mag": -4.67,
+            "venus_elong_deg": 46.35
+          }
+        },
+        {
+          "local_date": "2026-12-23",
+          "sunrise_apparent_upper_limb_utc": "12:17 UTC",
+          "sunrise_apparent_upper_limb_local": "07:17",
+          "sunrise_horizons_r_flag_utc": "12:18 UTC",
+          "sunrise_horizons_r_flag_local": "07:18",
+          "at_1h_before_upper_limb_sunrise": {
+            "utc": "2026-12-23 11:17 UTC",
+            "local": "2026-12-23 06:17",
+            "venus_az_deg": 139.84,
+            "venus_compass_16": "SE",
+            "venus_alt_deg": 26.32,
+            "sun_alt_deg": -10.44,
+            "venus_mag": -4.66,
+            "venus_elong_deg": 46.45
+          },
+          "at_1h_before_horizons_r_flag": {
+            "utc": "2026-12-23 11:18 UTC",
+            "local": "2026-12-23 06:18",
+            "venus_az_deg": 140.03,
+            "venus_compass_16": "SE",
+            "venus_alt_deg": 26.42,
+            "sun_alt_deg": -10.3,
+            "venus_mag": -4.66,
+            "venus_elong_deg": 46.45
+          },
+          "at_v03_fixed_sample_time": {
+            "utc": "2026-12-23 11:30 UTC",
+            "local": "2026-12-23 06:30",
+            "minutes_before_upper_limb_sunrise": 47.2,
+            "venus_az_deg": 142.9,
+            "venus_compass_16": "SE",
+            "venus_alt_deg": 27.83,
+            "sun_alt_deg": -8.2,
+            "venus_mag": -4.66,
+            "venus_elong_deg": 46.45
+          }
+        },
+        {
+          "local_date": "2026-12-24",
+          "sunrise_apparent_upper_limb_utc": "12:17 UTC",
+          "sunrise_apparent_upper_limb_local": "07:17",
+          "sunrise_horizons_r_flag_utc": "12:18 UTC",
+          "sunrise_horizons_r_flag_local": "07:18",
+          "at_1h_before_upper_limb_sunrise": {
+            "utc": "2026-12-24 11:17 UTC",
+            "local": "2026-12-24 06:17",
+            "venus_az_deg": 140.13,
+            "venus_compass_16": "SE",
+            "venus_alt_deg": 26.2,
+            "sun_alt_deg": -10.45,
+            "venus_mag": -4.65,
+            "venus_elong_deg": 46.54
+          },
+          "at_1h_before_horizons_r_flag": {
+            "utc": "2026-12-24 11:18 UTC",
+            "local": "2026-12-24 06:18",
+            "venus_az_deg": 140.22,
+            "venus_compass_16": "SE",
+            "venus_alt_deg": 26.24,
+            "sun_alt_deg": -10.38,
+            "venus_mag": -4.65,
+            "venus_elong_deg": 46.54
+          },
+          "at_v03_fixed_sample_time": {
+            "utc": "2026-12-24 11:30 UTC",
+            "local": "2026-12-24 06:30",
+            "minutes_before_upper_limb_sunrise": 47.6,
+            "venus_az_deg": 143.08,
+            "venus_compass_16": "SE",
+            "venus_alt_deg": 27.65,
+            "sun_alt_deg": -8.28,
+            "venus_mag": -4.65,
+            "venus_elong_deg": 46.54
+          }
+        },
+        {
+          "local_date": "2026-12-25",
+          "sunrise_apparent_upper_limb_utc": "12:17 UTC",
+          "sunrise_apparent_upper_limb_local": "07:17",
+          "sunrise_horizons_r_flag_utc": "12:20 UTC",
+          "sunrise_horizons_r_flag_local": "07:20",
+          "at_1h_before_upper_limb_sunrise": {
+            "utc": "2026-12-25 11:17 UTC",
+            "local": "2026-12-25 06:17",
+            "venus_az_deg": 140.39,
+            "venus_compass_16": "SE",
+            "venus_alt_deg": 26.06,
+            "sun_alt_deg": -10.46,
+            "venus_mag": -4.64,
+            "venus_elong_deg": 46.62
+          },
+          "at_1h_before_horizons_r_flag": {
+            "utc": "2026-12-25 11:20 UTC",
+            "local": "2026-12-25 06:20",
+            "venus_az_deg": 140.87,
+            "venus_compass_16": "SE",
+            "venus_alt_deg": 26.3,
+            "sun_alt_deg": -10.1,
+            "venus_mag": -4.64,
+            "venus_elong_deg": 46.62
+          },
+          "at_v03_fixed_sample_time": {
+            "utc": "2026-12-25 11:30 UTC",
+            "local": "2026-12-25 06:30",
+            "minutes_before_upper_limb_sunrise": 48.0,
+            "venus_az_deg": 143.26,
+            "venus_compass_16": "SE",
+            "venus_alt_deg": 27.46,
+            "sun_alt_deg": -8.35,
+            "venus_mag": -4.64,
+            "venus_elong_deg": 46.62
+          }
+        }
+      ]
+    },
+    "sydney": {
+      "coords": [
+        151.2093,
+        -33.8688,
+        0
+      ],
+      "tz_label": "AEDT (UTC+11)",
+      "range_1h_before_upper_limb_sunrise": {
+        "venus_alt_min_deg": 18.57,
+        "venus_alt_max_deg": 20.04,
+        "venus_az_min_deg": 92.83,
+        "venus_az_max_deg": 93.31,
+        "compass_16_all_days": [
+          "E"
+        ]
+      },
+      "range_1h_before_horizons_r_flag": {
+        "venus_alt_min_deg": 19.01,
+        "venus_alt_max_deg": 20.37
+      },
+      "range_at_v03_fixed_sample_time": {
+        "minutes_before_upper_limb_sunrise_min": 39.9,
+        "minutes_before_upper_limb_sunrise_max": 42.4,
+        "venus_alt_min_deg": 22.74,
+        "venus_alt_max_deg": 23.68
+      },
+      "daily": [
+        {
+          "local_date": "2026-12-20",
+          "sunrise_apparent_upper_limb_utc": "18:39 UTC",
+          "sunrise_apparent_upper_limb_local": "05:39",
+          "sunrise_horizons_r_flag_utc": "18:42 UTC",
+          "sunrise_horizons_r_flag_local": "05:42",
+          "at_1h_before_upper_limb_sunrise": {
+            "utc": "2026-12-19 17:39 UTC",
+            "local": "2026-12-20 04:39",
+            "venus_az_deg": 92.83,
+            "venus_compass_16": "E",
+            "venus_alt_deg": 18.57,
+            "sun_alt_deg": -10.59,
+            "venus_mag": -4.7,
+            "venus_elong_deg": 46.02
+          },
+          "at_1h_before_horizons_r_flag": {
+            "utc": "2026-12-19 17:42 UTC",
+            "local": "2026-12-20 04:42",
+            "venus_az_deg": 92.54,
+            "venus_compass_16": "E",
+            "venus_alt_deg": 19.01,
+            "sun_alt_deg": -10.24,
+            "venus_mag": -4.7,
+            "venus_elong_deg": 46.02
+          },
+          "at_v03_fixed_sample_time": {
+            "utc": "2026-12-19 18:00 UTC",
+            "local": "2026-12-20 05:00",
+            "minutes_before_upper_limb_sunrise": 39.9,
+            "venus_az_deg": 90.06,
+            "venus_compass_16": "E",
+            "venus_alt_deg": 22.74,
+            "sun_alt_deg": -7.25,
+            "venus_mag": -4.7,
+            "venus_elong_deg": 46.02
+          }
+        },
+        {
+          "local_date": "2026-12-21",
+          "sunrise_apparent_upper_limb_utc": "18:40 UTC",
+          "sunrise_apparent_upper_limb_local": "05:40",
+          "sunrise_horizons_r_flag_utc": "18:42 UTC",
+          "sunrise_horizons_r_flag_local": "05:42",
+          "at_1h_before_upper_limb_sunrise": {
+            "utc": "2026-12-20 17:40 UTC",
+            "local": "2026-12-21 04:40",
+            "venus_az_deg": 92.91,
+            "venus_compass_16": "E",
+            "venus_alt_deg": 18.87,
+            "sun_alt_deg": -10.59,
+            "venus_mag": -4.69,
+            "venus_elong_deg": 46.15
+          },
+          "at_1h_before_horizons_r_flag": {
+            "utc": "2026-12-20 17:42 UTC",
+            "local": "2026-12-21 04:42",
+            "venus_az_deg": 92.68,
+            "venus_compass_16": "E",
+            "venus_alt_deg": 19.22,
+            "sun_alt_deg": -10.31,
+            "venus_mag": -4.69,
+            "venus_elong_deg": 46.15
+          },
+          "at_v03_fixed_sample_time": {
+            "utc": "2026-12-20 18:00 UTC",
+            "local": "2026-12-21 05:00",
+            "minutes_before_upper_limb_sunrise": 40.3,
+            "venus_az_deg": 90.21,
+            "venus_compass_16": "E",
+            "venus_alt_deg": 22.95,
+            "sun_alt_deg": -7.32,
+            "venus_mag": -4.69,
+            "venus_elong_deg": 46.15
+          }
+        },
+        {
+          "local_date": "2026-12-22",
+          "sunrise_apparent_upper_limb_utc": "18:40 UTC",
+          "sunrise_apparent_upper_limb_local": "05:40",
+          "sunrise_horizons_r_flag_utc": "18:42 UTC",
+          "sunrise_horizons_r_flag_local": "05:42",
+          "at_1h_before_upper_limb_sunrise": {
+            "utc": "2026-12-21 17:40 UTC",
+            "local": "2026-12-22 04:40",
+            "venus_az_deg": 93.0,
+            "venus_compass_16": "E",
+            "venus_alt_deg": 19.17,
+            "sun_alt_deg": -10.59,
+            "venus_mag": -4.68,
+            "venus_elong_deg": 46.27
+          },
+          "at_1h_before_horizons_r_flag": {
+            "utc": "2026-12-21 17:42 UTC",
+            "local": "2026-12-22 04:42",
+            "venus_az_deg": 92.84,
+            "venus_compass_16": "E",
+            "venus_alt_deg": 19.42,
+            "sun_alt_deg": -10.39,
+            "venus_mag": -4.68,
+            "venus_elong_deg": 46.27
+          },
+          "at_v03_fixed_sample_time": {
+            "utc": "2026-12-21 18:00 UTC",
+            "local": "2026-12-22 05:00",
+            "minutes_before_upper_limb_sunrise": 40.8,
+            "venus_az_deg": 90.37,
+            "venus_compass_16": "E",
+            "venus_alt_deg": 23.14,
+            "sun_alt_deg": -7.4,
+            "venus_mag": -4.68,
+            "venus_elong_deg": 46.27
+          }
+        },
+        {
+          "local_date": "2026-12-23",
+          "sunrise_apparent_upper_limb_utc": "18:41 UTC",
+          "sunrise_apparent_upper_limb_local": "05:41",
+          "sunrise_horizons_r_flag_utc": "18:42 UTC",
+          "sunrise_horizons_r_flag_local": "05:42",
+          "at_1h_before_upper_limb_sunrise": {
+            "utc": "2026-12-22 17:41 UTC",
+            "local": "2026-12-23 04:41",
+            "venus_az_deg": 93.09,
+            "venus_compass_16": "E",
+            "venus_alt_deg": 19.47,
+            "sun_alt_deg": -10.58,
+            "venus_mag": -4.67,
+            "venus_elong_deg": 46.38
+          },
+          "at_1h_before_horizons_r_flag": {
+            "utc": "2026-12-22 17:42 UTC",
+            "local": "2026-12-23 04:42",
+            "venus_az_deg": 93.0,
+            "venus_compass_16": "E",
+            "venus_alt_deg": 19.6,
+            "sun_alt_deg": -10.47,
+            "venus_mag": -4.67,
+            "venus_elong_deg": 46.38
+          },
+          "at_v03_fixed_sample_time": {
+            "utc": "2026-12-22 18:00 UTC",
+            "local": "2026-12-23 05:00",
+            "minutes_before_upper_limb_sunrise": 41.3,
+            "venus_az_deg": 90.54,
+            "venus_compass_16": "E",
+            "venus_alt_deg": 23.33,
+            "sun_alt_deg": -7.49,
+            "venus_mag": -4.67,
+            "venus_elong_deg": 46.38
+          }
+        },
+        {
+          "local_date": "2026-12-24",
+          "sunrise_apparent_upper_limb_utc": "18:41 UTC",
+          "sunrise_apparent_upper_limb_local": "05:41",
+          "sunrise_horizons_r_flag_utc": "18:44 UTC",
+          "sunrise_horizons_r_flag_local": "05:44",
+          "at_1h_before_upper_limb_sunrise": {
+            "utc": "2026-12-23 17:41 UTC",
+            "local": "2026-12-24 04:41",
+            "venus_az_deg": 93.2,
+            "venus_compass_16": "E",
+            "venus_alt_deg": 19.75,
+            "sun_alt_deg": -10.59,
+            "venus_mag": -4.66,
+            "venus_elong_deg": 46.48
+          },
+          "at_1h_before_horizons_r_flag": {
+            "utc": "2026-12-23 17:44 UTC",
+            "local": "2026-12-24 04:44",
+            "venus_az_deg": 92.91,
+            "venus_compass_16": "E",
+            "venus_alt_deg": 20.2,
+            "sun_alt_deg": -10.24,
+            "venus_mag": -4.66,
+            "venus_elong_deg": 46.48
+          },
+          "at_v03_fixed_sample_time": {
+            "utc": "2026-12-23 18:00 UTC",
+            "local": "2026-12-24 05:00",
+            "minutes_before_upper_limb_sunrise": 41.8,
+            "venus_az_deg": 90.72,
+            "venus_compass_16": "E",
+            "venus_alt_deg": 23.51,
+            "sun_alt_deg": -7.58,
+            "venus_mag": -4.66,
+            "venus_elong_deg": 46.48
+          }
+        },
+        {
+          "local_date": "2026-12-25",
+          "sunrise_apparent_upper_limb_utc": "18:42 UTC",
+          "sunrise_apparent_upper_limb_local": "05:42",
+          "sunrise_horizons_r_flag_utc": "18:44 UTC",
+          "sunrise_horizons_r_flag_local": "05:44",
+          "at_1h_before_upper_limb_sunrise": {
+            "utc": "2026-12-24 17:42 UTC",
+            "local": "2026-12-25 04:42",
+            "venus_az_deg": 93.31,
+            "venus_compass_16": "E",
+            "venus_alt_deg": 20.04,
+            "sun_alt_deg": -10.59,
+            "venus_mag": -4.64,
+            "venus_elong_deg": 46.56
+          },
+          "at_1h_before_horizons_r_flag": {
+            "utc": "2026-12-24 17:44 UTC",
+            "local": "2026-12-25 04:44",
+            "venus_az_deg": 93.09,
+            "venus_compass_16": "E",
+            "venus_alt_deg": 20.37,
+            "sun_alt_deg": -10.33,
+            "venus_mag": -4.64,
+            "venus_elong_deg": 46.56
+          },
+          "at_v03_fixed_sample_time": {
+            "utc": "2026-12-24 18:00 UTC",
+            "local": "2026-12-25 05:00",
+            "minutes_before_upper_limb_sunrise": 42.4,
+            "venus_az_deg": 90.91,
+            "venus_compass_16": "E",
+            "venus_alt_deg": 23.68,
+            "sun_alt_deg": -7.67,
+            "venus_mag": -4.64,
+            "venus_elong_deg": 46.56
+          }
+        }
+      ]
+    }
+  },
+  "text_and_packaging_counts": {
+    "spoken_words_split_per_line": [
+      9,
+      17,
+      10,
+      15
+    ],
+    "spoken_words_split_total": 51,
+    "spoken_words_hyphen_split_total": 54,
+    "spoken_chars_per_line": [
+      54,
+      118,
+      55,
+      97
+    ],
+    "spoken_chars_joined_with_spaces": 327,
+    "answer_start_word_1based": 37,
+    "answer_start_preceding_words": 36,
+    "answer_start_pct_0based_36_of_51": 70.59,
+    "answer_start_pct_1based_37_of_51": 72.55,
+    "v03_stated_answer_start_pct": 72.5,
+    "word_rate_2_8_wps_s": 18.21,
+    "working_title_len": 48,
+    "frame0_caption": "VENUS NIGHT SIDE, 2021",
+    "frame0_caption_len": 22,
+    "frame0_caption_tokens": [
+      "VENUS",
+      "NIGHT",
+      "SIDE,",
+      "2021"
+    ],
+    "frame0_caption_title_overlap": [
+      "venus"
+    ],
+    "cover_text": "GRAVITY / SLINGSHOT",
+    "cover_text_words": [
+      "GRAVITY",
+      "SLINGSHOT"
+    ],
+    "tags_count": 12
+  },
+  "crop_and_upscale_math": {
+    "s01_WISPR_608x1080_to_1080x1920": {
+      "x_scale": 1.7763,
+      "y_scale": 1.7778,
+      "over_2x": false,
+      "over_2_35x": false
+    },
+    "s02_PIA23791_617x1096_to_1080x1920": {
+      "x_scale": 1.7504,
+      "y_scale": 1.7518,
+      "with_1_08_push": 1.892,
+      "over_2x": false,
+      "over_2_35x": false,
+      "v03_claim": "scale 1.752x (under 2.35x, but over 2x, so it is a picture_qa WARN item for the reviewer)",
+      "v03_claim_accurate": false
+    },
+    "s03_iss074_1557x2768_to_1080x1920": {
+      "x_scale": 0.6936,
+      "y_scale": 0.6936,
+      "upscale": false
+    },
+    "s03_rejected_HDEV_1280x720_to_9_16": {
+      "y_scale": 2.6667,
+      "over_2_35x": true
+    },
+    "s04_SVS3941_608x1080_to_1080x1920": {
+      "x_scale": 1.7763,
+      "y_scale": 1.7778,
+      "over_2x": false,
+      "over_2_35x": false
+    }
+  },
+  "assets_live_verification": {
+    "s01_SVS_14095_WISPR_4thflyby_mp4": {
+      "url": "https://svs.gsfc.nasa.gov/vis/a010000/a014000/a014095/WISPR_4thflyby.mp4",
+      "bytes_live": 5163450,
+      "sha256_live": "11aa1171fa36e9ae32d39183500d591ca5565796b3ed2732768627b07cb6ac8e",
+      "matches_v03_and_nas_sums": true,
+      "dimensions": "1920x1080",
+      "fps": "29.97 (30000/1001)",
+      "duration_s": 3.8038,
+      "real_or_animation": "Real data (Parker Solar Probe WISPR nightside Venus, 4th flyby, Feb 2021)",
+      "official_credit": "Credit: NASA/APL/NRL",
+      "rights_status": "SVS public domain unless otherwise noted; no copyright holder named; APL is non-federal partner so agency hosting alone is not per-asset clearance (open for lock reviewer)."
+    },
+    "s02_PIA23791_orig_jpg": {
+      "url": "https://images-assets.nasa.gov/image/PIA23791/PIA23791~orig.jpg",
+      "bytes_live": 94315,
+      "sha256_live": "853268f7922ea572a0966df4a378e6b54221102d6740bdc78f4011708ee71007",
+      "matches_v03_and_nas_sums": true,
+      "dimensions": "2245x1096",
+      "real_or_animation": "Real data (Mariner 10 false-color orange+UV composite, acquired 7-8 Feb 1974; reprocessed by JPL engineer Kevin M. Gill, added 8 Jun 2020; two side-by-side panels)",
+      "official_credit": "NASA/JPL-Caltech (JPL Image Use Policy standard: Courtesy NASA/JPL-Caltech.)",
+      "rights_status": "JPL Image Use Policy permits use for any purpose without prior permission with credit and no implied endorsement; Caltech makes no copyright warranty."
+    },
+    "s03_iss074e0494675_orig_jpg": {
+      "url": "https://images-assets.nasa.gov/image/iss074e0494675/iss074e0494675~orig.jpg",
+      "bytes_live": 1223462,
+      "sha256_live": "99b4937328e8cba1a59296ddab9b47bc1a2412f1f2f73cf631bedc5b890fbe64",
+      "matches_v03_and_nas_sums": true,
+      "dimensions": "4928x2768",
+      "real_or_animation": "Real ISS Expedition 74 photograph (2026-04-21 04:17:49 UTC, ~264 miles / 425 km above southern France)",
+      "official_title": "The Sun begins illuminating Earth\u2019s surface just after an orbital sunrise",
+      "official_credit": "Credit: NASA",
+      "rights_status": "NASA/JSC crew Earth photograph; public domain under NASA media usage guidelines."
+    },
+    "s04_SVS_3941_AIA171VenusTransit_HD1080_mp4": {
+      "url": "https://svs.gsfc.nasa.gov/vis/a000000/a003900/a003941/AIA171VenusTransit_HD1080.mp4",
+      "bytes_live": 25920723,
+      "sha256_live": "e580945d4b767e7ed3524636d61520f1b03210c814e348727b18ed9e507d30fc",
+      "matches_v03_and_nas_sums": true,
+      "dimensions": "1920x1080",
+      "fps": "30/1",
+      "duration_s": 38.0,
+      "frames": 1140,
+      "real_or_animation": "Real composited SDO AIA 171 angstrom footage of Transit of Venus (2012-06-05T21:12 to 2012-06-06T05:24)",
+      "official_credit": "NASA/Goddard Space Flight Center Scientific Visualization Studio (Animator: Tom Bridgman/GST; Producer: Scott Wiessinger/USRA; dataset: SDO AIA 171 via JSOC Stanford)",
+      "rights_status": "NASA SVS public domain unless otherwise noted; no third-party copyright holder named."
+    },
+    "s05_GSFC_20171208_Archive_e002035_orig_jpg": {
+      "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002035/GSFC_20171208_Archive_e002035~orig.jpg",
+      "bytes_live": 190551,
+      "sha256_live": "96ae2d0582944a62e850186333bfe2936b3ae63feab9b2e3fa2e1ef1379e82b9",
+      "matches_v03_and_nas_sums": true,
+      "dimensions": "1024x1024",
+      "real_or_animation": "Real SDO AIA 335 angstrom full-disk Sun image (DateTaken 2010-06-21T17:59:11Z; NASA description has typo 'June 2, 2010')",
+      "official_title": "Full disk view of the sun June 21, 2010",
+      "official_credit": "NASA Goddard (SDO)",
+      "rights_status": "AVAIL:UseRestrictions=none, AVAIL:Copyright=null; NASA public domain under NASA media usage guidelines."
+    }
+  },
+  "writer_html_receipts_in_workspace": {
+    "F2_nasa_venus_facts.html": {
+      "exists": true,
+      "bytes": 292103,
+      "sha256": "439ec510fe7bd62eea45837d71f765f145164fb71ff64542309bbf3b33d0d1f5"
+    },
+    "F3_nasa_iss.html": {
+      "exists": true,
+      "bytes": 367705,
+      "sha256": "997d66aeb768fe7a0cb3caf0d54eae78c0ae39ac1b079bc2ae21d9af8c7de6fd"
+    },
+    "F4F5_esa_poles.html": {
+      "exists": true,
+      "bytes": 249213,
+      "sha256": "b65085c29c2789b8c5a54393f6fd9d714f5fb0e70802227e5871c28bd8c0eda3"
+    }
+  },
+  "youtube_oembed_live": {
+    "VBaYRPp85Sw": {
+      "title": "What Happened to Venus?",
+      "author_name": "Orbit With Ben",
+      "author_url": "https://www.youtube.com/@OrbitWithBen",
+      "type": "video",
+      "height": 113,
+      "width": 200,
+      "version": "1.0",
+      "provider_name": "YouTube",
+      "provider_url": "https://www.youtube.com/",
+      "thumbnail_height": 360,
+      "thumbnail_width": 480,
+      "thumbnail_url": "https://i.ytimg.com/vi/VBaYRPp85Sw/hqdefault.jpg",
+      "html": "<iframe width=\"200\" height=\"113\" src=\"https://www.youtube.com/embed/VBaYRPp85Sw?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen title=\"What Happened to Venus?\"></iframe>"
+    },
+    "h8HGfyShEHI": {
+      "title": "Is the Sun Getting Brighter?",
+      "author_name": "Orbit With Ben",
+      "author_url": "https://www.youtube.com/@OrbitWithBen",
+      "type": "video",
+      "height": 113,
+      "width": 200,
+      "version": "1.0",
+      "provider_name": "YouTube",
+      "provider_url": "https://www.youtube.com/",
+      "thumbnail_height": 360,
+      "thumbnail_width": 480,
+      "thumbnail_url": "https://i.ytimg.com/vi/h8HGfyShEHI/hqdefault.jpg",
+      "html": "<iframe width=\"200\" height=\"113\" src=\"https://www.youtube.com/embed/h8HGfyShEHI?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen title=\"Is the Sun Getting Brighter?\"></iframe>"
+    }
+  }
+}
