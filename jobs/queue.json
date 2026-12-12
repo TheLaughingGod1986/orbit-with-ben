@@ -521559,9 +521559,14 @@
           "at": "2026-12-12T18:10Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T18:10Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Publish the completed P-38 review through Claude Code, then release internal watch delivery",
+      "remaining_action": "Checking WW2 PR 474 merge state and J5577 history",
       "kind": "review",
       "recheck_of": "J5577",
       "due": "2026-12-12T19:04:29+00:00",
@@ -521579,9 +521584,15 @@
         "of": 3,
         "at": "2026-12-12T18:10Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check PR 474 and J5577",
+          "Record recheck on J5577",
+          "Finish and report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:001"
+      ]
     },
     {
       "id": "J5613",
