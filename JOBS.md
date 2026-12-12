@@ -112,6 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5663 | any | open (after J4643) | – | – | 011 script · chief · HOS 011: Resolve opening milestones from J4643 | J4643 |
 | J5664 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J4643 via Claude Code after privacy review (a6a3cb178a) |  |
 | J5665 | mini | open (after J5640) | – | – | review · J5624: reconcile three remaining audit evidence mismatches |  |
+| J5666 | any | open (after J5665) | – | – | chief · J5624: final acceptance after evidence reconciliation |  |
 
 Recently finished:
 
