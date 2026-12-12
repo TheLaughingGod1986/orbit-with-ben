@@ -521688,13 +521688,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-12T17:57Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-12T17:54Z",
-      "result": "parked for Chief: review PR #1913 (a8c6fc2afc, OWB_2026-12-12.md + 6 Shorts lab rows + Learning 51). Decide: (1) Learning 51 test, spoken line 1 is the surprise not the title question, which conflicts with orbit-build-shorts.mdc 'Line 1 asks the title's one question' (evidence: top 3 stayed 47.5/46.2/44.4% all statement openers; every title-question opener under 40%); (2) whether J4746's sign-in hold still blocks the Studio-only Related fix on 031 Shorts QEoYKIVvKBA (today's FAULT, empty Done) and 5qw8oW5Pwpc; (3) the summary runs ~1,500 words, so FIX it to one page if wanted. Merge is the Chief's.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-12T17:54Z",
@@ -521745,6 +521745,11 @@
           "at": "2026-12-12T19:16Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-12T19:35Z",
+          "by": "codex",
+          "what": "reopened: Original audit hold verified MET by J5625 Chief review: corrected PR1913 head 44aec53fc6 confirmed merged as 4245a6dd16. Ruling jobs/reviews/J5625/DECISION.md accepts audit only; Learning51 unapproved. J5620 separate publication hold unchanged. Reopen solely to record original audit completion."
         }
       ],
       "remaining_action": "Await J5625 corrections and Chief review of the corrected audit",
@@ -521758,32 +521763,12 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 6,
-        "of": 6,
-        "at": "2026-12-12T18:03Z",
-        "by": "claudecode",
-        "plan": [
-          "Read last week's audit and rulings",
-          "Pull our 28-day and 7-day numbers",
-          "Competitor check",
-          "Shorts lab rows and two-target grades",
-          "Write the audit and learnings",
-          "Open the pull request and park for Chief"
-        ],
-        "note": "PR #1913 (a8c6fc2afc): audit OWB_2026-12-12.md, evidence folder, 6 lab rows, Learning 51 test"
-      },
       "taskKeys": [
         "OWB:029",
         "OWB:031",
         "OWB:033",
         "OWB:034"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Chief review of J5620 at PR1913 e515712290 is FIX REQUIRED. J5625 owns final evidence consistency and opener eligibility corrections due 13 Dec 18:00Z. J5620 ruling publication goes through Claude Code privacy review. Keep J5611 held until corrected audit is independently reviewed and merged; no opener exception or production approval.",
-        "check_at": "2026-12-13T18:00:00Z"
-      },
       "escalated_at": "2026-12-12T19:16Z"
     },
     {
