@@ -517601,19 +517601,28 @@
           "at": "2026-12-12T11:20Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T11:21Z",
+          "by": "macbook-2",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Reconcile PR1901 with accepted PR1900 repairs d7e33442 (Chief ruling 70a7f24f77); return one green head before merge, then verify both MacBook slots.",
+      "remaining_action": "Reconcile the repaired identity guard and MacBook additions",
       "due": "2026-12-12T18:00:00Z",
       "kind": "assembly",
       "plain": "Finishes the MacBook safeguards that keep personal email out of public code history",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-12T11:20Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-12T11:21Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Reconcile code",
+          "Verify safeguards",
+          "Open review PR",
+          "Verify approved rollout"
+        ]
       }
     },
     {
