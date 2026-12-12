@@ -26,4 +26,4 @@ Then Gemini independently checks every changed spoken/caption/description claim 
 
 Correction due 14 December 18:00 UTC; facts due 15 December 12:00 UTC; final lock-or-skip due **15 December 18:00 UTC**. This is a deadline, not permission to delay ready work. If still unready at the last deadline, explicitly skip; no fourth rewrite loop, rushed upload or movement of another film. Sunday 20 December 11:30 UTC remains a conditional one-off planning exception only. Original J5616 remains held on the named chain and publication; it is resolved only when the deliverable and published ruling are checked. PR #1917 stays unapproved until that decision. J5634 owns prior-ruling publication/merge; this review does not claim that separate merge completed.
 
-Follow-up jobs: J5648 correction → J5649 Gemini recheck → final independent Chief decision (job ID recorded in thread and queue). Original hold will retain its 15 December 18:00 UTC verification time.
+Follow-up jobs: J5648 correction → J5649 Gemini recheck → J5652 final independent Chief decision. Original hold will retain its 15 December 18:00 UTC verification time.
