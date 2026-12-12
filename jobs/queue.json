@@ -522349,9 +522349,14 @@
           "at": "2026-12-12T21:52Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-13T03:15:00Z"
+        },
+        {
+          "at": "2026-12-12T21:55Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-13T03:15:00Z"
         }
       ],
-      "remaining_action": "Finish publishing the skip rulings, then close the Venus flyby draft",
+      "remaining_action": "Finish publishing the earlier ruling, then close the skipped Venus flyby draft",
       "kind": "script",
       "backlog": "owb-dated-short",
       "rerouted_from": {
@@ -522372,7 +522377,7 @@
       },
       "hold": {
         "type": "dependency",
-        "condition": "J5652 final SKIP: v03 rejected after the final correction; no v04 or production. PR1923 publication verified merged. Retain original publication hold until J5656 publishes and Chief checks J5633 ruling 4d01ff768f, and final ruling PR1932 is merged/checked; then close original as skipped and PR1917 unmerged. Existing 15 Dec 18:00 UTC deadline retained; no pending creative lock decision.",
+        "condition": "J5652 final SKIP, ruling PR1932 merged at fea7791a7ba80f69e9cbf4182f338df1356f7743; PR1923 also verified merged. J5656 has now published J5633 as PR1931 head 4d01ff768f, awaiting Chief merge/check. Preserve publication hold until PR1931 is merged and checked; then close original as skipped and PR1917 unmerged. No v04, production or new creative review. Original 15 Dec 18:00 UTC deadline retained.",
         "check_at": "2026-12-13T03:15:00Z"
       }
     },
