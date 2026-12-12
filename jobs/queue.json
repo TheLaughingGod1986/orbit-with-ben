@@ -517143,17 +517143,22 @@
           "at": "2026-12-12T09:47Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-12T09:48Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: Global git identity and 14 studio repos (257 checkouts/worktrees) now use the role identity; 0 left on another address"
         }
       ],
-      "remaining_action": "Setting the role identity on the Mini's checkouts",
+      "remaining_action": "Adding the identity guard to jobs.py, studio.py, notes_push.py and the relay",
       "due": "2026-12-12T18:00:00Z",
       "kind": "assembly",
       "plain": "Stops the Mac mini putting Ben's personal email address on the public code history",
       "urgent": 5,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-12T09:47Z",
+        "at": "2026-12-12T09:48Z",
         "by": "claudecode",
         "plan": [
           "Set role identity in configs",
@@ -517161,7 +517166,8 @@
           "Pre-push hooks",
           "Merge API callers switched",
           "Proof commit + receipt"
-        ]
+        ],
+        "note": "Global git identity and 14 studio repos (257 checkouts/worktrees) now use the role identity; 0 left on another address"
       }
     },
     {
