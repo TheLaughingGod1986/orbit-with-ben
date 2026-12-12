@@ -519049,10 +519049,10 @@
       "stage": "script",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-12T14:51Z",
+      "eta": "2026-12-12T16:51Z",
       "created_by": "claude",
       "created_at": "2026-12-12T14:48Z",
       "result": "",
@@ -519066,6 +519066,11 @@
           "at": "2026-12-12T14:49Z",
           "by": "relay",
           "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (no Claude run for 419 min (heartbeat 2026-12-11T21:51:38Z)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-12-12T14:51Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Write v05 fixing each listed finding, map every fix, open a PR, then queue a non-writer changed-line check",
@@ -519079,7 +519084,15 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true
+      "open_claim": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-12T14:51Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J5587",
