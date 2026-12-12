@@ -1,5 +1,5 @@
 {
-  "next_id": 5627,
+  "next_id": 5628,
   "jobs": [
     {
       "id": "J0001",
@@ -435430,6 +435430,11 @@
           "at": "2026-12-11T19:05Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-11T22:45:00Z"
+        },
+        {
+          "at": "2026-12-12T19:07Z",
+          "by": "relay",
+          "what": "condition verification queued: J5627"
         }
       ],
       "remaining_action": "Wait for elected Chief to reopen J5305, accept its HOS evidence PR, close J3532, and lift HOS holds before codex reviews the plates",
@@ -435451,10 +435456,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (claudecode J5531, 2026-12-11T19:10Z; prior gemini J5458 03:02Z). Progress: J5305 privacy-checked rewrite evidence HOS PR #1026 merged 08:10Z (HOS main e6eb2811). Still unmet: J5305 and J3532 BLOCKED (J5305 recheck J5513 16:29Z UNMET, next 22:30Z: J5485/J5486 blocked; OWB PRs #1884 82389df2, #1885 fe105e98, #1887 54f74bb5 OPEN unmerged; no cloud HOS clone-discard receipt). No elected-Chief close of J3532 or lifting of HOS holds J4643/J5202/J5296 (J5202 rechecked NOT MET by J5527 18:59Z). Chief next: merge/accept #1884/#1885/#1887, reopen and close J5305, close J3532, lift HOS holds, then reopen J4643 for an independent codex gpt-6-astra review (not claude/claudecode/gemini). HOS 011 records intact (J4642 manifest 32b5fc5c). GBP 0, 0 credits.",
-        "check_at": "2026-12-11T22:45:00Z",
+        "check_at": "2026-12-12T20:07:27+00:00",
         "last_recheck": "J5531",
         "checked_at": "2026-12-11T19:05:05+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5627"
       }
     },
     {
@@ -522727,6 +522733,37 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J5627",
+      "title": "Verify condition for J4643",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4643: NOT MET (claudecode J5531, 2026-12-11T19:10Z; prior gemini J5458 03:02Z). Progress: J5305 privacy-checked rewrite evidence HOS PR #1026 merged 08:10Z (HOS main e6eb2811). Still unmet: J5305 and J3532 BLOCKED (J5305 recheck J5513 16:29Z UNMET, next 22:30Z: J5485/J5486 blocked; OWB PRs #1884 82389df2, #1885 fe105e98, #1887 54f74bb5 OPEN unmerged; no cloud HOS clone-discard receipt). No elected-Chief close of J3532 or lifting of HOS holds J4643/J5202/J5296 (J5202 rechecked NOT MET by J5527 18:59Z). Chief next: merge/accept #1884/#1885/#1887, reopen and close J5305, close J3532, lift HOS holds, then reopen J4643 for an independent codex gpt-6-astra review (not claude/claudecode/gemini). HOS 011 records intact (J4642 manifest 32b5fc5c). GBP 0, 0 credits.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4643 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-12T19:07Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-12T19:07Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for elected Chief to reopen J5305, accept its HOS evidence PR, close J3532, and lift HOS holds before codex reviews the plates",
+      "kind": "review",
+      "recheck_of": "J4643",
+      "due": "2026-12-12T12:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
