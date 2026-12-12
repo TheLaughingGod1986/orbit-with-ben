@@ -115,7 +115,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5622 | any | open | – | – | 020 topic · chief · WW2 020: Chief disposition after J5603 independent review | J5603 |
 | J5623 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5621 via Claude Code after privacy review (f4907f9b1d) |  |
 | J5624 | mini | open | – | – | review · Weekly HOS audit: our YouTube numbers + competitors -> next-video improvements |  |
-| J5625 | mini | claimed | claudecode | 2026-12-12T20:59Z | review · J5620 final corrections: evidence consistency and eligible opener cohort | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1913 |
+| J5625 | mini | blocked | claudecode | – | review · J5620 final corrections: evidence consistency and eligible opener cohort | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1913 |
 
 Recently finished:
 
