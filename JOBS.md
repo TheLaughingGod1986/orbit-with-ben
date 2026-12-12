@@ -116,6 +116,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5671 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5661 via Claude Code after privacy review (d4bb1e3ec0) |  |
 | J5672 | mini | open (after J5663) | – | – | 011 script · script · HOS 011: Draft a compliant anesthesia opening | J5663 |
 | J5673 | mini | open | – | – | studio · First-day check at 6 h: "De Havilland Mosquito: Why It Was Made of Wood" (9YeKm3e2xto) |  |
+| J5674 | gemini | open (after J5672) | – | – | 011 sources · facts · HOS 011: Check the revised anesthesia opening claims | J5663 |
 
 Recently finished:
 
