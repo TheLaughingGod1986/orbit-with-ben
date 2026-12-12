@@ -376725,10 +376725,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-12T18:05Z",
+      "eta": "2026-12-12T20:05Z",
       "created_by": "gemini",
       "created_at": "2026-11-28T16:43Z",
       "result": "",
@@ -376762,6 +376762,11 @@
           "at": "2026-12-12T18:04Z",
           "by": "relay",
           "what": "reopened: its start time 2026-12-12T18:00:00Z has come (release-at-time hold)"
+        },
+        {
+          "at": "2026-12-12T18:05Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Wait until 2026-12-12T18:00:00Z, then run read-only Rule 41 / Learning 43 readout reporting mature 7d windows and naming immature/unscheduled ones without treating them as failures",
@@ -376775,7 +376780,15 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true
+      "open_claim": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-12T18:05Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J4030",
