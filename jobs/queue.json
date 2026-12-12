@@ -519338,9 +519338,14 @@
           "at": "2026-12-12T15:05Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T15:06Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Confirm nonce in #219 pairs (or 24h cutoff 2026-12-12T15:05Z), delete iCloud file and private link, and record cleanup",
+      "remaining_action": "Checking whether the phone link was used",
       "kind": "review",
       "recheck_of": "J5503",
       "due": "2026-12-11T17:00:00+00:00",
@@ -519355,11 +519360,15 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-12T15:05Z",
+        "of": 4,
+        "at": "2026-12-12T15:06Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check nonce in #219 / cutoff",
+          "Delete the two link files",
+          "Record cleanup on #1775",
+          "Record hold result"
+        ]
       }
     }
   ],
