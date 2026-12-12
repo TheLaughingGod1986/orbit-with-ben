@@ -522134,19 +522134,31 @@
           "at": "2026-12-12T18:41Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T18:41Z",
+          "by": "claudecode",
+          "what": "step 0 of 6 done: Claimed; working on PR #1913 branch j5611-weekly-audit"
         }
       ],
-      "remaining_action": "Correct the audit evidence and define a small future opening-line test",
+      "remaining_action": "Correct PR #1913 audit per Chief FIX REQUIRED",
       "due": "2026-12-13T18:00:00Z",
       "kind": "review",
       "plain": "Correct the Orbit weekly audit and define a fair test of its opening lines",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-12T18:34Z",
-        "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "of": 6,
+        "at": "2026-12-12T18:41Z",
+        "by": "claudecode",
+        "plan": [
+          "Read audit + Chief points",
+          "Fix arithmetic, J4746, retention text",
+          "Cut-field evidence + estimates",
+          "Learning 51 + prospective design",
+          "One-page trim + appendix + provenance",
+          "Push PR, park for Chief"
+        ],
+        "note": "Claimed; working on PR #1913 branch j5611-weekly-audit"
       },
       "rerouted_from": {
         "needs": "any",
@@ -522155,7 +522167,10 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true
+      "open_claim": true,
+      "taskKeys": [
+        "OWB:029"
+      ]
     },
     {
       "id": "J5621",
