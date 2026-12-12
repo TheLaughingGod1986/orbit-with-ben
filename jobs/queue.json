@@ -515872,16 +515872,21 @@
           "at": "2026-12-12T00:06Z",
           "by": "claudecode",
           "what": "step 0 of 4 done: Read Chief FIX ruling; working on PR #1897 branch in ~/_desk/J5551/wt"
+        },
+        {
+          "at": "2026-12-12T00:09Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: PR #1897 af56e06da1: code is stateless HMAC(BOARD_KEY, 2 s slot); single use + 5-tries/10-min cap are atomic GitHub label creates (201/422); refused taps go to the function log, not #219; race tests pass (110 board tests OK); preview redeployed"
         }
       ],
-      "remaining_action": "Fix concurrent code redemption and attempt limits on PR #1897",
+      "remaining_action": "Chief review of PR #1897 at af56e06da1, then merge + production deploy + fresh pair link",
       "due": "2026-12-12T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixes the board so Ben's phone stays linked when he opens it from the Home Screen, and sends him a fresh link",
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-12T00:06Z",
+        "at": "2026-12-12T00:09Z",
         "by": "claudecode",
         "plan": [
           "Pick an atomic single-use primitive",
@@ -515889,7 +515894,7 @@
           "Race tests + README",
           "Return PR for Chief review"
         ],
-        "note": "Read Chief FIX ruling; working on PR #1897 branch in ~/_desk/J5551/wt"
+        "note": "PR #1897 af56e06da1: code is stateless HMAC(BOARD_KEY, 2 s slot); single use + 5-tries/10-min cap are atomic GitHub labe"
       }
     },
     {
