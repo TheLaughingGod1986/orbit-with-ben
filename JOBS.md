@@ -117,6 +117,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5672 | mini | open (after J5663) | – | – | 011 script · script · HOS 011: Draft a compliant anesthesia opening | J5663 |
 | J5673 | mini | claimed | gemini | 2026-12-12T23:22Z | studio · First-day check at 6 h: "De Havilland Mosquito: Why It Was Made of Wood" (9YeKm3e2xto) |  |
 | J5674 | gemini | open (after J5672) | – | – | 011 sources · facts · HOS 011: Check the revised anesthesia opening claims | J5663 |
+| J5675 | any | open (after J5674) | – | – | 011 script · chief · HOS 011: Lock the repaired anesthesia opening and bounded VO scope | J5663 |
 
 Recently finished:
 
