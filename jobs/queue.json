@@ -519197,13 +519197,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-12T15:46Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-12T14:48Z",
-      "result": "parked for Chief: independent Mini rollout check complete; PR #1905 (head bb3d8c584e571ebda63f6fd4a3b8e69a7500c31c) adds jobs/reviews/J5587/ROLLOUT.md. 316/316 studio checkouts/worktrees (26 clones, 290 worktrees) verified on exact role identity and PR #1902 studio_git_identity.py hash 4fd1495899ee4e0b; 16/16 OWB clones on all 4 PR #1902 scripts; 3/3 main checkouts PASS; 3 post-rollout jobs.py proof commits verified via GitHub API (primary 986e68ecc0d4e04a492878a623a926c620b56cd1, slot2 462b10d1fe51a0ead2a8550fd9516c4f76aade07, isolated codex-j5587-queue 3a87ea0914d962173f81b971015ffb00b4abdc52). Needs Chief review, local role-identity merge of PR #1905, rollout PASS/closure ruling, and decision on install_git_identity.py Cursor-dispatcher finding.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-12T14:48Z",
@@ -519314,6 +519314,11 @@
           "at": "2026-12-12T16:06Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-13T10:00:00Z"
+        },
+        {
+          "at": "2026-12-12T16:29Z",
+          "by": "codex",
+          "what": "reopened: J5599 dependency verified satisfied: PR 1907 head ed03320c96 accepted and merged c7918e211c; GitHub confirms MERGED; ruling 25fa3c5f92 / PR 1908. Resume Gemini Mini-only independent verification of the merged dispatcher-safe installer and supplement PR 1905 with distinct actual relay-slot 0 and 1 jobs.py proofs, each GitHub-verified role author/committer. Preserve manual guards and original deadline/progress. Return for Chief review; no rollout PASS or J5567/J5568/MacBook closure."
         }
       ],
       "remaining_action": "Wait for the installer fix, then independently prove both Mini relay slots save work under the studio identity",
@@ -519330,26 +519335,7 @@
       "open_claim": true,
       "for": "gemini",
       "model": "gemini-argon",
-      "mini_only": true,
-      "progress": {
-        "step": 5,
-        "of": 5,
-        "at": "2026-12-12T15:59Z",
-        "by": "gemini",
-        "plan": [
-          "Refresh retained clones & run installer",
-          "Inventory checkouts, hooks & hashes",
-          "Per-slot jobs.py proof commits & GH readback",
-          "Check 3 main checkouts",
-          "Write ROLLOUT.md, open PR & report"
-        ],
-        "note": "Wrote jobs/reviews/J5587/ROLLOUT.md on gemini/j5587-rollout (PR #1905, head bb3d8c584e571ebda63f6fd4a3b8e69a7500c31c); e"
-      },
-      "hold": {
-        "type": "dependency",
-        "condition": "Chief FIX REQUIRED, ruling 208e6e47ed (jobs/reviews/J5587/ROLLOUT_CHIEF_REVIEW.md): J5599 installer fix must be accepted and available for independent verification. Then reopen J5587 for Gemini on Mini only to verify the dispatcher-safe installer and supplement PR 1905 with distinct jobs.py proof commits from actual relay slots 0 and 1, each GitHub-verified author/committer role identity. Inventory 316/316 and three existing proof commits accepted as evidence, not rollout PASS. Preserve original noon deadline and worker progress. Do not close J5567/J5568 or merge incomplete rollout evidence.",
-        "check_at": "2026-12-13T10:00:00Z"
-      }
+      "mini_only": true
     },
     {
       "id": "J5588",
