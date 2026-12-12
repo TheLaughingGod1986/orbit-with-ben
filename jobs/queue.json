@@ -515815,13 +515815,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-12T00:05Z",
-      "eta": "2026-12-12T02:05Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-11T23:29Z",
-      "result": "",
+      "result": "parked for Chief: PR #1897 revised at af56e06da1 per the 11 Dec FIX ruling. (1) The code is no longer stored: it is HMAC(BOARD_KEY, 2-second slot), checked against the last 10 min of slots. (2) Single use and the attempt cap are atomic GitHub label create-if-absent calls (claimOnce in api/checks.js; 201 created / 422 exists): board-link-used-<slot>, and board-link-try-<window>-1..5 taken BEFORE a guess is checked, so overlapping requests on any number of Cloudflare instances get exactly one success per code and at most 5 checked guesses per 10 min. No #219 body write on code redeem. (3) Refused taps are logged to the function log (device kind, card, host, hashed IP), no longer written to #219, so they can't overwrite approvals; this departs from brief item 3 (audit in the store) because the issue body has no compare-and-swap. (4) New deterministic overlap tests (4 parallel redeems of one code: exactly one 200; 8 parallel wrong guesses: 5x401 + 3x429; redeem writes nothing to the store); board suites 110 tests OK (4 skipped). README updated, cause described as likely not proven. Unverified until production: that the board's BOARD_GH_TOKEN may create labels (fine-grained Issues write covers it; if not, claimOnce throws and the code box answers 500 while pair links still work). Labels accumulate (one per used code, up to 5 per 10-min window of wrong codes); safe to delete. Preview redeployed at j5551-link-code.studio-kanban.pages.dev (no secrets there, so /api/pair answers not set up). Needs Chief review, merge, production deploy; then reopen for claudecode to mint the pair link into Link iPhone to the board.html. Open taps unchanged.",
       "history": [
         {
           "at": "2026-12-11T23:29Z",
@@ -515877,6 +515877,11 @@
           "at": "2026-12-12T00:09Z",
           "by": "claudecode",
           "what": "step 3 of 4 done: PR #1897 af56e06da1: code is stateless HMAC(BOARD_KEY, 2 s slot); single use + 5-tries/10-min cap are atomic GitHub label creates (201/422); refused taps go to the function log, not #219; race tests pass (110 board tests OK); preview redeployed"
+        },
+        {
+          "at": "2026-12-12T00:09Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: PR #1897 revised at af56e06da1 per the 11 Dec FIX ruling. (1) The code is no longer stored: it is HMAC(BOARD_KEY, 2-second slot), checked against the last 10 min of slots. (2) Single use and the attempt cap are atomic GitHub label create-if-absent calls (claimOnce in api/checks.js; 201 created / 422 exists): board-link-used-<slot>, and board-link-try-<window>-1..5 taken BEFORE a guess is checked, so overlapping requests on any number of Cloudflare instances get exactly one success per code and at most 5 checked guesses per 10 min. No #219 body write on code redeem. (3) Refused taps are logged to the function log (device kind, card, host, hashed IP), no longer written to #219, so they can't overwrite approvals; this departs from brief item 3 (audit in the store) because the issue body has no compare-and-swap. (4) New deterministic overlap tests (4 parallel redeems of one code: exactly one 200; 8 parallel wrong guesses: 5x401 + 3x429; redeem writes nothing to the store); board suites 110 tests OK (4 skipped). README updated, cause described as likely not proven. Unverified until production: that the board's BOARD_GH_TOKEN may create labels (fine-grained Issues write covers it; if not, claimOnce throws and the code box answers 500 while pair links still work). Labels accumulate (one per used code, up to 5 per 10-min window of wrong codes); safe to delete. Preview redeployed at j5551-link-code.studio-kanban.pages.dev (no secrets there, so /api/pair answers not set up). Needs Chief review, merge, production deploy; then reopen for claudecode to mint the pair link into Link iPhone to the board.html. Open taps unchanged."
         }
       ],
       "remaining_action": "Chief review of PR #1897 at af56e06da1, then merge + production deploy + fresh pair link",
