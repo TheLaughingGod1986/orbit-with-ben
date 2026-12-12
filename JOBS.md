@@ -117,6 +117,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5625 | mini | blocked | claudecode | – | review · J5620 final corrections: evidence consistency and eligible opener cohort | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1913 |
 | J5626 | mini | open | – | – | review · Verify condition for J5202 |  |
 | J5627 | mini | claimed | claudecode | 2026-12-12T21:10Z | review · Verify condition for J4643 |  |
+| J5628 | mini | open | – | – | 031 upload · studio · OWB 031: verify and finish solar-wind Related link after J5623 |  |
 
 Recently finished:
 
