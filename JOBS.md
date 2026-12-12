@@ -119,10 +119,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5676 | mini | open (after J5675) | – | – | 011 vo · vo · HOS 011: Record only the locked replacement anesthesia opening | J5663 |
 | J5677 | mini | open (after J5676) | – | – | 011 vo · review · HOS 011: Accept the replacement anesthesia opening VO | J5663 |
 | J5678 | mini | open (after J5677) | – | – | 011 picture · for claudecode · assembly · HOS 011: Retime anesthesia opening and downstream cues after accepted VO | J5663 |
-| J5680 | mini | claimed | codex | 2026-12-12T23:58Z | for codex · assembly · Publish J5663 via Claude Code after privacy review (36642deb10) |  |
 
 Recently finished:
 
+- J5680 done: Publish J5663 via Claude Code after privacy review (36642deb10) (Chief review accepted: HOS PR1035 head 36642deb merged on main as fa34ea94d2fdc81b69d3d43bb06cfea6fcd1062d with role identity. Whole diff privacy-clean; seven input hashes matched; CI green. Accept bounded Part01 commission and close J5663 to release J5672. J4643/J4644 stay held; no film PASS or spend.)
 - J5679 done: Verify condition for J5663 (done)
 - J5673 done: First-day check at 6 h: "De Havilland Mosquito: Why It Was Made of Wood" (9YeKm3e2xto) ("De Havilland Mosquito: Why It Was Made of Wood" (9YeKm3e2xto) · Field Order History · long · went live Sat 12 Dec 17:00 London
 At 6 h: views 5 · Studio rank 1 of 7 · impressions 11 · click rate 0.0% · average viewed 0.0%
@@ -145,4 +145,3 @@ Done (2026-12-12T23:08Z, gemini): J5673 read-only Studio 6h check, 12 Dec 23:05-
 - J5660 cancelled: Packaging panel decision: Solar Orbiter Venus flyby dated Short v03 paper package (title, frame-0 caption, cover text, hook, question, alt, description, tags, parent) at PR #1917 ada0c1d3b5; no art exists, judge text only, no 168 px claim ()
 - J5659 cancelled: Packaging panel (cursor): Solar Orbiter Venus flyby dated Short v03 paper package (title, frame-0 caption, cover text, hook, question, alt, description, tags, parent) at PR #1917 ada0c1d3b5; no art exists, judge text only, no 168 px claim ()
 - J5658 cancelled: Packaging panel (gemini): Solar Orbiter Venus flyby dated Short v03 paper package (title, frame-0 caption, cover text, hook, question, alt, description, tags, parent) at PR #1917 ada0c1d3b5; no art exists, judge text only, no 168 px claim ()
-- J5657 cancelled: Packaging panel (codex): Solar Orbiter Venus flyby dated Short v03 paper package (title, frame-0 caption, cover text, hook, question, alt, description, tags, parent) at PR #1917 ada0c1d3b5; no art exists, judge text only, no 168 px claim ()
