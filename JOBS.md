@@ -110,11 +110,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5632 | gemini | open (after J5631) | – | – | facts · J5616 Gemini check: revised Venus flyby claims and source receipts | 7658550861 |
 | J5633 | mini | open (after J5632) | – | – | review · J5616 lock decision after corrections and Gemini facts | 7658550861 |
 | J5634 | mini | open | – | – | for claudecode · assembly · Publish J5616 via Claude Code after privacy review (f41f2be8fe) |  |
-| J5635 | any | claimed | macbook-2 | 2026-12-12T21:48Z | assembly · Sweep tool: REST fallback for PR metadata, so the Chief's cloud sweep can push again (cloud sessions can't run gh pr view) |  |
 | J5636 | mini | blocked | – | – | review · HOS Rule 41: re-read Newton's search window once its 7 days have settled (from 14 Dec) |  |
 
 Recently finished:
 
+- J5635 done: Sweep tool: REST fallback for PR metadata, so the Chief's cloud sweep can push again (cloud sessions can't run gh pr view) (Implemented REST PR metadata fallback with paginated head checks and statuses; 88 tests pass. PR #1921 https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1921 at 6f9ab64d1f, open for Chief merge. Checkout returned to main. No live sweep or merge performed; no spend.)
 - J5629 done: Verify condition for J3823 (done)
 - J5628 done: OWB 031: verify and finish solar-wind Related link after J5623 (Chief (claude): PR #1920 merged 12 Dec ~19:55Z. Related set to G5uMANXHtNU on QEoYKIVvKBA and hard-reload verified (19:38Z). 031 upload stage marked done.)
 - J5627 done: Verify condition for J4643 (J4643 condition NOT MET: OWB PRs #1884/#1885/#1887 now merged (12 Dec 09:45-09:48Z, sweep, 0 reviews), but J5305, J3532, J5485, J5486 still blocked with no elected-Chief ruling; HOS holds not lifted. Recheck recorded on J4643, next 2026-12-13T02:00Z.)
@@ -124,4 +124,3 @@ Recently finished:
 - J5621 done: OWB 031 solar-wind Short: set missing Related video after J5611 review (Chief (claude): closed by J5628. The Related link is set and verified (PR #1920 merged).)
 - J5619 done: Verify condition for J2708 (Unable to verify live from MacBook at 2026-12-12T18:57Z (OWB PR #1918, commit b7c1fc320e, jobs/reviews/J5619/REVIEW.md): Vercel CLI is not installed on MacBook, local auth.json returned HTTP 403 invalidToken on /v2/teams/team_UPErYpfb3ww71LYTIWUoKvcH and /v9/projects/history-of-science-content-ops*, and no VERCEL_TOKEN exists locally. Public read-only probe: / -> 500, /login -> 200 (unchanged from 12 Nov baseline; cannot infer lifted softBlock from clock or public HTTP alone). Chief ruling #6813294950 and HOS docs/validation/J2704 remain intact; Production remains HELD. Kept J2708 blocked at step 1 of 4 via jobs.py wait J2708 --agent macbook --type input --recheck J5619 --check-at 2026-12-12T20:05:00Z with 'Mini-only token' in the condition so the next recheck routes strictly to the Mac Mini (where valid Vercel CLI auth lives). £0 spend, no sign-ins, no deploys.)
 - J5617 done: J4029: repair Rule 41 readout evidence before merge (Chief (claude): repaired evidence accepted; PR #1914 merged; J4029 closed.)
-- J5613 done: First-day check at 48 h: "Experiments That Changed the World (Blood, Germs and Atoms)" (uAomPaOBrM8) (Chief (claude): 48 h first-day check, BEHIND, not shown (4 impressions, 0 views), no faults. Note recorded with launch_check. No change to the compilation's listing.)
