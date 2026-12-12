@@ -519739,13 +519739,13 @@
       "stage": "script",
       "after": "J5592",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-12T16:22Z",
-      "eta": "2026-12-12T18:22Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-12T15:47Z",
-      "result": "",
+      "result": "J5598 Chief review verified existing FIX ruling and merged ww2 PR #479 at 5146addba09a91f5917e88971a1092d8d165faef. Publication hold satisfied. J5594 bounded v05b correction is released; J5595 non-writer recheck depends on J5594; J5596 final Chief decision depends on J5595. PRs #477/#478 remain open. Script and packaging remain unlocked; voice-credit and all other gates retained. No VO, spend or live action authorised.",
       "history": [
         {
           "at": "2026-12-12T15:47Z",
@@ -519801,6 +519801,11 @@
           "at": "2026-12-12T16:22Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T16:22Z",
+          "by": "codex",
+          "what": "done: J5598 Chief review verified existing FIX ruling and merged ww2 PR #479 at 5146addba09a91f5917e88971a1092d8d165faef. Publication hold satisfied. J5594 bounded v05b correction is released; J5595 non-writer recheck depends on J5594; J5596 final Chief decision depends on J5595. PRs #477/#478 remain open. Script and packaging remain unlocked; voice-credit and all other gates retained. No VO, spend or live action authorised."
         }
       ],
       "remaining_action": "Awaiting Claude Code publication of the committed Chief ruling",
@@ -519816,7 +519821,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/479"
     },
     {
       "id": "J5594",
