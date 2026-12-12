@@ -524135,19 +524135,31 @@
           "at": "2026-12-12T20:44Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T20:45Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "HOS 008: T051 read-only result check",
+      "remaining_action": "Reload HOS Studio on CDP 9460, verify channel UCXp7HkBIl1LgaznXuZHJyRg and video YqCWYlv_LCY, and inspect T051 read-only",
       "kind": "studio",
       "plain": "Reading the lightning film thumbnail test result",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-12T20:44Z",
+        "of": 4,
+        "at": "2026-12-12T20:45Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Reload HOS Studio and inspect T051 read-only",
+          "Record status, shares and screenshot via ledger helper",
+          "Commit ledger/evidence from clean worktree",
+          "Report on HOS desk and close J5642"
+        ]
+      },
+      "taskKeys": [
+        "HOS:008"
+      ]
     },
     {
       "id": "J5643",
