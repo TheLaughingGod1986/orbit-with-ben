@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T15:20Z",
+  "updatedAt": "2026-12-12T19:21Z",
   "about": "Topic score (Ben, 30 Nov 2026): search, competition and busy, 2 points each, out of 6. Needs 6 to pass; 5 only with an angle fewer than five recent videos used; 4 or less is not made. Search and competition: vidIQ keyword research on the searched name. Busy: English long videos (over 4 min) on the topic per day over the last 7 days (vidIQ YouTube search, newest first); a 100k+ subscriber channel's long film on it in those 7 days scores 0. searchMonthly null with belowFloor true means vidIQ shows under 750 (unmeasured), which scores 0. Lane checks 7 days and 48 hours before air replace the busy number. The board's Score tab reads this through scripts/scorecard.py, which adds each video's 48-hour result from the channel's Studio read. Rules: ww2-channel 00_Brand/PLAYBOOK.md section 7 step 5; HOS and Orbit studio/RULES.md.",
   "rules": {
     "searchPass": 10000,
@@ -1216,16 +1216,15 @@
     {
       "id": "WW2:idea-bletchley",
       "channel": "ww2",
-      "film": "",
-      "title": "Bletchley Park: the machines that broke Enigma",
+      "film": "020",
+      "title": "Bletchley Park: How Was Enigma Cracked?",
       "phrase": "bletchley park",
       "score": {
-        "at": "2026-12-01",
-        "searchMonthly": 30164,
-        "competition": 47,
-        "busyPerDay": 10.0,
+        "at": "2026-12-12",
+        "searchMonthly": 28309,
+        "competition": 50,
         "bigChannel": false,
-        "basis": "Weekly search research (J3231). About 10 English longs over 4 min in ~1.5 days to 30 Nov (Enigma/Bletchley, mostly channels under 1k); loose match. Red this week; re-check Mondays.",
+        "basis": "J5601 fresh vidIQ receipt, independently audited J5603: growth -55.5%; PK/IN/TR 20% each. US countryVolume null and separate US lookup no data (unknown, not zero). J5622 NO-GO: audience unsupported. Historical broad score retained in scoreHistory; exact-query gaps/volumes unchanged.",
         "gap": {
           "phrase": "how was enigma cracked at bletchley park",
           "weak": 4,
@@ -1237,7 +1236,10 @@
           "weak": 9,
           "at": "2026-12-11",
           "basis": "vidIQ YouTube search, US, relevance, top 10 (11 Dec 14:5xZ, J5451). 9 of 10 beatable: old (3+ yr) Smithsonian 2015, CNET 2016, Numberphile 2013, WillieWillieHarrySte 2010, Jared Owen 2021; small Ingenious 2023 (4.4k); off-target Zack D. Films Short, Unreal History Short, Imitation Game movie clip. Strong: Veritasium Sept 2026 (22.7M views, 21.5M subs). Exact-query volume under 750 a month for both 'how was enigma cracked' (competition 46) and 'how was enigma cracked at bletchley park' (no competition read)."
-        }
+        },
+        "busyRealPerDay": 1.0,
+        "topMarkets": "PK, IN, TR",
+        "usMonthly": null
       },
       "laneChecks": [
         {
@@ -1246,9 +1248,39 @@
           "bigChannel": false,
           "lane": "green",
           "basis": "vidIQ 'bletchley park enigma', last 7 days: 3 English longs from 1k+ channels over 5.2 days; no 100k+ channel."
+        },
+        {
+          "at": "2026-12-12",
+          "busyRealPerDay": 1.0,
+          "bigChannel": false,
+          "lane": "green",
+          "basis": "J5603 independent audit of J5601: 5-7 English/on-topic 1k+ longs / 7 days = 0.71-1.00/day; conservative upper bound, no 100k+ channel. Does not override audience NO-GO."
         }
       ],
-      "note": "3 Dec score decision (Chief, claude): 6/6. Started as WW2 020."
+      "note": "J5622 Chief decision, 12 Dec: NO-GO; returned WW2:020 to backlog. No reserved slot, production or art approval. New qualifying audience evidence and fresh Chief decision required to revive; no repeated evidence loop or rewrite. J5596/J5451 records and all downstream gates preserved.",
+      "scoreHistory": [
+        {
+          "at": "2026-12-01",
+          "searchMonthly": 30164,
+          "competition": 47,
+          "busyPerDay": 10.0,
+          "bigChannel": false,
+          "basis": "Weekly search research (J3231). About 10 English longs over 4 min in ~1.5 days to 30 Nov (Enigma/Bletchley, mostly channels under 1k); loose match. Red this week; re-check Mondays.",
+          "gap": {
+            "phrase": "how was enigma cracked at bletchley park",
+            "weak": 4,
+            "at": "2026-12-09",
+            "basis": "vidIQ YouTube search, US, relevance, top 10 (9 Dec 23:xxZ), film 020: 4 of 10 beatable (old: Smithsonian 2015, CNET 2016, Numberphile 2013; small: Lest we forget 5.9k). Passes the 3 bar, but Veritasium's Sept 2026 film (22.7M views, 21.5M subs) dominates the page; Epic History, History Hit, Timeline and War Stories also rank. Hardest of the three to win."
+          },
+          "gapShort": {
+            "phrase": "how was enigma cracked",
+            "weak": 9,
+            "at": "2026-12-11",
+            "basis": "vidIQ YouTube search, US, relevance, top 10 (11 Dec 14:5xZ, J5451). 9 of 10 beatable: old (3+ yr) Smithsonian 2015, CNET 2016, Numberphile 2013, WillieWillieHarrySte 2010, Jared Owen 2021; small Ingenious 2023 (4.4k); off-target Zack D. Films Short, Unreal History Short, Imitation Game movie clip. Strong: Veritasium Sept 2026 (22.7M views, 21.5M subs). Exact-query volume under 750 a month for both 'how was enigma cracked' (competition 46) and 'how was enigma cracked at bletchley park' (no competition read)."
+          },
+          "decisionNote": "3 Dec score decision (Chief, claude): 6/6. Started as WW2 020."
+        }
+      ]
     },
     {
       "id": "WW2:idea-atlanticwall",
