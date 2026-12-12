@@ -12,6 +12,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from unittest import mock
 
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
@@ -29,11 +30,34 @@ def sh(*a, cwd=None, env=None):
     return subprocess.run(a, cwd=cwd, env=e, check=True, capture_output=True, text=True).stdout.strip()
 
 
+class FixtureIsolationTest(unittest.TestCase):
+    def test_config_environment_restored_even_when_setup_fails(self):
+        keys = ("GIT_CONFIG_GLOBAL", "GIT_CONFIG_SYSTEM")
+        for original in ({}, {key: "/original/config" for key in keys}):
+            with self.subTest(original=bool(original)), mock.patch.dict(os.environ):
+                for key in keys:
+                    os.environ.pop(key, None)
+                os.environ.update(original)
+                case = SafeMergeTest("test_empty_checks")
+                case.setUp()
+                case.tearDown()
+                case.doCleanups()
+                self.assertEqual({key: os.environ[key] for key in keys if key in os.environ}, original)
+                case = SafeMergeTest("test_empty_checks")
+                with mock.patch(__name__ + ".sh", side_effect=RuntimeError("setup failed")):
+                    with self.assertRaises(RuntimeError):
+                        case.setUp()
+                case.doCleanups()
+                self.assertEqual({key: os.environ[key] for key in keys if key in os.environ}, original)
+
+
 class SafeMergeTest(unittest.TestCase):
     def setUp(self):
-        os.environ["GIT_CONFIG_GLOBAL"] = "/dev/null"
-        os.environ["GIT_CONFIG_SYSTEM"] = "/dev/null"
+        config_env = mock.patch.dict(os.environ, {"GIT_CONFIG_GLOBAL": "/dev/null", "GIT_CONFIG_SYSTEM": "/dev/null"})
+        config_env.start()
+        self.addCleanup(config_env.stop)
         self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
         t = pathlib.Path(self.tmp.name)
         self.bare = t / "remote.git"
         self.work = t / "work"
@@ -140,6 +164,24 @@ class SafeMergeTest(unittest.TestCase):
         gh, calls = self.fake(self.pr(number=694, url=f"https://github.com/{SLUG}/pull/694"))
         self.assertStop(["--expect-check", "tests"], gh, "protected studio thread", pr=694)
         self.assertEqual(calls, [])
+
+    def test_registry_and_thread_settings_protect_current_and_legacy(self):
+        import channels
+        studio_name = channels.studio_github().rsplit("/", 1)[-1]
+        self.assertIn(99, sm.protected_threads(studio_name))
+        config = json.loads((HERE / "thread.json").read_text())
+        self.assertIn(config["number"], sm.protected_threads(studio_name))
+        with mock.patch.object(channels, "all_channels", return_value=[
+            {"slug": "sample", "repo": {"url": "https://github.com/acme/sample.git"}}
+        ]), mock.patch.object(channels, "desk", return_value={"number": 321}):
+            self.assertEqual(sm.protected_threads("sample"), {321})
+            self.assertEqual(sm.protected_threads("unrelated"), set())
+
+    def test_unreadable_thread_settings_refuse(self):
+        import channels
+        with mock.patch.object(channels, "studio_github", side_effect=ValueError("bad settings")):
+            with self.assertRaisesRegex(sm.Stop, "settings could not be read"):
+                sm.protected_threads("sample")
 
     # --- checks
     def test_empty_checks(self):

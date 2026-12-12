@@ -21,6 +21,7 @@ Prints hashes, counts and names only, never identity literals.
 import argparse
 import json
 import os
+import pathlib
 import re
 import subprocess
 import sys
@@ -30,7 +31,6 @@ DOMAINS = "gmail|googlemail|outlook|hotmail|live|icloud|yahoo|protonmail|proton"
 PAT = re.compile(rf"[A-Za-z0-9._%+-]+@({DOMAINS})\\?\.(com|me|co\.uk)".encode(), re.I)
 ROLE_RE = re.compile(r"^acct-[0-9a-f]{12}@example\.invalid$")
 NOREPLY_RE = re.compile(r"^((\d+\+)?[A-Za-z0-9-]+@users\.noreply\.github\.com|noreply@github\.com)$")
-PROTECTED = {"orbit-with-ben": {99}, "history-of-science": {694}}   # studio thread / HOS desk issues
 GREEN = {"SUCCESS", "SKIPPED", "NEUTRAL"}
 REMOTE_RE = re.compile(r"^(?:https://github\.com/|git@github\.com:|ssh://git@github\.com/)([^/]+)/([^/]+?)(?:\.git)?/?$")
 
@@ -39,6 +39,31 @@ class Stop(Exception):
     def __init__(self, msg, code=1):
         super().__init__(msg)
         self.code = code
+
+
+def protected_threads(name):
+    """Resolve current and historical studio threads and channel desks from their settings.
+
+    Repository names are used consistently with the remote binding check below.
+    Unreadable settings refuse a merge rather than silently dropping protection.
+    """
+    import channels
+    try:
+        protected = set()
+        studio_name = channels.studio_github().rsplit("/", 1)[-1]
+        if name.lower() == studio_name.lower():
+            config = json.loads(pathlib.Path(__file__).with_name("thread.json").read_text())
+            protected.add(int(config["number"]))
+            protected.update(int(item["number"]) for item in config.get("previous", []))
+        for channel in channels.all_channels():
+            repo_name = channel["repo"]["url"].rstrip("/").rsplit("/", 1)[-1].removesuffix(".git")
+            if name.lower() == repo_name.lower():
+                desk = channels.desk(channel["slug"])
+                if desk.get("number") is not None:
+                    protected.add(int(desk["number"]))
+        return protected
+    except (OSError, ValueError, KeyError, TypeError) as exc:
+        raise Stop("STOP: protected thread settings could not be read") from exc
 
 
 def run_gh(args):
@@ -113,7 +138,7 @@ def main(argv, gh=run_gh, out=sys.stdout):
     if f"{owner}/{name}".lower() != a.expect_repo.lower():
         raise Stop("STOP: git remote does not match --expect-repo (wrong cwd/repository)")
     slug = f"{owner}/{name}"
-    if a.pr in PROTECTED.get(name.lower(), set()):
+    if a.pr in protected_threads(name):
         raise Stop(f"STOP: #{a.pr} is a protected studio thread")
 
     role = g("config", "--local", "user.email")
