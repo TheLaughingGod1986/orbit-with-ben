@@ -519329,9 +519329,14 @@
           "at": "2026-12-12T16:40Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T16:41Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Independently verify the repaired installer and prove both actual Mini relay slots save work under the studio identity",
+      "remaining_action": "Pulling new identity guard scripts into retained studio clones and checking relay/slot layout",
       "due": "2026-12-13T12:00:00Z",
       "kind": "review",
       "plain": "Checks every copy of the studio code on the Mac mini now saves work under the anonymous studio identity",
@@ -519348,11 +519353,16 @@
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-12T16:40Z",
+        "of": 5,
+        "at": "2026-12-12T16:41Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Pull scripts & install guard",
+          "Inventory checkouts & worktrees",
+          "Proof commits per slot",
+          "Check three main checkouts",
+          "Write ROLLOUT.md & report"
+        ]
       }
     },
     {
