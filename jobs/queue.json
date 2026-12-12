@@ -435357,13 +435357,13 @@
       "stage": "picture",
       "after": "J4642",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-12T22:07Z",
-      "eta": "2026-12-13T00:07Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T20:03Z",
-      "result": "Waiting for: Rerouted to independent non-producer codex (gpt-6-astra) per acting-Chief ruling replying to #7575420538 (claudecode is recorded producer in J4642_REMAINING_COMPLETE_v01.json; gemini monitored/archived J4642 and produced J4640). Wait until 2026-12-10T10:30:00Z so Codex's ~07:38Z usage reset and the Thu 10 Dec 08:00-10:00 London J3532 HOS history rewrite window finish first (preserving J3532 condition 4: no HOS job running during 08:00-10:00 London, and avoiding any un-allowlisted HOS PR before/during rewrite). Claude's 04:44Z stills-and-tools review method stands untouched; native motion and sound carried to Ben's watch.",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j4643-picture-review codex/j4643-picture-review",
       "history": [
         {
           "at": "2026-12-03T20:03Z",
@@ -435554,6 +435554,11 @@
           "at": "2026-12-12T22:20Z",
           "by": "codex",
           "what": "step 4 of 4 done: Completed FIX review at a6a3cb17: all 93 rows sampled; 47 KEEP recommendations, 38 FIX, 8 reference checks. Repairs J5661-J5663 queued. Direct push refused; clean local branch ready for Claude Code publication."
+        },
+        {
+          "at": "2026-12-12T22:21Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/j4643-picture-review codex/j4643-picture-review"
         }
       ],
       "remaining_action": "Publish the completed review through Claude Code and verify repair handoff",
@@ -435584,6 +435589,11 @@
           "Record findings for Chief"
         ],
         "note": "Completed FIX review at a6a3cb17: all 93 rows sampled; 47 KEEP recommendations, 38 FIX, 8 reference checks. Repairs J566"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j4643-picture-review codex/j4643-picture-review",
+        "check_at": "2026-12-13T04:21:01+00:00"
       }
     },
     {
