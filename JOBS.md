@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537, J5503.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -89,7 +89,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5443 | mini | blocked | codex | – | 019 edit · assembly · WW2 019 P-38: assemble the film for Ben's watch on the patched narration |  |
 | J5476 | gemini | blocked | claudecode | – | 021 topic · facts · WW2 021: lane, hook and top-market refresh after bigChannelUntil | J5472 ruling; J5471 |
 | J5477 | any | open (after J5476) | – | – | 021 topic · chief · WW2 021: exact package and script lock decision (after text gate + lane refresh) | J5472 ruling; J5475; J5476 |
-| J5503 | mini | claimed | codex | 2026-12-12T23:28Z | studio · Board: put a fresh one-time phone link in Ben's iCloud so his review buttons work (iPhone) |  |
 | J5522 | mini | blocked | – | – | studio · OWB calm films: link the sleep film and the Journey film to each other once the sleep film is live |  |
 | J5526 | mini | blocked | – | – | 064 upload · studio · OWB 064 Every Planet: post and pin its comment once it is Public (Wed 16 Dec 18:00Z) |  |
 | J5577 | mini | blocked | codex | – | 019 edit · for codex · review · WW2 P-38: independently verify caption remux and obtain final edit ruling | J5576 |
