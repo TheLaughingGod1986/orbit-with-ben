@@ -908,9 +908,59 @@ PR_FIXED = ("state", "isDraft", "baseRefName", "baseRefOid", "headRefOid", "head
 def _pr_meta(slug: str, number: int):
     try:
         pr = json.loads(_out(["gh", "pr", "view", str(number), "--repo", slug, "--json", PR_FIELDS]))
+        if isinstance(pr, dict):
+            return pr
     except (TypeError, ValueError):
+        pass
+    return _pr_meta_rest(slug, number)
+
+
+def _pr_meta_rest(slug: str, number: int):
+    """REST equivalent for cloud sessions without GraphQL; incomplete reads fail closed."""
+    try:
+        pr = json.loads(_out(["gh", "api", f"repos/{slug}/pulls/{number}"]))
+        head, base = pr["head"], pr["base"]
+        sha = head["sha"]
+        if not relay_handoffs.SHA40.fullmatch(sha):
+            return None
+        repo = head.get("repo") or {}
+        owner = repo.get("owner") or {}
+        user = pr.get("user") or {}
+        checks = []
+        # Both endpoints paginate: never accept a green first page while a later one is red.
+        for endpoint, key in (("check-runs", "check_runs"), ("status", "statuses")):
+            pages = json.loads(_out(["gh", "api", "--paginate", "--slurp",
+                                    f"repos/{slug}/commits/{sha}/{endpoint}?per_page=100"]))
+            if not isinstance(pages, list) or not pages:
+                return None
+            for page in pages:
+                rows = page[key]
+                if not isinstance(rows, list):
+                    return None
+                for row in rows:
+                    if key == "check_runs":
+                        checks.append({"name": row["name"], "status": row["status"].upper(),
+                                       "conclusion": (row["conclusion"] or "").upper()})
+                    else:
+                        checks.append({"context": row["context"], "state": row["state"].upper()})
+        state = "MERGED" if pr.get("merged") is True else pr["state"].upper()
+        # Missing type/fork metadata must not turn into a trusted human/same-repo PR.
+        cross = (repo.get("full_name", "").lower() != slug.lower()
+                 or repo.get("fork") is not False) if repo else None
+        return dict(state=state, isDraft=pr.get("draft"), baseRefName=base["ref"],
+                    baseRefOid=base["sha"], headRefOid=sha, headRefName=head["ref"],
+                    changedFiles=pr.get("changed_files"), statusCheckRollup=checks,
+                    createdAt=pr.get("created_at"),
+                    mergeable={True: "MERGEABLE", False: "CONFLICTING"}.get(pr.get("mergeable"), "UNKNOWN"),
+                    mergeStateStatus=str(pr.get("mergeable_state") or "UNKNOWN").upper(),
+                    mergeCommit={"oid": pr.get("merge_commit_sha")} if state == "MERGED" else None,
+                    author={"login": user.get("login"), "is_bot": False if user.get("type") == "User"
+                            else True if user.get("type") == "Bot" else None},
+                    isCrossRepository=cross,
+                    headRepository={"name": repo.get("name"), "nameWithOwner": repo.get("full_name")},
+                    headRepositoryOwner={"login": owner.get("login")})
+    except (TypeError, ValueError, KeyError, AttributeError):
         return None
-    return pr if isinstance(pr, dict) else None
 
 
 def _blob(slug: str, path: str, commit: str):
