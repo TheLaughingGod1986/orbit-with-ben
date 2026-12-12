@@ -515902,9 +515902,14 @@
           "at": "2026-12-12T00:19Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T00:19Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Read Chief ACCEPT; PR #1897 merged as b6578a4"
         }
       ],
-      "remaining_action": "Verify board token access, deploy the approved linking fix, check production, then deliver one fresh private iCloud link.",
+      "remaining_action": "Probe the board token, then deploy the merged linking fix",
       "due": "2026-12-12T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixes the board so Ben's phone stays linked when he opens it from the Home Screen, and sends him a fresh link",
@@ -515919,11 +515924,16 @@
       "model": "mini-claude-opus-5-5",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-12T00:19Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Probe production token",
+          "Deploy to Cloudflare Pages",
+          "Check production",
+          "Deliver private pair link"
+        ],
+        "note": "Read Chief ACCEPT; PR #1897 merged as b6578a4"
       }
     },
     {
