@@ -1,5 +1,5 @@
 {
-  "next_id": 5622,
+  "next_id": 5623,
   "jobs": [
     {
       "id": "J0001",
@@ -522195,6 +522195,35 @@
       "taskKeys": [
         "OWB:031"
       ]
+    },
+    {
+      "id": "J5622",
+      "title": "WW2 020: Chief disposition after J5603 independent review",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "Decide WW2:020 disposition from J5603 independent non-producer review on ww2 PR #486 (exact head c023a4857ba2f3265c7ca66fa764dee8f4d8eeb0, 01_Script/REVIEW_J5603.md).\n\nSummary of J5603 independent findings (gemini, non-producer; genuine still_image_input only):\n- Rule 2 audience gate: UNSUPPORTED -> NO-GO for production; recommend returning WW2:020 to backlog. Broad bletchley park is 28,309/mo, comp 50, growth -55.5%, topMarkets PK/IN/TR 20% each, US countryVolume null, separate US country_search no data -> scorecard.audience returns 'other' (fail). Busy lane audited green at 0.71-1.00/day (86 unique >4-min rows, 5-7 English/on-topic 1k+, 0 100k+), which does not override the failed audience gate. J5451 exact questions (<750/mo) and historical broad 30,164/mo preserved strictly distinct. No vidIQ tool in local Gemini session; no rule exception and no invented country volumes.\n- NAS J5600 crops: all 8 NAS hashes/dimensions verified against MANIFEST.json and viewed directly at 1280x720 and native 168x94. NO ART APPROVED (FIX). B (DAILY RESET) is the strongest layout/title pairing of the three internal options but unapproved (audience NO-GO, unresolved item-level provenance, 946x840 upscale grain, slight top-right drum grazing against the dark band). C (ONE FLAW) is FIX/REJECT because its red arrow points directly at a British Bombe drum, visually misattributing Enigma's flaw to the Bombe.\n- Conditional 15-minute TNA Discovery / GCHQ accession trace was SKIPPED BY RULE because audience failed; CANON-GCCS-BOMBE provenance remains FIX.\n\nChief decision required: verify chief_relay.py status before protected calls; review and merge PR #486 on exact green head after whole-diff privacy review; issue formal NO-GO / backlog disposition for WW2:020 (updating status.json and scores.json as appropriate) without looping the same evidence or requesting another script rewrite. Preserve every script/narration snapshot and hash, J5596 bounded corrections, J5451 exact-query receipts, and all downstream VO/timing gates (30 Dec credit condition subject to live-balance rule; S24/S46/S48 <=12s, S10-to-S18 >=60s, first-minute archive boundary). No VO, generation, YouTube writes or spend.\n",
+      "ref": "J5603",
+      "film": "020",
+      "stage": "topic",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-12T18:39Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-12T18:39Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Reviewing ww2 PR #486 (J5603 independent findings) and issuing formal Chief disposition for WW2:020",
+      "kind": "chief",
+      "plain": "Decide WW2 020 NO-GO / backlog disposition from J5603 independent audience and crop findings (ww2 PR #486)"
     }
   ],
   "focus": [
