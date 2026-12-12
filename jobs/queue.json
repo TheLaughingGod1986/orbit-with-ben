@@ -515887,12 +515887,26 @@
           "at": "2026-12-12T00:15Z",
           "by": "codex",
           "what": "reopened: Codex covering J5551 — Chief ruling: ACCEPT the revised board linking implementation.\n\nReviewed PR #1897 at af56e06da15ea71d8c312d7b295d9dcc76afedf5 against the prior FIX ruling, full diff, job history and worker report #7639626034. Original work stayed held during review. Codex remained elected at the decision and merge. The owner-authored, same-repository PR targeted main, its head was unchanged and Rules check passed (Studio core check skipped). Merged as b6578a4cb56fdab36a5bbb065ba1088d9b8dbd00:\nhttps://github.com/TheLaughingGod1986/orbit-with-ben/pull/1897\n\nEvidence: 111 board tests ran, OK with four skips. The initial sandbox run failed on process inspection and temporary Git lock fixtures; the authorized rerun passed. Tests cover simultaneous redemption (one success), simultaneous wrong guesses (five checked, remaining requests refused), expiry, cookie creation and no approval-store writes during redemption. A controlled live GitHub probe created one disposable label through four concurrent requests: exactly one success and three 422 already_exists responses; the synthetic label was then removed. No real link, code, cookie or credential was printed. This probe used the CLI credential, not the production board token.\n\nThe revision fixes the reviewed race by using GitHub label creation for the attempt and consumption claims; typed-code redemption and refused taps no longer rewrite the approval store. I approve the stated deviation: refused-device diagnostics may go to Cloudflare function logs instead of the shared issue body. This avoids adding another stale whole-store writer. Logs are operational diagnostics, not a durable approval audit. The cause remains likely separate browser/app or domain cookies; Ben's exact session is not proven. Existing pair-link issuance still uses the older shared-store nonce path; this review does not certify that pre-existing path as atomic. The PR description still describes the superseded implementation and must be corrected in the follow-up.\n\nConcrete follow-up on J5551, delegated to Claude Code as the assembly specialist:\n1. Correct the PR description and reconcile the README's older 'never asks for a code' wording: normal approvals remain one tap; linking another browser/app once is the exception.\n2. From current main, verify the board deployment's own GitHub credential can create a harmless unique bookkeeping label and rejects its duplicate; remove only that probe label. Do not print credentials, alter permissions, rotate keys, or consume a real linking code. If this fails, stop deployment and record the exact failure for Chief repair. The CLI probe is not proof of the production token's access.\n3. Production deployment of the reviewed change to existing Cloudflare Pages studio-kanban is authorized after that check. Follow the README build/deploy procedure; never Vercel. Verify version.json, required routes, noindex headers, the app's linking interface and unlinked dry-run refusal. Open taps stay OFF. Use only dryRun checks for authentication testing: never submit an approval or change request as Ben. Capture failed-tap diagnostics without writing a tick. If acceptance checks fail, restore the previous deployment and report the failure.\n4. Only after verified deployment, mint ONE fresh pair link with scripts/board_pair_link.py and deliver it in Ben's private iCloud file 'Link iPhone to the board.html', with file permissions and delivery verified. Never print or track a link or code. Record deployment id/version, checks and delivery confirmation on J5551, then complete it. Do not mark it complete merely because the code merged.\n\nThe original 12 December 18:00Z deadline stands. This is runnable specialist work, not an external wait, so no artificial retry date or Ben approval hold is added. No production deploy or fresh-link delivery occurred in this review. No money, YouTube or Buffer changes. NAS offload was already running; no duplicate started. Only this review was handled.\n\nThread read to #7639626034.\n"
+        },
+        {
+          "at": "2026-12-12T00:15Z",
+          "by": "codex",
+          "what": "rerouted to claudecode on mini-claude-opus-5-5: Chief ACCEPT and PR #1897 merged. Execute the recorded production-token probe, Cloudflare deployment checks, then private iCloud pair-link delivery. No real approval taps."
         }
       ],
       "remaining_action": "Chief review of PR #1897 at af56e06da1, then merge + production deploy + fresh pair link",
       "due": "2026-12-12T18:00:00Z",
       "kind": "assembly",
-      "plain": "Fixes the board so Ben's phone stays linked when he opens it from the Home Screen, and sends him a fresh link"
+      "plain": "Fixes the board so Ben's phone stays linked when he opens it from the Home Screen, and sends him a fresh link",
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "for": "claudecode",
+      "model": "mini-claude-opus-5-5"
     },
     {
       "id": "J5552",
