@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5620 | mini | blocked | codex | – | review · J5611 corrections: weekly audit evidence and bounded opener-test design | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1913 |
 | J5624 | mini | blocked | codex | – | review · Weekly HOS audit: our YouTube numbers + competitors -> next-video improvements |  |
 | J5630 | mini | blocked | claudecode | – | thumb · Weekly OWB thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest |  |
-| J5633 | mini | blocked | codex | – | review · J5616 lock decision after corrections and Gemini facts | 7658550861 |
+| J5633 | mini | open (after J5632) | – | – | review · J5616 lock decision after corrections and Gemini facts | 7658550861 |
 | J5636 | mini | blocked | – | – | review · HOS Rule 41: re-read Newton's search window once its 7 days have settled (from 14 Dec) |  |
 | J5638 | mini | blocked | gemini | – | review · Verify condition for J2708 |  |
 | J5641 | any | open (after J5640) | – | – | chief · J5624: review corrected audit and resolve original hold |  |
