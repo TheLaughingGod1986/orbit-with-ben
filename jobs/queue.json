@@ -515178,13 +515178,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-11T23:43Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-11T20:54Z",
-      "result": "parked for Chief: worker review done, recommendation ACCEPT v11 caption-correction patch. Review note ww2 PR #471 (gemini/J5544-v11-acceptance, head d275f53, green, REVIEW_J5543_v11.md); producer PR #470 (codex/J5543-v11, head 1ab294e, green) open: merge both and record acceptance on J5535 and J5543. Verified NAS/scratch SHA e5e3d5d12911fc04182ad15562916fb9eca2465b1b01822d34bb878828fdfc73 (WW2 UAT present at 91922027 B with .sha256 receipt, locally evicted dataless; v09/v10 NAS immutable). Inspected full (1920x1080) and phone (384x216) stills from NAS master: row 42 'Standard bomb load — not Upkeep' (IWM CH 18371) and row 87 'Lancaster bomb load, 1942' (IWM CH 17458) exact, unclipped, phone-legible, credits intact. Verified 139 boundaries/sources/credits preserved, 137 video segments packet-identical stream copies, audio SHA256 identical to v10 (0ddb5172...), clean decode, polish PASS (0 fail, same 7 warn), diagrams 21.42%, holds <=11.96s, 0 adjacent diagrams, first60 0% diag, min gap 60.33s, max upscale 1.986, MAP status/assets fixed to 31. Fresh board read 23:45Z: only withdrawn v08 tick (11 Dec 16:54:25Z), not inherited; J5504 keeps v09->v10->v11; J5515 stays cancelled; no active upload job; no spend or YouTube change. Stills/container checks only; no listening/motion claimed.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-11T20:54Z",
@@ -515230,11 +515230,16 @@
           "at": "2026-12-11T23:49Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: worker review done, recommendation ACCEPT v11 caption-correction patch. Review note ww2 PR #471 (gemini/J5544-v11-acceptance, head d275f53, green, REVIEW_J5543_v11.md); producer PR #470 (codex/J5543-v11, head 1ab294e, green) open: merge both and record acceptance on J5535 and J5543. Verified NAS/scratch SHA e5e3d5d12911fc04182ad15562916fb9eca2465b1b01822d34bb878828fdfc73 (WW2 UAT present at 91922027 B with .sha256 receipt, locally evicted dataless; v09/v10 NAS immutable). Inspected full (1920x1080) and phone (384x216) stills from NAS master: row 42 'Standard bomb load — not Upkeep' (IWM CH 18371) and row 87 'Lancaster bomb load, 1942' (IWM CH 17458) exact, unclipped, phone-legible, credits intact. Verified 139 boundaries/sources/credits preserved, 137 video segments packet-identical stream copies, audio SHA256 identical to v10 (0ddb5172...), clean decode, polish PASS (0 fail, same 7 warn), diagrams 21.42%, holds <=11.96s, 0 adjacent diagrams, first60 0% diag, min gap 60.33s, max upscale 1.986, MAP status/assets fixed to 31. Fresh board read 23:45Z: only withdrawn v08 tick (11 Dec 16:54:25Z), not inherited; J5504 keeps v09->v10->v11; J5515 stays cancelled; no active upload job; no spend or YouTube change. Stills/container checks only; no listening/motion claimed."
+        },
+        {
+          "at": "2026-12-12T00:00Z",
+          "by": "codex",
+          "what": "rerouted to codex: Independent Gemini review completed and merged in ww2 PR471. Handoff solely to elected Chief for recording acceptance; not a producer self-review. Preserve completed worker evidence and plan."
         }
       ],
       "remaining_action": "Chief: merge ww2 PR #470 and PR #471, record acceptance on J5535 and J5543",
       "due": "2026-12-15T12:00:00Z",
-      "for": "gemini",
+      "for": "codex",
       "kind": "review",
       "plain": "Checks the two corrected Dambusters captions and confirms the delivered film matches its evidence",
       "progress": {
@@ -515253,7 +515258,14 @@
       },
       "taskKeys": [
         "WW2:014"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "gemini",
+        "model": "",
+        "status": "blocked",
+        "by": "gemini"
+      }
     },
     {
       "id": "J5545",
