@@ -108,6 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5568 | macbook | blocked | macbook-2 | – | assembly · Git identity on the MacBook Pro, both slots: studio role identity for every commit and merge, a guard, and no GitHub merge API |  |
 | J5570 | macbook | claimed | macbook-2 | 2026-12-12T13:47Z | assembly · Reconcile J5568 identity guards and verify rollout in both MacBook slots |  |
 | J5577 | mini | blocked | codex | – | 019 edit · for codex · review · WW2 P-38: independently verify caption remux and obtain final edit ruling | J5576 |
+| J5579 | any | open | – | – | review · Verify condition for J5508 |  |
 
 Recently finished:
 
