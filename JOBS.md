@@ -115,7 +115,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5669 | mini | open (after J5678) | – | – | 011 picture · for codex · qa · HOS 011: Independently accept corrected windows and combined cues | J4643 |
 | J5671 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5661 via Claude Code after privacy review (d4bb1e3ec0) |  |
 | J5672 | mini | open (after J5663) | – | – | 011 script · script · HOS 011: Draft a compliant anesthesia opening | J5663 |
-| J5673 | mini | claimed | gemini | 2026-12-12T23:22Z | studio · First-day check at 6 h: "De Havilland Mosquito: Why It Was Made of Wood" (9YeKm3e2xto) |  |
 | J5674 | gemini | open (after J5672) | – | – | 011 sources · facts · HOS 011: Check the revised anesthesia opening claims | J5663 |
 | J5675 | any | open (after J5674) | – | – | 011 script · chief · HOS 011: Lock the repaired anesthesia opening and bounded VO scope | J5663 |
 | J5676 | mini | open (after J5675) | – | – | 011 vo · vo · HOS 011: Record only the locked replacement anesthesia opening | J5663 |
@@ -126,6 +125,20 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 Recently finished:
 
 - J5679 done: Verify condition for J5663 (done)
+- J5673 done: First-day check at 6 h: "De Havilland Mosquito: Why It Was Made of Wood" (9YeKm3e2xto) ("De Havilland Mosquito: Why It Was Made of Wood" (9YeKm3e2xto) · Field Order History · long · went live Sat 12 Dec 17:00 London
+At 6 h: views 5 · Studio rank 1 of 7 · impressions 11 · click rate 0.0% · average viewed 0.0%
+
+Verdict: AHEAD
+  - 5 views at 6 h; the last 6 checked at the same age had 1 (median).
+  - Studio ranks it 1 of 7 against our latest videos at the same age.
+
+Do now
+  - Nothing to fix.
+
+Carry forward
+  - A strong start is a lesson too: note what is different about this one.
+
+Done (2026-12-12T23:08Z, gemini): J5673 read-only Studio 6h check, 12 Dec 23:05-23:06Z (6h 05m live): Field Order History (UCu94mInMFosxu3W0H6jlI6Q) read on CDP 9222 Studio tab without touching Flow (CDP 9224 holds HOS/OWB/OpptiAI on benoats86@gmail.com and returned permission denied on FOH; nothing edited). Visibility Public (published 12 Dec 2026 17:00:31Z, 23:39); Content Notices column dash (no copyright claim); Not Made for Kids selected; no age restriction; Altered content Yes; SD/HD processing complete badges. Title 'De Havilland Mosquito: Why It Was Made of Wood' and 2,491-char description match PACKAGE_MANIFEST.json / DESCRIPTION_v03.txt character-for-character; single launch thumbnail A (IWM CH 12416, no A/B test running per J5112); long video has no Related video field and upload package specifies none. Dashboard Latest video performance (First 6 hours 5 minutes): Ranking by views 1 of 7, 5 views, 4 engaged views, 0% CTR, 0:03 AVD (3,690 ms raw), 0 likes, 0 comments. Analytics Since published (12 Dec 17:00-23:06): 5 views (Content list 4; Direct or unknown 80.0% / 4, YouTube search 20.0% / 1), 4 engaged views, 0.0 watch hours, 0 subscribers, 0 unique viewers, 11 thumbnail impressions, 0.0% CTR (0 engaged views from impressions), 0:03 (0%) avg viewed, 0 likes, 0 shares, 0 comments (no pinned comment live; J3946 was cancelled when held on 3 Dec), audience retention not ready yet; no Studio usual-views figure displayed (typicalRange empty; omitted). Zero faults, nothing edited, £0 spend. Verdict AHEAD.)
 - J5670 done: Verify condition for J5661 (Condition NOT met: J5661 commit d4bb1e3ec04f not on HOS origin, no PR (checked 22:55Z); publish job J5671 still open. Hold kept on J5661 with recheck J5670, next check 2026-12-13T00:00Z. No reopen.)
 - J5664 done: Publish J4643 via Claude Code after privacy review (a6a3cb178a) (Chief publication review complete: HOS PR1032 MERGED at 08161e50415ec63028e9a63598b3bb9ff20b1ffc; checked head 8b5b7f80048e, privacy clean, required CI green, role-identity merge. FIX audit published only, no picture PASS. J4643 remains blocked until J5661/J5662/J5663 corrections and independent exact-window acceptance; J4644 remains after J4643. Repair jobs now after J5664, including P5:04b vapour caveat. Existing retry 2026-12-13T04:21:01Z retained.)
 - J5662 done: HOS 011: Repair graphics and credit conflicts from J4643 (done)
@@ -134,4 +147,3 @@ Recently finished:
 - J5658 cancelled: Packaging panel (gemini): Solar Orbiter Venus flyby dated Short v03 paper package (title, frame-0 caption, cover text, hook, question, alt, description, tags, parent) at PR #1917 ada0c1d3b5; no art exists, judge text only, no 168 px claim ()
 - J5657 cancelled: Packaging panel (codex): Solar Orbiter Venus flyby dated Short v03 paper package (title, frame-0 caption, cover text, hook, question, alt, description, tags, parent) at PR #1917 ada0c1d3b5; no art exists, judge text only, no 168 px claim ()
 - J5656 done: Publish J5633 via Claude Code after privacy review (4d01ff768f) (Chief ACCEPT publication only, ruling 7660716019. PR1931 merged locally under role identity at 800a285180e0763291efc564df1d6b95b65977d6; exact head 4d01ff768f and all four files verified on main; 13 privacy tests pass, zero merge identity findings. Hosted checks absent by jobs/** filter, specifically excepted. PR1923 and PR1932 merged and ancestors of main; J5652 final SKIP stands. PR1917 now CLOSED unmerged at 715b7d7be4, branch/evidence preserved. Follow-up now: administratively complete J5633 and J5616 as review complete/event skipped; no remaining external wait, production or live action.)
-- J5655 done: Verify condition for J5633 (CONDITION NOT MET at 2026-12-12T21:16Z: branch codex/J5633-review commit 4d01ff768f037ea103b77bb7a5b468f13967e03e is not on origin, not on main, and has no PR; Mini-only Claude Code publication job J5656 is still open. Prior ruling PR #1923 (J5634) remains unmerged; J5648->J5649->J5652 open; J5616 and PR #1917 stay held. Kept J5633 blocked (--type input --recheck J5655 --check-at 2026-12-13T03:15:00Z). Evidence PR #1928 (macbook/J5655, head 6eec74ddde). Zero spend, no live changes.)
