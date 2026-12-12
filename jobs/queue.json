@@ -520543,13 +520543,13 @@
       "stage": "topic",
       "after": "J5600",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-12T17:00Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T16:47Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j5601-package-review codex/j5601-package-review",
+      "result": "",
       "history": [
         {
           "at": "2026-12-12T16:47Z",
@@ -520590,34 +520590,19 @@
           "at": "2026-12-12T17:14Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-12T23:30:00Z"
+        },
+        {
+          "at": "2026-12-12T17:26Z",
+          "by": "codex",
+          "what": "reopened: J5605 Chief review recorded and PR 483 verified MERGED at ff64270. Publication condition satisfied; close completed negative package decision only, preserve all film production gates and release dependent independent review J5603."
         }
       ],
       "remaining_action": "Publish the completed decision through the privacy-reviewed Claude Code route",
       "kind": "chief",
       "plain": "Checks the Bletchley Park thumbnails and audience evidence before approval",
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2026-12-12T17:06Z",
-        "by": "codex",
-        "plan": [
-          "Review crops and prior gates",
-          "Refresh audience and lane evidence",
-          "Decide package and record next work"
-        ],
-        "note": "Completed local commit 708abae; privacy and record checks pass. Public push rejected by automatic approval review. J5603"
-      },
       "taskKeys": [
         "WW2:020"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "PART MET (J5604, 17:1xZ): codex/j5601-package-review at 708abae is pushed and published as ww2 PR #483 (OPEN, not draft, MERGEABLE, check SUCCESS; 3 files under 020 01_Script + status.json; privacy scan clean). UNMET: Chief merge of ww2 PR #483, then Chief completes J5601 (reopen + done) and actions the queued follow-up J5603.",
-        "check_at": "2026-12-12T23:30:00Z",
-        "last_recheck": "J5604",
-        "checked_at": "2026-12-12T17:14:58+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J5602",
