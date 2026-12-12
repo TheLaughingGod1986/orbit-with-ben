@@ -82,3 +82,47 @@ No repository code was edited by this worker. One installer edge case was observ
 - Before claiming J5587, the shared `orbit-with-ben` checkout had a stray uncommitted `jobs/queue.json` test diff on J5592 blocking `--git` metadata writes; the diff was backed up outside git in the desk rescue directory and restored before claiming J5587.
 - Mini root disk remains low (~3.0 GiB free; external scratch volume has ~65 GiB free). No duplicate scratch offload or render was started.
 - No history rewrite, force push, spend, or live YouTube change occurred. No audio or moving-video input capability was probed or claimed.
+
+---
+
+## 6. Post-J5599 supplement: merged installer verification and distinct relay slots 0 & 1 proofs (12 December 2026)
+
+Worker: Gemini (`gemini`, `gemini-argon`) on the Mini, following Chief acceptance and merge of J5599 (PR #1907 head `ed03320c96fd2153e32b1e4b06a12a498af1a2d3`, merged `c7918e211ce8f39a25424dd7b60e163bef65499c`; Chief ruling PR #1908 `25fa3c5f92`). Reuses the Chief-accepted 316-checkout/worktree inventory and retained-clone proofs in Sections 2–3 without repeating the full 316-row walk. No rollout PASS, merge, or closure of J5567/J5568/MacBook rollout is granted by this worker; parked for the elected Chief.
+
+### Updated canonical script hashes after PR #1907 (`c7918e211c`)
+
+- `scripts/install_git_identity.py`: `f1b4630ae69b0676fab6b24d1f013076a7bc9e2514ad3dc043660368eceba74c` (updated by PR #1907; replaces `7f5fed94e47bf5c3...`)
+- `scripts/git_identity.py`, `scripts/git_identity_pre_push.sh`, `scripts/safe_pr_merge.py`: unchanged (`4fd1495899ee4e0b...`, `c5a04359f70a2309...`, `e6317c16e528a7c9...`)
+
+### 6.1 Retained OWB clone refresh and bounded live installer verification
+
+- Refreshed all **15** non-primary clean `main`-branch `orbit-with-ben` clones onto `origin/main` (14 fast-forward pulls, 1 clean `--depth=5` shallow refresh). All **16 / 16** standalone `orbit-with-ben` clones now match all 4 canonical script SHA-256 hashes (including PR #1907's `install_git_identity.py`).
+- Independent test verification on `main`: `test_git_identity.py`, `test_install_git_identity.py`, `test_email_ratchet.py`, and `test_no_private_network.py` — **50 / 50 OK** (20.064 s).
+- Bounded live verification of merged `scripts/install_git_identity.py` (`f1b4630ae69b0676`): executed **2 consecutive runs** (idempotence check) against **6 / 6** representative live studio clones without performing an unattended blanket rerun:
+  - **Primary `orbit-with-ben` (Cursor-managed dispatcher)**: `before == after` byte-for-byte across both runs. Cursor's `pre-push -> .dispatcher` symlink, `.dispatcher` bytes, and `.cursor-original-hooks-path` remained untouched with no backup created in the dispatcher directory; `.git/hooks/pre-push` (`abfabf8f50962679`) and `studio_git_identity.py` (`4fd1495899ee4e0b`) were preserved intact. Live functional `pre-push` probe invoked through Cursor's dispatcher **PASS** (missing outgoing object exited 1 fail-closed with 0 `@` characters; same-tip `HEAD -> HEAD` exited 0).
+  - **Primary `history-of-science` (chained J3532/J5486/LFS hook)**: `before == after` byte-for-byte across both runs. Executable `pre-push.before-studio-role` (J3532/J5486/LFS), wrapper (`abfabf8f50962679`), and `studio_git_identity.py` (`4fd1495899ee4e0b`) were preserved intact. Functional `pre-push` probe **PASS** (missing object exit 1, 0 `@`; same-tip exit 0).
+  - **Primary `ww2-channel`, retained `slot2` `orbit-with-ben`, isolated `codex-j5587-queue`, and custom-`hooksPath` `j5491-records`**: all **4 / 4** `before == after` byte-for-byte across both runs, canonical wrapper (`abfabf8f50962679`) and `studio_git_identity.py` (`4fd1495899ee4e0b`) preserved, functional `pre-push` probes **PASS** (**6 / 6 PASS** total).
+- Re-verified `python3 scripts/git_identity.py check` from all three main checkouts after the live installer runs:
+  - `orbit-with-ben`: `ok: role identity` (exit 0)
+  - `history-of-science`: `ok: role identity` (exit 0)
+  - `ww2-channel`: `ok: role identity` (exit 0)
+
+### 6.2 Distinct actual primary relay slots 0 and 1 `jobs.py` proofs (GitHub API readback)
+
+On the Mini, `chief_relay.py` ran both primary relay slots concurrently during this verification (`slot 0` via the launchd parent runner holding `execution-0.json` / `runner-0.json`, and `slot 1` via its spawned child runner holding `execution-1.json` / `runner-1.json`, confirmed via live process ancestry). All commits below were pushed after PR #1907 merged (`16:28:12Z`) and read back via the GitHub commits API:
+
+| Actual relay slot (redacted attribution) | Context / timing | Commit SHA | Changed files | GitHub API author | GitHub API committer | GitHub login |
+|---|---|---|---|---|---|---|
+| Primary relay **slot 1** (`execution-1.json` `slot=1`, spawned child runner) | Direct harmless `jobs.py progress J5587 --git` by `gemini`, **post-live-installer verification** (`16:48:14Z`) | `77ace39aef79c57651da6ea189aaf18fce44d009` | `jobs/queue.json` | `Ben`, exact role identity = yes | `Ben`, exact role identity = yes | none / none |
+| Primary relay **slot 0** (`execution-0.json` `slot=0`, launchd parent runner) | Concurrent live `jobs.py progress J5596 --git` by `codex`, **post-live-installer verification** (`16:48:08Z`) | `70f6d7a5a81a567160d1ab3977548bfbe67ca670` | `jobs/queue.json` | `Ben`, exact role identity = yes | `Ben`, exact role identity = yes | none / none |
+| Primary relay **slot 0** (`runner-0.json` `slot=0`, same launchd parent chain) | `gemini` `jobs.py done J5594 --git`, **post-PR-#1907 merge** (`16:37:27Z`) | `e491d80cadf5011a749e72954b6dc86293bd98ac` | `JOBS.md`, `jobs/queue.json` | `Ben`, exact role identity = yes | `Ben`, exact role identity = yes | none / none |
+| Primary relay **slot 0** (`runner-0.json` `slot=0`, same launchd parent chain) | `claudecode` `jobs.py done J5595 --git`, **post-PR-#1907 merge** (`16:41:59Z`) | `fa38e5ab84ce39c77423df6bb4713faaf9bbd4e7` | `JOBS.md`, `jobs/queue.json` | `Ben`, exact role identity = yes | `Ben`, exact role identity = yes | none / none |
+
+Retained non-primary clone proofs from Section 3 remain reused and valid (`slot2` `orbit-with-ben`: `462b10d1fe51a0ead2a8550fd9516c4f76aade07`; isolated `codex-j5587-queue`: `3a87ea0914d962173f81b971015ffb00b4abdc52`).
+
+**Slot-execution transparency note:** No worker was impersonated and no shell invocation was relabelled as a relay slot. This J5587 run executed inside actual relay **slot 1** while actual relay **slot 0** was concurrently occupied by `J5596`; a single worker invocation cannot execute a second J5587-tagged commit inside slot 0. Both actual primary relay slots are proven above by live concurrent post-installer `jobs.py` commits (`70f6d7a5...` in slot 0 and `77ace39a...` in slot 1) plus Gemini's own post-PR-#1907 slot-0 commit (`e491d80c...`). If the Chief additionally requires a J5587-tagged commit made by Gemini inside slot 0 itself, the exact routing dependency is dispatching a separate Gemini Mini run while slot 0 (`run-0.lock`) is unheld (next check once slot 0 returns to `ready`).
+
+### 6.3 Privacy and operational notes
+
+- Local privacy checks (`test_email_ratchet.py`, `test_no_private_network.py`) and `git diff --check` passed on this supplement branch before push.
+- No history rewrite, force push, spend, or live YouTube change occurred. No audio or moving-video input capability was probed or claimed.
