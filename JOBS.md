@@ -109,10 +109,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5568 | macbook | blocked | macbook-2 | – | assembly · Git identity on the MacBook Pro, both slots: studio role identity for every commit and merge, a guard, and no GitHub merge API |  |
 | J5569 | mini | blocked | claudecode | – | assembly · Repair J5567 identity and local-merge safeguards before approval |  |
 | J5570 | macbook | open (after J5569) | – | – | assembly · Reconcile J5568 identity guards and verify rollout in both MacBook slots |  |
-| J5572 | mini | claimed | claudecode | 2026-12-12T12:15Z | review · Verify condition for J4861 |  |
 
 Recently finished:
 
+- J5572 done: Verify condition for J4861 (done)
 - J5571 done: Verify condition for J5288 (NOT MET (12 Dec 10:12Z): jobs/reviews/J5288/REVIEW.md still local only in /Volumes/MiniWork/scratch/j5288-chief-review (ahead 2 / behind 2258); J5288 kept blocked with wait updated (--recheck J5571, next check 2026-12-12T22:15:00Z). GBP 0.)
 - J5566 done: Verify condition for J3739 (Audio review complete via native audio_input on all 7 HOS:137 J3739_v01 takes (HOS PR #1030, check_all.sh ALL CHECKS PASS). All 5 long-part vo_check FAILs are Whisper/normalizer false positives (0 missing words/stumbles; Chief notes on P01 Åke /ɔːkə/ and P03 'looked down' elision). Shorts S01 (22.56s) and S02 (21.92s) still exceed 16-19s even at 1.06x and need bounded fixes. Updated J3739 wait (--type input --recheck J5566, check-at 2026-12-12T15:00:00Z) pending Chief review/merge of HOS PR #1029 & PR #1030 and J3739 reopen. £0 spend; no VO PASS claimed.)
 - J5565 done: Verify condition for J3611 (done)
@@ -122,4 +122,3 @@ Recently finished:
 - J5559 done: Verify condition for J5305 (done)
 - J5558 done: Verify condition for J4944 (J4944 hold still MET: PR #1844 MERGED 2026-12-10 09:47Z (head 538c575a), J5304 done, verdict FIX, J5301/J5302 open. Recheck recorded; Chief to run done J4944.)
 - J5557 done: Verify condition for J2040 (NOT MET: Mini ~/.codex hashes unchanged (codex-cli 0.160.0, all 8 files unchanged since 4-6 Nov, docs/CODEX_ALLOWLIST.md absent on main), PR #490 still OPEN draft f521bcd3f1 (updated 17 Nov, 0 reviews), no operator confirmation or fresh-session acceptance evidence on OWB #1775 (through 7640703852)/#1353/#954/#219, HOS #694 (through 7639609499)/#180, or ww2-channel. J2040 stays blocked; wait recorded with --recheck J5557, next check 2026-12-14T01:00:00Z.)
-- J5556 done: Verify condition for J5435 (done)
