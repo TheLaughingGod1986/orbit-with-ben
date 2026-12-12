@@ -512054,13 +512054,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-11T14:59Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-11T14:55Z",
-      "result": "Waiting for: Link placed in unshared iCloud Drive root as 'Link iPhone to the board.html' (mode 0600; private source ~/.config/studio-kanban/ben_pair_link_J5503, mode 0600, host https://board.oppti.dev/api/pair, e=1797606041); instructions posted on #1775 (#7624584513). Confirm in GitHub issue #219 pairs that the nonce from ~/.config/studio-kanban/ben_pair_link_J5503 was used, or that 24h cutoff 2026-12-12T15:05Z has passed, then delete only '~/Library/Mobile Documents/com~apple~CloudDocs/Link iPhone to the board.html' and ~/.config/studio-kanban/ben_pair_link_J5503 and record cleanup on #1775. Never print the link; do not delete anything else; nothing approved; £0.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-11T14:55Z",
@@ -512116,36 +512116,18 @@
           "at": "2026-12-12T21:10Z",
           "by": "relay",
           "what": "condition verification queued: J5654"
+        },
+        {
+          "at": "2026-12-12T21:27Z",
+          "by": "codex",
+          "what": "reopened: J5654 Chief ACCEPT: live issue 219 confirms the unique old-link expiry entry used at 2026-12-11T16:53:26.957Z; old private source is absent. J5590 cleanup report 7653925749 and Gemini verification 7660033296 establish replacement by J5551. Retained HTML still has mode 0600, 1255 bytes and unchanged 00:22:38Z mtime; direct content read currently returns errno 11, so content identity relies on the recorded verification. Replacement source remains unused. Preserve that newer file. Follow-up: close J5503 and J5654; no remaining external wait or film approval."
         }
       ],
       "remaining_action": "Confirm nonce in #219 pairs (or 24h cutoff 2026-12-12T15:05Z), delete iCloud file and private link, and record cleanup",
       "due": "2026-12-11T17:00:00Z",
       "kind": "studio",
       "plain": "Puts a fresh one-time link in Ben's iCloud Drive so his phone can approve videos on the board again",
-      "urgent": 4,
-      "progress": {
-        "step": 4,
-        "of": 5,
-        "at": "2026-12-11T15:02Z",
-        "by": "gemini",
-        "plan": [
-          "Mint fresh one-time link and verify host",
-          "Write iCloud Drive HTML file (0600, unshared)",
-          "Verify file permissions and iCloud sharing",
-          "Post plain instruction on studio thread",
-          "Queue 24h cleanup check and park/block J5503"
-        ],
-        "note": "Posted plain-English iPhone instructions on studio thread #1775 (#7624584513); no link printed"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "MET (J5590, 12 Dec 15:1xZ): J5503 nonce found in #219 pairs, used 2026-12-11T16:53:26.957Z (e=1797606041). Cleanup done: deleted only ~/.config/studio-kanban/ben_pair_link_J5503. iCloud 'Link iPhone to the board.html' deliberately KEPT: J5551 replaced it at 2026-12-12T00:22Z with Ben's new unused link (private source ben_pair_link_J5551, expires 19 Dec), per J5551's warning. Cleanup recorded on #1775. Nothing left to do: Chief to close J5503 (reopen J5503, then done).",
-        "check_at": "2026-12-12T22:10:20+00:00",
-        "last_recheck": "J5590",
-        "checked_at": "2026-12-12T15:07:24+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5654"
-      }
+      "urgent": 4
     },
     {
       "id": "J5504",
