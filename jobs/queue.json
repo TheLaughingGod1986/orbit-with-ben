@@ -520014,13 +520014,13 @@
       "stage": "script",
       "after": "J5595",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-12T16:43Z",
-      "eta": "2026-12-12T18:43Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T15:53Z",
-      "result": "",
+      "result": "Accepted bounded v05b corrections; ww2 PRs 477/478/480 merged at exact green heads with whole-diff privacy review and role-identity merges. Ruling/status PR 481 merged, main aead1af. Recomputed parity/counts/timings. Script/package unlocked; J5600 thumbnails then J5601 fresh evidence and lock decision. No VO, spend or live action.",
       "history": [
         {
           "at": "2026-12-12T15:53Z",
@@ -520051,6 +520051,11 @@
           "at": "2026-12-12T16:50Z",
           "by": "codex",
           "what": "step 3 of 3 done: Ruling and status merged via ww2 PR 481, main aead1af. J5600/J5601 own remaining package gates; no script lock, VO or spend."
+        },
+        {
+          "at": "2026-12-12T16:50Z",
+          "by": "codex",
+          "what": "done: Accepted bounded v05b corrections; ww2 PRs 477/478/480 merged at exact green heads with whole-diff privacy review and role-identity merges. Ruling/status PR 481 merged, main aead1af. Recomputed parity/counts/timings. Script/package unlocked; J5600 thumbnails then J5601 fresh evidence and lock decision. No VO, spend or live action."
         }
       ],
       "remaining_action": "Decision published; thumbnail and package work queued",
@@ -520070,7 +520075,8 @@
       },
       "taskKeys": [
         "WW2:020"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/481"
     },
     {
       "id": "J5597",
