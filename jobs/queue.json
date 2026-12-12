@@ -437292,6 +437292,11 @@
           "at": "2026-12-12T10:53Z",
           "by": "relay",
           "what": "condition verification queued: J5573"
+        },
+        {
+          "at": "2026-12-12T10:58Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-12T18:00:00Z"
         }
       ],
       "remaining_action": "Wait for J5296 + Round-2 sweep and Chief ruling on posted J2241:t1 (close vs new reviewed reversal path)",
@@ -437316,9 +437321,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Two blockers remain after J4983 finished cleanly (37/37 original roots moved, 0 incompatible, coverage_complete=True): (1) require_compatible still refuses on 202 unresolved rows (190 copies of 18 merged HOS main scripts + 12 stale done-job copies); J5296 (after J3532 at 10:30Z) prepares the REGISTRY.json + Round-2 sweep PR. (2) J5249 posted HOS:008:P05:13_rods_spread:J2241:t1 on 2026-12-09T15:15:20Z (live account.jsonl bc043a87 line 423: status=CHARGED, amount=100, posted=True, unposted=0, liability=0); both SharedFlowAccounting.reverse_generation_failed() and guarded_apply.py::prepare() hard-refuse posted=True. Needs elected Chief ruling (post-J3532 / Claude return >=07:50Z) on whether to close J4659 as superseded by J5249's conservative variance note or design a reviewed posted-charge/spend-only reversal path.",
-        "check_at": "2026-12-12T11:53:54+00:00",
-        "recheck_task": "J5573"
+        "condition": "NOT MET at 2026-12-12T11:0xZ (claudecode J5573). (1) require_compatible still refuses on 202 unresolved rows; the fix, J5296 (REGISTRY.json + Round-2 sweep PR), is still BLOCKED behind J3532/J5305 (J3532 blocked, J5305 recheck 11:55Z, J5485 recheck 12:00Z, J5486 awaiting Chief review). (2) J5249 posted HOS:008:P05:13_rods_spread:J2241:t1 on 2026-12-09T15:15:20Z (account.jsonl line 423, posted=True, unposted=0, liability=0); reverse_generation_failed() and guarded_apply.py::prepare() refuse posted=True. No elected-Chief ruling recorded since (no J4659 entry in OWB or HOS history after gemini's 10 Dec wait). Chief next (codex): rule close-as-superseded by J5249's variance note (jobs.py done J4659) or queue a reviewed posted-charge reversal path. No spend, no live changes.",
+        "check_at": "2026-12-12T18:00:00Z",
+        "last_recheck": "J5573",
+        "checked_at": "2026-12-12T10:58:55+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
