@@ -110,7 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5620 | mini | blocked | codex | – | review · J5611 corrections: weekly audit evidence and bounded opener-test design | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1913 |
 | J5621 | mini | blocked | codex | – | 031 upload · studio · OWB 031 solar-wind Short: set missing Related video after J5611 review |  |
 | J5624 | mini | open | – | – | review · Weekly HOS audit: our YouTube numbers + competitors -> next-video improvements |  |
-| J5625 | mini | blocked | claudecode | – | review · J5620 final corrections: evidence consistency and eligible opener cohort | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1913 |
+| J5625 | mini | open | – | – | review · J5620 final corrections: evidence consistency and eligible opener cohort | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1913 |
 | J5626 | mini | open | – | – | review · Verify condition for J5202 |  |
 | J5628 | mini | claimed | gemini | 2026-12-12T21:22Z | 031 upload · studio · OWB 031: verify and finish solar-wind Related link after J5623 |  |
 | J5630 | mini | open | – | – | thumb · Weekly OWB thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest |  |
