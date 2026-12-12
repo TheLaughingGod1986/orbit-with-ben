@@ -517183,9 +517183,14 @@
           "at": "2026-12-12T09:58Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-12T18:00:00Z"
+        },
+        {
+          "at": "2026-12-12T10:18Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-12T18:00:00Z"
         }
       ],
-      "remaining_action": "FIX: awaiting J5569 repairs and fresh Chief review of PR1900; no merge approved",
+      "remaining_action": "Await the two remaining identity safeguards and fresh Chief approval of the revised pull request",
       "due": "2026-12-12T18:00:00Z",
       "kind": "assembly",
       "plain": "Stops the Mac mini putting Ben's personal email address on the public code history",
@@ -517206,7 +517211,7 @@
       },
       "hold": {
         "type": "dependency",
-        "condition": "Chief FIX 12 Dec: PR1900 head 26fd2d753e is not approved. J5569 must repair outgoing identity coverage, fail-open hooks, merged-state confirmation and red CI; then elected Chief reviews revised head.",
+        "condition": "Chief FIX review 152b73f28d: J5569 must repair destination-aware hook scanning and durable pushed-SHA readback across retries, then obtain fresh elected-Chief review of PR1900. No merge approved.",
         "check_at": "2026-12-12T18:00:00Z"
       }
     },
