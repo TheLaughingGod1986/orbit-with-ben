@@ -526534,21 +526534,33 @@
           "at": "2026-12-12T23:02Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T23:02Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Read the long's Studio numbers 6 h after it went live, record them and give the verdict",
+      "remaining_action": "Check WW2:006 upload package and inspect 9YeKm3e2xto in YouTube Studio",
       "due": "2026-12-13T01:01:00Z",
       "kind": "studio",
       "launch": "9YeKm3e2xto@6",
       "plain": "Check how \"De Havilland Mosquito: Why It Was Made of Wood\" is doing 6 hours after it went live",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-12T23:02Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check upload package and Studio faults",
+          "Read 6 h Analytics numbers",
+          "Record metrics with launch_check.py",
+          "Run judge and conclude job"
+        ]
+      },
+      "taskKeys": [
+        "WW2:006"
+      ]
     },
     {
       "id": "J5674",
