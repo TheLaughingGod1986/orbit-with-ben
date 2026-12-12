@@ -526022,13 +526022,13 @@
       "stage": "script",
       "after": "J5664",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-12T22:55Z",
-      "eta": "2026-12-13T00:55Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T22:19Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j5663-opening-decision codex/j5663-opening-decision",
       "history": [
         {
           "at": "2026-12-12T22:19Z",
@@ -526064,6 +526064,11 @@
           "at": "2026-12-12T23:05Z",
           "by": "codex",
           "what": "step 3 of 3 done: Decision 36642deb complete; six dependent jobs and repair notices recorded; full repo checks pass. Automatic approval review refused direct push; using standing publication handoff."
+        },
+        {
+          "at": "2026-12-12T23:05Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/j5663-opening-decision codex/j5663-opening-decision"
         }
       ],
       "remaining_action": "Publish the committed decision through Claude Code, then check the handoff",
@@ -526083,7 +526088,12 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j5663-opening-decision codex/j5663-opening-decision",
+        "check_at": "2026-12-13T05:05:27+00:00"
+      }
     },
     {
       "id": "J5664",
