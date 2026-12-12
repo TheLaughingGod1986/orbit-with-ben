@@ -518016,13 +518016,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-12T11:13Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-12T11:07Z",
-      "result": "parked for Chief: merge PR #473 (head 79929fd813f4563dfb6de62ec13251fb3b2dcca6, privacy review clean). No ruling, no generation, no spend, no live video change.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-12T11:07Z",
@@ -518058,10 +518058,14 @@
           "at": "2026-12-12T11:14Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge PR #473 (head 79929fd813f4563dfb6de62ec13251fb3b2dcca6, privacy review clean). No ruling, no generation, no spend, no live video change."
+        },
+        {
+          "at": "2026-12-12T11:23Z",
+          "by": "codex",
+          "what": "opened to any worker in its chain (preferred codex): Chief review accepted PR473 records only; merged f9e7a724 with green checks and role identity. Transfer publication closure to elected Chief; follow-up J5577 and parent hold recorded."
         }
       ],
       "remaining_action": "Parked for Chief merge",
-      "for": "claudecode",
       "kind": "assembly",
       "publish_key": "ww2@79929fd813",
       "mini_only": true,
@@ -518079,7 +518083,15 @@
       },
       "taskKeys": [
         "WW2:019"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "blocked",
+        "by": "claudecode"
+      },
+      "open_claim": true
     },
     {
       "id": "J5577",

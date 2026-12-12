@@ -108,7 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5567 | mini | blocked | claudecode | – | assembly · Git identity on the Mac mini: studio role identity for every commit and merge, a guard, and no GitHub merge API |  |
 | J5568 | macbook | blocked | macbook-2 | – | assembly · Git identity on the MacBook Pro, both slots: studio role identity for every commit and merge, a guard, and no GitHub merge API |  |
 | J5570 | macbook | claimed | macbook-2 | 2026-12-12T13:20Z | assembly · Reconcile J5568 identity guards and verify rollout in both MacBook slots |  |
-| J5576 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5457 via Claude Code after privacy review (79929fd813) |  |
+| J5576 | mini | open | – | – | assembly · Publish J5457 via Claude Code after privacy review (79929fd813) |  |
 | J5577 | mini | open (after J5574) | – | – | 019 edit · for codex · review · WW2 P-38: independently verify caption remux and obtain final edit ruling | J5576 |
 
 Recently finished:
