@@ -526064,10 +526064,10 @@
       "stage": "script",
       "after": "J5664",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-12T23:29Z",
+      "eta": "2026-12-13T01:29Z",
       "created_by": "codex",
       "created_at": "2026-12-12T22:19Z",
       "result": "",
@@ -526126,6 +526126,11 @@
           "at": "2026-12-12T23:29Z",
           "by": "codex",
           "what": "reopened: J5680 Chief review accepted decision; HOS PR1035 verified merged at fa34ea94. Publication condition met; reopen solely to close accepted deliverable and release dependent draft."
+        },
+        {
+          "at": "2026-12-12T23:29Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Publish the committed decision through Claude Code, then check the handoff",
@@ -526133,7 +526138,15 @@
       "plain": "Resolve the late opening promise in the anesthesia film",
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-12T23:29Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J5664",
