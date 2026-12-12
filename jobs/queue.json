@@ -525961,9 +525961,14 @@
           "at": "2026-12-12T22:38Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T22:39Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Ruling read; heads still be895552 / 9408c8a9; Newton meta SHA 8b6b855b re-verified on NAS (second 6.42, Isaac 6.82)"
         }
       ],
-      "remaining_action": "Make the audit wording match its measured evidence in both review branches",
+      "remaining_action": "Apply the three wording fixes to HOS PR 1031 and OWB PR 1924",
       "kind": "review",
       "plain": "Correcting three evidence mismatches in the History of Science audit",
       "rerouted_from": {
@@ -525975,13 +525980,22 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-12T22:38Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-12T22:39Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read ruling and PR heads",
+          "Fix HOS PR 1031 (prose + evidence JSON)",
+          "Fix OWB PR 1924 lab rows",
+          "Push, read checks, park for Chief"
+        ],
+        "note": "Ruling read; heads still be895552 / 9408c8a9; Newton meta SHA 8b6b855b re-verified on NAS (second 6.42, Isaac 6.82)"
+      },
+      "taskKeys": [
+        "HOS:008",
+        "HOS:009"
+      ]
     },
     {
       "id": "J5666",
