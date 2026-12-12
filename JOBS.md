@@ -105,10 +105,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5548 | mini | open (after J5547) | – | – | 028 upload · studio · OWB 028: correct night-sky Short description parent title after J5547 | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1896 |
 | J5561 | mini | open | – | – | studio · Field Order History channel totals read 2026-12-12 |  |
 | J5562 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
-| J5566 | mini | claimed | gemini | 2026-12-12T11:01Z | review · Verify condition for J3739 |  |
 
 Recently finished:
 
+- J5566 done: Verify condition for J3739 (Audio review complete via native audio_input on all 7 HOS:137 J3739_v01 takes (HOS PR #1030, check_all.sh ALL CHECKS PASS). All 5 long-part vo_check FAILs are Whisper/normalizer false positives (0 missing words/stumbles; Chief notes on P01 Åke /ɔːkə/ and P03 'looked down' elision). Shorts S01 (22.56s) and S02 (21.92s) still exceed 16-19s even at 1.06x and need bounded fixes. Updated J3739 wait (--type input --recheck J5566, check-at 2026-12-12T15:00:00Z) pending Chief review/merge of HOS PR #1029 & PR #1030 and J3739 reopen. £0 spend; no VO PASS claimed.)
 - J5565 done: Verify condition for J3611 (done)
 - J5564 done: Verify condition for J3610 (Condition not met. Live HOS channel:audit 12 Dec 09:1xZ: 87 videos, 0 errors, no 010 long; Shorts sMPlMuxK3YU and mpK3D6S7WLk still Private, no publishAt. HOS:010 is #2 in next_hos (not active), picture 12/65, air 4 Feb 2027. J3610 kept blocked; wait --recheck J5564 recorded, next check 2026-12-26T09:00Z.)
 - J5563 done: Verify condition for J5435 (J5435 condition still unmet at 08:36Z 12 Dec: HOS PR #1025 and OWB PR #1871 OPEN, unmerged, no new commits/comments; vidIQ title score not recorded; no thread reply. Hold recorded via wait --recheck J5563 (last_recheck J5563), next check 12 Dec 17:00Z. Needs Claude cloud vidIQ run + Chief merges before 14 Dec 18:00Z due. No live video changed.)
@@ -118,4 +118,3 @@ Recently finished:
 - J5557 done: Verify condition for J2040 (NOT MET: Mini ~/.codex hashes unchanged (codex-cli 0.160.0, all 8 files unchanged since 4-6 Nov, docs/CODEX_ALLOWLIST.md absent on main), PR #490 still OPEN draft f521bcd3f1 (updated 17 Nov, 0 reviews), no operator confirmation or fresh-session acceptance evidence on OWB #1775 (through 7640703852)/#1353/#954/#219, HOS #694 (through 7639609499)/#180, or ww2-channel. J2040 stays blocked; wait recorded with --recheck J5557, next check 2026-12-14T01:00:00Z.)
 - J5556 done: Verify condition for J5435 (done)
 - J5555 done: Verify condition for J4931 (J4931 condition unmet: J5301 and J5302 open/unclaimed, no PRs; J5301 waits --after J4944, still blocked pending the Chief close. Recheck recorded on J4931, next 2026-12-13T00:30Z.)
-- J5554 done: Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) (done)

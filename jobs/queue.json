@@ -517034,13 +517034,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-12T09:01Z",
-      "eta": "2026-12-12T11:01Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-12T09:01Z",
-      "result": "",
+      "result": "Audio review complete via native audio_input on all 7 HOS:137 J3739_v01 takes (HOS PR #1030, check_all.sh ALL CHECKS PASS). All 5 long-part vo_check FAILs are Whisper/normalizer false positives (0 missing words/stumbles; Chief notes on P01 Åke /ɔːkə/ and P03 'looked down' elision). Shorts S01 (22.56s) and S02 (21.92s) still exceed 16-19s even at 1.06x and need bounded fixes. Updated J3739 wait (--type input --recheck J5566, check-at 2026-12-12T15:00:00Z) pending Chief review/merge of HOS PR #1029 & PR #1030 and J3739 reopen. £0 spend; no VO PASS claimed.",
       "history": [
         {
           "at": "2026-12-12T09:01Z",
@@ -517076,6 +517076,11 @@
           "at": "2026-12-12T09:09Z",
           "by": "gemini",
           "what": "step 4 of 4 done: Updated J3739 wait (--type input --recheck J5566, check-at 2026-12-12T15:00:00Z), posted HOS desk #180 & OWB studio thread reports, and closing J5566."
+        },
+        {
+          "at": "2026-12-12T09:09Z",
+          "by": "gemini",
+          "what": "done: Audio review complete via native audio_input on all 7 HOS:137 J3739_v01 takes (HOS PR #1030, check_all.sh ALL CHECKS PASS). All 5 long-part vo_check FAILs are Whisper/normalizer false positives (0 missing words/stumbles; Chief notes on P01 Åke /ɔːkə/ and P03 'looked down' elision). Shorts S01 (22.56s) and S02 (21.92s) still exceed 16-19s even at 1.06x and need bounded fixes. Updated J3739 wait (--type input --recheck J5566, check-at 2026-12-12T15:00:00Z) pending Chief review/merge of HOS PR #1029 & PR #1030 and J3739 reopen. £0 spend; no VO PASS claimed."
         }
       ],
       "remaining_action": "Complete J5566 verification task",
@@ -517102,7 +517107,8 @@
       },
       "taskKeys": [
         "HOS:137"
-      ]
+      ],
+      "done_ref": "HOS PR #1030"
     }
   ],
   "focus": [
