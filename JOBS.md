@@ -96,7 +96,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5486 | mini | blocked | claudecode | – | for claudecode · assembly · J5485: harden merge helper and refresh affected writer receipts | J5485 |
 | J5490 | mini | open | – | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5503 | mini | blocked | gemini | – | studio · Board: put a fresh one-time phone link in Ben's iCloud so his review buttons work (iPhone) |  |
-| J5508 | any | claimed | codex | 2026-12-12T13:55Z | 020 picture · for codex · review · WW2 020: v04 reader and picture-plan recheck |  |
 | J5509 | any | open (after J5508) | – | – | 020 script · chief · WW2 020: Chief decision on repaired v04 and both checks |  |
 | J5522 | mini | blocked | – | – | studio · OWB calm films: link the sleep film and the Journey film to each other once the sleep film is live |  |
 | J5526 | mini | blocked | – | – | 064 upload · studio · OWB 064 Every Planet: post and pin its comment once it is Public (Wed 16 Dec 18:00Z) |  |
