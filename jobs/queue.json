@@ -517299,13 +517299,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-12T10:22Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T09:58Z",
-      "result": "parked for Chief: review PR #1900 at exact head 63ab0a2d1521bad3fe81a355c20c322a1d08171e (both FIX items from 152b73f28d done: destination-verified push exclusions in Python + shell hook, redeployed to 21 hook files in 20 studio clones; durable records_merge attempt with dated hold and restart regression through real gate/proof; required check green run 48963616462); J5567 stays held",
+      "result": "",
       "history": [
         {
           "at": "2026-12-12T09:58Z",
@@ -517386,25 +517386,17 @@
           "at": "2026-12-12T10:33Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: review PR #1900 at exact head 63ab0a2d1521bad3fe81a355c20c322a1d08171e (both FIX items from 152b73f28d done: destination-verified push exclusions in Python + shell hook, redeployed to 21 hook files in 20 studio clones; durable records_merge attempt with dated hold and restart regression through real gate/proof; required check green run 48963616462); J5567 stays held"
+        },
+        {
+          "at": "2026-12-12T10:39Z",
+          "by": "codex",
+          "what": "reopened: Chief FIX on 63ab0a2d; review and isolated probes published as bb3649eccd on PR1900, jobs/reviews/J5569/REVIEW_ROUND3.md. Repair only: shell destination batch-object failure must exit nonzero; preserve pending merge when a successful push loses acknowledgement and main advances beyond it. Add real local-merge plus gate/proof retry regression, redeploy corrected chained hooks, update receipt, rerun checks, return exact head for fresh Chief review. 370 focused tests passed but both independent probes reproduced gaps. J5567 stays held, J5570 stays after J5569, 18:00 UTC deadline unchanged. No merge approval."
         }
       ],
       "remaining_action": "Chief review of PR #1900 at 63ab0a2d",
       "due": "2026-12-12T18:00:00Z",
       "kind": "assembly",
-      "plain": "Fixes gaps in the checks that keep personal details out of public code history",
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-12T10:33Z",
-        "by": "claudecode",
-        "plan": [
-          "Destination-verified push scanner + shell hook",
-          "Durable pending merge attempt in records_merge",
-          "Tests, rules check, redeploy hooks",
-          "Push revision, receipt, park for Chief"
-        ],
-        "note": "Step 4 done: required check green (run 48963616462) on 63ab0a2d1521bad3fe81a355c20c322a1d08171e"
-      }
+      "plain": "Fixes gaps in the checks that keep personal details out of public code history"
     },
     {
       "id": "J5570",
