@@ -526064,13 +526064,13 @@
       "stage": "script",
       "after": "J5664",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-12T22:55Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T22:19Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j5663-opening-decision codex/j5663-opening-decision",
+      "result": "",
       "history": [
         {
           "at": "2026-12-12T22:19Z",
@@ -526121,34 +526121,19 @@
           "at": "2026-12-12T23:08Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-13T02:00:00Z"
+        },
+        {
+          "at": "2026-12-12T23:29Z",
+          "by": "codex",
+          "what": "reopened: J5680 Chief review accepted decision; HOS PR1035 verified merged at fa34ea94. Publication condition met; reopen solely to close accepted deliverable and release dependent draft."
         }
       ],
       "remaining_action": "Publish the committed decision through Claude Code, then check the handoff",
       "kind": "chief",
       "plain": "Resolve the late opening promise in the anesthesia film",
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2026-12-12T23:05Z",
-        "by": "codex",
-        "plan": [
-          "Check opening evidence",
-          "Decide the compliant repair",
-          "Record and route the decision"
-        ],
-        "note": "Decision 36642deb complete; six dependent jobs and repair notices recorded; full repo checks pass. Automatic approval re"
-      },
       "taskKeys": [
         "HOS:011"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j5663-opening-decision codex/j5663-opening-decision. NOT MET at 2026-12-12T23:08Z (J5679, claudecode): commit 36642deb1089 exists only in the scratch worktree; HOS git ls-remote shows no codex/j5663-opening-decision branch, gh pr list --head shows no PR, no origin branch contains 36642deb. Paired publish job J5680 (privacy review + push + PR) is open, unclaimed. MET once J5680 has pushed 36642deb and opened the HOS PR (headRefOid = that sha); then the elected Chief merges and reopens/closes J5663.",
-        "check_at": "2026-12-13T02:00:00Z",
-        "last_recheck": "J5679",
-        "checked_at": "2026-12-12T23:08:03+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J5664",
