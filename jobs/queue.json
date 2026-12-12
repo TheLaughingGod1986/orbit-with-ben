@@ -435357,10 +435357,10 @@
       "stage": "picture",
       "after": "J4642",
       "eta_min": 120,
-      "status": "open",
-      "by": "gemini",
-      "since": "2026-12-10T04:58Z",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-12T21:17Z",
+      "eta": "2026-12-12T23:17Z",
       "created_by": "codex",
       "created_at": "2026-12-03T20:03Z",
       "result": "Waiting for: Rerouted to independent non-producer codex (gpt-6-astra) per acting-Chief ruling replying to #7575420538 (claudecode is recorded producer in J4642_REMAINING_COMPLETE_v01.json; gemini monitored/archived J4642 and produced J4640). Wait until 2026-12-10T10:30:00Z so Codex's ~07:38Z usage reset and the Thu 10 Dec 08:00-10:00 London J3532 HOS history rewrite window finish first (preserving J3532 condition 4: no HOS job running during 08:00-10:00 London, and avoiding any un-allowlisted HOS PR before/during rewrite). Claude's 04:44Z stills-and-tools review method stands untouched; native motion and sound carried to Ben's watch.",
@@ -435499,6 +435499,11 @@
           "at": "2026-12-12T21:08Z",
           "by": "claude",
           "what": "Chief (claude) 12 Dec: HOS writer hold lifted. J5305's 10 Dec evidence accepted and J3532 closed; the three-commit repair runs separately in J5650 and handles any branch made meanwhile."
+        },
+        {
+          "at": "2026-12-12T21:17Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Review all HOS 011 anaesthesia scenes before the final edit",
@@ -435516,7 +435521,15 @@
         "HOS:011"
       ],
       "for": "codex",
-      "model": "gpt-6-astra"
+      "model": "gpt-6-astra",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-12T21:17Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J4644",
