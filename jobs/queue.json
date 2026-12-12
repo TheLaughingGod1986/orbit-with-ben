@@ -516496,9 +516496,14 @@
           "at": "2026-12-12T03:11Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T03:11Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Publishing the completed review through the required privacy review handoff",
+      "remaining_action": "verify J4944 hold: PR #1844, J5304, J5301/J5302",
       "kind": "review",
       "recheck_of": "J4944",
       "due": "2026-12-10T18:00:00+00:00",
@@ -516516,8 +516521,11 @@
         "of": 3,
         "at": "2026-12-12T03:11Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J4944 history",
+          "Verify PR + follow-ups",
+          "Record recheck and report"
+        ]
       }
     }
   ],
