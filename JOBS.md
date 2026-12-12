@@ -112,7 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5668 | mini | open (after J5667) | – | – | 011 picture · for claudecode · assembly · HOS 011: Correct the 38 scoped scene windows with cleared media | J5661 |
 | J5669 | mini | open (after J5678) | – | – | 011 picture · for codex · qa · HOS 011: Independently accept corrected windows and combined cues | J4643 |
 | J5671 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5661 via Claude Code after privacy review (d4bb1e3ec0) |  |
-| J5672 | mini | open (after J5663) | – | – | 011 script · script · HOS 011: Draft a compliant anesthesia opening | J5663 |
+| J5672 | mini | claimed | claudecode | 2026-12-13T01:30Z | 011 script · script · HOS 011: Draft a compliant anesthesia opening | J5663 |
 | J5674 | gemini | open (after J5672) | – | – | 011 sources · facts · HOS 011: Check the revised anesthesia opening claims | J5663 |
 | J5675 | any | open (after J5674) | – | – | 011 script · chief · HOS 011: Lock the repaired anesthesia opening and bounded VO scope | J5663 |
 | J5676 | mini | open (after J5675) | – | – | 011 vo · vo · HOS 011: Record only the locked replacement anesthesia opening | J5663 |
