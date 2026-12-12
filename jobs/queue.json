@@ -522179,9 +522179,14 @@
           "at": "2026-12-12T18:56Z",
           "by": "macbook",
           "what": "step 1 of 3 done"
+        },
+        {
+          "at": "2026-12-12T18:59Z",
+          "by": "macbook",
+          "what": "step 2 of 3 done: MacBook cannot verify live Vercel softBlock (no vercel CLI; local auth.json returned 403 invalidToken); public / 500, /login 200"
         }
       ],
-      "remaining_action": "Verify live Vercel team softBlock status and J2708 readiness",
+      "remaining_action": "Write verification review PR, record Mini-only token wait on J2708, and finish J5619",
       "kind": "review",
       "recheck_of": "J2708",
       "due": "2026-12-12T19:30:58+00:00",
@@ -522195,15 +522200,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-12T18:56Z",
+        "at": "2026-12-12T18:59Z",
         "by": "macbook",
         "plan": [
           "Inspect J2708 history & evidence",
           "Verify live Vercel team softBlock status",
           "Record result on J2708 & close J5619"
-        ]
+        ],
+        "note": "MacBook cannot verify live Vercel softBlock (no vercel CLI; local auth.json returned 403 invalidToken); public / 500, /l"
       }
     },
     {
