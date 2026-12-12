@@ -519334,9 +519334,14 @@
           "at": "2026-12-12T16:41Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-12T16:48Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Refreshed 15 retained OWB main clones onto PR #1907 install_git_identity.py (16/16 match f1b4630ae69b0676); 50/50 identity/installer/privacy tests PASS; 2x idempotent live installer + functional pre-push probes PASS 6/6 (primary OWB Cursor dispatcher & HOS chained J3532/J5486/LFS hook preserved byte-for-byte); 3/3 main checkout checks ok"
         }
       ],
-      "remaining_action": "Pulling new identity guard scripts into retained studio clones and checking relay/slot layout",
+      "remaining_action": "Verifying actual relay slot 0 and slot 1 GitHub API proof commits and preparing PR #1905 supplement",
       "due": "2026-12-13T12:00:00Z",
       "kind": "review",
       "plain": "Checks every copy of the studio code on the Mac mini now saves work under the anonymous studio identity",
@@ -519352,9 +519357,9 @@
       "model": "gemini-argon",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-12T16:41Z",
+        "at": "2026-12-12T16:48Z",
         "by": "gemini",
         "plan": [
           "Pull scripts & install guard",
@@ -519362,7 +519367,8 @@
           "Proof commits per slot",
           "Check three main checkouts",
           "Write ROLLOUT.md & report"
-        ]
+        ],
+        "note": "Refreshed 15 retained OWB main clones onto PR #1907 install_git_identity.py (16/16 match f1b4630ae69b0676); 50/50 identi"
       }
     },
     {
