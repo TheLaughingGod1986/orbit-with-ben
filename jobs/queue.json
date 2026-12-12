@@ -515841,19 +515841,29 @@
           "at": "2026-12-12T00:05Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T00:06Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Read Chief FIX ruling; working on PR #1897 branch in ~/_desk/J5551/wt"
         }
       ],
-      "remaining_action": "Fix concurrent code redemption and attempt limits; protect shared-store writes, add race tests, then return for Chief review before deployment and fresh-link delivery.",
+      "remaining_action": "Fix concurrent code redemption and attempt limits on PR #1897",
       "due": "2026-12-12T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixes the board so Ben's phone stays linked when he opens it from the Home Screen, and sends him a fresh link",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-12T00:05Z",
+        "of": 4,
+        "at": "2026-12-12T00:06Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Pick an atomic single-use primitive",
+          "Rewrite code redeem, attempt cap and refused audit on it",
+          "Race tests + README",
+          "Return PR for Chief review"
+        ],
+        "note": "Read Chief FIX ruling; working on PR #1897 branch in ~/_desk/J5551/wt"
       }
     },
     {
