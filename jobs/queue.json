@@ -488032,15 +488032,20 @@
           "at": "2026-12-12T17:18Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Checked detail.json (takenAt 2026-12-12T06:40:36Z, through 2026-12-10, ANALYTICS_LAG_DAYS=2): FY9D-R2ORPo only has 48h window; 7d (2026-12-05..2026-12-11) requires 2026-12-13 06:40Z daily snapshot before field-order-studio-import.ts will accept import."
+        },
+        {
+          "at": "2026-12-12T17:21Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Read-only CDP 9222 provisional check (UCu94mInMFosxu3W0H6jlI6Q, tab reused, 17:19-17:20Z) on 5-11 Dec 2026 Custom PT: 117 impr (81 YT search 0% / 6 views, 35 Suggested 0%, 1 Browse 0%, Direct/unknown 0 views, External/Other absent), 0% CTR, 6 views, 0.0h; daily 31/23/15/9/5/22/12; dated YT search drilldown (ddr_dimension=TRAFFIC_SOURCE_TYPE&ddr_value=YT_SEARCH&dimension=TRAFFIC_SOURCE_DETAIL&metric=EXTERNAL_VIEWS) shows amphibious boat (1v, 16.7%) & trap lore ross (1v, 16.7%); new/returning viewers all '—' on dated rows (0 total returning). Blocked from importing by API detail.json through 2026-12-10 (ANALYTICS_LAG_DAYS=2); parking typed input wait until 2026-12-13T06:55:00Z."
         }
       ],
-      "remaining_action": "Run read-only CDP 9222 provisional check of FOH Studio 5-11 Dec Pacific Reach and search terms",
+      "remaining_action": "Wait for 13 Dec 06:40Z daily snapshot (detail.json through 2026-12-11), then collect and import strict 5-11 Dec PT 7d Studio read",
       "due": "2026-12-13T12:00:00Z",
       "kind": "studio",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-12T17:18Z",
+        "at": "2026-12-12T17:21Z",
         "by": "gemini",
         "plan": [
           "Check API detail.json readiness",
@@ -488048,7 +488053,7 @@
           "Import 7d read and verify reports",
           "Park typed data wait or open PR and report"
         ],
-        "note": "Checked detail.json (takenAt 2026-12-12T06:40:36Z, through 2026-12-10, ANALYTICS_LAG_DAYS=2): FY9D-R2ORPo only has 48h w"
+        "note": "Read-only CDP 9222 provisional check (UCu94mInMFosxu3W0H6jlI6Q, tab reused, 17:19-17:20Z) on 5-11 Dec 2026 Custom PT: 11"
       },
       "taskKeys": [
         "WW2:015"
