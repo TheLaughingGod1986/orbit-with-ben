@@ -523962,9 +523962,14 @@
           "at": "2026-12-12T20:54Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T20:54Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Verify live Vercel team softBlock lift using the Mini Vercel CLI token, then create one new Neon free_v3 Preview-only DB",
+      "remaining_action": "Reading J2708 history, approvals, and OWB PR #1918 evidence",
       "kind": "review",
       "recheck_of": "J2708",
       "due": "2026-12-12T21:08:45+00:00",
@@ -523979,11 +523984,15 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-12T20:54Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J2708 & PR #1918 history",
+          "Check Vercel softBlock & project env on Mini",
+          "Reopen or re-wait J2708 with evidence",
+          "Finish J5638 & post report"
+        ]
       }
     },
     {
