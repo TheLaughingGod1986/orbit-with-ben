@@ -107,10 +107,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5568 | macbook | blocked | macbook-2 | – | assembly · Git identity on the MacBook Pro, both slots: studio role identity for every commit and merge, a guard, and no GitHub merge API |  |
 | J5570 | macbook | blocked | macbook-2 | – | assembly · Reconcile J5568 identity guards and verify rollout in both MacBook slots |  |
 | J5577 | mini | blocked | codex | – | 019 edit · for codex · review · WW2 P-38: independently verify caption remux and obtain final edit ruling | J5576 |
-| J5581 | mini | claimed | claudecode | 2026-12-12T15:05Z | review · Verify condition for J3823 |  |
 
 Recently finished:
 
+- J5581 done: Verify condition for J3823 (done)
 - J5580 done: Publish J5508 via Claude Code after privacy review (f47241db1a) (Chief KEEP publication only: PR475 f47241db1a merged with role identity as 37b690dbcf9dc2746bed2bca8c327796b11d119c; GitHub MERGED verified. Four-file diff privacy clean; timing audit reproduces exactly; check green. J5508 review accepted as completed advisory FIX, to be closed after this ruling; existing J5509 after J5508 consolidates J5507 and J5508 for concrete revision/lock decision. No film PASS or script/package lock; all production gates preserved.)
 - J5579 done: Verify condition for J5508 (done)
 - J5578 done: Verify condition for J5577 (Published Codex J5577 review e41f698 as WW2 PR #474 (branch already pushed; privacy-checked; not merged). J5577 hold re-recorded (input, recheck J5578, check 18:00Z): UNMET = elected Chief merge of PR #474, then Chief releases J5577 so J5443 resumes internal watch delivery.)
@@ -120,4 +120,3 @@ Recently finished:
 - J5573 done: Verify condition for J4659 (done)
 - J5572 done: Verify condition for J4861 (done)
 - J5571 done: Verify condition for J5288 (NOT MET (12 Dec 10:12Z): jobs/reviews/J5288/REVIEW.md still local only in /Volumes/MiniWork/scratch/j5288-chief-review (ahead 2 / behind 2258); J5288 kept blocked with wait updated (--recheck J5571, next check 2026-12-12T22:15:00Z). GBP 0.)
-- J5569 done: Repair J5567 identity and local-merge safeguards before approval (Chief KEEP of repairs at d7e33442; review/probes 70a7f24f77 on PR1900. Independent 371 focused, 20 authentication and 13 final privacy tests, rules sync and both acceptance probes pass. Existing J5570 reconciliation released, due 18:00 UTC; J5567 remains held with that follow-up recorded and its existing verification preserved. Reconcile before final approval and merge; neither competing PR approved to merge.)
