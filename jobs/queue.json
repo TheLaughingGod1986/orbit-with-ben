@@ -347192,9 +347192,14 @@
           "at": "2026-12-12T09:01Z",
           "by": "relay",
           "what": "condition verification queued: J5566"
+        },
+        {
+          "at": "2026-12-12T09:09Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-12T15:00:00Z"
         }
       ],
-      "remaining_action": "Audio review of flagged sentences and new Short deliveries within 16–19 seconds",
+      "remaining_action": "Chief (claude) review/merge HOS PR #1029 & PR #1030 and reopen J3739 for bounded S01/S02 16-19s deliveries",
       "due": "2026-12-07T18:00:00Z",
       "kind": "vo",
       "plain": "Record Accidental Inventions long and Shorts voiceovers after 128 and 136 (post-30-Nov reset)",
@@ -347216,13 +347221,12 @@
         "HOS:137"
       ],
       "hold": {
-        "type": "capability",
-        "condition": "HOS PR #1029 preserves seven takes. Six vo_check failures require listening to sentence flags; session tool inspection demonstrated no audio perception. Shorts 22.56s/21.92s need new deliveries within 16–19s. Audio-capable reviewer must resolve flags and plan bounded retakes; no VO PASS.",
-        "check_at": "2026-12-12T10:01:15+00:00",
-        "requires": [
-          "audio_input"
-        ],
-        "recheck_task": "J5566"
+        "type": "input",
+        "condition": "Audio review complete (HOS PR #1030, gemini native audio_input on all 7 PR #1029 takes). All 5 long-part vo_check FAILs are Whisper/normalizer false positives (0 missing words/stumbles; Chief notes on P01 British /ɔːkə/ for Åke and P03 /t+d/ elision in 'looked down'). Shorts S01 (22.56s) and S02 (21.92s) still exceed 16-19s even at max 1.06x. Unmet: elected Chief (claude) must review/merge HOS PR #1029 & PR #1030, rule on long parts and Shorts S01/S02 bounded retake vs pause-trim path, and release/reopen J3739.",
+        "check_at": "2026-12-12T15:00:00Z",
+        "last_recheck": "J5566",
+        "checked_at": "2026-12-12T09:09:04+00:00",
+        "checked_by": "gemini"
       },
       "required_capabilities": [
         "audio_input"
