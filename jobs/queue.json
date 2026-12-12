@@ -525823,13 +525823,13 @@
       "stage": "picture",
       "after": "J5664",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-12T22:46Z",
-      "eta": "2026-12-13T00:46Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T22:19Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j5661-scene-repair-scope codex/j5661-scene-repair-scope",
       "history": [
         {
           "at": "2026-12-12T22:19Z",
@@ -525870,6 +525870,11 @@
           "at": "2026-12-12T22:52Z",
           "by": "codex",
           "what": "step 3 of 3 done: Completed scope commit d4bb1e3e in /Volumes/MiniWork/scratch/j5661-scene-repair-scope. 38 exact rows validated; all repository checks pass; J5667-J5669 queued and J4643 hold retained. Direct push rejected by automatic approval review; no retry."
+        },
+        {
+          "at": "2026-12-12T22:52Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/j5661-scene-repair-scope codex/j5661-scene-repair-scope"
         }
       ],
       "remaining_action": "Publish the completed scene repair scope through Claude Code privacy review",
@@ -525889,7 +525894,12 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j5661-scene-repair-scope codex/j5661-scene-repair-scope",
+        "check_at": "2026-12-13T04:52:46+00:00"
+      }
     },
     {
       "id": "J5662",
