@@ -525860,22 +525860,27 @@
           "at": "2026-12-12T22:47Z",
           "by": "codex",
           "what": "step 1 of 3 done: Read published J4643 FIX evidence and J5664 ruling; 37 generated rows plus P5:04b require scoped handling. Existing offload PID 15521 confirmed; no duplicate started."
+        },
+        {
+          "at": "2026-12-12T22:51Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: 38 exact rows scoped; J5667 facts, J5668 bounded corrections and J5669 independent review queued and linked in J4643. Existing hold/retry retained; no generation authorized."
         }
       ],
-      "remaining_action": "Write exact scene repair scopes and queue the facts, correction and review jobs",
+      "remaining_action": "Validate the scene repair scope and publish its recorded handoffs",
       "kind": "chief",
       "plain": "Plan fixes for inaccurate and inconsistent anesthesia scenes",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-12T22:47Z",
+        "at": "2026-12-12T22:51Z",
         "by": "codex",
         "plan": [
           "Check exact repair evidence",
           "Scope and queue bounded corrections",
           "Verify handoffs and record Chief decision"
         ],
-        "note": "Read published J4643 FIX evidence and J5664 ruling; 37 generated rows plus P5:04b require scoped handling. Existing offl"
+        "note": "38 exact rows scoped; J5667 facts, J5668 bounded corrections and J5669 independent review queued and linked in J4643. Ex"
       },
       "taskKeys": [
         "HOS:011"
