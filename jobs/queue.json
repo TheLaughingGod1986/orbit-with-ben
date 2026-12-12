@@ -522178,13 +522178,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook",
       "since": "2026-12-12T18:51Z",
-      "eta": "2026-12-12T20:51Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-12T18:30Z",
-      "result": "",
+      "result": "Unable to verify live from MacBook at 2026-12-12T18:57Z (OWB PR #1918, commit b7c1fc320e, jobs/reviews/J5619/REVIEW.md): Vercel CLI is not installed on MacBook, local auth.json returned HTTP 403 invalidToken on /v2/teams/team_UPErYpfb3ww71LYTIWUoKvcH and /v9/projects/history-of-science-content-ops*, and no VERCEL_TOKEN exists locally. Public read-only probe: / -> 500, /login -> 200 (unchanged from 12 Nov baseline; cannot infer lifted softBlock from clock or public HTTP alone). Chief ruling #6813294950 and HOS docs/validation/J2704 remain intact; Production remains HELD. Kept J2708 blocked at step 1 of 4 via jobs.py wait J2708 --agent macbook --type input --recheck J5619 --check-at 2026-12-12T20:05:00Z with 'Mini-only token' in the condition so the next recheck routes strictly to the Mac Mini (where valid Vercel CLI auth lives). £0 spend, no sign-ins, no deploys.",
       "history": [
         {
           "at": "2026-12-12T18:30Z",
@@ -522215,6 +522215,11 @@
           "at": "2026-12-12T19:01Z",
           "by": "macbook",
           "what": "step 3 of 3 done: Opened OWB PR #1918 (b7c1fc320e) and recorded Mini-only token wait on J2708 (next check 2026-12-12T20:05:00Z)"
+        },
+        {
+          "at": "2026-12-12T19:01Z",
+          "by": "macbook",
+          "what": "done: Unable to verify live from MacBook at 2026-12-12T18:57Z (OWB PR #1918, commit b7c1fc320e, jobs/reviews/J5619/REVIEW.md): Vercel CLI is not installed on MacBook, local auth.json returned HTTP 403 invalidToken on /v2/teams/team_UPErYpfb3ww71LYTIWUoKvcH and /v9/projects/history-of-science-content-ops*, and no VERCEL_TOKEN exists locally. Public read-only probe: / -> 500, /login -> 200 (unchanged from 12 Nov baseline; cannot infer lifted softBlock from clock or public HTTP alone). Chief ruling #6813294950 and HOS docs/validation/J2704 remain intact; Production remains HELD. Kept J2708 blocked at step 1 of 4 via jobs.py wait J2708 --agent macbook --type input --recheck J5619 --check-at 2026-12-12T20:05:00Z with 'Mini-only token' in the condition so the next recheck routes strictly to the Mac Mini (where valid Vercel CLI auth lives). £0 spend, no sign-ins, no deploys."
         }
       ],
       "remaining_action": "Finish J5619 and post report on studio thread",
@@ -522241,7 +522246,8 @@
           "Record result on J2708 & close J5619"
         ],
         "note": "Opened OWB PR #1918 (b7c1fc320e) and recorded Mini-only token wait on J2708 (next check 2026-12-12T20:05:00Z)"
-      }
+      },
+      "done_ref": "b7c1fc320e"
     },
     {
       "id": "J5620",

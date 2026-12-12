@@ -110,7 +110,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5616 | mini | blocked | macbook-2 | – | script · Backlog OWB: this week's dated-event Short (LEARNINGS rule 16 test), script + packaging, park for Chief |  |
 | J5617 | mini | blocked | claudecode | – | review · J4029: repair Rule 41 readout evidence before merge | J4029 |
 | J5618 | mini | open (after J5617) | – | – | review · J4029: Newton settled first-seven-day readout | J4029 |
-| J5619 | mini | claimed | macbook | 2026-12-12T20:51Z | review · Verify condition for J2708 |  |
 | J5620 | mini | blocked | codex | – | review · J5611 corrections: weekly audit evidence and bounded opener-test design | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1913 |
 | J5621 | mini | blocked | codex | – | 031 upload · studio · OWB 031 solar-wind Short: set missing Related video after J5611 review |  |
 | J5622 | any | open | – | – | 020 topic · chief · WW2 020: Chief disposition after J5603 independent review | J5603 |
@@ -120,6 +119,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 Recently finished:
 
+- J5619 done: Verify condition for J2708 (Unable to verify live from MacBook at 2026-12-12T18:57Z (OWB PR #1918, commit b7c1fc320e, jobs/reviews/J5619/REVIEW.md): Vercel CLI is not installed on MacBook, local auth.json returned HTTP 403 invalidToken on /v2/teams/team_UPErYpfb3ww71LYTIWUoKvcH and /v9/projects/history-of-science-content-ops*, and no VERCEL_TOKEN exists locally. Public read-only probe: / -> 500, /login -> 200 (unchanged from 12 Nov baseline; cannot infer lifted softBlock from clock or public HTTP alone). Chief ruling #6813294950 and HOS docs/validation/J2704 remain intact; Production remains HELD. Kept J2708 blocked at step 1 of 4 via jobs.py wait J2708 --agent macbook --type input --recheck J5619 --check-at 2026-12-12T20:05:00Z with 'Mini-only token' in the condition so the next recheck routes strictly to the Mac Mini (where valid Vercel CLI auth lives). £0 spend, no sign-ins, no deploys.)
 - J5612 done: Verify condition for J5577 (done)
 - J5609 done: First-day check at 6 h: "Who Proved Lightning Is Electricity?" (WFg4FpyoEkE) ("Who Proved Lightning Is Electricity?" (WFg4FpyoEkE) · History of Science · Short · went live Sat 12 Dec 11:30 London
 At 6 h: views 220 · Studio rank 2 of 10 · shown in feed about 778 (from 210 feed views) · stayed to watch 27.0% · average viewed 396.7%
@@ -145,4 +145,3 @@ Carry forward
 - J5603 done: WW2 020: independent audience verdict and crop review (done)
 - J5602 done: Retention autopsy (7d): "Higgins Boat: How 23,000 Plywood Hulls Made D-Day" (FY9D-R2ORPo) (done)
 - J5601 done: WW2 020: fresh package evidence and lock decision after actual crops (J5605 Chief review accepted completed FIX decision; PR 483 merged at ff64270cd624ceb597c0aa0edca732fcde91f8af, verified on GitHub. No script/package lock or production PASS. Audience criterion, item-level provenance and non-producer crop review remain unresolved. J5603 now eligible, pinned to Gemini for one bounded independent review; if audience still unsupported, NO-GO and backlog. Existing 30 December voice-credit condition and all later real-VO timing checks remain unchanged.)
-- J5600 done: WW2 020: build and inspect three lawful Bombe thumbnail crops (Delivered WW2 PR 482 (acf3882): three actual Bombe crops at both sizes, native comparison, NAS-verified hashes and reproducible builder. Conditional recommendation B DAILY RESET. Item-level official creator/accession unresolved; bounded three-candidate check found no compliant higher-resolution wartime substitute. J5601 already depends on this job and owns independent source/package decision; no art approval or script/package lock.)
