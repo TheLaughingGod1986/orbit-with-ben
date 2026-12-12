@@ -519699,13 +519699,13 @@
       "stage": "script",
       "after": "J5592",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-12T15:49Z",
-      "eta": "2026-12-12T17:49Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-12T15:47Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j5593-ww2 codex/j5593-bletchley-ruling",
       "history": [
         {
           "at": "2026-12-12T15:47Z",
@@ -519736,6 +519736,11 @@
           "at": "2026-12-12T15:53Z",
           "by": "codex",
           "what": "step 3 of 3 done: Ruling complete and privacy checked at 9ab58a7; bounded correction J5594 and non-writer recheck J5595 queued with dependencies. Publication must use Claude Code after push refusal."
+        },
+        {
+          "at": "2026-12-12T15:53Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/j5593-ww2 codex/j5593-bletchley-ruling"
         }
       ],
       "remaining_action": "Awaiting Claude Code publication of the committed Chief ruling",
@@ -519755,7 +519760,12 @@
       },
       "taskKeys": [
         "WW2:020"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j5593-ww2 codex/j5593-bletchley-ruling",
+        "check_at": "2026-12-12T21:53:31+00:00"
+      }
     },
     {
       "id": "J5594",
