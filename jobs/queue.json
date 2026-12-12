@@ -523721,9 +523721,14 @@
           "at": "2026-12-12T21:09Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J5633-review codex/J5633-review"
+        },
+        {
+          "at": "2026-12-12T21:10Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-13T12:00:00Z"
         }
       ],
-      "remaining_action": "Parking for a Chief reroute: claudecode wrote the v02 under review",
+      "remaining_action": "Publish the completed Venus flyby review through Claude Code",
       "due": "2026-12-15T18:00:00Z",
       "kind": "review",
       "plain": "Deciding whether the corrected Venus flyby Short is ready to build",
@@ -523745,8 +523750,8 @@
       },
       "hold": {
         "type": "dependency",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J5633-review codex/J5633-review",
-        "check_at": "2026-12-13T03:09:54+00:00"
+        "condition": "Review decided FIX (not lock). Completed local commit 4d01ff768f; publication via Claude Code required after push rejection. Concrete follow-up J5648 -> J5649 -> J5652; original J5616 held through exact-artifact and published-ruling check, deadline 15 Dec 18:00 UTC or skip. Publication grants no production approval.",
+        "check_at": "2026-12-13T12:00:00Z"
       }
     },
     {
