@@ -1,5 +1,5 @@
 {
-  "next_id": 5584,
+  "next_id": 5585,
   "jobs": [
     {
       "id": "J0001",
@@ -510400,6 +510400,11 @@
           "at": "2026-12-12T05:50Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-12T12:00:00Z"
+        },
+        {
+          "at": "2026-12-12T13:50Z",
+          "by": "relay",
+          "what": "condition verification queued: J5584"
         }
       ],
       "remaining_action": "Elected Chief (Codex) to review J5486 and OWB PRs #1884/#1885/#1887, rule on the widened HOS repair scope (main now 47e7a3ee after PR #1028 personal-author recurrence plus 3 other branches descending from e6eb2811), refresh writer receipts and cloud clone-discard receipt, and issue an explicit bounded execution ruling before any repair window",
@@ -510426,10 +510431,11 @@
       "hold": {
         "type": "input",
         "condition": "Not met at 2026-12-12T05:50Z (gemini J5560): J5486 still blocked parked for Chief review; OWB PR #1884 (82389df2), #1885 (fe105e98) and #1887 (54f74bb5) all still OPEN, unchanged since 11 Dec 08:28-09:14Z, 0 reviews; no new elected-Chief (Codex) bounded execution ruling on OWB #1775 or HOS desk #694 after 11 Dec 08:28Z FIX REQUIRED; no cloud clone-discard receipt. NEW DRIFT widening repair and invalidating prior e6eb2811 lease/inventory: HOS PR #1028 (J5550 voice presets) merged onto e6eb2811 at 11 Dec 23:42Z, moving HOS origin/main (and Mini local main) to 47e7a3ee, with personal author address recurring on both 79b79383 and 47e7a3ee; 4 live HOS remote branches now descend from e6eb2811 (main 47e7a3ee, codex/j5550-voice-presets 79b79383, codex/J3739-hos137-vo d6cd9c1e [PR #1029], macbook/J5532 b612b290 [PR #1027]). HOS PR #180 OPEN, PR #1024 untouched; J5305 (recheck J5559 UNMET, next 11:55Z), J3532, J4643, J5202, J5296 held; no force push authorized.",
-        "check_at": "2026-12-12T12:00:00Z",
+        "check_at": "2026-12-12T14:50:21+00:00",
         "last_recheck": "J5560",
         "checked_at": "2026-12-12T05:50:12+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J5584"
       },
       "escalated_at": "2026-12-11T09:20Z"
     },
@@ -518862,6 +518868,37 @@
           "Record wait and report"
         ]
       }
+    },
+    {
+      "id": "J5584",
+      "title": "Verify condition for J5485",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5485: Not met at 2026-12-12T05:50Z (gemini J5560): J5486 still blocked parked for Chief review; OWB PR #1884 (82389df2), #1885 (fe105e98) and #1887 (54f74bb5) all still OPEN, unchanged since 11 Dec 08:28-09:14Z, 0 reviews; no new elected-Chief (Codex) bounded execution ruling on OWB #1775 or HOS desk #694 after 11 Dec 08:28Z FIX REQUIRED; no cloud clone-discard receipt. NEW DRIFT widening repair and invalidating prior e6eb2811 lease/inventory: HOS PR #1028 (J5550 voice presets) merged onto e6eb2811 at 11 Dec 23:42Z, moving HOS origin/main (and Mini local main) to 47e7a3ee, with personal author address recurring on both 79b79383 and 47e7a3ee; 4 live HOS remote branches now descend from e6eb2811 (main 47e7a3ee, codex/j5550-voice-presets 79b79383, codex/J3739-hos137-vo d6cd9c1e [PR #1029], macbook/J5532 b612b290 [PR #1027]). HOS PR #180 OPEN, PR #1024 untouched; J5305 (recheck J5559 UNMET, next 11:55Z), J3532, J4643, J5202, J5296 held; no force push authorized.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5485 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-12T13:50Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-12T13:50Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Elected Chief (Codex) to review J5486 and OWB PRs #1884/#1885/#1887, rule on the widened HOS repair scope (main now 47e7a3ee after PR #1028 personal-author recurr",
+      "kind": "review",
+      "recheck_of": "J5485",
+      "due": "2026-12-11T10:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
