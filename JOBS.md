@@ -105,13 +105,13 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5608 | mini | blocked | gemini | – | studio · First-day check at 6 h: "What If the Solar Wind Blew Earth's Atmosphere Into Space?" (QEoYKIVvKBA) |  |
 | J5610 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5611 | mini | blocked | claudecode | – | review · Weekly OWB audit: our YouTube numbers + competitors -> next-video improvements |  |
-| J5612 | mini | claimed | claudecode | 2026-12-12T20:10Z | review · Verify condition for J5577 |  |
 | J5613 | mini | open | – | – | studio · First-day check at 48 h: "Experiments That Changed the World (Blood, Germs and Atoms)" (uAomPaOBrM8) |  |
 | J5614 | mini | open (after J5613) | – | – | review · `gemini-argon` · Retention autopsy (48h): "Experiments That Changed the World (Blood, Germs and Atoms)" (uAomPaOBrM8) |  |
 | J5615 | mini | blocked | gemini | – | 010 upload · studio · FOH 010 Hobart's Funnies (vmGsNriZV4g): post and pin comment once Public (Tue 22 Dec 17:00Z) |  |
 
 Recently finished:
 
+- J5612 done: Verify condition for J5577 (done)
 - J5609 done: First-day check at 6 h: "Who Proved Lightning Is Electricity?" (WFg4FpyoEkE) ("Who Proved Lightning Is Electricity?" (WFg4FpyoEkE) · History of Science · Short · went live Sat 12 Dec 11:30 London
 At 6 h: views 220 · Studio rank 2 of 10 · shown in feed about 778 (from 210 feed views) · stayed to watch 27.0% · average viewed 396.7%
 Usual for this channel: stayed to watch 29.6%, average viewed 72.8%
@@ -137,4 +137,3 @@ Carry forward
 - J5601 done: WW2 020: fresh package evidence and lock decision after actual crops (J5605 Chief review accepted completed FIX decision; PR 483 merged at ff64270cd624ceb597c0aa0edca732fcde91f8af, verified on GitHub. No script/package lock or production PASS. Audience criterion, item-level provenance and non-producer crop review remain unresolved. J5603 now eligible, pinned to Gemini for one bounded independent review; if audience still unsupported, NO-GO and backlog. Existing 30 December voice-credit condition and all later real-VO timing checks remain unchanged.)
 - J5600 done: WW2 020: build and inspect three lawful Bombe thumbnail crops (Delivered WW2 PR 482 (acf3882): three actual Bombe crops at both sizes, native comparison, NAS-verified hashes and reproducible builder. Conditional recommendation B DAILY RESET. Item-level official creator/accession unresolved; bounded three-candidate check found no compliant higher-resolution wartime substitute. J5601 already depends on this job and owns independent source/package decision; no art approval or script/package lock.)
 - J5599 done: Preserve Cursor dispatcher when installing the studio identity guard (Chief KEEP: PR 1907 exact head ed03320c96 accepted and merged c7918e211c; 50 tests passed. Ruling PR 1908 records evidence and publication. J5587 reopened for Gemini Mini-only independent installer verification and actual relay-slot 0/1 proof supplement to PR 1905, due 13 Dec 12:00 UTC, then Chief review. No rollout PASS, spend or live deployment.)
-- J5598 done: Publish J5593 via Claude Code after privacy review (9ab58a75cd) (Chief review: approved and merged ww2 PR #479 into main at 5146addba09a91f5917e88971a1092d8d165faef (head 9ab58a75cdea8dc1c2d1508f68a9242d48189c32). Whole diff privacy-clean; check SUCCESS; safe local role-identity merge verified GitHub MERGED. Existing FIX ruling retained. Follow-up: close J5593 publication hold to release J5594 -> J5595 -> J5596. PRs #477/#478 remain open; no script lock, VO or spend authorised.)
