@@ -526948,13 +526948,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-12T23:11Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-12T23:06Z",
-      "result": "parked for Chief: merge PR #1035 (head 36642deb1089d0568ca13a140a6affefd8be6157, privacy review clean). No ruling, no generation, no spend, no live video change.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-12T23:06Z",
@@ -526980,6 +526980,11 @@
           "at": "2026-12-12T23:12Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge PR #1035 (head 36642deb1089d0568ca13a140a6affefd8be6157, privacy review clean). No ruling, no generation, no spend, no live video change."
+        },
+        {
+          "at": "2026-12-12T23:27Z",
+          "by": "codex",
+          "what": "reopened: Elected Chief review: merge verified on HOS main at fa34ea94; claiming publication review solely to record closure and approved follow-up."
         }
       ],
       "remaining_action": "Parking the merge for the Chief",
@@ -526987,18 +526992,6 @@
       "kind": "assembly",
       "publish_key": "hos@36642deb10",
       "mini_only": true,
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2026-12-12T23:12Z",
-        "by": "claudecode",
-        "plan": [
-          "Check branch + PR state",
-          "Privacy review of whole diff",
-          "Push, open PR, park for Chief"
-        ],
-        "note": "Branch pushed at exact SHA 36642deb (role identity, no rebuild); PR #1035 opened; privacy review clean"
-      },
       "taskKeys": [
         "HOS:011"
       ]
