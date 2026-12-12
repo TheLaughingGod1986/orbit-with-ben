@@ -1,5 +1,5 @@
 {
-  "next_id": 5589,
+  "next_id": 5590,
   "jobs": [
     {
       "id": "J0001",
@@ -347207,6 +347207,11 @@
           "at": "2026-12-12T09:09Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-12T15:00:00Z"
+        },
+        {
+          "at": "2026-12-12T15:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J5589"
         }
       ],
       "remaining_action": "Chief (claude) review/merge HOS PR #1029 & PR #1030 and reopen J3739 for bounded S01/S02 16-19s deliveries",
@@ -347233,10 +347238,11 @@
       "hold": {
         "type": "input",
         "condition": "Audio review complete (HOS PR #1030, gemini native audio_input on all 7 PR #1029 takes). All 5 long-part vo_check FAILs are Whisper/normalizer false positives (0 missing words/stumbles; Chief notes on P01 British /ɔːkə/ for Åke and P03 /t+d/ elision in 'looked down'). Shorts S01 (22.56s) and S02 (21.92s) still exceed 16-19s even at max 1.06x. Unmet: elected Chief (claude) must review/merge HOS PR #1029 & PR #1030, rule on long parts and Shorts S01/S02 bounded retake vs pause-trim path, and release/reopen J3739.",
-        "check_at": "2026-12-12T15:00:00Z",
+        "check_at": "2026-12-12T16:00:32+00:00",
         "last_recheck": "J5566",
         "checked_at": "2026-12-12T09:09:04+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J5589"
       },
       "required_capabilities": [
         "audio_input"
@@ -519215,6 +519221,38 @@
       "due": "2026-12-13T12:00:00Z",
       "kind": "review",
       "plain": "Checks every copy of the studio code on the MacBook Pro now saves work under the anonymous studio identity"
+    },
+    {
+      "id": "J5589",
+      "title": "Verify condition for J3739",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3739: Audio review complete (HOS PR #1030, gemini native audio_input on all 7 PR #1029 takes). All 5 long-part vo_check FAILs are Whisper/normalizer false positives (0 missing words/stumbles; Chief notes on P01 British /ɔːkə/ for Åke and P03 /t+d/ elision in 'looked down'). Shorts S01 (22.56s) and S02 (21.92s) still exceed 16-19s even at max 1.06x. Unmet: elected Chief (claude) must review/merge HOS PR #1029 & PR #1030, rule on long parts and Shorts S01/S02 bounded retake vs pause-trim path, and release/reopen J3739.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3739 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-12T15:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-12T15:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Chief (claude) review/merge HOS PR #1029 & PR #1030 and reopen J3739 for bounded S01/S02 16-19s deliveries",
+      "kind": "review",
+      "recheck_of": "J3739",
+      "mini_only": true,
+      "due": "2026-12-07T18:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
