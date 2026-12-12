@@ -524840,20 +524840,30 @@
           "at": "2026-12-12T21:12Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T21:12Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J5654; verifying J5503 cleanup evidence and Chief/worker reopen rules"
         }
       ],
-      "remaining_action": "Verify readiness: Confirm nonce in #219 pairs (or 24h cutoff 2026-12-12T15:05Z), delete iCloud file and private link, and record cleanup",
+      "remaining_action": "Inspect J5503, J5590, #219, #1775, and local link files",
       "kind": "review",
       "recheck_of": "J5503",
       "due": "2026-12-11T17:00:00+00:00",
       "due_kind": "condition-verification",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-12T21:12Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J5503/J5590 evidence and rules",
+          "Verify files, #219 store, and #1775 cleanup record",
+          "Decide reopen vs Chief park and update J5503",
+          "Record result on J5654 and studio thread"
+        ],
+        "note": "Claimed J5654; verifying J5503 cleanup evidence and Chief/worker reopen rules"
       }
     },
     {
