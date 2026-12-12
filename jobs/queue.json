@@ -243079,6 +243079,11 @@
           "at": "2026-12-12T20:03Z",
           "by": "relay",
           "what": "condition verification queued: J5637"
+        },
+        {
+          "at": "2026-12-12T20:41Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-13T09:00:00Z"
         }
       ],
       "remaining_action": "Run hosted Preview build and auth/home smoke checks once J2708 provisions isolated Neon free_v3 Preview DB after 2026-12-12T18:13:01Z unpause",
@@ -243093,13 +243098,12 @@
         "note": "Evidence PR HOS #569, head 7420a24b. Local build/migration and all checks pass; J2708 owns missing hosted Preview databa"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Waiting on J2708 (blocked until 2026-12-12T18:30:00Z): Vercel Hobby team team_UPErYpfb3ww71LYTIWUoKvcH still has active softBlock FAIR_USE_LIMITS_EXCEEDED (fluidCpuDuration) until 2026-12-12T18:13:01Z, and history-of-science-content-ops has 0 env vars (verified live via read-only Vercel API 2026-11-26T00:42Z). Local Next 16.4.6 validation and home-500 root cause are preserved on HOS main (PR #641, docs/validation/J2704). Production remains HELD.",
-        "check_at": "2026-12-12T21:03:49+00:00",
-        "last_recheck": "J3469",
-        "checked_at": "2026-11-26T00:44:03+00:00",
-        "checked_by": "gemini",
-        "recheck_task": "J5637"
+        "type": "input",
+        "condition": "NOT MET (claudecode J5637, 2026-12-12T20:41Z, read-only Vercel API with the Mini CLI token): team team_UPErYpfb3ww71LYTIWUoKvcH softBlock is now null (FAIR_USE_LIMITS_EXCEEDED lifted), project history-of-science-content-ops still has 0 env vars, latest Production deploy unchanged (dpl_67ao5AXaWfQMehd3cyjGRNGWjdJF, 2026-10-09, READY). But J2708 is still blocked and has not created the isolated Neon free_v3 Preview-only DB, so hosted Preview build + auth/home smoke checks cannot run. J2708 own hold (verification J5638) is now MET on the softBlock part; Chief to reopen J2708 so it provisions the DB; then reopen J2704. Local Next 16.4.6 validation preserved on HOS main (PR #641, docs/validation/J2704). Production remains HELD. No spend, no deploys.",
+        "check_at": "2026-12-13T09:00:00Z",
+        "last_recheck": "J5637",
+        "checked_at": "2026-12-12T20:41:53+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
