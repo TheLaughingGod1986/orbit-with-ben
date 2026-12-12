@@ -846,7 +846,7 @@ class Relay(unittest.TestCase):
         remote, repo = self.tmp / "remote.git", self.tmp / "repo"
         subprocess.run(["git", "init", "-q", "--bare", str(remote)], check=True)
         subprocess.run(["git", "init", "-q", str(repo)], check=True)
-        for k, v in (("user.name", "t"), ("user.email", "t@t")):
+        for k, v in (("user.name", "t"), ("user.email", __import__("git_identity").ROLE)):
             subprocess.run(["git", "-C", str(repo), "config", k, v], check=True)
         subprocess.run(["git", "-C", str(repo), "remote", "add", "origin", str(remote)], check=True)
         old_owb = cr.STUDIO

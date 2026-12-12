@@ -1046,6 +1046,25 @@ def dispatch_delegate(at, job, data, available):
     return stale_dispatch_delegate(at, job, data, available)
 
 
+def local_records_merge(slug, number, pr):
+    """Use the reviewed local merge builder; never ask GitHub to author a merge."""
+    from git_identity import require_identity
+    key = next((key for key, value in repo_slugs().items() if value == slug), None)
+    repo = STUDIO if key == channels.studio_slug() else OTHERS.get(key)
+    if not repo:
+        return False
+    require_identity(repo)
+    checks = [c.get("name") or c.get("context") for c in pr.get("statusCheckRollup", [])]
+    if not checks or not all(checks):
+        return False
+    cmd = [sys.executable, str(STUDIO / "scripts" / "safe_pr_merge.py"),
+           "--repo", str(repo), "--expect-repo", slug, "--pr", str(number),
+           "--expect-head", pr["headRefOid"], "--push"]
+    for name in checks:
+        cmd += ["--expect-check", name]
+    return _out(cmd, timeout=120) is not None
+
+
 def records_merge(agent: str, jid: str, at: dt.datetime) -> int:
     """Merge the records-only PR(s) a job is parked on and close that job. Everything is re-read at the point of
     merging, and the head that was checked is the only one that can merge."""
@@ -1062,8 +1081,7 @@ def records_merge(agent: str, jid: str, at: dt.datetime) -> int:
     shas = []
     for (slug, n), pr in prs.items():
         if pr["state"] == "OPEN":
-            if _out(["gh", "pr", "merge", str(n), "--repo", slug, "--merge", "--match-head-commit", pr["headRefOid"]],
-                    timeout=120) is None:
+            if not local_records_merge(slug, n, pr):
                 print(f"records-merge: {slug}#{n} did not merge; {jid} left parked", file=sys.stderr)
                 return 1
             checked, pr = pr["headRefOid"], _pr_meta(slug, n) or {}
@@ -1979,6 +1997,8 @@ def push_heartbeat(at: dt.datetime, state: str, agent: str = "", note: str = "")
             pass
     body = json.dumps(heartbeat_doc(at, state, agent, note)) + "\n"
     try:
+        from git_identity import require_identity
+        require_identity(STUDIO)
         git = ["git", "-C", str(STUDIO)]
         blob = subprocess.run(git + ["hash-object", "-w", "--stdin"], input=body, capture_output=True, text=True,
                               timeout=30, check=True).stdout.strip()
@@ -1988,7 +2008,7 @@ def push_heartbeat(at: dt.datetime, state: str, agent: str = "", note: str = "")
                                 capture_output=True, text=True, timeout=30, check=True).stdout.strip()
         subprocess.run(git + ["push", "-q", "-f", "origin", f"{commit}:refs/heads/mini-heartbeat"],
                        capture_output=True, timeout=60)
-    except (OSError, subprocess.SubprocessError) as e:
+    except (OSError, subprocess.SubprocessError, RuntimeError) as e:
         log(f"heartbeat not pushed: {e}")
 
 

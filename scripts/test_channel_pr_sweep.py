@@ -38,7 +38,7 @@ class Sweep(unittest.TestCase):
         self.origin, self.repo = root / "origin.git", root / "work"
         run(root, "init", "-q", "--bare", "-b", "main", str(self.origin))
         run(root, "clone", "-q", str(self.origin), str(self.repo))
-        for k, v in (("user.name", "t"), ("user.email", "t@example.invalid")):
+        for k, v in (("user.name", "t"), ("user.email", __import__("git_identity").ROLE)):
             run(self.repo, "config", k, v)
         self.status = self.repo / "film" / "status.json"
         self.status.parent.mkdir()

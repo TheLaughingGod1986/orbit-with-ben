@@ -80,6 +80,9 @@ def duplicate_ids(doc) -> list[str]:
 
 
 def git(repo: pathlib.Path, *args, check=True) -> str:
+    if args and args[0] in ('commit', 'commit-tree', 'push', 'merge'):
+        from git_identity import require_identity
+        require_identity(repo)
     r = subprocess.run(["git", "-C", str(repo), *args], capture_output=True, text=True)
     if check and r.returncode:
         raise RuntimeError(f"git {' '.join(args)}: {r.stderr.strip() or r.stdout.strip()}")
@@ -146,6 +149,8 @@ def tree_problems(repo: pathlib.Path, channel_check: pathlib.Path | None) -> lis
 
 def sweep(repo: pathlib.Path, prs: list[tuple[int, str]], *, allow_rules=False, push=False,
           channel_check: pathlib.Path | None = None, log=print) -> dict:
+    from git_identity import require_identity
+    require_identity(repo)
     if git(repo, "status", "--porcelain").strip():
         raise RuntimeError("the checkout has local changes; sweep from a clean main")
     git(repo, "fetch", "-q", "origin", "main")
@@ -160,7 +165,8 @@ def sweep(repo: pathlib.Path, prs: list[tuple[int, str]], *, allow_rules=False, 
             log(f"PR {num}: skipped, touches {', '.join(guarded)}")
             continue
         msg = f"Merge pull request #{num} from {branch}"
-        r = subprocess.run(["git", "-C", str(repo), "-c", "user.name=Chief sweep", "merge", "--no-ff", "-q", "-m", msg,
+        require_identity(repo)
+        r = subprocess.run(["git", "-C", str(repo), "merge", "--no-ff", "-q", "-m", msg,
                             f"origin/{branch}"], capture_output=True, text=True)
         if r.returncode == 0:
             merged.append(num)
@@ -173,7 +179,7 @@ def sweep(repo: pathlib.Path, prs: list[tuple[int, str]], *, allow_rules=False, 
             skipped.append((num, "; ".join(why + left)))
             log(f"PR {num}: left open, unresolved {why + left}")
             continue
-        git(repo, "-c", "user.name=Chief sweep", "commit", "-q", "--no-edit")
+        git(repo, "commit", "-q", "--no-edit")
         merged.append(num)
         log(f"PR {num}: resolved")
     problems = tree_problems(repo, channel_check) if merged else []
@@ -181,6 +187,9 @@ def sweep(repo: pathlib.Path, prs: list[tuple[int, str]], *, allow_rules=False, 
         log("PROBLEM: " + p)
     pushed = False
     if push and merged and not problems:
+        from git_identity import check_range
+        require_identity(repo)
+        check_range(repo, "origin/main..HEAD")
         git(repo, "push", "-q", "origin", "HEAD:main")
         pushed = True
         log(f"pushed main with {len(merged)} PR(s)")

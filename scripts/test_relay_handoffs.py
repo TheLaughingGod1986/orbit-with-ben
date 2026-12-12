@@ -35,7 +35,7 @@ def pr(**kw):
     return {"state": "OPEN", "isDraft": False, "baseRefName": "main", "headRefOid": SHA, "baseRefOid": "b" * 40, "changedFiles": 1,
             "author": {"login": "me", "is_bot": False}, "isCrossRepository": False, "headRefName": "codex/x",
             "headRepository": {"name": "orbit-with-ben"}, "headRepositoryOwner": {"login": "me"}, "mergeCommit": None,
-            "statusCheckRollup": [{"status": "COMPLETED", "conclusion": "SUCCESS"}], "createdAt": cr.iso(AT - dt.timedelta(hours=1)),
+            "statusCheckRollup": [{"name": "tests", "status": "COMPLETED", "conclusion": "SUCCESS"}], "createdAt": cr.iso(AT - dt.timedelta(hours=1)),
             "mergeable": "MERGEABLE", "mergeStateStatus": "CLEAN", **kw}
 
 
@@ -472,7 +472,8 @@ class Delegate(unittest.TestCase):
         after = after or pr(state="MERGED", mergeCommit={"oid": "d" * 40})
         with mock.patch.object(cr, "read_pr", return_value=(first, FILES, DIFF, LANDED if first["state"] == "MERGED" else BLOBS)), \
                 mock.patch.object(cr, "_pr_meta", return_value=after), mock.patch.object(cr, "_out", return_value="") as out, \
-                mock.patch.object(cr, "jobs_py") as run:
+                mock.patch.object(cr, "jobs_py") as run, \
+                mock.patch("git_identity.require_identity"):
             run.return_value.returncode = close
             return cr.records_merge(agent, "J0002", AT), out, run
 
@@ -480,7 +481,7 @@ class Delegate(unittest.TestCase):
         code, out, run = self.merge(pr())
         self.assertEqual(code, 0)
         self.assertIn(SHA, out.call_args.args[0])
-        self.assertIn("--match-head-commit", out.call_args.args[0])
+        self.assertIn("--expect-head", out.call_args.args[0])
         self.assertIn("d" * 40, run.call_args.args[-1])
 
     def test_merge_refuses_without_touching_anything(self):

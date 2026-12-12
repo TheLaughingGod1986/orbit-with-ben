@@ -213,6 +213,9 @@ def stale_list(films, at, seen=None):
 
 
 def git(*args):
+    if args and args[0] in ('commit', 'commit-tree', 'push', 'merge'):
+        from git_identity import require_identity
+        require_identity(ROOT)
     return subprocess.run(["git", "-C", str(ROOT), *args], capture_output=True, text=True)
 
 
