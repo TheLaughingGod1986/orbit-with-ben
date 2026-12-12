@@ -522272,13 +522272,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-12T19:44Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-12T18:21Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J5616-review codex/J5616-review",
+      "result": "",
       "history": [
         {
           "at": "2026-12-12T18:21Z",
@@ -522354,6 +522354,11 @@
           "at": "2026-12-12T21:55Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-13T03:15:00Z"
+        },
+        {
+          "at": "2026-12-12T22:02Z",
+          "by": "codex",
+          "what": "reopened: J5656 publication checked: PR1931 merged 800a285180 and all four files match reviewed head on main; PR1923/1932 merged ancestors verified. J5652 final SKIP stands. PR1917 CLOSED UNMERGED at 715b7d7be4. All publication conditions satisfied; administrative close as skipped only, no production restart."
         }
       ],
       "remaining_action": "Finish publishing the earlier ruling, then close the skipped Venus flyby draft",
@@ -522366,20 +522371,7 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true,
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-12T19:44Z",
-        "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "dependency",
-        "condition": "J5652 final SKIP, ruling PR1932 merged at fea7791a7ba80f69e9cbf4182f338df1356f7743; PR1923 also verified merged. J5656 has now published J5633 as PR1931 head 4d01ff768f, awaiting Chief merge/check. Preserve publication hold until PR1931 is merged and checked; then close original as skipped and PR1917 unmerged. No v04, production or new creative review. Original 15 Dec 18:00 UTC deadline retained.",
-        "check_at": "2026-12-13T03:15:00Z"
-      }
+      "open_claim": true
     },
     {
       "id": "J5617",
