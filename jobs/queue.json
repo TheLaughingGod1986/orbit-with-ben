@@ -517400,13 +517400,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-12T10:43Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T09:58Z",
-      "result": "parked for Chief: independent review of PR #1900 exact head d7e33442f39a429469536e57eecde783ebdb2b96; round-three batch-read and lost-acknowledgement gaps repaired, 371 focused tests plus 20 authentication and 13 final privacy tests pass, required Rules CI green run 48965286780; J5567 stays held; no merge approval claimed",
+      "result": "",
       "history": [
         {
           "at": "2026-12-12T09:58Z",
@@ -517532,25 +517532,17 @@
           "at": "2026-12-12T10:53Z",
           "by": "codex",
           "what": "blocked: parked for Chief: independent review of PR #1900 exact head d7e33442f39a429469536e57eecde783ebdb2b96; round-three batch-read and lost-acknowledgement gaps repaired, 371 focused tests plus 20 authentication and 13 final privacy tests pass, required Rules CI green run 48965286780; J5567 stays held; no merge approval claimed"
+        },
+        {
+          "at": "2026-12-12T11:15Z",
+          "by": "codex",
+          "what": "reopened: Chief KEEP recorded in 70a7f24f77: repairs accepted at d7e33442; reopen only to claim and close this review, releasing J5570 reconciliation. J5567 remains held pending reconciled approval and merge."
         }
       ],
       "remaining_action": "Awaiting independent Chief review of the repaired safeguards",
       "due": "2026-12-12T18:00:00Z",
       "kind": "assembly",
-      "plain": "Fixes gaps in the checks that keep personal details out of public code history",
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-12T10:53Z",
-        "by": "codex",
-        "plan": [
-          "Inspect current repairs",
-          "Fix remaining safeguards",
-          "Run focused checks",
-          "Publish evidence for review"
-        ],
-        "note": "Published PR 1900 head d7e33442f39a429469536e57eecde783ebdb2b96. Required Rules check green (48965286780); Studio core w"
-      }
+      "plain": "Fixes gaps in the checks that keep personal details out of public code history"
     },
     {
       "id": "J5570",
