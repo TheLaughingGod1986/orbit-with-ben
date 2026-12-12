@@ -110,7 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5621 | mini | blocked | codex | – | 031 upload · studio · OWB 031 solar-wind Short: set missing Related video after J5611 review |  |
 | J5624 | mini | open | – | – | review · Weekly HOS audit: our YouTube numbers + competitors -> next-video improvements |  |
 | J5626 | mini | open | – | – | review · Verify condition for J5202 |  |
-| J5628 | mini | claimed | gemini | 2026-12-12T21:22Z | 031 upload · studio · OWB 031: verify and finish solar-wind Related link after J5623 |  |
+| J5628 | mini | blocked | gemini | – | 031 upload · studio · OWB 031: verify and finish solar-wind Related link after J5623 |  |
 | J5630 | mini | open | – | – | thumb · Weekly OWB thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest |  |
 
 Recently finished:
