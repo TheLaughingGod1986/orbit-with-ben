@@ -1,5 +1,5 @@
 {
-  "next_id": 5665,
+  "next_id": 5666,
   "jobs": [
     {
       "id": "J0001",
@@ -525906,6 +525906,35 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J5665",
+      "title": "J5624: reconcile three remaining audit evidence mismatches",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Correct the existing HOS PR 1031 and OWB PR 1924 against jobs/reviews/J5641/REVIEW.md, available locally at /Volumes/MiniWork/scratch/J5641-audit-ruling. Three bounded fixes only: support or qualify the two unsupported maximum holds and cut times; add Newton's separately labelled 6.42–6.82 second cited gap from its already-hashed metadata without changing the 0–6 second treatment window; replace bells <=0.35 assertions with measured 0.353 in both prose locations. Preserve L49 accepted TEST and L52 PROPOSED with its accepted-in-scope design constraints; no production authorisation. No media work, spend or live changes. Return exact PR heads and checks for independent Chief acceptance; J5624 remains held. Neither Gemini (J5624 producer) nor Claude Code (J5640 producer) may act as independent delegated Chief on this pair. Do not bypass or republish the earlier refused J5624 ruling; its privacy publication handoff is separate.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J5640",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-12T22:34Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-12T22:34Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Make the audit wording match its measured evidence in both review branches",
+      "kind": "review",
+      "plain": "Correcting three evidence mismatches in the History of Science audit"
     }
   ],
   "focus": [
