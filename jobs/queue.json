@@ -522954,20 +522954,34 @@
           "at": "2026-12-12T19:22Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T19:23Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J5628 and reviewed J5621/J5623 receipts; 031 upload stage already claimed"
         }
       ],
-      "remaining_action": "Read Studio and verify the matching full-film link",
+      "remaining_action": "Check desk lock and read live Orbit Studio state on CDP 9223",
       "due": "2026-12-12T23:00:00Z",
       "kind": "studio",
       "plain": "Connect the solar-wind Short to its full magnetic-field film",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-12T19:22Z",
+        "of": 5,
+        "at": "2026-12-12T19:23Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify Studio channel, parent, and Short",
+          "Set Related link if None and reload-verify",
+          "Write receipt and refresh editable records",
+          "Validate and open records PR",
+          "Park for Chief and post report"
+        ],
+        "note": "Claimed J5628 and reviewed J5621/J5623 receipts; 031 upload stage already claimed"
+      },
+      "taskKeys": [
+        "OWB:031"
+      ]
     },
     {
       "id": "J5629",
