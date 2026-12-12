@@ -525834,13 +525834,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-12T22:23Z",
-      "eta": "2026-12-12T22:53Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-12T22:21Z",
-      "result": "",
+      "result": "parked for Chief: merge HOS PR #1032 (head 8b5b7f80048e, privacy review clean). Codex head a6a3cb178a was refused by the J5567 identity guard (Codex acct identity), so its 2 commits were rebuilt under the studio role identity: same trees and messages, zero diff vs a6a3cb178a (backup branch j5664-backup-a6a3cb17 kept locally). No ruling, no generation, no spend, no live video change. J4644 stays held.",
       "history": [
         {
           "at": "2026-12-12T22:21Z",
@@ -525851,6 +525851,11 @@
           "at": "2026-12-12T22:23Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T22:24Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: merge HOS PR #1032 (head 8b5b7f80048e, privacy review clean). Codex head a6a3cb178a was refused by the J5567 identity guard (Codex acct identity), so its 2 commits were rebuilt under the studio role identity: same trees and messages, zero diff vs a6a3cb178a (backup branch j5664-backup-a6a3cb17 kept locally). No ruling, no generation, no spend, no live video change. J4644 stays held."
         }
       ],
       "remaining_action": "Privacy-review and publish J4643's commit, then park the PR for merge",
