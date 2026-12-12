@@ -522897,9 +522897,14 @@
           "at": "2026-12-12T20:18Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-12T20:21Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Pulled launch_check report (20 HOS checked, 6 weak starts, all 6 have Done notes), HOS YTA API (last returned day 2026-12-10), and 30d public Data API v3 over 5 competitors (68 uploads)."
         }
       ],
-      "remaining_action": "Gather launch_check report, YouTube Analytics (28d/7d), studio_ctr.json, and prior HOS audit",
+      "remaining_action": "Analyze YTA/competitor numbers and inspect SHA-matched cut lists and VO word lists for new Shorts lab rows",
       "kind": "review",
       "backlog": "hos-weekly-audit",
       "rerouted_from": {
@@ -522911,9 +522916,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-12T20:18Z",
+        "at": "2026-12-12T20:21Z",
         "by": "gemini",
         "plan": [
           "Gather first-day checks & YouTube Analytics",
@@ -522921,8 +522926,14 @@
           "Update Shorts lab & LEARNINGS.md",
           "Write HOS weekly audit & commit PR/worktree",
           "Post desk #180 summary & park for Chief"
-        ]
-      }
+        ],
+        "note": "Pulled launch_check report (20 HOS checked, 6 weak starts, all 6 have Done notes), HOS YTA API (last returned day 2026-1"
+      },
+      "taskKeys": [
+        "HOS:008",
+        "HOS:009",
+        "HOS:010"
+      ]
     },
     {
       "id": "J5625",
