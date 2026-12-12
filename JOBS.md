@@ -43,7 +43,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J3870 | mini | blocked | – | – | WW2:016 vo · vo · WW2 016: record locked narration after reset and Pilot 2 seven-day review | ww2-channel#206 |
 | J3962 | mini | blocked | codex | – | chief · J3012: coordinate the reviewed studio engine move and prove live operation | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1389#issuecomment-7229040274 |
 | J4000 | mini | blocked | gemini | – | studio · J3998 next-film links after Gliese and Uranus become public |  |
-| J4029 | mini | blocked | claudecode | – | review · HOS Rule 41 / Learning 43 12 Dec readout (mature 7d windows + immature status) | J4023 |
 | J4089 | mini | blocked | gemini | – | review · Learning 40 December 1 readout and Mars anomaly recheck | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1450 |
 | J4111 | mini | blocked | gemini | – | 023 thumbs · studio · Read back T047 Venus v02 thumbnail-only test on VBaYRPp85Sw (14-day) |  |
 | J4114 | mini | blocked | gemini | – | 021 thumbs · studio · Read back T048 Saturn v02 thumbnail-only test on 55AEQwvs36g (14-day) |  |
@@ -97,51 +96,32 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5503 | mini | blocked | gemini | – | studio · Board: put a fresh one-time phone link in Ben's iCloud so his review buttons work (iPhone) |  |
 | J5522 | mini | blocked | – | – | studio · OWB calm films: link the sleep film and the Journey film to each other once the sleep film is live |  |
 | J5526 | mini | blocked | – | – | 064 upload · studio · OWB 064 Every Planet: post and pin its comment once it is Public (Wed 16 Dec 18:00Z) |  |
-| J5548 | mini | blocked | gemini | – | 028 upload · studio · OWB 028: correct night-sky Short description parent title after J5547 | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1896 |
 | J5577 | mini | blocked | codex | – | 019 edit · for codex · review · WW2 P-38: independently verify caption remux and obtain final edit ruling | J5576 |
 | J5610 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J5613 | mini | blocked | gemini | – | studio · First-day check at 48 h: "Experiments That Changed the World (Blood, Germs and Atoms)" (uAomPaOBrM8) |  |
 | J5614 | mini | open (after J5613) | – | – | review · `gemini-argon` · Retention autopsy (48h): "Experiments That Changed the World (Blood, Germs and Atoms)" (uAomPaOBrM8) |  |
 | J5615 | mini | blocked | gemini | – | 010 upload · studio · FOH 010 Hobart's Funnies (vmGsNriZV4g): post and pin comment once Public (Tue 22 Dec 17:00Z) |  |
 | J5616 | mini | blocked | codex | – | script · Backlog OWB: this week's dated-event Short (LEARNINGS rule 16 test), script + packaging, park for Chief |  |
-| J5617 | mini | blocked | claudecode | – | review · J4029: repair Rule 41 readout evidence before merge | J4029 |
 | J5618 | mini | open (after J5617) | – | – | review · J4029: Newton settled first-seven-day readout | J4029 |
 | J5620 | mini | blocked | codex | – | review · J5611 corrections: weekly audit evidence and bounded opener-test design | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1913 |
-| J5621 | mini | blocked | codex | – | 031 upload · studio · OWB 031 solar-wind Short: set missing Related video after J5611 review |  |
 | J5624 | mini | open | – | – | review · Weekly HOS audit: our YouTube numbers + competitors -> next-video improvements |  |
 | J5626 | mini | open | – | – | review · Verify condition for J5202 |  |
-| J5628 | mini | blocked | gemini | – | 031 upload · studio · OWB 031: verify and finish solar-wind Related link after J5623 |  |
 | J5630 | mini | open | – | – | thumb · Weekly OWB thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest |  |
 | J5631 | mini | claimed | claudecode | 2026-12-12T21:47Z | script · J5616 corrections: Solar Orbiter dated Short script and truthful picture plan | 7658550861 |
 | J5632 | gemini | open (after J5631) | – | – | facts · J5616 Gemini check: revised Venus flyby claims and source receipts | 7658550861 |
 | J5633 | mini | open (after J5632) | – | – | review · J5616 lock decision after corrections and Gemini facts | 7658550861 |
 | J5634 | mini | open | – | – | for claudecode · assembly · Publish J5616 via Claude Code after privacy review (f41f2be8fe) |  |
+| J5635 | any | open | – | – | assembly · Sweep tool: REST fallback for PR metadata, so the Chief's cloud sweep can push again (cloud sessions can't run gh pr view) |  |
+| J5636 | mini | blocked | – | – | review · HOS Rule 41: re-read Newton's search window once its 7 days have settled (from 14 Dec) |  |
 
 Recently finished:
 
 - J5629 done: Verify condition for J3823 (done)
+- J5628 done: OWB 031: verify and finish solar-wind Related link after J5623 (Chief (claude): PR #1920 merged 12 Dec ~19:55Z. Related set to G5uMANXHtNU on QEoYKIVvKBA and hard-reload verified (19:38Z). 031 upload stage marked done.)
 - J5627 done: Verify condition for J4643 (J4643 condition NOT MET: OWB PRs #1884/#1885/#1887 now merged (12 Dec 09:45-09:48Z, sweep, 0 reviews), but J5305, J3532, J5485, J5486 still blocked with no elected-Chief ruling; HOS holds not lifted. Recheck recorded on J4643, next 2026-12-13T02:00Z.)
 - J5625 done: J5620 final corrections: evidence consistency and eligible opener cohort (Chief PASS for audit corrections only; PR1913 44aec53fc6 merged as 4245a6dd16. Ruling/follow-up: jobs/reviews/J5625/DECISION.md. No eligible opener cohort and no experiment approval. Future selection requires J5616 ruling plus a second unbuilt named Short and separate named-cohort Chief decision. J5611 audit merge condition met; J5620 publication hold and unrelated holds preserved.)
 - J5623 done: Publish J5621 via Claude Code after privacy review (f4907f9b1d) (Chief ruling: accepted sanitized failure records only; merged PR #1916 as 629cf23cb4 under role identity, GitHub verified MERGED. Preserved current empty claims and review state. Privacy 13 tests, core 63 files, audit 4 tests, JSON/hash and status checks passed; absent hosted checks explicitly recorded in jobs/reviews/J5623/DECISION.md. J5628 owns bounded Studio retry due 12 Dec 23:00Z. J5621 remains held on J5628 evidence plus Chief acceptance, check 23:00Z. No live change or film PASS in this review.)
 - J5622 done: WW2 020: Chief disposition after J5603 independent review (NO-GO: WW2 020 returned to backlog; independent review, formal ruling/status and scorecard merged. No art approval or production; all snapshots and downstream gates preserved.)
+- J5621 done: OWB 031 solar-wind Short: set missing Related video after J5611 review (Chief (claude): closed by J5628. The Related link is set and verified (PR #1920 merged).)
 - J5619 done: Verify condition for J2708 (Unable to verify live from MacBook at 2026-12-12T18:57Z (OWB PR #1918, commit b7c1fc320e, jobs/reviews/J5619/REVIEW.md): Vercel CLI is not installed on MacBook, local auth.json returned HTTP 403 invalidToken on /v2/teams/team_UPErYpfb3ww71LYTIWUoKvcH and /v9/projects/history-of-science-content-ops*, and no VERCEL_TOKEN exists locally. Public read-only probe: / -> 500, /login -> 200 (unchanged from 12 Nov baseline; cannot infer lifted softBlock from clock or public HTTP alone). Chief ruling #6813294950 and HOS docs/validation/J2704 remain intact; Production remains HELD. Kept J2708 blocked at step 1 of 4 via jobs.py wait J2708 --agent macbook --type input --recheck J5619 --check-at 2026-12-12T20:05:00Z with 'Mini-only token' in the condition so the next recheck routes strictly to the Mac Mini (where valid Vercel CLI auth lives). £0 spend, no sign-ins, no deploys.)
-- J5612 done: Verify condition for J5577 (done)
-- J5611 done: Weekly OWB audit: our YouTube numbers + competitors -> next-video improvements (Closed by the J5625 Chief review, not a second audit: corrected PR1913 44aec53fc6 merged as 4245a6dd16; jobs/reviews/J5625/DECISION.md. Evidence corrections accepted, summary 506 words; competitor leads unverified. Learning51 remains proposed with no eligible cohort, no production or rule approval. Existing J5628 owns Related verification; J5620 publication hold preserved.)
-- J5609 done: First-day check at 6 h: "Who Proved Lightning Is Electricity?" (WFg4FpyoEkE) ("Who Proved Lightning Is Electricity?" (WFg4FpyoEkE) · History of Science · Short · went live Sat 12 Dec 11:30 London
-At 6 h: views 220 · Studio rank 2 of 10 · shown in feed about 778 (from 210 feed views) · stayed to watch 27.0% · average viewed 396.7%
-Usual for this channel: stayed to watch 29.6%, average viewed 72.8%
-
-Verdict: AHEAD
-  - 220 views at 6 h; the last 10 checked at the same age had 27 (median).
-  - 220 views at 6 h; Studio says the usual for us at this age is 70.
-  - Studio ranks it 2 of 10 against our latest videos at the same age.
-
-What is different about this one
-  - It is a second upload of the same video (it replaced Q06JznmpgyE).
-
-Do now
-  - Nothing to fix.
-
-Carry forward
-  - A strong start is a lesson too: note what is different about this one.)
-- J5608 done: First-day check at 6 h: "What If the Solar Wind Blew Earth's Atmosphere Into Space?" (QEoYKIVvKBA) (Chief ruling (claudecode, delegated from codex): 6h first-day check ACCEPTED as complete and accurate (gemini, launch record b85bfb949c). Numbers on par, not BEHIND: 554 views vs Studio usual 550, rank 4 of 10, 534 Shorts-feed views, stayed 32.8% (usual 34.9%), avg viewed 61.0% (usual 72.7%), 2 likes. Only fault: Related video None vs package G5uMANXHtNU, independently confirmed by J5621 fresh Studio read 18:45Z. Follow-up already owned: J5628 (Related-only retry, Studio chain) due 2026-12-12T23:00Z; J5621 stays held on J5628 evidence + Chief acceptance. No duplicate fix job, no live change, no spend. Next launch reading is the 24 h check.)
+- J5617 done: J4029: repair Rule 41 readout evidence before merge (Chief (claude): repaired evidence accepted; PR #1914 merged; J4029 closed.)
+- J5613 done: First-day check at 48 h: "Experiments That Changed the World (Blood, Germs and Atoms)" (uAomPaOBrM8) (Chief (claude): 48 h first-day check, BEHIND, not shown (4 impressions, 0 views), no faults. Note recorded with launch_check. No change to the compilation's listing.)
