@@ -1046,6 +1046,45 @@ def dispatch_delegate(at, job, data, available):
     return stale_dispatch_delegate(at, job, data, available)
 
 
+def local_merge(slug: str, number: int, head: str, branch: str = "", checkout: pathlib.Path | None = None,
+                run=subprocess.run) -> tuple[str, str]:
+    """Merge PR `number` (checked head `head`) into main locally with a --no-ff merge commit under the role identity,
+    then a plain push (no force, no lease). ("<merge sha>", "") or ("", why). Never GitHub's merge API (J5567)."""
+    import git_identity, tempfile
+    repo = checkout or (STUDIO if slug == channels.studio_slug() else OTHERS.get(slug))
+    if not repo or not pathlib.Path(repo).is_dir():
+        return "", "no local checkout for " + slug
+    def g(*a, cwd=repo):
+        return run(["git", "-C", str(cwd), *a], capture_output=True, text=True, timeout=180)
+    why = git_identity.refuse_reason(repo)
+    if why:
+        return "", why
+    if g("fetch", "-q", "origin", "refs/heads/main", f"+refs/pull/{number}/head:refs/j5567/pr-{number}").returncode:
+        return "", "fetch failed"
+    if g("rev-parse", f"refs/j5567/pr-{number}").stdout.strip() != head:
+        return "", "the PR head moved after it was checked"
+    base = g("rev-parse", "FETCH_HEAD").stdout.strip()
+    tmp = pathlib.Path(tempfile.mkdtemp(prefix=f"merge-{number}-"))
+    try:
+        if g("worktree", "add", "-q", "--detach", str(tmp / "w"), base).returncode:
+            return "", "worktree add failed"
+        w = tmp / "w"
+        msg = f"Merge pull request #{number}" + (f" from {branch}" if branch else "")
+        if g("merge", "--no-ff", "-q", "-m", msg, head, cwd=w).returncode:
+            return "", "the merge did not apply cleanly"
+        sha = g("rev-parse", "HEAD", cwd=w).stdout.strip()
+        why = git_identity.commit_problem(w, sha)
+        if why:
+            return "", why
+        if g("push", "-q", "origin", f"{sha}:refs/heads/main", cwd=w).returncode:
+            return "", "push of main rejected (main moved?)"
+        return sha, ""
+    finally:
+        g("worktree", "remove", "--force", str(tmp / "w"))
+        g("update-ref", "-d", f"refs/j5567/pr-{number}")
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
 def records_merge(agent: str, jid: str, at: dt.datetime) -> int:
     """Merge the records-only PR(s) a job is parked on and close that job. Everything is re-read at the point of
     merging, and the head that was checked is the only one that can merge."""
@@ -1062,13 +1101,14 @@ def records_merge(agent: str, jid: str, at: dt.datetime) -> int:
     shas = []
     for (slug, n), pr in prs.items():
         if pr["state"] == "OPEN":
-            if _out(["gh", "pr", "merge", str(n), "--repo", slug, "--merge", "--match-head-commit", pr["headRefOid"]],
-                    timeout=120) is None:
-                print(f"records-merge: {slug}#{n} did not merge; {jid} left parked", file=sys.stderr)
+            # J5567: never GitHub's merge API or button (it writes the account's personal email into the merge).
+            # The merge commit is built locally under the role identity and pushed as a plain fast-forward of main.
+            sha, why = local_merge(slug, n, pr["headRefOid"], pr.get("headRefName") or "")
+            if not sha:
+                print(f"records-merge: {slug}#{n} did not merge ({why}); {jid} left parked", file=sys.stderr)
                 return 1
-            checked, pr = pr["headRefOid"], _pr_meta(slug, n) or {}
-            if pr.get("headRefOid") != checked or pr.get("baseRefName") != "main":
-                pr = {}
+            shas.append(f"{slug}#{n} {sha}")
+            continue
         sha = relay_handoffs.merged_sha(pr)
         if not sha:
             print(f"records-merge: {slug}#{n} merge not confirmed; {jid} left parked", file=sys.stderr)
@@ -1980,6 +2020,10 @@ def push_heartbeat(at: dt.datetime, state: str, agent: str = "", note: str = "")
     body = json.dumps(heartbeat_doc(at, state, agent, note)) + "\n"
     try:
         git = ["git", "-C", str(STUDIO)]
+        import git_identity
+        why = git_identity.refuse_reason(STUDIO)
+        if why:
+            raise OSError(why)
         blob = subprocess.run(git + ["hash-object", "-w", "--stdin"], input=body, capture_output=True, text=True,
                               timeout=30, check=True).stdout.strip()
         tree = subprocess.run(git + ["mktree"], input=f"100644 blob {blob}\theartbeat.json\n", capture_output=True,

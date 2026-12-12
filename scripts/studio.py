@@ -296,6 +296,11 @@ def settle_spend_rows():
     git("add", "--", SPEND_LEDGER)
     if not git("diff", "--cached", "--quiet", "--", SPEND_LEDGER).returncode:
         return None                                   # every row was already on main
+    import git_identity
+    why = git_identity.refuse_reason(ROOT)
+    if why:
+        git("reset", "-q", "--", SPEND_LEDGER)
+        return why + "; spend ledger rows kept in the file"
     if git("commit", "-q", "-m", "ai_spend: rows a picture run wrote to the shared ledger (saved by the next queue write)",
            "--", SPEND_LEDGER).returncode:
         git("reset", "-q", "--", SPEND_LEDGER)
@@ -392,9 +397,17 @@ def _metadata_attempt(write, message):
     paths = [str(pathlib.Path(p).resolve().relative_to(ROOT.resolve())) for p in paths]
     if git("add", "--", *paths).returncode:
         return (None, "metadata git add failed; changes preserved"), None
+    import git_identity
+    why = git_identity.refuse_reason(ROOT)
+    if why:
+        return (None, why + "; changes preserved, nothing committed"), None
     if git("commit", "-q", "-m", message, "--", *paths).returncode:
         return (None, "metadata git commit failed; changes preserved"), None
     commit = git("rev-parse", "HEAD").stdout.strip()
+    why = git_identity.commit_problem(ROOT, commit)
+    if why:
+        git("reset", "-q", "--mixed", base)       # drop only our unpushed commit; the changes stay in the files
+        return (None, why + "; not pushed, local commit undone, changes preserved"), None
     parents = git("rev-list", "--parents", "-n", "1", commit).stdout.split()
     changed = git("diff-tree", "--no-commit-id", "--name-only", "-r", commit)
     if parents != [commit, base] or changed.returncode or not set(changed.stdout.splitlines()) <= set(paths):

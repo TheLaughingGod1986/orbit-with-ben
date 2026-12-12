@@ -148,6 +148,10 @@ def sweep(repo: pathlib.Path, prs: list[tuple[int, str]], *, allow_rules=False, 
           channel_check: pathlib.Path | None = None, log=print) -> dict:
     if git(repo, "status", "--porcelain").strip():
         raise RuntimeError("the checkout has local changes; sweep from a clean main")
+    import git_identity
+    why = git_identity.refuse_reason(repo)
+    if why:
+        raise RuntimeError(why)
     git(repo, "fetch", "-q", "origin", "main")
     git(repo, "checkout", "-q", "-B", "main", "origin/main")
     merged, skipped = [], []
@@ -181,6 +185,11 @@ def sweep(repo: pathlib.Path, prs: list[tuple[int, str]], *, allow_rules=False, 
         log("PROBLEM: " + p)
     pushed = False
     if push and merged and not problems:
+        import git_identity
+        for sha in git(repo, "rev-list", "--first-parent", "origin/main..HEAD").split():
+            why = git_identity.commit_problem(repo, sha)
+            if why:
+                raise RuntimeError(why + "; not pushed")
         git(repo, "push", "-q", "origin", "HEAD:main")
         pushed = True
         log(f"pushed main with {len(merged)} PR(s)")
