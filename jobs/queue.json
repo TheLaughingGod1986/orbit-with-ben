@@ -517356,19 +517356,29 @@
           "at": "2026-12-12T10:22Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T10:23Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Re-claimed after Chief FIX on ad59755c; worktree /Volumes/MiniWork/scratch/cc-j5569b at 152b73f28d"
         }
       ],
-      "remaining_action": "Fix destination-aware push scanning and preserve merge confirmation across retries; follow Chief review 152b73f28d, then return revised checks for approval",
+      "remaining_action": "Fix destination-aware push scanning and keep merge confirmation across retries (Chief review 152b73f28d)",
       "due": "2026-12-12T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixes gaps in the checks that keep personal details out of public code history",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-12T10:22Z",
+        "of": 4,
+        "at": "2026-12-12T10:23Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Destination-verified push scanner + shell hook",
+          "Durable pending merge attempt in records_merge",
+          "Tests, rules check, redeploy hooks",
+          "Push revision, receipt, park for Chief"
+        ],
+        "note": "Re-claimed after Chief FIX on ad59755c; worktree /Volumes/MiniWork/scratch/cc-j5569b at 152b73f28d"
       }
     },
     {
