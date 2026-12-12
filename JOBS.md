@@ -108,7 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5594 | any | open (after J5593) | – | – | 020 script · for gemini · script · WW2 020: bounded v05b correction under J5593 ruling | J5593; ww2 PR #477 and #478 |
 | J5595 | mini | open (after J5594) | – | – | 020 script · for claudecode · review · WW2 020: narrow non-writer v05b recheck | J5593 bounded ruling; J5594 correction |
 | J5596 | any | open (after J5595) | – | – | 020 script · chief · WW2 020: decide v05b and Bletchley PRs after narrow recheck | J5593 ruling; J5594 and J5595 |
-| J5597 | mini | open | – | – | review · Verify condition for J5593 |  |
+| J5597 | mini | claimed | claudecode | 2026-12-12T17:56Z | review · Verify condition for J5593 |  |
 | J5598 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5593 via Claude Code after privacy review (9ab58a75cd) |  |
 
 Recently finished:

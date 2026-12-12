@@ -519878,10 +519878,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-12T15:56Z",
+      "eta": "2026-12-12T17:56Z",
       "created_by": "relay",
       "created_at": "2026-12-12T15:54Z",
       "result": "",
@@ -519895,6 +519895,11 @@
           "at": "2026-12-12T15:54Z",
           "by": "relay",
           "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (no Claude run for 482 min (heartbeat 2026-12-11T21:51:38Z)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-12-12T15:56Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Verify readiness: Awaiting Claude Code publication of the committed Chief ruling",
@@ -519909,7 +519914,15 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true
+      "open_claim": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-12T15:56Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J5598",
