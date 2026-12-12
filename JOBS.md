@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5548 | mini | open (after J5547) | – | – | 028 upload · studio · OWB 028: correct night-sky Short description parent title after J5547 | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1896 |
 | J5561 | mini | open | – | – | studio · Field Order History channel totals read 2026-12-12 |  |
 | J5562 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
-| J5563 | mini | open | – | – | review · Verify condition for J5435 |  |
+| J5563 | mini | claimed | claudecode | 2026-12-12T10:32Z | review · Verify condition for J5435 |  |
 
 Recently finished:
 
