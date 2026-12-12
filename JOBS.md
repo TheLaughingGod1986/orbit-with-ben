@@ -107,7 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5601 | any | blocked | codex | – | 020 topic · chief · WW2 020: fresh package evidence and lock decision after actual crops | J5596 |
 | J5602 | mini | claimed | gemini | 2026-12-12T17:27Z | review · `gemini-argon` · Retention autopsy (7d): "Higgins Boat: How 23,000 Plywood Hulls Made D-Day" (FY9D-R2ORPo) |  |
 | J5603 | mini | open (after J5601) | – | – | 020 topic · for gemini · review · WW2 020: independent audience verdict and crop review | J5601 |
-| J5604 | any | open | – | – | review · Verify condition for J5601 |  |
+| J5604 | mini | open | – | – | review · Verify condition for J5601 |  |
 
 Recently finished:
 
