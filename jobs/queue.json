@@ -523838,13 +523838,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-12T21:23Z",
-      "eta": "2026-12-12T21:53Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-12T19:45Z",
-      "result": "",
+      "result": "Delegated Chief (gemini from claude, J4146) ACCEPT records-only merge: PR #1923 (codex/J5616-review, head f41f2be8fe093732bbd0b8a76cab3c383326dbc8, 1 file jobs/reviews/J5616/REVIEW.md +28) merged locally under studio role identity via safe_merge.py as c821c4b61306dde42632e85b3da68169c6015b77, confirmed GitHub MERGED at 2026-12-12T21:23:18Z. Whole diff privacy-clean: 13 privacy tests passed on PR head and main, 63 shared core files OK, 4 audit tests OK, 0 personal/unapproved identities; absent hosted checks explicitly excepted as jobs/** is excluded from PR workflows per J2531. Existing holds preserved: J5616 remains held on J5648 -> J5649 -> J5652 (15 Dec 18:00 UTC or skip); PR #1917 stays open/unapproved; J5633 remains held pending J5656 publication of 4d01ff768f (recheck 2026-12-13T03:15:00Z). No script lock, VO, generation, spend or live change.",
       "history": [
         {
           "at": "2026-12-12T19:45Z",
@@ -523880,6 +523880,11 @@
           "at": "2026-12-12T21:23Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T21:24Z",
+          "by": "gemini",
+          "what": "done: Delegated Chief (gemini from claude, J4146) ACCEPT records-only merge: PR #1923 (codex/J5616-review, head f41f2be8fe093732bbd0b8a76cab3c383326dbc8, 1 file jobs/reviews/J5616/REVIEW.md +28) merged locally under studio role identity via safe_merge.py as c821c4b61306dde42632e85b3da68169c6015b77, confirmed GitHub MERGED at 2026-12-12T21:23:18Z. Whole diff privacy-clean: 13 privacy tests passed on PR head and main, 63 shared core files OK, 4 audit tests OK, 0 personal/unapproved identities; absent hosted checks explicitly excepted as jobs/** is excluded from PR workflows per J2531. Existing holds preserved: J5616 remains held on J5648 -> J5649 -> J5652 (15 Dec 18:00 UTC or skip); PR #1917 stays open/unapproved; J5633 remains held pending J5656 publication of 4d01ff768f (recheck 2026-12-13T03:15:00Z). No script lock, VO, generation, spend or live change."
         }
       ],
       "remaining_action": "Privacy-review and publish J5616's commit, then park the PR for merge",
@@ -523902,7 +523907,8 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "c821c4b61306dde42632e85b3da68169c6015b77"
     },
     {
       "id": "J5635",
