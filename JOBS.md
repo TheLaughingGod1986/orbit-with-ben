@@ -94,7 +94,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5610 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5614 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (48h): "Experiments That Changed the World (Blood, Germs and Atoms)" (uAomPaOBrM8) |  |
 | J5615 | mini | blocked | gemini | – | 010 upload · studio · FOH 010 Hobart's Funnies (vmGsNriZV4g): post and pin comment once Public (Tue 22 Dec 17:00Z) |  |
-| J5616 | mini | open | – | – | script · Backlog OWB: this week's dated-event Short (LEARNINGS rule 16 test), script + packaging, park for Chief |  |
+| J5616 | mini | claimed | codex | 2026-12-13T00:03Z | script · Backlog OWB: this week's dated-event Short (LEARNINGS rule 16 test), script + packaging, park for Chief |  |
 | J5618 | mini | blocked | gemini | – | review · J4029: Newton settled first-seven-day readout | J4029 |
 | J5620 | mini | blocked | codex | – | review · J5611 corrections: weekly audit evidence and bounded opener-test design | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1913 |
 | J5624 | mini | blocked | codex | – | review · Weekly HOS audit: our YouTube numbers + competitors -> next-video improvements |  |
