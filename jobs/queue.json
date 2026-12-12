@@ -1,5 +1,5 @@
 {
-  "next_id": 5612,
+  "next_id": 5613,
   "jobs": [
     {
       "id": "J0001",
@@ -376725,13 +376725,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-11-28T16:50Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-11-28T16:43Z",
-      "result": "Waiting for: Date-held until 2026-12-12T18:00:00Z for HOS Rule 41 / Learning 43 first-seven-day readout (J4023 / J4020 Codex ruling)",
+      "result": "",
       "history": [
         {
           "at": "2026-11-28T16:43Z",
@@ -376757,6 +376757,11 @@
           "at": "2026-11-28T16:50Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-12T18:00:00Z"
+        },
+        {
+          "at": "2026-12-12T18:04Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-12T18:00:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Wait until 2026-12-12T18:00:00Z, then run read-only Rule 41 / Learning 43 readout reporting mature 7d windows and naming immature/unscheduled ones without treating them as failures",
@@ -376770,21 +376775,7 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true,
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-11-28T16:50Z",
-        "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "Date-held until 2026-12-12T18:00:00Z for HOS Rule 41 / Learning 43 first-seven-day readout (J4023 / J4020 Codex ruling)",
-        "check_at": "2026-12-12T18:00:00Z",
-        "release": "auto"
-      }
+      "open_claim": true
     },
     {
       "id": "J4030",
@@ -518609,6 +518600,11 @@
           "at": "2026-12-12T11:33Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-12T18:00:00Z"
+        },
+        {
+          "at": "2026-12-12T18:04Z",
+          "by": "relay",
+          "what": "condition verification queued: J5612"
         }
       ],
       "remaining_action": "Publish the completed P-38 review through Claude Code, then release internal watch delivery",
@@ -518634,10 +518630,11 @@
       "hold": {
         "type": "input",
         "condition": "PART MET: Codex review e41f698 published as WW2 PR #474 (https://github.com/TheLaughingGod1986/ww2-channel/pull/474), branch pushed, diff privacy-checked by claudecode. UNMET: elected Chief merge of PR #474 (REVIEW.md/ruling PR, outside records-merge), then Chief releases J5577 and J5443 resumes internal watch delivery.",
-        "check_at": "2026-12-12T18:00:00Z",
+        "check_at": "2026-12-12T19:04:29+00:00",
         "last_recheck": "J5578",
         "checked_at": "2026-12-12T11:33:30+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5612"
       }
     },
     {
@@ -521469,6 +521466,37 @@
         "OWB:033",
         "OWB:034"
       ]
+    },
+    {
+      "id": "J5612",
+      "title": "Verify condition for J5577",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5577: PART MET: Codex review e41f698 published as WW2 PR #474 (https://github.com/TheLaughingGod1986/ww2-channel/pull/474), branch pushed, diff privacy-checked by claudecode. UNMET: elected Chief merge of PR #474 (REVIEW.md/ruling PR, outside records-merge), then Chief releases J5577 and J5443 resumes internal watch delivery.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5577 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-12T18:04Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-12T18:04Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Publish the completed P-38 review through Claude Code, then release internal watch delivery",
+      "kind": "review",
+      "recheck_of": "J5577",
+      "due": "2026-12-12T19:04:29+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
