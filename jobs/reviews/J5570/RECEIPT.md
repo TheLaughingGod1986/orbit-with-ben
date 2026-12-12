@@ -44,3 +44,30 @@ code hashes, effective author/committer roles, effective hook paths, executable
 chaining; then make one harmless jobs.py proof per slot and read both identities
 back through GitHub. Record only counts, hashes and results. None of that rollout
 has been performed by this run; previous 14-checkout evidence remains unverified.
+
+## Chief FIX repair and fresh verification (12 December 2026)
+
+Code head: 734d9b9342. Repaired both findings in review 298b7751d8.
+The merge builder now resolves protected numbers from the shared channel registry,
+channel desk settings and current/previous studio thread settings. Legacy studio
+PR 99 and channel desk 694 remain refused; unreadable settings fail closed. No
+ratchet ceiling changed. Merge-test Git environment changes use scoped cleanup,
+including setup failure; regressions verify previously set and absent values.
+
+- Combined safe-merge, guard, metadata, handoffs, sweep, spend, Chief relay and
+  channel-ratchet order: 352 tests PASS in one process.
+- Full partitioned GitHub Rules CI run 48970810219 on 734d9b9342: SUCCESS;
+  2,159 tests across all eight groups (including recorded skips). Studio core
+  check workflow skipped; its core verification ran and passed inside Rules CI.
+- Local rules sync, core hashes (63 files), status generation and diff checks PASS.
+- Local full partition run was attempted: macOS temporary-path aliases and
+  sandbox process visibility caused five failures and one error in unrelated
+  fixtures. Those affected modules passed under a canonical scratch path with
+  process access: 67 tests plus the one collector test. Remaining local duplicate
+  groups were stopped after the complete hosted suite passed; this is not a claim
+  that the initial local partition run passed.
+
+Fresh elected-Chief acceptance and merge are still required. Neither merge nor
+rollout was performed. Both-slot deployment inventory, installed hashes, effective
+identities/chained executable hooks and two GitHub proof commits remain the exact
+unfinished dependency after acceptance. J5567 and J5568 remain held.
