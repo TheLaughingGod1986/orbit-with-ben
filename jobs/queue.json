@@ -523447,13 +523447,13 @@
       "stage": "",
       "after": "",
       "eta_min": 180,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-12T20:57Z",
-      "eta": "2026-12-12T23:57Z",
+      "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-12T19:26Z",
-      "result": "",
+      "result": "parked for Chief: weekly audit finished in PR #1925 (branch j5630-owb-thumb-audit-2026-12-12, data + one builder script; Chief to merge). Three new Bs on the NAS in 020/019/002 08_Thumbnails/repackage_2026-12/J5630_v01: -jmMROGoZCM JUPITER HAS NO FLOOR, ojk-dfOpAmw ANDROMEDA IS COMING, 3xrxdmaOwJI INSIDE A BLACK HOLE. All PASS thumb_preview --score and read at 168 px (sheet J5630_Bs_168.png). The Andromeda and black-hole Bs still have no scale reference (2.A.5): test them as they are or send them back. Packaging panel J5644-J5647 queued. Nothing armed: after PASS, queue one Studio Test & Compare job per B, then thumb_ledger add/start.",
       "history": [
         {
           "at": "2026-12-12T19:26Z",
@@ -523509,6 +523509,11 @@
           "at": "2026-12-12T21:01Z",
           "by": "claudecode",
           "what": "step 6 of 6 done: Report finished in OWB/2026-12-12.md (PR #1925)"
+        },
+        {
+          "at": "2026-12-12T21:01Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: weekly audit finished in PR #1925 (branch j5630-owb-thumb-audit-2026-12-12, data + one builder script; Chief to merge). Three new Bs on the NAS in 020/019/002 08_Thumbnails/repackage_2026-12/J5630_v01: -jmMROGoZCM JUPITER HAS NO FLOOR, ojk-dfOpAmw ANDROMEDA IS COMING, 3xrxdmaOwJI INSIDE A BLACK HOLE. All PASS thumb_preview --score and read at 168 px (sheet J5630_Bs_168.png). The Andromeda and black-hole Bs still have no scale reference (2.A.5): test them as they are or send them back. Packaging panel J5644-J5647 queued. Nothing armed: after PASS, queue one Studio Test & Compare job per B, then thumb_ledger add/start."
         }
       ],
       "remaining_action": "Chief: PASS the 3 Bs, merge PR #1925, then queue the Studio arm jobs",
