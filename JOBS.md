@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5562 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
 | J5577 | mini | blocked | codex | – | 019 edit · for codex · review · WW2 P-38: independently verify caption remux and obtain final edit ruling | J5576 |
 | J5587 | mini | open | – | – | for gemini · review · `gemini-argon` · Identity guard rollout check on the Mac mini: every clone on the new guard, the role identity, and one proof commit per slot |  |
-| J5595 | mini | open (after J5594) | – | – | 020 script · for claudecode · review · WW2 020: narrow non-writer v05b recheck | J5593 bounded ruling; J5594 correction |
+| J5595 | mini | claimed | claudecode | 2026-12-12T18:38Z | 020 script · for claudecode · review · WW2 020: narrow non-writer v05b recheck | J5593 bounded ruling; J5594 correction |
 | J5596 | any | open (after J5595) | – | – | 020 script · chief · WW2 020: decide v05b and Bletchley PRs after narrow recheck | J5593 ruling; J5594 and J5595 |
 
 Recently finished:
