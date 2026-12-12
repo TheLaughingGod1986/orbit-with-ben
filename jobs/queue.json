@@ -524854,19 +524854,29 @@
           "at": "2026-12-12T21:36Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T21:37Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Started"
         }
       ],
-      "remaining_action": "Check the revised claims and evidence without rewriting them",
+      "remaining_action": "Gather the corrected script and the earlier findings for Gemini",
       "due": "2026-12-15T12:00:00Z",
       "kind": "facts",
       "plain": "Rechecking the corrected Venus flyby facts and sources",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-12T21:36Z",
+        "of": 4,
+        "at": "2026-12-12T21:37Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Gather v03, J5633 ruling, J5632 findings",
+          "Run Gemini facts recheck",
+          "Commit Gemini findings unchanged",
+          "Report and park for Chief"
+        ],
+        "note": "Started"
       }
     },
     {
