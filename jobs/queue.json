@@ -522062,13 +522062,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-12T19:44Z",
-      "eta": "2026-12-12T21:44Z",
+      "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-12T18:21Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J5616-review codex/J5616-review",
       "history": [
         {
           "at": "2026-12-12T18:21Z",
@@ -522119,6 +522119,11 @@
           "at": "2026-12-12T19:44Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T19:44Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J5616-review codex/J5616-review"
         }
       ],
       "remaining_action": "PR #1917 opened on macbook/J5616; parking J5616 for Chief and posting studio thread report",
@@ -522139,6 +522144,11 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J5616-review codex/J5616-review",
+        "check_at": "2026-12-13T01:44:29+00:00"
       }
     },
     {
