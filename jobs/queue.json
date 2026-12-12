@@ -517233,9 +517233,14 @@
           "at": "2026-12-12T09:59Z",
           "by": "macbook-2",
           "what": "blocked: Parked for Chief: review PR #1901, reconcile overlapping Mini PR #1900, merge the selected guard implementation and refresh retained engine clones. MacBook role config and pre-push hooks are live in 14 checkouts; GitHub verified jobs.py proof commit 6bf3a12d3bbe757ee509c37c42a1d47ec8463088. Implementation and tests committed at 7cbc5ab74c. Checkout returned to main; no merge or history rewrite performed."
+        },
+        {
+          "at": "2026-12-12T10:05Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-12T18:00:00Z"
         }
       ],
-      "remaining_action": "Chief review and rollout of the Git identity guard changes",
+      "remaining_action": "Complete J5570 guard reconciliation and verified rollout after J5569 repairs",
       "due": "2026-12-12T18:00:00Z",
       "kind": "assembly",
       "plain": "Stops the MacBook Pro putting Ben's personal email address on the public code history",
@@ -517251,6 +517256,11 @@
           "Replace API merges and test",
           "Publish proof and handoff"
         ]
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief FIX REQUIRED (c8446b7e0d, codex/j5568-review): J5570 after J5569 must reconcile guards, pass metadata and Rules checks, obtain elected-Chief merge approval and verify deployment/proof identities in both MacBook slots. Proof commit verified; 79 focused tests passed; metadata suite 1 failure/16 errors. No merge approval now.",
+        "check_at": "2026-12-12T18:00:00Z"
       }
     },
     {
