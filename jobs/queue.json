@@ -521637,21 +521637,34 @@
           "at": "2026-12-12T18:11Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T18:12Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J5613 for HOS 099 (uAomPaOBrM8) 48h check"
         }
       ],
-      "remaining_action": "Read the long's Studio numbers 48 h after it went live, record them and give the verdict",
+      "remaining_action": "Checking HOS 099 upload package and YouTube Studio status on CDP 9222",
       "due": "2026-12-12T20:04:00Z",
       "kind": "studio",
       "launch": "uAomPaOBrM8@48",
       "plain": "Check how \"Experiments That Changed the World (Blood, Germs and Atoms)\" is doing 48 hours after it went live",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-12T18:11Z",
+        "of": 4,
+        "at": "2026-12-12T18:12Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check Studio video status vs upload package",
+          "Read 48h Analytics figures from Studio",
+          "Record figures and run launch_check judge",
+          "Complete or park J5613 and post desk report"
+        ],
+        "note": "Claimed J5613 for HOS 099 (uAomPaOBrM8) 48h check"
+      },
+      "taskKeys": [
+        "HOS:099"
+      ]
     },
     {
       "id": "J5614",
