@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5562 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
 | J5577 | mini | blocked | codex | – | 019 edit · for codex · review · WW2 P-38: independently verify caption remux and obtain final edit ruling | J5576 |
 | J5586 | mini | open | – | – | 020 script · script · WW2 020 Bletchley: script v05 with the bounded fixes from both v04 checks (claims A1-A5 and B1-B3, reader and picture items) |  |
-| J5587 | mini | claimed | claudecode | 2026-12-12T16:51Z | review · Identity guard rollout check on the Mac mini: every clone on the new guard, the role identity, and one proof commit per slot |  |
+| J5587 | mini | blocked | claudecode | – | review · Identity guard rollout check on the Mac mini: every clone on the new guard, the role identity, and one proof commit per slot |  |
 | J5588 | macbook | open | – | – | review · Identity guard rollout check on the MacBook Pro, both slots: every clone on the new guard, the role identity, and one proof commit per slot |  |
 
 Recently finished:
