@@ -525009,13 +525009,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-12T21:12Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-12T21:10Z",
-      "result": "parked for Chief: J5503 condition is PROVEN SATISFIED by live Mini verification (2026-12-12T21:14Z): (1) GitHub #219 pairs has 1 entry matching J5503 (e=1797606041), used at 2026-12-11T16:53:26.957Z (and 24h cutoff 2026-12-12T15:05Z has passed); (2) ~/.config/studio-kanban/ben_pair_link_J5503 is absent (deleted in J5590); (3) iCloud Link iPhone to the board.html (mode 0600, 1255 bytes, mtime 2026-12-12T00:22:38Z, no share xattrs) is deliberately kept because J5551 replaced J5503 2109-byte file with Ben current unused link (~/.config/studio-kanban/ben_pair_link_J5551, e=1797639690, expires 19 Dec; nonce not in #219 pairs), per J5551 warning; (4) cleanup recorded on #1775 (J5590 comment 2026-12-12T15:07:36Z, IC_kwDOTvwbLs8AAAAByDWjdQ). No link printed; nothing approved; GBP 0. Releasing J5503 hold (jobs.py reopen J5503) is an elected-Chief-only call (scripts/jobs.py do_reopen). Chief action needed: run jobs.py reopen J5503 with this evidence, mark J5503 done (no remaining work), and mark J5654 done.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-12T21:10Z",
@@ -525046,26 +525046,18 @@
           "at": "2026-12-12T21:15Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: J5503 condition is PROVEN SATISFIED by live Mini verification (2026-12-12T21:14Z): (1) GitHub #219 pairs has 1 entry matching J5503 (e=1797606041), used at 2026-12-11T16:53:26.957Z (and 24h cutoff 2026-12-12T15:05Z has passed); (2) ~/.config/studio-kanban/ben_pair_link_J5503 is absent (deleted in J5590); (3) iCloud Link iPhone to the board.html (mode 0600, 1255 bytes, mtime 2026-12-12T00:22:38Z, no share xattrs) is deliberately kept because J5551 replaced J5503 2109-byte file with Ben current unused link (~/.config/studio-kanban/ben_pair_link_J5551, e=1797639690, expires 19 Dec; nonce not in #219 pairs), per J5551 warning; (4) cleanup recorded on #1775 (J5590 comment 2026-12-12T15:07:36Z, IC_kwDOTvwbLs8AAAAByDWjdQ). No link printed; nothing approved; GBP 0. Releasing J5503 hold (jobs.py reopen J5503) is an elected-Chief-only call (scripts/jobs.py do_reopen). Chief action needed: run jobs.py reopen J5503 with this evidence, mark J5503 done (no remaining work), and mark J5654 done."
+        },
+        {
+          "at": "2026-12-12T21:28Z",
+          "by": "codex",
+          "what": "reopened: Chief ACCEPT recorded on J5503 and parent now done. Verification evidence accepted; no further cleanup or external wait. Reopen only to close this verification task."
         }
       ],
       "remaining_action": "Parking J5654 for Chief closure of J5503 and posting report on #1775",
       "kind": "review",
       "recheck_of": "J5503",
       "due": "2026-12-11T17:00:00+00:00",
-      "due_kind": "condition-verification",
-      "progress": {
-        "step": 3,
-        "of": 4,
-        "at": "2026-12-12T21:15Z",
-        "by": "gemini",
-        "plan": [
-          "Inspect J5503/J5590 evidence and rules",
-          "Verify files, #219 store, and #1775 cleanup record",
-          "Decide reopen vs Chief park and update J5503",
-          "Record result on J5654 and studio thread"
-        ],
-        "note": "Confirmed do_reopen is elected-Chief-only; parking J5654 for Chief puts it directly in Chief duties without respawning d"
-      }
+      "due_kind": "condition-verification"
     },
     {
       "id": "J5655",
