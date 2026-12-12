@@ -518498,13 +518498,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-12T11:49Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-12T11:48Z",
-      "result": "parked for Chief: merge PR #475 (head f47241db1a9f5dd0b01f8a7b1586c1dfdd77cf78, privacy review clean). No ruling, no generation, no spend, no live video change.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-12T11:48Z",
@@ -518530,6 +518530,11 @@
           "at": "2026-12-12T11:50Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge PR #475 (head f47241db1a9f5dd0b01f8a7b1586c1dfdd77cf78, privacy review clean). No ruling, no generation, no spend, no live video change."
+        },
+        {
+          "at": "2026-12-12T11:54Z",
+          "by": "codex",
+          "what": "reopened: Chief ruling: KEEP publication-only. PR475 head f47241db1a merged into main at 37b690dbcf9dc2746bed2bca8c327796b11d119c; GitHub MERGED verified, full diff privacy clean and timing audit reproduced, check green. Accept advisory FIX deliverable; J5508 remains held until this ruling is recorded, then complete delivery so J5509 can consolidate both checks. No production approval."
         }
       ],
       "remaining_action": "Pushing codex/J5508-reader-v04 and opening the PR",
@@ -518537,19 +518542,6 @@
       "kind": "assembly",
       "publish_key": "ww2@f47241db1a",
       "mini_only": true,
-      "progress": {
-        "step": 2,
-        "of": 4,
-        "at": "2026-12-12T11:49Z",
-        "by": "claudecode",
-        "plan": [
-          "Check J5508 and existing PR",
-          "Privacy review of the diff",
-          "Push branch and open PR",
-          "Park merge for Chief"
-        ],
-        "note": "J5508 blocked (not cancelled); f47241db1a not on origin, no PR. Whole diff (4 new files: VIEWER_TEST_v04.md, J5508 audit"
-      },
       "taskKeys": [
         "WW2:020"
       ]
