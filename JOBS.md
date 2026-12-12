@@ -114,7 +114,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5630 | mini | open | – | – | thumb · Weekly OWB thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest |  |
 | J5631 | mini | open | – | – | script · J5616 corrections: Solar Orbiter dated Short script and truthful picture plan | 7658550861 |
 | J5632 | gemini | open (after J5631) | – | – | facts · J5616 Gemini check: revised Venus flyby claims and source receipts | 7658550861 |
-| J5633 | any | open (after J5632) | – | – | review · J5616 lock decision after corrections and Gemini facts | 7658550861 |
+| J5633 | mini | open (after J5632) | – | – | review · J5616 lock decision after corrections and Gemini facts | 7658550861 |
 
 Recently finished:
 
