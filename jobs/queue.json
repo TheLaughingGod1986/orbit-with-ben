@@ -517291,16 +517291,21 @@
           "at": "2026-12-12T10:02Z",
           "by": "claudecode",
           "what": "step 0 of 7 done: claimed; worktree on j5567-identity-guard"
+        },
+        {
+          "at": "2026-12-12T10:03Z",
+          "by": "claudecode",
+          "what": "step 4 of 7 done: code: range check of all new commits vs exact base in local_merge+sweep; fail-closed push scanner + canonical shell hook; GitHub merge readback in records_merge; built-commit checks in ai_spend/settle/heartbeat"
         }
       ],
-      "remaining_action": "Reading PR #1900 diff",
+      "remaining_action": "Writing tests; then rules sync and receipt",
       "due": "2026-12-12T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixes gaps in the checks that keep personal details out of public code history",
       "progress": {
-        "step": 0,
+        "step": 4,
         "of": 7,
-        "at": "2026-12-12T10:02Z",
+        "at": "2026-12-12T10:03Z",
         "by": "claudecode",
         "plan": [
           "Read PR diff",
@@ -517311,7 +517316,7 @@
           "Rules sync + RECEIPT",
           "Run checks, push, hand back"
         ],
-        "note": "claimed; worktree on j5567-identity-guard"
+        "note": "code: range check of all new commits vs exact base in local_merge+sweep; fail-closed push scanner + canonical shell hook"
       }
     }
   ],
