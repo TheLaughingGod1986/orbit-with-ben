@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5561 | mini | open | – | – | studio · Field Order History channel totals read 2026-12-12 |  |
 | J5562 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
 | J5567 | mini | blocked | claudecode | – | assembly · Git identity on the Mac mini: studio role identity for every commit and merge, a guard, and no GitHub merge API |  |
-| J5568 | macbook | claimed | macbook-2 | 2026-12-12T11:49Z | assembly · Git identity on the MacBook Pro, both slots: studio role identity for every commit and merge, a guard, and no GitHub merge API |  |
+| J5568 | macbook | blocked | macbook-2 | – | assembly · Git identity on the MacBook Pro, both slots: studio role identity for every commit and merge, a guard, and no GitHub merge API |  |
 | J5569 | mini | open | – | – | assembly · Repair J5567 identity and local-merge safeguards before approval |  |
 
 Recently finished:
