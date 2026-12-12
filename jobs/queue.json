@@ -519858,16 +519858,21 @@
           "at": "2026-12-12T16:30Z",
           "by": "gemini",
           "what": "step 2 of 6 done: Verified W8/W18 curl 403 + Wayback 200 snapshots, W20 curl 403 + no Wayback (unverified), and curl 200 replacements CWGC W32a/b, Parliament EDM W33 (Wayback 2025-06-14), RMG W34"
+        },
+        {
+          "at": "2026-12-12T16:32Z",
+          "by": "gemini",
+          "what": "step 3 of 6 done: Confirmed all timing thresholds pass under pure equal-split calculation (1,287 words, 57.46% direct, 0.00s first-60s diag, 0 consec diag, 12.00s max hold, 60.40s min gap @150)"
         }
       ],
-      "remaining_action": "Drafting bounded v05b edits for P06/P07/P10 and W20-dependent P20-P22, and checking exact 135/150 wpm timing margins",
+      "remaining_action": "Writing NARRATION_v05b.txt, SCRIPT_v05b.md, and SCRIPT.md with consistent 135/150 wpm timings",
       "for": "gemini",
       "kind": "script",
       "plain": "Corrects the remaining attribution and source receipts in the Bletchley Park script",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 6,
-        "at": "2026-12-12T16:30Z",
+        "at": "2026-12-12T16:32Z",
         "by": "gemini",
         "plan": [
           "Inspect PR 477/478 & create worktree",
@@ -519877,7 +519882,7 @@
           "Recalculate timing/counts/hashes & verify gates",
           "Push to PR 477 & report to thread"
         ],
-        "note": "Verified W8/W18 curl 403 + Wayback 200 snapshots, W20 curl 403 + no Wayback (unverified), and curl 200 replacements CWGC"
+        "note": "Confirmed all timing thresholds pass under pure equal-split calculation (1,287 words, 57.46% direct, 0.00s first-60s dia"
       },
       "taskKeys": [
         "WW2:020"
