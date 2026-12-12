@@ -524785,18 +524785,26 @@
           "at": "2026-12-12T21:18Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T21:21Z",
+          "by": "macbook",
+          "what": "step 2 of 3 done"
         }
       ],
-      "remaining_action": "Remove orphaned tmp_pack files in slot 1's Orbit clone and verify the clone",
+      "remaining_action": "Remove only old temporary fetch packs",
       "kind": "assembly",
       "plain": "Frees about 100 GB on the MacBook by deleting half-finished downloads left behind by a stuck update",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-12T21:18Z",
+        "at": "2026-12-12T21:21Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect temporary files",
+          "Remove old fetch leftovers",
+          "Verify Git and report"
+        ]
       }
     },
     {
