@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5608 | mini | blocked | gemini | – | studio · First-day check at 6 h: "What If the Solar Wind Blew Earth's Atmosphere Into Space?" (QEoYKIVvKBA) |  |
 | J5610 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5611 | mini | blocked | claudecode | – | review · Weekly OWB audit: our YouTube numbers + competitors -> next-video improvements |  |
-| J5613 | mini | open | – | – | studio · First-day check at 48 h: "Experiments That Changed the World (Blood, Germs and Atoms)" (uAomPaOBrM8) |  |
+| J5613 | mini | claimed | gemini | 2026-12-12T18:31Z | studio · First-day check at 48 h: "Experiments That Changed the World (Blood, Germs and Atoms)" (uAomPaOBrM8) |  |
 | J5614 | mini | open (after J5613) | – | – | review · `gemini-argon` · Retention autopsy (48h): "Experiments That Changed the World (Blood, Germs and Atoms)" (uAomPaOBrM8) |  |
 | J5615 | mini | blocked | gemini | – | 010 upload · studio · FOH 010 Hobart's Funnies (vmGsNriZV4g): post and pin comment once Public (Tue 22 Dec 17:00Z) |  |
 
