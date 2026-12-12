@@ -521030,13 +521030,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-12T17:45Z",
-      "eta": "2026-12-12T18:15Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-12T17:22Z",
-      "result": "",
+      "result": "Chief ACCEPT: GitHub freshly confirms PR 1912 MERGED at 2026-12-12T17:46:09Z, merge 8f6d6eac42eb051bf31dc127d1be708f2f37e92a; PR 1905 MERGED at 17:45:05Z, merge d73c1d56eb52e6d8b16aed0bac7e688013fe6823. Both exact-head Rules runs passed (49005542895, 49002908517); whole report diffs privacy-clean; merge author and committer exact role verified through GitHub. Follow-up: close J5587 with completed Gemini worker plan preserved. No other rollout closure.",
       "history": [
         {
           "at": "2026-12-12T17:22Z",
@@ -521062,6 +521062,11 @@
           "at": "2026-12-12T17:45Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T17:46Z",
+          "by": "codex",
+          "what": "done: Chief ACCEPT: GitHub freshly confirms PR 1912 MERGED at 2026-12-12T17:46:09Z, merge 8f6d6eac42eb051bf31dc127d1be708f2f37e92a; PR 1905 MERGED at 17:45:05Z, merge d73c1d56eb52e6d8b16aed0bac7e688013fe6823. Both exact-head Rules runs passed (49005542895, 49002908517); whole report diffs privacy-clean; merge author and committer exact role verified through GitHub. Follow-up: close J5587 with completed Gemini worker plan preserved. No other rollout closure."
         }
       ],
       "remaining_action": "Privacy-review and publish J5587's commit, then park the PR for merge",
