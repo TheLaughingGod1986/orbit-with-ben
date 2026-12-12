@@ -526803,19 +526803,32 @@
           "at": "2026-12-12T23:36Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T23:37Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J5674; located J5672 draft at HOS PR #1036"
         }
       ],
-      "remaining_action": "Check every historical claim in the new anesthesia opening",
+      "remaining_action": "Fetch PR #1036 draft and read v02/v03 scripts and existing sources",
       "kind": "facts",
       "plain": "Check every historical claim in the new anesthesia opening",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-12T23:36Z",
+        "of": 4,
+        "at": "2026-12-12T23:37Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read v03 draft and approved sources",
+          "Verify changed claims against live sources",
+          "Write findings report and run repo checks",
+          "Push PR and post desk handoff"
+        ],
+        "note": "Claimed J5674; located J5672 draft at HOS PR #1036"
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5675",
