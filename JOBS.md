@@ -103,10 +103,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5526 | mini | blocked | – | – | 064 upload · studio · OWB 064 Every Planet: post and pin its comment once it is Public (Wed 16 Dec 18:00Z) |  |
 | J5536 | mini | open | – | – | 010 upload · studio · FOH 010 Hobart's Funnies (vmGsNriZV4g): Studio finish once processing is done: Altered content check, end screen and Next card |  |
 | J5548 | mini | open (after J5547) | – | – | 028 upload · studio · OWB 028: correct night-sky Short description parent title after J5547 | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1896 |
-| J5556 | mini | claimed | claudecode | 2026-12-12T02:31Z | review · Verify condition for J5435 |  |
 
 Recently finished:
 
+- J5556 done: Verify condition for J5435 (done)
 - J5555 done: Verify condition for J4931 (J4931 condition unmet: J5301 and J5302 open/unclaimed, no PRs; J5301 waits --after J4944, still blocked pending the Chief close. Recheck recorded on J4931, next 2026-12-13T00:30Z.)
 - J5554 done: Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) (done)
 - J5553 done: Verify condition for J5485 (done)
@@ -116,4 +116,3 @@ Recently finished:
 - J5549 done: Verify condition for J5443 (done)
 - J5547 done: Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) (Chief ACCEPT of read-only audit; PR #1896 merged as cb8486e655b00b5aafc220be5288476fa317b5ca. Ruling #7635755486 authorises only lsOCcIYCud0 description line 1 correction to What Happens When a Star Enters Our Solar System? Follow-up J5548 (studio, after J5547) requires fresh live reads, preservation of hand edits, byte-identical tail, Studio/API readback and merged records. Ten description hashes and raw Studio payloads checked. DOI 403 accessibility remains unverified. Existing J5023/J5220/J5522 waits unchanged. No audiovisual PASS or live mutation performed.)
 - J5546 done: Verify condition for J5296 (done)
-- J5545 done: Verify condition for J5543 (done)
