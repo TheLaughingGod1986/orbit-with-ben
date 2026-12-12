@@ -524942,13 +524942,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook",
       "since": "2026-12-12T21:13Z",
-      "eta": "2026-12-12T23:13Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-12T21:10Z",
-      "result": "",
+      "result": "CONDITION NOT MET at 2026-12-12T21:16Z: branch codex/J5633-review commit 4d01ff768f037ea103b77bb7a5b468f13967e03e is not on origin, not on main, and has no PR; Mini-only Claude Code publication job J5656 is still open. Prior ruling PR #1923 (J5634) remains unmerged; J5648->J5649->J5652 open; J5616 and PR #1917 stay held. Kept J5633 blocked (--type input --recheck J5655 --check-at 2026-12-13T03:15:00Z). Evidence PR #1928 (macbook/J5655, head 6eec74ddde). Zero spend, no live changes.",
       "history": [
         {
           "at": "2026-12-12T21:10Z",
@@ -524974,6 +524974,11 @@
           "at": "2026-12-12T21:17Z",
           "by": "macbook",
           "what": "step 3 of 4 done"
+        },
+        {
+          "at": "2026-12-12T21:18Z",
+          "by": "macbook",
+          "what": "done: CONDITION NOT MET at 2026-12-12T21:16Z: branch codex/J5633-review commit 4d01ff768f037ea103b77bb7a5b468f13967e03e is not on origin, not on main, and has no PR; Mini-only Claude Code publication job J5656 is still open. Prior ruling PR #1923 (J5634) remains unmerged; J5648->J5649->J5652 open; J5616 and PR #1917 stay held. Kept J5633 blocked (--type input --recheck J5655 --check-at 2026-12-13T03:15:00Z). Evidence PR #1928 (macbook/J5655, head 6eec74ddde). Zero spend, no live changes."
         }
       ],
       "remaining_action": "Update J5633 wait hold, close J5655, and post verification report to studio thread",
