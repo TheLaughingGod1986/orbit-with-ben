@@ -121,7 +121,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5676 | mini | open (after J5675) | – | – | 011 vo · vo · HOS 011: Record only the locked replacement anesthesia opening | J5663 |
 | J5677 | mini | open (after J5676) | – | – | 011 vo · review · HOS 011: Accept the replacement anesthesia opening VO | J5663 |
 | J5678 | mini | open (after J5677) | – | – | 011 picture · for claudecode · assembly · HOS 011: Retime anesthesia opening and downstream cues after accepted VO | J5663 |
-| J5679 | mini | open | – | – | review · Verify condition for J5663 |  |
+| J5679 | mini | claimed | claudecode | 2026-12-13T01:07Z | review · Verify condition for J5663 |  |
 | J5680 | mini | open | – | – | for claudecode · assembly · Publish J5663 via Claude Code after privacy review (36642deb10) |  |
 
 Recently finished:
