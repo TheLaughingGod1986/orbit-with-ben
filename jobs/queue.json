@@ -1,5 +1,5 @@
 {
-  "next_id": 5615,
+  "next_id": 5616,
   "jobs": [
     {
       "id": "J0001",
@@ -521616,6 +521616,36 @@
       ],
       "autopsy": "uAomPaOBrM8@48h",
       "plain": "Analyse why viewers stayed or left on \"Experiments That Changed the World (Blood, Germs and Ato\" (48h) and write up to 3 fixes"
+    },
+    {
+      "id": "J5615",
+      "title": "FOH 010 Hobart's Funnies (vmGsNriZV4g): post and pin comment once Public (Tue 22 Dec 17:00Z)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "**When:** after FOH:010 Hobart's Funnies (`vmGsNriZV4g`) goes Public normally (scheduled Tue 22 Dec 2026 17:00Z, Field Order History `UCu94mInMFosxu3W0H6jlI6Q`). Check it is Public first (Data API read + reload in FOH Studio CDP 9222 under `desk-lock studio`, Lesson 8). Never change privacy, schedule, title, description, thumbnail, captions, end screen or cards. Never play the public video.\n\n**Do:**\n1. Confirm `vmGsNriZV4g` is Public normally (no manual publish action), HD processed (`PT23M37S`), single custom thumbnail A (`FIRED. RECALLED.`, no Test & Compare), en-GB standard captions serving, playlist `PLPPi-oWEDYtA`, End screen (`23:16:19-23:36:19`: Subscribe Field Order History + Higgins Boat `FY9D-R2ORPo` + Best for viewer), and `21:21:00` Next card (`FY9D-R2ORPo`) intact, with zero Ben hand edits.\n2. Post the exact `02_Video-Projects/010_Hobarts-Funnies-Specialist-Assault-Tanks-D-Day/11_Upload-Package/PINNED_COMMENT_v01.txt` as `@FieldOrderHistory` (checking first that no duplicate exists), pin it in FOH Studio (CDP 9222, `reuse_page`, under `desk-lock studio`), and verify `Pinned by @FieldOrderHistory` via signed-out read without playing the video.\n3. Record the post-publish receipt in `11_Upload-Package/`, update `status.json` and `00_Brand/Channel-Setup/social/UPLOADS.json` via a ww2 PR, and report on the studio thread. £0.\n",
+      "ref": "",
+      "film": "010",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-12T18:07Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-12T18:07Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Wait for Public on 22 Dec 17:00Z, then post, pin and read back PINNED_COMMENT_v01.txt",
+      "due": "2026-12-23T12:00:00Z",
+      "kind": "studio",
+      "plain": "Posts and pins Hobart's Funnies' source question comment once it goes Public on 22 Dec"
     }
   ],
   "focus": [
