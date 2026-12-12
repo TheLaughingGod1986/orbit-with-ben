@@ -517361,16 +517361,21 @@
           "at": "2026-12-12T10:23Z",
           "by": "claudecode",
           "what": "step 0 of 4 done: Re-claimed after Chief FIX on ad59755c; worktree /Volumes/MiniWork/scratch/cc-j5569b at 152b73f28d"
+        },
+        {
+          "at": "2026-12-12T10:25Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Step 1 done: Python scanner + shell hook skip only destination-verified history (git-reported tip or ls-remote of the push URL); unknown tip, no destination, failed ls-remote refuse; 4 new regressions, 27 identity tests OK"
         }
       ],
-      "remaining_action": "Fix destination-aware push scanning and keep merge confirmation across retries (Chief review 152b73f28d)",
+      "remaining_action": "Keep merge confirmation across retries in records_merge, then tests and hook redeploy",
       "due": "2026-12-12T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixes gaps in the checks that keep personal details out of public code history",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-12T10:23Z",
+        "at": "2026-12-12T10:25Z",
         "by": "claudecode",
         "plan": [
           "Destination-verified push scanner + shell hook",
@@ -517378,7 +517383,7 @@
           "Tests, rules check, redeploy hooks",
           "Push revision, receipt, park for Chief"
         ],
-        "note": "Re-claimed after Chief FIX on ad59755c; worktree /Volumes/MiniWork/scratch/cc-j5569b at 152b73f28d"
+        "note": "Step 1 done: Python scanner + shell hook skip only destination-verified history (git-reported tip or ls-remote of the pu"
       }
     },
     {
