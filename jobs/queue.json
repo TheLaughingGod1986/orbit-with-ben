@@ -1,5 +1,5 @@
 {
-  "next_id": 5592,
+  "next_id": 5593,
   "jobs": [
     {
       "id": "J0001",
@@ -519581,6 +519581,36 @@
         "by": "claudecode"
       },
       "done_ref": "623cb9ec811dbb2b255f6cc61c50ccde0ae063f2"
+    },
+    {
+      "id": "J5592",
+      "title": "WW2 020 Bletchley: non-writer changed-line check of script v05 (claims and reader together, PR #477)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "**Non-writer changed-line check (claims + reader together) on WW2 020 Bletchley Park `v05` (`ww2` PR #477, head `f4fc7ffc69c9acc5b3e05d250d24a026fb3c1b22`).**\n\n`gemini` wrote `v05` in `J5586`; this check MUST be performed by a non-writer (`claudecode` pinned, never `gemini`). Text only, £0.\n\n**Inputs on `ww2` PR #477 (verify exact hashes before checking):**\n- `01_Script/NARRATION_v05.txt` (`c1429a4e679160a6c91f9c65fd985119c238eb6dc3dd4099837a7ff601255622`)\n- `01_Script/SCRIPT_v05.md` & `01_Script/SCRIPT.md` (`9f061ffa4ff6783dd6ef832debd410d8d556588ad632c533008c56ae45d73070`)\n- `01_Script/V05_CHANGES.md` (`63ee0abce5f38058501eab10dee8f939115c68aaad1bdba5694b8370b4fb5e76`)\n- `01_Script/SOURCES.md` (`81060d86bcf08a3561ef20aebd57c56a3dfe4d4d6e9c95eaeff61b4f2b472655`)\n- `03_Picture/ARCHIVE_PROVENANCE.md` (`e86079eb62236cb60cefdbcfdebbada99728e341b42b54c3f0463009d445f71d`)\n- `PACKAGING.md` (`c3ebb634b1df5bb63e13142f2815d506890e5acfca954d3092c6a3d74ec75966`)\n- `status.json` (`b93bd48ddd0b1b2054630e092b059e32a71b1257c0930241566bc11e4c6b1679`)\n\n**Verify together in one pass for the Chief:**\n1. **Immutability & parity:** `v01`–`v04` snapshots untouched byte-for-byte vs `origin/main`; exact 38/38 narration parity; word (`1,296`) and character (`8,115` collapsed / `8,152` raw, `<= 21,000`) counts.\n2. **Claims & quotes (J5507 §4 A1–A5, B1–B4 & §2):** reopen new `W25`–`W31` (`bletchleypark.org.uk` Y-stations & `tnmoc.org` Bombe History Ch. 2, 4, 6, 15, 16) plus re-quoted `W8`/`W19`/`W20`/`W21`; verify A1–A5 and B1–B4 fixes match their sources at the required tier.\n3. **Reader & timed picture plan (J5508):** verify P05–P06 crib/menu clarity as a stranger; verify every named picture mismatch is fixed (`CH 18035` Liberator, `NARA 520607` 1942 tanker, `CH 10281` high-res context, `FL 1817`/`D 5367`/`CH 7504`/`A 11796` removed, `A 13362`/`FIVER-PANEL`/`FO850-MK2` re-aligned, `H 42531` Context, `0` active `<= 800 px` records); recompute 135 & 150 wpm timing confirming direct share `>= 50%` (~57.1%), `0.0 s` first-60s diagrams, `0` consecutive diagram pairs, `<= 12.0 s` max hold, `>= 60 s` min canonical gap (~63.0 s @150).\n4. **Packaging & gates:** confirm `J5451` search evidence preserved, title question in first spoken sentence, 30 Dec voice-credit condition preserved, and thumbnail lock gate explicit (actual `1280x720` & `168x94` crops plus fresh busy-lane & English-audience checks still required before Chief lock).\n\nWrite findings report on a ww2 PR (no narration edits, no spend, no lock, no VO), and queue the Chief decision job after it.\n",
+      "ref": "ww2 PR #477 (head f4fc7ffc69c9acc5b3e05d250d24a026fb3c1b22)",
+      "film": "020",
+      "stage": "script",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-12T15:40Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-12T15:40Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Verify WW2 020 v05 changed-line claims/quotes and reader/picture plan on PR #477 (non-writer check for Chief)",
+      "for": "claudecode",
+      "kind": "review",
+      "plain": "Check changed lines, new museum receipts, reader clarity, and recomputed picture plan on WW2 020 v05 (PR #477) for the Chief"
     }
   ],
   "focus": [
