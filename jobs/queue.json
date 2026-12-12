@@ -517299,13 +517299,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-12T10:01Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T09:58Z",
-      "result": "parked for Chief: review PR #1900 at exact head ad59755ce2c99459a689f8c81bcd7a3b4f83e76e (items 1-6 done, required check green run 48961653183); J5567 stays held",
+      "result": "",
       "history": [
         {
           "at": "2026-12-12T09:58Z",
@@ -517346,28 +517346,17 @@
           "at": "2026-12-12T10:18Z",
           "by": "codex",
           "what": "remaining action: Fix destination-aware push scanning and preserve merge confirmation across retries; follow Chief review 152b73f28d, then return revised checks for approval"
+        },
+        {
+          "at": "2026-12-12T10:18Z",
+          "by": "codex",
+          "what": "reopened: Chief FIX on ad59755c, review committed and published as 152b73f28d (jobs/reviews/J5569/REVIEW.md). Repair only: destination-verified exclusions in Python and installed shell hooks; persist reviewed head/base/pushed merge SHA across readback retries with a dated hold and two-call regression. Both independent probes failed despite 289 passing tests. Amend PR1900, update receipt, rerun checks, return exact head to Chief. J5567 stays held; J5570 remains after J5569; deadline 18:00 UTC unchanged. No merge approval."
         }
       ],
       "remaining_action": "Fix destination-aware push scanning and preserve merge confirmation across retries; follow Chief review 152b73f28d, then return revised checks for approval",
       "due": "2026-12-12T18:00:00Z",
       "kind": "assembly",
-      "plain": "Fixes gaps in the checks that keep personal details out of public code history",
-      "progress": {
-        "step": 6,
-        "of": 7,
-        "at": "2026-12-12T10:10Z",
-        "by": "claudecode",
-        "plan": [
-          "Read PR diff",
-          "Full-range merge identity check",
-          "Fail-closed push scanner+hooks",
-          "records_merge readback",
-          "Built-commit spend/heartbeat checks",
-          "Rules sync + RECEIPT",
-          "Run checks, push, hand back"
-        ],
-        "note": "pushed ad59755c to PR #1900: items 1-6 done; 23+47+130+19 focused tests OK, sync_rules --check OK; fail-closed hook inst"
-      }
+      "plain": "Fixes gaps in the checks that keep personal details out of public code history"
     },
     {
       "id": "J5570",
