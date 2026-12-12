@@ -522259,13 +522259,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-12T18:36Z",
-      "eta": "2026-12-12T20:36Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T18:33Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J5621-wt codex/J5621-related",
       "history": [
         {
           "at": "2026-12-12T18:33Z",
@@ -522296,6 +522296,11 @@
           "at": "2026-12-12T18:51Z",
           "by": "codex",
           "what": "step 1 of 3 done: Committed f4907f9b1d: sanitized receipt, preserved live description, pending Related records and launch note. 13 privacy tests and diff check passed. Save remains unverified after CDP timeout; push rejected by automatic review, prescribed Claude Code publication handoff follows."
+        },
+        {
+          "at": "2026-12-12T18:51Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J5621-wt codex/J5621-related"
         }
       ],
       "remaining_action": "Publish the failure receipt, then recheck Studio and finish the Related link",
@@ -522316,7 +522321,12 @@
       },
       "taskKeys": [
         "OWB:031"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J5621-wt codex/J5621-related",
+        "check_at": "2026-12-13T00:51:36+00:00"
+      }
     },
     {
       "id": "J5622",
