@@ -1,5 +1,5 @@
 {
-  "next_id": 5570,
+  "next_id": 5571,
   "jobs": [
     {
       "id": "J0001",
@@ -517318,6 +517318,36 @@
         ],
         "note": "code: range check of all new commits vs exact base in local_merge+sweep; fail-closed push scanner + canonical shell hook"
       }
+    },
+    {
+      "id": "J5570",
+      "title": "Reconcile J5568 identity guards and verify rollout in both MacBook slots",
+      "needs": "macbook",
+      "repo": "owb",
+      "body": "J5568 acting-Chief FIX ruling, 12 Dec 2026. After J5569 completes, reconcile PR #1901 (reviewed 7cbc5ab74c) with its repaired shared implementation; do not merge competing git_identity modules. J5568 remains held, and this job does not depend on it.\n\nRead jobs/reviews/J5568/REVIEW.md on codex/j5568-review. Preserve exact-role checks, hook installer/chaining, full outgoing-range validation and all J5569 fixes. Add built-commit checks to supported metadata/spend/heartbeat push paths, including retries. Revalidate base main, owner/fork and green checks immediately before a local merge push. Fix metadata fixtures and test refusal behavior: candidate test_metadata_git currently has 1 failure and 16 errors across 19 tests. Sync generated rules without weakening the source Never rule. Required Rules CI is red at run 48960580780.\n\nReturn one reconciled green PR head to the elected Chief for review; no worker merge approval is granted. After the selected implementation is approved and merged, refresh retained MacBook relay and BOTH worker-slot clones without changing active branches; verify installed code hashes, effective role identities and effective chained executable hooks across all discovered publishing checkouts. Repeat a harmless jobs.py commit per slot and read both identities back from GitHub, recording only counts/hashes/results. The previous 14-checkout deployment is worker-reported, not independently re-inventoried by this review. Finish only when rollout evidence is complete; otherwise record the exact missing step and dependency.\n\nTests: guard, metadata, relay/handoffs, merge builder, sweep, spend, rules and privacy. No GitHub merge API, force push, history rewrite, live YouTube change or spend. Keep J5568 held until elected-Chief acceptance of deployment evidence.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J5569",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-12T10:04Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-12T10:04Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Reconcile the shared identity safeguards and verify both MacBook workers use them",
+      "due": "2026-12-12T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Finishes the MacBook safeguards that keep personal email out of public code history"
     }
   ],
   "focus": [
