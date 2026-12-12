@@ -520430,19 +520430,30 @@
           "at": "2026-12-12T17:00Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T17:01Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Check the actual thumbnails and fresh audience evidence before locking the package",
+      "remaining_action": "Check the Bletchley Park crops and fresh audience evidence",
       "kind": "chief",
       "plain": "Checks the Bletchley Park thumbnails and audience evidence before approval",
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-12T17:00Z",
+        "at": "2026-12-12T17:01Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Review crops and prior gates",
+          "Refresh audience and lane evidence",
+          "Decide package and record next work"
+        ]
+      },
+      "taskKeys": [
+        "WW2:020"
+      ]
     },
     {
       "id": "J5602",
