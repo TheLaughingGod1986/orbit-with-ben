@@ -347137,23 +347137,30 @@
           "at": "2026-12-12T00:05Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-12T00:06Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: Existing detached batch exited 0; seven takes generated and checked. Six vo_check failures; Shorts 22.56s and 21.92s exceed 19s even at 1.06x. No audio perception available."
         }
       ],
-      "remaining_action": "Checking locked scripts, voice order and live credits",
+      "remaining_action": "Preserving take evidence and recording failed gates for audio review",
       "due": "2026-12-07T18:00:00Z",
       "kind": "vo",
       "plain": "Record Accidental Inventions long and Shorts voiceovers after 128 and 136 (post-30-Nov reset)",
       "mini_only": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-12T00:05Z",
+        "step": 2,
+        "of": 4,
+        "at": "2026-12-12T00:06Z",
         "by": "codex",
         "plan": [
-          "Verify voice prerequisites",
-          "Generate and check seven takes",
-          "Commit evidence and hand off"
-        ]
+          "Verify prerequisites",
+          "Generate seven takes",
+          "Review checks and preserve evidence",
+          "Submit evidence and hand off"
+        ],
+        "note": "Existing detached batch exited 0; seven takes generated and checked. Six vo_check failures; Shorts 22.56s and 21.92s exc"
       },
       "taskKeys": [
         "HOS:137"
