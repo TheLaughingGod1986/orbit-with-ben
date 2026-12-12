@@ -1,5 +1,5 @@
 {
-  "next_id": 5619,
+  "next_id": 5620,
   "jobs": [
     {
       "id": "J0001",
@@ -243370,6 +243370,11 @@
           "at": "2026-11-13T02:01Z",
           "by": "cursor",
           "what": "condition recorded; next verification 2026-12-12T18:30:00Z"
+        },
+        {
+          "at": "2026-12-12T18:30Z",
+          "by": "relay",
+          "what": "condition verification queued: J5619"
         }
       ],
       "remaining_action": "Create the isolated Preview database once the fair-use pause lifts",
@@ -243388,7 +243393,8 @@
       "hold": {
         "type": "date",
         "condition": "Vercel Hobby team soft block FAIR_USE_LIMITS_EXCEEDED (fluidCpuDuration) lifts at 2026-12-12 18:13 UTC. Then create one new Neon free_v3 database connected to history-of-science-content-ops Preview only. Do not reuse channelscout or orbit-content-ops stores. Do not change Production.",
-        "check_at": "2026-12-12T18:30:00Z"
+        "check_at": "2026-12-12T19:30:58+00:00",
+        "recheck_task": "J5619"
       }
     },
     {
@@ -521978,6 +521984,37 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J5619",
+      "title": "Verify condition for J2708",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J2708: Vercel Hobby team soft block FAIR_USE_LIMITS_EXCEEDED (fluidCpuDuration) lifts at 2026-12-12 18:13 UTC. Then create one new Neon free_v3 database connected to history-of-science-content-ops Preview only. Do not reuse channelscout or orbit-content-ops stores. Do not change Production.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J2708 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-12T18:30Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-12T18:30Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Create the isolated Preview database once the fair-use pause lifts",
+      "kind": "review",
+      "recheck_of": "J2708",
+      "due": "2026-12-12T19:30:58+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [

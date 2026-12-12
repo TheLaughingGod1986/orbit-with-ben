@@ -111,6 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5616 | mini | open | – | – | script · Backlog OWB: this week's dated-event Short (LEARNINGS rule 16 test), script + packaging, park for Chief |  |
 | J5617 | mini | open | – | – | review · J4029: repair Rule 41 readout evidence before merge | J4029 |
 | J5618 | mini | open (after J5617) | – | – | review · J4029: Newton settled first-seven-day readout | J4029 |
+| J5619 | mini | open | – | – | review · Verify condition for J2708 |  |
 
 Recently finished:
 
