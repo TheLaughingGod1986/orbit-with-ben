@@ -107,7 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5601 | any | blocked | codex | – | 020 topic · chief · WW2 020: fresh package evidence and lock decision after actual crops | J5596 |
 | J5603 | mini | open (after J5601) | – | – | 020 topic · for gemini · review · WW2 020: independent audience verdict and crop review | J5601 |
 | J5605 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5601 via Claude Code after privacy review (708abae31f) |  |
-| J5606 | mini | open | – | – | for claudecode · assembly · Publish J5562 via Claude Code after privacy review (b1602491e8) |  |
+| J5606 | mini | claimed | claudecode | 2026-12-12T17:52Z | for claudecode · assembly · Publish J5562 via Claude Code after privacy review (b1602491e8) |  |
 | J5607 | mini | open | – | – | for claudecode · assembly · Publish J5587 via Claude Code after privacy review (ffba580315) |  |
 
 Recently finished:
