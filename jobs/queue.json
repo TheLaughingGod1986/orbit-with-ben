@@ -526064,13 +526064,13 @@
       "stage": "script",
       "after": "J5664",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-12T23:29Z",
-      "eta": "2026-12-13T01:29Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T22:19Z",
-      "result": "",
+      "result": "Decision accepted in J5680 review; PR1035 merged on HOS main at fa34ea94. J5672 may draft Part01, then J5674 facts, J5675 lock/budget, J5676 VO, J5677 independent acceptance, J5678 retime. J5669 requires full corrected set before J4643 acceptance; J4644 stays after J4643. No stage PASS, generation or spending.",
       "history": [
         {
           "at": "2026-12-12T22:19Z",
@@ -526131,6 +526131,11 @@
           "at": "2026-12-12T23:29Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T23:29Z",
+          "by": "codex",
+          "what": "done: Decision accepted in J5680 review; PR1035 merged on HOS main at fa34ea94. J5672 may draft Part01, then J5674 facts, J5675 lock/budget, J5676 VO, J5677 independent acceptance, J5678 retime. J5669 requires full corrected set before J4643 acceptance; J4644 stays after J4643. No stage PASS, generation or spending."
         }
       ],
       "remaining_action": "Publish the committed decision through Claude Code, then check the handoff",
@@ -526146,7 +526151,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1035"
     },
     {
       "id": "J5664",
