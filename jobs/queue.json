@@ -517371,16 +517371,21 @@
           "at": "2026-12-12T10:27Z",
           "by": "claudecode",
           "what": "step 2 of 4 done: Step 2 done: records_merge saves job/repo/PR attempt (head, exact base, merge SHA) before the push; retries validate that attempt, hold with condition + retry_at (15 min), dispatch waits; records_proof checks it too; restart/two-call regression with real gate+proof"
+        },
+        {
+          "at": "2026-12-12T10:31Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: Step 3 done: suites OK (identity 27, relay_handoffs 50, chief_relay 130, metadata_git 19, sweep 5, ai_spend 22+5, studio 25, email_ratchet 8, no_private_network 5, jobs 74), rules OK; corrected hook in all 21 hook files of the 20 studio clones (sha-verified); pushed 63ab0a2d"
         }
       ],
-      "remaining_action": "Run the full focused suites, sync rules check, redeploy the corrected hook to the studio clones, push and park",
+      "remaining_action": "Wait for PR #1900 required checks on 63ab0a2d, then park for Chief review",
       "due": "2026-12-12T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixes gaps in the checks that keep personal details out of public code history",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-12T10:27Z",
+        "at": "2026-12-12T10:31Z",
         "by": "claudecode",
         "plan": [
           "Destination-verified push scanner + shell hook",
@@ -517388,7 +517393,7 @@
           "Tests, rules check, redeploy hooks",
           "Push revision, receipt, park for Chief"
         ],
-        "note": "Step 2 done: records_merge saves job/repo/PR attempt (head, exact base, merge SHA) before the push; retries validate tha"
+        "note": "Step 3 done: suites OK (identity 27, relay_handoffs 50, chief_relay 130, metadata_git 19, sweep 5, ai_spend 22+5, studio"
       }
     },
     {
