@@ -108,6 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5650 | mini | blocked | – | – | for claudecode · assembly · History of Science: rewrite the three saves that carry Ben's address (Ben's OK 12 Dec), window Sun 13 Dec 08:00-10:00 London | OWB #1775 |
 | J5651 | macbook | blocked | macbook | – | assembly · MacBook: remove ~100 GB of broken temporary fetch files from the slot 1 Orbit clone (found by J5588) |  |
 | J5661 | any | open (after J4643) | – | – | 011 picture · chief · HOS 011: Scope generated-scene repairs from J4643 | J4643 |
+| J5662 | mini | open (after J4643) | – | – | 011 picture · chart · HOS 011: Repair graphics and credit conflicts from J4643 | J4643 |
 
 Recently finished:
 
