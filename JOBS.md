@@ -111,6 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5570 | macbook | open (after J5569) | – | – | assembly · Reconcile J5568 identity guards and verify rollout in both MacBook slots |  |
 | J5574 | mini | open | – | – | 019 edit · for claudecode · assembly · WW2 019 P-38: correct five caption strings and verify remux | J5443 |
 | J5575 | mini | open | – | – | review · Verify condition for J5457 |  |
+| J5576 | mini | open | – | – | for claudecode · assembly · Publish J5457 via Claude Code after privacy review (79929fd813) |  |
 
 Recently finished:
 
