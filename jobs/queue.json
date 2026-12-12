@@ -524773,13 +524773,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "macbook",
       "since": "2026-12-12T21:18Z",
-      "eta": "2026-12-12T23:18Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-12T21:08Z",
-      "result": "",
+      "result": "Automatic approval review rejected deleting 510 tmp_pack files (104528776876 bytes) as irreversible and insufficiently proven disposable. Removed 0. Before free 138035200000 bytes. Slot 2 has none. Connectivity fsck and required fetch exit 0. Inspection report on macbook/J5651; cleanup awaits authorization.",
       "history": [
         {
           "at": "2026-12-12T21:08Z",
@@ -524795,6 +524795,11 @@
           "at": "2026-12-12T21:21Z",
           "by": "macbook",
           "what": "step 2 of 3 done"
+        },
+        {
+          "at": "2026-12-12T21:23Z",
+          "by": "macbook",
+          "what": "blocked: Automatic approval review rejected deleting 510 tmp_pack files (104528776876 bytes) as irreversible and insufficiently proven disposable. Removed 0. Before free 138035200000 bytes. Slot 2 has none. Connectivity fsck and required fetch exit 0. Inspection report on macbook/J5651; cleanup awaits authorization."
         }
       ],
       "remaining_action": "Remove only old temporary fetch packs",
@@ -524810,6 +524815,11 @@
           "Remove old fetch leftovers",
           "Verify Git and report"
         ]
+      },
+      "hold": {
+        "type": "input",
+        "condition": "Automatic approval review rejected deleting 510 tmp_pack files (104528776876 bytes) as irreversible and insufficiently proven disposable. Removed 0. Before free 138035200000 bytes. Slot 2 has none. Connectivity fsck and required fetch exit 0. Inspection report on macbook/J5651; cleanup awaits authorization.",
+        "check_at": "2026-12-13T03:23:00+00:00"
       }
     },
     {
