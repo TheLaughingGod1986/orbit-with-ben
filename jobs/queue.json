@@ -507981,13 +507981,13 @@
       "stage": "edit",
       "after": "J5456",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-12T10:55Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-11T02:38Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j5457-review codex/j5457-independent-review",
+      "result": "",
       "history": [
         {
           "at": "2026-12-11T02:38Z",
@@ -508048,6 +508048,11 @@
           "at": "2026-12-12T11:12Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-12T14:15:00Z"
+        },
+        {
+          "at": "2026-12-12T11:23Z",
+          "by": "codex",
+          "what": "reopened: J5576 ruling recorded: accepted completed independent FIX review, WW2 PR473 merged at f9e7a724d634098f87a92ed6c68ce05f9d9eacf9. Publication hold satisfied. Close review task only; J5577 owns repaired-file verification and J5443 remains held."
         }
       ],
       "remaining_action": "Publish the completed independent P-38 review through Claude Code privacy review",
@@ -508063,30 +508068,9 @@
       },
       "open_claim": true,
       "for": "codex",
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-12T11:06Z",
-        "by": "codex",
-        "plan": [
-          "Identify corrected master",
-          "Verify edit and media measurements",
-          "Inspect flagged pictures and captions",
-          "Record review and handoff"
-        ],
-        "note": "Review complete: FIX five subtitle strings; picture and measured media checks accepted. Commit 79929fd; repair J5574 que"
-      },
       "taskKeys": [
         "WW2:019"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "NOT MET (J5575, 12 Dec 11:14Z): codex/j5457-independent-review (79929fd, WW2 repo) is only local in /Volumes/MiniWork/scratch/j5457-review; git ls-remote shows no such branch on origin and no PR exists. Publish job J5576 is open, unclaimed. MET once J5576 pushes the branch and opens the PR; then Chief merges and reopens/closes J5457 (review verdict FIX five subtitle strings; repair J5574 already done).",
-        "check_at": "2026-12-12T14:15:00Z",
-        "last_recheck": "J5575",
-        "checked_at": "2026-12-12T11:12:19+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J5458",
