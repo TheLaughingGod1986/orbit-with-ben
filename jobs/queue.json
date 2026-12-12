@@ -1,5 +1,5 @@
 {
-  "next_id": 5678,
+  "next_id": 5679,
   "jobs": [
     {
       "id": "J0001",
@@ -526665,6 +526665,35 @@
       "remaining_action": "Check the new anesthesia voice and opening timings",
       "kind": "review",
       "plain": "Check the new anesthesia voice and opening timings"
+    },
+    {
+      "id": "J5678",
+      "title": "HOS 011: Retime anesthesia opening and downstream cues after accepted VO",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "HOS 011 J5663: read 07_Edit-Project/J5663_opening_decision_v01/DECISION.md after publication. This is a replacement Part 01 only; keep original script v02, WAV d873f1d0c9158087fd61ce0b9f53de985055d778cd58b8df70c67c0701300ae2, J2659, source overrides and all originals. Primary title Anesthesia: The Day Surgery Stopped Hurting unchanged. No upload/scheduling, real money or picture generation. J4643/J4644 remain held pending independent acceptance. \n\nAfter accepted opening VO, build versioned derivative audio and new picture/cue plan per J5663: replace [0,86.80), append original [86.80,532.720) sample-for-sample, delta=D-86.80; shift every downstream timestamp uniformly, preserve source windows/durations/order and original gap. Verify exact WAV boundaries before splice. Coordinate J5662 graphics and J5668 scenes; only accepted cleared imagery, no generation or automatic archive substitutions. Rebuild opening rows <=8s and approved answer image by5s; prove row continuity, word-safe cuts, one combined cue/credit schedule, captions/chapters/music/end-screen retime and preserved J2659 sources. Do not freeze/stretch/pad; missing footage gets bounded Chief scope. Deliver accepted-input hashes and composite-frame checks for independent J5669 acceptance, not final assembly/UAT. J4643 and J4644 remain held until that complete acceptance.\n",
+      "ref": "J5663",
+      "film": "011",
+      "stage": "picture",
+      "after": "J5677",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-12T23:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-12T23:02Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Fit the corrected opening pictures and captions to the new voice",
+      "kind": "assembly",
+      "plain": "Fit the corrected opening pictures and captions to the new voice"
     }
   ],
   "focus": [
