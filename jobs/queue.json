@@ -526618,9 +526618,14 @@
           "at": "2026-12-12T23:30Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-12T23:31Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Read DECISION J5663, v02 script, SOURCES_v01 rows 3/7/12/14/16/21/22/32; v01 VO pace ~2.7 w/s from STT"
         }
       ],
-      "remaining_action": "Reading the locked v02 script and its sources",
+      "remaining_action": "Drafting the v03 Part 01 to the 5/8/15/25/45 s milestones",
       "kind": "script",
       "plain": "Write the anesthesia opening with its question and promise on time",
       "rerouted_from": {
@@ -526632,16 +526637,17 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-12T23:30Z",
+        "at": "2026-12-12T23:31Z",
         "by": "claudecode",
         "plan": [
           "Read v02 script and sources",
           "Draft v03 Part 01",
           "Claims inventory, diff, checks",
           "Commit PR and hand to Gemini facts"
-        ]
+        ],
+        "note": "Read DECISION J5663, v02 script, SOURCES_v01 rows 3/7/12/14/16/21/22/32; v01 VO pace ~2.7 w/s from STT"
       },
       "taskKeys": [
         "HOS:011"
