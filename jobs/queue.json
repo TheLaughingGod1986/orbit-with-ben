@@ -519279,9 +519279,14 @@
           "at": "2026-12-12T15:46Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J5587 on Mini; cleared stray uncommitted J5592 test diff in queue.json (backed up to rescue) before claim"
+        },
+        {
+          "at": "2026-12-12T15:55Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Refreshed all 15 non-primary OWB main clones onto PR #1902 scripts and upgraded identity config + J5568 hooks across all 26 studio clones (0 errors); primary OWB Cursor dispatcher preserved and wired to J5568 guard; HOS J3532/J5486/LFS hook preserved and chained"
         }
       ],
-      "remaining_action": "Inspect retained Mini clones, slots, and prior J5567/J5587 review notes",
+      "remaining_action": "Run fresh post-rollout inventory of all checkouts, hooks, and code hashes",
       "due": "2026-12-13T12:00:00Z",
       "kind": "review",
       "plain": "Checks every copy of the studio code on the Mac mini now saves work under the anonymous studio identity",
@@ -519297,9 +519302,9 @@
       "model": "gemini-argon",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-12T15:46Z",
+        "at": "2026-12-12T15:55Z",
         "by": "gemini",
         "plan": [
           "Refresh retained clones & run installer",
@@ -519308,7 +519313,7 @@
           "Check 3 main checkouts",
           "Write ROLLOUT.md, open PR & report"
         ],
-        "note": "Claimed J5587 on Mini; cleared stray uncommitted J5592 test diff in queue.json (backed up to rescue) before claim"
+        "note": "Refreshed all 15 non-primary OWB main clones onto PR #1902 scripts and upgraded identity config + J5568 hooks across all"
       }
     },
     {
