@@ -517391,9 +517391,14 @@
           "at": "2026-12-12T10:39Z",
           "by": "codex",
           "what": "reopened: Chief FIX on 63ab0a2d; review and isolated probes published as bb3649eccd on PR1900, jobs/reviews/J5569/REVIEW_ROUND3.md. Repair only: shell destination batch-object failure must exit nonzero; preserve pending merge when a successful push loses acknowledgement and main advances beyond it. Add real local-merge plus gate/proof retry regression, redeploy corrected chained hooks, update receipt, rerun checks, return exact head for fresh Chief review. 370 focused tests passed but both independent probes reproduced gaps. J5567 stays held, J5570 stays after J5569, 18:00 UTC deadline unchanged. No merge approval."
+        },
+        {
+          "at": "2026-12-12T10:39Z",
+          "by": "codex",
+          "what": "remaining action: Fix failed shell object-read handling and retain merge proof when main advances; follow the third Chief review, then return for approval"
         }
       ],
-      "remaining_action": "Chief review of PR #1900 at 63ab0a2d",
+      "remaining_action": "Fix failed shell object-read handling and retain merge proof when main advances; follow the third Chief review, then return for approval",
       "due": "2026-12-12T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixes gaps in the checks that keep personal details out of public code history"
