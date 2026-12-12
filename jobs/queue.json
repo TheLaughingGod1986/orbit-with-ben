@@ -520098,13 +520098,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-12T16:11Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T16:05Z",
-      "result": "parked for Chief: review installer repair PR 1907 before deployment; no J5587 rollout PASS",
+      "result": "",
       "history": [
         {
           "at": "2026-12-12T16:05Z",
@@ -520140,24 +520140,17 @@
           "at": "2026-12-12T16:16Z",
           "by": "codex",
           "what": "blocked: parked for Chief: review installer repair PR 1907 before deployment; no J5587 rollout PASS"
+        },
+        {
+          "at": "2026-12-12T16:29Z",
+          "by": "codex",
+          "what": "reopened: Chief KEEP ruling recorded at 25fa3c5f92 / PR 1908; accepted repair PR 1907 merged c7918e211c. Reopen only to claim and close this completed review; J5587 independent verification remains the follow-up."
         }
       ],
       "remaining_action": "Awaiting Chief review of the installer repair before deployment",
       "due": "2026-12-13T12:00:00Z",
       "kind": "assembly",
-      "plain": "Fixes the identity guard installer so it keeps existing editor hooks working",
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2026-12-12T16:16Z",
-        "by": "codex",
-        "plan": [
-          "Inspect hook routing",
-          "Repair and test installer",
-          "Open review handoff"
-        ],
-        "note": "Repair committed as ed03320c96; PR 1907 opened against main. Identity/installer 37 checks and privacy checks 8+5 passed."
-      }
+      "plain": "Fixes the identity guard installer so it keeps existing editor hooks working"
     }
   ],
   "focus": [
