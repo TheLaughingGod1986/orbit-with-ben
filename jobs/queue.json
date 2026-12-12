@@ -243375,9 +243375,14 @@
           "at": "2026-12-12T18:30Z",
           "by": "relay",
           "what": "condition verification queued: J5619"
+        },
+        {
+          "at": "2026-12-12T19:01Z",
+          "by": "macbook",
+          "what": "condition recorded; next verification 2026-12-12T20:05:00Z"
         }
       ],
-      "remaining_action": "Create the isolated Preview database once the fair-use pause lifts",
+      "remaining_action": "Verify live Vercel team softBlock lift using the Mini Vercel CLI token, then create one new Neon free_v3 Preview-only DB",
       "kind": "assembly",
       "plain": "Set up a safe test database for the History of Science app preview",
       "progress": {
@@ -243391,10 +243396,12 @@
         "HOS:006"
       ],
       "hold": {
-        "type": "date",
-        "condition": "Vercel Hobby team soft block FAIR_USE_LIMITS_EXCEEDED (fluidCpuDuration) lifts at 2026-12-12 18:13 UTC. Then create one new Neon free_v3 database connected to history-of-science-content-ops Preview only. Do not reuse channelscout or orbit-content-ops stores. Do not change Production.",
-        "check_at": "2026-12-12T19:30:58+00:00",
-        "recheck_task": "J5619"
+        "type": "input",
+        "condition": "Verify via Mini-only token (Vercel CLI on Mac Mini; MacBook has no vercel CLI and local auth.json returned 403 invalidToken at 2026-12-12T18:57Z) that Vercel Hobby team team_UPErYpfb3ww71LYTIWUoKvcH softBlock FAIR_USE_LIMITS_EXCEEDED (fluidCpuDuration, unpause forecast 2026-12-12T18:13:01Z) has lifted, history-of-science-content-ops env remains empty, and Production is unchanged; then reopen J2708 to create one new Neon free_v3 Preview-only DB. Evidence: OWB PR #1918.",
+        "check_at": "2026-12-12T20:05:00Z",
+        "last_recheck": "J5619",
+        "checked_at": "2026-12-12T19:01:15+00:00",
+        "checked_by": "macbook"
       }
     },
     {
