@@ -512383,13 +512383,13 @@
       "stage": "picture",
       "after": "J5506",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-12T11:42Z",
-      "eta": "2026-12-12T13:42Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-11T15:50Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J5508-reader-v04 codex/J5508-reader-v04",
       "history": [
         {
           "at": "2026-12-11T15:50Z",
@@ -512420,6 +512420,11 @@
           "at": "2026-12-12T11:47Z",
           "by": "codex",
           "what": "step 3 of 3 done: Review, full timing audit and five still-image receipts complete on local branch codex/J5508-reader-v04; advisory FIX, not film approval. Direct push refused by automatic approval review; prescribed publication handoff follows."
+        },
+        {
+          "at": "2026-12-12T11:47Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J5508-reader-v04 codex/J5508-reader-v04"
         }
       ],
       "remaining_action": "Publish the completed advisory review through Claude Code, then obtain the Chief decision",
@@ -512440,7 +512445,12 @@
       },
       "taskKeys": [
         "WW2:020"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J5508-reader-v04 codex/J5508-reader-v04",
+        "check_at": "2026-12-12T17:47:54+00:00"
+      }
     },
     {
       "id": "J5509",
