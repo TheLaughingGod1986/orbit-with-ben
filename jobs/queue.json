@@ -1,5 +1,5 @@
 {
-  "next_id": 5567,
+  "next_id": 5569,
   "jobs": [
     {
       "id": "J0001",
@@ -517109,6 +517109,68 @@
         "HOS:137"
       ],
       "done_ref": "HOS PR #1030"
+    },
+    {
+      "id": "J5567",
+      "title": "Git identity on the Mac mini: studio role identity for every commit and merge, a guard, and no GitHub merge API",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "**Why (Chief, 12 Dec 2026; AGENTS.md Never list, Security, new line today).** The studio's commits are still being made under Ben's personal address. Count by the API on 12 Dec ~09:50Z:\n- 96 of orbit-with-ben's last 100 main commits (public repo) carry it as author or committer;\n- 78 of ww2-channel's last 100;\n- 3 new ones on history-of-science main since its 10 Dec cleanup: `e6eb2811` (an API merge), `79b79383` (a commit, author and committer) and `47e7a3ee` (an API merge of PR #1028).\n\nThe cause is the git identity configured on the machines, plus merges made through GitHub's merge API. Ben may also switch on GitHub's \"Block command line pushes that expose my email\", which would refuse every push made under that address and stop the queue. So the identity has to change first.\n\n**Do (the Mac mini; read-only on YouTube, £0):**\n1. In every studio checkout and worktree on this machine (orbit-with-ben, history-of-science, ww2-channel, the relay's and workers' clones, `$STUDIO_SCRATCH` worktrees), and in the global git config of every account the agents run as, set `user.name` and `user.email` to the studio role identity: the `acct-<hash>@example.invalid` form history-of-science uses since the 10 Dec rewrite. Copy the exact value from a recent HOS commit that isn't personal, for example `dc816f5c`, using `git log -1 --format='%an <%ae>' dc816f5c` in a fresh HOS clone. Never print or write the old address anywhere.\n2. **Guard:** add one check before any commit or push that `jobs.with_git`, `studio.py`, `notes_push.py` and the relay make: refuse when the author or committer email is not the role identity (or `noreply@anthropic.com` for cloud Claude). Add a test. Also install a pre-push hook in each shared checkout that refuses commits whose author or committer email matches a personal mail domain (gmail, googlemail, icloud, outlook, hotmail).\n3. **Merges:** no agent on this machine uses GitHub's merge button or merge API (`gh api .../merge`, `mcp__github__merge_pull_request`, or the like) on any studio repo. They merge locally with a merge commit under the role identity (`jobs/reviews/J5485/safe_merge.py`, or `git merge` plus push). Find every script that calls the merge API (grep the three repos, the relay and `channel_pr_sweep.py`) and switch it over, with tests.\n4. **Prove it:** make one harmless commit through `jobs.py`, for example a no-op `jobs.py metadata` on a test job, and read its author and committer back from the API. Both must be the role identity. Record in `jobs/reviews/<this id>/RECEIPT.md` the counts only (checkouts changed, scripts changed, the test commit sha). Never write the old address.\n5. No history rewrite in this job. The HOS repair (J5485) and the Orbit history cleanup (J2537) are separate, and both wait on Ben's OK for a force-push window.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-12T09:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-12T09:46Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Set the role identity in every checkout and global config, add commit and push guards, switch API merges to local merges, prove with one commit",
+      "due": "2026-12-12T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Stops the Mac mini putting Ben's personal email address on the public code history",
+      "urgent": 5
+    },
+    {
+      "id": "J5568",
+      "title": "Git identity on the MacBook Pro, both slots: studio role identity for every commit and merge, a guard, and no GitHub merge API",
+      "needs": "macbook",
+      "repo": "owb",
+      "body": "**Why (Chief, 12 Dec 2026; AGENTS.md Never list, Security, new line today).** The studio's commits are still being made under Ben's personal address. Count by the API on 12 Dec ~09:50Z:\n- 96 of orbit-with-ben's last 100 main commits (public repo) carry it as author or committer;\n- 78 of ww2-channel's last 100;\n- 3 new ones on history-of-science main since its 10 Dec cleanup: `e6eb2811` (an API merge), `79b79383` (a commit, author and committer) and `47e7a3ee` (an API merge of PR #1028).\n\nThe cause is the git identity configured on the machines, plus merges made through GitHub's merge API. Ben may also switch on GitHub's \"Block command line pushes that expose my email\", which would refuse every push made under that address and stop the queue. So the identity has to change first.\n\n**Do (the MacBook Pro, both slots; read-only on YouTube, £0):**\n1. In every studio checkout and worktree on this machine (orbit-with-ben, history-of-science, ww2-channel, the relay's and workers' clones, `$STUDIO_SCRATCH` worktrees), and in the global git config of every account the agents run as, set `user.name` and `user.email` to the studio role identity: the `acct-<hash>@example.invalid` form history-of-science uses since the 10 Dec rewrite. Copy the exact value from a recent HOS commit that isn't personal, for example `dc816f5c`, using `git log -1 --format='%an <%ae>' dc816f5c` in a fresh HOS clone. Never print or write the old address anywhere.\n2. **Guard:** add one check before any commit or push that `jobs.with_git`, `studio.py`, `notes_push.py` and the relay make: refuse when the author or committer email is not the role identity (or `noreply@anthropic.com` for cloud Claude). Add a test. Also install a pre-push hook in each shared checkout that refuses commits whose author or committer email matches a personal mail domain (gmail, googlemail, icloud, outlook, hotmail).\n3. **Merges:** no agent on this machine uses GitHub's merge button or merge API (`gh api .../merge`, `mcp__github__merge_pull_request`, or the like) on any studio repo. They merge locally with a merge commit under the role identity (`jobs/reviews/J5485/safe_merge.py`, or `git merge` plus push). Find every script that calls the merge API (grep the three repos, the relay and `channel_pr_sweep.py`) and switch it over, with tests.\n4. **Prove it:** make one harmless commit through `jobs.py`, for example a no-op `jobs.py metadata` on a test job, and read its author and committer back from the API. Both must be the role identity. Record in `jobs/reviews/<this id>/RECEIPT.md` the counts only (checkouts changed, scripts changed, the test commit sha). Never write the old address.\n5. No history rewrite in this job. The HOS repair (J5485) and the Orbit history cleanup (J2537) are separate, and both wait on Ben's OK for a force-push window.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-12T09:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-12T09:46Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Set the role identity in every checkout and global config, add commit and push guards, switch API merges to local merges, prove with one commit",
+      "due": "2026-12-12T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Stops the MacBook Pro putting Ben's personal email address on the public code history",
+      "urgent": 6
     }
   ],
   "focus": [

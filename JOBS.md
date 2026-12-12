@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537, J5503.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537, J5503, J5567, J5568.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -105,6 +105,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5548 | mini | open (after J5547) | – | – | 028 upload · studio · OWB 028: correct night-sky Short description parent title after J5547 | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1896 |
 | J5561 | mini | open | – | – | studio · Field Order History channel totals read 2026-12-12 |  |
 | J5562 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
+| J5567 | mini | open | – | – | assembly · Git identity on the Mac mini: studio role identity for every commit and merge, a guard, and no GitHub merge API |  |
+| J5568 | macbook | open | – | – | assembly · Git identity on the MacBook Pro, both slots: studio role identity for every commit and merge, a guard, and no GitHub merge API |  |
 
 Recently finished:
 
