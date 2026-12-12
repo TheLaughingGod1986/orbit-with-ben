@@ -520413,13 +520413,13 @@
       "stage": "topic",
       "after": "J5600",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-12T17:00Z",
-      "eta": "2026-12-12T19:00Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T16:47Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j5601-package-review codex/j5601-package-review",
       "history": [
         {
           "at": "2026-12-12T16:47Z",
@@ -520445,6 +520445,11 @@
           "at": "2026-12-12T17:06Z",
           "by": "codex",
           "what": "step 3 of 3 done: Completed local commit 708abae; privacy and record checks pass. Public push rejected by automatic approval review. J5603 queued; package FIX and all production gates preserved."
+        },
+        {
+          "at": "2026-12-12T17:06Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/j5601-package-review codex/j5601-package-review"
         }
       ],
       "remaining_action": "Publish the completed decision through the privacy-reviewed Claude Code route",
@@ -520464,7 +520469,12 @@
       },
       "taskKeys": [
         "WW2:020"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j5601-package-review codex/j5601-package-review",
+        "check_at": "2026-12-12T23:06:17+00:00"
+      }
     },
     {
       "id": "J5602",
