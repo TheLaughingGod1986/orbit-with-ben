@@ -522272,13 +522272,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-12T22:03Z",
-      "eta": "2026-12-13T00:03Z",
+      "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-12T18:21Z",
-      "result": "",
+      "result": "SKIPPED under final J5652 ruling (PR1932 fea7791a7b). Publication fully satisfied: prior ruling PR1923 c821c4b613 and FIX ruling PR1931 800a285180 merged and checked on main. PR1917 closed unmerged, branch/drafts/Gemini findings preserved. No v04, archive search, panel, VO, generation or production. No slot reserved or moved; no spend or live changes. Administrative closure follows J5656 ruling 7660716019.",
       "history": [
         {
           "at": "2026-12-12T18:21Z",
@@ -522369,6 +522369,11 @@
           "at": "2026-12-12T22:03Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T22:03Z",
+          "by": "codex",
+          "what": "done: SKIPPED under final J5652 ruling (PR1932 fea7791a7b). Publication fully satisfied: prior ruling PR1923 c821c4b613 and FIX ruling PR1931 800a285180 merged and checked on main. PR1917 closed unmerged, branch/drafts/Gemini findings preserved. No v04, archive search, panel, VO, generation or production. No slot reserved or moved; no spend or live changes. Administrative closure follows J5656 ruling 7660716019."
         }
       ],
       "remaining_action": "Finish publishing the earlier ruling, then close the skipped Venus flyby draft",
@@ -522390,7 +522395,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "800a285180e0763291efc564df1d6b95b65977d6"
     },
     {
       "id": "J5617",
