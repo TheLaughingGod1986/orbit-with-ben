@@ -518540,16 +518540,28 @@
           "at": "2026-12-12T11:54Z",
           "by": "codex",
           "what": "reopened: Chief ruling: KEEP publication-only. PR475 head f47241db1a merged into main at 37b690dbcf9dc2746bed2bca8c327796b11d119c; GitHub MERGED verified, full diff privacy clean and timing audit reproduced, check green. Accept advisory FIX deliverable; J5508 remains held until this ruling is recorded, then complete delivery so J5509 can consolidate both checks. No production approval."
+        },
+        {
+          "at": "2026-12-12T11:55Z",
+          "by": "codex",
+          "what": "rerouted to codex: Elected Chief taking administrative closure of already merged PR475; publication by Claude Code is complete."
         }
       ],
       "remaining_action": "Pushing codex/J5508-reader-v04 and opening the PR",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "publish_key": "ww2@f47241db1a",
       "mini_only": true,
       "taskKeys": [
         "WW2:020"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "open",
+        "by": ""
+      }
     }
   ],
   "focus": [
