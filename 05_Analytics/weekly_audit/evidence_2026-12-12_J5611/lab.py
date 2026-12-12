@@ -1,6 +1,6 @@
 import json,subprocess,hashlib
 C=json.load(open('curves6_2026-12-12.json'))
-S=json.load(open('/Users/benjaminoats/YouTube/orbit-with-ben/05_Analytics/owb/studio_ctr.json'))
+S=json.load(open('<OWB>/05_Analytics/owb/studio_ctr.json'))
 SV=S['videos']
 cuts={l.split('\t')[0]:l.rstrip('\n').split('\t') for l in open('cuts.tsv')}
 def g(x,p,w): return 'PASS' if x>=p else ('WATCH' if x>=w else 'MISS')

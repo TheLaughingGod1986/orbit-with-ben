@@ -1,5 +1,5 @@
 #!/bin/zsh
-cd ~/_desk/J5611/comp
+cd <scratch>/J5611/comp
 for h in astrumspace HistoryoftheUniverse SEA kurzgesagt melodysheep; do
   yt-dlp --ignore-errors --skip-download --playlist-end 25 \
     --break-match-filters "upload_date>=20261112" \
