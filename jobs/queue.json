@@ -522577,9 +522577,14 @@
           "at": "2026-12-12T18:59Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T19:00Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Correct the remaining audit statements and remove ineligible test candidates",
+      "remaining_action": "Correcting audit PR #1913 per Chief ruling",
       "due": "2026-12-13T18:00:00Z",
       "kind": "review",
       "plain": "Finish the Orbit audit corrections and check which future Shorts could test the opening",
@@ -522593,11 +522598,16 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-12T18:59Z",
+        "of": 5,
+        "at": "2026-12-12T19:00Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "LEARNINGS row fix",
+          "Appendix A maxima",
+          "Appendix E eligibility",
+          "protocol + summary trim",
+          "push + validate"
+        ]
       }
     }
   ],
