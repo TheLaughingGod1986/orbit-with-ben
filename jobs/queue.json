@@ -515907,9 +515907,14 @@
           "at": "2026-12-12T00:19Z",
           "by": "claudecode",
           "what": "step 0 of 4 done: Read Chief ACCEPT; PR #1897 merged as b6578a4"
+        },
+        {
+          "at": "2026-12-12T00:22Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: Deployed c5dac5ed (version a0a7fca850865681, was 16fcd93f) on both hosts; production token created board-link-try label (201) and was refused on duplicate (second guess took slot 2), both probe labels deleted; routes 200 + noindex; unlinked dry run and real tap 401 'Not linked in the Home Screen app', #219 unchanged; refused tap in function log with hashed IP"
         }
       ],
-      "remaining_action": "Probe the board token, then deploy the merged linking fix",
+      "remaining_action": "Mint one fresh pair link into Ben's private iCloud file, then fix the PR description and README wording",
       "due": "2026-12-12T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixes the board so Ben's phone stays linked when he opens it from the Home Screen, and sends him a fresh link",
@@ -515923,17 +515928,18 @@
       "for": "claudecode",
       "model": "mini-claude-opus-5-5",
       "progress": {
-        "step": 0,
-        "of": 4,
-        "at": "2026-12-12T00:19Z",
+        "step": 3,
+        "of": 5,
+        "at": "2026-12-12T00:22Z",
         "by": "claudecode",
         "plan": [
-          "Probe production token",
           "Deploy to Cloudflare Pages",
+          "Probe production token",
           "Check production",
-          "Deliver private pair link"
+          "Deliver private pair link",
+          "Fix PR text and README wording"
         ],
-        "note": "Read Chief ACCEPT; PR #1897 merged as b6578a4"
+        "note": "Deployed c5dac5ed (version a0a7fca850865681, was 16fcd93f) on both hosts; production token created board-link-try label "
       }
     },
     {
