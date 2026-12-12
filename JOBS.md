@@ -105,13 +105,13 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5577 | mini | blocked | codex | – | 019 edit · for codex · review · WW2 P-38: independently verify caption remux and obtain final edit ruling | J5576 |
 | J5586 | mini | claimed | gemini | 2026-12-12T16:51Z | 020 script · script · WW2 020 Bletchley: script v05 with the bounded fixes from both v04 checks (claims A1-A5 and B1-B3, reader and picture items) |  |
 | J5587 | mini | blocked | macbook-2 | – | for gemini · review · `gemini-argon` · Identity guard rollout check on the Mac mini: every clone on the new guard, the role identity, and one proof commit per slot |  |
-| J5588 | macbook | claimed | macbook-2 | 2026-12-12T17:08Z | review · Identity guard rollout check on the MacBook Pro, both slots: every clone on the new guard, the role identity, and one proof commit per slot |  |
 | J5591 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5587 via Claude Code after privacy review (bf536c78d9) |  |
 
 Recently finished:
 
 - J5590 done: Verify condition for J5503 (done)
 - J5589 done: Verify condition for J3739 (done)
+- J5588 done: Identity guard rollout check on the MacBook Pro, both slots: every clone on the new guard, the role identity, and one proof commit per slot (PR #1904 (head 73ffb02ecc06): MacBook Pro both-slot identity guard rollout check PASS. Pulled PR #1902 scripts into both worker slots (unstuck Slot 1 orbit-with-ben from shallow-fetch timeout loop); upgraded 14 stale hooks and installed 1 missed checkout so 15/15 publishing checkouts/worktrees pass git_identity.py check with merged guard hash 4fd1495899ee4e0b and executable chaining pre-push hooks (2 prior J5312 hooks preserved). GitHub API readback verified role author+committer on both slot proof commits (Slot 1 b0857fb10137, Slot 2 934adc287ac3). Note for Chief: 510 orphaned tmp_pack_* files (~100 GB) from the prior Slot 1 fetch loop remain in worker/orbit-with-ben/.git/objects/pack/ for separate cleanup.)
 - J5585 done: Verify condition for J5443 (done)
 - J5584 done: Verify condition for J5485 (NOT MET: J5485 recheck recorded (last_recheck J5584, next 2026-12-12T20:00Z). No Chief ruling on J5485/J5486/J5305 since 11 Dec FIX REQUIRED; OWB #1884/#1885/#1887 merged 09:45Z unreviewed (sweep) - Chief to confirm or revert; HOS main still 47e7a3ee, receipts stale.)
 - J5583 done: Verify condition for J5305 (done)
@@ -119,4 +119,3 @@ Recently finished:
 - J5581 done: Verify condition for J3823 (done)
 - J5580 done: Publish J5508 via Claude Code after privacy review (f47241db1a) (Chief KEEP publication only: PR475 f47241db1a merged with role identity as 37b690dbcf9dc2746bed2bca8c327796b11d119c; GitHub MERGED verified. Four-file diff privacy clean; timing audit reproduces exactly; check green. J5508 review accepted as completed advisory FIX, to be closed after this ruling; existing J5509 after J5508 consolidates J5507 and J5508 for concrete revision/lock decision. No film PASS or script/package lock; all production gates preserved.)
 - J5579 done: Verify condition for J5508 (done)
-- J5578 done: Verify condition for J5577 (Published Codex J5577 review e41f698 as WW2 PR #474 (branch already pushed; privacy-checked; not merged). J5577 hold re-recorded (input, recheck J5578, check 18:00Z): UNMET = elected Chief merge of PR #474, then Chief releases J5577 so J5443 resumes internal watch delivery.)
