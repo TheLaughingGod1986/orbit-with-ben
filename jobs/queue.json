@@ -517310,9 +517310,14 @@
           "at": "2026-12-12T11:15Z",
           "by": "codex",
           "what": "remaining action: Chief KEEP 70a7f24f77 accepts J5569 repairs; wait for J5570 reconciliation, final approval and merge. Existing hold and 18:00 UTC verification retained."
+        },
+        {
+          "at": "2026-12-12T11:39Z",
+          "by": "codex",
+          "what": "remaining action: Wait for J5570 CI and fixture repairs, fresh Chief merge approval and verified rollout; review 298b7751d8. Keep existing hold and retry."
         }
       ],
-      "remaining_action": "Chief KEEP 70a7f24f77 accepts J5569 repairs; wait for J5570 reconciliation, final approval and merge. Existing hold and 18:00 UTC verification retained.",
+      "remaining_action": "Wait for J5570 CI and fixture repairs, fresh Chief merge approval and verified rollout; review 298b7751d8. Keep existing hold and retry.",
       "due": "2026-12-12T18:00:00Z",
       "kind": "assembly",
       "plain": "Stops the Mac mini putting Ben's personal email address on the public code history",
@@ -517391,9 +517396,14 @@
           "at": "2026-12-12T11:08Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-12T11:39Z",
+          "by": "codex",
+          "what": "remaining action: Wait for J5570 repairs, green-head Chief acceptance and both-slot deployment proof; review 298b7751d8. Preserve 12 Dec 18:00 UTC verification."
         }
       ],
-      "remaining_action": "Complete J5570 guard reconciliation and verified rollout after J5569 repairs",
+      "remaining_action": "Wait for J5570 repairs, green-head Chief acceptance and both-slot deployment proof; review 298b7751d8. Preserve 12 Dec 18:00 UTC verification.",
       "due": "2026-12-12T18:00:00Z",
       "kind": "assembly",
       "plain": "Stops the MacBook Pro putting Ben's personal email address on the public code history",
@@ -517649,9 +517659,14 @@
           "at": "2026-12-12T11:39Z",
           "by": "codex",
           "what": "reopened: Chief FIX REQUIRED, review 298b7751d8 on codex/j5570-chief-review. PR1902 a4663cbf93: Rules CI 48968797451 fails channel ratchet; replace hard-coded PROTECTED map through registry/thread config without weakening protection or ceiling. Restore GIT_CONFIG_GLOBAL and GIT_CONFIG_SYSTEM in SafeMergeTest using scoped cleanup; independent probe proves both leak. Add regressions, run combined order and full partitioned CI, amend PR1902 normally and return exact green head for fresh Chief review. No merge/rollout approval; keep J5567/J5568 held. Preserve four-step plan, deadline and both-slot rollout requirements."
+        },
+        {
+          "at": "2026-12-12T11:39Z",
+          "by": "codex",
+          "what": "remaining action: Fix channel-registry lookup and test environment cleanup; return a green PR head for Chief review before both-slot rollout."
         }
       ],
-      "remaining_action": "Obtain Chief acceptance of PR 1902 before refreshing both slots and verifying GitHub identities",
+      "remaining_action": "Fix channel-registry lookup and test environment cleanup; return a green PR head for Chief review before both-slot rollout.",
       "due": "2026-12-12T18:00:00Z",
       "kind": "assembly",
       "plain": "Finishes the MacBook safeguards that keep personal email out of public code history"
