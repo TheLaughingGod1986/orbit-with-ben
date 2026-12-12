@@ -110,7 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5667 | gemini | open (after J5661) | – | – | 011 picture · facts · HOS 011: Resolve scene references for bounded repairs | J5661 |
 | J5668 | mini | open (after J5667) | – | – | 011 picture · for claudecode · assembly · HOS 011: Correct the 38 scoped scene windows with cleared media | J5661 |
 | J5669 | mini | open (after J5678) | – | – | 011 picture · for codex · qa · HOS 011: Independently accept corrected windows and combined cues | J4643 |
-| J5674 | gemini | open (after J5672) | – | – | 011 sources · facts · HOS 011: Check the revised anesthesia opening claims | J5663 |
+| J5674 | gemini | claimed | gemini | 2026-12-13T01:36Z | 011 sources · facts · HOS 011: Check the revised anesthesia opening claims | J5663 |
 | J5675 | any | open (after J5674) | – | – | 011 script · chief · HOS 011: Lock the repaired anesthesia opening and bounded VO scope | J5663 |
 | J5676 | mini | open (after J5675) | – | – | 011 vo · vo · HOS 011: Record only the locked replacement anesthesia opening | J5663 |
 | J5677 | mini | open (after J5676) | – | – | 011 vo · review · HOS 011: Accept the replacement anesthesia opening VO | J5663 |
