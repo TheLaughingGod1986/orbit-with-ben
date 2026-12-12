@@ -516141,19 +516141,32 @@
           "at": "2026-12-12T18:23Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T18:24Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Read the current listing, correct its first line and verify the saved description",
+      "remaining_action": "Claim 028 upload and verify live Studio CDP 9223 + Data API preconditions for lsOCcIYCud0 and F-jImX5h7ws",
       "kind": "studio",
       "plain": "Correct the linked film name in the Gliese night-sky Short description",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-12T18:23Z",
+        "of": 5,
+        "at": "2026-12-12T18:24Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Claim 028 and verify preconditions",
+          "Apply Studio line-1 edit",
+          "Verify reload and Data API readback",
+          "Commit sanitized records and open PR",
+          "Report on thread and park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "OWB:028"
+      ]
     },
     {
       "id": "J5549",
