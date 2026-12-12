@@ -519071,9 +519071,14 @@
           "at": "2026-12-12T14:51Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T14:52Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Write v05 fixing each listed finding, map every fix, open a PR, then queue a non-writer changed-line check",
+      "remaining_action": "Reading v04 script, claims check, reader/picture check, and sources",
       "due": "2026-12-16T18:00:00Z",
       "kind": "script",
       "plain": "Makes the corrections the two checkers found in the Bletchley Park script, so every spoken fact matches its source",
@@ -519087,12 +519092,20 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-12T14:51Z",
+        "of": 5,
+        "at": "2026-12-12T14:52Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read v04 checks and sources",
+          "Verify quotes and thumbnail crops",
+          "Write v05 script, narration, and change map",
+          "Verify parity, counts, and rules",
+          "Open ww2 PR and queue non-writer check"
+        ]
+      },
+      "taskKeys": [
+        "WW2:020"
+      ]
     },
     {
       "id": "J5587",
