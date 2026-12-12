@@ -517062,9 +517062,14 @@
           "at": "2026-12-12T09:07Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Listened directly via read_file to all 7 HOS:137 v01 takes + 10 focused flag clips. All 5 long-part vo_check FAILs are Whisper/normalizer false positives (no missing words/stumbles; flagged British /ɔːkə/ for Åke in P01 and /t+d/ elision in 'looked down' in P03 for Chief). Shorts S01 (22.56s) and S02 (21.92s) have clean words but exceed 16–19s even at 1.06x."
+        },
+        {
+          "at": "2026-12-12T09:08Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Opened clean HOS PR #1030 (commit eb95baf2, check_all.sh ALL CHECKS PASS) with full audio review & bounded retake plan; updating J3739 wait state (--recheck J5566)."
         }
       ],
-      "remaining_action": "Commit audio review & bounded retake plan in clean HOS PR, update J3739 wait state (--recheck J5566), post reports, and close J5566",
+      "remaining_action": "Update J3739 wait state, post reports to HOS desk & OWB thread, and finish J5566",
       "kind": "review",
       "recheck_of": "J3739",
       "mini_only": true,
@@ -517074,9 +517079,9 @@
       "due": "2026-12-07T18:00:00+00:00",
       "due_kind": "condition-verification",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-12T09:07Z",
+        "at": "2026-12-12T09:08Z",
         "by": "gemini",
         "plan": [
           "Check rules, J3739 history & audio capability",
@@ -517084,7 +517089,7 @@
           "Update J3739 wait/reopen state & commit any evidence",
           "Post report and finish J5566"
         ],
-        "note": "Listened directly via read_file to all 7 HOS:137 v01 takes + 10 focused flag clips. All 5 long-part vo_check FAILs are W"
+        "note": "Opened clean HOS PR #1030 (commit eb95baf2, check_all.sh ALL CHECKS PASS) with full audio review & bounded retake plan; "
       },
       "taskKeys": [
         "HOS:137"
