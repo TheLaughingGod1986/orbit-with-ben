@@ -104,10 +104,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5536 | mini | open | – | – | 010 upload · studio · FOH 010 Hobart's Funnies (vmGsNriZV4g): Studio finish once processing is done: Altered content check, end screen and Next card |  |
 | J5548 | mini | open (after J5547) | – | – | 028 upload · studio · OWB 028: correct night-sky Short description parent title after J5547 | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1896 |
 | J5551 | mini | open | – | – | assembly · Board: let Ben link the Home Screen app (one-time code), clearer 'not linked' message, then mint a fresh pair link |  |
-| J5554 | mini | claimed | claudecode | 2026-12-12T00:51Z | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
 
 Recently finished:
 
+- J5554 done: Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) (done)
 - J5553 done: Verify condition for J5485 (done)
 - J5552 done: Verify condition for J5305 (done)
 - J5550 done: Voice: lock Ben's picks for new long films (Orbit A storyteller; HOS D and FOH D natural, with one FOH storyteller test); Shorts and pickups keep today's pace (Implemented and merged OWB #1898 and HOS #1028: Orbit A, HOS/FOH D, FOH one-shot storyteller test, calm-film exclusions, legacy protection, tagged Scribe/chapter checks and sent/applied receipts. Focused tests and both PR CI green; no ElevenLabs spend.)
@@ -117,4 +117,3 @@ Recently finished:
 - J5545 done: Verify condition for J5543 (done)
 - J5544 done: FOH 014: independent acceptance of Dambusters v11 caption corrections (Chief ACCEPT v11 caption patch on independent Gemini REVIEW_J5543_v11.md and retained J5541 evidence. NAS SHA e5e3d5d12911fc04182ad15562916fb9eca2465b1b01822d34bb878828fdfc73 rechecked; only captions 42/87 change; 139 timings/sources/credits retained; 137 picture segments and audio packet-identical; decode clean; polish zero fails; quantitative gates pass. ww2 PR470 merged e2293c8 and PR471 merged fd6eb0e after green checks and authority verification. Accept J5535/J5543 patch work. Next: existing J5504.3 v11 Ben watch due 17 Dec 18:00Z, fallback 2 Jan; preserve v09/v10/v11 order. Fresh board 11 Dec 23:55Z has only withdrawn v08 tick, not inherited. UAT hash rests on builder receipt; no motion/listening claim or upload/schedule authorization.)
 - J5543 done: FOH 014: clarify conventional bomb-load captions in Dambusters v11 (Chief J5544 ACCEPT recorded; independent Gemini review merged in ww2 PR471, producer PR470 merged. Exact accepted v11 SHA e5e3d5d12911fc04182ad15562916fb9eca2465b1b01822d34bb878828fdfc73; caption FIX resolved. Hold condition met; patch work complete. Existing J5504.3 v11 watch requires fresh Ben OK by 17 Dec 18:00Z; fallback 2 Jan. Withdrawn v08 tick excluded, no upload/schedule permission.)
-- J5542 done: Verify condition for J3532 (J3532 condition NOT MET at 2026-12-11T20:40Z: J5305 evidence PR HOS #1026 merged 08:10Z (e6eb2811) but J5305 still blocked after Chief FIX REQUIRED 08:28Z (recheck 22:30Z); J5486 blocked for Chief; OWB #1884/#1885/#1887 OPEN; no Chief acceptance of J5305. Kept J3532 blocked: wait --type input --recheck J5542 --check-at 2026-12-11T23:00:00Z. GBP 0, no media/YouTube/schedule change.)
