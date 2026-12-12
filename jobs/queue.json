@@ -526074,6 +526074,11 @@
           "at": "2026-12-12T23:06Z",
           "by": "relay",
           "what": "condition verification queued: J5679"
+        },
+        {
+          "at": "2026-12-12T23:08Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-13T02:00:00Z"
         }
       ],
       "remaining_action": "Publish the committed decision through Claude Code, then check the handoff",
@@ -526095,10 +526100,12 @@
         "HOS:011"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j5663-opening-decision codex/j5663-opening-decision",
-        "check_at": "2026-12-13T00:06:11+00:00",
-        "recheck_task": "J5679"
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j5663-opening-decision codex/j5663-opening-decision. NOT MET at 2026-12-12T23:08Z (J5679, claudecode): commit 36642deb1089 exists only in the scratch worktree; HOS git ls-remote shows no codex/j5663-opening-decision branch, gh pr list --head shows no PR, no origin branch contains 36642deb. Paired publish job J5680 (privacy review + push + PR) is open, unclaimed. MET once J5680 has pushed 36642deb and opened the HOS PR (headRefOid = that sha); then the elected Chief merges and reopens/closes J5663.",
+        "check_at": "2026-12-13T02:00:00Z",
+        "last_recheck": "J5679",
+        "checked_at": "2026-12-12T23:08:03+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
