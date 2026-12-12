@@ -524166,22 +524166,28 @@
           "at": "2026-12-12T20:45Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-12T20:47Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Reloaded HOS Studio (CDP 9460, UCXp7HkBIl1LgaznXuZHJyRg) on YqCWYlv_LCY: T051 finished 10 Dec 2026 18:47Z with NOT_ENOUGH_DATA (em-dash watch-time shares on both arms; Arm 1 visible to all viewers); report screenshot captured and post-reload preservation verified"
         }
       ],
-      "remaining_action": "Reload HOS Studio on CDP 9460, verify channel UCXp7HkBIl1LgaznXuZHJyRg and video YqCWYlv_LCY, and inspect T051 read-only",
+      "remaining_action": "Save screenshot to _desk/J5642, record T051 result in THUMB_LEDGER.json via thumb_ledger.py in a clean worktree, and verify ledger tests",
       "kind": "studio",
       "plain": "Reading the lightning film thumbnail test result",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-12T20:45Z",
+        "at": "2026-12-12T20:47Z",
         "by": "gemini",
         "plan": [
           "Reload HOS Studio and inspect T051 read-only",
           "Record status, shares and screenshot via ledger helper",
           "Commit ledger/evidence from clean worktree",
           "Report on HOS desk and close J5642"
-        ]
+        ],
+        "note": "Reloaded HOS Studio (CDP 9460, UCXp7HkBIl1LgaznXuZHJyRg) on YqCWYlv_LCY: T051 finished 10 Dec 2026 18:47Z with NOT_ENOUG"
       },
       "taskKeys": [
         "HOS:008"
