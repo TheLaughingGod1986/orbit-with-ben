@@ -108,7 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5651 | macbook | blocked | macbook | – | assembly · MacBook: remove ~100 GB of broken temporary fetch files from the slot 1 Orbit clone (found by J5588) |  |
 | J5661 | any | blocked | codex | – | 011 picture · chief · HOS 011: Scope generated-scene repairs from J4643 | J4643 |
 | J5663 | any | blocked | codex | – | 011 script · chief · HOS 011: Resolve opening milestones from J4643 | J4643 |
-| J5665 | mini | open (after J5640) | – | – | review · J5624: reconcile three remaining audit evidence mismatches |  |
+| J5665 | mini | claimed | codex | 2026-12-13T01:14Z | review · J5624: reconcile three remaining audit evidence mismatches |  |
 | J5666 | any | open (after J5665) | – | – | chief · J5624: final acceptance after evidence reconciliation |  |
 | J5667 | gemini | open (after J5661) | – | – | 011 picture · facts · HOS 011: Resolve scene references for bounded repairs | J5661 |
 | J5668 | mini | open (after J5667) | – | – | 011 picture · for claudecode · assembly · HOS 011: Correct the 38 scoped scene windows with cleared media | J5661 |
