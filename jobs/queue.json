@@ -517312,16 +517312,21 @@
           "at": "2026-12-12T10:03Z",
           "by": "claudecode",
           "what": "step 4 of 7 done: code: range check of all new commits vs exact base in local_merge+sweep; fail-closed push scanner + canonical shell hook; GitHub merge readback in records_merge; built-commit checks in ai_spend/settle/heartbeat"
+        },
+        {
+          "at": "2026-12-12T10:10Z",
+          "by": "claudecode",
+          "what": "step 6 of 7 done: pushed ad59755c to PR #1900: items 1-6 done; 23+47+130+19 focused tests OK, sync_rules --check OK; fail-closed hook installed in all 20 studio clones (7 had none, j5491-records protected)"
         }
       ],
-      "remaining_action": "Writing tests; then rules sync and receipt",
+      "remaining_action": "Waiting for PR #1900 checks on ad59755c, then hand back to Chief",
       "due": "2026-12-12T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixes gaps in the checks that keep personal details out of public code history",
       "progress": {
-        "step": 4,
+        "step": 6,
         "of": 7,
-        "at": "2026-12-12T10:03Z",
+        "at": "2026-12-12T10:10Z",
         "by": "claudecode",
         "plan": [
           "Read PR diff",
@@ -517332,7 +517337,7 @@
           "Rules sync + RECEIPT",
           "Run checks, push, hand back"
         ],
-        "note": "code: range check of all new commits vs exact base in local_merge+sweep; fail-closed push scanner + canonical shell hook"
+        "note": "pushed ad59755c to PR #1900: items 1-6 done; 23+47+130+19 focused tests OK, sync_rules --check OK; fail-closed hook inst"
       }
     },
     {
