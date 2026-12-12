@@ -520079,23 +520079,28 @@
           "at": "2026-12-12T16:15Z",
           "by": "codex",
           "what": "step 2 of 3 done: Installer regressions pass: Cursor dispatcher bytes and symlink preserved, stdin and argv unchanged, real unsafe push blocked, ordinary hook exit retained, repeat install stable, malformed routes unchanged."
+        },
+        {
+          "at": "2026-12-12T16:16Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: Repair committed as ed03320c96; PR 1907 opened against main. Identity/installer 37 checks and privacy checks 8+5 passed. Live deployments unchanged."
         }
       ],
-      "remaining_action": "Preparing the tested installer repair for Chief review",
+      "remaining_action": "Awaiting Chief review of the installer repair before deployment",
       "due": "2026-12-13T12:00:00Z",
       "kind": "assembly",
       "plain": "Fixes the identity guard installer so it keeps existing editor hooks working",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-12T16:15Z",
+        "at": "2026-12-12T16:16Z",
         "by": "codex",
         "plan": [
           "Inspect hook routing",
           "Repair and test installer",
           "Open review handoff"
         ],
-        "note": "Installer regressions pass: Cursor dispatcher bytes and symlink preserved, stdin and argv unchanged, real unsafe push bl"
+        "note": "Repair committed as ed03320c96; PR 1907 opened against main. Identity/installer 37 checks and privacy checks 8+5 passed."
       }
     }
   ],
