@@ -520074,23 +520074,28 @@
           "at": "2026-12-12T16:12Z",
           "by": "codex",
           "what": "step 1 of 3 done: Confirmed Cursor uses its invocation basename and a separate original-hooks-path file; the dispatcher must remain intact. Scratch offload is already running."
+        },
+        {
+          "at": "2026-12-12T16:15Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Installer regressions pass: Cursor dispatcher bytes and symlink preserved, stdin and argv unchanged, real unsafe push blocked, ordinary hook exit retained, repeat install stable, malformed routes unchanged."
         }
       ],
-      "remaining_action": "Repairing the installer and testing preserved hook routing",
+      "remaining_action": "Preparing the tested installer repair for Chief review",
       "due": "2026-12-13T12:00:00Z",
       "kind": "assembly",
       "plain": "Fixes the identity guard installer so it keeps existing editor hooks working",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-12T16:12Z",
+        "at": "2026-12-12T16:15Z",
         "by": "codex",
         "plan": [
           "Inspect hook routing",
           "Repair and test installer",
           "Open review handoff"
         ],
-        "note": "Confirmed Cursor uses its invocation basename and a separate original-hooks-path file; the dispatcher must remain intact"
+        "note": "Installer regressions pass: Cursor dispatcher bytes and symlink preserved, stdin and argv unchanged, real unsafe push bl"
       }
     }
   ],
