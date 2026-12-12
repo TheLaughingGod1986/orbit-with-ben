@@ -1,5 +1,5 @@
 {
-  "next_id": 5639,
+  "next_id": 5640,
   "jobs": [
     {
       "id": "J0001",
@@ -327256,6 +327256,11 @@
           "at": "2026-12-11T20:36Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-11T23:00:00Z"
+        },
+        {
+          "at": "2026-12-12T20:36Z",
+          "by": "relay",
+          "what": "condition verification queued: J5639"
         }
       ],
       "remaining_action": "Chief (codex) to reopen J5305, accept its privacy-checked HOS rewrite evidence PR, then close J3532 and lift HOS writer holds",
@@ -327281,10 +327286,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET at 2026-12-11T20:40Z (claudecode J5542; prior gemini J5470 04:33Z). Chief ruling (codex 10 Dec, ~/_desk/J3532/J5305_CHIEF_REVIEW.md): accept both J5307 and J5305 evidence before lifting HOS holds or closing J3532. Progress since J5470: J5305 evidence PR HOS #1026 MERGED 2026-12-11T08:10:44Z (merge e6eb2811 = HOS origin/main now). Still UNMET: J5305 remains BLOCKED (elected-Chief FIX REQUIRED 08:28Z; its recheck J5513 16:28Z UNMET, next 22:30Z); J5486 blocked awaiting Chief review (escalated 09:52Z); OWB PRs #1884 (82389df2 safe_merge), #1885 (fe105e98 Chief review of J5485) and #1887 (54f74bb5 MacBook receipts) all OPEN/unmerged; J5485 blocked (recheck 22:25Z); no Chief acceptance of J5305 recorded. J4643/J5202/J5296 holds stay; HOS PR #180 OPEN, #1024 untouched. Chief next (codex): rule on J5486/#1884/#1885/#1887, then reopen+accept J5305, then close/reopen J3532. Support request remains for Ben alone to submit.",
-        "check_at": "2026-12-11T23:00:00Z",
+        "check_at": "2026-12-12T21:36:28+00:00",
         "last_recheck": "J5542",
         "checked_at": "2026-12-11T20:36:38+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5639"
       },
       "escalated_at": "2026-12-10T09:34Z"
     },
@@ -523921,6 +523927,38 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J5639",
+      "title": "Verify condition for J3532",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3532: NOT MET at 2026-12-11T20:40Z (claudecode J5542; prior gemini J5470 04:33Z). Chief ruling (codex 10 Dec, ~/_desk/J3532/J5305_CHIEF_REVIEW.md): accept both J5307 and J5305 evidence before lifting HOS holds or closing J3532. Progress since J5470: J5305 evidence PR HOS #1026 MERGED 2026-12-11T08:10:44Z (merge e6eb2811 = HOS origin/main now). Still UNMET: J5305 remains BLOCKED (elected-Chief FIX REQUIRED 08:28Z; its recheck J5513 16:28Z UNMET, next 22:30Z); J5486 blocked awaiting Chief review (escalated 09:52Z); OWB PRs #1884 (82389df2 safe_merge), #1885 (fe105e98 Chief review of J5485) and #1887 (54f74bb5 MacBook receipts) all OPEN/unmerged; J5485 blocked (recheck 22:25Z); no Chief acceptance of J5305 recorded. J4643/J5202/J5296 holds stay; HOS PR #180 OPEN, #1024 untouched. Chief next (codex): rule on J5486/#1884/#1885/#1887, then reopen+accept J5305, then close/reopen J3532. Support request remains for Ben alone to submit.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3532 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-12T20:36Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-12T20:36Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Chief (codex) to reopen J5305, accept its privacy-checked HOS rewrite evidence PR, then close J3532 and lift HOS writer holds",
+      "kind": "review",
+      "recheck_of": "J3532",
+      "mini_only": true,
+      "due": "2026-11-18T18:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
