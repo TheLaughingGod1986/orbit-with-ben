@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5526 | mini | blocked | – | – | 064 upload · studio · OWB 064 Every Planet: post and pin its comment once it is Public (Wed 16 Dec 18:00Z) |  |
 | J5536 | mini | open | – | – | 010 upload · studio · FOH 010 Hobart's Funnies (vmGsNriZV4g): Studio finish once processing is done: Altered content check, end screen and Next card |  |
 | J5548 | mini | open (after J5547) | – | – | 028 upload · studio · OWB 028: correct night-sky Short description parent title after J5547 | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1896 |
-| J5551 | mini | open | – | – | for claudecode · assembly · `mini-claude-opus-5-5` · Board: let Ben link the Home Screen app (one-time code), clearer 'not linked' message, then mint a fresh pair link |  |
+| J5551 | mini | claimed | claudecode | 2026-12-12T02:19Z | for claudecode · assembly · `mini-claude-opus-5-5` · Board: let Ben link the Home Screen app (one-time code), clearer 'not linked' message, then mint a fresh pair link |  |
 
 Recently finished:
 
