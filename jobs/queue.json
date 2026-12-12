@@ -517379,10 +517379,10 @@
       "stage": "",
       "after": "",
       "eta_min": 45,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-12T18:59Z",
+      "eta": "2026-12-12T19:44Z",
       "created_by": "refill",
       "created_at": "2026-12-12T07:00Z",
       "result": "",
@@ -517431,12 +517431,25 @@
           "at": "2026-12-12T17:32Z",
           "by": "codex",
           "what": "reopened: J5606 Chief ruling recorded; PR 1910 verified MERGED into main at 58e58048e0, so publication hold is satisfied. Resume only original step 3: run board_publish.py from current main and verify tracker serves the 12 Dec read (OWB 17:11:58Z, HOS 17:12:08Z), then close with counts 23+10 longs and 149 Shorts, CTR >=4% 5/23 and 6/10. Steps 1 and 2 already verified; no repeat Studio scrape or YouTube edits."
+        },
+        {
+          "at": "2026-12-12T18:59Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Refresh the board from merged tracker data and verify it is serving the new figures; the Studio read and analytics merge are complete.",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
-      "urgent": 0
+      "urgent": 0,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-12T18:59Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J5563",
