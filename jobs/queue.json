@@ -523345,19 +523345,29 @@
           "at": "2026-12-12T19:57Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T19:59Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Packet in ~/_desk/J5632/in: Chief ruling 7658550861, v02 at f8c4988, receipts, rules. agy gemini-4-neon-high started 19:58Z, log ~/_desk/logs/J5632-agy.log"
         }
       ],
-      "remaining_action": "Independently check the corrected words and source receipts",
+      "remaining_action": "Gemini (agy, tmux J5632-agy) is reproducing Horizons queries and checking every v02 claim",
       "due": "2026-12-15T12:00:00Z",
       "kind": "facts",
       "plain": "Checking the Venus flyby dates and science against official sources",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-12T19:57Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-12T19:59Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Build Gemini input packet",
+          "Gemini agy live facts run",
+          "Check Gemini output complete",
+          "Commit findings to PR #1917 + report"
+        ],
+        "note": "Packet in ~/_desk/J5632/in: Chief ruling 7658550861, v02 at f8c4988, receipts, rules. agy gemini-4-neon-high started 19:"
       }
     },
     {
