@@ -356516,6 +356516,11 @@
           "at": "2026-12-12T13:05Z",
           "by": "relay",
           "what": "condition verification queued: J5581"
+        },
+        {
+          "at": "2026-12-12T13:06Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-12T19:10:00Z"
         }
       ],
       "remaining_action": "Record WW2 008's narration in Ben's voice after the 30 Nov ElevenLabs reset",
@@ -356525,12 +356530,11 @@
       "not_before": "2026-12-03T18:00Z",
       "hold": {
         "type": "input",
-        "condition": "FOH 6/6 rule: 008 Mincemeat still 4/6 under 'the man who never was' (11,666 a month, competition 46). Lane re-read 7 Dec 12:02Z (YouTube Data API search, both phrases, medium+long, 30 Nov-7 Dec): English longs from 1k+ channels = technosaze 117k (30 Nov), ValorLedgerWWII 1.1k (2 Dec), WildEraClips 3.0k (4 Dec), Explained Hub 102k (5 Dec, TjdUIv8nbbQ) = 0.57/day, but Explained Hub's 102k long sets bigChannelUntil 12 Dec, so busy scores 0 for the 10 Dec slot. Re-check after 12 Dec 13:00Z; no narration before 6/6. The 10 Dec air slot is now a Chief call (move or swap).",
-        "check_at": "2026-12-12T14:05:07+00:00",
-        "last_recheck": "J5060",
-        "checked_at": "2026-12-07T12:03:12+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5581"
+        "condition": "MET pending Chief (J5581, 12 Dec 13:06Z): busy rule now clears 008 for any launch after 12 Dec. Lane re-read 12 Dec 13:06Z (YouTube Data API search, not vidIQ; 'the man who never was' + 'operation mincemeat', medium+long, 5-12 Dec; raw ~/_desk/J5581/lane_raw.json): no new 100k+ on-topic long since Explained Hub 102k (5 Dec, bigChannelUntil 12 Dec). English on-topic longs from 1k+ channels: Sort Of History 2.7k (7 Dec), The Eighth Compile 3.4k (8 Dec), CipherXYZ 2.1k, Info Cafe 32.1k, The unanswered archive 65.8k (all 11 Dec), plus Explained Hub (5 Dec) = 6 in 7 days, about 0.86/day (busy 2 points; was 0). With search 11,693 and competition 46 that is 6/6; audience 'unknown' (topMarkets none) does not fail; no 'gap' recorded. Chief to: add the 12 Dec laneChecks row to 05_Analytics/scorecard/scores.json (busyRealPerDay 0.86, bigChannel false), pick 008's new air slot (10 Dec has passed), then python3 scripts/jobs.py reopen J3823 --agent <chief>. VO job still checks the live ElevenLabs balance and NARRATION_v02 hash before spending.",
+        "check_at": "2026-12-12T19:10:00Z",
+        "last_recheck": "J5581",
+        "checked_at": "2026-12-12T13:06:59+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
