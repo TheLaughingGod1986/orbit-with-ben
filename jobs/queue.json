@@ -519739,13 +519739,13 @@
       "stage": "script",
       "after": "J5592",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-12T15:49Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-12T15:47Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j5593-ww2 codex/j5593-bletchley-ruling",
+      "result": "",
       "history": [
         {
           "at": "2026-12-12T15:47Z",
@@ -519791,34 +519791,19 @@
           "at": "2026-12-12T15:56Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-12T22:00:00Z"
+        },
+        {
+          "at": "2026-12-12T16:22Z",
+          "by": "codex",
+          "what": "reopened: Current verification: GitHub confirms ww2 PR #479 MERGED to main at 5146addba09a91f5917e88971a1092d8d165faef after J5598 Chief whole-diff review. Publication condition met; reopening only to close completed FIX ruling and release its queued bounded correction. All film approval and credit gates retained."
         }
       ],
       "remaining_action": "Awaiting Claude Code publication of the committed Chief ruling",
       "kind": "chief",
       "plain": "Chief decides whether WW2 020 v05 needs a small fix (P10 attribution, source receipts) before lock",
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2026-12-12T15:53Z",
-        "by": "codex",
-        "plan": [
-          "Read the script and independent check",
-          "Decide the bounded corrections",
-          "Record the decision and next work"
-        ],
-        "note": "Ruling complete and privacy checked at 9ab58a7; bounded correction J5594 and non-writer recheck J5595 queued with depend"
-      },
       "taskKeys": [
         "WW2:020"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "MET 12 Dec 16:00Z (J5597): ruling published, branch codex/j5593-bletchley-ruling pushed at 9ab58a7, ww2 PR #479 open, mergeable, CI check SUCCESS. Chief to: merge ww2 PR #479 (head 9ab58a7), then jobs.py done J5593 (follow-ups J5594 v05b fix and J5595 recheck already queued). J5598 is the same merge, parked for Chief.",
-        "check_at": "2026-12-12T22:00:00Z",
-        "last_recheck": "J5597",
-        "checked_at": "2026-12-12T15:56:58+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J5594",
