@@ -1,0 +1,1616 @@
+{
+ "job": "J4029 readout; evidence repaired under J5617 (Acting Chief codex FIX REQUIRED, 12 Dec 2026)",
+ "readOnly": true,
+ "spend_gbp": 0,
+ "columnDefinitions": {
+  "day": "YouTube Analytics reporting date (US Pacific calendar day), YYYY-MM-DD",
+  "insightTrafficSourceType": "traffic source; YT_SEARCH = YouTube search, SHORTS = Shorts feed, YT_OTHER_PAGE = other YouTube page, NO_LINK_OTHER = direct/unknown",
+  "views": "YouTube Analytics views (integer)",
+  "engagedViews": "YouTube Analytics engaged views (integer)",
+  "averageViewPercentage": "average percentage of the video watched (float, %)",
+  "averageViewDuration": "average view duration (integer seconds)",
+  "creatorContentType": "shorts / videoOnDemand",
+  "note": "Rows are the API's own rows, in the API's order. Column order is given by each response's columnHeaders. Dimensionless totals reports return one row. A per-video day with no views returns no row."
+ },
+ "windows": {
+  "rule": "first 7 inclusive Pacific reporting dates from the publication date (LEARNINGS row 43)",
+  "4sYTV_rQcqs": [
+   "2026-11-29",
+   "2026-12-05"
+  ],
+  "9ETHUOUH5-A": [
+   "2026-12-05",
+   "2026-12-11"
+  ],
+  "__UtUYdEUwg": [
+   "2026-11-27",
+   "2026-12-03"
+  ],
+  "f_-BsKZf8X0": [
+   "2026-12-01",
+   "2026-12-07"
+  ],
+  "OhdDVA9kWBk": [
+   "2026-12-04",
+   "2026-12-10"
+  ]
+ },
+ "originalSubmission": {
+  "file": "05_Analytics/hos/J4029_rule41_yta_2026-12-12.json",
+  "sha256": "d01ab99edb7decf182b7e5d26d23a700ba0dc12e7f3a848ad5ad94bc6d115351",
+  "keptUnchanged": true,
+  "retrievedAtUtc": "2026-12-12T18:07:23Z (file write time of ~/_desk/J4029/yta_2026-12-12.json; the script did not stamp each request, so this is the end of the run, not a per-request time)",
+  "endpoint": "GET https://youtubeanalytics.googleapis.com/v2/reports",
+  "requests": {
+   "daily": {
+    "ids": "channel==MINE",
+    "startDate": "2026-11-01",
+    "endDate": "2026-12-12",
+    "metrics": "views,engagedViews",
+    "dimensions": "day",
+    "filters": "video==<id>",
+    "appliesTo": [
+     "4sYTV_rQcqs",
+     "9ETHUOUH5-A",
+     "__UtUYdEUwg",
+     "f_-BsKZf8X0",
+     "OhdDVA9kWBk",
+     "mpK3D6S7WLk",
+     "sMPlMuxK3YU"
+    ],
+    "columns": [
+     "day",
+     "views",
+     "engagedViews"
+    ],
+    "note": "the submitted 'daily' arrays are the response rows with the columnHeaders dropped; columns are as listed here"
+   },
+   "ts": {
+    "ids": "channel==MINE",
+    "startDate": "<first_day>",
+    "endDate": "<d7>",
+    "metrics": "views,engagedViews",
+    "dimensions": "insightTrafficSourceType",
+    "filters": "video==<id>"
+   },
+   "tot7": {
+    "ids": "channel==MINE",
+    "startDate": "<first_day>",
+    "endDate": "<d7>",
+    "metrics": "views,engagedViews,averageViewPercentage,averageViewDuration",
+    "filters": "video==<id>"
+   },
+   "first_day/d7": "first_day = first daily row date; d7 = first_day + 6 days"
+  },
+  "script": "~/_desk/J4029/run.py + ya.py (Mac mini), reproduced in ~/_desk/J5617/read.py"
+ },
+ "freshRead": {
+  "job": "J5617 (repair of J4029 readout)",
+  "readStartedUtc": "2026-12-12T18:51:01Z",
+  "readEndedUtc": "2026-12-12T18:51:04Z",
+  "auth": "OAuth refresh token YT_ANALYTICS_REFRESH_TOKEN_HOS (value not recorded); script ~/_desk/J5617/read.py + ya.py",
+  "requests": [
+   {
+    "label": "daily 4sYTV_rQcqs",
+    "endpoint": "GET https://youtubeanalytics.googleapis.com/v2/reports",
+    "params": {
+     "startDate": "2026-11-01",
+     "endDate": "2026-12-12",
+     "metrics": "views,engagedViews",
+     "dimensions": "day",
+     "filters": "video==4sYTV_rQcqs",
+     "ids": "channel==MINE"
+    },
+    "retrievedAtUtc": "2026-12-12T18:51:01Z",
+    "response": {
+     "kind": "youtubeAnalytics#resultTable",
+     "columnHeaders": [
+      {
+       "name": "day",
+       "columnType": "DIMENSION",
+       "dataType": "STRING"
+      },
+      {
+       "name": "views",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      },
+      {
+       "name": "engagedViews",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      }
+     ],
+     "rows": [
+      [
+       "2026-11-29",
+       76,
+       18
+      ],
+      [
+       "2026-11-30",
+       14,
+       2
+      ],
+      [
+       "2026-12-01",
+       6,
+       1
+      ],
+      [
+       "2026-12-04",
+       3,
+       0
+      ],
+      [
+       "2026-12-05",
+       1,
+       1
+      ],
+      [
+       "2026-12-06",
+       1,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "label": "daily 9ETHUOUH5-A",
+    "endpoint": "GET https://youtubeanalytics.googleapis.com/v2/reports",
+    "params": {
+     "startDate": "2026-11-01",
+     "endDate": "2026-12-12",
+     "metrics": "views,engagedViews",
+     "dimensions": "day",
+     "filters": "video==9ETHUOUH5-A",
+     "ids": "channel==MINE"
+    },
+    "retrievedAtUtc": "2026-12-12T18:51:01Z",
+    "response": {
+     "kind": "youtubeAnalytics#resultTable",
+     "columnHeaders": [
+      {
+       "name": "day",
+       "columnType": "DIMENSION",
+       "dataType": "STRING"
+      },
+      {
+       "name": "views",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      },
+      {
+       "name": "engagedViews",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      }
+     ],
+     "rows": [
+      [
+       "2026-12-05",
+       188,
+       68
+      ],
+      [
+       "2026-12-06",
+       15,
+       5
+      ],
+      [
+       "2026-12-07",
+       4,
+       1
+      ],
+      [
+       "2026-12-08",
+       1,
+       0
+      ],
+      [
+       "2026-12-09",
+       1,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "label": "daily __UtUYdEUwg",
+    "endpoint": "GET https://youtubeanalytics.googleapis.com/v2/reports",
+    "params": {
+     "startDate": "2026-11-01",
+     "endDate": "2026-12-12",
+     "metrics": "views,engagedViews",
+     "dimensions": "day",
+     "filters": "video==__UtUYdEUwg",
+     "ids": "channel==MINE"
+    },
+    "retrievedAtUtc": "2026-12-12T18:51:01Z",
+    "response": {
+     "kind": "youtubeAnalytics#resultTable",
+     "columnHeaders": [
+      {
+       "name": "day",
+       "columnType": "DIMENSION",
+       "dataType": "STRING"
+      },
+      {
+       "name": "views",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      },
+      {
+       "name": "engagedViews",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      }
+     ],
+     "rows": [
+      [
+       "2026-11-27",
+       3,
+       0
+      ],
+      [
+       "2026-11-28",
+       2,
+       0
+      ],
+      [
+       "2026-11-29",
+       1,
+       0
+      ],
+      [
+       "2026-11-30",
+       4,
+       1
+      ],
+      [
+       "2026-12-04",
+       3,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "label": "daily f_-BsKZf8X0",
+    "endpoint": "GET https://youtubeanalytics.googleapis.com/v2/reports",
+    "params": {
+     "startDate": "2026-11-01",
+     "endDate": "2026-12-12",
+     "metrics": "views,engagedViews",
+     "dimensions": "day",
+     "filters": "video==f_-BsKZf8X0",
+     "ids": "channel==MINE"
+    },
+    "retrievedAtUtc": "2026-12-12T18:51:01Z",
+    "response": {
+     "kind": "youtubeAnalytics#resultTable",
+     "columnHeaders": [
+      {
+       "name": "day",
+       "columnType": "DIMENSION",
+       "dataType": "STRING"
+      },
+      {
+       "name": "views",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      },
+      {
+       "name": "engagedViews",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      }
+     ],
+     "rows": [
+      [
+       "2026-12-01",
+       73,
+       6
+      ],
+      [
+       "2026-12-02",
+       4,
+       3
+      ],
+      [
+       "2026-12-03",
+       1,
+       1
+      ],
+      [
+       "2026-12-09",
+       1,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "label": "daily OhdDVA9kWBk",
+    "endpoint": "GET https://youtubeanalytics.googleapis.com/v2/reports",
+    "params": {
+     "startDate": "2026-11-01",
+     "endDate": "2026-12-12",
+     "metrics": "views,engagedViews",
+     "dimensions": "day",
+     "filters": "video==OhdDVA9kWBk",
+     "ids": "channel==MINE"
+    },
+    "retrievedAtUtc": "2026-12-12T18:51:01Z",
+    "response": {
+     "kind": "youtubeAnalytics#resultTable",
+     "columnHeaders": [
+      {
+       "name": "day",
+       "columnType": "DIMENSION",
+       "dataType": "STRING"
+      },
+      {
+       "name": "views",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      },
+      {
+       "name": "engagedViews",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      }
+     ],
+     "rows": []
+    }
+   },
+   {
+    "label": "daily mpK3D6S7WLk",
+    "endpoint": "GET https://youtubeanalytics.googleapis.com/v2/reports",
+    "params": {
+     "startDate": "2026-11-01",
+     "endDate": "2026-12-12",
+     "metrics": "views,engagedViews",
+     "dimensions": "day",
+     "filters": "video==mpK3D6S7WLk",
+     "ids": "channel==MINE"
+    },
+    "retrievedAtUtc": "2026-12-12T18:51:02Z",
+    "response": {
+     "kind": "youtubeAnalytics#resultTable",
+     "columnHeaders": [
+      {
+       "name": "day",
+       "columnType": "DIMENSION",
+       "dataType": "STRING"
+      },
+      {
+       "name": "views",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      },
+      {
+       "name": "engagedViews",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      }
+     ],
+     "rows": []
+    }
+   },
+   {
+    "label": "daily sMPlMuxK3YU",
+    "endpoint": "GET https://youtubeanalytics.googleapis.com/v2/reports",
+    "params": {
+     "startDate": "2026-11-01",
+     "endDate": "2026-12-12",
+     "metrics": "views,engagedViews",
+     "dimensions": "day",
+     "filters": "video==sMPlMuxK3YU",
+     "ids": "channel==MINE"
+    },
+    "retrievedAtUtc": "2026-12-12T18:51:02Z",
+    "response": {
+     "kind": "youtubeAnalytics#resultTable",
+     "columnHeaders": [
+      {
+       "name": "day",
+       "columnType": "DIMENSION",
+       "dataType": "STRING"
+      },
+      {
+       "name": "views",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      },
+      {
+       "name": "engagedViews",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      }
+     ],
+     "rows": []
+    }
+   },
+   {
+    "label": "window traffic 4sYTV_rQcqs",
+    "endpoint": "GET https://youtubeanalytics.googleapis.com/v2/reports",
+    "params": {
+     "startDate": "2026-11-29",
+     "endDate": "2026-12-05",
+     "metrics": "views,engagedViews",
+     "dimensions": "insightTrafficSourceType",
+     "filters": "video==4sYTV_rQcqs",
+     "ids": "channel==MINE"
+    },
+    "retrievedAtUtc": "2026-12-12T18:51:02Z",
+    "response": {
+     "kind": "youtubeAnalytics#resultTable",
+     "columnHeaders": [
+      {
+       "name": "insightTrafficSourceType",
+       "columnType": "DIMENSION",
+       "dataType": "STRING"
+      },
+      {
+       "name": "views",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      },
+      {
+       "name": "engagedViews",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      }
+     ],
+     "rows": [
+      [
+       "NO_LINK_OTHER",
+       0,
+       0
+      ],
+      [
+       "YT_SEARCH",
+       27,
+       7
+      ],
+      [
+       "SHORTS",
+       73,
+       15
+      ]
+     ]
+    }
+   },
+   {
+    "label": "window totals 4sYTV_rQcqs",
+    "endpoint": "GET https://youtubeanalytics.googleapis.com/v2/reports",
+    "params": {
+     "startDate": "2026-11-29",
+     "endDate": "2026-12-05",
+     "metrics": "views,engagedViews,averageViewPercentage,averageViewDuration",
+     "filters": "video==4sYTV_rQcqs",
+     "ids": "channel==MINE"
+    },
+    "retrievedAtUtc": "2026-12-12T18:51:02Z",
+    "response": {
+     "kind": "youtubeAnalytics#resultTable",
+     "columnHeaders": [
+      {
+       "name": "views",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      },
+      {
+       "name": "engagedViews",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      },
+      {
+       "name": "averageViewPercentage",
+       "columnType": "METRIC",
+       "dataType": "FLOAT"
+      },
+      {
+       "name": "averageViewDuration",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      }
+     ],
+     "rows": [
+      [
+       100,
+       22,
+       88.74,
+       20
+      ]
+     ]
+    }
+   },
+   {
+    "label": "window traffic 9ETHUOUH5-A",
+    "endpoint": "GET https://youtubeanalytics.googleapis.com/v2/reports",
+    "params": {
+     "startDate": "2026-12-05",
+     "endDate": "2026-12-11",
+     "metrics": "views,engagedViews",
+     "dimensions": "insightTrafficSourceType",
+     "filters": "video==9ETHUOUH5-A",
+     "ids": "channel==MINE"
+    },
+    "retrievedAtUtc": "2026-12-12T18:51:02Z",
+    "response": {
+     "kind": "youtubeAnalytics#resultTable",
+     "columnHeaders": [
+      {
+       "name": "insightTrafficSourceType",
+       "columnType": "DIMENSION",
+       "dataType": "STRING"
+      },
+      {
+       "name": "views",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      },
+      {
+       "name": "engagedViews",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      }
+     ],
+     "rows": [
+      [
+       "NO_LINK_OTHER",
+       0,
+       0
+      ],
+      [
+       "YT_SEARCH",
+       47,
+       16
+      ],
+      [
+       "YT_OTHER_PAGE",
+       1,
+       1
+      ],
+      [
+       "SHORTS",
+       161,
+       57
+      ]
+     ]
+    }
+   },
+   {
+    "label": "window totals 9ETHUOUH5-A",
+    "endpoint": "GET https://youtubeanalytics.googleapis.com/v2/reports",
+    "params": {
+     "startDate": "2026-12-05",
+     "endDate": "2026-12-11",
+     "metrics": "views,engagedViews,averageViewPercentage,averageViewDuration",
+     "filters": "video==9ETHUOUH5-A",
+     "ids": "channel==MINE"
+    },
+    "retrievedAtUtc": "2026-12-12T18:51:03Z",
+    "response": {
+     "kind": "youtubeAnalytics#resultTable",
+     "columnHeaders": [
+      {
+       "name": "views",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      },
+      {
+       "name": "engagedViews",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      },
+      {
+       "name": "averageViewPercentage",
+       "columnType": "METRIC",
+       "dataType": "FLOAT"
+      },
+      {
+       "name": "averageViewDuration",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      }
+     ],
+     "rows": [
+      [
+       209,
+       74,
+       50.75999999999999,
+       13
+      ]
+     ]
+    }
+   },
+   {
+    "label": "window traffic __UtUYdEUwg",
+    "endpoint": "GET https://youtubeanalytics.googleapis.com/v2/reports",
+    "params": {
+     "startDate": "2026-11-27",
+     "endDate": "2026-12-03",
+     "metrics": "views,engagedViews",
+     "dimensions": "insightTrafficSourceType",
+     "filters": "video==__UtUYdEUwg",
+     "ids": "channel==MINE"
+    },
+    "retrievedAtUtc": "2026-12-12T18:51:03Z",
+    "response": {
+     "kind": "youtubeAnalytics#resultTable",
+     "columnHeaders": [
+      {
+       "name": "insightTrafficSourceType",
+       "columnType": "DIMENSION",
+       "dataType": "STRING"
+      },
+      {
+       "name": "views",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      },
+      {
+       "name": "engagedViews",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      }
+     ],
+     "rows": [
+      [
+       "YT_SEARCH",
+       8,
+       1
+      ],
+      [
+       "SHORTS",
+       2,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "label": "window totals __UtUYdEUwg",
+    "endpoint": "GET https://youtubeanalytics.googleapis.com/v2/reports",
+    "params": {
+     "startDate": "2026-11-27",
+     "endDate": "2026-12-03",
+     "metrics": "views,engagedViews,averageViewPercentage,averageViewDuration",
+     "filters": "video==__UtUYdEUwg",
+     "ids": "channel==MINE"
+    },
+    "retrievedAtUtc": "2026-12-12T18:51:03Z",
+    "response": {
+     "kind": "youtubeAnalytics#resultTable",
+     "columnHeaders": [
+      {
+       "name": "views",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      },
+      {
+       "name": "engagedViews",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      },
+      {
+       "name": "averageViewPercentage",
+       "columnType": "METRIC",
+       "dataType": "FLOAT"
+      },
+      {
+       "name": "averageViewDuration",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      }
+     ],
+     "rows": [
+      [
+       10,
+       1,
+       107.28999999999999,
+       25
+      ]
+     ]
+    }
+   },
+   {
+    "label": "window traffic f_-BsKZf8X0",
+    "endpoint": "GET https://youtubeanalytics.googleapis.com/v2/reports",
+    "params": {
+     "startDate": "2026-12-01",
+     "endDate": "2026-12-07",
+     "metrics": "views,engagedViews",
+     "dimensions": "insightTrafficSourceType",
+     "filters": "video==f_-BsKZf8X0",
+     "ids": "channel==MINE"
+    },
+    "retrievedAtUtc": "2026-12-12T18:51:03Z",
+    "response": {
+     "kind": "youtubeAnalytics#resultTable",
+     "columnHeaders": [
+      {
+       "name": "insightTrafficSourceType",
+       "columnType": "DIMENSION",
+       "dataType": "STRING"
+      },
+      {
+       "name": "views",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      },
+      {
+       "name": "engagedViews",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      }
+     ],
+     "rows": [
+      [
+       "NO_LINK_OTHER",
+       0,
+       0
+      ],
+      [
+       "YT_SEARCH",
+       10,
+       4
+      ],
+      [
+       "SHORTS",
+       68,
+       6
+      ]
+     ]
+    }
+   },
+   {
+    "label": "window totals f_-BsKZf8X0",
+    "endpoint": "GET https://youtubeanalytics.googleapis.com/v2/reports",
+    "params": {
+     "startDate": "2026-12-01",
+     "endDate": "2026-12-07",
+     "metrics": "views,engagedViews,averageViewPercentage,averageViewDuration",
+     "filters": "video==f_-BsKZf8X0",
+     "ids": "channel==MINE"
+    },
+    "retrievedAtUtc": "2026-12-12T18:51:04Z",
+    "response": {
+     "kind": "youtubeAnalytics#resultTable",
+     "columnHeaders": [
+      {
+       "name": "views",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      },
+      {
+       "name": "engagedViews",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      },
+      {
+       "name": "averageViewPercentage",
+       "columnType": "METRIC",
+       "dataType": "FLOAT"
+      },
+      {
+       "name": "averageViewDuration",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      }
+     ],
+     "rows": [
+      [
+       78,
+       10,
+       57.769999999999996,
+       9
+      ]
+     ]
+    }
+   },
+   {
+    "label": "window traffic OhdDVA9kWBk",
+    "endpoint": "GET https://youtubeanalytics.googleapis.com/v2/reports",
+    "params": {
+     "startDate": "2026-12-04",
+     "endDate": "2026-12-10",
+     "metrics": "views,engagedViews",
+     "dimensions": "insightTrafficSourceType",
+     "filters": "video==OhdDVA9kWBk",
+     "ids": "channel==MINE"
+    },
+    "retrievedAtUtc": "2026-12-12T18:51:04Z",
+    "response": {
+     "kind": "youtubeAnalytics#resultTable",
+     "columnHeaders": [
+      {
+       "name": "insightTrafficSourceType",
+       "columnType": "DIMENSION",
+       "dataType": "STRING"
+      },
+      {
+       "name": "views",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      },
+      {
+       "name": "engagedViews",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      }
+     ],
+     "rows": []
+    }
+   },
+   {
+    "label": "window totals OhdDVA9kWBk",
+    "endpoint": "GET https://youtubeanalytics.googleapis.com/v2/reports",
+    "params": {
+     "startDate": "2026-12-04",
+     "endDate": "2026-12-10",
+     "metrics": "views,engagedViews,averageViewPercentage,averageViewDuration",
+     "filters": "video==OhdDVA9kWBk",
+     "ids": "channel==MINE"
+    },
+    "retrievedAtUtc": "2026-12-12T18:51:04Z",
+    "response": {
+     "kind": "youtubeAnalytics#resultTable",
+     "columnHeaders": [
+      {
+       "name": "views",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      },
+      {
+       "name": "engagedViews",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      },
+      {
+       "name": "averageViewPercentage",
+       "columnType": "METRIC",
+       "dataType": "FLOAT"
+      },
+      {
+       "name": "averageViewDuration",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      }
+     ],
+     "rows": [
+      [
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "label": "channel daily (settledness probe)",
+    "endpoint": "GET https://youtubeanalytics.googleapis.com/v2/reports",
+    "params": {
+     "startDate": "2026-12-01",
+     "endDate": "2026-12-12",
+     "metrics": "views,engagedViews",
+     "dimensions": "day",
+     "ids": "channel==MINE"
+    },
+    "retrievedAtUtc": "2026-12-12T18:51:04Z",
+    "response": {
+     "kind": "youtubeAnalytics#resultTable",
+     "columnHeaders": [
+      {
+       "name": "day",
+       "columnType": "DIMENSION",
+       "dataType": "STRING"
+      },
+      {
+       "name": "views",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      },
+      {
+       "name": "engagedViews",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      }
+     ],
+     "rows": [
+      [
+       "2026-12-01",
+       92,
+       15
+      ],
+      [
+       "2026-12-02",
+       20,
+       13
+      ],
+      [
+       "2026-12-03",
+       15,
+       8
+      ],
+      [
+       "2026-12-04",
+       15,
+       6
+      ],
+      [
+       "2026-12-05",
+       225,
+       89
+      ],
+      [
+       "2026-12-06",
+       38,
+       16
+      ],
+      [
+       "2026-12-07",
+       18,
+       9
+      ],
+      [
+       "2026-12-08",
+       50,
+       14
+      ],
+      [
+       "2026-12-09",
+       21,
+       10
+      ]
+     ]
+    }
+   },
+   {
+    "label": "channel daily by creatorContentType (settledness probe)",
+    "endpoint": "GET https://youtubeanalytics.googleapis.com/v2/reports",
+    "params": {
+     "startDate": "2026-12-01",
+     "endDate": "2026-12-12",
+     "metrics": "views",
+     "dimensions": "day,creatorContentType",
+     "ids": "channel==MINE"
+    },
+    "retrievedAtUtc": "2026-12-12T18:51:04Z",
+    "response": {
+     "kind": "youtubeAnalytics#resultTable",
+     "columnHeaders": [
+      {
+       "name": "day",
+       "columnType": "DIMENSION",
+       "dataType": "STRING"
+      },
+      {
+       "name": "creatorContentType",
+       "columnType": "DIMENSION",
+       "dataType": "STRING"
+      },
+      {
+       "name": "views",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      }
+     ],
+     "rows": [
+      [
+       "2026-12-01",
+       "shorts",
+       91
+      ],
+      [
+       "2026-12-01",
+       "videoOnDemand",
+       1
+      ],
+      [
+       "2026-12-02",
+       "shorts",
+       18
+      ],
+      [
+       "2026-12-02",
+       "videoOnDemand",
+       2
+      ],
+      [
+       "2026-12-03",
+       "shorts",
+       15
+      ],
+      [
+       "2026-12-04",
+       "shorts",
+       15
+      ],
+      [
+       "2026-12-05",
+       "shorts",
+       224
+      ],
+      [
+       "2026-12-05",
+       "videoOnDemand",
+       1
+      ],
+      [
+       "2026-12-06",
+       "shorts",
+       33
+      ],
+      [
+       "2026-12-06",
+       "videoOnDemand",
+       5
+      ],
+      [
+       "2026-12-07",
+       "shorts",
+       12
+      ],
+      [
+       "2026-12-07",
+       "videoOnDemand",
+       6
+      ],
+      [
+       "2026-12-08",
+       "shorts",
+       47
+      ],
+      [
+       "2026-12-08",
+       "videoOnDemand",
+       3
+      ],
+      [
+       "2026-12-09",
+       "shorts",
+       18
+      ],
+      [
+       "2026-12-09",
+       "videoOnDemand",
+       3
+      ]
+     ]
+    }
+   },
+   {
+    "label": "Data API status/statistics all 7",
+    "endpoint": "GET https://www.googleapis.com/youtube/v3/videos",
+    "params": {
+     "part": "snippet,status,statistics",
+     "id": "4sYTV_rQcqs,9ETHUOUH5-A,__UtUYdEUwg,f_-BsKZf8X0,OhdDVA9kWBk,mpK3D6S7WLk,sMPlMuxK3YU"
+    },
+    "retrievedAtUtc": "2026-12-12T18:51:04Z",
+    "response": {
+     "kind": "youtube#videoListResponse",
+     "etag": "B0-grcZsddT2Rta2nhAcXB7vFmU",
+     "items": [
+      {
+       "kind": "youtube#video",
+       "etag": "-MraKoKWZ_p-_7bRsR2kaE6idd4",
+       "id": "4sYTV_rQcqs",
+       "snippet": {
+        "publishedAt": "2026-11-29T11:30:20Z",
+        "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+        "title": "How Does a Lightning Rod Work?",
+        "channelTitle": "History of Science",
+        "categoryId": "27",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-GB",
+        "defaultAudioLanguage": "en-GB"
+       },
+       "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+       },
+       "statistics": {
+        "viewCount": "101",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+       }
+      },
+      {
+       "kind": "youtube#video",
+       "etag": "e0jZ6aCNxFJ9YWIeJqFaXrsdyr4",
+       "id": "9ETHUOUH5-A",
+       "snippet": {
+        "publishedAt": "2026-12-05T11:30:15Z",
+        "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+        "title": "How Did Newton Discover Gravity?",
+        "channelTitle": "History of Science",
+        "categoryId": "27",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-GB",
+        "defaultAudioLanguage": "en-GB"
+       },
+       "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+       },
+       "statistics": {
+        "viewCount": "209",
+        "likeCount": "7",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+       }
+      },
+      {
+       "kind": "youtube#video",
+       "etag": "O9qubfFm7mTUVDnlaHCiZSR-pYY",
+       "id": "__UtUYdEUwg",
+       "snippet": {
+        "publishedAt": "2026-11-27T11:30:25Z",
+        "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+        "title": "Why Was Franklin's Kite Experiment So Dangerous?",
+        "channelTitle": "History of Science",
+        "categoryId": "27",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-GB",
+        "defaultAudioLanguage": "en-GB"
+       },
+       "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+       },
+       "statistics": {
+        "viewCount": "13",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+       }
+      },
+      {
+       "kind": "youtube#video",
+       "etag": "0kqOQHS5nKvy7sx33SF5hvGGAMQ",
+       "id": "f_-BsKZf8X0",
+       "snippet": {
+        "publishedAt": "2026-12-01T11:30:39Z",
+        "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+        "title": "Why Did Franklin Never Patent the Lightning Rod?",
+        "channelTitle": "History of Science",
+        "categoryId": "27",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-GB",
+        "defaultAudioLanguage": "en-GB"
+       },
+       "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+       },
+       "statistics": {
+        "viewCount": "79",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+       }
+      },
+      {
+       "kind": "youtube#video",
+       "etag": "Oq_DzJEkGumHwUb91W6XXWQxaYA",
+       "id": "OhdDVA9kWBk",
+       "snippet": {
+        "publishedAt": "2026-12-04T11:30:06Z",
+        "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+        "title": "What Would Happen If the Moon Stopped Moving?",
+        "channelTitle": "History of Science",
+        "categoryId": "27",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-GB",
+        "defaultAudioLanguage": "en-GB"
+       },
+       "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+       },
+       "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+       }
+      },
+      {
+       "kind": "youtube#video",
+       "etag": "RwkklN4AjxluqV3yNdmnTUyAJlg",
+       "id": "mpK3D6S7WLk",
+       "snippet": {
+        "publishedAt": "2026-11-24T19:13:33Z",
+        "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+        "title": "What Killed the Dinosaurs?",
+        "channelTitle": "History of Science",
+        "categoryId": "27",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-GB",
+        "defaultAudioLanguage": "en-GB"
+       },
+       "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+       },
+       "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+       }
+      },
+      {
+       "kind": "youtube#video",
+       "etag": "hGDPWbIZQrqev7a_cj9tqfedU6o",
+       "id": "sMPlMuxK3YU",
+       "snippet": {
+        "publishedAt": "2026-11-24T19:02:06Z",
+        "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+        "title": "Are Birds Really Dinosaurs?",
+        "channelTitle": "History of Science",
+        "categoryId": "27",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-GB",
+        "defaultAudioLanguage": "en-GB"
+       },
+       "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+       },
+       "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+       }
+      }
+     ],
+     "pageInfo": {
+      "totalResults": 7,
+      "resultsPerPage": 7
+     }
+    },
+    "note": "snippet.thumbnails/localized/description/tags removed (signed thumbnail URLs and unreleased copy of private videos); every other field unmodified"
+   }
+  ],
+  "note": "Explicitly dated read-only re-read of every original request plus settledness probes and Data API status. Every YTA value submitted in the original file is reproduced exactly (see comparison)."
+ },
+ "comparison": {
+  "originalVsFresh_rowsIdentical": {
+   "4sYTV_rQcqs": {
+    "daily": true,
+    "ts": true,
+    "tot7": true
+   },
+   "9ETHUOUH5-A": {
+    "daily": true,
+    "ts": true,
+    "tot7": true
+   },
+   "__UtUYdEUwg": {
+    "daily": true,
+    "ts": true,
+    "tot7": true
+   },
+   "f_-BsKZf8X0": {
+    "daily": true,
+    "ts": true,
+    "tot7": true
+   },
+   "OhdDVA9kWBk": {
+    "daily": true
+   },
+   "mpK3D6S7WLk": {
+    "daily": true
+   },
+   "sMPlMuxK3YU": {
+    "daily": true
+   }
+  }
+ },
+ "settledThrough": {
+  "claimed_in_original": "2026-12-09",
+  "evidence": "YouTube Analytics API exposes no data-availability or settled-through field. Probe at 18:51:04Z 12 Dec: channel-wide day rows (all videos, no filter) end at 2026-12-09; 10-12 Dec return no rows, although every day 1-9 Dec has channel views 15-225. Newton's own rows also end 2026-12-09.",
+  "conclusion": "Maturity UNVERIFIED. The absence of channel-wide rows after 9 Dec is consistent with the usual ~2-3 day reporting lag but is not proof that 9 Dec is final, nor that later days are not yet loaded. Conservative assumption: treat a window as mature only when its last date is at least 3 days before the read and the channel-wide probe has rows past it. Lightning Rod's window ends 5 Dec (7 days before the read; channel rows to 9 Dec), so it is reported mature subject to this assumption. Newton's window ends 11 Dec, after the last channel row, so it is immature. No claim of exactly 5 settled days is made."
+ },
+ "dataApiStatus": {
+  "fresh": "see freshRead request 'Data API status/statistics all 7' (18:51:04Z 12 Dec): mpK3D6S7WLk privacyStatus=private, no status.publishAt; sMPlMuxK3YU privacyStatus=private, no status.publishAt. All five other ids public.",
+  "original": {
+   "retrievedAtUtc": "2026-12-12T18:07:30Z (file write time of ~/_desk/J4029/status_2026-12-12.json)",
+   "endpoint": "GET https://www.googleapis.com/youtube/v3/videos",
+   "response": {
+    "kind": "youtube#videoListResponse",
+    "etag": "KiC7QvatfkuqyxyzIXMS5boALBE",
+    "items": [
+     {
+      "kind": "youtube#video",
+      "etag": "SUOlrzW2Z5eoZGOL4vaGDf0ulNY",
+      "id": "mpK3D6S7WLk",
+      "snippet": {
+       "publishedAt": "2026-11-24T19:13:33Z",
+       "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+       "title": "What Killed the Dinosaurs?",
+       "channelTitle": "History of Science",
+       "categoryId": "27",
+       "liveBroadcastContent": "none",
+       "defaultLanguage": "en-GB",
+       "defaultAudioLanguage": "en-GB"
+      },
+      "status": {
+       "uploadStatus": "processed",
+       "privacyStatus": "private",
+       "license": "youtube",
+       "embeddable": true,
+       "publicStatsViewable": true,
+       "madeForKids": false,
+       "selfDeclaredMadeForKids": false
+      }
+     },
+     {
+      "kind": "youtube#video",
+      "etag": "iMYdJmKVPXhsj1lvRqxPtjIpauk",
+      "id": "sMPlMuxK3YU",
+      "snippet": {
+       "publishedAt": "2026-11-24T19:02:06Z",
+       "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+       "title": "Are Birds Really Dinosaurs?",
+       "channelTitle": "History of Science",
+       "categoryId": "27",
+       "liveBroadcastContent": "none",
+       "defaultLanguage": "en-GB",
+       "defaultAudioLanguage": "en-GB"
+      },
+      "status": {
+       "uploadStatus": "processed",
+       "privacyStatus": "private",
+       "license": "youtube",
+       "embeddable": true,
+       "publicStatsViewable": true,
+       "madeForKids": false,
+       "selfDeclaredMadeForKids": false
+      }
+     },
+     {
+      "kind": "youtube#video",
+      "etag": "PF1LT41oKViQKU3eH90ATBKA6Jk",
+      "id": "OhdDVA9kWBk",
+      "snippet": {
+       "publishedAt": "2026-12-04T11:30:06Z",
+       "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+       "title": "What Would Happen If the Moon Stopped Moving?",
+       "channelTitle": "History of Science",
+       "categoryId": "27",
+       "liveBroadcastContent": "none",
+       "defaultLanguage": "en-GB",
+       "defaultAudioLanguage": "en-GB"
+      },
+      "status": {
+       "uploadStatus": "processed",
+       "privacyStatus": "public",
+       "license": "youtube",
+       "embeddable": true,
+       "publicStatsViewable": true,
+       "madeForKids": false,
+       "selfDeclaredMadeForKids": false
+      }
+     },
+     {
+      "kind": "youtube#video",
+      "etag": "Q9zmlOO72qEktMl_LU6_dGmlWIE",
+      "id": "__UtUYdEUwg",
+      "snippet": {
+       "publishedAt": "2026-11-27T11:30:25Z",
+       "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+       "title": "Why Was Franklin's Kite Experiment So Dangerous?",
+       "channelTitle": "History of Science",
+       "categoryId": "27",
+       "liveBroadcastContent": "none",
+       "defaultLanguage": "en-GB",
+       "defaultAudioLanguage": "en-GB"
+      },
+      "status": {
+       "uploadStatus": "processed",
+       "privacyStatus": "public",
+       "license": "youtube",
+       "embeddable": true,
+       "publicStatsViewable": true,
+       "madeForKids": false,
+       "selfDeclaredMadeForKids": false
+      }
+     },
+     {
+      "kind": "youtube#video",
+      "etag": "7rEWf_8aI0upm11LgBxEtkrTByc",
+      "id": "f_-BsKZf8X0",
+      "snippet": {
+       "publishedAt": "2026-12-01T11:30:39Z",
+       "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+       "title": "Why Did Franklin Never Patent the Lightning Rod?",
+       "channelTitle": "History of Science",
+       "categoryId": "27",
+       "liveBroadcastContent": "none",
+       "defaultLanguage": "en-GB",
+       "defaultAudioLanguage": "en-GB"
+      },
+      "status": {
+       "uploadStatus": "processed",
+       "privacyStatus": "public",
+       "license": "youtube",
+       "embeddable": true,
+       "publicStatsViewable": true,
+       "madeForKids": false,
+       "selfDeclaredMadeForKids": false
+      }
+     },
+     {
+      "kind": "youtube#video",
+      "etag": "Zojzc7nJoqjoqSx3EQoaR-6OYhM",
+      "id": "4sYTV_rQcqs",
+      "snippet": {
+       "publishedAt": "2026-11-29T11:30:20Z",
+       "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+       "title": "How Does a Lightning Rod Work?",
+       "channelTitle": "History of Science",
+       "categoryId": "27",
+       "liveBroadcastContent": "none",
+       "defaultLanguage": "en-GB",
+       "defaultAudioLanguage": "en-GB"
+      },
+      "status": {
+       "uploadStatus": "processed",
+       "privacyStatus": "public",
+       "license": "youtube",
+       "embeddable": true,
+       "publicStatsViewable": true,
+       "madeForKids": false,
+       "selfDeclaredMadeForKids": false
+      }
+     },
+     {
+      "kind": "youtube#video",
+      "etag": "qdjTFrVaoOpNEPoTjYHZ7cX8I4Y",
+      "id": "9ETHUOUH5-A",
+      "snippet": {
+       "publishedAt": "2026-12-05T11:30:15Z",
+       "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+       "title": "How Did Newton Discover Gravity?",
+       "channelTitle": "History of Science",
+       "categoryId": "27",
+       "liveBroadcastContent": "none",
+       "defaultLanguage": "en-GB",
+       "defaultAudioLanguage": "en-GB"
+      },
+      "status": {
+       "uploadStatus": "processed",
+       "privacyStatus": "public",
+       "license": "youtube",
+       "embeddable": true,
+       "publicStatsViewable": true,
+       "madeForKids": false,
+       "selfDeclaredMadeForKids": false
+      }
+     }
+    ],
+    "pageInfo": {
+     "totalResults": 7,
+     "resultsPerPage": 7
+    }
+   },
+   "note": "same fields removed as the fresh read; every other field unmodified"
+  },
+  "note": "Private status rests on these Data API reads, not on empty Analytics rows."
+ },
+ "studioObservations": {
+  "lifetime": {
+   "source": "05_Analytics/hos/studio_ctr.json",
+   "commit": "b1602491e85aac8350d12a1dd37bbe7f2099a92f (J5562)",
+   "readAt": "2026-12-12T17:12:08Z",
+   "period": "lifetime",
+   "entries": {
+    "4sYTV_rQcqs": {
+     "views": 101,
+     "stayedToWatch": 28.1,
+     "avgViewSeconds": 20,
+     "avgViewPct": 85.1
+    },
+    "9ETHUOUH5-A": {
+     "views": 209,
+     "stayedToWatch": 37.4,
+     "avgViewSeconds": 13,
+     "avgViewPct": 50.8
+    },
+    "__UtUYdEUwg": {
+     "views": 13,
+     "stayedToWatch": 25.0,
+     "avgViewSeconds": 26,
+     "avgViewPct": 107.3
+    },
+    "f_-BsKZf8X0": {
+     "views": 79,
+     "stayedToWatch": 10.2,
+     "avgViewSeconds": 10,
+     "avgViewPct": 57.8
+    }
+   },
+   "absent": [
+    "OhdDVA9kWBk",
+    "mpK3D6S7WLk",
+    "sMPlMuxK3YU"
+   ]
+  },
+  "moon_OhdDVA9kWBk": {
+   "historical": "0 views, 7 Search impressions at 25 h 45 m after 4 Dec 11:30Z (J4852; 05_Analytics/hos/autopsy/wiyfRnsTfTY_48h.md line 33). Historical 26 h observation, not a 12 Dec lifetime count.",
+   "current": "No current Studio read (not in studio_ctr.json at 17:12:08Z). Data API statistics.viewCount = 0 at 18:51:04Z 12 Dec (public counter, not Studio); YTA window 4-10 Dec totals 0 views."
+  },
+  "windowVsLifetime": "First-7-day YTA totals and lifetime Studio figures are different measures: kite __UtUYdEUwg 10 window vs 13 lifetime; patent f_-BsKZf8X0 78 window vs 79 lifetime; Lightning Rod 100 window vs 101 lifetime; Newton 209 window-to-date vs 209 lifetime. Stayed-to-watch (28.1%, 37.4%, 25.0%, 10.2%) is lifetime Studio only; YTA has no matched-window stayed metric."
+ },
+ "outcome": {
+  "confirmedPasses": 0,
+  "reportedMatureMisses": [
+   "4sYTV_rQcqs"
+  ],
+  "immatureOrUnverified": [
+   "9ETHUOUH5-A"
+  ],
+  "unscheduled": [
+   "mpK3D6S7WLk",
+   "sMPlMuxK3YU"
+  ],
+  "rule41": "undecided",
+  "learning43": "inconclusive",
+  "outsideCohort": [
+   "__UtUYdEUwg",
+   "f_-BsKZf8X0",
+   "OhdDVA9kWBk"
+  ]
+ }
+}
