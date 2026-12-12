@@ -106,10 +106,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5586 | mini | claimed | gemini | 2026-12-12T16:51Z | 020 script · script · WW2 020 Bletchley: script v05 with the bounded fixes from both v04 checks (claims A1-A5 and B1-B3, reader and picture items) |  |
 | J5587 | mini | open | – | – | for gemini · review · `gemini-argon` · Identity guard rollout check on the Mac mini: every clone on the new guard, the role identity, and one proof commit per slot |  |
 | J5588 | macbook | open | – | – | review · Identity guard rollout check on the MacBook Pro, both slots: every clone on the new guard, the role identity, and one proof commit per slot |  |
-| J5589 | mini | claimed | claudecode | 2026-12-12T17:01Z | review · Verify condition for J3739 |  |
 
 Recently finished:
 
+- J5589 done: Verify condition for J3739 (done)
 - J5585 done: Verify condition for J5443 (done)
 - J5584 done: Verify condition for J5485 (NOT MET: J5485 recheck recorded (last_recheck J5584, next 2026-12-12T20:00Z). No Chief ruling on J5485/J5486/J5305 since 11 Dec FIX REQUIRED; OWB #1884/#1885/#1887 merged 09:45Z unreviewed (sweep) - Chief to confirm or revert; HOS main still 47e7a3ee, receipts stale.)
 - J5583 done: Verify condition for J5305 (done)
@@ -119,4 +119,3 @@ Recently finished:
 - J5579 done: Verify condition for J5508 (done)
 - J5578 done: Verify condition for J5577 (Published Codex J5577 review e41f698 as WW2 PR #474 (branch already pushed; privacy-checked; not merged). J5577 hold re-recorded (input, recheck J5578, check 18:00Z): UNMET = elected Chief merge of PR #474, then Chief releases J5577 so J5443 resumes internal watch delivery.)
 - J5576 done: Publish J5457 via Claude Code after privacy review (79929fd813) (Chief Codex accepted the 15-file J5457 FIX review records. WW2 PR473 head 79929fd813 merged to main at f9e7a724d634098f87a92ed6c68ce05f9d9eacf9; owner/base/head and green check verified, role identity scan clean. Publication complete. J5577 after completed J5574 owns independent v01d verification and final edit ruling; J5443 remains held with 18:00Z dependency recheck. No film PASS or watch/upload approval.)
-- J5575 done: Verify condition for J5457 (done)
