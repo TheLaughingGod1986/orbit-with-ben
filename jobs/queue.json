@@ -519873,16 +519873,21 @@
           "at": "2026-12-12T16:35Z",
           "by": "gemini",
           "what": "step 5 of 6 done: Updated SOURCES.md, ARCHIVE_PROVENANCE.md, PACKAGING.md, status.json, and wrote V05B_CHANGES.md with exact SHA-256 hashes"
+        },
+        {
+          "at": "2026-12-12T16:37Z",
+          "by": "gemini",
+          "what": "step 6 of 6 done: Actual writer: gemini. Extended ww2 PR #477 (no force-push) to a5d0e90d2276867210a84c02edafd6de451110c0; all v01-v05 snapshots preserved; ready for non-gemini J5595 recheck"
         }
       ],
-      "remaining_action": "Running mechanical parity, timing, immutability, hash, and repo gate checks on v05b",
+      "remaining_action": "Completed bounded v05b correction, pushed to PR #477, and posted report to studio thread",
       "for": "gemini",
       "kind": "script",
       "plain": "Corrects the remaining attribution and source receipts in the Bletchley Park script",
       "progress": {
-        "step": 5,
+        "step": 6,
         "of": 6,
-        "at": "2026-12-12T16:35Z",
+        "at": "2026-12-12T16:37Z",
         "by": "gemini",
         "plan": [
           "Inspect PR 477/478 & create worktree",
@@ -519892,7 +519897,7 @@
           "Recalculate timing/counts/hashes & verify gates",
           "Push to PR 477 & report to thread"
         ],
-        "note": "Updated SOURCES.md, ARCHIVE_PROVENANCE.md, PACKAGING.md, status.json, and wrote V05B_CHANGES.md with exact SHA-256 hashe"
+        "note": "Actual writer: gemini. Extended ww2 PR #477 (no force-push) to a5d0e90d2276867210a84c02edafd6de451110c0; all v01-v05 sna"
       },
       "taskKeys": [
         "WW2:020"
