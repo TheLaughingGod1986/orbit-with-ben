@@ -1,5 +1,5 @@
 {
-  "next_id": 5581,
+  "next_id": 5582,
   "jobs": [
     {
       "id": "J0001",
@@ -356511,6 +356511,11 @@
           "at": "2026-12-07T12:03Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-12T13:05:00Z"
+        },
+        {
+          "at": "2026-12-12T13:05Z",
+          "by": "relay",
+          "what": "condition verification queued: J5581"
         }
       ],
       "remaining_action": "Record WW2 008's narration in Ben's voice after the 30 Nov ElevenLabs reset",
@@ -356521,10 +356526,11 @@
       "hold": {
         "type": "input",
         "condition": "FOH 6/6 rule: 008 Mincemeat still 4/6 under 'the man who never was' (11,666 a month, competition 46). Lane re-read 7 Dec 12:02Z (YouTube Data API search, both phrases, medium+long, 30 Nov-7 Dec): English longs from 1k+ channels = technosaze 117k (30 Nov), ValorLedgerWWII 1.1k (2 Dec), WildEraClips 3.0k (4 Dec), Explained Hub 102k (5 Dec, TjdUIv8nbbQ) = 0.57/day, but Explained Hub's 102k long sets bigChannelUntil 12 Dec, so busy scores 0 for the 10 Dec slot. Re-check after 12 Dec 13:00Z; no narration before 6/6. The 10 Dec air slot is now a Chief call (move or swap).",
-        "check_at": "2026-12-12T13:05:00Z",
+        "check_at": "2026-12-12T14:05:07+00:00",
         "last_recheck": "J5060",
         "checked_at": "2026-12-07T12:03:12+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5581"
       }
     },
     {
@@ -518600,6 +518606,38 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "done_ref": "37b690dbcf9dc2746bed2bca8c327796b11d119c"
+    },
+    {
+      "id": "J5581",
+      "title": "Verify condition for J3823",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3823: FOH 6/6 rule: 008 Mincemeat still 4/6 under 'the man who never was' (11,666 a month, competition 46). Lane re-read 7 Dec 12:02Z (YouTube Data API search, both phrases, medium+long, 30 Nov-7 Dec): English longs from 1k+ channels = technosaze 117k (30 Nov), ValorLedgerWWII 1.1k (2 Dec), WildEraClips 3.0k (4 Dec), Explained Hub 102k (5 Dec, TjdUIv8nbbQ) = 0.57/day, but Explained Hub's 102k long sets bigChannelUntil 12 Dec, so busy scores 0 for the 10 Dec slot. Re-check after 12 Dec 13:00Z; no narration before 6/6. The 10 Dec air slot is now a Chief call (move or swap).. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3823 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-12T13:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-12T13:05Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Record WW2 008's narration in Ben's voice after the 30 Nov ElevenLabs reset",
+      "kind": "review",
+      "recheck_of": "J3823",
+      "mini_only": true,
+      "due": "2026-12-02T18:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
