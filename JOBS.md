@@ -103,10 +103,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5526 | mini | blocked | – | – | 064 upload · studio · OWB 064 Every Planet: post and pin its comment once it is Public (Wed 16 Dec 18:00Z) |  |
 | J5536 | mini | open | – | – | 010 upload · studio · FOH 010 Hobart's Funnies (vmGsNriZV4g): Studio finish once processing is done: Altered content check, end screen and Next card |  |
 | J5548 | mini | open (after J5547) | – | – | 028 upload · studio · OWB 028: correct night-sky Short description parent title after J5547 | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1896 |
-| J5557 | mini | claimed | gemini | 2026-12-12T03:01Z | review · Verify condition for J2040 |  |
 
 Recently finished:
 
+- J5557 done: Verify condition for J2040 (NOT MET: Mini ~/.codex hashes unchanged (codex-cli 0.160.0, all 8 files unchanged since 4-6 Nov, docs/CODEX_ALLOWLIST.md absent on main), PR #490 still OPEN draft f521bcd3f1 (updated 17 Nov, 0 reviews), no operator confirmation or fresh-session acceptance evidence on OWB #1775 (through 7640703852)/#1353/#954/#219, HOS #694 (through 7639609499)/#180, or ww2-channel. J2040 stays blocked; wait recorded with --recheck J5557, next check 2026-12-14T01:00:00Z.)
 - J5556 done: Verify condition for J5435 (done)
 - J5555 done: Verify condition for J4931 (J4931 condition unmet: J5301 and J5302 open/unclaimed, no PRs; J5301 waits --after J4944, still blocked pending the Chief close. Recheck recorded on J4931, next 2026-12-13T00:30Z.)
 - J5554 done: Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) (done)
@@ -116,4 +116,3 @@ Recently finished:
 - J5550 done: Voice: lock Ben's picks for new long films (Orbit A storyteller; HOS D and FOH D natural, with one FOH storyteller test); Shorts and pickups keep today's pace (Implemented and merged OWB #1898 and HOS #1028: Orbit A, HOS/FOH D, FOH one-shot storyteller test, calm-film exclusions, legacy protection, tagged Scribe/chapter checks and sent/applied receipts. Focused tests and both PR CI green; no ElevenLabs spend.)
 - J5549 done: Verify condition for J5443 (done)
 - J5547 done: Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) (Chief ACCEPT of read-only audit; PR #1896 merged as cb8486e655b00b5aafc220be5288476fa317b5ca. Ruling #7635755486 authorises only lsOCcIYCud0 description line 1 correction to What Happens When a Star Enters Our Solar System? Follow-up J5548 (studio, after J5547) requires fresh live reads, preservation of hand edits, byte-identical tail, Studio/API readback and merged records. Ten description hashes and raw Studio payloads checked. DOI 403 accessibility remains unverified. Existing J5023/J5220/J5522 waits unchanged. No audiovisual PASS or live mutation performed.)
-- J5546 done: Verify condition for J5296 (done)
