@@ -106,11 +106,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5587 | mini | blocked | gemini | – | for gemini · review · `gemini-argon` · Identity guard rollout check on the Mac mini: every clone on the new guard, the role identity, and one proof commit per slot |  |
 | J5601 | any | blocked | codex | – | 020 topic · chief · WW2 020: fresh package evidence and lock decision after actual crops | J5596 |
 | J5603 | mini | open (after J5601) | – | – | 020 topic · for gemini · review · WW2 020: independent audience verdict and crop review | J5601 |
-| J5604 | mini | claimed | claudecode | 2026-12-12T19:14Z | review · Verify condition for J5601 |  |
 | J5605 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5601 via Claude Code after privacy review (708abae31f) |  |
 
 Recently finished:
 
+- J5604 done: Verify condition for J5601 (J5601 publish condition PART MET: codex/j5601-package-review 708abae is ww2 PR #483 (open, mergeable, check SUCCESS, privacy scan clean). Recorded wait --type input --recheck J5604; UNMET: Chief merge of #483, then Chief reopen+done J5601.)
 - J5602 done: Retention autopsy (7d): "Higgins Boat: How 23,000 Plywood Hulls Made D-Day" (FY9D-R2ORPo) (done)
 - J5600 done: WW2 020: build and inspect three lawful Bombe thumbnail crops (Delivered WW2 PR 482 (acf3882): three actual Bombe crops at both sizes, native comparison, NAS-verified hashes and reproducible builder. Conditional recommendation B DAILY RESET. Item-level official creator/accession unresolved; bounded three-candidate check found no compliant higher-resolution wartime substitute. J5601 already depends on this job and owns independent source/package decision; no art approval or script/package lock.)
 - J5599 done: Preserve Cursor dispatcher when installing the studio identity guard (Chief KEEP: PR 1907 exact head ed03320c96 accepted and merged c7918e211c; 50 tests passed. Ruling PR 1908 records evidence and publication. J5587 reopened for Gemini Mini-only independent installer verification and actual relay-slot 0/1 proof supplement to PR 1905, due 13 Dec 12:00 UTC, then Chief review. No rollout PASS, spend or live deployment.)
@@ -120,4 +120,3 @@ Recently finished:
 - J5595 done: WW2 020: narrow non-writer v05b recheck (done)
 - J5594 done: WW2 020: bounded v05b correction under J5593 ruling (done)
 - J5593 done: WW2 020 Bletchley: Chief decision on script v05 after J5592 check (PR #477, #478) (J5598 Chief review verified existing FIX ruling and merged ww2 PR #479 at 5146addba09a91f5917e88971a1092d8d165faef. Publication hold satisfied. J5594 bounded v05b correction is released; J5595 non-writer recheck depends on J5594; J5596 final Chief decision depends on J5595. PRs #477/#478 remain open. Script and packaging remain unlocked; voice-credit and all other gates retained. No VO, spend or live action authorised.)
-- J5592 done: WW2 020 Bletchley: non-writer changed-line check of script v05 (claims and reader together, PR #477) (Non-writer check of v05 written on ww2 PR #478 (01_Script/CLAIMS_CHECK_v05.md). Hashes, v01-v04, 38/38 parity, counts, all J5508 picture fixes, timing (57.18% direct, 0 s first-60s diagrams, 0 pairs, 12.0 s max, 63 s gap @150) and packaging gates hold. Not clean: P10 credits Turing alone (W29: Turing and Welchman); A4 W18 receipt is a paraphrase in quote marks; W8/W18/W20 live 403 (W8/W18 Wayback-verified, W20 unverified); P06-P07 gloss words beyond sources. Chief decision queued as J5593.)
