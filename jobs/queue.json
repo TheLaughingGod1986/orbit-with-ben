@@ -347085,13 +347085,13 @@
       "stage": "vo",
       "after": "J5550",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-12T00:04Z",
-      "eta": "2026-12-12T02:04Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-11-25T19:17Z",
-      "result": "",
+      "result": "Waiting for: HOS PR #1029 preserves seven takes. Six vo_check failures require listening to sentence flags; session tool inspection demonstrated no audio perception. Shorts 22.56s/21.92s need new deliveries within 16–19s. Audio-capable reviewer must resolve flags and plan bounded retakes; no VO PASS.",
       "history": [
         {
           "at": "2026-11-25T19:17Z",
@@ -347147,6 +347147,16 @@
           "at": "2026-12-12T00:08Z",
           "by": "codex",
           "what": "step 3 of 4 done: Seven NAS hashes verified; receipts, Scribe timings and pasted failed checks committed. check_all.sh ALL CHECKS PASS. VO gates remain failed; no listening claimed."
+        },
+        {
+          "at": "2026-12-12T00:08Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: HOS PR #1029 preserves seven takes. Six vo_check failures require listening to sentence flags; session tool inspection demonstrated no audio perception. Shorts 22.56s/21.92s need new deliveries within 16–19s. Audio-capable reviewer must resolve flags and plan bounded retakes; no VO PASS."
+        },
+        {
+          "at": "2026-12-12T00:08Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-12T09:00:00Z"
         }
       ],
       "remaining_action": "Audio review of flagged sentences and new Short deliveries within 16–19 seconds",
@@ -347169,6 +347179,17 @@
       },
       "taskKeys": [
         "HOS:137"
+      ],
+      "hold": {
+        "type": "capability",
+        "condition": "HOS PR #1029 preserves seven takes. Six vo_check failures require listening to sentence flags; session tool inspection demonstrated no audio perception. Shorts 22.56s/21.92s need new deliveries within 16–19s. Audio-capable reviewer must resolve flags and plan bounded retakes; no VO PASS.",
+        "check_at": "2026-12-12T09:00:00Z",
+        "requires": [
+          "audio_input"
+        ]
+      },
+      "required_capabilities": [
+        "audio_input"
       ]
     },
     {
