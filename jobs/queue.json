@@ -227882,13 +227882,13 @@
       "stage": "",
       "after": "J3532",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-12T23:18Z",
-      "eta": "2026-12-13T01:18Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-11-10T19:53Z",
-      "result": "",
+      "result": "Automatic approval review rejected publication of local commit 83f0d2ff5a because the public branch would export reachable history that may contain personal addresses. Explicit publication approval is required before any agent pushes this branch. Completed cleanup at /Volumes/MiniWork/scratch/j2537-closeout-20261212 on codex/j2537-closeout-20261212; tests pass. Do not dispatch an indirect push around the rejection. After publication, the Orbit rewrite still waits on J3012/J3962 and verified HOS follow-up J5650.",
       "history": [
         {
           "at": "2026-11-10T19:53Z",
@@ -228509,6 +228509,11 @@
           "at": "2026-12-12T23:21Z",
           "by": "codex",
           "what": "step 2 of 3 done: Local commit 83f0d2ff5a removes one address occurrence and records HOS acceptance plus remaining Orbit scope. Address checks 8/8 and network privacy 5/5 pass. Public push rejected by automatic approval review; no retry or indirect push."
+        },
+        {
+          "at": "2026-12-12T23:21Z",
+          "by": "codex",
+          "what": "blocked: Automatic approval review rejected publication of local commit 83f0d2ff5a because the public branch would export reachable history that may contain personal addresses. Explicit publication approval is required before any agent pushes this branch. Completed cleanup at /Volumes/MiniWork/scratch/j2537-closeout-20261212 on codex/j2537-closeout-20261212; tests pass. Do not dispatch an indirect push around the rejection. After publication, the Orbit rewrite still waits on J3012/J3962 and verified HOS follow-up J5650."
         }
       ],
       "remaining_action": "Approve publication of the completed cleanup; retain the later Orbit history stage after the studio move",
@@ -228535,6 +228540,11 @@
           "Record Chief decision and report"
         ],
         "note": "Local commit 83f0d2ff5a removes one address occurrence and records HOS acceptance plus remaining Orbit scope. Address ch"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "Automatic approval review rejected publication of local commit 83f0d2ff5a because the public branch would export reachable history that may contain personal addresses. Explicit publication approval is required before any agent pushes this branch. Completed cleanup at /Volumes/MiniWork/scratch/j2537-closeout-20261212 on codex/j2537-closeout-20261212; tests pass. Do not dispatch an indirect push around the rejection. After publication, the Orbit rewrite still waits on J3012/J3962 and verified HOS follow-up J5650.",
+        "check_at": "2026-12-13T05:21:52+00:00"
       }
     },
     {
