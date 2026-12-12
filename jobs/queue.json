@@ -525879,19 +525879,33 @@
           "at": "2026-12-12T22:45Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T22:46Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Correct graphics and combine every text cue into one schedule",
+      "remaining_action": "Auditing existing graphics scripts, J2659 ruling, overlay schedule and NAS media paths",
       "kind": "chart",
       "plain": "Fix anesthesia graphics, labels and archive credits",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-12T22:45Z",
+        "of": 6,
+        "at": "2026-12-12T22:46Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Audit existing graphics, archive scripts, J2659 and media",
+          "Repair chapter cards and timeline graphics",
+          "Repair archive credits (Ether Dome, Snow L0058154) and description",
+          "Reconcile unified overlay/credit schedule",
+          "Render versioned media, manifests, hashes and composite-frame checks",
+          "Commit to branch and report for independent review"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5663",
