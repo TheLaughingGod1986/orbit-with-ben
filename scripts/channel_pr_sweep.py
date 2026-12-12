@@ -144,12 +144,25 @@ def tree_problems(repo: pathlib.Path, channel_check: pathlib.Path | None) -> lis
     return out
 
 
+def canonical_slug(repo):
+    from safe_pr_merge import REMOTE_RE
+    match = REMOTE_RE.fullmatch(git(repo, "config", "--get", "remote.origin.url").strip())
+    if not match:
+        raise RuntimeError("publishing remote is not a canonical GitHub repository")
+    return match.group(1) + "/" + match.group(2)
+
+
 def sweep(repo: pathlib.Path, prs: list[tuple[int, str]], *, allow_rules=False, push=False,
           channel_check: pathlib.Path | None = None, log=print) -> dict:
     if git(repo, "status", "--porcelain").strip():
         raise RuntimeError("the checkout has local changes; sweep from a clean main")
+    import git_identity
+    why = git_identity.refuse_reason(repo)
+    if why:
+        raise RuntimeError(why)
     git(repo, "fetch", "-q", "origin", "main")
     git(repo, "checkout", "-q", "-B", "main", "origin/main")
+    base = git(repo, "rev-parse", "--verify", "origin/main^{commit}").strip()   # the exact main the merges sit on
     merged, skipped = [], []
     for num, branch in prs:
         git(repo, "fetch", "-q", "origin", f"+refs/heads/{branch}:refs/remotes/origin/{branch}")
@@ -181,7 +194,23 @@ def sweep(repo: pathlib.Path, prs: list[tuple[int, str]], *, allow_rules=False, 
         log("PROBLEM: " + p)
     pushed = False
     if push and merged and not problems:
-        git(repo, "push", "-q", "origin", "HEAD:main")
+        # J5569: every commit newly reachable from the candidate (topic-side too), against the exact base.
+        head = git(repo, "rev-parse", "--verify", "HEAD^{commit}").strip()
+        why = git_identity.range_problems(repo, base, head)
+        if why:
+            raise RuntimeError(why)
+        import chief_relay
+        slug = canonical_slug(repo)
+        for num, branch in prs:
+            if num in merged:
+                reviewed = git(repo, "rev-parse", f"origin/{branch}").strip()
+                why = chief_relay.final_merge_problem(slug, num, reviewed)
+                if why:
+                    raise RuntimeError(why)
+        live = git(repo, "ls-remote", "origin", "refs/heads/main").split()
+        if not live or live[0] != base:
+            raise RuntimeError("remote main moved")
+        git(repo, "push", "-q", "origin", f"{head}:refs/heads/main")
         pushed = True
         log(f"pushed main with {len(merged)} PR(s)")
     elif push and problems:

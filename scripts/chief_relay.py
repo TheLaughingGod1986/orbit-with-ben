@@ -881,6 +881,7 @@ RECORDS_AGENT = "claudecode"
 RECORDS_TRIES = 3        # runs that did not merge a PR the gate passed, before it goes back to the elected Chief
 RECORDS_RECHECK_MIN = 10
 RECORDS_CHECKS = 4       # PR gates read from GitHub per pass: a pass never waits minutes on a long list
+RECORDS_RETRY_MIN = 15   # J5569: a pushed merge GitHub has not yet confirmed is retried no sooner than this
 
 
 def repo_slugs() -> dict:
@@ -967,10 +968,14 @@ def records_proof(at: dt.datetime, job: dict, result: str) -> str:
         return problem
     named = {(s.lower(), int(n), sha) for s, n, sha in re.findall(r"([\w.-]+/[\w.-]+)#(\d+) ([0-9a-f]{40})\b", result)}
     actual = set()
+    attempts = merge_attempts()
     for (slug, n), pr in prs.items():
         sha = relay_handoffs.merged_sha(pr)
         if not sha or not merged_on_main(slug, sha):
             return f"{slug}#{n} is not merged on main"
+        attempt = attempts.get(attempt_key(job.get("id"), slug, n))
+        if attempt and (attempt.get("sha") != sha or attempt.get("head") != pr.get("headRefOid")):
+            return f"{slug}#{n}: GitHub's merge does not match the pending local merge attempt (J5569)"
         actual.add((slug.lower(), n, sha))
     return "" if actual and named == actual else "the result does not name exactly the merge commits GitHub records"
 
@@ -1036,6 +1041,10 @@ def records_dispatch(at: dt.datetime, job: dict) -> bool:
     if (not row.get("ok") or row.get("fingerprint") != chief_fingerprint(job) or row.get("tries", 0) >= RECORDS_TRIES
             or chief_handoff_excluded(job)):
         return False
+    for a in merge_attempts().values():                  # J5569: a held merge attempt waits for its retry time
+        retry = workflow.timestamp(a.get("retry_at")) if a.get("job") == job.get("id") else None
+        if retry and at < retry:
+            return False
     return bool(due_chief_reviews([job], RECORDS_AGENT, at))
 
 
@@ -1046,9 +1055,141 @@ def dispatch_delegate(at, job, data, available):
     return stale_dispatch_delegate(at, job, data, available)
 
 
+def final_merge_problem(slug, number, head):
+    """Fresh trust and checks read immediately before publishing a local merge."""
+    pr = _pr_meta(slug, number)
+    if not pr:
+        return "final PR metadata could not be read"
+    if pr.get("headRefOid") != head or pr.get("state") != "OPEN" or pr.get("baseRefName") != "main":
+        return "final PR head, state or base changed"
+    why = relay_handoffs.trust_problem(pr, slug)
+    if why:
+        return why
+    checks = pr.get("statusCheckRollup")
+    if not checks or any(str(c.get("conclusion") or c.get("state") or "").upper() not in relay_handoffs.GREEN
+                         or c.get("status", "COMPLETED") != "COMPLETED" for c in checks):
+        return "final PR checks are not green"
+    return ""
+
+
+def local_merge(slug: str, number: int, head: str, branch: str = "", checkout: pathlib.Path | None = None,
+                run=subprocess.run, before_push=None, not_pushed=None) -> tuple[str, str]:
+    """Merge PR `number` (checked head `head`) into main locally with a --no-ff merge commit under the role identity,
+    then a plain push (no force, no lease). ("<merge sha>", "") or ("", why). Never GitHub's merge API (J5567).
+    J5569: `before_push(base, sha)` runs just before the push (a non-empty return refuses it), so the caller can record
+    the attempt durably first. Failed pushes retain it: an error can follow a successful remote update."""
+    import git_identity, tempfile
+    repo = checkout or (STUDIO if slug == channels.studio_slug() else OTHERS.get(slug))
+    if not repo or not pathlib.Path(repo).is_dir():
+        return "", "no local checkout for " + slug
+    def g(*a, cwd=repo):
+        return run(["git", "-C", str(cwd), *a], capture_output=True, text=True, timeout=180)
+    why = git_identity.refuse_reason(repo)
+    if why:
+        return "", why
+    if g("fetch", "-q", "origin", "refs/heads/main", f"+refs/pull/{number}/head:refs/j5567/pr-{number}").returncode:
+        return "", "fetch failed"
+    if g("rev-parse", f"refs/j5567/pr-{number}").stdout.strip() != head:
+        return "", "the PR head moved after it was checked"
+    base = g("rev-parse", "--verify", "-q", "FETCH_HEAD^{commit}").stdout.strip()
+    if not base:
+        return "", "main could not be read"
+    tmp = pathlib.Path(tempfile.mkdtemp(prefix=f"merge-{number}-"))
+    try:
+        if g("worktree", "add", "-q", "--detach", str(tmp / "w"), base).returncode:
+            return "", "worktree add failed"
+        w = tmp / "w"
+        msg = f"Merge pull request #{number}" + (f" from {branch}" if branch else "")
+        if g("merge", "--no-ff", "-q", "-m", msg, head, cwd=w).returncode:
+            return "", "the merge did not apply cleanly"
+        sha = g("rev-parse", "HEAD", cwd=w).stdout.strip()
+        # J5569: every commit main would newly reach (topic-side ones too), against the exact base fetched above.
+        why = git_identity.range_problems(w, base, sha)
+        if why:
+            return "", why
+        if sha == base:
+            return "", "the merge made no commit (head already on main)"
+        if before_push:
+            why = before_push(base, sha)
+            if why:
+                return "", why
+        why = final_merge_problem(slug, number, head)
+        if why:
+            return "", why
+        live = g("ls-remote", "origin", "refs/heads/main")
+        if live.returncode or live.stdout.split()[:1] != [base]:
+            return "", "remote main moved or could not be read"
+        if g("push", "-q", "origin", f"{sha}:refs/heads/main", cwd=w).returncode:
+            # A different destination tip can be a descendant of our successful push.
+            # Never erase the durable attempt based on a failed acknowledgement. The
+            # records retry must confirm the saved SHA even after concurrent main updates.
+            return "", "push of main not acknowledged; pending attempt retained for readback"
+        return sha, ""
+    finally:
+        g("worktree", "remove", "--force", str(tmp / "w"))
+        g("update-ref", "-d", f"refs/j5567/pr-{number}")
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
+def merge_readback(slug: str, number: int, head: str, sha: str, tries: int = 6, pause: float = 5.0,
+                   meta=None, sleep=None) -> str:
+    """"" once GitHub reports PR `number` MERGED into main with head `head` and merge commit `sha`; else why (J5569).
+    GitHub marks a pushed merge asynchronously, so it is read a few times before giving up."""
+    meta, sleep = meta or _pr_meta, sleep or time.sleep
+    why = "GitHub did not confirm the merge"
+    for i in range(tries):
+        if i:
+            sleep(pause)
+        pr = meta(slug, number)
+        if not isinstance(pr, dict):
+            why = "GitHub could not be read to confirm the merge"
+            continue
+        if pr.get("headRefOid") != head:
+            return "the PR head GitHub reports is not the reviewed head"
+        if pr.get("baseRefName") != "main":
+            return "the PR base GitHub reports is not main"
+        if pr.get("state") != "MERGED":
+            why = "GitHub does not yet report the PR as merged"
+            continue
+        got = relay_handoffs.merged_sha(pr)
+        if got != sha:
+            return "GitHub's merge commit does not match the pushed merge"
+        return ""
+    return why
+
+
+def attempt_key(jid, slug: str, number) -> str:
+    return f"{jid} {str(slug).lower()}#{int(number)}"
+
+
+def merge_attempts() -> dict:
+    """Pending local merges (J5569), keyed by job/repository/PR: the reviewed head, the exact main base and the merge
+    commit pushed for it. Written before the push, so a later run can only close on that same merge."""
+    return (read_json(d("records-merge-attempts.json")) or {}).get("attempts", {})
+
+
+def save_merge_attempt(key: str, row: dict | None) -> None:
+    rows = merge_attempts()
+    if row is None:
+        rows.pop(key, None)
+    else:
+        rows[key] = row
+    write_json(d("records-merge-attempts.json"), {"attempts": rows})
+
+
+def hold_merge_attempt(key: str, row: dict, why: str, at: dt.datetime) -> str:
+    """Keep a pushed-but-unconfirmed merge held with its condition and a concrete retry time; returns the retry time."""
+    retry = iso(at + dt.timedelta(minutes=RECORDS_RETRY_MIN))
+    save_merge_attempt(key, {**row, "condition": why, "checked": iso(at), "retry_at": retry})
+    return retry
+
+
 def records_merge(agent: str, jid: str, at: dt.datetime) -> int:
     """Merge the records-only PR(s) a job is parked on and close that job. Everything is re-read at the point of
-    merging, and the head that was checked is the only one that can merge."""
+    merging, and the head that was checked is the only one that can merge. J5569: the attempt (reviewed head, exact
+    base, pushed merge commit) is saved before the push; every later run validates GitHub against that same attempt,
+    never against whatever merge GitHub happens to report."""
+    at = at or dt.datetime.now(dt.timezone.utc)
     queue = read_json(STUDIO / "jobs" / "queue.json") or {}
     job = next((j for j in queue.get("jobs", []) if j.get("id") == jid), None)
     leader = records_delegate(at, job) if job and agent == RECORDS_AGENT else ""
@@ -1059,16 +1200,56 @@ def records_merge(agent: str, jid: str, at: dt.datetime) -> int:
     if problem:
         print(f"records-merge refused, {jid} stays with the elected Chief: {problem}", file=sys.stderr)
         return 1
-    shas = []
+    retry_cmd = (f"python3 scripts/chief_relay.py records-merge --agent {agent} --job {jid} (it validates GitHub against "
+                 "the saved attempt and closes the job only on that confirmed merge)")
+    shas, keys = [], []
     for (slug, n), pr in prs.items():
-        if pr["state"] == "OPEN":
-            if _out(["gh", "pr", "merge", str(n), "--repo", slug, "--merge", "--match-head-commit", pr["headRefOid"]],
-                    timeout=120) is None:
-                print(f"records-merge: {slug}#{n} did not merge; {jid} left parked", file=sys.stderr)
+        key = attempt_key(jid, slug, n)
+        attempt = merge_attempts().get(key)
+        if attempt:
+            # A merge this job already pushed: confirm exactly it (same reviewed head, base main, same merge SHA).
+            why = merge_readback(slug, n, attempt.get("head", ""), attempt.get("sha", ""))
+            if why:
+                retry = hold_merge_attempt(key, attempt, why, at)
+                print(f"records-merge: {slug}#{n} pending merge {attempt.get('sha', '')[:12]} not confirmed ({why}); "
+                      f"{jid} left parked. Retry after {retry}: {retry_cmd}", file=sys.stderr)
                 return 1
-            checked, pr = pr["headRefOid"], _pr_meta(slug, n) or {}
-            if pr.get("headRefOid") != checked or pr.get("baseRefName") != "main":
-                pr = {}
+            shas.append(f"{slug}#{n} {attempt['sha']}")
+            keys.append(key)
+            continue
+        if pr["state"] == "OPEN":
+            # J5567: never GitHub's merge API or button (it writes the account's personal email into the merge).
+            # The merge commit is built locally under the role identity and pushed as a plain fast-forward of main.
+            checked = pr["headRefOid"]
+            row = {"job": jid, "repo": slug, "pr": n, "head": checked, "at": iso(at)}
+
+            def record(base, sha, row=row, key=key):
+                row.update(base=base, sha=sha, condition="pushed; GitHub readback pending")
+                try:
+                    save_merge_attempt(key, row)
+                except OSError as e:
+                    return f"the merge attempt could not be saved ({e.__class__.__name__}); not pushed"
+                return "" if merge_attempts().get(key, {}).get("sha") == sha else "the merge attempt did not save; not pushed"
+
+            sha, why = local_merge(slug, n, checked, pr.get("headRefName") or "", before_push=record,
+                                   not_pushed=lambda key=key: save_merge_attempt(key, None))
+            if not sha:
+                saved = merge_attempts().get(key)
+                tail = f" Held; retry after {hold_merge_attempt(key, saved, why, at)}: {retry_cmd}" if saved else ""
+                print(f"records-merge: {slug}#{n} did not merge ({why}); {jid} left parked.{tail}", file=sys.stderr)
+                return 1
+            row.setdefault("sha", sha)
+            # J5569: GitHub must read back the same reviewed head on base main as MERGED, at the merge we pushed.
+            why = merge_readback(slug, n, checked, sha)
+            if why:
+                retry = hold_merge_attempt(key, row, why, at)
+                print(f"records-merge: {slug}#{n} pushed as {sha[:12]} but {why}; {jid} left parked. Retry after {retry}: "
+                      f"{retry_cmd}", file=sys.stderr)
+                return 1
+            shas.append(f"{slug}#{n} {sha}")
+            keys.append(key)
+            continue
+        # Merged independently, with no local attempt of ours: records_proof checks it is on main at that merge.
         sha = relay_handoffs.merged_sha(pr)
         if not sha:
             print(f"records-merge: {slug}#{n} merge not confirmed; {jid} left parked", file=sys.stderr)
@@ -1080,6 +1261,8 @@ def records_merge(agent: str, jid: str, at: dt.datetime) -> int:
         print(f"records-merge: merged {', '.join(shas)} but {jid} did not close: "
               + ((done.stderr or done.stdout)[-250:] if done else "jobs.py did not run"), file=sys.stderr)
         return 1
+    for key in keys:
+        save_merge_attempt(key, None)
     print(f"{jid} closed: merged {', '.join(shas)}")
     return 0
 
@@ -1980,12 +2163,19 @@ def push_heartbeat(at: dt.datetime, state: str, agent: str = "", note: str = "")
     body = json.dumps(heartbeat_doc(at, state, agent, note)) + "\n"
     try:
         git = ["git", "-C", str(STUDIO)]
+        import git_identity
+        why = git_identity.refuse_reason(STUDIO)
+        if why:
+            raise OSError(why)
         blob = subprocess.run(git + ["hash-object", "-w", "--stdin"], input=body, capture_output=True, text=True,
                               timeout=30, check=True).stdout.strip()
         tree = subprocess.run(git + ["mktree"], input=f"100644 blob {blob}\theartbeat.json\n", capture_output=True,
                               text=True, timeout=30, check=True).stdout.strip()
         commit = subprocess.run(git + ["commit-tree", tree, "-m", f"mini heartbeat {iso(at)} {state}"],
                                 capture_output=True, text=True, timeout=30, check=True).stdout.strip()
+        why = git_identity.commit_problem(STUDIO, commit)           # J5569: the built commit itself
+        if why:
+            raise OSError(why)
         subprocess.run(git + ["push", "-q", "-f", "origin", f"{commit}:refs/heads/mini-heartbeat"],
                        capture_output=True, timeout=60)
     except (OSError, subprocess.SubprocessError) as e:

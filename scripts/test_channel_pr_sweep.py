@@ -4,6 +4,7 @@ import pathlib
 import subprocess
 import tempfile
 import unittest
+from unittest.mock import patch
 
 import channel_pr_sweep as sw
 
@@ -74,7 +75,8 @@ class Sweep(unittest.TestCase):
             (self.repo / "film" / "SCRIPT.md").write_text("v02 locked\n")
         self.branch("w/a", a)
         self.branch("w/b", b)
-        res = sw.sweep(self.repo, [(1, "w/a"), (2, "w/b")], push=True, log=lambda *_: None)
+        with patch.object(sw, "canonical_slug", return_value="x/y"), patch("chief_relay.final_merge_problem", return_value=""):
+            res = sw.sweep(self.repo, [(1, "w/a"), (2, "w/b")], push=True, log=lambda *_: None)
         self.assertEqual((res["merged"], res["problems"], res["pushed"]), ([1, 2], [], True))
         doc = json.loads(self.status.read_text())
         self.assertEqual([(s["id"], s["state"]) for s in doc["shorts"]], [("S1", "built"), ("S2", "built")])

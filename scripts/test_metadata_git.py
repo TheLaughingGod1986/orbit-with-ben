@@ -1,5 +1,6 @@
 """Local bare-remote regressions: metadata must never publish worker history."""
 import json
+import os
 import pathlib
 import subprocess
 import sys
@@ -17,6 +18,9 @@ class MetadataGit(unittest.TestCase):
         return subprocess.check_output(['git', '-C', str(root), *args], stderr=subprocess.STDOUT, text=True).strip()
 
     def setUp(self):
+        guard = patch.dict(os.environ, {"STUDIO_IDENTITY_GUARD": "1"})
+        guard.start()
+        self.addCleanup(guard.stop)
         self.tmp = tempfile.TemporaryDirectory()
         self.addCleanup(self.tmp.cleanup)
         root = pathlib.Path(self.tmp.name)
@@ -24,7 +28,7 @@ class MetadataGit(unittest.TestCase):
         self.work = root / 'work'
         subprocess.run(['git', 'init', '--bare', '-q', str(self.remote)], check=True)
         subprocess.run(['git', 'init', '-q', '-b', 'main', str(self.work)], check=True)
-        self.git(self.work, 'config', 'user.email', 'test@example.invalid')
+        self.git(self.work, 'config', 'user.email', __import__('git_identity').ROLE)
         self.git(self.work, 'config', 'user.name', 'Test')
         self.films = self.work / '02_Video-Projects'
         self.path = self.films / '001_Test' / 'status.json'
@@ -47,6 +51,18 @@ class MetadataGit(unittest.TestCase):
             p = patch.object(jobs, name, value)
             p.start()
             self.addCleanup(p.stop)
+
+    def test_unapproved_config_is_refused(self):
+        self.git(self.work, 'config', 'user.email', 'fixture@example.invalid')
+        error = self.run_metadata('jobs')
+        self.assertIn('identity', error)
+        self.assertEqual(self.remote_head(), self.base)
+
+    def test_unapproved_built_commit_is_refused(self):
+        with patch('git_identity.range_problems', return_value='built commit refused'):
+            error = self.run_metadata('jobs')
+        self.assertIn('built commit refused', error)
+        self.assertEqual(self.remote_head(), self.base)
 
     def remote_head(self):
         return self.git(self.remote, 'rev-parse', 'main')
@@ -100,7 +116,7 @@ class MetadataGit(unittest.TestCase):
     def advance_remote(self):
         other = self.work.parent / 'other'
         subprocess.run(['git', 'clone', '-q', '-b', 'main', str(self.remote), str(other)], check=True)
-        self.git(other, 'config', 'user.email', 'other@example.invalid')
+        self.git(other, 'config', 'user.email', __import__('git_identity').ROLE)
         self.git(other, 'config', 'user.name', 'Other')
         (other / 'concurrent.txt').write_text('concurrent update\n')
         queue = other / 'jobs' / 'queue.json'
@@ -268,7 +284,7 @@ class SpendRowsFromAPictureRun(unittest.TestCase):
     def other_machine_appends(self, *rows):
         other = self.work.parent / 'other'
         subprocess.run(['git', 'clone', '-q', '-b', 'main', str(self.remote), str(other)], check=True)
-        self.git(other, 'config', 'user.email', 'other@example.invalid')
+        self.git(other, 'config', 'user.email', __import__('git_identity').ROLE)
         self.git(other, 'config', 'user.name', 'Other')
         with (other / self.LEDGER).open('a') as handle:
             handle.write(''.join(rows))
