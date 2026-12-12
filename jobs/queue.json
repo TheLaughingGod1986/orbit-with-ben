@@ -524177,15 +524177,20 @@
           "at": "2026-12-12T20:47Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Reloaded HOS Studio (CDP 9460, UCXp7HkBIl1LgaznXuZHJyRg) on YqCWYlv_LCY: T051 finished 10 Dec 2026 18:47Z with NOT_ENOUGH_DATA (em-dash watch-time shares on both arms; Arm 1 visible to all viewers); report screenshot captured and post-reload preservation verified"
+        },
+        {
+          "at": "2026-12-12T20:49Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Saved 3 non-git screenshots to ~/_desk/J5642/2026-12-12/ with SHA-256 hashes; updated T051 via thumb_ledger.py (draw / NOT_ENOUGH_DATA, wt_a=null, wt_b=null) and wrote 2026-12-12_J5642_readback.json; test_packaging.py 8/8 OK"
         }
       ],
-      "remaining_action": "Save screenshot to _desk/J5642, record T051 result in THUMB_LEDGER.json via thumb_ledger.py in a clean worktree, and verify ledger tests",
+      "remaining_action": "Commit T051 readback and open PR from clean worktree for Chief merge, then post HOS desk report",
       "kind": "studio",
       "plain": "Reading the lightning film thumbnail test result",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-12T20:47Z",
+        "at": "2026-12-12T20:49Z",
         "by": "gemini",
         "plan": [
           "Reload HOS Studio and inspect T051 read-only",
@@ -524193,7 +524198,7 @@
           "Commit ledger/evidence from clean worktree",
           "Report on HOS desk and close J5642"
         ],
-        "note": "Reloaded HOS Studio (CDP 9460, UCXp7HkBIl1LgaznXuZHJyRg) on YqCWYlv_LCY: T051 finished 10 Dec 2026 18:47Z with NOT_ENOUG"
+        "note": "Saved 3 non-git screenshots to ~/_desk/J5642/2026-12-12/ with SHA-256 hashes; updated T051 via thumb_ledger.py (draw / N"
       },
       "taskKeys": [
         "HOS:008"
