@@ -1,5 +1,5 @@
 {
-  "next_id": 5595,
+  "next_id": 5596,
   "jobs": [
     {
       "id": "J0001",
@@ -519781,6 +519781,36 @@
       "for": "gemini",
       "kind": "script",
       "plain": "Corrects the remaining attribution and source receipts in the Bletchley Park script"
+    },
+    {
+      "id": "J5595",
+      "title": "WW2 020: narrow non-writer v05b recheck",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "After the bounded v05b correction ordered by J5593, perform one non-writer changed-line check. Read CHIEF_RULING_J5593.md and exact new PR #477 head. You must not be the v05b writer; if assigned to its writer, release for a non-writer. Check P06/P07/P10, W8/W18/W20 receipts, corrected W28 call-sign attribution and any explicitly listed additional W20-dependent changes. Reopen sources; distinguish exact quotations, paraphrases, live and archived checks. Unsupported W20-dependent spoken claims prevent PASS. Verify v01-v05 immutability, narration parity, counts, hashes and recomputed 135/150 wpm timings against all existing thresholds. No broad rewrite or repeat picture review. Write CLAIMS_CHECK_v05b.md on a separate ww2 PR, then let the dependent Chief job decide. No narration edits, lock, spend or live action.\n",
+      "ref": "J5593 bounded ruling; J5594 correction",
+      "film": "020",
+      "stage": "script",
+      "after": "J5594",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-12T15:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-12T15:52Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Check the corrected Bletchley lines and timing",
+      "for": "claudecode",
+      "kind": "review",
+      "plain": "Independently checks the corrected Bletchley Park lines and their sources"
     }
   ],
   "focus": [
