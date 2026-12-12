@@ -116,11 +116,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5624 | mini | open | – | – | review · Weekly HOS audit: our YouTube numbers + competitors -> next-video improvements |  |
 | J5625 | mini | blocked | claudecode | – | review · J5620 final corrections: evidence consistency and eligible opener cohort | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1913 |
 | J5626 | mini | open | – | – | review · Verify condition for J5202 |  |
-| J5627 | mini | claimed | claudecode | 2026-12-12T21:10Z | review · Verify condition for J4643 |  |
 | J5628 | mini | open | – | – | 031 upload · studio · OWB 031: verify and finish solar-wind Related link after J5623 |  |
 
 Recently finished:
 
+- J5627 done: Verify condition for J4643 (J4643 condition NOT MET: OWB PRs #1884/#1885/#1887 now merged (12 Dec 09:45-09:48Z, sweep, 0 reviews), but J5305, J3532, J5485, J5486 still blocked with no elected-Chief ruling; HOS holds not lifted. Recheck recorded on J4643, next 2026-12-13T02:00Z.)
 - J5619 done: Verify condition for J2708 (Unable to verify live from MacBook at 2026-12-12T18:57Z (OWB PR #1918, commit b7c1fc320e, jobs/reviews/J5619/REVIEW.md): Vercel CLI is not installed on MacBook, local auth.json returned HTTP 403 invalidToken on /v2/teams/team_UPErYpfb3ww71LYTIWUoKvcH and /v9/projects/history-of-science-content-ops*, and no VERCEL_TOKEN exists locally. Public read-only probe: / -> 500, /login -> 200 (unchanged from 12 Nov baseline; cannot infer lifted softBlock from clock or public HTTP alone). Chief ruling #6813294950 and HOS docs/validation/J2704 remain intact; Production remains HELD. Kept J2708 blocked at step 1 of 4 via jobs.py wait J2708 --agent macbook --type input --recheck J5619 --check-at 2026-12-12T20:05:00Z with 'Mini-only token' in the condition so the next recheck routes strictly to the Mac Mini (where valid Vercel CLI auth lives). £0 spend, no sign-ins, no deploys.)
 - J5612 done: Verify condition for J5577 (done)
 - J5609 done: First-day check at 6 h: "Who Proved Lightning Is Electricity?" (WFg4FpyoEkE) ("Who Proved Lightning Is Electricity?" (WFg4FpyoEkE) · History of Science · Short · went live Sat 12 Dec 11:30 London
@@ -146,4 +146,3 @@ Carry forward
 - J5604 done: Verify condition for J5601 (J5601 publish condition PART MET: codex/j5601-package-review 708abae is ww2 PR #483 (open, mergeable, check SUCCESS, privacy scan clean). Recorded wait --type input --recheck J5604; UNMET: Chief merge of #483, then Chief reopen+done J5601.)
 - J5603 done: WW2 020: independent audience verdict and crop review (done)
 - J5602 done: Retention autopsy (7d): "Higgins Boat: How 23,000 Plywood Hulls Made D-Day" (FY9D-R2ORPo) (done)
-- J5601 done: WW2 020: fresh package evidence and lock decision after actual crops (J5605 Chief review accepted completed FIX decision; PR 483 merged at ff64270cd624ceb597c0aa0edca732fcde91f8af, verified on GitHub. No script/package lock or production PASS. Audience criterion, item-level provenance and non-producer crop review remain unresolved. J5603 now eligible, pinned to Gemini for one bounded independent review; if audience still unsupported, NO-GO and backlog. Existing 30 December voice-credit condition and all later real-VO timing checks remain unchanged.)
