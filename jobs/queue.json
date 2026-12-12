@@ -488027,15 +488027,20 @@
           "at": "2026-12-12T17:17Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J5225; checking API detail.json and FOH Studio CDP 9222"
+        },
+        {
+          "at": "2026-12-12T17:18Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Checked detail.json (takenAt 2026-12-12T06:40:36Z, through 2026-12-10, ANALYTICS_LAG_DAYS=2): FY9D-R2ORPo only has 48h window; 7d (2026-12-05..2026-12-11) requires 2026-12-13 06:40Z daily snapshot before field-order-studio-import.ts will accept import."
         }
       ],
-      "remaining_action": "Check channels/ww2/05_Analytics/detail.json readiness for FY9D-R2ORPo 7d window (2026-12-05..2026-12-11)",
+      "remaining_action": "Run read-only CDP 9222 provisional check of FOH Studio 5-11 Dec Pacific Reach and search terms",
       "due": "2026-12-13T12:00:00Z",
       "kind": "studio",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-12T17:17Z",
+        "at": "2026-12-12T17:18Z",
         "by": "gemini",
         "plan": [
           "Check API detail.json readiness",
@@ -488043,7 +488048,7 @@
           "Import 7d read and verify reports",
           "Park typed data wait or open PR and report"
         ],
-        "note": "Claimed J5225; checking API detail.json and FOH Studio CDP 9222"
+        "note": "Checked detail.json (takenAt 2026-12-12T06:40:36Z, through 2026-12-10, ANALYTICS_LAG_DAYS=2): FY9D-R2ORPo only has 48h w"
       },
       "taskKeys": [
         "WW2:015"
