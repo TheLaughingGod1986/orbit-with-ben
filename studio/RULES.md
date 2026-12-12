@@ -226,14 +226,17 @@ Where a lesson below meets one of them, the rule wins.
 **2. Packaging rules.**
 - **Cover text never repeats the title** (§2.3, now backed by HOTU and SEA: their losers' covers repeat the title).
 - **Titles need a big subject plus one hook.** The hook is one of the six shapes, or one of three more: a famous nickname (*The God Particle*), the viewer inside the subject (*You Live in a Supervoid*), or a journey to the edge (*Journey to the Edge of the Solar System*). Catalogue labels (*Planetary Ring Systems*) fail (`THUMBNAIL_AND_TITLE_RULES.md` §1 rule 11).
-- **Descriptions** carry, in order:
-  1. the subject line;
-  2. chapters named as story beats (*Einstein vs Bohr*, not *Quantum Entanglement*), one per chapter card;
-  3. the Sources line;
-  4. the image and agency credits;
-  5. **one honest line on how the film is made**, for example *"Pictures: AI-generated scenes alongside NASA/ESA imagery. Facts: every number is checked against the sources listed below."*
+- **Descriptions (longs, updated 11 Dec 2026; `templates/LONG_DESCRIPTION_TEMPLATE.txt`)** carry, in order:
+  1. a 2–4 sentence scene-first opening (a real scene, person or question from the film's own narration, with the stakes; the title's plain search phrase appears naturally in the first two sentences; no keyword-stuffed opener, no "fact-checked tour", no hype or fear framing);
+  2. **Watch next:** 1–2 links to our own matching public films (same series or playlist; never `/go/` links);
+  3. chapters named as story beats (*Einstein vs Bohr*, not *Quantum Entanglement*), one per chapter card;
+  4. one question for the comments, matching the pinned comment's question where there is one;
+  5. **Sources:** 4–6 sources, one per line, plain (`Author (year), title — what it backs`), from `SOURCES.md` rows with an exact quote;
+  6. **Image credits:** every licence-required attribution (CC BY/BY-SA, ESO terms, etc.) grouped by agency on as few lines as the licences allow (everything else goes to the production provenance file);
+  7. **one honest line on how the film is made**, for example *"Pictures: AI-generated scenes alongside NASA/ESA imagery. Facts: every number is checked against the sources listed above."*
+  8. 1–3 hashtags.
 
-  Never claim "no AI", and never name the AI checkers. Say a person checked the facts only when one actually did. The altered-content disclosure stays on.
+  Never claim "no AI", and never name the AI checkers. Say a person checked the facts only when one actually did. The altered-content disclosure stays on. Shorts keep their current description rule (question line plus a link to the matching long).
 
 **3. Shorts rules.**
 - **The myth-bust opener is an allowed format.** Line 1 states a belief people hold ("You've probably heard the Moon is drifting away"), and **"No"** (or the reversal) lands by about 0:15. It sits inside the 22–27 s lock and the six opening rules (the named thing moving at frame 0, the claim as the first words).

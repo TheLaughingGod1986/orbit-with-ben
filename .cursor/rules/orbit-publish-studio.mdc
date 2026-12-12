@@ -21,6 +21,7 @@ Full rules: `STUDIO_PLAYBOOK.md` §9–§12.
   - never swap a file on a live id; never re-upload a public idea;
   - a recut gets a new id, and the old one goes private (not deleted).
 - **Long:** normal publish, Sunday 18:00 UK, never a Premiere. Test & Compare with 3 thumbs, end screen, auto-synced captions.
+  - **Long description (`templates/LONG_DESCRIPTION_TEMPLATE.txt`, 11 Dec 2026):** 2–4 sentence scene-first opening from the film's own narration (title's plain search phrase naturally in sentences 1–2; no keyword-stuffed first line, no "fact-checked tour", no hype/fear framing) → `Watch next:` (1–2 matching public films; never `/go/`) → story-beat `Chapters` → one comment question (matching the pinned comment) → `Sources:` block (4–6 plain one-per-line entries from `SOURCES.md`, never naming AI checkers) → licence-required `Image credits:` grouped by agency → honest how-it-was-made line → 1–3 hashtags. Shorts keep their question line + matching long link.
 - **Pinned comment:** `07_Content-Ops/scripts/update-pinned-comment.ts --create --video <id> --question "…?"`, then pin it in Studio. Refresh it every Monday with the same script (no `--create`); it only edits the text. `PINNED_COMMENTS.json` holds the ids.
 - **Short:** desktop Studio Related and the description link → the matching long (Keeper score, 26 Oct 2026). J0216 standalone test Shorts stay unlinked until 20 Nov (`STANDALONE_SHORTS_TEST_2026-10/TEST_LOG.md`). No new pin, zero `/go/`.
 - **Title-only fixes:** `07_Content-Ops/scripts/retitle-videos.ts` (dry run first).
