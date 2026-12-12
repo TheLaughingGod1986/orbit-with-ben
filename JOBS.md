@@ -97,7 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5503 | mini | blocked | gemini | – | studio · Board: put a fresh one-time phone link in Ben's iCloud so his review buttons work (iPhone) |  |
 | J5522 | mini | blocked | – | – | studio · OWB calm films: link the sleep film and the Journey film to each other once the sleep film is live |  |
 | J5526 | mini | blocked | – | – | 064 upload · studio · OWB 064 Every Planet: post and pin its comment once it is Public (Wed 16 Dec 18:00Z) |  |
-| J5548 | mini | open (after J5547) | – | – | 028 upload · studio · OWB 028: correct night-sky Short description parent title after J5547 | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1896 |
+| J5548 | mini | claimed | gemini | 2026-12-12T20:23Z | 028 upload · studio · OWB 028: correct night-sky Short description parent title after J5547 | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1896 |
 | J5561 | mini | blocked | gemini | – | studio · Field Order History channel totals read 2026-12-12 |  |
 | J5562 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
 | J5577 | mini | blocked | codex | – | 019 edit · for codex · review · WW2 P-38: independently verify caption remux and obtain final edit ruling | J5576 |

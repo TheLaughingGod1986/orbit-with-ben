@@ -516124,10 +516124,10 @@
       "stage": "upload",
       "after": "J5547",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-12T18:23Z",
+      "eta": "2026-12-12T20:23Z",
       "created_by": "codex",
       "created_at": "2026-12-11T21:38Z",
       "result": "",
@@ -516136,11 +516136,24 @@
           "at": "2026-12-11T21:38Z",
           "by": "codex",
           "what": "added"
+        },
+        {
+          "at": "2026-12-12T18:23Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Read the current listing, correct its first line and verify the saved description",
       "kind": "studio",
-      "plain": "Correct the linked film name in the Gliese night-sky Short description"
+      "plain": "Correct the linked film name in the Gliese night-sky Short description",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-12T18:23Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J5549",
