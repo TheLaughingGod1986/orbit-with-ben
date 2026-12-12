@@ -21,8 +21,18 @@ refusal tests. Installer tests exercise the chained executable hook twice and re
 an arbitrary non-personal outgoing identity before the old hook runs. Merge-builder
 regressions cover a changed base, source and newly failed checks.
 
-Validation results will be appended after the final run. Logs are local under the
-desk, not committed raw.
+Validation on the reconciled code:
+- Guard, installer, metadata, merge builder, handoffs, sweep and spend: 206 tests PASS
+  together (test_git_identity, test_metadata_git, test_safe_pr_merge,
+  test_relay_handoffs, test_channel_pr_sweep, test_ai_spend,
+  test_ai_spend_writer, test_ai_spend_daily).
+- test_chief_relay: 130 PASS in its own process.
+- Email ratchet: 8 PASS; private-network gate: 5 PASS.
+- sync_rules.py --check and git diff --check PASS.
+- A prior single-process combined run reported 23 failures and 4 errors in the
+  relay fixture class; the relay-only rerun passed. This is not claimed as a
+  passing combined run. Required CI still must confirm its partitioned groups.
+Logs are local under the desk, not committed raw.
 
 ## Required dependency and remaining rollout
 

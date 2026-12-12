@@ -60,7 +60,10 @@ def commit_problem(repo, sha):
     r = _git(repo, "log", "-1", "--format=%ae%n%ce", sha)
     if r.returncode:
         return f"git identity check could not read {sha[:12]}"
-    for email, who in zip(r.stdout.split("\n")[:2], ("author", "committer")):
+    emails = r.stdout.splitlines()
+    if len(emails) != 2:
+        return f"git identity check could not read {sha[:12]}"
+    for email, who in zip(emails, ("author", "committer")):
         if not allowed(email.strip()):
             return f"git identity refused: commit {sha[:12]} {who} is not the studio role identity (J5567)"
     return None

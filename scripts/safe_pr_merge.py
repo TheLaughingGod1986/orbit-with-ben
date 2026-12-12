@@ -123,7 +123,7 @@ def main(argv, gh=run_gh, out=sys.stdout):
         raise Stop("STOP: repo-local user.email is not a role identity (set it with git config --local)")
 
     rec = dict(repo=slug, pr=a.pr, pushed=False, offline=offline)
-    fields = "number,url,headRefOid,headRefName,headRepository,headRepositoryOwner,isCrossRepository,title,baseRefName,state,statusCheckRollup"
+    fields = "author,number,url,headRefOid,headRefName,headRepository,headRepositoryOwner,isCrossRepository,title,baseRefName,state,statusCheckRollup"
 
     def view():
         pr = json.loads(gh(["pr", "view", str(a.pr), "-R", slug, "--json", fields]))
@@ -143,6 +143,8 @@ def main(argv, gh=run_gh, out=sys.stdout):
         hrepo = ((pr.get("headRepository") or {}).get("name") or "")
         if pr.get("isCrossRepository") or hown.lower() != owner.lower() or (hrepo and hrepo.lower() != name.lower()):
             raise Stop("STOP: PR head is a fork or foreign owner")
+        if (pr.get("author") or {}).get("login", "").lower() != owner.lower():
+            raise Stop("STOP: PR author is not the repository owner")
         probs = checks_verdict(pr.get("statusCheckRollup") or [], a.expect_check)
         if not a.expect_check and not a.chief_exception:
             probs.append("no --expect-check given")
@@ -195,6 +197,8 @@ def main(argv, gh=run_gh, out=sys.stdout):
     pr2 = view()
     if pr2["headRefOid"] != head or pr2["state"] != "OPEN":
         raise Stop("STOP: PR head or state changed since validation")
+    if (pr2.get("author") or {}).get("login", "").lower() != owner.lower():
+        raise Stop("STOP: PR author changed")
     if pr2.get("baseRefName") != "main":
         raise Stop("STOP: PR base changed")
     if (pr2.get("isCrossRepository") is not False or

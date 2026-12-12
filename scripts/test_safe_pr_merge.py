@@ -67,7 +67,7 @@ class SafeMergeTest(unittest.TestCase):
         return h
 
     def pr(self, **over):
-        d = dict(number=5, url=f"https://github.com/{SLUG}/pull/5", headRefOid=self.head, headRefName="feat",
+        d = dict(author={"login":"acme"}, number=5, url=f"https://github.com/{SLUG}/pull/5", headRefOid=self.head, headRefName="feat",
                  headRepository={"name": "history-of-science"}, headRepositoryOwner={"login": "acme"},
                  isCrossRepository=False, title="t", baseRefName="main", state="OPEN", statusCheckRollup=GREEN)
         d.update(over)
@@ -167,7 +167,7 @@ class SafeMergeTest(unittest.TestCase):
         self.assertStop(["--chief-exception", "J9999 ruling abc123"], gh, "final checks not green")
 
     def test_final_base_source_and_checks_are_revalidated(self):
-        for over in ({"baseRefName": "other"}, {"isCrossRepository": True},
+        for over in ({"author":{"login":"other"}}, {"baseRefName": "other"}, {"isCrossRepository": True},
                      {"headRepositoryOwner": {"login": "other"}},
                      {"statusCheckRollup": [{"name": "tests", "conclusion": "FAILURE"}]}):
             with self.subTest(over=over):
