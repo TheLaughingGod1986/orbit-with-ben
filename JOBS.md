@@ -114,6 +114,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5651 | macbook | blocked | macbook | – | assembly · MacBook: remove ~100 GB of broken temporary fetch files from the slot 1 Orbit clone (found by J5588) |  |
 | J5652 | any | open (after J5649) | – | – | chief · J5616 final independent lock or skip after v03 |  |
 | J5656 | mini | open | – | – | for claudecode · assembly · Publish J5633 via Claude Code after privacy review (4d01ff768f) |  |
+| J5657 | mini | open | – | – | for codex · review · Packaging panel (codex): Solar Orbiter Venus flyby dated Short v03 paper package (title, frame-0 caption, cover text, hook, question, alt, description, tags, parent) at PR #1917 ada0c1d3b5; no art exists, judge text only, no 168 px claim |  |
+| J5658 | mini | open | – | – | for gemini · review · Packaging panel (gemini): Solar Orbiter Venus flyby dated Short v03 paper package (title, frame-0 caption, cover text, hook, question, alt, description, tags, parent) at PR #1917 ada0c1d3b5; no art exists, judge text only, no 168 px claim |  |
+| J5659 | mini | open | – | – | for cursor · review · Packaging panel (cursor): Solar Orbiter Venus flyby dated Short v03 paper package (title, frame-0 caption, cover text, hook, question, alt, description, tags, parent) at PR #1917 ada0c1d3b5; no art exists, judge text only, no 168 px claim |  |
+| J5660 | cloud | open (after J5659) | – | – | review · Packaging panel decision: Solar Orbiter Venus flyby dated Short v03 paper package (title, frame-0 caption, cover text, hook, question, alt, description, tags, parent) at PR #1917 ada0c1d3b5; no art exists, judge text only, no 168 px claim |  |
 
 Recently finished:
 
