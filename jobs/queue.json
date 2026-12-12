@@ -517985,9 +517985,14 @@
           "at": "2026-12-12T11:13Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T11:13Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Privacy-review and publish J5457's commit, then park the PR for merge",
+      "remaining_action": "Checking J5457 and the Codex branch",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "ww2@79929fd813",
@@ -517997,8 +518002,11 @@
         "of": 3,
         "at": "2026-12-12T11:13Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check J5457 and branch",
+          "Privacy review of diff",
+          "Push, open PR, park for Chief"
+        ]
       }
     }
   ],
