@@ -13,7 +13,7 @@
 // The cookie is "v1.<issued unix>.<HMAC-SHA256(HMAC-SHA256(BOARD_KEY, "studio-session-v1"), "v1.<issued>")>":
 // nothing secret in it, and rotating BOARD_KEY in Cloudflare Pages logs every phone out. An anonymous visitor to the public board
 // has neither, and their taps are refused (401) unless BOARD_OPEN_TAPS=1 (see the end of this file; off since 9 Nov 2026).
-import { createHmac, timingSafeEqual } from "node:crypto";
+import { createHmac, randomBytes, timingSafeEqual } from "node:crypto";
 
 export const COOKIE = "studio_ben";
 export const COOKIE_MAX_AGE_S = 400 * 86400;     // the longest any browser keeps a cookie; renewed on each load
@@ -122,4 +122,59 @@ export function tapAuth(req, env = process.env) {
 export function setBenCookie(res, req, how, env = process.env) {
   if (!how || how === "open" || !env.BOARD_KEY) return;
   return renewCookie(res, req, how, env);
+}
+
+// ---- one-time link codes (J5551, 11-12 Dec 2026). On iOS the Home Screen web app keeps its own cookies, apart from
+// Safari, and board.oppti.dev and studio-kanban.pages.dev are separate sites too. So a pair link opened in one jar
+// links that jar only. Opening the pair link also shows a short code (8 characters, 10 minutes, works once); typing it
+// into the board's "Link this phone" box sets the same studio_ben cookie in whichever browser or app sends it.
+// The code is not stored anywhere: it is HMAC(BOARD_KEY, time slot), so the verifier recomputes the last 10 minutes of
+// slots. "Works once" and the wrong-code cap are NOT read-modify-write on the #219 issue body (two requests could both
+// read the same state, Chief review 11 Dec): each is an atomic create-if-absent of a GitHub label (api/checks.js
+// claimOnce, 201 created / 422 already exists), so exactly one request wins a code and at most CODE_TRIES_PER_WINDOW
+// guesses are checked per window, however many arrive at once and on however many Cloudflare instances.
+export const CODE_TTL_S = 600;
+export const CODE_SLOT_S = 2;
+export const CODE_TRIES_PER_WINDOW = 5;
+export const CODE_TRY_WINDOW_S = 600;
+const CODE_ALPHABET = "ABCDEFGHJKMNPQRSTUVWXYZ23456789";   // no 0/O, 1/I/L: easy to read off one screen, type on another
+export function codeForSlot(boardKey, slot) {
+  const d = createHmac("sha256", String(boardKey || "")).update("link-code-v2:" + slot).digest();
+  return Array.from(d.subarray(0, 8), b => CODE_ALPHABET[b % CODE_ALPHABET.length]).join("");
+}
+export function normCode(s) { return String(s || "").toUpperCase().replace(/[^A-Z0-9]/g, ""); }
+export function showCode(code) { return `${code.slice(0, 4)}-${code.slice(4)}`; }
+// The code to show now (never stored or logged).
+export function issueCode(boardKey, nowS = Math.floor(Date.now() / 1000)) { return codeForSlot(boardKey, Math.floor(nowS / CODE_SLOT_S)); }
+// The slot a typed code belongs to if it is a code from the last CODE_TTL_S, else -1. Checks every slot (no early exit).
+export function codeSlot(typed, boardKey, nowS = Math.floor(Date.now() / 1000)) {
+  const code = normCode(typed);
+  if (code.length !== 8 || !boardKey) return -1;
+  const top = Math.floor(nowS / CODE_SLOT_S);
+  let hit = -1;
+  for (let s = top - Math.ceil(CODE_TTL_S / CODE_SLOT_S); s <= top; s++) if (same(codeForSlot(boardKey, s), code)) hit = s;
+  return hit;
+}
+// Label names for the atomic claims: one per used code slot, and CODE_TRIES_PER_WINDOW per window for attempts.
+export function codeUsedLabel(slot) { return `board-link-used-${slot}`; }
+export function codeTryLabels(nowS = Math.floor(Date.now() / 1000)) {
+  const w = Math.floor(nowS / CODE_TRY_WINDOW_S);
+  return Array.from({ length: CODE_TRIES_PER_WINDOW }, (_, k) => `board-link-try-${w}-${k + 1}`);
+}
+// Redeem a typed code with claimOnce(name) -> true (created now) / false (already there). Takes an attempt slot first, so
+// a guess is only checked if it got one. Returns "ok", "limited" or "bad".
+export async function redeemCode(typed, boardKey, claimOnce, nowS = Math.floor(Date.now() / 1000)) {
+  let tried = false;
+  for (const name of codeTryLabels(nowS)) if (await claimOnce(name)) { tried = true; break; }
+  if (!tried) return "limited";
+  const slot = codeSlot(typed, boardKey, nowS);
+  if (slot < 0) return "bad";
+  return (await claimOnce(codeUsedLabel(slot))) ? "ok" : "bad";
+}
+
+// "web app" when the page told us it runs as the Home Screen app, "Safari"/other browser from the user agent.
+export function deviceKind(req, app) {
+  const name = deviceName(req.headers && req.headers["user-agent"]);
+  return app === "webapp" ? name.replace(/ (Safari|web app \/ in-app browser)$/, "") + " Home Screen app"
+    : app === "browser" ? name.replace(/ web app \/ in-app browser$/, " browser") : name;
 }

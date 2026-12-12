@@ -22,6 +22,21 @@ chat). A phone that still has the old `#k=` board code upgrades to the cookie by
 posts. Test without approving: `POST /api/checks {"id": "...", "doc": {...}, "dryRun": true}` returns the line it would post.
 Revoke every linked phone by rotating `BOARD_KEY` in Cloudflare Pages.
 
+**Linking a second cookie jar with a code (J5551, 12 Dec 2026):** each browser keeps its own cookies, and so does an iOS
+Home Screen web app, apart from Safari. `board.oppti.dev` and `studio-kanban.pages.dev` are separate sites with separate
+cookies too. So a pair link opened in Safari links Safari only. This is the likely reason, not a proven one, for
+Ben's Home Screen app saying "not linked" on 11 Dec (no BOARD_KEY rotation: no production deploy since 9 Dec). Opening
+the pair link now also shows an 8-character code (10 minutes, works once). The board's "not linked" message has a
+**Link this phone** box; typing the code there sets `studio_ben` in whichever browser or app the board is open in, and the
+message says whether the board is open as the Home Screen app or in a browser.
+- The code is never stored: it is `HMAC(BOARD_KEY, 2-second slot)`, checked against the last 10 minutes of slots.
+- "Works once" and the cap of 5 code attempts per 10 minutes are atomic GitHub label creates (`claimOnce` in
+  `api/checks.js`: 201 created, 422 already there), named `board-link-used-<slot>` and `board-link-try-<window>-<k>`,
+  not edits of the #219 issue body, so overlapping requests on different Cloudflare instances can't both win. These
+  labels are bookkeeping and can be deleted once they are a day old.
+- A refused tap is logged to the function log (`npx wrangler pages deployment tail --project-name studio-kanban`) with
+  the device kind, card, host and a hashed IP, not written to #219, so it can't overwrite an approval saved meanwhile.
+
 Job and video progress (18 Oct 2026, classic board): the Now box and video rows use the same live queue and
 channel-qualified video links. Workers record the chosen video(s) with `jobs.py progress ... --films HOS:006` and a
 concrete `--note` after each step.

@@ -371,6 +371,39 @@
     t.className = bad ? "bad on" : "on"; t.textContent = msg;
     clearTimeout(t._h); t._h = setTimeout(() => { t.className = bad ? "bad" : ""; }, bad ? 6000 : 1800);
   }
+  // J5551 (11 Dec 2026): the Home Screen app keeps its own cookies, apart from Safari, so a link opened in Safari
+  // doesn't link it. A refused tap opens this box: type the code the link page shows, and this app is linked.
+  function asHomeApp() {
+    try { return !!(navigator.standalone || (window.matchMedia && matchMedia("(display-mode: standalone)").matches)); } catch (e) { return false; }
+  }
+  function openLinkBox(j, retry) {
+    if (document.getElementById("link-box")) return;
+    const app = asHomeApp();
+    const bg = document.createElement("div");
+    bg.className = "sheet-bg"; bg.id = "link-box";
+    const where = app ? "the Home Screen app. It keeps its own sign-in, apart from Safari"
+      : `${esc(location.host)} in this browser${j && j.device ? " (" + esc(j.device) + ")" : ""}`;
+    bg.innerHTML = `<div class="sheet" role="dialog" aria-label="Link this phone"><h3>Link this phone</h3>
+      <p>Not sent: the board is not linked yet in ${where}.</p>
+      <p>Open the file <b>Link iPhone to the board</b> in iCloud Drive, tap its link, then type the code it shows here.</p>
+      <input id="link-code" autocomplete="one-time-code" autocapitalize="characters" spellcheck="false" maxlength="9" placeholder="ABCD-EFGH"
+        style="font:600 24px ui-monospace,Menlo,monospace;letter-spacing:3px;width:100%;box-sizing:border-box;padding:10px;text-transform:uppercase">
+      <p id="link-msg" role="status"></p>
+      <div class="btns"><button type="button" class="btn" id="link-cancel">Cancel</button><button type="button" class="btn primary" id="link-go">Link this phone</button></div></div>`;
+    document.body.appendChild(bg);
+    const close = () => bg.remove();
+    bg.querySelector("#link-cancel").onclick = close;
+    bg.querySelector("#link-go").onclick = async () => {
+      const code = bg.querySelector("#link-code").value, msg = bg.querySelector("#link-msg");
+      msg.textContent = "Linking…";
+      try {
+        const r = await fetch("/api/pair", { method: "POST", credentials: "same-origin", headers: { "content-type": "application/json" }, body: JSON.stringify({ code }) });
+        const k = await r.json().catch(() => ({}));
+        if (!r.ok || !k.ok) { msg.textContent = (k && k.error) || "Didn't work (" + r.status + ")."; return; }
+        close(); toast("Linked ✓ Sending again…"); if (retry) retry();
+      } catch (e) { msg.textContent = "No connection. Try again."; }
+    };
+  }
   async function sendTick(v, verdict, raw) {
     const doc = tickDoc(v, verdict, raw), key = boardKey();
     sent[v.checkId] = Object.assign({ key: v.key }, doc);  // Shorts share their long's checkId: mark only this card
@@ -378,8 +411,9 @@
     try {
       const r = await fetch("/api/checks", { method: "POST", credentials: "same-origin",
         headers: Object.assign({ "content-type": "application/json" }, key ? { "x-board-key": key } : {}),
-        body: JSON.stringify({ id: v.checkId, doc }) });
+        body: JSON.stringify({ id: v.checkId, doc, app: asHomeApp() ? "webapp" : "browser" }) });
       const j = await r.json().catch(() => ({}));
+      if (r.status === 401 && j && j.linked === false) { delete sent[v.checkId]; render(); openLinkBox(j, () => sendTick(v, verdict, raw)); return; }
       if (!r.ok) throw new Error((j && j.error) || "save failed " + r.status);
       if (/^not posted/.test(j.chief || "")) toast("Saved, but it didn't reach the Chief's thread. Tell the Chief in chat too.", true);
       else toast(verdict === "ok" ? "OK sent ✓" : "Changes sent ✓");

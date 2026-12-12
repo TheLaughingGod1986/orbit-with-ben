@@ -11,7 +11,7 @@
 // The change stamp: the issue's updated_at is the version. GET ?stamp=1 answers {version} only, and GET returns
 // stampUrl pointing there, so the Mini's every-minute check stays one small read (scripts/board_publish.py).
 
-import { tapAuth, setBenCookie, deviceName, clientIp, ipTag, OPEN_TAPS_PER_HOUR } from "../benauth.js";
+import { tapAuth, setBenCookie, deviceName, deviceKind, clientIp, ipTag, OPEN_TAPS_PER_HOUR } from "../benauth.js";
 
 const STORE = ["TheLaughingGod1986/orbit-with-ben", 219];
 const HISTORY_KEEP = 150;
@@ -127,6 +127,16 @@ export function renderStore(state, now = Date.now()) {
 export async function loadStore() { return load(); }
 export async function saveStore(state) { return save(state); }
 
+// Atomic create-if-absent on GitHub (J5551): creating a label that already exists answers 422, so of any number of
+// overlapping requests exactly one gets true. Used for one-time link codes and their attempt cap (../benauth.js).
+export async function claimOnce(name) {
+  const r = await gh(`repos/${STORE[0]}/labels`, { method: "POST", body: JSON.stringify({ name, color: "ededed",
+    description: "board link code bookkeeping (J5551); safe to delete after a day" }) });
+  if (r.status === 201) return true;
+  if (r.status === 422) return false;
+  throw new Error(`claim ${r.status}`);
+}
+
 async function load() {
   const r = await gh(`repos/${STORE[0]}/issues/${STORE[1]}`);
   if (!r.ok) throw new Error(`store read ${r.status}`);
@@ -165,8 +175,20 @@ export default async function handler(req, res) {
       return res.status(200).json({ checks: state.checks, at: new Date().toISOString(), version, stampUrl, ben: !!how });
     }
     if (req.method !== "POST") return res.status(405).json({ error: "GET or POST" });
-    if (!how) return res.status(401).json({ error: "This phone isn't linked to the board yet. Open your board link once, or ask for a new link.", linked: false });
-    const b = await readBody(req);
+    const b = await readBody(req).catch(() => ({}));
+    if (!how) {
+      // J5551: say which jar refused (Home Screen app or a browser). A refused tap is logged to the function log
+      // (device kind, card, host and a hashed IP), not to the #219 store: a whole-body save from here could overwrite
+      // an approval written meanwhile (Chief review 11 Dec). Read it with wrangler pages deployment tail.
+      const app = b && b.app === "webapp" ? "webapp" : b && b.app === "browser" ? "browser" : "";
+      const device = deviceKind(req, app);
+      if (!b.dryRun && ID.test(String(b.id || "")))
+        console.log(`audit refused ${JSON.stringify({ at: new Date().toISOString(), id: b.id, op: "refused", device,
+          host: String(req.headers.host || "").slice(0, 40), ip: ipTag(clientIp(req), process.env.BOARD_KEY) })}`);
+      const where = app === "webapp" ? "the Home Screen app" : `this browser (${device})`;
+      return res.status(401).json({ linked: false, device, app,
+        error: `Not linked in ${where} yet. Open the link file, then type the code it shows in the Link this phone box.` });
+    }
     if (!ID.test(String(b.id || ""))) return res.status(400).json({ error: "bad id" });
     // dryRun: proves this phone can post (auth + id + the line it would post) without saving or posting anything.
     if (b.dryRun) {
