@@ -508038,6 +508038,11 @@
           "at": "2026-12-12T11:07Z",
           "by": "relay",
           "what": "condition verification queued: J5575"
+        },
+        {
+          "at": "2026-12-12T11:12Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-12T14:15:00Z"
         }
       ],
       "remaining_action": "Publish the completed independent P-38 review through Claude Code privacy review",
@@ -508070,10 +508075,12 @@
         "WW2:019"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j5457-review codex/j5457-independent-review",
-        "check_at": "2026-12-12T12:07:20+00:00",
-        "recheck_task": "J5575"
+        "type": "input",
+        "condition": "NOT MET (J5575, 12 Dec 11:14Z): codex/j5457-independent-review (79929fd, WW2 repo) is only local in /Volumes/MiniWork/scratch/j5457-review; git ls-remote shows no such branch on origin and no PR exists. Publish job J5576 is open, unclaimed. MET once J5576 pushes the branch and opens the PR; then Chief merges and reopens/closes J5457 (review verdict FIX five subtitle strings; repair J5574 already done).",
+        "check_at": "2026-12-12T14:15:00Z",
+        "last_recheck": "J5575",
+        "checked_at": "2026-12-12T11:12:19+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
