@@ -20,7 +20,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J2986 | mini | blocked | claudecode | – | 033 upload · for claudecode · studio · `mini-claude-opus-5-5` · Upload the Uranus long master v05 Private and scheduled for Wed 9 Dec 18:00, arm the thumbnail test |  |
 | J3012 | mini | blocked | codex | – | for gemini · chief · `gemini-argon` · Decoupling phase 3: move the studio engine into its own repo, runbook now, move after a clean week |  |
 | J3481 | cloud | blocked | – | – | WW2:007 script · review · WW2 film 007: Claude Rule-6 viewer test (first 300 words), topic/script lock, and queue post-reset VO |  |
-| J3532 | mini | blocked | claudecode | – | for claudecode · assembly · History of Science: history rewrite window Thu 10 Dec 08:00-10:00 London (Ben's one-time exception), by the J2537 runbook |  |
 | J3537 | mini | blocked | gemini | – | WW2:013 vo · vo · WW2 film 013: narration in Ben's voice (Ghost Army, post-reset) |  |
 | J3559 | mini | blocked | claudecode | – | WW2:017 vo · vo · WW2 film 017: narration in Ben's voice (Pearl Harbor Salvage, post-reset) |  |
 | J3577 | mini | blocked | claude | – | WW2:007 edit · assembly · WW2 007 Short 1: build 'WW2 Floating Dry Docks: 55ft Fold-Up Steel Walls' for Ben watch | J3563 |
@@ -51,7 +50,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4340 | mini | blocked | gemini | – | 033 upload · for gemini · studio · OWB 033 Short 3 (69v9sLTwkMI): set Related video to the 033 long once it is public |  |
 | J4484 | mini | blocked | codex | – | 064 upload · studio · OWB 064 Short 3: set Related after parent long is public |  |
 | J4505 | mini | blocked | – | – | 009 picture · qa · WW2 009 Pedestal: non-producer watch and listen of first cut v01 |  |
-| J4643 | mini | blocked | gemini | – | 011 picture · for codex · qa · `gpt-6-astra` · HOS 011 / J4636: Review all anesthesia scenes before the final edit | J4636 |
+| J4643 | mini | open (after J4642) | gemini | – | 011 picture · for codex · qa · `gpt-6-astra` · HOS 011 / J4636: Review all anesthesia scenes before the final edit | J4636 |
 | J4644 | mini | open (after J4643) | – | – | 011 edit · assembly · HOS 011 / J4636: Build and check the finished anesthesia film for Ben | J4636 |
 | J4659 | mini | blocked | codex | – | chief · J4656 guarded failed-generation accounting apply after reviewed merge | J4656 |
 | J4678 | mini | blocked | codex | – | 064 upload · studio · OWB 064 Mercury Short: Related link and pre-air spacing verification |  |
@@ -73,7 +72,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5091 | mini | blocked | gemini | – | 018 upload · studio · Ju 87 Stuka (YR4Hbvg5-iw) launch check and pinned source question |  |
 | J5092 | mini | blocked | – | – | 018 upload · studio · Field Order History analytics read YR4Hbvg5-iw 48h |  |
 | J5093 | mini | open (after J5092) | – | – | 018 upload · review · Field Order History rules review YR4Hbvg5-iw 48h |  |
-| J5202 | any | blocked | gemini | – | HOS:013 picture · chief · HOS 013 row 63: independent Chief review, merge J5201 VIDEO_PASS (HOS PR #997), rule KEEP on take 8 & OWB PR #1810 cleanup (£0) | J5201 |
+| J5202 | any | open (after J5201) | gemini | – | HOS:013 picture · chief · HOS 013 row 63: independent Chief review, merge J5201 VIDEO_PASS (HOS PR #997), rule KEEP on take 8 & OWB PR #1810 cleanup (£0) | J5201 |
 | J5220 | mini | blocked | claudecode | – | studio · OWB J01 (ileYnHpLLCU): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5218 Option A step 2) | J5218 |
 | J5225 | mini | blocked | gemini | – | 015 upload · studio · FOH 015 Higgins Boat (FY9D-R2ORPo): 7-day read with impressions by source (5-11 Dec Pacific) |  |
 | J5226 | mini | blocked | – | – | 006 upload · studio · FOH 006 Mosquito (9YeKm3e2xto): 48-hour and 7-day reads with impressions by source |  |
@@ -81,18 +80,15 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5229 | mini | blocked | gemini | – | studio · Read back Round-1 thumbnail tests T055, T056, T057 on ziKBPJ6FY0U, m09jUdwC5hk and Yk1tLh23rko (14-day) |  |
 | J5235 | mini | blocked | gemini | – | 005 upload · studio · FOH 005: 7-day post-swap read for St Nazaire (aW1cF9DPcY8) on Challenger E v02 '4 TONS' (9-15 Dec Pacific) | J5232,J5082,ww2#383 |
 | J5288 | mini | blocked | claudecode | – | 023 script · script · WW2 023 Seabees: script v02 fixing J5283 claims check, archive #49, SOURCES URLs, Rule 2/4 and J5284 stranger read |  |
-| J5296 | mini | blocked | gemini | – | HOS:008 picture · assembly · J4983 follow-up: register 18 HOS main scripts in REGISTRY.json and stage Round-2 stale-worktree cleanup manifest | J4983 |
+| J5296 | mini | open (after J5650) | gemini | – | HOS:008 picture · assembly · J4983 follow-up: register 18 HOS main scripts in REGISTRY.json and stage Round-2 stale-worktree cleanup manifest | J4983 |
 | J5301 | mini | open (after J4944) | – | – | 034 edit · assembly · J4944 follow-up: reconcile authorized Short duration with terminal-loop validation |  |
 | J5302 | mini | open (after J5301) | – | – | 034 edit · assembly · J4944 FIX: repair replacement Pluto Short loop and teaching timing |  |
-| J5305 | mini | blocked | claudecode | – | for claudecode · assembly · J3532 continuation: refresh and isolate HOS writers, publish rewrite receipts | J3532 |
 | J5380 | mini | blocked | claudecode | – | review · Field Order History: did Mosquito and Stuka kickstart growth? If not, strategy review for Ben |  |
 | J5435 | mini | blocked | macbook-2 | – | 011 upload · listing · HOS 011 Anesthesia: human-story test title and description line 1 |  |
 | J5436 | cloud | blocked | – | – | review · Breakout tests: read the results and report to Ben |  |
 | J5443 | mini | blocked | codex | – | 019 edit · assembly · WW2 019 P-38: assemble the film for Ben's watch on the patched narration |  |
 | J5476 | gemini | blocked | claudecode | – | 021 topic · facts · WW2 021: lane, hook and top-market refresh after bigChannelUntil | J5472 ruling; J5471 |
 | J5477 | any | open (after J5476) | – | – | 021 topic · chief · WW2 021: exact package and script lock decision (after text gate + lane refresh) | J5472 ruling; J5475; J5476 |
-| J5485 | mini | blocked | claudecode | – | for claudecode · assembly · J5305: prepare merge-identity repair and prevent recurrence; no force push | J5305 |
-| J5486 | mini | blocked | claudecode | – | for claudecode · assembly · J5485: harden merge helper and refresh affected writer receipts | J5485 |
 | J5503 | mini | blocked | gemini | – | studio · Board: put a fresh one-time phone link in Ben's iCloud so his review buttons work (iPhone) |  |
 | J5522 | mini | blocked | – | – | studio · OWB calm films: link the sleep film and the Journey film to each other once the sleep film is live |  |
 | J5526 | mini | blocked | – | – | 064 upload · studio · OWB 064 Every Planet: post and pin its comment once it is Public (Wed 16 Dec 18:00Z) |  |
@@ -117,6 +113,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5647 | mini | open (after J5646) | – | – | review · Packaging panel decision: OWB weekly thumbnail audit 12 Dec 2026: three new Test & Compare B thumbnails (Jupiter -jmMROGoZCM, Andromeda ojk-dfOpAmw, black hole 3xrxdmaOwJI) versus their live A |  |
 | J5648 | mini | open | – | – | script · J5616 final editorial correction after J5633 FIX |  |
 | J5649 | gemini | open (after J5648) | – | – | facts · J5616 v03 independent facts recheck after J5633 FIX |  |
+| J5650 | mini | blocked | – | – | for claudecode · assembly · History of Science: rewrite the three saves that carry Ben's address (Ben's OK 12 Dec), window Sun 13 Dec 08:00-10:00 London | OWB #1775 |
+| J5651 | macbook | open | – | – | assembly · MacBook: remove ~100 GB of broken temporary fetch files from the slot 1 Orbit clone (found by J5588) |  |
 
 Recently finished:
 

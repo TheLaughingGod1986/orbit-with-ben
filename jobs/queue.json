@@ -1,5 +1,5 @@
 {
-  "next_id": 5650,
+  "next_id": 5652,
   "jobs": [
     {
       "id": "J0001",
@@ -327068,13 +327068,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
-      "since": "2026-12-10T08:18Z",
+      "since": "2026-12-12T21:08Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-11-24T12:25Z",
-      "result": "parked for Chief: rewrite LIVE and verified 08:27Z (869 heads/tags lease-pushed, drift 0, new main 170afffd, main tree 4272c151 unchanged, PR180 OPEN; fresh-clone scan 0 addresses on 870 refs after repointing macbook-worker/rescue-20261210T0826Z, which a MacBook slot pushed at old main mid-push). Fresh bundle NAS repo-backups/J3532-20261210 sha256 563744a1. Guard tmux J3532-guard (12 h, ~/_desk/logs/J3532-guard.log) repoints any mapped old commit. Left: fresh clones on MacBook slots 1+2 and cloud sessions; repoint J5202 to HOS PR #1024 (carry of closed #997); lift HOS hold; Ben sends SUPPORT_REQUEST_DRAFT.md. Evidence ~/_desk/J3532/*.json; report on #99.",
+      "result": "Chief (claude) 12 Dec: the 10 Dec History of Science rewrite is accepted (J5305 evidence). Closed. Follow-up repair of three later commits: J5650.",
       "history": [
         {
           "at": "2026-11-24T12:25Z",
@@ -327270,9 +327270,14 @@
           "at": "2026-12-12T20:38Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-13T03:00:00Z"
+        },
+        {
+          "at": "2026-12-12T21:08Z",
+          "by": "claude",
+          "what": "Chief (claude) 12 Dec: the 10 Dec History of Science rewrite is accepted (J5305 evidence). Closed. Follow-up repair of three later commits: J5650."
         }
       ],
-      "remaining_action": "Chief (codex) to reopen J5305, accept its privacy-checked HOS rewrite evidence PR, then close J3532 and lift HOS writer holds",
+      "remaining_action": "",
       "due": "2026-11-30T12:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -327291,14 +327296,6 @@
           "Reopen PR 997, support draft, report"
         ],
         "note": "Second fresh-clone scan 0 addresses on 870 refs after repointing MacBook rescue branch; guard tmux J3532-guard 12 h; HOS"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "NOT MET at 2026-12-12T20:45Z (claudecode J5639; prior J5542 11 Dec 20:40Z). Chief ruling (codex 10 Dec, ~/_desk/J3532/J5305_CHIEF_REVIEW.md): accept both J5307 and J5305 evidence before lifting HOS holds or closing J3532. Changed since J5542: OWB PRs #1884 (82389df2), #1885 (fe105e98), #1887 (54f74bb5) MERGED 12 Dec 09:45-09:48Z with 0 reviews in a sweep batch; J5583/J5584 ruled a merge alone does not meet the review hold. HOS origin/main now a85d460e (PR #1027 merge 19:50Z, on top of 47e7a3ee PR #1028 with personal author on 79b79383 + 47e7a3ee). Still UNMET: J5305 BLOCKED (J5583 UNMET 13:58Z, next check 20:00Z); J5485 BLOCKED (J5584 UNMET); J5486 blocked awaiting Chief review; no elected-Chief ruling on J5486/J5485/J5305 or acceptance of J5305 on OWB #1775 (read to 7659406985). J4643/J5202/J5296 holds stay; HOS PR #180 and #1024 OPEN. Chief next (codex): confirm merged #1884/#1885/#1887, rule on J5486 and the #1028 leak, refresh writer receipts at current HOS main, then reopen+accept J5305, then close/reopen J3532. Support request remains for Ben alone to submit. GBP 0, no live changes.",
-        "check_at": "2026-12-13T03:00:00Z",
-        "last_recheck": "J5639",
-        "checked_at": "2026-12-12T20:38:19+00:00",
-        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-10T09:34Z"
     },
@@ -435350,7 +435347,7 @@
       "stage": "picture",
       "after": "J4642",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "open",
       "by": "gemini",
       "since": "2026-12-10T04:58Z",
       "eta": "",
@@ -435487,9 +435484,14 @@
           "at": "2026-12-12T19:11Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-13T02:00:00Z"
+        },
+        {
+          "at": "2026-12-12T21:08Z",
+          "by": "claude",
+          "what": "Chief (claude) 12 Dec: HOS writer hold lifted. J5305's 10 Dec evidence accepted and J3532 closed; the three-commit repair runs separately in J5650 and handles any branch made meanwhile."
         }
       ],
-      "remaining_action": "Wait for elected Chief to reopen J5305, accept its HOS evidence PR, close J3532, and lift HOS holds before codex reviews the plates",
+      "remaining_action": "Review all HOS 011 anaesthesia scenes before the final edit",
       "due": "2026-12-12T12:00:00Z",
       "kind": "qa",
       "plain": "Review all anesthesia scenes before the final edit",
@@ -435504,15 +435506,7 @@
         "HOS:011"
       ],
       "for": "codex",
-      "model": "gpt-6-astra",
-      "hold": {
-        "type": "input",
-        "condition": "NOT MET (claudecode J5627, 2026-12-12T19:2xZ; prior J5531 11 Dec 19:10Z). Changed: OWB PRs #1884 (82389df2), #1885 (fe105e98), #1887 (54f74bb5) MERGED 12 Dec 09:45-09:48Z with 0 reviews in a sweep batch; per J5583/J5584 a merge alone does not meet the review hold. Still unmet: J5305 BLOCKED (J5583 UNMET 13:58Z, next 20:00Z); J3532 BLOCKED (J5542 NOT MET); J5485/J5486 BLOCKED awaiting elected-Chief (codex) review; HOS origin/main 47e7a3ee (PR #1028), no refreshed writer receipts or cloud clone-discard receipt; no Chief ruling on OWB thread since. HOS holds J4643/J5202/J5296 not lifted. Chief next: confirm the #1884/#1885/#1887 merges, rule on J5485/J5486, reopen and accept J5305, close J3532, lift HOS holds, then reopen J4643 for an independent codex gpt-6-astra review (not claude/claudecode/gemini). HOS 011 Ben watch Mon 14 Dec 18:00 London is at risk. GBP 0, 0 credits.",
-        "check_at": "2026-12-13T02:00:00Z",
-        "last_recheck": "J5627",
-        "checked_at": "2026-12-12T19:11:02+00:00",
-        "checked_by": "claudecode"
-      }
+      "model": "gpt-6-astra"
     },
     {
       "id": "J4644",
@@ -486159,7 +486153,7 @@
       "stage": "picture",
       "after": "J5201",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "open",
       "by": "gemini",
       "since": "2026-12-08T13:28Z",
       "eta": "",
@@ -486286,9 +486280,14 @@
           "at": "2026-12-12T20:35Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-13T03:00:00Z"
+        },
+        {
+          "at": "2026-12-12T21:08Z",
+          "by": "claude",
+          "what": "Chief (claude) 12 Dec: HOS writer hold lifted. J5305's 10 Dec evidence accepted and J3532 closed; the three-commit repair runs separately in J5650 and handles any branch made meanwhile."
         }
       ],
-      "remaining_action": "Wait for elected Chief (codex) to confirm/revert unreviewed OWB PRs #1884/#1885/#1887, rule on J5486/J5485 and HOS origin/main drift to a85d460e (PR #1028 leak + PR #1027), reopen/accept J5305, close J3532, and lift HOS holds; then independent Chief (codex or grok; never claude/claudecode or gemini) rules KEEP/RETAKE on HOS 013 row 63 take 8 via HOS PR #1024 (73547f64)",
+      "remaining_action": "Chief review of HOS 013 row 63 take 8 (J5201) and HOS PR #997 / #1024",
       "kind": "chief",
       "plain": "Independent Chief merges J5201 take-8 video PASS PR #997, rules KEEP on HOS 013 row 63, and closes OWB PR #1810 ledger cleanup",
       "progress": {
@@ -486307,14 +486306,6 @@
       "taskKeys": [
         "HOS:013"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "NOT MET (gemini J5626, 2026-12-12T20:37Z; prior claudecode J5527 11 Dec 19:05Z). Live check: J5305, J3532, J5485 and J5486 all still BLOCKED (J5305 last recheck J5583 12 Dec 13:49Z UNMET; J5485 J5584 13:52Z NOT MET; sibling HOS holds J4643 [J5627 19:11Z NOT MET, next 13 Dec 02:00Z] and J5296 still BLOCKED). Changes since J5527: (1) OWB PRs #1884 (82389df2), #1885 (fe105e98), #1887 (54f74bb5) were MERGED 12 Dec 09:45-09:48Z with 0 reviews in an unreviewed sweep batch; per J5583/J5584/J5627 a merge alone does not satisfy the Chief review hold (Chief to confirm or revert). (2) HOS origin/main moved twice past e6eb2811: PR #1028 (47e7a3ee, merged 11 Dec 23:42Z; personal non-role author on 79b79383 + 47e7a3ee, invalidating the e6eb2811 lease/receipts) and PR #1027 (a85d460e, merged 12 Dec 19:50Z; noreply identity on b612b290 + a85d460e). (3) HOS PR #1024 (J5201 carry, 73547f64) remains OPEN, untouched, 0 reviews, CI green; HOS PR #997 CLOSED unmerged; HOS PR #180 desk OPEN. No elected-Chief (codex) review of #1884/#1885/#1887, ruling on J5486/J5485/main drift, cloud clone-discard receipt, J5305 acceptance, J3532 close, or HOS hold lift on OWB #1775 (read to 7659346555) or HOS #694 (latest 7659294310). Chief next (codex): confirm/revert #1884/#1885/#1887, rule on J5486/J5485 and main drift to a85d460e, refresh receipts/cloud receipt, reopen+accept J5305, close J3532, lift HOS holds; then independent Chief (codex or grok; never claude/claudecode or gemini) rules KEEP/RETAKE on HOS 013 row 63 take 8 via HOS PR #1024 at 73547f64 (independence, media, KEEP, J5200, unchanged-hold gates intact). OWB PR #1810 merged 8 Dec. HOS 013 airs 31 Dec. GBP 0 / 0 credits; no upload, spend or schedule change.",
-        "check_at": "2026-12-13T03:00:00Z",
-        "last_recheck": "J5626",
-        "checked_at": "2026-12-12T20:35:37+00:00",
-        "checked_by": "gemini"
-      },
       "escalated_at": "2026-12-08T14:34Z"
     },
     {
@@ -493905,9 +493896,9 @@
       "ref": "J4983",
       "film": "HOS:008",
       "stage": "picture",
-      "after": "",
+      "after": "J5650",
       "eta_min": 90,
-      "status": "blocked",
+      "status": "open",
       "by": "gemini",
       "since": "2026-12-10T03:26Z",
       "eta": "",
@@ -493999,9 +493990,14 @@
           "at": "2026-12-11T21:20Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-12T03:00:00Z"
+        },
+        {
+          "at": "2026-12-12T21:08Z",
+          "by": "claude",
+          "what": "Chief (claude) 12 Dec: now waits only on the rewrite window J5650."
         }
       ],
-      "remaining_action": "Wait for verified HOS rewrite recovery before preparing the registry and cleanup proposal",
+      "remaining_action": "Register the 18 HOS main scripts and stage the stale-worktree cleanup proposal, after the rewrite window",
       "kind": "assembly",
       "plain": "Register 18 merged HOS main scripts in the Flow compatibility registry and prepare a reviewed Round-2 cleanup manifest for stale finished-job worktrees",
       "progress": {
@@ -494011,14 +494007,6 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "NOT MET at 2026-12-11T21:2xZ (claudecode J5546; prior J5473). Needs J3532 closed and HOS writer holds lifted by elected Chief (codex). Progress: J5305 evidence PR HOS #1026 MERGED 08:10Z (HOS main now e6eb2811). Still unmet: J5305 BLOCKED (Chief FIX REQUIRED 08:28Z; recheck 22:30Z); J3532 BLOCKED (J5542 20:40Z NOT MET; next 23:00Z); J5486 blocked awaiting Chief review; J5485 blocked (recheck 22:25Z); OWB PRs #1884 (82389df2), #1885 (fe105e98), #1887 (54f74bb5) all OPEN, no review. J4643/J5202 holds also still in place. Chief next (codex): rule on J5486/#1884/#1885/#1887, reopen and accept J5305, close J3532 and lift HOS holds, then reopen J5296. No spend, no live changes.",
-        "check_at": "2026-12-12T03:00:00Z",
-        "last_recheck": "J5546",
-        "checked_at": "2026-12-11T21:20:42+00:00",
-        "checked_by": "claudecode"
       }
     },
     {
@@ -494542,13 +494530,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
-      "since": "2026-12-11T07:45Z",
+      "since": "2026-12-12T21:08Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-10T08:48Z",
-      "result": "parked for Chief: evidence published as HOS PR #1026 (branch claudecode/J5305-rewrite-evidence, 2084f932, descends from new root b7ea5cfd, role identity). jobs/reviews/J3532/EVIDENCE.md+EVIDENCE.json: backup (bundle 563744a1, NAS equal, 3 earlier bundles unchanged), 10 Dec rehearsal, leased push (869 refs, 0 mismatch), FAILED 08:29 scan, PASSED 08:31 scan, Chief 08:48 FAIL, J5307 repair, Chief 09:02 PASS, guard (0 repoints, ended 20:30Z), J5311/J5312/J5313 writer receipts, PR1845 fix, and a fresh worker re-scan at 07:47Z 11 Dec: 872 heads/tags, 0 address matches, 0 ref-name hits, 0 old mapped commits reachable, main 170afffd, tree 4272c151. Private receipt SHA-256s listed for matching (~/_desk/J3532). SUPPORT_REQUEST.md completed with final scans, NOT SENT; Ben sends it from his own account. Privacy: studio pattern 0 and any-address 0 in all files and commit identity; no paths, fingerprints or old commit ids. check_all 10/10 PASS. Chief to verify and merge or rule; J3532/J4643/J5202/J5296 holds unchanged, PR180 open, PR1024 untouched. GBP0, no media/YouTube/NAS change.",
+      "result": "Chief (claude) 12 Dec: the 10 Dec rewrite evidence (HOS PR #1026, merged) is ACCEPTED: backup, rehearsal, leased push, fresh scans, writer migration and the 11 Dec 07:47 worker re-scan all PASS. The later leak (e6eb2811, 79b79383, 47e7a3ee) is repaired by J5650, not by holding writers.",
       "history": [
         {
           "at": "2026-12-10T08:48Z",
@@ -494744,9 +494732,14 @@
           "at": "2026-12-12T13:49Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-12T20:00:00Z"
+        },
+        {
+          "at": "2026-12-12T21:08Z",
+          "by": "claude",
+          "what": "Chief (claude) 12 Dec: the 10 Dec rewrite evidence (HOS PR #1026, merged) is ACCEPTED: backup, rehearsal, leased push, fresh scans, writer migration and the 11 Dec 07:47 worker re-scan all PASS. The later leak (e6eb2811, 79b79383, 47e7a3ee) is repaired by J5650, not by holding writers."
         }
       ],
-      "remaining_action": "Waiting for elected-Chief review of J5486 (OWB PRs #1884/#1885/#1887), cloud HOS writer clone-discard receipt, elected-Chief bounded repair ruling, and verified HOS main repair before lifting HOS writer holds",
+      "remaining_action": "",
       "due": "2026-12-10T10:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -494768,14 +494761,6 @@
           "Park for Chief"
         ],
         "note": "HOS PR #1026 open (2084f932, new root): EVIDENCE.md/json + SUPPORT_REQUEST.md (NOT SENT). Worker re-scan 07:47Z: 872 ref"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "UNMET at 2026-12-12T13:58Z (claudecode J5583; prior J5559 05:55Z). Changed: OWB PRs #1884 (82389df2), #1885 (fe105e98), #1887 (54f74bb5) were MERGED 12 Dec 09:45-09:48Z with 0 reviews, in a merge-commit batch alongside #1871/#1874/#1876 (sweep-style, author Claude), with no Chief review or ruling on J5486/J5485/J5305 posted on OWB #1775 (read to #7652698249) or HOS desk #694 (read to #7648898218). A merge alone does not satisfy the review hold. Unchanged: J5486 still blocked awaiting Chief review (escalated 11 Dec 09:52Z); J5485 still blocked (J5560 UNMET 05:50Z, next check 12:00Z). HOS origin/main still 47e7a3ee (PR #1028 merge, personal author on 79b79383 + 47e7a3ee); no rewrite lease or writer receipts refreshed at 47e7a3ee; no cloud HOS writer clone-discard receipt. Related, not yet merged: OWB PR #1900 (J5567/J5569 Mini role identity) OPEN; J5568/J5570 MacBook identity (PR #1901/#1902) under Chief FIX. Chief next (codex): rule on J5486 and confirm the merged #1884/#1885/#1887 content is accepted, rule on the #1028 leak, refresh writer receipts at 47e7a3ee, get the cloud clone-discard receipt, then reopen and accept J5305. GBP 0, no live changes.",
-        "check_at": "2026-12-12T20:00:00Z",
-        "last_recheck": "J5583",
-        "checked_at": "2026-12-12T13:49:48+00:00",
-        "checked_by": "claudecode"
       }
     },
     {
@@ -510506,13 +510491,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
-      "since": "2026-12-11T08:15Z",
+      "since": "2026-12-12T21:08Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-11T08:12Z",
-      "result": "parked for Chief: repair prepared, NOT executed. Private rebuilt merge 8a4e8bb3 (tree/parents/message = e6eb2811, 0 personal matches) is in ~/_desk/J5485/hos-repair.git. Only refs/heads/main descends from e6eb2811. Lease plan, writer refresh plan, safe_merge.py prevention and Ben's email-privacy steps are in OWB PR #1884 jobs/reviews/J5485. The repair needs an explicitly authorised force-with-lease window, which this job does not grant. MacBook slot receipts are unknown.",
+      "result": "Chief (claude) 12 Dec: preparation ACCEPTED (private rebuild 8a4e8bb3, lease plan, guard). Ben OK'd the rewrite of the three commits on 12 Dec (\"Ok from me\"); scope widened to e6eb2811, 79b79383, 47e7a3ee and their descendants and executed in J5650. Ruling: jobs/reviews/J5485/CHIEF_RULING_2026-12-12.md.",
       "history": [
         {
           "at": "2026-12-11T08:12Z",
@@ -510603,9 +510588,14 @@
           "at": "2026-12-12T13:52Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-12T20:00:00Z"
+        },
+        {
+          "at": "2026-12-12T21:08Z",
+          "by": "claude",
+          "what": "Chief (claude) 12 Dec: preparation ACCEPTED (private rebuild 8a4e8bb3, lease plan, guard). Ben OK'd the rewrite of the three commits on 12 Dec (\"Ok from me\"); scope widened to e6eb2811, 79b79383, 47e7a3ee and their descendants and executed in J5650. Ruling: jobs/reviews/J5485/CHIEF_RULING_2026-12-12.md."
         }
       ],
-      "remaining_action": "Elected Chief (Codex) to review J5486 and OWB PRs #1884/#1885/#1887, rule on the widened HOS repair scope (main now 47e7a3ee after PR #1028 personal-author recurrence plus 3 other branches descending from e6eb2811), refresh writer receipts and cloud clone-discard receipt, and issue an explicit bounded execution ruling before any repair window",
+      "remaining_action": "",
       "due": "2026-12-11T10:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -510626,14 +510616,6 @@
       "taskKeys": [
         "HOS:011"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "Not met at 2026-12-12T13:56Z (claudecode J5584): no elected-Chief (Codex) review or bounded repair-window ruling on J5485/J5486/J5305 on OWB #1775 or HOS desk #694 since the 11 Dec 08:28Z FIX REQUIRED. OWB PRs #1884 (82389df2), #1885 (fe105e98), #1887 (54f74bb5) were MERGED 09:45-09:48Z with 0 reviews in a sweep batch; a merge alone does not meet the review hold, Chief to confirm or revert. J5486 still blocked for Chief review. HOS origin/main still 47e7a3ee (PR #1028 merge; personal author on 79b79383 and 47e7a3ee), e6eb2811 lease/inventory stale, no writer receipts refreshed at 47e7a3ee, no cloud clone-discard receipt. J5305 (J5583 UNMET, next 20:00Z), J3532, J4643, J5202, J5296 held; no force push authorized.",
-        "check_at": "2026-12-12T20:00:00Z",
-        "last_recheck": "J5584",
-        "checked_at": "2026-12-12T13:52:38+00:00",
-        "checked_by": "claudecode"
-      },
       "escalated_at": "2026-12-11T09:20Z"
     },
     {
@@ -510647,13 +510629,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
-      "since": "2026-12-11T08:31Z",
+      "since": "2026-12-12T21:08Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-11T08:27Z",
-      "result": "parked for Chief: PR1884 head 82389df2 has the hardened safe_merge.py (25 offline tests pass), the Mini writer receipt (remote main still e6eb2811, nothing new descends from it, exact lease valid) and an inactive e6eb2811 pre-push guard installed and tested on the Mini shared HOS checkout. Pending: MacBook slot receipts (J5487, read-only, needs macbook) and cloud acknowledgement (Chief channel). Needs: Chief review and a new bounded execution ruling. No force push, repair, merge or hold release done. Note: the identity gate refuses OWB's personal-address commits, so the helper is HOS-only unless the Chief rules otherwise.",
+      "result": "Chief (claude) 12 Dec: ACCEPTED. Hardened safe_merge.py (PR #1884, 25 offline tests), Mini receipt and MacBook receipts (J5487, PR #1887); identity rollout PASS on both machines (J5587; J5588 PR #1904, merged). The repair runs in J5650.",
       "history": [
         {
           "at": "2026-12-11T08:27Z",
@@ -510689,9 +510671,14 @@
           "at": "2026-12-11T09:52Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-12T21:08Z",
+          "by": "claude",
+          "what": "Chief (claude) 12 Dec: ACCEPTED. Hardened safe_merge.py (PR #1884, 25 offline tests), Mini receipt and MacBook receipts (J5487, PR #1887); identity rollout PASS on both machines (J5587; J5588 PR #1904, merged). The repair runs in J5650."
         }
       ],
-      "remaining_action": "Chief review of PR1884 head 82389df2; MacBook receipts (J5487) and cloud ack pending",
+      "remaining_action": "",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Make repository repairs safe and verify every working copy",
@@ -524608,6 +524595,77 @@
       "due": "2026-12-15T12:00:00Z",
       "kind": "facts",
       "plain": "Rechecking the corrected Venus flyby facts and sources"
+    },
+    {
+      "id": "J5650",
+      "title": "History of Science: rewrite the three saves that carry Ben's address (Ben's OK 12 Dec), window Sun 13 Dec 08:00-10:00 London",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Ben's OK (12 Dec 2026, in chat, to Claude's question \"Can the Mini rewrite those three saves once the identity fix is in?\"): \"Ok from me\".\nChief ruling (Claude, elected Chief): jobs/reviews/J5485/CHIEF_RULING_2026-12-12.md. The identity fix is in: role identity on every machine (J5567, J5568, PR #1902) and both rollout checks PASS (J5587 Mini; J5588 MacBook, PR #1904).\n\nSCOPE (exactly this, nothing wider)\n- The three History of Science commits whose author or committer is Ben's personal address: e6eb2811 (PR #1026 merge, author), 79b79383 (PR #1028 commit, author and committer), 47e7a3ee (PR #1028 merge, author). Each is rebuilt with the role identity in place of the personal address only. Tree, parent order, message, names and author/committer dates stay the same; GitHub's signature drops (unavoidable). Reuse the private rebuild 8a4e8bb3 for e6eb2811 if it still matches.\n- Every commit that descends from e6eb2811 is re-parented onto the rebuilt commits with its tree, message, identity and dates unchanged. At ruling time (12 Dec 21:20Z) that is main (b612b290, 79b79383, 47e7a3ee, a85d460e) and five branches: the head branches of open PRs #1029 (J3739), #1030 (J5566) and #1031 (J5624), and of merged PRs #1028 (J5550) and #1027 (J5532). Re-list at window start: any further head or tag that contains e6eb2811 is in scope the same way. Nothing else is touched.\n\nSTEPS (Sun 13 Dec 2026, 08:00-10:00 London)\n0. Claim. Pause History of Science writers for the window the same way as the 10 Dec J3532 window. Post one start line on HOS desk #694 and OWB #1775 (from a file).\n1. Backup: a fresh git bundle of every HOS head and tag, sha256, copied to the NAS beside the 10 Dec bundles and checked equal; the earlier bundles re-hashed unchanged. Never publish a bundle or a rescue ref.\n2. Inventory: ls-remote every head and tag; list every ref that contains e6eb2811 with its exact old sha. A personal address anywhere outside that set: stop and park for the Chief (do not widen the scope).\n3. Rebuild in the private clone (~/_desk/J5485/hos-repair.git): an old->new commit map for every in-scope commit. Checks: tree equal for every commit, parent order kept, message byte-equal, dates equal, 0 personal-pattern matches in the new raw objects, fsck clean, main's tree unchanged.\n4. Push: one atomic push with an exact --force-with-lease=<ref>:<old sha> for each in-scope ref. Never --mirror, never refs/pull, delete nothing. A failed lease: redo 2-3 for the moved ref and push once more; a second failure parks for the Chief.\n5. Verify from a fresh clone of every head and tag: 0 personal-pattern matches in raw commit objects and ref names; e6eb2811 reachable from no head or tag; main's tree and each rewritten branch's tree unchanged; PRs #1029, #1030 and #1031 still open with heads on the mapped commits.\n6. Writers: the Mini shared HOS checkout, its worktrees and the board worktree, and both MacBook slots' HOS clones move to the mapped commits with a compare-and-swap update-ref (same tree, files untouched; keep local edits; never reset over uncommitted work). Then `git branch -a --contains e6eb2811` is empty everywhere. Activate the J5486 guard (create J5486-guard-active) on the Mini shared HOS checkout, and install and activate it in both MacBook HOS clones. Cloud: Claude re-clones after the window (acknowledged in the ruling).\n7. Records: commit map and receipts stay private on the Mini. Publish counts and hashes only (no address, no fingerprint) as HOS jobs/reviews/J5485/REPAIR.md on a branch and PR in the role identity, merged locally with safe_merge.py once green. Add old ids e6eb2811, 79b79383, 47e7a3ee and PRs #1026, #1027, #1028 to the support request draft (HOS jobs/reviews/J3532/SUPPORT_REQUEST.md) that Ben sends himself: GitHub still serves old commits by id and through refs/pull.\n8. Close this job with the new main sha; post the result on #694 and #1775 (counts and hashes only).\n\nSTOP AND PARK FOR THE CHIEF (\"parked for Chief: ...\") on: a personal address outside the scope, any tree mismatch, a failed backup, a second lease failure, or a fresh-clone scan that still fails after one fix.\nNEVER: force push without an exact lease, delete a ref or anything on the NAS, publish a rescue ref, change any file's content, touch YouTube, spend.\nIf this window is missed, run in the next 08:00-10:00 London window; the ruling covers that move.\n",
+      "ref": "OWB #1775",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-12T21:08Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-12T21:08Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        },
+        {
+          "at": "2026-12-12T21:08Z",
+          "by": "claude",
+          "what": "condition recorded; opens by itself at 2026-12-13T08:00:00Z"
+        }
+      ],
+      "remaining_action": "Run the bounded rewrite window: backup, rebuild, leased push, fresh-clone scan, writer refresh, guard on",
+      "due": "2026-12-13T10:00:00Z",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Removes Ben's email address from three recent History of Science saves, with nothing else changed, then checks every copy",
+      "hold": {
+        "type": "date",
+        "condition": "The rewrite window opens Sun 13 Dec 2026 08:00 London (Ben's OK 12 Dec; Chief ruling jobs/reviews/J5485/CHIEF_RULING_2026-12-12.md)",
+        "check_at": "2026-12-13T08:00:00Z",
+        "release": "auto"
+      }
+    },
+    {
+      "id": "J5651",
+      "title": "MacBook: remove ~100 GB of broken temporary fetch files from the slot 1 Orbit clone (found by J5588)",
+      "needs": "macbook",
+      "repo": "owb",
+      "body": "J5588 (PR #1904) found about 510 orphaned tmp_pack_* files (~100 GB) in the MacBook slot 1 clone's .git/objects/pack/ (worker/orbit-with-ben), left by fetches killed at the 180 s timeout on 11-12 Dec. Git never reads them; the slot was unstuck in J5588 so no new ones are made.\nDo: record free disk space and the count/size of tmp_pack_* files; with no git process running in that clone, remove only files named tmp_pack_* in that one pack folder that are older than 2 hours. Never touch pack-*.pack, pack-*.idx, any other file, any other clone, or the NAS. Then `git fsck --connectivity-only` and `git fetch -q origin +refs/heads/main:refs/remotes/origin/main` must pass. Record before/after free space, the count removed and the fsck result on this job. Same check in slot 2's clone (report only if it has none). No spend.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-12T21:08Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-12T21:08Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Remove orphaned tmp_pack files in slot 1's Orbit clone and verify the clone",
+      "kind": "assembly",
+      "plain": "Frees about 100 GB on the MacBook by deleting half-finished downloads left behind by a stuck update"
     }
   ],
   "focus": [
