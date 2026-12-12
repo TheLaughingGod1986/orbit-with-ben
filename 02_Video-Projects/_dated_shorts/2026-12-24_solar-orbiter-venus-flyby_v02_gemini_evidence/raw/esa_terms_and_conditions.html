@@ -1,0 +1,1825 @@
+<!DOCTYPE html>
+<html lang="EN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script>
+    (function () {
+        const temporaryHost = "new.esa.int";
+        const mainHost = "www.esa.int";
+
+        if (location.hostname !== temporaryHost) {
+            return;
+        }
+
+        const attributes = ["href", "action", "data-card-link", "data-url", "data-copy-url"];
+        const allowedTags = { href: ["A", "AREA"], action: ["FORM"] };
+        const selector = [
+            `a[href*="${mainHost}"]`,
+            `area[href*="${mainHost}"]`,
+            `form[action*="${mainHost}"]`,
+            `[data-card-link*="${mainHost}"]`,
+            `[data-url*="${mainHost}"]`,
+            `[data-copy-url*="${mainHost}"]`
+        ].join(",");
+        const encodedMainHost = encodeURIComponent(`https://${mainHost}`);
+        const encodedTarget = encodeURIComponent(`${location.protocol}//${location.host}`);
+
+        const rewriteUrl = (value) => {
+            let url;
+            try {
+                url = new URL(value, location.href);
+            } catch (error) {
+                return value;
+            }
+            if (url.hostname !== mainHost) {
+                return value;
+            }
+            url.protocol = location.protocol;
+            url.host = location.host;
+            return url.href;
+        };
+
+        const rewriteElement = (element) => {
+            for (const name of attributes) {
+                if (allowedTags[name] && !allowedTags[name].includes(element.tagName)) {
+                    continue;
+                }
+                const value = element.getAttribute(name);
+                if (!value || !value.includes(mainHost)) {
+                    continue;
+                }
+                if (value.includes(encodedMainHost)) {
+                    element.setAttribute(name, value.split(encodedMainHost).join(encodedTarget));
+                    continue;
+                }
+                const rewritten = rewriteUrl(value);
+                if (rewritten !== value) {
+                    element.setAttribute(name, rewritten);
+                }
+            }
+        };
+
+        const rewriteTree = (node) => {
+            if (node.nodeType !== 1) {
+                return;
+            }
+            rewriteElement(node);
+            for (const match of node.querySelectorAll(selector)) {
+                rewriteElement(match);
+            }
+        };
+
+        new MutationObserver((records) => {
+            for (const record of records) {
+                if (record.type === "attributes") {
+                    rewriteElement(record.target);
+                    continue;
+                }
+                for (const node of record.addedNodes) {
+                    rewriteTree(node);
+                }
+            }
+        }).observe(document.documentElement, {
+            childList: true,
+            subtree: true,
+            attributes: true,
+            attributeFilter: attributes
+        });
+
+        const rewriteEventPath = (event) => {
+            for (let node = event.target; node && node.nodeType === 1; node = node.parentNode) {
+                rewriteElement(node);
+            }
+        };
+
+        document.addEventListener("click", rewriteEventPath, true);
+        document.addEventListener("auxclick", rewriteEventPath, true);
+        document.addEventListener("contextmenu", rewriteEventPath, true);
+    })();
+</script>
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon.ico">
+
+                                
+                                
+                    
+            
+
+                                
+    <title>Terms and conditions</title>
+    <meta name="description" content="Terms and conditions" />
+<meta property="og:site_name" content="ESA" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://www.esa.int/terms-and-conditions" />
+<meta property="og:title" content="Terms and conditions" />
+<meta property="og:description" content="Terms and conditions" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Terms and conditions" />
+<meta name="twitter:description" content="Terms and conditions" />
+<meta property="og:image" content="https://media.esa.int/global/public/on-demand/image/2026/11/402598/image-thumb__402598__social_share/social-media-fallback.7e0ae546.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Social-media-fallback" />
+<meta name="twitter:image" content="https://media.esa.int/global/public/on-demand/image/2026/11/402598/image-thumb__402598__social_share/social-media-fallback.7e0ae546.jpg" />
+<meta name="twitter:image:alt" content="Social-media-fallback" />
+
+    <link href="/assets/css/styles.css" media="screen" rel="stylesheet" type="text/css" />
+    <script src="/assets/js/main.js" nonce="Lw7iIaZKMy+A5WpcVkoQY60ruyxUMmQK"></script>
+
+            <link rel="canonical" href="https://www.esa.int/terms-and-conditions" />
+    <link rel="alternate" hreflang="en" href="https://www.esa.int/terms-and-conditions" />
+    <link rel="alternate" hreflang="cs" href="https://www.esa.int/cs/terms-and-conditions" />
+    <link rel="alternate" hreflang="nl" href="https://www.esa.int/nl/terms-and-conditions" />
+    <link rel="alternate" hreflang="et" href="https://www.esa.int/et/terms-and-conditions" />
+    <link rel="alternate" hreflang="fi" href="https://www.esa.int/fi/terms-and-conditions" />
+    <link rel="alternate" hreflang="fr" href="https://www.esa.int/fr/terms-and-conditions" />
+    <link rel="alternate" hreflang="ga" href="https://www.esa.int/ga/terms-and-conditions" />
+    <link rel="alternate" hreflang="de" href="https://www.esa.int/de/terms-and-conditions" />
+    <link rel="alternate" hreflang="el" href="https://www.esa.int/el/terms-and-conditions" />
+    <link rel="alternate" hreflang="hu" href="https://www.esa.int/hu/terms-and-conditions" />
+    <link rel="alternate" hreflang="it" href="https://www.esa.int/it/terms-and-conditions" />
+    <link rel="alternate" hreflang="pl" href="https://www.esa.int/pl/terms-and-conditions" />
+    <link rel="alternate" hreflang="pt" href="https://www.esa.int/pt/terms-and-conditions" />
+    <link rel="alternate" hreflang="ro" href="https://www.esa.int/ro/terms-and-conditions" />
+    <link rel="alternate" hreflang="sl" href="https://www.esa.int/sl/terms-and-conditions" />
+    <link rel="alternate" hreflang="es" href="https://www.esa.int/es/terms-and-conditions" />
+    <link rel="alternate" hreflang="sv" href="https://www.esa.int/sv/terms-and-conditions" />
+    <link rel="alternate" hreflang="nb" href="https://www.esa.int/nb/terms-and-conditions" />
+    <link rel="alternate" hreflang="da" href="https://www.esa.int/da/terms-and-conditions" />
+    <link rel="alternate" hreflang="x-default" href="https://www.esa.int/terms-and-conditions" />
+
+</head>
+
+<body>
+        
+    
+        
+    
+
+<div class="modal-overlay" id="languageModal" role="dialog" aria-modal="true" aria-labelledby="languageModalTitle" tabindex="-1" data-languages-url="/urls/dataobject/sections/en/object/160570">
+  <div class="modal language-window light-component is-loading">
+      <button class="close button--interactive-icon" aria-label="Close language modal">
+        <span class="icon">
+  <span class="icon__element">
+    <i class="icon-esa-close" aria-hidden="true"></i>
+  </span>
+</span>      </button>
+    <div class="language-window__loader" data-language-loader role="status" aria-live="polite">
+      <span class="language-window__spinner" aria-hidden="true"></span>
+      <span class="sr-only">Loading languages</span>
+    </div>
+    <div class="container">
+      <div class="row">
+        <div class="col-12 language-window__header">
+                          
+
+
+  
+<h2 class="title language-window__header--title" id="languageModalTitle">
+      Select your language
+        </h2>
+                        <p class="language-window__header--paragraph">
+              <span class="current-language"></span>
+              is your current language. Based on your location, would you like to switch to
+              <span class="recommended-language"></span>?
+            </p>
+          <div class="col-12 language-window__buttons-wrapper" data-language-buttons></div>
+        </div>
+      </div>
+
+      <div class="row language-window__languages-wrapper">
+        <div class="col-12">
+                          
+
+
+  
+<h3 class="title language-window__languages-wrapper--title">
+      All languages
+        </h3>
+                                      <p class="language-window__languages-wrapper--paragraph">
+                To provide broader language access, some content is AI-translated.
+              </p>
+                    </div>
+        <div class="col-12">
+            <ul class="language-window__languages-wrapper--language-grid" data-languages-grid></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+    
+            
+<a href="#main" class="skip-link">Skip to content</a>
+
+<header class="header">
+	<div class="header__container">
+		<div class="header__left">
+			<a href="/" class="header__logo">
+				<img src="/assets/images/ESA_white_logo.png" alt="Alternative Text" width="92" height="36"/>
+			</a>
+							<nav class="header__nav">
+					<ul class="header__nav-list">
+						                            <li class="header__nav-item">
+                                                                    <button type="button" class="button header__nav-link" data-mega-menu="mega_menu__0" aria-expanded="false" aria-controls="mega-menu-mega_menu__0">
+                                        about us
+                                    </button>
+                                    
+    <div class="mega-menu__panel" id="mega-menu-mega_menu__0" data-mega-panel="mega_menu__0" aria-hidden="true">
+        <div class="mega-menu__container">
+            <div class="mega-menu__columns">
+                                    <div class="mega-menu__column">
+                                                                                    <div class="mega-menu__group">
+                                    <a href="/about-us/who-we-are" class="mega-menu__column-title">
+                                        <span>who we are</span>
+                                    </a>
+                                                                            <ul class="mega-menu__links">
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/about-us/who-we-are/mission-vision" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>Mission</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/about-us/who-we-are/leadership-and-people" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>Leadership and People</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/about-us/who-we-are/member-states" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>Member States</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/about-us/who-we-are/history" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>History</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/about-us/who-we-are/governance" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>Governance</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                    </ul>
+                                                                    </div>
+                                                                        </div>
+                                    <div class="mega-menu__column">
+                                                                                    <div class="mega-menu__group">
+                                    <a href="/about-us/directorates" class="mega-menu__column-title">
+                                        <span>ESA Directorates</span>
+                                    </a>
+                                                                            <ul class="mega-menu__links">
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/directorates/about-us/directorates/commercialisation-and-industry-partnership" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>Commercialisation and Industry Partnership</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/directorates/about-us/directorates/controlling-finance-and-operational-procurement" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>Controlling, Finance and Operational Procurement</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/directorates/about-us/directorates/earth-observation-programmes" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>Earth Observation Programmes</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/directorates/about-us/directorates/human-and-robotic-exploration" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>Human and Robotic Exploration</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/directorates/about-us/directorates/operations" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>Operations</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/directorates/about-us/directorates/resilience-navigation-and-connectivity" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>Resilience, Navigation and Connectivity</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/directorates/about-us/directorates/resources-and-services" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>Resources and Services</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/directorates/about-us/directorates/science" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>Science</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/directorates/about-us/directorates/space-transportation" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>Space Transportation</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/directorates/about-us/directorates/strategy-legal-and-external-matters" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>Strategy, Legal and External Matters</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/directorates/about-us/directorates/technology-engineering-and-quality" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>Technology, Engineering and Quality</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                    </ul>
+                                                                    </div>
+                                                                        </div>
+                                    <div class="mega-menu__column">
+                                                                                    <div class="mega-menu__group">
+                                    <a href="/about-us/meet-us" class="mega-menu__column-title">
+                                        <span>Meet Us</span>
+                                    </a>
+                                                                            <ul class="mega-menu__links">
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/about-us/meet-us/visit-esa" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>ESA establishments</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/about-us/meet-us/strategic-events" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>Strategic Events</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/about-us/meet-us/public-events" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>Public Events</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/about-us/meet-us/exhibitions" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>Exhibitions</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/about-us/meet-us/discover-esa-virtually" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>Discover ESA virtually</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                    </ul>
+                                                                    </div>
+                                                                        </div>
+                                    <div class="mega-menu__column">
+                                                                                    <a href="/about-us/publications" 
+                                   class="mega-menu__standalone-link"
+                                   >
+                                    <span>Publications</span>
+                                                                    </a>
+                                                                                                                <a href="https://brand.esa.int/" 
+                                   class="mega-menu__standalone-link"
+                                    target="_blank" rel="noopener noreferrer">
+                                    <span>Brand Centre</span>
+                                                                            <span class="icon-esa-arrow-up mega-menu__link-icon" aria-hidden="true"></span>
+                                        <span class="sr-only">(Opens in a new window)</span>
+                                                                    </a>
+                                                                                                                <a href="/about-us/esa-partnerships-and-brand-licensing" 
+                                   class="mega-menu__standalone-link"
+                                   >
+                                    <span>ESA Partnership and Brand Licensing</span>
+                                                                    </a>
+                                                                                                                <a href="/about-us/merchandising" 
+                                   class="mega-menu__standalone-link"
+                                   >
+                                    <span>Merchandising</span>
+                                                                    </a>
+                                                                        </div>
+                            </div>
+
+                    </div>
+    </div>
+                                                            </li>
+						                            <li class="header__nav-item">
+                                                                    <button type="button" class="button header__nav-link" data-mega-menu="mega_menu__1" aria-expanded="false" aria-controls="mega-menu-mega_menu__1">
+                                        what we do
+                                    </button>
+                                    
+    <div class="mega-menu__panel" id="mega-menu-mega_menu__1" data-mega-panel="mega_menu__1" aria-hidden="true">
+        <div class="mega-menu__container">
+            <div class="mega-menu__columns">
+                                    <div class="mega-menu__column">
+                                                                                    <a href="/what-we-do/our-missions" 
+                                   class="mega-menu__standalone-link"
+                                   >
+                                    <span>our missions</span>
+                                                                    </a>
+                                                                                                                <a href="/what-we-do/astronauts" 
+                                   class="mega-menu__standalone-link"
+                                   >
+                                    <span>Astronauts</span>
+                                                                    </a>
+                                                                        </div>
+                                    <div class="mega-menu__column">
+                                                                                    <div class="mega-menu__group">
+                                    <a href="/what-we-do/explore-discover-space" class="mega-menu__column-title">
+                                        <span>Explore &amp; Discover Space</span>
+                                    </a>
+                                                                            <ul class="mega-menu__links">
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/what-we-do/explore-discover-space/earth" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>Earth</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/what-we-do/explore-discover-space/around-earth" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>Around Earth</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/what-we-do/explore-discover-space/moon" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>Moon</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/what-we-do/explore-discover-space/mars" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>Mars</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/what-we-do/explore-discover-space/solar-system" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>Solar System</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/what-we-do/explore-discover-space/our-galaxy" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>Our galaxy</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/what-we-do/explore-discover-space/universe" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>Universe</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                    </ul>
+                                                                    </div>
+                                                                        </div>
+                                    <div class="mega-menu__column">
+                                                                                    <div class="mega-menu__group">
+                                    <a href="/what-we-do/space-for-europe" class="mega-menu__column-title">
+                                        <span>space for europe</span>
+                                    </a>
+                                                                            <ul class="mega-menu__links">
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/what-we-do/space-for-europe/ensuring-european-resilience" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>Ensuring European resilience</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/what-we-do/space-for-europe/esa-for-the-european-union" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>ESA for the European Union</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/what-we-do/space-for-europe/boosting-european-competitiveness" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>Boosting European competitiveness</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/what-we-do/space-for-europe/satellites-in-everyday-life" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>Satellites in everyday life</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/what-we-do/space-for-europe/satellites-for-emergencies" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>Satellities for emergencies</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                    </ul>
+                                                                    </div>
+                                                                        </div>
+                                    <div class="mega-menu__column">
+                                                                                    <div class="mega-menu__group">
+                                    <a href="/what-we-do/engineering-the-future" class="mega-menu__column-title">
+                                        <span>Engineering the Future</span>
+                                    </a>
+                                                                            <ul class="mega-menu__links">
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/what-we-do/engineering-the-future/research-and-development" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>Research and development</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/what-we-do/engineering-the-future/ground-facilities" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>Ground facilities</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                    </ul>
+                                                                    </div>
+                                                                                                                <a href="/what-we-do/space-transportation" 
+                                   class="mega-menu__standalone-link"
+                                   >
+                                    <span>space transportation</span>
+                                                                    </a>
+                                                                                                                <a href="/what-we-do/sustainability-activities" 
+                                   class="mega-menu__standalone-link"
+                                   >
+                                    <span>Sustainability</span>
+                                                                    </a>
+                                                                        </div>
+                            </div>
+
+                    </div>
+    </div>
+                                                            </li>
+						                            <li class="header__nav-item">
+                                                                    <button type="button" class="button header__nav-link" data-mega-menu="mega_menu__2" aria-expanded="false" aria-controls="mega-menu-mega_menu__2">
+                                        careers
+                                    </button>
+                                    
+    <div class="mega-menu__panel" id="mega-menu-mega_menu__2" data-mega-panel="mega_menu__2" aria-hidden="true">
+        <div class="mega-menu__container">
+            <div class="mega-menu__columns">
+                                    <div class="mega-menu__column">
+                                                                                    <a href="/careers/careers" 
+                                   class="mega-menu__standalone-link"
+                                   >
+                                    <span>Careers at ESA</span>
+                                                                    </a>
+                                                                                                                <div class="mega-menu__group">
+                                    <a href="/careers/careers/launch-your-career" class="mega-menu__column-title">
+                                        <span>Launch your career</span>
+                                    </a>
+                                                                            <ul class="mega-menu__links">
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/careers/careers/launch-your-career/entry-level-programmes" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>Entry-level programmes</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/careers/careers/launch-your-career/professionals" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>Professionals</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/careers/careers/launch-your-career/find-your-path-with-esa" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>Find your path</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/careers/careers/joining-esa/meet-our-teams" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>Meet our teams</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="https://jobs.esa.int/" 
+                                                       class="mega-menu__link"
+                                                        target="_blank" rel="noopener noreferrer">
+                                                        <span>Apply now</span>
+                                                                                                                    <span class="icon-esa-arrow-up mega-menu__link-icon" aria-hidden="true"></span>
+                                                            <span class="sr-only">(Opens in a new window)</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                    </ul>
+                                                                    </div>
+                                                                        </div>
+                            </div>
+
+                    </div>
+    </div>
+                                                            </li>
+						                            <li class="header__nav-item">
+                                                                    <button type="button" class="button header__nav-link" data-mega-menu="mega_menu__3" aria-expanded="false" aria-controls="mega-menu-mega_menu__3">
+                                        education
+                                    </button>
+                                    
+    <div class="mega-menu__panel" id="mega-menu-mega_menu__3" data-mega-panel="mega_menu__3" aria-hidden="true">
+        <div class="mega-menu__container">
+            <div class="mega-menu__columns">
+                                    <div class="mega-menu__column">
+                                                                                    <a href="https://www.esa.int/Education" 
+                                   class="mega-menu__standalone-link"
+                                    target="_blank" rel="noopener noreferrer">
+                                    <span>Education</span>
+                                                                            <span class="icon-esa-arrow-up mega-menu__link-icon" aria-hidden="true"></span>
+                                        <span class="sr-only">(Opens in a new window)</span>
+                                                                    </a>
+                                                                                                                <a href="https://kids.esa.int/" 
+                                   class="mega-menu__standalone-link"
+                                    target="_blank" rel="noopener noreferrer">
+                                    <span>Kids</span>
+                                                                            <span class="icon-esa-arrow-up mega-menu__link-icon" aria-hidden="true"></span>
+                                        <span class="sr-only">(Opens in a new window)</span>
+                                                                    </a>
+                                                                        </div>
+                            </div>
+
+                    </div>
+    </div>
+                                                            </li>
+						                            <li class="header__nav-item">
+                                                                    <button type="button" class="button header__nav-link" data-mega-menu="mega_menu__4" aria-expanded="false" aria-controls="mega-menu-mega_menu__4">
+                                        business
+                                    </button>
+                                    
+    <div class="mega-menu__panel" id="mega-menu-mega_menu__4" data-mega-panel="mega_menu__4" aria-hidden="true">
+        <div class="mega-menu__container">
+            <div class="mega-menu__columns">
+                                    <div class="mega-menu__column">
+                                                                                    <div class="mega-menu__group">
+                                    <a href="/business/business-with-esa" class="mega-menu__column-title">
+                                        <span>Business with esa</span>
+                                    </a>
+                                                                            <ul class="mega-menu__links">
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/business/business-with-esa/how-to-work-with-us" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>How to work with us</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/business/business-with-esa/programmes-and-opportunities" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>Programmes and opportunities</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/business/business-with-esa/sme-support" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>SME Support</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="https://learninghub.esa.int/" 
+                                                       class="mega-menu__link"
+                                                        target="_blank" rel="noopener noreferrer">
+                                                        <span>Industry training Learning Hub</span>
+                                                                                                                    <span class="icon-esa-arrow-up mega-menu__link-icon" aria-hidden="true"></span>
+                                                            <span class="sr-only">(Opens in a new window)</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                    </ul>
+                                                                    </div>
+                                                                        </div>
+                            </div>
+
+                    </div>
+    </div>
+                                                            </li>
+						                            <li class="header__nav-item">
+                                                                    <button type="button" class="button header__nav-link" data-mega-menu="mega_menu__5" aria-expanded="false" aria-controls="mega-menu-mega_menu__5">
+                                        News &amp; Media
+                                    </button>
+                                    
+    <div class="mega-menu__panel" id="mega-menu-mega_menu__5" data-mega-panel="mega_menu__5" aria-hidden="true">
+        <div class="mega-menu__container">
+            <div class="mega-menu__columns">
+                                    <div class="mega-menu__column">
+                                                                                    <a href="/news-media/news" 
+                                   class="mega-menu__standalone-link"
+                                   >
+                                    <span>News</span>
+                                                                    </a>
+                                                                                                                <a href="/news-media/calendar" 
+                                   class="mega-menu__standalone-link"
+                                   >
+                                    <span>Calendar</span>
+                                                                    </a>
+                                                                        </div>
+                                    <div class="mega-menu__column">
+                                                                                    <div class="mega-menu__group">
+                                    <a href="/news-media/media" class="mega-menu__column-title">
+                                        <span>Media</span>
+                                    </a>
+                                                                            <ul class="mega-menu__links">
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/news-media/media/media-advisories" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>Media advisories</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/news-media/media/statements" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>Statements</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/news-media/media/media-kits" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>Media kits</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/news-media/media/contacts" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>Contacts</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                    </ul>
+                                                                    </div>
+                                                                        </div>
+                                    <div class="mega-menu__column">
+                                                                                    <div class="mega-menu__group">
+                                    <a href="/news-media/multimedia" class="mega-menu__column-title">
+                                        <span>Multimedia</span>
+                                    </a>
+                                                                            <ul class="mega-menu__links">
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/news-media/multimedia/images" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>Images</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                            <li class="mega-menu__link-item">
+                                                    <a href="/news-media/multimedia/videos" 
+                                                       class="mega-menu__link"
+                                                       >
+                                                        <span>Videos</span>
+                                                                                                            </a>
+                                                </li>
+                                                                                    </ul>
+                                                                    </div>
+                                                                        </div>
+                            </div>
+
+                    </div>
+    </div>
+                                                            </li>
+											</ul>
+				</nav>
+					</div>
+		<div class="header__right">
+			<div class="header__tools">
+				<button type="button" class="button header__search" aria-label="Aria Label" aria-expanded="false" aria-controls="header-search-panel">
+					<span class="icon-esa-search" aria-hidden="true"></span>
+				</button>
+				<div class="header__language-wrapper">
+					<button type="button" class="button header__language" aria-label="EN, Select language" data-modal-trigger="languageModal" aria-controls="languageModal">
+						<span class="icon-esa-lang" aria-hidden="true"></span>
+						<span class="header__language-code" aria-hidden="true">EN</span>
+					</button>
+									</div>
+			</div>
+			<div class="header__cta">
+				  <a href="https://watch.esa.int/"      class="button header__cta-button header__cta-button--watch"
+            	       target="_blank"	      	       rel="noopener noreferrer"	      >
+      <span>Watch</span>      <span class="icon-esa-play-circle" aria-hidden="true"></span>
+              <span class="sr-only">(Opens in a new window)</span>
+        </a>
+				  <a href="https://shop.esa.int/"      class="button header__cta-button header__cta-button--shop"
+            	       target="_blank"	      	       rel="noopener noreferrer"	      >
+      <span>Shop</span>      <span class="icon-esa-shop" aria-hidden="true"></span>
+              <span class="sr-only">(Opens in a new window)</span>
+        </a>
+			</div>
+			<div class="header__cta-icons">
+				  <a href="https://watch.esa.int/"      class="button header__cta-icon"
+            aria-label="watch"	       target="_blank"	      	       rel="noopener noreferrer"	      >
+            <span class="icon-esa-watch" aria-hidden="true"></span>
+              <span class="sr-only">(Opens in a new window)</span>
+        </a>
+				  <a href="https://shop.esa.int/"      class="button header__cta-icon"
+            aria-label="shop"	       target="_blank"	      	       rel="noopener noreferrer"	      >
+            <span class="icon-esa-shop" aria-hidden="true"></span>
+              <span class="sr-only">(Opens in a new window)</span>
+        </a>
+			</div>
+			<button type="button" class="header__menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+				<span class="header__menu-toggle-bar"></span>
+				<span class="header__menu-toggle-bar"></span>
+				<span class="header__menu-toggle-bar"></span>
+			</button>
+		</div>
+	</div>
+	
+    <nav class="mobile-menu" id="mobile-menu"  aria-hidden="true">
+        <ul class="mobile-menu__list">
+                            <li class="mobile-menu__item mobile-menu__item--main has-children">
+                                            <button type="button" class="mobile-menu__link" aria-expanded="false" aria-controls="mobile-submenu-mega_menu__0">
+                            <span>about us</span>
+                            <span class="icon-esa-arrows-down mobile-menu__icon" aria-hidden="true"></span>
+                        </button>
+                                                    <ul class="mobile-menu__submenu" id="mobile-submenu-mega_menu__0">
+                                                                                                                                                                                            <li class="mobile-menu__subitem mobile-menu__subitem--parent has-children">
+                                                                                                                                                        <div class="mobile-menu__sublink-split">
+                                                        <a href="/about-us/who-we-are" class="mobile-menu__sublink mobile-menu__sublink--text">
+                                                            <span>who we are</span>
+                                                        </a>
+                                                        <button type="button" class="mobile-menu__sublink mobile-menu__sublink--toggle" aria-expanded="false" aria-controls="mobile-subsubmenu-mega_menu__0-1" aria-label="Toggle submenu who we are">
+                                                                                                                        <span class="local-menu__icon" aria-hidden="true"></span>
+                                                        </button>
+                                                    </div>
+                                                                                                            <ul class="mobile-menu__subsubmenu" id="mobile-subsubmenu-mega_menu__0-1">
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/about-us/who-we-are/mission-vision" class="mobile-menu__subsublink">
+                                                                        <span>Mission</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/about-us/who-we-are/leadership-and-people" class="mobile-menu__subsublink">
+                                                                        <span>Leadership and People</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/about-us/who-we-are/member-states" class="mobile-menu__subsublink">
+                                                                        <span>Member States</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/about-us/who-we-are/history" class="mobile-menu__subsublink">
+                                                                        <span>History</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/about-us/who-we-are/governance" class="mobile-menu__subsublink">
+                                                                        <span>Governance</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                    </ul>
+                                                                                                                                                </li>
+                                                                                                                                                                <li class="mobile-menu__subitem mobile-menu__subitem--parent has-children">
+                                                                                                                                                        <div class="mobile-menu__sublink-split">
+                                                        <a href="/about-us/directorates" class="mobile-menu__sublink mobile-menu__sublink--text">
+                                                            <span>ESA Directorates</span>
+                                                        </a>
+                                                        <button type="button" class="mobile-menu__sublink mobile-menu__sublink--toggle" aria-expanded="false" aria-controls="mobile-subsubmenu-mega_menu__0-2" aria-label="Toggle submenu ESA Directorates">
+                                                                                                                        <span class="local-menu__icon" aria-hidden="true"></span>
+                                                        </button>
+                                                    </div>
+                                                                                                            <ul class="mobile-menu__subsubmenu" id="mobile-subsubmenu-mega_menu__0-2">
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/directorates/about-us/directorates/commercialisation-and-industry-partnership" class="mobile-menu__subsublink">
+                                                                        <span>Commercialisation and Industry Partnership</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/directorates/about-us/directorates/controlling-finance-and-operational-procurement" class="mobile-menu__subsublink">
+                                                                        <span>Controlling, Finance and Operational Procurement</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/directorates/about-us/directorates/earth-observation-programmes" class="mobile-menu__subsublink">
+                                                                        <span>Earth Observation Programmes</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/directorates/about-us/directorates/human-and-robotic-exploration" class="mobile-menu__subsublink">
+                                                                        <span>Human and Robotic Exploration</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/directorates/about-us/directorates/operations" class="mobile-menu__subsublink">
+                                                                        <span>Operations</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/directorates/about-us/directorates/resilience-navigation-and-connectivity" class="mobile-menu__subsublink">
+                                                                        <span>Resilience, Navigation and Connectivity</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/directorates/about-us/directorates/resources-and-services" class="mobile-menu__subsublink">
+                                                                        <span>Resources and Services</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/directorates/about-us/directorates/science" class="mobile-menu__subsublink">
+                                                                        <span>Science</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/directorates/about-us/directorates/space-transportation" class="mobile-menu__subsublink">
+                                                                        <span>Space Transportation</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/directorates/about-us/directorates/strategy-legal-and-external-matters" class="mobile-menu__subsublink">
+                                                                        <span>Strategy, Legal and External Matters</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/directorates/about-us/directorates/technology-engineering-and-quality" class="mobile-menu__subsublink">
+                                                                        <span>Technology, Engineering and Quality</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                    </ul>
+                                                                                                                                                </li>
+                                                                                                                                                                <li class="mobile-menu__subitem mobile-menu__subitem--parent has-children">
+                                                                                                                                                        <div class="mobile-menu__sublink-split">
+                                                        <a href="/about-us/meet-us" class="mobile-menu__sublink mobile-menu__sublink--text">
+                                                            <span>Meet Us</span>
+                                                        </a>
+                                                        <button type="button" class="mobile-menu__sublink mobile-menu__sublink--toggle" aria-expanded="false" aria-controls="mobile-subsubmenu-mega_menu__0-3" aria-label="Toggle submenu Meet Us">
+                                                                                                                        <span class="local-menu__icon" aria-hidden="true"></span>
+                                                        </button>
+                                                    </div>
+                                                                                                            <ul class="mobile-menu__subsubmenu" id="mobile-subsubmenu-mega_menu__0-3">
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/about-us/meet-us/visit-esa" class="mobile-menu__subsublink">
+                                                                        <span>ESA establishments</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/about-us/meet-us/strategic-events" class="mobile-menu__subsublink">
+                                                                        <span>Strategic Events</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/about-us/meet-us/public-events" class="mobile-menu__subsublink">
+                                                                        <span>Public Events</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/about-us/meet-us/exhibitions" class="mobile-menu__subsublink">
+                                                                        <span>Exhibitions</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/about-us/meet-us/discover-esa-virtually" class="mobile-menu__subsublink">
+                                                                        <span>Discover ESA virtually</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                    </ul>
+                                                                                                                                                </li>
+                                                                                                                                                                <li class="mobile-menu__subitem mobile-menu__subitem--orphan">
+                                                                                                    <a href="/about-us/publications" class="mobile-menu__sublink">
+                                                        <span>Publications</span>
+                                                        <span class="icon-esa-arrows-down mobile-menu__icon mobile-menu__icon--right" aria-hidden="true"></span>
+                                                    </a>
+                                                                                            </li>
+                                                                                    <li class="mobile-menu__subitem mobile-menu__subitem--external">
+                                                                                                    <a href="https://brand.esa.int/" class="mobile-menu__sublink" target="_blank" rel="noopener noreferrer">
+                                                        <span>Brand Centre</span>
+                                                        <span class="icon-esa-arrow-up mobile-menu__icon" aria-hidden="true"></span>
+                                                        <span class="sr-only">(Opens in a new window)</span>
+                                                    </a>
+                                                                                            </li>
+                                                                                    <li class="mobile-menu__subitem mobile-menu__subitem--orphan">
+                                                                                                    <a href="/about-us/esa-partnerships-and-brand-licensing" class="mobile-menu__sublink">
+                                                        <span>ESA Partnership and Brand Licensing</span>
+                                                        <span class="icon-esa-arrows-down mobile-menu__icon mobile-menu__icon--right" aria-hidden="true"></span>
+                                                    </a>
+                                                                                            </li>
+                                                                                    <li class="mobile-menu__subitem mobile-menu__subitem--orphan">
+                                                                                                    <a href="/about-us/merchandising" class="mobile-menu__sublink">
+                                                        <span>Merchandising</span>
+                                                        <span class="icon-esa-arrows-down mobile-menu__icon mobile-menu__icon--right" aria-hidden="true"></span>
+                                                    </a>
+                                                                                            </li>
+                                                                                                                                                                        </ul>
+                                                            </li>
+                            <li class="mobile-menu__item mobile-menu__item--main has-children">
+                                            <button type="button" class="mobile-menu__link" aria-expanded="false" aria-controls="mobile-submenu-mega_menu__1">
+                            <span>what we do</span>
+                            <span class="icon-esa-arrows-down mobile-menu__icon" aria-hidden="true"></span>
+                        </button>
+                                                    <ul class="mobile-menu__submenu" id="mobile-submenu-mega_menu__1">
+                                                                                                                                                                                            <li class="mobile-menu__subitem mobile-menu__subitem--orphan">
+                                                                                                    <a href="/what-we-do/our-missions" class="mobile-menu__sublink">
+                                                        <span>our missions</span>
+                                                        <span class="icon-esa-arrows-down mobile-menu__icon mobile-menu__icon--right" aria-hidden="true"></span>
+                                                    </a>
+                                                                                            </li>
+                                                                                    <li class="mobile-menu__subitem mobile-menu__subitem--orphan">
+                                                                                                    <a href="/what-we-do/astronauts" class="mobile-menu__sublink">
+                                                        <span>Astronauts</span>
+                                                        <span class="icon-esa-arrows-down mobile-menu__icon mobile-menu__icon--right" aria-hidden="true"></span>
+                                                    </a>
+                                                                                            </li>
+                                                                                                                                                                <li class="mobile-menu__subitem mobile-menu__subitem--parent has-children">
+                                                                                                                                                        <div class="mobile-menu__sublink-split">
+                                                        <a href="/what-we-do/explore-discover-space" class="mobile-menu__sublink mobile-menu__sublink--text">
+                                                            <span>Explore &amp; Discover Space</span>
+                                                        </a>
+                                                        <button type="button" class="mobile-menu__sublink mobile-menu__sublink--toggle" aria-expanded="false" aria-controls="mobile-subsubmenu-mega_menu__1-1" aria-label="Toggle submenu Explore &amp; Discover Space">
+                                                                                                                        <span class="local-menu__icon" aria-hidden="true"></span>
+                                                        </button>
+                                                    </div>
+                                                                                                            <ul class="mobile-menu__subsubmenu" id="mobile-subsubmenu-mega_menu__1-1">
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/what-we-do/explore-discover-space/earth" class="mobile-menu__subsublink">
+                                                                        <span>Earth</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/what-we-do/explore-discover-space/around-earth" class="mobile-menu__subsublink">
+                                                                        <span>Around Earth</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/what-we-do/explore-discover-space/moon" class="mobile-menu__subsublink">
+                                                                        <span>Moon</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/what-we-do/explore-discover-space/mars" class="mobile-menu__subsublink">
+                                                                        <span>Mars</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/what-we-do/explore-discover-space/solar-system" class="mobile-menu__subsublink">
+                                                                        <span>Solar System</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/what-we-do/explore-discover-space/our-galaxy" class="mobile-menu__subsublink">
+                                                                        <span>Our galaxy</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/what-we-do/explore-discover-space/universe" class="mobile-menu__subsublink">
+                                                                        <span>Universe</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                    </ul>
+                                                                                                                                                </li>
+                                                                                                                                                                <li class="mobile-menu__subitem mobile-menu__subitem--parent has-children">
+                                                                                                                                                        <div class="mobile-menu__sublink-split">
+                                                        <a href="/what-we-do/space-for-europe" class="mobile-menu__sublink mobile-menu__sublink--text">
+                                                            <span>space for europe</span>
+                                                        </a>
+                                                        <button type="button" class="mobile-menu__sublink mobile-menu__sublink--toggle" aria-expanded="false" aria-controls="mobile-subsubmenu-mega_menu__1-2" aria-label="Toggle submenu space for europe">
+                                                                                                                        <span class="local-menu__icon" aria-hidden="true"></span>
+                                                        </button>
+                                                    </div>
+                                                                                                            <ul class="mobile-menu__subsubmenu" id="mobile-subsubmenu-mega_menu__1-2">
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/what-we-do/space-for-europe/ensuring-european-resilience" class="mobile-menu__subsublink">
+                                                                        <span>Ensuring European resilience</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/what-we-do/space-for-europe/esa-for-the-european-union" class="mobile-menu__subsublink">
+                                                                        <span>ESA for the European Union</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/what-we-do/space-for-europe/boosting-european-competitiveness" class="mobile-menu__subsublink">
+                                                                        <span>Boosting European competitiveness</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/what-we-do/space-for-europe/satellites-in-everyday-life" class="mobile-menu__subsublink">
+                                                                        <span>Satellites in everyday life</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/what-we-do/space-for-europe/satellites-for-emergencies" class="mobile-menu__subsublink">
+                                                                        <span>Satellities for emergencies</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                    </ul>
+                                                                                                                                                </li>
+                                                                                                                                                                <li class="mobile-menu__subitem mobile-menu__subitem--parent has-children">
+                                                                                                                                                        <div class="mobile-menu__sublink-split">
+                                                        <a href="/what-we-do/engineering-the-future" class="mobile-menu__sublink mobile-menu__sublink--text">
+                                                            <span>Engineering the Future</span>
+                                                        </a>
+                                                        <button type="button" class="mobile-menu__sublink mobile-menu__sublink--toggle" aria-expanded="false" aria-controls="mobile-subsubmenu-mega_menu__1-3" aria-label="Toggle submenu Engineering the Future">
+                                                                                                                        <span class="local-menu__icon" aria-hidden="true"></span>
+                                                        </button>
+                                                    </div>
+                                                                                                            <ul class="mobile-menu__subsubmenu" id="mobile-subsubmenu-mega_menu__1-3">
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/what-we-do/engineering-the-future/research-and-development" class="mobile-menu__subsublink">
+                                                                        <span>Research and development</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/what-we-do/engineering-the-future/ground-facilities" class="mobile-menu__subsublink">
+                                                                        <span>Ground facilities</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                    </ul>
+                                                                                                                                                </li>
+                                                                                    <li class="mobile-menu__subitem mobile-menu__subitem--orphan">
+                                                                                                    <a href="/what-we-do/space-transportation" class="mobile-menu__sublink">
+                                                        <span>space transportation</span>
+                                                        <span class="icon-esa-arrows-down mobile-menu__icon mobile-menu__icon--right" aria-hidden="true"></span>
+                                                    </a>
+                                                                                            </li>
+                                                                                    <li class="mobile-menu__subitem mobile-menu__subitem--orphan">
+                                                                                                    <a href="/what-we-do/sustainability-activities" class="mobile-menu__sublink">
+                                                        <span>Sustainability</span>
+                                                        <span class="icon-esa-arrows-down mobile-menu__icon mobile-menu__icon--right" aria-hidden="true"></span>
+                                                    </a>
+                                                                                            </li>
+                                                                                                                                                                        </ul>
+                                                            </li>
+                            <li class="mobile-menu__item mobile-menu__item--main has-children">
+                                            <button type="button" class="mobile-menu__link" aria-expanded="false" aria-controls="mobile-submenu-mega_menu__2">
+                            <span>careers</span>
+                            <span class="icon-esa-arrows-down mobile-menu__icon" aria-hidden="true"></span>
+                        </button>
+                                                    <ul class="mobile-menu__submenu" id="mobile-submenu-mega_menu__2">
+                                                                                                                                                                                            <li class="mobile-menu__subitem mobile-menu__subitem--orphan">
+                                                                                                    <a href="/careers/careers" class="mobile-menu__sublink">
+                                                        <span>Careers at ESA</span>
+                                                        <span class="icon-esa-arrows-down mobile-menu__icon mobile-menu__icon--right" aria-hidden="true"></span>
+                                                    </a>
+                                                                                            </li>
+                                                                                    <li class="mobile-menu__subitem mobile-menu__subitem--parent has-children">
+                                                                                                                                                        <div class="mobile-menu__sublink-split">
+                                                        <a href="/careers/careers/launch-your-career" class="mobile-menu__sublink mobile-menu__sublink--text">
+                                                            <span>Launch your career</span>
+                                                        </a>
+                                                        <button type="button" class="mobile-menu__sublink mobile-menu__sublink--toggle" aria-expanded="false" aria-controls="mobile-subsubmenu-mega_menu__2-1" aria-label="Toggle submenu Launch your career">
+                                                                                                                        <span class="local-menu__icon" aria-hidden="true"></span>
+                                                        </button>
+                                                    </div>
+                                                                                                            <ul class="mobile-menu__subsubmenu" id="mobile-subsubmenu-mega_menu__2-1">
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/careers/careers/launch-your-career/entry-level-programmes" class="mobile-menu__subsublink">
+                                                                        <span>Entry-level programmes</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/careers/careers/launch-your-career/professionals" class="mobile-menu__subsublink">
+                                                                        <span>Professionals</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/careers/careers/launch-your-career/find-your-path-with-esa" class="mobile-menu__subsublink">
+                                                                        <span>Find your path</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/careers/careers/joining-esa/meet-our-teams" class="mobile-menu__subsublink">
+                                                                        <span>Meet our teams</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="https://jobs.esa.int/" class="mobile-menu__subsublink" target="_blank" rel="noopener noreferrer">
+                                                                        <span>Apply now</span>
+                                                                                                                                                    <span class="icon-esa-arrow-up mobile-menu__icon" aria-hidden="true"></span>
+                                                                            <span class="sr-only">(Opens in a new window)</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                    </ul>
+                                                                                                                                                </li>
+                                                                                                                                                                        </ul>
+                                                            </li>
+                            <li class="mobile-menu__item mobile-menu__item--main has-children">
+                                            <button type="button" class="mobile-menu__link" aria-expanded="false" aria-controls="mobile-submenu-mega_menu__3">
+                            <span>education</span>
+                            <span class="icon-esa-arrows-down mobile-menu__icon" aria-hidden="true"></span>
+                        </button>
+                                                    <ul class="mobile-menu__submenu" id="mobile-submenu-mega_menu__3">
+                                                                                                                                                                                            <li class="mobile-menu__subitem mobile-menu__subitem--external">
+                                                                                                    <a href="https://www.esa.int/Education" class="mobile-menu__sublink" target="_blank" rel="noopener noreferrer">
+                                                        <span>Education</span>
+                                                        <span class="icon-esa-arrow-up mobile-menu__icon" aria-hidden="true"></span>
+                                                        <span class="sr-only">(Opens in a new window)</span>
+                                                    </a>
+                                                                                            </li>
+                                                                                    <li class="mobile-menu__subitem mobile-menu__subitem--external">
+                                                                                                    <a href="https://kids.esa.int/" class="mobile-menu__sublink" target="_blank" rel="noopener noreferrer">
+                                                        <span>Kids</span>
+                                                        <span class="icon-esa-arrow-up mobile-menu__icon" aria-hidden="true"></span>
+                                                        <span class="sr-only">(Opens in a new window)</span>
+                                                    </a>
+                                                                                            </li>
+                                                                                                                                                                        </ul>
+                                                            </li>
+                            <li class="mobile-menu__item mobile-menu__item--main has-children">
+                                            <button type="button" class="mobile-menu__link" aria-expanded="false" aria-controls="mobile-submenu-mega_menu__4">
+                            <span>business</span>
+                            <span class="icon-esa-arrows-down mobile-menu__icon" aria-hidden="true"></span>
+                        </button>
+                                                    <ul class="mobile-menu__submenu" id="mobile-submenu-mega_menu__4">
+                                                                                                                                                                                            <li class="mobile-menu__subitem mobile-menu__subitem--parent has-children">
+                                                                                                                                                        <div class="mobile-menu__sublink-split">
+                                                        <a href="/business/business-with-esa" class="mobile-menu__sublink mobile-menu__sublink--text">
+                                                            <span>Business with esa</span>
+                                                        </a>
+                                                        <button type="button" class="mobile-menu__sublink mobile-menu__sublink--toggle" aria-expanded="false" aria-controls="mobile-subsubmenu-mega_menu__4-1" aria-label="Toggle submenu Business with esa">
+                                                                                                                        <span class="local-menu__icon" aria-hidden="true"></span>
+                                                        </button>
+                                                    </div>
+                                                                                                            <ul class="mobile-menu__subsubmenu" id="mobile-subsubmenu-mega_menu__4-1">
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/business/business-with-esa/how-to-work-with-us" class="mobile-menu__subsublink">
+                                                                        <span>How to work with us</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/business/business-with-esa/programmes-and-opportunities" class="mobile-menu__subsublink">
+                                                                        <span>Programmes and opportunities</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/business/business-with-esa/sme-support" class="mobile-menu__subsublink">
+                                                                        <span>SME Support</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="https://learninghub.esa.int/" class="mobile-menu__subsublink" target="_blank" rel="noopener noreferrer">
+                                                                        <span>Industry training Learning Hub</span>
+                                                                                                                                                    <span class="icon-esa-arrow-up mobile-menu__icon" aria-hidden="true"></span>
+                                                                            <span class="sr-only">(Opens in a new window)</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                    </ul>
+                                                                                                                                                </li>
+                                                                                                                                                                        </ul>
+                                                            </li>
+                            <li class="mobile-menu__item mobile-menu__item--main has-children">
+                                            <button type="button" class="mobile-menu__link" aria-expanded="false" aria-controls="mobile-submenu-mega_menu__5">
+                            <span>News &amp; Media</span>
+                            <span class="icon-esa-arrows-down mobile-menu__icon" aria-hidden="true"></span>
+                        </button>
+                                                    <ul class="mobile-menu__submenu" id="mobile-submenu-mega_menu__5">
+                                                                                                                                                                                            <li class="mobile-menu__subitem mobile-menu__subitem--orphan">
+                                                                                                    <a href="/news-media/news" class="mobile-menu__sublink">
+                                                        <span>News</span>
+                                                        <span class="icon-esa-arrows-down mobile-menu__icon mobile-menu__icon--right" aria-hidden="true"></span>
+                                                    </a>
+                                                                                            </li>
+                                                                                    <li class="mobile-menu__subitem mobile-menu__subitem--orphan">
+                                                                                                    <a href="/news-media/calendar" class="mobile-menu__sublink">
+                                                        <span>Calendar</span>
+                                                        <span class="icon-esa-arrows-down mobile-menu__icon mobile-menu__icon--right" aria-hidden="true"></span>
+                                                    </a>
+                                                                                            </li>
+                                                                                                                                                                <li class="mobile-menu__subitem mobile-menu__subitem--parent has-children">
+                                                                                                                                                        <div class="mobile-menu__sublink-split">
+                                                        <a href="/news-media/media" class="mobile-menu__sublink mobile-menu__sublink--text">
+                                                            <span>Media</span>
+                                                        </a>
+                                                        <button type="button" class="mobile-menu__sublink mobile-menu__sublink--toggle" aria-expanded="false" aria-controls="mobile-subsubmenu-mega_menu__5-1" aria-label="Toggle submenu Media">
+                                                                                                                        <span class="local-menu__icon" aria-hidden="true"></span>
+                                                        </button>
+                                                    </div>
+                                                                                                            <ul class="mobile-menu__subsubmenu" id="mobile-subsubmenu-mega_menu__5-1">
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/news-media/media/media-advisories" class="mobile-menu__subsublink">
+                                                                        <span>Media advisories</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/news-media/media/statements" class="mobile-menu__subsublink">
+                                                                        <span>Statements</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/news-media/media/media-kits" class="mobile-menu__subsublink">
+                                                                        <span>Media kits</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/news-media/media/contacts" class="mobile-menu__subsublink">
+                                                                        <span>Contacts</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                    </ul>
+                                                                                                                                                </li>
+                                                                                                                                                                <li class="mobile-menu__subitem mobile-menu__subitem--parent has-children">
+                                                                                                                                                        <div class="mobile-menu__sublink-split">
+                                                        <a href="/news-media/multimedia" class="mobile-menu__sublink mobile-menu__sublink--text">
+                                                            <span>Multimedia</span>
+                                                        </a>
+                                                        <button type="button" class="mobile-menu__sublink mobile-menu__sublink--toggle" aria-expanded="false" aria-controls="mobile-subsubmenu-mega_menu__5-2" aria-label="Toggle submenu Multimedia">
+                                                                                                                        <span class="local-menu__icon" aria-hidden="true"></span>
+                                                        </button>
+                                                    </div>
+                                                                                                            <ul class="mobile-menu__subsubmenu" id="mobile-subsubmenu-mega_menu__5-2">
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/news-media/multimedia/images" class="mobile-menu__subsublink">
+                                                                        <span>Images</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                            <li class="mobile-menu__subsubitem">
+                                                                    <a href="/news-media/multimedia/videos" class="mobile-menu__subsublink">
+                                                                        <span>Videos</span>
+                                                                                                                                            </a>
+                                                                </li>
+                                                                                                                    </ul>
+                                                                                                                                                </li>
+                                                                                                                                                                        </ul>
+                                                            </li>
+                    </ul>
+        <div class="mobile-menu__footer">
+            <button type="button" class="button mobile-menu__language" aria-label="EN, Select language" data-modal-trigger="languageModal" aria-controls="languageModal">
+                <span class="icon-esa-lang" aria-hidden="true"></span>
+                <span aria-hidden="true">Language - EN</span>
+            </button>
+                        <div class="mobile-menu__cta">
+                  <a href="https://watch.esa.int/"      class="button mobile-menu__cta-button"
+            	       target="_blank"	      	       rel="noopener noreferrer"	      >
+      <span>Watch</span>      <span class="icon-esa-watch" aria-hidden="true"></span>
+              <span class="sr-only">(Opens in a new window)</span>
+        </a>
+                  <a href="https://shop.esa.int/"      class="button mobile-menu__cta-button"
+            	       target="_blank"	      	       rel="noopener noreferrer"	      >
+      <span>Shop</span>      <span class="icon-esa-shop" aria-hidden="true"></span>
+              <span class="sr-only">(Opens in a new window)</span>
+        </a>
+            </div>
+        </div>
+    </nav>
+	<div class="header__search-panel" id="header-search-panel" aria-hidden="true" data-search-url="/api/search" data-filters-url="/api/search/filters">
+		<button type="button" class="header__search-panel-close" aria-label="Close search panel">
+			<span class="icon-esa-close" aria-hidden="true"></span>
+		</button>
+		
+<section class="search-form light-component ">
+	<div class="search-form__container container">
+
+		
+		<div class="search-form__content">
+			<form class="search-form__form" action="https://www.esa.int/search" method="GET" novalidate>
+
+				<div class="search-form__search">
+					<div class="form-field form-field--with-icon">
+  <div class="form-field__wrapper">
+          <label class="form-field__label" for="search-input">Search across ESA content</label>
+        <div class="form-field__input-wrapper">
+              <span class="form-field__icon icon-esa-search" aria-hidden="true"></span>
+            <input
+        class="form-field__input"
+        type="search"
+        id="search-input"
+        name="q"
+        placeholder="Search across ESA content"        required aria-required="true"                                data-required-message="Please enter a search term"      >
+    </div>
+              <div class="form-field__error form-field__error--validation" id="search-input-validation-error" aria-live="polite"></div>
+      </div>
+</div>
+				</div>
+
+				<div class="search-form__filters " aria-hidden="true">
+					<div class="search-form__filters-inner">
+						
+						<div class="search-form__dropdowns" id="search-dynamic-filters"></div>
+
+											</div>
+				</div>
+
+				<div class="search-form__actions">
+					<div class="search-form__actions-group">
+
+													<button type="button" class="search-form__filters-toggle" aria-expanded="false">
+								<span class="search-form__filters-toggle-open">
+									Search options
+								</span>
+								<span class="search-form__filters-toggle-close">
+									Close options
+								</span>
+								<span class="icon-esa-chevron-down" aria-hidden="true"></span>
+							</button>
+						
+													  <button type="submit" class="button button--primary">
+    <span>SEARCH</span>    <span class="icon-esa-chevron-right" aria-hidden="true"></span>  </button>
+											</div>
+					<div class="search-form__line"></div>
+				</div>
+
+			</form>
+		</div>
+
+	</div>
+</section>
+	</div>
+</header>
+    
+    <!-- Main content of the page -->
+    <main id="main">
+
+
+    
+    
+            
+    
+                            
+
+<nav class="breadcrumbs   breadcrumbs--collapsible" aria-label="Breadcrumb" data-breadcrumbs="collapsible">
+		<div class="breadcrumbs__inner">
+
+		<div class="breadcrumbs__home">
+							  <a href="/"      class="button button--interactive-icon"
+            aria-label="Homepage"	      	      	      	      >
+            <span class="icon-esa-home" aria-hidden="true"></span>
+        </a>
+						<span class="breadcrumbs__separator" aria-hidden="true"></span>
+		</div>
+
+		<ol class="breadcrumbs__list" role="list">
+																			<li class="breadcrumbs__item">
+																		<span class="breadcrumbs__link breadcrumbs__link--current" aria-current="page">Terms and conditions</span>
+																				</li>
+										<li class="breadcrumbs__item breadcrumbs__toggle-item">
+					<button type="button" class="breadcrumbs__link breadcrumbs__toggle" aria-expanded="false" aria-label="Show all levels">…</button>
+					<span class="breadcrumbs__separator" aria-hidden="true"></span>
+				</li>
+					</ol>
+	</div>
+</nav>
+        
+        
+                    
+    
+    
+    
+    
+    <section id="terms-and-conditions" class="hero-banner-small-image  hero-banner-small-image--no-image">
+	<div class="container">
+		<div class="row">
+						<div class="col-lg-6 col-12 ">
+				<div class="hero-banner-small-image__information">
+						
+										
+
+
+  
+<h1 class="title hero-banner-small-image__information--title">
+      Terms and conditions 
+        </h1>
+					
+					
+											<div class="hero-banner-small-image__information--buttons">
+													</div>
+									</div>
+			</div>
+
+								</div>
+	</div>
+</section>
+
+
+
+        <hr>
+                        
+        
+                    
+
+<section id="article-module-text-only-1" class="articles-modules articles-modules__text-only light-component">
+	<div class="container">
+		<div class="articles-modules__text-only--wrapper">
+							<div class="articles-modules__text-only--intro-wrapper articles-modules__text-only--intro">
+					<p style="box-sizing: border-box; font-size: 20px; margin: 0px 0px 2em; line-height: 1.75; color: rgb(129, 151, 166);" class="abstract article__block article__item"><strong>The website of the European Space Agency (ESA) presents news, information and the latest imagery and videos on ESA activities to a broad spectrum of people interested in space and space activities.</strong></p><p style="box-sizing: border-box; font-size: 20px; margin: 0px 0px 1em; line-height: 1.75; color: rgb(129, 151, 166);" class="abstract article__block article__item"><strong>The website offers the general public the possibility to learn all about ESA and our activities, as well as specialised content for Media and for Educators. It also serves as a channel to link visitors to ESA&#039;s more specialised scientific and technical sites, which are of interest to various space-related communities.</strong></p>
+				</div>
+						<div class="articles-modules__text-only--content">
+											<div class="articles-modules__text-only--body">
+					<div class="articles-modules__text-only--paragraph">
+						<h3 class="ql-align-justify">Disclaimer</h3><p class="ql-align-justify">Access to, and use of, the ESA website constitutes acceptance of the following general terms and conditions.</p><p class="ql-align-justify">Neither ESA nor any other party involved in creating, producing or delivering the website shall be liable for any direct, incidental, consequential, indirect or punitive damages arising out of Users&#039; access to, or use of, the website. The website does not guarantee the accuracy of information provided by external sources and accepts no responsibility or liability for any consequences arising from the use of such data.</p><p class="ql-align-justify">Though ESA uses the best technical standards to control its site, material on this website may inadvertently include technical inaccuracies or other errors. We should be grateful if users could notify us of any errors or inaccuracies they may find. Please note that users browse and use the website at their own risk. ESA does not warrant that the functional aspects of the website will be uninterrupted or error free or that this website, or the server that makes it available, are free of viruses or other harmful components. ESA may change material on the site without prior notice.</p><h3 class="ql-align-justify">Access and availability of service and links</h3><p class="ql-align-justify">The ESA site may contain links and references to third-party websites. These are provided for the convenience and interest of users and on the part of ESA this implies neither responsibility for, nor approval of, information contained in these websites. ESA makes no warranty, either express or implied, as to the accuracy, availability or content of information, text, graphics which are not under the &#039;esa.int&#039; domain. ESA has not tested any software located on other sites and does not make any representation as to the quality, safety, reliability or suitability of such software. </p><h3 class="ql-align-justify">Personal data privacy</h3><p class="ql-align-justify">By accessing the ESA website, certain information about users, such as internet protocol (IP) addresses, navigation through the site, software used and time spent, as well as other similar information, will be stored on ESA servers. These will not specifically identify users and the information will be used internally for website traffic analysis only. If users provide unique identifying information, such as name, address and other information on forms stored on this site, this information will be used for statistical purposes only and will not be published or made available for general access.</p><p class="ql-align-justify">ESA does not sell or rent its website users&#039; names, addresses, email addresses or other personal information.</p><h3 class="ql-align-justify">Use of IP address</h3><p class="ql-align-justify">The IP address is a number that is automatically given to your computer when you are surfing on the internet. Servers that host web pages, automatically identify your computer through its IP address number. ESA uses IP addresses in order to carry out statistics, however, as IP addresses and personal identification are not linked to each other, users remain anonymous. </p><h3 class="ql-align-justify">Use of cookies</h3><p class="ql-align-justify">Cookies are small bits of data that a website may send to the browser on your device, for instance mobile device or computer, upon your visit to the website. Cookies may allow a website to recognise an individual’s device and store some information about the user.</p><p class="ql-align-justify">If you do not wish to receive a cookie, or if you wish your browser to notify you when you receive a cookie, you may use the option on your web browser to disable cookies. Click on the &#039;help&#039; section of your browser to learn how to change cookie preferences. However, please note that if you disable all cookies you may not be able to take advantage of all the features available on this website.</p><p class="ql-align-justify">ESA is committed to user privacy. It does not use personal identification details transferred through cookies either for promotion or marketing purposes.</p><p class="ql-align-justify">For further information regarding the use of cookies on our website, please refer to our Cookies Notice.</p><h3 class="ql-align-justify">Forums and blogs</h3><p class="ql-align-justify">From time to time the ESA website contains forums and blogs or other services enabling posts and commenting (collectively termed &#039;forums&#039;). Users agree to use forums only to send and receive messages and materials that are strictly related to the particular forum. When using an ESA forum users agree not to do any of the following: </p><p class="ql-align-justify">Users may not download, distribute or otherwise publish through the ESA website any content which is libellous, defamatory, obscene, pornographic, abusive or in any way violates any laws.</p><p class="ql-align-justify">Forums are for non-commercial use only. Users should not distribute or otherwise publish any material containing any solicitation for funding, advertising or solicitation for goods or services without requesting and receiving prior written approval from ESA.</p><p class="ql-align-justify">Users shall not delete any author attributions, legal notices, proprietary designations or labels from any file that is downloaded nor falsify the origin or source of software or other material contained in a file that is downloaded. </p><p class="ql-align-justify">ESA does not and cannot review every message posted by users on forums and is not responsible for the content of any messages posted. ESA reserves the right to delete, move or edit, at its sole discretion, messages that it deems abusive, defamatory, obscene, in violation of copyright laws or unacceptable. Users shall remain solely responsible for the content of their messages.</p><p class="ql-align-justify">Users acknowledge that any submissions may be edited, removed, modified, published, transmitted and displayed by ESA.</p><p class="ql-align-justify">Users should be aware that all forums and discussion groups are public and not private communications. Further, users acknowledge that chats, postings, conferences and any other form of communication by other users are not endorsed by ESA, and that such communications shall not be considered as having been reviewed, screened or approved by ESA.</p><h3 class="ql-align-justify">Children&#039;s privacy</h3><p class="ql-align-justify">ESA encourages parents or guardians to stay with children under 13 when the children are online and to participate in any interactive activities offered on the website. ESA will not process any personal data of a child under 13 without the previous consent of a parent, guardian, teacher or other person exercising control of the child. No personal data or information will be used for promotional or marketing purposes.</p><h3 class="ql-align-justify">Copyrights</h3><p class="ql-align-justify">The contents of the ESA website are intended for the personal and non-commercial use of its users. ESA grants permission to users to visit the site, and to download and copy information, images, documents and materials from the website for users&#039; personal non-commercial use. ESA does not grant the right to resell or redistribute any information, documents, images or material from its website or to compile or create derivative works from material on its website. Use of material on the website is subject to the terms and conditions outlined below.</p><p class="ql-align-justify">All material published on the ESA website is protected by copyright and owned or controlled by ESA or the party credited as the provider of the content, software or other material.</p><p class="ql-align-justify">Users may not modify, publish, transmit, participate in the transfer or sale of, reproduce, create derivative works from, distribute, perform, display or in any way exploit any of the content, software, material or services, in whole or in part, without obtaining prior written authorisation.</p><p class="ql-align-justify">See the Terms and conditions of use of images and videos available on the ESA website</p><h3 class="ql-align-justify">Use of ESA logo</h3><p class="ql-align-justify">The ESA logo is owned by ESA and protected by trademarks and under Article 6ter of the Paris Convention for the Protection of Industrial Property. You may not modify or create derivatives of the ESA logo. Any use, reproduction, publication, display, transmission, making available to the public or exploitation of the ESA logo requires prior written authorisation. For authorisation, please contact: corporatebranding &#64; esa.int</p><p class="ql-align-justify"></p>
+					</div>
+					</div>
+							</div>
+		</div>
+	</div>
+</section>
+
+        <hr>
+    
+    
+
+                
+    </main>
+
+        <div
+        id="a11y-live-region"
+        class="sr-only"
+        role="status"
+        aria-live="polite"
+        aria-atomic="true"
+        data-msg-copied="Content copied to clipboard"
+        data-msg-map="Map updated"
+    ></div>
+
+                <footer class="footer">
+	<div class="container">
+
+		<div class="row">
+			<div class="col-12">
+				<img src="/assets/images/full-logo.svg" alt="Alternative Text" class="footer__logo">
+			</div>
+		</div>
+
+		<div class="row">
+			<div class="col-12 col-lg-5">
+				<div class="footer__text-wrapper">
+					<h2 class="footer__text-wrapper--title">ELEVATING THE FUTURE OF EUROPE</h2>
+				</div>
+			</div>
+			<div class="col-12 col-lg-6">
+				<div class="footer__links-wrapper">
+					<div class="footer__links-wrapper--list">
+						<ul class="footer__links-wrapper--links">
+															<li>
+									  <a href="/about-us/who-we-are/mission-vision"      class="button button--link"
+            	      	      	      	      >
+      <span>Mission</span>      <span class="icon-esa-chevron-right" aria-hidden="true"></span>
+        </a>
+
+								</li>
+															<li>
+									  <a href="/about-us/directorates"      class="button button--link"
+            	      	      	      	      >
+      <span>Directorates</span>      <span class="icon-esa-chevron-right" aria-hidden="true"></span>
+        </a>
+
+								</li>
+															<li>
+									  <a href="/careers/careers"      class="button button--link"
+            	      	      	      	      >
+      <span>Careers</span>      <span class="icon-esa-chevron-right" aria-hidden="true"></span>
+        </a>
+
+								</li>
+															<li>
+									  <a href="/business/business-with-esa"      class="button button--link"
+            	      	      	      	      >
+      <span>Business</span>      <span class="icon-esa-chevron-right" aria-hidden="true"></span>
+        </a>
+
+								</li>
+															<li>
+									  <a href="/news-media/news"      class="button button--link"
+            	      	      	      	      >
+      <span>News</span>      <span class="icon-esa-chevron-right" aria-hidden="true"></span>
+        </a>
+
+								</li>
+													</ul>
+						<ul class="footer__links-wrapper--links">
+													</ul>
+					</div>
+					<div class="footer__links-wrapper--list">
+						<ul class="footer__links-wrapper--links">
+															<li>
+									  <a href="https://shop.esa.int/"      class="button button--link"
+            	       target="_blank"	      	       rel="noopener noreferrer"	      >
+      <span>ESA Space shop</span>      <span class="icon-esa-arrow-up" aria-hidden="true"></span>
+              <span class="sr-only">(Opens in a new window)</span>
+        </a>
+
+								</li>
+															<li>
+									  <a href="https://watch.esa.int/"      class="button button--link"
+            	       target="_blank"	      	       rel="noopener noreferrer"	      >
+      <span>ESA Web TV</span>      <span class="icon-esa-arrow-up" aria-hidden="true"></span>
+              <span class="sr-only">(Opens in a new window)</span>
+        </a>
+
+								</li>
+													</ul>
+						<ul class="footer__links-wrapper--links">
+															<li>
+									  <a href="https://education.esa.int/"      class="button button--link"
+            	       target="_blank"	      	       rel="noopener noreferrer"	      >
+      <span>Education</span>      <span class="icon-esa-arrow-up" aria-hidden="true"></span>
+              <span class="sr-only">(Opens in a new window)</span>
+        </a>
+
+								</li>
+															<li>
+									  <a href="https://www.esa.int/kids/en/home"      class="button button--link"
+            	       target="_blank"	      	       rel="noopener noreferrer"	      >
+      <span>ESA kids</span>      <span class="icon-esa-arrow-up" aria-hidden="true"></span>
+              <span class="sr-only">(Opens in a new window)</span>
+        </a>
+
+								</li>
+													</ul>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="footer__resources-wrapper">
+			<div class="footer__resources-wrapper--language">
+								<button type="button" class="button--text change-language-button" aria-label="English, Araia Label" data-modal-trigger="languageModal" aria-controls="languageModal">
+					<span class="icon button--interactive-icon">
+  <span class="icon__element">
+    <i class="icon-esa-earth1" aria-hidden="true"></i>
+  </span>
+</span>					<span class="current-language" aria-hidden="true">English</span>
+				</button>
+			</div>
+			<div class="footer__resources-wrapper--links-column">
+				<ul class="footer__resources-wrapper--links">
+											<li>
+							<a href="/terms-and-conditions" class="">Terms and conditions</a>
+						</li>
+											<li>
+							<a href="/privacy-notice" class="">Privacy notice</a>
+						</li>
+											<li>
+							<a href="/cookie-settings" class="" data-cookie-preferences aria-controls="cookie-preferences" aria-haspopup="dialog">Cookie settings</a>
+						</li>
+											<li>
+							<a href="https://assets-eur.mkt.dynamics.com/846bcca8-9413-4d04-822b-7282239af232/digitalassets/standaloneforms/387471f3-0e10-f011-9989-7c1e527684c6" class="">Newsletter</a>
+						</li>
+									</ul>
+			</div>
+			<div class="footer__resources-wrapper--socials-column">
+				<div class="footer__resources-wrapper--socials">
+											  <a href="https://bsky.app/profile/esa.int"      class="button button--interactive-icon"
+            aria-label="Bluesky"	       target="_blank"	      	       rel="noopener noreferrer"	      >
+            <span class="icon-esa-bluesky" aria-hidden="true"></span>
+              <span class="sr-only">(Opens in a new window)</span>
+        </a>
+											  <a href="https://www.facebook.com/EuropeanSpaceAgency"      class="button button--interactive-icon"
+            aria-label="Facebook"	       target="_blank"	      	       rel="noopener noreferrer"	      >
+            <span class="icon-esa-facebook" aria-hidden="true"></span>
+              <span class="sr-only">(Opens in a new window)</span>
+        </a>
+											  <a href="https://www.instagram.com/europeanspaceagency"      class="button button--interactive-icon"
+            aria-label="Instagram"	       target="_blank"	      	       rel="noopener noreferrer"	      >
+            <span class="icon-esa-instagram" aria-hidden="true"></span>
+              <span class="sr-only">(Opens in a new window)</span>
+        </a>
+											  <a href="https://www.linkedin.com/company/european-space-agency"      class="button button--interactive-icon"
+            aria-label="LinkedIn"	       target="_blank"	      	       rel="noopener noreferrer"	      >
+            <span class="icon-esa-linkedin" aria-hidden="true"></span>
+              <span class="sr-only">(Opens in a new window)</span>
+        </a>
+											  <a href="https://www.tiktok.com/@europeanspaceagency"      class="button button--interactive-icon"
+            aria-label="TikTok"	       target="_blank"	      	       rel="noopener noreferrer"	      >
+            <span class="icon-esa-tiktok" aria-hidden="true"></span>
+              <span class="sr-only">(Opens in a new window)</span>
+        </a>
+											  <a href="https://x.com/esa"      class="button button--interactive-icon"
+            aria-label="X"	       target="_blank"	      	       rel="noopener noreferrer"	      >
+            <span class="icon-esa-twitter-x" aria-hidden="true"></span>
+              <span class="sr-only">(Opens in a new window)</span>
+        </a>
+											  <a href="https://www.youtube.com/esa"      class="button button--interactive-icon"
+            aria-label="YouTube"	       target="_blank"	      	       rel="noopener noreferrer"	      >
+            <span class="icon-esa-youtube" aria-hidden="true"></span>
+              <span class="sr-only">(Opens in a new window)</span>
+        </a>
+									</div>
+			</div>
+		</div>
+	</div>
+</footer>
+
+
+<div class="modal-overlay" id="languageModal" role="dialog" aria-modal="true" aria-labelledby="languageModalTitle" tabindex="-1">
+  <div class="modal language-window light-component is-loading">
+      <button class="close button--interactive-icon" aria-label="Close language modal">
+        <span class="icon">
+  <span class="icon__element">
+    <i class="icon-esa-close" aria-hidden="true"></i>
+  </span>
+</span>      </button>
+    <div class="language-window__loader" data-language-loader role="status" aria-live="polite">
+      <span class="language-window__spinner" aria-hidden="true"></span>
+      <span class="sr-only">Loading languages</span>
+    </div>
+    <div class="container">
+      <div class="row">
+        <div class="col-12 language-window__header">
+                        <p class="language-window__header--paragraph">
+              <span class="current-language"></span>
+              is your current language. Based on your location, would you like to switch to
+              <span class="recommended-language"></span>?
+            </p>
+          <div class="col-12 language-window__buttons-wrapper" data-language-buttons></div>
+        </div>
+      </div>
+
+      <div class="row language-window__languages-wrapper">
+        <div class="col-12">
+                                </div>
+        <div class="col-12">
+            <ul class="language-window__languages-wrapper--language-grid" data-languages-grid></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+        <section id="cookie-banner" class="cookie-consent cookie-banner" data-cookie-banner
+         role="region" aria-label="Cookie preferences" hidden>
+    <div class="cookie-banner__content">
+        <p class="cookie-consent__description">We use cookies which are essential for you to access our website and/or to provide you with our services, enable you to share our website content via your social media accounts and allow us to measure and improve the performance of our website.</p>
+        <div class="cookie-consent__actions">
+      <button type="button" class="button button--primary cookie-consent__choice" data-cookie-accept="">
+    <span>Accept all cookies</span>      </button>
+      <button type="button" class="button button--primary cookie-consent__choice" data-cookie-reject="">
+    <span>Accept only essential cookies</span>      </button>
+      <a href="https://www.esa.int/Services/Cookies_notice"      class="button button--link cookie-consent__notice"
+            	      	      	      	      >
+      <span>See our cookie notice</span>      
+        </a>
+</div>
+    </div>
+    <button type="button" class="button button--interactive-icon cookie-preferences__close cookie-banner__close"
+            data-cookie-dismiss aria-label="Accept only essential cookies">
+        <span class="icon cookie-preferences__close-icon">
+  <span class="icon__element">
+    <i class="icon-esa-close1" aria-hidden="true"></i>
+  </span>
+</span>    </button>
+</section>
+
+<dialog id="cookie-preferences" class="cookie-consent cookie-preferences" data-cookie-modal
+        aria-labelledby="cookie-preferences-title"
+        aria-describedby="cookie-preferences-description cookie-preferences-status"
+        data-unknown="You have not yet made a valid cookie choice."
+        data-accepted="Current choice: all cookies accepted."
+        data-rejected="Current choice: optional cookies rejected.">
+    <h2 id="cookie-preferences-title" class="sr-only">Cookie preferences</h2>
+    <div class="cookie-preferences__content">
+        <p id="cookie-preferences-description" class="cookie-consent__description">We use cookies which are essential for you to access our website and/or to provide you with our services, enable you to share our website content via your social media accounts and allow us to measure and improve the performance of our website.</p>
+        <p id="cookie-preferences-status" class="sr-only" data-cookie-current-choice role="status" aria-live="polite"></p>
+        <div class="cookie-consent__actions">
+      <button type="button" class="button button--primary cookie-consent__choice" data-cookie-accept="">
+    <span>Accept all cookies</span>      </button>
+      <button type="button" class="button button--primary cookie-consent__choice" data-cookie-reject="">
+    <span>Accept only essential cookies</span>      </button>
+      <a href="https://www.esa.int/Services/Cookies_notice"      class="button button--link cookie-consent__notice"
+            	      	      	      	      >
+      <span>See our cookie notice</span>      
+        </a>
+</div>
+    </div>
+    <button type="button" class="button button--interactive-icon cookie-preferences__close"
+            data-cookie-close aria-label="Close">
+        <span class="icon cookie-preferences__close-icon">
+  <span class="icon__element">
+    <i class="icon-esa-close1" aria-hidden="true"></i>
+  </span>
+</span>    </button>
+</dialog>
+</body>
+</html>

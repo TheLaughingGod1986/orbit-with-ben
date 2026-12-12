@@ -1,0 +1,341 @@
+{
+  "job": "J5632",
+  "checker": "Gemini",
+  "checked_at_utc": "2026-12-12T20:05:24Z",
+  "draft_path": "in/02_Video-Projects/_dated_shorts/2026-12-24_solar-orbiter-venus-flyby_v02.md",
+  "draft_pr_commit": "PR #1917, commit f8c4988f39c2a8332a6e6e3e0ee7c7830bb8cb3d",
+  "spend_gbp": 0,
+  "f1_closest_approach": {
+    "horizons_kernel_source": "SOLO_ESA (Revised: Dec 08, 2026)",
+    "command": "-144",
+    "center": "500@299",
+    "geometric_1s_ut": {
+      "time_type": "UT",
+      "vec_corr": "NONE",
+      "bracket_start": {
+        "jd": 2461399.456805556,
+        "time_str": "2026-Dec-24 22:57:48.0000 UTC",
+        "lt_s": 0.02333882501368187,
+        "rg_km": 6996.803717683571,
+        "rr_kms": -0.02028461208856492,
+        "speed_kms": 20.823658666558433
+      },
+      "bracket_end": {
+        "jd": 2461399.45681713,
+        "time_str": "2026-Dec-24 22:57:49.0000 UTC",
+        "lt_s": 0.02333884964696448,
+        "rg_km": 6996.811102555912,
+        "rr_kms": 0.03505432723205294,
+        "speed_kms": 20.82365706567804
+      },
+      "interpolated_min_utc": "2026-12-24 22:57:48.3666 UTC",
+      "interpolated_rg_km": 6996.8,
+      "justified_precision": "22:57:48 UTC to 22:57:49 UTC (1-s RR sign-change bracket; rounds to ~22:58 UTC)"
+    },
+    "geometric_1s_tdb": {
+      "time_type": "TDB",
+      "vec_corr": "NONE",
+      "bracket_start": {
+        "jd": 2461399.457604167,
+        "time_str": "2026-Dec-24 22:58:57.0000 TDB",
+        "lt_s": 0.02333884055960672,
+        "rg_km": 6996.808378234593,
+        "rr_kms": -0.03045134826428252,
+        "speed_kms": 20.823657021239338
+      },
+      "bracket_end": {
+        "jd": 2461399.457615741,
+        "time_str": "2026-Dec-24 22:58:58.0000 TDB",
+        "lt_s": 0.02333883128025378,
+        "rg_km": 6996.80559635457,
+        "rr_kms": 0.02488760060876523,
+        "speed_kms": 20.823658772867198
+      },
+      "grid_min_entry": {
+        "jd": 2461399.457615741,
+        "time_str": "2026-Dec-24 22:58:58.0000 TDB",
+        "lt_s": 0.02333883128025378,
+        "rg_km": 6996.80559635457,
+        "rr_kms": 0.02488760060876523,
+        "speed_kms": 20.823658772867198
+      },
+      "interpolated_min_tdb": "2026-12-24 22:58:57.5503 TDB"
+    },
+    "tdb_minus_utc_s": 69.183718,
+    "observer_light_time_contrast_1s_ut": {
+      "at_22_57_48_utc_delta_au": 4.676861284e-05,
+      "at_22_57_48_utc_delta_km": 6996.484896,
+      "at_22_57_48_utc_deldot_kms": -0.0203258,
+      "at_22_57_49_utc_delta_au": 4.676866192e-05,
+      "at_22_57_49_utc_delta_km": 6996.492239,
+      "at_22_57_49_utc_deldot_kms": 0.0350159,
+      "geometric_minus_observer_km_at_22_57_48": 0.318821
+    }
+  },
+  "f2_venus_radius_and_altitude": {
+    "horizons_vol_mean_radius_km": 6051.84,
+    "horizons_vol_mean_radius_unc_km": 0.01,
+    "horizons_equatorial_radius_km": 6051.893,
+    "nasa_venus_facts_equatorial_diameter_km": 12104,
+    "nasa_venus_facts_equatorial_radius_km": 6052.0,
+    "altitude_grid_min_vs_mean_radius_km": 944.9637,
+    "altitude_interp_min_vs_mean_radius_km": 944.96,
+    "altitude_grid_min_vs_eq_radius_km": 944.9107,
+    "altitude_interp_min_vs_eq_radius_km": 944.907,
+    "altitude_vs_nasa_facts_radius_km": 944.8037,
+    "rounded_altitude_km": 945
+  },
+  "f3_iss_comparison": {
+    "nasa_iss_altitude_min_km": 370,
+    "nasa_iss_altitude_max_km": 460,
+    "nasa_iss_altitude_nmi": "200-250",
+    "ratio_944_96_div_460": 2.0543,
+    "ratio_944_96_div_370": 2.554,
+    "ratio_944_91_div_460": 2.0542,
+    "ratio_945_div_460": 2.0543,
+    "over_twice_across_full_band": true
+  },
+  "f4_f5_solar_equator_and_tilt": {
+    "sun_obliquity_to_ecliptic_deg_horizons": 7.25,
+    "sun_obliquity_to_ecliptic_deg_nssdc": 7.25,
+    "sun_obliquity_to_ecliptic_deg_nasa_sun_facts": 7.25,
+    "sun_pole_icrf_deg": {
+      "ra": 286.13,
+      "dec": 63.87
+    },
+    "horizons_ecliptic_inclination_pre_2026_12_15_deg": 12.6187,
+    "horizons_ecliptic_inclination_post_2027_01_05_deg": 19.292,
+    "horizons_solar_eq_inclination_pre_2026_12_15_deg": 16.8479,
+    "horizons_solar_eq_inclination_post_2027_01_05_deg": 23.5405,
+    "horizons_max_south_helio_lat_deg": -23.5252,
+    "horizons_max_south_helio_lat_date": "2027-01-28",
+    "horizons_max_north_helio_lat_deg": 23.5394,
+    "horizons_max_north_helio_lat_date": "2027-03-02",
+    "esa_poles_stated_pre_deg": 17,
+    "esa_poles_stated_post_deg": 24,
+    "esa_poles_mentions_gravity": false,
+    "esa_poles_mentions_edge_on": false,
+    "esa_poles_mentions_strong_nasa_participation": false,
+    "esa_factsheet_mentions_gravity_assists_with_venus": true,
+    "esa_factsheet_mentions_strong_nasa_participation": true
+  },
+  "f6_venus_dawn_visibility": {
+    "geocentric_2026_12_24_06_00_utc": {
+      "app_mag": -4.65,
+      "elongation_deg": 46.523,
+      "elongation_side": "West (/L, morning sky)"
+    },
+    "london_2026_12_24_07_00_utc": {
+      "coords": [
+        -0.1276,
+        51.5072,
+        0
+      ],
+      "venus_az_deg": 151.9819,
+      "venus_alt_deg": 20.9165,
+      "venus_mag": -4.65,
+      "venus_elong_deg": 46.5259,
+      "sun_alt_deg": -9.3892,
+      "venus_rises_approx_utc": "03:58 UTC",
+      "sunrise_approx_utc": "08:12 UTC"
+    },
+    "london_2026_12_20_07_00_utc": {
+      "venus_az_deg": 151.3579,
+      "venus_alt_deg": 21.7026,
+      "venus_mag": -4.694,
+      "venus_elong_deg": 46.0943
+    },
+    "new_york_2026_12_24_11_30_utc": {
+      "coords": [
+        -74.006,
+        40.7128,
+        0
+      ],
+      "local_time": "2026-12-24 06:30 EST",
+      "venus_az_deg": 143.0822,
+      "venus_alt_deg": 27.6185,
+      "venus_mag": -4.648,
+      "venus_elong_deg": 46.542,
+      "sun_alt_deg": -8.9217,
+      "venus_alt_at_12_15_utc_deg": 32.0287,
+      "venus_rises_approx_utc": "08:31 UTC (03:31 EST)",
+      "sunrise_approx_utc": "12:23 UTC (07:23 EST)"
+    },
+    "sydney_2026_12_23_18_00_utc": {
+      "coords": [
+        151.2093,
+        -33.8688,
+        0
+      ],
+      "local_time": "2026-12-24 05:00 AEDT",
+      "venus_az_deg": 90.7209,
+      "venus_alt_deg": 23.4743,
+      "venus_mag": -4.656,
+      "venus_elong_deg": 46.4774,
+      "sun_alt_deg": -8.2245,
+      "venus_alt_at_18_45_utc_deg": 32.8075,
+      "venus_rises_approx_utc": "16:05 UTC (03:05 AEDT)",
+      "sunrise_approx_utc": "18:47 UTC (05:47 AEDT)"
+    },
+    "sydney_2026_12_24_18_00_utc": {
+      "local_time": "2026-12-25 05:00 AEDT",
+      "venus_az_deg": 90.9082,
+      "venus_alt_deg": 23.6463,
+      "venus_mag": -4.645,
+      "venus_elong_deg": 46.5646
+    },
+    "singapore_2026_12_23_22_30_utc": {
+      "coords": [
+        103.8198,
+        1.3521,
+        0
+      ],
+      "local_time": "2026-12-24 06:30 SGT",
+      "venus_az_deg": 108.2358,
+      "venus_alt_deg": 37.899,
+      "venus_mag": -4.654,
+      "venus_elong_deg": 46.4944,
+      "sun_alt_deg": -8.337
+    }
+  },
+  "f7_timezone_and_schedule_arithmetic": {
+    "closest_approach_utc": "2026-12-24T22:57:48Z",
+    "utc_plus_1_local": "2026-12-24 23:57:48",
+    "utc_plus_2_local": "2026-12-25 00:57:48",
+    "rollover_starts_at_standard_tz": "UTC+2",
+    "lead_time_20dec_1130_to_24dec_2258": "4 days 11 h 28 m (4.4778 days)",
+    "lead_time_20dec_1130_to_24dec_225748": "4 days 11 h 27 m 48 s (4.4776 days)"
+  },
+  "text_and_packaging_counts": {
+    "spoken_words_split_total": 51,
+    "spoken_words_split_per_line": [
+      17,
+      11,
+      10,
+      13
+    ],
+    "spoken_words_hyphen_split_total": 54,
+    "spoken_chars_per_line": [
+      120,
+      65,
+      55,
+      83
+    ],
+    "spoken_chars_total_with_breaks": 326,
+    "answer_start_word_1based": 39,
+    "answer_start_pct_0based_38_of_51": 74.51,
+    "answer_start_pct_1based_39_of_51": 76.47,
+    "working_title_len": 48,
+    "v01_primary_title_len": 48,
+    "frame0_caption_len": 20,
+    "frame0_caption_tokens_split": [
+      "SUN",
+      "PROBE,",
+      "945",
+      "KM",
+      "UP"
+    ],
+    "frame0_caption_token_count": 5,
+    "cover_text_words": [
+      "GRAVITY",
+      "SLINGSHOT"
+    ],
+    "title_caption_word_overlap": [],
+    "title_cover_word_overlap": [],
+    "caption_cover_word_overlap": [],
+    "tags_present_in_v02": false
+  },
+  "assets_live_metadata": {
+    "SVS_14095_WISPR_4thflyby_mp4": {
+      "real_or_animation": "Real data (Parker Solar Probe WISPR nightside Venus images strung into video)",
+      "spacecraft_and_encounter": "Parker Solar Probe, 4th Venus flyby (February 2021)",
+      "container_dimensions": "1920x1080",
+      "container_fps": "30000/1001 (29.97003)",
+      "container_duration_s": 3.8038,
+      "container_audio_streams": 0,
+      "crop_608x1080_upscale_to_1080x1920": 1.7763,
+      "official_credit_line": "Credit: NASA/APL/NRL",
+      "v02_stated_credit": "NASA/JHU APL/NRL",
+      "licence_note": "SVS public domain unless otherwise noted; APL (Johns Hopkins University) is a non-federal partner/contractor; agency hosting alone is not per-asset rights clearance."
+    },
+    "SVS_30357": {
+      "real_or_animation": "Computer-simulated globe mapped with Magellan SAR radar mosaics (gaps filled with Pioneer Venus Orbiter; Venera 13/14 color hues) \u2014 STILL IMAGE ONLY",
+      "dimensions_max": "4096x4096",
+      "official_credit_line": "NASA/JPL (via PIA00104)",
+      "licence_note": "NASA/JPL public domain / NASA media usage guidelines; fails no-pushed-still opening rule."
+    },
+    "SVS_13505_20191129_Solo_Sequences_04_mp4": {
+      "real_or_animation": "Conceptual animation / visualization (pre-launch, released 2019-12-11)",
+      "spacecraft_and_encounter": "Solar Orbiter generic Venus gravity-assist flyby animation",
+      "container_dimensions": "1920x1080",
+      "container_fps": "25/1",
+      "container_duration_s": 15.4142,
+      "official_credit_line": "Credit: ESA/ATG medialab",
+      "licence_note": "NOT public domain. ESA Terms & Conditions protect copyright for personal non-commercial use without prior written authorization; third-party ATG medialab co-credit; NASA SVS hosting does not convey ESA/third-party rights."
+    },
+    "SVS_5577_STWrolling_2048p30_mp4": {
+      "real_or_animation": "Real NASA SDO AIA imagery (rolling 7-day solar movie)",
+      "wavelength_live_webpage": "171-angstrom (AIA 171 A) \u2014 thumbnail 2025_11_11__10_04_09_342__SDO_AIA_AIA_171_thumb.jpg",
+      "wavelength_api_summary_field": "SDO AIA-304 (internal NASA SVS API vs webpage mismatch!)",
+      "v02_stated_wavelength": "SDO AIA 304 A",
+      "container_dimensions": "2048x2048",
+      "container_fps": "30/1",
+      "container_duration_s": 186.666667,
+      "official_credit_line": "NASA SVS (Visualizers: AJ Christensen/SSAI, Tom Bridgman/GST; NASA/GSFC SDO)",
+      "licence_note": "NASA SVS public domain / NASA media usage guidelines."
+    },
+    "NHQ202605180003": {
+      "real_or_animation": "Real still photograph (Moon and Venus conjunction above Washington Monument)",
+      "dimensions": "5420x7900",
+      "exif_date_time_original": "2026-05-18 21:14:06-04:00 (evening dusk, Washington DC)",
+      "official_credit_line": "(NASA/Bill Ingalls)",
+      "usage_terms_xmp": "Released to Public (NASA media guidelines)"
+    },
+    "nasa_images_video_searches": {
+      "Solar Orbiter Venus flyby": 0,
+      "SoloHI Venus": 0
+    }
+  },
+  "youtube_parent_candidates_public_oembed": {
+    "VBaYRPp85Sw": {
+      "public_oembed_ok": true,
+      "title": "What Happened to Venus?",
+      "author": "Orbit With Ben"
+    },
+    "h8HGfyShEHI": {
+      "public_oembed_ok": true,
+      "title": "Is the Sun Getting Brighter?",
+      "author": "Orbit With Ben"
+    }
+  },
+  "writer_receipts_inventory": {
+    "raw_files_present": [
+      "F1_vec_1min.json",
+      "F1_vec_1s.json",
+      "F1_vec_1s_UT.json",
+      "F2_venus_body.json",
+      "F5_elements.json",
+      "F5_helio_vec.json",
+      "F6_london.json",
+      "F6_newyork.json",
+      "F6_sun_london.json",
+      "F6_sydney.json",
+      "FETCHED_AT.txt",
+      "QUERIES.txt"
+    ],
+    "footage_files_present": [
+      "svs13505.json",
+      "svs14095.json",
+      "svs30357.json"
+    ],
+    "missing_referenced_html_files": [
+      "F2_nasa_venus_facts.html",
+      "F3_nasa_iss.html",
+      "F4F5_esa_poles.html"
+    ],
+    "missing_referenced_frame_jpgs": [
+      "c1_wispr_1.9s.jpg",
+      "c3_esa_flyby_7s.jpg"
+    ]
+  }
+}
