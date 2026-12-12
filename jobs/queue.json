@@ -524782,16 +524782,21 @@
           "at": "2026-12-12T21:32Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: Read FIX + 12 Gemini flags. Assets chosen from indexed pools (C1 Parker WISPR, 023 PIA23791 + SDO AIA171 Venus transit, 022 ISS photo, Sun full disk), fetched by exact indexed URL, sha256 in NAS _dated_shorts/..._J5648/SHA256SUMS.txt"
+        },
+        {
+          "at": "2026-12-12T21:35Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: v03 committed ada0c1d3b5 on PR #1917 (macbook/J5616); NAS copy sha256 524ab91f; packaging panel J5657-J5660 queued"
         }
       ],
-      "remaining_action": "Write the v03 Venus flyby Short draft, package it and queue its packaging panel",
+      "remaining_action": "Post the report for the v03 Venus flyby Short draft",
       "due": "2026-12-14T18:00:00Z",
       "kind": "script",
       "plain": "Correcting the Venus flyby story and its picture plan",
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-12T21:32Z",
+        "at": "2026-12-12T21:35Z",
         "by": "claudecode",
         "plan": [
           "Read Chief FIX, v02 and Gemini flags",
@@ -524799,7 +524804,7 @@
           "Complete paper package and queue panel",
           "Commit v03 to branch and report"
         ],
-        "note": "Read FIX + 12 Gemini flags. Assets chosen from indexed pools (C1 Parker WISPR, 023 PIA23791 + SDO AIA171 Venus transit, "
+        "note": "v03 committed ada0c1d3b5 on PR #1917 (macbook/J5616); NAS copy sha256 524ab91f; packaging panel J5657-J5660 queued"
       },
       "rerouted_from": {
         "needs": "mini",
