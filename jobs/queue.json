@@ -526403,22 +526403,28 @@
           "at": "2026-12-12T23:37Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-12T23:38Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done: Packet built in ~/_desk/J5667 (26 facts rows, 78 window stills, J2659/sources docs); agy gemini-4-neon-high running in tmux J5667-agy, log ~/_desk/logs/J5667-agy.log, .done file"
         }
       ],
-      "remaining_action": "Building the facts packet for Gemini (26 rows)",
+      "remaining_action": "Gemini checking 26 rows' facts and references",
       "due": "2026-12-13T12:00:00Z",
       "kind": "facts",
       "plain": "Check the people, medical equipment and vapour in the surgery scenes",
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-12T23:37Z",
+        "at": "2026-12-12T23:38Z",
         "by": "claudecode",
         "plan": [
           "Build facts packet and run Gemini agy",
           "Check Gemini output is complete",
           "Commit FACTS_REFERENCE_DECISIONS.json PR and park for Chief"
-        ]
+        ],
+        "note": "Packet built in ~/_desk/J5667 (26 facts rows, 78 window stills, J2659/sources docs); agy gemini-4-neon-high running in t"
       },
       "taskKeys": [
         "HOS:011"
