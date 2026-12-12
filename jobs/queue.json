@@ -1,5 +1,5 @@
 {
-  "next_id": 5590,
+  "next_id": 5591,
   "jobs": [
     {
       "id": "J0001",
@@ -511853,6 +511853,11 @@
           "at": "2026-12-11T15:03Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-12T15:05:00Z"
+        },
+        {
+          "at": "2026-12-12T15:05Z",
+          "by": "relay",
+          "what": "condition verification queued: J5590"
         }
       ],
       "remaining_action": "Confirm nonce in #219 pairs (or 24h cutoff 2026-12-12T15:05Z), delete iCloud file and private link, and record cleanup",
@@ -511877,7 +511882,8 @@
       "hold": {
         "type": "input",
         "condition": "Link placed in unshared iCloud Drive root as 'Link iPhone to the board.html' (mode 0600; private source ~/.config/studio-kanban/ben_pair_link_J5503, mode 0600, host https://board.oppti.dev/api/pair, e=1797606041); instructions posted on #1775 (#7624584513). Confirm in GitHub issue #219 pairs that the nonce from ~/.config/studio-kanban/ben_pair_link_J5503 was used, or that 24h cutoff 2026-12-12T15:05Z has passed, then delete only '~/Library/Mobile Documents/com~apple~CloudDocs/Link iPhone to the board.html' and ~/.config/studio-kanban/ben_pair_link_J5503 and record cleanup on #1775. Never print the link; do not delete anything else; nothing approved; £0.",
-        "check_at": "2026-12-12T15:05:00Z"
+        "check_at": "2026-12-12T16:05:05+00:00",
+        "recheck_task": "J5590"
       }
     },
     {
@@ -519293,6 +519299,37 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J5590",
+      "title": "Verify condition for J5503",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5503: Link placed in unshared iCloud Drive root as 'Link iPhone to the board.html' (mode 0600; private source ~/.config/studio-kanban/ben_pair_link_J5503, mode 0600, host https://board.oppti.dev/api/pair, e=1797606041); instructions posted on #1775 (#7624584513). Confirm in GitHub issue #219 pairs that the nonce from ~/.config/studio-kanban/ben_pair_link_J5503 was used, or that 24h cutoff 2026-12-12T15:05Z has passed, then delete only '~/Library/Mobile Documents/com~apple~CloudDocs/Link iPhone to the board.html' and ~/.config/studio-kanban/ben_pair_link_J5503 and record cleanup on #1775. Never print the link; do not delete anything else; nothing approved; £0.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5503 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-12T15:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-12T15:05Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Confirm nonce in #219 pairs (or 24h cutoff 2026-12-12T15:05Z), delete iCloud file and private link, and record cleanup",
+      "kind": "review",
+      "recheck_of": "J5503",
+      "due": "2026-12-11T17:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
