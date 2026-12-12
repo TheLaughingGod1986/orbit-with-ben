@@ -512054,10 +512054,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-12T21:28Z",
+      "eta": "2026-12-12T23:28Z",
       "created_by": "claude",
       "created_at": "2026-12-11T14:55Z",
       "result": "",
@@ -512121,13 +512121,26 @@
           "at": "2026-12-12T21:27Z",
           "by": "codex",
           "what": "reopened: J5654 Chief ACCEPT: live issue 219 confirms the unique old-link expiry entry used at 2026-12-11T16:53:26.957Z; old private source is absent. J5590 cleanup report 7653925749 and Gemini verification 7660033296 establish replacement by J5551. Retained HTML still has mode 0600, 1255 bytes and unchanged 00:22:38Z mtime; direct content read currently returns errno 11, so content identity relies on the recorded verification. Replacement source remains unused. Preserve that newer file. Follow-up: close J5503 and J5654; no remaining external wait or film approval."
+        },
+        {
+          "at": "2026-12-12T21:28Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Confirm nonce in #219 pairs (or 24h cutoff 2026-12-12T15:05Z), delete iCloud file and private link, and record cleanup",
       "due": "2026-12-11T17:00:00Z",
       "kind": "studio",
       "plain": "Puts a fresh one-time link in Ben's iCloud Drive so his phone can approve videos on the board again",
-      "urgent": 4
+      "urgent": 4,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-12T21:28Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J5504",
