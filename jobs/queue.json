@@ -519274,9 +519274,14 @@
           "at": "2026-12-12T15:46Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T15:46Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J5587 on Mini; cleared stray uncommitted J5592 test diff in queue.json (backed up to rescue) before claim"
         }
       ],
-      "remaining_action": "Gemini independently checks the Mini identity rollout, inventories retained clones and slots, and records GitHub proof commits.",
+      "remaining_action": "Inspect retained Mini clones, slots, and prior J5567/J5587 review notes",
       "due": "2026-12-13T12:00:00Z",
       "kind": "review",
       "plain": "Checks every copy of the studio code on the Mac mini now saves work under the anonymous studio identity",
@@ -519293,11 +519298,17 @@
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-12T15:46Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Refresh retained clones & run installer",
+          "Inventory checkouts, hooks & hashes",
+          "Per-slot jobs.py proof commits & GH readback",
+          "Check 3 main checkouts",
+          "Write ROLLOUT.md, open PR & report"
+        ],
+        "note": "Claimed J5587 on Mini; cleared stray uncommitted J5592 test diff in queue.json (backed up to rescue) before claim"
       }
     },
     {
