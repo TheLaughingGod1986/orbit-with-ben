@@ -334814,6 +334814,11 @@
           "at": "2026-12-12T09:01Z",
           "by": "relay",
           "what": "condition verification queued: J5565"
+        },
+        {
+          "at": "2026-12-12T09:06Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-26T09:00:00Z"
         }
       ],
       "remaining_action": "Wait for actual HOS 010 long upload id and confirmed air date, then set Related, select unoccupied Sat/Fri/Sun/Tue 11:30 London slot strictly after long, schedule mpK3D6S7WLk, and update UPLOADS.json, BUFFER_POSTS.json and shorts_open_library together",
@@ -334839,12 +334844,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "HOS 010 long (What Killed the Dinosaurs Was Hidden in a Line of Clay) has an actual YouTube upload id on @HistoryOfScienceYT and a confirmed air date (not speculative manifest date), ready to set Related and schedule mpK3D6S7WLk strictly after long publication on an unoccupied Sat/Fri/Sun/Tue 11:30 London slot. Verified 28 Nov 2026 12:06Z (J3994): live channel:audit 80 videos 0 errors confirms no HOS 010 long on channel; mpK3D6S7WLk remains Private with no publishAt; status.json picture 12/65 (todo), edit/thumbnails/ben_ok todo, air parked to 2027-02-04 (#2 in next_hos behind HOS:127; swap reserve for 31 Dec decided by 11 Dec). Approved master SHA-256 ea29e26487d6631416449c9adf712f51b1b9508db06b7b6c29edc4236970fe59, UPLOADS.json, BUFFER_POSTS.json (held), shorts_open_library (retired), lint:package PASS, J3512 records (HOS PR #782, OWB PR #1317) and J3611 private Studio finishing (HOS PR #784) remain intact.",
-        "check_at": "2026-12-12T10:01:15+00:00",
-        "last_recheck": "J3994",
-        "checked_at": "2026-11-28T12:07:59+00:00",
-        "checked_by": "gemini",
-        "recheck_task": "J5565"
+        "condition": "HOS 010 long (What Killed the Dinosaurs Was Hidden in a Line of Clay) has an actual YouTube upload id on @HistoryOfScienceYT and a confirmed air date (not speculative manifest date), ready to set Related and schedule mpK3D6S7WLk strictly after long publication on an unoccupied Sat/Fri/Sun/Tue 11:30 London slot. NOT MET, verified 12 Dec 2026 09:06Z (J5565, claudecode): Data API read of the HOS uploads playlist (88 videos, channel UCXp7HkBIl1LgaznXuZHJyRg) has no HOS 010 long; mpK3D6S7WLk 'What Killed the Dinosaurs?' is Private with no publishAt (sibling sMPlMuxK3YU also Private, no publishAt). HOS 010 status.json: picture/edit/thumbnails/ben_ok/scheduled todo, air 2027-02-04, no youtube_id; still #2 in WIP next_hos behind HOS:127, not active. Approved master, UPLOADS.json, held BUFFER_POSTS.json, HOS PR #784 Studio finishing records unchanged.",
+        "check_at": "2026-12-26T09:00:00Z",
+        "last_recheck": "J5565",
+        "checked_at": "2026-12-12T09:06:50+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
