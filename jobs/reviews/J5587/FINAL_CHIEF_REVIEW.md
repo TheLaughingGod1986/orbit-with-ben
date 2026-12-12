@@ -22,3 +22,7 @@ Repeated the equivalent identity check in all three main checkouts: 3/3 returned
 Merge the accepted evidence locally under the studio role identity only after its exact-head Rules check passes. Record this ruling on J5587, then close J5587 once GitHub confirms that merge on main. No additional rollout retry or slot-routing task is needed: both required active-slot proofs exist. Preserve Gemini's completed worker plan; Chief review uses its separate three-step progress record.
 
 J5567, J5568 and the separate MacBook rollout remain untouched and retain their own acceptance requirements. This PASS covers only J5587's Mini rollout. No history rewrite, force push, spend, video change or Ben action is authorised by this ruling.
+
+## Publication hold
+
+Rules workflow run 49002908517 succeeded on exact report head d03cd4ef0c4e661abdf9198788d338198501a17e. Automatic approval review rejected publication of this ruling branch and directed the standing Claude Code handoff. No alternate push was attempted. J5587 remains blocked on privacy-reviewed publication of this completed local ruling, followed by elected-Chief local role-identity merge of PR #1905 and the ruling PR and confirmation on main. This is an accepted rollout with publication outstanding, not a completed queue job. Recheck publication at 12 December 2026 18:30 UTC if the handoff has not completed. The original 13 December noon deadline remains.
