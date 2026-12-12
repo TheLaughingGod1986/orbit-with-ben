@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5624 | mini | open | – | – | review · Weekly HOS audit: our YouTube numbers + competitors -> next-video improvements |  |
 | J5626 | mini | open | – | – | review · Verify condition for J5202 |  |
 | J5630 | mini | open | – | – | thumb · Weekly OWB thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest |  |
-| J5632 | gemini | open (after J5631) | – | – | facts · J5616 Gemini check: revised Venus flyby claims and source receipts | 7658550861 |
+| J5632 | gemini | claimed | claudecode | 2026-12-12T21:57Z | facts · J5616 Gemini check: revised Venus flyby claims and source receipts | 7658550861 |
 | J5633 | mini | open (after J5632) | – | – | review · J5616 lock decision after corrections and Gemini facts | 7658550861 |
 | J5634 | mini | open | – | – | for claudecode · assembly · Publish J5616 via Claude Code after privacy review (f41f2be8fe) |  |
 | J5636 | mini | blocked | – | – | review · HOS Rule 41: re-read Newton's search window once its 7 days have settled (from 14 Dec) |  |
