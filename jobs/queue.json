@@ -512430,6 +512430,11 @@
           "at": "2026-12-12T11:48Z",
           "by": "relay",
           "what": "condition verification queued: J5579"
+        },
+        {
+          "at": "2026-12-12T11:52Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-12T18:00:00Z"
         }
       ],
       "remaining_action": "Publish the completed advisory review through Claude Code, then obtain the Chief decision",
@@ -512452,10 +512457,12 @@
         "WW2:020"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J5508-reader-v04 codex/J5508-reader-v04",
-        "check_at": "2026-12-12T12:48:27+00:00",
-        "recheck_task": "J5579"
+        "type": "input",
+        "condition": "MET 12 Dec 11:5xZ (J5579): publish done. ww2 PR #475 OPEN, head f47241db1a9f5dd0b01f8a7b1586c1dfdd77cf78 = origin codex/J5508-reader-v04, privacy review clean (J5580). Advisory FIX review, not film approval. Chief to: merge PR #475, then jobs.py reopen J5508 (or done J5508 with the FIX advice) and rule on the v04 FIX findings.",
+        "check_at": "2026-12-12T18:00:00Z",
+        "last_recheck": "J5579",
+        "checked_at": "2026-12-12T11:52:13+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
