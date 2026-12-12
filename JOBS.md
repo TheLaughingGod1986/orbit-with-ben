@@ -111,6 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5663 | any | open (after J5664) | – | – | 011 script · chief · HOS 011: Resolve opening milestones from J4643 | J4643 |
 | J5665 | mini | blocked | claudecode | – | review · J5624: reconcile three remaining audit evidence mismatches |  |
 | J5666 | any | open (after J5665) | – | – | chief · J5624: final acceptance after evidence reconciliation |  |
+| J5667 | gemini | open (after J5661) | – | – | 011 picture · facts · HOS 011: Resolve scene references for bounded repairs | J5661 |
 
 Recently finished:
 

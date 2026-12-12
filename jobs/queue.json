@@ -1,5 +1,5 @@
 {
-  "next_id": 5667,
+  "next_id": 5668,
   "jobs": [
     {
       "id": "J0001",
@@ -526162,6 +526162,36 @@
       "remaining_action": "Independently accept the corrected audit or record exact remaining fixes",
       "kind": "chief",
       "plain": "Checking the final History of Science audit corrections"
+    },
+    {
+      "id": "J5667",
+      "title": "HOS 011: Resolve scene references for bounded repairs",
+      "needs": "gemini",
+      "repo": "hos",
+      "body": "HOS 011, J5661 scene repair scope. Read 07_Edit-Project/J5661_scene_scope_v01/SCENE_REPAIR_SCOPE.json and DECISION.md after publication, plus immutable J4643_review_v01 evidence and J2659. Preserve locked WAV d873f1d0c9158087fd61ce0b9f53de985055d778cd58b8df70c67c0701300ae2, all 93 row boundaries, source overrides and originals. GBP 0, zero generation credit, no generation even on a zero-credit route, no upload/scheduling. Scope is not picture PASS. If scope is not yet on main, read the exact committed branch in /Volumes/MiniWork/scratch/j5661-scene-repair-scope and require Chief publication before dependent production.\n\nRun the facts lane through Gemini agy using the configured Argon routing. Check each row whose facts_topics is nonempty (including P5:04b, despite earlier provisional KEEP). Deliver FACTS_REFERENCE_DECISIONS.json with row id, exact source hash/window, each resolved/FLAG topic, source URL, exact findable quote or labelled visual reference, rights/credit, and permitted visual description. Do not rewrite narration. Reuse approved J2659 references first: Morton L0018234 is a replica c.1945, Squire L0057829 is a copy, Snow L0058154 is the inhaler, Lister M0003436 and approved Ether Monument DSC04197 CC0; do not misdate reference photographs as original apparatus. Check Wells/Morton/Abbott/Liston/Simpson identity and scene continuity against approved character references and historically sourced ages/roles. Assess vapour as a scientific question, not aesthetic smoke. Verify flowmeter balls and Lister apparatus/date. Unknown is FLAG, never guessed approval. Do not change media or spend. Facts review alone is not plate KEEP. Deliver one bounded factual resolution per named topic, with unresolved points explicitly routed to Chief.\n",
+      "ref": "J5661",
+      "film": "011",
+      "stage": "picture",
+      "after": "J5661",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-12T22:49Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-12T22:49Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Resolve the historical and scientific references for the surgery scene repairs",
+      "due": "2026-12-13T12:00:00Z",
+      "kind": "facts",
+      "plain": "Check the people, medical equipment and vapour in the surgery scenes"
     }
   ],
   "focus": [
