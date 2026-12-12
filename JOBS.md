@@ -109,13 +109,13 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5634 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5616 via Claude Code after privacy review (f41f2be8fe) |  |
 | J5636 | mini | blocked | – | – | review · HOS Rule 41: re-read Newton's search window once its 7 days have settled (from 14 Dec) |  |
 | J5638 | mini | open | – | – | review · Verify condition for J2708 |  |
-| J5640 | mini | claimed | claudecode | 2026-12-12T22:47Z | review · J5624: correct audit evidence and prospective test design |  |
 | J5641 | any | open (after J5640) | – | – | chief · J5624: review corrected audit and resolve original hold |  |
 | J5643 | mini | blocked | codex | – | 009 thumbs · studio · HOS 009: T052 read-only result check |  |
 
 Recently finished:
 
 - J5642 done: HOS 008: T051 read-only result check (done)
+- J5640 done: J5624: correct audit evidence and prospective test design (Corrections ready for Chief re-review J5641 (not approved, not merged). HOS PR #1031 head be895552ff8bad4fc1cdd766db7422b0de634d28: one-page audit + APPENDIX + receipts/HOS_2026-12-12_evidence.json (master/word/cut SHA-256, measured gaps/holds, upload links, Studio snapshot OWB b1602491, 011 eligibility); APV 39.8% / AVD 3:35. OWB PR #1924 head 9408c8a945bf1a54b545575008353c9bec8f9042: L49 accepted test (J4875), L52 proposed with pre-registered 011 S01/S02 design. Role identity, privacy grep clean; HOS tests check still pending at finish. #99 7659631057, desk 7659631903.)
 - J5639 done: Verify condition for J3532 (done)
 - J5637 done: Verify condition for J2704 (done)
 - J5635 done: Sweep tool: REST fallback for PR metadata, so the Chief's cloud sweep can push again (cloud sessions can't run gh pr view) (Implemented REST PR metadata fallback with paginated head checks and statuses; 88 tests pass. PR #1921 https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1921 at 6f9ab64d1f, open for Chief merge. Checkout returned to main. No live sweep or merge performed; no spend.)
@@ -124,4 +124,3 @@ Recently finished:
 - J5629 done: Verify condition for J3823 (done)
 - J5628 done: OWB 031: verify and finish solar-wind Related link after J5623 (Chief (claude): PR #1920 merged 12 Dec ~19:55Z. Related set to G5uMANXHtNU on QEoYKIVvKBA and hard-reload verified (19:38Z). 031 upload stage marked done.)
 - J5627 done: Verify condition for J4643 (J4643 condition NOT MET: OWB PRs #1884/#1885/#1887 now merged (12 Dec 09:45-09:48Z, sweep, 0 reviews), but J5305, J3532, J5485, J5486 still blocked with no elected-Chief ruling; HOS holds not lifted. Recheck recorded on J4643, next 2026-12-13T02:00Z.)
-- J5626 done: Verify condition for J5202 (NOT MET at 2026-12-12T20:37Z: kept J5202 blocked and recorded wait (--type input --recheck J5626, next 2026-12-13T03:00:00Z). J5305/J3532/J5485/J5486/J4643/J5296 still blocked; OWB PRs #1884/#1885/#1887 merged unreviewed 12 Dec 09:45-09:48Z (Chief to confirm or revert); HOS origin/main moved to a85d460e (PR #1028 personal-author recurrence at 47e7a3ee + PR #1027 at a85d460e); HOS PR #1024 open/CI-green at 73547f64 (PR #997 closed); no elected-Chief ruling or HOS hold lift on OWB #1775 (to 7659346555) or HOS #694 (to 7659294310). GBP 0 / 0 credits; no merge, upload, spend, or schedule change.)
