@@ -525880,6 +525880,11 @@
           "at": "2026-12-12T22:53Z",
           "by": "relay",
           "what": "condition verification queued: J5670"
+        },
+        {
+          "at": "2026-12-12T22:54Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-13T00:00:00Z"
         }
       ],
       "remaining_action": "Publish the completed scene repair scope through Claude Code privacy review",
@@ -525901,10 +525906,12 @@
         "HOS:011"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j5661-scene-repair-scope codex/j5661-scene-repair-scope",
-        "check_at": "2026-12-12T23:53:01+00:00",
-        "recheck_task": "J5670"
+        "type": "input",
+        "condition": "publish via Claude Code (J5671): commit d4bb1e3ec04f in /Volumes/MiniWork/scratch/j5661-scene-repair-scope branch codex/j5661-scene-repair-scope is not on HOS origin and has no PR as of 22:55Z 12 Dec; J5671 still open",
+        "check_at": "2026-12-13T00:00:00Z",
+        "last_recheck": "J5670",
+        "checked_at": "2026-12-12T22:54:19+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
