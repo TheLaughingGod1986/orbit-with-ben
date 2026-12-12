@@ -518730,20 +518730,29 @@
           "at": "2026-12-12T13:35Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T13:36Z",
+          "by": "macbook-2",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for J4101 to resume FOH Shorts, 008 6/6 clearance and v02 VO (J3823), and 008-S1 (J3579) to pass the 7-day 10+ long-view referral check; then cut [S20]+[S28]",
+      "remaining_action": "Inspecting J3580, J4101, J3823, J3579 and recent FOH evidence",
       "kind": "review",
       "recheck_of": "J3580",
       "due": "2026-12-10T18:00:00+00:00",
       "due_kind": "condition-verification",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-12T13:35Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-12T13:36Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J3580 & related jobs",
+          "Verify all 3 gates & files",
+          "Update J3580 wait/reopen",
+          "Report & close J5582"
+        ]
       },
       "rerouted_from": {
         "needs": "mini",
