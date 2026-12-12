@@ -356559,6 +356559,11 @@
           "at": "2026-12-12T19:11Z",
           "by": "relay",
           "what": "condition verification queued: J5629"
+        },
+        {
+          "at": "2026-12-12T19:15Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-19T17:05:00Z"
         }
       ],
       "remaining_action": "Record WW2 008's narration in Ben's voice after the 30 Nov ElevenLabs reset",
@@ -356568,12 +356573,11 @@
       "not_before": "2026-12-03T18:00Z",
       "hold": {
         "type": "input",
-        "condition": "MET pending Chief (J5581, 12 Dec 13:06Z): busy rule now clears 008 for any launch after 12 Dec. Lane re-read 12 Dec 13:06Z (YouTube Data API search, not vidIQ; 'the man who never was' + 'operation mincemeat', medium+long, 5-12 Dec; raw ~/_desk/J5581/lane_raw.json): no new 100k+ on-topic long since Explained Hub 102k (5 Dec, bigChannelUntil 12 Dec). English on-topic longs from 1k+ channels: Sort Of History 2.7k (7 Dec), The Eighth Compile 3.4k (8 Dec), CipherXYZ 2.1k, Info Cafe 32.1k, The unanswered archive 65.8k (all 11 Dec), plus Explained Hub (5 Dec) = 6 in 7 days, about 0.86/day (busy 2 points; was 0). With search 11,693 and competition 46 that is 6/6; audience 'unknown' (topMarkets none) does not fail; no 'gap' recorded. Chief to: add the 12 Dec laneChecks row to 05_Analytics/scorecard/scores.json (busyRealPerDay 0.86, bigChannel false), pick 008's new air slot (10 Dec has passed), then python3 scripts/jobs.py reopen J3823 --agent <chief>. VO job still checks the live ElevenLabs balance and NARRATION_v02 hash before spending.",
-        "check_at": "2026-12-12T20:11:36+00:00",
-        "last_recheck": "J5581",
-        "checked_at": "2026-12-12T13:06:59+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5629"
+        "condition": "NOT MET (J5629, 12 Dec 19:15Z): the lane went red again after J5581's 13:06Z read. The Movie Recap (227k subs, US) posted an English 11m43s long on the topic at 12 Dec 17:00Z: \"How A Fake Corpse Tricked Nazi Germany & Saved Thousands!\" (6x0bORygrNI). Under RULES.md's busy lane check, a 100k+ channel's long on the topic in the last 7 days makes the lane red, so 008 is red/4/6 until 19 Dec 17:00Z (bigChannelUntil 2026-12-19). It is probably a recap of the 2021 film \"Operation Mincemeat\"; if the Chief rules that a film recap is not a competitor, the J5581 MET finding stands. Re-read (YouTube Data API search, same 2 phrases, medium+long, from 5 Dec; raw ~/_desk/J5629/lane_raw.json): English 1k+ on-topic longs are still about 1/day (J5581's six, plus The Long Roll 1.2k on 11 Dec 23:58Z, plus The Movie Recap). About 25 tiny channels (under 300 subs) posted Mincemeat longs between 13:00Z and 19:00Z today, which do not count. Chief has not yet added a 12 Dec laneChecks row to 05_Analytics/scorecard/scores.json. Chief to: add a 12 Dec laneChecks row (bigChannel true, The Movie Recap 227k, lane red until 19 Dec 17:00Z), give 008 an air slot after 19 Dec with its 7-day and 48 h lane checks, then reopen J3823 once the lane is green (python3 scripts/jobs.py reopen J3823 --agent <chief>). The VO job still checks the live ElevenLabs balance and the NARRATION_v02 hash before spending.",
+        "check_at": "2026-12-19T17:05:00Z",
+        "last_recheck": "J5629",
+        "checked_at": "2026-12-12T19:15:47+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
