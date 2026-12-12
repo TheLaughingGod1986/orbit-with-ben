@@ -516619,10 +516619,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "macbook-2",
-      "since": "2026-12-12T05:45Z",
-      "eta": "2026-12-12T07:45Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-12T05:45Z",
       "result": "",
@@ -516646,6 +516646,11 @@
           "at": "2026-12-12T05:45Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T05:45Z",
+          "by": "macbook-2",
+          "what": "released: MacBook worker run on claude ended (exit 1) with the job still open; picked up again next run; claude paused on the MacBook until 2026-12-12T07:45:53Z, so the next run uses the next agent in the chain"
         }
       ],
       "remaining_action": "Verify readiness: Wait for Chief review/ruling on J5486, OWB PR #1884/#1887, and cloud HOS writer receipt before bounded repair decision",

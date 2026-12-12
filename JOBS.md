@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5536 | mini | open | – | – | 010 upload · studio · FOH 010 Hobart's Funnies (vmGsNriZV4g): Studio finish once processing is done: Altered content check, end screen and Next card |  |
 | J5548 | mini | open (after J5547) | – | – | 028 upload · studio · OWB 028: correct night-sky Short description parent title after J5547 | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1896 |
 | J5559 | mini | open | – | – | review · Verify condition for J5305 |  |
-| J5560 | mini | claimed | macbook-2 | 2026-12-12T07:45Z | review · Verify condition for J5485 |  |
+| J5560 | mini | open | – | – | review · Verify condition for J5485 |  |
 
 Recently finished:
 
