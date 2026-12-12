@@ -1,5 +1,5 @@
 {
-  "next_id": 5593,
+  "next_id": 5594,
   "jobs": [
     {
       "id": "J0001",
@@ -519676,6 +519676,35 @@
       "taskKeys": [
         "WW2:020"
       ]
+    },
+    {
+      "id": "J5593",
+      "title": "WW2 020 Bletchley: Chief decision on script v05 after J5592 check (PR #477, #478)",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "**Chief decision on WW2 020 Bletchley script `v05`** (`ww2` PR #477, head `f4fc7ff`) after the J5592 non-writer changed-line check (`ww2` PR #478, `01_Script/CLAIMS_CHECK_v05.md`).\n\n**What J5592 confirmed:**\n- Hashes match, `v01`–`v04` are untouched, and narration parity is 38/38.\n- Counts are 1,296 words and 8,115/8,152 characters.\n- Every J5508 picture mismatch is fixed, and 0 active records are ≤800 px.\n- Recomputed timing: 57.18% direct, 0 s of diagrams in the first 60 s, 0 diagram pairs, 12.0 s max hold, 63 s minimum gap at 150 wpm.\n- The packaging and thumbnail gates are intact.\n\n**Not clean:**\n1. P10 credits Turing alone with removing the plugboard from the Bombe's calculations; W29 says Turing *and Welchman*.\n2. The A4 receipt for W18 is a paraphrase recorded in quote marks.\n3. The \"live 200\" receipts for W8, W18 and W20 can't be reproduced today (Cloudflare 403). W8 and W18 were verified on Wayback; W20 is unverified.\n4. Some P06–P07 gloss words go beyond their sources: \"rotating\", \"switched on\", \"which links had to hold\", \"When the drums halted at a stop\".\n5. Reader-compression risks in P05, P12 and P20, plus a pre-existing P30 tape wording.\n\n**Rule:** accept as is, or a bounded `v05b` fix followed by a narrow non-writer recheck (P06, P07, P10 and the W18/W20 rows). Then decide on PR #477 and PR #478. No lock, VO or spend without your ruling.\n",
+      "ref": "ww2 PR #477 + PR #478",
+      "film": "020",
+      "stage": "script",
+      "after": "J5592",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-12T15:47Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-12T15:47Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 020 Bletchley: Chief decision on script v05 after J5592 check (PR #477, #478)",
+      "kind": "chief",
+      "plain": "Chief decides whether WW2 020 v05 needs a small fix (P10 attribution, source receipts) before lock"
     }
   ],
   "focus": [

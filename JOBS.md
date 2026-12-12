@@ -105,6 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5577 | mini | blocked | codex | – | 019 edit · for codex · review · WW2 P-38: independently verify caption remux and obtain final edit ruling | J5576 |
 | J5587 | mini | claimed | gemini | 2026-12-12T17:46Z | for gemini · review · `gemini-argon` · Identity guard rollout check on the Mac mini: every clone on the new guard, the role identity, and one proof commit per slot |  |
 | J5592 | mini | claimed | claudecode | 2026-12-12T17:41Z | 020 script · for claudecode · review · WW2 020 Bletchley: non-writer changed-line check of script v05 (claims and reader together, PR #477) | ww2 PR #477 (head f4fc7ffc69c9acc5b3e05d250d24a026fb3c1b22) |
+| J5593 | any | open (after J5592) | – | – | 020 script · chief · WW2 020 Bletchley: Chief decision on script v05 after J5592 check (PR #477, #478) | ww2 PR #477 + PR #478 |
 
 Recently finished:
 
