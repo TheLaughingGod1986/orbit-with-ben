@@ -517718,9 +517718,14 @@
           "at": "2026-12-12T10:58Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T10:58Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for J5296 + Round-2 sweep and Chief ruling on posted J2241:t1 (close vs new reviewed reversal path)",
+      "remaining_action": "Checking whether the two blockers on the HOS script-migration job are cleared",
       "kind": "review",
       "recheck_of": "J4659",
       "mini_only": true,
@@ -517739,8 +517744,11 @@
         "of": 3,
         "at": "2026-12-12T10:58Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J4659 history and rulings",
+          "Check both blockers now",
+          "Record recheck and finish"
+        ]
       }
     }
   ],
