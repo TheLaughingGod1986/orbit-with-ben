@@ -506872,9 +506872,14 @@
           "at": "2026-12-12T11:06Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-12T18:00:00Z"
+        },
+        {
+          "at": "2026-12-12T11:22Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-12T18:00:00Z"
         }
       ],
-      "remaining_action": "Complete J5457 independent non-producer review of corrected P-38 v01c film (pinned to codex), then obtain elected-Chief final edit ruling before Ben watch delivery",
+      "remaining_action": "Await independent caption verification and final edit ruling in J5577 before delivering P-38 for watch",
       "due": "2026-12-23T18:00:00Z",
       "kind": "assembly",
       "plain": "Builds the finished P-38 film for Ben to watch once its narration fix is in",
@@ -506882,8 +506887,8 @@
         "WW2:019"
       ],
       "hold": {
-        "type": "input",
-        "condition": "J5457 review completed 12 Dec: FIX five subtitle strings, not a picture failure. J5574 is queued for caption-only remux preserving video/audio. Await corrected-file evidence, independent narrow verification and elected-Chief final edit decision; J5457 records await Claude Code publication privacy review. No watch delivery or film PASS yet.",
+        "type": "dependency",
+        "condition": "J5576 accepted J5457 FIX review and merged WW2 PR473 at f9e7a724. Caption repair J5574 is done; J5577 must independently verify PR472 v01d, record exact-file acceptance and final Chief edit ruling before J5443 resumes internal watch delivery. No film PASS or upload approval.",
         "check_at": "2026-12-12T18:00:00Z"
       }
     },
