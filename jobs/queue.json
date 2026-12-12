@@ -520803,13 +520803,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-12T17:25Z",
-      "eta": "2026-12-12T17:55Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-12T17:07Z",
-      "result": "",
+      "result": "Chief review APPROVED records integration only. Read complete 3-file diff; validated 86 unique candidate rows and 5-7 qualifying sample; privacy clean. PR 483 expected head 708abae31fdd37ae04676507a210eff15d70d046 passed check and merged locally under role identity as ff64270cd624ceb597c0aa0edca732fcde91f8af; GitHub confirms MERGED. FIX retained: no script/package lock, art clearance, VO or production advance. Concrete follow-up J5603 remains pinned to Gemini after J5601; complete parent decision to release that dependency. No external wait or Ben decision required.",
       "history": [
         {
           "at": "2026-12-12T17:07Z",
@@ -520855,6 +520855,11 @@
           "at": "2026-12-12T17:25Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T17:26Z",
+          "by": "codex",
+          "what": "done: Chief review APPROVED records integration only. Read complete 3-file diff; validated 86 unique candidate rows and 5-7 qualifying sample; privacy clean. PR 483 expected head 708abae31fdd37ae04676507a210eff15d70d046 passed check and merged locally under role identity as ff64270cd624ceb597c0aa0edca732fcde91f8af; GitHub confirms MERGED. FIX retained: no script/package lock, art clearance, VO or production advance. Concrete follow-up J5603 remains pinned to Gemini after J5601; complete parent decision to release that dependency. No external wait or Ben decision required."
         }
       ],
       "remaining_action": "Parking PR #483 merge for the Chief",
@@ -520879,7 +520884,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/483"
     },
     {
       "id": "J5606",

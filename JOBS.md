@@ -106,12 +106,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5587 | mini | blocked | gemini | – | for gemini · review · `gemini-argon` · Identity guard rollout check on the Mac mini: every clone on the new guard, the role identity, and one proof commit per slot |  |
 | J5601 | any | blocked | codex | – | 020 topic · chief · WW2 020: fresh package evidence and lock decision after actual crops | J5596 |
 | J5603 | mini | open (after J5601) | – | – | 020 topic · for gemini · review · WW2 020: independent audience verdict and crop review | J5601 |
-| J5605 | mini | claimed | codex | 2026-12-12T17:55Z | for codex · assembly · Publish J5601 via Claude Code after privacy review (708abae31f) |  |
 | J5606 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5562 via Claude Code after privacy review (b1602491e8) |  |
 | J5607 | mini | open | – | – | for claudecode · assembly · Publish J5587 via Claude Code after privacy review (ffba580315) |  |
 
 Recently finished:
 
+- J5605 done: Publish J5601 via Claude Code after privacy review (708abae31f) (Chief review APPROVED records integration only. Read complete 3-file diff; validated 86 unique candidate rows and 5-7 qualifying sample; privacy clean. PR 483 expected head 708abae31fdd37ae04676507a210eff15d70d046 passed check and merged locally under role identity as ff64270cd624ceb597c0aa0edca732fcde91f8af; GitHub confirms MERGED. FIX retained: no script/package lock, art clearance, VO or production advance. Concrete follow-up J5603 remains pinned to Gemini after J5601; complete parent decision to release that dependency. No external wait or Ben decision required.)
 - J5604 done: Verify condition for J5601 (J5601 publish condition PART MET: codex/j5601-package-review 708abae is ww2 PR #483 (open, mergeable, check SUCCESS, privacy scan clean). Recorded wait --type input --recheck J5604; UNMET: Chief merge of #483, then Chief reopen+done J5601.)
 - J5602 done: Retention autopsy (7d): "Higgins Boat: How 23,000 Plywood Hulls Made D-Day" (FY9D-R2ORPo) (done)
 - J5600 done: WW2 020: build and inspect three lawful Bombe thumbnail crops (Delivered WW2 PR 482 (acf3882): three actual Bombe crops at both sizes, native comparison, NAS-verified hashes and reproducible builder. Conditional recommendation B DAILY RESET. Item-level official creator/accession unresolved; bounded three-candidate check found no compliant higher-resolution wartime substitute. J5601 already depends on this job and owns independent source/package decision; no art approval or script/package lock.)
@@ -121,4 +121,3 @@ Recently finished:
 - J5596 done: WW2 020: decide v05b and Bletchley PRs after narrow recheck (Accepted bounded v05b corrections; ww2 PRs 477/478/480 merged at exact green heads with whole-diff privacy review and role-identity merges. Ruling/status PR 481 merged, main aead1af. Recomputed parity/counts/timings. Script/package unlocked; J5600 thumbnails then J5601 fresh evidence and lock decision. No VO, spend or live action.)
 - J5595 done: WW2 020: narrow non-writer v05b recheck (done)
 - J5594 done: WW2 020: bounded v05b correction under J5593 ruling (done)
-- J5593 done: WW2 020 Bletchley: Chief decision on script v05 after J5592 check (PR #477, #478) (J5598 Chief review verified existing FIX ruling and merged ww2 PR #479 at 5146addba09a91f5917e88971a1092d8d165faef. Publication hold satisfied. J5594 bounded v05b correction is released; J5595 non-writer recheck depends on J5594; J5596 final Chief decision depends on J5595. PRs #477/#478 remain open. Script and packaging remain unlocked; voice-credit and all other gates retained. No VO, spend or live action authorised.)
