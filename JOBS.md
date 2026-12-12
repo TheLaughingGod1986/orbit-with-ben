@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5613 | mini | blocked | gemini | – | studio · First-day check at 48 h: "Experiments That Changed the World (Blood, Germs and Atoms)" (uAomPaOBrM8) |  |
 | J5614 | mini | open (after J5613) | – | – | review · `gemini-argon` · Retention autopsy (48h): "Experiments That Changed the World (Blood, Germs and Atoms)" (uAomPaOBrM8) |  |
 | J5615 | mini | blocked | gemini | – | 010 upload · studio · FOH 010 Hobart's Funnies (vmGsNriZV4g): post and pin comment once Public (Tue 22 Dec 17:00Z) |  |
-| J5616 | mini | blocked | macbook-2 | – | script · Backlog OWB: this week's dated-event Short (LEARNINGS rule 16 test), script + packaging, park for Chief |  |
+| J5616 | mini | open | – | – | script · Backlog OWB: this week's dated-event Short (LEARNINGS rule 16 test), script + packaging, park for Chief |  |
 | J5617 | mini | blocked | claudecode | – | review · J4029: repair Rule 41 readout evidence before merge | J4029 |
 | J5618 | mini | open (after J5617) | – | – | review · J4029: Newton settled first-seven-day readout | J4029 |
 | J5620 | mini | blocked | codex | – | review · J5611 corrections: weekly audit evidence and bounded opener-test design | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1913 |
