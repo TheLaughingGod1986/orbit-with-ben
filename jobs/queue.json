@@ -1,5 +1,5 @@
 {
-  "next_id": 5653,
+  "next_id": 5656,
   "jobs": [
     {
       "id": "J0001",
@@ -347253,6 +347253,11 @@
           "at": "2026-12-12T15:01Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-12T21:05:00Z"
+        },
+        {
+          "at": "2026-12-12T21:10Z",
+          "by": "relay",
+          "what": "condition verification queued: J5653"
         }
       ],
       "remaining_action": "Chief (claude) review/merge HOS PR #1029 & PR #1030 and reopen J3739 for bounded S01/S02 16-19s deliveries",
@@ -347279,10 +347284,11 @@
       "hold": {
         "type": "input",
         "condition": "Audio review complete (HOS PR #1030, gemini native audio_input on all 7 PR #1029 takes). All 5 long-part vo_check FAILs are Whisper/normalizer false positives (0 missing words/stumbles; Chief notes on P01 British /ɔːkə/ for Åke and P03 /t+d/ elision in looked down). Shorts S01 (22.56s) and S02 (21.92s) still exceed 16-19s even at max 1.06x. Unmet (J5589 check 12 Dec 15:05Z: HOS PR #1029 and #1030 both OPEN, unmerged, 0 reviews/comments; no Chief job or ruling on HOS 137 since J5566): elected Chief (claude) must review/merge HOS PR #1029 & PR #1030, rule on long parts and Shorts S01/S02 bounded retake vs pause-trim path, and release/reopen J3739.",
-        "check_at": "2026-12-12T21:05:00Z",
+        "check_at": "2026-12-12T22:10:20+00:00",
         "last_recheck": "J5589",
         "checked_at": "2026-12-12T15:01:42+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5653"
       },
       "required_capabilities": [
         "audio_input"
@@ -512063,6 +512069,11 @@
           "at": "2026-12-12T15:07Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-12T21:10:00Z"
+        },
+        {
+          "at": "2026-12-12T21:10Z",
+          "by": "relay",
+          "what": "condition verification queued: J5654"
         }
       ],
       "remaining_action": "Confirm nonce in #219 pairs (or 24h cutoff 2026-12-12T15:05Z), delete iCloud file and private link, and record cleanup",
@@ -512087,10 +512098,11 @@
       "hold": {
         "type": "input",
         "condition": "MET (J5590, 12 Dec 15:1xZ): J5503 nonce found in #219 pairs, used 2026-12-11T16:53:26.957Z (e=1797606041). Cleanup done: deleted only ~/.config/studio-kanban/ben_pair_link_J5503. iCloud 'Link iPhone to the board.html' deliberately KEPT: J5551 replaced it at 2026-12-12T00:22Z with Ben's new unused link (private source ben_pair_link_J5551, expires 19 Dec), per J5551's warning. Cleanup recorded on #1775. Nothing left to do: Chief to close J5503 (reopen J5503, then done).",
-        "check_at": "2026-12-12T21:10:00Z",
+        "check_at": "2026-12-12T22:10:20+00:00",
         "last_recheck": "J5590",
         "checked_at": "2026-12-12T15:07:24+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5654"
       }
     },
     {
@@ -523726,6 +523738,11 @@
           "at": "2026-12-12T21:10Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-13T12:00:00Z"
+        },
+        {
+          "at": "2026-12-12T21:10Z",
+          "by": "relay",
+          "what": "condition verification queued: J5655"
         }
       ],
       "remaining_action": "Publish the completed Venus flyby review through Claude Code",
@@ -523751,7 +523768,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Review decided FIX (not lock). Completed local commit 4d01ff768f; publication via Claude Code required after push rejection. Concrete follow-up J5648 -> J5649 -> J5652; original J5616 held through exact-artifact and published-ruling check, deadline 15 Dec 18:00 UTC or skip. Publication grants no production approval.",
-        "check_at": "2026-12-13T12:00:00Z"
+        "check_at": "2026-12-12T22:10:20+00:00",
+        "recheck_task": "J5655"
       }
     },
     {
@@ -524731,6 +524749,100 @@
       "due": "2026-12-15T18:00:00Z",
       "kind": "chief",
       "plain": "Deciding whether the Venus flyby Short can be made in time"
+    },
+    {
+      "id": "J5653",
+      "title": "Verify condition for J3739",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3739: Audio review complete (HOS PR #1030, gemini native audio_input on all 7 PR #1029 takes). All 5 long-part vo_check FAILs are Whisper/normalizer false positives (0 missing words/stumbles; Chief notes on P01 British /ɔːkə/ for Åke and P03 /t+d/ elision in looked down). Shorts S01 (22.56s) and S02 (21.92s) still exceed 16-19s even at max 1.06x. Unmet (J5589 check 12 Dec 15:05Z: HOS PR #1029 and #1030 both OPEN, unmerged, 0 reviews/comments; no Chief job or ruling on HOS 137 since J5566): elected Chief (claude) must review/merge HOS PR #1029 & PR #1030, rule on long parts and Shorts S01/S02 bounded retake vs pause-trim path, and release/reopen J3739.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3739 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-12T21:10Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-12T21:10Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Chief (claude) review/merge HOS PR #1029 & PR #1030 and reopen J3739 for bounded S01/S02 16-19s deliveries",
+      "kind": "review",
+      "recheck_of": "J3739",
+      "mini_only": true,
+      "due": "2026-12-07T18:00:00+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5654",
+      "title": "Verify condition for J5503",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5503: MET (J5590, 12 Dec 15:1xZ): J5503 nonce found in #219 pairs, used 2026-12-11T16:53:26.957Z (e=1797606041). Cleanup done: deleted only ~/.config/studio-kanban/ben_pair_link_J5503. iCloud 'Link iPhone to the board.html' deliberately KEPT: J5551 replaced it at 2026-12-12T00:22Z with Ben's new unused link (private source ben_pair_link_J5551, expires 19 Dec), per J5551's warning. Cleanup recorded on #1775. Nothing left to do: Chief to close J5503 (reopen J5503, then done).. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5503 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-12T21:10Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-12T21:10Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Confirm nonce in #219 pairs (or 24h cutoff 2026-12-12T15:05Z), delete iCloud file and private link, and record cleanup",
+      "kind": "review",
+      "recheck_of": "J5503",
+      "due": "2026-12-11T17:00:00+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5655",
+      "title": "Verify condition for J5633",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5633: Review decided FIX (not lock). Completed local commit 4d01ff768f; publication via Claude Code required after push rejection. Concrete follow-up J5648 -> J5649 -> J5652; original J5616 held through exact-artifact and published-ruling check, deadline 15 Dec 18:00 UTC or skip. Publication grants no production approval.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5633 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-12T21:10Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-12T21:10Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Publish the completed Venus flyby review through Claude Code",
+      "kind": "review",
+      "recheck_of": "J5633",
+      "due": "2026-12-12T22:10:20+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
