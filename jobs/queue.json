@@ -517366,16 +517366,21 @@
           "at": "2026-12-12T10:25Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: Step 1 done: Python scanner + shell hook skip only destination-verified history (git-reported tip or ls-remote of the push URL); unknown tip, no destination, failed ls-remote refuse; 4 new regressions, 27 identity tests OK"
+        },
+        {
+          "at": "2026-12-12T10:27Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: Step 2 done: records_merge saves job/repo/PR attempt (head, exact base, merge SHA) before the push; retries validate that attempt, hold with condition + retry_at (15 min), dispatch waits; records_proof checks it too; restart/two-call regression with real gate+proof"
         }
       ],
-      "remaining_action": "Keep merge confirmation across retries in records_merge, then tests and hook redeploy",
+      "remaining_action": "Run the full focused suites, sync rules check, redeploy the corrected hook to the studio clones, push and park",
       "due": "2026-12-12T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixes gaps in the checks that keep personal details out of public code history",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-12T10:25Z",
+        "at": "2026-12-12T10:27Z",
         "by": "claudecode",
         "plan": [
           "Destination-verified push scanner + shell hook",
@@ -517383,7 +517388,7 @@
           "Tests, rules check, redeploy hooks",
           "Push revision, receipt, park for Chief"
         ],
-        "note": "Step 1 done: Python scanner + shell hook skip only destination-verified history (git-reported tip or ls-remote of the pu"
+        "note": "Step 2 done: records_merge saves job/repo/PR attempt (head, exact base, merge SHA) before the push; retries validate tha"
       }
     },
     {
