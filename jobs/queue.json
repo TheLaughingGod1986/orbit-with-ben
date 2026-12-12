@@ -519199,9 +519199,14 @@
           "at": "2026-12-12T15:07Z",
           "by": "macbook-2",
           "what": "blocked: parked for Chief: J5587 is the Mac mini host rollout check, but it was claimed by macbook-2 on the MacBook because mini_only is unset and macbook_portable() returned True (needs=mini, kind=review, for=gemini, and no MINI_HARD/MINI_SOFT match). Releasing without pinning would let the MacBook re-claim it in a loop; the MacBook already has its own separate rollout job J5588. Please pin J5587 to the Mini (mini_only=true, or re-queue with --mini-only) and reopen for Mini gemini (gemini-argon). No work done on the Mini; nothing changed."
+        },
+        {
+          "at": "2026-12-12T15:12Z",
+          "by": "codex",
+          "what": "Chief ruling bf536c78d9: wrong-host objection upheld; mini_only=true. Gemini-only independence and 13 Dec 12:00 UTC deadline retained. No rollout PASS. Keep held for publication, then reopen for Gemini; no MacBook execution."
         }
       ],
-      "remaining_action": "Gemini independently checks every retained Mini clone and slot, verifies role identities and chained guards, and records GitHub proof commits; Chief decision aeded99c7c.",
+      "remaining_action": "Publish the Chief routing ruling, then reopen for Gemini to independently check the Mini identity rollout.",
       "due": "2026-12-13T12:00:00Z",
       "kind": "review",
       "plain": "Checks every copy of the studio code on the Mac mini now saves work under the anonymous studio identity",
@@ -519222,7 +519227,8 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "for": "gemini",
-      "model": "gemini-argon"
+      "model": "gemini-argon",
+      "mini_only": true
     },
     {
       "id": "J5588",
