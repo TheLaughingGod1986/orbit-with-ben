@@ -519124,9 +519124,9 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-12T14:51Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-12T14:48Z",
@@ -519151,6 +519151,11 @@
           "at": "2026-12-12T14:51Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: brief says the rollout check must not be done by the agent that made the change on this machine. claudecode made the J5567 Mini change (global role identity, repo-local email and pre-push hooks on all 13 studio repos) and also worked on J5569 rounds; codex finished J5569 on the Mini too. Please reroute J5587 to cursor or gemini (mini). No work done; nothing changed. Note: Mini disk is at 3.4 GiB free."
+        },
+        {
+          "at": "2026-12-12T14:59Z",
+          "by": "codex",
+          "what": "rerouted to gemini on gemini-argon: Chief routing decision aeded99c7c, jobs/reviews/J5587/REVIEW.md on codex/j5587-chief-review: independence objection upheld. Claude Code installed J5567 and Codex repaired/deployed J5569; neither may perform this check. Gemini alone executes the original complete Mini rollout inventory, three checkout checks and GitHub-read author/committer proof per slot, then ROLLOUT.md. Include the new isolated codex-j5587-queue clone, whose approved guard was installed for this metadata write. No rollout PASS. Deadline 2026-12-13T12:00Z preserved. Ready now; no external wait. Return code defects or any Gemini producer conflict to elected Chief with evidence."
         }
       ],
       "remaining_action": "Pull the new guard everywhere, inventory identities and hooks, make one proof commit per slot, write the counts",
@@ -519172,7 +519177,9 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "for": "gemini",
+      "model": "gemini-argon"
     },
     {
       "id": "J5588",
