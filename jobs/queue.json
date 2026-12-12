@@ -511858,6 +511858,11 @@
           "at": "2026-12-12T15:05Z",
           "by": "relay",
           "what": "condition verification queued: J5590"
+        },
+        {
+          "at": "2026-12-12T15:07Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-12T21:10:00Z"
         }
       ],
       "remaining_action": "Confirm nonce in #219 pairs (or 24h cutoff 2026-12-12T15:05Z), delete iCloud file and private link, and record cleanup",
@@ -511881,9 +511886,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Link placed in unshared iCloud Drive root as 'Link iPhone to the board.html' (mode 0600; private source ~/.config/studio-kanban/ben_pair_link_J5503, mode 0600, host https://board.oppti.dev/api/pair, e=1797606041); instructions posted on #1775 (#7624584513). Confirm in GitHub issue #219 pairs that the nonce from ~/.config/studio-kanban/ben_pair_link_J5503 was used, or that 24h cutoff 2026-12-12T15:05Z has passed, then delete only '~/Library/Mobile Documents/com~apple~CloudDocs/Link iPhone to the board.html' and ~/.config/studio-kanban/ben_pair_link_J5503 and record cleanup on #1775. Never print the link; do not delete anything else; nothing approved; £0.",
-        "check_at": "2026-12-12T16:05:05+00:00",
-        "recheck_task": "J5590"
+        "condition": "MET (J5590, 12 Dec 15:1xZ): J5503 nonce found in #219 pairs, used 2026-12-11T16:53:26.957Z (e=1797606041). Cleanup done: deleted only ~/.config/studio-kanban/ben_pair_link_J5503. iCloud 'Link iPhone to the board.html' deliberately KEPT: J5551 replaced it at 2026-12-12T00:22Z with Ben's new unused link (private source ben_pair_link_J5551, expires 19 Dec), per J5551's warning. Cleanup recorded on #1775. Nothing left to do: Chief to close J5503 (reopen J5503, then done).",
+        "check_at": "2026-12-12T21:10:00Z",
+        "last_recheck": "J5590",
+        "checked_at": "2026-12-12T15:07:24+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
