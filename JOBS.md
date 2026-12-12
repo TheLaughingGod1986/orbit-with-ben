@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5562 | mini | blocked | codex | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
 | J5577 | mini | blocked | codex | – | 019 edit · for codex · review · WW2 P-38: independently verify caption remux and obtain final edit ruling | J5576 |
 | J5587 | mini | blocked | gemini | – | for gemini · review · `gemini-argon` · Identity guard rollout check on the Mac mini: every clone on the new guard, the role identity, and one proof commit per slot |  |
-| J5601 | any | open (after J5600) | – | – | 020 topic · chief · WW2 020: fresh package evidence and lock decision after actual crops | J5596 |
+| J5601 | any | claimed | codex | 2026-12-12T19:26Z | 020 topic · chief · WW2 020: fresh package evidence and lock decision after actual crops | J5596 |
 | J5603 | mini | open (after J5601) | – | – | 020 topic · for gemini · review · WW2 020: independent audience verdict and crop review | J5601 |
 | J5606 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5562 via Claude Code after privacy review (b1602491e8) |  |
 | J5607 | mini | open | – | – | for claudecode · assembly · Publish J5587 via Claude Code after privacy review (ffba580315) |  |
