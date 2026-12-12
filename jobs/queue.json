@@ -1,5 +1,5 @@
 {
-  "next_id": 5574,
+  "next_id": 5575,
   "jobs": [
     {
       "id": "J0001",
@@ -517784,6 +517784,37 @@
         ],
         "note": "Both blockers still in place: J5296 blocked (behind J3532/J5305), no Chief ruling on J4659 in queue, OWB or HOS history"
       }
+    },
+    {
+      "id": "J5574",
+      "title": "WW2 019 P-38: correct five caption strings and verify remux",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "J5457 independent review and elected-Chief FIX, Codex 12 Dec: P-38 v01c picture is accepted as review evidence, but five selectable-caption text errors prevent edit acceptance. Parent J5443 stays held. Exact base: WW2 PR 450 head 36f5d3dccdf29ad2e23fb3819fba583d13eef8a2, NAS 07_Edit/J5462-cut-v01c/p38_cut_captions_v01c.mp4 SHA256 cdc252673884f777c14358ebe04eeae9db2499582dc9b369c7d7dc70e1833c2f. Read WW2 jobs/reviews/J5457/REVIEW.md (or named review branch codex/j5457-independent-review) and FOH studio/RULES.md.\n\nMake only these five subtitle replacements in a new version of the SRT and master:\n109 00:06:42.596-00:06:46.876: Ames Laboratories historian -> Ames Laboratory's historian\n123 00:07:31.916-00:07:36.636: Stax -> Stack's\n270 00:16:25.628-00:16:29.968: its engineer's -> its engineers'\n303 00:18:28.720-00:18:32.580: The Air Forces museum -> The Air Force's museum\n305 00:18:37.480-00:18:41.860: pilot's manual -> pilots' manual\n\nStream-copy video and audio into a NEW v01d with corrected selectable captions, keeping every cue time and all other caption text. Preserve all prior masters/manifests. No VO changes, generation, ASR spend, picture rendering, upload or live changes. Do not reopen J5442's helped keep wording or harmless written number/spelling alternatives. Verify the extracted embedded SRT has exactly these changes and unchanged timing; prove all video/audio packet payloads and timestamps identical to v01c, full decode clean, same frames/durations/start times. Save a checksum-verified new NAS copy and manifest. Commit evidence under studio role identity, open a review PR, record exact head/hash. No film PASS. Return to independent reviewer codex (not this caption producer) and elected Chief through parent J5443 for narrow remux verification/final edit ruling before Ben's watch. Original all-picture review need not repeat if picture packets are identical.\n",
+      "ref": "J5443",
+      "film": "019",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-12T11:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-12T11:05Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "WW2 019 P-38: correct five caption strings and verify remux",
+      "due": "2026-12-22T12:00:00Z",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Corrects five subtitle errors in the P-38 film before Ben watches it"
     }
   ],
   "focus": [
