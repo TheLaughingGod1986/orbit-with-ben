@@ -520974,21 +520974,34 @@
           "at": "2026-12-12T18:33Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T18:33Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Validate audience qualification and review the actual thumbnail crops",
+      "remaining_action": "Reading J5601 ruling, package evidence, J5600 manifest, and PLAYBOOK rules",
       "for": "gemini",
       "kind": "review",
       "plain": "Checks whether Bletchley Park qualifies and independently reviews its thumbnails",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-12T18:33Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J5601/J5600 evidence and rules",
+          "Validate US/Anglosphere audience gate",
+          "Inspect NAS 1280x720 and 168x94 crops",
+          "Run bounded accession trace if eligible",
+          "Open ww2 findings PR and queue Chief"
+        ]
+      },
+      "taskKeys": [
+        "WW2:020"
+      ]
     },
     {
       "id": "J5604",
