@@ -519114,9 +519114,14 @@
           "at": "2026-12-12T15:15Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Wrote NARRATION_v05.txt, SCRIPT_v05.md, SCRIPT.md, SOURCES.md v05, ARCHIVE_PROVENANCE.md v05, PACKAGING.md v05, build_thumbnails_j5586.py, and status.json in clean ww2 worktree"
+        },
+        {
+          "at": "2026-12-12T15:15Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Verified v01-v04 byte-for-byte preservation, 37/37 parity, 1,392 words / 8,599 collapsed chars, 51.36% direct archive (74.35% total), 0 consecutive diagrams, <=11.56s max hold, >=61.20s min gap at 150 wpm, 0 active low-res records, and 3 close-crop 168x94 thumbnails"
         }
       ],
-      "remaining_action": "Generating THUMBNAIL_RECIPES_v01.json, V05_CHANGES.md, and running full parity, byte-preservation, and timing/rule verification",
+      "remaining_action": "Running ww2 pr_checks, pushing PR, queueing non-writer changed-line check, and posting report",
       "due": "2026-12-16T18:00:00Z",
       "kind": "script",
       "plain": "Makes the corrections the two checkers found in the Bletchley Park script, so every spoken fact matches its source",
@@ -519129,7 +519134,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
         "at": "2026-12-12T15:15Z",
         "by": "gemini",
@@ -519140,7 +519145,7 @@
           "Verify parity, counts, and rules",
           "Open ww2 PR and queue non-writer check"
         ],
-        "note": "Wrote NARRATION_v05.txt, SCRIPT_v05.md, SCRIPT.md, SOURCES.md v05, ARCHIVE_PROVENANCE.md v05, PACKAGING.md v05, build_th"
+        "note": "Verified v01-v04 byte-for-byte preservation, 37/37 parity, 1,392 words / 8,599 collapsed chars, 51.36% direct archive (7"
       },
       "taskKeys": [
         "WW2:020"
