@@ -519625,23 +519625,29 @@
           "at": "2026-12-12T15:41Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-12T15:43Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: All 8 PR #477 hashes match; v01-v04 untouched; 38/38 parity; 1,296 words, 8,115/8,152 chars confirmed"
         }
       ],
-      "remaining_action": "Verify PR #477 hashes and parity",
+      "remaining_action": "Check W25-W31 and W8/W19-W21 quotes against live pages",
       "for": "claudecode",
       "kind": "review",
       "plain": "Check changed lines, new museum receipts, reader clarity, and recomputed picture plan on WW2 020 v05 (PR #477) for the Chief",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-12T15:41Z",
+        "at": "2026-12-12T15:43Z",
         "by": "claudecode",
         "plan": [
           "Verify hashes, immutability, parity, counts",
           "Check claims and quotes vs sources",
           "Reader + timed picture plan",
           "Packaging gates, report PR, queue Chief job"
-        ]
+        ],
+        "note": "All 8 PR #477 hashes match; v01-v04 untouched; 38/38 parity; 1,296 words, 8,115/8,152 chars confirmed"
       },
       "taskKeys": [
         "WW2:020"
