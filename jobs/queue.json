@@ -526197,13 +526197,13 @@
       "stage": "",
       "after": "J5640",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-12T23:14Z",
-      "eta": "2026-12-13T01:14Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T22:34Z",
-      "result": "",
+      "result": "Chief accepts all three bounded corrections at HOS 263bdc8618c77fb7e0242baabe6579b02620e6dd and OWB 9d98eac857b6e424aaac8f51e64168fe1ed8596b. Two source hashes and word endpoints independently verified. Ruling PR 1934 / 785d1cabac. J5666 after J5665 owns final whole-audit acceptance/merge; J5624 remains held. L49 TEST; L52 PROPOSED. No production or live authorisation. Urgent flag implements this run explicit CHIEF REVIEW PRIORITY; no other holds changed.",
       "history": [
         {
           "at": "2026-12-12T22:34Z",
@@ -526244,6 +526244,11 @@
           "at": "2026-12-12T23:14Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T23:15Z",
+          "by": "codex",
+          "what": "done: Chief accepts all three bounded corrections at HOS 263bdc8618c77fb7e0242baabe6579b02620e6dd and OWB 9d98eac857b6e424aaac8f51e64168fe1ed8596b. Two source hashes and word endpoints independently verified. Ruling PR 1934 / 785d1cabac. J5666 after J5665 owns final whole-audit acceptance/merge; J5624 remains held. L49 TEST; L52 PROPOSED. No production or live authorisation. Urgent flag implements this run explicit CHIEF REVIEW PRIORITY; no other holds changed."
         }
       ],
       "remaining_action": "Read CI checks on both PRs and park for Chief acceptance",
@@ -526269,7 +526274,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "785d1cabac"
     },
     {
       "id": "J5666",
