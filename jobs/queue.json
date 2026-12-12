@@ -1,5 +1,5 @@
 {
-  "next_id": 5582,
+  "next_id": 5583,
   "jobs": [
     {
       "id": "J0001",
@@ -331900,6 +331900,11 @@
           "at": "2026-12-10T18:38Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-12T13:35:00Z"
+        },
+        {
+          "at": "2026-12-12T13:35Z",
+          "by": "relay",
+          "what": "condition verification queued: J5582"
         }
       ],
       "remaining_action": "Wait for J4101 to resume FOH Shorts, 008 6/6 clearance and v02 VO (J3823), and 008-S1 (J3579) to pass the 7-day 10+ long-view referral check; then cut [S20]+[S28], assemble vertical Short, put on Ben watch",
@@ -331909,10 +331914,11 @@
       "hold": {
         "type": "input",
         "condition": "Not lifted (J5401, 10 Dec 18:40Z). Three unmet gates: (1) New FOH Shorts stay paused (ww2 Rule 1, J4095/J4096/J4693/J4700): 015 48h read J4893 (52 impr, PR #1811) and rules review J4894 (Row #29 failed: 004/005/015 = 5/28/52 impr) are done and J4101 reopened 10 Dec 18:06Z (via J5392, deadline 10 Dec 22:00Z), but J4101 is still open with no Chief/Ben verdict resuming FOH Shorts; (2) reserve second-Short 7d referral gate unmet (008/status.json shorts[1], SHORTS_PLAN_2026-12.md §0, LEARNINGS Row #15): 008-S1 (J3579) is still blocked (re-held by J5400 on 10 Dec 18:36Z to 12 Dec 13:30Z), unbuilt and unaired, and both live pilot Shorts failed 7d referrals 0/10 (J3648, J4105/J4740); (3) 008 post-reset v02 VO (J3823) is still blocked under FOH 6/6 rule at 4/6 under 'the man who never was' (J5060, bigChannelUntil 12 Dec, next check 12 Dec 13:05Z), with no 02_Voiceover files on disk/NAS and status.json air: null. Recheck after J4101, J3823 (12 Dec 13:05Z) and J3579 (12 Dec 13:30Z).",
-        "check_at": "2026-12-12T13:35:00Z",
+        "check_at": "2026-12-12T14:35:10+00:00",
         "last_recheck": "J5401",
         "checked_at": "2026-12-10T18:38:31+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J5582"
       }
     },
     {
@@ -518685,6 +518691,37 @@
       "taskKeys": [
         "WW2:008"
       ]
+    },
+    {
+      "id": "J5582",
+      "title": "Verify condition for J3580",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3580: Not lifted (J5401, 10 Dec 18:40Z). Three unmet gates: (1) New FOH Shorts stay paused (ww2 Rule 1, J4095/J4096/J4693/J4700): 015 48h read J4893 (52 impr, PR #1811) and rules review J4894 (Row #29 failed: 004/005/015 = 5/28/52 impr) are done and J4101 reopened 10 Dec 18:06Z (via J5392, deadline 10 Dec 22:00Z), but J4101 is still open with no Chief/Ben verdict resuming FOH Shorts; (2) reserve second-Short 7d referral gate unmet (008/status.json shorts[1], SHORTS_PLAN_2026-12.md §0, LEARNINGS Row #15): 008-S1 (J3579) is still blocked (re-held by J5400 on 10 Dec 18:36Z to 12 Dec 13:30Z), unbuilt and unaired, and both live pilot Shorts failed 7d referrals 0/10 (J3648, J4105/J4740); (3) 008 post-reset v02 VO (J3823) is still blocked under FOH 6/6 rule at 4/6 under 'the man who never was' (J5060, bigChannelUntil 12 Dec, next check 12 Dec 13:05Z), with no 02_Voiceover files on disk/NAS and status.json air: null. Recheck after J4101, J3823 (12 Dec 13:05Z) and J3579 (12 Dec 13:30Z).. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3580 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-12T13:35Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-12T13:35Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for J4101 to resume FOH Shorts, 008 6/6 clearance and v02 VO (J3823), and 008-S1 (J3579) to pass the 7-day 10+ long-view referral check; then cut [S20]+[S28]",
+      "kind": "review",
+      "recheck_of": "J3580",
+      "due": "2026-12-10T18:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
