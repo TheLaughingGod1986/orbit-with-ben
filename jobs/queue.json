@@ -525383,13 +525383,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-12T22:01Z",
-      "eta": "2026-12-12T22:31Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-12T21:10Z",
-      "result": "",
+      "result": "Chief ACCEPT publication only, ruling 7660716019. PR1931 merged locally under role identity at 800a285180e0763291efc564df1d6b95b65977d6; exact head 4d01ff768f and all four files verified on main; 13 privacy tests pass, zero merge identity findings. Hosted checks absent by jobs/** filter, specifically excepted. PR1923 and PR1932 merged and ancestors of main; J5652 final SKIP stands. PR1917 now CLOSED unmerged at 715b7d7be4, branch/evidence preserved. Follow-up now: administratively complete J5633 and J5616 as review complete/event skipped; no remaining external wait, production or live action.",
       "history": [
         {
           "at": "2026-12-12T21:10Z",
@@ -525440,6 +525440,11 @@
           "at": "2026-12-12T22:01Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T22:02Z",
+          "by": "codex",
+          "what": "done: Chief ACCEPT publication only, ruling 7660716019. PR1931 merged locally under role identity at 800a285180e0763291efc564df1d6b95b65977d6; exact head 4d01ff768f and all four files verified on main; 13 privacy tests pass, zero merge identity findings. Hosted checks absent by jobs/** filter, specifically excepted. PR1923 and PR1932 merged and ancestors of main; J5652 final SKIP stands. PR1917 now CLOSED unmerged at 715b7d7be4, branch/evidence preserved. Follow-up now: administratively complete J5633 and J5616 as review complete/event skipped; no remaining external wait, production or live action."
         }
       ],
       "remaining_action": "Park the PR merge for the Chief",
@@ -525468,7 +525473,8 @@
         "by": "claudecode"
       },
       "model": "gpt-6.1-sol",
-      "due": "2026-12-15T18:00:00Z"
+      "due": "2026-12-15T18:00:00Z",
+      "done_ref": "800a285180e0763291efc564df1d6b95b65977d6"
     },
     {
       "id": "J5657",
