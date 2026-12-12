@@ -506917,6 +506917,11 @@
           "at": "2026-12-12T14:15Z",
           "by": "relay",
           "what": "condition verification queued: J5585"
+        },
+        {
+          "at": "2026-12-12T14:17Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-12T18:00:00Z"
         }
       ],
       "remaining_action": "Await publication of the accepted P-38 review, then deliver the exact cut for Ben to watch",
@@ -506927,10 +506932,12 @@
         "WW2:019"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "J5577 verified exact v01d SHA256 53c46ce5a911f3ebbee956d92f65e46a9c35df85ac5c393f4e25cf4aed67b38f and recorded Chief final edit PASS for internal watch delivery only. Repair PR472 merged at 182a003. Review commit e41f698 on codex/j5577-p38-review awaits Claude Code publication after auto-review rejected PR creation. Resume checksum-verified internal watch delivery only after review record lands and Chief checks deliverable. Ben must approve before upload.",
-        "check_at": "2026-12-12T15:15:10+00:00",
-        "recheck_task": "J5585"
+        "type": "input",
+        "condition": "NOT MET (claudecode J5585, 12 Dec 14:2xZ): J5577 review record e41f698 is published as WW2 PR #474 but PR #474 is still OPEN (not merged); J5577 itself is still blocked awaiting elected Chief merge of #474 and release. Repair PR472 merged at 182a003; v01d SHA256 53c46ce5a911f3ebbee956d92f65e46a9c35df85ac5c393f4e25cf4aed67b38f. Resume checksum-verified internal watch delivery only after PR #474 lands and Chief checks deliverable. Ben must approve before upload.",
+        "check_at": "2026-12-12T18:00:00Z",
+        "last_recheck": "J5585",
+        "checked_at": "2026-12-12T14:17:53+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
