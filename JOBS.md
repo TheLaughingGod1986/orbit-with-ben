@@ -107,7 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5562 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
 | J5564 | mini | open | – | – | review · Verify condition for J3610 |  |
 | J5565 | mini | open | – | – | review · Verify condition for J3611 |  |
-| J5566 | mini | open | – | – | review · Verify condition for J3739 |  |
+| J5566 | mini | claimed | gemini | 2026-12-12T11:01Z | review · Verify condition for J3739 |  |
 
 Recently finished:
 
