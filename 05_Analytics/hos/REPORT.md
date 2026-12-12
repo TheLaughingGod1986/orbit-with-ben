@@ -145,10 +145,11 @@ Studio reads for Shorts aired in the last 14 days. Stayed to watch: PASS 60%+, W
 
 | Short | Age | Studio views | Stayed | Verdict | Avg viewed | Verdict |
 |---|---:|---:|---:|---|---:|---|
-| [What Were Franklin's Bells?](https://youtu.be/zNcWUK-9SzU) | 3 d | 37 | 25.0% | too few to judge | 138.4% | too few to judge |
-| [Did an Apple Fall on Newton's Head?](https://youtu.be/3QEIJ2I8q9s) | 5 d | 4 | 100.0% | too few to judge | 63.9% | too few to judge |
-| [How Did Newton Discover Gravity?](https://youtu.be/9ETHUOUH5-A) | 6 d | 209 | 37.4% | MISS | 50.8% | WATCH |
-| [Why Did Franklin Never Patent the Lightning Rod?](https://youtu.be/f_-BsKZf8X0) | 10 d | 79 | 10.2% | too few to judge | 57.8% | too few to judge |
-| [How Does a Lightning Rod Work?](https://youtu.be/4sYTV_rQcqs) | 12 d | 101 | 28.1% | MISS | 85.1% | PASS |
+| [When Did Halley's Comet Come Back?](https://youtu.be/FZTj5Pt8ae4) | 30 h (early) | 27 | 41.7% | too few to judge | 66.1% | too few to judge |
+| [What Were Franklin's Bells?](https://youtu.be/zNcWUK-9SzU) | 4 d | 37 | 25.0% | too few to judge | 138.4% | too few to judge |
+| [Did an Apple Fall on Newton's Head?](https://youtu.be/3QEIJ2I8q9s) | 6 d | 4 | 100.0% | too few to judge | 63.9% | too few to judge |
+| [How Did Newton Discover Gravity?](https://youtu.be/9ETHUOUH5-A) | 7 d | 209 | 37.4% | MISS | 50.8% | WATCH |
+| [Why Did Franklin Never Patent the Lightning Rod?](https://youtu.be/f_-BsKZf8X0) | 11 d | 79 | 10.2% | too few to judge | 57.8% | too few to judge |
+| [How Does a Lightning Rod Work?](https://youtu.be/4sYTV_rQcqs) | 13 d | 101 | 28.1% | MISS | 85.1% | PASS |
 
 Stayed to watch: 0 of 2 judged Shorts at 60%+. Average viewed: 1 of 2 at 70%+.

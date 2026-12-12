@@ -237,14 +237,14 @@ Studio reads for Shorts aired in the last 14 days. Stayed to watch: PASS 60%+, W
 
 | Short | Age | Studio views | Stayed | Verdict | Avg viewed | Verdict |
 |---|---:|---:|---:|---|---:|---|
-| [How Many Geminids Can You See on December 13?](https://youtu.be/8A81QH9kNAA) | 43 h (early) | 384 | 33.8% | MISS | 67.0% | WATCH |
-| [What Will the Night Sky Look Like When Gliese 710 Arrives?](https://youtu.be/lsOCcIYCud0) | 2 d | 1190 | 39.0% | MISS | 97.5% | PASS |
-| [Was Pluto a Frozen Fossil Where Nothing Changes?](https://youtu.be/fpc_Z3RkN_U) | 4 d | 431 | 33.1% | MISS | 70.5% | PASS |
-| [How Close Will Gliese 710 Come to the Sun?](https://youtu.be/BTuL_QBbEgY) | 6 d | 1290 | 35.2% | MISS | 174.0% | LOOP |
-| [What Happens When Earth's Magnetic Field Flips?](https://youtu.be/5qw8oW5Pwpc) | 7 d | 501 | 47.5% | WATCH | 75.8% | PASS |
-| [What Will NASA's Roman Telescope Reveal on Dec 7?](https://youtu.be/71tXqugE-AI) | 8 d | 283 | 30.0% | MISS | 116.4% | LOOP |
-| [Could You Survive Stepping Onto Saturn's Moon Titan?](https://youtu.be/BLCuJ4EKic4) | 9 d | 645 | 11.9% | MISS | 47.2% | MISS |
-| [Why Will Gliese 710's Comets Arrive After It Has Gone?](https://youtu.be/xvarZP2aYyE) | 11 d | 355 | 32.6% | MISS | 62.5% | WATCH |
-| [Where Will the 2027 Total Solar Eclipse Last Over Six Minutes?](https://youtu.be/MScK2CK2ZFg) | 13 d | 534 | 30.3% | MISS | 76.4% | PASS |
+| [What Did New Horizons Discover Inside Pluto's Frozen Heart?](https://youtu.be/HuPpNmB61HE) | 30 h (early) | 451 | 43.6% | MISS | 75.4% | PASS |
+| [How Many Geminids Can You See on December 13?](https://youtu.be/8A81QH9kNAA) | 2 d | 483 | 35.3% | MISS | 66.4% | WATCH |
+| [What Will the Night Sky Look Like When Gliese 710 Arrives?](https://youtu.be/lsOCcIYCud0) | 3 d | 1234 | 39.9% | MISS | 95.4% | PASS |
+| [Was Pluto a Frozen Fossil Where Nothing Changes?](https://youtu.be/fpc_Z3RkN_U) | 5 d | 431 | 33.1% | MISS | 70.5% | PASS |
+| [How Close Will Gliese 710 Come to the Sun?](https://youtu.be/BTuL_QBbEgY) | 7 d | 1294 | 35.3% | MISS | 173.4% | LOOP |
+| [What Happens When Earth's Magnetic Field Flips?](https://youtu.be/5qw8oW5Pwpc) | 8 d | 501 | 47.5% | WATCH | 75.8% | PASS |
+| [What Will NASA's Roman Telescope Reveal on Dec 7?](https://youtu.be/71tXqugE-AI) | 9 d | 283 | 30.0% | MISS | 116.4% | LOOP |
+| [Could You Survive Stepping Onto Saturn's Moon Titan?](https://youtu.be/BLCuJ4EKic4) | 10 d | 647 | 11.8% | MISS | 47.2% | MISS |
+| [Why Will Gliese 710's Comets Arrive After It Has Gone?](https://youtu.be/xvarZP2aYyE) | 12 d | 355 | 32.6% | MISS | 62.5% | WATCH |
 
 Stayed to watch: 0 of 9 judged Shorts at 60%+. Average viewed: 6 of 9 at 70%+.
