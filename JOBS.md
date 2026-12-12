@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537, J5503, J5567, J5568.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537, J5503.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -96,17 +96,16 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5486 | mini | blocked | claudecode | – | for claudecode · assembly · J5485: harden merge helper and refresh affected writer receipts | J5485 |
 | J5490 | mini | open | – | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5503 | mini | blocked | gemini | – | studio · Board: put a fresh one-time phone link in Ben's iCloud so his review buttons work (iPhone) |  |
-| J5509 | any | open (after J5508) | – | – | 020 script · chief · WW2 020: Chief decision on repaired v04 and both checks |  |
 | J5522 | mini | blocked | – | – | studio · OWB calm films: link the sleep film and the Journey film to each other once the sleep film is live |  |
 | J5526 | mini | blocked | – | – | 064 upload · studio · OWB 064 Every Planet: post and pin its comment once it is Public (Wed 16 Dec 18:00Z) |  |
 | J5536 | mini | open | – | – | 010 upload · studio · FOH 010 Hobart's Funnies (vmGsNriZV4g): Studio finish once processing is done: Altered content check, end screen and Next card |  |
 | J5548 | mini | open (after J5547) | – | – | 028 upload · studio · OWB 028: correct night-sky Short description parent title after J5547 | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1896 |
 | J5561 | mini | open | – | – | studio · Field Order History channel totals read 2026-12-12 |  |
 | J5562 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
-| J5567 | mini | blocked | claudecode | – | assembly · Git identity on the Mac mini: studio role identity for every commit and merge, a guard, and no GitHub merge API |  |
-| J5568 | macbook | blocked | macbook-2 | – | assembly · Git identity on the MacBook Pro, both slots: studio role identity for every commit and merge, a guard, and no GitHub merge API |  |
-| J5570 | macbook | blocked | macbook-2 | – | assembly · Reconcile J5568 identity guards and verify rollout in both MacBook slots |  |
 | J5577 | mini | blocked | codex | – | 019 edit · for codex · review · WW2 P-38: independently verify caption remux and obtain final edit ruling | J5576 |
+| J5586 | any | open | – | – | 020 script · script · WW2 020 Bletchley: script v05 with the bounded fixes from both v04 checks (claims A1-A5 and B1-B3, reader and picture items) |  |
+| J5587 | mini | open | – | – | review · Identity guard rollout check on the Mac mini: every clone on the new guard, the role identity, and one proof commit per slot |  |
+| J5588 | macbook | open | – | – | review · Identity guard rollout check on the MacBook Pro, both slots: every clone on the new guard, the role identity, and one proof commit per slot |  |
 
 Recently finished:
 

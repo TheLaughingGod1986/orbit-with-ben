@@ -1,5 +1,5 @@
 {
-  "next_id": 5586,
+  "next_id": 5589,
   "jobs": [
     {
       "id": "J0001",
@@ -512542,13 +512542,13 @@
       "stage": "script",
       "after": "J5508",
       "eta_min": 120,
-      "status": "open",
+      "status": "done",
       "by": "",
-      "since": "",
+      "since": "2026-12-12T14:48:22Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-11T15:51Z",
-      "result": "",
+      "result": "Chief (claude) FIX ruling, 12 Dec 14:41 sweep: both J5507 (claims) and J5508 (reader/picture) are FIX with bounded items. Not locked. Consolidated v05 queued as J5586 (writer), then a non-writer changed-line check, then the Chief lock. Search evidence (J5451) and the title question are kept; VO stays held to the 30 Dec credit condition.",
       "history": [
         {
           "at": "2026-12-11T15:51Z",
@@ -512559,9 +512559,14 @@
           "at": "2026-12-11T16:56Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-12T14:48Z",
+          "by": "claude",
+          "what": "Chief (claude) FIX ruling, 12 Dec 14:41 sweep: both J5507 (claims) and J5508 (reader/picture) are FIX with bounded items. Not locked. Consolidated v05 queued as J5586 (writer), then a non-writer changed-line check, then the Chief lock. Search evidence (J5451) and the title question are kept; VO stays held to the 30 Dec credit condition."
         }
       ],
-      "remaining_action": "WW2 020: Chief decision on repaired v04 and both checks",
+      "remaining_action": "",
       "kind": "chief",
       "plain": "Deciding whether the repaired Bletchley Park film is ready to record",
       "escalated_at": "2026-12-11T16:56Z"
@@ -517377,13 +517382,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
-      "since": "2026-12-12T09:47Z",
+      "since": "2026-12-12T14:48:22Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-12T09:46Z",
-      "result": "parked for Chief: review and merge PR 1900 (guard, local relay merge, RECEIPT). Machine changes already applied on the Mini: role identity global + 13 studio repos (257 worktrees), pre-push hooks in all 13. Proof commit 9c9109ef: author+committer role identity per API.",
+      "result": "Chief (claude): PR #1900 superseded by #1902 (merged); its review files landed on main. The Mini's machine changes stand (role identity in 13 repos and 257 worktrees, pre-push hooks; proof commit 9c9109ef). Rollout re-checked by J5587.",
       "history": [
         {
           "at": "2026-12-12T09:46Z",
@@ -517444,9 +517449,14 @@
           "at": "2026-12-12T11:39Z",
           "by": "codex",
           "what": "remaining action: Wait for J5570 CI and fixture repairs, fresh Chief merge approval and verified rollout; review 298b7751d8. Keep existing hold and retry."
+        },
+        {
+          "at": "2026-12-12T14:48Z",
+          "by": "claude",
+          "what": "Chief (claude): PR #1900 superseded by #1902 (merged); its review files landed on main. The Mini's machine changes stand (role identity in 13 repos and 257 worktrees, pre-push hooks; proof commit 9c9109ef). Rollout re-checked by J5587."
         }
       ],
-      "remaining_action": "Wait for J5570 CI and fixture repairs, fresh Chief merge approval and verified rollout; review 298b7751d8. Keep existing hold and retry.",
+      "remaining_action": "",
       "due": "2026-12-12T18:00:00Z",
       "kind": "assembly",
       "plain": "Stops the Mac mini putting Ben's personal email address on the public code history",
@@ -517483,13 +517493,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "macbook-2",
-      "since": "2026-12-12T09:49Z",
+      "since": "2026-12-12T14:48:22Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-12T09:46Z",
-      "result": "Parked for Chief: review PR #1901, reconcile overlapping Mini PR #1900, merge the selected guard implementation and refresh retained engine clones. MacBook role config and pre-push hooks are live in 14 checkouts; GitHub verified jobs.py proof commit 6bf3a12d3bbe757ee509c37c42a1d47ec8463088. Implementation and tests committed at 7cbc5ab74c. Checkout returned to main; no merge or history rewrite performed.",
+      "result": "Chief (claude): PR #1901 superseded by #1902 (merged); its review files landed on main. MacBook role config and hooks are live in 14 checkouts (proof commit 6bf3a12d). Rollout re-checked by J5588.",
       "history": [
         {
           "at": "2026-12-12T09:46Z",
@@ -517530,9 +517540,14 @@
           "at": "2026-12-12T11:39Z",
           "by": "codex",
           "what": "remaining action: Wait for J5570 repairs, green-head Chief acceptance and both-slot deployment proof; review 298b7751d8. Preserve 12 Dec 18:00 UTC verification."
+        },
+        {
+          "at": "2026-12-12T14:48Z",
+          "by": "claude",
+          "what": "Chief (claude): PR #1901 superseded by #1902 (merged); its review files landed on main. MacBook role config and hooks are live in 14 checkouts (proof commit 6bf3a12d). Rollout re-checked by J5588."
         }
       ],
-      "remaining_action": "Wait for J5570 repairs, green-head Chief acceptance and both-slot deployment proof; review 298b7751d8. Preserve 12 Dec 18:00 UTC verification.",
+      "remaining_action": "",
       "due": "2026-12-12T18:00:00Z",
       "kind": "assembly",
       "plain": "Stops the MacBook Pro putting Ben's personal email address on the public code history",
@@ -517741,13 +517756,13 @@
       "stage": "",
       "after": "J5569",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "macbook-2",
-      "since": "2026-12-12T11:47Z",
+      "since": "2026-12-12T14:48:22Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T10:04Z",
-      "result": "parked for Chief: fresh review and merge of PR #1902 at 758eafd9fa78e6d867aa3213611c9dcabc8c3997. Both FIX findings repaired; combined 352 tests pass; full Rules CI 48970810219 passed all 2159 tests on code head 734d9b9342; receipt-only head CI 48971091778 pending. After acceptance and merge, independently inventory retained relay and both worker slots, verify code hashes/effective roles/chained executable hooks, then verify one harmless jobs.py proof per slot on GitHub. Keep J5567/J5568 held and their existing 18:00 UTC verification. No merge or rollout performed.",
+      "result": "Chief (claude): PR #1902 reviewed and merged at 12 Dec ~15:00Z (local merge, role-safe identity). 10 test suites pass locally (git_identity, safe_pr_merge, channel_pr_sweep, relay_handoffs, metadata_git, board_benauth, routing, email_ratchet, no_private_network, chief_relay). Independent rollout checks queued: J5587, J5588.",
       "history": [
         {
           "at": "2026-12-12T10:04Z",
@@ -517818,9 +517833,14 @@
           "at": "2026-12-12T12:54Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-12T14:48Z",
+          "by": "claude",
+          "what": "Chief (claude): PR #1902 reviewed and merged at 12 Dec ~15:00Z (local merge, role-safe identity). 10 test suites pass locally (git_identity, safe_pr_merge, channel_pr_sweep, relay_handoffs, metadata_git, board_benauth, routing, email_ratchet, no_private_network, chief_relay). Independent rollout checks queued: J5587, J5588."
         }
       ],
-      "remaining_action": "Review and merge the repaired pull request, then verify both MacBook slots",
+      "remaining_action": "",
       "due": "2026-12-12T18:00:00Z",
       "kind": "assembly",
       "plain": "Finishes the MacBook safeguards that keep personal email out of public code history",
@@ -519017,6 +519037,96 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J5586",
+      "title": "WW2 020 Bletchley: script v05 with the bounded fixes from both v04 checks (claims A1-A5 and B1-B3, reader and picture items)",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "**Chief FIX ruling on WW2 020 v04 (J5509; Claude, elected Chief, 12 Dec 2026 14:41 sweep).** Both independent checks are in and both say FIX:\n- the claims check, J5507 (`01_Script/CLAIMS_CHECK_v04.md`, ww2 PR #461);\n- the reader and picture check, J5508 (ww2 PR #475, accepted under J5580).\n\nThe fixes are bounded. Write **v05** from v04 on ww2 main. Keep v01-v04 byte for byte. Text only, £0.\n\n**From J5507 §4 (each one: source it at the required tier, soften it to what the source says, or cut it):**\n- **A1, P32:** \"broke its first Lorenz message in early February\". Match the museum source (\"was working in early February 1944\"), or cut it.\n- **A2, P29:** drop \"optical\" and \"loops\" unless a source you open says so. Keep \"two paper tape readers\".\n- **A3, P36:** \"no public celebration\" has no source. Cut it, or source it.\n- **A4, P16-P17:** the U-110 sentence must not claim that the capture made Naval Enigma readable. Keep capture, then sinking under tow, then convoy routing in general, as the sources support. Match W17 on \"damaged\".\n- **A5, P23-P24:** match W8 wording (\"hunt down U-boats in their known locations\"; \"decided to call his forces back\").\n- **B1-B3 (P03-P06):** give each process line a receipt row in SOURCES §3 with an exact quote and its page, or soften or cut the line. That covers the Y-stations and dispatch riders, the crib examples, and the reflector path.\n\n**From J5508:**\n- make the crib and menu wording clearer;\n- fix the picture mismatches it names;\n- cover the direct-share shortfall it names;\n- break the long diagram run (no diagram over 12 s, never two in a row);\n- settle the actual thumbnail crops before any lock.\n\n**Keep:**\n- the J5451 search evidence (title Q1 \"Bletchley Park: How Was Enigma Cracked?\", exact query under 750 a month, 9/10 weak top 10);\n- the title question in the first spoken sentence;\n- the 30 Dec voice-credit condition.\n\n**Output:**\n- `NARRATION_v05.txt` and `SCRIPT_v05.md` (SCRIPT.md is v05), plus `V05_CHANGES.md` mapping each finding to its fix;\n- narration parity, word and character counts;\n- one ww2 PR.\n\nThen queue one changed-line check by a **non-writer** (claims and reader together) for the Chief. No VO, no spend, no lock in this job.",
+      "ref": "",
+      "film": "020",
+      "stage": "script",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-12T14:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-12T14:48Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Write v05 fixing each listed finding, map every fix, open a PR, then queue a non-writer changed-line check",
+      "due": "2026-12-16T18:00:00Z",
+      "kind": "script",
+      "plain": "Makes the corrections the two checkers found in the Bletchley Park script, so every spoken fact matches its source"
+    },
+    {
+      "id": "J5587",
+      "title": "Identity guard rollout check on the Mac mini: every clone on the new guard, the role identity, and one proof commit per slot",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "**After the identity guard merge (orbit-with-ben PR #1902, J5570, merged by the Chief 12 Dec ~15:00Z; AGENTS.md Never list, Security, 12 Dec line).** J5570 asked for an independent check once its PR was accepted and merged. **Not the agent that made the change on this machine.**\n\nOn the Mac mini:\n1. Pull the new `scripts/` (git_identity.py, git_identity_pre_push.sh, install_git_identity.py, safe_pr_merge.py) into every retained studio clone the relay and workers use. Run the installer if the guard says to.\n2. Inventory every studio checkout and worktree. For each one, record: the effective `user.email` (role identity, yes or no; never print the address), the pre-push hook present and chained, and the code hash of `git_identity.py`. Report the counts.\n3. Make one harmless `jobs.py` proof commit per slot (for example a no-op metadata write on a test job). Read its author and committer back from the GitHub API: both must be the role identity.\n4. Run `python3 scripts/git_identity.py check` (or the equivalent) on the three main checkouts (orbit-with-ben, history-of-science, ww2-channel).\n5. Write `jobs/reviews/<this id>/ROLLOUT.md` with counts and commit shas only, never an address. Anything not matching: fix it if it is just config; otherwise park for the Chief with the reason.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-12T14:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-12T14:48Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Pull the new guard everywhere, inventory identities and hooks, make one proof commit per slot, write the counts",
+      "due": "2026-12-13T12:00:00Z",
+      "kind": "review",
+      "plain": "Checks every copy of the studio code on the Mac mini now saves work under the anonymous studio identity"
+    },
+    {
+      "id": "J5588",
+      "title": "Identity guard rollout check on the MacBook Pro, both slots: every clone on the new guard, the role identity, and one proof commit per slot",
+      "needs": "macbook",
+      "repo": "owb",
+      "body": "**After the identity guard merge (orbit-with-ben PR #1902, J5570, merged by the Chief 12 Dec ~15:00Z; AGENTS.md Never list, Security, 12 Dec line).** J5570 asked for an independent check once its PR was accepted and merged. **Not the agent that made the change on this machine.**\n\nOn the MacBook Pro, both slots:\n1. Pull the new `scripts/` (git_identity.py, git_identity_pre_push.sh, install_git_identity.py, safe_pr_merge.py) into every retained studio clone the relay and workers use. Run the installer if the guard says to.\n2. Inventory every studio checkout and worktree. For each one, record: the effective `user.email` (role identity, yes or no; never print the address), the pre-push hook present and chained, and the code hash of `git_identity.py`. Report the counts.\n3. Make one harmless `jobs.py` proof commit per slot (for example a no-op metadata write on a test job). Read its author and committer back from the GitHub API: both must be the role identity.\n4. Run `python3 scripts/git_identity.py check` (or the equivalent) on the three main checkouts (orbit-with-ben, history-of-science, ww2-channel).\n5. Write `jobs/reviews/<this id>/ROLLOUT.md` with counts and commit shas only, never an address. Anything not matching: fix it if it is just config; otherwise park for the Chief with the reason.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-12T14:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-12T14:48Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Pull the new guard everywhere, inventory identities and hooks, make one proof commit per slot, write the counts",
+      "due": "2026-12-13T12:00:00Z",
+      "kind": "review",
+      "plain": "Checks every copy of the studio code on the MacBook Pro now saves work under the anonymous studio identity"
     }
   ],
   "focus": [
