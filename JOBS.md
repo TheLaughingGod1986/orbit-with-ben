@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5603 | mini | open (after J5601) | – | – | 020 topic · for gemini · review · WW2 020: independent audience verdict and crop review | J5601 |
 | J5608 | mini | blocked | gemini | – | studio · First-day check at 6 h: "What If the Solar Wind Blew Earth's Atmosphere Into Space?" (QEoYKIVvKBA) |  |
 | J5610 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J5611 | mini | claimed | claudecode | 2026-12-12T19:57Z | review · Weekly OWB audit: our YouTube numbers + competitors -> next-video improvements |  |
+| J5611 | mini | blocked | claudecode | – | review · Weekly OWB audit: our YouTube numbers + competitors -> next-video improvements |  |
 
 Recently finished:
 
