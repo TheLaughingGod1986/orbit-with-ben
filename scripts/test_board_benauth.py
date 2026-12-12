@@ -79,28 +79,16 @@ console.log(JSON.stringify({ status: out.status, json: out.json, cookie: out.hea
             self.assertEqual(r["status"], 401, body); self.assertEqual(r["cookie"], "")
             self.assertEqual(r["posted"], [])
             self.assertFalse(r["json"]["linked"])
-            # J5551: only a real tap is written to the audit, as "refused", never a dry run or a bad id
-            if body.get("dryRun") or body["id"] == "!": self.assertEqual(r["patched"], [])
-            else:
-                self.assertEqual(len(r["patched"]), 1); self.assertIn('"op":"refused"', r["patched"][0])
-                self.assertNotIn('"checks":{"OWB-S3"', r["patched"][0])
+            self.assertEqual(r["patched"], [])   # J5551: a refused tap never rewrites the store (it goes to the log)
 
-    def test_refused_tap_says_which_jar_and_logs_device_without_ip(self):
+    def test_refused_tap_says_which_jar(self):
         r = self.run_handler({"id": "OWB-S3", "doc": self.doc, "app": "webapp"})
         self.assertEqual(r["status"], 401)
         self.assertIn("Home Screen app", r["json"]["error"]); self.assertIn("type the code", r["json"]["error"])
-        self.assertIn('"device":"iPhone Home Screen app"', r["patched"][0])
-        self.assertNotIn("203.0.113.7", json.dumps(r))
+        self.assertEqual(r["json"]["device"], "iPhone Home Screen app"); self.assertEqual(r["patched"], [])
         safari = {"user-agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1"}
         r = self.run_handler({"id": "OWB-S3", "doc": self.doc, "app": "browser"}, safari)
-        self.assertIn("iPhone Safari", r["json"]["error"]); self.assertIn('"device":"iPhone Safari"', r["patched"][0])
-
-    def test_refused_taps_stop_writing_at_the_hourly_cap(self):
-        import datetime
-        now = datetime.datetime.now(datetime.timezone.utc).isoformat()
-        audit = json.dumps([{"at": now, "id": "OWB-001", "op": "refused"}] * 20)
-        r = self.run_handler({"id": "OWB-S3", "doc": self.doc}, audit=audit)
-        self.assertEqual(r["status"], 401); self.assertEqual(r["patched"], [])
+        self.assertIn("iPhone Safari", r["json"]["error"])
 
     def test_dry_run_from_uncookied_phone_succeeds_when_open_taps_are_on(self):
         r = self.run_handler({"id": "OWB-S3", "dryRun": True, "doc": self.doc}, env=self.OPEN)
@@ -152,14 +140,18 @@ console.log(JSON.stringify({ status: out.status, json: out.json, cookie: out.hea
 
 @unittest.skipUnless(shutil.which("node"), "node not installed")
 class LinkCode(unittest.TestCase):
-    """J5551: the pair link shows a one-time code; typing it in the Home Screen app links that app's own cookie jar."""
+    """J5551: the pair link shows a one-time code; typing it in the Home Screen app links that app's own cookie jar.
+    Single use and the attempt cap rest on GitHub's create-label 201/422, mocked here with a Set and forced overlaps."""
     RUN = """import pair from "./api/pair.js";
-import { makeSession, signPair, codeHash } from "./benauth.js";
-let body = "x\\n\\n```json\\n" + JSON.stringify(__STORE__) + "\\n```\\n";
-const patched = [];
+import { makeSession, signPair, issueCode, codeForSlot, CODE_SLOT_S } from "./benauth.js";
+let body = "x\\n\\n```json\\n" + JSON.stringify({ checks: {}, history: [], pairs: [], audit: [] }) + "\\n```\\n";
+const patched = [], labels = new Set(), tick = () => new Promise(r => setTimeout(r, 1));
 globalThis.fetch = async (url, init = {}) => {
-  if (init.method === "PATCH") { body = JSON.parse(init.body).body; patched.push(body); return { ok: true, json: async () => ({ updated_at: "t2" }) }; }
-  return { ok: true, json: async () => ({ updated_at: "t1", body }) };
+  await tick();                                   // every GitHub call yields, so overlapping requests interleave
+  if (/\\/labels$/.test(url)) { const n = JSON.parse(init.body).name; await tick();
+    if (labels.has(n)) return { ok: false, status: 422, json: async () => ({}) }; labels.add(n); return { ok: true, status: 201, json: async () => ({}) }; }
+  if (init.method === "PATCH") { body = JSON.parse(init.body).body; patched.push(body); return { ok: true, status: 200, json: async () => ({ updated_at: "t2" }) }; }
+  return { ok: true, status: 200, json: async () => ({ updated_at: "t1", body }) };
 };
 process.env.BOARD_KEY = "k1"; process.env.BOARD_GH_TOKEN = "t"; process.env.WATCH_LINK_SECRET = "w1";
 const now = Math.floor(Date.now() / 1000);
@@ -173,11 +165,10 @@ async function call(query, reqBody, cookie = "") {
 const link = { n: "abcdefghijklmnopqrstuv", e: String(now + 3600) }; link.s = signPair("w1", link.n, link.e);
 const out = [];
 __STEPS__
-console.log(JSON.stringify({ out, patched, hash: codeHash("ABCDEFGH", "k1") }));"""
+console.log(JSON.stringify({ out, patched, labels: [...labels] }));"""
 
-    def run_steps(self, steps, store=None):
-        st = store or {"checks": {}, "history": [], "pairs": [], "audit": []}
-        code = self.RUN.replace("__STORE__", json.dumps(st)).replace("__STEPS__", steps)
+    def run_steps(self, steps):
+        code = self.RUN.replace("__STEPS__", steps)
         r = subprocess.run(["node", "--input-type=module", "-e", code], cwd=SITE, capture_output=True, text=True)
         self.assertEqual(r.returncode, 0, r.stderr)
         return json.loads(r.stdout.strip().splitlines()[-1])
@@ -189,29 +180,33 @@ out.push(await call({}, { code: a.json.code }));""")
         a, b, c = r["out"]
         self.assertEqual(a["status"], 200); self.assertRegex(a["json"]["code"], r"^[A-HJKMNP-Z2-9]{4}-[A-HJKMNP-Z2-9]{4}$")
         self.assertTrue(a["cookie"].startswith("studio_ben=v1."))
-        self.assertEqual(b["status"], 200); self.assertTrue(b["json"]["ok"])               # typed in another jar
+        self.assertEqual(b["status"], 200); self.assertTrue(b["json"]["ok"])
         self.assertTrue(b["cookie"].startswith("studio_ben=v1.")); self.assertIn("HttpOnly", b["cookie"])
         self.assertEqual(c["status"], 401); self.assertEqual(c["cookie"], "")              # single use
         code = a["json"]["code"].replace("-", "")
-        for body in r["patched"]: self.assertNotIn(code, body)                             # only a hash is stored
+        for x in r["patched"] + r["labels"]: self.assertNotIn(code, x)                    # the code is never stored
+
+    def test_overlapping_redeems_of_one_code_link_exactly_once(self):
+        r = self.run_steps("""const code = issueCode("k1", now);
+const rs = await Promise.all([1, 2, 3, 4].map(() => call({}, { code })));
+out.push(...rs.map(x => [x.status, !!x.cookie]));""")
+        self.assertEqual(sorted(map(tuple, r["out"])), [(200, True), (401, False), (401, False), (401, False)])
+
+    def test_overlapping_wrong_guesses_are_capped(self):
+        r = self.run_steps("""const rs = await Promise.all(Array.from({ length: 8 }, () => call({}, { code: "ZZZZZZZZ" })));
+out.push(...rs.map(x => x.status));
+out.push((await call({}, { code: issueCode("k1", now) })).status);""")
+        self.assertEqual(sorted(r["out"][:8]), [401] * 5 + [429] * 3)
+        self.assertEqual(r["out"][8], 429)                                                  # cap holds even for a right code
 
     def test_expired_code_refused(self):
-        store = {"checks": {}, "history": [], "pairs": [], "audit": [], "codes": [{"h": "__H__", "e": 1}]}
-        r = self.run_steps("""out.push(await call({}, { code: "ABCD-EFGH" }));""", store)
-        self.assertEqual(r["out"][0]["status"], 401)
-        live = dict(store, codes=[{"h": r["hash"], "e": 9999999999}])
-        r = self.run_steps("""out.push(await call({}, { code: "abcd efgh" }));""", live)
-        self.assertEqual(r["out"][0]["status"], 200); self.assertTrue(r["out"][0]["cookie"].startswith("studio_ben="))
+        r = self.run_steps("""out.push((await call({}, { code: codeForSlot("k1", Math.floor((now - 700) / CODE_SLOT_S)) })).status);
+out.push((await call({}, { code: codeForSlot("k1", Math.floor((now - 500) / CODE_SLOT_S)).toLowerCase() })).status);""")
+        self.assertEqual(r["out"], [401, 200])
 
-    def test_rate_limit_blocks_even_a_right_code(self):
-        import time
-        fails = [int(time.time()) - 30] * 5
-        r0 = self.run_steps("out.push(1);")
-        store = {"checks": {}, "history": [], "pairs": [], "audit": [], "codes": [{"h": r0["hash"], "e": 9999999999}], "codeFails": fails}
-        r = self.run_steps("""out.push(await call({}, { code: "ABCDEFGH" }));""", store)
-        self.assertEqual(r["out"][0]["status"], 429); self.assertEqual(r["out"][0]["cookie"], "")
-        r = self.run_steps("""for (let i = 0; i < 6; i++) out.push(await call({}, { code: "ZZZZZZZZ" }));""")
-        self.assertEqual([x["status"] for x in r["out"]], [401] * 5 + [429])
+    def test_code_redeem_never_rewrites_the_store(self):
+        r = self.run_steps("""out.push((await call({}, { code: issueCode("k1", now) })).status);""")
+        self.assertEqual(r["out"], [200]); self.assertEqual(r["patched"], [])           # approvals can't be overwritten
 
     def test_used_link_gives_no_code_and_linked_browser_gets_one(self):
         r = self.run_steps("""const a = await call(link); out.push(a); out.push(await call(link));

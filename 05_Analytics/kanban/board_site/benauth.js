@@ -124,42 +124,52 @@ export function setBenCookie(res, req, how, env = process.env) {
   return renewCookie(res, req, how, env);
 }
 
-// ---- one-time link codes (J5551, 11 Dec 2026). On iOS the Home Screen web app keeps its own cookies, apart from
-// Safari, and board.oppti.dev and studio-kanban.pages.dev are separate sites too. So a pair link opened in Safari
-// linked Safari only, and the Home Screen app still said "not linked". Now opening the pair link also shows a short
-// code (8 characters, 10 minutes, works once); typing it into the board's "Link this phone" box sets the same
-// studio_ben cookie in whichever browser or app the board is open in. The store (a public issue body) keeps only a
-// keyed hash of each code, never the code. Wrong guesses are capped for everyone together (CODE_FAILS_PER_WINDOW).
+// ---- one-time link codes (J5551, 11-12 Dec 2026). On iOS the Home Screen web app keeps its own cookies, apart from
+// Safari, and board.oppti.dev and studio-kanban.pages.dev are separate sites too. So a pair link opened in one jar
+// links that jar only. Opening the pair link also shows a short code (8 characters, 10 minutes, works once); typing it
+// into the board's "Link this phone" box sets the same studio_ben cookie in whichever browser or app sends it.
+// The code is not stored anywhere: it is HMAC(BOARD_KEY, time slot), so the verifier recomputes the last 10 minutes of
+// slots. "Works once" and the wrong-code cap are NOT read-modify-write on the #219 issue body (two requests could both
+// read the same state, Chief review 11 Dec): each is an atomic create-if-absent of a GitHub label (api/checks.js
+// claimOnce, 201 created / 422 already exists), so exactly one request wins a code and at most CODE_TRIES_PER_WINDOW
+// guesses are checked per window, however many arrive at once and on however many Cloudflare instances.
 export const CODE_TTL_S = 600;
-export const CODE_FAILS_PER_WINDOW = 5;
-export const CODE_FAIL_WINDOW_S = 600;
+export const CODE_SLOT_S = 2;
+export const CODE_TRIES_PER_WINDOW = 5;
+export const CODE_TRY_WINDOW_S = 600;
 const CODE_ALPHABET = "ABCDEFGHJKMNPQRSTUVWXYZ23456789";   // no 0/O, 1/I/L: easy to read off one screen, type on another
-export function makeCode() {
-  const bytes = randomBytes(8);
-  return Array.from(bytes, b => CODE_ALPHABET[b % CODE_ALPHABET.length]).join("");
+export function codeForSlot(boardKey, slot) {
+  const d = createHmac("sha256", String(boardKey || "")).update("link-code-v2:" + slot).digest();
+  return Array.from(d.subarray(0, 8), b => CODE_ALPHABET[b % CODE_ALPHABET.length]).join("");
 }
 export function normCode(s) { return String(s || "").toUpperCase().replace(/[^A-Z0-9]/g, ""); }
 export function showCode(code) { return `${code.slice(0, 4)}-${code.slice(4)}`; }
-export function codeHash(code, boardKey) {
-  return createHmac("sha256", String(boardKey || "")).update("link-code-v1:" + normCode(code)).digest("base64url").slice(0, 32);
-}
-// Issue a code into the store state; returns the code (shown once, never stored).
-export function issueCode(state, boardKey, nowS = Math.floor(Date.now() / 1000)) {
-  const code = makeCode();
-  state.codes = [...(state.codes || []).filter(c => c && Number(c.e) > nowS), { h: codeHash(code, boardKey), e: nowS + CODE_TTL_S }];
-  return code;
-}
-// Try a typed code. Returns "ok" (used up now), "limited" (too many wrong codes lately) or "bad". Mutates state.
-export function redeemCode(state, typed, boardKey, nowS = Math.floor(Date.now() / 1000)) {
-  state.codeFails = (state.codeFails || []).filter(t => Number(t) > nowS - CODE_FAIL_WINDOW_S);
-  if (state.codeFails.length >= CODE_FAILS_PER_WINDOW) return "limited";
-  state.codes = (state.codes || []).filter(c => c && Number(c.e) > nowS);
+// The code to show now (never stored or logged).
+export function issueCode(boardKey, nowS = Math.floor(Date.now() / 1000)) { return codeForSlot(boardKey, Math.floor(nowS / CODE_SLOT_S)); }
+// The slot a typed code belongs to if it is a code from the last CODE_TTL_S, else -1. Checks every slot (no early exit).
+export function codeSlot(typed, boardKey, nowS = Math.floor(Date.now() / 1000)) {
   const code = normCode(typed);
-  const h = code.length === 8 ? codeHash(code, boardKey) : "";
-  const hit = h ? state.codes.findIndex(c => same(c.h, h)) : -1;
-  if (hit < 0) { state.codeFails.push(nowS); return "bad"; }
-  state.codes.splice(hit, 1);
-  return "ok";
+  if (code.length !== 8 || !boardKey) return -1;
+  const top = Math.floor(nowS / CODE_SLOT_S);
+  let hit = -1;
+  for (let s = top - Math.ceil(CODE_TTL_S / CODE_SLOT_S); s <= top; s++) if (same(codeForSlot(boardKey, s), code)) hit = s;
+  return hit;
+}
+// Label names for the atomic claims: one per used code slot, and CODE_TRIES_PER_WINDOW per window for attempts.
+export function codeUsedLabel(slot) { return `board-link-used-${slot}`; }
+export function codeTryLabels(nowS = Math.floor(Date.now() / 1000)) {
+  const w = Math.floor(nowS / CODE_TRY_WINDOW_S);
+  return Array.from({ length: CODE_TRIES_PER_WINDOW }, (_, k) => `board-link-try-${w}-${k + 1}`);
+}
+// Redeem a typed code with claimOnce(name) -> true (created now) / false (already there). Takes an attempt slot first, so
+// a guess is only checked if it got one. Returns "ok", "limited" or "bad".
+export async function redeemCode(typed, boardKey, claimOnce, nowS = Math.floor(Date.now() / 1000)) {
+  let tried = false;
+  for (const name of codeTryLabels(nowS)) if (await claimOnce(name)) { tried = true; break; }
+  if (!tried) return "limited";
+  const slot = codeSlot(typed, boardKey, nowS);
+  if (slot < 0) return "bad";
+  return (await claimOnce(codeUsedLabel(slot))) ? "ok" : "bad";
 }
 
 // "web app" when the page told us it runs as the Home Screen app, "Safari"/other browser from the user agent.

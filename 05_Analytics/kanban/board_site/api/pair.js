@@ -5,7 +5,7 @@
 // J5551 (11 Dec 2026): opening the link also shows a one-time code (../benauth.js issueCode). The board's "Link this
 // phone" box POSTs {code} here (no query), which sets the cookie in whichever browser or Home Screen app sent it.
 import { benAuth, pairOk, makeSession, cookieHeader, renewCookie, issueCode, redeemCode, showCode, CODE_TTL_S } from "../benauth.js";
-import { loadStore, saveStore } from "./checks.js";
+import { loadStore, saveStore, claimOnce } from "./checks.js";
 
 const page = (title, body, script = "") => `<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
@@ -47,9 +47,7 @@ fetch(location.pathname + location.search, { method: "POST", credentials: "same-
       if (!b.code) return res.status(400).json({ error: "Type the code shown by your link." });
       const how0 = benAuth(req);
       if (how0) { renewCookie(res, req, how0); return res.status(200).json({ ok: true, already: true }); }
-      const { state } = await loadStore();
-      const got = redeemCode(state, b.code, process.env.BOARD_KEY, now);
-      await saveStore(state);
+      const got = await redeemCode(b.code, process.env.BOARD_KEY, claimOnce, now);
       if (got === "limited") return res.status(429).json({ error: "Too many wrong codes. Wait 10 minutes, then open the link file again for a new code." });
       if (got !== "ok") return res.status(401).json({ error: "That code isn't right or has expired (codes last 10 minutes and work once). Open the link file again for a new one." });
       res.setHeader("Set-Cookie", cookieHeader(makeSession(process.env.BOARD_KEY)));
@@ -61,9 +59,7 @@ fetch(location.pathname + location.search, { method: "POST", credentials: "same-
     if (how) {
       renewCookie(res, req, how);
       if (!pairOk(n, e, q.s, process.env.WATCH_LINK_SECRET)) return res.status(200).json({ ok: true, already: true });
-      const { state } = await loadStore();
-      const code = issueCode(state, process.env.BOARD_KEY, now);
-      await saveStore(state);
+      const code = issueCode(process.env.BOARD_KEY, now);
       return res.status(200).json({ ok: true, already: true, code: showCode(code), codeTtl: CODE_TTL_S });
     }
     if (!pairOk(n, e, q.s, process.env.WATCH_LINK_SECRET))
@@ -72,8 +68,8 @@ fetch(location.pathname + location.search, { method: "POST", credentials: "same-
     state.pairs = (state.pairs || []).filter(p => p && Number(p.e) > now);
     if (state.pairs.some(p => p.n === n)) return res.status(401).json({ error: "This link was already used. Ask the Chief for a new one." });
     state.pairs.push({ n, e: Number(e), at: new Date().toISOString() });
-    const code = issueCode(state, process.env.BOARD_KEY, now);
     await saveStore(state);
+    const code = issueCode(process.env.BOARD_KEY, now);
     res.setHeader("Set-Cookie", cookieHeader(makeSession(process.env.BOARD_KEY)));
     console.log("pair: linked a phone");
     return res.status(200).json({ ok: true, code: showCode(code), codeTtl: CODE_TTL_S });
