@@ -308,7 +308,12 @@ def settle_spend_rows():
     commit = git("rev-parse", "HEAD").stdout.strip()
     parents = git("rev-list", "--parents", "-n", "1", commit).stdout.split()
     changed = git("diff-tree", "--no-commit-id", "--name-only", "-r", commit).stdout.splitlines()
-    if parents != [commit, base] or changed != [SPEND_LEDGER] or git("push", "-q", "origin", f"{commit}:refs/heads/main").returncode:
+    why = git_identity.range_problems(ROOT, base, commit) if parents == [commit, base] else "the spend commit was not built on main"  # J5569
+    if why:
+        git("reset", "-q", "--soft", base)            # the built commit is refused: rows stay in the file, unsent
+        git("reset", "-q", "--", SPEND_LEDGER)
+        return why + "; spend ledger rows kept in the file"
+    if changed != [SPEND_LEDGER] or git("push", "-q", "origin", f"{commit}:refs/heads/main").returncode:
         git("reset", "-q", "--soft", base)            # the rows stay in the file, unsaved, for the next write
         git("reset", "-q", "--", SPEND_LEDGER)
     return None

@@ -139,5 +139,208 @@ class NoMergeApi(unittest.TestCase):
             fx.tmp.cleanup()
 
 
+def commit_as(root, name, email=None, committer=None):
+    (root / name).write_text(name)
+    git(root, "add", name)
+    env = dict(os.environ)
+    if email:
+        env["GIT_AUTHOR_EMAIL"] = email
+    if committer:
+        env["GIT_COMMITTER_EMAIL"] = committer
+    git(root, "commit", "-qm", name, env=env)
+    return git(root, "rev-parse", "HEAD")
+
+
+class J5569(Fixture):
+    """Acting-Chief FIX ruling on J5567: whole new range, fail closed, GitHub readback, built commits."""
+
+    def test_range_checks_topic_side_commits(self):
+        base = git(self.work, "rev-parse", "HEAD")
+        git(self.work, "checkout", "-qb", "feat")
+        commit_as(self.work, "t1", PERSONAL)
+        commit_as(self.work, "t2")
+        git(self.work, "checkout", "-q", "main")
+        git(self.work, "merge", "--no-ff", "-qm", "m", "feat")
+        tip = git(self.work, "rev-parse", "HEAD")
+        why = git_identity.range_problems(self.work, base, tip)
+        self.assertIn("not by the studio role identity", why)
+        self.assertNotIn(PERSONAL, why)
+        # the merge commit and the first-parent line alone are fine: the old first-parent check passed this
+        self.assertIsNone(git_identity.commit_problem(self.work, tip))
+
+    def test_range_fails_closed_on_unreadable_commit(self):
+        tip = git(self.work, "rev-parse", "HEAD")
+        self.assertIn("could not read", git_identity.range_problems(self.work, "f" * 40, tip))
+        self.assertIn("could not read", git_identity.range_problems(self.work, tip, "e" * 40))
+
+    def test_local_merge_refuses_personal_topic_commit_main_unchanged(self):
+        import chief_relay
+        before = git(self.remote, "rev-parse", "main")
+        git(self.work, "checkout", "-qb", "feat")
+        commit_as(self.work, "t1", PERSONAL)
+        head = commit_as(self.work, "t2")                     # role-identity tip over a personal topic commit
+        git(self.work, "push", "-q", "origin", f"{head}:refs/pull/8/head")
+        git(self.work, "checkout", "-q", "main")
+        sha, why = chief_relay.local_merge("x/y", 8, head, "feat", checkout=self.work)
+        self.assertEqual(sha, "")
+        self.assertIn("not by the studio role identity", why)
+        self.assertNotIn(PERSONAL, why)
+        self.assertEqual(git(self.remote, "rev-parse", "main"), before)
+
+    def test_sweep_refuses_personal_topic_commit_main_unchanged(self):
+        import channel_pr_sweep
+        before = git(self.remote, "rev-parse", "main")
+        git(self.work, "checkout", "-qb", "feat")
+        commit_as(self.work, "t1.txt", PERSONAL)
+        commit_as(self.work, "t2.txt")
+        git(self.work, "push", "-q", "origin", "feat")
+        git(self.work, "checkout", "-q", "main")
+        with self.assertRaises(RuntimeError) as cm:
+            channel_pr_sweep.sweep(self.work, [(9, "feat")], push=True, log=lambda *_: None)
+        self.assertIn("not by the studio role identity", str(cm.exception))
+        self.assertNotIn(PERSONAL, str(cm.exception))
+        self.assertEqual(git(self.remote, "rev-parse", "main"), before)
+
+    def test_sweep_pushes_clean_topic(self):
+        import channel_pr_sweep
+        git(self.work, "checkout", "-qb", "feat")
+        head = commit_as(self.work, "t3.txt")
+        git(self.work, "push", "-q", "origin", "feat")
+        git(self.work, "checkout", "-q", "main")
+        out = channel_pr_sweep.sweep(self.work, [(9, "feat")], push=True, log=lambda *_: None)
+        self.assertTrue(out.get("pushed"), out)
+        self.assertEqual(git(self.remote, "rev-parse", "main^2"), head)
+
+    def _hook(self, stdin, runner):
+        return subprocess.run(runner, cwd=self.work, input=stdin, capture_output=True, text=True)
+
+    def test_push_scanner_and_hooks_fail_closed(self):
+        base = git(self.work, "rev-parse", "HEAD")
+        missing = "d" * 40
+        script = pathlib.Path(git_identity.__file__)
+        hooks = (["sh", str(git_identity.HOOK)], [sys.executable, str(script), "pre-push"])
+        cases = {
+            "missing local object": f"refs/heads/main {missing} refs/heads/main {base}\n",
+            "short line": f"refs/heads/main {base}\n",
+        }
+        for name, stdin in cases.items():
+            with self.assertRaises(git_identity.ReadFailed, msg=name):
+                git_identity.personal_in_push(self.work, stdin.splitlines())
+            for runner in hooks:
+                r = self._hook(stdin, runner)
+                self.assertNotEqual(r.returncode, 0, (name, runner[-1]))
+                self.assertIn("fail closed", r.stderr, (name, runner[-1]))
+                self.assertNotIn("@", r.stderr)
+        # a failed log read (corrupt object store) is refused too, by both
+        bad = commit_as(self.work, "c1")
+        obj = self.work / ".git" / "objects" / bad[:2] / bad[2:]
+        os.chmod(obj, 0o600)
+        obj.write_bytes(b"garbage")
+        stdin = f"refs/heads/main {bad} refs/heads/main {base}\n"
+        with self.assertRaises(git_identity.ReadFailed):
+            git_identity.personal_in_push(self.work, stdin.splitlines())
+        for runner in hooks:
+            self.assertNotEqual(self._hook(stdin, runner).returncode, 0, runner[-1])
+
+    def test_hooks_pass_clean_and_refuse_personal_without_address(self):
+        base = git(self.work, "rev-parse", "HEAD")
+        good = commit_as(self.work, "g1")
+        for runner in (["sh", str(git_identity.HOOK)], [sys.executable, str(pathlib.Path(git_identity.__file__)), "pre-push"]):
+            self.assertEqual(self._hook(f"refs/heads/main {good} refs/heads/main {base}\n", runner).returncode, 0, runner)
+            # deletion and an old remote tip this clone lacks (old history stays outside the range)
+            self.assertEqual(self._hook(f"(delete) {'0' * 40} refs/heads/x {base}\n", runner).returncode, 0, runner)
+            self.assertEqual(self._hook(f"refs/heads/main {good} refs/heads/main {'c' * 40}\n", runner).returncode, 0)
+        bad = commit_as(self.work, "p1", PERSONAL)
+        for runner in (["sh", str(git_identity.HOOK)], [sys.executable, str(pathlib.Path(git_identity.__file__)), "pre-push"]):
+            r = self._hook(f"refs/heads/main {bad} refs/heads/main {base}\n", runner)
+            self.assertEqual(r.returncode, 1, runner)
+            self.assertNotIn("@", r.stderr)
+
+    def test_heartbeat_refuses_disallowed_built_commit(self):
+        import chief_relay
+        before = subprocess.run(["git", "-C", str(self.remote), "rev-parse", "-q", "--verify", "mini-heartbeat"],
+                                capture_output=True, text=True).stdout
+        logs = []
+        with patch.object(chief_relay, "STUDIO", self.work), patch.object(chief_relay, "log", logs.append), \
+                patch.object(git_identity, "refuse_reason", lambda *_: None), \
+                patch.object(chief_relay, "d", lambda *parts: self.work.joinpath(".hb", *parts)), \
+                patch.object(chief_relay, "heartbeat_doc", lambda *a: {"state": a[1]}), \
+                patch.dict(os.environ, {"GIT_COMMITTER_EMAIL": PERSONAL, "CHIEF_HEARTBEAT": "1"}):
+            import datetime as dt
+            chief_relay.push_heartbeat(dt.datetime(2026, 12, 12, tzinfo=dt.timezone.utc), "stopped")
+        self.assertTrue(any("not the studio role identity" in m for m in logs), logs)
+        self.assertEqual(subprocess.run(["git", "-C", str(self.remote), "rev-parse", "-q", "--verify", "mini-heartbeat"],
+                                        capture_output=True, text=True).stdout, before)
+
+    def test_settle_spend_rows_refuses_disallowed_built_commit(self):
+        ledger = self.work / studio.SPEND_LEDGER
+        ledger.parent.mkdir(parents=True, exist_ok=True)
+        ledger.write_text('{"id": "a"}\n')
+        git(self.work, "add", ".")
+        git(self.work, "commit", "-qm", "ledger")
+        git(self.work, "push", "-q", "origin", "main")
+        before = git(self.remote, "rev-parse", "main")
+        ledger.write_text('{"id": "a"}\n{"id": "b"}\n')
+        with patch.object(git_identity, "refuse_reason", lambda *_: None), \
+                patch.dict(os.environ, {"GIT_AUTHOR_EMAIL": PERSONAL}):
+            why = studio.settle_spend_rows()
+        self.assertIn("not by the studio role identity", why or "")
+        self.assertEqual(git(self.remote, "rev-parse", "main"), before)
+        self.assertEqual(git(self.work, "rev-parse", "HEAD"), before)          # local commit undone
+        self.assertIn('"b"', ledger.read_text())                               # rows kept in the file
+
+    def test_ai_spend_refuses_unpushed_disallowed_commit(self):
+        import ai_spend
+        before = git(self.remote, "rev-parse", "main")
+        commit_as(self.work, "p2", PERSONAL)                   # an earlier local commit HEAD:main would carry
+        led = self.work / "ai_spend" / "ledger.jsonl"
+        with patch.object(ai_spend, "ROOT", self.work), patch.object(ai_spend, "LEDGER", led), \
+                patch("engine_guard.require_active", lambda *a, **k: None):
+            with self.assertRaises(SystemExit) as cm:
+                ai_spend.append({"kind": "use", "pool": "x", "by": "t", "at": "2026-12-12T00:00:00Z"}, True)
+        self.assertIn("not by the studio role identity", str(cm.exception))
+        self.assertEqual(git(self.remote, "rev-parse", "main"), before)
+
+
+class Readback(unittest.TestCase):
+    H, M = "a" * 40, "b" * 40
+
+    def run_rb(self, *prs):
+        import chief_relay
+        seq = list(prs)
+        meta = lambda *_: seq.pop(0) if len(seq) > 1 else seq[0]
+        return chief_relay.merge_readback("x/y", 1, self.H, self.M, tries=3, meta=meta, sleep=lambda *_: None)
+
+    def pr(self, **kw):
+        base = {"state": "MERGED", "headRefOid": self.H, "baseRefName": "main", "mergeCommit": {"oid": self.M}}
+        base.update(kw)
+        return base
+
+    def test_confirmed(self):
+        self.assertEqual(self.run_rb(self.pr()), "")
+        self.assertEqual(self.run_rb(self.pr(state="OPEN"), self.pr()), "")      # GitHub catches up
+
+    def test_held_cases(self):
+        self.assertIn("could not be read", self.run_rb(None))
+        self.assertIn("not the reviewed head", self.run_rb(self.pr(headRefOid="c" * 40)))
+        self.assertIn("not main", self.run_rb(self.pr(baseRefName="dev")))
+        self.assertIn("not yet report", self.run_rb(self.pr(state="OPEN")))
+        self.assertIn("does not match", self.run_rb(self.pr(mergeCommit={"oid": "c" * 40})))
+
+    def test_records_merge_stays_parked_without_readback(self):
+        import chief_relay
+        job = {"id": "J1"}
+        pr = {"state": "OPEN", "headRefOid": self.H, "headRefName": "b"}
+        out = []
+        with patch.object(chief_relay, "read_json", lambda *_: {"jobs": [job]}), \
+                patch.object(chief_relay, "records_delegate", lambda *_: "codex"), \
+                patch.object(chief_relay, "records_gate", lambda *_: ({}, {("x/y", 1): pr}, "")), \
+                patch.object(chief_relay, "local_merge", lambda *a, **k: (self.M, "")), \
+                patch.object(chief_relay, "merge_readback", lambda *a, **k: "GitHub could not be read to confirm the merge"), \
+                patch.object(chief_relay, "jobs_py", lambda *a, **k: out.append(a)):
+            self.assertEqual(chief_relay.records_merge(chief_relay.RECORDS_AGENT, "J1", None), 1)
+        self.assertEqual(out, [])                                                 # records-merged never called
+
+
 if __name__ == "__main__":
     unittest.main()

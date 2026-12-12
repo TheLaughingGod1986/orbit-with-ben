@@ -323,6 +323,10 @@ def append(row: dict, git: bool) -> None:
         subprocess.run(["git", "-C", str(ROOT), "add", str(LEDGER)], check=True)
         subprocess.run(["git", "-C", str(ROOT), "commit", "-q", "-m", msg], check=True)
         for _ in range(3):
+            # J5569: the built (and, after a retry, rebased) commits themselves, not just the configured identity.
+            why = git_identity.range_problems(ROOT, "refs/remotes/origin/main", "HEAD")
+            if why:
+                sys.exit(f"ai_spend: {why}; the line is committed locally")
             if subprocess.run(["git", "-C", str(ROOT), "push", "-q", "origin", "HEAD:main"]).returncode == 0:
                 return
             subprocess.run(["git", "-C", str(ROOT), "pull", "-q", "--rebase", "origin", "main"], check=True)

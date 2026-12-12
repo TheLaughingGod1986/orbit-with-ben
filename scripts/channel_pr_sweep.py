@@ -154,6 +154,7 @@ def sweep(repo: pathlib.Path, prs: list[tuple[int, str]], *, allow_rules=False, 
         raise RuntimeError(why)
     git(repo, "fetch", "-q", "origin", "main")
     git(repo, "checkout", "-q", "-B", "main", "origin/main")
+    base = git(repo, "rev-parse", "--verify", "origin/main^{commit}").strip()   # the exact main the merges sit on
     merged, skipped = [], []
     for num, branch in prs:
         git(repo, "fetch", "-q", "origin", f"+refs/heads/{branch}:refs/remotes/origin/{branch}")
@@ -185,12 +186,12 @@ def sweep(repo: pathlib.Path, prs: list[tuple[int, str]], *, allow_rules=False, 
         log("PROBLEM: " + p)
     pushed = False
     if push and merged and not problems:
-        import git_identity
-        for sha in git(repo, "rev-list", "--first-parent", "origin/main..HEAD").split():
-            why = git_identity.commit_problem(repo, sha)
-            if why:
-                raise RuntimeError(why + "; not pushed")
-        git(repo, "push", "-q", "origin", "HEAD:main")
+        # J5569: every commit newly reachable from the candidate (topic-side too), against the exact base.
+        head = git(repo, "rev-parse", "--verify", "HEAD^{commit}").strip()
+        why = git_identity.range_problems(repo, base, head)
+        if why:
+            raise RuntimeError(why)
+        git(repo, "push", "-q", "origin", f"{head}:refs/heads/main")
         pushed = True
         log(f"pushed main with {len(merged)} PR(s)")
     elif push and problems:

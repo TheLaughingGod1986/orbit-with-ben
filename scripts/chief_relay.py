@@ -1063,7 +1063,9 @@ def local_merge(slug: str, number: int, head: str, branch: str = "", checkout: p
         return "", "fetch failed"
     if g("rev-parse", f"refs/j5567/pr-{number}").stdout.strip() != head:
         return "", "the PR head moved after it was checked"
-    base = g("rev-parse", "FETCH_HEAD").stdout.strip()
+    base = g("rev-parse", "--verify", "-q", "FETCH_HEAD^{commit}").stdout.strip()
+    if not base:
+        return "", "main could not be read"
     tmp = pathlib.Path(tempfile.mkdtemp(prefix=f"merge-{number}-"))
     try:
         if g("worktree", "add", "-q", "--detach", str(tmp / "w"), base).returncode:
@@ -1073,7 +1075,8 @@ def local_merge(slug: str, number: int, head: str, branch: str = "", checkout: p
         if g("merge", "--no-ff", "-q", "-m", msg, head, cwd=w).returncode:
             return "", "the merge did not apply cleanly"
         sha = g("rev-parse", "HEAD", cwd=w).stdout.strip()
-        why = git_identity.commit_problem(w, sha)
+        # J5569: every commit main would newly reach (topic-side ones too), against the exact base fetched above.
+        why = git_identity.range_problems(w, base, sha)
         if why:
             return "", why
         if g("push", "-q", "origin", f"{sha}:refs/heads/main", cwd=w).returncode:
@@ -1083,6 +1086,33 @@ def local_merge(slug: str, number: int, head: str, branch: str = "", checkout: p
         g("worktree", "remove", "--force", str(tmp / "w"))
         g("update-ref", "-d", f"refs/j5567/pr-{number}")
         shutil.rmtree(tmp, ignore_errors=True)
+
+
+def merge_readback(slug: str, number: int, head: str, sha: str, tries: int = 6, pause: float = 5.0,
+                   meta=None, sleep=None) -> str:
+    """"" once GitHub reports PR `number` MERGED into main with head `head` and merge commit `sha`; else why (J5569).
+    GitHub marks a pushed merge asynchronously, so it is read a few times before giving up."""
+    meta, sleep = meta or _pr_meta, sleep or time.sleep
+    why = "GitHub did not confirm the merge"
+    for i in range(tries):
+        if i:
+            sleep(pause)
+        pr = meta(slug, number)
+        if not isinstance(pr, dict):
+            why = "GitHub could not be read to confirm the merge"
+            continue
+        if pr.get("headRefOid") != head:
+            return "the PR head GitHub reports is not the reviewed head"
+        if pr.get("baseRefName") != "main":
+            return "the PR base GitHub reports is not main"
+        if pr.get("state") != "MERGED":
+            why = "GitHub does not yet report the PR as merged"
+            continue
+        got = relay_handoffs.merged_sha(pr)
+        if got != sha:
+            return "GitHub's merge commit does not match the pushed merge"
+        return ""
+    return why
 
 
 def records_merge(agent: str, jid: str, at: dt.datetime) -> int:
@@ -1103,9 +1133,17 @@ def records_merge(agent: str, jid: str, at: dt.datetime) -> int:
         if pr["state"] == "OPEN":
             # J5567: never GitHub's merge API or button (it writes the account's personal email into the merge).
             # The merge commit is built locally under the role identity and pushed as a plain fast-forward of main.
-            sha, why = local_merge(slug, n, pr["headRefOid"], pr.get("headRefName") or "")
+            checked = pr["headRefOid"]
+            sha, why = local_merge(slug, n, checked, pr.get("headRefName") or "")
             if not sha:
                 print(f"records-merge: {slug}#{n} did not merge ({why}); {jid} left parked", file=sys.stderr)
+                return 1
+            # J5569: GitHub must read back the same reviewed head on base main as MERGED, at the merge we pushed.
+            why = merge_readback(slug, n, checked, sha)
+            if why:
+                print(f"records-merge: {slug}#{n} pushed as {sha[:12]} but {why}; {jid} left parked. Retry: "
+                      f"python3 scripts/chief_relay.py records-merge --agent {agent} --job {jid} (it re-reads the PR and closes the job "
+                      "only on a confirmed merge)", file=sys.stderr)
                 return 1
             shas.append(f"{slug}#{n} {sha}")
             continue
@@ -2030,6 +2068,9 @@ def push_heartbeat(at: dt.datetime, state: str, agent: str = "", note: str = "")
                               text=True, timeout=30, check=True).stdout.strip()
         commit = subprocess.run(git + ["commit-tree", tree, "-m", f"mini heartbeat {iso(at)} {state}"],
                                 capture_output=True, text=True, timeout=30, check=True).stdout.strip()
+        why = git_identity.commit_problem(STUDIO, commit)           # J5569: the built commit itself
+        if why:
+            raise OSError(why)
         subprocess.run(git + ["push", "-q", "-f", "origin", f"{commit}:refs/heads/mini-heartbeat"],
                        capture_output=True, timeout=60)
     except (OSError, subprocess.SubprocessError) as e:

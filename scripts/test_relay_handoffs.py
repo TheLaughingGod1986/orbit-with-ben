@@ -471,16 +471,17 @@ class Delegate(unittest.TestCase):
     def merge(self, first, agent="claudecode", after=None, close=0):
         after = after or pr(state="MERGED", mergeCommit={"oid": "d" * 40})
         with mock.patch.object(cr, "read_pr", return_value=(first, FILES, DIFF, LANDED if first["state"] == "MERGED" else BLOBS)), \
-                mock.patch.object(cr, "_pr_meta", return_value=after), mock.patch.object(cr, "_out", return_value="") as out, \
-                mock.patch.object(cr, "jobs_py") as run:
+                mock.patch.object(cr, "_pr_meta", return_value=after), \
+                mock.patch.object(cr, "local_merge", return_value=("d" * 40, "")) as out, \
+                mock.patch.object(cr.time, "sleep"), mock.patch.object(cr, "jobs_py") as run:
             run.return_value.returncode = close
             return cr.records_merge(agent, "J0002", AT), out, run
 
     def test_merge_pins_the_checked_head_and_closes_with_the_sha(self):
         code, out, run = self.merge(pr())
         self.assertEqual(code, 0)
-        self.assertIn(SHA, out.call_args.args[0])
-        self.assertIn("--match-head-commit", out.call_args.args[0])
+        # J5567/J5569: a local role-identity merge pinned to the checked head, then GitHub's readback, then close
+        self.assertEqual(out.call_args.args[1:3], (12, SHA))
         self.assertIn("d" * 40, run.call_args.args[-1])
 
     def test_merge_refuses_without_touching_anything(self):

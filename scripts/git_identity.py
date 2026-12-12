@@ -12,7 +12,7 @@ for cloud Claude. Nothing here prints or stores the address it refuses.
 The pre-push hook (`python3 scripts/git_identity.py pre-push`, stdin = git's ref lines) refuses pushed commits whose
 author or committer email is on a personal mail domain.
 """
-import os, re, subprocess, sys
+import os, pathlib, re, subprocess, sys
 
 ROLE = re.compile(r"^acct-[0-9a-f]{12}@example\.invalid$")
 CLOUD = {"noreply@anthropic.com"}
@@ -66,29 +66,72 @@ def commit_problem(repo, sha):
     return None
 
 
+class ReadFailed(RuntimeError):
+    """A git object, range or log could not be read; every caller treats this as a refusal (fail closed)."""
+
+
+def _is_commit(repo, sha):
+    return not _git(repo, "cat-file", "-e", f"{sha}^{{commit}}").returncode
+
+
+def range_problems(repo, base, tip):
+    """None when EVERY commit reachable from `tip` and not from `base` (topic-side commits too; no --first-parent)
+    has an allowed author and committer, else why. Unreadable base, tip or range is a refusal."""
+    if not guarded(repo):
+        return None
+    if not (_is_commit(repo, base) and _is_commit(repo, tip)):
+        return "git identity check could not read the commits to be pushed; not pushed (J5567)"
+    r = _git(repo, "log", "--format=%H %ae %ce", f"{base}..{tip}")
+    if r.returncode:
+        return "git identity check could not read the commits to be pushed; not pushed (J5567)"
+    for row in r.stdout.splitlines():
+        sha, *emails = row.split(" ")
+        if len(emails) != 2 or not all(allowed(e) for e in emails):
+            return f"git identity refused: commit {sha[:12]} is not by the studio role identity; not pushed (J5567)"
+    return None
+
+
 def personal_in_push(repo, lines):
-    """Commits about to be pushed (pre-push stdin lines) whose author or committer is on a personal mail domain."""
+    """Commits about to be pushed (pre-push stdin lines) whose author or committer is on a personal mail domain.
+    Raises ReadFailed when an outgoing object, the range or its fallback cannot be read (fail closed). A remote tip
+    this clone lacks falls back to "not on any remote", so old-remote history stays outside the outgoing range."""
     bad = []
     for line in lines:
-        parts = line.split()
-        if len(parts) < 4 or parts[1] == ZERO:
+        if not line.strip():
             continue
+        parts = line.split()
+        if len(parts) != 4:
+            raise ReadFailed("a pre-push line could not be read")
         local, remote = parts[1], parts[3]
-        rng = [local, "--not", "--remotes"] if remote == ZERO else [f"{remote}..{local}"]
+        if local == ZERO:
+            continue                                  # a branch deletion sends no commits
+        if not _is_commit(repo, local):
+            raise ReadFailed("an outgoing commit could not be read")
+        if remote != ZERO and _is_commit(repo, remote):
+            rng = [f"{remote}..{local}"]
+        else:
+            rng = [local, "--not", "--remotes"]
         r = _git(repo, "log", "--format=%H %ae %ce", *rng)
-        if r.returncode and remote != ZERO:       # remote sha unknown locally: check what isn't on any remote
-            r = _git(repo, "log", "--format=%H %ae %ce", local, "--not", "--remotes")
+        if r.returncode:
+            raise ReadFailed("the outgoing commits could not be read")
         for row in r.stdout.splitlines():
             sha, *emails = row.split(" ")
-            if any(PERSONAL.search(e) for e in emails):
+            if len(emails) != 2 or any(PERSONAL.search(e) for e in emails):
                 bad.append(sha)
     return bad
+
+
+HOOK = pathlib.Path(__file__).resolve().parent / "git_identity_pre_push.sh"
 
 
 def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
     if argv[:1] == ["pre-push"]:
-        bad = personal_in_push(".", sys.stdin.read().splitlines())
+        try:
+            bad = personal_in_push(".", sys.stdin.read().splitlines())
+        except ReadFailed as e:
+            print(f"\nJ5567 identity guard: refusing to push: {e} (fail closed).\n", file=sys.stderr)
+            return 1
         if bad:
             print(f"\nJ5567 identity guard: refusing to push {len(bad)} commit(s) with a personal email as author or "
                   f"committer (first {bad[0][:12]}). Set the role identity and rebuild them.\n", file=sys.stderr)
