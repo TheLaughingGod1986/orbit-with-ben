@@ -517104,13 +517104,13 @@
       "stage": "",
       "after": "",
       "eta_min": 45,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-12T17:10Z",
-      "eta": "2026-12-12T17:55Z",
+      "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-12T07:00Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J5562 codex/J5562-studio",
       "history": [
         {
           "at": "2026-12-12T07:00Z",
@@ -517141,6 +517141,11 @@
           "at": "2026-12-12T17:14Z",
           "by": "codex",
           "what": "step 2 of 3 done: Six verified analytics files committed on codex/J5562-studio in /Volumes/MiniWork/scratch/J5562. Direct push rejected by automatic approval review; publication and board refresh remain for privacy-reviewed Claude Code route."
+        },
+        {
+          "at": "2026-12-12T17:14Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J5562 codex/J5562-studio"
         }
       ],
       "remaining_action": "Publish the committed tracker update through Claude Code and refresh the board",
@@ -517158,6 +517163,11 @@
           "Publish recorded results"
         ],
         "note": "Six verified analytics files committed on codex/J5562-studio in /Volumes/MiniWork/scratch/J5562. Direct push rejected by"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J5562 codex/J5562-studio",
+        "check_at": "2026-12-12T23:14:12+00:00"
       }
     },
     {
