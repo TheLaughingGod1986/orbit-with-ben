@@ -520501,6 +520501,11 @@
           "at": "2026-12-12T17:06Z",
           "by": "relay",
           "what": "condition verification queued: J5604"
+        },
+        {
+          "at": "2026-12-12T17:14Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-12T23:30:00Z"
         }
       ],
       "remaining_action": "Publish the completed decision through the privacy-reviewed Claude Code route",
@@ -520522,10 +520527,12 @@
         "WW2:020"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j5601-package-review codex/j5601-package-review",
-        "check_at": "2026-12-12T18:06:47+00:00",
-        "recheck_task": "J5604"
+        "type": "input",
+        "condition": "PART MET (J5604, 17:1xZ): codex/j5601-package-review at 708abae is pushed and published as ww2 PR #483 (OPEN, not draft, MERGEABLE, check SUCCESS; 3 files under 020 01_Script + status.json; privacy scan clean). UNMET: Chief merge of ww2 PR #483, then Chief completes J5601 (reopen + done) and actions the queued follow-up J5603.",
+        "check_at": "2026-12-12T23:30:00Z",
+        "last_recheck": "J5604",
+        "checked_at": "2026-12-12T17:14:58+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
