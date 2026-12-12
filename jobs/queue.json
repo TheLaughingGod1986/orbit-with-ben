@@ -520543,13 +520543,13 @@
       "stage": "topic",
       "after": "J5600",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-12T17:26Z",
-      "eta": "2026-12-12T19:26Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T16:47Z",
-      "result": "",
+      "result": "J5605 Chief review accepted completed FIX decision; PR 483 merged at ff64270cd624ceb597c0aa0edca732fcde91f8af, verified on GitHub. No script/package lock or production PASS. Audience criterion, item-level provenance and non-producer crop review remain unresolved. J5603 now eligible, pinned to Gemini for one bounded independent review; if audience still unsupported, NO-GO and backlog. Existing 30 December voice-credit condition and all later real-VO timing checks remain unchanged.",
       "history": [
         {
           "at": "2026-12-12T16:47Z",
@@ -520600,6 +520600,11 @@
           "at": "2026-12-12T17:26Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T17:26Z",
+          "by": "codex",
+          "what": "done: J5605 Chief review accepted completed FIX decision; PR 483 merged at ff64270cd624ceb597c0aa0edca732fcde91f8af, verified on GitHub. No script/package lock or production PASS. Audience criterion, item-level provenance and non-producer crop review remain unresolved. J5603 now eligible, pinned to Gemini for one bounded independent review; if audience still unsupported, NO-GO and backlog. Existing 30 December voice-credit condition and all later real-VO timing checks remain unchanged."
         }
       ],
       "remaining_action": "Publish the completed decision through the privacy-reviewed Claude Code route",
@@ -520615,7 +520620,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/483"
     },
     {
       "id": "J5602",
