@@ -516399,9 +516399,14 @@
           "at": "2026-12-12T01:01Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-12T01:02Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Mini codex-cli 0.160.0 and all 8 ~/.codex hashes unchanged since 4-6 Nov; docs/CODEX_ALLOWLIST.md absent on main."
         }
       ],
-      "remaining_action": "Inspect J2040 history and current Mini ~/.codex state",
+      "remaining_action": "Check PR490 and docs/CODEX_ALLOWLIST.md",
       "kind": "review",
       "recheck_of": "J2040",
       "due": "2026-12-12T02:00:08+00:00",
@@ -516415,16 +516420,17 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-12T01:01Z",
+        "at": "2026-12-12T01:02Z",
         "by": "gemini",
         "plan": [
           "Inspect J2040 history and Mini ~/.codex state",
           "Check PR490 and docs/CODEX_ALLOWLIST.md",
           "Scan studio threads and issues for operator confirmation",
           "Update J2040 status and finish J5557"
-        ]
+        ],
+        "note": "Mini codex-cli 0.160.0 and all 8 ~/.codex hashes unchanged since 4-6 Nov; docs/CODEX_ALLOWLIST.md absent on main."
       }
     }
   ],
