@@ -524147,13 +524147,13 @@
       "stage": "thumbs",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
+      "status": "blocked",
+      "by": "codex",
       "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T20:42Z",
-      "result": "",
+      "result": "Waiting for fourteen full days of the existing thumbnail test; no Studio work performed.",
       "history": [
         {
           "at": "2026-12-12T20:42Z",
@@ -524164,9 +524164,19 @@
           "at": "2026-12-12T20:42Z",
           "by": "codex",
           "what": "rerouted to codex on gpt-6.1-sol: Temporary routing to attach the Chief-required date hold; no Studio work performed."
+        },
+        {
+          "at": "2026-12-12T20:43Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-17T18:01:00Z"
+        },
+        {
+          "at": "2026-12-12T20:43Z",
+          "by": "codex",
+          "what": "Chief attached date hold to own unclaimed follow-up; restored normal specialist routing. CLI next could not claim it; no production work performed."
         }
       ],
-      "remaining_action": "HOS 009: T052 read-only result check",
+      "remaining_action": "Wait until 17 December evening, then read the actual thumbnail test result",
       "kind": "studio",
       "plain": "Reading the gravity film thumbnail test result",
       "rerouted_from": {
@@ -524176,8 +524186,12 @@
         "status": "open",
         "by": ""
       },
-      "for": "codex",
-      "model": "gpt-6.1-sol"
+      "hold": {
+        "type": "date",
+        "condition": "T052 began 3 December 2026 18:00:25Z; fourteen full days must elapse before the result check.",
+        "check_at": "2026-12-17T18:01:00Z",
+        "release": "auto"
+      }
     }
   ],
   "focus": [
