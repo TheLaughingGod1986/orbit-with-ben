@@ -507974,13 +507974,13 @@
       "stage": "edit",
       "after": "J5456",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-12T10:55Z",
-      "eta": "2026-12-12T12:55Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-11T02:38Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j5457-review codex/j5457-independent-review",
       "history": [
         {
           "at": "2026-12-11T02:38Z",
@@ -508026,6 +508026,11 @@
           "at": "2026-12-12T11:06Z",
           "by": "codex",
           "what": "step 4 of 4 done: Review complete: FIX five subtitle strings; picture and measured media checks accepted. Commit 79929fd; repair J5574 queued. Push refused; handing completed records to Claude Code."
+        },
+        {
+          "at": "2026-12-12T11:06Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/j5457-review codex/j5457-independent-review"
         }
       ],
       "remaining_action": "Publish the completed independent P-38 review through Claude Code privacy review",
@@ -508056,7 +508061,12 @@
       },
       "taskKeys": [
         "WW2:019"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j5457-review codex/j5457-independent-review",
+        "check_at": "2026-12-12T17:06:12+00:00"
+      }
     },
     {
       "id": "J5458",
