@@ -517454,23 +517454,28 @@
           "at": "2026-12-12T19:00Z",
           "by": "gemini",
           "what": "step 2 of 3 done: Resumed step 3 per Chief reopen note (PR 1910 merged at 58e58048e0; verified data.json generated 2026-12-12T17:12:37.447Z on main)"
+        },
+        {
+          "at": "2026-12-12T19:06Z",
+          "by": "gemini",
+          "what": "step 3 of 3 done: board_publish.py pushed c6502902 to board-data; verified board-data, live /api/data?f=tracker, and pinned sha=c6502902 all identical and serving 12 Dec read (OWB 23L+106S 17:11:58Z, HOS 10L+43S 17:12:08Z, CTR>=4% 5/23 and 6/10)"
         }
       ],
-      "remaining_action": "Run board_publish.py from current main and verify /tracker serves the 12 Dec read (OWB 17:11:58Z, HOS 17:12:08Z)",
+      "remaining_action": "Close J5562 with verified Studio read counts and live tracker verification",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-12T19:00Z",
+        "at": "2026-12-12T19:06Z",
         "by": "gemini",
         "plan": [
           "Read lifetime Studio figures",
           "Rebuild and check tracker",
           "Publish recorded results"
         ],
-        "note": "Resumed step 3 per Chief reopen note (PR 1910 merged at 58e58048e0; verified data.json generated 2026-12-12T17:12:37.447"
+        "note": "board_publish.py pushed c6502902 to board-data; verified board-data, live /api/data?f=tracker, and pinned sha=c6502902 a"
       }
     },
     {
