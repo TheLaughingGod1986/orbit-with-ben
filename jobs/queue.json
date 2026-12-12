@@ -518195,6 +518195,11 @@
           "at": "2026-12-12T11:32Z",
           "by": "relay",
           "what": "condition verification queued: J5578"
+        },
+        {
+          "at": "2026-12-12T11:33Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-12T18:00:00Z"
         }
       ],
       "remaining_action": "Publish the completed P-38 review through Claude Code, then release internal watch delivery",
@@ -518218,10 +518223,12 @@
         "WW2:019"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J5577-review codex/j5577-p38-review",
-        "check_at": "2026-12-12T12:32:02+00:00",
-        "recheck_task": "J5578"
+        "type": "input",
+        "condition": "PART MET: Codex review e41f698 published as WW2 PR #474 (https://github.com/TheLaughingGod1986/ww2-channel/pull/474), branch pushed, diff privacy-checked by claudecode. UNMET: elected Chief merge of PR #474 (REVIEW.md/ruling PR, outside records-merge), then Chief releases J5577 and J5443 resumes internal watch delivery.",
+        "check_at": "2026-12-12T18:00:00Z",
+        "last_recheck": "J5578",
+        "checked_at": "2026-12-12T11:33:30+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
