@@ -519294,9 +519294,14 @@
           "at": "2026-12-12T15:57Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Per-slot GitHub API proof commits verified (author & committer exact role identity, no GitHub login): primary relay checkout 986e68ecc0d4e04a492878a623a926c620b56cd1, retained slot2 clone 462b10d1fe51a0ead2a8550fd9516c4f76aade07; third proof commit from isolated codex-j5587-queue clone"
+        },
+        {
+          "at": "2026-12-12T15:57Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Three main checkouts (orbit-with-ben, history-of-science, ww2-channel) all passed git_identity.py check (ok: role identity, rc=0); 3rd isolated-clone proof verified via GitHub API"
         }
       ],
-      "remaining_action": "Record 3 main checkout checks and write jobs/reviews/J5587/ROLLOUT.md PR",
+      "remaining_action": "Write jobs/reviews/J5587/ROLLOUT.md in clean worktree, run privacy checks, open PR and report",
       "due": "2026-12-13T12:00:00Z",
       "kind": "review",
       "plain": "Checks every copy of the studio code on the Mac mini now saves work under the anonymous studio identity",
@@ -519312,7 +519317,7 @@
       "model": "gemini-argon",
       "mini_only": true,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
         "at": "2026-12-12T15:57Z",
         "by": "gemini",
@@ -519323,7 +519328,7 @@
           "Check 3 main checkouts",
           "Write ROLLOUT.md, open PR & report"
         ],
-        "note": "Per-slot GitHub API proof commits verified (author & committer exact role identity, no GitHub login): primary relay chec"
+        "note": "Three main checkouts (orbit-with-ben, history-of-science, ww2-channel) all passed git_identity.py check (ok: role identi"
       }
     },
     {
