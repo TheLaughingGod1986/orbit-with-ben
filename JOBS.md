@@ -94,7 +94,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5477 | any | open (after J5476) | – | – | 021 topic · chief · WW2 021: exact package and script lock decision (after text gate + lane refresh) | J5472 ruling; J5475; J5476 |
 | J5485 | mini | blocked | claudecode | – | for claudecode · assembly · J5305: prepare merge-identity repair and prevent recurrence; no force push | J5305 |
 | J5486 | mini | blocked | claudecode | – | for claudecode · assembly · J5485: harden merge helper and refresh affected writer receipts | J5485 |
-| J5490 | mini | claimed | gemini | 2026-12-12T19:47Z | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5503 | mini | blocked | gemini | – | studio · Board: put a fresh one-time phone link in Ben's iCloud so his review buttons work (iPhone) |  |
 | J5522 | mini | blocked | – | – | studio · OWB calm films: link the sleep film and the Journey film to each other once the sleep film is live |  |
 | J5526 | mini | blocked | – | – | 064 upload · studio · OWB 064 Every Planet: post and pin its comment once it is Public (Wed 16 Dec 18:00Z) |  |
