@@ -519335,13 +519335,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-12T16:40Z",
+      "status": "done",
+      "by": "codex",
+      "since": "2026-12-12T17:47Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-12T14:48Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/codex-j5587-final-review codex/j5587-final-review",
+      "result": "J5607 Chief follow-up: GitHub confirms evidence PR 1905 merged d73c1d56eb and accepted ruling PR 1912 merged 8f6d6eac42; exact-head Rules checks passed. Publication condition satisfied. Existing bounded Mini rollout PASS accepted; no J5567/J5568/MacBook closure.",
       "history": [
         {
           "at": "2026-12-12T14:48Z",
@@ -519502,9 +519502,29 @@
           "at": "2026-12-12T17:21Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-12T18:30:00Z"
+        },
+        {
+          "at": "2026-12-12T17:47Z",
+          "by": "codex",
+          "what": "reopened: J5607 Chief follow-up: GitHub confirms evidence PR 1905 merged d73c1d56eb and accepted ruling PR 1912 merged 8f6d6eac42; exact-head Rules checks passed. Publication condition satisfied. Existing bounded Mini rollout PASS accepted; no J5567/J5568/MacBook closure."
+        },
+        {
+          "at": "2026-12-12T17:47Z",
+          "by": "codex",
+          "what": "rerouted to codex: Chief administrative closure only; independent Gemini audit and completed 5/5 plan preserved."
+        },
+        {
+          "at": "2026-12-12T17:47Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T17:47Z",
+          "by": "codex",
+          "what": "done: J5607 Chief follow-up: GitHub confirms evidence PR 1905 merged d73c1d56eb and accepted ruling PR 1912 merged 8f6d6eac42; exact-head Rules checks passed. Publication condition satisfied. Existing bounded Mini rollout PASS accepted; no J5567/J5568/MacBook closure."
         }
       ],
-      "remaining_action": "Publish the accepted Mini rollout ruling, then Chief merges the evidence and ruling and closes this job.",
+      "remaining_action": "Complete: independent Mini rollout evidence and accepted Chief ruling are merged on main.",
       "due": "2026-12-13T12:00:00Z",
       "kind": "review",
       "plain": "Checks every copy of the studio code on the Mac mini now saves work under the anonymous studio identity",
@@ -519516,7 +519536,7 @@
         "by": ""
       },
       "open_claim": true,
-      "for": "gemini",
+      "for": "codex",
       "model": "gemini-argon",
       "mini_only": true,
       "progress": {
@@ -519533,11 +519553,7 @@
         ],
         "note": "Supplemented PR #1905 (head d03cd4ef0c4e661abdf9198788d338198501a17e, MERGEABLE, GitHub API exact role identity, 13/13 p"
       },
-      "hold": {
-        "type": "input",
-        "condition": "Claude Code privacy-publishes the completed J5587 ruling; elected Chief verifies it and merges PR 1905 plus ruling PR under role identity, with unchanged reviewed heads and green checks. Close original only after GitHub confirms both on main.",
-        "check_at": "2026-12-12T18:30:00Z"
-      }
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1912"
     },
     {
       "id": "J5588",
