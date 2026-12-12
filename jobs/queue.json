@@ -376767,9 +376767,14 @@
           "at": "2026-12-12T18:05Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T18:06Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Wait until 2026-12-12T18:00:00Z, then run read-only Rule 41 / Learning 43 readout reporting mature 7d windows and naming immature/unscheduled ones without treating them as failures",
+      "remaining_action": "Reading the History of Science test rule and pulling its first-week Shorts numbers",
       "due": "2026-12-12T22:00:00Z",
       "kind": "review",
       "plain": "Read out HOS Rule 41 and exploratory Learning 43 on 12 Dec 2026 after first-seven-day windows settle",
@@ -376783,11 +376788,16 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-12T18:05Z",
+        "of": 5,
+        "at": "2026-12-12T18:06Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read the rule and earlier rulings",
+          "Pull the analytics numbers",
+          "Score the cohort",
+          "Write the learnings rows in a PR",
+          "Post summary to the desk"
+        ]
       }
     },
     {
