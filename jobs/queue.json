@@ -512445,9 +512445,14 @@
           "at": "2026-12-12T11:55Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T11:56Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: All original worker steps complete; exact review merged by J5580 ruling in PR475 at 37b690dbcf9dc2746bed2bca8c327796b11d119c. Advisory FIX only."
         }
       ],
-      "remaining_action": "Publish the completed advisory review through Claude Code, then obtain the Chief decision",
+      "remaining_action": "Close completed advisory review and hand findings to the existing Chief decision",
       "for": "codex",
       "kind": "review",
       "plain": "Checking that the revised Bletchley Park story and pictures match",
@@ -512455,12 +512460,16 @@
         "WW2:020"
       ],
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-12T11:55Z",
+        "at": "2026-12-12T11:56Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read revised narration",
+          "Check timed picture plan and assets",
+          "Record advisory findings"
+        ],
+        "note": "All original worker steps complete; exact review merged by J5580 ruling in PR475 at 37b690dbcf9dc2746bed2bca8c327796b11d"
       }
     },
     {
