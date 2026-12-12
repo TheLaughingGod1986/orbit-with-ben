@@ -517825,13 +517825,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-12T11:08Z",
-      "eta": "2026-12-12T13:08Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T11:05Z",
-      "result": "",
+      "result": "v01d caption-only remux: WW2 PR 472 head 132ceedf1bf296e966ed33a37c176efd032f0bef; NAS 07_Edit/J5574-cut-v01d/p38_cut_captions_v01d.mp4 sha256 53c46ce5a911f3ebbee956d92f65e46a9c35df85ac5c393f4e25cf4aed67b38f (NAS re-hash verified). Only cues 109/123/270/303/305 text changed, cue timing identical; video 32402 + audio 60754 packets identical to v01c (payload sha256 + pts/dts/duration/flags); full decode clean. No PASS: returns to independent reviewer codex and elected Chief via parent J5443 for narrow remux verification and final edit ruling before Ben's watch.",
       "history": [
         {
           "at": "2026-12-12T11:05Z",
@@ -517857,6 +517857,11 @@
           "at": "2026-12-12T11:10Z",
           "by": "claudecode",
           "what": "step 5 of 5 done: WW2 PR 472 head 132ceedf1bf296e966ed33a37c176efd032f0bef; v01d sha256 53c46ce5a911f3ebbee956d92f65e46a9c35df85ac5c393f4e25cf4aed67b38f"
+        },
+        {
+          "at": "2026-12-12T11:11Z",
+          "by": "claudecode",
+          "what": "done: v01d caption-only remux: WW2 PR 472 head 132ceedf1bf296e966ed33a37c176efd032f0bef; NAS 07_Edit/J5574-cut-v01d/p38_cut_captions_v01d.mp4 sha256 53c46ce5a911f3ebbee956d92f65e46a9c35df85ac5c393f4e25cf4aed67b38f (NAS re-hash verified). Only cues 109/123/270/303/305 text changed, cue timing identical; video 32402 + audio 60754 packets identical to v01c (payload sha256 + pts/dts/duration/flags); full decode clean. No PASS: returns to independent reviewer codex and elected Chief via parent J5443 for narrow remux verification and final edit ruling before Ben's watch."
         }
       ],
       "remaining_action": "Handing back to codex review and Chief via J5443",
@@ -517880,7 +517885,8 @@
       },
       "taskKeys": [
         "WW2:019"
-      ]
+      ],
+      "done_ref": "ww2 PR 472"
     },
     {
       "id": "J5575",

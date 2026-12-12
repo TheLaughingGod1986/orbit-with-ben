@@ -109,12 +109,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5568 | macbook | blocked | macbook-2 | – | assembly · Git identity on the MacBook Pro, both slots: studio role identity for every commit and merge, a guard, and no GitHub merge API |  |
 | J5569 | mini | blocked | codex | – | assembly · Repair J5567 identity and local-merge safeguards before approval |  |
 | J5570 | macbook | open (after J5569) | – | – | assembly · Reconcile J5568 identity guards and verify rollout in both MacBook slots |  |
-| J5574 | mini | claimed | claudecode | 2026-12-12T13:08Z | 019 edit · for claudecode · assembly · WW2 019 P-38: correct five caption strings and verify remux | J5443 |
 | J5575 | mini | open | – | – | review · Verify condition for J5457 |  |
 | J5576 | mini | open | – | – | for claudecode · assembly · Publish J5457 via Claude Code after privacy review (79929fd813) |  |
 
 Recently finished:
 
+- J5574 done: WW2 019 P-38: correct five caption strings and verify remux (v01d caption-only remux: WW2 PR 472 head 132ceedf1bf296e966ed33a37c176efd032f0bef; NAS 07_Edit/J5574-cut-v01d/p38_cut_captions_v01d.mp4 sha256 53c46ce5a911f3ebbee956d92f65e46a9c35df85ac5c393f4e25cf4aed67b38f (NAS re-hash verified). Only cues 109/123/270/303/305 text changed, cue timing identical; video 32402 + audio 60754 packets identical to v01c (payload sha256 + pts/dts/duration/flags); full decode clean. No PASS: returns to independent reviewer codex and elected Chief via parent J5443 for narrow remux verification and final edit ruling before Ben's watch.)
 - J5573 done: Verify condition for J4659 (done)
 - J5572 done: Verify condition for J4861 (done)
 - J5571 done: Verify condition for J5288 (NOT MET (12 Dec 10:12Z): jobs/reviews/J5288/REVIEW.md still local only in /Volumes/MiniWork/scratch/j5288-chief-review (ahead 2 / behind 2258); J5288 kept blocked with wait updated (--recheck J5571, next check 2026-12-12T22:15:00Z). GBP 0.)
@@ -124,4 +124,3 @@ Recently finished:
 - J5563 done: Verify condition for J5435 (J5435 condition still unmet at 08:36Z 12 Dec: HOS PR #1025 and OWB PR #1871 OPEN, unmerged, no new commits/comments; vidIQ title score not recorded; no thread reply. Hold recorded via wait --recheck J5563 (last_recheck J5563), next check 12 Dec 17:00Z. Needs Claude cloud vidIQ run + Chief merges before 14 Dec 18:00Z due. No live video changed.)
 - J5560 done: Verify condition for J5485 (Condition for J5485 UNMET at 2026-12-12T05:50Z; recorded wait on J5485 (--type input --recheck J5560, next check 2026-12-12T12:00:00Z). J5486 still blocked parked for Chief; OWB PRs #1884/#1885/#1887 still OPEN/unchanged/0 reviews; no new Codex Chief ruling on #1775 or HOS #694. NEW DRIFT: HOS PR #1028 merged onto e6eb2811 -> main=47e7a3ee with personal author address recurring on 79b79383 and 47e7a3ee; 4 live remote HOS branches now descend from e6eb2811 (main 47e7a3ee, codex/j5550-voice-presets 79b79383, codex/J3739-hos137-vo d6cd9c1e, macbook/J5532 b612b290). Report posted on #1775.)
 - J5559 done: Verify condition for J5305 (done)
-- J5558 done: Verify condition for J4944 (J4944 hold still MET: PR #1844 MERGED 2026-12-10 09:47Z (head 538c575a), J5304 done, verdict FIX, J5301/J5302 open. Recheck recorded; Chief to run done J4944.)
