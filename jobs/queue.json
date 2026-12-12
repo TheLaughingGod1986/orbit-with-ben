@@ -521999,9 +521999,14 @@
           "at": "2026-12-12T19:56Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T19:57Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J5614; ran retention_autopsy.py inspect (48h: 4 impressions, 0.0% CTR, 0 views; curve suppressed) and located master MP4 path in PACKAGE_MANIFEST.json"
         }
       ],
-      "remaining_action": "Run 48h RSI retention autopsy on uAomPaOBrM8, watch 3 steepest drop windows with video+audio, write 05_Analytics/hos/autopsy/uAomPaOBrM8_48h.md",
+      "remaining_action": "Verify uploaded master MP4, inspect 48h metrics & Studio state, and cut watch clips",
       "due": "2026-12-13T06:04:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -522013,12 +522018,21 @@
       "plain": "Analyse why viewers stayed or left on \"Experiments That Changed the World (Blood, Germs and Ato\" (48h) and write up to 3 fixes",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-12T19:56Z",
+        "of": 5,
+        "at": "2026-12-12T19:57Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect metrics & live metadata",
+          "Cut & watch 3 proxy clips (video+audio)",
+          "Verify thumbnail & description",
+          "Draft 48h autopsy & LEARNINGS in worktree",
+          "Commit, push & post desk report"
+        ],
+        "note": "Claimed J5614; ran retention_autopsy.py inspect (48h: 4 impressions, 0.0% CTR, 0 views; curve suppressed) and located ma"
+      },
+      "taskKeys": [
+        "HOS:099"
+      ]
     },
     {
       "id": "J5615",
