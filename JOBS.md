@@ -115,7 +115,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5650 | mini | blocked | – | – | for claudecode · assembly · History of Science: rewrite the three saves that carry Ben's address (Ben's OK 12 Dec), window Sun 13 Dec 08:00-10:00 London | OWB #1775 |
 | J5651 | macbook | open | – | – | assembly · MacBook: remove ~100 GB of broken temporary fetch files from the slot 1 Orbit clone (found by J5588) |  |
 | J5652 | any | open (after J5649) | – | – | chief · J5616 final independent lock or skip after v03 |  |
-| J5654 | mini | claimed | gemini | 2026-12-12T23:12Z | review · Verify condition for J5503 |  |
+| J5654 | mini | blocked | gemini | – | review · Verify condition for J5503 |  |
 | J5655 | mini | claimed | macbook | 2026-12-12T23:13Z | review · Verify condition for J5633 |  |
 | J5656 | mini | open | – | – | for claudecode · assembly · Publish J5633 via Claude Code after privacy review (4d01ff768f) |  |
 
