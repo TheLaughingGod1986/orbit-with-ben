@@ -516976,9 +516976,14 @@
           "at": "2026-12-12T09:05Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T09:06Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for actual HOS 010 long upload id and confirmed air date, then set Related, select unoccupied Sat/Fri/Sun/Tue 11:30 London slot strictly after long, schedule",
+      "remaining_action": "Check whether the History of Science dinosaur film is uploaded with a real air date",
       "kind": "review",
       "recheck_of": "J3611",
       "mini_only": true,
@@ -516987,11 +516992,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-12T09:05Z",
+        "at": "2026-12-12T09:06Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check the dinosaur film's upload state",
+          "Record the result on the held job",
+          "Report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:010"
+      ]
     },
     {
       "id": "J5566",
