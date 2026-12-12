@@ -517198,20 +517198,29 @@
           "at": "2026-12-12T09:49Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T09:51Z",
+          "by": "macbook-2",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Set the role identity in every checkout and global config, add commit and push guards, switch API merges to local merges, prove with one commit",
+      "remaining_action": "Install studio role identity and Git guards",
       "due": "2026-12-12T18:00:00Z",
       "kind": "assembly",
       "plain": "Stops the MacBook Pro putting Ben's personal email address on the public code history",
       "urgent": 6,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-12T09:49Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-12T09:51Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Set identities",
+          "Guard commits and pushes",
+          "Replace API merges and test",
+          "Publish proof and handoff"
+        ]
       }
     }
   ],
