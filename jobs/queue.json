@@ -520025,9 +520025,14 @@
           "at": "2026-12-12T16:43Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T16:43Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Decide on the corrected Bletchley script and remaining packaging gates",
+      "remaining_action": "Check the corrected Bletchley script and independent review",
       "kind": "chief",
       "plain": "Decides whether the corrected Bletchley Park script is ready to advance",
       "progress": {
@@ -520035,9 +520040,15 @@
         "of": 3,
         "at": "2026-12-12T16:43Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read correction and independent review",
+          "Decide exact pull request heads",
+          "Record decision and handover"
+        ]
+      },
+      "taskKeys": [
+        "WW2:020"
+      ]
     },
     {
       "id": "J5597",
