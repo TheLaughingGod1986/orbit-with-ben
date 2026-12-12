@@ -523766,9 +523766,14 @@
           "at": "2026-12-12T21:10Z",
           "by": "relay",
           "what": "condition verification queued: J5655"
+        },
+        {
+          "at": "2026-12-12T21:17Z",
+          "by": "macbook",
+          "what": "condition recorded; next verification 2026-12-13T03:15:00Z"
         }
       ],
-      "remaining_action": "Publish the completed Venus flyby review through Claude Code",
+      "remaining_action": "Publish the completed J5633 Venus flyby review commit 4d01ff768f via Claude Code (J5656) and merge its PR",
       "due": "2026-12-15T18:00:00Z",
       "kind": "review",
       "plain": "Deciding whether the corrected Venus flyby Short is ready to build",
@@ -523789,10 +523794,12 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Review decided FIX (not lock). Completed local commit 4d01ff768f; publication via Claude Code required after push rejection. Concrete follow-up J5648 -> J5649 -> J5652; original J5616 held through exact-artifact and published-ruling check, deadline 15 Dec 18:00 UTC or skip. Publication grants no production approval.",
-        "check_at": "2026-12-12T22:10:20+00:00",
-        "recheck_task": "J5655"
+        "type": "input",
+        "condition": "Publication via Claude Code (J5656) still pending: branch codex/J5633-review commit 4d01ff768f037ea103b77bb7a5b468f13967e03e is not on origin, not on main, and has no PR; Mini-only J5656 is open. Prior ruling PR #1923 (J5634) remains unmerged; follow-up J5648 -> J5649 -> J5652 open; original J5616 and PR #1917 stay held (deadline 15 Dec 18:00 UTC or skip). No production approval.",
+        "check_at": "2026-12-13T03:15:00Z",
+        "last_recheck": "J5655",
+        "checked_at": "2026-12-12T21:17:45+00:00",
+        "checked_by": "macbook"
       }
     },
     {
