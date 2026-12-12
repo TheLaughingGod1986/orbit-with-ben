@@ -3,6 +3,7 @@ import datetime as dt
 import difflib
 import json
 import pathlib
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -577,13 +578,53 @@ class Delegate(unittest.TestCase):
         code, lm, calls = self._run(merged, merged, close_job=job)
         self.assertEqual((code, lm.called, job["status"]), (0, False, "done"))
 
-    def test_push_verified_not_landed_drops_the_attempt(self):
-        def merge(slug, n, head, branch="", before_push=None, not_pushed=None, **_):
-            before_push("e" * 40, "b" * 40)
-            not_pushed()
-            return "", "push of main rejected (main moved?)"
-        code, _, calls = self._run(pr(), pr(), merge=merge, close_job=parked())
-        self.assertEqual((code, calls, cr.merge_attempts()), (1, [], {}))
+    def test_lost_ack_and_concurrent_main_advance_retains_attempt_through_real_proof(self):
+        from test_git_identity import Fixture, git, commit_as
+        fx = Fixture()
+        fx.setUp()
+        self.addCleanup(fx.doCleanups)
+        git(fx.work, "checkout", "-qb", "feat")
+        head = commit_as(fx.work, "feature")
+        git(fx.work, "push", "-q", "origin", f"{head}:refs/pull/12/head")
+        git(fx.work, "checkout", "-q", "main")
+        real_merge = cr.local_merge
+        real_run = subprocess.run
+        observed = {}
+
+        def runner(args, **kwargs):
+            result = real_run(args, **kwargs)
+            if args[3:6] == ["push", "-q", "origin"] and result.returncode == 0:
+                sha = args[6].split(":")[0]
+                observed["sha"] = sha
+                tree = git(fx.remote, "rev-parse", sha + "^{tree}")
+                nxt = git(fx.work, "commit-tree", tree, "-p", sha, "-m", "concurrent advance")
+                git(fx.work, "push", "-q", "origin", f"{nxt}:refs/heads/main")
+                return subprocess.CompletedProcess(args, 1, "", "lost acknowledgement")
+            return result
+
+        def merge(slug, n, reviewed_head, branch="", **kwargs):
+            return real_merge(slug, n, head, checkout=fx.work, run=runner, **kwargs)
+
+        job = parked()
+        code, _, calls = self._run(pr(), pr(), merge=merge, close_job=job)
+        self.assertEqual((code, calls), (1, []))
+        B = observed["sha"]
+        row = cr.merge_attempts()[cr.attempt_key("J0002", SLUG, 12)]
+        self.assertEqual(row["sha"], B)
+        self.assertIn("retry_at", row)
+        self.assertEqual(real_run(["git", "-C", str(fx.remote), "merge-base", "--is-ancestor", B, "main"]).returncode, 0)
+        C = git(fx.remote, "rev-parse", "main")
+        self.assertNotEqual(B, C)
+        merged_c = pr(state="MERGED", mergeCommit={"oid": C})
+        code, _, calls = self._run(merged_c, merged_c, close_job=job)
+        self.assertEqual((code, calls, job["status"]), (1, [], "blocked"))
+        with mock.patch.object(cr, "read_pr", return_value=(merged_c, FILES, DIFF, LANDED)), \
+                mock.patch.object(cr, "merged_on_main", return_value=True), self.assertRaises(ValueError):
+            jobs.do_records_merged(job, "claudecode", "records-only merge: " + SLUG + "#12 " + C, AT)
+        merged_b = pr(state="MERGED", mergeCommit={"oid": B})
+        code, _, calls = self._run(merged_b, merged_b, close_job=job)
+        self.assertEqual((code, len(calls), job["status"]), (0, 1, "done"))
+        self.assertEqual(cr.merge_attempts(), {})
 
     OK = "records-only merge: " + SLUG + "#12 " + "d" * 40
 

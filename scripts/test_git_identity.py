@@ -319,6 +319,24 @@ class J5569(Fixture):
         for runner in self._runners():
             self.assertEqual(self._hook(stdin, runner, empty).returncode, 1, runner[-1])
 
+    def test_failed_destination_batch_read_refuses_clean_push(self):
+        import shutil
+        bindir = pathlib.Path(self.tmp.name) / "bin"
+        bindir.mkdir()
+        wrapper = bindir / "git"
+        wrapper.write_text("#!/bin/sh\ncase \"$*\" in *\"cat-file --batch-check=\"*) exit 71;; esac\nexec " + shutil.which("git") + " \"$@\"\n")
+        wrapper.chmod(0o755)
+        head = git(self.work, "rev-parse", "HEAD")
+        line = f"refs/heads/new {head} refs/heads/new {git_identity.ZERO}\n"
+        with patch.dict(os.environ, {"PATH": str(bindir) + os.pathsep + os.environ["PATH"]}):
+            with self.assertRaises(git_identity.ReadFailed):
+                git_identity.personal_in_push(self.work, [line], str(self.remote))
+            for runner in self._runners():
+                result = self._hook(line, runner)
+                self.assertNotEqual(result.returncode, 0)
+                self.assertIn("fail closed", result.stderr)
+                self.assertNotIn("@", result.stderr)
+
     def test_installed_hook_blocks_real_push_to_new_branch(self):
         hook = self.work / ".git" / "hooks" / "pre-push"
         hook.write_text(git_identity.HOOK.read_text())

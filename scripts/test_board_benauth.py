@@ -154,7 +154,9 @@ globalThis.fetch = async (url, init = {}) => {
   return { ok: true, status: 200, json: async () => ({ updated_at: "t1", body }) };
 };
 process.env.BOARD_KEY = "k1"; process.env.BOARD_GH_TOKEN = "t"; process.env.WATCH_LINK_SECRET = "w1";
-const now = Math.floor(Date.now() / 1000);
+// Keep overlapping requests in one rate-limit window, even at a wall-clock boundary.
+const fixedNow = Date.now(); Date.now = () => fixedNow;
+const now = Math.floor(fixedNow / 1000);
 async function call(query, reqBody, cookie = "") {
   const out = { headers: {} };
   const res = { setHeader(k, v) { out.headers[k.toLowerCase()] = v; }, status(c) { out.status = c; return this; },

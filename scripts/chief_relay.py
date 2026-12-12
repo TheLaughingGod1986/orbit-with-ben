@@ -1060,7 +1060,7 @@ def local_merge(slug: str, number: int, head: str, branch: str = "", checkout: p
     """Merge PR `number` (checked head `head`) into main locally with a --no-ff merge commit under the role identity,
     then a plain push (no force, no lease). ("<merge sha>", "") or ("", why). Never GitHub's merge API (J5567).
     J5569: `before_push(base, sha)` runs just before the push (a non-empty return refuses it), so the caller can record
-    the attempt durably first; `not_pushed()` runs only when a failed push is verified not to have landed."""
+    the attempt durably first. Failed pushes retain it: an error can follow a successful remote update."""
     import git_identity, tempfile
     repo = checkout or (STUDIO if slug == channels.studio_slug() else OTHERS.get(slug))
     if not repo or not pathlib.Path(repo).is_dir():
@@ -1097,11 +1097,10 @@ def local_merge(slug: str, number: int, head: str, branch: str = "", checkout: p
             if why:
                 return "", why
         if g("push", "-q", "origin", f"{sha}:refs/heads/main", cwd=w).returncode:
-            tip = g("ls-remote", "origin", "refs/heads/main", cwd=w)
-            landed = tip.stdout.split()[:1] == [sha] if not tip.returncode and tip.stdout.strip() else None
-            if landed is False and not_pushed:
-                not_pushed()
-            return "", "push of main rejected (main moved?)" + ("" if landed is False else "; whether it landed is unknown")
+            # A different destination tip can be a descendant of our successful push.
+            # Never erase the durable attempt based on a failed acknowledgement. The
+            # records retry must confirm the saved SHA even after concurrent main updates.
+            return "", "push of main not acknowledged; pending attempt retained for readback"
         return sha, ""
     finally:
         g("worktree", "remove", "--force", str(tmp / "w"))

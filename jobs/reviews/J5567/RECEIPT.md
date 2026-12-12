@@ -106,8 +106,7 @@ What changed, then which statements are **verified** (re-run in this revision, r
    merge SHA) and never merges again. API unavailable, moved head or base, not yet merged, or a different merge SHA
    keeps it held: the attempt records the condition and `retry_at` (15 min), the dispatcher does not wake the
    delegate before then, and the retry command is printed. `records_proof` (inside `jobs.py records-merged`) also
-   refuses a merge SHA or head that differs from a pending attempt. A push verified not to have landed (destination
-   main readable and not at our merge) drops the attempt; an ambiguous failure keeps it held. A PR already merged
+   refuses a merge SHA or head that differs from a pending attempt. The round-2 implementation dropped attempts when destination main differed; round 4 below supersedes this unsafe behavior. A PR already merged
    with no local attempt is still closed through the existing proof. The attempt is cleared only after the job
    closes. J4509 closed schema and Chief delegation are unchanged.
 
@@ -134,3 +133,39 @@ What changed, then which statements are **verified** (re-run in this revision, r
   the repo. The hook was run against the real destinations of the shared OWB and HOS checkouts with a new-branch
   line (exit 0) without pushing anything.
 - The push of this revision itself went through the new hook (shared OWB hooks).
+
+
+## J5569 round 4 (Codex, 12 Dec 2026): repairs after review bb3649eccd
+
+### Changes
+
+- The shell hook captures the destination batch object read separately and checks its exit before filtering
+  commit tips. A failed batch read refuses even an otherwise clean push; destination-only exclusions remain.
+- A failed push acknowledgement always retains the durable merge attempt. A different main tip is no longer
+  treated as evidence of non-landing. This deliberately also retains genuinely rejected attempts: the existing
+  condition and dated retry stay visible, and closure still requires GitHub to confirm the saved merge SHA.
+  No automatic attempt reset or second merge is authorized by a push error.
+- The board link-code concurrency test freezes its test clock so requests cannot cross a rate-limit window
+  during the assertion. Production board code is unchanged. The preceding required CI failure was the assertion
+  in test_overlapping_wrong_guesses_are_capped (run 48964267034), not rules synchronization.
+
+### Verified in this session
+
+- Focused identity, relay handoffs, Chief relay, metadata transactions, sweep, spend, spend writer, studio,
+  email privacy, private-network and queue suites: **371 tests OK in 92.267 seconds**.
+- Board authentication suite after freezing its test clock: **20 tests OK in 0.853 seconds**.
+- New regressions: failed destination batch reads refuse in both Python and shell without printing an address;
+  a real local bare-remote merge succeeds, remote main advances, and the client loses its acknowledgement.
+  The saved attempt survives. On retry through the real records gate/proof, a different SHA cannot close the
+  job, while the saved confirmed SHA can. All remotes in these regressions are temporary local fixtures.
+- Hook deployment reused the previous inventory (no fresh full clone inventory claimed): **21 canonical files
+  replaced and hash-verified**, **21 injected batch-read failures refused**, with no addresses in diagnostics.
+  **One chained hook preserved**; the other hook dispatcher was left untouched. Backups are kept outside git.
+  The formerly disabled checkout's replacement hooks directory is included. This is not an independent repeat
+  of the older 13-repo/257-worktree identity claim.
+- sync_rules.py and sync_rules.py --check: **rules OK**; the source Never rule remains unchanged.
+- No production merge, history rewrite, force push, YouTube action or spend. The required scratch offload probe
+  reported an existing offload already running; no duplicate was started.
+
+Required GitHub CI and the final exact PR head are recorded in the job/thread handoff after publication.
+This receipt records worker verification, not fresh independent Chief approval. J5567 remains held.

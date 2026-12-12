@@ -40,8 +40,11 @@ while read -r j5567_lref j5567_l j5567_rref j5567_r j5567_extra; do
         j5567_refuse "the push destination's refs could not be read"; continue
       fi
       # destination branch and tag tips this clone has as commits (one batched object read)
-      j5567_tips=$(printf '%s\n' "$j5567_refs" | cut -f1 | grep -E '^[0-9a-f]{40}$' | sort -u \
-        | git cat-file --batch-check='%(objectname) %(objecttype)' 2>/dev/null | awk '$2 == "commit" {print $1}')
+      j5567_ids=$(printf '%s\n' "$j5567_refs" | cut -f1 | grep -E '^[0-9a-f]{40}$' | sort -u)
+      if ! j5567_objects=$(printf '%s\n' "$j5567_ids" | git cat-file --batch-check='%(objectname) %(objecttype)' 2>/dev/null); then
+        j5567_refuse "the destination objects could not be read"; continue
+      fi
+      j5567_tips=$(printf '%s\n' "$j5567_objects" | awk '$2 == "commit" {print $1}')
       j5567_tips_read=1
     fi
     if [ -n "$j5567_tips" ]; then
