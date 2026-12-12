@@ -523486,9 +523486,14 @@
           "at": "2026-12-12T20:11Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T20:12Z",
+          "by": "claudecode",
+          "what": "step 1 of 2 done: Read ruling f41f2be8fe, v02 (J5631) and Gemini facts (J5632). claudecode produced J5631 v02 and ran J5632, so this lock review is not independent."
         }
       ],
-      "remaining_action": "Review corrected script and facts, then lock or skip the event",
+      "remaining_action": "Parking for a Chief reroute: claudecode wrote the v02 under review",
       "due": "2026-12-15T18:00:00Z",
       "kind": "review",
       "plain": "Deciding whether the corrected Venus flyby Short is ready to build",
@@ -523501,12 +523506,15 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-12T20:11Z",
+        "step": 1,
+        "of": 2,
+        "at": "2026-12-12T20:12Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read ruling, v02 and Gemini facts",
+          "Park for Chief reroute (not independent)"
+        ],
+        "note": "Read ruling f41f2be8fe, v02 (J5631) and Gemini facts (J5632). claudecode produced J5631 v02 and ran J5632, so this lock "
       }
     },
     {
