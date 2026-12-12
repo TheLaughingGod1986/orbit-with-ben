@@ -101,7 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5536 | mini | open | – | – | 010 upload · studio · FOH 010 Hobart's Funnies (vmGsNriZV4g): Studio finish once processing is done: Altered content check, end screen and Next card |  |
 | J5548 | mini | open (after J5547) | – | – | 028 upload · studio · OWB 028: correct night-sky Short description parent title after J5547 | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1896 |
 | J5561 | mini | blocked | gemini | – | studio · Field Order History channel totals read 2026-12-12 |  |
-| J5562 | mini | blocked | codex | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
+| J5562 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
 | J5577 | mini | blocked | codex | – | 019 edit · for codex · review · WW2 P-38: independently verify caption remux and obtain final edit ruling | J5576 |
 | J5587 | mini | blocked | gemini | – | for gemini · review · `gemini-argon` · Identity guard rollout check on the Mac mini: every clone on the new guard, the role identity, and one proof commit per slot |  |
 | J5603 | mini | open (after J5601) | – | – | 020 topic · for gemini · review · WW2 020: independent audience verdict and crop review | J5601 |

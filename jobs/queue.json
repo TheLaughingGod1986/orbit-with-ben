@@ -517203,13 +517203,13 @@
       "stage": "",
       "after": "",
       "eta_min": 45,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-12T17:10Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-12T07:00Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J5562 codex/J5562-studio",
+      "result": "",
       "history": [
         {
           "at": "2026-12-12T07:00Z",
@@ -517250,29 +517250,17 @@
           "at": "2026-12-12T17:31Z",
           "by": "codex",
           "what": "remaining action: Refresh the board from merged tracker data and verify it is serving the new figures; the Studio read and analytics merge are complete."
+        },
+        {
+          "at": "2026-12-12T17:32Z",
+          "by": "codex",
+          "what": "reopened: J5606 Chief ruling recorded; PR 1910 verified MERGED into main at 58e58048e0, so publication hold is satisfied. Resume only original step 3: run board_publish.py from current main and verify tracker serves the 12 Dec read (OWB 17:11:58Z, HOS 17:12:08Z), then close with counts 23+10 longs and 149 Shorts, CTR >=4% 5/23 and 6/10. Steps 1 and 2 already verified; no repeat Studio scrape or YouTube edits."
         }
       ],
       "remaining_action": "Refresh the board from merged tracker data and verify it is serving the new figures; the Studio read and analytics merge are complete.",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
-      "urgent": 0,
-      "progress": {
-        "step": 2,
-        "of": 3,
-        "at": "2026-12-12T17:14Z",
-        "by": "codex",
-        "plan": [
-          "Read lifetime Studio figures",
-          "Rebuild and check tracker",
-          "Publish recorded results"
-        ],
-        "note": "Six verified analytics files committed on codex/J5562-studio in /Volumes/MiniWork/scratch/J5562. Direct push rejected by"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J5562 codex/J5562-studio",
-        "check_at": "2026-12-12T23:14:12+00:00"
-      }
+      "urgent": 0
     },
     {
       "id": "J5563",
