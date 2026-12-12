@@ -519197,10 +519197,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-12T15:46Z",
+      "eta": "2026-12-12T17:46Z",
       "created_by": "claude",
       "created_at": "2026-12-12T14:48Z",
       "result": "",
@@ -519269,6 +519269,11 @@
           "at": "2026-12-12T15:24Z",
           "by": "codex",
           "what": "remaining action: Gemini independently checks the Mini identity rollout, inventories retained clones and slots, and records GitHub proof commits."
+        },
+        {
+          "at": "2026-12-12T15:46Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Gemini independently checks the Mini identity rollout, inventories retained clones and slots, and records GitHub proof commits.",
@@ -519285,7 +519290,15 @@
       "open_claim": true,
       "for": "gemini",
       "model": "gemini-argon",
-      "mini_only": true
+      "mini_only": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-12T15:46Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J5588",
