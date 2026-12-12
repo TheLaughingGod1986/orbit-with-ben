@@ -116,7 +116,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5651 | macbook | open | – | – | assembly · MacBook: remove ~100 GB of broken temporary fetch files from the slot 1 Orbit clone (found by J5588) |  |
 | J5652 | any | open (after J5649) | – | – | chief · J5616 final independent lock or skip after v03 |  |
 | J5653 | mini | claimed | claudecode | 2026-12-12T23:11Z | review · Verify condition for J3739 |  |
-| J5654 | mini | open | – | – | review · Verify condition for J5503 |  |
+| J5654 | mini | claimed | gemini | 2026-12-12T23:12Z | review · Verify condition for J5503 |  |
 | J5655 | mini | open | – | – | review · Verify condition for J5633 |  |
 | J5656 | mini | open | – | – | for claudecode · assembly · Publish J5633 via Claude Code after privacy review (4d01ff768f) |  |
 
