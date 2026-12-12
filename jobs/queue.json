@@ -526413,23 +526413,28 @@
           "at": "2026-12-12T23:49Z",
           "by": "claudecode",
           "what": "step 0 of 3 done: agy still running at 11 min (tmux J5667-agy); no output yet"
+        },
+        {
+          "at": "2026-12-12T23:55Z",
+          "by": "claudecode",
+          "what": "step 3 of 3 done: Gemini output complete: 26/26 rows, 29 RESOLVED / 8 FLAG, 5 Chief questions; HOS PR1038"
         }
       ],
-      "remaining_action": "Gemini checking 26 rows' facts and references",
+      "remaining_action": "Chief review of facts PR 1038",
       "due": "2026-12-13T12:00:00Z",
       "kind": "facts",
       "plain": "Check the people, medical equipment and vapour in the surgery scenes",
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-12T23:49Z",
+        "at": "2026-12-12T23:55Z",
         "by": "claudecode",
         "plan": [
           "Build facts packet and run Gemini agy",
           "Check Gemini output is complete",
           "Commit FACTS_REFERENCE_DECISIONS.json PR and park for Chief"
         ],
-        "note": "agy still running at 11 min (tmux J5667-agy); no output yet"
+        "note": "Gemini output complete: 26/26 rows, 29 RESOLVED / 8 FLAG, 5 Chief questions; HOS PR1038"
       },
       "taskKeys": [
         "HOS:011"
