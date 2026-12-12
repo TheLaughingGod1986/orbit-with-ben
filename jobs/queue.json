@@ -512383,13 +512383,13 @@
       "stage": "picture",
       "after": "J5506",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-12T11:42Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-11T15:50Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J5508-reader-v04 codex/J5508-reader-v04",
+      "result": "",
       "history": [
         {
           "at": "2026-12-11T15:50Z",
@@ -512435,35 +512435,20 @@
           "at": "2026-12-12T11:52Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-12T18:00:00Z"
+        },
+        {
+          "at": "2026-12-12T11:55Z",
+          "by": "codex",
+          "what": "reopened: J5580 Chief KEEP publication ruling recorded. PR475 is MERGED on main as 37b690dbcf9dc2746bed2bca8c327796b11d119c at exact f47241db1a review head. Reproduced audit unchanged; accept completed advisory FIX review, not film approval. Publication condition fully met; close delivery and let existing J5509 after J5508 consolidate both checks, retaining J5507 and every lock/credit/rights gate."
         }
       ],
       "remaining_action": "Publish the completed advisory review through Claude Code, then obtain the Chief decision",
       "for": "codex",
       "kind": "review",
       "plain": "Checking that the revised Bletchley Park story and pictures match",
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2026-12-12T11:47Z",
-        "by": "codex",
-        "plan": [
-          "Read revised narration",
-          "Check timed picture plan and assets",
-          "Record advisory findings"
-        ],
-        "note": "Review, full timing audit and five still-image receipts complete on local branch codex/J5508-reader-v04; advisory FIX, n"
-      },
       "taskKeys": [
         "WW2:020"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "MET 12 Dec 11:5xZ (J5579): publish done. ww2 PR #475 OPEN, head f47241db1a9f5dd0b01f8a7b1586c1dfdd77cf78 = origin codex/J5508-reader-v04, privacy review clean (J5580). Advisory FIX review, not film approval. Chief to: merge PR #475, then jobs.py reopen J5508 (or done J5508 with the FIX advice) and rule on the v04 FIX findings.",
-        "check_at": "2026-12-12T18:00:00Z",
-        "last_recheck": "J5579",
-        "checked_at": "2026-12-12T11:52:13+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J5509",
