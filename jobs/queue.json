@@ -520483,9 +520483,14 @@
           "at": "2026-12-12T17:02Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T17:02Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J5602; initial retention_autopsy inspect run shows 6 views and unmeasured 7d Showings/CTR in snapshot — checking Studio/READS and 48h autopsy next."
         }
       ],
-      "remaining_action": "Run 7d RSI retention autopsy on FY9D-R2ORPo, watch 3 steepest drop windows with video+audio, write channels/ww2/05_Analytics/autopsy/FY9D-R2ORPo_7d.md",
+      "remaining_action": "Check 7d analytics data, Studio reach, and existing 48h autopsy for Higgins Boat",
       "due": "2026-12-13T05:00:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -520497,12 +520502,21 @@
       "plain": "Analyse why viewers stayed or left on \"Higgins Boat: How 23,000 Plywood Hulls Made D-Day\" (7d) and write up to 3 fixes",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-12T17:02Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check 7d data and Studio reach",
+          "Cut and watch 3 clip windows",
+          "Diagnose funnel and retention",
+          "Write 7d autopsy and learnings",
+          "Commit and post report"
+        ],
+        "note": "Claimed J5602; initial retention_autopsy inspect run shows 6 views and unmeasured 7d Showings/CTR in snapshot — checking"
+      },
+      "taskKeys": [
+        "WW2:015"
+      ]
     }
   ],
   "focus": [
