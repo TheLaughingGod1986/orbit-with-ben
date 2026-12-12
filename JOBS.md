@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537, J5664.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -109,12 +109,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5661 | any | open (after J5664) | – | – | 011 picture · chief · HOS 011: Scope generated-scene repairs from J4643 | J4643 |
 | J5662 | mini | open (after J5664) | – | – | 011 picture · chart · HOS 011: Repair graphics and credit conflicts from J4643 | J4643 |
 | J5663 | any | open (after J5664) | – | – | 011 script · chief · HOS 011: Resolve opening milestones from J4643 | J4643 |
-| J5664 | mini | claimed | codex | 2026-12-12T23:14Z | for codex · assembly · Publish J4643 via Claude Code after privacy review (a6a3cb178a) |  |
 | J5665 | mini | blocked | claudecode | – | review · J5624: reconcile three remaining audit evidence mismatches |  |
 | J5666 | any | open (after J5665) | – | – | chief · J5624: final acceptance after evidence reconciliation |  |
 
 Recently finished:
 
+- J5664 done: Publish J4643 via Claude Code after privacy review (a6a3cb178a) (Chief publication review complete: HOS PR1032 MERGED at 08161e50415ec63028e9a63598b3bb9ff20b1ffc; checked head 8b5b7f80048e, privacy clean, required CI green, role-identity merge. FIX audit published only, no picture PASS. J4643 remains blocked until J5661/J5662/J5663 corrections and independent exact-window acceptance; J4644 remains after J4643. Repair jobs now after J5664, including P5:04b vapour caveat. Existing retry 2026-12-13T04:21:01Z retained.)
 - J5660 cancelled: Packaging panel decision: Solar Orbiter Venus flyby dated Short v03 paper package (title, frame-0 caption, cover text, hook, question, alt, description, tags, parent) at PR #1917 ada0c1d3b5; no art exists, judge text only, no 168 px claim ()
 - J5659 cancelled: Packaging panel (cursor): Solar Orbiter Venus flyby dated Short v03 paper package (title, frame-0 caption, cover text, hook, question, alt, description, tags, parent) at PR #1917 ada0c1d3b5; no art exists, judge text only, no 168 px claim ()
 - J5658 cancelled: Packaging panel (gemini): Solar Orbiter Venus flyby dated Short v03 paper package (title, frame-0 caption, cover text, hook, question, alt, description, tags, parent) at PR #1917 ada0c1d3b5; no art exists, judge text only, no 168 px claim ()
@@ -124,4 +124,3 @@ Recently finished:
 - J5654 done: Verify condition for J5503 (Chief ACCEPT: reviewed original approval, J5590 cleanup, J5551 replacement warning, Gemini evidence and current live store/file metadata. J5503 reopened with evidence then closed; old source absent and old link used. Preserve newer J5551 iCloud file. Direct HTML content read returned errno 11; identity supported by recorded Gemini check and unchanged metadata. No further work or external wait, no film approvals, no spend. Explicit user Chief-review priority retained for closure after parent completion removed its inherited deadline.)
 - J5653 done: Verify condition for J3739 (done)
 - J5652 done: J5616 final independent lock or skip after v03 (SKIP Venus flyby event after final correction: opening and loop still need forbidden extra rewrite, Gemini errors and package inputs remain. Independent ruling PR1932 merged fea7791a7b, 13 privacy tests passed. Panel J5657-J5660 cancelled. J5616 records SKIP but retains PR1931/J5656 publication hold until checked; PR1917 stays open/unapproved pending administrative close. No spend or live action. Thread 7660640272.)
-- J5649 done: J5616 v03 independent facts recheck after J5633 FIX (Gemini (agy neon-high) facts recheck of v03 (PR #1917 ada0c1d3b5) committed unchanged at 715b7d7be4 on macbook/J5616: _v03_GEMINI_FACTS.md + _v03_gemini_evidence/. J5632 recheck: 3 hard errors + flags 4,6,7,8,11 RESOLVED; flag 10 N/A; flags 5,9,12 STILL OPEN. v03: 2 hard errors (description pre-sunrise altitudes Sydney 18.6-20.0 deg not ~23, New York 26.1-26.6 not ~28; s02 1.752x called 'over 2x') + 7 flags (checked-cities phrase, answer-start %, C1 APL rights, music, Sources omits Horizons Sun, credit wording, s05 URL, self-marked resolutions). No NO FEASIBLE PLAN declared. claudecode wrote v03 and only operated agy. No rewrite/KEEP/PASS/lock; GBP 0. Thread 7660537487. Next J5652.)

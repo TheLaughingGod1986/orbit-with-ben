@@ -525925,13 +525925,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-12T22:44Z",
-      "eta": "2026-12-12T23:14Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-12T22:21Z",
-      "result": "",
+      "result": "Chief publication review complete: HOS PR1032 MERGED at 08161e50415ec63028e9a63598b3bb9ff20b1ffc; checked head 8b5b7f80048e, privacy clean, required CI green, role-identity merge. FIX audit published only, no picture PASS. J4643 remains blocked until J5661/J5662/J5663 corrections and independent exact-window acceptance; J4644 remains after J4643. Repair jobs now after J5664, including P5:04b vapour caveat. Existing retry 2026-12-13T04:21:01Z retained.",
       "history": [
         {
           "at": "2026-12-12T22:21Z",
@@ -525962,6 +525962,11 @@
           "at": "2026-12-12T22:44Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T22:44Z",
+          "by": "codex",
+          "what": "done: Chief publication review complete: HOS PR1032 MERGED at 08161e50415ec63028e9a63598b3bb9ff20b1ffc; checked head 8b5b7f80048e, privacy clean, required CI green, role-identity merge. FIX audit published only, no picture PASS. J4643 remains blocked until J5661/J5662/J5663 corrections and independent exact-window acceptance; J4644 remains after J4643. Repair jobs now after J5664, including P5:04b vapour caveat. Existing retry 2026-12-13T04:21:01Z retained."
         }
       ],
       "remaining_action": "Record the completed publication review and repair handoff",
@@ -525984,7 +525989,8 @@
         "status": "blocked",
         "by": "claudecode"
       },
-      "urgent": 4
+      "urgent": 4,
+      "done_ref": "08161e50415ec63028e9a63598b3bb9ff20b1ffc"
     },
     {
       "id": "J5665",
