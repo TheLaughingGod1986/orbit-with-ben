@@ -525373,13 +525373,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-12T21:51Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-12T21:10Z",
-      "result": "parked for Chief: merge PR #1931 (head 4d01ff768f037ea103b77bb7a5b468f13967e03e, privacy review clean). No ruling, no generation, no spend, no live video change.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-12T21:10Z",
@@ -525410,10 +525410,15 @@
           "at": "2026-12-12T21:52Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge PR #1931 (head 4d01ff768f037ea103b77bb7a5b468f13967e03e, privacy review clean). No ruling, no generation, no spend, no live video change."
+        },
+        {
+          "at": "2026-12-12T21:59Z",
+          "by": "codex",
+          "what": "rerouted to codex: Elected Chief taking publication review; worker publication complete. Ruling 7660716019; original J5616 remains held until merged files checked."
         }
       ],
       "remaining_action": "Park the PR merge for the Chief",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "publish_key": "owb@4d01ff768f",
       "mini_only": true,
@@ -525429,6 +525434,13 @@
           "Park merge for Chief"
         ],
         "note": "Pushed codex/J5633-review; opened PR #1931 at 4d01ff768f"
+      },
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "blocked",
+        "by": "claudecode"
       }
     },
     {
