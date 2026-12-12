@@ -519289,9 +519289,14 @@
           "at": "2026-12-12T15:56Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Post-rollout inventory complete: 316/316 checkouts (26 clones, 290 worktrees) on exact role identity and PR #1902 studio_git_identity.py hash 4fd1495899ee4e0b; 16/16 OWB clones on all 4 PR #1902 scripts; 0 anomalies; slot2 proof commit from retained slot2 clone"
+        },
+        {
+          "at": "2026-12-12T15:57Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Per-slot GitHub API proof commits verified (author & committer exact role identity, no GitHub login): primary relay checkout 986e68ecc0d4e04a492878a623a926c620b56cd1, retained slot2 clone 462b10d1fe51a0ead2a8550fd9516c4f76aade07; third proof commit from isolated codex-j5587-queue clone"
         }
       ],
-      "remaining_action": "Verify per-slot GitHub API commit identity readback and 3 main checkout checks",
+      "remaining_action": "Record 3 main checkout checks and write jobs/reviews/J5587/ROLLOUT.md PR",
       "due": "2026-12-13T12:00:00Z",
       "kind": "review",
       "plain": "Checks every copy of the studio code on the Mac mini now saves work under the anonymous studio identity",
@@ -519307,9 +519312,9 @@
       "model": "gemini-argon",
       "mini_only": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-12T15:56Z",
+        "at": "2026-12-12T15:57Z",
         "by": "gemini",
         "plan": [
           "Refresh retained clones & run installer",
@@ -519318,7 +519323,7 @@
           "Check 3 main checkouts",
           "Write ROLLOUT.md, open PR & report"
         ],
-        "note": "Post-rollout inventory complete: 316/316 checkouts (26 clones, 290 worktrees) on exact role identity and PR #1902 studio"
+        "note": "Per-slot GitHub API proof commits verified (author & committer exact role identity, no GitHub login): primary relay chec"
       }
     },
     {
