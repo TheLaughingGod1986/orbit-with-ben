@@ -518143,13 +518143,13 @@
       "stage": "edit",
       "after": "J5574",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-12T11:26Z",
-      "eta": "2026-12-12T13:26Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T11:22Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J5577-review codex/j5577-p38-review",
       "history": [
         {
           "at": "2026-12-12T11:22Z",
@@ -518180,6 +518180,11 @@
           "at": "2026-12-12T11:31Z",
           "by": "codex",
           "what": "step 3 of 3 done: Verification and Chief decision complete in e41f698 on codex/j5577-p38-review; PR472 merged at 182a003. Auto-review rejected opening the review PR; using prescribed publication handoff. J5443 stays held until the review record lands."
+        },
+        {
+          "at": "2026-12-12T11:31Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J5577-review codex/j5577-p38-review"
         }
       ],
       "remaining_action": "Publish the completed P-38 review through Claude Code, then release internal watch delivery",
@@ -518201,7 +518206,12 @@
       },
       "taskKeys": [
         "WW2:019"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J5577-review codex/j5577-p38-review",
+        "check_at": "2026-12-12T17:31:43+00:00"
+      }
     }
   ],
   "focus": [
