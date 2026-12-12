@@ -1,5 +1,5 @@
 {
-  "next_id": 5629,
+  "next_id": 5630,
   "jobs": [
     {
       "id": "J0001",
@@ -356554,6 +356554,11 @@
           "at": "2026-12-12T13:06Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-12T19:10:00Z"
+        },
+        {
+          "at": "2026-12-12T19:11Z",
+          "by": "relay",
+          "what": "condition verification queued: J5629"
         }
       ],
       "remaining_action": "Record WW2 008's narration in Ben's voice after the 30 Nov ElevenLabs reset",
@@ -356564,10 +356569,11 @@
       "hold": {
         "type": "input",
         "condition": "MET pending Chief (J5581, 12 Dec 13:06Z): busy rule now clears 008 for any launch after 12 Dec. Lane re-read 12 Dec 13:06Z (YouTube Data API search, not vidIQ; 'the man who never was' + 'operation mincemeat', medium+long, 5-12 Dec; raw ~/_desk/J5581/lane_raw.json): no new 100k+ on-topic long since Explained Hub 102k (5 Dec, bigChannelUntil 12 Dec). English on-topic longs from 1k+ channels: Sort Of History 2.7k (7 Dec), The Eighth Compile 3.4k (8 Dec), CipherXYZ 2.1k, Info Cafe 32.1k, The unanswered archive 65.8k (all 11 Dec), plus Explained Hub (5 Dec) = 6 in 7 days, about 0.86/day (busy 2 points; was 0). With search 11,693 and competition 46 that is 6/6; audience 'unknown' (topMarkets none) does not fail; no 'gap' recorded. Chief to: add the 12 Dec laneChecks row to 05_Analytics/scorecard/scores.json (busyRealPerDay 0.86, bigChannel false), pick 008's new air slot (10 Dec has passed), then python3 scripts/jobs.py reopen J3823 --agent <chief>. VO job still checks the live ElevenLabs balance and NARRATION_v02 hash before spending.",
-        "check_at": "2026-12-12T19:10:00Z",
+        "check_at": "2026-12-12T20:11:36+00:00",
         "last_recheck": "J5581",
         "checked_at": "2026-12-12T13:06:59+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5629"
       }
     },
     {
@@ -522846,6 +522852,38 @@
       "due": "2026-12-12T23:00:00Z",
       "kind": "studio",
       "plain": "Connect the solar-wind Short to its full magnetic-field film"
+    },
+    {
+      "id": "J5629",
+      "title": "Verify condition for J3823",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3823: MET pending Chief (J5581, 12 Dec 13:06Z): busy rule now clears 008 for any launch after 12 Dec. Lane re-read 12 Dec 13:06Z (YouTube Data API search, not vidIQ; 'the man who never was' + 'operation mincemeat', medium+long, 5-12 Dec; raw ~/_desk/J5581/lane_raw.json): no new 100k+ on-topic long since Explained Hub 102k (5 Dec, bigChannelUntil 12 Dec). English on-topic longs from 1k+ channels: Sort Of History 2.7k (7 Dec), The Eighth Compile 3.4k (8 Dec), CipherXYZ 2.1k, Info Cafe 32.1k, The unanswered archive 65.8k (all 11 Dec), plus Explained Hub (5 Dec) = 6 in 7 days, about 0.86/day (busy 2 points; was 0). With search 11,693 and competition 46 that is 6/6; audience 'unknown' (topMarkets none) does not fail; no 'gap' recorded. Chief to: add the 12 Dec laneChecks row to 05_Analytics/scorecard/scores.json (busyRealPerDay 0.86, bigChannel false), pick 008's new air slot (10 Dec has passed), then python3 scripts/jobs.py reopen J3823 --agent <chief>. VO job still checks the live ElevenLabs balance and NARRATION_v02 hash before spending.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3823 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-12T19:11Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-12T19:11Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Record WW2 008's narration in Ben's voice after the 30 Nov ElevenLabs reset",
+      "kind": "review",
+      "recheck_of": "J3823",
+      "mini_only": true,
+      "due": "2026-12-02T18:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
