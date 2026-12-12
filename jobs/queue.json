@@ -515178,13 +515178,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-12T00:00Z",
-      "eta": "2026-12-12T02:00Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-11T20:54Z",
-      "result": "",
+      "result": "Chief ACCEPT v11 caption patch on independent Gemini REVIEW_J5543_v11.md and retained J5541 evidence. NAS SHA e5e3d5d12911fc04182ad15562916fb9eca2465b1b01822d34bb878828fdfc73 rechecked; only captions 42/87 change; 139 timings/sources/credits retained; 137 picture segments and audio packet-identical; decode clean; polish zero fails; quantitative gates pass. ww2 PR470 merged e2293c8 and PR471 merged fd6eb0e after green checks and authority verification. Accept J5535/J5543 patch work. Next: existing J5504.3 v11 Ben watch due 17 Dec 18:00Z, fallback 2 Jan; preserve v09/v10/v11 order. Fresh board 11 Dec 23:55Z has only withdrawn v08 tick, not inherited. UAT hash rests on builder receipt; no motion/listening claim or upload/schedule authorization.",
       "history": [
         {
           "at": "2026-12-11T20:54Z",
@@ -515240,6 +515240,11 @@
           "at": "2026-12-12T00:00Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T00:00Z",
+          "by": "codex",
+          "what": "done: Chief ACCEPT v11 caption patch on independent Gemini REVIEW_J5543_v11.md and retained J5541 evidence. NAS SHA e5e3d5d12911fc04182ad15562916fb9eca2465b1b01822d34bb878828fdfc73 rechecked; only captions 42/87 change; 139 timings/sources/credits retained; 137 picture segments and audio packet-identical; decode clean; polish zero fails; quantitative gates pass. ww2 PR470 merged e2293c8 and PR471 merged fd6eb0e after green checks and authority verification. Accept J5535/J5543 patch work. Next: existing J5504.3 v11 Ben watch due 17 Dec 18:00Z, fallback 2 Jan; preserve v09/v10/v11 order. Fresh board 11 Dec 23:55Z has only withdrawn v08 tick, not inherited. UAT hash rests on builder receipt; no motion/listening claim or upload/schedule authorization."
         }
       ],
       "remaining_action": "Chief: merge ww2 PR #470 and PR #471, record acceptance on J5535 and J5543",
@@ -515270,7 +515275,8 @@
         "model": "",
         "status": "blocked",
         "by": "gemini"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/471"
     },
     {
       "id": "J5545",
