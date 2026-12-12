@@ -522358,9 +522358,14 @@
           "at": "2026-12-12T20:09Z",
           "by": "gemini",
           "what": "step 2 of 3 done: Live read-only YTA probe at 2026-12-12T20:09:18Z confirmed 2026-12-11 is still absent channel-wide (channel rows 1-10 Dec only; 9ETHUOUH5-A rows 5-9 Dec only; ~46h before 14 Dec 18:00Z first verification)"
+        },
+        {
+          "at": "2026-12-12T20:10Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: 2026-12-12T20:09:18Z probe confirmed 2026-12-11 absent channel-wide (channel 1-10 Dec; 9ETHUOUH5-A 5-9 Dec); placing typed input hold until 2026-12-14T18:00:00Z and flagging J5636 overlap for Chief"
         }
       ],
-      "remaining_action": "Place typed input hold until 2026-12-14T18:00:00Z and post desk/thread reports flagging J5618/J5636 overlap for Chief",
+      "remaining_action": "On or after 2026-12-14T18:00:00Z, verify full 5-11 Dec Pacific YTA availability for 9ETHUOUH5-A, capture receipts + dated Studio read, score Newton and submit PR for Chief ruling",
       "kind": "review",
       "plain": "Check the completed first week of the Newton Short",
       "rerouted_from": {
@@ -522373,15 +522378,16 @@
       "open_claim": true,
       "progress": {
         "step": 2,
-        "of": 3,
-        "at": "2026-12-12T20:09Z",
+        "of": 4,
+        "at": "2026-12-12T20:10Z",
         "by": "gemini",
         "plan": [
-          "Review J4029/J5617 repair outcome and queue overlap",
-          "Run read-only YTA availability probe for 5-11 Dec",
-          "Record typed input hold for 14 Dec 18:00Z and report on desk"
+          "Verify J4029/J5617 outcome and probe 5-11 Dec YTA availability",
+          "Place typed input hold for 14 Dec 18:00Z and flag J5618/J5636 overlap",
+          "At >=14 Dec 18:00Z capture full 5-11 Dec YTA and dated Studio receipts",
+          "Score Newton against Rule 41/Learning 43 and open PR for Chief ruling"
         ],
-        "note": "Live read-only YTA probe at 2026-12-12T20:09:18Z confirmed 2026-12-11 is still absent channel-wide (channel rows 1-10 De"
+        "note": "2026-12-12T20:09:18Z probe confirmed 2026-12-11 absent channel-wide (channel 1-10 Dec; 9ETHUOUH5-A 5-9 Dec); placing typ"
       },
       "taskKeys": [
         "HOS:009"
