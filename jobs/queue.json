@@ -523674,13 +523674,13 @@
       "stage": "",
       "after": "J5632",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-12T21:05Z",
-      "eta": "2026-12-12T23:05Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T19:43Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J5633-review codex/J5633-review",
       "history": [
         {
           "at": "2026-12-12T19:43Z",
@@ -523716,6 +523716,11 @@
           "at": "2026-12-12T21:05Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T21:09Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J5633-review codex/J5633-review"
         }
       ],
       "remaining_action": "Parking for a Chief reroute: claudecode wrote the v02 under review",
@@ -523737,6 +523742,11 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J5633-review codex/J5633-review",
+        "check_at": "2026-12-13T03:09:54+00:00"
       }
     },
     {
