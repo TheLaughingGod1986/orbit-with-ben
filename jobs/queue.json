@@ -520989,17 +520989,22 @@
           "at": "2026-12-12T18:35Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Audited PACKAGE_EVIDENCE_J5601.json (86 unique rows, busy 0.71-1.00/day green) and Rule 2/scorecard.py: PK/IN/TR 20% each, US countryVolume null and US country_search no data -> audience='other', Rule 2 gate UNSUPPORTED (no vidIQ tool in session; no invented country volumes); audience verdict NO-GO for production"
+        },
+        {
+          "at": "2026-12-12T18:36Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Verified all 8 NAS hashes/dims against J5600 MANIFEST.json and visually inspected source.jpg, A/B/C 1280x720, A/B/C 168x94, and comparison_native_168.png; B clearest of the three but grainy and uncleared, C arrow misdirects onto Bombe drum; skipping 15m TNA/GCHQ trace because audience gate failed"
         }
       ],
-      "remaining_action": "Verifying NAS image hashes and visually inspecting all 1280x720 and 168x94 crops",
+      "remaining_action": "Drafting independent review findings on a clean ww2 worktree and opening PR",
       "for": "gemini",
       "kind": "review",
       "plain": "Checks whether Bletchley Park qualifies and independently reviews its thumbnails",
       "mini_only": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-12T18:35Z",
+        "at": "2026-12-12T18:36Z",
         "by": "gemini",
         "plan": [
           "Read J5601/J5600 evidence and rules",
@@ -521008,7 +521013,7 @@
           "Run bounded accession trace if eligible",
           "Open ww2 findings PR and queue Chief"
         ],
-        "note": "Audited PACKAGE_EVIDENCE_J5601.json (86 unique rows, busy 0.71-1.00/day green) and Rule 2/scorecard.py: PK/IN/TR 20% eac"
+        "note": "Verified all 8 NAS hashes/dims against J5600 MANIFEST.json and visually inspected source.jpg, A/B/C 1280x720, A/B/C 168x"
       },
       "taskKeys": [
         "WW2:020"
