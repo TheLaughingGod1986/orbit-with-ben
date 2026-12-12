@@ -516974,9 +516974,14 @@
           "at": "2026-12-12T09:02Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-12T09:03Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Rules checked; J3739 history & HOS PR #1029 inspected; audio_input capability demonstrated via read_file on hos137_s01_v01.mp3."
         }
       ],
-      "remaining_action": "Check rules, J3739 history, PR #1029 evidence, and test actual audio_input capability",
+      "remaining_action": "Listen to all 7 HOS:137 v01 takes and flagged sentences against locked v02 scripts",
       "kind": "review",
       "recheck_of": "J3739",
       "mini_only": true,
@@ -516986,16 +516991,17 @@
       "due": "2026-12-07T18:00:00+00:00",
       "due_kind": "condition-verification",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-12T09:02Z",
+        "at": "2026-12-12T09:03Z",
         "by": "gemini",
         "plan": [
           "Check rules, J3739 history & audio capability",
           "Locate & audit HOS:137 VO takes & vo_check flags",
           "Update J3739 wait/reopen state & commit any evidence",
           "Post report and finish J5566"
-        ]
+        ],
+        "note": "Rules checked; J3739 history & HOS PR #1029 inspected; audio_input capability demonstrated via read_file on hos137_s01_v"
       },
       "taskKeys": [
         "HOS:137"
