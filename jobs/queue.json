@@ -521954,9 +521954,14 @@
           "at": "2026-12-12T18:43Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-12T18:46Z",
+          "by": "macbook-2",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "Draft this week's dated-event Short script and slot for the Chief",
+      "remaining_action": "Checking UPLOADS.json, film_briefs.json, queue, and recent dated Shorts for overlaps",
       "kind": "script",
       "backlog": "owb-dated-short",
       "rerouted_from": {
@@ -521968,12 +521973,17 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-12T18:43Z",
+        "step": 1,
+        "of": 5,
+        "at": "2026-12-12T18:46Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check schedule and overlaps",
+          "Verify dated space event",
+          "Draft script and packaging",
+          "Push branch and open PR",
+          "Park job and post report"
+        ]
       }
     },
     {
