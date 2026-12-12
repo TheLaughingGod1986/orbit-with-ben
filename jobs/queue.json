@@ -487995,13 +487995,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 25,
-      "status": "blocked",
+      "status": "open",
       "by": "",
       "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-09T00:25Z",
-      "result": "Waiting for: 2026-12-12",
+      "result": "",
       "history": [
         {
           "at": "2026-12-09T00:25Z",
@@ -488012,17 +488012,16 @@
           "at": "2026-12-09T00:59Z",
           "by": "claude",
           "what": "record search terms too"
+        },
+        {
+          "at": "2026-12-12T17:12Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-12T17:10:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "FOH 015 Higgins Boat (FY9D-R2ORPo): 7-day read with impressions by source (5-11 Dec Pacific)",
       "due": "2026-12-13T12:00:00Z",
-      "kind": "studio",
-      "hold": {
-        "type": "date",
-        "condition": "the read window has closed and Studio has reported it (2026-12-12T17:10:00Z)",
-        "check_at": "2026-12-12T17:10:00Z",
-        "release": "auto"
-      }
+      "kind": "studio"
     },
     {
       "id": "J5226",
