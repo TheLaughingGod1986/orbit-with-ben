@@ -522124,9 +522124,14 @@
           "at": "2026-12-12T19:44Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J5616-review codex/J5616-review"
+        },
+        {
+          "at": "2026-12-12T19:44Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-15T18:00:00Z"
         }
       ],
-      "remaining_action": "PR #1917 opened on macbook/J5616; parking J5616 for Chief and posting studio thread report",
+      "remaining_action": "Publish the recorded ruling, correct the Venus Short, check facts, then decide whether to build or skip it",
       "kind": "script",
       "backlog": "owb-dated-short",
       "rerouted_from": {
@@ -522146,9 +522151,9 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J5616-review codex/J5616-review",
-        "check_at": "2026-12-13T01:44:29+00:00"
+        "type": "dependency",
+        "condition": "Chief FIX ruling 7658550861: completed review commit f41f2be8fe awaits privacy-reviewed Claude Code publication. Correction J5631 -> Gemini facts J5632 -> final lock-or-skip review J5633 must resolve original and PR 1917. No script lock, production or upload approval. Review runway decision due 15 Dec 18:00 UTC.",
+        "check_at": "2026-12-15T18:00:00Z"
       }
     },
     {
