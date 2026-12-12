@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537, J5654.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -113,12 +113,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5650 | mini | blocked | – | – | for claudecode · assembly · History of Science: rewrite the three saves that carry Ben's address (Ben's OK 12 Dec), window Sun 13 Dec 08:00-10:00 London | OWB #1775 |
 | J5651 | macbook | blocked | macbook | – | assembly · MacBook: remove ~100 GB of broken temporary fetch files from the slot 1 Orbit clone (found by J5588) |  |
 | J5652 | any | open (after J5649) | – | – | chief · J5616 final independent lock or skip after v03 |  |
-| J5654 | mini | claimed | codex | 2026-12-12T23:29Z | review · Verify condition for J5503 |  |
 | J5656 | mini | open | – | – | for claudecode · assembly · Publish J5633 via Claude Code after privacy review (4d01ff768f) |  |
 
 Recently finished:
 
 - J5655 done: Verify condition for J5633 (CONDITION NOT MET at 2026-12-12T21:16Z: branch codex/J5633-review commit 4d01ff768f037ea103b77bb7a5b468f13967e03e is not on origin, not on main, and has no PR; Mini-only Claude Code publication job J5656 is still open. Prior ruling PR #1923 (J5634) remains unmerged; J5648->J5649->J5652 open; J5616 and PR #1917 stay held. Kept J5633 blocked (--type input --recheck J5655 --check-at 2026-12-13T03:15:00Z). Evidence PR #1928 (macbook/J5655, head 6eec74ddde). Zero spend, no live changes.)
+- J5654 done: Verify condition for J5503 (Chief ACCEPT: reviewed original approval, J5590 cleanup, J5551 replacement warning, Gemini evidence and current live store/file metadata. J5503 reopened with evidence then closed; old source absent and old link used. Preserve newer J5551 iCloud file. Direct HTML content read returned errno 11; identity supported by recorded Gemini check and unchanged metadata. No further work or external wait, no film approvals, no spend. Explicit user Chief-review priority retained for closure after parent completion removed its inherited deadline.)
 - J5653 done: Verify condition for J3739 (done)
 - J5645 done: Packaging panel (gemini): OWB weekly thumbnail audit 12 Dec 2026: three new Test & Compare B thumbnails (Jupiter -jmMROGoZCM, Andromeda ojk-dfOpAmw, black hole 3xrxdmaOwJI) versus their live A (done)
 - J5642 done: HOS 008: T051 read-only result check (done)
@@ -127,4 +127,3 @@ Recently finished:
 - J5637 done: Verify condition for J2704 (done)
 - J5635 done: Sweep tool: REST fallback for PR metadata, so the Chief's cloud sweep can push again (cloud sessions can't run gh pr view) (Implemented REST PR metadata fallback with paginated head checks and statuses; 88 tests pass. PR #1921 https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1921 at 6f9ab64d1f, open for Chief merge. Checkout returned to main. No live sweep or merge performed; no spend.)
 - J5634 done: Publish J5616 via Claude Code after privacy review (f41f2be8fe) (Delegated Chief (gemini from claude, J4146) ACCEPT records-only merge: PR #1923 (codex/J5616-review, head f41f2be8fe093732bbd0b8a76cab3c383326dbc8, 1 file jobs/reviews/J5616/REVIEW.md +28) merged locally under studio role identity via safe_merge.py as c821c4b61306dde42632e85b3da68169c6015b77, confirmed GitHub MERGED at 2026-12-12T21:23:18Z. Whole diff privacy-clean: 13 privacy tests passed on PR head and main, 63 shared core files OK, 4 audit tests OK, 0 personal/unapproved identities; absent hosted checks explicitly excepted as jobs/** is excluded from PR workflows per J2531. Existing holds preserved: J5616 remains held on J5648 -> J5649 -> J5652 (15 Dec 18:00 UTC or skip); PR #1917 stays open/unapproved; J5633 remains held pending J5656 publication of 4d01ff768f (recheck 2026-12-13T03:15:00Z). No script lock, VO, generation, spend or live change.)
-- J5632 done: J5616 Gemini check: revised Venus flyby claims and source receipts (Gemini (agy neon-high) facts check committed unchanged on PR #1917 branch macbook/J5616 at b6b3c5cbc0: _v02_GEMINI_FACTS.md + _v02_gemini_evidence/ (raw Horizons/ESA/NASA/SVS receipts, QUERIES_GEMINI.txt). F1 22:57:48-49 UTC geometric min, RG 6996.80 km, alt 944.96 km, ISS 2.05-2.55x, 16.85->23.54 deg all OK. 3 hard errors (v02 Venus Facts quote claim wrong; SVS 5577 is AIA 171 not 304; cited html/jpg receipts not committed - they exist in ~/_desk/J5631) + 12 flags total (London-to-Sydney scope, edge-on paraphrase, Parker C1 honesty/credit, dusk s03, sources/alt/tags). No rewrite, KEEP, PASS or lock; GBP 0. Ready for J5633.)
