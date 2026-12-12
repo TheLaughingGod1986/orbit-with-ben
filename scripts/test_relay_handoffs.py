@@ -3,6 +3,7 @@ import datetime as dt
 import difflib
 import json
 import pathlib
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -471,16 +472,17 @@ class Delegate(unittest.TestCase):
     def merge(self, first, agent="claudecode", after=None, close=0):
         after = after or pr(state="MERGED", mergeCommit={"oid": "d" * 40})
         with mock.patch.object(cr, "read_pr", return_value=(first, FILES, DIFF, LANDED if first["state"] == "MERGED" else BLOBS)), \
-                mock.patch.object(cr, "_pr_meta", return_value=after), mock.patch.object(cr, "_out", return_value="") as out, \
-                mock.patch.object(cr, "jobs_py") as run:
+                mock.patch.object(cr, "_pr_meta", return_value=after), \
+                mock.patch.object(cr, "local_merge", return_value=("d" * 40, "")) as out, \
+                mock.patch.object(cr.time, "sleep"), mock.patch.object(cr, "jobs_py") as run:
             run.return_value.returncode = close
             return cr.records_merge(agent, "J0002", AT), out, run
 
     def test_merge_pins_the_checked_head_and_closes_with_the_sha(self):
         code, out, run = self.merge(pr())
         self.assertEqual(code, 0)
-        self.assertIn(SHA, out.call_args.args[0])
-        self.assertIn("--match-head-commit", out.call_args.args[0])
+        # J5567/J5569: a local role-identity merge pinned to the checked head, then GitHub's readback, then close
+        self.assertEqual(out.call_args.args[1:3], (12, SHA))
         self.assertIn("d" * 40, run.call_args.args[-1])
 
     def test_merge_refuses_without_touching_anything(self):
@@ -503,6 +505,126 @@ class Delegate(unittest.TestCase):
     def test_already_merged_pr_only_closes(self):
         code, out, _ = self.merge(pr(state="MERGED", mergeCommit={"oid": "d" * 40}))
         self.assertEqual((code, out.called), (0, False))
+
+    # J5569 Chief FIX (152b73f28d): the pushed merge survives a restart; a later run closes only on that same merge.
+    def _run(self, first, after, merge=None, close_job=None):
+        """One records-merge run against the real records gate. jobs.py records-merged runs the real records_proof."""
+        calls = []
+
+        def close(*a, **k):
+            calls.append(a)
+            res = mock.Mock(returncode=0, stdout="", stderr="")
+            try:
+                jobs.do_records_merged(close_job, a[3], a[-1], AT)
+            except ValueError as e:
+                res.returncode, res.stderr = 1, str(e)
+            return res
+        blobs = LANDED if first["state"] == "MERGED" else BLOBS
+        with mock.patch.object(cr, "read_pr", return_value=(first, FILES, DIFF, blobs)), \
+                mock.patch.object(cr, "_pr_meta", return_value=after), \
+                mock.patch.object(cr, "local_merge", side_effect=merge or AssertionError("no second merge")) as lm, \
+                mock.patch.object(cr, "merged_on_main", return_value=True), \
+                mock.patch.object(cr.time, "sleep"), mock.patch.object(cr, "jobs_py", side_effect=close):
+            return cr.records_merge("claudecode", "J0002", AT), lm, calls
+
+    def _push(self, sha):
+        def merge(slug, n, head, branch="", before_push=None, not_pushed=None, **_):
+            self.assertEqual(before_push("e" * 40, sha), "")              # saved before the push
+            self.assertEqual(cr.merge_attempts()[cr.attempt_key("J0002", slug, n)]["sha"], sha)
+            return sha, ""
+        return merge
+
+    def test_pending_merge_survives_restart_and_mismatch_never_closes(self):
+        B, C = "b" * 40, "c" * 40
+        job = parked()
+        # run 1: pushes B, GitHub cannot confirm it yet -> held with a dated retry, nothing closed
+        code, lm, calls = self._run(pr(), pr(), merge=self._push(B), close_job=job)
+        self.assertEqual((code, calls, lm.call_count), (1, [], 1))
+        row = cr.merge_attempts()[cr.attempt_key("J0002", SLUG, 12)]
+        self.assertEqual((row["head"], row["base"], row["sha"]), (SHA, "e" * 40, B))
+        self.assertIn("not yet report", row["condition"])
+        self.assertEqual(row["retry_at"], cr.iso(AT + dt.timedelta(minutes=cr.RECORDS_RETRY_MIN)))
+        self.refresh(pr(state="MERGED", mergeCommit={"oid": B}))
+        self.assertFalse(cr.records_dispatch(AT, self.job))                 # not woken before the retry time
+        # run 2 (restart): GitHub now says MERGED at a different SHA C -> no closure, no second merge
+        merged_c = pr(state="MERGED", mergeCommit={"oid": C})
+        code, lm, calls = self._run(merged_c, merged_c, close_job=job)
+        self.assertEqual((code, calls, lm.called, job["status"]), (1, [], False, "blocked"))
+        self.assertIn("does not match", cr.merge_attempts()[cr.attempt_key("J0002", SLUG, 12)]["condition"])
+        # a direct records-merged naming C is refused by the real proof too
+        with mock.patch.object(cr, "read_pr", return_value=(merged_c, FILES, DIFF, LANDED)), \
+                mock.patch.object(cr, "merged_on_main", return_value=True), self.assertRaises(ValueError):
+            jobs.do_records_merged(job, "claudecode", "records-only merge: " + SLUG + "#12 " + C, AT)
+        # moved head or base: still held
+        for bad in (pr(state="MERGED", mergeCommit={"oid": B}, headRefOid="f" * 40),
+                    pr(state="MERGED", mergeCommit={"oid": B}, baseRefName="dev")):
+            code, _, calls = self._run(pr(state="MERGED", mergeCommit={"oid": B}), bad, close_job=job)
+            self.assertEqual((code, calls), (1, []))
+        # API unavailable: held
+        code, _, calls = self._run(pr(state="MERGED", mergeCommit={"oid": B}), None, close_job=job)
+        self.assertEqual((code, calls), (1, []))
+        self.assertIn("could not be read", cr.merge_attempts()[cr.attempt_key("J0002", SLUG, 12)]["condition"])
+        # run 3: GitHub confirms exactly B -> closes through the real proof, attempt cleared
+        merged_b = pr(state="MERGED", mergeCommit={"oid": B})
+        code, lm, calls = self._run(merged_b, merged_b, close_job=job)
+        self.assertEqual((code, len(calls), lm.called), (0, 1, False))
+        self.assertIn(B, calls[0][-1])
+        self.assertEqual(job["status"], "done")
+        self.assertEqual(cr.merge_attempts(), {})
+
+    def test_independent_merge_without_attempt_still_closes(self):
+        job = parked()
+        merged = pr(state="MERGED", mergeCommit={"oid": "d" * 40})
+        code, lm, calls = self._run(merged, merged, close_job=job)
+        self.assertEqual((code, lm.called, job["status"]), (0, False, "done"))
+
+    def test_lost_ack_and_concurrent_main_advance_retains_attempt_through_real_proof(self):
+        from test_git_identity import Fixture, git, commit_as
+        fx = Fixture()
+        fx.setUp()
+        self.addCleanup(fx.doCleanups)
+        git(fx.work, "checkout", "-qb", "feat")
+        head = commit_as(fx.work, "feature")
+        git(fx.work, "push", "-q", "origin", f"{head}:refs/pull/12/head")
+        git(fx.work, "checkout", "-q", "main")
+        real_merge = cr.local_merge
+        real_run = subprocess.run
+        observed = {}
+
+        def runner(args, **kwargs):
+            result = real_run(args, **kwargs)
+            if args[3:6] == ["push", "-q", "origin"] and result.returncode == 0:
+                sha = args[6].split(":")[0]
+                observed["sha"] = sha
+                tree = git(fx.remote, "rev-parse", sha + "^{tree}")
+                nxt = git(fx.work, "commit-tree", tree, "-p", sha, "-m", "concurrent advance")
+                git(fx.work, "push", "-q", "origin", f"{nxt}:refs/heads/main")
+                return subprocess.CompletedProcess(args, 1, "", "lost acknowledgement")
+            return result
+
+        def merge(slug, n, reviewed_head, branch="", **kwargs):
+            return real_merge(slug, n, head, checkout=fx.work, run=runner, **kwargs)
+
+        job = parked()
+        code, _, calls = self._run(pr(), pr(), merge=merge, close_job=job)
+        self.assertEqual((code, calls), (1, []))
+        B = observed["sha"]
+        row = cr.merge_attempts()[cr.attempt_key("J0002", SLUG, 12)]
+        self.assertEqual(row["sha"], B)
+        self.assertIn("retry_at", row)
+        self.assertEqual(real_run(["git", "-C", str(fx.remote), "merge-base", "--is-ancestor", B, "main"]).returncode, 0)
+        C = git(fx.remote, "rev-parse", "main")
+        self.assertNotEqual(B, C)
+        merged_c = pr(state="MERGED", mergeCommit={"oid": C})
+        code, _, calls = self._run(merged_c, merged_c, close_job=job)
+        self.assertEqual((code, calls, job["status"]), (1, [], "blocked"))
+        with mock.patch.object(cr, "read_pr", return_value=(merged_c, FILES, DIFF, LANDED)), \
+                mock.patch.object(cr, "merged_on_main", return_value=True), self.assertRaises(ValueError):
+            jobs.do_records_merged(job, "claudecode", "records-only merge: " + SLUG + "#12 " + C, AT)
+        merged_b = pr(state="MERGED", mergeCommit={"oid": B})
+        code, _, calls = self._run(merged_b, merged_b, close_job=job)
+        self.assertEqual((code, len(calls), job["status"]), (0, 1, "done"))
+        self.assertEqual(cr.merge_attempts(), {})
 
     OK = "records-only merge: " + SLUG + "#12 " + "d" * 40
 
