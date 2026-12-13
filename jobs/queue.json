@@ -539286,17 +539286,22 @@
           "at": "2026-12-13T23:11Z",
           "by": "codex",
           "what": "step 1 of 4 done: Mini CLI 0.177.4 lists gpt-6.3-astra; both smoke tests pass (3.81 s vs 4.33 s). Local-audio app-server input exists; no video input type. MacBook checks remain with J5832."
+        },
+        {
+          "at": "2026-12-13T23:13Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: Both smoke tests pass. Blind audio via localAudio: trial 1 exact; trial 2 crossed became cross, so strict proof FAIL despite exact timestamps. No video UserInput type. Benchmark running in tmux J5801-benchmark, log and done under the desk logs."
         }
       ],
-      "remaining_action": "Running blind audio trials and the isolated code comparison",
+      "remaining_action": "Comparing the new model’s endpoint fix with the merged implementation",
       "due": "2026-12-14T18:00:00Z",
       "for": "codex",
       "kind": "assembly",
       "plain": "Tries out the new GPT 6.3 model, including a blind test of whether it can really hear audio and watch video",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-13T23:11Z",
+        "at": "2026-12-13T23:13Z",
         "by": "codex",
         "plan": [
           "Inspect installed models and input support",
@@ -539304,7 +539309,7 @@
           "Compare the finished code task",
           "Record evidence and routing proposal"
         ],
-        "note": "Mini CLI 0.177.4 lists gpt-6.3-astra; both smoke tests pass (3.81 s vs 4.33 s). Local-audio app-server input exists; no "
+        "note": "Both smoke tests pass. Blind audio via localAudio: trial 1 exact; trial 2 crossed became cross, so strict proof FAIL des"
       }
     },
     {
