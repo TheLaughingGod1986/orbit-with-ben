@@ -533990,9 +533990,14 @@
           "at": "2026-12-13T09:23Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T09:23Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: HOS 011 Simpson white-cravat correction",
+      "remaining_action": "Checking J5744 release gates",
       "kind": "review",
       "recheck_of": "J5744",
       "due": "2026-12-13T09:54:58+00:00",
@@ -534010,9 +534015,15 @@
         "of": 3,
         "at": "2026-12-13T09:23Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check J5748 acceptance",
+          "Check HOS PR 1061 merged",
+          "Record recheck on J5744"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5751",
