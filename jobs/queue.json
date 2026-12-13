@@ -537671,9 +537671,14 @@
           "at": "2026-12-13T13:19Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: HOS 13 Dec thumb audit in OWB PR #1974 (f433d090dd). 0 longs at 1,000+ impr (max 99), Dalton Short only qualifier and above median; T051 draw (J5642, PR #1926 awaiting merge), T052 to 17 Dec. J4992 no-new-B hold kept: 0 Bs, 0 Studio writes. Chief to rule on 3 unbuilt proposals (007 Explorer B, 008 successor B, one title-only test on 001-003) and check Shorts Q06JznmpgyE/G0IcPkqhDCg leaving the inventory."
+        },
+        {
+          "at": "2026-12-13T13:27Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-14T14:00:00Z"
         }
       ],
-      "remaining_action": "Chief: review PR #1974 and rule on the 3 unbuilt B proposals",
+      "remaining_action": "Await audit corrections in J5792, then review the revised evidence",
       "kind": "thumb",
       "backlog": "hos-weekly-thumb-audit",
       "progress": {
@@ -537701,7 +537706,12 @@
         "HOS:007",
         "HOS:008",
         "HOS:009"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief FIX 13 Dec: J5792 must deliver corrected hash/inventory comparison, all Shorts evidence, competitor coding and documented metric coverage; independent Chief accepts revised PR 1974. J4992 no-new-test/redesign hold retained; no proposal approved. Ruling commit 491f51b283.",
+        "check_at": "2026-12-14T14:00:00Z"
+      }
     },
     {
       "id": "J5791",
