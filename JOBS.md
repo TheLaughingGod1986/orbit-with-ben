@@ -115,6 +115,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5730 | mini | open | – | – | 011 picture · for claudecode · image · HOS 011: Three sibling starts from accepted Wells and Morton anchors | J5717 |
 | J5731 | mini | open | – | – | review · Verify condition for J5225 |  |
 | J5732 | mini | open | – | – | review · Verify condition for J5717 |  |
+| J5733 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
 
 Recently finished:
 
