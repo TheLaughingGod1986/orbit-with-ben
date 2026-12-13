@@ -541486,9 +541486,14 @@
           "at": "2026-12-13T22:49Z",
           "by": "gemini",
           "what": "step 2 of 3 done: Verified J5825 condition unmet: J5829 still claimed waiting on tests check for PR #1068 head 319f9469; Chief review still pending"
+        },
+        {
+          "at": "2026-12-13T22:50Z",
+          "by": "gemini",
+          "what": "step 3 of 3 done: Recorded input hold on J5825 with --recheck J5830 and check-at 2026-12-14T02:45:00Z"
         }
       ],
-      "remaining_action": "Record updated wait hold on J5825 with --recheck J5830 and finish J5830",
+      "remaining_action": "Complete verification job J5830",
       "kind": "review",
       "recheck_of": "J5825",
       "due": "2026-12-13T23:41:30+00:00",
@@ -541502,16 +541507,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-13T22:49Z",
+        "at": "2026-12-13T22:50Z",
         "by": "gemini",
         "plan": [
           "Inspect J5825, J5829, and HOS PR 1068 state",
           "Evaluate waiting condition and gates",
           "Update J5825 hold/reopen and finish J5830"
         ],
-        "note": "Verified J5825 condition unmet: J5829 still claimed waiting on tests check for PR #1068 head 319f9469; Chief review stil"
+        "note": "Recorded input hold on J5825 with --recheck J5830 and check-at 2026-12-14T02:45:00Z"
       }
     }
   ],
