@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5717 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011: Make seven reference-bound character anchor starts | J5713 |
 | J5718 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011: Correct eight rejected start stills | J5713 |
 | J5720 | mini | open (after J5717) | – | – | 011 picture · for codex · chief · HOS 011: Review seven character anchors before sibling starts | J5713 |
-| J5726 | mini | blocked | gemini | – | studio · Field Order History analytics read FY9D-R2ORPo 7d |  |
+| J5726 | mini | open | – | – | studio · Field Order History analytics read FY9D-R2ORPo 7d |  |
 | J5727 | mini | open | – | – | review · Field Order History rules review FY9D-R2ORPo 7d |  |
 | J5728 | mini | blocked | gemini | – | studio · Field Order History channel totals read 2026-12-13 |  |
 | J5729 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011: Recover Long and correct Squire and Simpson anchors | J5717 |

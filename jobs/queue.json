@@ -532004,13 +532004,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-13T06:42Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T06:40Z",
-      "result": "parked for Chief: review and merge PR #1953 (FOH 7d Studio read FY9D-R2ORPo 5-11 Dec 2026 Pacific: 117 impr, 0% CTR; search 81/0%, suggested 35/0%, browse 1/0%; searchTerms amphibious boat 1, trap lore ross 1; returning 0 provisional, new null; no Test & Compare; Vitest 352/352 passed; Rules check green). Feeds J5727 rules review.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-13T06:40Z",
@@ -532051,26 +532051,17 @@
           "at": "2026-12-13T06:56Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: review and merge PR #1953 (FOH 7d Studio read FY9D-R2ORPo 5-11 Dec 2026 Pacific: 117 impr, 0% CTR; search 81/0%, suggested 35/0%, browse 1/0%; searchTerms amphibious boat 1, trap lore ross 1; returning 0 provisional, new null; no Test & Compare; Vitest 352/352 passed; Rules check green). Feeds J5727 rules review."
+        },
+        {
+          "at": "2026-12-13T08:06Z",
+          "by": "codex",
+          "what": "reopened: Chief ruling recorded in merged PR #1953 REVIEW.md, merge ca7be6832d. Reopen only to claim and close this completed reviewed deliverable; J5739 typed 15 Dec 07:00Z input follow-up is recorded."
         }
       ],
       "remaining_action": "Verify PR #1953 checks, post report on studio thread, and park J5726 for Chief review and merge",
       "due": "2026-12-12T17:00:06Z",
       "kind": "studio",
       "plain": "Read how Higgins Boat: How 23,000 Plywood Hulls Made D-Day performed in its first seven days",
-      "progress": {
-        "step": 4,
-        "of": 5,
-        "at": "2026-12-13T06:56Z",
-        "by": "gemini",
-        "plan": [
-          "Check daily API snapshot and Studio CDP",
-          "Collect dated 7d Studio read and screenshots",
-          "Import dated read and run tests",
-          "Commit and open PR from clean worktree",
-          "Report findings and finish"
-        ],
-        "note": "Opened PR #1953 from clean worktree with dated 7d Studio read, rebuilt READS.md/board.json, EVIDENCE.md and 4 cropped sc"
-      },
       "taskKeys": [
         "WW2:015"
       ]
