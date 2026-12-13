@@ -541781,20 +541781,29 @@
           "at": "2026-12-13T23:19Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T23:24Z",
+          "by": "macbook",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Chief to review PR #1929/#1941, authorize Slot 1 tmp_pack cleanup scope, and route J5651 off Codex --approve-for-me before re-running cleanup",
+      "remaining_action": "Inspect J5651 queue state, PR #1929/#1941/#1980, studio thread, and runner",
       "kind": "review",
       "recheck_of": "J5651",
       "due": "2026-12-14T00:08:09+00:00",
       "due_kind": "condition-verification",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-13T23:19Z",
+        "of": 4,
+        "at": "2026-12-13T23:24Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect queue, PRs, thread and runner",
+          "Read-only local disk and pack check",
+          "Write review PR and update J5651",
+          "Complete J5833 and post thread report"
+        ]
       }
     }
   ],
