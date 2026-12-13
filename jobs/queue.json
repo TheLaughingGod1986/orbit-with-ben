@@ -535859,13 +535859,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-13T11:46Z",
-      "eta": "2026-12-13T13:46Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-13T11:02Z",
-      "result": "",
+      "result": "NOT MET at 2026-12-13T11:50Z. Updated J5729 input hold via jobs.py wait --type input --recheck J5770 --check-at 2026-12-13T18:00:00Z. J5742 ruling is published on HOS main (PR #1061 merged 08:54Z as 077571d603), but all remaining gates are unmet: (1) J5748 independent Chief acceptance of J5754 repaired pre-Create persistence driver (draft HOS PR #1060 head e5afdfee, still_driver.py df213a8e, 0 reviews; J5748 blocked to 15:30Z); (2) independent review of J5743 Squire v03 guides on NAS/PR #1060 plus bounded Squire correction + acceptance; (3) J5744 Simpson white-cravat v03 (blocked on J5748 to 13:00Z; no v03 still on NAS) + independent acceptance. PR #1056 remains OPEN draft; desk #694 through #7671553267 and thread #1775 through #7671574247 verified. £0 / 0 credits; all downstream holds preserved.",
       "history": [
         {
           "at": "2026-12-13T11:02Z",
@@ -535906,6 +535906,11 @@
           "at": "2026-12-13T11:50Z",
           "by": "gemini",
           "what": "step 4 of 4 done: Updated J5729 input wait (--recheck J5770, next check 2026-12-13T18:00:00Z); closing J5770 and posting thread report"
+        },
+        {
+          "at": "2026-12-13T11:50Z",
+          "by": "gemini",
+          "what": "done: NOT MET at 2026-12-13T11:50Z. Updated J5729 input hold via jobs.py wait --type input --recheck J5770 --check-at 2026-12-13T18:00:00Z. J5742 ruling is published on HOS main (PR #1061 merged 08:54Z as 077571d603), but all remaining gates are unmet: (1) J5748 independent Chief acceptance of J5754 repaired pre-Create persistence driver (draft HOS PR #1060 head e5afdfee, still_driver.py df213a8e, 0 reviews; J5748 blocked to 15:30Z); (2) independent review of J5743 Squire v03 guides on NAS/PR #1060 plus bounded Squire correction + acceptance; (3) J5744 Simpson white-cravat v03 (blocked on J5748 to 13:00Z; no v03 still on NAS) + independent acceptance. PR #1056 remains OPEN draft; desk #694 through #7671553267 and thread #1775 through #7671574247 verified. £0 / 0 credits; all downstream holds preserved."
         }
       ],
       "remaining_action": "none",
