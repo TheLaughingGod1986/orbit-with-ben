@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537, J5788.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -109,7 +109,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5782 | mini | blocked | claudecode | – | assembly · J5771 corrections: fail closed on archive scan errors and complete test parity | J5771 |
 | J5783 | mini | open | – | – | 023 sources · for codex · facts · `gpt-6-astra` · WW2 023 Seabees: independent v04 changed-line clearance |  |
 | J5784 | mini | open (after J5783) | – | – | 023 script · script · WW2 023 Seabees: align picture cues and consolidate cleared draft |  |
-| J5788 | any | claimed | codex | 2026-12-14T00:17Z | chief · Chief review: J5787 HOS Content Ops Production repair plan (PR #1066) | https://github.com/TheLaughingGod1986/history-of-science/pull/1066 |
 | J5792 | mini | blocked | codex | – | thumb · J5790 FIX: complete HOS thumbnail audit evidence and correct comparisons |  |
 | J5801 | mini | blocked | codex | – | for codex · assembly · GPT 6.3 in Codex: read its exact id, smoke-test it, compare on one code task, propose where it goes |  |
 | J5818 | mini | open | – | – | 020 thumbs · for codex · thumb · J5647: rebuild Jupiter and Andromeda challengers |  |
