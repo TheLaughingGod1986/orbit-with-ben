@@ -535892,9 +535892,14 @@
           "at": "2026-12-13T11:23Z",
           "by": "gemini",
           "what": "step 2 of 3 done: Verified HOS PR #1029/#1030 both OPEN/MERGEABLE/CLEAN (CI green after J5650 rewrite, 0 reviews/comments), HOS desk #694 & OWB #1775 have no Chief ruling since J5566/J5699, and no Chief job is queued for HOS 137. Condition UNMET."
+        },
+        {
+          "at": "2026-12-13T11:23Z",
+          "by": "gemini",
+          "what": "step 3 of 3 done: Recorded unmet wait on J3739 (--type input --recheck J5772, next check 2026-12-13T17:30:00Z) and closing J5772."
         }
       ],
-      "remaining_action": "Record J3739 wait with --recheck J5772, finish J5772, and post report",
+      "remaining_action": "Post J5772 verification report to studio thread",
       "kind": "review",
       "recheck_of": "J3739",
       "mini_only": true,
@@ -535909,7 +535914,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
         "at": "2026-12-13T11:23Z",
         "by": "gemini",
@@ -535918,7 +535923,7 @@
           "Check Chief rulings, HOS desk, and queue for HOS 137",
           "Reopen J3739 or re-wait with updated condition and finish J5772"
         ],
-        "note": "Verified HOS PR #1029/#1030 both OPEN/MERGEABLE/CLEAN (CI green after J5650 rewrite, 0 reviews/comments), HOS desk #694 "
+        "note": "Recorded unmet wait on J3739 (--type input --recheck J5772, next check 2026-12-13T17:30:00Z) and closing J5772."
       },
       "taskKeys": [
         "HOS:137"
