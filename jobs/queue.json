@@ -531794,20 +531794,33 @@
           "at": "2026-12-13T06:42Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T06:43Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Read how Higgins Boat: How 23,000 Plywood Hulls Made D-Day performed in its first seven days",
+      "remaining_action": "Check daily API snapshot completion and verify Studio CDP browser for UCu94mInMFosxu3W0H6jlI6Q",
       "due": "2026-12-12T17:00:06Z",
       "kind": "studio",
       "plain": "Read how Higgins Boat: How 23,000 Plywood Hulls Made D-Day performed in its first seven days",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-13T06:42Z",
+        "of": 5,
+        "at": "2026-12-13T06:43Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check daily API snapshot and Studio CDP",
+          "Collect dated 7d Studio read and screenshots",
+          "Import dated read and run tests",
+          "Commit and open PR from clean worktree",
+          "Report findings and finish"
+        ]
+      },
+      "taskKeys": [
+        "WW2:015"
+      ]
     },
     {
       "id": "J5727",
