@@ -531891,9 +531891,14 @@
           "at": "2026-12-13T07:39Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-13T07:41Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Probed read_file on J5724_P2_10a_t01.mp4 (1-fps integer-second static frames only, not continuous 24-fps moving_video_input); recorded image_input capability; fetched PR #1952 producer records."
         }
       ],
-      "remaining_action": "Testing moving_video_input capability and reading J5724 producer records (PR #1952)",
+      "remaining_action": "Verifying accepted/crop/output hashes, literal prompts, native frame probes, privacy and Flow accounting reconciliation",
       "for": "codex",
       "kind": "chief",
       "required_capabilities": [
@@ -531902,9 +531907,9 @@
       "plain": "Check the four animated surgery scenes before they enter the film",
       "escalated_at": "2026-12-13T07:34Z",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-13T07:39Z",
+        "at": "2026-12-13T07:41Z",
         "by": "gemini",
         "plan": [
           "Check capability and producer records",
@@ -531912,7 +531917,8 @@
           "Inspect all four candidate videos",
           "Publish review records and merge",
           "Post reports and close J5725"
-        ]
+        ],
+        "note": "Probed read_file on J5724_P2_10a_t01.mp4 (1-fps integer-second static frames only, not continuous 24-fps moving_video_in"
       },
       "taskKeys": [
         "HOS:011"
