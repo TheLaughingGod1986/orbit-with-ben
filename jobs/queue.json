@@ -1,5 +1,5 @@
 {
-  "next_id": 5745,
+  "next_id": 5746,
   "jobs": [
     {
       "id": "J0001",
@@ -533452,6 +533452,37 @@
       "for": "claudecode",
       "kind": "image",
       "plain": "Fix the neckcloth in the Simpson surgery picture"
+    },
+    {
+      "id": "J5745",
+      "title": "Publish J5742 via Claude Code after privacy review (95a013f039)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Codex finished J5742 but could not push it. Standing route (AGENTS.md, Ben 24 Nov 2026), queued by the relay.\nworktree: /Volumes/MiniWork/scratch/j5729-chief-review\nbranch: codex/j5729-chief-review\ncommit: 95a013f0397c3dfe333f7df496992a29d50b2620\nrepo: hos (treat it as PUBLIC)\n1. Read J5742. If it is cancelled, or this commit is already on origin or in a PR, record that and close this job without pushing.\n2. Check the branch head is that commit and read the WHOLE diff against origin/main: a privacy review for a PUBLIC repo (no email, account id, token, key, password, revenue or payment figure, personal detail, private hostname or raw Studio export). A diff that fails is parked for the Chief with the reason, never pushed.\n3. Push that branch without force and open a PR to main, or update the PR it already has.\n4. Block this job as: parked for Chief: merge PR #<n> (head <sha>, privacy review clean). No ruling, no generation, no spend, no live video change.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-13T08:42Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T08:42Z",
+          "by": "relay",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Privacy-review and publish J5742's commit, then park the PR for merge",
+      "for": "claudecode",
+      "kind": "assembly",
+      "publish_key": "hos@95a013f039",
+      "mini_only": true
     }
   ],
   "focus": [

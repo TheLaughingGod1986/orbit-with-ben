@@ -113,6 +113,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5741 | cloud | open | – | – | assembly · J5650 follow-up: cloud fresh-clone acknowledgement before HOS writes |  |
 | J5742 | any | blocked | codex | – | 011 picture · for codex · chief · Independent Chief review of J5729 surgery starts |  |
 | J5744 | mini | open (after J5743) | – | – | 011 picture · for claudecode · image · HOS 011 Simpson white-cravat correction | J5742 |
+| J5745 | mini | open | – | – | for claudecode · assembly · Publish J5742 via Claude Code after privacy review (95a013f039) |  |
 
 Recently finished:
 
