@@ -538150,7 +538150,7 @@
       "stage": "",
       "after": "J5794",
       "eta_min": 120,
-      "status": "open",
+      "status": "cancelled",
       "by": "",
       "since": "",
       "eta": "",
@@ -538162,6 +538162,11 @@
           "at": "2026-12-13T15:15Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-13T15:34Z",
+          "by": "codex",
+          "what": "cancelled: J5794 Chief review: duplicate of completed and accepted J5762. Both physical MacBook slot receipts and native runtime evidence are on main through PR 1972, merge 731702068f0637ec91f1768e8389650821ff8a39. Existing Chief acceptance stands; no second rollout needed. Cancel before closing J5794 to prevent redundant dispatch."
         }
       ],
       "remaining_action": "Install the merged guard on both MacBook slots and record refusal and read-through evidence",
