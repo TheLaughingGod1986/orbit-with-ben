@@ -519045,13 +519045,13 @@
       "stage": "edit",
       "after": "J5574",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-12T11:26Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T11:22Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J5577-review codex/j5577-p38-review",
+      "result": "",
       "history": [
         {
           "at": "2026-12-12T11:22Z",
@@ -519117,6 +519117,11 @@
           "at": "2026-12-13T00:34Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-13T01:18:00Z"
+        },
+        {
+          "at": "2026-12-13T00:34Z",
+          "by": "codex",
+          "what": "reopened: J5685 Chief verification MET, recorded with --recheck J5685. PR474 and PR472 merged on main and NAS hashes match existing internal-watch PASS. Reopen only for administrative completion of this finished review."
         }
       ],
       "remaining_action": "Record verified publication and release internal watch delivery",
@@ -519124,29 +519129,9 @@
       "for": "codex",
       "kind": "review",
       "plain": "Checks the corrected P-38 captions before the film goes to Ben",
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2026-12-12T11:31Z",
-        "by": "codex",
-        "plan": [
-          "Pin repair and review evidence",
-          "Verify captions and unchanged media",
-          "Record verdict and Chief decision"
-        ],
-        "note": "Verification and Chief decision complete in e41f698 on codex/j5577-p38-review; PR472 merged at 182a003. Auto-review reje"
-      },
       "taskKeys": [
         "WW2:019"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "MET: Chief J5685 verified PR474 merge c81bed4766e2bf30199060418bddbcc717ab5e09 and PR472 merge 182a0035b786f8f8cb3148dd08624e95db37f568 on ww2 main. Existing J5577 KEEP/internal-watch edit PASS stands. Fresh NAS v01d MP4 SHA256 53c46ce5a911f3ebbee956d92f65e46a9c35df85ac5c393f4e25cf4aed67b38f and SRT d08fdec14c1d1e91ecd1207c0e99ee49b863e48379b9112cfba80b3e5f2e519a match. Closing J5577 and releasing J5443 solely for checksum-verified internal delivery by 23 Dec; Ben approves before upload.",
-        "check_at": "2026-12-13T01:18:00Z",
-        "last_recheck": "J5685",
-        "checked_at": "2026-12-13T00:34:12+00:00",
-        "checked_by": "codex"
-      }
+      ]
     },
     {
       "id": "J5578",
