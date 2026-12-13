@@ -527652,9 +527652,14 @@
           "at": "2026-12-13T00:21Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T00:21Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Chief review of facts PR 1038",
+      "remaining_action": "Checking whether the surgery scene-reference review has been published",
       "kind": "review",
       "recheck_of": "J5667",
       "due": "2026-12-13T01:19:33+00:00",
@@ -527672,9 +527677,15 @@
         "of": 3,
         "at": "2026-12-13T00:21Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read hold and review history",
+          "Verify publication evidence",
+          "Record condition and close verification"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5687",
