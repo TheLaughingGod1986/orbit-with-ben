@@ -529569,21 +529569,27 @@
           "at": "2026-12-13T03:54Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-13T03:56Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Verified exact 1024-character lock, prior conservative debit 4329, remaining 1679; prior VO commitments unchanged. External scratch has 44 GiB. Required offload attempted; relay already holds offload lock."
         }
       ],
-      "remaining_action": "Checking the authorized anesthesia opening and available voice credits",
+      "remaining_action": "Recording the single corrective opening take and checking its words and endpoint",
       "kind": "vo",
       "plain": "Repair the missing word and clipped ending in the anesthesia opening",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-13T03:54Z",
+        "at": "2026-12-13T03:56Z",
         "by": "codex",
         "plan": [
           "Check scope and credit",
           "Record and verify corrective take",
           "Publish evidence for independent review"
-        ]
+        ],
+        "note": "Verified exact 1024-character lock, prior conservative debit 4329, remaining 1679; prior VO commitments unchanged. Exter"
       },
       "taskKeys": [
         "HOS:011"
