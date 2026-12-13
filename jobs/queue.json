@@ -1,5 +1,5 @@
 {
-  "next_id": 5831,
+  "next_id": 5832,
   "jobs": [
     {
       "id": "J0001",
@@ -539255,6 +539255,11 @@
           "at": "2026-12-13T22:52Z",
           "by": "claude",
           "what": "Chief (claude): step 5 added - blind audio/video proof before any capability is recorded (Ben, 13 Dec)."
+        },
+        {
+          "at": "2026-12-13T22:53Z",
+          "by": "claude",
+          "what": "Chief (claude): Codex CLI upgrade to 0.177.4 approved and queued (J5831); this job resumes once the GPT 6.3 id is listed."
         }
       ],
       "remaining_action": "Recheck GPT 6.3 availability, then complete machine probes and matched code comparison",
@@ -539277,7 +539282,7 @@
       },
       "hold": {
         "type": "input",
-        "condition": "The installed Mini Codex CLI model/list offers GPT 6.3 and reveals its exact id. Rechecked by J5827 at 2026-12-13T22:37Z: CLI 0.160.0, models_cache refreshed 22:17Z, model/list with hidden models returns the same ten ids (gpt-reserve, gpt-6.1-terra, gpt-6.1-sol, gpt-6-astra, gpt-6-sol, gpt-6-luna, gpt-5.6-sol/terra/luna, codex-auto-review), no GPT 6.3, no next page; no 6.3 string in models_cache.json. Note for Chief: npm @openai/codex latest is 0.177.4 (installed 0.160.0); a CLI upgrade may be what exposes GPT 6.3 - Chief call, not done. MacBook slots and smoke/benchmark/routing work remain unfinished. Evidence branch codex/j5801-model-probe commit 00af566fb9.",
+        "condition": "The installed Mini Codex CLI model/list offers GPT 6.3 and reveals its exact id. Rechecked by J5827 at 2026-12-13T22:37Z: CLI 0.160.0, models_cache refreshed 22:17Z, model/list with hidden models returns the same ten ids (gpt-reserve, gpt-6.1-terra, gpt-6.1-sol, gpt-6-astra, gpt-6-sol, gpt-6-luna, gpt-5.6-sol/terra/luna, codex-auto-review), no GPT 6.3, no next page; no 6.3 string in models_cache.json. Note for Chief: npm @openai/codex latest is 0.177.4 (installed 0.160.0); a CLI upgrade may be what exposes GPT 6.3 - Chief call, not done. MacBook slots and smoke/benchmark/routing work remain unfinished. Evidence branch codex/j5801-model-probe commit 00af566fb9. [Chief (claude) 13 Dec: CLI upgrade approved as J5831; recheck after it lands.]",
         "check_at": "2026-12-14T04:40:00Z",
         "last_recheck": "J5827",
         "checked_at": "2026-12-13T22:36:41+00:00",
@@ -541539,6 +541544,37 @@
         ],
         "note": "Recorded input hold on J5825 with --recheck J5830 and check-at 2026-12-14T02:45:00Z"
       }
+    },
+    {
+      "id": "J5831",
+      "title": "Upgrade the Mini's Codex CLI 0.160.0 -> 0.177.4 so GPT 6.3 shows up, with a tested rollback",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief (claude) 13 Dec: approved. J5801 found the Mini's Codex CLI 0.160.0 lists no GPT 6.3 (ten ids, hidden included); npm @openai/codex latest is 0.177.4. Ben says GPT 6.3 (Astra) is available on his plan. Upgrade the CLI, safely:\n1. Only while no Codex run is active (relay execution lease idle for codex); pause the relay's Codex wakes for the duration if it supports that, never kill a running job.\n2. Record the current version and the global install path; `npm i -g @openai/codex@0.177.4` (exact version, no 'latest'). No API key, login or plan change: if it asks for any, stop, roll back and park for the Chief.\n3. Check the relay's real invocations still work unattended with the exact flags it uses today: one tiny `codex exec` prompt each with -m gpt-6.1-sol and -m gpt-6-astra from a scratch folder, and the studio rules/allowlist file still loaded (docs/CODEX_ALLOWLIST.md). Any failure: roll back at once with `npm i -g @openai/codex@0.160.0` and re-check, then park with the error.\n4. Refresh the model list (hidden included) and record the exact GPT 6.3 id(s) it now offers. Then release J5801 (it carries on with the smoke test, the blind audio/video test and the comparison).\n5. The MacBook's two slots: same steps through the worker lane, after the Mini is proven.\nReceipt in jobs/reviews/<this job>/ (versions, commands, results). £0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-13T22:53Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T22:53Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Upgrade the Codex CLI to 0.177.4 between runs, prove the relay's calls still work, list the GPT 6.3 id, release J5801",
+      "due": "2026-12-14T12:00:00Z",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Updates the Codex app on the Mac mini so the new GPT 6.3 model becomes available, with an undo if anything breaks"
     }
   ],
   "focus": [
