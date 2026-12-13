@@ -243209,9 +243209,14 @@
           "at": "2026-12-13T11:42Z",
           "by": "codex",
           "what": "reopened: Chief ruling recorded on HOS desk 7671553267: FIX, validation incomplete. PR1064 at 46c8cca4152af253067d511d4476bd08b899d38d correctly fixes TS1109, but 4 database Vitest tests failed without DATABASE_URL and required check_all.sh was omitted; GitHub Tests covers Python only. Return existing assembly job immediately: clean worktree at reviewed head, verify disposable non-live DB URLs and dry-run isolation, run full Vitest with safe DB plus typecheck, lint and check_all.sh, attach sanitised command/exit/count evidence, then return for Chief merge review. Preserve existing Preview success evidence and five-step plan in history; rerun hosted Preview only if app tree changes. No real external wait remains. PR merge and production deployment/configuration/migration remain HELD; zero spend or publishing. Review https://github.com/TheLaughingGod1986/history-of-science/issues/694#issuecomment-7671553267"
+        },
+        {
+          "at": "2026-12-13T11:43Z",
+          "by": "codex",
+          "what": "remaining action: Finish the database tests and full repository checks for the website repair, then return the evidence for review."
         }
       ],
-      "remaining_action": "Chief review of HOS PR #1064 and Preview evidence",
+      "remaining_action": "Finish the database tests and full repository checks for the website repair, then return the evidence for review.",
       "kind": "assembly",
       "plain": "Tests the updated History of Science website safely and investigates its broken home page.",
       "mini_only": true
