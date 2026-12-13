@@ -109,6 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5691 | any | claimed | claudecode | 2026-12-13T05:50Z | chief · Chief: merge HOS PR #1040 (J2708 Preview DB) and reopen J2704 | J2708 |
 | J5701 | macbook | open | – | – | review · Verify condition for J5651 |  |
 | J5702 | mini | open | – | – | 011 vo · vo · HOS 011: Record the single corrective anesthesia opening take | J5677 |
+| J5703 | mini | open | – | – | review · Verify condition for J5677 |  |
 
 Recently finished:
 
