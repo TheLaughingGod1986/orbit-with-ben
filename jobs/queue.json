@@ -493601,9 +493601,14 @@
           "at": "2026-12-13T11:15Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T11:15Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: Base: PR #401 v02 (merged to ww2 main bf923bc); J5288 REVIEW + J5323 REVIEW read"
         }
       ],
-      "remaining_action": "Consolidate the Seabees rewrite using both completed reviews, then obtain independent claims clearance and script review",
+      "remaining_action": "Read J5322 claims FLAGs and J5323 reader repairs, then write v03 on #401",
       "due": "2026-12-13T12:00:00Z",
       "kind": "script",
       "plain": "Rewriting the Seabees script to fix the fact-check flags and stranger-read notes",
@@ -493620,11 +493625,17 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-13T11:15Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read rulings + J5322/J5323",
+          "Rewrite v03 script + narration",
+          "Retime picture plan by archive ID",
+          "Sources/packaging/status + checks",
+          "PR + park for Chief"
+        ],
+        "note": "Base: PR #401 v02 (merged to ww2 main bf923bc); J5288 REVIEW + J5323 REVIEW read"
       }
     },
     {
