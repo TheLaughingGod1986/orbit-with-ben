@@ -532923,6 +532923,11 @@
           "at": "2026-12-13T12:01Z",
           "by": "relay",
           "what": "condition verification queued: J5780"
+        },
+        {
+          "at": "2026-12-13T13:11Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-13T19:15:00Z"
         }
       ],
       "remaining_action": "Await corrected Morton picture and independent acceptance; two Wells starts accepted",
@@ -532946,10 +532951,12 @@
         "HOS:011"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "J5746 ruling: accept exact P3:03b 2b2509c3 and P3:04b b6e2c848 starts only; P3:06a cc2161ec FIX (opaque mouthpiece and exit-facing composition). J5747 must deliver corrected Morton after independent J5743 driver acceptance and published J5746 ruling; independent still acceptance required before closing parent or releasing descendants. No video/stage PASS.",
-        "check_at": "2026-12-13T13:01:34+00:00",
-        "recheck_task": "J5780"
+        "type": "input",
+        "condition": "NOT MET (J5780, 13 Dec 13:15Z). J5746 ruling published (OWB PR1963 merged): P3:03b 2b2509c3 + P3:04b b6e2c848 accepted; P3:06a cc2161ec FIX. Still missing: (1) J5748 independent non-producer acceptance of HOS PR1060 head e5afdfeeb136 driver df213a8e is still blocked: PR1060 OPEN, 0 reviews, no acceptance job queued (Chief to queue or run it); (2) J5747 corrected Morton P3:06a v02 is still open, no Create; (3) independent still acceptance of that v02. Parent stays held; no Create, no video/stage PASS.",
+        "check_at": "2026-12-13T19:15:00Z",
+        "last_recheck": "J5780",
+        "checked_at": "2026-12-13T13:11:17+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-13T09:16Z"
     },
