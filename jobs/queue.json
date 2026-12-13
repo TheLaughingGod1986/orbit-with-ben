@@ -527471,9 +527471,14 @@
           "at": "2026-12-13T00:20Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Verified abe061715f is local-only in /Volumes/MiniWork/scratch/j5675-hos011 (not on origin, no PR); J5683 still open while claudecode is down until 03:00Z; J5681 completed (PR #1039)"
+        },
+        {
+          "at": "2026-12-13T00:21Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Verified gates/approvals: J5675 FIX holds no lock/spend; J5681 PR #1039 delivered v05 DRAFT; J5676/J4643/J4644 remain held; J5683 still open while claudecode is down until 03:00Z"
         }
       ],
-      "remaining_action": "Checking standing publication handoff rules, wait types, and original J5675 gates/approvals",
+      "remaining_action": "Recording unmet wait condition on J5675 (--recheck J5682), closing J5682, and posting report",
       "kind": "review",
       "recheck_of": "J5675",
       "due": "2026-12-13T01:09:31+00:00",
@@ -527487,9 +527492,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-13T00:20Z",
+        "at": "2026-12-13T00:21Z",
         "by": "gemini",
         "plan": [
           "Inspect J5675 history and records",
@@ -527497,7 +527502,7 @@
           "Check gates and approvals",
           "Update J5675 and close J5682"
         ],
-        "note": "Verified abe061715f is local-only in /Volumes/MiniWork/scratch/j5675-hos011 (not on origin, no PR); J5683 still open whi"
+        "note": "Verified gates/approvals: J5675 FIX holds no lock/spend; J5681 PR #1039 delivered v05 DRAFT; J5676/J4643/J4644 remain he"
       },
       "taskKeys": [
         "HOS:011"
