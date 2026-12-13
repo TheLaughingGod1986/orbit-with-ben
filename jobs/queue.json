@@ -531277,20 +531277,32 @@
           "at": "2026-12-13T06:00Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T06:00Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "HOS 011: Correct eight rejected start stills",
+      "remaining_action": "Write corrected prompts from J5713 fixes and cached references",
       "for": "claudecode",
       "kind": "image",
       "plain": "Fix eight scene pictures in the surgery film",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-13T06:00Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read fixes and cached refs",
+          "Make eight stills (zero credit)",
+          "Copy to NAS and publish record",
+          "Report for Codex review"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5719",
