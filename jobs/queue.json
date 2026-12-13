@@ -535328,17 +535328,22 @@
           "at": "2026-12-13T10:49Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J5766; starting live state inspection for Betelgeuse Shorts rXKIOUoZSGg and emKN9xjDswI."
+        },
+        {
+          "at": "2026-12-13T10:53Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Live Data API + Studio CDP 9223 + Buffer read complete: rXKIOUoZSGg (Private, 14 Dec, 3 Buffer posts), emKN9xjDswI (Private, 23 Dec, no Buffer), fZRMJoSjkhs (Private, 25 Dec, Related->T3cBBss1F60, Altered=Yes, Chief PASS J4353, no Buffer)."
         }
       ],
-      "remaining_action": "Read live YouTube Data API, Studio/Buffer state, and OWB schedule records",
+      "remaining_action": "Finalize compliant schedule moves and verify no opening-frame or Buffer conflicts",
       "due": "2026-12-14T10:30:00Z",
       "kind": "studio",
       "plain": "Moves two Betelgeuse Shorts so they don't air before their film, which now comes out on 23 December",
       "urgent": 5,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-13T10:49Z",
+        "at": "2026-12-13T10:53Z",
         "by": "gemini",
         "plan": [
           "Read live YouTube & Buffer schedule",
@@ -535347,10 +535352,11 @@
           "Sync Buffer posts & verify",
           "Update repo records, commit/PR & post lesson-6 report"
         ],
-        "note": "Claimed J5766; starting live state inspection for Betelgeuse Shorts rXKIOUoZSGg and emKN9xjDswI."
+        "note": "Live Data API + Studio CDP 9223 + Buffer read complete: rXKIOUoZSGg (Private, 14 Dec, 3 Buffer posts), emKN9xjDswI (Priv"
       },
       "taskKeys": [
-        "OWB:029"
+        "OWB:029",
+        "OWB:032"
       ]
     },
     {
