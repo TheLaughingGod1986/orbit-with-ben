@@ -533450,13 +533450,13 @@
       "stage": "picture",
       "after": "J5743",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-13T08:53Z",
-      "eta": "2026-12-13T10:53Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T08:35Z",
-      "result": "",
+      "result": "Waiting for: Two brief gates unmet at 08:58Z, no Create made, no Flow touched: (1) J5748 independent Chief acceptance of J5743 pre-Create persistence code (HOS PR #1060, OPEN, 0 reviews) is still open; (2) J5742 review records unpublished: HOS PR #1061 (head 95a013f039) OPEN, not on origin/main. Release when J5748 records an accepted code hash AND PR #1061 is merged.",
       "history": [
         {
           "at": "2026-12-13T08:35Z",
@@ -533467,6 +533467,16 @@
           "at": "2026-12-13T08:53Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T08:54Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: Two brief gates unmet at 08:58Z, no Create made, no Flow touched: (1) J5748 independent Chief acceptance of J5743 pre-Create persistence code (HOS PR #1060, OPEN, 0 reviews) is still open; (2) J5742 review records unpublished: HOS PR #1061 (head 95a013f039) OPEN, not on origin/main. Release when J5748 records an accepted code hash AND PR #1061 is merged."
+        },
+        {
+          "at": "2026-12-13T08:54Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-13T14:00:00Z"
         }
       ],
       "remaining_action": "HOS 011 Simpson white-cravat correction",
@@ -533480,6 +533490,11 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Two brief gates unmet at 08:58Z, no Create made, no Flow touched: (1) J5748 independent Chief acceptance of J5743 pre-Create persistence code (HOS PR #1060, OPEN, 0 reviews) is still open; (2) J5742 review records unpublished: HOS PR #1061 (head 95a013f039) OPEN, not on origin/main. Release when J5748 records an accepted code hash AND PR #1061 is merged.",
+        "check_at": "2026-12-13T14:00:00Z"
       }
     },
     {
