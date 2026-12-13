@@ -529716,9 +529716,14 @@
           "at": "2026-12-13T03:59Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/j5702-work codex/j5702-corrective-opening"
+        },
+        {
+          "at": "2026-12-13T04:19Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-13T10:30:00Z"
         }
       ],
-      "remaining_action": "Awaiting Claude Code publication and independent review of the failed endpoint evidence",
+      "remaining_action": "Await independent J5705 endpoint diagnosis and a bounded Chief remedy; evidence is merged",
       "kind": "vo",
       "plain": "Repair the missing word and clipped ending in the anesthesia opening",
       "progress": {
@@ -529737,9 +529742,9 @@
         "HOS:011"
       ],
       "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j5702-work codex/j5702-corrective-opening",
-        "check_at": "2026-12-13T09:59:41+00:00"
+        "type": "dependency",
+        "condition": "J5704 ruling: HOS PR1046 merged 302105cf62b62156bde999efd7da4919a05f8bd3. Publication complete; take02 endpoint remains FAIL and generation scope exhausted. Await independent J5705 review and Chief disposition; no further recording or downstream release.",
+        "check_at": "2026-12-13T10:30:00Z"
       }
     },
     {
