@@ -531980,19 +531980,28 @@
           "at": "2026-12-13T06:57Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T06:58Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Read Field Order History’s subscribers and watch hours so the board stays current",
+      "remaining_action": "Inspect configured Studio CDP browser and verify Field Order History channel identity",
       "due": "2026-12-13T06:40:59Z",
       "kind": "studio",
       "plain": "Read Field Order History’s subscribers and watch hours so the board stays current",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-13T06:57Z",
+        "of": 4,
+        "at": "2026-12-13T06:58Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect CDP Studio tab and verify FOH channel",
+          "Read Lifetime subscribers and watch hours in Studio Analytics",
+          "Import dated read and commit from clean worktree",
+          "Report numbers on studio thread and close job"
+        ]
       }
     },
     {
