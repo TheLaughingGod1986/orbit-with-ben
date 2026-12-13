@@ -507105,13 +507105,13 @@
       "stage": "edit",
       "after": "J5442",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "macbook-2",
       "since": "2026-12-13T00:38Z",
-      "eta": "2026-12-13T02:38Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-11T00:46Z",
-      "result": "",
+      "result": "Mini internal watch delivery required: MacBook existing watch uploader exits 2 because R2 credentials unavailable. Exact accepted v01d NAS master and SRT freshly SHA-256 verified; WW2 PR #488 commit 12607ef records evidence. Use credentialed Mini watch uploader, verify remote bytes, register watch path/ID, then jobs.py awaits WW2:019 v01d by 23 Dec. No rebuild; Ben approval required before YouTube upload.",
       "history": [
         {
           "at": "2026-12-11T00:46Z",
@@ -507287,6 +507287,11 @@
           "at": "2026-12-13T00:40Z",
           "by": "macbook-2",
           "what": "step 2 of 3 done"
+        },
+        {
+          "at": "2026-12-13T00:41Z",
+          "by": "macbook-2",
+          "what": "blocked: Mini internal watch delivery required: MacBook existing watch uploader exits 2 because R2 credentials unavailable. Exact accepted v01d NAS master and SRT freshly SHA-256 verified; WW2 PR #488 commit 12607ef records evidence. Use credentialed Mini watch uploader, verify remote bytes, register watch path/ID, then jobs.py awaits WW2:019 v01d by 23 Dec. No rebuild; Ben approval required before YouTube upload."
         }
       ],
       "remaining_action": "Record verified master; Mini must deliver watch copy using existing R2 credentials",
@@ -507306,6 +507311,11 @@
           "Verify watch delivery",
           "Record the handoff"
         ]
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Mini internal watch delivery required: MacBook existing watch uploader exits 2 because R2 credentials unavailable. Exact accepted v01d NAS master and SRT freshly SHA-256 verified; WW2 PR #488 commit 12607ef records evidence. Use credentialed Mini watch uploader, verify remote bytes, register watch path/ID, then jobs.py awaits WW2:019 v01d by 23 Dec. No rebuild; Ben approval required before YouTube upload.",
+        "check_at": "2026-12-13T06:41:40+00:00"
       }
     },
     {
