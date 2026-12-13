@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5666 | any | open (after J5665) | – | – | chief · J5624: final acceptance after evidence reconciliation |  |
 | J5668 | mini | blocked | claudecode | – | 011 picture · for claudecode · assembly · HOS 011: Correct the 38 scoped scene windows with cleared media | J5661 |
 | J5669 | mini | open (after J5678) | – | – | 011 picture · for codex · qa · HOS 011: Independently accept corrected windows and combined cues | J4643 |
-| J5678 | mini | open (after J5677) | – | – | 011 picture · for claudecode · assembly · HOS 011: Retime anesthesia opening and downstream cues after accepted VO | J5663 |
+| J5678 | mini | claimed | claudecode | 2026-12-13T06:49Z | 011 picture · for claudecode · assembly · HOS 011: Retime anesthesia opening and downstream cues after accepted VO | J5663 |
 | J5706 | mini | open | – | – | 011 picture · for claudecode · review · HOS 011: Resolve exact scene references and refresh the generation request | J5668 |
 | J5707 | mini | open (after J5706) | – | – | 011 picture · chief · HOS 011: Decide the revised scene-generation scope and guarded follow-up | J5668 |
 | J5709 | any | open | – | – | assembly · Voice-over checker: fix two endpoint measurement bugs and replace the retired raw-file decay gate (from J5705) |  |
