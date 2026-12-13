@@ -1,5 +1,5 @@
 {
-  "next_id": 5709,
+  "next_id": 5710,
   "jobs": [
     {
       "id": "J0001",
@@ -527555,13 +527555,13 @@
       "stage": "vo",
       "after": "J5676",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
-      "since": "2026-12-13T03:11Z",
+      "since": "2026-12-13T04:47Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T23:02Z",
-      "result": "parked for Chief: merge HOS PR #1044 (head b3dff799da4772a85055b69a9bc7e0e0ec58771b). J5677 verdict FIX for take01 4333b816: required word check still misses 'that' ~9.5s (5 local ASR passes miss it; only Scribe hears it, 60 ms), and the raw take ends mid-sound (last sample ~-28.6 dBFS, hard cut at splice, 'earlier' may be clipped). Milestones 4.50/11.86/24.44/33.00 s, tail PCM and loudness pass. Recommend one corrective full take inside the J5675 envelope (~1,450 of 1,679 credits); Chief decides reopen J5676 vs new VO repair job. No spend, no VO PASS; J5678/J5669/J4643/J4644 stay held; tools only, no listening.",
+      "result": "Chief (claude) 13 Dec 04:55Z disposition after J5705: KEEP take02 c75ed10a (word check PASS incl. 'that'; milestones 3.88/9.92/22.14/29.88 s; -19.6 LUFS; exact original tail; splice -46.17 dBFS). The >=150 ms raw-EOF decay gate is retired (sampling bug; fails 5/5 accepted HOS 011 chapters); J2286 micro-fade applies at retime. Ben's watch is the listening check ('earlier' ~1:13). Ruling: jobs/reviews/J5705/CHIEF_DISPOSITION.md; diagnosis HOS PR #1049 merged 20f5f3ac.",
       "history": [
         {
           "at": "2026-12-12T23:02Z",
@@ -527627,9 +527627,14 @@
           "at": "2026-12-13T04:42Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-13T04:47Z",
+          "by": "claude",
+          "what": "Chief (claude) 13 Dec 04:55Z disposition after J5705: KEEP take02 c75ed10a (word check PASS incl. 'that'; milestones 3.88/9.92/22.14/29.88 s; -19.6 LUFS; exact original tail; splice -46.17 dBFS). The >=150 ms raw-EOF decay gate is retired (sampling bug; fails 5/5 accepted HOS 011 chapters); J2286 micro-fade applies at retime. Ben's watch is the listening check ('earlier' ~1:13). Ruling: jobs/reviews/J5705/CHIEF_DISPOSITION.md; diagnosis HOS PR #1049 merged 20f5f3ac."
         }
       ],
-      "remaining_action": "J5704: HOS PR1046 merged; await independent J5705 endpoint diagnosis and Chief disposition. No acceptance or downstream release.",
+      "remaining_action": "",
       "kind": "review",
       "plain": "Check the new anesthesia voice and opening timings",
       "rerouted_from": {
@@ -527656,14 +527661,6 @@
       "taskKeys": [
         "HOS:011"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "UNMET (verified 2026-12-13T03:55Z, J5703): J5702 (sole corrective anesthesia opening take under unchanged J5675 budget, max 1 TTS + 1 opening Scribe <=90s) is still open/unclaimed with no HOS PR, branch, studio-live take02 media, or published exact-hash evidence. Take01 4333b81686437cea14bb2c62248020c6bc1f0084dca7a73ba81c3e88b74bb2f8 remains FIX (HOS PR #1044 merged 0ed8306f4718911fa8a4779177f27ab34b0f8822). Reopen J5677 only after J5702 completes and publishes exact-hash evidence for independent non-producer acceptance (producer cannot accept). J5678 remains after J5677; J5669/J4643/J4644 and Ben final watch preserved. No VO/picture PASS, assembly release, listening claim, or spend.",
-        "check_at": "2026-12-13T06:00:00Z",
-        "last_recheck": "J5703",
-        "checked_at": "2026-12-13T03:55:56+00:00",
-        "checked_by": "gemini"
-      },
       "escalated_at": "2026-12-13T04:42Z"
     },
     {
@@ -527699,9 +527696,14 @@
           "at": "2026-12-13T04:11Z",
           "by": "codex",
           "what": "remaining action: After accepted VO, retime opening and downstream cues; verify modern flowmeter alignment to Today under J5684 ruling 7665689838"
+        },
+        {
+          "at": "2026-12-13T04:47Z",
+          "by": "claude",
+          "what": "Chief (claude): J5677 closed KEEP take02 (jobs/reviews/J5705/CHIEF_DISPOSITION.md). Free to start. Add the micro-fade at the take02 tail only; no other audio edit. Add Ben's watch note: listen to 'earlier' at ~1:13, the join into Part 2."
         }
       ],
-      "remaining_action": "After accepted VO, retime opening and downstream cues; verify modern flowmeter alignment to Today under J5684 ruling 7665689838",
+      "remaining_action": "Retime the opening and downstream cues to accepted take02 (c75ed10a); apply the J2286 30-50 ms qsin micro-fade on take02's last 50 ms at the join; verify modern flowmeter alignment to Today under J5684 ruling 7665689838",
       "kind": "assembly",
       "plain": "Fit the corrected opening pictures and captions to the new voice",
       "for": "claudecode"
@@ -529724,13 +529726,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
-      "since": "2026-12-13T03:53Z",
+      "since": "2026-12-13T04:47Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T03:51Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j5702-work codex/j5702-corrective-opening",
+      "result": "Chief (claude) 13 Dec: take02 recorded within the J5675 envelope and its evidence merged (HOS PR #1046, 302105cf); accepted under the J5705 disposition. No further takes.",
       "history": [
         {
           "at": "2026-12-13T03:51Z",
@@ -529771,9 +529773,14 @@
           "at": "2026-12-13T04:19Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-13T10:30:00Z"
+        },
+        {
+          "at": "2026-12-13T04:47Z",
+          "by": "claude",
+          "what": "Chief (claude) 13 Dec: take02 recorded within the J5675 envelope and its evidence merged (HOS PR #1046, 302105cf); accepted under the J5705 disposition. No further takes."
         }
       ],
-      "remaining_action": "Await independent J5705 endpoint diagnosis and a bounded Chief remedy; evidence is merged",
+      "remaining_action": "",
       "kind": "vo",
       "plain": "Repair the missing word and clipped ending in the anesthesia opening",
       "progress": {
@@ -529790,12 +529797,7 @@
       },
       "taskKeys": [
         "HOS:011"
-      ],
-      "hold": {
-        "type": "dependency",
-        "condition": "J5704 ruling: HOS PR1046 merged 302105cf62b62156bde999efd7da4919a05f8bd3. Publication complete; take02 endpoint remains FAIL and generation scope exhausted. Await independent J5705 review and Chief disposition; no further recording or downstream release.",
-        "check_at": "2026-12-13T10:30:00Z"
-      }
+      ]
     },
     {
       "id": "J5703",
@@ -530260,6 +530262,35 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J5709",
+      "title": "Voice-over checker: fix two endpoint measurement bugs and replace the retired raw-file decay gate (from J5705)",
+      "needs": "any",
+      "repo": "hos",
+      "body": "From the J5705 diagnosis (HOS PR #1049, 02_Voiceover/J5705/REVIEW_v02.md section 4C) and Chief disposition jobs/reviews/J5705/CHIEF_DISPOSITION.md (OWB).\nFix the two measurement bugs and replace the retired raw-EOF decay gate, in the HOS repo, as one reviewed PR:\n1. J5677/meas.py-style endpoint sampling: measure every 10 ms frame (no stride) around a chapter end.\n2. measure_local.py-style MP3 reads: measure the native decoded MP3 separately from the 48 kHz stereo WAV (no -ar 48000 -ac 2 on the MP3 path).\n3. Wherever the studio checks a raw eleven_v3 chapter/pickup end (vo_check.py or its helpers), replace the \">=150 ms below -45 dB natural decay\" requirement with: file/frame completeness, last word present with plausible duration, and no high-level chop (e.g. last 10 ms RMS above -25 dB flags for review). Keep J2286's assembly micro-fade (30-50 ms qsin on the last 50 ms of a verified-complete tail) as the delivery rule.\nTests for each, run against the J5705 census numbers (the five original chapters of the anaesthesia film must pass the new gate). PR to HOS main; the Chief merges. No VO, no spend. Blocks nothing.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-13T04:47Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T04:47Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Fix the endpoint sampling and MP3 measurement bugs, replace the decay gate, add tests, open a PR",
+      "kind": "assembly",
+      "plain": "Fixes a faulty voice-over check that was rejecting good recordings"
     }
   ],
   "focus": [
