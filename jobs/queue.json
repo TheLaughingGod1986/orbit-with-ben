@@ -534662,9 +534662,14 @@
           "at": "2026-12-13T09:58Z",
           "by": "codex",
           "what": "blocked: parked for Chief: PR #1965 (dab1c160bd) ready for review; Mini guard installed and tested. MacBook SSH port 22 refuses connections, so both slots still need installer deployment and slot-specific verification through the MacBook worker lane. Native Claude/Gemini/Cursor policy runtime verification remains outstanding; no full-rollout claim."
+        },
+        {
+          "at": "2026-12-13T10:12Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-13T18:00:00Z"
         }
       ],
-      "remaining_action": "Awaiting Chief review and MacBook installation through its worker lane",
+      "remaining_action": "Complete the guard repairs and both MacBook checks before final acceptance",
       "due": "2026-12-14T12:00:00Z",
       "kind": "assembly",
       "plain": "Stops the agents merging through GitHub's own button, which puts Ben's email on the public history",
@@ -534680,6 +534685,11 @@
           "Publish review branch"
         ],
         "note": "PR #1965 published at dab1c160bd; Mini guard installed and reads/refusals verified. 7 guard, 86 MacBook, 130 relay tests"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling FIX on PR 1965: no merge or rollout PASS. Await J5761 repair and accepted Mini proof, then J5762 both-slot MacBook receipts, and privacy-reviewed publication of local ruling commit 730e5a67a4. Required CI remains red. Chief must check all evidence before closure.",
+        "check_at": "2026-12-13T18:00:00Z"
       }
     },
     {
