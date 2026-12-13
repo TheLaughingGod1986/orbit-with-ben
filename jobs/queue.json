@@ -535023,23 +535023,29 @@
           "at": "2026-12-13T10:31Z",
           "by": "codex",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-13T10:34Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: Fixed punctuation parsing and leaked test identity environment. Same three failures reproduced on base and old head; ordered repaired suite passes 79 tests without changing identity enforcement."
         }
       ],
-      "remaining_action": "Inspecting the merge guard and failed checks",
+      "remaining_action": "Verifying installed Mini policies and launcher deployment",
       "due": "2026-12-14T12:00:00Z",
       "kind": "assembly",
       "plain": "Fixes gaps in the merge guard and proves it works on the Mini",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-13T10:31Z",
+        "at": "2026-12-13T10:34Z",
         "by": "codex",
         "plan": [
           "Inspect guard and failures",
           "Repair and test",
           "Verify Mini launchers",
           "Publish for Chief review"
-        ]
+        ],
+        "note": "Fixed punctuation parsing and leaked test identity environment. Same three failures reproduced on base and old head; ord"
       }
     },
     {
