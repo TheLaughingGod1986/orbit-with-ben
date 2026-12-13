@@ -531298,9 +531298,14 @@
           "at": "2026-12-13T07:00Z",
           "by": "relay",
           "what": "condition verification queued: J5732"
+        },
+        {
+          "at": "2026-12-13T07:13Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-12-13T12:00:00Z"
         }
       ],
-      "remaining_action": "J5729 recovers Long and fixes Squire and Simpson; independent acceptance completes the seven starts",
+      "remaining_action": "J5729 recovers Long (P2:08a) without Create and corrects Squire (P4:09b) and Simpson (P5:04b); independent Chief acceptance completes the seven starts",
       "for": "claudecode",
       "kind": "image",
       "plain": "Build the first seven character pictures for the surgery film",
@@ -531321,10 +531326,12 @@
         "HOS:011"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "J5729 publishes recovered P2:08a and corrected P4:09b/P5:04b with exact hashes, then independent Chief acceptance. Four originals already accepted under PR1954; no blind repeat review.",
-        "check_at": "2026-12-13T08:00:32+00:00",
-        "recheck_task": "J5732"
+        "type": "input",
+        "condition": "NOT MET at 07:11Z (J5732, PR #1958): J5729 (recover P2:08a without Create, correct P4:09b/P5:04b) is still open/unclaimed; no J5729 PR, NAS files, hashes, or independent Chief acceptance exist. Wait for J5729 publication with exact hashes and independent Chief acceptance (four originals already accepted under PR1954; no blind repeat review).",
+        "check_at": "2026-12-13T12:00:00Z",
+        "last_recheck": "J5732",
+        "checked_at": "2026-12-13T07:13:03+00:00",
+        "checked_by": "macbook-2"
       }
     },
     {
