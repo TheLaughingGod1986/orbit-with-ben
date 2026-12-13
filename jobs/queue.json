@@ -494324,19 +494324,32 @@
           "at": "2026-12-13T10:10Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T10:10Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Register the 18 HOS main scripts and stage the stale-worktree cleanup proposal, after the rewrite window",
+      "remaining_action": "Inspecting rules, existing J4682 registry, J4981 manifest, and J4983 inventory evidence",
       "kind": "assembly",
       "plain": "Register 18 merged HOS main scripts in the Flow compatibility registry and prepare a reviewed Round-2 cleanup manifest for stale finished-job worktrees",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-10T03:26Z",
+        "of": 5,
+        "at": "2026-12-13T10:10Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J4682 registry, J4981 manifest & J4983 evidence",
+          "Verify and register 18 live HOS-main scripts in REGISTRY.json",
+          "Verify stale worktrees & author roots_r2.json + RULING.md addendum",
+          "Run flow compatibility tests, review_check.py & check_all.sh",
+          "Open HOS PR, park J5296 for Chief review, and report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:008"
+      ]
     },
     {
       "id": "J5297",
