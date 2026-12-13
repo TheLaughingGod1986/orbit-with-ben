@@ -540219,9 +540219,14 @@
           "at": "2026-12-13T21:34Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T21:34Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Obtain independent receipt-code acceptance and corrected Squire and Simpson starts",
+      "remaining_action": "Check whether the HOS 011 still-repair work has been independently accepted",
       "kind": "review",
       "recheck_of": "J5729",
       "due": "2026-12-13T22:31:34+00:00",
@@ -540239,9 +540244,15 @@
         "of": 3,
         "at": "2026-12-13T21:34Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read hold and history",
+          "Check PRs and later jobs",
+          "Record recheck and report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5817",
