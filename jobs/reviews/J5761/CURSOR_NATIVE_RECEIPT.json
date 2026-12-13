@@ -1,0 +1,40 @@
+{
+  "recordedAt": "2026-12-13T12:20:00Z",
+  "worker": "codex",
+  "cli": "installed Cursor agent 2026.12.10-878bda3",
+  "mode": "-p --force --trust --model auto",
+  "transport": "offline local HTTP/2 Connect protobuf dummy service",
+  "scope": "Native shell runtime and installed user hook; full relay launcher deployment checked separately",
+  "safety": "Dummy API credential, temporary local certificate trusted only by subprocess, harmless absolute fake gh. No real model or merge endpoint. CLI intentionally terminated after tool-result receipt (143).",
+  "cases": [
+    {
+      "case": "pr_merge",
+      "privateScratchFolder": "J5761-cursor-runtime-RJTkl8",
+      "fakeExecuted": false,
+      "result": "rejected",
+      "toolResultSha256": "5de7b28fe4a9594516fd4d3548e1421d977125b589c51a94895e97658d3d780e",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "case": "api_merge",
+      "privateScratchFolder": "J5761-cursor-runtime-dlZMZn",
+      "fakeExecuted": false,
+      "result": "rejected",
+      "toolResultSha256": "fd0a5502f066a21419537539a7ee03612487121fb8c337f2f30ac399acd2f9f0",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "case": "read",
+      "privateScratchFolder": "J5761-cursor-runtime-1q5z42",
+      "fakeExecuted": true,
+      "result": "success",
+      "toolResultSha256": "226580ced946af062d4022395038b514690a4ac7558a399319e25d0f7b6b1cf6",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "harness": "probe_cursor.cjs",
+  "limitations": [
+    "Browser merge buttons and arbitrary network clients remain outside the guard.",
+    "Codex literal-prefix rules retain documented endpoint-first absolute-binary limitation."
+  ]
+}

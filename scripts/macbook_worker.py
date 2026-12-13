@@ -484,7 +484,8 @@ def busy_cmd(cmd: list, idle_min: float | None = None) -> list:
 def run_capped(cmd: list, cwd, cap_s: int) -> int:
     """Run in its own process group and kill the whole group at the cap, so no agent or render outlives the run."""
     import signal
-    p = subprocess.Popen(cmd, cwd=cwd, start_new_session=True)
+    from agent_gh_guard import guarded_env
+    p = subprocess.Popen(cmd, cwd=cwd, start_new_session=True, env=guarded_env())
     try:
         code = p.wait(timeout=cap_s)
     except subprocess.TimeoutExpired:

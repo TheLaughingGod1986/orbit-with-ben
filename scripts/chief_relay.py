@@ -1853,6 +1853,8 @@ def run_cli(agent: str, prompt: str, cap_s: int, model: str = "") -> tuple:
     # expand "~", so put the real dirs first; the woken agent then finds gh, agy, agent and codex itself.
     extra = [str(HOME / ".local" / "bin"), str(HOME / ".npm-global" / "bin"), "/opt/homebrew/bin", "/usr/local/bin"]
     env = dict(os.environ, PATH=os.pathsep.join(extra + [os.environ.get("PATH", "/usr/bin:/bin")]))
+    from agent_gh_guard import guarded_env
+    env = guarded_env(env)
     env[channels.studio_env("AGENT")] = agent
     # Render scratch on the SSD when it is there (TMPDIR is what Python's tempfile, ffmpeg helpers and most CLIs use;
     # STUDIO_SCRATCH is the folder AGENTS.md tells agents to put worktrees, frames and part renders in).

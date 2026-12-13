@@ -7,6 +7,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import mini_repair as mr  # noqa: E402
@@ -28,7 +29,9 @@ class Repos(unittest.TestCase):
         self._home = mr.HOME
         mr.HOME = self.home
         env = {"GIT_AUTHOR_NAME": "t", "GIT_AUTHOR_EMAIL": "t@t", "GIT_COMMITTER_NAME": "t", "GIT_COMMITTER_EMAIL": "t@t"}
-        os.environ.update(env)
+        identity_env = patch.dict(os.environ, env)
+        identity_env.start()
+        self.addCleanup(identity_env.stop)
         self.origin = t / "origin.git"
         sh(t, "init", "-q", "--bare", "-b", "main", str(self.origin))
         seed = t / "seed"
