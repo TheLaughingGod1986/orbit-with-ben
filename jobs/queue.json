@@ -526801,21 +526801,35 @@
           "at": "2026-12-13T04:12Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T04:13Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: J5684 ruling 7665689838 read; NAS hybrid_v01 has only t01 per row (no alt takes)"
         }
       ],
-      "remaining_action": "Apply accepted scene references and HOS desk ruling 7665689838; preserve zero-generation scope and return missing-pixel requests",
+      "remaining_action": "Hashing the 38 original inputs and checking NAS for alternative takes",
       "due": "2026-12-13T18:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Fix the surgery scenes while preserving the narration and timing",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-13T04:12Z",
+        "of": 5,
+        "at": "2026-12-13T04:13Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Hash 38 inputs + apply J5684 facts",
+          "Search approved assets per row",
+          "Native-window fixes (P1:04a, P3:06a evidence)",
+          "Missing-pixel request for remaining rows",
+          "Manifest + J5662 handoff"
+        ],
+        "note": "J5684 ruling 7665689838 read; NAS hybrid_v01 has only t01 per row (no alt takes)"
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5669",
