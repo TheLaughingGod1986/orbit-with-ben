@@ -535326,20 +535326,32 @@
           "at": "2026-12-13T11:01Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T11:01Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Review privacy and publish the historical Seabees ruling with the studio identity",
+      "remaining_action": "Reading J5288 review branch diff for privacy",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Publishing the Seabees script review so its rewrite can continue",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-13T11:01Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read diff + privacy review",
+          "Clean worktree commit",
+          "Open PR",
+          "Record on job"
+        ]
+      },
+      "taskKeys": [
+        "OWB:032"
+      ]
     },
     {
       "id": "J5766",
