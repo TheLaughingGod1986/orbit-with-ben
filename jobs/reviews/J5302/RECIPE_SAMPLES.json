@@ -1,0 +1,104 @@
+{
+  "status": "RECIPE SAMPLES ONLY; NOT ENROLLED OR APPROVED",
+  "source": "File_Video_-_Nasa_s_New_Horizons_-_Pluto_Flyby_14_7_2015__51718116305_.webm.webm",
+  "source_sha256": "993979846dcbf0246a34de47af1bc5e7ed96fd10322e235681af8c8df82269ca",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "width": 1920,
+        "height": 1080,
+        "sample_aspect_ratio": "1:1",
+        "display_aspect_ratio": "16:9",
+        "avg_frame_rate": "25/1"
+      }
+    ],
+    "format": {
+      "duration": "59.687000"
+    }
+  },
+  "framing_version": 2,
+  "framing": {
+    "operations": [
+      {
+        "op": "scale",
+        "width": 3456,
+        "height": 1944,
+        "interpolation": "lanczos"
+      },
+      {
+        "op": "crop",
+        "x": 1180,
+        "y": 12,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "op": "setsar",
+        "num": 1,
+        "den": 1
+      },
+      {
+        "op": "fps",
+        "num": 30,
+        "den": 1
+      }
+    ],
+    "output": [
+      1080,
+      1920
+    ],
+    "portrait_width": "exact"
+  },
+  "vo_sha256": "259ecfd7515367ac6812d140195d0cbf36082fa925fd4dd226358559461353fb",
+  "words_sha256": "5300ad6c02995144663bc12d14b5ad1bf1c81043a65470b684779b5bba1b8941",
+  "last_vo_word": 22.94,
+  "samples": [
+    {
+      "sample": "opening",
+      "offset": 22.0,
+      "frames": 74,
+      "sha256": "a8d49d419fca1ca602b2036bc5aa9b5416c56004b3b867bf9a2a1c6163d40302",
+      "comparisons": [
+        {
+          "sample_s": 0.0,
+          "mae": 0.0636,
+          "source_sample_sha256": "23b8d35bc04a40c165d886045da3f0329f4e342db3c736c7ecec7fb5c7522a19",
+          "near_black_fraction": 0.0
+        },
+        {
+          "sample_s": 2.4266666666666667,
+          "mae": 5.9171,
+          "source_sample_sha256": "79ad2f025891945f05200a01149b2a7a6ea5f87abba3913c144b7cdb7fc116d0",
+          "near_black_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "sample": "return",
+      "offset": 21.4,
+      "frames": 18,
+      "sha256": "8bae9393395a23d82553eaab612f2bb2b62772e3d7cee260146444315521d66a",
+      "comparisons": [
+        {
+          "sample_s": 0.0,
+          "mae": 0.0709,
+          "source_sample_sha256": "45a7c9240b74e31ad3af3c4840a3750a67411eb638b8e1207ca5572b81c973aa",
+          "near_black_fraction": 0.0
+        },
+        {
+          "sample_s": 0.5599999999999999,
+          "mae": 0.1914,
+          "source_sample_sha256": "1fe83bcaec2a6b86e07831ba54ccdfcb25d283930327bfd4f19c67ca5bbd15a8",
+          "near_black_fraction": 0.0
+        }
+      ]
+    }
+  ],
+  "pending": [
+    "Complete portable builder and exact full cuts list",
+    "Independent exact-cut duration enrollment review and merge",
+    "New master, seven unchanged gates and independent media review"
+  ]
+}
