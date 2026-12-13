@@ -537009,15 +537009,20 @@
           "at": "2026-12-13T12:51Z",
           "by": "claudecode",
           "what": "step 3 of 5 done: PR1065 at 8960d6d3: shared current_state_checks in both real-copy tests + both-state synthetic test; review_check exit 0, 43 tests, no skip; check_all pass"
+        },
+        {
+          "at": "2026-12-13T12:53Z",
+          "by": "claudecode",
+          "what": "step 5 of 5 done: Both heads pushed: PR1063 81340121, PR1065 8960d6d3; evidence tracked"
         }
       ],
-      "remaining_action": "Finish PR1063 evidence and push both heads",
+      "remaining_action": "Parked for independent non-producer review, then Chief",
       "kind": "assembly",
       "plain": "Fix the archive safety checks and finish the ledger regression tests",
       "progress": {
-        "step": 3,
+        "step": 5,
         "of": 5,
-        "at": "2026-12-13T12:51Z",
+        "at": "2026-12-13T12:53Z",
         "by": "claudecode",
         "plan": [
           "Preflight fail-closed scans",
@@ -537026,7 +537031,7 @@
           "Regenerate evidence",
           "Push heads + hand off"
         ],
-        "note": "PR1065 at 8960d6d3: shared current_state_checks in both real-copy tests + both-state synthetic test; review_check exit 0"
+        "note": "Both heads pushed: PR1063 81340121, PR1065 8960d6d3; evidence tracked"
       },
       "taskKeys": [
         "HOS:013"
