@@ -112,6 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5739 | mini | blocked | codex | – | 015 upload · studio · FOH 015: assess completed 12-13 Dec stranger traffic after sparse seven-day read |  |
 | J5741 | cloud | open | – | – | assembly · J5650 follow-up: cloud fresh-clone acknowledgement before HOS writes |  |
 | J5742 | any | claimed | codex | 2026-12-13T10:33Z | 011 picture · for codex · chief · Independent Chief review of J5729 surgery starts |  |
+| J5743 | mini | open | – | – | 011 picture · for claudecode · chart · HOS 011 Squire guide and missing receipt repair | J5742 |
 
 Recently finished:
 
