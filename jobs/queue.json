@@ -533905,13 +533905,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-13T09:24Z",
-      "eta": "2026-12-13T09:54Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-13T08:52Z",
-      "result": "",
+      "result": "Chief publication review accepted: PR1963 merged to main ad49f0a04f55868ddf013be3fcbb484557b12de0; GitHub MERGED verified. Whole six-file diff matches existing trusted ruling 7669272054. JSON/whitespace/core/4 audit/13 privacy checks passed; existing empty-hosted-check exception applied only to these review records. J5747 publication satisfied but still waits on J5748 independent acceptance after J5754 repair; J5730 remains held to 12:00Z for corrected still and independent acceptance. No new production PASS or spend.",
       "history": [
         {
           "at": "2026-12-13T08:52Z",
@@ -533962,6 +533962,11 @@
           "at": "2026-12-13T09:24Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T09:24Z",
+          "by": "codex",
+          "what": "done: Chief publication review accepted: PR1963 merged to main ad49f0a04f55868ddf013be3fcbb484557b12de0; GitHub MERGED verified. Whole six-file diff matches existing trusted ruling 7669272054. JSON/whitespace/core/4 audit/13 privacy checks passed; existing empty-hosted-check exception applied only to these review records. J5747 publication satisfied but still waits on J5748 independent acceptance after J5754 repair; J5730 remains held to 12:00Z for corrected still and independent acceptance. No new production PASS or spend."
         }
       ],
       "remaining_action": "Parked for Chief merge of PR #1963",
@@ -533987,7 +533992,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "ad49f0a04f55868ddf013be3fcbb484557b12de0"
     },
     {
       "id": "J5750",
