@@ -538614,9 +538614,14 @@
           "at": "2026-12-13T16:04Z",
           "by": "claudecode",
           "what": "step 1 of 3 done: Ruling 0a55c48c0d was local only; privacy check: 3 jobs/reviews files, no secrets/personal email, role identity, NAS paths match 444 existing reviews on main"
+        },
+        {
+          "at": "2026-12-13T16:05Z",
+          "by": "claudecode",
+          "what": "step 3 of 3 done: Draft PR #1976 opened with exact SHA 0a55c48c0d; J5737 wait recorded PART MET (last_recheck J5800), check-at 22:00Z"
         }
       ],
-      "remaining_action": "Push ruling 0a55c48c0d, open draft PR, record recheck on J5737",
+      "remaining_action": "Chief: merge PR #1976 and close J5737",
       "kind": "review",
       "recheck_of": "J5737",
       "due": "2026-12-13T17:00:11+00:00",
@@ -538630,16 +538635,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-13T16:04Z",
+        "at": "2026-12-13T16:05Z",
         "by": "claudecode",
         "plan": [
           "Check condition + privacy",
           "Publish ruling branch + PR",
           "Record recheck + report"
         ],
-        "note": "Ruling 0a55c48c0d was local only; privacy check: 3 jobs/reviews files, no secrets/personal email, role identity, NAS pat"
+        "note": "Draft PR #1976 opened with exact SHA 0a55c48c0d; J5737 wait recorded PART MET (last_recheck J5800), check-at 22:00Z"
       },
       "taskKeys": [
         "HOS:011"
