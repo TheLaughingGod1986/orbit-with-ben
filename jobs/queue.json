@@ -1,5 +1,5 @@
 {
-  "next_id": 5812,
+  "next_id": 5813,
   "jobs": [
     {
       "id": "J0001",
@@ -533199,6 +533199,11 @@
           "at": "2026-12-13T13:11Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-13T19:15:00Z"
+        },
+        {
+          "at": "2026-12-13T19:20Z",
+          "by": "relay",
+          "what": "condition verification queued: J5812"
         }
       ],
       "remaining_action": "Await corrected Morton picture and independent acceptance; two Wells starts accepted",
@@ -533224,10 +533229,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (J5780, 13 Dec 13:15Z). J5746 ruling published (OWB PR1963 merged): P3:03b 2b2509c3 + P3:04b b6e2c848 accepted; P3:06a cc2161ec FIX. Still missing: (1) J5748 independent non-producer acceptance of HOS PR1060 head e5afdfeeb136 driver df213a8e is still blocked: PR1060 OPEN, 0 reviews, no acceptance job queued (Chief to queue or run it); (2) J5747 corrected Morton P3:06a v02 is still open, no Create; (3) independent still acceptance of that v02. Parent stays held; no Create, no video/stage PASS.",
-        "check_at": "2026-12-13T19:15:00Z",
+        "check_at": "2026-12-13T20:20:46+00:00",
         "last_recheck": "J5780",
         "checked_at": "2026-12-13T13:11:17+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5812"
       },
       "escalated_at": "2026-12-13T09:16Z"
     },
@@ -539735,6 +539741,37 @@
           "Record wait and finish"
         ]
       }
+    },
+    {
+      "id": "J5812",
+      "title": "Verify condition for J5730",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5730: NOT MET (J5780, 13 Dec 13:15Z). J5746 ruling published (OWB PR1963 merged): P3:03b 2b2509c3 + P3:04b b6e2c848 accepted; P3:06a cc2161ec FIX. Still missing: (1) J5748 independent non-producer acceptance of HOS PR1060 head e5afdfeeb136 driver df213a8e is still blocked: PR1060 OPEN, 0 reviews, no acceptance job queued (Chief to queue or run it); (2) J5747 corrected Morton P3:06a v02 is still open, no Create; (3) independent still acceptance of that v02. Parent stays held; no Create, no video/stage PASS.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5730 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-13T19:20Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T19:20Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await corrected Morton picture and independent acceptance; two Wells starts accepted",
+      "kind": "review",
+      "recheck_of": "J5730",
+      "due": "2026-12-13T20:20:46+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
