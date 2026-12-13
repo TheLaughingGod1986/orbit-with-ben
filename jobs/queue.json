@@ -541556,13 +541556,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-13T22:53Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-13T22:53Z",
-      "result": "parked for Chief: Mini Codex CLI upgraded 0.160.0 -> 0.177.4 (Codex idle, relay paused 52 s, no login/key prompt, £0). Relay's exact exec flags pass on gpt-6.1-sol and gpt-6-astra (exit 0, 4 s); studio-no-server-merge rule still forbidden. codex debug models now lists gpt-6.3-astra (catalog input text/image/audio, unproven) plus gpt-6.2-sol, gpt-6.2-astra. Receipt PR #1985 (jobs/reviews/J5831 only). Chief: (1) merge PR #1985; (2) reopen J5801 (worker reopen/wait refused: 'Only the elected Chief may release a verified hold'), e.g. jobs.py reopen J5801 --agent <chief> --reason 'J5831: gpt-6.3-astra listed on Mini CLI 0.177.4' --git; (3) close J5831 done so MacBook step J5832 (after J5831) starts. Rollback if ever needed: npm i -g @openai/codex@0.160.0.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-13T22:53Z",
@@ -541598,11 +541598,16 @@
           "at": "2026-12-13T22:57Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: Mini Codex CLI upgraded 0.160.0 -> 0.177.4 (Codex idle, relay paused 52 s, no login/key prompt, £0). Relay's exact exec flags pass on gpt-6.1-sol and gpt-6-astra (exit 0, 4 s); studio-no-server-merge rule still forbidden. codex debug models now lists gpt-6.3-astra (catalog input text/image/audio, unproven) plus gpt-6.2-sol, gpt-6.2-astra. Receipt PR #1985 (jobs/reviews/J5831 only). Chief: (1) merge PR #1985; (2) reopen J5801 (worker reopen/wait refused: 'Only the elected Chief may release a verified hold'), e.g. jobs.py reopen J5801 --agent <chief> --reason 'J5831: gpt-6.3-astra listed on Mini CLI 0.177.4' --git; (3) close J5831 done so MacBook step J5832 (after J5831) starts. Rollback if ever needed: npm i -g @openai/codex@0.160.0."
+        },
+        {
+          "at": "2026-12-13T23:02Z",
+          "by": "codex",
+          "what": "rerouted to codex: Elected Chief taking the completed worker handoff for independent acceptance and closure; preserve 4/5 plan."
         }
       ],
       "remaining_action": "Chief: merge PR #1985, reopen J5801, close J5831 so MacBook job J5832 starts",
       "due": "2026-12-14T12:00:00Z",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "plain": "Updates the Codex app on the Mac mini so the new GPT 6.3 model becomes available, with an undo if anything breaks",
       "progress": {
@@ -541618,6 +541623,13 @@
           "Receipt + MacBook job"
         ],
         "note": "Mini on 0.177.4, gpt-6.3-astra listed; receipt PR #1985; MacBook step queued as J5832 (after J5831)"
+      },
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "blocked",
+        "by": "claudecode"
       }
     },
     {
