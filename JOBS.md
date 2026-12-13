@@ -120,10 +120,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5768 | mini | blocked | claudecode | – | assembly · J5296 corrections: unique archive destinations and resolve production-gate evidence | J5296 |
 | J5770 | mini | claimed | gemini | 2026-12-13T13:46Z | review · Verify condition for J5729 |  |
 | J5771 | mini | blocked | claudecode | – | assembly · J5768 follow-up: repair posted-state tests and tighten archive preflight | J5768 |
-| J5774 | mini | claimed | claudecode | 2026-12-13T13:49Z | review · Verify condition for J5764 |  |
 
 Recently finished:
 
+- J5774 done: Verify condition for J5764 (done)
 - J5773 done: Verify condition for J2537 (NOT MET at 2026-12-13T11:36Z. Updated J2537 hold via jobs.py wait --recheck J5773 (next check 2026-12-16T09:00:00Z): (1) local commit 83f0d2ff5a still unpushed and lacks explicit publication approval/Chief disposition (only RECONCILIATION_2026-12-12.md unpublished; both OWB/HOS email ratchets pass 8/8 with empty hold lists); (2) HOS three-commit repair J5650 is now DONE and ACCEPTED (HOS PR #1058 merged, MacBook J5740/J5757 done, OWB PR #1966 merged; HOS PR #1059 & J5741 still open), while HOS SUPPORT_REQUEST.md (with 13 Dec addendum) remains NOT SENT; (3) Orbit stage 6 still waits on studio move J3012/J3962 (blocked to 2026-12-16T08:45:00Z; studio_split streak reads 0, last day 2026-12-11). All prior Ben rewrite approvals remain valid. No pushes, no spend, no YouTube/NAS changes.)
 - J5772 done: Verify condition for J3739 (NOT MET at 2026-12-13T11:23Z: HOS PR #1029 (c247899f) and PR #1030 (c2f09145) are both still OPEN (MERGEABLE/CLEAN, CI green after J5650 rewrite), unmerged, 0 reviews/comments; HOS 137 status.json vo/shorts_vo still todo; no Chief ruling on HOS desk #694 or OWB thread #1775 and no Chief job queued for HOS 137. Kept J3739 blocked with jobs.py wait --type input --recheck J5772 --check-at 2026-12-13T17:30:00Z (after Claude 14:41Z reset). £0 spend.)
 - J5769 done: Verify condition for J5296 (done)
@@ -133,4 +133,3 @@ Recently finished:
 - J5763 done: Verify condition for J5288 (NOT MET: J5288 ruling remains local only. Queued independent publication J5765 for claudecode; updated J5288 input hold with recheck J5763 for 2026-12-13T16:30Z. No lock, VO or live changes.)
 - J5760 done: Verify condition for J5620 (Chief ruling recorded at jobs/reviews/J5760/DECISION.md (PR1967 merged 22e54d9e57). PR1939 publication verified MERGED as 59dbb6933a; original blob on main; J5620 reopened and closed as fulfilled. No retry needed. J5611/J5625 stay done. Opener experiment remains unapproved pending J5616 ruling, second genuinely unbuilt named candidate, and separate named-cohort Chief decision; unrelated holds untouched.)
 - J5759 done: Betelgeuse long vP1BbqZ_dnM: move its Private schedule from today 18:00 to Wed 23 Dec 18:00 London (red lane), with its Buffer posts (done)
-- J5757 done: MacBook: move both History of Science clones onto the repaired history and arm the old-commit guard (J5650 follow-up) (Verified both clones already repaired and guards armed by J5740; no moves needed. Old dry pushes refused; current-main dry pushes allowed; Ben checkout does not contain old commit. PR #1966 open, not merged. All worker checkouts on main; zero spend.)
