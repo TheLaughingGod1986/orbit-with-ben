@@ -533540,13 +533540,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-13T08:48Z",
-      "eta": "2026-12-13T10:48Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T08:48Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j5730-chief-review codex/j5730-chief-review",
       "history": [
         {
           "at": "2026-12-13T08:48Z",
@@ -533567,6 +533567,11 @@
           "at": "2026-12-13T08:51Z",
           "by": "codex",
           "what": "step 3 of 3 done: Ruling committed 672ad3868a; J5747 correction depends on J5748 independent code acceptance. J5730 held to 12:00Z. Push rejected by automatic review; handing finished branch to authorized publication route."
+        },
+        {
+          "at": "2026-12-13T08:51Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/j5730-chief-review codex/j5730-chief-review"
         }
       ],
       "remaining_action": "Publish completed review records through Claude Code privacy review",
@@ -533587,7 +533592,12 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j5730-chief-review codex/j5730-chief-review",
+        "check_at": "2026-12-13T14:51:33+00:00"
+      }
     },
     {
       "id": "J5747",
