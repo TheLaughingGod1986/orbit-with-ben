@@ -132,6 +132,11 @@ def unsafe_post(text: str, *, from_file: bool) -> str | None:
     """Why this text must not be posted, or None. 11 Nov 2026: a report passed on the command line with
     backticks in it ran as shell commands, and 35 KB of the Mini's environment, with a local session
     token, went onto the public thread. Reports go in a file; a dump is refused either way."""
+    from personal_email import refuse_personal_email
+    try:
+        refuse_personal_email(text)
+    except ValueError as exc:
+        return str(exc) + " Nothing was posted."
     if sum(1 for line in text.splitlines() if re.match(r"[A-Z_][A-Z0-9_]*=", line)) >= ENV_LINES:
         return ("this looks like a shell environment, not a report. Nothing was posted. Write the report to a "
                 "file and post it with: post -f <file>")

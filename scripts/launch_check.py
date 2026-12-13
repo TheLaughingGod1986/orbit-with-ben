@@ -237,6 +237,8 @@ def with_reading(rec: dict | None, slug: str, video: dict, reading: dict, faults
 def save_record(slug: str, rec: dict) -> pathlib.Path:
     from engine_guard import require_active
     require_active()
+    from personal_email import refuse_personal_email
+    refuse_personal_email(rec)
     path = record_path(slug, rec["id"])
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(rec, indent=2) + "\n")
@@ -894,6 +896,12 @@ def main(argv=None) -> int:
     sub.add_parser("report", help="every checked video, and what the weak starts share")
     sub.add_parser("panel", help="the board's First day panel, as JSON")
     args = ap.parse_args(argv)
+    from personal_email import refuse_personal_email
+    if args.cmd in ("record", "note"):
+        try:
+            refuse_personal_email(vars(args))
+        except ValueError as exc:
+            ap.error(str(exc))
     now = dt.datetime.now(dt.timezone.utc)
 
     if args.cmd == "due":

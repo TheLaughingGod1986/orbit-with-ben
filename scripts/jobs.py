@@ -73,6 +73,9 @@ QUICK_MIN = 60
 LONDON = ZoneInfo("Europe/London")
 
 
+from personal_email import refuse_personal_email
+
+
 def now():
     return studio.now()
 
@@ -154,6 +157,7 @@ def london_hm(stamp: str) -> str:
 def do_add(data: dict, *, title: str, needs: str, body: str, by: str, at: dt.datetime, ref: str = "", film: str = "",
            stage: str = "", after: str = "", repo: str = "", eta_min: int = DEFAULT_ETA, for_agent: str = "",
            kind: str = "", model: str = "", not_before: str = "", reset: str = "", due: str = "", action: str = "", requires=None) -> dict:
+    refuse_personal_email((title, body, action, ref))
     requirements = workflow.capability_names(requires)
     repo = repo or channels.default()
     if needs not in NEEDS:
@@ -1021,6 +1025,7 @@ def swap_readback_problem(job: dict, at: dt.datetime, folder: pathlib.Path | Non
 
 
 def do_done(job: dict, agent: str, result: str, at: dt.datetime, ref: str = "") -> None:
+    refuse_personal_email(result)
     _mine(job, agent)
     require_chief(job, agent, at)
     problem = swap_readback_problem(job, at)
@@ -1051,6 +1056,7 @@ def do_records_merged(job: dict, agent: str, result: str, at: dt.datetime) -> No
 
 
 def do_block(job: dict, agent: str, reason: str, at: dt.datetime) -> None:
+    refuse_personal_email(reason)
     _mine(job, agent)
     asks_ben = bool(re.search(r"(?:needs?|waiting for|await(?:s|ing)?|park(?:ed)? for) Ben\b|\bBen(?:'s)? (?:OK|yes|approval)", reason, re.I))
     if asks_ben and not job.get("awaits_ben") and job.get("needs") != "ben" and not ben_gate(reason):
@@ -1064,6 +1070,7 @@ def do_block(job: dict, agent: str, reason: str, at: dt.datetime) -> None:
 
 
 def do_release(job: dict, agent: str, note: str, at: dt.datetime) -> None:
+    refuse_personal_email(note)
     _mine(job, agent)
     job.update(status="open", by="", since="", eta="")
     log(job, at, agent, "released" + (": " + note if note else ""))
@@ -1096,6 +1103,7 @@ def do_progress(job: dict, agent: str, step: int, of: int, at: dt.datetime, note
     finished step: `progress J0130 --step 3 --of 8` = 3 of 8 steps done. The page turns it into % done and an ETA from
     the pace so far. Kept across a release (the next run carries on from it); cleared when the job is reopened.
     Allowed on a job the agent holds, or an open one it released between steps."""
+    refuse_personal_email((note, films, action, plan))
     require_chief(job, agent, at)
     if of < 1 or step < 0 or step > of:
         raise ValueError(f"--step {step} --of {of}: need 0 <= step <= of and of >= 1")
@@ -1635,6 +1643,12 @@ def main(argv=None) -> int:
     for p in sub.choices.values():
         p.add_argument("--git", action="store_true")
     args = ap.parse_args(argv)
+    try:
+        refuse_personal_email(vars(args))
+        if getattr(args, "body_file", None):
+            refuse_personal_email(args.body_file.read_text())
+    except ValueError as exc:
+        ap.error(str(exc))
     at = now()
     heartbeat(getattr(args, "agent", ""))
 
