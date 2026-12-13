@@ -541094,13 +541094,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-13T22:31Z",
-      "eta": "2026-12-14T00:31Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-13T22:30Z",
-      "result": "",
+      "result": "J5678 condition verified NOT MET at 22:35Z: J5668 still blocked (PR #1047 OPEN), upstream HOS 011 chain incomplete (J5717/J5718/J5729/J5730/J5734/J5737/J5744/J5748 blocked; J5720/J5747/J5752/J5669 open), no new corrected plates on NAS, HOS PR #1050 OPEN. Updated J5678 wait hold with --type input --recheck J5826 --check-at 2026-12-14T04:30:00Z. GBP 0, 0 credits, no generation/upload/PASS.",
       "history": [
         {
           "at": "2026-12-13T22:30Z",
@@ -541141,6 +541141,11 @@
           "at": "2026-12-13T22:34Z",
           "by": "gemini",
           "what": "step 4 of 4 done: Condition NOT MET verified; J5678 hold updated with --recheck J5826 (next check 2026-12-14T04:30:00Z). Finishing J5826 and posting reports."
+        },
+        {
+          "at": "2026-12-13T22:35Z",
+          "by": "gemini",
+          "what": "done: J5678 condition verified NOT MET at 22:35Z: J5668 still blocked (PR #1047 OPEN), upstream HOS 011 chain incomplete (J5717/J5718/J5729/J5730/J5734/J5737/J5744/J5748 blocked; J5720/J5747/J5752/J5669 open), no new corrected plates on NAS, HOS PR #1050 OPEN. Updated J5678 wait hold with --type input --recheck J5826 --check-at 2026-12-14T04:30:00Z. GBP 0, 0 credits, no generation/upload/PASS."
         }
       ],
       "remaining_action": "Done",
