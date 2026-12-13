@@ -243164,14 +243164,19 @@
           "at": "2026-12-13T09:35Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-13T09:35Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Revalidated 09:45Z: softBlock null; 21 env vars all Preview-only (0 Prod/Dev); DATABASE_URL+DIRECT_URL same isolated Neon endpoint calm-sea-27242143 (DIRECT_URL==UNPOOLED); PUBLISHING_DRY_RUN=true; Production deploy still dpl_67ao5AXa."
         }
       ],
-      "remaining_action": "Revalidate Preview-only env and isolation before deploying",
+      "remaining_action": "Deploy hosted Preview build from current HOS main",
       "kind": "assembly",
       "plain": "Tests the updated History of Science website safely and investigates its broken home page.",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
         "at": "2026-12-13T09:35Z",
         "by": "claudecode",
@@ -243180,7 +243185,8 @@
           "Deploy hosted Preview build",
           "Smoke checks login/denial/auth",
           "Evidence PR + hand to Chief"
-        ]
+        ],
+        "note": "Revalidated 09:45Z: softBlock null; 21 env vars all Preview-only (0 Prod/Dev); DATABASE_URL+DIRECT_URL same isolated Neo"
       }
     },
     {
