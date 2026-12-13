@@ -527120,13 +527120,13 @@
       "stage": "script",
       "after": "J5674",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-12T23:52Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T23:02Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j5675-hos011 codex/j5675-hos011-opening-lock",
+      "result": "",
       "history": [
         {
           "at": "2026-12-12T23:02Z",
@@ -527177,35 +527177,19 @@
           "at": "2026-12-13T00:21Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-13T03:15:00Z"
+        },
+        {
+          "at": "2026-12-13T02:24Z",
+          "by": "codex",
+          "what": "reopened: J5683 Chief ruling recorded: evidence-only PR1041 merged and GitHub verified at 509bedfcb5d736fa896241164188ba2f66b7bf51; publication condition now MET, so remove only that hold. Resume existing Chief lock review of J5681 PR1039 v05 DRAFT: direct quote checks, >=90 script and episode gates, exact opening-only TTS/Scribe budget against fresh balance and commitments. No script lock or spend approval from J5683; J5676 dependency and J4643/J4644 acceptance gates remain. Prior plan was 3/4; remaining step is record lock or precise hold."
         }
       ],
       "remaining_action": "Publish J5675 evidence via J5683 (Claude Code), then Chief reviews PR #1039 (J5681 v05 DRAFT) for script lock and bounded VO budget",
       "kind": "chief",
       "plain": "Approve the checked anesthesia opening and voice recording limits",
-      "progress": {
-        "step": 3,
-        "of": 4,
-        "at": "2026-12-13T00:08Z",
-        "by": "codex",
-        "plan": [
-          "Read repaired opening and findings",
-          "Verify sources and script gates",
-          "Check bounded recording budget",
-          "Record lock or precise hold"
-        ],
-        "note": "Source checks and bounded draft budget recorded; script REJECT87.6 and episode BLOCK; J5681 owns repair. Local commit ab"
-      },
       "taskKeys": [
         "HOS:011"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j5675-hos011 codex/j5675-hos011-opening-lock (NOT MET at 2026-12-13T00:20Z: commit abe061715f is local-only, not on HOS origin, no PR; J5683 open/unclaimed while claudecode is down until 2026-12-13T03:00Z. Note: J5681 repaired v05 DRAFT is open at HOS PR #1039 for Chief lock review once J5675 publication completes.)",
-        "check_at": "2026-12-13T03:15:00Z",
-        "last_recheck": "J5682",
-        "checked_at": "2026-12-13T00:21:51+00:00",
-        "checked_by": "gemini"
-      }
+      ]
     },
     {
       "id": "J5676",
