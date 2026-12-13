@@ -1,5 +1,5 @@
 {
-  "next_id": 5829,
+  "next_id": 5830,
   "jobs": [
     {
       "id": "J0001",
@@ -541343,6 +541343,35 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J5829",
+      "title": "HOS Content Ops: close holding matcher bypasses and assert HTTP regression probes",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Codex covering J5825 as elected acting Chief, 13 Dec 2026.\n\nRuling: REQUEST CHANGES on HOS PR #1068, head 006dc15d7c289ed09b880097bd7100923adc26ca. Keep J5825 held. Do not merge or deploy this head.\n\nThe holding page, plain layout, early route guard and hosted dry-run value matrix match the intended design. The worker evidence records 336/336 Vitest tests and a separate full check_all run ending ALL CHECKS PASS (the earlier results.txt check_all=1 was superseded by check_all_full.log). All five required PR checks are green. I independently reran holding-mode and operator-auth tests: 111/111 passed.\n\nBlocking finding: src/proxy.ts excludes _next/static and favicon.ico prefixes from the actual Next matcher. Those requests never reach isHoldingAllowed, so its exact-path and GET/HEAD checks do not enforce the brief. The favicon dot is also unescaped in the matcher. On the worker's built app at this exact clean head, started locally with DATABASE_URL and DIRECT_URL unset:\n- POST /favicon.ico returned 405, without Retry-After or Cache-Control.\n- GET /faviconXico, /favicon.ico/anything and /_next/static-other returned 404 without Retry-After.\n- POST /_next/static/chunks/a.js returned 404 without Retry-After.\n- Controls: GET / returned 200 holding with no-store; POST / and GET /go/ returned 503 with Retry-After 3600 and no-store; GET /legal/privacy returned 200 and POST returned the required 503.\n\nThese are demonstrated guard/contract failures, not evidence of a database connection or data disclosure. The existing unit tests invoke proxy directly, bypassing Next's matcher, so they do not catch this gap.\n\nRequired follow-up: repair the real matcher/guard boundary so every restricted method and near-miss path is refused before handling, retaining GET/HEAD access to genuine static build assets, exact favicon and approved pages. Preserve configured local authentication and redirect behavior. Add assertion-based HTTP integration tests against the built server covering the cases above, actual CSS/JS/font assets, POST/OPTIONS/DELETE to static/favicon paths, root/login server actions, legal/API/OAuth/go routes, absent and whitespace-only DATABASE_URL. The tests must fail with nonzero exit status when any expected status/header is wrong; the existing probes.sh prints observations but does not assert them. Keep a no-connection sentinel and assert its count is zero.\n\nRerun typecheck, lint, full Vitest against a disposable database, full check_all, database-free build/start and configured-mode regressions; attach exact-head evidence, then return for Chief review. The correction may update the existing PR with ordinary commits, no force push. This is a code-only follow-up: no deployment, environment change, real database, OAuth/account action, migration/schema change, affiliate activation or spend. Preview/Production validation remains a separate later decision after code approval.\n\nNo Ben action is needed. The original remains held for the linked correction and subsequent code review; it is not a film-stage PASS.\n\nThread read to #7681804683.\n\nThis correction is ready now. Do not depend on J5825 completing: J5825 remains held until this correction is reviewed. Finish by reporting the new exact PR head and evidence to Chief; no worker merge.\n",
+      "ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1068",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-13T22:40Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T22:40Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Repair the request guard and prove restricted requests are refused",
+      "kind": "assembly",
+      "plain": "Fix request filtering on the unused History of Science app"
     }
   ],
   "focus": [
