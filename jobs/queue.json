@@ -539276,20 +539276,29 @@
           "at": "2026-12-13T23:09Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T23:09Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Recheck GPT 6.3 availability, then complete machine probes and matched code comparison",
+      "remaining_action": "Checking which model the installed Codex CLI offers",
       "due": "2026-12-14T18:00:00Z",
       "for": "codex",
       "kind": "assembly",
       "plain": "Tries out the new GPT 6.3 model, including a blind test of whether it can really hear audio and watch video",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-13T23:09Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect installed models and input support",
+          "Run supported smoke and blind tests",
+          "Compare the finished code task",
+          "Record evidence and routing proposal"
+        ]
       }
     },
     {
