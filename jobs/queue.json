@@ -1,5 +1,5 @@
 {
-  "next_id": 5825,
+  "next_id": 5826,
   "jobs": [
     {
       "id": "J0001",
@@ -540896,6 +540896,35 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J5825",
+      "title": "HOS Content Ops: implement database-free holding mode and hosted dry-run guard",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Codex covering J5788 as elected acting Chief, 13 Dec 2026.\n\nDecision: accept Option A, database-free holding mode, for implementation in a separate code PR. HOS PR #1066 is merged at 46ceaf56c54c62a482ccb8d6b4cd9b4e3c17c7bb (reviewed head 26e054545d22f0d830cf13413fae92ecb2e0e6cb). This accepts the plan with the refinements below; it grants no deployment authorization or film-stage PASS.\n\nReason: a holding page removes the public runtime errors without adding a database, copying local operator records or enabling hosted publishing. Option B creates unnecessary state and access risks; Option C leaves the error. The plan's dated Production configuration findings are accepted as J5787 evidence, not represented as fresh probes in this review. Pricing/plan assumptions in its unchosen Option B are not approval to provision anything.\n\nImplementation refinements (these govern wherever the proposal differs):\n- Detect missing or whitespace-only DATABASE_URL without invoking getEnv or querying Prisma. The complete root layout must render a plain holding page with no operator navigation or data-dependent banner/query; changing page.tsx alone is insufficient because layout.tsx currently wraps it in AppShell.\n- Place the holding guard before isPublicPath. The current helper explicitly bypasses /go/*; preserving that ordering would let redirects reach the database. Permit only exact static assets, GET/HEAD /, /login, and legal routes that are verified database-free. No broad /legal* prefix that accidentally admits another route. Block DB pages, every API including OAuth/auth callbacks and /go (with or without trailing slash) before route handlers, all methods; use 503 and Retry-After, with no-store responses. No POST/server-action escape on root or other allowed pages.\n- Static notice copy: \"History of Science Content Ops is unavailable here. The studio manages production locally.\" Keep internal configuration details out of the public flow.\n- On VERCEL_ENV preview/production, only an explicit trimmed, case-normalized PUBLISHING_DRY_RUN=false permits live mode. Unset, blank, true/1/yes, and unrecognized values all remain dry-run. Preserve documented local CLI behavior; test the whole environment/value matrix. This corrects the proposal's ambiguity around mistyped values.\n- Database-configured local/Preview behavior and existing operator authentication remain unchanged. Holding mode is not a general read-access security fix for a future hosted database. Any hosted real-data deployment still needs its own read-auth gate and decision.\n- Code-only scope: no deployment, env change, provisioning, schema/migration change, database connection or copy, account/OAuth connection, affiliate activation, paid service or spend. Keep automatic git deployment disabled. Even Preview deployment is a separate later scoped decision; the plan's suggested Preview step is not authorized by this review.\n\nRequired evidence: unit/integration route and dry-run tests; clean typecheck/lint; full Vitest using a disposable local database and check_all.sh; database-free build/start probes proving / is 200 holding, restricted routes and methods are 503 (no redirects/no 500), and no Prisma query occurs. Probe actual root layout/static/legal/login behavior, not just isolated helper mocks. Verify configured local app regressions without touching the operator database. Report exact commands and outcomes, then queue Chief code review with Preview/Production validation proposed separately.\n\nReview evidence: full PR diff (one markdown file, 103 lines); current env.ts, proxy.ts, operator-auth.ts, page.tsx, layout.tsx and Prisma initialization inspected. All five required CI checks on plan PR were green; diff whitespace check passed. Local safe_merge.py verified unchanged owner/repo/head, two incoming commits and zero personal-address/object/diff matches or unapproved identities, then confirmed remote main equals the merge. No application tests are claimed for a docs-only decision.\n\nNext: one linked assembly task implements this scope, then returns for Chief code review. No Ben action and no external blocker. No resource, variable, database, account or deployment was changed; no media/publishing operation or spend occurred.\n",
+      "ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1066#issuecomment-7681518385",
+      "film": "",
+      "stage": "",
+      "after": "J5788",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-13T22:19Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T22:19Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Build and test the approved holding page and hosted publishing guard, then return the code for review",
+      "kind": "assembly",
+      "plain": "Make the unused hosted History of Science app show a safe holding page"
     }
   ],
   "focus": [
