@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5717 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011: Make seven reference-bound character anchor starts | J5713 |
 | J5718 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011: Correct eight rejected start stills | J5713 |
 | J5720 | mini | open (after J5717) | – | – | 011 picture · for codex · chief · HOS 011: Review seven character anchors before sibling starts | J5713 |
-| J5728 | mini | open | – | – | studio · Field Order History channel totals read 2026-12-13 |  |
+| J5728 | mini | open | – | – | for codex · studio · `gpt-6.1-sol` · Field Order History channel totals read 2026-12-13 |  |
 | J5729 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011: Recover Long and correct Squire and Simpson anchors | J5717 |
 | J5730 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011: Three sibling starts from accepted Wells and Morton anchors | J5717 |
 | J5734 | mini | blocked | claudecode | – | 011 picture · for claudecode · chart · HOS 011: Prepare four rejected-start geometry guides | J5718 |
