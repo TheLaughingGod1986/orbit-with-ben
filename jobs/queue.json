@@ -541597,17 +541597,22 @@
           "at": "2026-12-13T23:03Z",
           "by": "codex",
           "what": "step 4 of 5 done: Chief review: full receipt diff read; installed CLI is 0.177.4; merge guard still forbids server merges. Existing smoke evidence covers both relay models."
+        },
+        {
+          "at": "2026-12-13T23:05Z",
+          "by": "codex",
+          "what": "step 5 of 5 done: PR1985 merged as f3c718b992; role identity/privacy checks clean. J5801 reopened on fresh catalogue evidence; existing J5832 covers both MacBook slots with idle and rollback gates."
         }
       ],
-      "remaining_action": "Accept the Mini upgrade receipt and release the model tests and MacBook follow-up",
+      "remaining_action": "Record the accepted upgrade and close this handoff",
       "due": "2026-12-14T12:00:00Z",
       "for": "codex",
       "kind": "assembly",
       "plain": "Updates the Codex app on the Mac mini so the new GPT 6.3 model becomes available, with an undo if anything breaks",
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 5,
-        "at": "2026-12-13T23:03Z",
+        "at": "2026-12-13T23:05Z",
         "by": "codex",
         "plan": [
           "Check Codex idle + pause relay",
@@ -541616,7 +541621,7 @@
           "Record model list + release J5801",
           "Receipt + MacBook job"
         ],
-        "note": "Chief review: full receipt diff read; installed CLI is 0.177.4; merge guard still forbids server merges. Existing smoke "
+        "note": "PR1985 merged as f3c718b992; role identity/privacy checks clean. J5801 reopened on fresh catalogue evidence; existing J5"
       },
       "rerouted_from": {
         "needs": "mini",
