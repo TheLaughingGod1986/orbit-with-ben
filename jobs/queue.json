@@ -527256,13 +527256,13 @@
       "stage": "vo",
       "after": "J5675",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-13T02:37Z",
-      "eta": "2026-12-13T04:37Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T23:02Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j5676-hos011-vo codex/j5676-hos011-vo",
       "history": [
         {
           "at": "2026-12-12T23:02Z",
@@ -527293,6 +527293,11 @@
           "at": "2026-12-13T02:45Z",
           "by": "codex",
           "what": "step 3 of 3 done: Recording and evidence complete in HOS commit6f7224c3. NAS hashes verified; repository checks PASS. Audio word checks remain FAIL/conflicting; J5677 must resolve. Public push rejected by automatic review; standing Claude Code publication handoff required."
+        },
+        {
+          "at": "2026-12-13T02:45Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/j5676-hos011-vo codex/j5676-hos011-vo"
         }
       ],
       "remaining_action": "Publish the committed recording evidence, then independently resolve the word-check conflicts",
@@ -527312,7 +527317,12 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j5676-hos011-vo codex/j5676-hos011-vo",
+        "check_at": "2026-12-13T08:45:57+00:00"
+      }
     },
     {
       "id": "J5677",
