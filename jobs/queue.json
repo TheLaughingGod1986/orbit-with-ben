@@ -527708,20 +527708,33 @@
           "at": "2026-12-13T04:49Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T04:52Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Retime the opening and downstream cues to accepted take02 (c75ed10a); apply the J2286 30-50 ms qsin micro-fade on take02's last 50 ms at the join; verify modern flowmeter alignment to Today under J5684 ruling 7665689838",
+      "remaining_action": "Build take02 + original tail derivative WAV with 50 ms micro-fade; verify sample-exact boundary",
       "kind": "assembly",
       "plain": "Fit the corrected opening pictures and captions to the new voice",
       "for": "claudecode",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-13T04:49Z",
+        "of": 5,
+        "at": "2026-12-13T04:52Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Derivative VO with tail micro-fade",
+          "Shift downstream cues by delta",
+          "New opening rows from take02 words",
+          "Collect J5662/J5668 corrected assets",
+          "Hand set to J5669"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5679",
