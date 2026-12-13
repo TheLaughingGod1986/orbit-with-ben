@@ -541573,20 +541573,30 @@
           "at": "2026-12-13T22:53Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T22:53Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Upgrade the Codex CLI to 0.177.4 between runs, prove the relay's calls still work, list the GPT 6.3 id, release J5801",
+      "remaining_action": "Checking no Codex run is active",
       "due": "2026-12-14T12:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Updates the Codex app on the Mac mini so the new GPT 6.3 model becomes available, with an undo if anything breaks",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-13T22:53Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check Codex idle + pause relay",
+          "Install 0.177.4",
+          "Test relay exec flags",
+          "Record model list + release J5801",
+          "Receipt + MacBook job"
+        ]
       }
     }
   ],
