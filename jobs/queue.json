@@ -532191,9 +532191,14 @@
           "at": "2026-12-13T07:05Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T07:09Z",
+          "by": "macbook-2",
+          "what": "step 1 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: J5729 recovers Long and fixes Squire and Simpson; independent acceptance completes the seven starts",
+      "remaining_action": "Inspect J5729 status, PRs, threads, and NAS for P2:08a/P4:09b/P5:04b",
       "kind": "review",
       "recheck_of": "J5717",
       "due": "2026-12-13T08:00:32+00:00",
@@ -532207,12 +532212,15 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-13T07:05Z",
+        "at": "2026-12-13T07:09Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check J5729 status, PRs and NAS evidence",
+          "Update J5717 wait hold or reopen",
+          "Close J5732 and post thread report"
+        ]
       }
     },
     {
