@@ -538059,10 +538059,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-13T15:16Z",
+      "eta": "2026-12-13T17:16Z",
       "created_by": "claude",
       "created_at": "2026-12-13T15:15Z",
       "result": "",
@@ -538071,12 +538071,25 @@
           "at": "2026-12-13T15:15Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-13T15:16Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Fix the shell-hook parsing, resolve the red checks, verify each agent CLI refuses merges, return the PR",
       "due": "2026-12-14T18:00:00Z",
       "kind": "assembly",
-      "plain": "Fixes a gap in the block that stops agents merging through GitHub's own button"
+      "plain": "Fixes a gap in the block that stops agents merging through GitHub's own button",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-13T15:16Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J5795",
