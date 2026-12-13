@@ -541387,13 +541387,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-13T22:44Z",
-      "eta": "2026-12-14T00:44Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T22:40Z",
-      "result": "",
+      "result": "Correction pushed to HOS PR #1068, new head 319f94694bf45899dc3dd8a0c3cda2839ec4c47e (ordinary commits, no force). The proxy matcher exclusion is removed so every request reaches the holding guard. New asserting scripts/holding-http-check.mjs runs on the built server. Exact head: holding 282/0 with DATABASE_URL absent and whitespace-only, sentinel 0 connections; configured 29/0; Vitest 336/336; check_all ALL PASS; typecheck, lint and database-free build rc 0; all 5 PR checks green. Negative control: the old 006dc15d build fails the check (rc 1). Returned to the Chief for code review. No merge, deploy or environment change. J5825 stays held.",
       "history": [
         {
           "at": "2026-12-13T22:40Z",
@@ -541424,6 +541424,11 @@
           "at": "2026-12-13T22:50Z",
           "by": "claudecode",
           "what": "step 4 of 4 done: PR checks all green on 319f9469; evidence comment posted"
+        },
+        {
+          "at": "2026-12-13T22:50Z",
+          "by": "claudecode",
+          "what": "done: Correction pushed to HOS PR #1068, new head 319f94694bf45899dc3dd8a0c3cda2839ec4c47e (ordinary commits, no force). The proxy matcher exclusion is removed so every request reaches the holding guard. New asserting scripts/holding-http-check.mjs runs on the built server. Exact head: holding 282/0 with DATABASE_URL absent and whitespace-only, sentinel 0 connections; configured 29/0; Vitest 336/336; check_all ALL PASS; typecheck, lint and database-free build rc 0; all 5 PR checks green. Negative control: the old 006dc15d build fails the check (rc 1). Returned to the Chief for code review. No merge, deploy or environment change. J5825 stays held."
         }
       ],
       "remaining_action": "Chief code review of PR #1068 head 319f9469",
@@ -541441,7 +541446,8 @@
           "Push + report to Chief"
         ],
         "note": "PR checks all green on 319f9469; evidence comment posted"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1068#issuecomment-7681984720"
     },
     {
       "id": "J5830",
