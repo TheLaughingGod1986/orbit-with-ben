@@ -530957,13 +530957,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-13T05:32Z",
-      "eta": "2026-12-13T07:32Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-13T05:23Z",
-      "result": "",
+      "result": "Condition NOT MET (verified 13 Dec 05:35Z): b0c03a424d365439171dd51b09538034ebe7ce1e (jobs/reviews/J5302/CHIEF_REVIEW.md) remains local-only in /Volumes/MiniWork/scratch/j5302-chief-review on codex/j5302-chief-review (absent from origin and origin/main; 0 PRs); J5716 (for claudecode) is still open/unclaimed; Chief check pending. Open PR #1946 is a partial macbook recipe checkpoint preserving the hold. Kept J5302 blocked via jobs.py wait --type input --recheck J5715 (next check 2026-12-13T06:35:00Z). J4931 untouched; no render approval, upload, spend or media change.",
       "history": [
         {
           "at": "2026-12-13T05:23Z",
@@ -530999,6 +530999,11 @@
           "at": "2026-12-13T05:35Z",
           "by": "gemini",
           "what": "step 3 of 3 done: Recorded unmet condition on J5302 with --type input --recheck J5715 (next check 2026-12-13T06:35:00Z)"
+        },
+        {
+          "at": "2026-12-13T05:35Z",
+          "by": "gemini",
+          "what": "done: Condition NOT MET (verified 13 Dec 05:35Z): b0c03a424d365439171dd51b09538034ebe7ce1e (jobs/reviews/J5302/CHIEF_REVIEW.md) remains local-only in /Volumes/MiniWork/scratch/j5302-chief-review on codex/j5302-chief-review (absent from origin and origin/main; 0 PRs); J5716 (for claudecode) is still open/unclaimed; Chief check pending. Open PR #1946 is a partial macbook recipe checkpoint preserving the hold. Kept J5302 blocked via jobs.py wait --type input --recheck J5715 (next check 2026-12-13T06:35:00Z). J4931 untouched; no render approval, upload, spend or media change."
         }
       ],
       "remaining_action": "Close J5715 and post thread report",
