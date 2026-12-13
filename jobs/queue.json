@@ -463927,9 +463927,14 @@
           "at": "2026-12-13T03:27Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T03:28Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: Restored completed worker plan from history; J5698 verifies published review unchanged, no new media review or PASS."
         }
       ],
-      "remaining_action": "Publishing the completed review through the required privacy review handoff",
+      "remaining_action": "Completed FIX review; loop checker repair then corrected Short remain in linked jobs",
       "for": "codex",
       "kind": "review",
       "plain": "Checking the replacement Pluto Short before it can be approved",
@@ -463940,12 +463945,16 @@
       ],
       "urgent": 5,
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-13T03:27Z",
+        "at": "2026-12-13T03:28Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect source and handovers",
+          "Verify master and review evidence",
+          "Record decision and handoff"
+        ],
+        "note": "Restored completed worker plan from history; J5698 verifies published review unchanged, no new media review or PASS."
       }
     },
     {
