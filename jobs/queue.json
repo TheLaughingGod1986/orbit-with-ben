@@ -527450,9 +527450,14 @@
           "at": "2026-12-13T00:18Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T00:19Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Publish the review evidence and obtain the repaired script before lock",
+      "remaining_action": "Inspecting J5675 job record, history, and publication target",
       "kind": "review",
       "recheck_of": "J5675",
       "due": "2026-12-13T01:09:31+00:00",
@@ -527467,12 +527472,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-13T00:18Z",
+        "of": 4,
+        "at": "2026-12-13T00:19Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J5675 history and records",
+          "Verify scratch branch and PR publication",
+          "Check gates and approvals",
+          "Update J5675 and close J5682"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5683",
