@@ -531819,6 +531819,11 @@
           "at": "2026-12-13T12:01Z",
           "by": "relay",
           "what": "condition verification queued: J5779"
+        },
+        {
+          "at": "2026-12-13T13:07Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-13T18:30:00Z"
         }
       ],
       "remaining_action": "J5729 recovers Long (P2:08a) without Create and corrects Squire (P4:09b) and Simpson (P5:04b); independent Chief acceptance completes the seven starts",
@@ -531843,12 +531848,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "NOT MET at 07:11Z (J5732, PR #1958): J5729 (recover P2:08a without Create, correct P4:09b/P5:04b) is still open/unclaimed; no J5729 PR, NAS files, hashes, or independent Chief acceptance exist. Wait for J5729 publication with exact hashes and independent Chief acceptance (four originals already accepted under PR1954; no blind repeat review).",
-        "check_at": "2026-12-13T13:01:34+00:00",
-        "last_recheck": "J5732",
-        "checked_at": "2026-12-13T07:13:03+00:00",
-        "checked_by": "macbook-2",
-        "recheck_task": "J5779"
+        "condition": "NOT MET at 13:10Z (J5779, claudecode). J5729 is blocked (not done): P2:08a recovered no-Create and KEEP start only under J5742 ruling (HOS PR1061 merged 077571d603, NAS 506c71b9), but P4:09b and P5:04b are not accepted. Squire v02 031b7501 and Simpson v02 7a2d6cd8 were rejected (FIX); no accepted v03 stills exist. Gates still open: J5748 blocked (FIX, HOS PR1060 draft OPEN e5afdfee, no independent acceptance; next check 15:30Z); J5744 Simpson blocked on J5748 (next check 14:04Z); HOS PR1056 draft OPEN 4abfcae6, PR1062 OPEN 957fb597. J5729 own next check 18:00Z. Wait for J5729 publication with exact P4:09b/P5:04b hashes and independent Chief acceptance (four originals already accepted under PR1954; Long accepted under PR1061; no blind repeat review). No generation, spend or Flow use in this check.",
+        "check_at": "2026-12-13T18:30:00Z",
+        "last_recheck": "J5779",
+        "checked_at": "2026-12-13T13:07:41+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
