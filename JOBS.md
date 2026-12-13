@@ -114,11 +114,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5818 | mini | open | – | – | 020 thumbs · for codex · thumb · J5647: rebuild Jupiter and Andromeda challengers |  |
 | J5819 | mini | open (after J5818) | – | – | review · J5647: independent review of rebuilt Jupiter and Andromeda thumbnails |  |
 | J5825 | mini | blocked | claudecode | – | assembly · HOS Content Ops: implement database-free holding mode and hosted dry-run guard | https://github.com/TheLaughingGod1986/history-of-science/pull/1066#issuecomment-7681518385 |
-| J5828 | mini | claimed | claudecode | 2026-12-14T00:40Z | review · Verify condition for J5717 |  |
 | J5829 | mini | open | – | – | assembly · HOS Content Ops: close holding matcher bypasses and assert HTTP regression probes | https://github.com/TheLaughingGod1986/history-of-science/pull/1068 |
 
 Recently finished:
 
+- J5828 done: Verify condition for J5717 (done)
 - J5827 done: Verify condition for J5801 (Condition for J5801 NOT met at 2026-12-13T22:37Z: Mini Codex CLI 0.160.0, models_cache refreshed 22:17Z, model/list (hidden included) = same ten ids, no GPT 6.3. J5801 kept blocked; wait --recheck J5827 recorded, next check 2026-12-14T04:40Z. Chief note: npm @openai/codex latest is 0.177.4; upgrading the CLI may expose GPT 6.3 (not done, Chief call). Probe output ~/_desk/J5827/probe_2235.json.)
 - J5826 done: Verify condition for J5678 (J5678 condition verified NOT MET at 22:35Z: J5668 still blocked (PR #1047 OPEN), upstream HOS 011 chain incomplete (J5717/J5718/J5729/J5730/J5734/J5737/J5744/J5748 blocked; J5720/J5747/J5752/J5669 open), no new corrected plates on NAS, HOS PR #1050 OPEN. Updated J5678 wait hold with --type input --recheck J5826 --check-at 2026-12-14T04:30:00Z. GBP 0, 0 credits, no generation/upload/PASS.)
 - J5824 done: Verify condition for J5744 (done)
@@ -128,4 +128,3 @@ Recently finished:
 - J5820 done: Publish completed J5647 Chief thumbnail decision (No push needed: J5647 decision 68384e4aa7 was already published as PR #1984 (https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1984), merged to main as 81ad2eb94c under the acct-...@example.invalid role identity (author and committer). One-file diff (DECISION.md, 35 lines) checked: no private data. J5647 itself is left open for Chief acceptance; J5818/J5819 untouched.)
 - J5817 done: Verify condition for J5748 (done)
 - J5816 done: Verify condition for J5729 (done)
-- J5815 done: Verify condition for J5646 (Verified J5646 prior ruling, 24-hour clause and continuing critic unavailability. Parent reopened with evidence for administrative omission; no critique or thumbnail PASS. Verification note PR #1983 at 25104d1e5c; merge wrapper held because no CI checks reported.)
