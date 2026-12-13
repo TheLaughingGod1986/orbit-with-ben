@@ -117,6 +117,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5816 | mini | claimed | claudecode | 2026-12-13T23:34Z | review · Verify condition for J5729 |  |
 | J5817 | mini | open | – | – | review · Verify condition for J5748 |  |
 | J5818 | mini | open | – | – | 020 thumbs · for codex · thumb · J5647: rebuild Jupiter and Andromeda challengers |  |
+| J5819 | any | open (after J5818) | – | – | review · J5647: independent review of rebuilt Jupiter and Andromeda thumbnails |  |
 
 Recently finished:
 
