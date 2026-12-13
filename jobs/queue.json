@@ -1,5 +1,5 @@
 {
-  "next_id": 5786,
+  "next_id": 5787,
   "jobs": [
     {
       "id": "J0001",
@@ -536596,6 +536596,11 @@
           "at": "2026-12-13T12:33Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-14T12:00:00Z"
+        },
+        {
+          "at": "2026-12-13T12:35Z",
+          "by": "relay",
+          "what": "condition verification queued: J5786"
         }
       ],
       "remaining_action": "Await independent claims check and corrected picture plan, then Chief lock review",
@@ -536629,7 +536634,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Chief FIX 13 Dec: PR #492 v04 is not lockable. J5783 must independently clear changed claims, then J5784 must repair sentence-level picture cues P10/P20/P28, all-rate absolute timing and current records; elected Chief checks final candidate. Ruling: jobs/reviews/J5776/REVIEW.md in codex/J5776-chief-review. Original J5288 remains held; no VO, merge, spend or stage PASS.",
-        "check_at": "2026-12-14T12:00:00Z"
+        "check_at": "2026-12-13T13:35:06+00:00",
+        "recheck_task": "J5786"
       }
     },
     {
@@ -537033,6 +537039,37 @@
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Publishing the Seabees review and its next steps"
+    },
+    {
+      "id": "J5786",
+      "title": "Verify condition for J5776",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5776: Chief FIX 13 Dec: PR #492 v04 is not lockable. J5783 must independently clear changed claims, then J5784 must repair sentence-level picture cues P10/P20/P28, all-rate absolute timing and current records; elected Chief checks final candidate. Ruling: jobs/reviews/J5776/REVIEW.md in codex/J5776-chief-review. Original J5288 remains held; no VO, merge, spend or stage PASS.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5776 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-13T12:35Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T12:35Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await independent claims check and corrected picture plan, then Chief lock review",
+      "kind": "review",
+      "recheck_of": "J5776",
+      "due": "2026-12-13T13:35:06+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
