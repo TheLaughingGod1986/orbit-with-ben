@@ -535323,21 +535323,35 @@
           "at": "2026-12-13T10:48Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T10:49Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J5766; starting live state inspection for Betelgeuse Shorts rXKIOUoZSGg and emKN9xjDswI."
         }
       ],
-      "remaining_action": "Move the two Betelgeuse Shorts to free slots after 23 Dec 18:00Z, move their Buffer posts, record",
+      "remaining_action": "Read live YouTube Data API, Studio/Buffer state, and OWB schedule records",
       "due": "2026-12-14T10:30:00Z",
       "kind": "studio",
       "plain": "Moves two Betelgeuse Shorts so they don't air before their film, which now comes out on 23 December",
       "urgent": 5,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-13T10:48Z",
+        "of": 5,
+        "at": "2026-12-13T10:49Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read live YouTube & Buffer schedule",
+          "Pick compliant Dec-Jan & 14 Dec slots",
+          "Reschedule Shorts via YouTube API & verify",
+          "Sync Buffer posts & verify",
+          "Update repo records, commit/PR & post lesson-6 report"
+        ],
+        "note": "Claimed J5766; starting live state inspection for Betelgeuse Shorts rXKIOUoZSGg and emKN9xjDswI."
+      },
+      "taskKeys": [
+        "OWB:029"
+      ]
     },
     {
       "id": "J5767",
