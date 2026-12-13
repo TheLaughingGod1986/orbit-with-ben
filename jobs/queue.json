@@ -538099,16 +538099,21 @@
           "at": "2026-12-13T15:18Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Audited PR #1965 (98a397cdef, J5761) and PR #1972 (731702068f, J5762): both already merged to main before PR #1968 was merged at 15:15Z. Now independently verifying all 4 J5794 items on main and live Mini."
+        },
+        {
+          "at": "2026-12-13T15:19Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Verified shell_blocked (all 9 separator/redirection/read cases PASS), 180 local tests PASS (mini_repair+install_git_identity+relay_handoffs+agent_gh_guard+macbook_worker+email_ratchet+no_private_network), PR #1965 Rules CI 49108819013 SUCCESS, and main Rules CI 49119063303 SUCCESS."
         }
       ],
-      "remaining_action": "Run shell-hook parsing checks, guard tests, and full Rules test suite locally on main",
+      "remaining_action": "Verify Mini native enforcement and launcher deployment, then check if any gap remains",
       "due": "2026-12-14T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixes a gap in the block that stops agents merging through GitHub's own button",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-13T15:18Z",
+        "at": "2026-12-13T15:19Z",
         "by": "gemini",
         "plan": [
           "Audit J5761/PR#1965 merged state vs J5794 requirements",
@@ -538116,7 +538121,7 @@
           "Verify Mini launcher deployment & native CLI enforcement",
           "Compile verification report and park for Chief review"
         ],
-        "note": "Audited PR #1965 (98a397cdef, J5761) and PR #1972 (731702068f, J5762): both already merged to main before PR #1968 was m"
+        "note": "Verified shell_blocked (all 9 separator/redirection/read cases PASS), 180 local tests PASS (mini_repair+install_git_iden"
       }
     },
     {
