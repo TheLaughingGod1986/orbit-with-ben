@@ -528879,13 +528879,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-13T02:55Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-13T02:46Z",
-      "result": "parked for Chief: merge PR #1043 (head 6f7224c32589ad63e800400fdb4a07b489f9000d, privacy review clean). No ruling, no generation, no spend, no live video change.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-13T02:46Z",
@@ -528931,6 +528931,11 @@
           "at": "2026-12-13T03:00Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: merge PR #1043 (head 6f7224c32589ad63e800400fdb4a07b489f9000d, privacy review clean). No ruling, no generation, no spend, no live video change."
+        },
+        {
+          "at": "2026-12-13T03:07Z",
+          "by": "codex",
+          "what": "reopened: Chief review ruling: evidence-only publication accepted; HOS PR1043 verified MERGED at 834c7416f423ae6d89f65f8c8006f25cd9b64236. Reopen solely to record review closure and existing J5677 follow-up; no VO PASS."
         }
       ],
       "remaining_action": "Await elected Chief merge of HOS PR #1043",
@@ -528945,19 +528950,6 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-13T03:00Z",
-        "by": "gemini",
-        "plan": [
-          "Verify J5676 and origin state",
-          "Privacy-review full diff for public repo",
-          "Push branch and open HOS PR",
-          "Park J5696 for Chief merge and report"
-        ],
-        "note": "Blocked J5696 for Chief merge of HOS PR #1043 (head 6f7224c32589ad63e800400fdb4a07b489f9000d, privacy review clean) and "
-      },
       "taskKeys": [
         "HOS:011"
       ]
