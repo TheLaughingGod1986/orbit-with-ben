@@ -538081,14 +538081,19 @@
           "at": "2026-12-13T15:18Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Noted PR #1965 (J5761) merged at 98a397cdef and PR #1972 (J5762) merged at 731702068f before J5794/J5795 were queued from PR #1968; verifying every requirement on main and live Mini."
+        },
+        {
+          "at": "2026-12-13T15:18Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Audited PR #1965 (98a397cdef, J5761) and PR #1972 (731702068f, J5762): both already merged to main before PR #1968 was merged at 15:15Z. Now independently verifying all 4 J5794 items on main and live Mini."
         }
       ],
-      "remaining_action": "Audit merged J5761/J5762 commits and receipts against all four J5794 requirements",
+      "remaining_action": "Run shell-hook parsing checks, guard tests, and full Rules test suite locally on main",
       "due": "2026-12-14T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixes a gap in the block that stops agents merging through GitHub's own button",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
         "at": "2026-12-13T15:18Z",
         "by": "gemini",
@@ -538098,7 +538103,7 @@
           "Verify Mini launcher deployment & native CLI enforcement",
           "Compile verification report and park for Chief review"
         ],
-        "note": "Noted PR #1965 (J5761) merged at 98a397cdef and PR #1972 (J5762) merged at 731702068f before J5794/J5795 were queued fro"
+        "note": "Audited PR #1965 (98a397cdef, J5761) and PR #1972 (731702068f, J5762): both already merged to main before PR #1968 was m"
       }
     },
     {
