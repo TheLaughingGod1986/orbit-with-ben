@@ -535577,15 +535577,20 @@
           "at": "2026-12-13T11:10Z",
           "by": "claudecode",
           "what": "step 1 of 5 done: Read PR 1063 at d3f6849c. Preservation: all 15 orphaned roots' pre-rewrite HEADs map via J3532 commit-map to pushed commits, trees clean (only test caches untracked). review_check fails identically on main b2446fec and PR head: guard.prepare refuses because J5249 posted the target."
+        },
+        {
+          "at": "2026-12-13T11:12Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: Commit 7482ba76: 17 unique archive destinations (exact, case-insensitive, no prefix overlap) with a fail-closed guard; 15/15 orphaned roots preserved. Rechecks: 18/18 registry hashes match main b2446fec; 12/12 non-main hashes; 4/4 collision guards. The review_check gap is documented with a proposed fix, no gate change."
         }
       ],
-      "remaining_action": "Writing unique archive destinations into roots_r2.json and RULING.md",
+      "remaining_action": "Running compatibility tests, review_check and check_all.sh on the corrected head, then pushing to PR 1063",
       "kind": "assembly",
       "plain": "Correct the History of Science cleanup plan and verify its safety checks",
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-13T11:10Z",
+        "at": "2026-12-13T11:12Z",
         "by": "claudecode",
         "plan": [
           "Read PR 1063 and evidence",
@@ -535594,7 +535599,7 @@
           "Recheck hashes, tests, check_all",
           "Push PR update and park for review"
         ],
-        "note": "Read PR 1063 at d3f6849c. Preservation: all 15 orphaned roots' pre-rewrite HEADs map via J3532 commit-map to pushed comm"
+        "note": "Commit 7482ba76: 17 unique archive destinations (exact, case-insensitive, no prefix overlap) with a fail-closed guard; 1"
       },
       "taskKeys": [
         "HOS:008"
