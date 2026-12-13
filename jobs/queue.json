@@ -1,5 +1,5 @@
 {
-  "next_id": 5732,
+  "next_id": 5733,
   "jobs": [
     {
       "id": "J0001",
@@ -531293,6 +531293,11 @@
           "at": "2026-12-13T06:58Z",
           "by": "codex",
           "what": "Chief ruling PR1954: accept exact P3:03a, P3:05a, P4:04a, P4:05b; P4:09b/P5:04b FIX; P2:08a invalid. J5729 recovers Long without Create and corrects two starts; independent acceptance required. J5730 makes only three ready siblings. No picture PASS or video authorisation."
+        },
+        {
+          "at": "2026-12-13T07:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J5732"
         }
       ],
       "remaining_action": "J5729 recovers Long and fixes Squire and Simpson; independent acceptance completes the seven starts",
@@ -531318,7 +531323,8 @@
       "hold": {
         "type": "dependency",
         "condition": "J5729 publishes recovered P2:08a and corrected P4:09b/P5:04b with exact hashes, then independent Chief acceptance. Four originals already accepted under PR1954; no blind repeat review.",
-        "check_at": "2026-12-13T12:00:00Z"
+        "check_at": "2026-12-13T08:00:32+00:00",
+        "recheck_task": "J5732"
       }
     },
     {
@@ -532135,6 +532141,37 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J5732",
+      "title": "Verify condition for J5717",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5717: J5729 publishes recovered P2:08a and corrected P4:09b/P5:04b with exact hashes, then independent Chief acceptance. Four originals already accepted under PR1954; no blind repeat review.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5717 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-13T07:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T07:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: J5729 recovers Long and fixes Squire and Simpson; independent acceptance completes the seven starts",
+      "kind": "review",
+      "recheck_of": "J5717",
+      "due": "2026-12-13T08:00:32+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
