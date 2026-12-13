@@ -525678,7 +525678,7 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "open",
       "by": "",
       "since": "",
       "eta": "",
@@ -525695,19 +525695,18 @@
           "at": "2026-12-12T21:08Z",
           "by": "claude",
           "what": "condition recorded; opens by itself at 2026-12-13T08:00:00Z"
+        },
+        {
+          "at": "2026-12-13T08:02Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-13T08:00:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Run the bounded rewrite window: backup, rebuild, leased push, fresh-clone scan, writer refresh, guard on",
       "due": "2026-12-13T10:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
-      "plain": "Removes Ben's email address from three recent History of Science saves, with nothing else changed, then checks every copy",
-      "hold": {
-        "type": "date",
-        "condition": "The rewrite window opens Sun 13 Dec 2026 08:00 London (Ben's OK 12 Dec; Chief ruling jobs/reviews/J5485/CHIEF_RULING_2026-12-12.md)",
-        "check_at": "2026-12-13T08:00:00Z",
-        "release": "auto"
-      }
+      "plain": "Removes Ben's email address from three recent History of Science saves, with nothing else changed, then checks every copy"
     },
     {
       "id": "J5651",

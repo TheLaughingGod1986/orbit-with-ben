@@ -97,7 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5644 | mini | open | – | – | for codex · review · Packaging panel (codex): OWB weekly thumbnail audit 12 Dec 2026: three new Test & Compare B thumbnails (Jupiter -jmMROGoZCM, Andromeda ojk-dfOpAmw, black hole 3xrxdmaOwJI) versus their live A |  |
 | J5646 | mini | blocked | claudecode | – | review · Packaging panel (cursor): OWB weekly thumbnail audit 12 Dec 2026: three new Test & Compare B thumbnails (Jupiter -jmMROGoZCM, Andromeda ojk-dfOpAmw, black hole 3xrxdmaOwJI) versus their live A |  |
 | J5647 | mini | open (after J5646) | – | – | review · Packaging panel decision: OWB weekly thumbnail audit 12 Dec 2026: three new Test & Compare B thumbnails (Jupiter -jmMROGoZCM, Andromeda ojk-dfOpAmw, black hole 3xrxdmaOwJI) versus their live A |  |
-| J5650 | mini | blocked | – | – | for claudecode · assembly · History of Science: rewrite the three saves that carry Ben's address (Ben's OK 12 Dec), window Sun 13 Dec 08:00-10:00 London | OWB #1775 |
+| J5650 | mini | open | – | – | for claudecode · assembly · History of Science: rewrite the three saves that carry Ben's address (Ben's OK 12 Dec), window Sun 13 Dec 08:00-10:00 London | OWB #1775 |
 | J5651 | macbook | blocked | macbook | – | assembly · MacBook: remove ~100 GB of broken temporary fetch files from the slot 1 Orbit clone (found by J5588) |  |
 | J5666 | any | open (after J5665) | – | – | chief · J5624: final acceptance after evidence reconciliation |  |
 | J5668 | mini | blocked | claudecode | – | 011 picture · for claudecode · assembly · HOS 011: Correct the 38 scoped scene windows with cleared media | J5661 |
