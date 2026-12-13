@@ -527269,10 +527269,10 @@
       "stage": "vo",
       "after": "J5675",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-13T03:07Z",
+      "eta": "2026-12-13T05:07Z",
       "created_by": "codex",
       "created_at": "2026-12-12T23:02Z",
       "result": "",
@@ -527326,6 +527326,11 @@
           "at": "2026-12-13T03:07Z",
           "by": "codex",
           "what": "reopened: J5696 ruling recorded: PR1043 merged 834c7416. Publication condition satisfied. Administrative closure of recorded take/evidence only; failed audio gates stay with dependent independent J5677. No re-recording or VO PASS."
+        },
+        {
+          "at": "2026-12-13T03:07Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Privacy-review and publish J5676 commit 6f7224c325 via J5696 (Claude Code) and Chief PR merge, then run independent J5677 VO review on word-check conflicts",
@@ -527333,7 +527338,15 @@
       "plain": "Record and check the repaired anesthesia opening",
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-13T03:07Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J5677",
