@@ -535853,22 +535853,28 @@
           "at": "2026-12-13T11:27Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-13T11:31Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: HOS PR #1065 (8683a966): test-only repair. Unmodified review_check.py on fresh 0444 ledger copies exit 0, 42 tests, no skip, ok true; check_all PASS; live ledgers unchanged. Posted state proven against the J5249 receipt hashes."
         }
       ],
-      "remaining_action": "Write the J4682 posted-state test repair",
+      "remaining_action": "Tighten PR #1063 preservation checker and Round-2 preflight",
       "kind": "assembly",
       "plain": "Fix the History of Science ledger tests and finish the safe archive plan",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-13T11:27Z",
+        "at": "2026-12-13T11:31Z",
         "by": "claudecode",
         "plan": [
           "Test repair PR (J4682 tests)",
           "Run tests + review entry + check_all",
           "Tighten PR #1063 preflight checker + evidence",
           "Recheck hashes, report for review"
-        ]
+        ],
+        "note": "HOS PR #1065 (8683a966): test-only repair. Unmodified review_check.py on fresh 0444 ledger copies exit 0, 42 tests, no s"
       },
       "taskKeys": [
         "HOS:011"
