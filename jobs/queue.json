@@ -527739,16 +527739,21 @@
           "at": "2026-12-13T04:52Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-13T04:54Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: Derivative VO abb6d94b (518.80 s, take02 + 50 ms qsin tail fade + original tail byte-identical, boundary frame 4166400) on NAS 02_Voiceover/J5678; downstream retime map delta -13.92 s (75 rows, cues, credits, chapters 1:27->1:13 etc., 158 captions), no gaps/drift. HOS PR #1050 draft."
         }
       ],
-      "remaining_action": "Build take02 + original tail derivative WAV with 50 ms micro-fade; verify sample-exact boundary",
+      "remaining_action": "Rebuild opening rows + answer image from J5668 accepted plates; shift music/end screen; one combined cue schedule; J5669 handoff",
       "kind": "assembly",
       "plain": "Fit the corrected opening pictures and captions to the new voice",
       "for": "claudecode",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-13T04:52Z",
+        "at": "2026-12-13T04:54Z",
         "by": "claudecode",
         "plan": [
           "Derivative VO with tail micro-fade",
@@ -527756,7 +527761,8 @@
           "New opening rows from take02 words",
           "Collect J5662/J5668 corrected assets",
           "Hand set to J5669"
-        ]
+        ],
+        "note": "Derivative VO abb6d94b (518.80 s, take02 + 50 ms qsin tail fade + original tail byte-identical, boundary frame 4166400) "
       },
       "taskKeys": [
         "HOS:011"
