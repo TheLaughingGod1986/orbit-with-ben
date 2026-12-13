@@ -526053,20 +526053,25 @@
           "at": "2026-12-13T10:41Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T10:46Z",
+          "by": "macbook-2",
+          "what": "step 1 of 3 done"
         }
       ],
-      "remaining_action": "Remove the orphaned tmp_pack files with git's own clean-up (git prune --expire=2.hours.ago) in slot 1's Orbit clone, then fsck and fetch",
+      "remaining_action": "Measure temporary Git files and check for active Git processes",
       "kind": "assembly",
       "plain": "Frees about 100 GB on the MacBook by deleting half-finished downloads left behind by a stuck update",
       "progress": {
-        "step": 2,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-12T21:21Z",
-        "by": "macbook",
+        "at": "2026-12-13T10:46Z",
+        "by": "macbook-2",
         "plan": [
-          "Inspect temporary files",
-          "Remove old fetch leftovers",
-          "Verify Git and report"
+          "Measure and check processes",
+          "Prune and verify Git",
+          "Record results and open PR"
         ]
       }
     },
