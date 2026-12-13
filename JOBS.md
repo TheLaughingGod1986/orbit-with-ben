@@ -88,7 +88,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5526 | mini | blocked | – | – | 064 upload · studio · OWB 064 Every Planet: post and pin its comment once it is Public (Wed 16 Dec 18:00Z) |  |
 | J5615 | mini | blocked | gemini | – | 010 upload · studio · FOH 010 Hobart's Funnies (vmGsNriZV4g): post and pin comment once Public (Tue 22 Dec 17:00Z) |  |
 | J5618 | mini | blocked | gemini | – | review · J4029: Newton settled first-seven-day readout | J4029 |
-| J5620 | mini | open | – | – | review · J5611 corrections: weekly audit evidence and bounded opener-test design | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1913 |
+| J5620 | mini | claimed | codex | 2026-12-13T12:25Z | review · J5611 corrections: weekly audit evidence and bounded opener-test design | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1913 |
 | J5624 | mini | blocked | codex | – | review · Weekly HOS audit: our YouTube numbers + competitors -> next-video improvements |  |
 | J5636 | mini | blocked | – | – | review · HOS Rule 41: re-read Newton's search window once its 7 days have settled (from 14 Dec) |  |
 | J5643 | mini | blocked | codex | – | 009 thumbs · studio · HOS 009: T052 read-only result check |  |
