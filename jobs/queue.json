@@ -541077,9 +541077,14 @@
           "at": "2026-12-13T22:32Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: code review of HOS PR #1068 (head 006dc15d, J5788 Option A holding mode + hosted dry-run guard). Evidence in PR body: typecheck/lint clean; Vitest 336/336 on disposable loopback DB; check_all 11/11; DB-free build 0; DB-free probes / 200 holding, all restricted routes/methods 503 + Retry-After + no-store, no redirects, 0 DB connection attempts; configured mode unchanged. Not deployed; Preview/Production validation needs a separate scoped decision. Logs ~/_desk/J5825/evidence"
+        },
+        {
+          "at": "2026-12-13T22:41Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-14T02:45:00Z"
         }
       ],
-      "remaining_action": "Final evidence rerun (build, probes, Vitest, check_all), then PR and Chief review",
+      "remaining_action": "Await the request-filter correction in J5829, then review its evidence before merge",
       "kind": "assembly",
       "plain": "Make the unused hosted History of Science app show a safe holding page",
       "progress": {
@@ -541098,7 +541103,12 @@
       },
       "taskKeys": [
         "HOS:000"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief REQUEST CHANGES on HOS PR 1068 head 006dc15d, ruling issuecomment-7681861140: matcher bypasses favicon/static path and method restrictions. J5829 must supply the corrected PR head and passing assertion-based HTTP evidence, then Chief reviews before merge. No deployment. J5829 is ready now; this time is a verification backstop only.",
+        "check_at": "2026-12-14T02:45:00Z"
+      }
     },
     {
       "id": "J5826",
