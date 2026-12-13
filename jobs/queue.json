@@ -539135,9 +539135,14 @@
           "at": "2026-12-13T18:12Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T18:12Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for crash-durability repair and independent acceptance before making the Simpson correction",
+      "remaining_action": "Inspect J5744, J5748, J5754, and related HOS PRs and thread",
       "kind": "review",
       "recheck_of": "J5744",
       "due": "2026-12-13T19:00:12+00:00",
@@ -539152,11 +539157,15 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-13T18:12Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J5744, J5748, and HOS PR #1060/#1061",
+          "Check git/PR/queue/thread acceptance evidence",
+          "Update J5744 state (reopen or re-wait)",
+          "Post report and finish J5805"
+        ]
       }
     },
     {
