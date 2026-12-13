@@ -111,10 +111,23 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5691 | any | open | – | – | chief · Chief: merge HOS PR #1040 (J2708 Preview DB) and reopen J2704 | J2708 |
 | J5694 | mini | open | – | – | review · Verify condition for J5624 |  |
 | J5696 | mini | blocked | gemini | – | assembly · Publish J5676 via Claude Code after privacy review (6f7224c325) |  |
-| J5697 | mini | claimed | gemini | 2026-12-13T03:21Z | studio · First-day check at 6 h: "Space Documentary for Sleep: A Slow Journey From the Moon to Andromeda" (13q4_EoLEN4) |  |
 
 Recently finished:
 
+- J5697 done: First-day check at 6 h: "Space Documentary for Sleep: A Slow Journey From the Moon to Andromeda" (13q4_EoLEN4) ("Space Documentary for Sleep: A Slow Journey From the Moon to Andromeda" (13q4_EoLEN4) · Orbit With Ben · long · went live Sat 12 Dec 21:00 London
+At 6 h: views 1 · Studio rank 3 of 10 · impressions 4 · click rate 0.0% · average viewed 0.0%
+Usual for this channel: click rate 2.2%, average viewed 15.7%
+
+Verdict: USUAL
+  - 1 views at 6 h; the last 6 checked at the same age had 1 (median).
+  - Studio ranks it 3 of 10 against our latest videos at the same age.
+
+What is different about this one
+  - It went live at 21:00 London; the last 10 longs mostly at 18:00.
+  - It is 6503 s long; the last 10 longs were 447 to 3503 s.
+
+Do now
+  - Nothing to fix.)
 - J5695 done: Verify condition for J5676 (Condition NOT MET: J5676 commit 6f7224c32589ad63e800400fdb4a07b489f9000d remains local-only in /Volumes/MiniWork/scratch/j5676-hos011-vo on codex/j5676-hos011-vo (clean, 19 evidence files); no remote branch/PR on HOS origin and GitHub main path returns HTTP 404. J5696 remains open/unclaimed while claudecode is down until 2026-12-13T03:00:00Z. J5676 kept blocked with wait --type input --recheck J5695 --check-at 2026-12-13T03:30:00Z; J5663/J5675 locks valid and J5677/J5678/J5669/J4643/J4644 holds preserved. Report posted.)
 - J5693 done: Verify condition for J5667 (Condition NOT MET: review 21554d1aab remains local only in /Volumes/MiniWork/scratch/j5667-chief-review; no remote branch/PR and GitHub main REVIEW.md returns 404. J5687 remains open (claudecode down until 2026-12-13T03:00:00Z). J5667 wait updated with --recheck J5693 and --check-at 2026-12-13T03:30:00Z. HOS PR1038 still OPEN at 58fc2f92; FIX ruling, J5684 corrections, J5668 dependency and assembly holds unchanged.)
 - J5692 done: Verify condition for J5620 (CONDITION NOT MET at 2026-12-13T01:05Z: J5620 commit 779568d63eae15f02b8ffce2f54e54fd577f9c24 (jobs/reviews/J5620/REVIEW.md on codex/J5620-chief-review in /Volumes/MiniWork/scratch/J5620-chief-review) is local-only (absent from origin and origin/main; no PR). Root cause: no Publish J5620 job exists because relay_handoffs.already_queued() false-matched J5625 (done) on SHA 779568d63e + 'publication'; claudecode is also down until 2026-12-13T03:00Z. J5620 kept blocked with wait --type input --recheck J5692 --check-at 2026-12-13T03:30:00Z and updated remaining action. J5611/J5625 done state and holds preserved; no push/merge/spend/live change. Reported on studio thread #1775.)
@@ -124,4 +137,3 @@ Recently finished:
 - J5687 done: Publish J5667 via Claude Code after privacy review (21554d1aab) (Chief accepted publication of existing J5667 FIX ruling; PR1936 merged on main at 030672a20ba9add6ef01bc3fb7b246e7d86f0258, exact head 21554d1aab. Full diff privacy clean; merged-tree email 8/8 and network 5/5 tests pass; safe-merge metadata gates clean. Ruling thread 7664729949. Follow-up: close original publication hold J5667 and release J5684 bounded facts corrections; J5668 remains after J5684 and corrected-facts acceptance. No picture PASS.)
 - J5686 done: Verify condition for J5667 (Condition NOT MET: review 21554d1aab is local only; no remote branch/PR and GitHub main review path 404. J5687 open for publication. J5667 wait updated with --recheck J5686; original 2026-12-13T01:19:33Z check preserved. HOS PR1038 still open; FIX ruling, J5684 corrections, J5668 dependency and assembly holds unchanged.)
 - J5685 done: Verify condition for J5577 (Chief ruling: MET. Fresh GitHub/main ancestry and NAS MP4/SRT hashes confirm published J5577 exact-file KEEP/internal-watch edit PASS. J5577 closed; J5443 reopened solely for checksum-verified internal watch delivery and watch card by 23 Dec. Ben must approve before upload. No further external wait; no spend, new render, upload, scheduling or live change.)
-- J5683 done: Publish J5675 via Claude Code after privacy review (abe061715f) (Chief ACCEPT evidence publication only. HOS PR1041 merged on main at 509bedfcb5d736fa896241164188ba2f66b7bf51, exact reviewed head abe061715f; GitHub merged read-back, full 12-file privacy review, five matching input hashes, unchanged downstream Parts02-05, all required CI and local merge-tree repository checks passed. FIX retained: v04 score 87.6 / episode BLOCK; no script lock or VO/spend approval. Concrete follow-up: J5675 resumes to review J5681 PR1039 v05 DRAFT, verify quotes/gates and recompute bounded live VO budget; J5676 still depends on J5675. J4643/J4644 unchanged.)
