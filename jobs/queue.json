@@ -1,5 +1,5 @@
 {
-  "next_id": 5823,
+  "next_id": 5825,
   "jobs": [
     {
       "id": "J0001",
@@ -533765,6 +533765,11 @@
           "at": "2026-12-13T16:03Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-13T22:15:00Z"
+        },
+        {
+          "at": "2026-12-13T22:16Z",
+          "by": "relay",
+          "what": "condition verification queued: J5823"
         }
       ],
       "remaining_action": "Correct the four geometry guides in J5737, then independently review them",
@@ -533790,10 +533795,11 @@
       "hold": {
         "type": "input",
         "condition": "MET, Chief to close (J5799, 16:1xZ): J5737 corrected all three J5734 FIX items in v02 (PR1959 head 848565a1; NAS J5737_geometry_guides_v02, v01 kept). Codex, as independent non-producer Chief, ACCEPTED v02 in jobs/reviews/J5737/CHIEF_REVIEW.md at commit 0a55c48c0d (09:03Z) and queued J5752 for the four v03 stills. That ruling says J5734 is not reopened, so it is superseded: no rework left. NOTE: the ruling commit is only on the local Mini branch codex/j5737-chief-review (/Volumes/MiniWork/scratch/j5737-chief-review, not on origin); push it with PR1961. Chief: jobs.py done J5734 --agent codex --note \"superseded by J5737 v02 ACCEPT 0a55c48c0d + J5752\" --git. All film holds stay as they are.",
-        "check_at": "2026-12-13T22:15:00Z",
+        "check_at": "2026-12-13T23:16:48+00:00",
         "last_recheck": "J5799",
         "checked_at": "2026-12-13T16:03:00+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5823"
       },
       "escalated_at": "2026-12-13T08:21Z"
     },
@@ -534512,6 +534518,11 @@
           "at": "2026-12-13T18:14Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-13T21:30:00Z"
+        },
+        {
+          "at": "2026-12-13T22:16Z",
+          "by": "relay",
+          "what": "condition verification queued: J5824"
         }
       ],
       "remaining_action": "Wait for independent non-producer Chief acceptance of J5754 repaired pre-Create receipt durability code (J5748) before making the Simpson v03 correction",
@@ -534529,10 +534540,11 @@
       "hold": {
         "type": "input",
         "condition": "Rechecked 2026-12-13T18:14Z by J5805 (gemini). Gate 2 MET: HOS PR #1061 (J5742 ruling, head 95a013f039) merged 08:54:55Z as 077571d603 on origin/main. Gate 1 UNMET: J5748 remains blocked (codex, last rechecked by J5797 at 15:44Z, next check 21:30Z) with no accepted code hash. J5754 repair is on HOS PR #1060 head e5afdfeeb136 (still_driver.py SHA256 df213a8e..., unchanged base aa1a5116... bound in J5754_BINDING.json), which remains OPEN draft with 0 reviews and only the producer 09:17Z comment; PR #1062 (codex FIX review 957fb597) remains OPEN with 0 reviews; no acceptance commit, branch, open queue job, or desk (#7677479124) / thread (#7677533516) acceptance exists. Release J5744 only after independent non-producer Chief acceptance records the exact repaired driver/helper hashes. Aligned next check to J5748 at 21:30Z. No Create, no Flow touched, GBP 0.",
-        "check_at": "2026-12-13T21:30:00Z",
+        "check_at": "2026-12-13T23:16:48+00:00",
         "last_recheck": "J5805",
         "checked_at": "2026-12-13T18:14:45+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J5824"
       }
     },
     {
@@ -540763,6 +540775,68 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J5823",
+      "title": "Verify condition for J5734",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5734: MET, Chief to close (J5799, 16:1xZ): J5737 corrected all three J5734 FIX items in v02 (PR1959 head 848565a1; NAS J5737_geometry_guides_v02, v01 kept). Codex, as independent non-producer Chief, ACCEPTED v02 in jobs/reviews/J5737/CHIEF_REVIEW.md at commit 0a55c48c0d (09:03Z) and queued J5752 for the four v03 stills. That ruling says J5734 is not reopened, so it is superseded: no rework left. NOTE: the ruling commit is only on the local Mini branch codex/j5737-chief-review (/Volumes/MiniWork/scratch/j5737-chief-review, not on origin); push it with PR1961. Chief: jobs.py done J5734 --agent codex --note \"superseded by J5737 v02 ACCEPT 0a55c48c0d + J5752\" --git. All film holds stay as they are.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5734 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-13T22:16Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T22:16Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Correct the four geometry guides in J5737, then independently review them",
+      "kind": "review",
+      "recheck_of": "J5734",
+      "due": "2026-12-13T23:16:48+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5824",
+      "title": "Verify condition for J5744",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5744: Rechecked 2026-12-13T18:14Z by J5805 (gemini). Gate 2 MET: HOS PR #1061 (J5742 ruling, head 95a013f039) merged 08:54:55Z as 077571d603 on origin/main. Gate 1 UNMET: J5748 remains blocked (codex, last rechecked by J5797 at 15:44Z, next check 21:30Z) with no accepted code hash. J5754 repair is on HOS PR #1060 head e5afdfeeb136 (still_driver.py SHA256 df213a8e..., unchanged base aa1a5116... bound in J5754_BINDING.json), which remains OPEN draft with 0 reviews and only the producer 09:17Z comment; PR #1062 (codex FIX review 957fb597) remains OPEN with 0 reviews; no acceptance commit, branch, open queue job, or desk (#7677479124) / thread (#7677533516) acceptance exists. Release J5744 only after independent non-producer Chief acceptance records the exact repaired driver/helper hashes. Aligned next check to J5748 at 21:30Z. No Create, no Flow touched, GBP 0.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5744 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-13T22:16Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T22:16Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for independent non-producer Chief acceptance of J5754 repaired pre-Create receipt durability code (J5748) before making the Simpson v03 correction",
+      "kind": "review",
+      "recheck_of": "J5744",
+      "due": "2026-12-13T23:16:48+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
