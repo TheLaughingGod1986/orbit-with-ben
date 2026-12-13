@@ -125,6 +125,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5778 | mini | open | – | – | review · Verify condition for J5668 |  |
 | J5779 | mini | open | – | – | review · Verify condition for J5717 |  |
 | J5780 | mini | open | – | – | review · Verify condition for J5730 |  |
+| J5781 | mini | open | – | – | for claudecode · assembly · Publish J5288 v03 Chief review via Claude Code (9495f0ecc2) |  |
 
 Recently finished:
 
