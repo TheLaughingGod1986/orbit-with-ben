@@ -41,7 +41,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J3962 | mini | blocked | codex | – | chief · J3012: coordinate the reviewed studio engine move and prove live operation | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1389#issuecomment-7229040274 |
 | J4000 | mini | blocked | gemini | – | studio · J3998 next-film links after Gliese and Uranus become public |  |
 | J4089 | mini | blocked | gemini | – | review · Learning 40 December 1 readout and Mars anomaly recheck | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1450 |
-| J4111 | mini | open | – | – | 023 thumbs · studio · Read back T047 Venus v02 thumbnail-only test on VBaYRPp85Sw (14-day) |  |
+| J4111 | mini | claimed | gemini | 2026-12-13T17:37Z | 023 thumbs · studio · Read back T047 Venus v02 thumbnail-only test on VBaYRPp85Sw (14-day) |  |
 | J4114 | mini | blocked | gemini | – | 021 thumbs · studio · Read back T048 Saturn v02 thumbnail-only test on 55AEQwvs36g (14-day) |  |
 | J4115 | mini | blocked | gemini | – | 022 thumbs · studio · Read back T049 Sun v02 thumbnail-only test on h8HGfyShEHI (14-day) |  |
 | J4155 | mini | blocked | codex | – | studio · J4151: Gliese description handoff once Betelgeuse is public | J4151 |
