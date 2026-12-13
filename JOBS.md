@@ -113,11 +113,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5801 | mini | blocked | codex | – | for codex · assembly · GPT 6.3 in Codex: read its exact id, smoke-test it, compare on one code task, propose where it goes |  |
 | J5818 | mini | open | – | – | 020 thumbs · for codex · thumb · J5647: rebuild Jupiter and Andromeda challengers |  |
 | J5819 | mini | open (after J5818) | – | – | review · J5647: independent review of rebuilt Jupiter and Andromeda thumbnails |  |
-| J5824 | mini | claimed | gemini | 2026-12-14T00:26Z | review · Verify condition for J5744 |  |
 | J5825 | mini | claimed | claudecode | 2026-12-14T00:23Z | assembly · HOS Content Ops: implement database-free holding mode and hosted dry-run guard | https://github.com/TheLaughingGod1986/history-of-science/pull/1066#issuecomment-7681518385 |
 
 Recently finished:
 
+- J5824 done: Verify condition for J5744 (done)
 - J5823 done: Verify condition for J5734 (done)
 - J5822 done: Verify condition for J5737 (Verified PR1976 remains OPEN/unmerged at 0a55c48c0dc1e55556fe02d2a926b89e87f69533. J5737 hold updated with --recheck J5822, next 2026-12-13T23:01:41Z. J5752 remains dependent on J5737. No generation, spend or film-stage PASS.)
 - J5821 done: Verify condition for J5624 (done)
@@ -127,4 +127,3 @@ Recently finished:
 - J5815 done: Verify condition for J5646 (Verified J5646 prior ruling, 24-hour clause and continuing critic unavailability. Parent reopened with evidence for administrative omission; no critique or thumbnail PASS. Verification note PR #1983 at 25104d1e5c; merge wrapper held because no CI checks reported.)
 - J5814 done: Verify condition for J4505 (done)
 - J5813 done: Verify condition for J5718 (done)
-- J5812 done: Verify condition for J5730 (J5730 condition verified NOT MET at 19:25Z; hold kept via wait --type input --recheck J5812 --check-at 2026-12-14T01:30:00Z. HOS PR1060 OPEN at e5afdfeeb136, 0 reviews; J5748 independent acceptance still blocked (no acceptance job queued, Chief to queue or run it); J5747 corrected Morton v02 still open, no Create; v02 still acceptance not started. No Create, no spend.)
