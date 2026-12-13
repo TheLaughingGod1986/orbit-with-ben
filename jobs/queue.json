@@ -1,5 +1,5 @@
 {
-  "next_id": 5700,
+  "next_id": 5702,
   "jobs": [
     {
       "id": "J0001",
@@ -523032,6 +523032,11 @@
           "at": "2026-12-13T01:06Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-13T03:30:00Z"
+        },
+        {
+          "at": "2026-12-13T03:42Z",
+          "by": "relay",
+          "what": "condition verification queued: J5700"
         }
       ],
       "remaining_action": "Publish local review commit 779568d63e (codex/J5620-chief-review) via Claude Code after Chief resolves missing publish handoff, then Chief merge/close J5620",
@@ -523060,10 +523065,11 @@
       "hold": {
         "type": "input",
         "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J5620-chief-review codex/J5620-chief-review (commit 779568d63e, jobs/reviews/J5620/REVIEW.md still local-only: absent from origin and origin/main, no PR; no Publish J5620 job exists because relay_handoffs.already_queued() false-matched J5625; claudecode down until 2026-12-13T03:00Z; needs Chief to queue publication or rule on J5620)",
-        "check_at": "2026-12-13T03:30:00Z",
+        "check_at": "2026-12-13T04:42:08+00:00",
         "last_recheck": "J5692",
         "checked_at": "2026-12-13T01:06:35+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J5700"
       }
     },
     {
@@ -525496,6 +525502,11 @@
           "at": "2026-12-12T21:23Z",
           "by": "macbook",
           "what": "blocked: Automatic approval review rejected deleting 510 tmp_pack files (104528776876 bytes) as irreversible and insufficiently proven disposable. Removed 0. Before free 138035200000 bytes. Slot 2 has none. Connectivity fsck and required fetch exit 0. Inspection report on macbook/J5651; cleanup awaits authorization."
+        },
+        {
+          "at": "2026-12-13T03:42Z",
+          "by": "relay",
+          "what": "condition verification queued: J5701"
         }
       ],
       "remaining_action": "Remove only old temporary fetch packs",
@@ -525515,7 +525526,8 @@
       "hold": {
         "type": "input",
         "condition": "Automatic approval review rejected deleting 510 tmp_pack files (104528776876 bytes) as irreversible and insufficiently proven disposable. Removed 0. Before free 138035200000 bytes. Slot 2 has none. Connectivity fsck and required fetch exit 0. Inspection report on macbook/J5651; cleanup awaits authorization.",
-        "check_at": "2026-12-13T03:23:00+00:00"
+        "check_at": "2026-12-13T04:42:08+00:00",
+        "recheck_task": "J5701"
       }
     },
     {
@@ -529366,6 +529378,68 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J5700",
+      "title": "Verify condition for J5620",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5620: publish via Claude Code: /Volumes/MiniWork/scratch/J5620-chief-review codex/J5620-chief-review (commit 779568d63e, jobs/reviews/J5620/REVIEW.md still local-only: absent from origin and origin/main, no PR; no Publish J5620 job exists because relay_handoffs.already_queued() false-matched J5625; claudecode down until 2026-12-13T03:00Z; needs Chief to queue publication or rule on J5620). Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5620 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-13T03:42Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T03:42Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Publish local review commit 779568d63e (codex/J5620-chief-review) via Claude Code after Chief resolves missing publish handoff, then Chief merge/close J5620",
+      "kind": "review",
+      "recheck_of": "J5620",
+      "due": "2026-12-13T04:42:08+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5701",
+      "title": "Verify condition for J5651",
+      "needs": "macbook",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5651: Automatic approval review rejected deleting 510 tmp_pack files (104528776876 bytes) as irreversible and insufficiently proven disposable. Removed 0. Before free 138035200000 bytes. Slot 2 has none. Connectivity fsck and required fetch exit 0. Inspection report on macbook/J5651; cleanup awaits authorization.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5651 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-13T03:42Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T03:42Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Remove only old temporary fetch packs",
+      "kind": "review",
+      "recheck_of": "J5651",
+      "due": "2026-12-13T04:42:08+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
