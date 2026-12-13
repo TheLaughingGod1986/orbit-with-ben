@@ -533784,13 +533784,13 @@
       "stage": "picture",
       "after": "J5743",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-13T09:05Z",
-      "eta": "2026-12-13T11:05Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T08:49Z",
-      "result": "",
+      "result": "Waiting for: Independent review complete with FIX, code NOT accepted: HOS PR1060 head 8c0fd5ea / driver 582fb928 lacks directory fsync. Review records commit 957fb597 published on codex/j5748-receipt-review. J5754 must deliver repaired code, followed by independent non-producer acceptance of exact driver/helper hashes before this prerequisite can be marked done. J5744 and J5747 remain held; no Create. This is a code condition, not a publication or Ben hold.",
       "history": [
         {
           "at": "2026-12-13T08:49Z",
@@ -533821,9 +533821,19 @@
           "at": "2026-12-13T09:12Z",
           "by": "codex",
           "what": "step 3 of 3 done: FIX review committed 957fb597; repair J5754 queued; 12/12 producer tests, 8/9 independent checks, repository checks PASS. No acceptance or generation."
+        },
+        {
+          "at": "2026-12-13T09:12Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: Independent review complete with FIX, code NOT accepted: HOS PR1060 head 8c0fd5ea / driver 582fb928 lacks directory fsync. Review records commit 957fb597 published on codex/j5748-receipt-review. J5754 must deliver repaired code, followed by independent non-producer acceptance of exact driver/helper hashes before this prerequisite can be marked done. J5744 and J5747 remain held; no Create. This is a code condition, not a publication or Ben hold."
+        },
+        {
+          "at": "2026-12-13T09:12Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-13T14:00:00Z"
         }
       ],
-      "remaining_action": "Await J5754 durability repair and independent acceptance; Morton and Simpson remain held",
+      "remaining_action": "Await receipt durability repair and independent acceptance before releasing correction pictures",
       "kind": "chief",
       "plain": "Check that generation evidence is saved before making another surgery picture",
       "progress": {
@@ -533840,7 +533850,12 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Independent review complete with FIX, code NOT accepted: HOS PR1060 head 8c0fd5ea / driver 582fb928 lacks directory fsync. Review records commit 957fb597 published on codex/j5748-receipt-review. J5754 must deliver repaired code, followed by independent non-producer acceptance of exact driver/helper hashes before this prerequisite can be marked done. J5744 and J5747 remain held; no Create. This is a code condition, not a publication or Ben hold.",
+        "check_at": "2026-12-13T14:00:00Z"
+      }
     },
     {
       "id": "J5749",
