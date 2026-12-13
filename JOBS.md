@@ -107,11 +107,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5678 | mini | open (after J5677) | – | – | 011 picture · for claudecode · assembly · HOS 011: Retime anesthesia opening and downstream cues after accepted VO | J5663 |
 | J5684 | gemini | claimed | gemini | 2026-12-13T05:42Z | 011 picture · facts · HOS 011: Correct scene reference evidence after J5667 review | J5667 |
 | J5691 | any | open | – | – | chief · Chief: merge HOS PR #1040 (J2708 Preview DB) and reopen J2704 | J2708 |
-| J5700 | mini | claimed | claudecode | 2026-12-13T05:43Z | review · Verify condition for J5620 |  |
 | J5701 | macbook | open | – | – | review · Verify condition for J5651 |  |
 
 Recently finished:
 
+- J5700 done: Verify condition for J5620 (PART MET: J5620 Codex ruling 779568d63e published as b912196319, draft PR #1939 (REVIEW.md only, privacy-checked, unmerged). J5620 kept held with wait --type input --recheck J5700, next check 2026-12-13T10:00Z. UNMET: Chief merge #1939 + reopen/done J5620.)
 - J5699 done: Verify condition for J3739 (done)
 - J5698 done: Verify condition for J4944 (Chief verification complete: PR #1844 merged to main at verified head 538c575aa1; published J4944 FIX and repair briefs unchanged. Closed J4944, removing its obsolete publication wait. Concrete follow-up: J5301 loop-validator repair with separate Chief code review/merge, then J5302 corrected Short 5 and independent review. J4931 remains held; no Short PASS, UAT release, spend or public change. Review milestones recorded separately from worker steps.)
 - J5697 done: First-day check at 6 h: "Space Documentary for Sleep: A Slow Journey From the Moon to Andromeda" (13q4_EoLEN4) ("Space Documentary for Sleep: A Slow Journey From the Moon to Andromeda" (13q4_EoLEN4) · Orbit With Ben · long · went live Sat 12 Dec 21:00 London
@@ -134,4 +134,3 @@ Do now
 - J5693 done: Verify condition for J5667 (Condition NOT MET: review 21554d1aab remains local only in /Volumes/MiniWork/scratch/j5667-chief-review; no remote branch/PR and GitHub main REVIEW.md returns 404. J5687 remains open (claudecode down until 2026-12-13T03:00:00Z). J5667 wait updated with --recheck J5693 and --check-at 2026-12-13T03:30:00Z. HOS PR1038 still OPEN at 58fc2f92; FIX ruling, J5684 corrections, J5668 dependency and assembly holds unchanged.)
 - J5692 done: Verify condition for J5620 (CONDITION NOT MET at 2026-12-13T01:05Z: J5620 commit 779568d63eae15f02b8ffce2f54e54fd577f9c24 (jobs/reviews/J5620/REVIEW.md on codex/J5620-chief-review in /Volumes/MiniWork/scratch/J5620-chief-review) is local-only (absent from origin and origin/main; no PR). Root cause: no Publish J5620 job exists because relay_handoffs.already_queued() false-matched J5625 (done) on SHA 779568d63e + 'publication'; claudecode is also down until 2026-12-13T03:00Z. J5620 kept blocked with wait --type input --recheck J5692 --check-at 2026-12-13T03:30:00Z and updated remaining action. J5611/J5625 done state and holds preserved; no push/merge/spend/live change. Reported on studio thread #1775.)
 - J5690 done: Stop personal email addresses at write time: first-day check notes, thread posts and job text refuse them (Verified existing PR #1935 and added independent verification commit d160fda982. All 202 required/refusal tests pass. Chief review and merge outstanding; no merge or live changes.)
-- J5689 done: History of Science compilation uAomPaOBrM8: point the end screen at a film outside the compilation (Franklin) instead of Chapter 6 (done)

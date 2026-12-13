@@ -529404,13 +529404,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-13T03:43Z",
-      "eta": "2026-12-13T05:43Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-13T03:42Z",
-      "result": "",
+      "result": "PART MET: J5620 Codex ruling 779568d63e published as b912196319, draft PR #1939 (REVIEW.md only, privacy-checked, unmerged). J5620 kept held with wait --type input --recheck J5700, next check 2026-12-13T10:00Z. UNMET: Chief merge #1939 + reopen/done J5620.",
       "history": [
         {
           "at": "2026-12-13T03:42Z",
@@ -529426,6 +529426,11 @@
           "at": "2026-12-13T03:43Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T03:44Z",
+          "by": "claudecode",
+          "what": "done: PART MET: J5620 Codex ruling 779568d63e published as b912196319, draft PR #1939 (REVIEW.md only, privacy-checked, unmerged). J5620 kept held with wait --type input --recheck J5700, next check 2026-12-13T10:00Z. UNMET: Chief merge #1939 + reopen/done J5620."
         }
       ],
       "remaining_action": "Verify readiness: Publish local review commit 779568d63e (codex/J5620-chief-review) via Claude Code after Chief resolves missing publish handoff, then Chief merge/close J5620",
@@ -529448,7 +529453,8 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1939"
     },
     {
       "id": "J5701",
