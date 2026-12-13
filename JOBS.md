@@ -119,12 +119,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5760 | mini | blocked | gemini | – | review · Verify condition for J5620 |  |
 | J5761 | mini | open | – | – | assembly · J5758 repair: shell-hook parsing, CI and Mini runtime proof |  |
 | J5762 | macbook | open (after J5761) | – | – | assembly · J5758 rollout: install and prove merge guard in both MacBook slots |  |
-| J5763 | mini | claimed | codex | 2026-12-13T12:14Z | review · Verify condition for J5288 |  |
 | J5764 | mini | open | – | – | for claudecode · assembly · Publish J5758 via Claude Code after privacy review (730e5a67a4) |  |
 | J5765 | mini | open | – | – | for claudecode · assembly · Publish J5288 Chief FIX ruling after independent privacy review |  |
 
 Recently finished:
 
+- J5763 done: Verify condition for J5288 (NOT MET: J5288 ruling remains local only. Queued independent publication J5765 for claudecode; updated J5288 input hold with recheck J5763 for 2026-12-13T16:30Z. No lock, VO or live changes.)
 - J5759 done: Betelgeuse long vP1BbqZ_dnM: move its Private schedule from today 18:00 to Wed 23 Dec 18:00 London (red lane), with its Buffer posts (done)
 - J5756 done: Verify condition for J5624 (done)
 - J5755 done: Verify condition for J5748 (done)
@@ -134,4 +134,3 @@ Recently finished:
 - J5749 done: Publish J5746 via Claude Code after privacy review (672ad3868a) (Chief publication review accepted: PR1963 merged to main ad49f0a04f55868ddf013be3fcbb484557b12de0; GitHub MERGED verified. Whole six-file diff matches existing trusted ruling 7669272054. JSON/whitespace/core/4 audit/13 privacy checks passed; existing empty-hosted-check exception applied only to these review records. J5747 publication satisfied but still waits on J5748 independent acceptance after J5754 repair; J5730 remains held to 12:00Z for corrected still and independent acceptance. No new production PASS or spend.)
 - J5746 done: Chief decision on J5730 sibling starts (J5749 Chief publication review verified complete deliverable 672ad3868a merged via PR1963 at ad49f0a04f55868ddf013be3fcbb484557b12de0. Existing desk ruling 7669272054 preserved: exact Wells starts accepted, Morton FIX. This closes only the completed review and its publication hold. Producer J5730 remains blocked to 12:00Z; J5747 still depends on J5748 independent acceptance after J5754 repair. No video or stage PASS.)
 - J5745 done: Publish J5742 via Claude Code after privacy review (95a013f039) (Chief ruling: records publication accepted. Full four-file diff matches desk ruling 7669088216. PR1061 exact head 95a013f039 merged to main as 077571d603e8ae28dd07a79347e2410710805613 with role identity; GitHub confirms merged. Local check_all PASS; hosted no-desk-close/no-media/tests SUCCESS; identity scan clean. J5729 remains held. Next J5748 independently accepts J5743 driver before J5744 Create; Squire guide review separate. No film PASS, generation or spend.)
-- J5743 done: HOS 011 Squire guide and missing receipt repair (HOS draft PR #1060 for independent non-producer review (not merged). P4:09b pre-Create accounting snapshot NOT RECOVERABLE (lost in-memory on post-Create crash; no contemporaneous record; PLAN 07:45 and P5 07:49 reads listed as not-the-snapshot). Driver fixed: immutable snapshot before each Create, write failure stops before Create, crash traces stop batch; 12/12 tests PASS. Squire guide v03 labelled+clean on NAS 04_Generated-Clips/J5743_squire_guide_v03 (5/5 hashes), 10/10 clean-guide checklist, full literal brief v04 (Liston byte-identical). No generation/attachment/Create; GBP 0, credits 0. Note: J5742 CHIEF_REVIEW.md/STILL_DECISIONS.json were not yet published when I worked; built from the brief.)
