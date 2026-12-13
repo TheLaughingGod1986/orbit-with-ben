@@ -538166,9 +538166,14 @@
           "at": "2026-12-13T22:17Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T22:17Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Chief review: J5787 HOS Content Ops Production repair plan (PR #1066)",
+      "remaining_action": "Review the hosted app repair plan and choose a safe implementation",
       "kind": "chief",
       "plain": "Chief picks how to fix the broken hosted HOS Content Ops home page",
       "escalated_at": "2026-12-13T14:09Z",
@@ -538178,8 +538183,11 @@
         "of": 3,
         "at": "2026-12-13T22:17Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Review repair plan",
+          "Record Chief decision",
+          "Queue implementation and report"
+        ]
       }
     },
     {
