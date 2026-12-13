@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537, J5698.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -107,11 +107,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5678 | mini | open (after J5677) | – | – | 011 picture · for claudecode · assembly · HOS 011: Retime anesthesia opening and downstream cues after accepted VO | J5663 |
 | J5684 | gemini | open (after J5667) | – | – | 011 picture · facts · HOS 011: Correct scene reference evidence after J5667 review | J5667 |
 | J5691 | any | open | – | – | chief · Chief: merge HOS PR #1040 (J2708 Preview DB) and reopen J2704 | J2708 |
-| J5698 | mini | claimed | codex | 2026-12-13T05:28Z | review · Verify condition for J4944 |  |
 
 Recently finished:
 
 - J5699 done: Verify condition for J3739 (done)
+- J5698 done: Verify condition for J4944 (Chief verification complete: PR #1844 merged to main at verified head 538c575aa1; published J4944 FIX and repair briefs unchanged. Closed J4944, removing its obsolete publication wait. Concrete follow-up: J5301 loop-validator repair with separate Chief code review/merge, then J5302 corrected Short 5 and independent review. J4931 remains held; no Short PASS, UAT release, spend or public change. Review milestones recorded separately from worker steps.)
 - J5697 done: First-day check at 6 h: "Space Documentary for Sleep: A Slow Journey From the Moon to Andromeda" (13q4_EoLEN4) ("Space Documentary for Sleep: A Slow Journey From the Moon to Andromeda" (13q4_EoLEN4) · Orbit With Ben · long · went live Sat 12 Dec 21:00 London
 At 6 h: views 1 · Studio rank 3 of 10 · impressions 4 · click rate 0.0% · average viewed 0.0%
 Usual for this channel: click rate 2.2%, average viewed 15.7%
@@ -133,4 +133,3 @@ Do now
 - J5692 done: Verify condition for J5620 (CONDITION NOT MET at 2026-12-13T01:05Z: J5620 commit 779568d63eae15f02b8ffce2f54e54fd577f9c24 (jobs/reviews/J5620/REVIEW.md on codex/J5620-chief-review in /Volumes/MiniWork/scratch/J5620-chief-review) is local-only (absent from origin and origin/main; no PR). Root cause: no Publish J5620 job exists because relay_handoffs.already_queued() false-matched J5625 (done) on SHA 779568d63e + 'publication'; claudecode is also down until 2026-12-13T03:00Z. J5620 kept blocked with wait --type input --recheck J5692 --check-at 2026-12-13T03:30:00Z and updated remaining action. J5611/J5625 done state and holds preserved; no push/merge/spend/live change. Reported on studio thread #1775.)
 - J5690 done: Stop personal email addresses at write time: first-day check notes, thread posts and job text refuse them (Verified existing PR #1935 and added independent verification commit d160fda982. All 202 required/refusal tests pass. Chief review and merge outstanding; no merge or live changes.)
 - J5689 done: History of Science compilation uAomPaOBrM8: point the end screen at a film outside the compilation (Franklin) instead of Chapter 6 (done)
-- J5688 done: Verify condition for J5435 (J5435 condition still unmet at 00:41Z 13 Dec: vidIQ title score (<=10 cr, new vs current) still not recorded (OWB PR #1871 merged 12 Dec 09:48Z at 263142f83b with 0 reviews, leaving BREAKOUT_TESTS_2026-12.md still saying vidIQ score pending Claude cloud 0/10 cr; nothing on OWB #1775 or HOS #694; vidIQ MCP unavailable on Mini). HOS PR #1025 still OPEN/unmerged (8f90c031, 0 comments/reviews) and now CONFLICTING/DIRTY against HOS main after PR #1027 (J5532) merged surgery_long_description_v02.txt on 12 Dec 19:50Z. Hold updated via wait --recheck J5688 (last_recheck J5688), next check 13 Dec 07:00Z; report posted #1775 comment 7663008167. No live video changed; £0, 0 cr.)
