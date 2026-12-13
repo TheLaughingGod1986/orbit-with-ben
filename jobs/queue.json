@@ -526838,9 +526838,14 @@
           "at": "2026-12-13T04:17Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: 32 of 38 rows need new pixels (no cleared alternative plate: NAS hybrid_v01 has t01 only, archive empty). Exact missing-row request, with start frame, 8 s/192 fr, Flow model, 1 take, last posted prices of 426 credits in total, evidence needed and acceptance tests, in HOS PR1047 J5668_corrections_v01/MISSING_ROW_REQUEST.md. 6 Part 01 rows deferred under J5663. Needs a separate capped Chief decision + guarded job; nothing generated, GBP 0. Job not complete: corrected deliverables do not exist yet."
+        },
+        {
+          "at": "2026-12-13T04:31Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-13T16:00:00Z"
         }
       ],
-      "remaining_action": "Chief decision on the 32-row capped generation request; Part 01 rows wait for J5663 new plan",
+      "remaining_action": "Await the revised scene request in J5706 and its explicit Chief decision in J5707 before production",
       "due": "2026-12-13T18:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -526861,7 +526866,12 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief FIX recorded in commit 945f40436d: generation request lacks exact accepted starts, row-specific reference comparisons and live pricing; correct Lister spray exception and native-frame coverage. Await J5706 revised packet then J5707 Chief decision. Original production remains incomplete; six opening rows stay under J5663/J5678. No generation or spend approved.",
+        "check_at": "2026-12-13T16:00:00Z"
+      }
     },
     {
       "id": "J5669",
