@@ -534994,13 +534994,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-13T15:35Z",
-      "eta": "2026-12-13T17:35Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-13T09:46Z",
-      "result": "",
+      "result": "Closed by J5794 Chief review: existing repair and rollout acceptance retained. J5761 / PR 1965 merged 98a397cdef; J5762 / PR 1972 merged 731702068f; final publication J5764 / PR 1968 verified merged on main 9536c829d0. J5794 and J5795 cancelled as duplicates. Fresh Mini verification: 167 ordered tests PASS, installer changed=[], both launcher functions deny dummy PR/API merges and allow offline version, installed helper matches. Prior native CLI and physical MacBook receipts remain accepted. Accidental CLI prevention only: browser buttons, arbitrary clients and documented Codex absolute endpoint-first limitation remain outside coverage. No failed check waived, no external wait, no Ben action, no spend or live video change. Review ruling and follow-up recorded in J5794 history.",
       "history": [
         {
           "at": "2026-12-13T09:46Z",
@@ -535081,6 +535081,11 @@
           "at": "2026-12-13T15:35Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T15:35Z",
+          "by": "codex",
+          "what": "done: Closed by J5794 Chief review: existing repair and rollout acceptance retained. J5761 / PR 1965 merged 98a397cdef; J5762 / PR 1972 merged 731702068f; final publication J5764 / PR 1968 verified merged on main 9536c829d0. J5794 and J5795 cancelled as duplicates. Fresh Mini verification: 167 ordered tests PASS, installer changed=[], both launcher functions deny dummy PR/API merges and allow offline version, installed helper matches. Prior native CLI and physical MacBook receipts remain accepted. Accidental CLI prevention only: browser buttons, arbitrary clients and documented Codex absolute endpoint-first limitation remain outside coverage. No failed check waived, no external wait, no Ben action, no spend or live video change. Review ruling and follow-up recorded in J5794 history."
         }
       ],
       "remaining_action": "Finish publication of the original guard review, then close the parent task",
@@ -535094,7 +535099,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "9536c829d06a95423fb7e8456e4795d03a0bb056"
     },
     {
       "id": "J5759",
