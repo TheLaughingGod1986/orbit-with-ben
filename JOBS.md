@@ -106,10 +106,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5706 | mini | open | – | – | 011 picture · for claudecode · review · HOS 011: Resolve exact scene references and refresh the generation request | J5668 |
 | J5707 | mini | open (after J5706) | – | – | 011 picture · chief · HOS 011: Decide the revised scene-generation scope and guarded follow-up | J5668 |
 | J5709 | any | claimed | gemini | 2026-12-13T06:56Z | assembly · Voice-over checker: fix two endpoint measurement bugs and replace the retired raw-file decay gate (from J5705) |  |
-| J5710 | mini | claimed | claudecode | 2026-12-13T06:56Z | review · Verify condition for J5678 |  |
 
 Recently finished:
 
+- J5710 done: Verify condition for J5678 (done)
 - J5708 done: Verify condition for J5668 (CONDITION NOT MET (verified 2026-12-13T04:40Z). J5668 kept blocked with --recheck J5708 and --check-at 2026-12-13T16:00:00Z. Chief FIX ruling 945f40436d (OWB PR #1943, HOS desk #7665970224) stands; HOS PR #1047 remains draft/open (9fe99035) with no v02 request PR; J5706 is claimed in progress by claudecode (step 1/6); J5707 Chief decision remains open/unclaimed after J5706; 6 opening rows stay under J5663/J5678 (J5678 open after J5677); 0 corrected deliverables; no generation, spend, upload or schedule changes. Also preserved stalled 04:32Z uncommitted relay reconcile diff on stash and cleanly reconciled J5708 onto main.)
 - J5705 done: HOS 011: Independently diagnose corrective opening endpoint failure (Independent non-producer review & endpoint root-cause diagnosis published in HOS PR #1049 (head 1f0d70a8, 02_Voiceover/J5705/REVIEW_v02.md + DIAGNOSIS_EVIDENCE.json + diagnose_endpoint.py; check_all.sh 011 ALL CHECKS PASS; test_no_private_network 5/5 OK) and posted to HOS desk PR #180. Verdict: FIX (take02 c75ed10af4fd3e480ed797142fb034be160414623c2ad6fcf4587c2f53728204 remains unaccepted; required >=150ms < -45dB decay measures 0.00s across all decoders and is not waived; zero spend, tools only, no listening claim). Root cause: HTTP completeness and MP3 decoding ruled out (0 trailing bytes, exact 80ms grid); identified J5677/meas.py line 30 stride-10 bug (misread orig ch00 as -39dB vs actual -27.48dB / 0.00s, while VO_STATUS.md J2286 already recorded ear-check KEEP + 30-50ms qsin assembly micro-fade) and J5702/measure_local.py stereo-MP3 conflation bug; 29-chapter NAS census shows 26/29 (89.7%) HOS eleven_v3 chapters fail >=150ms < -45dB. Proposed Chief remedies: Path A (0 credits: separate checker PR + audio/Ben ear check on take02) or Path B (trailing locked Part 02 sentence 1 context sliced in natural silence: 1,136 chars, max 2 calls, 1,631 conservative credit cap; zero spend authorized here). J5702, J5677, J5678, J5669, J4643, J4644 remain held; Ben retains final sound/motion watch.)
 - J5704 done: Publish J5702 via Claude Code after privacy review (155017a954) (Chief ruling: KEEP publication evidence only. HOS PR1046 head 155017a954 merged as 302105cf62b62156bde999efd7da4919a05f8bd3 after full diff/privacy and green CI review. Ruling merged in OWB PR1942 at 7a7559e65d77aec727744e25b4987196e07e4c9e. Endpoint FAIL upheld; no VO acceptance or more generation. Ready J5705 assigned to independent claudecode for exact-hash no-spend diagnosis and remedy proposal. J5702 dependency hold checks 2026-12-13T10:30Z; J5677 action updated and existing hold preserved. J5678/J5669/J4643/J4644 stay gated.)
@@ -119,17 +119,3 @@ Recently finished:
 - J5700 done: Verify condition for J5620 (PART MET: J5620 Codex ruling 779568d63e published as b912196319, draft PR #1939 (REVIEW.md only, privacy-checked, unmerged). J5620 kept held with wait --type input --recheck J5700, next check 2026-12-13T10:00Z. UNMET: Chief merge #1939 + reopen/done J5620.)
 - J5699 done: Verify condition for J3739 (done)
 - J5698 done: Verify condition for J4944 (Chief verification complete: PR #1844 merged to main at verified head 538c575aa1; published J4944 FIX and repair briefs unchanged. Closed J4944, removing its obsolete publication wait. Concrete follow-up: J5301 loop-validator repair with separate Chief code review/merge, then J5302 corrected Short 5 and independent review. J4931 remains held; no Short PASS, UAT release, spend or public change. Review milestones recorded separately from worker steps.)
-- J5697 done: First-day check at 6 h: "Space Documentary for Sleep: A Slow Journey From the Moon to Andromeda" (13q4_EoLEN4) ("Space Documentary for Sleep: A Slow Journey From the Moon to Andromeda" (13q4_EoLEN4) · Orbit With Ben · long · went live Sat 12 Dec 21:00 London
-At 6 h: views 1 · Studio rank 3 of 10 · impressions 4 · click rate 0.0% · average viewed 0.0%
-Usual for this channel: click rate 2.2%, average viewed 15.7%
-
-Verdict: USUAL
-  - 1 views at 6 h; the last 6 checked at the same age had 1 (median).
-  - Studio ranks it 3 of 10 against our latest videos at the same age.
-
-What is different about this one
-  - It went live at 21:00 London; the last 10 longs mostly at 18:00.
-  - It is 6503 s long; the last 10 longs were 447 to 3503 s.
-
-Do now
-  - Nothing to fix.)
