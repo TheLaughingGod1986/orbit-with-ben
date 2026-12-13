@@ -532319,16 +532319,21 @@
           "at": "2026-12-13T07:19Z",
           "by": "gemini",
           "what": "step 2 of 5 done: OWB read complete: 24/24 longs (5/24 CTR >=4%) + 107/107 Shorts"
+        },
+        {
+          "at": "2026-12-13T07:20Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: HOS read complete: 10/10 longs (7/10 CTR >=4%) + 44/45 Shorts (1 zero-view Short OhdDVA9kWBk omitted)"
         }
       ],
-      "remaining_action": "Read HOS lifetime Studio metrics for 10 longs and 45 Shorts via CDP 9460",
+      "remaining_action": "Write studio_ctr.json in clean worktree, run studio_reach morning, rebuild tracker and publish board",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-13T07:19Z",
+        "at": "2026-12-13T07:20Z",
         "by": "gemini",
         "plan": [
           "Check CDP browsers and video list",
@@ -532337,7 +532342,7 @@
           "Run studio_reach and rebuild tracker",
           "Commit analytics and finish"
         ],
-        "note": "OWB read complete: 24/24 longs (5/24 CTR >=4%) + 107/107 Shorts"
+        "note": "HOS read complete: 10/10 longs (7/10 CTR >=4%) + 44/45 Shorts (1 zero-view Short OhdDVA9kWBk omitted)"
       }
     },
     {
