@@ -532079,6 +532079,11 @@
           "at": "2026-12-13T07:49Z",
           "by": "relay",
           "what": "condition verification queued: J5738"
+        },
+        {
+          "at": "2026-12-13T07:53Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-13T08:55:00Z"
         }
       ],
       "remaining_action": "Update the channel's rules from what Higgins Boat: How 23,000 Plywood Hulls Made D-Day's first seven days taught us",
@@ -532103,9 +532108,11 @@
       },
       "hold": {
         "type": "dependency",
-        "condition": "J5726 (Field Order History analytics read FY9D-R2ORPo 7d) must be done and its 7d numbers imported: at 06:50Z J5726 is claimed by gemini (step 1 of 5), channels/ww2/05_Analytics/READS.md 7d row still reads impressions/CTR 'pending' with 'No matching dated Studio read'. Brief says wait for it rather than guess.",
-        "check_at": "2026-12-13T08:49:41+00:00",
-        "recheck_task": "J5738"
+        "condition": "J5726 (Field Order History analytics read FY9D-R2ORPo 7d) is not done and its 7d Studio read is not on main yet: at 07:53Z J5726 (and sibling J5225) remain blocked/parked for Chief review and merge of open PR #1953 (Rules check SUCCESS, mergedAt null; Codex is elected Chief with J5726 first in Chief duties). On origin/main, channels/ww2/05_Analytics/READS.md 7d row still shows impressions/CTR 'pending' ('No matching dated Studio read'), board.json has impressions/ctr null, and studio_read.json has only 48h for FY9D-R2ORPo.",
+        "check_at": "2026-12-13T08:55:00Z",
+        "last_recheck": "J5738",
+        "checked_at": "2026-12-13T07:53:11+00:00",
+        "checked_by": "gemini"
       }
     },
     {
