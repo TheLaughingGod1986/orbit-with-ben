@@ -541474,9 +541474,14 @@
           "at": "2026-12-13T22:48Z",
           "by": "gemini",
           "what": "step 1 of 3 done: Checked J5825 hold, J5829 active progress, and HOS PR 1068 (still at 006dc15d)"
+        },
+        {
+          "at": "2026-12-13T22:49Z",
+          "by": "gemini",
+          "what": "step 2 of 3 done: Verified J5825 condition unmet: J5829 still claimed waiting on tests check for PR #1068 head 319f9469; Chief review still pending"
         }
       ],
-      "remaining_action": "Evaluate J5825 waiting condition against J5829 and HOS PR 1068 state",
+      "remaining_action": "Record updated wait hold on J5825 with --recheck J5830 and finish J5830",
       "kind": "review",
       "recheck_of": "J5825",
       "due": "2026-12-13T23:41:30+00:00",
@@ -541490,16 +541495,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-13T22:48Z",
+        "at": "2026-12-13T22:49Z",
         "by": "gemini",
         "plan": [
           "Inspect J5825, J5829, and HOS PR 1068 state",
           "Evaluate waiting condition and gates",
           "Update J5825 hold/reopen and finish J5830"
         ],
-        "note": "Checked J5825 hold, J5829 active progress, and HOS PR 1068 (still at 006dc15d)"
+        "note": "Verified J5825 condition unmet: J5829 still claimed waiting on tests check for PR #1068 head 319f9469; Chief review stil"
       }
     }
   ],
