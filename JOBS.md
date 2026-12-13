@@ -115,6 +115,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5788 | any | open (after J5787) | – | – | chief · Chief review: J5787 HOS Content Ops Production repair plan (PR #1066) | https://github.com/TheLaughingGod1986/history-of-science/pull/1066 |
 | J5792 | mini | blocked | codex | – | thumb · J5790 FIX: complete HOS thumbnail audit evidence and correct comparisons |  |
 | J5801 | mini | blocked | codex | – | for codex · assembly · GPT 6.3 in Codex: read its exact id, smoke-test it, compare on one code task, propose where it goes |  |
+| J5814 | mini | open | – | – | review · Verify condition for J4505 |  |
+| J5815 | mini | open | – | – | review · Verify condition for J5646 |  |
 
 Recently finished:
 
