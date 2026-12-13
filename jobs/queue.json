@@ -539302,13 +539302,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-13T18:18Z",
-      "eta": "2026-12-13T20:18Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-13T18:00Z",
-      "result": "",
+      "result": "Condition NOT MET at 2026-12-13T18:22Z: J5782 delivered corrected heads on HOS PR #1063 (813401217d248fce1c3a70ea53bc4ddbbe6377b9, CI green) and PR #1065 (8960d6d33a5cfa808ca271a52fbf2232bc23940c, CI green; handoff OWB #1775 7672541430), but both PRs remain OPEN and unmerged with 0 reviews and no independent non-producer review or elected-Chief acceptance/merge on HOS #694 or OWB #1775. Kept J5771 blocked and recorded wait --type input --recheck J5807 with next check 2026-12-14T00:45:00Z. No reopen, no merge, no cleanup, £0 spend; J5768/J5296/J4659 holds unchanged.",
       "history": [
         {
           "at": "2026-12-13T18:00Z",
@@ -539339,6 +539339,11 @@
           "at": "2026-12-13T18:20Z",
           "by": "gemini",
           "what": "step 3 of 3 done: Condition NOT MET: PR #1063 (81340121) and PR #1065 (8960d6d3) remain OPEN and unmerged with no independent non-producer review or Chief acceptance. Kept J5771 blocked (wait --type input --recheck J5807, check-at 2026-12-14T00:45:00Z)."
+        },
+        {
+          "at": "2026-12-13T18:20Z",
+          "by": "gemini",
+          "what": "done: Condition NOT MET at 2026-12-13T18:22Z: J5782 delivered corrected heads on HOS PR #1063 (813401217d248fce1c3a70ea53bc4ddbbe6377b9, CI green) and PR #1065 (8960d6d33a5cfa808ca271a52fbf2232bc23940c, CI green; handoff OWB #1775 7672541430), but both PRs remain OPEN and unmerged with 0 reviews and no independent non-producer review or elected-Chief acceptance/merge on HOS #694 or OWB #1775. Kept J5771 blocked and recorded wait --type input --recheck J5807 with next check 2026-12-14T00:45:00Z. No reopen, no merge, no cleanup, £0 spend; J5768/J5296/J4659 holds unchanged."
         }
       ],
       "remaining_action": "None: J5771 wait updated with --recheck J5807",
