@@ -112,13 +112,13 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5683 | mini | open | – | – | for claudecode · assembly · Publish J5675 via Claude Code after privacy review (abe061715f) |  |
 | J5684 | gemini | open (after J5667) | – | – | 011 picture · facts · HOS 011: Correct scene reference evidence after J5667 review | J5667 |
 | J5687 | mini | open | – | – | for claudecode · assembly · Publish J5667 via Claude Code after privacy review (21554d1aab) |  |
-| J5689 | mini | claimed | gemini | 2026-12-13T03:10Z | studio · History of Science compilation uAomPaOBrM8: point the end screen at a film outside the compilation (Franklin) instead of Chapter 6 |  |
 | J5690 | any | open | – | – | assembly · Stop personal email addresses at write time: first-day check notes, thread posts and job text refuse them |  |
 | J5691 | any | open | – | – | chief · Chief: merge HOS PR #1040 (J2708 Preview DB) and reopen J2704 | J2708 |
 
 Recently finished:
 
 - J5692 done: Verify condition for J5620 (CONDITION NOT MET at 2026-12-13T01:05Z: J5620 commit 779568d63eae15f02b8ffce2f54e54fd577f9c24 (jobs/reviews/J5620/REVIEW.md on codex/J5620-chief-review in /Volumes/MiniWork/scratch/J5620-chief-review) is local-only (absent from origin and origin/main; no PR). Root cause: no Publish J5620 job exists because relay_handoffs.already_queued() false-matched J5625 (done) on SHA 779568d63e + 'publication'; claudecode is also down until 2026-12-13T03:00Z. J5620 kept blocked with wait --type input --recheck J5692 --check-at 2026-12-13T03:30:00Z and updated remaining action. J5611/J5625 done state and holds preserved; no push/merge/spend/live change. Reported on studio thread #1775.)
+- J5689 done: History of Science compilation uAomPaOBrM8: point the end screen at a film outside the compilation (Franklin) instead of Chapter 6 (done)
 - J5688 done: Verify condition for J5435 (J5435 condition still unmet at 00:41Z 13 Dec: vidIQ title score (<=10 cr, new vs current) still not recorded (OWB PR #1871 merged 12 Dec 09:48Z at 263142f83b with 0 reviews, leaving BREAKOUT_TESTS_2026-12.md still saying vidIQ score pending Claude cloud 0/10 cr; nothing on OWB #1775 or HOS #694; vidIQ MCP unavailable on Mini). HOS PR #1025 still OPEN/unmerged (8f90c031, 0 comments/reviews) and now CONFLICTING/DIRTY against HOS main after PR #1027 (J5532) merged surgery_long_description_v02.txt on 12 Dec 19:50Z. Hold updated via wait --recheck J5688 (last_recheck J5688), next check 13 Dec 07:00Z; report posted #1775 comment 7663008167. No live video changed; £0, 0 cr.)
 - J5686 done: Verify condition for J5667 (Condition NOT MET: review 21554d1aab is local only; no remote branch/PR and GitHub main review path 404. J5687 open for publication. J5667 wait updated with --recheck J5686; original 2026-12-13T01:19:33Z check preserved. HOS PR1038 still open; FIX ruling, J5684 corrections, J5668 dependency and assembly holds unchanged.)
 - J5685 done: Verify condition for J5577 (Chief ruling: MET. Fresh GitHub/main ancestry and NAS MP4/SRT hashes confirm published J5577 exact-file KEEP/internal-watch edit PASS. J5577 closed; J5443 reopened solely for checksum-verified internal watch delivery and watch card by 23 Dec. Ben must approve before upload. No further external wait; no spend, new render, upload, scheduling or live change.)
@@ -127,17 +127,3 @@ Recently finished:
 - J5680 done: Publish J5663 via Claude Code after privacy review (36642deb10) (Chief review accepted: HOS PR1035 head 36642deb merged on main as fa34ea94d2fdc81b69d3d43bb06cfea6fcd1062d with role identity. Whole diff privacy-clean; seven input hashes matched; CI green. Accept bounded Part01 commission and close J5663 to release J5672. J4643/J4644 stay held; no film PASS or spend.)
 - J5679 done: Verify condition for J5663 (done)
 - J5674 done: HOS 011: Check the revised anesthesia opening claims (done)
-- J5673 done: First-day check at 6 h: "De Havilland Mosquito: Why It Was Made of Wood" (9YeKm3e2xto) ("De Havilland Mosquito: Why It Was Made of Wood" (9YeKm3e2xto) · Field Order History · long · went live Sat 12 Dec 17:00 London
-At 6 h: views 5 · Studio rank 1 of 7 · impressions 11 · click rate 0.0% · average viewed 0.0%
-
-Verdict: AHEAD
-  - 5 views at 6 h; the last 6 checked at the same age had 1 (median).
-  - Studio ranks it 1 of 7 against our latest videos at the same age.
-
-Do now
-  - Nothing to fix.
-
-Carry forward
-  - A strong start is a lesson too: note what is different about this one.
-
-Done (2026-12-12T23:08Z, gemini): J5673 read-only Studio 6h check, 12 Dec 23:05-23:06Z (6h 05m live): Field Order History (UCu94mInMFosxu3W0H6jlI6Q) read on CDP 9222 Studio tab without touching Flow (CDP 9224 holds HOS/OWB/OpptiAI on <email address> and returned permission denied on FOH; nothing edited). Visibility Public (published 12 Dec 2026 17:00:31Z, 23:39); Content Notices column dash (no copyright claim); Not Made for Kids selected; no age restriction; Altered content Yes; SD/HD processing complete badges. Title 'De Havilland Mosquito: Why It Was Made of Wood' and 2,491-char description match PACKAGE_MANIFEST.json / DESCRIPTION_v03.txt character-for-character; single launch thumbnail A (IWM CH 12416, no A/B test running per J5112); long video has no Related video field and upload package specifies none. Dashboard Latest video performance (First 6 hours 5 minutes): Ranking by views 1 of 7, 5 views, 4 engaged views, 0% CTR, 0:03 AVD (3,690 ms raw), 0 likes, 0 comments. Analytics Since published (12 Dec 17:00-23:06): 5 views (Content list 4; Direct or unknown 80.0% / 4, YouTube search 20.0% / 1), 4 engaged views, 0.0 watch hours, 0 subscribers, 0 unique viewers, 11 thumbnail impressions, 0.0% CTR (0 engaged views from impressions), 0:03 (0%) avg viewed, 0 likes, 0 shares, 0 comments (no pinned comment live; J3946 was cancelled when held on 3 Dec), audience retention not ready yet; no Studio usual-views figure displayed (typicalRange empty; omitted). Zero faults, nothing edited, £0 spend. Verdict AHEAD.)
