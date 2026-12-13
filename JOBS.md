@@ -113,13 +113,13 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5788 | any | open (after J5787) | – | – | chief · Chief review: J5787 HOS Content Ops Production repair plan (PR #1066) | https://github.com/TheLaughingGod1986/history-of-science/pull/1066 |
 | J5792 | mini | blocked | codex | – | thumb · J5790 FIX: complete HOS thumbnail audit evidence and correct comparisons |  |
 | J5801 | mini | blocked | codex | – | for codex · assembly · GPT 6.3 in Codex: read its exact id, smoke-test it, compare on one code task, propose where it goes |  |
-| J5817 | mini | claimed | claudecode | 2026-12-13T23:39Z | review · Verify condition for J5748 |  |
 | J5818 | mini | open | – | – | 020 thumbs · for codex · thumb · J5647: rebuild Jupiter and Andromeda challengers |  |
 | J5819 | mini | open (after J5818) | – | – | review · J5647: independent review of rebuilt Jupiter and Andromeda thumbnails |  |
 | J5820 | mini | open | – | – | for claudecode · assembly · Publish completed J5647 Chief thumbnail decision |  |
 
 Recently finished:
 
+- J5817 done: Verify condition for J5748 (done)
 - J5816 done: Verify condition for J5729 (done)
 - J5815 done: Verify condition for J5646 (Verified J5646 prior ruling, 24-hour clause and continuing critic unavailability. Parent reopened with evidence for administrative omission; no critique or thumbnail PASS. Verification note PR #1983 at 25104d1e5c; merge wrapper held because no CI checks reported.)
 - J5814 done: Verify condition for J4505 (done)
@@ -129,4 +129,3 @@ Recently finished:
 - J5810 done: Verify condition for J5717 (done)
 - J5809 done: Verify condition for J5668 (done)
 - J5808 done: Retention autopsy (7d): "Why Does Pluto Have a Heart? (And Why It Has Zero Craters)" (jaAIgi5WuSM) (done)
-- J5807 done: Verify condition for J5771 (Condition NOT MET at 2026-12-13T18:22Z: J5782 delivered corrected heads on HOS PR #1063 (813401217d248fce1c3a70ea53bc4ddbbe6377b9, CI green) and PR #1065 (8960d6d33a5cfa808ca271a52fbf2232bc23940c, CI green; handoff OWB #1775 7672541430), but both PRs remain OPEN and unmerged with 0 reviews and no independent non-producer review or elected-Chief acceptance/merge on HOS #694 or OWB #1775. Kept J5771 blocked and recorded wait --type input --recheck J5807 with next check 2026-12-14T00:45:00Z. No reopen, no merge, no cleanup, £0 spend; J5768/J5296/J4659 holds unchanged.)
