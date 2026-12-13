@@ -541107,9 +541107,14 @@
           "at": "2026-12-13T22:31Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T22:31Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: After J5668 acceptance: opening rows <=8 s, answer image by 5 s, music/end-screen shift, combined cue schedule, J5669 handoff",
+      "remaining_action": "Check session capabilities, studio thread, and J5678/J5668 dependencies",
       "kind": "review",
       "recheck_of": "J5678",
       "due": "2026-12-13T23:30:25+00:00",
@@ -541124,12 +541129,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-13T22:31Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check capabilities and studio state",
+          "Inspect J5678, J5668, and HOS 011 evidence",
+          "Update J5678 wait or reopen",
+          "Finish J5826 and report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5827",
