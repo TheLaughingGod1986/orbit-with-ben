@@ -525795,6 +525795,11 @@
           "at": "2026-12-13T08:24Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-13T10:00:00Z"
+        },
+        {
+          "at": "2026-12-13T09:16Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Verify laptop and cloud copies after the accepted privacy repair",
@@ -525826,7 +525831,8 @@
         "type": "dependency",
         "condition": "Chief accepted remote repair and Mini migration; PR1058 merged bd12702b. Close only after J5740 both MacBook slots migration/guard receipts and J5741 cloud fresh-clone acknowledgement are verified. Automatic remote-repoint guard stopped by Chief: its repeated force pushes were outside the specified one-atomic-push repair procedure; installed Mini pre-push ancestry guard remains active. Any restored old remote ancestry requires a fresh Chief ruling, not automatic mutation.",
         "check_at": "2026-12-13T10:00:00Z"
-      }
+      },
+      "escalated_at": "2026-12-13T09:16Z"
     },
     {
       "id": "J5651",
@@ -532534,6 +532540,11 @@
           "at": "2026-12-13T08:49Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-13T12:00:00Z"
+        },
+        {
+          "at": "2026-12-13T09:16Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Await corrected Morton picture and independent acceptance; two Wells starts accepted",
@@ -532560,7 +532571,8 @@
         "type": "dependency",
         "condition": "J5746 ruling: accept exact P3:03b 2b2509c3 and P3:04b b6e2c848 starts only; P3:06a cc2161ec FIX (opaque mouthpiece and exit-facing composition). J5747 must deliver corrected Morton after independent J5743 driver acceptance and published J5746 ruling; independent still acceptance required before closing parent or releasing descendants. No video/stage PASS.",
         "check_at": "2026-12-13T12:00:00Z"
-      }
+      },
+      "escalated_at": "2026-12-13T09:16Z"
     },
     {
       "id": "J5731",
