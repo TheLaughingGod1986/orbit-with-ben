@@ -116,7 +116,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5748 | any | claimed | codex | 2026-12-13T11:05Z | 011 picture · chief · HOS 011 independent acceptance of pre-Create receipt persistence | J5746 |
 | J5749 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5746 via Claude Code after privacy review (672ad3868a) |  |
 | J5750 | mini | open | – | – | review · Verify condition for J5744 |  |
-| J5751 | mini | open | – | – | review · Verify condition for J2704 |  |
+| J5751 | mini | claimed | claudecode | 2026-12-13T11:09Z | review · Verify condition for J2704 |  |
 | J5752 | mini | open (after J5737) | – | – | 011 picture · for claudecode · image · HOS 011: Four guide-assisted replacement stills | J5737 |
 | J5753 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 
