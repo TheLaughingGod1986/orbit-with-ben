@@ -536586,9 +536586,14 @@
           "at": "2026-12-13T12:24Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: v04 delivered in WW2 PR #492 (head 0cf77404c8ef83fd7861919c3592f38836913035, branch claudecode/J5776-seabees-v04 on PR #490 v03). Chief REVIEW_v03 repairs 1-5 and all J5775 findings applied; changed paragraphs P01 P03 P04 P14 P18 P20 P23 P25 P26 P29 P31 (new spoken clause: Southern France in P20). 32/32 parity, 1,239 words, 7,552 chars; 74 shots, 66.0% archive, max hold 11.48 s @128, 6.33 s opening schematic, min same-ID gap 98.0/92.9/83.6 s @128/135/150, closing 10.0-11.7 s. Needs independent changed-line claims clearance (not claudecode) then elected Chief lock. No VO, spend, merge or lock; no stage approved."
+        },
+        {
+          "at": "2026-12-13T12:33Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-14T12:00:00Z"
         }
       ],
-      "remaining_action": "Park WW2 PR #492 for independent changed-line clearance and Chief lock",
+      "remaining_action": "Await independent claims check and corrected picture plan, then Chief lock review",
       "kind": "script",
       "plain": "Fixing the remaining Seabees script and picture-plan problems",
       "rerouted_from": {
@@ -536615,7 +536620,12 @@
       },
       "taskKeys": [
         "WW2:023"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief FIX 13 Dec: PR #492 v04 is not lockable. J5783 must independently clear changed claims, then J5784 must repair sentence-level picture cues P10/P20/P28, all-rate absolute timing and current records; elected Chief checks final candidate. Ruling: jobs/reviews/J5776/REVIEW.md in codex/J5776-chief-review. Original J5288 remains held; no VO, merge, spend or stage PASS.",
+        "check_at": "2026-12-14T12:00:00Z"
+      }
     },
     {
       "id": "J5777",
