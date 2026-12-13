@@ -113,6 +113,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5730 | mini | claimed | claudecode | 2026-12-13T09:52Z | 011 picture · for claudecode · image · HOS 011: Three sibling starts from accepted Wells and Morton anchors | J5717 |
 | J5734 | mini | blocked | claudecode | – | 011 picture · for claudecode · chart · HOS 011: Prepare four rejected-start geometry guides | J5718 |
 | J5737 | mini | open | – | – | 011 picture · for claudecode · chart · HOS 011: Correct geometry guide contacts and pose | J5734 |
+| J5739 | mini | open | – | – | 015 upload · studio · FOH 015: assess completed 12-13 Dec stranger traffic after sparse seven-day read |  |
 
 Recently finished:
 
