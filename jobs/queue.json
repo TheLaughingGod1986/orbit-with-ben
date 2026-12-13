@@ -528158,18 +528158,26 @@
           "at": "2026-12-13T01:16Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T01:20Z",
+          "by": "macbook",
+          "what": "step 1 of 3 done"
         }
       ],
-      "remaining_action": "Fix mixed-case email-domain bypass, add refusal regressions, reconcile queue history, and return PR 1935 for Chief review.",
+      "remaining_action": "Add shared address refusal and writer checks",
       "kind": "assembly",
       "plain": "Makes the studio's tools refuse to save or post anyone's email address, so it can't leak again",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-13T01:16Z",
+        "at": "2026-12-13T01:20Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect writers",
+          "Add guards and tests",
+          "Verify and open PR"
+        ]
       }
     },
     {
