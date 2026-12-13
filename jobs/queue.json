@@ -540724,9 +540724,14 @@
           "at": "2026-12-13T22:05Z",
           "by": "codex",
           "what": "step 1 of 2 done: PR1976 remains OPEN and unmerged at expected head 0a55c48c0dc1e55556fe02d2a926b89e87f69533; J5737 blocked and J5752 still depends on it. Existing geometry-preparation acceptance grants no picture-stage PASS."
+        },
+        {
+          "at": "2026-12-13T22:05Z",
+          "by": "codex",
+          "what": "step 2 of 2 done: Updated J5737 with fresh OPEN/unmerged PR1976 evidence and recheck J5822; retained 23:01:41Z retry and J5752 dependency. Verification complete, no production approval."
         }
       ],
-      "remaining_action": "Recording the unmet merge condition and next verification",
+      "remaining_action": "Finish and report the completed condition verification",
       "kind": "review",
       "recheck_of": "J5737",
       "due": "2026-12-13T23:01:41+00:00",
@@ -540740,7 +540745,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 2,
         "at": "2026-12-13T22:05Z",
         "by": "codex",
@@ -540748,7 +540753,7 @@
           "Check review and dependency evidence",
           "Record condition and finish verification"
         ],
-        "note": "PR1976 remains OPEN and unmerged at expected head 0a55c48c0dc1e55556fe02d2a926b89e87f69533; J5737 blocked and J5752 stil"
+        "note": "Updated J5737 with fresh OPEN/unmerged PR1976 evidence and recheck J5822; retained 23:01:41Z retry and J5752 dependency."
       },
       "taskKeys": [
         "HOS:011"
