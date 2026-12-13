@@ -530879,9 +530879,14 @@
           "at": "2026-12-13T05:28Z",
           "by": "gemini",
           "what": "step 2 of 3 done: Verified UNMET: no explicit publication approval for 83f0d2ff5a (though 9YeKm3e2xto.json was independently cleaned on main by Claude commit 046eb825c0, leaving only RECONCILIATION_2026-12-12.md unpublished), HOS J5650 still blocked until 2026-12-13T08:00:00Z window, and J3012/J3962 still blocked with studio_split streak 0."
+        },
+        {
+          "at": "2026-12-13T05:29Z",
+          "by": "gemini",
+          "what": "step 3 of 3 done: Recorded UNMET verification on J2537 (--recheck J5714, next check 2026-12-13T11:30:00Z)."
         }
       ],
-      "remaining_action": "Record updated wait condition on J2537 with --recheck J5714, close J5714, and post verification report",
+      "remaining_action": "Close J5714 and post verification report to studio thread",
       "kind": "review",
       "recheck_of": "J2537",
       "due": "2026-11-18T18:00:00+00:00",
@@ -530895,16 +530900,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-13T05:28Z",
+        "at": "2026-12-13T05:29Z",
         "by": "gemini",
         "plan": [
           "Read J2537 history and local closeout branch",
           "Check publication approval and downstream blockers",
           "Record verification result on J2537 and close J5714"
         ],
-        "note": "Verified UNMET: no explicit publication approval for 83f0d2ff5a (though 9YeKm3e2xto.json was independently cleaned on ma"
+        "note": "Recorded UNMET verification on J2537 (--recheck J5714, next check 2026-12-13T11:30:00Z)."
       }
     },
     {
