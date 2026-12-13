@@ -107,7 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5676 | mini | blocked | codex | – | 011 vo · vo · HOS 011: Record only the locked replacement anesthesia opening | J5663 |
 | J5677 | mini | open (after J5676) | – | – | 011 vo · review · HOS 011: Accept the replacement anesthesia opening VO | J5663 |
 | J5678 | mini | open (after J5677) | – | – | 011 picture · for claudecode · assembly · HOS 011: Retime anesthesia opening and downstream cues after accepted VO | J5663 |
-| J5684 | gemini | open (after J5667) | – | – | 011 picture · facts · HOS 011: Correct scene reference evidence after J5667 review | J5667 |
+| J5684 | gemini | claimed | codex | 2026-12-13T04:58Z | 011 picture · facts · HOS 011: Correct scene reference evidence after J5667 review | J5667 |
 | J5691 | any | open | – | – | chief · Chief: merge HOS PR #1040 (J2708 Preview DB) and reopen J2704 | J2708 |
 | J5694 | mini | open | – | – | review · Verify condition for J5624 |  |
 | J5696 | mini | claimed | gemini | 2026-12-13T03:25Z | assembly · Publish J5676 via Claude Code after privacy review (6f7224c325) |  |
