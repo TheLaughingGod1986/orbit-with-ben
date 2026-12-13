@@ -528140,13 +528140,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-13T01:03Z",
-      "eta": "2026-12-13T03:03Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-13T01:02Z",
-      "result": "",
+      "result": "CONDITION NOT MET at 2026-12-13T01:05Z: J5620 commit 779568d63eae15f02b8ffce2f54e54fd577f9c24 (jobs/reviews/J5620/REVIEW.md on codex/J5620-chief-review in /Volumes/MiniWork/scratch/J5620-chief-review) is local-only (absent from origin and origin/main; no PR). Root cause: no Publish J5620 job exists because relay_handoffs.already_queued() false-matched J5625 (done) on SHA 779568d63e + 'publication'; claudecode is also down until 2026-12-13T03:00Z. J5620 kept blocked with wait --type input --recheck J5692 --check-at 2026-12-13T03:30:00Z and updated remaining action. J5611/J5625 done state and holds preserved; no push/merge/spend/live change. Reported on studio thread #1775.",
       "history": [
         {
           "at": "2026-12-13T01:02Z",
@@ -528182,6 +528182,11 @@
           "at": "2026-12-13T01:07Z",
           "by": "gemini",
           "what": "step 3 of 3 done: Posted verification report to studio thread #1775; closing J5692"
+        },
+        {
+          "at": "2026-12-13T01:07Z",
+          "by": "gemini",
+          "what": "done: CONDITION NOT MET at 2026-12-13T01:05Z: J5620 commit 779568d63eae15f02b8ffce2f54e54fd577f9c24 (jobs/reviews/J5620/REVIEW.md on codex/J5620-chief-review in /Volumes/MiniWork/scratch/J5620-chief-review) is local-only (absent from origin and origin/main; no PR). Root cause: no Publish J5620 job exists because relay_handoffs.already_queued() false-matched J5625 (done) on SHA 779568d63e + 'publication'; claudecode is also down until 2026-12-13T03:00Z. J5620 kept blocked with wait --type input --recheck J5692 --check-at 2026-12-13T03:30:00Z and updated remaining action. J5611/J5625 done state and holds preserved; no push/merge/spend/live change. Reported on studio thread #1775."
         }
       ],
       "remaining_action": "Done",
