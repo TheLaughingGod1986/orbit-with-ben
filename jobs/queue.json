@@ -493464,13 +493464,13 @@
       "stage": "script",
       "after": "J5284",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-10T10:03Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-09T23:10Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j5288-chief-review codex/j5288-chief-review",
+      "result": "",
       "history": [
         {
           "at": "2026-12-09T23:10Z",
@@ -493586,6 +493586,11 @@
           "at": "2026-12-13T10:17Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-13T16:30:00Z"
+        },
+        {
+          "at": "2026-12-13T11:12Z",
+          "by": "codex",
+          "what": "reopened: J5765 Chief ruling recorded at studio thread 7671127891. Publication condition MET: OWB PR 1970 merged to main as 3ca0a7d8d99ee830e7aeb080e2c94177c1d2c03c, exact head a8aa87cbce5d9916946d547e09b9519d6fb9764e; independent claudecode privacy review and role-identity merge verified. J5322 and J5323 are done. Reopen only for one consolidated Seabees v03 based on PR 401, incorporating jobs/reviews/J5288/REVIEW.md, J5322 seven claims FLAGs and J5323 reader repairs. Preserve narration/source parity and timed archive-ID coverage. Then independent changed-line claims clearance and script-lock review; no VO, spend or live action. Original FIX remains in force; no other holds changed."
         }
       ],
       "remaining_action": "Await independent publication of the Seabees ruling through J5765, then consolidate the script repairs",
@@ -493600,30 +493605,9 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-10T10:07Z",
-        "by": "claudecode",
-        "plan": [
-          "Read v01 + claims check + stranger read",
-          "Write SCRIPT.md + NARRATION_v02 v02",
-          "SOURCES v02 + provenance + packaging + status",
-          "Checks + PR parked for Chief"
-        ],
-        "note": "v02 in ww2 PR #400: 11 FLAGs fixed, #49 removed, unsourced numbers softened/cut, search question first, WW2:003 end line"
-      },
       "taskKeys": [
         "WW2:023"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "NOT MET (J5763, 13 Dec 2026): jobs/reviews/J5288/REVIEW.md remains local only at /Volumes/MiniWork/scratch/j5288-chief-review, branch codex/j5288-chief-review, head b84a6e136e. Absent from origin/main, no matching OWB remote branch or PR. J5765 now owns independent privacy review and publication under the studio role identity. Met when the ruling is on origin/main or an open OWB PR has recorded independent privacy review. J5322 and J5323 done; retain all script-lock, VO and credit gates.",
-        "check_at": "2026-12-13T16:30:00Z",
-        "last_recheck": "J5763",
-        "checked_at": "2026-12-13T10:17:24+00:00",
-        "checked_by": "codex"
-      }
+      ]
     },
     {
       "id": "J5289",
