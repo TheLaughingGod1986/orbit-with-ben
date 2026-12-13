@@ -541407,15 +541407,20 @@
           "at": "2026-12-13T22:46Z",
           "by": "claudecode",
           "what": "step 2 of 4 done: Matcher exclusion removed (b5f99f57). New scripts/holding-http-check.mjs fails 136 checks on the old 006dc15d build (POST favicon 405, near-miss 404s, static POST 404/500)"
+        },
+        {
+          "at": "2026-12-13T22:48Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: Pushed 319f9469 (no force). Exact head: holding HTTP 282/0, sentinel 0, configured HTTP 29/0, Vitest 336/336, check_all ALL PASS, typecheck/lint/build rc 0"
         }
       ],
-      "remaining_action": "Full validation run on b5f99f57 (tmux J5829-run)",
+      "remaining_action": "Wait for PR #1068 checks on 319f9469, then report to Chief",
       "kind": "assembly",
       "plain": "Fix request filtering on the unused History of Science app",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-13T22:46Z",
+        "at": "2026-12-13T22:48Z",
         "by": "claudecode",
         "plan": [
           "Fix proxy matcher/guard",
@@ -541423,7 +541428,7 @@
           "Full validation run",
           "Push + report to Chief"
         ],
-        "note": "Matcher exclusion removed (b5f99f57). New scripts/holding-http-check.mjs fails 136 checks on the old 006dc15d build (POS"
+        "note": "Pushed 319f9469 (no force). Exact head: holding HTTP 282/0, sentinel 0, configured HTTP 29/0, Vitest 336/336, check_all "
       }
     },
     {
