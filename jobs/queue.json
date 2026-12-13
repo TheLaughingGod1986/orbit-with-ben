@@ -531864,10 +531864,10 @@
       "stage": "picture",
       "after": "J5724",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-13T07:39Z",
+      "eta": "2026-12-13T09:39Z",
       "created_by": "codex",
       "created_at": "2026-12-13T06:26Z",
       "result": "",
@@ -531881,6 +531881,11 @@
           "at": "2026-12-13T07:34Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-13T07:39Z",
+          "by": "gemini",
+          "what": "claimed; delegated_from: codex"
         }
       ],
       "remaining_action": "Review exact candidate files and reconcile the guarded production record",
@@ -531890,7 +531895,15 @@
         "moving_video_input"
       ],
       "plain": "Check the four animated surgery scenes before they enter the film",
-      "escalated_at": "2026-12-13T07:34Z"
+      "escalated_at": "2026-12-13T07:34Z",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-13T07:39Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J5726",
