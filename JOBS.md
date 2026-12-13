@@ -114,6 +114,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5687 | mini | open | – | – | for claudecode · assembly · Publish J5667 via Claude Code after privacy review (21554d1aab) |  |
 | J5689 | mini | open | – | – | studio · History of Science compilation uAomPaOBrM8: point the end screen at a film outside the compilation (Franklin) instead of Chapter 6 |  |
 | J5690 | any | claimed | macbook-2 | 2026-12-13T02:57Z | assembly · Stop personal email addresses at write time: first-day check notes, thread posts and job text refuse them |  |
+| J5691 | any | open | – | – | chief · Chief: merge HOS PR #1040 (J2708 Preview DB) and reopen J2704 | J2708 |
 
 Recently finished:
 
