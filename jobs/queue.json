@@ -536025,9 +536025,14 @@
           "at": "2026-12-13T11:33Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T11:34Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J5773; recording session capabilities and reading rules, thread, and dependency jobs."
         }
       ],
-      "remaining_action": "Verify readiness: Decide disposition of local reconciliation note in 83f0d2ff5a (9YeKm3e2xto.json already cleaned by 046eb825c0), verify HOS J5650 completion, and wait for J3012/J3",
+      "remaining_action": "Verify all three waiting conditions for J2537 against current repo, queue, and thread state",
       "kind": "review",
       "recheck_of": "J2537",
       "due": "2026-11-18T18:00:00+00:00",
@@ -536042,11 +536047,16 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-13T11:33Z",
+        "of": 4,
+        "at": "2026-12-13T11:34Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read thread, rules and job history",
+          "Check commit 83f0d2ff5a, approval and ratchets",
+          "Check HOS J5650/support and Orbit J3012/J3962",
+          "Update J2537, finish J5773 and report"
+        ],
+        "note": "Claimed J5773; recording session capabilities and reading rules, thread, and dependency jobs."
       }
     },
     {
