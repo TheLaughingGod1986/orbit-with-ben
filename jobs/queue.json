@@ -534563,13 +534563,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-13T09:49Z",
-      "eta": "2026-12-13T11:49Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-13T09:46Z",
-      "result": "",
+      "result": "parked for Chief: PR #1965 (dab1c160bd) ready for review; Mini guard installed and tested. MacBook SSH port 22 refuses connections, so both slots still need installer deployment and slot-specific verification through the MacBook worker lane. Native Claude/Gemini/Cursor policy runtime verification remains outstanding; no full-rollout claim.",
       "history": [
         {
           "at": "2026-12-13T09:46Z",
@@ -534600,6 +534600,11 @@
           "at": "2026-12-13T09:58Z",
           "by": "codex",
           "what": "step 2 of 4 done: PR #1965 published at dab1c160bd; Mini guard installed and reads/refusals verified. 7 guard, 86 MacBook, 130 relay tests pass. MacBook deployment remains incomplete: SSH port 22 refuses connections; no protection claimed for either slot."
+        },
+        {
+          "at": "2026-12-13T09:58Z",
+          "by": "codex",
+          "what": "blocked: parked for Chief: PR #1965 (dab1c160bd) ready for review; Mini guard installed and tested. MacBook SSH port 22 refuses connections, so both slots still need installer deployment and slot-specific verification through the MacBook worker lane. Native Claude/Gemini/Cursor policy runtime verification remains outstanding; no full-rollout claim."
         }
       ],
       "remaining_action": "Awaiting Chief review and MacBook installation through its worker lane",
