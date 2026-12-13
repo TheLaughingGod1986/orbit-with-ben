@@ -527647,13 +527647,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-13T00:21Z",
-      "eta": "2026-12-13T02:21Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-13T00:19Z",
-      "result": "",
+      "result": "Condition NOT MET: review 21554d1aab is local only; no remote branch/PR and GitHub main review path 404. J5687 open for publication. J5667 wait updated with --recheck J5686; original 2026-12-13T01:19:33Z check preserved. HOS PR1038 still open; FIX ruling, J5684 corrections, J5668 dependency and assembly holds unchanged.",
       "history": [
         {
           "at": "2026-12-13T00:19Z",
@@ -527689,6 +527689,11 @@
           "at": "2026-12-13T00:23Z",
           "by": "codex",
           "what": "step 3 of 3 done: Updated parent hold with --recheck J5686 and preserved 01:19:33Z retry. Publication and corrected-reference gates remain intact."
+        },
+        {
+          "at": "2026-12-13T00:23Z",
+          "by": "codex",
+          "what": "done: Condition NOT MET: review 21554d1aab is local only; no remote branch/PR and GitHub main review path 404. J5687 open for publication. J5667 wait updated with --recheck J5686; original 2026-12-13T01:19:33Z check preserved. HOS PR1038 still open; FIX ruling, J5684 corrections, J5668 dependency and assembly holds unchanged."
         }
       ],
       "remaining_action": "Verification complete; publication remains with the existing publication job",
