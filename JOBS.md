@@ -13,7 +13,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J2040 | mini | blocked | codex | – | for codex · assembly · `gpt-6.1-sol` · Codex allow-list for unattended Mini runs (Ben's yes to F, 4 Nov): our 2 repos, R2 owb-media, Buffer, YouTube API |  |
 | J2537 | cloud | blocked | codex | – | for codex · chief · HOS, then Orbit: take the email addresses out of the files and then out of the history (Ben's OK 10 Nov), in stages with planned windows | Ben 10 Nov: Ok on both |
 | J2704 | mini | blocked | codex | – | assembly · HOS tooling: validate Next upgrade in preview and diagnose home page error | 6813294950 |
-| J2708 | mini | blocked | cursor | – | assembly · HOS app: establish isolated hosted PostgreSQL for Preview validation | J2704 |
+| J2708 | mini | open | cursor | – | assembly · HOS app: establish isolated hosted PostgreSQL for Preview validation | J2704 |
 | J2744 | mini | blocked | macbook | – | for gemini · review · `gemini-argon` · Readout: 4-6 s drop, stayed-to-watch and APV on the three J2683 Shorts (Supermoon v04, 032 strike-match, 033 Short 2) | 6829905842 |
 | J2895 | mini | blocked | gemini | – | for gemini · listing · `gemini-argon` · Upload the Uranus Short about landing on an ice giant (v02) Private, PLANNED Fri 22 Jan 2027 11:30 London |  |
 | J2896 | mini | blocked | gemini | – | for gemini · listing · `gemini-argon` · Upload the Uranus Short about the 21-year winters (v02, Test A opening) Private, CONDITIONAL PLANNED Sat 16 Jan 2027 11:30 London |  |
@@ -91,14 +91,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5477 | any | open (after J5476) | – | – | 021 topic · chief · WW2 021: exact package and script lock decision (after text gate + lane refresh) | J5472 ruling; J5475; J5476 |
 | J5526 | mini | blocked | – | – | 064 upload · studio · OWB 064 Every Planet: post and pin its comment once it is Public (Wed 16 Dec 18:00Z) |  |
 | J5610 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J5614 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (48h): "Experiments That Changed the World (Blood, Germs and Atoms)" (uAomPaOBrM8) |  |
 | J5615 | mini | blocked | gemini | – | 010 upload · studio · FOH 010 Hobart's Funnies (vmGsNriZV4g): post and pin comment once Public (Tue 22 Dec 17:00Z) |  |
 | J5618 | mini | blocked | gemini | – | review · J4029: Newton settled first-seven-day readout | J4029 |
 | J5620 | mini | blocked | codex | – | review · J5611 corrections: weekly audit evidence and bounded opener-test design | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1913 |
 | J5624 | mini | blocked | codex | – | review · Weekly HOS audit: our YouTube numbers + competitors -> next-video improvements |  |
-| J5630 | mini | blocked | claudecode | – | thumb · Weekly OWB thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest |  |
 | J5636 | mini | blocked | – | – | review · HOS Rule 41: re-read Newton's search window once its 7 days have settled (from 14 Dec) |  |
-| J5638 | mini | blocked | gemini | – | review · Verify condition for J2708 |  |
 | J5643 | mini | blocked | codex | – | 009 thumbs · studio · HOS 009: T052 read-only result check |  |
 | J5644 | mini | open | – | – | for codex · review · Packaging panel (codex): OWB weekly thumbnail audit 12 Dec 2026: three new Test & Compare B thumbnails (Jupiter -jmMROGoZCM, Andromeda ojk-dfOpAmw, black hole 3xrxdmaOwJI) versus their live A |  |
 | J5646 | mini | blocked | claudecode | – | review · Packaging panel (cursor): OWB weekly thumbnail audit 12 Dec 2026: three new Test & Compare B thumbnails (Jupiter -jmMROGoZCM, Andromeda ojk-dfOpAmw, black hole 3xrxdmaOwJI) versus their live A |  |
@@ -116,6 +113,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5683 | mini | open | – | – | for claudecode · assembly · Publish J5675 via Claude Code after privacy review (abe061715f) |  |
 | J5684 | gemini | open (after J5667) | – | – | 011 picture · facts · HOS 011: Correct scene reference evidence after J5667 review | J5667 |
 | J5687 | mini | open | – | – | for claudecode · assembly · Publish J5667 via Claude Code after privacy review (21554d1aab) |  |
+| J5689 | mini | open | – | – | studio · History of Science compilation uAomPaOBrM8: point the end screen at a film outside the compilation (Franklin) instead of Chapter 6 |  |
+| J5690 | any | open | – | – | assembly · Stop personal email addresses at write time: first-day check notes, thread posts and job text refuse them |  |
 
 Recently finished:
 
