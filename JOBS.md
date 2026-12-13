@@ -113,10 +113,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5684 | gemini | open (after J5667) | – | – | 011 picture · facts · HOS 011: Correct scene reference evidence after J5667 review | J5667 |
 | J5687 | mini | open | – | – | for claudecode · assembly · Publish J5667 via Claude Code after privacy review (21554d1aab) |  |
 | J5691 | any | open | – | – | chief · Chief: merge HOS PR #1040 (J2708 Preview DB) and reopen J2704 | J2708 |
-| J5693 | mini | claimed | gemini | 2026-12-13T03:27Z | review · Verify condition for J5667 |  |
 
 Recently finished:
 
+- J5693 done: Verify condition for J5667 (Condition NOT MET: review 21554d1aab remains local only in /Volumes/MiniWork/scratch/j5667-chief-review; no remote branch/PR and GitHub main REVIEW.md returns 404. J5687 remains open (claudecode down until 2026-12-13T03:00:00Z). J5667 wait updated with --recheck J5693 and --check-at 2026-12-13T03:30:00Z. HOS PR1038 still OPEN at 58fc2f92; FIX ruling, J5684 corrections, J5668 dependency and assembly holds unchanged.)
 - J5692 done: Verify condition for J5620 (CONDITION NOT MET at 2026-12-13T01:05Z: J5620 commit 779568d63eae15f02b8ffce2f54e54fd577f9c24 (jobs/reviews/J5620/REVIEW.md on codex/J5620-chief-review in /Volumes/MiniWork/scratch/J5620-chief-review) is local-only (absent from origin and origin/main; no PR). Root cause: no Publish J5620 job exists because relay_handoffs.already_queued() false-matched J5625 (done) on SHA 779568d63e + 'publication'; claudecode is also down until 2026-12-13T03:00Z. J5620 kept blocked with wait --type input --recheck J5692 --check-at 2026-12-13T03:30:00Z and updated remaining action. J5611/J5625 done state and holds preserved; no push/merge/spend/live change. Reported on studio thread #1775.)
 - J5690 done: Stop personal email addresses at write time: first-day check notes, thread posts and job text refuse them (Verified existing PR #1935 and added independent verification commit d160fda982. All 202 required/refusal tests pass. Chief review and merge outstanding; no merge or live changes.)
 - J5689 done: History of Science compilation uAomPaOBrM8: point the end screen at a film outside the compilation (Franklin) instead of Chapter 6 (done)
@@ -126,4 +126,3 @@ Recently finished:
 - J5682 done: Verify condition for J5675 (NOT MET: codex/j5675-hos011-opening-lock (abe061715f) is local-only in /Volumes/MiniWork/scratch/j5675-hos011 (not on HOS origin, no PR); J5683 open/unclaimed while claudecode is down until 2026-12-13T03:00Z. J5675 kept blocked with wait --recheck J5682 --check-at 2026-12-13T03:15:00Z (J5681 v05 DRAFT delivered at HOS PR #1039). Report posted.)
 - J5681 done: HOS 011: Repair opening script gate and misapplied timing source (done)
 - J5680 done: Publish J5663 via Claude Code after privacy review (36642deb10) (Chief review accepted: HOS PR1035 head 36642deb merged on main as fa34ea94d2fdc81b69d3d43bb06cfea6fcd1062d with role identity. Whole diff privacy-clean; seven input hashes matched; CI green. Accept bounded Part01 commission and close J5663 to release J5672. J4643/J4644 stay held; no film PASS or spend.)
-- J5679 done: Verify condition for J5663 (done)
