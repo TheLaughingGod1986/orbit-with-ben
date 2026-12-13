@@ -539209,13 +539209,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-13T23:09Z",
-      "eta": "2026-12-14T01:09Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-13T16:27Z",
-      "result": "",
+      "result": "Waiting for: J5832 must provide Codex CLI 0.177.4 and gpt-6.3-astra catalogue receipts for both MacBook slots. Mini evaluation is complete in PR1986 (33b2297727), strict audio proof failed and video transport is absent; no media capability or default change. After J5832 completes, review the PR and finish the original cross-machine proposal.",
       "history": [
         {
           "at": "2026-12-13T16:27Z",
@@ -539306,9 +539306,19 @@
           "at": "2026-12-13T23:18Z",
           "by": "codex",
           "what": "step 3 of 4 done: Mini evidence published as PR1986, head33b2297727. Correction to prior progress shorthand: benchmark is 440 additions/70 deletions including both new files. No defaults/capabilities switched. Remaining: J5832 both MacBook slots, then final Chief review."
+        },
+        {
+          "at": "2026-12-13T23:18Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: J5832 must provide Codex CLI 0.177.4 and gpt-6.3-astra catalogue receipts for both MacBook slots. Mini evaluation is complete in PR1986 (33b2297727), strict audio proof failed and video transport is absent; no media capability or default change. After J5832 completes, review the PR and finish the original cross-machine proposal."
+        },
+        {
+          "at": "2026-12-13T23:18Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-14T08:00:00Z"
         }
       ],
-      "remaining_action": "Waiting for the MacBook checks before finalising the model proposal",
+      "remaining_action": "Waiting for both MacBook model checks, then reviewing the model proposal",
       "due": "2026-12-14T18:00:00Z",
       "for": "codex",
       "kind": "assembly",
@@ -539325,6 +539335,11 @@
           "Record evidence and routing proposal"
         ],
         "note": "Mini evidence published as PR1986, head33b2297727. Correction to prior progress shorthand: benchmark is 440 additions/70"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "J5832 must provide Codex CLI 0.177.4 and gpt-6.3-astra catalogue receipts for both MacBook slots. Mini evaluation is complete in PR1986 (33b2297727), strict audio proof failed and video transport is absent; no media capability or default change. After J5832 completes, review the PR and finish the original cross-machine proposal.",
+        "check_at": "2026-12-14T08:00:00Z"
       }
     },
     {
