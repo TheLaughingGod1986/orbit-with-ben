@@ -536941,7 +536941,7 @@
     {
       "id": "J5783",
       "title": "WW2 023 Seabees: independent v04 changed-line clearance",
-      "needs": "gemini",
+      "needs": "mini",
       "repo": "ww2",
       "body": "J5776 Chief FIX follow-up. Independently check WW2 PR #492 exact head 0cf77404c8ef83fd7861919c3592f38836913035, film 023_Seabees-111-Pacific-Airstrips-441-Piers. Gemini via agy; writer claudecode excluded. Read /Volumes/MiniWork/scratch/J5776-chief-review/jobs/reviews/J5776/REVIEW.md. Check changed paragraphs P01 P03 P04 P14 P18 P20 P23 P25 P26 P29 P31 using opened source pages and exact quotes/URLs, including helmets, sixty trades, Southern France, Number One Field implied attribution, bounded B-29/matting claim. Carry forward J5775 unchanged verified claims explicitly. Verify source-to-picture IDs and labels and proposed fixes for P10, P20, P28 cue mismatches; use primary/catalog evidence. Do not rewrite narration. Deliver CLAIMS_CHECK_v04.md in a clean WW2 PR with exact head/narration hash and explicit verdict. No VO/spend/merge/lock. Original J5776/J5288 stay held; dependent consolidation takes the findings, no need to merge the failed draft first.\n",
       "ref": "",
@@ -536949,10 +536949,10 @@
       "stage": "sources",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "gemini",
-      "since": "2026-12-13T12:35Z",
-      "eta": "2026-12-13T14:35Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T12:33Z",
       "result": "",
@@ -536971,10 +536971,14 @@
           "at": "2026-12-13T12:35Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-13T12:36Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Gemini run failed (exit 3); next in its chain: claudecode"
         }
       ],
       "remaining_action": "Inspect PR #492 head 0cf77404 and J5775 baseline files",
-      "for": "gemini",
       "kind": "facts",
       "plain": "Checking the revised Seabees facts and archive picture identities",
       "progress": {
@@ -536992,7 +536996,15 @@
       },
       "taskKeys": [
         "WW2:023"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "gemini",
+        "for": "gemini",
+        "model": "",
+        "status": "claimed",
+        "by": "gemini"
+      },
+      "open_claim": true
     },
     {
       "id": "J5784",
