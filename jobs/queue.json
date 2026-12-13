@@ -1,5 +1,5 @@
 {
-  "next_id": 5723,
+  "next_id": 5724,
   "jobs": [
     {
       "id": "J0001",
@@ -526989,6 +526989,11 @@
           "at": "2026-12-13T05:43Z",
           "by": "codex",
           "what": "remaining action: J5713: four starts accepted; await J5717/J5718/J5719 and independent J5720/J5721/J5722. All38 scene corrections still incomplete."
+        },
+        {
+          "at": "2026-12-13T05:44Z",
+          "by": "relay",
+          "what": "condition verification queued: J5723"
         }
       ],
       "remaining_action": "J5713: four starts accepted; await J5717/J5718/J5719 and independent J5720/J5721/J5722. All38 scene corrections still incomplete.",
@@ -527016,7 +527021,8 @@
       "hold": {
         "type": "dependency",
         "condition": "J5707 ruling published as OWB PR1945: twelve zero-credit start stills only via J5711 after J5707 completion; twenty reference-binding repairs J5712; independent follow-up decides exact starts/video. No video credit authorised. J5668 remains incomplete pending all 38 row deliverables/proposals, including six opening rows under J5663/J5678; J5669 and J4643/J4644 retained.",
-        "check_at": "2026-12-13T16:00:00Z"
+        "check_at": "2026-12-13T06:44:47+00:00",
+        "recheck_task": "J5723"
       }
     },
     {
@@ -531330,6 +531336,37 @@
       "for": "codex",
       "kind": "chief",
       "plain": "Decide whether four accepted scenes can be animated within the credit limit"
+    },
+    {
+      "id": "J5723",
+      "title": "Verify condition for J5668",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5668: J5707 ruling published as OWB PR1945: twelve zero-credit start stills only via J5711 after J5707 completion; twenty reference-binding repairs J5712; independent follow-up decides exact starts/video. No video credit authorised. J5668 remains incomplete pending all 38 row deliverables/proposals, including six opening rows under J5663/J5678; J5669 and J4643/J4644 retained.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5668 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-13T05:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T05:44Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: J5713: four starts accepted; await J5717/J5718/J5719 and independent J5720/J5721/J5722. All38 scene corrections still incomplete.",
+      "kind": "review",
+      "recheck_of": "J5668",
+      "due": "2026-12-13T06:44:47+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
