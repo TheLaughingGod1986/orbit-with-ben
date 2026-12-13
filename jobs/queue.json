@@ -525511,9 +525511,14 @@
           "at": "2026-12-13T03:42Z",
           "by": "relay",
           "what": "condition verification queued: J5701"
+        },
+        {
+          "at": "2026-12-13T04:14Z",
+          "by": "macbook",
+          "what": "condition recorded; next verification 2026-12-13T10:15:00Z"
         }
       ],
-      "remaining_action": "Remove only old temporary fetch packs",
+      "remaining_action": "Chief review PR #1929 and authorize/reroute removal of 510 old tmp_pack_* files in Slot 1 Orbit clone",
       "kind": "assembly",
       "plain": "Frees about 100 GB on the MacBook by deleting half-finished downloads left behind by a stuck update",
       "progress": {
@@ -525529,9 +525534,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Automatic approval review rejected deleting 510 tmp_pack files (104528776876 bytes) as irreversible and insufficiently proven disposable. Removed 0. Before free 138035200000 bytes. Slot 2 has none. Connectivity fsck and required fetch exit 0. Inspection report on macbook/J5651; cleanup awaits authorization.",
-        "check_at": "2026-12-13T04:42:08+00:00",
-        "recheck_task": "J5701"
+        "condition": "Chief ruling/authorization still pending on PR #1929 (open, 0 reviews/comments) and thread #1775 after Codex automatic approval review rejected deleting 510 Slot 1 tmp_pack_* files (104528776876 bytes); runner/reroute off Codex --approve-for-me also unresolved",
+        "check_at": "2026-12-13T10:15:00Z",
+        "last_recheck": "J5701",
+        "checked_at": "2026-12-13T04:14:07+00:00",
+        "checked_by": "macbook"
       }
     },
     {
