@@ -533299,13 +533299,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-13T08:33Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T08:33Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j5729-chief-review codex/j5729-chief-review",
+      "result": "",
       "history": [
         {
           "at": "2026-12-13T08:33Z",
@@ -533341,32 +533341,20 @@
           "at": "2026-12-13T08:38Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/j5729-chief-review codex/j5729-chief-review"
+        },
+        {
+          "at": "2026-12-13T08:56Z",
+          "by": "codex",
+          "what": "reopened: J5745 Chief ruling recorded: exact review PR1061 merged and verified at 077571d603. Publication-only blocker resolved; reopen solely for review completion, no producer-stage approval."
         }
       ],
       "remaining_action": "Publish the completed independent review through Claude Code",
       "for": "codex",
       "kind": "chief",
       "plain": "Check three surgery pictures and decide which need fixing",
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2026-12-13T08:38Z",
-        "by": "codex",
-        "plan": [
-          "Verify records and hashes",
-          "Review three stills",
-          "Record ruling and next work"
-        ],
-        "note": "Ruling posted HOS desk 7669088216; J5743/44 queued; J5729 dependency hold recorded; local 95a013f0, required checks PASS"
-      },
       "taskKeys": [
         "HOS:011"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j5729-chief-review codex/j5729-chief-review",
-        "check_at": "2026-12-13T14:38:41+00:00"
-      }
+      ]
     },
     {
       "id": "J5743",
