@@ -532707,9 +532707,14 @@
           "at": "2026-12-13T11:02Z",
           "by": "relay",
           "what": "condition verification queued: J5770"
+        },
+        {
+          "at": "2026-12-13T11:49Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-13T18:00:00Z"
         }
       ],
-      "remaining_action": "Await corrected Squire guide, accounting evidence and white-cravat Simpson start",
+      "remaining_action": "Await J5748 independent acceptance of repaired pre-Create driver (PR #1060 e5afdfee), independent review of Squire v03 guides plus bounded Squire correction + acceptance, and J5744 Simpson white-cravat v03 + independent acceptance",
       "for": "claudecode",
       "kind": "image",
       "plain": "Recover the missing surgery picture and fix two character pictures",
@@ -532731,10 +532736,12 @@
         "HOS:011"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "J5742 ruling: P2:08a 506c71b9 accepted start only; P4:09b 031b7501 and P5:04b 7a2d6cd8 FIX. J5743 must deliver source-checked Squire guides and pre-Create accounting persistence/recovery; J5744 delivers white-cravat Simpson v03 after independent driver acceptance. Both corrections require independent acceptance. HOS jobs/reviews/J5742/CHIEF_REVIEW.md; no video or downstream release.",
-        "check_at": "2026-12-13T12:02:45+00:00",
-        "recheck_task": "J5770"
+        "type": "input",
+        "condition": "NOT MET (verified 2026-12-13T11:50Z by gemini in J5770). J5742 ruling is published on HOS main (PR #1061 merged 08:54Z as 077571d603; P2:08a 506c71b9 KEEP start only). Remaining J5742 gates are still unmet: (1) Pre-Create receipt durability (J5743 -> J5748 FIX PR #1062 OPEN at 957fb597 -> J5754 repair pushed to draft HOS PR #1060 head e5afdfee / still_driver.py df213a8e): HOS PR #1060 is still OPEN (draft, 0 reviews) and J5748 remains blocked (next check 15:30Z) with no independent non-producer Chief acceptance of the repaired driver/helper hashes yet; (2) P4:09b Squire: J5743 guides v03 are on NAS (J5743_squire_guide_v03) and draft PR #1060, but have no independent non-producer review/acceptance and no bounded Squire still Create or acceptance (only rejected v02 031b7501 on NAS); (3) P5:04b Simpson: J5744 remains blocked on J5748 (next check 13:00Z), no v03 still on NAS (only rejected v02 7a2d6cd8), no Flow Create, no independent acceptance. HOS PR #1056 remains OPEN draft (4abfcae6); HOS desk #694 checked through #7671553267, OWB thread #1775 through #7671574247. All J5717/J5668/J5669/J5678/J4643/J4644 and Ben watch holds preserved; no generation or spend.",
+        "check_at": "2026-12-13T18:00:00Z",
+        "last_recheck": "J5770",
+        "checked_at": "2026-12-13T11:49:50+00:00",
+        "checked_by": "gemini"
       },
       "escalated_at": "2026-12-13T08:53Z"
     },
