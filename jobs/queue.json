@@ -527922,9 +527922,14 @@
           "at": "2026-12-13T02:58Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T02:58Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Correct portrait descriptions, verify source support and settle the remaining scene references",
+      "remaining_action": "Prepare the missing source images and transcript for Gemini",
       "kind": "facts",
       "plain": "Correct the historical people and medical equipment references for the surgery film",
       "progress": {
@@ -527932,9 +527937,15 @@
         "of": 3,
         "at": "2026-12-13T02:58Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Prepare corrected evidence packet",
+          "Run Gemini source corrections",
+          "Verify coverage and submit for independent review"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5685",
