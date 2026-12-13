@@ -526391,9 +526391,14 @@
           "at": "2026-12-13T16:47Z",
           "by": "relay",
           "what": "condition verification queued: J5802"
+        },
+        {
+          "at": "2026-12-13T16:58Z",
+          "by": "macbook",
+          "what": "condition recorded; next verification 2026-12-13T23:05:00Z"
         }
       ],
-      "remaining_action": "Measure temporary Git files and check for active Git processes",
+      "remaining_action": "Chief to review PR #1929/#1941, authorize Slot 1 tmp_pack cleanup scope, and route J5651 off Codex --approve-for-me before re-running cleanup",
       "kind": "assembly",
       "plain": "Frees about 100 GB on the MacBook by deleting half-finished downloads left behind by a stuck update",
       "progress": {
@@ -526409,9 +526414,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Automatic approval review rejected git prune --expire=2.hours.ago: it can irreversibly remove old unreachable objects beyond tmp_pack files. No deletion attempted; approval for that broader scope is required. Slot 1: 510 tmp_pack files, 104528776876 bytes, all older than 2h; size-garbage 102078883 KiB. Slot 2: zero. Free disk before 136806400000 bytes; unchanged cleanup state. Evidence PR follows.",
-        "check_at": "2026-12-13T17:47:52+00:00",
-        "recheck_task": "J5802"
+        "condition": "Chief review of PR #1929 and authorization for Slot 1 tmp_pack cleanup (explicit approval of git prune --expire=2.hours.ago scope or narrower cleanup command) plus routing J5651 off Codex --approve-for-me (which rejected both rm and git prune)",
+        "check_at": "2026-12-13T23:05:00Z",
+        "last_recheck": "J5802",
+        "checked_at": "2026-12-13T16:58:25+00:00",
+        "checked_by": "macbook"
       }
     },
     {
