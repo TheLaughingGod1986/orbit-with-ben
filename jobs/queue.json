@@ -527603,13 +527603,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-13T00:23Z",
-      "eta": "2026-12-13T02:23Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-13T00:18Z",
-      "result": "",
+      "result": "parked for Chief: J5577 condition MET (freshly verified 2026-12-13T00:25Z by gemini worker). WW2 PR #474 merged 2026-12-12T14:44:45Z at c81bed4766e2bf30199060418bddbcc717ab5e09 (on ww2 origin/main); PR #472 merged 2026-12-12T11:30:12Z at 182a0035b786f8f8cb3148dd08624e95db37f568 (on origin/main); jobs/reviews/J5577/REVIEW.md records KEEP + Codex elected-Chief final edit PASS for internal watch delivery only; NAS v01d master freshly verified 166,811,043 B SHA-256 53c46ce5a911f3ebbee956d92f65e46a9c35df85ac5c393f4e25cf4aed67b38f and sidecar SRT 30,712 B SHA-256 d08fdec14c1d1e91ecd1207c0e99ee49b863e48379b9112cfba80b3e5f2e519a. Worker cannot release a verified hold (do_reopen requires elected Chief). Elected Chief action: close J5577, reopen J5443 for checksum-verified internal watch delivery by 23 Dec (Ben approves before upload; no spend/upload/schedule/live change), and close J5685.",
       "history": [
         {
           "at": "2026-12-13T00:18Z",
@@ -527640,6 +527640,11 @@
           "at": "2026-12-13T00:26Z",
           "by": "gemini",
           "what": "step 3 of 4 done: All gates, PR merges (#472, #474), REVIEW.md ruling, and NAS v01d MP4/SRT SHA-256 checksums freshly verified; parking J5685 for elected Chief hold release"
+        },
+        {
+          "at": "2026-12-13T00:26Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: J5577 condition MET (freshly verified 2026-12-13T00:25Z by gemini worker). WW2 PR #474 merged 2026-12-12T14:44:45Z at c81bed4766e2bf30199060418bddbcc717ab5e09 (on ww2 origin/main); PR #472 merged 2026-12-12T11:30:12Z at 182a0035b786f8f8cb3148dd08624e95db37f568 (on origin/main); jobs/reviews/J5577/REVIEW.md records KEEP + Codex elected-Chief final edit PASS for internal watch delivery only; NAS v01d master freshly verified 166,811,043 B SHA-256 53c46ce5a911f3ebbee956d92f65e46a9c35df85ac5c393f4e25cf4aed67b38f and sidecar SRT 30,712 B SHA-256 d08fdec14c1d1e91ecd1207c0e99ee49b863e48379b9112cfba80b3e5f2e519a. Worker cannot release a verified hold (do_reopen requires elected Chief). Elected Chief action: close J5577, reopen J5443 for checksum-verified internal watch delivery by 23 Dec (Ben approves before upload; no spend/upload/schedule/live change), and close J5685."
         }
       ],
       "remaining_action": "Elected Chief: close J5577 (PR #474 merged c81bed47), reopen J5443 for checksum-verified internal watch delivery by 23 Dec, and close J5685",
