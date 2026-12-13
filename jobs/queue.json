@@ -533514,13 +533514,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-13T08:47Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-13T08:42Z",
-      "result": "parked for Chief: merge PR #1061 (head 95a013f0397c3dfe333f7df496992a29d50b2620, privacy review clean). No ruling, no generation, no spend, no live video change.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-13T08:42Z",
@@ -533546,6 +533546,11 @@
           "at": "2026-12-13T08:47Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge PR #1061 (head 95a013f0397c3dfe333f7df496992a29d50b2620, privacy review clean). No ruling, no generation, no spend, no live video change."
+        },
+        {
+          "at": "2026-12-13T08:55Z",
+          "by": "codex",
+          "what": "reopened: Chief review complete: PR1061 verified merged as 077571d603; reopen solely to record publication completion, preserving producer holds."
         }
       ],
       "remaining_action": "Park the merge for the Chief",
@@ -533553,18 +533558,6 @@
       "kind": "assembly",
       "publish_key": "hos@95a013f039",
       "mini_only": true,
-      "progress": {
-        "step": 2,
-        "of": 3,
-        "at": "2026-12-13T08:47Z",
-        "by": "claudecode",
-        "plan": [
-          "Read the diff for private details",
-          "Publish the branch and open the pull request",
-          "Park the merge for the Chief"
-        ],
-        "note": "Diff clean; pushed exact SHA, PR #1061"
-      },
       "taskKeys": [
         "HOS:011"
       ]
