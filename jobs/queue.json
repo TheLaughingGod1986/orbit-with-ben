@@ -539032,9 +539032,14 @@
           "at": "2026-12-13T18:01Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T18:04Z",
+          "by": "codex",
+          "what": "step 0 of 3 done: Claimed condition verification only; no generation or spend authorised."
         }
       ],
-      "remaining_action": "Verify readiness: Await J5748 independent acceptance of repaired pre-Create driver (PR #1060 e5afdfee), independent review of Squire v03 guides plus bounded Squire correction + acc",
+      "remaining_action": "Checking the three picture approvals for the anaesthesia film",
       "kind": "review",
       "recheck_of": "J5729",
       "due": "2026-12-13T19:00:12+00:00",
@@ -539050,11 +539055,18 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-13T18:01Z",
+        "at": "2026-12-13T18:04Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read held condition",
+          "Verify current evidence",
+          "Record result and report"
+        ],
+        "note": "Claimed condition verification only; no generation or spend authorised."
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5805",
