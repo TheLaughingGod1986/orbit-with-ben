@@ -533802,22 +533802,27 @@
           "at": "2026-12-13T09:07Z",
           "by": "codex",
           "what": "step 1 of 3 done: Read J5742 and J5730 rulings and the exact PR1060 driver/test files at 8c0fd5ea; now replaying failure paths"
+        },
+        {
+          "at": "2026-12-13T09:09Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: 12 producer tests pass; 8/9 independent checks pass. Missing directory fsync permits callback before durable filename; FIX, no code acceptance."
         }
       ],
-      "remaining_action": "Replay persistence and crash failures before recording the code verdict",
+      "remaining_action": "Publish the FIX verdict and preserve generation holds pending repair and independent acceptance",
       "kind": "chief",
       "plain": "Check that generation evidence is saved before making another surgery picture",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-13T09:07Z",
+        "at": "2026-12-13T09:09Z",
         "by": "codex",
         "plan": [
           "Read rulings and exact code diff",
           "Replay receipt and crash failures",
           "Record acceptance or fixes and report"
         ],
-        "note": "Read J5742 and J5730 rulings and the exact PR1060 driver/test files at 8c0fd5ea; now replaying failure paths"
+        "note": "12 producer tests pass; 8/9 independent checks pass. Missing directory fsync permits callback before durable filename; F"
       },
       "taskKeys": [
         "HOS:011"
