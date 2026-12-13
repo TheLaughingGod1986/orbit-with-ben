@@ -507273,9 +507273,14 @@
           "at": "2026-12-13T00:38Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T00:39Z",
+          "by": "macbook-2",
+          "what": "step 1 of 3 done"
         }
       ],
-      "remaining_action": "Deliver the accepted P-38 cut for Ben to watch by 23 December, verifying the copy and adding its watch card",
+      "remaining_action": "Verify accepted P-38 master and internal watch delivery",
       "due": "2026-12-23T18:00:00Z",
       "kind": "assembly",
       "plain": "Builds the finished P-38 film for Ben to watch once its narration fix is in",
@@ -507283,12 +507288,15 @@
         "WW2:019"
       ],
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-13T00:38Z",
+        "at": "2026-12-13T00:39Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check the accepted cut",
+          "Verify watch delivery",
+          "Record the handoff"
+        ]
       }
     },
     {
