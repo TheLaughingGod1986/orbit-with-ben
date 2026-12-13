@@ -488345,13 +488345,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 25,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-12T17:16Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-09T00:25Z",
-      "result": "Waiting for: channels/ww2/05_Analytics/detail.json is through 2026-12-10 (takenAt 2026-12-12T06:40:36.186Z, ANALYTICS_LAG_DAYS=2) with detail.videos.FY9D-R2ORPo.windows containing only 48h (missing 7d 2026-12-05..2026-12-11), so 07_Content-Ops/scripts/field-order-studio-import.ts rejects the strict 5-11 Dec Pacific 7d import until the 2026-12-13 06:40Z daily analytics-snapshot lands through 2026-12-11.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-09T00:25Z",
@@ -488407,36 +488407,19 @@
           "at": "2026-12-13T07:29Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-13T07:31:00Z"
+        },
+        {
+          "at": "2026-12-13T07:32Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-13T07:31:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Wait for 13 Dec 06:40Z snapshot (detail.json through 2026-12-11), then re-read and import strict 5-11 Dec PT 7d reachBySource and searchTerms",
       "due": "2026-12-13T12:00:00Z",
       "kind": "studio",
-      "progress": {
-        "step": 2,
-        "of": 4,
-        "at": "2026-12-12T17:21Z",
-        "by": "gemini",
-        "plan": [
-          "Check API detail.json readiness",
-          "Read FOH Studio 5-11 Dec Reach and search terms",
-          "Import 7d read and verify reports",
-          "Park typed data wait or open PR and report"
-        ],
-        "note": "Read-only CDP 9222 provisional check (UCu94mInMFosxu3W0H6jlI6Q, tab reused, 17:19-17:20Z) on 5-11 Dec 2026 Custom PT: 11"
-      },
       "taskKeys": [
         "WW2:015"
-      ],
-      "hold": {
-        "type": "date",
-        "condition": "MET (J5731, claudecode, 2026-12-13 07:30Z): channels/ww2/05_Analytics/detail.json now takenAt 2026-12-13T06:40:37.520Z (commit 3629f962ca), through 2026-12-11, and detail.videos.FY9D-R2ORPo.windows has 7d 2026-12-05..2026-12-11 (views 6, YT_SEARCH 6) besides 48h. The strict 5-11 Dec Pacific 7d import can now run; read-only, £0, no Ben gate. Releases at the check time to rerun the Studio reachBySource + searchTerms read and import.",
-        "check_at": "2026-12-13T07:31:00Z",
-        "release": "auto",
-        "last_recheck": "J5731",
-        "checked_at": "2026-12-13T07:29:06+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J5226",
