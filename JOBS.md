@@ -109,7 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5721 | mini | open (after J5718) | – | – | 011 picture · for codex · chief · HOS 011: Review eight corrected object and environment starts | J5713 |
 | J5725 | mini | open (after J5724) | – | – | 011 picture · for codex · chief · HOS 011: Independently review four commissioned video candidates | J5722 |
 | J5726 | mini | open | – | – | studio · Field Order History analytics read FY9D-R2ORPo 7d |  |
-| J5727 | any | open | – | – | review · Field Order History rules review FY9D-R2ORPo 7d |  |
+| J5727 | mini | open | – | – | review · Field Order History rules review FY9D-R2ORPo 7d |  |
 | J5728 | mini | open | – | – | studio · Field Order History channel totals read 2026-12-13 |  |
 
 Recently finished:
