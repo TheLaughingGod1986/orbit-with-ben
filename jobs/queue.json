@@ -534635,21 +534635,34 @@
           "at": "2026-12-13T09:50Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T09:50Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Move vP1BbqZ_dnM publishAt to 2026-12-23T18:00Z, move its Buffer posts, read back and record",
+      "remaining_action": "Verify live state of vP1BbqZ_dnM in Studio/API",
       "due": "2026-12-13T17:30:00Z",
       "kind": "studio",
       "plain": "Moves the Betelgeuse film from tonight to Wednesday 23 December, because two big channels just posted Betelgeuse films",
       "urgent": 4,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-13T09:50Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify live state of vP1BbqZ_dnM",
+          "Move publishAt to 2026-12-23T18:00:00Z and verify",
+          "Reschedule Buffer posts and verify",
+          "Commit updated status.json and UPLOADS.json",
+          "Post studio thread log and close J5759"
+        ]
+      },
+      "taskKeys": [
+        "OWB:029"
+      ]
     }
   ],
   "focus": [
