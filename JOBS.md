@@ -113,7 +113,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5744 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 Simpson white-cravat correction | J5742 |
 | J5747 | mini | open (after J5748) | – | – | 011 picture · for claudecode · image · HOS 011 Morton entry and glass mouthpiece correction | J5746 |
 | J5748 | any | blocked | codex | – | 011 picture · chief · HOS 011 independent acceptance of pre-Create receipt persistence | J5746 |
-| J5751 | mini | blocked | claudecode | – | review · Verify condition for J2704 |  |
+| J5751 | mini | open | – | – | review · Verify condition for J2704 |  |
 | J5752 | mini | open (after J5737) | – | – | 011 picture · for claudecode · image · HOS 011: Four guide-assisted replacement stills | J5737 |
 | J5753 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5756 | mini | claimed | claudecode | 2026-12-13T11:31Z | review · Verify condition for J5624 |  |
