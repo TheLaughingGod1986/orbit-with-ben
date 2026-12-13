@@ -541195,10 +541195,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-13T22:35Z",
+      "eta": "2026-12-14T00:35Z",
       "created_by": "relay",
       "created_at": "2026-12-13T22:30Z",
       "result": "",
@@ -541222,6 +541222,11 @@
           "at": "2026-12-13T22:33Z",
           "by": "macbook-2",
           "what": "released: MacBook worker run on claude ended (exit 1) with the job still open; picked up again next run; claude paused on the MacBook until 2026-12-14T00:33:47Z, so the next run uses the next agent in the chain"
+        },
+        {
+          "at": "2026-12-13T22:35Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Verify readiness: Recheck GPT 6.3 availability, then complete machine probes and matched code comparison",
