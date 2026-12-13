@@ -531384,24 +531384,32 @@
           "at": "2026-12-13T06:14Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T06:15Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Mini-only Flow (CDP 9222) and _desk/state/flow/shared read: refresh Ultra/balance/pending/reservations and Veo prices (x1/8s/720p) without Create, then finish manifest",
+      "remaining_action": "Verify the four accepted start hashes and v02 source windows",
       "for": "claudecode",
       "kind": "review",
       "plain": "Check the video settings and credit balance for four accepted scenes",
       "progress": {
-        "step": 1,
-        "of": 3,
-        "at": "2026-12-13T06:05Z",
-        "by": "macbook",
+        "step": 0,
+        "of": 4,
+        "at": "2026-12-13T06:15Z",
+        "by": "claudecode",
         "plan": [
-          "Verify NAS start hashes and v02 routes",
-          "Refresh live Mini Flow shared-lock and prices",
-          "Write execution manifest and fresh evidence PR"
-        ],
-        "note": "Verified 4/4 accepted NAS start PNG hashes (P2:10a, P4:02b, P4:03b, P4:04b; 1376x768) match J5713 and J5707 Lite routes;"
-      }
+          "Verify 4 start hashes + v02 windows",
+          "Live Flow read, no Create",
+          "Caps + execution manifest",
+          "Publish records + report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5720",
