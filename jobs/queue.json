@@ -533367,6 +533367,11 @@
           "at": "2026-12-13T16:00Z",
           "by": "relay",
           "what": "condition verification queued: J5799"
+        },
+        {
+          "at": "2026-12-13T16:03Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-13T22:15:00Z"
         }
       ],
       "remaining_action": "Correct the four geometry guides in J5737, then independently review them",
@@ -533390,10 +533395,12 @@
         "HOS:011"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Chief FIX recorded in jobs/reviews/J5734/CHIEF_REVIEW.md: J5737 must correct monument knee/contact, Snow hose separation and Lister vessel gap/checklist; independent non-producer review required before any still Create. Retain all film holds.",
-        "check_at": "2026-12-13T17:00:11+00:00",
-        "recheck_task": "J5799"
+        "type": "input",
+        "condition": "MET, Chief to close (J5799, 16:1xZ): J5737 corrected all three J5734 FIX items in v02 (PR1959 head 848565a1; NAS J5737_geometry_guides_v02, v01 kept). Codex, as independent non-producer Chief, ACCEPTED v02 in jobs/reviews/J5737/CHIEF_REVIEW.md at commit 0a55c48c0d (09:03Z) and queued J5752 for the four v03 stills. That ruling says J5734 is not reopened, so it is superseded: no rework left. NOTE: the ruling commit is only on the local Mini branch codex/j5737-chief-review (/Volumes/MiniWork/scratch/j5737-chief-review, not on origin); push it with PR1961. Chief: jobs.py done J5734 --agent codex --note \"superseded by J5737 v02 ACCEPT 0a55c48c0d + J5752\" --git. All film holds stay as they are.",
+        "check_at": "2026-12-13T22:15:00Z",
+        "last_recheck": "J5799",
+        "checked_at": "2026-12-13T16:03:00+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-13T08:21Z"
     },
