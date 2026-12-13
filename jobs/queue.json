@@ -535343,17 +535343,22 @@
           "at": "2026-12-13T10:55Z",
           "by": "gemini",
           "what": "step 3 of 5 done: YouTube Data API + Studio CDP 9223 readback PASS: rXKIOUoZSGg -> 2027-01-16T11:30:00Z, fZRMJoSjkhs -> 2026-12-14T11:30:00Z, emKN9xjDswI -> 2026-12-25T11:30:00Z (all Private Scheduled; titles, descriptions, tags, Altered=Yes, MFK=No, Related unchanged). buffer-mirror dry-run clean."
+        },
+        {
+          "at": "2026-12-13T10:57Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Live buffer-mirror.ts check + direct API readback PASS: rXKIOUoZSGg IG/FB/Threads moved to 2027-01-16T11:30:00.000Z (scheduled); fZRMJoSjkhs mirrored IG 6b1e79d32efac0defc0f2f4a, FB meta:1175426788309390, Threads 6b1e79e0cc218f1d979c1f22 for 2026-12-14T11:30:00.000Z (scheduled); emKN9xjDswI deferred (>7d)."
         }
       ],
-      "remaining_action": "Run live buffer-mirror.ts check and read back all moved/created Buffer posts",
+      "remaining_action": "Update UPLOADS.json, library.json, status.json and evidence in clean worktree, push PR, and post lesson-6 thread report",
       "due": "2026-12-14T10:30:00Z",
       "kind": "studio",
       "plain": "Moves two Betelgeuse Shorts so they don't air before their film, which now comes out on 23 December",
       "urgent": 5,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-13T10:55Z",
+        "at": "2026-12-13T10:57Z",
         "by": "gemini",
         "plan": [
           "Read live YouTube & Buffer schedule",
@@ -535362,7 +535367,7 @@
           "Sync Buffer posts & verify",
           "Update repo records, commit/PR & post lesson-6 report"
         ],
-        "note": "YouTube Data API + Studio CDP 9223 readback PASS: rXKIOUoZSGg -> 2027-01-16T11:30:00Z, fZRMJoSjkhs -> 2026-12-14T11:30:0"
+        "note": "Live buffer-mirror.ts check + direct API readback PASS: rXKIOUoZSGg IG/FB/Threads moved to 2027-01-16T11:30:00.000Z (sch"
       },
       "taskKeys": [
         "OWB:029",
