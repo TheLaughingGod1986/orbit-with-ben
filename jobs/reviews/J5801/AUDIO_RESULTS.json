@@ -1,0 +1,48 @@
+{
+  "model": "gpt-6.3-astra",
+  "cli": "0.177.4",
+  "input": "app-server turn/start input type localAudio",
+  "tools_allowed": false,
+  "trials": [
+    {
+      "trial": 1,
+      "expected": {
+        "trial": 1,
+        "sentence": "The copper lantern rests beside seven blue stones.",
+        "beep_s": 8,
+        "silence_s": 13
+      },
+      "actual": {
+        "sentence": "The copper lantern rests beside seven blue stones.",
+        "beep_s": 8.0,
+        "silence_start_s": 13.0,
+        "silence_end_s": 15.0
+      },
+      "exact_words": true,
+      "timestamps_within_half_second": true,
+      "pass": true,
+      "sha256": "019572b4b26cce9576412d8a74986c98b42e5144da884c9d452efea976a10cf6"
+    },
+    {
+      "trial": 2,
+      "expected": {
+        "trial": 2,
+        "sentence": "Four quiet foxes crossed the wooden bridge before dawn.",
+        "beep_s": 10,
+        "silence_s": 15
+      },
+      "actual": {
+        "sentence": "Four quiet foxes cross the wooden bridge before dawn.",
+        "beep_s": 10,
+        "silence_start_s": 15,
+        "silence_end_s": 17
+      },
+      "exact_words": false,
+      "timestamps_within_half_second": true,
+      "pass": false,
+      "sha256": "e2c94a15a4918436c1113f820dd0c939b9a643871543771f20746b958e9c22c2"
+    }
+  ],
+  "overall_pass": false,
+  "video": "No video type in generated UserInput schema; not tested."
+}

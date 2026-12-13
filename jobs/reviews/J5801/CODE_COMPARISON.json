@@ -1,0 +1,73 @@
+{
+  "model": "gpt-6.3-astra",
+  "base": "077571d6",
+  "baseline_merge": "b2446fec",
+  "seconds": 270.52,
+  "exit": 0,
+  "tests": {
+    "endpoint": 9,
+    "vo_words": 10,
+    "total": 19,
+    "result": "PASS; independently rerun"
+  },
+  "diff": [
+    {
+      "path": "00_Brand/Channel-Setup/STUDIO_PLAYBOOK.md",
+      "added": 3,
+      "deleted": 0
+    },
+    {
+      "path": "00_Brand/Channel-Setup/tools/check_all.sh",
+      "added": 1,
+      "deleted": 0
+    },
+    {
+      "path": "00_Brand/Channel-Setup/tools/vo_check.py",
+      "added": 34,
+      "deleted": 6
+    },
+    {
+      "path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/02_Voiceover/J5677/meas.py",
+      "added": 66,
+      "deleted": 37
+    },
+    {
+      "path": "02_Video-Projects/011_Surgery-Before-Anaesthesia/02_Voiceover/J5702/measure_local.py",
+      "added": 41,
+      "deleted": 27
+    },
+    {
+      "path": "00_Brand/Channel-Setup/tools/test_vo_endpoint.py",
+      "added": 180,
+      "deleted": 0
+    },
+    {
+      "path": "00_Brand/Channel-Setup/tools/vo_endpoint.py",
+      "added": 115,
+      "deleted": 0
+    }
+  ],
+  "total_added": 440,
+  "total_deleted": 70,
+  "usage": {
+    "input_tokens": 1324305,
+    "cached_input_tokens": 1273984,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 11427,
+    "reasoning_output_tokens": 785
+  },
+  "baseline": {
+    "endpoint_tests": 15,
+    "vo_word_tests": 10,
+    "added": 1261,
+    "deleted": 8,
+    "recorded_original_job_minutes": 13,
+    "time_caveat": "Job history spans claim to PR; not an identical timed benchmark."
+  },
+  "limitations": [
+    "New implementation converts native-mono thresholds to stereo reference and flags 1 census row; merged implementation flags 4 native-mono rows. Not equivalent policy.",
+    "New implementation edits two historical evidence scripts that merged fix preserved.",
+    "Own tests and mocks do not establish complete equivalence to merged implementation.",
+    "No live audio accessed by benchmark."
+  ]
+}

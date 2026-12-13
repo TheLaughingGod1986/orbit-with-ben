@@ -35,6 +35,7 @@ MODELS = {
     "claude-opus-5-5": "Claude Opus 5.5 (Claude cloud sessions; Claude Code 2.1.288 on the Mini)",
     "gpt-6-astra": "GPT-6-Astra (Codex CLI 0.160, `-m gpt-6-astra`; checked on the Mini 11 Oct)",
     "gpt-6.1-sol": "GPT-6.1-Sol (Codex CLI default)",
+    "gpt-6.3-astra": "GPT-6.3-Astra (Mini Codex CLI 0.177.4 catalogue and smoke verified 13 Dec 2026; J5801; no default or media capability change)",
     "cursor-auto": "Cursor agent CLI, model Auto",
     "cursor-grok-4-7": "Grok 4.7 inside the Cursor agent CLI (`agent --model grok-4.7`; Ben, 15 Oct 2026: plenty of "
                        "usage left). Cursor's own default for code, assembly and Studio work",
@@ -58,6 +59,7 @@ MODELS = {
 
 # The agent (jobs.py --agent) that runs each model. "gemini" = the Antigravity `agy` CLI woken by the relay itself.
 RUNS_ON = {"grok": "chief", "claude-opus-5-5": "claude", "gpt-6-astra": "codex", "gpt-6.1-sol": "codex",
+           "gpt-6.3-astra": "codex",
            "cursor-auto": "cursor", "cursor-claude-opus-5-5": "cursor", "cursor-grok-4-7": "cursor",
            "gemini-agy": "gemini", "gemini-argon": "gemini", "mini-claude-opus-5-5": "claudecode"}
 
