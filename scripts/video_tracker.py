@@ -360,6 +360,43 @@ def snapshot_slots() -> dict:
     return out
 
 
+def snapshot_states() -> dict:
+    """videoId -> {privacy, publishAt, publishedAt} from each channel's newest daily snapshot (the 06:40 read of every
+    video, private ones included)."""
+    return {v["id"]: {"privacy": v.get("privacy") or "", "publishAt": v.get("publishAt") or "",
+                      "publishedAt": v.get("publishedAt") or ""} for _, v in _newest_snapshot_rows()}
+
+
+def overlay_youtube_truth(videos: list[dict], states: dict, film_air: dict) -> None:
+    """Correct each card's YouTube state from the newest daily snapshot.
+
+    A card's schedule came from its first upload receipt, which never learns of a later move. On 13 Dec 2026 the
+    Schedule tab showed Higgins Boat (public since 5 Dec) on Tue 8 Dec and Uranus (moved to 20 Dec) on Wed 9 Dec.
+    The snapshot is YouTube's own read: public stays public; a private video takes the snapshot's publishAt, or none.
+    A long moved after the morning snapshot is recorded in its film's `air` in the same commit (the move job's rule),
+    so a later `air` date for a still-private long wins, keeping the snapshot's time of day."""
+    for video in videos:
+        yt = video.get("youtube") or {}
+        s = states.get(yt.get("videoId") or "")
+        if not s:
+            continue
+        if s["privacy"] == "public":
+            if yt.get("state") != "live":
+                at = s["publishedAt"] or yt.get("publishAt") or ""
+                yt.update(state="live", privacy="public", publishAt=at, publishAtLondon=london_slot(at) if at else "")
+            continue
+        at = s["publishAt"]
+        air = film_air.get(video.get("key") or "") if video.get("type") == "long" else ""
+        if at and air and air > at[:10]:
+            at = air + at[10:]
+            yt["movedAfterSnapshot"] = True
+        if at:
+            yt.update(state="scheduled", privacy=s["privacy"] or "private", publishAt=at, publishAtLondon=london_slot(at))
+        elif yt.get("state") == "scheduled":
+            yt.update(state="uploaded", privacy=s["privacy"] or "private", publishAt="", publishAtLondon="")
+        video["youtube"] = yt
+
+
 def title_from_slot(card: dict, slots: dict) -> str:
     """The YouTube title for a card with a scheduled slot and no video id, when exactly one video holds that slot."""
     yt = card.get("youtube") or {}
@@ -1416,6 +1453,7 @@ def build_videos(
     scheduled_titles: dict | None = None,
     scheduled_slots: dict | None = None,
     documents: dict | None = None,
+    youtube_states: dict | None = None,
     **by_slug,
 ) -> dict:
     """Return {updatedAt, lanes, videos} for board/tracker.
@@ -1454,6 +1492,8 @@ def build_videos(
         scheduled_titles = snapshot_titles() if public is None else {}
     if scheduled_slots is None:
         scheduled_slots = snapshot_slots() if public is None else {}
+    if youtube_states is None:   # live builds only; tests pass their own states (or none)
+        youtube_states = snapshot_states() if public is None else {}
     if public is None:
         public, public_at = public_index()
     else:
@@ -1630,6 +1670,10 @@ def build_videos(
     # Cuts Ben OK'd, still on their way (approved_from on the delivering job), then nothing but Ben's asks stays in Ready.
     add_approved(videos, approved or [], {j.get("id"): j for j in (alljobs or jobs)}, now, files)
     settle_ready(videos, now)
+    film_air = {f"{channels.label(slug)}:{f['num']}": str(f.get("air") or "")[:10]
+                for slug, doc in documents.items() for f in film_rows(slug, doc)
+                if re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(f.get("air") or "")[:10])}
+    overlay_youtube_truth(videos, youtube_states, film_air)
     settle_on_youtube(videos, files, now)
     enforce_approval_holds(videos, overrides)
     for video in videos:   # a swap's card takes the real title of the video in its slot (see snapshot_slots)

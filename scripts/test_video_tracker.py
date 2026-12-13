@@ -313,6 +313,42 @@ class RealYouTubeState(unittest.TestCase):
         self.assertEqual(vt.short_title_from_path({"file": "x/10_Shorts/wednesday_neutron_cover/a.mp4"}), "Neutron")
 
 
+class SnapshotOverlay(unittest.TestCase):
+    """13 Dec 2026: the Schedule tab showed Higgins Boat (public since 5 Dec) on Tue 8 Dec and Uranus (moved to 20 Dec)
+    on Wed 9 Dec, from their first upload receipts. The newest daily snapshot is YouTube's own read and wins."""
+
+    def card(self, key, vtype, vid, state, at):
+        return {"key": key, "type": vtype, "youtube": {"state": state, "videoId": vid, "publishAt": at, "privacy": "private"}}
+
+    def test_snapshot_corrects_public_moved_and_unscheduled(self):
+        cards = [self.card("WW2:015", "long", "pub1", "scheduled", "2026-12-08T17:00:00Z"),
+                 self.card("OWB:033", "long", "mov1", "scheduled", "2026-12-09T18:00:00Z"),
+                 self.card("OWB:040", "long", "uns1", "scheduled", "2026-12-10T18:00:00Z"),
+                 self.card("OWB:041", "long", "none", "scheduled", "2026-12-11T18:00:00Z")]
+        states = {"pub1": {"privacy": "public", "publishAt": "", "publishedAt": "2026-12-05T17:00:06Z"},
+                  "mov1": {"privacy": "private", "publishAt": "2026-12-20T18:00:00Z", "publishedAt": ""},
+                  "uns1": {"privacy": "private", "publishAt": "", "publishedAt": ""}}
+        vt.overlay_youtube_truth(cards, states, {})
+        self.assertEqual(cards[0]["youtube"]["state"], "live")
+        self.assertEqual(cards[0]["youtube"]["publishAt"], "2026-12-05T17:00:06Z")
+        self.assertEqual(cards[1]["youtube"]["publishAt"], "2026-12-20T18:00:00Z")
+        self.assertEqual(cards[2]["youtube"]["state"], "uploaded")
+        self.assertEqual(cards[2]["youtube"]["publishAt"], "")
+        self.assertEqual(cards[3]["youtube"]["publishAt"], "2026-12-11T18:00:00Z")   # not in the snapshot: untouched
+
+    def test_later_film_air_wins_for_a_long_moved_after_the_snapshot(self):
+        cards = [self.card("OWB:029", "long", "bet1", "scheduled", "2026-12-06T18:00:00Z"),
+                 self.card("OWB:029:S:sh1", "short", "sh1", "scheduled", "2026-12-14T11:30:00Z")]
+        states = {"bet1": {"privacy": "private", "publishAt": "2026-12-13T18:00:00Z", "publishedAt": ""},
+                  "sh1": {"privacy": "private", "publishAt": "2026-12-14T11:30:00Z", "publishedAt": ""}}
+        vt.overlay_youtube_truth(cards, states, {"OWB:029": "2026-12-23", "OWB:029:S:sh1": "2026-12-30"})
+        self.assertEqual(cards[0]["youtube"]["publishAt"], "2026-12-23T18:00:00Z")
+        self.assertTrue(cards[0]["youtube"]["movedAfterSnapshot"])
+        self.assertEqual(cards[1]["youtube"]["publishAt"], "2026-12-14T11:30:00Z")   # Shorts never take a film's air
+        vt.overlay_youtube_truth(cards, states, {"OWB:029": "2026-12-01"})          # an earlier air never pulls it back
+        self.assertEqual(cards[0]["youtube"]["publishAt"], "2026-12-13T18:00:00Z")
+
+
 class PlannedShortsBacklog(unittest.TestCase):
     """Upcoming longs get cadence Short cards on Videos → Backlog (Ben, 7 Nov 2026)."""
     NOW = datetime(2026, 11, 7, 10, 0, tzinfo=timezone.utc)

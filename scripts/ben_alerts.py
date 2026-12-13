@@ -325,19 +325,21 @@ def format_message(event: dict, at: dt.datetime, *, is_repeat: bool = False, sit
             else:
                 head = f"{name} was replaced{on_day}{why_part}."
                 tail = f"Replacement airs {slot_when}. Nothing needed." if slot_when else "Nothing needed."
+        elif verb == "moved":
+            to_dt = parse_iso(event.get("movedTo"))
+            to_text = format_london_time(to_dt, at) if to_dt else "a later slot"
+            head = f"{name} moved from {slot_text or 'its slot'} to {to_text}{why_part}."
+            tail = "Nothing needed."
+        # Ben only watches finished videos (28 Oct 2026): filling or leaving a slot is the Chief's call, never his.
         elif verb == "unscheduled":
             if slot_text:
                 head = f"{name} was taken off {slot_text}{why_part}."
-                tail = "Open the schedule to pick a replacement or leave the slot open"
             else:
                 head = f"{name} was unscheduled{why_part}."
-                tail = "Open the schedule to pick a replacement or leave the slot open"
+            tail = "Nothing needed from you: the Chief fills the slot or leaves it open"
         else:
             head = f"{name} {verb}{why_part}."
-            if slot_text:
-                tail = f"Open the schedule to pick a replacement for {slot_text} or leave it open"
-            else:
-                tail = "Open the schedule to check the slot or pick a replacement"
+            tail = "Nothing needed from you: the Chief fills the slot or leaves it open"
         body = f"{prefix}{head} {tail}"
     else:
         keep = f" to keep {slot_text}" if slot_text else ""
@@ -574,6 +576,8 @@ def _detect_pulls(at: dt.datetime, state: dict, scheduled: dict, public_ids: set
             superseded_by = str(meta.get("supersededBy") or "")
             if superseded_by or slot_holders:
                 change = "replaced"
+            elif cur_pub and cur_pub > prev_pub:
+                change = "moved"
             elif meta.get("unscheduledAt") or meta.get("pulledAt") or meta.get("containment") or meta.get("pullReason"):
                 change = "pulled"
             else:
@@ -600,6 +604,10 @@ def _detect_pulls(at: dt.datetime, state: dict, scheduled: dict, public_ids: set
                 if slot_holders:
                     rec["resolvedAt"] = iso(at)
                     rec["resolution"] = "replaced in the same slot"
+                elif change == "moved":
+                    rec["movedTo"] = iso(cur_pub)
+                    rec["resolvedAt"] = iso(at)
+                    rec["resolution"] = "moved to a later slot"
                 pulls[pid] = rec
         known.pop(key_str, None)
 
@@ -821,6 +829,14 @@ def evaluate(*, at: dt.datetime | None = None, jobs: list[dict] | None = None, c
             if back_dt and abs((back_dt - slot_dt).total_seconds()) <= 300:
                 pull["resolvedAt"] = iso(at)
                 pull["resolution"] = "still scheduled in its slot"
+                continue
+            # Moved to a later slot (a red busy lane, a clash): a Chief decision already made, nothing for Ben to pick
+            # (13 Dec 2026: Betelgeuse moved to 23 Dec raised "pick a replacement or leave the slot open").
+            if back_dt and back_dt > slot_dt:
+                pull["change"] = "moved"
+                pull["movedTo"] = iso(back_dt)
+                pull["resolvedAt"] = iso(at)
+                pull["resolution"] = "moved to a later slot"
                 continue
             other_in_slot = slots.get(_slot_key(ch, vtype, slot_dt), set()) - {vid}
             if other_in_slot:

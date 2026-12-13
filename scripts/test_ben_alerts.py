@@ -350,7 +350,37 @@ class PullTriggerTests(unittest.TestCase):
                              notify_fn=lambda m: sent.append(m) or True, site_url="https://board.oppti.dev")
             self.assertEqual(len(r3["sent"]), 1)
             self.assertIn("Jenner Cowpox Short pulled (video failed a check)", r3["sent"][0]["message"])
-            self.assertIn("Open the schedule", r3["sent"][0]["message"])
+            self.assertIn("Nothing needed from you", r3["sent"][0]["message"])
+            self.assertNotIn("pick a replacement", r3["sent"][0]["message"])
+
+    def test_video_moved_to_a_later_slot_raises_no_banner(self):
+        """13 Dec 2026: a scheduled video moved to a later slot (a red busy lane) is a decision already made, so no
+        urgent banner and no "pick a replacement" ask; an open pull that later shows the video rescheduled resolves."""
+        with tempfile.TemporaryDirectory() as tmp:
+            st = Path(tmp) / "state.json"
+            cfg = Path(tmp) / "config.json"
+            sent = []
+            uploads = {"OWB": {"vMoved": {"kind": "long", "title": "Betelgeuse Supernova", "privacyStatus": "private",
+                                          "publishAt": "2026-12-13T18:00:00Z"}}}
+            ba.evaluate(at=utc(2026, 12, 13, 8, 0), uploads=uploads, state_file=st, config_file=cfg,
+                        notify_fn=lambda m: sent.append(m) or True, site_url="https://board.oppti.dev")
+            uploads["OWB"]["vMoved"]["publishAt"] = "2026-12-23T18:00:00Z"
+            r = ba.evaluate(at=utc(2026, 12, 13, 10, 0), uploads=uploads, state_file=st, config_file=cfg,
+                            notify_fn=lambda m: sent.append(m) or True, site_url="https://board.oppti.dev")
+            self.assertEqual(r["board"]["active"], [])
+            self.assertEqual(sent, [])
+            pulls = json.loads(st.read_text()).get("pulls") or {}
+            moved = [p for p in pulls.values() if p.get("videoId") == "vMoved"]
+            self.assertTrue(moved and moved[0]["change"] == "moved" and moved[0].get("resolvedAt"))
+            self.assertEqual(moved[0]["movedTo"], "2026-12-23T18:00:00Z")
+        at = utc(2026, 12, 13, 10, 0)
+        ev = {"kind": "pulled", "change": "moved", "channel": "OWB", "type": "long", "videoId": "vMoved",
+              "title": "Betelgeuse Supernova", "slotAt": "2026-12-13T18:00:00Z", "movedTo": "2026-12-23T18:00:00Z",
+              "href": "#schedule"}
+        _, banner = ba.format_message(ev, at, site_url="https://board.oppti.dev")
+        self.assertIn("moved from today's 18:00 slot", banner)
+        self.assertIn("Nothing needed", banner)
+        self.assertNotIn("pick a replacement", banner)
 
     def test_pulled_video_replaced_in_same_slot_raises_no_banner(self):
         """J3313 (b): pulled video whose slot already holds another scheduled video of same channel+kind is 'replaced' with no banner."""
@@ -424,7 +454,8 @@ class PullTriggerTests(unittest.TestCase):
         """J3313 (c)+(d): banner names the video (not only channel), says what to do or nothing needed, never repeats itself."""
         at = utc(2026, 11, 21, 17, 30)
 
-        # 1. Unscheduled event must not repeat "unscheduled" and must tell Ben what to do, naming the video.
+        # 1. Unscheduled event must not repeat "unscheduled", names the video, and asks nothing of Ben (he only watches
+        #    finished videos; filling the slot is the Chief's call, 13 Dec 2026).
         ev_unsched = {
             "kind": "pulled", "change": "unscheduled", "channel": "HOS", "type": "short",
             "videoId": "el30-mHiH-0", "title": "How Does the Heart Pump Blood?",
@@ -433,7 +464,8 @@ class PullTriggerTests(unittest.TestCase):
         full_u, banner_u = ba.format_message(ev_unsched, at, site_url="https://board.oppti.dev")
         self.assertIn("How Does the Heart Pump Blood?", banner_u)
         self.assertNotIn("unscheduled", banner_u.lower().replace("unscheduled", "", 1))
-        self.assertIn("Open the schedule", banner_u)
+        self.assertIn("Nothing needed from you", banner_u)
+        self.assertNotIn("pick a replacement", banner_u)
         self.assertIn("board.oppti.dev/#schedule", full_u)
 
         # 2. Replaced event says "Nothing needed." and matches plain-English summary form.
@@ -479,7 +511,7 @@ class PullTriggerTests(unittest.TestCase):
             self.assertIn("vidBare", msgs["pull:HOS:vidBare:2026-11-22T13:30"])
             for m in msgs.values():
                 self.assertNotIn("HOS Short unscheduled", m)
-                self.assertIn("Open the schedule", m)
+                self.assertIn("Nothing needed from you", m)
 
 
 class DeliveryAndTimezoneTests(unittest.TestCase):
