@@ -35,3 +35,9 @@ J5668 stays incomplete until all 38 scoped rows have corrected deliverables or d
 Codex is independent reviewer; claudecode produces. J5662 owns all text/credit overlays, including reconstruction attribution decisions, with one combined cue schedule. J5669 owns complete-set independent review after scenes, graphics and retiming; J4643/J4644 and Ben's final moving/sound watch remain intact. No Ben decision or money is required here.
 
 Disk: the mandated offload reported another offload already running at about 5.7 GB free; no duplicate or media deletion was started. Review work uses MiniWork. Thread read to #7666434092.
+
+## Publication and queued work
+
+J5711 is the twelve-still production job; J5712 is the twenty-row binding repair; both depend on J5707 completion/publication. The independent follow-up is queued after J5712 and must read J5711 output separately. J5668 has the explicit dependency hold recorded, retaining its previous 16:00Z verification time.
+
+Chief permits the records-only merge of this review PR with no hosted check run: existing workflow paths exclude jobs/**. This is an empty-check exception only, not a failed-check waiver. Local git diff --check, 32-row consistency/hash/mapping verification, role-identity verification, test_email_ratchet (8 tests) and test_no_private_network (5 tests) passed. No code or channel rules changed. Merge only this owner-authored same-repository PR to main using the local role-identity safe merge; never the GitHub merge API.
