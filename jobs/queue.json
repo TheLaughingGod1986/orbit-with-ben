@@ -494345,15 +494345,20 @@
           "at": "2026-12-13T10:14Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Verified all 18 live HOS-main script SHA-256 hashes (190/202 blocking rows), all 12 non-main rows (9 unique SHAs), all 17 jobs=done, 0 open PRs, 0 active processes, and critical post-J3532 orphaned worktree .git pointer collisions (4 of 15 collide with live worktrees)"
+        },
+        {
+          "at": "2026-12-13T10:16Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Updated REGISTRY.json (+18 entries -> 61 total), created roots_r2.json (17 roots, 184 rows, 12 non-main), and added Round-2 addendum to RULING.md in clean worktree"
         }
       ],
-      "remaining_action": "Updating REGISTRY.json in clean worktree with the 18 live HOS-main scripts and authoring roots_r2.json + RULING.md addendum",
+      "remaining_action": "Running test_j4682_flow_compatibility.py, review_check.py (read-only), worktree inventory check, and check_all.sh",
       "kind": "assembly",
       "plain": "Register 18 merged HOS main scripts in the Flow compatibility registry and prepare a reviewed Round-2 cleanup manifest for stale finished-job worktrees",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-13T10:14Z",
+        "at": "2026-12-13T10:16Z",
         "by": "gemini",
         "plan": [
           "Inspect J4682 registry, J4981 manifest & J4983 evidence",
@@ -494362,7 +494367,7 @@
           "Run flow compatibility tests, review_check.py & check_all.sh",
           "Open HOS PR, park J5296 for Chief review, and report"
         ],
-        "note": "Verified all 18 live HOS-main script SHA-256 hashes (190/202 blocking rows), all 12 non-main rows (9 unique SHAs), all 1"
+        "note": "Updated REGISTRY.json (+18 entries -> 61 total), created roots_r2.json (17 roots, 184 rows, 12 non-main), and added Roun"
       },
       "taskKeys": [
         "HOS:008"
