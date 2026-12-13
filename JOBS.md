@@ -108,7 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5684 | gemini | blocked | gemini | – | 011 picture · facts · HOS 011: Correct scene reference evidence after J5667 review | J5667 |
 | J5701 | macbook | open | – | – | review · Verify condition for J5651 |  |
 | J5702 | mini | open | – | – | 011 vo · vo · HOS 011: Record the single corrective anesthesia opening take | J5677 |
-| J5703 | mini | open | – | – | review · Verify condition for J5677 |  |
+| J5703 | mini | claimed | gemini | 2026-12-13T05:52Z | review · Verify condition for J5677 |  |
 
 Recently finished:
 
