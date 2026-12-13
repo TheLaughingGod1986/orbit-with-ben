@@ -531896,9 +531896,14 @@
           "at": "2026-12-13T07:41Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Probed read_file on J5724_P2_10a_t01.mp4 (1-fps integer-second static frames only, not continuous 24-fps moving_video_input); recorded image_input capability; fetched PR #1952 producer records."
+        },
+        {
+          "at": "2026-12-13T07:42Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Verified 100% hash match (accepted starts, crops, commission prompts, wrapped typed prompts, output MP4s, NAS==PR receipts), 192 native 24fps 1280x720 clean decodes with 0 audio streams, 0 privacy hits in PR #1952, and exact 20-credit accounting/reservation reconciliation (10050->10030, liability 0, reservation released, 7624 other caps intact)."
         }
       ],
-      "remaining_action": "Verifying accepted/crop/output hashes, literal prompts, native frame probes, privacy and Flow accounting reconciliation",
+      "remaining_action": "Inspecting all four candidate videos and high-density used-window frames for house style, no-text, clear air, hand/bottle consistency, and frame-to-frame metrics",
       "for": "codex",
       "kind": "chief",
       "required_capabilities": [
@@ -531907,9 +531912,9 @@
       "plain": "Check the four animated surgery scenes before they enter the film",
       "escalated_at": "2026-12-13T07:34Z",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-13T07:41Z",
+        "at": "2026-12-13T07:42Z",
         "by": "gemini",
         "plan": [
           "Check capability and producer records",
@@ -531918,7 +531923,7 @@
           "Publish review records and merge",
           "Post reports and close J5725"
         ],
-        "note": "Probed read_file on J5724_P2_10a_t01.mp4 (1-fps integer-second static frames only, not continuous 24-fps moving_video_in"
+        "note": "Verified 100% hash match (accepted starts, crops, commission prompts, wrapped typed prompts, output MP4s, NAS==PR receip"
       },
       "taskKeys": [
         "HOS:011"
