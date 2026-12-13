@@ -534653,17 +534653,22 @@
           "at": "2026-12-13T09:53Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Moved vP1BbqZ_dnM Private publishAt 2026-12-13T18:00:00Z -> 2026-12-23T18:00:00Z; verified via Data API and Studio 9223 (title, desc, Altered content, schedule intact)"
+        },
+        {
+          "at": "2026-12-13T09:55Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Moved all 3 Buffer posts (IG/FB/Threads) for vP1BbqZ_dnM to 2026-12-23T18:00:00.000Z via buffer-mirror check; Buffer API readback verified scheduled"
         }
       ],
-      "remaining_action": "Dry-run and reschedule Buffer posts for vP1BbqZ_dnM to 2026-12-23T18:00:00Z",
+      "remaining_action": "Update status.json and UPLOADS.json, commit and open PR from worktree",
       "due": "2026-12-13T17:30:00Z",
       "kind": "studio",
       "plain": "Moves the Betelgeuse film from tonight to Wednesday 23 December, because two big channels just posted Betelgeuse films",
       "urgent": 4,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-13T09:53Z",
+        "at": "2026-12-13T09:55Z",
         "by": "gemini",
         "plan": [
           "Verify live state of vP1BbqZ_dnM",
@@ -534672,7 +534677,7 @@
           "Commit updated status.json and UPLOADS.json",
           "Post studio thread log and close J5759"
         ],
-        "note": "Moved vP1BbqZ_dnM Private publishAt 2026-12-13T18:00:00Z -> 2026-12-23T18:00:00Z; verified via Data API and Studio 9223 "
+        "note": "Moved all 3 Buffer posts (IG/FB/Threads) for vP1BbqZ_dnM to 2026-12-23T18:00:00.000Z via buffer-mirror check; Buffer API"
       },
       "taskKeys": [
         "OWB:029"
