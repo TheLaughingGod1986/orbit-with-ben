@@ -527773,6 +527773,11 @@
           "at": "2026-12-13T18:08Z",
           "by": "relay",
           "what": "condition verification queued: J5809"
+        },
+        {
+          "at": "2026-12-13T18:10Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-13T23:00:00Z"
         }
       ],
       "remaining_action": "J5713: four starts accepted; await J5717/J5718/J5719 and independent J5720/J5721/J5722. All38 scene corrections still incomplete.",
@@ -527799,12 +527804,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "NOT MET at 12:05Z (J5778): J5719 and J5722 done, J5721 cancelled, but J5717 (7 character anchors) and J5718 (8 corrected stills) are blocked, J5720 anchor review is open, and J5678 opening retime is blocked; no corrected scene window exists for all 38 rows. Reopen J5668 only after all 38 row deliverables/proposals exist and are independently accepted.",
-        "check_at": "2026-12-13T19:08:28+00:00",
-        "last_recheck": "J5778",
-        "checked_at": "2026-12-13T12:04:37+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5809"
+        "condition": "NOT MET at 18:12Z (J5809, claudecode): J5717 (7 anchors) still blocked, waiting on J5729 (blocked); J5718 still blocked, superseded by J5752 four replacement stills (open, unclaimed); J5720 anchor review open; J5678 opening retime blocked (next check 22:30Z); J5744/J5748 blocked, J5747 open; J5669 acceptance open. No corrected scene window exists for all 38 rows and none is independently accepted. Reopen J5668 only after all 38 row deliverables/proposals exist and are independently accepted.",
+        "check_at": "2026-12-13T23:00:00Z",
+        "last_recheck": "J5809",
+        "checked_at": "2026-12-13T18:10:00+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-13T05:46Z"
     },
