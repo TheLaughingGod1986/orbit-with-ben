@@ -537384,9 +537384,14 @@
           "at": "2026-12-13T13:18Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T13:18Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Await independent claims check and corrected picture plan, then Chief lock review",
+      "remaining_action": "Check whether the Seabees claims clearance and picture corrections are complete",
       "kind": "review",
       "recheck_of": "J5776",
       "due": "2026-12-13T13:35:06+00:00",
@@ -537404,9 +537409,15 @@
         "of": 3,
         "at": "2026-12-13T13:18Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read the original ruling",
+          "Verify claims and correction evidence",
+          "Record the hold and report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:023"
+      ]
     },
     {
       "id": "J5787",
