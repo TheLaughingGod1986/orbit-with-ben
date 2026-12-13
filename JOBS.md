@@ -121,6 +121,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5753 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5754 | mini | claimed | claudecode | 2026-12-13T11:13Z | 011 picture · for claudecode · assembly · HOS 011 make pre-Create receipt directory durable | J5748 |
 | J5755 | mini | open | – | – | review · Verify condition for J5748 |  |
+| J5756 | mini | open | – | – | review · Verify condition for J5624 |  |
 
 Recently finished:
 
