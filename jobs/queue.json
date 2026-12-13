@@ -1,5 +1,5 @@
 {
-  "next_id": 5712,
+  "next_id": 5713,
   "jobs": [
     {
       "id": "J0001",
@@ -530628,6 +530628,36 @@
       "for": "claudecode",
       "kind": "image",
       "plain": "Build twelve replacement scene pictures for the surgery film"
+    },
+    {
+      "id": "J5712",
+      "title": "HOS 011: Bind twenty scene requests to accepted character references",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "J5707 bounded twenty-row request repair. Read published jobs/reviews/J5707/REVIEW.md and ROW_DECISIONS.json, immutable HOS PR1048 head 7e21ac2341e4c7b820cbd8dfbd154406a58a1269, accepted J5667 v02/J5684. Producer claudecode, Codex independent reviewer. Implement only the exact missing-reference/continuity bindings in J5707 Bounded next work, as a versioned supplement to v02: portrait/Explorer paths hashes use terms, full accepted character specs, supporting-figure continuity, sequential first-accepted-still reference order, explicit textual reconstruction references where no factual portrait is required, Squire geometry in literal prompts. No new research, no unchanged candidate search, no changed spoken lines, no generation including free, no video/spend. Preserve source windows and all originals. The twelve approved object/environment stills are a separate sibling job; this preparation need not wait for them. Return published supplement for independent scoped review, not picture PASS.\n",
+      "ref": "J5707",
+      "film": "011",
+      "stage": "picture",
+      "after": "J5707",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-13T05:12Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T05:12Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Complete the missing reference paths and continuity order without generating pictures",
+      "for": "claudecode",
+      "kind": "review",
+      "plain": "Attach the exact character references to the remaining surgery scenes"
     }
   ],
   "focus": [
