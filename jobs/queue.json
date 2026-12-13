@@ -539117,13 +539117,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-13T18:12Z",
-      "eta": "2026-12-13T20:12Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-13T18:00Z",
-      "result": "",
+      "result": "J5744 condition verified NOT MET at 18:14Z; hold kept via wait --type input --recheck J5805 --check-at 2026-12-13T21:30:00Z. Gate 2 MET (HOS PR #1061 merged 08:54:55Z as 077571d603 on origin/main). Gate 1 UNMET: J5748 still blocked (codex, next check 21:30Z), HOS PR #1060 OPEN draft at e5afdfeeb136 (still_driver df213a8e / base aa1a5116) with 0 reviews, PR #1062 OPEN with 0 reviews, no acceptance commit/branch/job/desk/thread record. Posted OWB #1775 (#7677610962) and HOS desk #694 (#7677611333). No Create, no Flow, GBP 0.",
       "history": [
         {
           "at": "2026-12-13T18:00Z",
@@ -539164,6 +539164,11 @@
           "at": "2026-12-13T18:15Z",
           "by": "gemini",
           "what": "step 4 of 4 done: Posted verification reports to OWB #1775 (#7677610962) and HOS desk #694 (#7677611333)"
+        },
+        {
+          "at": "2026-12-13T18:15Z",
+          "by": "gemini",
+          "what": "done: J5744 condition verified NOT MET at 18:14Z; hold kept via wait --type input --recheck J5805 --check-at 2026-12-13T21:30:00Z. Gate 2 MET (HOS PR #1061 merged 08:54:55Z as 077571d603 on origin/main). Gate 1 UNMET: J5748 still blocked (codex, next check 21:30Z), HOS PR #1060 OPEN draft at e5afdfeeb136 (still_driver df213a8e / base aa1a5116) with 0 reviews, PR #1062 OPEN with 0 reviews, no acceptance commit/branch/job/desk/thread record. Posted OWB #1775 (#7677610962) and HOS desk #694 (#7677611333). No Create, no Flow, GBP 0."
         }
       ],
       "remaining_action": "Done: J5744 wait updated (--recheck J5805, check 21:30Z) and reports posted",

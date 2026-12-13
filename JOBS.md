@@ -117,7 +117,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5788 | any | open (after J5787) | – | – | chief · Chief review: J5787 HOS Content Ops Production repair plan (PR #1066) | https://github.com/TheLaughingGod1986/history-of-science/pull/1066 |
 | J5792 | mini | blocked | codex | – | thumb · J5790 FIX: complete HOS thumbnail audit evidence and correct comparisons |  |
 | J5801 | mini | blocked | codex | – | for codex · assembly · GPT 6.3 in Codex: read its exact id, smoke-test it, compare on one code task, propose where it goes |  |
-| J5805 | mini | claimed | gemini | 2026-12-13T20:12Z | review · Verify condition for J5744 |  |
 | J5806 | mini | claimed | claudecode | 2026-12-13T20:15Z | review · Verify condition for J5768 |  |
 | J5807 | mini | open | – | – | review · Verify condition for J5771 |  |
 
@@ -125,6 +124,7 @@ Recently finished:
 
 - J5809 done: Verify condition for J5668 (done)
 - J5808 done: Retention autopsy (7d): "Why Does Pluto Have a Heart? (And Why It Has Zero Craters)" (jaAIgi5WuSM) (done)
+- J5805 done: Verify condition for J5744 (J5744 condition verified NOT MET at 18:14Z; hold kept via wait --type input --recheck J5805 --check-at 2026-12-13T21:30:00Z. Gate 2 MET (HOS PR #1061 merged 08:54:55Z as 077571d603 on origin/main). Gate 1 UNMET: J5748 still blocked (codex, next check 21:30Z), HOS PR #1060 OPEN draft at e5afdfeeb136 (still_driver df213a8e / base aa1a5116) with 0 reviews, PR #1062 OPEN with 0 reviews, no acceptance commit/branch/job/desk/thread record. Posted OWB #1775 (#7677610962) and HOS desk #694 (#7677611333). No Create, no Flow, GBP 0.)
 - J5804 done: Verify condition for J5729 (Condition verified NOT MET: J5729 hold updated with recheck J5804, next check 21:30Z; receipt-code acceptance and corrected Squire/Simpson starts still missing. PR1060 e5afdfee remains draft with zero reviews; PR1056 4abfcae6 draft. Three NAS hashes reverified. No production approval, generation, spend or live change.)
 - J5803 done: First-day check at 6 h: "Why Do Astronauts Float in Space?" (TRkMMfqGez4) ("Why Do Astronauts Float in Space?" (TRkMMfqGez4) · History of Science · Short · went live Sun 13 Dec 11:30 London
 At 6 h: views 168 · Studio rank 3 of 10 · shown in feed about 548 (from 166 feed views) · stayed to watch 30.3% · average viewed 82.1%
@@ -148,4 +148,3 @@ Carry forward
 - J5799 done: Verify condition for J5734 (done)
 - J5798 done: Verify condition for J5678 (done)
 - J5797 done: Verify condition for J5748 (done)
-- J5796 done: Verify condition for J5624 (done)
