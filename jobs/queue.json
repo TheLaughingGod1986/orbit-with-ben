@@ -533880,6 +533880,11 @@
           "at": "2026-12-13T09:13Z",
           "by": "relay",
           "what": "condition verification queued: J5755"
+        },
+        {
+          "at": "2026-12-13T09:27Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-13T15:30:00Z"
         }
       ],
       "remaining_action": "Await receipt durability repair and independent acceptance before releasing correction pictures",
@@ -533901,10 +533906,12 @@
         "HOS:011"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Independent review complete with FIX, code NOT accepted: HOS PR1060 head 8c0fd5ea / driver 582fb928 lacks directory fsync. Review records commit 957fb597 published on codex/j5748-receipt-review. J5754 must deliver repaired code, followed by independent non-producer acceptance of exact driver/helper hashes before this prerequisite can be marked done. J5744 and J5747 remain held; no Create. This is a code condition, not a publication or Ben hold.",
-        "check_at": "2026-12-13T10:13:02+00:00",
-        "recheck_task": "J5755"
+        "type": "input",
+        "condition": "NOT MET (J5755, 13 Dec 09:3xZ): repair half done. J5754 done by claudecode: HOS PR1060 head e5afdfeeb136, still_driver.py SHA256 df213a8eb38eb027c5f00f7235e6ba034a03afd29c915ebbd4c44eb019a3557b, base immutable_bytes aa1a5116 unchanged (bound in jobs/reviews/J5743/J5754_BINDING.json), durability 19/19, producer 12/12, J5748 replay 9/9. STILL MISSING: independent non-producer Chief acceptance of those exact driver/helper hashes (claudecode produced the repair, so acceptance must be another agent). PR1060 has 0 reviews and no acceptance job is queued: Chief to queue or run it, then mark J5748 done. J5744 and J5747 remain held; no Create.",
+        "check_at": "2026-12-13T15:30:00Z",
+        "last_recheck": "J5755",
+        "checked_at": "2026-12-13T09:27:56+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
