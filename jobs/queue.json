@@ -541459,9 +541459,14 @@
           "at": "2026-12-13T22:47Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T22:47Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Await the request-filter correction in J5829, then review its evidence before merge",
+      "remaining_action": "Inspect J5825, J5829, and HOS PR 1068 current state",
       "kind": "review",
       "recheck_of": "J5825",
       "due": "2026-12-13T23:41:30+00:00",
@@ -541479,8 +541484,11 @@
         "of": 3,
         "at": "2026-12-13T22:47Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J5825, J5829, and HOS PR 1068 state",
+          "Evaluate waiting condition and gates",
+          "Update J5825 hold/reopen and finish J5830"
+        ]
       }
     }
   ],
