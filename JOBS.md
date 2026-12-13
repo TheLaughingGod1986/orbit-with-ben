@@ -106,6 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5707 | mini | claimed | codex | 2026-12-13T07:07Z | 011 picture · chief · HOS 011: Decide the revised scene-generation scope and guarded follow-up | J5668 |
 | J5711 | mini | open (after J5707) | – | – | 011 picture · for claudecode · image · HOS 011: Make twelve approved zero-credit start stills | J5707 |
 | J5712 | mini | open (after J5707) | – | – | 011 picture · for claudecode · review · HOS 011: Bind twenty scene requests to accepted character references | J5707 |
+| J5713 | mini | open (after J5712) | – | – | 011 picture · for codex · chief · HOS 011: Review exact starts and commission only guarded next steps | J5707 |
 
 Recently finished:
 
