@@ -533995,13 +533995,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-13T09:23Z",
-      "eta": "2026-12-13T11:23Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-13T08:54Z",
-      "result": "",
+      "result": "J5744 condition still UNMET; hold kept (wait --recheck J5750, check 13:00Z). Gate 2 met: HOS PR1061 merged 08:54Z (077571d603). Gate 1 unmet: J5748 = FIX; J5754 repair at PR1060 head e5afdfee has no independent acceptance yet. No Create, no Flow.",
       "history": [
         {
           "at": "2026-12-13T08:54Z",
@@ -534022,6 +534022,11 @@
           "at": "2026-12-13T09:23Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-13T09:24Z",
+          "by": "claudecode",
+          "what": "done: J5744 condition still UNMET; hold kept (wait --recheck J5750, check 13:00Z). Gate 2 met: HOS PR1061 merged 08:54Z (077571d603). Gate 1 unmet: J5748 = FIX; J5754 repair at PR1060 head e5afdfee has no independent acceptance yet. No Create, no Flow."
         }
       ],
       "remaining_action": "Checking J5744 release gates",
