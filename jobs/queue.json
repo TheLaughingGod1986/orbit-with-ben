@@ -539291,9 +539291,14 @@
           "at": "2026-12-13T23:13Z",
           "by": "codex",
           "what": "step 2 of 4 done: Both smoke tests pass. Blind audio via localAudio: trial 1 exact; trial 2 crossed became cross, so strict proof FAIL despite exact timestamps. No video UserInput type. Benchmark running in tmux J5801-benchmark, log and done under the desk logs."
+        },
+        {
+          "at": "2026-12-13T23:16Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: Benchmark remains active in tmux J5801-benchmark. Latest tests show 19 passing; waiting for final diff and summary before assessing. Baseline merged endpoint tests 15 and VO word tests 10 pass. Registry change passes routing 16, privacy 13, core 63."
         }
       ],
-      "remaining_action": "Comparing the new model’s endpoint fix with the merged implementation",
+      "remaining_action": "Checking the code benchmark’s final result and writing the evidence report",
       "due": "2026-12-14T18:00:00Z",
       "for": "codex",
       "kind": "assembly",
@@ -539301,7 +539306,7 @@
       "progress": {
         "step": 2,
         "of": 4,
-        "at": "2026-12-13T23:13Z",
+        "at": "2026-12-13T23:16Z",
         "by": "codex",
         "plan": [
           "Inspect installed models and input support",
@@ -539309,7 +539314,7 @@
           "Compare the finished code task",
           "Record evidence and routing proposal"
         ],
-        "note": "Both smoke tests pass. Blind audio via localAudio: trial 1 exact; trial 2 crossed became cross, so strict proof FAIL des"
+        "note": "Benchmark remains active in tmux J5801-benchmark. Latest tests show 19 passing; waiting for final diff and summary befor"
       }
     },
     {
