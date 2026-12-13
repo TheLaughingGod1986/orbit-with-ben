@@ -115,11 +115,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5788 | any | open (after J5787) | – | – | chief · Chief review: J5787 HOS Content Ops Production repair plan (PR #1066) | https://github.com/TheLaughingGod1986/history-of-science/pull/1066 |
 | J5792 | mini | blocked | codex | – | thumb · J5790 FIX: complete HOS thumbnail audit evidence and correct comparisons |  |
 | J5801 | mini | blocked | codex | – | for codex · assembly · GPT 6.3 in Codex: read its exact id, smoke-test it, compare on one code task, propose where it goes |  |
-| J5814 | mini | claimed | claudecode | 2026-12-13T23:02Z | review · Verify condition for J4505 |  |
 | J5815 | mini | open | – | – | review · Verify condition for J5646 |  |
 
 Recently finished:
 
+- J5814 done: Verify condition for J4505 (done)
 - J5813 done: Verify condition for J5718 (done)
 - J5812 done: Verify condition for J5730 (J5730 condition verified NOT MET at 19:25Z; hold kept via wait --type input --recheck J5812 --check-at 2026-12-14T01:30:00Z. HOS PR1060 OPEN at e5afdfeeb136, 0 reviews; J5748 independent acceptance still blocked (no acceptance job queued, Chief to queue or run it); J5747 corrected Morton v02 still open, no Create; v02 still acceptance not started. No Create, no spend.)
 - J5811 done: Verify condition for J3579 (NOT MET: J3579 stays held. J4101 verdict done 10 Dec keeps the FOH Shorts pause until the J5380 review (19 Dec); J3823 (008 VO) held on a red lane until 19 Dec 17:05Z, no VO or air date. Hold recorded with next check 19 Dec 18:00Z.)
@@ -129,4 +129,3 @@ Recently finished:
 - J5807 done: Verify condition for J5771 (Condition NOT MET at 2026-12-13T18:22Z: J5782 delivered corrected heads on HOS PR #1063 (813401217d248fce1c3a70ea53bc4ddbbe6377b9, CI green) and PR #1065 (8960d6d33a5cfa808ca271a52fbf2232bc23940c, CI green; handoff OWB #1775 7672541430), but both PRs remain OPEN and unmerged with 0 reviews and no independent non-producer review or elected-Chief acceptance/merge on HOS #694 or OWB #1775. Kept J5771 blocked and recorded wait --type input --recheck J5807 with next check 2026-12-14T00:45:00Z. No reopen, no merge, no cleanup, £0 spend; J5768/J5296/J4659 holds unchanged.)
 - J5806 done: Verify condition for J5768 (Condition unmet at 18:20Z: HOS PR #1063 (81340121) and #1065 (8960d6d3) both OPEN, unmerged, no review decision; J5782 parked for independent non-producer review + Chief merge. J5768 kept blocked; wait --recheck J5806 recorded (last_recheck set), next check 2026-12-14T00:00Z. No reopen, no cleanup, J5296/J4659 holds unchanged.)
 - J5805 done: Verify condition for J5744 (J5744 condition verified NOT MET at 18:14Z; hold kept via wait --type input --recheck J5805 --check-at 2026-12-13T21:30:00Z. Gate 2 MET (HOS PR #1061 merged 08:54:55Z as 077571d603 on origin/main). Gate 1 UNMET: J5748 still blocked (codex, next check 21:30Z), HOS PR #1060 OPEN draft at e5afdfeeb136 (still_driver df213a8e / base aa1a5116) with 0 reviews, PR #1062 OPEN with 0 reviews, no acceptance commit/branch/job/desk/thread record. Posted OWB #1775 (#7677610962) and HOS desk #694 (#7677611333). No Create, no Flow, GBP 0.)
-- J5804 done: Verify condition for J5729 (Condition verified NOT MET: J5729 hold updated with recheck J5804, next check 21:30Z; receipt-code acceptance and corrected Squire/Simpson starts still missing. PR1060 e5afdfee remains draft with zero reviews; PR1056 4abfcae6 draft. Three NAS hashes reverified. No production approval, generation, spend or live change.)
