@@ -533705,13 +533705,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-13T09:25Z",
-      "eta": "2026-12-13T11:25Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T08:48Z",
-      "result": "",
+      "result": "J5749 Chief publication review verified complete deliverable 672ad3868a merged via PR1963 at ad49f0a04f55868ddf013be3fcbb484557b12de0. Existing desk ruling 7669272054 preserved: exact Wells starts accepted, Morton FIX. This closes only the completed review and its publication hold. Producer J5730 remains blocked to 12:00Z; J5747 still depends on J5748 independent acceptance after J5754 repair. No video or stage PASS.",
       "history": [
         {
           "at": "2026-12-13T08:48Z",
@@ -533752,6 +533752,11 @@
           "at": "2026-12-13T09:25Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T09:25Z",
+          "by": "codex",
+          "what": "done: J5749 Chief publication review verified complete deliverable 672ad3868a merged via PR1963 at ad49f0a04f55868ddf013be3fcbb484557b12de0. Existing desk ruling 7669272054 preserved: exact Wells starts accepted, Morton FIX. This closes only the completed review and its publication hold. Producer J5730 remains blocked to 12:00Z; J5747 still depends on J5748 independent acceptance after J5754 repair. No video or stage PASS."
         }
       ],
       "remaining_action": "Publish completed review records through Claude Code privacy review",
@@ -533769,7 +533774,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "ad49f0a04f55868ddf013be3fcbb484557b12de0"
     },
     {
       "id": "J5747",
