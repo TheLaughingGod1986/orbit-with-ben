@@ -524236,6 +524236,11 @@
           "at": "2026-12-13T21:45Z",
           "by": "relay",
           "what": "condition verification queued: J5821"
+        },
+        {
+          "at": "2026-12-13T21:51Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-14T03:55:00Z"
         }
       ],
       "remaining_action": "J5641 FIX: J5665 reconciles holds, Newton interval and 0.353s threshold; J5666 decides acceptance. Prior privacy publication hold remains separate. Ruling: PR 1933.",
@@ -524265,12 +524270,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "UNMET (J5796, 13 Dec 15:45Z): OWB draft PR #1937 (J5624 ruling, head 0460a73c963f) open, not merged; J5666 final acceptance still open/unclaimed; OWB PR #1924 (head 9d98eac857b6) and HOS PR #1031 (head 970cc48fca4e) open, unmerged. Chief: merge #1937, then after J5666 accepts: jobs.py reopen J5624 + done.",
-        "check_at": "2026-12-13T22:45:50+00:00",
-        "last_recheck": "J5796",
-        "checked_at": "2026-12-13T15:41:02+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5821"
+        "condition": "UNMET (J5821, 13 Dec 21:55Z): only OWB draft PR #1937 (J5624 ruling record, head 0460a73c963f) remains open, not merged. Now MET: J5666 done 19:50Z (Chief acceptance, ruling PR 1982 merged a3c95240); OWB PR #1924 merged 720d3d4c; HOS PR #1031 merged cb62e71e. Chief: merge #1937 (or rule it superseded by #1982), then jobs.py reopen J5624 + done.",
+        "check_at": "2026-12-14T03:55:00Z",
+        "last_recheck": "J5821",
+        "checked_at": "2026-12-13T21:51:10+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
