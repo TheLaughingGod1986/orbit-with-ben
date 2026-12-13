@@ -534363,9 +534363,14 @@
           "at": "2026-12-13T09:27Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: Repair delivered (J5754 done, PR1060 head e5afdfee, driver df213a8e); no independent acceptance recorded: PR1060 has 0 reviews, no acceptance job in queue"
+        },
+        {
+          "at": "2026-12-13T09:28Z",
+          "by": "claudecode",
+          "what": "step 3 of 3 done: J5748 wait recorded NOT MET, last_recheck J5755, next check 15:30Z"
         }
       ],
-      "remaining_action": "Recording the unmet condition on J5748",
+      "remaining_action": "none",
       "kind": "review",
       "recheck_of": "J5748",
       "due": "2026-12-13T10:13:02+00:00",
@@ -534379,16 +534384,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-13T09:27Z",
+        "at": "2026-12-13T09:28Z",
         "by": "claudecode",
         "plan": [
           "Read J5748/J5754 state",
           "Check repaired code + acceptance",
           "Record recheck"
         ],
-        "note": "Repair delivered (J5754 done, PR1060 head e5afdfee, driver df213a8e); no independent acceptance recorded: PR1060 has 0 r"
+        "note": "J5748 wait recorded NOT MET, last_recheck J5755, next check 15:30Z"
       },
       "taskKeys": [
         "HOS:011"
