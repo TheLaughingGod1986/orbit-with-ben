@@ -507095,13 +507095,13 @@
       "stage": "edit",
       "after": "J5442",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
+      "status": "open",
+      "by": "",
       "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-11T00:46Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j5443-chief-review codex/j5443-chief-review",
+      "result": "",
       "history": [
         {
           "at": "2026-12-11T00:46Z",
@@ -507252,6 +507252,11 @@
           "at": "2026-12-12T14:17Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-12T18:00:00Z"
+        },
+        {
+          "at": "2026-12-13T00:34Z",
+          "by": "codex",
+          "what": "reopened: Chief J5685: J5577 completed; publication condition MET. PR474 c81bed4766e2bf30199060418bddbcc717ab5e09 and PR472 182a0035b786f8f8cb3148dd08624e95db37f568 are on main. Existing exact-file internal-watch edit PASS stands; fresh NAS v01d SHA256 53c46ce5a911f3ebbee956d92f65e46a9c35df85ac5c393f4e25cf4aed67b38f and sidecar hash match. Resume only checksum-verified internal delivery and jobs.py awaits by 23 Dec. Do not rebuild approved picture/audio. Ben must approve before upload; no spend, upload, schedule or live change."
         }
       ],
       "remaining_action": "Await publication of the accepted P-38 review, then deliver the exact cut for Ben to watch",
@@ -507260,15 +507265,7 @@
       "plain": "Builds the finished P-38 film for Ben to watch once its narration fix is in",
       "taskKeys": [
         "WW2:019"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "NOT MET (claudecode J5585, 12 Dec 14:2xZ): J5577 review record e41f698 is published as WW2 PR #474 but PR #474 is still OPEN (not merged); J5577 itself is still blocked awaiting elected Chief merge of #474 and release. Repair PR472 merged at 182a003; v01d SHA256 53c46ce5a911f3ebbee956d92f65e46a9c35df85ac5c393f4e25cf4aed67b38f. Resume checksum-verified internal watch delivery only after PR #474 lands and Chief checks deliverable. Ben must approve before upload.",
-        "check_at": "2026-12-12T18:00:00Z",
-        "last_recheck": "J5585",
-        "checked_at": "2026-12-12T14:17:53+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J5444",
