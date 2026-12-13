@@ -111,6 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5737 | mini | blocked | claudecode | – | 011 picture · for claudecode · chart · HOS 011: Correct geometry guide contacts and pose | J5734 |
 | J5739 | mini | blocked | codex | – | 015 upload · studio · FOH 015: assess completed 12-13 Dec stranger traffic after sparse seven-day read |  |
 | J5740 | macbook | open | – | – | assembly · J5650 follow-up: reconcile both MacBook HOS writers and arm ancestry guards |  |
+| J5741 | cloud | open | – | – | assembly · J5650 follow-up: cloud fresh-clone acknowledgement before HOS writes |  |
 
 Recently finished:
 

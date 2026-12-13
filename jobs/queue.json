@@ -1,5 +1,5 @@
 {
-  "next_id": 5741,
+  "next_id": 5742,
   "jobs": [
     {
       "id": "J0001",
@@ -533183,6 +533183,37 @@
       "due": "2026-12-13T10:00:00Z",
       "kind": "assembly",
       "plain": "Updates both laptop copies of History of Science after the privacy repair and checks they cannot restore the old history"
+    },
+    {
+      "id": "J5741",
+      "title": "J5650 follow-up: cloud fresh-clone acknowledgement before HOS writes",
+      "needs": "cloud",
+      "repo": "hos",
+      "body": "J5650 follow-up for Claude cloud only. HOS repair accepted for remote heads/tags and Mini writers; records PR #1058 merged at bd12702bb8bf0ce55d8cbe3bd07bed765177c637. Honour the 12 Dec cloud acknowledgement: no HOS writes from an old clone. Start from a fresh clone after the repair, preserving any unexpected local edits privately before retiring an old clone. Verify main includes the records merge, no heads/tags reach e6eb2811, and role identity is configured; no address or fingerprint in output. Record the fresh-clone receipt and acknowledgement on HOS desk and this job. No push from an old clone, no rewrite, no GitHub merge API. J5650 remains held pending this acknowledgement and both MacBook-slot guard/migration receipts. The existing support draft is for Ben to send himself; do not send it as him. Once all writer receipts pass, the elected Chief closes J5650 and tells Ben the email-push-block setting can be enabled. Do not conflate support-cache purge with the completed heads/tags repair.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-13T08:23Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T08:23Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify a fresh cloud copy and record its safe writing identity",
+      "due": "2026-12-13T10:00:00Z",
+      "kind": "assembly",
+      "plain": "Checks the cloud copy of History of Science starts from the repaired history",
+      "cloud_only": true
     }
   ],
   "focus": [
