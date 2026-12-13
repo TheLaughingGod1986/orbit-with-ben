@@ -530449,9 +530449,14 @@
           "at": "2026-12-13T04:56Z",
           "by": "claudecode",
           "what": "step 1 of 2 done: J5668 still blocked (04:17Z parked for Chief: 32/38 rows need new pixels; condition rechecked 04:40Z, next 16:00Z). NOT MET."
+        },
+        {
+          "at": "2026-12-13T04:57Z",
+          "by": "claudecode",
+          "what": "step 2 of 2 done: wait J5678 --recheck J5710 recorded (84f1903874), check_at 16:00Z"
         }
       ],
-      "remaining_action": "Record recheck on J5678",
+      "remaining_action": "Finish",
       "kind": "review",
       "recheck_of": "J5678",
       "due": "2026-12-13T05:55:31+00:00",
@@ -530465,15 +530470,15 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 2,
-        "at": "2026-12-13T04:56Z",
+        "at": "2026-12-13T04:57Z",
         "by": "claudecode",
         "plan": [
           "Check J5668 state",
           "Record recheck"
         ],
-        "note": "J5668 still blocked (04:17Z parked for Chief: 32/38 rows need new pixels; condition rechecked 04:40Z, next 16:00Z). NOT "
+        "note": "wait J5678 --recheck J5710 recorded (84f1903874), check_at 16:00Z"
       },
       "taskKeys": [
         "HOS:011"
