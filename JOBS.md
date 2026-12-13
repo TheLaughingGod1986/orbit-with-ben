@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537, J5759.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -116,10 +116,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5753 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5757 | macbook | open | – | – | assembly · MacBook: move both History of Science clones onto the repaired history and arm the old-commit guard (J5650 follow-up) |  |
 | J5758 | mini | claimed | codex | 2026-12-13T11:49Z | assembly · Block GitHub's merge button/API for every agent CLI on the Mini and MacBook (it stamps Ben's address) |  |
-| J5759 | mini | claimed | gemini | 2026-12-13T11:50Z | studio · Betelgeuse long vP1BbqZ_dnM: move its Private schedule from today 18:00 to Wed 23 Dec 18:00 London (red lane), with its Buffer posts |  |
 
 Recently finished:
 
+- J5759 done: Betelgeuse long vP1BbqZ_dnM: move its Private schedule from today 18:00 to Wed 23 Dec 18:00 London (red lane), with its Buffer posts (done)
 - J5756 done: Verify condition for J5624 (done)
 - J5755 done: Verify condition for J5748 (done)
 - J5754 done: HOS 011 make pre-Create receipt directory durable (Repaired the pre-Create receipt durability path (NOT accepted). persist_pre_create: no-clobber, then the unchanged base.immutable_bytes write, F_FULLFSYNC, parent-dir and evidence-dir chain sync, exact readback; every failure raises GuardError with no Create and leaves a trace that recovery_check stops on. Driver SHA256 df213a8eb38eb027c5f00f7235e6ba034a03afd29c915ebbd4c44eb019a3557b; base aa1a5116 unchanged (helper bound in jobs/reviews/J5743/J5754_BINDING.json). test_durability.py 19/19 (6/19 fail on the old driver), producer 12/12, J5748 replay.py 9/9 (fsyncs file,file,directory; callback 0 on dir-sync failure). Offline only; no Flow/CDP/Create/spend. Needs a new independent non-producer Chief acceptance; J5744/J5747 and film holds unchanged; P4 receipt stays NOT RECOVERABLE.)
@@ -129,4 +129,3 @@ Recently finished:
 - J5746 done: Chief decision on J5730 sibling starts (J5749 Chief publication review verified complete deliverable 672ad3868a merged via PR1963 at ad49f0a04f55868ddf013be3fcbb484557b12de0. Existing desk ruling 7669272054 preserved: exact Wells starts accepted, Morton FIX. This closes only the completed review and its publication hold. Producer J5730 remains blocked to 12:00Z; J5747 still depends on J5748 independent acceptance after J5754 repair. No video or stage PASS.)
 - J5745 done: Publish J5742 via Claude Code after privacy review (95a013f039) (Chief ruling: records publication accepted. Full four-file diff matches desk ruling 7669088216. PR1061 exact head 95a013f039 merged to main as 077571d603e8ae28dd07a79347e2410710805613 with role identity; GitHub confirms merged. Local check_all PASS; hosted no-desk-close/no-media/tests SUCCESS; identity scan clean. J5729 remains held. Next J5748 independently accepts J5743 driver before J5744 Create; Squire guide review separate. No film PASS, generation or spend.)
 - J5743 done: HOS 011 Squire guide and missing receipt repair (HOS draft PR #1060 for independent non-producer review (not merged). P4:09b pre-Create accounting snapshot NOT RECOVERABLE (lost in-memory on post-Create crash; no contemporaneous record; PLAN 07:45 and P5 07:49 reads listed as not-the-snapshot). Driver fixed: immutable snapshot before each Create, write failure stops before Create, crash traces stop batch; 12/12 tests PASS. Squire guide v03 labelled+clean on NAS 04_Generated-Clips/J5743_squire_guide_v03 (5/5 hashes), 10/10 clean-guide checklist, full literal brief v04 (Liston byte-identical). No generation/attachment/Create; GBP 0, credits 0. Note: J5742 CHIEF_REVIEW.md/STILL_DECISIONS.json were not yet published when I worked; built from the brief.)
-- J5742 done: Independent Chief review of J5729 surgery starts (Completed review and publication verified by J5745: HOS PR1061 head 95a013f039 merged as 077571d603. Existing desk ruling 7669088216 unchanged: Long KEEP start only; Squire and Simpson FIX. J5729 remains held with 11:00Z verification; J5748 independent code acceptance precedes J5744, whose 14:00Z dependency check remains. Separate Squire guide review required. No film-stage PASS or downstream release.)
