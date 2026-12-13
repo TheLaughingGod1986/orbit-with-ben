@@ -527269,13 +527269,13 @@
       "stage": "vo",
       "after": "J5675",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-13T03:07Z",
-      "eta": "2026-12-13T05:07Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T23:02Z",
-      "result": "",
+      "result": "Recording/evidence handoff complete only under J5696 ruling; PR1043 merged 834c7416f423ae6d89f65f8c8006f25cd9b64236. NO VO PASS: word checks remain FAIL/conflicting. Dependent independent J5677 must review exact hashes, missing-that/Letheon conflicts, pace and splice continuity. J5678/J5669/J4643/J4644 remain gated on acceptance and Ben watch preserved. No extra spend or live changes.",
       "history": [
         {
           "at": "2026-12-12T23:02Z",
@@ -527331,6 +527331,11 @@
           "at": "2026-12-13T03:07Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T03:08Z",
+          "by": "codex",
+          "what": "done: Recording/evidence handoff complete only under J5696 ruling; PR1043 merged 834c7416f423ae6d89f65f8c8006f25cd9b64236. NO VO PASS: word checks remain FAIL/conflicting. Dependent independent J5677 must review exact hashes, missing-that/Letheon conflicts, pace and splice continuity. J5678/J5669/J4643/J4644 remain gated on acceptance and Ben watch preserved. No extra spend or live changes."
         }
       ],
       "remaining_action": "Privacy-review and publish J5676 commit 6f7224c325 via J5696 (Claude Code) and Chief PR merge, then run independent J5677 VO review on word-check conflicts",
@@ -527346,7 +527351,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1043"
     },
     {
       "id": "J5677",

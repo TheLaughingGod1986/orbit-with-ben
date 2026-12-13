@@ -104,7 +104,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5666 | any | open (after J5665) | – | – | chief · J5624: final acceptance after evidence reconciliation |  |
 | J5668 | mini | open (after J5684) | – | – | 011 picture · for claudecode · assembly · HOS 011: Correct the 38 scoped scene windows with cleared media | J5661 |
 | J5669 | mini | open (after J5678) | – | – | 011 picture · for codex · qa · HOS 011: Independently accept corrected windows and combined cues | J4643 |
-| J5676 | mini | claimed | codex | 2026-12-13T05:07Z | 011 vo · vo · HOS 011: Record only the locked replacement anesthesia opening | J5663 |
 | J5677 | mini | open (after J5676) | – | – | 011 vo · review · HOS 011: Accept the replacement anesthesia opening VO | J5663 |
 | J5678 | mini | open (after J5677) | – | – | 011 picture · for claudecode · assembly · HOS 011: Retime anesthesia opening and downstream cues after accepted VO | J5663 |
 | J5684 | gemini | open (after J5667) | – | – | 011 picture · facts · HOS 011: Correct scene reference evidence after J5667 review | J5667 |
