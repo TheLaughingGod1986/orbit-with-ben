@@ -530065,17 +530065,22 @@
           "at": "2026-12-13T04:38Z",
           "by": "claudecode",
           "what": "step 1 of 6 done: Inputs read (PR1047 9fe99035, J5684 rulings, J5667 v02). Reference stills located + hashed: DSC04197, L0057829, M0003436. Checkpoint /Volumes/MiniWork/scratch/j5706-request-v02/CHECKPOINT_v01.md"
+        },
+        {
+          "at": "2026-12-13T04:39Z",
+          "by": "claudecode",
+          "what": "step 2 of 6 done: Ref comparisons (stills): P4:08a, P4:09b, P5:02a, P5:07b, P5:15a visible mismatch vs DSC04197/L0057829/L0058154/M0003436 -> replace; P4:09a reference-unresolved (DSC04197 shows no base panels) -> no-change option for J5669"
         }
       ],
-      "remaining_action": "Row-specific reference comparisons, then still briefs, Flow price read and v02 PR",
+      "remaining_action": "Write per-row reference map and start-still briefs, Flow price read, v02 PR",
       "due": "2026-12-13T18:00:00Z",
       "for": "claudecode",
       "kind": "review",
       "plain": "Check which surgery scenes need rebuilding and prepare exact replacement instructions",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 6,
-        "at": "2026-12-13T04:38Z",
+        "at": "2026-12-13T04:39Z",
         "by": "claudecode",
         "plan": [
           "Read PR1047, J5661, J5667 facts, J5684 review",
@@ -530085,7 +530090,7 @@
           "Flow prices/balance read-only + new caps",
           "v02 manifest, tests, J5662 handoff PR"
         ],
-        "note": "Inputs read (PR1047 9fe99035, J5684 rulings, J5667 v02). Reference stills located + hashed: DSC04197, L0057829, M0003436"
+        "note": "Ref comparisons (stills): P4:08a, P4:09b, P5:02a, P5:07b, P5:15a visible mismatch vs DSC04197/L0057829/L0058154/M0003436"
       },
       "taskKeys": [
         "HOS:011"
