@@ -1,2043 +1,2052 @@
 {
-  "schemaVersion": 1,
-  "updatedAt": "2026-12-12T19:21Z",
-  "about": "Topic score (Ben, 30 Nov 2026): search, competition and busy, 2 points each, out of 6. Needs 6 to pass; 5 only with an angle fewer than five recent videos used; 4 or less is not made. Search and competition: vidIQ keyword research on the searched name. Busy: English long videos (over 4 min) on the topic per day over the last 7 days (vidIQ YouTube search, newest first); a 100k+ subscriber channel's long film on it in those 7 days scores 0. searchMonthly null with belowFloor true means vidIQ shows under 750 (unmeasured), which scores 0. Lane checks 7 days and 48 hours before air replace the busy number. The board's Score tab reads this through scripts/scorecard.py, which adds each video's 48-hour result from the channel's Studio read. Rules: ww2-channel 00_Brand/PLAYBOOK.md section 7 step 5; HOS and Orbit studio/RULES.md.",
-  "rules": {
-    "searchPass": 10000,
-    "searchNear": 5000,
-    "competitionPass": 50,
-    "competitionNear": 55,
-    "busyPass": 3,
-    "busyNear": 6,
-    "passMark": 6,
-    "launchStrong": 1000,
-    "launchFlat": 300
-  },
-  "items": [
-    {
-      "id": "WW2:001",
-      "channel": "ww2",
-      "film": "001",
-      "title": "Mulberry Harbours",
-      "phrase": "mulberry harbour",
-      "air": "2026-11-22",
-      "videoId": "ek9F61FVYqY",
-      "score": {
-        "at": "2026-11-30",
-        "searchMonthly": 20377,
-        "competition": 45,
-        "busyPerDay": 3.0,
-        "bigChannel": false,
-        "basis": "Scored after launch: busy is the 2 days either side of air (12 English longs in 4 days)."
-      },
-      "outcome": {
-        "reach": {
-          "search": {
-            "window": "7d",
-            "impressions": 80,
-            "ctr": 0
-          },
-          "picks7d": 1904,
-          "note": "7 days 22-28 Nov (J4179): 1,900 Suggested at 0.8% + 4 Browse; 80 Search at 0%."
-        }
-      }
-    },
-    {
-      "id": "WW2:002",
-      "channel": "ww2",
-      "film": "002",
-      "title": "Battle of the Atlantic: the month U-boats lost",
-      "phrase": "battle of the atlantic",
-      "air": "2026-11-24",
-      "videoId": "qfc6EBStOfo",
-      "score": {
-        "at": "2026-11-30",
-        "searchMonthly": 36867,
-        "competition": 53,
-        "busyPerDay": 1.75,
-        "bigChannel": false,
-        "basis": "Scored after launch: busy is the 2 days either side of air (7 English longs in 4 days)."
-      },
-      "outcome": {
-        "reach": {
-          "search": {
-            "window": "7d",
-            "impressions": 22,
-            "ctr": 0
-          },
-          "picks7d": 1449,
-          "note": "7 days 24-30 Nov (J4377): 1,471 impressions, 22 from Search at 0%; the other 1,449 almost all Suggested, at 1.1%."
-        }
-      }
-    },
-    {
-      "id": "WW2:003",
-      "channel": "ww2",
-      "film": "003",
-      "title": "B-29: Why It Cost More Than the Atomic Bomb",
-      "phrase": "b-29 superfortress",
-      "air": "2026-11-28",
-      "videoId": "RqYjADxvJy8",
-      "score": {
-        "at": "2026-11-30",
-        "searchMonthly": 63573,
-        "competition": 44,
-        "busyPerDay": 9.0,
-        "bigChannel": true,
-        "basis": "Scored after launch: 27 English longs in about 3 days around air, two of them from DroneScapes (596k subscribers)."
-      },
-      "outcome": {
-        "impressions48h": null,
-        "note": "3 impressions at 17 h (J4081); the Studio 48-hour read is due 30 Nov 17:00 London.",
-        "reach": {
-          "search": {
-            "window": "7d",
-            "impressions": 17,
-            "ctr": 0
-          },
-          "picks7d": 32,
-          "note": "7 days 28 Nov-4 Dec (J4954): 18 Suggested at 0%, 17 Search at 0%, 14 Browse at 14.3%."
-        }
-      }
-    },
-    {
-      "id": "WW2:004",
-      "channel": "ww2",
-      "film": "004",
-      "title": "WW2 Submarine Torpedoes: Why Perfect Hits Failed",
-      "previousTitles": [
-        "Mark 14 Torpedo: Why Perfect Hits Failed"
-      ],
-      "phrase": "mark 14 torpedo",
-      "retitlePhrase": "ww2 submarine",
-      "air": "2026-12-01",
-      "videoId": "54sAav3iMQw",
-      "score": {
-        "at": "2026-11-30",
-        "searchMonthly": null,
-        "belowFloor": true,
-        "competition": 34,
-        "busyPerDay": 1.2,
-        "bigChannel": false,
-        "basis": "About 11 English longs in 9 days; Shorts on the angle at 14k to 114k views. This launch tests whether search matters."
-      },
-      "note": "7 Dec 2026 (J5071, Ben OK): retitled from 'Mark 14 Torpedo: Why Perfect Hits Failed' to 'WW2 Submarine Torpedoes: Why Perfect Hits Failed' (48 chars); new searched name phrase 'ww2 submarine' (~75,100/mo, competition 41, +56%, vidIQ 7 Dec; 'mark 14 torpedo' and variants under 750/mo; 6 impressions and 0 views in first 5 days). Original launch score kept for 48h calibration; read impressions again 7 days after the change (from 14 Dec 2026).",
-      "outcome": {
-        "reach": {
-          "search": {
-            "window": "48h",
-            "impressions": 6,
-            "ctr": 0
-          },
-          "picks7d": 1,
-          "note": "48 h 30 Nov-1 Dec (J4538): 6 Search, 0 clicks. By 5 days (J4452): 1 Suggested impression; the full 7-day split was not read."
-        }
-      }
-    },
-    {
-      "id": "WW2:005",
-      "channel": "ww2",
-      "film": "005",
-      "title": "St Nazaire Raid: Disguised as a German Warship",
-      "phrase": "st nazaire raid",
-      "air": "2026-12-01",
-      "videoId": "aW1cF9DPcY8",
-      "score": {
-        "at": "2026-11-30",
-        "searchMonthly": 13292,
-        "competition": 48,
-        "busyPerDay": 3.1,
-        "bigChannel": false,
-        "basis": "Our 'bomb ship' hook used by about 8 videos this week."
-      },
-      "laneChecks": [
-        {
-          "at": "2026-11-30",
-          "daysBefore": 2,
-          "busyPerDay": 2.4,
-          "bigChannel": false,
-          "lane": "green",
-          "basis": "About 13 English longs over 4 min in 5.5 days to 30 Nov; largest channel about 3.5k. Hook crowded: 26 of the 50 newest titles use bomb/explosive/rammed; fresh title recommended to Ben (vidIQ 93 vs 92)."
-        },
-        {
-          "at": "2026-12-01",
-          "daysBefore": 0,
-          "busyPerDay": 2.1,
-          "bigChannel": false,
-          "lane": "green",
-          "basis": "Launch-morning check (moved to Tue 1 Dec 17:00, Ben): 15 English 4-20 min videos on the raid 24 Nov-1 Dec, largest channel 2.3k; none use the disguise in the title."
-        }
-      ],
-      "previousTitles": [
-        "St Nazaire Raid: The Ship Turned Into a Bomb"
-      ],
-      "outcome": {
-        "impressions48h": 29,
-        "ctr48h": 0.0,
-        "note": "Studio since-published read at 48 h (J3937, codex, 3 Dec 17:30Z): 29 impressions, 0.0% CTR, 4 views, 3 engaged, 2:10 average viewed (14%). At 17 h it had 15 impressions, 14 from search, 0 Suggested. 4/6 films at 48 h: Mark 14 5 impressions (all search), B-29 11. Suggested did not switch on.",
-        "reach": {
-          "search": {
-            "window": "48h",
-            "impressions": 27,
-            "ctr": 0
-          },
-          "note": "48 h 1-2 Dec (J4714): 27 Search at 0%, 1 Browse, 0 Suggested. 7 days: 89 impressions at 1.1% (J5082), split by source not read."
-        }
-      },
-      "rankChecks": [
-        {
-          "at": "2026-12-09",
-          "phrase": "st nazaire raid",
-          "position": null,
-          "of": 50,
-          "basis": "vidIQ YouTube search, US, relevance, top 50 (9 Dec 01:0xZ): not listed. Page one: 8 of 10 from 100k+ channels; long films of 0.5M-8.2M views."
-        }
-      ]
-    },
-    {
-      "id": "WW2:006",
-      "channel": "ww2",
-      "film": "006",
-      "title": "De Havilland Mosquito: Why It Was Made of Wood",
-      "phrase": "de havilland mosquito",
-      "air": "2026-12-12",
-      "videoId": "9YeKm3e2xto",
-      "score": {
-        "at": "2026-12-07",
-        "searchMonthly": 14972,
-        "competition": 45,
-        "busyPerDay": 4.1,
-        "bigChannel": false,
-        "topMarkets": "none",
-        "basis": "Monday re-score, 7 Dec (vidIQ 'de havilland mosquito'; busy from the latest lane check)."
-      },
-      "note": "3 Dec: held under the 6/6 rule. Renames tried: 'de havilland mosquito' <750 (comp 45), 'mosquito bomber' <750 (44), 'wooden wonder mosquito' <750 (17). No name reaches 6/6; unscheduled, kept Private. 7 Dec: 6/6 again; scheduled Sat 12 Dec by the FOH weekly check (first ready, first out).",
-      "score_previous": {
-        "at": "2026-11-30",
-        "searchMonthly": null,
-        "belowFloor": true,
-        "competition": 48,
-        "busyPerDay": 4.1,
-        "bigChannel": false,
-        "basis": "Shorts on our 'why wood' hook at 23k to 106k views this week."
-      },
-      "laneChecks": [
-        {
-          "at": "2026-12-07",
-          "daysBefore": 5,
-          "busyPerDay": 2.57,
-          "busyRealPerDay": 0.29,
-          "bigChannel": false,
-          "lane": "green",
-          "basis": "FOH weekly check (Chief, 7 Dec 18:30Z): vidIQ 'de havilland mosquito' medium (10) + long (8), 30 Nov-7 Dec. Dedicated English Mosquito longs from 1k+ channels: WWII Soldier Untold 2.2k (Tsetse cannon, 4 Dec) and WW2 Prison Camps 2.9k (night fighters, 7 Dec) = 0.29/day. Excluded: model-kit builds (Maple Models 2.2k, Japanese kit), museum visits, Spanish/Swedish films, the Manston crash film (420 subs), sub-1k channels incl. 'Why the Mosquito Was Built from Wood' (1 sub). No 100k+ channel. Hook: 'made of / built from wood' in 3-4 titles this week: check again at 2 days."
-        },
-        {
-          "at": "2026-12-10",
-          "daysBefore": 2,
-          "busyRealPerDay": 0.8,
-          "busyPerDay": 5.08,
-          "bigChannel": false,
-          "lane": "green",
-          "basis": "2-day check (airs Sat 12 Dec). vidIQ 'de havilland mosquito' newest first, 50 results over 3.7 days: 3 English longs from 1k+ channels (Vintage Planes 12.8k, Zenit Curioso 1k, WW2 Prison Camps 3k), none from a 100k+ channel. Hook check: 'wood/wooden' in 24 titles since 6 Dec, mostly Shorts and channels under 1k; vidIQ title score current 93 vs 'Why Balsa Beat Aluminium' 77 and 'Built in Furniture Workshops' 83, so the title stays."
-        },
-        {
-          "at": "2026-12-12",
-          "daysBefore": 0,
-          "busyPerDay": 4.37,
-          "busyRealPerDay": 0.97,
-          "bigChannel": false,
-          "lane": "green",
-          "basis": "Launch-morning check (Chief sweep 09:41, airs today 17:00 London). vidIQ 'de havilland mosquito', videos, newest first, since 5 Dec: 50 results over 4.1 days, 18 over 4 min. 4 from 1k+ channels, but only one is an English Mosquito film (Vintage Planes 12.9k, 9 Dec); the others are a Comet film (Thomas Relives History 36.9k), a diecast model review (7.4k) and a Spanish film (3.3k). None from a 100k+ channel. 'Mosquito made of wood' appears in a 31 s Short (One Last Detail, 33 subs, today), not a long."
-        }
-      ]
-    },
-    {
-      "id": "WW2:015",
-      "channel": "ww2",
-      "film": "015",
-      "title": "Higgins Boat: How 23,000 Plywood Hulls Made D-Day",
-      "phrase": "higgins boat",
-      "air": "2026-12-05",
-      "score": {
-        "at": "2026-11-30",
-        "searchMonthly": 21237,
-        "competition": 40,
-        "busyPerDay": 2.3,
-        "bigChannel": false
-      },
-      "laneChecks": [
-        {
-          "at": "2026-12-01",
-          "daysBefore": 7,
-          "busyPerDay": 1.2,
-          "bigChannel": false,
-          "lane": "green",
-          "basis": "7-day check: 9 English Higgins boat videos of 4-20 min, 24 Nov-1 Dec (vidIQ, newest first); largest English channel 1.3k (Spanish CurioPulso 3.1k). Hook: one rival uses our angle ('How America Built 23,000 Landing Craft So Fast — And Why They Were Made of Plywood', Warship Archives, 43 subs, 19 views); 3 use 'Eisenhower said he won the war'. Title kept; re-check at the 2-day hook check (6 Dec)."
-        },
-        {
-          "at": "2026-12-05",
-          "daysBefore": 0,
-          "busyPerDay": 2.6,
-          "busyRealPerDay": 0.29,
-          "bigChannel": false,
-          "lane": "green",
-          "basis": "Launch-day check (Chief, 5 Dec 01:20Z) for Ben's move to Sat 5 Dec 17:00: vidIQ 'higgins boat' medium + long, newest first, 28 Nov-5 Dec. 18 on-topic uploads (2.6/day); English longs from 1k+ channels: Untold Battlefield 1.3k (28 Nov) and The Explainator 2.5k (30 Nov) = 0.29/day (War Documents 19.1k Guadalcanal rescue film excluded, not our subject). No 100k+ channel. Format wave: 6 'Every position inside a Higgins boat ranked' films, not our hook. Hook check: no title in 7 days uses 'plywood' or '23,000' (1 in 14 days); title kept."
-        }
-      ],
-      "videoId": "FY9D-R2ORPo",
-      "outcome": {
-        "reach": {
-          "search": {
-            "window": "48h",
-            "impressions": 51,
-            "ctr": 0
-          },
-          "note": "48 h 5-6 Dec (J4893): 51 Search, 0 clicks; 1 Browse, 0 Suggested. Day-7 read due 12 Dec."
-        }
-      },
-      "rankChecks": [
-        {
-          "at": "2026-12-09",
-          "phrase": "higgins boat",
-          "position": null,
-          "of": 50,
-          "basis": "vidIQ YouTube search, US, relevance, top 50 (9 Dec 01:0xZ): not listed. Page one: 4 of 10 from channels under 50k, 5 of 10 over 3 years old."
-        },
-        {
-          "at": "2026-12-12",
-          "phrase": "higgins boat",
-          "position": null,
-          "of": 50,
-          "basis": "7 days after publish (5 Dec). vidIQ YouTube search, US, relevance, 50 results: FY9D-R2ORPo not in the top 50."
-        },
-        {
-          "at": "2026-12-12",
-          "phrase": "how did the higgins boat win d-day",
-          "position": 21,
-          "of": 50,
-          "basis": "7 days after publish. vidIQ YouTube search, US, relevance, 50 results: FY9D-R2ORPo at 21."
-        }
-      ]
-    },
-    {
-      "id": "WW2:008",
-      "channel": "ww2",
-      "film": "008",
-      "title": "Operation Mincemeat: One Briefcase Fooled Hitler",
-      "phrase": "the man who never was",
-      "score": {
-        "at": "2026-12-07",
-        "searchMonthly": 11693,
-        "competition": 46,
-        "busyPerDay": null,
-        "bigChannel": false,
-        "topMarkets": "none",
-        "basis": "Monday re-score, 7 Dec (vidIQ 'the man who never was'; busy from the latest lane check)."
-      },
-      "note": "3 Dec score decision (Chief, claude): held at 4/6 under 'the man who never was'. Re-check after 7 Dec; 6/6 if no 100k+ channel posts again.",
-      "score_previous": {
-        "at": "2026-12-03",
-        "searchMonthly": 11666,
-        "competition": 46,
-        "basis": "vidIQ 3 Dec, rename candidate for Operation Mincemeat (was 'operation mincemeat' 175,888/61, IN/PK/BD)."
-      },
-      "laneChecks": [
-        {
-          "at": "2026-12-03",
-          "busyRealPerDay": 0.42,
-          "bigChannel": true,
-          "lane": "red",
-          "basis": "technosaze (117k) posted on topic 30 Nov: busy scores 0 until 7 Dec."
-        }
-      ]
-    },
-    {
-      "id": "WW2:009",
-      "channel": "ww2",
-      "film": "009",
-      "title": "Operation Pedestal: How SS Ohio Reached Malta",
-      "phrase": "operation pedestal",
-      "air": "",
-      "score": {
-        "at": "2026-12-07",
-        "searchMonthly": 14439,
-        "competition": 60,
-        "busyPerDay": null,
-        "bigChannel": false,
-        "topMarkets": "none",
-        "basis": "Monday re-score, 7 Dec (vidIQ 'operation pedestal'; busy from the latest lane check)."
-      },
-      "score_previous": {
-        "at": "2026-12-03",
-        "searchMonthly": 11121,
-        "competition": 60,
-        "basis": "vidIQ 3 Dec 19:50."
-      },
-      "laneChecks": [
-        {
-          "at": "2026-12-03",
-          "busyRealPerDay": 0.43,
-          "bigChannel": false,
-          "lane": "green",
-          "basis": "vidIQ 'siege of malta', 4-20 min, last 7 days: 29 results, 3 English longs from 1k+ channels; no 100k+ channel."
-        }
-      ],
-      "note": "3 Dec 19:55 Chief correction (claude): held at 4/6 under 'operation pedestal' (competition 60). The 'siege of malta' rename failed the search-intent check. Sat 12 Dec cleared.",
-      "rejected_rename": {
-        "phrase": "siege of malta",
-        "searchMonthly": 61201,
-        "competition": 44,
-        "at": "2026-12-03",
-        "why": "Search intent: the top results and autocomplete are mostly the 1565 Ottoman siege and a film (J4621, ww2 PR #287). 'siege of malta ww2' and 'malta ww2' under 750; 'battle of malta' 15,818 at 43 but also mostly 1565."
-      }
-    },
-    {
-      "id": "WW2:010",
-      "channel": "ww2",
-      "film": "010",
-      "title": "Hobart's Funnies: Why D-Day Needed Custom Tanks",
-      "phrase": "hobart's funnies",
-      "air": "",
-      "score": {
-        "at": "2026-12-07",
-        "searchMonthly": null,
-        "competition": 61,
-        "busyPerDay": 0.4,
-        "bigChannel": false,
-        "topMarkets": "none",
-        "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'hobart's funnies' under 750 searches a month, competition 61, top markets none. Busy from the latest lane check."
-      },
-      "note": "3 Dec score decision (Chief, claude): held, no date. Every name under 750 searches a month ('hobarts funnies', 'd day tanks'), so the most it can reach is 4/6.",
-      "score_previous": {
-        "at": "2026-11-30",
-        "searchMonthly": null,
-        "belowFloor": true,
-        "competition": 40,
-        "busyPerDay": 0.4,
-        "bigChannel": false,
-        "basis": "A 550k channel's 44-minute Royal Engineers film on 25 Nov (over 7 days old by air)."
-      }
-    },
-    {
-      "id": "WW2:011",
-      "channel": "ww2",
-      "film": "011",
-      "title": "P-51 Mustang: Why It Needed a British Engine",
-      "phrase": "p-51 mustang",
-      "air": null,
-      "score": {
-        "at": "2026-12-10",
-        "searchMonthly": 109082,
-        "competition": 66,
-        "busyPerDay": 7.3,
-        "bigChannel": false,
-        "topMarkets": "US 14%, IT 11%, BD 9%",
-        "basis": "Thursday re-check, 10 Dec (vidIQ 'p-51 mustang' 109,082 a month at competition 66; busy from today's lane check)."
-      },
-      "laneChecks": [
-        {
-          "at": "2026-12-03",
-          "busyRealPerDay": 2.75,
-          "bigChannel": false,
-          "lane": "green",
-          "basis": "vidIQ 'p51 mustang', last 7 days: 15 English longs from 1k+ channels over 5.45 days; no 100k+ channel."
-        },
-        {
-          "at": "2026-12-06",
-          "daysBefore": 6,
-          "busyRealPerDay": 1.9,
-          "bigChannel": true,
-          "lane": "red",
-          "basis": "Check for a move to Sat 12 Dec (Chief, 6 Dec 02:50Z): vidIQ 'p51 mustang' medium + long, 29 Nov-6 Dec. WW2 Records (187k) posted a 28-min Mustang long on 2 Dec, so red today; it leaves the 7-day window on 9 Dec, before 12 Dec. Honor Warriors (7.2k) posted six Mustang longs this week, incl. 'A British Test Pilot Flew America's Unwanted Fighter' (5 Dec), close to our hook. Re-check at 2 days (10 Dec) and on launch morning; fall back to Tue 15 or Tue 22 Dec if still red.",
-          "bigChannelUntil": "2026-12-09"
-        },
-        {
-          "at": "2026-12-10",
-          "daysBefore": 9,
-          "busyRealPerDay": 6.0,
-          "busyPerDay": 9.6,
-          "bigChannel": true,
-          "lane": "red",
-          "basis": "Thursday re-check for the conditional Sat 19 Dec slot. vidIQ 'p-51 mustang' newest first, 50 results over 0.8 days: 5 English longs from 1k+ channels (games and simulators excluded), including TJ3 History (321k) 'The Legendary Saga of a P-51 Triple Ace' on 9 Dec. Red, and the score is still 4/6, so Mustang stays held Private with no date."
-        }
-      ],
-      "note": "Held 10 Dec: the Thursday re-check scored 4/6 again (competition 66) and the lane is red, so it does not take Sat 19 Dec (Rule 6: only 6/6 films publish). Kept Private; re-scored each Monday.",
-      "score_previous": {
-        "at": "2026-11-30",
-        "searchMonthly": 12586,
-        "competition": 44,
-        "busyPerDay": 7.3,
-        "bigChannel": false,
-        "basis": "Noisy count: model kits, flight sims and edits share the name."
-      }
-    },
-    {
-      "id": "WW2:012",
-      "channel": "ww2",
-      "film": "012",
-      "title": "Liberty Ships: How America Built One in 4 Days",
-      "phrase": "liberty ships",
-      "air": null,
-      "score": {
-        "at": "2026-12-07",
-        "searchMonthly": 25094,
-        "competition": 43,
-        "busyPerDay": 8.3,
-        "bigChannel": false,
-        "topMarkets": "IN 30%, VN 20%, LK 10%",
-        "basis": "Monday re-score, 7 Dec (vidIQ 'liberty ships'; busy from the latest lane check). US volume not reported; fails the English-audience check on today's top markets."
-      },
-      "laneChecks": [
-        {
-          "at": "2026-12-03",
-          "busyRealPerDay": 0.58,
-          "bigChannel": false,
-          "lane": "green",
-          "basis": "vidIQ 'liberty ships', last 7 days: 4 English longs from 1k+ channels; no 100k+ channel."
-        }
-      ],
-      "note": "3 Dec score decision (Chief, claude): 6/6. Keeps Sat 26 Dec 17:00; narration waits on J4461's script read only. 8 Dec (Chief, claude): taken off Sat 26 Dec: fails the English-audience check (IN 30%, VN 20%, LK 10% on top, so the US is under ~2,500 a month, below the 3,000 pass). Held, no date.",
-      "score_previous": {
-        "at": "2026-11-30",
-        "searchMonthly": 24561,
-        "competition": 43,
-        "busyPerDay": 8.3,
-        "bigChannel": false,
-        "basis": "Our 'built in 4 days' hook is hot this week."
-      }
-    },
-    {
-      "id": "WW2:013",
-      "channel": "ww2",
-      "film": "013",
-      "title": "Ghost Army WW2: 93-Pound Tanks Fooled Germany",
-      "phrase": "ghost army",
-      "score": {
-        "at": "2026-12-07",
-        "searchMonthly": 257280,
-        "competition": 54,
-        "busyPerDay": 3.1,
-        "bigChannel": false,
-        "topMarkets": "US 22%, IN 12%, BR 9%",
-        "basis": "Monday re-score, 7 Dec (vidIQ 'ghost army'; busy from the latest lane check)."
-      },
-      "note": "3 Dec score decision (Chief, claude): held. A 100k+ channel posted on topic 3 Dec and the top markets (DE, IN, KE) fail the audience gate. Re-check after 10 Dec with an English-market name.",
-      "laneChecks": [
-        {
-          "at": "2026-12-03",
-          "busyRealPerDay": 1.33,
-          "bigChannel": true,
-          "lane": "red",
-          "basis": "The Survival Logs (727k) posted 'The Ghost Army — WWII' on 3 Dec: busy scores 0 until 10 Dec."
-        }
-      ],
-      "score_previous": {
-        "at": "2026-11-30",
-        "searchMonthly": 207710,
-        "competition": 44,
-        "busyPerDay": 3.1,
-        "bigChannel": false,
-        "topMarkets": "DE 30%, IN 20%, KE 10%",
-        "basis": "About 39 Shorts a day on it."
-      }
-    },
-    {
-      "id": "WW2:014",
-      "channel": "ww2",
-      "film": "014",
-      "title": "Dambusters: How the Bouncing Bomb Worked",
-      "phrase": "dambusters",
-      "air": "",
-      "score": {
-        "at": "2026-12-07",
-        "searchMonthly": 24533,
-        "competition": 44,
-        "busyPerDay": 3.2,
-        "bigChannel": false,
-        "topMarkets": "none",
-        "basis": "Monday re-score, 7 Dec (vidIQ 'dambusters'; busy from the latest lane check)."
-      },
-      "note": "3 Dec score decision (Chief, claude): held, no date. Best name 'dambusters' 17,186/mo at competition 52 (1 point); 'bouncing bomb' 36,388/48 fails the audience gate (NG, PK, ID); 'operation chastise' 3,462; 'dambusters raid' under 750. Most it can reach is 5/6. Re-check competition at each research.",
-      "score_previous": {
-        "at": "2026-11-30",
-        "searchMonthly": 17186,
-        "competition": 52,
-        "busyPerDay": 3.2,
-        "bigChannel": false
-      },
-      "laneChecks": [
-        {
-          "at": "2026-12-12",
-          "daysBefore": 7,
-          "busyPerDay": 3.72,
-          "busyRealPerDay": 1.15,
-          "bigChannel": false,
-          "lane": "green",
-          "basis": "7-day check for the 19 Dec target slot (Chief sweep 14:41; the date still depends on Ben passing v11 by 17 Dec). vidIQ 'dambusters bouncing bomb', videos, newest first, since 5 Dec: 50 results over 3.5 days, 13 over 4 min. 4 from 1k+ channels: SKYIRON 11.5k (English Dambusters documentary, 11 Dec), History capsules 2.9k (English, 10 Dec), plus one Arabic and one Spanish film. None from a 100k+ channel. Hook check: no title uses 'marbles' or 'engineer who', the test title's hook."
-        }
-      ]
-    },
-    {
-      "id": "WW2:017",
-      "channel": "ww2",
-      "film": "017",
-      "title": "Pearl Harbor: How 6 Battleships Returned to War",
-      "phrase": "pearl harbor",
-      "score": {
-        "at": "2026-12-07",
-        "searchMonthly": 1248578,
-        "competition": 60,
-        "busyPerDay": 4.9,
-        "bigChannel": false,
-        "topMarkets": "US 13%, PK 12%, VN 10%",
-        "basis": "Monday re-score, 7 Dec (vidIQ 'pearl harbor'; busy from the latest lane check)."
-      },
-      "note": "3 Dec score decision (Chief, claude): held. 'pearl harbor salvage' under 750 (competition 47); 'pearl harbor' competition 63 with PK/BR/VN markets.",
-      "score_previous": {
-        "at": "2026-11-30",
-        "searchMonthly": 1139337,
-        "competition": 63,
-        "busyPerDay": 4.9,
-        "bigChannel": false,
-        "topMarkets": "PK 15%, BR 13%, VN 12%",
-        "basis": "Salvage-angle search; 7 Dec anniversary week ahead. Swapped with 015 on 30 Nov (J4166): airs 29 Dec."
-      }
-    },
-    {
-      "id": "WW2:016",
-      "channel": "ww2",
-      "film": "016",
-      "title": "Battle of the Bulge: Patton's 133,000-Vehicle Turn",
-      "phrase": "battle of the bulge",
-      "score": {
-        "at": "2026-12-07",
-        "searchMonthly": 229158,
-        "competition": 54,
-        "busyPerDay": 15.6,
-        "bigChannel": true,
-        "topMarkets": "VN 30%, US 13%, NG 7%",
-        "basis": "Monday re-score, 7 Dec (vidIQ 'battle of the bulge'; busy from the latest lane check)."
-      },
-      "note": "3 Dec score decision (Chief, claude): held. Competition 59 and a 100k+ channel in the lane.",
-      "score_previous": {
-        "at": "2026-11-30",
-        "searchMonthly": 210083,
-        "competition": 59,
-        "busyPerDay": 15.6,
-        "bigChannel": true,
-        "topMarkets": "VN 38%, US 13%, IN 9%",
-        "basis": "WW2 Wayfinder (260k subscribers) long film on 29 Nov; 16 Dec anniversary."
-      }
-    },
-    {
-      "id": "WW2:007",
-      "channel": "ww2",
-      "film": "007",
-      "title": "WW2 Floating Dry Docks: Lifting Whole Battleships",
-      "phrase": "ulithi",
-      "air": "",
-      "score": {
-        "at": "2026-12-07",
-        "searchMonthly": null,
-        "competition": 28,
-        "busyPerDay": 0.2,
-        "bigChannel": false,
-        "topMarkets": "none",
-        "basis": "Monday re-score, 7 Dec (vidIQ 'ulithi'; busy from the latest lane check)."
-      },
-      "note": "3 Dec score decision (Chief, claude): held, no date. 'floating dry dock' and 'ulithi' under 750 searches a month, so the most it can reach is 4/6.",
-      "score_previous": {
-        "at": "2026-11-30",
-        "searchMonthly": null,
-        "belowFloor": true,
-        "competition": 28,
-        "busyPerDay": 0.2,
-        "bigChannel": false
-      }
-    },
-    {
-      "id": "OWB:031",
-      "channel": "owb",
-      "film": "031",
-      "title": "What Happens When Earth's Magnetic Field Flips?",
-      "phrase": "earth's magnetic field",
-      "air": "2026-12-02",
-      "score": {
-        "at": "2026-11-30",
-        "searchMonthly": 73971,
-        "competition": 56,
-        "busyPerDay": 4.3,
-        "bigChannel": false,
-        "basis": "Added at its 48-hour lane check. 'earth magnetic field' 69,925/mo at 52; 'magnetic pole flip' 7,005 at 55; vidIQ lists no top markets. Scheduled before the score existed."
-      },
-      "laneChecks": [
-        {
-          "at": "2026-11-30",
-          "daysBefore": 2,
-          "busyPerDay": 4.3,
-          "bigChannel": false,
-          "lane": "amber",
-          "basis": "About 30 English videos over 4 min on Earth's magnetic field, poles or flips, 23-30 Nov (vidIQ, newest first); largest channel 12.4k subscribers. Amber: date kept."
-        },
-        {
-          "at": "2026-12-02",
-          "daysBefore": 0,
-          "busyPerDay": 20,
-          "bigChannel": false,
-          "lane": "red",
-          "basis": "Launch-morning check: about 17 English 4-20 min videos on Earth's magnetic field in 19 hours (1 Dec 14:00 to 2 Dec 09:30; vidIQ caps at 50), mostly faceless 'What if Earth lost its magnetic field' films. Every one is from a channel under 800 subscribers with near-zero views; 0 would count under re-tune (a) (1k+ subscribers or 100+ views). Date kept by the Chief: busy-by-count is the score part the backtest doubts, this film is the Orbit data point for the 3 Dec score decision, and a week back lands on 033's 9 Dec slot."
-        }
-      ],
-      "outcome": {
-        "impressions48h": 29,
-        "ctr48h": 3.4,
-        "note": "First-day check at 48 h (J4502, 4 Dec): 29 impressions, 3.4% click rate, 3 views, 33% average viewed."
-      },
-      "videoId": "G5uMANXHtNU"
-    },
-    {
-      "id": "OWB:028",
-      "channel": "owb",
-      "film": "028",
-      "title": "What Happens When a Star Enters Our Solar System?",
-      "phrase": "gliese 710",
-      "air": "2026-11-29",
-      "videoId": "F-jImX5h7ws",
-      "retro": true,
-      "score": {
-        "at": "2026-11-30",
-        "searchMonthly": 3710,
-        "competition": 60,
-        "busyPerDay": 1.3,
-        "bigChannel": false,
-        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 9 on-topic English longs >4 min (1.3/day; 60 raw English results; largest 7k)."
-      }
-    },
-    {
-      "id": "OWB:032",
-      "channel": "owb",
-      "film": "032",
-      "title": "What Would Happen If You Landed on Titan? (Seas of Liquid Gas)",
-      "phrase": "titan moon",
-      "air": "2026-11-25",
-      "videoId": "T3cBBss1F60",
-      "retro": true,
-      "score": {
-        "at": "2026-11-30",
-        "searchMonthly": 48748,
-        "competition": 45,
-        "busyPerDay": 5.1,
-        "bigChannel": true,
-        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 36 on-topic English longs >4 min (5.1/day; 180 raw English results; 100k+ channel: WKYC Channel 3 (577k))."
-      }
-    },
-    {
-      "id": "OWB:027",
-      "channel": "owb",
-      "film": "027",
-      "title": "What If Earth Stopped Spinning? (It's Already Slowing Down)",
-      "phrase": "what if earth stopped spinning",
-      "air": "2026-11-22",
-      "videoId": "6bbbvfCx6zY",
-      "retro": true,
-      "score": {
-        "at": "2026-11-30",
-        "searchMonthly": 529185,
-        "competition": 68,
-        "busyPerDay": 15.0,
-        "bigChannel": true,
-        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 105 on-topic English longs >4 min (15.0/day; 188 raw English results; 100k+ channel: DJLovesEverything (457k)).",
-        "topMarkets": "IN 25%, PK 18%, VN 6%"
-      }
-    },
-    {
-      "id": "OWB:026",
-      "channel": "owb",
-      "film": "026",
-      "title": "How Far Is the Nearest Star? (You Can't See It, and It Has a Planet)",
-      "phrase": "proxima centauri",
-      "air": "2026-11-15",
-      "videoId": "c5AdqQsnnys",
-      "retro": true,
-      "score": {
-        "at": "2026-11-30",
-        "searchMonthly": 119999,
-        "competition": 57,
-        "busyPerDay": 11.6,
-        "bigChannel": false,
-        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 81 on-topic English longs >4 min (11.6/day; 167 raw English results; largest 94k).",
-        "topMarkets": "US 36%, IN 18%, CM 9%"
-      }
-    },
-    {
-      "id": "OWB:025",
-      "channel": "owb",
-      "film": "025",
-      "title": "Could a Robot Survive on Mars? (One Lasted 14 Years)",
-      "phrase": "opportunity rover",
-      "air": "2026-11-08",
-      "videoId": "Js6EQJ8qDi8",
-      "retro": true,
-      "score": {
-        "at": "2026-11-30",
-        "searchMonthly": 43889,
-        "competition": 50,
-        "busyPerDay": 2.4,
-        "bigChannel": true,
-        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 17 on-topic English longs >4 min (2.4/day; 82 raw English results; 100k+ channel: Beyond The Stars (117k))."
-      }
-    },
-    {
-      "id": "OWB:024",
-      "channel": "owb",
-      "film": "024",
-      "title": "What Happens If You Travel Near Light Speed?",
-      "phrase": "speed of light travel",
-      "air": "2026-11-01",
-      "videoId": "rVqgtkBV3jc",
-      "retro": true,
-      "score": {
-        "at": "2026-11-30",
-        "searchMonthly": 70820,
-        "competition": 36,
-        "busyPerDay": 12.0,
-        "bigChannel": true,
-        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 84 on-topic English longs >4 min (12.0/day; 177 raw English results; 100k+ channel: Space Matters (343k), The Sleepy Scientist (216k) +1 more)."
-      }
-    },
-    {
-      "id": "OWB:023",
-      "channel": "owb",
-      "film": "023",
-      "title": "What Happened to Venus?",
-      "phrase": "planet venus",
-      "air": "2026-10-25",
-      "videoId": "VBaYRPp85Sw",
-      "retro": true,
-      "score": {
-        "at": "2026-11-30",
-        "searchMonthly": 53864,
-        "competition": 46,
-        "busyPerDay": 15.9,
-        "bigChannel": true,
-        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 111 on-topic English longs >4 min (15.9/day; 194 raw English results; 100k+ channel: HISTORY (15.6M), Ridddle (5.8M) +1 more)."
-      }
-    },
-    {
-      "id": "OWB:m09jUdwC5hk",
-      "channel": "owb",
-      "film": "",
-      "title": "How Long Will Anything in Space Last?",
-      "phrase": "how long do things last in space",
-      "air": "2026-10-21",
-      "videoId": "m09jUdwC5hk",
-      "retro": true,
-      "score": {
-        "at": "2026-11-30",
-        "searchMonthly": null,
-        "competition": null,
-        "busyPerDay": 0.0,
-        "bigChannel": false,
-        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 0 on-topic English longs >4 min (0.0/day; 96 raw English results; no 100k+ channels).",
-        "belowFloor": true
-      }
-    },
-    {
-      "id": "OWB:022",
-      "channel": "owb",
-      "film": "022",
-      "title": "Is the Sun Getting Brighter?",
-      "phrase": "sun getting brighter",
-      "air": "2026-10-18",
-      "videoId": "h8HGfyShEHI",
-      "retro": true,
-      "score": {
-        "at": "2026-11-30",
-        "searchMonthly": null,
-        "competition": 25,
-        "busyPerDay": 0.6,
-        "bigChannel": false,
-        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 4 on-topic English longs >4 min (0.6/day; 94 raw English results; largest 7k).",
-        "belowFloor": true
-      }
-    },
-    {
-      "id": "OWB:021",
-      "channel": "owb",
-      "film": "021",
-      "title": "How Long Do Saturn's Rings Have Left?",
-      "phrase": "saturn rings disappearing",
-      "air": "2026-10-11",
-      "videoId": "55AEQwvs36g",
-      "retro": true,
-      "score": {
-        "at": "2026-11-30",
-        "searchMonthly": 8999,
-        "competition": 42,
-        "busyPerDay": 1.0,
-        "bigChannel": false,
-        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 7 on-topic English longs >4 min (1.0/day; 13 raw English results; largest 99k)."
-      }
-    },
-    {
-      "id": "OWB:020",
-      "channel": "owb",
-      "film": "020",
-      "title": "Why You Can't Stand On Jupiter",
-      "phrase": "jupiter surface",
-      "air": "2026-10-04",
-      "videoId": "-jmMROGoZCM",
-      "retro": true,
-      "score": {
-        "at": "2026-11-30",
-        "searchMonthly": 7204,
-        "competition": 40,
-        "busyPerDay": 6.0,
-        "bigChannel": true,
-        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 42 on-topic English longs >4 min (6.0/day; 108 raw English results; 100k+ channel: BRIGHT SIDE Series (393k))."
-      }
-    },
-    {
-      "id": "OWB:019",
-      "channel": "owb",
-      "film": "019",
-      "title": "What Happens During the Milky Way Andromeda Collision?",
-      "phrase": "milky way andromeda collision",
-      "air": "2026-09-24",
-      "videoId": "ojk-dfOpAmw",
-      "retro": true,
-      "score": {
-        "at": "2026-11-30",
-        "searchMonthly": null,
-        "competition": 47,
-        "busyPerDay": 2.9,
-        "bigChannel": false,
-        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 20 on-topic English longs >4 min (2.9/day; 81 raw English results; largest 2k).",
-        "belowFloor": true
-      }
-    },
-    {
-      "id": "OWB:013",
-      "channel": "owb",
-      "film": "013",
-      "title": "Why the Moon Is Slowly Leaving Us — and What Happens When It's Gone",
-      "phrase": "moon moving away from earth",
-      "air": "2026-09-17",
-      "videoId": "2fsQcea-voM",
-      "retro": true,
-      "score": {
-        "at": "2026-11-30",
-        "searchMonthly": 22136,
-        "competition": 53,
-        "busyPerDay": 0.6,
-        "bigChannel": false,
-        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 4 on-topic English longs >4 min (0.6/day; 53 raw English results; largest 1k)."
-      }
-    },
-    {
-      "id": "OWB:007",
-      "channel": "owb",
-      "film": "007",
-      "title": "What Happens If You Get Near a Neutron Star or Pulsar?",
-      "phrase": "neutron star",
-      "air": "2026-09-10",
-      "videoId": "Yk1tLh23rko",
-      "retro": true,
-      "score": {
-        "at": "2026-11-30",
-        "searchMonthly": 205964,
-        "competition": 58,
-        "busyPerDay": 4.7,
-        "bigChannel": false,
-        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 33 on-topic English longs >4 min (4.7/day; 95 raw English results; largest 40k).",
-        "topMarkets": "US 23%, IN 23%, VN 15%"
-      }
-    },
-    {
-      "id": "OWB:006",
-      "channel": "owb",
-      "film": "006",
-      "title": "Could Life Exist Under The Ice Of Europa?",
-      "phrase": "europa ocean",
-      "air": "2026-09-03",
-      "videoId": "NbW5G1BpPY0",
-      "retro": true,
-      "score": {
-        "at": "2026-11-30",
-        "searchMonthly": 25183,
-        "competition": 42,
-        "busyPerDay": 2.9,
-        "bigChannel": false,
-        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 20 on-topic English longs >4 min (2.9/day; 78 raw English results; largest 1k)."
-      }
-    },
-    {
-      "id": "OWB:005",
-      "channel": "owb",
-      "film": "005",
-      "title": "The Last Star: What Happens When a Red Dwarf Dies?",
-      "phrase": "red dwarf star",
-      "air": "2026-08-27",
-      "videoId": "REXYxuLOBoI",
-      "retro": true,
-      "score": {
-        "at": "2026-11-30",
-        "searchMonthly": null,
-        "competition": 40,
-        "busyPerDay": 0.7,
-        "bigChannel": false,
-        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 5 on-topic English longs >4 min (0.7/day; 93 raw English results; largest 7k).",
-        "belowFloor": true
-      }
-    },
-    {
-      "id": "OWB:004",
-      "channel": "owb",
-      "film": "004",
-      "title": "JWST Found Galaxies That Shouldn't Exist Yet",
-      "phrase": "jwst galaxies",
-      "air": "2026-08-20",
-      "videoId": "ziKBPJ6FY0U",
-      "retro": true,
-      "score": {
-        "at": "2026-11-30",
-        "searchMonthly": null,
-        "competition": 45,
-        "busyPerDay": 4.9,
-        "bigChannel": true,
-        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 34 on-topic English longs >4 min (4.9/day; 111 raw English results; 100k+ channel: Late Science (145k), Cosmicus (102k)).",
-        "belowFloor": true
-      }
-    },
-    {
-      "id": "OWB:003",
-      "channel": "owb",
-      "film": "003",
-      "title": "Alien Worlds: The Strangest Planets We've Ever Found",
-      "phrase": "strangest planets",
-      "air": "2026-08-13",
-      "videoId": "b8-X_FyJnHM",
-      "retro": true,
-      "score": {
-        "at": "2026-11-30",
-        "searchMonthly": 15429,
-        "competition": 47,
-        "busyPerDay": 1.7,
-        "bigChannel": true,
-        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 12 on-topic English longs >4 min (1.7/day; 86 raw English results; 100k+ channel: Peekaboo Kidz (8.0M))."
-      }
-    },
-    {
-      "id": "OWB:002",
-      "channel": "owb",
-      "film": "002",
-      "title": "What Happens If You Fall Into a Black Hole?",
-      "phrase": "falling into a black hole",
-      "air": "2026-08-05",
-      "videoId": "3xrxdmaOwJI",
-      "retro": true,
-      "score": {
-        "at": "2026-11-30",
-        "searchMonthly": 25487,
-        "competition": 58,
-        "busyPerDay": 10.3,
-        "bigChannel": false,
-        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 72 on-topic English longs >4 min (10.3/day; 89 raw English results; largest 32k)."
-      }
-    },
-    {
-      "id": "OWB:001",
-      "channel": "owb",
-      "film": "001",
-      "title": "Why Haven't We Found Aliens Yet? The Fermi Paradox Explained",
-      "phrase": "fermi paradox",
-      "air": "2026-07-30",
-      "videoId": "Mo93x0fxB1Q",
-      "retro": true,
-      "score": {
-        "at": "2026-11-30",
-        "searchMonthly": 224121,
-        "competition": 72,
-        "busyPerDay": 8.0,
-        "bigChannel": true,
-        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 56 on-topic English longs >4 min (8.0/day; 135 raw English results; 100k+ channel: Dr Brian Keating (438k), StarTalk Plus (367k)).",
-        "topMarkets": "IN 16%, PK 16%, DE 13%"
-      }
-    },
-    {
-      "id": "HOS:008",
-      "channel": "hos",
-      "film": "008",
-      "title": "Benjamin Franklin's Kite Experiment Explained",
-      "phrase": "benjamin franklin kite experiment",
-      "air": "2026-11-26",
-      "videoId": "YqCWYlv_LCY",
-      "retro": true,
-      "score": {
-        "at": "2026-11-30",
-        "searchMonthly": null,
-        "competition": 45,
-        "busyPerDay": 2.0,
-        "bigChannel": false,
-        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 14 on-topic English longs >4 min (2.0/day; 60 raw English results; largest 1k).",
-        "belowFloor": true
-      }
-    },
-    {
-      "id": "HOS:007",
-      "channel": "hos",
-      "film": "007",
-      "title": "How Was the First Vaccine Made? (And Why It's Named After a Cow)",
-      "phrase": "first vaccine",
-      "air": "2026-11-12",
-      "videoId": "ETynHpIYLeY",
-      "retro": true,
-      "score": {
-        "at": "2026-11-30",
-        "searchMonthly": null,
-        "competition": 48,
-        "busyPerDay": 0.7,
-        "bigChannel": false,
-        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 5 on-topic English longs >4 min (0.7/day; 85 raw English results; largest 89k).",
-        "belowFloor": true
-      }
-    },
-    {
-      "id": "HOS:006",
-      "channel": "hos",
-      "film": "006",
-      "title": "The Willow Tree That Was Made of Air",
-      "phrase": "van helmont willow tree experiment",
-      "air": "2026-11-05",
-      "videoId": "VbPubYd6Fbs",
-      "retro": true,
-      "score": {
-        "at": "2026-11-30",
-        "searchMonthly": null,
-        "competition": null,
-        "busyPerDay": 0.3,
-        "bigChannel": false,
-        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 2 on-topic English longs >4 min (0.3/day; 4 raw English results; largest 496).",
-        "belowFloor": true
-      }
-    },
-    {
-      "id": "HOS:005",
-      "channel": "hos",
-      "film": "005",
-      "title": "The Tied Arm That Proved Your Blood Circulates",
-      "phrase": "william harvey blood circulation",
-      "air": "2026-10-29",
-      "videoId": "wwcjcFfC-5M",
-      "retro": true,
-      "score": {
-        "at": "2026-11-30",
-        "searchMonthly": null,
-        "competition": 7,
-        "busyPerDay": 0.3,
-        "bigChannel": false,
-        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 2 on-topic English longs >4 min (0.3/day; 8 raw English results; largest 74).",
-        "belowFloor": true
-      }
-    },
-    {
-      "id": "HOS:004",
-      "channel": "hos",
-      "film": "004",
-      "title": "What's Inside an Atom? Mostly Empty Space",
-      "phrase": "inside an atom",
-      "air": "2026-10-15",
-      "videoId": "GHZDsiH7L7A",
-      "retro": true,
-      "score": {
-        "at": "2026-11-30",
-        "searchMonthly": null,
-        "competition": 42,
-        "busyPerDay": 1.9,
-        "bigChannel": false,
-        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 13 on-topic English longs >4 min (1.9/day; 169 raw English results; largest 9k).",
-        "belowFloor": true
-      }
-    },
-    {
-      "id": "HOS:003",
-      "channel": "hos",
-      "film": "003",
-      "title": "How Did We Discover X-rays?",
-      "phrase": "discovery of x rays",
-      "air": "2026-09-24",
-      "videoId": "frP_YrNShsU",
-      "retro": true,
-      "score": {
-        "at": "2026-11-30",
-        "searchMonthly": 5274,
-        "competition": 33,
-        "busyPerDay": 2.0,
-        "bigChannel": false,
-        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 14 on-topic English longs >4 min (2.0/day; 80 raw English results; largest 46k)."
-      }
-    },
-    {
-      "id": "HOS:002",
-      "channel": "hos",
-      "film": "002",
-      "title": "How Did We Discover the Periodic Table?",
-      "phrase": "history of the periodic table",
-      "air": "2026-09-17",
-      "videoId": "AL_-qlWko_g",
-      "retro": true,
-      "score": {
-        "at": "2026-11-30",
-        "searchMonthly": 10337,
-        "competition": 39,
-        "busyPerDay": 2.3,
-        "bigChannel": true,
-        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 16 on-topic English longs >4 min (2.3/day; 61 raw English results; 100k+ channel: Periodic Videos (1.6M))."
-      }
-    },
-    {
-      "id": "HOS:001",
-      "channel": "hos",
-      "film": "001",
-      "title": "How Did We Discover Germs?",
-      "phrase": "germ theory",
-      "air": "2026-09-03",
-      "videoId": "_C92tIJCk8A",
-      "retro": true,
-      "score": {
-        "at": "2026-11-30",
-        "searchMonthly": 24265,
-        "competition": 52,
-        "busyPerDay": 1.3,
-        "bigChannel": false,
-        "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 9 on-topic English longs >4 min (1.3/day; 123 raw English results; largest 12k)."
-      }
-    },
-    {
-      "id": "WW2:idea-bletchley",
-      "channel": "ww2",
-      "film": "020",
-      "title": "Bletchley Park: How Was Enigma Cracked?",
-      "phrase": "bletchley park",
-      "score": {
-        "at": "2026-12-12",
-        "searchMonthly": 28309,
-        "competition": 50,
-        "bigChannel": false,
-        "basis": "J5601 fresh vidIQ receipt, independently audited J5603: growth -55.5%; PK/IN/TR 20% each. US countryVolume null and separate US lookup no data (unknown, not zero). J5622 NO-GO: audience unsupported. Historical broad score retained in scoreHistory; exact-query gaps/volumes unchanged.",
-        "gap": {
-          "phrase": "how was enigma cracked at bletchley park",
-          "weak": 4,
-          "at": "2026-12-09",
-          "basis": "vidIQ YouTube search, US, relevance, top 10 (9 Dec 23:xxZ), film 020: 4 of 10 beatable (old: Smithsonian 2015, CNET 2016, Numberphile 2013; small: Lest we forget 5.9k). Passes the 3 bar, but Veritasium's Sept 2026 film (22.7M views, 21.5M subs) dominates the page; Epic History, History Hit, Timeline and War Stories also rank. Hardest of the three to win."
-        },
-        "gapShort": {
-          "phrase": "how was enigma cracked",
-          "weak": 9,
-          "at": "2026-12-11",
-          "basis": "vidIQ YouTube search, US, relevance, top 10 (11 Dec 14:5xZ, J5451). 9 of 10 beatable: old (3+ yr) Smithsonian 2015, CNET 2016, Numberphile 2013, WillieWillieHarrySte 2010, Jared Owen 2021; small Ingenious 2023 (4.4k); off-target Zack D. Films Short, Unreal History Short, Imitation Game movie clip. Strong: Veritasium Sept 2026 (22.7M views, 21.5M subs). Exact-query volume under 750 a month for both 'how was enigma cracked' (competition 46) and 'how was enigma cracked at bletchley park' (no competition read)."
-        },
-        "busyRealPerDay": 1.0,
-        "topMarkets": "PK, IN, TR",
-        "usMonthly": null
-      },
-      "laneChecks": [
-        {
-          "at": "2026-12-03",
-          "busyRealPerDay": 0.58,
-          "bigChannel": false,
-          "lane": "green",
-          "basis": "vidIQ 'bletchley park enigma', last 7 days: 3 English longs from 1k+ channels over 5.2 days; no 100k+ channel."
-        },
-        {
-          "at": "2026-12-12",
-          "busyRealPerDay": 1.0,
-          "bigChannel": false,
-          "lane": "green",
-          "basis": "J5603 independent audit of J5601: 5-7 English/on-topic 1k+ longs / 7 days = 0.71-1.00/day; conservative upper bound, no 100k+ channel. Does not override audience NO-GO."
-        }
-      ],
-      "note": "J5622 Chief decision, 12 Dec: NO-GO; returned WW2:020 to backlog. No reserved slot, production or art approval. New qualifying audience evidence and fresh Chief decision required to revive; no repeated evidence loop or rewrite. J5596/J5451 records and all downstream gates preserved.",
-      "scoreHistory": [
-        {
-          "at": "2026-12-01",
-          "searchMonthly": 30164,
-          "competition": 47,
-          "busyPerDay": 10.0,
-          "bigChannel": false,
-          "basis": "Weekly search research (J3231). About 10 English longs over 4 min in ~1.5 days to 30 Nov (Enigma/Bletchley, mostly channels under 1k); loose match. Red this week; re-check Mondays.",
-          "gap": {
-            "phrase": "how was enigma cracked at bletchley park",
-            "weak": 4,
-            "at": "2026-12-09",
-            "basis": "vidIQ YouTube search, US, relevance, top 10 (9 Dec 23:xxZ), film 020: 4 of 10 beatable (old: Smithsonian 2015, CNET 2016, Numberphile 2013; small: Lest we forget 5.9k). Passes the 3 bar, but Veritasium's Sept 2026 film (22.7M views, 21.5M subs) dominates the page; Epic History, History Hit, Timeline and War Stories also rank. Hardest of the three to win."
-          },
-          "gapShort": {
-            "phrase": "how was enigma cracked",
-            "weak": 9,
-            "at": "2026-12-11",
-            "basis": "vidIQ YouTube search, US, relevance, top 10 (11 Dec 14:5xZ, J5451). 9 of 10 beatable: old (3+ yr) Smithsonian 2015, CNET 2016, Numberphile 2013, WillieWillieHarrySte 2010, Jared Owen 2021; small Ingenious 2023 (4.4k); off-target Zack D. Films Short, Unreal History Short, Imitation Game movie clip. Strong: Veritasium Sept 2026 (22.7M views, 21.5M subs). Exact-query volume under 750 a month for both 'how was enigma cracked' (competition 46) and 'how was enigma cracked at bletchley park' (no competition read)."
-          },
-          "decisionNote": "3 Dec score decision (Chief, claude): 6/6. Started as WW2 020."
-        }
-      ]
-    },
-    {
-      "id": "WW2:idea-atlanticwall",
-      "channel": "ww2",
-      "film": "",
-      "title": "Atlantic Wall: building Hitler's coastline",
-      "phrase": "atlantic wall",
-      "score": {
-        "at": "2026-12-01",
-        "searchMonthly": 43905,
-        "competition": 47,
-        "busyPerDay": 8.3,
-        "bigChannel": false,
-        "basis": "Weekly search research (J3231). 25 English longs in 3 days to 30 Nov, many general D-Day films; about 3-4 a day on the Wall itself. Red/amber this week; re-check Mondays.",
-        "gap": {
-          "phrase": "how was the atlantic wall built",
-          "weak": 7,
-          "at": "2026-12-09",
-          "basis": "vidIQ YouTube search, US, relevance, top 10 (9 Dec 23:xxZ), film 021: 7 of 10 beatable (3+ years old: Best Documentary 2023, History Hit 2022, Global News 2019; under 50k: Tales of Valor 35k, WW2 Battle Tales 7, WW2 Memoirs 18k; a Short). Small-channel proof: Tales of Valor (35k subs) 'The Atlantic Wall Had 3 Engineering Flaws' 145k views. Strong: World History Channel 296k (2.15M views), Megaprojects 1.6M, Der Kommandant 111k. The title asks why it broke; the build question is the weaker page."
-        }
-      },
-      "laneChecks": [
-        {
-          "at": "2026-12-03",
-          "busyRealPerDay": 0.14,
-          "bigChannel": false,
-          "lane": "green",
-          "basis": "vidIQ 'atlantic wall', last 7 days: 1 result from a 1k+ channel (off topic); no 100k+ channel."
-        }
-      ],
-      "note": "3 Dec score decision (Chief, claude): 6/6. Started as WW2 021."
-    },
-    {
-      "id": "WW2:idea-redball",
-      "channel": "ww2",
-      "film": "",
-      "title": "Red Ball Express: the trucks that fuelled Patton",
-      "phrase": "red ball express",
-      "score": {
-        "at": "2026-12-01",
-        "searchMonthly": 27442,
-        "competition": 53,
-        "busyPerDay": null,
-        "bigChannel": false,
-        "basis": "Weekly search research (J3231). Competition 53 (near). Busy not measured yet."
-      }
-    },
-    {
-      "id": "WW2:idea-marketgarden",
-      "channel": "ww2",
-      "film": "",
-      "title": "Operation Market Garden",
-      "phrase": "operation market garden",
-      "score": {
-        "at": "2026-12-01",
-        "searchMonthly": 56696,
-        "competition": 56,
-        "busyPerDay": null,
-        "bigChannel": false,
-        "basis": "Weekly search research (J3231). Competition 56 fails. Busy not measured yet."
-      }
-    },
-    {
-      "id": "WW2:018",
-      "channel": "ww2",
-      "film": "018",
-      "title": "Ju 87 Stuka: how the automatic dive pull-out worked",
-      "phrase": "ju 87 stuka",
-      "score": {
-        "at": "2026-12-07",
-        "searchMonthly": 51680,
-        "competition": 46,
-        "busyPerDay": 1.0,
-        "bigChannel": false,
-        "topMarkets": "DE 25%, PH 17%, PL 8%",
-        "basis": "Monday re-score, 7 Dec (vidIQ 'ju 87 stuka'; busy from the latest lane check). US volume 3,975 a month (about 8%); passes the audience check on US demand (3,000+ a month, Ben 7 Dec).",
-        "usMonthly": 3975
-      },
-      "air": "2026-12-15",
-      "note": "Moved from Sat 12 Dec to Tue 15 Dec 17:00 London (J5185, Chief ruling 8 Dec) to end the double booking with the Mosquito. Uploaded and scheduled as YR4Hbvg5-iw (Ben OK J5077). 2-day lane and hook check Sun 13 Dec; launch-morning check Tue 15 Dec.",
-      "score_previous": {
-        "at": "2026-12-01",
-        "searchMonthly": 40984,
-        "competition": 46,
-        "busyPerDay": 1.0,
-        "bigChannel": false,
-        "basis": "Topic research 1 Dec (Ben: 'research new films that do well on the current score'). About 7 English documentary longs on the Stuka in 7 days to 1 Dec, none from a 100k+ channel; small-channel hits on it this week (a 17-subscriber channel's Rudel film at 6,859 views, an 82-subscriber Italian film at 10,956). No top markets listed."
-      },
-      "laneChecks": [
-        {
-          "at": "2026-12-07",
-          "daysBefore": 5,
-          "busyPerDay": 5.86,
-          "busyRealPerDay": 0.14,
-          "bigChannel": false,
-          "lane": "green",
-          "basis": "Fresh check for scheduling (Chief, 7 Dec ~16:30Z, rule 6): vidIQ 'ju 87 stuka' medium (26) + long (15), 30 Nov-7 Dec. Dedicated English Stuka longs from 1k+ channels: Duke Dad 1.9k 'Inside the Ju 87 Stuka Dive Bomber: The Plane That Pulled Itself Out' (5 Dec, ~40k views, outlier 50x) = 0.14/day. Excluded: multi-topic lists (Statewide USA 44k, Blitzkrieg 7.8k), Portuguese/German/Polish/Arabic/Vietnamese films, Rudel audiobook readings (10 subs), games. No 100k+ channel. Hook: 'pulled itself out / blacked out / safety system' in 5+ titles this week (Duke Dad + 3 Steel Cutaway uploads + WW2 Real Memories): demand proven, angle crowded; formal hook check at 2 days."
-        },
-        {
-          "at": "2026-12-08",
-          "daysBefore": 7,
-          "busyPerDay": 3.3,
-          "busyRealPerDay": 0.0,
-          "bigChannel": false,
-          "lane": "green",
-          "basis": "7-day check (Chief sweep 8 Dec 14:41): vidIQ 'ju 87 stuka', all lengths, newest first, saturated at 50 in 2.7 days (5 Dec 21:32Z to 8 Dec 14:27Z), 9 over 4 min. No English long from a 1k+ channel (Experto en aviación 1.8k is Spanish; English ones all under 300 subs). No 100k+. Hook check at 2 days: two small channels and the Spanish film use the auto pull-out angle. ww2-channel 05_Analytics/LANE_CHECK_2026-12-08.md."
-        }
-      ],
-      "videoId": "YR4Hbvg5-iw"
-    },
-    {
-      "id": "WW2:019",
-      "channel": "ww2",
-      "film": "019",
-      "title": "P-38 Lightning: twin booms, turbochargers and the dive problem",
-      "phrase": "p-38 lightning",
-      "score": {
-        "at": "2026-12-07",
-        "searchMonthly": 44656,
-        "competition": 42,
-        "busyPerDay": 2.3,
-        "bigChannel": false,
-        "topMarkets": "US 15%, ID 15%, PK 8%",
-        "basis": "Monday re-score, 7 Dec (vidIQ 'p-38 lightning'; busy from the latest lane check).",
-        "gap": {
-          "phrase": "p-38 lightning compressibility dive",
-          "weak": 9,
-          "at": "2026-12-09",
-          "basis": "vidIQ YouTube search, US, relevance, top 10 (9 Dec 11:xxZ): 9 of 10 beatable: Shorts or channels under 11k (The Envelope Files, 3 subs, posted the same angle on 3 Dec); the one strong result is Real Engineering's 2:46 clip (5.1M)."
-        }
-      },
-      "air": "2026-12-29",
-      "note": "3 Dec score decision (Chief, claude): 6/6, slotted Tue 29 Dec 17:00 if finished in time.",
-      "score_previous": {
-        "at": "2026-12-01",
-        "searchMonthly": 45875,
-        "competition": 42,
-        "busyPerDay": 2.3,
-        "bigChannel": false,
-        "basis": "Topic research 1 Dec (Ben: 'research new films that do well on the current score'). About 15 English longs on the P-38 in 6.5 days to 1 Dec, none from a 100k+ channel; a 6k-subscriber channel's Yamamoto shoot-down film reached 16,528 views. Search trend -40%.",
-        "topMarkets": "ID 15%, US 15%, VN 8%"
-      }
-    },
-    {
-      "id": "WW2:idea-yamato",
-      "channel": "ww2",
-      "film": "",
-      "title": "Yamato: the biggest battleship ever built",
-      "phrase": "yamato battleship",
-      "score": {
-        "at": "2026-12-01",
-        "searchMonthly": 123636,
-        "competition": 45,
-        "busyPerDay": 4.6,
-        "bigChannel": false,
-        "basis": "Topic research 1 Dec (Ben: 'research new films that do well on the current score'). About 16 English longs on Yamato in 3.5 days to 1 Dec (amber), none from a 100k+ channel; a 4.5k-subscriber channel's 3D gun film reached 18,419 views.",
-        "topMarkets": "US 24%, BR 13%, TR 13%",
-        "gap": {
-          "phrase": "how was the yamato sunk",
-          "weak": 7,
-          "at": "2026-12-09",
-          "basis": "vidIQ YouTube search, US, relevance, top 10 (9 Dec 11:xxZ): 7 of 10 beatable: two 3+ years old (Yarnhub 2022, FRANKIEonPC 2023, both millions of views), four Shorts or a game promo, one 7.9k channel. Strong: House of History 366k (2024), History of Everything 164k (2026), The Operations Room 1.45M (2025)."
-        }
-      },
-      "laneChecks": [
-        {
-          "at": "2026-12-03",
-          "busyRealPerDay": 1.99,
-          "bigChannel": false,
-          "lane": "green",
-          "basis": "vidIQ 'yamato battleship', last 7 days: about 4 on-topic English longs from 1k+ channels over 3 days. Jevara PH (1.66M) streamed in Tagalog on 3 Dec: not counted (English only); re-check at topic lock."
-        }
-      ],
-      "note": "3 Dec score decision (Chief, claude): 6/6 on English longs. Started as WW2 022; re-check busy at its topic lock."
-    },
-    {
-      "id": "HOS:009",
-      "channel": "hos",
-      "film": "009",
-      "title": "How Isaac Newton Proved Gravity Using the Moon",
-      "phrase": "newton gravity",
-      "air": "2026-12-03",
-      "videoId": "wiyfRnsTfTY",
-      "score": {
-        "at": "2026-12-01",
-        "searchMonthly": 31120,
-        "competition": 37,
-        "busyPerDay": 2.5,
-        "bigChannel": false,
-        "basis": "Added at its 2-day lane check; scheduled before the score existed. vidIQ 'newton gravity' 31,120/mo at 37, no top markets listed."
-      },
-      "laneChecks": [
-        {
-          "at": "2026-12-01",
-          "daysBefore": 2,
-          "busyPerDay": 2.5,
-          "bigChannel": false,
-          "lane": "green",
-          "basis": "About 19 English 4-20 min videos on Newton, the Moon and gravity, 24 Nov-1 Dec; largest on-topic channel under 400 subs. Hook check: no rival title uses 'proved gravity using the Moon'; 4 use 'Why doesn't the Moon fall', 2 'The Moon is falling', 5 Newton's apple. Title stays."
-        },
-        {
-          "at": "2026-12-03",
-          "daysBefore": 0,
-          "busyPerDay": 29.6,
-          "busyRealPerDay": 1.89,
-          "bigChannel": false,
-          "lane": "green",
-          "basis": "Launch-morning check (09:41 sweep): vidIQ 'newton gravity', videos 4-20 min, newest 50 (back to 1 Dec 19:46, 1.59 days): 47 English, of which 3 from channels with 1,000+ subscribers (largest 4,200); no 100k+ channel. Launch kept at 18:00."
-        }
-      ],
-      "outcome": {
-        "impressions48h": 5,
-        "ctr48h": 0.0,
-        "note": "First-day check (J4896, read at 43 h on 5 Dec): 5 impressions, 0 views."
-      }
-    },
-    {
-      "id": "OWB:J01",
-      "channel": "owb",
-      "film": "J01",
-      "title": "Space Documentary: A Calm 600-Light-Year Journey From Earth",
-      "phrase": "space documentary for sleep",
-      "air": "2026-12-08",
-      "score": {
-        "at": "2026-12-07",
-        "searchMonthly": 82954,
-        "competition": 43,
-        "busyPerDay": 8.3,
-        "bigChannel": true,
-        "topMarkets": "VN 43%, PK 9%, GB 9%",
-        "basis": "Monday re-score, 7 Dec (vidIQ 'space documentary for sleep'; busy from the latest lane check)."
-      },
-      "laneChecks": [
-        {
-          "at": "2026-12-01",
-          "daysBefore": 7,
-          "busyPerDay": 8.3,
-          "bigChannel": true,
-          "lane": "red",
-          "basis": "50 space journey documentaries over 20 min in 6 days to 1 Dec (vidIQ caps at 50), 29 titled sleep/calm; Sufiyan Alam (1.3M) posted a Voyager journey 29 Nov. Busy scores 0, so 4/6 (fail). Goes to the Thursday 3 Dec score decision."
-        },
-        {
-          "at": "2026-12-06",
-          "daysBefore": 2,
-          "busyRealPerDay": 2.25,
-          "bigChannel": false,
-          "lane": "green",
-          "basis": "2-day check (Chief sweep 14:41): same searched name as the sleep film, read 5 Dec 14:45Z (24 h): 2.25 English longs a day from 1k+ channels, no 100k+. Hook check: 'calm journey' is the sleep genre's standard label (3 titles in 1.8 days); our hook 'From Venus to a Dying Star' is used by none. Title kept."
-        },
-        {
-          "at": "2026-12-08",
-          "daysBefore": 0,
-          "busyPerDay": 42.9,
-          "busyRealPerDay": 5.14,
-          "bigChannel": false,
-          "lane": "amber",
-          "basis": "Launch-morning check (Chief sweep 8 Dec 09:41): vidIQ 'space documentary for sleep', long, newest first, saturated at 50 in 28 h (6 Dec 23:00Z to 8 Dec 03:00Z). English longs from 1k+ channels: The Loop Horizon x2 (1.0k), About Earth & Time (1.3k), Dark Beyond (3.5k), Relaxe With Scince (3.5k), Legends Unveiled (2.0k) = 6 = 5.1/day; German and Italian films (9.7k, 8.0k) not counted; no 100k+ channel. Amber, allowed with an angle: 'journey' is the genre's generic label (5 titles in 28 h), but none uses 600 light-years from Earth or Venus to a dying star. Keeps Tue 8 Dec 18:00."
-        }
-      ],
-      "score_previous": {
-        "at": "2026-12-01",
-        "searchMonthly": 53740,
-        "competition": 43,
-        "busyPerDay": 8.3,
-        "bigChannel": true,
-        "topMarkets": "VN 38%, GB 13%, BD 6%",
-        "basis": "Added at its 7-day lane check; scheduled before the score existed. 'space documentary for sleep' 53,740/mo at 43 (VN 38%, GB 13%). The broad 'space documentary' is 995,692/mo but competition 60 and top markets PK/VN/IN (no English market)."
-      },
-      "videoId": "ileYnHpLLCU"
-    },
-    {
-      "id": "OWB:029",
-      "channel": "owb",
-      "film": "029",
-      "title": "Betelgeuse Supernova: How Long Does It Have Left?",
-      "phrase": "betelgeuse supernova",
-      "air": "2026-12-13",
-      "score": {
-        "at": "2026-12-07",
-        "searchMonthly": 26499,
-        "competition": 56,
-        "busyPerDay": null,
-        "bigChannel": false,
-        "topMarkets": "VN 30%, BR 20%, PK 20%",
-        "basis": "Monday re-score, 7 Dec (vidIQ 'betelgeuse supernova'; busy from the latest lane check)."
-      },
-      "laneChecks": [
-        {
-          "at": "2026-12-01",
-          "daysBefore": 5,
-          "busyPerDay": 12,
-          "bigChannel": false,
-          "lane": "red",
-          "basis": "vidIQ caps at 50 results: 50 videos of 4-20 min in 2.5 days (29 Nov-1 Dec), 42 on Betelgeuse, about 30 in English, so 12+ a day. Largest channel 32.3k ('Our Sky Is About To Flash Blue. Betelgeuse Is Swallowing a Star'). Explode/supernova hook used by most. Red: the date move is decided at the 3 Dec score decision."
-        },
-        {
-          "at": "2026-12-03",
-          "busyRealPerDay": 3.14,
-          "bigChannel": false,
-          "lane": "green",
-          "basis": "vidIQ 'betelgeuse supernova', last 7 days: 9 English longs from 1k+ channels over 2.9 days (mostly 'JWST chilling data' clickbait); no 100k+ channel."
-        },
-        {
-          "at": "2026-12-04",
-          "daysBefore": 2,
-          "busyRealPerDay": 6.85,
-          "bigChannel": true,
-          "lane": "red",
-          "basis": "vidIQ 'betelgeuse supernova', last 7 days, medium and long: 11 English longs from 1k+ channels in 2.2 days (4-20 min) plus 13 over 20 min in 7 days. BRIGHT SIDE Series (393k) 'Betelgeuse Is Starting to Expand' (3 h) on 30 Nov. Hook check: 16 titles in 14 days use 'What happens when Betelgeuse explodes'; 0 use 'how long does Betelgeuse have left'."
-        },
-        {
-          "at": "2026-12-06",
-          "daysBefore": 7,
-          "busyRealPerDay": 3.6,
-          "bigChannel": true,
-          "bigChannelUntil": "2026-12-07",
-          "lane": "amber",
-          "basis": "7-day check (Chief sweep 14:41): vidIQ 'betelgeuse supernova' medium (8 English 1k+ in 2.6 days) + long (6 in 6.8 days) = about 3.6/day, amber. BRIGHT SIDE Series (393k) 3-hour film on 30 Nov leaves the window on 7 Dec, before 13 Dec; Sleep On Science 93.9k (6 Dec) is under 100k; Séries do Incrível 146k is Portuguese. Hook: 0 titles use 'how long ... left'. Keeps Sun 13 Dec."
-        },
-        {
-          "at": "2026-12-11",
-          "busyRealPerDay": 0.0,
-          "busyPerDay": 2.3,
-          "bigChannel": false,
-          "lane": "green",
-          "basis": "2-day check (14:41 sweep): vidIQ 'betelgeuse supernova', newest first, limit 50. The 50 results reach back only to 9 Dec (mostly Shorts): 6 longs over 4 min in about 2.6 days, none from an English 1k+ channel, no 100k+ channel long. Hook check ('how long ... left'): 0 titles in that window."
-        }
-      ],
-      "score_previous": {
-        "at": "2026-12-03",
-        "searchMonthly": 21704,
-        "competition": 50,
-        "basis": "vidIQ 3 Dec. Renamed from 'betelgeuse' (252,358/58, PH/ID/US)."
-      },
-      "note": "4 Dec: red at 2 days (busy 6.85/day, a 100k+ long, crowded hook). Swapped with Pluto: now Sun 13 Dec. Retitled in Studio on 5 Dec (J4800, Ben's OK) from 'Betelgeuse Supernova: What Happens When It Explodes?' to 'Betelgeuse Supernova: How Long Does It Have Left?'; Private, 2026-12-13T18:00:00Z, thumbnail test T010 intact.",
-      "videoId": "vP1BbqZ_dnM",
-      "previousTitles": [
-        "Is Betelgeuse About to Explode?",
-        "Is Betelgeuse About to Explode? (We'd See It in the Daytime Sky)"
-      ]
-    },
-    {
-      "id": "OWB:033",
-      "channel": "owb",
-      "film": "033",
-      "title": "Uranus Facts: Why This Planet Has 21-Year Winters",
-      "phrase": "uranus facts",
-      "air": "2026-12-20",
-      "score": {
-        "at": "2026-12-07",
-        "searchMonthly": 8503,
-        "competition": 48,
-        "busyPerDay": null,
-        "bigChannel": false,
-        "topMarkets": "none",
-        "basis": "Monday re-score, 7 Dec (vidIQ 'uranus facts'; busy from the latest lane check)."
-      },
-      "laneChecks": [
-        {
-          "at": "2026-12-01",
-          "daysBefore": 8,
-          "busyPerDay": 12,
-          "bigChannel": false,
-          "lane": "red",
-          "basis": "50 videos of 4-20 min in about 1.5 days, 25 on the planet (the rest astrology), so 12+ a day; largest on-topic channel 420. The sideways angle is crowded: 'Why Does Uranus Spin On Its Side?', 'Why Does Uranus Roll on Its Side?', 'Uranus: The Sideways Planet'. Red: decided at the 3 Dec score decision."
-        },
-        {
-          "at": "2026-12-03",
-          "busyRealPerDay": 0.19,
-          "bigChannel": false,
-          "lane": "green",
-          "basis": "vidIQ 'uranus facts', last 7 days: 1 English long from a 1k+ channel; no 100k+ channel."
-        },
-        {
-          "at": "2026-12-07",
-          "daysBefore": 2,
-          "busyRealPerDay": 3.13,
-          "bigChannel": false,
-          "lane": "amber",
-          "basis": "2-day check (Chief sweep 14:41): vidIQ 'uranus planet' medium (3 English 1k+ longs in 1.38 days) + long (3 in 3.16 days) = about 3.1/day; games, horoscopes and non-English filtered out. Biggest: Proof 90.1k (under 100k). Hook check: 'spins on its side' in 50+ titles in 14 days (3 longs, the rest tiny Shorts); '21-year winter' in 31 titles, 0 longs, biggest channel 3k: retitle proposed to Ben."
-        },
-        {
-          "at": "2026-12-09",
-          "daysBefore": 0,
-          "busyPerDay": 14.2,
-          "busyRealPerDay": 1.42,
-          "bigChannel": true,
-          "bigChannelUntil": "2026-12-15",
-          "lane": "red",
-          "basis": "Launch-morning check (Chief sweep 9 Dec 09:41): vidIQ 'uranus planet', medium (50 in 1.26 days) + long (50 in 3.52 days), newest first. English Uranus longs from 1k+ channels: Abismo Cósmico 7.6k, Space A2Z 1.2k, Proof 90.2k (6 Dec), and BRIGHT SIDE Series 393k twice ('Uranus Is NOT a Planet?' 7 Dec 22:30Z, 51 min; 'Uranus Is Eating an Earth-Like Moon' 8 Dec 12:38Z, 2 h 53) = about 1.4/day, but a 100k+ channel's long on the topic makes the lane red (rule). Its two films age out of the 7-day window by 15 Dec 12:38Z. Wed 16 Dec is taken (064 Solar System explainer, format test), so Uranus moves to the next free long slot, Sun 20 Dec 18:00."
-        }
-      ],
-      "score_previous": {
-        "at": "2026-12-03",
-        "searchMonthly": 8483,
-        "competition": 48,
-        "basis": "vidIQ 3 Dec. Renamed from 'uranus' (445,211/71). 'why is uranus tilted' under 750 (44)."
-      },
-      "note": "3 Dec score decision (Chief, claude): 5/6 as 'uranus facts'. Keeps Wed 9 Dec; private video oASsmqZfWU4 retitled (J4619, vidIQ 94). 7 Dec 2-day hook check (Ben OK, J5095): retitled title-only to 'Uranus Facts: Why This Planet Has 21-Year Winters' (49 chars, Orbit Studio + API verified).",
-      "videoId": "oASsmqZfWU4",
-      "previousTitles": [
-        "Why Knocked-Sideways Uranus Has 21-Year Winters",
-        "Uranus Facts: Why This Planet Spins on Its Side"
-      ]
-    },
-    {
-      "id": "OWB:SLEEP01",
-      "channel": "owb",
-      "film": "_sleep_video_01",
-      "title": "Space Documentary for Sleep: A Slow Journey From the Moon to Andromeda",
-      "phrase": "space documentary for sleep",
-      "air": "2026-12-12",
-      "score": {
-        "at": "2026-12-07",
-        "searchMonthly": 82954,
-        "competition": 43,
-        "busyPerDay": 8.3,
-        "bigChannel": true,
-        "topMarkets": "VN 43%, PK 9%, GB 9%",
-        "basis": "Monday re-score, 7 Dec (vidIQ 'space documentary for sleep'; busy from the latest lane check)."
-      },
-      "laneChecks": [
-        {
-          "at": "2026-12-05",
-          "daysBefore": 7,
-          "busyPerDay": 28,
-          "busyRealPerDay": 2.25,
-          "bigChannel": false,
-          "lane": "green",
-          "basis": "7-day check (Chief sweep 14:41): vidIQ 'space documentary for sleep', long + medium, newest first. 50 longs in the last 1.8 days (sleep channels upload constantly), but only 4 English longs from 1k+ channels (Dark Beyond 3.5k, About Earth & Time 1.3k, The Loop Horizon 1.0k x2) = 2.25/day; one Bengali 4.8k excluded. No 1k+ channel in the 4-20 min results. No 100k+ channel."
-        },
-        {
-          "at": "2026-12-10",
-          "daysBefore": 2,
-          "busyRealPerDay": 1.85,
-          "busyPerDay": 25.24,
-          "bigChannel": false,
-          "lane": "green",
-          "basis": "2-day check (airs Sat 12 Dec 21:00). vidIQ 'space documentary for sleep' newest first, 50 results over 1.6 days: 3 English longs from 1k+ channels (The Loop Horizon x2, Dark Beyond), none from 100k+. Hook check: 'slow journey' / 'moon to andromeda' in 0 titles."
-        },
-        {
-          "at": "2026-12-12",
-          "daysBefore": 0,
-          "busyPerDay": 24.05,
-          "busyRealPerDay": 1.68,
-          "bigChannel": false,
-          "lane": "green",
-          "basis": "Launch-morning check (Chief sweep 09:41, airs today 21:00Z). vidIQ 'space documentary for sleep', videos, newest first, since 5 Dec: 50 results over 1.8 days, 43 over 4 min (sleep channels upload constantly). Only 3 from 1k+ channels, all The Loop Horizon (1.0k). None from a 100k+ channel."
-        }
-      ],
-      "score_previous": {
-        "at": "2026-12-01",
-        "searchMonthly": 53740,
-        "competition": 43,
-        "busyPerDay": 8.3,
-        "bigChannel": true,
-        "topMarkets": "VN 38%, GB 13%, BD 6%",
-        "basis": "Same lane and data as J01's 1 Dec check (Format Test 2). Its own 7-day check is due 5 Dec."
-      },
-      "videoId": "13q4_EoLEN4"
-    },
-    {
-      "id": "OWB:034",
-      "channel": "owb",
-      "film": "034",
-      "title": "Why Does Pluto Have a Heart? (And Why It Has Zero Craters)",
-      "phrase": "pluto heart",
-      "air": "2026-12-06",
-      "score": {
-        "at": "2026-12-01",
-        "searchMonthly": 750,
-        "competition": 47,
-        "bigChannel": false,
-        "basis": "vidIQ: 'pluto heart' under 750 searches a month (volume 0), competition 47, no top markets. Busy is measured at the 7-day check (6 Dec)."
-      },
-      "laneChecks": [
-        {
-          "at": "2026-12-03",
-          "busyRealPerDay": 0.29,
-          "bigChannel": false,
-          "lane": "green",
-          "basis": "vidIQ 'pluto heart', last 7 days: 2 English longs from 1k+ channels (both 'What if' films); no 100k+ channel."
-        },
-        {
-          "at": "2026-12-04",
-          "daysBefore": 2,
-          "busyRealPerDay": 0.57,
-          "bigChannel": false,
-          "lane": "green",
-          "basis": "vidIQ 'pluto heart', last 7 days: 2 English longs from 1k+ channels at 4-20 min (3 Dec) plus 2 over 20 min (Cosmic Discoveries 9.2k, Dale Brennan 3k); no 100k+ channel."
-        },
-        {
-          "at": "2026-12-05",
-          "daysBefore": 1,
-          "busyPerDay": 5.6,
-          "busyRealPerDay": 0.57,
-          "bigChannel": false,
-          "lane": "green",
-          "basis": "Day-before check (Chief sweep 09:41): vidIQ 'pluto heart', medium + long, newest first, 28 Nov-5 Dec. 39 medium uploads; English longs from 1k+ channels: Another World Anatomy 28.9k and Kian Odyssey 5.1k (2 Dec, 'What if' Pluto films), Cosmic Discoveries 9.2k (2 Dec) and Dale Brennan 3k (30 Nov) = 0.57/day. No 100k+ channel. A wave of Pluto liquid-nitrogen news films, all from small channels."
-        },
-        {
-          "at": "2026-12-06",
-          "daysBefore": 0,
-          "busyRealPerDay": 0.71,
-          "bigChannel": false,
-          "lane": "green",
-          "basis": "Launch-morning check (Chief sweep 09:41): vidIQ 'pluto heart' long, 29 Nov-6 Dec, plus 5 Dec medium read. English longs from 1k+ channels: QUASARIA 2.0k (6 Dec, 8 h sleep video), Cosmic Discoveries 9.2k (2 Dec), Dale Brennan 3.0k (30 Nov), Another World Anatomy 28.9k and Kian Odyssey 5.1k (2 Dec, medium) = 0.71/day. No 100k+ channel."
-        }
-      ],
-      "note": "4 Dec: green; moved up to Sun 6 Dec in the swap with Betelgeuse (red).",
-      "videoId": "jaAIgi5WuSM"
-    },
-    {
-      "id": "OWB:064",
-      "channel": "owb",
-      "film": "064",
-      "title": "Solar System Explained: Every Planet in 12 Minutes",
-      "phrase": "solar system explained",
-      "air": "2026-12-16",
-      "score": {
-        "at": "2026-12-07",
-        "searchMonthly": 82514,
-        "competition": 48,
-        "busyPerDay": null,
-        "bigChannel": false,
-        "topMarkets": "PK 19%, US 11%, IN 7%",
-        "basis": "Monday re-score, 7 Dec (vidIQ 'solar system explained'; busy from the latest lane check)."
-      },
-      "score_previous": {
-        "at": "2026-12-03",
-        "searchMonthly": 95603,
-        "competition": 48,
-        "topMarkets": "PK 19%, IN 10%, US 10%",
-        "basis": "vidIQ 3 Dec. Renamed from 'planets explained' (52,123/40), whose markets (PK, IN, JO) fail the audience gate."
-      },
-      "laneChecks": [
-        {
-          "at": "2026-12-03",
-          "busyRealPerDay": 1.72,
-          "bigChannel": true,
-          "lane": "red",
-          "basis": "vidIQ 'solar system explained', last 7 days: 5 English longs from 1k+ channels; Fact 123 Tv (402k) 'Every Moon in Our Solar System Explained' on 1 Dec counts as on topic, so busy scores 0."
-        },
-        {
-          "at": "2026-12-09",
-          "busyRealPerDay": 1.39,
-          "busyPerDay": 23.19,
-          "bigChannel": false,
-          "lane": "green",
-          "basis": "7-day check (airs Wed 16 Dec). vidIQ 'planets of the solar system explained' newest first, 4-20 min, 50 results over 2.2 days: 3 English longs from 1k+ channels (1.39 a day), none from a 100k+ channel; a broader 'solar system explained' search (mostly solar-power videos) gives 2 in 1.1 days. Fact 123 Tv's 1 Dec film is more than 7 days before launch, so it no longer counts."
-        }
-      ],
-      "note": "3 Dec score decision (Chief, claude): 4/6 as 'solar system explained'. Keeps Wed 16 Dec; private video 7WOH8YGkPgU retitled in Studio (J4620, vidIQ 95).",
-      "videoId": "7WOH8YGkPgU",
-      "previousTitles": [
-        "Every Planet Explained in 12 Minutes (Mercury to Neptune)"
-      ]
-    },
-    {
-      "id": "HOS:011",
-      "channel": "hos",
-      "film": "011",
-      "title": "Anesthesia: The Day Surgery Stopped Hurting",
-      "phrase": "history of anesthesia",
-      "air": "2026-12-17",
-      "score": {
-        "at": "2026-12-07",
-        "searchMonthly": null,
-        "competition": 42,
-        "busyPerDay": null,
-        "bigChannel": false,
-        "topMarkets": "none",
-        "basis": "Monday re-score, 7 Dec (vidIQ 'history of anesthesia'; busy from the latest lane check).",
-        "belowFloor": true
-      },
-      "laneChecks": [
-        {
-          "at": "2026-12-03",
-          "busyRealPerDay": 0.29,
-          "bigChannel": false,
-          "lane": "green",
-          "basis": "vidIQ 'history of anesthesia surgery', last 7 days: 2 English longs from 1k+ channels; no 100k+ channel."
-        },
-        {
-          "at": "2026-12-10",
-          "daysBefore": 7,
-          "busyRealPerDay": 0.0,
-          "busyPerDay": 5.75,
-          "bigChannel": false,
-          "lane": "green",
-          "basis": "7-day check (airs Thu 17 Dec if the cut reaches Ben by Tue 15 Dec, else 24 Dec). vidIQ 'history of anesthesia' newest first, 50 results over 1.9 days: 0 English longs from 1k+ channels on the topic."
-        }
-      ],
-      "note": "7 Dec score decision (Chief, claude, 8 Dec 2026): 4/6 (search <750 = 0, competition 42 = 2, busy 0.29/day green from the 3 Dec lane check = 2, top markets none -> audience unknown; unchanged from 3 Dec). Meets the 4/6 bar kept in the 7 Dec AUDIT_LOG.md for an already-in-production HOS film; keeps its 2026-12-17 date. The 7-day lane check runs at the 10 Dec 14:41 sweep.",
-      "score_previous": {
-        "at": "2026-12-03",
-        "searchMonthly": null,
-        "belowFloor": true,
-        "competition": 42,
-        "basis": "vidIQ 3 Dec: 'history of anesthesia' under 750 searches a month, competition 42."
-      }
-    },
-    {
-      "id": "HOS:013",
-      "channel": "hos",
-      "film": "013",
-      "title": "Evolution: The Letter That Forced Darwin to Publish",
-      "phrase": "darwin and wallace",
-      "air": "2026-12-31",
-      "score": {
-        "at": "2026-12-07",
-        "searchMonthly": null,
-        "belowFloor": true,
-        "competition": 38,
-        "busyPerDay": null,
-        "bigChannel": false,
-        "topMarkets": "none",
-        "basis": "Monday re-score, 7 Dec (vidIQ 'darwin and wallace'; busy from the latest lane check)."
-      },
-      "laneChecks": [
-        {
-          "at": "2026-12-03",
-          "busyRealPerDay": 0.0,
-          "bigChannel": false,
-          "lane": "green",
-          "basis": "vidIQ 'darwin and wallace evolution', last 7 days: no English long from a 1k+ channel (Rai 6.69M and a 155k channel posted in Italian and Spanish: not counted)."
-        }
-      ],
-      "note": "7 Dec score decision (Chief, gemini, 8 Dec 2026; restores belowFloor omitted in 272c9db6a1): 4/6 (search <750 = 0, competition 38 = 2, busy 0.0/day green from 3 Dec lane check = 2, top markets none -> audience unknown; unchanged from 3 Dec). Meets the 2 Dec 4/6 bar kept in 7 Dec AUDIT_LOG.md for an already-in-production film; keeps 2026-12-31 date.",
-      "score_previous": {
-        "at": "2026-12-03",
-        "searchMonthly": null,
-        "belowFloor": true,
-        "competition": 38,
-        "basis": "vidIQ 3 Dec: 'darwin and wallace' under 750 searches a month, competition 38."
-      }
-    },
-    {
-      "id": "WW2:idea-seabees",
-      "channel": "ww2",
-      "title": "Seabees: the Navy's fighting builders",
-      "phrase": "seabees",
-      "air": null,
-      "score": {
-        "at": "2026-12-04",
-        "searchMonthly": 14503,
-        "competition": 47,
-        "basis": "FOH topic research 4 Dec (vidIQ). Intent check: top results are WW2 Seabees documentaries and US Navy Seabee life, the same subject.",
-        "gap": {
-          "phrase": "what did the seabees do in ww2",
-          "weak": 7,
-          "at": "2026-12-09",
-          "basis": "vidIQ YouTube search, US, relevance, top 10 (9 Dec 23:xxZ), film 023: 7 of 10 beatable (old or small: Naval History and Heritage 2017 18.6k, Ask About 2021, Vetflix 2013, Nuclear Vault 2010; under 50k: LOGBOOK HISTORY 602, War Movie Channel 10.9k, an AI channel 204). Strong: War Stories 1.38M, The War Channel 225k (1.6M views), ZenosWarbirds 115k."
-        }
-      },
-      "laneChecks": [
-        {
-          "at": "2026-12-04",
-          "busyRealPerDay": 0.14,
-          "bigChannel": false,
-          "lane": "green",
-          "basis": "vidIQ 'seabees', last 7 days: 4 results, 1 English long from a 1k+ channel (Naval High Command, 10.7k); no 100k+ channel."
-        }
-      ],
-      "note": "4 Dec: 6/6. Started as WW2 023; target January (after 020-022)."
-    },
-    {
-      "id": "WW2:idea-iowa",
-      "channel": "ww2",
-      "title": "Iowa-class battleships",
-      "phrase": "iowa class battleship",
-      "air": null,
-      "score": {
-        "at": "2026-12-04",
-        "searchMonthly": 14404,
-        "competition": 43,
-        "basis": "FOH topic research 4 Dec (vidIQ); searches down 38%. Intent check: real-ship history, some game videos."
-      },
-      "laneChecks": [
-        {
-          "at": "2026-12-04",
-          "busyRealPerDay": 1.14,
-          "bigChannel": true,
-          "lane": "red",
-          "basis": "Drachinifel (601k) posted 'USS New Jersey - The longest serving Iowa class battleship' (42 min) on 2 Dec: busy scores 0 until 9 Dec. Panzerknacker (113k) World of Warships video not counted (game)."
-        }
-      ],
-      "note": "4 Dec: 4/6 until 9 Dec, then 6/6 if no 100k+ channel posts again. Re-check at the next research."
-    },
-    {
-      "id": "OWB:idea-olympus-mons",
-      "channel": "owb",
-      "title": "Olympus Mons",
-      "phrase": "olympus mons",
-      "air": null,
-      "score": {
-        "at": "2026-12-04",
-        "searchMonthly": 53491,
-        "competition": 48,
-        "topMarkets": "US 35%, PK 18%, BD 18%",
-        "basis": "Weekly research 4 Dec (J3231)."
-      },
-      "laneChecks": [
-        {
-          "at": "2026-12-04",
-          "busyRealPerDay": 0.39,
-          "bigChannel": true,
-          "lane": "red",
-          "basis": "Wonder (2.32M) 3 h 40 min Mars-volcanoes film on 3 Dec: busy 0 until 10 Dec. Otherwise 2 English longs from 1k+ channels in 5.2 days."
-        }
-      ],
-      "note": "4 Dec: 4/6 now; 6/6 from 10 Dec if no 100k+ channel posts again."
-    },
-    {
-      "id": "HOS:idea-double-helix",
-      "channel": "hos",
-      "title": "The double helix",
-      "phrase": "double helix",
-      "air": null,
-      "score": {
-        "at": "2026-12-04",
-        "searchMonthly": 70336,
-        "competition": 52,
-        "topMarkets": "US 17%, BD 13%, JP 13%",
-        "basis": "Weekly research 4 Dec (J3497). Competition 52: at most 5/6 until it drops to 50."
-      },
-      "note": "4 Dec: near-miss (competition 52); busy not measured. Re-check competition weekly."
-    },
-    {
-      "id": "HOS:099",
-      "channel": "hos",
-      "film": "099",
-      "title": "Experiments That Changed the World (compilation)",
-      "phrase": "experiments that changed the world",
-      "air": "2026-12-10",
-      "videoId": "uAomPaOBrM8",
-      "score": {
-        "at": "2026-12-10",
-        "searchMonthly": 0,
-        "competition": 45,
-        "busyPerDay": 0.0,
-        "bigChannel": false,
-        "topMarkets": "none",
-        "basis": "Launch-morning add, 10 Dec (vidIQ 'experiments that changed the world': under 750 searches a month, competition 45, no top markets). A compilation of finished HOS films, scheduled before the score existed."
-      },
-      "laneChecks": [
-        {
-          "at": "2026-12-10",
-          "daysBefore": 0,
-          "busyRealPerDay": 0.0,
-          "busyPerDay": 0.29,
-          "bigChannel": false,
-          "lane": "green",
-          "basis": "Launch-morning check (airs Thu 10 Dec 18:00 London). vidIQ 'experiments that changed the world', newest first, 3-10 Dec, 50 results: 2 long videos over 4 min, both from channels under 1,000 subscribers (0 and 2); the rest Shorts. No 100k+ channel."
-        }
-      ],
-      "note": "Compilation (HOS 099, six experiments films)."
+ "schemaVersion": 1,
+ "updatedAt": "2026-12-12T19:21Z",
+ "about": "Topic score (Ben, 30 Nov 2026): search, competition and busy, 2 points each, out of 6. Needs 6 to pass; 5 only with an angle fewer than five recent videos used; 4 or less is not made. Search and competition: vidIQ keyword research on the searched name. Busy: English long videos (over 4 min) on the topic per day over the last 7 days (vidIQ YouTube search, newest first); a 100k+ subscriber channel's long film on it in those 7 days scores 0. searchMonthly null with belowFloor true means vidIQ shows under 750 (unmeasured), which scores 0. Lane checks 7 days and 48 hours before air replace the busy number. The board's Score tab reads this through scripts/scorecard.py, which adds each video's 48-hour result from the channel's Studio read. Rules: ww2-channel 00_Brand/PLAYBOOK.md section 7 step 5; HOS and Orbit studio/RULES.md.",
+ "rules": {
+  "searchPass": 10000,
+  "searchNear": 5000,
+  "competitionPass": 50,
+  "competitionNear": 55,
+  "busyPass": 3,
+  "busyNear": 6,
+  "passMark": 6,
+  "launchStrong": 1000,
+  "launchFlat": 300
+ },
+ "items": [
+  {
+   "id": "WW2:001",
+   "channel": "ww2",
+   "film": "001",
+   "title": "Mulberry Harbours",
+   "phrase": "mulberry harbour",
+   "air": "2026-11-22",
+   "videoId": "ek9F61FVYqY",
+   "score": {
+    "at": "2026-11-30",
+    "searchMonthly": 20377,
+    "competition": 45,
+    "busyPerDay": 3.0,
+    "bigChannel": false,
+    "basis": "Scored after launch: busy is the 2 days either side of air (12 English longs in 4 days)."
+   },
+   "outcome": {
+    "reach": {
+     "search": {
+      "window": "7d",
+      "impressions": 80,
+      "ctr": 0
+     },
+     "picks7d": 1904,
+     "note": "7 days 22-28 Nov (J4179): 1,900 Suggested at 0.8% + 4 Browse; 80 Search at 0%."
     }
-  ]
+   }
+  },
+  {
+   "id": "WW2:002",
+   "channel": "ww2",
+   "film": "002",
+   "title": "Battle of the Atlantic: the month U-boats lost",
+   "phrase": "battle of the atlantic",
+   "air": "2026-11-24",
+   "videoId": "qfc6EBStOfo",
+   "score": {
+    "at": "2026-11-30",
+    "searchMonthly": 36867,
+    "competition": 53,
+    "busyPerDay": 1.75,
+    "bigChannel": false,
+    "basis": "Scored after launch: busy is the 2 days either side of air (7 English longs in 4 days)."
+   },
+   "outcome": {
+    "reach": {
+     "search": {
+      "window": "7d",
+      "impressions": 22,
+      "ctr": 0
+     },
+     "picks7d": 1449,
+     "note": "7 days 24-30 Nov (J4377): 1,471 impressions, 22 from Search at 0%; the other 1,449 almost all Suggested, at 1.1%."
+    }
+   }
+  },
+  {
+   "id": "WW2:003",
+   "channel": "ww2",
+   "film": "003",
+   "title": "B-29: Why It Cost More Than the Atomic Bomb",
+   "phrase": "b-29 superfortress",
+   "air": "2026-11-28",
+   "videoId": "RqYjADxvJy8",
+   "score": {
+    "at": "2026-11-30",
+    "searchMonthly": 63573,
+    "competition": 44,
+    "busyPerDay": 9.0,
+    "bigChannel": true,
+    "basis": "Scored after launch: 27 English longs in about 3 days around air, two of them from DroneScapes (596k subscribers)."
+   },
+   "outcome": {
+    "impressions48h": null,
+    "note": "3 impressions at 17 h (J4081); the Studio 48-hour read is due 30 Nov 17:00 London.",
+    "reach": {
+     "search": {
+      "window": "7d",
+      "impressions": 17,
+      "ctr": 0
+     },
+     "picks7d": 32,
+     "note": "7 days 28 Nov-4 Dec (J4954): 18 Suggested at 0%, 17 Search at 0%, 14 Browse at 14.3%."
+    }
+   }
+  },
+  {
+   "id": "WW2:004",
+   "channel": "ww2",
+   "film": "004",
+   "title": "WW2 Submarine Torpedoes: Why Perfect Hits Failed",
+   "previousTitles": [
+    "Mark 14 Torpedo: Why Perfect Hits Failed"
+   ],
+   "phrase": "mark 14 torpedo",
+   "retitlePhrase": "ww2 submarine",
+   "air": "2026-12-01",
+   "videoId": "54sAav3iMQw",
+   "score": {
+    "at": "2026-11-30",
+    "searchMonthly": null,
+    "belowFloor": true,
+    "competition": 34,
+    "busyPerDay": 1.2,
+    "bigChannel": false,
+    "basis": "About 11 English longs in 9 days; Shorts on the angle at 14k to 114k views. This launch tests whether search matters."
+   },
+   "note": "7 Dec 2026 (J5071, Ben OK): retitled from 'Mark 14 Torpedo: Why Perfect Hits Failed' to 'WW2 Submarine Torpedoes: Why Perfect Hits Failed' (48 chars); new searched name phrase 'ww2 submarine' (~75,100/mo, competition 41, +56%, vidIQ 7 Dec; 'mark 14 torpedo' and variants under 750/mo; 6 impressions and 0 views in first 5 days). Original launch score kept for 48h calibration; read impressions again 7 days after the change (from 14 Dec 2026).",
+   "outcome": {
+    "reach": {
+     "search": {
+      "window": "48h",
+      "impressions": 6,
+      "ctr": 0
+     },
+     "picks7d": 1,
+     "note": "48 h 30 Nov-1 Dec (J4538): 6 Search, 0 clicks. By 5 days (J4452): 1 Suggested impression; the full 7-day split was not read."
+    }
+   }
+  },
+  {
+   "id": "WW2:005",
+   "channel": "ww2",
+   "film": "005",
+   "title": "St Nazaire Raid: Disguised as a German Warship",
+   "phrase": "st nazaire raid",
+   "air": "2026-12-01",
+   "videoId": "aW1cF9DPcY8",
+   "score": {
+    "at": "2026-11-30",
+    "searchMonthly": 13292,
+    "competition": 48,
+    "busyPerDay": 3.1,
+    "bigChannel": false,
+    "basis": "Our 'bomb ship' hook used by about 8 videos this week."
+   },
+   "laneChecks": [
+    {
+     "at": "2026-11-30",
+     "daysBefore": 2,
+     "busyPerDay": 2.4,
+     "bigChannel": false,
+     "lane": "green",
+     "basis": "About 13 English longs over 4 min in 5.5 days to 30 Nov; largest channel about 3.5k. Hook crowded: 26 of the 50 newest titles use bomb/explosive/rammed; fresh title recommended to Ben (vidIQ 93 vs 92)."
+    },
+    {
+     "at": "2026-12-01",
+     "daysBefore": 0,
+     "busyPerDay": 2.1,
+     "bigChannel": false,
+     "lane": "green",
+     "basis": "Launch-morning check (moved to Tue 1 Dec 17:00, Ben): 15 English 4-20 min videos on the raid 24 Nov-1 Dec, largest channel 2.3k; none use the disguise in the title."
+    }
+   ],
+   "previousTitles": [
+    "St Nazaire Raid: The Ship Turned Into a Bomb"
+   ],
+   "outcome": {
+    "impressions48h": 29,
+    "ctr48h": 0.0,
+    "note": "Studio since-published read at 48 h (J3937, codex, 3 Dec 17:30Z): 29 impressions, 0.0% CTR, 4 views, 3 engaged, 2:10 average viewed (14%). At 17 h it had 15 impressions, 14 from search, 0 Suggested. 4/6 films at 48 h: Mark 14 5 impressions (all search), B-29 11. Suggested did not switch on.",
+    "reach": {
+     "search": {
+      "window": "48h",
+      "impressions": 27,
+      "ctr": 0
+     },
+     "note": "48 h 1-2 Dec (J4714): 27 Search at 0%, 1 Browse, 0 Suggested. 7 days: 89 impressions at 1.1% (J5082), split by source not read."
+    }
+   },
+   "rankChecks": [
+    {
+     "at": "2026-12-09",
+     "phrase": "st nazaire raid",
+     "position": null,
+     "of": 50,
+     "basis": "vidIQ YouTube search, US, relevance, top 50 (9 Dec 01:0xZ): not listed. Page one: 8 of 10 from 100k+ channels; long films of 0.5M-8.2M views."
+    }
+   ]
+  },
+  {
+   "id": "WW2:006",
+   "channel": "ww2",
+   "film": "006",
+   "title": "De Havilland Mosquito: Why It Was Made of Wood",
+   "phrase": "de havilland mosquito",
+   "air": "2026-12-12",
+   "videoId": "9YeKm3e2xto",
+   "score": {
+    "at": "2026-12-07",
+    "searchMonthly": 14972,
+    "competition": 45,
+    "busyPerDay": 4.1,
+    "bigChannel": false,
+    "topMarkets": "none",
+    "basis": "Monday re-score, 7 Dec (vidIQ 'de havilland mosquito'; busy from the latest lane check)."
+   },
+   "note": "3 Dec: held under the 6/6 rule. Renames tried: 'de havilland mosquito' <750 (comp 45), 'mosquito bomber' <750 (44), 'wooden wonder mosquito' <750 (17). No name reaches 6/6; unscheduled, kept Private. 7 Dec: 6/6 again; scheduled Sat 12 Dec by the FOH weekly check (first ready, first out).",
+   "score_previous": {
+    "at": "2026-11-30",
+    "searchMonthly": null,
+    "belowFloor": true,
+    "competition": 48,
+    "busyPerDay": 4.1,
+    "bigChannel": false,
+    "basis": "Shorts on our 'why wood' hook at 23k to 106k views this week."
+   },
+   "laneChecks": [
+    {
+     "at": "2026-12-07",
+     "daysBefore": 5,
+     "busyPerDay": 2.57,
+     "busyRealPerDay": 0.29,
+     "bigChannel": false,
+     "lane": "green",
+     "basis": "FOH weekly check (Chief, 7 Dec 18:30Z): vidIQ 'de havilland mosquito' medium (10) + long (8), 30 Nov-7 Dec. Dedicated English Mosquito longs from 1k+ channels: WWII Soldier Untold 2.2k (Tsetse cannon, 4 Dec) and WW2 Prison Camps 2.9k (night fighters, 7 Dec) = 0.29/day. Excluded: model-kit builds (Maple Models 2.2k, Japanese kit), museum visits, Spanish/Swedish films, the Manston crash film (420 subs), sub-1k channels incl. 'Why the Mosquito Was Built from Wood' (1 sub). No 100k+ channel. Hook: 'made of / built from wood' in 3-4 titles this week: check again at 2 days."
+    },
+    {
+     "at": "2026-12-10",
+     "daysBefore": 2,
+     "busyRealPerDay": 0.8,
+     "busyPerDay": 5.08,
+     "bigChannel": false,
+     "lane": "green",
+     "basis": "2-day check (airs Sat 12 Dec). vidIQ 'de havilland mosquito' newest first, 50 results over 3.7 days: 3 English longs from 1k+ channels (Vintage Planes 12.8k, Zenit Curioso 1k, WW2 Prison Camps 3k), none from a 100k+ channel. Hook check: 'wood/wooden' in 24 titles since 6 Dec, mostly Shorts and channels under 1k; vidIQ title score current 93 vs 'Why Balsa Beat Aluminium' 77 and 'Built in Furniture Workshops' 83, so the title stays."
+    },
+    {
+     "at": "2026-12-12",
+     "daysBefore": 0,
+     "busyPerDay": 4.37,
+     "busyRealPerDay": 0.97,
+     "bigChannel": false,
+     "lane": "green",
+     "basis": "Launch-morning check (Chief sweep 09:41, airs today 17:00 London). vidIQ 'de havilland mosquito', videos, newest first, since 5 Dec: 50 results over 4.1 days, 18 over 4 min. 4 from 1k+ channels, but only one is an English Mosquito film (Vintage Planes 12.9k, 9 Dec); the others are a Comet film (Thomas Relives History 36.9k), a diecast model review (7.4k) and a Spanish film (3.3k). None from a 100k+ channel. 'Mosquito made of wood' appears in a 31 s Short (One Last Detail, 33 subs, today), not a long."
+    }
+   ]
+  },
+  {
+   "id": "WW2:015",
+   "channel": "ww2",
+   "film": "015",
+   "title": "Higgins Boat: How 23,000 Plywood Hulls Made D-Day",
+   "phrase": "higgins boat",
+   "air": "2026-12-05",
+   "score": {
+    "at": "2026-11-30",
+    "searchMonthly": 21237,
+    "competition": 40,
+    "busyPerDay": 2.3,
+    "bigChannel": false
+   },
+   "laneChecks": [
+    {
+     "at": "2026-12-01",
+     "daysBefore": 7,
+     "busyPerDay": 1.2,
+     "bigChannel": false,
+     "lane": "green",
+     "basis": "7-day check: 9 English Higgins boat videos of 4-20 min, 24 Nov-1 Dec (vidIQ, newest first); largest English channel 1.3k (Spanish CurioPulso 3.1k). Hook: one rival uses our angle ('How America Built 23,000 Landing Craft So Fast — And Why They Were Made of Plywood', Warship Archives, 43 subs, 19 views); 3 use 'Eisenhower said he won the war'. Title kept; re-check at the 2-day hook check (6 Dec)."
+    },
+    {
+     "at": "2026-12-05",
+     "daysBefore": 0,
+     "busyPerDay": 2.6,
+     "busyRealPerDay": 0.29,
+     "bigChannel": false,
+     "lane": "green",
+     "basis": "Launch-day check (Chief, 5 Dec 01:20Z) for Ben's move to Sat 5 Dec 17:00: vidIQ 'higgins boat' medium + long, newest first, 28 Nov-5 Dec. 18 on-topic uploads (2.6/day); English longs from 1k+ channels: Untold Battlefield 1.3k (28 Nov) and The Explainator 2.5k (30 Nov) = 0.29/day (War Documents 19.1k Guadalcanal rescue film excluded, not our subject). No 100k+ channel. Format wave: 6 'Every position inside a Higgins boat ranked' films, not our hook. Hook check: no title in 7 days uses 'plywood' or '23,000' (1 in 14 days); title kept."
+    }
+   ],
+   "videoId": "FY9D-R2ORPo",
+   "outcome": {
+    "reach": {
+     "search": {
+      "window": "48h",
+      "impressions": 51,
+      "ctr": 0
+     },
+     "note": "48 h 5-6 Dec (J4893): 51 Search, 0 clicks; 1 Browse, 0 Suggested. Day-7 read due 12 Dec."
+    }
+   },
+   "rankChecks": [
+    {
+     "at": "2026-12-09",
+     "phrase": "higgins boat",
+     "position": null,
+     "of": 50,
+     "basis": "vidIQ YouTube search, US, relevance, top 50 (9 Dec 01:0xZ): not listed. Page one: 4 of 10 from channels under 50k, 5 of 10 over 3 years old."
+    },
+    {
+     "at": "2026-12-12",
+     "phrase": "higgins boat",
+     "position": null,
+     "of": 50,
+     "basis": "7 days after publish (5 Dec). vidIQ YouTube search, US, relevance, 50 results: FY9D-R2ORPo not in the top 50."
+    },
+    {
+     "at": "2026-12-12",
+     "phrase": "how did the higgins boat win d-day",
+     "position": 21,
+     "of": 50,
+     "basis": "7 days after publish. vidIQ YouTube search, US, relevance, 50 results: FY9D-R2ORPo at 21."
+    }
+   ]
+  },
+  {
+   "id": "WW2:008",
+   "channel": "ww2",
+   "film": "008",
+   "title": "Operation Mincemeat: One Briefcase Fooled Hitler",
+   "phrase": "the man who never was",
+   "score": {
+    "at": "2026-12-07",
+    "searchMonthly": 11693,
+    "competition": 46,
+    "busyPerDay": null,
+    "bigChannel": false,
+    "topMarkets": "none",
+    "basis": "Monday re-score, 7 Dec (vidIQ 'the man who never was'; busy from the latest lane check)."
+   },
+   "note": "3 Dec score decision (Chief, claude): held at 4/6 under 'the man who never was'. Re-check after 7 Dec; 6/6 if no 100k+ channel posts again.",
+   "score_previous": {
+    "at": "2026-12-03",
+    "searchMonthly": 11666,
+    "competition": 46,
+    "basis": "vidIQ 3 Dec, rename candidate for Operation Mincemeat (was 'operation mincemeat' 175,888/61, IN/PK/BD)."
+   },
+   "laneChecks": [
+    {
+     "at": "2026-12-03",
+     "busyRealPerDay": 0.42,
+     "bigChannel": true,
+     "lane": "red",
+     "basis": "technosaze (117k) posted on topic 30 Nov: busy scores 0 until 7 Dec."
+    }
+   ]
+  },
+  {
+   "id": "WW2:009",
+   "channel": "ww2",
+   "film": "009",
+   "title": "Operation Pedestal: How SS Ohio Reached Malta",
+   "phrase": "operation pedestal",
+   "air": "",
+   "score": {
+    "at": "2026-12-07",
+    "searchMonthly": 14439,
+    "competition": 60,
+    "busyPerDay": null,
+    "bigChannel": false,
+    "topMarkets": "none",
+    "basis": "Monday re-score, 7 Dec (vidIQ 'operation pedestal'; busy from the latest lane check)."
+   },
+   "score_previous": {
+    "at": "2026-12-03",
+    "searchMonthly": 11121,
+    "competition": 60,
+    "basis": "vidIQ 3 Dec 19:50."
+   },
+   "laneChecks": [
+    {
+     "at": "2026-12-03",
+     "busyRealPerDay": 0.43,
+     "bigChannel": false,
+     "lane": "green",
+     "basis": "vidIQ 'siege of malta', 4-20 min, last 7 days: 29 results, 3 English longs from 1k+ channels; no 100k+ channel."
+    }
+   ],
+   "note": "3 Dec 19:55 Chief correction (claude): held at 4/6 under 'operation pedestal' (competition 60). The 'siege of malta' rename failed the search-intent check. Sat 12 Dec cleared.",
+   "rejected_rename": {
+    "phrase": "siege of malta",
+    "searchMonthly": 61201,
+    "competition": 44,
+    "at": "2026-12-03",
+    "why": "Search intent: the top results and autocomplete are mostly the 1565 Ottoman siege and a film (J4621, ww2 PR #287). 'siege of malta ww2' and 'malta ww2' under 750; 'battle of malta' 15,818 at 43 but also mostly 1565."
+   }
+  },
+  {
+   "id": "WW2:010",
+   "channel": "ww2",
+   "film": "010",
+   "title": "Hobart's Funnies: Why D-Day Needed Custom Tanks",
+   "phrase": "hobart's funnies",
+   "air": "",
+   "score": {
+    "at": "2026-12-07",
+    "searchMonthly": null,
+    "competition": 61,
+    "busyPerDay": 0.4,
+    "bigChannel": false,
+    "topMarkets": "none",
+    "basis": "Monday re-score (Chief sweep 7 Dec 14:41): vidIQ 'hobart's funnies' under 750 searches a month, competition 61, top markets none. Busy from the latest lane check."
+   },
+   "note": "3 Dec score decision (Chief, claude): held, no date. Every name under 750 searches a month ('hobarts funnies', 'd day tanks'), so the most it can reach is 4/6.",
+   "score_previous": {
+    "at": "2026-11-30",
+    "searchMonthly": null,
+    "belowFloor": true,
+    "competition": 40,
+    "busyPerDay": 0.4,
+    "bigChannel": false,
+    "basis": "A 550k channel's 44-minute Royal Engineers film on 25 Nov (over 7 days old by air)."
+   }
+  },
+  {
+   "id": "WW2:011",
+   "channel": "ww2",
+   "film": "011",
+   "title": "P-51 Mustang: Why It Needed a British Engine",
+   "phrase": "p-51 mustang",
+   "air": null,
+   "score": {
+    "at": "2026-12-10",
+    "searchMonthly": 109082,
+    "competition": 66,
+    "busyPerDay": 7.3,
+    "bigChannel": false,
+    "topMarkets": "US 14%, IT 11%, BD 9%",
+    "basis": "Thursday re-check, 10 Dec (vidIQ 'p-51 mustang' 109,082 a month at competition 66; busy from today's lane check)."
+   },
+   "laneChecks": [
+    {
+     "at": "2026-12-03",
+     "busyRealPerDay": 2.75,
+     "bigChannel": false,
+     "lane": "green",
+     "basis": "vidIQ 'p51 mustang', last 7 days: 15 English longs from 1k+ channels over 5.45 days; no 100k+ channel."
+    },
+    {
+     "at": "2026-12-06",
+     "daysBefore": 6,
+     "busyRealPerDay": 1.9,
+     "bigChannel": true,
+     "lane": "red",
+     "basis": "Check for a move to Sat 12 Dec (Chief, 6 Dec 02:50Z): vidIQ 'p51 mustang' medium + long, 29 Nov-6 Dec. WW2 Records (187k) posted a 28-min Mustang long on 2 Dec, so red today; it leaves the 7-day window on 9 Dec, before 12 Dec. Honor Warriors (7.2k) posted six Mustang longs this week, incl. 'A British Test Pilot Flew America's Unwanted Fighter' (5 Dec), close to our hook. Re-check at 2 days (10 Dec) and on launch morning; fall back to Tue 15 or Tue 22 Dec if still red.",
+     "bigChannelUntil": "2026-12-09"
+    },
+    {
+     "at": "2026-12-10",
+     "daysBefore": 9,
+     "busyRealPerDay": 6.0,
+     "busyPerDay": 9.6,
+     "bigChannel": true,
+     "lane": "red",
+     "basis": "Thursday re-check for the conditional Sat 19 Dec slot. vidIQ 'p-51 mustang' newest first, 50 results over 0.8 days: 5 English longs from 1k+ channels (games and simulators excluded), including TJ3 History (321k) 'The Legendary Saga of a P-51 Triple Ace' on 9 Dec. Red, and the score is still 4/6, so Mustang stays held Private with no date."
+    }
+   ],
+   "note": "Held 10 Dec: the Thursday re-check scored 4/6 again (competition 66) and the lane is red, so it does not take Sat 19 Dec (Rule 6: only 6/6 films publish). Kept Private; re-scored each Monday.",
+   "score_previous": {
+    "at": "2026-11-30",
+    "searchMonthly": 12586,
+    "competition": 44,
+    "busyPerDay": 7.3,
+    "bigChannel": false,
+    "basis": "Noisy count: model kits, flight sims and edits share the name."
+   }
+  },
+  {
+   "id": "WW2:012",
+   "channel": "ww2",
+   "film": "012",
+   "title": "Liberty Ships: How America Built One in 4 Days",
+   "phrase": "liberty ships",
+   "air": null,
+   "score": {
+    "at": "2026-12-07",
+    "searchMonthly": 25094,
+    "competition": 43,
+    "busyPerDay": 8.3,
+    "bigChannel": false,
+    "topMarkets": "IN 30%, VN 20%, LK 10%",
+    "basis": "Monday re-score, 7 Dec (vidIQ 'liberty ships'; busy from the latest lane check). US volume not reported; fails the English-audience check on today's top markets."
+   },
+   "laneChecks": [
+    {
+     "at": "2026-12-03",
+     "busyRealPerDay": 0.58,
+     "bigChannel": false,
+     "lane": "green",
+     "basis": "vidIQ 'liberty ships', last 7 days: 4 English longs from 1k+ channels; no 100k+ channel."
+    }
+   ],
+   "note": "3 Dec score decision (Chief, claude): 6/6. Keeps Sat 26 Dec 17:00; narration waits on J4461's script read only. 8 Dec (Chief, claude): taken off Sat 26 Dec: fails the English-audience check (IN 30%, VN 20%, LK 10% on top, so the US is under ~2,500 a month, below the 3,000 pass). Held, no date.",
+   "score_previous": {
+    "at": "2026-11-30",
+    "searchMonthly": 24561,
+    "competition": 43,
+    "busyPerDay": 8.3,
+    "bigChannel": false,
+    "basis": "Our 'built in 4 days' hook is hot this week."
+   }
+  },
+  {
+   "id": "WW2:013",
+   "channel": "ww2",
+   "film": "013",
+   "title": "Ghost Army WW2: 93-Pound Tanks Fooled Germany",
+   "phrase": "ghost army",
+   "score": {
+    "at": "2026-12-07",
+    "searchMonthly": 257280,
+    "competition": 54,
+    "busyPerDay": 3.1,
+    "bigChannel": false,
+    "topMarkets": "US 22%, IN 12%, BR 9%",
+    "basis": "Monday re-score, 7 Dec (vidIQ 'ghost army'; busy from the latest lane check)."
+   },
+   "note": "3 Dec score decision (Chief, claude): held. A 100k+ channel posted on topic 3 Dec and the top markets (DE, IN, KE) fail the audience gate. Re-check after 10 Dec with an English-market name.",
+   "laneChecks": [
+    {
+     "at": "2026-12-03",
+     "busyRealPerDay": 1.33,
+     "bigChannel": true,
+     "lane": "red",
+     "basis": "The Survival Logs (727k) posted 'The Ghost Army — WWII' on 3 Dec: busy scores 0 until 10 Dec."
+    }
+   ],
+   "score_previous": {
+    "at": "2026-11-30",
+    "searchMonthly": 207710,
+    "competition": 44,
+    "busyPerDay": 3.1,
+    "bigChannel": false,
+    "topMarkets": "DE 30%, IN 20%, KE 10%",
+    "basis": "About 39 Shorts a day on it."
+   }
+  },
+  {
+   "id": "WW2:014",
+   "channel": "ww2",
+   "film": "014",
+   "title": "Dambusters: How the Bouncing Bomb Worked",
+   "phrase": "dambusters",
+   "air": "",
+   "score": {
+    "at": "2026-12-07",
+    "searchMonthly": 24533,
+    "competition": 44,
+    "busyPerDay": 3.2,
+    "bigChannel": false,
+    "topMarkets": "none",
+    "basis": "Monday re-score, 7 Dec (vidIQ 'dambusters'; busy from the latest lane check)."
+   },
+   "note": "3 Dec score decision (Chief, claude): held, no date. Best name 'dambusters' 17,186/mo at competition 52 (1 point); 'bouncing bomb' 36,388/48 fails the audience gate (NG, PK, ID); 'operation chastise' 3,462; 'dambusters raid' under 750. Most it can reach is 5/6. Re-check competition at each research.",
+   "score_previous": {
+    "at": "2026-11-30",
+    "searchMonthly": 17186,
+    "competition": 52,
+    "busyPerDay": 3.2,
+    "bigChannel": false
+   },
+   "laneChecks": [
+    {
+     "at": "2026-12-12",
+     "daysBefore": 7,
+     "busyPerDay": 3.72,
+     "busyRealPerDay": 1.15,
+     "bigChannel": false,
+     "lane": "green",
+     "basis": "7-day check for the 19 Dec target slot (Chief sweep 14:41; the date still depends on Ben passing v11 by 17 Dec). vidIQ 'dambusters bouncing bomb', videos, newest first, since 5 Dec: 50 results over 3.5 days, 13 over 4 min. 4 from 1k+ channels: SKYIRON 11.5k (English Dambusters documentary, 11 Dec), History capsules 2.9k (English, 10 Dec), plus one Arabic and one Spanish film. None from a 100k+ channel. Hook check: no title uses 'marbles' or 'engineer who', the test title's hook."
+    }
+   ]
+  },
+  {
+   "id": "WW2:017",
+   "channel": "ww2",
+   "film": "017",
+   "title": "Pearl Harbor: How 6 Battleships Returned to War",
+   "phrase": "pearl harbor",
+   "score": {
+    "at": "2026-12-07",
+    "searchMonthly": 1248578,
+    "competition": 60,
+    "busyPerDay": 4.9,
+    "bigChannel": false,
+    "topMarkets": "US 13%, PK 12%, VN 10%",
+    "basis": "Monday re-score, 7 Dec (vidIQ 'pearl harbor'; busy from the latest lane check)."
+   },
+   "note": "3 Dec score decision (Chief, claude): held. 'pearl harbor salvage' under 750 (competition 47); 'pearl harbor' competition 63 with PK/BR/VN markets.",
+   "score_previous": {
+    "at": "2026-11-30",
+    "searchMonthly": 1139337,
+    "competition": 63,
+    "busyPerDay": 4.9,
+    "bigChannel": false,
+    "topMarkets": "PK 15%, BR 13%, VN 12%",
+    "basis": "Salvage-angle search; 7 Dec anniversary week ahead. Swapped with 015 on 30 Nov (J4166): airs 29 Dec."
+   }
+  },
+  {
+   "id": "WW2:016",
+   "channel": "ww2",
+   "film": "016",
+   "title": "Battle of the Bulge: Patton's 133,000-Vehicle Turn",
+   "phrase": "battle of the bulge",
+   "score": {
+    "at": "2026-12-07",
+    "searchMonthly": 229158,
+    "competition": 54,
+    "busyPerDay": 15.6,
+    "bigChannel": true,
+    "topMarkets": "VN 30%, US 13%, NG 7%",
+    "basis": "Monday re-score, 7 Dec (vidIQ 'battle of the bulge'; busy from the latest lane check)."
+   },
+   "note": "3 Dec score decision (Chief, claude): held. Competition 59 and a 100k+ channel in the lane.",
+   "score_previous": {
+    "at": "2026-11-30",
+    "searchMonthly": 210083,
+    "competition": 59,
+    "busyPerDay": 15.6,
+    "bigChannel": true,
+    "topMarkets": "VN 38%, US 13%, IN 9%",
+    "basis": "WW2 Wayfinder (260k subscribers) long film on 29 Nov; 16 Dec anniversary."
+   }
+  },
+  {
+   "id": "WW2:007",
+   "channel": "ww2",
+   "film": "007",
+   "title": "WW2 Floating Dry Docks: Lifting Whole Battleships",
+   "phrase": "ulithi",
+   "air": "",
+   "score": {
+    "at": "2026-12-07",
+    "searchMonthly": null,
+    "competition": 28,
+    "busyPerDay": 0.2,
+    "bigChannel": false,
+    "topMarkets": "none",
+    "basis": "Monday re-score, 7 Dec (vidIQ 'ulithi'; busy from the latest lane check)."
+   },
+   "note": "3 Dec score decision (Chief, claude): held, no date. 'floating dry dock' and 'ulithi' under 750 searches a month, so the most it can reach is 4/6.",
+   "score_previous": {
+    "at": "2026-11-30",
+    "searchMonthly": null,
+    "belowFloor": true,
+    "competition": 28,
+    "busyPerDay": 0.2,
+    "bigChannel": false
+   }
+  },
+  {
+   "id": "OWB:031",
+   "channel": "owb",
+   "film": "031",
+   "title": "What Happens When Earth's Magnetic Field Flips?",
+   "phrase": "earth's magnetic field",
+   "air": "2026-12-02",
+   "score": {
+    "at": "2026-11-30",
+    "searchMonthly": 73971,
+    "competition": 56,
+    "busyPerDay": 4.3,
+    "bigChannel": false,
+    "basis": "Added at its 48-hour lane check. 'earth magnetic field' 69,925/mo at 52; 'magnetic pole flip' 7,005 at 55; vidIQ lists no top markets. Scheduled before the score existed."
+   },
+   "laneChecks": [
+    {
+     "at": "2026-11-30",
+     "daysBefore": 2,
+     "busyPerDay": 4.3,
+     "bigChannel": false,
+     "lane": "amber",
+     "basis": "About 30 English videos over 4 min on Earth's magnetic field, poles or flips, 23-30 Nov (vidIQ, newest first); largest channel 12.4k subscribers. Amber: date kept."
+    },
+    {
+     "at": "2026-12-02",
+     "daysBefore": 0,
+     "busyPerDay": 20,
+     "bigChannel": false,
+     "lane": "red",
+     "basis": "Launch-morning check: about 17 English 4-20 min videos on Earth's magnetic field in 19 hours (1 Dec 14:00 to 2 Dec 09:30; vidIQ caps at 50), mostly faceless 'What if Earth lost its magnetic field' films. Every one is from a channel under 800 subscribers with near-zero views; 0 would count under re-tune (a) (1k+ subscribers or 100+ views). Date kept by the Chief: busy-by-count is the score part the backtest doubts, this film is the Orbit data point for the 3 Dec score decision, and a week back lands on 033's 9 Dec slot."
+    }
+   ],
+   "outcome": {
+    "impressions48h": 29,
+    "ctr48h": 3.4,
+    "note": "First-day check at 48 h (J4502, 4 Dec): 29 impressions, 3.4% click rate, 3 views, 33% average viewed."
+   },
+   "videoId": "G5uMANXHtNU"
+  },
+  {
+   "id": "OWB:028",
+   "channel": "owb",
+   "film": "028",
+   "title": "What Happens When a Star Enters Our Solar System?",
+   "phrase": "gliese 710",
+   "air": "2026-11-29",
+   "videoId": "F-jImX5h7ws",
+   "retro": true,
+   "score": {
+    "at": "2026-11-30",
+    "searchMonthly": 3710,
+    "competition": 60,
+    "busyPerDay": 1.3,
+    "bigChannel": false,
+    "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 9 on-topic English longs >4 min (1.3/day; 60 raw English results; largest 7k)."
+   }
+  },
+  {
+   "id": "OWB:032",
+   "channel": "owb",
+   "film": "032",
+   "title": "What Would Happen If You Landed on Titan? (Seas of Liquid Gas)",
+   "phrase": "titan moon",
+   "air": "2026-11-25",
+   "videoId": "T3cBBss1F60",
+   "retro": true,
+   "score": {
+    "at": "2026-11-30",
+    "searchMonthly": 48748,
+    "competition": 45,
+    "busyPerDay": 5.1,
+    "bigChannel": true,
+    "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 36 on-topic English longs >4 min (5.1/day; 180 raw English results; 100k+ channel: WKYC Channel 3 (577k))."
+   }
+  },
+  {
+   "id": "OWB:027",
+   "channel": "owb",
+   "film": "027",
+   "title": "What If Earth Stopped Spinning? (It's Already Slowing Down)",
+   "phrase": "what if earth stopped spinning",
+   "air": "2026-11-22",
+   "videoId": "6bbbvfCx6zY",
+   "retro": true,
+   "score": {
+    "at": "2026-11-30",
+    "searchMonthly": 529185,
+    "competition": 68,
+    "busyPerDay": 15.0,
+    "bigChannel": true,
+    "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 105 on-topic English longs >4 min (15.0/day; 188 raw English results; 100k+ channel: DJLovesEverything (457k)).",
+    "topMarkets": "IN 25%, PK 18%, VN 6%"
+   }
+  },
+  {
+   "id": "OWB:026",
+   "channel": "owb",
+   "film": "026",
+   "title": "How Far Is the Nearest Star? (You Can't See It, and It Has a Planet)",
+   "phrase": "proxima centauri",
+   "air": "2026-11-15",
+   "videoId": "c5AdqQsnnys",
+   "retro": true,
+   "score": {
+    "at": "2026-11-30",
+    "searchMonthly": 119999,
+    "competition": 57,
+    "busyPerDay": 11.6,
+    "bigChannel": false,
+    "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 81 on-topic English longs >4 min (11.6/day; 167 raw English results; largest 94k).",
+    "topMarkets": "US 36%, IN 18%, CM 9%"
+   }
+  },
+  {
+   "id": "OWB:025",
+   "channel": "owb",
+   "film": "025",
+   "title": "Could a Robot Survive on Mars? (One Lasted 14 Years)",
+   "phrase": "opportunity rover",
+   "air": "2026-11-08",
+   "videoId": "Js6EQJ8qDi8",
+   "retro": true,
+   "score": {
+    "at": "2026-11-30",
+    "searchMonthly": 43889,
+    "competition": 50,
+    "busyPerDay": 2.4,
+    "bigChannel": true,
+    "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 17 on-topic English longs >4 min (2.4/day; 82 raw English results; 100k+ channel: Beyond The Stars (117k))."
+   }
+  },
+  {
+   "id": "OWB:024",
+   "channel": "owb",
+   "film": "024",
+   "title": "What Happens If You Travel Near Light Speed?",
+   "phrase": "speed of light travel",
+   "air": "2026-11-01",
+   "videoId": "rVqgtkBV3jc",
+   "retro": true,
+   "score": {
+    "at": "2026-11-30",
+    "searchMonthly": 70820,
+    "competition": 36,
+    "busyPerDay": 12.0,
+    "bigChannel": true,
+    "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 84 on-topic English longs >4 min (12.0/day; 177 raw English results; 100k+ channel: Space Matters (343k), The Sleepy Scientist (216k) +1 more)."
+   }
+  },
+  {
+   "id": "OWB:023",
+   "channel": "owb",
+   "film": "023",
+   "title": "What Happened to Venus?",
+   "phrase": "planet venus",
+   "air": "2026-10-25",
+   "videoId": "VBaYRPp85Sw",
+   "retro": true,
+   "score": {
+    "at": "2026-11-30",
+    "searchMonthly": 53864,
+    "competition": 46,
+    "busyPerDay": 15.9,
+    "bigChannel": true,
+    "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 111 on-topic English longs >4 min (15.9/day; 194 raw English results; 100k+ channel: HISTORY (15.6M), Ridddle (5.8M) +1 more)."
+   }
+  },
+  {
+   "id": "OWB:m09jUdwC5hk",
+   "channel": "owb",
+   "film": "",
+   "title": "How Long Will Anything in Space Last?",
+   "phrase": "how long do things last in space",
+   "air": "2026-10-21",
+   "videoId": "m09jUdwC5hk",
+   "retro": true,
+   "score": {
+    "at": "2026-11-30",
+    "searchMonthly": null,
+    "competition": null,
+    "busyPerDay": 0.0,
+    "bigChannel": false,
+    "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 0 on-topic English longs >4 min (0.0/day; 96 raw English results; no 100k+ channels).",
+    "belowFloor": true
+   }
+  },
+  {
+   "id": "OWB:022",
+   "channel": "owb",
+   "film": "022",
+   "title": "Is the Sun Getting Brighter?",
+   "phrase": "sun getting brighter",
+   "air": "2026-10-18",
+   "videoId": "h8HGfyShEHI",
+   "retro": true,
+   "score": {
+    "at": "2026-11-30",
+    "searchMonthly": null,
+    "competition": 25,
+    "busyPerDay": 0.6,
+    "bigChannel": false,
+    "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 4 on-topic English longs >4 min (0.6/day; 94 raw English results; largest 7k).",
+    "belowFloor": true
+   }
+  },
+  {
+   "id": "OWB:021",
+   "channel": "owb",
+   "film": "021",
+   "title": "How Long Do Saturn's Rings Have Left?",
+   "phrase": "saturn rings disappearing",
+   "air": "2026-10-11",
+   "videoId": "55AEQwvs36g",
+   "retro": true,
+   "score": {
+    "at": "2026-11-30",
+    "searchMonthly": 8999,
+    "competition": 42,
+    "busyPerDay": 1.0,
+    "bigChannel": false,
+    "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 7 on-topic English longs >4 min (1.0/day; 13 raw English results; largest 99k)."
+   }
+  },
+  {
+   "id": "OWB:020",
+   "channel": "owb",
+   "film": "020",
+   "title": "Why You Can't Stand On Jupiter",
+   "phrase": "jupiter surface",
+   "air": "2026-10-04",
+   "videoId": "-jmMROGoZCM",
+   "retro": true,
+   "score": {
+    "at": "2026-11-30",
+    "searchMonthly": 7204,
+    "competition": 40,
+    "busyPerDay": 6.0,
+    "bigChannel": true,
+    "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 42 on-topic English longs >4 min (6.0/day; 108 raw English results; 100k+ channel: BRIGHT SIDE Series (393k))."
+   }
+  },
+  {
+   "id": "OWB:019",
+   "channel": "owb",
+   "film": "019",
+   "title": "What Happens During the Milky Way Andromeda Collision?",
+   "phrase": "milky way andromeda collision",
+   "air": "2026-09-24",
+   "videoId": "ojk-dfOpAmw",
+   "retro": true,
+   "score": {
+    "at": "2026-11-30",
+    "searchMonthly": null,
+    "competition": 47,
+    "busyPerDay": 2.9,
+    "bigChannel": false,
+    "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 20 on-topic English longs >4 min (2.9/day; 81 raw English results; largest 2k).",
+    "belowFloor": true
+   }
+  },
+  {
+   "id": "OWB:013",
+   "channel": "owb",
+   "film": "013",
+   "title": "Why the Moon Is Slowly Leaving Us — and What Happens When It's Gone",
+   "phrase": "moon moving away from earth",
+   "air": "2026-09-17",
+   "videoId": "2fsQcea-voM",
+   "retro": true,
+   "score": {
+    "at": "2026-11-30",
+    "searchMonthly": 22136,
+    "competition": 53,
+    "busyPerDay": 0.6,
+    "bigChannel": false,
+    "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 4 on-topic English longs >4 min (0.6/day; 53 raw English results; largest 1k)."
+   }
+  },
+  {
+   "id": "OWB:007",
+   "channel": "owb",
+   "film": "007",
+   "title": "What Happens If You Get Near a Neutron Star or Pulsar?",
+   "phrase": "neutron star",
+   "air": "2026-09-10",
+   "videoId": "Yk1tLh23rko",
+   "retro": true,
+   "score": {
+    "at": "2026-11-30",
+    "searchMonthly": 205964,
+    "competition": 58,
+    "busyPerDay": 4.7,
+    "bigChannel": false,
+    "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 33 on-topic English longs >4 min (4.7/day; 95 raw English results; largest 40k).",
+    "topMarkets": "US 23%, IN 23%, VN 15%"
+   }
+  },
+  {
+   "id": "OWB:006",
+   "channel": "owb",
+   "film": "006",
+   "title": "Could Life Exist Under The Ice Of Europa?",
+   "phrase": "europa ocean",
+   "air": "2026-09-03",
+   "videoId": "NbW5G1BpPY0",
+   "retro": true,
+   "score": {
+    "at": "2026-11-30",
+    "searchMonthly": 25183,
+    "competition": 42,
+    "busyPerDay": 2.9,
+    "bigChannel": false,
+    "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 20 on-topic English longs >4 min (2.9/day; 78 raw English results; largest 1k)."
+   }
+  },
+  {
+   "id": "OWB:005",
+   "channel": "owb",
+   "film": "005",
+   "title": "The Last Star: What Happens When a Red Dwarf Dies?",
+   "phrase": "red dwarf star",
+   "air": "2026-08-27",
+   "videoId": "REXYxuLOBoI",
+   "retro": true,
+   "score": {
+    "at": "2026-11-30",
+    "searchMonthly": null,
+    "competition": 40,
+    "busyPerDay": 0.7,
+    "bigChannel": false,
+    "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 5 on-topic English longs >4 min (0.7/day; 93 raw English results; largest 7k).",
+    "belowFloor": true
+   }
+  },
+  {
+   "id": "OWB:004",
+   "channel": "owb",
+   "film": "004",
+   "title": "JWST Found Galaxies That Shouldn't Exist Yet",
+   "phrase": "jwst galaxies",
+   "air": "2026-08-20",
+   "videoId": "ziKBPJ6FY0U",
+   "retro": true,
+   "score": {
+    "at": "2026-11-30",
+    "searchMonthly": null,
+    "competition": 45,
+    "busyPerDay": 4.9,
+    "bigChannel": true,
+    "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 34 on-topic English longs >4 min (4.9/day; 111 raw English results; 100k+ channel: Late Science (145k), Cosmicus (102k)).",
+    "belowFloor": true
+   }
+  },
+  {
+   "id": "OWB:003",
+   "channel": "owb",
+   "film": "003",
+   "title": "Alien Worlds: The Strangest Planets We've Ever Found",
+   "phrase": "strangest planets",
+   "air": "2026-08-13",
+   "videoId": "b8-X_FyJnHM",
+   "retro": true,
+   "score": {
+    "at": "2026-11-30",
+    "searchMonthly": 15429,
+    "competition": 47,
+    "busyPerDay": 1.7,
+    "bigChannel": true,
+    "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 12 on-topic English longs >4 min (1.7/day; 86 raw English results; 100k+ channel: Peekaboo Kidz (8.0M))."
+   }
+  },
+  {
+   "id": "OWB:002",
+   "channel": "owb",
+   "film": "002",
+   "title": "What Happens If You Fall Into a Black Hole?",
+   "phrase": "falling into a black hole",
+   "air": "2026-08-05",
+   "videoId": "3xrxdmaOwJI",
+   "retro": true,
+   "score": {
+    "at": "2026-11-30",
+    "searchMonthly": 25487,
+    "competition": 58,
+    "busyPerDay": 10.3,
+    "bigChannel": false,
+    "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 72 on-topic English longs >4 min (10.3/day; 89 raw English results; largest 32k)."
+   }
+  },
+  {
+   "id": "OWB:001",
+   "channel": "owb",
+   "film": "001",
+   "title": "Why Haven't We Found Aliens Yet? The Fermi Paradox Explained",
+   "phrase": "fermi paradox",
+   "air": "2026-07-30",
+   "videoId": "Mo93x0fxB1Q",
+   "retro": true,
+   "score": {
+    "at": "2026-11-30",
+    "searchMonthly": 224121,
+    "competition": 72,
+    "busyPerDay": 8.0,
+    "bigChannel": true,
+    "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 56 on-topic English longs >4 min (8.0/day; 135 raw English results; 100k+ channel: Dr Brian Keating (438k), StarTalk Plus (367k)).",
+    "topMarkets": "IN 16%, PK 16%, DE 13%"
+   }
+  },
+  {
+   "id": "HOS:008",
+   "channel": "hos",
+   "film": "008",
+   "title": "Benjamin Franklin's Kite Experiment Explained",
+   "phrase": "benjamin franklin kite experiment",
+   "air": "2026-11-26",
+   "videoId": "YqCWYlv_LCY",
+   "retro": true,
+   "score": {
+    "at": "2026-11-30",
+    "searchMonthly": null,
+    "competition": 45,
+    "busyPerDay": 2.0,
+    "bigChannel": false,
+    "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 14 on-topic English longs >4 min (2.0/day; 60 raw English results; largest 1k).",
+    "belowFloor": true
+   }
+  },
+  {
+   "id": "HOS:007",
+   "channel": "hos",
+   "film": "007",
+   "title": "How Was the First Vaccine Made? (And Why It's Named After a Cow)",
+   "phrase": "first vaccine",
+   "air": "2026-11-12",
+   "videoId": "ETynHpIYLeY",
+   "retro": true,
+   "score": {
+    "at": "2026-11-30",
+    "searchMonthly": null,
+    "competition": 48,
+    "busyPerDay": 0.7,
+    "bigChannel": false,
+    "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 5 on-topic English longs >4 min (0.7/day; 85 raw English results; largest 89k).",
+    "belowFloor": true
+   }
+  },
+  {
+   "id": "HOS:006",
+   "channel": "hos",
+   "film": "006",
+   "title": "The Willow Tree That Was Made of Air",
+   "phrase": "van helmont willow tree experiment",
+   "air": "2026-11-05",
+   "videoId": "VbPubYd6Fbs",
+   "retro": true,
+   "score": {
+    "at": "2026-11-30",
+    "searchMonthly": null,
+    "competition": null,
+    "busyPerDay": 0.3,
+    "bigChannel": false,
+    "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 2 on-topic English longs >4 min (0.3/day; 4 raw English results; largest 496).",
+    "belowFloor": true
+   }
+  },
+  {
+   "id": "HOS:005",
+   "channel": "hos",
+   "film": "005",
+   "title": "The Tied Arm That Proved Your Blood Circulates",
+   "phrase": "william harvey blood circulation",
+   "air": "2026-10-29",
+   "videoId": "wwcjcFfC-5M",
+   "retro": true,
+   "score": {
+    "at": "2026-11-30",
+    "searchMonthly": null,
+    "competition": 7,
+    "busyPerDay": 0.3,
+    "bigChannel": false,
+    "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 2 on-topic English longs >4 min (0.3/day; 8 raw English results; largest 74).",
+    "belowFloor": true
+   }
+  },
+  {
+   "id": "HOS:004",
+   "channel": "hos",
+   "film": "004",
+   "title": "What's Inside an Atom? Mostly Empty Space",
+   "phrase": "inside an atom",
+   "air": "2026-10-15",
+   "videoId": "GHZDsiH7L7A",
+   "retro": true,
+   "score": {
+    "at": "2026-11-30",
+    "searchMonthly": null,
+    "competition": 42,
+    "busyPerDay": 1.9,
+    "bigChannel": false,
+    "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 13 on-topic English longs >4 min (1.9/day; 169 raw English results; largest 9k).",
+    "belowFloor": true
+   }
+  },
+  {
+   "id": "HOS:003",
+   "channel": "hos",
+   "film": "003",
+   "title": "How Did We Discover X-rays?",
+   "phrase": "discovery of x rays",
+   "air": "2026-09-24",
+   "videoId": "frP_YrNShsU",
+   "retro": true,
+   "score": {
+    "at": "2026-11-30",
+    "searchMonthly": 5274,
+    "competition": 33,
+    "busyPerDay": 2.0,
+    "bigChannel": false,
+    "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 14 on-topic English longs >4 min (2.0/day; 80 raw English results; largest 46k)."
+   }
+  },
+  {
+   "id": "HOS:002",
+   "channel": "hos",
+   "film": "002",
+   "title": "How Did We Discover the Periodic Table?",
+   "phrase": "history of the periodic table",
+   "air": "2026-09-17",
+   "videoId": "AL_-qlWko_g",
+   "retro": true,
+   "score": {
+    "at": "2026-11-30",
+    "searchMonthly": 10337,
+    "competition": 39,
+    "busyPerDay": 2.3,
+    "bigChannel": true,
+    "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 16 on-topic English longs >4 min (2.3/day; 61 raw English results; 100k+ channel: Periodic Videos (1.6M))."
+   }
+  },
+  {
+   "id": "HOS:001",
+   "channel": "hos",
+   "film": "001",
+   "title": "How Did We Discover Germs?",
+   "phrase": "germ theory",
+   "air": "2026-09-03",
+   "videoId": "_C92tIJCk8A",
+   "retro": true,
+   "score": {
+    "at": "2026-11-30",
+    "searchMonthly": 24265,
+    "competition": 52,
+    "busyPerDay": 1.3,
+    "bigChannel": false,
+    "basis": "Scored after launch (J4163/J4248): today's vidIQ search/competition; YouTube Data API 7 d before air found 9 on-topic English longs >4 min (1.3/day; 123 raw English results; largest 12k)."
+   }
+  },
+  {
+   "id": "WW2:idea-bletchley",
+   "channel": "ww2",
+   "film": "020",
+   "title": "Bletchley Park: How Was Enigma Cracked?",
+   "phrase": "bletchley park",
+   "score": {
+    "at": "2026-12-12",
+    "searchMonthly": 28309,
+    "competition": 50,
+    "bigChannel": false,
+    "basis": "J5601 fresh vidIQ receipt, independently audited J5603: growth -55.5%; PK/IN/TR 20% each. US countryVolume null and separate US lookup no data (unknown, not zero). J5622 NO-GO: audience unsupported. Historical broad score retained in scoreHistory; exact-query gaps/volumes unchanged.",
+    "gap": {
+     "phrase": "how was enigma cracked at bletchley park",
+     "weak": 4,
+     "at": "2026-12-09",
+     "basis": "vidIQ YouTube search, US, relevance, top 10 (9 Dec 23:xxZ), film 020: 4 of 10 beatable (old: Smithsonian 2015, CNET 2016, Numberphile 2013; small: Lest we forget 5.9k). Passes the 3 bar, but Veritasium's Sept 2026 film (22.7M views, 21.5M subs) dominates the page; Epic History, History Hit, Timeline and War Stories also rank. Hardest of the three to win."
+    },
+    "gapShort": {
+     "phrase": "how was enigma cracked",
+     "weak": 9,
+     "at": "2026-12-11",
+     "basis": "vidIQ YouTube search, US, relevance, top 10 (11 Dec 14:5xZ, J5451). 9 of 10 beatable: old (3+ yr) Smithsonian 2015, CNET 2016, Numberphile 2013, WillieWillieHarrySte 2010, Jared Owen 2021; small Ingenious 2023 (4.4k); off-target Zack D. Films Short, Unreal History Short, Imitation Game movie clip. Strong: Veritasium Sept 2026 (22.7M views, 21.5M subs). Exact-query volume under 750 a month for both 'how was enigma cracked' (competition 46) and 'how was enigma cracked at bletchley park' (no competition read)."
+    },
+    "busyRealPerDay": 1.0,
+    "topMarkets": "PK, IN, TR",
+    "usMonthly": null
+   },
+   "laneChecks": [
+    {
+     "at": "2026-12-03",
+     "busyRealPerDay": 0.58,
+     "bigChannel": false,
+     "lane": "green",
+     "basis": "vidIQ 'bletchley park enigma', last 7 days: 3 English longs from 1k+ channels over 5.2 days; no 100k+ channel."
+    },
+    {
+     "at": "2026-12-12",
+     "busyRealPerDay": 1.0,
+     "bigChannel": false,
+     "lane": "green",
+     "basis": "J5603 independent audit of J5601: 5-7 English/on-topic 1k+ longs / 7 days = 0.71-1.00/day; conservative upper bound, no 100k+ channel. Does not override audience NO-GO."
+    }
+   ],
+   "note": "J5622 Chief decision, 12 Dec: NO-GO; returned WW2:020 to backlog. No reserved slot, production or art approval. New qualifying audience evidence and fresh Chief decision required to revive; no repeated evidence loop or rewrite. J5596/J5451 records and all downstream gates preserved.",
+   "scoreHistory": [
+    {
+     "at": "2026-12-01",
+     "searchMonthly": 30164,
+     "competition": 47,
+     "busyPerDay": 10.0,
+     "bigChannel": false,
+     "basis": "Weekly search research (J3231). About 10 English longs over 4 min in ~1.5 days to 30 Nov (Enigma/Bletchley, mostly channels under 1k); loose match. Red this week; re-check Mondays.",
+     "gap": {
+      "phrase": "how was enigma cracked at bletchley park",
+      "weak": 4,
+      "at": "2026-12-09",
+      "basis": "vidIQ YouTube search, US, relevance, top 10 (9 Dec 23:xxZ), film 020: 4 of 10 beatable (old: Smithsonian 2015, CNET 2016, Numberphile 2013; small: Lest we forget 5.9k). Passes the 3 bar, but Veritasium's Sept 2026 film (22.7M views, 21.5M subs) dominates the page; Epic History, History Hit, Timeline and War Stories also rank. Hardest of the three to win."
+     },
+     "gapShort": {
+      "phrase": "how was enigma cracked",
+      "weak": 9,
+      "at": "2026-12-11",
+      "basis": "vidIQ YouTube search, US, relevance, top 10 (11 Dec 14:5xZ, J5451). 9 of 10 beatable: old (3+ yr) Smithsonian 2015, CNET 2016, Numberphile 2013, WillieWillieHarrySte 2010, Jared Owen 2021; small Ingenious 2023 (4.4k); off-target Zack D. Films Short, Unreal History Short, Imitation Game movie clip. Strong: Veritasium Sept 2026 (22.7M views, 21.5M subs). Exact-query volume under 750 a month for both 'how was enigma cracked' (competition 46) and 'how was enigma cracked at bletchley park' (no competition read)."
+     },
+     "decisionNote": "3 Dec score decision (Chief, claude): 6/6. Started as WW2 020."
+    }
+   ]
+  },
+  {
+   "id": "WW2:idea-atlanticwall",
+   "channel": "ww2",
+   "film": "",
+   "title": "Atlantic Wall: building Hitler's coastline",
+   "phrase": "atlantic wall",
+   "score": {
+    "at": "2026-12-01",
+    "searchMonthly": 43905,
+    "competition": 47,
+    "busyPerDay": 8.3,
+    "bigChannel": false,
+    "basis": "Weekly search research (J3231). 25 English longs in 3 days to 30 Nov, many general D-Day films; about 3-4 a day on the Wall itself. Red/amber this week; re-check Mondays.",
+    "gap": {
+     "phrase": "how was the atlantic wall built",
+     "weak": 7,
+     "at": "2026-12-09",
+     "basis": "vidIQ YouTube search, US, relevance, top 10 (9 Dec 23:xxZ), film 021: 7 of 10 beatable (3+ years old: Best Documentary 2023, History Hit 2022, Global News 2019; under 50k: Tales of Valor 35k, WW2 Battle Tales 7, WW2 Memoirs 18k; a Short). Small-channel proof: Tales of Valor (35k subs) 'The Atlantic Wall Had 3 Engineering Flaws' 145k views. Strong: World History Channel 296k (2.15M views), Megaprojects 1.6M, Der Kommandant 111k. The title asks why it broke; the build question is the weaker page."
+    }
+   },
+   "laneChecks": [
+    {
+     "at": "2026-12-03",
+     "busyRealPerDay": 0.14,
+     "bigChannel": false,
+     "lane": "green",
+     "basis": "vidIQ 'atlantic wall', last 7 days: 1 result from a 1k+ channel (off topic); no 100k+ channel."
+    }
+   ],
+   "note": "3 Dec score decision (Chief, claude): 6/6. Started as WW2 021."
+  },
+  {
+   "id": "WW2:idea-redball",
+   "channel": "ww2",
+   "film": "",
+   "title": "Red Ball Express: the trucks that fuelled Patton",
+   "phrase": "red ball express",
+   "score": {
+    "at": "2026-12-01",
+    "searchMonthly": 27442,
+    "competition": 53,
+    "busyPerDay": null,
+    "bigChannel": false,
+    "basis": "Weekly search research (J3231). Competition 53 (near). Busy not measured yet."
+   }
+  },
+  {
+   "id": "WW2:idea-marketgarden",
+   "channel": "ww2",
+   "film": "",
+   "title": "Operation Market Garden",
+   "phrase": "operation market garden",
+   "score": {
+    "at": "2026-12-01",
+    "searchMonthly": 56696,
+    "competition": 56,
+    "busyPerDay": null,
+    "bigChannel": false,
+    "basis": "Weekly search research (J3231). Competition 56 fails. Busy not measured yet."
+   }
+  },
+  {
+   "id": "WW2:018",
+   "channel": "ww2",
+   "film": "018",
+   "title": "Ju 87 Stuka: how the automatic dive pull-out worked",
+   "phrase": "ju 87 stuka",
+   "score": {
+    "at": "2026-12-07",
+    "searchMonthly": 51680,
+    "competition": 46,
+    "busyPerDay": 1.0,
+    "bigChannel": false,
+    "topMarkets": "DE 25%, PH 17%, PL 8%",
+    "basis": "Monday re-score, 7 Dec (vidIQ 'ju 87 stuka'; busy from the latest lane check). US volume 3,975 a month (about 8%); passes the audience check on US demand (3,000+ a month, Ben 7 Dec).",
+    "usMonthly": 3975
+   },
+   "air": "2026-12-15",
+   "note": "Moved from Sat 12 Dec to Tue 15 Dec 17:00 London (J5185, Chief ruling 8 Dec) to end the double booking with the Mosquito. Uploaded and scheduled as YR4Hbvg5-iw (Ben OK J5077). 2-day lane and hook check Sun 13 Dec; launch-morning check Tue 15 Dec.",
+   "score_previous": {
+    "at": "2026-12-01",
+    "searchMonthly": 40984,
+    "competition": 46,
+    "busyPerDay": 1.0,
+    "bigChannel": false,
+    "basis": "Topic research 1 Dec (Ben: 'research new films that do well on the current score'). About 7 English documentary longs on the Stuka in 7 days to 1 Dec, none from a 100k+ channel; small-channel hits on it this week (a 17-subscriber channel's Rudel film at 6,859 views, an 82-subscriber Italian film at 10,956). No top markets listed."
+   },
+   "laneChecks": [
+    {
+     "at": "2026-12-07",
+     "daysBefore": 5,
+     "busyPerDay": 5.86,
+     "busyRealPerDay": 0.14,
+     "bigChannel": false,
+     "lane": "green",
+     "basis": "Fresh check for scheduling (Chief, 7 Dec ~16:30Z, rule 6): vidIQ 'ju 87 stuka' medium (26) + long (15), 30 Nov-7 Dec. Dedicated English Stuka longs from 1k+ channels: Duke Dad 1.9k 'Inside the Ju 87 Stuka Dive Bomber: The Plane That Pulled Itself Out' (5 Dec, ~40k views, outlier 50x) = 0.14/day. Excluded: multi-topic lists (Statewide USA 44k, Blitzkrieg 7.8k), Portuguese/German/Polish/Arabic/Vietnamese films, Rudel audiobook readings (10 subs), games. No 100k+ channel. Hook: 'pulled itself out / blacked out / safety system' in 5+ titles this week (Duke Dad + 3 Steel Cutaway uploads + WW2 Real Memories): demand proven, angle crowded; formal hook check at 2 days."
+    },
+    {
+     "at": "2026-12-08",
+     "daysBefore": 7,
+     "busyPerDay": 3.3,
+     "busyRealPerDay": 0.0,
+     "bigChannel": false,
+     "lane": "green",
+     "basis": "7-day check (Chief sweep 8 Dec 14:41): vidIQ 'ju 87 stuka', all lengths, newest first, saturated at 50 in 2.7 days (5 Dec 21:32Z to 8 Dec 14:27Z), 9 over 4 min. No English long from a 1k+ channel (Experto en aviación 1.8k is Spanish; English ones all under 300 subs). No 100k+. Hook check at 2 days: two small channels and the Spanish film use the auto pull-out angle. ww2-channel 05_Analytics/LANE_CHECK_2026-12-08.md."
+    }
+   ],
+   "videoId": "YR4Hbvg5-iw"
+  },
+  {
+   "id": "WW2:019",
+   "channel": "ww2",
+   "film": "019",
+   "title": "P-38 Lightning: twin booms, turbochargers and the dive problem",
+   "phrase": "p-38 lightning",
+   "score": {
+    "at": "2026-12-07",
+    "searchMonthly": 44656,
+    "competition": 42,
+    "busyPerDay": 2.3,
+    "bigChannel": false,
+    "topMarkets": "US 15%, ID 15%, PK 8%",
+    "basis": "Monday re-score, 7 Dec (vidIQ 'p-38 lightning'; busy from the latest lane check).",
+    "gap": {
+     "phrase": "p-38 lightning compressibility dive",
+     "weak": 9,
+     "at": "2026-12-09",
+     "basis": "vidIQ YouTube search, US, relevance, top 10 (9 Dec 11:xxZ): 9 of 10 beatable: Shorts or channels under 11k (The Envelope Files, 3 subs, posted the same angle on 3 Dec); the one strong result is Real Engineering's 2:46 clip (5.1M)."
+    }
+   },
+   "air": "2026-12-29",
+   "note": "3 Dec score decision (Chief, claude): 6/6, slotted Tue 29 Dec 17:00 if finished in time.",
+   "score_previous": {
+    "at": "2026-12-01",
+    "searchMonthly": 45875,
+    "competition": 42,
+    "busyPerDay": 2.3,
+    "bigChannel": false,
+    "basis": "Topic research 1 Dec (Ben: 'research new films that do well on the current score'). About 15 English longs on the P-38 in 6.5 days to 1 Dec, none from a 100k+ channel; a 6k-subscriber channel's Yamamoto shoot-down film reached 16,528 views. Search trend -40%.",
+    "topMarkets": "ID 15%, US 15%, VN 8%"
+   }
+  },
+  {
+   "id": "WW2:idea-yamato",
+   "channel": "ww2",
+   "film": "",
+   "title": "Yamato: the biggest battleship ever built",
+   "phrase": "yamato battleship",
+   "score": {
+    "at": "2026-12-01",
+    "searchMonthly": 123636,
+    "competition": 45,
+    "busyPerDay": 4.6,
+    "bigChannel": false,
+    "basis": "Topic research 1 Dec (Ben: 'research new films that do well on the current score'). About 16 English longs on Yamato in 3.5 days to 1 Dec (amber), none from a 100k+ channel; a 4.5k-subscriber channel's 3D gun film reached 18,419 views.",
+    "topMarkets": "US 24%, BR 13%, TR 13%",
+    "gap": {
+     "phrase": "how was the yamato sunk",
+     "weak": 7,
+     "at": "2026-12-09",
+     "basis": "vidIQ YouTube search, US, relevance, top 10 (9 Dec 11:xxZ): 7 of 10 beatable: two 3+ years old (Yarnhub 2022, FRANKIEonPC 2023, both millions of views), four Shorts or a game promo, one 7.9k channel. Strong: House of History 366k (2024), History of Everything 164k (2026), The Operations Room 1.45M (2025)."
+    }
+   },
+   "laneChecks": [
+    {
+     "at": "2026-12-03",
+     "busyRealPerDay": 1.99,
+     "bigChannel": false,
+     "lane": "green",
+     "basis": "vidIQ 'yamato battleship', last 7 days: about 4 on-topic English longs from 1k+ channels over 3 days. Jevara PH (1.66M) streamed in Tagalog on 3 Dec: not counted (English only); re-check at topic lock."
+    }
+   ],
+   "note": "3 Dec score decision (Chief, claude): 6/6 on English longs. Started as WW2 022; re-check busy at its topic lock."
+  },
+  {
+   "id": "HOS:009",
+   "channel": "hos",
+   "film": "009",
+   "title": "How Isaac Newton Proved Gravity Using the Moon",
+   "phrase": "newton gravity",
+   "air": "2026-12-03",
+   "videoId": "wiyfRnsTfTY",
+   "score": {
+    "at": "2026-12-01",
+    "searchMonthly": 31120,
+    "competition": 37,
+    "busyPerDay": 2.5,
+    "bigChannel": false,
+    "basis": "Added at its 2-day lane check; scheduled before the score existed. vidIQ 'newton gravity' 31,120/mo at 37, no top markets listed."
+   },
+   "laneChecks": [
+    {
+     "at": "2026-12-01",
+     "daysBefore": 2,
+     "busyPerDay": 2.5,
+     "bigChannel": false,
+     "lane": "green",
+     "basis": "About 19 English 4-20 min videos on Newton, the Moon and gravity, 24 Nov-1 Dec; largest on-topic channel under 400 subs. Hook check: no rival title uses 'proved gravity using the Moon'; 4 use 'Why doesn't the Moon fall', 2 'The Moon is falling', 5 Newton's apple. Title stays."
+    },
+    {
+     "at": "2026-12-03",
+     "daysBefore": 0,
+     "busyPerDay": 29.6,
+     "busyRealPerDay": 1.89,
+     "bigChannel": false,
+     "lane": "green",
+     "basis": "Launch-morning check (09:41 sweep): vidIQ 'newton gravity', videos 4-20 min, newest 50 (back to 1 Dec 19:46, 1.59 days): 47 English, of which 3 from channels with 1,000+ subscribers (largest 4,200); no 100k+ channel. Launch kept at 18:00."
+    }
+   ],
+   "outcome": {
+    "impressions48h": 5,
+    "ctr48h": 0.0,
+    "note": "First-day check (J4896, read at 43 h on 5 Dec): 5 impressions, 0 views."
+   }
+  },
+  {
+   "id": "OWB:J01",
+   "channel": "owb",
+   "film": "J01",
+   "title": "Space Documentary: A Calm 600-Light-Year Journey From Earth",
+   "phrase": "space documentary for sleep",
+   "air": "2026-12-08",
+   "score": {
+    "at": "2026-12-07",
+    "searchMonthly": 82954,
+    "competition": 43,
+    "busyPerDay": 8.3,
+    "bigChannel": true,
+    "topMarkets": "VN 43%, PK 9%, GB 9%",
+    "basis": "Monday re-score, 7 Dec (vidIQ 'space documentary for sleep'; busy from the latest lane check)."
+   },
+   "laneChecks": [
+    {
+     "at": "2026-12-01",
+     "daysBefore": 7,
+     "busyPerDay": 8.3,
+     "bigChannel": true,
+     "lane": "red",
+     "basis": "50 space journey documentaries over 20 min in 6 days to 1 Dec (vidIQ caps at 50), 29 titled sleep/calm; Sufiyan Alam (1.3M) posted a Voyager journey 29 Nov. Busy scores 0, so 4/6 (fail). Goes to the Thursday 3 Dec score decision."
+    },
+    {
+     "at": "2026-12-06",
+     "daysBefore": 2,
+     "busyRealPerDay": 2.25,
+     "bigChannel": false,
+     "lane": "green",
+     "basis": "2-day check (Chief sweep 14:41): same searched name as the sleep film, read 5 Dec 14:45Z (24 h): 2.25 English longs a day from 1k+ channels, no 100k+. Hook check: 'calm journey' is the sleep genre's standard label (3 titles in 1.8 days); our hook 'From Venus to a Dying Star' is used by none. Title kept."
+    },
+    {
+     "at": "2026-12-08",
+     "daysBefore": 0,
+     "busyPerDay": 42.9,
+     "busyRealPerDay": 5.14,
+     "bigChannel": false,
+     "lane": "amber",
+     "basis": "Launch-morning check (Chief sweep 8 Dec 09:41): vidIQ 'space documentary for sleep', long, newest first, saturated at 50 in 28 h (6 Dec 23:00Z to 8 Dec 03:00Z). English longs from 1k+ channels: The Loop Horizon x2 (1.0k), About Earth & Time (1.3k), Dark Beyond (3.5k), Relaxe With Scince (3.5k), Legends Unveiled (2.0k) = 6 = 5.1/day; German and Italian films (9.7k, 8.0k) not counted; no 100k+ channel. Amber, allowed with an angle: 'journey' is the genre's generic label (5 titles in 28 h), but none uses 600 light-years from Earth or Venus to a dying star. Keeps Tue 8 Dec 18:00."
+    }
+   ],
+   "score_previous": {
+    "at": "2026-12-01",
+    "searchMonthly": 53740,
+    "competition": 43,
+    "busyPerDay": 8.3,
+    "bigChannel": true,
+    "topMarkets": "VN 38%, GB 13%, BD 6%",
+    "basis": "Added at its 7-day lane check; scheduled before the score existed. 'space documentary for sleep' 53,740/mo at 43 (VN 38%, GB 13%). The broad 'space documentary' is 995,692/mo but competition 60 and top markets PK/VN/IN (no English market)."
+   },
+   "videoId": "ileYnHpLLCU"
+  },
+  {
+   "id": "OWB:029",
+   "channel": "owb",
+   "film": "029",
+   "title": "Betelgeuse Supernova: How Long Does It Have Left?",
+   "phrase": "betelgeuse supernova",
+   "air": "2026-12-13",
+   "score": {
+    "at": "2026-12-07",
+    "searchMonthly": 26499,
+    "competition": 56,
+    "busyPerDay": null,
+    "bigChannel": false,
+    "topMarkets": "VN 30%, BR 20%, PK 20%",
+    "basis": "Monday re-score, 7 Dec (vidIQ 'betelgeuse supernova'; busy from the latest lane check)."
+   },
+   "laneChecks": [
+    {
+     "at": "2026-12-01",
+     "daysBefore": 5,
+     "busyPerDay": 12,
+     "bigChannel": false,
+     "lane": "red",
+     "basis": "vidIQ caps at 50 results: 50 videos of 4-20 min in 2.5 days (29 Nov-1 Dec), 42 on Betelgeuse, about 30 in English, so 12+ a day. Largest channel 32.3k ('Our Sky Is About To Flash Blue. Betelgeuse Is Swallowing a Star'). Explode/supernova hook used by most. Red: the date move is decided at the 3 Dec score decision."
+    },
+    {
+     "at": "2026-12-03",
+     "busyRealPerDay": 3.14,
+     "bigChannel": false,
+     "lane": "green",
+     "basis": "vidIQ 'betelgeuse supernova', last 7 days: 9 English longs from 1k+ channels over 2.9 days (mostly 'JWST chilling data' clickbait); no 100k+ channel."
+    },
+    {
+     "at": "2026-12-04",
+     "daysBefore": 2,
+     "busyRealPerDay": 6.85,
+     "bigChannel": true,
+     "lane": "red",
+     "basis": "vidIQ 'betelgeuse supernova', last 7 days, medium and long: 11 English longs from 1k+ channels in 2.2 days (4-20 min) plus 13 over 20 min in 7 days. BRIGHT SIDE Series (393k) 'Betelgeuse Is Starting to Expand' (3 h) on 30 Nov. Hook check: 16 titles in 14 days use 'What happens when Betelgeuse explodes'; 0 use 'how long does Betelgeuse have left'."
+    },
+    {
+     "at": "2026-12-06",
+     "daysBefore": 7,
+     "busyRealPerDay": 3.6,
+     "bigChannel": true,
+     "bigChannelUntil": "2026-12-07",
+     "lane": "amber",
+     "basis": "7-day check (Chief sweep 14:41): vidIQ 'betelgeuse supernova' medium (8 English 1k+ in 2.6 days) + long (6 in 6.8 days) = about 3.6/day, amber. BRIGHT SIDE Series (393k) 3-hour film on 30 Nov leaves the window on 7 Dec, before 13 Dec; Sleep On Science 93.9k (6 Dec) is under 100k; Séries do Incrível 146k is Portuguese. Hook: 0 titles use 'how long ... left'. Keeps Sun 13 Dec."
+    },
+    {
+     "at": "2026-12-11",
+     "busyRealPerDay": 0.0,
+     "busyPerDay": 2.3,
+     "bigChannel": false,
+     "lane": "green",
+     "basis": "2-day check (14:41 sweep): vidIQ 'betelgeuse supernova', newest first, limit 50. The 50 results reach back only to 9 Dec (mostly Shorts): 6 longs over 4 min in about 2.6 days, none from an English 1k+ channel, no 100k+ channel long. Hook check ('how long ... left'): 0 titles in that window."
+    },
+    {
+     "at": "2026-12-13",
+     "daysBefore": 0,
+     "busyPerDay": 5.4,
+     "busyRealPerDay": 1.8,
+     "bigChannel": true,
+     "lane": "red",
+     "basis": "Launch-morning check (09:41 sweep): vidIQ 'betelgeuse supernova', videos, newest first, limit 50, reaching back to 11 Dec 17:10Z (1.66 days). 9 longs over 4 min (5.4/day); English from 1k+ channels: 3 (1.8/day) - BRIGHT SIDE Series 393k '53 min, URGENT: Betelgeuse Has Already Exploded' (12 Dec 21:00Z), Late Science 148k '2 h, Scientists Are Quietly Panicking About Betelgeuse Again' (12 Dec 23:00Z), Cosmic Lens 100k (8 min, 11 Dec). Two 100k+ channel longs inside 24 h: red. Moved to Wed 23 Dec 18:00 London (20 Dec holds 033 Uranus)."
+    }
+   ],
+   "score_previous": {
+    "at": "2026-12-03",
+    "searchMonthly": 21704,
+    "competition": 50,
+    "basis": "vidIQ 3 Dec. Renamed from 'betelgeuse' (252,358/58, PH/ID/US)."
+   },
+   "note": "4 Dec: red at 2 days (busy 6.85/day, a 100k+ long, crowded hook). Swapped with Pluto: now Sun 13 Dec. Retitled in Studio on 5 Dec (J4800, Ben's OK) from 'Betelgeuse Supernova: What Happens When It Explodes?' to 'Betelgeuse Supernova: How Long Does It Have Left?'; Private, 2026-12-13T18:00:00Z, thumbnail test T010 intact.",
+   "videoId": "vP1BbqZ_dnM",
+   "previousTitles": [
+    "Is Betelgeuse About to Explode?",
+    "Is Betelgeuse About to Explode? (We'd See It in the Daytime Sky)"
+   ]
+  },
+  {
+   "id": "OWB:033",
+   "channel": "owb",
+   "film": "033",
+   "title": "Uranus Facts: Why This Planet Has 21-Year Winters",
+   "phrase": "uranus facts",
+   "air": "2026-12-20",
+   "score": {
+    "at": "2026-12-07",
+    "searchMonthly": 8503,
+    "competition": 48,
+    "busyPerDay": null,
+    "bigChannel": false,
+    "topMarkets": "none",
+    "basis": "Monday re-score, 7 Dec (vidIQ 'uranus facts'; busy from the latest lane check)."
+   },
+   "laneChecks": [
+    {
+     "at": "2026-12-01",
+     "daysBefore": 8,
+     "busyPerDay": 12,
+     "bigChannel": false,
+     "lane": "red",
+     "basis": "50 videos of 4-20 min in about 1.5 days, 25 on the planet (the rest astrology), so 12+ a day; largest on-topic channel 420. The sideways angle is crowded: 'Why Does Uranus Spin On Its Side?', 'Why Does Uranus Roll on Its Side?', 'Uranus: The Sideways Planet'. Red: decided at the 3 Dec score decision."
+    },
+    {
+     "at": "2026-12-03",
+     "busyRealPerDay": 0.19,
+     "bigChannel": false,
+     "lane": "green",
+     "basis": "vidIQ 'uranus facts', last 7 days: 1 English long from a 1k+ channel; no 100k+ channel."
+    },
+    {
+     "at": "2026-12-07",
+     "daysBefore": 2,
+     "busyRealPerDay": 3.13,
+     "bigChannel": false,
+     "lane": "amber",
+     "basis": "2-day check (Chief sweep 14:41): vidIQ 'uranus planet' medium (3 English 1k+ longs in 1.38 days) + long (3 in 3.16 days) = about 3.1/day; games, horoscopes and non-English filtered out. Biggest: Proof 90.1k (under 100k). Hook check: 'spins on its side' in 50+ titles in 14 days (3 longs, the rest tiny Shorts); '21-year winter' in 31 titles, 0 longs, biggest channel 3k: retitle proposed to Ben."
+    },
+    {
+     "at": "2026-12-09",
+     "daysBefore": 0,
+     "busyPerDay": 14.2,
+     "busyRealPerDay": 1.42,
+     "bigChannel": true,
+     "bigChannelUntil": "2026-12-15",
+     "lane": "red",
+     "basis": "Launch-morning check (Chief sweep 9 Dec 09:41): vidIQ 'uranus planet', medium (50 in 1.26 days) + long (50 in 3.52 days), newest first. English Uranus longs from 1k+ channels: Abismo Cósmico 7.6k, Space A2Z 1.2k, Proof 90.2k (6 Dec), and BRIGHT SIDE Series 393k twice ('Uranus Is NOT a Planet?' 7 Dec 22:30Z, 51 min; 'Uranus Is Eating an Earth-Like Moon' 8 Dec 12:38Z, 2 h 53) = about 1.4/day, but a 100k+ channel's long on the topic makes the lane red (rule). Its two films age out of the 7-day window by 15 Dec 12:38Z. Wed 16 Dec is taken (064 Solar System explainer, format test), so Uranus moves to the next free long slot, Sun 20 Dec 18:00."
+    }
+   ],
+   "score_previous": {
+    "at": "2026-12-03",
+    "searchMonthly": 8483,
+    "competition": 48,
+    "basis": "vidIQ 3 Dec. Renamed from 'uranus' (445,211/71). 'why is uranus tilted' under 750 (44)."
+   },
+   "note": "3 Dec score decision (Chief, claude): 5/6 as 'uranus facts'. Keeps Wed 9 Dec; private video oASsmqZfWU4 retitled (J4619, vidIQ 94). 7 Dec 2-day hook check (Ben OK, J5095): retitled title-only to 'Uranus Facts: Why This Planet Has 21-Year Winters' (49 chars, Orbit Studio + API verified).",
+   "videoId": "oASsmqZfWU4",
+   "previousTitles": [
+    "Why Knocked-Sideways Uranus Has 21-Year Winters",
+    "Uranus Facts: Why This Planet Spins on Its Side"
+   ]
+  },
+  {
+   "id": "OWB:SLEEP01",
+   "channel": "owb",
+   "film": "_sleep_video_01",
+   "title": "Space Documentary for Sleep: A Slow Journey From the Moon to Andromeda",
+   "phrase": "space documentary for sleep",
+   "air": "2026-12-12",
+   "score": {
+    "at": "2026-12-07",
+    "searchMonthly": 82954,
+    "competition": 43,
+    "busyPerDay": 8.3,
+    "bigChannel": true,
+    "topMarkets": "VN 43%, PK 9%, GB 9%",
+    "basis": "Monday re-score, 7 Dec (vidIQ 'space documentary for sleep'; busy from the latest lane check)."
+   },
+   "laneChecks": [
+    {
+     "at": "2026-12-05",
+     "daysBefore": 7,
+     "busyPerDay": 28,
+     "busyRealPerDay": 2.25,
+     "bigChannel": false,
+     "lane": "green",
+     "basis": "7-day check (Chief sweep 14:41): vidIQ 'space documentary for sleep', long + medium, newest first. 50 longs in the last 1.8 days (sleep channels upload constantly), but only 4 English longs from 1k+ channels (Dark Beyond 3.5k, About Earth & Time 1.3k, The Loop Horizon 1.0k x2) = 2.25/day; one Bengali 4.8k excluded. No 1k+ channel in the 4-20 min results. No 100k+ channel."
+    },
+    {
+     "at": "2026-12-10",
+     "daysBefore": 2,
+     "busyRealPerDay": 1.85,
+     "busyPerDay": 25.24,
+     "bigChannel": false,
+     "lane": "green",
+     "basis": "2-day check (airs Sat 12 Dec 21:00). vidIQ 'space documentary for sleep' newest first, 50 results over 1.6 days: 3 English longs from 1k+ channels (The Loop Horizon x2, Dark Beyond), none from 100k+. Hook check: 'slow journey' / 'moon to andromeda' in 0 titles."
+    },
+    {
+     "at": "2026-12-12",
+     "daysBefore": 0,
+     "busyPerDay": 24.05,
+     "busyRealPerDay": 1.68,
+     "bigChannel": false,
+     "lane": "green",
+     "basis": "Launch-morning check (Chief sweep 09:41, airs today 21:00Z). vidIQ 'space documentary for sleep', videos, newest first, since 5 Dec: 50 results over 1.8 days, 43 over 4 min (sleep channels upload constantly). Only 3 from 1k+ channels, all The Loop Horizon (1.0k). None from a 100k+ channel."
+    }
+   ],
+   "score_previous": {
+    "at": "2026-12-01",
+    "searchMonthly": 53740,
+    "competition": 43,
+    "busyPerDay": 8.3,
+    "bigChannel": true,
+    "topMarkets": "VN 38%, GB 13%, BD 6%",
+    "basis": "Same lane and data as J01's 1 Dec check (Format Test 2). Its own 7-day check is due 5 Dec."
+   },
+   "videoId": "13q4_EoLEN4"
+  },
+  {
+   "id": "OWB:034",
+   "channel": "owb",
+   "film": "034",
+   "title": "Why Does Pluto Have a Heart? (And Why It Has Zero Craters)",
+   "phrase": "pluto heart",
+   "air": "2026-12-06",
+   "score": {
+    "at": "2026-12-01",
+    "searchMonthly": 750,
+    "competition": 47,
+    "bigChannel": false,
+    "basis": "vidIQ: 'pluto heart' under 750 searches a month (volume 0), competition 47, no top markets. Busy is measured at the 7-day check (6 Dec)."
+   },
+   "laneChecks": [
+    {
+     "at": "2026-12-03",
+     "busyRealPerDay": 0.29,
+     "bigChannel": false,
+     "lane": "green",
+     "basis": "vidIQ 'pluto heart', last 7 days: 2 English longs from 1k+ channels (both 'What if' films); no 100k+ channel."
+    },
+    {
+     "at": "2026-12-04",
+     "daysBefore": 2,
+     "busyRealPerDay": 0.57,
+     "bigChannel": false,
+     "lane": "green",
+     "basis": "vidIQ 'pluto heart', last 7 days: 2 English longs from 1k+ channels at 4-20 min (3 Dec) plus 2 over 20 min (Cosmic Discoveries 9.2k, Dale Brennan 3k); no 100k+ channel."
+    },
+    {
+     "at": "2026-12-05",
+     "daysBefore": 1,
+     "busyPerDay": 5.6,
+     "busyRealPerDay": 0.57,
+     "bigChannel": false,
+     "lane": "green",
+     "basis": "Day-before check (Chief sweep 09:41): vidIQ 'pluto heart', medium + long, newest first, 28 Nov-5 Dec. 39 medium uploads; English longs from 1k+ channels: Another World Anatomy 28.9k and Kian Odyssey 5.1k (2 Dec, 'What if' Pluto films), Cosmic Discoveries 9.2k (2 Dec) and Dale Brennan 3k (30 Nov) = 0.57/day. No 100k+ channel. A wave of Pluto liquid-nitrogen news films, all from small channels."
+    },
+    {
+     "at": "2026-12-06",
+     "daysBefore": 0,
+     "busyRealPerDay": 0.71,
+     "bigChannel": false,
+     "lane": "green",
+     "basis": "Launch-morning check (Chief sweep 09:41): vidIQ 'pluto heart' long, 29 Nov-6 Dec, plus 5 Dec medium read. English longs from 1k+ channels: QUASARIA 2.0k (6 Dec, 8 h sleep video), Cosmic Discoveries 9.2k (2 Dec), Dale Brennan 3.0k (30 Nov), Another World Anatomy 28.9k and Kian Odyssey 5.1k (2 Dec, medium) = 0.71/day. No 100k+ channel."
+    }
+   ],
+   "note": "4 Dec: green; moved up to Sun 6 Dec in the swap with Betelgeuse (red).",
+   "videoId": "jaAIgi5WuSM"
+  },
+  {
+   "id": "OWB:064",
+   "channel": "owb",
+   "film": "064",
+   "title": "Solar System Explained: Every Planet in 12 Minutes",
+   "phrase": "solar system explained",
+   "air": "2026-12-16",
+   "score": {
+    "at": "2026-12-07",
+    "searchMonthly": 82514,
+    "competition": 48,
+    "busyPerDay": null,
+    "bigChannel": false,
+    "topMarkets": "PK 19%, US 11%, IN 7%",
+    "basis": "Monday re-score, 7 Dec (vidIQ 'solar system explained'; busy from the latest lane check)."
+   },
+   "score_previous": {
+    "at": "2026-12-03",
+    "searchMonthly": 95603,
+    "competition": 48,
+    "topMarkets": "PK 19%, IN 10%, US 10%",
+    "basis": "vidIQ 3 Dec. Renamed from 'planets explained' (52,123/40), whose markets (PK, IN, JO) fail the audience gate."
+   },
+   "laneChecks": [
+    {
+     "at": "2026-12-03",
+     "busyRealPerDay": 1.72,
+     "bigChannel": true,
+     "lane": "red",
+     "basis": "vidIQ 'solar system explained', last 7 days: 5 English longs from 1k+ channels; Fact 123 Tv (402k) 'Every Moon in Our Solar System Explained' on 1 Dec counts as on topic, so busy scores 0."
+    },
+    {
+     "at": "2026-12-09",
+     "busyRealPerDay": 1.39,
+     "busyPerDay": 23.19,
+     "bigChannel": false,
+     "lane": "green",
+     "basis": "7-day check (airs Wed 16 Dec). vidIQ 'planets of the solar system explained' newest first, 4-20 min, 50 results over 2.2 days: 3 English longs from 1k+ channels (1.39 a day), none from a 100k+ channel; a broader 'solar system explained' search (mostly solar-power videos) gives 2 in 1.1 days. Fact 123 Tv's 1 Dec film is more than 7 days before launch, so it no longer counts."
+    }
+   ],
+   "note": "3 Dec score decision (Chief, claude): 4/6 as 'solar system explained'. Keeps Wed 16 Dec; private video 7WOH8YGkPgU retitled in Studio (J4620, vidIQ 95).",
+   "videoId": "7WOH8YGkPgU",
+   "previousTitles": [
+    "Every Planet Explained in 12 Minutes (Mercury to Neptune)"
+   ]
+  },
+  {
+   "id": "HOS:011",
+   "channel": "hos",
+   "film": "011",
+   "title": "Anesthesia: The Day Surgery Stopped Hurting",
+   "phrase": "history of anesthesia",
+   "air": "2026-12-17",
+   "score": {
+    "at": "2026-12-07",
+    "searchMonthly": null,
+    "competition": 42,
+    "busyPerDay": null,
+    "bigChannel": false,
+    "topMarkets": "none",
+    "basis": "Monday re-score, 7 Dec (vidIQ 'history of anesthesia'; busy from the latest lane check).",
+    "belowFloor": true
+   },
+   "laneChecks": [
+    {
+     "at": "2026-12-03",
+     "busyRealPerDay": 0.29,
+     "bigChannel": false,
+     "lane": "green",
+     "basis": "vidIQ 'history of anesthesia surgery', last 7 days: 2 English longs from 1k+ channels; no 100k+ channel."
+    },
+    {
+     "at": "2026-12-10",
+     "daysBefore": 7,
+     "busyRealPerDay": 0.0,
+     "busyPerDay": 5.75,
+     "bigChannel": false,
+     "lane": "green",
+     "basis": "7-day check (airs Thu 17 Dec if the cut reaches Ben by Tue 15 Dec, else 24 Dec). vidIQ 'history of anesthesia' newest first, 50 results over 1.9 days: 0 English longs from 1k+ channels on the topic."
+    }
+   ],
+   "note": "7 Dec score decision (Chief, claude, 8 Dec 2026): 4/6 (search <750 = 0, competition 42 = 2, busy 0.29/day green from the 3 Dec lane check = 2, top markets none -> audience unknown; unchanged from 3 Dec). Meets the 4/6 bar kept in the 7 Dec AUDIT_LOG.md for an already-in-production HOS film; keeps its 2026-12-17 date. The 7-day lane check runs at the 10 Dec 14:41 sweep.",
+   "score_previous": {
+    "at": "2026-12-03",
+    "searchMonthly": null,
+    "belowFloor": true,
+    "competition": 42,
+    "basis": "vidIQ 3 Dec: 'history of anesthesia' under 750 searches a month, competition 42."
+   }
+  },
+  {
+   "id": "HOS:013",
+   "channel": "hos",
+   "film": "013",
+   "title": "Evolution: The Letter That Forced Darwin to Publish",
+   "phrase": "darwin and wallace",
+   "air": "2026-12-31",
+   "score": {
+    "at": "2026-12-07",
+    "searchMonthly": null,
+    "belowFloor": true,
+    "competition": 38,
+    "busyPerDay": null,
+    "bigChannel": false,
+    "topMarkets": "none",
+    "basis": "Monday re-score, 7 Dec (vidIQ 'darwin and wallace'; busy from the latest lane check)."
+   },
+   "laneChecks": [
+    {
+     "at": "2026-12-03",
+     "busyRealPerDay": 0.0,
+     "bigChannel": false,
+     "lane": "green",
+     "basis": "vidIQ 'darwin and wallace evolution', last 7 days: no English long from a 1k+ channel (Rai 6.69M and a 155k channel posted in Italian and Spanish: not counted)."
+    }
+   ],
+   "note": "7 Dec score decision (Chief, gemini, 8 Dec 2026; restores belowFloor omitted in 272c9db6a1): 4/6 (search <750 = 0, competition 38 = 2, busy 0.0/day green from 3 Dec lane check = 2, top markets none -> audience unknown; unchanged from 3 Dec). Meets the 2 Dec 4/6 bar kept in 7 Dec AUDIT_LOG.md for an already-in-production film; keeps 2026-12-31 date.",
+   "score_previous": {
+    "at": "2026-12-03",
+    "searchMonthly": null,
+    "belowFloor": true,
+    "competition": 38,
+    "basis": "vidIQ 3 Dec: 'darwin and wallace' under 750 searches a month, competition 38."
+   }
+  },
+  {
+   "id": "WW2:idea-seabees",
+   "channel": "ww2",
+   "title": "Seabees: the Navy's fighting builders",
+   "phrase": "seabees",
+   "air": null,
+   "score": {
+    "at": "2026-12-04",
+    "searchMonthly": 14503,
+    "competition": 47,
+    "basis": "FOH topic research 4 Dec (vidIQ). Intent check: top results are WW2 Seabees documentaries and US Navy Seabee life, the same subject.",
+    "gap": {
+     "phrase": "what did the seabees do in ww2",
+     "weak": 7,
+     "at": "2026-12-09",
+     "basis": "vidIQ YouTube search, US, relevance, top 10 (9 Dec 23:xxZ), film 023: 7 of 10 beatable (old or small: Naval History and Heritage 2017 18.6k, Ask About 2021, Vetflix 2013, Nuclear Vault 2010; under 50k: LOGBOOK HISTORY 602, War Movie Channel 10.9k, an AI channel 204). Strong: War Stories 1.38M, The War Channel 225k (1.6M views), ZenosWarbirds 115k."
+    }
+   },
+   "laneChecks": [
+    {
+     "at": "2026-12-04",
+     "busyRealPerDay": 0.14,
+     "bigChannel": false,
+     "lane": "green",
+     "basis": "vidIQ 'seabees', last 7 days: 4 results, 1 English long from a 1k+ channel (Naval High Command, 10.7k); no 100k+ channel."
+    }
+   ],
+   "note": "4 Dec: 6/6. Started as WW2 023; target January (after 020-022)."
+  },
+  {
+   "id": "WW2:idea-iowa",
+   "channel": "ww2",
+   "title": "Iowa-class battleships",
+   "phrase": "iowa class battleship",
+   "air": null,
+   "score": {
+    "at": "2026-12-04",
+    "searchMonthly": 14404,
+    "competition": 43,
+    "basis": "FOH topic research 4 Dec (vidIQ); searches down 38%. Intent check: real-ship history, some game videos."
+   },
+   "laneChecks": [
+    {
+     "at": "2026-12-04",
+     "busyRealPerDay": 1.14,
+     "bigChannel": true,
+     "lane": "red",
+     "basis": "Drachinifel (601k) posted 'USS New Jersey - The longest serving Iowa class battleship' (42 min) on 2 Dec: busy scores 0 until 9 Dec. Panzerknacker (113k) World of Warships video not counted (game)."
+    }
+   ],
+   "note": "4 Dec: 4/6 until 9 Dec, then 6/6 if no 100k+ channel posts again. Re-check at the next research."
+  },
+  {
+   "id": "OWB:idea-olympus-mons",
+   "channel": "owb",
+   "title": "Olympus Mons",
+   "phrase": "olympus mons",
+   "air": null,
+   "score": {
+    "at": "2026-12-04",
+    "searchMonthly": 53491,
+    "competition": 48,
+    "topMarkets": "US 35%, PK 18%, BD 18%",
+    "basis": "Weekly research 4 Dec (J3231)."
+   },
+   "laneChecks": [
+    {
+     "at": "2026-12-04",
+     "busyRealPerDay": 0.39,
+     "bigChannel": true,
+     "lane": "red",
+     "basis": "Wonder (2.32M) 3 h 40 min Mars-volcanoes film on 3 Dec: busy 0 until 10 Dec. Otherwise 2 English longs from 1k+ channels in 5.2 days."
+    }
+   ],
+   "note": "4 Dec: 4/6 now; 6/6 from 10 Dec if no 100k+ channel posts again."
+  },
+  {
+   "id": "HOS:idea-double-helix",
+   "channel": "hos",
+   "title": "The double helix",
+   "phrase": "double helix",
+   "air": null,
+   "score": {
+    "at": "2026-12-04",
+    "searchMonthly": 70336,
+    "competition": 52,
+    "topMarkets": "US 17%, BD 13%, JP 13%",
+    "basis": "Weekly research 4 Dec (J3497). Competition 52: at most 5/6 until it drops to 50."
+   },
+   "note": "4 Dec: near-miss (competition 52); busy not measured. Re-check competition weekly."
+  },
+  {
+   "id": "HOS:099",
+   "channel": "hos",
+   "film": "099",
+   "title": "Experiments That Changed the World (compilation)",
+   "phrase": "experiments that changed the world",
+   "air": "2026-12-10",
+   "videoId": "uAomPaOBrM8",
+   "score": {
+    "at": "2026-12-10",
+    "searchMonthly": 0,
+    "competition": 45,
+    "busyPerDay": 0.0,
+    "bigChannel": false,
+    "topMarkets": "none",
+    "basis": "Launch-morning add, 10 Dec (vidIQ 'experiments that changed the world': under 750 searches a month, competition 45, no top markets). A compilation of finished HOS films, scheduled before the score existed."
+   },
+   "laneChecks": [
+    {
+     "at": "2026-12-10",
+     "daysBefore": 0,
+     "busyRealPerDay": 0.0,
+     "busyPerDay": 0.29,
+     "bigChannel": false,
+     "lane": "green",
+     "basis": "Launch-morning check (airs Thu 10 Dec 18:00 London). vidIQ 'experiments that changed the world', newest first, 3-10 Dec, 50 results: 2 long videos over 4 min, both from channels under 1,000 subscribers (0 and 2); the rest Shorts. No 100k+ channel."
+    }
+   ],
+   "note": "Compilation (HOS 099, six experiments films)."
+  }
+ ]
 }
