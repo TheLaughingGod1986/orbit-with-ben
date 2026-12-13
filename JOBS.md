@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537, J5704.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -106,11 +106,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5677 | mini | blocked | claudecode | – | 011 vo · review · HOS 011: Accept the replacement anesthesia opening VO | J5663 |
 | J5678 | mini | open (after J5677) | – | – | 011 picture · for claudecode · assembly · HOS 011: Retime anesthesia opening and downstream cues after accepted VO | J5663 |
 | J5702 | mini | blocked | codex | – | 011 vo · vo · HOS 011: Record the single corrective anesthesia opening take | J5677 |
-| J5704 | mini | claimed | codex | 2026-12-13T04:53Z | for codex · assembly · `gpt-6.1-sol` · Publish J5702 via Claude Code after privacy review (155017a954) |  |
 | J5705 | mini | open | – | – | 011 vo · for claudecode · review · HOS 011: Independently diagnose corrective opening endpoint failure | J5704 |
 
 Recently finished:
 
+- J5704 done: Publish J5702 via Claude Code after privacy review (155017a954) (Chief ruling: KEEP publication evidence only. HOS PR1046 head 155017a954 merged as 302105cf62b62156bde999efd7da4919a05f8bd3 after full diff/privacy and green CI review. Ruling merged in OWB PR1942 at 7a7559e65d77aec727744e25b4987196e07e4c9e. Endpoint FAIL upheld; no VO acceptance or more generation. Ready J5705 assigned to independent claudecode for exact-hash no-spend diagnosis and remedy proposal. J5702 dependency hold checks 2026-12-13T10:30Z; J5677 action updated and existing hold preserved. J5678/J5669/J4643/J4644 stay gated.)
 - J5703 done: Verify condition for J5677 (UNMET (verified 2026-12-13T03:55Z): J5702 (sole corrective anesthesia opening take) is still open/unclaimed; no HOS PR, branch, worktree, studio-live take02 media, or published exact-hash evidence exists. HOS PR #1044 FIX ruling remains merged at 0ed8306f4718911fa8a4779177f27ab34b0f8822 (take01 4333b81686437cea14bb2c62248020c6bc1f0084dca7a73ba81c3e88b74bb2f8 not accepted). Kept J5677 blocked via jobs.py wait --type input --recheck J5703 --check-at 2026-12-13T06:00:00Z. J5678/J5669/J4643/J4644 and Ben final watch preserved; no VO/picture PASS, assembly release, listening claim, or spend.)
 - J5701 done: Verify condition for J5651 (PR #1941 (macbook/J5701, head b2c2be05f8): CONDITION NOT MET (verified 2026-12-13T04:14Z). PR #1929 (macbook/J5651, head 22084c4cda) remains OPEN with 0 reviews/comments; studio thread #1775 (checked through #7665593903) has no Chief ruling, Ben reply, or authorization/reroute since #7660190569; J5651 stays kind: assembly (Codex --approve-for-me primary). Read-only MacBook check confirms Slot 1 still holds 510 tmp_pack_* files (104528776876 bytes, all >2h old, newest 2026-12-12T15:09:02Z), Slot 2 has 0, free space 140736761856 bytes, git fsck --connectivity-only exit 0. Kept J5651 blocked via jobs.py wait --type input --recheck J5701 --check-at 2026-12-13T10:15:00Z. Zero files deleted, zero spend, no merge.)
 - J5700 done: Verify condition for J5620 (PART MET: J5620 Codex ruling 779568d63e published as b912196319, draft PR #1939 (REVIEW.md only, privacy-checked, unmerged). J5620 kept held with wait --type input --recheck J5700, next check 2026-12-13T10:00Z. UNMET: Chief merge #1939 + reopen/done J5620.)
@@ -133,4 +133,3 @@ Do now
 - J5696 done: Publish J5676 via Claude Code after privacy review (6f7224c325) (Chief ruling: ACCEPT evidence publication only. HOS PR #1043 merged as 834c7416f423ae6d89f65f8c8006f25cd9b64236 from reviewed 6f7224c325; five required checks green, local privacy tests 13/13, role-identity audit clean. No VO PASS. Follow-up: resolve J5676 publication handoff so existing dependent J5677 independently reviews retained that/Letheon word-check conflicts, pace and splice continuity; J5678/J5669/J4643/J4644 and Ben watch remain gated on acceptance.)
 - J5695 done: Verify condition for J5676 (Condition NOT MET: J5676 commit 6f7224c32589ad63e800400fdb4a07b489f9000d remains local-only in /Volumes/MiniWork/scratch/j5676-hos011-vo on codex/j5676-hos011-vo (clean, 19 evidence files); no remote branch/PR on HOS origin and GitHub main path returns HTTP 404. J5696 remains open/unclaimed while claudecode is down until 2026-12-13T03:00:00Z. J5676 kept blocked with wait --type input --recheck J5695 --check-at 2026-12-13T03:30:00Z; J5663/J5675 locks valid and J5677/J5678/J5669/J4643/J4644 holds preserved. Report posted.)
 - J5694 done: Verify condition for J5624 (done)
-- J5693 done: Verify condition for J5667 (Condition NOT MET: review 21554d1aab remains local only in /Volumes/MiniWork/scratch/j5667-chief-review; no remote branch/PR and GitHub main REVIEW.md returns 404. J5687 remains open (claudecode down until 2026-12-13T03:00:00Z). J5667 wait updated with --recheck J5693 and --check-at 2026-12-13T03:30:00Z. HOS PR1038 still OPEN at 58fc2f92; FIX ruling, J5684 corrections, J5668 dependency and assembly holds unchanged.)
