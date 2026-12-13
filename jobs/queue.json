@@ -535386,18 +535386,23 @@
           "at": "2026-12-13T10:48Z",
           "by": "claudecode",
           "what": "step 0 of 6 done"
+        },
+        {
+          "at": "2026-12-13T10:49Z",
+          "by": "claudecode",
+          "what": "step 2 of 6 done: 1: nas_offload PID 15521 (since 12 Dec 07:34Z, target 30 GB) is live, rsyncing MiniWork/scratch/j4806-owb to nas-staging, not stuck; left running. 2: caches-only freed ~6 MB (590->596 MB)."
         }
       ],
-      "remaining_action": "Checking nas_offload state and lock",
+      "remaining_action": "Measuring ~/Library and ~/_desk",
       "due": "2026-12-13T14:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Frees up space on the Mac mini, which has almost run out, so the agents can keep working",
       "urgent": 4,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 6,
-        "at": "2026-12-13T10:48Z",
+        "at": "2026-12-13T10:49Z",
         "by": "claudecode",
         "plan": [
           "Check nas_offload run",
@@ -535406,7 +535411,8 @@
           "Move _desk scratch to SSD/NAS",
           "Check .codex logs",
           "Report"
-        ]
+        ],
+        "note": "1: nas_offload PID 15521 (since 12 Dec 07:34Z, target 30 GB) is live, rsyncing MiniWork/scratch/j4806-owb to nas-staging"
       }
     },
     {
