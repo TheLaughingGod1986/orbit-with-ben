@@ -527415,9 +527415,14 @@
           "at": "2026-12-13T03:16Z",
           "by": "claudecode",
           "what": "step 3 of 4 done: Milestones pass (4.50/11.86/24.44/33.00 Scribe, RMS offsets agree); tail PCM equal; loudness -20.4 vs orig ch00 -19.9 LUFS. FIX: 'that' unresolved (5 ASR passes miss it) and raw take ends mid-sound (last sample ~-28 dBFS, hard cut at join)"
+        },
+        {
+          "at": "2026-12-13T03:17Z",
+          "by": "claudecode",
+          "what": "step 4 of 4 done: FIX review published as HOS PR #1044 (head b3dff799); check_all 011 ALL CHECKS PASS"
         }
       ],
-      "remaining_action": "Publish the FIX review and park it for the Chief",
+      "remaining_action": "Chief merges the review and sends the opening back for one corrective take",
       "kind": "review",
       "plain": "Check the new anesthesia voice and opening timings",
       "rerouted_from": {
@@ -527429,9 +527434,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-13T03:16Z",
+        "at": "2026-12-13T03:17Z",
         "by": "claudecode",
         "plan": [
           "Read lock and take evidence",
@@ -527439,7 +527444,7 @@
           "Check splice and tail boundary",
           "Write KEEP/FIX review and publish"
         ],
-        "note": "Milestones pass (4.50/11.86/24.44/33.00 Scribe, RMS offsets agree); tail PCM equal; loudness -20.4 vs orig ch00 -19.9 LU"
+        "note": "FIX review published as HOS PR #1044 (head b3dff799); check_all 011 ALL CHECKS PASS"
       },
       "taskKeys": [
         "HOS:011"
