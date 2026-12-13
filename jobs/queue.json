@@ -529606,13 +529606,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-13T03:52Z",
-      "eta": "2026-12-13T05:52Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-13T03:52Z",
-      "result": "",
+      "result": "UNMET (verified 2026-12-13T03:55Z): J5702 (sole corrective anesthesia opening take) is still open/unclaimed; no HOS PR, branch, worktree, studio-live take02 media, or published exact-hash evidence exists. HOS PR #1044 FIX ruling remains merged at 0ed8306f4718911fa8a4779177f27ab34b0f8822 (take01 4333b81686437cea14bb2c62248020c6bc1f0084dca7a73ba81c3e88b74bb2f8 not accepted). Kept J5677 blocked via jobs.py wait --type input --recheck J5703 --check-at 2026-12-13T06:00:00Z. J5678/J5669/J4643/J4644 and Ben final watch preserved; no VO/picture PASS, assembly release, listening claim, or spend.",
       "history": [
         {
           "at": "2026-12-13T03:52Z",
@@ -529648,6 +529648,11 @@
           "at": "2026-12-13T03:56Z",
           "by": "gemini",
           "what": "step 3 of 3 done: Recorded UNMET input hold on J5677 with --recheck J5703, check_at 2026-12-13T06:00:00Z"
+        },
+        {
+          "at": "2026-12-13T03:56Z",
+          "by": "gemini",
+          "what": "done: UNMET (verified 2026-12-13T03:55Z): J5702 (sole corrective anesthesia opening take) is still open/unclaimed; no HOS PR, branch, worktree, studio-live take02 media, or published exact-hash evidence exists. HOS PR #1044 FIX ruling remains merged at 0ed8306f4718911fa8a4779177f27ab34b0f8822 (take01 4333b81686437cea14bb2c62248020c6bc1f0084dca7a73ba81c3e88b74bb2f8 not accepted). Kept J5677 blocked via jobs.py wait --type input --recheck J5703 --check-at 2026-12-13T06:00:00Z. J5678/J5669/J4643/J4644 and Ben final watch preserved; no VO/picture PASS, assembly release, listening claim, or spend."
         }
       ],
       "remaining_action": "Post condition-verification report and stop",
