@@ -1,0 +1,343 @@
+{
+ "job": "J5719",
+ "film": "HOS:011",
+ "status": "PROPOSED execution manifest for elected-Chief commissioning; not spend authority",
+ "generated_at": "2026-12-13",
+ "source_manifest": {
+  "path": "~/_desk/J5711/ROW_MANIFEST_v02_7e21ac2.json",
+  "sha256": "fa1d4a7fb9d599071f546526628d8baf2ccbb319f71b578d57e094709e9bc680",
+  "matches_J5713": true
+ },
+ "decisions": {
+  "path": "OWB jobs/reviews/J5713/STILL_DECISIONS.json",
+  "accepted": [
+   "P2:10a",
+   "P4:02b",
+   "P4:03b",
+   "P4:04b"
+  ]
+ },
+ "fresh_evidence": {
+  "file": "evidence/FLOW_READ_2026-12-13T0616Z.json",
+  "read_utc": [
+   "2026-12-13T06:16:29+00:00",
+   "2026-12-13T06:16:41+00:00"
+  ],
+  "ultra": true,
+  "balance_credits": 10050,
+  "balance_end": 10050,
+  "pending": false,
+  "liability": 0,
+  "active_reservations": {
+   "HOS013_PASS1": {
+    "cap": 6600,
+    "film": "HOS:013",
+    "active": true
+   },
+   "HOS013_RETAKE1": {
+    "cap": 800,
+    "film": "HOS:013",
+    "active": true
+   },
+   "HOS013_RETAKE2": {
+    "cap": 200,
+    "film": "HOS:013",
+    "active": true
+   },
+   "HOS013_ROW63_T8": {
+    "cap": 24,
+    "film": "HOS:013",
+    "active": true
+   }
+  },
+  "active_reservation_caps_total": 7624,
+  "veo_lite_displayed": [
+   "Generating will use 5 credits"
+  ],
+  "settings_read": {
+   "models": [
+    "Veo 3.1 - Lite"
+   ],
+   "outputs": [
+    "x1"
+   ],
+   "durations": [
+    "8s"
+   ],
+   "aspects": [
+    "16:9"
+   ],
+   "pill": [
+    "Video \u00b7 720p \u00b7 8s"
+   ]
+  },
+  "create_clicks": 0,
+  "reservations_written": 0,
+  "ledger_unchanged": true
+ },
+ "caps": {
+  "per_row_credits": 5,
+  "batch_total_credits": 20,
+  "takes_per_row": 1,
+  "headroom_check": {
+   "balance": 10050,
+   "minus_liability": 0,
+   "minus_active_reservation_caps": 7624,
+   "headroom": 2426,
+   "batch_fits": true
+  },
+  "all32_ceiling": {
+   "ceiling": 350,
+   "this_batch": 20,
+   "other_28_rows_v02_caps": 330,
+   "note": "v02 sums: 345 base, 350 with P4:09a option B (chosen); this batch is 20 of it, not extra",
+   "never_over_350": true,
+   "other_28_detail": "325 base + 5 for P4:09a option B (chosen per J5707)",
+   "this_batch_plus_others": 350
+  }
+ },
+ "execution_guards": [
+  "explicit Chief commission naming this manifest sha and a reservation id first",
+  "SharedFlowAccounting().reserve(<id>, cap=20) before the first Create, released/reconciled after",
+  "per Create, under the writer lock: Ultra true, live balance, pending false, headroom vs all active reservations, model Veo 3.1 - Lite, x1, 8s, 720p, 16:9, Frames, displayed \"Generating will use 5 credits\" exactly; any other price stops the batch",
+  "upload file hash must equal derived_sha256 before attaching",
+  "one attempt per row, no retries; attempt-without-receipt stops the batch",
+  "balance after <= before - 5 recorded per row; outputs versioned to NAS 04_Generated-Clips/J5719x_video_v01 with sha256",
+  "no stretch, loop, freeze or timing shift; used window stays [0, used_duration_s]",
+  "independent Codex review of motion before any assembly use"
+ ],
+ "rows": [
+  {
+   "row_id": "P2:10a",
+   "start_image": {
+    "accepted_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5711_start_stills_v01/P2_10a_start_v01.png",
+    "accepted_sha256": "813b954a3b9f9dc1d7defddccb23c73f92544fbeef9b7631224ebc5cc519c6a1",
+    "live_sha256_2026_12_13": "813b954a3b9f9dc1d7defddccb23c73f92544fbeef9b7631224ebc5cc519c6a1",
+    "size": [
+     1376,
+     768
+    ],
+    "upload_file": {
+     "recipe": "crop box (8,1,1368,766) -> 1360x765 exact 16:9, no resize/pad/stretch",
+     "derived_sha256": "dab0ada4f659092841ff8801c1fcee18e140a9901ab2f236ce9a3748dcbda233",
+     "note": "re-derive from the accepted PNG at commission time and require this exact hash; original untouched"
+    }
+   },
+   "v02_source_window": {
+    "timeline_s": [
+     173.13,
+     175.66
+    ],
+    "used_window_s": [
+     0.0,
+     2.53
+    ],
+    "used_duration_s": 2.53,
+    "frames_needed_24fps": 60.72,
+    "native_frames_at_8s_24fps": 192,
+    "coverage": "OK",
+    "changed": false
+   },
+   "route": {
+    "tool": "Flow",
+    "mode": "Frames (start frame only, no end frame)",
+    "model": "Veo 3.1 - Lite",
+    "outputs": "x1",
+    "duration_ui": "8s",
+    "resolution": "720p",
+    "aspect": "16:9",
+    "lower_priority": false
+   },
+   "prompt_proposed": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Quiet wooden porch of a rural Georgia doctor's office, dusty coach road winding away under clear daylight; plain unlabelled amber bottle on the porch rail. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Continuous natural motion from the supplied start frame. Camera: pan-right.",
+   "prompt_proposed_sha256": "8ceefd39b264e1c831f9ef92938767d59e965dd51c07fe4624fb86a3922ba515",
+   "prompt_basis": {
+    "v02_start_brief_sha256": "bb34034302ea5e77bd622234792bde6cb173b766453ec898c2a13b8594b07260",
+    "v01_video_prompt_sha256": "0993f08e27ee9153edacd8d87f8f94ecec372228c40b6734cf4f3efb18218ce0",
+    "v01_camera": "pan-right",
+    "why_not_v01_verbatim": "v01 has no bottle and no blank-label line; start frame carries the corrected bottle"
+   },
+   "clear_air": false,
+   "cap": {
+    "takes": 1,
+    "displayed_price_credits": 5,
+    "row_cap_credits": 5,
+    "retake": "none; a failed take returns to Chief"
+   },
+   "corrections_v02": "Remove pseudo-writing on foreground amber bottle; keep porch + coach-road composition for the 2.53 s window."
+  },
+  {
+   "row_id": "P4:02b",
+   "start_image": {
+    "accepted_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5711_start_stills_v01/P4_02b_start_v01.png",
+    "accepted_sha256": "7fdbc3d1f2bc483aaf6cbf1c70e7a059c587017f53eaf3be614e73d3f8d412bc",
+    "live_sha256_2026_12_13": "7fdbc3d1f2bc483aaf6cbf1c70e7a059c587017f53eaf3be614e73d3f8d412bc",
+    "size": [
+     1376,
+     768
+    ],
+    "upload_file": {
+     "recipe": "crop box (8,1,1368,766) -> 1360x765 exact 16:9, no resize/pad/stretch",
+     "derived_sha256": "98be788e2b23aea6ad712617f69c829bb7ff5ac3003228d824acfca643792429",
+     "note": "re-derive from the accepted PNG at commission time and require this exact hash; original untouched"
+    }
+   },
+   "v02_source_window": {
+    "timeline_s": [
+     281.36,
+     285.86
+    ],
+    "used_window_s": [
+     0.0,
+     4.5
+    ],
+    "used_duration_s": 4.5,
+    "frames_needed_24fps": 108.0,
+    "native_frames_at_8s_24fps": 192,
+    "coverage": "OK",
+    "changed": false
+   },
+   "route": {
+    "tool": "Flow",
+    "mode": "Frames (start frame only, no end frame)",
+    "model": "Veo 3.1 - Lite",
+    "outputs": "x1",
+    "duration_ui": "8s",
+    "resolution": "720p",
+    "aspect": "16:9",
+    "lower_priority": false
+   },
+   "prompt_proposed": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Window daylight, glass apothecary bottle of orange-tinted liquid beside a blank red-wax-sealed parchment on a mahogany desk. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Continuous natural motion from the supplied start frame. Camera: push-in.",
+   "prompt_proposed_sha256": "6b3adf512fcedc756f40a307a90e86eb4489fc7888f141c047a9a3215ef4ea66",
+   "prompt_basis": {
+    "v02_start_brief_sha256": "e87338584b1f1367aa7b2f58b902f30be841e462634c82268089c99bad7a29e7",
+    "v01_video_prompt_sha256": "84bce03f8ac8ade48918ed9139540ded0fc7b6650b3b20c52115d79e0ec08479",
+    "v01_camera": "push-in",
+    "why_not_v01_verbatim": "v01 says parchment deed (invites lettering); v02 says blank sealed parchment"
+   },
+   "clear_air": false,
+   "cap": {
+    "takes": 1,
+    "displayed_price_credits": 5,
+    "row_cap_credits": 5,
+    "retake": "none; a failed take returns to Chief"
+   },
+   "corrections_v02": "Deed blank sealed parchment."
+  },
+  {
+   "row_id": "P4:03b",
+   "start_image": {
+    "accepted_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5711_start_stills_v01/P4_03b_start_v01.png",
+    "accepted_sha256": "6bb74ce90910d46516e44a3c607a5a8da4b5f4e329f03f3b05577a5e602e6805",
+    "live_sha256_2026_12_13": "6bb74ce90910d46516e44a3c607a5a8da4b5f4e329f03f3b05577a5e602e6805",
+    "size": [
+     1376,
+     768
+    ],
+    "upload_file": {
+     "recipe": "crop box (8,1,1368,766) -> 1360x765 exact 16:9, no resize/pad/stretch",
+     "derived_sha256": "7dc82d5091fac78ba98616756e739b8cdae14aa503725d663a435fc1d45afecc",
+     "note": "re-derive from the accepted PNG at commission time and require this exact hash; original untouched"
+    }
+   },
+   "v02_source_window": {
+    "timeline_s": [
+     290.58,
+     297.5
+    ],
+    "used_window_s": [
+     0.0,
+     6.92
+    ],
+    "used_duration_s": 6.92,
+    "frames_needed_24fps": 166.08,
+    "native_frames_at_8s_24fps": 192,
+    "coverage": "OK",
+    "changed": false
+   },
+   "route": {
+    "tool": "Flow",
+    "mode": "Frames (start frame only, no end frame)",
+    "model": "Veo 3.1 - Lite",
+    "outputs": "x1",
+    "duration_ui": "8s",
+    "resolution": "720p",
+    "aspect": "16:9",
+    "lower_priority": false
+   },
+   "prompt_proposed": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Two Boston surgeons in a bright ward corridor unstopper an orange-tinted bottle, waft a hand above it and exchange a knowing smile; no visible vapour. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Clear air: no smoke, steam, mist, vapour curls or visible gas anywhere (ether/chloroform depiction rule, J5684). Continuous natural motion from the supplied start frame. Camera: push-in.",
+   "prompt_proposed_sha256": "15f0b4f9fd33f3c50cb8223fe82589d919bcf1eaa06793c3ebce1247c5f10f62",
+   "prompt_basis": {
+    "v02_start_brief_sha256": "6e800592180aee8c8582ee97b9330ac8eedded5510c0c953b75146c6bfb74a46",
+    "v01_video_prompt_sha256": "2e9dcadfc0cf3ff0b1e1b9ed1da53cb00f7187683be8c8c9c5cf0a0228338726",
+    "v01_camera": "push-in",
+    "why_not_v01_verbatim": "v01 says waft the vapour; breaks J5684 clear-air rule"
+   },
+   "clear_air": true,
+   "cap": {
+    "takes": 1,
+    "displayed_price_credits": 5,
+    "row_cap_credits": 5,
+    "retake": "none; a failed take returns to Chief"
+   },
+   "corrections_v02": "Remove smoke-like curls: wafting shown by gesture and expression only."
+  },
+  {
+   "row_id": "P4:04b",
+   "start_image": {
+    "accepted_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5711_start_stills_v01/P4_04b_start_v01.png",
+    "accepted_sha256": "87b17526b48e51af42f369f8eba7e3f962dbb9a15aa3fe46816e0c2e451fbe9f",
+    "live_sha256_2026_12_13": "87b17526b48e51af42f369f8eba7e3f962dbb9a15aa3fe46816e0c2e451fbe9f",
+    "size": [
+     1376,
+     768
+    ],
+    "upload_file": {
+     "recipe": "crop box (8,1,1368,766) -> 1360x765 exact 16:9, no resize/pad/stretch",
+     "derived_sha256": "57d6a4842277308ea497cc4c3f0fc2798c19cb3269a040d1285f0ef69e76930e",
+     "note": "re-derive from the accepted PNG at commission time and require this exact hash; original untouched"
+    }
+   },
+   "v02_source_window": {
+    "timeline_s": [
+     304.8,
+     309.2
+    ],
+    "used_window_s": [
+     0.0,
+     4.4
+    ],
+    "used_duration_s": 4.4,
+    "frames_needed_24fps": 105.6,
+    "native_frames_at_8s_24fps": 192,
+    "coverage": "OK",
+    "changed": false
+   },
+   "route": {
+    "tool": "Flow",
+    "mode": "Frames (start frame only, no end frame)",
+    "model": "Veo 3.1 - Lite",
+    "outputs": "x1",
+    "duration_ui": "8s",
+    "resolution": "720p",
+    "aspect": "16:9",
+    "lower_priority": false
+   },
+   "prompt_proposed": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Close daylight push on a steel nib pen resting beside a blank cream letter and brass inkstand. All paper, labels, books, bottles and documents blank and unlettered; any sourced wording is added in edit by J5662. Continuous natural motion from the supplied start frame. Camera: push-in.",
+   "prompt_proposed_sha256": "8324b6e0c70983d171e93d3f0f507fef91c67ff07b0bd653d8028d73d8d0ebf6",
+   "prompt_basis": {
+    "v02_start_brief_sha256": "22d3f9771a45d6a9cd7c622db6a6a067db159129b06976fc7558af9de2716ee9",
+    "v01_video_prompt_sha256": "aa0b016a2d50232290d7ad4577031628886ca0a31f9bec05bdf0fb63835a4cfe",
+    "v01_camera": "push-in",
+    "why_not_v01_verbatim": "v01 says freshly written letter page; v02 requires blank letter"
+   },
+   "clear_air": false,
+   "cap": {
+    "takes": 1,
+    "displayed_price_credits": 5,
+    "row_cap_credits": 5,
+    "retake": "none; a failed take returns to Chief"
+   },
+   "corrections_v02": "Letter and bottle labels blank; remove modern binaural stethoscope."
+  }
+ ]
+}

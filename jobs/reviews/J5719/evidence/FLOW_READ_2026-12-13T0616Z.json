@@ -1,0 +1,87 @@
+{
+ "job": "J5719",
+ "read_at_start": "2026-12-13T06:16:29+00:00",
+ "create_clicks": 0,
+ "reservations_written": 0,
+ "spend_credits": 0,
+ "lock": "SharedFlowAccounting() writer lock held for the whole read",
+ "shared_ledger_under_lock": {
+  "pending": false,
+  "liability": 0,
+  "spent": null,
+  "active_reservations": {
+   "HOS013_PASS1": {
+    "cap": 6600,
+    "film": "HOS:013",
+    "active": true
+   },
+   "HOS013_RETAKE1": {
+    "cap": 800,
+    "film": "HOS:013",
+    "active": true
+   },
+   "HOS013_RETAKE2": {
+    "cap": 200,
+    "film": "HOS:013",
+    "active": true
+   },
+   "HOS013_ROW63_T8": {
+    "cap": 24,
+    "film": "HOS:013",
+    "active": true
+   }
+  },
+  "inactive_reservation_count": 80
+ },
+ "host": "flow.google.com",
+ "balances_dom": [],
+ "account_count": 1,
+ "entitlement": {
+  "ultra": true,
+  "balance": 10050,
+  "read_at": "2026-12-13T06:16:31+00:00"
+ },
+ "veo_lite": {
+  "host": "flow.google.com",
+  "models": [
+   "Veo 3.1 - Lite"
+  ],
+  "outputs": [
+   "x1"
+  ],
+  "aspects": [
+   "16:9"
+  ],
+  "durations": [
+   "8s"
+  ],
+  "prices": [
+   "Generating will use 5 credits"
+  ],
+  "balances": [],
+  "ultra": false,
+  "create_count": 0,
+  "settings_opened": true,
+  "resolution_read": {
+   "selected": [
+    "videocam Video",
+    "crop_free Frames",
+    "crop_16_9 16:9",
+    "8s",
+    "x1"
+   ],
+   "res_tokens": [
+    "720p"
+   ],
+   "pill": [
+    "Video \u00b7 720p \u00b7 8s"
+   ],
+   "price": [
+    "Generating will use 5 credits"
+   ]
+  }
+ },
+ "balance_end": 10050,
+ "shared_ledger_end_unchanged": true,
+ "read_at_end": "2026-12-13T06:16:41+00:00"
+}
