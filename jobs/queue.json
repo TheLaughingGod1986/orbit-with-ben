@@ -527767,6 +527767,11 @@
           "at": "2026-12-13T04:55Z",
           "by": "relay",
           "what": "condition verification queued: J5710"
+        },
+        {
+          "at": "2026-12-13T04:56Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-13T16:00:00Z"
         }
       ],
       "remaining_action": "After J5668 acceptance: opening rows <=8 s, answer image by 5 s, music/end-screen shift, combined cue schedule, J5669 handoff",
@@ -527791,10 +527796,12 @@
         "HOS:011"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "J5668 corrected cleared scene plates accepted (it is blocked: 32/38 rows need new pixels, 6 Part 01 rows deferred). Opening rows and answer image cannot be built without them; the brief forbids reusing rejected originals. Audio + downstream map done in HOS PR #1050 (J5678_retime_v01/CHECKPOINT.md).",
-        "check_at": "2026-12-13T05:55:31+00:00",
-        "recheck_task": "J5710"
+        "type": "input",
+        "condition": "NOT MET at 04:58Z (J5710): J5668 still blocked, parked for Chief since 04:17Z (32/38 rows need new pixels, separate capped Chief generation decision required per HOS PR1047 MISSING_ROW_REQUEST.md; 6 Part 01 rows deferred under J5663). No corrected cleared scene plates exist or are accepted. Audio + downstream retime map done in HOS PR #1050. Reopen J5678 only after J5668 plates are accepted.",
+        "check_at": "2026-12-13T16:00:00Z",
+        "last_recheck": "J5710",
+        "checked_at": "2026-12-13T04:56:56+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
