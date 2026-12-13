@@ -488422,18 +488422,23 @@
           "at": "2026-12-13T07:34Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-13T07:36Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Found open PR #1953 (J5726, opened 06:56Z today, CI green) covering FY9D-R2ORPo 7d (5-11 Dec Pacific) including reachBySource and searchTerms; now verifying live Studio CDP 9222 and scorecard rendering."
         }
       ],
-      "remaining_action": "Inspecting existing FOH 015 detail.json, studio_read.json, and recent FOH read commits",
+      "remaining_action": "Independently verifying FOH 015 (FY9D-R2ORPo) 5-11 Dec Pacific Studio numbers on CDP 9222 and checking PR #1953 completeness against J5225 requirements",
       "due": "2026-12-13T12:00:00Z",
       "kind": "studio",
       "taskKeys": [
         "WW2:015"
       ],
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-13T07:34Z",
+        "at": "2026-12-13T07:36Z",
         "by": "gemini",
         "plan": [
           "Check existing FOH 015 analytics & Studio import conventions",
@@ -488441,7 +488446,8 @@
           "Import 7d Studio read with field-order-studio-import.ts",
           "Check/sync WW2 analytics & rules review follow-up",
           "Commit/push from clean worktree, post report & complete job"
-        ]
+        ],
+        "note": "Found open PR #1953 (J5726, opened 06:56Z today, CI green) covering FY9D-R2ORPo 7d (5-11 Dec Pacific) including reachByS"
       }
     },
     {
