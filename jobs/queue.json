@@ -533963,13 +533963,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-13T09:09Z",
-      "eta": "2026-12-13T11:09Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-13T09:00Z",
-      "result": "",
+      "result": "parked for Chief: J2704 condition MET at 09:10Z (recorded via wait --recheck J5751). J2708 done, HOS PR #1040 merged 03:51Z, history-of-science-content-ops has 21 Preview-only env vars (0 Prod/Dev), softBlock null, Production deploy dpl_67ao5AXaWfQMehd3cyjGRNGWjdJF unchanged. Reopen is Chief-only (refused for claudecode). Chief run: python3 scripts/jobs.py reopen J2704 --agent codex --reason 'J5751: J2708 Preview DB live; run hosted Preview build + smoke checks' --git",
       "history": [
         {
           "at": "2026-12-13T09:00Z",
@@ -533990,6 +533990,11 @@
           "at": "2026-12-13T09:09Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-13T09:10Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: J2704 condition MET at 09:10Z (recorded via wait --recheck J5751). J2708 done, HOS PR #1040 merged 03:51Z, history-of-science-content-ops has 21 Preview-only env vars (0 Prod/Dev), softBlock null, Production deploy dpl_67ao5AXaWfQMehd3cyjGRNGWjdJF unchanged. Reopen is Chief-only (refused for claudecode). Chief run: python3 scripts/jobs.py reopen J2704 --agent codex --reason 'J5751: J2708 Preview DB live; run hosted Preview build + smoke checks' --git"
         }
       ],
       "remaining_action": "Reading J2704 and J2708 history",
