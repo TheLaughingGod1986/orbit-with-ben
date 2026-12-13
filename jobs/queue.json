@@ -523705,6 +523705,11 @@
           "at": "2026-12-13T09:16Z",
           "by": "relay",
           "what": "condition verification queued: J5756"
+        },
+        {
+          "at": "2026-12-13T09:31Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-13T15:35:00Z"
         }
       ],
       "remaining_action": "J5641 FIX: J5665 reconciles holds, Newton interval and 0.353s threshold; J5666 decides acceptance. Prior privacy publication hold remains separate. Ruling: PR 1933.",
@@ -523734,12 +523739,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "PART MET (J5694, 13 Dec 03:1xZ): Claude Code published the J5624 ruling. It pushed exact SHA 0460a73c963f to origin codex/J5624-chief-review and opened draft PR #1937 (4 jobs/reviews/J5624 files, privacy-checked: no emails/tokens/PII, role identity). UNMET: Chief merge of PR #1937; J5666 final acceptance (open, unclaimed) after J5665 corrections (HOS 263bdc86 / OWB 9d98eac8); HOS PR #1031 + OWB PR #1924 unmerged. Publication grants no PASS. Chief: merge #1937, then after J5666 accept: jobs.py reopen J5624 + done.",
-        "check_at": "2026-12-13T10:16:31+00:00",
-        "last_recheck": "J5694",
-        "checked_at": "2026-12-13T03:10:42+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5756"
+        "condition": "UNMET (J5756, 13 Dec 09:3xZ): OWB draft PR #1937 (J5624 ruling, head 0460a73c963f) open, not merged; J5666 final acceptance still open/unclaimed; OWB PR #1924 (head 9d98eac8) and HOS PR #1031 open, unmerged (HOS #1031 head is now 970cc48f, not 263bdc86 as J5694 recorded, so J5666 must verify the new head). Chief: merge #1937, then after J5666 accepts: jobs.py reopen J5624 + done.",
+        "check_at": "2026-12-13T15:35:00Z",
+        "last_recheck": "J5756",
+        "checked_at": "2026-12-13T09:31:38+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
