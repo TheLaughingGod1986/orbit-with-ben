@@ -536993,15 +536993,20 @@
           "at": "2026-12-13T12:46Z",
           "by": "claudecode",
           "what": "step 2 of 5 done: r2_preflight: fail-closed scans + manifest-tied source validation; selftest 67/67; real preserve 15/15 eligible, 0 scan errors; 17/17 rows fresh"
+        },
+        {
+          "at": "2026-12-13T12:51Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: PR1065 at 8960d6d3: shared current_state_checks in both real-copy tests + both-state synthetic test; review_check exit 0, 43 tests, no skip; check_all pass"
         }
       ],
-      "remaining_action": "Complete PR1065 test parity",
+      "remaining_action": "Finish PR1063 evidence and push both heads",
       "kind": "assembly",
       "plain": "Fix the archive safety checks and finish the ledger regression tests",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-13T12:46Z",
+        "at": "2026-12-13T12:51Z",
         "by": "claudecode",
         "plan": [
           "Preflight fail-closed scans",
@@ -537010,7 +537015,7 @@
           "Regenerate evidence",
           "Push heads + hand off"
         ],
-        "note": "r2_preflight: fail-closed scans + manifest-tied source validation; selftest 67/67; real preserve 15/15 eligible, 0 scan "
+        "note": "PR1065 at 8960d6d3: shared current_state_checks in both real-copy tests + both-state synthetic test; review_check exit 0"
       },
       "taskKeys": [
         "HOS:013"
