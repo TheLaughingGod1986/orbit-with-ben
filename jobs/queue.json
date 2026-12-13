@@ -535028,16 +535028,21 @@
           "at": "2026-12-13T10:34Z",
           "by": "codex",
           "what": "step 2 of 4 done: Fixed punctuation parsing and leaked test identity environment. Same three failures reproduced on base and old head; ordered repaired suite passes 79 tests without changing identity enforcement."
+        },
+        {
+          "at": "2026-12-13T10:38Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: PR #1965 fast-forwarded to 0e49282501. Shell repair and CI fixture isolation verified; real offline Claude unattended deny/read probes passed. Full scripts suite detached in tmux J5761-checks; log ~/_desk/logs/J5761-checks.log, exit ~/_desk/logs/J5761-checks.done. Gemini/Cursor/Codex full native proofs and post-merge launcher deployment remain."
         }
       ],
-      "remaining_action": "Verifying installed Mini policies and launcher deployment",
+      "remaining_action": "Finish native launcher proofs, read test receipts and return corrected PR for Chief review",
       "due": "2026-12-14T12:00:00Z",
       "kind": "assembly",
       "plain": "Fixes gaps in the merge guard and proves it works on the Mini",
       "progress": {
         "step": 2,
         "of": 4,
-        "at": "2026-12-13T10:34Z",
+        "at": "2026-12-13T10:38Z",
         "by": "codex",
         "plan": [
           "Inspect guard and failures",
@@ -535045,7 +535050,7 @@
           "Verify Mini launchers",
           "Publish for Chief review"
         ],
-        "note": "Fixed punctuation parsing and leaked test identity environment. Same three failures reproduced on base and old head; ord"
+        "note": "PR #1965 fast-forwarded to 0e49282501. Shell repair and CI fixture isolation verified; real offline Claude unattended de"
       }
     },
     {
