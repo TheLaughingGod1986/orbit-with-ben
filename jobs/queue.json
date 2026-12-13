@@ -526474,9 +526474,14 @@
           "at": "2026-12-13T00:19Z",
           "by": "relay",
           "what": "condition verification queued: J5686"
+        },
+        {
+          "at": "2026-12-13T00:22Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-13T01:19:33Z"
         }
       ],
-      "remaining_action": "Chief review of facts PR 1038",
+      "remaining_action": "Publish the completed scene-reference ruling through J5687, then have Chief verify it before releasing the corrections",
       "due": "2026-12-13T12:00:00Z",
       "kind": "facts",
       "plain": "Check the people, medical equipment and vapour in the surgery scenes",
@@ -526492,10 +526497,12 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j5667-chief-review codex/j5667-chief-review",
-        "check_at": "2026-12-13T01:19:33+00:00",
-        "recheck_task": "J5686"
+        "type": "input",
+        "condition": "J5686 verified 2026-12-13: completed review 21554d1aab1816931aa9504d3c1918441b04321f remains local in /Volumes/MiniWork/scratch/j5667-chief-review on codex/j5667-chief-review. No matching remote branch or PR; jobs/reviews/J5667/REVIEW.md absent from GitHub main (404). Publication job J5687 is open. Requires its privacy-reviewed publication and elected-Chief check of the published FIX ruling. HOS PR1038 remains OPEN at 58fc2f92; J5684 corrections and J5668 dependency remain required, no picture or assembly clearance.",
+        "check_at": "2026-12-13T01:19:33Z",
+        "last_recheck": "J5686",
+        "checked_at": "2026-12-13T00:22:58+00:00",
+        "checked_by": "codex"
       }
     },
     {
