@@ -110,7 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5720 | mini | open (after J5717) | – | – | 011 picture · for codex · chief · HOS 011: Review seven character anchors before sibling starts | J5713 |
 | J5721 | mini | open (after J5718) | – | – | 011 picture · for codex · chief · HOS 011: Review eight corrected object and environment starts | J5713 |
 | J5722 | mini | open (after J5719) | – | – | 011 picture · for codex · chief · HOS 011: Decide guarded video commission for four accepted starts | J5713 |
-| J5723 | mini | open | – | – | review · Verify condition for J5668 |  |
+| J5723 | mini | claimed | claudecode | 2026-12-13T07:45Z | review · Verify condition for J5668 |  |
 
 Recently finished:
 
