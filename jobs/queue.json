@@ -532231,13 +532231,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-13T06:57Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T06:41Z",
-      "result": "parked for Chief: PR #1957 ready for review and merge — Field Order History (UCu94mInMFosxu3W0H6jlI6Q) 2026-12-13 Lifetime channel totals (subscribers: 2, watchHours: 18.7 at 2026-12-13T07:09:13Z); field-order vitest 22/22 passed; no public changes.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-13T06:41Z",
@@ -532283,25 +532283,17 @@
           "at": "2026-12-13T07:11Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: PR #1957 ready for review and merge — Field Order History (UCu94mInMFosxu3W0H6jlI6Q) 2026-12-13 Lifetime channel totals (subscribers: 2, watchHours: 18.7 at 2026-12-13T07:09:13Z); field-order vitest 22/22 passed; no public changes."
+        },
+        {
+          "at": "2026-12-13T08:15Z",
+          "by": "codex",
+          "what": "reopened: Chief ACCEPT recorded in merged PR 1957, main commit 352f63e528. Reopen solely to claim and close accepted completed work; evidence and conflict resolution reviewed, 22/22 tests pass. Follow-up existing daily collection. Earlier review-progress step 3 closure wording was premature: first done command required claim; correcting now."
         }
       ],
       "remaining_action": "Awaiting elected Chief review and merge of PR #1957",
       "due": "2026-12-13T06:40:59Z",
       "kind": "studio",
-      "plain": "Read Field Order History’s subscribers and watch hours so the board stays current",
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-13T07:11Z",
-        "by": "gemini",
-        "plan": [
-          "Inspect CDP Studio tab and verify FOH channel",
-          "Read Lifetime subscribers and watch hours in Studio Analytics",
-          "Import dated read and commit from clean worktree",
-          "Report numbers on studio thread and close job"
-        ],
-        "note": "Posted J5728 totals report on studio thread; parking J5728 for Chief merge of PR #1957"
-      }
+      "plain": "Read Field Order History’s subscribers and watch hours so the board stays current"
     },
     {
       "id": "J5729",
