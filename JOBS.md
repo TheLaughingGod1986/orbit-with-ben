@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537, J5698, J4944.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537, J5698.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -64,7 +64,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4861 | mini | blocked | – | – | 013 picture · video · HOS 013 Darwin: retake rows 10, 58, 61, 64 and 65 (motion faults from the frame reviews) |  |
 | J4931 | mini | blocked | gemini | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J4938 | mini | blocked | – | – | 011 upload · studio · Package and upload WW2 011 long v02c (P-51 Mustang: Why It Needed a British Engine) Private, Sat 12 Dec 17:00 London |  |
-| J4944 | mini | claimed | codex | 2026-12-13T05:27Z | 034 edit · for codex · review · OWB 034: independent review of J4936 replacement reclassification Short |  |
 | J5023 | mini | blocked | gemini | – | 034 upload · studio · OWB 034 Pluto (jaAIgi5WuSM): update Uranus series line + link after oASsmqZfWU4 is public (J5022) | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1784 |
 | J5066 | mini | blocked | – | – | review · FOH: drop-off read for B-29 (RqYjADxvJy8) and St Nazaire (aW1cF9DPcY8) once Studio shows their retention curves |  |
 | J5075 | mini | blocked | gemini | – | 004 upload · studio · FOH 004 Torpedoes: 7-day read after the 11 Dec packaging reset | J5071 |
