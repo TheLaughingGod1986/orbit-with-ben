@@ -538104,16 +538104,21 @@
           "at": "2026-12-13T15:19Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Verified shell_blocked (all 9 separator/redirection/read cases PASS), 180 local tests PASS (mini_repair+install_git_identity+relay_handoffs+agent_gh_guard+macbook_worker+email_ratchet+no_private_network), PR #1965 Rules CI 49108819013 SUCCESS, and main Rules CI 49119063303 SUCCESS."
+        },
+        {
+          "at": "2026-12-13T15:21Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Verified Mini deployment (install dry-run changed=[], helper SHA-256 matches, live relay PATH resolves gh to scripts/agent-bin/gh, probe_launchers PASS on both launchers, live Gemini PreToolUse hook blocked merge command in-session, installed claude/gemini/cursor hooks + codex execpolicy + ~/.local/bin/gh all PASS). No code gap found; duplicate of completed J5761."
         }
       ],
-      "remaining_action": "Verify Mini native enforcement and launcher deployment, then check if any gap remains",
+      "remaining_action": "Park J5794 for Chief review and post verification report on the studio thread",
       "due": "2026-12-14T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixes a gap in the block that stops agents merging through GitHub's own button",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-13T15:19Z",
+        "at": "2026-12-13T15:21Z",
         "by": "gemini",
         "plan": [
           "Audit J5761/PR#1965 merged state vs J5794 requirements",
@@ -538121,7 +538126,7 @@
           "Verify Mini launcher deployment & native CLI enforcement",
           "Compile verification report and park for Chief review"
         ],
-        "note": "Verified shell_blocked (all 9 separator/redirection/read cases PASS), 180 local tests PASS (mini_repair+install_git_iden"
+        "note": "Verified Mini deployment (install dry-run changed=[], helper SHA-256 matches, live relay PATH resolves gh to scripts/age"
       }
     },
     {
