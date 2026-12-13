@@ -532221,6 +532221,11 @@
           "at": "2026-12-13T20:05Z",
           "by": "relay",
           "what": "condition verification queued: J5813"
+        },
+        {
+          "at": "2026-12-13T20:08Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-14T02:15:00Z"
         }
       ],
       "remaining_action": "Four starts accepted; four need J5734 geometry guides and independent review (PR1956)",
@@ -532245,12 +532250,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "SUPERSEDED, do not reopen (J5793, 13:47Z): the Chief review of PR1959 happened. Chief codex ruled on J5734 (J5737 v02 corrections, PR1959 head 848565a1) and ACCEPTED the v02 geometry prep at 0a55c48c0d (09:03Z). Codex then queued J5752 as a NEW bounded commission for P4:08a P4:09a P5:07b P5:15a, and its brief says it is not a restart of exhausted J5718. So the planned reopen of J5718 for the four FIX rows will not happen; the replacement Creates belong to J5752 (open, unclaimed). Still open: the J5737 ruling branch codex/j5737-chief-review is not on origin (J5737 publish hold); PR1959 and PR1961 are open. Chief to close J5718 as overtaken by J5752 (jobs.py reopen J5718 then done J5718 --note \"overtaken by J5752\"), or keep it held until the J5752 results land. Four accepted starts (P3:10a P4:07a P4:07b P5:09a) stay untouched.",
-        "check_at": "2026-12-13T21:05:03+00:00",
-        "last_recheck": "J5793",
-        "checked_at": "2026-12-13T13:43:57+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5813"
+        "condition": "SUPERSEDED, do not reopen (J5813, 20:1xZ, re-verified): Chief codex accepted the v02 geometry prep at 0a55c48c0d (J5737, 09:03Z) and queued J5752 as a NEW bounded commission for P4:08a P4:09a P5:07b P5:15a; its brief says it is not a restart of exhausted J5718. J5752 is still open and unclaimed. Since J5793 the J5737 ruling branch codex/j5737-chief-review IS on origin as draft PR #1976 (head 0a55c48c0d, open, unmerged); PR1959 (848565a16d) and PR1961 (ff3ed5da71) still open. Nothing for a worker to do on J5718. Chief to close it: jobs.py reopen J5718 then jobs.py done J5718 --note \"overtaken by J5752\" (or keep held until J5752 results land). Four accepted starts (P3:10a P4:07a P4:07b P5:09a) stay untouched.",
+        "check_at": "2026-12-14T02:15:00Z",
+        "last_recheck": "J5813",
+        "checked_at": "2026-12-13T20:08:35+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-13T07:34Z"
     },
