@@ -532479,9 +532479,14 @@
           "at": "2026-12-13T08:02Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: independent Codex review of HOS draft PR1057 (jobs/reviews/J5730/STILLS_RECORD.json). P3:03b v01 sha 2b2509c3 + P3:04b v01 b6e2c848 from accepted P3:03a d01e0d65; P3:06a v01 cc2161ec from accepted P3:05a 2e79dd51 (anchor attached as third image input). 3 Creates, 0 credits, balance 10030 before/after, no retries; each bound to one new Flow media id, byte-exact re-encode and exact detail prompt. NAS J5730_sibling_starts_v01 sha-verified. Producer notes: house prefix says refs are look-only (continuity clause overrides for the anchor); P3:04b Wells small in frame; check the P3:06a globe necks at full size. Not self-accepted; P3:06a descendants remain blocked."
+        },
+        {
+          "at": "2026-12-13T08:49Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-13T12:00:00Z"
         }
       ],
-      "remaining_action": "Waiting for independent Codex review of HOS PR1057",
+      "remaining_action": "Await corrected Morton picture and independent acceptance; two Wells starts accepted",
       "for": "claudecode",
       "kind": "image",
       "plain": "Build three matching surgery pictures from the approved characters",
@@ -532500,7 +532505,12 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "J5746 ruling: accept exact P3:03b 2b2509c3 and P3:04b b6e2c848 starts only; P3:06a cc2161ec FIX (opaque mouthpiece and exit-facing composition). J5747 must deliver corrected Morton after independent J5743 driver acceptance and published J5746 ruling; independent still acceptance required before closing parent or releasing descendants. No video/stage PASS.",
+        "check_at": "2026-12-13T12:00:00Z"
+      }
     },
     {
       "id": "J5731",
