@@ -528772,9 +528772,14 @@
           "at": "2026-12-13T03:09Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T03:09Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: J5641 FIX: J5665 reconciles holds, Newton interval and 0.353s threshold; J5666 decides acceptance. Prior privacy publication hold remains separate. Ruling: PR 193",
+      "remaining_action": "Check whether codex/J5624-chief-review is published",
       "kind": "review",
       "recheck_of": "J5624",
       "due": "2026-12-13T03:46:31+00:00",
@@ -528792,8 +528797,11 @@
         "of": 3,
         "at": "2026-12-13T03:09Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check branch + PR state",
+          "Record hold recheck",
+          "Finish + report"
+        ]
       }
     },
     {
