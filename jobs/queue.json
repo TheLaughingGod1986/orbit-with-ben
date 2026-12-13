@@ -529547,13 +529547,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-13T03:53Z",
-      "eta": "2026-12-13T05:53Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T03:51Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j5702-work codex/j5702-corrective-opening",
       "history": [
         {
           "at": "2026-12-13T03:51Z",
@@ -529584,6 +529584,11 @@
           "at": "2026-12-13T03:59Z",
           "by": "codex",
           "what": "step 3 of 3 done: Finished and committed evidence at 6d954aa6 on codex/j5702-corrective-opening; three NAS media copies hash verified; check_all.sh 011 PASS. Audio endpoint remains FAIL. Direct push rejected by automatic review; handing finished branch to Claude Code publication. Independent J5677 review still required; no producer acceptance."
+        },
+        {
+          "at": "2026-12-13T03:59Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/j5702-work codex/j5702-corrective-opening"
         }
       ],
       "remaining_action": "Awaiting Claude Code publication and independent review of the failed endpoint evidence",
@@ -529603,7 +529608,12 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j5702-work codex/j5702-corrective-opening",
+        "check_at": "2026-12-13T09:59:41+00:00"
+      }
     },
     {
       "id": "J5703",
