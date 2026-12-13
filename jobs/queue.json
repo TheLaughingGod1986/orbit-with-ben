@@ -533204,6 +533204,11 @@
           "at": "2026-12-13T19:20Z",
           "by": "relay",
           "what": "condition verification queued: J5812"
+        },
+        {
+          "at": "2026-12-13T19:23Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-14T01:30:00Z"
         }
       ],
       "remaining_action": "Await corrected Morton picture and independent acceptance; two Wells starts accepted",
@@ -533228,12 +533233,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "NOT MET (J5780, 13 Dec 13:15Z). J5746 ruling published (OWB PR1963 merged): P3:03b 2b2509c3 + P3:04b b6e2c848 accepted; P3:06a cc2161ec FIX. Still missing: (1) J5748 independent non-producer acceptance of HOS PR1060 head e5afdfeeb136 driver df213a8e is still blocked: PR1060 OPEN, 0 reviews, no acceptance job queued (Chief to queue or run it); (2) J5747 corrected Morton P3:06a v02 is still open, no Create; (3) independent still acceptance of that v02. Parent stays held; no Create, no video/stage PASS.",
-        "check_at": "2026-12-13T20:20:46+00:00",
-        "last_recheck": "J5780",
-        "checked_at": "2026-12-13T13:11:17+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5812"
+        "condition": "NOT MET (J5812, 13 Dec 19:25Z): unchanged since J5780. (1) J5748 independent non-producer acceptance of HOS PR1060 head e5afdfeeb136 (driver df213a8e) still missing: J5748 blocked (next check 21:30Z), PR1060 OPEN, 0 reviews, only the producer J5754 comment (09:17Z), no acceptance job queued (Chief to queue or run it). (2) J5747 corrected Morton P3:06a v02 still open, no Create. (3) independent still acceptance of that v02 not started. P3:03b 2b2509c3 + P3:04b b6e2c848 remain accepted (J5746, PR1963). Parent stays held; no Create, no video/stage PASS.",
+        "check_at": "2026-12-14T01:30:00Z",
+        "last_recheck": "J5812",
+        "checked_at": "2026-12-13T19:23:53+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-13T09:16Z"
     },
