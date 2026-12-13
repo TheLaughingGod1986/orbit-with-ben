@@ -534988,9 +534988,14 @@
           "at": "2026-12-13T10:14Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T10:16Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Chief to queue a privacy-reviewed publish job for jobs/reviews/J5288/REVIEW.md or reopen J5288 for consolidated Seabees v03",
+      "remaining_action": "Check whether the Seabees review is published",
       "kind": "review",
       "recheck_of": "J5288",
       "due": "2026-12-13T11:13:18+00:00",
@@ -535006,11 +535011,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-13T10:14Z",
+        "at": "2026-12-13T10:16Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check publication evidence",
+          "Update the original hold",
+          "Report and close verification"
+        ]
+      },
+      "taskKeys": [
+        "WW2:023"
+      ]
     },
     {
       "id": "J5764",
