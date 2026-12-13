@@ -531688,16 +531688,21 @@
           "at": "2026-12-13T06:30Z",
           "by": "claudecode",
           "what": "step 2 of 5 done: Driver ~/_desk/J5724/scripts/driver.py: crops re-derived, hashes match; dry run Ultra, balance 10050, other reservations 7624 protected, headroom 2406 after batch. Submit started 06:31Z, log ~/_desk/logs/J5724-flow.log, done file ~/_desk/logs/J5724-flow.done"
+        },
+        {
+          "at": "2026-12-13T06:39Z",
+          "by": "claudecode",
+          "what": "step 5 of 5 done: 4/4 takes, 192 native frames each, debits exactly 5 each (10050 to 10030), reservation released; records PR1952"
         }
       ],
-      "remaining_action": "Four Lite takes generating in tmux J5724-flow; then probe, NAS records and review hand-off",
+      "remaining_action": "Hand-off to codex review (J5725)",
       "for": "claudecode",
       "kind": "video",
       "plain": "Animate four approved surgery scenes for independent review",
       "progress": {
-        "step": 2,
+        "step": 5,
         "of": 5,
-        "at": "2026-12-13T06:30Z",
+        "at": "2026-12-13T06:39Z",
         "by": "claudecode",
         "plan": [
           "Check driver and inputs",
@@ -531706,7 +531711,7 @@
           "Probe and publish to NAS",
           "Records PR and hand to review"
         ],
-        "note": "Driver ~/_desk/J5724/scripts/driver.py: crops re-derived, hashes match; dry run Ultra, balance 10050, other reservations"
+        "note": "4/4 takes, 192 native frames each, debits exactly 5 each (10050 to 10030), reservation released; records PR1952"
       },
       "taskKeys": [
         "HOS:011"
