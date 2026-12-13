@@ -530321,20 +530321,31 @@
           "at": "2026-12-13T05:07Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T05:08Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Decide the revised scene request and commission bounded production only when its references and guards are complete",
+      "remaining_action": "Check the revised scene request before approving any generation",
       "due": "2026-12-13T18:00:00Z",
       "kind": "chief",
       "plain": "Approve exact replacement pictures and their production limits",
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-13T05:07Z",
+        "at": "2026-12-13T05:08Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check references and proposed scope",
+          "Decide rows and production guards",
+          "Record ruling and follow-up"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5708",
