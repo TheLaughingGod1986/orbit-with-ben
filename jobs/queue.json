@@ -537579,9 +537579,14 @@
           "at": "2026-12-13T13:22Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T13:23Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for crash-durability repair and independent acceptance before making the Simpson correction",
+      "remaining_action": "Checking whether J5744's code-hash gate is now met",
       "kind": "review",
       "recheck_of": "J5744",
       "due": "2026-12-13T14:04:11+00:00",
@@ -537597,11 +537602,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-13T13:22Z",
+        "at": "2026-12-13T13:23Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J5744 history",
+          "Check gate 1 evidence",
+          "Record recheck"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5790",
