@@ -117,7 +117,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5788 | any | open (after J5787) | – | – | chief · Chief review: J5787 HOS Content Ops Production repair plan (PR #1066) | https://github.com/TheLaughingGod1986/history-of-science/pull/1066 |
 | J5792 | mini | blocked | codex | – | thumb · J5790 FIX: complete HOS thumbnail audit evidence and correct comparisons |  |
 | J5801 | mini | blocked | codex | – | for codex · assembly · GPT 6.3 in Codex: read its exact id, smoke-test it, compare on one code task, propose where it goes |  |
-| J5804 | mini | claimed | codex | 2026-12-13T20:01Z | review · Verify condition for J5729 |  |
 | J5805 | mini | open | – | – | review · Verify condition for J5744 |  |
 | J5806 | mini | open | – | – | review · Verify condition for J5768 |  |
 | J5807 | mini | open | – | – | review · Verify condition for J5771 |  |
@@ -125,6 +124,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 Recently finished:
 
+- J5804 done: Verify condition for J5729 (Condition verified NOT MET: J5729 hold updated with recheck J5804, next check 21:30Z; receipt-code acceptance and corrected Squire/Simpson starts still missing. PR1060 e5afdfee remains draft with zero reviews; PR1056 4abfcae6 draft. Three NAS hashes reverified. No production approval, generation, spend or live change.)
 - J5803 done: First-day check at 6 h: "Why Do Astronauts Float in Space?" (TRkMMfqGez4) ("Why Do Astronauts Float in Space?" (TRkMMfqGez4) · History of Science · Short · went live Sun 13 Dec 11:30 London
 At 6 h: views 168 · Studio rank 3 of 10 · shown in feed about 548 (from 166 feed views) · stayed to watch 30.3% · average viewed 82.1%
 Usual for this channel: stayed to watch 29.0%, average viewed 74.7%
@@ -150,4 +150,3 @@ Carry forward
 - J5796 done: Verify condition for J5624 (done)
 - J5795 cancelled: J5758 MacBook: install the repaired merge guard in both slots and prove it refuses merges ()
 - J5794 cancelled: J5758 repair: fix the merge-guard shell parsing and the red Rules tests, prove native enforcement on the Mini (parked for Chief: J5794 duplicates completed J5761 (PR #1965 locally role-merged as 98a397cdef, Rules CI 49108819013 SUCCESS, per-CLI receipts in jobs/reviews/J5761/) and J5795 duplicates completed J5762 (PR #1972 merged as 731702068f, jobs/reviews/J5762/). Independently re-verified all 4 items on main and live Mini (shell_blocked 9/9 PASS; 180 local tests PASS; main Rules CI 49119063303 SUCCESS; install dry-run changed=[]; live relay PATH resolves gh to scripts/agent-bin/gh; probe_launchers PASS; live Gemini PreToolUse hook blocked merge command in-session; installed hooks + codex execpolicy + wrapper PASS; browser-button limit documented). Kept blocked so duplicate J5795 does not dispatch before Chief closes J5794, J5795, and parent J5758.)
-- J5793 done: Verify condition for J5718 (done)
