@@ -109,6 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5721 | mini | open (after J5718) | – | – | 011 picture · for codex · chief · HOS 011: Review eight corrected object and environment starts | J5713 |
 | J5722 | mini | claimed | codex | 2026-12-13T08:21Z | 011 picture · for codex · chief · HOS 011: Decide guarded video commission for four accepted starts | J5713 |
 | J5724 | mini | open (after J5722) | – | – | 011 picture · for claudecode · video · HOS 011: Animate four accepted starts within twenty credits | J5722 |
+| J5725 | mini | open (after J5724) | – | – | 011 picture · for codex · chief · HOS 011: Independently review four commissioned video candidates | J5722 |
 
 Recently finished:
 
