@@ -123,10 +123,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5788 | any | open (after J5787) | – | – | chief · Chief review: J5787 HOS Content Ops Production repair plan (PR #1066) | https://github.com/TheLaughingGod1986/history-of-science/pull/1066 |
 | J5790 | mini | blocked | claudecode | – | thumb · Weekly HOS thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest |  |
 | J5792 | mini | open | – | – | thumb · J5790 FIX: complete HOS thumbnail audit evidence and correct comparisons |  |
-| J5793 | mini | claimed | claudecode | 2026-12-13T15:43Z | review · Verify condition for J5718 |  |
 
 Recently finished:
 
+- J5793 done: Verify condition for J5718 (done)
 - J5791 done: Verify condition for J5288 (Condition NOT MET for J5288 (WW2:023 Seabees). Verified live: J5781 publication MET (OWB PR #1971 merged as 119ff53d00534f0b0256cc7cbfb40be6261de2f8; J5785/PR #1973 merged as f95900854eea8ceefd5647b797d6bf59ffba60b3), but WW2 PRs #490/#491/#492 remain OPEN at unchanged heads (#492 0cf77404c8ef83fd7861919c3592f38836913035), J5775 and J5776 both received Chief FIX, J5783 independent changed-line clearance is still open at step 0/5 (pinned to codex as Gemini operator after writer exclusion), and dependent J5784 is still open after J5783. Kept J5288 blocked and recorded updated typed input wait with --recheck J5791 for 2026-12-14T12:00:00Z (ready dependencies may run immediately). No lock, merge, VO, spend, YouTube change or film-stage PASS; 30 Dec voice restriction retained.)
 - J5789 done: Verify condition for J5744 (J5744 condition still UNMET at 13:27Z; hold kept (wait --type input --recheck J5789, next check 18:00Z). Gate 2 met (HOS PR1061 merged 077571d603). Gate 1 unmet: J5748 still blocked, HOS PR1060 head e5afdfee (driver df213a8e) OPEN with 0 reviews, no accepted code hash recorded. No Create, no Flow.)
 - J5787 done: HOS tooling: prepare safe production home-page repair plan (done)
@@ -136,4 +136,3 @@ Recently finished:
 - J5780 done: Verify condition for J5730 (done)
 - J5779 done: Verify condition for J5717 (done)
 - J5778 done: Verify condition for J5668 (done)
-- J5777 done: Verify condition for J5288 (done)
