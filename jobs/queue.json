@@ -531389,23 +531389,29 @@
           "at": "2026-12-13T06:15Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-13T06:17Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: 4/4 accepted start hashes match live NAS (1376x768); exact 16:9 crop 1360x765 box (8,1,1368,766) no scale/pad, hero content intact. Shared-lock Flow read 06:16Z: Ultra, 10,050, pending false, liability 0, 4 HOS013 reservations 7,624; Veo 3.1 Lite x1/8s/720p/16:9 Frames shows 5 credits; no Create, ledger unchanged"
         }
       ],
-      "remaining_action": "Verify the four accepted start hashes and v02 source windows",
+      "remaining_action": "Write caps + execution manifest, publish records",
       "for": "claudecode",
       "kind": "review",
       "plain": "Check the video settings and credit balance for four accepted scenes",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-13T06:15Z",
+        "at": "2026-12-13T06:17Z",
         "by": "claudecode",
         "plan": [
           "Verify 4 start hashes + v02 windows",
           "Live Flow read, no Create",
           "Caps + execution manifest",
           "Publish records + report"
-        ]
+        ],
+        "note": "4/4 accepted start hashes match live NAS (1376x768); exact 16:9 crop 1360x765 box (8,1,1368,766) no scale/pad, hero cont"
       },
       "taskKeys": [
         "HOS:011"
