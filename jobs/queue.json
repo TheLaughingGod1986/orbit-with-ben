@@ -527686,13 +527686,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-13T02:01Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-13T00:09Z",
-      "result": "parked for Chief: merge PR #1041 (head abe061715f91d40a4b6203a215b878a1727142dd, privacy review clean). No ruling, no generation, no spend, no live video change.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-13T00:09Z",
@@ -527738,6 +527738,11 @@
           "at": "2026-12-13T02:06Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: merge PR #1041 (head abe061715f91d40a4b6203a215b878a1727142dd, privacy review clean). No ruling, no generation, no spend, no live video change."
+        },
+        {
+          "at": "2026-12-13T02:24Z",
+          "by": "codex",
+          "what": "reopened: Chief publication ruling: accept PR1041 evidence-only merge at 509bedfcb5d736fa896241164188ba2f66b7bf51. Full 12-file review, five hashes, unchanged downstream parts, privacy and CI checks passed. FIX retained; no script lock or spend approval. Claim exact review for closure."
         }
       ],
       "remaining_action": "Parked for Chief merge of HOS PR #1041",
@@ -527752,19 +527757,6 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-13T02:06Z",
-        "by": "gemini",
-        "plan": [
-          "Check J5675 and remote state",
-          "Privacy review full diff",
-          "Push branch and open PR",
-          "Block for Chief merge and report"
-        ],
-        "note": "Step 4 done: PR #1041 verified open at abe061715f91d40a4b6203a215b878a1727142dd; blocking J5683 for Chief merge"
-      },
       "taskKeys": [
         "HOS:011"
       ]
