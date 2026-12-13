@@ -536529,9 +536529,14 @@
           "at": "2026-12-13T12:04Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T12:04Z",
+          "by": "claudecode",
+          "what": "step 1 of 2 done: NOT MET 12:05Z: J5717 blocked, J5718 blocked, J5720 open, J5678 blocked; J5719/J5722 done, J5721 cancelled"
         }
       ],
-      "remaining_action": "Verify readiness: J5713: four starts accepted; await J5717/J5718/J5719 and independent J5720/J5721/J5722. All38 scene corrections still incomplete.",
+      "remaining_action": "Record the J5668 recheck and finish",
       "kind": "review",
       "recheck_of": "J5668",
       "due": "2026-12-13T13:01:34+00:00",
@@ -536545,13 +536550,19 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 1,
+        "of": 2,
         "at": "2026-12-13T12:04Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check J5668 follow-ups",
+          "Record recheck and finish"
+        ],
+        "note": "NOT MET 12:05Z: J5717 blocked, J5718 blocked, J5720 open, J5678 blocked; J5719/J5722 done, J5721 cancelled"
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5779",
