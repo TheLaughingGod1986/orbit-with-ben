@@ -533363,13 +533363,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-13T08:36Z",
-      "eta": "2026-12-13T10:36Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T08:35Z",
-      "result": "",
+      "result": "HOS draft PR #1060 for independent non-producer review (not merged). P4:09b pre-Create accounting snapshot NOT RECOVERABLE (lost in-memory on post-Create crash; no contemporaneous record; PLAN 07:45 and P5 07:49 reads listed as not-the-snapshot). Driver fixed: immutable snapshot before each Create, write failure stops before Create, crash traces stop batch; 12/12 tests PASS. Squire guide v03 labelled+clean on NAS 04_Generated-Clips/J5743_squire_guide_v03 (5/5 hashes), 10/10 clean-guide checklist, full literal brief v04 (Liston byte-identical). No generation/attachment/Create; GBP 0, credits 0. Note: J5742 CHIEF_REVIEW.md/STILL_DECISIONS.json were not yet published when I worked; built from the brief.",
       "history": [
         {
           "at": "2026-12-13T08:35Z",
@@ -533395,6 +533395,11 @@
           "at": "2026-12-13T08:41Z",
           "by": "claudecode",
           "what": "step 4 of 4 done: Draft HOS PR #1060 published: audit, fixed driver + 12/12 tests, guide drawer, v04 prompt; PNGs on NAS"
+        },
+        {
+          "at": "2026-12-13T08:41Z",
+          "by": "claudecode",
+          "what": "done: HOS draft PR #1060 for independent non-producer review (not merged). P4:09b pre-Create accounting snapshot NOT RECOVERABLE (lost in-memory on post-Create crash; no contemporaneous record; PLAN 07:45 and P5 07:49 reads listed as not-the-snapshot). Driver fixed: immutable snapshot before each Create, write failure stops before Create, crash traces stop batch; 12/12 tests PASS. Squire guide v03 labelled+clean on NAS 04_Generated-Clips/J5743_squire_guide_v03 (5/5 hashes), 10/10 clean-guide checklist, full literal brief v04 (Liston byte-identical). No generation/attachment/Create; GBP 0, credits 0. Note: J5742 CHIEF_REVIEW.md/STILL_DECISIONS.json were not yet published when I worked; built from the brief."
         }
       ],
       "remaining_action": "Independent review of HOS PR #1060",
