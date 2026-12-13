@@ -486795,13 +486795,18 @@
           "at": "2026-12-13T18:37Z",
           "by": "codex",
           "what": "step 3 of 4 done: Chief KEEP recorded for exact source 0-5.16s under J5200; all 18 sheets inspected, all channel checks PASS. Historical board and receipts unchanged."
+        },
+        {
+          "at": "2026-12-13T18:37Z",
+          "by": "codex",
+          "what": "step 4 of 4 done: OWB PR1810 already merged; exactly one 24-credit spend verified; CHARGED/posted take-8 reservation closed via locked accounting API with zero new spend. Ruling committed d247a9f6."
         }
       ],
-      "remaining_action": "Publishing the shot decision and closing its accounting record",
+      "remaining_action": "Landing the completed decision record and reporting the result",
       "kind": "chief",
       "plain": "Independent Chief merges J5201 take-8 video PASS PR #997, rules KEEP on HOS 013 row 63, and closes OWB PR #1810 ledger cleanup",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
         "at": "2026-12-13T18:37Z",
         "by": "codex",
@@ -486811,7 +486816,7 @@
           "Issue Chief KEEP ruling on row 63 take 8",
           "Complete OWB PR 1810 ledger cleanup"
         ],
-        "note": "Chief KEEP recorded for exact source 0-5.16s under J5200; all 18 sheets inspected, all channel checks PASS. Historical b"
+        "note": "OWB PR1810 already merged; exactly one 24-credit spend verified; CHARGED/posted take-8 reservation closed via locked acc"
       },
       "taskKeys": [
         "HOS:013"
