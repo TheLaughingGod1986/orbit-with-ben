@@ -1,5 +1,5 @@
 {
-  "next_id": 5748,
+  "next_id": 5749,
   "jobs": [
     {
       "id": "J0001",
@@ -533603,6 +533603,35 @@
       "for": "claudecode",
       "kind": "image",
       "plain": "Correct Morton entering the operating room with the glass inhaler"
+    },
+    {
+      "id": "J5748",
+      "title": "HOS 011 independent acceptance of pre-Create receipt persistence",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Prerequisite for J5747 Morton correction and existing J5744 Simpson correction. Independent non-producer Chief reviews only J5743 driver persistence changes and 12 tests in HOS PR1060; inspect whole code diff and replay crash/write-failure cases. Confirm immutable accounting evidence exists before Create and all write/conflict failures stop before Create. J5743 done is not acceptance. Read J5742 ruling and J5730 review. Record exact accepted code hash or FIX; do not grant historical missing evidence PASS. No Create, Flow attachment or Squire still commission in this code review. On acceptance release J5747 only after J5746 decision publication is verified; preserve all other holds. Separate Squire guide acceptance remains outside this scoped prerequisite.",
+      "ref": "J5746",
+      "film": "011",
+      "stage": "picture",
+      "after": "J5743",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-13T08:49Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T08:49Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Review the saved-evidence fix before the next picture creation",
+      "kind": "chief",
+      "plain": "Check that generation evidence is saved before making another surgery picture"
     }
   ],
   "focus": [
