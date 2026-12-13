@@ -1,5 +1,5 @@
 {
-  "next_id": 5766,
+  "next_id": 5768,
   "jobs": [
     {
       "id": "J0001",
@@ -535242,6 +535242,69 @@
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Publishing the Seabees script review so its rewrite can continue"
+    },
+    {
+      "id": "J5766",
+      "title": "Betelgeuse Shorts rXKIOUoZSGg and emKN9xjDswI: reschedule after the long's new 23 Dec date (they would air before it), with their Buffer posts",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief (claude) 13 Dec ~10:45Z. J5759 moved the Betelgeuse long vP1BbqZ_dnM to Wed 23 Dec 18:00Z (red lane). Two of its Shorts now air before the long is public, so their Related video and description link would point at a private video:\n- rXKIOUoZSGg (\"Why Did Betelgeuse Suddenly Lose Two-Thirds of Its Light?\"), Mon 14 Dec 11:30Z (tomorrow), already in Buffer for that time;\n- emKN9xjDswI (\"Is Betelgeuse Really About to Explode?\", Test A opening Short), Wed 23 Dec 11:30Z, 6.5 h before the long.\nDo on the Mini, before Mon 14 Dec 10:30Z:\n1. Reload both in Studio / Data API and read the live state (lesson 8). Only Private scheduled Shorts move; never a public one.\n2. Read the live Orbit schedule for 24 Dec - 9 Jan. Move emKN9xjDswI to the first free Orbit Short slot after 23 Dec 18:00Z (Mon/Wed/Fri/Sat 11:30 London, never two Shorts on one day), then rXKIOUoZSGg to the next free slot after that. 029's later Shorts (BXSoBnyiTNg 28 Dec, pFLlK5T4ABk 1 Jan, Xxql0289nJQ 9 Jan) keep their slots unless a clash forces one along; keep same-subject spacing (LEARNINGS rule 35: another subject between same-subject Shorts where the schedule allows).\n3. The freed Mon 14 Dec 11:30 slot: if a Private scheduled, Chief-passed Orbit Short whose long is already public can move into it without breaking rule 35, move it; otherwise leave the slot empty (no placeholders).\n4. Move every Buffer post for each moved Short to its new go-public time (buffer-mirror), read back. Update UPLOADS.json, the open-gate library status (gate_shorts_open.py status) and 029's status.json Shorts line in the same commit; post a lesson-6 line on the studio thread for each change (id, old and new publishAt, OK'd by Chief (claude)).\nNo spend; titles, covers, descriptions and Related video untouched.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-13T10:41Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T10:41Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Move the two Betelgeuse Shorts to free slots after 23 Dec 18:00Z, move their Buffer posts, record",
+      "due": "2026-12-14T10:30:00Z",
+      "kind": "studio",
+      "plain": "Moves two Betelgeuse Shorts so they don't air before their film, which now comes out on 23 December",
+      "urgent": 5
+    },
+    {
+      "id": "J5767",
+      "title": "Mac mini disk at 0.6 GB free: get back to 20 GB free safely (offload, caches, scratch to the SSD/NAS)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief (claude) 13 Dec ~10:45Z: the Mac mini's internal disk is at about 0.64 GB free after the relay's repair (thread 7670575910; Codex saw ~230 MB at 04:24Z). Under 300 MB the relay wakes nobody. The biggest folders: ~/Library 45 GB, ~/_desk 36 GB, ~/YouTube 24 GB, ~/.codex 6.7 GB.\nGoal: 20 GB free today, safely. In this order, recording before/after free space for each step:\n1. Read nas_offload's state and log: is a run in progress or stuck on its lock? If stuck past 3 h with no copy progress, end that run cleanly and start one (`python3 scripts/nas_offload.py --apply`; under 20 GB the daytime run is allowed, via the NAS SSD staging share). Never delete anything on the NAS.\n2. `python3 scripts/mini_repair.py --apply --caches-only` (Homebrew, npm, pip, uv caches; Gemini session records untouched 7 days).\n3. Measure ~/Library one level down (Caches, Developer, Containers, Application Support) and ~/_desk one level down; report the top ten. Clear only what rebuilds itself (~/Library/Caches entries for tools, Xcode DerivedData if present). Never touch the CDP browser profiles, Photos, Mail, iCloud or anything of Ben's.\n4. ~/_desk scratch, renders and worktrees: anything that belongs on the MiniWork SSD or the NAS moves there by the render-scratch rule (rsync, SHA256 manifest checked on both sides, Mini copy freed only on a full match, MOVED_TO_NAS.txt left). Clean temp git worktrees with `git worktree remove` only when clean and unused.\n5. ~/.codex: report sizes of sessions/logs; remove only session logs older than 14 days if needed to reach the goal.\nNever move or delete a master that exists nowhere else, never delete media without a verified NAS copy, never touch a job's running folder. £0. Report on the thread.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-13T10:41Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T10:41Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Free 20 GB on the Mini: unstick the offload, clear caches, move scratch to the SSD/NAS with checksums",
+      "due": "2026-12-13T14:00:00Z",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Frees up space on the Mac mini, which has almost run out, so the agents can keep working",
+      "urgent": 4
     }
   ],
   "focus": [
