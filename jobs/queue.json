@@ -527309,9 +527309,14 @@
           "at": "2026-12-13T02:46Z",
           "by": "relay",
           "what": "condition verification queued: J5695"
+        },
+        {
+          "at": "2026-12-13T02:50Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-13T03:30:00Z"
         }
       ],
-      "remaining_action": "Publish the committed recording evidence, then independently resolve the word-check conflicts",
+      "remaining_action": "Privacy-review and publish J5676 commit 6f7224c325 via J5696 (Claude Code) and Chief PR merge, then run independent J5677 VO review on word-check conflicts",
       "kind": "vo",
       "plain": "Record and check the repaired anesthesia opening",
       "progress": {
@@ -527330,10 +527335,12 @@
         "HOS:011"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j5676-hos011-vo codex/j5676-hos011-vo",
-        "check_at": "2026-12-13T03:46:31+00:00",
-        "recheck_task": "J5695"
+        "type": "input",
+        "condition": "J5695 verified 2026-12-13T02:51Z: J5676 commit 6f7224c32589ad63e800400fdb4a07b489f9000d remains local-only in /Volumes/MiniWork/scratch/j5676-hos011-vo on codex/j5676-hos011-vo (clean, 19 evidence files, 1 commit ahead of origin/main bc3d69ee). No remote branch on HOS origin, no GitHub PR, and GitHub main J5676 path returns HTTP 404. Companion publication job J5696 remains open/unclaimed for claudecode (currently marked down until 2026-12-13T03:00:00Z). Requires J5696 privacy-reviewed push/PR and Chief merge before J5676 can close and independent J5677 VO review can resolve word-check conflicts; J5678/J5669/J4643/J4644 and Ben watch remain held.",
+        "check_at": "2026-12-13T03:30:00Z",
+        "last_recheck": "J5695",
+        "checked_at": "2026-12-13T02:50:06+00:00",
+        "checked_by": "gemini"
       }
     },
     {
