@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537, J5767, J5766.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537, J5766.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -119,12 +119,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5764 | mini | open | – | – | for claudecode · assembly · Publish J5758 via Claude Code after privacy review (730e5a67a4) |  |
 | J5765 | mini | open | – | – | for claudecode · assembly · Publish J5288 Chief FIX ruling after independent privacy review |  |
 | J5766 | mini | claimed | gemini | 2026-12-13T12:48Z | studio · Betelgeuse Shorts rXKIOUoZSGg and emKN9xjDswI: reschedule after the long's new 23 Dec date (they would air before it), with their Buffer posts |  |
-| J5767 | mini | claimed | claudecode | 2026-12-13T12:48Z | for claudecode · assembly · Mac mini disk at 0.6 GB free: get back to 20 GB free safely (offload, caches, scratch to the SSD/NAS) |  |
 | J5768 | mini | open | – | – | assembly · J5296 corrections: unique archive destinations and resolve production-gate evidence | J5296 |
 | J5769 | mini | open | – | – | review · Verify condition for J5296 |  |
 
 Recently finished:
 
+- J5767 done: Mac mini disk at 0.6 GB free: get back to 20 GB free safely (offload, caches, scratch to the SSD/NAS) (Mini disk 590 MB -> 20,696 MB free, £0, nothing deleted on the NAS. nas_offload PID 15521 is live, not stuck, left running. Caches-only freed ~6 MB. git worktree remove on 53 clean, unused worktrees of done/cancelled jobs (branches kept; list in ~/_desk/J5767/wt_removed.txt). J2772-oppti .next/.open-next build output (0.96 GB) removed. .codex: only 1 session file older than 14 days, none removed. Kept: dirty or recent worktrees and 11 orphaned HOS worktrees from the J5311 swap (~4.8 GB, can't be git-checked). Report: thread 7670904941.)
 - J5763 done: Verify condition for J5288 (NOT MET: J5288 ruling remains local only. Queued independent publication J5765 for claudecode; updated J5288 input hold with recheck J5763 for 2026-12-13T16:30Z. No lock, VO or live changes.)
 - J5760 done: Verify condition for J5620 (Chief ruling recorded at jobs/reviews/J5760/DECISION.md (PR1967 merged 22e54d9e57). PR1939 publication verified MERGED as 59dbb6933a; original blob on main; J5620 reopened and closed as fulfilled. No retry needed. J5611/J5625 stay done. Opener experiment remains unapproved pending J5616 ruling, second genuinely unbuilt named candidate, and separate named-cohort Chief decision; unrelated holds untouched.)
 - J5759 done: Betelgeuse long vP1BbqZ_dnM: move its Private schedule from today 18:00 to Wed 23 Dec 18:00 London (red lane), with its Buffer posts (done)
@@ -134,4 +134,3 @@ Recently finished:
 - J5754 done: HOS 011 make pre-Create receipt directory durable (Repaired the pre-Create receipt durability path (NOT accepted). persist_pre_create: no-clobber, then the unchanged base.immutable_bytes write, F_FULLFSYNC, parent-dir and evidence-dir chain sync, exact readback; every failure raises GuardError with no Create and leaves a trace that recovery_check stops on. Driver SHA256 df213a8eb38eb027c5f00f7235e6ba034a03afd29c915ebbd4c44eb019a3557b; base aa1a5116 unchanged (helper bound in jobs/reviews/J5743/J5754_BINDING.json). test_durability.py 19/19 (6/19 fail on the old driver), producer 12/12, J5748 replay.py 9/9 (fsyncs file,file,directory; callback 0 on dir-sync failure). Offline only; no Flow/CDP/Create/spend. Needs a new independent non-producer Chief acceptance; J5744/J5747 and film holds unchanged; P4 receipt stays NOT RECOVERABLE.)
 - J5751 done: Verify condition for J2704 (Chief ruling: J2704 prerequisite MET; reopened J2704 with evidence and concrete Preview-only follow-up. Reviewed approval/history and isolated Neon evidence; verified HOS PR #1040 merged to main (5debd497) at 03:51:34Z, required checks green. Accepted fresh 09:10Z worker recheck: 21 Preview-only settings, zero Prod/Dev, softBlock null, Production unchanged. J2704 assembly worker to revalidate isolated URLs, run hosted build and login/denial/authenticated no-write home/operator smoke checks, then return exact commit, Preview URL and results for Chief review. No external wait remains. Production remains HELD; no build PASS, production approval, spend or deployment.)
 - J5750 done: Verify condition for J5744 (J5744 condition still UNMET; hold kept (wait --recheck J5750, check 13:00Z). Gate 2 met: HOS PR1061 merged 08:54Z (077571d603). Gate 1 unmet: J5748 = FIX; J5754 repair at PR1060 head e5afdfee has no independent acceptance yet. No Create, no Flow.)
-- J5749 done: Publish J5746 via Claude Code after privacy review (672ad3868a) (Chief publication review accepted: PR1963 merged to main ad49f0a04f55868ddf013be3fcbb484557b12de0; GitHub MERGED verified. Whole six-file diff matches existing trusted ruling 7669272054. JSON/whitespace/core/4 audit/13 privacy checks passed; existing empty-hosted-check exception applied only to these review records. J5747 publication satisfied but still waits on J5748 independent acceptance after J5754 repair; J5730 remains held to 12:00Z for corrected still and independent acceptance. No new production PASS or spend.)
