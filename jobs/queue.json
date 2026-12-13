@@ -534008,9 +534008,14 @@
           "at": "2026-12-13T22:01Z",
           "by": "relay",
           "what": "condition verification queued: J5822"
+        },
+        {
+          "at": "2026-12-13T22:05Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-13T23:01:41Z"
         }
       ],
-      "remaining_action": "Publish the completed geometry review after privacy checks, then release the four-picture follow-up",
+      "remaining_action": "Merge the accepted geometry-guide review and close its original job",
       "for": "claudecode",
       "kind": "chart",
       "plain": "Correct the pose and equipment shapes in four surgery scene guides",
@@ -534032,12 +534037,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "PART MET: ruling 0a55c48c0d published after privacy review as draft PR #1976 (branch codex/j5737-chief-review, exact SHA). UNMET: Chief merge of PR #1976 and Chief closeout of J5737; J5752 stays after J5737",
-        "check_at": "2026-12-13T23:01:41+00:00",
-        "last_recheck": "J5800",
-        "checked_at": "2026-12-13T16:05:14+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5822"
+        "condition": "Verified J5822: PR1976 is OPEN and unmerged at expected head 0a55c48c0dc1e55556fe02d2a926b89e87f69533. Existing geometry-preparation acceptance is published; Chief merge and J5737 closeout remain unmet. J5752 stays after J5737; no generation or picture-stage PASS.",
+        "check_at": "2026-12-13T23:01:41Z",
+        "last_recheck": "J5822",
+        "checked_at": "2026-12-13T22:05:13+00:00",
+        "checked_by": "codex"
       }
     },
     {
