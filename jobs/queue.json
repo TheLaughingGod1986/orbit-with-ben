@@ -534590,16 +534590,21 @@
           "at": "2026-12-13T09:52Z",
           "by": "codex",
           "what": "step 1 of 4 done: Inspected both launchers; added a shared PATH guard on the isolated SSD worktree. Disk repair and existing NAS offload are running."
+        },
+        {
+          "at": "2026-12-13T09:55Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: Shared wrapper and launcher integration implemented; native deny rules and Claude/Cursor hooks installed on Mini. Refused merge calls exit 64; read-only PR API returns 1957. MacBook SSH port refuses connection."
         }
       ],
-      "remaining_action": "Testing the shared merge guard and preparing native CLI deny rules",
+      "remaining_action": "Recording Mini verification and the MacBook deployment block for Chief review",
       "due": "2026-12-14T12:00:00Z",
       "kind": "assembly",
       "plain": "Stops the agents merging through GitHub's own button, which puts Ben's email on the public history",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-13T09:52Z",
+        "at": "2026-12-13T09:55Z",
         "by": "codex",
         "plan": [
           "Inspect agent launch paths",
@@ -534607,7 +534612,7 @@
           "Install and verify machines",
           "Publish review branch"
         ],
-        "note": "Inspected both launchers; added a shared PATH guard on the isolated SSD worktree. Disk repair and existing NAS offload a"
+        "note": "Shared wrapper and launcher integration implemented; native deny rules and Claude/Cursor hooks installed on Mini. Refuse"
       }
     },
     {
