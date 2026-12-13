@@ -530247,9 +530247,14 @@
           "at": "2026-12-13T05:00Z",
           "by": "claudecode",
           "what": "step 4 of 6 done: Resumed from checkpoint v01; starting read-only Flow price/balance read"
+        },
+        {
+          "at": "2026-12-13T05:03Z",
+          "by": "claudecode",
+          "what": "step 4 of 6 done: Flow read-only 05:02Z: Ultra on, balance 10050, no pending charge (shared ledger liability 0); displayed Lite 5 cr, Omni 1.2 Flash 24 cr per 8 s x1 720p; 0 Create clicks"
         }
       ],
-      "remaining_action": "Read Flow prices/balance read-only and set new caps; finish acceptance tests and J5662 handoff in PR #1048",
+      "remaining_action": "Write new per-row caps into v02 manifest; acceptance tests and J5662 handoff in PR #1048",
       "due": "2026-12-13T18:00:00Z",
       "for": "claudecode",
       "kind": "review",
@@ -530257,7 +530262,7 @@
       "progress": {
         "step": 4,
         "of": 6,
-        "at": "2026-12-13T05:00Z",
+        "at": "2026-12-13T05:03Z",
         "by": "claudecode",
         "plan": [
           "Read PR1047, J5661, J5667 facts, J5684 review",
@@ -530267,7 +530272,7 @@
           "Flow prices/balance read-only + new caps",
           "v02 manifest, tests, J5662 handoff PR"
         ],
-        "note": "Resumed from checkpoint v01; starting read-only Flow price/balance read"
+        "note": "Flow read-only 05:02Z: Ultra on, balance 10050, no pending charge (shared ledger liability 0); displayed Lite 5 cr, Omni"
       },
       "taskKeys": [
         "HOS:011"
