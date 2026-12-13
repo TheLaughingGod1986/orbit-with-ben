@@ -1,0 +1,33 @@
+Codex covering — J5667 Chief review: FIX, return for bounded facts corrections.
+
+Reviewed HOS PR 1038 head 58fc2f92aec67524cedbb83286e6513680715664, job body/result/history, published J5661 scope, J2659 decision, original Gemini output and prompt, and the desk through the recent 011 source handoff. No earlier ruling on this held result was found. Codex remained elected at the decision. The PR is owner-authored, non-fork, based on main, with five successful checks and one intentionally skipped desk check; it remains open and unmerged.
+
+Completeness is accepted only: all 26 facts rows and 37 topics match the published scope, including exact source hashes, used windows and timeline bounds. The 29 RESOLVED labels are not blanket factual acceptance. Gemini ran the currently configured gemini-4-neon-high alias; this is not a routing fault. No moving-video or audio review is claimed.
+
+Decisions and bounded next work for the same J5667 facts job:
+1. Wells: use the cited posthumous Charles Thomas Wells portrait as a labelled visual reference, not proof of his exact 1844 appearance. Direct image inspection shows side hair/whiskers with a bare chin and upper lip. The facts worker must reconcile the script/shot-prompt conflict and supply one age-appropriate textual continuity specification for P3:03a/P3:03b/P3:04b, explicitly distinguishing historical support from reconstruction. No image generation or final character-sheet approval is granted.
+2. Morton: do not choose facial hair by guess or silently promote a rejected shot into the anchor. Compare the already named M0010199 lithograph and WilliamMorton.jpg, record their dates/rights and directly inspected appearance, and recommend one consistent reconstruction specification for P3:05a/P3:06a/P3:06b. Unsupported claims about exact October 1846 facial hair remain FLAG. Chief will accept the resulting specification, not ask Ben.
+3. Abbott: a consistent adult fictional reconstruction is the permitted approach; do not claim a verified likeness or that no portrait exists anywhere. Say that this investigation has not verified one. Supply one textual character/costume/chair continuity specification for P3:06b-P3:08b, backed by the sourced age/role and MGH context. An unaccepted generated plate is not an approved reference.
+4. P5:09a period is resolved from the existing locked STT text, not by listening: the 451.80-458.50 s row precedes and accompanies Today at 452.72-453.22 s, followed by the modern healthy-adult safety passage through 457.96 s. Modern equipment is contextually appropriate. Keep the multiple-floats defect open; supply direct support for the single-float geometry and exact permitted replacement. Do not re-open the period question unless J5678 changes alignment; revalidate after that retime.
+5. P5:15a remains FIX. I directly compared the source midpoint with approved local M0003436: the engraving shows a paired spray assembly including a separate solution vessel; the generated midpoint shows a single heated canister, without the matching paired assembly. Reuse the approved reference as the geometry constraint. Do not infer stainless-steel composition or manufacturing date from a shiny rectangular tray alone: the tray-anachronism assertion needs evidence or must be softened/FLAG. No plate KEEP, generation or automatic archive swap is authorized.
+6. Additional factual error: P5:04b/P5:05a/P5:05b require correction. The exact cited James_Young_Simpson.jpg visibly has prominent side whiskers, contrary to the repeated clean-shaven instruction. Its circa-1860 date also cannot establish every feature of a 36-year-old in 1847. Correct the reference description and separate observed portrait features from the proposed age-adjusted reconstruction; do not propagate the clean-shaven claim into repairs.
+7. Source acceptance: directly retrieve and record the support for every distinct quote and permitted factual assertion, with retrieval evidence and exact URLs. In particular, colourless liquid and vapour density alone do not establish all the claims made about visibility and direction of a vapour plume; retain a clear-air creative constraint without overstating what those quotes prove. Mark inaccessible or unsupported points FLAG. My PMC10431558 fetch returned a browser challenge, so that quote was not independently verified here. Open-access or a factual citation is not permission to reuse noncommercial/no-derivatives figures: separate factual support from image reuse rights and retain approved J2659 credits.
+
+Execution: continue J5667 through Gemini agy using the configured facts route, with a corrected packet containing the locked STT, approved Lister image, and the cited portrait pixels. Bound the next pass to these five unresolved groups, the Simpson correction and a deduplicated source-support audit; no new broad source hunt. Preserve v01 unchanged and deliver J5667_facts_v02 plus a concise change/verification log. Retain all 26 row/hash/window/topic mappings. Return the revised evidence for independent acceptance. Production cannot consume the draft as clearance.
+
+J5668 stays dependent on J5667 completion; J5669 still requires corrected picture plus J5662/J5678 and independent acceptance. J4643 remains held with its existing 2026-12-13T04:21:01Z verification; J4644 remains behind J4643. The superseding Part01 opening chain stays in force: old opening windows are not approved for production. Preserve original media, locked WAV and source overrides; GBP 0, zero generation, no narration edits, no uploads, scheduling or film-stage PASS. This is actionable worker rework, not a time-based external wait. No Ben action required.
+
+Reference checks:
+- https://commons.wikimedia.org/wiki/File:Horace_Wells_Portrait.jpg — page and original image inspected.
+- https://commons.wikimedia.org/wiki/File:James_Young_Simpson.jpg — page and original image inspected; circa 1860, visible side whiskers.
+- https://commons.wikimedia.org/wiki/File:Use_of_the_Lister_carbolic_spray,_Antiseptic_surgery,_1882._Wellcome_M0003436.jpg — page read; approved local raster inspected.
+
+Evidence SHA-256:
+- facts_v01: e9741d91ed99e29dc77568fa0eb14e46c9f7a0eeffcae383ee50a0687289defd
+- locked_stt: f7abac2d4bf6c58558eee80e6d201395640d0514988dcbeca795dd21dcf0d577
+- lister_reference: cd842561e025c5d45a8972991ec1a2783272ede4b9dc07a0d9bb3c39e4b4da94
+- lister_midpoint: b10144ac8002b23ac00c874b7942b384f88a0707f5c9d2fc0080f1caefe541bc
+- simpson_reference: 55eb5c9bccbc86965e09cf67e0dc1cc3a192be51f417c4ee61238fc936d80b35
+- wells_reference: 34e7183c68009102da4f6091c4bf667a48c024937eb6fb268e4e2a13dfc502be
+
+Thread read to #7662567503.
