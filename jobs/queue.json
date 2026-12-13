@@ -527378,13 +527378,13 @@
       "stage": "vo",
       "after": "J5676",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-13T03:11Z",
-      "eta": "2026-12-13T05:11Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T23:02Z",
-      "result": "",
+      "result": "parked for Chief: merge HOS PR #1044 (head b3dff799da4772a85055b69a9bc7e0e0ec58771b). J5677 verdict FIX for take01 4333b816: required word check still misses 'that' ~9.5s (5 local ASR passes miss it; only Scribe hears it, 60 ms), and the raw take ends mid-sound (last sample ~-28.6 dBFS, hard cut at splice, 'earlier' may be clipped). Milestones 4.50/11.86/24.44/33.00 s, tail PCM and loudness pass. Recommend one corrective full take inside the J5675 envelope (~1,450 of 1,679 credits); Chief decides reopen J5676 vs new VO repair job. No spend, no VO PASS; J5678/J5669/J4643/J4644 stay held; tools only, no listening.",
       "history": [
         {
           "at": "2026-12-12T23:02Z",
@@ -527420,6 +527420,11 @@
           "at": "2026-12-13T03:17Z",
           "by": "claudecode",
           "what": "step 4 of 4 done: FIX review published as HOS PR #1044 (head b3dff799); check_all 011 ALL CHECKS PASS"
+        },
+        {
+          "at": "2026-12-13T03:17Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: merge HOS PR #1044 (head b3dff799da4772a85055b69a9bc7e0e0ec58771b). J5677 verdict FIX for take01 4333b816: required word check still misses 'that' ~9.5s (5 local ASR passes miss it; only Scribe hears it, 60 ms), and the raw take ends mid-sound (last sample ~-28.6 dBFS, hard cut at splice, 'earlier' may be clipped). Milestones 4.50/11.86/24.44/33.00 s, tail PCM and loudness pass. Recommend one corrective full take inside the J5675 envelope (~1,450 of 1,679 credits); Chief decides reopen J5676 vs new VO repair job. No spend, no VO PASS; J5678/J5669/J4643/J4644 stay held; tools only, no listening."
         }
       ],
       "remaining_action": "Chief merges the review and sends the opening back for one corrective take",
