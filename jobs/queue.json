@@ -527686,13 +527686,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-13T02:24Z",
-      "eta": "2026-12-13T02:54Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-13T00:09Z",
-      "result": "",
+      "result": "Chief ACCEPT evidence publication only. HOS PR1041 merged on main at 509bedfcb5d736fa896241164188ba2f66b7bf51, exact reviewed head abe061715f; GitHub merged read-back, full 12-file privacy review, five matching input hashes, unchanged downstream Parts02-05, all required CI and local merge-tree repository checks passed. FIX retained: v04 score 87.6 / episode BLOCK; no script lock or VO/spend approval. Concrete follow-up: J5675 resumes to review J5681 PR1039 v05 DRAFT, verify quotes/gates and recompute bounded live VO budget; J5676 still depends on J5675. J4643/J4644 unchanged.",
       "history": [
         {
           "at": "2026-12-13T00:09Z",
@@ -527748,6 +527748,11 @@
           "at": "2026-12-13T02:24Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T02:24Z",
+          "by": "codex",
+          "what": "done: Chief ACCEPT evidence publication only. HOS PR1041 merged on main at 509bedfcb5d736fa896241164188ba2f66b7bf51, exact reviewed head abe061715f; GitHub merged read-back, full 12-file privacy review, five matching input hashes, unchanged downstream Parts02-05, all required CI and local merge-tree repository checks passed. FIX retained: v04 score 87.6 / episode BLOCK; no script lock or VO/spend approval. Concrete follow-up: J5675 resumes to review J5681 PR1039 v05 DRAFT, verify quotes/gates and recompute bounded live VO budget; J5676 still depends on J5675. J4643/J4644 unchanged."
         }
       ],
       "remaining_action": "Parked for Chief merge of HOS PR #1041",
@@ -527772,7 +527777,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "509bedfcb5d736fa896241164188ba2f66b7bf51"
     },
     {
       "id": "J5684",
