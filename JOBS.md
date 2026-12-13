@@ -120,11 +120,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5805 | mini | open | – | – | review · Verify condition for J5744 |  |
 | J5806 | mini | open | – | – | review · Verify condition for J5768 |  |
 | J5807 | mini | open | – | – | review · Verify condition for J5771 |  |
-| J5808 | mini | claimed | gemini | 2026-12-13T18:26Z | review · `gemini-argon` · Retention autopsy (7d): "Why Does Pluto Have a Heart? (And Why It Has Zero Craters)" (jaAIgi5WuSM) |  |
 | J5809 | mini | open | – | – | review · Verify condition for J5668 |  |
 
 Recently finished:
 
+- J5808 done: Retention autopsy (7d): "Why Does Pluto Have a Heart? (And Why It Has Zero Craters)" (jaAIgi5WuSM) (done)
 - J5804 done: Verify condition for J5729 (Condition verified NOT MET: J5729 hold updated with recheck J5804, next check 21:30Z; receipt-code acceptance and corrected Squire/Simpson starts still missing. PR1060 e5afdfee remains draft with zero reviews; PR1056 4abfcae6 draft. Three NAS hashes reverified. No production approval, generation, spend or live change.)
 - J5803 done: First-day check at 6 h: "Why Do Astronauts Float in Space?" (TRkMMfqGez4) ("Why Do Astronauts Float in Space?" (TRkMMfqGez4) · History of Science · Short · went live Sun 13 Dec 11:30 London
 At 6 h: views 168 · Studio rank 3 of 10 · shown in feed about 548 (from 166 feed views) · stayed to watch 30.3% · average viewed 82.1%
@@ -150,4 +150,3 @@ Carry forward
 - J5797 done: Verify condition for J5748 (done)
 - J5796 done: Verify condition for J5624 (done)
 - J5795 cancelled: J5758 MacBook: install the repaired merge guard in both slots and prove it refuses merges ()
-- J5794 cancelled: J5758 repair: fix the merge-guard shell parsing and the red Rules tests, prove native enforcement on the Mini (parked for Chief: J5794 duplicates completed J5761 (PR #1965 locally role-merged as 98a397cdef, Rules CI 49108819013 SUCCESS, per-CLI receipts in jobs/reviews/J5761/) and J5795 duplicates completed J5762 (PR #1972 merged as 731702068f, jobs/reviews/J5762/). Independently re-verified all 4 items on main and live Mini (shell_blocked 9/9 PASS; 180 local tests PASS; main Rules CI 49119063303 SUCCESS; install dry-run changed=[]; live relay PATH resolves gh to scripts/agent-bin/gh; probe_launchers PASS; live Gemini PreToolUse hook blocked merge command in-session; installed hooks + codex execpolicy + wrapper PASS; browser-button limit documented). Kept blocked so duplicate J5795 does not dispatch before Chief closes J5794, J5795, and parent J5758.)
