@@ -539757,13 +539757,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-13T19:23Z",
-      "eta": "2026-12-13T21:23Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-13T19:20Z",
-      "result": "",
+      "result": "J5730 condition verified NOT MET at 19:25Z; hold kept via wait --type input --recheck J5812 --check-at 2026-12-14T01:30:00Z. HOS PR1060 OPEN at e5afdfeeb136, 0 reviews; J5748 independent acceptance still blocked (no acceptance job queued, Chief to queue or run it); J5747 corrected Morton v02 still open, no Create; v02 still acceptance not started. No Create, no spend.",
       "history": [
         {
           "at": "2026-12-13T19:20Z",
@@ -539779,6 +539779,11 @@
           "at": "2026-12-13T19:23Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T19:24Z",
+          "by": "claudecode",
+          "what": "done: J5730 condition verified NOT MET at 19:25Z; hold kept via wait --type input --recheck J5812 --check-at 2026-12-14T01:30:00Z. HOS PR1060 OPEN at e5afdfeeb136, 0 reviews; J5748 independent acceptance still blocked (no acceptance job queued, Chief to queue or run it); J5747 corrected Morton v02 still open, no Create; v02 still acceptance not started. No Create, no spend."
         }
       ],
       "remaining_action": "Verify readiness: Await corrected Morton picture and independent acceptance; two Wells starts accepted",

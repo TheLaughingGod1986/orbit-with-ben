@@ -116,10 +116,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5788 | any | open (after J5787) | – | – | chief · Chief review: J5787 HOS Content Ops Production repair plan (PR #1066) | https://github.com/TheLaughingGod1986/history-of-science/pull/1066 |
 | J5792 | mini | blocked | codex | – | thumb · J5790 FIX: complete HOS thumbnail audit evidence and correct comparisons |  |
 | J5801 | mini | blocked | codex | – | for codex · assembly · GPT 6.3 in Codex: read its exact id, smoke-test it, compare on one code task, propose where it goes |  |
-| J5812 | mini | claimed | claudecode | 2026-12-13T21:23Z | review · Verify condition for J5730 |  |
 
 Recently finished:
 
+- J5812 done: Verify condition for J5730 (J5730 condition verified NOT MET at 19:25Z; hold kept via wait --type input --recheck J5812 --check-at 2026-12-14T01:30:00Z. HOS PR1060 OPEN at e5afdfeeb136, 0 reviews; J5748 independent acceptance still blocked (no acceptance job queued, Chief to queue or run it); J5747 corrected Morton v02 still open, no Create; v02 still acceptance not started. No Create, no spend.)
 - J5811 done: Verify condition for J3579 (NOT MET: J3579 stays held. J4101 verdict done 10 Dec keeps the FOH Shorts pause until the J5380 review (19 Dec); J3823 (008 VO) held on a red lane until 19 Dec 17:05Z, no VO or air date. Hold recorded with next check 19 Dec 18:00Z.)
 - J5810 done: Verify condition for J5717 (done)
 - J5809 done: Verify condition for J5668 (done)
@@ -145,4 +145,3 @@ Do now
 
 Carry forward
   - A strong start is a lesson too: note what is different about this one.)
-- J5802 done: Verify condition for J5651 (PR #1980 (macbook/J5802, head a0b4972e0b): CONDITION NOT MET (verified 2026-12-13T16:58Z). PR #1929 (macbook/J5651, head 9099a9073932) and PR #1941 (macbook/J5701, head b2c2be05f8b7) remain OPEN with 0 reviews/comments; studio thread #1775 (all 88 comments after #7670828485 through #7676005707) has no Chief ruling, Ben comment, scope approval, or runner change; J5651 remains kind: assembly with no for: override and macbook_worker.py line 451 still runs Codex --approve-for-me (which rejected both rm and git prune). Read-only MacBook check confirms Slot 1 still holds 510 tmp_pack_* files (104528776876 bytes, all >2h old, newest 2026-12-12T15:09:02Z, size-garbage 102078883 KiB), Slot 2 has 0, free space 138786811904 bytes, git fsck --connectivity-only exit 0. Kept J5651 blocked via jobs.py wait --type input --recheck J5802 --check-at 2026-12-13T23:05:00Z. Zero files deleted, zero spend, no merge.)
