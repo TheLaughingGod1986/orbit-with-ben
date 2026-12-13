@@ -525684,13 +525684,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-13T08:03Z",
-      "eta": "2026-12-13T10:03Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-12T21:08Z",
-      "result": "",
+      "result": "parked for Chief: repair live and verified, new HOS main 369703272098acea57265c2f6bde4d57a8962c74 (fresh-clone scan 0 matches, e6eb2811 unreachable, trees unchanged; Mini writers moved, guard armed). Left: merge HOS PR #1058 with safe_merge.py once green (worker can't merge); a MacBook run for both slots' HOS clones (CAS move to mapped commits + install/arm J5486 guard; private map ~/_desk/J5650/private on the Mini); cloud re-clone. Guard tmux J5650-guard, log ~/_desk/logs/J5650-guard.log, 12 h.",
       "history": [
         {
           "at": "2026-12-12T21:08Z",
@@ -525741,6 +525741,11 @@
           "at": "2026-12-13T08:12Z",
           "by": "claudecode",
           "what": "step 7 of 8 done: Mini writers moved (50 refs CAS, 3 local-only commits re-parented, edits untouched), branch -a --contains e6eb2811 empty, J5486 guard armed, services restarted 08:12Z. Record PR HOS #1058. New main 36970327."
+        },
+        {
+          "at": "2026-12-13T08:13Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: repair live and verified, new HOS main 369703272098acea57265c2f6bde4d57a8962c74 (fresh-clone scan 0 matches, e6eb2811 unreachable, trees unchanged; Mini writers moved, guard armed). Left: merge HOS PR #1058 with safe_merge.py once green (worker can't merge); a MacBook run for both slots' HOS clones (CAS move to mapped commits + install/arm J5486 guard; private map ~/_desk/J5650/private on the Mini); cloud re-clone. Guard tmux J5650-guard, log ~/_desk/logs/J5650-guard.log, 12 h."
         }
       ],
       "remaining_action": "Chief: merge HOS PR #1058; MacBook slots move + guard",
