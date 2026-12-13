@@ -243184,16 +243184,21 @@
           "at": "2026-12-13T10:45Z",
           "by": "claudecode",
           "what": "step 2 of 5 done: Preview dpl_ESJmUGGh: isolated Neon migrate OK, then next build failed TS1109 in scripts/_j4289_captions_readback.ts (breaks every 07_Content-Ops build since 9bc2096b). Fix PR HOS #1064 (46c8cca4; tsc+lint clean, vitest 226/230, 4 DB tests need DATABASE_URL). Rebuild dpl_A1Ccyzh running."
+        },
+        {
+          "at": "2026-12-13T10:46Z",
+          "by": "claudecode",
+          "what": "step 4 of 5 done: Preview dpl_A1CcyzHL READY (fix applied): login 200, unauth oauth start 307->/login, unauth+bad-cookie POST 401, auth home/connections 200, home 200 (500 was missing DATABASE_URL). Prod dpl_67ao5AXa untouched. Evidence HOS PR1064 comment 7670804095."
         }
       ],
-      "remaining_action": "Wait for fixed Preview build dpl_A1Ccyzh, then smoke checks",
+      "remaining_action": "Chief review of HOS PR #1064 and Preview evidence",
       "kind": "assembly",
       "plain": "Tests the updated History of Science website safely and investigates its broken home page.",
       "mini_only": true,
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-13T10:45Z",
+        "at": "2026-12-13T10:46Z",
         "by": "claudecode",
         "plan": [
           "Revalidate Preview-only env + isolation",
@@ -243202,7 +243207,7 @@
           "Smoke checks login/denial/auth + home 500",
           "Evidence + hand to Chief"
         ],
-        "note": "Preview dpl_ESJmUGGh: isolated Neon migrate OK, then next build failed TS1109 in scripts/_j4289_captions_readback.ts (br"
+        "note": "Preview dpl_A1CcyzHL READY (fix applied): login 200, unauth oauth start 307->/login, unauth+bad-cookie POST 401, auth ho"
       }
     },
     {
