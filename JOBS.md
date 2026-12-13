@@ -117,7 +117,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5761 | mini | open | – | – | assembly · J5758 repair: shell-hook parsing, CI and Mini runtime proof |  |
 | J5762 | macbook | open (after J5761) | – | – | assembly · J5758 rollout: install and prove merge guard in both MacBook slots |  |
 | J5764 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5758 via Claude Code after privacy review (730e5a67a4) |  |
-| J5765 | mini | open | – | – | for codex · assembly · Publish J5288 Chief FIX ruling after independent privacy review |  |
+| J5765 | mini | claimed | codex | 2026-12-13T13:14Z | for codex · assembly · Publish J5288 Chief FIX ruling after independent privacy review |  |
 | J5768 | mini | claimed | claudecode | 2026-12-13T13:05Z | assembly · J5296 corrections: unique archive destinations and resolve production-gate evidence | J5296 |
 | J5769 | mini | open | – | – | review · Verify condition for J5296 |  |
 | J5770 | mini | open | – | – | review · Verify condition for J5729 |  |
