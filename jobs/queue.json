@@ -535381,6 +535381,11 @@
           "at": "2026-12-13T11:32Z",
           "by": "relay",
           "what": "condition verification queued: J5774"
+        },
+        {
+          "at": "2026-12-13T11:49Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-13T17:55:00Z"
         }
       ],
       "remaining_action": "Verify the running checks and merge the reviewed ruling when they pass",
@@ -535403,9 +535408,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Chief publication review accepts the complete privacy-clean 24-line ruling at PR 1968 head 730e5a67a4; merge awaits green checks. Rules workflow 49101652025 was dispatched on that exact head. Verify green checks and unchanged owner/base/head, then elected Chief performs local role-identity merge and closes only J5764. If CI fails, delegate its named failures; do not waive them. Original J5758 remains held for J5761 repair and J5762 dual-slot receipts, with its existing 18:00Z check unchanged.",
-        "check_at": "2026-12-13T12:32:46+00:00",
-        "recheck_task": "J5774"
+        "condition": "MET (J5774, 2026-12-13T11:53Z): PR 1968 OPEN, owner TheLaughingGod1986, base main, head codex/J5758-chief-review at 730e5a67a4b3caa1148f2fa012c8be6fd918928e unchanged, not cross-repo, one file jobs/reviews/J5758/CHIEF_REVIEW.md. Rules check run 49101652025 (workflow_dispatch, that exact head) completed success; commit check-run Check success; mergeable MERGEABLE, mergeStateStatus CLEAN. Chief to do: local role-identity merge of PR 1968, then close only J5764 (jobs.py reopen J5764 then done). J5758 stays held for J5761 repair and J5762 dual-slot receipts, its 18:00Z check unchanged.",
+        "check_at": "2026-12-13T17:55:00Z",
+        "last_recheck": "J5774",
+        "checked_at": "2026-12-13T11:49:54+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
