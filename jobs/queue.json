@@ -533934,16 +533934,28 @@
           "at": "2026-12-13T09:22Z",
           "by": "codex",
           "what": "reopened: J5749 Chief publication review: full diff accepted as faithful publication of existing ruling 7669272054. PR1963 merged on main ad49f0a04f55868ddf013be3fcbb484557b12de0; local JSON/whitespace/core/4 weekly-audit/13 privacy checks pass. Existing records-only empty-check exception used. Reopen only to record publication completion; J5730 remains held and J5747 still depends on J5748 after J5754 repair."
+        },
+        {
+          "at": "2026-12-13T09:22Z",
+          "by": "codex",
+          "what": "rerouted to codex: Publication already merged and GitHub verified; acting Chief takes queue closure of this reviewed publication only."
         }
       ],
       "remaining_action": "Parked for Chief merge of PR #1963",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "publish_key": "owb@672ad3868a",
       "mini_only": true,
       "taskKeys": [
         "OWB:011"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "open",
+        "by": ""
+      }
     },
     {
       "id": "J5750",
