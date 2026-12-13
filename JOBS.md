@@ -120,6 +120,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5765 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5288 Chief FIX ruling after independent privacy review |  |
 | J5768 | mini | open | – | – | assembly · J5296 corrections: unique archive destinations and resolve production-gate evidence | J5296 |
 | J5769 | mini | open | – | – | review · Verify condition for J5296 |  |
+| J5770 | mini | open | – | – | review · Verify condition for J5729 |  |
 
 Recently finished:
 
