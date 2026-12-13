@@ -243179,24 +243179,30 @@
           "at": "2026-12-13T10:40Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: 10:45Z resumed: 09:36 detached deploy had failed (npx ENOENT, rc 254). Isolation rechecked 10:42Z (21 Preview-only vars, same isolated Neon, DRY_RUN true, prod dpl_67ao5AXa unchanged). Preview-only CLI deploy of HOS 077571d6 started (no --prod), tmux J2704-preview"
+        },
+        {
+          "at": "2026-12-13T10:45Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: Preview dpl_ESJmUGGh: isolated Neon migrate OK, then next build failed TS1109 in scripts/_j4289_captions_readback.ts (breaks every 07_Content-Ops build since 9bc2096b). Fix PR HOS #1064 (46c8cca4; tsc+lint clean, vitest 226/230, 4 DB tests need DATABASE_URL). Rebuild dpl_A1Ccyzh running."
         }
       ],
-      "remaining_action": "Hosted Preview build running (dpl_ESJmUGGh); then smoke checks",
+      "remaining_action": "Wait for fixed Preview build dpl_A1Ccyzh, then smoke checks",
       "kind": "assembly",
       "plain": "Tests the updated History of Science website safely and investigates its broken home page.",
       "mini_only": true,
       "progress": {
-        "step": 1,
-        "of": 4,
-        "at": "2026-12-13T10:40Z",
+        "step": 2,
+        "of": 5,
+        "at": "2026-12-13T10:45Z",
         "by": "claudecode",
         "plan": [
           "Revalidate Preview-only env + isolation",
-          "Deploy hosted Preview build",
-          "Smoke checks login/denial/auth",
-          "Evidence PR + hand to Chief"
+          "Hosted Preview build (found + fixed TS1109)",
+          "Rebuild Preview with fix",
+          "Smoke checks login/denial/auth + home 500",
+          "Evidence + hand to Chief"
         ],
-        "note": "10:45Z resumed: 09:36 detached deploy had failed (npx ENOENT, rc 254). Isolation rechecked 10:42Z (21 Preview-only vars,"
+        "note": "Preview dpl_ESJmUGGh: isolated Neon migrate OK, then next build failed TS1109 in scripts/_j4289_captions_readback.ts (br"
       }
     },
     {
