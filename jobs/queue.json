@@ -243174,16 +243174,21 @@
           "at": "2026-12-13T09:35Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: Revalidated 09:45Z: softBlock null; 21 env vars all Preview-only (0 Prod/Dev); DATABASE_URL+DIRECT_URL same isolated Neon endpoint calm-sea-27242143 (DIRECT_URL==UNPOOLED); PUBLISHING_DRY_RUN=true; Production deploy still dpl_67ao5AXa."
+        },
+        {
+          "at": "2026-12-13T10:40Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: 10:45Z resumed: 09:36 detached deploy had failed (npx ENOENT, rc 254). Isolation rechecked 10:42Z (21 Preview-only vars, same isolated Neon, DRY_RUN true, prod dpl_67ao5AXa unchanged). Preview-only CLI deploy of HOS 077571d6 started (no --prod), tmux J2704-preview"
         }
       ],
-      "remaining_action": "Deploy hosted Preview build from current HOS main",
+      "remaining_action": "Hosted Preview build running (dpl_ESJmUGGh); then smoke checks",
       "kind": "assembly",
       "plain": "Tests the updated History of Science website safely and investigates its broken home page.",
       "mini_only": true,
       "progress": {
         "step": 1,
         "of": 4,
-        "at": "2026-12-13T09:35Z",
+        "at": "2026-12-13T10:40Z",
         "by": "claudecode",
         "plan": [
           "Revalidate Preview-only env + isolation",
@@ -243191,7 +243196,7 @@
           "Smoke checks login/denial/auth",
           "Evidence PR + hand to Chief"
         ],
-        "note": "Revalidated 09:45Z: softBlock null; 21 env vars all Preview-only (0 Prod/Dev); DATABASE_URL+DIRECT_URL same isolated Neo"
+        "note": "10:45Z resumed: 09:36 detached deploy had failed (npx ENOENT, rc 254). Isolation rechecked 10:42Z (21 Preview-only vars,"
       }
     },
     {
