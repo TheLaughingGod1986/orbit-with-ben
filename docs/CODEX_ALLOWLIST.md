@@ -42,7 +42,11 @@ command(regex:gh api .*repos/[^/]+/[^/]+/pulls/[^/]+/merge.*)
 
 [Official permission syntax](https://antigravity.google/docs/permissions.md).
 The token-based native regex supplements the wrapper and does not cover every
-argument order by itself.
+argument order by itself. In unattended skip mode the settings deny alone did
+not enforce it. The installer therefore also preserves named shared hooks in
+`~/.gemini/config/hooks.json` and adds `studio-no-server-merge`, a `PreToolUse`
+hook matching `run_command`. It reads `toolCall.args.CommandLine` and returns
+`decision: deny`. Offline native deny/read controls pass with this hook.
 
 Cursor `~/.cursor/cli-config.json`, `permissions.deny`:
 
@@ -51,10 +55,11 @@ Shell(gh pr merge)
 Shell(gh api *repos/*/pulls/*/merge*)
 ```
 
-The endpoint patterns are supplemental; Cursor's installed native matcher has
-not been independently exercised. `~/.cursor/hooks.json` adds a preToolUse Shell
+The endpoint patterns are supplemental. `~/.cursor/hooks.json` adds a preToolUse Shell
 hook running `~/_desk/bin/agent_gh_guard.py --hook cursor`, using the same hook
-contract already present in this repo. Its refusal behavior is unit tested.
+contract already present in this repo. The installed unattended `-p --force`
+runtime rejected both absolute dummy merge forms and executed a harmless read
+through the local fake service; see `jobs/reviews/J5761/CURSOR_NATIVE_RECEIPT.json`.
 
 ## Shared PATH guard
 
@@ -73,3 +78,7 @@ merge button. Chief authority and the existing Never rule remain in force.
 Receipts: `jobs/reviews/J5758/MINI_RECEIPT.md` and `MACBOOK_RECEIPT.md`.
 Mini wrapper verified; MacBook port 22 refuses access and both slots still need
 installation and verification. No full-rollout claim is made.
+
+13 Dec repair evidence: `jobs/reviews/J5761/REPAIR_PROGRESS.md`, native JSON
+receipts, and repeatable offline probes in the same folder. MacBook deployment
+is a separate worker-lane follow-up; no SSH or login change is needed here.

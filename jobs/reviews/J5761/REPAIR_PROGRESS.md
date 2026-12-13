@@ -67,3 +67,21 @@ Private harness: scratch/J5761-cursor-probe.py; latest private log folder
 J5761-cursor-caz0odfu. Continue the offline mock protocol rather than invoking
 paid models. No model usage/down flag should be inferred from this synthetic
 protocol error. Do not repeat the incomplete probe as acceptance evidence.
+
+## Third repair checkpoint — 13 December 2026, 12:20Z
+
+Completed Cursor native evidence using installed unmodified CLI in `-p --force`
+mode and a local TLS HTTP/2 Connect fake service. Earlier protocol failures were
+caused by an HTTP/1 server and waiting for bidirectional request EOF. The final
+harness loads only protobuf definitions from the installed bundle in a private
+probe process; it never rewrites installed CLI code. Both absolute fake `gh pr
+merge` and API merge followed by semicolon return native shell `rejected` with
+the installed hook's role-merge reason and no fake marker. A valid parsed-command
+read control returns `success` and writes the marker. A preliminary read lacking
+parsing metadata returned spawnError and is excluded. CLI termination 143 is
+intentional after capturing the tool result, not a claimed successful turn.
+
+Repeatable harness: `probe_cursor.cjs`; sanitized receipt: CURSOR_NATIVE_RECEIPT.json.
+Existing Claude, Codex and Gemini native evidence remains as previously recorded.
+Next: complete corrected-head Chief review/local role merge and verify shared
+launcher/helper deployment. J5758 remains held for the separate MacBook follow-up.
