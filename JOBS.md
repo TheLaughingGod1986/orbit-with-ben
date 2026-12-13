@@ -108,7 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5678 | mini | open (after J5677) | – | – | 011 picture · for claudecode · assembly · HOS 011: Retime anesthesia opening and downstream cues after accepted VO | J5663 |
 | J5684 | gemini | open (after J5667) | – | – | 011 picture · facts · HOS 011: Correct scene reference evidence after J5667 review | J5667 |
 | J5691 | any | open | – | – | chief · Chief: merge HOS PR #1040 (J2708 Preview DB) and reopen J2704 | J2708 |
-| J5698 | mini | open | – | – | review · Verify condition for J4944 |  |
+| J5698 | mini | claimed | gemini | 2026-12-13T05:13Z | review · Verify condition for J4944 |  |
 
 Recently finished:
 
