@@ -533365,20 +533365,33 @@
           "at": "2026-12-13T08:36Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T08:38Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Driver fixed in ~/_desk/J5743: snapshot written to disk before each Create; 12/12 tests pass incl. write failure stops before Create and crash recovery"
         }
       ],
-      "remaining_action": "HOS 011 Squire guide and missing receipt repair",
+      "remaining_action": "Draw the Squire inhaler guides and publish evidence",
       "for": "claudecode",
       "kind": "chart",
       "plain": "Correct the surgery inhaler guide and save its safety checks",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-13T08:36Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-13T08:38Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Audit missing P4 snapshot",
+          "Fix and test driver",
+          "Squire geometry guides",
+          "Publish for review"
+        ],
+        "note": "Driver fixed in ~/_desk/J5743: snapshot written to disk before each Create; 12/12 tests pass incl. write failure stops b"
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5744",
