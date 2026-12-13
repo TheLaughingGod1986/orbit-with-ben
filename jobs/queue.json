@@ -529579,22 +529579,27 @@
           "at": "2026-12-13T03:57Z",
           "by": "codex",
           "what": "step 2 of 3 done: One take and one Scribe completed; all four milestones pass and original downstream PCM is identical. Corrective take FAILS required natural endpoint decay (0 ms below -45 dB). No more generation permitted; preserving failures for independent review."
+        },
+        {
+          "at": "2026-12-13T03:59Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: Finished and committed evidence at 6d954aa6 on codex/j5702-corrective-opening; three NAS media copies hash verified; check_all.sh 011 PASS. Audio endpoint remains FAIL. Direct push rejected by automatic review; handing finished branch to Claude Code publication. Independent J5677 review still required; no producer acceptance."
         }
       ],
-      "remaining_action": "Publishing the corrective take evidence and endpoint failure for independent review",
+      "remaining_action": "Awaiting Claude Code publication and independent review of the failed endpoint evidence",
       "kind": "vo",
       "plain": "Repair the missing word and clipped ending in the anesthesia opening",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-13T03:57Z",
+        "at": "2026-12-13T03:59Z",
         "by": "codex",
         "plan": [
           "Check scope and credit",
           "Record and verify corrective take",
           "Publish evidence for independent review"
         ],
-        "note": "One take and one Scribe completed; all four milestones pass and original downstream PCM is identical. Corrective take FA"
+        "note": "Finished and committed evidence at 6d954aa6 on codex/j5702-corrective-opening; three NAS media copies hash verified; che"
       },
       "taskKeys": [
         "HOS:011"
