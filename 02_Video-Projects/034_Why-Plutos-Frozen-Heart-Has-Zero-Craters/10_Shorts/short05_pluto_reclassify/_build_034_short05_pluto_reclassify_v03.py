@@ -15,6 +15,10 @@ Modes:
       modifying studio/terminal_loop_durations.json).
 
   --mode render --film FILM --scratch WORK_DIR
+      WORK_DIR must not exist yet and must sit under the local scratch root
+      ($STUDIO_SCRATCH, else the temp dir), apart from the film, its inputs and its
+      exports (symlink aliases resolved). It is created exclusively and never
+      cleared or deleted by this builder.
       Refuses to run unless studio/terminal_loop_durations.json already contains a
       Chief-reviewed enrollment entry matching the exact declaration_sha256 and
       cuts_sha256, and terminal_loop.validate passes source_preflight. Renders the
@@ -28,6 +32,7 @@ import copy
 import hashlib
 import json
 import math
+import os
 import re
 import shutil
 import subprocess as sp
@@ -809,6 +814,65 @@ def redact_path(p: str, film: Path) -> str:
     return p
 
 
+class UnsafeScratchError(RuntimeError):
+    """Raised before any output is written when a scratch/output path is unsafe."""
+
+
+def scratch_root() -> Path:
+    """Configured local scratch root: $STUDIO_SCRATCH, else the session temp dir."""
+    raw = os.environ.get("STUDIO_SCRATCH") or tempfile.gettempdir()
+    return Path(raw).expanduser().resolve(strict=True)
+
+
+def _related(a: Path, b: Path) -> bool:
+    return a == b or a in b.parents or b in a.parents
+
+
+def guard_fresh_scratch(scratch: Path, protected: list[Path], root: Path | None = None) -> Path:
+    """Validate a caller-supplied scratch path WITHOUT touching the filesystem.
+
+    Rejects: an existing path (file, dir or symlink); anything outside the local
+    scratch root, or the root itself; and any path equal to, an ancestor of, or a
+    descendant of a protected path (film, inputs, exports), compared both literally
+    and after resolving symlinks, so a symlinked alias is caught too.
+    Returns the resolved path to create. Never deletes anything.
+    """
+    root = (root if root is not None else scratch_root()).resolve(strict=True)
+    literal = Path(os.path.abspath(scratch.expanduser()))
+    if os.path.lexists(literal):
+        raise UnsafeScratchError(f"scratch already exists (must be fresh, never cleared): {literal}")
+    resolved = literal.resolve(strict=False)
+    if os.path.lexists(resolved):
+        raise UnsafeScratchError(f"scratch resolves to an existing path: {resolved}")
+    if resolved == root or root not in resolved.parents:
+        raise UnsafeScratchError(f"scratch {resolved} is not inside the local scratch root {root}")
+    for p in protected:
+        cands = {Path(os.path.abspath(p))}
+        try:
+            cands.add(Path(p).resolve(strict=False))
+        except OSError:
+            pass
+        for c in cands:
+            if _related(literal, c) or _related(resolved, c):
+                raise UnsafeScratchError(f"scratch {scratch} overlaps protected path {c}")
+    return resolved
+
+
+def create_fresh_scratch(scratch: Path, protected: list[Path], root: Path | None = None) -> Path:
+    """Guard, then create the scratch directory exclusively (fails if it appeared meanwhile)."""
+    resolved = guard_fresh_scratch(scratch, protected, root)
+    resolved.parent.mkdir(parents=True, exist_ok=True)
+    resolved.mkdir(exist_ok=False)
+    if resolved.resolve(strict=True) != resolved:
+        raise UnsafeScratchError(f"scratch {resolved} changed identity after creation")
+    return resolved
+
+
+def protected_paths(film: Path, pool: dict[str, Path], locked: dict[str, Path]) -> list[Path]:
+    exports = film / "10_Shorts/short05_pluto_reclassify/06_Final-Exports"
+    return [film, exports, REPO, *pool.values(), *locked.values()]
+
+
 def run_prepare_enrollment(film: Path, out: Path) -> dict:
     """Bounded enrollment preparation into a NEW local scratch directory. Zero NAS writes."""
     pool = resolve_pool(film)
@@ -817,7 +881,7 @@ def run_prepare_enrollment(film: Path, out: Path) -> dict:
     decl_sha = loop.contract_digest(decl_unsigned)
     cuts_sha = loop.contract_digest(cuts)
 
-    out.mkdir(parents=True, exist_ok=False)
+    out = create_fresh_scratch(out, protected_paths(film, pool, locked))
     # 1. Verify source_preflight passes under an in-memory synthetic registry (NEVER writes studio/terminal_loop_durations.json)
     decl_with_auth = dict(decl_unsigned, duration_authorization=AUTH_KEY)
     with tempfile.TemporaryDirectory() as td:
@@ -980,10 +1044,16 @@ def run_render(film: Path, scratch: Path) -> None:
         )
 
     exp_dir = film / "10_Shorts/short05_pluto_reclassify/06_Final-Exports/v03"
-    exp_dir.mkdir(parents=True, exist_ok=False)
-    if scratch.exists():
-        shutil.rmtree(scratch)
-    scratch.mkdir(parents=True)
+    # All path checks happen before ANY output is created. No recursive cleanup, ever:
+    # scratch must be a fresh, exclusively created dir under the local scratch root.
+    if os.path.lexists(exp_dir):
+        raise UnsafeScratchError(f"v03 export dir already exists; never overwritten: {exp_dir}")
+    exp_parent = exp_dir.parent.resolve(strict=True)
+    if not exp_parent.is_relative_to(film):
+        raise UnsafeScratchError(f"export dir {exp_parent} resolves outside the film dir {film}")
+    guard_fresh_scratch(scratch, protected_paths(film, pool, locked) + [exp_dir])
+    scratch = create_fresh_scratch(scratch, protected_paths(film, pool, locked) + [exp_dir])
+    exp_dir.mkdir(exist_ok=False)
 
     # Preserve byte-identical locked stems + v03 words copy inside v03/
     for src_key, dst_name in [
@@ -1153,12 +1223,12 @@ def main() -> None:
     if args.mode == "prepare-enrollment":
         if args.out is None:
             p.error("--out is required for prepare-enrollment")
-        res = run_prepare_enrollment(film, args.out.resolve())
+        res = run_prepare_enrollment(film, args.out)
         print(json.dumps(res["canonical_digests"], indent=2))
     else:
         if args.scratch is None:
             p.error("--scratch is required for render")
-        run_render(film, args.scratch.resolve())
+        run_render(film, args.scratch)
 
 
 if __name__ == "__main__":
