@@ -117,6 +117,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5732 | mini | claimed | macbook-2 | 2026-12-13T09:05Z | review · Verify condition for J5717 |  |
 | J5733 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
 | J5734 | mini | open | – | – | 011 picture · for claudecode · chart · HOS 011: Prepare four rejected-start geometry guides | J5718 |
+| J5735 | mini | open | – | – | 011 picture · for claudecode · review · HOS 011: Prepare four newly accepted starts for video decision | J5718 |
 
 Recently finished:
 
