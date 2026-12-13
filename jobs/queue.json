@@ -541848,13 +541848,13 @@
       "stage": "",
       "after": "J5831",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-13T23:39Z",
-      "eta": "2026-12-14T01:39Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T23:32Z",
-      "result": "",
+      "result": "MacBook Codex CLI upgraded from 0.165.0 to 0.177.4 via idle Gemini (agy) maintenance (GBP 0, no login/plan change). Created ~/_desk/state/macbook-worker.pause when absent (23:45:10Z), verified slot 1 unlocked and zero codex exec processes, ran npm i -g @openai/codex@0.177.4 (exit 0), passed sequential smoke tests for gpt-6.1-sol (4.54s, SMOKE-OK) and gpt-6-astra (4.01s, SMOKE-OK) with exact MacBook worker flags, verified studio-no-server-merge.rules returns forbidden via policy_check.py, confirmed codex debug models now lists 13 models including gpt-6.3-astra (visibility list, text/image/audio), confirmed both slots (macbook and macbook-2) resolve /opt/homebrew/bin/codex at codex-cli 0.177.4, and cleanly removed this run's pause in finally (23:45:29Z). Receipt in jobs/reviews/J5834/ on PR #1989 (branch macbook/J5834, commit 4dbcaac93b). Requesting elected Chief review and merge of PR #1989.",
       "history": [
         {
           "at": "2026-12-13T23:32Z",
@@ -541885,6 +541885,11 @@
           "at": "2026-12-13T23:45Z",
           "by": "macbook-2",
           "what": "step 4 of 5 done"
+        },
+        {
+          "at": "2026-12-13T23:47Z",
+          "by": "macbook-2",
+          "what": "done: MacBook Codex CLI upgraded from 0.165.0 to 0.177.4 via idle Gemini (agy) maintenance (GBP 0, no login/plan change). Created ~/_desk/state/macbook-worker.pause when absent (23:45:10Z), verified slot 1 unlocked and zero codex exec processes, ran npm i -g @openai/codex@0.177.4 (exit 0), passed sequential smoke tests for gpt-6.1-sol (4.54s, SMOKE-OK) and gpt-6-astra (4.01s, SMOKE-OK) with exact MacBook worker flags, verified studio-no-server-merge.rules returns forbidden via policy_check.py, confirmed codex debug models now lists 13 models including gpt-6.3-astra (visibility list, text/image/audio), confirmed both slots (macbook and macbook-2) resolve /opt/homebrew/bin/codex at codex-cli 0.177.4, and cleanly removed this run's pause in finally (23:45:29Z). Receipt in jobs/reviews/J5834/ on PR #1989 (branch macbook/J5834, commit 4dbcaac93b). Requesting elected Chief review and merge of PR #1989."
         }
       ],
       "remaining_action": "Upgrade to 0.177.4, smoke tests, policy check, model discovery, both-slot reads, and pause restore all passed; writing receipt and opening PR",
