@@ -113,7 +113,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5741 | cloud | open | – | – | assembly · J5650 follow-up: cloud fresh-clone acknowledgement before HOS writes |  |
 | J5742 | any | blocked | codex | – | 011 picture · for codex · chief · Independent Chief review of J5729 surgery starts |  |
 | J5744 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 Simpson white-cravat correction | J5742 |
-| J5745 | mini | open | – | – | for codex · assembly · Publish J5742 via Claude Code after privacy review (95a013f039) |  |
+| J5745 | mini | claimed | codex | 2026-12-13T09:26Z | for codex · assembly · Publish J5742 via Claude Code after privacy review (95a013f039) |  |
 | J5746 | any | blocked | codex | – | 011 picture · for codex · chief · Chief decision on J5730 sibling starts | J5730 |
 | J5747 | mini | open (after J5748) | – | – | 011 picture · for claudecode · image · HOS 011 Morton entry and glass mouthpiece correction | J5746 |
 | J5748 | any | open (after J5743) | – | – | 011 picture · chief · HOS 011 independent acceptance of pre-Create receipt persistence | J5746 |
