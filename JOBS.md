@@ -111,6 +111,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5684 | gemini | open (after J5667) | – | – | 011 picture · facts · HOS 011: Correct scene reference evidence after J5667 review | J5667 |
 | J5687 | mini | blocked | gemini | – | assembly · Publish J5667 via Claude Code after privacy review (21554d1aab) |  |
 | J5691 | any | open | – | – | chief · Chief: merge HOS PR #1040 (J2708 Preview DB) and reopen J2704 | J2708 |
+| J5694 | mini | open | – | – | review · Verify condition for J5624 |  |
+| J5695 | mini | open | – | – | review · Verify condition for J5676 |  |
 
 Recently finished:
 

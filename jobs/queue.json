@@ -1,5 +1,5 @@
 {
-  "next_id": 5694,
+  "next_id": 5696,
   "jobs": [
     {
       "id": "J0001",
@@ -523355,6 +523355,11 @@
           "at": "2026-12-12T22:34Z",
           "by": "codex",
           "what": "remaining action: J5641 FIX: J5665 reconciles holds, Newton interval and 0.353s threshold; J5666 decides acceptance. Prior privacy publication hold remains separate. Ruling: PR 1933."
+        },
+        {
+          "at": "2026-12-13T02:46Z",
+          "by": "relay",
+          "what": "condition verification queued: J5694"
         }
       ],
       "remaining_action": "J5641 FIX: J5665 reconciles holds, Newton interval and 0.353s threshold; J5666 decides acceptance. Prior privacy publication hold remains separate. Ruling: PR 1933.",
@@ -523385,7 +523390,8 @@
       "hold": {
         "type": "input",
         "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J5624-chief-review codex/J5624-chief-review",
-        "check_at": "2026-12-13T02:40:06+00:00"
+        "check_at": "2026-12-13T03:46:31+00:00",
+        "recheck_task": "J5694"
       }
     },
     {
@@ -527298,6 +527304,11 @@
           "at": "2026-12-13T02:45Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/j5676-hos011-vo codex/j5676-hos011-vo"
+        },
+        {
+          "at": "2026-12-13T02:46Z",
+          "by": "relay",
+          "what": "condition verification queued: J5695"
         }
       ],
       "remaining_action": "Publish the committed recording evidence, then independently resolve the word-check conflicts",
@@ -527321,7 +527332,8 @@
       "hold": {
         "type": "dependency",
         "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j5676-hos011-vo codex/j5676-hos011-vo",
-        "check_at": "2026-12-13T08:45:57+00:00"
+        "check_at": "2026-12-13T03:46:31+00:00",
+        "recheck_task": "J5695"
       }
     },
     {
@@ -528663,6 +528675,68 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J5694",
+      "title": "Verify condition for J5624",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5624: publish via Claude Code: /Volumes/MiniWork/scratch/J5624-chief-review codex/J5624-chief-review. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5624 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-13T02:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T02:46Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: J5641 FIX: J5665 reconciles holds, Newton interval and 0.353s threshold; J5666 decides acceptance. Prior privacy publication hold remains separate. Ruling: PR 193",
+      "kind": "review",
+      "recheck_of": "J5624",
+      "due": "2026-12-13T03:46:31+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5695",
+      "title": "Verify condition for J5676",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5676: publish via Claude Code: /Volumes/MiniWork/scratch/j5676-hos011-vo codex/j5676-hos011-vo. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5676 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-13T02:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T02:46Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Publish the committed recording evidence, then independently resolve the word-check conflicts",
+      "kind": "review",
+      "recheck_of": "J5676",
+      "due": "2026-12-13T03:46:31+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
