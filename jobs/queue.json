@@ -535610,15 +535610,20 @@
           "at": "2026-12-13T11:12Z",
           "by": "claudecode",
           "what": "step 3 of 5 done: Commit 7482ba76: 17 unique archive destinations (exact, case-insensitive, no prefix overlap) with a fail-closed guard; 15/15 orphaned roots preserved. Rechecks: 18/18 registry hashes match main b2446fec; 12/12 non-main hashes; 4/4 collision guards. The review_check gap is documented with a proposed fix, no gate change."
+        },
+        {
+          "at": "2026-12-13T11:13Z",
+          "by": "claudecode",
+          "what": "step 5 of 5 done: Pushed 7482ba76 to PR 1063 with full logs (comment 7671164403). Ordinary compat tests OK; check_all.sh exit 0; review_check exit 1 (the same 2 pre-existing errors on main), with a proposed resolution."
         }
       ],
-      "remaining_action": "Running compatibility tests, review_check and check_all.sh on the corrected head, then pushing to PR 1063",
+      "remaining_action": "Parked for independent non-producer Chief review of PR 1063",
       "kind": "assembly",
       "plain": "Correct the History of Science cleanup plan and verify its safety checks",
       "progress": {
-        "step": 3,
+        "step": 5,
         "of": 5,
-        "at": "2026-12-13T11:12Z",
+        "at": "2026-12-13T11:13Z",
         "by": "claudecode",
         "plan": [
           "Read PR 1063 and evidence",
@@ -535627,7 +535632,7 @@
           "Recheck hashes, tests, check_all",
           "Push PR update and park for review"
         ],
-        "note": "Commit 7482ba76: 17 unique archive destinations (exact, case-insensitive, no prefix overlap) with a fail-closed guard; 1"
+        "note": "Pushed 7482ba76 to PR 1063 with full logs (comment 7671164403). Ordinary compat tests OK; check_all.sh exit 0; review_ch"
       },
       "taskKeys": [
         "HOS:008"
