@@ -535579,19 +535579,32 @@
           "at": "2026-12-13T11:05Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T11:05Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Correct duplicate archive paths and provide complete validation evidence for independent review",
+      "remaining_action": "Reading HOS PR 1063 and the Round-2 manifest",
       "kind": "assembly",
       "plain": "Correct the History of Science cleanup plan and verify its safety checks",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-13T11:05Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read PR 1063 and evidence",
+          "Unique destinations in roots_r2 + RULING",
+          "review_check gap analysis + proposal",
+          "Recheck hashes, tests, check_all",
+          "Push PR update and park for review"
+        ]
+      },
+      "taskKeys": [
+        "HOS:008"
+      ]
     },
     {
       "id": "J5769",
