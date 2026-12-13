@@ -494774,9 +494774,14 @@
           "at": "2026-12-13T06:44Z",
           "by": "claudecode",
           "what": "step 1 of 3 done: Scratch guard written: no rmtree, fresh exclusive scratch under scratch root, film/input/export + symlink rejection; 15 sentinel tests + 64 terminal-loop tests pass"
+        },
+        {
+          "at": "2026-12-13T06:45Z",
+          "by": "claudecode",
+          "what": "step 1 of 3 done: Scratch guard pushed to PR #1946 at f0207197bc; 15 sentinel + 64 loop tests pass; prep rerun exit 0, digests 8145073539/b0973f81b7 unchanged, candidate JSON identical"
         }
       ],
-      "remaining_action": "Rerun bounded enrollment prep with the guarded builder, push PR, hand back for review",
+      "remaining_action": "Independent enrollment review of the guarded builder, then registry merge before the v03 render",
       "kind": "assembly",
       "plain": "Repairing the ending and number graphic in the Pluto Short",
       "taskKeys": [
@@ -494785,14 +494790,14 @@
       "progress": {
         "step": 1,
         "of": 3,
-        "at": "2026-12-13T06:44Z",
+        "at": "2026-12-13T06:45Z",
         "by": "claudecode",
         "plan": [
           "Preflight timing and loop",
           "Obtain exact-cut review",
           "Render and verify replacement"
         ],
-        "note": "Scratch guard written: no rmtree, fresh exclusive scratch under scratch root, film/input/export + symlink rejection; 15 "
+        "note": "Scratch guard pushed to PR #1946 at f0207197bc; 15 sentinel + 64 loop tests pass; prep rerun exit 0, digests 8145073539/"
       }
     },
     {
