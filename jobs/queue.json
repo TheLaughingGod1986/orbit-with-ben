@@ -531886,9 +531886,14 @@
           "at": "2026-12-13T07:39Z",
           "by": "gemini",
           "what": "claimed; delegated_from: codex"
+        },
+        {
+          "at": "2026-12-13T07:39Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Review exact candidate files and reconcile the guarded production record",
+      "remaining_action": "Testing moving_video_input capability and reading J5724 producer records (PR #1952)",
       "for": "codex",
       "kind": "chief",
       "required_capabilities": [
@@ -531898,12 +531903,20 @@
       "escalated_at": "2026-12-13T07:34Z",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-13T07:39Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check capability and producer records",
+          "Verify hashes, prompts, frames, accounting",
+          "Inspect all four candidate videos",
+          "Publish review records and merge",
+          "Post reports and close J5725"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5726",
