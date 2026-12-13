@@ -1,5 +1,5 @@
 {
-  "next_id": 5801,
+  "next_id": 5802,
   "jobs": [
     {
       "id": "J0001",
@@ -538737,6 +538737,37 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J5801",
+      "title": "GPT 6.3 in Codex: read its exact id, smoke-test it, compare on one code task, propose where it goes",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Ben, 13 Dec 2026, in chat: \"GPT 6.3 is available to use if helpful\". AGENTS.md: never write a model name that isn't installed, so the exact id comes from the Codex CLI itself.\n1. On the Mini and both MacBook slots, read the exact model id the Codex CLI offers for GPT 6.3 (the CLI's own model list or picker; record the CLI version). Do not guess the id.\n2. Smoke test, unattended, £0 beyond the existing Codex plan: one tiny non-production prompt with `codex exec -m <id>` from a scratch folder; record that it runs, its time, and whether the usage meter moves faster than gpt-6.1-sol on the same prompt (read the plan's usage page or the CLI's own usage report before and after, if it shows one).\n3. Side-by-side on one real, already-finished code task: re-run the J5709 brief (voice-over endpoint gate fix, HOS PR #1051) in a throwaway worktree with the new model, no push, and compare with the merged result: tests passing, diff size, time. Delete nothing that isn't the throwaway worktree.\n4. PR to OWB main: add the id to scripts/routing.py MODELS and RUNS_ON (codex), and propose (do not yet switch) where it goes, with the evidence: e.g. primary for `assembly` (code, ffmpeg, tools) with gpt-6.1-sol as first fallback, and/or Codex's Chief and reasoning-fallback lanes in place of gpt-6-astra. Update test_routing.py and the AGENTS.md \"Who does what\" rows only as proposed text in the PR description; the Chief decides and edits AGENTS.md.\nStop and park for the Chief if the CLI asks for an API key, payment or a plan change (that is Ben's call).",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-13T16:27Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T16:27Z",
+          "by": "claude",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "Read the GPT 6.3 model id from the Codex CLI, test it, compare on one code task, open a routing PR",
+      "due": "2026-12-14T18:00:00Z",
+      "for": "codex",
+      "kind": "assembly",
+      "plain": "Tries out the new GPT 6.3 model so the studio can use it where it does the job best"
     }
   ],
   "focus": [
