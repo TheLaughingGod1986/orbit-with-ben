@@ -527344,9 +527344,14 @@
           "at": "2026-12-13T00:16Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Built surgery_script_master_v05_DRAFT.md (167 ws / 170 spoken words, 1,024 TTS chars, byte-identical Parts 02-05) and opening_v05_spoken_DRAFT.txt; passed review:script 90.8/100, gate:episode PASS, and check_all.sh 011 ALL CHECKS PASS"
+        },
+        {
+          "at": "2026-12-13T00:16Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Final check_all.sh 011 ALL CHECKS PASS on clean worktree with 4 new v05 deliverables only; review:script PASS 90.8/100, gate:episode PASS, Parts 02-05 byte-identical (sha256 b5245327...)"
         }
       ],
-      "remaining_action": "Writing companion notes, source/claim delta, and verbatim validation log, then re-running full worktree check_all.sh 011",
+      "remaining_action": "Committing v05 deliverables, opening HOS PR, posting desk report for J5675 Chief, and closing J5681",
       "kind": "script",
       "plain": "Fix the anesthesia opening wording and its unsupported timing graphic",
       "rerouted_from": {
@@ -527358,7 +527363,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
         "at": "2026-12-13T00:16Z",
         "by": "gemini",
@@ -527369,7 +527374,7 @@
           "Run review:script, gate:episode and byte-equality verification",
           "Commit deliverables in clean worktree, open PR and report to J5675"
         ],
-        "note": "Built surgery_script_master_v05_DRAFT.md (167 ws / 170 spoken words, 1,024 TTS chars, byte-identical Parts 02-05) and op"
+        "note": "Final check_all.sh 011 ALL CHECKS PASS on clean worktree with 4 new v05 deliverables only; review:script PASS 90.8/100, "
       },
       "taskKeys": [
         "HOS:011"
