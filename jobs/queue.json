@@ -1,5 +1,5 @@
 {
-  "next_id": 5804,
+  "next_id": 5808,
   "jobs": [
     {
       "id": "J0001",
@@ -533016,6 +533016,11 @@
           "at": "2026-12-13T11:49Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-13T18:00:00Z"
+        },
+        {
+          "at": "2026-12-13T18:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J5804"
         }
       ],
       "remaining_action": "Await J5748 independent acceptance of repaired pre-Create driver (PR #1060 e5afdfee), independent review of Squire v03 guides plus bounded Squire correction + acceptance, and J5744 Simpson white-cravat v03 + independent acceptance",
@@ -533042,10 +533047,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (verified 2026-12-13T11:50Z by gemini in J5770). J5742 ruling is published on HOS main (PR #1061 merged 08:54Z as 077571d603; P2:08a 506c71b9 KEEP start only). Remaining J5742 gates are still unmet: (1) Pre-Create receipt durability (J5743 -> J5748 FIX PR #1062 OPEN at 957fb597 -> J5754 repair pushed to draft HOS PR #1060 head e5afdfee / still_driver.py df213a8e): HOS PR #1060 is still OPEN (draft, 0 reviews) and J5748 remains blocked (next check 15:30Z) with no independent non-producer Chief acceptance of the repaired driver/helper hashes yet; (2) P4:09b Squire: J5743 guides v03 are on NAS (J5743_squire_guide_v03) and draft PR #1060, but have no independent non-producer review/acceptance and no bounded Squire still Create or acceptance (only rejected v02 031b7501 on NAS); (3) P5:04b Simpson: J5744 remains blocked on J5748 (next check 13:00Z), no v03 still on NAS (only rejected v02 7a2d6cd8), no Flow Create, no independent acceptance. HOS PR #1056 remains OPEN draft (4abfcae6); HOS desk #694 checked through #7671553267, OWB thread #1775 through #7671574247. All J5717/J5668/J5669/J5678/J4643/J4644 and Ben watch holds preserved; no generation or spend.",
-        "check_at": "2026-12-13T18:00:00Z",
+        "check_at": "2026-12-13T19:00:12+00:00",
         "last_recheck": "J5770",
         "checked_at": "2026-12-13T11:49:50+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J5804"
       },
       "escalated_at": "2026-12-13T08:53Z"
     },
@@ -534191,6 +534197,11 @@
           "at": "2026-12-13T13:23Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-13T18:00:00Z"
+        },
+        {
+          "at": "2026-12-13T18:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J5805"
         }
       ],
       "remaining_action": "Wait for crash-durability repair and independent acceptance before making the Simpson correction",
@@ -534208,10 +534219,11 @@
       "hold": {
         "type": "input",
         "condition": "Rechecked 13:27Z by J5789. Gate 2 MET: HOS PR #1061 merged 08:54Z as 077571d603. Gate 1 UNMET: J5748 still blocked (codex, next check 15:30Z), no accepted code hash recorded. J5754 repair is on HOS PR1060 head e5afdfee (still_driver df213a8e...), PR OPEN, 0 reviews, no acceptance commit or review record on HOS/OWB since 09:00Z. Release only when an independent non-producer acceptance records the exact repaired driver/helper hash. No Create, no Flow touched.",
-        "check_at": "2026-12-13T18:00:00Z",
+        "check_at": "2026-12-13T19:00:12+00:00",
         "last_recheck": "J5789",
         "checked_at": "2026-12-13T13:23:33+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5805"
       }
     },
     {
@@ -536231,6 +536243,11 @@
           "at": "2026-12-13T12:27Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-13T18:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J5806"
         }
       ],
       "remaining_action": "Await J5771 test repair and archive safeguards, then independent review and merge",
@@ -536256,7 +536273,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Chief codex 13 Dec: CHANGES REQUIRED on PR 1063 at 7482ba76. Reject proposal (a): production gate reproduced exit 1 with exactly two posted-target errors, live_sources_unchanged=true. J5771 must deliver separately reviewed posted-state test repair plus destination inventory and preservation-preflight fixes; independent Chief acceptance and merge required. No cleanup or J4659 release.",
-        "check_at": "2026-12-13T18:00:00Z"
+        "check_at": "2026-12-13T19:00:12+00:00",
+        "recheck_task": "J5806"
       },
       "escalated_at": "2026-12-13T12:27Z"
     },
@@ -536490,6 +536508,11 @@
           "at": "2026-12-13T13:29Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-13T18:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J5807"
         }
       ],
       "remaining_action": "Wait for J5782 archive safety and test corrections, then independently review both corrected heads",
@@ -536514,7 +536537,8 @@
       "hold": {
         "type": "dependency",
         "condition": "CHANGES REQUIRED by elected Chief codex: PR 1063 b73c3b35 silently accepts directory-scan failures and missing sources; PR 1065 8683a966 lacks required assertion parity. Ruling: HOS desk 7671947590 / studio 7671950514. J5782 must deliver corrected heads and regression/full validation evidence, followed by independent non-producer review and elected-Chief acceptance/merge of both PRs. No cleanup or J5296/J4659 release.",
-        "check_at": "2026-12-13T18:00:00Z"
+        "check_at": "2026-12-13T19:00:12+00:00",
+        "recheck_task": "J5807"
       },
       "escalated_at": "2026-12-13T13:29Z"
     },
@@ -538974,6 +538998,130 @@
       "taskKeys": [
         "HOS:009"
       ]
+    },
+    {
+      "id": "J5804",
+      "title": "Verify condition for J5729",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5729: NOT MET (verified 2026-12-13T11:50Z by gemini in J5770). J5742 ruling is published on HOS main (PR #1061 merged 08:54Z as 077571d603; P2:08a 506c71b9 KEEP start only). Remaining J5742 gates are still unmet: (1) Pre-Create receipt durability (J5743 -> J5748 FIX PR #1062 OPEN at 957fb597 -> J5754 repair pushed to draft HOS PR #1060 head e5afdfee / still_driver.py df213a8e): HOS PR #1060 is still OPEN (draft, 0 reviews) and J5748 remains blocked (next check 15:30Z) with no independent non-producer Chief acceptance of the repaired driver/helper hashes yet; (2) P4:09b Squire: J5743 guides v03 are on NAS (J5743_squire_guide_v03) and draft PR #1060, but have no independent non-producer review/acceptance and no bounded Squire still Create or acceptance (only rejected v02 031b7501 on NAS); (3) P5:04b Simpson: J5744 remains blocked on J5748 (next check 13:00Z), no v03 still on NAS (only rejected v02 7a2d6cd8), no Flow Create, no independent acceptance. HOS PR #1056 remains OPEN draft (4abfcae6); HOS desk #694 checked through #7671553267, OWB thread #1775 through #7671574247. All J5717/J5668/J5669/J5678/J4643/J4644 and Ben watch holds preserved; no generation or spend.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5729 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-13T18:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T18:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await J5748 independent acceptance of repaired pre-Create driver (PR #1060 e5afdfee), independent review of Squire v03 guides plus bounded Squire correction + acc",
+      "kind": "review",
+      "recheck_of": "J5729",
+      "due": "2026-12-13T19:00:12+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5805",
+      "title": "Verify condition for J5744",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5744: Rechecked 13:27Z by J5789. Gate 2 MET: HOS PR #1061 merged 08:54Z as 077571d603. Gate 1 UNMET: J5748 still blocked (codex, next check 15:30Z), no accepted code hash recorded. J5754 repair is on HOS PR1060 head e5afdfee (still_driver df213a8e...), PR OPEN, 0 reviews, no acceptance commit or review record on HOS/OWB since 09:00Z. Release only when an independent non-producer acceptance records the exact repaired driver/helper hash. No Create, no Flow touched.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5744 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-13T18:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T18:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for crash-durability repair and independent acceptance before making the Simpson correction",
+      "kind": "review",
+      "recheck_of": "J5744",
+      "due": "2026-12-13T19:00:12+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5806",
+      "title": "Verify condition for J5768",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5768: Chief codex 13 Dec: CHANGES REQUIRED on PR 1063 at 7482ba76. Reject proposal (a): production gate reproduced exit 1 with exactly two posted-target errors, live_sources_unchanged=true. J5771 must deliver separately reviewed posted-state test repair plus destination inventory and preservation-preflight fixes; independent Chief acceptance and merge required. No cleanup or J4659 release.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5768 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-13T18:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T18:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await J5771 test repair and archive safeguards, then independent review and merge",
+      "kind": "review",
+      "recheck_of": "J5768",
+      "due": "2026-12-13T19:00:12+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5807",
+      "title": "Verify condition for J5771",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5771: CHANGES REQUIRED by elected Chief codex: PR 1063 b73c3b35 silently accepts directory-scan failures and missing sources; PR 1065 8683a966 lacks required assertion parity. Ruling: HOS desk 7671947590 / studio 7671950514. J5782 must deliver corrected heads and regression/full validation evidence, followed by independent non-producer review and elected-Chief acceptance/merge of both PRs. No cleanup or J5296/J4659 release.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5771 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-13T18:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T18:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for J5782 archive safety and test corrections, then independently review both corrected heads",
+      "kind": "review",
+      "recheck_of": "J5771",
+      "due": "2026-12-13T19:00:12+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
