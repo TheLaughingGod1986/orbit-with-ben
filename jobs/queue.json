@@ -534585,23 +534585,29 @@
           "at": "2026-12-13T09:49Z",
           "by": "codex",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-13T09:52Z",
+          "by": "codex",
+          "what": "step 1 of 4 done: Inspected both launchers; added a shared PATH guard on the isolated SSD worktree. Disk repair and existing NAS offload are running."
         }
       ],
-      "remaining_action": "Inspecting agent rules and launch paths for unsafe GitHub merges",
+      "remaining_action": "Testing the shared merge guard and preparing native CLI deny rules",
       "due": "2026-12-14T12:00:00Z",
       "kind": "assembly",
       "plain": "Stops the agents merging through GitHub's own button, which puts Ben's email on the public history",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-13T09:49Z",
+        "at": "2026-12-13T09:52Z",
         "by": "codex",
         "plan": [
           "Inspect agent launch paths",
           "Implement merge guards",
           "Install and verify machines",
           "Publish review branch"
-        ]
+        ],
+        "note": "Inspected both launchers; added a shared PATH guard on the isolated SSD worktree. Disk repair and existing NAS offload a"
       }
     },
     {
