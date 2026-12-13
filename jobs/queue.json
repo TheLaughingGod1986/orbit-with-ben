@@ -530039,21 +530039,35 @@
           "at": "2026-12-13T04:33Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T04:34Z",
+          "by": "claudecode",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Compare unresolved scene references and prepare a precise generation request with current prices",
+      "remaining_action": "Read the J5668 inputs and build request v02",
       "due": "2026-12-13T18:00:00Z",
       "for": "claudecode",
       "kind": "review",
       "plain": "Check which surgery scenes need rebuilding and prepare exact replacement instructions",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-13T04:33Z",
+        "of": 6,
+        "at": "2026-12-13T04:34Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read PR1047, J5661, J5667 facts, J5684 review",
+          "Row-specific reference comparisons",
+          "Per-replacement reference map + still briefs",
+          "Clear-air scope, P5:15a spray, 192-frame route",
+          "Flow prices/balance read-only + new caps",
+          "v02 manifest, tests, J5662 handoff PR"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5707",
