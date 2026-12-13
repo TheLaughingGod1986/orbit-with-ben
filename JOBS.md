@@ -95,7 +95,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5644 | mini | open | – | – | for codex · review · Packaging panel (codex): OWB weekly thumbnail audit 12 Dec 2026: three new Test & Compare B thumbnails (Jupiter -jmMROGoZCM, Andromeda ojk-dfOpAmw, black hole 3xrxdmaOwJI) versus their live A |  |
 | J5646 | mini | blocked | claudecode | – | review · Packaging panel (cursor): OWB weekly thumbnail audit 12 Dec 2026: three new Test & Compare B thumbnails (Jupiter -jmMROGoZCM, Andromeda ojk-dfOpAmw, black hole 3xrxdmaOwJI) versus their live A |  |
 | J5647 | mini | open (after J5646) | – | – | review · Packaging panel decision: OWB weekly thumbnail audit 12 Dec 2026: three new Test & Compare B thumbnails (Jupiter -jmMROGoZCM, Andromeda ojk-dfOpAmw, black hole 3xrxdmaOwJI) versus their live A |  |
-| J5650 | mini | blocked | claudecode | – | for claudecode · assembly · History of Science: rewrite the three saves that carry Ben's address (Ben's OK 12 Dec), window Sun 13 Dec 08:00-10:00 London | OWB #1775 |
 | J5651 | macbook | blocked | macbook | – | assembly · MacBook: remove ~100 GB of broken temporary fetch files from the slot 1 Orbit clone (found by J5588) |  |
 | J5666 | any | open (after J5665) | – | – | chief · J5624: final acceptance after evidence reconciliation |  |
 | J5668 | mini | blocked | claudecode | – | 011 picture · for claudecode · assembly · HOS 011: Correct the 38 scoped scene windows with cleared media | J5661 |
@@ -115,6 +114,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5748 | any | blocked | codex | – | 011 picture · chief · HOS 011 independent acceptance of pre-Create receipt persistence | J5746 |
 | J5752 | mini | open (after J5737) | – | – | 011 picture · for claudecode · image · HOS 011: Four guide-assisted replacement stills | J5737 |
 | J5753 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
+| J5757 | macbook | open | – | – | assembly · MacBook: move both History of Science clones onto the repaired history and arm the old-commit guard (J5650 follow-up) |  |
+| J5758 | mini | open | – | – | assembly · Block GitHub's merge button/API for every agent CLI on the Mini and MacBook (it stamps Ben's address) |  |
 
 Recently finished:
 

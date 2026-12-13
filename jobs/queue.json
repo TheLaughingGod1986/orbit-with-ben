@@ -1,5 +1,5 @@
 {
-  "next_id": 5757,
+  "next_id": 5759,
   "jobs": [
     {
       "id": "J0001",
@@ -525756,13 +525756,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
-      "since": "2026-12-13T08:03Z",
+      "since": "2026-12-13T09:46Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-12T21:08Z",
-      "result": "parked for Chief: repair live and verified, new HOS main 369703272098acea57265c2f6bde4d57a8962c74 (fresh-clone scan 0 matches, e6eb2811 unreachable, trees unchanged; Mini writers moved, guard armed). Left: merge HOS PR #1058 with safe_merge.py once green (worker can't merge); a MacBook run for both slots' HOS clones (CAS move to mapped commits + install/arm J5486 guard; private map ~/_desk/J5650/private on the Mini); cloud re-clone. Guard tmux J5650-guard, log ~/_desk/logs/J5650-guard.log, 12 h.",
+      "result": "Chief (claude) 13 Dec ~09:55Z: ACCEPTED. Independent cloud check from a fresh clone: 910 heads/tags, 0 personal addresses in any author, committer or message, no ref contains e6eb2811; records PR HOS #1058 merged (bd12702b). Cloud clone discarded and re-cloned. MacBook clones: J5757. Support request draft updated for Ben (GitHub still serves old commits by id and refs/pull).",
       "history": [
         {
           "at": "2026-12-12T21:08Z",
@@ -525828,9 +525828,14 @@
           "at": "2026-12-13T09:16Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-13T09:46Z",
+          "by": "claude",
+          "what": "Chief (claude) 13 Dec ~09:55Z: ACCEPTED. Independent cloud check from a fresh clone: 910 heads/tags, 0 personal addresses in any author, committer or message, no ref contains e6eb2811; records PR HOS #1058 merged (bd12702b). Cloud clone discarded and re-cloned. MacBook clones: J5757. Support request draft updated for Ben (GitHub still serves old commits by id and refs/pull)."
         }
       ],
-      "remaining_action": "Verify laptop and cloud copies after the accepted privacy repair",
+      "remaining_action": "",
       "due": "2026-12-13T10:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -525855,11 +525860,6 @@
       "taskKeys": [
         "HOS:011"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Chief accepted remote repair and Mini migration; PR1058 merged bd12702b. Close only after J5740 both MacBook slots migration/guard receipts and J5741 cloud fresh-clone acknowledgement are verified. Automatic remote-repoint guard stopped by Chief: its repeated force pushes were outside the specified one-atomic-push repair procedure; installed Mini pre-push ancestry guard remains active. Any restored old remote ancestry requires a fresh Chief ruling, not automatic mutation.",
-        "check_at": "2026-12-13T10:00:00Z"
-      },
       "escalated_at": "2026-12-13T09:16Z"
     },
     {
@@ -534513,6 +534513,65 @@
         ],
         "note": "J5624 still unmet: #1937 draft unmerged, J5666 open, #1924/#1031 unmerged (HOS #1031 head now 970cc48f); wait recorded, "
       }
+    },
+    {
+      "id": "J5757",
+      "title": "MacBook: move both History of Science clones onto the repaired history and arm the old-commit guard (J5650 follow-up)",
+      "needs": "macbook",
+      "repo": "hos",
+      "body": "Follow-up to J5650 (History of Science three-commit repair, live and verified 13 Dec 08:12Z; new main 36970327, now later). The MacBook's two History of Science clones (slot 1 worker/history-of-science, slot 2 worker/slot2/history-of-science; also Ben's ~/YouTube/History Of Science checkout, read-only check only) still hold the old commits e6eb2811, 79b79383 and 47e7a3ee. Slot 1 was fast-forwarded to 47e7a3ee on 12 Dec (J5588).\nFor each slot clone:\n1. Record HEAD, branch, `git status --porcelain` and stash count. Never reset over uncommitted work and never delete a stash.\n2. `git fetch --prune origin`. If local main has no commits of its own beyond the old origin main, move it to origin/main with a compare-and-swap update-ref (expected old value = the recorded HEAD). Local branches with their own commits on the old base: re-parent those commits onto origin/main (cherry-pick, role identity, same message) on a new local branch, keep the old branch name pointing where it was, and list them.\n3. `git branch -a --contains e6eb281188315056d2652a3024e61239afb50233` must be empty for the remote-tracking and the moved branches.\n4. Install and arm the guard: chain orbit-with-ben jobs/reviews/J5486/e6eb_guard_block.sh into the clone's pre-push hook (keep the J5312 chained hook and the PR #1902 identity hook), then create `$(git rev-parse --git-dir)/J5486-guard-active`. Test: a dry push of an old commit is refused, a push of current origin/main is allowed.\n5. Ben's checkout: report only whether it contains e6eb2811 (do not change it; Ben's folders are read-only for this job).\nReport per clone: before/after HEAD, moved yes/no, guard armed, contains-check result. Records only (counts and hashes, no paths beyond the slot names, no address). £0.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-13T09:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T09:46Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Move both slots' History of Science clones to the repaired main and arm the J5486 guard",
+      "kind": "assembly",
+      "plain": "Brings the MacBook's copies of History of Science onto the cleaned history so the old saves can't be pushed back"
+    },
+    {
+      "id": "J5758",
+      "title": "Block GitHub's merge button/API for every agent CLI on the Mini and MacBook (it stamps Ben's address)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "13 Dec: two orbit-with-ben merges this morning were made with GitHub's merge API/button, which stamps the account's personal email as the merge author (352f63e528 = PR #1957 at 08:15Z, J5728 by codex; 28a281f477 = PR #1944 at 05:19Z). AGENTS.md (Never, Security, 12 Dec) forbids the merge button and merge API on studio repos; the pre-push identity hook cannot see a server-side merge.\nDo on the Mac mini and both MacBook slots, for every agent CLI that can run shell commands (Codex rules file per docs/CODEX_ALLOWLIST.md, Claude Code settings, Gemini agy settings, Cursor):\n1. Deny `gh pr merge` and any `gh api` call whose path ends in `/merge` (PUT repos/*/pulls/*/merge) in each CLI's allow/deny rules, the same way macbook_worker.py already lists \"Bash(gh pr merge:*)\".\n2. Add a `gh` wrapper earlier on PATH for the relay-launched agents that refuses those two forms with a message pointing to jobs/reviews/J5485/safe_merge.py or scripts/safe_pr_merge.py (local merge under the role identity).\n3. Record the exact rules added in docs/CODEX_ALLOWLIST.md and a short receipt per machine; test that a refused call exits non-zero and that `gh api repos/.../pulls/N` (read) still works.\nPR to main; the Chief merges. £0. Do not rewrite the two merge commits (the Orbit history clean-up J2537 covers them).\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-13T09:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T09:46Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Deny gh pr merge and the REST merge endpoint in every agent CLI's rules, add a refusing gh wrapper, record and test",
+      "due": "2026-12-14T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Stops the agents merging through GitHub's own button, which puts Ben's email on the public history"
     }
   ],
   "focus": [
