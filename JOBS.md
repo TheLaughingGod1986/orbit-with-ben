@@ -117,7 +117,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5768 | mini | blocked | claudecode | – | assembly · J5296 corrections: unique archive destinations and resolve production-gate evidence | J5296 |
 | J5771 | mini | blocked | claudecode | – | assembly · J5768 follow-up: repair posted-state tests and tighten archive preflight | J5768 |
 | J5776 | mini | blocked | claudecode | – | 023 script · script · WW2 023 Seabees: consolidated v04 after independent claims check |  |
-| J5781 | mini | open | – | – | for codex · assembly · `gpt-6.1-sol` · Publish J5288 v03 Chief review via Claude Code (9495f0ecc2) |  |
+| J5781 | mini | claimed | codex | 2026-12-13T15:14Z | for codex · assembly · `gpt-6.1-sol` · Publish J5288 v03 Chief review via Claude Code (9495f0ecc2) |  |
 | J5782 | mini | blocked | claudecode | – | assembly · J5771 corrections: fail closed on archive scan errors and complete test parity | J5771 |
 | J5783 | mini | open | – | – | 023 sources · for codex · facts · `gpt-6-astra` · WW2 023 Seabees: independent v04 changed-line clearance |  |
 | J5784 | mini | open (after J5783) | – | – | 023 script · script · WW2 023 Seabees: align picture cues and consolidate cleared draft |  |
