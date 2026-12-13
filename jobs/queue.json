@@ -529543,20 +529543,29 @@
           "at": "2026-12-13T04:07Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T04:11Z",
+          "by": "macbook",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Remove only old temporary fetch packs",
+      "remaining_action": "Check thread, PRs, disk state, and approval history for J5651",
       "kind": "review",
       "recheck_of": "J5651",
       "due": "2026-12-13T04:42:08+00:00",
       "due_kind": "condition-verification",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-13T04:04Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-13T04:11Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J5651 and thread history",
+          "Check disk, pack files, and runner logs",
+          "Decide reopen vs keep blocked",
+          "Record review, update queue, and report"
+        ]
       }
     },
     {
