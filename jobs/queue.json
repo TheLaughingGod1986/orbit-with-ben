@@ -527303,9 +527303,14 @@
           "at": "2026-12-13T00:07Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T00:08Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J5681; verified local codex/j5675-hos011-opening-lock branch and HOS 011 files"
         }
       ],
-      "remaining_action": "Revise the anesthesia opening and pass both script checks",
+      "remaining_action": "Inspecting J5675 Chief evidence, PR1036/PR1037 findings, and v02/v04 scripts",
       "kind": "script",
       "plain": "Fix the anesthesia opening wording and its unsupported timing graphic",
       "rerouted_from": {
@@ -527318,12 +527323,21 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-13T00:07Z",
+        "of": 5,
+        "at": "2026-12-13T00:08Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J5675 evidence, PR1036/PR1037 and v02/v04 scripts",
+          "Verify primary amputation/speed sources for Part 01",
+          "Draft repaired Part 01 and v05 full script with identical Parts 02-05",
+          "Run review:script, gate:episode and byte-equality verification",
+          "Commit deliverables in clean worktree, open PR and report to J5675"
+        ],
+        "note": "Claimed J5681; verified local codex/j5675-hos011-opening-lock branch and HOS 011 files"
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
