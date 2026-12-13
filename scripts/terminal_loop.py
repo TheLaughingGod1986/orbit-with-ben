@@ -128,6 +128,61 @@ def shorts_band():
     return low, high
 
 
+# Checkout-owned review allowlist, never a caller-selected file. Entries are code
+# review inputs: hashes alone prove identity, not who approved an instruction.
+DURATION_AUTHORIZATIONS = Path(__file__).resolve().parents[1] / 'studio/terminal_loop_durations.json'
+
+
+def contract_digest(value):
+    """Stable identity including every field, number type and local input path."""
+    return hashlib.sha256(json.dumps(value, sort_keys=True, separators=(',', ':'),
+                                    allow_nan=False).encode()).hexdigest()
+
+
+def duration_band(cuts, declaration):
+    """A reviewed exact-cut entry may select only the bounded 22–27s lane.
+
+    The fixed checkout registry is the trust boundary. No CLI flag, caller path,
+    approval boolean or self-hashed instruction confers authority. Enrolment and
+    registry changes require independent Chief code review before production use.
+    """
+    low, high = shorts_band()
+    if 'duration_authorization' not in declaration:
+        return (low, high), None
+    key = declaration['duration_authorization']
+    if not isinstance(key, str) or not key.strip():
+        raise ValueError('duration authorization must name a reviewed exact-cut entry')
+    registry = json.loads(DURATION_AUTHORIZATIONS.read_text())
+    if set(registry) != {'version', 'authorizations'} or type(registry['version']) is not int or registry['version'] != 1:
+        raise ValueError('invalid duration authorization registry')
+    if not isinstance(registry['authorizations'], dict):
+        raise ValueError('invalid duration authorizations')
+    entry = registry['authorizations'].get(key)
+    fields = {'band', 'declaration_sha256', 'cuts_sha256', 'review'}
+    if not isinstance(entry, dict) or set(entry) != fields:
+        raise ValueError('unknown or invalid duration authorization')
+    band = entry['band']
+    if not isinstance(band, list) or len(band) != 2 or [number(v) for v in band] != [22, 27]:
+        raise ValueError('authorized duration band must be 22–27 seconds')
+    unsigned = {k: v for k, v in declaration.items() if k != 'duration_authorization'}
+    if entry['declaration_sha256'] != contract_digest(unsigned) or entry['cuts_sha256'] != contract_digest(cuts):
+        raise ValueError('duration authorization does not match exact declaration and cuts')
+    review = entry['review']
+    if not isinstance(review, dict) or set(review) != {'path', 'sha256'}:
+        raise ValueError('duration authorization requires retained review evidence')
+    # Reviews must live inside the checkout; no external or symlink escape.
+    root = Path(__file__).resolve().parents[1]
+    relative = Path(review['path'])
+    if relative.is_absolute() or not relative.parts or relative.parts[:2] != ('jobs', 'reviews'):
+        raise ValueError('duration review must be checkout-relative jobs/reviews evidence')
+    review_path = (root / relative).resolve(strict=True)
+    if not review_path.is_relative_to((root / 'jobs/reviews').resolve()):
+        raise ValueError('duration review escapes checkout review store')
+    if digest(review_path) != review['sha256']:
+        raise ValueError('duration authorization review hash mismatch')
+    return tuple(band), dict(id=key, **entry)
+
+
 def validate(cuts, declaration, video=None):
     """Return a structured result; invalid declarations never confer an exemption.
 
@@ -140,7 +195,7 @@ def validate(cuts, declaration, video=None):
         d = declaration
         if type(d['version']) is not int or d['version'] not in (1, 2, 3) or d['format'] != 'short':
             raise ValueError('only version 1, 2 or 3 prescribed Shorts are supported')
-        if set(d) != {'version','format','cut','duration','last_vo_word','source','words','vo','prescription','source_in','source_out','framing'}:
+        if set(d) - {'duration_authorization'} != {'version','format','cut','duration','last_vo_word','source','words','vo','prescription','source_in','source_out','framing'}:
             raise ValueError('missing or unexpected terminal-loop declaration fields')
         if type(d['cut']) is not int or d['cut'] != len(cuts) - 1 or d['cut'] < 2:
             raise ValueError('exactly one final row must be declared')
@@ -149,7 +204,7 @@ def validate(cuts, declaration, video=None):
             raise ValueError('only final row may have prescribed_terminal_loop role')
         k = d['cut']; first, tail = cuts[0], cuts[k]
         duration = number(d['duration'])
-        low, high = shorts_band()
+        ((low, high), authorization) = duration_band(cuts, d)
         if not low <= duration <= high:
             raise ValueError(f'Short duration must be {low:g}–{high:g} seconds')
         previous = 0
@@ -245,6 +300,8 @@ def validate(cuts, declaration, video=None):
             source_duration=bound, framing=d['framing'], last_vo_word=last_word,
             words_sha256=digest(words_path), prescription_sha256=digest(prescription),
             source_sample_sha256=frame_hashes)
+        if authorization is not None:
+            result['evidence']['duration_authorization'] = authorization
         if d['version'] == 3:
             # Preserve the actual probe fields: an empty mapping means absent,
             # never an inferred 1:1 source. Policy is a separate declaration.

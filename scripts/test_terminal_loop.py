@@ -24,9 +24,14 @@ class TerminalLoop(unittest.TestCase):
         cls.words = cls.root/'words.json'
         cls.words.write_text(json.dumps({'vo_sha256':loop.digest(cls.vo), 'words':[{'end':16.5}]}))
         cls.rule = cls.root/'prescription.md'; cls.rule.write_text('Synthetic prescribed terminal return.')
+        cls.review_tmp = tempfile.TemporaryDirectory(prefix='terminal-loop-test-',
+            dir=Path(__file__).resolve().parents[1]/'jobs/reviews')
+        cls.review = Path(cls.review_tmp.name)/'review.md'
+        cls.review.write_text('Synthetic review fixture; no production authorization.')
 
     @classmethod
     def tearDownClass(cls):
+        cls.review_tmp.cleanup()
         cls.tmp.cleanup()
 
     def setup_recipe(self):
@@ -69,6 +74,112 @@ class TerminalLoop(unittest.TestCase):
         with patch.object(loop,'shorts_band',return_value=(22,27)):
             c,d=self.setup_recipe()
             self.assertIsNone(loop.validate(c,d)['eligible_cut'])
+
+    def authorized_recipe(self, duration=23.667):
+        cuts, d = self.setup_recipe()
+        cuts[1]['timeline_out'] = duration - 1
+        cuts[-1].update(timeline_in=duration - 1, timeline_out=duration)
+        words = self.root/'authorized_words.json'
+        words.write_text(json.dumps({'vo_sha256': loop.digest(self.vo),
+                                     'words': [{'end': duration - 1.5}]}))
+        d.update(duration=duration, last_vo_word=duration - 1.5,
+                 words=dict(path=str(words), sha256=loop.digest(words)))
+        review = self.review
+        review_relative = str(review.relative_to(Path(__file__).resolve().parents[1]))
+        entry = dict(band=[22,27], declaration_sha256=loop.contract_digest(d),
+                     cuts_sha256=loop.contract_digest(cuts),
+                     review=dict(path=review_relative, sha256=loop.digest(review)))
+        d['duration_authorization'] = 'synthetic-exact-cut'
+        registry = dict(version=1, authorizations={'synthetic-exact-cut':entry})
+        return cuts, d, registry
+
+    def validate_authorized(self, cuts, d, registry, video=None):
+        path = self.root/'duration_registry.json'
+        path.write_text(json.dumps(registry))
+        with patch.object(loop, 'DURATION_AUTHORIZATIONS', path):
+            return loop.validate(cuts, d, video)
+
+    def test_exact_cut_duration_authorization_boundaries(self):
+        for duration in (21.999, 22, 23.667, 27, 27.001, 40, 60):
+            with self.subTest(duration=duration):
+                cuts,d,registry = self.authorized_recipe(duration)
+                result = self.validate_authorized(cuts,d,registry)
+                self.assertEqual(result['eligible_cut'] is not None, 22 <= duration <= 27, result)
+                if result['eligible_cut'] is not None:
+                    self.assertEqual(result['evidence']['duration_authorization'],
+                                     dict(id='synthetic-exact-cut', **registry['authorizations']['synthetic-exact-cut']))
+                    self.assertTrue(result['pending'])
+                d.pop('duration_authorization')
+                self.assertIsNone(loop.validate(cuts,d)['eligible_cut'])
+
+    def test_duration_authorization_forgery_and_mismatch_fail_closed(self):
+        cases = {
+            'unknown': lambda c,d,r: d.update(duration_authorization='invented'),
+            'boolean': lambda c,d,r: d.update(duration_authorization=True),
+            'inline approval': lambda c,d,r: d.update(duration_authorization={'approved':True}),
+            'changed duration': lambda c,d,r: d.update(duration=24),
+            'changed body': lambda c,d,r: c[1].update(source='another-source.mp4'),
+            'changed source': lambda c,d,r: d['source'].update(sha256='0'*64),
+            'changed VO': lambda c,d,r: d['vo'].update(sha256='0'*64),
+            'changed words': lambda c,d,r: d['words'].update(sha256='0'*64),
+            'changed prescription': lambda c,d,r: d['prescription'].update(sha256='0'*64),
+            'self attestation': lambda c,d,r: d.update(approved=True),
+            'wide band': lambda c,d,r: r['authorizations']['synthetic-exact-cut'].update(band=[22,60]),
+            'nonfinite band': lambda c,d,r: r['authorizations']['synthetic-exact-cut'].update(band=[22,float('nan')]),
+            'bad review hash': lambda c,d,r: r['authorizations']['synthetic-exact-cut']['review'].update(sha256='0'*64),
+            'external review': lambda c,d,r: r['authorizations']['synthetic-exact-cut']['review'].update(path='/tmp/review.md'),
+            'escaped review': lambda c,d,r: r['authorizations']['synthetic-exact-cut']['review'].update(path='jobs/reviews/../../AGENTS.md'),
+            'bad registry': lambda c,d,r: r.update(version=True),
+            'empty registry': lambda c,d,r: r.update(authorizations={}),
+        }
+        for name, edit in cases.items():
+            with self.subTest(name=name):
+                cuts,d,registry = self.authorized_recipe()
+                edit(cuts,d,registry)
+                result = self.validate_authorized(cuts,d,registry)
+                self.assertIsNone(result['eligible_cut'], result)
+                self.assertEqual(result['status'], 'invalid')
+                self.assertTrue(result['errors'])
+
+    def test_reviewed_duration_does_not_waive_other_contract_checks(self):
+        # Re-pin each deliberately invalid contract as if its duration alone had
+        # been reviewed: original eligibility checks must still reject it.
+        cases = {
+            'hash': lambda c,d: d['source'].update(sha256='0'*64),
+            'VO hash': lambda c,d: d['vo'].update(sha256='0'*64),
+            'words hash': lambda c,d: d['words'].update(sha256='0'*64),
+            'prescription hash': lambda c,d: d['prescription'].update(sha256='0'*64),
+            'timeline gap': lambda c,d: c[1].update(timeline_in=2.5),
+            'long tail': lambda c,d: (c[1].update(timeline_out=22), c[-1].update(timeline_in=22)),
+            'VO overlap': lambda c,d: d.update(last_vo_word=23.5),
+            'framing': lambda c,d: c[-1]['framing'].update(crop=[1,0,89,160]),
+            'seam': lambda c,d: c[0]['framing'].update(offset=1.5),
+            'role': lambda c,d: c[1].update(role='prescribed_terminal_loop'),
+        }
+        for name, edit in cases.items():
+            with self.subTest(name=name):
+                cuts,d,registry = self.authorized_recipe()
+                edit(cuts,d)
+                entry = registry['authorizations']['synthetic-exact-cut']
+                entry['declaration_sha256'] = loop.contract_digest({k:v for k,v in d.items() if k != 'duration_authorization'})
+                entry['cuts_sha256'] = loop.contract_digest(cuts)
+                result = self.validate_authorized(cuts,d,registry)
+                self.assertIsNone(result['eligible_cut'], result)
+
+    def test_authorized_duration_keeps_body_reuse_and_render_checks(self):
+        cuts,d,registry = self.authorized_recipe()
+        cuts[1]['source'] = cuts[0]['source']
+        cuts[1]['framing']['offset'] = 1.
+        registry['authorizations']['synthetic-exact-cut']['cuts_sha256'] = loop.contract_digest(cuts)
+        result = self.validate_authorized(cuts,d,registry)
+        self.assertEqual(result['eligible_cut'], 2, result)
+        rows = qa.source_checks(cuts, {}, result)
+        self.assertTrue(any('reuse:' in f for row in rows for f in row['fail']))
+        # A real source passed as the render has the wrong duration: no exemption.
+        cuts,d,registry = self.authorized_recipe()
+        result = self.validate_authorized(cuts,d,registry,self.src)
+        self.assertIsNone(result['eligible_cut'], result)
+        self.assertIn('rendered dimensions/duration', result['errors'][0])
 
     def test_fractional_pre_roll_join_is_not_rounding_overlap(self):
         c,d=self.setup_recipe()
