@@ -534595,16 +534595,21 @@
           "at": "2026-12-13T09:55Z",
           "by": "codex",
           "what": "step 2 of 4 done: Shared wrapper and launcher integration implemented; native deny rules and Claude/Cursor hooks installed on Mini. Refused merge calls exit 64; read-only PR API returns 1957. MacBook SSH port refuses connection."
+        },
+        {
+          "at": "2026-12-13T09:58Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: PR #1965 published at dab1c160bd; Mini guard installed and reads/refusals verified. 7 guard, 86 MacBook, 130 relay tests pass. MacBook deployment remains incomplete: SSH port 22 refuses connections; no protection claimed for either slot."
         }
       ],
-      "remaining_action": "Recording Mini verification and the MacBook deployment block for Chief review",
+      "remaining_action": "Awaiting Chief review and MacBook installation through its worker lane",
       "due": "2026-12-14T12:00:00Z",
       "kind": "assembly",
       "plain": "Stops the agents merging through GitHub's own button, which puts Ben's email on the public history",
       "progress": {
         "step": 2,
         "of": 4,
-        "at": "2026-12-13T09:55Z",
+        "at": "2026-12-13T09:58Z",
         "by": "codex",
         "plan": [
           "Inspect agent launch paths",
@@ -534612,7 +534617,7 @@
           "Install and verify machines",
           "Publish review branch"
         ],
-        "note": "Shared wrapper and launcher integration implemented; native deny rules and Claude/Cursor hooks installed on Mini. Refuse"
+        "note": "PR #1965 published at dab1c160bd; Mini guard installed and reads/refusals verified. 7 guard, 86 MacBook, 130 relay tests"
       }
     },
     {
