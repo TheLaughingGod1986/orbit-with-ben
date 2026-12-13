@@ -117,6 +117,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5746 | any | blocked | codex | – | 011 picture · for codex · chief · Chief decision on J5730 sibling starts | J5730 |
 | J5747 | mini | open (after J5748) | – | – | 011 picture · for claudecode · image · HOS 011 Morton entry and glass mouthpiece correction | J5746 |
 | J5748 | any | open (after J5743) | – | – | 011 picture · chief · HOS 011 independent acceptance of pre-Create receipt persistence | J5746 |
+| J5749 | mini | open | – | – | for claudecode · assembly · Publish J5746 via Claude Code after privacy review (672ad3868a) |  |
 
 Recently finished:
 
