@@ -527499,9 +527499,14 @@
           "at": "2026-12-13T03:17Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge HOS PR #1044 (head b3dff799da4772a85055b69a9bc7e0e0ec58771b). J5677 verdict FIX for take01 4333b816: required word check still misses 'that' ~9.5s (5 local ASR passes miss it; only Scribe hears it, 60 ms), and the raw take ends mid-sound (last sample ~-28.6 dBFS, hard cut at splice, 'earlier' may be clipped). Milestones 4.50/11.86/24.44/33.00 s, tail PCM and loudness pass. Recommend one corrective full take inside the J5675 envelope (~1,450 of 1,679 credits); Chief decides reopen J5676 vs new VO repair job. No spend, no VO PASS; J5678/J5669/J4643/J4644 stay held; tools only, no listening."
+        },
+        {
+          "at": "2026-12-13T03:51Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-13T06:00:00Z"
         }
       ],
-      "remaining_action": "Chief merges the review and sends the opening back for one corrective take",
+      "remaining_action": "Await the corrective opening take, then independently check words and the ending",
       "kind": "review",
       "plain": "Check the new anesthesia voice and opening timings",
       "rerouted_from": {
@@ -527527,7 +527532,12 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling codex 13 Dec: uphold independent FIX for take01 4333b81686437cea14bb2c62248020c6bc1f0084dca7a73ba81c3e88b74bb2f8; unresolved word check and non-decayed endpoint. HOS PR1044 merged 0ed8306f4718911fa8a4779177f27ab34b0f8822 with all five required checks green and privacy/role checks clean. J5702 now owns the sole corrective opening take under unchanged J5675 budget, then published exact-hash evidence returns here for independent non-producer acceptance. No new combined Scribe or third take. Reopen J5677 only when J5702 evidence is available; producer cannot accept. J5678 remains after J5677; J5669/J4643/J4644 and Ben final watch preserved. No VO or picture PASS, assembly release, listening claim or spend in this review.",
+        "check_at": "2026-12-13T06:00:00Z"
+      }
     },
     {
       "id": "J5678",
