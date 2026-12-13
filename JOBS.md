@@ -121,7 +121,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5769 | mini | open | – | – | review · Verify condition for J5296 |  |
 | J5770 | mini | open | – | – | review · Verify condition for J5729 |  |
 | J5771 | mini | claimed | claudecode | 2026-12-13T13:27Z | assembly · J5768 follow-up: repair posted-state tests and tighten archive preflight | J5768 |
-| J5773 | mini | open | – | – | review · Verify condition for J2537 |  |
+| J5773 | mini | claimed | gemini | 2026-12-13T13:33Z | review · Verify condition for J2537 |  |
 | J5774 | mini | open | – | – | review · Verify condition for J5764 |  |
 
 Recently finished:
