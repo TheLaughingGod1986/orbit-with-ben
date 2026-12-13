@@ -527339,9 +527339,14 @@
           "at": "2026-12-13T00:13Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Directly verified Liston 1846 Lectures p. 391-392 and Practical Surgery 1840 p. 6 primary amputation/incision speed quotes on Archive.org; confirmed Miles 1918 two-or-three-minutes passage is stone extraction; v05 candidate scored PASS 90.8/100 and gate:episode PASS in scratch"
+        },
+        {
+          "at": "2026-12-13T00:16Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Built surgery_script_master_v05_DRAFT.md (167 ws / 170 spoken words, 1,024 TTS chars, byte-identical Parts 02-05) and opening_v05_spoken_DRAFT.txt; passed review:script 90.8/100, gate:episode PASS, and check_all.sh 011 ALL CHECKS PASS"
         }
       ],
-      "remaining_action": "Drafting and verifying v05 full script, isolated spoken Part 01, and source/claim delta in clean worktree",
+      "remaining_action": "Writing companion notes, source/claim delta, and verbatim validation log, then re-running full worktree check_all.sh 011",
       "kind": "script",
       "plain": "Fix the anesthesia opening wording and its unsupported timing graphic",
       "rerouted_from": {
@@ -527353,9 +527358,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-13T00:13Z",
+        "at": "2026-12-13T00:16Z",
         "by": "gemini",
         "plan": [
           "Inspect J5675 evidence, PR1036/PR1037 and v02/v04 scripts",
@@ -527364,7 +527369,7 @@
           "Run review:script, gate:episode and byte-equality verification",
           "Commit deliverables in clean worktree, open PR and report to J5675"
         ],
-        "note": "Directly verified Liston 1846 Lectures p. 391-392 and Practical Surgery 1840 p. 6 primary amputation/incision speed quot"
+        "note": "Built surgery_script_master_v05_DRAFT.md (167 ws / 170 spoken words, 1,024 TTS chars, byte-identical Parts 02-05) and op"
       },
       "taskKeys": [
         "HOS:011"
