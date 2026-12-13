@@ -539221,9 +539221,14 @@
           "at": "2026-12-13T18:02Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J5808; ran retention_autopsy.py inspect for jaAIgi5WuSM (7d)"
+        },
+        {
+          "at": "2026-12-13T18:03Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Ran inspect (60 impr, 0.0% CTR, 8v, 1.6% AVD, curve suppressed) and watched all 3 freshly cut 40s H.264+AAC proxy clips via read_file with moving video + audio"
         }
       ],
-      "remaining_action": "Inspecting RSI metrics, Studio/snapshot data, and locating master MP4",
+      "remaining_action": "Auditing live YouTube Data/YTA API, Studio CDP 9223 state, T044, Shorts spillover, and trim gate",
       "due": "2026-12-14T06:00:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -539234,9 +539239,9 @@
       "autopsy": "jaAIgi5WuSM@7d",
       "plain": "Analyse why viewers stayed or left on \"Why Does Pluto Have a Heart? (And Why It Has Zero Crater\" (7d) and write up to 3 fixes",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-13T18:02Z",
+        "at": "2026-12-13T18:03Z",
         "by": "gemini",
         "plan": [
           "Inspect RSI & funnel",
@@ -539245,7 +539250,7 @@
           "Write autopsy report & learnings",
           "Commit, push & post desk report"
         ],
-        "note": "Claimed J5808; ran retention_autopsy.py inspect for jaAIgi5WuSM (7d)"
+        "note": "Ran inspect (60 impr, 0.0% CTR, 8v, 1.6% AVD, curve suppressed) and watched all 3 freshly cut 40s H.264+AAC proxy clips "
       },
       "taskKeys": [
         "OWB:034"
