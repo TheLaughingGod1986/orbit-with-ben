@@ -534618,10 +534618,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-13T09:50Z",
+      "eta": "2026-12-13T11:50Z",
       "created_by": "claude",
       "created_at": "2026-12-13T09:49Z",
       "result": "",
@@ -534630,13 +534630,26 @@
           "at": "2026-12-13T09:49Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-13T09:50Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Move vP1BbqZ_dnM publishAt to 2026-12-23T18:00Z, move its Buffer posts, read back and record",
       "due": "2026-12-13T17:30:00Z",
       "kind": "studio",
       "plain": "Moves the Betelgeuse film from tonight to Wednesday 23 December, because two big channels just posted Betelgeuse films",
-      "urgent": 4
+      "urgent": 4,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-13T09:50Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
