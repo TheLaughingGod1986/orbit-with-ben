@@ -494633,9 +494633,9 @@
       "after": "J5301",
       "eta_min": 120,
       "status": "claimed",
-      "by": "macbook-2",
-      "since": "2026-12-13T05:54Z",
-      "eta": "2026-12-13T07:54Z",
+      "by": "gemini",
+      "since": "2026-12-13T06:02Z",
+      "eta": "2026-12-13T08:02Z",
       "created_by": "codex",
       "created_at": "2026-12-10T08:42Z",
       "result": "",
@@ -494719,9 +494719,29 @@
           "at": "2026-12-13T05:54Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T05:56Z",
+          "by": "macbook-2",
+          "what": "step 1 of 3 done"
+        },
+        {
+          "at": "2026-12-13T05:59Z",
+          "by": "macbook-2",
+          "what": "released"
+        },
+        {
+          "at": "2026-12-13T06:02Z",
+          "by": "gemini",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T06:03Z",
+          "by": "gemini",
+          "what": "step 1 of 3 done: Reviewed J4944/J5301/J5302 CHIEF_REVIEW and PR #1946 checkpoint 949a35dad8; starting builder integration and enrollment candidate prep"
         }
       ],
-      "remaining_action": "Prepare exact cuts, framing, hashes and bounded seam/label samples; obtain independent enrollment review and merge before rendering Pluto Short 5",
+      "remaining_action": "Integrating portable v03 builder, composited graphic samples, and complete exact-cut enrollment package for Chief review",
       "kind": "assembly",
       "plain": "Repairing the ending and number graphic in the Pluto Short",
       "taskKeys": [
@@ -494730,13 +494750,14 @@
       "progress": {
         "step": 1,
         "of": 3,
-        "at": "2026-12-13T04:57Z",
-        "by": "macbook-2",
+        "at": "2026-12-13T06:03Z",
+        "by": "gemini",
         "plan": [
           "Preflight timing and loop",
           "Obtain exact-cut review",
           "Render and verify replacement"
-        ]
+        ],
+        "note": "Reviewed J4944/J5301/J5302 CHIEF_REVIEW and PR #1946 checkpoint 949a35dad8; starting builder integration and enrollment "
       }
     },
     {
@@ -531179,13 +531200,13 @@
       "stage": "picture",
       "after": "J5713",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-13T05:47Z",
-      "eta": "2026-12-13T07:47Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T05:41Z",
-      "result": "",
+      "result": "parked for Chief: 6 of 7 anchor starts made at 0 credits (P3:03a P3:05a P4:04a P4:05b P4:09b P5:04b), record on HOS draft PR1054, NAS J5717_anchor_starts_v01, ready for Codex independent review. P2:08a INVALID: poller saved the stale J5711 P5:15a tile (byte-identical c668db69); its Create ran at 0 credits but the output was not captured. Zero retries, so Chief call: one fresh zero-credit Create, or no-Create recovery of the existing Flow tile. Driver fix: snapshot tiles before the first Create.",
       "history": [
         {
           "at": "2026-12-13T05:41Z",
@@ -531206,16 +531227,26 @@
           "at": "2026-12-13T05:51Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: Batch running in tmux J5717-stills: 3/7 done (P2:08a, P3:03a, P3:05a), balance 10050 before/after each"
+        },
+        {
+          "at": "2026-12-13T05:55Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: 7 Creates at 0 credits; 6 valid stills on NAS + HOS draft PR1054; P2:08a saved a stale J5711 P5:15a tile (byte-identical), so it is invalid and was not retried"
+        },
+        {
+          "at": "2026-12-13T05:55Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: 6 of 7 anchor starts made at 0 credits (P3:03a P3:05a P4:04a P4:05b P4:09b P5:04b), record on HOS draft PR1054, NAS J5717_anchor_starts_v01, ready for Codex independent review. P2:08a INVALID: poller saved the stale J5711 P5:15a tile (byte-identical c668db69); its Create ran at 0 credits but the output was not captured. Zero retries, so Chief call: one fresh zero-credit Create, or no-Create recovery of the existing Flow tile. Driver fix: snapshot tiles before the first Create."
         }
       ],
-      "remaining_action": "Make the seven anchor stills, one take each, at zero credits",
+      "remaining_action": "Chief decides on P2:08a; Codex reviews the six valid stills",
       "for": "claudecode",
       "kind": "image",
       "plain": "Build the first seven character pictures for the surgery film",
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-13T05:51Z",
+        "at": "2026-12-13T05:55Z",
         "by": "claudecode",
         "plan": [
           "Read review, refs and supplement",
@@ -531223,7 +531254,7 @@
           "Copy to NAS and publish record",
           "Report for Codex review"
         ],
-        "note": "Batch running in tmux J5717-stills: 3/7 done (P2:08a, P3:03a, P3:05a), balance 10050 before/after each"
+        "note": "7 Creates at 0 credits; 6 valid stills on NAS + HOS draft PR1054; P2:08a saved a stale J5711 P5:15a tile (byte-identical"
       },
       "taskKeys": [
         "HOS:011"
@@ -531240,10 +531271,10 @@
       "stage": "picture",
       "after": "J5713",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-13T06:00Z",
+      "eta": "2026-12-13T08:00Z",
       "created_by": "codex",
       "created_at": "2026-12-13T05:41Z",
       "result": "",
@@ -531252,12 +531283,43 @@
           "at": "2026-12-13T05:41Z",
           "by": "codex",
           "what": "added for claudecode"
+        },
+        {
+          "at": "2026-12-13T06:00Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T06:00Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-13T06:03Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Briefs written from J5713 fixes + hash-verified DSC04197/L0058154/M0003436; dry run OK (pending 0); batch started, log ~/_desk/logs/J5718-stills.log"
         }
       ],
-      "remaining_action": "HOS 011: Correct eight rejected start stills",
+      "remaining_action": "Eight zero-credit stills running in tmux J5718-stills",
       "for": "claudecode",
       "kind": "image",
-      "plain": "Fix eight scene pictures in the surgery film"
+      "plain": "Fix eight scene pictures in the surgery film",
+      "progress": {
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-13T06:03Z",
+        "by": "claudecode",
+        "plan": [
+          "Read fixes and cached refs",
+          "Make eight stills (zero credit)",
+          "Copy to NAS and publish record",
+          "Report for Codex review"
+        ],
+        "note": "Briefs written from J5713 fixes + hash-verified DSC04197/L0058154/M0003436; dry run OK (pending 0); batch started, log ~"
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5719",
@@ -531282,12 +531344,39 @@
           "at": "2026-12-13T05:42Z",
           "by": "codex",
           "what": "added for claudecode"
+        },
+        {
+          "at": "2026-12-13T06:00Z",
+          "by": "macbook",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T06:05Z",
+          "by": "macbook",
+          "what": "step 1 of 3 done: Verified 4/4 accepted NAS start PNG hashes (P2:10a, P4:02b, P4:03b, P4:04b; 1376x768) match J5713 and J5707 Lite routes; Flow CDP 9222 and _desk/state/flow/shared are Mini-only"
+        },
+        {
+          "at": "2026-12-13T06:05Z",
+          "by": "macbook",
+          "what": "released: Mini-only Flow read required: MacBook lacks _desk/state/flow/shared lock/ledger and Flow CDP 9222 browser. Verified 4/4 accepted NAS start hashes (P2:10a, P4:02b, P4:03b, P4:04b; 1376x768) match J5713; releasing open for claudecode on Mini."
         }
       ],
-      "remaining_action": "HOS 011: Prepare four accepted starts with fresh guarded video evidence",
+      "remaining_action": "Mini-only Flow (CDP 9222) and _desk/state/flow/shared read: refresh Ultra/balance/pending/reservations and Veo prices (x1/8s/720p) without Create, then finish manifest",
       "for": "claudecode",
       "kind": "review",
-      "plain": "Check the video settings and credit balance for four accepted scenes"
+      "plain": "Check the video settings and credit balance for four accepted scenes",
+      "progress": {
+        "step": 1,
+        "of": 3,
+        "at": "2026-12-13T06:05Z",
+        "by": "macbook",
+        "plan": [
+          "Verify NAS start hashes and v02 routes",
+          "Refresh live Mini Flow shared-lock and prices",
+          "Write execution manifest and fresh evidence PR"
+        ],
+        "note": "Verified 4/4 accepted NAS start PNG hashes (P2:10a, P4:02b, P4:03b, P4:04b; 1376x768) match J5713 and J5707 Lite routes;"
+      }
     },
     {
       "id": "J5720",

@@ -79,7 +79,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5235 | mini | blocked | gemini | – | 005 upload · studio · FOH 005: 7-day post-swap read for St Nazaire (aW1cF9DPcY8) on Challenger E v02 '4 TONS' (9-15 Dec Pacific) | J5232,J5082,ww2#383 |
 | J5288 | mini | blocked | claudecode | – | 023 script · script · WW2 023 Seabees: script v02 fixing J5283 claims check, archive #49, SOURCES URLs, Rule 2/4 and J5284 stranger read |  |
 | J5296 | mini | open (after J5650) | gemini | – | HOS:008 picture · assembly · J4983 follow-up: register 18 HOS main scripts in REGISTRY.json and stage Round-2 stale-worktree cleanup manifest | J4983 |
-| J5302 | mini | claimed | macbook-2 | 2026-12-13T07:54Z | 034 edit · assembly · J4944 FIX: repair replacement Pluto Short loop and teaching timing |  |
+| J5302 | mini | claimed | gemini | 2026-12-13T08:02Z | 034 edit · assembly · J4944 FIX: repair replacement Pluto Short loop and teaching timing |  |
 | J5380 | mini | blocked | claudecode | – | review · Field Order History: did Mosquito and Stuka kickstart growth? If not, strategy review for Ben |  |
 | J5435 | mini | blocked | macbook-2 | – | 011 upload · listing · HOS 011 Anesthesia: human-story test title and description line 1 |  |
 | J5436 | cloud | blocked | – | – | review · Breakout tests: read the results and report to Ben |  |
@@ -103,8 +103,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5668 | mini | blocked | claudecode | – | 011 picture · for claudecode · assembly · HOS 011: Correct the 38 scoped scene windows with cleared media | J5661 |
 | J5669 | mini | open (after J5678) | – | – | 011 picture · for codex · qa · HOS 011: Independently accept corrected windows and combined cues | J4643 |
 | J5678 | mini | blocked | claudecode | – | 011 picture · for claudecode · assembly · HOS 011: Retime anesthesia opening and downstream cues after accepted VO | J5663 |
-| J5717 | mini | claimed | claudecode | 2026-12-13T07:47Z | 011 picture · for claudecode · image · HOS 011: Make seven reference-bound character anchor starts | J5713 |
-| J5718 | mini | open (after J5713) | – | – | 011 picture · for claudecode · image · HOS 011: Correct eight rejected start stills | J5713 |
+| J5717 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011: Make seven reference-bound character anchor starts | J5713 |
+| J5718 | mini | claimed | claudecode | 2026-12-13T08:00Z | 011 picture · for claudecode · image · HOS 011: Correct eight rejected start stills | J5713 |
 | J5719 | mini | open (after J5713) | – | – | 011 picture · for claudecode · review · HOS 011: Prepare four accepted starts with fresh guarded video evidence | J5713 |
 | J5720 | mini | open (after J5717) | – | – | 011 picture · for codex · chief · HOS 011: Review seven character anchors before sibling starts | J5713 |
 | J5721 | mini | open (after J5718) | – | – | 011 picture · for codex · chief · HOS 011: Review eight corrected object and environment starts | J5713 |
