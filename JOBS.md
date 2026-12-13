@@ -120,6 +120,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5765 | mini | open | – | – | for claudecode · assembly · Publish J5288 Chief FIX ruling after independent privacy review |  |
 | J5766 | mini | open | – | – | studio · Betelgeuse Shorts rXKIOUoZSGg and emKN9xjDswI: reschedule after the long's new 23 Dec date (they would air before it), with their Buffer posts |  |
 | J5767 | mini | open | – | – | for claudecode · assembly · Mac mini disk at 0.6 GB free: get back to 20 GB free safely (offload, caches, scratch to the SSD/NAS) |  |
+| J5768 | mini | open | – | – | assembly · J5296 corrections: unique archive destinations and resolve production-gate evidence | J5296 |
 
 Recently finished:
 
