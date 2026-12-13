@@ -463800,13 +463800,13 @@
       "stage": "edit",
       "after": "J4936",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-10T08:34Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-06T05:02Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/owb-j4944 codex/j4944-independent-review",
+      "result": "",
       "history": [
         {
           "at": "2026-12-06T05:02Z",
@@ -463917,6 +463917,11 @@
           "at": "2026-12-13T03:12Z",
           "by": "relay",
           "what": "condition verification queued: J5698"
+        },
+        {
+          "at": "2026-12-13T03:26Z",
+          "by": "codex",
+          "what": "reopened: Chief ruling J5698: publication condition MET. Fresh GitHub read confirms PR #1844 merged to main 2026-12-10T09:47:12Z head 538c575aa1; review files unchanged on origin/main and J5304 done. Reopen solely for administrative closure of completed FIX review; no Short PASS. Existing J5301 then J5302 repair chain stands."
         }
       ],
       "remaining_action": "Publishing the completed review through the required privacy review handoff",
@@ -463925,30 +463930,9 @@
       "plain": "Checking the replacement Pluto Short before it can be approved",
       "for_agent": "codex",
       "due": "2026-12-10T18:00:00Z",
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2026-12-10T08:41Z",
-        "by": "codex",
-        "plan": [
-          "Inspect source and handovers",
-          "Verify master and review evidence",
-          "Record decision and handoff"
-        ],
-        "note": "Independent FIX committed as f8f4ad0c68. Push refused by automatic approval review; completed local report and follow-up"
-      },
       "taskKeys": [
         "OWB:034"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "MET (re-verified J5558, 12 Dec 03:14Z): OWB PR #1844 MERGED 2026-12-10 09:47Z, head 538c575aa1 = branch codex/j4944-independent-review; J5304 done; review verdict FIX; follow-ups J5301 and J5302 still open. Chief to close: python3 scripts/jobs.py done J4944 --agent <chief> --result \"independent review FIX recorded, PR #1844 merged; repair in J5302/J5301\" --git",
-        "check_at": "2026-12-13T04:12:57+00:00",
-        "last_recheck": "J5558",
-        "checked_at": "2026-12-12T03:11:37+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5698"
-      }
+      ]
     },
     {
       "id": "J4945",
