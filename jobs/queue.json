@@ -539234,9 +539234,14 @@
           "at": "2026-12-13T18:15Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T18:15Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Await J5771 test repair and archive safeguards, then independent review and merge",
+      "remaining_action": "Check whether J5771 repair PRs are reviewed and merged",
       "kind": "review",
       "recheck_of": "J5768",
       "due": "2026-12-13T19:00:12+00:00",
@@ -539254,8 +539259,11 @@
         "of": 3,
         "at": "2026-12-13T18:15Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J5768 hold + J5771/J5782 state",
+          "Check PR 1063/1065 on GitHub",
+          "Record recheck and finish"
+        ]
       }
     },
     {
