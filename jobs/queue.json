@@ -243082,13 +243082,13 @@
       "stage": "",
       "after": "J2483",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-13T09:34Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-12T13:55Z",
-      "result": "parked for Chief: review + merge HOS PR #1064 (46c8cca4, fixes TS1109 that fails every 07_Content-Ops build). Hosted Preview dpl_A1CcyzHLCAqCvd2S9uj4iSkr4Dn4 READY on isolated Neon; all smoke checks pass; evidence https://github.com/TheLaughingGod1986/history-of-science/pull/1064#issuecomment-7670804095 . Production HELD, untouched; prod has no DATABASE_URL/DIRECT_URL (home 500 root cause).",
+      "result": "",
       "history": [
         {
           "at": "2026-11-12T13:55Z",
@@ -243204,26 +243204,17 @@
           "at": "2026-12-13T10:47Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: review + merge HOS PR #1064 (46c8cca4, fixes TS1109 that fails every 07_Content-Ops build). Hosted Preview dpl_A1CcyzHLCAqCvd2S9uj4iSkr4Dn4 READY on isolated Neon; all smoke checks pass; evidence https://github.com/TheLaughingGod1986/history-of-science/pull/1064#issuecomment-7670804095 . Production HELD, untouched; prod has no DATABASE_URL/DIRECT_URL (home 500 root cause)."
+        },
+        {
+          "at": "2026-12-13T11:42Z",
+          "by": "codex",
+          "what": "reopened: Chief ruling recorded on HOS desk 7671553267: FIX, validation incomplete. PR1064 at 46c8cca4152af253067d511d4476bd08b899d38d correctly fixes TS1109, but 4 database Vitest tests failed without DATABASE_URL and required check_all.sh was omitted; GitHub Tests covers Python only. Return existing assembly job immediately: clean worktree at reviewed head, verify disposable non-live DB URLs and dry-run isolation, run full Vitest with safe DB plus typecheck, lint and check_all.sh, attach sanitised command/exit/count evidence, then return for Chief merge review. Preserve existing Preview success evidence and five-step plan in history; rerun hosted Preview only if app tree changes. No real external wait remains. PR merge and production deployment/configuration/migration remain HELD; zero spend or publishing. Review https://github.com/TheLaughingGod1986/history-of-science/issues/694#issuecomment-7671553267"
         }
       ],
       "remaining_action": "Chief review of HOS PR #1064 and Preview evidence",
       "kind": "assembly",
       "plain": "Tests the updated History of Science website safely and investigates its broken home page.",
-      "mini_only": true,
-      "progress": {
-        "step": 4,
-        "of": 5,
-        "at": "2026-12-13T10:46Z",
-        "by": "claudecode",
-        "plan": [
-          "Revalidate Preview-only env + isolation",
-          "Hosted Preview build (found + fixed TS1109)",
-          "Rebuild Preview with fix",
-          "Smoke checks login/denial/auth + home 500",
-          "Evidence + hand to Chief"
-        ],
-        "note": "Preview dpl_A1CcyzHL READY (fix applied): login 200, unauth oauth start 307->/login, unauth+bad-cookie POST 401, auth ho"
-      }
+      "mini_only": true
     },
     {
       "id": "J2705",
