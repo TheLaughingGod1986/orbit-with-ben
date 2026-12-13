@@ -526994,6 +526994,11 @@
           "at": "2026-12-13T05:44Z",
           "by": "relay",
           "what": "condition verification queued: J5723"
+        },
+        {
+          "at": "2026-12-13T05:45Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-13T12:00:00Z"
         }
       ],
       "remaining_action": "J5713: four starts accepted; await J5717/J5718/J5719 and independent J5720/J5721/J5722. All38 scene corrections still incomplete.",
@@ -527019,10 +527024,12 @@
         "HOS:011"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "J5707 ruling published as OWB PR1945: twelve zero-credit start stills only via J5711 after J5707 completion; twenty reference-binding repairs J5712; independent follow-up decides exact starts/video. No video credit authorised. J5668 remains incomplete pending all 38 row deliverables/proposals, including six opening rows under J5663/J5678; J5669 and J4643/J4644 retained.",
-        "check_at": "2026-12-13T06:44:47+00:00",
-        "recheck_task": "J5723"
+        "type": "input",
+        "condition": "NOT MET at 05:47Z (J5723): J5707 ruling (PR1945), J5711 (12 zero-credit stills, HOS PR1052) and J5712 (v03 bindings, HOS PR1053) are done, and J5713 review (PR1948) accepted 4 starts, 8 FIX, bindings accepted. But follow-ups J5717 (7 character anchors), J5718 (8 corrected stills), J5719 (video evidence for 4 starts) and independent J5720/J5721/J5722 are all still open; no video is authorised or made; no corrected scene window exists for any of the 38 rows; 6 opening rows still under J5663/J5678. Reopen J5668 only after all 38 row deliverables/proposals exist and are independently accepted.",
+        "check_at": "2026-12-13T12:00:00Z",
+        "last_recheck": "J5723",
+        "checked_at": "2026-12-13T05:45:56+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
