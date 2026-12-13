@@ -525705,21 +525705,37 @@
           "at": "2026-12-13T08:03Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T08:04Z",
+          "by": "claudecode",
+          "what": "step 0 of 8 done"
         }
       ],
-      "remaining_action": "Run the bounded rewrite window: backup, rebuild, leased push, fresh-clone scan, writer refresh, guard on",
+      "remaining_action": "Pausing HOS writers, then NAS backup",
       "due": "2026-12-13T10:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Removes Ben's email address from three recent History of Science saves, with nothing else changed, then checks every copy",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-13T08:03Z",
+        "of": 8,
+        "at": "2026-12-13T08:04Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Pause writers + start line",
+          "NAS bundle backup",
+          "Inventory refs",
+          "Rebuild + checks",
+          "Leased push",
+          "Fresh-clone verify",
+          "Move writers + guard",
+          "Records PR + report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5651",
