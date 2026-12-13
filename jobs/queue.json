@@ -541608,9 +541608,14 @@
           "at": "2026-12-13T23:03Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T23:03Z",
+          "by": "codex",
+          "what": "step 4 of 5 done: Chief review: full receipt diff read; installed CLI is 0.177.4; merge guard still forbids server merges. Existing smoke evidence covers both relay models."
         }
       ],
-      "remaining_action": "Chief: merge PR #1985, reopen J5801, close J5831 so MacBook job J5832 starts",
+      "remaining_action": "Accept the Mini upgrade receipt and release the model tests and MacBook follow-up",
       "due": "2026-12-14T12:00:00Z",
       "for": "codex",
       "kind": "assembly",
@@ -541618,8 +541623,8 @@
       "progress": {
         "step": 4,
         "of": 5,
-        "at": "2026-12-13T22:57Z",
-        "by": "claudecode",
+        "at": "2026-12-13T23:03Z",
+        "by": "codex",
         "plan": [
           "Check Codex idle + pause relay",
           "Install 0.177.4",
@@ -541627,7 +541632,7 @@
           "Record model list + release J5801",
           "Receipt + MacBook job"
         ],
-        "note": "Mini on 0.177.4, gpt-6.3-astra listed; receipt PR #1985; MacBook step queued as J5832 (after J5831)"
+        "note": "Chief review: full receipt diff read; installed CLI is 0.177.4; merge guard still forbids server merges. Existing smoke "
       },
       "rerouted_from": {
         "needs": "mini",
