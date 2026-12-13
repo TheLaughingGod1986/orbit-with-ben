@@ -1,5 +1,5 @@
 {
-  "next_id": 5765,
+  "next_id": 5766,
   "jobs": [
     {
       "id": "J0001",
@@ -535064,6 +535064,36 @@
       "kind": "assembly",
       "publish_key": "owb@730e5a67a4",
       "mini_only": true
+    },
+    {
+      "id": "J5765",
+      "title": "Publish J5288 Chief FIX ruling after independent privacy review",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "J5763 condition verification found J5288 still held solely for publication of its Chief FIX ruling. No matching publication job exists as of 13 December 2026 10:18 UTC.\n\nPublish via Claude Code: /Volumes/MiniWork/scratch/j5288-chief-review codex/j5288-chief-review\n\nRead the whole diff and independently review privacy before any push. The two local commits are 0d31e9d598 and b84a6e136e. Preserve the original branch. In a fresh clean worktree from current origin/main, copy only jobs/reviews/J5288/REVIEW.md and commit using the studio role identity; do not push the old ancestry or personal commit identities. Refuse any private data. Open an OWB PR and record the exact head, privacy-review outcome and URL on this job. This is publication only: the file is a historical FIX ruling, not a fresh PASS or lock. No independent merge authority is granted; send the PR to the elected Chief for its protected review.\n\nJ5288 stays held until its ruling is on origin/main or an open OWB PR with recorded independent privacy review. J5322 and J5323 are done; the next production action after the hold is met is one consolidated Seabees v03 incorporating their findings. No script lock, VO, spending or live action. Close only this publication task according to the standing publication rules, never its parent.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-13T10:16Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T10:16Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Review privacy and publish the historical Seabees ruling with the studio identity",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Publishing the Seabees script review so its rewrite can continue"
     }
   ],
   "focus": [
