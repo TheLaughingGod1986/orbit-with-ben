@@ -537053,9 +537053,9 @@
       "stage": "sources",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-13T12:37Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T12:33Z",
@@ -537090,6 +537090,11 @@
           "at": "2026-12-13T12:37Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: brief says 'writer claudecode excluded' and claudecode wrote the v04 under check (J5776 done by claudecode; WW2 PR #492 head 0cf77404 commits co-authored noreply@anthropic.com). Separation of duties: claudecode must not run or operate this clearance. Gemini direct run failed (exit 3, 12:36Z). Please reroute to codex or cursor (gemini-agy), or Claude cloud after 14:41Z. No work done; no files changed."
+        },
+        {
+          "at": "2026-12-13T12:57Z",
+          "by": "codex",
+          "what": "rerouted to codex on gpt-6-astra: Chief ruling 13 Dec: writer claudecode correctly declined; no independent clearance exists. Assign Codex as independent operator of Gemini via agy, not as replacement author of Gemini findings. PR 492 remains OPEN at 0cf77404c8ef83fd7861919c3592f38836913035. Resume original five-step plan at 0, checking installed agy model and capturing the actual exit diagnostic before the bounded source check. Preserve original source/quote/hash/picture requirements; inspect Gemini output for completeness without rewriting findings or narration. Do not route to writer claudecode. If agy remains unavailable, use typed input wait with actual failure evidence and next check 2026-12-13T13:36:12Z (or one hour after a later fresh failure), never another generic parked-for-Chief loop. J5784 stays after J5783; J5776 and J5288 stay held. No merge, lock, VO, spend or film-stage PASS. This resolves routing only; changed-line clearance remains unfinished."
         }
       ],
       "remaining_action": "Inspect PR #492 head 0cf77404 and J5775 baseline files",
@@ -537118,7 +537123,9 @@
         "status": "claimed",
         "by": "gemini"
       },
-      "open_claim": true
+      "open_claim": true,
+      "for": "codex",
+      "model": "gpt-6-astra"
     },
     {
       "id": "J5784",
