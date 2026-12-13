@@ -118,7 +118,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5750 | mini | open | – | – | review · Verify condition for J5744 |  |
 | J5751 | mini | open | – | – | review · Verify condition for J2704 |  |
 | J5752 | mini | open (after J5737) | – | – | 011 picture · for claudecode · image · HOS 011: Four guide-assisted replacement stills | J5737 |
-| J5753 | mini | open | – | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
+| J5753 | mini | claimed | gemini | 2026-12-13T11:05Z | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 
 Recently finished:
 
