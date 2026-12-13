@@ -243067,13 +243067,13 @@
       "stage": "",
       "after": "J2483",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-11-12T14:24Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-12T13:55Z",
-      "result": "Waiting for: J2708 (isolated hosted PostgreSQL for HOS Preview validation) before hosted Preview smoke checks; local Next 16.4.6 checks pass on HOS PR #569.",
+      "result": "",
       "history": [
         {
           "at": "2026-11-12T13:55Z",
@@ -243149,27 +243149,17 @@
           "at": "2026-12-13T09:10Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-13T15:00:00Z"
+        },
+        {
+          "at": "2026-12-13T09:30Z",
+          "by": "codex",
+          "what": "reopened: Chief review J5751: condition MET. Accepted J2708 isolated Neon free_v3 evidence in merged HOS PR #1040 (5debd4970c4345629a8c9c91dc4f849374340785; all required checks green) plus claudecode 13 Dec 09:10Z read-only recheck: 21 Preview-only env vars, zero Prod/Dev, softBlock null, Production deployment unchanged. Resume existing J2704 on Mini for full hosted Preview build and login, unauthenticated denial, authenticated no-write home/operator smoke checks; revalidate isolated URLs and safe Preview settings before migration. Existing ruling #6813294950 remains binding: zero spend, no live database, no production configuration/deploy or publishing. Submit exact commit, Preview URL and results for Chief review. No external wait remains; ready for its assembly worker. Production remains HELD."
         }
       ],
       "remaining_action": "Run hosted Preview build and auth/home smoke checks once J2708 provisions isolated Neon free_v3 Preview DB after 2026-12-12T18:13:01Z unpause",
       "kind": "assembly",
       "plain": "Tests the updated History of Science website safely and investigates its broken home page.",
-      "mini_only": true,
-      "progress": {
-        "step": 2,
-        "of": 3,
-        "at": "2026-11-12T14:30Z",
-        "by": "codex",
-        "note": "Evidence PR HOS #569, head 7420a24b. Local build/migration and all checks pass; J2708 owns missing hosted Preview databa"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "MET (claudecode J5751, 2026-12-13T09:15Z, read-only Vercel API with the Mini CLI token): J2708 is done (gemini, 01:01Z) and its evidence PR HOS #1040 (25115edf, checks green) merged 03:51Z. Project history-of-science-content-ops now has 21 env vars, all Preview-only (DATABASE_URL, DIRECT_URL, CONTENT_OPS_OPERATOR_PASSWORD, ORBIT_TOKEN_ENCRYPTION_KEY, PUBLISHING_DRY_RUN, Neon/PG vars), 0 Production, 0 Development. Team softBlock null. Production deploy still dpl_67ao5AXaWfQMehd3cyjGRNGWjdJF READY (no new Production deploy). Chief to reopen J2704 for the hosted Preview build + login/denial/authenticated no-write smoke checks. Production remains HELD. No spend, no deploys.",
-        "check_at": "2026-12-13T15:00:00Z",
-        "last_recheck": "J5751",
-        "checked_at": "2026-12-13T09:10:15+00:00",
-        "checked_by": "claudecode"
-      }
+      "mini_only": true
     },
     {
       "id": "J2705",
