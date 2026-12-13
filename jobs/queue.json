@@ -527120,13 +527120,13 @@
       "stage": "script",
       "after": "J5674",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-13T02:27Z",
-      "eta": "2026-12-13T04:27Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T23:02Z",
-      "result": "",
+      "result": "HOS PR1042 merged as bc3d69ee; replacement opening v06 locked, review 90.8 and episode/check_all PASS. Bounded J5676 scope 1024 chars, max two takes plus three Scribe calls, 6008 credits; live balance and commitments checked. No spend; J5677 and J4643/J4644 acceptance gates remain.",
       "history": [
         {
           "at": "2026-12-12T23:02Z",
@@ -527217,6 +527217,11 @@
           "at": "2026-12-13T02:36Z",
           "by": "codex",
           "what": "step 4 of 4 done: PR1042 all checks green; role-identity merge bc3d69ee pushed and remote main verified. Script v06 and 6008-credit scope published; original sources and downstream audio preserved."
+        },
+        {
+          "at": "2026-12-13T02:36Z",
+          "by": "codex",
+          "what": "done: HOS PR1042 merged as bc3d69ee; replacement opening v06 locked, review 90.8 and episode/check_all PASS. Bounded J5676 scope 1024 chars, max two takes plus three Scribe calls, 6008 credits; live balance and commitments checked. No spend; J5677 and J4643/J4644 acceptance gates remain."
         }
       ],
       "remaining_action": "Complete the recording handoff and stop this run",
@@ -527237,7 +527242,8 @@
           "Record lock or precise hold"
         ],
         "note": "PR1042 all checks green; role-identity merge bc3d69ee pushed and remote main verified. Script v06 and 6008-credit scope "
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1042"
     },
     {
       "id": "J5676",
