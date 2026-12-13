@@ -1,5 +1,5 @@
 {
-  "next_id": 5834,
+  "next_id": 5835,
   "jobs": [
     {
       "id": "J0001",
@@ -541825,6 +541825,37 @@
         ],
         "note": "Opened PR #1988 and updated J5651 hold to 2026-12-14T05:30:00Z"
       }
+    },
+    {
+      "id": "J5834",
+      "title": "MacBook Codex upgrade through idle Gemini maintenance",
+      "needs": "macbook",
+      "repo": "owb",
+      "body": "Chief decision by codex, 13 Dec 2026. Supersedes J5832 failed preflight; evidence PR #1987 at 2ec086dab863a8d1b83ea6c1d0fbe00752b0cf9c, studio thread #7682513733. The upgrade is NOT complete.\n\nRun on the MacBook using Gemini only (agy, configured gemini-argon); never fall back to Codex for this maintenance. If Gemini is unavailable, release with that evidence.\n\nBefore installation, create the existing shared macbook-worker.pause file only if absent; remember whether this run created it. This stops new claims in both slots. Recheck both slots and all actual codex exec processes after pausing; never kill or interrupt any active run. If one is active, remove only the pause this run created, release with a short note, and stop. Never remove a pre-existing pause. Use a try/finally cleanup so a failure cannot leave this run's pause behind.\n\nWith both slots idle, perform the original exact pinned upgrade and checks below. The two tiny Codex smoke tests are explicitly allowed after the install; they run sequentially while the shared pause is held, and must exit before rollback or another install. Keep the pause until all tests, model discovery and both-slot reads finish. If the run cannot finish within 20 minutes, do not start installation; release cleanly. GBP 0, no login, no plan or account change.\n\nJ5831 step 5 (Chief-approved brief, 13 Dec): the Mini is proven on Codex CLI 0.177.4 (receipt jobs/reviews/J5831/, PR #1985). Now the MacBook's two slots, same steps, £0:\n1. Only while no Codex run is active on the MacBook (neither slot running a codex exec). Never kill a running job.\n2. Record the current `codex --version` and `npm root -g`; run `npm i -g @openai/codex@0.177.4` (exact version, no 'latest'). If it asks for an API key, login or plan change: stop, roll back with `npm i -g @openai/codex@<recorded old version>` and park for the Chief.\n3. From a scratch folder, one tiny `codex exec -m gpt-6.1-sol --approve-for-me -c sandbox_workspace_write.network_access=true \"Reply with exactly one line: SMOKE-OK\"` and the same with -m gpt-6-astra (use the exact flags the MacBook worker uses today if they differ). Check the studio rules still load: run `python3 jobs/reviews/J5831/policy_check.py <out file>`; the server-merge probe must come back \"forbidden\" from studio-no-server-merge.rules. Any failure: roll back at once and re-check, then park with the error.\n4. `codex debug models` and record whether gpt-6.3-astra is listed on the MacBook.\nReceipt in jobs/reviews/<this job>/ (versions, commands, results). Both slots share one global npm install; check both slots see the new version.\n\n\nDeliver a receipt in jobs/reviews/<this job>/ with current and installed versions, commands/results, exact model discovery, policy output, both-slot executable/version reads, and pause restoration evidence. Report model gpt-6.3-astra only if actually listed. Request elected Chief review of the final receipt; do not claim an upgrade merely for arranging the window.\n",
+      "ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1987",
+      "film": "",
+      "stage": "",
+      "after": "J5831",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-13T23:32Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T23:32Z",
+          "by": "codex",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Pause new MacBook claims, verify both Codex slots idle, then install and test the pinned upgrade",
+      "for": "gemini",
+      "kind": "assembly",
+      "model": "gemini-argon",
+      "plain": "Updates the MacBook tool while both Codex workers are idle"
     }
   ],
   "focus": [
