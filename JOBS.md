@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5678 | mini | blocked | claudecode | – | 011 picture · for claudecode · assembly · HOS 011: Retime anesthesia opening and downstream cues after accepted VO | J5663 |
 | J5712 | mini | claimed | claudecode | 2026-12-13T07:28Z | 011 picture · for claudecode · review · HOS 011: Bind twenty scene requests to accepted character references | J5707 |
 | J5713 | mini | open (after J5712) | – | – | 011 picture · for codex · chief · HOS 011: Review exact starts and commission only guarded next steps | J5707 |
-| J5715 | mini | open | – | – | review · Verify condition for J5302 |  |
+| J5715 | mini | claimed | gemini | 2026-12-13T07:32Z | review · Verify condition for J5302 |  |
 | J5716 | mini | open | – | – | for claudecode · assembly · Publish J5302 via Claude Code after privacy review (b0c03a424d) |  |
 
 Recently finished:
