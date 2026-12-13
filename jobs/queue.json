@@ -535584,15 +535584,20 @@
           "at": "2026-12-13T11:05Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-13T11:10Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: Read PR 1063 at d3f6849c. Preservation: all 15 orphaned roots' pre-rewrite HEADs map via J3532 commit-map to pushed commits, trees clean (only test caches untracked). review_check fails identically on main b2446fec and PR head: guard.prepare refuses because J5249 posted the target."
         }
       ],
-      "remaining_action": "Reading HOS PR 1063 and the Round-2 manifest",
+      "remaining_action": "Writing unique archive destinations into roots_r2.json and RULING.md",
       "kind": "assembly",
       "plain": "Correct the History of Science cleanup plan and verify its safety checks",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-13T11:05Z",
+        "at": "2026-12-13T11:10Z",
         "by": "claudecode",
         "plan": [
           "Read PR 1063 and evidence",
@@ -535600,7 +535605,8 @@
           "review_check gap analysis + proposal",
           "Recheck hashes, tests, check_all",
           "Push PR update and park for review"
-        ]
+        ],
+        "note": "Read PR 1063 at d3f6849c. Preservation: all 15 orphaned roots' pre-rewrite HEADs map via J3532 commit-map to pushed comm"
       },
       "taskKeys": [
         "HOS:008"
