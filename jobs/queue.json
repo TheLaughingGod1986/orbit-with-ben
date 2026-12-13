@@ -541024,15 +541024,20 @@
           "at": "2026-12-13T22:25Z",
           "by": "claudecode",
           "what": "step 2 of 5 done: Holding guard (proxy before isPublicPath, plain layout, holding page on / and /login) and hosted dry-run guard written in /Volumes/MiniWork/scratch/J5825"
+        },
+        {
+          "at": "2026-12-13T22:29Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: Run 1: DB-free / 200 holding, restricted 503 + Retry-After + no-store, 0 DB connections; 336/336 Vitest; configured mode unchanged. Fixed Next trailing-slash 308 that ran before the guard; rerunning"
         }
       ],
-      "remaining_action": "Writing route and dry-run tests, then typecheck, lint, Vitest, build probes",
+      "remaining_action": "Final evidence rerun (build, probes, Vitest, check_all), then PR and Chief review",
       "kind": "assembly",
       "plain": "Make the unused hosted History of Science app show a safe holding page",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-13T22:25Z",
+        "at": "2026-12-13T22:29Z",
         "by": "claudecode",
         "plan": [
           "Read code",
@@ -541041,7 +541046,7 @@
           "Tests + checks",
           "PR + Chief review"
         ],
-        "note": "Holding guard (proxy before isPublicPath, plain layout, holding page on / and /login) and hosted dry-run guard written i"
+        "note": "Run 1: DB-free / 200 holding, restricted 503 + Retry-After + no-store, 0 DB connections; 336/336 Vitest; configured mode"
       },
       "taskKeys": [
         "HOS:000"
