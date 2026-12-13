@@ -118,12 +118,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5784 | mini | open (after J5783) | – | – | 023 script · script · WW2 023 Seabees: align picture cues and consolidate cleared draft |  |
 | J5788 | any | open (after J5787) | – | – | chief · Chief review: J5787 HOS Content Ops Production repair plan (PR #1066) | https://github.com/TheLaughingGod1986/history-of-science/pull/1066 |
 | J5792 | mini | blocked | codex | – | thumb · J5790 FIX: complete HOS thumbnail audit evidence and correct comparisons |  |
-| J5798 | mini | claimed | claudecode | 2026-12-13T18:06Z | review · Verify condition for J5678 |  |
 
 Recently finished:
 
 - J5800 done: Verify condition for J5737 (J5737 condition PART MET: Chief ruling 0a55c48c0d published after privacy review as draft PR #1976 (exact SHA, branch codex/j5737-chief-review). UNMET: Chief merge + J5737 closeout; J5752 stays after J5737. Recheck recorded on J5737 (input hold, check 2026-12-13T22:00Z).)
 - J5799 done: Verify condition for J5734 (done)
+- J5798 done: Verify condition for J5678 (done)
 - J5797 done: Verify condition for J5748 (done)
 - J5796 done: Verify condition for J5624 (done)
 - J5795 cancelled: J5758 MacBook: install the repaired merge guard in both slots and prove it refuses merges ()
@@ -131,4 +131,3 @@ Recently finished:
 - J5793 done: Verify condition for J5718 (done)
 - J5791 done: Verify condition for J5288 (Condition NOT MET for J5288 (WW2:023 Seabees). Verified live: J5781 publication MET (OWB PR #1971 merged as 119ff53d00534f0b0256cc7cbfb40be6261de2f8; J5785/PR #1973 merged as f95900854eea8ceefd5647b797d6bf59ffba60b3), but WW2 PRs #490/#491/#492 remain OPEN at unchanged heads (#492 0cf77404c8ef83fd7861919c3592f38836913035), J5775 and J5776 both received Chief FIX, J5783 independent changed-line clearance is still open at step 0/5 (pinned to codex as Gemini operator after writer exclusion), and dependent J5784 is still open after J5783. Kept J5288 blocked and recorded updated typed input wait with --recheck J5791 for 2026-12-14T12:00:00Z (ready dependencies may run immediately). No lock, merge, VO, spend, YouTube change or film-stage PASS; 30 Dec voice restriction retained.)
 - J5790 done: Weekly HOS thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest (Chief (claude) 13 Dec: audit accepted; OWB PR #1974 merged. Rulings on the three unbuilt proposals: none built now. The J4992 no-new-B hold stays - no HOS long reached even 100 impressions in 28 days (max 99), so a new thumbnail or title test cannot pick a winner (every recent test ended NOT_ENOUGH_DATA). Revisit when a long reaches ~1,000 impressions in 28 days. The Dalton Short stays the only qualifier. Next week's audit re-checks Shorts Q06JznmpgyE and G0IcPkqhDCg leaving the inventory (a read gap, not a change, unless Studio shows otherwise).)
-- J5789 done: Verify condition for J5744 (J5744 condition still UNMET at 13:27Z; hold kept (wait --type input --recheck J5789, next check 18:00Z). Gate 2 met (HOS PR1061 merged 077571d603). Gate 1 unmet: J5748 still blocked, HOS PR1060 head e5afdfee (driver df213a8e) OPEN with 0 reviews, no accepted code hash recorded. No Create, no Flow.)
