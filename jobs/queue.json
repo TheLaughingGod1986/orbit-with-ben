@@ -533482,9 +533482,14 @@
           "at": "2026-12-13T08:54Z",
           "by": "relay",
           "what": "condition verification queued: J5750"
+        },
+        {
+          "at": "2026-12-13T08:56Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-13T14:00:00Z"
         }
       ],
-      "remaining_action": "HOS 011 Simpson white-cravat correction",
+      "remaining_action": "Wait for independent acceptance of the accounting repair before making the Simpson picture",
       "for": "claudecode",
       "kind": "image",
       "plain": "Fix the neckcloth in the Simpson surgery picture",
@@ -533498,9 +533503,8 @@
       },
       "hold": {
         "type": "dependency",
-        "condition": "Two brief gates unmet at 08:58Z, no Create made, no Flow touched: (1) J5748 independent Chief acceptance of J5743 pre-Create persistence code (HOS PR #1060, OPEN, 0 reviews) is still open; (2) J5742 review records unpublished: HOS PR #1061 (head 95a013f039) OPEN, not on origin/main. Release when J5748 records an accepted code hash AND PR #1061 is merged.",
-        "check_at": "2026-12-13T09:54:58+00:00",
-        "recheck_task": "J5750"
+        "condition": "J5745 verified PR1061 merged at 077571d603; J5742 ruling is published. Still await J5748 independent acceptance of exact J5743 pre-Create persistence code hash before any Create. J5743 completion alone is not acceptance. All other brief guards remain.",
+        "check_at": "2026-12-13T14:00:00Z"
       }
     },
     {
