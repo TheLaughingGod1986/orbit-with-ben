@@ -540710,9 +540710,14 @@
           "at": "2026-12-13T22:04Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T22:04Z",
+          "by": "codex",
+          "what": "step 0 of 2 done"
         }
       ],
-      "remaining_action": "Verify readiness: Publish the completed geometry review after privacy checks, then release the four-picture follow-up",
+      "remaining_action": "Checking whether the geometry-guide review has merged",
       "kind": "review",
       "recheck_of": "J5737",
       "due": "2026-12-13T23:01:41+00:00",
@@ -540727,12 +540732,17 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 2,
         "at": "2026-12-13T22:04Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check review and dependency evidence",
+          "Record condition and finish verification"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
