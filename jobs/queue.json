@@ -539281,24 +539281,30 @@
           "at": "2026-12-13T23:09Z",
           "by": "codex",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-13T23:11Z",
+          "by": "codex",
+          "what": "step 1 of 4 done: Mini CLI 0.177.4 lists gpt-6.3-astra; both smoke tests pass (3.81 s vs 4.33 s). Local-audio app-server input exists; no video input type. MacBook checks remain with J5832."
         }
       ],
-      "remaining_action": "Checking which model the installed Codex CLI offers",
+      "remaining_action": "Running blind audio trials and the isolated code comparison",
       "due": "2026-12-14T18:00:00Z",
       "for": "codex",
       "kind": "assembly",
       "plain": "Tries out the new GPT 6.3 model, including a blind test of whether it can really hear audio and watch video",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-13T23:09Z",
+        "at": "2026-12-13T23:11Z",
         "by": "codex",
         "plan": [
           "Inspect installed models and input support",
           "Run supported smoke and blind tests",
           "Compare the finished code task",
           "Record evidence and routing proposal"
-        ]
+        ],
+        "note": "Mini CLI 0.177.4 lists gpt-6.3-astra; both smoke tests pass (3.81 s vs 4.33 s). Local-audio app-server input exists; no "
       }
     },
     {
