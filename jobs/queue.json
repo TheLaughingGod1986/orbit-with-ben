@@ -541227,9 +541227,14 @@
           "at": "2026-12-13T22:35Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T22:36Z",
+          "by": "claudecode",
+          "what": "step 0 of 2 done"
         }
       ],
-      "remaining_action": "Verify readiness: Recheck GPT 6.3 availability, then complete machine probes and matched code comparison",
+      "remaining_action": "Re-probe the Mini Codex CLI model list for GPT 6.3",
       "kind": "review",
       "recheck_of": "J5801",
       "due": "2026-12-13T23:30:25+00:00",
@@ -541244,11 +541249,13 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-13T22:33Z",
-        "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "of": 2,
+        "at": "2026-12-13T22:36Z",
+        "by": "claudecode",
+        "plan": [
+          "Re-probe Codex model list",
+          "Record hold recheck"
+        ]
       }
     },
     {
