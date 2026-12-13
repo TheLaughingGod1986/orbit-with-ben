@@ -534216,9 +534216,14 @@
           "at": "2026-12-13T18:00Z",
           "by": "relay",
           "what": "condition verification queued: J5805"
+        },
+        {
+          "at": "2026-12-13T18:14Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-13T21:30:00Z"
         }
       ],
-      "remaining_action": "Wait for crash-durability repair and independent acceptance before making the Simpson correction",
+      "remaining_action": "Wait for independent non-producer Chief acceptance of J5754 repaired pre-Create receipt durability code (J5748) before making the Simpson v03 correction",
       "for": "claudecode",
       "kind": "image",
       "plain": "Fix the neckcloth in the Simpson surgery picture",
@@ -534232,12 +534237,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Rechecked 13:27Z by J5789. Gate 2 MET: HOS PR #1061 merged 08:54Z as 077571d603. Gate 1 UNMET: J5748 still blocked (codex, next check 15:30Z), no accepted code hash recorded. J5754 repair is on HOS PR1060 head e5afdfee (still_driver df213a8e...), PR OPEN, 0 reviews, no acceptance commit or review record on HOS/OWB since 09:00Z. Release only when an independent non-producer acceptance records the exact repaired driver/helper hash. No Create, no Flow touched.",
-        "check_at": "2026-12-13T19:00:12+00:00",
-        "last_recheck": "J5789",
-        "checked_at": "2026-12-13T13:23:33+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5805"
+        "condition": "Rechecked 2026-12-13T18:14Z by J5805 (gemini). Gate 2 MET: HOS PR #1061 (J5742 ruling, head 95a013f039) merged 08:54:55Z as 077571d603 on origin/main. Gate 1 UNMET: J5748 remains blocked (codex, last rechecked by J5797 at 15:44Z, next check 21:30Z) with no accepted code hash. J5754 repair is on HOS PR #1060 head e5afdfeeb136 (still_driver.py SHA256 df213a8e..., unchanged base aa1a5116... bound in J5754_BINDING.json), which remains OPEN draft with 0 reviews and only the producer 09:17Z comment; PR #1062 (codex FIX review 957fb597) remains OPEN with 0 reviews; no acceptance commit, branch, open queue job, or desk (#7677479124) / thread (#7677533516) acceptance exists. Release J5744 only after independent non-producer Chief acceptance records the exact repaired driver/helper hashes. Aligned next check to J5748 at 21:30Z. No Create, no Flow touched, GBP 0.",
+        "check_at": "2026-12-13T21:30:00Z",
+        "last_recheck": "J5805",
+        "checked_at": "2026-12-13T18:14:45+00:00",
+        "checked_by": "gemini"
       }
     },
     {
