@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5668 | mini | blocked | claudecode | – | 011 picture · for claudecode · assembly · HOS 011: Correct the 38 scoped scene windows with cleared media | J5661 |
 | J5669 | mini | open (after J5678) | – | – | 011 picture · for codex · qa · HOS 011: Independently accept corrected windows and combined cues | J4643 |
 | J5678 | mini | blocked | claudecode | – | 011 picture · for claudecode · assembly · HOS 011: Retime anesthesia opening and downstream cues after accepted VO | J5663 |
-| J5711 | mini | open (after J5707) | – | – | 011 picture · for claudecode · image · HOS 011: Make twelve approved zero-credit start stills | J5707 |
+| J5711 | mini | claimed | claudecode | 2026-12-13T07:14Z | 011 picture · for claudecode · image · HOS 011: Make twelve approved zero-credit start stills | J5707 |
 | J5712 | mini | open (after J5707) | – | – | 011 picture · for claudecode · review · HOS 011: Bind twenty scene requests to accepted character references | J5707 |
 | J5713 | mini | open (after J5712) | – | – | 011 picture · for codex · chief · HOS 011: Review exact starts and commission only guarded next steps | J5707 |
 
