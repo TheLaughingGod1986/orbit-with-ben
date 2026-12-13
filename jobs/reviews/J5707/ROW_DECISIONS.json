@@ -1,0 +1,791 @@
+{
+  "job": "J5707",
+  "request_head": "7e21ac2341e4c7b820cbd8dfbd154406a58a1269",
+  "still_rows": [
+    "P2:10a",
+    "P3:10a",
+    "P4:02b",
+    "P4:03b",
+    "P4:04b",
+    "P4:07a",
+    "P4:07b",
+    "P4:08a",
+    "P4:09a",
+    "P5:07b",
+    "P5:09a",
+    "P5:15a"
+  ],
+  "maximum_still_outputs": 12,
+  "still_credit_cap": 0,
+  "video_credit_authorized": 0,
+  "rows": [
+    {
+      "row_id": "P2:08a",
+      "replacement_scope": "REPLACE",
+      "start_still_scope": "FIX_REFERENCE_BINDING_BEFORE_GENERATION",
+      "source_sha256": "5bf8c6da943bed5b8ab6ac6ee6d71f0be01f69784ad14ceab42004b543b4233b",
+      "source_window_s": [
+        0.0,
+        7.6
+      ],
+      "original_timeline_s": [
+        154.9,
+        162.5
+      ],
+      "proposed_video_route": {
+        "tool": "Flow",
+        "model": "Veo 3.1 - Lite",
+        "why": "HOS default model",
+        "outputs": "x1",
+        "duration_ui": "8s",
+        "resolution": "720p",
+        "aspect": "16:9"
+      },
+      "video_authorized": false
+    },
+    {
+      "row_id": "P2:10a",
+      "replacement_scope": "REPLACE",
+      "start_still_scope": "ONE_ZERO_CREDIT_TAKE_AFTER_PUBLICATION_AND_PREFLIGHT",
+      "source_sha256": "1655e4979256b833dc8bddb534ec091c468383a081f69e084500bee6b592c8c5",
+      "source_window_s": [
+        0.0,
+        2.53
+      ],
+      "original_timeline_s": [
+        173.13,
+        175.66
+      ],
+      "proposed_video_route": {
+        "tool": "Flow",
+        "model": "Veo 3.1 - Lite",
+        "why": "HOS default model",
+        "outputs": "x1",
+        "duration_ui": "8s",
+        "resolution": "720p",
+        "aspect": "16:9"
+      },
+      "video_authorized": false
+    },
+    {
+      "row_id": "P3:03a",
+      "replacement_scope": "REPLACE",
+      "start_still_scope": "FIX_REFERENCE_BINDING_BEFORE_GENERATION",
+      "source_sha256": "8d4f00bf1d67785b70f4035fc8b4eaa9bd21aa07afa3ebf91ec40d007dad8f80",
+      "source_window_s": [
+        0.0,
+        5.9
+      ],
+      "original_timeline_s": [
+        184.6,
+        190.5
+      ],
+      "proposed_video_route": {
+        "tool": "Flow",
+        "model": "Veo 3.1 - Lite",
+        "why": "HOS default model",
+        "outputs": "x1",
+        "duration_ui": "8s",
+        "resolution": "720p",
+        "aspect": "16:9"
+      },
+      "video_authorized": false
+    },
+    {
+      "row_id": "P3:03b",
+      "replacement_scope": "REPLACE",
+      "start_still_scope": "FIX_REFERENCE_BINDING_BEFORE_GENERATION",
+      "source_sha256": "1fd0713c91efa5cf8a5fac0b8dbf02e82e935d7bfdfb47588b4034781768a321",
+      "source_window_s": [
+        0.0,
+        4.58
+      ],
+      "original_timeline_s": [
+        190.5,
+        195.08
+      ],
+      "proposed_video_route": {
+        "tool": "Flow",
+        "model": "Veo 3.1 - Lite",
+        "why": "HOS default model",
+        "outputs": "x1",
+        "duration_ui": "8s",
+        "resolution": "720p",
+        "aspect": "16:9"
+      },
+      "video_authorized": false
+    },
+    {
+      "row_id": "P3:04b",
+      "replacement_scope": "REPLACE",
+      "start_still_scope": "FIX_REFERENCE_BINDING_BEFORE_GENERATION",
+      "source_sha256": "65d624096819c5bdd5420d501bf5489439682b6fc5a52a7161579209691820e2",
+      "source_window_s": [
+        0.0,
+        7.96
+      ],
+      "original_timeline_s": [
+        202.74,
+        210.7
+      ],
+      "proposed_video_route": {
+        "tool": "Flow",
+        "model": "Omni 1.2 Flash",
+        "why": "documented Lite failure: Lite gave 190 native frames in 35/36 J4642 outputs, window needs >=192; Omni gave 192 in 27/27",
+        "outputs": "x1",
+        "duration_ui": "8s",
+        "resolution": "720p",
+        "aspect": "16:9"
+      },
+      "video_authorized": false
+    },
+    {
+      "row_id": "P3:05a",
+      "replacement_scope": "REPLACE",
+      "start_still_scope": "FIX_REFERENCE_BINDING_BEFORE_GENERATION",
+      "source_sha256": "3df70eaeaf5ba534359d749f5b00bf4a38fdf699c1a467bf5ddc3291bec18701",
+      "source_window_s": [
+        0.0,
+        8.0
+      ],
+      "original_timeline_s": [
+        210.7,
+        218.7
+      ],
+      "proposed_video_route": {
+        "tool": "Flow",
+        "model": "Omni 1.2 Flash",
+        "why": "documented Lite failure: Lite gave 190 native frames in 35/36 J4642 outputs, window needs >=192; Omni gave 192 in 27/27",
+        "outputs": "x1",
+        "duration_ui": "8s",
+        "resolution": "720p",
+        "aspect": "16:9"
+      },
+      "video_authorized": false
+    },
+    {
+      "row_id": "P3:06a",
+      "replacement_scope": "REPLACE",
+      "start_still_scope": "FIX_REFERENCE_BINDING_BEFORE_GENERATION",
+      "source_sha256": "69786215cc7f18ad4af4f5387584711c13fbbbace769098e7e20b0c0797fa47d",
+      "source_window_s": [
+        0.0,
+        5.21
+      ],
+      "original_timeline_s": [
+        226.68,
+        231.89
+      ],
+      "proposed_video_route": {
+        "tool": "Flow",
+        "model": "Omni 1.2 Flash",
+        "why": "character consistency (morton27) across a multi-row sequence",
+        "outputs": "x1",
+        "duration_ui": "8s",
+        "resolution": "720p",
+        "aspect": "16:9"
+      },
+      "video_authorized": false
+    },
+    {
+      "row_id": "P3:06b",
+      "replacement_scope": "REPLACE",
+      "start_still_scope": "FIX_REFERENCE_BINDING_BEFORE_GENERATION",
+      "source_sha256": "4d26e56028633c78b124cd82755e3b83c1a9e33a0e6c795be792d7618db68a46",
+      "source_window_s": [
+        0.0,
+        7.08
+      ],
+      "original_timeline_s": [
+        231.89,
+        238.97
+      ],
+      "proposed_video_route": {
+        "tool": "Flow",
+        "model": "Omni 1.2 Flash",
+        "why": "character consistency (morton27, abbott) across a multi-row sequence",
+        "outputs": "x1",
+        "duration_ui": "8s",
+        "resolution": "720p",
+        "aspect": "16:9"
+      },
+      "video_authorized": false
+    },
+    {
+      "row_id": "P3:07a",
+      "replacement_scope": "REPLACE",
+      "start_still_scope": "FIX_REFERENCE_BINDING_BEFORE_GENERATION",
+      "source_sha256": "444af052e90289f050d899b157779bd52a0332181bfb7a41f9fd0a90787e0400",
+      "source_window_s": [
+        0.0,
+        5.11
+      ],
+      "original_timeline_s": [
+        238.97,
+        244.08
+      ],
+      "proposed_video_route": {
+        "tool": "Flow",
+        "model": "Omni 1.2 Flash",
+        "why": "character consistency (abbott) across a multi-row sequence",
+        "outputs": "x1",
+        "duration_ui": "8s",
+        "resolution": "720p",
+        "aspect": "16:9"
+      },
+      "video_authorized": false
+    },
+    {
+      "row_id": "P3:08a",
+      "replacement_scope": "REPLACE",
+      "start_still_scope": "FIX_REFERENCE_BINDING_BEFORE_GENERATION",
+      "source_sha256": "91d9e0062436b151c5624b5bba79d8dc1af5e013a3dcc15cc23cf7baa3d40549",
+      "source_window_s": [
+        0.0,
+        6.78
+      ],
+      "original_timeline_s": [
+        244.08,
+        250.86
+      ],
+      "proposed_video_route": {
+        "tool": "Flow",
+        "model": "Veo 3.1 - Lite",
+        "why": "HOS default model",
+        "outputs": "x1",
+        "duration_ui": "8s",
+        "resolution": "720p",
+        "aspect": "16:9"
+      },
+      "video_authorized": false
+    },
+    {
+      "row_id": "P3:08b",
+      "replacement_scope": "REPLACE",
+      "start_still_scope": "FIX_REFERENCE_BINDING_BEFORE_GENERATION",
+      "source_sha256": "266c67e073d69c3bfb35e4d108d3dccb99c5c438304cf62d5bb5449cbc6f0c19",
+      "source_window_s": [
+        0.0,
+        7.64
+      ],
+      "original_timeline_s": [
+        250.86,
+        258.5
+      ],
+      "proposed_video_route": {
+        "tool": "Flow",
+        "model": "Veo 3.1 - Lite",
+        "why": "HOS default model",
+        "outputs": "x1",
+        "duration_ui": "8s",
+        "resolution": "720p",
+        "aspect": "16:9"
+      },
+      "video_authorized": false
+    },
+    {
+      "row_id": "P3:10a",
+      "replacement_scope": "REPLACE",
+      "start_still_scope": "ONE_ZERO_CREDIT_TAKE_AFTER_PUBLICATION_AND_PREFLIGHT",
+      "source_sha256": "658d98245249322012954fffee210be0f62d8c65e15c70cbbee5011ab5f1ab64",
+      "source_window_s": [
+        0.0,
+        7.91
+      ],
+      "original_timeline_s": [
+        263.97,
+        271.88
+      ],
+      "proposed_video_route": {
+        "tool": "Flow",
+        "model": "Veo 3.1 - Lite",
+        "why": "HOS default model",
+        "outputs": "x1",
+        "duration_ui": "8s",
+        "resolution": "720p",
+        "aspect": "16:9"
+      },
+      "video_authorized": false
+    },
+    {
+      "row_id": "P4:02b",
+      "replacement_scope": "REPLACE",
+      "start_still_scope": "ONE_ZERO_CREDIT_TAKE_AFTER_PUBLICATION_AND_PREFLIGHT",
+      "source_sha256": "57a8d93200ff81fd1005dfa06abe03a1e351272c0474b1b2328824e2c7adb69e",
+      "source_window_s": [
+        0.0,
+        4.5
+      ],
+      "original_timeline_s": [
+        281.36,
+        285.86
+      ],
+      "proposed_video_route": {
+        "tool": "Flow",
+        "model": "Veo 3.1 - Lite",
+        "why": "v01 assigned Omni with no recorded reason; no named character, no fragile-light source in the brief; Lite default. Omni only after a documented Lite UAT failure, as a separately approved second take",
+        "outputs": "x1",
+        "duration_ui": "8s",
+        "resolution": "720p",
+        "aspect": "16:9"
+      },
+      "video_authorized": false
+    },
+    {
+      "row_id": "P4:03b",
+      "replacement_scope": "REPLACE",
+      "start_still_scope": "ONE_ZERO_CREDIT_TAKE_AFTER_PUBLICATION_AND_PREFLIGHT",
+      "source_sha256": "3e741aa887394b53a08f2d28d41e290cd6d3602a164e97118fc7a2cf53c561ca",
+      "source_window_s": [
+        0.0,
+        6.92
+      ],
+      "original_timeline_s": [
+        290.58,
+        297.5
+      ],
+      "proposed_video_route": {
+        "tool": "Flow",
+        "model": "Veo 3.1 - Lite",
+        "why": "v01 assigned Omni with no recorded reason; no named character, no fragile-light source in the brief; Lite default. Omni only after a documented Lite UAT failure, as a separately approved second take",
+        "outputs": "x1",
+        "duration_ui": "8s",
+        "resolution": "720p",
+        "aspect": "16:9"
+      },
+      "video_authorized": false
+    },
+    {
+      "row_id": "P4:04a",
+      "replacement_scope": "REPLACE",
+      "start_still_scope": "FIX_REFERENCE_BINDING_BEFORE_GENERATION",
+      "source_sha256": "e2ea0a623349e37e5cf546c7ec85ea67c732f2e5eb1affd163dc6cfaab6ee76b",
+      "source_window_s": [
+        0.0,
+        7.3
+      ],
+      "original_timeline_s": [
+        297.5,
+        304.8
+      ],
+      "proposed_video_route": {
+        "tool": "Flow",
+        "model": "Veo 3.1 - Lite",
+        "why": "HOS default model",
+        "outputs": "x1",
+        "duration_ui": "8s",
+        "resolution": "720p",
+        "aspect": "16:9"
+      },
+      "video_authorized": false
+    },
+    {
+      "row_id": "P4:04b",
+      "replacement_scope": "REPLACE",
+      "start_still_scope": "ONE_ZERO_CREDIT_TAKE_AFTER_PUBLICATION_AND_PREFLIGHT",
+      "source_sha256": "8249e92394513fe22894325d63abbd24a996c64b3b2bb753b63effa6ad91358d",
+      "source_window_s": [
+        0.0,
+        4.4
+      ],
+      "original_timeline_s": [
+        304.8,
+        309.2
+      ],
+      "proposed_video_route": {
+        "tool": "Flow",
+        "model": "Veo 3.1 - Lite",
+        "why": "HOS default model",
+        "outputs": "x1",
+        "duration_ui": "8s",
+        "resolution": "720p",
+        "aspect": "16:9"
+      },
+      "video_authorized": false
+    },
+    {
+      "row_id": "P4:05a",
+      "replacement_scope": "REPLACE",
+      "start_still_scope": "FIX_REFERENCE_BINDING_BEFORE_GENERATION",
+      "source_sha256": "300604462961774bb585c5f93318a268992d1bea7fcd75e19ac1c4aaedc8b1cd",
+      "source_window_s": [
+        0.0,
+        5.0
+      ],
+      "original_timeline_s": [
+        314.5,
+        319.5
+      ],
+      "proposed_video_route": {
+        "tool": "Flow",
+        "model": "Veo 3.1 - Lite",
+        "why": "v01 assigned Omni with no recorded reason; no named character, no fragile-light source in the brief; Lite default. Omni only after a documented Lite UAT failure, as a separately approved second take",
+        "outputs": "x1",
+        "duration_ui": "8s",
+        "resolution": "720p",
+        "aspect": "16:9"
+      },
+      "video_authorized": false
+    },
+    {
+      "row_id": "P4:05b",
+      "replacement_scope": "REPLACE",
+      "start_still_scope": "FIX_REFERENCE_BINDING_BEFORE_GENERATION",
+      "source_sha256": "3cf3bf2801e431d3145238564507b6cbe8373025f75fabd5b5e0692c7d5417de",
+      "source_window_s": [
+        0.0,
+        7.44
+      ],
+      "original_timeline_s": [
+        319.5,
+        326.94
+      ],
+      "proposed_video_route": {
+        "tool": "Flow",
+        "model": "Veo 3.1 - Lite",
+        "why": "v01 assigned Omni with no recorded reason; no named character, no fragile-light source in the brief; Lite default. Omni only after a documented Lite UAT failure, as a separately approved second take",
+        "outputs": "x1",
+        "duration_ui": "8s",
+        "resolution": "720p",
+        "aspect": "16:9"
+      },
+      "video_authorized": false
+    },
+    {
+      "row_id": "P4:07a",
+      "replacement_scope": "REPLACE",
+      "start_still_scope": "ONE_ZERO_CREDIT_TAKE_AFTER_PUBLICATION_AND_PREFLIGHT",
+      "source_sha256": "7a2fbcd49eb5877665b3178cfa386edc5cd27a984cfe89753f33bf5872b51b51",
+      "source_window_s": [
+        0.0,
+        5.35
+      ],
+      "original_timeline_s": [
+        333.9,
+        339.25
+      ],
+      "proposed_video_route": {
+        "tool": "Flow",
+        "model": "Veo 3.1 - Lite",
+        "why": "HOS default model",
+        "outputs": "x1",
+        "duration_ui": "8s",
+        "resolution": "720p",
+        "aspect": "16:9"
+      },
+      "video_authorized": false
+    },
+    {
+      "row_id": "P4:07b",
+      "replacement_scope": "REPLACE",
+      "start_still_scope": "ONE_ZERO_CREDIT_TAKE_AFTER_PUBLICATION_AND_PREFLIGHT",
+      "source_sha256": "313ce59b40d43100e4875f80670e00d2a6886f752eaebc8cb14872eeb2a2811c",
+      "source_window_s": [
+        0.0,
+        3.19
+      ],
+      "original_timeline_s": [
+        339.25,
+        342.44
+      ],
+      "proposed_video_route": {
+        "tool": "Flow",
+        "model": "Veo 3.1 - Lite",
+        "why": "HOS default model",
+        "outputs": "x1",
+        "duration_ui": "8s",
+        "resolution": "720p",
+        "aspect": "16:9"
+      },
+      "video_authorized": false
+    },
+    {
+      "row_id": "P4:08a",
+      "replacement_scope": "REPLACE",
+      "start_still_scope": "ONE_ZERO_CREDIT_TAKE_AFTER_PUBLICATION_AND_PREFLIGHT",
+      "source_sha256": "50d6f820a5d5360871ff38a3d9ae40f8cb916216bc9aefb15184dc5d3f0b2df9",
+      "source_window_s": [
+        0.0,
+        7.06
+      ],
+      "original_timeline_s": [
+        342.44,
+        349.5
+      ],
+      "proposed_video_route": {
+        "tool": "Flow",
+        "model": "Veo 3.1 - Lite",
+        "why": "HOS default model",
+        "outputs": "x1",
+        "duration_ui": "8s",
+        "resolution": "720p",
+        "aspect": "16:9"
+      },
+      "video_authorized": false
+    },
+    {
+      "row_id": "P4:09a",
+      "replacement_scope": "REPLACE",
+      "start_still_scope": "ONE_ZERO_CREDIT_TAKE_AFTER_PUBLICATION_AND_PREFLIGHT",
+      "source_sha256": "af080af183d45252fa54b1fad05e3269c0b4bb0087bcab2b299c83d3f5661e40",
+      "source_window_s": [
+        0.0,
+        5.4
+      ],
+      "original_timeline_s": [
+        354.8,
+        360.2
+      ],
+      "proposed_video_route": {
+        "tool": "Flow",
+        "model": "Veo 3.1 - Lite",
+        "why": "HOS default model",
+        "outputs": "x1",
+        "duration_ui": "8s",
+        "resolution": "720p",
+        "aspect": "16:9"
+      },
+      "video_authorized": false
+    },
+    {
+      "row_id": "P4:09b",
+      "replacement_scope": "REPLACE",
+      "start_still_scope": "FIX_REFERENCE_BINDING_BEFORE_GENERATION",
+      "source_sha256": "b93fc94e4635526f87d49945e1c715c047153b50b20d6325fd5431356c21171b",
+      "source_window_s": [
+        0.0,
+        6.06
+      ],
+      "original_timeline_s": [
+        360.2,
+        366.26
+      ],
+      "proposed_video_route": {
+        "tool": "Flow",
+        "model": "Omni 1.2 Flash",
+        "why": "character consistency (liston) across a multi-row sequence",
+        "outputs": "x1",
+        "duration_ui": "8s",
+        "resolution": "720p",
+        "aspect": "16:9"
+      },
+      "video_authorized": false
+    },
+    {
+      "row_id": "P5:02a",
+      "replacement_scope": "REPLACE",
+      "start_still_scope": "FIX_REFERENCE_BINDING_BEFORE_GENERATION",
+      "source_sha256": "991bb28bceef6aaadfea743b7bc184ad9828dfabfdc80a8cdaa2c052b3c047c9",
+      "source_window_s": [
+        0.0,
+        3.77
+      ],
+      "original_timeline_s": [
+        371.03,
+        374.8
+      ],
+      "proposed_video_route": {
+        "tool": "Flow",
+        "model": "Omni 1.2 Flash",
+        "why": "character consistency (liston) across a multi-row sequence",
+        "outputs": "x1",
+        "duration_ui": "8s",
+        "resolution": "720p",
+        "aspect": "16:9"
+      },
+      "video_authorized": false
+    },
+    {
+      "row_id": "P5:02b",
+      "replacement_scope": "REPLACE",
+      "start_still_scope": "FIX_REFERENCE_BINDING_BEFORE_GENERATION",
+      "source_sha256": "380459aa0c55c801363627d38e45703e178c66bc9f1a05f39d980f477e58f32a",
+      "source_window_s": [
+        0.0,
+        5.04
+      ],
+      "original_timeline_s": [
+        374.8,
+        379.84
+      ],
+      "proposed_video_route": {
+        "tool": "Flow",
+        "model": "Veo 3.1 - Lite",
+        "why": "HOS default model",
+        "outputs": "x1",
+        "duration_ui": "8s",
+        "resolution": "720p",
+        "aspect": "16:9"
+      },
+      "video_authorized": false
+    },
+    {
+      "row_id": "P5:03b",
+      "replacement_scope": "REPLACE",
+      "start_still_scope": "FIX_REFERENCE_BINDING_BEFORE_GENERATION",
+      "source_sha256": "1c0bdf87c249e6fcf2d162ba213904dbac5674825276a847fb86ef498ef39f6a",
+      "source_window_s": [
+        0.0,
+        7.4
+      ],
+      "original_timeline_s": [
+        387.8,
+        395.2
+      ],
+      "proposed_video_route": {
+        "tool": "Flow",
+        "model": "Veo 3.1 - Lite",
+        "why": "HOS default model",
+        "outputs": "x1",
+        "duration_ui": "8s",
+        "resolution": "720p",
+        "aspect": "16:9"
+      },
+      "video_authorized": false
+    },
+    {
+      "row_id": "P5:04b",
+      "replacement_scope": "REPLACE",
+      "start_still_scope": "FIX_REFERENCE_BINDING_BEFORE_GENERATION",
+      "source_sha256": "9fadb98ab5a19d742fa87ba479178c366fc235e7a3b10cfc8e33346c4f43c906",
+      "source_window_s": [
+        0.0,
+        7.54
+      ],
+      "original_timeline_s": [
+        401.96,
+        409.5
+      ],
+      "proposed_video_route": {
+        "tool": "Flow",
+        "model": "Omni 1.2 Flash",
+        "why": "character consistency (simpson) across a multi-row sequence",
+        "outputs": "x1",
+        "duration_ui": "8s",
+        "resolution": "720p",
+        "aspect": "16:9"
+      },
+      "video_authorized": false
+    },
+    {
+      "row_id": "P5:05a",
+      "replacement_scope": "REPLACE",
+      "start_still_scope": "FIX_REFERENCE_BINDING_BEFORE_GENERATION",
+      "source_sha256": "a850131ae7ced1ac2b2be39cd0d01853e300d1c0e4abf090160463f7772517c9",
+      "source_window_s": [
+        0.0,
+        5.98
+      ],
+      "original_timeline_s": [
+        409.5,
+        415.48
+      ],
+      "proposed_video_route": {
+        "tool": "Flow",
+        "model": "Omni 1.2 Flash",
+        "why": "character consistency (simpson) across a multi-row sequence",
+        "outputs": "x1",
+        "duration_ui": "8s",
+        "resolution": "720p",
+        "aspect": "16:9"
+      },
+      "video_authorized": false
+    },
+    {
+      "row_id": "P5:05b",
+      "replacement_scope": "REPLACE",
+      "start_still_scope": "FIX_REFERENCE_BINDING_BEFORE_GENERATION",
+      "source_sha256": "ff6339b359a39c25497acc0b5004584808f570c44d7625733d99c2254de0b0da",
+      "source_window_s": [
+        0.0,
+        5.02
+      ],
+      "original_timeline_s": [
+        415.48,
+        420.5
+      ],
+      "proposed_video_route": {
+        "tool": "Flow",
+        "model": "Omni 1.2 Flash",
+        "why": "character consistency (simpson) across a multi-row sequence",
+        "outputs": "x1",
+        "duration_ui": "8s",
+        "resolution": "720p",
+        "aspect": "16:9"
+      },
+      "video_authorized": false
+    },
+    {
+      "row_id": "P5:07b",
+      "replacement_scope": "REPLACE",
+      "start_still_scope": "ONE_ZERO_CREDIT_TAKE_AFTER_PUBLICATION_AND_PREFLIGHT",
+      "source_sha256": "21e98ad52bf541d6f83e6c44bfaaf555ac23596b7833fb83d889036a7a7b716d",
+      "source_window_s": [
+        0.0,
+        6.54
+      ],
+      "original_timeline_s": [
+        437.6,
+        444.14
+      ],
+      "proposed_video_route": {
+        "tool": "Flow",
+        "model": "Veo 3.1 - Lite",
+        "why": "v01 assigned Omni with no recorded reason; no named character, no fragile-light source in the brief; Lite default. Omni only after a documented Lite UAT failure, as a separately approved second take",
+        "outputs": "x1",
+        "duration_ui": "8s",
+        "resolution": "720p",
+        "aspect": "16:9"
+      },
+      "video_authorized": false
+    },
+    {
+      "row_id": "P5:09a",
+      "replacement_scope": "REPLACE",
+      "start_still_scope": "ONE_ZERO_CREDIT_TAKE_AFTER_PUBLICATION_AND_PREFLIGHT",
+      "source_sha256": "cc13bdd2f3c82ca6573b3829b24202192afca7e70c846324c11a26c0c8c249a3",
+      "source_window_s": [
+        0.0,
+        6.7
+      ],
+      "original_timeline_s": [
+        451.8,
+        458.5
+      ],
+      "proposed_video_route": {
+        "tool": "Flow",
+        "model": "Veo 3.1 - Lite",
+        "why": "HOS default model",
+        "outputs": "x1",
+        "duration_ui": "8s",
+        "resolution": "720p",
+        "aspect": "16:9"
+      },
+      "video_authorized": false
+    },
+    {
+      "row_id": "P5:15a",
+      "replacement_scope": "REPLACE",
+      "start_still_scope": "ONE_ZERO_CREDIT_TAKE_AFTER_PUBLICATION_AND_PREFLIGHT",
+      "source_sha256": "10f5f2038da9d3500540b57b1aa00b3ea955b333ebcf2ce567c4e3132d829efe",
+      "source_window_s": [
+        0.0,
+        7.7
+      ],
+      "original_timeline_s": [
+        516.5,
+        524.2
+      ],
+      "proposed_video_route": {
+        "tool": "Flow",
+        "model": "Veo 3.1 - Lite",
+        "why": "v01 assigned Omni with no recorded reason; no named character, no fragile-light source in the brief; Lite default. Omni only after a documented Lite UAT failure, as a separately approved second take",
+        "outputs": "x1",
+        "duration_ui": "8s",
+        "resolution": "720p",
+        "aspect": "16:9"
+      },
+      "video_authorized": false
+    }
+  ]
+}
