@@ -525731,17 +525731,22 @@
           "at": "2026-12-13T08:08Z",
           "by": "claudecode",
           "what": "step 3 of 8 done: Mini HOS writers paused; start posted #694/#1775. Backup: fresh NAS bundle J5650-20261213 sha256 60c13788 (local=NAS, verify ok); 10 Dec/7 Dec/30 Nov/18 Nov bundles re-hashed unchanged. Inventory: 904 heads+tags, 32 contain e6eb2811; full object scan: pattern only in the 3 in-scope commits. Rebuild: 54 commits mapped, trees/parents/messages/dates/names equal, 8a4e8bb3 reused, fsck 0, main tree unchanged (db6a3b12 -> 36970327)."
+        },
+        {
+          "at": "2026-12-13T08:10Z",
+          "by": "claudecode",
+          "what": "step 5 of 8 done: Push 08:08:41Z: one atomic push, 32 refs, exact lease each, 0 drift, live = rebuild. New main 36970327 (was db6a3b12), tree 50c6b98f unchanged. Fresh bare clone 08:10Z: 904 heads+tags, 3551 commits, 20993 blobs, 0 pattern matches, 0 ref-name hits, e6eb2811 absent. PRs 1029/1030/1031 OPEN on c247899f/c2f09145/970cc48f (mapped). Guard tmux J5650-guard (12 h, ~/_desk/logs/J5650-guard.log) repoints any head on an old commit."
         }
       ],
-      "remaining_action": "Leased atomic push of the 32 in-scope refs, then fresh-clone scan",
+      "remaining_action": "Move Mini + MacBook HOS writers to the mapped commits; arm the e6eb2811 guard",
       "due": "2026-12-13T10:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Removes Ben's email address from three recent History of Science saves, with nothing else changed, then checks every copy",
       "progress": {
-        "step": 3,
+        "step": 5,
         "of": 8,
-        "at": "2026-12-13T08:08Z",
+        "at": "2026-12-13T08:10Z",
         "by": "claudecode",
         "plan": [
           "Pause writers + start line",
@@ -525753,7 +525758,7 @@
           "Move writers + guard",
           "Records PR + report"
         ],
-        "note": "Mini HOS writers paused; start posted #694/#1775. Backup: fresh NAS bundle J5650-20261213 sha256 60c13788 (local=NAS, ve"
+        "note": "Push 08:08:41Z: one atomic push, 32 refs, exact lease each, 0 drift, live = rebuild. New main 36970327 (was db6a3b12), t"
       },
       "taskKeys": [
         "HOS:011"
