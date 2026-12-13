@@ -528902,6 +528902,11 @@
           "at": "2026-12-13T22:30Z",
           "by": "relay",
           "what": "condition verification queued: J5826"
+        },
+        {
+          "at": "2026-12-13T22:34Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-14T04:30:00Z"
         }
       ],
       "remaining_action": "After J5668 acceptance: opening rows <=8 s, answer image by 5 s, music/end-screen shift, combined cue schedule, J5669 handoff",
@@ -528927,12 +528932,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "NOT MET at 16:08Z (J5798): J5668 still blocked (its hold NOT MET at 12:05Z via J5778, next check 18:05Z): J5717 anchors, J5718 stills, J5729, J5730, J5734, J5737, J5744, J5748 all blocked; J5720 anchor review, J5747 Morton and J5752 replacement stills open; no corrected cleared scene window exists for all 38 rows and none accepted. Audio + downstream retime map done in HOS PR #1050 (do not re-record). Reopen J5678 only after J5668 corrected plates are accepted.",
-        "check_at": "2026-12-13T23:30:25+00:00",
-        "last_recheck": "J5798",
-        "checked_at": "2026-12-13T16:06:48+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5826"
+        "condition": "NOT MET at 22:35Z (J5826, gemini): J5668 still blocked (last rechecked NOT MET at 18:10Z via J5809, next check 23:00Z; HOS PR #1047 head 24237997 OPEN, 0 reviews); upstream HOS 011 chain remains incomplete (J5717, J5718 superseded by J5752, J5729, J5730, J5734 awaiting PR #1976 merge, J5737 PR #1976 OPEN, J5744, J5748 PR #1060 OPEN/0 reviews all blocked; J5720, J5747, J5752, J5669 open); NAS 04_Generated-Clips has no new corrected plates past J5743_squire_guide_v03 (08:40Z); HOS 011 air moved to Thu 24 Dec (ab38d40d). Audio (NAS 02_Voiceover/J5678/hos_011_vo_v02_j5678.wav, abb6d94b) + downstream retime map remain on HOS PR #1050 (head 5cfd1f48, OPEN; do not re-record). Reopen J5678 only after J5668 corrected cleared scene plates are independently accepted. Next check aligned after J5748/J5744 04:00Z gate at 2026-12-14T04:30:00Z.",
+        "check_at": "2026-12-14T04:30:00Z",
+        "last_recheck": "J5826",
+        "checked_at": "2026-12-13T22:34:21+00:00",
+        "checked_by": "gemini"
       }
     },
     {
