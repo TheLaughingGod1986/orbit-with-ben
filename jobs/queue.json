@@ -535356,19 +535356,28 @@
           "at": "2026-12-13T12:30Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T12:30Z",
+          "by": "macbook-2",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Install the corrected guard and verify both MacBook workers",
+      "remaining_action": "Check accepted repair and installer scope",
       "due": "2026-12-14T12:00:00Z",
       "kind": "assembly",
       "plain": "Installs and checks the merge guard in both MacBook workers",
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 1,
+        "of": 4,
         "at": "2026-12-13T12:30Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check prerequisites",
+          "Install both slots",
+          "Verify runtime guards",
+          "Publish receipts"
+        ]
       }
     },
     {
