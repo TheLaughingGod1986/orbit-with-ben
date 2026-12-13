@@ -541397,18 +541397,27 @@
           "at": "2026-12-13T22:44Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T22:44Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Repair the request guard and prove restricted requests are refused",
+      "remaining_action": "Repair src/proxy.ts matcher boundary in PR #1068",
       "kind": "assembly",
       "plain": "Fix request filtering on the unused History of Science app",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-13T22:44Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Fix proxy matcher/guard",
+          "Asserting HTTP integration tests",
+          "Full validation run",
+          "Push + report to Chief"
+        ]
       }
     },
     {
