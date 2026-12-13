@@ -22,7 +22,6 @@ other organisation addresses do not.
 """
 import json
 import pathlib
-import re
 import subprocess
 import sys
 import tempfile
@@ -31,11 +30,7 @@ import unittest
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent
 LIST = HERE / "email_ratchet.json"
-DOMAINS = "gmail|googlemail|outlook|hotmail|live|icloud|yahoo|protonmail|proton"
-# One pattern for git grep (extended regex) and for Python. The optional backslash catches an address written as a
-# search pattern (its dot as backslash-dot), which eight old scripts held until 11 Nov 2026 and the plain pattern missed.
-PATTERN = rf"[A-Za-z0-9._%+-]+@({DOMAINS})\\?\.(com|me|co\.uk)"
-ADDRESS = re.compile(PATTERN)
+from personal_email import ADDRESS, PATTERN
 
 
 def files_with_an_address(root: pathlib.Path = ROOT) -> list[str]:
