@@ -541202,13 +541202,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-13T22:35Z",
-      "eta": "2026-12-14T00:35Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-13T22:30Z",
-      "result": "",
+      "result": "Condition for J5801 NOT met at 2026-12-13T22:37Z: Mini Codex CLI 0.160.0, models_cache refreshed 22:17Z, model/list (hidden included) = same ten ids, no GPT 6.3. J5801 kept blocked; wait --recheck J5827 recorded, next check 2026-12-14T04:40Z. Chief note: npm @openai/codex latest is 0.177.4; upgrading the CLI may expose GPT 6.3 (not done, Chief call). Probe output ~/_desk/J5827/probe_2235.json.",
       "history": [
         {
           "at": "2026-12-13T22:30Z",
@@ -541244,6 +541244,11 @@
           "at": "2026-12-13T22:36Z",
           "by": "claudecode",
           "what": "step 2 of 2 done: J5801 still unmet: Mini CLI 0.160.0 model/list has no GPT 6.3 (same ten ids); wait --recheck recorded, next check 2026-12-14T04:40Z; npm latest CLI 0.177.4 noted for Chief"
+        },
+        {
+          "at": "2026-12-13T22:37Z",
+          "by": "claudecode",
+          "what": "done: Condition for J5801 NOT met at 2026-12-13T22:37Z: Mini Codex CLI 0.160.0, models_cache refreshed 22:17Z, model/list (hidden included) = same ten ids, no GPT 6.3. J5801 kept blocked; wait --recheck J5827 recorded, next check 2026-12-14T04:40Z. Chief note: npm @openai/codex latest is 0.177.4; upgrading the CLI may expose GPT 6.3 (not done, Chief call). Probe output ~/_desk/J5827/probe_2235.json."
         }
       ],
       "remaining_action": "None: verification finished",
