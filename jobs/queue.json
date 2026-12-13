@@ -541870,19 +541870,29 @@
           "at": "2026-12-13T23:39Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T23:42Z",
+          "by": "macbook-2",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "Pause new MacBook claims, verify both Codex slots idle, then install and test the pinned upgrade",
+      "remaining_action": "Checking git config, worker pause state, and both slots",
       "kind": "",
       "model": "gemini-agy",
       "plain": "Updates the MacBook tool while both Codex workers are idle",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-13T23:39Z",
+        "step": 1,
+        "of": 5,
+        "at": "2026-12-13T23:42Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Preflight, pause worker, verify idle slots",
+          "Record old Codex version and install 0.177.4",
+          "Run smoke tests, policy check and model discovery",
+          "Verify both slots and restore pause state",
+          "Write receipt, open PR, mark done and report"
+        ]
       }
     }
   ],
