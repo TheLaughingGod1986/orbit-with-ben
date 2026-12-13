@@ -541717,13 +541717,13 @@
       "stage": "",
       "after": "J5831",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "blocked",
       "by": "macbook-2",
       "since": "2026-12-13T23:19Z",
-      "eta": "2026-12-13T23:49Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-13T22:57Z",
-      "result": "",
+      "result": "parked for Chief: step 1 requires neither MacBook slot running codex exec; this J5832 worker is itself an active codex exec (PID 78892). No upgrade attempted; still 0.165.0. Arrange an idle-window non-Codex maintenance run. Receipt in jobs/reviews/J5832/RECEIPT.md; branch macbook/J5832.",
       "history": [
         {
           "at": "2026-12-13T22:57Z",
@@ -541734,18 +541734,32 @@
           "at": "2026-12-13T23:19Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T23:22Z",
+          "by": "macbook-2",
+          "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-13T23:22Z",
+          "by": "macbook-2",
+          "what": "blocked: parked for Chief: step 1 requires neither MacBook slot running codex exec; this J5832 worker is itself an active codex exec (PID 78892). No upgrade attempted; still 0.165.0. Arrange an idle-window non-Codex maintenance run. Receipt in jobs/reviews/J5832/RECEIPT.md; branch macbook/J5832."
         }
       ],
-      "remaining_action": "MacBook: Codex CLI 0.177.4 upgrade for both slots (J5831 step 5)",
+      "remaining_action": "Arrange an idle window with neither slot running Codex before upgrading",
       "kind": "assembly",
       "plain": "Updates the MacBook's Codex tool so the new GPT 6.3 model shows up there too",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-13T23:19Z",
+        "of": 4,
+        "at": "2026-12-13T23:22Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check both slots are idle",
+          "Upgrade shared Codex",
+          "Smoke test models and rules",
+          "Record both slot versions"
+        ]
       }
     },
     {
