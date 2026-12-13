@@ -532203,16 +532203,21 @@
           "at": "2026-12-13T07:40Z",
           "by": "claudecode",
           "what": "step 1 of 5 done: P2:08a recovered, no Create: Flow gen baa9849a (project Dec 13 - 05:01), prompt exact match, NB2.1 16:9 1K; NAS J5729_recovered_P2_08a_v02 sha 506c71b9 verified"
+        },
+        {
+          "at": "2026-12-13T07:45Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: Attribution fix built + exercised: full-gallery media-ID snapshot (29 ids); every prior saved still re-encodes byte-exact from its own media id; stale J5717 P2:08a c668db69 maps to old J5711 tile f67b3b83. Driver ~/_desk/J5729/scripts/still_driver.py dry-run OK"
         }
       ],
-      "remaining_action": "Fix stale-tile attribution, then create P4:09b and P5:04b",
+      "remaining_action": "Create P4:09b and P5:04b (2 Creates, 0 credits)",
       "for": "claudecode",
       "kind": "image",
       "plain": "Recover the missing surgery picture and fix two character pictures",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-13T07:40Z",
+        "at": "2026-12-13T07:45Z",
         "by": "claudecode",
         "plan": [
           "Recover Long P2:08a from Flow",
@@ -532221,7 +532226,7 @@
           "Verify NAS copies",
           "Publish for Codex review"
         ],
-        "note": "P2:08a recovered, no Create: Flow gen baa9849a (project Dec 13 - 05:01), prompt exact match, NB2.1 16:9 1K; NAS J5729_re"
+        "note": "Attribution fix built + exercised: full-gallery media-ID snapshot (29 ids); every prior saved still re-encodes byte-exac"
       },
       "taskKeys": [
         "HOS:011"
