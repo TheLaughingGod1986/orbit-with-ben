@@ -494418,9 +494418,14 @@
           "at": "2026-12-13T10:46Z",
           "by": "relay",
           "what": "condition verification queued: J5769"
+        },
+        {
+          "at": "2026-12-13T11:19Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-13T18:00:00Z"
         }
       ],
-      "remaining_action": "Await J5768 corrections and validation evidence, then independently review and merge the corrected PR",
+      "remaining_action": "Await J5771 and independent acceptance of corrected PR 1063 and test repair",
       "kind": "assembly",
       "plain": "Register 18 merged HOS main scripts in the Flow compatibility registry and prepare a reviewed Round-2 cleanup manifest for stale finished-job worktrees",
       "progress": {
@@ -494442,9 +494447,8 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "Chief ruling 2026-12-13: CHANGES REQUIRED on HOS PR #1063 at d3f6849c. J5768 must correct duplicate archive destinations, document preservation of unpushed work and resolve required review_check.py failures; independent Chief acceptance and merge then required. No cleanup or J4659 release authorised.",
-        "check_at": "2026-12-13T11:46:53+00:00",
-        "recheck_task": "J5769"
+        "condition": "Chief codex J5768 review 13 Dec: original work stays held. J5771 must repair the production tests in a separate reviewed PR and tighten PR 1063 archive preflight; then independent Chief acceptance and merge of the complete corrected deliverable are required. Production gate remains red; no cleanup or J4659 release authorised.",
+        "check_at": "2026-12-13T18:00:00Z"
       }
     },
     {
