@@ -1,5 +1,5 @@
 {
-  "next_id": 5760,
+  "next_id": 5761,
   "jobs": [
     {
       "id": "J0001",
@@ -523346,6 +523346,11 @@
           "at": "2026-12-13T03:44Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-13T10:00:00Z"
+        },
+        {
+          "at": "2026-12-13T10:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J5760"
         }
       ],
       "remaining_action": "Publish local review commit 779568d63e (codex/J5620-chief-review) via Claude Code after Chief resolves missing publish handoff, then Chief merge/close J5620",
@@ -523374,10 +523379,11 @@
       "hold": {
         "type": "input",
         "condition": "PART MET 2026-12-13T03:5xZ (J5700): Codex ruling 779568d63e published by claudecode, cherry-picked clean onto main as b912196319 on branch claudecode/J5620-chief-review, draft PR #1939 (jobs/reviews/J5620/REVIEW.md only, privacy-checked; not covered by CI). UNMET: Chief to merge PR #1939 and close J5620. Its corrections were already delivered by J5625 (PASS, PR1913 merged as 4245a6dd16). Chief run: jobs.py reopen J5620 then done.",
-        "check_at": "2026-12-13T10:00:00Z",
+        "check_at": "2026-12-13T11:01:09+00:00",
         "last_recheck": "J5700",
         "checked_at": "2026-12-13T03:44:12+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5760"
       }
     },
     {
@@ -534712,6 +534718,37 @@
       "taskKeys": [
         "OWB:029"
       ]
+    },
+    {
+      "id": "J5760",
+      "title": "Verify condition for J5620",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5620: PART MET 2026-12-13T03:5xZ (J5700): Codex ruling 779568d63e published by claudecode, cherry-picked clean onto main as b912196319 on branch claudecode/J5620-chief-review, draft PR #1939 (jobs/reviews/J5620/REVIEW.md only, privacy-checked; not covered by CI). UNMET: Chief to merge PR #1939 and close J5620. Its corrections were already delivered by J5625 (PASS, PR1913 merged as 4245a6dd16). Chief run: jobs.py reopen J5620 then done.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5620 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-13T10:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T10:01Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Publish local review commit 779568d63e (codex/J5620-chief-review) via Claude Code after Chief resolves missing publish handoff, then Chief merge/close J5620",
+      "kind": "review",
+      "recheck_of": "J5620",
+      "due": "2026-12-13T11:01:09+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
