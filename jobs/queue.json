@@ -493560,9 +493560,14 @@
           "at": "2026-12-13T10:13Z",
           "by": "relay",
           "what": "condition verification queued: J5763"
+        },
+        {
+          "at": "2026-12-13T10:17Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-13T16:30:00Z"
         }
       ],
-      "remaining_action": "Chief to queue a privacy-reviewed publish job for jobs/reviews/J5288/REVIEW.md or reopen J5288 for consolidated Seabees v03",
+      "remaining_action": "Await independent publication of the Seabees ruling through J5765, then consolidate the script repairs",
       "due": "2026-12-13T12:00:00Z",
       "kind": "script",
       "plain": "Rewriting the Seabees script to fix the fact-check flags and stranger-read notes",
@@ -493592,12 +493597,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "NOT MET (J5571, 12 Dec 10:12Z): Chief FIX ruling jobs/reviews/J5288/REVIEW.md still local only: /Volumes/MiniWork/scratch/j5288-chief-review on codex/j5288-chief-review (0d31e9d598 + b84a6e136e, ahead 2 / behind 2258 of origin/main). Not in origin/main (git ls-tree), no j5288 branch on origin (git ls-remote), no OWB PR open or closed mentioning J5288 (gh pr list --state all), no Publish J5288 job in the queue; WW2 PRs for WW2:023 unchanged (#400 closed; #401/#405/#415 merged). No change since J5520. Chief to do: queue a publish job (re-author with the role identity + independent privacy review), or reopen J5288 for the consolidated v03 if REVIEW.md no longer needs publishing. Met when REVIEW.md is on origin/main or in an open OWB PR that passed privacy review. No lock, no VO, GBP 0.",
-        "check_at": "2026-12-13T11:13:18+00:00",
-        "last_recheck": "J5571",
-        "checked_at": "2026-12-12T10:12:04+00:00",
-        "checked_by": "gemini",
-        "recheck_task": "J5763"
+        "condition": "NOT MET (J5763, 13 Dec 2026): jobs/reviews/J5288/REVIEW.md remains local only at /Volumes/MiniWork/scratch/j5288-chief-review, branch codex/j5288-chief-review, head b84a6e136e. Absent from origin/main, no matching OWB remote branch or PR. J5765 now owns independent privacy review and publication under the studio role identity. Met when the ruling is on origin/main or an open OWB PR has recorded independent privacy review. J5322 and J5323 done; retain all script-lock, VO and credit gates.",
+        "check_at": "2026-12-13T16:30:00Z",
+        "last_recheck": "J5763",
+        "checked_at": "2026-12-13T10:17:24+00:00",
+        "checked_by": "codex"
       }
     },
     {
