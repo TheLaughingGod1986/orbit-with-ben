@@ -534168,13 +534168,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-13T09:13Z",
-      "eta": "2026-12-13T11:13Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T09:09Z",
-      "result": "",
+      "result": "Repaired the pre-Create receipt durability path (NOT accepted). persist_pre_create: no-clobber, then the unchanged base.immutable_bytes write, F_FULLFSYNC, parent-dir and evidence-dir chain sync, exact readback; every failure raises GuardError with no Create and leaves a trace that recovery_check stops on. Driver SHA256 df213a8eb38eb027c5f00f7235e6ba034a03afd29c915ebbd4c44eb019a3557b; base aa1a5116 unchanged (helper bound in jobs/reviews/J5743/J5754_BINDING.json). test_durability.py 19/19 (6/19 fail on the old driver), producer 12/12, J5748 replay.py 9/9 (fsyncs file,file,directory; callback 0 on dir-sync failure). Offline only; no Flow/CDP/Create/spend. Needs a new independent non-producer Chief acceptance; J5744/J5747 and film holds unchanged; P4 receipt stays NOT RECOVERABLE.",
       "history": [
         {
           "at": "2026-12-13T09:09Z",
@@ -534200,6 +534200,11 @@
           "at": "2026-12-13T09:17Z",
           "by": "claudecode",
           "what": "step 4 of 4 done"
+        },
+        {
+          "at": "2026-12-13T09:17Z",
+          "by": "claudecode",
+          "what": "done: Repaired the pre-Create receipt durability path (NOT accepted). persist_pre_create: no-clobber, then the unchanged base.immutable_bytes write, F_FULLFSYNC, parent-dir and evidence-dir chain sync, exact readback; every failure raises GuardError with no Create and leaves a trace that recovery_check stops on. Driver SHA256 df213a8eb38eb027c5f00f7235e6ba034a03afd29c915ebbd4c44eb019a3557b; base aa1a5116 unchanged (helper bound in jobs/reviews/J5743/J5754_BINDING.json). test_durability.py 19/19 (6/19 fail on the old driver), producer 12/12, J5748 replay.py 9/9 (fsyncs file,file,directory; callback 0 on dir-sync failure). Offline only; no Flow/CDP/Create/spend. Needs a new independent non-producer Chief acceptance; J5744/J5747 and film holds unchanged; P4 receipt stays NOT RECOVERABLE."
         }
       ],
       "remaining_action": "Done; awaiting independent Chief acceptance of PR1060",
@@ -534220,7 +534225,8 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "done_ref": "HOS PR1060 head e5afdfeeb1365e9e30063f491d7610e890fa3ea0"
     },
     {
       "id": "J5755",
