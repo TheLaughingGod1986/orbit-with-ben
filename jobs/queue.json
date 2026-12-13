@@ -1,5 +1,5 @@
 {
-  "next_id": 5788,
+  "next_id": 5789,
   "jobs": [
     {
       "id": "J0001",
@@ -537329,6 +537329,35 @@
         ],
         "note": "Prod read-only: 0 Production env vars (21 Preview-only), home 500, git auto-deploy disabled, local app uses Mini loopbac"
       }
+    },
+    {
+      "id": "J5788",
+      "title": "Chief review: J5787 HOS Content Ops Production repair plan (PR #1066)",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Chief review of the J5787 HOS Content Ops Production repair plan (read-only preparation by claudecode, 13 Dec 2026).\nPlan: HOS draft PR #1066, docs/validation/J2704/J5787_PRODUCTION_REPAIR_PLAN.md (docs only; merge is yours).\n\nDecide:\n1. Option A (recommended): a database-free holding mode. Proxy returns 503 for DB pages, APIs and /go; the home page shows a static notice. On Vercel, publishing becomes fail-closed: an unset PUBLISHING_DRY_RUN means dry run when VERCEL_ENV is preview or production. One small code PR, $0, no new resources. Production deploys with 0 env vars. Rollback: vercel rollback dpl_67ao5AXaWfQMehd3cyjGRNGWjdJF.\n   Alternatives: Option B, a new Production-only Neon Free store, with a read gate and fail-closed dry run first. Option C, leave Production as it is.\n2. If you choose A: queue the code PR as an assembly job. Production deploy scope stays a separate later decision.\n\nFindings behind the plan:\n- Production has 0 env vars.\n- Git deploys are disabled.\n- The operator app is used locally against the Mini's loopback Postgres.\n- No /go link appears in any repo description.\n\nSafety notes for any Production DB:\n- Page GETs are public.\n- An unset PUBLISHING_DRY_RUN means live.\n- Every build runs migrate deploy.\n- Vercel Hobby is for non-commercial use, so affiliate redirects may need Pro. That would be real money and Ben's gate.\n\nNothing was provisioned, set, migrated, deployed, connected, published or spent.\n",
+      "ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1066",
+      "film": "",
+      "stage": "",
+      "after": "J5787",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-13T13:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T13:03Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Chief review: J5787 HOS Content Ops Production repair plan (PR #1066)",
+      "kind": "chief",
+      "plain": "Chief picks how to fix the broken hosted HOS Content Ops home page"
     }
   ],
   "focus": [
