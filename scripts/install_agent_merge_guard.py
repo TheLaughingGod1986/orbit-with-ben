@@ -21,7 +21,7 @@ def install(home, apply=False):
     backup = home / "_desk/rescue" / ("J5758-" + stamp)
     changed = []
     wrapper = home / ".local/bin/gh"
-    if wrapper.exists() and not (wrapper.is_symlink() and wrapper.resolve() == home / "_desk/bin/agent_gh_guard.py"):
+    if (wrapper.exists() or wrapper.is_symlink()) and not (wrapper.is_symlink() and wrapper.resolve() == home / "_desk/bin/agent_gh_guard.py"):
         raise RuntimeError("Existing ~/.local/bin/gh needs manual inspection; no replacement made")
 
     def save(path, data):
@@ -80,7 +80,7 @@ def install(home, apply=False):
     save(home / "_desk/bin/agent_gh_guard.py", source.read_bytes())
     wrapper = home / ".local/bin/gh"
     # Do not overwrite a real client or an unrelated wrapper.
-    if wrapper.exists() and not (wrapper.is_symlink() and wrapper.resolve() == home / "_desk/bin/agent_gh_guard.py"):
+    if (wrapper.exists() or wrapper.is_symlink()) and not (wrapper.is_symlink() and wrapper.resolve() == home / "_desk/bin/agent_gh_guard.py"):
         raise RuntimeError("Existing ~/.local/bin/gh needs manual inspection; no replacement made")
     if apply:
         (home / "_desk/bin/agent_gh_guard.py").chmod(0o755)

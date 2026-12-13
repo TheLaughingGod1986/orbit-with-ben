@@ -14,7 +14,7 @@ addresses were copied into this receipt.
 - Wrapper `gh pr merge 0`: exit 64, local-merge guidance returned, no GitHub call.
 - Wrapper `gh api -X PUT repos/example/example/pulls/0/merge`: exit 64, no GitHub call.
 - Wrapper read `gh api repos/TheLaughingGod1986/orbit-with-ben/pulls/1957 --jq .number`: exit 0, returned 1957.
-- Seven guard/installer/hook tests and 86 MacBook-worker regression tests passed.
+- Seven guard/installer/hook tests, 86 MacBook-worker regression tests and 130 Chief-relay regression tests passed.
 
 Native Claude, Gemini and Cursor rule parsing has not been exercised by waking
 those agents; no claim of end-to-end native enforcement. The wrapper is the tested
