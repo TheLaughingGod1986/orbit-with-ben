@@ -529852,10 +529852,10 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-13T04:23Z",
+      "eta": "2026-12-13T04:53Z",
       "created_by": "relay",
       "created_at": "2026-12-13T04:00Z",
       "result": "",
@@ -529889,6 +529889,11 @@
           "at": "2026-12-13T04:22Z",
           "by": "codex",
           "what": "rerouted to codex on gpt-6.1-sol: Use configured Codex assembly lane for this completion record; unspecified assembly pool was incorrectly using Cursor pacing."
+        },
+        {
+          "at": "2026-12-13T04:23Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Privacy-review and publish J5702's commit, then park the PR for merge",
@@ -529904,7 +529909,15 @@
         "by": ""
       },
       "model": "gpt-6.1-sol",
-      "urgent": 4
+      "urgent": 4,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-13T04:23Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J5705",
