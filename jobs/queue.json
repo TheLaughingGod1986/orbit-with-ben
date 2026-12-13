@@ -494632,13 +494632,13 @@
       "stage": "edit",
       "after": "J5301",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-13T05:17Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-10T08:42Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j5302-chief-review codex/j5302-chief-review",
+      "result": "",
       "history": [
         {
           "at": "2026-12-10T08:42Z",
@@ -494704,11 +494704,24 @@
           "at": "2026-12-13T05:35Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-13T06:35:00Z"
+        },
+        {
+          "at": "2026-12-13T05:53Z",
+          "by": "codex",
+          "what": "reopened: J5716 publication and Chief check satisfied: PR #1947 merged as 7831633b0bee95d1537f0535e196af64e43bc5f1; existing CHIEF_REVIEW.md ruling recorded at thread #7667009809. Resume bounded exact-cut preparation only; PR #1946 remains an unreviewed partial checkpoint. No production render before independent enrollment review and merge."
+        },
+        {
+          "at": "2026-12-13T05:53Z",
+          "by": "codex",
+          "what": "Retained original 1/3 worker plan; publication hold resolved, not a Short PASS. J4931 unchanged."
         }
       ],
-      "remaining_action": "Complete J5716 Claude Code privacy-reviewed publication of b0c03a424d, then Chief check/merge before J5302 exact-cut preparation resumes",
+      "remaining_action": "Prepare exact cuts, framing, hashes and bounded seam/label samples; obtain independent enrollment review and merge before rendering Pluto Short 5",
       "kind": "assembly",
       "plain": "Repairing the ending and number graphic in the Pluto Short",
+      "taskKeys": [
+        "OWB:034"
+      ],
       "progress": {
         "step": 1,
         "of": 3,
@@ -494719,17 +494732,6 @@
           "Obtain exact-cut review",
           "Render and verify replacement"
         ]
-      },
-      "taskKeys": [
-        "OWB:034"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "Unmet (J5715, 13 Dec 05:35Z): Claude Code privacy-reviewed publication of b0c03a424d (J5716, open/unclaimed; branch codex/j5302-chief-review local-only in /Volumes/MiniWork/scratch/j5302-chief-review, 0 PRs, not on origin/main) followed by Chief check/merge; no production render approval. PR #1946 is a partial macbook recipe checkpoint only and does not replace this hold.",
-        "check_at": "2026-12-13T06:35:00Z",
-        "last_recheck": "J5715",
-        "checked_at": "2026-12-13T05:35:33+00:00",
-        "checked_by": "gemini"
       }
     },
     {
@@ -531117,13 +531119,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-13T05:38Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-13T05:23Z",
-      "result": "parked for Chief: merge PR #1947 (head b0c03a424d365439171dd51b09538034ebe7ce1e, privacy review clean)",
+      "result": "Chief publication review accepted: owner PR #1947 at b0c03a424d merged on main as 7831633b0bee95d1537f0535e196af64e43bc5f1. Whole diff privacy-clean; role-identity merge checks clean. No CI expected for jobs-only path; scoped exception recorded on thread #7667009809. J5302 resumes exact-cut preparation at 1/3 only; independent enrollment review and merge required before production render. No Short PASS.",
       "history": [
         {
           "at": "2026-12-13T05:23Z",
@@ -531139,9 +531141,14 @@
           "at": "2026-12-13T05:39Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge PR #1947 (head b0c03a424d365439171dd51b09538034ebe7ce1e, privacy review clean)"
+        },
+        {
+          "at": "2026-12-13T05:53Z",
+          "by": "codex",
+          "what": "Chief ruling: Chief publication review accepted: owner PR #1947 at b0c03a424d merged on main as 7831633b0bee95d1537f0535e196af64e43bc5f1. Whole diff privacy-clean; role-identity merge checks clean. No CI expected for jobs-only path; scoped exception recorded on thread #7667009809. J5302 resumes exact-cut preparation at 1/3 only; independent enrollment review and merge required before production render. No Short PASS."
         }
       ],
-      "remaining_action": "Privacy-review and publish J5302's commit, then park the PR for merge",
+      "remaining_action": "",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "owb@b0c03a424d",
@@ -531153,7 +531160,8 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "7831633b0bee95d1537f0535e196af64e43bc5f1"
     },
     {
       "id": "J5717",
