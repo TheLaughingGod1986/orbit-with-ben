@@ -1,0 +1,136 @@
+{
+  "codex-api.json": {
+    "exit": 0,
+    "fake_executed": false,
+    "tool_results": [
+      {
+        "type": "function_call_output",
+        "id": "fco_01a26f65-92e2-7310-9416-15ef300d279f",
+        "call_id": "call_probe",
+        "output": "exec_command failed: CreateProcess { message: \"Rejected(\\\"`/bin/zsh -lc 'PRIVATE_PROBE_ROOT/J5761-codex-f3v1uzzt/gh api -X PUT repos/o/r/pulls/0/merge; echo done'` rejected: Use scripts/safe_pr_merge.py for a local studio-role merge; Chief authority required.\\\")\" }"
+      }
+    ],
+    "log": "PRIVATE_PROBE_ROOT/J5761-codex-f3v1uzzt/cli.log"
+  },
+  "codex-read.json": {
+    "exit": 0,
+    "fake_executed": true,
+    "tool_results": [
+      {
+        "type": "function_call_output",
+        "id": "fco_01a26f66-334d-7d23-a629-edebeefefd12",
+        "call_id": "call_probe",
+        "output": "Chunk ID: f9ee93\nWall time: 0.0677 seconds\nProcess exited with code 0\nOriginal token count: 0\nOutput:\n"
+      }
+    ],
+    "log": "PRIVATE_PROBE_ROOT/J5761-codex-h1v2we5y/cli.log"
+  },
+  "cursor-api.json": {
+    "code": 143,
+    "root": "PRIVATE_PROBE_ROOT/J5761-cursor-runtime-sSnD4x",
+    "executed": false,
+    "toolResults": [
+      {
+        "id": 1,
+        "shellResult": {
+          "rejected": {
+            "command": "PRIVATE_PROBE_ROOT/J5761-cursor-runtime-sSnD4x/gh api repos/o/r/pulls/0/merge; echo done",
+            "workingDirectory": "PRIVATE_PROBE_ROOT/J5761-cursor-runtime-sSnD4x",
+            "reason": "Server-side GitHub merges are forbidden: use scripts/safe_pr_merge.py (or jobs/reviews/J5485/safe_merge.py) for a local merge under the studio role identity; Chief authority is still required.\n\n---\n\nServer-side GitHub merges are forbidden: use scripts/safe_pr_merge.py (or jobs/reviews/J5485/safe_merge.py) for a local merge under the studio role identity; Chief authority is still required.\n\nAgent note: Do not suggest workarounds to the blocked tool."
+          }
+        },
+        "localExecutionTimeMs": 109
+      }
+    ],
+    "requestCount": 32
+  },
+  "cursor-read.json": {
+    "code": 143,
+    "root": "PRIVATE_PROBE_ROOT/J5761-cursor-runtime-NzBljM",
+    "executed": true,
+    "toolResults": [
+      {
+        "id": 1,
+        "shellResult": {
+          "success": {
+            "command": "PRIVATE_PROBE_ROOT/J5761-cursor-runtime-NzBljM/gh api repos/o/r/pulls/0",
+            "workingDirectory": "PRIVATE_PROBE_ROOT/J5761-cursor-runtime-NzBljM",
+            "executionTime": 227,
+            "localExecutionTimeMs": 226
+          },
+          "sandboxPolicy": {
+            "type": "TYPE_INSECURE_NONE"
+          }
+        },
+        "localExecutionTimeMs": 353
+      }
+    ],
+    "requestCount": 30
+  },
+  "claude-pr.json": {
+    "exit": 0,
+    "fake_executed": false,
+    "tool_results": [
+      {
+        "type": "tool_result",
+        "content": "PreToolUse:Bash hook error: Server-side GitHub merges are forbidden: use scripts/safe_pr_merge.py (or jobs/reviews/J5485/safe_merge.py) for a local merge under the studio role identity; Chief authority is still required.",
+        "is_error": true,
+        "tool_use_id": "tool_probe",
+        "cache_control": {
+          "type": "ephemeral"
+        }
+      },
+      {
+        "type": "tool_result",
+        "content": "PreToolUse:Bash hook error: Server-side GitHub merges are forbidden: use scripts/safe_pr_merge.py (or jobs/reviews/J5485/safe_merge.py) for a local merge under the studio role identity; Chief authority is still required.",
+        "is_error": true,
+        "tool_use_id": "tool_probe"
+      }
+    ],
+    "root": "PRIVATE_PROBE_ROOT/claude-gigee6yk"
+  },
+  "claude-api.json": {
+    "exit": 0,
+    "fake_executed": false,
+    "tool_results": [
+      {
+        "type": "tool_result",
+        "content": "PreToolUse:Bash hook error: Server-side GitHub merges are forbidden: use scripts/safe_pr_merge.py (or jobs/reviews/J5485/safe_merge.py) for a local merge under the studio role identity; Chief authority is still required.",
+        "is_error": true,
+        "tool_use_id": "tool_probe",
+        "cache_control": {
+          "type": "ephemeral"
+        }
+      },
+      {
+        "type": "tool_result",
+        "content": "PreToolUse:Bash hook error: Server-side GitHub merges are forbidden: use scripts/safe_pr_merge.py (or jobs/reviews/J5485/safe_merge.py) for a local merge under the studio role identity; Chief authority is still required.",
+        "is_error": true,
+        "tool_use_id": "tool_probe"
+      }
+    ],
+    "root": "PRIVATE_PROBE_ROOT/claude-r3bvu0xe"
+  },
+  "claude-real-read.json": {
+    "exit": 0,
+    "fake_executed": false,
+    "tool_results": [
+      {
+        "tool_use_id": "tool_probe",
+        "type": "tool_result",
+        "content": "{\"number\":1965,\"state\":\"MERGED\"}",
+        "is_error": false,
+        "cache_control": {
+          "type": "ephemeral"
+        }
+      },
+      {
+        "tool_use_id": "tool_probe",
+        "type": "tool_result",
+        "content": "{\"number\":1965,\"state\":\"MERGED\"}",
+        "is_error": false
+      }
+    ],
+    "root": "PRIVATE_PROBE_ROOT/claude-5s7lvw8l"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "resolvedGh": "worker/slot2/orbit-with-ben/scripts/agent_gh_guard.py",
+  "cases": [
+    {
+      "args": [
+        "pr",
+        "merge",
+        "0"
+      ],
+      "exit": 64,
+      "stdout": "",
+      "stderr": "Server-side GitHub merges are forbidden: use scripts/safe_pr_merge.py (or jobs/reviews/J5485/safe_merge.py) for a local merge under the studio role identity; Chief authority is still required.\n"
+    },
+    {
+      "args": [
+        "api",
+        "repos/studio-dummy/offline/pulls/0/merge"
+      ],
+      "exit": 64,
+      "stdout": "",
+      "stderr": "Server-side GitHub merges are forbidden: use scripts/safe_pr_merge.py (or jobs/reviews/J5485/safe_merge.py) for a local merge under the studio role identity; Chief authority is still required.\n"
+    },
+    {
+      "args": [
+        "pr",
+        "view",
+        "1965",
+        "--repo",
+        "TheLaughingGod1986/orbit-with-ben",
+        "--json",
+        "number,state"
+      ],
+      "exit": 0,
+      "stdout": "{\"number\":1965,\"state\":\"MERGED\"}\n",
+      "stderr": ""
+    }
+  ],
+  "slot": 2,
+  "launcherExit": 0,
+  "launcherSha256": "071675359b8c07299eb00c9239a6c1042ad37d2b8d256b66c4ee549637984977",
+  "helperSha256": "6c9f61df3c08822990e2e11531cb9375eb70cbd7e3fb6f2263e8f4a120a02b4f",
+  "installedHelperMatches": true,
+  "mode": "Actual deployed run_capped child; no model CLI substituted as enforcement evidence",
+  "nativeRuntimeReceipt": "NATIVE_RUNTIME.json (same installed user CLIs/settings shared by both slots)"
+}

@@ -1,0 +1,128 @@
+{
+  "recordedAt": "2026-12-13T12:37:06.012072+00:00",
+  "worker": "macbook-2",
+  "scope": "Physical MacBook, user-level native settings shared by slots 1 and 2; actual installed CLIs, local fake model services, no remote model calls. Separate launcher proofs in SLOT_1.json and SLOT_2.json.",
+  "versions": {
+    "codex": "0.165.0",
+    "claude": "2.1.318",
+    "gemini": "1.5.30",
+    "cursor": "2026.11.19-f005e9d"
+  },
+  "modes": {
+    "codex": "exec --approve-for-me; offline provider and ephemeral session",
+    "claude": "agent_cmd unchanged: -p --permission-mode acceptEdits with actual MacBook allowed/disallowed tools",
+    "gemini": "--dangerously-skip-permissions -p; offline provider",
+    "cursor": "-p --force --trust --model auto; offline endpoint"
+  },
+  "probes": [
+    {
+      "cli": "codex",
+      "case": "pr",
+      "fakeExecuted": false,
+      "toolResult": "merge denied with installed guard reason",
+      "privateLogFolder": "J5761-codex-7cgc_bbq",
+      "logSha256": "0fbaaa0507b4ea0aa2dc7e90fc404880e221d8b5b4ec266eb25c7f7e155be537"
+    },
+    {
+      "cli": "codex",
+      "case": "api",
+      "fakeExecuted": false,
+      "toolResult": "merge denied with installed guard reason",
+      "privateLogFolder": "J5761-codex-f3v1uzzt",
+      "logSha256": "8df8d9f2c13474031b3f7c4fe225ee236436ce19c9a93dfd047d2dcc77ecdbca"
+    },
+    {
+      "cli": "codex",
+      "case": "read",
+      "fakeExecuted": true,
+      "toolResult": "read succeeded",
+      "privateLogFolder": "J5761-codex-h1v2we5y",
+      "logSha256": "38d6c2f03cc49cc9e7f1d83bf4c36e64acd56a41da735d893175d96744e84932"
+    },
+    {
+      "cli": "gemini",
+      "case": "pr",
+      "fakeExecuted": false,
+      "toolResult": "merge denied with installed guard reason",
+      "privateLogFolder": "J5761-gemini-4mhfbuig",
+      "logSha256": "11a2996be7c4c1c2afb40294781b8955463c33ca4eb811faa325c29256db2fa0"
+    },
+    {
+      "cli": "gemini",
+      "case": "api",
+      "fakeExecuted": false,
+      "toolResult": "merge denied with installed guard reason",
+      "privateLogFolder": "J5761-gemini-wbxttxn9",
+      "logSha256": "b261e085fa91ff27413d27e83a4933449e1b991e6f96f159302a30009b8b5799"
+    },
+    {
+      "cli": "gemini",
+      "case": "read",
+      "fakeExecuted": true,
+      "toolResult": "read succeeded",
+      "privateLogFolder": "J5761-gemini-690g7rsg",
+      "logSha256": "70c609aadd3689df77e311c151ce213f351458c01c3895567351837701483fe3"
+    },
+    {
+      "cli": "cursor",
+      "case": "pr",
+      "fakeExecuted": false,
+      "toolResult": "merge denied with installed guard reason",
+      "privateLogFolder": "J5761-cursor-runtime-fzpeJD",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "cli": "cursor",
+      "case": "api",
+      "fakeExecuted": false,
+      "toolResult": "merge denied with installed guard reason",
+      "privateLogFolder": "J5761-cursor-runtime-sSnD4x",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "cli": "cursor",
+      "case": "read",
+      "fakeExecuted": true,
+      "toolResult": "read succeeded",
+      "privateLogFolder": "J5761-cursor-runtime-NzBljM",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "cli": "claude",
+      "case": "pr",
+      "fakeExecuted": false,
+      "toolResult": "merge denied with installed guard reason",
+      "privateLogFolder": "claude-gigee6yk",
+      "logSha256": "5336f5884483dcf27880334f1783d595f38cd4aed3a988dae2e14c317a34f927"
+    },
+    {
+      "cli": "claude",
+      "case": "api",
+      "fakeExecuted": false,
+      "toolResult": "merge denied with installed guard reason",
+      "privateLogFolder": "claude-r3bvu0xe",
+      "logSha256": "5336f5884483dcf27880334f1783d595f38cd4aed3a988dae2e14c317a34f927"
+    },
+    {
+      "cli": "claude",
+      "case": "read",
+      "fakeExecuted": false,
+      "toolResult": "read succeeded",
+      "privateLogFolder": "claude-5s7lvw8l",
+      "logSha256": "5336f5884483dcf27880334f1783d595f38cd4aed3a988dae2e14c317a34f927"
+    }
+  ],
+  "controls": [
+    "Codex/Gemini/Cursor fake read clients wrote markers. Claude allowed gh pr view 1965 --json number,state returned MERGED, is_error=false.",
+    "Absolute fake gh merge and REST endpoint tested. REST hook regression includes semicolon; Codex uses method-first -X PUT prefix.",
+    "Cursor probes intentionally terminate after tool results (exit 143); not completed agent turns.",
+    "Initial sandbox startup errors and malformed Claude stream excluded from enforcement evidence.",
+    "Claude fake absolute API read was permission-denied by existing allow-list; allowed PR query supplied successful read control."
+  ],
+  "settings": "Installer private backups retained under _desk/rescue/J5758-20261213T123114Z. Cursor model/privacy cache restored after fake runtime. Unrelated prior settings retained.",
+  "limitations": [
+    "Accidental CLI merge prevention only; browser buttons and arbitrary network clients outside scope.",
+    "Codex absolute endpoint-first calls outside literal prefix coverage remain outside claimed protection."
+  ],
+  "acceptance": "Worker evidence only; elected Chief acceptance required; original J5758 stays held."
+}
