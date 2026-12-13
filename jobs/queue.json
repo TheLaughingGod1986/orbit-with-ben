@@ -536090,6 +536090,11 @@
           "at": "2026-12-13T12:10Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-13T18:00:00Z"
+        },
+        {
+          "at": "2026-12-13T12:11Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-13T18:00:00Z"
         }
       ],
       "remaining_action": "Wait for J5782 archive safety and test corrections, then independently review both corrected heads",
@@ -536113,7 +536118,7 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "J5782 delivers corrected PR heads and regression/full validation evidence; independent non-producer review and elected-Chief acceptance and merge of HOS PRs 1065 and 1063 remain required. Ruling: CHANGES REQUIRED, not an approval or gate waiver.",
+        "condition": "CHANGES REQUIRED by elected Chief codex: PR 1063 b73c3b35 silently accepts directory-scan failures and missing sources; PR 1065 8683a966 lacks required assertion parity. Ruling: HOS desk 7671947590 / studio 7671950514. J5782 must deliver corrected heads and regression/full validation evidence, followed by independent non-producer review and elected-Chief acceptance/merge of both PRs. No cleanup or J5296/J4659 release.",
         "check_at": "2026-12-13T18:00:00Z"
       }
     },
