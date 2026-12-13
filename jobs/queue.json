@@ -530645,16 +530645,21 @@
           "at": "2026-12-13T05:15Z",
           "by": "claudecode",
           "what": "step 0 of 4 done: J5707 published at 26feec02d4; starting input checks"
+        },
+        {
+          "at": "2026-12-13T05:18Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: Inputs checked (J5707 merged; PR1048 7e21ac2 manifest sha fa1d4a7f); guarded zero-credit still driver built and dry-run passed; batch started in tmux J5711-stills, log ~/_desk/logs/J5711-stills.log"
         }
       ],
-      "remaining_action": "Check J5707 inputs, disk and the HOS Flow still route",
+      "remaining_action": "Generate the twelve stills (detached tmux J5711-stills), then publish the record and NAS copies",
       "for": "claudecode",
       "kind": "image",
       "plain": "Build twelve replacement scene pictures for the surgery film",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-13T05:15Z",
+        "at": "2026-12-13T05:18Z",
         "by": "claudecode",
         "plan": [
           "Check inputs and Flow route",
@@ -530662,7 +530667,7 @@
           "Generate twelve stills detached",
           "Publish record and NAS copies"
         ],
-        "note": "J5707 published at 26feec02d4; starting input checks"
+        "note": "Inputs checked (J5707 merged; PR1048 7e21ac2 manifest sha fa1d4a7f); guarded zero-credit still driver built and dry-run "
       },
       "taskKeys": [
         "HOS:011"
