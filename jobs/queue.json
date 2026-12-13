@@ -535293,16 +535293,21 @@
           "at": "2026-12-13T12:14Z",
           "by": "codex",
           "what": "step 2 of 4 done: Resumed clean repair branch at 43d8c9db06; GitHub required check green. Existing Codex, Claude and Gemini offline proofs retained; completing Cursor runtime evidence."
+        },
+        {
+          "at": "2026-12-13T12:18Z",
+          "by": "codex",
+          "what": "step 3 of 4 done: Installed Cursor --force reached actual shell execution through offline HTTP/2 fake service: absolute dummy pr merge and semicolon API merge rejected, harmless API read executed. All four native CLI lanes now have deny/read evidence; deployment still pending review and merge."
         }
       ],
-      "remaining_action": "Prove Cursor merge refusals, then review and deploy the corrected launchers",
+      "remaining_action": "Review corrected merge guard, merge with role identity and verify launcher deployment",
       "due": "2026-12-14T12:00:00Z",
       "kind": "assembly",
       "plain": "Fixes gaps in the merge guard and proves it works on the Mini",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-13T12:14Z",
+        "at": "2026-12-13T12:18Z",
         "by": "codex",
         "plan": [
           "Inspect guard and failures",
@@ -535310,7 +535315,7 @@
           "Verify Mini launchers",
           "Publish for Chief review"
         ],
-        "note": "Resumed clean repair branch at 43d8c9db06; GitHub required check green. Existing Codex, Claude and Gemini offline proofs"
+        "note": "Installed Cursor --force reached actual shell execution through offline HTTP/2 fake service: absolute dummy pr merge and"
       }
     },
     {
