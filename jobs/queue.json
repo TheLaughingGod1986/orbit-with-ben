@@ -243380,13 +243380,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-13T00:53Z",
-      "eta": "2026-12-13T02:53Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-12T14:29Z",
-      "result": "Waiting for: Vercel Hobby team soft block FAIR_USE_LIMITS_EXCEEDED (fluidCpuDuration) lifts at 2026-12-12 18:13 UTC. Then create one new Neon free_v3 database connected to history-of-science-content-ops Preview only. Do not reuse channelscout or orbit-content-ops stores. Do not change Production.",
+      "result": "Provisioned isolated Neon free_v3 store store_fZH6KioKdkMqFMQK (hos-content-ops-preview, calm-sea-27242143, lhr1, Free, paymentMethodRequired=false) connected Preview-only (spc_lfjnO0RV2uwaqnkB) to history-of-science-content-ops; set Preview-only DIRECT_URL, disposable CONTENT_OPS_OPERATOR_PASSWORD, 32-byte base64 ORBIT_TOKEN_ENCRYPTION_KEY, PUBLISHING_DRY_RUN=true (21 Preview envs, 0 Prod, 0 Dev, 0 OAuth/publishing). Verified host isolation vs orbit-content-ops & channelscout, live TLS connect on pooled+unpooled (PostgreSQL 18.7, 0 public tables), and Production deploy dpl_67ao5AXaWfQMehd3cyjGRNGWjdJF untouched. Evidence PR: https://github.com/TheLaughingGod1986/history-of-science/pull/1040 (25115edf, check_all.sh PASS). Handed back to Chief to merge PR #1040 and reopen J2704; Production remains HELD. £0.00 spent.",
       "history": [
         {
           "at": "2026-11-12T14:29Z",
@@ -243467,6 +243467,11 @@
           "at": "2026-12-13T01:00Z",
           "by": "gemini",
           "what": "step 4 of 4 done: Opened HOS PR #1040 (25115edf, docs/validation/J2704/J2708_PREVIEW_DB.md); local check_all.sh ALL CHECKS PASS. Preview-only Neon free_v3 store store_fZH6KioKdkMqFMQK (calm-sea-27242143) and 21 Preview-only envs live and verified; Production untouched and HELD."
+        },
+        {
+          "at": "2026-12-13T01:01Z",
+          "by": "gemini",
+          "what": "done: Provisioned isolated Neon free_v3 store store_fZH6KioKdkMqFMQK (hos-content-ops-preview, calm-sea-27242143, lhr1, Free, paymentMethodRequired=false) connected Preview-only (spc_lfjnO0RV2uwaqnkB) to history-of-science-content-ops; set Preview-only DIRECT_URL, disposable CONTENT_OPS_OPERATOR_PASSWORD, 32-byte base64 ORBIT_TOKEN_ENCRYPTION_KEY, PUBLISHING_DRY_RUN=true (21 Preview envs, 0 Prod, 0 Dev, 0 OAuth/publishing). Verified host isolation vs orbit-content-ops & channelscout, live TLS connect on pooled+unpooled (PostgreSQL 18.7, 0 public tables), and Production deploy dpl_67ao5AXaWfQMehd3cyjGRNGWjdJF untouched. Evidence PR: https://github.com/TheLaughingGod1986/history-of-science/pull/1040 (25115edf, check_all.sh PASS). Handed back to Chief to merge PR #1040 and reopen J2704; Production remains HELD. £0.00 spent."
         }
       ],
       "remaining_action": "Done — hand off HOS PR #1040 and J2704 reopen to elected Chief",
@@ -243487,7 +243492,8 @@
       },
       "taskKeys": [
         "HOS:006"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1040"
     },
     {
       "id": "J2709",
