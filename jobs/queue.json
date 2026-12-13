@@ -532309,16 +532309,21 @@
           "at": "2026-12-13T07:16Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-13T07:18Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Confirmed 2026-12-13 snapshots & data.json (OWB 24L/107S on CDP 9223, HOS 10L/45S on CDP 9460)"
         }
       ],
-      "remaining_action": "Inspect Studio read scripts, CDP sessions, and target video list",
+      "remaining_action": "Read OWB lifetime Studio metrics for 24 longs and 107 Shorts via CDP 9223",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-13T07:16Z",
+        "at": "2026-12-13T07:18Z",
         "by": "gemini",
         "plan": [
           "Check CDP browsers and video list",
@@ -532326,7 +532331,8 @@
           "Read HOS Studio metrics",
           "Run studio_reach and rebuild tracker",
           "Commit analytics and finish"
-        ]
+        ],
+        "note": "Confirmed 2026-12-13 snapshots & data.json (OWB 24L/107S on CDP 9223, HOS 10L/45S on CDP 9460)"
       }
     },
     {
