@@ -116,6 +116,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5801 | mini | blocked | codex | – | for codex · assembly · GPT 6.3 in Codex: read its exact id, smoke-test it, compare on one code task, propose where it goes |  |
 | J5816 | mini | claimed | claudecode | 2026-12-13T23:34Z | review · Verify condition for J5729 |  |
 | J5817 | mini | open | – | – | review · Verify condition for J5748 |  |
+| J5818 | mini | open | – | – | 020 thumbs · for codex · thumb · J5647: rebuild Jupiter and Andromeda challengers |  |
 
 Recently finished:
 
