@@ -535855,13 +535855,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-13T11:21Z",
-      "eta": "2026-12-13T13:21Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-13T11:20Z",
-      "result": "",
+      "result": "NOT MET at 2026-12-13T11:23Z: HOS PR #1029 (c247899f) and PR #1030 (c2f09145) are both still OPEN (MERGEABLE/CLEAN, CI green after J5650 rewrite), unmerged, 0 reviews/comments; HOS 137 status.json vo/shorts_vo still todo; no Chief ruling on HOS desk #694 or OWB thread #1775 and no Chief job queued for HOS 137. Kept J3739 blocked with jobs.py wait --type input --recheck J5772 --check-at 2026-12-13T17:30:00Z (after Claude 14:41Z reset). £0 spend.",
       "history": [
         {
           "at": "2026-12-13T11:20Z",
@@ -535897,6 +535897,11 @@
           "at": "2026-12-13T11:23Z",
           "by": "gemini",
           "what": "step 3 of 3 done: Recorded unmet wait on J3739 (--type input --recheck J5772, next check 2026-12-13T17:30:00Z) and closing J5772."
+        },
+        {
+          "at": "2026-12-13T11:23Z",
+          "by": "gemini",
+          "what": "done: NOT MET at 2026-12-13T11:23Z: HOS PR #1029 (c247899f) and PR #1030 (c2f09145) are both still OPEN (MERGEABLE/CLEAN, CI green after J5650 rewrite), unmerged, 0 reviews/comments; HOS 137 status.json vo/shorts_vo still todo; no Chief ruling on HOS desk #694 or OWB thread #1775 and no Chief job queued for HOS 137. Kept J3739 blocked with jobs.py wait --type input --recheck J5772 --check-at 2026-12-13T17:30:00Z (after Claude 14:41Z reset). £0 spend."
         }
       ],
       "remaining_action": "Post J5772 verification report to studio thread",
