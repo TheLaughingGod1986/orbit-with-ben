@@ -119,11 +119,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5788 | any | open (after J5787) | – | – | chief · Chief review: J5787 HOS Content Ops Production repair plan (PR #1066) | https://github.com/TheLaughingGod1986/history-of-science/pull/1066 |
 | J5792 | mini | blocked | codex | – | thumb · J5790 FIX: complete HOS thumbnail audit evidence and correct comparisons |  |
 | J5798 | mini | open | – | – | review · Verify condition for J5678 |  |
-| J5799 | mini | claimed | claudecode | 2026-12-13T18:02Z | review · Verify condition for J5734 |  |
 | J5800 | mini | open | – | – | review · Verify condition for J5737 |  |
 
 Recently finished:
 
+- J5799 done: Verify condition for J5734 (done)
 - J5797 done: Verify condition for J5748 (done)
 - J5796 done: Verify condition for J5624 (done)
 - J5795 cancelled: J5758 MacBook: install the repaired merge guard in both slots and prove it refuses merges ()
@@ -133,4 +133,3 @@ Recently finished:
 - J5790 done: Weekly HOS thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest (Chief (claude) 13 Dec: audit accepted; OWB PR #1974 merged. Rulings on the three unbuilt proposals: none built now. The J4992 no-new-B hold stays - no HOS long reached even 100 impressions in 28 days (max 99), so a new thumbnail or title test cannot pick a winner (every recent test ended NOT_ENOUGH_DATA). Revisit when a long reaches ~1,000 impressions in 28 days. The Dalton Short stays the only qualifier. Next week's audit re-checks Shorts Q06JznmpgyE and G0IcPkqhDCg leaving the inventory (a read gap, not a change, unless Studio shows otherwise).)
 - J5789 done: Verify condition for J5744 (J5744 condition still UNMET at 13:27Z; hold kept (wait --type input --recheck J5789, next check 18:00Z). Gate 2 met (HOS PR1061 merged 077571d603). Gate 1 unmet: J5748 still blocked, HOS PR1060 head e5afdfee (driver df213a8e) OPEN with 0 reviews, no accepted code hash recorded. No Create, no Flow.)
 - J5787 done: HOS tooling: prepare safe production home-page repair plan (done)
-- J5786 done: Verify condition for J5776 (Verified condition NOT MET: PR 492 unchanged at 0cf77404; J5783 independent clearance unfinished and J5784 dependent corrections not delivered. Updated J5776 hold with recheck J5786, original 14 Dec 12:00 UTC review date and all restrictions preserved. Report: https://github.com/TheLaughingGod1986/orbit-with-ben/issues/1775#issuecomment-7673035856)
