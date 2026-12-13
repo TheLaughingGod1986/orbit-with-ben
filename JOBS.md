@@ -108,6 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5720 | mini | open (after J5717) | – | – | 011 picture · for codex · chief · HOS 011: Review seven character anchors before sibling starts | J5713 |
 | J5721 | mini | open (after J5718) | – | – | 011 picture · for codex · chief · HOS 011: Review eight corrected object and environment starts | J5713 |
 | J5725 | mini | open (after J5724) | – | – | 011 picture · for codex · chief · HOS 011: Independently review four commissioned video candidates | J5722 |
+| J5726 | mini | open | – | – | studio · Field Order History analytics read FY9D-R2ORPo 7d |  |
 
 Recently finished:
 
