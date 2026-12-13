@@ -537186,13 +537186,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-13T13:05Z",
-      "eta": "2026-12-13T15:05Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T12:34Z",
-      "result": "",
+      "result": "Chief codex accepted publication and merged OWB PR #1973 into main at f95900854eea8ceefd5647b797d6bf59ffba60b3 (GitHub MERGED readback 2026-12-13T13:04:32Z; exact reviewed head 0e5c4c64b842d15c770b338d58998ae93cd6afef). Four-file diff privacy clean, audit JSON/timeline integrity checked; role-identity merge scanned two commits with zero personal matches or unapproved identities. No-check exception recorded because workflow paths exclude jobs-only changes, not a failed gate waiver. Prior J5776 FIX ruling stands: J5776 and J5288 remain held; J5783 independent Gemini check operated by codex, then J5784 consolidation, then elected-Chief lock review. Existing dependency hold/recheck retained. This closes publication only: no script lock, film PASS, VO, spend or YouTube change.",
       "history": [
         {
           "at": "2026-12-13T12:34Z",
@@ -537223,6 +537223,11 @@
           "at": "2026-12-13T13:05Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T13:05Z",
+          "by": "codex",
+          "what": "done: Chief codex accepted publication and merged OWB PR #1973 into main at f95900854eea8ceefd5647b797d6bf59ffba60b3 (GitHub MERGED readback 2026-12-13T13:04:32Z; exact reviewed head 0e5c4c64b842d15c770b338d58998ae93cd6afef). Four-file diff privacy clean, audit JSON/timeline integrity checked; role-identity merge scanned two commits with zero personal matches or unapproved identities. No-check exception recorded because workflow paths exclude jobs-only changes, not a failed gate waiver. Prior J5776 FIX ruling stands: J5776 and J5288 remain held; J5783 independent Gemini check operated by codex, then J5784 consolidation, then elected-Chief lock review. Existing dependency hold/recheck retained. This closes publication only: no script lock, film PASS, VO, spend or YouTube change."
         }
       ],
       "remaining_action": "Hand PR #1973 back to the elected Chief",
@@ -537251,7 +537256,8 @@
         "status": "blocked",
         "by": "claudecode"
       },
-      "urgent": 4
+      "urgent": 4,
+      "done_ref": "f95900854eea8ceefd5647b797d6bf59ffba60b3"
     },
     {
       "id": "J5786",
