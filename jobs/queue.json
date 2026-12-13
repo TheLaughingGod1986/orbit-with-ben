@@ -1,5 +1,5 @@
 {
-  "next_id": 5796,
+  "next_id": 5798,
   "jobs": [
     {
       "id": "J0001",
@@ -384339,13 +384339,13 @@
       "stage": "thumbs",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-11-29T14:40Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-11-29T14:36Z",
-      "result": "Waiting for: 14-day T047 Venus thumbnail-only test (experimentId 3, started 2026-11-29T14:34:07Z on VBaYRPp85Sw) completes around 2026-12-13T14:34Z",
+      "result": "",
       "history": [
         {
           "at": "2026-11-29T14:36Z",
@@ -384366,26 +384366,17 @@
           "at": "2026-11-29T14:40Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-13T15:30:00Z"
+        },
+        {
+          "at": "2026-12-13T15:36Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-13T15:30:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Read back finished T047 Venus test in Studio, update THUMB_LEDGER.json, and report to studio thread",
       "due": "2026-12-13T18:00:00Z",
       "kind": "studio",
-      "plain": "Read back 14-day T047 Venus thumbnail test result on VBaYRPp85Sw",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-11-29T14:40Z",
-        "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "14-day T047 Venus thumbnail-only test (experimentId 3, started 2026-11-29T14:34:07Z on VBaYRPp85Sw) completes around 2026-12-13T14:34Z",
-        "check_at": "2026-12-13T15:30:00Z",
-        "release": "auto"
-      }
+      "plain": "Read back 14-day T047 Venus thumbnail test result on VBaYRPp85Sw"
     },
     {
       "id": "J4112",
@@ -524028,6 +524019,11 @@
           "at": "2026-12-13T09:31Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-13T15:35:00Z"
+        },
+        {
+          "at": "2026-12-13T15:36Z",
+          "by": "relay",
+          "what": "condition verification queued: J5796"
         }
       ],
       "remaining_action": "J5641 FIX: J5665 reconciles holds, Newton interval and 0.353s threshold; J5666 decides acceptance. Prior privacy publication hold remains separate. Ruling: PR 1933.",
@@ -524058,10 +524054,11 @@
       "hold": {
         "type": "input",
         "condition": "UNMET (J5756, 13 Dec 09:3xZ): OWB draft PR #1937 (J5624 ruling, head 0460a73c963f) open, not merged; J5666 final acceptance still open/unclaimed; OWB PR #1924 (head 9d98eac8) and HOS PR #1031 open, unmerged (HOS #1031 head is now 970cc48f, not 263bdc86 as J5694 recorded, so J5666 must verify the new head). Chief: merge #1937, then after J5666 accepts: jobs.py reopen J5624 + done.",
-        "check_at": "2026-12-13T15:35:00Z",
+        "check_at": "2026-12-13T16:36:04+00:00",
         "last_recheck": "J5756",
         "checked_at": "2026-12-13T09:31:38+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5796"
       }
     },
     {
@@ -534310,6 +534307,11 @@
           "at": "2026-12-13T09:27Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-13T15:30:00Z"
+        },
+        {
+          "at": "2026-12-13T15:36Z",
+          "by": "relay",
+          "what": "condition verification queued: J5797"
         }
       ],
       "remaining_action": "Await receipt durability repair and independent acceptance before releasing correction pictures",
@@ -534333,10 +534335,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (J5755, 13 Dec 09:3xZ): repair half done. J5754 done by claudecode: HOS PR1060 head e5afdfeeb136, still_driver.py SHA256 df213a8eb38eb027c5f00f7235e6ba034a03afd29c915ebbd4c44eb019a3557b, base immutable_bytes aa1a5116 unchanged (bound in jobs/reviews/J5743/J5754_BINDING.json), durability 19/19, producer 12/12, J5748 replay 9/9. STILL MISSING: independent non-producer Chief acceptance of those exact driver/helper hashes (claudecode produced the repair, so acceptance must be another agent). PR1060 has 0 reviews and no acceptance job is queued: Chief to queue or run it, then mark J5748 done. J5744 and J5747 remain held; no Create.",
-        "check_at": "2026-12-13T15:30:00Z",
+        "check_at": "2026-12-13T16:36:04+00:00",
         "last_recheck": "J5755",
         "checked_at": "2026-12-13T09:27:56+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5797"
       }
     },
     {
@@ -538188,6 +538191,68 @@
       "remaining_action": "Install the merged guard on both MacBook slots and record refusal and read-through evidence",
       "kind": "assembly",
       "plain": "Puts the same merge block on the MacBook and checks it works"
+    },
+    {
+      "id": "J5796",
+      "title": "Verify condition for J5624",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5624: UNMET (J5756, 13 Dec 09:3xZ): OWB draft PR #1937 (J5624 ruling, head 0460a73c963f) open, not merged; J5666 final acceptance still open/unclaimed; OWB PR #1924 (head 9d98eac8) and HOS PR #1031 open, unmerged (HOS #1031 head is now 970cc48f, not 263bdc86 as J5694 recorded, so J5666 must verify the new head). Chief: merge #1937, then after J5666 accepts: jobs.py reopen J5624 + done.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5624 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-13T15:36Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T15:36Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: J5641 FIX: J5665 reconciles holds, Newton interval and 0.353s threshold; J5666 decides acceptance. Prior privacy publication hold remains separate. Ruling: PR 193",
+      "kind": "review",
+      "recheck_of": "J5624",
+      "due": "2026-12-13T16:36:04+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5797",
+      "title": "Verify condition for J5748",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5748: NOT MET (J5755, 13 Dec 09:3xZ): repair half done. J5754 done by claudecode: HOS PR1060 head e5afdfeeb136, still_driver.py SHA256 df213a8eb38eb027c5f00f7235e6ba034a03afd29c915ebbd4c44eb019a3557b, base immutable_bytes aa1a5116 unchanged (bound in jobs/reviews/J5743/J5754_BINDING.json), durability 19/19, producer 12/12, J5748 replay 9/9. STILL MISSING: independent non-producer Chief acceptance of those exact driver/helper hashes (claudecode produced the repair, so acceptance must be another agent). PR1060 has 0 reviews and no acceptance job is queued: Chief to queue or run it, then mark J5748 done. J5744 and J5747 remain held; no Create.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5748 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-13T15:36Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T15:36Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await receipt durability repair and independent acceptance before releasing correction pictures",
+      "kind": "review",
+      "recheck_of": "J5748",
+      "due": "2026-12-13T16:36:04+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
