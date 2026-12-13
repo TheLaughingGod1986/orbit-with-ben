@@ -530417,15 +530417,20 @@
           "at": "2026-12-13T04:58Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Read J5705 REVIEW_v02.md, DIAGNOSIS_EVIDENCE.json, CHIEF_DISPOSITION.md, vo_check.py, J5677/meas.py, J5702/measure_local.py"
+        },
+        {
+          "at": "2026-12-13T05:01Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Confirmed Bug 1 (stride-10), Bug 2 (MP3 -ar 48000 -ac 2), and J5705 census numbers (5/5 HOS 011 chapters & 29/29 NAS chapters)"
         }
       ],
-      "remaining_action": "Inspecting measurement bugs, J5705 census numbers, and all HOS VO checker files",
+      "remaining_action": "Implementing vo_endpoint.py, integrating into vo_check.py, and updating STUDIO_PLAYBOOK.md in clean HOS worktree",
       "kind": "assembly",
       "plain": "Fixes a faulty voice-over check that was rejecting good recordings",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-13T04:58Z",
+        "at": "2026-12-13T05:01Z",
         "by": "gemini",
         "plan": [
           "Read J5705 diagnosis and locate checker code",
@@ -530434,7 +530439,7 @@
           "Write and run tests against J5705 census",
           "Open PR to HOS main and report"
         ],
-        "note": "Read J5705 REVIEW_v02.md, DIAGNOSIS_EVIDENCE.json, CHIEF_DISPOSITION.md, vo_check.py, J5677/meas.py, J5702/measure_local"
+        "note": "Confirmed Bug 1 (stride-10), Bug 2 (MP3 -ar 48000 -ac 2), and J5705 census numbers (5/5 HOS 011 chapters & 29/29 NAS cha"
       },
       "taskKeys": [
         "HOS:011"
