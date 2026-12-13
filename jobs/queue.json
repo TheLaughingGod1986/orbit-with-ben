@@ -493712,9 +493712,14 @@
           "at": "2026-12-13T12:03Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-14T12:00:00Z"
+        },
+        {
+          "at": "2026-12-13T13:13Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-14T12:00:00Z"
         }
       ],
-      "remaining_action": "Obtain independent claims findings and the consolidated Seabees revision, then review script lock",
+      "remaining_action": "Complete independent claims clearance and picture-cue corrections, then review the final Seabees script",
       "due": "2026-12-13T12:00:00Z",
       "kind": "script",
       "plain": "Rewriting the Seabees script to fix the fact-check flags and stranger-read notes",
@@ -493745,12 +493750,9 @@
       },
       "for": "codex",
       "hold": {
-        "type": "input",
-        "condition": "UNMET at 2026-12-13T12:05Z: Chief FIX 9495f0ecc2 publish job J5781 still open (not delivered); J5775 independent v03 claims check open; J5776 v04 revision open. Renewed lock review waits for all three. No merge, lock or VO.",
-        "check_at": "2026-12-14T12:00:00Z",
-        "last_recheck": "J5777",
-        "checked_at": "2026-12-13T12:03:22+00:00",
-        "checked_by": "claudecode"
+        "type": "dependency",
+        "condition": "J5781 publication MET: PR 1971 merged as 119ff53d00534f0b0256cc7cbfb40be6261de2f8; Chief KEEP at thread 7672896191. J5775 delivered FIX and J5776 v04 has a further FIX. Remain held for existing J5783 independent changed-line clearance, dependent J5784 consolidated correction, then elected-Chief final script review. No lock, VO or production release; retain 30 Dec voice restriction.",
+        "check_at": "2026-12-14T12:00:00Z"
       }
     },
     {
