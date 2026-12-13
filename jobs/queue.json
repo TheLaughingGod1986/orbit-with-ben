@@ -523308,13 +523308,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-12T18:58Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T18:33Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J5620-chief-review codex/J5620-chief-review",
+      "result": "",
       "history": [
         {
           "at": "2026-12-12T18:33Z",
@@ -523405,6 +523405,11 @@
           "at": "2026-12-13T10:06Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-13T16:00:00Z"
+        },
+        {
+          "at": "2026-12-13T10:24Z",
+          "by": "codex",
+          "what": "reopened: J5760 Chief ruling 75ca648ecf: PR1939 confirmed merged as 59dbb6933a09ba942c21bdaef097ac7ae30e1037; exact review-only publication fulfilled. Reopen solely for completion. J5625 corrections already merged; no experiment approval."
         }
       ],
       "remaining_action": "Chief to merge PR #1939 (b912196319, REVIEW.md only) and close J5620 (reopen then done) + parked J5760",
@@ -523421,23 +523426,7 @@
       "open_claim": true,
       "taskKeys": [
         "OWB:029"
-      ],
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-12T18:58Z",
-        "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "PART MET (re-verified 2026-12-13T10:06Z, J5760): Codex ruling 779568d63e published by claudecode as b912196319 (claudecode/J5620-chief-review), draft PR #1939 (jobs/reviews/J5620/REVIEW.md only, +21/-0, blob 0d7b605f92 identical to 779568d63e, privacy-checked, MERGEABLE/CLEAN, empty CI rollup). UNMET: PR #1939 still OPEN/unmerged, REVIEW.md absent from origin/main, J5620 still blocked (invisible to Chief duties due to publish-result/input-hold). J5760 parked for Chief to merge PR #1939 and close J5620 (reopen then done) + J5760; J5611/J5625 remain done (PR #1913 merged 4245a6dd16) with no opener-test/production approval.",
-        "check_at": "2026-12-13T16:00:00Z",
-        "last_recheck": "J5760",
-        "checked_at": "2026-12-13T10:06:31+00:00",
-        "checked_by": "gemini"
-      }
+      ]
     },
     {
       "id": "J5621",
