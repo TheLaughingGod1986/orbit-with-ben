@@ -535001,10 +535001,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2026-12-13T10:30Z",
-      "eta": "2026-12-13T12:30Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T10:11Z",
       "result": "",
@@ -535033,6 +535033,11 @@
           "at": "2026-12-13T10:38Z",
           "by": "codex",
           "what": "step 2 of 4 done: PR #1965 fast-forwarded to 0e49282501. Shell repair and CI fixture isolation verified; real offline Claude unattended deny/read probes passed. Full scripts suite detached in tmux J5761-checks; log ~/_desk/logs/J5761-checks.log, exit ~/_desk/logs/J5761-checks.done. Gemini/Cursor/Codex full native proofs and post-merge launcher deployment remain."
+        },
+        {
+          "at": "2026-12-13T10:38Z",
+          "by": "codex",
+          "what": "released: Clean checkpoint at 0e49282501, pushed to PR #1965. Resume /Volumes/MiniWork/scratch/J5761-wt branch codex/J5761-fix. Detached tmux J5761-checks owns full scripts suite: ~/_desk/logs/J5761-checks.log and J5761-checks.done; do not start another copy. Check CI run 49099243376. Finish Gemini/Cursor/Codex unattended native proofs, Chief review/local role merge and launcher/helper rollout; no acceptance claimed. See jobs/reviews/J5761/REPAIR_PROGRESS.md."
         }
       ],
       "remaining_action": "Finish native launcher proofs, read test receipts and return corrected PR for Chief review",
