@@ -116,7 +116,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5758 | mini | blocked | codex | – | assembly · Block GitHub's merge button/API for every agent CLI on the Mini and MacBook (it stamps Ben's address) |  |
 | J5761 | mini | open | – | – | assembly · J5758 repair: shell-hook parsing, CI and Mini runtime proof |  |
 | J5762 | macbook | open (after J5761) | – | – | assembly · J5758 rollout: install and prove merge guard in both MacBook slots |  |
-| J5764 | mini | open | – | – | for claudecode · assembly · Publish J5758 via Claude Code after privacy review (730e5a67a4) |  |
+| J5764 | mini | claimed | claudecode | 2026-12-13T11:27Z | for claudecode · assembly · Publish J5758 via Claude Code after privacy review (730e5a67a4) |  |
 | J5765 | mini | open | – | – | for claudecode · assembly · Publish J5288 Chief FIX ruling after independent privacy review |  |
 | J5766 | mini | claimed | gemini | 2026-12-13T12:48Z | studio · Betelgeuse Shorts rXKIOUoZSGg and emKN9xjDswI: reschedule after the long's new 23 Dec date (they would air before it), with their Buffer posts |  |
 | J5768 | mini | open | – | – | assembly · J5296 corrections: unique archive destinations and resolve production-gate evidence | J5296 |
