@@ -537311,15 +537311,20 @@
           "at": "2026-12-13T13:01Z",
           "by": "claudecode",
           "what": "step 2 of 4 done: Prod read-only: 0 Production env vars (21 Preview-only), home 500, git auto-deploy disabled, local app uses Mini loopback Postgres, no /go link in repo descriptions; PUBLISHING_DRY_RUN defaults to live when unset"
+        },
+        {
+          "at": "2026-12-13T13:03Z",
+          "by": "claudecode",
+          "what": "step 4 of 4 done: Plan in HOS draft PR #1066 (Option A: DB-free holding mode + fail-closed dry run, $0); Chief review queued as J5788"
         }
       ],
-      "remaining_action": "Writing the repair plan into a HOS docs PR",
+      "remaining_action": "Done; waiting on Chief review J5788",
       "kind": "assembly",
       "plain": "Plans a safe repair for the History of Science website home page.",
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-13T13:01Z",
+        "at": "2026-12-13T13:03Z",
         "by": "claudecode",
         "plan": [
           "Read evidence + Production config",
@@ -537327,7 +537332,7 @@
           "Write plan PR",
           "Queue Chief review"
         ],
-        "note": "Prod read-only: 0 Production env vars (21 Preview-only), home 500, git auto-deploy disabled, local app uses Mini loopbac"
+        "note": "Plan in HOS draft PR #1066 (Option A: DB-free holding mode + fail-closed dry run, $0); Chief review queued as J5788"
       }
     },
     {
