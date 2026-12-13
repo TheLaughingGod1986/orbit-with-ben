@@ -120,10 +120,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5805 | mini | open | – | – | review · Verify condition for J5744 |  |
 | J5806 | mini | open | – | – | review · Verify condition for J5768 |  |
 | J5807 | mini | open | – | – | review · Verify condition for J5771 |  |
-| J5809 | mini | claimed | claudecode | 2026-12-13T20:09Z | review · Verify condition for J5668 |  |
 
 Recently finished:
 
+- J5809 done: Verify condition for J5668 (done)
 - J5808 done: Retention autopsy (7d): "Why Does Pluto Have a Heart? (And Why It Has Zero Craters)" (jaAIgi5WuSM) (done)
 - J5804 done: Verify condition for J5729 (Condition verified NOT MET: J5729 hold updated with recheck J5804, next check 21:30Z; receipt-code acceptance and corrected Squire/Simpson starts still missing. PR1060 e5afdfee remains draft with zero reviews; PR1056 4abfcae6 draft. Three NAS hashes reverified. No production approval, generation, spend or live change.)
 - J5803 done: First-day check at 6 h: "Why Do Astronauts Float in Space?" (TRkMMfqGez4) ("Why Do Astronauts Float in Space?" (TRkMMfqGez4) · History of Science · Short · went live Sun 13 Dec 11:30 London
@@ -149,4 +149,3 @@ Carry forward
 - J5798 done: Verify condition for J5678 (done)
 - J5797 done: Verify condition for J5748 (done)
 - J5796 done: Verify condition for J5624 (done)
-- J5795 cancelled: J5758 MacBook: install the repaired merge guard in both slots and prove it refuses merges ()
