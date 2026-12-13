@@ -533021,9 +533021,14 @@
           "at": "2026-12-13T18:00Z",
           "by": "relay",
           "what": "condition verification queued: J5804"
+        },
+        {
+          "at": "2026-12-13T18:06Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-13T21:30:00Z"
         }
       ],
-      "remaining_action": "Await J5748 independent acceptance of repaired pre-Create driver (PR #1060 e5afdfee), independent review of Squire v03 guides plus bounded Squire correction + acceptance, and J5744 Simpson white-cravat v03 + independent acceptance",
+      "remaining_action": "Obtain independent receipt-code acceptance and corrected Squire and Simpson starts",
       "for": "claudecode",
       "kind": "image",
       "plain": "Recover the missing surgery picture and fix two character pictures",
@@ -533046,12 +533051,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "NOT MET (verified 2026-12-13T11:50Z by gemini in J5770). J5742 ruling is published on HOS main (PR #1061 merged 08:54Z as 077571d603; P2:08a 506c71b9 KEEP start only). Remaining J5742 gates are still unmet: (1) Pre-Create receipt durability (J5743 -> J5748 FIX PR #1062 OPEN at 957fb597 -> J5754 repair pushed to draft HOS PR #1060 head e5afdfee / still_driver.py df213a8e): HOS PR #1060 is still OPEN (draft, 0 reviews) and J5748 remains blocked (next check 15:30Z) with no independent non-producer Chief acceptance of the repaired driver/helper hashes yet; (2) P4:09b Squire: J5743 guides v03 are on NAS (J5743_squire_guide_v03) and draft PR #1060, but have no independent non-producer review/acceptance and no bounded Squire still Create or acceptance (only rejected v02 031b7501 on NAS); (3) P5:04b Simpson: J5744 remains blocked on J5748 (next check 13:00Z), no v03 still on NAS (only rejected v02 7a2d6cd8), no Flow Create, no independent acceptance. HOS PR #1056 remains OPEN draft (4abfcae6); HOS desk #694 checked through #7671553267, OWB thread #1775 through #7671574247. All J5717/J5668/J5669/J5678/J4643/J4644 and Ben watch holds preserved; no generation or spend.",
-        "check_at": "2026-12-13T19:00:12+00:00",
-        "last_recheck": "J5770",
-        "checked_at": "2026-12-13T11:49:50+00:00",
-        "checked_by": "gemini",
-        "recheck_task": "J5804"
+        "condition": "NOT MET, verified 13 Dec 18:07Z in J5804. PR1061 merged 077571d603: Long 506c71b9 remains KEEP start only. PR1060 OPEN draft at e5afdfeeb136 with zero reviews and only producer J5754 repair comment; exact driver df213a8e and helper aa1a5116 lack independent acceptance; J5748 blocked, next check 21:30Z. Squire guides v03 exist but no accepted corrected start; Simpson J5744 still blocked. NAS original Long/Squire/Simpson hashes independently match 506c71b9/031b7501/7a2d6cd8; no v03 start candidate in J57 folders. PR1056 OPEN draft 4abfcae6. Desk read through 7677069576; no later acceptance found. Preserve J5717/J5668/J5669/J5678/J4643/J4644 and Ben watch; no generation, spend or live change.",
+        "check_at": "2026-12-13T21:30:00Z",
+        "last_recheck": "J5804",
+        "checked_at": "2026-12-13T18:06:04+00:00",
+        "checked_by": "codex"
       },
       "escalated_at": "2026-12-13T08:53Z"
     },
