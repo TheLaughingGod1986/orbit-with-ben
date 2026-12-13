@@ -532392,9 +532392,14 @@
           "at": "2026-12-13T07:51Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: independent Codex review of HOS draft PR1056 (jobs/reviews/J5729/STILLS_RECORD.json). P2:08a recovered with no Create (Flow media 7b021cd6 / gen baa9849a, exact prompt, NAS J5729_recovered_P2_08a_v02 sha 506c71b9). Stale-tile attribution fixed and self-tested. P4:09b v02 sha 031b7501, P5:04b v02 sha 7a2d6cd8 in NAS J5729_corrected_starts_v02; 2 Creates, 0 credits, balance 10030 before/after. Run-1 post-check crash completed with no Create. Producer notes: P4:09b hose neck mid-flask, not at the base; P5:04b black bow tie vs white cravat spec. Not self-accepted."
+        },
+        {
+          "at": "2026-12-13T08:36Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-13T11:00:00Z"
         }
       ],
-      "remaining_action": "Independent Codex review of HOS PR1056",
+      "remaining_action": "Await corrected Squire guide, accounting evidence and white-cravat Simpson start",
       "for": "claudecode",
       "kind": "image",
       "plain": "Recover the missing surgery picture and fix two character pictures",
@@ -532414,7 +532419,12 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "J5742 ruling: P2:08a 506c71b9 accepted start only; P4:09b 031b7501 and P5:04b 7a2d6cd8 FIX. J5743 must deliver source-checked Squire guides and pre-Create accounting persistence/recovery; J5744 delivers white-cravat Simpson v03 after independent driver acceptance. Both corrections require independent acceptance. HOS jobs/reviews/J5742/CHIEF_REVIEW.md; no video or downstream release.",
+        "check_at": "2026-12-13T11:00:00Z"
+      }
     },
     {
       "id": "J5730",
