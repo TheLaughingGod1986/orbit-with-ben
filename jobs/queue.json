@@ -540236,7 +540236,7 @@
     {
       "id": "J5817",
       "title": "Verify condition for J5748",
-      "needs": "any",
+      "needs": "mini",
       "repo": "owb",
       "body": "Verify the waiting condition for J5748: NOT MET (J5797, 13 Dec 15:5xZ): unchanged since J5755. HOS PR1060 still OPEN at head e5afdfeeb136 (still_driver.py SHA256 df213a8e..., base aa1a5116, bound in jobs/reviews/J5743/J5754_BINDING.json), 0 reviews, only comment is the claudecode J5754 repair note (09:17Z); no acceptance commit, branch or review file, and no acceptance job in the queue. STILL MISSING: independent non-producer Chief acceptance of those exact driver/helper hashes (claudecode produced the repair, so it cannot accept). Chief to queue or run that acceptance, then mark J5748 done. J5744 and J5747 remain held; no Create.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5748 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
       "ref": "",
@@ -540256,13 +540256,26 @@
           "at": "2026-12-13T21:31Z",
           "by": "relay",
           "what": "added"
+        },
+        {
+          "at": "2026-12-13T21:31Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-14T00:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Verify readiness: Await receipt durability repair and independent acceptance before releasing correction pictures",
       "kind": "review",
       "recheck_of": "J5748",
       "due": "2026-12-13T22:31:34+00:00",
-      "due_kind": "condition-verification"
+      "due_kind": "condition-verification",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [
