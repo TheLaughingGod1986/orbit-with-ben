@@ -125,6 +125,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5782 | mini | open | – | – | assembly · J5771 corrections: fail closed on archive scan errors and complete test parity | J5771 |
 | J5783 | gemini | open | – | – | 023 sources · for gemini · facts · WW2 023 Seabees: independent v04 changed-line clearance |  |
 | J5784 | mini | open (after J5783) | – | – | 023 script · script · WW2 023 Seabees: align picture cues and consolidate cleared draft |  |
+| J5785 | mini | open | – | – | for claudecode · assembly · Publish completed J5776 Chief ruling via Claude Code |  |
 
 Recently finished:
 
