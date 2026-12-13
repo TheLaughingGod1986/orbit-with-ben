@@ -528559,6 +528559,11 @@
           "at": "2026-12-13T16:00Z",
           "by": "relay",
           "what": "condition verification queued: J5798"
+        },
+        {
+          "at": "2026-12-13T16:06Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-13T22:30:00Z"
         }
       ],
       "remaining_action": "After J5668 acceptance: opening rows <=8 s, answer image by 5 s, music/end-screen shift, combined cue schedule, J5669 handoff",
@@ -528584,12 +528589,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "NOT MET at 04:58Z (J5710): J5668 still blocked, parked for Chief since 04:17Z (32/38 rows need new pixels, separate capped Chief generation decision required per HOS PR1047 MISSING_ROW_REQUEST.md; 6 Part 01 rows deferred under J5663). No corrected cleared scene plates exist or are accepted. Audio + downstream retime map done in HOS PR #1050. Reopen J5678 only after J5668 plates are accepted.",
-        "check_at": "2026-12-13T17:00:11+00:00",
-        "last_recheck": "J5710",
-        "checked_at": "2026-12-13T04:56:56+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5798"
+        "condition": "NOT MET at 16:08Z (J5798): J5668 still blocked (its hold NOT MET at 12:05Z via J5778, next check 18:05Z): J5717 anchors, J5718 stills, J5729, J5730, J5734, J5737, J5744, J5748 all blocked; J5720 anchor review, J5747 Morton and J5752 replacement stills open; no corrected cleared scene window exists for all 38 rows and none accepted. Audio + downstream retime map done in HOS PR #1050 (do not re-record). Reopen J5678 only after J5668 corrected plates are accepted.",
+        "check_at": "2026-12-13T22:30:00Z",
+        "last_recheck": "J5798",
+        "checked_at": "2026-12-13T16:06:48+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
