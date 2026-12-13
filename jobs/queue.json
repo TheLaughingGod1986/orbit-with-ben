@@ -494329,15 +494329,20 @@
           "at": "2026-12-13T10:10Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-13T10:11Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Read HOS rules, REGISTRY.json, readers.py, review_check.py, test_j4682_flow_compatibility.py, J4981 RULING.md/roots.json, and J4983 inventory_result_1210.json"
         }
       ],
-      "remaining_action": "Inspecting rules, existing J4682 registry, J4981 manifest, and J4983 inventory evidence",
+      "remaining_action": "Verifying SHA-256 hashes, imports, and classifications for the 18 live HOS-main scripts",
       "kind": "assembly",
       "plain": "Register 18 merged HOS main scripts in the Flow compatibility registry and prepare a reviewed Round-2 cleanup manifest for stale finished-job worktrees",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-13T10:10Z",
+        "at": "2026-12-13T10:11Z",
         "by": "gemini",
         "plan": [
           "Inspect J4682 registry, J4981 manifest & J4983 evidence",
@@ -494345,7 +494350,8 @@
           "Verify stale worktrees & author roots_r2.json + RULING.md addendum",
           "Run flow compatibility tests, review_check.py & check_all.sh",
           "Open HOS PR, park J5296 for Chief review, and report"
-        ]
+        ],
+        "note": "Read HOS rules, REGISTRY.json, readers.py, review_check.py, test_j4682_flow_compatibility.py, J4981 RULING.md/roots.json"
       },
       "taskKeys": [
         "HOS:008"
