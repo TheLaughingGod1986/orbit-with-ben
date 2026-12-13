@@ -536040,9 +536040,14 @@
           "at": "2026-12-13T11:35Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Verified 83f0d2ff5a still unpushed/unapproved (ahead 1, behind 1002); both OWB and HOS test_email_ratchet pass 8/8 with empty hold lists."
+        },
+        {
+          "at": "2026-12-13T11:36Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Verified J5650 done/accepted (HOS #1058 merged, J5740/J5757 done, OWB #1966 merged, SUPPORT_REQUEST.md still NOT SENT) and Orbit J3012/J3962 still blocked to 2026-12-16T08:45Z (studio_split streak 0, last day 2026-12-11)."
         }
       ],
-      "remaining_action": "Verify HOS J5650/J5740/J5741/J5757/SUPPORT_REQUEST status and Orbit J3012/J3962 studio_split streak",
+      "remaining_action": "Update J2537 hold via jobs.py wait --recheck J5773, close J5773, and post OWB thread report",
       "kind": "review",
       "recheck_of": "J2537",
       "due": "2026-11-18T18:00:00+00:00",
@@ -536056,9 +536061,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-13T11:35Z",
+        "at": "2026-12-13T11:36Z",
         "by": "gemini",
         "plan": [
           "Read thread, rules and job history",
@@ -536066,7 +536071,7 @@
           "Check HOS J5650/support and Orbit J3012/J3962",
           "Update J2537, finish J5773 and report"
         ],
-        "note": "Verified 83f0d2ff5a still unpushed/unapproved (ahead 1, behind 1002); both OWB and HOS test_email_ratchet pass 8/8 with "
+        "note": "Verified J5650 done/accepted (HOS #1058 merged, J5740/J5757 done, OWB #1966 merged, SUPPORT_REQUEST.md still NOT SENT) a"
       }
     },
     {
