@@ -535333,17 +535333,22 @@
           "at": "2026-12-13T10:53Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Live Data API + Studio CDP 9223 + Buffer read complete: rXKIOUoZSGg (Private, 14 Dec, 3 Buffer posts), emKN9xjDswI (Private, 23 Dec, no Buffer), fZRMJoSjkhs (Private, 25 Dec, Related->T3cBBss1F60, Altered=Yes, Chief PASS J4353, no Buffer)."
+        },
+        {
+          "at": "2026-12-13T10:54Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Plan locked (0 collisions, Rule 35 & opening-bg clean): rXKIOUoZSGg 14 Dec -> Sat 16 Jan 11:30Z; fZRMJoSjkhs (032 Titan, Chief PASS J4353, public parent T3cBBss1F60) 25 Dec -> Mon 14 Dec 11:30Z (also prevents 21/25 Dec Titan collision); emKN9xjDswI 23 Dec -> Fri 25 Dec 11:30Z (first free slot after long 23 Dec 18:00Z)."
         }
       ],
-      "remaining_action": "Finalize compliant schedule moves and verify no opening-frame or Buffer conflicts",
+      "remaining_action": "Reschedule rXKIOUoZSGg, fZRMJoSjkhs, and emKN9xjDswI via YouTube Data API and reload-verify in Studio",
       "due": "2026-12-14T10:30:00Z",
       "kind": "studio",
       "plain": "Moves two Betelgeuse Shorts so they don't air before their film, which now comes out on 23 December",
       "urgent": 5,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-13T10:53Z",
+        "at": "2026-12-13T10:54Z",
         "by": "gemini",
         "plan": [
           "Read live YouTube & Buffer schedule",
@@ -535352,7 +535357,7 @@
           "Sync Buffer posts & verify",
           "Update repo records, commit/PR & post lesson-6 report"
         ],
-        "note": "Live Data API + Studio CDP 9223 + Buffer read complete: rXKIOUoZSGg (Private, 14 Dec, 3 Buffer posts), emKN9xjDswI (Priv"
+        "note": "Plan locked (0 collisions, Rule 35 & opening-bg clean): rXKIOUoZSGg 14 Dec -> Sat 16 Jan 11:30Z; fZRMJoSjkhs (032 Titan,"
       },
       "taskKeys": [
         "OWB:029",
