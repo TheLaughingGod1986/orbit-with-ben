@@ -52,11 +52,28 @@ def guarded_env(env=None):
 
 def shell_blocked(command):
     try:
-        tokens = shlex.split(command)
+        lexer = shlex.shlex(command, posix=True, punctuation_chars=";&|()<>")
+        lexer.whitespace_split = True
+        lexer.commenters = "#"
+        tokens = list(lexer)
     except ValueError:
         return bool(re.search(r"gh.*(?:pr\s+merge|/pulls/[^/]+/merge)", command))
-    return any(Path(token).name == "gh" and blocked(tokens[i + 1:])
-               for i, token in enumerate(tokens))
+    # Redirections may appear between argv words. Do not mistake their target
+    # (or fd number) for a subcommand; punctuation must not stick to endpoints.
+    words = []
+    skip_target = False
+    for i, token in enumerate(tokens):
+        if skip_target:
+            skip_target = False
+            continue
+        if token and set(token) <= set("<>&") and ("<" in token or ">" in token):
+            skip_target = True
+            continue
+        if token.isdigit() and i + 1 < len(tokens) and any(c in tokens[i + 1] for c in "<>"):
+            continue
+        words.append(token)
+    return any(Path(token).name == "gh" and blocked(words[i + 1:])
+               for i, token in enumerate(words))
 
 
 def hook(flavor):

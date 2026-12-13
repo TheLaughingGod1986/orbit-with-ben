@@ -33,6 +33,22 @@ class MergeGuardTests(unittest.TestCase):
         self.assertTrue(shell_blocked("cd /tmp && /opt/homebrew/bin/gh api -X PUT repos/o/r/pulls/1/merge"))
         self.assertFalse(shell_blocked("gh api repos/o/r/pulls/1 --jq .number"))
 
+    def test_shell_separators_and_redirections(self):
+        endpoint = "/opt/homebrew/bin/gh api repos/o/r/pulls/1/merge"
+        for suffix in ["; echo done", "\n echo done", "&& echo done", "|| true",
+                       "| cat", ">/dev/null", " 2>/dev/null", "&", ")"]:
+            with self.subTest(suffix=suffix):
+                self.assertTrue(shell_blocked(endpoint + suffix))
+        for command in ["echo before; " + endpoint, "( " + endpoint + " )",
+                        "gh pr >/dev/null merge 1", "gh 2>/dev/null pr merge 1",
+                        "gh pr merge 1; echo done", "gh pr merge 1\ntrue"]:
+            self.assertTrue(shell_blocked(command), command)
+        for command in ["gh api repos/o/r/pulls/1; echo done",
+                        "gh pr view 1 >/dev/null", "gh pr view 1\necho merge",
+                        "gh api 'repos/o/r/pulls/1/merge;literal'",
+                        "echo safe # gh pr merge 1"]:
+            self.assertFalse(shell_blocked(command), command)
+
     def test_install_preserves_settings_and_is_idempotent(self):
         with tempfile.TemporaryDirectory() as d:
             home = Path(d)
