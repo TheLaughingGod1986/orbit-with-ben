@@ -541087,9 +541087,14 @@
           "at": "2026-12-13T22:41Z",
           "by": "relay",
           "what": "condition verification queued: J5830"
+        },
+        {
+          "at": "2026-12-13T22:49Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-14T02:45:00Z"
         }
       ],
-      "remaining_action": "Await the request-filter correction in J5829, then review its evidence before merge",
+      "remaining_action": "Await J5829 completion (CI checks on PR #1068 head 319f9469) and Chief code review before merge",
       "kind": "assembly",
       "plain": "Make the unused hosted History of Science app show a safe holding page",
       "progress": {
@@ -541110,10 +541115,12 @@
         "HOS:000"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Chief REQUEST CHANGES on HOS PR 1068 head 006dc15d, ruling issuecomment-7681861140: matcher bypasses favicon/static path and method restrictions. J5829 must supply the corrected PR head and passing assertion-based HTTP evidence, then Chief reviews before merge. No deployment. J5829 is ready now; this time is a verification backstop only.",
-        "check_at": "2026-12-13T23:41:30+00:00",
-        "recheck_task": "J5830"
+        "type": "input",
+        "condition": "J5829 (claimed by claudecode) pushed corrected HOS PR #1068 head 319f94694bf45899dc3dd8a0c3cda2839ec4c47e with worker evidence (issuecomment-7681984720), but PR tests check is still IN_PROGRESS, J5829 has not finished/reported to Chief, and Chief (Codex) has not reviewed or approved the corrected head after REQUEST CHANGES (issuecomment-7681861140). No deployment.",
+        "check_at": "2026-12-14T02:45:00Z",
+        "last_recheck": "J5830",
+        "checked_at": "2026-12-13T22:49:56+00:00",
+        "checked_by": "gemini"
       }
     },
     {
