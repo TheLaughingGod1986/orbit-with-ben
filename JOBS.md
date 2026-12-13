@@ -121,6 +121,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5771 | mini | blocked | claudecode | – | assembly · J5768 follow-up: repair posted-state tests and tighten archive preflight | J5768 |
 | J5775 | gemini | open | – | – | 023 sources · for gemini · facts · WW2 023 Seabees: independent v03 claims clearance after Chief FIX |  |
 | J5776 | mini | open (after J5775) | – | – | 023 script · script · WW2 023 Seabees: consolidated v04 after independent claims check |  |
+| J5777 | mini | open | – | – | review · Verify condition for J5288 |  |
+| J5778 | mini | open | – | – | review · Verify condition for J5668 |  |
+| J5779 | mini | open | – | – | review · Verify condition for J5717 |  |
+| J5780 | mini | open | – | – | review · Verify condition for J5730 |  |
 
 Recently finished:
 

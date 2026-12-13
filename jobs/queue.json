@@ -1,5 +1,5 @@
 {
-  "next_id": 5777,
+  "next_id": 5781,
   "jobs": [
     {
       "id": "J0001",
@@ -493684,6 +493684,11 @@
           "at": "2026-12-13T12:01Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-14T12:00:00Z"
+        },
+        {
+          "at": "2026-12-13T12:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J5777"
         }
       ],
       "remaining_action": "Obtain independent claims findings and the consolidated Seabees revision, then review script lock",
@@ -493719,7 +493724,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Chief FIX at 9495f0ecc2 must be privacy-published via Claude Code; J5775 independent v03 claims check and dependent J5776 v04 revision must be delivered before renewed lock review. No merge, lock or VO.",
-        "check_at": "2026-12-14T12:00:00Z"
+        "check_at": "2026-12-13T13:01:34+00:00",
+        "recheck_task": "J5777"
       }
     },
     {
@@ -527553,6 +527559,11 @@
           "at": "2026-12-13T05:46Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-13T12:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J5778"
         }
       ],
       "remaining_action": "J5713: four starts accepted; await J5717/J5718/J5719 and independent J5720/J5721/J5722. All38 scene corrections still incomplete.",
@@ -527580,10 +527591,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET at 05:47Z (J5723): J5707 ruling (PR1945), J5711 (12 zero-credit stills, HOS PR1052) and J5712 (v03 bindings, HOS PR1053) are done, and J5713 review (PR1948) accepted 4 starts, 8 FIX, bindings accepted. But follow-ups J5717 (7 character anchors), J5718 (8 corrected stills), J5719 (video evidence for 4 starts) and independent J5720/J5721/J5722 are all still open; no video is authorised or made; no corrected scene window exists for any of the 38 rows; 6 opening rows still under J5663/J5678. Reopen J5668 only after all 38 row deliverables/proposals exist and are independently accepted.",
-        "check_at": "2026-12-13T12:00:00Z",
+        "check_at": "2026-12-13T13:01:34+00:00",
         "last_recheck": "J5723",
         "checked_at": "2026-12-13T05:45:56+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5778"
       },
       "escalated_at": "2026-12-13T05:46Z"
     },
@@ -531773,6 +531785,11 @@
           "at": "2026-12-13T07:13Z",
           "by": "macbook-2",
           "what": "condition recorded; next verification 2026-12-13T12:00:00Z"
+        },
+        {
+          "at": "2026-12-13T12:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J5779"
         }
       ],
       "remaining_action": "J5729 recovers Long (P2:08a) without Create and corrects Squire (P4:09b) and Simpson (P5:04b); independent Chief acceptance completes the seven starts",
@@ -531798,10 +531815,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET at 07:11Z (J5732, PR #1958): J5729 (recover P2:08a without Create, correct P4:09b/P5:04b) is still open/unclaimed; no J5729 PR, NAS files, hashes, or independent Chief acceptance exist. Wait for J5729 publication with exact hashes and independent Chief acceptance (four originals already accepted under PR1954; no blind repeat review).",
-        "check_at": "2026-12-13T12:00:00Z",
+        "check_at": "2026-12-13T13:01:34+00:00",
         "last_recheck": "J5732",
         "checked_at": "2026-12-13T07:13:03+00:00",
-        "checked_by": "macbook-2"
+        "checked_by": "macbook-2",
+        "recheck_task": "J5779"
       }
     },
     {
@@ -532867,6 +532885,11 @@
           "at": "2026-12-13T09:16Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-13T12:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J5780"
         }
       ],
       "remaining_action": "Await corrected Morton picture and independent acceptance; two Wells starts accepted",
@@ -532892,7 +532915,8 @@
       "hold": {
         "type": "dependency",
         "condition": "J5746 ruling: accept exact P3:03b 2b2509c3 and P3:04b b6e2c848 starts only; P3:06a cc2161ec FIX (opaque mouthpiece and exit-facing composition). J5747 must deliver corrected Morton after independent J5743 driver acceptance and published J5746 ruling; independent still acceptance required before closing parent or releasing descendants. No video/stage PASS.",
-        "check_at": "2026-12-13T12:00:00Z"
+        "check_at": "2026-12-13T13:01:34+00:00",
+        "recheck_task": "J5780"
       },
       "escalated_at": "2026-12-13T09:16Z"
     },
@@ -536389,6 +536413,130 @@
       "remaining_action": "Apply the independent fact check and Chief repairs in one Seabees revision",
       "kind": "script",
       "plain": "Fixing the remaining Seabees script and picture-plan problems"
+    },
+    {
+      "id": "J5777",
+      "title": "Verify condition for J5288",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5288: Chief FIX at 9495f0ecc2 must be privacy-published via Claude Code; J5775 independent v03 claims check and dependent J5776 v04 revision must be delivered before renewed lock review. No merge, lock or VO.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5288 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-13T12:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T12:01Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Obtain independent claims findings and the consolidated Seabees revision, then review script lock",
+      "kind": "review",
+      "recheck_of": "J5288",
+      "due": "2026-12-13T12:00:00+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5778",
+      "title": "Verify condition for J5668",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5668: NOT MET at 05:47Z (J5723): J5707 ruling (PR1945), J5711 (12 zero-credit stills, HOS PR1052) and J5712 (v03 bindings, HOS PR1053) are done, and J5713 review (PR1948) accepted 4 starts, 8 FIX, bindings accepted. But follow-ups J5717 (7 character anchors), J5718 (8 corrected stills), J5719 (video evidence for 4 starts) and independent J5720/J5721/J5722 are all still open; no video is authorised or made; no corrected scene window exists for any of the 38 rows; 6 opening rows still under J5663/J5678. Reopen J5668 only after all 38 row deliverables/proposals exist and are independently accepted.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5668 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-13T12:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T12:01Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: J5713: four starts accepted; await J5717/J5718/J5719 and independent J5720/J5721/J5722. All38 scene corrections still incomplete.",
+      "kind": "review",
+      "recheck_of": "J5668",
+      "due": "2026-12-13T13:01:34+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5779",
+      "title": "Verify condition for J5717",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5717: NOT MET at 07:11Z (J5732, PR #1958): J5729 (recover P2:08a without Create, correct P4:09b/P5:04b) is still open/unclaimed; no J5729 PR, NAS files, hashes, or independent Chief acceptance exist. Wait for J5729 publication with exact hashes and independent Chief acceptance (four originals already accepted under PR1954; no blind repeat review).. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5717 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-13T12:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T12:01Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: J5729 recovers Long (P2:08a) without Create and corrects Squire (P4:09b) and Simpson (P5:04b); independent Chief acceptance completes the seven starts",
+      "kind": "review",
+      "recheck_of": "J5717",
+      "due": "2026-12-13T13:01:34+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5780",
+      "title": "Verify condition for J5730",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5730: J5746 ruling: accept exact P3:03b 2b2509c3 and P3:04b b6e2c848 starts only; P3:06a cc2161ec FIX (opaque mouthpiece and exit-facing composition). J5747 must deliver corrected Morton after independent J5743 driver acceptance and published J5746 ruling; independent still acceptance required before closing parent or releasing descendants. No video/stage PASS.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5730 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-13T12:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T12:01Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await corrected Morton picture and independent acceptance; two Wells starts accepted",
+      "kind": "review",
+      "recheck_of": "J5730",
+      "due": "2026-12-13T13:01:34+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
