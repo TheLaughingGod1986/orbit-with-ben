@@ -113,12 +113,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5801 | mini | blocked | codex | – | for codex · assembly · GPT 6.3 in Codex: read its exact id, smoke-test it, compare on one code task, propose where it goes |  |
 | J5818 | mini | open | – | – | 020 thumbs · for codex · thumb · J5647: rebuild Jupiter and Andromeda challengers |  |
 | J5819 | mini | open (after J5818) | – | – | review · J5647: independent review of rebuilt Jupiter and Andromeda thumbnails |  |
-| J5823 | mini | claimed | claudecode | 2026-12-14T00:19Z | review · Verify condition for J5734 |  |
 | J5824 | mini | open | – | – | review · Verify condition for J5744 |  |
 | J5825 | mini | open (after J5788) | – | – | assembly · HOS Content Ops: implement database-free holding mode and hosted dry-run guard | https://github.com/TheLaughingGod1986/history-of-science/pull/1066#issuecomment-7681518385 |
 
 Recently finished:
 
+- J5823 done: Verify condition for J5734 (done)
 - J5822 done: Verify condition for J5737 (Verified PR1976 remains OPEN/unmerged at 0a55c48c0dc1e55556fe02d2a926b89e87f69533. J5737 hold updated with --recheck J5822, next 2026-12-13T23:01:41Z. J5752 remains dependent on J5737. No generation, spend or film-stage PASS.)
 - J5821 done: Verify condition for J5624 (done)
 - J5820 done: Publish completed J5647 Chief thumbnail decision (No push needed: J5647 decision 68384e4aa7 was already published as PR #1984 (https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1984), merged to main as 81ad2eb94c under the acct-...@example.invalid role identity (author and committer). One-file diff (DECISION.md, 35 lines) checked: no private data. J5647 itself is left open for Chief acceptance; J5818/J5819 untouched.)
@@ -128,4 +128,3 @@ Recently finished:
 - J5814 done: Verify condition for J4505 (done)
 - J5813 done: Verify condition for J5718 (done)
 - J5812 done: Verify condition for J5730 (J5730 condition verified NOT MET at 19:25Z; hold kept via wait --type input --recheck J5812 --check-at 2026-12-14T01:30:00Z. HOS PR1060 OPEN at e5afdfeeb136, 0 reviews; J5748 independent acceptance still blocked (no acceptance job queued, Chief to queue or run it); J5747 corrected Morton v02 still open, no Create; v02 still acceptance not started. No Create, no spend.)
-- J5811 done: Verify condition for J3579 (NOT MET: J3579 stays held. J4101 verdict done 10 Dec keeps the FOH Shorts pause until the J5380 review (19 Dec); J3823 (008 VO) held on a red lane until 19 Dec 17:05Z, no VO or air date. Hold recorded with next check 19 Dec 18:00Z.)
