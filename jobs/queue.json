@@ -540975,19 +540975,32 @@
           "at": "2026-12-13T22:23Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T22:23Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Build and test the approved holding page and hosted publishing guard, then return the code for review",
+      "remaining_action": "Reading HOS Content Ops proxy, layout and env code",
       "kind": "assembly",
       "plain": "Make the unused hosted History of Science app show a safe holding page",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-13T22:23Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read code",
+          "Holding guard + layout",
+          "Dry-run guard",
+          "Tests + checks",
+          "PR + Chief review"
+        ]
+      },
+      "taskKeys": [
+        "HOS:000"
+      ]
     }
   ],
   "focus": [
