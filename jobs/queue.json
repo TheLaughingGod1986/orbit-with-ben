@@ -526848,6 +526848,11 @@
           "at": "2026-12-13T04:38Z",
           "by": "relay",
           "what": "condition verification queued: J5708"
+        },
+        {
+          "at": "2026-12-13T04:40Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-13T16:00:00Z"
         }
       ],
       "remaining_action": "Await the revised scene request in J5706 and its explicit Chief decision in J5707 before production",
@@ -526874,9 +526879,11 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "Chief FIX recorded in commit 945f40436d: generation request lacks exact accepted starts, row-specific reference comparisons and live pricing; correct Lister spray exception and native-frame coverage. Await J5706 revised packet then J5707 Chief decision. Original production remains incomplete; six opening rows stay under J5663/J5678. No generation or spend approved.",
-        "check_at": "2026-12-13T05:38:41+00:00",
-        "recheck_task": "J5708"
+        "condition": "Verified 2026-12-13T04:40Z (J5708): CONDITION NOT MET. Chief FIX in commit 945f40436d (OWB PR #1943, HOS desk #7665970224) stands; HOS PR #1047 remains draft/open (9fe99035) with no v02 request PR. J5706 is in progress (claimed by claudecode, step 1/6) and J5707 Chief decision remains open/unclaimed after J5706. Six Part 01 opening rows stay deferred under J5663/J5678 (J5678 open after J5677). Zero corrected media exist; no generation or spend approved.",
+        "check_at": "2026-12-13T16:00:00Z",
+        "last_recheck": "J5708",
+        "checked_at": "2026-12-13T04:40:15+00:00",
+        "checked_by": "gemini"
       }
     },
     {
