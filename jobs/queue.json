@@ -529879,13 +529879,25 @@
           "at": "2026-12-13T04:20Z",
           "by": "codex",
           "what": "reopened: Chief reviewed and merged HOS PR1046; reclaim publication job solely to record completed ruling and J5705 follow-up."
+        },
+        {
+          "at": "2026-12-13T04:21Z",
+          "by": "codex",
+          "what": "rerouted to codex: Publication already completed by claudecode; elected Chief claims only its reviewed merge/completion record."
         }
       ],
       "remaining_action": "Privacy-review and publish J5702's commit, then park the PR for merge",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "publish_key": "hos@155017a954",
-      "mini_only": true
+      "mini_only": true,
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "open",
+        "by": ""
+      }
     },
     {
       "id": "J5705",
