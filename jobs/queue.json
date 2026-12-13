@@ -532449,20 +532449,32 @@
           "at": "2026-12-13T07:21Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T07:21Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Check the four newly accepted starts and return a guarded video plan without generating",
+      "remaining_action": "Reading J5718 still decisions and J5719 preparation guards",
       "for": "claudecode",
       "kind": "review",
       "plain": "Prepare the next four surgery scenes for animation review",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-13T07:21Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read decisions + J5719 guards",
+          "Verify NAS hashes + crops",
+          "Locked Flow read",
+          "Manifest + PR"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5736",
