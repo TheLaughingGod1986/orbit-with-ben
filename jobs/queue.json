@@ -1,5 +1,5 @@
 {
-  "next_id": 5791,
+  "next_id": 5792,
   "jobs": [
     {
       "id": "J0001",
@@ -493717,6 +493717,11 @@
           "at": "2026-12-13T13:13Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-14T12:00:00Z"
+        },
+        {
+          "at": "2026-12-13T13:14Z",
+          "by": "relay",
+          "what": "condition verification queued: J5791"
         }
       ],
       "remaining_action": "Complete independent claims clearance and picture-cue corrections, then review the final Seabees script",
@@ -493752,7 +493757,8 @@
       "hold": {
         "type": "dependency",
         "condition": "J5781 publication MET: PR 1971 merged as 119ff53d00534f0b0256cc7cbfb40be6261de2f8; Chief KEEP at thread 7672896191. J5775 delivered FIX and J5776 v04 has a further FIX. Remain held for existing J5783 independent changed-line clearance, dependent J5784 consolidated correction, then elected-Chief final script review. No lock, VO or production release; retain 30 Dec voice restriction.",
-        "check_at": "2026-12-14T12:00:00Z"
+        "check_at": "2026-12-13T14:14:53+00:00",
+        "recheck_task": "J5791"
       }
     },
     {
@@ -537594,6 +537600,37 @@
         "HOS:008",
         "HOS:009"
       ]
+    },
+    {
+      "id": "J5791",
+      "title": "Verify condition for J5288",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5288: J5781 publication MET: PR 1971 merged as 119ff53d00534f0b0256cc7cbfb40be6261de2f8; Chief KEEP at thread 7672896191. J5775 delivered FIX and J5776 v04 has a further FIX. Remain held for existing J5783 independent changed-line clearance, dependent J5784 consolidated correction, then elected-Chief final script review. No lock, VO or production release; retain 30 Dec voice restriction.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5288 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-13T13:14Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T13:14Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Complete independent claims clearance and picture-cue corrections, then review the final Seabees script",
+      "kind": "review",
+      "recheck_of": "J5288",
+      "due": "2026-12-13T12:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
