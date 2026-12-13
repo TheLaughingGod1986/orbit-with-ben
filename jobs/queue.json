@@ -385036,9 +385036,14 @@
           "at": "2026-12-13T16:11Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J4115; starting read-only 14-day readback of T049 on h8HGfyShEHI"
+        },
+        {
+          "at": "2026-12-13T16:12Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Read T049 experiment 3 on OWB h8HGfyShEHI via CDP 9223: FINISHED (COMPLETED, 1795965236..1797175641), NOT_ENOUGH_DATA, selectedArm=ARM_1; metadata & maxresdefault unchanged"
         }
       ],
-      "remaining_action": "Inspecting sibling readbacks and Studio CDP browser for OWB h8HGfyShEHI",
+      "remaining_action": "Capturing A/B test report modal text and screenshot, then verifying post-reload unchanged state",
       "due": "2026-12-13T18:00:00Z",
       "kind": "studio",
       "plain": "Read back 14-day T049 Sun thumbnail test result on h8HGfyShEHI",
@@ -385046,9 +385051,9 @@
         "OWB:022"
       ],
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-13T16:11Z",
+        "at": "2026-12-13T16:12Z",
         "by": "gemini",
         "plan": [
           "Read T049 experiment 3 in Studio",
@@ -385056,7 +385061,7 @@
           "Update THUMB_LEDGER.json, verdict and open PR",
           "Post report to studio thread"
         ],
-        "note": "Claimed J4115; starting read-only 14-day readback of T049 on h8HGfyShEHI"
+        "note": "Read T049 experiment 3 on OWB h8HGfyShEHI via CDP 9223: FINISHED (COMPLETED, 1795965236..1797175641), NOT_ENOUGH_DATA, s"
       }
     },
     {
