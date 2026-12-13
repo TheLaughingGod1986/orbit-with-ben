@@ -535106,10 +535106,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2026-12-13T11:23Z",
-      "eta": "2026-12-13T13:23Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T10:11Z",
       "result": "",
@@ -535163,6 +535163,11 @@
           "at": "2026-12-13T11:31Z",
           "by": "codex",
           "what": "step 2 of 4 done: Committed 43d8c9db06: added Gemini native PreToolUse hook after actual skip-mode bypass; offline merge/API refusals and read control now pass. Codex native checks pass too. Final related suite 176 tests PASS. Cursor mock startup protocol incomplete, so no Cursor acceptance; review, merge and launcher rollout remain."
+        },
+        {
+          "at": "2026-12-13T11:32Z",
+          "by": "codex",
+          "what": "released: Clean checkpoint 43d8c9db06 in /Volumes/MiniWork/scratch/J5761-wt (codex/J5761-fix), fast-forwarded PR #1965 codex/J5758-guard. Gemini native hook repaired and installed with private backups; offline Gemini and Codex merge/API refusals plus read controls verified. 176 related tests PASS; previous full-suite sandbox lock failures explained by 9-test successful unsandboxed rerun. Remaining Cursor native proof needs local fake protobuf/stream protocol; no acceptance from startup-only probe. Then new-head CI, elected-Chief review/local role merge, and shared launcher/helper deployment verification. Receipt and repeatable probes: jobs/reviews/J5761. No merge, rollout acceptance, spend or live changes; J5758 remains held."
         }
       ],
       "remaining_action": "Finish Cursor native proof, obtain review and deploy corrected launchers",
