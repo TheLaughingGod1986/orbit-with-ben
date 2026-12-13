@@ -538072,13 +538072,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-13T15:16Z",
-      "eta": "2026-12-13T17:16Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-13T15:15Z",
-      "result": "",
+      "result": "parked for Chief: J5794 duplicates completed J5761 (PR #1965 locally role-merged as 98a397cdef, Rules CI 49108819013 SUCCESS, per-CLI receipts in jobs/reviews/J5761/) and J5795 duplicates completed J5762 (PR #1972 merged as 731702068f, jobs/reviews/J5762/). Independently re-verified all 4 items on main and live Mini (shell_blocked 9/9 PASS; 180 local tests PASS; main Rules CI 49119063303 SUCCESS; install dry-run changed=[]; live relay PATH resolves gh to scripts/agent-bin/gh; probe_launchers PASS; live Gemini PreToolUse hook blocked merge command in-session; installed hooks + codex execpolicy + wrapper PASS; browser-button limit documented). Kept blocked so duplicate J5795 does not dispatch before Chief closes J5794, J5795, and parent J5758.",
       "history": [
         {
           "at": "2026-12-13T15:15Z",
@@ -538114,6 +538114,11 @@
           "at": "2026-12-13T15:21Z",
           "by": "gemini",
           "what": "step 4 of 4 done: Compiled verification report and parking J5794 for Chief review (duplicate of completed J5761 / PR #1965 98a397cdef; J5795 duplicates completed J5762 / PR #1972 731702068f)."
+        },
+        {
+          "at": "2026-12-13T15:21Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: J5794 duplicates completed J5761 (PR #1965 locally role-merged as 98a397cdef, Rules CI 49108819013 SUCCESS, per-CLI receipts in jobs/reviews/J5761/) and J5795 duplicates completed J5762 (PR #1972 merged as 731702068f, jobs/reviews/J5762/). Independently re-verified all 4 items on main and live Mini (shell_blocked 9/9 PASS; 180 local tests PASS; main Rules CI 49119063303 SUCCESS; install dry-run changed=[]; live relay PATH resolves gh to scripts/agent-bin/gh; probe_launchers PASS; live Gemini PreToolUse hook blocked merge command in-session; installed hooks + codex execpolicy + wrapper PASS; browser-button limit documented). Kept blocked so duplicate J5795 does not dispatch before Chief closes J5794, J5795, and parent J5758."
         }
       ],
       "remaining_action": "Await Chief disposition on duplicate J5794/J5795 and parent J5758",
