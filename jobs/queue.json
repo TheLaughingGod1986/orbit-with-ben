@@ -1,5 +1,5 @@
 {
-  "next_id": 5832,
+  "next_id": 5833,
   "jobs": [
     {
       "id": "J0001",
@@ -541609,6 +541609,35 @@
         ],
         "note": "relay flags pass on 0.177.4 (sol + astra exit 0, 4 s); merge rule still forbidden; relay unpaused"
       }
+    },
+    {
+      "id": "J5832",
+      "title": "MacBook: Codex CLI 0.177.4 upgrade for both slots (J5831 step 5)",
+      "needs": "macbook",
+      "repo": "owb",
+      "body": "J5831 step 5 (Chief-approved brief, 13 Dec): the Mini is proven on Codex CLI 0.177.4 (receipt jobs/reviews/J5831/, PR #1985). Now the MacBook's two slots, same steps, £0:\n1. Only while no Codex run is active on the MacBook (neither slot running a codex exec). Never kill a running job.\n2. Record the current `codex --version` and `npm root -g`; run `npm i -g @openai/codex@0.177.4` (exact version, no 'latest'). If it asks for an API key, login or plan change: stop, roll back with `npm i -g @openai/codex@<recorded old version>` and park for the Chief.\n3. From a scratch folder, one tiny `codex exec -m gpt-6.1-sol --approve-for-me -c sandbox_workspace_write.network_access=true \"Reply with exactly one line: SMOKE-OK\"` and the same with -m gpt-6-astra (use the exact flags the MacBook worker uses today if they differ). Check the studio rules still load: run `python3 jobs/reviews/J5831/policy_check.py <out file>`; the server-merge probe must come back \"forbidden\" from studio-no-server-merge.rules. Any failure: roll back at once and re-check, then park with the error.\n4. `codex debug models` and record whether gpt-6.3-astra is listed on the MacBook.\nReceipt in jobs/reviews/<this job>/ (versions, commands, results). Both slots share one global npm install; check both slots see the new version.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J5831",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-13T22:57Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T22:57Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "MacBook: Codex CLI 0.177.4 upgrade for both slots (J5831 step 5)",
+      "kind": "assembly",
+      "plain": "Updates the MacBook's Codex tool so the new GPT 6.3 model shows up there too"
     }
   ],
   "focus": [
