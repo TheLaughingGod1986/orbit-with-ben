@@ -532231,10 +532231,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-13T08:17Z",
+      "eta": "2026-12-13T10:17Z",
       "created_by": "codex",
       "created_at": "2026-12-13T06:41Z",
       "result": "",
@@ -532293,6 +532293,11 @@
           "at": "2026-12-13T08:16Z",
           "by": "codex",
           "what": "rerouted to codex on gpt-6.1-sol: Studio collection already completed by Gemini; remaining work is queue closure of the elected Chief acceptance and merged PR 1957. Route to codex solely for that closure, no repeat Studio read."
+        },
+        {
+          "at": "2026-12-13T08:17Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Awaiting elected Chief review and merge of PR #1957",
@@ -532308,7 +532313,15 @@
       },
       "for": "codex",
       "model": "gpt-6.1-sol",
-      "urgent": 4
+      "urgent": 4,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-13T08:17Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J5729",
