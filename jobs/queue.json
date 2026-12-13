@@ -541583,17 +541583,22 @@
           "at": "2026-12-13T22:54Z",
           "by": "claudecode",
           "what": "step 2 of 5 done: Codex idle, relay paused; 0.160.0 -> 0.177.4 installed (npm global ~/.npm-global)"
+        },
+        {
+          "at": "2026-12-13T22:55Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: relay flags pass on 0.177.4 (sol + astra exit 0, 4 s); merge rule still forbidden; relay unpaused"
         }
       ],
-      "remaining_action": "Testing the relay's exact codex exec flags on 0.177.4",
+      "remaining_action": "Record model list, release J5801, write receipt",
       "due": "2026-12-14T12:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Updates the Codex app on the Mac mini so the new GPT 6.3 model becomes available, with an undo if anything breaks",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-13T22:54Z",
+        "at": "2026-12-13T22:55Z",
         "by": "claudecode",
         "plan": [
           "Check Codex idle + pause relay",
@@ -541602,7 +541607,7 @@
           "Record model list + release J5801",
           "Receipt + MacBook job"
         ],
-        "note": "Codex idle, relay paused; 0.160.0 -> 0.177.4 installed (npm global ~/.npm-global)"
+        "note": "relay flags pass on 0.177.4 (sol + astra exit 0, 4 s); merge rule still forbidden; relay unpaused"
       }
     }
   ],
