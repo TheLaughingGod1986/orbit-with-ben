@@ -533770,6 +533770,11 @@
           "at": "2026-12-13T22:16Z",
           "by": "relay",
           "what": "condition verification queued: J5823"
+        },
+        {
+          "at": "2026-12-13T22:20Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-14T04:30:00Z"
         }
       ],
       "remaining_action": "Correct the four geometry guides in J5737, then independently review them",
@@ -533794,12 +533799,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "MET, Chief to close (J5799, 16:1xZ): J5737 corrected all three J5734 FIX items in v02 (PR1959 head 848565a1; NAS J5737_geometry_guides_v02, v01 kept). Codex, as independent non-producer Chief, ACCEPTED v02 in jobs/reviews/J5737/CHIEF_REVIEW.md at commit 0a55c48c0d (09:03Z) and queued J5752 for the four v03 stills. That ruling says J5734 is not reopened, so it is superseded: no rework left. NOTE: the ruling commit is only on the local Mini branch codex/j5737-chief-review (/Volumes/MiniWork/scratch/j5737-chief-review, not on origin); push it with PR1961. Chief: jobs.py done J5734 --agent codex --note \"superseded by J5737 v02 ACCEPT 0a55c48c0d + J5752\" --git. All film holds stay as they are.",
-        "check_at": "2026-12-13T23:16:48+00:00",
-        "last_recheck": "J5799",
-        "checked_at": "2026-12-13T16:03:00+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5823"
+        "condition": "MET, Chief to close (J5823, 22:2xZ): J5737 corrected all three J5734 FIX items in v02 (PR1959 head 848565a1, OPEN). Codex as independent non-producer Chief ACCEPTED v02 in jobs/reviews/J5737/CHIEF_REVIEW.md at 0a55c48c0d; that commit is now on origin as PR1976 (codex/j5737-chief-review, head 0a55c48c, OPEN, not on main; PR1961 is a different J5734 review PR at ff3ed5da, also OPEN). Ruling line 19: J5734 not reopened, follow-up J5752 (open) carries the v03 stills, so J5734 is superseded with no rework left. Chief: merge PR1976, then jobs.py done J5734 --agent codex --note \"superseded by J5737 v02 ACCEPT 0a55c48c0d (PR1976) + J5752\" --git. All film holds stay as they are.",
+        "check_at": "2026-12-14T04:30:00Z",
+        "last_recheck": "J5823",
+        "checked_at": "2026-12-13T22:20:22+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-13T08:21Z"
     },
