@@ -535005,9 +535005,14 @@
           "at": "2026-12-13T10:12Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-13T18:00:00Z"
+        },
+        {
+          "at": "2026-12-13T12:51Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-13T18:00:00Z"
         }
       ],
-      "remaining_action": "Complete guard repair and MacBook verification; publish the ruling through Claude Code",
+      "remaining_action": "Finish publication of the original guard review, then close the parent task",
       "due": "2026-12-14T12:00:00Z",
       "kind": "assembly",
       "plain": "Stops the agents merging through GitHub's own button, which puts Ben's email on the public history",
@@ -535021,7 +535026,7 @@
       },
       "hold": {
         "type": "dependency",
-        "condition": "Chief FIX: PR 1965 is not approved to merge. Await J5761 repair, green CI and accepted Mini runtime evidence; then J5762 accepted receipts for both MacBook slots; plus privacy-reviewed publication of ruling 730e5a67a4. Chief verifies before closure.",
+        "condition": "J5761 repair and Mini evidence accepted; J5762 both MacBook slots accepted and PR 1972 merged at 731702068f. Remaining dependency: J5764, Chief review/local role merge of PR 1968 publishing original J5758 ruling 730e5a67a4. Verify that publication then close original J5758; no further guard rollout work or Ben decision required.",
         "check_at": "2026-12-13T18:00:00Z"
       }
     },
