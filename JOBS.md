@@ -119,7 +119,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5764 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5758 via Claude Code after privacy review (730e5a67a4) |  |
 | J5768 | mini | blocked | claudecode | – | assembly · J5296 corrections: unique archive destinations and resolve production-gate evidence | J5296 |
 | J5771 | mini | blocked | claudecode | – | assembly · J5768 follow-up: repair posted-state tests and tighten archive preflight | J5768 |
-| J5775 | gemini | open | – | – | 023 sources · for gemini · facts · WW2 023 Seabees: independent v03 claims clearance after Chief FIX |  |
+| J5775 | gemini | claimed | gemini | 2026-12-13T14:06Z | 023 sources · for gemini · facts · WW2 023 Seabees: independent v03 claims clearance after Chief FIX |  |
 | J5776 | mini | open (after J5775) | – | – | 023 script · script · WW2 023 Seabees: consolidated v04 after independent claims check |  |
 | J5779 | mini | open | – | – | review · Verify condition for J5717 |  |
 | J5780 | mini | open | – | – | review · Verify condition for J5730 |  |
