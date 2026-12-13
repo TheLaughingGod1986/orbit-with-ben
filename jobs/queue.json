@@ -533576,6 +533576,11 @@
           "at": "2026-12-13T09:10Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-13T14:00:00Z"
+        },
+        {
+          "at": "2026-12-13T09:24Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-13T13:00:00Z"
         }
       ],
       "remaining_action": "Wait for crash-durability repair and independent acceptance before making the Simpson correction",
@@ -533591,9 +533596,12 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "J5748 verdict FIX: PR1060 driver 582fb928 lacks parent-directory fsync before Create. Await repaired code and separate independent non-producer acceptance of exact code/helper hashes. J5742 ruling publication already verified by J5745; preserve every other brief guard. J5748 completion or publication is NOT acceptance. No Create.",
-        "check_at": "2026-12-13T14:00:00Z"
+        "type": "input",
+        "condition": "Rechecked 09:30Z by J5750. Gate 2 MET: HOS PR #1061 (head 95a013f039) merged 08:54Z as 077571d603, on origin/main. Gate 1 UNMET: J5748 recorded FIX (no accepted hash; directory fsync missing in driver 582fb928). J5754 repair pushed to PR1060 head e5afdfee (still_driver df213a8e...) but PR1060 is OPEN with 0 reviews and no independent non-producer acceptance of the repaired driver/helper hashes is recorded (J5755 recheck of J5748 still open). Release only when an accepted exact code hash is recorded for the repaired code. No Create, no Flow touched.",
+        "check_at": "2026-12-13T13:00:00Z",
+        "last_recheck": "J5750",
+        "checked_at": "2026-12-13T09:24:07+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
