@@ -541464,9 +541464,14 @@
           "at": "2026-12-13T22:47Z",
           "by": "gemini",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-13T22:48Z",
+          "by": "gemini",
+          "what": "step 1 of 3 done: Checked J5825 hold, J5829 active progress, and HOS PR 1068 (still at 006dc15d)"
         }
       ],
-      "remaining_action": "Inspect J5825, J5829, and HOS PR 1068 current state",
+      "remaining_action": "Evaluate J5825 waiting condition against J5829 and HOS PR 1068 state",
       "kind": "review",
       "recheck_of": "J5825",
       "due": "2026-12-13T23:41:30+00:00",
@@ -541480,15 +541485,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-13T22:47Z",
+        "at": "2026-12-13T22:48Z",
         "by": "gemini",
         "plan": [
           "Inspect J5825, J5829, and HOS PR 1068 state",
           "Evaluate waiting condition and gates",
           "Update J5825 hold/reopen and finish J5830"
-        ]
+        ],
+        "note": "Checked J5825 hold, J5829 active progress, and HOS PR 1068 (still at 006dc15d)"
       }
     }
   ],
