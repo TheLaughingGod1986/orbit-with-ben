@@ -526402,13 +526402,13 @@
       "stage": "picture",
       "after": "J5661",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-12T23:37Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T22:49Z",
-      "result": "parked for Chief: HOS PR1038 FACTS_REFERENCE_DECISIONS.json (Gemini agy neon-high, 26/26 rows, hashes/windows match scope, 29 RESOLVED / 8 FLAG). Chief to rule 5 unresolved_for_chief: Wells, Morton and Abbott character anchors (P3:03a-P3:08b), P5:09a flowmeter beat vs locked STT, P5:15a Lister apparatus. Quotes not re-fetched by claudecode. Not plate KEEP; no media/spend.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-12T22:49Z",
@@ -526454,24 +526454,17 @@
           "at": "2026-12-12T23:55Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: HOS PR1038 FACTS_REFERENCE_DECISIONS.json (Gemini agy neon-high, 26/26 rows, hashes/windows match scope, 29 RESOLVED / 8 FLAG). Chief to rule 5 unresolved_for_chief: Wells, Morton and Abbott character anchors (P3:03a-P3:08b), P5:09a flowmeter beat vs locked STT, P5:15a Lister apparatus. Quotes not re-fetched by claudecode. Not plate KEEP; no media/spend."
+        },
+        {
+          "at": "2026-12-13T00:18Z",
+          "by": "codex",
+          "what": "reopened: Chief FIX: 26 rows and 37 topics match scope, but Simpson reference contradicts clean-shaven repair. Modern flowmeter context confirmed from STT; Lister apparatus stays FIX. J5684 owns bounded corrected evidence. PR1038 remains unaccepted. Before closing J5667, change J5668 dependency to J5684; production remains held. Reopen solely to record completed review publication handoff."
         }
       ],
       "remaining_action": "Chief review of facts PR 1038",
       "due": "2026-12-13T12:00:00Z",
       "kind": "facts",
       "plain": "Check the people, medical equipment and vapour in the surgery scenes",
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2026-12-12T23:55Z",
-        "by": "claudecode",
-        "plan": [
-          "Build facts packet and run Gemini agy",
-          "Check Gemini output is complete",
-          "Commit FACTS_REFERENCE_DECISIONS.json PR and park for Chief"
-        ],
-        "note": "Gemini output complete: 26/26 rows, 29 RESOLVED / 8 FLAG, 5 Chief questions; HOS PR1038"
-      },
       "taskKeys": [
         "HOS:011"
       ]
