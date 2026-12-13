@@ -1,0 +1,52 @@
+20,22c20
+<           Override a configuration value that would otherwise be loaded from `~/.codex/config.toml`.
+<           Use a dotted path (`foo.bar.baz`) to override nested values. The `value` portion is parsed
+<           as TOML. If it fails to parse as TOML, the raw string is used as a literal.
+---
+>           Deprecated. Override a legacy configuration key.
+24,25c22,23
+<           Examples: - `-c model="o3"` - `-c 'sandbox_permissions=["disk-full-read-access"]'` - `-c
+<           shell_environment_policy.inherit=all`
+---
+>           Prefer a dedicated flag or set the key in `config.toml`. Use dotted paths for nested keys.
+>           Values are parsed as TOML or, if parsing fails, as literal strings.
+28c26
+<           Enable a feature (repeatable). Equivalent to `-c features.<name>=true`
+---
+>           Enable a feature (repeatable)
+31c29
+<           Disable a feature (repeatable). Equivalent to `-c features.<name>=false`
+---
+>           Disable a feature (repeatable)
+32a31,44
+>       --cloud
+>           Open the session on Codex Cloud
+> 
+>       --env <ENV_ID>
+>           Use this saved Cloud environment when starting a thread with --cloud
+> 
+>       --remote <ADDR>
+>           Connect to an existing app server. Explicit --model and -c model_reasoning_effort
+>           overrides update the remote thread for this turn and subsequent turns; omitted settings
+>           are inherited from the server
+> 
+>       --remote-auth-token-env <ENV_VAR>
+>           Environment variable containing the remote WebSocket bearer token
+> 
+80a93,98
+>       --cyber-access-program <PROGRAM>
+>           Request an experimental Cyber access program for this turn (OpenAI provider only). Omit to
+>           use server defaults. Not supported with review; fork requires a prompt
+>           
+>           [possible values: standard, daybreak_blue, daybreak_red]
+> 
+83a102,105
+>       --trust
+>           Save trust for this project and future chats, including MCP commands outside the sandbox.
+>           Persists even with --ephemeral. Does not override an explicitly untrusted project
+> 
+94c116,117
+<           Path to a JSON Schema file describing the model's final response shape
+---
+>           Path to a JSON Schema file describing the model's final response shape. Not supported with
+>           review
