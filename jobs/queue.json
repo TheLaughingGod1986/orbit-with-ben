@@ -243144,6 +243144,11 @@
           "at": "2026-12-13T09:00Z",
           "by": "relay",
           "what": "condition verification queued: J5751"
+        },
+        {
+          "at": "2026-12-13T09:10Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-13T15:00:00Z"
         }
       ],
       "remaining_action": "Run hosted Preview build and auth/home smoke checks once J2708 provisions isolated Neon free_v3 Preview DB after 2026-12-12T18:13:01Z unpause",
@@ -243159,12 +243164,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "NOT MET (claudecode J5637, 2026-12-12T20:41Z, read-only Vercel API with the Mini CLI token): team team_UPErYpfb3ww71LYTIWUoKvcH softBlock is now null (FAIR_USE_LIMITS_EXCEEDED lifted), project history-of-science-content-ops still has 0 env vars, latest Production deploy unchanged (dpl_67ao5AXaWfQMehd3cyjGRNGWjdJF, 2026-10-09, READY). But J2708 is still blocked and has not created the isolated Neon free_v3 Preview-only DB, so hosted Preview build + auth/home smoke checks cannot run. J2708 own hold (verification J5638) is now MET on the softBlock part; Chief to reopen J2708 so it provisions the DB; then reopen J2704. Local Next 16.4.6 validation preserved on HOS main (PR #641, docs/validation/J2704). Production remains HELD. No spend, no deploys.",
-        "check_at": "2026-12-13T10:00:47+00:00",
-        "last_recheck": "J5637",
-        "checked_at": "2026-12-12T20:41:53+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5751"
+        "condition": "MET (claudecode J5751, 2026-12-13T09:15Z, read-only Vercel API with the Mini CLI token): J2708 is done (gemini, 01:01Z) and its evidence PR HOS #1040 (25115edf, checks green) merged 03:51Z. Project history-of-science-content-ops now has 21 env vars, all Preview-only (DATABASE_URL, DIRECT_URL, CONTENT_OPS_OPERATOR_PASSWORD, ORBIT_TOKEN_ENCRYPTION_KEY, PUBLISHING_DRY_RUN, Neon/PG vars), 0 Production, 0 Development. Team softBlock null. Production deploy still dpl_67ao5AXaWfQMehd3cyjGRNGWjdJF READY (no new Production deploy). Chief to reopen J2704 for the hosted Preview build + login/denial/authenticated no-write smoke checks. Production remains HELD. No spend, no deploys.",
+        "check_at": "2026-12-13T15:00:00Z",
+        "last_recheck": "J5751",
+        "checked_at": "2026-12-13T09:10:15+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
