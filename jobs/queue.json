@@ -531349,19 +531349,28 @@
           "at": "2026-12-13T06:00Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T06:05Z",
+          "by": "macbook",
+          "what": "step 1 of 3 done: Verified 4/4 accepted NAS start PNG hashes (P2:10a, P4:02b, P4:03b, P4:04b; 1376x768) match J5713 and J5707 Lite routes; Flow CDP 9222 and _desk/state/flow/shared are Mini-only"
         }
       ],
-      "remaining_action": "HOS 011: Prepare four accepted starts with fresh guarded video evidence",
+      "remaining_action": "Mini-only Flow (CDP 9222) and _desk/state/flow/shared read: refresh Ultra/balance/pending/reservations and Veo prices (x1/8s/720p) without Create, then finish manifest",
       "for": "claudecode",
       "kind": "review",
       "plain": "Check the video settings and credit balance for four accepted scenes",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-13T06:00Z",
+        "at": "2026-12-13T06:05Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify NAS start hashes and v02 routes",
+          "Refresh live Mini Flow shared-lock and prices",
+          "Write execution manifest and fresh evidence PR"
+        ],
+        "note": "Verified 4/4 accepted NAS start PNG hashes (P2:10a, P4:02b, P4:03b, P4:04b; 1376x768) match J5713 and J5707 Lite routes;"
       }
     },
     {
