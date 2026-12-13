@@ -107,7 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5718 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011: Correct eight rejected start stills | J5713 |
 | J5720 | mini | open (after J5717) | – | – | 011 picture · for codex · chief · HOS 011: Review seven character anchors before sibling starts | J5713 |
 | J5721 | mini | open (after J5718) | – | – | 011 picture · for codex · chief · HOS 011: Review eight corrected object and environment starts | J5713 |
-| J5724 | mini | open (after J5722) | – | – | 011 picture · for claudecode · video · HOS 011: Animate four accepted starts within twenty credits | J5722 |
+| J5724 | mini | claimed | claudecode | 2026-12-13T08:28Z | 011 picture · for claudecode · video · HOS 011: Animate four accepted starts within twenty credits | J5722 |
 | J5725 | mini | open (after J5724) | – | – | 011 picture · for codex · chief · HOS 011: Independently review four commissioned video candidates | J5722 |
 
 Recently finished:
