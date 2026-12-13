@@ -537306,22 +537306,28 @@
           "at": "2026-12-13T13:00Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-13T13:01Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: Prod read-only: 0 Production env vars (21 Preview-only), home 500, git auto-deploy disabled, local app uses Mini loopback Postgres, no /go link in repo descriptions; PUBLISHING_DRY_RUN defaults to live when unset"
         }
       ],
-      "remaining_action": "Reading PR1064 comments and the Production Vercel config (no secret values)",
+      "remaining_action": "Writing the repair plan into a HOS docs PR",
       "kind": "assembly",
       "plain": "Plans a safe repair for the History of Science website home page.",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-13T13:00Z",
+        "at": "2026-12-13T13:01Z",
         "by": "claudecode",
         "plan": [
           "Read evidence + Production config",
           "Assess app use and repair options",
           "Write plan PR",
           "Queue Chief review"
-        ]
+        ],
+        "note": "Prod read-only: 0 Production env vars (21 Preview-only), home 500, git auto-deploy disabled, local app uses Mini loopbac"
       }
     }
   ],
