@@ -528150,9 +528150,14 @@
           "at": "2026-12-13T01:03Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T01:03Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Chief review of corrected PR #1913",
+      "remaining_action": "Inspecting J5620 history, PR #1913, and /Volumes/MiniWork/scratch/J5620-chief-review",
       "kind": "review",
       "recheck_of": "J5620",
       "due": "2026-12-13T02:02:24+00:00",
@@ -528170,8 +528175,11 @@
         "of": 3,
         "at": "2026-12-13T01:03Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J5620 history and scratch branch",
+          "Verify waiting condition and update J5620",
+          "Post report and close J5692"
+        ]
       }
     }
   ],
