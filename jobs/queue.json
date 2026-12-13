@@ -541419,15 +541419,20 @@
           "at": "2026-12-13T22:48Z",
           "by": "claudecode",
           "what": "step 3 of 4 done: Pushed 319f9469 (no force). Exact head: holding HTTP 282/0, sentinel 0, configured HTTP 29/0, Vitest 336/336, check_all ALL PASS, typecheck/lint/build rc 0"
+        },
+        {
+          "at": "2026-12-13T22:50Z",
+          "by": "claudecode",
+          "what": "step 4 of 4 done: PR checks all green on 319f9469; evidence comment posted"
         }
       ],
-      "remaining_action": "Wait for PR #1068 checks on 319f9469, then report to Chief",
+      "remaining_action": "Chief code review of PR #1068 head 319f9469",
       "kind": "assembly",
       "plain": "Fix request filtering on the unused History of Science app",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-13T22:48Z",
+        "at": "2026-12-13T22:50Z",
         "by": "claudecode",
         "plan": [
           "Fix proxy matcher/guard",
@@ -541435,7 +541440,7 @@
           "Full validation run",
           "Push + report to Chief"
         ],
-        "note": "Pushed 319f9469 (no force). Exact head: holding HTTP 282/0, sentinel 0, configured HTTP 29/0, Vitest 336/336, check_all "
+        "note": "PR checks all green on 319f9469; evidence comment posted"
       }
     },
     {
