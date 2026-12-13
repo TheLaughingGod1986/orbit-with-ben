@@ -534358,6 +534358,11 @@
           "at": "2026-12-13T15:36Z",
           "by": "relay",
           "what": "condition verification queued: J5797"
+        },
+        {
+          "at": "2026-12-13T15:44Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-13T21:30:00Z"
         }
       ],
       "remaining_action": "Await receipt durability repair and independent acceptance before releasing correction pictures",
@@ -534380,12 +534385,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "NOT MET (J5755, 13 Dec 09:3xZ): repair half done. J5754 done by claudecode: HOS PR1060 head e5afdfeeb136, still_driver.py SHA256 df213a8eb38eb027c5f00f7235e6ba034a03afd29c915ebbd4c44eb019a3557b, base immutable_bytes aa1a5116 unchanged (bound in jobs/reviews/J5743/J5754_BINDING.json), durability 19/19, producer 12/12, J5748 replay 9/9. STILL MISSING: independent non-producer Chief acceptance of those exact driver/helper hashes (claudecode produced the repair, so acceptance must be another agent). PR1060 has 0 reviews and no acceptance job is queued: Chief to queue or run it, then mark J5748 done. J5744 and J5747 remain held; no Create.",
-        "check_at": "2026-12-13T16:36:04+00:00",
-        "last_recheck": "J5755",
-        "checked_at": "2026-12-13T09:27:56+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5797"
+        "condition": "NOT MET (J5797, 13 Dec 15:5xZ): unchanged since J5755. HOS PR1060 still OPEN at head e5afdfeeb136 (still_driver.py SHA256 df213a8e..., base aa1a5116, bound in jobs/reviews/J5743/J5754_BINDING.json), 0 reviews, only comment is the claudecode J5754 repair note (09:17Z); no acceptance commit, branch or review file, and no acceptance job in the queue. STILL MISSING: independent non-producer Chief acceptance of those exact driver/helper hashes (claudecode produced the repair, so it cannot accept). Chief to queue or run that acceptance, then mark J5748 done. J5744 and J5747 remain held; no Create.",
+        "check_at": "2026-12-13T21:30:00Z",
+        "last_recheck": "J5797",
+        "checked_at": "2026-12-13T15:44:33+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
