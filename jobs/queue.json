@@ -243447,17 +243447,28 @@
           "at": "2026-12-13T00:53Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T00:54Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Claimed J2708 after J5638 confirmed softBlock cleared; auditing HOS app env requirements and live Vercel CLI state."
         }
       ],
-      "remaining_action": "Create one new Neon free_v3 database connected to history-of-science-content-ops Preview only (no reuse of other stores, Production untouched), then continue J2704's Preview checks",
+      "remaining_action": "Verify Vercel team state, Neon free_v3 availability, and empty HOS Preview/Production env lists",
       "kind": "assembly",
       "plain": "Set up a safe test database for the History of Science app preview",
       "progress": {
         "step": 1,
         "of": 4,
-        "at": "2026-11-13T02:01Z",
-        "by": "cursor",
-        "note": "Neon free provision returned 402. Team paused until 2026-12-12 18:13 UTC. Production env still empty."
+        "at": "2026-12-13T00:54Z",
+        "by": "gemini",
+        "plan": [
+          "Verify Vercel team and empty envs",
+          "Provision isolated Neon free_v3 DB for Preview",
+          "Set Preview-only DB URLs and disposable safe secrets",
+          "Verify isolation, record evidence PR, hand back to J2704"
+        ],
+        "note": "Claimed J2708 after J5638 confirmed softBlock cleared; auditing HOS app env requirements and live Vercel CLI state."
       },
       "taskKeys": [
         "HOS:006"
