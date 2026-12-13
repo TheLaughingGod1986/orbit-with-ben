@@ -123,7 +123,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5782 | mini | blocked | claudecode | – | assembly · J5771 corrections: fail closed on archive scan errors and complete test parity | J5771 |
 | J5783 | mini | blocked | claudecode | – | 023 sources · facts · WW2 023 Seabees: independent v04 changed-line clearance |  |
 | J5784 | mini | open (after J5783) | – | – | 023 script · script · WW2 023 Seabees: align picture cues and consolidate cleared draft |  |
-| J5785 | mini | claimed | claudecode | 2026-12-13T14:56Z | for claudecode · assembly · Publish completed J5776 Chief ruling via Claude Code |  |
+| J5785 | mini | blocked | claudecode | – | for claudecode · assembly · Publish completed J5776 Chief ruling via Claude Code |  |
 | J5786 | mini | open | – | – | review · Verify condition for J5776 |  |
 | J5787 | mini | open (after J2704) | – | – | assembly · HOS tooling: prepare safe production home-page repair plan |  |
 
