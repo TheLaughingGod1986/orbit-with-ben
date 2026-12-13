@@ -113,7 +113,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5752 | mini | open (after J5737) | – | – | 011 picture · for claudecode · image · HOS 011: Four guide-assisted replacement stills | J5737 |
 | J5753 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5758 | mini | blocked | codex | – | assembly · Block GitHub's merge button/API for every agent CLI on the Mini and MacBook (it stamps Ben's address) |  |
-| J5764 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5758 via Claude Code after privacy review (730e5a67a4) |  |
 | J5768 | mini | blocked | claudecode | – | assembly · J5296 corrections: unique archive destinations and resolve production-gate evidence | J5296 |
 | J5771 | mini | blocked | claudecode | – | assembly · J5768 follow-up: repair posted-state tests and tighten archive preflight | J5768 |
 | J5776 | mini | blocked | claudecode | – | 023 script · script · WW2 023 Seabees: consolidated v04 after independent claims check |  |
@@ -123,6 +122,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5788 | any | open (after J5787) | – | – | chief · Chief review: J5787 HOS Content Ops Production repair plan (PR #1066) | https://github.com/TheLaughingGod1986/history-of-science/pull/1066 |
 | J5790 | mini | blocked | claudecode | – | thumb · Weekly HOS thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest |  |
 | J5792 | mini | blocked | codex | – | thumb · J5790 FIX: complete HOS thumbnail audit evidence and correct comparisons |  |
+| J5794 | mini | open | – | – | assembly · J5758 repair: fix the merge-guard shell parsing and the red Rules tests, prove native enforcement on the Mini |  |
+| J5795 | macbook | open (after J5794) | – | – | assembly · J5758 MacBook: install the repaired merge guard in both slots and prove it refuses merges |  |
 
 Recently finished:
 

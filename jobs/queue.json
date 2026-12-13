@@ -1,5 +1,5 @@
 {
-  "next_id": 5794,
+  "next_id": 5796,
   "jobs": [
     {
       "id": "J0001",
@@ -535053,6 +535053,11 @@
           "at": "2026-12-13T12:51Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-13T18:00:00Z"
+        },
+        {
+          "at": "2026-12-13T15:15Z",
+          "by": "claude",
+          "what": "Chief (claude): review record merged (#1968); repair J5794, MacBook J5795; stays held until both are checked."
         }
       ],
       "remaining_action": "Finish publication of the original guard review, then close the parent task",
@@ -535590,13 +535595,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
-      "since": "2026-12-13T10:57Z",
+      "since": "2026-12-13T15:15Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-13T10:13Z",
-      "result": "parked for Chief: merge PR #1968 (head 730e5a67a4, privacy review clean)",
+      "result": "Chief (claude) 13 Dec ~15:30Z: OWB PR #1968 (Codex's J5758 FIX review record) merged locally. Its two follow-ups queued: J5794 (repair on the Mini) then J5795 (MacBook). J5758 stays held until both are checked.",
       "history": [
         {
           "at": "2026-12-13T10:13Z",
@@ -535642,9 +535647,14 @@
           "at": "2026-12-13T12:27Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-13T15:15Z",
+          "by": "claude",
+          "what": "Chief (claude) 13 Dec ~15:30Z: OWB PR #1968 (Codex's J5758 FIX review record) merged locally. Its two follow-ups queued: J5794 (repair on the Mini) then J5795 (MacBook). J5758 stays held until both are checked."
         }
       ],
-      "remaining_action": "Verify the running checks and merge the reviewed ruling when they pass",
+      "remaining_action": "",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "owb@730e5a67a4",
@@ -535661,14 +535671,6 @@
           "Park for Chief merge"
         ],
         "note": "Commit not on origin, no PR existed; privacy review clean; pushed codex/J5758-chief-review without force; opened PR #196"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "MET (J5774, 2026-12-13T11:53Z): PR 1968 OPEN, owner TheLaughingGod1986, base main, head codex/J5758-chief-review at 730e5a67a4b3caa1148f2fa012c8be6fd918928e unchanged, not cross-repo, one file jobs/reviews/J5758/CHIEF_REVIEW.md. Rules check run 49101652025 (workflow_dispatch, that exact head) completed success; commit check-run Check success; mergeable MERGEABLE, mergeStateStatus CLEAN. Chief to do: local role-identity merge of PR 1968, then close only J5764 (jobs.py reopen J5764 then done). J5758 stays held for J5761 repair and J5762 dual-slot receipts, its 18:00Z check unchanged.",
-        "check_at": "2026-12-13T17:55:00Z",
-        "last_recheck": "J5774",
-        "checked_at": "2026-12-13T11:49:54+00:00",
-        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-13T12:27Z"
     },
@@ -538048,6 +538050,65 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J5794",
+      "title": "J5758 repair: fix the merge-guard shell parsing and the red Rules tests, prove native enforcement on the Mini",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Follow-up 1 of the J5758 Chief review (jobs/reviews/J5758/CHIEF_REVIEW.md, OWB PR #1968, FIX). Repair the merge-button/API guard from PR #1965 (dab1c160):\n1. Shell-hook parsing: shell_blocked('/opt/homebrew/bin/gh api repos/o/r/pulls/1/merge; echo done') returns False because shlex keeps the semicolon on the endpoint token. Handle ; && || | newlines and redirections; add regression tests for each, and keep read-only gh api calls allowed.\n2. Red Rules check run 49095572409: find the cause of test_relay_handoffs ...retains_attempt_through_real_proof (KeyError: sha) and test_install_git_identity cursor roundtrips (identity pre-push rejection) on the base and on the repaired head. Fix without weakening the identity guard; never waive a red check.\n3. Verify native enforcement on the Mini with safe dummy commands or fake clients (never a real merge) for Codex, Claude Code, Gemini and Cursor as actually launched by the relay; deploy the helper modules and agent-bin beside both launchers.\n4. Return an updated PR (the existing one or a non-force-pushed successor) plus per-CLI receipts for Chief review. Document the limit plainly: this stops accidental CLI merges; it does not disable GitHub's browser button.\nNo server-side merge, no history rewrite, £0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-13T15:15Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T15:15Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Fix the shell-hook parsing, resolve the red checks, verify each agent CLI refuses merges, return the PR",
+      "due": "2026-12-14T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Fixes a gap in the block that stops agents merging through GitHub's own button"
+    },
+    {
+      "id": "J5795",
+      "title": "J5758 MacBook: install the repaired merge guard in both slots and prove it refuses merges",
+      "needs": "macbook",
+      "repo": "owb",
+      "body": "Follow-up 2 of the J5758 Chief review, after the repair job is reviewed and merged. On both MacBook slots, through the existing worker lane (no SSH, login or device-permission change):\ninstall the merged guard, verify each slot's real launched PATH refuses both forms (`gh pr merge …` and `gh api …/pulls/N/merge`, including an absolute gh path and a command with ; or && after it), confirm a harmless read (`gh api repos/<owner>/<repo>/pulls/N`) still works, and record native runtime evidence per installed CLI. A real missing device access gets a specific condition and retry date. Records PR for Chief review. £0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J5794",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-13T15:15Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T15:15Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Install the merged guard on both MacBook slots and record refusal and read-through evidence",
+      "kind": "assembly",
+      "plain": "Puts the same merge block on the MacBook and checks it works"
     }
   ],
   "focus": [
