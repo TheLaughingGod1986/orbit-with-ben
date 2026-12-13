@@ -120,7 +120,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5805 | mini | open | – | – | review · Verify condition for J5744 |  |
 | J5806 | mini | open | – | – | review · Verify condition for J5768 |  |
 | J5807 | mini | open | – | – | review · Verify condition for J5771 |  |
-| J5809 | mini | open | – | – | review · Verify condition for J5668 |  |
+| J5809 | mini | claimed | claudecode | 2026-12-13T20:09Z | review · Verify condition for J5668 |  |
 
 Recently finished:
 
