@@ -1,5 +1,5 @@
 {
-  "next_id": 5798,
+  "next_id": 5801,
   "jobs": [
     {
       "id": "J0001",
@@ -384882,13 +384882,13 @@
       "stage": "thumbs",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-11-29T15:05Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-11-29T15:02Z",
-      "result": "Waiting for: 14-day T048 Saturn thumbnail-only test (experimentId 4, started 2026-11-29T15:00:51Z on 55AEQwvs36g) completes around 2026-12-13T15:01Z",
+      "result": "",
       "history": [
         {
           "at": "2026-11-29T15:02Z",
@@ -384909,26 +384909,17 @@
           "at": "2026-11-29T15:05Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-13T16:00:00Z"
+        },
+        {
+          "at": "2026-12-13T16:00Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-13T16:00:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Read back finished T048 Saturn test in Studio, update THUMB_LEDGER.json, and report to studio thread",
       "due": "2026-12-13T18:00:00Z",
       "kind": "studio",
-      "plain": "Read back 14-day T048 Saturn thumbnail test result on 55AEQwvs36g",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-11-29T15:05Z",
-        "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "14-day T048 Saturn thumbnail-only test (experimentId 4, started 2026-11-29T15:00:51Z on 55AEQwvs36g) completes around 2026-12-13T15:01Z",
-        "check_at": "2026-12-13T16:00:00Z",
-        "release": "auto"
-      }
+      "plain": "Read back 14-day T048 Saturn thumbnail test result on 55AEQwvs36g"
     },
     {
       "id": "J4115",
@@ -384941,13 +384932,13 @@
       "stage": "thumbs",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-11-29T15:20Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-11-29T15:15Z",
-      "result": "Waiting for: 14-day T049 Sun thumbnail-only test (experimentId 3, started 2026-11-29T15:13:56Z on h8HGfyShEHI) completes around 2026-12-13T15:14Z; verified CREATOR_EXPERIMENT_STATE_STARTED read-only at 2026-11-29T15:22Z",
+      "result": "",
       "history": [
         {
           "at": "2026-11-29T15:15Z",
@@ -384978,33 +384969,20 @@
           "at": "2026-11-29T15:23Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-13T16:00:00Z"
+        },
+        {
+          "at": "2026-12-13T16:00Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-13T16:00:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Read back finished T049 Sun test in Studio, update THUMB_LEDGER.json, open PR for Chief review/merge, and report to studio thread",
       "due": "2026-12-13T18:00:00Z",
       "kind": "studio",
       "plain": "Read back 14-day T049 Sun thumbnail test result on h8HGfyShEHI",
-      "progress": {
-        "step": 1,
-        "of": 3,
-        "at": "2026-11-29T15:23Z",
-        "by": "gemini",
-        "plan": [
-          "Verify T049 running state read-only in Studio",
-          "Place J4115 on date hold until T049 14-day end",
-          "Post read-only check report to studio thread"
-        ],
-        "note": "Read-only Studio check via reuse_page on CDP 9224 (UC_esArsDKd3GJvOkeO0DUog, h8HGfyShEHI) confirmed experimentId=3 CREAT"
-      },
       "taskKeys": [
         "OWB:022"
-      ],
-      "hold": {
-        "type": "date",
-        "condition": "14-day T049 Sun thumbnail-only test (experimentId 3, started 2026-11-29T15:13:56Z on h8HGfyShEHI) completes around 2026-12-13T15:14Z; verified CREATOR_EXPERIMENT_STATE_STARTED read-only at 2026-11-29T15:22Z",
-        "check_at": "2026-12-13T16:00:00Z",
-        "release": "auto"
-      }
+      ]
     },
     {
       "id": "J4116",
@@ -528545,6 +528523,11 @@
           "at": "2026-12-13T04:56Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-13T16:00:00Z"
+        },
+        {
+          "at": "2026-12-13T16:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J5798"
         }
       ],
       "remaining_action": "After J5668 acceptance: opening rows <=8 s, answer image by 5 s, music/end-screen shift, combined cue schedule, J5669 handoff",
@@ -528571,10 +528554,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET at 04:58Z (J5710): J5668 still blocked, parked for Chief since 04:17Z (32/38 rows need new pixels, separate capped Chief generation decision required per HOS PR1047 MISSING_ROW_REQUEST.md; 6 Part 01 rows deferred under J5663). No corrected cleared scene plates exist or are accepted. Audio + downstream retime map done in HOS PR #1050. Reopen J5678 only after J5668 plates are accepted.",
-        "check_at": "2026-12-13T16:00:00Z",
+        "check_at": "2026-12-13T17:00:11+00:00",
         "last_recheck": "J5710",
         "checked_at": "2026-12-13T04:56:56+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5798"
       }
     },
     {
@@ -533353,6 +533337,11 @@
           "at": "2026-12-13T08:21Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-13T16:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J5799"
         }
       ],
       "remaining_action": "Correct the four geometry guides in J5737, then independently review them",
@@ -533378,7 +533367,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Chief FIX recorded in jobs/reviews/J5734/CHIEF_REVIEW.md: J5737 must correct monument knee/contact, Snow hose separation and Lister vessel gap/checklist; independent non-producer review required before any still Create. Retain all film holds.",
-        "check_at": "2026-12-13T16:00:00Z"
+        "check_at": "2026-12-13T17:00:11+00:00",
+        "recheck_task": "J5799"
       },
       "escalated_at": "2026-12-13T08:21Z"
     },
@@ -533578,6 +533568,11 @@
           "at": "2026-12-13T09:03Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-13T16:00:00Z"
+        },
+        {
+          "at": "2026-12-13T16:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J5800"
         }
       ],
       "remaining_action": "Publish the completed geometry review after privacy checks, then release the four-picture follow-up",
@@ -533603,7 +533598,8 @@
       "hold": {
         "type": "dependency",
         "condition": "J5737 ruling 0a55c48c0d published after privacy/authorization review and Chief verifies deliverable; J5752 remains after J5737. publish via Claude Code: /Volumes/MiniWork/scratch/j5737-chief-review codex/j5737-chief-review",
-        "check_at": "2026-12-13T16:00:00Z"
+        "check_at": "2026-12-13T17:00:11+00:00",
+        "recheck_task": "J5800"
       }
     },
     {
@@ -538394,6 +538390,99 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J5798",
+      "title": "Verify condition for J5678",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5678: NOT MET at 04:58Z (J5710): J5668 still blocked, parked for Chief since 04:17Z (32/38 rows need new pixels, separate capped Chief generation decision required per HOS PR1047 MISSING_ROW_REQUEST.md; 6 Part 01 rows deferred under J5663). No corrected cleared scene plates exist or are accepted. Audio + downstream retime map done in HOS PR #1050. Reopen J5678 only after J5668 plates are accepted.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5678 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-13T16:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T16:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: After J5668 acceptance: opening rows <=8 s, answer image by 5 s, music/end-screen shift, combined cue schedule, J5669 handoff",
+      "kind": "review",
+      "recheck_of": "J5678",
+      "due": "2026-12-13T17:00:11+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5799",
+      "title": "Verify condition for J5734",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5734: Chief FIX recorded in jobs/reviews/J5734/CHIEF_REVIEW.md: J5737 must correct monument knee/contact, Snow hose separation and Lister vessel gap/checklist; independent non-producer review required before any still Create. Retain all film holds.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5734 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-13T16:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T16:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Correct the four geometry guides in J5737, then independently review them",
+      "kind": "review",
+      "recheck_of": "J5734",
+      "due": "2026-12-13T17:00:11+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5800",
+      "title": "Verify condition for J5737",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5737: J5737 ruling 0a55c48c0d published after privacy/authorization review and Chief verifies deliverable; J5752 remains after J5737. publish via Claude Code: /Volumes/MiniWork/scratch/j5737-chief-review codex/j5737-chief-review. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5737 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-13T16:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T16:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Publish the completed geometry review after privacy checks, then release the four-picture follow-up",
+      "kind": "review",
+      "recheck_of": "J5737",
+      "due": "2026-12-13T17:00:11+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
