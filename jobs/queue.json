@@ -530387,18 +530387,28 @@
           "at": "2026-12-13T04:56Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T04:56Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Fix the endpoint sampling and MP3 measurement bugs, replace the decay gate, add tests, open a PR",
+      "remaining_action": "Reading J5705 review, Chief disposition, and HOS VO checker files",
       "kind": "assembly",
       "plain": "Fixes a faulty voice-over check that was rejecting good recordings",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-13T04:56Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J5705 diagnosis and locate checker code",
+          "Inspect measurement bugs and raw-EOF gate",
+          "Implement fixes in HOS worktree",
+          "Write and run tests against J5705 census",
+          "Open PR to HOS main and report"
+        ]
       }
     },
     {
