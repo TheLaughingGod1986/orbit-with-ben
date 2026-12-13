@@ -529574,22 +529574,27 @@
           "at": "2026-12-13T03:56Z",
           "by": "codex",
           "what": "step 1 of 3 done: Verified exact 1024-character lock, prior conservative debit 4329, remaining 1679; prior VO commitments unchanged. External scratch has 44 GiB. Required offload attempted; relay already holds offload lock."
+        },
+        {
+          "at": "2026-12-13T03:57Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: One take and one Scribe completed; all four milestones pass and original downstream PCM is identical. Corrective take FAILS required natural endpoint decay (0 ms below -45 dB). No more generation permitted; preserving failures for independent review."
         }
       ],
-      "remaining_action": "Recording the single corrective opening take and checking its words and endpoint",
+      "remaining_action": "Publishing the corrective take evidence and endpoint failure for independent review",
       "kind": "vo",
       "plain": "Repair the missing word and clipped ending in the anesthesia opening",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-13T03:56Z",
+        "at": "2026-12-13T03:57Z",
         "by": "codex",
         "plan": [
           "Check scope and credit",
           "Record and verify corrective take",
           "Publish evidence for independent review"
         ],
-        "note": "Verified exact 1024-character lock, prior conservative debit 4329, remaining 1679; prior VO commitments unchanged. Exter"
+        "note": "One take and one Scribe completed; all four milestones pass and original downstream PCM is identical. Corrective take FA"
       },
       "taskKeys": [
         "HOS:011"
