@@ -538749,13 +538749,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-13T16:28Z",
-      "eta": "2026-12-13T18:28Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-13T16:27Z",
-      "result": "",
+      "result": "Waiting for: The installed Mini Codex CLI model/list offers GPT 6.3 and reveals its exact id. Tested CLI 0.160.0 with freshly refreshed model/list including hidden models at 2026-12-13T16:30Z: ten results, no GPT 6.3, no next page. MacBook slots and smoke/benchmark/routing work remain unfinished. Evidence branch codex/j5801-model-probe commit 00af566fb9.",
       "history": [
         {
           "at": "2026-12-13T16:27Z",
@@ -538776,9 +538776,19 @@
           "at": "2026-12-13T16:30Z",
           "by": "codex",
           "what": "step 0 of 4 done: Mini CLI 0.160.0 fresh model/list includes hidden entries and returns no GPT 6.3 model. Both MacBook slot checks and all smoke/benchmark/routing work remain unfinished. Evidence saved on codex/j5801-model-probe."
+        },
+        {
+          "at": "2026-12-13T16:31Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: The installed Mini Codex CLI model/list offers GPT 6.3 and reveals its exact id. Tested CLI 0.160.0 with freshly refreshed model/list including hidden models at 2026-12-13T16:30Z: ten results, no GPT 6.3, no next page. MacBook slots and smoke/benchmark/routing work remain unfinished. Evidence branch codex/j5801-model-probe commit 00af566fb9."
+        },
+        {
+          "at": "2026-12-13T16:31Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-13T22:30:00Z"
         }
       ],
-      "remaining_action": "Wait for the Mini Codex model list to offer GPT 6.3, then finish machine checks and comparisons",
+      "remaining_action": "Recheck GPT 6.3 availability, then complete machine probes and matched code comparison",
       "due": "2026-12-14T18:00:00Z",
       "for": "codex",
       "kind": "assembly",
@@ -538795,6 +538805,11 @@
           "Propose routing and verify"
         ],
         "note": "Mini CLI 0.160.0 fresh model/list includes hidden entries and returns no GPT 6.3 model. Both MacBook slot checks and all"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "The installed Mini Codex CLI model/list offers GPT 6.3 and reveals its exact id. Tested CLI 0.160.0 with freshly refreshed model/list including hidden models at 2026-12-13T16:30Z: ten results, no GPT 6.3, no next page. MacBook slots and smoke/benchmark/routing work remain unfinished. Evidence branch codex/j5801-model-probe commit 00af566fb9.",
+        "check_at": "2026-12-13T22:30:00Z"
       }
     }
   ],
