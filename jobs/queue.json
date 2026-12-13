@@ -535153,16 +535153,21 @@
           "at": "2026-12-13T11:23Z",
           "by": "codex",
           "what": "step 2 of 4 done: Resumed existing repair worktree; detached suite completed with exit 1. Inspecting failures before any acceptance or deployment."
+        },
+        {
+          "at": "2026-12-13T11:27Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: GitHub CI green; 165 related tests and 9 process-sensitive lock tests pass. Offline Codex unattended merge/API refusals and read control pass. Actual Gemini unattended absolute dummy merge executed despite deny settings: enforcement gap, no real merge attempted."
         }
       ],
-      "remaining_action": "Check full-suite failures and finish safe native launcher proofs",
+      "remaining_action": "Repair Gemini native enforcement gap, then finish launcher proofs",
       "due": "2026-12-14T12:00:00Z",
       "kind": "assembly",
       "plain": "Fixes gaps in the merge guard and proves it works on the Mini",
       "progress": {
         "step": 2,
         "of": 4,
-        "at": "2026-12-13T11:23Z",
+        "at": "2026-12-13T11:27Z",
         "by": "codex",
         "plan": [
           "Inspect guard and failures",
@@ -535170,7 +535175,7 @@
           "Verify Mini launchers",
           "Publish for Chief review"
         ],
-        "note": "Resumed existing repair worktree; detached suite completed with exit 1. Inspecting failures before any acceptance or dep"
+        "note": "GitHub CI green; 165 related tests and 9 process-sensitive lock tests pass. Offline Codex unattended merge/API refusals "
       }
     },
     {
