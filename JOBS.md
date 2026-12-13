@@ -118,7 +118,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5792 | mini | blocked | codex | – | thumb · J5790 FIX: complete HOS thumbnail audit evidence and correct comparisons |  |
 | J5801 | mini | blocked | codex | – | for codex · assembly · GPT 6.3 in Codex: read its exact id, smoke-test it, compare on one code task, propose where it goes |  |
 | J5805 | mini | claimed | gemini | 2026-12-13T20:12Z | review · Verify condition for J5744 |  |
-| J5806 | mini | open | – | – | review · Verify condition for J5768 |  |
+| J5806 | mini | claimed | claudecode | 2026-12-13T20:15Z | review · Verify condition for J5768 |  |
 | J5807 | mini | open | – | – | review · Verify condition for J5771 |  |
 
 Recently finished:
