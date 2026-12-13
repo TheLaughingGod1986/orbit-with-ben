@@ -530837,9 +530837,14 @@
           "at": "2026-12-13T05:25Z",
           "by": "gemini",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-13T05:27Z",
+          "by": "gemini",
+          "what": "step 1 of 3 done: Read J2537 history, local commit 83f0d2ff5a at /Volumes/MiniWork/scratch/j2537-closeout-20261212, OWB commit 046eb825c0, and OWB/HOS email-ratchet suites (8/8 PASS each, both hold lists empty)."
         }
       ],
-      "remaining_action": "Inspect J2537 history, local commit 83f0d2ff5a, approval records, and downstream jobs J5650/J3012/J3962",
+      "remaining_action": "Verify publication approval history for 83f0d2ff5a, check whether 046eb825c0 supersedes part of it, and verify J5650 and J3012/J3962 downstream blockers",
       "kind": "review",
       "recheck_of": "J2537",
       "due": "2026-11-18T18:00:00+00:00",
@@ -530853,15 +530858,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-13T05:25Z",
+        "at": "2026-12-13T05:27Z",
         "by": "gemini",
         "plan": [
           "Read J2537 history and local closeout branch",
           "Check publication approval and downstream blockers",
           "Record verification result on J2537 and close J5714"
-        ]
+        ],
+        "note": "Read J2537 history, local commit 83f0d2ff5a at /Volumes/MiniWork/scratch/j2537-closeout-20261212, OWB commit 046eb825c0,"
       }
     },
     {
