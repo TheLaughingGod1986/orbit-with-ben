@@ -534583,19 +534583,28 @@
           "at": "2026-12-13T09:49Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T09:49Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Deny gh pr merge and the REST merge endpoint in every agent CLI's rules, add a refusing gh wrapper, record and test",
+      "remaining_action": "Inspecting agent rules and launch paths for unsafe GitHub merges",
       "due": "2026-12-14T12:00:00Z",
       "kind": "assembly",
       "plain": "Stops the agents merging through GitHub's own button, which puts Ben's email on the public history",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-13T09:49Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect agent launch paths",
+          "Implement merge guards",
+          "Install and verify machines",
+          "Publish review branch"
+        ]
       }
     },
     {
