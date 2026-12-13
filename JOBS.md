@@ -119,6 +119,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5760 | mini | blocked | gemini | – | review · Verify condition for J5620 |  |
 | J5761 | mini | open | – | – | assembly · J5758 repair: shell-hook parsing, CI and Mini runtime proof |  |
 | J5762 | macbook | open (after J5761) | – | – | assembly · J5758 rollout: install and prove merge guard in both MacBook slots |  |
+| J5763 | mini | open | – | – | review · Verify condition for J5288 |  |
 
 Recently finished:
 
