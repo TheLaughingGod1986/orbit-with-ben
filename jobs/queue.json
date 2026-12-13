@@ -1,5 +1,5 @@
 {
-  "next_id": 5802,
+  "next_id": 5803,
   "jobs": [
     {
       "id": "J0001",
@@ -526386,6 +526386,11 @@
           "at": "2026-12-13T10:46Z",
           "by": "macbook-2",
           "what": "blocked: Automatic approval review rejected git prune --expire=2.hours.ago: it can irreversibly remove old unreachable objects beyond tmp_pack files. No deletion attempted; approval for that broader scope is required. Slot 1: 510 tmp_pack files, 104528776876 bytes, all older than 2h; size-garbage 102078883 KiB. Slot 2: zero. Free disk before 136806400000 bytes; unchanged cleanup state. Evidence PR follows."
+        },
+        {
+          "at": "2026-12-13T16:47Z",
+          "by": "relay",
+          "what": "condition verification queued: J5802"
         }
       ],
       "remaining_action": "Measure temporary Git files and check for active Git processes",
@@ -526405,7 +526410,8 @@
       "hold": {
         "type": "input",
         "condition": "Automatic approval review rejected git prune --expire=2.hours.ago: it can irreversibly remove old unreachable objects beyond tmp_pack files. No deletion attempted; approval for that broader scope is required. Slot 1: 510 tmp_pack files, 104528776876 bytes, all older than 2h; size-garbage 102078883 KiB. Slot 2: zero. Free disk before 136806400000 bytes; unchanged cleanup state. Evidence PR follows.",
-        "check_at": "2026-12-13T16:46:54+00:00"
+        "check_at": "2026-12-13T17:47:52+00:00",
+        "recheck_task": "J5802"
       }
     },
     {
@@ -538811,6 +538817,37 @@
         "condition": "The installed Mini Codex CLI model/list offers GPT 6.3 and reveals its exact id. Tested CLI 0.160.0 with freshly refreshed model/list including hidden models at 2026-12-13T16:30Z: ten results, no GPT 6.3, no next page. MacBook slots and smoke/benchmark/routing work remain unfinished. Evidence branch codex/j5801-model-probe commit 00af566fb9.",
         "check_at": "2026-12-13T22:30:00Z"
       }
+    },
+    {
+      "id": "J5802",
+      "title": "Verify condition for J5651",
+      "needs": "macbook",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5651: Automatic approval review rejected git prune --expire=2.hours.ago: it can irreversibly remove old unreachable objects beyond tmp_pack files. No deletion attempted; approval for that broader scope is required. Slot 1: 510 tmp_pack files, 104528776876 bytes, all older than 2h; size-garbage 102078883 KiB. Slot 2: zero. Free disk before 136806400000 bytes; unchanged cleanup state. Evidence PR follows.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5651 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-13T16:47Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T16:47Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Measure temporary Git files and check for active Git processes",
+      "kind": "review",
+      "recheck_of": "J5651",
+      "due": "2026-12-13T17:47:52+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
