@@ -532189,9 +532189,14 @@
           "at": "2026-12-13T07:28Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T07:29Z",
+          "by": "claudecode",
+          "what": "step 1 of 2 done: MET: detail.json takenAt 2026-12-13T06:40:37.520Z (commit 3629f962ca), through 2026-12-11; FY9D-R2ORPo windows now 48h + 7d 2026-12-05..2026-12-11 (6 views, YT_SEARCH 6)"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for 13 Dec 06:40Z snapshot (detail.json through 2026-12-11), then re-read and import strict 5-11 Dec PT 7d reachBySource and searchTerms",
+      "remaining_action": "Record the MET recheck on J5225 and finish J5731",
       "kind": "review",
       "recheck_of": "J5225",
       "due": "2026-12-13T07:57:09+00:00",
@@ -532205,13 +532210,19 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-13T06:59Z",
-        "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "step": 1,
+        "of": 2,
+        "at": "2026-12-13T07:29Z",
+        "by": "claudecode",
+        "plan": [
+          "Check detail.json 7d window",
+          "Record recheck and finish"
+        ],
+        "note": "MET: detail.json takenAt 2026-12-13T06:40:37.520Z (commit 3629f962ca), through 2026-12-11; FY9D-R2ORPo windows now 48h +"
+      },
+      "taskKeys": [
+        "WW2:015"
+      ]
     },
     {
       "id": "J5732",
