@@ -541588,17 +541588,22 @@
           "at": "2026-12-13T22:55Z",
           "by": "claudecode",
           "what": "step 3 of 5 done: relay flags pass on 0.177.4 (sol + astra exit 0, 4 s); merge rule still forbidden; relay unpaused"
+        },
+        {
+          "at": "2026-12-13T22:57Z",
+          "by": "claudecode",
+          "what": "step 4 of 5 done: Mini on 0.177.4, gpt-6.3-astra listed; receipt PR #1985; MacBook step queued as J5832 (after J5831)"
         }
       ],
-      "remaining_action": "Record model list, release J5801, write receipt",
+      "remaining_action": "Chief: merge PR #1985, reopen J5801, close J5831 so MacBook job J5832 starts",
       "due": "2026-12-14T12:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Updates the Codex app on the Mac mini so the new GPT 6.3 model becomes available, with an undo if anything breaks",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-13T22:55Z",
+        "at": "2026-12-13T22:57Z",
         "by": "claudecode",
         "plan": [
           "Check Codex idle + pause relay",
@@ -541607,7 +541612,7 @@
           "Record model list + release J5801",
           "Receipt + MacBook job"
         ],
-        "note": "relay flags pass on 0.177.4 (sol + astra exit 0, 4 s); merge rule still forbidden; relay unpaused"
+        "note": "Mini on 0.177.4, gpt-6.3-astra listed; receipt PR #1985; MacBook step queued as J5832 (after J5831)"
       }
     },
     {
