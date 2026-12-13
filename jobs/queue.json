@@ -525746,9 +525746,14 @@
           "at": "2026-12-13T08:13Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: repair live and verified, new HOS main 369703272098acea57265c2f6bde4d57a8962c74 (fresh-clone scan 0 matches, e6eb2811 unreachable, trees unchanged; Mini writers moved, guard armed). Left: merge HOS PR #1058 with safe_merge.py once green (worker can't merge); a MacBook run for both slots' HOS clones (CAS move to mapped commits + install/arm J5486 guard; private map ~/_desk/J5650/private on the Mini); cloud re-clone. Guard tmux J5650-guard, log ~/_desk/logs/J5650-guard.log, 12 h."
+        },
+        {
+          "at": "2026-12-13T08:24Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-13T10:00:00Z"
         }
       ],
-      "remaining_action": "Chief: merge HOS PR #1058; MacBook slots move + guard",
+      "remaining_action": "Verify laptop and cloud copies after the accepted privacy repair",
       "due": "2026-12-13T10:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -525772,7 +525777,12 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief accepted remote repair and Mini migration; PR1058 merged bd12702b. Close only after J5740 both MacBook slots migration/guard receipts and J5741 cloud fresh-clone acknowledgement are verified. Automatic remote-repoint guard stopped by Chief: its repeated force pushes were outside the specified one-atomic-push repair procedure; installed Mini pre-push ancestry guard remains active. Any restored old remote ancestry requires a fresh Chief ruling, not automatic mutation.",
+        "check_at": "2026-12-13T10:00:00Z"
+      }
     },
     {
       "id": "J5651",
