@@ -108,6 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5713 | mini | open (after J5712) | – | – | 011 picture · for codex · chief · HOS 011: Review exact starts and commission only guarded next steps | J5707 |
 | J5714 | mini | open | – | – | review · Verify condition for J2537 |  |
 | J5715 | mini | open | – | – | review · Verify condition for J5302 |  |
+| J5716 | mini | open | – | – | for claudecode · assembly · Publish J5302 via Claude Code after privacy review (b0c03a424d) |  |
 
 Recently finished:
 
