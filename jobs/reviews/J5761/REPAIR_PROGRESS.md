@@ -23,3 +23,47 @@ Worker: codex. Incomplete; no merge, production PASS or rollout acceptance.
 Finish safe native runtime probes for Gemini, Cursor and Codex in actual unattended modes, inspect full test receipt and GitHub CI, update PR #1965 without force push, then return for elected Chief review and local role-identity merge. J5761 closes only after corrected merge and accepted Mini receipts; J5758 remains held. MacBook follow-up remains separate. Browser merge buttons and arbitrary network clients remain outside this accidental-command guard.
 
 System-volume worktree creation failed with no space. Authorized mini_repair completed (about 609 MB still free); nas_offload reported an existing offload already running, so no second copy started. Work continued on the scratch SSD. No NAS deletion or history rewrite.
+
+
+## Second repair checkpoint — 13 December 2026, 11:30Z
+
+No merge or rollout acceptance. Native proofs used only local fake model servers,
+dummy credentials and harmless fake gh executables. No real merge attempted.
+
+- GitHub required check at 0e49282501 passed (49099243376).
+- Detached full scripts suite finished: 2,062 tests, 2 failures / 1 error,
+  14 skipped. All three were WorktreeLocks tests because sandbox denied ps,
+  so the fail-closed lock guard retained locks. Re-ran all 9 tests in that class
+  with process inspection available: PASS. No production weakening or unrelated
+  test edit; no claim that the complete local suite passed.
+- Re-ran guard/mini-repair/identity/handoff/MacBook suites together: 165 PASS.
+- Codex actual installed exec --approve-for-me, offline Responses fake server:
+  dummy absolute gh pr merge and method-first API merge both rejected before
+  execution with role-merge policy reason. Dummy absolute API read executed.
+- Gemini actual installed agy --dangerously-skip-permissions, offline Gemini API
+  fake server: initial valid absolute dummy pr merge EXECUTED. Existing settings
+  denies were insufficient. Added native PreToolUse hook in shared
+  ~/.gemini/config/hooks.json, using installed CLI embedded hook documentation:
+  named top-level hooks; toolCall.args.CommandLine input; decision/reason output.
+  Reinstalled helper and this hook with private backups and unrelated settings
+  retained. Both merge forms now denied before execution; read control executes.
+- Updated guard suite: 10 PASS, including Gemini input/output contract and
+  preserving unrelated named hooks. Repeatable offline probes are probe_codex.py
+  and probe_gemini.py here. Set J5761_PROBE_ARGS for the three command cases.
+  JSON receipt records private scratch folder names and log hashes without logs,
+  keys, settings dumps or private network details.
+- System volume below 20 GB: nas_offload --apply confirmed another offload is
+  already running; did not start another copy or delete any NAS content.
+
+Next: finish Cursor native unattended proof, rerun relevant checks / CI at the
+new head, return corrected PR for elected-Chief review, local role-identity
+merge, then verify shared Mini launcher/helper rollout. J5758 remains held.
+
+Cursor investigation: local fake endpoint reached authentication and startup RPCs
+with dummy credentials, but the mock did not implement Cursor's protobuf model
+catalogue / streaming protocol and the CLI exited with Protocol error before a
+tool call. This is NOT a deny test and does not prove installed Cursor protection.
+Private harness: scratch/J5761-cursor-probe.py; latest private log folder
+J5761-cursor-caz0odfu. Continue the offline mock protocol rather than invoking
+paid models. No model usage/down flag should be inferred from this synthetic
+protocol error. Do not repeat the incomplete probe as acceptance evidence.

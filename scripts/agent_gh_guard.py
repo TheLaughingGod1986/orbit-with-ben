@@ -79,9 +79,12 @@ def shell_blocked(command):
 def hook(flavor):
     data = json.load(sys.stdin)
     tool = data.get("tool_input", {})
-    command = data.get("command") or tool.get("command") or data.get("arguments", {}).get("command", "")
+    gemini_args = data.get("toolCall", {}).get("args", {})
+    command = data.get("command") or tool.get("command") or data.get("arguments", {}).get("command", "") or gemini_args.get("CommandLine", "")
     refused = shell_blocked(command)
-    if flavor == "cursor":
+    if flavor == "gemini":
+        print(json.dumps({"decision": "deny", "reason": MESSAGE} if refused else {}))
+    elif flavor == "cursor":
         print(json.dumps({"permission": "deny", "user_message": MESSAGE, "agent_message": MESSAGE} if refused else {}))
     else:
         print(json.dumps({"hookSpecificOutput": {"hookEventName": "PreToolUse", "permissionDecision": "deny", "permissionDecisionReason": MESSAGE}} if refused else {}))

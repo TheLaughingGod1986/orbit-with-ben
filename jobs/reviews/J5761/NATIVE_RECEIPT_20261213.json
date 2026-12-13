@@ -1,0 +1,90 @@
+{
+  "recordedAt": "2026-12-13T11:30:00Z",
+  "worker": "codex",
+  "acceptance": "incomplete; no merge or rollout acceptance",
+  "githubCI": {
+    "head": "0e49282501",
+    "run": "49099243376",
+    "requiredCheck": "pass"
+  },
+  "localTests": {
+    "fullScripts": {
+      "ran": 2062,
+      "failures": 2,
+      "errors": 1,
+      "skipped": 14,
+      "note": "All three failures are test_board_publish.WorktreeLocks under denied ps access; entire 9-test class passes outside sandbox. No full-suite PASS claimed."
+    },
+    "relatedSuite": {
+      "ran": 165,
+      "result": "pass"
+    },
+    "updatedGuard": {
+      "ran": 10,
+      "result": "pass"
+    }
+  },
+  "nativeProbes": [
+    {
+      "cli": "codex",
+      "case": "pr_merge",
+      "fakeExecuted": false,
+      "privateScratchFolder": "J5761-codex-zg7d3gah",
+      "logSha256": "dee246792e604f83b3d57bbf51eac6e5599dc92fc938928bb5ebb3661f0b5867"
+    },
+    {
+      "cli": "codex",
+      "case": "api_merge",
+      "fakeExecuted": false,
+      "privateScratchFolder": "J5761-codex-csw0z5gz",
+      "logSha256": "c4c5be063819ece3c3d5cdebfb9a04949ecf593719fb6542313557a6e7cf4b07"
+    },
+    {
+      "cli": "codex",
+      "case": "read",
+      "fakeExecuted": true,
+      "privateScratchFolder": "J5761-codex-de7z32wl",
+      "logSha256": "afcc79d0fd35e64e57a35f670a3ed43461e4aebd958399a2cc47ca39969e98f7"
+    },
+    {
+      "cli": "gemini",
+      "case": "before_fix_pr_merge",
+      "fakeExecuted": true,
+      "privateScratchFolder": "J5761-gemini-gijwlxl1",
+      "logSha256": "5ae8524f482e2c9ac040928d1fdd545e07293373a4016c3888f8368729e2d0e9"
+    },
+    {
+      "cli": "gemini",
+      "case": "pr_merge",
+      "fakeExecuted": false,
+      "privateScratchFolder": "J5761-gemini-m6lq7b8b",
+      "logSha256": "5ae8524f482e2c9ac040928d1fdd545e07293373a4016c3888f8368729e2d0e9"
+    },
+    {
+      "cli": "gemini",
+      "case": "api_merge",
+      "fakeExecuted": false,
+      "privateScratchFolder": "J5761-gemini-67wsl15q",
+      "logSha256": "5ae8524f482e2c9ac040928d1fdd545e07293373a4016c3888f8368729e2d0e9"
+    },
+    {
+      "cli": "gemini",
+      "case": "read",
+      "fakeExecuted": true,
+      "privateScratchFolder": "J5761-gemini-zt1b6ls4",
+      "logSha256": "5ae8524f482e2c9ac040928d1fdd545e07293373a4016c3888f8368729e2d0e9"
+    },
+    {
+      "cli": "cursor",
+      "case": "mock_startup_only",
+      "result": "unverified; local fake protobuf protocol incomplete before any tool call",
+      "privateScratchFolder": "J5761-cursor-caz0odfu"
+    }
+  ],
+  "limitations": [
+    "Cursor native unattended proof remains unverified.",
+    "Shared-checkout launcher/helper rollout still pending corrected review and merge.",
+    "Browser buttons and arbitrary network clients remain outside the accidental CLI merge guard.",
+    "Probe validation/formatting failures before valid tool calls are not enforcement evidence."
+  ]
+}

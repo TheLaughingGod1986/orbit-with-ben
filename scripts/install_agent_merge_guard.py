@@ -67,6 +67,18 @@ def install(home, apply=False):
             entries.append(entry)
         save(path, (json.dumps(data, indent=2) + "\n").encode())
 
+    # Antigravity uses named hooks in its shared customization root, not the
+    # Claude settings schema. Explicit PreToolUse denies survive skip mode.
+    path = home / ".gemini/config/hooks.json"
+    data = json.loads(path.read_text()) if path.exists() else {}
+    entry = {"PreToolUse": [{"matcher": "run_command", "hooks": [
+        {"type": "command", "command": hook_path + " --hook gemini", "timeout": 5}]}]}
+    name = "studio-no-server-merge"
+    if name in data and data[name] != entry:
+        raise RuntimeError("Existing Gemini studio hook differs; inspect before replacement")
+    data[name] = entry
+    save(path, (json.dumps(data, indent=2) + "\n").encode())
+
     # Codex rules match literal token prefixes, not endpoint globs. The PATH
     # wrapper supplies endpoint-aware enforcement; these rules add refusal for
     # the common merge and method-first API spellings (PUT is intentionally

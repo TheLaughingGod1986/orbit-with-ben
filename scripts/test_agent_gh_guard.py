@@ -82,6 +82,31 @@ class MergeGuardTests(unittest.TestCase):
                 data = json.loads(r.stdout)
                 self.assertEqual(bool(data), refused)
 
+    def test_gemini_native_hook_contract(self):
+        guard = Path(__file__).with_name("agent_gh_guard.py")
+        for command, refused in [("/dummy/gh pr merge 0", True),
+                                 ("/dummy/gh api repos/o/r/pulls/0/merge; true", True),
+                                 ("/dummy/gh api repos/o/r/pulls/0", False)]:
+            r = subprocess.run([sys.executable, str(guard), "--hook", "gemini"],
+                               input=json.dumps({"toolCall": {"name": "run_command",
+                                                             "args": {"CommandLine": command}}}),
+                               capture_output=True, text=True, check=True)
+            result = json.loads(r.stdout)
+            self.assertEqual(result.get("decision"), "deny" if refused else None)
+
+    def test_gemini_install_preserves_other_named_hooks(self):
+        with tempfile.TemporaryDirectory() as d:
+            home = Path(d)
+            path = home / ".gemini/config/hooks.json"
+            path.parent.mkdir(parents=True)
+            other = {"enabled": False, "Stop": [{"command": "true"}]}
+            path.write_text(json.dumps({"other": other}))
+            install(home, True)
+            data = json.loads(path.read_text())
+            self.assertEqual(data["other"], other)
+            self.assertEqual(data["studio-no-server-merge"]["PreToolUse"][0]["matcher"], "run_command")
+            self.assertEqual(install(home, True)["changed"], [])
+
     def test_wrapper_refusal_and_passthrough(self):
         with tempfile.TemporaryDirectory() as d:
             fake = Path(d) / "gh"
