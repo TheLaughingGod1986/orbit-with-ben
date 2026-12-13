@@ -1,0 +1,42 @@
+{
+  "status": "BODY SAMPLE ONLY; NOT ENROLLED OR APPROVED",
+  "source": "File_Video_-_Nasa_s_New_Horizons_-_Pluto_Flyby_14_7_2015__51718116305_.webm.webm",
+  "source_sha256": "993979846dcbf0246a34de47af1bc5e7ed96fd10322e235681af8c8df82269ca",
+  "sample_sha256": "3586a26e86d8799d4aafc6eb23bdcb1563c03687120fd7e9df2f124e62fec745",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "width": 1080,
+        "height": 1920,
+        "sample_aspect_ratio": "1:1",
+        "display_aspect_ratio": "9:16",
+        "avg_frame_rate": "30/1"
+      }
+    ],
+    "format": {
+      "duration": "3.033008"
+    }
+  },
+  "filters": "scale=3456:1944:flags=lanczos,fps=30,crop=1080:1920:x='1180-100*min(n,66)/66':y=12,setsar=1/1",
+  "source_start_s": 40,
+  "frames": 91,
+  "split_frame": 67,
+  "r02_crop_x": [
+    1180,
+    1080
+  ],
+  "r02b_crop_x": [
+    1080,
+    1080
+  ],
+  "r02b_source_start_s": 42.233333333333334,
+  "source_end_s": 43.03333333333333,
+  "framing_change": "Native Lanczos strip replaces inherited PIL grading; independent picture review required",
+  "pending": [
+    "Integrate this single strip into portable builder",
+    "Inspect full-size boundary frames",
+    "Exact full cuts and independent duration enrollment review before production"
+  ]
+}
