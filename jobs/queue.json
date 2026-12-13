@@ -527394,9 +527394,14 @@
           "at": "2026-12-13T03:11Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T03:12Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Check the new anesthesia voice and opening timings",
+      "remaining_action": "Measure the new anesthesia opening take against the locked script",
       "kind": "review",
       "plain": "Check the new anesthesia voice and opening timings",
       "rerouted_from": {
@@ -527409,12 +527414,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-13T03:11Z",
+        "of": 4,
+        "at": "2026-12-13T03:12Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read lock and take evidence",
+          "Re-measure take timings words loudness",
+          "Check splice and tail boundary",
+          "Write KEEP/FIX review and publish"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5678",
