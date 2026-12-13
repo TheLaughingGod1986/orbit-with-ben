@@ -1,5 +1,5 @@
 {
-  "next_id": 5764,
+  "next_id": 5765,
   "jobs": [
     {
       "id": "J0001",
@@ -534993,6 +534993,37 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J5764",
+      "title": "Publish J5758 via Claude Code after privacy review (730e5a67a4)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Codex finished J5758 but could not push it. Standing route (AGENTS.md, Ben 24 Nov 2026), queued by the relay.\nworktree: /Volumes/MiniWork/scratch/J5758-chief-review\nbranch: codex/J5758-chief-review\ncommit: 730e5a67a4b3caa1148f2fa012c8be6fd918928e\nrepo: owb (treat it as PUBLIC)\n1. Read J5758. If it is cancelled, or this commit is already on origin or in a PR, record that and close this job without pushing.\n2. Check the branch head is that commit and read the WHOLE diff against origin/main: a privacy review for a PUBLIC repo (no email, account id, token, key, password, revenue or payment figure, personal detail, private hostname or raw Studio export). A diff that fails is parked for the Chief with the reason, never pushed.\n3. Push that branch without force and open a PR to main, or update the PR it already has.\n4. Block this job as: parked for Chief: merge PR #<n> (head <sha>, privacy review clean). No ruling, no generation, no spend, no live video change.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-13T10:13Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T10:13Z",
+          "by": "relay",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Privacy-review and publish J5758's commit, then park the PR for merge",
+      "for": "claudecode",
+      "kind": "assembly",
+      "publish_key": "owb@730e5a67a4",
+      "mini_only": true
     }
   ],
   "focus": [
