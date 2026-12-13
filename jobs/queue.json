@@ -539194,10 +539194,10 @@
     },
     {
       "id": "J5801",
-      "title": "GPT 6.3 in Codex: read its exact id, smoke-test it, compare on one code task, propose where it goes",
+      "title": "GPT 6.3 in Codex: read its exact id, smoke-test it, blind-test audio and video, compare on one code task, propose where it goes",
       "needs": "mini",
       "repo": "owb",
-      "body": "Ben, 13 Dec 2026, in chat: \"GPT 6.3 is available to use if helpful\". AGENTS.md: never write a model name that isn't installed, so the exact id comes from the Codex CLI itself.\n1. On the Mini and both MacBook slots, read the exact model id the Codex CLI offers for GPT 6.3 (the CLI's own model list or picker; record the CLI version). Do not guess the id.\n2. Smoke test, unattended, £0 beyond the existing Codex plan: one tiny non-production prompt with `codex exec -m <id>` from a scratch folder; record that it runs, its time, and whether the usage meter moves faster than gpt-6.1-sol on the same prompt (read the plan's usage page or the CLI's own usage report before and after, if it shows one).\n3. Side-by-side on one real, already-finished code task: re-run the J5709 brief (voice-over endpoint gate fix, HOS PR #1051) in a throwaway worktree with the new model, no push, and compare with the merged result: tests passing, diff size, time. Delete nothing that isn't the throwaway worktree.\n4. PR to OWB main: add the id to scripts/routing.py MODELS and RUNS_ON (codex), and propose (do not yet switch) where it goes, with the evidence: e.g. primary for `assembly` (code, ffmpeg, tools) with gpt-6.1-sol as first fallback, and/or Codex's Chief and reasoning-fallback lanes in place of gpt-6-astra. Update test_routing.py and the AGENTS.md \"Who does what\" rows only as proposed text in the PR description; the Chief decides and edits AGENTS.md.\nStop and park for the Chief if the CLI asks for an API key, payment or a plan change (that is Ben's call).",
+      "body": "Ben, 13 Dec 2026, in chat: \"GPT 6.3 is available to use if helpful\". AGENTS.md: never write a model name that isn't installed, so the exact id comes from the Codex CLI itself.\n1. On the Mini and both MacBook slots, read the exact model id the Codex CLI offers for GPT 6.3 (the CLI's own model list or picker; record the CLI version). Do not guess the id.\n2. Smoke test, unattended, £0 beyond the existing Codex plan: one tiny non-production prompt with `codex exec -m <id>` from a scratch folder; record that it runs, its time, and whether the usage meter moves faster than gpt-6.1-sol on the same prompt (read the plan's usage page or the CLI's own usage report before and after, if it shows one).\n3. Side-by-side on one real, already-finished code task: re-run the J5709 brief (voice-over endpoint gate fix, HOS PR #1051) in a throwaway worktree with the new model, no push, and compare with the merged result: tests passing, diff size, time. Delete nothing that isn't the throwaway worktree.\n4. PR to OWB main: add the id to scripts/routing.py MODELS and RUNS_ON (codex), and propose (do not yet switch) where it goes, with the evidence: e.g. primary for `assembly` (code, ffmpeg, tools) with gpt-6.1-sol as first fallback, and/or Codex's Chief and reasoning-fallback lanes in place of gpt-6-astra. Update test_routing.py and the AGENTS.md \"Who does what\" rows only as proposed text in the PR description; the Chief decides and edits AGENTS.md.\nStop and park for the Chief if the CLI asks for an API key, payment or a plan change (that is Ben's call).\n\nADDED 13 Dec 19:55Z (Ben, in chat: \"I think GPT 6.3 Astra can understand audio and video\"). Step 5, before any routing proposal:\n5. Prove it, blind. Studio rule (4 Nov 2026): no worker counts as able to watch or listen until it has shown it. Build two short test files in a scratch folder with ffmpeg (no studio media needed):\n   - audio: ~20 s with a spoken sentence from macOS `say` (a sentence you choose and keep sealed), a 1 kHz beep at a secret second, and 2 s of silence at another secret second;\n   - video: ~20 s with a solid colour flash at a secret second, a number shown on screen for 1 s at another, and a hard cut to a different picture at a third.\n   Write the answers to a sealed file first, then give the model only the media (through whatever input the Codex CLI really supports for audio/video files; record the exact flag) and ask it to transcribe the sentence and give the timestamps. Pass = words exact, every timestamp within 0.5 s, nothing invented. Run it twice with fresh files.\n   If it passes: record `python3 scripts/chief_relay.py capabilities --agent codex --available audio_input,moving_video_input` only for that model, with the evidence in jobs/reviews/J5801/, and say in the PR which jobs it could take (Short listen-and-watch checks, VO listening such as the HOS 011 'earlier' at ~1:13 - but never media that Codex itself produced, under the independence rule).\n   If the CLI cannot pass audio or video to it, or it fails, say so plainly; images-only is a fine answer.\n",
       "ref": "",
       "film": "",
       "stage": "",
@@ -539250,13 +539250,18 @@
           "at": "2026-12-13T22:36Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-14T04:40:00Z"
+        },
+        {
+          "at": "2026-12-13T22:52Z",
+          "by": "claude",
+          "what": "Chief (claude): step 5 added - blind audio/video proof before any capability is recorded (Ben, 13 Dec)."
         }
       ],
       "remaining_action": "Recheck GPT 6.3 availability, then complete machine probes and matched code comparison",
       "due": "2026-12-14T18:00:00Z",
       "for": "codex",
       "kind": "assembly",
-      "plain": "Tries out the new GPT 6.3 model so the studio can use it where it does the job best",
+      "plain": "Tries out the new GPT 6.3 model, including a blind test of whether it can really hear audio and watch video",
       "progress": {
         "step": 0,
         "of": 4,
