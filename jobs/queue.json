@@ -1,5 +1,5 @@
 {
-  "next_id": 5816,
+  "next_id": 5818,
   "jobs": [
     {
       "id": "J0001",
@@ -533215,6 +533215,11 @@
           "at": "2026-12-13T18:06Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-13T21:30:00Z"
+        },
+        {
+          "at": "2026-12-13T21:31Z",
+          "by": "relay",
+          "what": "condition verification queued: J5816"
         }
       ],
       "remaining_action": "Obtain independent receipt-code acceptance and corrected Squire and Simpson starts",
@@ -533241,10 +533246,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET, verified 13 Dec 18:07Z in J5804. PR1061 merged 077571d603: Long 506c71b9 remains KEEP start only. PR1060 OPEN draft at e5afdfeeb136 with zero reviews and only producer J5754 repair comment; exact driver df213a8e and helper aa1a5116 lack independent acceptance; J5748 blocked, next check 21:30Z. Squire guides v03 exist but no accepted corrected start; Simpson J5744 still blocked. NAS original Long/Squire/Simpson hashes independently match 506c71b9/031b7501/7a2d6cd8; no v03 start candidate in J57 folders. PR1056 OPEN draft 4abfcae6. Desk read through 7677069576; no later acceptance found. Preserve J5717/J5668/J5669/J5678/J4643/J4644 and Ben watch; no generation, spend or live change.",
-        "check_at": "2026-12-13T21:30:00Z",
+        "check_at": "2026-12-13T22:31:34+00:00",
         "last_recheck": "J5804",
         "checked_at": "2026-12-13T18:06:04+00:00",
-        "checked_by": "codex"
+        "checked_by": "codex",
+        "recheck_task": "J5816"
       },
       "escalated_at": "2026-12-13T08:53Z"
     },
@@ -534724,6 +534730,11 @@
           "at": "2026-12-13T15:44Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-13T21:30:00Z"
+        },
+        {
+          "at": "2026-12-13T21:31Z",
+          "by": "relay",
+          "what": "condition verification queued: J5817"
         }
       ],
       "remaining_action": "Await receipt durability repair and independent acceptance before releasing correction pictures",
@@ -534747,10 +534758,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (J5797, 13 Dec 15:5xZ): unchanged since J5755. HOS PR1060 still OPEN at head e5afdfeeb136 (still_driver.py SHA256 df213a8e..., base aa1a5116, bound in jobs/reviews/J5743/J5754_BINDING.json), 0 reviews, only comment is the claudecode J5754 repair note (09:17Z); no acceptance commit, branch or review file, and no acceptance job in the queue. STILL MISSING: independent non-producer Chief acceptance of those exact driver/helper hashes (claudecode produced the repair, so it cannot accept). Chief to queue or run that acceptance, then mark J5748 done. J5744 and J5747 remain held; no Create.",
-        "check_at": "2026-12-13T21:30:00Z",
+        "check_at": "2026-12-13T22:31:34+00:00",
         "last_recheck": "J5797",
         "checked_at": "2026-12-13T15:44:33+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5817"
       }
     },
     {
@@ -540176,6 +540188,68 @@
         "OWB:020"
       ],
       "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1983"
+    },
+    {
+      "id": "J5816",
+      "title": "Verify condition for J5729",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5729: NOT MET, verified 13 Dec 18:07Z in J5804. PR1061 merged 077571d603: Long 506c71b9 remains KEEP start only. PR1060 OPEN draft at e5afdfeeb136 with zero reviews and only producer J5754 repair comment; exact driver df213a8e and helper aa1a5116 lack independent acceptance; J5748 blocked, next check 21:30Z. Squire guides v03 exist but no accepted corrected start; Simpson J5744 still blocked. NAS original Long/Squire/Simpson hashes independently match 506c71b9/031b7501/7a2d6cd8; no v03 start candidate in J57 folders. PR1056 OPEN draft 4abfcae6. Desk read through 7677069576; no later acceptance found. Preserve J5717/J5668/J5669/J5678/J4643/J4644 and Ben watch; no generation, spend or live change.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5729 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-13T21:31Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T21:31Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Obtain independent receipt-code acceptance and corrected Squire and Simpson starts",
+      "kind": "review",
+      "recheck_of": "J5729",
+      "due": "2026-12-13T22:31:34+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5817",
+      "title": "Verify condition for J5748",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5748: NOT MET (J5797, 13 Dec 15:5xZ): unchanged since J5755. HOS PR1060 still OPEN at head e5afdfeeb136 (still_driver.py SHA256 df213a8e..., base aa1a5116, bound in jobs/reviews/J5743/J5754_BINDING.json), 0 reviews, only comment is the claudecode J5754 repair note (09:17Z); no acceptance commit, branch or review file, and no acceptance job in the queue. STILL MISSING: independent non-producer Chief acceptance of those exact driver/helper hashes (claudecode produced the repair, so it cannot accept). Chief to queue or run that acceptance, then mark J5748 done. J5744 and J5747 remain held; no Create.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5748 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-13T21:31Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T21:31Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await receipt durability repair and independent acceptance before releasing correction pictures",
+      "kind": "review",
+      "recheck_of": "J5748",
+      "due": "2026-12-13T22:31:34+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
