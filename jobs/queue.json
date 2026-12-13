@@ -243457,15 +243457,20 @@
           "at": "2026-12-13T00:57Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Provisioned new Neon free_v3 store store_fZH6KioKdkMqFMQK (hos-content-ops-preview, Neon project calm-sea-27242143, region lhr1, auth=false, cost=Free, paymentMethodRequired=false) and connected to history-of-science-content-ops Preview ONLY (spc_lfjnO0RV2uwaqnkB; 17 Preview-only env vars, 0 Production)."
+        },
+        {
+          "at": "2026-12-13T00:58Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Set Preview-only DIRECT_URL, disposable CONTENT_OPS_OPERATOR_PASSWORD, 32-byte base64 ORBIT_TOKEN_ENCRYPTION_KEY, and PUBLISHING_DRY_RUN=true (21 Preview-only envs, 0 Prod, 0 Dev, 0 OAuth/publishing). Verified endpoint distinct from orbit-content-ops & channelscout, live TLS connect on both pooled/unpooled URLs (PostgreSQL 18.7, 0 public tables), and Production deploy dpl_67ao5AXaWfQMehd3cyjGRNGWjdJF untouched (/->500, /login->200)."
         }
       ],
-      "remaining_action": "Configure Preview-only DIRECT_URL, disposable auth/encryption secrets, and PUBLISHING_DRY_RUN=true, then verify isolation",
+      "remaining_action": "Commit sanitized J2708 evidence PR in HOS worktree, run check_all.sh, post HOS desk report, and hand off to J2704/Chief",
       "kind": "assembly",
       "plain": "Set up a safe test database for the History of Science app preview",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-13T00:57Z",
+        "at": "2026-12-13T00:58Z",
         "by": "gemini",
         "plan": [
           "Verify Vercel team and empty envs",
@@ -243473,7 +243478,7 @@
           "Set Preview-only DB URLs and disposable safe secrets",
           "Verify isolation, record evidence PR, hand back to J2704"
         ],
-        "note": "Provisioned new Neon free_v3 store store_fZH6KioKdkMqFMQK (hos-content-ops-preview, Neon project calm-sea-27242143, regi"
+        "note": "Set Preview-only DIRECT_URL, disposable CONTENT_OPS_OPERATOR_PASSWORD, 32-byte base64 ORBIT_TOKEN_ENCRYPTION_KEY, and PU"
       },
       "taskKeys": [
         "HOS:006"
