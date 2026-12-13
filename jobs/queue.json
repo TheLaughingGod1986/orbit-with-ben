@@ -494380,9 +494380,14 @@
           "at": "2026-12-13T10:30Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: independent non-producer review and merge of HOS PR #1063 (commit d3f6849c; +18 live HOS-main hashes in REGISTRY.json + Round-2 stale-copy manifest roots_r2.json & RULING.md addendum; CI tests/no-media/no-desk-close all SUCCESS)"
+        },
+        {
+          "at": "2026-12-13T10:46Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-13T18:00:00Z"
         }
       ],
-      "remaining_action": "Parked for independent non-producer Chief review and merge of HOS PR #1063",
+      "remaining_action": "Await J5768 corrections and validation evidence, then independently review and merge the corrected PR",
       "kind": "assembly",
       "plain": "Register 18 merged HOS main scripts in the Flow compatibility registry and prepare a reviewed Round-2 cleanup manifest for stale finished-job worktrees",
       "progress": {
@@ -494401,7 +494406,12 @@
       },
       "taskKeys": [
         "HOS:008"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling 2026-12-13: CHANGES REQUIRED on HOS PR #1063 at d3f6849c. J5768 must correct duplicate archive destinations, document preservation of unpushed work and resolve required review_check.py failures; independent Chief acceptance and merge then required. No cleanup or J4659 release authorised.",
+        "check_at": "2026-12-13T18:00:00Z"
+      }
     },
     {
       "id": "J5297",
