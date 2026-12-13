@@ -527405,9 +527405,14 @@
           "at": "2026-12-13T03:12Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-13T03:14Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Take/combined/MP3 hashes match manifest; v06 lock read; producer codex so reviewer independent. faster-whisper small.en + small both omit 'that' ~9.5s; Scribe has it 9.56-9.62"
         }
       ],
-      "remaining_action": "Measure the new anesthesia opening take against the locked script",
+      "remaining_action": "Re-measure timings, loudness, pace and the 'that' conflict",
       "kind": "review",
       "plain": "Check the new anesthesia voice and opening timings",
       "rerouted_from": {
@@ -527419,16 +527424,17 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-13T03:12Z",
+        "at": "2026-12-13T03:14Z",
         "by": "claudecode",
         "plan": [
           "Read lock and take evidence",
           "Re-measure take timings words loudness",
           "Check splice and tail boundary",
           "Write KEEP/FIX review and publish"
-        ]
+        ],
+        "note": "Take/combined/MP3 hashes match manifest; v06 lock read; producer codex so reviewer independent. faster-whisper small.en "
       },
       "taskKeys": [
         "HOS:011"
