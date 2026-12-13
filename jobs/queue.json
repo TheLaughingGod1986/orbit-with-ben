@@ -530821,9 +530821,14 @@
           "at": "2026-12-13T05:24Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T05:25Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Approve publication of the completed cleanup; retain the later Orbit history stage after the studio move",
+      "remaining_action": "Inspect J2537 history, local commit 83f0d2ff5a, approval records, and downstream jobs J5650/J3012/J3962",
       "kind": "review",
       "recheck_of": "J2537",
       "due": "2026-11-18T18:00:00+00:00",
@@ -530839,10 +530844,13 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-13T05:24Z",
+        "at": "2026-12-13T05:25Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J2537 history and local closeout branch",
+          "Check publication approval and downstream blockers",
+          "Record verification result on J2537 and close J5714"
+        ]
       }
     },
     {
