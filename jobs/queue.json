@@ -506469,9 +506469,14 @@
           "at": "2026-12-13T00:37Z",
           "by": "relay",
           "what": "condition verification queued: J5688"
+        },
+        {
+          "at": "2026-12-13T00:41Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-13T07:00:00Z"
         }
       ],
-      "remaining_action": "HOS PR #1025 and OWB PR #1871 opened; park for Claude cloud vidIQ title score (<=10 cr, unavailable on macbook-2) and Chief merge",
+      "remaining_action": "Run Claude cloud vidIQ title score (<=10 cr, new vs current), reconcile HOS PR #1025 conflict with merged PR #1027 (surgery_long_description_v02.txt), update BREAKOUT_TESTS_2026-12.md with scores, and get Chief merge before 14 Dec 18:00Z",
       "due": "2026-12-14T18:00:00Z",
       "kind": "listing",
       "plain": "Writes a story-style title for the History of Science anesthesia film, as one of the new title tests",
@@ -506498,12 +506503,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "rechecked by claudecode J5563 at 08:36Z 12 Dec: still unmet. HOS PR #1025 and OWB PR #1871 both still OPEN, unmerged, 1 commit each (last 11 Dec 00:12Z), 0 PR comments. vidIQ title score (new vs current title, <=10 cr) still not recorded anywhere (not on main BREAKOUT_TESTS_2026-12.md, not on the thread); vidIQ MCP unavailable on the Mini. Needs Claude cloud vidIQ run, then Chief merges before the 14 Dec 18:00Z due date. No live video changed.",
-        "check_at": "2026-12-13T01:37:35+00:00",
-        "last_recheck": "J5563",
-        "checked_at": "2026-12-12T08:33:26+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5688"
+        "condition": "rechecked by gemini J5688 at 00:41Z 13 Dec: still unmet. vidIQ title score (new vs current title, <=10 cr) still not recorded anywhere (OWB PR #1871 merged 12 Dec 09:48Z at 263142f83b with 0 reviews, so main BREAKOUT_TESTS_2026-12.md still says vidIQ score pending Claude cloud 0/10 cr; nothing on OWB #1775 or HOS #694; vidIQ MCP unavailable on Mini). HOS PR #1025 still OPEN, unmerged (1 commit 8f90c031, 0 comments/reviews) and now CONFLICTING/DIRTY against HOS main after PR #1027 (J5532) merged surgery_long_description_v02.txt on 12 Dec 19:50Z. Needs Claude cloud vidIQ run, PR #1025 rebase/reconciliation with PR #1027 description template, BREAKOUT_TESTS_2026-12.md score update, and Chief merge before 14 Dec 18:00Z due date. No live video changed.",
+        "check_at": "2026-12-13T07:00:00Z",
+        "last_recheck": "J5688",
+        "checked_at": "2026-12-13T00:41:02+00:00",
+        "checked_by": "gemini"
       }
     },
     {
