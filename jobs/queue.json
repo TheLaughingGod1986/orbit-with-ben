@@ -534682,9 +534682,14 @@
           "at": "2026-12-13T10:12Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J5758-chief-review codex/J5758-chief-review"
+        },
+        {
+          "at": "2026-12-13T10:12Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-13T18:00:00Z"
         }
       ],
-      "remaining_action": "Complete the guard repairs and both MacBook checks before final acceptance",
+      "remaining_action": "Complete guard repair and MacBook verification; publish the ruling through Claude Code",
       "due": "2026-12-14T12:00:00Z",
       "kind": "assembly",
       "plain": "Stops the agents merging through GitHub's own button, which puts Ben's email on the public history",
@@ -534697,9 +534702,9 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J5758-chief-review codex/J5758-chief-review",
-        "check_at": "2026-12-13T16:12:48+00:00"
+        "type": "dependency",
+        "condition": "Chief FIX: PR 1965 is not approved to merge. Await J5761 repair, green CI and accepted Mini runtime evidence; then J5762 accepted receipts for both MacBook slots; plus privacy-reviewed publication of ruling 730e5a67a4. Chief verifies before closure.",
+        "check_at": "2026-12-13T18:00:00Z"
       }
     },
     {
