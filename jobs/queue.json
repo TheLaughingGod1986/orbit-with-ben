@@ -526937,13 +526937,13 @@
       "stage": "script",
       "after": "J5674",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-12T23:52Z",
-      "eta": "2026-12-13T01:52Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T23:02Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j5675-hos011 codex/j5675-hos011-opening-lock",
       "history": [
         {
           "at": "2026-12-12T23:02Z",
@@ -526979,6 +526979,11 @@
           "at": "2026-12-13T00:08Z",
           "by": "codex",
           "what": "step 3 of 4 done: Source checks and bounded draft budget recorded; script REJECT87.6 and episode BLOCK; J5681 owns repair. Local commit abe06171; no lock or spend."
+        },
+        {
+          "at": "2026-12-13T00:08Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/j5675-hos011 codex/j5675-hos011-opening-lock"
         }
       ],
       "remaining_action": "Publish the review evidence and obtain the repaired script before lock",
@@ -526999,7 +527004,12 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j5675-hos011 codex/j5675-hos011-opening-lock",
+        "check_at": "2026-12-13T06:08:40+00:00"
+      }
     },
     {
       "id": "J5676",
