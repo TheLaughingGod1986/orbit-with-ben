@@ -527509,9 +527509,14 @@
           "at": "2026-12-13T03:52Z",
           "by": "relay",
           "what": "condition verification queued: J5703"
+        },
+        {
+          "at": "2026-12-13T03:55Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-13T06:00:00Z"
         }
       ],
-      "remaining_action": "Await the corrective opening take, then independently check words and the ending",
+      "remaining_action": "Await J5702 corrective opening take and published exact-hash evidence, then run independent non-producer review of words, timings, and endpoint",
       "kind": "review",
       "plain": "Check the new anesthesia voice and opening timings",
       "rerouted_from": {
@@ -527539,10 +527544,12 @@
         "HOS:011"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Chief ruling codex 13 Dec: uphold independent FIX for take01 4333b81686437cea14bb2c62248020c6bc1f0084dca7a73ba81c3e88b74bb2f8; unresolved word check and non-decayed endpoint. HOS PR1044 merged 0ed8306f4718911fa8a4779177f27ab34b0f8822 with all five required checks green and privacy/role checks clean. J5702 now owns the sole corrective opening take under unchanged J5675 budget, then published exact-hash evidence returns here for independent non-producer acceptance. No new combined Scribe or third take. Reopen J5677 only when J5702 evidence is available; producer cannot accept. J5678 remains after J5677; J5669/J4643/J4644 and Ben final watch preserved. No VO or picture PASS, assembly release, listening claim or spend in this review.",
-        "check_at": "2026-12-13T04:52:01+00:00",
-        "recheck_task": "J5703"
+        "type": "input",
+        "condition": "UNMET (verified 2026-12-13T03:55Z, J5703): J5702 (sole corrective anesthesia opening take under unchanged J5675 budget, max 1 TTS + 1 opening Scribe <=90s) is still open/unclaimed with no HOS PR, branch, studio-live take02 media, or published exact-hash evidence. Take01 4333b81686437cea14bb2c62248020c6bc1f0084dca7a73ba81c3e88b74bb2f8 remains FIX (HOS PR #1044 merged 0ed8306f4718911fa8a4779177f27ab34b0f8822). Reopen J5677 only after J5702 completes and publishes exact-hash evidence for independent non-producer acceptance (producer cannot accept). J5678 remains after J5677; J5669/J4643/J4644 and Ben final watch preserved. No VO/picture PASS, assembly release, listening claim, or spend.",
+        "check_at": "2026-12-13T06:00:00Z",
+        "last_recheck": "J5703",
+        "checked_at": "2026-12-13T03:55:56+00:00",
+        "checked_by": "gemini"
       }
     },
     {
