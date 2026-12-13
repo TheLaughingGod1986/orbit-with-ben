@@ -536970,15 +536970,20 @@
           "at": "2026-12-13T12:41Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-13T12:46Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: r2_preflight: fail-closed scans + manifest-tied source validation; selftest 67/67; real preserve 15/15 eligible, 0 scan errors; 17/17 rows fresh"
         }
       ],
-      "remaining_action": "Fix r2_preflight scan error handling",
+      "remaining_action": "Complete PR1065 test parity",
       "kind": "assembly",
       "plain": "Fix the archive safety checks and finish the ledger regression tests",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-13T12:41Z",
+        "at": "2026-12-13T12:46Z",
         "by": "claudecode",
         "plan": [
           "Preflight fail-closed scans",
@@ -536986,7 +536991,8 @@
           "PR1065 test parity",
           "Regenerate evidence",
           "Push heads + hand off"
-        ]
+        ],
+        "note": "r2_preflight: fail-closed scans + manifest-tied source validation; selftest 67/67; real preserve 15/15 eligible, 0 scan "
       },
       "taskKeys": [
         "HOS:013"
