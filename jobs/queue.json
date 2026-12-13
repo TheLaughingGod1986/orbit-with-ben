@@ -1,5 +1,5 @@
 {
-  "next_id": 5771,
+  "next_id": 5772,
   "jobs": [
     {
       "id": "J0001",
@@ -535770,6 +535770,35 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J5771",
+      "title": "J5768 follow-up: repair posted-state tests and tighten archive preflight",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Elected Chief codex ruling on J5768 / HOS PR #1063 at 7482ba76bedd609e66fdd18b780e7caf74d861af, 13 Dec 2026: CHANGES REQUIRED; proposal (a) rejected. J5296 explicitly requires review_check.py PASS, so a pre-existing failure cannot substitute for it. Proposal (b) is approved for bounded implementation and independent review only, not production acceptance or a gate waiver. J5768 and J5296 remain held. J4659 and unrelated holds unchanged.\n\n1. Prepare a separate HOS PR changing only tests/test_j4682_flow_compatibility.py plus focused test evidence. Keep readers.py, guarded_apply.py, review_check.py, registry semantics, SKIP and replay checks unchanged. In BOTH real-copy tests run current-state reader replay, unknown-event refusal, export no-duplicate assertions and input immutability assertions regardless of target state. For the exact posted J5249 target, explicitly verify exactly one matching posted event with its receipt provenance and assert guard.prepare refuses with the expected exact reason. Do not catch an arbitrary exception or treat arbitrary posted/pending/malformed states as success. Retain the unposted apply path and synthetic apply/idempotence coverage. Add regression cases for both valid states and invalid duplicate/mismatched posted states. No skip, fabricated historical snapshot, snapshot editing, live ledger writes or bypass. Run ordinary compatibility tests and the unmodified production review entry on fresh immutable copies of current ledgers; record exit codes, snapshot hashes and unchanged-source evidence without private contents. Run check_all.sh. A test repair is approved in principle under the Chief process authority, but needs independent non-producer review and elected-Chief merge before use to accept J5296.\n\n2. On PR #1063, tighten the Round-2 destination and preservation preflight specification/evidence. Matching SHA256SUMS.txt alone does not prove the destination has no unrelated extra file or symlink: require exhaustive relative-path/type inventory, reject unexpected files/symlinks and unsafe symlink ancestors, and hash every existing payload against the pinned source before allowing a same-source partial resume. Never overwrite mismatching payload, merge unrelated data or delete on NAS. Preserve 17 unique destinations, four file-only guards and all orphaned-pointer protections.\n\nThe preservation helper currently checks tracked symlinks only with islink, excludes whole directory names from untracked scanning, and does not include missing_tracked in its verdict. Correct the evidence/preflight so it hashes symlink target bytes without following them, treats missing tracked files and failed git plumbing as non-eligible, and explicitly accounts for excluded/cache paths rather than assuming they contain no local work. Match old metadata via quarantined gitdir, never execute git in orphaned roots; revalidate commit-map/pushed refs and all content with read-only plumbing. Unknown evidence excludes the root. Store a privacy-safe reproducible checker/evidence with the PR, never private git identities or ledger contents. No cleanup execution or NAS writes.\n\n3. Return both PR heads with full logs and evidence for independent non-producer Chief review. Recheck all 18 main hashes (six test sources are basenames uniquely under tests/), 12 non-main hashes, collision/file-only guards and destination uniqueness. J5768/J5296 may close only after the corrected manifest and validation repair are independently accepted and merged; no Round-2 sweep or J4659 release is authorised by this job. No spend, generation, YouTube changes or account writes.\n",
+      "ref": "J5768",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-13T11:19Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T11:19Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Prepare separate test-repair PR and tighten the archive safety evidence",
+      "kind": "assembly",
+      "plain": "Fix the History of Science ledger tests and finish the safe archive plan"
     }
   ],
   "focus": [
