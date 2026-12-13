@@ -112,7 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5748 | any | blocked | codex | – | 011 picture · chief · HOS 011 independent acceptance of pre-Create receipt persistence | J5746 |
 | J5752 | mini | open (after J5737) | – | – | 011 picture · for claudecode · image · HOS 011: Four guide-assisted replacement stills | J5737 |
 | J5753 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J5758 | mini | blocked | codex | – | assembly · Block GitHub's merge button/API for every agent CLI on the Mini and MacBook (it stamps Ben's address) |  |
+| J5758 | mini | open | – | – | assembly · Block GitHub's merge button/API for every agent CLI on the Mini and MacBook (it stamps Ben's address) |  |
 | J5768 | mini | blocked | claudecode | – | assembly · J5296 corrections: unique archive destinations and resolve production-gate evidence | J5296 |
 | J5771 | mini | blocked | claudecode | – | assembly · J5768 follow-up: repair posted-state tests and tighten archive preflight | J5768 |
 | J5782 | mini | blocked | claudecode | – | assembly · J5771 corrections: fail closed on archive scan errors and complete test parity | J5771 |
