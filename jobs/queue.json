@@ -528058,19 +528058,31 @@
           "at": "2026-12-13T01:10Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T01:10Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Swap the self-referencing end-screen video to YqCWYlv_LCY and read it back",
+      "remaining_action": "Inspecting HOS Studio CDP port and reading live end screen on uAomPaOBrM8",
       "kind": "studio",
       "plain": "Changes the end screen of the History of Science compilation so it suggests a film viewers haven't just watched",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-13T01:10Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check live end screen in Studio",
+          "Update target video to Franklin",
+          "Reload Studio and verify saved state",
+          "Record note in launch file and report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:099"
+      ]
     },
     {
       "id": "J5690",
