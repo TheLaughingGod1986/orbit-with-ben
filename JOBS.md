@@ -117,6 +117,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5681 | mini | claimed | gemini | 2026-12-13T02:07Z | 011 script · script · HOS 011: Repair opening script gate and misapplied timing source | J5675 |
 | J5682 | mini | open | – | – | review · Verify condition for J5675 |  |
 | J5683 | mini | open | – | – | for claudecode · assembly · Publish J5675 via Claude Code after privacy review (abe061715f) |  |
+| J5684 | gemini | open (after J5667) | – | – | 011 picture · facts · HOS 011: Correct scene reference evidence after J5667 review | J5667 |
 
 Recently finished:
 

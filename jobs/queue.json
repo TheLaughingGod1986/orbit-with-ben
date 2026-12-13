@@ -1,5 +1,5 @@
 {
-  "next_id": 5684,
+  "next_id": 5685,
   "jobs": [
     {
       "id": "J0001",
@@ -527454,6 +527454,35 @@
       "kind": "assembly",
       "publish_key": "hos@abe061715f",
       "mini_only": true
+    },
+    {
+      "id": "J5684",
+      "title": "HOS 011: Correct scene reference evidence after J5667 review",
+      "needs": "gemini",
+      "repo": "hos",
+      "body": "J5667 Chief review FIX. Read completed local review commit 465643bc6e, jobs/reviews/J5667/REVIEW.md in /Volumes/MiniWork/scratch/j5667-chief-review, and HOS PR1038 head 58fc2f92aec67524cedbb83286e6513680715664. Original v01 must remain unchanged. After J5667 publication/Chief acceptance, run Gemini agy configured facts route and deliver versioned J5667_facts_v02 plus source-verification/change log. All 26 row/hash/window/timeline mappings and 37 topics must remain covered.\nResolve the five original groups with bounded evidence: Wells portrait vs prompt conflict; Morton dated portrait comparison and recommended reconstruction anchor; Abbott consistent adult reconstruction explicitly not verified likeness; P5:09a modern context is settled by locked STT Today at 452.72-453.22 s within 451.80-458.50 s (verify single-float geometry, then revalidate timing after J5678); P5:15a paired Lister spray assembly is visible in approved M0003436 but absent in generated midpoint, so retain FIX and support or soften the tray material/date assertion. Additionally correct P5:04b/P5:05a/P5:05b clean-shaven Simpson instruction: cited circa-1860 portrait visibly has side whiskers; do not assume it proves his exact 1847 appearance. Provide one sourced textual continuity specification per character, distinguishing portrait observation from reconstruction and marking uncertainty FLAG. No generation or character-sheet PASS.\nSupply missing STT and approved Lister pixels to the packet; source portraits are at ~/_desk/J5667/wells.jpg and simpson.jpg. Directly verify every distinct source quote and factual assertion behind permitted visual descriptions; separate references from image reuse rights. Density/colourless-liquid quotes alone do not support all vapour visibility/direction claims. Do not claim an exhaustive absence of Abbott portraits. PMC10431558 gave this reviewer a browser challenge, not quote verification. Fetch supported alternatives or record FLAG; never guess.\nBound work to these named groups, Simpson correction and deduplicated source audit. Preserve J2659 source overrides, originals, WAV, row bounds and superseding Part01 chain. GBP 0, zero generation even free routes, no narration rewrite or media changes. Return for independent acceptance, not plate KEEP. J5668 must wait for this corrected reference deliverable as well as publication/acceptance of J5667; J4643/J4644 remain held under existing dependencies and check date.",
+      "ref": "J5667",
+      "film": "011",
+      "stage": "picture",
+      "after": "J5667",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-13T00:16Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T00:16Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Correct portrait descriptions, verify source support and settle the remaining scene references",
+      "kind": "facts",
+      "plain": "Correct the historical people and medical equipment references for the surgery film"
     }
   ],
   "focus": [
