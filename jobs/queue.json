@@ -243452,15 +243452,20 @@
           "at": "2026-12-13T00:54Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Claimed J2708 after J5638 confirmed softBlock cleared; auditing HOS app env requirements and live Vercel CLI state."
+        },
+        {
+          "at": "2026-12-13T00:57Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Provisioned new Neon free_v3 store store_fZH6KioKdkMqFMQK (hos-content-ops-preview, Neon project calm-sea-27242143, region lhr1, auth=false, cost=Free, paymentMethodRequired=false) and connected to history-of-science-content-ops Preview ONLY (spc_lfjnO0RV2uwaqnkB; 17 Preview-only env vars, 0 Production)."
         }
       ],
-      "remaining_action": "Verify Vercel team state, Neon free_v3 availability, and empty HOS Preview/Production env lists",
+      "remaining_action": "Configure Preview-only DIRECT_URL, disposable auth/encryption secrets, and PUBLISHING_DRY_RUN=true, then verify isolation",
       "kind": "assembly",
       "plain": "Set up a safe test database for the History of Science app preview",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-13T00:54Z",
+        "at": "2026-12-13T00:57Z",
         "by": "gemini",
         "plan": [
           "Verify Vercel team and empty envs",
@@ -243468,7 +243473,7 @@
           "Set Preview-only DB URLs and disposable safe secrets",
           "Verify isolation, record evidence PR, hand back to J2704"
         ],
-        "note": "Claimed J2708 after J5638 confirmed softBlock cleared; auditing HOS app env requirements and live Vercel CLI state."
+        "note": "Provisioned new Neon free_v3 store store_fZH6KioKdkMqFMQK (hos-content-ops-preview, Neon project calm-sea-27242143, regi"
       },
       "taskKeys": [
         "HOS:006"
