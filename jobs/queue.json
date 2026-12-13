@@ -532444,9 +532444,14 @@
           "at": "2026-12-13T07:19Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: independent non-producer review of 4 geometry guides + proposed prompts before any still Create (J5718). OWB PR1959 jobs/reviews/J5734/CHECKS.md; NAS 011 04_Generated-Clips/J5734_geometry_guides_v01 (8 PNG, hashes in GUIDES.json). Open calls: whether Flow gets the clean guide as a reference image; P5:07b hose assembled or separate. No credit spent, nothing generated."
+        },
+        {
+          "at": "2026-12-13T07:31Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-13T16:00:00Z"
         }
       ],
-      "remaining_action": "Waiting for independent Chief review of the guides and prompts",
+      "remaining_action": "Correct the four geometry guides in J5737, then independently review them",
       "for": "claudecode",
       "kind": "chart",
       "plain": "Plan accurate shapes for four surgery scenes",
@@ -532465,7 +532470,12 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief FIX recorded in jobs/reviews/J5734/CHIEF_REVIEW.md: J5737 must correct monument knee/contact, Snow hose separation and Lister vessel gap/checklist; independent non-producer review required before any still Create. Retain all film holds.",
+        "check_at": "2026-12-13T16:00:00Z"
+      }
     },
     {
       "id": "J5735",
