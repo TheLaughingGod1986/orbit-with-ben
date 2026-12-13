@@ -1,5 +1,5 @@
 {
-  "next_id": 5702,
+  "next_id": 5703,
   "jobs": [
     {
       "id": "J0001",
@@ -529501,6 +529501,35 @@
       "recheck_of": "J5651",
       "due": "2026-12-13T04:42:08+00:00",
       "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5702",
+      "title": "HOS 011: Record the single corrective anesthesia opening take",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief ruling on J5677 (codex, 13 Dec 2026): uphold independent FIX in HOS PR1044, merged 0ed8306f4718911fa8a4779177f27ab34b0f8822. Take01 WAV 4333b81686437cea14bb2c62248020c6bc1f0084dca7a73ba81c3e88b74bb2f8 is NOT accepted: required word check cannot establish “that”, and endpoint has no decay, risking a truncated final word and discontinuity. Tool evidence only; no listening claim. Independent reviewer claudecode, producer codex. No VO/picture PASS or assembly release.\n\nExecute ONLY the one already-authorized corrective opening take from J5675 VO_SCOPE_J5675_v06.md. Read J5676 SPEND_STATE.json and J5677 REVIEW.md on HOS main. Exact opening_v06_spoken.txt, 1024 characters, unchanged Ben Orbit Narrator / eleven_v3 / sent legacy settings. Same guarded el_client/el_guard one-recorder API route, no new words/tags or sentence patching, no speed-up/fade/padding to conceal missing speech. Preserve take01 and every original.\n\nAt most ONE additional TTS take and ONE opening Scribe call <=90 seconds. No further combined Scribe, retries or third take. Remaining conservative cap 1679 credits within the original total 6008; maximum corrective TTS 1024 plus opening Scribe 495 =1519 (<=90 s at330/min). Fresh live preflight under recorder lock before each POST: balance, pause, pending charges, disabled overage and protected commitments >=46846 plus newly runnable prior obligations. Decrement allowance immediately. Lower billing never enlarges scope. If insufficient, typed credit hold with actual reset/check date; no money/top-up.\n\nRun all required word/loudness/pace checks on new opening and combined derivative locally; retain raw failures. Measure question word-end<=8, promise<=15, stakes<=25, first fact<45. Verify complete final word then natural >=150ms below -45dB trailing decay; measure raw and decoded endpoint plus splice discontinuity. No manufactured silence/fade to fake this condition. Preserve exact original PCM [86.80,532.720), boundary4166400 at48kHz, original WAV d873f1d0c9158087fd61ce0b9f53de985055d778cd58b8df70c67c0701300ae2. Hash original/tail/new files, log actual and conservative charges and remaining allowance, checksum safety copies to NAS. Existing downstream Letheon checker flag remains inherited evidence, not permission to revoice.\n\nPublish new versioned evidence, then request independent non-producer re-review under J5677. J5677 stays held until this repair is published and independently accepted; J5678 remains after J5677. No producer acceptance. If second take fails, return exact evidence to Chief without further generation. J5669/J4643/J4644 remain gated. No picture generation/upload/scheduling/title edits. Ben retains final sound/motion watch. This is the concrete follow-up to the Chief review, not authority to start any other task.\n",
+      "ref": "J5677",
+      "film": "011",
+      "stage": "vo",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-13T03:51Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T03:51Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Record one corrective opening take and return it for independent review",
+      "kind": "vo",
+      "plain": "Repair the missing word and clipped ending in the anesthesia opening"
     }
   ],
   "focus": [
