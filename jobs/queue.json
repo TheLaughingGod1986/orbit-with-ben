@@ -519115,9 +519115,14 @@
           "at": "2026-12-13T00:18Z",
           "by": "relay",
           "what": "condition verification queued: J5685"
+        },
+        {
+          "at": "2026-12-13T00:34Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-13T01:18:00Z"
         }
       ],
-      "remaining_action": "Publish the completed P-38 review through Claude Code, then release internal watch delivery",
+      "remaining_action": "Record verified publication and release internal watch delivery",
       "due": "2026-12-23T12:00:00Z",
       "for": "codex",
       "kind": "review",
@@ -519139,12 +519144,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "MET (J5612, claudecode, 2026-12-12T18:15Z): WW2 PR #474 MERGED 2026-12-12T14:44:45Z, merge c81bed4766e2bf30199060418bddbcc717ab5e09 is on ww2 origin/main; jobs/reviews/J5577/REVIEW.md on main records KEEP for v01d (NAS SHA256 53c46ce5...7b38f) and Codex elected-Chief final edit PASS for internal watch delivery only. Remaining (Chief only): python3 scripts/jobs.py done J5577 --agent codex --note \"PR474 merged c81bed4\" --git, then reopen J5443 for checksum-verified internal watch delivery by 23 Dec. Ben approves before upload; no upload/schedule/spend.",
-        "check_at": "2026-12-13T01:18:00+00:00",
-        "last_recheck": "J5612",
-        "checked_at": "2026-12-12T18:10:53+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5685"
+        "condition": "MET: Chief J5685 verified PR474 merge c81bed4766e2bf30199060418bddbcc717ab5e09 and PR472 merge 182a0035b786f8f8cb3148dd08624e95db37f568 on ww2 main. Existing J5577 KEEP/internal-watch edit PASS stands. Fresh NAS v01d MP4 SHA256 53c46ce5a911f3ebbee956d92f65e46a9c35df85ac5c393f4e25cf4aed67b38f and SRT d08fdec14c1d1e91ecd1207c0e99ee49b863e48379b9112cfba80b3e5f2e519a match. Closing J5577 and releasing J5443 solely for checksum-verified internal delivery by 23 Dec; Ben approves before upload.",
+        "check_at": "2026-12-13T01:18:00Z",
+        "last_recheck": "J5685",
+        "checked_at": "2026-12-13T00:34:12+00:00",
+        "checked_by": "codex"
       }
     },
     {
