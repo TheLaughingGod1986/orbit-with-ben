@@ -533797,21 +533797,27 @@
           "at": "2026-12-13T09:06Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-13T09:07Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Read J5742 and J5730 rulings and the exact PR1060 driver/test files at 8c0fd5ea; now replaying failure paths"
         }
       ],
-      "remaining_action": "Review the receipt guard and replay failures before deciding whether correction work may proceed",
+      "remaining_action": "Replay persistence and crash failures before recording the code verdict",
       "kind": "chief",
       "plain": "Check that generation evidence is saved before making another surgery picture",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-13T09:06Z",
+        "at": "2026-12-13T09:07Z",
         "by": "codex",
         "plan": [
           "Read rulings and exact code diff",
           "Replay receipt and crash failures",
           "Record acceptance or fixes and report"
-        ]
+        ],
+        "note": "Read J5742 and J5730 rulings and the exact PR1060 driver/test files at 8c0fd5ea; now replaying failure paths"
       },
       "taskKeys": [
         "HOS:011"
