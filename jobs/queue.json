@@ -531332,10 +531332,10 @@
       "stage": "picture",
       "after": "J5713",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "macbook",
-      "since": "2026-12-13T06:00Z",
-      "eta": "2026-12-13T08:00Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T05:42Z",
       "result": "",
@@ -531354,6 +531354,11 @@
           "at": "2026-12-13T06:05Z",
           "by": "macbook",
           "what": "step 1 of 3 done: Verified 4/4 accepted NAS start PNG hashes (P2:10a, P4:02b, P4:03b, P4:04b; 1376x768) match J5713 and J5707 Lite routes; Flow CDP 9222 and _desk/state/flow/shared are Mini-only"
+        },
+        {
+          "at": "2026-12-13T06:05Z",
+          "by": "macbook",
+          "what": "released: Mini-only Flow read required: MacBook lacks _desk/state/flow/shared lock/ledger and Flow CDP 9222 browser. Verified 4/4 accepted NAS start hashes (P2:10a, P4:02b, P4:03b, P4:04b; 1376x768) match J5713; releasing open for claudecode on Mini."
         }
       ],
       "remaining_action": "Mini-only Flow (CDP 9222) and _desk/state/flow/shared read: refresh Ultra/balance/pending/reservations and Veo prices (x1/8s/720p) without Create, then finish manifest",
