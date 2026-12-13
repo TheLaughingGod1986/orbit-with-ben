@@ -494449,6 +494449,11 @@
           "at": "2026-12-13T11:19Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-13T18:00:00Z"
+        },
+        {
+          "at": "2026-12-13T11:43Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-13T17:45:00Z"
         }
       ],
       "remaining_action": "Await J5771 and independent acceptance of corrected PR 1063 and test repair",
@@ -494472,9 +494477,12 @@
         "HOS:008"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Chief codex J5768 review 13 Dec: original work stays held. J5771 must repair the production tests in a separate reviewed PR and tighten PR 1063 archive preflight; then independent Chief acceptance and merge of the complete corrected deliverable are required. Production gate remains red; no cleanup or J4659 release authorised.",
-        "check_at": "2026-12-13T18:00:00Z"
+        "type": "input",
+        "condition": "UNMET at 2026-12-13T11:45Z: HOS PR #1063 still OPEN, unmerged, head b73c3b35 (J5768 corrections 7482ba76 + J5771 tightening pushed 11:13Z/11:36Z, CI tests/no-media/no-desk-close green). No independent non-producer Chief acceptance or merge recorded yet; J5768 still blocked awaiting that review. J5296 closes only after elected-Chief approval + merge of the corrected deliverable. No cleanup or J4659 release authorised.",
+        "check_at": "2026-12-13T17:45:00Z",
+        "last_recheck": "J5769",
+        "checked_at": "2026-12-13T11:43:35+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
