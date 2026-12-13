@@ -523037,6 +523037,11 @@
           "at": "2026-12-13T03:42Z",
           "by": "relay",
           "what": "condition verification queued: J5700"
+        },
+        {
+          "at": "2026-12-13T03:44Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-13T10:00:00Z"
         }
       ],
       "remaining_action": "Publish local review commit 779568d63e (codex/J5620-chief-review) via Claude Code after Chief resolves missing publish handoff, then Chief merge/close J5620",
@@ -523064,12 +523069,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J5620-chief-review codex/J5620-chief-review (commit 779568d63e, jobs/reviews/J5620/REVIEW.md still local-only: absent from origin and origin/main, no PR; no Publish J5620 job exists because relay_handoffs.already_queued() false-matched J5625; claudecode down until 2026-12-13T03:00Z; needs Chief to queue publication or rule on J5620)",
-        "check_at": "2026-12-13T04:42:08+00:00",
-        "last_recheck": "J5692",
-        "checked_at": "2026-12-13T01:06:35+00:00",
-        "checked_by": "gemini",
-        "recheck_task": "J5700"
+        "condition": "PART MET 2026-12-13T03:5xZ (J5700): Codex ruling 779568d63e published by claudecode, cherry-picked clean onto main as b912196319 on branch claudecode/J5620-chief-review, draft PR #1939 (jobs/reviews/J5620/REVIEW.md only, privacy-checked; not covered by CI). UNMET: Chief to merge PR #1939 and close J5620. Its corrections were already delivered by J5625 (PASS, PR1913 merged as 4245a6dd16). Chief run: jobs.py reopen J5620 then done.",
+        "check_at": "2026-12-13T10:00:00Z",
+        "last_recheck": "J5700",
+        "checked_at": "2026-12-13T03:44:12+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
