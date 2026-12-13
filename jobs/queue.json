@@ -488345,13 +488345,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 25,
-      "status": "blocked",
-      "by": "gemini",
+      "status": "done",
+      "by": "codex",
       "since": "2026-12-13T07:33Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-09T00:25Z",
-      "result": "parked for Chief: review and merge open PR #1953 (from sibling J5726, CI Rules check green, Vitest 352/352), which already imports FY9D-R2ORPo 7d (5-11 Dec 2026 Pacific) with reachBySource (search 81/0%, suggested 35/0%, browse 1/0%; no External/Other rows) and searchTerms (amphibious boat 1, trap lore ross 1), independently verified live on CDP 9222 at 07:36Z and verified in scorecard.py (picks7d=36). No duplicate PR opened to avoid conflict with PR #1953/#1957; merging PR #1953 satisfies both J5726 and J5225 and unblocks J5727 (#26/#36).",
+      "result": "Chief KEEP with corrections in merged PR #1953 (head c11a5ec06b; merge ca7be6832d), jobs/reviews/J5726/REVIEW.md. Exact 5-11 Dec Pacific: 117 impressions/0% CTR, Search 81+Suggested 35+Browse 1; returning viewers and absent sources null with reasons. Strict import and 22 focused tests pass; CI green; privacy scan clean. Six views and suppressed retention do not support an opening defect or trim. Keep current packaging; J5739 typed input check 15 Dec 07:00Z for completed 12-13 Dec source-specific data. J5727 rules review dependency released. No live changes or spend.",
       "history": [
         {
           "at": "2026-12-09T00:25Z",
@@ -488437,9 +488437,14 @@
           "at": "2026-12-13T07:37Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: review and merge open PR #1953 (from sibling J5726, CI Rules check green, Vitest 352/352), which already imports FY9D-R2ORPo 7d (5-11 Dec 2026 Pacific) with reachBySource (search 81/0%, suggested 35/0%, browse 1/0%; no External/Other rows) and searchTerms (amphibious boat 1, trap lore ross 1), independently verified live on CDP 9222 at 07:36Z and verified in scorecard.py (picks7d=36). No duplicate PR opened to avoid conflict with PR #1953/#1957; merging PR #1953 satisfies both J5726 and J5225 and unblocks J5727 (#26/#36)."
+        },
+        {
+          "at": "2026-12-13T08:06Z",
+          "by": "codex",
+          "what": "done: Chief KEEP with corrections in merged PR #1953 (head c11a5ec06b; merge ca7be6832d), jobs/reviews/J5726/REVIEW.md. Exact 5-11 Dec Pacific: 117 impressions/0% CTR, Search 81+Suggested 35+Browse 1; returning viewers and absent sources null with reasons. Strict import and 22 focused tests pass; CI green; privacy scan clean. Six views and suppressed retention do not support an opening defect or trim. Keep current packaging; J5739 typed input check 15 Dec 07:00Z for completed 12-13 Dec source-specific data. J5727 rules review dependency released. No live changes or spend."
         }
       ],
-      "remaining_action": "Awaiting elected Chief (codex) review and merge of PR #1953 to close both J5726 and J5225",
+      "remaining_action": "",
       "due": "2026-12-13T12:00:00Z",
       "kind": "studio",
       "taskKeys": [
@@ -488458,7 +488463,8 @@
           "Commit/push from clean worktree, post report & complete job"
         ],
         "note": "Independently verified live Studio CDP 9222 (07:36Z) matches open PR #1953 (J5726) verbatim: 117 impr / 0% CTR (search 8"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1953"
     },
     {
       "id": "J5226",
@@ -532004,13 +532010,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
+      "status": "done",
+      "by": "codex",
       "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T06:40Z",
-      "result": "",
+      "result": "Chief KEEP with corrections in merged PR #1953 (head c11a5ec06b; merge ca7be6832d), jobs/reviews/J5726/REVIEW.md. Exact 5-11 Dec Pacific: 117 impressions/0% CTR, Search 81+Suggested 35+Browse 1; returning viewers and absent sources null with reasons. Strict import and 22 focused tests pass; CI green; privacy scan clean. Six views and suppressed retention do not support an opening defect or trim. Keep current packaging; J5739 typed input check 15 Dec 07:00Z for completed 12-13 Dec source-specific data. J5727 rules review dependency released. No live changes or spend.",
       "history": [
         {
           "at": "2026-12-13T06:40Z",
@@ -532056,15 +532062,21 @@
           "at": "2026-12-13T08:06Z",
           "by": "codex",
           "what": "reopened: Chief ruling recorded in merged PR #1953 REVIEW.md, merge ca7be6832d. Reopen only to claim and close this completed reviewed deliverable; J5739 typed 15 Dec 07:00Z input follow-up is recorded."
+        },
+        {
+          "at": "2026-12-13T08:06Z",
+          "by": "codex",
+          "what": "done: Chief KEEP with corrections in merged PR #1953 (head c11a5ec06b; merge ca7be6832d), jobs/reviews/J5726/REVIEW.md. Exact 5-11 Dec Pacific: 117 impressions/0% CTR, Search 81+Suggested 35+Browse 1; returning viewers and absent sources null with reasons. Strict import and 22 focused tests pass; CI green; privacy scan clean. Six views and suppressed retention do not support an opening defect or trim. Keep current packaging; J5739 typed input check 15 Dec 07:00Z for completed 12-13 Dec source-specific data. J5727 rules review dependency released. No live changes or spend."
         }
       ],
-      "remaining_action": "Verify PR #1953 checks, post report on studio thread, and park J5726 for Chief review and merge",
+      "remaining_action": "",
       "due": "2026-12-12T17:00:06Z",
       "kind": "studio",
       "plain": "Read how Higgins Boat: How 23,000 Plywood Hulls Made D-Day performed in its first seven days",
       "taskKeys": [
         "WW2:015"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1953"
     },
     {
       "id": "J5727",
