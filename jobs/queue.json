@@ -528064,13 +528064,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "macbook-2",
       "since": "2026-12-13T00:57Z",
-      "eta": "2026-12-13T02:57Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-13T00:48Z",
-      "result": "",
+      "result": "parked for Chief: the MacBook run on codex ended (exit 0) with its work pushed and the job still open. Branch macbook/J5690 in orbit-with-ben is 2 commit(s) ahead of main; pull request https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1935. Review and merge it and close the job, or reopen the job with a note.",
       "history": [
         {
           "at": "2026-12-13T00:48Z",
@@ -528081,6 +528081,11 @@
           "at": "2026-12-13T00:57Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T01:06Z",
+          "by": "macbook-2",
+          "what": "blocked: parked for Chief: the MacBook run on codex ended (exit 0) with its work pushed and the job still open. Branch macbook/J5690 in orbit-with-ben is 2 commit(s) ahead of main; pull request https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1935. Review and merge it and close the job, or reopen the job with a note."
         }
       ],
       "remaining_action": "Add a shared address refusal to launch_check, owb_thread and jobs, with tests; open a PR",
