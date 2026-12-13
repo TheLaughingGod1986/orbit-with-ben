@@ -526617,9 +526617,14 @@
           "at": "2026-12-13T01:26Z",
           "by": "relay",
           "what": "condition verification queued: J5693"
+        },
+        {
+          "at": "2026-12-13T01:30Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-13T03:30:00Z"
         }
       ],
-      "remaining_action": "Publish the completed scene-reference ruling through J5687, then have Chief verify it before releasing the corrections",
+      "remaining_action": "Publish completed J5667 Chief review commit 21554d1aab via J5687 once Claude Code resumes, then have elected Chief check the published FIX ruling before releasing J5684",
       "due": "2026-12-13T12:00:00Z",
       "kind": "facts",
       "plain": "Check the people, medical equipment and vapour in the surgery scenes",
@@ -526636,12 +526641,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "J5686 verified 2026-12-13: completed review 21554d1aab1816931aa9504d3c1918441b04321f remains local in /Volumes/MiniWork/scratch/j5667-chief-review on codex/j5667-chief-review. No matching remote branch or PR; jobs/reviews/J5667/REVIEW.md absent from GitHub main (404). Publication job J5687 is open. Requires its privacy-reviewed publication and elected-Chief check of the published FIX ruling. HOS PR1038 remains OPEN at 58fc2f92; J5684 corrections and J5668 dependency remain required, no picture or assembly clearance.",
-        "check_at": "2026-12-13T02:26:32+00:00",
-        "last_recheck": "J5686",
-        "checked_at": "2026-12-13T00:22:58+00:00",
-        "checked_by": "codex",
-        "recheck_task": "J5693"
+        "condition": "J5693 verified 2026-12-13T01:28Z: completed review 21554d1aab1816931aa9504d3c1918441b04321f remains local only in /Volumes/MiniWork/scratch/j5667-chief-review on codex/j5667-chief-review (clean, 1 file jobs/reviews/J5667/REVIEW.md). No matching remote branch or PR on origin; jobs/reviews/J5667/REVIEW.md absent from GitHub main (HTTP 404). Publication job J5687 remains open (for claudecode, currently marked down until 2026-12-13T03:00:00Z). Requires J5687 privacy-reviewed publication and elected-Chief check of the published FIX ruling. HOS PR1038 remains OPEN at 58fc2f92; J5684 corrections (open) and J5668 dependency on J5684 remain required, no picture or assembly clearance.",
+        "check_at": "2026-12-13T03:30:00Z",
+        "last_recheck": "J5693",
+        "checked_at": "2026-12-13T01:30:49+00:00",
+        "checked_by": "gemini"
       }
     },
     {
