@@ -541019,13 +541019,13 @@
       "stage": "",
       "after": "J5788",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-13T22:23Z",
-      "eta": "2026-12-14T00:23Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T22:19Z",
-      "result": "",
+      "result": "parked for Chief: code review of HOS PR #1068 (head 006dc15d, J5788 Option A holding mode + hosted dry-run guard). Evidence in PR body: typecheck/lint clean; Vitest 336/336 on disposable loopback DB; check_all 11/11; DB-free build 0; DB-free probes / 200 holding, all restricted routes/methods 503 + Retry-After + no-store, no redirects, 0 DB connection attempts; configured mode unchanged. Not deployed; Preview/Production validation needs a separate scoped decision. Logs ~/_desk/J5825/evidence",
       "history": [
         {
           "at": "2026-12-13T22:19Z",
@@ -541051,6 +541051,11 @@
           "at": "2026-12-13T22:29Z",
           "by": "claudecode",
           "what": "step 3 of 5 done: Run 1: DB-free / 200 holding, restricted 503 + Retry-After + no-store, 0 DB connections; 336/336 Vitest; configured mode unchanged. Fixed Next trailing-slash 308 that ran before the guard; rerunning"
+        },
+        {
+          "at": "2026-12-13T22:32Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: code review of HOS PR #1068 (head 006dc15d, J5788 Option A holding mode + hosted dry-run guard). Evidence in PR body: typecheck/lint clean; Vitest 336/336 on disposable loopback DB; check_all 11/11; DB-free build 0; DB-free probes / 200 holding, all restricted routes/methods 503 + Retry-After + no-store, no redirects, 0 DB connection attempts; configured mode unchanged. Not deployed; Preview/Production validation needs a separate scoped decision. Logs ~/_desk/J5825/evidence"
         }
       ],
       "remaining_action": "Final evidence rerun (build, probes, Vitest, check_all), then PR and Chief review",
