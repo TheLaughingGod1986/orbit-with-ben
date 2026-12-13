@@ -121,13 +121,13 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5771 | mini | blocked | claudecode | – | assembly · J5768 follow-up: repair posted-state tests and tighten archive preflight | J5768 |
 | J5775 | gemini | open | – | – | 023 sources · for gemini · facts · WW2 023 Seabees: independent v03 claims clearance after Chief FIX |  |
 | J5776 | mini | open (after J5775) | – | – | 023 script · script · WW2 023 Seabees: consolidated v04 after independent claims check |  |
-| J5778 | mini | claimed | claudecode | 2026-12-13T14:04Z | review · Verify condition for J5668 |  |
 | J5779 | mini | open | – | – | review · Verify condition for J5717 |  |
 | J5780 | mini | open | – | – | review · Verify condition for J5730 |  |
 | J5781 | mini | open | – | – | for claudecode · assembly · Publish J5288 v03 Chief review via Claude Code (9495f0ecc2) |  |
 
 Recently finished:
 
+- J5778 done: Verify condition for J5668 (done)
 - J5777 done: Verify condition for J5288 (done)
 - J5774 done: Verify condition for J5764 (done)
 - J5773 done: Verify condition for J2537 (NOT MET at 2026-12-13T11:36Z. Updated J2537 hold via jobs.py wait --recheck J5773 (next check 2026-12-16T09:00:00Z): (1) local commit 83f0d2ff5a still unpushed and lacks explicit publication approval/Chief disposition (only RECONCILIATION_2026-12-12.md unpublished; both OWB/HOS email ratchets pass 8/8 with empty hold lists); (2) HOS three-commit repair J5650 is now DONE and ACCEPTED (HOS PR #1058 merged, MacBook J5740/J5757 done, OWB PR #1966 merged; HOS PR #1059 & J5741 still open), while HOS SUPPORT_REQUEST.md (with 13 Dec addendum) remains NOT SENT; (3) Orbit stage 6 still waits on studio move J3012/J3962 (blocked to 2026-12-16T08:45:00Z; studio_split streak reads 0, last day 2026-12-11). All prior Ben rewrite approvals remain valid. No pushes, no spend, no YouTube/NAS changes.)
@@ -137,4 +137,3 @@ Recently finished:
 - J5767 done: Mac mini disk at 0.6 GB free: get back to 20 GB free safely (offload, caches, scratch to the SSD/NAS) (Mini disk 590 MB -> 20,696 MB free, £0, nothing deleted on the NAS. nas_offload PID 15521 is live, not stuck, left running. Caches-only freed ~6 MB. git worktree remove on 53 clean, unused worktrees of done/cancelled jobs (branches kept; list in ~/_desk/J5767/wt_removed.txt). J2772-oppti .next/.open-next build output (0.96 GB) removed. .codex: only 1 session file older than 14 days, none removed. Kept: dirty or recent worktrees and 11 orphaned HOS worktrees from the J5311 swap (~4.8 GB, can't be git-checked). Report: thread 7670904941.)
 - J5766 done: Betelgeuse Shorts rXKIOUoZSGg and emKN9xjDswI: reschedule after the long's new 23 Dec date (they would air before it), with their Buffer posts (done)
 - J5765 done: Publish J5288 Chief FIX ruling after independent privacy review (Chief codex: publication accepted; PR 1970 MERGED on main as 3ca0a7d8d99ee830e7aeb080e2c94177c1d2c03c, exact reviewed head a8aa87cbce5d9916946d547e09b9519d6fb9764e. Historical ruling byte-identical; independent claudecode privacy review confirmed; role identities verified and old ancestry excluded. Local privacy checks passed; no-CI path-filter exception in ruling 7671127891. J5288 reopened for one consolidated v03 incorporating completed J5322/J5323 findings, then independent changed-claims clearance and script-lock review. Existing FIX, VO and credit gates retained. Only publication task closed; no script approval, spend or live action.)
-- J5763 done: Verify condition for J5288 (NOT MET: J5288 ruling remains local only. Queued independent publication J5765 for claudecode; updated J5288 input hold with recheck J5763 for 2026-12-13T16:30Z. No lock, VO or live changes.)
