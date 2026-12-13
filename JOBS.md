@@ -116,7 +116,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5753 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5757 | macbook | open | – | – | assembly · MacBook: move both History of Science clones onto the repaired history and arm the old-commit guard (J5650 follow-up) |  |
 | J5758 | mini | blocked | codex | – | assembly · Block GitHub's merge button/API for every agent CLI on the Mini and MacBook (it stamps Ben's address) |  |
-| J5760 | mini | open | – | – | review · Verify condition for J5620 |  |
+| J5760 | mini | claimed | gemini | 2026-12-13T12:02Z | review · Verify condition for J5620 |  |
 
 Recently finished:
 
