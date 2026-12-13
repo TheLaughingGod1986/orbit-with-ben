@@ -540054,9 +540054,14 @@
           "at": "2026-12-13T21:06Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T21:06Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: At the panel deadline, record the unavailable third critique and release the packaging decision; keep thumbnails held",
+      "remaining_action": "Verify the missing third thumbnail critique against the existing Chief ruling",
       "kind": "review",
       "recheck_of": "J5646",
       "due": "2026-12-13T22:01:32+00:00",
@@ -540074,9 +540079,17 @@
         "of": 3,
         "at": "2026-12-13T21:06Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify the prior ruling and panel state",
+          "Record the omitted critic slot",
+          "Close the verification and report"
+        ]
+      },
+      "taskKeys": [
+        "OWB:002",
+        "OWB:019",
+        "OWB:020"
+      ]
     }
   ],
   "focus": [
