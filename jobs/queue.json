@@ -494699,9 +494699,14 @@
           "at": "2026-12-13T05:23Z",
           "by": "relay",
           "what": "condition verification queued: J5715"
+        },
+        {
+          "at": "2026-12-13T05:35Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-13T06:35:00Z"
         }
       ],
-      "remaining_action": "Publish the review through Claude Code, then Chief checks it before exact recipe preparation resumes",
+      "remaining_action": "Complete J5716 Claude Code privacy-reviewed publication of b0c03a424d, then Chief check/merge before J5302 exact-cut preparation resumes",
       "kind": "assembly",
       "plain": "Repairing the ending and number graphic in the Pluto Short",
       "progress": {
@@ -494719,10 +494724,12 @@
         "OWB:034"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Claude Code privacy-reviewed publication of b0c03a424d followed by Chief check; no production render approval.",
-        "check_at": "2026-12-13T06:23:30+00:00",
-        "recheck_task": "J5715"
+        "type": "input",
+        "condition": "Unmet (J5715, 13 Dec 05:35Z): Claude Code privacy-reviewed publication of b0c03a424d (J5716, open/unclaimed; branch codex/j5302-chief-review local-only in /Volumes/MiniWork/scratch/j5302-chief-review, 0 PRs, not on origin/main) followed by Chief check/merge; no production render approval. PR #1946 is a partial macbook recipe checkpoint only and does not replace this hold.",
+        "check_at": "2026-12-13T06:35:00Z",
+        "last_recheck": "J5715",
+        "checked_at": "2026-12-13T05:35:33+00:00",
+        "checked_by": "gemini"
       }
     },
     {
