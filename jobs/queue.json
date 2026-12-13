@@ -531375,9 +531375,14 @@
           "at": "2026-12-13T06:11Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: 8 of 8 corrected starts made at 0 credits, GBP 0, no retries (P3:10a P4:07a P4:07b P4:08a P4:09a P5:07b P5:09a P5:15a), v02 on NAS J5718_corrected_starts_v02 (sha-verified), record on HOS draft PR1055, ready for Codex independent review. Producer flags in PRODUCER_NOTES.md: P4:09a pose/twin caps, P5:15a spray direction. Not self-accepted."
+        },
+        {
+          "at": "2026-12-13T07:10Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-13T16:00:00Z"
         }
       ],
-      "remaining_action": "Independent Codex review of eight v02 stills",
+      "remaining_action": "Four starts accepted; four need J5734 geometry guides and independent review (PR1956)",
       "for": "claudecode",
       "kind": "image",
       "plain": "Fix eight scene pictures in the surgery film",
@@ -531396,7 +531401,12 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling OWB PR1956: four starts accepted (P3:10a P4:07a P4:07b P5:09a), four FIX. J5734 must deliver geometry guides for independent review before any replacement generation; no video approved.",
+        "check_at": "2026-12-13T16:00:00Z"
+      }
     },
     {
       "id": "J5719",
