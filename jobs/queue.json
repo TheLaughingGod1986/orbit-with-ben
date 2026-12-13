@@ -527022,9 +527022,14 @@
           "at": "2026-12-13T00:09Z",
           "by": "relay",
           "what": "condition verification queued: J5682"
+        },
+        {
+          "at": "2026-12-13T00:21Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-13T03:15:00Z"
         }
       ],
-      "remaining_action": "Publish the review evidence and obtain the repaired script before lock",
+      "remaining_action": "Publish J5675 evidence via J5683 (Claude Code), then Chief reviews PR #1039 (J5681 v05 DRAFT) for script lock and bounded VO budget",
       "kind": "chief",
       "plain": "Approve the checked anesthesia opening and voice recording limits",
       "progress": {
@@ -527044,10 +527049,12 @@
         "HOS:011"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j5675-hos011 codex/j5675-hos011-opening-lock",
-        "check_at": "2026-12-13T01:09:31+00:00",
-        "recheck_task": "J5682"
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j5675-hos011 codex/j5675-hos011-opening-lock (NOT MET at 2026-12-13T00:20Z: commit abe061715f is local-only, not on HOS origin, no PR; J5683 open/unclaimed while claudecode is down until 2026-12-13T03:00Z. Note: J5681 repaired v05 DRAFT is open at HOS PR #1039 for Chief lock review once J5675 publication completes.)",
+        "check_at": "2026-12-13T03:15:00Z",
+        "last_recheck": "J5682",
+        "checked_at": "2026-12-13T00:21:51+00:00",
+        "checked_by": "gemini"
       }
     },
     {
