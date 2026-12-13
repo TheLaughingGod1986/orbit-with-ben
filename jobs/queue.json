@@ -243067,10 +243067,10 @@
       "stage": "",
       "after": "J2483",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-13T09:34Z",
+      "eta": "2026-12-13T11:34Z",
       "created_by": "codex",
       "created_at": "2026-11-12T13:55Z",
       "result": "",
@@ -243154,12 +243154,25 @@
           "at": "2026-12-13T09:30Z",
           "by": "codex",
           "what": "reopened: Chief review J5751: condition MET. Accepted J2708 isolated Neon free_v3 evidence in merged HOS PR #1040 (5debd4970c4345629a8c9c91dc4f849374340785; all required checks green) plus claudecode 13 Dec 09:10Z read-only recheck: 21 Preview-only env vars, zero Prod/Dev, softBlock null, Production deployment unchanged. Resume existing J2704 on Mini for full hosted Preview build and login, unauthenticated denial, authenticated no-write home/operator smoke checks; revalidate isolated URLs and safe Preview settings before migration. Existing ruling #6813294950 remains binding: zero spend, no live database, no production configuration/deploy or publishing. Submit exact commit, Preview URL and results for Chief review. No external wait remains; ready for its assembly worker. Production remains HELD."
+        },
+        {
+          "at": "2026-12-13T09:34Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Run hosted Preview build and auth/home smoke checks once J2708 provisions isolated Neon free_v3 Preview DB after 2026-12-12T18:13:01Z unpause",
       "kind": "assembly",
       "plain": "Tests the updated History of Science website safely and investigates its broken home page.",
-      "mini_only": true
+      "mini_only": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-13T09:34Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J2705",
