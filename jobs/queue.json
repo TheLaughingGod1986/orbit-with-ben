@@ -533551,16 +533551,28 @@
           "at": "2026-12-13T08:55Z",
           "by": "codex",
           "what": "reopened: Chief review complete: PR1061 verified merged as 077571d603; reopen solely to record publication completion, preserving producer holds."
+        },
+        {
+          "at": "2026-12-13T08:56Z",
+          "by": "codex",
+          "what": "rerouted to codex: Elected Chief has reviewed and merged PR1061; route only the publication closure to codex."
         }
       ],
       "remaining_action": "Park the merge for the Chief",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "publish_key": "hos@95a013f039",
       "mini_only": true,
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "open",
+        "by": ""
+      }
     },
     {
       "id": "J5746",
