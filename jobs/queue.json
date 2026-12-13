@@ -532284,6 +532284,11 @@
           "at": "2026-12-13T22:35Z",
           "by": "relay",
           "what": "condition verification queued: J5828"
+        },
+        {
+          "at": "2026-12-13T22:41Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-14T01:45:00Z"
         }
       ],
       "remaining_action": "J5729 recovers Long (P2:08a) without Create and corrects Squire (P4:09b) and Simpson (P5:04b); independent Chief acceptance completes the seven starts",
@@ -532308,12 +532313,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "NOT MET at 18:4xZ 13 Dec (J5810, claudecode). J5729 still blocked (codex J5804 recheck 18:06Z, next 21:30Z): Long P2:08a KEEP start only (PR1061 merged 077571d603, NAS 506c71b9); P4:09b Squire v02 031b7501 and P5:04b Simpson v02 7a2d6cd8 rejected FIX, no accepted v03 start. Gates unchanged: J5748 blocked (HOS PR1060 draft OPEN e5afdfeeb136, 0 reviews, last update 09:17Z; no independent acceptance; next check 21:30Z); J5744 blocked on J5748 (next 21:30Z); PR1056 draft OPEN 4abfcae6, PR1062 OPEN 957fb597, both 0 reviews. No new HOS 011 job in queue after J5809. Wait for J5729 publication with exact P4:09b/P5:04b hashes and independent Chief acceptance (four originals accepted PR1954; Long accepted PR1061; no blind repeat review). No generation, spend or Flow use.",
-        "check_at": "2026-12-13T23:35:19+00:00",
-        "last_recheck": "J5810",
-        "checked_at": "2026-12-13T18:34:50+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5828"
+        "condition": "NOT MET, verified 13 Dec 22:4xZ in J5828 (unchanged since J5810). J5729 still blocked (last recheck J5816 21:35Z, next 01:30Z): only Long P2:08a KEEP start accepted (PR1061 merged 077571d603, NAS 506c71b9); P4:09b Squire v02 031b7501 and P5:04b Simpson v02 7a2d6cd8 rejected FIX, no corrected v03 start; no file written to NAS 011 folder since 21:30Z. Gates unchanged: J5748 blocked (J5817; HOS PR1060 draft OPEN e5afdfeeb136, 0 reviews, last update 09:17Z; no independent acceptance; next 04:00Z); J5744 blocked on J5748 (J5824 22:29Z, next 04:00Z); PR1056 draft OPEN 4abfcae6 and PR1062 OPEN 957fb597, both 0 reviews. Only new HOS main commit is PR1066 (J5787 Content Ops plan, unrelated). No new HOS 011 job after J5809. Wait for J5729 publication with exact P4:09b/P5:04b hashes and independent Chief acceptance (four originals accepted PR1954; Long accepted PR1061; no blind repeat review). No generation, spend or Flow use.",
+        "check_at": "2026-12-14T01:45:00Z",
+        "last_recheck": "J5828",
+        "checked_at": "2026-12-13T22:41:00+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
