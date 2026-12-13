@@ -111,7 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5739 | mini | blocked | codex | – | 015 upload · studio · FOH 015: assess completed 12-13 Dec stranger traffic after sparse seven-day read |  |
 | J5741 | cloud | open | – | – | assembly · J5650 follow-up: cloud fresh-clone acknowledgement before HOS writes |  |
 | J5744 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 Simpson white-cravat correction | J5742 |
-| J5746 | any | blocked | codex | – | 011 picture · for codex · chief · Chief decision on J5730 sibling starts | J5730 |
+| J5746 | any | open | – | – | 011 picture · for codex · chief · Chief decision on J5730 sibling starts | J5730 |
 | J5747 | mini | open (after J5748) | – | – | 011 picture · for claudecode · image · HOS 011 Morton entry and glass mouthpiece correction | J5746 |
 | J5748 | any | blocked | codex | – | 011 picture · chief · HOS 011 independent acceptance of pre-Create receipt persistence | J5746 |
 | J5751 | mini | blocked | claudecode | – | review · Verify condition for J2704 |  |
