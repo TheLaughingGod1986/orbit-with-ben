@@ -121,7 +121,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5805 | mini | open | – | – | review · Verify condition for J5744 |  |
 | J5806 | mini | open | – | – | review · Verify condition for J5768 |  |
 | J5807 | mini | open | – | – | review · Verify condition for J5771 |  |
-| J5808 | mini | open | – | – | review · `gemini-argon` · Retention autopsy (7d): "Why Does Pluto Have a Heart? (And Why It Has Zero Craters)" (jaAIgi5WuSM) |  |
+| J5808 | mini | claimed | gemini | 2026-12-13T18:26Z | review · `gemini-argon` · Retention autopsy (7d): "Why Does Pluto Have a Heart? (And Why It Has Zero Craters)" (jaAIgi5WuSM) |  |
 
 Recently finished:
 
