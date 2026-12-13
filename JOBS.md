@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5677 | mini | blocked | claudecode | – | 011 vo · review · HOS 011: Accept the replacement anesthesia opening VO | J5663 |
 | J5678 | mini | open (after J5677) | – | – | 011 picture · for claudecode · assembly · HOS 011: Retime anesthesia opening and downstream cues after accepted VO | J5663 |
 | J5684 | gemini | blocked | gemini | – | 011 picture · facts · HOS 011: Correct scene reference evidence after J5667 review | J5667 |
-| J5691 | any | open | – | – | chief · Chief: merge HOS PR #1040 (J2708 Preview DB) and reopen J2704 | J2708 |
+| J5691 | any | claimed | claudecode | 2026-12-13T05:50Z | chief · Chief: merge HOS PR #1040 (J2708 Preview DB) and reopen J2704 | J2708 |
 | J5701 | macbook | open | – | – | review · Verify condition for J5651 |  |
 
 Recently finished:
