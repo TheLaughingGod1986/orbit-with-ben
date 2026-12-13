@@ -1,5 +1,5 @@
 {
-  "next_id": 5740,
+  "next_id": 5741,
   "jobs": [
     {
       "id": "J0001",
@@ -533153,6 +533153,36 @@
         "condition": "Completed Pacific 12-13 Dec Studio data and daily API snapshot through 13 Dec are available. Current API through 11 Dec cannot test the post-window pickup. Keep the historical 7d window separate.",
         "check_at": "2026-12-15T07:00:00Z"
       }
+    },
+    {
+      "id": "J5740",
+      "title": "J5650 follow-up: reconcile both MacBook HOS writers and arm ancestry guards",
+      "needs": "macbook",
+      "repo": "hos",
+      "body": "Chief follow-up to J5650; Ben approval and repair scope remain exactly as recorded in OWB jobs/reviews/J5485/CHIEF_RULING_2026-12-12.md. Repair live, records merged HOS #1058 at bd12702bb8bf0ce55d8cbe3bd07bed765177c637. This is local writer reconciliation, not a second remote rewrite.\n\nOn the MacBook, pause HOS writers for both slots while reconciling. Obtain the private commit map from the Mini at ~/_desk/J5650/private/commit-map.txt through existing private machine transport; never publish it, an address, a fingerprint, a device address, or a rescue ref. Expected map sha256 6f234d5037c1427faa831a2feef3a547b610bc4a2b8bddd2b8a50fe2442768cb. Review local_move.py privately on the Mini as reference, not as blindly portable code (it hardcodes Mini paths).\n\nInventory both slots HOS clones and their worktrees. Preserve dirty files/index and local-only commits; fetch repaired heads and use compare-and-swap update-ref to map existing refs and detached HEADs onto identical trees. Any local-only descendant is re-parented preserving tree, message, names, dates and identities; an additional personal identity or any mismatch must stop for the elected Chief, never widen scope. Do not reset, clean, delete clones, publish backups, or force-push anything.\n\nInstall and activate the J5486 pre-push guard in both clones without overwriting existing role-identity hooks (OWB jobs/reviews/J5486/e6eb_guard_block.sh and test_guard.sh). Prove the guard rejects old ancestry using a local disposable test only; prove role identity configured without printing it. Check every branch, tag and detached worktree HEAD excludes e6eb2811; compare before/after trees, dirty worktree/index evidence, and retain private receipts. Resume only verified writers. Publish counts and hashes only in a HOS evidence PR, and report both slots explicitly. J5650 stays held until this evidence is accepted. Due 13 Dec 10:00 UTC; if machine unavailable record an observable typed wait and next check, no generic Chief hold.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-13T08:23Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T08:23Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Move both laptop copies safely and verify their push guards",
+      "due": "2026-12-13T10:00:00Z",
+      "kind": "assembly",
+      "plain": "Updates both laptop copies of History of Science after the privacy repair and checks they cannot restore the old history"
     }
   ],
   "focus": [
