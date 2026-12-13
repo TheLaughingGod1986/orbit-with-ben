@@ -534167,20 +534167,32 @@
           "at": "2026-12-13T09:13Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T09:14Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Sync receipt directory entries and prove storage failures stop before generation",
+      "remaining_action": "Reading driver and J5748 replay",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Fix crash-safe saving of generation checks before making surgery pictures",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-13T09:13Z",
+        "of": 4,
+        "at": "2026-12-13T09:14Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read driver and J5748 replay",
+          "Repair durable receipt write",
+          "Add tests and replay",
+          "Publish to PR1060 and hand back"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5755",
