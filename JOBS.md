@@ -106,6 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5706 | mini | open | – | – | 011 picture · for claudecode · review · HOS 011: Resolve exact scene references and refresh the generation request | J5668 |
 | J5707 | mini | open (after J5706) | – | – | 011 picture · chief · HOS 011: Decide the revised scene-generation scope and guarded follow-up | J5668 |
 | J5709 | any | open | – | – | assembly · Voice-over checker: fix two endpoint measurement bugs and replace the retired raw-file decay gate (from J5705) |  |
+| J5710 | mini | open | – | – | review · Verify condition for J5678 |  |
 
 Recently finished:
 
