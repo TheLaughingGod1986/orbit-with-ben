@@ -523308,13 +523308,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-13T10:25Z",
-      "eta": "2026-12-13T12:25Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T18:33Z",
-      "result": "",
+      "result": "J5760 Chief review complete: publication condition satisfied. PR1939 merged 59dbb6933a09ba942c21bdaef097ac7ae30e1037; original review blob 0d7b605f92 is on main. Corrections previously accepted in J5625 / PR1913. No opener-test or production approval. Follow-up remains future named-cohort selection and separate Chief decision.",
       "history": [
         {
           "at": "2026-12-12T18:33Z",
@@ -523415,6 +523415,11 @@
           "at": "2026-12-13T10:25Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T10:25Z",
+          "by": "codex",
+          "what": "done: J5760 Chief review complete: publication condition satisfied. PR1939 merged 59dbb6933a09ba942c21bdaef097ac7ae30e1037; original review blob 0d7b605f92 is on main. Corrections previously accepted in J5625 / PR1913. No opener-test or production approval. Follow-up remains future named-cohort selection and separate Chief decision."
         }
       ],
       "remaining_action": "Chief to merge PR #1939 (b912196319, REVIEW.md only) and close J5620 (reopen then done) + parked J5760",
@@ -523439,7 +523444,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1939"
     },
     {
       "id": "J5621",
