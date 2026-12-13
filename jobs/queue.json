@@ -533217,9 +533217,14 @@
           "at": "2026-12-13T21:31Z",
           "by": "relay",
           "what": "condition verification queued: J5816"
+        },
+        {
+          "at": "2026-12-13T21:35Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-14T01:30:00Z"
         }
       ],
-      "remaining_action": "Obtain independent receipt-code acceptance and corrected Squire and Simpson starts",
+      "remaining_action": "Wait for independent acceptance of the HOS 011 still-driver repair and corrected Squire and Simpson starts",
       "for": "claudecode",
       "kind": "image",
       "plain": "Recover the missing surgery picture and fix two character pictures",
@@ -533242,12 +533247,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "NOT MET, verified 13 Dec 18:07Z in J5804. PR1061 merged 077571d603: Long 506c71b9 remains KEEP start only. PR1060 OPEN draft at e5afdfeeb136 with zero reviews and only producer J5754 repair comment; exact driver df213a8e and helper aa1a5116 lack independent acceptance; J5748 blocked, next check 21:30Z. Squire guides v03 exist but no accepted corrected start; Simpson J5744 still blocked. NAS original Long/Squire/Simpson hashes independently match 506c71b9/031b7501/7a2d6cd8; no v03 start candidate in J57 folders. PR1056 OPEN draft 4abfcae6. Desk read through 7677069576; no later acceptance found. Preserve J5717/J5668/J5669/J5678/J4643/J4644 and Ben watch; no generation, spend or live change.",
-        "check_at": "2026-12-13T22:31:34+00:00",
-        "last_recheck": "J5804",
-        "checked_at": "2026-12-13T18:06:04+00:00",
-        "checked_by": "codex",
-        "recheck_task": "J5816"
+        "condition": "NOT MET, verified 13 Dec 21:35Z in J5816 (unchanged since J5804). HOS PR1060 still OPEN draft at e5afdfeeb136, 0 reviews, only comment the producer J5754 repair note (09:17Z): exact driver df213a8e and helper aa1a5116 still lack independent non-producer acceptance; J5748 blocked (its recheck J5817 open). PR1056 OPEN draft 4abfcae6, 0 reviews; PR1061 merged 077571d603 (Long 506c71b9 KEEP start only). J5744 Simpson still blocked; J5747 Morton open behind acceptance. NAS 011 folder: no file written since 18:00Z; only J5743 Squire guide v03 PNGs, no corrected v03 start. HOS desk #694 read through 7679196553: only change is the Chief ruling moving 011 to air Thu 24 Dec (J4643 due 21 Dec, J4644 due 22 Dec); no acceptance. Preserve J5717/J5668/J5669/J5678/J4643/J4644 and Ben watch; no generation, spend or live change.",
+        "check_at": "2026-12-14T01:30:00Z",
+        "last_recheck": "J5816",
+        "checked_at": "2026-12-13T21:35:31+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-13T08:53Z"
     },
