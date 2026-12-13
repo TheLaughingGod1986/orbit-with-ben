@@ -533792,19 +533792,30 @@
           "at": "2026-12-13T09:05Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T09:06Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Review the saved-evidence fix before the next picture creation",
+      "remaining_action": "Review the receipt guard and replay failures before deciding whether correction work may proceed",
       "kind": "chief",
       "plain": "Check that generation evidence is saved before making another surgery picture",
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-13T09:05Z",
+        "at": "2026-12-13T09:06Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read rulings and exact code diff",
+          "Replay receipt and crash failures",
+          "Record acceptance or fixes and report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5749",
