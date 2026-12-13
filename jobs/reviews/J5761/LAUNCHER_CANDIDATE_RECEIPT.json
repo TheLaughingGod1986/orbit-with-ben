@@ -1,0 +1,40 @@
+{
+  "helperMatchesInstalled": true,
+  "symlinkIncluded": true,
+  "miniLauncher": {
+    "guardResolved": true,
+    "cases": [
+      {
+        "case": "pr merge",
+        "exit": 64
+      },
+      {
+        "case": "api repos/o/r/pulls/0/merge",
+        "exit": 64
+      },
+      {
+        "case": "--version",
+        "exit": 0
+      }
+    ]
+  },
+  "macbookLauncherOnMini": {
+    "guardResolved": true,
+    "cases": [
+      {
+        "case": "pr merge",
+        "exit": 64
+      },
+      {
+        "case": "api repos/o/r/pulls/0/merge",
+        "exit": 64
+      },
+      {
+        "case": "--version",
+        "exit": 0
+      }
+    ]
+  },
+  "scope": "Actual launcher functions started harmless Python child instead of model CLI; both prepend deployed guard, deny two forms, pass offline gh --version. Physical MacBook slots remain separate follow-up.",
+  "phase": "candidate before merge; repeat against shared checkout after merge"
+}
