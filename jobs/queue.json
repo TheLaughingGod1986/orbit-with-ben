@@ -532085,10 +532085,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "macbook-2",
-      "since": "2026-12-13T06:59Z",
-      "eta": "2026-12-13T08:59Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-13T06:57Z",
       "result": "",
@@ -532107,6 +532107,11 @@
           "at": "2026-12-13T06:59Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T06:59Z",
+          "by": "macbook-2",
+          "what": "released: MacBook worker run on claude ended (exit 1) with the job still open; picked up again next run; claude paused on the MacBook until 2026-12-13T08:59:46Z, so the next run uses the next agent in the chain"
         }
       ],
       "remaining_action": "Verify readiness: Wait for 13 Dec 06:40Z snapshot (detail.json through 2026-12-11), then re-read and import strict 5-11 Dec PT 7d reachBySource and searchTerms",
