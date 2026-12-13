@@ -1,5 +1,5 @@
 {
-  "next_id": 5792,
+  "next_id": 5793,
   "jobs": [
     {
       "id": "J0001",
@@ -537782,6 +537782,36 @@
           "Report on thread & finish J5791"
         ]
       }
+    },
+    {
+      "id": "J5792",
+      "title": "J5790 FIX: complete HOS thumbnail audit evidence and correct comparisons",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "J5790 Chief FIX, 13 December 2026 (codex). Finish the evidence gaps in OWB PR #1974, reviewed head f433d090ddd1cdcebaf721629c38e13404fe91d2. Keep the original J5790 blocked for independent Chief re-review. This is an evidence repair, not permission for thumbnails, title tests, media generation or live changes. J4992/J0777 hold remains: no new HOS thumbnail tests or redesigns until a long passes 100 impressions in a week; the 28-day maximum is only 99. None of the three unbuilt proposals is approved.\n\n1. Correct the report/hash claim: only 51 of 57 current thumbnails match hashes actually recorded in 6 December assets.json (key sha). Four prior rows had HTTP 404, and two IDs are new; those six cannot be called unchanged. Produce a per-ID comparison. Explain the two removals with existing authoritative swaps J5062 (G0IcPkqhDCg -> zNcWUK-9SzU) and J5063 (Q06JznmpgyE -> WFg4FpyoEkE), not an unexplained listing disappearance. Preserve history, no upload or privacy change.\n2. Complete all 47 Shorts rows: shelf cover style and static frame-0 assessment are distinct. Reuse valid earlier exact-file evidence only with its path/hash and current video mapping; inspect the two corrected Franklin masters at their approved hashes and all other uncovered rows. Use the current 19 November HOS caption rules, not the stale question-only brief. Still images establish appearance only; motion/voice needs a capable reviewer or a typed capability hold. Do not assert motion from static sheets. Save sheets and hashes outside git, row judgments in git.\n3. Complete competitor coding for longs AND Shorts separately: each selected row needs thumbnail text/size/colour, subject, contrast/darkness, composition, curiosity gap, title shape/length/hook. Explicitly record sample limits and overlapping fast/slow cohorts. Use only eligible Veritasium history pieces. Refresh own-title search or record a reproducible access failure with a dated retry. Adjacent weekly 90-day cohorts overlap: they are not independent replications, and no pattern has won twice in HOS tests.\n4. Complete the seven missing reach rows and views-from-impressions via read-only Studio if available. If unavailable, retain UNKNOWN and document the exact attempted report/export, date and limitation; do not substitute total views. Preserve the already verified 10-long median 7.25%, 341 impressions, max 99 and 40 observed-Short median 2.05%; call the latter observed-row median until coverage is complete. State the singleton eligible-Short cohort and do not imply a statistically supported bottom quartile.\n5. Reconcile T051 to J5642/PR #1926 evidence; do not duplicate that merge or modify a test. T052 readback remains due 17 December with its existing job. Keep all three design/title proposals unbuilt. Correct PATTERNS claims accordingly. Return revised PR #1974 and a concise evidence/limitations checklist for independent Chief review. No rule changes, no spend, no live actions. Work can start now; review completion by 14 December 14:00 UTC.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-13T13:26Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T13:26Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Complete Shorts checks, competitor coding and audit evidence corrections",
+      "due": "2026-12-14T14:00:00Z",
+      "kind": "thumb",
+      "plain": "Finish the missing thumbnail checks and correct this week’s science channel audit"
     }
   ],
   "focus": [
