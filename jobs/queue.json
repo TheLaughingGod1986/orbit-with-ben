@@ -533299,13 +533299,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-13T08:57Z",
-      "eta": "2026-12-13T10:57Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T08:33Z",
-      "result": "",
+      "result": "Completed review and publication verified by J5745: HOS PR1061 head 95a013f039 merged as 077571d603. Existing desk ruling 7669088216 unchanged: Long KEEP start only; Squire and Simpson FIX. J5729 remains held with 11:00Z verification; J5748 independent code acceptance precedes J5744, whose 14:00Z dependency check remains. Separate Squire guide review required. No film-stage PASS or downstream release.",
       "history": [
         {
           "at": "2026-12-13T08:33Z",
@@ -533351,6 +533351,11 @@
           "at": "2026-12-13T08:57Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T08:57Z",
+          "by": "codex",
+          "what": "done: Completed review and publication verified by J5745: HOS PR1061 head 95a013f039 merged as 077571d603. Existing desk ruling 7669088216 unchanged: Long KEEP start only; Squire and Simpson FIX. J5729 remains held with 11:00Z verification; J5748 independent code acceptance precedes J5744, whose 14:00Z dependency check remains. Separate Squire guide review required. No film-stage PASS or downstream release."
         }
       ],
       "remaining_action": "Publish the completed independent review through Claude Code",
@@ -533367,7 +533372,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1061"
     },
     {
       "id": "J5743",
