@@ -538602,9 +538602,14 @@
           "at": "2026-12-13T16:04Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T16:04Z",
+          "by": "claudecode",
+          "what": "step 1 of 3 done: Ruling 0a55c48c0d was local only; privacy check: 3 jobs/reviews files, no secrets/personal email, role identity, NAS paths match 444 existing reviews on main"
         }
       ],
-      "remaining_action": "Verify readiness: Publish the completed geometry review after privacy checks, then release the four-picture follow-up",
+      "remaining_action": "Push ruling 0a55c48c0d, open draft PR, record recheck on J5737",
       "kind": "review",
       "recheck_of": "J5737",
       "due": "2026-12-13T17:00:11+00:00",
@@ -538618,13 +538623,20 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
         "at": "2026-12-13T16:04Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check condition + privacy",
+          "Publish ruling branch + PR",
+          "Record recheck + report"
+        ],
+        "note": "Ruling 0a55c48c0d was local only; privacy check: 3 jobs/reviews files, no secrets/personal email, role identity, NAS pat"
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
