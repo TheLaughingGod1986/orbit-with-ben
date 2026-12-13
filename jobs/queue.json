@@ -535283,9 +535283,14 @@
           "at": "2026-12-13T10:58Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge PR #1968 (head 730e5a67a4, privacy review clean)"
+        },
+        {
+          "at": "2026-12-13T11:05Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-13T11:30:00Z"
         }
       ],
-      "remaining_action": "Park PR #1968 for Chief merge",
+      "remaining_action": "Verify the running checks and merge the reviewed ruling when they pass",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "owb@730e5a67a4",
@@ -535302,6 +535307,11 @@
           "Park for Chief merge"
         ],
         "note": "Commit not on origin, no PR existed; privacy review clean; pushed codex/J5758-chief-review without force; opened PR #196"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "Chief publication review accepts the complete privacy-clean 24-line ruling at PR 1968 head 730e5a67a4; merge awaits green checks. Rules workflow 49101652025 was dispatched on that exact head. Verify green checks and unchanged owner/base/head, then elected Chief performs local role-identity merge and closes only J5764. If CI fails, delegate its named failures; do not waive them. Original J5758 remains held for J5761 repair and J5762 dual-slot receipts, with its existing 18:00Z check unchanged.",
+        "check_at": "2026-12-13T11:30:00Z"
       }
     },
     {
