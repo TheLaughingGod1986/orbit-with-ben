@@ -124,7 +124,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5788 | any | open (after J5787) | – | – | chief · Chief review: J5787 HOS Content Ops Production repair plan (PR #1066) | https://github.com/TheLaughingGod1986/history-of-science/pull/1066 |
 | J5789 | mini | open | – | – | review · Verify condition for J5744 |  |
 | J5790 | mini | claimed | claudecode | 2026-12-13T16:14Z | thumb · Weekly HOS thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest |  |
-| J5791 | mini | open | – | – | review · Verify condition for J5288 |  |
+| J5791 | mini | claimed | macbook-2 | 2026-12-13T15:18Z | review · Verify condition for J5288 |  |
 
 Recently finished:
 
