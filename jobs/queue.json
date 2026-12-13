@@ -531257,7 +531257,7 @@
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T05:41Z",
-      "result": "parked for Chief: 6 of 7 anchor starts made at 0 credits (P3:03a P3:05a P4:04a P4:05b P4:09b P5:04b), record on HOS draft PR1054, NAS J5717_anchor_starts_v01, ready for Codex independent review. P2:08a INVALID: poller saved the stale J5711 P5:15a tile (byte-identical c668db69); its Create ran at 0 credits but the output was not captured. Zero retries, so Chief call: one fresh zero-credit Create, or no-Create recovery of the existing Flow tile. Driver fix: snapshot tiles before the first Create.",
+      "result": "Chief ruling PR1954: accept exact P3:03a, P3:05a, P4:04a, P4:05b; P4:09b/P5:04b FIX; P2:08a invalid. J5729 recovers Long without Create and corrects two starts; independent acceptance required. J5730 makes only three ready siblings. No picture PASS or video authorisation.",
       "history": [
         {
           "at": "2026-12-13T05:41Z",
@@ -531288,9 +531288,14 @@
           "at": "2026-12-13T05:55Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: 6 of 7 anchor starts made at 0 credits (P3:03a P3:05a P4:04a P4:05b P4:09b P5:04b), record on HOS draft PR1054, NAS J5717_anchor_starts_v01, ready for Codex independent review. P2:08a INVALID: poller saved the stale J5711 P5:15a tile (byte-identical c668db69); its Create ran at 0 credits but the output was not captured. Zero retries, so Chief call: one fresh zero-credit Create, or no-Create recovery of the existing Flow tile. Driver fix: snapshot tiles before the first Create."
+        },
+        {
+          "at": "2026-12-13T06:58Z",
+          "by": "codex",
+          "what": "Chief ruling PR1954: accept exact P3:03a, P3:05a, P4:04a, P4:05b; P4:09b/P5:04b FIX; P2:08a invalid. J5729 recovers Long without Create and corrects two starts; independent acceptance required. J5730 makes only three ready siblings. No picture PASS or video authorisation."
         }
       ],
-      "remaining_action": "Chief decides on P2:08a; Codex reviews the six valid stills",
+      "remaining_action": "J5729 recovers Long and fixes Squire and Simpson; independent acceptance completes the seven starts",
       "for": "claudecode",
       "kind": "image",
       "plain": "Build the first seven character pictures for the surgery film",
@@ -531309,7 +531314,12 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "J5729 publishes recovered P2:08a and corrected P4:09b/P5:04b with exact hashes, then independent Chief acceptance. Four originals already accepted under PR1954; no blind repeat review.",
+        "check_at": "2026-12-13T12:00:00Z"
+      }
     },
     {
       "id": "J5718",
