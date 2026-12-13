@@ -494632,13 +494632,13 @@
       "stage": "edit",
       "after": "J5301",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-13T06:40Z",
-      "eta": "2026-12-13T08:40Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-10T08:42Z",
-      "result": "Chief FIX 13 Dec: PR #1951 / thread #7667562153. Candidate hashes and seam samples reproduce, but PR #1946 head 6b2dddfcca recursively deletes arbitrary existing --scratch. Resume step 2 only: exclusive fresh local scratch, resolved-path guards before export writes, sentinel rejection tests, then bounded hashes and independent enrollment review. No enrollment, production render or Short PASS. J4931 untouched.",
+      "result": "parked for Chief: Chief FIX P1 repaired in PR #1946 at f0207197bc (SCRATCH_GUARD_HANDOFF.md). Builder has no rmtree; scratch must be fresh, exclusively created, strictly under the scratch root, apart from film/exports/inputs/repo incl. symlink aliases, all checked before the v03 dir or any copy. 15 sentinel tests (existing, film root, inside, ancestor, symlink, outside root, valid) + 64 terminal-loop tests pass. Bounded prep rerun exit 0: declaration 814507353968289c76be2f4d3736a5fad729ff6ce5a77b3cd925cb1df18cad50, cuts b0973f81b7ca4c4871184bca6b0af2695efbd679456b55b08797e61c06b3a41d unchanged; ENROLLMENT_CANDIDATE.json identical. Needs independent non-producer enrollment review of this exact head (not claudecode) and registry merge before step 3 render. No enrollment, render, NAS write, spend or Short PASS. J4931 untouched.",
       "history": [
         {
           "at": "2026-12-10T08:42Z",
@@ -494779,6 +494779,11 @@
           "at": "2026-12-13T06:45Z",
           "by": "claudecode",
           "what": "step 1 of 3 done: Scratch guard pushed to PR #1946 at f0207197bc; 15 sentinel + 64 loop tests pass; prep rerun exit 0, digests 8145073539/b0973f81b7 unchanged, candidate JSON identical"
+        },
+        {
+          "at": "2026-12-13T06:45Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: Chief FIX P1 repaired in PR #1946 at f0207197bc (SCRATCH_GUARD_HANDOFF.md). Builder has no rmtree; scratch must be fresh, exclusively created, strictly under the scratch root, apart from film/exports/inputs/repo incl. symlink aliases, all checked before the v03 dir or any copy. 15 sentinel tests (existing, film root, inside, ancestor, symlink, outside root, valid) + 64 terminal-loop tests pass. Bounded prep rerun exit 0: declaration 814507353968289c76be2f4d3736a5fad729ff6ce5a77b3cd925cb1df18cad50, cuts b0973f81b7ca4c4871184bca6b0af2695efbd679456b55b08797e61c06b3a41d unchanged; ENROLLMENT_CANDIDATE.json identical. Needs independent non-producer enrollment review of this exact head (not claudecode) and registry merge before step 3 render. No enrollment, render, NAS write, spend or Short PASS. J4931 untouched."
         }
       ],
       "remaining_action": "Independent enrollment review of the guarded builder, then registry merge before the v03 render",
