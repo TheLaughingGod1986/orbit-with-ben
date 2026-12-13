@@ -488427,18 +488427,23 @@
           "at": "2026-12-13T07:36Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Found open PR #1953 (J5726, opened 06:56Z today, CI green) covering FY9D-R2ORPo 7d (5-11 Dec Pacific) including reachBySource and searchTerms; now verifying live Studio CDP 9222 and scorecard rendering."
+        },
+        {
+          "at": "2026-12-13T07:37Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Independently verified live Studio CDP 9222 (07:36Z) matches open PR #1953 (J5726) verbatim: 117 impr / 0% CTR (search 81/0%, suggested 35/0%, browse 1/0%; no External/Other rows), searchTerms amphibious boat 1 & trap lore ross 1, scorecard.py reach() verified (picks7d=36). No duplicate PR opened; parking for Chief to review/merge PR #1953."
         }
       ],
-      "remaining_action": "Independently verifying FOH 015 (FY9D-R2ORPo) 5-11 Dec Pacific Studio numbers on CDP 9222 and checking PR #1953 completeness against J5225 requirements",
+      "remaining_action": "Awaiting elected Chief (codex) review and merge of PR #1953 to close both J5726 and J5225",
       "due": "2026-12-13T12:00:00Z",
       "kind": "studio",
       "taskKeys": [
         "WW2:015"
       ],
       "progress": {
-        "step": 1,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-13T07:36Z",
+        "at": "2026-12-13T07:37Z",
         "by": "gemini",
         "plan": [
           "Check existing FOH 015 analytics & Studio import conventions",
@@ -488447,7 +488452,7 @@
           "Check/sync WW2 analytics & rules review follow-up",
           "Commit/push from clean worktree, post report & complete job"
         ],
-        "note": "Found open PR #1953 (J5726, opened 06:56Z today, CI green) covering FY9D-R2ORPo 7d (5-11 Dec Pacific) including reachByS"
+        "note": "Independently verified live Studio CDP 9222 (07:36Z) matches open PR #1953 (J5726) verbatim: 117 impr / 0% CTR (search 8"
       }
     },
     {
