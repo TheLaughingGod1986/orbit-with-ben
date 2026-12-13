@@ -535843,19 +535843,31 @@
           "at": "2026-12-13T11:27Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T11:27Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Prepare separate test-repair PR and tighten the archive safety evidence",
+      "remaining_action": "Write the J4682 posted-state test repair",
       "kind": "assembly",
       "plain": "Fix the History of Science ledger tests and finish the safe archive plan",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-13T11:27Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Test repair PR (J4682 tests)",
+          "Run tests + review entry + check_all",
+          "Tighten PR #1063 preflight checker + evidence",
+          "Recheck hashes, report for review"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5772",
