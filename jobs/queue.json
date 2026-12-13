@@ -1,5 +1,5 @@
 {
-  "next_id": 5754,
+  "next_id": 5755,
   "jobs": [
     {
       "id": "J0001",
@@ -534098,6 +534098,36 @@
         "check_at": "2026-12-14T09:00:00Z",
         "release": "auto"
       }
+    },
+    {
+      "id": "J5754",
+      "title": "HOS 011 make pre-Create receipt directory durable",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "J5748 independent code review of HOS PR1060 head 8c0fd5ea23564b90492d565be0f4c4c45c7be6a3: FIX, not accepted. Driver SHA256 582fb92820d9ddc95927fca2f8e5e655aa4c584859cf6c20715c3e67b68ed96b imports base immutable_bytes SHA256 aa1a51166be7b09e5a9a5034741a1e98438e755ba5375d28f1394fc07202d1ec. The file is flushed and fsynced but its containing directory is never fsynced before the Create callback. Independent replay observes only one file fsync and callback_count=1 while a directory-fsync failure injector is never reached. Process-exit recovery works; this does not establish durable pathname creation across a machine crash.\n\nRepair only the pre-Create durability path: use exclusive no-clobber creation, flush/fsync the receipt contents, then fsync the parent directory before returning to Create. Ensure the evidence directory itself is durably established (existing provisioned directory or sync newly created ancestor entries). Propagate open/write/flush/file-sync/directory-open/directory-sync/readback/conflict failures so no Create runs; leave partial evidence as a stop requiring review, never retry automatically. Keep immutable originals. Avoid broad shared-helper changes unless justified and covered by regressions. Bind the exact helper code dependency in the review evidence.\n\nAdd offline tests observing both file and directory sync BEFORE callback, injecting directory-open and directory-sync failure (no callback), plus existing conflict/write/invalid-readback/process-exit recovery coverage. Replay J5748 replay.py and the producer 12 tests. Publish repaired code and exact hashes for a new independent non-producer Chief acceptance; completion of this repair is not acceptance. No Flow/CDP, attachments, Create, generation, spend, Squire guide acceptance or historical receipt PASS. The P4 receipt remains NOT RECOVERABLE. J5744, J5747 and all film/Ben-watch holds remain until explicitly accepted and their published-ruling conditions are met.\n",
+      "ref": "J5748",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-13T09:09Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T09:09Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Sync receipt directory entries and prove storage failures stop before generation",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Fix crash-safe saving of generation checks before making surgery pictures"
     }
   ],
   "focus": [
