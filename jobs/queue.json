@@ -533549,9 +533549,14 @@
           "at": "2026-12-13T08:56Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-13T14:00:00Z"
+        },
+        {
+          "at": "2026-12-13T09:10Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-13T14:00:00Z"
         }
       ],
-      "remaining_action": "Wait for independent acceptance of the accounting repair before making the Simpson picture",
+      "remaining_action": "Wait for crash-durability repair and independent acceptance before making the Simpson correction",
       "for": "claudecode",
       "kind": "image",
       "plain": "Fix the neckcloth in the Simpson surgery picture",
@@ -533565,7 +533570,7 @@
       },
       "hold": {
         "type": "dependency",
-        "condition": "J5745 verified PR1061 merged at 077571d603; J5742 ruling is published. Still await J5748 independent acceptance of exact J5743 pre-Create persistence code hash before any Create. J5743 completion alone is not acceptance. All other brief guards remain.",
+        "condition": "J5748 verdict FIX: PR1060 driver 582fb928 lacks parent-directory fsync before Create. Await repaired code and separate independent non-producer acceptance of exact code/helper hashes. J5742 ruling publication already verified by J5745; preserve every other brief guard. J5748 completion or publication is NOT acceptance. No Create.",
         "check_at": "2026-12-13T14:00:00Z"
       }
     },
