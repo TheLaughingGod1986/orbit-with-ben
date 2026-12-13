@@ -538766,20 +538766,29 @@
           "at": "2026-12-13T16:28Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T16:28Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Read the GPT 6.3 model id from the Codex CLI, test it, compare on one code task, open a routing PR",
+      "remaining_action": "Check which exact GPT 6.3 model each Codex installation offers",
       "due": "2026-12-14T18:00:00Z",
       "for": "codex",
       "kind": "assembly",
       "plain": "Tries out the new GPT 6.3 model so the studio can use it where it does the job best",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-13T16:28Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check offered models on each machine",
+          "Run matched smoke tests",
+          "Compare endpoint code task",
+          "Propose routing and verify"
+        ]
       }
     }
   ],
