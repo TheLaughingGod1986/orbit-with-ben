@@ -488345,10 +488345,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 25,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-13T07:33Z",
+      "eta": "2026-12-13T07:58Z",
       "created_by": "claude",
       "created_at": "2026-12-09T00:25Z",
       "result": "",
@@ -488412,6 +488412,11 @@
           "at": "2026-12-13T07:32Z",
           "by": "relay",
           "what": "reopened: its start time 2026-12-13T07:31:00Z has come (release-at-time hold)"
+        },
+        {
+          "at": "2026-12-13T07:33Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Wait for 13 Dec 06:40Z snapshot (detail.json through 2026-12-11), then re-read and import strict 5-11 Dec PT 7d reachBySource and searchTerms",
@@ -488419,7 +488424,15 @@
       "kind": "studio",
       "taskKeys": [
         "WW2:015"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-13T07:33Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J5226",
