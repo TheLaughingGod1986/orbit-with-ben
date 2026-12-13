@@ -114,7 +114,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5752 | mini | open (after J5737) | – | – | 011 picture · for claudecode · image · HOS 011: Four guide-assisted replacement stills | J5737 |
 | J5753 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5758 | mini | blocked | codex | – | assembly · Block GitHub's merge button/API for every agent CLI on the Mini and MacBook (it stamps Ben's address) |  |
-| J5761 | mini | claimed | codex | 2026-12-13T14:13Z | assembly · J5758 repair: shell-hook parsing, CI and Mini runtime proof |  |
 | J5762 | macbook | open (after J5761) | – | – | assembly · J5758 rollout: install and prove merge guard in both MacBook slots |  |
 | J5764 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5758 via Claude Code after privacy review (730e5a67a4) |  |
 | J5768 | mini | blocked | claudecode | – | assembly · J5296 corrections: unique archive destinations and resolve production-gate evidence | J5296 |
