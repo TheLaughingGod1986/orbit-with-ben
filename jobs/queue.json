@@ -1,5 +1,5 @@
 {
-  "next_id": 5731,
+  "next_id": 5732,
   "jobs": [
     {
       "id": "J0001",
@@ -488397,6 +488397,11 @@
           "at": "2026-12-12T17:21Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-13T06:55:00Z"
+        },
+        {
+          "at": "2026-12-13T06:57Z",
+          "by": "relay",
+          "what": "condition verification queued: J5731"
         }
       ],
       "remaining_action": "Wait for 13 Dec 06:40Z snapshot (detail.json through 2026-12-11), then re-read and import strict 5-11 Dec PT 7d reachBySource and searchTerms",
@@ -488421,7 +488426,8 @@
       "hold": {
         "type": "input",
         "condition": "channels/ww2/05_Analytics/detail.json is through 2026-12-10 (takenAt 2026-12-12T06:40:36.186Z, ANALYTICS_LAG_DAYS=2) with detail.videos.FY9D-R2ORPo.windows containing only 48h (missing 7d 2026-12-05..2026-12-11), so 07_Content-Ops/scripts/field-order-studio-import.ts rejects the strict 5-11 Dec Pacific 7d import until the 2026-12-13 06:40Z daily analytics-snapshot lands through 2026-12-11.",
-        "check_at": "2026-12-13T06:55:00Z"
+        "check_at": "2026-12-13T07:57:09+00:00",
+        "recheck_task": "J5731"
       }
     },
     {
@@ -532035,6 +532041,37 @@
       "for": "claudecode",
       "kind": "image",
       "plain": "Build three matching surgery pictures from the approved characters"
+    },
+    {
+      "id": "J5731",
+      "title": "Verify condition for J5225",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5225: channels/ww2/05_Analytics/detail.json is through 2026-12-10 (takenAt 2026-12-12T06:40:36.186Z, ANALYTICS_LAG_DAYS=2) with detail.videos.FY9D-R2ORPo.windows containing only 48h (missing 7d 2026-12-05..2026-12-11), so 07_Content-Ops/scripts/field-order-studio-import.ts rejects the strict 5-11 Dec Pacific 7d import until the 2026-12-13 06:40Z daily analytics-snapshot lands through 2026-12-11.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5225 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-13T06:57Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T06:57Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for 13 Dec 06:40Z snapshot (detail.json through 2026-12-11), then re-read and import strict 5-11 Dec PT 7d reachBySource and searchTerms",
+      "kind": "review",
+      "recheck_of": "J5225",
+      "due": "2026-12-13T07:57:09+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
