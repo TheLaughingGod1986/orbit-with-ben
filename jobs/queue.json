@@ -535288,16 +535288,21 @@
           "at": "2026-12-13T12:13Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T12:14Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: Resumed clean repair branch at 43d8c9db06; GitHub required check green. Existing Codex, Claude and Gemini offline proofs retained; completing Cursor runtime evidence."
         }
       ],
-      "remaining_action": "Finish Cursor native proof, obtain review and deploy corrected launchers",
+      "remaining_action": "Prove Cursor merge refusals, then review and deploy the corrected launchers",
       "due": "2026-12-14T12:00:00Z",
       "kind": "assembly",
       "plain": "Fixes gaps in the merge guard and proves it works on the Mini",
       "progress": {
         "step": 2,
         "of": 4,
-        "at": "2026-12-13T11:31Z",
+        "at": "2026-12-13T12:14Z",
         "by": "codex",
         "plan": [
           "Inspect guard and failures",
@@ -535305,7 +535310,7 @@
           "Verify Mini launchers",
           "Publish for Chief review"
         ],
-        "note": "Committed 43d8c9db06: added Gemini native PreToolUse hook after actual skip-mode bypass; offline merge/API refusals and "
+        "note": "Resumed clean repair branch at 43d8c9db06; GitHub required check green. Existing Codex, Claude and Gemini offline proofs"
       }
     },
     {
