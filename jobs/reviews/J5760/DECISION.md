@@ -11,3 +11,7 @@ The empty CI rollup is accepted for this exact review-only publication: the work
 J5620 stays held until GitHub confirms PR #1939 merged and its exact review blob is on main. Then reopen and close J5620 as publication fulfilled, and close verification J5760 with the merge evidence. This publishes the historical FIX REQUIRED ruling; its corrective requests were already resolved by J5625 and PR #1913, merged as 4245a6dd16d213ffd82c4e8454a656d4f170761c. Do not repeat those corrections or reopen J5611/J5625.
 
 Learning 51 and the opener experiment remain unapproved. The existing follow-up stands: candidate selection needs the separate J5616 ruling and another genuinely unbuilt named Short, then a separate named-cohort Chief decision. No film stage, spend, live operation, rule exception or unrelated hold is changed. No audio or moving-video perception is claimed.
+
+## Confirmed outcome
+
+PR #1939 is MERGED at 2026-12-13T10:24:31Z, local-role merge 59dbb6933a09ba942c21bdaef097ac7ae30e1037. The merge tool scanned both new commits: zero personal metadata matches, zero unapproved identities and zero personal-address diff matches. GitHub state and main readback confirm publication. Close J5620 and J5760; no external retry is required.
