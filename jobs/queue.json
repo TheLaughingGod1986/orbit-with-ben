@@ -535367,9 +535367,14 @@
           "at": "2026-12-13T10:48Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T10:48Z",
+          "by": "claudecode",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Free 20 GB on the Mini: unstick the offload, clear caches, move scratch to the SSD/NAS with checksums",
+      "remaining_action": "Checking nas_offload state and lock",
       "due": "2026-12-13T14:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -535377,11 +535382,17 @@
       "urgent": 4,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 6,
         "at": "2026-12-13T10:48Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check nas_offload run",
+          "Clear tool caches",
+          "Measure Library and _desk",
+          "Move _desk scratch to SSD/NAS",
+          "Check .codex logs",
+          "Report"
+        ]
       }
     },
     {
