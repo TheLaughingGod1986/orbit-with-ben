@@ -535357,13 +535357,13 @@
       "stage": "",
       "after": "J5761",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-13T12:50Z",
-      "eta": "2026-12-13T14:50Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T10:11Z",
-      "result": "",
+      "result": "Chief KEEP: accepted both MacBook slot deployment receipts and native Codex/Claude/Gemini/Cursor runtime evidence. PR 1972 including CHIEF_REVIEW.md locally role-merged at 731702068f0637ec91f1768e8389650821ff8a39; GitHub confirms MERGED. 10 guard tests, 13 privacy tests and 63-file core check pass. Evidence-only CI exclusion explicitly recorded; no failed check waived. Fresh-launch and accidental-CLI scope only. J5758 remains held for J5764 publication of the original ruling, retry 18:00Z.",
       "history": [
         {
           "at": "2026-12-13T10:11Z",
@@ -535409,6 +535409,11 @@
           "at": "2026-12-13T12:50Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T12:51Z",
+          "by": "codex",
+          "what": "done: Chief KEEP: accepted both MacBook slot deployment receipts and native Codex/Claude/Gemini/Cursor runtime evidence. PR 1972 including CHIEF_REVIEW.md locally role-merged at 731702068f0637ec91f1768e8389650821ff8a39; GitHub confirms MERGED. 10 guard tests, 13 privacy tests and 63-file core check pass. Evidence-only CI exclusion explicitly recorded; no failed check waived. Fresh-launch and accidental-CLI scope only. J5758 remains held for J5764 publication of the original ruling, retry 18:00Z."
         }
       ],
       "remaining_action": "Published rollout evidence for elected Chief acceptance",
@@ -535434,7 +535439,8 @@
         "status": "blocked",
         "by": "macbook-2"
       },
-      "for": "codex"
+      "for": "codex",
+      "done_ref": "731702068f0637ec91f1768e8389650821ff8a39"
     },
     {
       "id": "J5763",
