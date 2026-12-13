@@ -1,5 +1,5 @@
 {
-  "next_id": 5761,
+  "next_id": 5762,
   "jobs": [
     {
       "id": "J0001",
@@ -534852,6 +534852,36 @@
       "taskKeys": [
         "OWB:029"
       ]
+    },
+    {
+      "id": "J5761",
+      "title": "J5758 repair: shell-hook parsing, CI and Mini runtime proof",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief ruling on J5758: FIX, PR #1965 head dab1c160bd is not approved for merge. Read jobs/reviews/J5758/CHIEF_REVIEW.md on codex/J5758-chief-review. Repair native hook shell parsing: shell_blocked('/opt/homebrew/bin/gh api repos/o/r/pulls/1/merge; echo done') currently returns False. Add safe separator/newline/redirection regressions. Resolve Rules check run 49095572409 failures in test_relay_handoffs lost-ack/concurrent-main and test_install_git_identity Cursor roundtrips; compare base and head and retain identity protections. Verify actual installed Mini native policy enforcement for Codex, Claude, Gemini and Cursor in unattended launcher modes, using dummy/fake clients so no real merge can occur. Verify launcher/helper deployment. Preserve unrelated settings and documented browser/arbitrary-client limitations. Keep or update PR #1965 without force-pushing; return for elected Chief review and local role-identity merge only after green checks. This repair job closes only after the corrected code is merged and Mini receipts accepted. Original J5758 remains held. No spend, history rewrite or live changes. Due 14 Dec 12:00Z.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-13T10:11Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T10:11Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Repair shell handling and verify the agent merge guards",
+      "due": "2026-12-14T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Fixes gaps in the merge guard and proves it works on the Mini"
     }
   ],
   "focus": [
