@@ -112,6 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5727 | mini | blocked | claudecode | – | review · Field Order History rules review FY9D-R2ORPo 7d |  |
 | J5728 | mini | open | – | – | studio · Field Order History channel totals read 2026-12-13 |  |
 | J5729 | mini | open | – | – | 011 picture · for claudecode · image · HOS 011: Recover Long and correct Squire and Simpson anchors | J5717 |
+| J5730 | mini | open | – | – | 011 picture · for claudecode · image · HOS 011: Three sibling starts from accepted Wells and Morton anchors | J5717 |
 
 Recently finished:
 
