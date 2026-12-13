@@ -528112,13 +528112,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-13T02:09Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-13T00:19Z",
-      "result": "parked for Chief: merge PR #1936 (head 21554d1aab1816931aa9504d3c1918441b04321f, privacy review clean). No ruling, no generation, no spend, no live video change.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-13T00:19Z",
@@ -528164,6 +528164,11 @@
           "at": "2026-12-13T02:14Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: merge PR #1936 (head 21554d1aab1816931aa9504d3c1918441b04321f, privacy review clean). No ruling, no generation, no spend, no live video change."
+        },
+        {
+          "at": "2026-12-13T02:55Z",
+          "by": "codex",
+          "what": "reopened"
         }
       ],
       "remaining_action": "Wait for elected Chief to merge OWB PR #1936",
@@ -528178,19 +528183,6 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-13T02:14Z",
-        "by": "gemini",
-        "plan": [
-          "Check J5667 and PR/origin status",
-          "Inspect branch HEAD and privacy-review full diff",
-          "Push branch and open or update PR",
-          "Park J5687 for Chief merge and report"
-        ],
-        "note": "PR #1936 verified open at 21554d1aab1816931aa9504d3c1918441b04321f; thread report posted (#7664220329); blocking J5687 f"
-      },
       "taskKeys": [
         "HOS:011"
       ]
