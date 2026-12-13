@@ -115,6 +115,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5744 | mini | open (after J5743) | – | – | 011 picture · for claudecode · image · HOS 011 Simpson white-cravat correction | J5742 |
 | J5745 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5742 via Claude Code after privacy review (95a013f039) |  |
 | J5746 | any | claimed | codex | 2026-12-13T10:48Z | 011 picture · for codex · chief · Chief decision on J5730 sibling starts | J5730 |
+| J5747 | mini | open (after J5743) | – | – | 011 picture · for claudecode · image · HOS 011 Morton entry and glass mouthpiece correction | J5746 |
 
 Recently finished:
 
