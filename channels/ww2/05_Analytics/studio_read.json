@@ -237,12 +237,15 @@
           "impressions": 117,
           "ctr": 0,
           "newViewers": null,
-          "returningViewers": 0,
+          "returningViewers": null,
           "missing": {
             "newViewers": "Studio Audience watch behaviour (Since published) says Not enough data (Unique viewers = 0); Advanced mode (5-11 Dec 2026 Custom) New viewers unavailable/suppressed at 0 unique viewers.",
-            "returningViewers": "Provisional: Studio Advanced mode (5-11 Dec 2026 Custom) shows Total 0 (lag clock), chart line at 0 on 5-10 Dec, processing-lag band on 10-11 Dec, and '—' on day rows (5, 7, 8 Dec); Audience watch behaviour says Not enough data.",
+            "returningViewers": "Unavailable: all dated day rows show dashes; total 0 has a lag clock and 10-11 Dec remains processing. Audience says Not enough data. Chief stores null rather than treating the provisional total as a settled zero.",
             "retention": "Studio Engagement Key moments says Audience retention isn't ready yet (Overview: Not enough data; API detail.json retention empty at 6 views / 0 min watched); 0:30 and chapter checkpoints unavailable.",
-            "testCompare": "Studio Details confirms single ONE RAMP launch thumbnail intact with no active Test & Compare (A/B testing shows setup only), and Reach tab has no A/B test card or watch-time shares."
+            "testCompare": "Studio Details confirms single ONE RAMP launch thumbnail intact with no active Test & Compare (A/B testing shows setup only), and Reach tab has no A/B test card or watch-time shares.",
+            "external": "No External row appears in the dated 5-11 Dec traffic-source table; unavailable, not zero.",
+            "other": "No Other row appears in the dated 5-11 Dec traffic-source table; unavailable, not zero.",
+            "searchTerms": "Only two terms are exposed in the dated table, each with one view; four of six search views are unitemized. No additional terms inferred."
           },
           "testCompare": {
             "status": "unavailable",
@@ -260,6 +263,14 @@
             "browse": {
               "impressions": 1,
               "ctr": 0
+            },
+            "external": {
+              "impressions": null,
+              "ctr": null
+            },
+            "other": {
+              "impressions": null,
+              "ctr": null
             }
           },
           "searchTerms": [

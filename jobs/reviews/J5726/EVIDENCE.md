@@ -17,7 +17,7 @@ Gemini covering (worker). Read-only, £0. No saves, account switching, sign-in, 
 | Browse features | 1 | 0% | — | — | — | — |
 | Direct or unknown | — | — | 0 (0%) | 0.0 | — | — |
 
-No External or Other rows appeared in the 5–11 Dec Traffic source table. `reachBySource` records `search`, `suggested`, and `browse`.
+No External or Other rows appeared in the 5–11 Dec Traffic source table. `reachBySource` records `search`, `suggested`, and `browse`; Chief correction records absent External and Other fields as null with explicit missing reasons.
 
 ## By day (impr / CTR / views)
 - 5 Dec: 31 / 0% / 3
@@ -38,7 +38,7 @@ Advanced mode `Traffic source > YouTube search` (`TRAFFIC_SOURCE_DETAIL`, sorted
 
 ## New and returning viewers
 - Audience tab (`Since published`): `Unique viewers: 0`, `Audience by watch behaviour: Not enough data`.
-- Advanced mode (`5–11 Dec 2026 Custom`, `Returning viewers by: Date`): Total Returning viewers **0** (provisional lag clock; chart line at 0 on 5–10 Dec, processing-lag band on 10–11 Dec, and `—` on the 5, 7, and 8 Dec day rows). Stored `returningViewers: 0` with provisional missing note (matching prior FOH 7d reads).
+- Advanced mode (`5–11 Dec 2026 Custom`, `Returning viewers by: Date`): Total Returning viewers **0** (provisional lag clock; chart line at 0 on 5–10 Dec, processing-lag band on 10–11 Dec, and `—` on the 5, 7, and 8 Dec day rows). Worker initially stored `returningViewers: 0`; Chief correction on 13 Dec stores null because all dated day rows are suppressed and the total remains provisional. The screenshot is preserved unchanged.
 - `newViewers` stored `null` with missing reason.
 
 ## Retention and Test & Compare
@@ -55,5 +55,5 @@ Advanced mode `Traffic source > YouTube search` (`TRAFFIC_SOURCE_DETAIL`, sorted
 - No raw browser responses, credentials, or account identity stored.
 
 ## Reading & triggers (no packaging change made)
-- **Triggers:** `field-order.ts` triggers `"Tighten the next script's first two minutes."` because API 7d `averageViewPercentage` is `0` (<25%, on 6 views / 0 min watched with retention unavailable). Impressions (`117`) are well below the ~1,000 threshold for CTR action (`0%` CTR on 117 impressions: 81 Search, 35 Suggested, 1 Browse).
-- **Recommendation for Chief / J5727 rules review:** Do not act on CTR from 117 impressions; watch whether the post-window Suggested pickup (3 views on 12–13 Dec, 7:44 AVD Since published) continues before deciding any packaging swap. If Chief later chooses a packaging lever, follow thumbnail first, then title, or tighten the next opening.
+- **Triggers:** `field-order.ts` triggers `"Tighten the next script's first two minutes."` because API 7d `averageViewPercentage` is `0` (<25%, on 6 views / 0 min watched with retention unavailable). Rule 8 requires assessment at 48 hours OR about 1,000 impressions; 117 impressions does not waive the time trigger. The assessment is due; sparse, off-target traffic supports a dated data wait, not a causal packaging conclusion.
+- **Recommendation for Chief / J5727 rules review:** Chief ruling: keep the live packaging for now under Rule 8's too-little-data provision; collect completed Pacific days 12-13 Dec after the 15 Dec daily snapshot. Do not pool Since-published AVD into the 7d window or infer an opening defect from API zeroes with no retention curve. The rules review J5727 evaluates predictions on the exact seven-day window; any live change needs its own scoped job.
