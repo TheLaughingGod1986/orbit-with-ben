@@ -1,5 +1,5 @@
 {
-  "next_id": 5734,
+  "next_id": 5740,
   "jobs": [
     {
       "id": "J0001",
@@ -488345,13 +488345,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 25,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-12T17:16Z",
+      "status": "done",
+      "by": "codex",
+      "since": "2026-12-13T07:33Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-09T00:25Z",
-      "result": "Waiting for: channels/ww2/05_Analytics/detail.json is through 2026-12-10 (takenAt 2026-12-12T06:40:36.186Z, ANALYTICS_LAG_DAYS=2) with detail.videos.FY9D-R2ORPo.windows containing only 48h (missing 7d 2026-12-05..2026-12-11), so 07_Content-Ops/scripts/field-order-studio-import.ts rejects the strict 5-11 Dec Pacific 7d import until the 2026-12-13 06:40Z daily analytics-snapshot lands through 2026-12-11.",
+      "result": "Chief KEEP with corrections in merged PR #1953 (head c11a5ec06b; merge ca7be6832d), jobs/reviews/J5726/REVIEW.md. Exact 5-11 Dec Pacific: 117 impressions/0% CTR, Search 81+Suggested 35+Browse 1; returning viewers and absent sources null with reasons. Strict import and 22 focused tests pass; CI green; privacy scan clean. Six views and suppressed retention do not support an opening defect or trim. Keep current packaging; J5739 typed input check 15 Dec 07:00Z for completed 12-13 Dec source-specific data. J5727 rules review dependency released. No live changes or spend.",
       "history": [
         {
           "at": "2026-12-09T00:25Z",
@@ -488402,33 +488402,69 @@
           "at": "2026-12-13T06:57Z",
           "by": "relay",
           "what": "condition verification queued: J5731"
+        },
+        {
+          "at": "2026-12-13T07:29Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-13T07:31:00Z"
+        },
+        {
+          "at": "2026-12-13T07:32Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-13T07:31:00Z has come (release-at-time hold)"
+        },
+        {
+          "at": "2026-12-13T07:33Z",
+          "by": "gemini",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T07:34Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-13T07:36Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Found open PR #1953 (J5726, opened 06:56Z today, CI green) covering FY9D-R2ORPo 7d (5-11 Dec Pacific) including reachBySource and searchTerms; now verifying live Studio CDP 9222 and scorecard rendering."
+        },
+        {
+          "at": "2026-12-13T07:37Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Independently verified live Studio CDP 9222 (07:36Z) matches open PR #1953 (J5726) verbatim: 117 impr / 0% CTR (search 81/0%, suggested 35/0%, browse 1/0%; no External/Other rows), searchTerms amphibious boat 1 & trap lore ross 1, scorecard.py reach() verified (picks7d=36). No duplicate PR opened; parking for Chief to review/merge PR #1953."
+        },
+        {
+          "at": "2026-12-13T07:37Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: review and merge open PR #1953 (from sibling J5726, CI Rules check green, Vitest 352/352), which already imports FY9D-R2ORPo 7d (5-11 Dec 2026 Pacific) with reachBySource (search 81/0%, suggested 35/0%, browse 1/0%; no External/Other rows) and searchTerms (amphibious boat 1, trap lore ross 1), independently verified live on CDP 9222 at 07:36Z and verified in scorecard.py (picks7d=36). No duplicate PR opened to avoid conflict with PR #1953/#1957; merging PR #1953 satisfies both J5726 and J5225 and unblocks J5727 (#26/#36)."
+        },
+        {
+          "at": "2026-12-13T08:06Z",
+          "by": "codex",
+          "what": "done: Chief KEEP with corrections in merged PR #1953 (head c11a5ec06b; merge ca7be6832d), jobs/reviews/J5726/REVIEW.md. Exact 5-11 Dec Pacific: 117 impressions/0% CTR, Search 81+Suggested 35+Browse 1; returning viewers and absent sources null with reasons. Strict import and 22 focused tests pass; CI green; privacy scan clean. Six views and suppressed retention do not support an opening defect or trim. Keep current packaging; J5739 typed input check 15 Dec 07:00Z for completed 12-13 Dec source-specific data. J5727 rules review dependency released. No live changes or spend."
         }
       ],
-      "remaining_action": "Wait for 13 Dec 06:40Z snapshot (detail.json through 2026-12-11), then re-read and import strict 5-11 Dec PT 7d reachBySource and searchTerms",
+      "remaining_action": "",
       "due": "2026-12-13T12:00:00Z",
       "kind": "studio",
-      "progress": {
-        "step": 2,
-        "of": 4,
-        "at": "2026-12-12T17:21Z",
-        "by": "gemini",
-        "plan": [
-          "Check API detail.json readiness",
-          "Read FOH Studio 5-11 Dec Reach and search terms",
-          "Import 7d read and verify reports",
-          "Park typed data wait or open PR and report"
-        ],
-        "note": "Read-only CDP 9222 provisional check (UCu94mInMFosxu3W0H6jlI6Q, tab reused, 17:19-17:20Z) on 5-11 Dec 2026 Custom PT: 11"
-      },
       "taskKeys": [
         "WW2:015"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "channels/ww2/05_Analytics/detail.json is through 2026-12-10 (takenAt 2026-12-12T06:40:36.186Z, ANALYTICS_LAG_DAYS=2) with detail.videos.FY9D-R2ORPo.windows containing only 48h (missing 7d 2026-12-05..2026-12-11), so 07_Content-Ops/scripts/field-order-studio-import.ts rejects the strict 5-11 Dec Pacific 7d import until the 2026-12-13 06:40Z daily analytics-snapshot lands through 2026-12-11.",
-        "check_at": "2026-12-13T07:57:09+00:00",
-        "recheck_task": "J5731"
-      }
+      "progress": {
+        "step": 4,
+        "of": 5,
+        "at": "2026-12-13T07:37Z",
+        "by": "gemini",
+        "plan": [
+          "Check existing FOH 015 analytics & Studio import conventions",
+          "Read Studio Analytics via CDP 9222 for FY9D-R2ORPo (5-11 Dec Pacific)",
+          "Import 7d Studio read with field-order-studio-import.ts",
+          "Check/sync WW2 analytics & rules review follow-up",
+          "Commit/push from clean worktree, post report & complete job"
+        ],
+        "note": "Independently verified live Studio CDP 9222 (07:36Z) matches open PR #1953 (J5726) verbatim: 117 impr / 0% CTR (search 8"
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1953"
     },
     {
       "id": "J5226",
@@ -494790,6 +494826,11 @@
           "at": "2026-12-13T06:45Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: Chief FIX P1 repaired in PR #1946 at f0207197bc (SCRATCH_GUARD_HANDOFF.md). Builder has no rmtree; scratch must be fresh, exclusively created, strictly under the scratch root, apart from film/exports/inputs/repo incl. symlink aliases, all checked before the v03 dir or any copy. 15 sentinel tests (existing, film root, inside, ancestor, symlink, outside root, valid) + 64 terminal-loop tests pass. Bounded prep rerun exit 0: declaration 814507353968289c76be2f4d3736a5fad729ff6ce5a77b3cd925cb1df18cad50, cuts b0973f81b7ca4c4871184bca6b0af2695efbd679456b55b08797e61c06b3a41d unchanged; ENROLLMENT_CANDIDATE.json identical. Needs independent non-producer enrollment review of this exact head (not claudecode) and registry merge before step 3 render. No enrollment, render, NAS write, spend or Short PASS. J4931 untouched."
+        },
+        {
+          "at": "2026-12-13T07:55Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Independent enrollment review of the guarded builder, then registry merge before the v03 render",
@@ -494809,7 +494850,8 @@
           "Render and verify replacement"
         ],
         "note": "Scratch guard pushed to PR #1946 at f0207197bc; 15 sentinel + 64 loop tests pass; prep rerun exit 0, digests 8145073539/"
-      }
+      },
+      "escalated_at": "2026-12-13T07:55Z"
     },
     {
       "id": "J5303",
@@ -525643,12 +525685,12 @@
       "after": "",
       "eta_min": 120,
       "status": "blocked",
-      "by": "",
-      "since": "",
+      "by": "claudecode",
+      "since": "2026-12-13T08:03Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-12T21:08Z",
-      "result": "",
+      "result": "parked for Chief: repair live and verified, new HOS main 369703272098acea57265c2f6bde4d57a8962c74 (fresh-clone scan 0 matches, e6eb2811 unreachable, trees unchanged; Mini writers moved, guard armed). Left: merge HOS PR #1058 with safe_merge.py once green (worker can't merge); a MacBook run for both slots' HOS clones (CAS move to mapped commits + install/arm J5486 guard; private map ~/_desk/J5650/private on the Mini); cloud re-clone. Guard tmux J5650-guard, log ~/_desk/logs/J5650-guard.log, 12 h.",
       "history": [
         {
           "at": "2026-12-12T21:08Z",
@@ -525659,19 +525701,78 @@
           "at": "2026-12-12T21:08Z",
           "by": "claude",
           "what": "condition recorded; opens by itself at 2026-12-13T08:00:00Z"
+        },
+        {
+          "at": "2026-12-13T08:02Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-13T08:00:00Z has come (release-at-time hold)"
+        },
+        {
+          "at": "2026-12-13T08:03Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T08:04Z",
+          "by": "claudecode",
+          "what": "step 0 of 8 done"
+        },
+        {
+          "at": "2026-12-13T08:04Z",
+          "by": "claudecode",
+          "what": "step 0 of 8 done"
+        },
+        {
+          "at": "2026-12-13T08:04Z",
+          "by": "claudecode",
+          "what": "step 0 of 8 done"
+        },
+        {
+          "at": "2026-12-13T08:08Z",
+          "by": "claudecode",
+          "what": "step 3 of 8 done: Mini HOS writers paused; start posted #694/#1775. Backup: fresh NAS bundle J5650-20261213 sha256 60c13788 (local=NAS, verify ok); 10 Dec/7 Dec/30 Nov/18 Nov bundles re-hashed unchanged. Inventory: 904 heads+tags, 32 contain e6eb2811; full object scan: pattern only in the 3 in-scope commits. Rebuild: 54 commits mapped, trees/parents/messages/dates/names equal, 8a4e8bb3 reused, fsck 0, main tree unchanged (db6a3b12 -> 36970327)."
+        },
+        {
+          "at": "2026-12-13T08:10Z",
+          "by": "claudecode",
+          "what": "step 5 of 8 done: Push 08:08:41Z: one atomic push, 32 refs, exact lease each, 0 drift, live = rebuild. New main 36970327 (was db6a3b12), tree 50c6b98f unchanged. Fresh bare clone 08:10Z: 904 heads+tags, 3551 commits, 20993 blobs, 0 pattern matches, 0 ref-name hits, e6eb2811 absent. PRs 1029/1030/1031 OPEN on c247899f/c2f09145/970cc48f (mapped). Guard tmux J5650-guard (12 h, ~/_desk/logs/J5650-guard.log) repoints any head on an old commit."
+        },
+        {
+          "at": "2026-12-13T08:12Z",
+          "by": "claudecode",
+          "what": "step 7 of 8 done: Mini writers moved (50 refs CAS, 3 local-only commits re-parented, edits untouched), branch -a --contains e6eb2811 empty, J5486 guard armed, services restarted 08:12Z. Record PR HOS #1058. New main 36970327."
+        },
+        {
+          "at": "2026-12-13T08:13Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: repair live and verified, new HOS main 369703272098acea57265c2f6bde4d57a8962c74 (fresh-clone scan 0 matches, e6eb2811 unreachable, trees unchanged; Mini writers moved, guard armed). Left: merge HOS PR #1058 with safe_merge.py once green (worker can't merge); a MacBook run for both slots' HOS clones (CAS move to mapped commits + install/arm J5486 guard; private map ~/_desk/J5650/private on the Mini); cloud re-clone. Guard tmux J5650-guard, log ~/_desk/logs/J5650-guard.log, 12 h."
         }
       ],
-      "remaining_action": "Run the bounded rewrite window: backup, rebuild, leased push, fresh-clone scan, writer refresh, guard on",
+      "remaining_action": "Chief: merge HOS PR #1058; MacBook slots move + guard",
       "due": "2026-12-13T10:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Removes Ben's email address from three recent History of Science saves, with nothing else changed, then checks every copy",
-      "hold": {
-        "type": "date",
-        "condition": "The rewrite window opens Sun 13 Dec 2026 08:00 London (Ben's OK 12 Dec; Chief ruling jobs/reviews/J5485/CHIEF_RULING_2026-12-12.md)",
-        "check_at": "2026-12-13T08:00:00Z",
-        "release": "auto"
-      }
+      "progress": {
+        "step": 7,
+        "of": 8,
+        "at": "2026-12-13T08:12Z",
+        "by": "claudecode",
+        "plan": [
+          "Pause writers + start line",
+          "NAS bundle backup",
+          "Inventory refs",
+          "Rebuild + checks",
+          "Leased push",
+          "Fresh-clone verify",
+          "Move writers + guard",
+          "Records PR + report"
+        ],
+        "note": "Mini writers moved (50 refs CAS, 3 local-only commits re-parented, edits untouched), branch -a --contains e6eb2811 empty"
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5651",
@@ -531298,9 +531399,14 @@
           "at": "2026-12-13T07:00Z",
           "by": "relay",
           "what": "condition verification queued: J5732"
+        },
+        {
+          "at": "2026-12-13T07:13Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-12-13T12:00:00Z"
         }
       ],
-      "remaining_action": "J5729 recovers Long and fixes Squire and Simpson; independent acceptance completes the seven starts",
+      "remaining_action": "J5729 recovers Long (P2:08a) without Create and corrects Squire (P4:09b) and Simpson (P5:04b); independent Chief acceptance completes the seven starts",
       "for": "claudecode",
       "kind": "image",
       "plain": "Build the first seven character pictures for the surgery film",
@@ -531321,10 +531427,12 @@
         "HOS:011"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "J5729 publishes recovered P2:08a and corrected P4:09b/P5:04b with exact hashes, then independent Chief acceptance. Four originals already accepted under PR1954; no blind repeat review.",
-        "check_at": "2026-12-13T08:00:32+00:00",
-        "recheck_task": "J5732"
+        "type": "input",
+        "condition": "NOT MET at 07:11Z (J5732, PR #1958): J5729 (recover P2:08a without Create, correct P4:09b/P5:04b) is still open/unclaimed; no J5729 PR, NAS files, hashes, or independent Chief acceptance exist. Wait for J5729 publication with exact hashes and independent Chief acceptance (four originals already accepted under PR1954; no blind repeat review).",
+        "check_at": "2026-12-13T12:00:00Z",
+        "last_recheck": "J5732",
+        "checked_at": "2026-12-13T07:13:03+00:00",
+        "checked_by": "macbook-2"
       }
     },
     {
@@ -531375,9 +531483,29 @@
           "at": "2026-12-13T06:11Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: 8 of 8 corrected starts made at 0 credits, GBP 0, no retries (P3:10a P4:07a P4:07b P4:08a P4:09a P5:07b P5:09a P5:15a), v02 on NAS J5718_corrected_starts_v02 (sha-verified), record on HOS draft PR1055, ready for Codex independent review. Producer flags in PRODUCER_NOTES.md: P4:09a pose/twin caps, P5:15a spray direction. Not self-accepted."
+        },
+        {
+          "at": "2026-12-13T07:10Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-13T16:00:00Z"
+        },
+        {
+          "at": "2026-12-13T07:11Z",
+          "by": "relay",
+          "what": "condition verification queued: J5736"
+        },
+        {
+          "at": "2026-12-13T07:26Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-13T13:30:00Z"
+        },
+        {
+          "at": "2026-12-13T07:34Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
-      "remaining_action": "Independent Codex review of eight v02 stills",
+      "remaining_action": "Four starts accepted; four need J5734 geometry guides and independent review (PR1956)",
       "for": "claudecode",
       "kind": "image",
       "plain": "Fix eight scene pictures in the surgery film",
@@ -531396,7 +531524,16 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "NOT MET (J5736, 07:3xZ): J5734 delivered 4 geometry guides (8 PNG on NAS 011 04_Generated-Clips/J5734_geometry_guides_v01, listed OK) + PROMPTS_v01.json on OWB PR1959 (OPEN, 0 reviews). The independent Chief/non-producer review of those guides and prompts has not happened, so no replacement Create for P4:08a P4:09a P5:07b P5:15a yet. Still needed: Chief review of PR1959 (open calls: guide as Flow reference image? P5:07b hose assembled or separate?), then Chief reopens J5718 for the four FIX rows only. Four accepted starts (P3:10a P4:07a P4:07b P5:09a) stay untouched.",
+        "check_at": "2026-12-13T13:30:00Z",
+        "last_recheck": "J5736",
+        "checked_at": "2026-12-13T07:26:50+00:00",
+        "checked_by": "claudecode"
+      },
+      "escalated_at": "2026-12-13T07:34Z"
     },
     {
       "id": "J5719",
@@ -531536,7 +531673,7 @@
       "stage": "picture",
       "after": "J5718",
       "eta_min": 120,
-      "status": "open",
+      "status": "cancelled",
       "by": "",
       "since": "",
       "eta": "",
@@ -531558,6 +531695,11 @@
           "at": "2026-12-13T06:48Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-13T07:10Z",
+          "by": "codex",
+          "what": "cancelled: Duplicate review completed by elected Chief as J5718 duty: OWB PR1956, 4 accepted starts and 4 FIX; J5734 geometry follow-up. No blanket picture PASS."
         }
       ],
       "remaining_action": "Review J5718 eight corrected starts only; preserve J5713 four accepted hashes. Other batches are separate J5720/J5722; do not wait.",
@@ -531793,27 +531935,90 @@
       "stage": "picture",
       "after": "J5724",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
+      "status": "done",
+      "by": "gemini",
+      "since": "2026-12-13T07:39Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T06:26Z",
-      "result": "",
+      "result": "Delegated Chief (gemini, J4146 from codex) independent review complete: 0 KEEP, 4 FIX (P2:10a lantern pop-in f4-8; P4:02b red wax medallion on bottle f99-107; P4:03b visible white vapour plume f60/120 + cork/finger blending f144-166; P4:04b self-levitating pen + labelled bottle f72-105). Provenance, 192-frame 24fps silent decodes, and 20-credit accounting (10050->10030, reservation released, 7624 other caps intact) verified. Merged PR #1952 (90d30d5ae9) and PR #1962 (890dc794fb, jobs/reviews/J5725/REVIEW.md + VERDICT.json) locally with role identity. Zero motion PASS claimed (read_file 1-fps static frames only); £0 / 0 credits spent; 330/350 ceiling uncommissioned; no retakes authorised; all dependencies and holds preserved. Thread #7668458354, HOS desk #7668458729.",
       "history": [
         {
           "at": "2026-12-13T06:26Z",
           "by": "codex",
           "what": "added for codex"
+        },
+        {
+          "at": "2026-12-13T07:34Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-13T07:39Z",
+          "by": "gemini",
+          "what": "claimed; delegated_from: codex"
+        },
+        {
+          "at": "2026-12-13T07:39Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-13T07:41Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Probed read_file on J5724_P2_10a_t01.mp4 (1-fps integer-second static frames only, not continuous 24-fps moving_video_input); recorded image_input capability; fetched PR #1952 producer records."
+        },
+        {
+          "at": "2026-12-13T07:42Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Verified 100% hash match (accepted starts, crops, commission prompts, wrapped typed prompts, output MP4s, NAS==PR receipts), 192 native 24fps 1280x720 clean decodes with 0 audio streams, 0 privacy hits in PR #1952, and exact 20-credit accounting/reservation reconciliation (10050->10030, liability 0, reservation released, 7624 other caps intact)."
+        },
+        {
+          "at": "2026-12-13T07:45Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Full-resolution frame inspection completed across all four used windows: 0 KEEP, 4 FIX (P2:10a lantern pop-in f4-8 inside [0,2.53]; P4:02b red wax medallion sprouting on glass bottle f99-107 inside [0,4.50]; P4:03b visible white vapour plume f60/f120 + cork/finger re-stoppering f144-166 inside [0,6.92]; P4:04b self-levitating pen poking closed inkwell lid + labelled bottle f72-105 inside [0,4.40]). No motion PASS claimed."
+        },
+        {
+          "at": "2026-12-13T07:48Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Merged J5724 producer records PR #1952 (90d30d5ae9) and J5725 independent review PR #1962 (890dc794fb) locally with studio role identity after safe_pr_merge privacy verification; cleaned worktree and scratch frames."
+        },
+        {
+          "at": "2026-12-13T07:49Z",
+          "by": "gemini",
+          "what": "step 5 of 5 done: Posted OWB thread (#7668458354) and HOS desk (#7668458729) rulings; closing J5725."
+        },
+        {
+          "at": "2026-12-13T07:49Z",
+          "by": "gemini",
+          "what": "done: Delegated Chief (gemini, J4146 from codex) independent review complete: 0 KEEP, 4 FIX (P2:10a lantern pop-in f4-8; P4:02b red wax medallion on bottle f99-107; P4:03b visible white vapour plume f60/120 + cork/finger blending f144-166; P4:04b self-levitating pen + labelled bottle f72-105). Provenance, 192-frame 24fps silent decodes, and 20-credit accounting (10050->10030, reservation released, 7624 other caps intact) verified. Merged PR #1952 (90d30d5ae9) and PR #1962 (890dc794fb, jobs/reviews/J5725/REVIEW.md + VERDICT.json) locally with role identity. Zero motion PASS claimed (read_file 1-fps static frames only); £0 / 0 credits spent; 330/350 ceiling uncommissioned; no retakes authorised; all dependencies and holds preserved. Thread #7668458354, HOS desk #7668458729."
         }
       ],
-      "remaining_action": "Review exact candidate files and reconcile the guarded production record",
+      "remaining_action": "Complete",
       "for": "codex",
       "kind": "chief",
       "required_capabilities": [
         "moving_video_input"
       ],
-      "plain": "Check the four animated surgery scenes before they enter the film"
+      "plain": "Check the four animated surgery scenes before they enter the film",
+      "escalated_at": "2026-12-13T07:34Z",
+      "progress": {
+        "step": 5,
+        "of": 5,
+        "at": "2026-12-13T07:49Z",
+        "by": "gemini",
+        "plan": [
+          "Check capability and producer records",
+          "Verify hashes, prompts, frames, accounting",
+          "Inspect all four candidate videos",
+          "Publish review records and merge",
+          "Post reports and close J5725"
+        ],
+        "note": "Posted OWB thread (#7668458354) and HOS desk (#7668458729) rulings; closing J5725."
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5726",
@@ -531826,13 +532031,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-13T06:42Z",
+      "status": "done",
+      "by": "codex",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T06:40Z",
-      "result": "parked for Chief: review and merge PR #1953 (FOH 7d Studio read FY9D-R2ORPo 5-11 Dec 2026 Pacific: 117 impr, 0% CTR; search 81/0%, suggested 35/0%, browse 1/0%; searchTerms amphibious boat 1, trap lore ross 1; returning 0 provisional, new null; no Test & Compare; Vitest 352/352 passed; Rules check green). Feeds J5727 rules review.",
+      "result": "Chief KEEP with corrections in merged PR #1953 (head c11a5ec06b; merge ca7be6832d), jobs/reviews/J5726/REVIEW.md. Exact 5-11 Dec Pacific: 117 impressions/0% CTR, Search 81+Suggested 35+Browse 1; returning viewers and absent sources null with reasons. Strict import and 22 focused tests pass; CI green; privacy scan clean. Six views and suppressed retention do not support an opening defect or trim. Keep current packaging; J5739 typed input check 15 Dec 07:00Z for completed 12-13 Dec source-specific data. J5727 rules review dependency released. No live changes or spend.",
       "history": [
         {
           "at": "2026-12-13T06:40Z",
@@ -531873,29 +532078,26 @@
           "at": "2026-12-13T06:56Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: review and merge PR #1953 (FOH 7d Studio read FY9D-R2ORPo 5-11 Dec 2026 Pacific: 117 impr, 0% CTR; search 81/0%, suggested 35/0%, browse 1/0%; searchTerms amphibious boat 1, trap lore ross 1; returning 0 provisional, new null; no Test & Compare; Vitest 352/352 passed; Rules check green). Feeds J5727 rules review."
+        },
+        {
+          "at": "2026-12-13T08:06Z",
+          "by": "codex",
+          "what": "reopened: Chief ruling recorded in merged PR #1953 REVIEW.md, merge ca7be6832d. Reopen only to claim and close this completed reviewed deliverable; J5739 typed 15 Dec 07:00Z input follow-up is recorded."
+        },
+        {
+          "at": "2026-12-13T08:06Z",
+          "by": "codex",
+          "what": "done: Chief KEEP with corrections in merged PR #1953 (head c11a5ec06b; merge ca7be6832d), jobs/reviews/J5726/REVIEW.md. Exact 5-11 Dec Pacific: 117 impressions/0% CTR, Search 81+Suggested 35+Browse 1; returning viewers and absent sources null with reasons. Strict import and 22 focused tests pass; CI green; privacy scan clean. Six views and suppressed retention do not support an opening defect or trim. Keep current packaging; J5739 typed input check 15 Dec 07:00Z for completed 12-13 Dec source-specific data. J5727 rules review dependency released. No live changes or spend."
         }
       ],
-      "remaining_action": "Verify PR #1953 checks, post report on studio thread, and park J5726 for Chief review and merge",
+      "remaining_action": "",
       "due": "2026-12-12T17:00:06Z",
       "kind": "studio",
       "plain": "Read how Higgins Boat: How 23,000 Plywood Hulls Made D-Day performed in its first seven days",
-      "progress": {
-        "step": 4,
-        "of": 5,
-        "at": "2026-12-13T06:56Z",
-        "by": "gemini",
-        "plan": [
-          "Check daily API snapshot and Studio CDP",
-          "Collect dated 7d Studio read and screenshots",
-          "Import dated read and run tests",
-          "Commit and open PR from clean worktree",
-          "Report findings and finish"
-        ],
-        "note": "Opened PR #1953 from clean worktree with dated 7d Studio read, rebuilt READS.md/board.json, EVIDENCE.md and 4 cropped sc"
-      },
       "taskKeys": [
         "WW2:015"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1953"
     },
     {
       "id": "J5727",
@@ -531908,13 +532110,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-13T06:46Z",
+      "status": "done",
+      "by": "macbook-2",
+      "since": "2026-12-13T08:06Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T06:41Z",
-      "result": "Waiting for: J5726 (Field Order History analytics read FY9D-R2ORPo 7d) must be done and its 7d numbers imported: at 06:50Z J5726 is claimed by gemini (step 1 of 5), channels/ww2/05_Analytics/READS.md 7d row still reads impressions/CTR 'pending' with 'No matching dated Studio read'. Brief says wait for it rather than guess.",
+      "result": "Completed strict 7d rules review for FY9D-R2ORPo (Higgins Boat, 5-11 Dec PT from merged J5726 / OWB PR #1953 c11a5ec06b): 117 impr (81 Search, 35 Suggested, 1 Browse; External/Other null), 0% CTR, 6 Search views / 0 min watched, retention suppressed, single ONE RAMP intact (no Test & Compare). Updated studio/LEARNINGS.md (#26/#33 CTR first strike / no-freeze held, #27 015 QA held / retention untestable, #36 Higgins 7d held 117 vs 49 & 14, #38 >=100 impr & Suggested breakout held / retention failed, #43 J5225 lock held, plus Row #44 & full dated review). No studio/RULES.md change (no double failure, no retention curve, Row #40 covers Search mismatch prospectively, J5739 already queued for 12-13 Dec PT after 15 Dec 07:00Z). Zero live YouTube edits, £0. Open ww2-channel PR #489 (branch macbook/J5727, pr_checks clean, awaiting Chief merge); checkout returned to main.",
       "history": [
         {
           "at": "2026-12-13T06:41Z",
@@ -531940,9 +532142,59 @@
           "at": "2026-12-13T06:46Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-13T07:45:00Z"
+        },
+        {
+          "at": "2026-12-13T07:49Z",
+          "by": "relay",
+          "what": "condition verification queued: J5738"
+        },
+        {
+          "at": "2026-12-13T07:53Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-13T08:55:00Z"
+        },
+        {
+          "at": "2026-12-13T08:05Z",
+          "by": "codex",
+          "what": "reopened: Dependency verified satisfied: J5726 done, PR #1953 merged ca7be6832d; main now has dated FY9D-R2ORPo 7d 5-11 Dec 117 impressions/0% CTR, 81 Search+35 Suggested+1 Browse, exposed search terms, provisional returning viewers null. Follow REVIEW.md: Rule 8 time trigger applies; no retention finding from API zeroes/suppressed curve; J5739 owns completed 12-13 Dec follow-up with 15 Dec 07:00Z data wait. Resume existing prediction/rules review now; no live changes."
+        },
+        {
+          "at": "2026-12-13T08:06Z",
+          "by": "macbook-2",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T08:07Z",
+          "by": "macbook-2",
+          "what": "step 1 of 5 done"
+        },
+        {
+          "at": "2026-12-13T08:08Z",
+          "by": "macbook-2",
+          "what": "step 2 of 5 done"
+        },
+        {
+          "at": "2026-12-13T08:09Z",
+          "by": "macbook-2",
+          "what": "step 3 of 5 done"
+        },
+        {
+          "at": "2026-12-13T08:11Z",
+          "by": "macbook-2",
+          "what": "step 4 of 5 done"
+        },
+        {
+          "at": "2026-12-13T08:12Z",
+          "by": "macbook-2",
+          "what": "step 5 of 5 done"
+        },
+        {
+          "at": "2026-12-13T08:12Z",
+          "by": "macbook-2",
+          "what": "done: Completed strict 7d rules review for FY9D-R2ORPo (Higgins Boat, 5-11 Dec PT from merged J5726 / OWB PR #1953 c11a5ec06b): 117 impr (81 Search, 35 Suggested, 1 Browse; External/Other null), 0% CTR, 6 Search views / 0 min watched, retention suppressed, single ONE RAMP intact (no Test & Compare). Updated studio/LEARNINGS.md (#26/#33 CTR first strike / no-freeze held, #27 015 QA held / retention untestable, #36 Higgins 7d held 117 vs 49 & 14, #38 >=100 impr & Suggested breakout held / retention failed, #43 J5225 lock held, plus Row #44 & full dated review). No studio/RULES.md change (no double failure, no retention curve, Row #40 covers Search mismatch prospectively, J5739 already queued for 12-13 Dec PT after 15 Dec 07:00Z). Zero live YouTube edits, £0. Open ww2-channel PR #489 (branch macbook/J5727, pr_checks clean, awaiting Chief merge); checkout returned to main."
         }
       ],
-      "remaining_action": "Update the channel's rules from what Higgins Boat: How 23,000 Plywood Hulls Made D-Day's first seven days taught us",
+      "remaining_action": "Close job J5727 and post studio thread report",
       "due": "2026-12-13T05:00:06Z",
       "kind": "review",
       "plain": "Update the channel's rules from what Higgins Boat: How 23,000 Plywood Hulls Made D-Day's first seven days taught us",
@@ -531955,17 +532207,17 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-13T06:46Z",
-        "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "dependency",
-        "condition": "J5726 (Field Order History analytics read FY9D-R2ORPo 7d) must be done and its 7d numbers imported: at 06:50Z J5726 is claimed by gemini (step 1 of 5), channels/ww2/05_Analytics/READS.md 7d row still reads impressions/CTR 'pending' with 'No matching dated Studio read'. Brief says wait for it rather than guess.",
-        "check_at": "2026-12-13T07:45:00Z"
+        "step": 5,
+        "of": 5,
+        "at": "2026-12-13T08:12Z",
+        "by": "macbook-2",
+        "plan": [
+          "Read analytics and rules",
+          "Score open predictions",
+          "Draft RULES and LEARNINGS edits",
+          "Open PR and switch to main",
+          "Close job and post report"
+        ]
       }
     },
     {
@@ -531979,13 +532231,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-13T06:57Z",
-      "eta": "2026-12-13T08:57Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T06:41Z",
-      "result": "",
+      "result": "parked for Chief: PR #1957 ready for review and merge — Field Order History (UCu94mInMFosxu3W0H6jlI6Q) 2026-12-13 Lifetime channel totals (subscribers: 2, watchHours: 18.7 at 2026-12-13T07:09:13Z); field-order vitest 22/22 passed; no public changes.",
       "history": [
         {
           "at": "2026-12-13T06:41Z",
@@ -532016,16 +532268,31 @@
           "at": "2026-12-13T07:09Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Verified Field Order History UCu94mInMFosxu3W0H6jlI6Q Analytics Overview Lifetime (18 Nov 2026 - 11 Dec 2026) at 2026-12-13T07:09:13Z: subscribers=2, watchHours=18.7; screenshot saved ~/_desk/J5728/overview_lifetime.png"
+        },
+        {
+          "at": "2026-12-13T07:11Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Imported dated read, vitest 22/22 passed, opened PR #1957 (commit 054e618ae1), cleaned up worktree"
+        },
+        {
+          "at": "2026-12-13T07:11Z",
+          "by": "gemini",
+          "what": "step 4 of 4 done: Posted J5728 totals report on studio thread; parking J5728 for Chief merge of PR #1957"
+        },
+        {
+          "at": "2026-12-13T07:11Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: PR #1957 ready for review and merge — Field Order History (UCu94mInMFosxu3W0H6jlI6Q) 2026-12-13 Lifetime channel totals (subscribers: 2, watchHours: 18.7 at 2026-12-13T07:09:13Z); field-order vitest 22/22 passed; no public changes."
         }
       ],
-      "remaining_action": "Import dated channelTotals read via field-order-studio-import.ts and commit/open PR from a clean worktree",
+      "remaining_action": "Awaiting elected Chief review and merge of PR #1957",
       "due": "2026-12-13T06:40:59Z",
       "kind": "studio",
       "plain": "Read Field Order History’s subscribers and watch hours so the board stays current",
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-13T07:09Z",
+        "at": "2026-12-13T07:11Z",
         "by": "gemini",
         "plan": [
           "Inspect CDP Studio tab and verify FOH channel",
@@ -532033,7 +532300,7 @@
           "Import dated read and commit from clean worktree",
           "Report numbers on studio thread and close job"
         ],
-        "note": "Verified Field Order History UCu94mInMFosxu3W0H6jlI6Q Analytics Overview Lifetime (18 Nov 2026 - 11 Dec 2026) at 2026-12"
+        "note": "Posted J5728 totals report on studio thread; parking J5728 for Chief merge of PR #1957"
       }
     },
     {
@@ -532047,24 +532314,71 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
+      "status": "blocked",
+      "by": "claudecode",
+      "since": "2026-12-13T07:35Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T06:56Z",
-      "result": "",
+      "result": "parked for Chief: independent Codex review of HOS draft PR1056 (jobs/reviews/J5729/STILLS_RECORD.json). P2:08a recovered with no Create (Flow media 7b021cd6 / gen baa9849a, exact prompt, NAS J5729_recovered_P2_08a_v02 sha 506c71b9). Stale-tile attribution fixed and self-tested. P4:09b v02 sha 031b7501, P5:04b v02 sha 7a2d6cd8 in NAS J5729_corrected_starts_v02; 2 Creates, 0 credits, balance 10030 before/after. Run-1 post-check crash completed with no Create. Producer notes: P4:09b hose neck mid-flask, not at the base; P5:04b black bow tie vs white cravat spec. Not self-accepted.",
       "history": [
         {
           "at": "2026-12-13T06:56Z",
           "by": "codex",
           "what": "added for claudecode"
+        },
+        {
+          "at": "2026-12-13T07:35Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T07:36Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-13T07:40Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: P2:08a recovered, no Create: Flow gen baa9849a (project Dec 13 - 05:01), prompt exact match, NB2.1 16:9 1K; NAS J5729_recovered_P2_08a_v02 sha 506c71b9 verified"
+        },
+        {
+          "at": "2026-12-13T07:45Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: Attribution fix built + exercised: full-gallery media-ID snapshot (29 ids); every prior saved still re-encodes byte-exact from its own media id; stale J5717 P2:08a c668db69 maps to old J5711 tile f67b3b83. Driver ~/_desk/J5729/scripts/still_driver.py dry-run OK"
+        },
+        {
+          "at": "2026-12-13T07:51Z",
+          "by": "claudecode",
+          "what": "step 5 of 5 done: P2:08a recovered (media 7b021cd6, 0 Creates, NAS 506c71b9); P4:09b v02 031b7501 + P5:04b v02 7a2d6cd8 (2 Creates, 0 credits, bal 10030); attribution byte+prompt bound; draft HOS PR1056"
+        },
+        {
+          "at": "2026-12-13T07:51Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: independent Codex review of HOS draft PR1056 (jobs/reviews/J5729/STILLS_RECORD.json). P2:08a recovered with no Create (Flow media 7b021cd6 / gen baa9849a, exact prompt, NAS J5729_recovered_P2_08a_v02 sha 506c71b9). Stale-tile attribution fixed and self-tested. P4:09b v02 sha 031b7501, P5:04b v02 sha 7a2d6cd8 in NAS J5729_corrected_starts_v02; 2 Creates, 0 credits, balance 10030 before/after. Run-1 post-check crash completed with no Create. Producer notes: P4:09b hose neck mid-flask, not at the base; P5:04b black bow tie vs white cravat spec. Not self-accepted."
         }
       ],
-      "remaining_action": "Recover Long without a new generation and correct the two rejected starts",
+      "remaining_action": "Independent Codex review of HOS PR1056",
       "for": "claudecode",
       "kind": "image",
-      "plain": "Recover the missing surgery picture and fix two character pictures"
+      "plain": "Recover the missing surgery picture and fix two character pictures",
+      "progress": {
+        "step": 5,
+        "of": 5,
+        "at": "2026-12-13T07:51Z",
+        "by": "claudecode",
+        "plan": [
+          "Recover Long P2:08a from Flow",
+          "Fix stale-tile attribution",
+          "Create P4:09b and P5:04b",
+          "Verify NAS copies",
+          "Publish for Codex review"
+        ],
+        "note": "P2:08a recovered (media 7b021cd6, 0 Creates, NAS 506c71b9); P4:09b v02 031b7501 + P5:04b v02 7a2d6cd8 (2 Creates, 0 cred"
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5730",
@@ -532077,24 +532391,70 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
+      "status": "blocked",
+      "by": "claudecode",
+      "since": "2026-12-13T07:52Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T06:56Z",
-      "result": "",
+      "result": "parked for Chief: independent Codex review of HOS draft PR1057 (jobs/reviews/J5730/STILLS_RECORD.json). P3:03b v01 sha 2b2509c3 + P3:04b v01 b6e2c848 from accepted P3:03a d01e0d65; P3:06a v01 cc2161ec from accepted P3:05a 2e79dd51 (anchor attached as third image input). 3 Creates, 0 credits, balance 10030 before/after, no retries; each bound to one new Flow media id, byte-exact re-encode and exact detail prompt. NAS J5730_sibling_starts_v01 sha-verified. Producer notes: house prefix says refs are look-only (continuity clause overrides for the anchor); P3:04b Wells small in frame; check the P3:06a globe necks at full size. Not self-accepted; P3:06a descendants remain blocked.",
       "history": [
         {
           "at": "2026-12-13T06:56Z",
           "by": "codex",
           "what": "added for claudecode"
+        },
+        {
+          "at": "2026-12-13T07:52Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T07:52Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Starting from J5729 attribution-bound driver"
+        },
+        {
+          "at": "2026-12-13T07:54Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Briefs v01 built: full v03 prompts + continuity clause; accepted anchors P3:03a d01e0d65 / P3:05a 2e79dd51 hash-verified; driver dry-run OK"
+        },
+        {
+          "at": "2026-12-13T08:01Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: 3 Creates done, 0 credits, balance 10030/10030: P3:03b 2b2509c3, P3:04b b6e2c848, P3:06a cc2161ec; each bound to one new media id, byte-exact re-encode + exact prompt"
+        },
+        {
+          "at": "2026-12-13T08:02Z",
+          "by": "claudecode",
+          "what": "step 4 of 4 done: P3:03b 2b2509c3, P3:04b b6e2c848, P3:06a cc2161ec; 3 Creates, 0 credits, bal 10030; attribution byte+prompt bound; NAS J5730_sibling_starts_v01 verified; draft HOS PR1057"
+        },
+        {
+          "at": "2026-12-13T08:02Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: independent Codex review of HOS draft PR1057 (jobs/reviews/J5730/STILLS_RECORD.json). P3:03b v01 sha 2b2509c3 + P3:04b v01 b6e2c848 from accepted P3:03a d01e0d65; P3:06a v01 cc2161ec from accepted P3:05a 2e79dd51 (anchor attached as third image input). 3 Creates, 0 credits, balance 10030 before/after, no retries; each bound to one new Flow media id, byte-exact re-encode and exact detail prompt. NAS J5730_sibling_starts_v01 sha-verified. Producer notes: house prefix says refs are look-only (continuity clause overrides for the anchor); P3:04b Wells small in frame; check the P3:06a globe necks at full size. Not self-accepted; P3:06a descendants remain blocked."
         }
       ],
-      "remaining_action": "Build and publish three starts for independent review",
+      "remaining_action": "Waiting for independent Codex review of HOS PR1057",
       "for": "claudecode",
       "kind": "image",
-      "plain": "Build three matching surgery pictures from the approved characters"
+      "plain": "Build three matching surgery pictures from the approved characters",
+      "progress": {
+        "step": 4,
+        "of": 4,
+        "at": "2026-12-13T08:02Z",
+        "by": "claudecode",
+        "plan": [
+          "Build briefs from J5717 decisions",
+          "Create P3:03b, P3:04b, P3:06a",
+          "Verify NAS copies",
+          "Publish for Codex review"
+        ],
+        "note": "P3:03b 2b2509c3, P3:04b b6e2c848, P3:06a cc2161ec; 3 Creates, 0 credits, bal 10030; attribution byte+prompt bound; NAS J"
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5731",
@@ -532107,13 +532467,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
+      "status": "done",
+      "by": "claudecode",
+      "since": "2026-12-13T07:28Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-13T06:57Z",
-      "result": "",
+      "result": "done",
       "history": [
         {
           "at": "2026-12-13T06:57Z",
@@ -532134,9 +532494,24 @@
           "at": "2026-12-13T06:59Z",
           "by": "macbook-2",
           "what": "released: MacBook worker run on claude ended (exit 1) with the job still open; picked up again next run; claude paused on the MacBook until 2026-12-13T08:59:46Z, so the next run uses the next agent in the chain"
+        },
+        {
+          "at": "2026-12-13T07:28Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T07:29Z",
+          "by": "claudecode",
+          "what": "step 1 of 2 done: MET: detail.json takenAt 2026-12-13T06:40:37.520Z (commit 3629f962ca), through 2026-12-11; FY9D-R2ORPo windows now 48h + 7d 2026-12-05..2026-12-11 (6 views, YT_SEARCH 6)"
+        },
+        {
+          "at": "2026-12-13T07:29Z",
+          "by": "claudecode",
+          "what": "done: done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for 13 Dec 06:40Z snapshot (detail.json through 2026-12-11), then re-read and import strict 5-11 Dec PT 7d reachBySource and searchTerms",
+      "remaining_action": "Record the MET recheck on J5225 and finish J5731",
       "kind": "review",
       "recheck_of": "J5225",
       "due": "2026-12-13T07:57:09+00:00",
@@ -532150,13 +532525,19 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-13T06:59Z",
-        "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "step": 1,
+        "of": 2,
+        "at": "2026-12-13T07:29Z",
+        "by": "claudecode",
+        "plan": [
+          "Check detail.json 7d window",
+          "Record recheck and finish"
+        ],
+        "note": "MET: detail.json takenAt 2026-12-13T06:40:37.520Z (commit 3629f962ca), through 2026-12-11; FY9D-R2ORPo windows now 48h +"
+      },
+      "taskKeys": [
+        "WW2:015"
+      ]
     },
     {
       "id": "J5732",
@@ -532169,13 +532550,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-13T07:05Z",
-      "eta": "2026-12-13T09:05Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-13T07:00Z",
-      "result": "",
+      "result": "PR #1958 (macbook/J5732, head 76bb6383c3): CONDITION NOT MET (verified 2026-12-13T07:11Z). J5729 (recover Long P2:08a without Create, correct Squire P4:09b and Simpson P5:04b) is still open and unclaimed (created 06:56Z by codex for claudecode); no J5729 PR in HOS (latest #1055; J5717 PR #1054 unchanged at 9d42e725) or OWB review (latest PR #1955), no J5729 files on NAS (J5717_anchor_starts_v01 holds only the original 7 v01 files), and no delivery or independent Chief acceptance on thread #1775 (through #7667854673) or HOS desk #694 (through #7667848941). Kept J5717 blocked via jobs.py wait --agent macbook-2 --type input --recheck J5732 --check-at 2026-12-13T12:00:00Z. Zero spend, zero credits, no merge, no NAS/YouTube change.",
       "history": [
         {
           "at": "2026-12-13T07:00Z",
@@ -532191,9 +532572,24 @@
           "at": "2026-12-13T07:05Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T07:09Z",
+          "by": "macbook-2",
+          "what": "step 1 of 3 done"
+        },
+        {
+          "at": "2026-12-13T07:12Z",
+          "by": "macbook-2",
+          "what": "step 2 of 3 done"
+        },
+        {
+          "at": "2026-12-13T07:13Z",
+          "by": "macbook-2",
+          "what": "done: PR #1958 (macbook/J5732, head 76bb6383c3): CONDITION NOT MET (verified 2026-12-13T07:11Z). J5729 (recover Long P2:08a without Create, correct Squire P4:09b and Simpson P5:04b) is still open and unclaimed (created 06:56Z by codex for claudecode); no J5729 PR in HOS (latest #1055; J5717 PR #1054 unchanged at 9d42e725) or OWB review (latest PR #1955), no J5729 files on NAS (J5717_anchor_starts_v01 holds only the original 7 v01 files), and no delivery or independent Chief acceptance on thread #1775 (through #7667854673) or HOS desk #694 (through #7667848941). Kept J5717 blocked via jobs.py wait --agent macbook-2 --type input --recheck J5732 --check-at 2026-12-13T12:00:00Z. Zero spend, zero credits, no merge, no NAS/YouTube change."
         }
       ],
-      "remaining_action": "Verify readiness: J5729 recovers Long and fixes Squire and Simpson; independent acceptance completes the seven starts",
+      "remaining_action": "Publish J5732 verification PR, update J5717 wait hold to 12:00Z, close J5732 and post report",
       "kind": "review",
       "recheck_of": "J5717",
       "due": "2026-12-13T08:00:32+00:00",
@@ -532207,12 +532603,15 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-13T07:05Z",
+        "at": "2026-12-13T07:12Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check J5729 status, PRs and NAS evidence",
+          "Update J5717 wait hold or reopen",
+          "Close J5732 and post thread report"
+        ]
       }
     },
     {
@@ -532226,24 +532625,456 @@
       "stage": "",
       "after": "",
       "eta_min": 45,
-      "status": "open",
-      "by": "",
-      "since": "",
+      "status": "done",
+      "by": "gemini",
+      "since": "2026-12-13T07:16Z",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-13T07:00Z",
-      "result": "",
+      "result": "24 OWB + 10 HOS longs and 151 Shorts (107 OWB + 44 HOS; 1 zero-view HOS Short OhdDVA9kWBk omitted); CTR hits vs 4%: OWB 5/24 (h8HGfyShEHI 5.2%, 6bbbvfCx6zY 4.8%, Js6EQJ8qDi8 4.8%, -jmMROGoZCM 4.7%, ileYnHpLLCU 4.4%), HOS 7/10 (uAomPaOBrM8 16.7%, wwcjcFfC-5M 16.0%, wiyfRnsTfTY 11.4%, VbPubYd6Fbs 7.0%, YqCWYlv_LCY 6.1%, _C92tIJCk8A 6.0%, ETynHpIYLeY 4.8%); commit 736ded0f43; board-data 573599da verified (tracker 2026-12-13T07:20:56.850Z)",
       "history": [
         {
           "at": "2026-12-13T07:00Z",
           "by": "refill",
           "what": "added"
+        },
+        {
+          "at": "2026-12-13T07:16Z",
+          "by": "gemini",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T07:16Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-13T07:18Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Confirmed 2026-12-13 snapshots & data.json (OWB 24L/107S on CDP 9223, HOS 10L/45S on CDP 9460)"
+        },
+        {
+          "at": "2026-12-13T07:19Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: OWB read complete: 24/24 longs (5/24 CTR >=4%) + 107/107 Shorts"
+        },
+        {
+          "at": "2026-12-13T07:20Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: HOS read complete: 10/10 longs (7/10 CTR >=4%) + 44/45 Shorts (1 zero-view Short OhdDVA9kWBk omitted)"
+        },
+        {
+          "at": "2026-12-13T07:21Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: studio_reach morning ran (non-1st no-op); analytics-report.ts rebuilt data.json, dashboard.html, and both REPORT.md files"
+        },
+        {
+          "at": "2026-12-13T07:24Z",
+          "by": "gemini",
+          "what": "step 5 of 5 done: Committed 6 analytics files (736ded0f43); board-data 573599da verified serving 2026-12-13T07:20:56.850Z tracker"
+        },
+        {
+          "at": "2026-12-13T07:24Z",
+          "by": "gemini",
+          "what": "done: 24 OWB + 10 HOS longs and 151 Shorts (107 OWB + 44 HOS; 1 zero-view HOS Short OhdDVA9kWBk omitted); CTR hits vs 4%: OWB 5/24 (h8HGfyShEHI 5.2%, 6bbbvfCx6zY 4.8%, Js6EQJ8qDi8 4.8%, -jmMROGoZCM 4.7%, ileYnHpLLCU 4.4%), HOS 7/10 (uAomPaOBrM8 16.7%, wwcjcFfC-5M 16.0%, wiyfRnsTfTY 11.4%, VbPubYd6Fbs 7.0%, YqCWYlv_LCY 6.1%, _C92tIJCk8A 6.0%, ETynHpIYLeY 4.8%); commit 736ded0f43; board-data 573599da verified (tracker 2026-12-13T07:20:56.850Z)"
         }
       ],
-      "remaining_action": "Read the latest Studio performance figures",
+      "remaining_action": "Done: committed 736ded0f43 and verified board-data 573599da",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
-      "urgent": 0
+      "urgent": 0,
+      "progress": {
+        "step": 5,
+        "of": 5,
+        "at": "2026-12-13T07:24Z",
+        "by": "gemini",
+        "plan": [
+          "Check CDP browsers and video list",
+          "Read OWB Studio metrics",
+          "Read HOS Studio metrics",
+          "Run studio_reach and rebuild tracker",
+          "Commit analytics and finish"
+        ],
+        "note": "Committed 6 analytics files (736ded0f43); board-data 573599da verified serving 2026-12-13T07:20:56.850Z tracker"
+      }
+    },
+    {
+      "id": "J5734",
+      "title": "HOS 011: Prepare four rejected-start geometry guides",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "J5718 follow-up, HOS011 only. Read OWB jobs/reviews/J5718/REVIEW.md and STILL_DECISIONS.json. No generation (including free), no new research, no media alterations, no archive pixels pasted into output. One bounded preparation pass for P4:08a P4:09a P5:07b P5:15a only. Build code-drawn internal geometry/composition guides from direct inspection of accepted cached DSC04197, L0058154 and M0003436; these are not final film plates. Preserve monument option B and make the continuous capital and central descending youth unambiguous. Correct Snow prompt: broad open neck and a deep cylindrical removable cover, not a flat disc. Draw a connected paired-vessel/nozzle-to-tray spray cone and specify its single origin and target. Return exact guide hashes, literal proposed Flow prompts, per-feature checks and versioned NAS evidence for independent Chief review before any still Create. Preserve all accepted starts, prior versions, narration, source windows and J5668/J5669/J5678/J4643/J4644/Ben holds. Producer must not self-accept. Geometry task routes as chart; no credit or money.\n",
+      "ref": "J5718",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "blocked",
+      "by": "claudecode",
+      "since": "2026-12-13T07:13Z",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-13T07:10Z",
+      "result": "parked for Chief: independent non-producer review of 4 geometry guides + proposed prompts before any still Create (J5718). OWB PR1959 jobs/reviews/J5734/CHECKS.md; NAS 011 04_Generated-Clips/J5734_geometry_guides_v01 (8 PNG, hashes in GUIDES.json). Open calls: whether Flow gets the clean guide as a reference image; P5:07b hose assembled or separate. No credit spent, nothing generated.",
+      "history": [
+        {
+          "at": "2026-12-13T07:10Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        },
+        {
+          "at": "2026-12-13T07:13Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T07:14Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-13T07:18Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: Inspected the 3 canonical sources (hashes match) and the 4 rejected v02 starts; drew 8 guides (labelled + lettering-free) and proposed 4 prompts; NAS J5734_geometry_guides_v01"
+        },
+        {
+          "at": "2026-12-13T07:19Z",
+          "by": "claudecode",
+          "what": "step 4 of 4 done: PR1959 records (CHECKS.md, PROMPTS_v01.json, GUIDES.json); NAS J5734_geometry_guides_v01 verified"
+        },
+        {
+          "at": "2026-12-13T07:19Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: independent non-producer review of 4 geometry guides + proposed prompts before any still Create (J5718). OWB PR1959 jobs/reviews/J5734/CHECKS.md; NAS 011 04_Generated-Clips/J5734_geometry_guides_v01 (8 PNG, hashes in GUIDES.json). Open calls: whether Flow gets the clean guide as a reference image; P5:07b hose assembled or separate. No credit spent, nothing generated."
+        },
+        {
+          "at": "2026-12-13T07:31Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-13T16:00:00Z"
+        }
+      ],
+      "remaining_action": "Correct the four geometry guides in J5737, then independently review them",
+      "for": "claudecode",
+      "kind": "chart",
+      "plain": "Plan accurate shapes for four surgery scenes",
+      "progress": {
+        "step": 4,
+        "of": 4,
+        "at": "2026-12-13T07:19Z",
+        "by": "claudecode",
+        "plan": [
+          "Inspect sources and rejected starts",
+          "Draw four geometry guides",
+          "Write prompts, checks and NAS evidence",
+          "Publish for Chief review"
+        ],
+        "note": "PR1959 records (CHECKS.md, PROMPTS_v01.json, GUIDES.json); NAS J5734_geometry_guides_v01 verified"
+      },
+      "taskKeys": [
+        "HOS:011"
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief FIX recorded in jobs/reviews/J5734/CHIEF_REVIEW.md: J5737 must correct monument knee/contact, Snow hose separation and Lister vessel gap/checklist; independent non-producer review required before any still Create. Retain all film holds.",
+        "check_at": "2026-12-13T16:00:00Z"
+      }
+    },
+    {
+      "id": "J5735",
+      "title": "HOS 011: Prepare four newly accepted starts for video decision",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "J5718 follow-up, HOS011 only. No generation, including free. Prepare only newly accepted P3:10a P4:07a P4:07b P5:09a exact hashes from OWB jobs/reviews/J5718/STILL_DECISIONS.json, separate from J5719/J5722 original four. Follow J5719 preparation guards: shared writer lock, fresh Ultra/balance/pending/all reservations/displayed video price, x1/8s/720p; no Create or reservation. Verify NAS hashes, preserve v02 source windows, record crop without stretching and Today alignment dependency for P5:09a. Return dated execution manifest, per-row and total cap to elected Chief. All32 candidate ceiling 350 credits is not authority; account for any prior allocation. No video until separate explicit commission. Other batches independent. Keep narration, originals, J5668 incompleteness and all J5669/J5678/J4643/J4644/Ben gates.\n",
+      "ref": "J5718",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "done",
+      "by": "claudecode",
+      "since": "2026-12-13T07:21Z",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-13T07:10Z",
+      "result": "done",
+      "history": [
+        {
+          "at": "2026-12-13T07:10Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        },
+        {
+          "at": "2026-12-13T07:21Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T07:21Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-13T07:22Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: 4/4 J5718 v02 start hashes match live NAS (1376x768); crop (8,1,1368,766) 1360x765 no scale/pad, subjects intact. Locked Flow read 07:22Z: Ultra, 10,030, pending false, liability 0, 4 HOS013 reservations 7,624; Lite x1/8s/720p/16:9 Frames shows 5 credits; no Create, ledger unchanged"
+        },
+        {
+          "at": "2026-12-13T07:24Z",
+          "by": "claudecode",
+          "what": "step 4 of 4 done: Manifest + evidence published as OWB draft PR #1960 (jobs/reviews/J5735, adac327094); 4 rows x 5 = 20 credits proposed, headroom 2,406; all-32 total 20+20+310 = 350"
+        },
+        {
+          "at": "2026-12-13T07:24Z",
+          "by": "claudecode",
+          "what": "done: done"
+        }
+      ],
+      "remaining_action": "Chief: decide commission from PR1960 manifest",
+      "for": "claudecode",
+      "kind": "review",
+      "plain": "Prepare the next four surgery scenes for animation review",
+      "progress": {
+        "step": 4,
+        "of": 4,
+        "at": "2026-12-13T07:24Z",
+        "by": "claudecode",
+        "plan": [
+          "Read decisions + J5719 guards",
+          "Verify NAS hashes + crops",
+          "Locked Flow read",
+          "Manifest + PR"
+        ],
+        "note": "Manifest + evidence published as OWB draft PR #1960 (jobs/reviews/J5735, adac327094); 4 rows x 5 = 20 credits proposed, "
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
+    },
+    {
+      "id": "J5736",
+      "title": "Verify condition for J5718",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5718: Chief ruling OWB PR1956: four starts accepted (P3:10a P4:07a P4:07b P5:09a), four FIX. J5734 must deliver geometry guides for independent review before any replacement generation; no video approved.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5718 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "done",
+      "by": "claudecode",
+      "since": "2026-12-13T07:25Z",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-13T07:11Z",
+      "result": "done",
+      "history": [
+        {
+          "at": "2026-12-13T07:11Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-13T07:11Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-13T09:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-12-13T07:25Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T07:27Z",
+          "by": "claudecode",
+          "what": "done: done"
+        }
+      ],
+      "remaining_action": "Verify readiness: Four starts accepted; four need J5734 geometry guides and independent review (PR1956)",
+      "kind": "review",
+      "recheck_of": "J5718",
+      "due": "2026-12-13T08:11:50+00:00",
+      "due_kind": "condition-verification",
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-13T07:25Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
+    },
+    {
+      "id": "J5737",
+      "title": "HOS 011: Correct geometry guide contacts and pose",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "J5734 independent Chief ruling by codex, 13 Dec 2026. One bounded code-guide correction pass, no generation including free, no new research, no media edits or archive pixels pasted. Read OWB PR1959 at ef1089229b2a2f5bffb193e03377cc88fd9fc5e8 and jobs/reviews/J5734/CHIEF_REVIEW.md on codex/j5734-chief-review. Use the same three canonical cached sources only.\n1. P4:08a and P4:09a: source DSC04197 shows the supporter knee on VIEWER RIGHT raised, viewer-left lower. Correct MAN skeleton, both prompts, labels and checklist (currently left-high). The cloth hand must visibly meet the youth chest: current normalized hand (0.55,0.47) floats left/above chest (0.64,0.56). Connect the youth head and neck in the clean guide, and supporting hand to shoulder. Keep central descending youth, one continuous low foliate capital, touching shafts, option B and existing framing. Do not mirror the whole group: youth head remains viewer-right. No base-panel research.\n2. P5:07b: broad open neck and deep cover are accepted preparation features. Keep hose separate from body (disassembled display is the Chief choice). Space the three sets so each hose and facepiece is distinct, not apparently joined to its neighbour; show both brass hose ends. Preserve open mouth, deep cylindrical cover, padded four-sided facepiece, clear air and no gauges/text.\n3. P5:15a: connected two-feed/single-nozzle cone to tray is accepted preparation geometry. Close the unintended 15px boiler/bottle gap (boiler ends x485, bottle begins x500). Describe cone endpoints as left/right tray bounds in this 2D projection, not near/far depth evidence. Keep single origin/target, microscope, no city/decade cue. Guide angles are composition choices, not historical measured spray angles.\nRender new labelled and clean v02 guides to a new versioned NAS folder; preserve v01. Return hashes, literal revised prompts and per-feature checklist plus a direct visual check of clean guides. No guide may be attached to Flow yet: they remain internal geometry references, not approved style/film plates. Independent non-producer Chief reviews before a separately bounded still commission with fresh guard evidence. Preserve all accepted starts, narration/source windows and J5668/J5669/J5678/J4643/J4644/Ben holds. Producer must not self-accept. No money or credit.\n",
+      "ref": "J5734",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-13T07:30Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T07:30Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Correct the guide defects identified in the independent review",
+      "for": "claudecode",
+      "kind": "chart",
+      "plain": "Correct the pose and equipment shapes in four surgery scene guides"
+    },
+    {
+      "id": "J5738",
+      "title": "Verify condition for J5727",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5727: J5726 (Field Order History analytics read FY9D-R2ORPo 7d) must be done and its 7d numbers imported: at 06:50Z J5726 is claimed by gemini (step 1 of 5), channels/ww2/05_Analytics/READS.md 7d row still reads impressions/CTR 'pending' with 'No matching dated Studio read'. Brief says wait for it rather than guess.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5727 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "done",
+      "by": "gemini",
+      "since": "2026-12-13T07:50Z",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-13T07:49Z",
+      "result": "UNMET at 2026-12-13T07:53Z: J5726 (and sibling J5225) remain blocked/parked for Chief review and merge of open PR #1953 (Rules check SUCCESS, mergedAt null; Codex is elected Chief with J5726 first in Chief duties). Origin/main READS.md 7d row still pending ('No matching dated Studio read'), board.json impressions/ctr null, studio_read.json has only 48h for FY9D-R2ORPo. Kept J5727 blocked and recorded updated dependency hold via wait --recheck J5738 --check-at 2026-12-13T08:55:00Z. Thread #7668513900. Read-only, £0.",
+      "history": [
+        {
+          "at": "2026-12-13T07:49Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-13T07:49Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-13T09:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-12-13T07:50Z",
+          "by": "gemini",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T07:51Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done: Claimed J5738; checking J5726, J5225, PR #1953, READS.md and board.json"
+        },
+        {
+          "at": "2026-12-13T07:52Z",
+          "by": "gemini",
+          "what": "step 1 of 3 done: Checked J5726 (blocked/parked for Chief merge of open PR #1953), J5727, and chief_relay status (Chief: Codex, J5726 first in Chief duties)"
+        },
+        {
+          "at": "2026-12-13T07:53Z",
+          "by": "gemini",
+          "what": "step 2 of 3 done: Verified UNMET at 07:53Z: J5726 (and sibling J5225) remain blocked/parked for Chief Codex on open PR #1953 (Rules check SUCCESS, mergedAt null); origin/main READS.md 7d row still pending, board.json/studio_read.json lack FY9D-R2ORPo 7d Studio read."
+        },
+        {
+          "at": "2026-12-13T07:53Z",
+          "by": "gemini",
+          "what": "step 3 of 3 done: Recorded J5727 dependency wait (recheck J5738, next check 2026-12-13T08:55:00Z) and posted thread report #7668513900."
+        },
+        {
+          "at": "2026-12-13T07:53Z",
+          "by": "gemini",
+          "what": "done: UNMET at 2026-12-13T07:53Z: J5726 (and sibling J5225) remain blocked/parked for Chief review and merge of open PR #1953 (Rules check SUCCESS, mergedAt null; Codex is elected Chief with J5726 first in Chief duties). Origin/main READS.md 7d row still pending ('No matching dated Studio read'), board.json impressions/ctr null, studio_read.json has only 48h for FY9D-R2ORPo. Kept J5727 blocked and recorded updated dependency hold via wait --recheck J5738 --check-at 2026-12-13T08:55:00Z. Thread #7668513900. Read-only, £0."
+        }
+      ],
+      "remaining_action": "Done: recorded UNMET recheck hold on J5727 (08:55Z) and posted thread report #7668513900",
+      "kind": "review",
+      "recheck_of": "J5727",
+      "due": "2026-12-13T05:00:06+00:00",
+      "due_kind": "condition-verification",
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true,
+      "progress": {
+        "step": 3,
+        "of": 3,
+        "at": "2026-12-13T07:53Z",
+        "by": "gemini",
+        "plan": [
+          "Inspect J5726, J5727 and PR #1953",
+          "Verify 7d import state on main and queue",
+          "Record J5727 hold or reopen and report"
+        ],
+        "note": "Recorded J5727 dependency wait (recheck J5738, next check 2026-12-13T08:55:00Z) and posted thread report #7668513900."
+      },
+      "taskKeys": [
+        "WW2:015"
+      ],
+      "done_ref": "7668513900"
+    },
+    {
+      "id": "J5739",
+      "title": "FOH 015: assess completed 12-13 Dec stranger traffic after sparse seven-day read",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief ruling from J5726 (Codex, 13 Dec 2026): Rule 8 assessment is due at 48 hours OR about 1,000 impressions. The strict 5-11 Dec Pacific read has 117 impressions / 0% CTR (Search 81, Suggested 35, Browse 1), six API Search views, zero reported watch minutes and no retention points. This is too little evidence for a causal packaging or retention decision. Keep live ONE RAMP thumbnail and title for now. No packaging change, trim, spend, sign-in or public playback is authorised by this task.\n\nAfter the 15 Dec daily snapshot has completed through 13 Dec Pacific, collect a separate completed 12-13 Dec Pacific read, not Since published or a straddling window. Verify FOH channel UCu94mInMFosxu3W0H6jlI6Q on the existing CDP 9222 Studio tab via reuse_page. Collect impressions and CTR by Search/Suggested/Browse, views/watch time/AVD by source, dated top ten search terms (only those exposed), new/returning viewers with suppressed/provisional fields null, and current Test & Compare state. Recheck exact 5-11 Dec returning viewers separately only if now settled; preserve the seven-day historical window and evidence. Never relabel the new 12-13 Dec window as 48h or 7d to force it through the importer: save a dated evidence note/JSON with start/end and source labels. Check the title phrase's US top-50 rank through an available read-only vidIQ route; if unavailable, record unknown and why, never infer rank from traffic.\n\nAssess whether post-window stranger traffic actually gained engaged views. Do not derive this from lifetime AVD or API zeroes with a suppressed curve. Rule 8: either recommend one concrete, separately scoped packaging fix with before/after and a fresh post-change read, or justify a typed small-data wait with a concrete retry date. Never wait solely because impressions are below 1,000. Link J5727 prediction results and J5726 ruling; do not reopen unrelated holds. Read-only, zero spend. Finish with a reviewable PR/evidence and a Chief decision handoff if a live change is recommended.\n",
+      "ref": "",
+      "film": "015",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 25,
+      "status": "blocked",
+      "by": "codex",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-13T08:02Z",
+      "result": "J5726 ruling: reporting-lag wait for completed 12-13 Dec Pacific stranger data; not a new production task in this run.",
+      "history": [
+        {
+          "at": "2026-12-13T08:02Z",
+          "by": "codex",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-13T08:04Z",
+          "by": "codex",
+          "what": "Chief attached the reporting-lag hold to the newly created open follow-up; no work claimed or performed"
+        },
+        {
+          "at": "2026-12-13T08:04Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-15T07:00:00Z"
+        }
+      ],
+      "remaining_action": "Read the next two complete days of Higgins Boat viewer response once reporting catches up",
+      "kind": "studio",
+      "plain": "Check whether new viewers are finding and watching the Higgins Boat film",
+      "hold": {
+        "type": "input",
+        "condition": "Completed Pacific 12-13 Dec Studio data and daily API snapshot through 13 Dec are available. Current API through 11 Dec cannot test the post-window pickup. Keep the historical 7d window separate.",
+        "check_at": "2026-12-15T07:00:00Z"
+      }
     }
   ],
   "focus": [
