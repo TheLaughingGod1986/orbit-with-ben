@@ -243224,18 +243224,23 @@
           "at": "2026-12-13T11:58Z",
           "by": "claudecode",
           "what": "step 4 of 5 done: Reclaimed 11:59Z after Chief FIX 7671553267; starting clean worktree at 46c8cca4"
+        },
+        {
+          "at": "2026-12-13T12:00Z",
+          "by": "claudecode",
+          "what": "step 5 of 5 done: FIX rerun at 46c8cca4 on disposable loopback Postgres: migrate OK, typecheck/lint 0, vitest 230/230 (4 DB tests now pass), check_all ALL CHECKS PASS 11/11. Evidence PR1064 comment 7671801010"
         }
       ],
-      "remaining_action": "Run full database tests, typecheck, lint and check_all on PR 1064 head with a throwaway local database, then return evidence",
+      "remaining_action": "Chief merge review of HOS PR 1064",
       "kind": "assembly",
       "plain": "Tests the updated History of Science website safely and investigates its broken home page.",
       "mini_only": true,
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 5,
-        "at": "2026-12-13T11:58Z",
+        "at": "2026-12-13T12:00Z",
         "by": "claudecode",
-        "note": "Reclaimed 11:59Z after Chief FIX 7671553267; starting clean worktree at 46c8cca4"
+        "note": "FIX rerun at 46c8cca4 on disposable loopback Postgres: migrate OK, typecheck/lint 0, vitest 230/230 (4 DB tests now pass"
       }
     },
     {
