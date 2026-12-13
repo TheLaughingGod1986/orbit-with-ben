@@ -228534,9 +228534,14 @@
           "at": "2026-12-13T11:32Z",
           "by": "relay",
           "what": "condition verification queued: J5773"
+        },
+        {
+          "at": "2026-12-13T11:37Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-16T09:00:00Z"
         }
       ],
-      "remaining_action": "Decide disposition of local reconciliation note in 83f0d2ff5a (9YeKm3e2xto.json already cleaned by 046eb825c0), verify HOS J5650 completion, and wait for J3012/J3962 studio move before Orbit history stage 6",
+      "remaining_action": "Decide Chief disposition of unpublished reconciliation note in local commit 83f0d2ff5a (9YeKm3e2xto.json already cleaned in 046eb825c0), track Ben sending HOS SUPPORT_REQUEST.md, and wait for J3012/J3962 studio move before Orbit history stage 6",
       "due": "2026-11-18T18:00:00Z",
       "kind": "chief",
       "plain": "Remove email addresses from both channels' repos, including their past versions",
@@ -228563,12 +228568,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "NOT MET (J5714, 13 Dec 05:30Z): (1) No explicit publication approval or Chief disposition exists for local commit 83f0d2ff5a (codex/j2537-closeout-20261212 at /Volumes/MiniWork/scratch/j2537-closeout-20261212; not pushed to origin; no indirect push dispatched). Note: Claude independently removed the single address occurrence from channels/ww2/05_Analytics/launch/9YeKm3e2xto.json on OWB main in commit 046eb825c0 (13 Dec 00:47Z), and both OWB and HOS test_email_ratchet.py pass 8/8 with empty hold lists, leaving only jobs/reviews/J2537/RECONCILIATION_2026-12-12.md unpublished in 83f0d2ff5a. (2) HOS three-commit repair J5650 is still blocked until its 13 Dec 08:00-10:00 London window (auto-opens 2026-12-13T08:00:00Z); HOS SUPPORT_REQUEST.md remains NOT SENT. (3) Orbit stage 6 still waits on studio move J3012/J3962 (both blocked to 2026-12-16T08:45:00Z; official studio_split streak reads 0, last recorded day 2026-12-11). All prior Ben rewrite approvals remain valid.",
-        "check_at": "2026-12-13T12:32:46+00:00",
-        "last_recheck": "J5714",
-        "checked_at": "2026-12-13T05:28:59+00:00",
-        "checked_by": "gemini",
-        "recheck_task": "J5773"
+        "condition": "NOT MET (J5773, 13 Dec 11:36Z): (1) No explicit publication approval or Chief disposition exists for local commit 83f0d2ff5a (codex/j2537-closeout-20261212 at /Volumes/MiniWork/scratch/j2537-closeout-20261212; ahead 1, behind 1002 of origin/main; not pushed to origin; no indirect push dispatched). Both OWB and HOS test_email_ratchet.py pass 8/8 with empty hold lists (9YeKm3e2xto.json already cleaned on OWB main in 046eb825c0), leaving only jobs/reviews/J2537/RECONCILIATION_2026-12-12.md unpublished in 83f0d2ff5a. (2) HOS three-commit repair J5650 is now DONE and ACCEPTED by Chief Claude (13 Dec 09:46Z, OWB #1775 #7670074397; fresh cloud clone 910 heads/tags 0 matches; HOS PR #1058 merged bd12702b; MacBook J5740 and J5757 done, OWB PR #1966 merged; HOS PR #1059 and cloud-ack J5741 still open). HOS jobs/reviews/J3532/SUPPORT_REQUEST.md (updated with 13 Dec addendum) remains NOT SENT (Ben sends himself). (3) Orbit stage 6 still waits on studio move J3012/J3962 (both blocked to 2026-12-16T08:45:00Z; official studio_split streak reads 0, last recorded day 2026-12-11, no 12/13 Dec entries recorded; OWB #1775 #7670074397 also flagged two 13 Dec Orbit API merge commits carrying personal author metadata, with J5758 in progress to block API merges). All prior Ben rewrite approvals remain valid.",
+        "check_at": "2026-12-16T09:00:00Z",
+        "last_recheck": "J5773",
+        "checked_at": "2026-12-13T11:37:06+00:00",
+        "checked_by": "gemini"
       }
     },
     {
