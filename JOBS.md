@@ -107,6 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5716 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5302 via Claude Code after privacy review (b0c03a424d) |  |
 | J5717 | mini | open (after J5713) | – | – | 011 picture · for claudecode · image · HOS 011: Make seven reference-bound character anchor starts | J5713 |
 | J5718 | mini | open (after J5713) | – | – | 011 picture · for claudecode · image · HOS 011: Correct eight rejected start stills | J5713 |
+| J5719 | mini | open (after J5713) | – | – | 011 picture · for claudecode · review · HOS 011: Prepare four accepted starts with fresh guarded video evidence | J5713 |
 
 Recently finished:
 
