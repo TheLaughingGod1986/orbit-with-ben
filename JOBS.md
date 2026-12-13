@@ -109,10 +109,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5684 | gemini | open (after J5667) | – | – | 011 picture · facts · HOS 011: Correct scene reference evidence after J5667 review | J5667 |
 | J5691 | any | open | – | – | chief · Chief: merge HOS PR #1040 (J2708 Preview DB) and reopen J2704 | J2708 |
 | J5698 | mini | blocked | gemini | – | review · Verify condition for J4944 |  |
-| J5699 | mini | claimed | claudecode | 2026-12-13T05:18Z | review · Verify condition for J3739 |  |
 
 Recently finished:
 
+- J5699 done: Verify condition for J3739 (done)
 - J5697 done: First-day check at 6 h: "Space Documentary for Sleep: A Slow Journey From the Moon to Andromeda" (13q4_EoLEN4) ("Space Documentary for Sleep: A Slow Journey From the Moon to Andromeda" (13q4_EoLEN4) · Orbit With Ben · long · went live Sat 12 Dec 21:00 London
 At 6 h: views 1 · Studio rank 3 of 10 · impressions 4 · click rate 0.0% · average viewed 0.0%
 Usual for this channel: click rate 2.2%, average viewed 15.7%
@@ -135,4 +135,3 @@ Do now
 - J5690 done: Stop personal email addresses at write time: first-day check notes, thread posts and job text refuse them (Verified existing PR #1935 and added independent verification commit d160fda982. All 202 required/refusal tests pass. Chief review and merge outstanding; no merge or live changes.)
 - J5689 done: History of Science compilation uAomPaOBrM8: point the end screen at a film outside the compilation (Franklin) instead of Chapter 6 (done)
 - J5688 done: Verify condition for J5435 (J5435 condition still unmet at 00:41Z 13 Dec: vidIQ title score (<=10 cr, new vs current) still not recorded (OWB PR #1871 merged 12 Dec 09:48Z at 263142f83b with 0 reviews, leaving BREAKOUT_TESTS_2026-12.md still saying vidIQ score pending Claude cloud 0/10 cr; nothing on OWB #1775 or HOS #694; vidIQ MCP unavailable on Mini). HOS PR #1025 still OPEN/unmerged (8f90c031, 0 comments/reviews) and now CONFLICTING/DIRTY against HOS main after PR #1027 (J5532) merged surgery_long_description_v02.txt on 12 Dec 19:50Z. Hold updated via wait --recheck J5688 (last_recheck J5688), next check 13 Dec 07:00Z; report posted #1775 comment 7663008167. No live video changed; £0, 0 cr.)
-- J5687 done: Publish J5667 via Claude Code after privacy review (21554d1aab) (Chief accepted publication of existing J5667 FIX ruling; PR1936 merged on main at 030672a20ba9add6ef01bc3fb7b246e7d86f0258, exact head 21554d1aab. Full diff privacy clean; merged-tree email 8/8 and network 5/5 tests pass; safe-merge metadata gates clean. Ruling thread 7664729949. Follow-up: close original publication hold J5667 and release J5684 bounded facts corrections; J5668 remains after J5684 and corrected-facts acceptance. No picture PASS.)
