@@ -527571,6 +527571,11 @@
           "at": "2026-12-13T12:01Z",
           "by": "relay",
           "what": "condition verification queued: J5778"
+        },
+        {
+          "at": "2026-12-13T12:04Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-13T18:05:00Z"
         }
       ],
       "remaining_action": "J5713: four starts accepted; await J5717/J5718/J5719 and independent J5720/J5721/J5722. All38 scene corrections still incomplete.",
@@ -527597,12 +527602,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "NOT MET at 05:47Z (J5723): J5707 ruling (PR1945), J5711 (12 zero-credit stills, HOS PR1052) and J5712 (v03 bindings, HOS PR1053) are done, and J5713 review (PR1948) accepted 4 starts, 8 FIX, bindings accepted. But follow-ups J5717 (7 character anchors), J5718 (8 corrected stills), J5719 (video evidence for 4 starts) and independent J5720/J5721/J5722 are all still open; no video is authorised or made; no corrected scene window exists for any of the 38 rows; 6 opening rows still under J5663/J5678. Reopen J5668 only after all 38 row deliverables/proposals exist and are independently accepted.",
-        "check_at": "2026-12-13T13:01:34+00:00",
-        "last_recheck": "J5723",
-        "checked_at": "2026-12-13T05:45:56+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5778"
+        "condition": "NOT MET at 12:05Z (J5778): J5719 and J5722 done, J5721 cancelled, but J5717 (7 character anchors) and J5718 (8 corrected stills) are blocked, J5720 anchor review is open, and J5678 opening retime is blocked; no corrected scene window exists for all 38 rows. Reopen J5668 only after all 38 row deliverables/proposals exist and are independently accepted.",
+        "check_at": "2026-12-13T18:05:00Z",
+        "last_recheck": "J5778",
+        "checked_at": "2026-12-13T12:04:37+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-13T05:46Z"
     },
