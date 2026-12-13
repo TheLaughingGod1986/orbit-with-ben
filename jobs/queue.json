@@ -534876,13 +534876,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-13T10:02Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-13T10:01Z",
-      "result": "parked for Chief: J5620 condition PART MET / UNMET at 2026-12-13T10:06Z (recorded via wait --recheck J5760). Draft PR #1939 (claudecode/J5620-chief-review, head b912196319, jobs/reviews/J5620/REVIEW.md only, +21/-0, blob 0d7b605f92 == local 779568d63e, privacy-checked, MERGEABLE/CLEAN, empty CI rollup on review-only path) is OPEN/unmerged and absent from origin/main; J5620 was invisible to Chief duties because of its publish-result/input-hold. Chief action: accept empty-rollup exception for review-only PR #1939, local-merge PR #1939, then reopen/done J5620 and close J5760. J5611/J5625 remain done (PR #1913 merged 4245a6dd16) with no opener-test/production approval.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-13T10:01Z",
@@ -534923,6 +534923,11 @@
           "at": "2026-12-13T10:06Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: J5620 condition PART MET / UNMET at 2026-12-13T10:06Z (recorded via wait --recheck J5760). Draft PR #1939 (claudecode/J5620-chief-review, head b912196319, jobs/reviews/J5620/REVIEW.md only, +21/-0, blob 0d7b605f92 == local 779568d63e, privacy-checked, MERGEABLE/CLEAN, empty CI rollup on review-only path) is OPEN/unmerged and absent from origin/main; J5620 was invisible to Chief duties because of its publish-result/input-hold. Chief action: accept empty-rollup exception for review-only PR #1939, local-merge PR #1939, then reopen/done J5620 and close J5760. J5611/J5625 remain done (PR #1913 merged 4245a6dd16) with no opener-test/production approval."
+        },
+        {
+          "at": "2026-12-13T10:25Z",
+          "by": "codex",
+          "what": "reopened: Chief ruling recorded on codex/J5760-chief-review. PR1939 merged 59dbb6933a; parent publication condition verified and J5620 closed. Reopen this verification only to record completion, not another production task."
         }
       ],
       "remaining_action": "Parking J5760 for Chief merge/close of PR #1939 and J5620, and posting Studio thread report",
@@ -534938,18 +534943,6 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 2,
-        "of": 3,
-        "at": "2026-12-13T10:06Z",
-        "by": "gemini",
-        "plan": [
-          "Verify J5620, PR #1939, PR #1913 and Chief duties",
-          "Record updated wait on J5620 with --recheck J5760",
-          "Park J5760 for Chief merge/close and post thread report"
-        ],
-        "note": "Recorded wait --recheck J5760 on J5620 (next check 2026-12-13T16:00:00Z)"
-      },
       "taskKeys": [
         "OWB:029"
       ]
