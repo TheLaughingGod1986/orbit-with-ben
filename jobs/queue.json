@@ -1,5 +1,5 @@
 {
-  "next_id": 5693,
+  "next_id": 5694,
   "jobs": [
     {
       "id": "J0001",
@@ -526612,6 +526612,11 @@
           "at": "2026-12-13T00:22Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-13T01:19:33Z"
+        },
+        {
+          "at": "2026-12-13T01:26Z",
+          "by": "relay",
+          "what": "condition verification queued: J5693"
         }
       ],
       "remaining_action": "Publish the completed scene-reference ruling through J5687, then have Chief verify it before releasing the corrections",
@@ -526632,10 +526637,11 @@
       "hold": {
         "type": "input",
         "condition": "J5686 verified 2026-12-13: completed review 21554d1aab1816931aa9504d3c1918441b04321f remains local in /Volumes/MiniWork/scratch/j5667-chief-review on codex/j5667-chief-review. No matching remote branch or PR; jobs/reviews/J5667/REVIEW.md absent from GitHub main (404). Publication job J5687 is open. Requires its privacy-reviewed publication and elected-Chief check of the published FIX ruling. HOS PR1038 remains OPEN at 58fc2f92; J5684 corrections and J5668 dependency remain required, no picture or assembly clearance.",
-        "check_at": "2026-12-13T01:19:33Z",
+        "check_at": "2026-12-13T02:26:32+00:00",
         "last_recheck": "J5686",
         "checked_at": "2026-12-13T00:22:58+00:00",
-        "checked_by": "codex"
+        "checked_by": "codex",
+        "recheck_task": "J5693"
       }
     },
     {
@@ -528302,6 +528308,37 @@
       "taskKeys": [
         "OWB:029"
       ]
+    },
+    {
+      "id": "J5693",
+      "title": "Verify condition for J5667",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5667: J5686 verified 2026-12-13: completed review 21554d1aab1816931aa9504d3c1918441b04321f remains local in /Volumes/MiniWork/scratch/j5667-chief-review on codex/j5667-chief-review. No matching remote branch or PR; jobs/reviews/J5667/REVIEW.md absent from GitHub main (404). Publication job J5687 is open. Requires its privacy-reviewed publication and elected-Chief check of the published FIX ruling. HOS PR1038 remains OPEN at 58fc2f92; J5684 corrections and J5668 dependency remain required, no picture or assembly clearance.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5667 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-13T01:26Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-13T01:26Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Publish the completed scene-reference ruling through J5687, then have Chief verify it before releasing the corrections",
+      "kind": "review",
+      "recheck_of": "J5667",
+      "due": "2026-12-13T02:26:32+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
