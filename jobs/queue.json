@@ -384984,10 +384984,10 @@
       "stage": "thumbs",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-13T16:10Z",
+      "eta": "2026-12-13T18:10Z",
       "created_by": "gemini",
       "created_at": "2026-11-29T15:15Z",
       "result": "",
@@ -385026,6 +385026,11 @@
           "at": "2026-12-13T16:00Z",
           "by": "relay",
           "what": "reopened: its start time 2026-12-13T16:00:00Z has come (release-at-time hold)"
+        },
+        {
+          "at": "2026-12-13T16:10Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Read back finished T049 Sun test in Studio, update THUMB_LEDGER.json, open PR for Chief review/merge, and report to studio thread",
@@ -385034,7 +385039,15 @@
       "plain": "Read back 14-day T049 Sun thumbnail test result on h8HGfyShEHI",
       "taskKeys": [
         "OWB:022"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-13T16:10Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J4116",
