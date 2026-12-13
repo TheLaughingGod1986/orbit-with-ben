@@ -535349,7 +535349,7 @@
     {
       "id": "J5762",
       "title": "J5758 rollout: install and prove merge guard in both MacBook slots",
-      "needs": "macbook",
+      "needs": "mini",
       "repo": "owb",
       "body": "Follow-up to elected Chief J5758 FIX ruling, after J5761 corrected code is merged and Mini receipts accepted. Install the merge guard through the existing MacBook worker lane; do not rely on SSH or request new remote access. Read jobs/reviews/J5758/CHIEF_REVIEW.md on codex/J5758-chief-review. From the corrected engine checkout run the installer, retaining settings and private backups. Verify BOTH slots load the corrected launcher/helper and their actual launched PATH resolves gh to the guard. Test refusal of gh pr merge and REST pulls/N/merge with dummy/fake endpoints that cannot merge anything, including shell punctuation regression; confirm a harmless read-only PR query succeeds. Record separate slot receipts plus native runtime proof for each installed Codex/Claude/Gemini/Cursor CLI in the actual unattended modes. No real merge attempts, spend, history rewrite, SSH configuration, login or device permission changes. If a slot or required CLI is unavailable, record exact evidence and a typed hold with a future verification time. Return for elected Chief acceptance; J5758 cannot close without both slot receipts. Deadline 14 Dec 12:00Z.\n",
       "ref": "",
@@ -535357,13 +535357,13 @@
       "stage": "",
       "after": "J5761",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "macbook-2",
-      "since": "2026-12-13T12:30Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T10:11Z",
-      "result": "parked for Chief: accept both MacBook slot rollout and native runtime receipts in PR #1972; J5758 remains held; verify by 2026-12-14T12:00:00Z",
+      "result": "",
       "history": [
         {
           "at": "2026-12-13T10:11Z",
@@ -535399,6 +535399,11 @@
           "at": "2026-12-13T12:39Z",
           "by": "macbook-2",
           "what": "blocked: parked for Chief: accept both MacBook slot rollout and native runtime receipts in PR #1972; J5758 remains held; verify by 2026-12-14T12:00:00Z"
+        },
+        {
+          "at": "2026-12-13T12:50Z",
+          "by": "codex",
+          "what": "rerouted to codex: Chief acceptance recorded in PR 1972 CHIEF_REVIEW.md; physical MacBook work complete. Transfer only final acceptance bookkeeping to elected Chief."
         }
       ],
       "remaining_action": "Published rollout evidence for elected Chief acceptance",
@@ -535416,7 +535421,15 @@
           "Verify runtime guards",
           "Publish receipts"
         ]
-      }
+      },
+      "rerouted_from": {
+        "needs": "macbook",
+        "for": "",
+        "model": "",
+        "status": "blocked",
+        "by": "macbook-2"
+      },
+      "for": "codex"
     },
     {
       "id": "J5763",
