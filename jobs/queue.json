@@ -527625,9 +527625,14 @@
           "at": "2026-12-13T00:23Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-13T00:24Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J5685 and started verifying the waiting condition for J5577 (WW2:019 P-38)"
         }
       ],
-      "remaining_action": "Verify readiness: Publish the completed P-38 review through Claude Code, then release internal watch delivery",
+      "remaining_action": "Inspecting J5577, J5612, and J5443 job records and review evidence",
       "kind": "review",
       "recheck_of": "J5577",
       "due": "2026-12-13T01:18:00+00:00",
@@ -527642,12 +527647,20 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-13T00:23Z",
+        "of": 4,
+        "at": "2026-12-13T00:24Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J5577/J5612/J5443 records",
+          "Verify PR #474 merge and NAS SHA-256",
+          "Update J5577 wait/reopen state",
+          "Report and finish J5685"
+        ],
+        "note": "Claimed J5685 and started verifying the waiting condition for J5577 (WW2:019 P-38)"
+      },
+      "taskKeys": [
+        "WW2:019"
+      ]
     },
     {
       "id": "J5686",
