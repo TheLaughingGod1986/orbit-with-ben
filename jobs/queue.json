@@ -537157,6 +537157,11 @@
           "at": "2026-12-13T12:53Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: J5771 corrections done. HOS PR #1063 head 813401217d248fce1c3a70ea53bc4ddbbe6377b9 (fail-closed r2_preflight scans, manifest-tied source validation, selftest 67/67, 15/15 eligible 0 scan errors, 17/17 fresh, rechecks 18/12/4/17 vs main 6ddc855d) and PR #1065 head 8960d6d33a5cfa808ca271a52fbf2232bc23940c (four checks in both real-copy tests via one helper, both-state synthetic test; review_check exit 0, 43 tests, no skip). Needs independent non-producer review (not codex/claudecode; not Gemini for the registry part), then elected-Chief decision/merge. Flag: registering the repaired test hash f32fa48c is a separate decision. Not merged, no NAS/ledger writes."
+        },
+        {
+          "at": "2026-12-13T13:55Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Parked for independent non-producer review, then Chief",
@@ -537178,7 +537183,8 @@
       },
       "taskKeys": [
         "HOS:013"
-      ]
+      ],
+      "escalated_at": "2026-12-13T13:55Z"
     },
     {
       "id": "J5783",
