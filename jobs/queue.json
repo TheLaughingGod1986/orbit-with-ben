@@ -535158,16 +535158,21 @@
           "at": "2026-12-13T11:27Z",
           "by": "codex",
           "what": "step 2 of 4 done: GitHub CI green; 165 related tests and 9 process-sensitive lock tests pass. Offline Codex unattended merge/API refusals and read control pass. Actual Gemini unattended absolute dummy merge executed despite deny settings: enforcement gap, no real merge attempted."
+        },
+        {
+          "at": "2026-12-13T11:31Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: Committed 43d8c9db06: added Gemini native PreToolUse hook after actual skip-mode bypass; offline merge/API refusals and read control now pass. Codex native checks pass too. Final related suite 176 tests PASS. Cursor mock startup protocol incomplete, so no Cursor acceptance; review, merge and launcher rollout remain."
         }
       ],
-      "remaining_action": "Repair Gemini native enforcement gap, then finish launcher proofs",
+      "remaining_action": "Finish Cursor native proof, obtain review and deploy corrected launchers",
       "due": "2026-12-14T12:00:00Z",
       "kind": "assembly",
       "plain": "Fixes gaps in the merge guard and proves it works on the Mini",
       "progress": {
         "step": 2,
         "of": 4,
-        "at": "2026-12-13T11:27Z",
+        "at": "2026-12-13T11:31Z",
         "by": "codex",
         "plan": [
           "Inspect guard and failures",
@@ -535175,7 +535180,7 @@
           "Verify Mini launchers",
           "Publish for Chief review"
         ],
-        "note": "GitHub CI green; 165 related tests and 9 process-sensitive lock tests pass. Offline Codex unattended merge/API refusals "
+        "note": "Committed 43d8c9db06: added Gemini native PreToolUse hook after actual skip-mode bypass; offline merge/API refusals and "
       }
     },
     {
