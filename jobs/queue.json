@@ -545326,13 +545326,13 @@
       "stage": "",
       "after": "J5875",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-14T10:03Z",
-      "eta": "2026-12-14T12:03Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-14T09:59Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J5876-receipt codex/j5876-root-upload-receipt",
       "history": [
         {
           "at": "2026-12-14T09:59Z",
@@ -545353,6 +545353,11 @@
           "at": "2026-12-14T10:06Z",
           "by": "codex",
           "what": "step 2 of 4 done: Exact 2b599b4e checkout and project Root Directory verified. CLI --dry reports 11,334 files / 423,895,357 bytes including prohibited media; no deployment attempted under brief step 2 stop rule."
+        },
+        {
+          "at": "2026-12-14T10:07Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J5876-receipt codex/j5876-root-upload-receipt"
         }
       ],
       "remaining_action": "Record the unsafe upload evidence and return for a revised deployment brief",
@@ -545372,6 +545377,11 @@
           "Record receipt and hand off"
         ],
         "note": "Exact 2b599b4e checkout and project Root Directory verified. CLI --dry reports 11,334 files / 423,895,357 bytes includin"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J5876-receipt codex/j5876-root-upload-receipt",
+        "check_at": "2026-12-14T16:07:17+00:00"
       }
     },
     {
