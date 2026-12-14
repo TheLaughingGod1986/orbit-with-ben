@@ -549336,16 +549336,21 @@
           "at": "2026-12-14T18:24Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Audit of PR #1997 vs J5636 and J5618 criteria PASSED on all items (receipts, UTC times, settledness nuance, studio_ctr period, cohort integrity, Rule 41 undecided, Learning 43 inconclusive)"
+        },
+        {
+          "at": "2026-12-14T18:25Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Privacy/hygiene gates PASSED (0 personal matches, 0 unapproved identities, test_email_ratchet 8/8 OK, core_sync OK, test_weekly_public_audit 4/4 OK); Chief status re-checking before merge"
         }
       ],
-      "remaining_action": "Run privacy/data hygiene checks, check OWB merge protocol and CI, and re-verify Chief status",
+      "remaining_action": "Merge OWB PR #1997 locally under role identity and record Chief ruling in LEARNINGS.md",
       "due": "2026-12-15T18:00:00Z",
       "kind": "chief",
       "plain": "Chief review and ruling on the Newton Short's settled 7-day search test results (PR #1997)",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-14T18:24Z",
+        "at": "2026-12-14T18:25Z",
         "by": "gemini",
         "plan": [
           "Read rules and inspect PR #1997",
@@ -549354,7 +549359,7 @@
           "Apply Chief ruling and merge PR #1997 if PASS",
           "Post ruling to HOS #694 & OWB thread and close job"
         ],
-        "note": "Audit of PR #1997 vs J5636 and J5618 criteria PASSED on all items (receipts, UTC times, settledness nuance, studio_ctr p"
+        "note": "Privacy/hygiene gates PASSED (0 personal matches, 0 unapproved identities, test_email_ratchet 8/8 OK, core_sync OK, test"
       },
       "taskKeys": [
         "HOS:008",
