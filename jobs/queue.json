@@ -543487,10 +543487,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-14T04:47Z",
+      "eta": "2026-12-14T06:47Z",
       "created_by": "claude",
       "created_at": "2026-12-14T04:44Z",
       "result": "",
@@ -543499,12 +543499,25 @@
           "at": "2026-12-14T04:44Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-14T04:47Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Deploy the holding page as a Preview, verify over HTTP, then Production with the same checks and rollback ready",
       "due": "2026-12-14T18:00:00Z",
       "kind": "assembly",
-      "plain": "Replaces the History of Science app's error page with a simple holding page, checked first on a test copy"
+      "plain": "Replaces the History of Science app's error page with a simple holding page, checked first on a test copy",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-14T04:47Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
