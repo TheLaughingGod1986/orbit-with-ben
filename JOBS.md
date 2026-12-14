@@ -110,7 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5869 | cloud | open | – | – | review · Weekly search research (History of Science): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J5870 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5893 | mini | open | – | – | 011 picture · for claudecode · chart · HOS 011: Repair v03 geometry guides and prompt prefix for four FIX stills | J5752 |
-| J5894 | mini | open | – | – | review · Verify condition for J3537 |  |
+| J5894 | mini | claimed | claudecode | 2026-12-14T15:04Z | review · Verify condition for J3537 |  |
 
 Recently finished:
 
