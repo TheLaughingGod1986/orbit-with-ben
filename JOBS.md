@@ -115,6 +115,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5819 | mini | open (after J5818) | – | – | review · J5647: independent review of rebuilt Jupiter and Andromeda thumbnails |  |
 | J5825 | mini | blocked | claudecode | – | assembly · HOS Content Ops: implement database-free holding mode and hosted dry-run guard | https://github.com/TheLaughingGod1986/history-of-science/pull/1066#issuecomment-7681518385 |
 | J5842 | mini | open | – | – | 011 picture · chart · HOS 011: Fix or rule four J5662 plates that fail picture_qa/polish_gate (J5841 sweep) | J5662 |
+| J5843 | mini | open | – | – | review · Verify condition for J5730 |  |
 
 Recently finished:
 
