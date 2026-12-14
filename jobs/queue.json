@@ -542110,9 +542110,14 @@
           "at": "2026-12-14T00:29Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T00:32Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for the two Charon Short repairs, their review and a Short pass",
+      "remaining_action": "Check the remaining repairs before the Pluto Short can be approved",
       "kind": "review",
       "recheck_of": "J4931",
       "due": "2026-12-14T01:27:45+00:00",
@@ -542128,11 +542133,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-14T00:29Z",
+        "at": "2026-12-14T00:32Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read hold and evidence",
+          "Check repair jobs and PRs",
+          "Update hold and record result"
+        ]
+      },
+      "taskKeys": [
+        "OWB:034"
+      ]
     }
   ],
   "focus": [
