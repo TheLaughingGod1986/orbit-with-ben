@@ -539546,6 +539546,11 @@
           "at": "2026-12-14T08:00Z",
           "by": "relay",
           "what": "condition verification queued: J5866"
+        },
+        {
+          "at": "2026-12-14T08:02Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-14T14:00:00Z"
         }
       ],
       "remaining_action": "Waiting for both MacBook model checks, then reviewing the model proposal",
@@ -539567,10 +539572,12 @@
         "note": "Mini evidence published as PR1986, head33b2297727. Correction to prior progress shorthand: benchmark is 440 additions/70"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "J5832 must provide Codex CLI 0.177.4 and gpt-6.3-astra catalogue receipts for both MacBook slots. Mini evaluation is complete in PR1986 (33b2297727), strict audio proof failed and video transport is absent; no media capability or default change. After J5832 completes, review the PR and finish the original cross-machine proposal.",
-        "check_at": "2026-12-14T09:00:35+00:00",
-        "recheck_task": "J5866"
+        "type": "input",
+        "condition": "MET in substance, Chief to accept and reopen: J5832 was cancelled (Chief, 13 Dec 23:33Z) and superseded by J5834, done by macbook-2 13 Dec 23:47Z. Receipt PR #1989 (head 4dbcaac93b, open, not yet Chief-reviewed) shows both slots (macbook, macbook-2) resolve /opt/homebrew/bin/codex at codex-cli 0.177.4 and codex debug models lists gpt-6.3-astra (13 models). Remaining before reopen: Chief review/merge of PR #1989, then reopen J5801 to review PR1986 (33b2297727, open) and finish the cross-machine proposal.",
+        "check_at": "2026-12-14T14:00:00Z",
+        "last_recheck": "J5866",
+        "checked_at": "2026-12-14T08:02:27+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
