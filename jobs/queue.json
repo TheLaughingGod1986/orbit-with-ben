@@ -1,5 +1,5 @@
 {
-  "next_id": 5899,
+  "next_id": 5901,
   "jobs": [
     {
       "id": "J0001",
@@ -453572,6 +453572,11 @@
           "at": "2026-12-08T16:59Z",
           "by": "claude",
           "what": "parked: film off its date (audience check)"
+        },
+        {
+          "at": "2026-12-14T15:08Z",
+          "by": "relay",
+          "what": "condition verification queued: J5899"
         }
       ],
       "remaining_action": "Chief to rule on the remaining 'overlap' defect in Liberty Ships v04 and scope the next repair",
@@ -453596,10 +453601,11 @@
       "hold": {
         "type": "input",
         "condition": "Parked by the Chief (claude, 8 Dec): Liberty Ships is off its Sat 26 Dec date (fails rule 2's English-audience check), so no further pickup is authorised now. Reopen if the film gets a date again (a re-score with the US at 3,000+ a month or an English market in the top 3). Earlier: v04 says 'overlap' for 'overlapped' at 831.08-831.66 s.",
-        "check_at": "2026-12-14T15:00:00Z",
+        "check_at": "2026-12-14T16:08:27+00:00",
         "last_recheck": "J5176",
         "checked_at": "2026-12-08T08:39:07+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5899"
       }
     },
     {
@@ -463772,6 +463778,11 @@
           "at": "2026-12-10T15:06Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-14T15:00:00Z"
+        },
+        {
+          "at": "2026-12-14T15:08Z",
+          "by": "relay",
+          "what": "condition verification queued: J5900"
         }
       ],
       "remaining_action": "Package and upload WW2 011 long v02c (P-51 Mustang: Why It Needed a British Engine) Private, Sat 12 Dec 17:00 London",
@@ -463780,10 +463791,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (J5373, 10 Dec 15:1xZ). Parts 1-2 MET: v02e built (J5051, NAS sha 300a6ada...) and J5052 3/3 KEEP; ww2 PRs #365 + #366 merged 7 Dec 19:45Z. Part 3 NOT MET: the Thu 10 Dec re-check (commit 4f206c6b38) scored 'p-51 mustang' 4/6 again (109,082/mo, competition 66) with a red lane (TJ3 History 321k long 9 Dec); scorecard.py now shows WW2:011 2/6 with busy 9.6+big. scores.json air set to null, plan.json no longer holds Sat 19 Dec. Stays held: Private, unscheduled, no upload. Re-check after the Monday 14 Dec re-score; publish only at 6/6 (Rule 6) and with a fresh slot from the Chief.",
-        "check_at": "2026-12-14T15:00:00Z",
+        "check_at": "2026-12-14T16:08:27+00:00",
         "last_recheck": "J5373",
         "checked_at": "2026-12-10T15:06:27+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5900"
       },
       "approved_from": {
         "what": "Watch at least the first three minutes on your phone; your watch is the sound and motion check. If you OK it and its checks pass, it can go out Sat 12 or Tue 15 Dec (first ready, first out). Exact v02c SHA-256 6bf23d74d6d4b78404092f07fb296e0750b6676d8788eeab4fa2a90b65f9361b",
@@ -547690,6 +547702,68 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J5899",
+      "title": "Verify condition for J4834",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4834: Parked by the Chief (claude, 8 Dec): Liberty Ships is off its Sat 26 Dec date (fails rule 2's English-audience check), so no further pickup is authorised now. Reopen if the film gets a date again (a re-score with the US at 3,000+ a month or an English market in the top 3). Earlier: v04 says 'overlap' for 'overlapped' at 831.08-831.66 s.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4834 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-14T15:08Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T15:08Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Chief to rule on the remaining 'overlap' defect in Liberty Ships v04 and scope the next repair",
+      "kind": "review",
+      "recheck_of": "J4834",
+      "due": "2026-12-08T18:00:00+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5900",
+      "title": "Verify condition for J4938",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4938: NOT MET (J5373, 10 Dec 15:1xZ). Parts 1-2 MET: v02e built (J5051, NAS sha 300a6ada...) and J5052 3/3 KEEP; ww2 PRs #365 + #366 merged 7 Dec 19:45Z. Part 3 NOT MET: the Thu 10 Dec re-check (commit 4f206c6b38) scored 'p-51 mustang' 4/6 again (109,082/mo, competition 66) with a red lane (TJ3 History 321k long 9 Dec); scorecard.py now shows WW2:011 2/6 with busy 9.6+big. scores.json air set to null, plan.json no longer holds Sat 19 Dec. Stays held: Private, unscheduled, no upload. Re-check after the Monday 14 Dec re-score; publish only at 6/6 (Rule 6) and with a fresh slot from the Chief.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4938 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-14T15:08Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T15:08Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Package and upload WW2 011 long v02c (P-51 Mustang: Why It Needed a British Engine) Private, Sat 12 Dec 17:00 London",
+      "kind": "review",
+      "recheck_of": "J4938",
+      "due": "2026-12-10T18:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
