@@ -102,7 +102,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5819 | mini | open (after J5818) | – | – | review · J5647: independent review of rebuilt Jupiter and Andromeda thumbnails |  |
 | J5869 | cloud | open | – | – | review · Weekly search research (History of Science): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J5870 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J5895 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011: Four v04 guide-assisted replacement stills (v03 guides + guided prefix) | J5893 |
 | J5912 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 Abbott descendant starts P3:07a and P3:08a (from accepted P3:06b v02) | J5905 |
 | J5920 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 Abbott descendant starts P3:07a v02 and P3:08a v02 (J5912 fixes from accepted P3:06b v02) | J5912 |
 | J5921 | mini | open | – | – | 011 picture · for claudecode · assembly · HOS 011: v04 geometry guides and prompts for 3 remaining rows (P4:08a, P4:09a, P5:15a) | J5895 |
