@@ -548941,6 +548941,11 @@
           "at": "2026-12-14T18:42Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-14T21:00:00Z"
+        },
+        {
+          "at": "2026-12-14T19:10Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Waiting on J5920 (P3:07a v02 + P3:08a v02) independent Chief acceptance; close J5912 only after both v02 stills are accepted",
@@ -548967,7 +548972,8 @@
         "type": "dependency",
         "condition": "J5912 Chief ruling merged (HOS PR #1093 @ 2dafcb86): REJECT (FIX) both P3:07a v01 (b0b89ce5) and P3:08a v01 (727acc35). Waiting on independent non-producer Chief acceptance of bounded 0-credit v02 remint job J5920 (P3:07a v02 + P3:08a v02). P3:08b strictly NOT authorised until P3:08a v02 is independently accepted.",
         "check_at": "2026-12-14T21:00:00Z"
-      }
+      },
+      "escalated_at": "2026-12-14T19:10Z"
     },
     {
       "id": "J5913",
