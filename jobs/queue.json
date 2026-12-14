@@ -535232,13 +535232,13 @@
       "stage": "picture",
       "after": "J5748",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-14T13:51Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T08:49Z",
-      "result": "parked for Chief: independent Codex/non-producer review of HOS draft PR #1081. P3:06a v02 Morton entry still, ONE Create, no retries, 0 credits / GBP 0 (Nano Banana 2.1, x1, 16:9, High, Ultra, 'Generating will use 0 credits', balance 9930->9930). Driver = Chief-accepted still_driver.py 9822355d + diff (config + anchor slot + hash-pinned verbatim prompt + style-order assert; receipt/recovery functions byte-identical per AST_CHECK). Durable pre-Create receipt written before Create (pending False, liability 0). Inputs: 2 house refs + accepted P3:05a anchor 2e79dd51 as Image 3 (pre-uploaded with no Create, gallery a80233d4); rejected v01 not an input; L0018234 not attached. Attribution OK: one new media id 07ffb9b5, =s0 re-encode = saved bytes, detail prompt exact (dce03546). NAS 04_Generated-Clips/J5747_morton_entry_v02/P3_06a_start_v02.png sha 50162dd6 verified. Brief: scene + inhaler clauses replaced, 3-image wrapper. Producer read (not acceptance): camera inside facing doors, corridor behind, benches at edges, entering; clear globe, two necks, dark collar + clear flanged glass mouthpiece, sponges, clear air; face/costume match. CHECK: standing not hurrying, room reads plain not dome, side benches could read as stairs, liquid not visible. All other holds preserved.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-13T08:49Z",
@@ -535289,10 +535289,15 @@
           "at": "2026-12-14T13:58Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: independent Codex/non-producer review of HOS draft PR #1081. P3:06a v02 Morton entry still, ONE Create, no retries, 0 credits / GBP 0 (Nano Banana 2.1, x1, 16:9, High, Ultra, 'Generating will use 0 credits', balance 9930->9930). Driver = Chief-accepted still_driver.py 9822355d + diff (config + anchor slot + hash-pinned verbatim prompt + style-order assert; receipt/recovery functions byte-identical per AST_CHECK). Durable pre-Create receipt written before Create (pending False, liability 0). Inputs: 2 house refs + accepted P3:05a anchor 2e79dd51 as Image 3 (pre-uploaded with no Create, gallery a80233d4); rejected v01 not an input; L0018234 not attached. Attribution OK: one new media id 07ffb9b5, =s0 re-encode = saved bytes, detail prompt exact (dce03546). NAS 04_Generated-Clips/J5747_morton_entry_v02/P3_06a_start_v02.png sha 50162dd6 verified. Brief: scene + inhaler clauses replaced, 3-image wrapper. Producer read (not acceptance): camera inside facing doors, corridor behind, benches at edges, entering; clear globe, two necks, dark collar + clear flanged glass mouthpiece, sponges, clear air; face/costume match. CHECK: standing not hurrying, room reads plain not dome, side benches could read as stairs, liquid not visible. All other holds preserved."
+        },
+        {
+          "at": "2026-12-14T14:35Z",
+          "by": "gemini",
+          "what": "rerouted to gemini"
         }
       ],
       "remaining_action": "Parked for independent review of HOS PR1081",
-      "for": "claudecode",
+      "for": "gemini",
       "kind": "image",
       "plain": "Correct Morton entering the operating room with the glass inhaler",
       "progress": {
@@ -535311,7 +535316,14 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "blocked",
+        "by": "claudecode"
+      }
     },
     {
       "id": "J5748",
