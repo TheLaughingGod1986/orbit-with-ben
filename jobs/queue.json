@@ -545129,21 +545129,33 @@
           "at": "2026-12-14T09:44Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T09:44Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for independent acceptance of the HOS 011 still-driver repair and corrected Squire and Simpson starts",
+      "remaining_action": "Inspect J5729 full details, OWB/HOS rules, and thread state",
       "kind": "review",
       "recheck_of": "J5729",
       "due": "2026-12-14T10:41:23+00:00",
       "due_kind": "condition-verification",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-14T09:44Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J5729 condition, rules and threads",
+          "Check HOS PRs, OWB reviews and related jobs",
+          "Verify NAS 011 files and HOS desk #694",
+          "Update J5729 wait/reopen, finish J5874 and report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
