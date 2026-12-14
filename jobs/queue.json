@@ -547912,10 +547912,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-14T16:44Z",
+      "eta": "2026-12-14T18:44Z",
       "created_by": "relay",
       "created_at": "2026-12-14T15:32Z",
       "result": "",
@@ -547949,13 +547949,26 @@
           "at": "2026-12-14T16:44Z",
           "by": "gemini",
           "what": "reopened: Chief review complete (gemini, elected acting Chief): J5867 waiting condition proven satisfied (PR #1994/#1995 merged as ebc3c078f5 via J5871, parent J5801 done via PR #1993 d5c2a3225f) and J5867 closed done; reopening J5901 solely to claim and close."
+        },
+        {
+          "at": "2026-12-14T16:44Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Chief to release J5867 hold, close J5867 (PR #1995 merged) and close J5901",
       "kind": "review",
       "recheck_of": "J5867",
       "due": "2026-12-14T16:32:42+00:00",
-      "due_kind": "condition-verification"
+      "due_kind": "condition-verification",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-14T16:44Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J5902",
