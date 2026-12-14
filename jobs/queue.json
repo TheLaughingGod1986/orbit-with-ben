@@ -537104,6 +537104,11 @@
           "at": "2026-12-14T06:51Z",
           "by": "relay",
           "what": "condition verification queued: J5863"
+        },
+        {
+          "at": "2026-12-14T06:55Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-14T12:55:00Z"
         }
       ],
       "remaining_action": "Wait for independent non-producer review and elected-Chief acceptance/merge of HOS PR #1063 (81340121) and PR #1065 (8960d6d3) under J5782",
@@ -537127,12 +537132,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "HOS PR #1063 (head 81340121, CI green) and PR #1065 (head 8960d6d3, CI green) are still OPEN and unmerged as of 2026-12-14 00:52Z, with zero GitHub reviews and no independent non-producer review or elected-Chief acceptance/merge; last PR activity 2026-12-13 12:52Z (J5782 handoff). No cleanup or J5296/J4659 release.",
-        "check_at": "2026-12-14T07:51:45+00:00",
-        "last_recheck": "J5839",
-        "checked_at": "2026-12-14T00:50:50+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5863"
+        "condition": "HOS PR #1063 (head 81340121) and PR #1065 (head 8960d6d3) still OPEN and unmerged as of 2026-12-14 06:55Z, zero GitHub reviews, no independent non-producer review or elected-Chief acceptance/merge; last PR activity 2026-12-13 12:52Z (J5782 handoff). No cleanup or J5296/J4659 release.",
+        "check_at": "2026-12-14T12:55:00Z",
+        "last_recheck": "J5863",
+        "checked_at": "2026-12-14T06:55:03+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-13T13:29Z"
     },
