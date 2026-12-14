@@ -545343,20 +545343,29 @@
           "at": "2026-12-14T10:03Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T10:04Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Verify the upload root, deploy once and check the holding page",
+      "remaining_action": "Verify the HOS project and safe upload contents",
       "due": "2026-12-14T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixes the History of Science holding page using the correct upload folder and checks the live result",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-14T10:03Z",
+        "of": 4,
+        "at": "2026-12-14T10:04Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify exact source and project",
+          "Audit repository-root upload",
+          "Deploy once and verify routes",
+          "Record receipt and hand off"
+        ]
       }
     },
     {
