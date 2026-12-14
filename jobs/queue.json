@@ -550261,9 +550261,14 @@
           "at": "2026-12-14T20:03Z",
           "by": "gemini",
           "what": "step 0 of 3 done: Claimed J5929; verifying waiting condition and remaining gates for J5302 (OWB:034)"
+        },
+        {
+          "at": "2026-12-14T20:04Z",
+          "by": "gemini",
+          "what": "step 1 of 3 done: Verified J5301 is done (PR #1938 merged 2026-12-13T04:51:13Z) and inspected full J5302/J5928 history; checking PR #1946, rulings, and registry"
         }
       ],
-      "remaining_action": "Inspect J5302 history, predecessor J5301, J5928, PR #1946, and enrollment registry",
+      "remaining_action": "Verify PR #1946, J5928 status, terminal_loop_durations.json, and J5302 Chief rulings",
       "kind": "review",
       "recheck_of": "J5302",
       "due": "2026-12-14T20:57:33+00:00",
@@ -550277,16 +550282,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-14T20:03Z",
+        "at": "2026-12-14T20:04Z",
         "by": "gemini",
         "plan": [
           "Inspect J5302 history and predecessors",
           "Verify PR #1946, J5928, and registry",
           "Record unmet condition and close J5929"
         ],
-        "note": "Claimed J5929; verifying waiting condition and remaining gates for J5302 (OWB:034)"
+        "note": "Verified J5301 is done (PR #1938 merged 2026-12-13T04:51:13Z) and inspected full J5302/J5928 history; checking PR #1946,"
       },
       "taskKeys": [
         "OWB:034"
