@@ -549200,9 +549200,14 @@
           "at": "2026-12-14T18:14Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T18:15Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done: Claimed J5917; linked to HOS:009 (9ETHUOUH5-A)"
         }
       ],
-      "remaining_action": "Verify readiness: On or after 2026-12-14T18:00:00Z, verify full 5-11 Dec Pacific YTA availability for 9ETHUOUH5-A, capture YTA + dated Studio receipts, score Newton against Rule 41",
+      "remaining_action": "Reading J5618, J5617, J5636, and PR #1997 history before live YTA verification",
       "kind": "review",
       "recheck_of": "J5618",
       "due": "2026-12-14T19:06:58+00:00",
@@ -549218,11 +549223,18 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-14T18:14Z",
+        "at": "2026-12-14T18:15Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J5618 and sibling history",
+          "Verify live YTA 2026-12-05..2026-12-11 data for 9ETHUOUH5-A",
+          "Update J5618 state and finish J5917"
+        ],
+        "note": "Claimed J5917; linked to HOS:009 (9ETHUOUH5-A)"
+      },
+      "taskKeys": [
+        "HOS:009"
+      ]
     }
   ],
   "focus": [
