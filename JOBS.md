@@ -97,7 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5744 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 Simpson white-cravat correction | J5742 |
 | J5747 | mini | open (after J5748) | – | – | 011 picture · for claudecode · image · HOS 011 Morton entry and glass mouthpiece correction | J5746 |
 | J5748 | any | blocked | codex | – | 011 picture · chief · HOS 011 independent acceptance of pre-Create receipt persistence | J5746 |
-| J5752 | mini | claimed | claudecode | 2026-12-14T14:30Z | 011 picture · for claudecode · image · HOS 011: Four guide-assisted replacement stills | J5737 |
+| J5752 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011: Four guide-assisted replacement stills | J5737 |
 | J5768 | mini | blocked | claudecode | – | assembly · J5296 corrections: unique archive destinations and resolve production-gate evidence | J5296 |
 | J5771 | mini | blocked | claudecode | – | assembly · J5768 follow-up: repair posted-state tests and tighten archive preflight | J5768 |
 | J5782 | mini | blocked | claudecode | – | assembly · J5771 corrections: fail closed on archive scan errors and complete test parity | J5771 |
