@@ -547255,20 +547255,33 @@
           "at": "2026-12-14T13:32Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T13:33Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Claimed; reusing J5752 driver pattern with verbatim PROMPTS_v03 resolved_full_prompt"
         }
       ],
-      "remaining_action": "HOS 011: Four v04 guide-assisted replacement stills (v03 guides + guided prefix)",
+      "remaining_action": "Build the J5895 driver and verify prompt and guide hashes",
       "for": "claudecode",
       "kind": "image",
       "plain": "Build four v04 surgery scene stills from the accepted v03 geometry guides and guided prompt prefix",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-14T13:32Z",
+        "of": 4,
+        "at": "2026-12-14T13:33Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Build v04 driver + verify hashes",
+          "Generate four stills in Flow",
+          "Check stills vs CHECKS_v03",
+          "Publish to NAS + draft PR"
+        ],
+        "note": "Claimed; reusing J5752 driver pattern with verbatim PROMPTS_v03 resolved_full_prompt"
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
