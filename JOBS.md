@@ -108,6 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5912 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 Abbott descendant starts P3:07a and P3:08a (from accepted P3:06b v02) | J5905 |
 | J5913 | mini | claimed | claudecode | 2026-12-14T20:18Z | review · Verify condition for J3481 |  |
 | J5917 | mini | claimed | gemini | 2026-12-14T20:14Z | review · Verify condition for J5618 |  |
+| J5918 | any | open | – | – | chief · Chief review: HOS Rule 41 / Learning 43 Newton 5-11 Dec readout (PR #1997, J5636/J5618) | PR #1997 |
 
 Recently finished:
 

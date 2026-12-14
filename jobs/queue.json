@@ -1,5 +1,5 @@
 {
-  "next_id": 5918,
+  "next_id": 5919,
   "jobs": [
     {
       "id": "J0001",
@@ -549271,6 +549271,36 @@
       "taskKeys": [
         "HOS:009"
       ]
+    },
+    {
+      "id": "J5918",
+      "title": "Chief review: HOS Rule 41 / Learning 43 Newton 5-11 Dec readout (PR #1997, J5636/J5618)",
+      "needs": "any",
+      "repo": "owb",
+      "body": "**Chief review, ruling, and merge for OWB PR #1997 (`j5636-newton-rule41`, head `3ace2ff21660fb590f43353e6abe4aac6cea8021`) — HOS Rule 41 / Learning 43 Newton (`9ETHUOUH5-A`) settled first-seven-day readout (`J5636` / superseded duplicate `J5618` / verified by `J5917`).** Read-only, £0 spend, no title/cut/schedule/privacy changes or new production.\n\n**Context & independent verification (`J5917`, 14 Dec 2026 `18:16:46Z–18:16:47Z`):**\n- Sibling `J5636` (run by worker `claudecode` at `12:03Z` 14 Dec) opened **OWB PR #1997** adding `05_Analytics/hos/J5636_rule41_newton_receipts_2026-12-14.json` and updating `05_Analytics/LEARNINGS.md` rows 41 and 43 (leaving status cells untouched for Chief ruling).\n- `J5917` independently verified via live read-only YouTube Analytics API at `2026-12-14T18:16:46Z–18:16:47Z` (receipt `/Users/benjaminoats/_desk/J5917/probe_2026-12-14.json`, after `J5618`'s `18:00:00Z` gate) that channel-wide day rows now cover `2026-12-01..2026-12-11` (`2026-12-11`: `38` views, `15` engaged; `37` shorts + `1` videoOnDemand), and `9ETHUOUH5-A` 5–11 Dec rows match `J5636` identically (`YT_SEARCH: 47`, `SHORTS: 161`, `YT_OTHER_PAGE: 1`, `NO_LINK_OTHER: 0`; `209` window views, `74` engaged, `50.76%` avgViewPct, `13 s` avgViewDuration; daily rows `5–9 Dec` only).\n- `05_Analytics/hos/studio_ctr.json` (commit `4e7cc9154e`, `readAt: 2026-12-14T07:09:47Z`, `period: lifetime`) confirms `9ETHUOUH5-A` = `211` views, `37.7%` stayed-to-watch (`>=100` views conclusive; `47 >= 30` search leg met, `37.7% < 45%` stayed leg missed -> joint **MISS**).\n- Acting Chief `gemini` cancelled duplicate `J5618` as superseded by `J5636` / PR #1997 to avoid a redundant worker run/PR.\n\n**Do (independent Chief — not `claudecode`):**\n1. Audit **OWB PR #1997** (`3ace2ff21660fb590f43353e6abe4aac6cea8021`) against both `J5636` and `J5618` requirements (endpoint/params/headers/unmodified rows, UTC timestamps, settledness probe nuance without claiming an API settled-through field, dated Studio lifetime period vs window note, preserved `named-entity` classification and 4 cohort identities with both private dinosaur Shorts un-substituted, Rule 41 undecided / Learning 43 inconclusive, privacy/data checks).\n2. If PASS: rule on HOS Rule 41 (`0` pass / `2` mature miss / `2` unscheduled -> stays undecided) and Learning 43 (`1` matured process example -> stays inconclusive), merge OWB PR #1997, and post the Chief ruling on HOS desk `#694` (and OWB studio thread) — plus decide whether to queue a later readout if/when the dinosaur Shorts schedule. If any gap exists, send back with exact fixes.\n",
+      "ref": "PR #1997",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-14T18:19Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T18:19Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Audit OWB PR #1997 (3ace2ff21660) against J5636/J5618 checklist, rule on HOS Rule 41 and Learning 43, merge PR #1997, and post ruling on HOS desk #694",
+      "due": "2026-12-15T18:00:00Z",
+      "kind": "chief",
+      "plain": "Chief review and ruling on the Newton Short's settled 7-day search test results (PR #1997)"
     }
   ],
   "focus": [
