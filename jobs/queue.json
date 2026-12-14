@@ -1,5 +1,5 @@
 {
-  "next_id": 5882,
+  "next_id": 5883,
   "jobs": [
     {
       "id": "J0001",
@@ -532538,6 +532538,11 @@
           "at": "2026-12-14T02:22Z",
           "by": "macbook-2",
           "what": "condition recorded; next verification 2026-12-14T08:30:00Z"
+        },
+        {
+          "at": "2026-12-14T10:24Z",
+          "by": "relay",
+          "what": "condition verification queued: J5882"
         }
       ],
       "remaining_action": "Chief closeout of superseded J5718 (overtaken by J5752; PR1956, PR1959, PR1961, PR1976 and HOS PR1055 remain open)",
@@ -532563,10 +532568,11 @@
       "hold": {
         "type": "input",
         "condition": "SUPERSEDED, do not reopen (re-verified J5846, 14 Dec 02:22Z): nothing changed since J5813. Chief codex accepted v02 geometry prep at 0a55c48c0d (J5737) and queued J5752 as a NEW bounded commission for P4:08a P4:09a P5:07b P5:15a (explicitly not a restart of exhausted J5718). J5752 is still open/unclaimed (after blocked J5737, next check 04:00Z; no J5752 folder on NAS). OWB PR #1976 (draft, head 0a55c48c0d), PR #1959 (848565a16d), PR #1961 (ff3ed5da71), PR #1956 (649ea59014) and HOS PR #1055 (draft, 456f740f5c) are all still OPEN and unmerged with 0 reviews. Chief to close J5718 as overtaken by J5752 (or keep held until J5752 results land). Four accepted starts (P3:10a P4:07a P4:07b P5:09a) stay untouched.",
-        "check_at": "2026-12-14T08:30:00Z",
+        "check_at": "2026-12-14T11:24:40+00:00",
         "last_recheck": "J5846",
         "checked_at": "2026-12-14T02:22:44+00:00",
-        "checked_by": "macbook-2"
+        "checked_by": "macbook-2",
+        "recheck_task": "J5882"
       },
       "escalated_at": "2026-12-13T07:34Z"
     },
@@ -545792,6 +545798,37 @@
       "taskKeys": [
         "HOS:000"
       ]
+    },
+    {
+      "id": "J5882",
+      "title": "Verify condition for J5718",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5718: SUPERSEDED, do not reopen (re-verified J5846, 14 Dec 02:22Z): nothing changed since J5813. Chief codex accepted v02 geometry prep at 0a55c48c0d (J5737) and queued J5752 as a NEW bounded commission for P4:08a P4:09a P5:07b P5:15a (explicitly not a restart of exhausted J5718). J5752 is still open/unclaimed (after blocked J5737, next check 04:00Z; no J5752 folder on NAS). OWB PR #1976 (draft, head 0a55c48c0d), PR #1959 (848565a16d), PR #1961 (ff3ed5da71), PR #1956 (649ea59014) and HOS PR #1055 (draft, 456f740f5c) are all still OPEN and unmerged with 0 reviews. Chief to close J5718 as overtaken by J5752 (or keep held until J5752 results land). Four accepted starts (P3:10a P4:07a P4:07b P5:09a) stay untouched.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5718 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-14T10:24Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T10:24Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Chief closeout of superseded J5718 (overtaken by J5752; PR1956, PR1959, PR1961, PR1976 and HOS PR1055 remain open)",
+      "kind": "review",
+      "recheck_of": "J5718",
+      "due": "2026-12-14T11:24:40+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
