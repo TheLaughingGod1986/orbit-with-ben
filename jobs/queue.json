@@ -546623,9 +546623,14 @@
           "at": "2026-12-14T12:21Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Starting J5889 verification of J5737 waiting condition; PR #1976 shows state=MERGED at 2026-12-14T04:40:30Z."
+        },
+        {
+          "at": "2026-12-14T12:24Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Verified PR #1976 MERGED at fb3d8f9b (2026-12-14T04:40:30Z, head 0a55c48c0d on origin/main), PR #1959 OPEN at exact 848565a1, all 18 NAS guide/script/prompt hashes + all 3 canonical sources match CHIEF_HASH_CHECK.json, HOS 011 script/VO authority intact, all film/Ben holds preserved, and Chief: Gemini confirmed."
         }
       ],
-      "remaining_action": "Inspect J5737 history, merged PR 1976, and PR 1959 state",
+      "remaining_action": "Close accepted J5737 as done (unblocking J5752) and finish J5889",
       "kind": "review",
       "recheck_of": "J5737",
       "due": "2026-12-14T13:16:32+00:00",
@@ -546639,9 +546644,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-14T12:21Z",
+        "at": "2026-12-14T12:24Z",
         "by": "gemini",
         "plan": [
           "Inspect J5737 records and PR 1976 merge",
@@ -546649,7 +546654,7 @@
           "Update J5737 wait or closeout and finish J5889",
           "Post studio thread report"
         ],
-        "note": "Starting J5889 verification of J5737 waiting condition; PR #1976 shows state=MERGED at 2026-12-14T04:40:30Z."
+        "note": "Verified PR #1976 MERGED at fb3d8f9b (2026-12-14T04:40:30Z, head 0a55c48c0d on origin/main), PR #1959 OPEN at exact 8485"
       },
       "taskKeys": [
         "HOS:011"
