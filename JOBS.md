@@ -115,7 +115,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5855 | mini | blocked | claudecode | – | assembly · HOS content-ops holding page: one Preview then Production deploy of 2b599b4e, HTTP-verified, with rollback (J5850) |  |
 | J5860 | mini | blocked | claudecode | – | studio · Field Order History channel audience read 2026-12-14 |  |
 | J5865 | mini | open | – | – | review · Verify condition for J5730 |  |
-| J5866 | mini | open | – | – | review · Verify condition for J5801 |  |
+| J5866 | mini | claimed | claudecode | 2026-12-14T10:01Z | review · Verify condition for J5801 |  |
 
 Recently finished:
 
