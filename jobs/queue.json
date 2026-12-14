@@ -1,5 +1,5 @@
 {
-  "next_id": 5922,
+  "next_id": 5923,
   "jobs": [
     {
       "id": "J0001",
@@ -346604,6 +346604,11 @@
           "at": "2026-12-07T18:17Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-14T19:00:00Z"
+        },
+        {
+          "at": "2026-12-14T19:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J5922"
         }
       ],
       "remaining_action": "Wait for J4101 FOH Shorts resumption (or Chief cancellation of passed 7 Dec anniversary brief), WW2:017 6/6 clearance/redating (next re-score Mon 14 Dec), and completed J3559 narration; then cut 35-45 s salvage Short 017-S1 from 017 narration + verified archive, update SHORTS_PLAN/status.json, and stage for Ben watch",
@@ -346612,10 +346617,11 @@
       "hold": {
         "type": "input",
         "condition": "Not lifted (J5111 recheck 7 Dec 18:17Z): (1) ww2 studio/RULES.md Rule 1 keeps new Field Order History Shorts paused until the 004/005/015 channel verdict (J4101, rescoped by J4693/ww2 PR #305 and hold moved by J4700 so 015 replaces held 006; still blocked to 2026-12-10T18:00:00Z; 015 FY9D-R2ORPo aired Sat 5 Dec 17:00Z, J5098 saw 60 impr/4 views, strict 5-6 Dec PT 48h read J4893 blocked to 2026-12-08T06:55:00Z, followed by J4894). Both pilot 7d Short reads also showed 0/10 attributed long views (002-S1 ZCnSldSJzME J4105/J4740 closed failed; 001-S1 NoQQqrW2meM J3648/ww2 PR #351 merged b6febf7 recommends 0 new Shorts/film, non-producer Chief ruling pending in J5049). (2) Prerequisite narration J3559 (--after J3559) stays blocked to 2026-12-14T18:00:00Z (J5103 recheck 7 Dec 18:12Z); 017 status.json vo=todo and studio-live/ww2/02_Video-Projects/017_* has only 03_Picture (no 02_Voiceover). (3) Parent film WW2:017 stays held at 3/6 fail with air=null after Monday re-score (OWB commit 272c9db6a1, 7 Dec 14:41Z; scorecard.py confirms 3/6 fail: pearl harbor 1,248,578/mo, comp 60 > 50, busy 4.9/d, US 13%/PK 12%/VN 10%; 0 open ww2 PRs for 017). (4) J3729 brief dates are now passed/stale (Mon 7 Dec 12:30 London anniversary passed, Sat 5 Dec watch passed, Tue 8 Dec long link invalid). Next check 2026-12-14T19:00:00Z (after both J4101 10 Dec verdict and J3559 Mon 14 Dec 18:00Z re-score check).",
-        "check_at": "2026-12-14T19:00:00Z",
+        "check_at": "2026-12-14T20:00:21+00:00",
         "last_recheck": "J5111",
         "checked_at": "2026-12-07T18:17:19+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J5922"
       }
     },
     {
@@ -549636,6 +549642,37 @@
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Prepare v04 clean geometry guides and prompts for the 3 remaining surgery stills (P4:08a, P4:09a, P5:15a; P5:07b accepted)"
+    },
+    {
+      "id": "J5922",
+      "title": "Verify condition for J3729",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3729: Not lifted (J5111 recheck 7 Dec 18:17Z): (1) ww2 studio/RULES.md Rule 1 keeps new Field Order History Shorts paused until the 004/005/015 channel verdict (J4101, rescoped by J4693/ww2 PR #305 and hold moved by J4700 so 015 replaces held 006; still blocked to 2026-12-10T18:00:00Z; 015 FY9D-R2ORPo aired Sat 5 Dec 17:00Z, J5098 saw 60 impr/4 views, strict 5-6 Dec PT 48h read J4893 blocked to 2026-12-08T06:55:00Z, followed by J4894). Both pilot 7d Short reads also showed 0/10 attributed long views (002-S1 ZCnSldSJzME J4105/J4740 closed failed; 001-S1 NoQQqrW2meM J3648/ww2 PR #351 merged b6febf7 recommends 0 new Shorts/film, non-producer Chief ruling pending in J5049). (2) Prerequisite narration J3559 (--after J3559) stays blocked to 2026-12-14T18:00:00Z (J5103 recheck 7 Dec 18:12Z); 017 status.json vo=todo and studio-live/ww2/02_Video-Projects/017_* has only 03_Picture (no 02_Voiceover). (3) Parent film WW2:017 stays held at 3/6 fail with air=null after Monday re-score (OWB commit 272c9db6a1, 7 Dec 14:41Z; scorecard.py confirms 3/6 fail: pearl harbor 1,248,578/mo, comp 60 > 50, busy 4.9/d, US 13%/PK 12%/VN 10%; 0 open ww2 PRs for 017). (4) J3729 brief dates are now passed/stale (Mon 7 Dec 12:30 London anniversary passed, Sat 5 Dec watch passed, Tue 8 Dec long link invalid). Next check 2026-12-14T19:00:00Z (after both J4101 10 Dec verdict and J3559 Mon 14 Dec 18:00Z re-score check).. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3729 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-14T19:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T19:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for J4101 FOH Shorts resumption (or Chief cancellation of passed 7 Dec anniversary brief), WW2:017 6/6 clearance/redating (next re-score Mon 14 Dec), and com",
+      "kind": "review",
+      "recheck_of": "J3729",
+      "due": "2026-12-14T20:00:21+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
