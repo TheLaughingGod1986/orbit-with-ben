@@ -1,0 +1,40 @@
+{
+  "model": "gpt-6.3-astra",
+  "base_commit": "36970327",
+  "reference_implementation_commit": "980440c6",
+  "reference_merge_commit": "b2446fec2a1267cff14414eb0a075b81ca05871f",
+  "reference_pr": 1051,
+  "result": {
+    "exit": 0,
+    "seconds": 311.5
+  },
+  "tracked_diff_numstat": "1\t1\t00_Brand/Channel-Setup/tools/check_all.sh\n50\t4\t00_Brand/Channel-Setup/tools/vo_check.py\n34\t16\t02_Video-Projects/011_Surgery-Before-Anaesthesia/02_Voiceover/J5677/meas.py\n45\t27\t02_Video-Projects/011_Surgery-Before-Anaesthesia/02_Voiceover/J5702/measure_local.py\n",
+  "untracked_line_counts": {
+    "00_Brand/Channel-Setup/tools/test_vo_endpoint.py": 170,
+    "00_Brand/Channel-Setup/tools/vo_endpoint.py": 146
+  },
+  "total_added_lines": 446,
+  "total_deleted_lines": 48,
+  "reference_diff": {
+    "added": 1261,
+    "deleted": 8,
+    "files": 5
+  },
+  "reference_endpoint_tests": 15,
+  "candidate_endpoint_tests": 7,
+  "candidate_all_vo_tests": 18,
+  "usage": {
+    "input_tokens": 1495140,
+    "cached_input_tokens": 1441920,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 11646,
+    "reasoning_output_tokens": 787
+  },
+  "candidate_summary": "Implemented all three fixes in the throwaway worktree.\n\n- Endpoint sampling now includes every 10 ms frame.\n- Native MP3 and stereo WAV measurements are independent.\n- The raw-end gate checks frame completeness, final-word integrity and high-level chops. J2286\u2019s assembly micro-fade remains unchanged.\n\n**18 local tests passed**, including all five original anaesthesia chapters using J5705 census measurements and recorded word timings. Synthetic audio tests verified decoding and truncation detection.\n\nThe \u221225 dBFS blocking threshold uses stereo-equivalent levels, with separate native mono review warnings. Original audio was not re-auditioned.\n\nNo commits, pushes, PRs, posts, spend or production-record changes.",
+  "limitations": [
+    "Single different implementation; self-authored tests differ from reference tests, so counts are not equivalent coverage.",
+    "Reference elapsed time and historical token usage unavailable.",
+    "No claim of audio audition in code benchmark; measurements only.",
+    "Original brief permits a review warning above -25 dB; candidate additionally blocks stereo-scale levels above -25 dB. Do not adopt this gate without its own review."
+  ]
+}

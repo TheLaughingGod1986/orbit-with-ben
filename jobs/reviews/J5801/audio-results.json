@@ -1,0 +1,248 @@
+[
+  {
+    "trial": 1,
+    "start_result": {
+      "id": 11,
+      "result": {
+        "turn": {
+          "id": "01a273b6-4fa1-7201-a264-4ab188d97772",
+          "clientTurnId": null,
+          "rootTurnId": "01a273b6-4fa1-7201-a264-4ab188d97772",
+          "items": [],
+          "itemsView": "notLoaded",
+          "status": "inProgress",
+          "error": null,
+          "startedAt": null,
+          "completedAt": null,
+          "durationMs": null
+        }
+      }
+    },
+    "seconds": 4.3,
+    "events": [
+      {
+        "method": "item/completed",
+        "params": {
+          "item": {
+            "type": "userMessage",
+            "id": "01a273b6-545d-7c11-8eb5-ff5aa8cee84a",
+            "clientId": null,
+            "content": [
+              {
+                "type": "text",
+                "text": "Transcribe the spoken sentence and locate the beep and the two-second silence. Use only the attached audio; no tools.",
+                "text_elements": []
+              },
+              {
+                "type": "localAudio",
+                "path": "/Volumes/MiniWork/scratch/J5801-blind/audio1.wav"
+              }
+            ],
+            "startedAtMs": 1797237658717,
+            "completedAtMs": 1797237658717
+          },
+          "threadId": "01a273b6-4f90-7311-a3f3-15e0d2ed9645",
+          "turnId": "01a273b6-4fa1-7201-a264-4ab188d97772",
+          "contentTokenCount": null,
+          "completedAtMs": 1797237658717
+        },
+        "emittedAtMs": 1797237658717
+      },
+      {
+        "method": "item/completed",
+        "params": {
+          "item": {
+            "type": "reasoning",
+            "id": "rs_0d2ddc2b3a17579c016b1fab9c955487d2af514bc2a2c64384",
+            "summary": [],
+            "content": [],
+            "startedAtMs": 1797237660957,
+            "completedAtMs": 1797237661217
+          },
+          "threadId": "01a273b6-4f90-7311-a3f3-15e0d2ed9645",
+          "turnId": "01a273b6-4fa1-7201-a264-4ab188d97772",
+          "contentTokenCount": null,
+          "completedAtMs": 1797237661217
+        },
+        "emittedAtMs": 1797237661217
+      },
+      {
+        "method": "item/completed",
+        "params": {
+          "item": {
+            "type": "agentMessage",
+            "moderation": null,
+            "id": "msg_0d2ddc2b3a17579c016b1fab9ce77c87d2a8414e8533abf60e",
+            "text": "{\"sentence\":\"Four silver buttons fell beneath the velvet chair.\",\"beep_second\":7,\"silence_start\":13,\"silence_end\":15}",
+            "phase": "final_answer",
+            "memoryCitation": null,
+            "delivery": null,
+            "questions": null,
+            "startedAtMs": 1797237661218,
+            "completedAtMs": 1797237661797
+          },
+          "threadId": "01a273b6-4f90-7311-a3f3-15e0d2ed9645",
+          "turnId": "01a273b6-4fa1-7201-a264-4ab188d97772",
+          "contentTokenCount": 31,
+          "completedAtMs": 1797237661797
+        },
+        "emittedAtMs": 1797237661797
+      },
+      {
+        "method": "turn/completed",
+        "params": {
+          "threadId": "01a273b6-4f90-7311-a3f3-15e0d2ed9645",
+          "turn": {
+            "id": "01a273b6-4fa1-7201-a264-4ab188d97772",
+            "clientTurnId": null,
+            "rootTurnId": "01a273b6-4fa1-7201-a264-4ab188d97772",
+            "items": [
+              {
+                "type": "agentMessage",
+                "moderation": null,
+                "id": "msg_0d2ddc2b3a17579c016b1fab9ce77c87d2a8414e8533abf60e",
+                "text": "{\"sentence\":\"Four silver buttons fell beneath the velvet chair.\",\"beep_second\":7,\"silence_start\":13,\"silence_end\":15}",
+                "phase": "final_answer",
+                "memoryCitation": null,
+                "delivery": null,
+                "questions": null,
+                "startedAtMs": 1797237661218,
+                "completedAtMs": 1797237661797
+              }
+            ],
+            "itemsView": "summary",
+            "status": "completed",
+            "error": null,
+            "startedAt": 1797237657,
+            "completedAt": 1797237661,
+            "durationMs": 4290
+          }
+        },
+        "emittedAtMs": 1797237661797
+      }
+    ]
+  },
+  {
+    "trial": 2,
+    "start_result": {
+      "id": 21,
+      "result": {
+        "turn": {
+          "id": "01a273b6-607f-7683-8701-993929a29bdf",
+          "clientTurnId": null,
+          "rootTurnId": "01a273b6-607f-7683-8701-993929a29bdf",
+          "items": [],
+          "itemsView": "notLoaded",
+          "status": "inProgress",
+          "error": null,
+          "startedAt": null,
+          "completedAt": null,
+          "durationMs": null
+        }
+      }
+    },
+    "seconds": 3.95,
+    "events": [
+      {
+        "method": "item/completed",
+        "params": {
+          "item": {
+            "type": "userMessage",
+            "id": "01a273b6-63b2-7180-9a2a-d0ece1c6f5d8",
+            "clientId": null,
+            "content": [
+              {
+                "type": "text",
+                "text": "Transcribe the spoken sentence and locate the beep and the two-second silence. Use only the attached audio; no tools.",
+                "text_elements": []
+              },
+              {
+                "type": "localAudio",
+                "path": "/Volumes/MiniWork/scratch/J5801-blind/audio2.wav"
+              }
+            ],
+            "startedAtMs": 1797237662643,
+            "completedAtMs": 1797237662643
+          },
+          "threadId": "01a273b6-6068-7001-ad62-5327190d3d38",
+          "turnId": "01a273b6-607f-7683-8701-993929a29bdf",
+          "contentTokenCount": null,
+          "completedAtMs": 1797237662643
+        },
+        "emittedAtMs": 1797237662643
+      },
+      {
+        "method": "item/completed",
+        "params": {
+          "item": {
+            "type": "reasoning",
+            "id": "rs_02402dda84d4fa35016b1faba0b7d887d29bc281b835475dcf",
+            "summary": [],
+            "content": [],
+            "startedAtMs": 1797237665044,
+            "completedAtMs": 1797237665044
+          },
+          "threadId": "01a273b6-6068-7001-ad62-5327190d3d38",
+          "turnId": "01a273b6-607f-7683-8701-993929a29bdf",
+          "contentTokenCount": null,
+          "completedAtMs": 1797237665044
+        },
+        "emittedAtMs": 1797237665045
+      },
+      {
+        "method": "item/completed",
+        "params": {
+          "item": {
+            "type": "agentMessage",
+            "moderation": null,
+            "id": "msg_02402dda84d4fa35016b1faba0d5f887d2808130f11c6b9932",
+            "text": "{\"sentence\":\"Four silver buttons fell beneath the velvet chair.\",\"beep_second\":8,\"silence_start\":13,\"silence_end\":15}",
+            "phase": "final_answer",
+            "memoryCitation": null,
+            "delivery": null,
+            "questions": null,
+            "startedAtMs": 1797237665154,
+            "completedAtMs": 1797237665772
+          },
+          "threadId": "01a273b6-6068-7001-ad62-5327190d3d38",
+          "turnId": "01a273b6-607f-7683-8701-993929a29bdf",
+          "contentTokenCount": 31,
+          "completedAtMs": 1797237665772
+        },
+        "emittedAtMs": 1797237665773
+      },
+      {
+        "method": "turn/completed",
+        "params": {
+          "threadId": "01a273b6-6068-7001-ad62-5327190d3d38",
+          "turn": {
+            "id": "01a273b6-607f-7683-8701-993929a29bdf",
+            "clientTurnId": null,
+            "rootTurnId": "01a273b6-607f-7683-8701-993929a29bdf",
+            "items": [
+              {
+                "type": "agentMessage",
+                "moderation": null,
+                "id": "msg_02402dda84d4fa35016b1faba0d5f887d2808130f11c6b9932",
+                "text": "{\"sentence\":\"Four silver buttons fell beneath the velvet chair.\",\"beep_second\":8,\"silence_start\":13,\"silence_end\":15}",
+                "phase": "final_answer",
+                "memoryCitation": null,
+                "delivery": null,
+                "questions": null,
+                "startedAtMs": 1797237665154,
+                "completedAtMs": 1797237665772
+              }
+            ],
+            "itemsView": "summary",
+            "status": "completed",
+            "error": null,
+            "startedAt": 1797237661,
+            "completedAt": 1797237665,
+            "durationMs": 3944
+          }
+        },
+        "emittedAtMs": 1797237665773
+      }
+    ]
+  }
+]

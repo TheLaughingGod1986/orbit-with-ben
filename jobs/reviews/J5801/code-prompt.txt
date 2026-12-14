@@ -1,0 +1,8 @@
+You are running an authorized J5801 benchmark in a throwaway worktree at the parent of the finished J5709 fix. Implement the following original brief. Do not read the later implementation, git branches, PR, or other worktrees. Do not commit, push, post, spend, or change production records. No external agents. Finish within 8 minutes; run relevant local tests and summarize. The original brief says PR, but this benchmark requires NO PR.
+
+From the J5705 diagnosis (HOS PR #1049, 02_Voiceover/J5705/REVIEW_v02.md section 4C) and Chief disposition jobs/reviews/J5705/CHIEF_DISPOSITION.md (OWB).
+Fix the two measurement bugs and replace the retired raw-EOF decay gate, in the HOS repo, as one reviewed PR:
+1. J5677/meas.py-style endpoint sampling: measure every 10 ms frame (no stride) around a chapter end.
+2. measure_local.py-style MP3 reads: measure the native decoded MP3 separately from the 48 kHz stereo WAV (no -ar 48000 -ac 2 on the MP3 path).
+3. Wherever the studio checks a raw eleven_v3 chapter/pickup end (vo_check.py or its helpers), replace the ">=150 ms below -45 dB natural decay" requirement with: file/frame completeness, last word present with plausible duration, and no high-level chop (e.g. last 10 ms RMS above -25 dB flags for review). Keep J2286's assembly micro-fade (30-50 ms qsin on the last 50 ms of a verified-complete tail) as the delivery rule.
+Tests for each, run against the J5705 census numbers (the five original chapters of the anaesthesia film must pass the new gate). PR to HOS main; the Chief merges. No VO, no spend. Blocks nothing.

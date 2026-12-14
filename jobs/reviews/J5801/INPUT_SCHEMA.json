@@ -1,0 +1,21 @@
+{
+  "cli_version": "0.177.4",
+  "source": "codex app-server generate-json-schema --experimental",
+  "UserInput_types": [
+    "text",
+    "image",
+    "localImage",
+    "audio",
+    "localAudio",
+    "skill",
+    "mention"
+  ],
+  "audio_transport": {
+    "method": "turn/start",
+    "input": {
+      "type": "localAudio",
+      "path": "<absolute WAV path>"
+    }
+  },
+  "video_transport": "No video/localVideo UserInput variant; no video flag in codex exec --help. Video fixtures not submitted; no moving-video claim."
+}

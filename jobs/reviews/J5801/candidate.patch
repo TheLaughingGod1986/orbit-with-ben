@@ -1,0 +1,285 @@
+diff --git a/00_Brand/Channel-Setup/tools/check_all.sh b/00_Brand/Channel-Setup/tools/check_all.sh
+index 56b9756f..5567e748 100755
+--- a/00_Brand/Channel-Setup/tools/check_all.sh
++++ b/00_Brand/Channel-Setup/tools/check_all.sh
+@@ -31,7 +31,7 @@ run "no media" test -z "$media"
+ 
+ run "status board in sync" python3 00_Brand/Channel-Setup/tools/status_board.py --check
+ run "ElevenLabs guard tests" python3 04_Audio/tools/test_el_guard.py
+-run "vo_check word tests" python3 00_Brand/Channel-Setup/tools/test_vo_check.py
++run "vo_check word and endpoint tests" python3 -m unittest discover -s 00_Brand/Channel-Setup/tools -p "test_vo*.py"
+ run "atempo check tests" python3 00_Brand/Channel-Setup/tools/test_atempo_check.py
+ run "voice speed (atempo <= 1.06)" python3 00_Brand/Channel-Setup/tools/atempo_check.py
+ 
+diff --git a/00_Brand/Channel-Setup/tools/vo_check.py b/00_Brand/Channel-Setup/tools/vo_check.py
+index d39de31e..1bf6fc8e 100644
+--- a/00_Brand/Channel-Setup/tools/vo_check.py
++++ b/00_Brand/Channel-Setup/tools/vo_check.py
+@@ -15,6 +15,13 @@ Usage
+ 
+ --part N checks only that part's lines (Part 01 = everything before "## PART 02").
+ Without --part the whole script is used (for the all-parts listen file).
++--raw-end checks standalone eleven_v3 pickups. Automatic for --part, chNN,
++partNN, pickup and _qa_ filenames and spoken .txt scripts. When both files
++exist, check the same-stem native MP3 and 48 kHz stereo WAV separately.
++The final word must match and last 60 ms to 2 s. Review tails above -25 dBFS
++(blocking on the stereo WAV scale).
++J2286 assembly only: 30–50 ms qsin within the last 50 ms of a verified-complete
++chapter WAV. Never conceal a clipped word.
+ 
+ Needs ffmpeg/ffprobe. The word check needs `pip install faster-whisper` (downloads the
+ small.en model once). It listens to the audio; the text that was *sent* to ElevenLabs (an
+@@ -32,8 +39,11 @@ import re
+ import subprocess
+ import sys
+ import unicodedata
++import wave
+ from pathlib import Path
+ 
++import vo_endpoint
++
+ MEAN_MIN, MEAN_MAX = -28.0, -19.0
+ PEAK_MAX = -1.0
+ SILENCE_DB, SILENCE_FAIL_S = -45, 1.5
+@@ -171,7 +181,7 @@ def transcribe(path: Path):
+     try:
+         model = WhisperModel("small.en", device="cpu", compute_type="int8")
+         segs, _ = model.transcribe(str(path), word_timestamps=True)
+-        return [(round(w.start, 2), w.word.strip()) for s in segs for w in s.words]
++        return [(round(w.start, 2), w.word.strip(), w.end) for s in segs for w in s.words]
+     except TypeError as exc:  # PyAV 19 on Python 3.14: open() got 'metadata_errors'
+         return f"transcription crashed ({exc})" 
+ 
+@@ -198,7 +208,7 @@ def contains_in_order(haystack: list[str], needle: list[str]) -> bool:
+ 
+ def first_time(words, phrase: str) -> float | None:
+     p = norm(phrase)[:3]
+-    seq = [(t, norm(w)) for t, w in words]
++    seq = [(t, norm(w)) for t, w, *_ in words]
+     flat = [(t, x) for t, ws in seq for x in ws]
+     for i in range(len(flat) - len(p) + 1):
+         if [flat[i + j][1] for j in range(len(p))] == p:
+@@ -206,15 +216,43 @@ def first_time(words, phrase: str) -> float | None:
+     return None
+ 
+ 
++def final_token(text: str) -> str:
++    # Preserve final numerals even though the full-script diff ignores them.
++    text = unicodedata.normalize("NFKD", text.replace("’", "'")).encode("ascii", "ignore").decode()
++    tokens = re.findall(r"[a-z0-9]+(?:'[a-z]+)?", text.lower())
++    if not tokens:
++        return ""
++    normalized = norm(tokens[-1])
++    return normalized[-1] if normalized else tokens[-1]
++
++
+ def main() -> int:
+     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+     ap.add_argument("audio", type=Path)
+     ap.add_argument("--script", type=Path, required=True)
+     ap.add_argument("--part", type=int, default=None)
++    ap.add_argument("--raw-end", action="store_true", help="check standalone eleven_v3 pickup")
+     ap.add_argument("--json", action="store_true")
+     ns = ap.parse_args()
+ 
+     res: dict = {"file": str(ns.audio), "part": ns.part, "fails": [], "warns": []}
++    raw = (ns.raw_end or ns.part is not None or ns.script.suffix.lower() == ".txt"
++           or re.search(r"(?:^|[_-])(?:ch|part)[0-9]+|pickup|_qa_", ns.audio.stem, re.I))
++    if raw:
++        try:
++            suffix = ns.audio.suffix.lower()
++            other = ns.audio.with_suffix(".wav" if suffix == ".mp3" else ".mp3")
++            if suffix in (".mp3", ".wav") and other.is_file():
++                pair = (ns.audio, other) if suffix == ".mp3" else (other, ns.audio)
++                endpoints = vo_endpoint.measure_pair(*pair)
++            else:
++                endpoints = {suffix.lstrip("."): vo_endpoint.measure(ns.audio)}
++            res["endpoints"] = endpoints
++        except (ValueError, EOFError, wave.Error, OSError, subprocess.CalledProcessError) as exc:
++            res["fails"].append(f"raw endpoint incomplete or unreadable: {exc}")
++            res["verdict"] = "FAIL"
++            print(json.dumps(res, indent=2) if ns.json else f"FAIL  {res['fails'][0]}")
++            return 1
+     dur = probe_duration(ns.audio)
+     mean, peak = loudness(ns.audio)
+     res.update(duration_s=round(dur, 2), duration=f"{int(dur // 60)}:{dur % 60:05.2f}", mean_db=mean, peak_db=peak)
+@@ -239,7 +277,15 @@ def main() -> int:
+         res["asr"] = None
+     else:
+         res["asr"] = ASR_MODEL
+-        heard = norm(" ".join(w for _, w in words))
++        if raw:
++            start, word, end = words[-1] if words else (0, "", 0)
++            expected = final_token(" ".join(lines))
++            for kind, metrics in endpoints.items():
++                result = vo_endpoint.check(metrics, expected, final_token(word), start, end)
++                metrics.update(result)
++                for key in ("fails", "warns"):
++                    res[key].extend(f"{kind}: {msg}" for msg in result[key])
++        heard = norm(" ".join(w for _, w, _ in words))
+         res["script_words"], res["heard_words"] = len(script_words), len(heard)
+         spoken = len(re.findall(r"[A-Za-z0-9']+", " ".join(lines)))
+         res["wpm"] = round(spoken / (dur / 60))
+@@ -259,7 +305,7 @@ def main() -> int:
+         # missing run of 4+ words, re-transcribe a 40 s window around it and look again.
+         kept = []
+         for d, (op, a1, a2, b1, b2) in zip(diffs, [o for o in difflib.SequenceMatcher(None, script_words, heard, autojunk=False).get_opcodes() if o[0] != "equal"]):
+-            if (a2 - a1) - (b2 - b1) >= 4:
++            if words and (a2 - a1) - (b2 - b1) >= 4:
+                 where = words[min(b1, len(words) - 1)][0]
+                 start = max(where - 10.0, 0.0)
+                 clip = recheck_window(ns.audio, start, 40.0)
+diff --git a/02_Video-Projects/011_Surgery-Before-Anaesthesia/02_Voiceover/J5677/meas.py b/02_Video-Projects/011_Surgery-Before-Anaesthesia/02_Voiceover/J5677/meas.py
+index a02cbd8b..951b7e85 100644
+--- a/02_Video-Projects/011_Surgery-Before-Anaesthesia/02_Voiceover/J5677/meas.py
++++ b/02_Video-Projects/011_Surgery-Before-Anaesthesia/02_Voiceover/J5677/meas.py
+@@ -1,37 +1,55 @@
+-import json,subprocess,numpy as np
+-D="/Users/benjaminoats/YouTube/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/02_Voiceover/J5676/"
++import json
++import math
++import struct
++import subprocess
++import sys
++from pathlib import Path
++
++HERE = Path(__file__).resolve().parent
++sys.path.insert(0, str(HERE.parents[3] / "00_Brand/Channel-Setup/tools"))
++from vo_endpoint import around_join
++
++D = HERE.parent / "J5676"
+ T="/Volumes/MiniWork/scratch/j5676-media/hos_011_opening_j5676_take01.wav"
+ C="/Volumes/MiniWork/scratch/j5676-media/hos_011_combined_j5676_candidate01.wav"
+-sc=[w for w in json.load(open(D+"stt_take01/stt_raw.json"))['words'] if w['type']=='word']
++sc=[w for w in json.loads((D/"stt_take01/stt_raw.json").read_text())['words'] if w['type']=='word']
+ lp=sorted(sc,key=lambda w:w['logprob'])[:6]; print("lowest scribe logprob:",[(w['text'],w['start'],w['logprob']) for w in lp])
+-wh=json.load(open("take_smallen.json"))['words']
+-def rms(src,sr=16000):
+-    x=np.frombuffer(subprocess.run(["ffmpeg","-v","error","-i",src,"-ac","1","-ar",str(sr),"-f","s16le","-"],capture_output=True).stdout,np.int16).astype(np.float32)/32768
+-    h=sr//100; n=len(x)//h; return 20*np.log10(np.sqrt((x[:n*h].reshape(n,h)**2).mean(1))+1e-9)
++wh=json.loads((HERE/"asr/take_smallen.json").read_text())['words']
++def rms(src, sr=16000):
++    pcm = subprocess.check_output(["ffmpeg", "-v", "error", "-i", src, "-ac", "1",
++                                   "-ar", str(sr), "-f", "s16le", "-"])
++    h = sr // 100
++    blocks = struct.iter_unpack(f"<{h}h", pcm[:len(pcm) // (2*h) * (2*h)])
++    return [20 * math.log10(math.sqrt(sum(x*x for x in block) / h) / 32768 + 1e-9)
++            for block in blocks]
++
++
+ r=rms(T)
+ def offset(t):  # first 10ms frame after t-0.15 where 150ms of < -45 dB begins
+     i=int((t-0.15)*100)
+-    while i<len(r)-15:
+-        if (r[i:i+15]< -45).all(): return i/100
++    while i<=len(r)-15:
++        if max(r[i:i+15]) < -45: return i/100
+         i+=1
+ for key in ['pain?','notice.','Speed.','possible.']:
+     s=[w for w in sc if w['text']==key][0]; ww=[w for w in wh if w['w']==key]
+     print(f"{key:10s} scribe_end {s['end']:6.2f} whisper_end {ww[0]['e'] if ww else None} rms_offset(<-45dB) {offset(s['end'])}")
+ # silences >0.7s in take
+-sil=r< -45; runs=[];st=None
++sil=[db < -45 for db in r]; runs=[];st=None
+ for i,v in enumerate(sil):
+     if v and st is None: st=i
+     if not v and st is not None:
+         if i-st>=70: runs.append((st/100,(i-st)/100))
+         st=None
+ print("take silences>=0.7s:",runs, "trailing", None if st is None else (st/100,(len(r)-st)/100))
+-print("take head: first frame >-45dB at", np.argmax(r>-45)/100)
+-rc=rms(C); i0=int(77.36*100)
+-print("combined around join (10ms dB):",[round(v,1) for v in rc[i0-80:i0+120:10]])
+-silc=rc[i0-200:i0+300]< -45
++print("take head: first frame >-45dB at", next((i/100 for i, db in enumerate(r) if db > -45), None))
++rc=rms(C); i0=round(77.36*100)
++for frame, db in enumerate(around_join(rc, i0), start=max(0, i0-80)):
++    print(f"combined {frame/100:.2f}s {db:.2f} dBFS")
+ # last voiced before join and first voiced after
+ lv=i0-1
+-while rc[lv]< -45: lv-=1
++while lv >= 0 and rc[lv]< -45: lv-=1
+ fv=i0
+-while rc[fv]< -45: fv+=1
++while fv < len(rc) and rc[fv]< -45: fv+=1
++if lv < 0 or fv >= len(rc):
++    raise ValueError("no speech on both sides of join")
+ print(f"last speech before join {lv/100:.2f}, first speech after {fv/100:.2f}, gap {(fv-lv)/100:.2f}s")
+diff --git a/02_Video-Projects/011_Surgery-Before-Anaesthesia/02_Voiceover/J5702/measure_local.py b/02_Video-Projects/011_Surgery-Before-Anaesthesia/02_Voiceover/J5702/measure_local.py
+index ef9bb347..fbf74907 100644
+--- a/02_Video-Projects/011_Surgery-Before-Anaesthesia/02_Voiceover/J5702/measure_local.py
++++ b/02_Video-Projects/011_Surgery-Before-Anaesthesia/02_Voiceover/J5702/measure_local.py
+@@ -1,28 +1,46 @@
+-import json,subprocess,wave,hashlib
++"""Recompute the local endpoint report on stdout. Leave historical evidence intact."""
++import json
++import math
++import struct
++import sys
++import wave
+ from pathlib import Path
+-import numpy as np
+-E=Path(__file__).resolve().parent
+-D=Path('/Volumes/MiniWork/scratch/j5702-media')
+-words=[w for w in json.loads((E/'stt_take02/stt_raw.json').read_text())['words'] if w['type']=='word']
+-def pcm(p):
+- return np.frombuffer(subprocess.check_output(['ffmpeg','-v','error','-i',str(p),'-ar','48000','-ac','2','-f','s16le','-']),np.int16).reshape(-1,2).astype(float)/32768
+-result={'evidence_type':'tools only; no listening or motion claim','milestones':{}}
+-for key,limit in [('pain?',8),('notice.',15),('Speed.',25),('possible.',45)]:
+- w=next(w for w in words if w['text']==key)
+- result['milestones'][key]={'word_end':w['end'],'limit':limit,'pass':w['end']<limit if key=='possible.' else w['end']<=limit}
+-result['final_word']=words[-1]
+-result['endpoints']={}
+-for suffix in ['mp3','wav']:
+- x=pcm(D/f'hos_011_opening_j5702_take02.{suffix}')
+- # 10ms RMS on each channel; require both channels below threshold
+- h=480; n=len(x)//h; rms=np.sqrt(np.mean(x[:n*h].reshape(n,h,2)**2,axis=1)); db=20*np.log10(np.maximum(rms,1e-12))
+- i=n
+- while i>0 and (db[i-1]<-45).all(): i-=1
+- trailing=(n-i)*.01
+- result['endpoints'][suffix]={'duration':len(x)/48000,'last_samples':x[-1].tolist(),'last_10ms_db':db[-1].tolist(),'natural_trailing_below_minus45_s':trailing,'decay_pass':trailing>=.15,'final_word_end_before_decay':(words[-1]['end']<=i*.01+.02) if trailing>=.15 else None}
+- if suffix=='wav':
+-  with wave.open('/Users/benjaminoats/_desk/media/HOS/011_Surgery-Before-Anaesthesia/02_Voiceover/hos_011_vo_v01.wav') as w:
+-   w.setpos(4166400); nxt=np.frombuffer(w.readframes(1),np.int16).astype(float)/32768
+-  jump=max(abs(nxt-x[-1])); result['splice_jump']={'max_amplitude':jump,'dbfs':float(20*np.log10(max(jump,1e-12))),'at_or_below_minus39db':bool(jump<=10**(-39/20))}
+-(E/'ENDPOINT_MILESTONES.json').write_text(json.dumps(result,indent=2)+'\n')
+-print(json.dumps(result,indent=2))
++
++HERE = Path(__file__).resolve().parent
++sys.path.insert(0, str(HERE.parents[3] / "00_Brand/Channel-Setup/tools"))
++from vo_check import final_token
++from vo_endpoint import check, measure_pair
++
++MEDIA = Path("/Volumes/MiniWork/scratch/j5702-media")
++SOURCE = Path.home() / "_desk/media/HOS/011_Surgery-Before-Anaesthesia/02_Voiceover/hos_011_vo_v01.wav"
++
++
++def report(media, source):
++    words = [w for w in json.loads((HERE / "stt_take02/stt_raw.json").read_text())["words"]
++             if w["type"] == "word"]
++    milestones = {}
++    for key, limit in [("pain?", 8), ("notice.", 15), ("Speed.", 25), ("possible.", 45)]:
++        end = next(w["end"] for w in words if w["text"] == key)
++        milestones[key] = {"word_end": end, "limit": limit,
++                           "pass": end < limit if key == "possible." else end <= limit}
++    word = words[-1]
++    expected = final_token((HERE.parents[1] / "01_Script/opening_v06_spoken.txt").read_text())
++    take = media / "hos_011_opening_j5702_take02"
++    endpoints = measure_pair(take.with_suffix(".mp3"), take.with_suffix(".wav"))
++    for m in endpoints.values():
++        m.update(check(m, expected, final_token(word["text"]), word["start"], word["end"]))
++    wav = endpoints["wav"]
++    with wave.open(str(source), "rb") as original:
++        original.setpos(4166400)
++        nxt = struct.unpack("<hh", original.readframes(1))
++    jump = max(abs(a / 32768 - b) for a, b in zip(nxt, wav["last_samples"]))
++    return dict(evidence_type="tools only; no listening or motion claim", milestones=milestones,
++                final_word=word, endpoints=endpoints, splice_jump=dict(
++                    max_amplitude=jump, dbfs=20 * math.log10(max(jump, 1e-12)),
++                    at_or_below_minus39db=jump <= 10**(-39/20)))
++
++
++if __name__ == "__main__":
++    result = report(MEDIA, SOURCE)
++    print(json.dumps(result, indent=2))
++    sys.exit(int(any(m["fails"] for m in result["endpoints"].values())))
