@@ -548776,20 +548776,32 @@
           "at": "2026-12-14T17:57Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T17:58Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Build briefs/driver, mint P3:07a and P3:08a v01 at 0 credits, verify on NAS, open draft HOS PR and park for independent Chief review",
+      "remaining_action": "Building the P3:07a/P3:08a briefs and patched driver",
       "for": "claudecode",
       "kind": "image",
       "plain": "Make two zero-credit start stills from accepted P3:06b v02: Explorer watching sleeping Abbott (P3:07a) and Warren operating on Abbott's left neck (P3:08a)",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-14T17:57Z",
+        "of": 4,
+        "at": "2026-12-14T17:58Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Briefs + driver config + AST check",
+          "Preupload refs + 2 zero-credit Creates",
+          "NAS copies + verify",
+          "Draft HOS PR + park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
