@@ -543746,24 +543746,27 @@
           "at": "2026-12-14T09:44Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T09:45Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "One vercel --prod deploy of 2b599b4e, HTTP checks on the production URL, instant rollback to dpl_67ao5AXa… on any failure",
+      "remaining_action": "Checking the approved holding-page deployment and rollback inputs",
       "due": "2026-12-14T18:00:00Z",
       "kind": "assembly",
       "plain": "Replaces the History of Science app's error page with a simple holding page, checked first on a test copy",
       "progress": {
-        "step": 1,
-        "of": 4,
-        "at": "2026-12-14T04:49Z",
-        "by": "claudecode",
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-14T09:45Z",
+        "by": "codex",
         "plan": [
-          "Prepare exact-commit deploy tree",
-          "Preview deploy + HTTP checks",
-          "Production deploy + HTTP checks (rollback if fail)",
-          "Receipt PR + report"
-        ],
-        "note": "Prepared: 07_Content-Ops at 319f9469 == 2b599b4e; DB-free build + holding-http-check holding 282 passed 0 failed, sentin"
+          "Verify approved deployment inputs",
+          "Deploy holding page once",
+          "Check production and record receipt"
+        ]
       },
       "taskKeys": [
         "HOS:000"
