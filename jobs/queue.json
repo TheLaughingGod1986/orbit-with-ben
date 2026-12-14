@@ -542732,10 +542732,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "macbook-2",
+      "since": "2026-12-14T02:17Z",
+      "eta": "2026-12-14T04:17Z",
       "created_by": "relay",
       "created_at": "2026-12-14T02:15Z",
       "result": "",
@@ -542744,13 +542744,26 @@
           "at": "2026-12-14T02:15Z",
           "by": "relay",
           "what": "added"
+        },
+        {
+          "at": "2026-12-14T02:17Z",
+          "by": "macbook-2",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Verify readiness: Four starts accepted; four need J5734 geometry guides and independent review (PR1956)",
       "kind": "review",
       "recheck_of": "J5718",
       "due": "2026-12-14T03:15:26+00:00",
-      "due_kind": "condition-verification"
+      "due_kind": "condition-verification",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-14T02:17Z",
+        "by": "macbook-2",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
