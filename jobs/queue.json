@@ -529162,9 +529162,14 @@
           "at": "2026-12-14T12:42Z",
           "by": "relay",
           "what": "condition verification queued: J5891"
+        },
+        {
+          "at": "2026-12-14T12:43Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-14T18:45:00Z"
         }
       ],
-      "remaining_action": "After J5668 acceptance: opening rows <=8 s, answer image by 5 s, music/end-screen shift, combined cue schedule, J5669 handoff",
+      "remaining_action": "Retime the anesthesia opening and downstream cues once J5668's corrected scene plates are independently accepted",
       "kind": "assembly",
       "plain": "Fit the corrected opening pictures and captions to the new voice",
       "for": "claudecode",
@@ -529187,12 +529192,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "NOT MET at 04:40Z 14 Dec (J5853, claudecode): J5668 still blocked (rechecked NOT MET 02:26Z via J5845, next check 08:30Z); HOS PR #1047 head 24237997 OPEN, 0 reviews; PR #1050 head 5cfd1f48 OPEN, 0 reviews (audio + downstream retime map; do not re-record); PR #1060 head e5afdfee OPEN, 0 reviews; J5748 next 10:00Z, J5737 next 10:15Z, J5744/J5734 blocked; J5752 and J5669 open. NAS 011 04_Generated-Clips newest is still J5743_squire_guide_v03 (13 Dec 08:40). No corrected cleared scene plates exist or are independently accepted. Reopen J5678 only after J5668 corrected cleared scene plates are independently accepted.",
-        "check_at": "2026-12-14T13:42:04+00:00",
-        "last_recheck": "J5853",
-        "checked_at": "2026-12-14T04:39:11+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5891"
+        "condition": "NOT MET at 12:50Z 14 Dec (J5891, claudecode): J5668 still blocked (last recheck J5845, no corrected window for all 38 rows); J5669 acceptance still open, last entry 12 Dec; J5752 four v03 stills made but parked for Chief review of HOS draft PR #1076; J5717/J5729/J5744/J5748 blocked; J5720 open; J5737 done (PR1976 geometry guides accepted), J5734 cancelled. HOS PR #1047 (24237997), #1050 (5cfd1f48, audio + downstream retime map; do not re-record), #1060 (e5afdfee) all OPEN, 0 reviews. No corrected cleared scene plates are independently accepted. Reopen J5678 only after J5668 corrected cleared scene plates are independently accepted.",
+        "check_at": "2026-12-14T18:45:00Z",
+        "last_recheck": "J5891",
+        "checked_at": "2026-12-14T12:43:43+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
