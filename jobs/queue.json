@@ -542468,19 +542468,32 @@
           "at": "2026-12-14T01:33Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T01:34Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "HOS 011: Fix or rule four J5662 plates that fail picture_qa/polish_gate (J5841 sweep)",
+      "remaining_action": "Inspecting J5841 QA reports, review frames, and J5662 build scripts",
       "kind": "chart",
       "plain": "Four HOS 011 graphic plates fail the picture gates: fix them or get a Chief ruling",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-14T01:33Z",
+        "of": 5,
+        "at": "2026-12-14T01:34Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect failing J5662 plates and gate rules",
+          "Inspect J5662 render scripts and sources",
+          "Rebuild failing plates as v05c/v10c",
+          "Run picture_qa and polish_gate on rebuilt plates",
+          "Commit manifests/code and report to desk"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5843",
