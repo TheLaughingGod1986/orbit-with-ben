@@ -545348,24 +545348,30 @@
           "at": "2026-12-14T10:04Z",
           "by": "codex",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-14T10:06Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: Exact 2b599b4e checkout and project Root Directory verified. CLI --dry reports 11,334 files / 423,895,357 bytes including prohibited media; no deployment attempted under brief step 2 stop rule."
         }
       ],
-      "remaining_action": "Verify the HOS project and safe upload contents",
+      "remaining_action": "Record the unsafe upload evidence and return for a revised deployment brief",
       "due": "2026-12-14T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixes the History of Science holding page using the correct upload folder and checks the live result",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-14T10:04Z",
+        "at": "2026-12-14T10:06Z",
         "by": "codex",
         "plan": [
           "Verify exact source and project",
           "Audit repository-root upload",
           "Deploy once and verify routes",
           "Record receipt and hand off"
-        ]
+        ],
+        "note": "Exact 2b599b4e checkout and project Root Directory verified. CLI --dry reports 11,334 files / 423,895,357 bytes includin"
       }
     },
     {
