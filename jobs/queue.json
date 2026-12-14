@@ -545026,18 +545026,27 @@
           "at": "2026-12-14T09:36Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T09:36Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Add a pinned-comment field to the 6-hour check, report a missing one as a fault, add tests, open a PR",
+      "remaining_action": "Reading launch_check.py record/judge/queue text",
       "kind": "assembly",
       "plain": "Makes the 6-hour check notice when a film goes live without its pinned question",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-14T09:36Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read launch_check",
+          "Add --pinned + FAULT",
+          "Job text + tests",
+          "PR + report"
+        ]
       }
     }
   ],
