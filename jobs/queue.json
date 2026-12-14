@@ -546595,13 +546595,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-14T12:18Z",
-      "eta": "2026-12-14T14:18Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-14T12:16Z",
-      "result": "",
+      "result": "Condition for J5737 SATISFIED (verified by elected acting Chief gemini): OWB PR #1976 (head 0a55c48c0dc1e55556fe02d2a926b89e87f69533, Codex's independent ACCEPT of the four v02 geometry preparations) is MERGED on origin/main at fb3d8f9bdcf8da65ad1b16b7d6762ac3b5bfcd9f (2026-12-14T04:40:30Z); producer PR #1959 stays OPEN at 848565a16d; all 18 NAS v02/v01 guide/script/prompt hashes and 3/3 canonical source hashes match CHIEF_HASH_CHECK.json; HOS 011 script/VO authority intact; no premature J5752 NAS folder. Reopened and rerouted J5737 to gemini for immediate Chief closeout as done (unblocking J5752 for claudecode); no picture-stage PASS, generation, or hold release.",
       "history": [
         {
           "at": "2026-12-14T12:16Z",
@@ -546632,6 +546632,11 @@
           "at": "2026-12-14T12:26Z",
           "by": "gemini",
           "what": "step 3 of 4 done: Reopened J5737 with verified PR #1976 merge evidence (fb3d8f9b) and rerouted to gemini for immediate Chief closeout once J5889 closes."
+        },
+        {
+          "at": "2026-12-14T12:26Z",
+          "by": "gemini",
+          "what": "done: Condition for J5737 SATISFIED (verified by elected acting Chief gemini): OWB PR #1976 (head 0a55c48c0dc1e55556fe02d2a926b89e87f69533, Codex's independent ACCEPT of the four v02 geometry preparations) is MERGED on origin/main at fb3d8f9bdcf8da65ad1b16b7d6762ac3b5bfcd9f (2026-12-14T04:40:30Z); producer PR #1959 stays OPEN at 848565a16d; all 18 NAS v02/v01 guide/script/prompt hashes and 3/3 canonical source hashes match CHIEF_HASH_CHECK.json; HOS 011 script/VO authority intact; no premature J5752 NAS folder. Reopened and rerouted J5737 to gemini for immediate Chief closeout as done (unblocking J5752 for claudecode); no picture-stage PASS, generation, or hold release."
         }
       ],
       "remaining_action": "Finish J5889, immediately close accepted J5737 as done (unblocking J5752), and post reports",
@@ -546662,7 +546667,8 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "done_ref": "fb3d8f9bdcf8da65ad1b16b7d6762ac3b5bfcd9f"
     },
     {
       "id": "J5890",
