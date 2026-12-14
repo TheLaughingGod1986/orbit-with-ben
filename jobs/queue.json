@@ -548904,9 +548904,14 @@
           "at": "2026-12-14T18:18Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T18:18Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Recheck floating dry docks search demand at the next weekly research before script lock or voice-over",
+      "remaining_action": "Check whether newer search-demand evidence lifts floating dry dock above 10000",
       "kind": "review",
       "recheck_of": "J3481",
       "due": "2026-12-14T18:00:00+00:00",
@@ -548922,11 +548927,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-14T18:10Z",
-        "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "at": "2026-12-14T18:18Z",
+        "by": "claudecode",
+        "plan": [
+          "Read hold + latest evidence",
+          "Check for newer search-demand data",
+          "Record wait or reopen"
+        ]
+      },
+      "taskKeys": [
+        "WW2:007"
+      ]
     },
     {
       "id": "J5914",
