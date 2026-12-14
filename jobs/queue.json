@@ -547594,13 +547594,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-14T14:50Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-14T14:21Z",
-      "result": "parked for Chief: independent non-producer review of HOS draft PR #1084 (jobs/reviews/J5897). P5_05a_start_v01.png sha256 9b6774c3b24446cce8828256b0c795e49c443ae27af97ae1666114d56badad6b on NAS 04_Generated-Clips/J5897_simpson_sibling_p5_05a_v01; 1 Create, 0 credits, balance 9930->9930; single new media id 5e5ac484, =s0 byte match, exact prompt 4517436e; accepted driver 9822355d config-only + anchor slot (AST guard functions identical). Producer flags: Simpson beard may reach front of chin; faint green tint in Duncan's tumbler. P5:05b NOT started.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-14T14:21Z",
@@ -547636,10 +547636,15 @@
           "at": "2026-12-14T16:04Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-14T16:16Z",
+          "by": "gemini",
+          "what": "rerouted to gemini: Delegated Chief review complete; closing J5897 after HOS PR #1086 merge"
         }
       ],
       "remaining_action": "Park for independent non-producer Chief review",
-      "for": "claudecode",
+      "for": "gemini",
       "kind": "image",
       "plain": "Make one chloroform dining-room sibling still for Simpson, Keith, and Duncan from the accepted Simpson start",
       "progress": {
@@ -547659,7 +547664,14 @@
       "taskKeys": [
         "HOS:011"
       ],
-      "escalated_at": "2026-12-14T16:04Z"
+      "escalated_at": "2026-12-14T16:04Z",
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "blocked",
+        "by": "claudecode"
+      }
     },
     {
       "id": "J5898",

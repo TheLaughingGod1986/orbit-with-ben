@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5869 | cloud | open | – | – | review · Weekly search research (History of Science): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J5870 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5895 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011: Four v04 guide-assisted replacement stills (v03 guides + guided prefix) | J5893 |
-| J5897 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 Simpson sibling start P5:05a (from accepted P5:04b v03) | J5744 |
+| J5897 | mini | open | – | – | 011 picture · for gemini · image · HOS 011 Simpson sibling start P5:05a (from accepted P5:04b v03) | J5744 |
 | J5898 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 Morton+globe descendant starts P3:06b and P4:05a (from accepted P3:06a v02) | J5747 |
 | J5901 | mini | blocked | gemini | – | review · Verify condition for J5867 |  |
 | J5903 | mini | open | – | – | 011 picture · for claudecode · image · HOS 011 Simpson sibling start P5:05b (from accepted P5:05a v01) | J5897 |
