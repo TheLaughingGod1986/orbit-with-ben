@@ -494051,6 +494051,11 @@
           "at": "2026-12-14T12:00Z",
           "by": "relay",
           "what": "condition verification queued: J5886"
+        },
+        {
+          "at": "2026-12-14T12:01Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-14T18:00:00Z"
         }
       ],
       "remaining_action": "Complete independent claims clearance (J5783) and picture-cue consolidation (J5784), then elected-Chief final script review",
@@ -494085,12 +494090,11 @@
       "for": "codex",
       "hold": {
         "type": "input",
-        "condition": "J5791 verified 13 Dec: condition NOT MET. J5781 publication MET (OWB PR #1971 merged as 119ff53d00534f0b0256cc7cbfb40be6261de2f8; J5785/PR #1973 merged as f95900854eea8ceefd5647b797d6bf59ffba60b3). WW2 PR #490/#491/#492 remain OPEN at unchanged heads (#492 0cf77404c8ef83fd7861919c3592f38836913035); J5775 and J5776 both received Chief FIX (J5776 held via J5786 to 14 Dec 12:00Z). J5783 independent changed-line clearance is open at step 0/5 (pinned to codex as Gemini operator after writer claudecode exclusion; no CLAIMS_CHECK_v04 PR). J5784 remains open after J5783 with no corrected candidate. Remain held for J5783, dependent J5784, then elected-Chief final script review; ready dependencies may run immediately. No lock, merge, VO, spend or stage PASS; retain 30 Dec voice restriction.",
-        "check_at": "2026-12-14T13:00:11+00:00",
-        "last_recheck": "J5791",
-        "checked_at": "2026-12-13T13:21:06+00:00",
-        "checked_by": "macbook-2",
-        "recheck_task": "J5886"
+        "condition": "J5886 verified 14 Dec 12:05Z: NOT MET. WW2 PR #490/#491/#492 are now MERGED (#492 head 0cf77404c8 merged 13 Dec 15:15Z). J5783 (independent v04 changed-line clearance for 023, for codex as Gemini operator, writer claudecode excluded) still open, unclaimed, at step 0/5. No 023 CLAIMS_CHECK_v04 on ww2 main and no PR for it. J5784 (consolidation) open, not started. Remain held for J5783, then J5784, then elected-Chief final script review. No lock, merge, VO, spend or stage PASS; retain 30 Dec voice restriction.",
+        "check_at": "2026-12-14T18:00:00Z",
+        "last_recheck": "J5886",
+        "checked_at": "2026-12-14T12:01:37+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
