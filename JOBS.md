@@ -112,7 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5801 | mini | blocked | codex | – | for codex · assembly · GPT 6.3 in Codex: read its exact id, smoke-test it, blind-test audio and video, compare on one code task, propose where it goes |  |
 | J5818 | mini | open | – | – | 020 thumbs · for codex · thumb · J5647: rebuild Jupiter and Andromeda challengers |  |
 | J5819 | mini | open (after J5818) | – | – | review · J5647: independent review of rebuilt Jupiter and Andromeda thumbnails |  |
-| J5850 | any | open (after J5848) | – | – | chief · HOS holding page: decide bounded hosted validation scope |  |
+| J5855 | mini | open | – | – | assembly · HOS content-ops holding page: one Preview then Production deploy of 2b599b4e, HTTP-verified, with rollback (J5850) |  |
 
 Recently finished:
 
@@ -120,9 +120,9 @@ Recently finished:
 - J5853 done: Verify condition for J5678 (NOT MET at 04:40Z: J5668 still blocked (next check 08:30Z); HOS PR #1047/#1050/#1060 OPEN, 0 reviews; NAS 011 04_Generated-Clips newest still J5743_squire_guide_v03. J5678 hold re-recorded (last_recheck J5853, aec147e602), next verification 2026-12-14T09:00Z.)
 - J5852 done: Verify condition for J5737 (done)
 - J5851 done: Verify condition for J5748 (done)
+- J5850 done: HOS holding page: decide bounded hosted validation scope (Chief (claude) 14 Dec 04:50Z: APPROVED one bounded run (J5855): Preview of 2b599b4e with HTTP checks, then Production only if it passes, instant rollback to dpl_67ao5AXa…; no env/DB/OAuth/domain change, £0. Decision: jobs/reviews/J5850/CHIEF_DECISION.md.)
 - J5849 done: Verify condition for J3739 (done)
 - J5848 done: Chief review of corrected HOS holding guard PR1068 (Approved and merged HOS PR1068 exact corrected head 319f9469 to main at 2b599b4ee8b348e5f348d6663435a5b5fd22e4fd. Independent HTTP 282/0, sentinel 0, focused Vitest 111/111; full worker validation and CI verified. Desk ruling 7687058972. Separate hosted-validation decision J5850 queued; no deployment or spend.)
 - J5847 done: Verify condition for J5825 (done)
 - J5846 done: Verify condition for J5718 (Verified 14 Dec 02:22Z: J5718 remains SUPERSEDED/UNMET (nothing changed since J5813). J5752 still open/unclaimed after blocked J5737 (next check 04:00Z); OWB PR #1976 (draft, 0a55c48c0d), PR #1959 (848565a16d), PR #1961 (ff3ed5da71), PR #1956 (649ea59014) and HOS PR #1055 (draft, 456f740f5c) all OPEN/unmerged with 0 reviews; no J5752 NAS folder; four accepted starts untouched. Kept J5718 blocked with updated wait hold (recheck J5846, check_at 2026-12-14T08:30:00Z). No repo edits, no PR, 0 spend.)
 - J5845 done: Verify condition for J5668 (done)
-- J5844 done: Verify condition for J5729 (done)

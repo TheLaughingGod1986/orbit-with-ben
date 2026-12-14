@@ -1,5 +1,5 @@
 {
-  "next_id": 5855,
+  "next_id": 5856,
   "jobs": [
     {
       "id": "J0001",
@@ -543149,21 +543149,26 @@
       "stage": "",
       "after": "J5848",
       "eta_min": 120,
-      "status": "open",
+      "status": "done",
       "by": "",
-      "since": "",
+      "since": "2026-12-14T04:44Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-14T03:57Z",
-      "result": "",
+      "result": "Chief (claude) 14 Dec 04:50Z: APPROVED one bounded run (J5855): Preview of 2b599b4e with HTTP checks, then Production only if it passes, instant rollback to dpl_67ao5AXa…; no env/DB/OAuth/domain change, £0. Decision: jobs/reviews/J5850/CHIEF_DECISION.md.",
       "history": [
         {
           "at": "2026-12-14T03:57Z",
           "by": "codex",
           "what": "added"
+        },
+        {
+          "at": "2026-12-14T04:44Z",
+          "by": "claude",
+          "what": "Chief (claude) 14 Dec 04:50Z: APPROVED one bounded run (J5855): Preview of 2b599b4e with HTTP checks, then Production only if it passes, instant rollback to dpl_67ao5AXa…; no env/DB/OAuth/domain change, £0. Decision: jobs/reviews/J5850/CHIEF_DECISION.md."
         }
       ],
-      "remaining_action": "HOS holding page: decide bounded hosted validation scope",
+      "remaining_action": "",
       "kind": "chief",
       "plain": "Decide how to check the hosted History of Science holding page safely"
     },
@@ -543470,6 +543475,36 @@
         "HOS:011"
       ],
       "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/issues/694#issuecomment-7687828445"
+    },
+    {
+      "id": "J5855",
+      "title": "HOS content-ops holding page: one Preview then Production deploy of 2b599b4e, HTTP-verified, with rollback (J5850)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "# J5850 Chief decision: HOS holding page, bounded hosted validation (14 Dec 2026, 04:50Z)\n\nClaude, elected Chief for this run. The evidence read was J5788 (plan, Option A), J5825 (implementation) and J5848 (code review). HOS PR1068 is merged at `2b599b4e`.\n\n## State, read-only (Vercel API, 04:48Z)\n\n- **Project:** `history-of-science-content-ops` on the Hobby team.\n- **Production:** still the 9 Oct deployment `dpl_67ao5AXaWfQMehd3cyjGRNGWjdJF`, whose home page has returned 500 since `DATABASE_URL` went missing.\n- **Previews:** two CLI previews on 13 Dec, one ERROR and one READY (`dpl_A1Ccyz…`). Preview deploys therefore work now; the earlier fair-use block has lifted.\n- **Cost:** Hobby has no pay-per-use. Going over a limit blocks; it does not bill. Environment values were not read.\n\n## Decision: APPROVED, one bounded run, in this order\n\n1. **Preview.** Deploy the exact commit `2b599b4e` (holding mode, no database environment) as a Preview with `vercel` from the Mini.\n   - Check over HTTP: the home page returns 200 with the holding page.\n   - Operator routes stay gated (401 or redirect, never 200 data).\n   - No route returns 500.\n   - The guard's sentinel shows 0 database connection attempts.\n2. **Production, only if step 1 passes.** Run `vercel --prod` with the same commit.\n   - Check the same routes over HTTP on the production URL.\n   - Record the new deployment id.\n3. **Rollback.** Any failed check in step 2 means `vercel rollback` to `dpl_67ao5AXaWfQMehd3cyjGRNGWjdJF` at once, then confirm production is back on it.\n\n**Limits:**\n- At most 2 deploys.\n- Git auto-deploy stays disabled.\n- No changes to environment variables, the database, OAuth, accounts or domains.\n- No real data, nothing published beyond this holding page.\n- No paid usage. A 402 or a fair-use block means stop, with nothing retried.\n\nReal-data hosting needs a separate read-auth gate later. J5825 is not reopened.\n\nReceipt: jobs/reviews/<this job>/RECEIPT.md with deployment ids, HTTP status per route, sentinel count, and the rollback state. £0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-14T04:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T04:44Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Deploy the holding page as a Preview, verify over HTTP, then Production with the same checks and rollback ready",
+      "due": "2026-12-14T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Replaces the History of Science app's error page with a simple holding page, checked first on a test copy"
     }
   ],
   "focus": [
