@@ -361760,6 +361760,11 @@
           "at": "2026-12-14T16:04Z",
           "by": "relay",
           "what": "condition verification queued: J5902"
+        },
+        {
+          "at": "2026-12-14T16:07Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-15T12:00:00Z"
         }
       ],
       "remaining_action": "Chief score decision: give Battle of the Bulge a 6/6 name or re-score, or shelve it",
@@ -361770,12 +361775,11 @@
       "not_before": "2026-12-03T18:00Z",
       "hold": {
         "type": "input",
-        "condition": "FOH 6/6 rule (Ben, 2-3 Dec): 016 Battle of the Bulge needs 6/6 by a recorded Chief score decision (rename or re-score) before any narration spend. Checked 8 Dec 12:05Z: still unmet. The Monday re-score ran 7 Dec (272c9db6a1): vidIQ 'battle of the bulge' 229,158/mo, competition 54, busy 15.6/day + big channel, top markets VN 30%/US 13%/NG 7%; scripts/scorecard.py gives WW2:016 3/6 fail. No rename or Chief score decision in OWB or WW2 git or #99 since. Still to confirm at release: J3706 Pilot 2 7-day read + Rule-12 review, Rule 6 stranger read, NARRATION_v02 SHA 0f8afe81, live ElevenLabs balance for 18,492 chars plus retakes. Next: after the 14 Dec Monday re-score, or a Chief rename/re-score decision for 016.",
-        "check_at": "2026-12-14T17:04:33+00:00",
-        "last_recheck": "J5199",
-        "checked_at": "2026-12-08T12:02:04+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5902"
+        "condition": "FOH 6/6 rule (Ben, 2-3 Dec): 016 Battle of the Bulge needs 6/6 by a recorded Chief score decision (rename or re-score) before any narration spend. Checked 14 Dec 16:10Z: still unmet. scripts/scorecard.py still gives WW2:016 3/6 fail (7 Dec re-score: 229,158/mo, competition 54, busy 15.6/day + big channel); the 14 Dec Monday re-score has not run yet (no scores.json commit today; last 13 Dec lane checks did not touch 016); no rename or Chief score decision for 016 in OWB or WW2 git or thread #1775 since 8 Dec. Still to confirm at release: J3706 Pilot 2 7-day read + Rule-12 review, Rule 6 stranger read, NARRATION_v02 SHA 0f8afe81, live ElevenLabs balance for 18,492 chars plus retakes. Next: after the 14 Dec Monday re-score lands, or a Chief rename/re-score decision for 016.",
+        "check_at": "2026-12-15T12:00:00Z",
+        "last_recheck": "J5902",
+        "checked_at": "2026-12-14T16:07:14+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
