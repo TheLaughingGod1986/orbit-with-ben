@@ -528064,6 +528064,11 @@
           "at": "2026-12-14T02:15Z",
           "by": "relay",
           "what": "condition verification queued: J5845"
+        },
+        {
+          "at": "2026-12-14T02:26Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-14T08:30:00Z"
         }
       ],
       "remaining_action": "J5713: four starts accepted; await J5717/J5718/J5719 and independent J5720/J5721/J5722. All38 scene corrections still incomplete.",
@@ -528090,12 +528095,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "NOT MET at 18:12Z (J5809, claudecode): J5717 (7 anchors) still blocked, waiting on J5729 (blocked); J5718 still blocked, superseded by J5752 four replacement stills (open, unclaimed); J5720 anchor review open; J5678 opening retime blocked (next check 22:30Z); J5744/J5748 blocked, J5747 open; J5669 acceptance open. No corrected scene window exists for all 38 rows and none is independently accepted. Reopen J5668 only after all 38 row deliverables/proposals exist and are independently accepted.",
-        "check_at": "2026-12-14T03:15:26+00:00",
-        "last_recheck": "J5809",
-        "checked_at": "2026-12-13T18:10:00+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5845"
+        "condition": "NOT MET at 02:27Z 14 Dec (J5845, claudecode): no change since J5809. J5717 (7 anchors) blocked, waiting on J5729 (blocked); J5718 blocked, superseded by J5752 four replacement stills (open, unclaimed); J5720 anchor review open; J5678 opening retime blocked; J5744/J5748 blocked, J5747 open; J5669 acceptance open. No corrected scene window exists for all 38 rows and none is independently accepted. Reopen J5668 only after all 38 row deliverables/proposals exist and are independently accepted.",
+        "check_at": "2026-12-14T08:30:00Z",
+        "last_recheck": "J5845",
+        "checked_at": "2026-12-14T02:26:18+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-13T05:46Z"
     },
