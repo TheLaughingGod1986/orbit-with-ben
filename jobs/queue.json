@@ -544388,9 +544388,14 @@
           "at": "2026-12-14T08:06Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: J5748 still blocked; PR1060 OPEN e5afdfeeb136 0 reviews, no update since 13 Dec 09:17Z; PR1062 OPEN 0 reviews; J5747 open unclaimed, no Create"
+        },
+        {
+          "at": "2026-12-14T08:07Z",
+          "by": "claudecode",
+          "what": "step 3 of 3 done: wait J5730 --recheck J5865 committed (last_recheck J5865), next check 14:10Z"
         }
       ],
-      "remaining_action": "Record the unmet condition on J5730 and finish",
+      "remaining_action": "Done: J5730 recheck recorded",
       "kind": "review",
       "recheck_of": "J5730",
       "due": "2026-12-14T09:00:35+00:00",
@@ -544404,16 +544409,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-14T08:06Z",
+        "at": "2026-12-14T08:07Z",
         "by": "claudecode",
         "plan": [
           "Check J5748/PR1060 acceptance",
           "Check J5747 Morton v02 + still acceptance",
           "Record recheck and finish"
         ],
-        "note": "J5748 still blocked; PR1060 OPEN e5afdfeeb136 0 reviews, no update since 13 Dec 09:17Z; PR1062 OPEN 0 reviews; J5747 ope"
+        "note": "wait J5730 --recheck J5865 committed (last_recheck J5865), next check 14:10Z"
       },
       "taskKeys": [
         "HOS:011"
