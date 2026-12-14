@@ -542497,15 +542497,20 @@
           "at": "2026-12-14T01:37Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Diagnosed all 4 fails in polish_gate.py and J5662 scripts: luma_ok used OR instead of AND (p95=48-49 on dark walnut timelines), P1_07a sparse walnut box + sine grain triggered noise, P3_09a flat PAPER bg + bottom-left credit triggered split-panel gutter. All 4 can be cleanly rebuilt in house style to PASS both gates with 0 spend."
+        },
+        {
+          "at": "2026-12-14T01:41Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Prototypes for all 4 rebuilt plates passed picture_qa (rc=0), polish_gate (rc=0, 0 FAIL, 0 WARN), and multi-timestamp checks (20%/50%/80%, 0 FAIL); visually verified all 4 layout stills."
         }
       ],
-      "remaining_action": "Writing v05c/v10c render scripts and rebuilding the 4 failing plates",
+      "remaining_action": "Rendering final v05c/v10c plates to studio-live and running picture_qa + polish_gate on all 9 rows",
       "kind": "chart",
       "plain": "Four HOS 011 graphic plates fail the picture gates: fix them or get a Chief ruling",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-14T01:37Z",
+        "at": "2026-12-14T01:41Z",
         "by": "gemini",
         "plan": [
           "Inspect failing J5662 plates and gate rules",
@@ -542514,7 +542519,7 @@
           "Run picture_qa and polish_gate on rebuilt plates",
           "Commit manifests/code and report to desk"
         ],
-        "note": "Diagnosed all 4 fails in polish_gate.py and J5662 scripts: luma_ok used OR instead of AND (p95=48-49 on dark walnut time"
+        "note": "Prototypes for all 4 rebuilt plates passed picture_qa (rc=0), polish_gate (rc=0, 0 FAIL, 0 WARN), and multi-timestamp ch"
       },
       "taskKeys": [
         "HOS:011"
