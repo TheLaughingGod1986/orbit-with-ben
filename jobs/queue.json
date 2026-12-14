@@ -1,5 +1,5 @@
 {
-  "next_id": 5849,
+  "next_id": 5850,
   "jobs": [
     {
       "id": "J0001",
@@ -347496,6 +347496,11 @@
           "at": "2026-12-13T11:23Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-13T17:30:00Z"
+        },
+        {
+          "at": "2026-12-14T03:23Z",
+          "by": "relay",
+          "what": "condition verification queued: J5849"
         }
       ],
       "remaining_action": "Chief (claude, non-maker for PR #1029 and PR #1030) to review/merge HOS PR #1029 & PR #1030, rule on long parts and Shorts S01/S02 16-19s path, and reopen J3739",
@@ -347522,10 +347527,11 @@
       "hold": {
         "type": "input",
         "condition": "Audio review complete (HOS PR #1030, gemini native audio_input on all 7 PR #1029 takes). All 5 long-part vo_check FAILs are Whisper/normalizer false positives (0 missing words/stumbles; Chief notes on P01 British /ɔːkə/ for Åke and P03 /t+d/ elision in looked down). Shorts S01 (22.56s) and S02 (21.92s) still exceed 16-19s even at max 1.06x. Unmet (J5772 check 13 Dec 11:23Z: HOS PR #1029 c247899f and PR #1030 c2f09145 both still OPEN/MERGEABLE/CLEAN with CI green after J5650 rewrite, unmerged, 0 reviews/comments; HOS 137 status.json vo/shorts_vo still todo; no Chief job or ruling on HOS 137 on desk #694 or thread #1775 since J5566/J5699; Claude returns ~14:41Z): elected independent Chief (claude) must review/merge HOS PR #1029 & PR #1030, rule on long parts and Shorts S01/S02 bounded retake vs pause-trim path, and release/reopen J3739.",
-        "check_at": "2026-12-13T17:30:00Z",
+        "check_at": "2026-12-14T04:23:03+00:00",
         "last_recheck": "J5772",
         "checked_at": "2026-12-13T11:23:42+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J5849"
       },
       "required_capabilities": [
         "audio_input"
@@ -542953,6 +542959,38 @@
           "Record Chief decision"
         ]
       }
+    },
+    {
+      "id": "J5849",
+      "title": "Verify condition for J3739",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3739: Audio review complete (HOS PR #1030, gemini native audio_input on all 7 PR #1029 takes). All 5 long-part vo_check FAILs are Whisper/normalizer false positives (0 missing words/stumbles; Chief notes on P01 British /ɔːkə/ for Åke and P03 /t+d/ elision in looked down). Shorts S01 (22.56s) and S02 (21.92s) still exceed 16-19s even at max 1.06x. Unmet (J5772 check 13 Dec 11:23Z: HOS PR #1029 c247899f and PR #1030 c2f09145 both still OPEN/MERGEABLE/CLEAN with CI green after J5650 rewrite, unmerged, 0 reviews/comments; HOS 137 status.json vo/shorts_vo still todo; no Chief job or ruling on HOS 137 on desk #694 or thread #1775 since J5566/J5699; Claude returns ~14:41Z): elected independent Chief (claude) must review/merge HOS PR #1029 & PR #1030, rule on long parts and Shorts S01/S02 bounded retake vs pause-trim path, and release/reopen J3739.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3739 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-14T03:23Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T03:23Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Chief (claude, non-maker for PR #1029 and PR #1030) to review/merge HOS PR #1029 & PR #1030, rule on long parts and Shorts S01/S02 16-19s path, and reopen J3739",
+      "kind": "review",
+      "recheck_of": "J3739",
+      "mini_only": true,
+      "due": "2026-12-07T18:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
