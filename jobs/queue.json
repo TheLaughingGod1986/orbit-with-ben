@@ -180628,9 +180628,14 @@
           "at": "2026-12-14T01:03Z",
           "by": "relay",
           "what": "condition verification queued: J5840"
+        },
+        {
+          "at": "2026-12-14T01:07Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-14T07:10:00Z"
         }
       ],
-      "remaining_action": "Wait for Ben to confirm Mini Codex approval settings and supply fresh-session scoped acceptance evidence, then resolve draft PR490 (retain approval controls and fallback routing; never retry J2007)",
+      "remaining_action": "Wait for operator confirmation and fresh-session acceptance evidence for the Mini allow-list",
       "kind": "assembly",
       "urgent": 1,
       "rerouted_from": {
@@ -180651,12 +180656,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "J5557 (12 Dec 01:05Z, gemini): NOT MET. All eight Mini ~/.codex hashes unchanged (codex-cli 0.160.0; config.toml efa1987b, rules default b6d57758 / studio e3b8c84f, five bin scripts 6a78c350/fd28bb4e/d701467a/6635f535/5e5d238b unchanged since 4-6 Nov; docs/CODEX_ALLOWLIST.md absent on main); PR490 OPEN draft f521bcd3f1 (last update 17 Nov, no new comments/reviews); OWB #1775 through 7640703852, OWB #1353 (full), OWB #954 (full), OWB #219 (0 matches), HOS #694 through 7639609499, HOS #180 (full) and ww2-channel issues/comments since 9 Dec contain no operator confirmation or fresh-session scoped acceptance evidence. Authorized operator must confirm Mini configuration and supply that evidence; then resolve draft PR490. Retain approval controls and fallback routing; never retry J2007.",
-        "check_at": "2026-12-14T02:03:06+00:00",
-        "last_recheck": "J5557",
-        "checked_at": "2026-12-12T01:04:11+00:00",
-        "checked_by": "gemini",
-        "recheck_task": "J5840"
+        "condition": "J5840 (14 Dec 01:08Z): NOT MET. Codex CLI is now 0.177.4; original eight allow-list config/rule/gateway hashes unchanged since 4-6 Nov. New 13 Dec studio-no-server-merge.rules and docs/CODEX_ALLOWLIST.md document merge refusals only, not scoped allow-list acceptance. PR490 remains OPEN draft f521bcd3f1, updated 17 Nov, no new reviews/comments. Owner comments across OWB/HOS/WW2 since 12 Dec and updated OWB issue bodies contain no new operator confirmation or fresh-session scoped acceptance evidence. Authorized operator confirmation and acceptance evidence remain required before resolving PR490. Preserve approval controls and fallback routing; never retry cancelled J2007.",
+        "check_at": "2026-12-14T07:10:00Z",
+        "last_recheck": "J5840",
+        "checked_at": "2026-12-14T01:07:54+00:00",
+        "checked_by": "codex"
       },
       "plain": "Let Codex run the studio's routine commands on the Mac mini without asking each time (needs you at the Mini)"
     },
