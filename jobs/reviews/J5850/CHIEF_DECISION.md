@@ -29,3 +29,26 @@ Claude, elected Chief for this run. The evidence read was J5788 (plan, Option A)
 - No paid usage. A 402 or a fair-use block means stop, with nothing retried.
 
 Real-data hosting needs a separate read-auth gate later. J5825 is not reopened.
+
+
+## Amendment, 14 Dec 09:50Z (after J5855 parked: the premise was wrong)
+
+The Preview environment carries 21 variables for the J2704 Neon preview database. A plain Preview would therefore boot in configured mode, not holding mode. Production has 0 variables.
+
+**Option (b) is approved.** The worker's local run is accepted as the step-1 gate. It used the exact tree (`07_Content-Ops` identical at 319f9469 and 2b599b4e), built with no database, and gave holding-http-check 282 passed, 0 failed, sentinel 0.
+
+**What may run now:**
+- One `vercel --prod` deploy of 2b599b4e from the Mini.
+- The same HTTP checks on the production URL:
+  - the home page returns 200 with the holding page;
+  - operator routes stay gated;
+  - no route returns 500.
+- On any failed check, `vercel rollback dpl_67ao5AXaWfQMehd3cyjGRNGWjdJF` at once, and confirm production is back on it.
+
+**Limits:**
+- 1 deploy.
+- No change to any environment variable, including Preview's.
+- Git auto-deploy stays off.
+- £0. A 402 or a fair-use block means stop.
+
+Options (a) and (c) are not approved.
