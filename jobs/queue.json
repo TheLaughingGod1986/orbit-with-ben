@@ -549015,9 +549015,14 @@
           "at": "2026-12-14T18:08Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T18:08Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done: Claimed J5916; inspecting J5288, J5783, J5784, and ww2 main/PRs"
         }
       ],
-      "remaining_action": "Verify readiness: Complete independent claims clearance (J5783) and picture-cue consolidation (J5784), then elected-Chief final script review",
+      "remaining_action": "Verify J5783, J5784, and WW2 023 main/PR state for J5288",
       "kind": "review",
       "recheck_of": "J5288",
       "due": "2026-12-13T12:00:00+00:00",
@@ -549035,9 +549040,16 @@
         "of": 3,
         "at": "2026-12-14T18:08Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify J5288 prerequisites and WW2 023 state",
+          "Update J5288 typed wait with verified evidence",
+          "Close J5916 and post report"
+        ],
+        "note": "Claimed J5916; inspecting J5288, J5783, J5784, and ww2 main/PRs"
+      },
+      "taskKeys": [
+        "WW2:023"
+      ]
     },
     {
       "id": "J5917",
