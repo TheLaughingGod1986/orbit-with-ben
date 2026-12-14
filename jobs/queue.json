@@ -537068,6 +537068,11 @@
           "at": "2026-12-14T12:16Z",
           "by": "relay",
           "what": "condition verification queued: J5890"
+        },
+        {
+          "at": "2026-12-14T12:24Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-14T18:30:00Z"
         }
       ],
       "remaining_action": "Await J5771 test repair and archive safeguards, then independent review and merge",
@@ -537092,12 +537097,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Unmet at 06:15Z 14 Dec (J5858): HOS PR #1063 (head 81340121) and PR #1065 (head 8960d6d3) both OPEN, not merged, 0 reviews, no review decision. J5782 (J5771 corrections) awaits independent non-producer review PASS and elected-Chief merge of both. No cleanup or J5296/J4659 release.",
-        "check_at": "2026-12-14T13:16:32+00:00",
-        "last_recheck": "J5858",
-        "checked_at": "2026-12-14T06:14:22+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5890"
+        "condition": "Unmet at 12:25Z 14 Dec (J5890): HOS PR #1063 (head 81340121) and PR #1065 (head 8960d6d3) both still OPEN, not merged, 0 reviews, no review decision; heads unchanged since J5782 12:52Z 13 Dec. J5782 (J5771 corrections) still awaits independent non-producer review PASS and elected-Chief merge of both. No cleanup or J5296/J4659 release.",
+        "check_at": "2026-12-14T18:30:00Z",
+        "last_recheck": "J5890",
+        "checked_at": "2026-12-14T12:24:35+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-13T12:27Z"
     },
