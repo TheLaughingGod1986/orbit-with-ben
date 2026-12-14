@@ -115,10 +115,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5855 | mini | blocked | claudecode | – | assembly · HOS content-ops holding page: one Preview then Production deploy of 2b599b4e, HTTP-verified, with rollback (J5850) |  |
 | J5860 | mini | blocked | claudecode | – | studio · Field Order History channel audience read 2026-12-14 |  |
 | J5861 | mini | blocked | gemini | – | studio · Field Order History channel totals read 2026-12-14 |  |
-| J5863 | mini | claimed | claudecode | 2026-12-14T08:54Z | review · Verify condition for J5771 |  |
 
 Recently finished:
 
+- J5863 done: Verify condition for J5771 (done)
 - J5862 done: Verify condition for J5717 (done)
 - J5859 done: Verify condition for J5744 (Verified J5744 remains held for independent J5748 code acceptance. PR1061 publication met; PR1060 draft e5afdfeeb136 and PR1062 open 957fb597 have no acceptance. Exact driver 9822355d matches binding. Parent updated with recheck J5859, retry 14 Dec 10:00Z. HOS desk report 7690016763; no Create, spend or public changes.)
 - J5858 done: Verify condition for J5768 (done)
@@ -128,4 +128,3 @@ Recently finished:
 - J5853 done: Verify condition for J5678 (NOT MET at 04:40Z: J5668 still blocked (next check 08:30Z); HOS PR #1047/#1050/#1060 OPEN, 0 reviews; NAS 011 04_Generated-Clips newest still J5743_squire_guide_v03. J5678 hold re-recorded (last_recheck J5853, aec147e602), next verification 2026-12-14T09:00Z.)
 - J5852 done: Verify condition for J5737 (done)
 - J5851 done: Verify condition for J5748 (done)
-- J5850 done: HOS holding page: decide bounded hosted validation scope (Chief (claude) 14 Dec 04:50Z: APPROVED one bounded run (J5855): Preview of 2b599b4e with HTTP checks, then Production only if it passes, instant rollback to dpl_67ao5AXa…; no env/DB/OAuth/domain change, £0. Decision: jobs/reviews/J5850/CHIEF_DECISION.md.)
