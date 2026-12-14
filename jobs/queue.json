@@ -1,5 +1,5 @@
 {
-  "next_id": 5912,
+  "next_id": 5913,
   "jobs": [
     {
       "id": "J0001",
@@ -548747,6 +548747,36 @@
       "for": "codex",
       "kind": "review",
       "plain": "Checks new pictures for the anaesthesia film (the corrected P3:06b v02 start still)"
+    },
+    {
+      "id": "J5912",
+      "title": "HOS 011 Abbott descendant starts P3:07a and P3:08a (from accepted P3:06b v02)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "J5905 Chief acceptance ruling (HOS PR #1091, jobs/reviews/J5905/CHIEF_REVIEW.md & STILL_DECISION.json on HOS origin/main). HOS 011 producer claudecode; independent non-producer Chief review required.\n\nCommission ONLY the two immediate P3:06b descendants unlocked by accepted P3:06b v02 (8133e3fb):\n1. P3:07a (0.00-5.11 s, v02 source 444af052e90289f050d899b157779bd52a0332181bfb7a41f9fd0a90787e0400; explorer+abbott: front-row gallery rail of the Ether Dome, the Explorer leans on the rail watching adult Abbott's hand relax on the chair armrest below as he sleeps, lowering his open brass pocket watch with blank dial / no numerals).\n2. P3:08a (0.00-6.78 s, v02 source 91d9e0062436b151c5624b5bba79d8dc1af5e013a3dcc15cc23cf7baa3d40549; abbott+warren: elderly age-68 John Collins Warren leans over adult Abbott seated upright in the same red-upholstered chair, working at the LEFT side of Abbott's neck beneath the left jaw in complete silence while the Ether Dome gallery watches).\n\nSTRICT SCOPE: 2 Creates maximum (1 per row), 0 retries, exact ZERO credits / GBP 0, existing HOS Flow Nano Banana 2.1 route only. P3:08b remains STRICTLY NOT AUTHORISED until P3:08a (Warren + Abbott surgical anchor) is independently accepted.\n\nDriver & Code Gate: Use Chief-accepted still_driver.py (9822355d569126256d01c4eaeb92f7f2c22f6c893e18830322aa49e3d8cc44ad, J5748 / HOS PR #1078) + base _mint_flow_v01_pass1.py (aa1a51166be7b09e5a9a5034741a1e98438e755ba5375d28f1394fc07202d1ec), keeping all 13 persistence/fsync/recovery/Create-guard functions AST-identical (publish DRIVER_CONFIG_DIFF.patch + AST_CHECK.json with hash-pinned verbatim prompts + style-order assert + per-row exact_ref_count=True; permit Explorer text on P3:07a ONLY while preserving the no-Explorer assert on P3:08a; output filenames P3_07a_start_v01.png and P3_08a_start_v01.png; include J5744_simpson_cravat_v03, J5747_morton_entry_v02, J5897_simpson_sibling_p5_05a_v01, J5898_morton_globe_descendants_v01, J5903_simpson_sibling_p5_05b_v01, and J5905_p3_06b_v02 in prior duplicate-byte rejection).\n\nInputs (exact_ref_count=True per row; NEVER attach rejected P3:06b v01 ee1bcbd8, rejected P3:06a v01 cc2161ec, or archive pixels warren_1855.jpg / L0018234; no paint patch):\n- Common house style refs (look-only, Images 1-2):\n  - Image 1: 04_sunny_window_v01.jpg (cdb8b421fa121454bb62d9b6dfc1c782c7c95b1634d80c856bb95555cfdc4b45)\n  - Image 2: 10_mint_jar_v01.jpg (311fe7b886f391eaabe32aabc0be1b1989e483dd814237c7095e3a118d423720)\n- For P3:07a (4 chips):\n  - Image 3 (Explorer identity lock): repo 01_Character/05_Generation-References/hos-explorer-reference-v01.jpg (sha256 24659dc1d761e9371de9411ca8b56cd5ad3e2587674a8cbdf66a3b84e451476d, hash-verified before run; pre-upload with 0 Creates if not in Flow gallery).\n  - Image 4 (Abbott + red chair + Ether Dome continuity anchor): NAS 04_Generated-Clips/J5905_p3_06b_v02/P3_06b_start_v02.png (sha256 8133e3fb5440b6c8634a801ecca34603c1ea126f2940cf4ddb8edd8d2c71ed97, hash-verified before run; pre-upload with 0 Creates if not in Flow gallery).\n- For P3:08a (3 chips):\n  - Image 3 (Abbott + red chair + Ether Dome continuity anchor): NAS 04_Generated-Clips/J5905_p3_06b_v02/P3_06b_start_v02.png (sha256 8133e3fb5440b6c8634a801ecca34603c1ea126f2940cf4ddb8edd8d2c71ed97, hash-verified before run). Do NOT attach warren_1855.jpg archive pixels (draw age-68 John Collins Warren from the literal J5712 v03 textual spec).\n\nPrompt & Wrapper Locks:\n- Start from full literal J5712 v03 prompts (f6866ed4) for P3:07a and P3:08a without altering the historical/character specs.\n- Write explicit per-row wrapper line 1:\n  - P3:07a (FOUR ATTACHED IMAGES): Images 1-2 = look-only house style (do NOT copy plant jars/objects/layout); Image 3 = Explorer character reference locking the exact Explorer boy (messy wavy brown hair, round thin gold wire-rim glasses, teal-blue long overcoat with gold atom pin, tan waistcoat, white shirt, dark brown floppy bow tie, brown satchel with brass compass); Image 4 = accepted P3:06b v02 locking adult Abbott's face, messy brown hair, open off-white linen shirt exposing his LEFT neck, upright 1840s red-upholstered wooden operating chair, and warm wooden Ether Dome tiers (do NOT copy Morton, the ether inhaler globe, or the inhalation pose; Abbott is peacefully asleep upright with hand relaxing on the chair armrest below while the single Explorer leans on the front-row gallery rail lowering an open brass pocket watch with a completely blank unlettered dial and zero numerals).\n  - P3:08a (THREE ATTACHED IMAGES): Images 1-2 = look-only house style (do NOT copy plant jars/objects/layout); Image 3 = accepted P3:06b v02 locking adult Abbott's face, messy brown hair, open off-white linen shirt unbuttoned to expose the LEFT side of his neck beneath the left jaw, upright 1840s red-upholstered wooden operating chair (Abbott seated on the RIGHT half facing screen-left so his LEFT neck faces camera cleanly), and warm wooden Ether Dome amphitheatre (do NOT copy Morton or the ether inhaler globe; draw age-68 gaunt clean-shaven senior surgeon John Collins Warren new on the left leaning over Abbott, thin straight grey-white hair across a high forehead, high white collar, dark cravat, dark 1840s frock coat — NO white coat, NO modern surgical apron/gloves/masks/tubing — working calmly and tastefully at the LEFT side of Abbott's neck beneath the left jaw with no graphic gore).\n- Append clean-background guard on both rows: plain warm Ether Dome wooden amphitheatre benches and dark-coated onlookers only, NO glass plant/botanical jars and NO side tables with jars; zero readable text, letters, or numbers anywhere (blank watch dial on P3:07a); clear air everywhere (no smoke/steam/mist/vapour).\n- Remember detail-prompt slice in submit() matches each row's wrapper prefix ('FOUR ATTACHED IMAGES' for P3:07a; 'THREE ATTACHED IMAGES' for P3:08a).\n\nGuards & Evidence: Shared writer lock; fresh Ultra/account, exact zero price (\"Generating will use 0 credits\"), x1/16:9/High, live balance, pending/liability/active reservations persisted IMMUTABLY BEFORE EACH Create. Unknown/nonzero controls or write failure stop without Create. Pre-Create gallery snapshot, exact one new media ID per Create, =s0 re-encode byte match, duplicate-byte rejection across all prior 011 still batches (including J5903 and J5905), exact detail prompt match. Save verified NAS copies in a new versioned NAS folder (<job_id>_abbott_descendants_v01), preserve all originals untouched, publish exact prompts/settings/receipts/producer check in a draft HOS PR, and park for independent non-producer Chief review.\n\nNo self-acceptance, no P3:08b, no video, no narration/source-window/public changes. Preserve J5717/J5729/J5895/J5909/J5668/J5669/J5678/J4643/J4644 and Ben watch holds.\n",
+      "ref": "J5905",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-14T17:56Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T17:56Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Build briefs/driver, mint P3:07a and P3:08a v01 at 0 credits, verify on NAS, open draft HOS PR and park for independent Chief review",
+      "for": "claudecode",
+      "kind": "image",
+      "plain": "Make two zero-credit start stills from accepted P3:06b v02: Explorer watching sleeping Abbott (P3:07a) and Warren operating on Abbott's left neck (P3:08a)"
     }
   ],
   "focus": [
