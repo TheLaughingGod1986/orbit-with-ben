@@ -550158,13 +550158,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-14T19:58Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-14T19:53Z",
-      "result": "parked for Chief: review and merge of HOS PR #1101 (one REGISTRY row: f32fa48ca981ccb89892c23312f6976ddc6b0480c002902c5392d7d3c2b2b716, read_only_test, source test_j4682_flow_compatibility.py; verified sha256 at 6edcd17c; +5 lines only). Merge locally, no GitHub merge button/API.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-14T19:53Z",
@@ -550185,11 +550185,16 @@
           "at": "2026-12-14T19:59Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: review and merge of HOS PR #1101 (one REGISTRY row: f32fa48ca981ccb89892c23312f6976ddc6b0480c002902c5392d7d3c2b2b716, read_only_test, source test_j4682_flow_compatibility.py; verified sha256 at 6edcd17c; +5 lines only). Merge locally, no GitHub merge button/API."
+        },
+        {
+          "at": "2026-12-14T20:12Z",
+          "by": "gemini",
+          "what": "rerouted to gemini: Independent Chief review ACCEPT and local merge of HOS PR #1101 (d335e444); closing J5927"
         }
       ],
       "remaining_action": "Park HOS PR #1101 for Chief review and merge",
       "due": "2026-12-16T12:00:00Z",
-      "for": "claudecode",
+      "for": "gemini",
       "kind": "assembly",
       "plain": "Adds one line to the History of Science safety list so a repaired test is recognised",
       "progress": {
@@ -550203,6 +550208,13 @@
           "Park for Chief review"
         ],
         "note": "Hash f32fa48ca981ccb89892c23312f6976ddc6b0480c002902c5392d7d3c2b2b716 verified at 6edcd17c and origin/main; HOS PR #1101"
+      },
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "blocked",
+        "by": "claudecode"
       }
     },
     {

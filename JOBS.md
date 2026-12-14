@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5870 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5924 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 final Ether Dome descendant start P3:08b v01 (from accepted P3:06b v02 + P3:08a v02) | J5920 |
 | J5926 | mini | blocked | – | – | assembly · Archive the 17 stale History of Science reader copies to the NAS in the night window (Round-2 manifest) |  |
-| J5927 | mini | blocked | claudecode | – | for claudecode · assembly · History of Science: register the repaired flow-compatibility test's hash (one registry row) |  |
+| J5927 | mini | open | – | – | for gemini · assembly · History of Science: register the repaired flow-compatibility test's hash (one registry row) |  |
 | J5928 | mini | open | – | – | for codex · review · Pluto Short 5 repair: independent review of the v03 builder and its duration enrolment (OWB PR #1946) |  |
 | J5930 | mini | open | – | – | review · Verify condition for J5066 |  |
 
