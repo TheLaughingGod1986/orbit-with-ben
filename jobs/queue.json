@@ -544059,9 +544059,14 @@
           "at": "2026-12-14T06:51Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T06:51Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: J5729 recovers Long (P2:08a) without Create and corrects Squire (P4:09b) and Simpson (P5:04b); independent Chief acceptance completes the seven starts",
+      "remaining_action": "Check J5729/J5748/J5744 holds and HOS PRs for J5717",
       "kind": "review",
       "recheck_of": "J5717",
       "due": "2026-12-14T07:42:06+00:00",
@@ -544079,9 +544084,15 @@
         "of": 3,
         "at": "2026-12-14T06:51Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read holds and HOS evidence",
+          "Record recheck on J5717",
+          "Finish and report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
