@@ -1,0 +1,61 @@
+--- codex-exec-help-0.165.0.txt
++++ codex-exec-help-0.177.4.txt
+@@ -17,18 +17,30 @@
+ 
+ Options:
+   -c, --config <key=value>
+-          Override a configuration value that would otherwise be loaded from `~/.codex/config.toml`.
+-          Use a dotted path (`foo.bar.baz`) to override nested values. The `value` portion is parsed
+-          as TOML. If it fails to parse as TOML, the raw string is used as a literal.
++          Deprecated. Override a legacy configuration key.
+           
+-          Examples: - `-c model="o3"` - `-c 'sandbox_permissions=["disk-full-read-access"]'` - `-c
+-          shell_environment_policy.inherit=all`
++          Prefer a dedicated flag or set the key in `config.toml`. Use dotted paths for nested keys.
++          Values are parsed as TOML or, if parsing fails, as literal strings.
+ 
+       --enable <FEATURE>
+-          Enable a feature (repeatable). Equivalent to `-c features.<name>=true`
++          Enable a feature (repeatable)
+ 
+       --disable <FEATURE>
+-          Disable a feature (repeatable). Equivalent to `-c features.<name>=false`
++          Disable a feature (repeatable)
++
++      --cloud
++          Open the session on Codex Cloud
++
++      --env <ENV_ID>
++          Use this saved Cloud environment when starting a thread with --cloud
++
++      --remote <ADDR>
++          Connect to an existing app server. Explicit --model and -c model_reasoning_effort
++          overrides update the remote thread for this turn and subsequent turns; omitted settings
++          are inherited from the server
++
++      --remote-auth-token-env <ENV_VAR>
++          Environment variable containing the remote WebSocket bearer token
+ 
+       --strict-config
+           Error out when config.toml contains fields that are not recognized by this version of
+@@ -87,6 +99,10 @@
+       --skip-git-repo-check
+           Allow running Codex outside a Git repository
+ 
++      --trust
++          Save trust for this project and future chats, including MCP commands outside the sandbox.
++          Persists even with --ephemeral. Does not override an explicitly untrusted project
++
+       --ephemeral
+           Run without persisting session files to disk
+ 
+@@ -97,7 +113,8 @@
+           Do not load user or project execpolicy `.rules` files
+ 
+       --output-schema <FILE>
+-          Path to a JSON Schema file describing the model's final response shape
++          Path to a JSON Schema file describing the model's final response shape. Not supported with
++          review
+ 
+       --color <COLOR>
+           Specifies color settings for use in the output

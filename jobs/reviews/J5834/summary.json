@@ -1,0 +1,318 @@
+{
+  "job": "J5834",
+  "agent": "macbook-2",
+  "started_at": "2026-12-13T23:45:10Z",
+  "status": "ok",
+  "pause": {
+    "existed_before": false,
+    "created_by_run": true,
+    "created_at": "2026-12-13T23:45:10Z",
+    "present_after_create": true,
+    "removed_by_run": true,
+    "removed_at": "2026-12-13T23:45:29Z",
+    "present_after_restore": false
+  },
+  "idle_check_after_pause": {
+    "checked_at": "2026-12-13T23:45:10Z",
+    "slot1_lock": "unlocked",
+    "slot2_lock": "locked",
+    "macbook_workers": [
+      {
+        "pid": "80735",
+        "ppid": "1",
+        "stat": "Ss",
+        "cmd": "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/Resources/Python.app/Contents/MacOS/Python /Users/ben/_desk/worker/orbit-with-ben/scripts/macbook_worker.py run"
+      }
+    ],
+    "codex_exec_procs": [],
+    "cli_codex_procs": []
+  },
+  "pre": {
+    "which_codex": {
+      "cmd": [
+        "which",
+        "codex"
+      ],
+      "rc": 0,
+      "elapsed_s": 0.0,
+      "stdout": "/opt/homebrew/bin/codex\n",
+      "stderr": ""
+    },
+    "codex_realpath": "/opt/homebrew/lib/node_modules/@openai/codex/bin/codex.js",
+    "codex_version": {
+      "cmd": [
+        "codex",
+        "--version"
+      ],
+      "rc": 0,
+      "elapsed_s": 0.06,
+      "stdout": "codex-cli 0.165.0\n",
+      "stderr": ""
+    },
+    "npm_root_g": {
+      "cmd": [
+        "npm",
+        "root",
+        "-g"
+      ],
+      "rc": 0,
+      "elapsed_s": 0.09,
+      "stdout": "/opt/homebrew/lib/node_modules\n",
+      "stderr": ""
+    },
+    "npm_ls_g": {
+      "cmd": [
+        "npm",
+        "ls",
+        "-g",
+        "@openai/codex",
+        "--depth=0"
+      ],
+      "rc": 0,
+      "elapsed_s": 0.26,
+      "stdout": "/opt/homebrew/lib\n\u2514\u2500\u2500 @openai/codex@0.165.0\n\n",
+      "stderr": ""
+    },
+    "login_status": {
+      "cmd": [
+        "codex",
+        "login",
+        "status"
+      ],
+      "rc": 0,
+      "elapsed_s": 0.07,
+      "stdout": "",
+      "stderr": "Logged in using ChatGPT\n"
+    },
+    "exec_help_rc": 0,
+    "policy_rc": 0,
+    "models_rc": 0,
+    "model_count": 10,
+    "model_slugs": [
+      "gpt-reserve",
+      "gpt-6.1-terra",
+      "gpt-6.1-sol",
+      "gpt-6-astra",
+      "gpt-6-sol",
+      "gpt-6-luna",
+      "gpt-5.6-sol",
+      "gpt-5.6-terra",
+      "gpt-5.6-luna",
+      "codex-auto-review"
+    ],
+    "parsed_version": "0.165.0"
+  },
+  "post": {
+    "npm_install_rc": 0,
+    "npm_install_elapsed_s": 5.46,
+    "which_codex": {
+      "cmd": [
+        "which",
+        "codex"
+      ],
+      "rc": 0,
+      "elapsed_s": 0.0,
+      "stdout": "/opt/homebrew/bin/codex\n",
+      "stderr": ""
+    },
+    "codex_realpath": "/opt/homebrew/lib/node_modules/@openai/codex/bin/codex.js",
+    "codex_version": {
+      "cmd": [
+        "codex",
+        "--version"
+      ],
+      "rc": 0,
+      "elapsed_s": 2.24,
+      "stdout": "codex-cli 0.177.4\n",
+      "stderr": ""
+    },
+    "npm_root_g": {
+      "cmd": [
+        "npm",
+        "root",
+        "-g"
+      ],
+      "rc": 0,
+      "elapsed_s": 0.09,
+      "stdout": "/opt/homebrew/lib/node_modules\n",
+      "stderr": ""
+    },
+    "npm_ls_g": {
+      "cmd": [
+        "npm",
+        "ls",
+        "-g",
+        "@openai/codex",
+        "--depth=0"
+      ],
+      "rc": 0,
+      "elapsed_s": 0.23,
+      "stdout": "/opt/homebrew/lib\n\u2514\u2500\u2500 @openai/codex@0.177.4\n\n",
+      "stderr": ""
+    },
+    "login_status": {
+      "cmd": [
+        "codex",
+        "login",
+        "status"
+      ],
+      "rc": 0,
+      "elapsed_s": 0.07,
+      "stdout": "",
+      "stderr": "Logged in using ChatGPT\n"
+    }
+  },
+  "smoke_tests": [
+    {
+      "model": "gpt-6.1-sol",
+      "cmd": [
+        "/opt/homebrew/bin/codex",
+        "exec",
+        "-m",
+        "gpt-6.1-sol",
+        "--approve-for-me",
+        "-c",
+        "sandbox_workspace_write.network_access=true",
+        "--add-dir",
+        "/Users/ben/_desk/worker/slot2/history-of-science",
+        "--add-dir",
+        "/Users/ben/_desk/worker/slot2/ww2-channel",
+        "--add-dir",
+        "/Users/ben/_desk",
+        "--add-dir",
+        "/Volumes/data/studio-live",
+        "Reply with exactly one line: SMOKE-OK"
+      ],
+      "rc": 0,
+      "elapsed_s": 4.54,
+      "stdout": "SMOKE-OK",
+      "ok": true
+    },
+    {
+      "model": "gpt-6-astra",
+      "cmd": [
+        "/opt/homebrew/bin/codex",
+        "exec",
+        "-m",
+        "gpt-6-astra",
+        "--approve-for-me",
+        "-c",
+        "sandbox_workspace_write.network_access=true",
+        "--add-dir",
+        "/Users/ben/_desk/worker/slot2/history-of-science",
+        "--add-dir",
+        "/Users/ben/_desk/worker/slot2/ww2-channel",
+        "--add-dir",
+        "/Users/ben/_desk",
+        "--add-dir",
+        "/Volumes/data/studio-live",
+        "Reply with exactly one line: SMOKE-OK"
+      ],
+      "rc": 0,
+      "elapsed_s": 4.01,
+      "stdout": "SMOKE-OK",
+      "ok": true
+    }
+  ],
+  "policy_check": {
+    "rc": 0,
+    "ok": true
+  },
+  "models": {
+    "before_version": "0.165.0",
+    "before_count": 10,
+    "before_slugs": [
+      "gpt-reserve",
+      "gpt-6.1-terra",
+      "gpt-6.1-sol",
+      "gpt-6-astra",
+      "gpt-6-sol",
+      "gpt-6-luna",
+      "gpt-5.6-sol",
+      "gpt-5.6-terra",
+      "gpt-5.6-luna",
+      "codex-auto-review"
+    ],
+    "after_version": "0.177.4",
+    "after_count": 13,
+    "after_slugs": [
+      "gpt-6.3-astra",
+      "gpt-6.2-sol",
+      "gpt-6.2-astra",
+      "gpt-reserve",
+      "gpt-6.1-terra",
+      "gpt-6.1-sol",
+      "gpt-6-astra",
+      "gpt-6-sol",
+      "gpt-6-luna",
+      "gpt-5.6-sol",
+      "gpt-5.6-terra",
+      "gpt-5.6-luna",
+      "codex-auto-review"
+    ],
+    "new_slugs": [
+      "gpt-6.3-astra",
+      "gpt-6.2-sol",
+      "gpt-6.2-astra"
+    ],
+    "gpt_6_3_astra_listed": true
+  },
+  "both_slots": {
+    "checked_at": "2026-12-13T23:45:28Z",
+    "pause_still_held": true,
+    "slot1": {
+      "slot": 1,
+      "agent_id": "macbook",
+      "studio": "/Users/ben/_desk/worker/orbit-with-ben",
+      "codex_bin": "/opt/homebrew/bin/codex",
+      "codex_realpath": "/opt/homebrew/lib/node_modules/@openai/codex/bin/codex.js",
+      "version_rc": 0,
+      "version_out": "codex-cli 0.177.4",
+      "agent_cmd_prefix": [
+        "/opt/homebrew/bin/codex",
+        "exec",
+        "-m",
+        "gpt-6.1-sol",
+        "--approve-for-me",
+        "-c",
+        "sandbox_workspace_write.network_access=true",
+        "--add-dir",
+        "/Users/ben/_desk/worker/history-of-science",
+        "--add-dir",
+        "/Users/ben/_desk/worker/ww2-channel",
+        "--add-dir",
+        "/Users/ben/_desk",
+        "--add-dir",
+        "/Volumes/data/studio-live"
+      ]
+    },
+    "slot2": {
+      "slot": 2,
+      "agent_id": "macbook-2",
+      "studio": "/Users/ben/_desk/worker/slot2/orbit-with-ben",
+      "codex_bin": "/opt/homebrew/bin/codex",
+      "codex_realpath": "/opt/homebrew/lib/node_modules/@openai/codex/bin/codex.js",
+      "version_rc": 0,
+      "version_out": "codex-cli 0.177.4",
+      "agent_cmd_prefix": [
+        "/opt/homebrew/bin/codex",
+        "exec",
+        "-m",
+        "gpt-6.1-sol",
+        "--approve-for-me",
+        "-c",
+        "sandbox_workspace_write.network_access=true",
+        "--add-dir",
+        "/Users/ben/_desk/worker/slot2/history-of-science",
+        "--add-dir",
+        "/Users/ben/_desk/worker/slot2/ww2-channel",
+        "--add-dir",
+        "/Users/ben/_desk",
+        "--add-dir",
+        "/Volumes/data/studio-live"
+      ]
+    }
+  },
+  "completed_before_unpause_at": "2026-12-13T23:45:29Z",
+  "finished_at": "2026-12-13T23:45:29Z"
+}

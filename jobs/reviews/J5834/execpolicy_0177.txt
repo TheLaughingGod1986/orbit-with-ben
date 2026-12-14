@@ -1,0 +1,8 @@
+== default.rules :: gh pr merge 1 -> exit 0
+{"matchedRules":[]}
+== default.rules :: git status -> exit 0
+{"matchedRules":[]}
+== studio-no-server-merge.rules :: gh pr merge 1 -> exit 0
+{"matchedRules":[{"prefixRuleMatch":{"matchedPrefix":["gh","pr","merge"],"decision":"forbidden","justification":"Use scripts/safe_pr_merge.py for a local studio-role merge; Chief authority required."}}],"decision":"forbidden"}
+== studio-no-server-merge.rules :: git status -> exit 0
+{"matchedRules":[]}
