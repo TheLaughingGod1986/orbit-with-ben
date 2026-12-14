@@ -550584,20 +550584,29 @@
           "at": "2026-12-14T21:01Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T21:03Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Read the long's Studio numbers 48 h after it went live, record them and give the verdict",
+      "remaining_action": "Check 13q4_EoLEN4 health, description, related video and pinned comment in Orbit Studio (CDP 9223)",
       "due": "2026-12-14T23:00:00Z",
       "kind": "studio",
       "launch": "13q4_EoLEN4@48",
       "plain": "Check how \"Space Documentary for Sleep: A Slow Journey From the Moon to\" is doing 48 hours after it went live",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-14T21:01Z",
+        "of": 4,
+        "at": "2026-12-14T21:03Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check video health, description and pinned comment",
+          "Read 48h analytics in Studio",
+          "Record figures and run judge",
+          "Finalise job and post report"
+        ]
       }
     },
     {
