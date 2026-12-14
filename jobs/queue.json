@@ -535232,20 +535232,34 @@
           "at": "2026-12-14T13:51Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T13:52Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: Starting from J5744 template; J5748 accepted 13:43Z"
         }
       ],
-      "remaining_action": "Correct Morton after repaired receipt code is independently accepted; review records are published in PR1963",
+      "remaining_action": "Check gates, read J5730 ruling",
       "for": "claudecode",
       "kind": "image",
       "plain": "Correct Morton entering the operating room with the glass inhaler",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-14T13:51Z",
+        "of": 5,
+        "at": "2026-12-14T13:52Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check gates and ruling",
+          "Build corrected brief and driver config",
+          "Upload Morton anchor and dry run",
+          "One Create and verify",
+          "Publish for review"
+        ],
+        "note": "Starting from J5744 template; J5748 accepted 13:43Z"
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5748",
