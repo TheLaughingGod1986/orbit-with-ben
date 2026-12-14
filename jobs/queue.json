@@ -541207,13 +541207,13 @@
       "stage": "",
       "after": "J5788",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-14T03:20Z",
-      "eta": "2026-12-14T05:20Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T22:19Z",
-      "result": "",
+      "result": "parked for Chief: J5825 was reopened for code review only. That review is Chief job J5848 (kind chief): HOS PR #1068 at head 319f94694bf4, OPEN, all required CI green (check x2, tests, no-media, no-desk-close). claudecode wrote PR1068, so it can neither review nor merge it as a worker. No code change, deployment, env change or spend in this run.",
       "history": [
         {
           "at": "2026-12-13T22:19Z",
@@ -541289,6 +541289,11 @@
           "at": "2026-12-14T03:20Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T03:21Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: J5825 was reopened for code review only. That review is Chief job J5848 (kind chief): HOS PR #1068 at head 319f94694bf4, OPEN, all required CI green (check x2, tests, no-media, no-desk-close). claudecode wrote PR1068, so it can neither review nor merge it as a worker. No code change, deployment, env change or spend in this run."
         }
       ],
       "remaining_action": "Reviewing the corrected holding-page guard and tests",
