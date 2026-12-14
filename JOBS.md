@@ -106,10 +106,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5895 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011: Four v04 guide-assisted replacement stills (v03 guides + guided prefix) | J5893 |
 | J5909 | mini | open | – | – | for codex · review · Anaesthesia film: independent review of four v04 guide-assisted replacement start stills (HOS PR #1079) |  |
 | J5910 | mini | open | – | – | for codex · review · Anaesthesia film: independent review of two Morton-and-globe descendant start stills (P3:06b, P4:05a); the maker flags a third globe neck and the wrong neck shown on P3:06b (HOS PR #1085) |  |
-| J5911 | mini | open | – | – | for codex · review · Anaesthesia film: independent review of the corrected P3:06b v02 start still (two-neck globe, Abbott's left neck) (HOS PR #1089) |  |
 
 Recently finished:
 
+- J5911 cancelled: Anaesthesia film: independent review of the corrected P3:06b v02 start still (two-neck globe, Abbott's left neck) (HOS PR #1089) ()
 - J5908 done: First-day check at 6 h: "Why Is Flying on Titan 28 Times Easier Than on Earth?" (fZRMJoSjkhs) ("Why Is Flying on Titan 28 Times Easier Than on Earth?" (fZRMJoSjkhs) · Orbit With Ben · Short · went live Mon 14 Dec 11:30 London
 At 6 h: views 258 · Studio rank 8 of 10 · shown in feed about 745 (from 248 feed views) · stayed to watch 33.3% · average viewed 60.0%
 Usual for this channel: stayed to watch 34.0%, average viewed 71.6%
@@ -147,4 +147,3 @@ Done (2026-12-14T17:11Z, gemini): J5906 read-only Studio 48h check, 14 Dec 17:08
 - J5902 done: Verify condition for J3870 (done)
 - J5901 done: Verify condition for J5867 (Chief review complete (gemini, elected acting Chief): independently verified J5867 waiting condition (publish via Claude Code: /Volumes/MiniWork/scratch/J5867-chief-review codex/J5867-chief-review) PROVEN SATISFIED — J5871 done (claude, 2026-12-14T09:43Z), OWB PR #1994 (64ab594d467e) and PR #1995 (42ef4febb0 -> merge ebc3c078f5e7ff8fbfb4536e41af1308367204b4 by Claude) both MERGED 2026-12-14T09:43:07Z, 0 diff on origin/main, SHA-256 hashes verified (MACBOOK_SLOT_1.json a556499f, MACBOOK_SLOT_2.json 809d97ea, MACBOOK_VERIFICATION.md 0a6f667d, J5867/REVIEW.md 4f863c13), scratch worktree clean at 42ef4febb0, and parent J5801 closed done (PR #1993 d5c2a3225f). Released J5867 hold and closed J5867 as done (ref ebc3c078f5) without rerunning MacBook probes, spending credit, or changing routing/capabilities. Note: chief_relay.py review-progress rejected mid-run after J5901 crossed 60m stale_chief_job at 16:40Z (1m after dispatch); guard respected without bypass. Nothing for Ben.)
 - J5900 done: Verify condition for J4938 (done)
-- J5899 done: Verify condition for J4834 (done)
