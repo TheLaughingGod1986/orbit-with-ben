@@ -547569,20 +547569,33 @@
           "at": "2026-12-14T14:50Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T14:50Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "HOS 011 Simpson sibling start P5:05a (from accepted P5:04b v03)",
+      "remaining_action": "Building the P5:05a prompt and driver config",
       "for": "claudecode",
       "kind": "image",
       "plain": "Make one chloroform dining-room sibling still for Simpson, Keith, and Duncan from the accepted Simpson start",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-14T14:50Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Prep brief + driver config",
+          "Preupload anchor",
+          "One zero-credit Create",
+          "NAS save + verify",
+          "Draft HOS PR + park"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5898",
