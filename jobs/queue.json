@@ -543384,9 +543384,14 @@
           "at": "2026-12-14T04:38Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-14T04:38Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Original hold and acceptance read; PR1976 remains open at exact accepted head 0a55c48c; PR1959 correction is also open. No film approval is inferred."
         }
       ],
-      "remaining_action": "Verify the accepted correction and its review before closing the superseded check",
+      "remaining_action": "Check the complete review diff and merge eligibility",
       "kind": "review",
       "recheck_of": "J5734",
       "due": "2026-12-14T05:34:45+00:00",
@@ -543400,7 +543405,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
         "at": "2026-12-14T04:38Z",
         "by": "codex",
@@ -543408,8 +543413,12 @@
           "Check original evidence",
           "Verify review publication",
           "Record condition and close check"
-        ]
-      }
+        ],
+        "note": "Original hold and acceptance read; PR1976 remains open at exact accepted head 0a55c48c; PR1959 correction is also open. "
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
