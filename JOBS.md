@@ -101,7 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5926 | mini | blocked | – | – | assembly · Archive the 17 stale History of Science reader copies to the NAS in the night window (Round-2 manifest) |  |
 | J5927 | mini | blocked | claudecode | – | for claudecode · assembly · History of Science: register the repaired flow-compatibility test's hash (one registry row) |  |
 | J5928 | mini | open | – | – | for codex · review · Pluto Short 5 repair: independent review of the v03 builder and its duration enrolment (OWB PR #1946) |  |
-| J5929 | mini | open | – | – | review · Verify condition for J5302 |  |
+| J5929 | mini | claimed | gemini | 2026-12-14T22:01Z | review · Verify condition for J5302 |  |
 
 Recently finished:
 
