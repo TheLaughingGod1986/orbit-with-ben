@@ -106,6 +106,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5895 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011: Four v04 guide-assisted replacement stills (v03 guides + guided prefix) | J5893 |
 | J5898 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 Morton+globe descendant starts P3:06b and P4:05a (from accepted P3:06a v02) | J5747 |
 | J5905 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 P3:06b v02 corrected start still (2-neck globe + Abbott left neck) | J5898 |
+| J5906 | mini | open | – | – | studio · First-day check at 48 h: "De Havilland Mosquito: Why It Was Made of Wood" (9YeKm3e2xto) |  |
+| J5907 | mini | open (after J5906) | – | – | review · `gemini-argon` · Retention autopsy (48h): "De Havilland Mosquito: Why It Was Made of Wood" (9YeKm3e2xto) |  |
 
 Recently finished:
 
