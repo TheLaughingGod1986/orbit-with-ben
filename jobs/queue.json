@@ -542983,6 +542983,11 @@
           "at": "2026-12-14T03:23Z",
           "by": "relay",
           "what": "added"
+        },
+        {
+          "at": "2026-12-14T03:23Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (no Claude run for 162 min (heartbeat 2026-12-13T19:45:43Z)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Verify readiness: Chief (claude, non-maker for PR #1029 and PR #1030) to review/merge HOS PR #1029 & PR #1030, rule on long parts and Shorts S01/S02 16-19s path, and reopen J3739",
@@ -542990,7 +542995,15 @@
       "recheck_of": "J3739",
       "mini_only": true,
       "due": "2026-12-07T18:00:00+00:00",
-      "due_kind": "condition-verification"
+      "due_kind": "condition-verification",
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [
