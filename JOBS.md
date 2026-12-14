@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5924 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 final Ether Dome descendant start P3:08b v01 (from accepted P3:06b v02 + P3:08a v02) | J5920 |
 | J5926 | mini | blocked | – | – | assembly · Archive the 17 stale History of Science reader copies to the NAS in the night window (Round-2 manifest) |  |
 | J5928 | mini | open | – | – | for codex · review · Pluto Short 5 repair: independent review of the v03 builder and its duration enrolment (OWB PR #1946) |  |
-| J5936 | mini | open | – | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
+| J5936 | mini | claimed | gemini | 2026-12-14T22:43Z | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J5937 | mini | open (after J5936) | – | – | studio · OWB sleep film (13q4_EoLEN4): remove private 029 Betelgeuse link from description (J5936 Step 1) | J5936 |
 | J5938 | mini | open (after J5937) | – | – | studio · OWB sleep film (13q4_EoLEN4): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5936 Step 2) | J5936 |
 | J5939 | mini | open (after J5936) | – | – | studio · OWB solar-wind Short (QEoYKIVvKBA): add live long title and URL to description line 1 (J5936) | J5936 |
