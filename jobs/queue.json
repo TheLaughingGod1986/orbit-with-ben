@@ -547260,16 +547260,21 @@
           "at": "2026-12-14T13:33Z",
           "by": "claudecode",
           "what": "step 0 of 4 done: Claimed; reusing J5752 driver pattern with verbatim PROMPTS_v03 resolved_full_prompt"
+        },
+        {
+          "at": "2026-12-14T13:34Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Driver built (~/_desk/J5895/scripts); dry run OK: PROMPTS_v03 4d58e44b, four resolved_full_prompt sha + lock f64f0247 + suffix 15a9bea3 verified, clean v03 guides hash-match, style order sunny_window, mint_jar; pending False, liability 0"
         }
       ],
-      "remaining_action": "Build the J5895 driver and verify prompt and guide hashes",
+      "remaining_action": "Generate four v04 stills in Flow (detached tmux J5895-stills)",
       "for": "claudecode",
       "kind": "image",
       "plain": "Build four v04 surgery scene stills from the accepted v03 geometry guides and guided prompt prefix",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-14T13:33Z",
+        "at": "2026-12-14T13:34Z",
         "by": "claudecode",
         "plan": [
           "Build v04 driver + verify hashes",
@@ -547277,7 +547282,7 @@
           "Check stills vs CHECKS_v03",
           "Publish to NAS + draft PR"
         ],
-        "note": "Claimed; reusing J5752 driver pattern with verbatim PROMPTS_v03 resolved_full_prompt"
+        "note": "Driver built (~/_desk/J5895/scripts); dry run OK: PROMPTS_v03 4d58e44b, four resolved_full_prompt sha + lock f64f0247 + "
       },
       "taskKeys": [
         "HOS:011"
