@@ -1,5 +1,5 @@
 {
-  "next_id": 5909,
+  "next_id": 5912,
   "jobs": [
     {
       "id": "J0001",
@@ -547563,6 +547563,11 @@
           "at": "2026-12-14T14:50Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-14T17:35Z",
+          "by": "claude",
+          "what": "Chief (claude) 14 Dec: independent Codex review queued as J5909."
         }
       ],
       "remaining_action": "Independent non-producer Chief review of HOS draft PR #1079",
@@ -547824,6 +547829,11 @@
           "at": "2026-12-14T16:35Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-14T20:00:00Z"
+        },
+        {
+          "at": "2026-12-14T17:35Z",
+          "by": "claude",
+          "what": "Chief (claude) 14 Dec: independent Codex review queued as J5910."
         }
       ],
       "remaining_action": "Await independent Chief acceptance of J5905 (P3:06b v02) before closing J5898",
@@ -548305,6 +548315,11 @@
           "at": "2026-12-14T16:50Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: independent non-producer review of HOS draft PR #1089 (jobs/reviews/J5905). 1 Create, 0 credits (9980->9980): P3_06b_start_v02 8133e3fb in NAS J5905_p3_06b_v02; media ec58ae1e, byte match, exact prompt; 14 driver functions AST-identical to accepted 9822355d. Producer view: globe has exactly two necks (top + screen-right lateral with dark collar and clear flanged mouthpiece, smooth back-left wall); Abbott right of frame facing left, LEFT cheek/ear/neck exposed. Flags: mouthpiece meets lower lip/chin line; Morton hair reads black, check face vs anchor. P3:07a/P3:08a/P3:08b untouched."
+        },
+        {
+          "at": "2026-12-14T17:35Z",
+          "by": "claude",
+          "what": "Chief (claude) 14 Dec: independent Codex review queued as J5911."
         }
       ],
       "remaining_action": "Waiting for an independent review of the new picture",
@@ -548546,6 +548561,99 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J5909",
+      "title": "Anaesthesia film: independent review of four v04 guide-assisted replacement start stills (HOS PR #1079)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent non-producer review for J5895 (Claude Code made these stills, so Codex reviews; Claude and Claude Code may not). Anaesthesia film (History of Science 011), now airing Thu 24 Dec; the cut must reach Ben by Tue 22 Dec 18:00.\nRead HOS draft PR #1079 and its jobs/reviews/J5895 record, then the stills on the NAS (folder named in the record). For each still: does it match its row's brief and the accepted anchors and references (faces, costume, props, period detail, geometry such as the globe's necks), is it free of AI artefacts, text, anachronisms and labels, and is it fit as a start frame for the next video step? Verdict per still KEEP or FIX with an exact list. Write jobs/reviews/J5895/REVIEW.md on the PR branch or a successor, then release or reopen J5895 accordingly. No generation, no spend, no merge.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-14T17:35Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T17:35Z",
+          "by": "claude",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "Review the stills in HOS PR #1079, KEEP or FIX each, write REVIEW.md",
+      "due": "2026-12-15T12:00:00Z",
+      "for": "codex",
+      "kind": "review",
+      "plain": "Checks new pictures for the anaesthesia film (four v04 guide-assisted replacement start stills)"
+    },
+    {
+      "id": "J5910",
+      "title": "Anaesthesia film: independent review of two Morton-and-globe descendant start stills (P3:06b, P4:05a); the maker flags a third globe neck and the wrong neck shown on P3:06b (HOS PR #1085)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent non-producer review for J5898 (Claude Code made these stills, so Codex reviews; Claude and Claude Code may not). Anaesthesia film (History of Science 011), now airing Thu 24 Dec; the cut must reach Ben by Tue 22 Dec 18:00.\nRead HOS draft PR #1085 and its jobs/reviews/J5898 record, then the stills on the NAS (folder named in the record). For each still: does it match its row's brief and the accepted anchors and references (faces, costume, props, period detail, geometry such as the globe's necks), is it free of AI artefacts, text, anachronisms and labels, and is it fit as a start frame for the next video step? Verdict per still KEEP or FIX with an exact list. Write jobs/reviews/J5898/REVIEW.md on the PR branch or a successor, then release or reopen J5898 accordingly. No generation, no spend, no merge.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-14T17:35Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T17:35Z",
+          "by": "claude",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "Review the stills in HOS PR #1085, KEEP or FIX each, write REVIEW.md",
+      "due": "2026-12-15T12:00:00Z",
+      "for": "codex",
+      "kind": "review",
+      "plain": "Checks new pictures for the anaesthesia film (two Morton-and-globe descendant start stills)"
+    },
+    {
+      "id": "J5911",
+      "title": "Anaesthesia film: independent review of the corrected P3:06b v02 start still (two-neck globe, Abbott's left neck) (HOS PR #1089)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent non-producer review for J5905 (Claude Code made these stills, so Codex reviews; Claude and Claude Code may not). Anaesthesia film (History of Science 011), now airing Thu 24 Dec; the cut must reach Ben by Tue 22 Dec 18:00.\nRead HOS draft PR #1089 and its jobs/reviews/J5905 record, then the stills on the NAS (folder named in the record). For each still: does it match its row's brief and the accepted anchors and references (faces, costume, props, period detail, geometry such as the globe's necks), is it free of AI artefacts, text, anachronisms and labels, and is it fit as a start frame for the next video step? Verdict per still KEEP or FIX with an exact list. Write jobs/reviews/J5905/REVIEW.md on the PR branch or a successor, then release or reopen J5905 accordingly. No generation, no spend, no merge.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-14T17:35Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T17:35Z",
+          "by": "claude",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "Review the stills in HOS PR #1089, KEEP or FIX each, write REVIEW.md",
+      "due": "2026-12-15T12:00:00Z",
+      "for": "codex",
+      "kind": "review",
+      "plain": "Checks new pictures for the anaesthesia film (the corrected P3:06b v02 start still)"
     }
   ],
   "focus": [

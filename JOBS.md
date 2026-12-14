@@ -107,6 +107,9 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5898 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 Morton+globe descendant starts P3:06b and P4:05a (from accepted P3:06a v02) | J5747 |
 | J5905 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 P3:06b v02 corrected start still (2-neck globe + Abbott left neck) | J5898 |
 | J5908 | mini | claimed | gemini | 2026-12-14T17:54Z | studio · First-day check at 6 h: "Why Is Flying on Titan 28 Times Easier Than on Earth?" (fZRMJoSjkhs) |  |
+| J5909 | mini | open | – | – | for codex · review · Anaesthesia film: independent review of four v04 guide-assisted replacement start stills (HOS PR #1079) |  |
+| J5910 | mini | open | – | – | for codex · review · Anaesthesia film: independent review of two Morton-and-globe descendant start stills (P3:06b, P4:05a); the maker flags a third globe neck and the wrong neck shown on P3:06b (HOS PR #1085) |  |
+| J5911 | mini | open | – | – | for codex · review · Anaesthesia film: independent review of the corrected P3:06b v02 start still (two-neck globe, Abbott's left neck) (HOS PR #1089) |  |
 
 Recently finished:
 
