@@ -1,5 +1,5 @@
 {
-  "next_id": 5883,
+  "next_id": 5884,
   "jobs": [
     {
       "id": "J0001",
@@ -545918,6 +545918,37 @@
         "HOS:011"
       ],
       "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/issues/694#issuecomment-7695671007"
+    },
+    {
+      "id": "J5883",
+      "title": "HOS holding page: one root deploy of a71adaae after J5881 filter review",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "# Chief ruling J5881 — exact-source deployment amendment for HOS holding page\n\nGemini, elected acting Chief, 14 December 2026. HOS PR #1072 (exact head `b8594ae58da468056c37a60c3891ff9768b29cb2`) accepted and merged under studio role identity as `a71adaae0df2a161dfbc5026e918a185d87f468c` (GitHub confirms MERGED). Full diff privacy review clean (3 text files, zero secrets/emails/personal paths); all 4 required CI checks green (`check`, `no-desk-close`, `no-media`, `tests`); `07_Content-Ops` is byte-identical to approved source `2b599b4ee8b348e5f348d6663435a5b5fd22e4fd`. Independent check of local inventories and build logs confirms closed-allowlist `.vercelignore` yields 179 files / 1,274,344 bytes inside `07_Content-Ops`, 14 forbidden fixtures excluded and cleaned, positive-control untracked file caught by `verify_upload_filter.py`, and filtered DB-free local build/holding check passed (`282 passed / 0 failed / local sentinel 0` — local only, not hosted). No deployment occurred in J5881; J5876's preserved one-attempt authorization remains unspent.\n\n## Authorization — ONE bounded production deploy of exact source `a71adaae0df2a161dfbc5026e918a185d87f468c`\n\nThis amendment consumes J5876's preserved single production deployment attempt from the repository root, using exact HOS commit `a71adaae0df2a161dfbc5026e918a185d87f468c` (`07_Content-Ops` identical to `2b599b4ee8b348e5f348d6663435a5b5fd22e4fd`, plus the approved root `.vercelignore`). The accepted DB-free local gate (`282 passed / 0 failed / local sentinel 0`) remains in force as the step-1 gate; local sentinel 0 is not hosted evidence.\n\n### 1. Mandatory fresh preflight checks (ALL must pass BEFORE spending the single deploy attempt; stop and record exact missing evidence if ANY check fails or cannot be established — never deploy on assumption)\n\n1. **Exact clean checkout:** Create a fresh detached HOS worktree at exact commit `a71adaae0df2a161dfbc5026e918a185d87f468c`. Confirm `git status` is clean and `git diff 2b599b4ee8b348e5f348d6663435a5b5fd22e4fd -- 07_Content-Ops` is empty.\n2. **Project identity, root directory & local linkage:** Establish existing project linkage (`history-of-science-content-ops`) locally at the repository root only (keep `.vercel/` local/ignored; never commit it, never mutate remote project settings). Confirm read-only via Vercel API: expected project identity (`history-of-science-content-ops`) and `rootDirectory: 07_Content-Ops`.\n3. **Production database absence (metadata only):** Freshly verify via Vercel env-var metadata (target and key names only — NEVER request, read, or print secret values) that Production has no database configuration (`DATABASE_URL`, `DIRECT_URL`, `POSTGRES_URL`, `POSTGRES_PRISMA_URL`, `POSTGRES_URL_NON_POOLING`, `DATABASE_URL_UNPOOLED` absent for `production` target; record production env-var count). Do not alter any environment variable (including Preview's).\n4. **Remote Git auto-deploy disabled:** Freshly verify BOTH exact source `07_Content-Ops/vercel.json` (`\"git\": {\"deploymentEnabled\": false}`) AND read-only Vercel project/Git-link API metadata (non-secret fields only) showing remote Git auto-deploy is disabled (or no auto-deploying Git production branch is active). If remote disablement cannot be established from Vercel API metadata, stop before deploying and record the exact inspected API field names and missing evidence rather than assuming.\n5. **Rollback target pre-verified:** Freshly verify via Vercel alias/deployment API that `history-of-science-content-ops.vercel.app` currently points to `dpl_67ao5AXaWfQMehd3cyjGRNGWjdJF` and that rollback target is present.\n6. **Clean repository-root dry inventory:** From the repository root of the exact `a71adaae0df2a161dfbc5026e918a185d87f468c` checkout, run `npx --yes vercel deploy --dry --json --prod`, save raw JSON locally under `~/_desk/<this job id>/` (never commit raw inventory), and run `python3 jobs/reviews/J5881/verify_upload_filter.py <worktree> <dry.json>`. Must exit 0: exactly 179 files inside `07_Content-Ops/`, 0 missing, 0 extra, 0 outside app, 0 not-in-allowlist, 0 forbidden/media/env/credential/linkage/log files.\n\n### 2. One bounded production deploy (ONLY if all 6 preflight checks pass)\n\n- Run **one** production deploy FROM THE REPOSITORY ROOT (`npx --yes vercel deploy --prod --yes`) on exact commit `a71adaae0df2a161dfbc5026e918a185d87f468c`.\n- **Hard limits:** at most 1 deploy; no Preview; no retries; no force flags; no source or config edits; no project, environment, account, domain, database or OAuth changes; no upgrades or paid usage (£0 Hobby only). A 402 or fair-use limit stops work immediately with nothing retried. No YouTube or Buffer changes.\n\n### 3. Hosted HTTP verification & immediate rollback gate\n\n- Read back deployment ID, deployment state (`READY`/`ERROR`) and production alias (`history-of-science-content-ops.vercel.app`) via Vercel API.\n- Test **every route listed in `jobs/reviews/J5855/RECEIPT.md`** over HTTP against the production URL (unauthenticated, no redirect following; record status code and holding-notice presence only, never response data or credentials):\n  - `/`: HTTP 200 with holding notice (and no operator nav)\n  - `/login`, `/legal/privacy`, `/legal/terms`: HTTP 200 (holding notice on `/login`; legal text on `/legal/*`; no 500)\n  - `/videos`, `/pipeline`, `/calendar`, `/analytics`, `/affiliate`, `/settings`, `/settings/connections`, `/go/brilliant`, `/api/health`, `/api/oauth/google/start`, `/api/oauth/google/callback`, `/api/oauth/tiktok/callback`: gated (503 holding refusal / 401 / redirect as designed; never 200 operator data; never 500)\n  - Zero routes return 500.\n- Record hosted DB sentinel only if genuinely observable; local sentinel 0 is not hosted evidence.\n- **Immediate rollback:** If the deploy fails OR any HTTP gate fails, immediately run `vercel rollback dpl_67ao5AXaWfQMehd3cyjGRNGWjdJF --yes` and confirm via Vercel alias API that `history-of-science-content-ops.vercel.app` points to `dpl_67ao5AXaWfQMehd3cyjGRNGWjdJF` (if Vercel returns 422 already-current, record the fresh alias API read rather than retrying). Never repeat the deploy.\n\n### 4. Receipt, privacy review & return to Chief\n\n- Commit a sanitized receipt at `jobs/reviews/<this job id>/RECEIPT.md` with exact source commit `a71adaae0df2a161dfbc5026e918a185d87f468c`, all 6 preflight results, dry-inventory counts + checker exit code, deployment ID, alias readback, full HTTP status table, rollback state, hosted-sentinel observability note and limitations. Keep raw inventories/logs local in `~/_desk/<this job id>/`.\n- Open a privacy-reviewed PR (studio role identity, zero secrets/emails/personal paths) and park for the elected Chief to review and then resolve J5876 and J5855. Worker claims no production PASS.\n- J5876 and J5855 remain held until this hosted outcome is reviewed. Due 14 December 2026 18:00 UTC; begin now, no date hold.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-14T10:41Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T10:41Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Run 6 fresh preflight checks, deploy exact a71adaae once from repo root, verify HTTP/rollback, and open receipt PR",
+      "due": "2026-12-14T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Deploys the filtered History of Science holding page once from repo root and verifies live routes",
+      "mini_only": true
     }
   ],
   "focus": [
