@@ -542020,13 +542020,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-14T00:10Z",
-      "eta": "2026-12-14T02:10Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-14T00:07Z",
-      "result": "",
+      "result": "Verified 00:12Z: PR1976 OPEN, unmerged, head 0a55c48c0d unchanged; condition unmet. J5737 hold rechecked (last_recheck J5836, 426abaa3e0), next check 2026-12-14T04:00Z. No reopen, no generation.",
       "history": [
         {
           "at": "2026-12-14T00:07Z",
@@ -542042,6 +542042,11 @@
           "at": "2026-12-14T00:10Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T00:10Z",
+          "by": "claudecode",
+          "what": "done: Verified 00:12Z: PR1976 OPEN, unmerged, head 0a55c48c0d unchanged; condition unmet. J5737 hold rechecked (last_recheck J5836, 426abaa3e0), next check 2026-12-14T04:00Z. No reopen, no generation."
         }
       ],
       "remaining_action": "Verify readiness: Merge the accepted geometry-guide review and close its original job",
