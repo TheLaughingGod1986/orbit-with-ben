@@ -534311,13 +534311,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-13T08:14Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T07:30Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j5737-chief-review codex/j5737-chief-review",
+      "result": "",
       "history": [
         {
           "at": "2026-12-13T07:30Z",
@@ -534408,37 +534408,20 @@
           "at": "2026-12-14T12:16Z",
           "by": "relay",
           "what": "condition verification queued: J5889"
+        },
+        {
+          "at": "2026-12-14T12:25Z",
+          "by": "gemini",
+          "what": "reopened: J5889 condition verified by elected acting Chief gemini: OWB PR #1976 (head 0a55c48c0dc1e55556fe02d2a926b89e87f69533) is MERGED on origin/main at fb3d8f9bdcf8da65ad1b16b7d6762ac3b5bfcd9f (2026-12-14T04:40:30Z); producer PR #1959 stays OPEN at 848565a16d; 18/18 NAS guide/script/prompt hashes and 3/3 canonical source hashes match CHIEF_HASH_CHECK.json. Reopening solely for immediate Chief closeout as done (not for rework)."
         }
       ],
       "remaining_action": "Merge the accepted geometry-guide review and close its original job",
       "for": "claudecode",
       "kind": "chart",
       "plain": "Correct the pose and equipment shapes in four surgery scene guides",
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-13T08:18Z",
-        "by": "claudecode",
-        "plan": [
-          "Fix monument guides 08a/09a",
-          "Fix Snow apparatus guide 07b",
-          "Fix spray guide 15a",
-          "Render v02, hash, NAS, PR + report"
-        ],
-        "note": "v02 pushed to PR1959 as 848565a1 (jobs/reviews/J5737); NAS J5737_geometry_guides_v02 hash-verified"
-      },
       "taskKeys": [
         "HOS:011"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "Verified J5852 (04:14Z 14 Dec): PR1976 still OPEN and unmerged at expected head 0a55c48c0dc1e55556fe02d2a926b89e87f69533 (gh pr view: mergedAt null). Chief merge of PR1976 and Chief closeout of J5737 remain unmet. J5752 stays after J5737; no generation or picture-stage PASS.",
-        "check_at": "2026-12-14T13:16:32+00:00",
-        "last_recheck": "J5852",
-        "checked_at": "2026-12-14T04:14:09+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5889"
-      }
+      ]
     },
     {
       "id": "J5738",
