@@ -533900,9 +533900,14 @@
           "at": "2026-12-14T04:34Z",
           "by": "relay",
           "what": "condition verification queued: J5854"
+        },
+        {
+          "at": "2026-12-14T04:40Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-14T05:34:45Z"
         }
       ],
-      "remaining_action": "Correct the four geometry guides in J5737, then independently review them",
+      "remaining_action": "Superseded preparation check; accepted correction ruling is now merged",
       "for": "claudecode",
       "kind": "chart",
       "plain": "Plan accurate shapes for four surgery scenes",
@@ -533924,12 +533929,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "MET, Chief to close (J5823, 22:2xZ): J5737 corrected all three J5734 FIX items in v02 (PR1959 head 848565a1, OPEN). Codex as independent non-producer Chief ACCEPTED v02 in jobs/reviews/J5737/CHIEF_REVIEW.md at 0a55c48c0d; that commit is now on origin as PR1976 (codex/j5737-chief-review, head 0a55c48c, OPEN, not on main; PR1961 is a different J5734 review PR at ff3ed5da, also OPEN). Ruling line 19: J5734 not reopened, follow-up J5752 (open) carries the v03 stills, so J5734 is superseded with no rework left. Chief: merge PR1976, then jobs.py done J5734 --agent codex --note \"superseded by J5737 v02 ACCEPT 0a55c48c0d (PR1976) + J5752\" --git. All film holds stay as they are.",
-        "check_at": "2026-12-14T05:34:45+00:00",
-        "last_recheck": "J5823",
-        "checked_at": "2026-12-13T22:20:22+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5854"
+        "condition": "MET in J5854: GitHub confirms PR1976 MERGED at fb3d8f9bdcf8da65ad1b16b7d6762ac3b5bfcd9f, accepted head 0a55c48c0dc1e55556fe02d2a926b89e87f69533. Full three-file ruling diff reviewed, privacy checks passed. J5734 is superseded by accepted J5737 v02 and J5752; retire rather than reopen production. J5737 closeout and all film holds remain separate.",
+        "check_at": "2026-12-14T05:34:45Z",
+        "last_recheck": "J5854",
+        "checked_at": "2026-12-14T04:40:53+00:00",
+        "checked_by": "codex"
       },
       "escalated_at": "2026-12-13T08:21Z"
     },
