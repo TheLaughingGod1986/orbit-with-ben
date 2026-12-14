@@ -1,5 +1,5 @@
 {
-  "next_id": 5889,
+  "next_id": 5891,
   "jobs": [
     {
       "id": "J0001",
@@ -534403,6 +534403,11 @@
           "at": "2026-12-14T04:14Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-14T10:15:00Z"
+        },
+        {
+          "at": "2026-12-14T12:16Z",
+          "by": "relay",
+          "what": "condition verification queued: J5889"
         }
       ],
       "remaining_action": "Merge the accepted geometry-guide review and close its original job",
@@ -534428,10 +534433,11 @@
       "hold": {
         "type": "input",
         "condition": "Verified J5852 (04:14Z 14 Dec): PR1976 still OPEN and unmerged at expected head 0a55c48c0dc1e55556fe02d2a926b89e87f69533 (gh pr view: mergedAt null). Chief merge of PR1976 and Chief closeout of J5737 remain unmet. J5752 stays after J5737; no generation or picture-stage PASS.",
-        "check_at": "2026-12-14T10:15:00Z",
+        "check_at": "2026-12-14T13:16:32+00:00",
         "last_recheck": "J5852",
         "checked_at": "2026-12-14T04:14:09+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5889"
       }
     },
     {
@@ -537057,6 +537063,11 @@
           "at": "2026-12-14T06:14Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-14T12:15:00Z"
+        },
+        {
+          "at": "2026-12-14T12:16Z",
+          "by": "relay",
+          "what": "condition verification queued: J5890"
         }
       ],
       "remaining_action": "Await J5771 test repair and archive safeguards, then independent review and merge",
@@ -537082,10 +537093,11 @@
       "hold": {
         "type": "input",
         "condition": "Unmet at 06:15Z 14 Dec (J5858): HOS PR #1063 (head 81340121) and PR #1065 (head 8960d6d3) both OPEN, not merged, 0 reviews, no review decision. J5782 (J5771 corrections) awaits independent non-producer review PASS and elected-Chief merge of both. No cleanup or J5296/J4659 release.",
-        "check_at": "2026-12-14T12:15:00Z",
+        "check_at": "2026-12-14T13:16:32+00:00",
         "last_recheck": "J5858",
         "checked_at": "2026-12-14T06:14:22+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5890"
       },
       "escalated_at": "2026-12-13T12:27Z"
     },
@@ -546572,6 +546584,68 @@
         ],
         "note": "J5748 recheck recorded (0b56987cd5), NOT MET, next check 18:10Z"
       }
+    },
+    {
+      "id": "J5889",
+      "title": "Verify condition for J5737",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5737: Verified J5852 (04:14Z 14 Dec): PR1976 still OPEN and unmerged at expected head 0a55c48c0dc1e55556fe02d2a926b89e87f69533 (gh pr view: mergedAt null). Chief merge of PR1976 and Chief closeout of J5737 remain unmet. J5752 stays after J5737; no generation or picture-stage PASS.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5737 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-14T12:16Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T12:16Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Merge the accepted geometry-guide review and close its original job",
+      "kind": "review",
+      "recheck_of": "J5737",
+      "due": "2026-12-14T13:16:32+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5890",
+      "title": "Verify condition for J5768",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5768: Unmet at 06:15Z 14 Dec (J5858): HOS PR #1063 (head 81340121) and PR #1065 (head 8960d6d3) both OPEN, not merged, 0 reviews, no review decision. J5782 (J5771 corrections) awaits independent non-producer review PASS and elected-Chief merge of both. No cleanup or J5296/J4659 release.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5768 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-14T12:16Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T12:16Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await J5771 test repair and archive safeguards, then independent review and merge",
+      "kind": "review",
+      "recheck_of": "J5768",
+      "due": "2026-12-14T13:16:32+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
