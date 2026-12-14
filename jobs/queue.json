@@ -525416,9 +525416,14 @@
           "at": "2026-12-14T12:02Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T12:02Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Re-read Newton's settled 7-day search numbers and update the LEARNINGS rows",
+      "remaining_action": "Re-reading Newton's 7-day search window",
       "due": "2026-12-15T18:00:00Z",
       "kind": "review",
       "plain": "Rechecks whether the Newton Short's search title brought in viewers, once a full week of numbers has settled",
@@ -525432,12 +525437,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-14T12:02Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Re-read Newton analytics",
+          "Write receipts",
+          "Update LEARNINGS row",
+          "Open PR for Chief"
+        ]
+      },
+      "taskKeys": [
+        "HOS:009"
+      ]
     },
     {
       "id": "J5637",
