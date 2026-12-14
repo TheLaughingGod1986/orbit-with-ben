@@ -543775,9 +543775,14 @@
           "at": "2026-12-14T09:49Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J5855-production codex/J5855-deployment-receipt"
+        },
+        {
+          "at": "2026-12-14T09:59Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-14T18:00:00Z"
         }
       ],
-      "remaining_action": "Waiting for Claude to authorize a corrected repository-root deployment",
+      "remaining_action": "Waiting for the corrected holding-page deployment and review of its live checks",
       "due": "2026-12-14T18:00:00Z",
       "kind": "assembly",
       "plain": "Replaces the History of Science app's error page with a simple holding page, checked first on a test copy",
@@ -543798,9 +543803,9 @@
       ],
       "escalated_at": "2026-12-14T05:54Z",
       "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J5855-production codex/J5855-deployment-receipt",
-        "check_at": "2026-12-14T15:49:32+00:00"
+        "type": "dependency",
+        "condition": "Chief ruling J5875 accepted the failure receipt and merged HOS PR1070 at 866af2a4b83749288bf80178ebfa8567ce64af60. J5876 must complete its one corrected repository-root deployment and provide HTTP/alias/rollback evidence; elected Chief must review before J5855 closes. No deployment PASS yet.",
+        "check_at": "2026-12-14T18:00:00Z"
       }
     },
     {
