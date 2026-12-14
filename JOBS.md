@@ -114,10 +114,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5818 | mini | open | – | – | 020 thumbs · for codex · thumb · J5647: rebuild Jupiter and Andromeda challengers |  |
 | J5819 | mini | open (after J5818) | – | – | review · J5647: independent review of rebuilt Jupiter and Andromeda thumbnails |  |
 | J5850 | any | open (after J5848) | – | – | chief · HOS holding page: decide bounded hosted validation scope |  |
-| J5851 | mini | claimed | claudecode | 2026-12-14T06:03Z | review · Verify condition for J5748 |  |
 
 Recently finished:
 
+- J5851 done: Verify condition for J5748 (done)
 - J5849 done: Verify condition for J3739 (done)
 - J5848 done: Chief review of corrected HOS holding guard PR1068 (Approved and merged HOS PR1068 exact corrected head 319f9469 to main at 2b599b4ee8b348e5f348d6663435a5b5fd22e4fd. Independent HTTP 282/0, sentinel 0, focused Vitest 111/111; full worker validation and CI verified. Desk ruling 7687058972. Separate hosted-validation decision J5850 queued; no deployment or spend.)
 - J5847 done: Verify condition for J5825 (done)
@@ -127,4 +127,3 @@ Recently finished:
 - J5843 done: Verify condition for J5730 (done)
 - J5842 done: HOS 011: Fix or rule four J5662 plates that fail picture_qa/polish_gate (J5841 sweep) (done)
 - J5841 done: Backlog: QA sweep of the newest packs on both channels (picture_qa, polish_gate, music_gate) (Inventory since J5450 (11 Dec): OWB no new cut or pack (only Solar Orbiter dated-Short source assets). HOS 011 J5662 graphics_v05b + archive_composites_v10b (12 Dec) were ungated: picture_qa+polish_gate 5 PASS (4 chapter cards, Snow composite), 4 FAIL (P1_07a map noise; P2_07b and P4_06a timelines near-black; P3_09a ether-dome split-panel gutter) -> fix job J5842 (no spend). Silent plates, no music_gate. Outputs ~/_desk/J5841/out. Report #1775 7684595963)
-- J5840 done: Verify condition for J2040 (Condition NOT MET. Verified CLI 0.177.4, unchanged original eight allow-list hashes, new merge-refusal-only rule/docs, unchanged draft PR490 f521bcd3f1, and no fresh operator acceptance evidence in owner comments across all three repos since 12 Dec. J2040 input hold updated with --recheck J5840; next check 14 Dec 07:10Z. No security settings changed; J2007 not retried.)
