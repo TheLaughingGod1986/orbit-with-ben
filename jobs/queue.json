@@ -545758,21 +545758,35 @@
           "at": "2026-12-14T10:22Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T10:24Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: Claimed; main differs from approved 2b599b4 only by two receipt docs (J5855, J5876) - no app diff"
         }
       ],
-      "remaining_action": "Prepare and verify the upload filter, then return the exact change for review",
+      "remaining_action": "Write the root .vercelignore allowlist and verify the CLI dry inventory",
       "due": "2026-12-14T18:00:00Z",
       "kind": "assembly",
       "plain": "Prepares a safe website upload that excludes film files and private settings",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-14T10:22Z",
+        "of": 5,
+        "at": "2026-12-14T10:24Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Enumerate source + build inputs",
+          "Write .vercelignore allowlist",
+          "Dry inventory + forbidden fixture proof",
+          "Local build/filter checks",
+          "Receipt, PR, park for Chief"
+        ],
+        "note": "Claimed; main differs from approved 2b599b4 only by two receipt docs (J5855, J5876) - no app diff"
+      },
+      "taskKeys": [
+        "HOS:000"
+      ]
     }
   ],
   "focus": [
