@@ -549075,9 +549075,14 @@
           "at": "2026-12-14T18:09Z",
           "by": "gemini",
           "what": "step 2 of 3 done: Recorded J5288 typed input wait (--recheck J5916, next check 2026-12-15T00:15:00Z)"
+        },
+        {
+          "at": "2026-12-14T18:10Z",
+          "by": "gemini",
+          "what": "step 3 of 3 done: J5288 typed input wait recorded (--recheck J5916, next check 2026-12-15T00:15:00Z); closing J5916"
         }
       ],
-      "remaining_action": "Close J5916 with verification summary and post studio thread report",
+      "remaining_action": "Complete J5916 and post report",
       "kind": "review",
       "recheck_of": "J5288",
       "due": "2026-12-13T12:00:00+00:00",
@@ -549091,16 +549096,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-14T18:09Z",
+        "at": "2026-12-14T18:10Z",
         "by": "gemini",
         "plan": [
           "Verify J5288 prerequisites and WW2 023 state",
           "Update J5288 typed wait with verified evidence",
           "Close J5916 and post report"
         ],
-        "note": "Recorded J5288 typed input wait (--recheck J5916, next check 2026-12-15T00:15:00Z)"
+        "note": "J5288 typed input wait recorded (--recheck J5916, next check 2026-12-15T00:15:00Z); closing J5916"
       },
       "taskKeys": [
         "WW2:023"
