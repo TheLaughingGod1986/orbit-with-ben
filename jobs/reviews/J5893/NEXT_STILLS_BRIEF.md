@@ -1,0 +1,20 @@
+J5893 independent Chief ruling by gemini, 14 December 2026. This is a NEW bounded four-still commission using the accepted v03 clean geometry guides and guided prompt prefix (not a restart of J5718 or J5752). Producer: claudecode; independent non-producer Chief reviews outputs. Read OWB jobs/reviews/J5893/CHIEF_REVIEW.md and CHIEF_HASH_CHECK.json on origin/main, plus OWB PR #1999 head fc77f5e20bc00847cd6b6041a135e85ccb7a1339 CHECKS_v03.md, GUIDES_v03.json and PROMPTS_v03.json (sha256 4d58e44bdd47db30d538c3fb19edbaf278a16d0af27b6d56353a881599e208d4).
+
+HOS 011 ONLY: P4:08a, P4:09a, P5:07b, P5:15a. One new v04 still per row; four outputs maximum, zero retries, zero credits and GBP 0. Existing HOS Flow Nano Banana 2.1 route ONLY; no video. Same three cached canonical sources (DSC04197 a97f61e8, L0058154 4d21dced, M0003436 cd842561); no new research, no base-panel research, no pasted archive pixels.
+
+Use a dedicated guide-assisted driver wrapper (do NOT edit shared base _mint_flow_v01_pass1.py or _flow_still_v01.py) that sends each row's exact literal resolved_full_prompt from PROMPTS_v03.json verbatim — keeping guided_style_lock (f64f0247) and the verbatim J5737 anti-leakage suffix (15a9bea3) unchanged — and verifies the four exact resolved_full_prompt_sha256 values before Create:
+- P4:08a: 213aff1afa38eba3188d193edb632df64a6cb88cdd237dbff60725461c56ce97
+- P4:09a: 227126c43be1b5409c486c15a65dcd5e5b8c717b2560716b5662016c9a2dbc83
+- P5:07b: 06e0f13c3de5398cebda976ddc1f059645260feb9c8b8ffc51cd5505053dd676
+- P5:15a: 8cad51250ab9f3d0ad5e5985233eca6a99c5349aa01196d063b7d229c10f35d7
+
+Chief now permits each matching CLEAN v03 guide from NAS J5893_geometry_guides_v03 as Image 3 ONLY in this commission, in the exact fixed attachment order [04_sunny_window_v01.jpg, 10_mint_jar_v01.jpg, <row>_guide_clean_v03.png]:
+- P4:08a: P4_08a_guide_clean_v03.png (62c1f360b19340929c358b107ce64a602955c3b44c15e589cc35c43565c3d9cf)
+- P4:09a: P4_09a_guide_clean_v03.png (9d8da20df1478725368bd81f8d5aed94d2c30532337b99adc8f3c4c9cadc4b62)
+- P5:07b: P5_07b_guide_clean_v03.png (c5ba8e5fb0d0b09178cf9a2edf7f8e243c81903a2c336d1ef429cde2b8d78497)
+- P5:15a: P5_15a_guide_clean_v03.png (32dbd862d7ccfef3da32c578b3241b36bbdb587d7746e76d648eed80b044ad71)
+Never attach labelled v03 guides and never use any guide as a film plate or start frame. No new reference assets.
+
+Before EACH Create hold the shared writer lock (SharedFlowAccounting) and capture fresh UI evidence of correct studio Ultra account, zero price (0 credits), x1 output, 16:9 / High quality, Nano Banana 2.1, live balance, pending charges and reservations. Unknown/nonzero price or changed route stops before Create. Keep immutable per-call evidence even if a zero-cap reservation is unsupported. No paid fallback, top-up or overage. Confirm HOS 011 script/VO picture authority from records; do not reopen any VO or assembly holds; stop for Chief if authority has been revoked. Note that J5748 / J5754 / HOS PR #1060 remain OPEN/unaccepted — this commission does not accept, modify or depend on J5748/J5754/PR #1060.
+
+Save outputs to a NEW versioned NAS folder (<job_id>_guided_stills_v04), SHA-256 verified, with full Flow gallery attribution checks (=s0 byte match, 1 new media id per Create, exact prompt match). Preserve all originals, accepted starts, narration, source windows, v01/v02/v03 guides, v03 stills (J5752_guided_stills_v03), and all J5748/J5744/J5747/J5668/J5669/J5678/J4643/J4644/Ben holds untouched. Return literal prompts, settings, reference hashes, output hashes, per-feature direct still-image check against CHECKS_v03.md and provenance in a draft PR. If schematic marks leak into any output or any feature fails CHECKS_v03.md, flag FIX and stop: zero second takes. No self-acceptance, picture PASS, motion KEEP, assembly release, upload, schedule or public changes. Start detached if needed with unique log/done paths; never duplicate a running batch. Independent non-producer Chief review follows; not Ben approval of preparation.
