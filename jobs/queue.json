@@ -456305,14 +456305,19 @@
           "at": "2026-12-14T11:22Z",
           "by": "gemini",
           "what": "step 0 of 7 done: Gates (J5206 board, J5208 runner, J5880 style UAT) PASS; 5/5 t1.png stills SHA-verified; live Flow balance 10,050 (liability 0, floor 3,000)"
+        },
+        {
+          "at": "2026-12-14T11:23Z",
+          "by": "gemini",
+          "what": "step 1 of 7 done: Pre-Create gates PASS; live Flow balance 10,050; starting row 10 take 3"
         }
       ],
-      "remaining_action": "Running pre-Create checks and starting row 10 take 3 on Flow Omni 1.2 Flash",
+      "remaining_action": "Minting row 10 take 3 (P1:07_darwin_1837_desk) on Flow Omni 1.2 Flash (24 cr)",
       "kind": "video",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 7,
-        "at": "2026-12-14T11:22Z",
+        "at": "2026-12-14T11:23Z",
         "by": "gemini",
         "plan": [
           "Verify gates & Flow balance",
@@ -456323,7 +456328,7 @@
           "Mint row 65 take 2 (24 cr)",
           "Commit spend ledger & receipts, queue non-maker QA, report"
         ],
-        "note": "Gates (J5206 board, J5208 runner, J5880 style UAT) PASS; 5/5 t1.png stills SHA-verified; live Flow balance 10,050 (liabi"
+        "note": "Pre-Create gates PASS; live Flow balance 10,050; starting row 10 take 3"
       },
       "taskKeys": [
         "HOS:013"
