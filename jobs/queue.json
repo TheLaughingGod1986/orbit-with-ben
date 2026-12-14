@@ -543509,23 +543509,29 @@
           "at": "2026-12-14T04:48Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-14T04:49Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Prepared: 07_Content-Ops at 319f9469 == 2b599b4e; DB-free build + holding-http-check holding 282 passed 0 failed, sentinel count 0 (both runs). Read-only Vercel API: Preview target has 21 env vars incl DATABASE_URL, DIRECT_URL, PG*, POSTGRES_*, NEON_*, PUBLISHING_DRY_RUN; Production has 0. No deploy made."
         }
       ],
-      "remaining_action": "Prepare the 2b599b4e deploy tree and Vercel CLI",
+      "remaining_action": "Waiting for Chief: Preview env has database variables, so a Preview would not be holding mode",
       "due": "2026-12-14T18:00:00Z",
       "kind": "assembly",
       "plain": "Replaces the History of Science app's error page with a simple holding page, checked first on a test copy",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-14T04:48Z",
+        "at": "2026-12-14T04:49Z",
         "by": "claudecode",
         "plan": [
           "Prepare exact-commit deploy tree",
           "Preview deploy + HTTP checks",
           "Production deploy + HTTP checks (rollback if fail)",
           "Receipt PR + report"
-        ]
+        ],
+        "note": "Prepared: 07_Content-Ops at 319f9469 == 2b599b4e; DB-free build + holding-http-check holding 282 passed 0 failed, sentin"
       },
       "taskKeys": [
         "HOS:000"
