@@ -542502,15 +542502,20 @@
           "at": "2026-12-14T01:41Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Prototypes for all 4 rebuilt plates passed picture_qa (rc=0), polish_gate (rc=0, 0 FAIL, 0 WARN), and multi-timestamp checks (20%/50%/80%, 0 FAIL); visually verified all 4 layout stills."
+        },
+        {
+          "at": "2026-12-14T01:43Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Rendered final J5842_graphics_v05c and J5842_archive_composites_v10c on studio-live; picture_qa + polish_gate PASS 9/9 (0 FAIL, 0 polish WARN); 5/5 unit tests OK; visually checked all 4 final review sheets."
         }
       ],
-      "remaining_action": "Rendering final v05c/v10c plates to studio-live and running picture_qa + polish_gate on all 9 rows",
+      "remaining_action": "Running check_all.sh, committing v05c/v10c manifests/scripts to PR, and reporting to desk/thread",
       "kind": "chart",
       "plain": "Four HOS 011 graphic plates fail the picture gates: fix them or get a Chief ruling",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-14T01:41Z",
+        "at": "2026-12-14T01:43Z",
         "by": "gemini",
         "plan": [
           "Inspect failing J5662 plates and gate rules",
@@ -542519,7 +542524,7 @@
           "Run picture_qa and polish_gate on rebuilt plates",
           "Commit manifests/code and report to desk"
         ],
-        "note": "Prototypes for all 4 rebuilt plates passed picture_qa (rc=0), polish_gate (rc=0, 0 FAIL, 0 WARN), and multi-timestamp ch"
+        "note": "Rendered final J5842_graphics_v05c and J5842_archive_composites_v10c on studio-live; picture_qa + polish_gate PASS 9/9 ("
       },
       "taskKeys": [
         "HOS:011"
