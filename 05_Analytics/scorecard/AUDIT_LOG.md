@@ -136,3 +136,30 @@ never moved silently. The next audit re-checks the change on the newer films and
   tested forward, unchanged, on the next launches: Mosquito, the sleep film, Stuka, Every Planet, HOS 011, Dambusters and Hobart's
   Funnies. If it still adds 0.05 or more with 3+ new reads, it becomes the next change, through a PR to `scorecard.py`.
 - **Next (Monday 14 Dec):** the Mosquito and sleep-film 48 h reads; the stakes-word forward check; the Monday re-score at the 14:41 sweep.
+
+## 14 Dec 2026: no new scored reads; the Breakout Score reviewed and kept as a shadow score; no change
+
+- **New reads.** None among scored films since 11 Dec.
+  - The HOS compilation (`uAomPaOBrM8`, aired 10 Dec) read 4 impressions and 0 views at 48 h. It is not a topic-scored film, so it is outside the benchmark.
+  - Mosquito (FOH 006, 6/6, aired 12 Dec) had 11 impressions and 5 views at 6 h. Its 48 h read lands tonight at 17:00Z.
+  - The sleep film's 48 h read lands at 21:00Z.
+- **Benchmark.** Unchanged from 11 Dec: Orbit + HOS **+0.27** (n 30), all three channels pooled +0.37 (n 36), 28-day views -0.08 (n 14).
+- **Stakes-word forward check.** No film on the frozen forward list has a 48 h read yet. The first are Mosquito and the sleep film tonight, Stuka on 17 Dec and Every Planet on 18 Dec. None of their titles uses a word from the frozen list, so for now they only fill the "no stakes word" side.
+- **Breakout Score (J5437, MacBook, PR #1872): reviewed, merged as a shadow score, not a gate.**
+  - **Data.** A 10-point pre-publish score built on 606 aged longs from 14 breakout channels: 8 to build it, 6 held out unseen.
+  - **Training channels:** within-channel r +0.19, p 0.001.
+  - **Held-out channels:** r +0.09, p 0.10, AUC 0.56, right direction on 5 of 6. Films scoring 8-10 broke out 62.5% of the time, against 24.4% at 0-3.
+  - **Our own 39 longs:** it separates nothing, and neither does the 6/6 score, because none of our films has broken out.
+  - **Signals that held up on unseen channels:** subject fame, the subject appearing in YouTube autocomplete, a hook rather than a "Subject: Subtitle" label, a channel title formula, and a concise title.
+  - **Signals that did not hold up:** runtime, saturation and near-black thumbnails.
+  - **The colon finding** runs against our search-first title rule (LEARNINGS 26). It is being tested live: Stuka (curiosity title, no colon) against Mosquito (colon search title), Breakout Test 1.
+  - The blind December scores are in `05_Analytics/tests/BREAKOUT_TESTS_2026-12.md` and are read on 24 Dec (J5436).
+  - Kept as written. The leaner 5-signal version is not adopted until that readout, so the blind test stays honest.
+- **Input tested.** None new. The audits spend no vidIQ credits until the 30 Dec renewal, and breakout rate is still the first test after it.
+- **Picture rule added (not a score change).** LEARNINGS rule 53: a code graphic keeps moving, or is on screen for 6 s or less. Evidence: J5525, where 9 of 10 long graphic runs in Every Planet sat still for 7-10.5 s.
+- **Last change re-checked.** The 2 Dec 4/6 bar: no new reads to check it against.
+- **Change:** none. There were no new reads.
+- **Next (Wed 16 Dec):**
+  - the Mosquito and sleep-film 48 h reads;
+  - the stakes-word forward check;
+  - a no-credit test of video length against 48 h impressions, using the launch files' seconds.
