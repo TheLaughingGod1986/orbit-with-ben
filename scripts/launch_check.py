@@ -73,6 +73,11 @@ STOP = set("""about after already been before being could does ever every feel f
 made many more most much over real really than that their there they this time what when where which while will with
 would year years your days first were still does""".split())
 FORMAT_NAME = {"short": "Short", "long": "long"}
+# A long's pinned question (J5873, after the Mosquito long went live on 14 Dec 2026 with none: the job that posts it
+# was cancelled while the film was held and never re-queued). The 6 h check of a long must say whether the channel's
+# pinned comment is there; "no" is a fault. Shorts carry no pinned comment (Orbit's Never list), so they are exempt.
+PINNED_CHECK_H = 6
+NO_PINNED = "No pinned question: the channel's pinned comment is missing"
 
 
 def _json(path: pathlib.Path):
@@ -284,19 +289,24 @@ def job_spec(item: dict) -> dict:
                    "than usual\" (give the usual figure: views minus or plus N), and \"Ranking by views N of 10\". "
                    "Reach: Impressions and Impressions click-through rate. Engagement: Average percentage viewed. "
                    "Likes.")
-        flags = "--typical <n> --impressions <n> --ctr <%> --avg-pct <%> --likes <n>"
+        flags = "--typical <n> --impressions <n> --ctr <%> --avg-pct <%> --likes <n> --pinned yes|no"
+    pinned_step = ("" if item["format"] == "short" else
+                   "Pinned comment: open the video's Comments in Studio (clear the Unresponded filter) and look for a "
+                   "comment from the channel marked Pinned, the film's question to viewers. Record it with "
+                   "`--pinned yes` or `--pinned no` in step 3 (required at the 6 h check); if it is missing, `judge` "
+                   "reports it as a fault. ")
     body = f"""First-day check, {item['hours']} hours after it went live (Ben, 10 Nov 2026; scripts/launch_check.py). Read-only: change nothing in Studio. £0. About 15 minutes.
 
 Video: "{name}" (`{item['id']}`), {channels.name(item['channel'])}, a {kind}. It went live {_when(item['at'])} London. Use {browser}.
 
-1. Is anything broken? Studio > Content > the video. Visibility is Public. {"It is listed under the Shorts tab. " if item['format'] == 'short' else ""}The Restrictions column is empty (no copyright claim, not "Made for kids", no age restriction). HD processing has finished. The Related video and the description are as its upload package says. Write each thing that is wrong as one plain line.
+1. Is anything broken? Studio > Content > the video. Visibility is Public. {"It is listed under the Shorts tab. " if item['format'] == 'short' else ""}The Restrictions column is empty (no copyright claim, not "Made for kids", no age restriction). HD processing has finished. The Related video and the description are as its upload package says. {pinned_step}Write each thing that is wrong as one plain line.
 
 2. Read the numbers. {figures} Where Studio has no figure yet, leave that flag out; never guess a number.
 
 3. Store them:
    `python3 scripts/launch_check.py record {item['id']} --hours {item['hours']} --views <n> --rank <N> --of 10 {flags} --by <your agent name> --git`
    Leave out any flag Studio gives no figure for.
-   Add `--fault "<what is wrong>"` once for each thing found in step 1.
+   Add `--fault "<what is wrong>"` once for each thing found in step 1.{" A missing pinned comment is recorded by `--pinned no`, not as a `--fault`." if item['format'] != 'short' else ""}
 
 4. Paste the whole output of `python3 scripts/launch_check.py judge {item['id']}` as this job's result.
 
@@ -677,7 +687,9 @@ def verdict(slug: str, rec: dict, hours: int | None = None) -> dict:
     if mine and mine["firstMorning"] is not None and before:
         why.append(f"By the next morning it had {mine['firstMorning']} views; the {len(prior)} before it had "
                    f"{round(before)} (median).")
-    faults = rec.get("faults") or []
+    faults = list(rec.get("faults") or [])
+    if pinned_missing(rec, reading["hours"]) and NO_PINNED not in faults:
+        faults.append(NO_PINNED)
     stage, now, carry = "", [], []
     if faults:
         why = [f"Fault: {f}" for f in faults] + why
@@ -701,6 +713,16 @@ def verdict(slug: str, rec: dict, hours: int | None = None) -> dict:
             "differences": differences(slug, video), "reading": reading, "usual": usual}
 
 
+def pinned_missing(rec: dict, hours: int | None = None) -> bool:
+    """True when a long's latest pinned-comment reading (up to `hours`) says there is none. A later "yes" (the comment
+    was posted after the check) clears it; Shorts are never asked."""
+    if rec.get("format") == "short":
+        return False
+    said = [r["pinned"] for r in rec.get("readings", [])
+            if r.get("pinned") is not None and (hours is None or r.get("hours", 0) <= hours)]
+    return bool(said) and said[-1] is False
+
+
 def _figures_line(fmt: str, r: dict) -> str:
     def show(key, label, unit=""):
         return f"{label} {r[key]}{unit}" if r.get(key) is not None else f"{label} no figure yet"
@@ -715,6 +737,8 @@ def _figures_line(fmt: str, r: dict) -> str:
         parts.append(show("stayed", "stayed to watch", "%"))
     else:
         parts += [show("impressions", "impressions"), show("ctr", "click rate", "%")]
+        if r.get("pinned") is not None:
+            parts.append("pinned question " + ("there" if r["pinned"] else "MISSING"))
     parts.append("average viewed not measured (no views)" if r.get("views") == 0
                  else show("avgPct", "average viewed", "%"))
     return " · ".join(parts)
@@ -882,6 +906,9 @@ def main(argv=None) -> int:
     rec.add_argument("--impressions", type=int, help="long: Impressions")
     rec.add_argument("--ctr", type=float, help="long: Impressions click-through rate, %%")
     rec.add_argument("--likes", type=int)
+    rec.add_argument("--pinned", choices=("yes", "no"),
+                     help="long: is the channel's pinned comment (the film's question) there? Required at 6 h; "
+                          "never for a Short")
     rec.add_argument("--fault", action="append", default=[], help="one thing that is wrong with the video; repeatable")
     rec.add_argument("--by", default="", help="who read the numbers")
     rec.add_argument("--read-at", default="", help="when they were read (ISO, UTC); now if left out")
@@ -947,8 +974,16 @@ def main(argv=None) -> int:
             return 1
         if (args.rank is None) != (args.of is None):
             ap.error("--rank and --of go together (\"N of 10\")")
+        fmt = found[1].get("format")
+        if fmt == "short" and args.pinned:
+            ap.error("--pinned is for longs only: a Short carries no pinned comment")
+        if fmt == "long" and args.hours == PINNED_CHECK_H and not args.pinned:
+            ap.error(f"the {PINNED_CHECK_H} h check of a long must say whether its pinned question is there: "
+                     "add --pinned yes or --pinned no (Studio > the video > Comments)")
         reading = {"hours": args.hours, "readAt": args.read_at or studio.iso(now), "by": args.by or None}
         reading.update({k: getattr(args, k) for k in FIGURES})
+        if args.pinned:
+            reading["pinned"] = args.pinned == "yes"
 
         def change():
             return save_record(slug, with_reading(load_record(slug, args.id), slug, found[1], reading, args.fault))

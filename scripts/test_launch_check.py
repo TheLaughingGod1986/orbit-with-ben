@@ -541,6 +541,66 @@ class TheCommands(Fixture):
         self.assertEqual(code, 1)
         self.assertIn("not in any channel's snapshot or uploads register", err)
 
+    def long_live(self):
+        self.snapshot("2026-11-10T06:40:00Z", [video("short1", privacy="private", live="2026-11-10T11:30:00Z", title="A Short"),
+                                               video("long1", fmt="long", privacy="private", live="2026-11-10T11:30:00Z",
+                                                     title="A Long", seconds=900)])
+
+    def test_a_longs_six_hour_check_must_say_whether_its_pinned_question_is_there(self):
+        self.long_live()
+        with self.assertRaises(SystemExit), contextlib.redirect_stderr(io.StringIO()) as err:
+            lc.main(["record", "long1", "--hours", "6", "--views", "40"])
+        self.assertIn("--pinned yes or --pinned no", err.getvalue())
+        code, _, _ = self.run_cli("record", "long1", "--hours", "48", "--views", "90")   # the 48 h check may leave it out
+        self.assertEqual(code, 0)
+
+    def test_a_long_with_its_pinned_question_is_not_a_fault(self):
+        self.long_live()
+        code, _, _ = self.run_cli("record", "long1", "--hours", "6", "--views", "40", "--rank", "5", "--of", "10",
+                                  "--pinned", "yes")
+        self.assertEqual(code, 0)
+        self.assertIs(lc.load_record("aaa", "long1")["readings"][0]["pinned"], True)
+        _, out, _ = self.run_cli("judge", "long1")
+        self.assertIn("Verdict: USUAL", out)
+        self.assertIn("pinned question there", out)
+        self.assertNotIn("No pinned question", out)
+
+    def test_a_long_without_its_pinned_question_is_a_fault_for_the_chief(self):
+        self.long_live()
+        code, _, _ = self.run_cli("record", "long1", "--hours", "6", "--views", "40", "--rank", "1", "--of", "10",
+                                  "--pinned", "no")
+        self.assertEqual(code, 0)
+        rec = lc.load_record("aaa", "long1")
+        self.assertIs(rec["readings"][0]["pinned"], False)
+        v = lc.verdict("aaa", rec)
+        self.assertEqual(v["level"], "fault")
+        self.assertIn(f"Fault: {lc.NO_PINNED}", v["why"])
+        self.assertIn("Put the fault right today", v["now"][0])
+        _, out, _ = self.run_cli("judge", "long1")
+        self.assertIn("Verdict: FAULT", out)
+        self.assertIn("pinned question MISSING", out)
+        # posted afterwards and seen at 48 h: the fault clears
+        self.run_cli("record", "long1", "--hours", "48", "--views", "90", "--pinned", "yes")
+        self.assertNotEqual(lc.verdict("aaa", lc.load_record("aaa", "long1"))["level"], "fault")
+
+    def test_a_short_is_exempt_from_the_pinned_question(self):
+        self.long_live()
+        code, _, _ = self.run_cli("record", "short1", "--hours", "6", "--views", "4", "--rank", "5", "--of", "10")
+        self.assertEqual(code, 0)   # not asked
+        self.assertNotIn("pinned", lc.load_record("aaa", "short1")["readings"][0])
+        self.assertNotEqual(lc.verdict("aaa", lc.load_record("aaa", "short1"))["level"], "fault")
+        with self.assertRaises(SystemExit), contextlib.redirect_stderr(io.StringIO()) as err:
+            lc.main(["record", "short1", "--hours", "6", "--views", "4", "--pinned", "no"])
+        self.assertIn("a Short carries no pinned comment", err.getvalue())
+        short = lc.job_spec({"id": "s", "title": "S", "format": "short", "at": LIVE, "channel": "aaa", "hours": 6})["body"]
+        self.assertNotIn("--pinned", short)
+        self.assertNotIn("Pinned comment", short)
+
+    def test_the_longs_job_asks_for_the_pinned_question(self):
+        body = lc.job_spec({"id": "l", "title": "L", "format": "long", "at": LIVE, "channel": "aaa", "hours": 6})["body"]
+        self.assertIn("Pinned comment: open the video's Comments", body)
+        self.assertIn("--pinned yes|no", body)
+
     def test_judge_before_any_reading_says_what_to_do(self):
         code, _, err = self.run_cli("judge", "short1")
         self.assertEqual(code, 1)
