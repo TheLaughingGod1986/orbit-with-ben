@@ -547647,20 +547647,34 @@
           "at": "2026-12-14T14:57Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T15:01Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: Briefs built: J5712 v03 literal text, only the inhaler clause replaced with J5747 wording; prompts d03cc010 (P3:06b), 73eff380 (P4:05a). Driver = accepted 9822355d copy, 9 guarded functions AST-identical."
         }
       ],
-      "remaining_action": "Generate P3:06b and P4:05a starts from accepted P3:06a v02 (50162dd6) within 2 zero-credit Creates and park for independent Chief review",
+      "remaining_action": "Pre-upload accepted P3:06a v02 anchor, then 2 zero-credit Creates (P3:06b, P4:05a)",
       "for": "claudecode",
       "kind": "image",
       "plain": "Make two matching ether-inhaler stills (Morton with Abbott in the operating chair, and the inhaler on the marble table) from the accepted Morton entry start",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-14T14:57Z",
+        "step": 1,
+        "of": 5,
+        "at": "2026-12-14T15:01Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Build briefs + driver copy",
+          "Pre-upload anchor (0 Creates)",
+          "Two zero-credit Creates",
+          "NAS copy + producer check",
+          "Draft HOS PR + park for Chief"
+        ],
+        "note": "Briefs built: J5712 v03 literal text, only the inhaler clause replaced with J5747 wording; prompts d03cc010 (P3:06b), 73"
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
