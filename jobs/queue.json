@@ -535446,19 +535446,29 @@
           "at": "2026-12-14T09:03Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T09:03Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Reply to new viewer comments on Orbit With Ben (daily)",
+      "remaining_action": "Reading channel rules, studio thread, board, and existing comment reply log",
       "due": "2026-12-14T20:00:00Z",
       "kind": "studio",
       "plain": "Read new Orbit viewer comments and reply to simple questions and thanks",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-14T09:03Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read rules, thread, board and prior comment log",
+          "Fetch un-replied comments via Studio CDP 9223",
+          "Classify comments and post safe replies",
+          "Log results, commit and queue tomorrow's run",
+          "Post thread summary and mark job done"
+        ]
       }
     },
     {
