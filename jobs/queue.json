@@ -550162,20 +550162,29 @@
           "at": "2026-12-14T19:58Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T19:59Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: Hash f32fa48ca981ccb89892c23312f6976ddc6b0480c002902c5392d7d3c2b2b716 verified at 6edcd17c and origin/main; HOS PR #1101 adds the one row (+5 lines, format round-trip asserted)"
         }
       ],
-      "remaining_action": "Add one REGISTRY row for the repaired test and open a PR for the Chief",
+      "remaining_action": "Park HOS PR #1101 for Chief review and merge",
       "due": "2026-12-16T12:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Adds one line to the History of Science safety list so a repaired test is recognised",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-14T19:58Z",
+        "at": "2026-12-14T19:59Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify hash",
+          "Add registry row and open PR",
+          "Park for Chief review"
+        ],
+        "note": "Hash f32fa48ca981ccb89892c23312f6976ddc6b0480c002902c5392d7d3c2b2b716 verified at 6edcd17c and origin/main; HOS PR #1101"
       }
     },
     {
