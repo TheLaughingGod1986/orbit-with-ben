@@ -550956,15 +550956,20 @@
           "at": "2026-12-14T21:50Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Saved directly in Studio (metadata_update HTTP 200 at 2026-12-14T21:50:47Z, saveDisabledAfter=true, tabs 2->2)"
+        },
+        {
+          "at": "2026-12-14T21:51Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: API + Studio hard-reload + endscreen verified: 4732 chars/4852 bytes SHA aa282e5c, all protected fields byte-identical"
         }
       ],
-      "remaining_action": "Hard-reload Studio and read back via YouTube Data API v3 to verify delta and protected fields",
+      "remaining_action": "Save sanitized receipts, reconcile local records in clean worktree, open worker PR and post thread report",
       "kind": "studio",
       "plain": "Remove the still-private Betelgeuse link line from the sleep film description until it goes public",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-14T21:50Z",
+        "at": "2026-12-14T21:51Z",
         "by": "gemini",
         "plan": [
           "Pre-check API status for sleep film and 029",
@@ -550973,7 +550978,7 @@
           "Reload-verify Studio and API read-back",
           "Save receipts, reconcile local records, open PR"
         ],
-        "note": "Saved directly in Studio (metadata_update HTTP 200 at 2026-12-14T21:50:47Z, saveDisabledAfter=true, tabs 2->2)"
+        "note": "API + Studio hard-reload + endscreen verified: 4732 chars/4852 bytes SHA aa282e5c, all protected fields byte-identical"
       }
     },
     {
