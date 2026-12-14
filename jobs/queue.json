@@ -550707,13 +550707,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-14T21:17Z",
-      "eta": "2026-12-14T23:17Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-14T21:15Z",
-      "result": "",
+      "result": "Verified Ugx6FLaVOGOg4gLXqwB4AaABAg pinned publicly on 13q4_EoLEN4 (OWB sleep film). Lesson 8 read-first in Studio CDP 9223 (reused studio.youtube.com tab) showed 1 published @OrbitWithBen comment with no Pinned badge and Pin in 3-dot menu. Re-pinned once (no duplicate posted): perform_comment_action at 2026-12-14T21:20:34Z returned HTTP 200 STATUS_SUCCEEDED / FEEDBACK_PIN / Pinned by @OrbitWithBen / Unpin. Hard-reloading Studio (+19s and +100s) showed Studio get_comments (MOST_RELEVANT) omits pinnedCommentBadge (null) and still lists Pin — stopped without looping. Independent read-back (no playback): Data API commentThreads returned totalResults=1 (Ugx6FLaVOGOg4gLXqwB4AaABAg, @OrbitWithBen, UC_esArsDKd3GJvOkeO0DUog, exact text) and 3 signed-out youtubei/v1/next checks (21:21:28Z, 21:21:54Z, 21:22:46Z) all confirmed pinnedText='Pinned by @OrbitWithBen'. Acting-Chief ruling (gemini, chief_relay.py status verified Chief: Gemini): public pinned state persists; Studio Comments omission is a Studio get_comments UI quirk (explaining J5933). Logged via launch_check.py note 13q4_EoLEN4 --by gemini --git (05_Analytics/owb/launch/13q4_EoLEN4.json); PINNED_COMMENTS.json unchanged; thread report posted; £0.",
       "history": [
         {
           "at": "2026-12-14T21:15Z",
@@ -550744,6 +550744,11 @@
           "at": "2026-12-14T21:23Z",
           "by": "gemini",
           "what": "step 4 of 4 done: Recorded launch_check note (05_Analytics/owb/launch/13q4_EoLEN4.json) and posted thread report; closing J5935"
+        },
+        {
+          "at": "2026-12-14T21:24Z",
+          "by": "gemini",
+          "what": "done: Verified Ugx6FLaVOGOg4gLXqwB4AaABAg pinned publicly on 13q4_EoLEN4 (OWB sleep film). Lesson 8 read-first in Studio CDP 9223 (reused studio.youtube.com tab) showed 1 published @OrbitWithBen comment with no Pinned badge and Pin in 3-dot menu. Re-pinned once (no duplicate posted): perform_comment_action at 2026-12-14T21:20:34Z returned HTTP 200 STATUS_SUCCEEDED / FEEDBACK_PIN / Pinned by @OrbitWithBen / Unpin. Hard-reloading Studio (+19s and +100s) showed Studio get_comments (MOST_RELEVANT) omits pinnedCommentBadge (null) and still lists Pin — stopped without looping. Independent read-back (no playback): Data API commentThreads returned totalResults=1 (Ugx6FLaVOGOg4gLXqwB4AaABAg, @OrbitWithBen, UC_esArsDKd3GJvOkeO0DUog, exact text) and 3 signed-out youtubei/v1/next checks (21:21:28Z, 21:21:54Z, 21:22:46Z) all confirmed pinnedText='Pinned by @OrbitWithBen'. Acting-Chief ruling (gemini, chief_relay.py status verified Chief: Gemini): public pinned state persists; Studio Comments omission is a Studio get_comments UI quirk (explaining J5933). Logged via launch_check.py note 13q4_EoLEN4 --by gemini --git (05_Analytics/owb/launch/13q4_EoLEN4.json); PINNED_COMMENTS.json unchanged; thread report posted; £0."
         }
       ],
       "remaining_action": "Done",
