@@ -547747,9 +547747,14 @@
           "at": "2026-12-14T16:18Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-14T16:35Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-14T20:00:00Z"
         }
       ],
-      "remaining_action": "Park for independent non-producer Chief review",
+      "remaining_action": "Await independent Chief acceptance of J5905 (P3:06b v02) before closing J5898",
       "for": "claudecode",
       "kind": "image",
       "plain": "Make two matching ether-inhaler stills (Morton with Abbott in the operating chair, and the inhaler on the marble table) from the accepted Morton entry start",
@@ -547770,7 +547775,12 @@
       "taskKeys": [
         "HOS:011"
       ],
-      "escalated_at": "2026-12-14T16:18Z"
+      "escalated_at": "2026-12-14T16:18Z",
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief split ruling published (HOS PR #1087 merged at 33c68c94, jobs/reviews/J5898/CHIEF_REVIEW.md & STILL_DECISION.json): P4:05a v01 (260b811b) ACCEPTED as KEEP_START_ONLY; P3:06b v01 (ee1bcbd8) REJECTED/FIX (3-neck globe + Abbott right neck shown instead of left). Hold J5898 until bounded follow-up J5905 (P3:06b v02) is independently accepted as KEEP_START_ONLY. P3:07a/P3:08a/P3:08b remain NOT authorised; draft HOS PR #1085 stays OPEN/UNMERGED.",
+        "check_at": "2026-12-14T20:00:00Z"
+      }
     },
     {
       "id": "J5899",
