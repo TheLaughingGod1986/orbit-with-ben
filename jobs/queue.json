@@ -547081,9 +547081,14 @@
           "at": "2026-12-14T13:04Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T13:04Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for the Chief's score decision on Ghost Army; narrate only if it reaches 6/6",
+      "remaining_action": "Check whether the Chief has re-scored or ruled on 013 Ghost Army since 10 Dec",
       "kind": "review",
       "recheck_of": "J3537",
       "mini_only": true,
@@ -547102,9 +547107,15 @@
         "of": 3,
         "at": "2026-12-14T13:04Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check scores.json and Chief rulings since 10 Dec",
+          "Re-check the lane if needed",
+          "Record hold and finish"
+        ]
+      },
+      "taskKeys": [
+        "WW2:013"
+      ]
     }
   ],
   "focus": [
