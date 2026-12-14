@@ -534058,6 +534058,11 @@
           "at": "2026-12-14T00:07Z",
           "by": "relay",
           "what": "condition verification queued: J5836"
+        },
+        {
+          "at": "2026-12-14T00:10Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-14T04:00:00Z"
         }
       ],
       "remaining_action": "Merge the accepted geometry-guide review and close its original job",
@@ -534082,12 +534087,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Verified J5822: PR1976 is OPEN and unmerged at expected head 0a55c48c0dc1e55556fe02d2a926b89e87f69533. Existing geometry-preparation acceptance is published; Chief merge and J5737 closeout remain unmet. J5752 stays after J5737; no generation or picture-stage PASS.",
-        "check_at": "2026-12-14T01:07:29+00:00",
-        "last_recheck": "J5822",
-        "checked_at": "2026-12-13T22:05:13+00:00",
-        "checked_by": "codex",
-        "recheck_task": "J5836"
+        "condition": "Verified J5836 (00:12Z 14 Dec): PR1976 still OPEN and unmerged at expected head 0a55c48c0dc1e55556fe02d2a926b89e87f69533 (gh pr view: mergedAt null). Chief merge of PR1976 and Chief closeout of J5737 remain unmet. J5752 stays after J5737; no generation or picture-stage PASS.",
+        "check_at": "2026-12-14T04:00:00Z",
+        "last_recheck": "J5836",
+        "checked_at": "2026-12-14T00:10:50+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
