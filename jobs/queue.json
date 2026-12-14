@@ -545990,17 +545990,22 @@
           "at": "2026-12-14T10:44Z",
           "by": "claudecode",
           "what": "step 2 of 5 done: Preflight 1-6 all pass: clean a71adaae worktree, rootDirectory 07_Content-Ops, prod env 0 (no DB keys), gitProviderOptions.createDeployments=disabled + vercel.json deploymentEnabled false, alias on dpl_67ao5 READY; dry inventory 179 files / 1,274,344 B, checker exit 0"
+        },
+        {
+          "at": "2026-12-14T10:46Z",
+          "by": "claudecode",
+          "what": "step 4 of 5 done: Deployed dpl_8R3V4Y93G3xrJW9XAeN7s4RvW9Ss READY, alias moved; hosted HTTP gate 16/16 routes as designed, zero 500s; no rollback needed"
         }
       ],
-      "remaining_action": "One production deploy from repo root, then hosted HTTP gate",
+      "remaining_action": "Write receipt, open HOS PR, park for Chief",
       "due": "2026-12-14T18:00:00Z",
       "kind": "assembly",
       "plain": "Deploys the filtered History of Science holding page once from repo root and verifies live routes",
       "mini_only": true,
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-14T10:44Z",
+        "at": "2026-12-14T10:46Z",
         "by": "claudecode",
         "plan": [
           "Preflight checks",
@@ -546009,7 +546014,7 @@
           "Hosted HTTP gate (rollback if fail)",
           "Receipt PR + park for Chief"
         ],
-        "note": "Preflight 1-6 all pass: clean a71adaae worktree, rootDirectory 07_Content-Ops, prod env 0 (no DB keys), gitProviderOptio"
+        "note": "Deployed dpl_8R3V4Y93G3xrJW9XAeN7s4RvW9Ss READY, alias moved; hosted HTTP gate 16/16 routes as designed, zero 500s; no r"
       },
       "taskKeys": [
         "HOS:000"
