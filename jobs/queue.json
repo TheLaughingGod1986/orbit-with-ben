@@ -543504,20 +543504,32 @@
           "at": "2026-12-14T04:47Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T04:48Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Deploy the holding page as a Preview, verify over HTTP, then Production with the same checks and rollback ready",
+      "remaining_action": "Prepare the 2b599b4e deploy tree and Vercel CLI",
       "due": "2026-12-14T18:00:00Z",
       "kind": "assembly",
       "plain": "Replaces the History of Science app's error page with a simple holding page, checked first on a test copy",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-14T04:47Z",
+        "of": 4,
+        "at": "2026-12-14T04:48Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Prepare exact-commit deploy tree",
+          "Preview deploy + HTTP checks",
+          "Production deploy + HTTP checks (rollback if fail)",
+          "Receipt PR + report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:000"
+      ]
     }
   ],
   "focus": [
