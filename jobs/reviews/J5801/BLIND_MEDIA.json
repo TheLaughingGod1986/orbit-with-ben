@@ -1,0 +1,71 @@
+{
+  "model": "gpt-6.3-astra",
+  "cli_version": "0.177.4",
+  "input_path": "codex app-server --stdio; turn/start input {type: localAudio, path: fixture.wav}",
+  "answers_sealed_before_generation": true,
+  "model_received": "Only a text question and the localAudio attachment in a fresh ephemeral thread per round. Tools forbidden; answer file and generator not supplied.",
+  "audio_pass": false,
+  "rounds": [
+    {
+      "round": 1,
+      "sealed_expected": {
+        "round": 1,
+        "sentence": "A silver bicycle waits beneath the orange bridge.",
+        "beep_s": 12,
+        "silence_s": 16,
+        "flash_s": 4,
+        "number_s": 7,
+        "number": 32,
+        "cut_s": 13
+      },
+      "returned": {
+        "sentence": "A silver bicycle waits beneath the orange bridge.",
+        "beep_s": 12,
+        "silence_start_s": 16,
+        "silence_duration_s": 2
+      },
+      "seconds": 6.585,
+      "absolute_errors_s": {
+        "beep_s": 0,
+        "silence_start_s": 0,
+        "silence_duration_s": 0
+      },
+      "sentence_exact": true,
+      "pass": true,
+      "audio_sha256": "b4e8373f2b38212c76d28fc3b21122ea027d475d5c7ad95aa1486106ecf2fd6b",
+      "video_sha256": "084f68c6dd0cdf44d2f6d4b09b1cad29470dc0bdfee0b18252a53ef490d87b3b"
+    },
+    {
+      "round": 2,
+      "sealed_expected": {
+        "round": 2,
+        "sentence": "The purple kettle hides behind nine wooden boxes.",
+        "beep_s": 9,
+        "silence_s": 15,
+        "flash_s": 2,
+        "number_s": 7,
+        "number": 85,
+        "cut_s": 13
+      },
+      "returned": {
+        "sentence": "The purple kettle hides behind nine wooden boxes.",
+        "beep_s": 8.7,
+        "silence_start_s": 14.4,
+        "silence_duration_s": 2.5
+      },
+      "seconds": 5.064,
+      "absolute_errors_s": {
+        "beep_s": 0.3000000000000007,
+        "silence_start_s": 0.5999999999999996,
+        "silence_duration_s": 0.5
+      },
+      "sentence_exact": true,
+      "pass": false,
+      "audio_sha256": "e694c7a5dd25318805972344b98aa193640916ab1c85eb631c04d3378a0147df",
+      "video_sha256": "5618fdfabd158042ccf114a639cbb92ef1537f2bf11af95e6e8377d2d0674dd3"
+    }
+  ],
+  "video_input": "Both localVideo requests rejected with -32600: unknown variant localVideo. Supported types: text, image, localImage, audio, localAudio, skill, mention.",
+  "moving_video_pass": false,
+  "capabilities_granted": []
+}

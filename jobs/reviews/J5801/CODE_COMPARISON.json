@@ -1,0 +1,29 @@
+{
+  "exit_code": 0,
+  "seconds": 195.341,
+  "tracked_diff_stat": " 00_Brand/Channel-Setup/tools/check_all.sh          |  1 +\n 00_Brand/Channel-Setup/tools/vo_check.py           | 36 +++++++++--\n .../02_Voiceover/J5677/meas.py                     | 21 +++---\n .../02_Voiceover/J5702/measure_local.py            | 74 ++++++++++++++--------\n 4 files changed, 92 insertions(+), 40 deletions(-)\n",
+  "untracked": "00_Brand/Channel-Setup/tools/test_vo_endpoint.py\n00_Brand/Channel-Setup/tools/vo_endpoint.py\n",
+  "new_files": [
+    {
+      "file": "00_Brand/Channel-Setup/tools/test_vo_endpoint.py",
+      "lines": 120
+    },
+    {
+      "file": "00_Brand/Channel-Setup/tools/vo_endpoint.py",
+      "lines": 107
+    }
+  ],
+  "total_insertions": 319,
+  "total_deletions": 40,
+  "base_commit": "db6a3b12",
+  "reference_commit": "8307524c",
+  "reference_diff": {
+    "files": 5,
+    "insertions": 1261,
+    "deletions": 8
+  },
+  "reference_tests": "15 endpoint plus 10 existing vo_check tests rerun: all pass",
+  "new_tests": "6 endpoint plus 10 existing vo_check tests independently rerun: all pass",
+  "reference_time": "13 minutes from recorded J5709 claim to done; not controlled model latency",
+  "comparison_caveat": "Different test suites and scope. New solution changes historical measurement scripts and mono review threshold; original preserves historical evidence and has broader gate/micro-fade tests. A smaller diff does not prove higher quality."
+}
