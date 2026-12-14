@@ -547782,7 +547782,7 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "cancelled",
+      "status": "open",
       "by": "",
       "since": "",
       "eta": "",
@@ -547844,35 +547844,21 @@
           "at": "2026-12-14T17:55Z",
           "by": "gemini",
           "what": "cancelled"
+        },
+        {
+          "at": "2026-12-14T17:55Z",
+          "by": "gemini",
+          "what": "reopened: Dependency satisfied: P3:06b v02 independently accepted in J5905 (HOS PR #1091 merged at 7dfb4c14); closing J5898"
         }
       ],
       "remaining_action": "Await independent Chief acceptance of J5905 (P3:06b v02) before closing J5898",
       "for": "gemini",
       "kind": "image",
       "plain": "Make two matching ether-inhaler stills (Morton with Abbott in the operating chair, and the inhaler on the marble table) from the accepted Morton entry start",
-      "progress": {
-        "step": 4,
-        "of": 5,
-        "at": "2026-12-14T15:07Z",
-        "by": "claudecode",
-        "plan": [
-          "Build briefs + driver copy",
-          "Pre-upload anchor (0 Creates)",
-          "Two zero-credit Creates",
-          "NAS copy + producer check",
-          "Draft HOS PR + park for Chief"
-        ],
-        "note": "NAS J5898_morton_globe_descendants_v01 sha-verified; draft HOS PR #1085. Flags: P3:06b globe likely 3 necks + Abbott rig"
-      },
       "taskKeys": [
         "HOS:011"
       ],
       "escalated_at": "2026-12-14T16:18Z",
-      "hold": {
-        "type": "dependency",
-        "condition": "Chief split ruling published (HOS PR #1087 merged at 33c68c94, jobs/reviews/J5898/CHIEF_REVIEW.md & STILL_DECISION.json): P4:05a v01 (260b811b) ACCEPTED as KEEP_START_ONLY; P3:06b v01 (ee1bcbd8) REJECTED/FIX (3-neck globe + Abbott right neck shown instead of left). Hold J5898 until bounded follow-up J5905 (P3:06b v02) is independently accepted as KEEP_START_ONLY. P3:07a/P3:08a/P3:08b remain NOT authorised; draft HOS PR #1085 stays OPEN/UNMERGED.",
-        "check_at": "2026-12-14T20:00:00Z"
-      },
       "rerouted_from": {
         "needs": "mini",
         "for": "claudecode",
