@@ -544418,9 +544418,14 @@
           "at": "2026-12-14T08:02Z",
           "by": "claudecode",
           "what": "step 1 of 3 done: J5832 was cancelled by Chief and superseded by J5834 (done, macbook-2): both MacBook slots resolve codex-cli 0.177.4 and codex debug models lists gpt-6.3-astra; receipt in open PR #1989 (head 4dbcaac93b), not yet Chief-reviewed. PR1986 still open."
+        },
+        {
+          "at": "2026-12-14T08:02Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: Recheck recorded on J5801 (wait --recheck J5866, check-at 14:00Z) with the J5834 evidence; worker cannot reopen."
         }
       ],
-      "remaining_action": "Record the recheck on J5801 and park the reopen for the Chief",
+      "remaining_action": "Chief to review PR #1989 and reopen J5801",
       "kind": "review",
       "recheck_of": "J5801",
       "due": "2026-12-14T09:00:35+00:00",
@@ -544434,7 +544439,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
         "at": "2026-12-14T08:02Z",
         "by": "claudecode",
@@ -544443,7 +544448,7 @@
           "Record recheck on J5801",
           "Park for Chief reopen"
         ],
-        "note": "J5832 was cancelled by Chief and superseded by J5834 (done, macbook-2): both MacBook slots resolve codex-cli 0.177.4 and"
+        "note": "Recheck recorded on J5801 (wait --recheck J5866, check-at 14:00Z) with the J5834 evidence; worker cannot reopen."
       }
     }
   ],
