@@ -1,5 +1,5 @@
 {
-  "next_id": 5898,
+  "next_id": 5899,
   "jobs": [
     {
       "id": "J0001",
@@ -547529,6 +547529,36 @@
       "for": "claudecode",
       "kind": "image",
       "plain": "Make one chloroform dining-room sibling still for Simpson, Keith, and Duncan from the accepted Simpson start"
+    },
+    {
+      "id": "J5898",
+      "title": "HOS 011 Morton+globe descendant starts P3:06b and P4:05a (from accepted P3:06a v02)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "J5747 Chief acceptance ruling (HOS PR #1083, jobs/reviews/J5747/CHIEF_REVIEW.md and STILL_DECISION.json on HOS origin/main). HOS 011 producer claudecode; independent non-producer Chief review required.\n\nCommission ONLY the two immediate P3:06a descendants unlocked by accepted P3:06a v02 (50162dd6):\n1. P3:06b (0.00-7.08 s, v02 source 4d26e56028633c78b124cd82755e3b83c1a9e33a0e6c795be792d7618db68a46; morton+abbott: Morton places the lateral valved transparent glass mouthpiece of the same two-necked globe to adult Edward Gilbert Abbott's lips as Abbott sits upright in the red-upholstered wooden operating chair).\n2. P4:05a (0.00-5.00 s, v02 source 300604462961774bb585c5f93318a268992d1bea7fcd75e19ac1c4aaedc8b1cd; globe: daylight marble table with blank pamphlets and sealed blank petitions piling beside the same two-necked glass globe as a gloved hand slams down a blank sheet).\n\nSTRICT SCOPE: 2 Creates maximum (1 per row), 0 retries, exact ZERO credits / GBP 0, existing HOS Flow Nano Banana 2.1 only. P3:07a, P3:08a and P3:08b remain STRICTLY NOT AUTHORISED until P3:06b (Abbott + red operating chair anchor) is independently accepted.\n\nDriver & Code Gate: Use Chief-accepted still_driver.py (9822355d569126256d01c4eaeb92f7f2c22f6c893e18830322aa49e3d8cc44ad, J5748 / HOS PR #1078) + base _mint_flow_v01_pass1.py (aa1a51166be7b09e5a9a5034741a1e98438e755ba5375d28f1394fc07202d1ec), keeping all persistence/fsync/recovery/Create-guard functions byte-identical (publish DRIVER_CONFIG_DIFF.patch + AST_CHECK.json with the J5747 Image-3 anchor slot + hash-pinned verbatim prompt + style-order assert pattern).\n\nInputs (exact_ref_count=True, 3 chips):\n- Image 1: 04_sunny_window_v01.jpg (cdb8b421fa121454bb62d9b6dfc1c782c7c95b1634d80c856bb95555cfdc4b45)\n- Image 2: 10_mint_jar_v01.jpg (311fe7b886f391eaabe32aabc0be1b1989e483dd814237c7095e3a118d423720)\n- Image 3: accepted P3_06a_start_v02.png (/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5747_morton_entry_v02/P3_06a_start_v02.png, sha256 50162dd6b97d67a3d0187291a2d09b061d82304fd1986b94eb738e282812048a, hash-verified before run; pre-upload with 0 Creates if not in Flow gallery).\nNever attach rejected P3:06a v01 (cc2161ec) or archive pixels (L0018234 comparison only). No paint patch.\n\nPrompt & Wrapper Locks:\n- Per J5746/J5747, rewrite wrapper line 1 explicitly per row to distinguish Images 1-2 (look-only house style) from Image 3 (P3_06a_start_v02.png): for P3:06b, Image 3 locks Morton's face/hair/chin-strap beard/same-day costume AND the two-necked clear glass globe (do not copy the doorway/corridor layout); for P4:05a, Image 3 locks ONLY the two-necked clear glass globe (do not copy Morton, people, or the doorway/room setting).\n- Start from full literal J5712 v03 prompts (f6866ed4) for P3:06b and P4:05a. Replace only the shorter v03 inhaler clause with the J5747 explicit transparent-flanged-glass-mouthpiece clause (clear glass globe, exactly TWO necks: top air inlet; lateral glass neck ending in a SHORT DARK VALVE COLLAR, and then as a SEPARATE piece extending beyond it a visibly TRANSPARENT FLANGED GLASS MOUTHPIECE with flared lip, NOT dark/opaque/trumpet; natural sea sponges damp with clear colourless liquid; no third neck, hose, tube, ring stand, mist or cloudiness).\n- Preserve full literal P3:06b Abbott spec (adult 21-year-old working-class Boston printer, clearly adult proportions, messy brown hair, clean-shaven, plain open-collared off-white linen shirt exposing LEFT neck, seated UPRIGHT in 1840s red-upholstered wooden operating chair, clear air, blank unlettered surfaces, J5684 reconstruction flags) and P4:05a spec (daylight marble table, blank unlettered pamphlets and sealed blank petitions piling beside the globe as a gloved hand slams down a blank sheet, one continuous composition, zero readable text/letters/numbers).\n\nGuards & Evidence: Shared writer lock; fresh Ultra/account, exact zero price (\"Generating will use 0 credits\"), x1/16:9/High, live balance, pending/liability/active reservations persisted IMMUTABLY BEFORE EACH Create. Unknown/nonzero controls or write failure stop without Create. Pre-Create gallery snapshot, exact one new media ID per Create, =s0 re-encode byte match, duplicate-byte rejection across all prior 011 still batches, exact detail prompt match. Save verified NAS copies in a new versioned NAS folder (<job_id>_morton_globe_descendants_v01), preserve all originals untouched, publish exact prompts/settings/receipts/producer check in a draft HOS PR, and park for independent non-producer Chief review.\n\nNo self-acceptance, no P3:07a/P3:08a/P3:08b, no video, no narration/source-window/public changes. Preserve J5717/J5729/J5895/J5897/J5668/J5669/J5678/J4643/J4644 and Ben watch holds.\n",
+      "ref": "J5747",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-14T14:35Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T14:35Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Generate P3:06b and P4:05a starts from accepted P3:06a v02 (50162dd6) within 2 zero-credit Creates and park for independent Chief review",
+      "for": "claudecode",
+      "kind": "image",
+      "plain": "Make two matching ether-inhaler stills (Morton with Abbott in the operating chair, and the inhaler on the marble table) from the accepted Morton entry start"
     }
   ],
   "focus": [
