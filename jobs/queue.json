@@ -551671,9 +551671,14 @@
           "at": "2026-12-14T23:44Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T23:44Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Draw pure-PIL blocking guide + prompt for P3:08b v05, copy to NAS with SHA check, and open draft HOS PR for Chief review",
+      "remaining_action": "reading J5945 Chief ruling and the J5932 guide kit",
       "due": "2026-12-16T12:00:00Z",
       "for": "claudecode",
       "kind": "chart",
@@ -551681,12 +551686,20 @@
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-14T23:44Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J5945 ruling + J5932 kit",
+          "Draw pure-PIL guide v05",
+          "Build prompts + checks",
+          "NAS copy + SHA verify",
+          "Draft HOS PR + desk post"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
