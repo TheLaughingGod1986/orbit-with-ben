@@ -1,5 +1,5 @@
 {
-  "next_id": 5891,
+  "next_id": 5892,
   "jobs": [
     {
       "id": "J0001",
@@ -529157,6 +529157,11 @@
           "at": "2026-12-14T04:39Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-14T09:00:00Z"
+        },
+        {
+          "at": "2026-12-14T12:42Z",
+          "by": "relay",
+          "what": "condition verification queued: J5891"
         }
       ],
       "remaining_action": "After J5668 acceptance: opening rows <=8 s, answer image by 5 s, music/end-screen shift, combined cue schedule, J5669 handoff",
@@ -529183,10 +529188,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET at 04:40Z 14 Dec (J5853, claudecode): J5668 still blocked (rechecked NOT MET 02:26Z via J5845, next check 08:30Z); HOS PR #1047 head 24237997 OPEN, 0 reviews; PR #1050 head 5cfd1f48 OPEN, 0 reviews (audio + downstream retime map; do not re-record); PR #1060 head e5afdfee OPEN, 0 reviews; J5748 next 10:00Z, J5737 next 10:15Z, J5744/J5734 blocked; J5752 and J5669 open. NAS 011 04_Generated-Clips newest is still J5743_squire_guide_v03 (13 Dec 08:40). No corrected cleared scene plates exist or are independently accepted. Reopen J5678 only after J5668 corrected cleared scene plates are independently accepted.",
-        "check_at": "2026-12-14T09:00:00Z",
+        "check_at": "2026-12-14T13:42:04+00:00",
         "last_recheck": "J5853",
         "checked_at": "2026-12-14T04:39:11+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5891"
       }
     },
     {
@@ -546792,6 +546798,37 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J5891",
+      "title": "Verify condition for J5678",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5678: NOT MET at 04:40Z 14 Dec (J5853, claudecode): J5668 still blocked (rechecked NOT MET 02:26Z via J5845, next check 08:30Z); HOS PR #1047 head 24237997 OPEN, 0 reviews; PR #1050 head 5cfd1f48 OPEN, 0 reviews (audio + downstream retime map; do not re-record); PR #1060 head e5afdfee OPEN, 0 reviews; J5748 next 10:00Z, J5737 next 10:15Z, J5744/J5734 blocked; J5752 and J5669 open. NAS 011 04_Generated-Clips newest is still J5743_squire_guide_v03 (13 Dec 08:40). No corrected cleared scene plates exist or are independently accepted. Reopen J5678 only after J5668 corrected cleared scene plates are independently accepted.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5678 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-14T12:42Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T12:42Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: After J5668 acceptance: opening rows <=8 s, answer image by 5 s, music/end-screen shift, combined cue schedule, J5669 handoff",
+      "kind": "review",
+      "recheck_of": "J5678",
+      "due": "2026-12-14T10:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
