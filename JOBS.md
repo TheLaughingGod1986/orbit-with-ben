@@ -114,6 +114,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5818 | mini | open | – | – | 020 thumbs · for codex · thumb · J5647: rebuild Jupiter and Andromeda challengers |  |
 | J5819 | mini | open (after J5818) | – | – | review · J5647: independent review of rebuilt Jupiter and Andromeda thumbnails |  |
 | J5825 | mini | blocked | claudecode | – | assembly · HOS Content Ops: implement database-free holding mode and hosted dry-run guard | https://github.com/TheLaughingGod1986/history-of-science/pull/1066#issuecomment-7681518385 |
+| J5845 | mini | open | – | – | review · Verify condition for J5668 |  |
+| J5846 | mini | open | – | – | review · Verify condition for J5718 |  |
 
 Recently finished:
 

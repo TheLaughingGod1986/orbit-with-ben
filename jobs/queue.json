@@ -1,5 +1,5 @@
 {
-  "next_id": 5845,
+  "next_id": 5847,
   "jobs": [
     {
       "id": "J0001",
@@ -528059,6 +528059,11 @@
           "at": "2026-12-13T18:10Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-13T23:00:00Z"
+        },
+        {
+          "at": "2026-12-14T02:15Z",
+          "by": "relay",
+          "what": "condition verification queued: J5845"
         }
       ],
       "remaining_action": "J5713: four starts accepted; await J5717/J5718/J5719 and independent J5720/J5721/J5722. All38 scene corrections still incomplete.",
@@ -528086,10 +528091,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET at 18:12Z (J5809, claudecode): J5717 (7 anchors) still blocked, waiting on J5729 (blocked); J5718 still blocked, superseded by J5752 four replacement stills (open, unclaimed); J5720 anchor review open; J5678 opening retime blocked (next check 22:30Z); J5744/J5748 blocked, J5747 open; J5669 acceptance open. No corrected scene window exists for all 38 rows and none is independently accepted. Reopen J5668 only after all 38 row deliverables/proposals exist and are independently accepted.",
-        "check_at": "2026-12-13T23:00:00Z",
+        "check_at": "2026-12-14T03:15:26+00:00",
         "last_recheck": "J5809",
         "checked_at": "2026-12-13T18:10:00+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5845"
       },
       "escalated_at": "2026-12-13T05:46Z"
     },
@@ -532448,6 +532454,11 @@
           "at": "2026-12-13T20:08Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-14T02:15:00Z"
+        },
+        {
+          "at": "2026-12-14T02:15Z",
+          "by": "relay",
+          "what": "condition verification queued: J5846"
         }
       ],
       "remaining_action": "Four starts accepted; four need J5734 geometry guides and independent review (PR1956)",
@@ -532473,10 +532484,11 @@
       "hold": {
         "type": "input",
         "condition": "SUPERSEDED, do not reopen (J5813, 20:1xZ, re-verified): Chief codex accepted the v02 geometry prep at 0a55c48c0d (J5737, 09:03Z) and queued J5752 as a NEW bounded commission for P4:08a P4:09a P5:07b P5:15a; its brief says it is not a restart of exhausted J5718. J5752 is still open and unclaimed. Since J5793 the J5737 ruling branch codex/j5737-chief-review IS on origin as draft PR #1976 (head 0a55c48c0d, open, unmerged); PR1959 (848565a16d) and PR1961 (ff3ed5da71) still open. Nothing for a worker to do on J5718. Chief to close it: jobs.py reopen J5718 then jobs.py done J5718 --note \"overtaken by J5752\" (or keep held until J5752 results land). Four accepted starts (P3:10a P4:07a P4:07b P5:09a) stay untouched.",
-        "check_at": "2026-12-14T02:15:00Z",
+        "check_at": "2026-12-14T03:15:26+00:00",
         "last_recheck": "J5813",
         "checked_at": "2026-12-13T20:08:35+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5846"
       },
       "escalated_at": "2026-12-13T07:34Z"
     },
@@ -542659,6 +542671,68 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J5845",
+      "title": "Verify condition for J5668",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5668: NOT MET at 18:12Z (J5809, claudecode): J5717 (7 anchors) still blocked, waiting on J5729 (blocked); J5718 still blocked, superseded by J5752 four replacement stills (open, unclaimed); J5720 anchor review open; J5678 opening retime blocked (next check 22:30Z); J5744/J5748 blocked, J5747 open; J5669 acceptance open. No corrected scene window exists for all 38 rows and none is independently accepted. Reopen J5668 only after all 38 row deliverables/proposals exist and are independently accepted.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5668 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-14T02:15Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T02:15Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: J5713: four starts accepted; await J5717/J5718/J5719 and independent J5720/J5721/J5722. All38 scene corrections still incomplete.",
+      "kind": "review",
+      "recheck_of": "J5668",
+      "due": "2026-12-13T18:00:00+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5846",
+      "title": "Verify condition for J5718",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5718: SUPERSEDED, do not reopen (J5813, 20:1xZ, re-verified): Chief codex accepted the v02 geometry prep at 0a55c48c0d (J5737, 09:03Z) and queued J5752 as a NEW bounded commission for P4:08a P4:09a P5:07b P5:15a; its brief says it is not a restart of exhausted J5718. J5752 is still open and unclaimed. Since J5793 the J5737 ruling branch codex/j5737-chief-review IS on origin as draft PR #1976 (head 0a55c48c0d, open, unmerged); PR1959 (848565a16d) and PR1961 (ff3ed5da71) still open. Nothing for a worker to do on J5718. Chief to close it: jobs.py reopen J5718 then jobs.py done J5718 --note \"overtaken by J5752\" (or keep held until J5752 results land). Four accepted starts (P3:10a P4:07a P4:07b P5:09a) stay untouched.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5718 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-14T02:15Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T02:15Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Four starts accepted; four need J5734 geometry guides and independent review (PR1956)",
+      "kind": "review",
+      "recheck_of": "J5718",
+      "due": "2026-12-14T03:15:26+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
