@@ -104,7 +104,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5869 | cloud | open | – | – | review · Weekly search research (History of Science): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J5870 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5895 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011: Four v04 guide-assisted replacement stills (v03 guides + guided prefix) | J5893 |
-| J5898 | mini | claimed | gemini | 2026-12-14T19:55Z | 011 picture · for gemini · image · HOS 011 Morton+globe descendant starts P3:06b and P4:05a (from accepted P3:06a v02) | J5747 |
 | J5909 | mini | open | – | – | for codex · review · Anaesthesia film: independent review of four v04 guide-assisted replacement start stills (HOS PR #1079) |  |
 | J5910 | mini | open | – | – | for codex · review · Anaesthesia film: independent review of two Morton-and-globe descendant start stills (P3:06b, P4:05a); the maker flags a third globe neck and the wrong neck shown on P3:06b (HOS PR #1085) |  |
 | J5911 | mini | open | – | – | for codex · review · Anaesthesia film: independent review of the corrected P3:06b v02 start still (two-neck globe, Abbott's left neck) (HOS PR #1089) |  |
