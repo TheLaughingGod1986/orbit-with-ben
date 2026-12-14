@@ -547848,24 +547848,29 @@
           "at": "2026-12-14T15:38Z",
           "by": "gemini",
           "what": "step 0 of 3 done: Claimed J5901; inspecting J5867 hold, J5871, PR #1994/#1995, worktree, and J5801"
+        },
+        {
+          "at": "2026-12-14T15:39Z",
+          "by": "gemini",
+          "what": "step 2 of 3 done: Verified PROVEN MET: PR #1995 (42ef4febb0 -> ebc3c078f5) & PR #1994 merged 09:43Z via J5871; 0 diff on main; J5801 done"
         }
       ],
-      "remaining_action": "Inspect J5867 publish condition, PR #1995 merge state, and J5801 closure",
+      "remaining_action": "Chief to release J5867 hold, close J5867 (PR #1995 merged) and close J5901",
       "kind": "review",
       "recheck_of": "J5867",
       "due": "2026-12-14T16:32:42+00:00",
       "due_kind": "condition-verification",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-14T15:38Z",
+        "at": "2026-12-14T15:39Z",
         "by": "gemini",
         "plan": [
           "Inspect J5867, J5871, PRs 1994/1995 and worktree",
           "Verify main ancestry, file hashes and J5801 state",
           "Park J5901 for Chief closeout and post report"
         ],
-        "note": "Claimed J5901; inspecting J5867 hold, J5871, PR #1994/#1995, worktree, and J5801"
+        "note": "Verified PROVEN MET: PR #1995 (42ef4febb0 -> ebc3c078f5) & PR #1994 merged 09:43Z via J5871; 0 diff on main; J5801 done"
       }
     }
   ],
