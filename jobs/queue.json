@@ -548739,9 +548739,14 @@
           "at": "2026-12-14T18:47Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T18:47Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J5909 as independent non-producer and elected acting Chief for J5895 / HOS PR #1079"
         }
       ],
-      "remaining_action": "Review the stills in HOS PR #1079, KEEP or FIX each, write REVIEW.md",
+      "remaining_action": "Verify HOS PR #1079 metadata, hashes, accounting and prerequisites",
       "due": "2026-12-15T12:00:00Z",
       "for": "gemini",
       "kind": "review",
@@ -548756,12 +548761,20 @@
       "model": "gemini-argon",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-14T18:47Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify PR #1079 hashes and accounting",
+          "Inspect 4 v04 stills vs canonical refs",
+          "Publish Chief ruling PR on HOS main",
+          "Close J5895/J5909 and queue follow-up"
+        ],
+        "note": "Claimed J5909 as independent non-producer and elected acting Chief for J5895 / HOS PR #1079"
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5910",
