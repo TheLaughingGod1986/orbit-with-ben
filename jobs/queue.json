@@ -551798,9 +551798,14 @@
           "at": "2026-12-14T23:58Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T23:58Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Check the chapters, sources and links on HOS videos",
+      "remaining_action": "Read HOS listings via Data API (delta vs J5554)",
       "kind": "listing",
       "backlog": "hos-live-listing-fixes",
       "rerouted_from": {
@@ -551813,12 +551818,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-14T23:58Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Data API read + analysis",
+          "Studio 9460 read",
+          "Compare vs J5554 + channel audit",
+          "Report and close"
+        ]
+      },
+      "taskKeys": [
+        "HOS:099"
+      ]
     },
     {
       "id": "J5948",
