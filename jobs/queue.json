@@ -1,5 +1,5 @@
 {
-  "next_id": 5850,
+  "next_id": 5851,
   "jobs": [
     {
       "id": "J0001",
@@ -543054,6 +543054,35 @@
       "taskKeys": [
         "HOS:137"
       ]
+    },
+    {
+      "id": "J5850",
+      "title": "HOS holding page: decide bounded hosted validation scope",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Following J5848 code approval and merge of HOS PR1068 at 2b599b4ee8b348e5f348d6663435a5b5fd22e4fd, decide a separate bounded Preview/Production validation plan for the database-free holding page. Read J5788, J5825 and J5848 evidence. Recheck current hosting state and existing pay-per-use caps without printing environment values. Decide whether existing free allowance and access permit a deployment; no paid usage or new provisioning is authorized. This decision job itself authorizes no deployment, environment change, real database connection/copy, OAuth/account action or publishing. If approved, queue one explicitly scoped execution with rollback and HTTP verification; keep git auto-deploy disabled. Future real-data hosting requires a separate read-auth gate. Do not reopen completed implementation J5825 for deployment work.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J5848",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-14T03:57Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T03:57Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS holding page: decide bounded hosted validation scope",
+      "kind": "chief",
+      "plain": "Decide how to check the hosted History of Science holding page safely"
     }
   ],
   "focus": [
