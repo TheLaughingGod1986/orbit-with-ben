@@ -115,10 +115,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5819 | mini | open (after J5818) | – | – | review · J5647: independent review of rebuilt Jupiter and Andromeda thumbnails |  |
 | J5825 | mini | blocked | claudecode | – | assembly · HOS Content Ops: implement database-free holding mode and hosted dry-run guard | https://github.com/TheLaughingGod1986/history-of-science/pull/1066#issuecomment-7681518385 |
 | J5848 | any | open (after J5829) | – | – | chief · Chief review of corrected HOS holding guard PR1068 |  |
-| J5849 | mini | claimed | claudecode | 2026-12-14T05:23Z | review · Verify condition for J3739 |  |
 
 Recently finished:
 
+- J5849 done: Verify condition for J3739 (done)
 - J5847 done: Verify condition for J5825 (done)
 - J5846 done: Verify condition for J5718 (Verified 14 Dec 02:22Z: J5718 remains SUPERSEDED/UNMET (nothing changed since J5813). J5752 still open/unclaimed after blocked J5737 (next check 04:00Z); OWB PR #1976 (draft, 0a55c48c0d), PR #1959 (848565a16d), PR #1961 (ff3ed5da71), PR #1956 (649ea59014) and HOS PR #1055 (draft, 456f740f5c) all OPEN/unmerged with 0 reviews; no J5752 NAS folder; four accepted starts untouched. Kept J5718 blocked with updated wait hold (recheck J5846, check_at 2026-12-14T08:30:00Z). No repo edits, no PR, 0 spend.)
 - J5845 done: Verify condition for J5668 (done)
@@ -128,4 +128,3 @@ Recently finished:
 - J5841 done: Backlog: QA sweep of the newest packs on both channels (picture_qa, polish_gate, music_gate) (Inventory since J5450 (11 Dec): OWB no new cut or pack (only Solar Orbiter dated-Short source assets). HOS 011 J5662 graphics_v05b + archive_composites_v10b (12 Dec) were ungated: picture_qa+polish_gate 5 PASS (4 chapter cards, Snow composite), 4 FAIL (P1_07a map noise; P2_07b and P4_06a timelines near-black; P3_09a ether-dome split-panel gutter) -> fix job J5842 (no spend). Silent plates, no music_gate. Outputs ~/_desk/J5841/out. Report #1775 7684595963)
 - J5840 done: Verify condition for J2040 (Condition NOT MET. Verified CLI 0.177.4, unchanged original eight allow-list hashes, new merge-refusal-only rule/docs, unchanged draft PR490 f521bcd3f1, and no fresh operator acceptance evidence in owner comments across all three repos since 12 Dec. J2040 input hold updated with --recheck J5840; next check 14 Dec 07:10Z. No security settings changed; J2007 not retried.)
 - J5839 done: Verify condition for J5771 (done)
-- J5838 done: Verify condition for J5435 (done)
