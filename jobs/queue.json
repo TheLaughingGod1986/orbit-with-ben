@@ -543559,10 +543559,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "macbook-2",
+      "since": "2026-12-14T05:35Z",
+      "eta": "2026-12-14T07:35Z",
       "created_by": "relay",
       "created_at": "2026-12-14T05:31Z",
       "result": "",
@@ -543571,13 +543571,26 @@
           "at": "2026-12-14T05:31Z",
           "by": "relay",
           "what": "added"
+        },
+        {
+          "at": "2026-12-14T05:35Z",
+          "by": "macbook-2",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Verify readiness: Chief to review PR #1929/#1941/#1980, authorize Slot 1 tmp_pack cleanup scope, and route J5651 off Codex --approve-for-me before re-running cleanup",
       "kind": "review",
       "recheck_of": "J5651",
       "due": "2026-12-14T06:31:17+00:00",
-      "due_kind": "condition-verification"
+      "due_kind": "condition-verification",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-14T05:35Z",
+        "by": "macbook-2",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [

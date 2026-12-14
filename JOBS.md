@@ -113,7 +113,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5818 | mini | open | – | – | 020 thumbs · for codex · thumb · J5647: rebuild Jupiter and Andromeda challengers |  |
 | J5819 | mini | open (after J5818) | – | – | review · J5647: independent review of rebuilt Jupiter and Andromeda thumbnails |  |
 | J5855 | mini | blocked | claudecode | – | assembly · HOS content-ops holding page: one Preview then Production deploy of 2b599b4e, HTTP-verified, with rollback (J5850) |  |
-| J5856 | macbook | open | – | – | review · Verify condition for J5651 |  |
+| J5856 | macbook | claimed | macbook-2 | 2026-12-14T07:35Z | review · Verify condition for J5651 |  |
 
 Recently finished:
 
