@@ -495636,9 +495636,14 @@
           "at": "2026-12-14T20:05Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-15T08:00:00Z"
+        },
+        {
+          "at": "2026-12-14T23:57Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-15T08:00:00Z"
         }
       ],
-      "remaining_action": "Wait for J5928 non-producer review of PR #1946 (f0207197bc) and Chief merge/enrollment before v03 render",
+      "remaining_action": "Complete the duration enrollment and builder merge before rendering the Pluto replacement",
       "kind": "assembly",
       "plain": "Repairing the ending and number graphic in the Pluto Short",
       "taskKeys": [
@@ -495658,12 +495663,9 @@
       },
       "escalated_at": "2026-12-13T07:55Z",
       "hold": {
-        "type": "input",
-        "condition": "J5928 independent non-producer review (open, for codex, due 2026-12-16T12:00Z) of OWB PR #1946 head f0207197bc and elected Chief local merge of PR #1946 + studio/terminal_loop_durations.json enrollment for 034_short05_pluto_reclassify_v03 before v03 render",
-        "check_at": "2026-12-15T08:00:00Z",
-        "last_recheck": "J5929",
-        "checked_at": "2026-12-14T20:05:10+00:00",
-        "checked_by": "gemini"
+        "type": "dependency",
+        "condition": "J5948 elected-Chief enrollment and local merge of accepted PR #1946 and exact-cut registry entry must finish before production. J5928 review ACCEPT at 01f355b81d; retain original three-step plan, no render until enrollment and merge.",
+        "check_at": "2026-12-15T08:00:00Z"
       }
     },
     {
