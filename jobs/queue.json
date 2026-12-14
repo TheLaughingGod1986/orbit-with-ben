@@ -551281,20 +551281,33 @@
           "at": "2026-12-14T22:32Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T22:33Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Build P3:08b v02 brief, pass AST/dry-run guards, mint 1 zero-credit still, verify NAS copy, and open draft HOS PR for Chief review",
+      "remaining_action": "Building the P3:08b v02 brief and driver from the J5924 kit",
       "for": "claudecode",
       "kind": "image",
       "plain": "Mint one zero-credit v02 start still for HOS 011 P3:08b fixing Warren's turn toward the tiers and Abbott's period 1846 linen neck dressing",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-14T22:32Z",
+        "of": 5,
+        "at": "2026-12-14T22:33Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Build v02 brief + driver",
+          "Dry run + AST check",
+          "Preupload + 1 Create",
+          "NAS copy + checks",
+          "Draft HOS PR + park"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5942",
