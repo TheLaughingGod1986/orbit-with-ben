@@ -114,11 +114,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5818 | mini | open | – | – | 020 thumbs · for codex · thumb · J5647: rebuild Jupiter and Andromeda challengers |  |
 | J5819 | mini | open (after J5818) | – | – | review · J5647: independent review of rebuilt Jupiter and Andromeda thumbnails |  |
 | J5850 | any | open (after J5848) | – | – | chief · HOS holding page: decide bounded hosted validation scope |  |
-| J5853 | mini | claimed | claudecode | 2026-12-14T06:35Z | review · Verify condition for J5678 |  |
 | J5854 | mini | claimed | codex | 2026-12-14T06:35Z | review · Verify condition for J5734 |  |
 
 Recently finished:
 
+- J5853 done: Verify condition for J5678 (NOT MET at 04:40Z: J5668 still blocked (next check 08:30Z); HOS PR #1047/#1050/#1060 OPEN, 0 reviews; NAS 011 04_Generated-Clips newest still J5743_squire_guide_v03. J5678 hold re-recorded (last_recheck J5853, aec147e602), next verification 2026-12-14T09:00Z.)
 - J5852 done: Verify condition for J5737 (done)
 - J5851 done: Verify condition for J5748 (done)
 - J5849 done: Verify condition for J3739 (done)
@@ -128,4 +128,3 @@ Recently finished:
 - J5845 done: Verify condition for J5668 (done)
 - J5844 done: Verify condition for J5729 (done)
 - J5843 done: Verify condition for J5730 (done)
-- J5842 done: HOS 011: Fix or rule four J5662 plates that fail picture_qa/polish_gate (J5841 sweep) (done)
