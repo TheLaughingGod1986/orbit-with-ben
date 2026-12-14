@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537, J5867, J5872.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537, J5867.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -117,11 +117,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5869 | cloud | open | – | – | review · Weekly search research (History of Science): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J5870 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5871 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5867 via Claude Code after privacy review (42ef4febb0) |  |
-| J5872 | mini | claimed | gemini | 2026-12-14T11:34Z | studio · Mosquito long 9YeKm3e2xto: post and pin its question comment (missed at launch) |  |
 | J5873 | any | claimed | claudecode | 2026-12-14T11:36Z | assembly · First-day check: flag a long that went live without its pinned question comment |  |
 
 Recently finished:
 
+- J5872 done: Mosquito long 9YeKm3e2xto: post and pin its question comment (missed at launch) (Posted PINNED_COMMENT_v01.txt verbatim (564 chars, sha256 ea4a515bf38e48c6cd02900fb1ceb9ba47158b7167e5736416a7f6fb37b2485e) as @FieldOrderHistory (UCu94mInMFosxu3W0H6jlI6Q) on 9YeKm3e2xto -> commentId UgwXrUMirO9eOxeqjKd4AaABAg (publishedAt 2026-12-14T09:37:06Z), pinned in FOH Studio CDP 9222 after Lesson-8 read-first reload (0 prior comments), verified exact text + channel author via Data API commentThreads readback (count=1) and Pinned by @FieldOrderHistory via signed-out youtubei/v1/next (no video playback), and logged via launch_check.py note 9YeKm3e2xto (channels/ww2/05_Analytics/launch/9YeKm3e2xto.json). Nothing else on the listing changed; £0.)
 - J5868 done: Verify condition for J4089 (Condition NOT met: J4089 stays blocked on a typed input wait (recheck J5868, next check 2026-12-17T09:00Z). Mini read-only YTA API at 09:05Z, data through 2026-12-11: iyvWYFP_ETA 23 Nov still 5v / 1 eng / 9m / 583s / 2,242.75% APV; lifetime 1,080v / 147m. Channel vs per-video watch-minute gaps persist with 0 view gap (23 Nov 16 vs 13m; last7 425/422/416m; last28 1,784/1,769/1,760m). Fifth unchanged read; closeout needs an independent Chief reconciliation ruling. Quarantine intact; no Studio writes; GBP0. Raw query result kept local in ~/_desk/J5868 (not committed).)
 - J5866 done: Verify condition for J5801 (Chief condition review complete. Accepted J5834 successor to cancelled J5832; PR1989 head 4dbcaac93b46375e9a5deb51e5bf541e2412d43e locally merged with studio role identity and GitHub merged state verified. Ruling jobs/reviews/J5866/REVIEW.md published at f0e37b9032. Both MacBook slot versions, exact catalogue, smoke tests, policy and pause restoration accepted; privacy tests 13/13 pass. J5801 reopened with current evidence to review PR1986 and finish cross-machine proposal; original due time and 3/4 progress retained. No capability or default routing change, no unrelated holds changed.)
 - J5865 done: Verify condition for J5730 (NOT MET, unchanged since J5843: J5748 independent acceptance of HOS PR1060 e5afdfeeb136 still missing (PR1060 OPEN 0 reviews, last update 13 Dec 09:17Z; PR1062 OPEN 0 reviews; no acceptance job queued, Chief to queue or run it); J5747 Morton v02 open, no Create; still acceptance not started. Recorded wait J5730 --recheck J5865, check 2026-12-14T14:10Z. No Create, no spend.)
@@ -131,4 +131,3 @@ Recently finished:
 - J5861 done: Field Order History channel totals read 2026-12-14 (Chief ACCEPTED: screenshot confirms Field Order History Lifetime totals of 2 subscribers and 19.1 all-watch hours at 2026-12-14T06:48:55Z. Full four-file diff reviewed; dated importer reproduced exact output; 22/22 field-order tests passed. PR #1992 verified MERGED on main at c5b472844a3619629989faf780d9d7569f6ddd4b with role identity and clean privacy scan. Eligible watch hours and existing film windows preserved. Follow-up: continue existing J3006 automatic daily totals read; no new task or external wait needed. No YouTube changes or spend.)
 - J5859 done: Verify condition for J5744 (Verified J5744 remains held for independent J5748 code acceptance. PR1061 publication met; PR1060 draft e5afdfeeb136 and PR1062 open 957fb597 have no acceptance. Exact driver 9822355d matches binding. Parent updated with recheck J5859, retry 14 Dec 10:00Z. HOS desk report 7690016763; no Create, spend or public changes.)
 - J5858 done: Verify condition for J5768 (done)
-- J5857 done: Verify condition for J5624 (done)
