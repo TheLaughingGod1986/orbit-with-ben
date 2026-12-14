@@ -541207,13 +541207,13 @@
       "stage": "",
       "after": "J5788",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-13T22:23Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T22:19Z",
-      "result": "parked for Chief: code review of HOS PR #1068 (head 006dc15d, J5788 Option A holding mode + hosted dry-run guard). Evidence in PR body: typecheck/lint clean; Vitest 336/336 on disposable loopback DB; check_all 11/11; DB-free build 0; DB-free probes / 200 holding, all restricted routes/methods 503 + Retry-After + no-store, no redirects, 0 DB connection attempts; configured mode unchanged. Not deployed; Preview/Production validation needs a separate scoped decision. Logs ~/_desk/J5825/evidence",
+      "result": "",
       "history": [
         {
           "at": "2026-12-13T22:19Z",
@@ -541274,36 +541274,19 @@
           "at": "2026-12-14T02:51Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-14T08:50:00Z"
+        },
+        {
+          "at": "2026-12-14T03:13Z",
+          "by": "codex",
+          "what": "reopened: Fresh PR1068 read: worker J5829 completed requested matcher correction at 319f94694bf45899dc3dd8a0c3cda2839ec4c47e (issuecomment-7681984720); exact-head CI must be rechecked during Chief review. Reopen for code review only, no deployment."
         }
       ],
       "remaining_action": "Await J5829 completion (CI checks on PR #1068 head 319f9469) and Chief code review before merge",
       "kind": "assembly",
       "plain": "Make the unused hosted History of Science app show a safe holding page",
-      "progress": {
-        "step": 3,
-        "of": 5,
-        "at": "2026-12-13T22:29Z",
-        "by": "claudecode",
-        "plan": [
-          "Read code",
-          "Holding guard + layout",
-          "Dry-run guard",
-          "Tests + checks",
-          "PR + Chief review"
-        ],
-        "note": "Run 1: DB-free / 200 holding, restricted 503 + Retry-After + no-store, 0 DB connections; 336/336 Vitest; configured mode"
-      },
       "taskKeys": [
         "HOS:000"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "PARTLY MET, so still UNMET (checked 14 Dec 02:55Z by claudecode, J5847): MET - HOS PR #1068 head 319f94694bf45899dc3dd8a0c3cda2839ec4c47e has all checks COMPLETED (tests, check x2, no-media, no-desk-close SUCCESS; reopen-desk SKIPPED); J5829 is done (22:50Z) with evidence issuecomment-7681984720. UNMET - no Chief (Codex) review or approval of the corrected head 319f9469 after REQUEST CHANGES issuecomment-7681861140: no later PR comment or review, no ruling on #99 or in git log. PR OPEN, not merged. No deployment. Next: Chief reviews 319f9469; if PASS, Chief runs jobs.py reopen J5825.",
-        "check_at": "2026-12-14T08:50:00Z",
-        "last_recheck": "J5847",
-        "checked_at": "2026-12-14T02:51:54+00:00",
-        "checked_by": "claudecode"
-      },
       "escalated_at": "2026-12-13T23:35Z"
     },
     {
