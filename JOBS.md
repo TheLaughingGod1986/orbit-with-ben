@@ -102,6 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5928 | mini | open | – | – | for codex · review · Pluto Short 5 repair: independent review of the v03 builder and its duration enrolment (OWB PR #1946) |  |
 | J5938 | mini | blocked | gemini | – | studio · OWB sleep film (13q4_EoLEN4): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5936 Step 2) | J5936 |
 | J5939 | mini | open (after J5936) | – | – | studio · OWB solar-wind Short (QEoYKIVvKBA): add live long title and URL to description line 1 (J5936) | J5936 |
+| J5940 | mini | open | – | – | review · Verify condition for J5624 |  |
 
 Recently finished:
 
