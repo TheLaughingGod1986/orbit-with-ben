@@ -543703,13 +543703,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-14T09:44Z",
-      "eta": "2026-12-14T11:44Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-14T04:44Z",
-      "result": "parked for Chief: brief premise wrong. Read-only Vercel API 05:00Z: the PREVIEW target carries 21 env vars (DATABASE_URL, DIRECT_URL, DATABASE_URL_UNPOOLED, PGHOST/PGUSER/PGPASSWORD/PGDATABASE, POSTGRES_*, NEON_*, PUBLISHING_DRY_RUN, operator password, token key; the J2704 Neon preview DB). A plain 'vercel' Preview of 2b599b4e would therefore boot in CONFIGURED mode against that DB, not holding mode, so step 1 cannot test the holding page without changing env (forbidden by the brief). Production has 0 env vars, so a prod deploy WOULD be holding mode. Done, £0, 0 deploys: exact-tree (07_Content-Ops identical at 319f9469 and 2b599b4e) DB-free build + holding-http-check holding = 282 passed / 0 failed, sentinel count 0 (logs ~/_desk/J5855/). Chief options: (a) allow a per-deployment override 'vercel deploy -e DATABASE_URL= -e DIRECT_URL=' for the Preview (my reading: needs CLI semantics check, and PG*/POSTGRES_* stay set); (b) accept the local sentinel run as the step-1 gate and go straight to 'vercel --prod' with immediate rollback to dpl_67ao5AXaWfQMehd3cyjGRNGWjdJF on any failed check (1 deploy); (c) run the Preview in configured mode against the preview Neon DB as a separate check. Recommend (b).",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J5855-production codex/J5855-deployment-receipt",
       "history": [
         {
           "at": "2026-12-14T04:44Z",
@@ -543770,6 +543770,11 @@
           "at": "2026-12-14T09:48Z",
           "by": "codex",
           "what": "step 3 of 3 done: Receipt committed in HOS 2682009d. One deploy failed before build; rollback returned 422 because old deployment already current. Alias API confirms old deployment; home and operator pages still 500. No second deploy or settings changes."
+        },
+        {
+          "at": "2026-12-14T09:49Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J5855-production codex/J5855-deployment-receipt"
         }
       ],
       "remaining_action": "Waiting for Claude to authorize a corrected repository-root deployment",
@@ -543791,7 +543796,12 @@
       "taskKeys": [
         "HOS:000"
       ],
-      "escalated_at": "2026-12-14T05:54Z"
+      "escalated_at": "2026-12-14T05:54Z",
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J5855-production codex/J5855-deployment-receipt",
+        "check_at": "2026-12-14T15:49:32+00:00"
+      }
     },
     {
       "id": "J5856",
