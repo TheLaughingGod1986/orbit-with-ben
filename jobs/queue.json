@@ -535600,21 +535600,34 @@
           "at": "2026-12-14T12:30Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T12:30Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Generate four new stills with fresh zero-price checks, then return them for independent review",
+      "remaining_action": "Read the J5737 ruling and v02 guides, prompts and checks",
       "for": "claudecode",
       "kind": "image",
       "plain": "Build four corrected surgery scene pictures from the checked geometry guides",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-14T12:30Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read ruling and inputs",
+          "Prepare driver and dry run",
+          "Make four stills",
+          "Check and publish to NAS and PR",
+          "Hand off for review"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5753",
