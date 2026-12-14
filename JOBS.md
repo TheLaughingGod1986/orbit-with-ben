@@ -92,7 +92,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5720 | mini | open (after J5717) | – | – | 011 picture · for codex · chief · HOS 011: Review seven character anchors before sibling starts | J5713 |
 | J5729 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011: Recover Long and correct Squire and Simpson anchors | J5717 |
 | J5730 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011: Three sibling starts from accepted Wells and Morton anchors | J5717 |
-| J5737 | mini | open | – | – | 011 picture · for claudecode · chart · HOS 011: Correct geometry guide contacts and pose | J5734 |
+| J5737 | mini | open | – | – | 011 picture · for gemini · chart · HOS 011: Correct geometry guide contacts and pose | J5734 |
 | J5739 | mini | blocked | codex | – | 015 upload · studio · FOH 015: assess completed 12-13 Dec stranger traffic after sparse seven-day read |  |
 | J5741 | cloud | open | – | – | assembly · J5650 follow-up: cloud fresh-clone acknowledgement before HOS writes |  |
 | J5744 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 Simpson white-cravat correction | J5742 |

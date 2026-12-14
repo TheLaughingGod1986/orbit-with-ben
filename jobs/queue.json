@@ -534413,15 +534413,27 @@
           "at": "2026-12-14T12:25Z",
           "by": "gemini",
           "what": "reopened: J5889 condition verified by elected acting Chief gemini: OWB PR #1976 (head 0a55c48c0dc1e55556fe02d2a926b89e87f69533) is MERGED on origin/main at fb3d8f9bdcf8da65ad1b16b7d6762ac3b5bfcd9f (2026-12-14T04:40:30Z); producer PR #1959 stays OPEN at 848565a16d; 18/18 NAS guide/script/prompt hashes and 3/3 canonical source hashes match CHIEF_HASH_CHECK.json. Reopening solely for immediate Chief closeout as done (not for rework)."
+        },
+        {
+          "at": "2026-12-14T12:25Z",
+          "by": "gemini",
+          "what": "rerouted to gemini: Chief closeout of accepted geometry-guide correction job J5737 (PR #1976 merged at fb3d8f9b)"
         }
       ],
       "remaining_action": "Merge the accepted geometry-guide review and close its original job",
-      "for": "claudecode",
+      "for": "gemini",
       "kind": "chart",
       "plain": "Correct the pose and equipment shapes in four surgery scene guides",
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "open",
+        "by": ""
+      }
     },
     {
       "id": "J5738",
