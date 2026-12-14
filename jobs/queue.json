@@ -550734,16 +550734,21 @@
           "at": "2026-12-14T21:19Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Lesson 8 read-first confirmed 1 published comment by @OrbitWithBen (Ugx6FLaVOGOg4gLXqwB4AaABAg), NOT pinned (no Pinned badge; 3-dot menu offers Pin)"
+        },
+        {
+          "at": "2026-12-14T21:23Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Re-pinned Ugx6FLaVOGOg4gLXqwB4AaABAg (perform_comment_action 200 STATUS_SUCCEEDED); Studio get_comments omits pinnedCommentBadge after reload (+19s/+100s), but Data API commentThreads (count=1) and 3 signed-out youtubei/v1/next checks (+1m/+2m/+2m12s) all confirm pinnedText='Pinned by @OrbitWithBen'"
         }
       ],
-      "remaining_action": "Re-pin Ugx6FLaVOGOg4gLXqwB4AaABAg in Studio (CDP 9223), wait ~10s, hard-reload and verify persistence",
+      "remaining_action": "Record launch_check.py note, post thread report, and close J5935",
       "due": "2026-12-14T23:30:00Z",
       "kind": "studio",
       "plain": "Re-pins the channel question comment on the Orbit sleep film and verifies it stays pinned",
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-14T21:19Z",
+        "at": "2026-12-14T21:23Z",
         "by": "gemini",
         "plan": [
           "Reload Studio comments and check pinned state",
@@ -550751,7 +550756,7 @@
           "Independent Data API and signed-out read-back",
           "Record launch_check note and report"
         ],
-        "note": "Lesson 8 read-first confirmed 1 published comment by @OrbitWithBen (Ugx6FLaVOGOg4gLXqwB4AaABAg), NOT pinned (no Pinned b"
+        "note": "Re-pinned Ugx6FLaVOGOg4gLXqwB4AaABAg (perform_comment_action 200 STATUS_SUCCEEDED); Studio get_comments omits pinnedComm"
       }
     }
   ],
