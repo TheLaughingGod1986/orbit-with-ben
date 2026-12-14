@@ -1,5 +1,5 @@
 {
-  "next_id": 5901,
+  "next_id": 5902,
   "jobs": [
     {
       "id": "J0001",
@@ -545298,6 +545298,11 @@
           "at": "2026-12-14T09:30Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J5867-chief-review codex/J5867-chief-review"
+        },
+        {
+          "at": "2026-12-14T15:32Z",
+          "by": "relay",
+          "what": "condition verification queued: J5901"
         }
       ],
       "remaining_action": "Read both worker model lists on the MacBook and record the exact installed IDs",
@@ -545323,7 +545328,8 @@
       "hold": {
         "type": "input",
         "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J5867-chief-review codex/J5867-chief-review",
-        "check_at": "2026-12-14T15:30:51+00:00"
+        "check_at": "2026-12-14T16:32:42+00:00",
+        "recheck_task": "J5901"
       }
     },
     {
@@ -547808,6 +547814,37 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J5901",
+      "title": "Verify condition for J5867",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5867: publish via Claude Code: /Volumes/MiniWork/scratch/J5867-chief-review codex/J5867-chief-review. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5867 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-14T15:32Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T15:32Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Read both worker model lists on the MacBook and record the exact installed IDs",
+      "kind": "review",
+      "recheck_of": "J5867",
+      "due": "2026-12-14T16:32:42+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
