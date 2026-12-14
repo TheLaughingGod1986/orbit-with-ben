@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5783 | mini | open | – | – | 023 sources · for codex · facts · `gpt-6-astra` · WW2 023 Seabees: independent v04 changed-line clearance |  |
 | J5784 | mini | open (after J5783) | – | – | 023 script · script · WW2 023 Seabees: align picture cues and consolidate cleared draft |  |
 | J5792 | mini | blocked | codex | – | thumb · J5790 FIX: complete HOS thumbnail audit evidence and correct comparisons |  |
-| J5801 | mini | blocked | claudecode | – | assembly · GPT 6.3 in Codex: read its exact id, smoke-test it, blind-test audio and video, compare on one code task, propose where it goes |  |
+| J5801 | mini | open | – | – | assembly · GPT 6.3 in Codex: read its exact id, smoke-test it, blind-test audio and video, compare on one code task, propose where it goes |  |
 | J5818 | mini | open | – | – | 020 thumbs · for codex · thumb · J5647: rebuild Jupiter and Andromeda challengers |  |
 | J5819 | mini | open (after J5818) | – | – | review · J5647: independent review of rebuilt Jupiter and Andromeda thumbnails |  |
 | J5867 | mini | blocked | codex | – | for codex · assembly · J5801 follow-up: read GPT 6.3 model list in both MacBook worker slots |  |
