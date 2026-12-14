@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5924 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 final Ether Dome descendant start P3:08b v01 (from accepted P3:06b v02 + P3:08a v02) | J5920 |
 | J5926 | mini | blocked | – | – | assembly · Archive the 17 stale History of Science reader copies to the NAS in the night window (Round-2 manifest) |  |
 | J5928 | mini | open | – | – | for codex · review · Pluto Short 5 repair: independent review of the v03 builder and its duration enrolment (OWB PR #1946) |  |
-| J5936 | mini | claimed | claudecode | 2026-12-14T22:28Z | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
+| J5936 | mini | blocked | claudecode | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 
 Recently finished:
 
