@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5869 | cloud | open | – | – | review · Weekly search research (History of Science): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J5870 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5895 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011: Four v04 guide-assisted replacement stills (v03 guides + guided prefix) | J5893 |
-| J5909 | mini | open | – | – | for gemini · review · `gemini-argon` · Anaesthesia film: independent review of four v04 guide-assisted replacement start stills (HOS PR #1079) |  |
+| J5909 | mini | claimed | gemini | 2026-12-14T20:47Z | for gemini · review · `gemini-argon` · Anaesthesia film: independent review of four v04 guide-assisted replacement start stills (HOS PR #1079) |  |
 | J5912 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 Abbott descendant starts P3:07a and P3:08a (from accepted P3:06b v02) | J5905 |
 | J5920 | mini | claimed | claudecode | 2026-12-14T20:43Z | 011 picture · for claudecode · image · HOS 011 Abbott descendant starts P3:07a v02 and P3:08a v02 (J5912 fixes from accepted P3:06b v02) | J5912 |
 
