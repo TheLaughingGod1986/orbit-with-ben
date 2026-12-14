@@ -107,7 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5895 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011: Four v04 guide-assisted replacement stills (v03 guides + guided prefix) | J5893 |
 | J5897 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 Simpson sibling start P5:05a (from accepted P5:04b v03) | J5744 |
 | J5898 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 Morton+globe descendant starts P3:06b and P4:05a (from accepted P3:06a v02) | J5747 |
-| J5901 | mini | claimed | gemini | 2026-12-14T17:33Z | review · Verify condition for J5867 |  |
+| J5901 | mini | blocked | gemini | – | review · Verify condition for J5867 |  |
 
 Recently finished:
 
