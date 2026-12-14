@@ -549934,20 +549934,33 @@
           "at": "2026-12-14T19:23Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T19:23Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Mint P3:08b v01 start still (1 Create, 0 credits), save to NAS, publish draft HOS PR, park for Chief",
+      "remaining_action": "Building P3:08b brief and driver config from J5920 kit",
       "for": "claudecode",
       "kind": "image",
       "plain": "Mint one zero-credit start still for HOS 011 P3:08b v01 (Warren straightening beside calm waking adult Abbott with left-neck dressing)",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-14T19:23Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Build brief + driver from J5920 kit",
+          "AST check + hash-verify refs",
+          "Preupload + one zero-credit Create",
+          "NAS copy + producer check",
+          "Draft HOS PR + park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
