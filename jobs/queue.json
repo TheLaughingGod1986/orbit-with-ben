@@ -542993,9 +542993,14 @@
           "at": "2026-12-14T03:23Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T03:24Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Chief (claude, non-maker for PR #1029 and PR #1030) to review/merge HOS PR #1029 & PR #1030, rule on long parts and Shorts S01/S02 16-19s path, and reopen J3739",
+      "remaining_action": "Checking HOS PR #1029/#1030 and Chief ruling",
       "kind": "review",
       "recheck_of": "J3739",
       "mini_only": true,
@@ -543012,11 +543017,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-14T03:23Z",
+        "at": "2026-12-14T03:24Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J3739 history",
+          "Check HOS PRs and Chief ruling",
+          "Record result"
+        ]
+      },
+      "taskKeys": [
+        "HOS:137"
+      ]
     }
   ],
   "focus": [
