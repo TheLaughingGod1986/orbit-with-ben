@@ -549251,9 +549251,14 @@
           "at": "2026-12-14T18:19Z",
           "by": "gemini",
           "what": "step 2 of 3 done: Live read-only YTA probe at 2026-12-14T18:16:46Z-18:16:47Z proved condition SATISFIED (channel rows 2026-12-01..2026-12-11 incl. 11 Dec = 38v/37 shorts; 9ETHUOUH5-A 5-11 Dec = 47 YT_SEARCH / 161 SHORTS / 1 YT_OTHER_PAGE = 209v, matching J5636 PR #1997 byte-for-byte)"
+        },
+        {
+          "at": "2026-12-14T18:20Z",
+          "by": "gemini",
+          "what": "step 3 of 3 done: Condition proven SATISFIED (18:16:46Z-18:16:47Z live YTA probe); cancelled duplicate J5618 as superseded by J5636/PR #1997; queued independent Chief review J5918"
         }
       ],
-      "remaining_action": "Reconciling J5618/J5636 overlap as Acting Chief (cancel duplicate J5618, queue Chief review for PR #1997) and closing J5917",
+      "remaining_action": "Done: J5618 condition verified SATISFIED, duplicate J5618 cancelled, and Chief review of PR #1997 queued as J5918",
       "kind": "review",
       "recheck_of": "J5618",
       "due": "2026-12-14T19:06:58+00:00",
@@ -549267,16 +549272,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-14T18:19Z",
+        "at": "2026-12-14T18:20Z",
         "by": "gemini",
         "plan": [
           "Read J5618 and sibling history",
           "Verify live YTA 2026-12-05..2026-12-11 data for 9ETHUOUH5-A",
           "Update J5618 state and finish J5917"
         ],
-        "note": "Live read-only YTA probe at 2026-12-14T18:16:46Z-18:16:47Z proved condition SATISFIED (channel rows 2026-12-01..2026-12-"
+        "note": "Condition proven SATISFIED (18:16:46Z-18:16:47Z live YTA probe); cancelled duplicate J5618 as superseded by J5636/PR #19"
       },
       "taskKeys": [
         "HOS:009"
