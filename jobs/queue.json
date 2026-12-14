@@ -545774,17 +545774,22 @@
           "at": "2026-12-14T10:24Z",
           "by": "claudecode",
           "what": "step 0 of 5 done: Claimed; main differs from approved 2b599b4 only by two receipt docs (J5855, J5876) - no app diff"
+        },
+        {
+          "at": "2026-12-14T10:25Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: Allowlist .vercelignore: CLI dry = 179 files / 1,274,344 bytes, all inside 07_Content-Ops, equals closed allowlist; 14 forbidden fixtures excluded and removed; build running in tmux J5881-build"
         }
       ],
-      "remaining_action": "Write the root .vercelignore allowlist and verify the CLI dry inventory",
+      "remaining_action": "Finish the DB-free build + holding check on the filtered file set, then receipt and PR",
       "due": "2026-12-14T18:00:00Z",
       "kind": "assembly",
       "plain": "Prepares a safe website upload that excludes film files and private settings",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-14T10:24Z",
+        "at": "2026-12-14T10:25Z",
         "by": "claudecode",
         "plan": [
           "Enumerate source + build inputs",
@@ -545793,7 +545798,7 @@
           "Local build/filter checks",
           "Receipt, PR, park for Chief"
         ],
-        "note": "Claimed; main differs from approved 2b599b4 only by two receipt docs (J5855, J5876) - no app diff"
+        "note": "Allowlist .vercelignore: CLI dry = 179 files / 1,274,344 bytes, all inside 07_Content-Ops, equals closed allowlist; 14 f"
       },
       "taskKeys": [
         "HOS:000"
