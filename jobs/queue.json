@@ -1,5 +1,5 @@
 {
-  "next_id": 5853,
+  "next_id": 5855,
   "jobs": [
     {
       "id": "J0001",
@@ -528967,6 +528967,11 @@
           "at": "2026-12-13T22:34Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-14T04:30:00Z"
+        },
+        {
+          "at": "2026-12-14T04:34Z",
+          "by": "relay",
+          "what": "condition verification queued: J5853"
         }
       ],
       "remaining_action": "After J5668 acceptance: opening rows <=8 s, answer image by 5 s, music/end-screen shift, combined cue schedule, J5669 handoff",
@@ -528993,10 +528998,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET at 22:35Z (J5826, gemini): J5668 still blocked (last rechecked NOT MET at 18:10Z via J5809, next check 23:00Z; HOS PR #1047 head 24237997 OPEN, 0 reviews); upstream HOS 011 chain remains incomplete (J5717, J5718 superseded by J5752, J5729, J5730, J5734 awaiting PR #1976 merge, J5737 PR #1976 OPEN, J5744, J5748 PR #1060 OPEN/0 reviews all blocked; J5720, J5747, J5752, J5669 open); NAS 04_Generated-Clips has no new corrected plates past J5743_squire_guide_v03 (08:40Z); HOS 011 air moved to Thu 24 Dec (ab38d40d). Audio (NAS 02_Voiceover/J5678/hos_011_vo_v02_j5678.wav, abb6d94b) + downstream retime map remain on HOS PR #1050 (head 5cfd1f48, OPEN; do not re-record). Reopen J5678 only after J5668 corrected cleared scene plates are independently accepted. Next check aligned after J5748/J5744 04:00Z gate at 2026-12-14T04:30:00Z.",
-        "check_at": "2026-12-14T04:30:00Z",
+        "check_at": "2026-12-14T05:34:45+00:00",
         "last_recheck": "J5826",
         "checked_at": "2026-12-13T22:34:21+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J5853"
       }
     },
     {
@@ -533885,6 +533891,11 @@
           "at": "2026-12-13T22:20Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-14T04:30:00Z"
+        },
+        {
+          "at": "2026-12-14T04:34Z",
+          "by": "relay",
+          "what": "condition verification queued: J5854"
         }
       ],
       "remaining_action": "Correct the four geometry guides in J5737, then independently review them",
@@ -533910,10 +533921,11 @@
       "hold": {
         "type": "input",
         "condition": "MET, Chief to close (J5823, 22:2xZ): J5737 corrected all three J5734 FIX items in v02 (PR1959 head 848565a1, OPEN). Codex as independent non-producer Chief ACCEPTED v02 in jobs/reviews/J5737/CHIEF_REVIEW.md at 0a55c48c0d; that commit is now on origin as PR1976 (codex/j5737-chief-review, head 0a55c48c, OPEN, not on main; PR1961 is a different J5734 review PR at ff3ed5da, also OPEN). Ruling line 19: J5734 not reopened, follow-up J5752 (open) carries the v03 stills, so J5734 is superseded with no rework left. Chief: merge PR1976, then jobs.py done J5734 --agent codex --note \"superseded by J5737 v02 ACCEPT 0a55c48c0d (PR1976) + J5752\" --git. All film holds stay as they are.",
-        "check_at": "2026-12-14T04:30:00Z",
+        "check_at": "2026-12-14T05:34:45+00:00",
         "last_recheck": "J5823",
         "checked_at": "2026-12-13T22:20:22+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5854"
       },
       "escalated_at": "2026-12-13T08:21Z"
     },
@@ -543276,6 +543288,68 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J5853",
+      "title": "Verify condition for J5678",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5678: NOT MET at 22:35Z (J5826, gemini): J5668 still blocked (last rechecked NOT MET at 18:10Z via J5809, next check 23:00Z; HOS PR #1047 head 24237997 OPEN, 0 reviews); upstream HOS 011 chain remains incomplete (J5717, J5718 superseded by J5752, J5729, J5730, J5734 awaiting PR #1976 merge, J5737 PR #1976 OPEN, J5744, J5748 PR #1060 OPEN/0 reviews all blocked; J5720, J5747, J5752, J5669 open); NAS 04_Generated-Clips has no new corrected plates past J5743_squire_guide_v03 (08:40Z); HOS 011 air moved to Thu 24 Dec (ab38d40d). Audio (NAS 02_Voiceover/J5678/hos_011_vo_v02_j5678.wav, abb6d94b) + downstream retime map remain on HOS PR #1050 (head 5cfd1f48, OPEN; do not re-record). Reopen J5678 only after J5668 corrected cleared scene plates are independently accepted. Next check aligned after J5748/J5744 04:00Z gate at 2026-12-14T04:30:00Z.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5678 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-14T04:34Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T04:34Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: After J5668 acceptance: opening rows <=8 s, answer image by 5 s, music/end-screen shift, combined cue schedule, J5669 handoff",
+      "kind": "review",
+      "recheck_of": "J5678",
+      "due": "2026-12-14T05:34:45+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5854",
+      "title": "Verify condition for J5734",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5734: MET, Chief to close (J5823, 22:2xZ): J5737 corrected all three J5734 FIX items in v02 (PR1959 head 848565a1, OPEN). Codex as independent non-producer Chief ACCEPTED v02 in jobs/reviews/J5737/CHIEF_REVIEW.md at 0a55c48c0d; that commit is now on origin as PR1976 (codex/j5737-chief-review, head 0a55c48c, OPEN, not on main; PR1961 is a different J5734 review PR at ff3ed5da, also OPEN). Ruling line 19: J5734 not reopened, follow-up J5752 (open) carries the v03 stills, so J5734 is superseded with no rework left. Chief: merge PR1976, then jobs.py done J5734 --agent codex --note \"superseded by J5737 v02 ACCEPT 0a55c48c0d (PR1976) + J5752\" --git. All film holds stay as they are.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5734 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-14T04:34Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T04:34Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Correct the four geometry guides in J5737, then independently review them",
+      "kind": "review",
+      "recheck_of": "J5734",
+      "due": "2026-12-14T05:34:45+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
