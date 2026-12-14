@@ -1,5 +1,5 @@
 {
-  "next_id": 5919,
+  "next_id": 5920,
   "jobs": [
     {
       "id": "J0001",
@@ -528411,6 +528411,11 @@
           "at": "2026-12-14T02:26Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-14T08:30:00Z"
+        },
+        {
+          "at": "2026-12-14T18:28Z",
+          "by": "relay",
+          "what": "condition verification queued: J5919"
         }
       ],
       "remaining_action": "J5713: four starts accepted; await J5717/J5718/J5719 and independent J5720/J5721/J5722. All38 scene corrections still incomplete.",
@@ -528438,10 +528443,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET at 02:27Z 14 Dec (J5845, claudecode): no change since J5809. J5717 (7 anchors) blocked, waiting on J5729 (blocked); J5718 blocked, superseded by J5752 four replacement stills (open, unclaimed); J5720 anchor review open; J5678 opening retime blocked; J5744/J5748 blocked, J5747 open; J5669 acceptance open. No corrected scene window exists for all 38 rows and none is independently accepted. Reopen J5668 only after all 38 row deliverables/proposals exist and are independently accepted.",
-        "check_at": "2026-12-14T08:30:00Z",
+        "check_at": "2026-12-14T19:28:47+00:00",
         "last_recheck": "J5845",
         "checked_at": "2026-12-14T02:26:18+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5919"
       },
       "escalated_at": "2026-12-13T05:46Z"
     },
@@ -549381,6 +549387,37 @@
         "HOS:009",
         "HOS:010"
       ]
+    },
+    {
+      "id": "J5919",
+      "title": "Verify condition for J5668",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5668: NOT MET at 02:27Z 14 Dec (J5845, claudecode): no change since J5809. J5717 (7 anchors) blocked, waiting on J5729 (blocked); J5718 blocked, superseded by J5752 four replacement stills (open, unclaimed); J5720 anchor review open; J5678 opening retime blocked; J5744/J5748 blocked, J5747 open; J5669 acceptance open. No corrected scene window exists for all 38 rows and none is independently accepted. Reopen J5668 only after all 38 row deliverables/proposals exist and are independently accepted.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5668 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-14T18:28Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T18:28Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: J5713: four starts accepted; await J5717/J5718/J5719 and independent J5720/J5721/J5722. All38 scene corrections still incomplete.",
+      "kind": "review",
+      "recheck_of": "J5668",
+      "due": "2026-12-13T18:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
