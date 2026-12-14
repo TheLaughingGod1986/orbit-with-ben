@@ -1,5 +1,5 @@
 {
-  "next_id": 5921,
+  "next_id": 5922,
   "jobs": [
     {
       "id": "J0001",
@@ -549590,6 +549590,37 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J5921",
+      "title": "HOS 011: v04 geometry guides and prompts for 3 remaining rows (P4:08a, P4:09a, P5:15a)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Authoritative J5895 / J5909 split Chief ruling by gemini (elected acting Chief, HOS PR #1095 merged at ea6d389b86f4f1489357c56486b7a45d9dda8064 on 14 December 2026):\n- P5:07b v04 (P5_07b_still_v04.png, sha256 5f9d1ba7ad0c799dfe7765aaa58d64d0a938cd1e782b754e737b9891ab270446) is ACCEPTED as KEEP_START_ONLY. DO NOT redraw a guide or prompt for P5:07b.\n- P4:08a (a82c0ef4), P4:09a (fd8b27fd), and P5:15a (e2646ccd) are REJECTED (FIX). Preserve all four v04 stills untouched on NAS (J5895_guided_stills_v04); NEVER attach any rejected v04 still as an input.\n\nRead HOS origin/main jobs/reviews/J5895/CHIEF_REVIEW.md and STILL_DECISION.json, plus OWB PR #1999 (fc77f5e2) draw_guides_v03.py / PROMPTS_v03.json / CHECKS_v03.md.\n\nNO GENERATION, NO FLOW ATTACHMENT, ZERO CREDITS, GBP 0. Preparation only for HOS 011 ONLY — THREE rows only: P4:08a, P4:09a, P5:15a.\n\n1. Pure PIL deterministic vector redraw (draw_guides_v04.py — zero image reads, zero external inputs, zero archive pixels, zero lettering on clean guides) saved to a NEW versioned NAS folder 04_Generated-Clips/<job_id>_geometry_guides_v04/ (clean + labelled PNGs, 1376x768 RGB, SHA-256 verified):\n- P4:08a & P4:09a:\n  (a) Eliminate the dark brown central vertical bar/stripe on the red-granite column that caused Flow to paint two separate shafts with a deep dark cleft (and twin base collars on P4:08a). Draw ONE continuous solid warm red-granite double-lobed monolith with only a soft subtle mid-tone crease and ONE unified stepped base collar — zero dark vertical stripe, zero notch, zero slit, zero twin column bases.\n  (b) Sculpt the seated Good Samaritan's draped stone robe silhouette unmistakably asymmetrically (matching DSC04197 a97f61e8): his viewer-RIGHT knee must rise clearly HIGH behind the youth's ribcage/hanging arm (forming a clear raised draped peak/ridge on the viewer's right), while his viewer-LEFT thigh/knee slopes visibly LOW down near the chamfered left slab corner. Remove the ambiguous symmetric grey trapezoid/stick silhouette that let Flow reverse the knees.\n  (c) Preserve the squat flat-sided octagonal oak-leaf frieze capital (zero volutes/bell), flat chamfered slab, kneeling youth (head viewer-right, continuous head/neck/shoulder), touching hands, and P4:08a wide park / P4:09a Option B blue-sky autumn-leaves framing.\n- P5:15a:\n  (a) Keep the boiler/bottle tight contact on one bench baseline, single brass nozzle body (horizontal steam pipe + vertical siphon ending inside one nozzle body), nozzle-tip spray origin, wooden handle, square cap, and far-right microscope.\n  (b) Position the white enamel instrument tray directly beneath the spray path on the EXACT SAME midground bench depth plane as the boiler and bottle (never pushed forward ahead of the spray plane) so the tight steep straight-ray cone lands 100% inside both tray rims onto the steel instruments, with completely clear air over the sunlit window sill, background bench, and past the tray's right rim.\n\n2. Build PROMPTS_v04.json and CHECKS_v04.md for ONLY these 3 rows (P4:08a, P4:09a, P5:15a):\n- Keep guided_style_lock (f64f0247) and verbatim J5737 anti-leakage suffix (15a9bea3) unchanged (do NOT edit shared base _flow_still_v01.py or _mint_flow_v01_pass1.py).\n- P4:08a & P4:09a prompts: reinforce ONE solid fused red-granite monolith shaft with ONE unified base (never two separate columns, never twin base collars, never a dark vertical groove/line) and unmistakable asymmetric knee heights (viewer-RIGHT knee clearly raised high behind the youth's ribs/arm; viewer-LEFT knee low near the left slab corner).\n- P5:15a prompt: explicitly BAN green leaves, mint jars, plants, or herb jars anywhere on the bench or window sill (blocking Style Ref 2 10_mint_jar_v01.jpg object leakage — plain clean wooden bench and bare sunlit window sill only, with at most plain blank clear/amber bottles far aside or none); require the white enamel tray directly beneath the spray on the same midground bench plane as the boiler/bottle so 100% of the tight narrow mist cone lands strictly inside the tray rims among the steel instruments, with zero mist or rays touching the window sill, background bench, or air past the tray's right rim.\n\n3. Preserve all originals, accepted starts (including newly accepted P5:07b v04 5f9d1ba7), v01/v02/v03 guides, v03/v04 stills, narration, source windows, and all J5717/J5729/J5912/J5920/P3:08b/J5668/J5669/J5678/J4643/J4644/Ben holds untouched. Direct visual check of all 3 clean+labelled v04 guides, return draw_guides_v04.py, GUIDES_v04.json, PROMPTS_v04.json, CHECKS_v04.md in a draft PR on HOS for independent non-producer Chief review BEFORE any Flow attachment or v05 still Create.\n",
+      "ref": "J5895",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-14T18:56Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T18:56Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Draw v04 clean/labelled guides for P4:08a, P4:09a, P5:15a and write PROMPTS_v04.json + CHECKS_v04.md in a draft HOS PR",
+      "due": "2026-12-15T12:00:00Z",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Prepare v04 clean geometry guides and prompts for the 3 remaining surgery stills (P4:08a, P4:09a, P5:15a; P5:07b accepted)"
     }
   ],
   "focus": [

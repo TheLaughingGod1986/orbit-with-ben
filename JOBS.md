@@ -106,6 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5909 | mini | claimed | gemini | 2026-12-14T20:47Z | for gemini · review · `gemini-argon` · Anaesthesia film: independent review of four v04 guide-assisted replacement start stills (HOS PR #1079) |  |
 | J5912 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 Abbott descendant starts P3:07a and P3:08a (from accepted P3:06b v02) | J5905 |
 | J5920 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 Abbott descendant starts P3:07a v02 and P3:08a v02 (J5912 fixes from accepted P3:06b v02) | J5912 |
+| J5921 | mini | open | – | – | 011 picture · for claudecode · assembly · HOS 011: v04 geometry guides and prompts for 3 remaining rows (P4:08a, P4:09a, P5:15a) | J5895 |
 
 Recently finished:
 
