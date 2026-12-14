@@ -549321,20 +549321,36 @@
           "at": "2026-12-14T18:21Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T18:22Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J5918 as acting Chief gemini; pulled OWB/HOS/WW2; inspected PR #1997 and J5917 probe"
         }
       ],
-      "remaining_action": "Audit OWB PR #1997 (3ace2ff21660) against J5636/J5618 checklist, rule on HOS Rule 41 and Learning 43, merge PR #1997, and post ruling on HOS desk #694",
+      "remaining_action": "Audit OWB PR #1997 diff, receipts, and LEARNINGS.md against J5636 and J5618 requirements",
       "due": "2026-12-15T18:00:00Z",
       "kind": "chief",
       "plain": "Chief review and ruling on the Newton Short's settled 7-day search test results (PR #1997)",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-14T18:21Z",
+        "of": 5,
+        "at": "2026-12-14T18:22Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read rules and inspect PR #1997",
+          "Audit receipts and LEARNINGS.md vs J5636 & J5618",
+          "Verify CI, privacy hygiene, and Chief status",
+          "Apply Chief ruling and merge PR #1997 if PASS",
+          "Post ruling to HOS #694 & OWB thread and close job"
+        ],
+        "note": "Claimed J5918 as acting Chief gemini; pulled OWB/HOS/WW2; inspected PR #1997 and J5917 probe"
+      },
+      "taskKeys": [
+        "HOS:008",
+        "HOS:009",
+        "HOS:010"
+      ]
     }
   ],
   "focus": [
