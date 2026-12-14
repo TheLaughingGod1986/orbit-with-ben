@@ -544965,9 +544965,14 @@
           "at": "2026-12-14T09:34Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T09:34Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done: Claimed J5872; read PINNED_COMMENT_v01.txt (3 lines)"
         }
       ],
-      "remaining_action": "Post and pin the Mosquito question comment from PINNED_COMMENT_v01.txt, read it back",
+      "remaining_action": "Inspect Studio 9223 and FOH Data API auth for 9YeKm3e2xto",
       "due": "2026-12-14T14:00:00Z",
       "kind": "studio",
       "plain": "Posts and pins the question comment on the Mosquito film, which was missed when it went live",
@@ -544977,9 +544982,16 @@
         "of": 3,
         "at": "2026-12-14T09:34Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read live comments in Studio and Data API",
+          "Post and pin PINNED_COMMENT_v01.txt as channel",
+          "Verify via Data API and Studio reload and record launch_check note"
+        ],
+        "note": "Claimed J5872; read PINNED_COMMENT_v01.txt (3 lines)"
+      },
+      "taskKeys": [
+        "WW2:006"
+      ]
     },
     {
       "id": "J5873",
