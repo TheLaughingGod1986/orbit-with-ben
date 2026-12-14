@@ -1,5 +1,5 @@
 {
-  "next_id": 5859,
+  "next_id": 5860,
   "jobs": [
     {
       "id": "J0001",
@@ -534707,6 +534707,11 @@
           "at": "2026-12-13T22:29Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-14T04:00:00Z"
+        },
+        {
+          "at": "2026-12-14T06:35Z",
+          "by": "relay",
+          "what": "condition verification queued: J5859"
         }
       ],
       "remaining_action": "Wait for independent non-producer Chief acceptance of J5754 repaired pre-Create receipt durability code (J5748) before making the Simpson v03 correction",
@@ -534724,10 +534729,11 @@
       "hold": {
         "type": "input",
         "condition": "Rechecked 2026-12-13T22:29Z by J5824 (gemini). Gate 2 MET: HOS PR #1061 (J5742 ruling, head 95a013f039) merged 2026-12-13T08:54:55Z as 077571d603 on HOS origin/main (46ceaf56). Gate 1 UNMET: J5748 remains blocked (codex, last rechecked by J5817 at 21:39Z, next check 2026-12-14T04:00:00Z) with no accepted code hash. HOS PR #1060 (J5754 repair, head e5afdfeeb136; jobs/reviews/J5743/still_driver.py SHA256 9822355d... matching J5754_BINDING.json, note producer comment cited df213a8e...; base _mint_flow_v01_pass1.py unchanged aa1a5116...) remains OPEN draft with 0 reviews and only the producer 09:17Z comment; HOS PR #1062 (codex J5748 FIX review 957fb597) remains OPEN with 0 reviews/comments; no acceptance commit, branch, open/claimed queue job, or desk (#7681528005) / thread (#7681551688) acceptance exists. Release J5744 only after independent non-producer Chief acceptance records the exact repaired driver/helper hashes. Aligned next check to J5748 at 2026-12-14T04:00:00Z. No Create, no Flow touched, GBP 0.",
-        "check_at": "2026-12-14T04:00:00Z",
+        "check_at": "2026-12-14T07:35:27+00:00",
         "last_recheck": "J5824",
         "checked_at": "2026-12-13T22:29:26+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J5859"
       }
     },
     {
@@ -543779,6 +543785,37 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J5859",
+      "title": "Verify condition for J5744",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5744: Rechecked 2026-12-13T22:29Z by J5824 (gemini). Gate 2 MET: HOS PR #1061 (J5742 ruling, head 95a013f039) merged 2026-12-13T08:54:55Z as 077571d603 on HOS origin/main (46ceaf56). Gate 1 UNMET: J5748 remains blocked (codex, last rechecked by J5817 at 21:39Z, next check 2026-12-14T04:00:00Z) with no accepted code hash. HOS PR #1060 (J5754 repair, head e5afdfeeb136; jobs/reviews/J5743/still_driver.py SHA256 9822355d... matching J5754_BINDING.json, note producer comment cited df213a8e...; base _mint_flow_v01_pass1.py unchanged aa1a5116...) remains OPEN draft with 0 reviews and only the producer 09:17Z comment; HOS PR #1062 (codex J5748 FIX review 957fb597) remains OPEN with 0 reviews/comments; no acceptance commit, branch, open/claimed queue job, or desk (#7681528005) / thread (#7681551688) acceptance exists. Release J5744 only after independent non-producer Chief acceptance records the exact repaired driver/helper hashes. Aligned next check to J5748 at 2026-12-14T04:00:00Z. No Create, no Flow touched, GBP 0.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5744 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-14T06:35Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T06:35Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for independent non-producer Chief acceptance of J5754 repaired pre-Create receipt durability code (J5748) before making the Simpson v03 correction",
+      "kind": "review",
+      "recheck_of": "J5744",
+      "due": "2026-12-14T07:35:27+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
