@@ -1,5 +1,5 @@
 {
-  "next_id": 5842,
+  "next_id": 5843,
   "jobs": [
     {
       "id": "J0001",
@@ -542420,6 +542420,35 @@
         ],
         "note": "OWB studio-live: only source assets for the 24 Dec Solar Orbiter dated Short (no render); Mini locals: no renders since "
       }
+    },
+    {
+      "id": "J5842",
+      "title": "HOS 011: Fix or rule four J5662 plates that fail picture_qa/polish_gate (J5841 sweep)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "HOS 011 (Surgery Before Anaesthesia): four J5662 repaired plates fail picture_qa and polish_gate (QA sweep J5841, 14 Dec 2026). Zero spend.\n\nNewest plates in studio-live .../011_Surgery-Before-Anaesthesia/07_Edit-Project/ (12 Dec, J5662, delivered with no gate output). Each was gated as a one-cut pack (cut list = the whole clip). Runner, cut lists, PICTURE_QA.md, review sheets and polish_gate.json are on the Mini in ~/_desk/J5841/out/<pack>/<stem>/ (summary.json lists them all).\n\nFAILs (picture_qa and polish_gate agree):\n1. J5662_graphics_v05b/P1_07a_cg_three_chapters_map.mp4 at 0:03: noise: grain 7.91 over structure 8.0, 8x-downscaled std 8.63 < 13.44 and edge 0.0206 < 0.0259\n2. J5662_graphics_v05b/P2_07b_cg_timeline_42yr.mp4 at 0:04: near-black: mean 43.49, p95 49.0\n3. J5662_graphics_v05b/P4_06a_cg_master_timeline.mp4 at 0:03: near-black: mean 45.75, p95 48.0\n4. J5662_archive_composites_v10b/P3_09a_arch_ether_dome_1847.mp4 at 0:03: split panel: vertical gutter at 0.159, horizontal gutter at 0.87\n\nPASS (both gates): P2_01_card_p02, P3_01_card_p03, P4_01_card_p04, P5_01_card_p05, P5_07a_arch_snow_chloroform_1858. No music_gate: these plates are silent.\n\nWhat the frames show (worker's view, not a ruling): 2 and 3 are gold-on-walnut timeline cards, so the dark house background is what trips near-black. 4 is the Southworth & Hawes 1847 daguerreotype in its gilt mat on the walnut ground, and the gutter detector seems to fire on the mat edge. 1 is the soft three-chapters map.\n\nDo one of these for each row: (a) rebuild the plate so it passes (lift the walnut base, sharpen or add structure to the map, or reframe the composite so there is no straight gutter), keeping J2659 locked timing and the J5662 manifest rows; or (b) if the plate is right as it is, ask the Chief for a reviewed-ok ruling (polish_gate/picture_qa --reviewed-ok) and record it. Re-run both gates on the result and add a v05c/v10c manifest. Do not change narration, cue timing or any other row. J4644 (the finished film build) should use the fixed or ruled plates.\n",
+      "ref": "J5662",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-14T01:29Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T01:29Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 011: Fix or rule four J5662 plates that fail picture_qa/polish_gate (J5841 sweep)",
+      "kind": "chart",
+      "plain": "Four HOS 011 graphic plates fail the picture gates: fix them or get a Chief ruling"
     }
   ],
   "focus": [
