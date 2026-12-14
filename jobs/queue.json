@@ -534978,20 +534978,33 @@
           "at": "2026-12-14T13:45Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T13:46Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Gates verified (J5748 ACCEPT 9822355d, J5742 on HOS main); brief = J5729 v02 with both cravat clauses replaced (sha 30b499b8); driver = accepted file + config-only diff, receipt functions byte-identical"
         }
       ],
-      "remaining_action": "Wait for independent non-producer Chief acceptance of J5754 repaired pre-Create receipt durability code (J5748) before making the Simpson v03 correction",
+      "remaining_action": "Dry run, then one zero-credit Create for P5:04b v03",
       "for": "claudecode",
       "kind": "image",
       "plain": "Fix the neckcloth in the Simpson surgery picture",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-14T13:45Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-14T13:46Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Gates + brief + driver",
+          "Dry run",
+          "One Create",
+          "NAS + draft PR"
+        ],
+        "note": "Gates verified (J5748 ACCEPT 9822355d, J5742 on HOS main); brief = J5729 v02 with both cravat clauses replaced (sha 30b4"
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5745",
