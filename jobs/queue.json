@@ -551024,15 +551024,20 @@
           "at": "2026-12-14T21:57Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Starting J5938: verifying authenticated API status and exact title of 13q4_EoLEN4 and vP1BbqZ_dnM against UPLOADS.json"
+        },
+        {
+          "at": "2026-12-14T21:58Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Authenticated YouTube Data API v3 read at 2026-12-14T21:58:07Z: 13q4_EoLEN4 public (4732 chars/4852 B, SHA aa282e5c, Step 1 PR #2004 applied live); vP1BbqZ_dnM still private (publishAt 2026-12-23T18:00:00Z, live title matches UPLOADS.json). Holding --type public for 2026-12-23T18:05:00Z."
         }
       ],
-      "remaining_action": "Query authenticated YouTube Data API v3 for 13q4_EoLEN4 and vP1BbqZ_dnM to check public hold condition",
+      "remaining_action": "Hold J5938 under typed public wait until vP1BbqZ_dnM reads privacyStatus=public after 2026-12-23T18:05:00Z, then restore Betelgeuse line with live title on 13q4_EoLEN4",
       "kind": "studio",
       "plain": "Restore the Betelgeuse link in the sleep film description with its live title once Betelgeuse goes public",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-14T21:57Z",
+        "at": "2026-12-14T21:58Z",
         "by": "gemini",
         "plan": [
           "Check YouTube Data API v3 live status",
@@ -551040,7 +551045,7 @@
           "Re-add Betelgeuse line with live title",
           "Verify readback, save receipts, reconcile records and open PR"
         ],
-        "note": "Starting J5938: verifying authenticated API status and exact title of 13q4_EoLEN4 and vP1BbqZ_dnM against UPLOADS.json"
+        "note": "Authenticated YouTube Data API v3 read at 2026-12-14T21:58:07Z: 13q4_EoLEN4 public (4732 chars/4852 B, SHA aa282e5c, Ste"
       },
       "taskKeys": [
         "OWB:029"
