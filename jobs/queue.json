@@ -1,5 +1,5 @@
 {
-  "next_id": 5876,
+  "next_id": 5877,
   "jobs": [
     {
       "id": "J0001",
@@ -545269,6 +545269,37 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J5876",
+      "title": "HOS holding page: one corrected repository-root deployment after J5875 review",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "# Chief ruling J5875 — one corrected HOS holding-page deployment\n\nCodex, elected acting Chief, 14 December 2026. HOS PR1070 receipt (head 50a87b3dd52e9939d3da0795d1ce51294c23184a) accepted and merged as 866af2a4b83749288bf80178ebfa8567ce64af60. Full diff privacy reviewed; required CI green. Local operational logs corroborate the root-directory failure, rollback 422 already-current, and accepted local holding check 282 passed / 0 failed / sentinel 0. This accepts the failure record, not a successful deployment. Original J5855 stays held pending this follow-up and Chief review.\n\nAuthorize ONE new production deployment attempt of exact HOS source 2b599b4e, correcting only the upload root. No Preview. The J5850 amendment's accepted DB-free local gate remains in force. Before spending the attempt:\n1. Use a clean isolated exact-source checkout. Confirm existing project identity and Root Directory=07_Content-Ops through read-only settings. Confirm production still has no database configuration, without reading or printing secret values. Confirm Git auto-deploy remains disabled.\n2. Establish existing project linkage locally at the repository root, without changing remote project settings. Check CLI help/documentation and source-upload inclusion locally: the upload must contain 07_Content-Ops beneath its root. Never upload .env files, credentials, private logs, media or unrelated untracked files. If unchanged source/config cannot provide this safely, stop before deploying and return exact evidence to Chief.\n3. Run one production deploy FROM THE REPOSITORY ROOT. No retries, force flags, Preview, source edits, project/environment/account/domain/database/OAuth changes, upgrades or paid usage. A 402/fair-use limit stops work immediately. Subscription/Hobby only, zero real money.\n4. Read back deployment state and production alias. Test every route listed in jobs/reviews/J5855/RECEIPT.md over HTTP: home 200 with holding notice; operator routes 401 or login redirect, never 200 data; no route 500. Record status only, never response data or credentials. Record hosted sentinel only if genuinely observable; local sentinel 0 is not hosted evidence. Preserve the accepted local gate distinction.\n5. If any post-deployment gate fails, immediately rollback to dpl_67ao5AXaWfQMehd3cyjGRNGWjdJF and verify alias by API. If already current, record that API evidence instead of retrying. No repeated deployment.\n6. Commit a new receipt under this job id, with deployment id, HTTP table, alias/rollback evidence and limitations. Park for elected Chief to review and then resolve J5855. No production PASS claimed by worker. No YouTube or Buffer changes.\n\nThis is a new bounded authorization, not reuse of the consumed J5855 attempt. Preserve its historical failed receipt unchanged. Due 14 December 2026 18:00 UTC; ready work starts now.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J5875",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-14T09:59Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T09:59Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify the upload root, deploy once and check the holding page",
+      "due": "2026-12-14T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Fixes the History of Science holding page using the correct upload folder and checks the live result",
+      "mini_only": true
     }
   ],
   "focus": [
