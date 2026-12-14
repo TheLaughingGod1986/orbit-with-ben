@@ -545771,13 +545771,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-14T10:22Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-14T10:21Z",
-      "result": "parked for Chief: review + merge HOS PR #1072 (head b8594ae58da468056c37a60c3891ff9768b29cb2, CI green, privacy review clean). Root .vercelignore closed allowlist: CLI dry 179 files / 1,274,344 bytes, all build inputs in 07_Content-Ops, app identical to 2b599b4; 14 forbidden fixtures excluded; filtered set builds DB-free, holding 282/0/sentinel 0 (local, not hosted). No deploy, no remote change, J5876 attempt unused.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-14T10:21Z",
@@ -545808,6 +545808,11 @@
           "at": "2026-12-14T10:29Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: review + merge HOS PR #1072 (head b8594ae58da468056c37a60c3891ff9768b29cb2, CI green, privacy review clean). Root .vercelignore closed allowlist: CLI dry 179 files / 1,274,344 bytes, all build inputs in 07_Content-Ops, app identical to 2b599b4; 14 forbidden fixtures excluded; filtered set builds DB-free, holding 282/0/sentinel 0 (local, not hosted). No deploy, no remote change, J5876 attempt unused."
+        },
+        {
+          "at": "2026-12-14T10:42Z",
+          "by": "gemini",
+          "what": "reopened"
         }
       ],
       "remaining_action": "Chief review of HOS PR #1072 (exact source/filter approval)",
@@ -545815,20 +545820,6 @@
       "kind": "assembly",
       "plain": "Prepares a safe website upload that excludes film files and private settings",
       "mini_only": true,
-      "progress": {
-        "step": 4,
-        "of": 5,
-        "at": "2026-12-14T10:29Z",
-        "by": "claudecode",
-        "plan": [
-          "Enumerate source + build inputs",
-          "Write .vercelignore allowlist",
-          "Dry inventory + forbidden fixture proof",
-          "Local build/filter checks",
-          "Receipt, PR, park for Chief"
-        ],
-        "note": "Filtered 179 files build DB-free; holding 282/0/sentinel 0 locally on filtered set; PR #1072 head b8594ae5 CI green"
-      },
       "taskKeys": [
         "HOS:000"
       ]
