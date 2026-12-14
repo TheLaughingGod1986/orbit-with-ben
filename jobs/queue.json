@@ -549683,13 +549683,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-14T19:01Z",
-      "eta": "2026-12-14T21:01Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-14T19:00Z",
-      "result": "",
+      "result": "Condition NOT MET (verified 14 Dec ~19:04Z); J3729 stays blocked via jobs.py wait (type=input, recheck=J5922, check_at=2026-12-21T19:00:00Z). (1) UNMET: ww2 studio/RULES.md Rule 1 (main 6828689) still pauses new FOH Shorts; J4101 closed 10 Dec 19:47Z (jobs/reviews/J4101/REVIEW.md) with verdict channel-level problem (004: 6, 005: 28, 015: 52 48h impr vs pilots 1,561/1,044); Ben chose Mosquito (12 Dec) + Stuka (15 Dec) test then J5380 growth strategy review (date-held to 19 Dec 07:30Z, due Mon 21 Dec 18:00 London), explicitly keeping the Shorts pause until J5380; both pilot 7d Short reads also closed failed 0/10 (002-S1 J4105/J4740; 001-S1 J3648/J5049 closed 8 Dec). (2) UNMET: prerequisite narration J3559 (--after J3559) stays blocked to 2026-12-15T12:00:00Z (J5914 recheck 14 Dec 18:12Z); 017 status.json vo=todo and studio-live/ww2/02_Video-Projects/017_* has only 03_Picture (no 02_Voiceover). (3) UNMET: parent WW2:017 stays 3/6 fail with air=null (scores.json updatedAt 2026-12-12T19:21Z, 7 Dec score pearl harbor 1,248,578/mo, comp 60 > 50, busy 4.9/d; scorecard.py confirms 3/6 fail; 0 open OWB/WW2 PRs for 017). (4) STALE BRIEF: Mon 7 Dec 12:30 London anniversary slot, Sat 5 Dec watch, and Tue 8 Dec long link all passed/invalid. Queue-only update; no PR, £0 spend, no YouTube/schedule/NAS changes.",
       "history": [
         {
           "at": "2026-12-14T19:00Z",
@@ -549720,6 +549720,11 @@
           "at": "2026-12-14T19:04Z",
           "by": "macbook-2",
           "what": "step 3 of 4 done"
+        },
+        {
+          "at": "2026-12-14T19:04Z",
+          "by": "macbook-2",
+          "what": "done: Condition NOT MET (verified 14 Dec ~19:04Z); J3729 stays blocked via jobs.py wait (type=input, recheck=J5922, check_at=2026-12-21T19:00:00Z). (1) UNMET: ww2 studio/RULES.md Rule 1 (main 6828689) still pauses new FOH Shorts; J4101 closed 10 Dec 19:47Z (jobs/reviews/J4101/REVIEW.md) with verdict channel-level problem (004: 6, 005: 28, 015: 52 48h impr vs pilots 1,561/1,044); Ben chose Mosquito (12 Dec) + Stuka (15 Dec) test then J5380 growth strategy review (date-held to 19 Dec 07:30Z, due Mon 21 Dec 18:00 London), explicitly keeping the Shorts pause until J5380; both pilot 7d Short reads also closed failed 0/10 (002-S1 J4105/J4740; 001-S1 J3648/J5049 closed 8 Dec). (2) UNMET: prerequisite narration J3559 (--after J3559) stays blocked to 2026-12-15T12:00:00Z (J5914 recheck 14 Dec 18:12Z); 017 status.json vo=todo and studio-live/ww2/02_Video-Projects/017_* has only 03_Picture (no 02_Voiceover). (3) UNMET: parent WW2:017 stays 3/6 fail with air=null (scores.json updatedAt 2026-12-12T19:21Z, 7 Dec score pearl harbor 1,248,578/mo, comp 60 > 50, busy 4.9/d; scorecard.py confirms 3/6 fail; 0 open OWB/WW2 PRs for 017). (4) STALE BRIEF: Mon 7 Dec 12:30 London anniversary slot, Sat 5 Dec watch, and Tue 8 Dec long link all passed/invalid. Queue-only update; no PR, £0 spend, no YouTube/schedule/NAS changes."
         }
       ],
       "remaining_action": "Recording unmet condition hold on J3729 and closing J5922",
