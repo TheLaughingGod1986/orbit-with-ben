@@ -115,7 +115,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5869 | cloud | open | – | – | review · Weekly search research (History of Science): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J5870 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5876 | mini | blocked | codex | – | assembly · HOS holding page: one corrected repository-root deployment after J5875 review |  |
-| J5883 | mini | open | – | – | assembly · HOS holding page: one root deploy of a71adaae after J5881 filter review |  |
+| J5883 | mini | open | – | – | for gemini · assembly · HOS holding page: one root deploy of a71adaae after J5881 filter review |  |
 
 Recently finished:
 
