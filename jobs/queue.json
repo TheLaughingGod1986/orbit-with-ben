@@ -1,5 +1,5 @@
 {
-  "next_id": 5872,
+  "next_id": 5874,
   "jobs": [
     {
       "id": "J0001",
@@ -544918,6 +544918,66 @@
       "kind": "assembly",
       "publish_key": "owb@42ef4febb0",
       "mini_only": true
+    },
+    {
+      "id": "J5872",
+      "title": "Mosquito long 9YeKm3e2xto: post and pin its question comment (missed at launch)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Ben, 14 Dec 09:28 (Studio screenshot): the Mosquito long has 0 comments, while Higgins Boat and St Nazaire each show their pinned question. Cause: J3946 (public-state check and pinned comment) was cancelled on 3 Dec when the film was held, with \"re-queue if it ever gets a new date\", and it was not re-queued when J5112 scheduled it for 12 Dec.\nDo (Field Order History Studio, read first):\n1. Reload 9YeKm3e2xto in Studio and read its comments and any pinned comment (lesson 8). If a channel comment is already pinned, change nothing and record it.\n2. Post, as the channel, the text of ww2-channel 02_Video-Projects/006_De-Havilland-Mosquito-Plywood-Balsa-Bomber/11_Upload-Package/PINNED_COMMENT_v01.txt exactly (question, blank line, Sources line), then pin it.\n3. Read back with the Data API (commentThreads for the video): the comment is there, by the channel, pinned in Studio. Record the comment id on this job and a line with launch_check.py note 9YeKm3e2xto.\nNever play the public video; nothing else on the listing changes. £0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-14T09:31Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T09:31Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Post and pin the Mosquito question comment from PINNED_COMMENT_v01.txt, read it back",
+      "due": "2026-12-14T14:00:00Z",
+      "kind": "studio",
+      "plain": "Posts and pins the question comment on the Mosquito film, which was missed when it went live",
+      "urgent": 5
+    },
+    {
+      "id": "J5873",
+      "title": "First-day check: flag a long that went live without its pinned question comment",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Follow-up to the Mosquito miss (14 Dec): a long went live with no pinned question because the job that posts it was cancelled while the film was held and never re-queued.\nMake it impossible to miss again, in scripts/launch_check.py:\n- The 6-hour first-day check of a LONG on any channel records whether a pinned comment from the channel exists (the worker reads it in Studio; add a `--pinned yes|no` field to `record`, stored on the reading). `judge` reports 'no pinned question' as a FAULT, so it is parked for the Chief the same day. Shorts are exempt (Orbit's Never list forbids pinned comments on Shorts).\n- Update the first-day job text that launch_check queues so the worker checks it.\n- Tests in test_launch_check.py for long yes/no and Short exempt.\nPR to main; the Chief merges. £0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-14T09:31Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T09:31Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Add a pinned-comment field to the 6-hour check, report a missing one as a fault, add tests, open a PR",
+      "kind": "assembly",
+      "plain": "Makes the 6-hour check notice when a film goes live without its pinned question"
     }
   ],
   "focus": [

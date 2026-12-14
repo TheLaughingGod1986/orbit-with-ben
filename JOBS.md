@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537, J5867.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537, J5867, J5872.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -117,6 +117,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5869 | cloud | open | – | – | review · Weekly search research (History of Science): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J5870 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5871 | mini | open | – | – | for claudecode · assembly · Publish J5867 via Claude Code after privacy review (42ef4febb0) |  |
+| J5872 | mini | open | – | – | studio · Mosquito long 9YeKm3e2xto: post and pin its question comment (missed at launch) |  |
+| J5873 | any | open | – | – | assembly · First-day check: flag a long that went live without its pinned question comment |  |
 
 Recently finished:
 
