@@ -1,5 +1,5 @@
 {
-  "next_id": 5848,
+  "next_id": 5849,
   "jobs": [
     {
       "id": "J0001",
@@ -542898,6 +542898,35 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J5848",
+      "title": "Chief review of corrected HOS holding guard PR1068",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Review HOS PR1068 exact corrected head 319f94694bf45899dc3dd8a0c3cda2839ec4c47e after J5829, against Chief request changes issuecomment-7681861140. Read full diff and tests, verify unchanged owner/main/head and CI, independently validate the corrected guard. Decide code merge as elected Chief; no deployment, provisioning, environment/account changes, publishing or spend. Update original J5825 with decision and queue any separately scoped next action.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J5829",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-14T03:15Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T03:15Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Chief review of corrected HOS holding guard PR1068",
+      "kind": "chief",
+      "plain": "Review the repaired holding page for the hosted History of Science app"
     }
   ],
   "focus": [
