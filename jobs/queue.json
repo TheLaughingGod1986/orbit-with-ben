@@ -550241,13 +550241,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-14T20:01Z",
-      "eta": "2026-12-14T22:01Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-14T19:57Z",
-      "result": "",
+      "result": "UNMET: J5301 is done (PR #1938 merged 2026-12-13T04:51Z), but J5928 (independent non-producer review of OWB PR #1946 head f0207197bc, for codex, due 2026-12-16T12:00Z) is still open, PR #1946 is OPEN/unmerged, and studio/terminal_loop_durations.json is empty. Kept J5302 blocked with input hold (--recheck J5929, next check 2026-12-15T08:00:00Z). Zero spend/media/schedule changes.",
       "history": [
         {
           "at": "2026-12-14T19:57Z",
@@ -550283,6 +550283,11 @@
           "at": "2026-12-14T20:05Z",
           "by": "gemini",
           "what": "step 3 of 3 done: Recorded unmet input hold on J5302 (--recheck J5929, check_at 2026-12-15T08:00:00Z) pending J5928 review and PR #1946/registry merge"
+        },
+        {
+          "at": "2026-12-14T20:05Z",
+          "by": "gemini",
+          "what": "done: UNMET: J5301 is done (PR #1938 merged 2026-12-13T04:51Z), but J5928 (independent non-producer review of OWB PR #1946 head f0207197bc, for codex, due 2026-12-16T12:00Z) is still open, PR #1946 is OPEN/unmerged, and studio/terminal_loop_durations.json is empty. Kept J5302 blocked with input hold (--recheck J5929, next check 2026-12-15T08:00:00Z). Zero spend/media/schedule changes."
         }
       ],
       "remaining_action": "Finished J5929 verification; closing job and posting thread report",
