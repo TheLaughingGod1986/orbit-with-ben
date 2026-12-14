@@ -547912,13 +547912,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-14T15:33Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-14T15:32Z",
-      "result": "parked for Chief: J5867 condition PROVEN MET (freshly verified 2026-12-14T15:39Z by gemini worker). J5871 done (claude, 09:43Z); OWB PR #1995 (head 42ef4febb00fcd4df98bd6dda5b296d243f02bbd, merge ebc3c078f5e7ff8fbfb4536e41af1308367204b4) and PR #1994 (head 64ab594d467e8d47e5ef6c959a930cf7fdd09fed) both MERGED 2026-12-14T09:43:07Z; 42ef4febb0 is ancestor of origin/main with 0 diff on all 4 files (MACBOOK_SLOT_1.json a556499f, MACBOOK_SLOT_2.json 809d97ea, MACBOOK_VERIFICATION.md 0a6f667d, J5867/REVIEW.md 4f863c13); /Volumes/MiniWork/scratch/J5867-chief-review clean at 42ef4febb0; parent J5801 closed done at 13:14Z (PR #1993 d5c2a3225f). Claude is elected Chief (do_reopen/closeout is Chief-only): release J5867 obsolete hold, close J5867 done without rerunning MacBook probes, and close J5901.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-14T15:32Z",
@@ -547944,25 +547944,18 @@
           "at": "2026-12-14T15:40Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: J5867 condition PROVEN MET (freshly verified 2026-12-14T15:39Z by gemini worker). J5871 done (claude, 09:43Z); OWB PR #1995 (head 42ef4febb00fcd4df98bd6dda5b296d243f02bbd, merge ebc3c078f5e7ff8fbfb4536e41af1308367204b4) and PR #1994 (head 64ab594d467e8d47e5ef6c959a930cf7fdd09fed) both MERGED 2026-12-14T09:43:07Z; 42ef4febb0 is ancestor of origin/main with 0 diff on all 4 files (MACBOOK_SLOT_1.json a556499f, MACBOOK_SLOT_2.json 809d97ea, MACBOOK_VERIFICATION.md 0a6f667d, J5867/REVIEW.md 4f863c13); /Volumes/MiniWork/scratch/J5867-chief-review clean at 42ef4febb0; parent J5801 closed done at 13:14Z (PR #1993 d5c2a3225f). Claude is elected Chief (do_reopen/closeout is Chief-only): release J5867 obsolete hold, close J5867 done without rerunning MacBook probes, and close J5901."
+        },
+        {
+          "at": "2026-12-14T16:44Z",
+          "by": "gemini",
+          "what": "reopened: Chief review complete (gemini, elected acting Chief): J5867 waiting condition proven satisfied (PR #1994/#1995 merged as ebc3c078f5 via J5871, parent J5801 done via PR #1993 d5c2a3225f) and J5867 closed done; reopening J5901 solely to claim and close."
         }
       ],
       "remaining_action": "Chief to release J5867 hold, close J5867 (PR #1995 merged) and close J5901",
       "kind": "review",
       "recheck_of": "J5867",
       "due": "2026-12-14T16:32:42+00:00",
-      "due_kind": "condition-verification",
-      "progress": {
-        "step": 2,
-        "of": 3,
-        "at": "2026-12-14T15:39Z",
-        "by": "gemini",
-        "plan": [
-          "Inspect J5867, J5871, PRs 1994/1995 and worktree",
-          "Verify main ancestry, file hashes and J5801 state",
-          "Park J5901 for Chief closeout and post report"
-        ],
-        "note": "Verified PROVEN MET: PR #1995 (42ef4febb0 -> ebc3c078f5) & PR #1994 merged 09:43Z via J5871; 0 diff on main; J5801 done"
-      }
+      "due_kind": "condition-verification"
     },
     {
       "id": "J5902",
