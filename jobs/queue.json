@@ -548912,10 +548912,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-14T19:21Z",
+      "eta": "2026-12-14T21:21Z",
       "created_by": "gemini",
       "created_at": "2026-12-14T17:56Z",
       "result": "",
@@ -548974,6 +548974,11 @@
           "at": "2026-12-14T19:21Z",
           "by": "gemini",
           "what": "reopened: Dependency satisfied: P3:07a v02 (185aa2a7) and P3:08a v02 (a2172c31) independently accepted in J5920 (HOS PR #1097 merged at b63b2923); closing J5912"
+        },
+        {
+          "at": "2026-12-14T19:21Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Waiting on J5920 (P3:07a v02 + P3:08a v02) independent Chief acceptance; close J5912 only after both v02 stills are accepted",
@@ -548990,6 +548995,14 @@
         "model": "",
         "status": "blocked",
         "by": "claudecode"
+      },
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-14T19:21Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
       }
     },
     {

@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5819 | mini | open (after J5818) | – | – | review · J5647: independent review of rebuilt Jupiter and Andromeda thumbnails |  |
 | J5869 | cloud | open | – | – | review · Weekly search research (History of Science): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J5870 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J5912 | mini | open | – | – | 011 picture · for gemini · image · HOS 011 Abbott descendant starts P3:07a and P3:08a (from accepted P3:06b v02) | J5905 |
+| J5912 | mini | claimed | gemini | 2026-12-14T21:21Z | 011 picture · for gemini · image · HOS 011 Abbott descendant starts P3:07a and P3:08a (from accepted P3:06b v02) | J5905 |
 | J5924 | mini | open | – | – | 011 picture · for claudecode · image · HOS 011 final Ether Dome descendant start P3:08b v01 (from accepted P3:06b v02 + P3:08a v02) | J5920 |
 
 Recently finished:
