@@ -535209,13 +535209,13 @@
       "stage": "picture",
       "after": "J5743",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-13T09:05Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T08:49Z",
-      "result": "Waiting for: Independent review complete with FIX, code NOT accepted: HOS PR1060 head 8c0fd5ea / driver 582fb928 lacks directory fsync. Review records commit 957fb597 published on codex/j5748-receipt-review. J5754 must deliver repaired code, followed by independent non-producer acceptance of exact driver/helper hashes before this prerequisite can be marked done. J5744 and J5747 remain held; no Create. This is a code condition, not a publication or Ben hold.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-13T08:49Z",
@@ -535306,34 +535306,19 @@
           "at": "2026-12-14T12:08Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-14T18:10:00Z"
+        },
+        {
+          "at": "2026-12-14T13:42Z",
+          "by": "gemini",
+          "what": "reopened: Reopening J5748 to record formal Chief acceptance after J5754 durability repair and HOS PRs #1062/#1077/#1078 merged to HOS origin/main."
         }
       ],
       "remaining_action": "Await receipt durability repair and independent acceptance before releasing correction pictures",
       "kind": "chief",
       "plain": "Check that generation evidence is saved before making another surgery picture",
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2026-12-13T09:12Z",
-        "by": "codex",
-        "plan": [
-          "Read rulings and exact code diff",
-          "Replay receipt and crash failures",
-          "Record acceptance or fixes and report"
-        ],
-        "note": "FIX review committed 957fb597; repair J5754 queued; 12/12 producer tests, 8/9 independent checks, repository checks PASS"
-      },
       "taskKeys": [
         "HOS:011"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "NOT MET (J5888, 14 Dec 12:10Z): unchanged since J5817/J5851. HOS PR1060 OPEN at head e5afdfeeb136, 0 reviews, 1 comment (claudecode J5754 repair, 13 Dec 09:17Z), no update since; review PR1062 (J5748 FIX, head 957fb597) OPEN, 0 reviews/comments, unchanged since 13 Dec 09:12Z; HOS main since 14 Dec 03:30Z has only J5855/J5876/J5881/J5883 deploy receipts, J5880 (J5208/J4861 re-pin) and J5740 MacBook writers, no acceptance; no OWB jobs/reviews/J5748; no acceptance job in the queue. STILL MISSING: independent non-producer Chief acceptance of the exact still_driver.py SHA256 df213a8e... / helper hashes bound in J5754_BINDING.json (claudecode produced the repair, so it cannot accept). Chief to queue or run that acceptance, then mark J5748 done. J5744 blocked and J5747 still gated by after=J5748; no Create.",
-        "check_at": "2026-12-14T18:10:00Z",
-        "last_recheck": "J5888",
-        "checked_at": "2026-12-14T12:08:41+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J5749",
