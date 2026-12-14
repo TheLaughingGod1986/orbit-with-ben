@@ -550936,18 +550936,29 @@
           "at": "2026-12-14T21:45Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T21:46Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Starting J5937 bounded description repair on OWB sleep film 13q4_EoLEN4"
         }
       ],
-      "remaining_action": "Reload 13q4_EoLEN4 in Studio, delete private vP1BbqZ_dnM line 30, verify readback and open PR",
+      "remaining_action": "Pre-check YouTube Data API v3 for 13q4_EoLEN4 public and vP1BbqZ_dnM still private",
       "kind": "studio",
       "plain": "Remove the still-private Betelgeuse link line from the sleep film description until it goes public",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-14T21:45Z",
+        "of": 5,
+        "at": "2026-12-14T21:46Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Pre-check API status for sleep film and 029",
+          "Hard-reload Studio and inspect protected fields",
+          "Remove private 029 link from live description",
+          "Reload-verify Studio and API read-back",
+          "Save receipts, reconcile local records, open PR"
+        ],
+        "note": "Starting J5937 bounded description repair on OWB sleep film 13q4_EoLEN4"
       }
     },
     {
