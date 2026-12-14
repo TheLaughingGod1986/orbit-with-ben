@@ -545995,17 +545995,22 @@
           "at": "2026-12-14T10:46Z",
           "by": "claudecode",
           "what": "step 4 of 5 done: Deployed dpl_8R3V4Y93G3xrJW9XAeN7s4RvW9Ss READY, alias moved; hosted HTTP gate 16/16 routes as designed, zero 500s; no rollback needed"
+        },
+        {
+          "at": "2026-12-14T10:47Z",
+          "by": "claudecode",
+          "what": "step 5 of 5 done: Receipt in HOS PR #1073 (records only); parked for Chief"
         }
       ],
-      "remaining_action": "Write receipt, open HOS PR, park for Chief",
+      "remaining_action": "Chief review of HOS PR #1073, then resolve J5876/J5855",
       "due": "2026-12-14T18:00:00Z",
       "kind": "assembly",
       "plain": "Deploys the filtered History of Science holding page once from repo root and verifies live routes",
       "mini_only": true,
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 5,
-        "at": "2026-12-14T10:46Z",
+        "at": "2026-12-14T10:47Z",
         "by": "claudecode",
         "plan": [
           "Preflight checks",
@@ -546014,7 +546019,7 @@
           "Hosted HTTP gate (rollback if fail)",
           "Receipt PR + park for Chief"
         ],
-        "note": "Deployed dpl_8R3V4Y93G3xrJW9XAeN7s4RvW9Ss READY, alias moved; hosted HTTP gate 16/16 routes as designed, zero 500s; no r"
+        "note": "Receipt in HOS PR #1073 (records only); parked for Chief"
       },
       "taskKeys": [
         "HOS:000"
