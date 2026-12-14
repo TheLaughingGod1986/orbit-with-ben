@@ -1,5 +1,5 @@
 {
-  "next_id": 5931,
+  "next_id": 5932,
   "jobs": [
     {
       "id": "J0001",
@@ -550413,6 +550413,38 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J5931",
+      "title": "HOS 011: Three v05 guide-assisted replacement stills (P4:08a, P4:09a, P5:15a) from accepted v04 guides",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "J5921 independent Chief ruling by gemini (elected acting Chief), 14 December 2026 (HOS PR #1099 merged into HOS origin/main; jobs/reviews/J5921/CHIEF_REVIEW.md and GUIDE_DECISION.json). This is a NEW bounded three-still commission using the accepted v04 clean geometry guides and v04 prompts (not a restart of J5718, J5752, or J5895). Producer: claudecode; independent non-producer Chief reviews outputs. Read HOS jobs/reviews/J5921/CHIEF_REVIEW.md and GUIDE_DECISION.json on HOS origin/main, plus HOS draft PR #1096 head 1b6b6f9ecc970baef785fd338cf209e803a8702f CHECKS_v04.md, GUIDES_v04.json (709c590d4aa70a74c1074091f4529aa6fa3ddebd4e432675c80f25ac0f66e24f), and PROMPTS_v04.json (083569177854d4f45b6b05d4a20ee8189920f6df2ce7b84b8b45654cb8b0265f).\n\nHOS 011 ONLY: P4:08a, P4:09a, P5:15a (P5:07b is STRICTLY EXCLUDED — already ACCEPTED KEEP_START_ONLY at 5f9d1ba7ad0c799dfe7765aaa58d64d0a938cd1e782b754e737b9891ab270446 under J5895 / HOS PR #1095 ea6d389b). One new v05 still per row; three Creates maximum, zero retries, zero credits and GBP 0. Existing HOS Flow Nano Banana 2.1 route ONLY; no video. No new research, no pasted archive pixels.\n\nUse a dedicated guide-assisted driver wrapper (do NOT edit shared base _mint_flow_v01_pass1.py or _flow_still_v01.py) that sends each row's exact literal resolved_full_prompt from PROMPTS_v04.json verbatim — keeping guided_style_lock (f64f02477a120542c7bf01921ad8f593dea793aca5989baf3903fc76697ab929) and the verbatim J5737 anti-leakage suffix (15a9bea35fdcd02d7881ca65fb38ba2c068b40139cb7fe9c04743675facf23f6) unchanged — and verifies the three exact resolved_full_prompt_sha256 values before Create:\n- P4:08a: 0e595722bfd614600badebaec2987522d0f42c46d2798c6d22d6c0536a79225e\n- P4:09a: 637f0b09f0bbee2e4a798c8ed91d7bdfec732b905a253e4aa8b5e6d2055012c0\n- P5:15a: 1a1d71e9647f12eb2c6d3846654b5154e92651d651fa54bd99881ba0a47a1143\n\nStyle-ref ruling (KEEP_CANONICAL_3_CHIP_ORDER): Chief permits each matching CLEAN v04 guide from NAS 04_Generated-Clips/J5921_geometry_guides_v04/ as Image 3 ONLY in this commission, in the exact fixed 3-chip attachment order [04_sunny_window_v01.jpg, 10_mint_jar_v01.jpg, <row>_guide_clean_v04.png] for all three rows (including P5:15a; relying on v04's far-left window, unified bench line y=640, and explicit leaf/mint/plant/herb ban):\n- Image 1 (house style): 04_sunny_window_v01.jpg (cdb8b421fa121454bb62d9b6dfc1c782c7c95b1634d80c856bb95555cfdc4b45)\n- Image 2 (house style): 10_mint_jar_v01.jpg (311fe7b886f391eaabe32aabc0be1b1989e483dd814237c7095e3a118d423720)\n- Image 3 (clean v04 placement schematic):\n  - P4:08a: P4_08a_guide_clean_v04.png (7a48cae909052e617942f2ea3ef11344ea7a2e1520870d4d7f62f0f1b5cb5473)\n  - P4:09a: P4_09a_guide_clean_v04.png (0bf37c1ea42652e2c22c32c0d3f82ea1c7835bb8c223fb73a226c0b67a9312a5)\n  - P5:15a: P5_15a_guide_clean_v04.png (6010b711b7b3884c9af02b6b29ee861ed9ab91623584a9354e100a3f963720b9)\nNEVER attach labelled v04 guides, rejected v04 stills (P4:08a a82c0ef45a69ceb0c6a97fbb878b17edb125b11198a28082cb7e9f7dcaf57170, P4:09a fd8b27fdfc954da146399463c8b942b247325f3c0a1d4373288c5748459fa06f, P5:15a e2646ccd88113ec2f87daf3195619f9d161ff4383dffab9ebe15e481e069afa8), or any archive photo, and never use any guide as a film plate or start frame.\n\nBefore EACH Create hold the shared writer lock (SharedFlowAccounting) and capture fresh UI evidence of correct studio Ultra account, zero price (\"Generating will use 0 credits\"), x1 output, 16:9 / High quality, Nano Banana 2.1, live balance, pending charges and reservations. Unknown/nonzero price or changed route stops before Create. Keep immutable per-call evidence even if a zero-cap reservation is unsupported. No paid fallback, top-up or overage. Confirm HOS 011 script/VO picture authority from records; do not reopen any VO or assembly holds; stop for Chief if authority has been revoked.\n\nSave outputs to a NEW versioned NAS folder (04_Generated-Clips/<job_id>_guided_stills_v05/), SHA-256 verified, with full Flow gallery attribution checks (=s0 byte match, exact 1 new media ID per Create, prompt_exact, duplicate byte rejection across all prior HOS 011 NAS PNGs including J5752_guided_stills_v03 and J5895_guided_stills_v04). Preserve all originals, accepted starts (including P5:07b v04 5f9d1ba7), narration, source windows, v01/v02/v03/v04 guides, v03/v04 stills, and all HOS draft PR #1096 / PR #1079 / J5895 / J5717 / J5729 / J5924 / J5668 / J5669 / J5678 / J4643 / J4644 / Ben holds untouched. Return literal prompts, settings, reference hashes, output hashes, per-feature direct still-image check against CHECKS_v04.md and provenance in a draft PR on HOS. If schematic marks or plant/leaf jars leak into any output or any feature fails CHECKS_v04.md, flag FIX transparently and stop: zero second takes. No self-acceptance, picture PASS, motion KEEP, assembly release, upload, schedule or public changes. Start detached if needed with unique log/done paths; never duplicate a running batch. Independent non-producer Chief review follows; not Ben approval of preparation.\n",
+      "ref": "",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-14T20:29Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T20:29Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Generate the three zero-credit replacement stills for P4:08a, P4:09a, and P5:15a using the accepted v04 guides and return a draft pull request for Chief review",
+      "due": "2026-12-16T12:00:00Z",
+      "for": "claudecode",
+      "kind": "image",
+      "plain": "Make three replacement scene stills for the History of Science anaesthesia film using the updated layout guides",
+      "mini_only": true
     }
   ],
   "focus": [
