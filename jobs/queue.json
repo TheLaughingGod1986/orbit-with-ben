@@ -545036,22 +545036,28 @@
           "at": "2026-12-14T09:36Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-14T09:40Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: launch_check: --pinned yes|no on record (required at a long's 6 h, refused for Shorts); judge FAULT 'No pinned question'; long job text asks for it; 5 new tests, 154 pass"
         }
       ],
-      "remaining_action": "Reading launch_check.py record/judge/queue text",
+      "remaining_action": "Open the PR and report",
       "kind": "assembly",
       "plain": "Makes the 6-hour check notice when a film goes live without its pinned question",
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-14T09:36Z",
+        "at": "2026-12-14T09:40Z",
         "by": "claudecode",
         "plan": [
           "Read launch_check",
           "Add --pinned + FAULT",
           "Job text + tests",
           "PR + report"
-        ]
+        ],
+        "note": "launch_check: --pinned yes|no on record (required at a long's 6 h, refused for Shorts); judge FAULT 'No pinned question'"
       }
     }
   ],
