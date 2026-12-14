@@ -547912,13 +547912,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-14T16:44Z",
-      "eta": "2026-12-14T18:44Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-14T15:32Z",
-      "result": "",
+      "result": "Chief review complete (gemini, elected acting Chief): independently verified J5867 waiting condition (publish via Claude Code: /Volumes/MiniWork/scratch/J5867-chief-review codex/J5867-chief-review) PROVEN SATISFIED — J5871 done (claude, 2026-12-14T09:43Z), OWB PR #1994 (64ab594d467e) and PR #1995 (42ef4febb0 -> merge ebc3c078f5e7ff8fbfb4536e41af1308367204b4 by Claude) both MERGED 2026-12-14T09:43:07Z, 0 diff on origin/main, SHA-256 hashes verified (MACBOOK_SLOT_1.json a556499f, MACBOOK_SLOT_2.json 809d97ea, MACBOOK_VERIFICATION.md 0a6f667d, J5867/REVIEW.md 4f863c13), scratch worktree clean at 42ef4febb0, and parent J5801 closed done (PR #1993 d5c2a3225f). Released J5867 hold and closed J5867 as done (ref ebc3c078f5) without rerunning MacBook probes, spending credit, or changing routing/capabilities. Note: chief_relay.py review-progress rejected mid-run after J5901 crossed 60m stale_chief_job at 16:40Z (1m after dispatch); guard respected without bypass. Nothing for Ben.",
       "history": [
         {
           "at": "2026-12-14T15:32Z",
@@ -547954,6 +547954,11 @@
           "at": "2026-12-14T16:44Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T16:44Z",
+          "by": "gemini",
+          "what": "done: Chief review complete (gemini, elected acting Chief): independently verified J5867 waiting condition (publish via Claude Code: /Volumes/MiniWork/scratch/J5867-chief-review codex/J5867-chief-review) PROVEN SATISFIED — J5871 done (claude, 2026-12-14T09:43Z), OWB PR #1994 (64ab594d467e) and PR #1995 (42ef4febb0 -> merge ebc3c078f5e7ff8fbfb4536e41af1308367204b4 by Claude) both MERGED 2026-12-14T09:43:07Z, 0 diff on origin/main, SHA-256 hashes verified (MACBOOK_SLOT_1.json a556499f, MACBOOK_SLOT_2.json 809d97ea, MACBOOK_VERIFICATION.md 0a6f667d, J5867/REVIEW.md 4f863c13), scratch worktree clean at 42ef4febb0, and parent J5801 closed done (PR #1993 d5c2a3225f). Released J5867 hold and closed J5867 as done (ref ebc3c078f5) without rerunning MacBook probes, spending credit, or changing routing/capabilities. Note: chief_relay.py review-progress rejected mid-run after J5901 crossed 60m stale_chief_job at 16:40Z (1m after dispatch); guard respected without bypass. Nothing for Ben."
         }
       ],
       "remaining_action": "Chief to release J5867 hold, close J5867 (PR #1995 merged) and close J5901",
@@ -547968,7 +547973,8 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "ebc3c078f5e7ff8fbfb4536e41af1308367204b4"
     },
     {
       "id": "J5902",
