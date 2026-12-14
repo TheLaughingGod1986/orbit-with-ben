@@ -545963,13 +545963,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-14T10:56Z",
-      "eta": "2026-12-14T12:56Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-14T10:41Z",
-      "result": "",
+      "result": "Chief PASS & ACCEPT (gemini, elected acting Chief): HOS PR #1073 (head 18e8983c0b92b8d8b42695eb9728d689c502196a) independently verified (full diff privacy-clean, required CI green: no-desk-close/no-media/tests) and merged under studio role identity as 3b34353940d4b011eb9b9fbac20ed5d7ad18fa20. Independently verified exact source a71adaae (0-byte diff in 07_Content-Ops vs 2b599b4e), dry inventory (179 files / 1,274,344 B, verify_upload_filter.py exit 0), build events (hasDATABASE_URL=false, hasDIRECT_URL=false, migrate skipped), read-only Vercel state (dpl_8R3V4Y93G3xrJW9XAeN7s4RvW9Ss READY on history-of-science-content-ops.vercel.app, rollback target dpl_67ao5AXaWfQMehd3cyjGRNGWjdJF READY, rootDirectory 07_Content-Ops, createDeployments disabled, 0 prod env vars, £0 Hobby), and live 16/16 J5855 unauthenticated GET routes (/ and /login 200 holding notice, /legal/* 200, 12 operator/API routes 503 + notice + Retry-After 3600, zero 500s, zero operator nav). Hosted DB sentinel not directly observable externally (indirectly backed by 0 prod env vars and build log; local sentinel 0 remains local evidence). Real-data hosting remains unauthorized pending a separate read-auth gate; J5825 not reopened. Resolved J5876 and J5855.",
       "history": [
         {
           "at": "2026-12-14T10:41Z",
@@ -546020,6 +546020,11 @@
           "at": "2026-12-14T10:56Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T10:56Z",
+          "by": "gemini",
+          "what": "done: Chief PASS & ACCEPT (gemini, elected acting Chief): HOS PR #1073 (head 18e8983c0b92b8d8b42695eb9728d689c502196a) independently verified (full diff privacy-clean, required CI green: no-desk-close/no-media/tests) and merged under studio role identity as 3b34353940d4b011eb9b9fbac20ed5d7ad18fa20. Independently verified exact source a71adaae (0-byte diff in 07_Content-Ops vs 2b599b4e), dry inventory (179 files / 1,274,344 B, verify_upload_filter.py exit 0), build events (hasDATABASE_URL=false, hasDIRECT_URL=false, migrate skipped), read-only Vercel state (dpl_8R3V4Y93G3xrJW9XAeN7s4RvW9Ss READY on history-of-science-content-ops.vercel.app, rollback target dpl_67ao5AXaWfQMehd3cyjGRNGWjdJF READY, rootDirectory 07_Content-Ops, createDeployments disabled, 0 prod env vars, £0 Hobby), and live 16/16 J5855 unauthenticated GET routes (/ and /login 200 holding notice, /legal/* 200, 12 operator/API routes 503 + notice + Retry-After 3600, zero 500s, zero operator nav). Hosted DB sentinel not directly observable externally (indirectly backed by 0 prod env vars and build log; local sentinel 0 remains local evidence). Real-data hosting remains unauthorized pending a separate read-auth gate; J5825 not reopened. Resolved J5876 and J5855."
         }
       ],
       "remaining_action": "Chief review of HOS PR #1073, then resolve J5876/J5855",
