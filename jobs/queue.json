@@ -532543,9 +532543,14 @@
           "at": "2026-12-14T10:24Z",
           "by": "relay",
           "what": "condition verification queued: J5882"
+        },
+        {
+          "at": "2026-12-14T10:32Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-14T11:30:00Z"
         }
       ],
-      "remaining_action": "Chief closeout of superseded J5718 (overtaken by J5752; PR1956, PR1959, PR1961, PR1976 and HOS PR1055 remain open)",
+      "remaining_action": "Superseded start-correction batch; independent review PR #1956 and v02 guide acceptance PR #1976 are merged on main",
       "for": "claudecode",
       "kind": "image",
       "plain": "Fix eight scene pictures in the surgery film",
@@ -532567,12 +532572,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "SUPERSEDED, do not reopen (re-verified J5846, 14 Dec 02:22Z): nothing changed since J5813. Chief codex accepted v02 geometry prep at 0a55c48c0d (J5737) and queued J5752 as a NEW bounded commission for P4:08a P4:09a P5:07b P5:15a (explicitly not a restart of exhausted J5718). J5752 is still open/unclaimed (after blocked J5737, next check 04:00Z; no J5752 folder on NAS). OWB PR #1976 (draft, head 0a55c48c0d), PR #1959 (848565a16d), PR #1961 (ff3ed5da71), PR #1956 (649ea59014) and HOS PR #1055 (draft, 456f740f5c) are all still OPEN and unmerged with 0 reviews. Chief to close J5718 as overtaken by J5752 (or keep held until J5752 results land). Four accepted starts (P3:10a P4:07a P4:07b P5:09a) stay untouched.",
-        "check_at": "2026-12-14T11:24:40+00:00",
-        "last_recheck": "J5846",
-        "checked_at": "2026-12-14T02:22:44+00:00",
-        "checked_by": "macbook-2",
-        "recheck_task": "J5882"
+        "condition": "MET in J5882: GitHub confirms OWB PR #1956 MERGED at bf4d8e0aa4e135483aa00f3c6d8ca0b81edd8d44 (accepted head 649ea590141e02a6e76e11117ed29f7bbc077401) alongside PR #1976 MERGED at fb3d8f9bdcf8da65ad1b16b7d6762ac3b5bfcd9f (head 0a55c48c0dc1e55556fe02d2a926b89e87f69533). Full five-file PR #1956 diff reviewed, 8/8 NAS SHA-256 verified, email 8/8, network 5/5 and safe-merge privacy checks passed. J5718 is exhausted and superseded by J5735 (done for four accepted starts: P3:10a, P4:07a, P4:07b, P5:09a) and J5752 (new bounded commission for P4:08a, P4:09a, P5:07b, P5:15a, after J5737); retire rather than reopen production. J5737 closeout, J5752, PR #1959, PR #1961, HOS PR #1055 and all film/Ben holds remain separate.",
+        "check_at": "2026-12-14T11:30:00Z",
+        "last_recheck": "J5882",
+        "checked_at": "2026-12-14T10:32:57+00:00",
+        "checked_by": "gemini"
       },
       "escalated_at": "2026-12-13T07:34Z"
     },
