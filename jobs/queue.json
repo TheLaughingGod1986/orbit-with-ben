@@ -547782,13 +547782,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-14T14:57Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-14T14:35Z",
-      "result": "parked for Chief: independent non-producer review of HOS draft PR #1085 (jobs/reviews/J5898). 2 Creates, 0 credits (9930->9930): P3_06b_start_v01 ee1bcbd8, P4_05a_start_v01 260b811b in NAS J5898_morton_globe_descendants_v01. Producer flags: P3:06b globe seems to have a THIRD neck (back right) and Abbott's RIGHT neck is shown (brief: LEFT); sponges look dry. P4:05a two necks + clear mouthpiece OK; extra inkwell/quill/books (no lettering), dust motes. P3:07a/P3:08a/P3:08b untouched.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-14T14:35Z",
@@ -547834,10 +547834,15 @@
           "at": "2026-12-14T17:35Z",
           "by": "claude",
           "what": "Chief (claude) 14 Dec: independent Codex review queued as J5910."
+        },
+        {
+          "at": "2026-12-14T17:53Z",
+          "by": "gemini",
+          "what": "rerouted to gemini: Closing parent J5898: P4:05a v01 accepted in PR #1087 (33c68c94) and follow-up P3:06b v02 now independently accepted in J5905 / PR #1091 (7dfb4c14)"
         }
       ],
       "remaining_action": "Await independent Chief acceptance of J5905 (P3:06b v02) before closing J5898",
-      "for": "claudecode",
+      "for": "gemini",
       "kind": "image",
       "plain": "Make two matching ether-inhaler stills (Morton with Abbott in the operating chair, and the inhaler on the marble table) from the accepted Morton entry start",
       "progress": {
@@ -547862,6 +547867,13 @@
         "type": "dependency",
         "condition": "Chief split ruling published (HOS PR #1087 merged at 33c68c94, jobs/reviews/J5898/CHIEF_REVIEW.md & STILL_DECISION.json): P4:05a v01 (260b811b) ACCEPTED as KEEP_START_ONLY; P3:06b v01 (ee1bcbd8) REJECTED/FIX (3-neck globe + Abbott right neck shown instead of left). Hold J5898 until bounded follow-up J5905 (P3:06b v02) is independently accepted as KEEP_START_ONLY. P3:07a/P3:08a/P3:08b remain NOT authorised; draft HOS PR #1085 stays OPEN/UNMERGED.",
         "check_at": "2026-12-14T20:00:00Z"
+      },
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "blocked",
+        "by": "claudecode"
       }
     },
     {
