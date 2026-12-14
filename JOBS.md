@@ -113,10 +113,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5818 | mini | open | – | – | 020 thumbs · for codex · thumb · J5647: rebuild Jupiter and Andromeda challengers |  |
 | J5819 | mini | open (after J5818) | – | – | review · J5647: independent review of rebuilt Jupiter and Andromeda thumbnails |  |
 | J5855 | mini | blocked | claudecode | – | assembly · HOS content-ops holding page: one Preview then Production deploy of 2b599b4e, HTTP-verified, with rollback (J5850) |  |
-| J5858 | mini | claimed | claudecode | 2026-12-14T08:14Z | review · Verify condition for J5768 |  |
 
 Recently finished:
 
+- J5858 done: Verify condition for J5768 (done)
 - J5857 done: Verify condition for J5624 (done)
 - J5856 done: Verify condition for J5651 (PR #1990 (macbook/J5856, head 944db8af68): CONDITION NOT MET (verified 2026-12-14T05:43Z). PR #1929 (macbook/J5651, head 9099a9073932), PR #1941 (macbook/J5701, head b2c2be05f8b7), PR #1980 (macbook/J5802, head a0b4972e0b), and PR #1988 (macbook/J5833, head fc8970ca2e) all remain OPEN with 0 reviews/comments; studio thread #1775 (all 37 comments after #7682513733 through #7687821767) has no Chief ruling, Ben comment, scope approval, or runner/reroute change for J5651; J5651 remains blocked (kind: assembly, no for: override) and scripts/macbook_worker.py line 451 still runs Codex --approve-for-me (which rejected both rm and git prune). Read-only MacBook check confirms Slot 1 still holds 510 tmp_pack_* files (104528776876 bytes, all >2h old, newest 2026-12-12T15:09:02Z, size-garbage 102078883 KiB), Slot 2 has 0, free space 131226091520 bytes (87% used), git fsck --connectivity-only exit 0. Kept J5651 blocked via jobs.py wait --type input --recheck J5856 --check-at 2026-12-14T11:45:00Z. Zero files deleted, zero spend, no merge.)
 - J5854 done: Verify condition for J5734 (Verified and merged PR1976 at fb3d8f9b; recorded parent condition with recheck J5854 and retired superseded J5734 without reopening production. Local email 8/8, network 5/5, whitespace and safe-merge privacy checks passed. HOS desk 7687828445; studio thread 7687821767. Separate J5737/J5752 gates unchanged.)
@@ -126,4 +126,3 @@ Recently finished:
 - J5850 done: HOS holding page: decide bounded hosted validation scope (Chief (claude) 14 Dec 04:50Z: APPROVED one bounded run (J5855): Preview of 2b599b4e with HTTP checks, then Production only if it passes, instant rollback to dpl_67ao5AXa…; no env/DB/OAuth/domain change, £0. Decision: jobs/reviews/J5850/CHIEF_DECISION.md.)
 - J5849 done: Verify condition for J3739 (done)
 - J5848 done: Chief review of corrected HOS holding guard PR1068 (Approved and merged HOS PR1068 exact corrected head 319f9469 to main at 2b599b4ee8b348e5f348d6663435a5b5fd22e4fd. Independent HTTP 282/0, sentinel 0, focused Vitest 111/111; full worker validation and CI verified. Desk ruling 7687058972. Separate hosted-validation decision J5850 queued; no deployment or spend.)
-- J5847 done: Verify condition for J5825 (done)
