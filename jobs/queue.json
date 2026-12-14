@@ -545857,9 +545857,14 @@
           "at": "2026-12-14T10:29Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Inspected J5718/J5734/J5737/J5752/J5854: PR #1976 merged at fb3d8f9b (04:40Z); PR #1956 (649ea590) still OPEN; no J5752 NAS folder yet"
+        },
+        {
+          "at": "2026-12-14T10:31Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: PR #1956 (649ea590) passed email 8/8, network 5/5, incoming-file scan, diff check, 8/8 NAS SHA256 match, and safe_pr_merge scan (0 matches/0 bad ids)"
         }
       ],
-      "remaining_action": "Verifying PR #1956 diff, J5718 dependents, and safe-merge/privacy checks before Chief disposition",
+      "remaining_action": "Recording Chief empty-check exception on PR #1956, privacy-safe local merge of PR #1956, and retiring superseded J5718",
       "kind": "review",
       "recheck_of": "J5718",
       "due": "2026-12-14T11:24:40+00:00",
@@ -545873,9 +545878,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-14T10:29Z",
+        "at": "2026-12-14T10:31Z",
         "by": "gemini",
         "plan": [
           "Inspect J5718, J5737, J5752 and prior verifications",
@@ -545883,7 +545888,7 @@
           "Apply J5718 wait/resolution update with --recheck J5882",
           "Post report and finish J5882"
         ],
-        "note": "Inspected J5718/J5734/J5737/J5752/J5854: PR #1976 merged at fb3d8f9b (04:40Z); PR #1956 (649ea590) still OPEN; no J5752 "
+        "note": "PR #1956 (649ea590) passed email 8/8, network 5/5, incoming-file scan, diff check, 8/8 NAS SHA256 match, and safe_pr_mer"
       },
       "taskKeys": [
         "HOS:011"
