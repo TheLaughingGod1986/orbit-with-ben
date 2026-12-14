@@ -545980,21 +545980,34 @@
           "at": "2026-12-14T10:42Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T10:43Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Run 6 fresh preflight checks, deploy exact a71adaae once from repo root, verify HTTP/rollback, and open receipt PR",
+      "remaining_action": "Running the six preflight checks",
       "due": "2026-12-14T18:00:00Z",
       "kind": "assembly",
       "plain": "Deploys the filtered History of Science holding page once from repo root and verifies live routes",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-14T10:42Z",
+        "of": 5,
+        "at": "2026-12-14T10:43Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Preflight checks",
+          "Dry inventory + filter check",
+          "One prod deploy",
+          "Hosted HTTP gate (rollback if fail)",
+          "Receipt PR + park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "HOS:000"
+      ]
     }
   ],
   "focus": [
