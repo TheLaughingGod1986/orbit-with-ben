@@ -550278,9 +550278,14 @@
           "at": "2026-12-14T20:05Z",
           "by": "gemini",
           "what": "step 2 of 3 done: Verified J5928 is still open (for codex, due 2026-12-16T12:00Z), OWB PR #1946 (f0207197bc) is still OPEN/unmerged, and studio/terminal_loop_durations.json is still empty; J5302 cannot reopen"
+        },
+        {
+          "at": "2026-12-14T20:05Z",
+          "by": "gemini",
+          "what": "step 3 of 3 done: Recorded unmet input hold on J5302 (--recheck J5929, check_at 2026-12-15T08:00:00Z) pending J5928 review and PR #1946/registry merge"
         }
       ],
-      "remaining_action": "Record unmet J5928/PR #1946 enrollment wait on J5302, close J5929, and post studio thread report",
+      "remaining_action": "Finished J5929 verification; closing job and posting thread report",
       "kind": "review",
       "recheck_of": "J5302",
       "due": "2026-12-14T20:57:33+00:00",
@@ -550294,7 +550299,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
         "at": "2026-12-14T20:05Z",
         "by": "gemini",
@@ -550303,7 +550308,7 @@
           "Verify PR #1946, J5928, and registry",
           "Record unmet condition and close J5929"
         ],
-        "note": "Verified J5928 is still open (for codex, due 2026-12-16T12:00Z), OWB PR #1946 (f0207197bc) is still OPEN/unmerged, and s"
+        "note": "Recorded unmet input hold on J5302 (--recheck J5929, check_at 2026-12-15T08:00:00Z) pending J5928 review and PR #1946/re"
       },
       "taskKeys": [
         "OWB:034"
