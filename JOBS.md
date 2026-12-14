@@ -101,6 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5926 | mini | blocked | – | – | assembly · Archive the 17 stale History of Science reader copies to the NAS in the night window (Round-2 manifest) |  |
 | J5928 | mini | open | – | – | for codex · review · Pluto Short 5 repair: independent review of the v03 builder and its duration enrolment (OWB PR #1946) |  |
 | J5931 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011: Three v05 guide-assisted replacement stills (P4:08a, P4:09a, P5:15a) from accepted v04 guides |  |
+| J5932 | mini | open | – | – | 011 picture · for claudecode · chart · HOS 011: v05 geometry guide and prompt for final remaining row P4:09a ONLY (fix level knees) |  |
 
 Recently finished:
 
