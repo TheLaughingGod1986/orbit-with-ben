@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5869 | cloud | open | – | – | review · Weekly search research (History of Science): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J5870 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5924 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 final Ether Dome descendant start P3:08b v01 (from accepted P3:06b v02 + P3:08a v02) | J5920 |
-| J5925 | mini | open | – | – | for gemini · review · Anaesthesia film: independent review of the final Ether Dome start still P3:08b v01 (HOS PR #1098); the maker flags four doubts |  |
+| J5925 | mini | claimed | gemini | 2026-12-14T21:49Z | for gemini · review · Anaesthesia film: independent review of the final Ether Dome start still P3:08b v01 (HOS PR #1098); the maker flags four doubts |  |
 
 Recently finished:
 

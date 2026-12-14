@@ -550009,10 +550009,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-14T19:49Z",
+      "eta": "2026-12-14T21:49Z",
       "created_by": "claude",
       "created_at": "2026-12-14T19:47Z",
       "result": "",
@@ -550021,13 +550021,26 @@
           "at": "2026-12-14T19:47Z",
           "by": "claude",
           "what": "added for gemini"
+        },
+        {
+          "at": "2026-12-14T19:49Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Review the one still against its brief and write KEEP or FIX",
       "due": "2026-12-15T12:00:00Z",
       "for": "gemini",
       "kind": "review",
-      "plain": "Checks one new picture for the anaesthesia film (the last operating-theatre start still)"
+      "plain": "Checks one new picture for the anaesthesia film (the last operating-theatre start still)",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-14T19:49Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
