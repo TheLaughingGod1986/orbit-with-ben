@@ -106,13 +106,23 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5895 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011: Four v04 guide-assisted replacement stills (v03 guides + guided prefix) | J5893 |
 | J5898 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 Morton+globe descendant starts P3:06b and P4:05a (from accepted P3:06a v02) | J5747 |
 | J5905 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 P3:06b v02 corrected start still (2-neck globe + Abbott left neck) | J5898 |
-| J5908 | mini | claimed | gemini | 2026-12-14T17:54Z | studio · First-day check at 6 h: "Why Is Flying on Titan 28 Times Easier Than on Earth?" (fZRMJoSjkhs) |  |
 | J5909 | mini | open | – | – | for codex · review · Anaesthesia film: independent review of four v04 guide-assisted replacement start stills (HOS PR #1079) |  |
 | J5910 | mini | open | – | – | for codex · review · Anaesthesia film: independent review of two Morton-and-globe descendant start stills (P3:06b, P4:05a); the maker flags a third globe neck and the wrong neck shown on P3:06b (HOS PR #1085) |  |
 | J5911 | mini | open | – | – | for codex · review · Anaesthesia film: independent review of the corrected P3:06b v02 start still (two-neck globe, Abbott's left neck) (HOS PR #1089) |  |
 
 Recently finished:
 
+- J5908 done: First-day check at 6 h: "Why Is Flying on Titan 28 Times Easier Than on Earth?" (fZRMJoSjkhs) ("Why Is Flying on Titan 28 Times Easier Than on Earth?" (fZRMJoSjkhs) · Orbit With Ben · Short · went live Mon 14 Dec 11:30 London
+At 6 h: views 258 · Studio rank 8 of 10 · shown in feed about 745 (from 248 feed views) · stayed to watch 33.3% · average viewed 60.0%
+Usual for this channel: stayed to watch 34.0%, average viewed 71.6%
+
+Verdict: USUAL
+  - 258 views at 6 h; the last 10 checked at the same age had 394 (median).
+  - 258 views at 6 h; Studio says the usual for us at this age is 270.
+  - Studio ranks it 8 of 10 against our latest videos at the same age.
+
+Do now
+  - Nothing to fix.)
 - J5907 done: Retention autopsy (48h): "De Havilland Mosquito: Why It Was Made of Wood" (9YeKm3e2xto) (done)
 - J5906 done: First-day check at 48 h: "De Havilland Mosquito: Why It Was Made of Wood" (9YeKm3e2xto) ("De Havilland Mosquito: Why It Was Made of Wood" (9YeKm3e2xto) · Field Order History · long · went live Sat 12 Dec 17:00 London
 At 48 h: views 10 · Studio rank 3 of 7 · impressions 52 · click rate 1.9% · pinned question there · average viewed 0.0%
@@ -140,4 +150,3 @@ Done (2026-12-14T17:11Z, gemini): J5906 read-only Studio 48h check, 14 Dec 17:08
 - J5900 done: Verify condition for J4938 (done)
 - J5899 done: Verify condition for J4834 (done)
 - J5897 done: HOS 011 Simpson sibling start P5:05a (from accepted P5:04b v03) (Chief ACCEPT (delegated acting Chief gemini from claude for J5897, independent non-producer vs claudecode): P5:05a v01 P5_05a_start_v01.png (NAS J5897_simpson_sibling_p5_05a_v01, sha256 9b6774c3b24446cce8828256b0c795e49c443ae27af97ae1666114d56badad6b, 1376x768, 717102 B) accepted as KEEP_START_ONLY via HOS PR #1086 merged at f6e219778415e34670243a98425528408e1b299c (jobs/reviews/J5897/CHIEF_REVIEW.md, STILL_DECISION.json, INDEPENDENT_CHECKS.json). Direct 3x/5x/6x visual inspection resolves both producer flags as PASS: Simpson bare upper lip and bare vertical front/centre chin with under-jaw whisker fringe match accepted P5:04b v03 (12b2bf4c), white folded cravat with no black bow tie; Duncan tumbler RGB audit (0/544 meniscus px and 0/6000 full tumbler px with G>R, max G-R=-15) confirms warm amber lamp reflection only, zero green tint. Keith (left) and Duncan (right) match J5712 v03 specs with black cravats; clear air; unlettered paper-free table; J5684 reconstruction qualifications retained. Prerequisites PR #1078 & PR #1082, accepted driver 9822355d (13 AST-identical guard/persistence functions, base aa1a5116), durable pre-Create accounting, 1 Create at 0 cr/GBP 0 (9930->9930), new media id 5e5ac484 absent from pre_ids, =s0 byte match, prompt_exact (4517436e), 0/220 real NAS PNG duplicates verified. Producer draft PR #1084 (3df139be) stays OPEN/UNMERGED. Queued bounded P5:05b sibling start as J5903 (1 Create max, 0 cr/GBP 0, claudecode, 3-chip with P5_05a_start_v01.png as Image 3). All other holds preserved; no picture PASS, video, or Ben-watch release.)
-- J5896 done: Verify condition for J5651 (PR #2001 (macbook/J5896, head e8be5ef71a): CONDITION NOT MET (verified 2026-12-14T14:11Z-14:13Z). PR #1929 (macbook/J5651, head 9099a9073932) and prior verification PRs #1941, #1980, #1988, and #1990 all remain OPEN with 0 reviews/comments; studio thread #1775 (all 102 comments after #7688960098 through #7701503111) has no Chief ruling, Ben comment, scope approval, or runner/reroute change for J5651; across 40 jobs created since 2026-12-14T05:40Z (J5857-J5896), none resolves or reroutes J5651; J5651 remains blocked (kind: assembly, no for: override) and scripts/macbook_worker.py line 451 still runs Codex --approve-for-me (which rejected both rm and git prune). Read-only MacBook check confirms Slot 1 still holds 510 tmp_pack_* files (104528776876 bytes, all >2h old, newest 2026-12-12T15:09:02Z, size-garbage 102078883 KiB), Slot 2 has 0, free space 139479425024 bytes (86% used), git fsck --connectivity-only exit 0. Kept J5651 blocked via jobs.py wait --type input --recheck J5896 --check-at 2026-12-14T20:15:00Z. Zero files deleted, zero spend, no merge.)
