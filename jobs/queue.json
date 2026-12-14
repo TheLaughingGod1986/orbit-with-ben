@@ -528972,6 +528972,11 @@
           "at": "2026-12-14T04:34Z",
           "by": "relay",
           "what": "condition verification queued: J5853"
+        },
+        {
+          "at": "2026-12-14T04:39Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-14T09:00:00Z"
         }
       ],
       "remaining_action": "After J5668 acceptance: opening rows <=8 s, answer image by 5 s, music/end-screen shift, combined cue schedule, J5669 handoff",
@@ -528997,12 +529002,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "NOT MET at 22:35Z (J5826, gemini): J5668 still blocked (last rechecked NOT MET at 18:10Z via J5809, next check 23:00Z; HOS PR #1047 head 24237997 OPEN, 0 reviews); upstream HOS 011 chain remains incomplete (J5717, J5718 superseded by J5752, J5729, J5730, J5734 awaiting PR #1976 merge, J5737 PR #1976 OPEN, J5744, J5748 PR #1060 OPEN/0 reviews all blocked; J5720, J5747, J5752, J5669 open); NAS 04_Generated-Clips has no new corrected plates past J5743_squire_guide_v03 (08:40Z); HOS 011 air moved to Thu 24 Dec (ab38d40d). Audio (NAS 02_Voiceover/J5678/hos_011_vo_v02_j5678.wav, abb6d94b) + downstream retime map remain on HOS PR #1050 (head 5cfd1f48, OPEN; do not re-record). Reopen J5678 only after J5668 corrected cleared scene plates are independently accepted. Next check aligned after J5748/J5744 04:00Z gate at 2026-12-14T04:30:00Z.",
-        "check_at": "2026-12-14T05:34:45+00:00",
-        "last_recheck": "J5826",
-        "checked_at": "2026-12-13T22:34:21+00:00",
-        "checked_by": "gemini",
-        "recheck_task": "J5853"
+        "condition": "NOT MET at 04:40Z 14 Dec (J5853, claudecode): J5668 still blocked (rechecked NOT MET 02:26Z via J5845, next check 08:30Z); HOS PR #1047 head 24237997 OPEN, 0 reviews; PR #1050 head 5cfd1f48 OPEN, 0 reviews (audio + downstream retime map; do not re-record); PR #1060 head e5afdfee OPEN, 0 reviews; J5748 next 10:00Z, J5737 next 10:15Z, J5744/J5734 blocked; J5752 and J5669 open. NAS 011 04_Generated-Clips newest is still J5743_squire_guide_v03 (13 Dec 08:40). No corrected cleared scene plates exist or are independently accepted. Reopen J5678 only after J5668 corrected cleared scene plates are independently accepted.",
+        "check_at": "2026-12-14T09:00:00Z",
+        "last_recheck": "J5853",
+        "checked_at": "2026-12-14T04:39:11+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
