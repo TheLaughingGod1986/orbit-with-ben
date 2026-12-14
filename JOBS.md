@@ -115,10 +115,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5819 | mini | open (after J5818) | – | – | review · J5647: independent review of rebuilt Jupiter and Andromeda thumbnails |  |
 | J5825 | mini | blocked | claudecode | – | assembly · HOS Content Ops: implement database-free holding mode and hosted dry-run guard | https://github.com/TheLaughingGod1986/history-of-science/pull/1066#issuecomment-7681518385 |
 | J5845 | mini | open | – | – | review · Verify condition for J5668 |  |
-| J5846 | mini | claimed | macbook-2 | 2026-12-14T04:17Z | review · Verify condition for J5718 |  |
 
 Recently finished:
 
+- J5846 done: Verify condition for J5718 (Verified 14 Dec 02:22Z: J5718 remains SUPERSEDED/UNMET (nothing changed since J5813). J5752 still open/unclaimed after blocked J5737 (next check 04:00Z); OWB PR #1976 (draft, 0a55c48c0d), PR #1959 (848565a16d), PR #1961 (ff3ed5da71), PR #1956 (649ea59014) and HOS PR #1055 (draft, 456f740f5c) all OPEN/unmerged with 0 reviews; no J5752 NAS folder; four accepted starts untouched. Kept J5718 blocked with updated wait hold (recheck J5846, check_at 2026-12-14T08:30:00Z). No repo edits, no PR, 0 spend.)
 - J5844 done: Verify condition for J5729 (done)
 - J5843 done: Verify condition for J5730 (done)
 - J5842 done: HOS 011: Fix or rule four J5662 plates that fail picture_qa/polish_gate (J5841 sweep) (done)
@@ -128,4 +128,3 @@ Recently finished:
 - J5838 done: Verify condition for J5435 (done)
 - J5837 done: Verify condition for J4931 (Verified J4931 remains held: J4944/J5301 done, PRs 1844/1938 merged; J5302 blocked and PR 1946 OPEN at f0207197bc2414dcf9f74c6078a0cc1080103713. Independent enrollment review and registry merge precede render, unchanged gates and independent Short PASS. Updated parent condition with --recheck J5837; next 14 Dec 06:45Z. No media/live changes or spend.)
 - J5836 done: Verify condition for J5737 (Verified 00:12Z: PR1976 OPEN, unmerged, head 0a55c48c0d unchanged; condition unmet. J5737 hold rechecked (last_recheck J5836, 426abaa3e0), next check 2026-12-14T04:00Z. No reopen, no generation.)
-- J5835 done: Verify condition for J5768 (done)
