@@ -541217,13 +541217,13 @@
       "stage": "",
       "after": "J5788",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-14T03:20Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T22:19Z",
-      "result": "parked for Chief: J5825 was reopened for code review only. That review is Chief job J5848 (kind chief): HOS PR #1068 at head 319f94694bf4, OPEN, all required CI green (check x2, tests, no-media, no-desk-close). claudecode wrote PR1068, so it can neither review nor merge it as a worker. No code change, deployment, env change or spend in this run.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-13T22:19Z",
@@ -541304,6 +541304,11 @@
           "at": "2026-12-14T03:21Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: J5825 was reopened for code review only. That review is Chief job J5848 (kind chief): HOS PR #1068 at head 319f94694bf4, OPEN, all required CI green (check x2, tests, no-media, no-desk-close). claudecode wrote PR1068, so it can neither review nor merge it as a worker. No code change, deployment, env change or spend in this run."
+        },
+        {
+          "at": "2026-12-14T03:58Z",
+          "by": "codex",
+          "what": "reopened: J5848 elected-Chief review approved the corrected code; HOS PR1068 is verified merged on main at 2b599b4ee8b348e5f348d6663435a5b5fd22e4fd. Reopening only for administrative completion of this same review outcome. Receipt: HOS desk 7687058972. Hosting work is separate J5850."
         }
       ],
       "remaining_action": "Reviewing the corrected holding-page guard and tests",
@@ -541312,19 +541317,7 @@
       "taskKeys": [
         "HOS:000"
       ],
-      "escalated_at": "2026-12-13T23:35Z",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-14T03:14Z",
-        "by": "codex",
-        "plan": [
-          "Inspect corrected code",
-          "Verify guard and regression evidence",
-          "Record Chief decision"
-        ],
-        "note": "Chief review only; worker correction head 319f9469; no deployment"
-      }
+      "escalated_at": "2026-12-13T23:35Z"
     },
     {
       "id": "J5826",
