@@ -456330,14 +456330,19 @@
           "at": "2026-12-14T11:30Z",
           "by": "gemini",
           "what": "step 5 of 7 done: Row 64 take 2 minted & verified (sha 270ce75c..., 1280x720 24fps 8s silent, 24 cr, bal 9978->9954); starting row 65 take 2"
+        },
+        {
+          "at": "2026-12-14T11:33Z",
+          "by": "gemini",
+          "what": "step 6 of 7 done: Row 65 take 2 minted & verified (sha ca782403..., 24 cr, bal 9954->9930); all 5/5 rows minted (120/120 cr total, £0, keep:false)"
         }
       ],
-      "remaining_action": "Minting row 65 take 2 (P6:07_key_in_lock) on Flow Omni 1.2 Flash (24 cr)",
+      "remaining_action": "Verifying NAS archive/accounting, committing spend ledger + receipt, queuing non-maker QA, and reporting",
       "kind": "video",
       "progress": {
-        "step": 5,
+        "step": 6,
         "of": 7,
-        "at": "2026-12-14T11:30Z",
+        "at": "2026-12-14T11:33Z",
         "by": "gemini",
         "plan": [
           "Verify gates & Flow balance",
@@ -456348,7 +456353,7 @@
           "Mint row 65 take 2 (24 cr)",
           "Commit spend ledger & receipts, queue non-maker QA, report"
         ],
-        "note": "Row 64 take 2 minted & verified (sha 270ce75c..., 1280x720 24fps 8s silent, 24 cr, bal 9978->9954); starting row 65 take"
+        "note": "Row 65 take 2 minted & verified (sha ca782403..., 24 cr, bal 9954->9930); all 5/5 rows minted (120/120 cr total, £0, kee"
       },
       "taskKeys": [
         "HOS:013"
