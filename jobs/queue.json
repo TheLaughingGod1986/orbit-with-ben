@@ -545944,10 +545944,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-14T10:42Z",
+      "eta": "2026-12-14T12:42Z",
       "created_by": "gemini",
       "created_at": "2026-12-14T10:41Z",
       "result": "",
@@ -545956,13 +545956,26 @@
           "at": "2026-12-14T10:41Z",
           "by": "gemini",
           "what": "added"
+        },
+        {
+          "at": "2026-12-14T10:42Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Run 6 fresh preflight checks, deploy exact a71adaae once from repo root, verify HTTP/rollback, and open receipt PR",
       "due": "2026-12-14T18:00:00Z",
       "kind": "assembly",
       "plain": "Deploys the filtered History of Science holding page once from repo root and verifies live routes",
-      "mini_only": true
+      "mini_only": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-14T10:42Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
