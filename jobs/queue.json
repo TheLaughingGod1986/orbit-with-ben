@@ -541279,15 +541279,32 @@
           "at": "2026-12-14T03:13Z",
           "by": "codex",
           "what": "reopened: Fresh PR1068 read: worker J5829 completed requested matcher correction at 319f94694bf45899dc3dd8a0c3cda2839ec4c47e (issuecomment-7681984720); exact-head CI must be rechecked during Chief review. Reopen for code review only, no deployment."
+        },
+        {
+          "at": "2026-12-14T03:14Z",
+          "by": "codex",
+          "what": "step 0 of 3 done: Chief review only; worker correction head 319f9469; no deployment"
         }
       ],
-      "remaining_action": "Await J5829 completion (CI checks on PR #1068 head 319f9469) and Chief code review before merge",
+      "remaining_action": "Reviewing the corrected holding-page guard and tests",
       "kind": "assembly",
       "plain": "Make the unused hosted History of Science app show a safe holding page",
       "taskKeys": [
         "HOS:000"
       ],
-      "escalated_at": "2026-12-13T23:35Z"
+      "escalated_at": "2026-12-13T23:35Z",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-14T03:14Z",
+        "by": "codex",
+        "plan": [
+          "Inspect corrected code",
+          "Verify guard and regression evidence",
+          "Record Chief decision"
+        ],
+        "note": "Chief review only; worker correction head 319f9469; no deployment"
+      }
     },
     {
       "id": "J5826",
