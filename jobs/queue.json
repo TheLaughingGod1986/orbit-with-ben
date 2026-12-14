@@ -544260,16 +544260,21 @@
           "at": "2026-12-14T07:06Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Verified CDP 9223 (OWB) and 9460 (HOS) active; 2026-12-14 snapshot in data.json (24 OWB + 10 HOS longs, 107 OWB + 46 HOS Shorts)"
+        },
+        {
+          "at": "2026-12-14T07:09Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Read 24 OWB longs and 107 OWB Shorts from Studio CDP 9223 into worktree studio_ctr.json"
         }
       ],
-      "remaining_action": "Reading OWB Studio lifetime metrics via CDP 9223 (read-only)",
+      "remaining_action": "Reading HOS Studio lifetime metrics via CDP 9460 (read-only)",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-14T07:06Z",
+        "at": "2026-12-14T07:09Z",
         "by": "gemini",
         "plan": [
           "Check tools and Studio CDP sessions",
@@ -544278,7 +544283,7 @@
           "Run studio_reach and rebuild tracker",
           "Commit and publish report"
         ],
-        "note": "Verified CDP 9223 (OWB) and 9460 (HOS) active; 2026-12-14 snapshot in data.json (24 OWB + 10 HOS longs, 107 OWB + 46 HOS"
+        "note": "Read 24 OWB longs and 107 OWB Shorts from Studio CDP 9223 into worktree studio_ctr.json"
       }
     }
   ],
