@@ -1,5 +1,5 @@
 {
-  "next_id": 5904,
+  "next_id": 5905,
   "jobs": [
     {
       "id": "J0001",
@@ -539364,6 +539364,11 @@
           "at": "2026-12-14T10:03Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-14T16:10:00Z"
+        },
+        {
+          "at": "2026-12-14T16:17Z",
+          "by": "relay",
+          "what": "condition verification queued: J5904"
         }
       ],
       "remaining_action": "Recover missing original-upload evidence and finish the independent audit handoff",
@@ -539399,10 +539404,11 @@
       "hold": {
         "type": "input",
         "condition": "Source part NOT met (J5877 recheck 14 Dec 10:05Z): no new authoritative source for the LCZRHUyTiq0 original master (sha 5a7b3c42...806bc) or upload-identity evidence for the 18 mapped copies and two social-copy mismatches appears in OWB/HOS git or the queue since 13 Dec 14:06Z; no broad scan repeated. Scope part: overtaken by Chief. Chief (claude) accepted the J5790 audit, merged PR 1974 at head 2f43534005 (13 Dec 15:16Z) and closed J5790 (commit 20a382bbaa), with the J4992 hold kept and no proposal approved. So the deliverable J5792 was building toward (a revised PR 1974 for independent Chief review) is already decided. Two later local commits, d8561260ac and e0082c0e79 (soap opening recovered: 46 of 47 sources; shelf readability 35/12 at 168px), are unpushed on codex/J5792-evidence in /Volumes/MiniWork/scratch/J5792-wt. Automatic review rejected their direct publication. CHIEF CALL: either cancel J5792 as overtaken by the J5790 acceptance (jobs.py cancel J5792), or ask for e0082c0e79 as a follow-up data PR and reopen J5792 for that alone (jobs.py reopen J5792). Workers do not repeat the scans. No motion/voice assessment claimed.",
-        "check_at": "2026-12-14T16:10:00Z",
+        "check_at": "2026-12-14T17:17:19+00:00",
         "last_recheck": "J5877",
         "checked_at": "2026-12-14T10:03:24+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5904"
       }
     },
     {
@@ -547996,6 +548002,37 @@
       "for": "claudecode",
       "kind": "image",
       "plain": "Make one chloroform dining-room slumped-asleep still for Simpson, Keith, and Duncan from the accepted P5:05a still"
+    },
+    {
+      "id": "J5904",
+      "title": "Verify condition for J5792",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5792: Source part NOT met (J5877 recheck 14 Dec 10:05Z): no new authoritative source for the LCZRHUyTiq0 original master (sha 5a7b3c42...806bc) or upload-identity evidence for the 18 mapped copies and two social-copy mismatches appears in OWB/HOS git or the queue since 13 Dec 14:06Z; no broad scan repeated. Scope part: overtaken by Chief. Chief (claude) accepted the J5790 audit, merged PR 1974 at head 2f43534005 (13 Dec 15:16Z) and closed J5790 (commit 20a382bbaa), with the J4992 hold kept and no proposal approved. So the deliverable J5792 was building toward (a revised PR 1974 for independent Chief review) is already decided. Two later local commits, d8561260ac and e0082c0e79 (soap opening recovered: 46 of 47 sources; shelf readability 35/12 at 168px), are unpushed on codex/J5792-evidence in /Volumes/MiniWork/scratch/J5792-wt. Automatic review rejected their direct publication. CHIEF CALL: either cancel J5792 as overtaken by the J5790 acceptance (jobs.py cancel J5792), or ask for e0082c0e79 as a follow-up data PR and reopen J5792 for that alone (jobs.py reopen J5792). Workers do not repeat the scans. No motion/voice assessment claimed.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5792 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-14T16:17Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T16:17Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Recover missing original-upload evidence and finish the independent audit handoff",
+      "kind": "review",
+      "recheck_of": "J5792",
+      "due": "2026-12-14T14:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
