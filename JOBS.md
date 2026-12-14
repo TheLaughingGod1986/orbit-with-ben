@@ -112,7 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5869 | cloud | open | – | – | review · Weekly search research (History of Science): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J5870 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5887 | mini | claimed | gemini | 2026-12-14T14:02Z | review · Verify condition for J5801 |  |
-| J5888 | any | open | – | – | review · Verify condition for J5748 |  |
+| J5888 | mini | open | – | – | review · Verify condition for J5748 |  |
 
 Recently finished:
 
