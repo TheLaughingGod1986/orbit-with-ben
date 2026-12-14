@@ -115,7 +115,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5819 | mini | open (after J5818) | – | – | review · J5647: independent review of rebuilt Jupiter and Andromeda thumbnails |  |
 | J5850 | any | open (after J5848) | – | – | chief · HOS holding page: decide bounded hosted validation scope |  |
 | J5853 | mini | open | – | – | review · Verify condition for J5678 |  |
-| J5854 | mini | open | – | – | review · Verify condition for J5734 |  |
+| J5854 | mini | claimed | codex | 2026-12-14T06:35Z | review · Verify condition for J5734 |  |
 
 Recently finished:
 

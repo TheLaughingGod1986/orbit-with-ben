@@ -543344,10 +543344,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-14T04:35Z",
+      "eta": "2026-12-14T06:35Z",
       "created_by": "relay",
       "created_at": "2026-12-14T04:34Z",
       "result": "",
@@ -543361,6 +543361,11 @@
           "at": "2026-12-14T04:35Z",
           "by": "relay",
           "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (no Claude run for 233 min (heartbeat 2026-12-13T19:45:43Z)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-12-14T04:35Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Verify readiness: Correct the four geometry guides in J5737, then independently review them",
@@ -543375,7 +543380,15 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true
+      "open_claim": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-14T04:35Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
