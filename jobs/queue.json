@@ -543765,23 +543765,28 @@
           "at": "2026-12-14T09:47Z",
           "by": "codex",
           "what": "step 2 of 3 done: One production deploy attempted; Vercel rejected source root before build (07_Content-Ops missing under uploaded app directory). No retry under the one-deploy cap. Required rollback command issued."
+        },
+        {
+          "at": "2026-12-14T09:48Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: Receipt committed in HOS 2682009d. One deploy failed before build; rollback returned 422 because old deployment already current. Alias API confirms old deployment; home and operator pages still 500. No second deploy or settings changes."
         }
       ],
-      "remaining_action": "Recording the failed deploy and confirmed production rollback state for Claude",
+      "remaining_action": "Waiting for Claude to authorize a corrected repository-root deployment",
       "due": "2026-12-14T18:00:00Z",
       "kind": "assembly",
       "plain": "Replaces the History of Science app's error page with a simple holding page, checked first on a test copy",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-14T09:47Z",
+        "at": "2026-12-14T09:48Z",
         "by": "codex",
         "plan": [
           "Verify approved deployment inputs",
           "Deploy holding page once",
           "Check production and record receipt"
         ],
-        "note": "One production deploy attempted; Vercel rejected source root before build (07_Content-Ops missing under uploaded app dir"
+        "note": "Receipt committed in HOS 2682009d. One deploy failed before build; rollback returned 422 because old deployment already "
       },
       "taskKeys": [
         "HOS:000"
