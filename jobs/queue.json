@@ -543559,10 +543559,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "macbook-2",
+      "since": "2026-12-14T05:39Z",
+      "eta": "2026-12-14T07:39Z",
       "created_by": "relay",
       "created_at": "2026-12-14T05:31Z",
       "result": "",
@@ -543581,6 +543581,11 @@
           "at": "2026-12-14T05:39Z",
           "by": "macbook-2",
           "what": "released: MacBook worker run on claude ended (exit 1) with the job still open; picked up again next run; claude paused on the MacBook until 2026-12-14T07:39:08Z, so the next run uses the next agent in the chain"
+        },
+        {
+          "at": "2026-12-14T05:39Z",
+          "by": "macbook-2",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Verify readiness: Chief to review PR #1929/#1941/#1980, authorize Slot 1 tmp_pack cleanup scope, and route J5651 off Codex --approve-for-me before re-running cleanup",
