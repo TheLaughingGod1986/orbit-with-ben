@@ -539610,9 +539610,14 @@
           "at": "2026-12-14T08:50Z",
           "by": "codex",
           "what": "step 0 of 5 done: Mini CLI 0.177.4 live model/list verifies gpt-6.3-astra and native audio schema; video input is absent. MacBook verification remains outstanding."
+        },
+        {
+          "at": "2026-12-14T08:54Z",
+          "by": "codex",
+          "what": "step 0 of 5 done: Mini model and both smoke prompts verified. Blind audio passes 1/2 rounds; second silence start error 0.6 s fails 0.5 s limit. Both native video inputs rejected. No media capability granted. Both MacBook slots have fresh heartbeats but no remote model read yet."
         }
       ],
-      "remaining_action": "Verify the new model on all worker slots and run smoke and media probes",
+      "remaining_action": "Finish code comparison and prepare the model proposal; MacBook slot checks remain",
       "due": "2026-12-14T18:00:00Z",
       "for": "codex",
       "kind": "assembly",
@@ -539620,7 +539625,7 @@
       "progress": {
         "step": 0,
         "of": 5,
-        "at": "2026-12-14T08:50Z",
+        "at": "2026-12-14T08:54Z",
         "by": "codex",
         "plan": [
           "Read installed model IDs",
@@ -539629,7 +539634,7 @@
           "Compare finished code task",
           "Prepare evidence and proposal"
         ],
-        "note": "Mini CLI 0.177.4 live model/list verifies gpt-6.3-astra and native audio schema; video input is absent. MacBook verifica"
+        "note": "Mini model and both smoke prompts verified. Blind audio passes 1/2 rounds; second silence start error 0.6 s fails 0.5 s "
       }
     },
     {
