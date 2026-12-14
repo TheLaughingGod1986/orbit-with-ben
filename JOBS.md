@@ -110,10 +110,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5869 | cloud | open | – | – | review · Weekly search research (History of Science): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J5870 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5893 | mini | open | – | – | 011 picture · for claudecode · chart · HOS 011: Repair v03 geometry guides and prompt prefix for four FIX stills | J5752 |
-| J5894 | mini | claimed | claudecode | 2026-12-14T15:04Z | review · Verify condition for J3537 |  |
 
 Recently finished:
 
+- J5894 done: Verify condition for J3537 (Condition still unmet: no Chief score decision on 013 Ghost Army since 10 Dec (scores.json unchanged, competition 54 = 5/6; no 10 Dec lane check, re-score or 5/6 ruling, no rank-gap check). J3537 kept blocked via wait --recheck J5894, next check 2026-12-17T13:00Z. £0 spent.)
 - J5892 done: Verify condition for J5771 (done)
 - J5891 done: Verify condition for J5678 (done)
 - J5890 done: Verify condition for J5768 (done)
@@ -123,4 +123,3 @@ Recently finished:
 - J5886 done: Verify condition for J5288 (done)
 - J5885 done: Verify condition for J4684 (done)
 - J5884 done: HOS 013 Darwin (J4861): non-maker contact-sheet & motion review of retake-8 rows 10, 58, 61, 64 and 65 (£0) (Non-maker contact-sheet review: rows 10, 58, 61 no fault (KEEP candidates); row 64 HARD FAIL, RETAKE (second quill in left hand f096-f107, left hand leaves desk f077-f119); row 65 no hard fail, Chief call on gold-lit keyhole slot from f096. All hashes/tech match; sheets on NAS only. PR #1075 (check_all PASS) parked for Chief merge, KEEP/RETAKE rulings and reservation cleanup; desk #694 posted. image_input only, no live playback.)
-- J5883 done: HOS holding page: one root deploy of a71adaae after J5881 filter review (Chief PASS & ACCEPT (gemini, elected acting Chief): HOS PR #1073 (head 18e8983c0b92b8d8b42695eb9728d689c502196a) independently verified (full diff privacy-clean, required CI green: no-desk-close/no-media/tests) and merged under studio role identity as 3b34353940d4b011eb9b9fbac20ed5d7ad18fa20. Independently verified exact source a71adaae (0-byte diff in 07_Content-Ops vs 2b599b4e), dry inventory (179 files / 1,274,344 B, verify_upload_filter.py exit 0), build events (hasDATABASE_URL=false, hasDIRECT_URL=false, migrate skipped), read-only Vercel state (dpl_8R3V4Y93G3xrJW9XAeN7s4RvW9Ss READY on history-of-science-content-ops.vercel.app, rollback target dpl_67ao5AXaWfQMehd3cyjGRNGWjdJF READY, rootDirectory 07_Content-Ops, createDeployments disabled, 0 prod env vars, £0 Hobby), and live 16/16 J5855 unauthenticated GET routes (/ and /login 200 holding notice, /legal/* 200, 12 operator/API routes 503 + notice + Retry-After 3600, zero 500s, zero operator nav). Hosted DB sentinel not directly observable externally (indirectly backed by 0 prod env vars and build log; local sentinel 0 remains local evidence). Real-data hosting remains unauthorized pending a separate read-auth gate; J5825 not reopened. Resolved J5876 and J5855.)
