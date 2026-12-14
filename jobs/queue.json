@@ -550363,13 +550363,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-14T20:12Z",
-      "eta": "2026-12-14T22:12Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-14T20:11Z",
-      "result": "",
+      "result": "J5066 condition still MET: B-29 RqYjADxvJy8 has a 100-point retention curve (20 views, 22.2%); St Nazaire none (14 views). Recorded via wait --recheck J5930 (next check 02:15Z). Chief to run: jobs.py reopen J5066. Evidence ~/_desk/J5930/curves_2026-12-14_2012.json",
       "history": [
         {
           "at": "2026-12-14T20:11Z",
@@ -550385,6 +550385,11 @@
           "at": "2026-12-14T20:12Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T20:13Z",
+          "by": "claudecode",
+          "what": "done: J5066 condition still MET: B-29 RqYjADxvJy8 has a 100-point retention curve (20 views, 22.2%); St Nazaire none (14 views). Recorded via wait --recheck J5930 (next check 02:15Z). Chief to run: jobs.py reopen J5066. Evidence ~/_desk/J5930/curves_2026-12-14_2012.json"
         }
       ],
       "remaining_action": "Verify readiness: Chief to reopen: retention curve now exists for B-29; run the drop-off read",
