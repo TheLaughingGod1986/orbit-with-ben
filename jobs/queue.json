@@ -1,5 +1,5 @@
 {
-  "next_id": 5905,
+  "next_id": 5906,
   "jobs": [
     {
       "id": "J0001",
@@ -548093,6 +548093,36 @@
         ],
         "note": "J5792 hold rechecked (commit 9da5fcc605, last_recheck J5904), next check 22:20Z"
       }
+    },
+    {
+      "id": "J5905",
+      "title": "HOS 011 P3:06b v02 corrected start still (2-neck globe + Abbott left neck)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "J5898 Chief split ruling (HOS PR #1087, jobs/reviews/J5898/CHIEF_REVIEW.md & STILL_DECISION.json on HOS origin/main), HOS 011 P3:06b v02 ONLY. P4:05a v01 (260b811b) is ACCEPTED as KEEP_START_ONLY; P3:06b v01 (ee1bcbd8) is REJECTED (FIX) for two fatal defects: (1) THREE-necked glass globe (extra open glass neck at upper right); (2) Abbott seated on the left facing screen-right, exposing only his RIGHT neck while his LEFT neck (required by P3:06b and downstream surgical/dressing rows P3:08a and P3:08b) is turned completely away from camera.\n\nCommission: ONE new versioned corrective start P3_06b_start_v02.png ONLY, ONE Create maximum, zero retries, exact ZERO credits / GBP 0, existing HOS Flow Nano Banana 2.1 route only. P3:07a, P3:08a, and P3:08b remain STRICTLY NOT AUTHORISED until P3:06b v02 is independently accepted.\n\nDriver & Code Gate: Use Chief-accepted still_driver.py (9822355d569126256d01c4eaeb92f7f2c22f6c893e18830322aa49e3d8cc44ad, J5748 / HOS PR #1078) + base _mint_flow_v01_pass1.py (aa1a51166be7b09e5a9a5034741a1e98438e755ba5375d28f1394fc07202d1ec), keeping all 13 persistence/fsync/recovery/Create-guard functions AST-identical (publish DRIVER_CONFIG_DIFF.patch + AST_CHECK.json with the J5747/J5897/J5898 Image-3 anchor slot + hash-pinned verbatim prompt + style-order assert pattern; output filename P3_06b_start_v02.png; include J5744_simpson_cravat_v03, J5747_morton_entry_v02, J5897_simpson_sibling_p5_05a_v01, and J5898_morton_globe_descendants_v01 in prior duplicate-byte rejection).\n\nInputs (exact_ref_count=True, 3 chips max; NEVER attach rejected P3:06b v01 ee1bcbd8, rejected P3:06a v01 cc2161ec, or archive pixels L0018234; no paint patch):\n- Image 1 (look-only house style): 04_sunny_window_v01.jpg (cdb8b421fa121454bb62d9b6dfc1c782c7c95b1634d80c856bb95555cfdc4b45)\n- Image 2 (look-only house style): 10_mint_jar_v01.jpg (311fe7b886f391eaabe32aabc0be1b1989e483dd814237c7095e3a118d423720)\n- Image 3 (Morton + globe continuity anchor): NAS 04_Generated-Clips/J5747_morton_entry_v02/P3_06a_start_v02.png (sha256 50162dd6b97d67a3d0187291a2d09b061d82304fd1986b94eb738e282812048a, hash-verified before run; pre-upload with 0 Creates if not in Flow gallery).\n\nPrompt & Unified Staging/Geometry Fix (solves BOTH v01 failures simultaneously):\n- Wrapper line 1 explicitly separates Images 1-2 (look-only house style refs; do NOT copy their green plant jars, objects, or layout) from Image 3 (P3_06a_start_v02.png, locking Morton's face/hair/bare-upper-lip chin-strap beard/same-day dark frock coat & bow cravat AND the two-necked clear glass globe with transparent flanged glass mouthpiece; do NOT copy its doorway/corridor).\n- Start from full literal J5712 v03 P3:06b prompt (f6866ed4; v02 source 4d26e56028633c78b124cd82755e3b83c1a9e33a0e6c795be792d7618db68a46, unchanged 0.00-7.08 s window; historical v02 timeline 231.89-238.97 s pending J5678).\n- Replace ONLY the opening staging clause (\"Abbott seated upright in the operating chair, collar open at the left neck; Morton holds the same two-necked globe and places its lateral valved glass mouthpiece to Abbott's lips.\") and the shorter v03 inhaler clause with:\n  1. Unified left-to-right staging lock: Morton stands on the LEFT half of the frame leaning gently right, holding the two-necked clear glass globe in both hands with its lateral mouthpiece neck pointing SCREEN-RIGHT (matching Image 3's exact left-to-right orientation). Adult Edward Gilbert Abbott sits UPRIGHT on the RIGHT half of the frame in the 1840s red-upholstered wooden operating chair, turned in three-quarter view facing SCREEN-LEFT toward Morton so Abbott's LEFT cheek, LEFT ear, and the LEFT side of his neck beneath his left jaw are clearly exposed to the camera through his open off-white linen shirt collar, as Morton places the transparent flanged glass mouthpiece to Abbott's lips.\n  2. Strict two-neck globe lock (J5747 wording + smooth-back-wall guard): small hand-held CLEAR GLASS globe with EXACTLY TWO NECKS ONLY — Neck 1: one short vertical open air-inlet glass neck on TOP of the globe; Neck 2: one lateral glass neck pointing SCREEN-RIGHT toward Abbott's lips, ending in a SHORT DARK VALVE COLLAR and, as a SEPARATE piece extending beyond it, a visibly TRANSPARENT FLANGED GLASS MOUTHPIECE with flared lip (NOT dark/opaque/trumpet). The back-left curved glass wall of the globe is completely smooth, round, unbroken clear glass — STRICTLY NO third neck, NO extra spout or opening on the left, back, or side. Natural porous sea sponges inside resting in a shallow pool of clear colourless liquid at the base (nothing white or cloudy inside, no hose, no tube, no ring stand).\n- Preserve full literal Morton age-27/costume/J5684 FLAG specs, full literal Abbott 21-year-old adult printer/clean-shaven/messy brown hair/open off-white linen shirt/red wooden upright operating chair specs, blank unlettered surfaces, and clear-air rule (no smoke, steam, mist, vapour curls, or visible gas anywhere). Add clean background guard: plain warm Ether Dome wooden amphitheatre benches and dark-coated onlookers only — NO glass plant/botanical jars on background side tables.\n\nGuards & Evidence: Shared writer lock; fresh Ultra/account, exact zero price (\"Generating will use 0 credits\"), x1/16:9/High, live balance, pending/liability/active reservations persisted IMMUTABLY BEFORE Create. Unknown/nonzero controls or write failure stop without Create. Pre-Create gallery snapshot, exact one new media ID, =s0 re-encode byte match, duplicate-byte rejection across all prior 011 still batches (including J5898_morton_globe_descendants_v01), exact detail prompt match. Save verified NAS copy in a new versioned NAS folder (<job_id>_p3_06b_v02), preserve rejected P3_06b_start_v01.png (ee1bcbd8) and all originals untouched, publish exact prompt/settings/receipts/producer check in a draft HOS PR, and park for independent non-producer Chief review.\n\nNo self-acceptance, no P3:07a/P3:08a/P3:08b, no video, no narration/source-window/public changes. Preserve J5717/J5729/J5895/J5898/J5903/J5668/J5669/J5678/J4643/J4644 and Ben watch holds.\n",
+      "ref": "J5898",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-14T16:35Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T16:35Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Generate one zero-credit P3:06b v02 start still (Morton left, Abbott right showing left neck, 2-neck globe) and park for independent Chief review",
+      "for": "claudecode",
+      "kind": "image",
+      "plain": "Make one corrected zero-credit start still of Morton giving ether to Abbott (two-neck globe pointing right, Abbott's left neck exposed)"
     }
   ],
   "focus": [
