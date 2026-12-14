@@ -545779,17 +545779,22 @@
           "at": "2026-12-14T10:25Z",
           "by": "claudecode",
           "what": "step 3 of 5 done: Allowlist .vercelignore: CLI dry = 179 files / 1,274,344 bytes, all inside 07_Content-Ops, equals closed allowlist; 14 forbidden fixtures excluded and removed; build running in tmux J5881-build"
+        },
+        {
+          "at": "2026-12-14T10:29Z",
+          "by": "claudecode",
+          "what": "step 4 of 5 done: Filtered 179 files build DB-free; holding 282/0/sentinel 0 locally on filtered set; PR #1072 head b8594ae5 CI green"
         }
       ],
-      "remaining_action": "Finish the DB-free build + holding check on the filtered file set, then receipt and PR",
+      "remaining_action": "Chief review of HOS PR #1072 (exact source/filter approval)",
       "due": "2026-12-14T18:00:00Z",
       "kind": "assembly",
       "plain": "Prepares a safe website upload that excludes film files and private settings",
       "mini_only": true,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-14T10:25Z",
+        "at": "2026-12-14T10:29Z",
         "by": "claudecode",
         "plan": [
           "Enumerate source + build inputs",
@@ -545798,7 +545803,7 @@
           "Local build/filter checks",
           "Receipt, PR, park for Chief"
         ],
-        "note": "Allowlist .vercelignore: CLI dry = 179 files / 1,274,344 bytes, all inside 07_Content-Ops, equals closed allowlist; 14 f"
+        "note": "Filtered 179 files build DB-free; holding 282/0/sentinel 0 locally on filtered set; PR #1072 head b8594ae5 CI green"
       },
       "taskKeys": [
         "HOS:000"
