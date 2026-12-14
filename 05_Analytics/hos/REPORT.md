@@ -151,11 +151,12 @@ Studio reads for Shorts aired in the last 14 days. Stayed to watch: PASS 60%+, W
 
 | Short | Age | Studio views | Stayed | Verdict | Avg viewed | Verdict |
 |---|---:|---:|---:|---|---:|---|
-| [Who Proved Lightning Is Electricity?](https://youtu.be/WFg4FpyoEkE) | 43 h (early) | 254 | 27.5% | MISS | 568.3% | LOOP |
+| [Why Do Astronauts Float in Space?](https://youtu.be/TRkMMfqGez4) | 20 h (early) | 174 | 30.6% | MISS | 79.8% | PASS |
+| [Who Proved Lightning Is Electricity?](https://youtu.be/WFg4FpyoEkE) | 44 h (early) | 316 | 27.2% | MISS | 472.6% | LOOP |
 | [When Did Halley's Comet Come Back?](https://youtu.be/FZTj5Pt8ae4) | 2 d | 27 | 41.7% | too few to judge | 66.1% | too few to judge |
-| [What Were Franklin's Bells?](https://youtu.be/zNcWUK-9SzU) | 5 d | 38 | 25.0% | too few to judge | 138.4% | too few to judge |
+| [What Were Franklin's Bells?](https://youtu.be/zNcWUK-9SzU) | 5 d | 44 | 30.0% | too few to judge | 157.9% | too few to judge |
 | [Did an Apple Fall on Newton's Head?](https://youtu.be/3QEIJ2I8q9s) | 7 d | 4 | 100.0% | too few to judge | 63.9% | too few to judge |
-| [How Did Newton Discover Gravity?](https://youtu.be/9ETHUOUH5-A) | 8 d | 209 | 37.4% | MISS | 50.8% | WATCH |
+| [How Did Newton Discover Gravity?](https://youtu.be/9ETHUOUH5-A) | 8 d | 211 | 37.7% | MISS | 50.5% | WATCH |
 | [Why Did Franklin Never Patent the Lightning Rod?](https://youtu.be/f_-BsKZf8X0) | 12 d | 79 | 10.2% | too few to judge | 57.8% | too few to judge |
 
-Stayed to watch: 0 of 2 judged Shorts at 60%+. Average viewed: 1 of 2 at 70%+.
+Stayed to watch: 0 of 3 judged Shorts at 60%+. Average viewed: 2 of 3 at 70%+.
