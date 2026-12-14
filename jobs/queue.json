@@ -548399,9 +548399,14 @@
           "at": "2026-12-14T17:13Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T17:14Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J5907; initial retention_autopsy.py inspect ran (52 impr, 1.9% CTR, 10 views, 0.0% Avg%, curve suppressed). Checking all WW2:006 48h launch/READS/snapshot files and master video."
         }
       ],
-      "remaining_action": "Run 48h RSI retention autopsy on 9YeKm3e2xto, watch 3 steepest drop windows with video+audio, write channels/ww2/05_Analytics/autopsy/9YeKm3e2xto_48h.md",
+      "remaining_action": "Collecting 48h analytics, launch check data, and verifying master MP4 for Mosquito (9YeKm3e2xto)",
       "due": "2026-12-15T05:05:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -548413,12 +548418,21 @@
       "plain": "Analyse why viewers stayed or left on \"De Havilland Mosquito: Why It Was Made of Wood\" (48h) and write up to 3 fixes",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-14T17:13Z",
+        "of": 5,
+        "at": "2026-12-14T17:14Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect 48h metrics & Studio reads",
+          "Cut & watch video clips with audio",
+          "Diagnose funnel, packaging & trim check",
+          "Write autopsy report & LEARNINGS lesson",
+          "Commit, report & finish job"
+        ],
+        "note": "Claimed J5907; initial retention_autopsy.py inspect ran (52 impr, 1.9% CTR, 10 views, 0.0% Avg%, curve suppressed). Chec"
+      },
+      "taskKeys": [
+        "WW2:006"
+      ]
     }
   ],
   "focus": [
