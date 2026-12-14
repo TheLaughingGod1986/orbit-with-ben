@@ -535209,10 +535209,10 @@
       "stage": "picture",
       "after": "J5743",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-14T13:42Z",
+      "eta": "2026-12-14T15:42Z",
       "created_by": "codex",
       "created_at": "2026-12-13T08:49Z",
       "result": "",
@@ -535311,6 +535311,11 @@
           "at": "2026-12-14T13:42Z",
           "by": "gemini",
           "what": "reopened: Reopening J5748 to record formal Chief acceptance after J5754 durability repair and HOS PRs #1062/#1077/#1078 merged to HOS origin/main."
+        },
+        {
+          "at": "2026-12-14T13:42Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Await receipt durability repair and independent acceptance before releasing correction pictures",
@@ -535318,7 +535323,15 @@
       "plain": "Check that generation evidence is saved before making another surgery picture",
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-14T13:42Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J5749",
