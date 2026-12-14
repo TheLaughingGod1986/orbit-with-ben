@@ -534981,6 +534981,11 @@
           "at": "2026-12-14T04:00Z",
           "by": "relay",
           "what": "condition verification queued: J5851"
+        },
+        {
+          "at": "2026-12-14T04:03Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-14T10:00:00Z"
         }
       ],
       "remaining_action": "Await receipt durability repair and independent acceptance before releasing correction pictures",
@@ -535003,12 +535008,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "NOT MET (J5817, 13 Dec 21:4xZ): unchanged since J5755/J5797. HOS PR1060 still OPEN at head e5afdfeeb136 (last update 09:17Z), 0 reviews, only the claudecode J5754 repair comment; review PR1062 (J5748 FIX, head 957fb597) OPEN, 0 reviews/comments, unchanged since 09:12Z; no acceptance commit on HOS or OWB main since 15:40Z, no J5748 review file, no acceptance job in the queue. STILL MISSING: independent non-producer Chief acceptance of the exact still_driver.py SHA256 df213a8e... / helper hashes bound in J5754_BINDING.json (claudecode produced the repair, so it cannot accept). Chief to queue or run that acceptance, then mark J5748 done. J5744 and J5747 remain held; no Create.",
-        "check_at": "2026-12-14T05:00:26+00:00",
-        "last_recheck": "J5817",
-        "checked_at": "2026-12-13T21:39:41+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5851"
+        "condition": "NOT MET (J5851, 14 Dec 04:05Z): unchanged since J5817. HOS PR1060 OPEN at head e5afdfeeb136, 0 reviews, 1 comment (claudecode J5754 repair, 13 Dec 09:17Z), no update since; review PR1062 (J5748 FIX, head 957fb597) OPEN, 0 reviews/comments, unchanged since 13 Dec 09:12Z; HOS main since 13 Dec 15:40Z has only J5202/J5787/J5825/J5829 and 011 air-date commits, no acceptance; no OWB jobs/reviews/J5748; no acceptance job in the queue. STILL MISSING: independent non-producer Chief acceptance of the exact still_driver.py SHA256 df213a8e... / helper hashes bound in J5754_BINDING.json (claudecode produced the repair, so it cannot accept). Chief to queue or run that acceptance, then mark J5748 done. J5744 blocked and J5747 still gated by after=J5748; no Create.",
+        "check_at": "2026-12-14T10:00:00Z",
+        "last_recheck": "J5851",
+        "checked_at": "2026-12-14T04:03:55+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
