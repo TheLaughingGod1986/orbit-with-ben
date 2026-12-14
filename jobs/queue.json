@@ -538887,6 +538887,11 @@
           "at": "2026-12-14T10:01Z",
           "by": "relay",
           "what": "condition verification queued: J5877"
+        },
+        {
+          "at": "2026-12-14T10:03Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-14T16:10:00Z"
         }
       ],
       "remaining_action": "Recover missing original-upload evidence and finish the independent audit handoff",
@@ -538921,9 +538926,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Need accessible LCZRHUyTiq0 original master matching 5a7b3c42a5f83895897034659fa3fe796ff79a678563412c8cef82b322a806bc or documented exact-file first-frame evidence, plus historical upload-identity evidence for 18 mapped copies and two social-copy mismatches. Three bounded runs checked project, studio-live, archive and dated move receipts; latest e0082c0e79 recovered soap only. Do not repeat unchanged broad scans; require a new authoritative source or independent scope decision. No motion/voice assessment claimed.",
-        "check_at": "2026-12-14T11:01:16+00:00",
-        "recheck_task": "J5877"
+        "condition": "Source part NOT met (J5877 recheck 14 Dec 10:05Z): no new authoritative source for the LCZRHUyTiq0 original master (sha 5a7b3c42...806bc) or upload-identity evidence for the 18 mapped copies and two social-copy mismatches appears in OWB/HOS git or the queue since 13 Dec 14:06Z; no broad scan repeated. Scope part: overtaken by Chief. Chief (claude) accepted the J5790 audit, merged PR 1974 at head 2f43534005 (13 Dec 15:16Z) and closed J5790 (commit 20a382bbaa), with the J4992 hold kept and no proposal approved. So the deliverable J5792 was building toward (a revised PR 1974 for independent Chief review) is already decided. Two later local commits, d8561260ac and e0082c0e79 (soap opening recovered: 46 of 47 sources; shelf readability 35/12 at 168px), are unpushed on codex/J5792-evidence in /Volumes/MiniWork/scratch/J5792-wt. Automatic review rejected their direct publication. CHIEF CALL: either cancel J5792 as overtaken by the J5790 acceptance (jobs.py cancel J5792), or ask for e0082c0e79 as a follow-up data PR and reopen J5792 for that alone (jobs.py reopen J5792). Workers do not repeat the scans. No motion/voice assessment claimed.",
+        "check_at": "2026-12-14T16:10:00Z",
+        "last_recheck": "J5877",
+        "checked_at": "2026-12-14T10:03:24+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
