@@ -114,12 +114,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5818 | mini | open | – | – | 020 thumbs · for codex · thumb · J5647: rebuild Jupiter and Andromeda challengers |  |
 | J5819 | mini | open (after J5818) | – | – | review · J5647: independent review of rebuilt Jupiter and Andromeda thumbnails |  |
 | J5825 | mini | blocked | claudecode | – | assembly · HOS Content Ops: implement database-free holding mode and hosted dry-run guard | https://github.com/TheLaughingGod1986/history-of-science/pull/1066#issuecomment-7681518385 |
-| J5842 | mini | claimed | gemini | 2026-12-14T03:33Z | 011 picture · chart · HOS 011: Fix or rule four J5662 plates that fail picture_qa/polish_gate (J5841 sweep) | J5662 |
 
 Recently finished:
 
 - J5844 done: Verify condition for J5729 (done)
 - J5843 done: Verify condition for J5730 (done)
+- J5842 done: HOS 011: Fix or rule four J5662 plates that fail picture_qa/polish_gate (J5841 sweep) (done)
 - J5841 done: Backlog: QA sweep of the newest packs on both channels (picture_qa, polish_gate, music_gate) (Inventory since J5450 (11 Dec): OWB no new cut or pack (only Solar Orbiter dated-Short source assets). HOS 011 J5662 graphics_v05b + archive_composites_v10b (12 Dec) were ungated: picture_qa+polish_gate 5 PASS (4 chapter cards, Snow composite), 4 FAIL (P1_07a map noise; P2_07b and P4_06a timelines near-black; P3_09a ether-dome split-panel gutter) -> fix job J5842 (no spend). Silent plates, no music_gate. Outputs ~/_desk/J5841/out. Report #1775 7684595963)
 - J5840 done: Verify condition for J2040 (Condition NOT MET. Verified CLI 0.177.4, unchanged original eight allow-list hashes, new merge-refusal-only rule/docs, unchanged draft PR490 f521bcd3f1, and no fresh operator acceptance evidence in owner comments across all three repos since 12 Dec. J2040 input hold updated with --recheck J5840; next check 14 Dec 07:10Z. No security settings changed; J2007 not retried.)
 - J5839 done: Verify condition for J5771 (done)
@@ -127,4 +127,3 @@ Recently finished:
 - J5837 done: Verify condition for J4931 (Verified J4931 remains held: J4944/J5301 done, PRs 1844/1938 merged; J5302 blocked and PR 1946 OPEN at f0207197bc2414dcf9f74c6078a0cc1080103713. Independent enrollment review and registry merge precede render, unchanged gates and independent Short PASS. Updated parent condition with --recheck J5837; next 14 Dec 06:45Z. No media/live changes or spend.)
 - J5836 done: Verify condition for J5737 (Verified 00:12Z: PR1976 OPEN, unmerged, head 0a55c48c0d unchanged; condition unmet. J5737 hold rechecked (last_recheck J5836, 426abaa3e0), next check 2026-12-14T04:00Z. No reopen, no generation.)
 - J5835 done: Verify condition for J5768 (done)
-- J5834 done: MacBook Codex upgrade through idle Gemini maintenance (MacBook Codex CLI upgraded from 0.165.0 to 0.177.4 via idle Gemini (agy) maintenance (GBP 0, no login/plan change). Created ~/_desk/state/macbook-worker.pause when absent (23:45:10Z), verified slot 1 unlocked and zero codex exec processes, ran npm i -g @openai/codex@0.177.4 (exit 0), passed sequential smoke tests for gpt-6.1-sol (4.54s, SMOKE-OK) and gpt-6-astra (4.01s, SMOKE-OK) with exact MacBook worker flags, verified studio-no-server-merge.rules returns forbidden via policy_check.py, confirmed codex debug models now lists 13 models including gpt-6.3-astra (visibility list, text/image/audio), confirmed both slots (macbook and macbook-2) resolve /opt/homebrew/bin/codex at codex-cli 0.177.4, and cleanly removed this run's pause in finally (23:45:29Z). Receipt in jobs/reviews/J5834/ on PR #1989 (branch macbook/J5834, commit 4dbcaac93b). Requesting elected Chief review and merge of PR #1989.)
