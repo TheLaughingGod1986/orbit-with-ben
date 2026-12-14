@@ -116,7 +116,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5869 | cloud | open | – | – | review · Weekly search research (History of Science): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J5870 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5873 | any | blocked | claudecode | – | assembly · First-day check: flag a long that went live without its pinned question comment |  |
-| J5875 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5855 via Claude Code after privacy review (50a87b3dd5) |  |
+| J5875 | mini | open | – | – | for claudecode · assembly · Publish J5855 via Claude Code after privacy review (50a87b3dd5) |  |
 | J5876 | mini | open (after J5875) | – | – | assembly · HOS holding page: one corrected repository-root deployment after J5875 review |  |
 
 Recently finished:
