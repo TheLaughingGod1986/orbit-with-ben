@@ -551312,9 +551312,14 @@
           "at": "2026-12-14T22:30Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T22:31Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Recover missing original-upload evidence and finish the independent audit handoff",
+      "remaining_action": "Check for new evidence or a Chief ruling on J5792 since 16:20Z",
       "kind": "review",
       "recheck_of": "J5792",
       "due": "2026-12-14T14:00:00+00:00",
@@ -551330,10 +551335,13 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-14T22:30Z",
+        "at": "2026-12-14T22:31Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check new sources and Chief ruling",
+          "Record recheck on J5792",
+          "Report"
+        ]
       }
     }
   ],
