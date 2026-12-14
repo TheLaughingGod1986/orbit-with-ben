@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537, J5825.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -113,7 +113,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5801 | mini | blocked | codex | – | for codex · assembly · GPT 6.3 in Codex: read its exact id, smoke-test it, blind-test audio and video, compare on one code task, propose where it goes |  |
 | J5818 | mini | open | – | – | 020 thumbs · for codex · thumb · J5647: rebuild Jupiter and Andromeda challengers |  |
 | J5819 | mini | open (after J5818) | – | – | review · J5647: independent review of rebuilt Jupiter and Andromeda thumbnails |  |
-| J5825 | mini | claimed | codex | 2026-12-14T05:58Z | assembly · HOS Content Ops: implement database-free holding mode and hosted dry-run guard | https://github.com/TheLaughingGod1986/history-of-science/pull/1066#issuecomment-7681518385 |
 | J5850 | any | open (after J5848) | – | – | chief · HOS holding page: decide bounded hosted validation scope |  |
 
 Recently finished:
