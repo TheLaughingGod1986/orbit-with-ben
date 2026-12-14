@@ -111,11 +111,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5867 | mini | blocked | codex | – | for codex · assembly · J5801 follow-up: read GPT 6.3 model list in both MacBook worker slots |  |
 | J5869 | cloud | open | – | – | review · Weekly search research (History of Science): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J5870 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J5887 | mini | claimed | gemini | 2026-12-14T14:02Z | review · Verify condition for J5801 |  |
 | J5888 | mini | open | – | – | review · Verify condition for J5748 |  |
 
 Recently finished:
 
+- J5887 done: Verify condition for J5801 (Condition for J5801 SATISFIED (verified by acting Chief gemini): OWB PR #1994 (64ab594d467e) and PR #1995 (42ef4febb0, J5867 Chief ACCEPT) are MERGED on origin/main (2026-12-14T09:43:07Z via J5871). Both MACBOOK_SLOT_1.json (09:03:19Z, worker/orbit-with-ben) and MACBOOK_SLOT_2.json (09:03:20Z, worker/slot2/orbit-with-ben) confirm direct authenticated model/list on codex-cli 0.177.4 listing gpt-6.3-astra (text, image, audio; no profile overrides). Draft OWB PR #1993 (853111d190) is open with Rules check passing. J5801 reopened with evidence note and updated remaining_action (18:00Z deadline preserved; no probe reruns, no media capability grant, no routing switch). Separate note: J5867 itself remains blocked in queue.json pending its own Chief closeout.)
 - J5886 done: Verify condition for J5288 (done)
 - J5885 done: Verify condition for J4684 (done)
 - J5884 done: HOS 013 Darwin (J4861): non-maker contact-sheet & motion review of retake-8 rows 10, 58, 61, 64 and 65 (£0) (Non-maker contact-sheet review: rows 10, 58, 61 no fault (KEEP candidates); row 64 HARD FAIL, RETAKE (second quill in left hand f096-f107, left hand leaves desk f077-f119); row 65 no hard fail, Chief call on gold-lit keyhole slot from f096. All hashes/tech match; sheets on NAS only. PR #1075 (check_all PASS) parked for Chief merge, KEEP/RETAKE rulings and reservation cleanup; desk #694 posted. image_input only, no live playback.)
@@ -125,4 +125,3 @@ Recently finished:
 - J5880 done: Verify condition for J4861 (done)
 - J5879 done: Publish J5876 via Claude Code after privacy review (8441c7d6b8) (Chief ACCEPT: preflight-stop receipt verified against saved dry inventory; full diff privacy clean, required CI green. HOS PR1071 head 8441c7d6b81fb53fdd6a915059a22771bdcddd6c merged with role identity as 8ca5b89b2bb0007c9841e9481e4ce77133de40d6; GitHub confirms MERGED. J5881 prepares bounded root upload filter and dry inventory proof, due 14 Dec 18:00 UTC, no deployment. J5876 held for J5881 and exact-source amendment (retry 13:00 UTC); J5855 held for hosted evidence and final review (retry 18:00 UTC). No production PASS or live change.)
 - J5878 done: Verify condition for J5876 (J5876 condition NOT MET: receipt commit 8441c7d6b8 not on origin, no PR; paired publish job J5879 still open. Recorded wait --type input --recheck J5878, check 13:00Z. After publish, Chief reviews the unsafe-upload receipt and issues a revised deploy brief; no reopen as-is.)
-- J5877 done: Verify condition for J5792 (done)

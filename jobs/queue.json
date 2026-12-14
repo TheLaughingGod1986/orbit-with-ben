@@ -546413,13 +546413,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-14T12:02Z",
-      "eta": "2026-12-14T14:02Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-14T12:00Z",
-      "result": "",
+      "result": "Condition for J5801 SATISFIED (verified by acting Chief gemini): OWB PR #1994 (64ab594d467e) and PR #1995 (42ef4febb0, J5867 Chief ACCEPT) are MERGED on origin/main (2026-12-14T09:43:07Z via J5871). Both MACBOOK_SLOT_1.json (09:03:19Z, worker/orbit-with-ben) and MACBOOK_SLOT_2.json (09:03:20Z, worker/slot2/orbit-with-ben) confirm direct authenticated model/list on codex-cli 0.177.4 listing gpt-6.3-astra (text, image, audio; no profile overrides). Draft OWB PR #1993 (853111d190) is open with Rules check passing. J5801 reopened with evidence note and updated remaining_action (18:00Z deadline preserved; no probe reruns, no media capability grant, no routing switch). Separate note: J5867 itself remains blocked in queue.json pending its own Chief closeout.",
       "history": [
         {
           "at": "2026-12-14T12:00Z",
@@ -546455,6 +546455,11 @@
           "at": "2026-12-14T12:05Z",
           "by": "gemini",
           "what": "step 3 of 3 done: Reopened J5801 with verified PR #1994/#1995 evidence and updated its remaining_action; preserving 2026-12-14T18:00:00Z deadline and all holds."
+        },
+        {
+          "at": "2026-12-14T12:05Z",
+          "by": "gemini",
+          "what": "done: Condition for J5801 SATISFIED (verified by acting Chief gemini): OWB PR #1994 (64ab594d467e) and PR #1995 (42ef4febb0, J5867 Chief ACCEPT) are MERGED on origin/main (2026-12-14T09:43:07Z via J5871). Both MACBOOK_SLOT_1.json (09:03:19Z, worker/orbit-with-ben) and MACBOOK_SLOT_2.json (09:03:20Z, worker/slot2/orbit-with-ben) confirm direct authenticated model/list on codex-cli 0.177.4 listing gpt-6.3-astra (text, image, audio; no profile overrides). Draft OWB PR #1993 (853111d190) is open with Rules check passing. J5801 reopened with evidence note and updated remaining_action (18:00Z deadline preserved; no probe reruns, no media capability grant, no routing switch). Separate note: J5867 itself remains blocked in queue.json pending its own Chief closeout."
         }
       ],
       "remaining_action": "Closing J5887 after reopening J5801",
