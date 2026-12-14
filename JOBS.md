@@ -115,7 +115,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5860 | mini | blocked | claudecode | – | studio · Field Order History channel audience read 2026-12-14 |  |
 | J5867 | macbook | claimed | macbook | 2026-12-14T10:56Z | assembly · J5801 follow-up: read GPT 6.3 model list in both MacBook worker slots |  |
 | J5869 | cloud | open | – | – | review · Weekly search research (History of Science): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
-| J5870 | mini | claimed | gemini | 2026-12-14T11:07Z | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
+| J5870 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 
 Recently finished:
 
