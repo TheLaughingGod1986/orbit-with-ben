@@ -550310,24 +550310,29 @@
           "at": "2026-12-14T23:54Z",
           "by": "codex",
           "what": "step 1 of 3 done: Read the exact PR head, scratch guard and checkout-owned duration registry; independent tests are running."
+        },
+        {
+          "at": "2026-12-14T23:56Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: 79 tests passed; five additional path cases rejected; live-input canonical digests reproduce; empty registry blocks production."
         }
       ],
-      "remaining_action": "Verify scratch rejection cases and exact duration digests",
+      "remaining_action": "Record the accepted review and hand off enrollment and merge",
       "due": "2026-12-16T12:00:00Z",
       "for": "codex",
       "kind": "review",
       "plain": "Checks the fix for the Pluto Short before it is rebuilt",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-14T23:54Z",
+        "at": "2026-12-14T23:56Z",
         "by": "codex",
         "plan": [
           "Inspect builder and registry",
           "Run independent checks",
           "Record review and handoff"
         ],
-        "note": "Read the exact PR head, scratch guard and checkout-owned duration registry; independent tests are running."
+        "note": "79 tests passed; five additional path cases rejected; live-input canonical digests reproduce; empty registry blocks prod"
       },
       "taskKeys": [
         "OWB:034"
