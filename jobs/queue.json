@@ -533578,6 +533578,11 @@
           "at": "2026-12-14T08:00Z",
           "by": "relay",
           "what": "condition verification queued: J5865"
+        },
+        {
+          "at": "2026-12-14T08:06Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-14T14:10:00Z"
         }
       ],
       "remaining_action": "Await corrected Morton picture and independent acceptance; two Wells starts accepted",
@@ -533602,12 +533607,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "NOT MET (J5843, 14 Dec 01:4xZ): unchanged since J5780/J5812. (1) J5748 independent non-producer acceptance of HOS PR1060 head e5afdfeeb136 (driver df213a8e) still missing: J5748 blocked (own next check 04:00Z), PR1060 OPEN, 0 reviews, last update 13 Dec 09:17Z (producer J5754 comment only), no acceptance job queued (Chief to queue or run it). (2) J5747 corrected Morton P3:06a v02 still open, no Create. (3) independent still acceptance of that v02 not started. P3:03b 2b2509c3 + P3:04b b6e2c848 remain accepted (J5746, PR1963). Parent stays held; no Create, no video/stage PASS.",
-        "check_at": "2026-12-14T09:00:35+00:00",
-        "last_recheck": "J5843",
-        "checked_at": "2026-12-14T01:37:11+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5865"
+        "condition": "NOT MET (J5865, 14 Dec 08:10Z): unchanged since J5843. (1) J5748 independent non-producer acceptance of HOS PR1060 head e5afdfeeb136 (driver df213a8e) still missing: J5748 blocked by codex, PR1060 OPEN, 0 reviews, last update 13 Dec 09:17Z (producer J5754 comment only); FIX review PR1062 OPEN at 957fb597, 0 reviews; HOS main since 01:00Z only #1068 J5825 holding-mode; no acceptance job queued (Chief to queue or run it). (2) J5747 corrected Morton P3:06a v02 still open, unclaimed, no Create. (3) independent still acceptance of that v02 not started. P3:03b 2b2509c3 + P3:04b b6e2c848 remain accepted (J5746, PR1963). Parent stays held; no Create, no video/stage PASS.",
+        "check_at": "2026-12-14T14:10:00Z",
+        "last_recheck": "J5865",
+        "checked_at": "2026-12-14T08:06:56+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-13T09:16Z"
     },
