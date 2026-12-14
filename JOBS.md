@@ -108,10 +108,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5898 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 Morton+globe descendant starts P3:06b and P4:05a (from accepted P3:06a v02) | J5747 |
 | J5901 | mini | blocked | gemini | – | review · Verify condition for J5867 |  |
 | J5903 | mini | open | – | – | 011 picture · for claudecode · image · HOS 011 Simpson sibling start P5:05b (from accepted P5:05a v01) | J5897 |
-| J5904 | mini | claimed | claudecode | 2026-12-14T18:18Z | review · Verify condition for J5792 |  |
 
 Recently finished:
 
+- J5904 done: Verify condition for J5792 (done)
 - J5902 done: Verify condition for J3870 (done)
 - J5900 done: Verify condition for J4938 (done)
 - J5899 done: Verify condition for J4834 (done)
@@ -121,4 +121,3 @@ Recently finished:
 - J5893 done: HOS 011: Repair v03 geometry guides and prompt prefix for four FIX stills (ACCEPT (gemini, elected acting Chief): OWB PR #2000 (head 9e912c0731, merged at 7ae7f3a10a) accepts all four v03 clean geometry guides (P4:08a, P4:09a, P5:07b, P5:15a) and literal PROMPTS_v03.json (4d58e44b; keep J5737 suffix 15a9bea3 verbatim). Producer draft PR #1999 (fc77f5e2) stays OPEN/UNMERGED. All 8 NAS PNGs match deterministic draw_guides_v03.py replay; v01/v02 guides, v03 stills, 3 canonical sources and HOS base files verified untouched; 0 credits, GBP 0. Unblocks bounded v04 four-still follow-up J5895 (for claudecode, 4 outputs max, 0 retries, 0 credits, GBP 0, clean v03 guides permitted as Image 3 ONLY in J5895, labelled guides forbidden, independent Chief review after). No picture-stage PASS, motion KEEP, assembly release or Ben-watch approval; all J5748/J5744/J5747/J5668/J5669/J5678/J4643/J4644 and Ben holds untouched.)
 - J5892 done: Verify condition for J5771 (done)
 - J5891 done: Verify condition for J5678 (done)
-- J5890 done: Verify condition for J5768 (done)
