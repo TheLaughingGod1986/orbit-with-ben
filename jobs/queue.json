@@ -1,5 +1,5 @@
 {
-  "next_id": 5935,
+  "next_id": 5936,
   "jobs": [
     {
       "id": "J0001",
@@ -550685,6 +550685,36 @@
       ],
       "autopsy": "13q4_EoLEN4@48h",
       "plain": "Analyse why viewers stayed or left on \"Space Documentary for Sleep: A Slow Journey From the Moo\" (48h) and write up to 3 fixes"
+    },
+    {
+      "id": "J5935",
+      "title": "OWB sleep film (13q4_EoLEN4): re-pin @OrbitWithBen comment Ugx6FLaVOGOg4gLXqwB4AaABAg and verify persistence",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Follow-up from Chief ruling on J5933 (48 h first-day check FAULT: pinned question missing on Orbit With Ben sleep film `13q4_EoLEN4`, \"Space Documentary for Sleep: A Slow Journey From the Moon to Andromeda\").\n\nIn J5522 (12 Dec 2026), `@OrbitWithBen` posted comment `Ugx6FLaVOGOg4gLXqwB4AaABAg` and clicked Pin, seeing a transient \"Comment pinned\" toast. At the 48 h check (J5933, 14 Dec 21:06Z), `Ugx6FLaVOGOg4gLXqwB4AaABAg` was still published, but NOT pinned (no `Pinned by @OrbitWithBen` badge; 3-dot menu offered `Pin`, not `Unpin`).\n\nDo (Orbit With Ben Studio, CDP 9223; reuse existing `studio.youtube.com` tab via `scripts/cdp_tabs.py`; £0):\n\n1. Lesson 8 read-first: reload `https://studio.youtube.com/video/13q4_EoLEN4/comments` in Orbit Studio (CDP 9223) and clear the `Response status: Unresponded` filter. Read the current comments and pinned state.\n   - If a `@OrbitWithBen` question comment is already marked `Pinned by @OrbitWithBen`, change nothing and go to step 3.\n2. Re-pin `Ugx6FLaVOGOg4gLXqwB4AaABAg` (do NOT post a duplicate comment while `Ugx6FLaVOGOg4gLXqwB4AaABAg` is present; post `02_Video-Projects/_sleep_video_01/11_Upload-Package/Pinned-Comments/sleep_video_01_pinned_v01.txt` as `@OrbitWithBen` ONLY if no channel question comment exists at all):\n   - Open the 3-dot menu on `Ugx6FLaVOGOg4gLXqwB4AaABAg`, click `Pin`, and confirm `\"Pin this comment?\"`.\n   - Wait ~10 s, then hard-reload Studio Comments (and clear `Unresponded` again) to verify that `Pinned by @OrbitWithBen` and the `Unpin` menu action actually persist across a full reload.\n   - If the pin reverts after reload, do NOT loop: capture the exact `PerformPin` / `get_comments` response and park this job for the Chief with that evidence.\n3. Independent read-back (no public video playback):\n   - Verify the channel comment exists with Data API `commentThreads` (commentId, author `@OrbitWithBen`, exact text).\n   - Verify `Pinned by @OrbitWithBen` via signed-out `youtubei/v1/next` (same read-only check used in J5872; never open or play the public watch page).\n4. Record what was done:\n   - Run `python3 scripts/launch_check.py note 13q4_EoLEN4 \"<verified commentId pinned; Studio reload + signed-out readback confirmed>\" --by <your agent name> --git` (do NOT overwrite the historical 48 h reading).\n   - Update `00_Brand/Channel-Setup/PINNED_COMMENTS.json` only if a new commentId had to be posted.\n\nNever: play or open the public video page; edit title, description, thumbnail, Test & Compare, visibility, schedule, end screen or any other setting; delete anything; spend money. £0.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-14T21:15Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T21:15Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Reload 13q4_EoLEN4 Comments in Orbit Studio (CDP 9223), re-pin Ugx6FLaVOGOg4gLXqwB4AaABAg, reload-verify persistence and signed-out readback, and record launch_check note",
+      "due": "2026-12-14T23:30:00Z",
+      "kind": "studio",
+      "plain": "Re-pins the channel question comment on the Orbit sleep film and verifies it stays pinned"
     }
   ],
   "focus": [

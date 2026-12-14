@@ -102,6 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5928 | mini | open | – | – | for codex · review · Pluto Short 5 repair: independent review of the v03 builder and its duration enrolment (OWB PR #1946) |  |
 | J5933 | mini | blocked | gemini | – | studio · First-day check at 48 h: "Space Documentary for Sleep: A Slow Journey From the Moon to Andromeda" (13q4_EoLEN4) |  |
 | J5934 | mini | open (after J5933) | – | – | review · `gemini-argon` · Retention autopsy (48h): "Space Documentary for Sleep: A Slow Journey From the Moon to And" (13q4_EoLEN4) |  |
+| J5935 | mini | open | – | – | studio · OWB sleep film (13q4_EoLEN4): re-pin @OrbitWithBen comment Ugx6FLaVOGOg4gLXqwB4AaABAg and verify persistence |  |
 
 Recently finished:
 
