@@ -1,0 +1,105 @@
+{
+  "job": "J5642",
+  "requested_in": "J5624",
+  "authorised_by": "codex (Chief)",
+  "agent": "gemini",
+  "captured_interval_utc": {
+    "start": "2026-12-12T20:45:57Z",
+    "end": "2026-12-12T20:47:14Z"
+  },
+  "source": "Authenticated Mac mini HOS YouTube Studio browser on CDP port 9460 (existing studio.youtube.com tab via scripts/cdp_tabs.py reuse_page; zero new tabs opened; full page reload before reading and after closing report via Escape). Strictly read-only DOM/network capture and screenshots; zero Studio writes; zero public watch pages played; GBP 0 and 0 credits spent.",
+  "channel_id": "UCXp7HkBIl1LgaznXuZHJyRg",
+  "channel_handle": "@HistoryOfScienceYT",
+  "channel_verified": true,
+  "hos_008_franklin": {
+    "video_id": "YqCWYlv_LCY",
+    "film": "008",
+    "ledger_id": "T051",
+    "read_utc": "2026-12-12T20:46:15Z",
+    "report_opened_utc": "2026-12-12T20:47:00Z",
+    "post_reload_verified_utc": "2026-12-12T20:47:14Z",
+    "visibility": "Public",
+    "duration_display": "9:00",
+    "current_title": "Benjamin Franklin's Kite Experiment Explained",
+    "attached_test_present": true,
+    "test_type": "Title and thumbnail",
+    "experiment_identity": {
+      "experimentId": 1,
+      "armCount": "CREATOR_EXPERIMENT_ARM_COUNT_2",
+      "hasThumbnails": true,
+      "hasTitles": true,
+      "started_at_utc": "2026-11-26T18:00:38Z",
+      "finished_at_utc": "2026-12-10T18:47:46Z",
+      "studio_display_interval": "26 November 2026 at 18:00 to 10 December 2026 at 18:47",
+      "timezone": "Europe/London (UTC on both dates)"
+    },
+    "state": "CREATOR_EXPERIMENT_STATE_FINISHED",
+    "finished_reason": "CREATOR_EXPERIMENT_FINISHED_REASON_COMPLETED",
+    "result_state": "CREATOR_EXPERIMENT_RESULT_STATE_NOT_ENOUGH_DATA",
+    "winner_arm": "CREATOR_EXPERIMENT_ARM_UNSPECIFIED",
+    "selected_arm": "CREATOR_EXPERIMENT_ARM_1",
+    "results_displayed_after_reload": false,
+    "studio_verdict": "Not enough impressions to declare a winner",
+    "arms": [
+      {
+        "arm": "CREATOR_EXPERIMENT_ARM_1",
+        "ledger_side": "a",
+        "title": "Benjamin Franklin's Kite Experiment Explained",
+        "thumbnail_text": "THE KEY SPARKED",
+        "watch_time_share_display": "—",
+        "watch_time_share_pct": null,
+        "status_badge": "Now visible to all viewers"
+      },
+      {
+        "arm": "CREATOR_EXPERIMENT_ARM_2",
+        "ledger_side": "b",
+        "title": "Why Did Franklin Fly a Kite in a Storm?",
+        "thumbnail_text": "NO BOLT STRUCK",
+        "watch_time_share_display": "—",
+        "watch_time_share_pct": null,
+        "status_badge": null
+      }
+    ],
+    "experiment_impressions": null,
+    "ctr_a": null,
+    "ctr_b": null,
+    "ledger_winner": "draw",
+    "verbatim_report_dialog": "Title and thumbnail\nA/B test report\nNot enough impressions to declare a winner\n9:00\nBenjamin Franklin's Kite Experiment Explained\nHistory of Science\nNow visible to all viewers\n—\nWatch-time share\n9:00\nWhy Did Franklin Fly a Kite in a Storm?\nHistory of Science\n—\nWatch-time share\nSet this option\nTest finished. Ran from 26 November 2026 at 18:00 to 10 December 2026 at 18:47.\nNew test\nDone"
+  },
+  "guards": {
+    "read_only": true,
+    "no_continue_clicked": true,
+    "no_replacement_or_new_test": true,
+    "no_title_or_thumbnail_changes": true,
+    "no_invented_winner": true,
+    "finished_report_preserved": true,
+    "j0777_j4992_in_force": true,
+    "studio_writes": 0,
+    "public_watch_pages_played": 0,
+    "spend_gbp": 0,
+    "spend_credits": 0
+  },
+  "screenshots_outside_git": [
+    {
+      "kind": "details_top",
+      "path": "/Users/benjaminoats/_desk/J5642/2026-12-12/YqCWYlv_LCY_008_franklin_details_20261212T2046Z.png",
+      "sha256": "56db17232d6c362cd704c428f3e851876469dfc545462f777bf502f3b46de56a",
+      "bytes": 334594,
+      "captured_utc": "2026-12-12T20:46:10Z"
+    },
+    {
+      "kind": "thumbnail_section",
+      "path": "/Users/benjaminoats/_desk/J5642/2026-12-12/YqCWYlv_LCY_008_franklin_thumbnail_section_20261212T2046Z.png",
+      "sha256": "1c2590b57dce0fb3e7cadbc19a45ce75c58d0bcc32bd75ce1097691e284c82d8",
+      "bytes": 225695,
+      "captured_utc": "2026-12-12T20:46:13Z"
+    },
+    {
+      "kind": "test_report",
+      "path": "/Users/benjaminoats/_desk/J5642/2026-12-12/YqCWYlv_LCY_008_franklin_test_report_20261212T2047Z.png",
+      "sha256": "bdaedd44c42e82beca7e6a39978903ca40caa7d840e2652c077a8bc22846a8b5",
+      "bytes": 333250,
+      "captured_utc": "2026-12-12T20:47:00Z"
+    }
+  ]
+}
