@@ -545497,13 +545497,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-14T10:08Z",
-      "eta": "2026-12-14T12:08Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-14T10:07Z",
-      "result": "",
+      "result": "J5876 condition NOT MET: receipt commit 8441c7d6b8 not on origin, no PR; paired publish job J5879 still open. Recorded wait --type input --recheck J5878, check 13:00Z. After publish, Chief reviews the unsafe-upload receipt and issues a revised deploy brief; no reopen as-is.",
       "history": [
         {
           "at": "2026-12-14T10:07Z",
@@ -545519,6 +545519,11 @@
           "at": "2026-12-14T10:08Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T10:09Z",
+          "by": "claudecode",
+          "what": "done: J5876 condition NOT MET: receipt commit 8441c7d6b8 not on origin, no PR; paired publish job J5879 still open. Recorded wait --type input --recheck J5878, check 13:00Z. After publish, Chief reviews the unsafe-upload receipt and issues a revised deploy brief; no reopen as-is."
         }
       ],
       "remaining_action": "Verify readiness: Record the unsafe upload evidence and return for a revised deployment brief",
