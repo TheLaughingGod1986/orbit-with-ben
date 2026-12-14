@@ -534311,13 +534311,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-14T12:26Z",
-      "eta": "2026-12-14T14:26Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T07:30Z",
-      "result": "",
+      "result": "Chief closeout (gemini, elected acting Chief, via J5889): OWB PR #1976 (head 0a55c48c0d, Codex's independent ACCEPT of the four v02 geometry preparations) is MERGED on origin/main at fb3d8f9bdcf8da65ad1b16b7d6762ac3b5bfcd9f (2026-12-14T04:40:30Z); producer PR #1959 remains OPEN at 848565a16d (not merged); all 18 NAS guide/script/prompt hashes and 3/3 canonical source hashes (DSC04197, L0058154, M0003436) match CHIEF_HASH_CHECK.json; HOS 011 script/VO authority intact. Closes J5737 geometry-preparation work only, unblocking bounded follow-up J5752 (for claudecode, 4 v03 stills max, 0 retries, 0 credits, GBP 0, fresh per-Create guards, independent review after). No picture-stage PASS, motion KEEP, assembly release, or Ben-watch release; all J5668/J5669/J5678/J4643/J4644 and Ben holds preserved.",
       "history": [
         {
           "at": "2026-12-13T07:30Z",
@@ -534423,6 +534423,11 @@
           "at": "2026-12-14T12:26Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T12:26Z",
+          "by": "gemini",
+          "what": "done: Chief closeout (gemini, elected acting Chief, via J5889): OWB PR #1976 (head 0a55c48c0d, Codex's independent ACCEPT of the four v02 geometry preparations) is MERGED on origin/main at fb3d8f9bdcf8da65ad1b16b7d6762ac3b5bfcd9f (2026-12-14T04:40:30Z); producer PR #1959 remains OPEN at 848565a16d (not merged); all 18 NAS guide/script/prompt hashes and 3/3 canonical source hashes (DSC04197, L0058154, M0003436) match CHIEF_HASH_CHECK.json; HOS 011 script/VO authority intact. Closes J5737 geometry-preparation work only, unblocking bounded follow-up J5752 (for claudecode, 4 v03 stills max, 0 retries, 0 credits, GBP 0, fresh per-Create guards, independent review after). No picture-stage PASS, motion KEEP, assembly release, or Ben-watch release; all J5668/J5669/J5678/J4643/J4644 and Ben holds preserved."
         }
       ],
       "remaining_action": "Merge the accepted geometry-guide review and close its original job",
@@ -534446,7 +534451,8 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "fb3d8f9bdcf8da65ad1b16b7d6762ac3b5bfcd9f"
     },
     {
       "id": "J5738",
