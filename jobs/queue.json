@@ -532459,9 +532459,14 @@
           "at": "2026-12-14T02:15Z",
           "by": "relay",
           "what": "condition verification queued: J5846"
+        },
+        {
+          "at": "2026-12-14T02:22Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-12-14T08:30:00Z"
         }
       ],
-      "remaining_action": "Four starts accepted; four need J5734 geometry guides and independent review (PR1956)",
+      "remaining_action": "Chief closeout of superseded J5718 (overtaken by J5752; PR1956, PR1959, PR1961, PR1976 and HOS PR1055 remain open)",
       "for": "claudecode",
       "kind": "image",
       "plain": "Fix eight scene pictures in the surgery film",
@@ -532483,12 +532488,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "SUPERSEDED, do not reopen (J5813, 20:1xZ, re-verified): Chief codex accepted the v02 geometry prep at 0a55c48c0d (J5737, 09:03Z) and queued J5752 as a NEW bounded commission for P4:08a P4:09a P5:07b P5:15a; its brief says it is not a restart of exhausted J5718. J5752 is still open and unclaimed. Since J5793 the J5737 ruling branch codex/j5737-chief-review IS on origin as draft PR #1976 (head 0a55c48c0d, open, unmerged); PR1959 (848565a16d) and PR1961 (ff3ed5da71) still open. Nothing for a worker to do on J5718. Chief to close it: jobs.py reopen J5718 then jobs.py done J5718 --note \"overtaken by J5752\" (or keep held until J5752 results land). Four accepted starts (P3:10a P4:07a P4:07b P5:09a) stay untouched.",
-        "check_at": "2026-12-14T03:15:26+00:00",
-        "last_recheck": "J5813",
-        "checked_at": "2026-12-13T20:08:35+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5846"
+        "condition": "SUPERSEDED, do not reopen (re-verified J5846, 14 Dec 02:22Z): nothing changed since J5813. Chief codex accepted v02 geometry prep at 0a55c48c0d (J5737) and queued J5752 as a NEW bounded commission for P4:08a P4:09a P5:07b P5:15a (explicitly not a restart of exhausted J5718). J5752 is still open/unclaimed (after blocked J5737, next check 04:00Z; no J5752 folder on NAS). OWB PR #1976 (draft, head 0a55c48c0d), PR #1959 (848565a16d), PR #1961 (ff3ed5da71), PR #1956 (649ea59014) and HOS PR #1055 (draft, 456f740f5c) are all still OPEN and unmerged with 0 reviews. Chief to close J5718 as overtaken by J5752 (or keep held until J5752 results land). Four accepted starts (P3:10a P4:07a P4:07b P5:09a) stay untouched.",
+        "check_at": "2026-12-14T08:30:00Z",
+        "last_recheck": "J5846",
+        "checked_at": "2026-12-14T02:22:44+00:00",
+        "checked_by": "macbook-2"
       },
       "escalated_at": "2026-12-13T07:34Z"
     },
