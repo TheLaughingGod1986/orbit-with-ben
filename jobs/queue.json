@@ -542529,9 +542529,14 @@
           "at": "2026-12-14T01:36Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T01:36Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Await corrected Morton picture and independent acceptance; two Wells starts accepted",
+      "remaining_action": "Check J5730 gates",
       "kind": "review",
       "recheck_of": "J5730",
       "due": "2026-12-14T02:32:50+00:00",
@@ -542541,9 +542546,15 @@
         "of": 3,
         "at": "2026-12-14T01:36Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J5730 + gate jobs",
+          "Check PR1060 + J5747/J5748",
+          "Record wait + finish"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
