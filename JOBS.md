@@ -101,7 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5926 | mini | blocked | – | – | assembly · Archive the 17 stale History of Science reader copies to the NAS in the night window (Round-2 manifest) |  |
 | J5928 | mini | open | – | – | for codex · review · Pluto Short 5 repair: independent review of the v03 builder and its duration enrolment (OWB PR #1946) |  |
 | J5932 | mini | open | – | – | 011 picture · for claudecode · chart · HOS 011: v05 geometry guide and prompt for final remaining row P4:09a ONLY (fix level knees) |  |
-| J5933 | mini | open | – | – | studio · First-day check at 48 h: "Space Documentary for Sleep: A Slow Journey From the Moon to Andromeda" (13q4_EoLEN4) |  |
+| J5933 | mini | claimed | gemini | 2026-12-14T21:21Z | studio · First-day check at 48 h: "Space Documentary for Sleep: A Slow Journey From the Moon to Andromeda" (13q4_EoLEN4) |  |
 | J5934 | mini | open (after J5933) | – | – | review · `gemini-argon` · Retention autopsy (48h): "Space Documentary for Sleep: A Slow Journey From the Moon to And" (13q4_EoLEN4) |  |
 
 Recently finished:
