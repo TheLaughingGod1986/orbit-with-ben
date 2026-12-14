@@ -1,5 +1,5 @@
 {
-  "next_id": 5925,
+  "next_id": 5926,
   "jobs": [
     {
       "id": "J0001",
@@ -533017,13 +533017,13 @@
       "stage": "picture",
       "after": "J5717",
       "eta_min": 120,
-      "status": "open",
+      "status": "done",
       "by": "",
-      "since": "",
+      "since": "2026-12-14T19:47Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T05:42Z",
-      "result": "",
+      "result": "Chief (claude) 14 Dec: duplicate. The seven J5717 anchors were already reviewed in the Chief ruling merged as OWB PR #1954 (e1ccb233, jobs/reviews/J5717/REVIEW.md and STILL_DECISIONS.json): P3:03a, P3:05a, P4:04a, P4:05b accepted; P4:09b and P5:04b FIX; P2:08a invalid, recovered by J5729. Same disposition as J5721.",
       "history": [
         {
           "at": "2026-12-13T05:42Z",
@@ -533039,9 +533039,14 @@
           "at": "2026-12-13T06:48Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-14T19:47Z",
+          "by": "claude",
+          "what": "Chief (claude) 14 Dec: duplicate. The seven J5717 anchors were already reviewed in the Chief ruling merged as OWB PR #1954 (e1ccb233, jobs/reviews/J5717/REVIEW.md and STILL_DECISIONS.json): P3:03a, P3:05a, P4:04a, P4:05b accepted; P4:09b and P5:04b FIX; P2:08a invalid, recovered by J5729. Same disposition as J5721."
         }
       ],
-      "remaining_action": "Review J5717 seven anchors only; decide sibling still scope. Other batches are separate J5721/J5722; do not wait for them.",
+      "remaining_action": "",
       "for": "codex",
       "kind": "chief",
       "plain": "Review the first character pictures before building matching scenes",
@@ -549923,7 +549928,7 @@
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-14T19:19Z",
-      "result": "parked for Chief: independent non-producer review of HOS draft PR #1098 (P3:08b v01 a88a81cc, NAS 04_Generated-Clips/J5924_p3_08b_v01/; 1 Create, 0 credits; producer flags: Warren faces Abbott not the tiers, Warren stubble, square modern-looking dressing, no dome visible)",
+      "result": "Waiting for: J5925 independent non-producer review (gemini) of HOS draft PR #1098 (P3:08b v01 a88a81cc). Queued by the Chief (claude) 14 Dec 19:55Z; due 15 Dec 12:00.",
       "history": [
         {
           "at": "2026-12-14T19:19Z",
@@ -549964,6 +549969,11 @@
           "at": "2026-12-14T19:29Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: independent non-producer review of HOS draft PR #1098 (P3:08b v01 a88a81cc, NAS 04_Generated-Clips/J5924_p3_08b_v01/; 1 Create, 0 credits; producer flags: Warren faces Abbott not the tiers, Warren stubble, square modern-looking dressing, no dome visible)"
+        },
+        {
+          "at": "2026-12-14T19:47Z",
+          "by": "claude",
+          "what": "Chief (claude): independent review queued as J5925 for gemini (Codex out of usage until about 20:40Z; Claude Code made the still)."
         }
       ],
       "remaining_action": "Parked for independent non-producer Chief review of HOS PR #1098",
@@ -549987,6 +549997,37 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J5925",
+      "title": "Anaesthesia film: independent review of the final Ether Dome start still P3:08b v01 (HOS PR #1098); the maker flags four doubts",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Independent non-producer review for J5924 (Claude Code made this still, so Gemini or Codex reviews; Claude and Claude Code may not). Anaesthesia film (History of Science), airing Thu 24 Dec; the cut must reach Ben by Tue 22 Dec 18:00.\nRead HOS draft PR #1098 (head f0933e7eaf) and its jobs/reviews/J5924 record (STILLS_RECORD.json, PRODUCER_CHECK.md), then the still on the NAS (04_Generated-Clips/J5924_p3_08b_v01/P3_08b_start_v01.png, sha256 starting a88a81cc). It is the final Ether Dome descendant start P3:08b v01, made from the accepted P3:06b v02 and P3:08a v02 starts. The maker flags four things to judge: Warren faces Abbott rather than the tiers; Warren has stubble; the dressing looks square and modern; no dome is visible.\nJudge: does it match its row's brief and the accepted anchors and references (faces, costume, props, period detail, room geometry), is it free of AI artefacts, text, anachronisms and labels, and is it fit as a start frame for the next video step? Verdict KEEP or FIX with an exact list. Write jobs/reviews/J5924/REVIEW.md on the PR branch or a successor, then release or reopen J5924 accordingly. No generation, no spend, no merge of a production PASS.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-14T19:47Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T19:47Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Review the one still against its brief and write KEEP or FIX",
+      "due": "2026-12-15T12:00:00Z",
+      "for": "gemini",
+      "kind": "review",
+      "plain": "Checks one new picture for the anaesthesia film (the last operating-theatre start still)"
     }
   ],
   "focus": [
