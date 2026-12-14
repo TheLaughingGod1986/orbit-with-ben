@@ -543823,9 +543823,14 @@
           "at": "2026-12-14T10:21Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-14T18:00:00Z"
+        },
+        {
+          "at": "2026-12-14T10:42Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-14T18:00:00Z"
         }
       ],
-      "remaining_action": "Wait for safe upload packaging, deployment evidence and final review",
+      "remaining_action": "Wait for J5883 hosted HTTP/alias/rollback evidence and final Chief review",
       "due": "2026-12-14T18:00:00Z",
       "kind": "assembly",
       "plain": "Replaces the History of Science app's error page with a simple holding page, checked first on a test copy",
@@ -543847,7 +543852,7 @@
       "escalated_at": "2026-12-14T05:54Z",
       "hold": {
         "type": "dependency",
-        "condition": "J5879 merged preflight-stop receipt PR1071 at 8ca5b89b2bb0007c9841e9481e4ce77133de40d6; J5876 made no deployment. J5881 prepares safe upload-filter PR, then elected Chief must approve exact source and amendment before J5876 attempts deployment. J5855 stays held until HTTP/alias/rollback evidence and final review; no hosted PASS.",
+        "condition": "J5881 accepted and merged HOS PR #1072 as a71adaae0df2a161dfbc5026e918a185d87f468c; exact-source deployment amendment queued as J5883. J5855 stays held until J5883 hosted HTTP/alias/rollback evidence and final Chief review; no hosted PASS.",
         "check_at": "2026-12-14T18:00:00Z"
       }
     },
