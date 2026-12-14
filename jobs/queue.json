@@ -548912,7 +548912,7 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "cancelled",
+      "status": "open",
       "by": "",
       "since": "",
       "eta": "",
@@ -548969,33 +548969,20 @@
           "at": "2026-12-14T19:21Z",
           "by": "gemini",
           "what": "cancelled"
+        },
+        {
+          "at": "2026-12-14T19:21Z",
+          "by": "gemini",
+          "what": "reopened: Dependency satisfied: P3:07a v02 (185aa2a7) and P3:08a v02 (a2172c31) independently accepted in J5920 (HOS PR #1097 merged at b63b2923); closing J5912"
         }
       ],
       "remaining_action": "Waiting on J5920 (P3:07a v02 + P3:08a v02) independent Chief acceptance; close J5912 only after both v02 stills are accepted",
       "for": "gemini",
       "kind": "image",
       "plain": "Make two zero-credit start stills from accepted P3:06b v02: Explorer watching sleeping Abbott (P3:07a) and Warren operating on Abbott's left neck (P3:08a)",
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-14T18:06Z",
-        "by": "claudecode",
-        "plan": [
-          "Briefs + driver config + AST check",
-          "Preupload refs + 2 zero-credit Creates",
-          "NAS copies + verify",
-          "Draft HOS PR + park for Chief"
-        ],
-        "note": "2 Creates at 0 credits (P3:07a b0b89ce5, P3:08a 727acc35); NAS J5912_abbott_descendants_v01 verified; draft HOS PR #1092"
-      },
       "taskKeys": [
         "HOS:011"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "J5912 Chief ruling merged (HOS PR #1093 @ 2dafcb86): REJECT (FIX) both P3:07a v01 (b0b89ce5) and P3:08a v01 (727acc35). Waiting on independent non-producer Chief acceptance of bounded 0-credit v02 remint job J5920 (P3:07a v02 + P3:08a v02). P3:08b strictly NOT authorised until P3:08a v02 is independently accepted.",
-        "check_at": "2026-12-14T21:00:00Z"
-      },
       "escalated_at": "2026-12-14T19:10Z",
       "rerouted_from": {
         "needs": "mini",
