@@ -548014,10 +548014,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-14T16:18Z",
+      "eta": "2026-12-14T18:18Z",
       "created_by": "relay",
       "created_at": "2026-12-14T16:17Z",
       "result": "",
@@ -548031,6 +548031,11 @@
           "at": "2026-12-14T16:17Z",
           "by": "relay",
           "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (no Claude run for 92 min (heartbeat 2026-12-14T14:42:20Z)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-12-14T16:18Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Verify readiness: Recover missing original-upload evidence and finish the independent audit handoff",
@@ -548045,7 +548050,15 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true
+      "open_claim": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-14T16:18Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
