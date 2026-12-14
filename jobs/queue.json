@@ -1,5 +1,5 @@
 {
-  "next_id": 5874,
+  "next_id": 5875,
   "jobs": [
     {
       "id": "J0001",
@@ -533457,6 +533457,11 @@
           "at": "2026-12-14T01:41Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-14T04:30:00Z"
+        },
+        {
+          "at": "2026-12-14T09:41Z",
+          "by": "relay",
+          "what": "condition verification queued: J5874"
         }
       ],
       "remaining_action": "Wait for independent acceptance of the HOS 011 still-driver repair and corrected Squire and Simpson starts",
@@ -533483,10 +533488,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET, verified 14 Dec 01:50Z in J5844 (unchanged since J5816/J5804). HOS PR1060 still OPEN draft at e5afdfeeb136 (last update 13 Dec 09:17Z), 0 reviews, only the producer J5754 repair comment: exact driver df213a8e and helper aa1a5116 still lack independent non-producer acceptance; J5748 blocked (next check 04:00Z), review PR1062 OPEN 957fb597, 0 reviews; no jobs/reviews/J5748 or J5754 on OWB main. PR1056 OPEN draft 4abfcae6, 0 reviews; PR1061 merged 077571d603 (Long 506c71b9 KEEP start only). J5744 Simpson blocked; J5747 Morton open behind acceptance. NAS 011 folder: no file written since 13 Dec 18:00Z (no corrected v03 start). HOS desk #694 read through 7683533196: J5788/J5825 rulings unrelated, J5824/J5826 Gemini rechecks NOT MET; no acceptance. HOS origin/main 46ceaf56, nothing new since 22:18Z. Preserve J5717/J5668/J5669/J5678/J4643/J4644 and Ben watch; no generation, spend or live change.",
-        "check_at": "2026-12-14T04:30:00Z",
+        "check_at": "2026-12-14T10:41:23+00:00",
         "last_recheck": "J5844",
         "checked_at": "2026-12-14T01:41:19+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5874"
       },
       "escalated_at": "2026-12-13T08:53Z"
     },
@@ -545069,6 +545075,37 @@
         ],
         "note": "launch_check: --pinned yes|no on record (required at a long's 6 h, refused for Shorts); judge FAULT 'No pinned question'"
       }
+    },
+    {
+      "id": "J5874",
+      "title": "Verify condition for J5729",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5729: NOT MET, verified 14 Dec 01:50Z in J5844 (unchanged since J5816/J5804). HOS PR1060 still OPEN draft at e5afdfeeb136 (last update 13 Dec 09:17Z), 0 reviews, only the producer J5754 repair comment: exact driver df213a8e and helper aa1a5116 still lack independent non-producer acceptance; J5748 blocked (next check 04:00Z), review PR1062 OPEN 957fb597, 0 reviews; no jobs/reviews/J5748 or J5754 on OWB main. PR1056 OPEN draft 4abfcae6, 0 reviews; PR1061 merged 077571d603 (Long 506c71b9 KEEP start only). J5744 Simpson blocked; J5747 Morton open behind acceptance. NAS 011 folder: no file written since 13 Dec 18:00Z (no corrected v03 start). HOS desk #694 read through 7683533196: J5788/J5825 rulings unrelated, J5824/J5826 Gemini rechecks NOT MET; no acceptance. HOS origin/main 46ceaf56, nothing new since 22:18Z. Preserve J5717/J5668/J5669/J5678/J4643/J4644 and Ben watch; no generation, spend or live change.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5729 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-14T09:41Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T09:41Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for independent acceptance of the HOS 011 still-driver repair and corrected Squire and Simpson starts",
+      "kind": "review",
+      "recheck_of": "J5729",
+      "due": "2026-12-14T10:41:23+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
