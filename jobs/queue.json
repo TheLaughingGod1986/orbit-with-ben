@@ -534712,6 +534712,11 @@
           "at": "2026-12-14T06:35Z",
           "by": "relay",
           "what": "condition verification queued: J5859"
+        },
+        {
+          "at": "2026-12-14T06:39Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-14T10:00:00Z"
         }
       ],
       "remaining_action": "Wait for independent non-producer Chief acceptance of J5754 repaired pre-Create receipt durability code (J5748) before making the Simpson v03 correction",
@@ -534728,12 +534733,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Rechecked 2026-12-13T22:29Z by J5824 (gemini). Gate 2 MET: HOS PR #1061 (J5742 ruling, head 95a013f039) merged 2026-12-13T08:54:55Z as 077571d603 on HOS origin/main (46ceaf56). Gate 1 UNMET: J5748 remains blocked (codex, last rechecked by J5817 at 21:39Z, next check 2026-12-14T04:00:00Z) with no accepted code hash. HOS PR #1060 (J5754 repair, head e5afdfeeb136; jobs/reviews/J5743/still_driver.py SHA256 9822355d... matching J5754_BINDING.json, note producer comment cited df213a8e...; base _mint_flow_v01_pass1.py unchanged aa1a5116...) remains OPEN draft with 0 reviews and only the producer 09:17Z comment; HOS PR #1062 (codex J5748 FIX review 957fb597) remains OPEN with 0 reviews/comments; no acceptance commit, branch, open/claimed queue job, or desk (#7681528005) / thread (#7681551688) acceptance exists. Release J5744 only after independent non-producer Chief acceptance records the exact repaired driver/helper hashes. Aligned next check to J5748 at 2026-12-14T04:00:00Z. No Create, no Flow touched, GBP 0.",
-        "check_at": "2026-12-14T07:35:27+00:00",
-        "last_recheck": "J5824",
-        "checked_at": "2026-12-13T22:29:26+00:00",
-        "checked_by": "gemini",
-        "recheck_task": "J5859"
+        "condition": "J5859 verified 14 Dec 2026: publication gate MET, HOS PR1061 merged as 077571d603. Independent non-producer code acceptance UNMET: J5748 remains blocked; PR1060 remains draft OPEN at e5afdfeeb136 with zero reviews and only producer repair comment; PR1062 remains OPEN at 957fb597 with zero reviews/comments. Actual still_driver.py SHA256 9822355d569126256d01c4eaeb92f7f2c22f6c893e18830322aa49e3d8cc44ad matches J5754_BINDING.json; producer comment df213a8e is not the current file hash. No subsequent acceptance found in queue, desk or thread. Chief must independently review exact repair and helper hashes under J5748; no Create until accepted. Retry aligned to J5748 at 10:00Z. No Flow, generation or spend.",
+        "check_at": "2026-12-14T10:00:00Z",
+        "last_recheck": "J5859",
+        "checked_at": "2026-12-14T06:39:46+00:00",
+        "checked_by": "codex"
       }
     },
     {
