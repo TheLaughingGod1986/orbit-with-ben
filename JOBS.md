@@ -83,7 +83,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5615 | mini | blocked | gemini | – | 010 upload · studio · FOH 010 Hobart's Funnies (vmGsNriZV4g): post and pin comment once Public (Tue 22 Dec 17:00Z) |  |
 | J5618 | mini | blocked | gemini | – | review · J4029: Newton settled first-seven-day readout | J4029 |
 | J5624 | mini | blocked | codex | – | review · Weekly HOS audit: our YouTube numbers + competitors -> next-video improvements |  |
-| J5636 | mini | blocked | – | – | review · HOS Rule 41: re-read Newton's search window once its 7 days have settled (from 14 Dec) |  |
+| J5636 | mini | open | – | – | review · HOS Rule 41: re-read Newton's search window once its 7 days have settled (from 14 Dec) |  |
 | J5643 | mini | blocked | codex | – | 009 thumbs · studio · HOS 009: T052 read-only result check |  |
 | J5651 | macbook | blocked | macbook-2 | – | assembly · MacBook: remove ~100 GB of broken temporary fetch files from the slot 1 Orbit clone (found by J5588) |  |
 | J5668 | mini | blocked | claudecode | – | 011 picture · for claudecode · assembly · HOS 011: Correct the 38 scoped scene windows with cleared media | J5661 |
@@ -112,6 +112,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5867 | mini | blocked | codex | – | for codex · assembly · J5801 follow-up: read GPT 6.3 model list in both MacBook worker slots |  |
 | J5869 | cloud | open | – | – | review · Weekly search research (History of Science): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J5870 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
+| J5886 | mini | open | – | – | review · Verify condition for J5288 |  |
+| J5887 | mini | open | – | – | review · Verify condition for J5801 |  |
 
 Recently finished:
 
