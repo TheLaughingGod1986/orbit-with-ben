@@ -1,5 +1,5 @@
 {
-  "next_id": 5944,
+  "next_id": 5945,
   "jobs": [
     {
       "id": "J0001",
@@ -532784,6 +532784,11 @@
           "at": "2026-12-14T06:51Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-14T10:30:00Z"
+        },
+        {
+          "at": "2026-12-14T23:02Z",
+          "by": "relay",
+          "what": "condition verification queued: J5944"
         }
       ],
       "remaining_action": "J5729 recovers Long (P2:08a) without Create and corrects Squire (P4:09b) and Simpson (P5:04b); independent Chief acceptance completes the seven starts",
@@ -532809,10 +532814,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET, verified 14 Dec 06:5xZ in J5862 (unchanged since J5828/J5810). J5729 still blocked (last recheck J5844 01:41Z): only Long P2:08a KEEP start accepted (PR1061 merged 077571d603, NAS 506c71b9); P4:09b Squire v02 031b7501 and P5:04b Simpson v02 7a2d6cd8 rejected FIX, no corrected v03 start; NAS 011 folder has no file written since 13 Dec 22:30Z. Gates unchanged: J5748 blocked (J5851 04:03Z, next 10:00Z); HOS PR1060 draft OPEN e5afdfee, 0 reviews, last update 13 Dec 09:17Z; PR1062 OPEN 957fb597 and PR1056 draft OPEN 4abfcae6, both 0 reviews; J5744 blocked on J5748 (J5859 06:39Z, next 10:00Z). New HOS main since last check: J5825/J5829 holding mode (PR1068), unrelated; new PR1069 (J5842 plate rebuild v05c/v10c) is not the anchor starts. No new anchor job after J5809. Wait for J5729 publication with exact P4:09b/P5:04b hashes and independent Chief acceptance (four originals accepted PR1954; Long accepted PR1061; no blind repeat review). No generation, spend or Flow use.",
-        "check_at": "2026-12-14T10:30:00Z",
+        "check_at": "2026-12-15T00:02:56+00:00",
         "last_recheck": "J5862",
         "checked_at": "2026-12-14T06:51:39+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5944"
       }
     },
     {
@@ -551429,6 +551435,37 @@
       "for": "claudecode",
       "kind": "image",
       "plain": "Mint one zero-credit v03 start still for HOS 011 P3:08b with a wider pull-back camera and Warren turned three-quarter front-left away from Abbott"
+    },
+    {
+      "id": "J5944",
+      "title": "Verify condition for J5717",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5717: NOT MET, verified 14 Dec 06:5xZ in J5862 (unchanged since J5828/J5810). J5729 still blocked (last recheck J5844 01:41Z): only Long P2:08a KEEP start accepted (PR1061 merged 077571d603, NAS 506c71b9); P4:09b Squire v02 031b7501 and P5:04b Simpson v02 7a2d6cd8 rejected FIX, no corrected v03 start; NAS 011 folder has no file written since 13 Dec 22:30Z. Gates unchanged: J5748 blocked (J5851 04:03Z, next 10:00Z); HOS PR1060 draft OPEN e5afdfee, 0 reviews, last update 13 Dec 09:17Z; PR1062 OPEN 957fb597 and PR1056 draft OPEN 4abfcae6, both 0 reviews; J5744 blocked on J5748 (J5859 06:39Z, next 10:00Z). New HOS main since last check: J5825/J5829 holding mode (PR1068), unrelated; new PR1069 (J5842 plate rebuild v05c/v10c) is not the anchor starts. No new anchor job after J5809. Wait for J5729 publication with exact P4:09b/P5:04b hashes and independent Chief acceptance (four originals accepted PR1954; Long accepted PR1061; no blind repeat review). No generation, spend or Flow use.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5717 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-14T23:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T23:02Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: J5729 recovers Long (P2:08a) without Create and corrects Squire (P4:09b) and Simpson (P5:04b); independent Chief acceptance completes the seven starts",
+      "kind": "review",
+      "recheck_of": "J5717",
+      "due": "2026-12-15T00:02:56+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
