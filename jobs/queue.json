@@ -545140,13 +545140,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-14T09:44Z",
-      "eta": "2026-12-14T11:44Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-14T09:41Z",
-      "result": "",
+      "result": "NOT MET at 14 Dec 09:49Z (unchanged since J5844/J5816/J5804). Updated J5729 input hold via wait --type input --recheck J5874 --check-at 2026-12-14T15:50:00Z. HOS PR1060 OPEN draft e5afdfeeb136 (0 reviews; exact still_driver.py 9822355d matches J5754_BINDING.json, base aa1a5116 unchanged, still lacks independent non-producer Chief acceptance); PR1062 OPEN 957fb597 (0 reviews); PR1056 OPEN draft 4abfcae6 (0 reviews); PR1061 merged 077571d603 (Long 506c71b9 KEEP start only). J5748/J5744/J5717 blocked; J5747 open behind J5748; no jobs/reviews/J5748 or J5754 on OWB main. NAS 011 04_Generated-Clips unchanged since 13 Dec 08:40Z (no corrected v03 start; 3 J5729 hashes intact; only newer NAS 011 files are unrelated J5842 graphics). HOS desk #694 read through 7690016763; HOS origin/main 2b599b4e (PR1068 unrelated). No generation, spend or live change.",
       "history": [
         {
           "at": "2026-12-14T09:41Z",
@@ -545182,6 +545182,11 @@
           "at": "2026-12-14T09:48Z",
           "by": "gemini",
           "what": "step 4 of 4 done: Updated J5729 input hold with --recheck J5874 (next check 2026-12-14T15:50:00Z); verified NOT MET across HOS PRs #1060/#1062/#1056/#1061, OWB queue/reviews, NAS 011, and HOS desk #694"
+        },
+        {
+          "at": "2026-12-14T09:48Z",
+          "by": "gemini",
+          "what": "done: NOT MET at 14 Dec 09:49Z (unchanged since J5844/J5816/J5804). Updated J5729 input hold via wait --type input --recheck J5874 --check-at 2026-12-14T15:50:00Z. HOS PR1060 OPEN draft e5afdfeeb136 (0 reviews; exact still_driver.py 9822355d matches J5754_BINDING.json, base aa1a5116 unchanged, still lacks independent non-producer Chief acceptance); PR1062 OPEN 957fb597 (0 reviews); PR1056 OPEN draft 4abfcae6 (0 reviews); PR1061 merged 077571d603 (Long 506c71b9 KEEP start only). J5748/J5744/J5717 blocked; J5747 open behind J5748; no jobs/reviews/J5748 or J5754 on OWB main. NAS 011 04_Generated-Clips unchanged since 13 Dec 08:40Z (no corrected v03 start; 3 J5729 hashes intact; only newer NAS 011 files are unrelated J5842 graphics). HOS desk #694 read through 7690016763; HOS origin/main 2b599b4e (PR1068 unrelated). No generation, spend or live change."
         }
       ],
       "remaining_action": "Done: J5729 wait recorded with --recheck J5874; finishing J5874 and posting reports",
