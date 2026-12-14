@@ -550013,9 +550013,14 @@
           "at": "2026-12-14T19:47Z",
           "by": "claude",
           "what": "Chief (claude): independent review queued as J5925 for gemini (Codex out of usage until about 20:40Z; Claude Code made the still)."
+        },
+        {
+          "at": "2026-12-14T22:27Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-15T06:00:00Z"
         }
       ],
-      "remaining_action": "Parked for independent non-producer Chief review of HOS PR #1098",
+      "remaining_action": "Await J5941 P3:08b v02 start still and its independent non-producer Chief review, then close J5924 upon acceptance",
       "for": "claudecode",
       "kind": "image",
       "plain": "Mint one zero-credit start still for HOS 011 P3:08b v01 (Warren straightening beside calm waking adult Abbott with left-neck dressing)",
@@ -550035,7 +550040,12 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Waiting for bounded P3:08b v02 follow-up J5941 (commissioned after elected acting-Chief FIX ruling on J5924 / HOS PR #1100 merged at 24b435ed930512687d39c9b411bbe3b54d3c32d7) and its independent non-producer Chief acceptance.",
+        "check_at": "2026-12-15T06:00:00Z"
+      }
     },
     {
       "id": "J5925",
