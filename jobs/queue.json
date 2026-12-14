@@ -550724,19 +550724,29 @@
           "at": "2026-12-14T21:17Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T21:18Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Starting J5935 after Lesson 8 brief check; checking live Studio comments first"
         }
       ],
-      "remaining_action": "Reload 13q4_EoLEN4 Comments in Orbit Studio (CDP 9223), re-pin Ugx6FLaVOGOg4gLXqwB4AaABAg, reload-verify persistence and signed-out readback, and record launch_check note",
+      "remaining_action": "Reload Studio comments for 13q4_EoLEN4 (CDP 9223), clear Unresponded filter, and inspect pinned state",
       "due": "2026-12-14T23:30:00Z",
       "kind": "studio",
       "plain": "Re-pins the channel question comment on the Orbit sleep film and verifies it stays pinned",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-14T21:17Z",
+        "of": 4,
+        "at": "2026-12-14T21:18Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Reload Studio comments and check pinned state",
+          "Re-pin channel comment and verify reload persistence",
+          "Independent Data API and signed-out read-back",
+          "Record launch_check note and report"
+        ],
+        "note": "Starting J5935 after Lesson 8 brief check; checking live Studio comments first"
       }
     }
   ],
