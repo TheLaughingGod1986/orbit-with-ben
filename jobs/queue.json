@@ -544647,7 +544647,7 @@
     {
       "id": "J5867",
       "title": "J5801 follow-up: read GPT 6.3 model list in both MacBook worker slots",
-      "needs": "macbook",
+      "needs": "mini",
       "repo": "owb",
       "body": "J5801's explicitly requested MacBook verification, read-only and no spend. The Mini has verified gpt-6.3-astra with CLI 0.177.4 but cannot directly reach the MacBook through an existing SSH service. Both MacBook slot heartbeats are fresh; they do not prove model availability.\n\nOn the real MacBook, inspect both slot contexts without taking another job or changing their configuration. Locate slot 1 and slot 2 studio clones using scripts/macbook_worker.py slot_dir/studio_clone (normally ~/_desk/worker/<studio-repo> and ~/_desk/worker/slot2/<studio-repo>). Read the actual Codex binary/version and CODEX_HOME/profile overrides each worker would inherit. For each slot, use the installed CLI's own model/list or picker and record the exact GPT 6.3 id and input modalities. Do not infer one slot's result from the other. Do not print auth/config contents or account identifiers. No API keys, plan changes, payments, model runs, or routing switches.\n\nThe tested helper jobs/reviews/J5801/model_inventory.py on branch codex/J5801-model-evaluation emits sanitized model metadata via codex app-server --stdio model/list; fetch that branch and use the helper in an isolated worktree if available. Run once with --cwd <slot1 studio clone> --slot macbook-1 --out MACBOOK_SLOT_1.json, then with slot2. If branch publication is pending, implement the same initialize -> initialized -> model/list RPC with sanitized output; no need to wait for publication.\n\nCommit the two results and a short note of context/version differences in jobs/reviews/J5801/ on a separate branch and PR to OWB main. Do not merge or claim J5801. Reference J5801 in your result so the elected Chief can combine the evidence and close its original parent. If either slot is unreachable or signed out, report exactly that; do not guess a model id or request a login yourself.\n",
       "ref": "",
@@ -544682,11 +544682,24 @@
           "at": "2026-12-14T09:28Z",
           "by": "codex",
           "what": "reopened: Chief ruling ACCEPT: independent two-slot catalogue evidence at PR1994 head64ab594d467e, 13 privacy tests pass. Ruling local commit42ef4febb0; reopen solely to record publication handoff after automatic approval rejected main push. J5801 remains held; no model rerun or routing/capability change."
+        },
+        {
+          "at": "2026-12-14T09:29Z",
+          "by": "codex",
+          "what": "rerouted to codex: MacBook inventory is accepted and finished. Remaining local Chief publication handoff is on Mini at commit42ef4febb0; no additional on-device probes required."
         }
       ],
       "remaining_action": "Read both worker model lists on the MacBook and record the exact installed IDs",
       "kind": "assembly",
-      "plain": "Checks which new Codex model is available to both MacBook workers"
+      "plain": "Checks which new Codex model is available to both MacBook workers",
+      "rerouted_from": {
+        "needs": "macbook",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "for": "codex"
     },
     {
       "id": "J5868",
