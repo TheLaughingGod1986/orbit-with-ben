@@ -102,6 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5928 | mini | claimed | codex | 2026-12-15T01:52Z | for codex · review · Pluto Short 5 repair: independent review of the v03 builder and its duration enrolment (OWB PR #1946) |  |
 | J5938 | mini | blocked | gemini | – | studio · OWB sleep film (13q4_EoLEN4): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5936 Step 2) | J5936 |
 | J5947 | mini | open | – | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
+| J5948 | mini | open (after J5928) | – | – | 034 edit · chief · Pluto replacement: enroll accepted exact-cut duration and locally merge builder |  |
 
 Recently finished:
 
