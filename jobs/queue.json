@@ -1,5 +1,5 @@
 {
-  "next_id": 5939,
+  "next_id": 5940,
   "jobs": [
     {
       "id": "J0001",
@@ -550955,6 +550955,35 @@
       "remaining_action": "Wait for vP1BbqZ_dnM to read Public after 2026-12-23T18:05Z, then restore Betelgeuse line with live title on 13q4_EoLEN4",
       "kind": "studio",
       "plain": "Restore the Betelgeuse link in the sleep film description with its live title once Betelgeuse goes public"
+    },
+    {
+      "id": "J5939",
+      "title": "OWB solar-wind Short (QEoYKIVvKBA): add live long title and URL to description line 1 (J5936)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "[Chief] Gemini elected acting-Chief ruling, 14 December 2026, J5936 (Fix 2). APPROVE ONLY this single bounded live description line-1 edit on OWB 031 solar-wind Short QEoYKIVvKBA (\"What If the Solar Wind Blew Earth's Atmosphere Into Space?\"). Audit PR #2003 reviewed at c4f8406d6745d7df69e7a6206d8dedc3fb986948 and locally merged under role identity as 442159091234d9c3c5b80d82179c2c2338038c95. Optional 5qw8oW5Pwpc edit is NOT approved (outside the last 10 and already links G5uMANXHtNU with its live title on line 5 per J4746). This brief authorises only the QEoYKIVvKBA line-1 fix and reconciliation of editable local records; no science claim, audiovisual review, or film-stage PASS.\n\n1. Pre-check: authenticated YouTube Data API v3 must confirm BOTH QEoYKIVvKBA and G5uMANXHtNU read privacyStatus=public on Orbit With Ben (UC_esArsDKd3GJvOkeO0DUog), and G5uMANXHtNU's exact live title is \"What Happens When Earth's Magnetic Field Flips? (183 Times So Far)\". If G5uMANXHtNU's live title differs, stop and return both versions to Chief rather than writing a mismatch.\n\n2. Studio reload (AGENTS.md lesson 8): use the Studio specialist lane (Gemini first). Take desk-lock studio (or studio-9223 if HOS 9222 holds studio) and reuse the Orbit Studio tab on CDP 9223 via cdp_tabs.reuse_page. Hard-reload https://studio.youtube.com/video/QEoYKIVvKBA/edit. Never open or play any public watch page or Short. Read the live description and all protected fields (Related video G5uMANXHtNU, title, tags, cover, captions, language, audience madeForKids=false, altered-content disclosure, privacy public).\n\n3. Exact approved edit:\n   - Expected live description before: 1,632 chars / 1,639 bytes, SHA-256 deee1898d2316a3989a341af49d4e1a23bf1f9306bbe897878a9e976215e901a.\n   - Replace ONLY line 1:\n       Old: What Happens When Earth's Magnetic Field Flips?\n       New: What Happens When Earth's Magnetic Field Flips? (183 Times So Far) — https://www.youtube.com/watch?v=G5uMANXHtNU\n   - Preserved tail (newline after line 1 through EOF): 1,585 chars / 1,592 bytes, SHA-256 9c5dd4762d213cdbd0090405b705d8f5675726047d3b20b61cf0dd0aa605b3a9 (byte-identical).\n   - Expected live description after: 1,697 chars / 1,706 bytes, SHA-256 dbe7d633363d455fd47e27c48f2d07121f4f00849d9b448f49b0dc928836fbeb.\n   - If already at the exact approved after state: verify and record an idempotent no-op.\n   - If live description differs from both approved before and after states (e.g. a hand edit by Ben): preserve the live edit, reconcile editable local records, and park for Chief with both versions — never overwrite.\n\n4. Protected fields and save route: preserve Related video (G5uMANXHtNU), title, tags, cover, captions, language, audience, disclosure, privacy, and Buffer. Do NOT touch 5qw8oW5Pwpc or any other video. No spend, upload, or recut. If Studio #save raises Google's sensitive-action reauth modal, the existing repo YouTube Data API v3 description-update route on the Mini is authorised after the mandatory fresh Studio read, preserving the full live snippet except line 1 (J4864/J5023/J5548 precedent). Never bypass a real account login or 2FA challenge; on a genuine access failure, record a typed input hold naming the tested failure and retry within six hours.\n\n5. Verification and records: hard-reload Studio and read back via YouTube Data API v3 after saving; prove the exact description delta and unchanged protected fields. Save sanitised before/after/result evidence and receipt in 05_Analytics/live_fixes/. In the same commit, reconcile editable local records: write a new live-description snapshot file alongside 02_Video-Projects/031_What-Happens-When-Earths-Magnetic-Field-Flips/10_Shorts/sat12_solar_wind_air/07_Upload-Package/DESCRIPTION_LIVE_J5621.txt (leave DESCRIPTION_LIVE_J5621.txt, PACKAGE_MANIFEST.json, and PACKAGE_UPLOAD_RESULT_*.json untouched per Never list), update 00_Brand/Channel-Setup/social/UPLOADS.json (QEoYKIVvKBA description metadata only; never alter media sha256 or upload fields) and 02_Video-Projects/031_What-Happens-When-Earths-Magnetic-Field-Flips/status.json. Report on the studio thread and open a worker PR for Chief merge.\n",
+      "ref": "J5936",
+      "film": "",
+      "stage": "",
+      "after": "J5936",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-14T21:42Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T21:42Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Reload QEoYKIVvKBA in Studio, update line 1 to live G5uMANXHtNU title and URL, verify readback and open PR",
+      "kind": "studio",
+      "plain": "Add the full magnetic-field film title and link to line 1 of the solar-wind Short description"
     }
   ],
   "focus": [
