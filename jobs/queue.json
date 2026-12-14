@@ -539788,13 +539788,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-14T13:14Z",
-      "eta": "2026-12-14T15:14Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-13T16:27Z",
-      "result": "",
+      "result": "Chief ACCEPT & MERGE (gemini, elected acting Chief): OWB PR #1993 (head c3b2920ad6f24e38bb1ae584c51a2dd6679a1e73, Rules check green, 56/56 routing/privacy/succession + 5/5 no-private-network + core/rules/status checks PASS) merged locally under studio role identity as d5c2a3225f1c5f7657f9b87b690ec2851b92d62c (2026-12-14T13:12:41Z). Ruling: (1) gpt-6.3-astra catalog registration APPROVED in scripts/routing.py MODELS and RUNS_ON (codex) only; verified on codex-cli 0.177.4 across Mini and both MacBook slots (PR #1994/#1995, J5867 ACCEPT). (2) CHAINS, defaults, test_routing.py and AGENTS.md UNCHANGED: keep gpt-6.1-sol as assembly primary and gpt-6-astra on chart/thumb/chief/fallback lanes (three J5709 blind reruns ran cleanly in 195-312 s with 16-19 tests passing but showed no quality gain over the 25-test merged baseline; whole-percent plan meter burn inconclusive). (3) Optional bounded opt-in trial allowed after Codex resets (2026-12-19T04:41:00Z): Chief may explicitly tag 2-3 complex code/tool assembly jobs with --model gpt-6.3-astra; no speculative job queued while Codex is out of usage. (4) Media capabilities DENIED: audio_input NOT GRANTED (failed 2 of ~6 strict blind rounds: word error and 0.6 s silence-start error > 0.5 s max) and moving_video_input NOT GRANTED (localVideo rejected RPC -32600; images only). Short/VO listening stays with demonstrated workers (gemini) + Ben final watch. Superseded PR #1979/#1986 closed. Nothing for Ben.",
       "history": [
         {
           "at": "2026-12-13T16:27Z",
@@ -540035,6 +540035,11 @@
           "at": "2026-12-14T13:14Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T13:14Z",
+          "by": "gemini",
+          "what": "done: Chief ACCEPT & MERGE (gemini, elected acting Chief): OWB PR #1993 (head c3b2920ad6f24e38bb1ae584c51a2dd6679a1e73, Rules check green, 56/56 routing/privacy/succession + 5/5 no-private-network + core/rules/status checks PASS) merged locally under studio role identity as d5c2a3225f1c5f7657f9b87b690ec2851b92d62c (2026-12-14T13:12:41Z). Ruling: (1) gpt-6.3-astra catalog registration APPROVED in scripts/routing.py MODELS and RUNS_ON (codex) only; verified on codex-cli 0.177.4 across Mini and both MacBook slots (PR #1994/#1995, J5867 ACCEPT). (2) CHAINS, defaults, test_routing.py and AGENTS.md UNCHANGED: keep gpt-6.1-sol as assembly primary and gpt-6-astra on chart/thumb/chief/fallback lanes (three J5709 blind reruns ran cleanly in 195-312 s with 16-19 tests passing but showed no quality gain over the 25-test merged baseline; whole-percent plan meter burn inconclusive). (3) Optional bounded opt-in trial allowed after Codex resets (2026-12-19T04:41:00Z): Chief may explicitly tag 2-3 complex code/tool assembly jobs with --model gpt-6.3-astra; no speculative job queued while Codex is out of usage. (4) Media capabilities DENIED: audio_input NOT GRANTED (failed 2 of ~6 strict blind rounds: word error and 0.6 s silence-start error > 0.5 s max) and moving_video_input NOT GRANTED (localVideo rejected RPC -32600; images only). Short/VO listening stays with demonstrated workers (gemini) + Ben final watch. Superseded PR #1979/#1986 closed. Nothing for Ben."
         }
       ],
       "remaining_action": "Park PR #1993 for Chief review and merge",
@@ -540056,7 +540061,8 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "d5c2a3225f1c5f7657f9b87b690ec2851b92d62c"
     },
     {
       "id": "J5802",
