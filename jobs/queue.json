@@ -539590,17 +539590,22 @@
           "at": "2026-12-14T08:41Z",
           "by": "codex",
           "what": "step 2 of 5 done: Two blind native-audio trials matched every word and timestamp with no tool calls. No native video input exists in the CLI schema. Keeping agent-wide media capability empty because the recorder cannot scope it to a model/interface."
+        },
+        {
+          "at": "2026-12-14T08:43Z",
+          "by": "codex",
+          "what": "step 3 of 5 done: Isolated code rerun finished in 311.5 s, 18 VO tests passed, diff 446 additions/48 deletions versus reference 1261/8. Different tests and a stricter endpoint rule prevent a superiority claim; no candidate code adopted."
         }
       ],
-      "remaining_action": "Verify the code comparison result and prepare the limited routing proposal",
+      "remaining_action": "Record blind media results and verify the model-registration proposal",
       "due": "2026-12-14T18:00:00Z",
       "for": "codex",
       "kind": "assembly",
       "plain": "Tries out the new GPT 6.3 model, including a blind test of whether it can really hear audio and watch video",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-14T08:41Z",
+        "at": "2026-12-14T08:43Z",
         "by": "codex",
         "plan": [
           "Inspect installed models and inputs",
@@ -539609,7 +539614,7 @@
           "Blind test media inputs",
           "Verify and publish proposal"
         ],
-        "note": "Two blind native-audio trials matched every word and timestamp with no tool calls. No native video input exists in the C"
+        "note": "Isolated code rerun finished in 311.5 s, 18 VO tests passed, diff 446 additions/48 deletions versus reference 1261/8. Di"
       }
     },
     {
