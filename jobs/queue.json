@@ -533706,7 +533706,7 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "cancelled",
+      "status": "open",
       "by": "",
       "since": "",
       "eta": "",
@@ -533808,36 +533808,20 @@
           "at": "2026-12-14T14:38Z",
           "by": "gemini",
           "what": "cancelled"
+        },
+        {
+          "at": "2026-12-14T14:38Z",
+          "by": "gemini",
+          "what": "reopened: J5746 close condition verified met: J5748 accepted (HOS PR #1078), J5747 P3:06a v02 (50162dd6) independently accepted as KEEP_START_ONLY (HOS PR #1083 merged at 609cb54b); clearing hold to close J5730."
         }
       ],
       "remaining_action": "Await corrected Morton picture and independent acceptance; two Wells starts accepted",
       "for": "gemini",
       "kind": "image",
       "plain": "Build three matching surgery pictures from the approved characters",
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-13T08:02Z",
-        "by": "claudecode",
-        "plan": [
-          "Build briefs from J5717 decisions",
-          "Create P3:03b, P3:04b, P3:06a",
-          "Verify NAS copies",
-          "Publish for Codex review"
-        ],
-        "note": "P3:03b 2b2509c3, P3:04b b6e2c848, P3:06a cc2161ec; 3 Creates, 0 credits, bal 10030; attribution byte+prompt bound; NAS J"
-      },
       "taskKeys": [
         "HOS:011"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "NOT MET (J5865, 14 Dec 08:10Z): unchanged since J5843. (1) J5748 independent non-producer acceptance of HOS PR1060 head e5afdfeeb136 (driver df213a8e) still missing: J5748 blocked by codex, PR1060 OPEN, 0 reviews, last update 13 Dec 09:17Z (producer J5754 comment only); FIX review PR1062 OPEN at 957fb597, 0 reviews; HOS main since 01:00Z only #1068 J5825 holding-mode; no acceptance job queued (Chief to queue or run it). (2) J5747 corrected Morton P3:06a v02 still open, unclaimed, no Create. (3) independent still acceptance of that v02 not started. P3:03b 2b2509c3 + P3:04b b6e2c848 remain accepted (J5746, PR1963). Parent stays held; no Create, no video/stage PASS.",
-        "check_at": "2026-12-14T14:10:00Z",
-        "last_recheck": "J5865",
-        "checked_at": "2026-12-14T08:06:56+00:00",
-        "checked_by": "claudecode"
-      },
       "escalated_at": "2026-12-13T09:16Z",
       "rerouted_from": {
         "needs": "mini",
