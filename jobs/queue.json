@@ -550951,13 +550951,18 @@
           "at": "2026-12-14T21:50Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Studio hard-reload + endscreen read matched API byte-for-byte (SHA 79eb3858, Subscribe + ileYnHpLLCU, 2 playlists)"
+        },
+        {
+          "at": "2026-12-14T21:50Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Saved directly in Studio (metadata_update HTTP 200 at 2026-12-14T21:50:47Z, saveDisabledAfter=true, tabs 2->2)"
         }
       ],
-      "remaining_action": "Delete only line 30 (private 029 Betelgeuse link) from 13q4_EoLEN4 description and save",
+      "remaining_action": "Hard-reload Studio and read back via YouTube Data API v3 to verify delta and protected fields",
       "kind": "studio",
       "plain": "Remove the still-private Betelgeuse link line from the sleep film description until it goes public",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
         "at": "2026-12-14T21:50Z",
         "by": "gemini",
@@ -550968,7 +550973,7 @@
           "Reload-verify Studio and API read-back",
           "Save receipts, reconcile local records, open PR"
         ],
-        "note": "Studio hard-reload + endscreen read matched API byte-for-byte (SHA 79eb3858, Subscribe + ileYnHpLLCU, 2 playlists)"
+        "note": "Saved directly in Studio (metadata_update HTTP 200 at 2026-12-14T21:50:47Z, saveDisabledAfter=true, tabs 2->2)"
       }
     },
     {
