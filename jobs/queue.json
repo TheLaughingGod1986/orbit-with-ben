@@ -546832,9 +546832,14 @@
           "at": "2026-12-14T12:43Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T12:43Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: After J5668 acceptance: opening rows <=8 s, answer image by 5 s, music/end-screen shift, combined cue schedule, J5669 handoff",
+      "remaining_action": "Check whether J5668's corrected scene plates are accepted",
       "kind": "review",
       "recheck_of": "J5678",
       "due": "2026-12-14T10:00:00+00:00",
@@ -546852,9 +546857,15 @@
         "of": 3,
         "at": "2026-12-14T12:43Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read evidence",
+          "Record result on J5678",
+          "Report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
