@@ -118,6 +118,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5873 | any | claimed | codex | 2026-12-14T12:15Z | assembly · First-day check: flag a long that went live without its pinned question comment |  |
 | J5876 | mini | blocked | codex | – | assembly · HOS holding page: one corrected repository-root deployment after J5875 review |  |
 | J5879 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5876 via Claude Code after privacy review (8441c7d6b8) |  |
+| J5880 | mini | open | – | – | review · Verify condition for J4861 |  |
 
 Recently finished:
 
