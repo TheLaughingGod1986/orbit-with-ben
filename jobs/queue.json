@@ -539575,17 +539575,22 @@
           "at": "2026-12-14T08:28Z",
           "by": "codex",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-14T08:37Z",
+          "by": "codex",
+          "what": "step 1 of 5 done: Mini live model/list confirms gpt-6.3-astra on CLI 0.177.4; MacBook SSH probe failed, so neither remote slot is verified. Both local smoke tests exited zero. Code benchmark running in tmux J5801-code."
         }
       ],
-      "remaining_action": "Check the installed Codex model list and supported media inputs",
+      "remaining_action": "Compare smoke-test usage and test native audio input while the isolated code benchmark runs",
       "due": "2026-12-14T18:00:00Z",
       "for": "codex",
       "kind": "assembly",
       "plain": "Tries out the new GPT 6.3 model, including a blind test of whether it can really hear audio and watch video",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-14T08:28Z",
+        "at": "2026-12-14T08:37Z",
         "by": "codex",
         "plan": [
           "Inspect installed models and inputs",
@@ -539593,7 +539598,8 @@
           "Compare endpoint code task",
           "Blind test media inputs",
           "Verify and publish proposal"
-        ]
+        ],
+        "note": "Mini live model/list confirms gpt-6.3-astra on CLI 0.177.4; MacBook SSH probe failed, so neither remote slot is verified"
       }
     },
     {
