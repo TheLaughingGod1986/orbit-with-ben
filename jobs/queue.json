@@ -1,5 +1,5 @@
 {
-  "next_id": 5938,
+  "next_id": 5939,
   "jobs": [
     {
       "id": "J0001",
@@ -550926,6 +550926,35 @@
       "remaining_action": "Reload 13q4_EoLEN4 in Studio, delete private vP1BbqZ_dnM line 30, verify readback and open PR",
       "kind": "studio",
       "plain": "Remove the still-private Betelgeuse link line from the sleep film description until it goes public"
+    },
+    {
+      "id": "J5938",
+      "title": "OWB sleep film (13q4_EoLEN4): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5936 Step 2)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "[Chief] Gemini elected acting-Chief ruling, 14 December 2026, J5936 (Fix 1, Step 2). APPROVE ONLY re-adding the verified public OWB 029 Betelgeuse line to OWB sleep film 13q4_EoLEN4 (\"Space Documentary for Sleep: A Slow Journey From the Moon to Andromeda\") once Step 1 is complete AND OWB 029 long vP1BbqZ_dnM is verified Public. Audit PR #2003 locally merged under role identity as 442159091234d9c3c5b80d82179c2c2338038c95. This brief authorises that single bounded description edit and reconciliation of editable local records; no science claim, audiovisual review, or film-stage PASS.\n\n1. Condition (calendar date alone never releases this hold): authenticated YouTube Data API v3 must confirm BOTH 13q4_EoLEN4 (sleep film) and vP1BbqZ_dnM (029 Betelgeuse) read privacyStatus=public on Orbit With Ben (UC_esArsDKd3GJvOkeO0DUog), verify vP1BbqZ_dnM is the intended 029 Betelgeuse long against UPLOADS.json, and confirm vP1BbqZ_dnM's exact live title is \"Betelgeuse Supernova: How Long Does It Have Left?\". If vP1BbqZ_dnM is still private, retain the typed public hold with concrete evidence and next check; never change publication state to satisfy it. If vP1BbqZ_dnM's live title differs, stop and return both versions to Chief rather than writing a mismatch.\n\n2. Studio reload (AGENTS.md lesson 8): use the Studio specialist lane (Gemini first). Take desk-lock studio (or studio-9223 if HOS 9222 holds studio) and reuse the Orbit Studio tab on CDP 9223 via cdp_tabs.reuse_page. Hard-reload https://studio.youtube.com/video/13q4_EoLEN4/edit. Never open or play any public watch page or Short. Read the live description and all protected fields.\n\n3. Exact approved edit:\n   - Expected live description before (after Step 1): 4,732 chars / 4,852 bytes, SHA-256 aa282e5cda52c14578de1f3d93699d48281ea2372bd4da501025acd6906751c4.\n   - Insert ONLY the single line immediately after \"• What Happens When a Star Enters Our Solar System? — https://youtu.be/F-jImX5h7ws\" (and before \"• What Happens If You Travel Near Light Speed? — https://youtu.be/rVqgtkBV3jc\"):\n       • Betelgeuse Supernova: How Long Does It Have Left? — https://youtu.be/vP1BbqZ_dnM\n   - Expected live description after: 4,815 chars / 4,939 bytes, SHA-256 86ca66b687ea64205afc533e6daa3ec65a7faf338758cf711261d4fb963f60e7.\n   - If already at the exact approved after state: verify and record an idempotent no-op.\n   - If live description differs from both approved before and after states (e.g. a hand edit by Ben): preserve the live edit, reconcile editable local records, and park for Chief with both versions — never overwrite.\n\n4. Protected fields and save route: preserve title, chapters, tags, thumbnails, end screen (Subscribe + ileYnHpLLCU), captions, language, audience, disclosure, privacy, playlists, pinned comment, and Buffer. No spend, upload, or recut. If Studio #save raises Google's sensitive-action reauth modal, the existing repo YouTube Data API v3 description-update route on the Mini is authorised after the mandatory fresh Studio read, preserving the full live snippet except this one line (J4864/J5023/J5219 precedent). Never bypass a real account login or 2FA challenge; on a genuine access failure, record a typed input hold naming the tested failure and retry within six hours.\n\n5. Verification and records: hard-reload Studio and read back via YouTube Data API v3 after saving; prove the exact description delta and unchanged protected fields. Save sanitised before/after/result evidence and receipt in 05_Analytics/live_fixes/. In the same commit, reconcile editable local records: write 02_Video-Projects/_sleep_video_01/11_Upload-Package/Descriptions/sleep_video_01_description_v04.txt (leave uploaded v01.txt, v02.txt, PACKAGE_MANIFEST.json, and PACKAGE_UPLOAD_RESULT_*.json untouched per Never list) and update 00_Brand/Channel-Setup/social/UPLOADS.json (13q4_EoLEN4 description metadata only). Report on the studio thread and open a worker PR for Chief merge. Coordinate with J5220, J4155, J0923, and J5023 without altering their holds.\n",
+      "ref": "J5936",
+      "film": "",
+      "stage": "",
+      "after": "J5937",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-14T21:41Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T21:41Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Wait for vP1BbqZ_dnM to read Public after 2026-12-23T18:05Z, then restore Betelgeuse line with live title on 13q4_EoLEN4",
+      "kind": "studio",
+      "plain": "Restore the Betelgeuse link in the sleep film description with its live title once Betelgeuse goes public"
     }
   ],
   "focus": [
