@@ -543751,22 +543751,28 @@
           "at": "2026-12-14T09:45Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-14T09:46Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Exact 2b599b4e worktree clean; content-ops tree matches the accepted 282-check local gate, sentinel 0. Live production alias still points to the approved rollback deployment. Scratch offload already running."
         }
       ],
-      "remaining_action": "Checking the approved holding-page deployment and rollback inputs",
+      "remaining_action": "Deploying the approved History of Science holding page once",
       "due": "2026-12-14T18:00:00Z",
       "kind": "assembly",
       "plain": "Replaces the History of Science app's error page with a simple holding page, checked first on a test copy",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-14T09:45Z",
+        "at": "2026-12-14T09:46Z",
         "by": "codex",
         "plan": [
           "Verify approved deployment inputs",
           "Deploy holding page once",
           "Check production and record receipt"
-        ]
+        ],
+        "note": "Exact 2b599b4e worktree clean; content-ops tree matches the accepted 282-check local gate, sentinel 0. Live production a"
       },
       "taskKeys": [
         "HOS:000"
