@@ -544655,13 +544655,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-14T09:30Z",
-      "eta": "2026-12-14T11:30Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-14T08:56Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J5867-chief-review codex/J5867-chief-review",
       "history": [
         {
           "at": "2026-12-14T08:56Z",
@@ -544692,6 +544692,11 @@
           "at": "2026-12-14T09:30Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T09:30Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J5867-chief-review codex/J5867-chief-review"
         }
       ],
       "remaining_action": "Read both worker model lists on the MacBook and record the exact installed IDs",
@@ -544713,6 +544718,11 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J5867-chief-review codex/J5867-chief-review",
+        "check_at": "2026-12-14T15:30:51+00:00"
       }
     },
     {
