@@ -101,6 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5926 | mini | blocked | – | – | assembly · Archive the 17 stale History of Science reader copies to the NAS in the night window (Round-2 manifest) |  |
 | J5928 | mini | open | – | – | for codex · review · Pluto Short 5 repair: independent review of the v03 builder and its duration enrolment (OWB PR #1946) |  |
 | J5938 | mini | blocked | gemini | – | studio · OWB sleep film (13q4_EoLEN4): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5936 Step 2) | J5936 |
+| J5946 | mini | open | – | – | 011 picture · for claudecode · chart · HOS 011: pure-PIL blocking guide + prompt for P3:08b v05 (J5945 FIX: frontal 3/4 Warren left, awake Abbott right with left-neck linen, all-male gallery) | J5945 |
 
 Recently finished:
 
