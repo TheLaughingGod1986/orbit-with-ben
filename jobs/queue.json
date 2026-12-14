@@ -550305,23 +550305,29 @@
           "at": "2026-12-14T23:53Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-14T23:54Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Read the exact PR head, scratch guard and checkout-owned duration registry; independent tests are running."
         }
       ],
-      "remaining_action": "Review the Pluto replacement builder and duration declaration",
+      "remaining_action": "Verify scratch rejection cases and exact duration digests",
       "due": "2026-12-16T12:00:00Z",
       "for": "codex",
       "kind": "review",
       "plain": "Checks the fix for the Pluto Short before it is rebuilt",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-14T23:53Z",
+        "at": "2026-12-14T23:54Z",
         "by": "codex",
         "plan": [
           "Inspect builder and registry",
           "Run independent checks",
           "Record review and handoff"
-        ]
+        ],
+        "note": "Read the exact PR head, scratch guard and checkout-owned duration registry; independent tests are running."
       },
       "taskKeys": [
         "OWB:034"
