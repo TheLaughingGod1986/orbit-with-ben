@@ -545373,8 +545373,8 @@
       "stage": "",
       "after": "J5875",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
+      "status": "cancelled",
+      "by": "",
       "since": "2026-12-14T10:03Z",
       "eta": "",
       "created_by": "codex",
@@ -545425,6 +545425,11 @@
           "at": "2026-12-14T10:42Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-14T15:00:00Z"
+        },
+        {
+          "at": "2026-12-14T10:56Z",
+          "by": "gemini",
+          "what": "cancelled: Superseded and satisfied by Chief ruling J5881 (HOS PR #1072 -> a71adaae) and bounded root deploy J5883 Chief PASS (dpl_8R3V4Y93G3xrJW9XAeN7s4RvW9Ss READY on history-of-science-content-ops.vercel.app, HOS PR #1073 -> 3b343539, live 16/16 GET gate PASS). Preserved historical J5879 preflight-stop receipt untouched; J5876 one-attempt authorization is now consumed and satisfied."
         }
       ],
       "remaining_action": "Wait for J5883 amended root deploy and Chief review",
