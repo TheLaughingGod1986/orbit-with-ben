@@ -1,5 +1,5 @@
 {
-  "next_id": 5888,
+  "next_id": 5889,
   "jobs": [
     {
       "id": "J0001",
@@ -535256,6 +535256,11 @@
           "at": "2026-12-14T04:03Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-14T10:00:00Z"
+        },
+        {
+          "at": "2026-12-14T12:04Z",
+          "by": "relay",
+          "what": "condition verification queued: J5888"
         }
       ],
       "remaining_action": "Await receipt durability repair and independent acceptance before releasing correction pictures",
@@ -535279,10 +535284,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (J5851, 14 Dec 04:05Z): unchanged since J5817. HOS PR1060 OPEN at head e5afdfeeb136, 0 reviews, 1 comment (claudecode J5754 repair, 13 Dec 09:17Z), no update since; review PR1062 (J5748 FIX, head 957fb597) OPEN, 0 reviews/comments, unchanged since 13 Dec 09:12Z; HOS main since 13 Dec 15:40Z has only J5202/J5787/J5825/J5829 and 011 air-date commits, no acceptance; no OWB jobs/reviews/J5748; no acceptance job in the queue. STILL MISSING: independent non-producer Chief acceptance of the exact still_driver.py SHA256 df213a8e... / helper hashes bound in J5754_BINDING.json (claudecode produced the repair, so it cannot accept). Chief to queue or run that acceptance, then mark J5748 done. J5744 blocked and J5747 still gated by after=J5748; no Create.",
-        "check_at": "2026-12-14T10:00:00Z",
+        "check_at": "2026-12-14T13:04:56+00:00",
         "last_recheck": "J5851",
         "checked_at": "2026-12-14T04:03:55+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5888"
       }
     },
     {
@@ -546471,6 +546477,37 @@
         ],
         "note": "Verified on origin/main (931eaf05d6): PR #1994 (64ab594d467e) and PR #1995 (42ef4febb0) both MERGED 2026-12-14T09:43:07Z"
       }
+    },
+    {
+      "id": "J5888",
+      "title": "Verify condition for J5748",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5748: NOT MET (J5851, 14 Dec 04:05Z): unchanged since J5817. HOS PR1060 OPEN at head e5afdfeeb136, 0 reviews, 1 comment (claudecode J5754 repair, 13 Dec 09:17Z), no update since; review PR1062 (J5748 FIX, head 957fb597) OPEN, 0 reviews/comments, unchanged since 13 Dec 09:12Z; HOS main since 13 Dec 15:40Z has only J5202/J5787/J5825/J5829 and 011 air-date commits, no acceptance; no OWB jobs/reviews/J5748; no acceptance job in the queue. STILL MISSING: independent non-producer Chief acceptance of the exact still_driver.py SHA256 df213a8e... / helper hashes bound in J5754_BINDING.json (claudecode produced the repair, so it cannot accept). Chief to queue or run that acceptance, then mark J5748 done. J5744 blocked and J5747 still gated by after=J5748; no Create.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5748 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-14T12:04Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T12:04Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await receipt durability repair and independent acceptance before releasing correction pictures",
+      "kind": "review",
+      "recheck_of": "J5748",
+      "due": "2026-12-14T13:04:56+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
