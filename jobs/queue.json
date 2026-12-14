@@ -541269,6 +541269,11 @@
           "at": "2026-12-14T02:48Z",
           "by": "relay",
           "what": "condition verification queued: J5847"
+        },
+        {
+          "at": "2026-12-14T02:51Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-14T08:50:00Z"
         }
       ],
       "remaining_action": "Await J5829 completion (CI checks on PR #1068 head 319f9469) and Chief code review before merge",
@@ -541293,12 +541298,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "J5829 (claimed by claudecode) pushed corrected HOS PR #1068 head 319f94694bf45899dc3dd8a0c3cda2839ec4c47e with worker evidence (issuecomment-7681984720), but PR tests check is still IN_PROGRESS, J5829 has not finished/reported to Chief, and Chief (Codex) has not reviewed or approved the corrected head after REQUEST CHANGES (issuecomment-7681861140). No deployment.",
-        "check_at": "2026-12-14T03:48:32+00:00",
-        "last_recheck": "J5830",
-        "checked_at": "2026-12-13T22:49:56+00:00",
-        "checked_by": "gemini",
-        "recheck_task": "J5847"
+        "condition": "PARTLY MET, so still UNMET (checked 14 Dec 02:55Z by claudecode, J5847): MET - HOS PR #1068 head 319f94694bf45899dc3dd8a0c3cda2839ec4c47e has all checks COMPLETED (tests, check x2, no-media, no-desk-close SUCCESS; reopen-desk SKIPPED); J5829 is done (22:50Z) with evidence issuecomment-7681984720. UNMET - no Chief (Codex) review or approval of the corrected head 319f9469 after REQUEST CHANGES issuecomment-7681861140: no later PR comment or review, no ruling on #99 or in git log. PR OPEN, not merged. No deployment. Next: Chief reviews 319f9469; if PASS, Chief runs jobs.py reopen J5825.",
+        "check_at": "2026-12-14T08:50:00Z",
+        "last_recheck": "J5847",
+        "checked_at": "2026-12-14T02:51:54+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-13T23:35Z"
     },
