@@ -539615,26 +539615,31 @@
           "at": "2026-12-14T08:54Z",
           "by": "codex",
           "what": "step 0 of 5 done: Mini model and both smoke prompts verified. Blind audio passes 1/2 rounds; second silence start error 0.6 s fails 0.5 s limit. Both native video inputs rejected. No media capability granted. Both MacBook slots have fresh heartbeats but no remote model read yet."
+        },
+        {
+          "at": "2026-12-14T08:56Z",
+          "by": "codex",
+          "what": "step 3 of 5 done: Reordered the same five-step plan so the deferred on-device check is last. Mini live model/list and smoke probes complete; sealed media tests complete with no capability grant; independent benchmark complete in 195.341 s with 16 tests passing."
         }
       ],
-      "remaining_action": "Finish code comparison and prepare the model proposal; MacBook slot checks remain",
+      "remaining_action": "Publish the catalog-only proposal and collect both MacBook model inventories",
       "due": "2026-12-14T18:00:00Z",
       "for": "codex",
       "kind": "assembly",
       "plain": "Tries out the new GPT 6.3 model, including a blind test of whether it can really hear audio and watch video",
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-14T08:54Z",
+        "at": "2026-12-14T08:56Z",
         "by": "codex",
         "plan": [
-          "Read installed model IDs",
-          "Run plan-only smoke tests",
-          "Check blind media inputs",
+          "Verify Mini model and smoke tests",
+          "Run sealed media probes",
           "Compare finished code task",
-          "Prepare evidence and proposal"
+          "Publish catalog-only proposal",
+          "Verify both MacBook slots"
         ],
-        "note": "Mini model and both smoke prompts verified. Blind audio passes 1/2 rounds; second silence start error 0.6 s fails 0.5 s "
+        "note": "Reordered the same five-step plan so the deferred on-device check is last. Mini live model/list and smoke probes complet"
       }
     },
     {
