@@ -544590,13 +544590,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook",
       "since": "2026-12-14T08:56Z",
-      "eta": "2026-12-14T10:56Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-14T08:56Z",
-      "result": "",
+      "result": "J5801 MacBook verification complete: both slots independently list gpt-6.3-astra with text/image/audio on CLI 0.177.4. Evidence PR #1994 open for Chief; no model runs or routing changes. Parent J5801 untouched.",
       "history": [
         {
           "at": "2026-12-14T08:56Z",
@@ -544612,15 +544612,25 @@
           "at": "2026-12-14T09:04Z",
           "by": "macbook",
           "what": "step 2 of 3 done"
+        },
+        {
+          "at": "2026-12-14T09:05Z",
+          "by": "macbook",
+          "what": "step 3 of 3 done"
+        },
+        {
+          "at": "2026-12-14T09:09Z",
+          "by": "macbook",
+          "what": "done: J5801 MacBook verification complete: both slots independently list gpt-6.3-astra with text/image/audio on CLI 0.177.4. Evidence PR #1994 open for Chief; no model runs or routing changes. Parent J5801 untouched."
         }
       ],
-      "remaining_action": "Committing both model inventories and opening the review PR",
+      "remaining_action": "Publishing the evidence branch and recording the handoff",
       "kind": "assembly",
       "plain": "Checks which new Codex model is available to both MacBook workers",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-14T09:04Z",
+        "at": "2026-12-14T09:05Z",
         "by": "macbook",
         "plan": [
           "Inspect slot contexts",
