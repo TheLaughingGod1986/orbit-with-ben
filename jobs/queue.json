@@ -548305,21 +548305,33 @@
           "at": "2026-12-14T17:06Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T17:06Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Read the long's Studio numbers 48 h after it went live, record them and give the verdict",
+      "remaining_action": "Inspect WW2:006 upload package and find signed-in FOH Studio CDP tab",
       "due": "2026-12-14T19:05:00Z",
       "kind": "studio",
       "launch": "9YeKm3e2xto@48",
       "plain": "Check how \"De Havilland Mosquito: Why It Was Made of Wood\" is doing 48 hours after it went live",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-14T17:06Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect package and CDP browser",
+          "Check Studio status, description, and pinned comment",
+          "Read 48h Studio Analytics numbers",
+          "Record metrics, run judge, and finish or park"
+        ]
+      },
+      "taskKeys": [
+        "WW2:006"
+      ]
     },
     {
       "id": "J5907",
