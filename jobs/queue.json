@@ -542482,15 +542482,20 @@
           "at": "2026-12-14T01:35Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Inspected all 4 failing J5841 review sheets: P1_07a sparse dark map fails noise/low-structure; P2_07b and P4_06a dark walnut timelines fail near-black (mean 43-46, p95 48-49); P3_09a off-center bordered daguerreotype fails split-panel gutter at x=0.159, y=0.87."
+        },
+        {
+          "at": "2026-12-14T01:37Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Diagnosed all 4 fails in polish_gate.py and J5662 scripts: luma_ok used OR instead of AND (p95=48-49 on dark walnut timelines), P1_07a sparse walnut box + sine grain triggered noise, P3_09a flat PAPER bg + bottom-left credit triggered split-panel gutter. All 4 can be cleanly rebuilt in house style to PASS both gates with 0 spend."
         }
       ],
-      "remaining_action": "Inspecting J5662 render scripts and picture_qa/polish_gate rules",
+      "remaining_action": "Writing v05c/v10c render scripts and rebuilding the 4 failing plates",
       "kind": "chart",
       "plain": "Four HOS 011 graphic plates fail the picture gates: fix them or get a Chief ruling",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-14T01:35Z",
+        "at": "2026-12-14T01:37Z",
         "by": "gemini",
         "plan": [
           "Inspect failing J5662 plates and gate rules",
@@ -542499,7 +542504,7 @@
           "Run picture_qa and polish_gate on rebuilt plates",
           "Commit manifests/code and report to desk"
         ],
-        "note": "Inspected all 4 failing J5841 review sheets: P1_07a sparse dark map fails noise/low-structure; P2_07b and P4_06a dark wa"
+        "note": "Diagnosed all 4 fails in polish_gate.py and J5662 scripts: luma_ok used OR instead of AND (p95=48-49 on dark walnut time"
       },
       "taskKeys": [
         "HOS:011"
