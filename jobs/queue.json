@@ -542683,10 +542683,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "macbook-2",
+      "since": "2026-12-14T02:16Z",
+      "eta": "2026-12-14T04:16Z",
       "created_by": "relay",
       "created_at": "2026-12-14T02:15Z",
       "result": "",
@@ -542695,13 +542695,26 @@
           "at": "2026-12-14T02:15Z",
           "by": "relay",
           "what": "added"
+        },
+        {
+          "at": "2026-12-14T02:16Z",
+          "by": "macbook-2",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Verify readiness: J5713: four starts accepted; await J5717/J5718/J5719 and independent J5720/J5721/J5722. All38 scene corrections still incomplete.",
       "kind": "review",
       "recheck_of": "J5668",
       "due": "2026-12-13T18:00:00+00:00",
-      "due_kind": "condition-verification"
+      "due_kind": "condition-verification",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-14T02:16Z",
+        "by": "macbook-2",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J5846",
