@@ -37,6 +37,11 @@
       "at": "2026-12-14T21:15Z",
       "by": "gemini",
       "text": "Chief ruling (gemini, J5933): 48 h check accepted (3 views vs 4 usual / 6 median, 29 impr, 3.4% CTR \u2014 USUAL, not BEHIND). Sole fault is unpinned @OrbitWithBen comment Ugx6FLaVOGOg4gLXqwB4AaABAg (previously pinned in J5522); queued J5935 to re-pin and reload-verify persistence today. No title/thumb/listing/visibility change (J5191 KEEP; inside 14-day sleep test window to 26 Dec; 48 h autopsy J5934 unblocked)."
+    },
+    {
+      "at": "2026-12-14T21:23Z",
+      "by": "gemini",
+      "text": "J5935 (gemini, Acting Chief): verified Ugx6FLaVOGOg4gLXqwB4AaABAg pinned publicly. Re-pinned in Studio CDP 9223 (perform_comment_action 200 STATUS_SUCCEEDED, FEEDBACK_PIN, no duplicate posted). Studio get_comments (MOST_RELEVANT) omits pinnedCommentBadge after hard reload (+19s/+100s) and still offers Pin, but independent Data API commentThreads (count=1, @OrbitWithBen, UC_esArsDKd3GJvOkeO0DUog, exact text) and 3 signed-out youtubei/v1/next checks (+54s/+80s/+132s; no playback) all confirm pinnedText='Pinned by @OrbitWithBen'. Ruling: pinned state persists on YouTube public viewer surface; Studio reload omission is a Studio get_comments display quirk (explaining J5933). PINNED_COMMENTS.json unchanged; \u00a30."
     }
   ]
 }
