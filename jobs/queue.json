@@ -545177,17 +545177,22 @@
           "at": "2026-12-14T09:47Z",
           "by": "gemini",
           "what": "step 3 of 4 done: Verified NAS 011 (no new 04_Generated-Clips since 13 Dec 08:40Z; only unrelated J5842 graphics in 07_Edit-Project; all 3 J5729 hashes intact), HOS origin/main 2b599b4e, and desk #694 through 7690016763: CONDITION NOT MET"
+        },
+        {
+          "at": "2026-12-14T09:48Z",
+          "by": "gemini",
+          "what": "step 4 of 4 done: Updated J5729 input hold with --recheck J5874 (next check 2026-12-14T15:50:00Z); verified NOT MET across HOS PRs #1060/#1062/#1056/#1061, OWB queue/reviews, NAS 011, and HOS desk #694"
         }
       ],
-      "remaining_action": "Record J5729 unmet input hold with --recheck J5874, finish J5874, and post reports",
+      "remaining_action": "Done: J5729 wait recorded with --recheck J5874; finishing J5874 and posting reports",
       "kind": "review",
       "recheck_of": "J5729",
       "due": "2026-12-14T10:41:23+00:00",
       "due_kind": "condition-verification",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-14T09:47Z",
+        "at": "2026-12-14T09:48Z",
         "by": "gemini",
         "plan": [
           "Inspect J5729 condition, rules and threads",
@@ -545195,7 +545200,7 @@
           "Verify NAS 011 files and HOS desk #694",
           "Update J5729 wait/reopen, finish J5874 and report"
         ],
-        "note": "Verified NAS 011 (no new 04_Generated-Clips since 13 Dec 08:40Z; only unrelated J5842 graphics in 07_Edit-Project; all 3"
+        "note": "Updated J5729 input hold with --recheck J5874 (next check 2026-12-14T15:50:00Z); verified NOT MET across HOS PRs #1060/#"
       },
       "taskKeys": [
         "HOS:011"
