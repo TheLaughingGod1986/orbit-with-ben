@@ -117,7 +117,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5869 | cloud | open | – | – | review · Weekly search research (History of Science): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J5870 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J5871 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5867 via Claude Code after privacy review (42ef4febb0) |  |
-| J5872 | mini | open | – | – | studio · Mosquito long 9YeKm3e2xto: post and pin its question comment (missed at launch) |  |
+| J5872 | mini | claimed | gemini | 2026-12-14T11:34Z | studio · Mosquito long 9YeKm3e2xto: post and pin its question comment (missed at launch) |  |
 | J5873 | any | open | – | – | assembly · First-day check: flag a long that went live without its pinned question comment |  |
 
 Recently finished:
