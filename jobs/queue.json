@@ -463787,6 +463787,11 @@
           "at": "2026-12-14T15:08Z",
           "by": "relay",
           "what": "condition verification queued: J5900"
+        },
+        {
+          "at": "2026-12-14T15:11Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-15T09:00:00Z"
         }
       ],
       "remaining_action": "Package and upload WW2 011 long v02c (P-51 Mustang: Why It Needed a British Engine) Private, Sat 12 Dec 17:00 London",
@@ -463794,12 +463799,11 @@
       "kind": "studio",
       "hold": {
         "type": "input",
-        "condition": "NOT MET (J5373, 10 Dec 15:1xZ). Parts 1-2 MET: v02e built (J5051, NAS sha 300a6ada...) and J5052 3/3 KEEP; ww2 PRs #365 + #366 merged 7 Dec 19:45Z. Part 3 NOT MET: the Thu 10 Dec re-check (commit 4f206c6b38) scored 'p-51 mustang' 4/6 again (109,082/mo, competition 66) with a red lane (TJ3 History 321k long 9 Dec); scorecard.py now shows WW2:011 2/6 with busy 9.6+big. scores.json air set to null, plan.json no longer holds Sat 19 Dec. Stays held: Private, unscheduled, no upload. Re-check after the Monday 14 Dec re-score; publish only at 6/6 (Rule 6) and with a fresh slot from the Chief.",
-        "check_at": "2026-12-14T16:08:27+00:00",
-        "last_recheck": "J5373",
-        "checked_at": "2026-12-10T15:06:27+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5900"
+        "condition": "NOT MET (J5900, 14 Dec 15:12Z). Parts 1-2 still MET: v02e NAS sha 300a6ada..., J5052 3/3 KEEP, ww2 PRs #365+#366 merged. Part 3 NOT MET: the Monday 14 Dec re-score has not been recorded. OWB 05_Analytics/scorecard/scores.json WW2:011 still shows score.at 2026-12-10 (p-51 mustang 109,082/mo, competition 66, busy 7.3), air null; last scores.json commit 28b5b4966d (13 Dec) does not touch WW2:011; no ww2 LANE_CHECK for 14 Dec; no re-score job in the queue. Stays held: Private, unscheduled, no upload. Re-check once the 14 Dec re-score lands; publish only at 6/6 (Rule 6) with a fresh slot from the Chief.",
+        "check_at": "2026-12-15T09:00:00Z",
+        "last_recheck": "J5900",
+        "checked_at": "2026-12-14T15:11:17+00:00",
+        "checked_by": "claudecode"
       },
       "approved_from": {
         "what": "Watch at least the first three minutes on your phone; your watch is the sound and motion check. If you OK it and its checks pass, it can go out Sat 12 or Tue 15 Dec (first ready, first out). Exact v02c SHA-256 6bf23d74d6d4b78404092f07fb296e0750b6676d8788eeab4fa2a90b65f9361b",
