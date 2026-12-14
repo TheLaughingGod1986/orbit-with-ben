@@ -546397,9 +546397,14 @@
           "at": "2026-12-14T12:02Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T12:02Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for both MacBook workers model inventories, then finish the model proposal",
+      "remaining_action": "Inspecting J5801, J5867, and OWB PR #1993 evidence",
       "kind": "review",
       "recheck_of": "J5801",
       "due": "2026-12-14T13:00:11+00:00",
@@ -546417,8 +546422,11 @@
         "of": 3,
         "at": "2026-12-14T12:02Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J5801, J5867, and PR 1993",
+          "Verify MacBook slot evidence condition",
+          "Update J5801 state and close J5887"
+        ]
       }
     }
   ],
