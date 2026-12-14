@@ -539438,13 +539438,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-13T23:09Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-13T16:27Z",
-      "result": "Waiting for: J5832 must provide Codex CLI 0.177.4 and gpt-6.3-astra catalogue receipts for both MacBook slots. Mini evaluation is complete in PR1986 (33b2297727), strict audio proof failed and video transport is absent; no media capability or default change. After J5832 completes, review the PR and finish the original cross-machine proposal.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-13T16:27Z",
@@ -539555,34 +539555,18 @@
           "at": "2026-12-14T08:02Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-14T14:00:00Z"
+        },
+        {
+          "at": "2026-12-14T08:17Z",
+          "by": "codex",
+          "what": "reopened: J5866 Chief verification: GitHub confirms PR1989 merged at 08:16:43Z; reviewed head 4dbcaac93b46375e9a5deb51e5bf541e2412d43e is on main with ruling f0e37b9032 jobs/reviews/J5866/REVIEW.md. J5834 supersedes cancelled J5832. Both MacBook slots CLI 0.177.4 and gpt-6.3-astra catalogue verified; smoke, policy, pause lifecycle and privacy checks pass. Resume PR1986 review and cross-machine proposal only, existing due time and 3/4 progress retained. No media capability or routing-default change approved."
         }
       ],
       "remaining_action": "Waiting for both MacBook model checks, then reviewing the model proposal",
       "due": "2026-12-14T18:00:00Z",
       "for": "codex",
       "kind": "assembly",
-      "plain": "Tries out the new GPT 6.3 model, including a blind test of whether it can really hear audio and watch video",
-      "progress": {
-        "step": 3,
-        "of": 4,
-        "at": "2026-12-13T23:18Z",
-        "by": "codex",
-        "plan": [
-          "Inspect installed models and input support",
-          "Run supported smoke and blind tests",
-          "Compare the finished code task",
-          "Record evidence and routing proposal"
-        ],
-        "note": "Mini evidence published as PR1986, head33b2297727. Correction to prior progress shorthand: benchmark is 440 additions/70"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "MET in substance, Chief to accept and reopen: J5832 was cancelled (Chief, 13 Dec 23:33Z) and superseded by J5834, done by macbook-2 13 Dec 23:47Z. Receipt PR #1989 (head 4dbcaac93b, open, not yet Chief-reviewed) shows both slots (macbook, macbook-2) resolve /opt/homebrew/bin/codex at codex-cli 0.177.4 and codex debug models lists gpt-6.3-astra (13 models). Remaining before reopen: Chief review/merge of PR #1989, then reopen J5801 to review PR1986 (33b2297727, open) and finish the cross-machine proposal.",
-        "check_at": "2026-12-14T14:00:00Z",
-        "last_recheck": "J5866",
-        "checked_at": "2026-12-14T08:02:27+00:00",
-        "checked_by": "claudecode"
-      }
+      "plain": "Tries out the new GPT 6.3 model, including a blind test of whether it can really hear audio and watch video"
     },
     {
       "id": "J5802",
