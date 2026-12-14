@@ -545386,9 +545386,14 @@
           "at": "2026-12-14T10:08Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-14T13:00:00Z"
+        },
+        {
+          "at": "2026-12-14T10:21Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-14T13:00:00Z"
         }
       ],
-      "remaining_action": "Record the unsafe upload evidence and return for a revised deployment brief",
+      "remaining_action": "Wait for the safe upload filter and exact-source deployment ruling",
       "due": "2026-12-14T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixes the History of Science holding page using the correct upload folder and checks the live result",
@@ -545407,12 +545412,9 @@
         "note": "Exact 2b599b4e checkout and project Root Directory verified. CLI --dry reports 11,334 files / 423,895,357 bytes includin"
       },
       "hold": {
-        "type": "input",
-        "condition": "NOT MET (J5878, 10:1xZ): receipt commit 8441c7d6b8 (codex/j5876-root-upload-receipt, local only in /Volumes/MiniWork/scratch/J5876-receipt) is not on origin and has no PR; paired publish job J5879 is open, not yet claimed. After J5879 pushes + opens the PR: Chief reviews the J5876 unsafe-upload receipt (CLI --dry 11,334 files / 423.9 MB incl. media; no deploy attempted) and issues a revised deployment brief. Do not reopen J5876 as-is.",
-        "check_at": "2026-12-14T13:00:00Z",
-        "last_recheck": "J5878",
-        "checked_at": "2026-12-14T10:08:53+00:00",
-        "checked_by": "claudecode"
+        "type": "dependency",
+        "condition": "J5879 accepted preflight stop and merged receipt PR1071 as 8ca5b89b2bb0007c9841e9481e4ce77133de40d6. Waiting for J5881 upload-filter PR and elected-Chief exact-source deployment amendment; no deploy occurred, preserved attempt unspent. Do not reopen original brief as-is.",
+        "check_at": "2026-12-14T13:00:00Z"
       }
     },
     {
