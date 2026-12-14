@@ -550688,9 +550688,14 @@
           "at": "2026-12-14T21:25Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T21:26Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Starting 48h retention autopsy for OWB Sleep film (13q4_EoLEN4); retention_autopsy.py inspect completed (29 impr, 3.4% CTR, 3 views, 0.3% avg%)"
         }
       ],
-      "remaining_action": "Run 48h RSI retention autopsy on 13q4_EoLEN4, watch 3 steepest drop windows with video+audio, write 05_Analytics/owb/autopsy/13q4_EoLEN4_48h.md",
+      "remaining_action": "Inspect RSI, live Studio/API state, and packaging for 13q4_EoLEN4",
       "due": "2026-12-15T09:00:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -550702,11 +550707,17 @@
       "plain": "Analyse why viewers stayed or left on \"Space Documentary for Sleep: A Slow Journey From the Moo\" (48h) and write up to 3 fixes",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-14T21:25Z",
+        "of": 5,
+        "at": "2026-12-14T21:26Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect RSI, live Studio/API state, and packaging",
+          "Verify master and cut three 40s watch clips",
+          "Watch all three clips with audio and inspect thumbnail",
+          "Write 48h autopsy report and update LEARNINGS",
+          "Run checks, merge worktree, and post report"
+        ],
+        "note": "Starting 48h retention autopsy for OWB Sleep film (13q4_EoLEN4); retention_autopsy.py inspect completed (29 impr, 3.4% C"
       }
     },
     {
