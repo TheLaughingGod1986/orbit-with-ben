@@ -542473,15 +542473,20 @@
           "at": "2026-12-14T01:34Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-14T01:35Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Inspected all 4 failing J5841 review sheets: P1_07a sparse dark map fails noise/low-structure; P2_07b and P4_06a dark walnut timelines fail near-black (mean 43-46, p95 48-49); P3_09a off-center bordered daguerreotype fails split-panel gutter at x=0.159, y=0.87."
         }
       ],
-      "remaining_action": "Inspecting J5841 QA reports, review frames, and J5662 build scripts",
+      "remaining_action": "Inspecting J5662 render scripts and picture_qa/polish_gate rules",
       "kind": "chart",
       "plain": "Four HOS 011 graphic plates fail the picture gates: fix them or get a Chief ruling",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-14T01:34Z",
+        "at": "2026-12-14T01:35Z",
         "by": "gemini",
         "plan": [
           "Inspect failing J5662 plates and gate rules",
@@ -542489,7 +542494,8 @@
           "Rebuild failing plates as v05c/v10c",
           "Run picture_qa and polish_gate on rebuilt plates",
           "Commit manifests/code and report to desk"
-        ]
+        ],
+        "note": "Inspected all 4 failing J5841 review sheets: P1_07a sparse dark map fails noise/low-structure; P2_07b and P4_06a dark wa"
       },
       "taskKeys": [
         "HOS:011"
