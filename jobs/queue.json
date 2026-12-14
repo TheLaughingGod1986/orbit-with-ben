@@ -542719,9 +542719,14 @@
           "at": "2026-12-14T02:25Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T02:26Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: J5713: four starts accepted; await J5717/J5718/J5719 and independent J5720/J5721/J5722. All38 scene corrections still incomplete.",
+      "remaining_action": "Check J5668's dependent jobs",
       "kind": "review",
       "recheck_of": "J5668",
       "due": "2026-12-13T18:00:00+00:00",
@@ -542729,10 +542734,13 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-14T02:16Z",
-        "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "at": "2026-12-14T02:26Z",
+        "by": "claudecode",
+        "plan": [
+          "Read J5668 hold + history",
+          "Check the dependent jobs",
+          "Record recheck and finish"
+        ]
       },
       "rerouted_from": {
         "needs": "mini",
