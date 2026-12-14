@@ -549403,13 +549403,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-14T18:29Z",
-      "eta": "2026-12-14T20:29Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-14T18:28Z",
-      "result": "",
+      "result": "J5668 condition NOT MET at 18:31Z 14 Dec. J5717, J5729, J5678, J5895 and J5912 are blocked. J5720 and J5669 are open. No corrected windows have been independently accepted for all 38 rows. Recorded with wait J5668 --recheck J5919 (commit d0945278). Next check 2026-12-15T00:30Z.",
       "history": [
         {
           "at": "2026-12-14T18:28Z",
@@ -549425,6 +549425,11 @@
           "at": "2026-12-14T18:29Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T18:30Z",
+          "by": "claudecode",
+          "what": "done: J5668 condition NOT MET at 18:31Z 14 Dec. J5717, J5729, J5678, J5895 and J5912 are blocked. J5720 and J5669 are open. No corrected windows have been independently accepted for all 38 rows. Recorded with wait J5668 --recheck J5919 (commit d0945278). Next check 2026-12-15T00:30Z."
         }
       ],
       "remaining_action": "Verify readiness: J5713: four starts accepted; await J5717/J5718/J5719 and independent J5720/J5721/J5722. All38 scene corrections still incomplete.",
@@ -549447,7 +549452,8 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "d0945278"
     }
   ],
   "focus": [
