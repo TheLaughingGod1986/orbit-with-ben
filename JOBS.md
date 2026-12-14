@@ -113,10 +113,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5818 | mini | open | – | – | 020 thumbs · for codex · thumb · J5647: rebuild Jupiter and Andromeda challengers |  |
 | J5819 | mini | open (after J5818) | – | – | review · J5647: independent review of rebuilt Jupiter and Andromeda thumbnails |  |
 | J5850 | any | open (after J5848) | – | – | chief · HOS holding page: decide bounded hosted validation scope |  |
-| J5854 | mini | claimed | codex | 2026-12-14T06:35Z | review · Verify condition for J5734 |  |
 
 Recently finished:
 
+- J5854 done: Verify condition for J5734 (Verified and merged PR1976 at fb3d8f9b; recorded parent condition with recheck J5854 and retired superseded J5734 without reopening production. Local email 8/8, network 5/5, whitespace and safe-merge privacy checks passed. HOS desk 7687828445; studio thread 7687821767. Separate J5737/J5752 gates unchanged.)
 - J5853 done: Verify condition for J5678 (NOT MET at 04:40Z: J5668 still blocked (next check 08:30Z); HOS PR #1047/#1050/#1060 OPEN, 0 reviews; NAS 011 04_Generated-Clips newest still J5743_squire_guide_v03. J5678 hold re-recorded (last_recheck J5853, aec147e602), next verification 2026-12-14T09:00Z.)
 - J5852 done: Verify condition for J5737 (done)
 - J5851 done: Verify condition for J5748 (done)
@@ -126,4 +126,3 @@ Recently finished:
 - J5846 done: Verify condition for J5718 (Verified 14 Dec 02:22Z: J5718 remains SUPERSEDED/UNMET (nothing changed since J5813). J5752 still open/unclaimed after blocked J5737 (next check 04:00Z); OWB PR #1976 (draft, 0a55c48c0d), PR #1959 (848565a16d), PR #1961 (ff3ed5da71), PR #1956 (649ea59014) and HOS PR #1055 (draft, 456f740f5c) all OPEN/unmerged with 0 reviews; no J5752 NAS folder; four accepted starts untouched. Kept J5718 blocked with updated wait hold (recheck J5846, check_at 2026-12-14T08:30:00Z). No repo edits, no PR, 0 spend.)
 - J5845 done: Verify condition for J5668 (done)
 - J5844 done: Verify condition for J5729 (done)
-- J5843 done: Verify condition for J5730 (done)
