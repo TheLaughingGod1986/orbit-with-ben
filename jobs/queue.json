@@ -321853,6 +321853,11 @@
           "at": "2026-12-14T18:06Z",
           "by": "relay",
           "what": "condition verification queued: J5913"
+        },
+        {
+          "at": "2026-12-14T18:19Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-15T00:30:00Z"
         }
       ],
       "remaining_action": "Recheck floating dry docks search demand at the next weekly research before script lock or voice-over",
@@ -321862,12 +321867,11 @@
       "cloud_only": true,
       "hold": {
         "type": "input",
-        "condition": "J5412 evidence accepted in Chief review J5415 and merged via PR #1868 (a73af6c584): floating dry dock, floating dry dock ww2 and ulithi each remain below 750 estimated monthly searches, below the 10000 requirement; markets unknown. Keep WW2 007 undated and production held. All original claims fixes, viewer review and script-lock gates remain.",
-        "check_at": "2026-12-14T19:06:58+00:00",
-        "last_recheck": "J5412",
-        "checked_at": "2026-12-10T20:28:30+00:00",
-        "checked_by": "codex",
-        "recheck_task": "J5913"
+        "condition": "UNVERIFIED 14 Dec 18:25Z (J5913, claudecode on Mini): no vidIQ tool exists on the Mini (no MCP in Claude, Codex or Gemini config), so the weekly exact-phrase re-read could not run. Last proven reading stays J5412 (10 Dec, PR #1868): floating dry dock, floating dry dock ww2 and ulithi each <750 estimated monthly searches, below the 10000 requirement; markets unknown. Needs a vidIQ-capable worker (J5412 was Codex). Keep WW2 007 undated and production held. All original claims fixes, viewer review and script-lock gates remain.",
+        "check_at": "2026-12-15T00:30:00Z",
+        "last_recheck": "J5913",
+        "checked_at": "2026-12-14T18:19:06+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
