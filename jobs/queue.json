@@ -542246,10 +542246,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-14T00:50Z",
+      "eta": "2026-12-14T02:50Z",
       "created_by": "relay",
       "created_at": "2026-12-14T00:47Z",
       "result": "",
@@ -542258,13 +542258,26 @@
           "at": "2026-12-14T00:47Z",
           "by": "relay",
           "what": "added"
+        },
+        {
+          "at": "2026-12-14T00:50Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Verify readiness: Wait for independent non-producer review and elected-Chief acceptance/merge of HOS PR #1063 (81340121) and PR #1065 (8960d6d3) under J5782",
       "kind": "review",
       "recheck_of": "J5771",
       "due": "2026-12-14T01:47:47+00:00",
-      "due_kind": "condition-verification"
+      "due_kind": "condition-verification",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-14T00:50Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
