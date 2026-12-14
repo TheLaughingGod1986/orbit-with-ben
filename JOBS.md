@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537, J5861.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -114,12 +114,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5819 | mini | open (after J5818) | – | – | review · J5647: independent review of rebuilt Jupiter and Andromeda thumbnails |  |
 | J5855 | mini | blocked | claudecode | – | assembly · HOS content-ops holding page: one Preview then Production deploy of 2b599b4e, HTTP-verified, with rollback (J5850) |  |
 | J5860 | mini | blocked | claudecode | – | studio · Field Order History channel audience read 2026-12-14 |  |
-| J5861 | mini | claimed | codex | 2026-12-14T09:01Z | for codex · studio · `gpt-6.1-sol` · Field Order History channel totals read 2026-12-14 |  |
 
 Recently finished:
 
 - J5863 done: Verify condition for J5771 (done)
 - J5862 done: Verify condition for J5717 (done)
+- J5861 done: Field Order History channel totals read 2026-12-14 (Chief ACCEPTED: screenshot confirms Field Order History Lifetime totals of 2 subscribers and 19.1 all-watch hours at 2026-12-14T06:48:55Z. Full four-file diff reviewed; dated importer reproduced exact output; 22/22 field-order tests passed. PR #1992 verified MERGED on main at c5b472844a3619629989faf780d9d7569f6ddd4b with role identity and clean privacy scan. Eligible watch hours and existing film windows preserved. Follow-up: continue existing J3006 automatic daily totals read; no new task or external wait needed. No YouTube changes or spend.)
 - J5859 done: Verify condition for J5744 (Verified J5744 remains held for independent J5748 code acceptance. PR1061 publication met; PR1060 draft e5afdfeeb136 and PR1062 open 957fb597 have no acceptance. Exact driver 9822355d matches binding. Parent updated with recheck J5859, retry 14 Dec 10:00Z. HOS desk report 7690016763; no Create, spend or public changes.)
 - J5858 done: Verify condition for J5768 (done)
 - J5857 done: Verify condition for J5624 (done)
@@ -127,4 +127,3 @@ Recently finished:
 - J5854 done: Verify condition for J5734 (Verified and merged PR1976 at fb3d8f9b; recorded parent condition with recheck J5854 and retired superseded J5734 without reopening production. Local email 8/8, network 5/5, whitespace and safe-merge privacy checks passed. HOS desk 7687828445; studio thread 7687821767. Separate J5737/J5752 gates unchanged.)
 - J5853 done: Verify condition for J5678 (NOT MET at 04:40Z: J5668 still blocked (next check 08:30Z); HOS PR #1047/#1050/#1060 OPEN, 0 reviews; NAS 011 04_Generated-Clips newest still J5743_squire_guide_v03. J5678 hold re-recorded (last_recheck J5853, aec147e602), next verification 2026-12-14T09:00Z.)
 - J5852 done: Verify condition for J5737 (done)
-- J5851 done: Verify condition for J5748 (done)
