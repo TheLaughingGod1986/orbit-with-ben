@@ -101,7 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5926 | mini | blocked | – | – | assembly · Archive the 17 stale History of Science reader copies to the NAS in the night window (Round-2 manifest) |  |
 | J5928 | mini | open | – | – | for codex · review · Pluto Short 5 repair: independent review of the v03 builder and its duration enrolment (OWB PR #1946) |  |
 | J5934 | mini | claimed | gemini | 2026-12-14T21:50Z | review · `gemini-argon` · Retention autopsy (48h): "Space Documentary for Sleep: A Slow Journey From the Moon to And" (13q4_EoLEN4) |  |
-| J5936 | mini | open | – | – | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
+| J5936 | mini | claimed | claudecode | 2026-12-14T22:28Z | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 
 Recently finished:
 
