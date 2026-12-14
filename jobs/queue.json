@@ -475453,6 +475453,11 @@
           "at": "2026-12-14T20:11Z",
           "by": "relay",
           "what": "condition verification queued: J5930"
+        },
+        {
+          "at": "2026-12-14T20:13Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-15T02:15:00Z"
         }
       ],
       "remaining_action": "Chief to reopen: retention curve now exists for B-29; run the drop-off read",
@@ -475460,12 +475465,11 @@
       "kind": "review",
       "hold": {
         "type": "input",
-        "condition": "MET (J5915, claudecode, 14 Dec 18:1xZ): YouTube Analytics API (WW2 channel, 1 Nov-14 Dec) now returns a 100-point audienceWatchRatio curve for B-29 RqYjADxvJy8 (19 views, avg 5:35, 23.5%). St Nazaire aW1cF9DPcY8 still has none (13 views, 32.17%). Control qfc6EBStOfo 100 rows, same token. The brief needs a curve for either film, so B-29's read can start; St Nazaire's waits. Evidence ~/_desk/J5915/curves_2026-12-14.json. Chief to run: jobs.py reopen J5066 (reopen is Chief-only).",
-        "check_at": "2026-12-14T21:11:55+00:00",
-        "last_recheck": "J5915",
-        "checked_at": "2026-12-14T18:09:38+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5930"
+        "condition": "MET (J5930, claudecode, 14 Dec 20:1xZ; second check after J5915): YouTube Analytics API (WW2 channel, 1 Nov-14 Dec) returns a 100-point audienceWatchRatio curve for B-29 RqYjADxvJy8 (20 views, avg 5:17, 22.2%). St Nazaire aW1cF9DPcY8 still has none (14 views, 28.7%). Control qfc6EBStOfo 100 rows, same token. Brief needs a curve for either film, so B-29's read can start; St Nazaire's waits. Evidence ~/_desk/J5930/curves_2026-12-14_2012.json. Chief to run: jobs.py reopen J5066 (reopen is Chief-only).",
+        "check_at": "2026-12-15T02:15:00Z",
+        "last_recheck": "J5930",
+        "checked_at": "2026-12-14T20:13:09+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
