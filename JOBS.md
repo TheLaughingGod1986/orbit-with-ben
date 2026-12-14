@@ -106,6 +106,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5895 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011: Four v04 guide-assisted replacement stills (v03 guides + guided prefix) | J5893 |
 | J5909 | mini | open | – | – | for codex · review · Anaesthesia film: independent review of four v04 guide-assisted replacement start stills (HOS PR #1079) |  |
 | J5912 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 Abbott descendant starts P3:07a and P3:08a (from accepted P3:06b v02) | J5905 |
+| J5913 | any | open | – | – | review · Verify condition for J3481 |  |
+| J5914 | mini | open | – | – | review · Verify condition for J3559 |  |
+| J5915 | mini | open | – | – | review · Verify condition for J5066 |  |
+| J5916 | mini | open | – | – | review · Verify condition for J5288 |  |
+| J5917 | mini | open | – | – | review · Verify condition for J5618 |  |
 
 Recently finished:
 

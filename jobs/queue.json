@@ -1,5 +1,5 @@
 {
-  "next_id": 5913,
+  "next_id": 5918,
   "jobs": [
     {
       "id": "J0001",
@@ -321848,6 +321848,11 @@
           "at": "2026-12-10T20:28Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-14T18:00:00Z"
+        },
+        {
+          "at": "2026-12-14T18:06Z",
+          "by": "relay",
+          "what": "condition verification queued: J5913"
         }
       ],
       "remaining_action": "Recheck floating dry docks search demand at the next weekly research before script lock or voice-over",
@@ -321858,10 +321863,11 @@
       "hold": {
         "type": "input",
         "condition": "J5412 evidence accepted in Chief review J5415 and merged via PR #1868 (a73af6c584): floating dry dock, floating dry dock ww2 and ulithi each remain below 750 estimated monthly searches, below the 10000 requirement; markets unknown. Keep WW2 007 undated and production held. All original claims fixes, viewer review and script-lock gates remain.",
-        "check_at": "2026-12-14T18:00:00Z",
+        "check_at": "2026-12-14T19:06:58+00:00",
         "last_recheck": "J5412",
         "checked_at": "2026-12-10T20:28:30+00:00",
-        "checked_by": "codex"
+        "checked_by": "codex",
+        "recheck_task": "J5913"
       }
     },
     {
@@ -330179,6 +330185,11 @@
           "at": "2026-12-07T18:12Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-14T18:00:00Z"
+        },
+        {
+          "at": "2026-12-14T18:06Z",
+          "by": "relay",
+          "what": "condition verification queued: J5914"
         }
       ],
       "remaining_action": "Waiting for a recorded Chief 6/6 score decision (rename or re-score) for WW2:017 Pearl Harbor before narration spend",
@@ -330198,10 +330209,11 @@
       "hold": {
         "type": "input",
         "condition": "FOH 6/6 rule (Ben, 2-3 Dec; ww2 Rules 2 & 6): 017 Pearl Harbor Salvage needs a recorded Chief score decision giving it 6/6 (rename or re-score) before any narration spend. Checked 7 Dec 18:12Z (J5103): today's Monday re-score (OWB commit 272c9db6a1, Chief sweep 7 Dec 14:41Z) kept WW2:017 at 3/6 fail ('pearl harbor': 1,248,578/mo, comp 60 > 50, busy 4.9/day, bigChannel false; top markets improved to US 13%/PK 12%/VN 10%, passing audience gate under 7 Dec Rule 2 1b513ab); scorecard.py confirms 3/6 fail; ww2 017 status.json air=null; no rename or 6/6 Chief decision in OWB/WW2 git, PRs, queue, or #1775. Still to confirm if ever released: Rule 6 read of first 1,200 words (only 300-word VIEWER_TEST_v01 exists), 7 Dec Rule 4 spoken paired-film/subscribe last line (absent from NARRATION_v02), NARRATION_v02 SHA 8703a537 (matches ww2 main 9dc4f21), and live ElevenLabs balance covering 18,296 chars plus retakes (not read; £0 spend). Next: Mon 14 Dec re-score.",
-        "check_at": "2026-12-14T18:00:00Z",
+        "check_at": "2026-12-14T19:06:58+00:00",
         "last_recheck": "J5103",
         "checked_at": "2026-12-07T18:12:38+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J5914"
       },
       "not_before": "2026-12-03T18:00Z"
     },
@@ -475395,6 +475407,11 @@
           "at": "2026-12-10T18:05Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-14T18:00:00Z"
+        },
+        {
+          "at": "2026-12-14T18:06Z",
+          "by": "relay",
+          "what": "condition verification queued: J5915"
         }
       ],
       "remaining_action": "FOH: drop-off read for B-29 (RqYjADxvJy8) and St Nazaire (aW1cF9DPcY8) once Studio shows their retention curves",
@@ -475403,10 +475420,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (J5394, claudecode, 10 Dec 18:1xZ): YouTube Analytics API (WW2 channel, 1 Nov-10 Dec) returns no audienceWatchRatio rows for RqYjADxvJy8 (9 views, avg 10.25%) or aW1cF9DPcY8 (10 views, avg 22.49%); control qfc6EBStOfo returns a 100-point curve with the same token. Snapshot 2026-12-10 (data through 8 Dec) has no curve for either. Curves in this channel exist at 48+ views. Waiting for: a retention curve for either film (watch the daily snapshot analytics.retention or Studio Engagement). Evidence ~/_desk/J5394/curves_2026-12-10.json.",
-        "check_at": "2026-12-14T18:00:00Z",
+        "check_at": "2026-12-14T19:06:58+00:00",
         "last_recheck": "J5394",
         "checked_at": "2026-12-10T18:05:51+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5915"
       }
     },
     {
@@ -494147,6 +494165,11 @@
           "at": "2026-12-14T12:01Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-14T18:00:00Z"
+        },
+        {
+          "at": "2026-12-14T18:06Z",
+          "by": "relay",
+          "what": "condition verification queued: J5916"
         }
       ],
       "remaining_action": "Complete independent claims clearance (J5783) and picture-cue consolidation (J5784), then elected-Chief final script review",
@@ -494182,10 +494205,11 @@
       "hold": {
         "type": "input",
         "condition": "J5886 verified 14 Dec 12:05Z: NOT MET. WW2 PR #490/#491/#492 are now MERGED (#492 head 0cf77404c8 merged 13 Dec 15:15Z). J5783 (independent v04 changed-line clearance for 023, for codex as Gemini operator, writer claudecode excluded) still open, unclaimed, at step 0/5. No 023 CLAIMS_CHECK_v04 on ww2 main and no PR for it. J5784 (consolidation) open, not started. Remain held for J5783, then J5784, then elected-Chief final script review. No lock, merge, VO, spend or stage PASS; retain 30 Dec voice restriction.",
-        "check_at": "2026-12-14T18:00:00Z",
+        "check_at": "2026-12-14T19:06:58+00:00",
         "last_recheck": "J5886",
         "checked_at": "2026-12-14T12:01:37+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5916"
       }
     },
     {
@@ -523818,6 +523842,11 @@
           "at": "2026-12-12T20:10Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-14T18:00:00Z"
+        },
+        {
+          "at": "2026-12-14T18:06Z",
+          "by": "relay",
+          "what": "condition verification queued: J5917"
         }
       ],
       "remaining_action": "On or after 2026-12-14T18:00:00Z, verify full 5-11 Dec Pacific YTA availability for 9ETHUOUH5-A, capture YTA + dated Studio receipts, score Newton against Rule 41/Learning 43, and open PR for Chief ruling (also reconcile overlap with J5636)",
@@ -523850,7 +523879,8 @@
       "hold": {
         "type": "input",
         "condition": "YouTube Analytics reporting covers full inclusive Pacific calendar dates 2026-12-05..2026-12-11 for 9ETHUOUH5-A (first verification 2026-12-14T18:00:00Z; live read-only probe at 2026-12-12T20:09:18Z showed channel-wide rows only through 2026-12-10 and 9ETHUOUH5-A rows 2026-12-05..2026-12-09, with 2026-12-11 absent)",
-        "check_at": "2026-12-14T18:00:00Z"
+        "check_at": "2026-12-14T19:06:58+00:00",
+        "recheck_task": "J5917"
       }
     },
     {
@@ -548818,6 +548848,162 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J5913",
+      "title": "Verify condition for J3481",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3481: J5412 evidence accepted in Chief review J5415 and merged via PR #1868 (a73af6c584): floating dry dock, floating dry dock ww2 and ulithi each remain below 750 estimated monthly searches, below the 10000 requirement; markets unknown. Keep WW2 007 undated and production held. All original claims fixes, viewer review and script-lock gates remain.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3481 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-14T18:06Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T18:06Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Recheck floating dry docks search demand at the next weekly research before script lock or voice-over",
+      "kind": "review",
+      "recheck_of": "J3481",
+      "due": "2026-12-14T18:00:00+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5914",
+      "title": "Verify condition for J3559",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3559: FOH 6/6 rule (Ben, 2-3 Dec; ww2 Rules 2 & 6): 017 Pearl Harbor Salvage needs a recorded Chief score decision giving it 6/6 (rename or re-score) before any narration spend. Checked 7 Dec 18:12Z (J5103): today's Monday re-score (OWB commit 272c9db6a1, Chief sweep 7 Dec 14:41Z) kept WW2:017 at 3/6 fail ('pearl harbor': 1,248,578/mo, comp 60 > 50, busy 4.9/day, bigChannel false; top markets improved to US 13%/PK 12%/VN 10%, passing audience gate under 7 Dec Rule 2 1b513ab); scorecard.py confirms 3/6 fail; ww2 017 status.json air=null; no rename or 6/6 Chief decision in OWB/WW2 git, PRs, queue, or #1775. Still to confirm if ever released: Rule 6 read of first 1,200 words (only 300-word VIEWER_TEST_v01 exists), 7 Dec Rule 4 spoken paired-film/subscribe last line (absent from NARRATION_v02), NARRATION_v02 SHA 8703a537 (matches ww2 main 9dc4f21), and live ElevenLabs balance covering 18,296 chars plus retakes (not read; £0 spend). Next: Mon 14 Dec re-score.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3559 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-14T18:06Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T18:06Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Waiting for a recorded Chief 6/6 score decision (rename or re-score) for WW2:017 Pearl Harbor before narration spend",
+      "kind": "review",
+      "recheck_of": "J3559",
+      "mini_only": true,
+      "due": "2026-12-14T19:06:58+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5915",
+      "title": "Verify condition for J5066",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5066: NOT MET (J5394, claudecode, 10 Dec 18:1xZ): YouTube Analytics API (WW2 channel, 1 Nov-10 Dec) returns no audienceWatchRatio rows for RqYjADxvJy8 (9 views, avg 10.25%) or aW1cF9DPcY8 (10 views, avg 22.49%); control qfc6EBStOfo returns a 100-point curve with the same token. Snapshot 2026-12-10 (data through 8 Dec) has no curve for either. Curves in this channel exist at 48+ views. Waiting for: a retention curve for either film (watch the daily snapshot analytics.retention or Studio Engagement). Evidence ~/_desk/J5394/curves_2026-12-10.json.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5066 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-14T18:06Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T18:06Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: FOH: drop-off read for B-29 (RqYjADxvJy8) and St Nazaire (aW1cF9DPcY8) once Studio shows their retention curves",
+      "kind": "review",
+      "recheck_of": "J5066",
+      "due": "2026-12-11T18:00:00+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5916",
+      "title": "Verify condition for J5288",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5288: J5886 verified 14 Dec 12:05Z: NOT MET. WW2 PR #490/#491/#492 are now MERGED (#492 head 0cf77404c8 merged 13 Dec 15:15Z). J5783 (independent v04 changed-line clearance for 023, for codex as Gemini operator, writer claudecode excluded) still open, unclaimed, at step 0/5. No 023 CLAIMS_CHECK_v04 on ww2 main and no PR for it. J5784 (consolidation) open, not started. Remain held for J5783, then J5784, then elected-Chief final script review. No lock, merge, VO, spend or stage PASS; retain 30 Dec voice restriction.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5288 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-14T18:06Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T18:06Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Complete independent claims clearance (J5783) and picture-cue consolidation (J5784), then elected-Chief final script review",
+      "kind": "review",
+      "recheck_of": "J5288",
+      "due": "2026-12-13T12:00:00+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5917",
+      "title": "Verify condition for J5618",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5618: YouTube Analytics reporting covers full inclusive Pacific calendar dates 2026-12-05..2026-12-11 for 9ETHUOUH5-A (first verification 2026-12-14T18:00:00Z; live read-only probe at 2026-12-12T20:09:18Z showed channel-wide rows only through 2026-12-10 and 9ETHUOUH5-A rows 2026-12-05..2026-12-09, with 2026-12-11 absent). Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5618 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-14T18:06Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T18:06Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: On or after 2026-12-14T18:00:00Z, verify full 5-11 Dec Pacific YTA availability for 9ETHUOUH5-A, capture YTA + dated Studio receipts, score Newton against Rule 41",
+      "kind": "review",
+      "recheck_of": "J5618",
+      "due": "2026-12-14T19:06:58+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
