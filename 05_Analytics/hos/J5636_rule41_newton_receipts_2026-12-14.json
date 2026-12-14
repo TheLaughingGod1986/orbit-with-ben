@@ -1,0 +1,797 @@
+{
+ "job": "J5636: Newton re-read of the J4029 Rule 41 window (worker claudecode, for Chief ruling)",
+ "readOnly": true,
+ "spend_gbp": 0,
+ "columnDefinitions": {
+  "day": "YouTube Analytics reporting date (US Pacific calendar day), YYYY-MM-DD",
+  "insightTrafficSourceType": "traffic source; YT_SEARCH = YouTube search, SHORTS = Shorts feed, YT_OTHER_PAGE = other YouTube page, NO_LINK_OTHER = direct/unknown",
+  "views": "YouTube Analytics views (integer)",
+  "engagedViews": "YouTube Analytics engaged views (integer)",
+  "averageViewPercentage": "average percentage of the video watched (float, %)",
+  "averageViewDuration": "average view duration (integer seconds)",
+  "creatorContentType": "shorts / videoOnDemand",
+  "note": "Rows are the API's own rows, in the API's order. Column order is given by each response's columnHeaders. Dimensionless totals reports return one row. A per-video day with no views returns no row."
+ },
+ "windows": {
+  "rule": "first 7 inclusive Pacific reporting dates from the publication date (LEARNINGS row 43)",
+  "9ETHUOUH5-A": [
+   "2026-12-05",
+   "2026-12-11"
+  ]
+ },
+ "previousReadout": {
+  "file": "05_Analytics/hos/J4029_rule41_receipts_2026-12-12.json",
+  "sha256": "bb88ec27dd9fcf96e483fb215880eb045d91fb53d1ca5bb23011c585c2cc756a",
+  "keptUnchanged": true
+ },
+ "freshRead": {
+  "job": "J5636 (Newton re-read of J4029 Rule 41 window)",
+  "readStartedUtc": "2026-12-14T12:03:23Z",
+  "readEndedUtc": "2026-12-14T12:03:24Z",
+  "auth": "OAuth refresh token YT_ANALYTICS_REFRESH_TOKEN_HOS (value not recorded); script ~/_desk/J5636/read.py + ya.py",
+  "requests": [
+   {
+    "label": "daily 9ETHUOUH5-A",
+    "endpoint": "GET https://youtubeanalytics.googleapis.com/v2/reports",
+    "params": {
+     "startDate": "2026-11-01",
+     "endDate": "2026-12-14",
+     "metrics": "views,engagedViews",
+     "dimensions": "day",
+     "filters": "video==9ETHUOUH5-A",
+     "ids": "channel==MINE"
+    },
+    "retrievedAtUtc": "2026-12-14T12:03:23Z",
+    "response": {
+     "kind": "youtubeAnalytics#resultTable",
+     "columnHeaders": [
+      {
+       "name": "day",
+       "columnType": "DIMENSION",
+       "dataType": "STRING"
+      },
+      {
+       "name": "views",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      },
+      {
+       "name": "engagedViews",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      }
+     ],
+     "rows": [
+      [
+       "2026-12-05",
+       188,
+       68
+      ],
+      [
+       "2026-12-06",
+       15,
+       5
+      ],
+      [
+       "2026-12-07",
+       4,
+       1
+      ],
+      [
+       "2026-12-08",
+       1,
+       0
+      ],
+      [
+       "2026-12-09",
+       1,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "label": "window traffic 9ETHUOUH5-A",
+    "endpoint": "GET https://youtubeanalytics.googleapis.com/v2/reports",
+    "params": {
+     "startDate": "2026-12-05",
+     "endDate": "2026-12-11",
+     "metrics": "views,engagedViews",
+     "dimensions": "insightTrafficSourceType",
+     "filters": "video==9ETHUOUH5-A",
+     "ids": "channel==MINE"
+    },
+    "retrievedAtUtc": "2026-12-14T12:03:23Z",
+    "response": {
+     "kind": "youtubeAnalytics#resultTable",
+     "columnHeaders": [
+      {
+       "name": "insightTrafficSourceType",
+       "columnType": "DIMENSION",
+       "dataType": "STRING"
+      },
+      {
+       "name": "views",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      },
+      {
+       "name": "engagedViews",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      }
+     ],
+     "rows": [
+      [
+       "NO_LINK_OTHER",
+       0,
+       0
+      ],
+      [
+       "YT_SEARCH",
+       47,
+       16
+      ],
+      [
+       "YT_OTHER_PAGE",
+       1,
+       1
+      ],
+      [
+       "SHORTS",
+       161,
+       57
+      ]
+     ]
+    }
+   },
+   {
+    "label": "window totals 9ETHUOUH5-A",
+    "endpoint": "GET https://youtubeanalytics.googleapis.com/v2/reports",
+    "params": {
+     "startDate": "2026-12-05",
+     "endDate": "2026-12-11",
+     "metrics": "views,engagedViews,averageViewPercentage,averageViewDuration",
+     "filters": "video==9ETHUOUH5-A",
+     "ids": "channel==MINE"
+    },
+    "retrievedAtUtc": "2026-12-14T12:03:23Z",
+    "response": {
+     "kind": "youtubeAnalytics#resultTable",
+     "columnHeaders": [
+      {
+       "name": "views",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      },
+      {
+       "name": "engagedViews",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      },
+      {
+       "name": "averageViewPercentage",
+       "columnType": "METRIC",
+       "dataType": "FLOAT"
+      },
+      {
+       "name": "averageViewDuration",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      }
+     ],
+     "rows": [
+      [
+       209,
+       74,
+       50.75999999999999,
+       13
+      ]
+     ]
+    }
+   },
+   {
+    "label": "channel daily (settledness probe)",
+    "endpoint": "GET https://youtubeanalytics.googleapis.com/v2/reports",
+    "params": {
+     "startDate": "2026-12-01",
+     "endDate": "2026-12-14",
+     "metrics": "views,engagedViews",
+     "dimensions": "day",
+     "ids": "channel==MINE"
+    },
+    "retrievedAtUtc": "2026-12-14T12:03:24Z",
+    "response": {
+     "kind": "youtubeAnalytics#resultTable",
+     "columnHeaders": [
+      {
+       "name": "day",
+       "columnType": "DIMENSION",
+       "dataType": "STRING"
+      },
+      {
+       "name": "views",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      },
+      {
+       "name": "engagedViews",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      }
+     ],
+     "rows": [
+      [
+       "2026-12-01",
+       92,
+       15
+      ],
+      [
+       "2026-12-02",
+       20,
+       13
+      ],
+      [
+       "2026-12-03",
+       15,
+       8
+      ],
+      [
+       "2026-12-04",
+       15,
+       6
+      ],
+      [
+       "2026-12-05",
+       225,
+       89
+      ],
+      [
+       "2026-12-06",
+       38,
+       16
+      ],
+      [
+       "2026-12-07",
+       18,
+       9
+      ],
+      [
+       "2026-12-08",
+       50,
+       14
+      ],
+      [
+       "2026-12-09",
+       21,
+       10
+      ],
+      [
+       "2026-12-10",
+       13,
+       10
+      ],
+      [
+       "2026-12-11",
+       38,
+       15
+      ]
+     ]
+    }
+   },
+   {
+    "label": "channel daily by creatorContentType (settledness probe)",
+    "endpoint": "GET https://youtubeanalytics.googleapis.com/v2/reports",
+    "params": {
+     "startDate": "2026-12-01",
+     "endDate": "2026-12-14",
+     "metrics": "views",
+     "dimensions": "day,creatorContentType",
+     "ids": "channel==MINE"
+    },
+    "retrievedAtUtc": "2026-12-14T12:03:24Z",
+    "response": {
+     "kind": "youtubeAnalytics#resultTable",
+     "columnHeaders": [
+      {
+       "name": "day",
+       "columnType": "DIMENSION",
+       "dataType": "STRING"
+      },
+      {
+       "name": "creatorContentType",
+       "columnType": "DIMENSION",
+       "dataType": "STRING"
+      },
+      {
+       "name": "views",
+       "columnType": "METRIC",
+       "dataType": "INTEGER"
+      }
+     ],
+     "rows": [
+      [
+       "2026-12-01",
+       "shorts",
+       91
+      ],
+      [
+       "2026-12-01",
+       "videoOnDemand",
+       1
+      ],
+      [
+       "2026-12-02",
+       "shorts",
+       18
+      ],
+      [
+       "2026-12-02",
+       "videoOnDemand",
+       2
+      ],
+      [
+       "2026-12-03",
+       "shorts",
+       15
+      ],
+      [
+       "2026-12-04",
+       "shorts",
+       15
+      ],
+      [
+       "2026-12-05",
+       "shorts",
+       224
+      ],
+      [
+       "2026-12-05",
+       "videoOnDemand",
+       1
+      ],
+      [
+       "2026-12-06",
+       "shorts",
+       33
+      ],
+      [
+       "2026-12-06",
+       "videoOnDemand",
+       5
+      ],
+      [
+       "2026-12-07",
+       "shorts",
+       12
+      ],
+      [
+       "2026-12-07",
+       "videoOnDemand",
+       6
+      ],
+      [
+       "2026-12-08",
+       "shorts",
+       47
+      ],
+      [
+       "2026-12-08",
+       "videoOnDemand",
+       3
+      ],
+      [
+       "2026-12-09",
+       "shorts",
+       18
+      ],
+      [
+       "2026-12-09",
+       "videoOnDemand",
+       3
+      ],
+      [
+       "2026-12-10",
+       "shorts",
+       7
+      ],
+      [
+       "2026-12-10",
+       "videoOnDemand",
+       6
+      ],
+      [
+       "2026-12-11",
+       "shorts",
+       37
+      ],
+      [
+       "2026-12-11",
+       "videoOnDemand",
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "label": "Data API status/statistics cohort",
+    "endpoint": "GET https://www.googleapis.com/youtube/v3/videos",
+    "params": {
+     "part": "snippet,status,statistics",
+     "id": "9ETHUOUH5-A,mpK3D6S7WLk,sMPlMuxK3YU,4sYTV_rQcqs"
+    },
+    "retrievedAtUtc": "2026-12-14T12:03:24Z",
+    "response": {
+     "kind": "youtube#videoListResponse",
+     "etag": "FVae2NM-CPpF-F0P031KrN8dcxo",
+     "items": [
+      {
+       "kind": "youtube#video",
+       "etag": "AnOY4pqQCwrVomIUXFtpeQc0Cw0",
+       "id": "9ETHUOUH5-A",
+       "snippet": {
+        "publishedAt": "2026-12-05T11:30:15Z",
+        "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+        "title": "How Did Newton Discover Gravity?",
+        "description": "Newton connected the falling apple with the Moon: the same gravity pulls both towards Earth.\n\nPictures: AI-generated 3D scenes. Facts: every claim is checked against the sources for the full film.\n\nFull film: How Isaac Newton Proved Gravity Using the Moon\nhttps://www.youtube.com/watch?v=wiyfRnsTfTY",
+        "thumbnails": {
+         "default": {
+          "url": "https://i.ytimg.com/vi/9ETHUOUH5-A/default.jpg",
+          "width": 120,
+          "height": 90
+         },
+         "medium": {
+          "url": "https://i.ytimg.com/vi/9ETHUOUH5-A/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+         },
+         "high": {
+          "url": "https://i.ytimg.com/vi/9ETHUOUH5-A/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+         },
+         "standard": {
+          "url": "https://i.ytimg.com/vi/9ETHUOUH5-A/sddefault.jpg",
+          "width": 640,
+          "height": 480
+         },
+         "maxres": {
+          "url": "https://i.ytimg.com/vi/9ETHUOUH5-A/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+         },
+         "shortsAspectRatio": {
+          "url": "https://i.ytimg.com/vi/9ETHUOUH5-A/sardefault.jpg",
+          "width": 936,
+          "height": 1664
+         }
+        },
+        "channelTitle": "History of Science",
+        "tags": [
+         "gravity",
+         "history of science",
+         "isaac newton",
+         "moon orbit",
+         "newton gravity"
+        ],
+        "categoryId": "27",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-GB",
+        "localized": {
+         "title": "How Did Newton Discover Gravity?",
+         "description": "Newton connected the falling apple with the Moon: the same gravity pulls both towards Earth.\n\nPictures: AI-generated 3D scenes. Facts: every claim is checked against the sources for the full film.\n\nFull film: How Isaac Newton Proved Gravity Using the Moon\nhttps://www.youtube.com/watch?v=wiyfRnsTfTY"
+        },
+        "defaultAudioLanguage": "en-GB"
+       },
+       "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+       },
+       "statistics": {
+        "viewCount": "211",
+        "likeCount": "7",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+       }
+      },
+      {
+       "kind": "youtube#video",
+       "etag": "lY5WHQFbWGLHJRDWSCZFTxHHxLw",
+       "id": "mpK3D6S7WLk",
+       "snippet": {
+        "publishedAt": "2026-11-24T19:13:33Z",
+        "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+        "title": "What Killed the Dinosaurs?",
+        "description": "This thin line of clay marks the end of the dinosaurs.\n\nIn a cliff in Italy, fossil shells nearly disappear above a thin clay layer. In 1980, scientists found a rare metal from space in the clay.\n\nSources: Alvarez et al. (1980), Science 208; Walter Alvarez (1997).\n\nPictures: AI-generated 3D scenes. Facts checked against the sources listed.",
+        "thumbnails": {
+         "default": {
+          "url": "https://i9.ytimg.com/vi/mpK3D6S7WLk/default.jpg?sqp=CMC0_9gG&rs=AOn4CLAjLUQHwVhovdXJGpoLOCcu3DkPJA",
+          "width": 120,
+          "height": 90
+         },
+         "medium": {
+          "url": "https://i9.ytimg.com/vi/mpK3D6S7WLk/mqdefault.jpg?sqp=CMC0_9gG&rs=AOn4CLAhtKuY4JrfXfBkVBeKgpZ-FhJl-w",
+          "width": 320,
+          "height": 180
+         },
+         "high": {
+          "url": "https://i9.ytimg.com/vi/mpK3D6S7WLk/hqdefault.jpg?sqp=CMC0_9gG&rs=AOn4CLCswIjuSFYAF2WrOUQ0rVa3sbJJtw",
+          "width": 480,
+          "height": 360
+         },
+         "standard": {
+          "url": "https://i9.ytimg.com/vi/mpK3D6S7WLk/sddefault.jpg?sqp=CMC0_9gG&rs=AOn4CLCezcwOszsgE8pJr2dKROXZAvIv4w",
+          "width": 640,
+          "height": 480
+         },
+         "maxres": {
+          "url": "https://i9.ytimg.com/vi/mpK3D6S7WLk/maxresdefault.jpg?sqp=CMC0_9gG&rs=AOn4CLC5S_J76oKBxd_gSpf7wpnzPztU7Q",
+          "width": 1280,
+          "height": 720
+         },
+         "qhd": {
+          "url": "https://i9.ytimg.com/vi/mpK3D6S7WLk/qhddefault.jpg?sqp=CMC0_9gG&rs=AOn4CLCVvJivBfi5KTFmXXIbuh9AInIrSw",
+          "width": 2560,
+          "height": 1440
+         }
+        },
+        "channelTitle": "History of Science",
+        "tags": [
+         "Alvarez",
+         "asteroid impact",
+         "clay layer",
+         "dinosaur extinction",
+         "dinosaurs",
+         "iridium"
+        ],
+        "categoryId": "27",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-GB",
+        "localized": {
+         "title": "What Killed the Dinosaurs?",
+         "description": "This thin line of clay marks the end of the dinosaurs.\n\nIn a cliff in Italy, fossil shells nearly disappear above a thin clay layer. In 1980, scientists found a rare metal from space in the clay.\n\nSources: Alvarez et al. (1980), Science 208; Walter Alvarez (1997).\n\nPictures: AI-generated 3D scenes. Facts checked against the sources listed."
+        },
+        "defaultAudioLanguage": "en-GB"
+       },
+       "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+       },
+       "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+       }
+      },
+      {
+       "kind": "youtube#video",
+       "etag": "DJV3TCZqQr4awB5qdJfLBg3vJ5o",
+       "id": "sMPlMuxK3YU",
+       "snippet": {
+        "publishedAt": "2026-11-24T19:02:06Z",
+        "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+        "title": "Are Birds Really Dinosaurs?",
+        "description": "Every bird you have ever seen is a living dinosaur.\n\nNot all the dinosaurs died. When the asteroid struck sixty-six million years ago, a few small feathered ones survived. Their descendants are all around you now: the pigeon on the pavement, the robin in the garden, the gull at the seaside. Every bird you have ever seen is a living dinosaur. Look up. They never really left\n\nPictures: AI-generated 3D scenes. Facts: claims checked against the film\u2019s sources.",
+        "thumbnails": {
+         "default": {
+          "url": "https://i9.ytimg.com/vi/sMPlMuxK3YU/default.jpg?sqp=CMC0_9gG&rs=AOn4CLBMN2ZtwFDWLQHbu541Yqz7yBhWGg",
+          "width": 120,
+          "height": 90
+         },
+         "medium": {
+          "url": "https://i9.ytimg.com/vi/sMPlMuxK3YU/mqdefault.jpg?sqp=CMC0_9gG&rs=AOn4CLC2O1YFSs9r6LzedNfj--FTay7ikQ",
+          "width": 320,
+          "height": 180
+         },
+         "high": {
+          "url": "https://i9.ytimg.com/vi/sMPlMuxK3YU/hqdefault.jpg?sqp=CMC0_9gG&rs=AOn4CLBVG639WJjXt4aM3Kr8aVWuZ9uYlg",
+          "width": 480,
+          "height": 360
+         },
+         "standard": {
+          "url": "https://i9.ytimg.com/vi/sMPlMuxK3YU/sddefault.jpg?sqp=CMC0_9gG&rs=AOn4CLDWSq20Gm4kAhO-d0BnxSThpd85qQ",
+          "width": 640,
+          "height": 480
+         },
+         "maxres": {
+          "url": "https://i9.ytimg.com/vi/sMPlMuxK3YU/maxresdefault.jpg?sqp=CMC0_9gG&rs=AOn4CLAt10Jqryxf-DMwHgbok9bU3B2kBg",
+          "width": 1280,
+          "height": 720
+         },
+         "qhd": {
+          "url": "https://i9.ytimg.com/vi/sMPlMuxK3YU/qhddefault.jpg?sqp=CMC0_9gG&rs=AOn4CLB3hDTSBKY69H8xR2FNv_vjyrMdTw",
+          "width": 2560,
+          "height": 1440
+         }
+        },
+        "channelTitle": "History of Science",
+        "tags": [
+         "asteroid",
+         "bird evolution",
+         "birds",
+         "dinosaur extinction",
+         "dinosaurs",
+         "living dinosaurs"
+        ],
+        "categoryId": "27",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-GB",
+        "localized": {
+         "title": "Are Birds Really Dinosaurs?",
+         "description": "Every bird you have ever seen is a living dinosaur.\n\nNot all the dinosaurs died. When the asteroid struck sixty-six million years ago, a few small feathered ones survived. Their descendants are all around you now: the pigeon on the pavement, the robin in the garden, the gull at the seaside. Every bird you have ever seen is a living dinosaur. Look up. They never really left\n\nPictures: AI-generated 3D scenes. Facts: claims checked against the film\u2019s sources."
+        },
+        "defaultAudioLanguage": "en-GB"
+       },
+       "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "private",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+       },
+       "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+       }
+      },
+      {
+       "kind": "youtube#video",
+       "etag": "-MraKoKWZ_p-_7bRsR2kaE6idd4",
+       "id": "4sYTV_rQcqs",
+       "snippet": {
+        "publishedAt": "2026-11-29T11:30:20Z",
+        "channelId": "UCXp7HkBIl1LgaznXuZHJyRg",
+        "title": "How Does a Lightning Rod Work?",
+        "description": "That thin metal rod on top of tall buildings was Benjamin Franklin's idea. Lightning follows the easiest path to the ground, so a metal rod guides the strike safely round the building and into the earth instead of setting a wooden roof on fire.\n\nFull film:\nBenjamin Franklin's Kite Experiment Explained\nhttps://www.youtube.com/watch?v=YqCWYlv_LCY\n\nPictures: AI-generated 3D scenes. Facts: every claim is checked against the sources for the full film.",
+        "thumbnails": {
+         "default": {
+          "url": "https://i.ytimg.com/vi/4sYTV_rQcqs/default.jpg",
+          "width": 120,
+          "height": 90
+         },
+         "medium": {
+          "url": "https://i.ytimg.com/vi/4sYTV_rQcqs/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+         },
+         "high": {
+          "url": "https://i.ytimg.com/vi/4sYTV_rQcqs/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+         },
+         "standard": {
+          "url": "https://i.ytimg.com/vi/4sYTV_rQcqs/sddefault.jpg",
+          "width": 640,
+          "height": 480
+         },
+         "maxres": {
+          "url": "https://i.ytimg.com/vi/4sYTV_rQcqs/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+         },
+         "qhd": {
+          "url": "https://i.ytimg.com/vi/4sYTV_rQcqs/qhddefault.jpg",
+          "width": 2560,
+          "height": 1440
+         }
+        },
+        "channelTitle": "History of Science",
+        "tags": [
+         "benjamin franklin",
+         "benjamin franklin lightning rod",
+         "history of science",
+         "how does a lightning rod work",
+         "lightning rod",
+         "lightning safety"
+        ],
+        "categoryId": "27",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-GB",
+        "localized": {
+         "title": "How Does a Lightning Rod Work?",
+         "description": "That thin metal rod on top of tall buildings was Benjamin Franklin's idea. Lightning follows the easiest path to the ground, so a metal rod guides the strike safely round the building and into the earth instead of setting a wooden roof on fire.\n\nFull film:\nBenjamin Franklin's Kite Experiment Explained\nhttps://www.youtube.com/watch?v=YqCWYlv_LCY\n\nPictures: AI-generated 3D scenes. Facts: every claim is checked against the sources for the full film."
+        },
+        "defaultAudioLanguage": "en-GB"
+       },
+       "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false,
+        "selfDeclaredMadeForKids": false
+       },
+       "statistics": {
+        "viewCount": "101",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+       }
+      }
+     ],
+     "pageInfo": {
+      "totalResults": 4,
+      "resultsPerPage": 4
+     }
+    }
+   }
+  ]
+ },
+ "settledThrough": {
+  "claimed": "2026-12-11",
+  "evidence": "Probe at 12:03:24Z 14 Dec (requests 'channel daily (settledness probe)' and 'channel daily by creatorContentType'): channel-wide day rows exist for every day 1-11 Dec (11 Dec: 38 views, 37 shorts), none for 12-14 Dec. On 12 Dec the same probe ended at 9 Dec.",
+  "conclusion": "All 7 window dates (5-11 Dec) now have channel-wide rows. The API still exposes no settled-through field, so 'settled' rests on the channel rows covering the whole window plus 3 days of lag past its last date. Newton's own day rows end 9 Dec (no row = no views on 10-11 Dec); window totals are identical to the 12 Dec read (209 views, 47 YT_SEARCH)."
+ },
+ "dataApiStatus": {
+  "see": "freshRead request 'Data API status/statistics cohort' (12:03:24Z 14 Dec)",
+  "summary": {
+   "9ETHUOUH5-A": "public, published 2026-12-05T11:30:15Z, viewCount 211",
+   "4sYTV_rQcqs": "public, viewCount 101",
+   "mpK3D6S7WLk": "private, no publishAt",
+   "sMPlMuxK3YU": "private, no publishAt"
+  }
+ },
+ "studioObservations": {
+  "lifetime": {
+   "source": "05_Analytics/hos/studio_ctr.json",
+   "commit": "4e7cc9154e (J5864)",
+   "readAt": "2026-12-14T07:09:47Z",
+   "period": "lifetime",
+   "entries": {
+    "9ETHUOUH5-A": {
+     "views": 211,
+     "stayedToWatch": 37.7,
+     "avgViewSeconds": 13,
+     "avgViewPct": 50.5
+    }
+   }
+  },
+  "windowVsLifetime": "Studio stayed-to-watch is lifetime, not a matched-window measure. Newton's 209 window views are 209 of 211 lifetime Studio views (99%), so the lifetime figure is effectively the window figure."
+ },
+ "outcome": {
+  "9ETHUOUH5-A": {
+   "class": "named-entity",
+   "window": "2026-12-05..2026-12-11",
+   "YT_SEARCH": 47,
+   "SHORTS": 161,
+   "YT_OTHER_PAGE": 1,
+   "windowViews": 209,
+   "searchLeg": "MET (47 >= 30)",
+   "stayedLeg": "MISS (37.7% Studio lifetime < 45%)",
+   "verdict": "MISS (joint threshold needs both legs)"
+  },
+  "cohortScore": {
+   "confirmedPasses": 0,
+   "matureMisses": [
+    "4sYTV_rQcqs",
+    "9ETHUOUH5-A"
+   ],
+   "unscheduled": [
+    "mpK3D6S7WLk",
+    "sMPlMuxK3YU"
+   ]
+  },
+  "rule41": "undecided: 0 of 2 matured pass; the pass needs 2 of 4, so it is still reachable only if both unscheduled dinosaur Shorts pass",
+  "learning43": "inconclusive: Newton is named-entity, so process examples matured stay at 1 (Lightning Rod)"
+ }
+}
