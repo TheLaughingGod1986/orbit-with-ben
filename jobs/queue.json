@@ -545626,16 +545626,28 @@
           "at": "2026-12-14T10:22Z",
           "by": "codex",
           "what": "reopened: Chief review completed: receipt PR1071 merged, J5881 follow-up queued, original holds preserved. Reopen only this reviewed publication task to record completion."
+        },
+        {
+          "at": "2026-12-14T10:22Z",
+          "by": "codex",
+          "what": "rerouted to codex: Elected Chief owns completion of this already-merged publication review; worker publication is complete."
         }
       ],
       "remaining_action": "Parking PR #1071 for Chief merge",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "publish_key": "hos@8441c7d6b8",
       "mini_only": true,
       "taskKeys": [
         "HOS:000"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "open",
+        "by": ""
+      }
     },
     {
       "id": "J5880",
