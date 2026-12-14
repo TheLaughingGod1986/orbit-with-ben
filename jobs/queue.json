@@ -1,5 +1,5 @@
 {
-  "next_id": 5847,
+  "next_id": 5848,
   "jobs": [
     {
       "id": "J0001",
@@ -541264,6 +541264,11 @@
           "at": "2026-12-13T23:35Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-14T02:48Z",
+          "by": "relay",
+          "what": "condition verification queued: J5847"
         }
       ],
       "remaining_action": "Await J5829 completion (CI checks on PR #1068 head 319f9469) and Chief code review before merge",
@@ -541289,10 +541294,11 @@
       "hold": {
         "type": "input",
         "condition": "J5829 (claimed by claudecode) pushed corrected HOS PR #1068 head 319f94694bf45899dc3dd8a0c3cda2839ec4c47e with worker evidence (issuecomment-7681984720), but PR tests check is still IN_PROGRESS, J5829 has not finished/reported to Chief, and Chief (Codex) has not reviewed or approved the corrected head after REQUEST CHANGES (issuecomment-7681861140). No deployment.",
-        "check_at": "2026-12-14T02:45:00Z",
+        "check_at": "2026-12-14T03:48:32+00:00",
         "last_recheck": "J5830",
         "checked_at": "2026-12-13T22:49:56+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J5847"
       },
       "escalated_at": "2026-12-13T23:35Z"
     },
@@ -542826,6 +542832,37 @@
           "Complete J5846 and post thread report"
         ]
       }
+    },
+    {
+      "id": "J5847",
+      "title": "Verify condition for J5825",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5825: J5829 (claimed by claudecode) pushed corrected HOS PR #1068 head 319f94694bf45899dc3dd8a0c3cda2839ec4c47e with worker evidence (issuecomment-7681984720), but PR tests check is still IN_PROGRESS, J5829 has not finished/reported to Chief, and Chief (Codex) has not reviewed or approved the corrected head after REQUEST CHANGES (issuecomment-7681861140). No deployment.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5825 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-14T02:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-14T02:48Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await J5829 completion (CI checks on PR #1068 head 319f9469) and Chief code review before merge",
+      "kind": "review",
+      "recheck_of": "J5825",
+      "due": "2026-12-14T03:48:32+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
