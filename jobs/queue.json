@@ -550256,9 +550256,14 @@
           "at": "2026-12-14T20:01Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-14T20:03Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done: Claimed J5929; verifying waiting condition and remaining gates for J5302 (OWB:034)"
         }
       ],
-      "remaining_action": "Verify readiness: Independent enrollment review of the guarded builder, then registry merge before the v03 render",
+      "remaining_action": "Inspect J5302 history, predecessor J5301, J5928, PR #1946, and enrollment registry",
       "kind": "review",
       "recheck_of": "J5302",
       "due": "2026-12-14T20:57:33+00:00",
@@ -550274,11 +550279,18 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-14T20:01Z",
+        "at": "2026-12-14T20:03Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J5302 history and predecessors",
+          "Verify PR #1946, J5928, and registry",
+          "Record unmet condition and close J5929"
+        ],
+        "note": "Claimed J5929; verifying waiting condition and remaining gates for J5302 (OWB:034)"
+      },
+      "taskKeys": [
+        "OWB:034"
+      ]
     }
   ],
   "focus": [
