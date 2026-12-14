@@ -116,6 +116,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5860 | mini | blocked | claudecode | – | studio · Field Order History channel audience read 2026-12-14 |  |
 | J5861 | mini | blocked | gemini | – | studio · Field Order History channel totals read 2026-12-14 |  |
 | J5862 | mini | claimed | claudecode | 2026-12-14T08:51Z | review · Verify condition for J5717 |  |
+| J5863 | mini | open | – | – | review · Verify condition for J5771 |  |
 
 Recently finished:
 
