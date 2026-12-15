@@ -101,7 +101,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5938 | mini | blocked | gemini | – | studio · OWB sleep film (13q4_EoLEN4): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5936 Step 2) | J5936 |
 | J5961 | mini | blocked | codex | – | 034 edit · for codex · review · Pluto Short 5: independently review the replacement observatory shot and enrolment |  |
 | J5962 | mini | blocked | claudecode | – | 011 picture · review · Review HOS 011 P4:09a continuity prompt prep (J5959, HOS PR #1116): independent non-producer | J5959 |
-| J5963 | mini | claimed | gemini | 2026-12-15T03:46Z | review · Verify condition for J5961 |  |
 | J5964 | mini | open | – | – | for claudecode · assembly · Publish J5961 via Claude Code after privacy review (2a913bf7a4) |  |
 | J5965 | mini | open | – | – | 020 thumbs · for gemini · review · `gemini-argon` · Packaging panel (gemini): J5819 Jupiter and Andromeda thumbnail B candidates |  |
 | J5966 | mini | open | – | – | review · Verify condition for J5729 |  |
@@ -109,6 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 Recently finished:
 
+- J5963 done: Verify condition for J5961 (UNMET: J5961 commit 2a913bf7a4 on codex/J5961-review (/Volumes/MiniWork/scratch/J5961-review, clean) is not on origin or in any PR; publication job J5964 is still open for claudecode. Kept J5961 blocked with updated dependency wait (--recheck J5963, check_at 2026-12-15T02:50:00Z). No push, upload, spend, schedule or approval change.)
 - J5960 done: Verify condition for J5302 (UNMET: J5958 returned FIX (PR #2009 0d78256d24), J5957 exhausted flyby windows (PR #2010 36a204287a), and Chief ruling PR #2011 (94a9f8ea8c / a7568fe811) rejected the candidate, reopened J5957 (claimed by macbook, ETA 03:24Z) for a new observatory R02 shot, and queued J5961 (open, for codex). PRs #2008/#2009/#2010 remain OPEN/unmerged; origin/main studio/terminal_loop_durations.json has v03 only. Kept J5302 blocked with wait --type input --recheck J5960 --check-at 2026-12-15T04:30:00Z. Reported on studio thread #7719981111. Zero spend/media/schedule changes.)
 - J5959 done: HOS 011 P4:09a: prepare continuity close-up prompt from accepted P4:08a (Prep only (0 Creates/credits): draft HOS PR #1116 3bd346fa with PROMPTS_v06.json 67144adc (order P4:08a f622d648 / sunny window cdb8b421 / clean guide e20b07f6; resolved prompt da8675fc), CHECKS_v06.md (8 criteria, C1-C5 lock conflicts: continuity lock ca602071 = exact substitution of f64f0247, J5737 suffix verbatim; driver change plan). Independent non-producer review queued J5962. #1113, accepted stills and holds untouched.)
 - J5958 done: Pluto Short 5: independent review of the v04 enrolment (FIX: independent review at 0d78256d24 / PR #2009. Exact digests and 23.667 s band reproduce, but 13 retained R02 composite frames fail both polish floors; incidental R02 metadata also violates literal unchanged-row requirement. J5957 reopened for bounded existing-asset R02 preparation under review scope. J5302 remains blocked from production. No render, enrolment, NAS write, spend or merge.)
@@ -118,4 +118,3 @@ Recently finished:
 - J5954 cancelled: Publish finished J5932 guide review via Claude Code ()
 - J5953 done: HOS 011 P4:09a v06: one zero-credit still from accepted J5932 guide (1 zero-credit Create (9980->9980, 0 retries): P4_09a_still_v06 c1b1d304 on NAS J5953_guided_stills_v06 (sha ok); attribution ok; HOS draft PR #1113; producer look FIX #4 (left knee high); independent review J5956 queued, no KEEP)
 - J5952 done: Verify condition for J3481 (done)
-- J5951 done: Publish J5948 via Claude Code after privacy review (19fafbd0b4) (Chief ACCEPT: exact PR #2006 head 19fafbd0b4 locally merged as 427164120c, GitHub MERGED verified. Independent accepted builder unchanged; actual source_preflight eligible cut 8 and review digest match; 79 tests passed, required Rules check green, privacy guard clean. J5948 closed; J5302 reopened at 2/3 with original plan for render, unchanged gates and independent master review. No external wait or media PASS.)

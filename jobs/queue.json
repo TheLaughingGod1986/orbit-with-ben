@@ -553368,13 +553368,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-15T01:46Z",
-      "eta": "2026-12-15T03:46Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-15T01:45Z",
-      "result": "",
+      "result": "UNMET: J5961 commit 2a913bf7a4 on codex/J5961-review (/Volumes/MiniWork/scratch/J5961-review, clean) is not on origin or in any PR; publication job J5964 is still open for claudecode. Kept J5961 blocked with updated dependency wait (--recheck J5963, check_at 2026-12-15T02:50:00Z). No push, upload, spend, schedule or approval change.",
       "history": [
         {
           "at": "2026-12-15T01:45Z",
@@ -553405,6 +553405,11 @@
           "at": "2026-12-15T01:50Z",
           "by": "gemini",
           "what": "step 3 of 3 done: Recorded UNMET wait on J5961 (check_at 2026-12-15T02:50:00Z, recheck J5963); closing J5963"
+        },
+        {
+          "at": "2026-12-15T01:50Z",
+          "by": "gemini",
+          "what": "done: UNMET: J5961 commit 2a913bf7a4 on codex/J5961-review (/Volumes/MiniWork/scratch/J5961-review, clean) is not on origin or in any PR; publication job J5964 is still open for claudecode. Kept J5961 blocked with updated dependency wait (--recheck J5963, check_at 2026-12-15T02:50:00Z). No push, upload, spend, schedule or approval change."
         }
       ],
       "remaining_action": "Verification complete; J5961 hold updated with --recheck J5963",
