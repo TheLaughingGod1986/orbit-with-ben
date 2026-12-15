@@ -84,6 +84,6 @@ A claim past its ETA counts as stalled; the Mini's watchdog posts it to the thre
 
 | Film | Stage | By | Since (UTC) | ETA (UTC) | Note |
 |---|---|---|---|---|---|
-| 034 | edit | codex | 2026-12-15T05:11Z | 2026-12-15T07:10Z | J5976 Pluto Short 5: independently review the corrected observatory preparation |
+| 034 | edit | codex | 2026-12-15T05:25Z | 2026-12-15T05:40Z | J5976 independent preparation review only |
 
 Stages: topic, script, sources, vo, shots, picture, edit, thumbs, upload.
