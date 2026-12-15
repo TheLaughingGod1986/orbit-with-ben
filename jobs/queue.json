@@ -1,5 +1,5 @@
 {
-  "next_id": 6023,
+  "next_id": 6025,
   "jobs": [
     {
       "id": "J0001",
@@ -463875,6 +463875,11 @@
           "at": "2026-12-14T15:11Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-15T09:00:00Z"
+        },
+        {
+          "at": "2026-12-15T09:02Z",
+          "by": "relay",
+          "what": "condition verification queued: J6023"
         }
       ],
       "remaining_action": "Package and upload WW2 011 long v02c (P-51 Mustang: Why It Needed a British Engine) Private, Sat 12 Dec 17:00 London",
@@ -463883,10 +463888,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (J5900, 14 Dec 15:12Z). Parts 1-2 still MET: v02e NAS sha 300a6ada..., J5052 3/3 KEEP, ww2 PRs #365+#366 merged. Part 3 NOT MET: the Monday 14 Dec re-score has not been recorded. OWB 05_Analytics/scorecard/scores.json WW2:011 still shows score.at 2026-12-10 (p-51 mustang 109,082/mo, competition 66, busy 7.3), air null; last scores.json commit 28b5b4966d (13 Dec) does not touch WW2:011; no ww2 LANE_CHECK for 14 Dec; no re-score job in the queue. Stays held: Private, unscheduled, no upload. Re-check once the 14 Dec re-score lands; publish only at 6/6 (Rule 6) with a fresh slot from the Chief.",
-        "check_at": "2026-12-15T09:00:00Z",
+        "check_at": "2026-12-15T10:02:57+00:00",
         "last_recheck": "J5900",
         "checked_at": "2026-12-14T15:11:17+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6023"
       },
       "approved_from": {
         "what": "Watch at least the first three minutes on your phone; your watch is the sound and motion check. If you OK it and its checks pass, it can go out Sat 12 or Tue 15 Dec (first ready, first out). Exact v02c SHA-256 6bf23d74d6d4b78404092f07fb296e0750b6676d8788eeab4fa2a90b65f9361b",
@@ -546168,13 +546174,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-14T09:07Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-14T09:06Z",
-      "result": "Waiting for: Daily Orbit With Ben viewer comments check scheduled for 09:00 London on Tue 15 Dec 2026 (Mon 14 Dec check already completed in J5753)",
+      "result": "",
       "history": [
         {
           "at": "2026-12-14T09:06Z",
@@ -546195,26 +546201,17 @@
           "at": "2026-12-14T09:07Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-15T09:00:00Z"
+        },
+        {
+          "at": "2026-12-15T09:02Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-15T09:00:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Reply to new viewer comments on Orbit With Ben (daily)",
       "due": "2026-12-15T20:00:00Z",
       "kind": "studio",
-      "plain": "Read new Orbit viewer comments and reply to simple questions and thanks",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-14T09:07Z",
-        "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "Daily Orbit With Ben viewer comments check scheduled for 09:00 London on Tue 15 Dec 2026 (Mon 14 Dec check already completed in J5753)",
-        "check_at": "2026-12-15T09:00:00Z",
-        "release": "auto"
-      }
+      "plain": "Read new Orbit viewer comments and reply to simple questions and thanks"
     },
     {
       "id": "J5871",
@@ -554575,6 +554572,11 @@
           "at": "2026-12-15T06:54Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-15T09:00:00Z"
+        },
+        {
+          "at": "2026-12-15T09:02Z",
+          "by": "relay",
+          "what": "condition verification queued: J6024"
         }
       ],
       "remaining_action": "Obtain independent review and separate acceptance of the delivered offline repair",
@@ -554599,10 +554601,11 @@
       "hold": {
         "type": "dependency",
         "condition": "J6009 delivered HOS draft PR1133 at 2e55b5732dcca9113954ebcc47afe7e368aa079f, still OPEN and unmerged. J6010 independent non-producer review and J6011 separate Chief acceptance/publication remain open. J6008 FIX remains in force; J5972 incomplete. No arming or Create authority.",
-        "check_at": "2026-12-15T09:00:00Z",
+        "check_at": "2026-12-15T10:02:57+00:00",
         "last_recheck": "J6014",
         "checked_at": "2026-12-15T06:54:48+00:00",
-        "checked_by": "codex"
+        "checked_by": "codex",
+        "recheck_task": "J6024"
       }
     },
     {
@@ -558328,6 +558331,68 @@
         ],
         "note": "Recheck recorded on J5819 (last_recheck J6022, check_at 15:00Z)"
       }
+    },
+    {
+      "id": "J6023",
+      "title": "Verify condition for J4938",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4938: NOT MET (J5900, 14 Dec 15:12Z). Parts 1-2 still MET: v02e NAS sha 300a6ada..., J5052 3/3 KEEP, ww2 PRs #365+#366 merged. Part 3 NOT MET: the Monday 14 Dec re-score has not been recorded. OWB 05_Analytics/scorecard/scores.json WW2:011 still shows score.at 2026-12-10 (p-51 mustang 109,082/mo, competition 66, busy 7.3), air null; last scores.json commit 28b5b4966d (13 Dec) does not touch WW2:011; no ww2 LANE_CHECK for 14 Dec; no re-score job in the queue. Stays held: Private, unscheduled, no upload. Re-check once the 14 Dec re-score lands; publish only at 6/6 (Rule 6) with a fresh slot from the Chief.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4938 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-15T09:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T09:02Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Package and upload WW2 011 long v02c (P-51 Mustang: Why It Needed a British Engine) Private, Sat 12 Dec 17:00 London",
+      "kind": "review",
+      "recheck_of": "J4938",
+      "due": "2026-12-10T18:00:00+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6024",
+      "title": "Verify condition for J5972",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5972: J6009 delivered HOS draft PR1133 at 2e55b5732dcca9113954ebcc47afe7e368aa079f, still OPEN and unmerged. J6010 independent non-producer review and J6011 separate Chief acceptance/publication remain open. J6008 FIX remains in force; J5972 incomplete. No arming or Create authority.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5972 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-15T09:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T09:02Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Obtain independent review and separate acceptance of the delivered offline repair",
+      "kind": "review",
+      "recheck_of": "J5972",
+      "due": "2026-12-15T10:02:57+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
