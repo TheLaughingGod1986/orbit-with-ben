@@ -552628,13 +552628,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "done",
-      "by": "claudecode",
-      "since": "2026-12-15T00:51Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-15T00:46Z",
-      "result": "v04 prep done: R02b dropped, R03 4.70-9.30 s (138 f). Candidate key 034_short05_pluto_reclassify_v04, declaration dd3b41947f4d238062bd44dd8cc1684f49324718103c96334a1627a7bbc772ef, cuts ba9cc50e398920ee6cc4b175ec448cb2f4baa6767c75a0549356e8b823057b4e; source_preflight eligible_cut 7; 0 reuse fails; byte-identical on 2 fresh prep runs. Floor: R03 from 4.70 s passes every frame (min std 13.70). FLAG for J5958/Chief: unchanged R02 is under the floor on all 67 bare frames and on 13/67 composited v03-master frames (caption gaps std ~7); gate mid-frame 13.55 WARN. No render, NAS write, registry change or spend.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-15T00:46Z",
@@ -552660,6 +552660,11 @@
           "at": "2026-12-15T00:56Z",
           "by": "claudecode",
           "what": "done: v04 prep done: R02b dropped, R03 4.70-9.30 s (138 f). Candidate key 034_short05_pluto_reclassify_v04, declaration dd3b41947f4d238062bd44dd8cc1684f49324718103c96334a1627a7bbc772ef, cuts ba9cc50e398920ee6cc4b175ec448cb2f4baa6767c75a0549356e8b823057b4e; source_preflight eligible_cut 7; 0 reuse fails; byte-identical on 2 fresh prep runs. Floor: R03 from 4.70 s passes every frame (min std 13.70). FLAG for J5958/Chief: unchanged R02 is under the floor on all 67 bare frames and on 13/67 composited v03-master frames (caption gaps std ~7); gate mid-frame 13.55 WARN. No render, NAS write, registry change or spend."
+        },
+        {
+          "at": "2026-12-15T01:02Z",
+          "by": "codex",
+          "what": "reopened: J5958 FIX at 0d78256d24, jobs/reviews/J5302/v04_enrolment/REVIEW.md. Acting-Chief amendment permits bounded R02 preparation only: 67 frames at 2.466667-4.70 s, existing cleared native-moving Pluto assets, at most 3 windows/20 minutes, unchanged floors and reuse checks; preserve all other rows and locked audio. Recompute candidate and request independent review. No production render, enrolment, NAS write, spend or merge. J5302 remains blocked."
         }
       ],
       "remaining_action": "Finish the job with the PR head",
@@ -552667,20 +552672,6 @@
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Re-plans the Pluto Short so a dull, blurry moment is cut out",
-      "progress": {
-        "step": 4,
-        "of": 5,
-        "at": "2026-12-15T00:56Z",
-        "by": "claudecode",
-        "plan": [
-          "Read v03 builder and teaching component",
-          "Write v04 builder (prep mode)",
-          "Run prep: digests, enrolment checks",
-          "Polish low-detail floor on every row",
-          "PR and finish"
-        ],
-        "note": "PR #2008 head 48d7f4cb: v04 builder + enrolment candidate (decl dd3b4194, cuts ba9cc50e, reproduced twice) + every-frame"
-      },
       "taskKeys": [
         "OWB:034"
       ],
