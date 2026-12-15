@@ -550250,19 +550250,28 @@
           "at": "2026-12-15T01:03Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T01:05Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Move the accepted stale copies to the NAS archive in the 01:00-06:00 window, checksum-checked",
+      "remaining_action": "Writing the guarded Round-2 sweep script",
       "kind": "assembly",
       "plain": "Moves old leftover copies of History of Science scripts off the Mac mini into the NAS archive overnight, checking every file",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-15T01:03Z",
+        "of": 4,
+        "at": "2026-12-15T01:05Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Write the guarded sweep script and dry-check it",
+          "Start the detached night-window sweep",
+          "Collect per-root results into jobs/reviews/J5926",
+          "Post results and finish"
+        ]
       }
     },
     {
