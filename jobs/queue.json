@@ -1,5 +1,5 @@
 {
-  "next_id": 6038,
+  "next_id": 6041,
   "jobs": [
     {
       "id": "J0001",
@@ -330219,6 +330219,11 @@
           "at": "2026-12-14T18:12Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-15T12:00:00Z"
+        },
+        {
+          "at": "2026-12-15T12:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J6038"
         }
       ],
       "remaining_action": "Waiting for a recorded Chief 6/6 score decision (rename or re-score) for WW2:017 Pearl Harbor before narration spend",
@@ -330238,10 +330243,11 @@
       "hold": {
         "type": "input",
         "condition": "FOH 6/6 rule (Ben, 2-3 Dec; ww2 Rules 2 & 6): 017 Pearl Harbor Salvage needs a recorded Chief score decision giving it 6/6 (rename or re-score) before any narration spend. Checked 14 Dec 18:15Z (J5914): Monday 14 Dec re-score has NOT landed yet (scores.json updatedAt 2026-12-12T19:21Z; WW2:017 score still dated 7 Dec: 'pearl harbor' 1,248,578/mo, comp 60 > 50, busy 4.9/day); scorecard.py prints WW2:017 3/6 fail; ww2 017 status.json air=null; no rename or 6/6 Chief decision in OWB/WW2 git since 7 Dec. Still to confirm if ever released: Rule 6 read of first 1,200 words (only 300-word VIEWER_TEST_v01), 7 Dec Rule 4 spoken paired-film/subscribe last line (absent from NARRATION_v02), NARRATION_v02 SHA 8703a537, live ElevenLabs balance for 18,296 chars plus retakes (not read; £0 spend). Next: read the 14 Dec Monday re-score once it lands (else Mon 21 Dec).",
-        "check_at": "2026-12-15T12:00:00Z",
+        "check_at": "2026-12-15T13:01:17+00:00",
         "last_recheck": "J5914",
         "checked_at": "2026-12-14T18:12:35+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6038"
       },
       "not_before": "2026-12-03T18:00Z"
     },
@@ -361828,6 +361834,11 @@
           "at": "2026-12-14T16:07Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-15T12:00:00Z"
+        },
+        {
+          "at": "2026-12-15T12:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J6039"
         }
       ],
       "remaining_action": "Chief score decision: give Battle of the Bulge a 6/6 name or re-score, or shelve it",
@@ -361839,10 +361850,11 @@
       "hold": {
         "type": "input",
         "condition": "FOH 6/6 rule (Ben, 2-3 Dec): 016 Battle of the Bulge needs 6/6 by a recorded Chief score decision (rename or re-score) before any narration spend. Checked 14 Dec 16:10Z: still unmet. scripts/scorecard.py still gives WW2:016 3/6 fail (7 Dec re-score: 229,158/mo, competition 54, busy 15.6/day + big channel); the 14 Dec Monday re-score has not run yet (no scores.json commit today; last 13 Dec lane checks did not touch 016); no rename or Chief score decision for 016 in OWB or WW2 git or thread #1775 since 8 Dec. Still to confirm at release: J3706 Pilot 2 7-day read + Rule-12 review, Rule 6 stranger read, NARRATION_v02 SHA 0f8afe81, live ElevenLabs balance for 18,492 chars plus retakes. Next: after the 14 Dec Monday re-score lands, or a Chief rename/re-score decision for 016.",
-        "check_at": "2026-12-15T12:00:00Z",
+        "check_at": "2026-12-15T13:01:17+00:00",
         "last_recheck": "J5902",
         "checked_at": "2026-12-14T16:07:14+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6039"
       }
     },
     {
@@ -550653,6 +550665,11 @@
           "at": "2026-12-15T06:03Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-15T12:00:00Z"
+        },
+        {
+          "at": "2026-12-15T12:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J6040"
         }
       ],
       "remaining_action": "Await J5941 P3:08b v02 start still and its independent non-producer Chief review, then close J5924 upon acceptance",
@@ -550679,10 +550696,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (J6005, 06:05Z 15 Dec): J5941 (P3:08b v02, draft HOS PR #1105) was CANCELLED 14 Dec 23:00Z without acceptance; chain superseded by v03 J5943 (cancelled, PR #1107), v04 J5945 (cancelled; Chief FIX PR #1110 merged) and v05 pure-PIL guide + prompt J5946 (done, draft HOS PR #1111 open, no independent review job queued, no v05 Create yet). Waiting for an independently accepted P3:08b start still from the v05 chain (or a Chief ruling that closes/supersedes J5924); Chief should repoint this hold to the v05 chain.",
-        "check_at": "2026-12-15T12:00:00Z",
+        "check_at": "2026-12-15T13:01:17+00:00",
         "last_recheck": "J6005",
         "checked_at": "2026-12-15T06:03:56+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6040"
       }
     },
     {
@@ -559560,6 +559578,101 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J6038",
+      "title": "Verify condition for J3559",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3559: FOH 6/6 rule (Ben, 2-3 Dec; ww2 Rules 2 & 6): 017 Pearl Harbor Salvage needs a recorded Chief score decision giving it 6/6 (rename or re-score) before any narration spend. Checked 14 Dec 18:15Z (J5914): Monday 14 Dec re-score has NOT landed yet (scores.json updatedAt 2026-12-12T19:21Z; WW2:017 score still dated 7 Dec: 'pearl harbor' 1,248,578/mo, comp 60 > 50, busy 4.9/day); scorecard.py prints WW2:017 3/6 fail; ww2 017 status.json air=null; no rename or 6/6 Chief decision in OWB/WW2 git since 7 Dec. Still to confirm if ever released: Rule 6 read of first 1,200 words (only 300-word VIEWER_TEST_v01), 7 Dec Rule 4 spoken paired-film/subscribe last line (absent from NARRATION_v02), NARRATION_v02 SHA 8703a537, live ElevenLabs balance for 18,296 chars plus retakes (not read; £0 spend). Next: read the 14 Dec Monday re-score once it lands (else Mon 21 Dec).. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3559 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-15T12:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T12:01Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Waiting for a recorded Chief 6/6 score decision (rename or re-score) for WW2:017 Pearl Harbor before narration spend",
+      "kind": "review",
+      "recheck_of": "J3559",
+      "mini_only": true,
+      "due": "2026-12-15T13:01:17+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6039",
+      "title": "Verify condition for J3870",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3870: FOH 6/6 rule (Ben, 2-3 Dec): 016 Battle of the Bulge needs 6/6 by a recorded Chief score decision (rename or re-score) before any narration spend. Checked 14 Dec 16:10Z: still unmet. scripts/scorecard.py still gives WW2:016 3/6 fail (7 Dec re-score: 229,158/mo, competition 54, busy 15.6/day + big channel); the 14 Dec Monday re-score has not run yet (no scores.json commit today; last 13 Dec lane checks did not touch 016); no rename or Chief score decision for 016 in OWB or WW2 git or thread #1775 since 8 Dec. Still to confirm at release: J3706 Pilot 2 7-day read + Rule-12 review, Rule 6 stranger read, NARRATION_v02 SHA 0f8afe81, live ElevenLabs balance for 18,492 chars plus retakes. Next: after the 14 Dec Monday re-score lands, or a Chief rename/re-score decision for 016.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3870 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-15T12:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T12:01Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Chief score decision: give Battle of the Bulge a 6/6 name or re-score, or shelve it",
+      "kind": "review",
+      "recheck_of": "J3870",
+      "mini_only": true,
+      "due": "2026-12-15T13:01:17+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6040",
+      "title": "Verify condition for J5924",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5924: NOT MET (J6005, 06:05Z 15 Dec): J5941 (P3:08b v02, draft HOS PR #1105) was CANCELLED 14 Dec 23:00Z without acceptance; chain superseded by v03 J5943 (cancelled, PR #1107), v04 J5945 (cancelled; Chief FIX PR #1110 merged) and v05 pure-PIL guide + prompt J5946 (done, draft HOS PR #1111 open, no independent review job queued, no v05 Create yet). Waiting for an independently accepted P3:08b start still from the v05 chain (or a Chief ruling that closes/supersedes J5924); Chief should repoint this hold to the v05 chain.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5924 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-15T12:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T12:01Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await J5941 P3:08b v02 start still and its independent non-producer Chief review, then close J5924 upon acceptance",
+      "kind": "review",
+      "recheck_of": "J5924",
+      "due": "2026-12-15T13:01:17+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
