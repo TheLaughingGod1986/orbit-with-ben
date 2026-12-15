@@ -557978,9 +557978,14 @@
           "at": "2026-12-15T20:16Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T20:17Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: J6086 verified J5226 collected and imported the dated read in merged PR #2002; original failed collection superseded. 50 impressions / 2% CTR on main; missing audience/test state still unknown."
         }
       ],
-      "remaining_action": "Verify the existing Mosquito Studio read has been imported and reviewed",
+      "remaining_action": "Close against the reviewed merged analytics record",
       "due": "2026-12-14T17:00:31Z",
       "kind": "studio",
       "plain": "Read how De Havilland Mosquito: Why It Was Made of Wood performed in its first two days",
@@ -557989,12 +557994,16 @@
       ],
       "urgent": 4,
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-15T20:16Z",
+        "at": "2026-12-15T20:17Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read dated Studio metrics",
+          "Import and verify analytics",
+          "Commit and report"
+        ],
+        "note": "J6086 verified J5226 collected and imported the dated read in merged PR #2002; original failed collection superseded. 50"
       }
     },
     {
