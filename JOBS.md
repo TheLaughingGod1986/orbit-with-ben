@@ -108,7 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6058 | any | open (after J6057) | – | – | 011 picture · chief · HOS 011 P3:08b v06 offline proposal Chief decision |  |
 | J6062 | mini | blocked | – | – | review · Field Order History: St Nazaire drop-off read once Studio shows its retention curve |  |
 | J6067 | mini | blocked | codex | – | review · Verify condition for J5972 |  |
-| J6068 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6067 via Claude Code after privacy review (f3d414dd6e) |  |
+| J6068 | mini | open | – | – | for claudecode · assembly · Publish J6067 via Claude Code after privacy review (f3d414dd6e) |  |
 
 Recently finished:
 
