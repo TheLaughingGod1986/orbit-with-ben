@@ -103,10 +103,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5978 | any | open | codex | – | 011 picture · for claudecode · review · HOS 011 P4:09a: independent review of oak manifest and disabled guarded driver | J5972 |
 | J5989 | mini | open | codex | – | for codex · assembly · J5988: revise J5983 sweep proposal for paired provenance metadata | https://github.com/TheLaughingGod1986/history-of-science/pull/1122 |
 | J5996 | mini | open (after J5989) | – | – | for gemini · review · Archive sweep: independent review of the unified paired-provenance proposal (after the Chief's FIX decision) |  |
-| J5997 | mini | claimed | claudecode | 2026-12-15T06:51Z | review · Verify condition for J5678 |  |
 
 Recently finished:
 
+- J5997 done: Verify condition for J5678 (done)
 - J5995 done: Verify condition for J5792 (done)
 - J5994 done: Independent review of paired-provenance archive revision (done)
 - J5993 cancelled: Independent review of paired-provenance archive revision ()
@@ -116,4 +116,3 @@ Recently finished:
 - J5988 done: Chief decision on J5987 review of the J5983 sweep repair (Chief REQUEST CHANGES accepted; preparation-only sidecar amendment selected; J5989 revision and J5990 sanitisation queued. J5926 STOPPED and J4659 held. No merges or release.)
 - J5987 done: Independent review of the stopped archive sweep repair proposal (Independent review recorded: HOS PR 1123 jobs/reviews/J5987/REVIEW.md. REQUEST CHANGES. Tests reproduce (27/27, preflight 67/67, hashes match), and the guards and exact inventory are sound. Blocking B1: rsync -rl and Python writes both get com.apple.provenance on the Mini, and NFS turns that into ._ twins, so the v02 plan would STOP and leave sidecars on the NAS. Non-blocking: N1-N4. Chief decision queued as J5988. No cleanup PASS, no merge, no NAS write; J5926 stays stopped.)
 - J5986 done: Verify condition for J3739 (done)
-- J5985 done: Decide whether the repaired archive sweep can resume (FIX: PR1122 aeb224fb rejected for restart; no metadata or v02 execution amendment. Evidence PR1124 and PR1123 merged; ruling PR1126 merged at 69db304c316b with all required checks green. Four prior payloads verified against reconstruction, strict inventory FAIL retained, archives/markers untouched. J5991 repair -> J5992 independent review queued; J5926 dependency hold and 16 Dec 01:00Z recheck retained; J4659 unchanged. Desk 7722930385; thread 7722930293.)
