@@ -110,11 +110,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6049 | any | open (after J6048) | – | – | 011 picture · chief · HOS 011 P3:08b: resolve v05 visual FIX after independent review |  |
 | J6050 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6046 Chief review from completed Codex branch |  |
 | J6051 | any | open | – | – | 011 picture · chief · HOS 011 P3:08b v05 still (J6046, HOS #1140): elected-Chief image decision after J6048 review | J6046 / J6048 / HOS PR 1140 / OWB PR 2024 |
-| J6052 | mini | claimed | claudecode | 2026-12-15T16:01Z | review · Verify condition for J6046 |  |
 | J6053 | any | open | – | – | HOS:011 picture · chief · Merge review: J6046 Chief review PR #2025 | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2025 |
 
 Recently finished:
 
+- J6052 done: Verify condition for J6046 (done)
 - J6048 done: HOS 011 P3:08b v05 still (J6046, HOS #1140): independent non-producer review (done)
 - J6047 done: Verify condition for J6044 (Condition unmet. Read J6044 history, J6045 REVIEW and VERIFICATION, active J6046 at 2/6, and current HOS draft 1139 at unchanged 183810a7. Replacement Create traces are present but independent non-producer review and separate elected-Chief image acceptance are absent. J6044 remains blocked; --recheck J6047 recorded, original retry 2026-12-16T13:30:00Z preserved. No generation, spend, stage PASS or live changes.)
 - J6045 done: HOS 011: Chief recovery decision after J6044 pre-Create stop (ACCEPT separately scoped fresh attempt J6046 after verified J6044 pre-Create abort. Nine receipt checks and 13 guard AST matches; 13 privacy tests pass. Decision PR 2023 merged 4eb242f183. J6044/J5924 and all image/film-watch holds remain; no spend or generation.)
@@ -124,4 +124,3 @@ Recently finished:
 - J6040 done: Verify condition for J5924 (Condition NOT MET: HOS PR #1111 v05 guide remains draft/open at a741bfa7 with no reviews/comments. J5924 remains blocked, repointed to v05 chain with --recheck J6040; next verification 2026-12-15T18:15:00Z. No generation, spend or public changes. HOS desk report 7734362275.)
 - J6039 done: Verify condition for J3870 (done)
 - J6038 done: Verify condition for J3559 (done)
-- J6037 done: Verify condition for J5989 (done)
