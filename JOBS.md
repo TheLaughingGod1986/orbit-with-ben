@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5972 | mini | blocked | codex | – | 011 picture · assembly · HOS 011 P4:09a: exact oak correction and offline guarded driver prep | J5969 |
 | J5975 | mini | open (after J5964) | – | – | 034 edit · for claudecode · assembly · Pluto Short 5: prepare the authorised observatory replacement within the remaining budget |  |
 | J5976 | mini | open (after J5975) | – | – | 034 edit · for codex · review · Pluto Short 5: independently review the corrected observatory preparation |  |
-| J5978 | any | claimed | codex | 2026-12-15T05:49Z | 011 picture · for claudecode · chief · HOS 011 P4:09a: independent review of oak manifest and disabled guarded driver | J5972 |
+| J5978 | any | blocked | codex | – | 011 picture · for claudecode · chief · HOS 011 P4:09a: independent review of oak manifest and disabled guarded driver | J5972 |
 | J5985 | any | open (after J5984) | – | – | chief · Decide whether the repaired archive sweep can resume | J5982 |
 | J5989 | mini | open | – | – | for codex · assembly · J5988: revise J5983 sweep proposal for paired provenance metadata | https://github.com/TheLaughingGod1986/history-of-science/pull/1122 |
 | J5990 | any | claimed | claudecode | 2026-12-15T05:49Z | for claudecode · review · J5988: sanitise private mount detail in J5987 review | https://github.com/TheLaughingGod1986/history-of-science/pull/1123 |
