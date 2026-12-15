@@ -552998,13 +552998,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-15T01:25Z",
-      "eta": "2026-12-15T03:25Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-15T01:16Z",
-      "result": "",
+      "result": "UNMET: J5958 returned FIX (PR #2009 0d78256d24), J5957 exhausted flyby windows (PR #2010 36a204287a), and Chief ruling PR #2011 (94a9f8ea8c / a7568fe811) rejected the candidate, reopened J5957 (claimed by macbook, ETA 03:24Z) for a new observatory R02 shot, and queued J5961 (open, for codex). PRs #2008/#2009/#2010 remain OPEN/unmerged; origin/main studio/terminal_loop_durations.json has v03 only. Kept J5302 blocked with wait --type input --recheck J5960 --check-at 2026-12-15T04:30:00Z. Reported on studio thread #7719981111. Zero spend/media/schedule changes.",
       "history": [
         {
           "at": "2026-12-15T01:16Z",
@@ -553040,6 +553040,11 @@
           "at": "2026-12-15T01:29Z",
           "by": "gemini",
           "what": "step 3 of 3 done: Posted thread report #7719981111 and closing J5960"
+        },
+        {
+          "at": "2026-12-15T01:29Z",
+          "by": "gemini",
+          "what": "done: UNMET: J5958 returned FIX (PR #2009 0d78256d24), J5957 exhausted flyby windows (PR #2010 36a204287a), and Chief ruling PR #2011 (94a9f8ea8c / a7568fe811) rejected the candidate, reopened J5957 (claimed by macbook, ETA 03:24Z) for a new observatory R02 shot, and queued J5961 (open, for codex). PRs #2008/#2009/#2010 remain OPEN/unmerged; origin/main studio/terminal_loop_durations.json has v03 only. Kept J5302 blocked with wait --type input --recheck J5960 --check-at 2026-12-15T04:30:00Z. Reported on studio thread #7719981111. Zero spend/media/schedule changes."
         }
       ],
       "remaining_action": "Condition verification complete; J5302 hold updated and reported",
@@ -553069,7 +553074,8 @@
       },
       "taskKeys": [
         "OWB:034"
-      ]
+      ],
+      "done_ref": "7719981111"
     },
     {
       "id": "J5961",
