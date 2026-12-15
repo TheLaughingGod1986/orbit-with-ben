@@ -555801,16 +555801,21 @@
           "at": "2026-12-15T04:14Z",
           "by": "gemini",
           "what": "step 2 of 6 done: Reran producer tests from e6affff0: 37/37 unittest OK, 37 passed / 54 subtests pytest OK, J4981 selftest 67/0 OK, 7/7 HASHES.txt matched"
+        },
+        {
+          "at": "2026-12-15T04:18Z",
+          "by": "gemini",
+          "what": "step 3 of 6 done: Reproduced sums/dest-id/ancestor/time/interruption checks and confirmed F1 (orphan twin accepted when partner absent/mismatched in have), F2a/b/c (standalone verify dest-id bypass + check_ancestors/parent_twins infinite loops), and F3a-e hardening gaps"
         }
       ],
-      "remaining_action": "Building and running independent adversarial tests for sweep_v03.py and appledouble_v01.py",
+      "remaining_action": "Finalizing adversarial checks on metadata parser, xattr claims, and interrupted transfers",
       "for": "gemini",
       "kind": "review",
       "plain": "Independently checks the archive repairs before the studio can approve a restart",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 6,
-        "at": "2026-12-15T04:14Z",
+        "at": "2026-12-15T04:18Z",
         "by": "gemini",
         "plan": [
           "Inspect PR #1127 and baseline rulings",
@@ -555820,7 +555825,7 @@
           "Audit proposal scope, 13-root gates and diagnostics",
           "Commit review scripts/report PR and recommend"
         ],
-        "note": "Reran producer tests from e6affff0: 37/37 unittest OK, 37 passed / 54 subtests pytest OK, J4981 selftest 67/0 OK, 7/7 HA"
+        "note": "Reproduced sums/dest-id/ancestor/time/interruption checks and confirmed F1 (orphan twin accepted when partner absent/mis"
       }
     },
     {
