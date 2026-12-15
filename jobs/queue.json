@@ -556796,9 +556796,14 @@
           "at": "2026-12-15T06:00Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge PR #2018 (head 67c04e264c, privacy review clean)"
+        },
+        {
+          "at": "2026-12-15T06:07Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-15T09:30:00Z"
         }
       ],
-      "remaining_action": "Chief merges PR #2018",
+      "remaining_action": "Await the authorised publication in J6006, then verify main and close the review chain",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "owb@67c04e264c",
@@ -556817,7 +556822,12 @@
       },
       "taskKeys": [
         "OWB:034"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "J6006 executes the already-approved PR 2018 local merge publication, verifies head 67c04e264c on origin/main and both PRs merged; then elected Chief confirms closure. J6003 ruling #7725129471 upheld; full diff/checks/privacy verified in J6004.",
+        "check_at": "2026-12-15T09:30:00Z"
+      }
     },
     {
       "id": "J6005",
