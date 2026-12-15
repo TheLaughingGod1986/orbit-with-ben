@@ -489064,13 +489064,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 25,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-14T17:13Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-09T00:25Z",
-      "result": "Waiting for: 48h read COLLECTED in PR #2002 (12-13 Dec PT: 50 impr/2.0% CTR; search 44/2.3%, suggested 2/0%, browse 2/0%, no External/Other; 3 of 5 search views itemized). DO NOT re-read Studio. Only the import is left: strict importer refused because detail.json (through 12 Dec) has no 48h window for 9YeKm3e2xto. After the 15 Dec daily snapshot, check detail.json windows.48h = 2026-12-12..13, run field-order-studio-import.ts on the PR branch file (command in jobs/reviews/J5226/EVIDENCE.md), push, park PR for Chief merge. Then hold --type date --release-at-time to 2026-12-19T17:10:00Z for the 7-day read (12-18 Dec Pacific).",
+      "result": "",
       "history": [
         {
           "at": "2026-12-09T00:25Z",
@@ -489116,33 +489116,19 @@
           "at": "2026-12-14T17:20Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-15T07:30:00Z"
+        },
+        {
+          "at": "2026-12-15T07:31Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-15T07:30:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Importing the 12-13 Dec read and opening a PR",
       "due": "2026-12-15T12:00:00Z",
       "kind": "studio",
-      "progress": {
-        "step": 2,
-        "of": 4,
-        "at": "2026-12-14T17:19Z",
-        "by": "claudecode",
-        "plan": [
-          "Check for an existing read",
-          "Read Studio reach + search terms (12-13 Dec PT)",
-          "Import + PR",
-          "Hold for 7-day read and report"
-        ],
-        "note": "Studio 9222 read 12-13 Dec PT: 50 impr / 2.0% CTR; search 44/2.3%, browse 2/0%, suggested 2/0%, channel pages 2/0%, no E"
-      },
       "taskKeys": [
         "WW2:006"
-      ],
-      "hold": {
-        "type": "date",
-        "condition": "48h read COLLECTED in PR #2002 (12-13 Dec PT: 50 impr/2.0% CTR; search 44/2.3%, suggested 2/0%, browse 2/0%, no External/Other; 3 of 5 search views itemized). DO NOT re-read Studio. Only the import is left: strict importer refused because detail.json (through 12 Dec) has no 48h window for 9YeKm3e2xto. After the 15 Dec daily snapshot, check detail.json windows.48h = 2026-12-12..13, run field-order-studio-import.ts on the PR branch file (command in jobs/reviews/J5226/EVIDENCE.md), push, park PR for Chief merge. Then hold --type date --release-at-time to 2026-12-19T17:10:00Z for the 7-day read (12-18 Dec Pacific).",
-        "check_at": "2026-12-15T07:30:00Z",
-        "release": "auto"
-      }
+      ]
     },
     {
       "id": "J5227",
