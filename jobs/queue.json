@@ -553946,9 +553946,14 @@
           "at": "2026-12-15T02:20Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T02:20Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Review HOS 011 P4:09a prep correction v07 (J5968, HOS PR #1118): independent non-producer",
+      "remaining_action": "Check the corrected monument picture instructions",
       "kind": "review",
       "plain": "Independent check of the corrected prompt preparation for one HOS 011 still; no images made",
       "rerouted_from": {
@@ -553964,9 +553969,15 @@
         "of": 3,
         "at": "2026-12-15T02:20Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check inputs and authority",
+          "Review evidence and rule",
+          "Record decision and follow-up"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5970",
