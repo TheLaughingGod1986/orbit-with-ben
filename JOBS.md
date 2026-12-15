@@ -105,6 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5973 | mini | open | – | – | review · Verify condition for J5969 |  |
 | J5974 | mini | open | – | – | for claudecode · assembly · Publish J5969 via Claude Code after privacy review (f8458a29eb) |  |
 | J5975 | mini | open (after J5964) | – | – | 034 edit · for claudecode · assembly · Pluto Short 5: prepare the authorised observatory replacement within the remaining budget |  |
+| J5976 | mini | open (after J5975) | – | – | 034 edit · for codex · review · Pluto Short 5: independently review the corrected observatory preparation |  |
 
 Recently finished:
 
