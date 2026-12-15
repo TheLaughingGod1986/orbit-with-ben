@@ -2321,7 +2321,7 @@
     },
     {
       "id": "T049",
-      "status": "running",
+      "status": "done",
       "started": "2026-11-29",
       "channel": "owb",
       "film": "022",
@@ -2342,8 +2342,24 @@
         "sha256": "93102b507fd6becb694a2750d24c8feb3ffa65878fdae60e5020c436371ca83b",
         "text": "LESS FUEL, HOTTER"
       },
-      "result": null,
-      "note": "J4028: v01 rejected by J4027; Gemini fallback v02 exact-file PASS. Hook LESS FUEL, HOTTER; saturation 161.8, near-black 23.5%. Proposed only, not armed. One conditional thumbnail-only successor to T019 authorized; live A/title unchanged. Round-2 title is a later proposal only. See jobs/reviews/J4028/REVIEW.md. | J4084 armed 2026-11-29T15:13:56Z (experimentId=3, CREATOR_EXPERIMENT_STATE_STARTED, thumbnail-only, 2 arms: unchanged live A BURNING HARDER sha256 bfe57f17...26c5893 vs approved v02 B LESS FUEL, HOTTER sha256 93102b50...71ca83b; reloaded and verified Test running 13d 23h left; title/desc/Public/audience unchanged; prior FINISHED T019 exp 2 preserved in jobs/reviews/J4084/; 14-day readback queued as J4115 for 2026-12-13).",
+      "result": {
+        "wt_a": null,
+        "wt_b": null,
+        "winner": "draw",
+        "read": "2026-12-13",
+        "result_state": "CREATOR_EXPERIMENT_RESULT_STATE_NOT_ENOUGH_DATA",
+        "finished_reason": "CREATOR_EXPERIMENT_FINISHED_REASON_COMPLETED",
+        "winner_arm": "CREATOR_EXPERIMENT_ARM_UNSPECIFIED",
+        "selected_arm": "CREATOR_EXPERIMENT_ARM_1",
+        "experiment_id": 3,
+        "started_at_utc": "2026-11-29T15:13:56Z",
+        "finished_at_utc": "2026-12-13T15:27:21Z",
+        "studio_read_utc": "2026-12-13T16:12:41Z",
+        "modal_read_utc": "2026-12-13T16:15:11Z",
+        "read_by": "J4115 gemini, Studio A/B test report modal + get_creator_videos videoCreatorExperiment (read-only, CDP 9223)",
+        "evidence": "jobs/reviews/J4115/REPORT.md"
+      },
+      "note": "J4028: v01 rejected by J4027; Gemini fallback v02 exact-file PASS. Hook LESS FUEL, HOTTER; saturation 161.8, near-black 23.5%. Proposed only, not armed. One conditional thumbnail-only successor to T019 authorized; live A/title unchanged. Round-2 title is a later proposal only. See jobs/reviews/J4028/REVIEW.md. | J4084 armed 2026-11-29T15:13:56Z (experimentId=3, CREATOR_EXPERIMENT_STATE_STARTED, thumbnail-only, 2 arms: unchanged live A BURNING HARDER sha256 bfe57f17...26c5893 vs approved v02 B LESS FUEL, HOTTER sha256 93102b50...71ca83b; reloaded and verified Test running 13d 23h left; title/desc/Public/audience unchanged; prior FINISHED T019 exp 2 preserved in jobs/reviews/J4084/; 14-day readback queued as J4115 for 2026-12-13). | J4115 14-day readback (2026-12-13T16:12:41Z / modal 16:15:11Z, CDP 9223, read-only): experimentId=3 FINISHED (COMPLETED, 2026-11-29T15:13:56Z to 2026-12-13T15:27:21Z), NOT_ENOUGH_DATA ('Not enough impressions to declare a winner', watch-time shares '—' / null), selectedArm=CREATOR_EXPERIMENT_ARM_1 (Arm 1 / Option A BURNING HARDER retained, live maxresdefault sha256 bfe57f17...26c5893 unchanged), title \"Is the Sun Getting Brighter?\" unchanged; Round-2 title proposal remains parked for Chief. Recorded as draw via thumb_ledger.py result T049. Evidence: jobs/reviews/J4115/REPORT.md.",
       "history": [
         {
           "recorded": "2026-11-29",
@@ -2376,7 +2392,7 @@
       },
       "started_at_utc": "2026-11-29T15:13:56Z",
       "experiment_id": 3,
-      "experiment_state": "CREATOR_EXPERIMENT_STATE_STARTED",
+      "experiment_state": "CREATOR_EXPERIMENT_STATE_FINISHED",
       "arm_count": 2,
       "test_type": "thumbnail_only",
       "readBack": "2026-12-13",
