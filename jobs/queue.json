@@ -550578,22 +550578,29 @@
           "at": "2026-12-15T03:00Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-15T03:01Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: Existing detached sweep found in job history. No second copy started; checking its state files and completion receipts. Restoring the existing four-step plan."
         }
       ],
-      "remaining_action": "Checking the 17 stale reader copies before archiving",
+      "remaining_action": "Waiting for the four running archive lanes to finish",
       "kind": "assembly",
       "plain": "Moves old leftover copies of History of Science scripts off the Mac mini into the NAS archive overnight, checking every file",
       "mini_only": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-15T03:00Z",
+        "step": 2,
+        "of": 4,
+        "at": "2026-12-15T03:01Z",
         "by": "codex",
         "plan": [
-          "Check archive eligibility",
-          "Copy and verify eligible roots",
+          "Prepare guarded sweep",
+          "Run detached archive lanes",
+          "Verify final per-root results",
           "Record results and handover"
-        ]
+        ],
+        "note": "Existing detached sweep found in job history. No second copy started; checking its state files and completion receipts. "
       }
     },
     {
