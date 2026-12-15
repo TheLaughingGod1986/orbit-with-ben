@@ -1,5 +1,5 @@
 {
-  "next_id": 6014,
+  "next_id": 6015,
   "jobs": [
     {
       "id": "J0001",
@@ -554493,6 +554493,11 @@
           "at": "2026-12-15T06:38Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-15T09:00:00Z"
+        },
+        {
+          "at": "2026-12-15T06:43Z",
+          "by": "relay",
+          "what": "condition verification queued: J6014"
         }
       ],
       "remaining_action": "Wait for the offline attribution repair and its independent acceptance",
@@ -554517,7 +554522,8 @@
       "hold": {
         "type": "dependency",
         "condition": "J6008 FIX accepts independent J5978: J6009 offline quarantine correction, J6010 non-producer review and J6011 separate non-producer Chief acceptance/publication required; J5972 remains incomplete. No arming or Create authority.",
-        "check_at": "2026-12-15T09:00:00Z"
+        "check_at": "2026-12-15T07:43:14+00:00",
+        "recheck_task": "J6014"
       }
     },
     {
@@ -557283,6 +557289,37 @@
       "due": "2026-12-15T05:00:31Z",
       "kind": "review",
       "plain": "Update the channel's rules from what De Havilland Mosquito: Why It Was Made of Wood's first two days taught us"
+    },
+    {
+      "id": "J6014",
+      "title": "Verify condition for J5972",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5972: J6008 FIX accepts independent J5978: J6009 offline quarantine correction, J6010 non-producer review and J6011 separate non-producer Chief acceptance/publication required; J5972 remains incomplete. No arming or Create authority.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5972 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-15T06:43Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T06:43Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for the offline attribution repair and its independent acceptance",
+      "kind": "review",
+      "recheck_of": "J5972",
+      "due": "2026-12-15T07:43:14+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
