@@ -557855,13 +557855,25 @@
           "at": "2026-12-15T07:21Z",
           "by": "codex",
           "what": "reopened: Elected Chief reviewed and merged PR 2021 at 934b062488e2c4c2c506892bbcb954c66194e3c8. Reopen only to claim exact assigned Chief review and record closure; J6012 remains on 08:00Z dependency hold."
+        },
+        {
+          "at": "2026-12-15T07:21Z",
+          "by": "codex",
+          "what": "rerouted to codex: Explicit J6017 Chief review assignment: publication is merged, transfer only closure to elected codex."
         }
       ],
       "remaining_action": "Privacy-review and publish J6012's commit, then park the PR for merge",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "publish_key": "owb@66237a50e9",
-      "mini_only": true
+      "mini_only": true,
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "open",
+        "by": ""
+      }
     },
     {
       "id": "J6018",
