@@ -555917,19 +555917,29 @@
           "at": "2026-12-15T04:26Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T04:26Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Independent review of paired-provenance archive revision",
+      "remaining_action": "Inspecting J5989 commit 744f99f2 and reconciling against J5991 and J5984/J5987/J5988",
       "for": "gemini",
       "kind": "review",
       "plain": "Independently check the revised archive verification proposal",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-15T04:26Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J5989 PR & reconcile J5991/J5984-J5988",
+          "Audit code, parser, locks, xattr & bounds",
+          "Run synthetic local tests",
+          "Draft review PR & desk report",
+          "Finalize J5994 handoff"
+        ]
       }
     }
   ],
