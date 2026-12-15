@@ -495771,6 +495771,11 @@
           "at": "2026-12-15T06:45Z",
           "by": "relay",
           "what": "condition verification queued: J6016"
+        },
+        {
+          "at": "2026-12-15T07:02Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-15T11:00:00Z"
         }
       ],
       "remaining_action": "Wait for corrected telescope preparation, independent acceptance and Chief registry merge",
@@ -495794,12 +495799,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "NOT MET at 02:46Z (J5977): J5964 PR #2014 still OPEN/unmerged; corrected preparation J5975 open and unclaimed (no successor head); independent review J5976 open and unclaimed (no ACCEPT); no Chief registry merge. Original condition stands: J5975 must return a qualifying exact successor head; independent non-producer J5976 must ACCEPT with review path/hash; elected Chief must separately review and locally merge registry entry; only then may render resume. Three-asset/20-active-minute observatory budget cumulative, no reset; all master gates, independent final review and Ben watch remain.",
-        "check_at": "2026-12-15T07:45:27+00:00",
-        "last_recheck": "J5977",
-        "checked_at": "2026-12-15T02:44:59+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6016"
+        "condition": "NOT MET at 07:05Z (J6016): J5975 done with candidate PR #2015 head 4dde93ff (still OPEN), but independent review J5976 returned FIX, not ACCEPT (visible ESO/B. Tafreshi CC BY 4.0 credit absent from exact composite; review merged via PR #2017/#2018). Correction J5999 (ESO credit + final observatory recipe) and re-review J6000 are open and unclaimed; no Chief registry merge. Original condition stands: a corrected exact successor head from J5999 must get an independent non-producer ACCEPT (J6000) with review path/hash; elected Chief must separately review and locally merge the registry entry; only then may render resume. Three-asset/20-active-minute observatory budget cumulative, no reset; all master gates, independent final review and Ben watch remain.",
+        "check_at": "2026-12-15T11:00:00Z",
+        "last_recheck": "J6016",
+        "checked_at": "2026-12-15T07:02:09+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
