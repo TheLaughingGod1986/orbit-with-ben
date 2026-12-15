@@ -109,7 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6013 | mini | blocked | macbook-2 | – | review · Field Order History rules review 9YeKm3e2xto 48h |  |
 | J6024 | mini | open | – | – | review · Verify condition for J5972 |  |
 | J6025 | cloud | open | – | – | 011 topic · review · WW2 011 Mustang: record overdue topic and lane re-score | J6023 |
-| J6026 | mini | open | – | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
+| J6026 | mini | claimed | claudecode | 2026-12-15T11:07Z | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 
 Recently finished:
 
