@@ -107,7 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6033 | mini | open (after J3739) | – | – | for gemini · review · Accidental Inventions Shorts: independent listen to the retaken voice-overs (length 16-19 s) |  |
 | J6044 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 P3:08b v05: one guarded zero-credit start still | HOS PR 1138 / J6042 |
 | J6046 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 P3:08b v05: separately scoped guarded still after pre-Create abort | J6045 / OWB PR 2023 / HOS PR 1139 |
-| J6049 | any | claimed | codex | 2026-12-15T16:21Z | 011 picture · chief · HOS 011 P3:08b: resolve v05 visual FIX after independent review |  |
+| J6049 | any | blocked | codex | – | 011 picture · chief · HOS 011 P3:08b: resolve v05 visual FIX after independent review |  |
 | J6053 | any | open | – | – | HOS:011 picture · chief · Merge review: J6046 Chief review PR #2025 | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2025 |
 | J6056 | mini | open (after J6049) | – | – | 011 picture · review · HOS 011 P3:08b v06 offline composition correction proposal |  |
 | J6057 | mini | open (after J6056) | – | – | 011 picture · review · HOS 011 P3:08b v06 independent offline proposal review |  |
