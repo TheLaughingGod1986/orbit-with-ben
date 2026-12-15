@@ -1,5 +1,5 @@
 {
-  "next_id": 6049,
+  "next_id": 6050,
   "jobs": [
     {
       "id": "J0001",
@@ -560492,6 +560492,35 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J6049",
+      "title": "HOS 011 P3:08b: resolve v05 visual FIX after independent review",
+      "needs": "any",
+      "repo": "hos",
+      "body": "J6046 Chief review: visual FIX; no acceptance or retry. After J6048 independent review finishes, reconcile its findings with the Chief direct still inspection and record the final disposition on J6046. Do not repeat the same prompt or commission another Create automatically. Warren faces/gestures toward Abbott rather than camera-left gallery; Abbott eyes appear closed; a white piece at the anatomical left neck is visible but reads ambiguously against the collar. A viable correction needs a separately reviewed offline prompt/composition proposal addressing these failures, with unchanged locked VO/window and all guards. Queue that bounded offline preparation if FIX is confirmed, then independent review and a separate Chief decision before any new generation. If independent findings differ, explicitly reconcile the image evidence; no silent acceptance.\n\nInput: HOS draft PR 1140 at 21acc8f839a3684520efe6c1ce5dcbd28bd32fd7, J6048 review, J6044/J6045/J6046 briefs. Still SHA256 6d7e26f140f811f4e18d5f5fd5402fa698345031f9b90fa6d64c1b56a1911ddc. Chief verified all 13 NAS_COPY entries and exact driver transformation J6044 to J6046 from source fde9a3b8. Producer receipt records one Create, zero retries, zero credits, exact prompt 81c5f392 and single new media id 2997ed58.\n\nPreserve J6044/J5924 and every film/Ben-watch hold. Keep HOS 1139/1140 draft and unmerged. No Create, spend, video, patching pixels, script/VO/window edit, stage PASS, upload or schedule. This is the single successor Chief decision to J6048; do not duplicate it.\n",
+      "ref": "",
+      "film": "011",
+      "stage": "picture",
+      "after": "J6048",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-15T13:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T13:52Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 011 P3:08b: resolve v05 visual FIX after independent review",
+      "kind": "chief",
+      "plain": "Decide how to correct the surgery announcement picture after its independent check"
     }
   ],
   "focus": [
