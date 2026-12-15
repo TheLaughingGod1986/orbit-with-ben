@@ -562787,13 +562787,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-15T17:43Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-15T17:40Z",
-      "result": "parked for Chief: merge PR #1146 (head c4af9fd9ac7c68b19780f354634ac13a6bbfcb60, privacy review clean)",
+      "result": "",
       "history": [
         {
           "at": "2026-12-15T17:40Z",
@@ -562819,6 +562819,11 @@
           "at": "2026-12-15T17:44Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge PR #1146 (head c4af9fd9ac7c68b19780f354634ac13a6bbfcb60, privacy review clean)"
+        },
+        {
+          "at": "2026-12-15T17:55Z",
+          "by": "codex",
+          "what": "reopened: Chief ACCEPT recorded after exact-head review: HOS PR #1146 merged and verified at 75a70a412938845a56f1c526b076fe75f7fc1dc7; reopen solely to close completed publication review."
         }
       ],
       "remaining_action": "Parking the merge of HOS PR #1146 for the Chief",
@@ -562826,19 +562831,6 @@
       "kind": "assembly",
       "publish_key": "hos@c4af9fd9ac",
       "mini_only": true,
-      "progress": {
-        "step": 3,
-        "of": 4,
-        "at": "2026-12-15T17:43Z",
-        "by": "claudecode",
-        "plan": [
-          "Check J6072 state and existing PR",
-          "Privacy review of full diff",
-          "Push branch and open PR",
-          "Park merge for Chief"
-        ],
-        "note": "Commit not on origin, no prior PR; full diff (2 review .md files) privacy-clean; pushed without force, opened HOS PR #11"
-      },
       "taskKeys": [
         "HOS:011"
       ]
