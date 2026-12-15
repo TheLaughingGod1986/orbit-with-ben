@@ -557333,9 +557333,14 @@
           "at": "2026-12-15T06:44Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T06:46Z",
+          "by": "macbook-2",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Update the channel's rules from what De Havilland Mosquito: Why It Was Made of Wood's first two days taught us",
+      "remaining_action": "Wait for J6012 (Field Order History analytics read 9YeKm3e2xto 48h) to import 2026-12-12..13 Studio numbers into READS.md and board.json",
       "due": "2026-12-15T05:00:31Z",
       "kind": "review",
       "plain": "Update the channel's rules from what De Havilland Mosquito: Why It Was Made of Wood's first two days taught us",
@@ -557349,11 +557354,15 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-15T06:44Z",
+        "of": 4,
+        "at": "2026-12-15T06:46Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify 48h Studio read imported",
+          "Score open LEARNINGS predictions",
+          "Update RULES.md and LEARNINGS.md",
+          "Open ww2-channel PR and report"
+        ]
       }
     },
     {
