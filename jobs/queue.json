@@ -463933,6 +463933,11 @@
           "at": "2026-12-15T15:11Z",
           "by": "relay",
           "what": "condition verification queued: J6066"
+        },
+        {
+          "at": "2026-12-15T15:12Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-16T09:00:00Z"
         }
       ],
       "remaining_action": "Wait for the fresh Mustang re-score in J6025; upload only after 6/6 and a fresh free slot",
@@ -463940,12 +463945,11 @@
       "kind": "studio",
       "hold": {
         "type": "input",
-        "condition": "NOT MET (J6023, 15 Dec 09:06Z): WW2:011 score is still dated 10 Dec; air null; scorecard.py reports 2/6 with competition 66 and last recorded red lane (9.6 uploads/day plus a large channel). The 14 Dec scores commit b3a2f2d0a7 updates other films only. Accepted v02e and prior approvals remain recorded; no media re-review or live YouTube read claimed. Fresh vidIQ re-score and published lane evidence now queued in J6025; require fresh 6/6 and a new Chief-approved free slot before J4938 can reopen. No upload or schedule authorized.",
-        "check_at": "2026-12-15T16:11:00+00:00",
-        "last_recheck": "J6023",
-        "checked_at": "2026-12-15T09:05:58+00:00",
-        "checked_by": "codex",
-        "recheck_task": "J6066"
+        "condition": "NOT MET (J6066, 15 Dec 15:15Z): OWB 05_Analytics/scorecard/scores.json WW2:011 score still dated 2026-12-10 (search 109082, comp 66), air null; scorecard.py at origin/main reports WW2:011 2/6 fail (busy=9.6+big). Last scores.json commits (b3a2f2d0a7, 2f0f5a97fe, 42ef956079) touch other films only. Re-score job J6025 is still open/unclaimed; no PR for it. Need published fresh 6/6 re-score (J6025) plus a new Chief-approved free Tue/Sat slot before J4938 can reopen. Accepted v02e sha 300a6ada... and Ben OK unchanged; no upload/schedule authorized.",
+        "check_at": "2026-12-16T09:00:00Z",
+        "last_recheck": "J6066",
+        "checked_at": "2026-12-15T15:12:30+00:00",
+        "checked_by": "claudecode"
       },
       "approved_from": {
         "what": "Watch at least the first three minutes on your phone; your watch is the sound and motion check. If you OK it and its checks pass, it can go out Sat 12 or Tue 15 Dec (first ready, first out). Exact v02c SHA-256 6bf23d74d6d4b78404092f07fb296e0750b6676d8788eeab4fa2a90b65f9361b",
