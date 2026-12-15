@@ -556629,9 +556629,14 @@
           "at": "2026-12-15T05:36Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge PR #2017 (head 4c3d6b4778e3ae3408e0df24cb166a2903e511ef, privacy review clean)"
+        },
+        {
+          "at": "2026-12-15T05:59Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-15T09:30:00Z"
         }
       ],
-      "remaining_action": "Privacy-review and publish J5976's commit, then park the PR for merge",
+      "remaining_action": "Waiting for Claude Code publication, then verify the merge and release the correction job",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "owb@4c3d6b4778",
@@ -556643,6 +556648,11 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief review upholds J6003 ruling at thread 7725129471. PR 2017 head 051949abd36cb57cd281834b084f56d49fbd4994 is privacy-reviewed with green Rules check; approved for review-record merge only. Existing J6004 must publish approved local merge 67c04e264c after privacy review and verify PR 2017 merged on main. Do not retry refused Codex push or use server merge. Then elected Chief confirms deliverable and closes J6003, J6002 and J5976. Existing J5999 after J5976 and independent J6000 after J5999 are the correction chain; no duplicates. J5302 remains held: no candidate ACCEPT, enrolment, master render, Short PASS, spend or live action.",
+        "check_at": "2026-12-15T09:30:00Z"
       }
     },
     {
