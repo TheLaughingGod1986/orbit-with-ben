@@ -555609,7 +555609,7 @@
     {
       "id": "J5990",
       "title": "J5988: sanitise private mount detail in J5987 review",
-      "needs": "any",
+      "needs": "mini",
       "repo": "hos",
       "body": "J5988 Chief ruling accepts J5987's technical REQUEST CHANGES findings but identifies a private-network mount literal in jobs/reviews/J5987/REVIEW.md on HOS PR #1123 (head 5b2dff008b9c3084a97f5579ba4e89689c336ee5). Replace that literal with a generic NAS mount description, without reproducing it in a job, report or commit message. Preserve every technical finding. Review the complete resulting diff for secrets, account addresses and private-network details and run required checks. Update the existing PR through an ordinary commit, no force push. No merge, no cleanup PASS or rule amendment. Record the new exact head and report for Chief review. J5926 remains STOPPED and J4659 remains held. This is review-record sanitisation only.\n",
       "ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1123",
@@ -555617,13 +555617,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-15T03:49Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-15T03:46Z",
-      "result": "parked for Chief: HOS PR #1123 sanitised, new head e37878da79cf2041aa5d2097c310b130c9244ad7, CI green; review/merge is Chief's. Prior commit 5b2dff00 still in branch history (no force push per brief).",
+      "result": "",
       "history": [
         {
           "at": "2026-12-15T03:46Z",
@@ -555649,10 +555649,15 @@
           "at": "2026-12-15T03:54Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: HOS PR #1123 sanitised, new head e37878da79cf2041aa5d2097c310b130c9244ad7, CI green; review/merge is Chief's. Prior commit 5b2dff00 still in branch history (no force push per brief)."
+        },
+        {
+          "at": "2026-12-15T04:18Z",
+          "by": "codex",
+          "what": "rerouted to codex: Chief review accepts the completed sanitisation at e37878da79cf2041aa5d2097c310b130c9244ad7. One sentence only; CI green and merged file matches. Taking administrative closure only. J5926 STOP and J4659 hold remain; repair review continues separately under J5994."
         }
       ],
       "remaining_action": "Parked for Chief review of the sanitised PR head",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "review",
       "plain": "Removing a private network detail from the archive review",
       "progress": {
@@ -555666,6 +555671,13 @@
           "Push and report"
         ],
         "note": "CI green on e37878da79cf2041aa5d2097c310b130c9244ad7 (tests, no-media, no-desk-close)"
+      },
+      "rerouted_from": {
+        "needs": "any",
+        "for": "claudecode",
+        "model": "",
+        "status": "blocked",
+        "by": "claudecode"
       }
     },
     {

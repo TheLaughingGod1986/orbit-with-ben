@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5976 | mini | open (after J5975) | – | – | 034 edit · for codex · review · Pluto Short 5: independently review the corrected observatory preparation |  |
 | J5978 | any | blocked | codex | – | 011 picture · for claudecode · chief · HOS 011 P4:09a: independent review of oak manifest and disabled guarded driver | J5972 |
 | J5989 | mini | blocked | codex | – | for codex · assembly · J5988: revise J5983 sweep proposal for paired provenance metadata | https://github.com/TheLaughingGod1986/history-of-science/pull/1122 |
-| J5990 | any | blocked | claudecode | – | for claudecode · review · J5988: sanitise private mount detail in J5987 review | https://github.com/TheLaughingGod1986/history-of-science/pull/1123 |
+| J5990 | mini | open | – | – | for codex · review · J5988: sanitise private mount detail in J5987 review | https://github.com/TheLaughingGod1986/history-of-science/pull/1123 |
 | J5992 | any | claimed | gemini | 2026-12-15T06:10Z | for gemini · review · Independently verify revised archive checks and metadata proposal | J5985 |
 | J5994 | any | open | – | – | for gemini · review · Independent review of paired-provenance archive revision | https://github.com/TheLaughingGod1986/history-of-science/pull/1128 |
 
