@@ -1,5 +1,5 @@
 {
-  "next_id": 6065,
+  "next_id": 6066,
   "jobs": [
     {
       "id": "J0001",
@@ -560395,6 +560395,11 @@
           "at": "2026-12-15T14:50Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-15T15:04Z",
+          "by": "relay",
+          "what": "condition verification queued: J6065"
         }
       ],
       "remaining_action": "Prepare and independently review the surgery picture correction before a separate Chief decision",
@@ -560422,7 +560427,8 @@
       "hold": {
         "type": "dependency",
         "condition": "J6049 confirms FIX on rejected still 6d7e26f1 after J6048. Await J6056 offline correction, J6057 independent review and J6058 separate Chief decision; no Create or acceptance authorised. Preserve J6044/J5924 and film holds.",
-        "check_at": "2026-12-16T14:30:00Z"
+        "check_at": "2026-12-15T16:04:21+00:00",
+        "recheck_task": "J6065"
       },
       "escalated_at": "2026-12-15T14:50Z"
     },
@@ -561547,6 +561553,37 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J6065",
+      "title": "Verify condition for J6046",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6046: J6049 confirms FIX on rejected still 6d7e26f1 after J6048. Await J6056 offline correction, J6057 independent review and J6058 separate Chief decision; no Create or acceptance authorised. Preserve J6044/J5924 and film holds.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6046 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-15T15:04Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T15:04Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Prepare and independently review the surgery picture correction before a separate Chief decision",
+      "kind": "review",
+      "recheck_of": "J6046",
+      "due": "2026-12-15T16:04:21+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
