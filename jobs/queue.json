@@ -1,5 +1,5 @@
 {
-  "next_id": 5994,
+  "next_id": 5995,
   "jobs": [
     {
       "id": "J0001",
@@ -555809,6 +555809,36 @@
           "at": "2026-12-15T04:12Z",
           "by": "codex",
           "what": "cancelled"
+        }
+      ],
+      "remaining_action": "Independent review of paired-provenance archive revision",
+      "for": "gemini",
+      "kind": "review",
+      "plain": "Independently check the revised archive verification proposal"
+    },
+    {
+      "id": "J5994",
+      "title": "Independent review of paired-provenance archive revision",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Independently review HOS J5989 proposal commit 744f99f2 (codex/J5989-paired-provenance), including all new code/tests, corrected J5983 fixture, read-only observation and exact amendment text. Producer codex must not review itself. Claude Code produced overlapping J5991, so Gemini is selected as a non-producer of both. This is a code/system review, not authority to amend rules or run the copier.\n\nReconcile against J5991 and J5984/J5987/J5988. Check strict bounded parser semantics, byte/type/symlink/dir/sums equality, aliases/duplicate pairing, sidecar rehashes and receipts, anchored ancestor races and locking, complete xattr observations, bounds, deadline admission and blocking-syscall limitations. Parent namespace twins remain unapproved and must STOP at the future controller. Check whether this preparation-only contract fully addresses J5988 and identify exact missing integration requirements without claiming production readiness.\n\nRun synthetic local tests only. No NAS writes, copy, cleanup, probe experiment, namespace creation, settings changes or spend. J5926 remains STOPPED and J4659 held. Write findings against the exact reviewed head in a separate PR, KEEP or FIX with concrete changes. No merge or acceptance by this job. A separate fresh elected-Chief decision follows; preparation publication does not release the original job. Review HOS PR link in ref. Do not reproduce private metadata or network literals.\n",
+      "ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1128",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-15T04:12Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T04:12Z",
+          "by": "codex",
+          "what": "added for gemini"
         }
       ],
       "remaining_action": "Independent review of paired-provenance archive revision",
