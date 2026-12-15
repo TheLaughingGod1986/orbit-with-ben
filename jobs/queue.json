@@ -562166,9 +562166,14 @@
           "at": "2026-12-15T16:36Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T16:36Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Correct the four proposal issues and rebuild its guide and hashes",
+      "remaining_action": "Copy the J6056 v06 kit into a v07 correction worktree",
       "kind": "review",
       "plain": "Correct the surgery picture plan before another review",
       "rerouted_from": {
@@ -562181,12 +562186,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-15T16:36Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Copy J6056 kit to v07",
+          "Apply R1-R4 + advisories",
+          "Rebuild twice, hash, verify",
+          "Evidence PR + report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J6071",
