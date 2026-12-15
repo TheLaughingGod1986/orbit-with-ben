@@ -553308,13 +553308,13 @@
       "stage": "picture",
       "after": "J5959",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-15T01:51Z",
-      "eta": "2026-12-15T03:51Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-15T01:25Z",
-      "result": "",
+      "result": "FIX recorded and merged: HOS PR 1117 a0663502, desk 7720474676. Independent review reproduced hashes and viewed all three NAS inputs. C1 continuity lock accepted; C2 framing-only suffix and C5 explicit octagonal capital required, autumn oak leaves retained. J5968 after J5962 corrects prep and queues independent review. Producer PRs 1113/1116 stay open; generation and all production/Ben-watch holds unchanged. check_all.sh 011 and CI passed; zero Creates/credits.",
       "history": [
         {
           "at": "2026-12-15T01:25Z",
@@ -553360,6 +553360,11 @@
           "at": "2026-12-15T01:55Z",
           "by": "codex",
           "what": "step 3 of 3 done: FIX recorded in PR 1117 and desk 7720474676; J5968 is linked after this review, with no generation authority."
+        },
+        {
+          "at": "2026-12-15T01:56Z",
+          "by": "codex",
+          "what": "done: FIX recorded and merged: HOS PR 1117 a0663502, desk 7720474676. Independent review reproduced hashes and viewed all three NAS inputs. C1 continuity lock accepted; C2 framing-only suffix and C5 explicit octagonal capital required, autumn oak leaves retained. J5968 after J5962 corrects prep and queues independent review. Producer PRs 1113/1116 stay open; generation and all production/Ben-watch holds unchanged. check_all.sh 011 and CI passed; zero Creates/credits."
         }
       ],
       "remaining_action": "Record completion of the reviewed prompt decision",
@@ -553387,7 +553392,8 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1117"
     },
     {
       "id": "J5963",
