@@ -551960,13 +551960,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-15T00:10Z",
-      "eta": "2026-12-15T02:10Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-14T23:58Z",
-      "result": "",
+      "result": "J5302 hold NOT MET: origin/main (3afa524416) studio/terminal_loop_durations.json authorizations empty ({}); PR #1946 (01f355b81d) and PR #2006 (origin b2760cfbd1, local 19fafbd0b4) OPEN/unmerged; J5948 blocked awaiting J5951 (claimed by claudecode) publish and Chief merge. Recorded wait --type input --recheck J5949 --check-at 2026-12-15T04:15:00Z; J5302 kept blocked with original 3-step plan intact. Reported on #99.",
       "history": [
         {
           "at": "2026-12-14T23:58Z",
@@ -552002,6 +552002,11 @@
           "at": "2026-12-15T00:13Z",
           "by": "gemini",
           "what": "step 3 of 3 done: Posted thread #99 report and closing J5949"
+        },
+        {
+          "at": "2026-12-15T00:13Z",
+          "by": "gemini",
+          "what": "done: J5302 hold NOT MET: origin/main (3afa524416) studio/terminal_loop_durations.json authorizations empty ({}); PR #1946 (01f355b81d) and PR #2006 (origin b2760cfbd1, local 19fafbd0b4) OPEN/unmerged; J5948 blocked awaiting J5951 (claimed by claudecode) publish and Chief merge. Recorded wait --type input --recheck J5949 --check-at 2026-12-15T04:15:00Z; J5302 kept blocked with original 3-step plan intact. Reported on #99."
         }
       ],
       "remaining_action": "Verification complete; J5302 wait condition updated and reported on #99",
