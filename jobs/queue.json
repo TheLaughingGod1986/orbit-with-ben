@@ -554941,6 +554941,11 @@
           "at": "2026-12-15T09:35Z",
           "by": "relay",
           "what": "condition verification queued: J6028"
+        },
+        {
+          "at": "2026-12-15T09:39Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-15T10:30:00Z"
         }
       ],
       "remaining_action": "Publishing the completed review through Claude Code for Chief verification",
@@ -554965,12 +554970,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "NOT MET (J6001, 05:3xZ 15 Dec): codex/J5976-review head 4c3d6b4778e3ae3408e0df24cb166a2903e511ef is not on origin and has no PR. Next step is the separate publish job J6002 (open, for claudecode): privacy review, push, PR, park merge for Chief. Then the elected Chief merges and closes J5976.",
-        "check_at": "2026-12-15T10:35:38+00:00",
-        "last_recheck": "J6001",
-        "checked_at": "2026-12-15T05:31:55+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6028"
+        "condition": "MET (J6028, 09:4xZ 15 Dec): codex/J5976-review commit 4c3d6b4778 is on origin/main via PR #2017 (head 051949abd3, merged 2026-12-15T06:12:19Z, merge 67c04e264c; PR #2018 J6003). jobs/reviews/J5976/REVIEW.md (FIX on PR #2015 head 4dde93ffb7) is on main. Only remaining step: elected Chief closes J5976.",
+        "check_at": "2026-12-15T10:30:00Z",
+        "last_recheck": "J6028",
+        "checked_at": "2026-12-15T09:39:31+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
