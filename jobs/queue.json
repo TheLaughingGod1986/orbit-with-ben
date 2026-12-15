@@ -558071,9 +558071,14 @@
           "at": "2026-12-15T20:05Z",
           "by": "relay",
           "what": "condition verification queued: J6087"
+        },
+        {
+          "at": "2026-12-15T20:10Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-16T02:10:00Z"
         }
       ],
-      "remaining_action": "After the dated Mosquito analytics are reviewed and merged, review the channel rules",
+      "remaining_action": "Chief to reopen J6013 (PR #2002 merged onto origin/main) so the Mosquito 48h rules review can run",
       "due": "2026-12-15T05:00:31Z",
       "kind": "review",
       "plain": "Update the channel's rules from what De Havilland Mosquito: Why It Was Made of Wood's first two days taught us",
@@ -558099,12 +558104,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "J6055 verified 15 Dec 14:05Z: PR #2002 head 24351709e11f2a241ffa2ac341b39d324c9f6196 still OPEN and unmerged (mergedAt null). origin/main READS.md Mosquito 48h row still pending/pending; board.json impressions/ctr null. J6013 rules review stays held until Chief accepts and merges the PR #2002 dated read (50 impressions / 2.0% CTR, 12-13 Dec Pacific). Recheck main after merge; do not repeat Studio collection.",
-        "check_at": "2026-12-15T21:05:35+00:00",
-        "last_recheck": "J6055",
-        "checked_at": "2026-12-15T14:04:48+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6087"
+        "condition": "MET at 20:10Z (J6087): PR #2002 (head 24351709e11f2a241ffa2ac341b39d324c9f6196) merged 2026-12-15T19:45:55Z as 72d4f8f0bd; origin/main channels/ww2/05_Analytics/READS.md, board.json, and studio_read.json carry the dated 12-13 Dec Pacific 48h Mosquito read (50 impr / 2% CTR, reachBySource + 3 search terms, explicit missing reasons). Read-only £0 gates valid. Worker reopen refused (Chief only); Chief to reopen J6013 so the 48h rules review can run.",
+        "check_at": "2026-12-16T02:10:00Z",
+        "last_recheck": "J6087",
+        "checked_at": "2026-12-15T20:10:16+00:00",
+        "checked_by": "gemini"
       }
     },
     {
