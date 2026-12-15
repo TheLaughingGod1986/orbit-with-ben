@@ -102,6 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5961 | mini | blocked | codex | – | 034 edit · for codex · review · Pluto Short 5: independently review the replacement observatory shot and enrolment |  |
 | J5962 | mini | blocked | claudecode | – | 011 picture · review · Review HOS 011 P4:09a continuity prompt prep (J5959, HOS PR #1116): independent non-producer | J5959 |
 | J5963 | mini | open | – | – | review · Verify condition for J5961 |  |
+| J5964 | mini | open | – | – | for claudecode · assembly · Publish J5961 via Claude Code after privacy review (2a913bf7a4) |  |
 
 Recently finished:
 
