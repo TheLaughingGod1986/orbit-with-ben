@@ -558181,9 +558181,14 @@
           "at": "2026-12-15T08:05Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T08:05Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: After J6012/J5226 merges 9YeKm3e2xto 48h (12-13 Dec PT) Studio numbers into READS.md and board.json, run the Field Order History rules review and open a ww2-chann",
+      "remaining_action": "Check whether the Mosquito 48-hour analytics are ready for rules review",
       "kind": "review",
       "recheck_of": "J6013",
       "due": "2026-12-15T05:00:31+00:00",
@@ -558201,9 +558206,15 @@
         "of": 3,
         "at": "2026-12-15T08:05Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read the original hold",
+          "Verify merged analytics evidence",
+          "Record the condition decision"
+        ]
+      },
+      "taskKeys": [
+        "WW2:006"
+      ]
     }
   ],
   "focus": [
