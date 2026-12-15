@@ -559059,21 +559059,34 @@
           "at": "2026-12-15T09:50Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T09:50Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Fix vo_check number and date matching with tests; re-run on the seven v01 takes",
+      "remaining_action": "Reading the Chief ruling and vo_check.py",
       "due": "2026-12-17T18:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Fixes the voice-over checker so it stops flagging spoken numbers and dates, then re-checks the Accidental Inventions narration",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-15T09:50Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read ruling + checker",
+          "Number/date normaliser + tests",
+          "Re-run on seven takes",
+          "Record result on J3739/status",
+          "HOS PR + report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:137"
+      ]
     },
     {
       "id": "J6033",
