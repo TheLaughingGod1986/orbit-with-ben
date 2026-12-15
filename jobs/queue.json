@@ -1,5 +1,5 @@
 {
-  "next_id": 6051,
+  "next_id": 6052,
   "jobs": [
     {
       "id": "J0001",
@@ -560566,6 +560566,35 @@
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Publish the completed surgery picture review after checking it for private information"
+    },
+    {
+      "id": "J6051",
+      "title": "HOS 011 P3:08b v05 still (J6046, HOS #1140): elected-Chief image decision after J6048 review",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Separate elected-Chief image decision on HOS 011 `P3:08b` v05 start still `6d7e26f1` (`J6046`, HOS draft PR #1140 @ `21acc8f8`) after independent non-producer review `J6048` (`gemini`, OWB PR #2024 @ `8c4ea15882`, `jobs/reviews/J6046/REVIEW.md`).\n\nProducer `claudecode` cannot accept its own work; reviewer `gemini` did not accept or reject as Chief.\n\n## Inputs to inspect\n- Producer draft bundle (unchanged): HOS PR #1140 (`claudecode/j6046-p3-08b-v05` @ `21acc8f8`), `jobs/reviews/J6046/`.\n- Candidate still on NAS: `011_Surgery-Before-Anaesthesia/04_Generated-Clips/J6046_p3_08b_v05/P3_08b_start_v05.png` (`sha256: 6d7e26f140f811f4e18d5f5fd5402fa698345031f9b90fa6d64c1b56a1911ddc`).\n- Independent non-producer review: OWB PR #2024 (`8c4ea15882`, `jobs/reviews/J6046/REVIEW.md`).\n\n## Summary of J6048 findings\n- Part 1 (Run, accounting, attribution, AST, config diff): **PASS** (1 Create, 0 retries, 0 credits `9980 -> 9980`, 1 new media id `83 -> 84`, exact prompt `81c5f392`, byte match `6d7e26f1`, 13 guard functions AST-identical to `9822355d`, `J6044 -> J6046` config-only diff).\n- Part 2 (Visual check vs J6044/J6046 brief): **Reviewer recommends FIX (do not accept `6d7e26f1`)** — 3 ACCEPT-recommendations (clean-shaven Warren likeness, house 3D style, no text/Explorer/modern/flat-guide leakage) and 5 FIX items:\n  1. Warren faces three-quarter front-RIGHT with left arm/open palm gesturing screen-right toward Abbott (fails camera-left gallery address).\n  2. Warren's left forearm/hand (`x ≈ 0.41..0.52`) crosses the `0.45..0.58` separation gap toward Abbott.\n  3. Abbott's eyes read as closed / nearly closed (no readable iris/sclera/open gaze).\n  4. Left lateral neck strip IS visible at 4x zoom (refining producer flag), but renders as a stiff smooth collar-fused tab/adhesive strip rather than a clearly separate soft folded woven linen compress.\n  5. Two gallery outliers missed at full scale: female-reading top-row spectator under the rear-right arched window (`x ≈ 0.68, y ≈ 0.30`, carryover from `P3:08a` v02) and juvenile/young-boy-reading front-row spectator screen-left of Abbott's right shoulder (`x ≈ 0.62, y ≈ 0.56`).\n\n## Decision scope\nIssue an authoritative elected-Chief ACCEPT or FIX ruling on `6d7e26f1`, record the decision on a reviewed main-based PR, update `J6046` / `J6044` / `J5924` hold states accordingly, and if ruling FIX, commission the bounded next step (keeping `6d7e26f1` untouched on NAS and in `never_attach`). Acceptance of a single still is not a film-stage PASS; Ben's final watch and all unrelated holds remain intact. No Ben decision needed.\n",
+      "ref": "J6046 / J6048 / HOS PR 1140 / OWB PR 2024",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-15T13:53Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T13:53Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Inspect J6046 evidence (HOS #1140) and J6048 independent review (OWB #2024), then issue elected-Chief ACCEPT or FIX ruling",
+      "kind": "chief",
+      "plain": "Elected Chief decides whether to accept or reject the J6046 HOS 011 P3:08b v05 still after independent review"
     }
   ],
   "focus": [
