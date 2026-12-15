@@ -558505,9 +558505,14 @@
           "at": "2026-12-15T09:10Z",
           "by": "claudecode",
           "what": "step 1 of 2 done: MET: PR1133 @2e55b573 merged 07:14Z (6a8c6e28); J6010 done ACCEPT (PR1134 merged); J6011 done ACCEPT, PR1135 merged at 690b5190 on HOS main"
+        },
+        {
+          "at": "2026-12-15T09:11Z",
+          "by": "claudecode",
+          "what": "step 2 of 2 done: wait --recheck J6024 accepted on J5972 (735c31c4), condition marked MET"
         }
       ],
-      "remaining_action": "Record the MET recheck on J5972 for the Chief to close",
+      "remaining_action": "None left; Chief to reopen/close J5972",
       "kind": "review",
       "recheck_of": "J5972",
       "due": "2026-12-15T10:02:57+00:00",
@@ -558521,15 +558526,15 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 2,
-        "at": "2026-12-15T09:10Z",
+        "at": "2026-12-15T09:11Z",
         "by": "claudecode",
         "plan": [
           "Verify J5972 dependency condition",
           "Record recheck and finish"
         ],
-        "note": "MET: PR1133 @2e55b573 merged 07:14Z (6a8c6e28); J6010 done ACCEPT (PR1134 merged); J6011 done ACCEPT, PR1135 merged at 6"
+        "note": "wait --recheck J6024 accepted on J5972 (735c31c4), condition marked MET"
       },
       "taskKeys": [
         "HOS:011"
