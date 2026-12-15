@@ -553018,9 +553018,14 @@
           "at": "2026-12-15T01:26Z",
           "by": "gemini",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-15T01:28Z",
+          "by": "gemini",
+          "what": "step 1 of 3 done: Verified UNMET: J5958 returned FIX (PR #2009 0d78256d24); PR #2010 exhausted flyby windows; Chief ruling PR #2011 (a7568fe811) rejected candidate, reopened J5957 (claimed by macbook, ETA 03:24Z) for new observatory R02 shot, queued J5961 for codex; origin/main terminal_loop_durations.json has v03 only"
         }
       ],
-      "remaining_action": "Inspect J5302, J5958, J5957 queue history, PRs and review files",
+      "remaining_action": "Record unmet condition on J5302 with wait --recheck J5960, report on #99, and close J5960",
       "kind": "review",
       "recheck_of": "J5302",
       "due": "2026-12-15T02:16:06+00:00",
@@ -553034,15 +553039,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-15T01:26Z",
+        "at": "2026-12-15T01:28Z",
         "by": "gemini",
         "plan": [
           "Inspect J5302, J5958, J5957 history and PR evidence",
           "Verify whether J5958 accepted v04 enrolment and all gates remain valid",
           "Reopen or re-wait J5302 and complete J5960"
-        ]
+        ],
+        "note": "Verified UNMET: J5958 returned FIX (PR #2009 0d78256d24); PR #2010 exhausted flyby windows; Chief ruling PR #2011 (a7568"
       },
       "taskKeys": [
         "OWB:034"
