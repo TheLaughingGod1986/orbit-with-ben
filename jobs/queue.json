@@ -557279,16 +557279,21 @@
           "at": "2026-12-15T06:56Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Read J6008 ruling (OWB PR #2020 @0b41d76b), J5978 review (OWB PR #2016 @3d69cef1), and fetched HOS PR #1133 @2e55b573 (main-based, parent 78832a27) and stacked #1120/#1118/#1116"
+        },
+        {
+          "at": "2026-12-15T06:57Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Audited J6009 PR #1133 @2e55b573: confirmed main-based, stacked J5959/J5968/J5972 byte-identical to #1116/#1118/#1120, only submit() modified plus 4 helpers (quarantine_path, quarantine, post_create_guarded, create_and_attribute), LIVE_AUTHORIZED=False"
         }
       ],
-      "remaining_action": "Inspect exact J6009 PR #1133 diff, quarantine implementation, lineage, and manifest hashes",
+      "remaining_action": "Rerun J6009 and J5972 offline tests, additional fault checks, manifest rebuild, dry-run, submit-refusal, and repo checks",
       "for": "gemini",
       "kind": "review",
       "plain": "Independently check the repair that sets aside unverified surgery images",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-15T06:56Z",
+        "at": "2026-12-15T06:57Z",
         "by": "gemini",
         "plan": [
           "Read J6008, J5978, and J6009 PR #1133",
@@ -557296,7 +557301,7 @@
           "Rerun offline tests and fault injections",
           "Publish review PR and report findings"
         ],
-        "note": "Read J6008 ruling (OWB PR #2020 @0b41d76b), J5978 review (OWB PR #2016 @3d69cef1), and fetched HOS PR #1133 @2e55b573 (m"
+        "note": "Audited J6009 PR #1133 @2e55b573: confirmed main-based, stacked J5959/J5968/J5972 byte-identical to #1116/#1118/#1120, o"
       },
       "taskKeys": [
         "HOS:011"
