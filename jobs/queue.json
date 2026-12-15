@@ -1,5 +1,5 @@
 {
-  "next_id": 5997,
+  "next_id": 5998,
   "jobs": [
     {
       "id": "J0001",
@@ -529513,6 +529513,11 @@
           "at": "2026-12-14T12:43Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-14T18:45:00Z"
+        },
+        {
+          "at": "2026-12-15T04:48Z",
+          "by": "relay",
+          "what": "condition verification queued: J5997"
         }
       ],
       "remaining_action": "Retime the anesthesia opening and downstream cues once J5668's corrected scene plates are independently accepted",
@@ -529539,10 +529544,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET at 12:50Z 14 Dec (J5891, claudecode): J5668 still blocked (last recheck J5845, no corrected window for all 38 rows); J5669 acceptance still open, last entry 12 Dec; J5752 four v03 stills made but parked for Chief review of HOS draft PR #1076; J5717/J5729/J5744/J5748 blocked; J5720 open; J5737 done (PR1976 geometry guides accepted), J5734 cancelled. HOS PR #1047 (24237997), #1050 (5cfd1f48, audio + downstream retime map; do not re-record), #1060 (e5afdfee) all OPEN, 0 reviews. No corrected cleared scene plates are independently accepted. Reopen J5678 only after J5668 corrected cleared scene plates are independently accepted.",
-        "check_at": "2026-12-14T18:45:00Z",
+        "check_at": "2026-12-15T05:48:33+00:00",
         "last_recheck": "J5891",
         "checked_at": "2026-12-14T12:43:43+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J5997"
       }
     },
     {
@@ -556059,6 +556065,37 @@
       "for": "gemini",
       "kind": "review",
       "plain": "Double-checks the fixed plan for safely moving old script copies to the NAS"
+    },
+    {
+      "id": "J5997",
+      "title": "Verify condition for J5678",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5678: NOT MET at 12:50Z 14 Dec (J5891, claudecode): J5668 still blocked (last recheck J5845, no corrected window for all 38 rows); J5669 acceptance still open, last entry 12 Dec; J5752 four v03 stills made but parked for Chief review of HOS draft PR #1076; J5717/J5729/J5744/J5748 blocked; J5720 open; J5737 done (PR1976 geometry guides accepted), J5734 cancelled. HOS PR #1047 (24237997), #1050 (5cfd1f48, audio + downstream retime map; do not re-record), #1060 (e5afdfee) all OPEN, 0 reviews. No corrected cleared scene plates are independently accepted. Reopen J5678 only after J5668 corrected cleared scene plates are independently accepted.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5678 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-15T04:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T04:48Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Retime the anesthesia opening and downstream cues once J5668's corrected scene plates are independently accepted",
+      "kind": "review",
+      "recheck_of": "J5678",
+      "due": "2026-12-14T10:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
