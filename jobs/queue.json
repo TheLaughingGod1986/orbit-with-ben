@@ -561804,13 +561804,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-15T15:17Z",
-      "eta": "2026-12-15T17:17Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-15T15:11Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J6067 codex/J6067-condition",
       "history": [
         {
           "at": "2026-12-15T15:11Z",
@@ -561846,6 +561846,11 @@
           "at": "2026-12-15T15:20Z",
           "by": "codex",
           "what": "step 3 of 3 done: Condition verified and parent updated; completed report committed locally. Publication handoff required after rejected push."
+        },
+        {
+          "at": "2026-12-15T15:20Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J6067 codex/J6067-condition"
         }
       ],
       "remaining_action": "Publish the completed verification report through Claude Code privacy review",
@@ -561875,7 +561880,12 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6067 codex/J6067-condition",
+        "check_at": "2026-12-15T21:20:47+00:00"
+      }
     }
   ],
   "focus": [
