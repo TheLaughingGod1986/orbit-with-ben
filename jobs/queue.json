@@ -551867,13 +551867,13 @@
       "stage": "edit",
       "after": "J5928",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-15T00:01Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-14T23:57Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j5948-enroll codex/j5948-enroll",
+      "result": "",
       "history": [
         {
           "at": "2026-12-14T23:57Z",
@@ -551919,35 +551919,20 @@
           "at": "2026-12-15T00:08Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-15T04:10:00Z"
+        },
+        {
+          "at": "2026-12-15T00:20Z",
+          "by": "codex",
+          "what": "reopened: J5951 Chief ACCEPT; publication condition met: PR #2006 exact head 19fafbd0b4 merged as 427164120c, GitHub confirms MERGED. Reopen for closure of completed handoff only; next J5302 render at 2/3."
         }
       ],
       "remaining_action": "Publish the completed local merge, then reopen Pluto rendering",
       "due": "2026-12-16T12:00:00Z",
       "kind": "chief",
       "plain": "Finish approving the Pluto replacement builder before rendering can resume",
-      "progress": {
-        "step": 1,
-        "of": 3,
-        "at": "2026-12-15T00:06Z",
-        "by": "codex",
-        "plan": [
-          "Verify accepted builder and exact inputs",
-          "Enroll duration permission and merge",
-          "Reopen render job and report"
-        ],
-        "note": "Local merge/enrollment complete; PR 2006 CI and privacy dry run pass. Automatic review rejected main push; no retry."
-      },
       "taskKeys": [
         "OWB:034"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "NOT MET (J5950, 00:10Z): codex/j5948-enroll local head 19fafbd0b4 (J5948 publication-restriction record) is 1 commit ahead of origin; origin + open PR #2006 head = b2760cfbd1 (checks green). UNMET: publish job J5951 pushes 19fafbd0b4 after privacy review, then Chief merge of PR #2006 and Chief reopen/done of J5948.",
-        "check_at": "2026-12-15T04:10:00Z",
-        "last_recheck": "J5950",
-        "checked_at": "2026-12-15T00:08:12+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J5949",
