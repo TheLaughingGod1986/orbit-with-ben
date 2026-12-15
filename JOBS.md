@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537, J5951.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -100,10 +100,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5924 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 final Ether Dome descendant start P3:08b v01 (from accepted P3:06b v02 + P3:08a v02) | J5920 |
 | J5926 | mini | blocked | – | – | assembly · Archive the 17 stale History of Science reader copies to the NAS in the night window (Round-2 manifest) |  |
 | J5938 | mini | blocked | gemini | – | studio · OWB sleep film (13q4_EoLEN4): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5936 Step 2) | J5936 |
-| J5951 | mini | claimed | codex | 2026-12-15T00:53Z | for codex · assembly · Publish J5948 via Claude Code after privacy review (19fafbd0b4) |  |
 
 Recently finished:
 
+- J5951 done: Publish J5948 via Claude Code after privacy review (19fafbd0b4) (Chief ACCEPT: exact PR #2006 head 19fafbd0b4 locally merged as 427164120c, GitHub MERGED verified. Independent accepted builder unchanged; actual source_preflight eligible cut 8 and review digest match; 79 tests passed, required Rules check green, privacy guard clean. J5948 closed; J5302 reopened at 2/3 with original plan for render, unchanged gates and independent master review. No external wait or media PASS.)
 - J5950 done: Verify condition for J5948 (J5948 hold NOT MET: codex/j5948-enroll local head 19fafbd0b4 not pushed (origin/PR #2006 head b2760cfbd1, checks green, open). Recorded wait --type input --recheck J5950, check 04:10Z. Publish belongs to open job J5951; then Chief merge #2006 + reopen/done J5948.)
 - J5949 done: Verify condition for J5302 (J5302 hold NOT MET: origin/main (3afa524416) studio/terminal_loop_durations.json authorizations empty ({}); PR #1946 (01f355b81d) and PR #2006 (origin b2760cfbd1, local 19fafbd0b4) OPEN/unmerged; J5948 blocked awaiting J5951 (claimed by claudecode) publish and Chief merge. Recorded wait --type input --recheck J5949 --check-at 2026-12-15T04:15:00Z; J5302 kept blocked with original 3-step plan intact. Reported on #99.)
 - J5948 done: Pluto replacement: enroll accepted exact-cut duration and locally merge builder (J5951 Chief ACCEPT: PR #2006 merged as 427164120c after exact-head, privacy, Rules check, 79-test and source_preflight verification. J5302 reopened at 2/3 with original plan for rendering and independent master review. Edit remains blocked on that work; no media PASS.)
@@ -113,4 +113,3 @@ Recently finished:
 - J5944 done: Verify condition for J5717 (done)
 - J5943 cancelled: HOS 011 final Ether Dome descendant start P3:08b v03 (J5941 FIX: wider pull-back camera + Warren turned 3/4 front-left away from Abbott) (parked for Chief: independent non-producer review of HOS 011 P3:08b v03 (draft HOS PR #1107, NAS J5943_p3_08b_v03/P3_08b_start_v03.png d3057360). 1 Create, 0 credits, all guards passed. Producer flags: wider camera MET; Fix #1 NOT met (Warren near-profile screen-right, palm toward Abbott, Abbott looks back); neck linen regressed to a full neck wrap; possible woman in upper-right tiers. Suggest v04 drop Image 4 or mirror the blocking.)
 - J5942 done: Verify condition for J5792 (J5792 still NOT met: no new source or upload-identity evidence and no Chief ruling since J5904 (16:20Z). Recheck recorded (c85e57b10c), check_at 15 Dec 04:35Z. Chief call still open: cancel J5792 as overtaken, or reopen it for the e0082c0e79 data PR.)
-- J5941 cancelled: HOS 011 final Ether Dome descendant start P3:08b v02 (J5924 FIX: Warren addressing tiers + period 1846 linen neck dressing) (parked for Chief: independent non-producer review of HOS draft PR #1105 (P3:08b v02 da12bfc5, NAS 04_Generated-Clips/J5941_p3_08b_v02). 1 Create, 0 credits, 14 shared driver fns AST-identical to 9822355d. Producer flags: Fix #1 NOT clearly met (Warren near-profile, open palm toward Abbott's side, Abbott looks back); Fix #2 soft linen, no adhesive/taped, but wraps round the whole neck like a neckcloth; Warren stubble again; no dome visible. No self-acceptance.)
