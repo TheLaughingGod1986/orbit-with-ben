@@ -111,6 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6010 | mini | open (after J6009) | – | – | 011 picture · for gemini · review · HOS 011: independently check oak attribution quarantine repair | J6008 |
 | J6011 | any | open (after J6010) | – | – | 011 picture · chief · HOS 011: accept reviewed oak attribution repair before commissioning | J6008 |
 | J6012 | mini | open | – | – | studio · Field Order History analytics read 9YeKm3e2xto 48h |  |
+| J6013 | any | open | – | – | review · Field Order History rules review 9YeKm3e2xto 48h |  |
 
 Recently finished:
 
