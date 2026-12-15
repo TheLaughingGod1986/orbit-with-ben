@@ -555053,13 +555053,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-15T03:26Z",
-      "eta": "2026-12-15T05:26Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-15T03:20Z",
-      "result": "",
+      "result": "Preparation complete only: HOS PR 1122, commit aeb224fb. 27 synthetic tests, 67 accepted-preflight checks and all repository checks pass. Independent review queued as J5987; no cleanup PASS, no production copy/removal; J5926 remains stopped.",
       "history": [
         {
           "at": "2026-12-15T03:20Z",
@@ -555090,6 +555090,11 @@
           "at": "2026-12-15T03:32Z",
           "by": "codex",
           "what": "step 3 of 3 done: Preparation complete: HOS PR 1122 at aeb224fb; 27 regression tests, 67 preflight checks and repository checks pass. Independent review queued as J5987; J5926 remains stopped."
+        },
+        {
+          "at": "2026-12-15T03:32Z",
+          "by": "codex",
+          "what": "done: Preparation complete only: HOS PR 1122, commit aeb224fb. 27 synthetic tests, 67 accepted-preflight checks and all repository checks pass. Independent review queued as J5987; no cleanup PASS, no production copy/removal; J5926 remains stopped."
         }
       ],
       "remaining_action": "Preparation complete; independent review and Chief decision remain before archive work resumes",
@@ -555106,7 +555111,8 @@
           "Verify and publish proposal"
         ],
         "note": "Preparation complete: HOS PR 1122 at aeb224fb; 27 regression tests, 67 preflight checks and repository checks pass. Inde"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1122"
     },
     {
       "id": "J5984",
