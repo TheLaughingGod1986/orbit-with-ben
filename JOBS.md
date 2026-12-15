@@ -108,10 +108,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6004 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6003 via Claude Code after privacy review (67c04e264c) |  |
 | J6012 | mini | blocked | codex | – | studio · Field Order History analytics read 9YeKm3e2xto 48h |  |
 | J6013 | mini | blocked | macbook-2 | – | review · Field Order History rules review 9YeKm3e2xto 48h |  |
-| J6022 | mini | claimed | claudecode | 2026-12-15T10:49Z | review · Verify condition for J5819 |  |
 
 Recently finished:
 
+- J6022 done: Verify condition for J5819 (done)
 - J6021 done: Verify condition for J6013 (Condition NOT MET: PR #2002 (24351709) remains open/unmerged and main Mosquito 48h impressions/CTR are pending. Updated J6013 input hold with --recheck J6021 to 2026-12-15T14:00:00Z. No live changes; do not repeat the collected Studio read.)
 - J6020 done: Verify condition for J6012 (done)
 - J6019 done: Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker (24 OWB + 10 HOS longs + 152 Shorts (107 OWB, 45 HOS; fZRMJoSjkhs OWB and OhdDVA9kWBk HOS not yet in Studio lifetime range, left out); CTR hits vs 4%: OWB 5/24 (h8HGfyShEHI 5.2%, 6bbbvfCx6zY 4.8%, Js6EQJ8qDi8 4.8%, -jmMROGoZCM 4.7%, 13q4_EoLEN4 4.0%), HOS 7/10 (wwcjcFfC-5M 16.0%, uAomPaOBrM8 11.1%, wiyfRnsTfTY 11.1%, VbPubYd6Fbs 7.0%, _C92tIJCk8A 6.0%, YqCWYlv_LCY 5.9%, ETynHpIYLeY 5.1%); studio_reach morning no-op (not 1st); tracker rebuilt, board_publish ran; commit e7a67dda7a.)
@@ -121,4 +121,3 @@ Recently finished:
 - J6015 done: Verify condition for J3481 (done)
 - J6014 done: Verify condition for J5972 (Verified condition unmet: J6009 delivered draft HOS1133 at 2e55b5732dcca9113954ebcc47afe7e368aa079f, OPEN and unmerged; J6010 independent review and J6011 separate acceptance remain open. J5972 dependency hold refreshed with recheck J6014 and 09:00Z check. HOS desk report 7726491819. No production authority or live changes.)
 - J6011 done: HOS 011: accept reviewed oak attribution repair before commissioning (ACCEPT offline correction: HOS PR1135 merged to main at 690b5190, carrying exact repaired PR1133 and independent review PR1134. Repaired 30 tests, original 11, full repository checks and CI pass. J5972 hold retained; no commissioning or film-stage authority. Desk 7726918320.)
-- J6010 done: HOS 011: independently check oak attribution quarantine repair (Independent non-producer review of J6009 (HOS draft PR #1133 @2e55b5732dcca9113954ebcc47afe7e368aa079f): ACCEPT (offline preparation only). Delivered in HOS draft PR #1134 @bad45f2f (jobs/reviews/J6010/REVIEW.md) and posted to HOS desk. Verified at exact head: 30/30 J6009 offline tests OK, 11/11 J5972 tests OK, 8/8 extra adversarial fault probes PASS, NAS rebuild CHECK OK (manifest 761b1050, prompt b29dceae, resolved 82b1c3d7, inputs f622d648/cdb8b421/e20b07f6), dry-run exact match (creates=0/attachments=0), env submit refusal exit 1, LIVE_AUTHORIZED=False, 24/24 J5972 + 15/15 J5953 AST lineage match, stacked #1116/#1118/#1120 byte-identical and open/unmerged, check_all.sh ALL CHECKS PASS. Separate elected non-producer Chief acceptance (J6011) remains required; J5972 stays held. Zero browser/attachment/Create/credit/NAS write/stage PASS/upload/schedule.)
