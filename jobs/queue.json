@@ -559226,9 +559226,14 @@
           "at": "2026-12-15T10:21Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T10:21Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Chief to reopen: retention curve now exists for B-29; run the drop-off read",
+      "remaining_action": "Re-run the retention curve API check for B-29 and St Nazaire",
       "kind": "review",
       "recheck_of": "J5066",
       "due": "2026-12-11T18:00:00+00:00",
@@ -559246,8 +559251,11 @@
         "of": 3,
         "at": "2026-12-15T10:21Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Re-run curve API check",
+          "Record recheck on J5066",
+          "Report on #99"
+        ]
       }
     }
   ],
