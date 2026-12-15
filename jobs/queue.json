@@ -554718,13 +554718,13 @@
       "stage": "picture",
       "after": "J5969",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-15T02:42Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-15T02:23Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J5972 codex/J5972-oak-driver",
+      "result": "",
       "history": [
         {
           "at": "2026-12-15T02:23Z",
@@ -554800,36 +554800,19 @@
           "at": "2026-12-15T15:11Z",
           "by": "relay",
           "what": "condition verification queued: J6067"
+        },
+        {
+          "at": "2026-12-15T15:20Z",
+          "by": "codex",
+          "what": "reopened: J6067 verified the condition already recorded by J6024: HOS PR1133, PR1134 and PR1135 are merged to main; J6010 independent review and J6011 separate acceptance stand. Offline preparation only; no Create authority."
         }
       ],
       "remaining_action": "Obtain independent review and separate acceptance of the delivered offline repair",
       "kind": "assembly",
       "plain": "Finish the monument picture instructions and prepare the guarded image tool",
-      "progress": {
-        "step": 3,
-        "of": 4,
-        "at": "2026-12-15T02:48Z",
-        "by": "codex",
-        "plan": [
-          "Inspect accepted preparation",
-          "Apply exact oak correction",
-          "Build and test guarded driver",
-          "Publish draft and independent review"
-        ],
-        "note": "Eleven offline adversarial tests pass; dry-run and manifest rebuild pass. Driver preserves 15 original function/class AS"
-      },
       "taskKeys": [
         "HOS:011"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "MET (J6024, 09:12Z): every part of the recorded dependency is now satisfied. PR1133 at 2e55b573 MERGED 07:14Z (merge 6a8c6e28); J6010 independent Gemini review done ACCEPT (PR1134 merged b839cbb7); J6011 Chief acceptance done ACCEPT, PR1135 merged at 690b5190, an ancestor of HOS origin/main. J5972's remaining action (independent review + separate acceptance) is complete. Chief to reopen/close J5972; any one-attempt Create authorisation stays a separate Chief job (none granted). Zero Creates/credits.",
-        "check_at": "2026-12-15T16:11:00+00:00",
-        "last_recheck": "J6024",
-        "checked_at": "2026-12-15T09:10:55+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6067"
-      }
+      ]
     },
     {
       "id": "J5973",
