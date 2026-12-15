@@ -561701,9 +561701,14 @@
           "at": "2026-12-15T15:11Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T15:12Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for the fresh Mustang re-score in J6025; upload only after 6/6 and a fresh free slot",
+      "remaining_action": "Check J6025 re-score and WW2:011 scorecard",
       "kind": "review",
       "recheck_of": "J4938",
       "due": "2026-12-10T18:00:00+00:00",
@@ -561719,11 +561724,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-15T15:11Z",
+        "at": "2026-12-15T15:12Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read hold + evidence",
+          "Record recheck",
+          "Finish + report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:011"
+      ]
     },
     {
       "id": "J6067",
