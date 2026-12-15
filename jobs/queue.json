@@ -1,5 +1,5 @@
 {
-  "next_id": 5992,
+  "next_id": 5993,
   "jobs": [
     {
       "id": "J0001",
@@ -555622,6 +555622,36 @@
       "remaining_action": "Repair the copy verifier and submit a narrowly scoped metadata proposal",
       "kind": "assembly",
       "plain": "Fixes the remaining archive checks and tests how Mac metadata can be recorded safely"
+    },
+    {
+      "id": "J5992",
+      "title": "Independently verify revised archive checks and metadata proposal",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Independent non-producer review of the J5985 repair follow-up and precise metadata amendment, against J4981/J5926 and both J5984/J5987 reports. Do not rewrite producer findings or accept a failed check. Rerun synthetic tests, reproduce final sums disappearance, wrong destination id, ancestor substitution, time boundary and interrupted-transfer cases; adversarially validate metadata parser and all rejected unknown/truncated/orphan/extra-attribute forms. Check xattr claims and exact proposal scope, retained 13-root audit/integration gates and durable diagnostics. No NAS writes, production copy/removal or spend. Commit reproducible reviewer scripts and results, bind exact repair head/helper hashes, and recommend ACCEPT or FIX to elected Chief. This review cannot resume J5926 or amend rules. J4659 unchanged.\n",
+      "ref": "J5985",
+      "film": "",
+      "stage": "",
+      "after": "J5991",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-15T03:56Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T03:56Z",
+          "by": "codex",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Review the revised repair and proposed metadata rules against failure cases",
+      "for": "gemini",
+      "kind": "review",
+      "plain": "Independently checks the archive repairs before the studio can approve a restart"
     }
   ],
   "focus": [
