@@ -109,6 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6077 | any | open (after J6076) | – | – | 011 picture · chief · HOS 011 Chief decision after J6075 documentation cleanup |  |
 | J6086 | mini | blocked | claudecode | – | review · Verify condition for J6012 |  |
 | J6087 | mini | blocked | gemini | – | review · Verify condition for J6013 |  |
+| J6088 | mini | open | – | – | review · Verify condition for J6046 |  |
 
 Recently finished:
 
