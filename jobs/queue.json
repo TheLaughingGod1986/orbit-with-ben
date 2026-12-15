@@ -560617,6 +560617,11 @@
           "at": "2026-12-15T14:26Z",
           "by": "relay",
           "what": "condition verification queued: J6059"
+        },
+        {
+          "at": "2026-12-15T14:33Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-15T20:35:00Z"
         }
       ],
       "remaining_action": "Publish the committed final picture decision through Claude Code",
@@ -560639,10 +560644,12 @@
         "HOS:011"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/codex-j6049 codex/j6049-final-disposition",
-        "check_at": "2026-12-15T15:26:09+00:00",
-        "recheck_task": "J6059"
+        "type": "input",
+        "condition": "MET (J6059, 14:33Z): Claude Code published codex/j6049-final-disposition: origin head bebb64049f477c0f6cd7eae5bcbf1360373ddeb7, PR #2026 open, privacy review clean (J6060). Remaining is Chief-only: merge PR #2026 (no CI on data-only PR), then close J6049 and J6060. Chief run: jobs.py reopen J6049 (or done J6049) after the merge. J6056-J6058 already queued; no generation.",
+        "check_at": "2026-12-15T20:35:00Z",
+        "last_recheck": "J6059",
+        "checked_at": "2026-12-15T14:33:49+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
