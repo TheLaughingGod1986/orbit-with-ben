@@ -555551,23 +555551,28 @@
           "at": "2026-12-15T03:51Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: Literal replaced with a generic NFS mount description; resulting file scanned clean; local unittest OK; pushed ordinary commit, PR #1123 head e37878da79cf2041aa5d2097c310b130c9244ad7"
+        },
+        {
+          "at": "2026-12-15T03:53Z",
+          "by": "claudecode",
+          "what": "step 3 of 3 done: CI green on e37878da79cf2041aa5d2097c310b130c9244ad7 (tests, no-media, no-desk-close)"
         }
       ],
-      "remaining_action": "Waiting for CI on the new PR head, then reporting for Chief review",
+      "remaining_action": "Parked for Chief review of the sanitised PR head",
       "for": "claudecode",
       "kind": "review",
       "plain": "Removing a private network detail from the archive review",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-15T03:51Z",
+        "at": "2026-12-15T03:53Z",
         "by": "claudecode",
         "plan": [
           "Replace mount literal",
           "Scan diff + run checks",
           "Push and report"
         ],
-        "note": "Literal replaced with a generic NFS mount description; resulting file scanned clean; local unittest OK; pushed ordinary "
+        "note": "CI green on e37878da79cf2041aa5d2097c310b130c9244ad7 (tests, no-media, no-desk-close)"
       }
     }
   ],
