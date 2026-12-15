@@ -554004,13 +554004,13 @@
       "stage": "picture",
       "after": "J5968",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-15T02:20Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-15T02:00Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/codex-J5969 codex/J5969-review",
+      "result": "",
       "history": [
         {
           "at": "2026-12-15T02:00Z",
@@ -554066,6 +554066,11 @@
           "at": "2026-12-15T02:25Z",
           "by": "relay",
           "what": "condition verification queued: J5973"
+        },
+        {
+          "at": "2026-12-15T02:39Z",
+          "by": "codex",
+          "what": "reopened: Publication condition verified by J5974 Chief review: exact ruling f8458a29eb merged in HOS PR 1119 as 2d55819131c8aed1a170667f7eed7efd1b866f57. Existing FIX ruling and all production/Ben holds preserved; close completed review to release only J5972 offline prep."
         }
       ],
       "remaining_action": "Record the decision and queue the bounded preparation follow-up",
@@ -554079,27 +554084,9 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 2,
-        "of": 3,
-        "at": "2026-12-15T02:23Z",
-        "by": "codex",
-        "plan": [
-          "Check inputs and authority",
-          "Review evidence and rule",
-          "Record decision and follow-up"
-        ],
-        "note": "Evidence verified and exact one-word FIX decided; no generation authorised."
-      },
       "taskKeys": [
         "HOS:011"
-      ],
-      "hold": {
-        "type": "dependency",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/codex-J5969 codex/J5969-review",
-        "check_at": "2026-12-15T03:25:55+00:00",
-        "recheck_task": "J5973"
-      }
+      ]
     },
     {
       "id": "J5970",
