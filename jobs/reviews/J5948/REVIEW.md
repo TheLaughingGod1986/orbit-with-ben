@@ -17,3 +17,9 @@ The actual checkout-owned registry validates the reconstructed contract as `sour
 After this branch lands with required checks green, reopen J5302 at 2/3 using its unchanged plan: Preflight timing and loop | Obtain exact-cut review | Render and verify replacement. The assembly worker owes the new v03 render, all seven unchanged gates, E1/captions/splices, phone cover, fresh parent title, full decode, NAS checksum and independent non-producer master review. Ben watches sound and motion at final UAT.
 
 J4931, rejected Short 4, all old media and failed-gate evidence remain untouched. No production render, spend, upload, schedule, privacy, Buffer or UAT change. No audio or moving-video perception claimed. Existing NAS offload was already running; no duplicate was started.
+
+## Publication outcome
+
+Completed local merge/enrollment commit `b2760cfbd1d893bd8262978d20cb0ee3fd2a5ad1` is published on `codex/j5948-enroll`, PR #2006. Its Rules check passed and Studio core check was skipped. The safe local merge dry run scanned nine commits with zero personal-address matches, zero unapproved identities and zero added-diff address matches; non-force push dry run succeeded.
+
+Automatic approval review rejected the actual main push, interpreting the brief's “no public change” as prohibiting repository publication. No main push was executed and no retry or indirect merge was attempted. The named local branch remains complete in `/Volumes/MiniWork/scratch/j5948-enroll`. Publication requires the separate privacy-reviewed Claude Code handoff specified by the run instructions, subject to its own approval. J5302 remains held with its original three-step plan and 1/3 progress; do not render until the builder and registry land. After publication, the Chief checks the deliverable and reopens J5302 at 2/3 for its existing render-and-verification step.
