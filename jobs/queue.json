@@ -553388,9 +553388,14 @@
           "at": "2026-12-15T01:49Z",
           "by": "gemini",
           "what": "step 0 of 3 done: Claimed J5963; inspecting J5961, scratch worktree, origin/PRs and J5964"
+        },
+        {
+          "at": "2026-12-15T01:49Z",
+          "by": "gemini",
+          "what": "step 2 of 3 done: Verified UNMET: /Volumes/MiniWork/scratch/J5961-review at 2a913bf7a4 clean locally; not on origin, no PR, J5964 still open for claudecode"
         }
       ],
-      "remaining_action": "Verify whether J5961 commit 2a913bf7a4 has been published via Claude Code (J5964)",
+      "remaining_action": "Update J5961 hold with --recheck J5963 and finish J5963",
       "kind": "review",
       "recheck_of": "J5961",
       "due": "2026-12-15T02:45:05+00:00",
@@ -553404,7 +553409,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
         "at": "2026-12-15T01:49Z",
         "by": "gemini",
@@ -553413,7 +553418,7 @@
           "Verify origin branch, PR and J5964 publication state",
           "Record J5961 wait update and finish J5963"
         ],
-        "note": "Claimed J5963; inspecting J5961, scratch worktree, origin/PRs and J5964"
+        "note": "Verified UNMET: /Volumes/MiniWork/scratch/J5961-review at 2a913bf7a4 clean locally; not on origin, no PR, J5964 still op"
       },
       "taskKeys": [
         "OWB:034"
