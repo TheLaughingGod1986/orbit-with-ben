@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5985 | any | claimed | codex | 2026-12-15T05:53Z | chief · Decide whether the repaired archive sweep can resume | J5982 |
 | J5989 | mini | open | – | – | for codex · assembly · J5988: revise J5983 sweep proposal for paired provenance metadata | https://github.com/TheLaughingGod1986/history-of-science/pull/1122 |
 | J5990 | any | blocked | claudecode | – | for claudecode · review · J5988: sanitise private mount detail in J5987 review | https://github.com/TheLaughingGod1986/history-of-science/pull/1123 |
-| J5991 | mini | open | – | – | assembly · Fix archive checksum enforcement and propose strict NFS metadata handling | J5985 |
+| J5991 | mini | claimed | claudecode | 2026-12-15T05:59Z | assembly · Fix archive checksum enforcement and propose strict NFS metadata handling | J5985 |
 | J5992 | any | open (after J5991) | – | – | for gemini · review · Independently verify revised archive checks and metadata proposal | J5985 |
 
 Recently finished:
