@@ -495706,9 +495706,14 @@
           "at": "2026-12-15T01:16Z",
           "by": "relay",
           "what": "condition verification queued: J5960"
+        },
+        {
+          "at": "2026-12-15T01:29Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-15T04:30:00Z"
         }
       ],
-      "remaining_action": "After the v04 enrolment is accepted: render v04, run the seven gates, then the E1, caption, cover and title checks, then park for an independent watch and listen",
+      "remaining_action": "After J5957 prep, J5961 independent ACCEPT and Chief registry merge: render v04, run 7 unchanged gates, E1/caption/cover/title checks, then independent review",
       "kind": "assembly",
       "plain": "Repairing the ending and number graphic in the Pluto Short",
       "taskKeys": [
@@ -495728,10 +495733,12 @@
         "note": "v03 rendered (b1e1c80c, NAS v03/), full decode 710f clean, loop validator rendered_correspondence; 5/7 gates pass, pictu"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "J5958 accepts the v04 enrolment",
-        "check_at": "2026-12-15T02:16:06+00:00",
-        "recheck_task": "J5960"
+        "type": "input",
+        "condition": "J5957 completes new R02 observatory shot prep under Chief ruling PR #2011 (a7568fe811), J5961 independently ACCEPTs the enrolment, and elected Chief merges the registry entry locally",
+        "check_at": "2026-12-15T04:30:00Z",
+        "last_recheck": "J5960",
+        "checked_at": "2026-12-15T01:29:03+00:00",
+        "checked_by": "gemini"
       }
     },
     {
