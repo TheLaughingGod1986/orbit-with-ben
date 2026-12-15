@@ -560548,6 +560548,11 @@
           "at": "2026-12-15T20:11Z",
           "by": "relay",
           "what": "condition verification queued: J6088"
+        },
+        {
+          "at": "2026-12-15T20:14Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-16T03:15:00Z"
         }
       ],
       "remaining_action": "Wait for the v06 correction, its independent review and the Chief decision",
@@ -560574,12 +560579,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "NOT MET (claudecode J6065, 15:08Z): J6056 v06 offline correction still claimed by gemini at step 3 of 5; J6057 independent review and J6058 separate Chief decision not started. Await all three; no Create or acceptance authorised. Preserve J6044/J5924 and film holds.",
-        "check_at": "2026-12-15T21:11:14+00:00",
-        "last_recheck": "J6065",
-        "checked_at": "2026-12-15T15:08:00+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6088"
+        "condition": "NOT MET (claudecode J6088, 20:20Z): J6056/J6057/J6058 are done, but J6058 ruled FIX on v06 (HOS #1143), not KEEP. Corrected chain: J6070/J6072 done, J6075 v07 F1-F3 cleanup done; J6076 independent non-Claude check still open (parked for Chief reroute to codex/gemini) and J6077 Chief decision not started. No Create or image acceptance authorised; any new still needs its own bounded one-attempt Chief scope. Preserve J6044/J5924 and film holds.",
+        "check_at": "2026-12-16T03:15:00Z",
+        "last_recheck": "J6088",
+        "checked_at": "2026-12-15T20:14:40+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-15T14:50Z"
     },
