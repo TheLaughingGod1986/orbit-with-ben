@@ -557810,6 +557810,11 @@
           "at": "2026-12-15T14:02Z",
           "by": "relay",
           "what": "condition verification queued: J6054"
+        },
+        {
+          "at": "2026-12-15T14:03Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-15T20:00:00Z"
         }
       ],
       "remaining_action": "Verify the existing Mosquito Studio read has been imported and reviewed",
@@ -557833,12 +557838,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "NOT MET at 08:08Z (J6020): J5226 PR #2002 head 24351709 holds the strict-imported dated 12-13 Dec Pacific 48h Studio read (50 impr / 2.0% CTR; re-read 15 Dec 07:37Z after the stale 06:47Z automated read), CI check SUCCESS, based on 934b062488 and merges clean, but it is still OPEN and unmerged: origin/main READS.md Mosquito 48h row still says impressions/CTR pending. Needs Chief review + merge of PR #2002, then J6012 can close against that main record. Do not re-read Studio; never replace PR #2002 metrics with the failed 06:47Z attempt.",
-        "check_at": "2026-12-15T15:02:13+00:00",
-        "last_recheck": "J6020",
-        "checked_at": "2026-12-15T08:04:20+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6054"
+        "condition": "NOT MET at 14:03Z (J6054): J5226 PR #2002 (head 24351709, dated 12-13 Dec Pacific 48h strict-imported Studio read, 50 impr / 2.0% CTR) is still OPEN and unmerged; origin/main 0152559b18 READS.md Mosquito 48h row still shows impressions/CTR pending. Needs Chief review + merge of PR #2002; then J6012 closes against that main record. Do not re-read Studio; never replace PR #2002 metrics with the failed 06:47Z attempt.",
+        "check_at": "2026-12-15T20:00:00Z",
+        "last_recheck": "J6054",
+        "checked_at": "2026-12-15T14:03:23+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
