@@ -551907,6 +551907,11 @@
           "at": "2026-12-15T00:06Z",
           "by": "relay",
           "what": "condition verification queued: J5950"
+        },
+        {
+          "at": "2026-12-15T00:08Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-15T04:10:00Z"
         }
       ],
       "remaining_action": "Publish the completed local merge, then reopen Pluto rendering",
@@ -551929,10 +551934,12 @@
         "OWB:034"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j5948-enroll codex/j5948-enroll",
-        "check_at": "2026-12-15T01:06:37+00:00",
-        "recheck_task": "J5950"
+        "type": "input",
+        "condition": "NOT MET (J5950, 00:10Z): codex/j5948-enroll local head 19fafbd0b4 (J5948 publication-restriction record) is 1 commit ahead of origin; origin + open PR #2006 head = b2760cfbd1 (checks green). UNMET: publish job J5951 pushes 19fafbd0b4 after privacy review, then Chief merge of PR #2006 and Chief reopen/done of J5948.",
+        "check_at": "2026-12-15T04:10:00Z",
+        "last_recheck": "J5950",
+        "checked_at": "2026-12-15T00:08:12+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
