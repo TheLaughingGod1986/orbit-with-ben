@@ -556351,19 +556351,29 @@
           "at": "2026-12-15T05:11Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T05:11Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Check the unified archive proposal and report remaining defects to Claude",
+      "remaining_action": "Inspecting HOS PR #1131 exact head 1e0585b7577e2b3d6076f7ef40cac86151a52d77 and prior J5994/J5992/J5991 findings",
       "for": "gemini",
       "kind": "review",
       "plain": "Independently checking the revised archive copy proposal",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-15T05:11Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect PR 1131 and prior findings",
+          "Audit unified code and docs",
+          "Rerun 96 tests and 67 preflight checks",
+          "Run independent adversarial tests",
+          "Open review PR and hand off to Claude"
+        ]
       }
     }
   ],
