@@ -562945,9 +562945,14 @@
           "at": "2026-12-15T18:05Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T18:06Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Run 7d RSI retention autopsy on ileYnHpLLCU, watch 3 steepest drop windows with video+audio, write 05_Analytics/owb/autopsy/ileYnHpLLCU_7d.md",
+      "remaining_action": "Inspecting RSI, trim history (J5489), live Data/YTA APIs, and Studio 9223",
       "due": "2026-12-16T06:00:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -562959,11 +562964,15 @@
       "plain": "Analyse why viewers stayed or left on \"Space Documentary: A Calm 600-Light-Year Journey From Ea\" (7d) and write up to 3 fixes",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-15T18:05Z",
+        "of": 4,
+        "at": "2026-12-15T18:06Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect RSI, live API, YTA, Studio & trim history",
+          "Extract and watch drop clips with video + audio",
+          "Write 7d autopsy report and LEARNINGS update",
+          "Commit, push and post thread report"
+        ]
       }
     }
   ],
