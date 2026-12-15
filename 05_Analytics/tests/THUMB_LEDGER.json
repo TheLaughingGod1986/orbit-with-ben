@@ -2241,7 +2241,7 @@
     },
     {
       "id": "T048",
-      "status": "running",
+      "status": "done",
       "started": "2026-11-29",
       "channel": "owb",
       "film": "021",
@@ -2262,8 +2262,24 @@
         "sha256": "95b994c154a715bae476ede38943de6676cc56d137e97e318f3cab95acf3cd2d",
         "text": "RING RAIN"
       },
-      "result": null,
-      "note": "J4028: v01 rejected by J4027; Gemini fallback v02 exact-file PASS. Hook RING RAIN; saturation 171.0, near-black 20.7%. Proposed only, not armed. One conditional thumbnail-only successor to T035 authorized; live A/title unchanged. Round-2 title is a later proposal only. See jobs/reviews/J4028/REVIEW.md. | J4083 armed 2026-11-29T15:00:51Z (experimentId=4, CREATOR_EXPERIMENT_STATE_STARTED, thumbnail-only, 2 arms: unchanged live A HOW LONG? sha256 a24c0fc2...a933e8 vs approved v02 B RING RAIN sha256 95b994c1...f3cd2d; reloaded and verified Test running 13d 23h left; title/desc/Public/audience unchanged; prior FINISHED T035 exp 3 preserved in jobs/reviews/J4083/; 14-day readback queued as J4114 for 2026-12-13).",
+      "result": {
+        "wt_a": null,
+        "wt_b": null,
+        "winner": "draw",
+        "read": "2026-12-13",
+        "result_state": "CREATOR_EXPERIMENT_RESULT_STATE_NOT_ENOUGH_DATA",
+        "finished_reason": "CREATOR_EXPERIMENT_FINISHED_REASON_COMPLETED",
+        "winner_arm": "CREATOR_EXPERIMENT_ARM_UNSPECIFIED",
+        "selected_arm": "CREATOR_EXPERIMENT_ARM_1",
+        "experiment_id": 4,
+        "started_at_utc": "2026-11-29T15:00:51Z",
+        "finished_at_utc": "2026-12-13T15:34:01Z",
+        "studio_read_utc": "2026-12-13T16:03:38Z",
+        "modal_read_utc": "2026-12-13T16:05:05Z",
+        "read_by": "J4114 gemini, Studio A/B test report modal + get_creator_videos videoCreatorExperiment (read-only, CDP 9223)",
+        "evidence": "jobs/reviews/J4114/REPORT.md"
+      },
+      "note": "J4028: v01 rejected by J4027; Gemini fallback v02 exact-file PASS. Hook RING RAIN; saturation 171.0, near-black 20.7%. Proposed only, not armed. One conditional thumbnail-only successor to T035 authorized; live A/title unchanged. Round-2 title is a later proposal only. See jobs/reviews/J4028/REVIEW.md. | J4083 armed 2026-11-29T15:00:51Z (experimentId=4, CREATOR_EXPERIMENT_STATE_STARTED, thumbnail-only, 2 arms: unchanged live A HOW LONG? sha256 a24c0fc2...a933e8 vs approved v02 B RING RAIN sha256 95b994c1...f3cd2d; reloaded and verified Test running 13d 23h left; title/desc/Public/audience unchanged; prior FINISHED T035 exp 3 preserved in jobs/reviews/J4083/; 14-day readback queued as J4114 for 2026-12-13). | J4114 14-day readback (2026-12-13T16:03:38Z / modal 16:05:05Z, CDP 9223, read-only): experimentId=4 FINISHED (COMPLETED, 2026-11-29T15:00:51Z to 2026-12-13T15:34:01Z), NOT_ENOUGH_DATA ('Not enough impressions to declare a winner', watch-time shares '—' / null), selectedArm=CREATOR_EXPERIMENT_ARM_1 (Arm 1 / Option A HOW LONG? retained, live maxresdefault sha256 a24c0fc2...6a933e8 unchanged), title \"How Long Do Saturn's Rings Have Left?\" unchanged; Round-2 title proposal remains parked for Chief. Recorded as draw via thumb_ledger.py result T048. Evidence: jobs/reviews/J4114/REPORT.md.",
       "history": [
         {
           "recorded": "2026-11-29",
@@ -2296,7 +2312,7 @@
       },
       "started_at_utc": "2026-11-29T15:00:51Z",
       "experiment_id": 4,
-      "experiment_state": "CREATOR_EXPERIMENT_STATE_STARTED",
+      "experiment_state": "CREATOR_EXPERIMENT_STATE_FINISHED",
       "arm_count": 2,
       "test_type": "thumbnail_only",
       "readBack": "2026-12-13",
