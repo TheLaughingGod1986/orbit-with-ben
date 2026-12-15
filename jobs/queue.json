@@ -560455,20 +560455,32 @@
           "at": "2026-12-15T13:47Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T13:47Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "HOS 011 P3:08b v05 still (J6046, HOS #1140): independent non-producer review",
+      "remaining_action": "Inspecting HOS PR #1140 receipts, AST checks, and NAS still",
       "for": "gemini",
       "kind": "review",
       "plain": "Independent check of the new P3:08b start still before the Chief decides",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-15T13:47Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect PR #1140 receipts and guard checks",
+          "Visually inspect P3_08b_start_v05.png against brief",
+          "Write and commit REVIEW.md to HOS PR #1140",
+          "Queue elected-Chief image decision and report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
