@@ -558705,13 +558705,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-15T09:38Z",
-      "eta": "2026-12-15T11:38Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-15T09:35Z",
-      "result": "",
+      "result": "parked for Chief: J5976 condition MET. Commit 4c3d6b4778 is on origin/main via PR #2017 (head 051949abd3, merged 06:12:19Z 15 Dec, merge 67c04e264c); REVIEW.md (FIX on PR #2015) on main; recheck recorded on J5976. J6002 publish job is moot (already merged). Chief run: jobs.py reopen J5976 then done J5976 (review FIX delivered), and close J6002 and J6028.",
       "history": [
         {
           "at": "2026-12-15T09:35Z",
@@ -558747,6 +558747,11 @@
           "at": "2026-12-15T09:39Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: wait J5976 --recheck J6028 committed (last_recheck=J6028, condition MET)"
+        },
+        {
+          "at": "2026-12-15T09:39Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: J5976 condition MET. Commit 4c3d6b4778 is on origin/main via PR #2017 (head 051949abd3, merged 06:12:19Z 15 Dec, merge 67c04e264c); REVIEW.md (FIX on PR #2015) on main; recheck recorded on J5976. J6002 publish job is moot (already merged). Chief run: jobs.py reopen J5976 then done J5976 (review FIX delivered), and close J6002 and J6028."
         }
       ],
       "remaining_action": "Park J5976 close for the Chief and report",
