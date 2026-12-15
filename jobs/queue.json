@@ -554619,21 +554619,33 @@
           "at": "2026-12-15T04:53Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T04:53Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Reconcile the existing search budget, then prepare the telescope replacement",
+      "remaining_action": "Reconciling all off-branch observatory work into one budget log",
       "due": "2026-12-16T12:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Finds a suitable moving telescope shot for the Pluto Short",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-15T04:53Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Reconcile observatory budget log",
+          "Find and measure candidate within remaining budget",
+          "Build R02 candidate + hashes",
+          "Open successor PR and hand off"
+        ]
+      },
+      "taskKeys": [
+        "OWB:034"
+      ]
     },
     {
       "id": "J5976",
