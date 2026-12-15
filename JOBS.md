@@ -106,6 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5983 | mini | claimed | codex | 2026-12-15T05:26Z | assembly · Repair the stopped archive sweep verification for J5926 | https://github.com/TheLaughingGod1986/history-of-science/pull/1121 |
 | J5984 | mini | open (after J5983) | – | – | for gemini · review · Independently verify the archive repair and four prior moves | J5982 |
 | J5985 | any | open (after J5984) | – | – | chief · Decide whether the repaired archive sweep can resume | J5982 |
+| J5987 | any | open (after J5983) | – | – | for claudecode · review · `mini-claude-opus-5-5` · Independent review of the stopped archive sweep repair proposal | https://github.com/TheLaughingGod1986/history-of-science/pull/1122 |
 
 Recently finished:
 
