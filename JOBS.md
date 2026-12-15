@@ -108,10 +108,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6076 | mini | blocked | claudecode | – | 011 picture · review · HOS 011 independent check of J6075 F1-F3 cleanup |  |
 | J6077 | any | open (after J6076) | – | – | 011 picture · chief · HOS 011 Chief decision after J6075 documentation cleanup |  |
 | J6080 | mini | claimed | gemini | 2026-12-15T18:30Z | review · `gemini-argon` · Retention autopsy (7d): "Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) |  |
-| J6081 | mini | claimed | claudecode | 2026-12-15T20:12Z | review · Verify condition for J5288 |  |
 
 Recently finished:
 
+- J6081 done: Verify condition for J5288 (NOT MET. J5783 + J5784 done (WW2 PRs 493/494 merged 15 Dec 09:49Z, v05). Outstanding: independent re-clearance of v05 P04 rewrite + P29 NHHC-75 (404), then Chief script lock. No queue job exists for the re-clearance; Chief to add. J5288 hold updated (last_recheck J6081, check 16 Dec 06:00Z).)
 - J6079 done: Publish J6072 via Claude Code after privacy review (c4af9fd9ac) (Chief ACCEPT: full two-file diff privacy-clean, exact c4af9fd9 head and all required checks verified. HOS PR #1146 merged as 75a70a412938845a56f1c526b076fe75f7fc1dc7; GitHub merged state read back. Accept J6072 documentation FIX; next J6075 after J6072, then independent J6076 and Chief J6077. Criterion 6 FIX-open; no Create or stage PASS; all production and Ben-watch holds preserved.)
 - J6078 done: Verify condition for J6072 (Verified HOS PR #1146 at c4af9fd9ac7c68b19780f354634ac13a6bbfcb60: published by Claude Code, main base, required checks SUCCESS, still OPEN/unmerged. Updated J6072 hold with --recheck J6078; J6079 owns Chief merge and acceptance. Retry preserved at 2026-12-15T18:39:56Z. Original FIX and all generation/film holds unchanged.)
 - J6075 done: HOS 011 P3:08b v07 narrow F1-F3 offline cleanup (done)
@@ -135,4 +135,3 @@ Step 1 (read-only, HOS Studio on port 9460, 17:35Z): Public; listed in the Short
 - J6071 done: HOS 011 independent review of J6058 corrected proposal (Independent different-family review (gemini vs claudecode; prior v06 gemini authorship disclosed) of J6070 HOS draft PR #1144 (14a856c3) published on main-based HOS PR #1145 (75eac261, jobs/reviews/J6071/REVIEW.md + VERDICT.json, 0 media; check_all.sh ALL CHECKS PASS). Verdict: FIX (3 narrow manifest/doc consistency fixes F1-F3: stale J6057/J6058 gate IDs + missing J6058 ruling in mkprompts_v07.py -> GUIDES_v07.json; misplaced (5a32857b) hash in CHECKS_v07.md line 11; 4 unhedged mechanism/outcome assertions + 2 typos in PROPOSAL_v07.md). Core payload (draw_p3_08b_guide_v07.py, clean c1593c58, labelled 5a32857b, measure af488ff4, PROMPTS_v07.json fd9af16a, resolved_full_prompt fbd3900b 6425 chars, verbatim locks, exclusions, R1-R4, compress advisory) verified PASS via verify_proposal_v07.py ALL CHECKS PASS, 2-of-2 bit-identical rebuilds, and full + 4x/8x/10x visual inspection (131 px diff vs v06). Posted HOS desk #694 (#7742863210) and OWB #1775 (#7742863618). 0 Creates/attachments/NAS writes/credits/GBP 0; all holds unchanged; ready for J6072 separate elected-Chief decision.)
 - J6070 done: HOS 011 P3:08b corrected offline proposal after J6058 FIX (done)
 - J6069 done: Verify condition for J5989 (done)
-- J6068 done: Publish J6067 via Claude Code after privacy review (f3d414dd6e) (done)
