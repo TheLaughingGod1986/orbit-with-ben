@@ -1,31 +1,34 @@
 # Orbit With Ben: channel tracker
 
-Generated from the 2026-12-14 snapshot by `npm run analytics:report`. Don't edit by hand.
+Generated from the 2026-12-15 snapshot by `npm run analytics:report`. Don't edit by hand.
 
-**25 subscribers · 30,446 views · 131 videos**
+**25 subscribers · 30,532 views · 132 videos**
 
 | Growth | Views | Subscribers |
 |---|---:|---:|
-| Last 24 hours | +678 | 0 |
-| Last 7 days | +3,426 | +4 |
-| Last 30 days | +13,595 | +8 |
+| Last 24 hours | +315 | 0 |
+| Last 7 days | +3,446 | +4 |
+| Last 30 days | +12,625 | +7 |
 
 ## Top videos, last 24 hours
 
-Public view-count change, snapshot 2026-12-13 to 2026-12-14.
+Public view-count change, snapshot 2026-12-14 to 2026-12-15.
 
 | Video | Format | Views | Share |
 |---|---|---:|---:|
-| [What If the Solar Wind Blew Earth's Atmosphere Into Space?](https://www.youtube.com/shorts/QEoYKIVvKBA) | short | +79 | 11.7% |
-| [How Close Will Gliese 710 Come to the Sun?](https://www.youtube.com/shorts/BTuL_QBbEgY) | short | +6 | 0.9% |
-| [What Did New Horizons Discover Inside Pluto's Frozen Heart?](https://www.youtube.com/shorts/HuPpNmB61HE) | short | +5 | 0.7% |
-| [What Will the Night Sky Look Like When Gliese 710 Arrives?](https://www.youtube.com/shorts/lsOCcIYCud0) | short | +4 | 0.6% |
-| [What Happens When Earth's Magnetic Field Flips? (183 Times So Far)](https://www.youtube.com/watch?v=G5uMANXHtNU) | long | +3 | 0.4% |
-| [Space Documentary for Sleep: A Slow Journey From the Moon to Andromeda](https://www.youtube.com/watch?v=13q4_EoLEN4) | long | +2 | 0.3% |
-| [What Are Shooting Stars Really Made Of?](https://www.youtube.com/shorts/T9fVlG3CCzU) | short | +2 | 0.3% |
-| Other videos (124) | | 0 | 0.0% |
-| Not matched to a listed video | | +577 | 85.1% |
-| **Channel total, last 24 hours** | | **+678** | **100.0%** |
+| [Why Is Flying on Titan 28 Times Easier Than on Earth?](https://www.youtube.com/shorts/fZRMJoSjkhs) | short | +266 | 84.4% |
+| [What If the Solar Wind Blew Earth's Atmosphere Into Space?](https://www.youtube.com/shorts/QEoYKIVvKBA) | short | +35 | 11.1% |
+| [What Will the Night Sky Look Like When Gliese 710 Arrives?](https://www.youtube.com/shorts/lsOCcIYCud0) | short | +3 | 1.0% |
+| [How Close Will Gliese 710 Come to the Sun?](https://www.youtube.com/shorts/BTuL_QBbEgY) | short | +3 | 1.0% |
+| [Space Documentary for Sleep: A Slow Journey From the Moon to Andromeda](https://www.youtube.com/watch?v=13q4_EoLEN4) | long | +2 | 0.6% |
+| [How Many Geminids Can You See on December 13?](https://www.youtube.com/shorts/8A81QH9kNAA) | short | +2 | 0.6% |
+| [What Happens When Earth's Magnetic Field Flips? (183 Times So Far)](https://www.youtube.com/watch?v=G5uMANXHtNU) | long | +2 | 0.6% |
+| [Why Is Jupiter Beside the Moon on November 30?](https://www.youtube.com/shorts/GbELka8Yu9U) | short | +1 | 0.3% |
+| [What Are Shooting Stars Really Made Of?](https://www.youtube.com/shorts/T9fVlG3CCzU) | short | +1 | 0.3% |
+| [Space Documentary: A Calm 600-Light-Year Journey From Earth](https://www.youtube.com/watch?v=ileYnHpLLCU) | long | -2 | -0.6% |
+| Other videos (122) | | 0 | 0.0% |
+| Not matched to a listed video | | +2 | 0.6% |
+| **Channel total, last 24 hours** | | **+315** | **100.0%** |
 
 YouTube's channel view total and its per-video counts refresh at different times, and a video made private or removed since keeps its views in the channel total. That difference is the unmatched row; nothing here is estimated.
 
@@ -33,7 +36,7 @@ YouTube's channel view total and its per-video counts refresh at different times
 
 | Week of | Views | vs previous | Watch hours | vs previous | Subscribers | Uploads |
 |---|---:|---:|---:|---:|---:|---:|
-| 2026-12-07 (so far, to 12-11) | 2,683 | +61% | 6.9 | +135% | +2 | 7 |
+| 2026-12-07 (so far, to 12-12) | 3,331 | +8% | 8.2 | -10% | +4 | 7 |
 | 2026-11-30 | 3,152 | -6% | 9.2 | +38% | +1 | 7 |
 | 2026-11-23 | 3,340 | +51% | 6.6 | +4% | +2 | 7 |
 | 2026-11-16 | 2,215 | -27% | 6.4 | -27% | 0 | 7 |
@@ -50,7 +53,7 @@ YouTube's channel view total and its per-video counts refresh at different times
 
 | Month | Views | vs previous | Watch hours | vs previous | Subscribers | Uploads |
 |---|---:|---:|---:|---:|---:|---:|
-| 2026-12 (so far, to 12-11) | 5,466 | +52% | 15.4 | +72% | +2 | 13 |
+| 2026-12 (so far, to 12-12) | 6,114 | +66% | 16.6 | +81% | +4 | 14 |
 | 2026-11 | 11,289 | +66% | 28.8 | +75% | +5 | 27 |
 | 2026-10 | 6,820 | +22% | 16.4 | +45% | +5 | 25 |
 | 2026-09 | 5,579 | +134% | 11.4 | +22% | +7 | 37 |
@@ -61,8 +64,8 @@ A period still running is compared with the same number of days at the start of 
 
 ## Where views come from (last 28 days)
 
-- **Shorts:** Shorts feed 90% · YouTube search 9% · Other YouTube pages 1% · Direct / unknown 0% (11,441 views)
-- **Longs:** Direct / unknown 32% · Browse features 26% · YouTube search 21% · Other sites 5% (111 views)
+- **Shorts:** Shorts feed 90% · YouTube search 9% · Other YouTube pages 1% · Direct / unknown 0% (11,933 views)
+- **Longs:** Direct / unknown 28% · Browse features 26% · YouTube search 22% · Other sites 6% (101 views)
 
 ## Where viewers leave (longs, lifetime)
 
@@ -70,10 +73,10 @@ A period still running is compared with the same number of days at the start of 
 
 | Long | Views | 0:15 | 0:30 | 1:00 | 2:00 | Halfway | End | First 30 s vs similar videos |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
-| [Space Documentary for Sleep: A Slow Journey From the Moon to Andromeda](https://youtu.be/13q4_EoLEN4) | 3 | – | – | – | – | – | – | too few views |
-| [Space Documentary: A Calm 600-Light-Year Journey From Earth](https://youtu.be/ileYnHpLLCU) | 25 | – | – | 74% | 11% | – | 7% | – |
+| [Space Documentary for Sleep: A Slow Journey From the Moon to Andromeda](https://youtu.be/13q4_EoLEN4) | 5 | – | – | – | – | – | – | too few views |
+| [Space Documentary: A Calm 600-Light-Year Journey From Earth](https://youtu.be/ileYnHpLLCU) | 23 | – | – | 82% | 13% | – | 8% | – |
 | [Why Does Pluto Have a Heart? (And Why It Has Zero Craters)](https://youtu.be/jaAIgi5WuSM) | 8 | – | – | – | – | – | – | too few views |
-| [What Happens When Earth's Magnetic Field Flips? (183 Times So Far)](https://youtu.be/G5uMANXHtNU) | 12 | – | – | – | – | – | – | too few views |
+| [What Happens When Earth's Magnetic Field Flips? (183 Times So Far)](https://youtu.be/G5uMANXHtNU) | 14 | – | – | – | – | – | – | too few views |
 | [What Happens When a Star Enters Our Solar System?](https://youtu.be/F-jImX5h7ws) | 7 | – | – | – | – | – | – | too few views |
 | [What Would Happen If You Landed on Titan? (Seas of Liquid Gas)](https://youtu.be/T3cBBss1F60) | 6 | – | – | – | – | – | – | too few views |
 | [What If Earth Stopped Spinning? (It's Already Slowing Down)](https://youtu.be/6bbbvfCx6zY) | 12 | – | – | – | – | – | – | too few views |
@@ -90,7 +93,7 @@ A period still running is compared with the same number of days at the start of 
 | [What Happens If You Get Near a Neutron Star or Pulsar?](https://youtu.be/Yk1tLh23rko) | 16 | 58% | 24% | 8% | – | – | 8% | lower |
 | [Could Life Exist Under The Ice Of Europa?](https://youtu.be/NbW5G1BpPY0) | 15 | – | – | – | – | – | – | too few views |
 | [The Last Star: What Happens When a Red Dwarf Dies?](https://youtu.be/REXYxuLOBoI) | 48 | 72% | 43% | 33% | 25% | 25% | 17% | lower |
-| [JWST Found Galaxies That Shouldn't Exist Yet](https://youtu.be/ziKBPJ6FY0U) | 42 | 98% | 66% | 41% | 29% | 17% | 17% | lower |
+| [JWST Found Galaxies That Shouldn't Exist Yet](https://youtu.be/ziKBPJ6FY0U) | 42 | 98% | 68% | 44% | 32% | 16% | 16% | lower |
 | [Alien Worlds: The Strangest Planets We've Ever Found](https://youtu.be/b8-X_FyJnHM) | 17 | 61% | 45% | 22% | 14% | 7% | 7% | lower |
 | [What Happens If You Fall Into a Black Hole?](https://youtu.be/3xrxdmaOwJI) | 6 | – | – | – | – | – | – | too few views |
 | [Why Haven't We Found Aliens Yet? The Fermi Paradox Explained](https://youtu.be/Mo93x0fxB1Q) | 13 | 86% | 39% | 30% | 30% | 10% | 10% | lower |
@@ -99,96 +102,97 @@ A period still running is compared with the same number of days at the start of 
 
 | Published | Title | Format | Views | +1 day | +7 days | +30 days | Views/day | Avg % viewed (28 d) | Feed share, day 1 | Top source (28 d) |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| 2026-12-12 | [Space Documentary for Sleep: A Slow Journey From the Moon to Andromeda](https://youtu.be/13q4_EoLEN4) | long | 3 | +2 | +3 | +3 | 1.5 | – | – | – |
-| 2026-12-12 | [What If the Solar Wind Blew Earth's Atmosphere Into Space?](https://youtu.be/QEoYKIVvKBA) | short | 678 | +79 | +678 | +678 | 339 | – | – | – |
-| 2026-12-11 | [What Did New Horizons Discover Inside Pluto's Frozen Heart?](https://youtu.be/HuPpNmB61HE) | short | 456 | +5 | +456 | +456 | 152 | 76% | 95% | Shorts feed |
-| 2026-12-10 | [How Many Geminids Can You See on December 13?](https://youtu.be/8A81QH9kNAA) | short | 484 | 0 | +484 | +484 | 121 | 67% | 96% | Shorts feed |
-| 2026-12-09 | [What Will the Night Sky Look Like When Gliese 710 Arrives?](https://youtu.be/lsOCcIYCud0) | short | 1,234 | +4 | +1,234 | +1,234 | 246.8 | 95% | 93% | Shorts feed |
-| 2026-12-08 | [Space Documentary: A Calm 600-Light-Year Journey From Earth](https://youtu.be/ileYnHpLLCU) | long | 25 | 0 | +25 | +25 | 4.2 | 1% | – | Browse features |
-| 2026-12-07 | [Was Pluto a Frozen Fossil Where Nothing Changes?](https://youtu.be/fpc_Z3RkN_U) | short | 431 | 0 | +431 | +431 | 61.6 | 70% | 99% | Shorts feed |
-| 2026-12-06 | [Why Does Pluto Have a Heart? (And Why It Has Zero Craters)](https://youtu.be/jaAIgi5WuSM) | long | 8 | 0 | +5 | +8 | 1 | 2% | – | Direct / unknown |
-| 2026-12-05 | [How Close Will Gliese 710 Come to the Sun?](https://youtu.be/BTuL_QBbEgY) | short | 1,300 | +6 | +34 | +1,300 | 144.4 | 173% | 94% | Shorts feed |
-| 2026-12-04 | [What Happens When Earth's Magnetic Field Flips?](https://youtu.be/5qw8oW5Pwpc) | short | 501 | 0 | +11 | +501 | 50.1 | 76% | 92% | Shorts feed |
-| 2026-12-03 | [What Will NASA's Roman Telescope Reveal on Dec 7?](https://youtu.be/71tXqugE-AI) | short | 283 | 0 | +3 | +283 | 25.7 | 116% | 86% | Shorts feed |
-| 2026-12-02 | [What Happens When Earth's Magnetic Field Flips? (183 Times So Far)](https://youtu.be/G5uMANXHtNU) | long | 12 | +3 | +6 | +12 | 1 | 15% | – | YouTube search |
-| 2026-12-02 | [Could You Survive Stepping Onto Saturn's Moon Titan?](https://youtu.be/BLCuJ4EKic4) | short | 647 | 0 | +9 | +647 | 53.9 | 47% | 93% | Shorts feed |
-| 2026-11-30 | [Why Will Gliese 710's Comets Arrive After It Has Gone?](https://youtu.be/xvarZP2aYyE) | short | 355 | 0 | +2 | +355 | 25.4 | 63% | 90% | Shorts feed |
-| 2026-11-29 | [What Happens When a Star Enters Our Solar System?](https://youtu.be/F-jImX5h7ws) | long | 7 | 0 | +1 | +7 | 0.5 | 32% | – | Other sites |
-| 2026-11-28 | [Where Will the 2027 Total Solar Eclipse Last Over Six Minutes?](https://youtu.be/MScK2CK2ZFg) | short | 534 | 0 | 0 | +534 | 33.4 | 76% | 81% | Shorts feed |
-| 2026-11-27 | [The Nearest Star Is a Cherry Past Cairo. How Do We Know?](https://youtu.be/aAUgIGEuPwQ) | short | 278 | 0 | 0 | +278 | 16.4 | 75% | 93% | Shorts feed |
-| 2026-11-26 | [Why Is Jupiter Beside the Moon on November 30?](https://youtu.be/GbELka8Yu9U) | short | 1,204 | 0 | 0 | +1,204 | 66.9 | 78% | 97% | Shorts feed |
+| 2026-12-14 | [Why Is Flying on Titan 28 Times Easier Than on Earth?](https://youtu.be/fZRMJoSjkhs) | short | 266 | +266 | +266 | +266 | 266 | – | – | – |
+| 2026-12-12 | [Space Documentary for Sleep: A Slow Journey From the Moon to Andromeda](https://youtu.be/13q4_EoLEN4) | long | 5 | +2 | +5 | +5 | 1.7 | 0% | – | YouTube search |
+| 2026-12-12 | [What If the Solar Wind Blew Earth's Atmosphere Into Space?](https://youtu.be/QEoYKIVvKBA) | short | 713 | +35 | +713 | +713 | 237.7 | 60% | 95% | Shorts feed |
+| 2026-12-11 | [What Did New Horizons Discover Inside Pluto's Frozen Heart?](https://youtu.be/HuPpNmB61HE) | short | 456 | 0 | +456 | +456 | 114 | 75% | 95% | Shorts feed |
+| 2026-12-10 | [How Many Geminids Can You See on December 13?](https://youtu.be/8A81QH9kNAA) | short | 486 | +2 | +486 | +486 | 97.2 | 67% | 96% | Shorts feed |
+| 2026-12-09 | [What Will the Night Sky Look Like When Gliese 710 Arrives?](https://youtu.be/lsOCcIYCud0) | short | 1,237 | +3 | +1,237 | +1,237 | 206.2 | 95% | 93% | Shorts feed |
+| 2026-12-08 | [Space Documentary: A Calm 600-Light-Year Journey From Earth](https://youtu.be/ileYnHpLLCU) | long | 23 | -2 | +23 | +23 | 3.3 | 1% | – | Browse features |
+| 2026-12-07 | [Was Pluto a Frozen Fossil Where Nothing Changes?](https://youtu.be/fpc_Z3RkN_U) | short | 431 | 0 | +20 | +431 | 53.9 | 70% | 99% | Shorts feed |
+| 2026-12-06 | [Why Does Pluto Have a Heart? (And Why It Has Zero Craters)](https://youtu.be/jaAIgi5WuSM) | long | 8 | 0 | +3 | +8 | 0.9 | 2% | – | Direct / unknown |
+| 2026-12-05 | [How Close Will Gliese 710 Come to the Sun?](https://youtu.be/BTuL_QBbEgY) | short | 1,303 | +3 | +26 | +1,303 | 130.3 | 173% | 94% | Shorts feed |
+| 2026-12-04 | [What Happens When Earth's Magnetic Field Flips?](https://youtu.be/5qw8oW5Pwpc) | short | 501 | 0 | +5 | +501 | 45.5 | 76% | 92% | Shorts feed |
+| 2026-12-03 | [What Will NASA's Roman Telescope Reveal on Dec 7?](https://youtu.be/71tXqugE-AI) | short | 283 | 0 | +3 | +283 | 23.6 | 116% | 86% | Shorts feed |
+| 2026-12-02 | [What Happens When Earth's Magnetic Field Flips? (183 Times So Far)](https://youtu.be/G5uMANXHtNU) | long | 14 | +2 | +8 | +14 | 1.1 | 15% | – | YouTube search |
+| 2026-12-02 | [Could You Survive Stepping Onto Saturn's Moon Titan?](https://youtu.be/BLCuJ4EKic4) | short | 647 | 0 | +5 | +647 | 49.8 | 47% | 93% | Shorts feed |
+| 2026-11-30 | [Why Will Gliese 710's Comets Arrive After It Has Gone?](https://youtu.be/xvarZP2aYyE) | short | 355 | 0 | 0 | +355 | 23.7 | 63% | 90% | Shorts feed |
+| 2026-11-29 | [What Happens When a Star Enters Our Solar System?](https://youtu.be/F-jImX5h7ws) | long | 7 | 0 | +1 | +7 | 0.4 | 28% | – | Other sites |
+| 2026-11-28 | [Where Will the 2027 Total Solar Eclipse Last Over Six Minutes?](https://youtu.be/MScK2CK2ZFg) | short | 534 | 0 | 0 | +534 | 31.4 | 76% | 81% | Shorts feed |
+| 2026-11-27 | [The Nearest Star Is a Cherry Past Cairo. How Do We Know?](https://youtu.be/aAUgIGEuPwQ) | short | 278 | 0 | 0 | +278 | 15.4 | 75% | 93% | Shorts feed |
+| 2026-11-26 | [Why Is Jupiter Beside the Moon on November 30?](https://youtu.be/GbELka8Yu9U) | short | 1,205 | +1 | +1 | +1,205 | 63.4 | 78% | 97% | Shorts feed |
 | 2026-11-25 | [What Would Happen If You Landed on Titan? (Seas of Liquid Gas)](https://youtu.be/T3cBBss1F60) | long | 6 | 0 | +1 | +6 | 0.3 | 10% | – | Direct / unknown |
-| 2026-11-25 | [Where Will the International Space Station Crash?](https://youtu.be/_dVWVUnbDzA) | short | 1,228 | 0 | 0 | +1,228 | 64.6 | 86% | 96% | Shorts feed |
-| 2026-11-23 | [Why Do You Weigh Less at Earth's Equator?](https://youtu.be/Dm4xsF1Ateg) | short | 38 | 0 | 0 | +38 | 1.8 | 51% | 87% | Shorts feed |
+| 2026-11-25 | [Where Will the International Space Station Crash?](https://youtu.be/_dVWVUnbDzA) | short | 1,228 | 0 | 0 | +1,228 | 61.4 | 86% | 96% | Shorts feed |
+| 2026-11-23 | [Why Do You Weigh Less at Earth's Equator?](https://youtu.be/Dm4xsF1Ateg) | short | 38 | 0 | 0 | +38 | 1.7 | 51% | 87% | Shorts feed |
 | 2026-11-22 | [What If Earth Stopped Spinning? (It's Already Slowing Down)](https://youtu.be/6bbbvfCx6zY) | long | 12 | 0 | 0 | +12 | 0.5 | 6% | – | Direct / unknown |
-| 2026-11-21 | [Muons Shouldn't Reach the Ground. They Do.](https://youtu.be/2YiV_zDgLJg) | short | 285 | 0 | 0 | +285 | 12.4 | 73% | 92% | Shorts feed |
-| 2026-11-20 | [Will Asteroid 2024 YR4 Hit the Moon in 2032?](https://youtu.be/93JL_IK57EM) | short | 1,045 | 0 | +14 | +1,045 | 43.5 | 82% | 89% | Shorts feed |
-| 2026-11-19 | [How Close Will the Supermoon Get on November 24?](https://youtu.be/HXacmpYkXcA) | short | 99 | 0 | 0 | +99 | 4 | 72% | 38% | YouTube search |
-| 2026-11-18 | [If Voyager Needs 75,000 Years, How Far Is the Nearest Star?](https://youtu.be/dH_yCRmzkMo) | short | 30 | 0 | +1 | +30 | 1.2 | 81% | 19% | YouTube search |
-| 2026-11-17 | [How Far From Earth Is Voyager 1 Right Now?](https://youtu.be/9q_OvQ1Rd8Y) | short | 281 | 0 | 0 | +281 | 10.4 | 104% | 94% | Shorts feed |
-| 2026-11-16 | [If You Can't See the Nearest Star, How Far Away Is It?](https://youtu.be/aEfdxex__Bo) | short | 481 | 0 | 0 | +481 | 17.2 | 151% | 92% | Shorts feed |
-| 2026-11-15 | [How Far Is the Nearest Star? (You Can't See It, and It Has a Planet)](https://youtu.be/c5AdqQsnnys) | long | 15 | 0 | 0 | +15 | 0.5 | 19% | – | Direct / unknown |
-| 2026-11-14 | [How Did a Helicopter Fly 72 Times on Mars?](https://youtu.be/RT-ec4_GcOk) | short | 1,272 | 0 | +2 | +1,272 | 42.4 | 75% | 98% | Shorts feed |
-| 2026-11-13 | [Why Does Pluto's Giant Ice Heart Have Zero Craters?](https://youtu.be/z5V6gIXXYs8) | short | 385 | 0 | 0 | +211 | 12.4 | 73% | 84% | Shorts feed |
-| 2026-11-12 | [How Did Martian Wind Keep a 90-Day Rover Alive for 14 Years?](https://youtu.be/uhZSRcvngvE) | short | 60 | 0 | 0 | +9 | 1.9 | 199% | 43% | YouTube search |
-| 2026-11-11 | [Why Did a 90-Day Mars Rover Last 14 Years?](https://youtu.be/B1z2dv7m7Vk) | short | 110 | 0 | 0 | +7 | 3.3 | – | 52% | – |
-| 2026-11-10 | [What Would Standing on Saturn's Moon Titan Feel Like?](https://youtu.be/ffYKoNVPoqg) | short | 110 | 0 | 0 | +12 | 3.2 | 30% | 37% | YouTube search |
-| 2026-11-09 | [Could a Robot Survive a Night on Mars?](https://youtu.be/iyvWYFP_ETA) | short | 1,080 | 0 | +1 | +6 | 30.9 | 1131% | 96% | Browse features |
-| 2026-11-08 | [Could a Robot Survive on Mars? (One Lasted 14 Years)](https://youtu.be/Js6EQJ8qDi8) | long | 30 | 0 | 0 | +14 | 0.8 | 17% | – | YouTube search |
-| 2026-11-07 | [What Are Shooting Stars Really Made Of?](https://youtu.be/T9fVlG3CCzU) | short | 1,288 | +2 | +2 | +3 | 34.8 | 0% | 92% | YouTube search |
-| 2026-11-03 | [Why Does Uranus Have 21-Year Winters?](https://youtu.be/ZpEA8stoSPA) | short | 481 | 0 | 0 | 0 | 11.7 | – | 94% | – |
-| 2026-11-02 | [How Big Is Venus Compared to Earth?](https://youtu.be/hZH0C7fpCk4) | short | 591 | 0 | +5 | +25 | 14.1 | 56% | 93% | YouTube search |
-| 2026-11-01 | [What Happens If You Travel Near Light Speed?](https://youtu.be/rVqgtkBV3jc) | long | 4 | 0 | 0 | +4 | 0.1 | 79% | – | Related video link (Shorts) |
-| 2026-10-31 | [Why Do Astronauts See 16 Sunrises a Day?](https://youtu.be/VfDm3E2bUgU) | short | 1,096 | 0 | 0 | +6 | 24.9 | 362% | 96% | Shorts feed |
+| 2026-11-21 | [Muons Shouldn't Reach the Ground. They Do.](https://youtu.be/2YiV_zDgLJg) | short | 285 | 0 | 0 | +285 | 11.9 | 73% | 92% | Shorts feed |
+| 2026-11-20 | [Will Asteroid 2024 YR4 Hit the Moon in 2032?](https://youtu.be/93JL_IK57EM) | short | 1,045 | 0 | +14 | +1,045 | 41.8 | 81% | 89% | Shorts feed |
+| 2026-11-19 | [How Close Will the Supermoon Get on November 24?](https://youtu.be/HXacmpYkXcA) | short | 99 | 0 | 0 | +99 | 3.8 | 72% | 38% | YouTube search |
+| 2026-11-18 | [If Voyager Needs 75,000 Years, How Far Is the Nearest Star?](https://youtu.be/dH_yCRmzkMo) | short | 30 | 0 | 0 | +30 | 1.1 | 81% | 19% | YouTube search |
+| 2026-11-17 | [How Far From Earth Is Voyager 1 Right Now?](https://youtu.be/9q_OvQ1Rd8Y) | short | 281 | 0 | 0 | +281 | 10 | 104% | 94% | Shorts feed |
+| 2026-11-16 | [If You Can't See the Nearest Star, How Far Away Is It?](https://youtu.be/aEfdxex__Bo) | short | 481 | 0 | 0 | +481 | 16.6 | 151% | 92% | Shorts feed |
+| 2026-11-15 | [How Far Is the Nearest Star? (You Can't See It, and It Has a Planet)](https://youtu.be/c5AdqQsnnys) | long | 15 | 0 | 0 | +15 | 0.5 | 54% | – | YouTube search |
+| 2026-11-14 | [How Did a Helicopter Fly 72 Times on Mars?](https://youtu.be/RT-ec4_GcOk) | short | 1,272 | 0 | 0 | +154 | 41 | 121% | 98% | Shorts feed |
+| 2026-11-13 | [Why Does Pluto's Giant Ice Heart Have Zero Craters?](https://youtu.be/z5V6gIXXYs8) | short | 385 | 0 | 0 | +69 | 12 | 88% | 84% | Shorts feed |
+| 2026-11-12 | [How Did Martian Wind Keep a 90-Day Rover Alive for 14 Years?](https://youtu.be/uhZSRcvngvE) | short | 60 | 0 | 0 | +3 | 1.8 | 199% | 43% | YouTube search |
+| 2026-11-11 | [Why Did a 90-Day Mars Rover Last 14 Years?](https://youtu.be/B1z2dv7m7Vk) | short | 110 | 0 | 0 | 0 | 3.2 | – | 52% | – |
+| 2026-11-10 | [What Would Standing on Saturn's Moon Titan Feel Like?](https://youtu.be/ffYKoNVPoqg) | short | 110 | 0 | 0 | +10 | 3.1 | 21% | 37% | YouTube search |
+| 2026-11-09 | [Could a Robot Survive a Night on Mars?](https://youtu.be/iyvWYFP_ETA) | short | 1,080 | 0 | +1 | +6 | 30 | 1131% | 96% | Browse features |
+| 2026-11-08 | [Could a Robot Survive on Mars? (One Lasted 14 Years)](https://youtu.be/Js6EQJ8qDi8) | long | 30 | 0 | 0 | +11 | 0.8 | 19% | – | YouTube search |
+| 2026-11-07 | [What Are Shooting Stars Really Made Of?](https://youtu.be/T9fVlG3CCzU) | short | 1,289 | +1 | +3 | +4 | 33.9 | 0% | 92% | YouTube search |
+| 2026-11-03 | [Why Does Uranus Have 21-Year Winters?](https://youtu.be/ZpEA8stoSPA) | short | 481 | 0 | 0 | 0 | 11.5 | – | 94% | – |
+| 2026-11-02 | [How Big Is Venus Compared to Earth?](https://youtu.be/hZH0C7fpCk4) | short | 591 | 0 | +3 | +25 | 13.7 | 53% | 93% | YouTube search |
+| 2026-11-01 | [What Happens If You Travel Near Light Speed?](https://youtu.be/rVqgtkBV3jc) | long | 4 | 0 | 0 | +3 | 0.1 | 79% | – | Related video link (Shorts) |
+| 2026-10-31 | [Why Do Astronauts See 16 Sunrises a Day?](https://youtu.be/VfDm3E2bUgU) | short | 1,096 | 0 | 0 | +6 | 24.4 | 362% | 96% | Shorts feed |
 | 2026-10-30 | [How Thin Are Saturn's Rings?](https://youtu.be/6dcL5rBmHPM) | short | 45 | 0 | 0 | 0 | 1 | – | 93% | – |
-| 2026-10-29 | [Why Is Venus Hot Enough to Melt Lead?](https://youtu.be/_a66uhRDips) | short | 523 | 0 | +4 | +3 | 11.4 | 0% | 95% | YouTube search |
-| 2026-10-28 | [How Close Will Asteroid Apophis Pass Earth on Friday the 13th?](https://youtu.be/gJwNJN_yMKU) | short | 467 | 0 | +3 | +5 | 9.9 | 134% | 87% | YouTube search |
-| 2026-10-27 | [Why Are the Winds on Neptune Faster Than Sound?](https://youtu.be/1OCNzhkiBuc) | short | 498 | 0 | 0 | +3 | 10.4 | 47% | 94% | Other sites |
-| 2026-10-26 | [What If Earth Stopped Spinning?](https://youtu.be/OVLv9dxTcpE) | short | 893 | 0 | 0 | +1 | 18.2 | 0% | 98% | YouTube search |
-| 2026-10-25 | [What Happened to Venus?](https://youtu.be/VBaYRPp85Sw) | long | 232 | 0 | 0 | +2 | 4.6 | 1% | – | Direct / unknown |
-| 2026-10-24 | [Why Does a Day on Mercury Last Two of Its Years?](https://youtu.be/vlkj8RQKmH8) | short | 851 | 0 | 0 | 0 | 16.7 | – | 95% | – |
+| 2026-10-29 | [Why Is Venus Hot Enough to Melt Lead?](https://youtu.be/_a66uhRDips) | short | 523 | 0 | +4 | +3 | 11.1 | 0% | 95% | YouTube search |
+| 2026-10-28 | [How Close Will Asteroid Apophis Pass Earth on Friday the 13th?](https://youtu.be/gJwNJN_yMKU) | short | 467 | 0 | 0 | +5 | 9.7 | 165% | 87% | YouTube search |
+| 2026-10-27 | [Why Are the Winds on Neptune Faster Than Sound?](https://youtu.be/1OCNzhkiBuc) | short | 498 | 0 | 0 | +1 | 10.2 | 47% | 94% | Other sites |
+| 2026-10-26 | [What If Earth Stopped Spinning?](https://youtu.be/OVLv9dxTcpE) | short | 893 | 0 | 0 | +1 | 17.9 | 0% | 98% | YouTube search |
+| 2026-10-25 | [What Happened to Venus?](https://youtu.be/VBaYRPp85Sw) | long | 232 | 0 | 0 | +2 | 4.5 | 1% | – | Direct / unknown |
+| 2026-10-24 | [Why Does a Day on Mercury Last Two of Its Years?](https://youtu.be/vlkj8RQKmH8) | short | 851 | 0 | 0 | 0 | 16.4 | – | 95% | – |
 | 2026-10-23 | [Why Didn't Earth Freeze Under a Dimmer Young Sun?](https://youtu.be/2e-giqFmfy8) | short | 83 | 0 | 0 | 0 | 1.6 | – | 66% | – |
 | 2026-10-22 | [Are Saturn's Rings Younger Than Saturn?](https://youtu.be/82Ao0v5XiQI) | short | 90 | 0 | 0 | 0 | 1.7 | – | 98% | – |
 | 2026-10-21 | [How Long Will Anything in Space Last?](https://youtu.be/m09jUdwC5hk) | long | 6 | 0 | 0 | 0 | 0.1 | – | – | – |
-| 2026-10-21 | [Could a Robot Survive Touching the Sun?](https://youtu.be/n_4XskX0yZk) | short | 895 | 0 | +2 | +4 | 16.6 | 57% | 95% | YouTube search |
+| 2026-10-21 | [Could a Robot Survive Touching the Sun?](https://youtu.be/n_4XskX0yZk) | short | 895 | 0 | +2 | +4 | 16.3 | 57% | 95% | YouTube search |
 | 2026-10-20 | [Saturn's Rings Are on a Clock](https://youtu.be/lbW2iQ9YvqA) | short | 12 | 0 | 0 | 0 | 0.2 | – | 56% | – |
-| 2026-10-19 | [Why Is the Sun Getting Brighter as It Runs Out of Fuel?](https://youtu.be/y-SPHQ0-VjQ) | short | 122 | 0 | +6 | +13 | 2.2 | 98% | 26% | YouTube search |
+| 2026-10-19 | [Why Is the Sun Getting Brighter as It Runs Out of Fuel?](https://youtu.be/y-SPHQ0-VjQ) | short | 122 | 0 | +6 | +13 | 2.1 | 62% | 26% | YouTube search |
 | 2026-10-18 | [Is the Sun Getting Brighter?](https://youtu.be/h8HGfyShEHI) | long | 9 | 0 | 0 | 0 | 0.2 | – | – | – |
 | 2026-10-17 | [Jupiter Has No Ground](https://youtu.be/23KZK7OjsEE) | short | 8 | 0 | 0 | 0 | 0.1 | – | 43% | – |
 | 2026-10-16 | [Why No Black Dwarf Exists Yet](https://youtu.be/1NeQFVnzO2Q) | short | 162 | 0 | 0 | 0 | 2.7 | – | 89% | – |
 | 2026-10-14 | [Could a Robot Survive Falling Into Jupiter?](https://youtu.be/buaOI3QGm7U) | short | 22 | 0 | 0 | +2 | 0.4 | 0% | 0% | YouTube search |
 | 2026-10-12 | [Saturn's Rings Are Already Falling](https://youtu.be/Cka7_TVVOUQ) | short | 53 | 0 | 0 | 0 | 0.8 | – | – | – |
 | 2026-10-11 | [How Long Do Saturn's Rings Have Left?](https://youtu.be/55AEQwvs36g) | long | 218 | 0 | 0 | 0 | 3.4 | – | – | – |
-| 2026-10-07 | [This Star Is 20 km Wide and Heavier Than the Sun](https://youtu.be/pL339HhjDwo) | short | 126 | 0 | 0 | 0 | 1.9 | – | – | – |
+| 2026-10-07 | [This Star Is 20 km Wide and Heavier Than the Sun](https://youtu.be/pL339HhjDwo) | short | 126 | 0 | 0 | 0 | 1.8 | – | – | – |
 | 2026-10-05 | [Did You Know the Moon Is Leaving?](https://youtu.be/dQlOgsDGmtA) | short | 3 | 0 | 0 | 0 | 0 | – | – | – |
 | 2026-10-04 | [Why You Can't Stand On Jupiter](https://youtu.be/-jmMROGoZCM) | long | 5 | 0 | 0 | 0 | 0.1 | – | – | – |
-| 2026-10-02 | [The Last Stars Will Shine for 10 Trillion Years](https://youtu.be/Ih2zhZTbIR0) | short | 136 | 0 | 0 | 0 | 1.9 | – | – | – |
+| 2026-10-02 | [The Last Stars Will Shine for 10 Trillion Years](https://youtu.be/Ih2zhZTbIR0) | short | 136 | 0 | 0 | 0 | 1.8 | – | – | – |
 | 2026-10-01 | [What Happens When Galaxies Actually Collide?](https://youtu.be/CtllH6VOhEI) | short | 89 | 0 | 0 | 0 | 1.2 | – | – | – |
 | 2026-09-30 | [How Long Until Andromeda Hits Us?](https://youtu.be/e-7hzJv4c80) | short | 149 | 0 | 0 | 0 | 2 | – | – | – |
 | 2026-09-28 | [Why Stars Don't Crash When Galaxies Meet](https://youtu.be/xQlV9G9lqLI) | short | 255 | 0 | 0 | +1 | 3.3 | 0% | – | YouTube search |
 | 2026-09-27 | [Will Earth Survive the Galaxy Crash?](https://youtu.be/17zpT_u7XsY) | short | 37 | 0 | 0 | 0 | 0.5 | – | – | – |
 | 2026-09-26 | [Will Andromeda Fill the Entire Sky?](https://youtu.be/U5Baf_CjhKc) | short | 58 | 0 | 0 | 0 | 0.7 | – | – | – |
 | 2026-09-25 | [Is Andromeda Coming to Destroy Us?](https://youtu.be/P9Jiw-MwUEU) | short | 90 | 0 | 0 | 0 | 1.1 | – | – | – |
-| 2026-09-24 | [What Happens During the Milky Way Andromeda Collision?](https://youtu.be/ojk-dfOpAmw) | long | 5 | 0 | 0 | +1 | 0.1 | 0% | – | YouTube search |
+| 2026-09-24 | [What Happens During the Milky Way Andromeda Collision?](https://youtu.be/ojk-dfOpAmw) | long | 5 | 0 | 0 | +1 | 0.1 | – | – | – |
 | 2026-09-24 | [Why the Moon Is Slowly Leaving Us](https://youtu.be/G8DiaNjD2WE) | short | 10 | 0 | 0 | 0 | 0.1 | – | – | – |
 | 2026-09-24 | [What's Dragging the Moon Away From Earth?](https://youtu.be/i6KGk9Z3pIE) | short | 15 | 0 | 0 | 0 | 0.2 | – | – | – |
 | 2026-09-24 | [How Do Fossils Prove Earth Spun Faster?](https://youtu.be/4P9v_2jx7Yo) | short | 5 | 0 | 0 | 0 | 0.1 | – | – | – |
 | 2026-09-24 | [Why Won't Perfect Total Eclipses Last Forever?](https://youtu.be/_WQLVnLETYA) | short | 23 | 0 | 0 | 0 | 0.3 | – | – | – |
-| 2026-09-21 | [Is the Moon Leaving Us?](https://youtu.be/eSFhBf2rcZk) | short | 293 | 0 | 0 | +1 | 3.5 | 0% | – | YouTube search |
+| 2026-09-21 | [Is the Moon Leaving Us?](https://youtu.be/eSFhBf2rcZk) | short | 293 | 0 | 0 | +1 | 3.4 | 0% | – | YouTube search |
 | 2026-09-21 | [A Day on Young Earth Lasted Just a Few Hours](https://youtu.be/cmeBDZLzPHs) | short | 104 | 0 | 0 | 0 | 1.2 | – | – | – |
 | 2026-09-21 | [The Moon Gets 3.8 cm Farther Away Every Year](https://youtu.be/rFzqmi8RWCY) | short | 256 | 0 | 0 | 0 | 3 | – | – | – |
 | 2026-09-17 | [Why the Moon Is Slowly Leaving Us — and What Happens When It's Gone](https://youtu.be/2fsQcea-voM) | long | 5 | 0 | 0 | 0 | 0.1 | – | – | – |
 | 2026-09-17 | [One Second Near a Neutron Star Is Enough](https://youtu.be/BX-z1EkgANg) | short | 21 | 0 | 0 | 0 | 0.2 | – | – | – |
-| 2026-09-16 | [Why You Can't Stand on a Neutron Star](https://youtu.be/_8L9jYbDVmQ) | short | 423 | 0 | 0 | 0 | 4.8 | – | – | – |
-| 2026-09-16 | [Could a Probe Get Closer to a Neutron Star?](https://youtu.be/to-b2baeoWQ) | short | 67 | 0 | 0 | 0 | 0.8 | – | – | – |
+| 2026-09-16 | [Why You Can't Stand on a Neutron Star](https://youtu.be/_8L9jYbDVmQ) | short | 423 | 0 | 0 | 0 | 4.7 | – | – | – |
+| 2026-09-16 | [Could a Probe Get Closer to a Neutron Star?](https://youtu.be/to-b2baeoWQ) | short | 67 | 0 | 0 | 0 | 0.7 | – | – | – |
 | 2026-09-14 | [What Happens If You Touch a Neutron Star?](https://youtu.be/Rp_8J6_6IIk) | short | 64 | 0 | 0 | 0 | 0.7 | – | – | – |
-| 2026-09-13 | [Your Last Clear Image Near a Neutron Star](https://youtu.be/o7ykyTDZKiE) | short | 62 | 0 | 0 | +7 | 0.7 | 40% | – | YouTube search |
+| 2026-09-13 | [Your Last Clear Image Near a Neutron Star](https://youtu.be/o7ykyTDZKiE) | short | 62 | 0 | 0 | +7 | 0.7 | 36% | – | YouTube search |
 | 2026-09-12 | [The Sky Would Lean Near a Neutron Star](https://youtu.be/va5ATScn3rs) | short | 20 | 0 | 0 | 0 | 0.2 | – | – | – |
 | 2026-09-11 | [How Heavy Is a Teaspoon of Neutron Star?](https://youtu.be/vCxXTYXSSqY) | short | 30 | 0 | 0 | 0 | 0.3 | – | – | – |
 | 2026-09-10 | [What Happens If You Get Near a Neutron Star or Pulsar?](https://youtu.be/Yk1tLh23rko) | long | 16 | 0 | 0 | +1 | 0.2 | 2% | – | Playlists |
-| 2026-09-10 | [Your Atoms Near a Neutron Star Do Not Survive](https://youtu.be/fhJP6eMoU0Q) | short | 52 | 0 | 0 | +1 | 0.5 | 0% | – | YouTube search |
+| 2026-09-10 | [Your Atoms Near a Neutron Star Do Not Survive](https://youtu.be/fhJP6eMoU0Q) | short | 52 | 0 | 0 | +1 | 0.5 | – | – | – |
 | 2026-09-09 | [If Life Starts Under Ice, It's Everywhere](https://youtu.be/TE_HDKAnqms) | short | 3 | 0 | 0 | +1 | 0 | 39% | – | YouTube search |
-| 2026-09-08 | [We Could Kill the Life We're Looking For](https://youtu.be/eVp9a7f4rWg) | short | 93 | 0 | 0 | 0 | 1 | – | – | – |
+| 2026-09-08 | [We Could Kill the Life We're Looking For](https://youtu.be/eVp9a7f4rWg) | short | 93 | 0 | 0 | 0 | 0.9 | – | – | – |
 | 2026-09-07 | [Europa Sprays Its Ocean Into Space](https://youtu.be/VE0f186WQZo) | short | 93 | 0 | 0 | +2 | 0.9 | 51% | – | YouTube search |
 | 2026-09-06 | [How Life Could Feed Under Europa With No Sun](https://youtu.be/Xza_jSHD4qw) | short | 96 | 0 | 0 | 0 | 1 | – | – | – |
 | 2026-09-05 | [Why Europa Is Hiding a Massive Ocean](https://youtu.be/pII09FbRYGc) | short | 291 | 0 | 0 | 0 | 2.9 | – | – | – |
@@ -197,15 +201,15 @@ A period still running is compared with the same number of days at the start of 
 | 2026-09-03 | [Those Ice Scars Are How You Find It](https://youtu.be/keXe1GNxWSU) | short | 206 | 0 | 0 | 0 | 2 | – | – | – |
 | 2026-09-03 | [There's an Ocean Under That Ice](https://youtu.be/QNTeou-w-gY) | short | 66 | 0 | 0 | 0 | 0.6 | – | – | – |
 | 2026-09-03 | [Could Life Exist Under The Ice Of Europa?](https://youtu.be/NbW5G1BpPY0) | long | 15 | 0 | 0 | 0 | 0.1 | 0% | – | – |
-| 2026-09-02 | [Star Recycling Isn't Perfect](https://youtu.be/n2WbOfJhOwc) | short | 213 | 0 | 0 | 0 | 2.1 | – | – | – |
-| 2026-09-01 | [What Remains After the Last Star Dies?](https://youtu.be/9lLZMy8rBJo) | short | 624 | 0 | +1 | +1 | 6 | – | – | – |
+| 2026-09-02 | [Star Recycling Isn't Perfect](https://youtu.be/n2WbOfJhOwc) | short | 213 | 0 | 0 | 0 | 2 | – | – | – |
+| 2026-09-01 | [What Remains After the Last Star Dies?](https://youtu.be/9lLZMy8rBJo) | short | 624 | 0 | +1 | +1 | 5.9 | 30% | – | YouTube search |
 | 2026-09-01 | [What Happens When the Last Star Furnace Goes Cold](https://youtu.be/KX-XU_AODoI) | short | 75 | 0 | 0 | 0 | 0.7 | – | – | – |
 | 2026-09-01 | [The Sky Is Already Running Out of Light](https://youtu.be/CkSECfUfH2Y) | short | 292 | 0 | 0 | 0 | 2.8 | – | – | – |
 | 2026-08-30 | [It Rains Glass Sideways on This Alien World](https://youtu.be/GjcZB8826J8) | short | 9 | 0 | 0 | 0 | 0.1 | – | – | – |
-| 2026-08-29 | [What's Left When the Last Star Goes Out?](https://youtu.be/xRxhb3vSru4) | short | 415 | 0 | +1 | +1 | 3.9 | 0% | – | YouTube search |
+| 2026-08-29 | [What's Left When the Last Star Goes Out?](https://youtu.be/xRxhb3vSru4) | short | 415 | 0 | +1 | +1 | 3.8 | 0% | – | YouTube search |
 | 2026-08-28 | [The Day the Last Star Goes Out](https://youtu.be/IVbO9XkkDps) | short | 94 | 0 | 0 | 0 | 0.9 | – | – | – |
-| 2026-08-27 | [Why the Night Sky Is Getting Darker](https://youtu.be/SdNXS1PD_Yk) | short | 258 | 0 | 0 | 0 | 2.4 | – | – | – |
-| 2026-08-27 | [The Last Star: What Happens When a Red Dwarf Dies?](https://youtu.be/REXYxuLOBoI) | long | 48 | 0 | 0 | +2 | 0.4 | 100% | – | End screens |
+| 2026-08-27 | [Why the Night Sky Is Getting Darker](https://youtu.be/SdNXS1PD_Yk) | short | 258 | 0 | 0 | 0 | 2.3 | – | – | – |
+| 2026-08-27 | [The Last Star: What Happens When a Red Dwarf Dies?](https://youtu.be/REXYxuLOBoI) | long | 48 | 0 | 0 | +1 | 0.4 | 100% | – | End screens |
 | 2026-08-27 | [The Last Star Will Be a Red Dwarf](https://youtu.be/wIh3armF7_k) | short | 57 | 0 | 0 | 0 | 0.5 | – | – | – |
 | 2026-08-26 | [The Universe Is Running Out of New Stars](https://youtu.be/DN4L1DkerMM) | short | 229 | 0 | 0 | 0 | 2.1 | – | – | – |
 | 2026-08-25 | [The Early Universe Is Hiding a Massive Secret](https://youtu.be/68uTDP2esso) | short | 54 | 0 | 0 | 0 | 0.5 | – | – | – |
@@ -214,12 +218,12 @@ A period still running is compared with the same number of days at the start of 
 | 2026-08-22 | [Why JWST Pictures Don't Match the Textbook](https://youtu.be/P-li_ZWk4lg) | short | 83 | 0 | 0 | 0 | 0.7 | – | – | – |
 | 2026-08-21 | [Black Holes Grew Too Big, Too Fast](https://youtu.be/ZnsJTCcrTlA) | short | 22 | 0 | 0 | 0 | 0.2 | – | – | – |
 | 2026-08-20 | [These Galaxies Appeared Too Early](https://youtu.be/l1d1ypHxLk0) | short | 96 | 0 | 0 | 0 | 0.8 | – | – | – |
-| 2026-08-20 | [JWST Found Galaxies That Shouldn't Exist Yet](https://youtu.be/ziKBPJ6FY0U) | long | 42 | 0 | +1 | +9 | 0.4 | 4% | – | Browse features |
+| 2026-08-20 | [JWST Found Galaxies That Shouldn't Exist Yet](https://youtu.be/ziKBPJ6FY0U) | long | 42 | 0 | +1 | +8 | 0.4 | 12% | – | Browse features |
 | 2026-08-20 | [Most of the Universe Gives Off No Light](https://youtu.be/PV50PX-bE4g) | short | 129 | 0 | 0 | 0 | 1.1 | – | – | – |
 | 2026-08-19 | [What If They're Leaving Us Alone On Purpose](https://youtu.be/03v4f1hlvtQ) | short | 57 | 0 | 0 | 0 | 0.5 | – | – | – |
 | 2026-08-18 | [We Could Smell Alien Life in a Spectrum](https://youtu.be/QRi6Dxq0hz0) | short | 32 | 0 | 0 | 0 | 0.3 | – | – | – |
 | 2026-08-17 | [Why This Alien World Looks Like a Giant Eye](https://youtu.be/OlwENQcY-jg) | short | 71 | 0 | 0 | 0 | 0.6 | – | – | – |
-| 2026-08-16 | [This Planet's Night Never Cools Down](https://youtu.be/tEOHYQbcgOw) | short | 18 | 0 | 0 | 0 | 0.2 | – | – | – |
+| 2026-08-16 | [This Planet's Night Never Cools Down](https://youtu.be/tEOHYQbcgOw) | short | 18 | 0 | 0 | 0 | 0.1 | – | – | – |
 | 2026-08-15 | [Three Suns in the Sky — Real Alien Worlds](https://youtu.be/MDvAKtmKauw) | short | 149 | 0 | 0 | 0 | 1.2 | – | – | – |
 | 2026-08-14 | [We Found Planets Made of Diamond](https://youtu.be/M-VN84HCNls) | short | 66 | 0 | 0 | 0 | 0.5 | – | – | – |
 | 2026-08-13 | [This Planet's Rain Is Molten Glass](https://youtu.be/SC2WGTl_V5Q) | short | 25 | 0 | 0 | 0 | 0.2 | – | – | – |
@@ -241,15 +245,14 @@ Studio reads for Shorts aired in the last 14 days. Stayed to watch: PASS 60%+, W
 
 | Short | Age | Studio views | Stayed | Verdict | Avg viewed | Verdict |
 |---|---:|---:|---:|---|---:|---|
-| [What If the Solar Wind Blew Earth's Atmosphere Into Space?](https://youtu.be/QEoYKIVvKBA) | 44 h (early) | 713 | 32.6% | MISS | 62.4% | WATCH |
-| [What Did New Horizons Discover Inside Pluto's Frozen Heart?](https://youtu.be/HuPpNmB61HE) | 2 d | 458 | 43.6% | MISS | 74.4% | PASS |
-| [How Many Geminids Can You See on December 13?](https://youtu.be/8A81QH9kNAA) | 3 d | 485 | 35.3% | MISS | 66.5% | WATCH |
-| [What Will the Night Sky Look Like When Gliese 710 Arrives?](https://youtu.be/lsOCcIYCud0) | 4 d | 1235 | 40.1% | MISS | 95.1% | PASS |
-| [Was Pluto a Frozen Fossil Where Nothing Changes?](https://youtu.be/fpc_Z3RkN_U) | 6 d | 431 | 33.2% | MISS | 70.5% | PASS |
-| [How Close Will Gliese 710 Come to the Sun?](https://youtu.be/BTuL_QBbEgY) | 8 d | 1300 | 35.4% | MISS | 173.4% | LOOP |
-| [What Happens When Earth's Magnetic Field Flips?](https://youtu.be/5qw8oW5Pwpc) | 9 d | 501 | 47.5% | WATCH | 75.8% | PASS |
-| [What Will NASA's Roman Telescope Reveal on Dec 7?](https://youtu.be/71tXqugE-AI) | 10 d | 283 | 30.0% | MISS | 116.4% | LOOP |
-| [Could You Survive Stepping Onto Saturn's Moon Titan?](https://youtu.be/BLCuJ4EKic4) | 11 d | 647 | 11.8% | MISS | 47.2% | MISS |
-| [Why Will Gliese 710's Comets Arrive After It Has Gone?](https://youtu.be/xvarZP2aYyE) | 13 d | 355 | 32.6% | MISS | 62.5% | WATCH |
+| [What If the Solar Wind Blew Earth's Atmosphere Into Space?](https://youtu.be/QEoYKIVvKBA) | 2 d | 713 | 32.6% | MISS | 62.4% | WATCH |
+| [What Did New Horizons Discover Inside Pluto's Frozen Heart?](https://youtu.be/HuPpNmB61HE) | 3 d | 458 | 43.6% | MISS | 74.4% | PASS |
+| [How Many Geminids Can You See on December 13?](https://youtu.be/8A81QH9kNAA) | 4 d | 485 | 35.3% | MISS | 66.5% | WATCH |
+| [What Will the Night Sky Look Like When Gliese 710 Arrives?](https://youtu.be/lsOCcIYCud0) | 5 d | 1235 | 40.1% | MISS | 95.1% | PASS |
+| [Was Pluto a Frozen Fossil Where Nothing Changes?](https://youtu.be/fpc_Z3RkN_U) | 7 d | 431 | 33.2% | MISS | 70.5% | PASS |
+| [How Close Will Gliese 710 Come to the Sun?](https://youtu.be/BTuL_QBbEgY) | 9 d | 1300 | 35.4% | MISS | 173.4% | LOOP |
+| [What Happens When Earth's Magnetic Field Flips?](https://youtu.be/5qw8oW5Pwpc) | 10 d | 501 | 47.5% | WATCH | 75.8% | PASS |
+| [What Will NASA's Roman Telescope Reveal on Dec 7?](https://youtu.be/71tXqugE-AI) | 11 d | 283 | 30.0% | MISS | 116.4% | LOOP |
+| [Could You Survive Stepping Onto Saturn's Moon Titan?](https://youtu.be/BLCuJ4EKic4) | 12 d | 647 | 11.8% | MISS | 47.2% | MISS |
 
-Stayed to watch: 0 of 10 judged Shorts at 60%+. Average viewed: 6 of 10 at 70%+.
+Stayed to watch: 0 of 9 judged Shorts at 60%+. Average viewed: 6 of 9 at 70%+.
