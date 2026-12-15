@@ -556721,9 +556721,14 @@
           "at": "2026-12-15T05:52Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J6002-sync codex/J6003-merge"
+        },
+        {
+          "at": "2026-12-15T06:08Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-15T09:30:00Z"
         }
       ],
-      "remaining_action": "Publish the approved local merge through Claude Code and confirm it on main",
+      "remaining_action": "Await J6006 publication and elected Chief confirmation of the merged review",
       "for": "codex",
       "kind": "chief",
       "plain": "Repairs the rules check and reviews the Pluto shot review for merging",
@@ -556743,9 +556748,9 @@
         "OWB:034"
       ],
       "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6002-sync codex/J6003-merge",
-        "check_at": "2026-12-15T11:52:42+00:00"
+        "type": "dependency",
+        "condition": "J6004 review upholds existing approval #7725129471. Await J6006 authorised local-merge publication and verified PR 2018/2017 merged on main, then elected Chief confirms deliverable before closing J6003, J6002 and J5976. No media approval.",
+        "check_at": "2026-12-15T09:30:00Z"
       }
     },
     {
