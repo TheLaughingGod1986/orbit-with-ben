@@ -55,6 +55,11 @@ requires a separately scoped job with the existing live guards. Nothing needs Be
 
 ## Session checks
 
+This jobs-only ruling triggers no configured pull-request workflow. Chief permits
+its ordinary local role-identity merge with an empty check rollup after the email
+ratchet (8 tests), private-network gate (5 tests) and whitespace check pass. This
+is only a check-scope exception for this ruling; no failed or pending gate is waived.
+
 All three repositories pulled successfully. WW2 has no root AGENTS.md in its current
 checkout; its channel rules were read. Audio and moving-video capability were not
 claimed. The existing scratch offloader was observed running; no second copy was
