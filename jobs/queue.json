@@ -560146,9 +560146,14 @@
           "at": "2026-12-15T13:25Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: live submit fail-closed BEFORE Create (0 creates, 0 credits, balance 9980 unchanged). Cause: the clean guide c010a113 was not in the Flow library, so attaching it uploaded a new gallery tile (abbbfe16, label J5946_guide_clean_P3_08b_c010a113.png) after the pre_ids snapshot and the stale-tile guard refused. recovery_check now stops any rerun (attempt.json + pre_ids.json present) = Chief call. Proposal: one fresh submit, same driver/refs, new evidence dir, run-1 traces kept (guide now in library). Driver: 13 functions AST-identical to 9822355d, dry run passed. HOS draft PR #1139; kit ~/_desk/J6044"
+        },
+        {
+          "at": "2026-12-15T13:34Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-16T13:30:00Z"
         }
       ],
-      "remaining_action": "Parked for Chief: rerun decision after the fail-closed guard stop",
+      "remaining_action": "Await the separately scoped replacement and its independent acceptance",
       "for": "claudecode",
       "kind": "image",
       "plain": "Create the revised surgery announcement picture for the anaesthesia film",
@@ -560169,7 +560174,12 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "J6045 resolved the pre-Create abort; J6046 must produce a replacement with independent non-producer review and separate elected-Chief image acceptance. Preserve first-attempt evidence and HOS draft 1139.",
+        "check_at": "2026-12-16T13:30:00Z"
+      }
     },
     {
       "id": "J6045",
