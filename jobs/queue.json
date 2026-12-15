@@ -559621,9 +559621,14 @@
           "at": "2026-12-15T12:02Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-15T12:03Z",
+          "by": "claudecode",
+          "what": "step 3 of 3 done: 14 Dec audit no change; WW2:017 still 3/6; wait --recheck J6038 recorded (d38ad21)"
         }
       ],
-      "remaining_action": "Checking whether WW2:017 has a 6/6 Chief score decision",
+      "remaining_action": "Done: condition unmet, J3559 waits to Mon 21 Dec",
       "kind": "review",
       "recheck_of": "J3559",
       "mini_only": true,
@@ -559638,16 +559643,20 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-15T12:02Z",
+        "at": "2026-12-15T12:03Z",
         "by": "claudecode",
         "plan": [
           "Read J3559 history",
           "Check re-score and 6/6 decision",
           "Record wait or reopen"
-        ]
-      }
+        ],
+        "note": "14 Dec audit no change; WW2:017 still 3/6; wait --recheck J6038 recorded (d38ad21)"
+      },
+      "taskKeys": [
+        "WW2:017"
+      ]
     },
     {
       "id": "J6039",
