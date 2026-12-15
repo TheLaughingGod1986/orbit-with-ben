@@ -550442,6 +550442,11 @@
           "at": "2026-12-15T06:00Z",
           "by": "relay",
           "what": "condition verification queued: J6005"
+        },
+        {
+          "at": "2026-12-15T06:03Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-15T12:00:00Z"
         }
       ],
       "remaining_action": "Await J5941 P3:08b v02 start still and its independent non-producer Chief review, then close J5924 upon acceptance",
@@ -550466,10 +550471,12 @@
         "HOS:011"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Waiting for bounded P3:08b v02 follow-up J5941 (commissioned after elected acting-Chief FIX ruling on J5924 / HOS PR #1100 merged at 24b435ed930512687d39c9b411bbe3b54d3c32d7) and its independent non-producer Chief acceptance.",
-        "check_at": "2026-12-15T07:00:31+00:00",
-        "recheck_task": "J6005"
+        "type": "input",
+        "condition": "NOT MET (J6005, 06:05Z 15 Dec): J5941 (P3:08b v02, draft HOS PR #1105) was CANCELLED 14 Dec 23:00Z without acceptance; chain superseded by v03 J5943 (cancelled, PR #1107), v04 J5945 (cancelled; Chief FIX PR #1110 merged) and v05 pure-PIL guide + prompt J5946 (done, draft HOS PR #1111 open, no independent review job queued, no v05 Create yet). Waiting for an independently accepted P3:08b start still from the v05 chain (or a Chief ruling that closes/supersedes J5924); Chief should repoint this hold to the v05 chain.",
+        "check_at": "2026-12-15T12:00:00Z",
+        "last_recheck": "J6005",
+        "checked_at": "2026-12-15T06:03:56+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
