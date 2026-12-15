@@ -554514,9 +554514,14 @@
           "at": "2026-12-15T06:43Z",
           "by": "relay",
           "what": "condition verification queued: J6014"
+        },
+        {
+          "at": "2026-12-15T06:54Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-15T09:00:00Z"
         }
       ],
-      "remaining_action": "Wait for the offline attribution repair and its independent acceptance",
+      "remaining_action": "Obtain independent review and separate acceptance of the delivered offline repair",
       "kind": "assembly",
       "plain": "Finish the monument picture instructions and prepare the guarded image tool",
       "progress": {
@@ -554537,9 +554542,11 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "J6008 FIX accepts independent J5978: J6009 offline quarantine correction, J6010 non-producer review and J6011 separate non-producer Chief acceptance/publication required; J5972 remains incomplete. No arming or Create authority.",
-        "check_at": "2026-12-15T07:43:14+00:00",
-        "recheck_task": "J6014"
+        "condition": "J6009 delivered HOS draft PR1133 at 2e55b5732dcca9113954ebcc47afe7e368aa079f, still OPEN and unmerged. J6010 independent non-producer review and J6011 separate Chief acceptance/publication remain open. J6008 FIX remains in force; J5972 incomplete. No arming or Create authority.",
+        "check_at": "2026-12-15T09:00:00Z",
+        "last_recheck": "J6014",
+        "checked_at": "2026-12-15T06:54:48+00:00",
+        "checked_by": "codex"
       }
     },
     {
