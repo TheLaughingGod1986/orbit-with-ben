@@ -553522,9 +553522,14 @@
           "at": "2026-12-15T01:52Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T01:52Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Packaging panel (gemini): J5819 Jupiter and Andromeda thumbnail B candidates",
+      "remaining_action": "Inspecting Jupiter and Andromeda live A, candidate B, prior Andromeda A_v02, and phone168_badge.png",
       "for": "gemini",
       "kind": "review",
       "model": "gemini-argon",
@@ -553534,9 +553539,16 @@
         "of": 3,
         "at": "2026-12-15T01:52Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect all 6 thumbnails and 168x94 badge sheet",
+          "Score grade metrics and write gemini.md critique",
+          "Commit gemini.md from clean worktree and finish J5965"
+        ]
+      },
+      "taskKeys": [
+        "OWB:020",
+        "OWB:019"
+      ]
     },
     {
       "id": "J5966",
