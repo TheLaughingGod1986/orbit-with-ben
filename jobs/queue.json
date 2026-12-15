@@ -557366,21 +557366,27 @@
           "at": "2026-12-15T07:07Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-15T07:09Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Read exact repair and independent Gemini review; original 11 offline tests pass, repaired 30-test suite running; main-based repair PR carries the stacked preparation."
         }
       ],
-      "remaining_action": "Check the repaired image safety checks and independent evidence",
+      "remaining_action": "Verify and publish the reviewed offline preparation",
       "kind": "chief",
       "plain": "Decide whether the repaired surgery image safety checks are ready",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-15T07:07Z",
+        "at": "2026-12-15T07:09Z",
         "by": "codex",
         "plan": [
           "Check repair and independent review",
           "Decide and publish preparation",
           "Record outcome and remaining holds"
-        ]
+        ],
+        "note": "Read exact repair and independent Gemini review; original 11 offline tests pass, repaired 30-test suite running; main-ba"
       },
       "taskKeys": [
         "HOS:011"
