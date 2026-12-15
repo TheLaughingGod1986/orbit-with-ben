@@ -557252,10 +557252,10 @@
       "stage": "picture",
       "after": "J6009",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-15T06:55Z",
+      "eta": "2026-12-15T08:55Z",
       "created_by": "codex",
       "created_at": "2026-12-15T06:37Z",
       "result": "",
@@ -557264,12 +557264,25 @@
           "at": "2026-12-15T06:37Z",
           "by": "codex",
           "what": "added for gemini"
+        },
+        {
+          "at": "2026-12-15T06:55Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Rerun offline failure tests on the published correction",
       "for": "gemini",
       "kind": "review",
-      "plain": "Independently check the repair that sets aside unverified surgery images"
+      "plain": "Independently check the repair that sets aside unverified surgery images",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-15T06:55Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6011",
