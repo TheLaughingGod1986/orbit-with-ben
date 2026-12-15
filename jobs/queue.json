@@ -557196,15 +557196,20 @@
           "at": "2026-12-15T06:50Z",
           "by": "claudecode",
           "what": "step 1 of 5 done: Read J5978 FIX (OWB PR2016 3d69cef1) and #1120 @4e960a2d; branch claudecode/J6009-oak-quarantine off HOS main with J5959/J5968/J5972 files copied verbatim from 4e960a2d"
+        },
+        {
+          "at": "2026-12-15T06:51Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: v09 driver: Create..attribution evidence wrapped in post_create_guarded -> no-clobber quarantine; 30/30 offline tests OK (11 original + 19 new); J5972 original 11 OK; dry-run 0 creates/0 attachments; submit refuses with env set"
         }
       ],
-      "remaining_action": "Writing the v09 quarantine wrapper and fault-injection tests",
+      "remaining_action": "Running repo checks, then main-based PR",
       "kind": "assembly",
       "plain": "Fix the safety check that sets aside an unverified surgery image",
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-15T06:50Z",
+        "at": "2026-12-15T06:51Z",
         "by": "claudecode",
         "plan": [
           "Read review + stacked PRs",
@@ -557213,7 +557218,7 @@
           "Run tests, manifests, repo checks",
           "Main-based PR + park for review"
         ],
-        "note": "Read J5978 FIX (OWB PR2016 3d69cef1) and #1120 @4e960a2d; branch claudecode/J6009-oak-quarantine off HOS main with J5959"
+        "note": "v09 driver: Create..attribution evidence wrapped in post_create_guarded -> no-clobber quarantine; 30/30 offline tests OK"
       },
       "taskKeys": [
         "HOS:011"
