@@ -557596,9 +557596,14 @@
           "at": "2026-12-15T08:02Z",
           "by": "relay",
           "what": "condition verification queued: J6021"
+        },
+        {
+          "at": "2026-12-15T08:07Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-15T14:00:00Z"
         }
       ],
-      "remaining_action": "After J6012/J5226 merges 9YeKm3e2xto 48h (12-13 Dec PT) Studio numbers into READS.md and board.json, run the Field Order History rules review and open a ww2-channel PR",
+      "remaining_action": "After the dated Mosquito analytics are reviewed and merged, review the channel rules",
       "due": "2026-12-15T05:00:31Z",
       "kind": "review",
       "plain": "Update the channel's rules from what De Havilland Mosquito: Why It Was Made of Wood's first two days taught us",
@@ -557623,10 +557628,12 @@
         ]
       },
       "hold": {
-        "type": "dependency",
-        "condition": "J6012 (Field Order History analytics read 9YeKm3e2xto 48h, claimed by codex at 06:45Z; sibling J5226 PR #2002 date-held to 07:30Z) must finish and merge the dated 2026-12-12..13 Pacific 48h Studio read onto origin/main: channels/ww2/05_Analytics/READS.md 48h row still reads impressions/CTR 'pending' ('No matching dated Studio read') and board.json has impressions/ctr/newViewers/returningViewers/testCompare null. Brief says wait rather than guess.",
-        "check_at": "2026-12-15T09:02:17+00:00",
-        "recheck_task": "J6021"
+        "type": "input",
+        "condition": "J6021 verified 15 Dec: PR #2002 head 24351709e11f2a241ffa2ac341b39d324c9f6196 remains OPEN and unmerged. Its 12-13 Dec Pacific read has 50 impressions / 2.0% CTR, but origin/main READS.md still says pending and board.json impressions/ctr remain null. J6012 remains held pending Chief acceptance and merge of this dated read. Preserve unavailable audience/test fields with explicit reasons; never infer test state or replace newer metrics with the failed 06:47Z attempt. Recheck main after PR acceptance; do not repeat Studio collection.",
+        "check_at": "2026-12-15T14:00:00Z",
+        "last_recheck": "J6021",
+        "checked_at": "2026-12-15T08:07:30+00:00",
+        "checked_by": "codex"
       }
     },
     {
