@@ -104,6 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5966 | mini | open | – | – | review · Verify condition for J5729 |  |
 | J5967 | mini | open | – | – | review · Verify condition for J5819 |  |
 | J5968 | mini | claimed | claudecode | 2026-12-15T03:57Z | 011 picture · review · HOS 011 P4:09a: resolve continuity suffix and capital conflicts | J5962 |
+| J5969 | any | open (after J5968) | – | – | 011 picture · review · Review HOS 011 P4:09a prep correction v07 (J5968, HOS PR #1118): independent non-producer | J5968 |
 
 Recently finished:
 

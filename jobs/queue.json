@@ -1,5 +1,5 @@
 {
-  "next_id": 5969,
+  "next_id": 5970,
   "jobs": [
     {
       "id": "J0001",
@@ -553755,6 +553755,35 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J5969",
+      "title": "Review HOS 011 P4:09a prep correction v07 (J5968, HOS PR #1118): independent non-producer",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Independent non-producer Chief review of J5968 (HOS draft PR #1118, stacked on #1116): the corrected HOS 011 P4:09a continuity prompt prep v07, applying Chief ruling J5962 (FIX). The producer is claudecode, so **claudecode must not take this review**. Preparation review only: 0 Creates, 0 Flow attachments, 0 credits, GBP 0.\n\nReview these in `jobs/reviews/J5968/`: `PROMPTS_v07.json` (`df2e7061`), `CHECKS_v07.md` and `mkprompts_v07.py` (`9832595e`). Rerun from any directory: `python3 jobs/reviews/J5968/mkprompts_v07.py --nas-root \"<NAS>/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips\" --check`. It reads only the repository v06 manifest (sha pinned to `67144adc`) and the three NAS images (re-hashed), and checks that the committed manifest is byte-identical.\n\nCheck:\n1. **C2.** Suffix sentence 1 is exactly the J5962 wording. Sentences 2–3 are byte-for-byte from `15a9bea3`. The new suffix is `1c0ad477`, recorded as not verbatim J5737.\n2. **C5.** The exact sentence sits immediately before \"Build it from the top down.\" and is the only prompt change from v06. Prompt is `a93c5847`.\n3. **C1/C3/C4.** Continuity lock `ca602071` is re-derived and asserted. Guide `e20b07f6` is unchanged. The C4 removals are still absent.\n4. **Oak.** Criterion 7 reads \"autumn oak leaves\" again. The sent prompt keeps \"autumn leaves\", as v05/v06 did, because J5962 authorised only the C2/C5 wording. Rule whether \"oak\" should also go into the sent prompt (a one-word change).\n5. **Slot references.** The 14 image-slot references in resolved prompt `4ee514e5` match the order f622d648 / cdb8b421 / e20b07f6.\n\nRule: accept the prep (which opens the way for a separate Chief-authorised one-attempt, zero-credit v07 Create job), or FIX. This review is not a Create authorisation. Keep PRs #1113, #1116 and #1118 unmerged until you rule. All J5962 holds stay in force: accepted P5:07b/P4:08a/P5:15a, status.json, stage holds, J5717/J5729/J5924/J5668/J5669/J5678/J4643/J4644, and Ben's watch. Never attach v04 fd8b27fd, v05 5d43fec6, v06 c1b1d304, labelled guides or archive photos.\n",
+      "ref": "J5968",
+      "film": "011",
+      "stage": "picture",
+      "after": "J5968",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-15T02:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T02:00Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Review HOS 011 P4:09a prep correction v07 (J5968, HOS PR #1118): independent non-producer",
+      "kind": "review",
+      "plain": "Independent check of the corrected prompt preparation for one HOS 011 still; no images made"
     }
   ],
   "focus": [
