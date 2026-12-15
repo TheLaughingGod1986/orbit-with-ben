@@ -560192,13 +560192,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-15T13:31Z",
-      "eta": "2026-12-15T15:31Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-15T13:29Z",
-      "result": "",
+      "result": "ACCEPT separately scoped fresh attempt J6046 after verified J6044 pre-Create abort. Nine receipt checks and 13 guard AST matches; 13 privacy tests pass. Decision PR 2023 merged 4eb242f183. J6044/J5924 and all image/film-watch holds remain; no spend or generation.",
       "history": [
         {
           "at": "2026-12-15T13:29Z",
@@ -560229,6 +560229,11 @@
           "at": "2026-12-15T13:35Z",
           "by": "codex",
           "what": "step 3 of 3 done: OWB PR 2023 merged as 4eb242f183 with zero privacy matches; 13 local privacy tests pass; J6046 queued and J6044 dependency hold recorded."
+        },
+        {
+          "at": "2026-12-15T13:35Z",
+          "by": "codex",
+          "what": "done: ACCEPT separately scoped fresh attempt J6046 after verified J6044 pre-Create abort. Nine receipt checks and 13 guard AST matches; 13 privacy tests pass. Decision PR 2023 merged 4eb242f183. J6044/J5924 and all image/film-watch holds remain; no spend or generation."
         }
       ],
       "remaining_action": "Recovery decision complete; replacement attempt is queued for Claude Code",
@@ -560250,7 +560255,8 @@
         ],
         "note": "OWB PR 2023 merged as 4eb242f183 with zero privacy matches; 13 local privacy tests pass; J6046 queued and J6044 dependen"
       },
-      "urgent": 4
+      "urgent": 4,
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2023"
     },
     {
       "id": "J6046",
