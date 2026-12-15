@@ -562357,13 +562357,13 @@
       "stage": "picture",
       "after": "J6071",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-15T17:31Z",
-      "eta": "2026-12-15T19:31Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-15T16:30Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J6072-chief codex/J6072-proposal-decision",
       "history": [
         {
           "at": "2026-12-15T16:30Z",
@@ -562394,6 +562394,11 @@
           "at": "2026-12-15T17:34Z",
           "by": "codex",
           "what": "step 3 of 3 done: Documentation FIX committed c4af9fd9 on codex/J6072-proposal-decision; all checks PASS; automatic review refused push, using required Claude Code publication handoff."
+        },
+        {
+          "at": "2026-12-15T17:34Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J6072-chief codex/J6072-proposal-decision"
         }
       ],
       "remaining_action": "Publish the finished Chief ruling through Claude Code",
@@ -562414,7 +562419,12 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6072-chief codex/J6072-proposal-decision",
+        "check_at": "2026-12-15T23:34:34+00:00"
+      }
     },
     {
       "id": "J6073",
