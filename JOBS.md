@@ -108,7 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6044 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 P3:08b v05: one guarded zero-credit start still | HOS PR 1138 / J6042 |
 | J6046 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 P3:08b v05: separately scoped guarded still after pre-Create abort | J6045 / OWB PR 2023 / HOS PR 1139 |
 | J6049 | any | open (after J6048) | – | – | 011 picture · chief · HOS 011 P3:08b: resolve v05 visual FIX after independent review |  |
-| J6050 | mini | open | – | – | for claudecode · assembly · Publish J6046 Chief review from completed Codex branch |  |
+| J6050 | mini | claimed | claudecode | 2026-12-15T15:57Z | for claudecode · assembly · Publish J6046 Chief review from completed Codex branch |  |
 | J6051 | any | open | – | – | 011 picture · chief · HOS 011 P3:08b v05 still (J6046, HOS #1140): elected-Chief image decision after J6048 review | J6046 / J6048 / HOS PR 1140 / OWB PR 2024 |
 | J6052 | mini | open | – | – | review · Verify condition for J6046 |  |
 
