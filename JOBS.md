@@ -102,6 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5938 | mini | blocked | gemini | – | studio · OWB sleep film (13q4_EoLEN4): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5936 Step 2) | J5936 |
 | J5953 | mini | claimed | claudecode | 2026-12-15T02:36Z | 011 picture · for claudecode · image · HOS 011 P4:09a v06: one zero-credit still from accepted J5932 guide | J5932 |
 | J5955 | mini | open | – | – | for claudecode · assembly · J5932 publication via Claude Code |  |
+| J5956 | any | open | – | – | 011 picture · review · Review HOS 011 P4:09a v06 still (J5953, HOS PR #1113): independent non-producer | J5953 |
 
 Recently finished:
 
