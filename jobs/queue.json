@@ -552113,9 +552113,14 @@
           "at": "2026-12-15T00:11Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T00:11Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Privacy-review and publish J5948's commit, then park the PR for merge",
+      "remaining_action": "Check the branch, review its diff for privacy, push and open a pull request",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "owb@19fafbd0b4",
@@ -552125,8 +552130,11 @@
         "of": 3,
         "at": "2026-12-15T00:11Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check job and branch",
+          "Privacy review of whole diff",
+          "Push, open PR, park for Chief"
+        ]
       }
     }
   ],
