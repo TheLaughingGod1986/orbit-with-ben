@@ -556768,15 +556768,20 @@
           "at": "2026-12-15T05:59Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-15T05:59Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: J6003 blocked (not cancelled); 67c04e264c not on origin or in any PR. Full diff vs main: 6 files, +542; J5976 review, evidence JSON, scoped ESO credit rules exception; no email, ids, tokens, money or private hosts"
         }
       ],
-      "remaining_action": "Check J6003 and whether the commit is already published",
+      "remaining_action": "Push the branch and open the PR, then park for Chief",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "owb@67c04e264c",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
         "at": "2026-12-15T05:59Z",
         "by": "claudecode",
@@ -556784,8 +556789,12 @@
           "Check J6003 + commit state",
           "Privacy review of full diff",
           "Push, open PR, park for Chief"
-        ]
-      }
+        ],
+        "note": "J6003 blocked (not cancelled); 67c04e264c not on origin or in any PR. Full diff vs main: 6 files, +542; J5976 review, ev"
+      },
+      "taskKeys": [
+        "OWB:034"
+      ]
     }
   ],
   "focus": [
