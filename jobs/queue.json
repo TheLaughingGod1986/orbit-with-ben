@@ -1,5 +1,5 @@
 {
-  "next_id": 6005,
+  "next_id": 6006,
   "jobs": [
     {
       "id": "J0001",
@@ -550437,6 +550437,11 @@
           "at": "2026-12-14T22:27Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-15T06:00:00Z"
+        },
+        {
+          "at": "2026-12-15T06:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J6005"
         }
       ],
       "remaining_action": "Await J5941 P3:08b v02 start still and its independent non-producer Chief review, then close J5924 upon acceptance",
@@ -550463,7 +550468,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Waiting for bounded P3:08b v02 follow-up J5941 (commissioned after elected acting-Chief FIX ruling on J5924 / HOS PR #1100 merged at 24b435ed930512687d39c9b411bbe3b54d3c32d7) and its independent non-producer Chief acceptance.",
-        "check_at": "2026-12-15T06:00:00Z"
+        "check_at": "2026-12-15T07:00:31+00:00",
+        "recheck_task": "J6005"
       }
     },
     {
@@ -556805,6 +556811,37 @@
       "taskKeys": [
         "OWB:034"
       ]
+    },
+    {
+      "id": "J6005",
+      "title": "Verify condition for J5924",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5924: Waiting for bounded P3:08b v02 follow-up J5941 (commissioned after elected acting-Chief FIX ruling on J5924 / HOS PR #1100 merged at 24b435ed930512687d39c9b411bbe3b54d3c32d7) and its independent non-producer Chief acceptance.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5924 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-15T06:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T06:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await J5941 P3:08b v02 start still and its independent non-producer Chief review, then close J5924 upon acceptance",
+      "kind": "review",
+      "recheck_of": "J5924",
+      "due": "2026-12-15T07:00:31+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
