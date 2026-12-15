@@ -555320,20 +555320,30 @@
           "at": "2026-12-15T03:38Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T03:38Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Independent review of the stopped archive sweep repair proposal",
+      "remaining_action": "Reading HOS PR 1122 and J4981/J5926 evidence",
       "for": "claudecode",
       "kind": "review",
       "model": "mini-claude-opus-5-5",
       "plain": "Independently check the archive copy repair before any work resumes",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-15T03:38Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read PR 1122 and evidence",
+          "Rerun synthetic tests",
+          "Audit guards and plan",
+          "Write review PR",
+          "Request Chief decision"
+        ]
       }
     }
   ],
