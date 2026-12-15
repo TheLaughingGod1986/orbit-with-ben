@@ -108,6 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6058 | any | claimed | codex | 2026-12-15T18:28Z | 011 picture · chief · HOS 011 P3:08b v06 offline proposal Chief decision |  |
 | J6062 | mini | blocked | – | – | review · Field Order History: St Nazaire drop-off read once Studio shows its retention curve |  |
 | J6070 | any | open | – | – | 011 picture · review · HOS 011 P3:08b corrected offline proposal after J6058 FIX |  |
+| J6071 | any | open (after J6070) | – | – | 011 picture · review · HOS 011 independent review of J6058 corrected proposal |  |
 
 Recently finished:
 
