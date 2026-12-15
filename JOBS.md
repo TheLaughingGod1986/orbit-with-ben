@@ -105,10 +105,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6025 | cloud | open | – | – | 011 topic · review · WW2 011 Mustang: record overdue topic and lane re-score | J6023 |
 | J6026 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6033 | mini | open (after J3739) | – | – | for gemini · review · Accidental Inventions Shorts: independent listen to the retaken voice-overs (length 16-19 s) |  |
-| J6037 | mini | claimed | claudecode | 2026-12-15T13:13Z | review · Verify condition for J5989 |  |
 
 Recently finished:
 
+- J6037 done: Verify condition for J5989 (done)
 - J6036 done: Verify condition for J5302 (done)
 - J6035 done: Verify condition for J4659 (done)
 - J6034 done: Verify condition for J5066 (done)
@@ -118,4 +118,3 @@ Recently finished:
 - J6029 done: Verify condition for J6002 (Condition MET recorded; Chief (claude) closed J6002, J6003, J6004 and this verifier.)
 - J6028 done: Verify condition for J5976 (Condition MET recorded; Chief (claude) closed J5976, J6002 and this verifier.)
 - J6027 done: HOS 137: independent non-producer Chief decision on voice evidence and Shorts repair (Chief (claude) independent non-producer ruling HOS 02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/02_Voiceover/CHIEF_VO_RULING_J6027.md. HOS PRs #1029 and #1030 merged as evidence (HOS main b54d417d). Long Parts 01-05 v01 KEEP; their vo_check FAILs are number/date normalisation false positives confirmed by the J5566 native-audio review; not waived: J6032 repairs the checker and re-runs it, and the VO PASS takes effect on a clean re-run (Åke accepted by name). Shorts S01/S02 retake reopened on J3739 (max two takes each; 0.30 s pause-tighten fallback for these two only); independent listen J6033 (gemini).)
-- J6024 done: Verify condition for J5972 (J5972 condition MET: PR1133 @2e55b573 merged (6a8c6e28), J6010 ACCEPT (PR1134 merged), J6011 ACCEPT (PR1135 merged 690b5190 on HOS main). Recheck recorded on J5972 hold (wait --type input --recheck J6024). Reopen is Chief-only: Chief to run jobs.py reopen J5972 then close it. No Create/credit authority granted.)
