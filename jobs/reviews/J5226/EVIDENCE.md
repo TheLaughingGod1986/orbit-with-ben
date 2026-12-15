@@ -22,7 +22,9 @@ No External or Other rows: stored null with missing reasons. Channel pages has n
 ## YouTube search terms (12-13 Dec Pacific)
 5 search views; Studio itemizes 3 (1 view each): "carpenters reaction", "cl 415", "the carpenters reaction". 2 views not itemized. None of the three is a Mosquito query.
 
-## Import status: NOT YET IMPORTED
-`field-order-studio-import.ts` refused: "Studio reporting period does not match API detail; nothing written". `channels/ww2/05_Analytics/detail.json` is `through: 2026-12-12` with no 48h window for 9YeKm3e2xto yet. The 15 Dec daily snapshot (about 06:45Z) should add it. Then run, in a worktree of this branch:
-`cd 07_Content-Ops && npx tsx scripts/field-order-studio-import.ts ../jobs/reviews/J5226/studio_read_9YeKm3e2xto_48h_2026-12-14.json`
-If the snapshot's 48h dates are 12-13 Dec, the import should go through unchanged.
+## Import status: IMPORTED (15 Dec 2026)
+- 15 Dec 06:43Z snapshot: `detail.json` now has the 48h window 2026-12-12..13 for 9YeKm3e2xto.
+- The 14 Dec read (readAt 17:19Z) was then refused as "Stale Studio read": an automated 15 Dec 06:47Z read had stored this window all-null ("Configured Studio browser failed CHANNEL_ID verification"), and the importer keeps the newer readAt.
+- So the window was re-read, not edited: same tab, same `time_period`, CHANNEL_ID asserted, 15 Dec 07:36:33Z (traffic source) and 07:37:30Z (search terms). Dumps: `studio_traffic_source_12-13_reread.txt`, `studio_search_terms_12-13_reread.txt`.
+- Re-read figures match 14 Dec for every imported field (50 impr / 2.0%; search 44 / 2.3%; suggested, browse, channel pages 2 / 0%; same 3 search terms). Only change: Suggested now shows no views (14 Dec: 1); Direct or unknown 5 (14 Dec: 4). Views are not imported.
+- Imported `studio_read_9YeKm3e2xto_48h_2026-12-15.json` with `cd 07_Content-Ops && npx tsx scripts/field-order-studio-import.ts ../jobs/reviews/J5226/studio_read_9YeKm3e2xto_48h_2026-12-15.json`; `studio_read.json`, `board.json`, `READS.md` rebuilt. The 14 Dec file stays as evidence.
