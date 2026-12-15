@@ -555747,16 +555747,21 @@
           "at": "2026-12-15T05:07Z",
           "by": "codex",
           "what": "step 3 of 4 done: 96 synthetic/regression tests, 67 accepted preflight checks, required repository checks, email ratchet and diff checks pass. The branch is based on main and adds only J5989; controller integration and supervisor remain explicitly gated."
+        },
+        {
+          "at": "2026-12-15T05:08Z",
+          "by": "codex",
+          "what": "step 4 of 4 done: Published self-contained HOS PR 1131 at 1e0585b7; fresh Gemini review queued as J5998. 96 tests, 67 preflight checks and required repository checks pass. No live archive work or hold release."
         }
       ],
-      "remaining_action": "Publishing the checked unified proposal and requesting Gemini review",
+      "remaining_action": "Waiting for Gemini independent review and Claude acceptance",
       "for": "codex",
       "kind": "assembly",
       "plain": "Fixing the archive copy proposal so Mac metadata is verified safely",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-15T05:07Z",
+        "at": "2026-12-15T05:08Z",
         "by": "codex",
         "plan": [
           "Read Chief fix ruling and independent findings",
@@ -555764,7 +555769,7 @@
           "Run adversarial and repository checks",
           "Publish and queue fresh independent review"
         ],
-        "note": "96 synthetic/regression tests, 67 accepted preflight checks, required repository checks, email ratchet and diff checks p"
+        "note": "Published self-contained HOS PR 1131 at 1e0585b7; fresh Gemini review queued as J5998. 96 tests, 67 preflight checks and"
       }
     },
     {
