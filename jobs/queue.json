@@ -558383,9 +558383,14 @@
           "at": "2026-12-15T09:03Z",
           "by": "codex",
           "what": "step 0 of 3 done: Claimed condition verification only; no upload, schedule or spend authorization."
+        },
+        {
+          "at": "2026-12-15T09:04Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Read J4938 approval history and J5900: accepted v02e remains the recorded master; upload still requires fresh 6/6 topic score and a new slot."
         }
       ],
-      "remaining_action": "Check whether the Mustang film has the required fresh topic score",
+      "remaining_action": "Check the Mustang scorecard and dated lane evidence",
       "kind": "review",
       "recheck_of": "J4938",
       "due": "2026-12-10T18:00:00+00:00",
@@ -558399,16 +558404,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-15T09:03Z",
+        "at": "2026-12-15T09:04Z",
         "by": "codex",
         "plan": [
           "Read the hold and prior evidence",
           "Check the required re-score",
           "Record the result and close this check"
         ],
-        "note": "Claimed condition verification only; no upload, schedule or spend authorization."
+        "note": "Read J4938 approval history and J5900: accepted v02e remains the recorded master; upload still requires fresh 6/6 topic "
       },
       "taskKeys": [
         "WW2:011"
