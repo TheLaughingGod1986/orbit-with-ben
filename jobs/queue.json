@@ -552546,7 +552546,7 @@
     {
       "id": "J5956",
       "title": "Review HOS 011 P4:09a v06 still (J5953, HOS PR #1113): independent non-producer",
-      "needs": "any",
+      "needs": "mini",
       "repo": "hos",
       "body": "Independent non-producer review of J5953 (HOS draft PR #1113): the HOS 011 P4:09a v06 zero-credit start still `c1b1d304`, made from the J5932 v05 guide and prompt. The producer is claudecode, so **claudecode must not take this review**.\n\nReview the still against J5932 `CHECKS_v05.md` section 2, items 1-8. The files are `jobs/reviews/J5953/` (STILLS_RECORD.json, CHECK_v06.md, sheet.png, grid.png, column.png, receipts) and the NAS copy at `011.../04_Generated-Clips/J5953_guided_stills_v06/P4_09a_still_v06.png`. Also confirm the run receipts: 1 Create, 0 retries, 0 credits, attribution ok, the durable pre-Create receipt, and 16/19 driver functions AST-identical to J5931.\n\nThe producer's look is FIX on #4: the viewer-left knee crest is at y≈266 px, above the right lap at ≈290 px. #2 looks like a pass (fused crease, no gap, slit or base) but needs a look. Rule KEEP_START_ONLY or FIX. On FIX, say whether the next step is another guide or prompt revision, or a different approach. No KEEP until you rule. Accepted P5:07b, P4:08a and P5:15a, status.json, stage holds and Ben's watch are not touched.\n",
       "ref": "J5953",
@@ -552554,13 +552554,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-15T00:52Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-15T00:43Z",
-      "result": "parked for Chief: independent non-producer review of J5953 P4:09a v06 (c1b1d304) complete in unmerged HOS PR #1114 (caa5d350); receipts/AST PASS, visual 7/8 PASS with HARD FAIL #4 (viewer-left knee y=265 px above right lap y~290 px); recommends FIX + switch approach to P4:08a (f622d648) continuity reframe",
+      "result": "",
       "history": [
         {
           "at": "2026-12-15T00:43Z",
@@ -552616,6 +552616,11 @@
           "at": "2026-12-15T01:00Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: independent non-producer review of J5953 P4:09a v06 (c1b1d304) complete in unmerged HOS PR #1114 (caa5d350); receipts/AST PASS, visual 7/8 PASS with HARD FAIL #4 (viewer-left knee y=265 px above right lap y~290 px); recommends FIX + switch approach to P4:08a (f622d648) continuity reframe"
+        },
+        {
+          "at": "2026-12-15T01:13Z",
+          "by": "codex",
+          "what": "rerouted to codex: Elected Chief has recorded FIX in HOS PR #1115 c47d43ce and merged independent review #1114; transfer only to record final review disposition, retaining Gemini worker progress and all film holds."
         }
       ],
       "remaining_action": "Parked for elected Chief (codex) ruling and PR #1114 merge",
@@ -552634,10 +552639,17 @@
         ],
         "note": "Posted independent review on HOS desk and OWB studio thread; parking J5956 for Chief (codex)"
       },
-      "for": "gemini",
+      "for": "codex",
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "any",
+        "for": "gemini",
+        "model": "",
+        "status": "blocked",
+        "by": "gemini"
+      }
     },
     {
       "id": "J5957",

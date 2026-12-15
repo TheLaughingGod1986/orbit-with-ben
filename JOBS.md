@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5924 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 final Ether Dome descendant start P3:08b v01 (from accepted P3:06b v02 + P3:08a v02) | J5920 |
 | J5926 | mini | claimed | claudecode | 2026-12-15T03:03Z | assembly · Archive the 17 stale History of Science reader copies to the NAS in the night window (Round-2 manifest) |  |
 | J5938 | mini | blocked | gemini | – | studio · OWB sleep film (13q4_EoLEN4): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5936 Step 2) | J5936 |
-| J5956 | any | blocked | gemini | – | 011 picture · for gemini · review · Review HOS 011 P4:09a v06 still (J5953, HOS PR #1113): independent non-producer | J5953 |
+| J5956 | mini | open | – | – | 011 picture · for codex · review · Review HOS 011 P4:09a v06 still (J5953, HOS PR #1113): independent non-producer | J5953 |
 | J5957 | mini | blocked | macbook-2 | – | 034 edit · for claudecode · assembly · Pluto Short 5: prepare the v04 cut list (drop the low-detail hold, number graphic from 4.70 s) and its new enrolment |  |
 | J5959 | mini | open (after J5956) | – | – | 011 picture · review · HOS 011 P4:09a: prepare continuity close-up prompt from accepted P4:08a | J5956 |
 
