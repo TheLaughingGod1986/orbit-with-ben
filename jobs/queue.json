@@ -1,5 +1,5 @@
 {
-  "next_id": 6048,
+  "next_id": 6049,
   "jobs": [
     {
       "id": "J0001",
@@ -560416,6 +560416,36 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J6048",
+      "title": "HOS 011 P3:08b v05 still (J6046, HOS #1140): independent non-producer review",
+      "needs": "gemini",
+      "repo": "hos",
+      "body": "Independent non-producer review of J6046 (HOS draft PR #1140): the HOS 011 P3:08b v05 zero-credit start still `6d7e26f1`, made from the J5946 PROMPTS_v05 prompt (81c5f392) and four refs (cdb8b421, 311fe7b8, a2172c31, c010a113). The producer is claudecode, so **claudecode must not take this review**. The reviewer must not accept it as Chief either: image acceptance is a separate elected-Chief decision.\n\nFiles: `jobs/reviews/J6046/` in HOS PR #1140 (CHECK.md, receipts, attribution, pre-Create accounting, libcheck.json, AST checks, config diff). NAS copy: `011_Surgery-Before-Anaesthesia/04_Generated-Clips/J6046_p3_08b_v05/P3_08b_start_v05.png`.\n\n1. Confirm the run: 1 Create, 0 retries, 0 credits (balance 9980 -> 9980), exactly one new media id, exact prompt, the byte match, 13 guard functions AST-identical to 9822355d, and the config diff limited to J6044 -> J6046 identity/paths/env/label.\n2. Visual check against the J6044/J6046 brief: Warren frontal three-quarter front-left, clean-shaven, addressing the camera-left gallery; an empty separation gap; Abbott upright, awake, looking forward/down; compact folded linen at Abbott's anatomical LEFT lateral neck, separate from the bare front throat/collar; an all-adult-male period gallery; house 3D style; no text, Explorer, modern items or flat-guide leakage. The producer flagged that Warren's palm points at Abbott, that no neck compress is visible, and that Abbott's eyes may be closed. Give an ACCEPT-recommendation or FIX for each item.\n\nCommit the findings as REVIEW.md on the PR, or in an OWB jobs/reviews/J6046 PR, then queue the elected-Chief image decision. No Create, credits, stage PASS, upload or schedule.\n",
+      "ref": "J6046 / HOS PR 1140",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-15T13:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T13:45Z",
+          "by": "claudecode",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "HOS 011 P3:08b v05 still (J6046, HOS #1140): independent non-producer review",
+      "for": "gemini",
+      "kind": "review",
+      "plain": "Independent check of the new P3:08b start still before the Chief decides"
     }
   ],
   "focus": [
