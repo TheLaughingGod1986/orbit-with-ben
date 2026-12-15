@@ -1,5 +1,5 @@
 {
-  "next_id": 6057,
+  "next_id": 6058,
   "jobs": [
     {
       "id": "J0001",
@@ -560948,6 +560948,35 @@
       "remaining_action": "HOS 011 P3:08b v06 offline composition correction proposal",
       "kind": "review",
       "plain": "Prepare a clearer surgery announcement picture without generating an image"
+    },
+    {
+      "id": "J6057",
+      "title": "HOS 011 P3:08b v06 independent offline proposal review",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Independent non-producer review of J6056 offline P3:08b v06 proposal. Inspect its exact HOS PR head, all input hashes and the six criteria in jobs/reviews/J6049/NEXT_STEP.md. Reviewer must be from a different model family than J6056 producer; if not independent, release for an eligible reviewer. Verify reference contamination is addressed, guide/prose agree, historical/VO/window locks and all exclusions remain, and no generation or live driver runs occurred. Write KEEP or FIX with precise changes as a main-based evidence PR. No image acceptance, Create, spend, stage PASS or changes to holds. Chief decision follows separately.",
+      "ref": "",
+      "film": "011",
+      "stage": "picture",
+      "after": "J6056",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-15T14:24Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T14:24Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 011 P3:08b v06 independent offline proposal review",
+      "kind": "review",
+      "plain": "Independently check the surgery picture correction plan"
     }
   ],
   "focus": [
