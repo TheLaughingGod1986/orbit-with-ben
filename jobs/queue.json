@@ -551975,9 +551975,14 @@
           "at": "2026-12-15T00:10Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T00:11Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done: Claimed J5949; verifying J5302, J5948, J5951, PR #1946, PR #2006 and origin/main registry"
         }
       ],
-      "remaining_action": "Verify readiness: Complete the duration enrollment and builder merge before rendering the Pluto replacement",
+      "remaining_action": "Verify whether J5948 enrollment and local merge of PR #1946 are complete on main",
       "kind": "review",
       "recheck_of": "J5302",
       "due": "2026-12-15T00:58:56+00:00",
@@ -551993,11 +551998,18 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-15T00:10Z",
+        "at": "2026-12-15T00:11Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J5302, J5948, PRs and main registry",
+          "Record unmet condition on J5302",
+          "Finish J5949 and post report"
+        ],
+        "note": "Claimed J5949; verifying J5302, J5948, J5951, PR #1946, PR #2006 and origin/main registry"
+      },
+      "taskKeys": [
+        "OWB:034"
+      ]
     },
     {
       "id": "J5950",
