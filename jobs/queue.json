@@ -555754,19 +555754,31 @@
           "at": "2026-12-15T04:10Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T04:11Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done: Claimed J5992; target HOS PR #1127 head e6affff01701254037b3edfb20633c846f8c4e63"
         }
       ],
-      "remaining_action": "Review the revised repair and proposed metadata rules against failure cases",
+      "remaining_action": "Inspecting HOS PR #1127 and J5985/J5984/J5987/J4981 baseline evidence",
       "for": "gemini",
       "kind": "review",
       "plain": "Independently checks the archive repairs before the studio can approve a restart",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-15T04:10Z",
+        "of": 6,
+        "at": "2026-12-15T04:11Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect PR #1127 and baseline rulings",
+          "Rerun producer synthetic tests",
+          "Test sums, dest id, ancestor, time and interruption",
+          "Adversarially test metadata parser and xattr claims",
+          "Audit proposal scope, 13-root gates and diagnostics",
+          "Commit review scripts/report PR and recommend"
+        ],
+        "note": "Claimed J5992; target HOS PR #1127 head e6affff01701254037b3edfb20633c846f8c4e63"
       }
     }
   ],
