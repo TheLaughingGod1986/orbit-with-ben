@@ -110,7 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6049 | any | claimed | codex | 2026-12-15T16:21Z | 011 picture · chief · HOS 011 P3:08b: resolve v05 visual FIX after independent review |  |
 | J6051 | any | open | – | – | 011 picture · chief · HOS 011 P3:08b v05 still (J6046, HOS #1140): elected-Chief image decision after J6048 review | J6046 / J6048 / HOS PR 1140 / OWB PR 2024 |
 | J6053 | any | open | – | – | HOS:011 picture · chief · Merge review: J6046 Chief review PR #2025 | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2025 |
-| J6056 | any | open (after J6049) | – | – | 011 picture · review · HOS 011 P3:08b v06 offline composition correction proposal |  |
+| J6056 | mini | open (after J6049) | – | – | 011 picture · review · HOS 011 P3:08b v06 offline composition correction proposal |  |
 | J6057 | any | open (after J6056) | – | – | 011 picture · review · HOS 011 P3:08b v06 independent offline proposal review |  |
 | J6058 | any | open (after J6057) | – | – | 011 picture · chief · HOS 011 P3:08b v06 offline proposal Chief decision |  |
 
