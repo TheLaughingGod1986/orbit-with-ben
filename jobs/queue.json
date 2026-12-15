@@ -559768,9 +559768,14 @@
           "at": "2026-12-15T12:05Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-15T12:06Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Read original J5924 scope, approval history and J6005 hold; v02-v04 attempts were cancelled after FIX."
         }
       ],
-      "remaining_action": "Check whether the replacement Ether Dome start image has independent acceptance",
+      "remaining_action": "Verify the current v05 guide and acceptance records",
       "kind": "review",
       "recheck_of": "J5924",
       "due": "2026-12-15T13:01:17+00:00",
@@ -559784,15 +559789,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-15T12:05Z",
+        "at": "2026-12-15T12:06Z",
         "by": "codex",
         "plan": [
           "Read the original hold",
           "Verify current acceptance evidence",
           "Update the hold and report"
-        ]
+        ],
+        "note": "Read original J5924 scope, approval history and J6005 hold; v02-v04 attempts were cancelled after FIX."
       },
       "taskKeys": [
         "HOS:011"
