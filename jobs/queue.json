@@ -489064,13 +489064,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 25,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-15T07:32Z",
-      "eta": "2026-12-15T07:57Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-09T00:25Z",
-      "result": "",
+      "result": "Waiting for: 7-day Studio read of 12-18 Dec Pacific (time_period 1797062400000,1797667200000) for WW2 006 Mosquito, impressions by source + search terms, then import. 48h read is done and imported on PR #2002 (re-read 15 Dec 07:37Z); do not re-read 48h. If the importer says stale, a newer automated read exists: re-read, don't edit readAt. Reuse ~/_desk/J5226b scripts.",
       "history": [
         {
           "at": "2026-12-09T00:25Z",
@@ -489136,6 +489136,16 @@
           "at": "2026-12-15T07:38Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: 48h re-read 15 Dec 07:37Z (same figures) and imported on PR #2002; studio_read/board/READS rebuilt"
+        },
+        {
+          "at": "2026-12-15T07:38Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: 7-day Studio read of 12-18 Dec Pacific (time_period 1797062400000,1797667200000) for WW2 006 Mosquito, impressions by source + search terms, then import. 48h read is done and imported on PR #2002 (re-read 15 Dec 07:37Z); do not re-read 48h. If the importer says stale, a newer automated read exists: re-read, don't edit readAt. Reuse ~/_desk/J5226b scripts."
+        },
+        {
+          "at": "2026-12-15T07:38Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-19T17:10:00Z"
         }
       ],
       "remaining_action": "Hold for the 7-day read (12-18 Dec Pacific)",
@@ -489155,6 +489165,12 @@
           "Push PR and hold for 7-day read"
         ],
         "note": "48h re-read 15 Dec 07:37Z (same figures) and imported on PR #2002; studio_read/board/READS rebuilt"
+      },
+      "hold": {
+        "type": "date",
+        "condition": "7-day Studio read of 12-18 Dec Pacific (time_period 1797062400000,1797667200000) for WW2 006 Mosquito, impressions by source + search terms, then import. 48h read is done and imported on PR #2002 (re-read 15 Dec 07:37Z); do not re-read 48h. If the importer says stale, a newer automated read exists: re-read, don't edit readAt. Reuse ~/_desk/J5226b scripts.",
+        "check_at": "2026-12-19T17:10:00Z",
+        "release": "auto"
       }
     },
     {
