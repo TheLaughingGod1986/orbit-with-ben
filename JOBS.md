@@ -109,11 +109,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6075 | mini | open (after J6072) | – | – | 011 picture · review · HOS 011 P3:08b v07 narrow F1-F3 offline cleanup |  |
 | J6076 | mini | open (after J6075) | – | – | 011 picture · review · HOS 011 independent check of J6075 F1-F3 cleanup |  |
 | J6077 | any | open (after J6076) | – | – | 011 picture · chief · HOS 011 Chief decision after J6075 documentation cleanup |  |
-| J6078 | mini | claimed | codex | 2026-12-15T19:47Z | review · Verify condition for J6072 |  |
 | J6079 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6072 via Claude Code after privacy review (c4af9fd9ac) |  |
 
 Recently finished:
 
+- J6078 done: Verify condition for J6072 (Verified HOS PR #1146 at c4af9fd9ac7c68b19780f354634ac13a6bbfcb60: published by Claude Code, main base, required checks SUCCESS, still OPEN/unmerged. Updated J6072 hold with --recheck J6078; J6079 owns Chief merge and acceptance. Retry preserved at 2026-12-15T18:39:56Z. Original FIX and all generation/film holds unchanged.)
 - J6074 done: First-day check at 6 h: "What Is a Leyden Jar?" (WRbU25M0joY) ("What Is a Leyden Jar?" (WRbU25M0joY) · History of Science · Short · went live Tue 15 Dec 11:30 London
 At 6 h: views 29 · Studio rank 7 of 10 · shown in feed about 48 (from 29 feed views) · stayed to watch 60.7% · average viewed 64.8%
 Usual for this channel: stayed to watch 29.6%, average viewed 76.6%
@@ -137,4 +137,3 @@ Step 1 (read-only, HOS Studio on port 9460, 17:35Z): Public; listed in the Short
 - J6067 done: Verify condition for J5972 (J6068 Chief accepted verification; PR2027 merged to main at 1fd30150d644bce5318455f2279b79402fe62aa2. Publication complete. J5972 already closed under existing J6011 offline acceptance. No Create, credit, stage PASS or live change authorised.)
 - J6066 done: Verify condition for J4938 (done)
 - J6065 done: Verify condition for J6046 (done)
-- J6064 done: Verify condition for J5819 (done)
