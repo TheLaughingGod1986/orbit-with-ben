@@ -1,5 +1,5 @@
 {
-  "next_id": 6020,
+  "next_id": 6022,
   "jobs": [
     {
       "id": "J0001",
@@ -557503,6 +557503,11 @@
           "at": "2026-12-15T07:20Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-15T08:00:00Z"
+        },
+        {
+          "at": "2026-12-15T08:02Z",
+          "by": "relay",
+          "what": "condition verification queued: J6020"
         }
       ],
       "remaining_action": "Verify the existing Mosquito Studio read has been imported and reviewed",
@@ -557527,7 +557532,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Chief J6017 KEEP: PR 2021 merged at 934b062488e2c4c2c506892bbcb954c66194e3c8 as an attempted read only. J5226 PR 2002 already contains dated 12-13 Dec Pacific Studio evidence and is held until 07:30Z for import. Verify its successful strict import and Chief-reviewed main record at 08:00Z before releasing J6012; preserve valid metrics, never replace them with this failed attempt. If evidence still incomplete, retry only via the configured browser after CHANNEL_ID verification, without account switching or sign-in. J6013 remains dependent on completed evidence.",
-        "check_at": "2026-12-15T08:00:00Z"
+        "check_at": "2026-12-15T09:02:17+00:00",
+        "recheck_task": "J6020"
       }
     },
     {
@@ -557578,6 +557584,11 @@
           "at": "2026-12-15T06:47Z",
           "by": "macbook-2",
           "what": "condition recorded; next verification 2026-12-15T08:00:00Z"
+        },
+        {
+          "at": "2026-12-15T08:02Z",
+          "by": "relay",
+          "what": "condition verification queued: J6021"
         }
       ],
       "remaining_action": "After J6012/J5226 merges 9YeKm3e2xto 48h (12-13 Dec PT) Studio numbers into READS.md and board.json, run the Field Order History rules review and open a ww2-channel PR",
@@ -557607,7 +557618,8 @@
       "hold": {
         "type": "dependency",
         "condition": "J6012 (Field Order History analytics read 9YeKm3e2xto 48h, claimed by codex at 06:45Z; sibling J5226 PR #2002 date-held to 07:30Z) must finish and merge the dated 2026-12-12..13 Pacific 48h Studio read onto origin/main: channels/ww2/05_Analytics/READS.md 48h row still reads impressions/CTR 'pending' ('No matching dated Studio read') and board.json has impressions/ctr/newViewers/returningViewers/testCompare null. Brief says wait rather than guess.",
-        "check_at": "2026-12-15T08:00:00Z"
+        "check_at": "2026-12-15T09:02:17+00:00",
+        "recheck_task": "J6021"
       }
     },
     {
@@ -558057,6 +558069,68 @@
         ],
         "note": "Committed e7a67dda7a; board_publish ran (exit 0)"
       }
+    },
+    {
+      "id": "J6020",
+      "title": "Verify condition for J6012",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6012: Chief J6017 KEEP: PR 2021 merged at 934b062488e2c4c2c506892bbcb954c66194e3c8 as an attempted read only. J5226 PR 2002 already contains dated 12-13 Dec Pacific Studio evidence and is held until 07:30Z for import. Verify its successful strict import and Chief-reviewed main record at 08:00Z before releasing J6012; preserve valid metrics, never replace them with this failed attempt. If evidence still incomplete, retry only via the configured browser after CHANNEL_ID verification, without account switching or sign-in. J6013 remains dependent on completed evidence.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6012 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-15T08:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T08:02Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Verify the existing Mosquito Studio read has been imported and reviewed",
+      "kind": "review",
+      "recheck_of": "J6012",
+      "due": "2026-12-14T17:00:31+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6021",
+      "title": "Verify condition for J6013",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6013: J6012 (Field Order History analytics read 9YeKm3e2xto 48h, claimed by codex at 06:45Z; sibling J5226 PR #2002 date-held to 07:30Z) must finish and merge the dated 2026-12-12..13 Pacific 48h Studio read onto origin/main: channels/ww2/05_Analytics/READS.md 48h row still reads impressions/CTR 'pending' ('No matching dated Studio read') and board.json has impressions/ctr/newViewers/returningViewers/testCompare null. Brief says wait rather than guess.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6013 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-15T08:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T08:02Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: After J6012/J5226 merges 9YeKm3e2xto 48h (12-13 Dec PT) Studio numbers into READS.md and board.json, run the Field Order History rules review and open a ww2-chann",
+      "kind": "review",
+      "recheck_of": "J6013",
+      "due": "2026-12-15T05:00:31+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
