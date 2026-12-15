@@ -555534,13 +555534,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-15T04:04Z",
-      "eta": "2026-12-15T06:04Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-15T03:45Z",
-      "result": "",
+      "result": "Completed proposal published in HOS PR 1128 at 744f99f2; parked for independent non-producer review J5994 and a separate fresh Chief decision. J5926 remains STOPPED; J4659 held; no production authority granted.",
       "history": [
         {
           "at": "2026-12-15T03:45Z",
@@ -555576,6 +555576,11 @@
           "at": "2026-12-15T04:13Z",
           "by": "codex",
           "what": "step 4 of 4 done: Published HOS PR 1128 at 744f99f2; clean worktree. 26 new tests, 27 corrected legacy tests, 67 preflight checks and check_all pass. Independent non-producer review queued as J5994 for Gemini."
+        },
+        {
+          "at": "2026-12-15T04:13Z",
+          "by": "codex",
+          "what": "blocked: Completed proposal published in HOS PR 1128 at 744f99f2; parked for independent non-producer review J5994 and a separate fresh Chief decision. J5926 remains STOPPED; J4659 held; no production authority granted."
         }
       ],
       "remaining_action": "Await independent review of the completed archive proposal, then a separate Chief decision",
@@ -555594,6 +555599,11 @@
           "Publish for independent review"
         ],
         "note": "Published HOS PR 1128 at 744f99f2; clean worktree. 26 new tests, 27 corrected legacy tests, 67 preflight checks and chec"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "Completed proposal published in HOS PR 1128 at 744f99f2; parked for independent non-producer review J5994 and a separate fresh Chief decision. J5926 remains STOPPED; J4659 held; no production authority granted.",
+        "check_at": "2026-12-15T10:13:20+00:00"
       }
     },
     {
