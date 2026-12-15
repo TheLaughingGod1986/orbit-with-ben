@@ -558023,13 +558023,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "macbook-2",
-      "since": "2026-12-15T06:44Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-15T06:41Z",
-      "result": "Waiting for: J6012 (Field Order History analytics read 9YeKm3e2xto 48h, claimed by codex at 06:45Z; sibling J5226 PR #2002 date-held to 07:30Z) must finish and merge the dated 2026-12-12..13 Pacific 48h Studio read onto origin/main: channels/ww2/05_Analytics/READS.md 48h row still reads impressions/CTR 'pending' ('No matching dated Studio read') and board.json has impressions/ctr/newViewers/returningViewers/testCompare null. Brief says wait rather than guess.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-15T06:41Z",
@@ -558090,6 +558090,11 @@
           "at": "2026-12-15T20:10Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-16T02:10:00Z"
+        },
+        {
+          "at": "2026-12-15T20:22Z",
+          "by": "codex",
+          "what": "reopened: J6087 Chief ruling: condition MET. PR #2002 head 24351709e11f2a241ffa2ac341b39d324c9f6196 merged to main 2026-12-15T19:45:55Z as 72d4f8f0bd0d6062c72fb2f2672e25db4dbe182d; ancestry and main READS.md/board.json/studio_read.json verified: 12-13 Dec Pacific, 50 impressions / 2% CTR; Search 44 / 2.3%, Browse and Suggested 2 / 0%. Follow-up: existing rules review and one ww2 PR. Preserve null retention/audience/test fields as unknown; distinguish lagged API totals from Studio stranger reach; mark untestable predictions accordingly. No live changes or spend. J5226 seven-day wait unchanged."
         }
       ],
       "remaining_action": "Chief to reopen J6013 (PR #2002 merged onto origin/main) so the Mosquito 48h rules review can run",
@@ -558103,27 +558108,7 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true,
-      "progress": {
-        "step": 0,
-        "of": 4,
-        "at": "2026-12-15T06:46Z",
-        "by": "macbook-2",
-        "plan": [
-          "Verify 48h Studio read imported",
-          "Score open LEARNINGS predictions",
-          "Update RULES.md and LEARNINGS.md",
-          "Open ww2-channel PR and report"
-        ]
-      },
-      "hold": {
-        "type": "input",
-        "condition": "MET at 20:10Z (J6087): PR #2002 (head 24351709e11f2a241ffa2ac341b39d324c9f6196) merged 2026-12-15T19:45:55Z as 72d4f8f0bd; origin/main channels/ww2/05_Analytics/READS.md, board.json, and studio_read.json carry the dated 12-13 Dec Pacific 48h Mosquito read (50 impr / 2% CTR, reachBySource + 3 search terms, explicit missing reasons). Read-only £0 gates valid. Worker reopen refused (Chief only); Chief to reopen J6013 so the 48h rules review can run.",
-        "check_at": "2026-12-16T02:10:00Z",
-        "last_recheck": "J6087",
-        "checked_at": "2026-12-15T20:10:16+00:00",
-        "checked_by": "gemini"
-      }
+      "open_claim": true
     },
     {
       "id": "J6014",
