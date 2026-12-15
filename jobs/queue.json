@@ -555654,13 +555654,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-15T03:59Z",
-      "eta": "2026-12-15T05:59Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-15T03:55Z",
-      "result": "",
+      "result": "HOS PR #1127 (main-based, head e6affff01701254037b3edfb20633c846f8c4e63, CI green; jobs/reviews/J5991 only): sweep_v03.py requires SHA256SUMS + exact typed inventory, binds dest basename to archive_destination_id before any write, rechecks ancestors before makedirs/copy/sums, controller timeout capped by 06:00 UTC hard stop + latest-start cutoff + sanitized diagnostics, failed copy = terminal STOP (retry only as new invocation on matching subset). appledouble_v01.py strict provenance-twin parser incl. parent-dir twins; builder byte-matches NAS twin ed495ce4. Exact proposed amendment text in REVIEW.md, NOT IN FORCE. xattr claim corrected (provenance on every written file incl. sums; APFS not NFS evidence). 37 synthetic tests + J4981 selftest 67/0. No NAS writes/copy/removal/spend; one read-only read of one NAS sidecar. J5926 stays stopped; J4659 untouched. Next: J5992 independent review, then Chief.",
       "history": [
         {
           "at": "2026-12-15T03:55Z",
@@ -555691,6 +555691,11 @@
           "at": "2026-12-15T04:07Z",
           "by": "claudecode",
           "what": "step 5 of 5 done: HOS PR 1127 head e6affff01701254037b3edfb20633c846f8c4e63, CI green"
+        },
+        {
+          "at": "2026-12-15T04:07Z",
+          "by": "claudecode",
+          "what": "done: HOS PR #1127 (main-based, head e6affff01701254037b3edfb20633c846f8c4e63, CI green; jobs/reviews/J5991 only): sweep_v03.py requires SHA256SUMS + exact typed inventory, binds dest basename to archive_destination_id before any write, rechecks ancestors before makedirs/copy/sums, controller timeout capped by 06:00 UTC hard stop + latest-start cutoff + sanitized diagnostics, failed copy = terminal STOP (retry only as new invocation on matching subset). appledouble_v01.py strict provenance-twin parser incl. parent-dir twins; builder byte-matches NAS twin ed495ce4. Exact proposed amendment text in REVIEW.md, NOT IN FORCE. xattr claim corrected (provenance on every written file incl. sums; APFS not NFS evidence). 37 synthetic tests + J4981 selftest 67/0. No NAS writes/copy/removal/spend; one read-only read of one NAS sidecar. J5926 stays stopped; J4659 untouched. Next: J5992 independent review, then Chief."
         }
       ],
       "remaining_action": "Hand to J5992 independent review",
