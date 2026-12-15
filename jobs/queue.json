@@ -557913,16 +557913,21 @@
           "at": "2026-12-15T07:08Z",
           "by": "claudecode",
           "what": "step 2 of 4 done: HOS read: 57 rows; built studio_ctr.json (24 OWB + 10 HOS longs, 152 Shorts; fZRMJoSjkhs and OhdDVA9kWBk not in Studio's lifetime range yet)"
+        },
+        {
+          "at": "2026-12-15T07:09Z",
+          "by": "claudecode",
+          "what": "step 4 of 4 done: Committed e7a67dda7a; board_publish ran (exit 0)"
         }
       ],
-      "remaining_action": "Rebuild the tracker, commit and publish the board",
+      "remaining_action": "Close the job",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-15T07:08Z",
+        "at": "2026-12-15T07:09Z",
         "by": "claudecode",
         "plan": [
           "Read Orbit Studio",
@@ -557930,7 +557935,7 @@
           "Write files and rebuild tracker",
           "Commit and publish board"
         ],
-        "note": "HOS read: 57 rows; built studio_ctr.json (24 OWB + 10 HOS longs, 152 Shorts; fZRMJoSjkhs and OhdDVA9kWBk not in Studio's"
+        "note": "Committed e7a67dda7a; board_publish ran (exit 0)"
       }
     }
   ],
