@@ -103,11 +103,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5975 | mini | open (after J5964) | – | – | 034 edit · for claudecode · assembly · Pluto Short 5: prepare the authorised observatory replacement within the remaining budget |  |
 | J5976 | mini | open (after J5975) | – | – | 034 edit · for codex · review · Pluto Short 5: independently review the corrected observatory preparation |  |
 | J5978 | any | open | – | – | 011 picture · for claudecode · chief · HOS 011 P4:09a: independent review of oak manifest and disabled guarded driver | J5972 |
-| J5979 | mini | claimed | claudecode | 2026-12-15T04:52Z | review · Verify condition for J5961 |  |
 | J5980 | mini | open | – | – | review · Verify condition for J5972 |  |
 
 Recently finished:
 
+- J5979 done: Verify condition for J5961 (done)
 - J5977 done: Verify condition for J5302 (done)
 - J5974 done: Publish J5969 via Claude Code after privacy review (f8458a29eb) (Chief review ACCEPT publication: owner PR 1119 exact head f8458a29eb, full 42-line diff privacy-clean, required CI green; role-identity merge 2d55819131c8aed1a170667f7eed7efd1b866f57 confirmed MERGED on main. Existing J5969 oak-only FIX stands. Close J5969 publication hold and release dependent J5972 offline prep; no Create or film-stage PASS.)
 - J5973 cancelled: Verify condition for J5969 ()
@@ -117,4 +117,3 @@ Recently finished:
 - J5968 done: HOS 011 P4:09a: resolve continuity suffix and capital conflicts (Prep correction v07 delivered per J5962: HOS draft PR #1118 (59ac2cb1, stacked on #1116), jobs/reviews/J5968/. C2 suffix sentence replaced exactly (suffix 1c0ad477, not verbatim J5737); C5 sentence inserted before 'Build it from the top down.' (prompt a93c5847); lock ca602071 re-derived; guide e20b07f6 unchanged; criterion 7 autumn oak leaves restored (sent prompt keeps 'autumn leaves', flagged for Chief). PROMPTS_v07 df2e7061, full prompt 4ee514e5, 14 slot refs checked. Portable mkprompts_v07.py (--nas-root/--v06/--out/--check), --check OK on NAS. J5959 files kept. Independent non-producer review queued as J5969. 0 Creates, 0 attachments, 0 credits.)
 - J5967 done: Verify condition for J5819 (MET: Gemini J5965 gemini.md on main (149ad934bd). Final J5819 verdicts in PR 2013 (head 846990bbf7): 020 Jupiter B FIX, 019 Andromeda B FIX; reviewer and Gemini agree. Recheck recorded on J5819 (input hold, last_recheck J5967); parked for a non-maker Chief to rule, merge PR 2013 and close J5819. No Studio, spend or ledger change.)
 - J5966 done: Verify condition for J5729 (done)
-- J5965 done: Packaging panel (gemini): J5819 Jupiter and Andromeda thumbnail B candidates (done)
