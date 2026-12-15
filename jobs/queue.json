@@ -561023,9 +561023,14 @@
           "at": "2026-12-15T14:55Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T14:56Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J6056 and started offline v06 composition correction proposal"
         }
       ],
-      "remaining_action": "HOS 011 P3:08b v06 offline composition correction proposal",
+      "remaining_action": "Inspecting J6044/J6045/J6046, J5946 PROMPTS_v05.json, J6048 review, J6049 REVIEW.md, and existing HOS 011 P3:08b artifacts",
       "kind": "review",
       "plain": "Prepare a clearer surgery announcement picture without generating an image",
       "rerouted_from": {
@@ -561038,12 +561043,21 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-15T14:55Z",
+        "of": 5,
+        "at": "2026-12-15T14:56Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect prior J6044-J6049 evidence & art",
+          "Audit exact failure modes & reference leakage",
+          "Design v06 composition, prompt & optional blocking guide",
+          "Write verification script & run lock/hash assertions",
+          "Open clean main-based HOS PR & report"
+        ],
+        "note": "Claimed J6056 and started offline v06 composition correction proposal"
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J6057",
