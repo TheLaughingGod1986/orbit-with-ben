@@ -562688,9 +562688,9 @@
       "stage": "picture",
       "after": "J6075",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-15T18:11Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-15T17:33Z",
@@ -562715,6 +562715,11 @@
           "at": "2026-12-15T18:11Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: brief requires a reviewer from a different model family than the J6075 correction producer; J6075 was done by claudecode (Claude Opus), so claudecode and every Claude lane (claude, cursor-claude) are excluded. Declined before any work. Please reroute to codex (gpt-6-astra) or gemini run by a non-Claude operator."
+        },
+        {
+          "at": "2026-12-15T18:18Z",
+          "by": "codex",
+          "what": "rerouted to codex on gpt-6-astra: Chief routing ruling: uphold Claude Code same-family decline; no independent review exists. Read J6075 producer PR 1147 exact head d59733772835eb0a237bea777efc9019cc3c9e06, GUIDES and VERIFY plus J6072 ruling. Pin to Codex as different-family reviewer; Gemini currently unavailable, Claude-family lanes excluded even after recovery. Perform full original brief including two rebuilds and full five hashes, check historical frozen PROMPTS status versus live GUIDES chain, recommend KEEP/FIX only. J6077 stays dependent on J6076 for separate elected-Chief decision; J6044/J6046/J5924, criterion 6 FIX-open and all film/watch holds preserved. No Create, acceptance, PASS, merge, spend or live changes. This routing ruling is complete; review work remains queued."
         }
       ],
       "remaining_action": "Independently verify the documentation cleanup and unchanged picture payload",
@@ -562735,7 +562740,9 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "for": "codex",
+      "model": "gpt-6-astra"
     },
     {
       "id": "J6077",
