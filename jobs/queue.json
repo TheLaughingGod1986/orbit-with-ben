@@ -477872,9 +477872,14 @@
           "at": "2026-12-15T17:10Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T17:13Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: Data API 17:13Z: YR4Hbvg5-iw public since 17:00:36Z (no manual action), processed HD, en-GB standard captions serving, playlist pos 8, title/desc = J5430 v02 test copy (exact), 9 tags, 0 comments"
         }
       ],
-      "remaining_action": "At 2026-12-12T17:05:00Z verify YR4Hbvg5-iw Public normally, pin PINNED_COMMENT_v01.txt in FOH Studio CDP 9222, verify signed-out, and commit receipt via ww2 PR",
+      "remaining_action": "Post PINNED_COMMENT_v01.txt, pin it in FOH Studio, verify signed-out, commit receipt",
       "due": "2026-12-15T17:05:00Z",
       "kind": "studio",
       "plain": "Check Ju 87 Stuka went public cleanly and pin its sourced question comment",
@@ -477882,12 +477887,18 @@
         "WW2:018"
       ],
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-15T17:10Z",
+        "step": 1,
+        "of": 5,
+        "at": "2026-12-15T17:13Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Live state read",
+          "Post pinned comment",
+          "Pin in Studio + Studio checks",
+          "Signed-out pin check",
+          "Receipt PR + report"
+        ],
+        "note": "Data API 17:13Z: YR4Hbvg5-iw public since 17:00:36Z (no manual action), processed HD, en-GB standard captions serving, p"
       }
     },
     {
