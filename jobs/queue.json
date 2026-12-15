@@ -563043,9 +563043,14 @@
           "at": "2026-12-15T18:13Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-15T18:13Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: NOT MET: J5783 done (PR 493 FIX), J5784 done (PR 494 v05 merged 09:49Z); v05 P04 rewrite + P29 (NHHC-75 404) still need independent re-clearance, no queued job for it; then Chief script lock"
         }
       ],
-      "remaining_action": "Reading J5288 history and checking WW2 repo",
+      "remaining_action": "Recording J5288 wait and finishing verification",
       "kind": "review",
       "recheck_of": "J5288",
       "due": "2026-12-13T12:00:00+00:00",
@@ -563059,7 +563064,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
         "at": "2026-12-15T18:13Z",
         "by": "claudecode",
@@ -563067,7 +563072,8 @@
           "Read J5288 history",
           "Check WW2 for v04 + J5783/J5784",
           "Record wait and finish"
-        ]
+        ],
+        "note": "NOT MET: J5783 done (PR 493 FIX), J5784 done (PR 494 v05 merged 09:49Z); v05 P04 rewrite + P29 (NHHC-75 404) still need "
       },
       "taskKeys": [
         "WW2:023"
