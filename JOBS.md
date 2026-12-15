@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6002 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5976 via Claude Code after privacy review (4c3d6b4778) |  |
 | J6003 | mini | blocked | codex | – | for codex · chief · Resolve J6002 Rules check and Chief merge decision for PR 2017 |  |
 | J6004 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6003 via Claude Code after privacy review (67c04e264c) |  |
-| J6009 | mini | open | – | – | 011 picture · assembly · HOS 011: quarantine oak still on attribution exceptions | J6008 |
+| J6009 | mini | claimed | claudecode | 2026-12-15T08:48Z | 011 picture · assembly · HOS 011: quarantine oak still on attribution exceptions | J6008 |
 | J6010 | mini | open (after J6009) | – | – | 011 picture · for gemini · review · HOS 011: independently check oak attribution quarantine repair | J6008 |
 | J6011 | any | open (after J6010) | – | – | 011 picture · chief · HOS 011: accept reviewed oak attribution repair before commissioning | J6008 |
 | J6012 | mini | claimed | codex | 2026-12-15T08:44Z | studio · Field Order History analytics read 9YeKm3e2xto 48h |  |
