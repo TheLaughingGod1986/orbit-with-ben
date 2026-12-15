@@ -475546,9 +475546,14 @@
           "at": "2026-12-15T11:54Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T11:54Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: Inspect (7d window; 28d not a supported flag): 20 views. Steepest drops 0:14 -33.3 pp, 9:46 -11.1 pp, 15:15 -11.1 pp. Each viewer is ~5-17 pp at this sample size. St Nazaire still has no curve, out of scope."
         }
       ],
-      "remaining_action": "Chief to reopen: retention curve now exists for B-29; run the drop-off read",
+      "remaining_action": "Cut the three drop clips and get Gemini to watch them",
       "due": "2026-12-11T18:00:00Z",
       "kind": "review",
       "rerouted_from": {
@@ -475560,13 +475565,22 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 1,
+        "of": 5,
         "at": "2026-12-15T11:54Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Run retention inspect",
+          "Split cohorts by traffic source",
+          "Cut 3 drop clips",
+          "Gemini watch with audio",
+          "Write report and park for Chief"
+        ],
+        "note": "Inspect (7d window; 28d not a supported flag): 20 views. Steepest drops 0:14 -33.3 pp, 9:46 -11.1 pp, 15:15 -11.1 pp. Ea"
+      },
+      "taskKeys": [
+        "WW2:003"
+      ]
     },
     {
       "id": "J5067",
