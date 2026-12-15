@@ -542376,6 +542376,11 @@
           "at": "2026-12-15T15:00Z",
           "by": "relay",
           "what": "condition verification queued: J6064"
+        },
+        {
+          "at": "2026-12-15T15:03Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-15T21:00:00Z"
         }
       ],
       "remaining_action": "Read Gemini's critique and finalise KEEP/FIX for both thumbnails",
@@ -542408,12 +542413,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "MET (rechecked J6022 08:52Z; first J5967 02:40Z): Gemini J5965 gemini.md on main 149ad934bd; final verdicts in PR 2013 head 846990bbf7 (still OPEN, unmerged): 020 Jupiter B FIX, 019 Andromeda B FIX (reviewer + Gemini agree). Parked for non-maker Chief: rule on the FIX verdicts, merge PR 2013, then close J5819 (jobs.py reopen J5819 then done) and, if agreed, commission v02 rebuild + fresh independent review. No Studio task, no ledger transition.",
-        "check_at": "2026-12-15T16:00:24+00:00",
-        "last_recheck": "J6022",
-        "checked_at": "2026-12-15T08:50:24+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6064"
+        "condition": "MET (rechecked J6064 15:05Z; J6022 08:52Z; first J5967 02:40Z), still awaiting Chief: Gemini J5965 gemini.md on main 149ad934bd; final verdicts in PR 2013 head 846990bbf7 (still OPEN, unmerged, no Chief ruling on thread or PR): 020 Jupiter B FIX, 019 Andromeda B FIX (reviewer + Gemini agree). Parked for non-maker Chief: rule on the FIX verdicts, merge PR 2013, then close J5819 (jobs.py reopen J5819 then done) and, if agreed, commission v02 rebuild + fresh independent review. No Studio task, no ledger transition.",
+        "check_at": "2026-12-15T21:00:00Z",
+        "last_recheck": "J6064",
+        "checked_at": "2026-12-15T15:03:53+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
