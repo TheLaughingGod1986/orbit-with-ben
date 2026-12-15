@@ -554258,13 +554258,13 @@
       "stage": "picture",
       "after": "J5969",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-15T02:42Z",
-      "eta": "2026-12-15T04:42Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-15T02:23Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J5972 codex/J5972-oak-driver",
       "history": [
         {
           "at": "2026-12-15T02:23Z",
@@ -554295,6 +554295,11 @@
           "at": "2026-12-15T02:48Z",
           "by": "codex",
           "what": "step 3 of 4 done: Eleven offline adversarial tests pass; dry-run and manifest rebuild pass. Driver preserves 15 original function/class ASTs and cannot be armed by environment."
+        },
+        {
+          "at": "2026-12-15T02:50Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J5972 codex/J5972-oak-driver"
         }
       ],
       "remaining_action": "Publishing the draft preparation and queuing an independent Chief review",
@@ -554315,7 +554320,12 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J5972 codex/J5972-oak-driver",
+        "check_at": "2026-12-15T08:50:28+00:00"
+      }
     },
     {
       "id": "J5973",
