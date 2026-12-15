@@ -552987,9 +552987,14 @@
           "at": "2026-12-15T01:25Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T01:26Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: After the v04 enrolment is accepted: render v04, run the seven gates, then the E1, caption, cover and title checks, then park for an independent watch and listen",
+      "remaining_action": "Inspect J5302, J5958, J5957 queue history, PRs and review files",
       "kind": "review",
       "recheck_of": "J5302",
       "due": "2026-12-15T02:16:06+00:00",
@@ -553005,11 +553010,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-15T01:25Z",
+        "at": "2026-12-15T01:26Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J5302, J5958, J5957 history and PR evidence",
+          "Verify whether J5958 accepted v04 enrolment and all gates remain valid",
+          "Reopen or re-wait J5302 and complete J5960"
+        ]
+      },
+      "taskKeys": [
+        "OWB:034"
+      ]
     },
     {
       "id": "J5961",
