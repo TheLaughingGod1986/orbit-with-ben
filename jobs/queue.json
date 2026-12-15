@@ -562178,7 +562178,7 @@
     {
       "id": "J6071",
       "title": "HOS 011 independent review of J6058 corrected proposal",
-      "needs": "any",
+      "needs": "mini",
       "repo": "hos",
       "body": "Independent non-producer review of the corrected J6058 offline proposal. Require a different model family from its producer. Read J6058 REVIEW.md and J6057 R1-R4 at exact heads; inspect corrected proposal, all locks, exclusions, route (a), gaze/cloth geometry and two deterministic rebuilds. Recommend KEEP or FIX with exact changes in a main-based HOS evidence PR. Zero generation, browser, attachments, NAS writes, credits, image acceptance, film-stage PASS or hold changes. Separate elected-Chief decision follows.",
       "ref": "",
@@ -562198,11 +562198,24 @@
           "at": "2026-12-15T16:30Z",
           "by": "codex",
           "what": "added"
+        },
+        {
+          "at": "2026-12-15T16:34Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-15T19:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Check the corrected proposal with a reviewer from another model family",
       "kind": "review",
-      "plain": "Independently check the corrected surgery picture plan"
+      "plain": "Independently check the corrected surgery picture plan",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     },
     {
       "id": "J6072",
