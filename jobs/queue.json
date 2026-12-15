@@ -562357,13 +562357,13 @@
       "stage": "picture",
       "after": "J6071",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-15T17:31Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-15T16:30Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J6072-chief codex/J6072-proposal-decision",
+      "result": "",
       "history": [
         {
           "at": "2026-12-15T16:30Z",
@@ -562409,35 +562409,20 @@
           "at": "2026-12-15T17:48Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-15T18:39:56Z"
+        },
+        {
+          "at": "2026-12-15T17:57Z",
+          "by": "codex",
+          "what": "reopened: J6079 elected-Chief review accepted the exact c4af9fd9 documentation FIX and verified HOS PR #1146 merged as 75a70a412938845a56f1c526b076fe75f7fc1dc7. Publication and deliverable condition satisfied; reopen solely to close decision and release existing offline J6075 dependency. No production hold released."
         }
       ],
       "remaining_action": "Accept and merge the published surgery picture ruling through the existing Chief handoff",
       "kind": "chief",
       "plain": "Decide whether the corrected surgery picture plan is ready",
       "urgent": 4,
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2026-12-15T17:34Z",
-        "by": "codex",
-        "plan": [
-          "Read exact proposal and review",
-          "Decide six criteria and next step",
-          "Validate and publish ruling"
-        ],
-        "note": "Documentation FIX committed c4af9fd9 on codex/J6072-proposal-decision; all checks PASS; automatic review refused push, u"
-      },
       "taskKeys": [
         "HOS:011"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "Claude Code published exact ruling c4af9fd9ac7c68b19780f354634ac13a6bbfcb60 as HOS PR #1146; live GitHub read shows OPEN with required checks SUCCESS. Await elected-Chief merge and deliverable acceptance through J6079; original FIX, criterion 6 FIX-open and all production holds remain unchanged.",
-        "check_at": "2026-12-15T18:39:56Z",
-        "last_recheck": "J6078",
-        "checked_at": "2026-12-15T17:48:31+00:00",
-        "checked_by": "codex"
-      }
+      ]
     },
     {
       "id": "J6073",
