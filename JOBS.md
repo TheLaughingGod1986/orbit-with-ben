@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5964 | mini | open | – | – | for claudecode · assembly · Publish J5961 via Claude Code after privacy review (2a913bf7a4) |  |
 | J5966 | mini | open | – | – | review · Verify condition for J5729 |  |
 | J5967 | mini | open | – | – | review · Verify condition for J5819 |  |
-| J5968 | mini | open (after J5962) | – | – | 011 picture · review · HOS 011 P4:09a: resolve continuity suffix and capital conflicts | J5962 |
+| J5968 | mini | claimed | claudecode | 2026-12-15T03:57Z | 011 picture · review · HOS 011 P4:09a: resolve continuity suffix and capital conflicts | J5962 |
 
 Recently finished:
 
