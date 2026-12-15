@@ -553172,23 +553172,29 @@
           "at": "2026-12-15T01:41Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-15T01:42Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Read PR 2010 exact head 7f6622d and J5958 FIX; return contains no observatory replacement."
         }
       ],
-      "remaining_action": "Checking the replacement observatory shot evidence for Pluto Short 5",
+      "remaining_action": "Verifying the failed candidate and missing observatory preparation",
       "due": "2026-12-16T12:00:00Z",
       "for": "codex",
       "kind": "review",
       "plain": "Checks the replacement observatory shot in the Pluto Short before rendering",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-15T01:41Z",
+        "at": "2026-12-15T01:42Z",
         "by": "codex",
         "plan": [
           "Read exact producer return",
           "Independently check evidence",
           "Record review and handoff"
-        ]
+        ],
+        "note": "Read PR 2010 exact head 7f6622d and J5958 FIX; return contains no observatory replacement."
       },
       "taskKeys": [
         "OWB:034"
