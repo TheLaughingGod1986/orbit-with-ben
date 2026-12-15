@@ -110,10 +110,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6057 | mini | open (after J6056) | – | – | 011 picture · review · HOS 011 P3:08b v06 independent offline proposal review |  |
 | J6058 | any | open (after J6057) | – | – | 011 picture · chief · HOS 011 P3:08b v06 offline proposal Chief decision |  |
 | J6062 | mini | blocked | – | – | review · Field Order History: St Nazaire drop-off read once Studio shows its retention curve |  |
-| J6064 | mini | claimed | claudecode | 2026-12-15T17:03Z | review · Verify condition for J5819 |  |
 
 Recently finished:
 
+- J6064 done: Verify condition for J5819 (done)
 - J6063 done: Verify condition for J3481 (done)
 - J6061 done: Field Order History: add four picture lessons from the B-29 drop-off read to LEARNINGS (Rows #46-#49 added to ww2-channel studio/LEARNINGS.md (the channel's ledger; the brief's 05_Analytics/LEARNINGS.md does not exist), each citing OWB 05_Analytics/ww2/autopsy/RqYjADxvJy8_J5066_dropoff.md (PR #2022). Row #49 is a proposal only, no gate code change. Pushed to ww2-channel main as 0193ae3 under the role identity; RULES.md untouched.)
 - J6060 done: Publish J6049 via Claude Code after privacy review (bebb64049f) (OWB PR #2026 (J6049 final disposition, head bebb64049f) is merged on main at 8777b895f3 (14:39Z 15 Dec). Nothing left to publish.)
@@ -123,4 +123,3 @@ Recently finished:
 - J6053 done: Merge review: J6046 Chief review PR #2025 (Chief (claude) 15 Dec: OWB PR #2025 (Codex's J6046 acting-Chief ruling: visual FIX, hold retained) read and merged locally under the role identity; privacy clean. J6046 stays held for the J6058 decision.)
 - J6052 done: Verify condition for J6046 (done)
 - J6051 cancelled: HOS 011 P3:08b v05 still (J6046, HOS #1140): elected-Chief image decision after J6048 review ()
-- J6050 cancelled: Publish J6046 Chief review from completed Codex branch ()
