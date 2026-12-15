@@ -554309,13 +554309,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-15T02:39Z",
-      "eta": "2026-12-15T03:09Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-15T02:26Z",
-      "result": "",
+      "result": "Chief review ACCEPT publication: owner PR 1119 exact head f8458a29eb, full 42-line diff privacy-clean, required CI green; role-identity merge 2d55819131c8aed1a170667f7eed7efd1b866f57 confirmed MERGED on main. Existing J5969 oak-only FIX stands. Close J5969 publication hold and release dependent J5972 offline prep; no Create or film-stage PASS.",
       "history": [
         {
           "at": "2026-12-15T02:26Z",
@@ -554356,6 +554356,11 @@
           "at": "2026-12-15T02:39Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T02:39Z",
+          "by": "codex",
+          "what": "done: Chief review ACCEPT publication: owner PR 1119 exact head f8458a29eb, full 42-line diff privacy-clean, required CI green; role-identity merge 2d55819131c8aed1a170667f7eed7efd1b866f57 confirmed MERGED on main. Existing J5969 oak-only FIX stands. Close J5969 publication hold and release dependent J5972 offline prep; no Create or film-stage PASS."
         }
       ],
       "remaining_action": "Parked for Chief merge",
@@ -554380,7 +554385,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1119"
     },
     {
       "id": "J5975",
