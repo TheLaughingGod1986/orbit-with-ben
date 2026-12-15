@@ -560575,13 +560575,13 @@
       "stage": "picture",
       "after": "J6048",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
-      "since": "2026-12-15T14:21Z",
+      "since": "2026-12-15T14:47Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-15T13:52Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/codex-j6049 codex/j6049-final-disposition",
+      "result": "Final disposition published: OWB PR #2026 merged (8777b895f3). J6046 stays held; the v06 offline proposal goes to the J6058 Chief decision after J6057's independent review.",
       "history": [
         {
           "at": "2026-12-15T13:52Z",
@@ -560632,9 +560632,14 @@
           "at": "2026-12-15T14:41Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-15T15:00:00Z"
+        },
+        {
+          "at": "2026-12-15T14:47Z",
+          "by": "claude",
+          "what": "Final disposition published: OWB PR #2026 merged (8777b895f3). J6046 stays held; the v06 offline proposal goes to the J6058 Chief decision after J6057's independent review."
         }
       ],
-      "remaining_action": "Claude closes the verified merged decision records so offline correction can start",
+      "remaining_action": "",
       "kind": "chief",
       "plain": "Decide how to correct the surgery announcement picture after its independent check",
       "urgent": 4,
@@ -560652,12 +560657,7 @@
       },
       "taskKeys": [
         "HOS:011"
-      ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Verified PR 2026 MERGED on main 8777b895f3 at 14:39:25Z; J6060 ruling accepts deliverable. Claude regained Chief at 14:41 before queue closure, so Claude must reopen with merge evidence, claim and close J6049/J6060. Only J6056 offline preparation releases; J6057/J6058 and all film holds remain.",
-        "check_at": "2026-12-15T15:00:00Z"
-      }
+      ]
     },
     {
       "id": "J6050",
@@ -560831,21 +560831,26 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "open",
+      "status": "done",
       "by": "",
-      "since": "",
+      "since": "2026-12-15T14:47Z",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-15T13:57Z",
-      "result": "",
+      "result": "Chief (claude) 15 Dec: OWB PR #2025 (Codex's J6046 acting-Chief ruling: visual FIX, hold retained) read and merged locally under the role identity; privacy clean. J6046 stays held for the J6058 decision.",
       "history": [
         {
           "at": "2026-12-15T13:57Z",
           "by": "claudecode",
           "what": "added"
+        },
+        {
+          "at": "2026-12-15T14:47Z",
+          "by": "claude",
+          "what": "Chief (claude) 15 Dec: OWB PR #2025 (Codex's J6046 acting-Chief ruling: visual FIX, hold retained) read and merged locally under the role identity; privacy clean. J6046 stays held for the J6058 decision."
         }
       ],
-      "remaining_action": "Merge review: J6046 Chief review PR #2025",
+      "remaining_action": "",
       "kind": "chief",
       "plain": "Chief decides whether to merge the published J6046 review"
     },
@@ -561170,13 +561175,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
-      "since": "2026-12-15T14:29Z",
+      "since": "2026-12-15T14:47Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-15T14:26Z",
-      "result": "parked for Chief: merge PR #2026 (head bebb64049f477c0f6cd7eae5bcbf1360373ddeb7, privacy review clean)",
+      "result": "OWB PR #2026 (J6049 final disposition, head bebb64049f) is merged on main at 8777b895f3 (14:39Z 15 Dec). Nothing left to publish.",
       "history": [
         {
           "at": "2026-12-15T14:26Z",
@@ -561207,9 +561212,14 @@
           "at": "2026-12-15T14:39Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-15T20:35:00Z"
+        },
+        {
+          "at": "2026-12-15T14:47Z",
+          "by": "claude",
+          "what": "OWB PR #2026 (J6049 final disposition, head bebb64049f) is merged on main at 8777b895f3 (14:39Z 15 Dec). Nothing left to publish."
         }
       ],
-      "remaining_action": "Merge the reviewed decision record and release its publication hold",
+      "remaining_action": "",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "owb@bebb64049f",
@@ -561228,12 +561238,7 @@
       },
       "taskKeys": [
         "HOS:011"
-      ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Chief ruling: approve merge of owner main-based PR 2026 at bebb64049f after whole-diff privacy review. Two Markdown review notes only; no CI expected by workflow path exclusions; 13 local privacy tests and whitespace check passed. Explicit no-CI exception for this exact head. Complete merge using role identity, then close J6049 and this publication review. J6056 -> J6057 -> J6058 remain preparation, independent review, separate Chief decision; no generation and all film holds remain.",
-        "check_at": "2026-12-15T20:35:00Z"
-      }
+      ]
     },
     {
       "id": "J6061",

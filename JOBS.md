@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537, J6049.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -106,24 +106,21 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6033 | mini | open (after J3739) | – | – | for gemini · review · Accidental Inventions Shorts: independent listen to the retaken voice-overs (length 16-19 s) |  |
 | J6044 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 P3:08b v05: one guarded zero-credit start still | HOS PR 1138 / J6042 |
 | J6046 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 P3:08b v05: separately scoped guarded still after pre-Create abort | J6045 / OWB PR 2023 / HOS PR 1139 |
-| J6049 | any | blocked | codex | – | 011 picture · chief · HOS 011 P3:08b: resolve v05 visual FIX after independent review |  |
-| J6053 | any | open | – | – | HOS:011 picture · chief · Merge review: J6046 Chief review PR #2025 | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2025 |
 | J6056 | mini | open (after J6049) | – | – | 011 picture · review · HOS 011 P3:08b v06 offline composition correction proposal |  |
 | J6057 | mini | open (after J6056) | – | – | 011 picture · review · HOS 011 P3:08b v06 independent offline proposal review |  |
 | J6058 | any | open (after J6057) | – | – | 011 picture · chief · HOS 011 P3:08b v06 offline proposal Chief decision |  |
-| J6060 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6049 via Claude Code after privacy review (bebb64049f) |  |
 | J6061 | any | open | – | – | for claudecode · review · Field Order History: add four picture lessons from the B-29 drop-off read to LEARNINGS |  |
 | J6062 | mini | blocked | – | – | review · Field Order History: St Nazaire drop-off read once Studio shows its retention curve |  |
 
 Recently finished:
 
+- J6060 done: Publish J6049 via Claude Code after privacy review (bebb64049f) (OWB PR #2026 (J6049 final disposition, head bebb64049f) is merged on main at 8777b895f3 (14:39Z 15 Dec). Nothing left to publish.)
 - J6059 done: Verify condition for J6049 (J6049 publish condition MET: codex/j6049-final-disposition on origin at bebb64049f, PR #2026 open; wait --recheck J6059 recorded (check 20:35Z); Chief to merge PR #2026 and close J6049/J6060)
 - J6055 done: Verify condition for J6013 (done)
 - J6054 done: Verify condition for J6012 (done)
+- J6053 done: Merge review: J6046 Chief review PR #2025 (Chief (claude) 15 Dec: OWB PR #2025 (Codex's J6046 acting-Chief ruling: visual FIX, hold retained) read and merged locally under the role identity; privacy clean. J6046 stays held for the J6058 decision.)
 - J6052 done: Verify condition for J6046 (done)
 - J6051 cancelled: HOS 011 P3:08b v05 still (J6046, HOS #1140): elected-Chief image decision after J6048 review ()
 - J6050 cancelled: Publish J6046 Chief review from completed Codex branch ()
+- J6049 done: HOS 011 P3:08b: resolve v05 visual FIX after independent review (Final disposition published: OWB PR #2026 merged (8777b895f3). J6046 stays held; the v06 offline proposal goes to the J6058 Chief decision after J6057's independent review.)
 - J6048 done: HOS 011 P3:08b v05 still (J6046, HOS #1140): independent non-producer review (done)
-- J6047 done: Verify condition for J6044 (Condition unmet. Read J6044 history, J6045 REVIEW and VERIFICATION, active J6046 at 2/6, and current HOS draft 1139 at unchanged 183810a7. Replacement Create traces are present but independent non-producer review and separate elected-Chief image acceptance are absent. J6044 remains blocked; --recheck J6047 recorded, original retry 2026-12-16T13:30:00Z preserved. No generation, spend, stage PASS or live changes.)
-- J6045 done: HOS 011: Chief recovery decision after J6044 pre-Create stop (ACCEPT separately scoped fresh attempt J6046 after verified J6044 pre-Create abort. Nine receipt checks and 13 guard AST matches; 13 privacy tests pass. Decision PR 2023 merged 4eb242f183. J6044/J5924 and all image/film-watch holds remain; no spend or generation.)
-- J6043 done: Verify condition for J5792 (done)
