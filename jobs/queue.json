@@ -558365,9 +558365,14 @@
           "at": "2026-12-15T09:03Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T09:03Z",
+          "by": "codex",
+          "what": "step 0 of 3 done: Claimed condition verification only; no upload, schedule or spend authorization."
         }
       ],
-      "remaining_action": "Verify readiness: Package and upload WW2 011 long v02c (P-51 Mustang: Why It Needed a British Engine) Private, Sat 12 Dec 17:00 London",
+      "remaining_action": "Check whether the Mustang film has the required fresh topic score",
       "kind": "review",
       "recheck_of": "J4938",
       "due": "2026-12-10T18:00:00+00:00",
@@ -558385,9 +558390,16 @@
         "of": 3,
         "at": "2026-12-15T09:03Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read the hold and prior evidence",
+          "Check the required re-score",
+          "Record the result and close this check"
+        ],
+        "note": "Claimed condition verification only; no upload, schedule or spend authorization."
+      },
+      "taskKeys": [
+        "WW2:011"
+      ]
     },
     {
       "id": "J6024",
