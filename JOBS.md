@@ -106,10 +106,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5983 | mini | claimed | codex | 2026-12-15T05:26Z | assembly · Repair the stopped archive sweep verification for J5926 | https://github.com/TheLaughingGod1986/history-of-science/pull/1121 |
 | J5984 | mini | open (after J5983) | – | – | for gemini · review · Independently verify the archive repair and four prior moves | J5982 |
 | J5985 | any | open (after J5984) | – | – | chief · Decide whether the repaired archive sweep can resume | J5982 |
-| J5986 | mini | claimed | claudecode | 2026-12-15T05:26Z | review · Verify condition for J3739 |  |
 
 Recently finished:
 
+- J5986 done: Verify condition for J3739 (done)
 - J5982 done: Publish J5926 via Claude Code after privacy review (6c22f59bec) (Chief review: ACCEPT publication only. HOS PR 1121 head 6c22f59bec46 merged to main at 12210587903b; GitHub merged confirmed, three CI checks green, local identity/privacy checks clean. Existing archive STOP upheld, no archive PASS. Follow-up J5983 repair -> J5984 independent verification -> J5985 Chief restart decision. J5926 remains dependency-held, recheck 2026-12-16T01:00Z; J4659 untouched.)
 - J5981 done: Verify condition for J5964 (done)
 - J5980 done: Verify condition for J5972 (J5972 publish done: exact SHA 4e960a2d pushed to codex/J5972-oak-driver, draft HOS PR #1120 (jobs/reviews/J5972 only, stacked on #1118). J5972 hold re-recorded PART MET; UNMET = Chief review J5978 + Chief completion. No merge, no spend.)
@@ -119,4 +119,3 @@ Recently finished:
 - J5973 cancelled: Verify condition for J5969 ()
 - J5971 done: Verify condition for J5066 (done)
 - J5970 done: Verify condition for J5288 (done)
-- J5969 done: Review HOS 011 P4:09a prep correction v07 (J5968, HOS PR #1118): independent non-producer (Existing oak-only FIX ruling published and checked by elected Chief in J5974: HOS PR 1119 MERGED as 2d55819131c8aed1a170667f7eed7efd1b866f57. Follow-up J5972 after J5969 is ready for offline correction and guarded driver preparation, then independent non-producer review. No Create, still KEEP or stage PASS; all production and Ben-watch holds and PRs 1113/1116/1118 unchanged.)
