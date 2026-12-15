@@ -112,7 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6027 | cloud | open | – | – | 137 vo · for claude · chief · HOS 137: independent non-producer Chief decision on voice evidence and Shorts repair | https://github.com/TheLaughingGod1986/orbit-with-ben/issues/1775#issuecomment-7653799762 |
 | J6028 | mini | blocked | claudecode | – | review · Verify condition for J5976 |  |
 | J6029 | mini | blocked | claudecode | – | review · Verify condition for J6002 |  |
-| J6031 | mini | open | – | – | review · Verify condition for J6004 |  |
+| J6031 | mini | claimed | claudecode | 2026-12-15T11:46Z | review · Verify condition for J6004 |  |
 
 Recently finished:
 
