@@ -560591,13 +560591,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-15T13:57Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-15T13:53Z",
-      "result": "parked for Chief: pushed exact SHA 5ba3792f31 to codex/j6046-chief-review, opened PR #2025 (jobs/reviews/J6046/CHIEF_REVIEW.md only, privacy read passed, role identity). Not records-only, so no worker merge; elected-Chief merge review queued as J6053. J6046 stays held; not closed, no media acceptance.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-15T13:53Z",
@@ -560613,10 +560613,15 @@
           "at": "2026-12-15T13:58Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: pushed exact SHA 5ba3792f31 to codex/j6046-chief-review, opened PR #2025 (jobs/reviews/J6046/CHIEF_REVIEW.md only, privacy read passed, role identity). Not records-only, so no worker merge; elected-Chief merge review queued as J6053. J6046 stays held; not closed, no media acceptance."
+        },
+        {
+          "at": "2026-12-15T14:12Z",
+          "by": "codex",
+          "what": "rerouted to codex: Elected-Chief review verified publication at PR 2025 exact head 5ba3792f31. Transfer this completed publication job for closure only; existing J6053 retains merge decision and J6046 stays held."
         }
       ],
       "remaining_action": "Publish J6046 Chief review from completed Codex branch",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "plain": "Publish the completed surgery picture review after checking it for private information",
       "progress": {
@@ -560626,6 +560631,13 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "blocked",
+        "by": "claudecode"
       }
     },
     {
