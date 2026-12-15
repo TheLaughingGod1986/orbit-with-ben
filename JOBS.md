@@ -105,6 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5965 | mini | claimed | gemini | 2026-12-15T02:22Z | 020 thumbs · for gemini · review · `gemini-argon` · Packaging panel (gemini): J5819 Jupiter and Andromeda thumbnail B candidates |  |
 | J5966 | mini | open | – | – | review · Verify condition for J5729 |  |
 | J5967 | mini | open | – | – | review · Verify condition for J5819 |  |
+| J5968 | mini | open (after J5962) | – | – | 011 picture · review · HOS 011 P4:09a: resolve continuity suffix and capital conflicts | J5962 |
 
 Recently finished:
 
