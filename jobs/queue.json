@@ -553372,9 +553372,14 @@
           "at": "2026-12-15T01:49Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-15T02:50:00Z"
+        },
+        {
+          "at": "2026-12-15T02:31Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-15T03:00:00Z"
         }
       ],
-      "remaining_action": "Publish the finished FIX review through Claude Code (J5964) for Chief handoff",
+      "remaining_action": "Wait for the reviewed FIX report to be merged by J5964",
       "due": "2026-12-16T12:00:00Z",
       "for": "codex",
       "kind": "review",
@@ -553396,11 +553401,8 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J5961-review codex/J5961-review (commit 2a913bf7a4 not yet on origin or in a PR; J5964 open for claudecode)",
-        "check_at": "2026-12-15T02:50:00Z",
-        "last_recheck": "J5963",
-        "checked_at": "2026-12-15T01:49:52+00:00",
-        "checked_by": "gemini"
+        "condition": "J5964 Chief ruling confirms the FIX report at PR 2014 head 2a913bf7a44ff5287bf84cb32cdd7665d2b2842b. Publication review complete but merge remains conditional on exact-head Rules run 49447241980 and safe local merge verification. Close this completed FIX review only after J5964 verifies merge. Corrected preparation is J5975 and independent review J5976; no enrolment acceptance or J5302 release.",
+        "check_at": "2026-12-15T03:00:00Z"
       }
     },
     {
