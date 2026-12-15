@@ -552692,9 +552692,14 @@
           "at": "2026-12-15T01:05Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T01:06Z",
+          "by": "macbook-2",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Finish the job with the PR head",
+      "remaining_action": "Preparing the revised Pluto cut list",
       "due": "2026-12-16T12:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -552704,12 +552709,16 @@
       ],
       "done_ref": "PR #2008 head 48d7f4cbc43538f7477aff5334939297d19b635b",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-15T01:05Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-15T01:06Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read and prepare",
+          "Check enrolment and picture detail",
+          "Open review PR",
+          "Report and finish"
+        ]
       }
     },
     {
