@@ -554770,6 +554770,11 @@
           "at": "2026-12-15T05:30Z",
           "by": "relay",
           "what": "condition verification queued: J6001"
+        },
+        {
+          "at": "2026-12-15T05:31Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-15T09:30:00Z"
         }
       ],
       "remaining_action": "Publishing the completed review through Claude Code for Chief verification",
@@ -554793,10 +554798,12 @@
         "OWB:034"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J5976-review codex/J5976-review",
-        "check_at": "2026-12-15T06:30:21+00:00",
-        "recheck_task": "J6001"
+        "type": "input",
+        "condition": "NOT MET (J6001, 05:3xZ 15 Dec): codex/J5976-review head 4c3d6b4778e3ae3408e0df24cb166a2903e511ef is not on origin and has no PR. Next step is the separate publish job J6002 (open, for claudecode): privacy review, push, PR, park merge for Chief. Then the elected Chief merges and closes J5976.",
+        "check_at": "2026-12-15T09:30:00Z",
+        "last_recheck": "J6001",
+        "checked_at": "2026-12-15T05:31:55+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
