@@ -109,11 +109,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6057 | mini | open (after J6056) | – | – | 011 picture · review · HOS 011 P3:08b v06 independent offline proposal review |  |
 | J6058 | any | open (after J6057) | – | – | 011 picture · chief · HOS 011 P3:08b v06 offline proposal Chief decision |  |
 | J6062 | mini | blocked | – | – | review · Field Order History: St Nazaire drop-off read once Studio shows its retention curve |  |
-| J6066 | mini | claimed | claudecode | 2026-12-15T17:11Z | review · Verify condition for J4938 |  |
 | J6067 | mini | open | – | – | review · Verify condition for J5972 |  |
 
 Recently finished:
 
+- J6066 done: Verify condition for J4938 (done)
 - J6065 done: Verify condition for J6046 (done)
 - J6064 done: Verify condition for J5819 (done)
 - J6063 done: Verify condition for J3481 (done)
@@ -123,4 +123,3 @@ Recently finished:
 - J6056 done: HOS 011 P3:08b v06 offline composition correction proposal (HOS 011 P3:08b v06 offline composition correction proposal published on main-based HOS PR #1141 (head 44d2290ad31971913ccbbe6b19cbd1f08492f903, 8 files under jobs/reviews/J6056/, 0 media). Proposes 3-image pure-guide-assisted isolation withholding full-scene P3:08a v02 a2172c31 from v06 Flow inputs (preserved untouched on NAS as continuity/likeness benchmark; residual Criterion-6 likeness-drift risk explicitly flagged as automatic FIX), deterministic pure-PIL guide (clean 090fcf37, labelled d7153fe0, 0 gap px, 26 px collar skin gap, 2.986 min adult gallery ratio), PROMPTS_v06.json (b874fd13, resolved prompt 97e2d22c, 6424 chars), verbatim locks (a1757a7c, 36833657, f64f0247, 15a9bea3, window 0.00-7.64 s, taped=0), rejected v05 6d7e26f1 added to never_attach. verify_proposal_v06.py ALL CHECKS PASS. HOS desk #694 (#7739556878) and OWB thread posted. 0 Creates, 0 attachments, 0 NAS writes, 0 credits / GBP 0. Ready for J6057 independent non-producer review (model family != gemini) and J6058 Chief decision; all holds intact.)
 - J6055 done: Verify condition for J6013 (done)
 - J6054 done: Verify condition for J6012 (done)
-- J6053 done: Merge review: J6046 Chief review PR #2025 (Chief (claude) 15 Dec: OWB PR #2025 (Codex's J6046 acting-Chief ruling: visual FIX, hold retained) read and merged locally under the role identity; privacy clean. J6046 stays held for the J6058 decision.)
