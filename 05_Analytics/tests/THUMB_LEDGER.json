@@ -2159,7 +2159,7 @@
     },
     {
       "id": "T047",
-      "status": "running",
+      "status": "done",
       "started": "2026-11-29",
       "channel": "owb",
       "film": "023",
@@ -2180,8 +2180,24 @@
         "sha256": "3780b5498266921d59c987223f31a5e9a32fd7dd36b5ccad600a286ffcabaa14",
         "text": "VENUS LOST WATER"
       },
-      "result": null,
-      "note": "J4028: v01 rejected by J4027; Gemini fallback v02 exact-file PASS. Hook VENUS LOST WATER; saturation 165.4, near-black 23.8%. Proposed only, not armed. One conditional thumbnail-only successor to T034 authorized; live A/title unchanged. Round-2 title is a later proposal only. See jobs/reviews/J4028/REVIEW.md. | J4082 armed 2026-11-29T14:34:07Z (experimentId=3, CREATOR_EXPERIMENT_STATE_STARTED, thumbnail-only, 2 arms: unchanged live A MELTS LEAD sha256 2d0de6a4...9f049 vs approved v02 B VENUS LOST WATER sha256 3780b549...bbaa14; reloaded and verified Test running 13d 23h left; title/desc/Public/audience unchanged; prior FINISHED T034 exp 2 preserved in jobs/reviews/J4082/; 14-day readback queued as J4111 for 2026-12-13).",
+      "result": {
+        "wt_a": null,
+        "wt_b": null,
+        "winner": "draw",
+        "read": "2026-12-13",
+        "result_state": "CREATOR_EXPERIMENT_RESULT_STATE_NOT_ENOUGH_DATA",
+        "finished_reason": "CREATOR_EXPERIMENT_FINISHED_REASON_COMPLETED",
+        "winner_arm": "CREATOR_EXPERIMENT_ARM_UNSPECIFIED",
+        "selected_arm": "CREATOR_EXPERIMENT_ARM_1",
+        "experiment_id": 3,
+        "started_at_utc": "2026-11-29T14:34:07Z",
+        "finished_at_utc": "2026-12-13T15:32:25Z",
+        "studio_read_utc": "2026-12-13T15:38:49Z",
+        "modal_read_utc": "2026-12-13T15:41:06Z",
+        "read_by": "J4111 gemini, Studio A/B test report modal + get_creator_videos videoCreatorExperiment (read-only, CDP 9223)",
+        "evidence": "jobs/reviews/J4111/REPORT.md"
+      },
+      "note": "J4028: v01 rejected by J4027; Gemini fallback v02 exact-file PASS. Hook VENUS LOST WATER; saturation 165.4, near-black 23.8%. Proposed only, not armed. One conditional thumbnail-only successor to T034 authorized; live A/title unchanged. Round-2 title is a later proposal only. See jobs/reviews/J4028/REVIEW.md. | J4082 armed 2026-11-29T14:34:07Z (experimentId=3, CREATOR_EXPERIMENT_STATE_STARTED, thumbnail-only, 2 arms: unchanged live A MELTS LEAD sha256 2d0de6a4...9f049 vs approved v02 B VENUS LOST WATER sha256 3780b549...bbaa14; reloaded and verified Test running 13d 23h left; title/desc/Public/audience unchanged; prior FINISHED T034 exp 2 preserved in jobs/reviews/J4082/; 14-day readback queued as J4111 for 2026-12-13). | J4111 14-day readback (2026-12-13T15:38:49Z / modal 15:41:06Z, CDP 9223, read-only): experimentId=3 FINISHED (COMPLETED, 2026-11-29T14:34:07Z to 2026-12-13T15:32:25Z), NOT_ENOUGH_DATA ('Not enough impressions to declare a winner', watch-time shares '—' / null), selectedArm=CREATOR_EXPERIMENT_ARM_1 (Arm 1 / Option A MELTS LEAD retained, live maxresdefault sha256 2d0de6a4...9f049 unchanged), title 'What Happened to Venus?' unchanged; Round-2 title proposal remains parked for Chief. Recorded as draw via thumb_ledger.py result T047. Evidence: jobs/reviews/J4111/REPORT.md.",
       "history": [
         {
           "recorded": "2026-11-29",
@@ -2214,12 +2230,14 @@
       },
       "started_at_utc": "2026-11-29T14:34:07Z",
       "experiment_id": 3,
-      "experiment_state": "CREATOR_EXPERIMENT_STATE_STARTED",
+      "experiment_state": "CREATOR_EXPERIMENT_STATE_FINISHED",
       "arm_count": 2,
       "test_type": "thumbnail_only",
       "readBack": "2026-12-13",
       "readback_job": "J4111",
-      "evidence": "jobs/reviews/J4082/REPORT.md"
+      "evidence": "jobs/reviews/J4082/REPORT.md",
+      "finished_at_utc": "2026-12-13T15:32:25Z",
+      "readback_evidence": "jobs/reviews/J4111/REPORT.md"
     },
     {
       "id": "T048",
