@@ -539017,9 +539017,14 @@
           "at": "2026-12-15T02:22Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T02:22Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Apply independent findings and repair picture cues and current records",
+      "remaining_action": "Reading Gemini J5783 findings and the v04 candidate",
       "kind": "script",
       "plain": "Matching the Seabees pictures to the narration and finishing the script records",
       "rerouted_from": {
@@ -539032,12 +539037,20 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-15T02:22Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read Gemini J5783 findings + v04",
+          "Apply fact fixes to narration",
+          "Re-key picture plan to word cues at 128/135/150",
+          "Reconcile packaging/status/sources",
+          "Open WW2 PR and park for clearance"
+        ]
+      },
+      "taskKeys": [
+        "WW2:023"
+      ]
     },
     {
       "id": "J5785",
