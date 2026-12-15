@@ -1,5 +1,5 @@
 {
-  "next_id": 5985,
+  "next_id": 5986,
   "jobs": [
     {
       "id": "J0001",
@@ -555062,6 +555062,35 @@
       "for": "gemini",
       "kind": "review",
       "plain": "Checks the archive repair and verifies the four History of Science copies already moved"
+    },
+    {
+      "id": "J5985",
+      "title": "Decide whether the repaired archive sweep can resume",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Follow-up to J5982. Review the repair proposal and independent verification jobs linked in the queue history/ref. Check current Chief authority. Rule on the exact repair head, any explicitly proposed metadata amendment and the four already-moved roots. Merge only reviewed green same-owner main-based PRs using the local role-identity merger. J5926 must stay held until the repair and independent verification are accepted; any missing evidence gets a concrete fix job, not a repeated parked-for-Chief note. If accepted, update J5926 with exact helper hash, eligible destinations and guards, reopen only within its original 01:00-06:00 UTC execution window (or use a timed window hold). Do not waive a failed check. No NAS overwrite/deletion, no orphan git operations, no money, no changes to J4659 or unrelated holds.\n",
+      "ref": "J5982",
+      "film": "",
+      "stage": "",
+      "after": "J5984",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-15T03:21Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T03:21Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Review the repair and independent archive checks before allowing any further move",
+      "kind": "chief",
+      "plain": "Decides whether the repaired History of Science archive checks are safe to resume"
     }
   ],
   "focus": [
