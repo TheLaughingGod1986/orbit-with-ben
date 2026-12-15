@@ -556984,13 +556984,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook",
       "since": "2026-12-15T06:25Z",
-      "eta": "2026-12-15T08:25Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-15T06:20Z",
-      "result": "",
+      "result": "PR #2019 (macbook/J6007, head c23bb10e17): CONDITION NOT MET (verified 2026-12-15T06:29Z-06:32Z). PR #1929 (macbook/J5651, head 9099a9073932) remains OPEN with 0 reviews and 1 sweep comment (#7711780278, 2026-12-14T19:48:01Z) confirming J5651 stays blocked; PR #1941 (J5701) merged at 2026-12-14T19:46:57Z while #1980, #1988, #1990, #2001 remain OPEN with 0 reviews/comments. Studio thread #1775 (all 226 comments after #7701503111 through #7725546941) has no Chief ruling, Ben comment, scope approval, or runner/reroute change for J5651; across 111 jobs created since J5896 (J5897-J6007), none resolves or reroutes J5651; J5651 remains blocked (kind: assembly, no for: override) and scripts/macbook_worker.py line 451 still runs Codex --approve-for-me. Read-only MacBook check confirms Slot 1 still holds 510 tmp_pack_* files (104528776876 bytes, all >2h old, newest 2026-12-12T15:09:02Z, size-garbage 102078883 KiB), Slot 2 has 0, free space 126433607680 bytes (87% capacity), git fsck --connectivity-only exit 0 (0 active git processes). Kept J5651 blocked via jobs.py wait --type input --recheck J6007 --check-at 2026-12-15T12:35:00Z. Zero files deleted, zero spend, no merge.",
       "history": [
         {
           "at": "2026-12-15T06:20Z",
@@ -557026,6 +557026,11 @@
           "at": "2026-12-15T06:32Z",
           "by": "macbook",
           "what": "step 3 of 4 done"
+        },
+        {
+          "at": "2026-12-15T06:34Z",
+          "by": "macbook",
+          "what": "done: PR #2019 (macbook/J6007, head c23bb10e17): CONDITION NOT MET (verified 2026-12-15T06:29Z-06:32Z). PR #1929 (macbook/J5651, head 9099a9073932) remains OPEN with 0 reviews and 1 sweep comment (#7711780278, 2026-12-14T19:48:01Z) confirming J5651 stays blocked; PR #1941 (J5701) merged at 2026-12-14T19:46:57Z while #1980, #1988, #1990, #2001 remain OPEN with 0 reviews/comments. Studio thread #1775 (all 226 comments after #7701503111 through #7725546941) has no Chief ruling, Ben comment, scope approval, or runner/reroute change for J5651; across 111 jobs created since J5896 (J5897-J6007), none resolves or reroutes J5651; J5651 remains blocked (kind: assembly, no for: override) and scripts/macbook_worker.py line 451 still runs Codex --approve-for-me. Read-only MacBook check confirms Slot 1 still holds 510 tmp_pack_* files (104528776876 bytes, all >2h old, newest 2026-12-12T15:09:02Z, size-garbage 102078883 KiB), Slot 2 has 0, free space 126433607680 bytes (87% capacity), git fsck --connectivity-only exit 0 (0 active git processes). Kept J5651 blocked via jobs.py wait --type input --recheck J6007 --check-at 2026-12-15T12:35:00Z. Zero files deleted, zero spend, no merge."
         }
       ],
       "remaining_action": "Updated J5651 hold; opening evidence PR on macbook/J6007",
@@ -557044,7 +557049,8 @@
           "Update J5651 wait/reopen state",
           "Finish J6007 and post studio thread report"
         ]
-      }
+      },
+      "done_ref": "PR #2019"
     }
   ],
   "focus": [
