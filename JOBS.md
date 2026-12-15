@@ -112,11 +112,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6056 | mini | open (after J6049) | – | – | 011 picture · review · HOS 011 P3:08b v06 offline composition correction proposal |  |
 | J6057 | mini | open (after J6056) | – | – | 011 picture · review · HOS 011 P3:08b v06 independent offline proposal review |  |
 | J6058 | any | open (after J6057) | – | – | 011 picture · chief · HOS 011 P3:08b v06 offline proposal Chief decision |  |
-| J6059 | mini | claimed | claudecode | 2026-12-15T16:33Z | review · Verify condition for J6049 |  |
 | J6060 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6049 via Claude Code after privacy review (bebb64049f) |  |
 
 Recently finished:
 
+- J6059 done: Verify condition for J6049 (J6049 publish condition MET: codex/j6049-final-disposition on origin at bebb64049f, PR #2026 open; wait --recheck J6059 recorded (check 20:35Z); Chief to merge PR #2026 and close J6049/J6060)
 - J6055 done: Verify condition for J6013 (done)
 - J6054 done: Verify condition for J6012 (done)
 - J6052 done: Verify condition for J6046 (done)
@@ -126,4 +126,3 @@ Recently finished:
 - J6047 done: Verify condition for J6044 (Condition unmet. Read J6044 history, J6045 REVIEW and VERIFICATION, active J6046 at 2/6, and current HOS draft 1139 at unchanged 183810a7. Replacement Create traces are present but independent non-producer review and separate elected-Chief image acceptance are absent. J6044 remains blocked; --recheck J6047 recorded, original retry 2026-12-16T13:30:00Z preserved. No generation, spend, stage PASS or live changes.)
 - J6045 done: HOS 011: Chief recovery decision after J6044 pre-Create stop (ACCEPT separately scoped fresh attempt J6046 after verified J6044 pre-Create abort. Nine receipt checks and 13 guard AST matches; 13 privacy tests pass. Decision PR 2023 merged 4eb242f183. J6044/J5924 and all image/film-watch holds remain; no spend or generation.)
 - J6043 done: Verify condition for J5792 (done)
-- J6042 done: HOS 011 P3:08b v05: Chief decision on J5946 guide after J6041 review (ACCEPT guide/prompt only: HOS PR 1138 merged cb19c506 after green CI and role-identity privacy scan. Two guide builds and prompt rebuild match NAS. J6044 queued for one zero-credit still, independent output review required; J5924 hold updated via J6040, next check 18:15Z. Desk ruling 7736172171. No film-stage PASS or generation.)
