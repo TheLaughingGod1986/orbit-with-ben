@@ -554488,9 +554488,14 @@
           "at": "2026-12-15T02:56Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-15T09:00:00Z"
+        },
+        {
+          "at": "2026-12-15T06:38Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-15T09:00:00Z"
         }
       ],
-      "remaining_action": "Publishing the draft preparation and queuing an independent Chief review",
+      "remaining_action": "Wait for the offline attribution repair and its independent acceptance",
       "kind": "assembly",
       "plain": "Finish the monument picture instructions and prepare the guarded image tool",
       "progress": {
@@ -554510,12 +554515,9 @@
         "HOS:011"
       ],
       "hold": {
-        "type": "input",
-        "condition": "PART MET (J5980, 03:00Z): exact SHA 4e960a2d pushed to codex/J5972-oak-driver, draft HOS PR #1120 opened (stacked on #1118/#1116). UNMET: independent Chief review J5978 of the manifest and driver; then Chief completes J5972. No merge by worker.",
-        "check_at": "2026-12-15T09:00:00Z",
-        "last_recheck": "J5980",
-        "checked_at": "2026-12-15T02:56:25+00:00",
-        "checked_by": "claudecode"
+        "type": "dependency",
+        "condition": "J6008 FIX accepts independent J5978: J6009 offline quarantine correction, J6010 non-producer review and J6011 separate non-producer Chief acceptance/publication required; J5972 remains incomplete. No arming or Create authority.",
+        "check_at": "2026-12-15T09:00:00Z"
       }
     },
     {
