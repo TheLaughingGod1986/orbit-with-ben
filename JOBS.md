@@ -104,12 +104,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5976 | mini | open (after J5975) | – | – | 034 edit · for codex · review · Pluto Short 5: independently review the corrected observatory preparation |  |
 | J5978 | any | open | – | – | 011 picture · for claudecode · chief · HOS 011 P4:09a: independent review of oak manifest and disabled guarded driver | J5972 |
 | J5985 | any | open (after J5984) | – | – | chief · Decide whether the repaired archive sweep can resume | J5982 |
-| J5988 | any | claimed | codex | 2026-12-15T05:43Z | chief · Chief decision on J5987 review of the J5983 sweep repair | https://github.com/TheLaughingGod1986/history-of-science/pull/1123 |
 | J5989 | mini | open | – | – | for codex · assembly · J5988: revise J5983 sweep proposal for paired provenance metadata | https://github.com/TheLaughingGod1986/history-of-science/pull/1122 |
 | J5990 | any | open | – | – | for claudecode · review · J5988: sanitise private mount detail in J5987 review | https://github.com/TheLaughingGod1986/history-of-science/pull/1123 |
 
 Recently finished:
 
+- J5988 done: Chief decision on J5987 review of the J5983 sweep repair (Chief REQUEST CHANGES accepted; preparation-only sidecar amendment selected; J5989 revision and J5990 sanitisation queued. J5926 STOPPED and J4659 held. No merges or release.)
 - J5987 done: Independent review of the stopped archive sweep repair proposal (Independent review recorded: HOS PR 1123 jobs/reviews/J5987/REVIEW.md. REQUEST CHANGES. Tests reproduce (27/27, preflight 67/67, hashes match), and the guards and exact inventory are sound. Blocking B1: rsync -rl and Python writes both get com.apple.provenance on the Mini, and NFS turns that into ._ twins, so the v02 plan would STOP and leave sidecars on the NAS. Non-blocking: N1-N4. Chief decision queued as J5988. No cleanup PASS, no merge, no NAS write; J5926 stays stopped.)
 - J5986 done: Verify condition for J3739 (done)
 - J5984 done: Independently verify the archive repair and four prior moves (done)
@@ -119,4 +119,3 @@ Recently finished:
 - J5980 done: Verify condition for J5972 (J5972 publish done: exact SHA 4e960a2d pushed to codex/J5972-oak-driver, draft HOS PR #1120 (jobs/reviews/J5972 only, stacked on #1118). J5972 hold re-recorded PART MET; UNMET = Chief review J5978 + Chief completion. No merge, no spend.)
 - J5979 done: Verify condition for J5961 (done)
 - J5977 done: Verify condition for J5302 (done)
-- J5974 done: Publish J5969 via Claude Code after privacy review (f8458a29eb) (Chief review ACCEPT publication: owner PR 1119 exact head f8458a29eb, full 42-line diff privacy-clean, required CI green; role-identity merge 2d55819131c8aed1a170667f7eed7efd1b866f57 confirmed MERGED on main. Existing J5969 oak-only FIX stands. Close J5969 publication hold and release dependent J5972 offline prep; no Create or film-stage PASS.)
