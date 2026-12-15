@@ -107,11 +107,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6046 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 P3:08b v05: separately scoped guarded still after pre-Create abort | J6045 / OWB PR 2023 / HOS PR 1139 |
 | J6058 | any | open (after J6057) | – | – | 011 picture · chief · HOS 011 P3:08b v06 offline proposal Chief decision |  |
 | J6062 | mini | blocked | – | – | review · Field Order History: St Nazaire drop-off read once Studio shows its retention curve |  |
-| J6068 | mini | claimed | claudecode | 2026-12-15T16:25Z | for claudecode · assembly · Publish J6067 via Claude Code after privacy review (f3d414dd6e) |  |
 
 Recently finished:
 
 - J6069 done: Verify condition for J5989 (done)
+- J6068 done: Publish J6067 via Claude Code after privacy review (f3d414dd6e) (done)
 - J6067 done: Verify condition for J5972 (J6068 Chief accepted verification; PR2027 merged to main at 1fd30150d644bce5318455f2279b79402fe62aa2. Publication complete. J5972 already closed under existing J6011 offline acceptance. No Create, credit, stage PASS or live change authorised.)
 - J6066 done: Verify condition for J4938 (done)
 - J6065 done: Verify condition for J6046 (done)
@@ -120,4 +120,3 @@ Recently finished:
 - J6061 done: Field Order History: add four picture lessons from the B-29 drop-off read to LEARNINGS (Rows #46-#49 added to ww2-channel studio/LEARNINGS.md (the channel's ledger; the brief's 05_Analytics/LEARNINGS.md does not exist), each citing OWB 05_Analytics/ww2/autopsy/RqYjADxvJy8_J5066_dropoff.md (PR #2022). Row #49 is a proposal only, no gate code change. Pushed to ww2-channel main as 0193ae3 under the role identity; RULES.md untouched.)
 - J6060 done: Publish J6049 via Claude Code after privacy review (bebb64049f) (OWB PR #2026 (J6049 final disposition, head bebb64049f) is merged on main at 8777b895f3 (14:39Z 15 Dec). Nothing left to publish.)
 - J6059 done: Verify condition for J6049 (J6049 publish condition MET: codex/j6049-final-disposition on origin at bebb64049f, PR #2026 open; wait --recheck J6059 recorded (check 20:35Z); Chief to merge PR #2026 and close J6049/J6060)
-- J6057 done: HOS 011 P3:08b v06 independent offline proposal review (Independent non-producer review (claudecode/Claude vs gemini) of J6056 HOS PR #1141 @44d2290a: FIX, 4 changes, on HOS draft PR #1142 (50944c31, jobs/reviews/J6057/REVIEW.md + VERDICT.json, 0 media). Verifier ALL CHECKS PASS; guide hashes 090fcf37/d7153fe0/c0b1fb92 reproduced; v05 verbatim locks, 3-image order, exclusions (+6d7e26f1) and window 0.00-7.64 s confirmed; no J6056 NAS/spend/media. C1/C2/C4/C5 met; no clean accepted alternative to a2172c31 exists. R1 precedent claim wrong (P4:09a v06 Chief FIX; no Warren/Abbott likeness precedent); R2 C6 likeness = FIX-open Chief decision (a text-only attempt, recommended, vs b fresh plate); R3 drop dangling 'P3:08a likeness' image names; R4 lower Abbott pupils to match forward/down prose. 0 Creates/credits; holds unchanged; Chief decision J6058.)
