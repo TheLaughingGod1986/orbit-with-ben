@@ -552366,20 +552366,34 @@
           "at": "2026-12-15T00:36Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T00:37Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: Fresh job; J5931 kit is the base"
         }
       ],
-      "remaining_action": "Create one corrected still and return it for independent review",
+      "remaining_action": "Building the v06 single-row kit from the J5931 driver",
       "for": "claudecode",
       "kind": "image",
       "plain": "Create the corrected anaesthesia monument close-up from the approved layout guide",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-15T00:36Z",
+        "of": 5,
+        "at": "2026-12-15T00:37Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Build v06 kit from J5931 driver",
+          "Dry run + live UI checks",
+          "One zero-credit Create",
+          "NAS save + attribution checks",
+          "Draft HOS PR + review job"
+        ],
+        "note": "Fresh job; J5931 kit is the base"
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
