@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5961 | mini | blocked | codex | – | 034 edit · for codex · review · Pluto Short 5: independently review the replacement observatory shot and enrolment |  |
 | J5962 | mini | claimed | codex | 2026-12-15T03:51Z | 011 picture · review · Review HOS 011 P4:09a continuity prompt prep (J5959, HOS PR #1116): independent non-producer | J5959 |
 | J5964 | mini | open | – | – | for claudecode · assembly · Publish J5961 via Claude Code after privacy review (2a913bf7a4) |  |
-| J5965 | mini | open | – | – | 020 thumbs · for gemini · review · `gemini-argon` · Packaging panel (gemini): J5819 Jupiter and Andromeda thumbnail B candidates |  |
+| J5965 | mini | claimed | gemini | 2026-12-15T02:22Z | 020 thumbs · for gemini · review · `gemini-argon` · Packaging panel (gemini): J5819 Jupiter and Andromeda thumbnail B candidates |  |
 | J5966 | mini | open | – | – | review · Verify condition for J5729 |  |
 | J5967 | mini | open | – | – | review · Verify condition for J5819 |  |
 
