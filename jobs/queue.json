@@ -552688,13 +552688,13 @@
       "stage": "",
       "after": "J5957",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-15T00:58Z",
-      "eta": "2026-12-15T02:58Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-15T00:46Z",
-      "result": "",
+      "result": "FIX: independent review at 0d78256d24 / PR #2009. Exact digests and 23.667 s band reproduce, but 13 retained R02 composite frames fail both polish floors; incidental R02 metadata also violates literal unchanged-row requirement. J5957 reopened for bounded existing-asset R02 preparation under review scope. J5302 remains blocked from production. No render, enrolment, NAS write, spend or merge.",
       "history": [
         {
           "at": "2026-12-15T00:46Z",
@@ -552725,6 +552725,11 @@
           "at": "2026-12-15T01:03Z",
           "by": "codex",
           "what": "step 3 of 3 done: FIX committed as 0d78256d24 and published in successor PR #2009. Independent digests/preflight verified; 13 R02 composite frames fail both floors. J5957 reopened for bounded preparation; no render or merge."
+        },
+        {
+          "at": "2026-12-15T01:03Z",
+          "by": "codex",
+          "what": "done: FIX: independent review at 0d78256d24 / PR #2009. Exact digests and 23.667 s band reproduce, but 13 retained R02 composite frames fail both polish floors; incidental R02 metadata also violates literal unchanged-row requirement. J5957 reopened for bounded existing-asset R02 preparation under review scope. J5302 remains blocked from production. No render, enrolment, NAS write, spend or merge."
         }
       ],
       "remaining_action": "Review complete; producer must repair the low-detail Pluto shot",
@@ -552746,7 +552751,8 @@
       },
       "taskKeys": [
         "OWB:034"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2009"
     }
   ],
   "focus": [
