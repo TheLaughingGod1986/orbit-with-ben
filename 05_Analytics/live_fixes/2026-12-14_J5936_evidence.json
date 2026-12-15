@@ -1,0 +1,515 @@
+{
+ "job": "J5936",
+ "agent": "claudecode",
+ "api_read": "YouTube Data API v3 (authenticated, uploads playlist maxResults=50), 2026-12-14",
+ "studio_read": "YouTube Studio on CDP 9223 (existing Studio tab reused), desk-lock studio-9223",
+ "url_check": "curl -L, Safari UA, 25 s timeout",
+ "channel": "Orbit With Ben (UC_esArsDKd3GJvOkeO0DUog)",
+ "compared_with": "05_Analytics/live_fixes/2026-12-11_J5547_evidence.json",
+ "linked_films": [
+  {
+   "id": "-jmMROGoZCM",
+   "privacy": "public",
+   "publishAt": null,
+   "title": "Why You Can't Stand On Jupiter"
+  },
+  {
+   "id": "13q4_EoLEN4",
+   "privacy": "public",
+   "publishAt": null,
+   "title": "Space Documentary for Sleep: A Slow Journey From the Moon to Andromeda"
+  },
+  {
+   "id": "2fsQcea-voM",
+   "privacy": "public",
+   "publishAt": null,
+   "title": "Why the Moon Is Slowly Leaving Us — and What Happens When It's Gone"
+  },
+  {
+   "id": "55AEQwvs36g",
+   "privacy": "public",
+   "publishAt": null,
+   "title": "How Long Do Saturn's Rings Have Left?"
+  },
+  {
+   "id": "6bbbvfCx6zY",
+   "privacy": "public",
+   "publishAt": null,
+   "title": "What If Earth Stopped Spinning? (It's Already Slowing Down)"
+  },
+  {
+   "id": "F-jImX5h7ws",
+   "privacy": "public",
+   "publishAt": null,
+   "title": "What Happens When a Star Enters Our Solar System?"
+  },
+  {
+   "id": "G5uMANXHtNU",
+   "privacy": "public",
+   "publishAt": null,
+   "title": "What Happens When Earth's Magnetic Field Flips? (183 Times So Far)"
+  },
+  {
+   "id": "Js6EQJ8qDi8",
+   "privacy": "public",
+   "publishAt": null,
+   "title": "Could a Robot Survive on Mars? (One Lasted 14 Years)"
+  },
+  {
+   "id": "T3cBBss1F60",
+   "privacy": "public",
+   "publishAt": null,
+   "title": "What Would Happen If You Landed on Titan? (Seas of Liquid Gas)"
+  },
+  {
+   "id": "VBaYRPp85Sw",
+   "privacy": "public",
+   "publishAt": null,
+   "title": "What Happened to Venus?"
+  },
+  {
+   "id": "c5AdqQsnnys",
+   "privacy": "public",
+   "publishAt": null,
+   "title": "How Far Is the Nearest Star? (You Can't See It, and It Has a Planet)"
+  },
+  {
+   "id": "h8HGfyShEHI",
+   "privacy": "public",
+   "publishAt": null,
+   "title": "Is the Sun Getting Brighter?"
+  },
+  {
+   "id": "ileYnHpLLCU",
+   "privacy": "public",
+   "publishAt": null,
+   "title": "Space Documentary: A Calm 600-Light-Year Journey From Earth"
+  },
+  {
+   "id": "jaAIgi5WuSM",
+   "privacy": "public",
+   "publishAt": null,
+   "title": "Why Does Pluto Have a Heart? (And Why It Has Zero Craters)"
+  },
+  {
+   "id": "ojk-dfOpAmw",
+   "privacy": "public",
+   "publishAt": null,
+   "title": "What Happens During the Milky Way Andromeda Collision?"
+  },
+  {
+   "id": "rVqgtkBV3jc",
+   "privacy": "public",
+   "publishAt": null,
+   "title": "What Happens If You Travel Near Light Speed?"
+  },
+  {
+   "id": "vP1BbqZ_dnM",
+   "privacy": "private",
+   "publishAt": "2026-12-23T18:00:00Z",
+   "title": "Betelgeuse Supernova: How Long Does It Have Left?"
+  }
+ ],
+ "sleep_film_chapter_check": {
+  "master": "_sleep_video_01/sleep_video_01_master_v02.mp4 (UPLOADS.json), 6502.333 s",
+  "method": "sum of the 13 public_chapters_v01 part durations in running order + 4.0 s between chapters; 12 gaps x 4 s + 20 s closing fade = 6502.33 s exactly",
+  "max_abs_diff_s": 0.5,
+  "result": "all 13 live chapter times match"
+ },
+ "videos": [
+  {
+   "id": "fZRMJoSjkhs",
+   "title": "Why Is Flying on Titan 28 Times Easier Than on Earth?",
+   "privacy": "public",
+   "madeForKids": false,
+   "duration": "PT26S",
+   "publishedAt": "2026-12-14T11:30:22Z",
+   "description_sha256": "3eaa87913d953bcb7ed63816d97f20b2485fc13962a9e50ced8898823b1ddf3f",
+   "description_vs_J5547": "new",
+   "urls": [
+    {
+     "url": "https://dragonfly.jhuapl.edu/What-Is-Dragonfly/",
+     "http": 200
+    },
+    {
+     "url": "https://dragonfly.jhuapl.edu/Why-Titan/",
+     "http": 200
+    }
+   ],
+   "studio_read_at": "2026-12-14T21:29:05Z",
+   "channel_in_studio_body": true,
+   "related": [
+    "T3cBBss1F60"
+   ]
+  },
+  {
+   "id": "13q4_EoLEN4",
+   "title": "Space Documentary for Sleep: A Slow Journey From the Moon to Andromeda",
+   "privacy": "public",
+   "madeForKids": false,
+   "duration": "PT1H48M23S",
+   "publishedAt": "2026-12-12T21:00:13Z",
+   "description_sha256": "79eb3858614496fe7d70cf0f6061bc53db33002605d1ea5cd6f5dee20a1b6959",
+   "description_vs_J5547": "new",
+   "urls": [
+    {
+     "url": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+     "http": 200
+    },
+    {
+     "url": "https://creativecommons.org/licenses/by/4.0/",
+     "http": 200
+    },
+    {
+     "url": "https://youtu.be/-jmMROGoZCM",
+     "http": 200
+    },
+    {
+     "url": "https://youtu.be/2fsQcea-voM",
+     "http": 200
+    },
+    {
+     "url": "https://youtu.be/55AEQwvs36g",
+     "http": 200
+    },
+    {
+     "url": "https://youtu.be/6bbbvfCx6zY",
+     "http": 200
+    },
+    {
+     "url": "https://youtu.be/F-jImX5h7ws",
+     "http": 200
+    },
+    {
+     "url": "https://youtu.be/G5uMANXHtNU",
+     "http": 200
+    },
+    {
+     "url": "https://youtu.be/Js6EQJ8qDi8",
+     "http": 200
+    },
+    {
+     "url": "https://youtu.be/VBaYRPp85Sw",
+     "http": 200
+    },
+    {
+     "url": "https://youtu.be/c5AdqQsnnys",
+     "http": 200
+    },
+    {
+     "url": "https://youtu.be/h8HGfyShEHI",
+     "http": 200
+    },
+    {
+     "url": "https://youtu.be/ileYnHpLLCU",
+     "http": 200
+    },
+    {
+     "url": "https://youtu.be/ojk-dfOpAmw",
+     "http": 200
+    },
+    {
+     "url": "https://youtu.be/rVqgtkBV3jc",
+     "http": 200
+    },
+    {
+     "url": "https://youtu.be/vP1BbqZ_dnM",
+     "http": 200
+    }
+   ],
+   "studio_read_at": "2026-12-14T21:30:48Z",
+   "channel_in_studio_body": true,
+   "endscreen_elements": 2,
+   "endscreen_video_targets": [
+    "ileYnHpLLCU",
+    "13q4_EoLEN4"
+   ]
+  },
+  {
+   "id": "QEoYKIVvKBA",
+   "title": "What If the Solar Wind Blew Earth's Atmosphere Into Space?",
+   "privacy": "public",
+   "madeForKids": false,
+   "duration": "PT25S",
+   "publishedAt": "2026-12-12T11:30:34Z",
+   "description_sha256": "deee1898d2316a3989a341af49d4e1a23bf1f9306bbe897878a9e976215e901a",
+   "description_vs_J5547": "new",
+   "urls": [
+    {
+     "url": "https://geomag.bgs.ac.uk/education/reversals.html",
+     "http": 200
+    },
+    {
+     "url": "https://science.nasa.gov/science-research/earth-science/flip-flop-why-variations-in-earths-magnetic-field-arent-causing-todays-climate-change/",
+     "http": 200
+    }
+   ],
+   "studio_read_at": "2026-12-14T21:29:20Z",
+   "channel_in_studio_body": true,
+   "related": [
+    "G5uMANXHtNU"
+   ]
+  },
+  {
+   "id": "HuPpNmB61HE",
+   "title": "What Did New Horizons Discover Inside Pluto's Frozen Heart?",
+   "privacy": "public",
+   "madeForKids": false,
+   "duration": "PT37S",
+   "publishedAt": "2026-12-11T11:30:05Z",
+   "description_sha256": "9e3960f91b207353b657bd61d3acc7d475b8f45bcd0ed1a9b6287bb4a619319a",
+   "description_vs_J5547": "same",
+   "urls": [
+    {
+     "url": "https://science.nasa.gov/blogs/science-news/2026/08/05/nasas-new-horizons-finds-evidence-of-recent-liquid-on-plutos-surface/",
+     "http": 200
+    },
+    {
+     "url": "https://science.nasa.gov/dwarf-planets/pluto/facts/",
+     "http": 200
+    },
+    {
+     "url": "https://science.nasa.gov/mission/new-horizons/",
+     "http": 200
+    }
+   ],
+   "studio_read_at": "2026-12-14T21:29:34Z",
+   "channel_in_studio_body": true,
+   "related": [
+    "jaAIgi5WuSM"
+   ]
+  },
+  {
+   "id": "8A81QH9kNAA",
+   "title": "How Many Geminids Can You See on December 13?",
+   "privacy": "public",
+   "madeForKids": false,
+   "duration": "PT19S",
+   "publishedAt": "2026-12-10T11:30:22Z",
+   "description_sha256": "e451a1fb6038f737867dc41172415adc3c6735615b6da1facc2e61da783dff1c",
+   "description_vs_J5547": "same",
+   "urls": [
+    {
+     "url": "https://creativecommons.org/licenses/by/4.0/",
+     "http": 200
+    },
+    {
+     "url": "https://images.nasa.gov/details/288_ISSMeteorGeminids",
+     "http": 200
+    },
+    {
+     "url": "https://images.nasa.gov/details/as17-148-22727",
+     "http": 200
+    },
+    {
+     "url": "https://www.eso.org/public/videos/Geminidstimelapse3/",
+     "http": 200
+    },
+    {
+     "url": "https://www.eso.org/public/videos/Geminidstimelapse7/",
+     "http": 200
+    },
+    {
+     "url": "https://www.eso.org/public/videos/Geminidstimelapse9/",
+     "http": 200
+    },
+    {
+     "url": "https://www.glphoto.it/",
+     "http": 200
+    }
+   ],
+   "studio_read_at": "2026-12-14T21:29:49Z",
+   "channel_in_studio_body": true,
+   "related": []
+  },
+  {
+   "id": "lsOCcIYCud0",
+   "title": "What Will the Night Sky Look Like When Gliese 710 Arrives?",
+   "privacy": "public",
+   "madeForKids": false,
+   "duration": "PT24S",
+   "publishedAt": "2026-12-09T11:30:16Z",
+   "description_sha256": "84b53cf636d71c7522d97237c433fb073225c172062fea84051ed252b50a8b62",
+   "description_vs_J5547": "changed",
+   "urls": [
+    {
+     "url": "https://doi.org/10.1051/0004-6361/201629835",
+     "http": 403
+    },
+    {
+     "url": "https://doi.org/10.3847/2041-8213/ac816a",
+     "http": 200
+    }
+   ],
+   "studio_read_at": "2026-12-14T21:30:03Z",
+   "channel_in_studio_body": true,
+   "related": [
+    "F-jImX5h7ws"
+   ]
+  },
+  {
+   "id": "ileYnHpLLCU",
+   "title": "Space Documentary: A Calm 600-Light-Year Journey From Earth",
+   "privacy": "public",
+   "madeForKids": false,
+   "duration": "PT57M30S",
+   "publishedAt": "2026-12-08T18:00:18Z",
+   "description_sha256": "72916972fda5d82f001b80c65989c9dd91a3221c101664f23c08a23bf66cb9a9",
+   "description_vs_J5547": "changed",
+   "urls": [
+    {
+     "url": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+     "http": 200
+    },
+    {
+     "url": "https://creativecommons.org/licenses/by/4.0/",
+     "http": 200
+    },
+    {
+     "url": "https://youtu.be/13q4_EoLEN4",
+     "http": 200
+    },
+    {
+     "url": "https://youtu.be/6bbbvfCx6zY",
+     "http": 200
+    },
+    {
+     "url": "https://youtu.be/F-jImX5h7ws",
+     "http": 200
+    },
+    {
+     "url": "https://youtu.be/Js6EQJ8qDi8",
+     "http": 200
+    },
+    {
+     "url": "https://youtu.be/VBaYRPp85Sw",
+     "http": 200
+    },
+    {
+     "url": "https://youtu.be/c5AdqQsnnys",
+     "http": 200
+    },
+    {
+     "url": "https://youtu.be/rVqgtkBV3jc",
+     "http": 200
+    }
+   ],
+   "studio_read_at": "2026-12-14T21:31:03Z",
+   "channel_in_studio_body": true,
+   "endscreen_elements": 2,
+   "endscreen_video_targets": [
+    "13q4_EoLEN4",
+    "ileYnHpLLCU"
+   ]
+  },
+  {
+   "id": "fpc_Z3RkN_U",
+   "title": "Was Pluto a Frozen Fossil Where Nothing Changes?",
+   "privacy": "public",
+   "madeForKids": false,
+   "duration": "PT24S",
+   "publishedAt": "2026-12-07T11:30:20Z",
+   "description_sha256": "419e205213b648779d8012606c39a7c7a9f50fd771ae65c69dfdf326c5d3acb5",
+   "description_vs_J5547": "same",
+   "urls": [
+    {
+     "url": "https://science.nasa.gov/dwarf-planets/pluto/facts/",
+     "http": 200
+    },
+    {
+     "url": "https://science.nasa.gov/mission/new-horizons/",
+     "http": 200
+    },
+    {
+     "url": "https://youtu.be/jaAIgi5WuSM",
+     "http": 200
+    }
+   ],
+   "studio_read_at": "2026-12-14T21:30:18Z",
+   "channel_in_studio_body": true,
+   "related": [
+    "jaAIgi5WuSM"
+   ]
+  },
+  {
+   "id": "jaAIgi5WuSM",
+   "title": "Why Does Pluto Have a Heart? (And Why It Has Zero Craters)",
+   "privacy": "public",
+   "madeForKids": false,
+   "duration": "PT10M47S",
+   "publishedAt": "2026-12-06T18:00:28Z",
+   "description_sha256": "6add821a8bfa6e8a53b2ab0b819b090913857f582e931c5f2980675ed88e478e",
+   "description_vs_J5547": "same",
+   "urls": [
+    {
+     "url": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "http": 200
+    },
+    {
+     "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "http": 200
+    },
+    {
+     "url": "https://creativecommons.org/licenses/by/2.0/",
+     "http": 200
+    },
+    {
+     "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/plutofact.html",
+     "http": 200
+    },
+    {
+     "url": "https://science.nasa.gov/blogs/science-news/2026/08/05/nasas-new-horizons-finds-evidence-of-recent-liquid-on-plutos-surface/",
+     "http": 200
+    },
+    {
+     "url": "https://science.nasa.gov/dwarf-planets/pluto/facts/",
+     "http": 200
+    },
+    {
+     "url": "https://science.nasa.gov/dwarf-planets/pluto/moons/charon/",
+     "http": 200
+    },
+    {
+     "url": "https://science.nasa.gov/mission/new-horizons/",
+     "http": 200
+    },
+    {
+     "url": "https://science.nasa.gov/neptune/moons/triton/",
+     "http": 200
+    }
+   ],
+   "studio_read_at": "2026-12-14T21:31:18Z",
+   "channel_in_studio_body": true,
+   "endscreen_elements": 2,
+   "endscreen_video_targets": [
+    "",
+    "jaAIgi5WuSM"
+   ]
+  },
+  {
+   "id": "BTuL_QBbEgY",
+   "title": "How Close Will Gliese 710 Come to the Sun?",
+   "privacy": "public",
+   "madeForKids": false,
+   "duration": "PT24S",
+   "publishedAt": "2026-12-05T11:30:34Z",
+   "description_sha256": "215b561e84a9a07ffbd18f1e24c87da0aad591baae8114b5ea0b2a6d9d91286c",
+   "description_vs_J5547": "same",
+   "urls": [
+    {
+     "url": "https://doi.org/10.1051/0004-6361/201629835",
+     "http": 403
+    },
+    {
+     "url": "https://doi.org/10.3847/2041-8213/ac816a",
+     "http": 200
+    }
+   ],
+   "studio_read_at": "2026-12-14T21:30:32Z",
+   "channel_in_studio_body": true,
+   "related": [
+    "F-jImX5h7ws"
+   ]
+  }
+ ]
+}

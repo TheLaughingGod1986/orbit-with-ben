@@ -249,6 +249,22 @@
      "lane": "green",
      "basis": "Launch-morning check (Chief sweep 09:41, airs today 17:00 London). vidIQ 'de havilland mosquito', videos, newest first, since 5 Dec: 50 results over 4.1 days, 18 over 4 min. 4 from 1k+ channels, but only one is an English Mosquito film (Vintage Planes 12.9k, 9 Dec); the others are a Comet film (Thomas Relives History 36.9k), a diecast model review (7.4k) and a Spanish film (3.3k). None from a 100k+ channel. 'Mosquito made of wood' appears in a 31 s Short (One Last Detail, 33 subs, today), not a long."
     }
+   ],
+   "rankChecks": [
+    {
+     "at": "2026-12-14",
+     "phrase": "de havilland mosquito",
+     "position": null,
+     "of": 50,
+     "basis": "vidIQ YouTube search, US, relevance, 2 days after launch"
+    },
+    {
+     "at": "2026-12-14",
+     "phrase": "why was the mosquito made of wood",
+     "position": 4,
+     "of": 50,
+     "basis": "vidIQ YouTube search, US, relevance, 2 days after launch (title question)"
+    }
    ]
   },
   {
@@ -1869,6 +1885,25 @@
      "bigChannel": false,
      "lane": "green",
      "basis": "7-day check (airs Wed 16 Dec). vidIQ 'planets of the solar system explained' newest first, 4-20 min, 50 results over 2.2 days: 3 English longs from 1k+ channels (1.39 a day), none from a 100k+ channel; a broader 'solar system explained' search (mostly solar-power videos) gives 2 in 1.1 days. Fact 123 Tv's 1 Dec film is more than 7 days before launch, so it no longer counts."
+    },
+    {
+     "at": "2026-12-14",
+     "daysBefore": 2,
+     "busyPerDay": 24.4,
+     "busyRealPerDay": 0.98,
+     "bigChannel": false,
+     "lane": "green",
+     "hook": {
+      "phrase": "Every X Explained in N Minutes",
+      "count14d": 37,
+      "titleScores": {
+       "Solar System Explained: Every Planet in 12 Minutes": 95,
+       "Solar System Explained: Which Planet Could You Survive?": 95,
+       "The Solar System: What Standing on Every Planet Is Like": 92
+      },
+      "decision": "keep (the format is the test in studio/plan.json; small channels using it reach 20-40k views); sent to Ben"
+     },
+     "basis": "2-day check (Chief sweep 14 Dec 14:41): vidIQ 'planets of the solar system explained', 4-20 min, newest first, 50 results over 2.05 days (12-14 Dec), 24/day. English from 1k+ channels: 2 (Well, That's Science 1.4k on exoplanets; Karakulya's 1.2k 'Every MONSTER Near Our Solar System Explained in 11 Minutes'), about 1/day. No 100k+ channel long. Hook: 37 of 50 titles in 14 days use 'Every ... Explained in N Minutes' (the Bluntly Explained formula); 1.46k-subscriber channels using it reached 20,646 and 39,925 views."
     }
    ],
    "note": "3 Dec score decision (Chief, claude): 4/6 as 'solar system explained'. Keeps Wed 16 Dec; private video 7WOH8YGkPgU retitled in Studio (J4620, vidIQ 95).",
