@@ -5,6 +5,9 @@ Portable standalone builder using only existing 034 assets (zero spend, zero gen
 Preserves v01/v02 files, rejected Short 4, manifests and failed-gate evidence untouched.
 
 Modes:
+  --cut-version v04 is preparation only for Chief option 1 (J5957):
+      drops R02b, extends R03 to 4.70-9.30 s and preserves other row contracts.
+
   --mode prepare-enrollment --film FILM --out NEW_DIR
       Does NOT touch the NAS or render a production master.
       Verifies existing source/VO/bed/SFX/words/prescription hashes, renders bounded
@@ -268,7 +271,7 @@ def verify_locked_inputs(film: Path, pool: dict[str, Path]) -> dict[str, Path]:
 
 def build_exact_contract(film: Path, pool: dict[str, Path], locked: dict[str, Path]) -> tuple[list[dict], dict, list[dict]]:
     """Build exact unrounded cuts list, unsigned terminal-loop declaration, and pool metadata."""
-    v03_exp = film / "10_Shorts/short05_pluto_reclassify/06_Final-Exports/v03"
+    v03_exp = film / "10_Shorts/short05_pluto_reclassify/06_Final-Exports" / STEM.rsplit("_", 1)[1]
     graphic_path = v03_exp / GRAPHIC_NAME
     cuts: list[dict] = []
     pool_meta: list[dict] = []
@@ -412,9 +415,9 @@ def render_kuiper_v03(
     Uses real NASA discs (PIA01492 Neptune, PIA20291 Pluto) on lifted navy starfield,
     driven by teaching_component.state/draw so 30 AU reveals at frame 242 (8.067 s)
     and 30-50 AU reveals at frame 271 (9.033 s), with continuous animation across all
-    114 frames and zero completed 50 before frame 271.
+    (tc.END - tc.START) frames and zero completed 50 before frame 271.
     """
-    assert frames_n == tc.END - tc.START == 114
+    assert frames_n == tc.END - tc.START
     bg = Image.fromarray(np.clip(get_clean_starfield(), 28, 255).astype(np.uint8)).convert("RGBA")
     g_n = make_disc(pool["PIA01492.jpg"], 156, thresh=30, inset_frac=0.02)
     g_p = make_disc(pool["PIA20291.jpg"], 68, thresh=40, inset_frac=0.03)
@@ -428,7 +431,7 @@ def render_kuiper_v03(
     rng = np.random.default_rng(34)
     belt = [(30.0 + 20.0 * rng.random(), axis_y + rng.normal(0, 74), 2.2 + 3.0 * rng.random()) for _ in range(260)]
 
-    key_frames = {165, 203, 241, 242, 256, 270, 271, 278}
+    key_frames = {tc.START, 203, 241, 242, 256, 270, 271, 278}
     sample_records: list[dict] = []
     frames: list[Image.Image] = []
     prev_arr: np.ndarray | None = None
@@ -445,7 +448,7 @@ def render_kuiper_v03(
         ext = float(st["extent_au"])
         pulse = float(st["pulse"])
 
-        # Continuous subtle starfield push across entire 114-frame window
+        # Continuous subtle starfield push across the entire graphic window
         z = 1.0 + 0.035 * u
         zw, zh = W / z, H / z
         fr = bg.transform(
@@ -900,17 +903,17 @@ def run_prepare_enrollment(film: Path, out: Path) -> dict:
         with patch.object(loop, "DURATION_AUTHORIZATIONS", tmp_reg):
             preflight_result = loop.validate(cuts, decl_with_auth, video=None)
     assert preflight_result["status"] == "source_preflight", preflight_result
-    assert preflight_result["eligible_cut"] == 8, preflight_result
+    assert preflight_result["eligible_cut"] == len(cuts) - 1, preflight_result
 
     # 2. Verify picture_qa reuse rules on exact cuts list (with scratch R03 stand-in)
     import picture_qa as qa
     r03_mp4 = out / GRAPHIC_NAME
-    r03_report = render_kuiper_v03(114, r03_mp4, pool, sample_dir=out)
+    r03_report = render_kuiper_v03(tc.END - tc.START, r03_mp4, pool, sample_dir=out)
 
     cuts_for_qa = copy.deepcopy(cuts)
-    cuts_for_qa[3]["source"] = str(r03_mp4)
+    next(c for c in cuts_for_qa if c["row"] == "R03")["source"] = str(r03_mp4)
     qa_identities = {k: loop.digest(Path(c["source"]).resolve(strict=True)) for k, c in enumerate(cuts_for_qa)}
-    reuse = qa.reuse_checks(cuts_for_qa, intentional_return=8, identities=qa_identities)
+    reuse = qa.reuse_checks(cuts_for_qa, intentional_return=len(cuts) - 1, identities=qa_identities)
     reuse_fails = {k: f for k, (f, _) in reuse.items() if f}
     assert not reuse_fails, f"Unexpected reuse failures: {reuse_fails}"
 
@@ -953,9 +956,9 @@ def run_prepare_enrollment(film: Path, out: Path) -> dict:
         overlay_mae[label] = vals
 
     # Save exact untracked runtime JSONs into local scratch
-    (out / "cuts_v03_enrollment.json").write_text(json.dumps(cuts, indent=2) + "\n")
-    (out / "terminal_loop_v03_unsigned.json").write_text(json.dumps(decl_unsigned, indent=2) + "\n")
-    (out / "pool_v03_enrollment.json").write_text(json.dumps(pool_meta, indent=2) + "\n")
+    (out / f"cuts_{STEM.rsplit('_', 1)[1]}_enrollment.json").write_text(json.dumps(cuts, indent=2) + "\n")
+    (out / f"terminal_loop_{STEM.rsplit('_', 1)[1]}_unsigned.json").write_text(json.dumps(decl_unsigned, indent=2) + "\n")
+    (out / f"pool_{STEM.rsplit('_', 1)[1]}_enrollment.json").write_text(json.dumps(pool_meta, indent=2) + "\n")
 
     # Build portable path-redacted enrollment candidate summary (safe for git review PR)
     redacted_cuts = copy.deepcopy(cuts)
@@ -1017,7 +1020,7 @@ def run_prepare_enrollment(film: Path, out: Path) -> dict:
             },
             "alignment_provenance": "Inherited locked source alignment from v01/v02; no fresh final-stem transcription.",
             "r08_return": "Prescribed native preroll 21.40->22.00 s (0.60 s, 18 f) via identical version-2 Lanczos 1.8x crop.",
-            "teaching_shot": "R03 (5.50-9.30 s, 114 f): Kuiper Belt 30-50 AU scale (NOT orbital-bulge dial).",
+            "teaching_shot": f"R03 ({TEACH_IN:.2f}-9.30 s, {tc.END - tc.START} f): Kuiper Belt 30-50 AU scale (NOT orbital-bulge dial).",
         },
         "cuts_portable_view": redacted_cuts,
         "declaration_portable_view": redacted_decl,
@@ -1212,13 +1215,33 @@ def run_render(film: Path, scratch: Path) -> None:
     print(f"Rendered {out_mp4} sha256={meta['sha256']['mp4']}")
 
 
+def configure_v04_preparation() -> None:
+    """Chief option 1 (J5957): prep only; preserve all other row/audio contracts."""
+    global STEM, AUTH_KEY, GRAPHIC_NAME, TEACH_IN, SHOT_PLAN
+    STEM = AUTH_KEY = "034_short05_pluto_reclassify_v04"
+    GRAPHIC_NAME = GRAPHIC_NAME.replace("_v03_", "_v04_")
+    TEACH_IN = 4.70
+    tc.START = 141
+    SHOT_PLAN = [copy.deepcopy(s) for s in SHOT_PLAN if s["row"] != "R02b"]
+    r03 = next(s for s in SHOT_PLAN if s["row"] == "R03")
+    r03.update(frames=138, source_name=GRAPHIC_NAME,
+               note="Own animated Kuiper Belt graphic 4.70-9.30 s: 30 AU at frame 242 (8.067 s), 30-50 AU at frame 271 (9.033 s), 92 px (67 px glyph) KUIPER BELT; exits before 9.50 s title.")
+    assert sum(s["frames"] for s in SHOT_PLAN) == TOTAL_FRAMES
+
+
 def main() -> None:
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--mode", choices=("prepare-enrollment", "render"), required=True)
+    p.add_argument("--cut-version", choices=("v03", "v04"), default="v03",
+                   help="v04 is Chief option 1 enrollment preparation only (J5957)")
     p.add_argument("--film", type=Path, required=True)
     p.add_argument("--out", type=Path, help="New local scratch dir (required for prepare-enrollment)")
     p.add_argument("--scratch", type=Path, help="Local scratch dir (required for render)")
     args = p.parse_args()
+    if args.cut_version == "v04":
+        if args.mode != "prepare-enrollment":
+            p.error("v04 is preparation only; independent enrollment review required")
+        configure_v04_preparation()
     film = args.film.resolve(strict=True)
     if args.mode == "prepare-enrollment":
         if args.out is None:
