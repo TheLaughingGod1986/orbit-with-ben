@@ -560579,20 +560579,31 @@
           "at": "2026-12-15T14:21Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T14:22Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "HOS 011 P3:08b: resolve v05 visual FIX after independent review",
+      "remaining_action": "Check the surgery announcement picture against its independent review",
       "kind": "chief",
       "plain": "Decide how to correct the surgery announcement picture after its independent check",
       "urgent": 4,
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-15T14:21Z",
+        "at": "2026-12-15T14:22Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check candidate and review",
+          "Record final picture decision",
+          "Queue correction and report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J6050",
