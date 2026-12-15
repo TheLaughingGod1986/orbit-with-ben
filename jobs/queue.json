@@ -1,5 +1,5 @@
 {
-  "next_id": 5960,
+  "next_id": 5961,
   "jobs": [
     {
       "id": "J0001",
@@ -495701,6 +495701,11 @@
           "at": "2026-12-15T00:46Z",
           "by": "claude",
           "what": "Chief (claude) ruling: option 1 (drop R02b, R03 from 4.70 s), v04; prep J5957, review J5958. PR #2007 merged as evidence."
+        },
+        {
+          "at": "2026-12-15T01:16Z",
+          "by": "relay",
+          "what": "condition verification queued: J5960"
         }
       ],
       "remaining_action": "After the v04 enrolment is accepted: render v04, run the seven gates, then the E1, caption, cover and title checks, then park for an independent watch and listen",
@@ -495725,7 +495730,8 @@
       "hold": {
         "type": "dependency",
         "condition": "J5958 accepts the v04 enrolment",
-        "check_at": "2026-12-16T18:00:00Z"
+        "check_at": "2026-12-15T02:16:06+00:00",
+        "recheck_task": "J5960"
       }
     },
     {
@@ -552865,6 +552871,37 @@
       "remaining_action": "Prepare the revised monument prompt and exact reference order for independent review",
       "kind": "review",
       "plain": "Prepare a closer view of the accepted anaesthesia monument for review"
+    },
+    {
+      "id": "J5960",
+      "title": "Verify condition for J5302",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5302: J5958 accepts the v04 enrolment. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5302 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-15T01:16Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T01:16Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: After the v04 enrolment is accepted: render v04, run the seven gates, then the E1, caption, cover and title checks, then park for an independent watch and listen",
+      "kind": "review",
+      "recheck_of": "J5302",
+      "due": "2026-12-15T02:16:06+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
