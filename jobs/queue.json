@@ -563402,9 +563402,14 @@
           "at": "2026-12-15T19:14Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T19:17Z",
+          "by": "codex",
+          "what": "step 0 of 3 done: Condition verification only; no rendering or public changes."
         }
       ],
-      "remaining_action": "Verify readiness: Wait for corrected telescope preparation, independent acceptance and Chief registry merge",
+      "remaining_action": "Check whether the credited Pluto shot has independent acceptance and a Chief merge",
       "kind": "review",
       "recheck_of": "J5302",
       "due": "2026-12-15T20:12:15+00:00",
@@ -563420,11 +563425,18 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-15T19:14Z",
+        "at": "2026-12-15T19:17Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read the hold and approval history",
+          "Verify current review and merge evidence",
+          "Record the condition and report"
+        ],
+        "note": "Condition verification only; no rendering or public changes."
+      },
+      "taskKeys": [
+        "OWB:034"
+      ]
     }
   ],
   "focus": [
