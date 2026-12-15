@@ -557065,13 +557065,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-15T06:35Z",
-      "eta": "2026-12-15T08:35Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-15T06:35Z",
-      "result": "",
+      "result": "FIX accepted from independent J5978; ruling PR2020 merged at 0b41d76b530cd243a0d366951eae27f8d4592d2e. Queued J6009 offline repair, J6010 independent review, J6011 separate acceptance; J5972 dependency hold retained. Desk 7726186930 posted and original 7724261620 acknowledged. Privacy gates 8+5 tests pass. Zero Create/credits/live changes. One task complete.",
       "history": [
         {
           "at": "2026-12-15T06:35Z",
@@ -557102,6 +557102,11 @@
           "at": "2026-12-15T06:40Z",
           "by": "codex",
           "what": "step 3 of 3 done: Ruling PR2020 merged as 0b41d76b; GitHub merge verified. HOS desk ruling 7726186930 posted; J6009-J6011 queued, J5972 held. Privacy checks pass. One decision complete."
+        },
+        {
+          "at": "2026-12-15T06:41Z",
+          "by": "codex",
+          "what": "done: FIX accepted from independent J5978; ruling PR2020 merged at 0b41d76b530cd243a0d366951eae27f8d4592d2e. Queued J6009 offline repair, J6010 independent review, J6011 separate acceptance; J5972 dependency hold retained. Desk 7726186930 posted and original 7724261620 acknowledged. Privacy gates 8+5 tests pass. Zero Create/credits/live changes. One task complete."
         }
       ],
       "remaining_action": "Decision complete; offline repair and independent acceptance are queued",
@@ -557122,7 +557127,8 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2020"
     },
     {
       "id": "J6009",
