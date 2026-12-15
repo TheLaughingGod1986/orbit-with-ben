@@ -555571,16 +555571,21 @@
           "at": "2026-12-15T04:10Z",
           "by": "codex",
           "what": "step 3 of 4 done: 26 new tests and 27 retained regression tests pass. Read one existing sidecar without writes; matches bounded 4096-byte parser. Exact proposed amendment and controller limitations documented."
+        },
+        {
+          "at": "2026-12-15T04:13Z",
+          "by": "codex",
+          "what": "step 4 of 4 done: Published HOS PR 1128 at 744f99f2; clean worktree. 26 new tests, 27 corrected legacy tests, 67 preflight checks and check_all pass. Independent non-producer review queued as J5994 for Gemini."
         }
       ],
-      "remaining_action": "Commit the proposal and queue independent non-producer review",
+      "remaining_action": "Await independent review of the completed archive proposal, then a separate Chief decision",
       "for": "codex",
       "kind": "assembly",
       "plain": "Fixing the archive copy proposal so Mac metadata is verified safely",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-15T04:10Z",
+        "at": "2026-12-15T04:13Z",
         "by": "codex",
         "plan": [
           "Read repair inputs",
@@ -555588,7 +555593,7 @@
           "Test and document limits",
           "Publish for independent review"
         ],
-        "note": "26 new tests and 27 retained regression tests pass. Read one existing sidecar without writes; matches bounded 4096-byte "
+        "note": "Published HOS PR 1128 at 744f99f2; clean worktree. 26 new tests, 27 corrected legacy tests, 67 preflight checks and chec"
       }
     },
     {
