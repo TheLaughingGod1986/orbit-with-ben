@@ -1,5 +1,5 @@
 {
-  "next_id": 5963,
+  "next_id": 5964,
   "jobs": [
     {
       "id": "J0001",
@@ -553219,6 +553219,11 @@
           "at": "2026-12-15T01:44Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J5961-review codex/J5961-review"
+        },
+        {
+          "at": "2026-12-15T01:45Z",
+          "by": "relay",
+          "what": "condition verification queued: J5963"
         }
       ],
       "remaining_action": "Publish the finished FIX review through Claude Code for Chief handoff",
@@ -553244,7 +553249,8 @@
       "hold": {
         "type": "dependency",
         "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J5961-review codex/J5961-review",
-        "check_at": "2026-12-15T07:44:30+00:00"
+        "check_at": "2026-12-15T02:45:05+00:00",
+        "recheck_task": "J5963"
       }
     },
     {
@@ -553306,6 +553312,37 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J5963",
+      "title": "Verify condition for J5961",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5961: publish via Claude Code: /Volumes/MiniWork/scratch/J5961-review codex/J5961-review. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5961 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-15T01:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T01:45Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Publish the finished FIX review through Claude Code for Chief handoff",
+      "kind": "review",
+      "recheck_of": "J5961",
+      "due": "2026-12-15T02:45:05+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
