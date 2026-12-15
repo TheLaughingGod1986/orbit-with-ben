@@ -552890,9 +552890,14 @@
           "at": "2026-12-15T01:20Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-15T01:22Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Read J5956 ruling (#1115), Gemini review #1114, CHECKS_v05 s2, J5953 driver; NAS inputs hash-match f622d648/cdb8b421/e20b07f6; viewed accepted P4:08a group"
         }
       ],
-      "remaining_action": "Reading J5956 ruling, PRs #1113-1115 and CHECKS_v05",
+      "remaining_action": "Writing PROMPTS_v06.json with hashed inputs and the lock-conflict record",
       "kind": "review",
       "plain": "Prepare a closer view of the accepted anaesthesia monument for review",
       "rerouted_from": {
@@ -552904,16 +552909,17 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-15T01:20Z",
+        "at": "2026-12-15T01:22Z",
         "by": "claudecode",
         "plan": [
           "Read rulings + inputs",
           "Write PROMPTS_v06 + hashes",
           "Checks + driver plan, draft PR",
           "Queue review, report"
-        ]
+        ],
+        "note": "Read J5956 ruling (#1115), Gemini review #1114, CHECKS_v05 s2, J5953 driver; NAS inputs hash-match f622d648/cdb8b421/e20"
       },
       "taskKeys": [
         "HOS:011"
