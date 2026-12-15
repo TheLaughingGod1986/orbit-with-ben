@@ -102,13 +102,13 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5961 | mini | blocked | codex | – | 034 edit · for codex · review · Pluto Short 5: independently review the replacement observatory shot and enrolment |  |
 | J5962 | mini | claimed | codex | 2026-12-15T03:51Z | 011 picture · review · Review HOS 011 P4:09a continuity prompt prep (J5959, HOS PR #1116): independent non-producer | J5959 |
 | J5964 | mini | open | – | – | for claudecode · assembly · Publish J5961 via Claude Code after privacy review (2a913bf7a4) |  |
-| J5965 | mini | claimed | gemini | 2026-12-15T02:22Z | 020 thumbs · for gemini · review · `gemini-argon` · Packaging panel (gemini): J5819 Jupiter and Andromeda thumbnail B candidates |  |
 | J5966 | mini | open | – | – | review · Verify condition for J5729 |  |
 | J5967 | mini | open | – | – | review · Verify condition for J5819 |  |
 | J5968 | mini | open (after J5962) | – | – | 011 picture · review · HOS 011 P4:09a: resolve continuity suffix and capital conflicts | J5962 |
 
 Recently finished:
 
+- J5965 done: Packaging panel (gemini): J5819 Jupiter and Andromeda thumbnail B candidates (done)
 - J5963 done: Verify condition for J5961 (UNMET: J5961 commit 2a913bf7a4 on codex/J5961-review (/Volumes/MiniWork/scratch/J5961-review, clean) is not on origin or in any PR; publication job J5964 is still open for claudecode. Kept J5961 blocked with updated dependency wait (--recheck J5963, check_at 2026-12-15T02:50:00Z). No push, upload, spend, schedule or approval change.)
 - J5960 done: Verify condition for J5302 (UNMET: J5958 returned FIX (PR #2009 0d78256d24), J5957 exhausted flyby windows (PR #2010 36a204287a), and Chief ruling PR #2011 (94a9f8ea8c / a7568fe811) rejected the candidate, reopened J5957 (claimed by macbook, ETA 03:24Z) for a new observatory R02 shot, and queued J5961 (open, for codex). PRs #2008/#2009/#2010 remain OPEN/unmerged; origin/main studio/terminal_loop_durations.json has v03 only. Kept J5302 blocked with wait --type input --recheck J5960 --check-at 2026-12-15T04:30:00Z. Reported on studio thread #7719981111. Zero spend/media/schedule changes.)
 - J5959 done: HOS 011 P4:09a: prepare continuity close-up prompt from accepted P4:08a (Prep only (0 Creates/credits): draft HOS PR #1116 3bd346fa with PROMPTS_v06.json 67144adc (order P4:08a f622d648 / sunny window cdb8b421 / clean guide e20b07f6; resolved prompt da8675fc), CHECKS_v06.md (8 criteria, C1-C5 lock conflicts: continuity lock ca602071 = exact substitution of f64f0247, J5737 suffix verbatim; driver change plan). Independent non-producer review queued J5962. #1113, accepted stills and holds untouched.)
@@ -118,4 +118,3 @@ Recently finished:
 - J5955 done: J5932 publication via Claude Code (Published J5932 Chief review via the authorised PR route (scripts/safe_pr_merge.py, role-identity local merge, plain non-force push; no GitHub merge API, no retry of Codex's rejected HEAD:main push). Privacy review: whole diff = 2 files (jobs/reviews/J5932/CHIEF_REVIEW.md, GUIDE_DECISION.json), 0 media, 0 emails/secrets, 0 personal identities; the only NAS path has precedent in 49 HOS main review files. PR #1112 head bf03306a, checks tests/no-media/no-desk-close green. GitHub main readback: refs/heads/main = 333c9f49e7202eb81fa06085a06febc99f114da2, PR #1112 MERGED 2026-12-15T00:49:34Z, tree 2da14387 identical to Codex local merge bad88db4. Desk ruling 7718905089. Next: Chief releases J5953 (held pending publication).)
 - J5954 cancelled: Publish finished J5932 guide review via Claude Code ()
 - J5953 done: HOS 011 P4:09a v06: one zero-credit still from accepted J5932 guide (1 zero-credit Create (9980->9980, 0 retries): P4_09a_still_v06 c1b1d304 on NAS J5953_guided_stills_v06 (sha ok); attribution ok; HOS draft PR #1113; producer look FIX #4 (left knee high); independent review J5956 queued, no KEEP)
-- J5952 done: Verify condition for J3481 (done)
