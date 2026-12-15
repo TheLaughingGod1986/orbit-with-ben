@@ -107,12 +107,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6046 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 P3:08b v05: separately scoped guarded still after pre-Create abort | J6045 / OWB PR 2023 / HOS PR 1139 |
 | J6058 | any | open (after J6057) | – | – | 011 picture · chief · HOS 011 P3:08b v06 offline proposal Chief decision |  |
 | J6062 | mini | blocked | – | – | review · Field Order History: St Nazaire drop-off read once Studio shows its retention curve |  |
-| J6067 | mini | claimed | codex | 2026-12-15T17:46Z | review · Verify condition for J5972 |  |
 | J6068 | mini | open | – | – | for codex · assembly · Publish J6067 via Claude Code after privacy review (f3d414dd6e) |  |
 
 Recently finished:
 
 - J6069 done: Verify condition for J5989 (done)
+- J6067 done: Verify condition for J5972 (J6068 Chief accepted verification; PR2027 merged to main at 1fd30150d644bce5318455f2279b79402fe62aa2. Publication complete. J5972 already closed under existing J6011 offline acceptance. No Create, credit, stage PASS or live change authorised.)
 - J6066 done: Verify condition for J4938 (done)
 - J6065 done: Verify condition for J6046 (done)
 - J6064 done: Verify condition for J5819 (done)
@@ -121,4 +121,3 @@ Recently finished:
 - J6060 done: Publish J6049 via Claude Code after privacy review (bebb64049f) (OWB PR #2026 (J6049 final disposition, head bebb64049f) is merged on main at 8777b895f3 (14:39Z 15 Dec). Nothing left to publish.)
 - J6059 done: Verify condition for J6049 (J6049 publish condition MET: codex/j6049-final-disposition on origin at bebb64049f, PR #2026 open; wait --recheck J6059 recorded (check 20:35Z); Chief to merge PR #2026 and close J6049/J6060)
 - J6057 done: HOS 011 P3:08b v06 independent offline proposal review (Independent non-producer review (claudecode/Claude vs gemini) of J6056 HOS PR #1141 @44d2290a: FIX, 4 changes, on HOS draft PR #1142 (50944c31, jobs/reviews/J6057/REVIEW.md + VERDICT.json, 0 media). Verifier ALL CHECKS PASS; guide hashes 090fcf37/d7153fe0/c0b1fb92 reproduced; v05 verbatim locks, 3-image order, exclusions (+6d7e26f1) and window 0.00-7.64 s confirmed; no J6056 NAS/spend/media. C1/C2/C4/C5 met; no clean accepted alternative to a2172c31 exists. R1 precedent claim wrong (P4:09a v06 Chief FIX; no Warren/Abbott likeness precedent); R2 C6 likeness = FIX-open Chief decision (a text-only attempt, recommended, vs b fresh plate); R3 drop dangling 'P3:08a likeness' image names; R4 lower Abbott pupils to match forward/down prose. 0 Creates/credits; holds unchanged; Chief decision J6058.)
-- J6056 done: HOS 011 P3:08b v06 offline composition correction proposal (HOS 011 P3:08b v06 offline composition correction proposal published on main-based HOS PR #1141 (head 44d2290ad31971913ccbbe6b19cbd1f08492f903, 8 files under jobs/reviews/J6056/, 0 media). Proposes 3-image pure-guide-assisted isolation withholding full-scene P3:08a v02 a2172c31 from v06 Flow inputs (preserved untouched on NAS as continuity/likeness benchmark; residual Criterion-6 likeness-drift risk explicitly flagged as automatic FIX), deterministic pure-PIL guide (clean 090fcf37, labelled d7153fe0, 0 gap px, 26 px collar skin gap, 2.986 min adult gallery ratio), PROMPTS_v06.json (b874fd13, resolved prompt 97e2d22c, 6424 chars), verbatim locks (a1757a7c, 36833657, f64f0247, 15a9bea3, window 0.00-7.64 s, taped=0), rejected v05 6d7e26f1 added to never_attach. verify_proposal_v06.py ALL CHECKS PASS. HOS desk #694 (#7739556878) and OWB thread posted. 0 Creates, 0 attachments, 0 NAS writes, 0 credits / GBP 0. Ready for J6057 independent non-producer review (model family != gemini) and J6058 Chief decision; all holds intact.)

@@ -561836,13 +561836,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-15T15:46Z",
-      "eta": "2026-12-15T17:46Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-15T15:11Z",
-      "result": "",
+      "result": "J6068 Chief accepted verification; PR2027 merged to main at 1fd30150d644bce5318455f2279b79402fe62aa2. Publication complete. J5972 already closed under existing J6011 offline acceptance. No Create, credit, stage PASS or live change authorised.",
       "history": [
         {
           "at": "2026-12-15T15:11Z",
@@ -561893,6 +561893,11 @@
           "at": "2026-12-15T15:46Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T15:46Z",
+          "by": "codex",
+          "what": "done: J6068 Chief accepted verification; PR2027 merged to main at 1fd30150d644bce5318455f2279b79402fe62aa2. Publication complete. J5972 already closed under existing J6011 offline acceptance. No Create, credit, stage PASS or live change authorised."
         }
       ],
       "remaining_action": "Publish the completed verification report through Claude Code privacy review",
@@ -561918,7 +561923,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2027"
     },
     {
       "id": "J6068",
