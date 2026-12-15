@@ -552603,21 +552603,34 @@
           "at": "2026-12-15T00:51Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T00:51Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Make the v04 cut list and enrolment candidate in prep mode; open a PR",
+      "remaining_action": "Reading the v03 builder and teaching component",
       "due": "2026-12-16T12:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Re-plans the Pluto Short so a dull, blurry moment is cut out",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-15T00:51Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read v03 builder and teaching component",
+          "Write v04 builder (prep mode)",
+          "Run prep: digests, enrolment checks",
+          "Polish low-detail floor on every row",
+          "PR and finish"
+        ]
+      },
+      "taskKeys": [
+        "OWB:034"
+      ]
     },
     {
       "id": "J5958",
