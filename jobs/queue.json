@@ -180638,6 +180638,11 @@
           "at": "2026-12-15T16:58Z",
           "by": "relay",
           "what": "condition verification queued: J6073"
+        },
+        {
+          "at": "2026-12-15T17:01Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-17T17:00:00Z"
         }
       ],
       "remaining_action": "Wait for operator confirmation and fresh-session acceptance evidence for the Mini allow-list",
@@ -180661,12 +180666,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "J5840 (14 Dec 01:08Z): NOT MET. Codex CLI is now 0.177.4; original eight allow-list config/rule/gateway hashes unchanged since 4-6 Nov. New 13 Dec studio-no-server-merge.rules and docs/CODEX_ALLOWLIST.md document merge refusals only, not scoped allow-list acceptance. PR490 remains OPEN draft f521bcd3f1, updated 17 Nov, no new reviews/comments. Owner comments across OWB/HOS/WW2 since 12 Dec and updated OWB issue bodies contain no new operator confirmation or fresh-session scoped acceptance evidence. Authorized operator confirmation and acceptance evidence remain required before resolving PR490. Preserve approval controls and fallback routing; never retry cancelled J2007.",
-        "check_at": "2026-12-15T17:58:31+00:00",
-        "last_recheck": "J5840",
-        "checked_at": "2026-12-14T01:07:54+00:00",
-        "checked_by": "codex",
-        "recheck_task": "J6073"
+        "condition": "J6073 (15 Dec 17:05Z, claudecode): NOT MET. Codex CLI still 0.177.4; ~/.codex/config.toml (4 Nov), rules/default.rules (4 Nov), studio.rules (6 Nov) unchanged; studio-no-server-merge.rules (13 Dec) is merge-refusal only. PR490 still OPEN draft f521bcd3f1, updated 17 Nov, 0 reviews. OWB/HOS comments since 14 Dec 01:00Z hold only agent reports, no operator confirmation or fresh-session scoped acceptance evidence; no new J2040/allow-list commits. Still needed: Ben at the Mini confirms the allow-list plus fresh-session acceptance evidence before PR490 resolves. Preserve approval controls and fallback routing; never retry cancelled J2007.",
+        "check_at": "2026-12-17T17:00:00Z",
+        "last_recheck": "J6073",
+        "checked_at": "2026-12-15T17:01:49+00:00",
+        "checked_by": "claudecode"
       },
       "plain": "Let Codex run the studio's routine commands on the Mac mini without asking each time (needs you at the Mini)"
     },
