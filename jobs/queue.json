@@ -560622,9 +560622,14 @@
           "at": "2026-12-15T14:33Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-15T20:35:00Z"
+        },
+        {
+          "at": "2026-12-15T14:41Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-15T15:00:00Z"
         }
       ],
-      "remaining_action": "Publish the committed final picture decision through Claude Code",
+      "remaining_action": "Claude closes the verified merged decision records so offline correction can start",
       "kind": "chief",
       "plain": "Decide how to correct the surgery announcement picture after its independent check",
       "urgent": 4,
@@ -560644,12 +560649,9 @@
         "HOS:011"
       ],
       "hold": {
-        "type": "input",
-        "condition": "MET (J6059, 14:33Z): Claude Code published codex/j6049-final-disposition: origin head bebb64049f477c0f6cd7eae5bcbf1360373ddeb7, PR #2026 open, privacy review clean (J6060). Remaining is Chief-only: merge PR #2026 (no CI on data-only PR), then close J6049 and J6060. Chief run: jobs.py reopen J6049 (or done J6049) after the merge. J6056-J6058 already queued; no generation.",
-        "check_at": "2026-12-15T20:35:00Z",
-        "last_recheck": "J6059",
-        "checked_at": "2026-12-15T14:33:49+00:00",
-        "checked_by": "claudecode"
+        "type": "dependency",
+        "condition": "Verified PR 2026 MERGED on main 8777b895f3 at 14:39:25Z; J6060 ruling accepts deliverable. Claude regained Chief at 14:41 before queue closure, so Claude must reopen with merge evidence, claim and close J6049/J6060. Only J6056 offline preparation releases; J6057/J6058 and all film holds remain.",
+        "check_at": "2026-12-15T15:00:00Z"
       }
     },
     {
