@@ -529518,6 +529518,11 @@
           "at": "2026-12-15T04:48Z",
           "by": "relay",
           "what": "condition verification queued: J5997"
+        },
+        {
+          "at": "2026-12-15T04:51Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-15T11:00:00Z"
         }
       ],
       "remaining_action": "Retime the anesthesia opening and downstream cues once J5668's corrected scene plates are independently accepted",
@@ -529543,12 +529548,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "NOT MET at 12:50Z 14 Dec (J5891, claudecode): J5668 still blocked (last recheck J5845, no corrected window for all 38 rows); J5669 acceptance still open, last entry 12 Dec; J5752 four v03 stills made but parked for Chief review of HOS draft PR #1076; J5717/J5729/J5744/J5748 blocked; J5720 open; J5737 done (PR1976 geometry guides accepted), J5734 cancelled. HOS PR #1047 (24237997), #1050 (5cfd1f48, audio + downstream retime map; do not re-record), #1060 (e5afdfee) all OPEN, 0 reviews. No corrected cleared scene plates are independently accepted. Reopen J5678 only after J5668 corrected cleared scene plates are independently accepted.",
-        "check_at": "2026-12-15T05:48:33+00:00",
-        "last_recheck": "J5891",
-        "checked_at": "2026-12-14T12:43:43+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J5997"
+        "condition": "NOT MET at 04:55Z 15 Dec (J5997, claudecode). J5668 still blocked (last recheck J5919 18:30Z 14 Dec: no corrected scene window for all 38 rows, none independently accepted). J5669 acceptance still open, last entry 12 Dec. J5752 cancelled 14 Dec, replaced by J5895 (v04 stills, blocked for Codex review J5909). HOS PR #1047, #1050 (audio + downstream retime map; do not re-record), #1060 and #1076 all OPEN, 0 reviews. Reopen J5678 only after J5668 corrected cleared scene plates are independently accepted.",
+        "check_at": "2026-12-15T11:00:00Z",
+        "last_recheck": "J5997",
+        "checked_at": "2026-12-15T04:51:56+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
