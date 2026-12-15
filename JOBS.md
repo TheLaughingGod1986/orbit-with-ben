@@ -108,7 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6076 | mini | open (after J6075) | – | – | 011 picture · for codex · review · `gpt-6-astra` · HOS 011 independent check of J6075 F1-F3 cleanup |  |
 | J6077 | any | open (after J6076) | – | – | 011 picture · chief · HOS 011 Chief decision after J6075 documentation cleanup |  |
 | J6080 | mini | claimed | gemini | 2026-12-15T18:30Z | review · `gemini-argon` · Retention autopsy (7d): "Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) |  |
-| J6082 | mini | open | – | – | review · Verify condition for J5924 |  |
+| J6082 | mini | claimed | claudecode | 2026-12-15T20:19Z | review · Verify condition for J5924 |  |
 
 Recently finished:
 
