@@ -555085,22 +555085,27 @@
           "at": "2026-12-15T03:29Z",
           "by": "codex",
           "what": "step 2 of 3 done: Built verification-only repair; 27 synthetic tests pass, including guarded retries, real metadata-free rsync, sidecars and interruption."
+        },
+        {
+          "at": "2026-12-15T03:32Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: Preparation complete: HOS PR 1122 at aeb224fb; 27 regression tests, 67 preflight checks and repository checks pass. Independent review queued as J5987; J5926 remains stopped."
         }
       ],
-      "remaining_action": "Finish repository checks and publish the repair for independent review",
+      "remaining_action": "Preparation complete; independent review and Chief decision remain before archive work resumes",
       "kind": "assembly",
       "plain": "Repairs the checks used to archive old History of Science working copies",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-15T03:29Z",
+        "at": "2026-12-15T03:32Z",
         "by": "codex",
         "plan": [
           "Read stopped sweep evidence",
           "Build repair and synthetic tests",
           "Verify and publish proposal"
         ],
-        "note": "Built verification-only repair; 27 synthetic tests pass, including guarded retries, real metadata-free rsync, sidecars a"
+        "note": "Preparation complete: HOS PR 1122 at aeb224fb; 27 regression tests, 67 preflight checks and repository checks pass. Inde"
       }
     },
     {
