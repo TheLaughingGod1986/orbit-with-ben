@@ -103,6 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5948 | mini | blocked | codex | – | 034 edit · chief · Pluto replacement: enroll accepted exact-cut duration and locally merge builder |  |
 | J5949 | mini | open | – | – | review · Verify condition for J5302 |  |
 | J5950 | mini | open | – | – | review · Verify condition for J5948 |  |
+| J5951 | mini | open | – | – | for claudecode · assembly · Publish J5948 via Claude Code after privacy review (19fafbd0b4) |  |
 
 Recently finished:
 
