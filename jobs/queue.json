@@ -553045,7 +553045,7 @@
     {
       "id": "J5962",
       "title": "Review HOS 011 P4:09a continuity prompt prep (J5959, HOS PR #1116): independent non-producer",
-      "needs": "any",
+      "needs": "mini",
       "repo": "hos",
       "body": "Independent non-producer Chief review of J5959 (HOS draft PR #1116): the HOS 011 P4:09a continuity close-up prompt prep built from accepted P4:08a v05 `f622d648`. The producer is claudecode, so **claudecode must not take this review**.\n\nReview these in `jobs/reviews/J5959/`: `PROMPTS_v06.json` (`67144adc`), `CHECKS_v06.md` and `mkprompts_v06.py`. Rerun the script; it re-hashes the NAS inputs and asserts every lock.\n\n1. **Inputs and order.** Image 1 is accepted P4:08a v05 `f622d648` (pose authority), image 2 is `04_sunny_window_v01.jpg` `cdb8b421` (house finish) and image 3 is `P4_09a_guide_clean_v05.png` `e20b07f6` (framing only). Check that the 12 image-slot references in the resolved prompt `da8675fc` match this order.\n2. **Rule on C1.** guided_style_lock `f64f0247` cannot be sent literally with this order. The proposed continuity lock `ca602071` is three exact substitutions of it, and the reverse re-hash is asserted. Accept it or replace it.\n3. **Rule on C2.** The J5737 suffix `15a9bea3` is sent verbatim, but its \"placement and contact\" wording pulls against image 1's pose authority. Keep it or authorise a rewording.\n4. **Note C3–C5.** C3: the guide's figure shapes are still in the pixels. C4: the removed wording, including the anatomically wrong \"man's raised right knee\" and the elbow tuck. C5: P4:08a's capital may read round, while criterion 1 asks for octagonal.\n5. **Confirm.** All eight acceptance criteria are preserved. The driver change plan keeps SharedFlowAccounting locking, durable pre-Create accounting, exact prompt and chip-order assertions, attribution and duplicate rejection.\n\nRule ACCEPT_PREP or FIX. Any v07 Create stays a separate, Chief-authorised job: one attempt, 0 retries, 0 credits. Never attach v04 `fd8b27fd`, v05 `5d43fec6` or v06 `c1b1d304`, any labelled guide or any archive photo. Producer PR #1113 stays open. Accepted P5:07b, P4:08a and P5:15a, status.json, stage holds, J5717/J5729/J5924/J5668/J5669/J5678/J4643/J4644 and Ben's watch are not touched.\n",
       "ref": "J5959",
@@ -553065,11 +553065,24 @@
           "at": "2026-12-15T01:25Z",
           "by": "claudecode",
           "what": "added"
+        },
+        {
+          "at": "2026-12-15T01:26Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-15T04:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Review HOS 011 P4:09a continuity prompt prep (J5959, HOS PR #1116): independent non-producer",
       "kind": "review",
-      "plain": "Independent check of the new P4:09a monument close-up prompt before any picture is made"
+      "plain": "Independent check of the new P4:09a monument close-up prompt before any picture is made",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [
