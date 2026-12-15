@@ -1,0 +1,664 @@
+{
+  "status": "ENROLLMENT CANDIDATE ONLY; NOT ENROLLED OR APPROVED; NO PRODUCTION MASTER RENDERED",
+  "authorization_key": "034_short05_pluto_reclassify_v04",
+  "proposed_registry_entry_template": {
+    "band": [
+      22,
+      27
+    ],
+    "declaration_sha256": "dd3b41947f4d238062bd44dd8cc1684f49324718103c96334a1627a7bbc772ef",
+    "cuts_sha256": "ba9cc50e398920ee6cc4b175ec448cb2f4baa6767c75a0549356e8b823057b4e",
+    "review": {
+      "path": "jobs/reviews/J5302/<INDEPENDENT_CHIEF_ENROLLMENT_REVIEW.md>",
+      "sha256": "<SHA256_OF_CHIEF_ENROLLMENT_REVIEW>"
+    }
+  },
+  "canonical_digests": {
+    "declaration_sha256": "dd3b41947f4d238062bd44dd8cc1684f49324718103c96334a1627a7bbc772ef",
+    "cuts_sha256": "ba9cc50e398920ee6cc4b175ec448cb2f4baa6767c75a0549356e8b823057b4e",
+    "path_basis": "Computed over exact resolved working-film store paths + checkout-relative words/prescription paths"
+  },
+  "evidence_hashes": {
+    "flyby_source_sha256": "993979846dcbf0246a34de47af1bc5e7ed96fd10322e235681af8c8df82269ca",
+    "vo_sha256": "259ecfd7515367ac6812d140195d0cbf36082fa925fd4dd226358559461353fb",
+    "bed_sha256": "1912d276410f12bd1371316f6a8cfd1e89b68e2c78434bcf8414623a15481146",
+    "sfx_sha256": "89f34bc039e5a98d1f30138187de4fc1fda1c662c758e772ff890c7abe6add37",
+    "inherited_v02_words_sha256": "5300ad6c02995144663bc12d14b5ad1bf1c81043a65470b684779b5bba1b8941",
+    "v03_words_sha256": "0adbb0b138eb34890ed8f3007a7d8b78c49929684885cb975537444cecfab580",
+    "prescription_sha256": "d57c21d20aa8847cb627fc97fcbf57c53118c60df580da973d3635cf45b70fc5"
+  },
+  "preflight_validation": {
+    "status": "source_preflight",
+    "eligible_cut": 7,
+    "source_sample_sha256": [
+      "23b8d35bc04a40c165d886045da3f0329f4e342db3c736c7ecec7fb5c7522a19",
+      "79ad2f025891945f05200a01149b2a7a6ea5f87abba3913c144b7cdb7fc116d0",
+      "45a7c9240b74e31ad3af3c4840a3750a67411eb638b8e1207ca5572b81c973aa",
+      "1fe83bcaec2a6b86e07831ba54ccdfcb25d283930327bfd4f19c67ca5bbd15a8"
+    ],
+    "reuse_failures_on_full_cuts": 0,
+    "overlay_and_grain_correspondence_mae": {
+      "r01_hook_noise": [
+        {
+          "sample_s": 0.0,
+          "mae": 4.9431
+        },
+        {
+          "sample_s": 2.426667,
+          "mae": 1.867
+        }
+      ],
+      "r08_noise": [
+        {
+          "sample_s": 0.0,
+          "mae": 0.1844
+        },
+        {
+          "sample_s": 0.56,
+          "mae": 0.292
+        }
+      ]
+    }
+  },
+  "r03_composited_graphic": {
+    "graphic_frames": [
+      141,
+      279
+    ],
+    "number_frames": {
+      "30": 242,
+      "50": 271
+    },
+    "mean_luma_min": 63.83,
+    "near_black_max_frac": 0.0146,
+    "step_diffs": {
+      "f141_to_f142": 0.458,
+      "f165_to_f166": 0.143,
+      "f202_to_f203": 0.138,
+      "f241_to_f242": 0.789,
+      "f270_to_f271": 1.433,
+      "f277_to_f278": 0.184
+    },
+    "final_labels": [
+      {
+        "text": "30\u201350 AU",
+        "font_px": 84,
+        "glyph_height_px": 61,
+        "painted_bounds": [
+          346.5,
+          941,
+          733.5,
+          1014
+        ]
+      },
+      {
+        "text": "KUIPER BELT",
+        "font_px": 92,
+        "glyph_height_px": 67,
+        "painted_bounds": [
+          230.5,
+          1044,
+          849.5,
+          1123
+        ]
+      }
+    ],
+    "samples": [
+      {
+        "frame": 141,
+        "time_s": 4.7,
+        "label": null,
+        "extent_au": 0.0,
+        "mean_luma": 63.83,
+        "near_black_frac": 0.0013,
+        "labels": [
+          {
+            "text": "KUIPER BELT",
+            "font_px": 92,
+            "glyph_height_px": 67,
+            "painted_bounds": [
+              230.5,
+              1044,
+              849.5,
+              1123
+            ]
+          }
+        ],
+        "png": "r03_composited_f141.png",
+        "sha256": "ef106ae82884fa887131903151df09377bfe1fade6d97f7d32226697e3202b38"
+      },
+      {
+        "frame": 165,
+        "time_s": 5.5,
+        "label": null,
+        "extent_au": 7.129,
+        "mean_luma": 64.84,
+        "near_black_frac": 0.0102,
+        "labels": [
+          {
+            "text": "KUIPER BELT",
+            "font_px": 92,
+            "glyph_height_px": 67,
+            "painted_bounds": [
+              230.5,
+              1044,
+              849.5,
+              1123
+            ]
+          }
+        ],
+        "png": "r03_composited_f165.png",
+        "sha256": "98bfec04eeba324d3350f3916fb18186865379769885f928d8e261aa8bceee0b"
+      },
+      {
+        "frame": 203,
+        "time_s": 6.766667,
+        "label": null,
+        "extent_au": 18.416,
+        "mean_luma": 65.21,
+        "near_black_frac": 0.0102,
+        "labels": [
+          {
+            "text": "KUIPER BELT",
+            "font_px": 92,
+            "glyph_height_px": 67,
+            "painted_bounds": [
+              230.5,
+              1044,
+              849.5,
+              1123
+            ]
+          }
+        ],
+        "png": "r03_composited_f203.png",
+        "sha256": "4b211f62d6915cfc94915e5b81d8ec838900d3a0ca55140ae5710c0ab331594e"
+      },
+      {
+        "frame": 241,
+        "time_s": 8.033333,
+        "label": null,
+        "extent_au": 29.703,
+        "mean_luma": 65.51,
+        "near_black_frac": 0.0102,
+        "labels": [
+          {
+            "text": "KUIPER BELT",
+            "font_px": 92,
+            "glyph_height_px": 67,
+            "painted_bounds": [
+              230.5,
+              1044,
+              849.5,
+              1123
+            ]
+          }
+        ],
+        "png": "r03_composited_f241.png",
+        "sha256": "a3e8e9d4938fad795bc0132a909056c47f2322398b3d5aadcd2c16e40e943997"
+      },
+      {
+        "frame": 242,
+        "time_s": 8.066667,
+        "label": "30 AU",
+        "extent_au": 30.0,
+        "mean_luma": 65.69,
+        "near_black_frac": 0.013,
+        "labels": [
+          {
+            "text": "30 AU",
+            "font_px": 84,
+            "glyph_height_px": 61,
+            "painted_bounds": [
+              416.5,
+              941,
+              663.5,
+              1014
+            ]
+          },
+          {
+            "text": "KUIPER BELT",
+            "font_px": 92,
+            "glyph_height_px": 67,
+            "painted_bounds": [
+              230.5,
+              1044,
+              849.5,
+              1123
+            ]
+          }
+        ],
+        "png": "r03_composited_f242.png",
+        "sha256": "33fe13582d15b6672b99f6a9b046a5891ec5d99b5c3d5a747d02c74ec1a917b8"
+      },
+      {
+        "frame": 256,
+        "time_s": 8.533333,
+        "label": "30 AU",
+        "extent_au": 39.655,
+        "mean_luma": 66.69,
+        "near_black_frac": 0.013,
+        "labels": [
+          {
+            "text": "30 AU",
+            "font_px": 84,
+            "glyph_height_px": 61,
+            "painted_bounds": [
+              416.5,
+              941,
+              663.5,
+              1014
+            ]
+          },
+          {
+            "text": "KUIPER BELT",
+            "font_px": 92,
+            "glyph_height_px": 67,
+            "painted_bounds": [
+              230.5,
+              1044,
+              849.5,
+              1123
+            ]
+          }
+        ],
+        "png": "r03_composited_f256.png",
+        "sha256": "d873f2ddddefe617456687fcd79e5d3f98b3bce6be5aff897c942cb241e11026"
+      },
+      {
+        "frame": 270,
+        "time_s": 9.0,
+        "label": "30 AU",
+        "extent_au": 49.31,
+        "mean_luma": 68.15,
+        "near_black_frac": 0.013,
+        "labels": [
+          {
+            "text": "30 AU",
+            "font_px": 84,
+            "glyph_height_px": 61,
+            "painted_bounds": [
+              416.5,
+              941,
+              663.5,
+              1014
+            ]
+          },
+          {
+            "text": "KUIPER BELT",
+            "font_px": 92,
+            "glyph_height_px": 67,
+            "painted_bounds": [
+              230.5,
+              1044,
+              849.5,
+              1123
+            ]
+          }
+        ],
+        "png": "r03_composited_f270.png",
+        "sha256": "8a4f6318106bc7ba9fafa2eab212285ffa2611bbfecf4d7dc1918ff381336edc"
+      },
+      {
+        "frame": 271,
+        "time_s": 9.033333,
+        "label": "30\u201350 AU",
+        "extent_au": 50.0,
+        "mean_luma": 68.32,
+        "near_black_frac": 0.0146,
+        "labels": [
+          {
+            "text": "30\u201350 AU",
+            "font_px": 84,
+            "glyph_height_px": 61,
+            "painted_bounds": [
+              346.5,
+              941,
+              733.5,
+              1014
+            ]
+          },
+          {
+            "text": "KUIPER BELT",
+            "font_px": 92,
+            "glyph_height_px": 67,
+            "painted_bounds": [
+              230.5,
+              1044,
+              849.5,
+              1123
+            ]
+          }
+        ],
+        "png": "r03_composited_f271.png",
+        "sha256": "a765acb4a94a3b17db01209cdd670a6878081353cd89cefb7d5ba2e62562b2f3"
+      },
+      {
+        "frame": 278,
+        "time_s": 9.266667,
+        "label": "30\u201350 AU",
+        "extent_au": 50.0,
+        "mean_luma": 68.27,
+        "near_black_frac": 0.0146,
+        "labels": [
+          {
+            "text": "30\u201350 AU",
+            "font_px": 84,
+            "glyph_height_px": 61,
+            "painted_bounds": [
+              346.5,
+              941,
+              733.5,
+              1014
+            ]
+          },
+          {
+            "text": "KUIPER BELT",
+            "font_px": 92,
+            "glyph_height_px": 67,
+            "painted_bounds": [
+              230.5,
+              1044,
+              849.5,
+              1123
+            ]
+          }
+        ],
+        "png": "r03_composited_f278.png",
+        "sha256": "7db234c35b280c887345c9634ec469c3d75550c560de7b6e41031958cc8761be"
+      }
+    ],
+    "mp4_sha256": "5a338959c31b67910b8d06741b323e6a494bd3f4bb19998ec569b950991454e5"
+  },
+  "hook": {
+    "text": "WHY RECLASSIFY / PLUTO?",
+    "yellow_word": "PLUTO?",
+    "font_px": 94,
+    "bboxes": [
+      [
+        64,
+        254,
+        1015,
+        337
+      ],
+      [
+        329,
+        394,
+        750,
+        477
+      ]
+    ]
+  },
+  "corrected_metadata_fields": {
+    "e1_noun": {
+      "word": "Pluto",
+      "onset_s": 1.88,
+      "end_s": 2.36,
+      "limit_s": 2.5,
+      "pass": true
+    },
+    "e1_surprise": {
+      "word": "reclassify",
+      "onset_s": 1.14,
+      "end_s": 1.78,
+      "onset_limit_s": 1.5,
+      "onset_pass": true,
+      "end_pass": false
+    },
+    "answer_word": "reclassified",
+    "answer_start_s": 17.12,
+    "answer_pct": 72.3,
+    "causal_payoff": {
+      "reclassified_s": 17.12,
+      "reclassified_pct": 72.3,
+      "dwarf_s": 18.74,
+      "dwarf_pct": 79.2,
+      "because_s": 20.04,
+      "because_pct": 84.7,
+      "pass_after_70pct": true
+    },
+    "alignment_provenance": "Inherited locked source alignment from v01/v02; no fresh final-stem transcription.",
+    "r08_return": "Prescribed native preroll 21.40->22.00 s (0.60 s, 18 f) via identical version-2 Lanczos 1.8x crop.",
+    "teaching_shot": "R03 (4.70-9.30 s, 138 f): Kuiper Belt 30-50 AU scale (NOT orbital-bulge dial)."
+  },
+  "cuts_portable_view": [
+    {
+      "row": "R01",
+      "timeline_in": 0.0,
+      "timeline_out": 2.466666666666667,
+      "source": "<film>/07_Edit-Project/harvest_v01/matched/File_Video_-_Nasa_s_New_Horizons_-_Pluto_Flyby_14_7_2015__51718116305_.webm.webm",
+      "upscale": 1.8,
+      "video": true,
+      "framing": {
+        "offset": 22.0,
+        "operations": [
+          {
+            "op": "scale",
+            "width": 3456,
+            "height": 1944,
+            "interpolation": "lanczos"
+          },
+          {
+            "op": "crop",
+            "x": 1180,
+            "y": 12,
+            "width": 1080,
+            "height": 1920
+          },
+          {
+            "op": "setsar",
+            "num": 1,
+            "den": 1
+          },
+          {
+            "op": "fps",
+            "num": 30,
+            "den": 1
+          }
+        ],
+        "output": [
+          1080,
+          1920
+        ],
+        "portrait_width": "exact"
+      },
+      "note": "Native New Horizons flyby motion from 22.00 s via version-2 Lanczos 1.8x crop (1180,12); matches R08 return."
+    },
+    {
+      "row": "R02",
+      "timeline_in": 2.466666666666667,
+      "timeline_out": 4.7,
+      "source": "<film>/07_Edit-Project/harvest_v01/matched/File_Video_-_Nasa_s_New_Horizons_-_Pluto_Flyby_14_7_2015__51718116305_.webm.webm",
+      "upscale": 1.8,
+      "video": true,
+      "framing": {
+        "offset": 40.0,
+        "scaled": [
+          3456,
+          1944
+        ],
+        "crop_x": [
+          1180,
+          1080
+        ],
+        "crop_y": 12,
+        "output": [
+          1080,
+          1920
+        ],
+        "contiguous_strip": "r02_67f"
+      },
+      "note": "Native Lanczos 1.8x strip frames 0-66 from 40.00 s panning x=1180->1080 over 'after astronomers found similar worlds' (v04: ends at 4.70 s; the v03 R02b hold is dropped)."
+    },
+    {
+      "row": "R03",
+      "timeline_in": 4.7,
+      "timeline_out": 9.3,
+      "source": "<film>/10_Shorts/short05_pluto_reclassify/06_Final-Exports/v04/code_graphic_034_short5_r03_kuiper_30_50_au_v04_9x16.mp4",
+      "upscale": 1.0,
+      "video": true,
+      "framing": {
+        "offset": 0.0,
+        "crop": "9:16 full-bleed",
+        "mode": "code_graphic"
+      },
+      "note": "Own animated Kuiper Belt graphic 4.70-9.30 s (138 f, frames 141-278): 30 AU at frame 242 (8.067 s), 30-50 AU at frame 271 (9.033 s), 92 px (67 px glyph) KUIPER BELT; exits before 9.50 s title."
+    },
+    {
+      "row": "R04",
+      "timeline_in": 9.3,
+      "timeline_out": 12.2,
+      "source": "<film>/07_Edit-Project/harvest_v01/matched/PIA01492.jpg",
+      "upscale": 0.914,
+      "video": false,
+      "framing": {
+        "crop": "9:16 full-bleed",
+        "mode": "still_cover",
+        "z1": 1.04
+      },
+      "note": "Neptune 9.30-12.20 s (2.90 s <= 4.0 s) during 'astronomical units from the Sun, formed 4.5'; promoted long title enters at 9.50 s."
+    },
+    {
+      "row": "R05",
+      "timeline_in": 12.2,
+      "timeline_out": 15.9,
+      "source": "<film>/07_Edit-Project/harvest_v01/matched/File_Reworked_composite_image_of_Arrokoth_rotated.png.png",
+      "upscale": 1.231,
+      "video": false,
+      "framing": {
+        "crop": "9:16 full-bleed",
+        "mode": "still_cover",
+        "z1": 1.04
+      },
+      "note": "Kuiper Belt object Arrokoth 12.20-15.90 s (3.70 s <= 4.0 s) during 'billion years ago, the International Astronomical Union'; title exits 13.50 s."
+    },
+    {
+      "row": "R06",
+      "timeline_in": 15.9,
+      "timeline_out": 19.6,
+      "source": "<film>/07_Edit-Project/harvest_v01/matched/PIA19952.jpg",
+      "upscale": 0.499,
+      "video": false,
+      "framing": {
+        "crop": "9:16 full-bleed",
+        "mode": "still_cover",
+        "z1": 1.04
+      },
+      "note": "Pluto 15.90-19.60 s (3.70 s <= 4.0 s) during 'reclassified Pluto as a dwarf planet' (payoff after 70% mark)."
+    },
+    {
+      "row": "R07",
+      "timeline_in": 19.6,
+      "timeline_out": 23.066666666666666,
+      "source": "<film>/07_Edit-Project/harvest_v01/matched/PIA20198.jpg",
+      "upscale": 0.734,
+      "video": false,
+      "framing": {
+        "crop": "9:16 full-bleed",
+        "mode": "still_cover",
+        "z1": 1.04
+      },
+      "note": "Pluto 19.60-23.067 s (3.467 s <= 4.0 s) during 'because other objects might cross its orbital path' (causal answer)."
+    },
+    {
+      "row": "R08",
+      "timeline_in": 23.066666666666666,
+      "timeline_out": 23.666666666666668,
+      "source": "<film>/07_Edit-Project/harvest_v01/matched/File_Video_-_Nasa_s_New_Horizons_-_Pluto_Flyby_14_7_2015__51718116305_.webm.webm",
+      "upscale": 1.8,
+      "video": true,
+      "framing": {
+        "offset": 21.4,
+        "operations": [
+          {
+            "op": "scale",
+            "width": 3456,
+            "height": 1944,
+            "interpolation": "lanczos"
+          },
+          {
+            "op": "crop",
+            "x": 1180,
+            "y": 12,
+            "width": 1080,
+            "height": 1920
+          },
+          {
+            "op": "setsar",
+            "num": 1,
+            "den": 1
+          },
+          {
+            "op": "fps",
+            "num": 30,
+            "den": 1
+          }
+        ],
+        "output": [
+          1080,
+          1920
+        ],
+        "portrait_width": "exact"
+      },
+      "note": "Post-VO 0.60 s native preroll (21.40->22.00 s) using identical version-2 Lanczos 1.8x crop (1180,12) into frame 0.",
+      "role": "prescribed_terminal_loop",
+      "spoken": ""
+    }
+  ],
+  "declaration_portable_view": {
+    "version": 2,
+    "format": "short",
+    "cut": 7,
+    "duration": 23.666666666666668,
+    "last_vo_word": 22.94,
+    "source": {
+      "path": "<film>/07_Edit-Project/harvest_v01/matched/File_Video_-_Nasa_s_New_Horizons_-_Pluto_Flyby_14_7_2015__51718116305_.webm.webm",
+      "sha256": "993979846dcbf0246a34de47af1bc5e7ed96fd10322e235681af8c8df82269ca"
+    },
+    "vo": {
+      "path": "<film>/10_Shorts/short05_pluto_reclassify/06_Final-Exports/v02/034_short05_pluto_reclassify_v02_stem_vo.wav",
+      "sha256": "259ecfd7515367ac6812d140195d0cbf36082fa925fd4dd226358559461353fb"
+    },
+    "words": {
+      "path": "jobs/reviews/J5302/v03_words.json",
+      "sha256": "0adbb0b138eb34890ed8f3007a7d8b78c49929684885cb975537444cecfab580"
+    },
+    "prescription": {
+      "path": "jobs/reviews/J5302/CHIEF_REVIEW.md",
+      "sha256": "d57c21d20aa8847cb627fc97fcbf57c53118c60df580da973d3635cf45b70fc5"
+    },
+    "source_in": 21.4,
+    "source_out": 22.0,
+    "framing": {
+      "operations": [
+        {
+          "op": "scale",
+          "width": 3456,
+          "height": 1944,
+          "interpolation": "lanczos"
+        },
+        {
+          "op": "crop",
+          "x": 1180,
+          "y": 12,
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "op": "setsar",
+          "num": 1,
+          "den": 1
+        },
+        {
+          "op": "fps",
+          "num": 30,
+          "den": 1
+        }
+      ],
+      "output": [
+        1080,
+        1920
+      ],
+      "portrait_width": "exact"
+    }
+  }
+}
