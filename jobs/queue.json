@@ -554971,13 +554971,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-15T03:22Z",
-      "eta": "2026-12-15T03:52Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-15T03:04Z",
-      "result": "",
+      "result": "Chief review: ACCEPT publication only. HOS PR 1121 head 6c22f59bec46 merged to main at 12210587903b; GitHub merged confirmed, three CI checks green, local identity/privacy checks clean. Existing archive STOP upheld, no archive PASS. Follow-up J5983 repair -> J5984 independent verification -> J5985 Chief restart decision. J5926 remains dependency-held, recheck 2026-12-16T01:00Z; J4659 untouched.",
       "history": [
         {
           "at": "2026-12-15T03:04Z",
@@ -555003,6 +555003,11 @@
           "at": "2026-12-15T03:22Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T03:23Z",
+          "by": "codex",
+          "what": "done: Chief review: ACCEPT publication only. HOS PR 1121 head 6c22f59bec46 merged to main at 12210587903b; GitHub merged confirmed, three CI checks green, local identity/privacy checks clean. Existing archive STOP upheld, no archive PASS. Follow-up J5983 repair -> J5984 independent verification -> J5985 Chief restart decision. J5926 remains dependency-held, recheck 2026-12-16T01:00Z; J4659 untouched."
         }
       ],
       "remaining_action": "Privacy-review and publish J5926's commit, then park the PR for merge",
@@ -555024,7 +555029,8 @@
         "model": "",
         "status": "blocked",
         "by": "claudecode"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1121"
     },
     {
       "id": "J5983",
