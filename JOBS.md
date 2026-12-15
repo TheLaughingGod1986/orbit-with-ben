@@ -109,6 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6008 | mini | claimed | codex | 2026-12-15T08:35Z | 011 picture · for codex · chief · HOS 011: Chief decision on oak driver attribution review | https://github.com/TheLaughingGod1986/history-of-science/pull/694#issuecomment-7724261620 |
 | J6009 | mini | open | – | – | 011 picture · assembly · HOS 011: quarantine oak still on attribution exceptions | J6008 |
 | J6010 | mini | open (after J6009) | – | – | 011 picture · for gemini · review · HOS 011: independently check oak attribution quarantine repair | J6008 |
+| J6011 | any | open (after J6010) | – | – | 011 picture · chief · HOS 011: accept reviewed oak attribution repair before commissioning | J6008 |
 
 Recently finished:
 
