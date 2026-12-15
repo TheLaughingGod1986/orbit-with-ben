@@ -105,10 +105,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6062 | mini | blocked | – | – | review · Field Order History: St Nazaire drop-off read once Studio shows its retention curve |  |
 | J6076 | mini | open (after J6075) | – | – | 011 picture · for codex · review · `gpt-6-astra` · HOS 011 independent check of J6075 F1-F3 cleanup |  |
 | J6077 | any | open (after J6076) | – | – | 011 picture · chief · HOS 011 Chief decision after J6075 documentation cleanup |  |
-| J6091 | mini | claimed | codex | 2026-12-16T00:42Z | review · Verify condition for J5989 |  |
 
 Recently finished:
 
+- J6091 done: Verify condition for J5989 (Condition NOT MET. Live proposal PR1131 and independent FIX PR1132 unchanged; no superseding acceptance in PR comments/reviews or current paginated owner thread/desk discussions. Updated J5989 hold using --recheck J6091; next check 2026-12-16T01:00:00Z after recorded Claude return. Producer-independence ruling preserved; J5926 STOPPED, J4659 held, J5996 unchanged. Verification only; no acceptance, merge, copy, NAS mutation, spend or live action.)
 - J6090 done: Verify condition for J5624 (done)
 - J6089 done: Verify condition for J5819 (done)
 - J6088 done: Verify condition for J6046 (J6046 condition NOT MET: J6056/J6057/J6058 done but J6058 = FIX (HOS #1143); v07 chain J6075 done, J6076 independent non-Claude check open (awaiting Chief reroute), J6077 Chief decision not started. J6046 kept blocked, wait --recheck J6088 recorded (check 2026-12-16T03:15Z). No Create/acceptance; holds unchanged.)
@@ -118,4 +118,3 @@ Recently finished:
 - J6084 done: Verify condition for J5989 (Verified NOT MET: J5998 complete with FIX A-D; exact PR heads unchanged. No superseding Claude acceptance. Corrected parent hold to preserve explicit producer-independence restriction; recheck J6084 recorded, next check 2026-12-15T20:00:00Z. J5926 STOPPED and J4659 held.)
 - J6083 done: Verify condition for J5668 (done)
 - J6082 done: Verify condition for J5924 (done)
-- J6081 done: Verify condition for J5288 (NOT MET. J5783 + J5784 done (WW2 PRs 493/494 merged 15 Dec 09:49Z, v05). Outstanding: independent re-clearance of v05 P04 rewrite + P29 NHHC-75 (404), then Chief script lock. No queue job exists for the re-clearance; Chief to add. J5288 hold updated (last_recheck J6081, check 16 Dec 06:00Z).)
