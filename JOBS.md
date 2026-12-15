@@ -103,6 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5957 | mini | open | – | – | 034 edit · for claudecode · assembly · Pluto Short 5: prepare the v04 cut list (drop the low-detail hold, number graphic from 4.70 s) and its new enrolment |  |
 | J5959 | mini | claimed | claudecode | 2026-12-15T03:20Z | 011 picture · review · HOS 011 P4:09a: prepare continuity close-up prompt from accepted P4:08a | J5956 |
 | J5960 | mini | open | – | – | review · Verify condition for J5302 |  |
+| J5961 | mini | open (after J5957) | – | – | 034 edit · for codex · review · Pluto Short 5: independently review the replacement observatory shot and enrolment |  |
 
 Recently finished:
 
