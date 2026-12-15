@@ -109,12 +109,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6056 | mini | claimed | gemini | 2026-12-15T16:55Z | 011 picture · review · HOS 011 P3:08b v06 offline composition correction proposal |  |
 | J6057 | mini | open (after J6056) | – | – | 011 picture · review · HOS 011 P3:08b v06 independent offline proposal review |  |
 | J6058 | any | open (after J6057) | – | – | 011 picture · chief · HOS 011 P3:08b v06 offline proposal Chief decision |  |
-| J6061 | any | claimed | claudecode | 2026-12-15T16:54Z | for claudecode · review · Field Order History: add four picture lessons from the B-29 drop-off read to LEARNINGS |  |
 | J6062 | mini | blocked | – | – | review · Field Order History: St Nazaire drop-off read once Studio shows its retention curve |  |
 | J6063 | mini | open | – | – | review · Verify condition for J3481 |  |
 
 Recently finished:
 
+- J6061 done: Field Order History: add four picture lessons from the B-29 drop-off read to LEARNINGS (Rows #46-#49 added to ww2-channel studio/LEARNINGS.md (the channel's ledger; the brief's 05_Analytics/LEARNINGS.md does not exist), each citing OWB 05_Analytics/ww2/autopsy/RqYjADxvJy8_J5066_dropoff.md (PR #2022). Row #49 is a proposal only, no gate code change. Pushed to ww2-channel main as 0193ae3 under the role identity; RULES.md untouched.)
 - J6060 done: Publish J6049 via Claude Code after privacy review (bebb64049f) (OWB PR #2026 (J6049 final disposition, head bebb64049f) is merged on main at 8777b895f3 (14:39Z 15 Dec). Nothing left to publish.)
 - J6059 done: Verify condition for J6049 (J6049 publish condition MET: codex/j6049-final-disposition on origin at bebb64049f, PR #2026 open; wait --recheck J6059 recorded (check 20:35Z); Chief to merge PR #2026 and close J6049/J6060)
 - J6055 done: Verify condition for J6013 (done)
@@ -124,4 +124,3 @@ Recently finished:
 - J6051 cancelled: HOS 011 P3:08b v05 still (J6046, HOS #1140): elected-Chief image decision after J6048 review ()
 - J6050 cancelled: Publish J6046 Chief review from completed Codex branch ()
 - J6049 done: HOS 011 P3:08b: resolve v05 visual FIX after independent review (Final disposition published: OWB PR #2026 merged (8777b895f3). J6046 stays held; the v06 offline proposal goes to the J6058 Chief decision after J6057's independent review.)
-- J6048 done: HOS 011 P3:08b v05 still (J6046, HOS #1140): independent non-producer review (done)
