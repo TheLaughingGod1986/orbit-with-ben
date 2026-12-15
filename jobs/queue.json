@@ -552887,9 +552887,14 @@
           "at": "2026-12-15T01:20Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T01:20Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Prepare the revised monument prompt and exact reference order for independent review",
+      "remaining_action": "Reading J5956 ruling, PRs #1113-1115 and CHECKS_v05",
       "kind": "review",
       "plain": "Prepare a closer view of the accepted anaesthesia monument for review",
       "rerouted_from": {
@@ -552902,12 +552907,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-15T01:20Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read rulings + inputs",
+          "Write PROMPTS_v06 + hashes",
+          "Checks + driver plan, draft PR",
+          "Queue review, report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5960",
