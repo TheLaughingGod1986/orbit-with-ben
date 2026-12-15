@@ -1,5 +1,5 @@
 {
-  "next_id": 6054,
+  "next_id": 6056,
   "jobs": [
     {
       "id": "J0001",
@@ -557805,6 +557805,11 @@
           "at": "2026-12-15T08:04Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-15T14:00:00Z"
+        },
+        {
+          "at": "2026-12-15T14:02Z",
+          "by": "relay",
+          "what": "condition verification queued: J6054"
         }
       ],
       "remaining_action": "Verify the existing Mosquito Studio read has been imported and reviewed",
@@ -557829,10 +557834,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET at 08:08Z (J6020): J5226 PR #2002 head 24351709 holds the strict-imported dated 12-13 Dec Pacific 48h Studio read (50 impr / 2.0% CTR; re-read 15 Dec 07:37Z after the stale 06:47Z automated read), CI check SUCCESS, based on 934b062488 and merges clean, but it is still OPEN and unmerged: origin/main READS.md Mosquito 48h row still says impressions/CTR pending. Needs Chief review + merge of PR #2002, then J6012 can close against that main record. Do not re-read Studio; never replace PR #2002 metrics with the failed 06:47Z attempt.",
-        "check_at": "2026-12-15T14:00:00Z",
+        "check_at": "2026-12-15T15:02:13+00:00",
         "last_recheck": "J6020",
         "checked_at": "2026-12-15T08:04:20+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6054"
       }
     },
     {
@@ -557893,6 +557899,11 @@
           "at": "2026-12-15T08:07Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-15T14:00:00Z"
+        },
+        {
+          "at": "2026-12-15T14:02Z",
+          "by": "relay",
+          "what": "condition verification queued: J6055"
         }
       ],
       "remaining_action": "After the dated Mosquito analytics are reviewed and merged, review the channel rules",
@@ -557922,10 +557933,11 @@
       "hold": {
         "type": "input",
         "condition": "J6021 verified 15 Dec: PR #2002 head 24351709e11f2a241ffa2ac341b39d324c9f6196 remains OPEN and unmerged. Its 12-13 Dec Pacific read has 50 impressions / 2.0% CTR, but origin/main READS.md still says pending and board.json impressions/ctr remain null. J6012 remains held pending Chief acceptance and merge of this dated read. Preserve unavailable audience/test fields with explicit reasons; never infer test state or replace newer metrics with the failed 06:47Z attempt. Recheck main after PR acceptance; do not repeat Studio collection.",
-        "check_at": "2026-12-15T14:00:00Z",
+        "check_at": "2026-12-15T15:02:13+00:00",
         "last_recheck": "J6021",
         "checked_at": "2026-12-15T08:07:30+00:00",
-        "checked_by": "codex"
+        "checked_by": "codex",
+        "recheck_task": "J6055"
       }
     },
     {
@@ -560727,6 +560739,68 @@
       "remaining_action": "Merge review: J6046 Chief review PR #2025",
       "kind": "chief",
       "plain": "Chief decides whether to merge the published J6046 review"
+    },
+    {
+      "id": "J6054",
+      "title": "Verify condition for J6012",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6012: NOT MET at 08:08Z (J6020): J5226 PR #2002 head 24351709 holds the strict-imported dated 12-13 Dec Pacific 48h Studio read (50 impr / 2.0% CTR; re-read 15 Dec 07:37Z after the stale 06:47Z automated read), CI check SUCCESS, based on 934b062488 and merges clean, but it is still OPEN and unmerged: origin/main READS.md Mosquito 48h row still says impressions/CTR pending. Needs Chief review + merge of PR #2002, then J6012 can close against that main record. Do not re-read Studio; never replace PR #2002 metrics with the failed 06:47Z attempt.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6012 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-15T14:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T14:02Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Verify the existing Mosquito Studio read has been imported and reviewed",
+      "kind": "review",
+      "recheck_of": "J6012",
+      "due": "2026-12-14T17:00:31+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6055",
+      "title": "Verify condition for J6013",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6013: J6021 verified 15 Dec: PR #2002 head 24351709e11f2a241ffa2ac341b39d324c9f6196 remains OPEN and unmerged. Its 12-13 Dec Pacific read has 50 impressions / 2.0% CTR, but origin/main READS.md still says pending and board.json impressions/ctr remain null. J6012 remains held pending Chief acceptance and merge of this dated read. Preserve unavailable audience/test fields with explicit reasons; never infer test state or replace newer metrics with the failed 06:47Z attempt. Recheck main after PR acceptance; do not repeat Studio collection.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6013 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-15T14:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T14:02Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: After the dated Mosquito analytics are reviewed and merged, review the channel rules",
+      "kind": "review",
+      "recheck_of": "J6013",
+      "due": "2026-12-15T05:00:31+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
