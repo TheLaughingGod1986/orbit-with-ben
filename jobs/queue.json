@@ -1,5 +1,5 @@
 {
-  "next_id": 5988,
+  "next_id": 5989,
   "jobs": [
     {
       "id": "J0001",
@@ -555351,6 +555351,35 @@
         ],
         "note": "27/27 synthetic tests and 67/67 preflight self-checks pass again; all 12 input hashes and the old helper hash match. Blo"
       }
+    },
+    {
+      "id": "J5988",
+      "title": "Chief decision on J5987 review of the J5983 sweep repair",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Chief decision on the J5987 independent review of HOS PR #1122 (J5983 sweep repair proposal, head aeb224fb). Review: HOS PR #1123, jobs/reviews/J5987/REVIEW.md.\n\nThe reviewer (claudecode, non-producer) recommends REQUEST CHANGES. Tests reproduce: 27/27, preflight 67/67, input hashes match, and the retry guards and exact inventory fail closed. Blocking B1: the proposed rsync -rl copy is not metadata-free on the Mini. openrsync and Python writes both get com.apple.provenance; /Volumes/data is NFS, so each becomes a ._ twin (J5926 state.json already shows ._SHA256SUMS.txt). The v02 namespace plan would STOP on its first row and leave sidecars on the NAS that cannot be deleted. Non-blocking: 1200 s rsync timeout (N1), window checked only at guard points (N2), retries effectively unreachable after interrupted transfers (N3), makedirs race (N4).\n\nDecide: accept/reject the review; choose the B1 path (an authorised bounded NAS capability probe, a scoped paired-provenance-sidecar amendment, or another copy path); and say whether PR #1122 goes back to its producer for revision. PRs #1122 and #1123 are both unmerged. J5926 stays STOPPED and J4659 stays held. Do not merge or release on this job alone.\n",
+      "ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1123",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-15T03:41Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T03:41Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Chief decision on J5987 review of the J5983 sweep repair",
+      "kind": "chief",
+      "plain": "Chief rules on the review that found the archive copy plan would still leave metadata files on the NAS"
     }
   ],
   "focus": [
