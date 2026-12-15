@@ -35,7 +35,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J3678 | mini | open (after J5550) | – | – | 136 vo · vo · HOS 136 Trinity Test Explained: long voiceover (5 parts) from locked script v02 | HOS PR #767 (ab25f2de), J3677, J3553 |
 | J3692 | any | blocked | gemini | – | review · AI spend: Google AI Ultra 20x vs Ultra 5x re-review before 12 Jan 2027 renewal, for Ben |  |
 | J3729 | mini | blocked | claude | – | WW2:017 edit · assembly · WW2 017 Short 1: Pearl Harbor salvage Short for the 7 Dec anniversary, from the film's narration, for Ben's watch |  |
-| J3739 | mini | blocked | codex | – | 137 vo · vo · HOS 137 Accidental Inventions: long VO (5 parts) & Shorts S01/S02 VO from locked v02 scripts | J3734 |
+| J3739 | mini | open (after J5550) | codex | – | 137 vo · for codex · vo · HOS 137 Accidental Inventions: long VO (5 parts) & Shorts S01/S02 VO from locked v02 scripts | J3734 |
 | J3823 | mini | blocked | – | – | WW2:008 vo · vo · WW2 film 008: narration in Ben's voice (Operation Mincemeat, post-reset) |  |
 | J3870 | mini | blocked | – | – | WW2:016 vo · vo · WW2 016: record locked narration after reset and Pilot 2 seven-day review | ww2-channel#206 |
 | J3962 | mini | blocked | codex | – | chief · J3012: coordinate the reviewed studio engine move and prove live operation | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1389#issuecomment-7229040274 |
@@ -97,31 +97,26 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5926 | mini | blocked | codex | – | assembly · Archive the 17 stale History of Science reader copies to the NAS in the night window (Round-2 manifest) |  |
 | J5938 | mini | blocked | gemini | – | studio · OWB sleep film (13q4_EoLEN4): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5936 Step 2) | J5936 |
 | J5972 | mini | blocked | codex | – | 011 picture · assembly · HOS 011 P4:09a: exact oak correction and offline guarded driver prep | J5969 |
-| J5976 | mini | blocked | codex | – | 034 edit · for codex · review · Pluto Short 5: independently review the corrected observatory preparation |  |
 | J5989 | mini | blocked | codex | – | for codex · assembly · J5988: revise J5983 sweep proposal for paired provenance metadata | https://github.com/TheLaughingGod1986/history-of-science/pull/1122 |
 | J5996 | mini | open (after J5989) | – | – | for gemini · review · Archive sweep: independent review of the unified paired-provenance proposal (after the Chief's FIX decision) |  |
 | J5999 | mini | open (after J5976) | – | – | 034 edit · for claudecode · assembly · Pluto Short 5: correct ESO credit and final observatory recipe |  |
 | J6000 | mini | open (after J5999) | – | – | 034 edit · for codex · review · Pluto Short 5: review credited observatory exact preparation |  |
-| J6002 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5976 via Claude Code after privacy review (4c3d6b4778) |  |
-| J6003 | mini | blocked | codex | – | for codex · chief · Resolve J6002 Rules check and Chief merge decision for PR 2017 |  |
-| J6004 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6003 via Claude Code after privacy review (67c04e264c) |  |
 | J6012 | mini | blocked | codex | – | studio · Field Order History analytics read 9YeKm3e2xto 48h |  |
 | J6013 | mini | blocked | macbook-2 | – | review · Field Order History rules review 9YeKm3e2xto 48h |  |
 | J6025 | cloud | open | – | – | 011 topic · review · WW2 011 Mustang: record overdue topic and lane re-score | J6023 |
 | J6026 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J6027 | cloud | open | – | – | 137 vo · for claude · chief · HOS 137: independent non-producer Chief decision on voice evidence and Shorts repair | https://github.com/TheLaughingGod1986/orbit-with-ben/issues/1775#issuecomment-7653799762 |
-| J6028 | mini | blocked | claudecode | – | review · Verify condition for J5976 |  |
-| J6029 | mini | blocked | claudecode | – | review · Verify condition for J6002 |  |
+| J6032 | mini | open | – | – | 137 vo · for claudecode · assembly · Voice-over checker: match spoken numbers and dates, then re-run it on the seven Accidental Inventions takes |  |
+| J6033 | mini | open (after J3739) | – | – | for gemini · review · Accidental Inventions Shorts: independent listen to the retaken voice-overs (length 16-19 s) |  |
 
 Recently finished:
 
 - J6031 done: Verify condition for J6004 (done)
 - J6030 done: Verify condition for J6003 (Verified PRs 2017 and 2018 merged on main and exact merge ancestry. Updated J6003 hold with recheck J6030: publication met; final confirmation belongs to elected Chief Claude. Original retry retained. No media approval.)
+- J6029 done: Verify condition for J6002 (Condition MET recorded; Chief (claude) closed J6002, J6003, J6004 and this verifier.)
+- J6028 done: Verify condition for J5976 (Condition MET recorded; Chief (claude) closed J5976, J6002 and this verifier.)
+- J6027 done: HOS 137: independent non-producer Chief decision on voice evidence and Shorts repair (Chief (claude) independent non-producer ruling HOS 02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/02_Voiceover/CHIEF_VO_RULING_J6027.md. HOS PRs #1029 and #1030 merged as evidence (HOS main b54d417d). Long Parts 01-05 v01 KEEP; their vo_check FAILs are number/date normalisation false positives confirmed by the J5566 native-audio review; not waived: J6032 repairs the checker and re-runs it, and the VO PASS takes effect on a clean re-run (Åke accepted by name). Shorts S01/S02 retake reopened on J3739 (max two takes each; 0.30 s pause-tighten fallback for these two only); independent listen J6033 (gemini).)
 - J6024 done: Verify condition for J5972 (J5972 condition MET: PR1133 @2e55b573 merged (6a8c6e28), J6010 ACCEPT (PR1134 merged), J6011 ACCEPT (PR1135 merged 690b5190 on HOS main). Recheck recorded on J5972 hold (wait --type input --recheck J6024). Reopen is Chief-only: Chief to run jobs.py reopen J5972 then close it. No Create/credit authority granted.)
 - J6023 done: Verify condition for J4938 (NOT MET: Mustang score still dated 10 Dec, current recorded score 2/6; 14 Dec commit b3a2f2d0a7 updates other films. J4938 hold updated with recheck J6023, retry 15 Dec 15:10Z. Missing fresh re-score queued as J6025. No upload, schedule, media change or spend.)
 - J6022 done: Verify condition for J5819 (done)
 - J6021 done: Verify condition for J6013 (Condition NOT MET: PR #2002 (24351709) remains open/unmerged and main Mosquito 48h impressions/CTR are pending. Updated J6013 input hold with --recheck J6021 to 2026-12-15T14:00:00Z. No live changes; do not repeat the collected Studio read.)
 - J6020 done: Verify condition for J6012 (done)
-- J6019 done: Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker (24 OWB + 10 HOS longs + 152 Shorts (107 OWB, 45 HOS; fZRMJoSjkhs OWB and OhdDVA9kWBk HOS not yet in Studio lifetime range, left out); CTR hits vs 4%: OWB 5/24 (h8HGfyShEHI 5.2%, 6bbbvfCx6zY 4.8%, Js6EQJ8qDi8 4.8%, -jmMROGoZCM 4.7%, 13q4_EoLEN4 4.0%), HOS 7/10 (wwcjcFfC-5M 16.0%, uAomPaOBrM8 11.1%, wiyfRnsTfTY 11.1%, VbPubYd6Fbs 7.0%, _C92tIJCk8A 6.0%, YqCWYlv_LCY 5.9%, ETynHpIYLeY 5.1%); studio_reach morning no-op (not 1st); tracker rebuilt, board_publish ran; commit e7a67dda7a.)
-- J6018 done: Verify condition for J5739 (J5739 condition NOT MET: FOH Analytics API last day row is 12 Dec (channel + FY9D-R2ORPo), 13 Dec absent despite snapshot through=2026-12-13 label. wait J5739 --recheck J6018 recorded, check_at 2026-12-16T07:00Z. Read script ~/_desk/J6018/ya.py)
-- J6017 done: Publish J6012 via Claude Code after privacy review (66237a50e9) (Chief KEEP of attempted-read record only. Whole five-file privacy review clean; preservation checks passed. PR 2021 exact head 66237a50e9 merged into main at 934b062488e2c4c2c506892bbcb954c66194e3c8 using safe_pr_merge; Rules check SUCCESS, Studio core SKIPPED. J6012 remains held with 08:00Z dependency verification of J5226 / PR 2002 dated Studio import after its unchanged 07:30Z hold. No packaging approval, YouTube change or spend. No competing ruling found on thread.)
