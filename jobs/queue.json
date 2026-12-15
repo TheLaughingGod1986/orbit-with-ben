@@ -561275,9 +561275,14 @@
           "at": "2026-12-15T16:28Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T16:28Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "HOS 011 P3:08b v06 offline proposal Chief decision",
+      "remaining_action": "Decide the revised surgery picture plan from the independent review",
       "kind": "chief",
       "plain": "Decide whether the revised surgery picture plan is ready for a separately approved attempt",
       "escalated_at": "2026-12-15T15:25Z",
@@ -561287,9 +561292,15 @@
         "of": 3,
         "at": "2026-12-15T16:28Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check proposal and independent review",
+          "Record Chief ruling and corrections",
+          "Publish evidence and queue follow-up"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J6059",
