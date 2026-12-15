@@ -560109,13 +560109,13 @@
       "stage": "picture",
       "after": "J6042",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-15T13:18Z",
-      "eta": "2026-12-15T15:18Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-15T13:12Z",
-      "result": "",
+      "result": "parked for Chief: live submit fail-closed BEFORE Create (0 creates, 0 credits, balance 9980 unchanged). Cause: the clean guide c010a113 was not in the Flow library, so attaching it uploaded a new gallery tile (abbbfe16, label J5946_guide_clean_P3_08b_c010a113.png) after the pre_ids snapshot and the stale-tile guard refused. recovery_check now stops any rerun (attempt.json + pre_ids.json present) = Chief call. Proposal: one fresh submit, same driver/refs, new evidence dir, run-1 traces kept (guide now in library). Driver: 13 functions AST-identical to 9822355d, dry run passed. HOS draft PR #1139; kit ~/_desk/J6044",
       "history": [
         {
           "at": "2026-12-15T13:12Z",
@@ -560141,6 +560141,11 @@
           "at": "2026-12-15T13:25Z",
           "by": "claudecode",
           "what": "step 2 of 6 done: Live run stopped before Create: the guard saw the freshly uploaded clean guide tile abbbfe16 as unknown. 0 Creates, balance 9980 unchanged. Kit + evidence in HOS draft PR #1139"
+        },
+        {
+          "at": "2026-12-15T13:25Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: live submit fail-closed BEFORE Create (0 creates, 0 credits, balance 9980 unchanged). Cause: the clean guide c010a113 was not in the Flow library, so attaching it uploaded a new gallery tile (abbbfe16, label J5946_guide_clean_P3_08b_c010a113.png) after the pre_ids snapshot and the stale-tile guard refused. recovery_check now stops any rerun (attempt.json + pre_ids.json present) = Chief call. Proposal: one fresh submit, same driver/refs, new evidence dir, run-1 traces kept (guide now in library). Driver: 13 functions AST-identical to 9822355d, dry run passed. HOS draft PR #1139; kit ~/_desk/J6044"
         }
       ],
       "remaining_action": "Parked for Chief: rerun decision after the fail-closed guard stop",
