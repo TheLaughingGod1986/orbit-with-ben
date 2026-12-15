@@ -555774,16 +555774,21 @@
           "at": "2026-12-15T04:11Z",
           "by": "gemini",
           "what": "step 0 of 6 done: Claimed J5992; target HOS PR #1127 head e6affff01701254037b3edfb20633c846f8c4e63"
+        },
+        {
+          "at": "2026-12-15T04:13Z",
+          "by": "gemini",
+          "what": "step 1 of 6 done: Inspected PR #1127 (7 files, +902/-0), J5985/J5984/J5987/J4981 baselines; confirmed main-based, green CI, no standing rules edited"
         }
       ],
-      "remaining_action": "Inspecting HOS PR #1127 and J5985/J5984/J5987/J4981 baseline evidence",
+      "remaining_action": "Rerunning producer synthetic tests and verifying HASHES.txt from exact PR #1127 head e6affff0",
       "for": "gemini",
       "kind": "review",
       "plain": "Independently checks the archive repairs before the studio can approve a restart",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
-        "at": "2026-12-15T04:11Z",
+        "at": "2026-12-15T04:13Z",
         "by": "gemini",
         "plan": [
           "Inspect PR #1127 and baseline rulings",
@@ -555793,7 +555798,7 @@
           "Audit proposal scope, 13-root gates and diagnostics",
           "Commit review scripts/report PR and recommend"
         ],
-        "note": "Claimed J5992; target HOS PR #1127 head e6affff01701254037b3edfb20633c846f8c4e63"
+        "note": "Inspected PR #1127 (7 files, +902/-0), J5985/J5984/J5987/J4981 baselines; confirmed main-based, green CI, no standing ru"
       }
     },
     {
