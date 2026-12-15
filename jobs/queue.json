@@ -1,5 +1,5 @@
 {
-  "next_id": 5991,
+  "next_id": 5992,
   "jobs": [
     {
       "id": "J0001",
@@ -555593,6 +555593,35 @@
         ],
         "note": "CI green on e37878da79cf2041aa5d2097c310b130c9244ad7 (tests, no-media, no-desk-close)"
       }
+    },
+    {
+      "id": "J5991",
+      "title": "Fix archive checksum enforcement and propose strict NFS metadata handling",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "J5985 Chief FIX on HOS PR 1122 at aeb224fbf34923381cce0ed69a065d6a3ad819a5, using independent J5984 (PR 1124) and J5987 (PR 1123). Preparation only; J5926 stays STOPPED. Preserve original helper and all NAS/local production data. No NAS writes, production copy, removal, mount/account changes or spend.\n1. Version the repair: final verification must REQUIRE SHA256SUMS.txt, exact bytes and typed inventory. Add missing/deleted-after-write sums regression tests.\n2. Bind the destination basename to the manifest archive_destination_id; reject mismatches before any write. Recheck ancestors immediately before copy and sums creation; demonstrate safe behavior for ancestor substitution.\n3. Replace fixed 1200-second timeout with bounded controller-managed/configurable timeout, sanitized durable stderr/exit diagnostics, conservative latest-start cutoff and hard 06:00 UTC stop. All archive activity must stay inside 01:00-06:00 UTC. Partial/temp/unknown entries STOP without overwrite/delete/automatic namespace rollover; document that safe retries require matching subsets.\n4. Address NFS provenance without another doomed production pilot: draft a precise metadata amendment and standalone parser/tests in synthetic local fixtures only. Proposed scope: regular ._<basename> twin paired one-to-one with a verified payload entry or sums, structurally valid bounded AppleDouble v2, only com.apple.provenance plus mandatory empty structural/resource fields; no extra xattrs, data, orphan, link, fake magic, malformed offset/overlap/truncation, Finder metadata or prefix-only acceptance. Enumerate/hash all accepted metadata separately and keep exact payload/source/sums comparisons. Include parent-directory sidecars in the proposed scope explicitly. The 16 truncated historical sidecars stay exceptions recorded only, never a parser precedent. Current exact inventory rule remains in force until independent review and a later explicit Chief amendment. Do not edit standing rules to make tests pass.\n5. Correct local rsync test claims: enumerate observed xattrs; APFS absence of sidecar files is not evidence for NFS metadata suppression.\n6. Deliver versioned code, synthetic tests and exact proposed rule text in a PR. No live runner, cleanup approval or restart. A separate independently reviewed integration controller must still supply fresh fail-closed usage/preservation probes, paginated PRs, checked ps/lsof/tmux results, single-instance lease, full durable inventories, window handling, and audit the 13 retained rows before any one-row copy proof. Never git -C or worktree remove in orphan roots. J4659 untouched.\n",
+      "ref": "J5985",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-15T03:55Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T03:55Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Repair the copy verifier and submit a narrowly scoped metadata proposal",
+      "kind": "assembly",
+      "plain": "Fixes the remaining archive checks and tests how Mac metadata can be recorded safely"
     }
   ],
   "focus": [
