@@ -107,6 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6003 | mini | blocked | codex | – | for codex · chief · Resolve J6002 Rules check and Chief merge decision for PR 2017 |  |
 | J6004 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6003 via Claude Code after privacy review (67c04e264c) |  |
 | J6008 | mini | claimed | codex | 2026-12-15T08:35Z | 011 picture · for codex · chief · HOS 011: Chief decision on oak driver attribution review | https://github.com/TheLaughingGod1986/history-of-science/pull/694#issuecomment-7724261620 |
+| J6009 | mini | open | – | – | 011 picture · assembly · HOS 011: quarantine oak still on attribution exceptions | J6008 |
 
 Recently finished:
 

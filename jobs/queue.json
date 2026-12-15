@@ -1,5 +1,5 @@
 {
-  "next_id": 6009,
+  "next_id": 6010,
   "jobs": [
     {
       "id": "J0001",
@@ -557111,6 +557111,35 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J6009",
+      "title": "HOS 011: quarantine oak still on attribution exceptions",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "J6008 elected-Chief FIX accepts the independent J5978 finding on HOS PR1120 at 4e960a2d7d70fbd69208f4cbeb7ac266764a45c8 (review OWB PR2016 at 3d69cef1a9d58ec40d8ff8d612832dab4607c2f9). Offline preparation only; do not arm or commission generation. Preserve immutable original preparation and produce a versioned correction.\n\nWrap the post-Create attribution block (snapshot/new IDs, original download/decode/hash, tile/detail prompt readback, navigation and durable attribution evidence) so every exception quarantines any saved destination as .REJECTED_ATTRIBUTION.png, then stops with no success receipt. Never overwrite an existing quarantine file; if quarantine itself fails, record STOP and preserve both paths/evidence. Cover the post-Create balance/navigation checks before snapshot too: they must not leave an unverified still under the ordinary output name. Keep attempt traces and refuse automatic retry.\n\nAdd offline fault injection for snapshot, request/decode, tile/navigation, evidence-write and quarantine failure, asserting no success receipt and no second Create. Keep LIVE_AUTHORIZED=False and prove submit refuses even with its environment switch set. Preserve oak-only prompts, exact input order/hashes, zero-credit controls, no-clobber accounting and all unaffected lineage hashes. Run existing 11 tests plus new tests, exact manifest checks and required repository checks. No browser attachment, Create, generation credit, NAS write, film stage PASS, upload or scheduling. No similarity fallback for JPEG identity.\n\nDeliver a self-contained main-based PR with exact dependency provenance for the stacked #1116/#1118/#1120 preparation; never merge those stacked PRs to non-main or silently accept their image/prompt stages. Keep J5972 held until fresh non-producer review and a separate elected-Chief acceptance. Nothing authorises commissioning.\n",
+      "ref": "J6008",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-15T06:36Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T06:36Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Correct the disabled driver and prove failure paths with offline tests",
+      "kind": "assembly",
+      "plain": "Fix the safety check that sets aside an unverified surgery image"
     }
   ],
   "focus": [
