@@ -561165,9 +561165,14 @@
           "at": "2026-12-15T15:14Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T15:14Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Independence ok: producer gemini, reviewer claude family"
         }
       ],
-      "remaining_action": "HOS 011 P3:08b v06 independent offline proposal review",
+      "remaining_action": "Inspect HOS PR #1141 exact head and inputs",
       "kind": "review",
       "plain": "Independently check the surgery picture correction plan",
       "rerouted_from": {
@@ -561180,12 +561185,20 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-15T15:14Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Fetch PR #1141 exact head + inputs",
+          "Rerun verifier + hash/lock checks",
+          "Check six criteria, contamination, exclusions",
+          "Write KEEP/FIX evidence PR"
+        ],
+        "note": "Independence ok: producer gemini, reviewer claude family"
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J6058",
