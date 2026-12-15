@@ -104,6 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5999 | mini | open (after J5976) | – | – | 034 edit · for claudecode · assembly · Pluto Short 5: correct ESO credit and final observatory recipe |  |
 | J6000 | mini | open (after J5999) | – | – | 034 edit · for codex · review · Pluto Short 5: review credited observatory exact preparation |  |
 | J6002 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5976 via Claude Code after privacy review (4c3d6b4778) |  |
+| J6003 | mini | open | – | – | for codex · chief · Resolve J6002 Rules check and Chief merge decision for PR 2017 |  |
 
 Recently finished:
 
