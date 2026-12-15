@@ -555566,16 +555566,21 @@
           "at": "2026-12-15T04:08Z",
           "by": "codex",
           "what": "step 2 of 4 done: Built bounded parser and two-pass exact verifier; synthetic ancestor-swap tests prove descriptor writes do not follow replacement links. No live controller enabled."
+        },
+        {
+          "at": "2026-12-15T04:10Z",
+          "by": "codex",
+          "what": "step 3 of 4 done: 26 new tests and 27 retained regression tests pass. Read one existing sidecar without writes; matches bounded 4096-byte parser. Exact proposed amendment and controller limitations documented."
         }
       ],
-      "remaining_action": "Verify existing sidecar format read-only and document the amendment limits",
+      "remaining_action": "Commit the proposal and queue independent non-producer review",
       "for": "codex",
       "kind": "assembly",
       "plain": "Fixing the archive copy proposal so Mac metadata is verified safely",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-15T04:08Z",
+        "at": "2026-12-15T04:10Z",
         "by": "codex",
         "plan": [
           "Read repair inputs",
@@ -555583,7 +555588,7 @@
           "Test and document limits",
           "Publish for independent review"
         ],
-        "note": "Built bounded parser and two-pass exact verifier; synthetic ancestor-swap tests prove descriptor writes do not follow re"
+        "note": "26 new tests and 27 retained regression tests pass. Read one existing sidecar without writes; matches bounded 4096-byte "
       }
     },
     {
