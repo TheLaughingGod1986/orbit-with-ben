@@ -540041,9 +540041,14 @@
           "at": "2026-12-15T12:41Z",
           "by": "relay",
           "what": "condition verification queued: J6043"
+        },
+        {
+          "at": "2026-12-15T12:43Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-15T18:45:00Z"
         }
       ],
-      "remaining_action": "Recover missing original-upload evidence and finish the independent audit handoff",
+      "remaining_action": "Chief: cancel J5792 as overtaken, or reopen it for the e0082c0e79 data PR",
       "due": "2026-12-14T14:00:00Z",
       "kind": "thumb",
       "plain": "Finish the missing thumbnail checks and correct this week’s science channel audit",
@@ -540075,12 +540080,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Source part NOT met (J5995 recheck 15 Dec 04:45Z; prior J5942 14 Dec 22:33Z, J5904 16:20Z, J5877 10:05Z): no new authoritative source for the LCZRHUyTiq0 original master (sha 5a7b3c42...806bc) or upload-identity evidence for the 18 mapped copies and two social-copy mismatches in OWB/HOS git, PRs, remote branches or the queue since 14 Dec 22:33Z; no broad scan repeated. Scope part: overtaken by Chief (J5790 accepted, PR 1974 merged at 2f43534005, J4992 hold kept, no proposal approved). Commits d8561260ac and e0082c0e79 still local only on codex/J5792-evidence in /Volumes/MiniWork/scratch/J5792-wt (no remote branch, no PR). Still no Chief ruling (queue and Codex rollouts checked). CHIEF CALL: cancel J5792 as overtaken (jobs.py cancel J5792), or ask for e0082c0e79 as a follow-up data PR and reopen J5792 for that alone (jobs.py reopen J5792). Workers do not repeat the scans. No motion/voice assessment claimed.",
-        "check_at": "2026-12-15T13:41:40+00:00",
-        "last_recheck": "J5995",
-        "checked_at": "2026-12-15T04:39:47+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6043"
+        "condition": "Source part NOT met (J6043 recheck 15 Dec 12:45Z; prior J5995 04:45Z, J5942 14 Dec 22:33Z, J5904 16:20Z, J5877 10:05Z): no new authoritative source for the LCZRHUyTiq0 original master (sha 5a7b3c42...806bc) or upload-identity evidence for the 18 mapped copies and two social-copy mismatches in OWB git, PRs, remote branches or the queue since 15 Dec 04:39Z; no broad scan repeated. Scope part: overtaken by Chief (J5790 accepted, PR 1974 merged at 2f43534005, J4992 hold kept, no proposal approved). Commits d8561260ac and e0082c0e79 still local only on codex/J5792-evidence in /Volumes/MiniWork/scratch/J5792-wt (no remote branch, no PR). Still no Chief ruling (queue, #99 and 15 Dec Codex rollouts checked: only quoted briefs). CHIEF CALL: cancel J5792 as overtaken (jobs.py cancel J5792), or ask for e0082c0e79 as a follow-up data PR and reopen J5792 for that alone (jobs.py reopen J5792). Workers do not repeat the scans. No motion/voice assessment claimed.",
+        "check_at": "2026-12-15T18:45:00Z",
+        "last_recheck": "J6043",
+        "checked_at": "2026-12-15T12:43:40+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
