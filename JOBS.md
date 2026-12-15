@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6013 | mini | blocked | macbook-2 | – | review · Field Order History rules review 9YeKm3e2xto 48h |  |
 | J6025 | cloud | open | – | – | 011 topic · review · WW2 011 Mustang: record overdue topic and lane re-score | J6023 |
 | J6026 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J6032 | mini | open | – | – | 137 vo · for claudecode · assembly · Voice-over checker: match spoken numbers and dates, then re-run it on the seven Accidental Inventions takes |  |
+| J6032 | mini | claimed | claudecode | 2026-12-15T11:50Z | 137 vo · for claudecode · assembly · Voice-over checker: match spoken numbers and dates, then re-run it on the seven Accidental Inventions takes |  |
 | J6033 | mini | open (after J3739) | – | – | for gemini · review · Accidental Inventions Shorts: independent listen to the retaken voice-overs (length 16-19 s) |  |
 
 Recently finished:
