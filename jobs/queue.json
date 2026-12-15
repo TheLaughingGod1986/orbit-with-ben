@@ -551872,9 +551872,14 @@
           "at": "2026-12-15T00:01Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T00:01Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify the accepted builder, record its duration permission and merge it",
+      "remaining_action": "Verify the accepted Pluto builder and its exact source files",
       "due": "2026-12-16T12:00:00Z",
       "kind": "chief",
       "plain": "Finish approving the Pluto replacement builder before rendering can resume",
@@ -551883,9 +551888,15 @@
         "of": 3,
         "at": "2026-12-15T00:01Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify accepted builder and exact inputs",
+          "Enroll duration permission and merge",
+          "Reopen render job and report"
+        ]
+      },
+      "taskKeys": [
+        "OWB:034"
+      ]
     },
     {
       "id": "J5949",
