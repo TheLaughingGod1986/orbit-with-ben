@@ -561810,9 +561810,14 @@
           "at": "2026-12-15T15:17Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T15:18Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Obtain independent review and separate acceptance of the delivered offline repair",
+      "remaining_action": "Verify the published repair and its independent acceptance",
       "kind": "review",
       "recheck_of": "J5972",
       "due": "2026-12-15T16:11:00+00:00",
@@ -561828,11 +561833,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-15T15:17Z",
+        "at": "2026-12-15T15:18Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify original scope",
+          "Check merged review and acceptance",
+          "Record condition and finish"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
