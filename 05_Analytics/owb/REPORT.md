@@ -245,10 +245,10 @@ Studio reads for Shorts aired in the last 14 days. Stayed to watch: PASS 60%+, W
 
 | Short | Age | Studio views | Stayed | Verdict | Avg viewed | Verdict |
 |---|---:|---:|---:|---|---:|---|
-| [What If the Solar Wind Blew Earth's Atmosphere Into Space?](https://youtu.be/QEoYKIVvKBA) | 2 d | 713 | 32.6% | MISS | 62.4% | WATCH |
+| [What If the Solar Wind Blew Earth's Atmosphere Into Space?](https://youtu.be/QEoYKIVvKBA) | 2 d | 713 | 32.5% | MISS | 62.4% | WATCH |
 | [What Did New Horizons Discover Inside Pluto's Frozen Heart?](https://youtu.be/HuPpNmB61HE) | 3 d | 458 | 43.6% | MISS | 74.4% | PASS |
-| [How Many Geminids Can You See on December 13?](https://youtu.be/8A81QH9kNAA) | 4 d | 485 | 35.3% | MISS | 66.5% | WATCH |
-| [What Will the Night Sky Look Like When Gliese 710 Arrives?](https://youtu.be/lsOCcIYCud0) | 5 d | 1235 | 40.1% | MISS | 95.1% | PASS |
+| [How Many Geminids Can You See on December 13?](https://youtu.be/8A81QH9kNAA) | 4 d | 484 | 35.4% | MISS | 66.5% | WATCH |
+| [What Will the Night Sky Look Like When Gliese 710 Arrives?](https://youtu.be/lsOCcIYCud0) | 5 d | 1234 | 40.1% | MISS | 95.1% | PASS |
 | [Was Pluto a Frozen Fossil Where Nothing Changes?](https://youtu.be/fpc_Z3RkN_U) | 7 d | 431 | 33.2% | MISS | 70.5% | PASS |
 | [How Close Will Gliese 710 Come to the Sun?](https://youtu.be/BTuL_QBbEgY) | 9 d | 1300 | 35.4% | MISS | 173.4% | LOOP |
 | [What Happens When Earth's Magnetic Field Flips?](https://youtu.be/5qw8oW5Pwpc) | 10 d | 501 | 47.5% | WATCH | 75.8% | PASS |
