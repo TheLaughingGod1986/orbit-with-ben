@@ -100,13 +100,13 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5924 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 final Ether Dome descendant start P3:08b v01 (from accepted P3:06b v02 + P3:08a v02) | J5920 |
 | J5926 | mini | blocked | – | – | assembly · Archive the 17 stale History of Science reader copies to the NAS in the night window (Round-2 manifest) |  |
 | J5938 | mini | blocked | gemini | – | studio · OWB sleep film (13q4_EoLEN4): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5936 Step 2) | J5936 |
-| J5953 | mini | claimed | claudecode | 2026-12-15T02:36Z | 011 picture · for claudecode · image · HOS 011 P4:09a v06: one zero-credit still from accepted J5932 guide | J5932 |
 | J5955 | mini | open | – | – | for claudecode · assembly · J5932 publication via Claude Code |  |
 | J5956 | any | open | – | – | 011 picture · review · Review HOS 011 P4:09a v06 still (J5953, HOS PR #1113): independent non-producer | J5953 |
 
 Recently finished:
 
 - J5954 cancelled: Publish finished J5932 guide review via Claude Code ()
+- J5953 done: HOS 011 P4:09a v06: one zero-credit still from accepted J5932 guide (1 zero-credit Create (9980->9980, 0 retries): P4_09a_still_v06 c1b1d304 on NAS J5953_guided_stills_v06 (sha ok); attribution ok; HOS draft PR #1113; producer look FIX #4 (left knee high); independent review J5956 queued, no KEEP)
 - J5952 done: Verify condition for J3481 (done)
 - J5951 done: Publish J5948 via Claude Code after privacy review (19fafbd0b4) (Chief ACCEPT: exact PR #2006 head 19fafbd0b4 locally merged as 427164120c, GitHub MERGED verified. Independent accepted builder unchanged; actual source_preflight eligible cut 8 and review digest match; 79 tests passed, required Rules check green, privacy guard clean. J5948 closed; J5302 reopened at 2/3 with original plan for render, unchanged gates and independent master review. No external wait or media PASS.)
 - J5950 done: Verify condition for J5948 (J5948 hold NOT MET: codex/j5948-enroll local head 19fafbd0b4 not pushed (origin/PR #2006 head b2760cfbd1, checks green, open). Recorded wait --type input --recheck J5950, check 04:10Z. Publish belongs to open job J5951; then Chief merge #2006 + reopen/done J5948.)
@@ -115,4 +115,3 @@ Recently finished:
 - J5947 done: Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) (done)
 - J5946 done: HOS 011: pure-PIL blocking guide + prompt for P3:08b v05 (J5945 FIX: frontal 3/4 Warren left, awake Abbott right with left-neck linen, all-male gallery) (HOS 011 P3:08b v05 pure-PIL guide (clean c010a113, labelled 5d784d0f) + PROMPTS_v05 9421d05c (full 81c5f392) + GUIDES/CHECKS_v05; NAS 04_Generated-Clips/J5946_p3_08b_guide_v05 (8 files SHA-verified); draft HOS PR #1111 a741bfa7 for independent non-producer Chief review; desk #694 posted. 0 Creates, 0 credits.)
 - J5945 cancelled: HOS 011 final Ether Dome descendant start P3:08b v04 (J5943 FIX: mirrored wide-shot [Abbott LEFT, Warren CENTRE-RIGHT 3/4 front-right] + compact linen + all-male gallery) (parked for Chief: independent non-producer review of HOS 011 P3:08b v04 (9d5cc385, NAS J5945_p3_08b_v04, 1 Create, 0 credits) in draft HOS PR #1109. Producer check flags Fix #1 NOT met (Warren back-to-camera in near-profile, palm toward Abbott), Abbott looking at Warren, no neck compress, one female-looking figure in the gallery, Warren stubble; mirrored positions + wide shot met)
-- J5944 done: Verify condition for J5717 (done)
