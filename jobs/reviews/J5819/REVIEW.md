@@ -2,7 +2,7 @@
 
 15 December 2026 · Reviewer: Claude Code (`claudecode`, Mac mini) · Maker of the candidates: Codex (J5818, PR #2012)
 
-**Status: reviewer findings recorded; panel critique pending (J5965, Gemini). Provisional ruling FIX for both. No PASS, no Studio action, no ledger change.**
+**Status: final reviewer verdicts recorded after the Gemini panel critique (J5965). 020 Jupiter B: FIX. 019 Andromeda B: FIX. Parked for a non-maker Chief. No PASS, no Studio action, no ledger change.**
 
 ## Independence and panel slots
 
@@ -22,7 +22,7 @@ Reviewer evidence on NAS, `…/019_Andromeda-Milky-Way-Collision/08_Thumbnails/r
 - `phone168_badge_x3.png` (`e90b9fb9…`): the same sheet at 3× nearest-neighbour, for inspection.
 - `andromeda_prior_vs_new.png` (`423802f7…`): the T031 B against the new B.
 
-## 020 Jupiter: GALILEO'S LAST MINUTES — provisional FIX
+## 020 Jupiter: GALILEO'S LAST MINUTES — FIX (final)
 
 | Gate | Finding |
 |---|---|
@@ -36,7 +36,7 @@ Reviewer evidence on NAS, `…/019_Andromeda-Milky-Way-Collision/08_Thumbnails/r
 
 **Concrete fix:** replace the oval illustration inset with a high-contrast probe-under-parachute silhouette, large enough to read at 168 px, shown descending into the cloud tops of the whole Jupiter disk. That makes it obviously a spacecraft, which settles the Galileo ambiguity. Keep the copy. Move the long credit lines off the image into the provenance record, or reduce them to one short "NASA/ESA" tag. Keep the disk clear of the badge corner.
 
-## 019 Andromeda: STARS RARELY HIT — provisional FIX
+## 019 Andromeda: STARS RARELY HIT — FIX (final)
 
 | Gate | Finding |
 |---|---|
@@ -49,9 +49,28 @@ Reviewer evidence on NAS, `…/019_Andromeda-Milky-Way-Collision/08_Thumbnails/r
 
 **Concrete fix (Chief to choose):** (a) build a genuinely distinct concept that shows the film's own idea: two galaxy disks overlapping, with a callout on the empty gaps between stars, plus the same copy; or (b) if the aim is only a clean thumbnail-only retest of the STARS RARELY HIT hook, the stronger candidate is the previously approved exact T031 file. But the J5647 decision says its one-file scale exception doesn't carry forward, so that needs an explicit Chief ruling. Don't test the J5818 v01 file as it stands.
 
+## Panel critique (J5965, Gemini Argon) and final verdicts
+
+Gemini's critique is at `05_Analytics/tests/panels/owb-j5819-jupiter-andromeda-2026-12-15/gemini.md` (commit `149ad934bd`, on main). It judged the same exact files and the same `phone168_badge.png` sheet, and it didn't read this review.
+
+| Film | Reviewer (claudecode) | Gemini | Final |
+|---|---|---|---|
+| 020 Jupiter B `8fed2d08…` | FIX | FIX (B 4/10 vs live A 6/10 at 168×94) | **FIX** |
+| 019 Andromeda B `8b75a994…` | FIX | FIX (B 4/10; prior T031 file 7/10; "not a distinct test") | **FIX** |
+
+Where Gemini agrees independently:
+- **Jupiter:** the probe inset is an unreadable orange-brown oval at 168 px. "GALILEO'S" reads as Galileo Galilei without the fine print. The credit and disclaimer lines turn into lint. Jupiter is smaller than in live A. Gemini would still click live A.
+- **Andromeda:** it reuses the T031 hook, yellow word, band and GALEX plate. The GALEX inset is off-topic and unreadable. The galaxy has shrunk. Gemini would click the prior T031 file over both.
+
+Gemini's rewrite ideas, recorded for the maker and **not checked as copy**:
+- **Jupiter:** strip every secondary word, enlarge Jupiter, add a crisp white-ringed probe callout, and use the hook `FELL 58 MINUTES`. **Fact flag:** the sources support about 58 minutes *of data* (the transmitter failed 61.4 min after entry). They don't support 58 minutes of falling, because the probe kept descending after it went silent. So that exact wording needs a source check, or a change such as `58 MINUTES OF DATA`, before anyone builds it.
+- **Andromeda:** use an Earth night-sky horizon under a huge Andromeda with `EARTH SURVIVES?`. That would be a genuinely distinct concept, tied to the film's "When the Night Sky Rewrites" / "Would We Survive?" chapters. Its copy also needs checking against the script master before a build. Gemini's alternative is a clean thumbnail-only retest of the T031 file with its credit removed. That matches option (b) above and still needs the explicit Chief ruling on the J5647 one-file exception.
+
+Missing panel slots stay as recorded above: Codex is the maker, Cursor is out of usage until 17 Dec, and the Claude line is this reviewer. That gives two independent views, both FIX.
+
 ## What happens next
 
-1. J5965 (Gemini) writes `gemini.md`. J5819 resumes, reads it and records the final KEEP/FIX per file here.
+1. Done: J5965 (Gemini) delivered `gemini.md`; final KEEP/FIX recorded above (both FIX). Parked for a non-maker Chief to rule and, if it agrees, to commission a v02 rebuild (any maker except the reviewer) with a fresh independent review.
 2. No Studio task is queued from this review. Only a non-maker Chief PASS on exact files can queue one thumbnail-only A/B Studio job per accepted file.
 3. T060/T061 in PR #2012 stay proposed. No ledger transition is evidenced.
 
