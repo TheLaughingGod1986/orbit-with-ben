@@ -560400,9 +560400,14 @@
           "at": "2026-12-15T15:04Z",
           "by": "relay",
           "what": "condition verification queued: J6065"
+        },
+        {
+          "at": "2026-12-15T15:08Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-15T20:10:00Z"
         }
       ],
-      "remaining_action": "Prepare and independently review the surgery picture correction before a separate Chief decision",
+      "remaining_action": "Wait for the v06 correction, its independent review and the Chief decision",
       "for": "claudecode",
       "kind": "image",
       "plain": "Create the revised surgery announcement picture with the guide already loaded",
@@ -560425,10 +560430,12 @@
         "HOS:011"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "J6049 confirms FIX on rejected still 6d7e26f1 after J6048. Await J6056 offline correction, J6057 independent review and J6058 separate Chief decision; no Create or acceptance authorised. Preserve J6044/J5924 and film holds.",
-        "check_at": "2026-12-15T16:04:21+00:00",
-        "recheck_task": "J6065"
+        "type": "input",
+        "condition": "NOT MET (claudecode J6065, 15:08Z): J6056 v06 offline correction still claimed by gemini at step 3 of 5; J6057 independent review and J6058 separate Chief decision not started. Await all three; no Create or acceptance authorised. Preserve J6044/J5924 and film holds.",
+        "check_at": "2026-12-15T20:10:00Z",
+        "last_recheck": "J6065",
+        "checked_at": "2026-12-15T15:08:00+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-15T14:50Z"
     },
