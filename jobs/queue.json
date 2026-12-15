@@ -564196,13 +564196,13 @@
       "stage": "",
       "after": "",
       "eta_min": 20,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-15T23:02Z",
-      "eta": "2026-12-15T23:22Z",
+      "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-15T23:01Z",
-      "result": "",
+      "result": "Waiting for: The designated Studio browser can open FOH channel UCu94mInMFosxu3W0H6jlI6Q and video YR4Hbvg5-iw. Tested reload twice, Studio root and account switcher: active HOS channel, FOH permission denied, FOH absent from available channels. Restore authorised FOH session before retry; no figures inferred.",
       "history": [
         {
           "at": "2026-12-15T23:01Z",
@@ -564228,9 +564228,19 @@
           "at": "2026-12-15T23:05Z",
           "by": "codex",
           "what": "step 0 of 3 done: Port 9224 resolves to HOS; FOH channel explicitly denied permission and is absent from account switcher. No FOH numbers or pinned status available."
+        },
+        {
+          "at": "2026-12-15T23:06Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: The designated Studio browser can open FOH channel UCu94mInMFosxu3W0H6jlI6Q and video YR4Hbvg5-iw. Tested reload twice, Studio root and account switcher: active HOS channel, FOH permission denied, FOH absent from available channels. Restore authorised FOH session before retry; no figures inferred."
+        },
+        {
+          "at": "2026-12-15T23:06Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-16T00:06:00Z"
         }
       ],
-      "remaining_action": "Waiting for Field Order History Studio access before reading its launch figures",
+      "remaining_action": "Read the dive-bomber film’s six-hour figures once FOH Studio access is restored",
       "due": "2026-12-16T01:01:00Z",
       "kind": "studio",
       "launch": "YR4Hbvg5-iw@6",
@@ -564249,7 +564259,12 @@
       },
       "taskKeys": [
         "WW2:018"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "The designated Studio browser can open FOH channel UCu94mInMFosxu3W0H6jlI6Q and video YR4Hbvg5-iw. Tested reload twice, Studio root and account switcher: active HOS channel, FOH permission denied, FOH absent from available channels. Restore authorised FOH session before retry; no figures inferred.",
+        "check_at": "2026-12-16T00:06:00Z"
+      }
     }
   ],
   "focus": [
