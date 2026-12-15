@@ -553419,6 +553419,11 @@
           "at": "2026-12-15T02:51Z",
           "by": "relay",
           "what": "condition verification queued: J5979"
+        },
+        {
+          "at": "2026-12-15T02:52Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-15T05:00:00Z"
         }
       ],
       "remaining_action": "Wait for the reviewed FIX report to be merged by J5964",
@@ -553442,10 +553447,12 @@
         "OWB:034"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "J5964 Chief ruling confirms the FIX report at PR 2014 head 2a913bf7a44ff5287bf84cb32cdd7665d2b2842b. Publication review complete but merge remains conditional on exact-head Rules run 49447241980 and safe local merge verification. Close this completed FIX review only after J5964 verifies merge. Corrected preparation is J5975 and independent review J5976; no enrolment acceptance or J5302 release.",
-        "check_at": "2026-12-15T03:51:15+00:00",
-        "recheck_task": "J5979"
+        "type": "input",
+        "condition": "NOT MET at 02:54Z (J5979): J5964 has not verified the merge. PR #2014 is still OPEN, mergedAt null, head 2a913bf7a44ff5287bf84cb32cdd7665d2b2842b. Exact-head Rules run 49447241980 completed success at that head. J5964 is still blocked (parked for Chief: merge PR #2014). Remaining: Chief safe local merge verification + merge of PR 2014 under J5964, then close this completed FIX review. Corrected preparation J5975 and independent review J5976 are still open; no enrolment acceptance or J5302 release.",
+        "check_at": "2026-12-15T05:00:00Z",
+        "last_recheck": "J5979",
+        "checked_at": "2026-12-15T02:52:40+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
