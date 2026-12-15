@@ -552609,13 +552609,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-15T00:51Z",
-      "eta": "2026-12-15T02:51Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-15T00:46Z",
-      "result": "",
+      "result": "v04 prep done: R02b dropped, R03 4.70-9.30 s (138 f). Candidate key 034_short05_pluto_reclassify_v04, declaration dd3b41947f4d238062bd44dd8cc1684f49324718103c96334a1627a7bbc772ef, cuts ba9cc50e398920ee6cc4b175ec448cb2f4baa6767c75a0549356e8b823057b4e; source_preflight eligible_cut 7; 0 reuse fails; byte-identical on 2 fresh prep runs. Floor: R03 from 4.70 s passes every frame (min std 13.70). FLAG for J5958/Chief: unchanged R02 is under the floor on all 67 bare frames and on 13/67 composited v03-master frames (caption gaps std ~7); gate mid-frame 13.55 WARN. No render, NAS write, registry change or spend.",
       "history": [
         {
           "at": "2026-12-15T00:46Z",
@@ -552636,6 +552636,11 @@
           "at": "2026-12-15T00:56Z",
           "by": "claudecode",
           "what": "step 4 of 5 done: PR #2008 head 48d7f4cb: v04 builder + enrolment candidate (decl dd3b4194, cuts ba9cc50e, reproduced twice) + every-frame floor; R02 flagged under floor on 13/67 composited frames"
+        },
+        {
+          "at": "2026-12-15T00:56Z",
+          "by": "claudecode",
+          "what": "done: v04 prep done: R02b dropped, R03 4.70-9.30 s (138 f). Candidate key 034_short05_pluto_reclassify_v04, declaration dd3b41947f4d238062bd44dd8cc1684f49324718103c96334a1627a7bbc772ef, cuts ba9cc50e398920ee6cc4b175ec448cb2f4baa6767c75a0549356e8b823057b4e; source_preflight eligible_cut 7; 0 reuse fails; byte-identical on 2 fresh prep runs. Floor: R03 from 4.70 s passes every frame (min std 13.70). FLAG for J5958/Chief: unchanged R02 is under the floor on all 67 bare frames and on 13/67 composited v03-master frames (caption gaps std ~7); gate mid-frame 13.55 WARN. No render, NAS write, registry change or spend."
         }
       ],
       "remaining_action": "Finish the job with the PR head",
@@ -552659,7 +552664,8 @@
       },
       "taskKeys": [
         "OWB:034"
-      ]
+      ],
+      "done_ref": "PR #2008 head 48d7f4cbc43538f7477aff5334939297d19b635b"
     },
     {
       "id": "J5958",
