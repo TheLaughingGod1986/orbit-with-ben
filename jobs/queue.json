@@ -557361,9 +557361,14 @@
           "at": "2026-12-15T07:07Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T07:07Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Accept or return the independently reviewed offline correction",
+      "remaining_action": "Check the repaired image safety checks and independent evidence",
       "kind": "chief",
       "plain": "Decide whether the repaired surgery image safety checks are ready",
       "progress": {
@@ -557371,9 +557376,15 @@
         "of": 3,
         "at": "2026-12-15T07:07Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check repair and independent review",
+          "Decide and publish preparation",
+          "Record outcome and remaining holds"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J6012",
