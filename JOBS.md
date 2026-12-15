@@ -106,11 +106,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6044 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 P3:08b v05: one guarded zero-credit start still | HOS PR 1138 / J6042 |
 | J6046 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 P3:08b v05: separately scoped guarded still after pre-Create abort | J6045 / OWB PR 2023 / HOS PR 1139 |
 | J6062 | mini | blocked | – | – | review · Field Order History: St Nazaire drop-off read once Studio shows its retention curve |  |
-| J6071 | mini | claimed | gemini | 2026-12-15T18:50Z | 011 picture · for gemini · review · `gemini-agy` · HOS 011 independent review of J6058 corrected proposal |  |
 | J6072 | any | open (after J6071) | – | – | 011 picture · chief · HOS 011 corrected proposal elected Chief decision after J6058 |  |
 
 Recently finished:
 
+- J6071 done: HOS 011 independent review of J6058 corrected proposal (Independent different-family review (gemini vs claudecode; prior v06 gemini authorship disclosed) of J6070 HOS draft PR #1144 (14a856c3) published on main-based HOS PR #1145 (75eac261, jobs/reviews/J6071/REVIEW.md + VERDICT.json, 0 media; check_all.sh ALL CHECKS PASS). Verdict: FIX (3 narrow manifest/doc consistency fixes F1-F3: stale J6057/J6058 gate IDs + missing J6058 ruling in mkprompts_v07.py -> GUIDES_v07.json; misplaced (5a32857b) hash in CHECKS_v07.md line 11; 4 unhedged mechanism/outcome assertions + 2 typos in PROPOSAL_v07.md). Core payload (draw_p3_08b_guide_v07.py, clean c1593c58, labelled 5a32857b, measure af488ff4, PROMPTS_v07.json fd9af16a, resolved_full_prompt fbd3900b 6425 chars, verbatim locks, exclusions, R1-R4, compress advisory) verified PASS via verify_proposal_v07.py ALL CHECKS PASS, 2-of-2 bit-identical rebuilds, and full + 4x/8x/10x visual inspection (131 px diff vs v06). Posted HOS desk #694 (#7742863210) and OWB #1775 (#7742863618). 0 Creates/attachments/NAS writes/credits/GBP 0; all holds unchanged; ready for J6072 separate elected-Chief decision.)
 - J6070 done: HOS 011 P3:08b corrected offline proposal after J6058 FIX (done)
 - J6069 done: Verify condition for J5989 (done)
 - J6068 done: Publish J6067 via Claude Code after privacy review (f3d414dd6e) (done)
@@ -120,4 +120,3 @@ Recently finished:
 - J6064 done: Verify condition for J5819 (done)
 - J6063 done: Verify condition for J3481 (done)
 - J6061 done: Field Order History: add four picture lessons from the B-29 drop-off read to LEARNINGS (Rows #46-#49 added to ww2-channel studio/LEARNINGS.md (the channel's ledger; the brief's 05_Analytics/LEARNINGS.md does not exist), each citing OWB 05_Analytics/ww2/autopsy/RqYjADxvJy8_J5066_dropoff.md (PR #2022). Row #49 is a proposal only, no gate code change. Pushed to ww2-channel main as 0193ae3 under the role identity; RULES.md untouched.)
-- J6060 done: Publish J6049 via Claude Code after privacy review (bebb64049f) (OWB PR #2026 (J6049 final disposition, head bebb64049f) is merged on main at 8777b895f3 (14:39Z 15 Dec). Nothing left to publish.)
