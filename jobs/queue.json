@@ -1,5 +1,5 @@
 {
-  "next_id": 6028,
+  "next_id": 6032,
   "jobs": [
     {
       "id": "J0001",
@@ -554936,6 +554936,11 @@
           "at": "2026-12-15T05:31Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-15T09:30:00Z"
+        },
+        {
+          "at": "2026-12-15T09:35Z",
+          "by": "relay",
+          "what": "condition verification queued: J6028"
         }
       ],
       "remaining_action": "Publishing the completed review through Claude Code for Chief verification",
@@ -554961,10 +554966,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (J6001, 05:3xZ 15 Dec): codex/J5976-review head 4c3d6b4778e3ae3408e0df24cb166a2903e511ef is not on origin and has no PR. Next step is the separate publish job J6002 (open, for claudecode): privacy review, push, PR, park merge for Chief. Then the elected Chief merges and closes J5976.",
-        "check_at": "2026-12-15T09:30:00Z",
+        "check_at": "2026-12-15T10:35:38+00:00",
         "last_recheck": "J6001",
         "checked_at": "2026-12-15T05:31:55+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6028"
       }
     },
     {
@@ -556800,6 +556806,11 @@
           "at": "2026-12-15T06:43Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-15T09:35Z",
+          "by": "relay",
+          "what": "condition verification queued: J6029"
         }
       ],
       "remaining_action": "Waiting for Claude Code publication, then verify the merge and release the correction job",
@@ -556818,7 +556829,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Chief review upholds J6003 ruling at thread 7725129471. PR 2017 head 051949abd36cb57cd281834b084f56d49fbd4994 is privacy-reviewed with green Rules check; approved for review-record merge only. Existing J6004 must publish approved local merge 67c04e264c after privacy review and verify PR 2017 merged on main. Do not retry refused Codex push or use server merge. Then elected Chief confirms deliverable and closes J6003, J6002 and J5976. Existing J5999 after J5976 and independent J6000 after J5999 are the correction chain; no duplicates. J5302 remains held: no candidate ACCEPT, enrolment, master render, Short PASS, spend or live action.",
-        "check_at": "2026-12-15T09:30:00Z"
+        "check_at": "2026-12-15T10:35:38+00:00",
+        "recheck_task": "J6029"
       },
       "escalated_at": "2026-12-15T06:43Z"
     },
@@ -556880,6 +556892,11 @@
           "at": "2026-12-15T06:08Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-15T09:30:00Z"
+        },
+        {
+          "at": "2026-12-15T09:35Z",
+          "by": "relay",
+          "what": "condition verification queued: J6030"
         }
       ],
       "remaining_action": "Await J6006 publication and elected Chief confirmation of the merged review",
@@ -556904,7 +556921,8 @@
       "hold": {
         "type": "dependency",
         "condition": "J6004 review upholds existing approval #7725129471. Await J6006 authorised local-merge publication and verified PR 2018/2017 merged on main, then elected Chief confirms deliverable before closing J6003, J6002 and J5976. No media approval.",
-        "check_at": "2026-12-15T09:30:00Z"
+        "check_at": "2026-12-15T10:35:38+00:00",
+        "recheck_task": "J6030"
       }
     },
     {
@@ -556965,6 +556983,11 @@
           "at": "2026-12-15T07:15Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-15T09:35Z",
+          "by": "relay",
+          "what": "condition verification queued: J6031"
         }
       ],
       "remaining_action": "Await the authorised publication in J6006, then verify main and close the review chain",
@@ -556990,7 +557013,8 @@
       "hold": {
         "type": "dependency",
         "condition": "J6006 executes the already-approved PR 2018 local merge publication, verifies head 67c04e264c on origin/main and both PRs merged; then elected Chief confirms closure. J6003 ruling #7725129471 upheld; full diff/checks/privacy verified in J6004.",
-        "check_at": "2026-12-15T09:30:00Z"
+        "check_at": "2026-12-15T10:35:38+00:00",
+        "recheck_task": "J6031"
       },
       "escalated_at": "2026-12-15T07:15Z"
     },
@@ -558665,6 +558689,132 @@
       "for": "claude",
       "kind": "chief",
       "plain": "Review the Accidental Inventions narration and decide how to fix its two Shorts"
+    },
+    {
+      "id": "J6028",
+      "title": "Verify condition for J5976",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5976: NOT MET (J6001, 05:3xZ 15 Dec): codex/J5976-review head 4c3d6b4778e3ae3408e0df24cb166a2903e511ef is not on origin and has no PR. Next step is the separate publish job J6002 (open, for claudecode): privacy review, push, PR, park merge for Chief. Then the elected Chief merges and closes J5976.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5976 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-15T09:35Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T09:35Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Publishing the completed review through Claude Code for Chief verification",
+      "kind": "review",
+      "recheck_of": "J5976",
+      "due": "2026-12-15T10:35:38+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6029",
+      "title": "Verify condition for J6002",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6002: Chief review upholds J6003 ruling at thread 7725129471. PR 2017 head 051949abd36cb57cd281834b084f56d49fbd4994 is privacy-reviewed with green Rules check; approved for review-record merge only. Existing J6004 must publish approved local merge 67c04e264c after privacy review and verify PR 2017 merged on main. Do not retry refused Codex push or use server merge. Then elected Chief confirms deliverable and closes J6003, J6002 and J5976. Existing J5999 after J5976 and independent J6000 after J5999 are the correction chain; no duplicates. J5302 remains held: no candidate ACCEPT, enrolment, master render, Short PASS, spend or live action.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6002 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-15T09:35Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T09:35Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Waiting for Claude Code publication, then verify the merge and release the correction job",
+      "kind": "review",
+      "recheck_of": "J6002",
+      "mini_only": true,
+      "due": "2026-12-15T10:35:38+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6030",
+      "title": "Verify condition for J6003",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6003: J6004 review upholds existing approval #7725129471. Await J6006 authorised local-merge publication and verified PR 2018/2017 merged on main, then elected Chief confirms deliverable before closing J6003, J6002 and J5976. No media approval.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6003 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-15T09:35Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T09:35Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await J6006 publication and elected Chief confirmation of the merged review",
+      "kind": "review",
+      "recheck_of": "J6003",
+      "due": "2026-12-15T10:35:38+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6031",
+      "title": "Verify condition for J6004",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6004: J6006 executes the already-approved PR 2018 local merge publication, verifies head 67c04e264c on origin/main and both PRs merged; then elected Chief confirms closure. J6003 ruling #7725129471 upheld; full diff/checks/privacy verified in J6004.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6004 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-15T09:35Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T09:35Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await the authorised publication in J6006, then verify main and close the review chain",
+      "kind": "review",
+      "recheck_of": "J6004",
+      "mini_only": true,
+      "due": "2026-12-15T10:35:38+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
