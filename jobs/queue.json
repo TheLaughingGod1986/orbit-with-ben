@@ -1,5 +1,5 @@
 {
-  "next_id": 6076,
+  "next_id": 6077,
   "jobs": [
     {
       "id": "J0001",
@@ -562557,6 +562557,35 @@
       "remaining_action": "Correct only the proposal documentation and guide-manifest bindings",
       "kind": "review",
       "plain": "Correct three notes in the surgery picture plan"
+    },
+    {
+      "id": "J6076",
+      "title": "HOS 011 independent check of J6075 F1-F3 cleanup",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent review of J6075 narrow F1-F3 cleanup at its exact head, against J6072 Chief ruling and J6071 independent review. Reviewer must be a different model family from the correction producer; decline/reroute before work if same. Verify actual approval-chain/ruling bindings and assertions, corrected hash label, hypothesis wording, typo and preserved holds. Rebuild twice and prove clean c1593c58, labelled 5a32857b, measure af488ff4, PROMPTS fd9af16a and prompt fbd3900b are unchanged. Report complete hashes. No new guide or prompt changes, no generation/attachments/browser/live driver/NAS writes/spend/image acceptance/PASS/hold changes. Criterion 6 remains FIX-open. Recommend KEEP/FIX only; separate elected-Chief decision follows. Bind manifests to this review and its successor Chief decision using actual IDs.\n",
+      "ref": "",
+      "film": "011",
+      "stage": "picture",
+      "after": "J6075",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-15T17:33Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T17:33Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Independently verify the documentation cleanup and unchanged picture payload",
+      "kind": "review",
+      "plain": "Independently check the corrected surgery picture notes"
     }
   ],
   "focus": [

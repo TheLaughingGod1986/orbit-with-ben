@@ -108,6 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6072 | any | claimed | codex | 2026-12-15T19:31Z | 011 picture · chief · HOS 011 corrected proposal elected Chief decision after J6058 |  |
 | J6074 | mini | claimed | claudecode | 2026-12-15T17:52Z | studio · First-day check at 6 h: "What Is a Leyden Jar?" (WRbU25M0joY) |  |
 | J6075 | mini | open (after J6072) | – | – | 011 picture · review · HOS 011 P3:08b v07 narrow F1-F3 offline cleanup |  |
+| J6076 | mini | open (after J6075) | – | – | 011 picture · review · HOS 011 independent check of J6075 F1-F3 cleanup |  |
 
 Recently finished:
 
