@@ -559944,20 +559944,32 @@
           "at": "2026-12-15T13:08Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T13:08Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Elected Chief ACCEPT or FIX on HOS 011 P3:08b v05 guide",
+      "remaining_action": "Verify the revised surgery-scene guide and decide whether it is ready to use",
       "kind": "chief",
       "plain": "Decide whether the new layout sketch for the surgery picture is ready to use",
       "urgent": 4,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-15T13:08Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check the review evidence",
+          "Verify the guide and prompt",
+          "Publish the Chief decision",
+          "Queue the next image and update the hold"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J6043",
