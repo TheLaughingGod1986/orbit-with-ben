@@ -106,12 +106,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6044 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 P3:08b v05: one guarded zero-credit start still | HOS PR 1138 / J6042 |
 | J6046 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 P3:08b v05: separately scoped guarded still after pre-Create abort | J6045 / OWB PR 2023 / HOS PR 1139 |
 | J6062 | mini | blocked | – | – | review · Field Order History: St Nazaire drop-off read once Studio shows its retention curve |  |
-| J6070 | mini | claimed | claudecode | 2026-12-15T18:36Z | 011 picture · review · HOS 011 P3:08b corrected offline proposal after J6058 FIX |  |
 | J6071 | mini | open (after J6070) | – | – | 011 picture · review · HOS 011 independent review of J6058 corrected proposal |  |
 | J6072 | any | open (after J6071) | – | – | 011 picture · chief · HOS 011 corrected proposal elected Chief decision after J6058 |  |
 
 Recently finished:
 
+- J6070 done: HOS 011 P3:08b corrected offline proposal after J6058 FIX (done)
 - J6069 done: Verify condition for J5989 (done)
 - J6068 done: Publish J6067 via Claude Code after privacy review (f3d414dd6e) (done)
 - J6067 done: Verify condition for J5972 (J6068 Chief accepted verification; PR2027 merged to main at 1fd30150d644bce5318455f2279b79402fe62aa2. Publication complete. J5972 already closed under existing J6011 offline acceptance. No Create, credit, stage PASS or live change authorised.)
@@ -121,4 +121,3 @@ Recently finished:
 - J6063 done: Verify condition for J3481 (done)
 - J6061 done: Field Order History: add four picture lessons from the B-29 drop-off read to LEARNINGS (Rows #46-#49 added to ww2-channel studio/LEARNINGS.md (the channel's ledger; the brief's 05_Analytics/LEARNINGS.md does not exist), each citing OWB 05_Analytics/ww2/autopsy/RqYjADxvJy8_J5066_dropoff.md (PR #2022). Row #49 is a proposal only, no gate code change. Pushed to ww2-channel main as 0193ae3 under the role identity; RULES.md untouched.)
 - J6060 done: Publish J6049 via Claude Code after privacy review (bebb64049f) (OWB PR #2026 (J6049 final disposition, head bebb64049f) is merged on main at 8777b895f3 (14:39Z 15 Dec). Nothing left to publish.)
-- J6059 done: Verify condition for J6049 (J6049 publish condition MET: codex/j6049-final-disposition on origin at bebb64049f, PR #2026 open; wait --recheck J6059 recorded (check 20:35Z); Chief to merge PR #2026 and close J6049/J6060)
