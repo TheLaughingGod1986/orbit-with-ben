@@ -112,7 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6056 | mini | open (after J6049) | – | – | 011 picture · review · HOS 011 P3:08b v06 offline composition correction proposal |  |
 | J6057 | mini | open (after J6056) | – | – | 011 picture · review · HOS 011 P3:08b v06 independent offline proposal review |  |
 | J6058 | any | open (after J6057) | – | – | 011 picture · chief · HOS 011 P3:08b v06 offline proposal Chief decision |  |
-| J6059 | mini | open | – | – | review · Verify condition for J6049 |  |
+| J6059 | mini | claimed | claudecode | 2026-12-15T16:33Z | review · Verify condition for J6049 |  |
 | J6060 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6049 via Claude Code after privacy review (bebb64049f) |  |
 
 Recently finished:
