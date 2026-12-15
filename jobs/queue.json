@@ -554776,13 +554776,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-15T02:55Z",
-      "eta": "2026-12-15T04:55Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-15T02:51Z",
-      "result": "",
+      "result": "J5972 publish done: exact SHA 4e960a2d pushed to codex/J5972-oak-driver, draft HOS PR #1120 (jobs/reviews/J5972 only, stacked on #1118). J5972 hold re-recorded PART MET; UNMET = Chief review J5978 + Chief completion. No merge, no spend.",
       "history": [
         {
           "at": "2026-12-15T02:51Z",
@@ -554798,6 +554798,11 @@
           "at": "2026-12-15T02:55Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T02:56Z",
+          "by": "claudecode",
+          "what": "done: J5972 publish done: exact SHA 4e960a2d pushed to codex/J5972-oak-driver, draft HOS PR #1120 (jobs/reviews/J5972 only, stacked on #1118). J5972 hold re-recorded PART MET; UNMET = Chief review J5978 + Chief completion. No merge, no spend."
         }
       ],
       "remaining_action": "Verify readiness: Publishing the draft preparation and queuing an independent Chief review",
@@ -554820,7 +554825,8 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1120"
     }
   ],
   "focus": [
