@@ -556908,9 +556908,14 @@
           "at": "2026-12-15T09:35Z",
           "by": "relay",
           "what": "condition verification queued: J6030"
+        },
+        {
+          "at": "2026-12-15T09:43Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-15T10:35:38Z"
         }
       ],
-      "remaining_action": "Await J6006 publication and elected Chief confirmation of the merged review",
+      "remaining_action": "Awaiting Claude confirmation of the verified merged review",
       "for": "codex",
       "kind": "chief",
       "plain": "Repairs the rules check and reviews the Pluto shot review for merging",
@@ -556930,10 +556935,12 @@
         "OWB:034"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "J6004 review upholds existing approval #7725129471. Await J6006 authorised local-merge publication and verified PR 2018/2017 merged on main, then elected Chief confirms deliverable before closing J6003, J6002 and J5976. No media approval.",
-        "check_at": "2026-12-15T10:35:38+00:00",
-        "recheck_task": "J6030"
+        "type": "input",
+        "condition": "Publication verified by J6030: PR 2018 head 67c04e264c merged to main as 02bf6d7fe5 at 2026-12-15T06:12:19Z; PR 2017 head 051949abd3 also MERGED; 67c04e264c ancestry on origin/main verified and J5976 FIX review present. Remaining condition: elected Chief Claude confirms deliverable and closes J6003, J6002 and J5976. No media approval; J5302 held and J5999 then J6000 retained.",
+        "check_at": "2026-12-15T10:35:38Z",
+        "last_recheck": "J6030",
+        "checked_at": "2026-12-15T09:43:49+00:00",
+        "checked_by": "codex"
       }
     },
     {
