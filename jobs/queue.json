@@ -553177,24 +553177,29 @@
           "at": "2026-12-15T01:42Z",
           "by": "codex",
           "what": "step 1 of 3 done: Read PR 2010 exact head 7f6622d and J5958 FIX; return contains no observatory replacement."
+        },
+        {
+          "at": "2026-12-15T01:43Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Recomputed old per-frame data: three windows fail 67/67 each; no observatory candidate or budget log returned."
         }
       ],
-      "remaining_action": "Verifying the failed candidate and missing observatory preparation",
+      "remaining_action": "Recording FIX and returning the existing observatory preparation scope",
       "due": "2026-12-16T12:00:00Z",
       "for": "codex",
       "kind": "review",
       "plain": "Checks the replacement observatory shot in the Pluto Short before rendering",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-15T01:42Z",
+        "at": "2026-12-15T01:43Z",
         "by": "codex",
         "plan": [
           "Read exact producer return",
           "Independently check evidence",
           "Record review and handoff"
         ],
-        "note": "Read PR 2010 exact head 7f6622d and J5958 FIX; return contains no observatory replacement."
+        "note": "Recomputed old per-frame data: three windows fail 67/67 each; no observatory candidate or budget log returned."
       },
       "taskKeys": [
         "OWB:034"
