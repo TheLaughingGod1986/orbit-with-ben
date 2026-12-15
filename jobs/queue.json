@@ -438059,9 +438059,14 @@
           "at": "2026-12-15T11:01Z",
           "by": "relay",
           "what": "condition verification queued: J6035"
+        },
+        {
+          "at": "2026-12-15T11:04Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-16T06:30:00Z"
         }
       ],
-      "remaining_action": "Wait for J5296 + Round-2 sweep and Chief ruling on posted J2241:t1 (close vs new reviewed reversal path)",
+      "remaining_action": "Chief: rule J4659 (close as superseded by J5249 or queue reviewed posted-charge reversal) after J5989 FIX, Claude acceptance and J5926 single-row proof",
       "kind": "chief",
       "plain": "Apply the reviewed correction for the failed generation charge",
       "mini_only": true,
@@ -438083,12 +438088,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "NOT MET at 2026-12-12T11:0xZ (claudecode J5573). (1) require_compatible still refuses on 202 unresolved rows; the fix, J5296 (REGISTRY.json + Round-2 sweep PR), is still BLOCKED behind J3532/J5305 (J3532 blocked, J5305 recheck 11:55Z, J5485 recheck 12:00Z, J5486 awaiting Chief review). (2) J5249 posted HOS:008:P05:13_rods_spread:J2241:t1 on 2026-12-09T15:15:20Z (account.jsonl line 423, posted=True, unposted=0, liability=0); reverse_generation_failed() and guarded_apply.py::prepare() refuse posted=True. No elected-Chief ruling recorded since (no J4659 entry in OWB or HOS history after gemini's 10 Dec wait). Chief next (codex): rule close-as-superseded by J5249's variance note (jobs.py done J4659) or queue a reviewed posted-charge reversal path. No spend, no live changes.",
-        "check_at": "2026-12-15T12:01:05+00:00",
-        "last_recheck": "J5573",
-        "checked_at": "2026-12-12T10:58:55+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6035"
+        "condition": "NOT MET at 2026-12-15T11:10Z (claudecode J6035). (1) J5296 closed done by Chief 14 Dec (HOS #1063/#1065 merged) and J5927 test-hash row done, but the Round-2 archive move J5926 is STOPPED: per Chief decision jobs/reviews/J5989/CHIEF_DECISION_2026-12-15.md J4659 stays held until the unified J5989 proposal (HOS PR 1131) passes independent review, fresh Claude Chief acceptance and a single-row copy proof in the 01:00-06:00Z window. Gemini review J5998 (HOS PR 1132) recommends FIX for findings A-D; J5989 still blocked. (2) Unchanged: shared account.jsonl line 423 still records HOS:008:P05:13_rods_spread:J2241:t1 posted by J5249 (follow_up J4659), no reversal or generation_failed entry since; guarded apply refuses posted=True. Chief next: rule J4659 close-as-superseded by J5249 variance note, or queue a reviewed posted-charge reversal path once J5926 proof lands. No spend, no live changes.",
+        "check_at": "2026-12-16T06:30:00Z",
+        "last_recheck": "J6035",
+        "checked_at": "2026-12-15T11:04:38+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
