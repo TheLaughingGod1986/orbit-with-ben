@@ -562950,9 +562950,14 @@
           "at": "2026-12-15T18:06Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-15T18:07Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: RSI & live readback complete: 199 live Studio impr (176 snapshot), 3.5% top / 2.6% funnel CTR, 23 API / 25 Studio views (9 unique), 0:34 Studio / 0:38 YTA AVD (1.1%), 4-pt YTA curve (0:34 150% -> 1:09 58.3% -> 1:43 16.7% -> 2:18 8.3%), post-J5489 trim (+52.75 s offset) verified, T040 Running untouched."
         }
       ],
-      "remaining_action": "Inspecting RSI, trim history (J5489), live Data/YTA APIs, and Studio 9223",
+      "remaining_action": "Cutting and watching J5489-mapped live drop clips and end-screen clip with moving video and audio",
       "due": "2026-12-16T06:00:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -562963,16 +562968,17 @@
       "autopsy": "ileYnHpLLCU@7d",
       "plain": "Analyse why viewers stayed or left on \"Space Documentary: A Calm 600-Light-Year Journey From Ea\" (7d) and write up to 3 fixes",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-15T18:06Z",
+        "at": "2026-12-15T18:07Z",
         "by": "gemini",
         "plan": [
           "Inspect RSI, live API, YTA, Studio & trim history",
           "Extract and watch drop clips with video + audio",
           "Write 7d autopsy report and LEARNINGS update",
           "Commit, push and post thread report"
-        ]
+        ],
+        "note": "RSI & live readback complete: 199 live Studio impr (176 snapshot), 3.5% top / 2.6% funnel CTR, 23 API / 25 Studio views "
       }
     }
   ],
