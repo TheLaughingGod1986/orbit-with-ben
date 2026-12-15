@@ -558742,9 +558742,14 @@
           "at": "2026-12-15T09:39Z",
           "by": "claudecode",
           "what": "step 1 of 3 done: MET: 4c3d6b4778 is an ancestor of origin/main via PR #2017 (head 051949abd3, merged 06:12Z 15 Dec, merge 67c04e264c); review on main at jobs/reviews/J5976/REVIEW.md (FIX on PR #2015)"
+        },
+        {
+          "at": "2026-12-15T09:39Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: wait J5976 --recheck J6028 committed (last_recheck=J6028, condition MET)"
         }
       ],
-      "remaining_action": "Record the recheck on J5976 and park the close for the Chief",
+      "remaining_action": "Park J5976 close for the Chief and report",
       "kind": "review",
       "recheck_of": "J5976",
       "due": "2026-12-15T10:35:38+00:00",
@@ -558758,7 +558763,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
         "at": "2026-12-15T09:39Z",
         "by": "claudecode",
@@ -558767,7 +558772,7 @@
           "Record recheck on J5976",
           "Park for Chief + report"
         ],
-        "note": "MET: 4c3d6b4778 is an ancestor of origin/main via PR #2017 (head 051949abd3, merged 06:12Z 15 Dec, merge 67c04e264c); re"
+        "note": "wait J5976 --recheck J6028 committed (last_recheck=J6028, condition MET)"
       },
       "taskKeys": [
         "OWB:034"
