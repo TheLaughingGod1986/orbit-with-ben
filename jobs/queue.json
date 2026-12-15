@@ -550320,16 +550320,21 @@
           "at": "2026-12-15T01:34Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T01:34Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: 01:35Z check: tmux j5926-lane1..4 alive, each on its first root since 01:17Z (~45 min/root); no .done yet"
         }
       ],
-      "remaining_action": "Copying the first worktree root (J5133/wt) to the NAS, then starting the rest detached",
+      "remaining_action": "Detached sweep still running (4 tmux lanes, first roots copying); collect results when all .done files exist",
       "kind": "assembly",
       "plain": "Moves old leftover copies of History of Science scripts off the Mac mini into the NAS archive overnight, checking every file",
       "mini_only": true,
       "progress": {
         "step": 1,
         "of": 4,
-        "at": "2026-12-15T01:17Z",
+        "at": "2026-12-15T01:34Z",
         "by": "claudecode",
         "plan": [
           "Write the guarded sweep script and dry-check it",
@@ -550337,7 +550342,7 @@
           "Collect per-root results into jobs/reviews/J5926",
           "Post results and finish"
         ],
-        "note": "Sweep script ~/_desk/J5926/sweep.py written; dry run eligible/fresh. Two file-only rows parked: copies are byte-correct "
+        "note": "01:35Z check: tmux j5926-lane1..4 alive, each on its first root since 01:17Z (~45 min/root); no .done yet"
       }
     },
     {
