@@ -555653,15 +555653,20 @@
           "at": "2026-12-15T04:02Z",
           "by": "claudecode",
           "what": "step 1 of 5 done: sweep_v03.py + 28 synthetic tests pass locally (sums required, id binding, ancestor swap, window/timeout, partial/temp STOP, xattr enumeration)"
+        },
+        {
+          "at": "2026-12-15T04:03Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: appledouble_v01.py parser: builder byte-matches NAS twin ed495ce4; 37 tests pass; xattr enumeration recorded"
         }
       ],
-      "remaining_action": "Write AppleDouble v2 parser and synthetic tests",
+      "remaining_action": "Write proposed rule text and open the PR",
       "kind": "assembly",
       "plain": "Fixes the remaining archive checks and tests how Mac metadata can be recorded safely",
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-15T04:02Z",
+        "at": "2026-12-15T04:03Z",
         "by": "claudecode",
         "plan": [
           "Read PR1122 and reviews",
@@ -555670,7 +555675,7 @@
           "Proposed rule text + xattr correction",
           "Open PR and hand to J5992"
         ],
-        "note": "sweep_v03.py + 28 synthetic tests pass locally (sums required, id binding, ancestor swap, window/timeout, partial/temp S"
+        "note": "appledouble_v01.py parser: builder byte-matches NAS twin ed495ce4; 37 tests pass; xattr enumeration recorded"
       }
     },
     {
