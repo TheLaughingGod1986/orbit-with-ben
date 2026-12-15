@@ -538855,13 +538855,13 @@
       "stage": "sources",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-15T01:59Z",
-      "eta": "2026-12-15T03:59Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T12:33Z",
-      "result": "parked for Chief: brief says 'writer claudecode excluded' and claudecode wrote the v04 under check (J5776 done by claudecode; WW2 PR #492 head 0cf77404 commits co-authored noreply@anthropic.com). Separation of duties: claudecode must not run or operate this clearance. Gemini direct run failed (exit 3, 12:36Z). Please reroute to codex or cursor (gemini-agy), or Claude cloud after 14:41Z. No work done; no files changed.",
+      "result": "Independent Gemini findings delivered in WW2 PR 493 at a9e3d65e8c1f8eceb236bb45df7c59e59ac4a020. Verdict FIX: P04 attribution/antecedent, P29 unavailable primary page, picture cues/captions. 9 changed paragraphs verified and 21 unchanged carried forward. J5784 consumes report; J5776/J5288 remain held. No script lock or production PASS. Local privacy/record checks, two unit tests and channel check pass.",
       "history": [
         {
           "at": "2026-12-13T12:33Z",
@@ -538937,6 +538937,11 @@
           "at": "2026-12-15T02:14Z",
           "by": "codex",
           "what": "step 3 of 3 done: Delivered WW2 PR 493, commit a9e3d65e8c1f8eceb236bb45df7c59e59ac4a020. Gemini FIX findings complete; exact-head privacy/record checks, two unit tests and channel check pass. No production approval."
+        },
+        {
+          "at": "2026-12-15T02:14Z",
+          "by": "codex",
+          "what": "done: Independent Gemini findings delivered in WW2 PR 493 at a9e3d65e8c1f8eceb236bb45df7c59e59ac4a020. Verdict FIX: P04 attribution/antecedent, P29 unavailable primary page, picture cues/captions. 9 changed paragraphs verified and 21 unchanged carried forward. J5784 consumes report; J5776/J5288 remain held. No script lock or production PASS. Local privacy/record checks, two unit tests and channel check pass."
         }
       ],
       "remaining_action": "Independent findings delivered for the Seabees revision",
@@ -538966,7 +538971,8 @@
       },
       "open_claim": true,
       "for": "codex",
-      "model": "gpt-6-astra"
+      "model": "gpt-6-astra",
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/493"
     },
     {
       "id": "J5784",
