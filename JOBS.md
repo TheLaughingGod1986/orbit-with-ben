@@ -107,6 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5985 | any | open (after J5984) | – | – | chief · Decide whether the repaired archive sweep can resume | J5982 |
 | J5988 | any | claimed | codex | 2026-12-15T05:43Z | chief · Chief decision on J5987 review of the J5983 sweep repair | https://github.com/TheLaughingGod1986/history-of-science/pull/1123 |
 | J5989 | mini | open | – | – | for codex · assembly · J5988: revise J5983 sweep proposal for paired provenance metadata | https://github.com/TheLaughingGod1986/history-of-science/pull/1122 |
+| J5990 | any | open | – | – | for claudecode · review · J5988: sanitise private mount detail in J5987 review | https://github.com/TheLaughingGod1986/history-of-science/pull/1123 |
 
 Recently finished:
 

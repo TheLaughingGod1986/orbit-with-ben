@@ -1,5 +1,5 @@
 {
-  "next_id": 5990,
+  "next_id": 5991,
   "jobs": [
     {
       "id": "J0001",
@@ -555463,6 +555463,36 @@
       "for": "codex",
       "kind": "assembly",
       "plain": "Fixing the archive copy proposal so Mac metadata is verified safely"
+    },
+    {
+      "id": "J5990",
+      "title": "J5988: sanitise private mount detail in J5987 review",
+      "needs": "any",
+      "repo": "hos",
+      "body": "J5988 Chief ruling accepts J5987's technical REQUEST CHANGES findings but identifies a private-network mount literal in jobs/reviews/J5987/REVIEW.md on HOS PR #1123 (head 5b2dff008b9c3084a97f5579ba4e89689c336ee5). Replace that literal with a generic NAS mount description, without reproducing it in a job, report or commit message. Preserve every technical finding. Review the complete resulting diff for secrets, account addresses and private-network details and run required checks. Update the existing PR through an ordinary commit, no force push. No merge, no cleanup PASS or rule amendment. Record the new exact head and report for Chief review. J5926 remains STOPPED and J4659 remains held. This is review-record sanitisation only.\n",
+      "ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1123",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-15T03:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T03:46Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Sanitise the existing review and report its new commit",
+      "for": "claudecode",
+      "kind": "review",
+      "plain": "Removing a private network detail from the archive review"
     }
   ],
   "focus": [
