@@ -475551,9 +475551,14 @@
           "at": "2026-12-15T11:54Z",
           "by": "claudecode",
           "what": "step 1 of 5 done: Inspect (7d window; 28d not a supported flag): 20 views. Steepest drops 0:14 -33.3 pp, 9:46 -11.1 pp, 15:15 -11.1 pp. Each viewer is ~5-17 pp at this sample size. St Nazaire still has no curve, out of scope."
+        },
+        {
+          "at": "2026-12-15T11:56Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: Cohorts (28 Nov-15 Dec, 20 views): Suggested 14 views avg 5:10 (21.7%); Subscriber feed 4 views avg 1:17 (5.4%); Search 2 views avg 12:04 (50.7%); Direct 0. Per-cohort curves are not served by the API (400). Curve with rewatch bumps removed: real exits 0:14-0:28 (6 of 18 viewers) and 10:00-10:14 (2-3 viewers); the 15:15 'drop' is a rewatch bump, not an exit. Clips cut from the NAS master mapped through the J3714 trim; Gemini watch running in tmux J5066-watch."
         }
       ],
-      "remaining_action": "Cut the three drop clips and get Gemini to watch them",
+      "remaining_action": "Gemini watch of the three clips with audio, then write the report",
       "due": "2026-12-11T18:00:00Z",
       "kind": "review",
       "rerouted_from": {
@@ -475565,9 +475570,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-15T11:54Z",
+        "at": "2026-12-15T11:56Z",
         "by": "claudecode",
         "plan": [
           "Run retention inspect",
@@ -475576,7 +475581,7 @@
           "Gemini watch with audio",
           "Write report and park for Chief"
         ],
-        "note": "Inspect (7d window; 28d not a supported flag): 20 views. Steepest drops 0:14 -33.3 pp, 9:46 -11.1 pp, 15:15 -11.1 pp. Ea"
+        "note": "Cohorts (28 Nov-15 Dec, 20 views): Suggested 14 views avg 5:10 (21.7%); Subscriber feed 4 views avg 1:17 (5.4%); Search "
       },
       "taskKeys": [
         "WW2:003"
