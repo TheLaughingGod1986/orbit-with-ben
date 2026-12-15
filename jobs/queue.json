@@ -555551,19 +555551,28 @@
           "at": "2026-12-15T04:04Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T04:04Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Revise the copy verification proposal and obtain a fresh independent review",
+      "remaining_action": "Revise the archive verification proposal and test its safety guards",
       "for": "codex",
       "kind": "assembly",
       "plain": "Fixing the archive copy proposal so Mac metadata is verified safely",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-15T04:04Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read repair inputs",
+          "Implement bounded proposal",
+          "Test and document limits",
+          "Publish for independent review"
+        ]
       }
     },
     {
