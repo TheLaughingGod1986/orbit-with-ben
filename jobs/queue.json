@@ -560209,9 +560209,14 @@
           "at": "2026-12-15T13:31Z",
           "by": "codex",
           "what": "step 1 of 3 done: Nine receipt/lineage checks passed; all 13 guard functions match accepted ASTs; stop precedes gated_create."
+        },
+        {
+          "at": "2026-12-15T13:33Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: ACCEPT a separately scoped zero-credit attempt; preserve all old traces and guards; no film-stage approval."
         }
       ],
-      "remaining_action": "Write the bounded recovery decision and queue the next attempt",
+      "remaining_action": "Publish the decision and queue the bounded replacement attempt",
       "for": "codex",
       "kind": "chief",
       "plain": "Decide how to safely restart the surgery picture after its safety stop",
@@ -560219,16 +560224,16 @@
         "HOS:011"
       ],
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-15T13:31Z",
+        "at": "2026-12-15T13:33Z",
         "by": "codex",
         "plan": [
           "Verify stopped attempt",
           "Record recovery decision",
           "Queue next work and report"
         ],
-        "note": "Nine receipt/lineage checks passed; all 13 guard functions match accepted ASTs; stop precedes gated_create."
+        "note": "ACCEPT a separately scoped zero-credit attempt; preserve all old traces and guards; no film-stage approval."
       },
       "urgent": 4
     }
