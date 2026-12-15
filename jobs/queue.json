@@ -1,5 +1,5 @@
 {
-  "next_id": 6043,
+  "next_id": 6044,
   "jobs": [
     {
       "id": "J0001",
@@ -540036,6 +540036,11 @@
           "at": "2026-12-15T04:39Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-15T10:45:00Z"
+        },
+        {
+          "at": "2026-12-15T12:41Z",
+          "by": "relay",
+          "what": "condition verification queued: J6043"
         }
       ],
       "remaining_action": "Recover missing original-upload evidence and finish the independent audit handoff",
@@ -540071,10 +540076,11 @@
       "hold": {
         "type": "input",
         "condition": "Source part NOT met (J5995 recheck 15 Dec 04:45Z; prior J5942 14 Dec 22:33Z, J5904 16:20Z, J5877 10:05Z): no new authoritative source for the LCZRHUyTiq0 original master (sha 5a7b3c42...806bc) or upload-identity evidence for the 18 mapped copies and two social-copy mismatches in OWB/HOS git, PRs, remote branches or the queue since 14 Dec 22:33Z; no broad scan repeated. Scope part: overtaken by Chief (J5790 accepted, PR 1974 merged at 2f43534005, J4992 hold kept, no proposal approved). Commits d8561260ac and e0082c0e79 still local only on codex/J5792-evidence in /Volumes/MiniWork/scratch/J5792-wt (no remote branch, no PR). Still no Chief ruling (queue and Codex rollouts checked). CHIEF CALL: cancel J5792 as overtaken (jobs.py cancel J5792), or ask for e0082c0e79 as a follow-up data PR and reopen J5792 for that alone (jobs.py reopen J5792). Workers do not repeat the scans. No motion/voice assessment claimed.",
-        "check_at": "2026-12-15T10:45:00Z",
+        "check_at": "2026-12-15T13:41:40+00:00",
         "last_recheck": "J5995",
         "checked_at": "2026-12-15T04:39:47+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6043"
       }
     },
     {
@@ -559934,6 +559940,37 @@
       "remaining_action": "Elected Chief ACCEPT or FIX on HOS 011 P3:08b v05 guide",
       "kind": "chief",
       "plain": "Decide whether the new layout sketch for the surgery picture is ready to use"
+    },
+    {
+      "id": "J6043",
+      "title": "Verify condition for J5792",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5792: Source part NOT met (J5995 recheck 15 Dec 04:45Z; prior J5942 14 Dec 22:33Z, J5904 16:20Z, J5877 10:05Z): no new authoritative source for the LCZRHUyTiq0 original master (sha 5a7b3c42...806bc) or upload-identity evidence for the 18 mapped copies and two social-copy mismatches in OWB/HOS git, PRs, remote branches or the queue since 14 Dec 22:33Z; no broad scan repeated. Scope part: overtaken by Chief (J5790 accepted, PR 1974 merged at 2f43534005, J4992 hold kept, no proposal approved). Commits d8561260ac and e0082c0e79 still local only on codex/J5792-evidence in /Volumes/MiniWork/scratch/J5792-wt (no remote branch, no PR). Still no Chief ruling (queue and Codex rollouts checked). CHIEF CALL: cancel J5792 as overtaken (jobs.py cancel J5792), or ask for e0082c0e79 as a follow-up data PR and reopen J5792 for that alone (jobs.py reopen J5792). Workers do not repeat the scans. No motion/voice assessment claimed.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5792 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-15T12:41Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T12:41Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Recover missing original-upload evidence and finish the independent audit handoff",
+      "kind": "review",
+      "recheck_of": "J5792",
+      "due": "2026-12-14T14:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
