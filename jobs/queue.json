@@ -553705,6 +553705,11 @@
           "at": "2026-12-15T03:01Z",
           "by": "relay",
           "what": "condition verification queued: J5981"
+        },
+        {
+          "at": "2026-12-15T03:03Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-15T05:00:00Z"
         }
       ],
       "remaining_action": "Verify the exact-head check and merge the FIX report; corrected preparation follows",
@@ -553730,9 +553735,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Chief ruling: full PR 2014 diff privacy-clean; FIX confirmed by independent retained-data recomputation (R02 67/67 fail; no observatory candidate). Merge only exact head 2a913bf7a44ff5287bf84cb32cdd7665d2b2842b after Rules check run 49447241980 succeeds and safe local role-identity merge verifies. Corrected preparation J5975 depends on J5964; independent review follows J5975. No enrolment or render approval. Parent J5961 stays held until merge verified; J5302 remains held until independent acceptance and registry merge.",
-        "check_at": "2026-12-15T04:01:01+00:00",
-        "recheck_task": "J5981"
+        "condition": "NOT MET at 03:05Z (J5981): PR #2014 still OPEN, mergedAt null, head 2a913bf7a44ff5287bf84cb32cdd7665d2b2842b. Exact-head Rules run 49447241980 completed success at that head. Remaining: Chief safe local role-identity merge of PR 2014 at exact head + merge verification. Corrected preparation J5975 still open (depends on J5964); independent review follows J5975. No enrolment or render approval. Parent J5961 stays held until merge verified; J5302 remains held until independent acceptance and registry merge.",
+        "check_at": "2026-12-15T05:00:00Z",
+        "last_recheck": "J5981",
+        "checked_at": "2026-12-15T03:03:22+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
