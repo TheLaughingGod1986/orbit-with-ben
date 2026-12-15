@@ -551877,22 +551877,28 @@
           "at": "2026-12-15T00:01Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-15T00:03Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Confirmed owner/base and unchanged accepted head; only retained review added after reviewed code."
         }
       ],
-      "remaining_action": "Verify the accepted Pluto builder and its exact source files",
+      "remaining_action": "Record the exact-cut permission and locally merge the reviewed builder",
       "due": "2026-12-16T12:00:00Z",
       "kind": "chief",
       "plain": "Finish approving the Pluto replacement builder before rendering can resume",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-15T00:01Z",
+        "at": "2026-12-15T00:03Z",
         "by": "codex",
         "plan": [
           "Verify accepted builder and exact inputs",
           "Enroll duration permission and merge",
           "Reopen render job and report"
-        ]
+        ],
+        "note": "Confirmed owner/base and unchanged accepted head; only retained review added after reviewed code."
       },
       "taskKeys": [
         "OWB:034"
