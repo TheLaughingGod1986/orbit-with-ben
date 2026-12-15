@@ -560978,7 +560978,7 @@
     {
       "id": "J6057",
       "title": "HOS 011 P3:08b v06 independent offline proposal review",
-      "needs": "any",
+      "needs": "mini",
       "repo": "hos",
       "body": "Independent non-producer review of J6056 offline P3:08b v06 proposal. Inspect its exact HOS PR head, all input hashes and the six criteria in jobs/reviews/J6049/NEXT_STEP.md. Reviewer must be from a different model family than J6056 producer; if not independent, release for an eligible reviewer. Verify reference contamination is addressed, guide/prose agree, historical/VO/window locks and all exclusions remain, and no generation or live driver runs occurred. Write KEEP or FIX with precise changes as a main-based evidence PR. No image acceptance, Create, spend, stage PASS or changes to holds. Chief decision follows separately.",
       "ref": "",
@@ -560998,11 +560998,24 @@
           "at": "2026-12-15T14:24Z",
           "by": "codex",
           "what": "added"
+        },
+        {
+          "at": "2026-12-15T14:25Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-15T14:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "HOS 011 P3:08b v06 independent offline proposal review",
       "kind": "review",
-      "plain": "Independently check the surgery picture correction plan"
+      "plain": "Independently check the surgery picture correction plan",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     },
     {
       "id": "J6058",
