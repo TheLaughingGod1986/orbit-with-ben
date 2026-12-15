@@ -555533,19 +555533,28 @@
           "at": "2026-12-15T03:49Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T03:51Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: Literal replaced with a generic NFS mount description; resulting file scanned clean; local unittest OK; pushed ordinary commit, PR #1123 head e37878da79cf2041aa5d2097c310b130c9244ad7"
         }
       ],
-      "remaining_action": "Sanitise the existing review and report its new commit",
+      "remaining_action": "Waiting for CI on the new PR head, then reporting for Chief review",
       "for": "claudecode",
       "kind": "review",
       "plain": "Removing a private network detail from the archive review",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-15T03:49Z",
+        "at": "2026-12-15T03:51Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Replace mount literal",
+          "Scan diff + run checks",
+          "Push and report"
+        ],
+        "note": "Literal replaced with a generic NFS mount description; resulting file scanned clean; local unittest OK; pushed ordinary "
       }
     }
   ],
