@@ -552565,20 +552565,32 @@
           "at": "2026-12-15T00:52Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T00:53Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Review HOS 011 P4:09a v06 still (J5953, HOS PR #1113): independent non-producer",
+      "remaining_action": "Inspecting J5953 PR #1113, receipts, AST check, and prior J5932/J5931 review conventions",
       "kind": "review",
       "plain": "Independent check of the new P4:09a monument still before it can be kept",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-15T00:45Z",
-        "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "of": 4,
+        "at": "2026-12-15T00:53Z",
+        "by": "gemini",
+        "plan": [
+          "Inspect J5953 PR, receipts and AST check",
+          "Verify NAS still and image crops against CHECKS_v05",
+          "Write independent review artifacts and open PR or park for Chief",
+          "Report on HOS desk and update job status"
+        ]
       },
-      "for": "gemini"
+      "for": "gemini",
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5957",
