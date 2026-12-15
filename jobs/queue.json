@@ -558103,9 +558103,14 @@
           "at": "2026-12-15T08:03Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T08:04Z",
+          "by": "claudecode",
+          "what": "step 1 of 3 done: NOT MET: PR #2002 (head 24351709) strict import done, CI SUCCESS, merges clean onto 934b062488, but still OPEN; main READS 48h row still pending"
         }
       ],
-      "remaining_action": "Verify readiness: Verify the existing Mosquito Studio read has been imported and reviewed",
+      "remaining_action": "Record J6012 hold and report",
       "kind": "review",
       "recheck_of": "J6012",
       "due": "2026-12-14T17:00:31+00:00",
@@ -558119,12 +558124,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-15T08:03Z",
+        "at": "2026-12-15T08:04Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check PR 2002 import and main record",
+          "Record hold on J6012",
+          "Report on #99"
+        ],
+        "note": "NOT MET: PR #2002 (head 24351709) strict import done, CI SUCCESS, merges clean onto 934b062488, but still OPEN; main REA"
       }
     },
     {
