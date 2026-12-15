@@ -555080,22 +555080,27 @@
           "at": "2026-12-15T03:27Z",
           "by": "codex",
           "what": "step 1 of 3 done: Read stopped receipts, accepted manifest and preflight; confirmed sidecar exemption and unguarded retries."
+        },
+        {
+          "at": "2026-12-15T03:29Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Built verification-only repair; 27 synthetic tests pass, including guarded retries, real metadata-free rsync, sidecars and interruption."
         }
       ],
-      "remaining_action": "Build a verification-only repair and synthetic failure tests",
+      "remaining_action": "Finish repository checks and publish the repair for independent review",
       "kind": "assembly",
       "plain": "Repairs the checks used to archive old History of Science working copies",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-15T03:27Z",
+        "at": "2026-12-15T03:29Z",
         "by": "codex",
         "plan": [
           "Read stopped sweep evidence",
           "Build repair and synthetic tests",
           "Verify and publish proposal"
         ],
-        "note": "Read stopped receipts, accepted manifest and preflight; confirmed sidecar exemption and unguarded retries."
+        "note": "Built verification-only repair; 27 synthetic tests pass, including guarded retries, real metadata-free rsync, sidecars a"
       }
     },
     {
