@@ -495464,13 +495464,13 @@
       "stage": "edit",
       "after": "J5301",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-15T00:22Z",
-      "eta": "2026-12-15T02:22Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-10T08:42Z",
-      "result": "",
+      "result": "parked for Chief: v03 rendered to NAS 10_Shorts/short05_pluto_reclassify/06_Final-Exports/v03 (sha256 b1e1c80ccbbf8edc88327ca16e969804bfffd8a5ecb739401fe1ba505e5497e5, NAS hash verified, full decode 710 frames clean, terminal_loop rendered_correspondence MAE<=4.94). 5 of 7 unchanged gates pass; picture_qa and polish_gate FAIL on R02b (flyby hold 42.233-43.033 s, timeline 4.70-5.50 s): luma std 12.71<13.44 and edge 0.0103<0.0259 absolute floor. No gate weakened. Needs Chief ruling on the cut fix (recommend dropping R02b and starting R03 graphic at 4.70 s; new cuts = new enrolment, new version name since v03 dir is never overwritten). Evidence PR #2007 jobs/reviews/J5302/v03_render/RENDER_HANDOFF.md. No Short PASS, upload, spend or public change; v01/v02, Short 4 and J4931 untouched.",
       "history": [
         {
           "at": "2026-12-10T08:42Z",
@@ -495681,6 +495681,11 @@
           "at": "2026-12-15T00:29Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: v03 rendered (b1e1c80c, NAS v03/), full decode 710f clean, loop validator rendered_correspondence; 5/7 gates pass, picture_qa + polish FAIL R02b absolute low-detail floor. PR #2007"
+        },
+        {
+          "at": "2026-12-15T00:29Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: v03 rendered to NAS 10_Shorts/short05_pluto_reclassify/06_Final-Exports/v03 (sha256 b1e1c80ccbbf8edc88327ca16e969804bfffd8a5ecb739401fe1ba505e5497e5, NAS hash verified, full decode 710 frames clean, terminal_loop rendered_correspondence MAE<=4.94). 5 of 7 unchanged gates pass; picture_qa and polish_gate FAIL on R02b (flyby hold 42.233-43.033 s, timeline 4.70-5.50 s): luma std 12.71<13.44 and edge 0.0103<0.0259 absolute floor. No gate weakened. Needs Chief ruling on the cut fix (recommend dropping R02b and starting R03 graphic at 4.70 s; new cuts = new enrolment, new version name since v03 dir is never overwritten). Evidence PR #2007 jobs/reviews/J5302/v03_render/RENDER_HANDOFF.md. No Short PASS, upload, spend or public change; v01/v02, Short 4 and J4931 untouched."
         }
       ],
       "remaining_action": "Chief ruling on R02b low-detail gate failure, then corrected render and full gate set",
