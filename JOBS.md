@@ -110,7 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6011 | any | open (after J6010) | – | – | 011 picture · chief · HOS 011: accept reviewed oak attribution repair before commissioning | J6008 |
 | J6012 | mini | blocked | codex | – | studio · Field Order History analytics read 9YeKm3e2xto 48h |  |
 | J6013 | mini | blocked | macbook-2 | – | review · Field Order History rules review 9YeKm3e2xto 48h |  |
-| J6016 | mini | open | – | – | review · Verify condition for J5302 |  |
+| J6016 | mini | claimed | claudecode | 2026-12-15T09:01Z | review · Verify condition for J5302 |  |
 | J6017 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6012 via Claude Code after privacy review (66237a50e9) |  |
 
 Recently finished:
