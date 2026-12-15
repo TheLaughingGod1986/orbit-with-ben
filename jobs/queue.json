@@ -559763,9 +559763,14 @@
           "at": "2026-12-15T12:04Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T12:05Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Await J5941 P3:08b v02 start still and its independent non-producer Chief review, then close J5924 upon acceptance",
+      "remaining_action": "Check whether the replacement Ether Dome start image has independent acceptance",
       "kind": "review",
       "recheck_of": "J5924",
       "due": "2026-12-15T13:01:17+00:00",
@@ -559781,11 +559786,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-15T12:04Z",
+        "at": "2026-12-15T12:05Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read the original hold",
+          "Verify current acceptance evidence",
+          "Update the hold and report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
