@@ -109,7 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6056 | mini | open (after J6049) | – | – | 011 picture · review · HOS 011 P3:08b v06 offline composition correction proposal |  |
 | J6057 | mini | open (after J6056) | – | – | 011 picture · review · HOS 011 P3:08b v06 independent offline proposal review |  |
 | J6058 | any | open (after J6057) | – | – | 011 picture · chief · HOS 011 P3:08b v06 offline proposal Chief decision |  |
-| J6061 | any | open | – | – | for claudecode · review · Field Order History: add four picture lessons from the B-29 drop-off read to LEARNINGS |  |
+| J6061 | any | claimed | claudecode | 2026-12-15T16:54Z | for claudecode · review · Field Order History: add four picture lessons from the B-29 drop-off read to LEARNINGS |  |
 | J6062 | mini | blocked | – | – | review · Field Order History: St Nazaire drop-off read once Studio shows its retention curve |  |
 | J6063 | mini | open | – | – | review · Verify condition for J3481 |  |
 
