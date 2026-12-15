@@ -560194,12 +560194,32 @@
           "at": "2026-12-15T13:29Z",
           "by": "codex",
           "what": "added for codex"
+        },
+        {
+          "at": "2026-12-15T13:30Z",
+          "by": "codex",
+          "what": "step 0 of 3 done: Review only; no browser generation or spend."
         }
       ],
-      "remaining_action": "Verify the stopped attempt and record the safe next action",
+      "remaining_action": "Check receipts and driver before deciding whether a fresh attempt is safe",
       "for": "codex",
       "kind": "chief",
-      "plain": "Decide how to safely restart the surgery picture after its safety stop"
+      "plain": "Decide how to safely restart the surgery picture after its safety stop",
+      "taskKeys": [
+        "HOS:011"
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-15T13:30Z",
+        "by": "codex",
+        "plan": [
+          "Verify stopped attempt",
+          "Record recovery decision",
+          "Queue next work and report"
+        ],
+        "note": "Review only; no browser generation or spend."
+      }
     }
   ],
   "focus": [
