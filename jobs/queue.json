@@ -555617,13 +555617,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-15T04:18Z",
-      "eta": "2026-12-15T06:18Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-15T03:46Z",
-      "result": "",
+      "result": "Chief ACCEPTS sanitisation at e37878da79cf2041aa5d2097c310b130c9244ad7: exactly one mount sentence changed, all findings preserved; complete final review privacy checked and three CI workflows green. PR 1123 already merged as ed8739af3a19ba6b97266f5c7dec35b7197d2f58; merged file matches. Earlier commit retained, no historical purge claimed. Close sanitisation only. Follow-up is existing independent review J5994 of J5989, then separate Chief decision. J5926 STOPPED and J4659 held; no cleanup PASS, amendment or production release.",
       "history": [
         {
           "at": "2026-12-15T03:46Z",
@@ -555659,6 +555659,11 @@
           "at": "2026-12-15T04:18Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T04:19Z",
+          "by": "codex",
+          "what": "done: Chief ACCEPTS sanitisation at e37878da79cf2041aa5d2097c310b130c9244ad7: exactly one mount sentence changed, all findings preserved; complete final review privacy checked and three CI workflows green. PR 1123 already merged as ed8739af3a19ba6b97266f5c7dec35b7197d2f58; merged file matches. Earlier commit retained, no historical purge claimed. Close sanitisation only. Follow-up is existing independent review J5994 of J5989, then separate Chief decision. J5926 STOPPED and J4659 held; no cleanup PASS, amendment or production release."
         }
       ],
       "remaining_action": "Parked for Chief review of the sanitised PR head",
@@ -555683,7 +555688,8 @@
         "model": "",
         "status": "blocked",
         "by": "claudecode"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1123"
     },
     {
       "id": "J5991",
