@@ -107,12 +107,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6004 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6003 via Claude Code after privacy review (67c04e264c) |  |
 | J6012 | mini | blocked | codex | – | studio · Field Order History analytics read 9YeKm3e2xto 48h |  |
 | J6013 | mini | blocked | macbook-2 | – | review · Field Order History rules review 9YeKm3e2xto 48h |  |
-| J6024 | mini | claimed | claudecode | 2026-12-15T11:10Z | review · Verify condition for J5972 |  |
 | J6025 | cloud | open | – | – | 011 topic · review · WW2 011 Mustang: record overdue topic and lane re-score | J6023 |
 | J6026 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 
 Recently finished:
 
+- J6024 done: Verify condition for J5972 (J5972 condition MET: PR1133 @2e55b573 merged (6a8c6e28), J6010 ACCEPT (PR1134 merged), J6011 ACCEPT (PR1135 merged 690b5190 on HOS main). Recheck recorded on J5972 hold (wait --type input --recheck J6024). Reopen is Chief-only: Chief to run jobs.py reopen J5972 then close it. No Create/credit authority granted.)
 - J6023 done: Verify condition for J4938 (NOT MET: Mustang score still dated 10 Dec, current recorded score 2/6; 14 Dec commit b3a2f2d0a7 updates other films. J4938 hold updated with recheck J6023, retry 15 Dec 15:10Z. Missing fresh re-score queued as J6025. No upload, schedule, media change or spend.)
 - J6022 done: Verify condition for J5819 (done)
 - J6021 done: Verify condition for J6013 (Condition NOT MET: PR #2002 (24351709) remains open/unmerged and main Mosquito 48h impressions/CTR are pending. Updated J6013 input hold with --recheck J6021 to 2026-12-15T14:00:00Z. No live changes; do not repeat the collected Studio read.)
@@ -122,4 +122,3 @@ Recently finished:
 - J6017 done: Publish J6012 via Claude Code after privacy review (66237a50e9) (Chief KEEP of attempted-read record only. Whole five-file privacy review clean; preservation checks passed. PR 2021 exact head 66237a50e9 merged into main at 934b062488e2c4c2c506892bbcb954c66194e3c8 using safe_pr_merge; Rules check SUCCESS, Studio core SKIPPED. J6012 remains held with 08:00Z dependency verification of J5226 / PR 2002 dated Studio import after its unchanged 07:30Z hold. No packaging approval, YouTube change or spend. No competing ruling found on thread.)
 - J6016 done: Verify condition for J5302 (NOT MET at 07:05Z: J5975 done (PR #2015 head 4dde93ff, OPEN) but independent review J5976 returned FIX (ESO credit absent; PR #2017/#2018 merged), not ACCEPT. Correction J5999 and re-review J6000 open/unclaimed; no Chief registry merge. J5302 kept blocked; wait recorded with --recheck J6016, next check 2026-12-15T11:00Z. No reopen, render, spend or upload.)
 - J6015 done: Verify condition for J3481 (done)
-- J6014 done: Verify condition for J5972 (Verified condition unmet: J6009 delivered draft HOS1133 at 2e55b5732dcca9113954ebcc47afe7e368aa079f, OPEN and unmerged; J6010 independent review and J6011 separate acceptance remain open. J5972 dependency hold refreshed with recheck J6014 and 09:00Z check. HOS desk report 7726491819. No production authority or live changes.)

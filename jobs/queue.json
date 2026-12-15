@@ -558478,13 +558478,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-15T09:10Z",
-      "eta": "2026-12-15T11:10Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-15T09:02Z",
-      "result": "",
+      "result": "J5972 condition MET: PR1133 @2e55b573 merged (6a8c6e28), J6010 ACCEPT (PR1134 merged), J6011 ACCEPT (PR1135 merged 690b5190 on HOS main). Recheck recorded on J5972 hold (wait --type input --recheck J6024). Reopen is Chief-only: Chief to run jobs.py reopen J5972 then close it. No Create/credit authority granted.",
       "history": [
         {
           "at": "2026-12-15T09:02Z",
@@ -558510,6 +558510,11 @@
           "at": "2026-12-15T09:11Z",
           "by": "claudecode",
           "what": "step 2 of 2 done: wait --recheck J6024 accepted on J5972 (735c31c4), condition marked MET"
+        },
+        {
+          "at": "2026-12-15T09:11Z",
+          "by": "claudecode",
+          "what": "done: J5972 condition MET: PR1133 @2e55b573 merged (6a8c6e28), J6010 ACCEPT (PR1134 merged), J6011 ACCEPT (PR1135 merged 690b5190 on HOS main). Recheck recorded on J5972 hold (wait --type input --recheck J6024). Reopen is Chief-only: Chief to run jobs.py reopen J5972 then close it. No Create/credit authority granted."
         }
       ],
       "remaining_action": "None left; Chief to reopen/close J5972",
