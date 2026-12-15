@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537, J6086.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -107,12 +107,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6062 | mini | blocked | – | – | review · Field Order History: St Nazaire drop-off read once Studio shows its retention curve |  |
 | J6076 | mini | open (after J6075) | – | – | 011 picture · for codex · review · `gpt-6-astra` · HOS 011 independent check of J6075 F1-F3 cleanup |  |
 | J6077 | any | open (after J6076) | – | – | 011 picture · chief · HOS 011 Chief decision after J6075 documentation cleanup |  |
-| J6086 | mini | claimed | codex | 2026-12-15T22:15Z | review · Verify condition for J6012 |  |
 | J6087 | mini | blocked | gemini | – | review · Verify condition for J6013 |  |
 
 Recently finished:
 
 - J6088 done: Verify condition for J6046 (J6046 condition NOT MET: J6056/J6057/J6058 done but J6058 = FIX (HOS #1143); v07 chain J6075 done, J6076 independent non-Claude check open (awaiting Chief reroute), J6077 Chief decision not started. J6046 kept blocked, wait --recheck J6088 recorded (check 2026-12-16T03:15Z). No Create/acceptance; holds unchanged.)
+- J6086 done: Verify condition for J6012 (Chief ruling: MET. Independently verified PR #2002 merged to main at 2026-12-15T19:45:55Z as 72d4f8f0bd (head 24351709). Main Mosquito 12-13 Dec Pacific 48h record is 50 impressions, 2% CTR with API totals retained. Release and close J6012 against that merged record; never replay failed 06:47Z import. Audience and Test Compare fields remain unknown. Follow-up: J5226 seven-day read stays held to 2026-12-19T17:10:00Z for 12-18 Dec Pacific. No live changes or spend.)
 - J6085 done: Verify condition for J5302 (Verified NOT MET: PR #2015 open at b2d8066997a0550e097c11805f6161c45b48c11b; J6000 open/unclaimed, no independent ACCEPT or credited v05 registry merge. Updated J5302 via wait --recheck J6085; original retry 20:12:15Z retained. Required source placement also recorded from candidate. No render, spend or live change.)
 - J6084 done: Verify condition for J5989 (Verified NOT MET: J5998 complete with FIX A-D; exact PR heads unchanged. No superseding Claude acceptance. Corrected parent hold to preserve explicit producer-independence restriction; recheck J6084 recorded, next check 2026-12-15T20:00:00Z. J5926 STOPPED and J4659 held.)
 - J6083 done: Verify condition for J5668 (done)
@@ -121,4 +121,3 @@ Recently finished:
 - J6080 done: Retention autopsy (7d): "Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) (Chief (claude) 15 Dec: 7-day autopsy accepted and OWB PR #2028 merged (records plus one evidence line on LEARNINGS row 38). Trim: none, agreed (25 views, under the trim floor). T040 untouched. The Journey format test's 14-day readout on 22 Dec stands (25 views at day 7 against the 500 keep / 230 drop bars).)
 - J6079 done: Publish J6072 via Claude Code after privacy review (c4af9fd9ac) (Chief ACCEPT: full two-file diff privacy-clean, exact c4af9fd9 head and all required checks verified. HOS PR #1146 merged as 75a70a412938845a56f1c526b076fe75f7fc1dc7; GitHub merged state read back. Accept J6072 documentation FIX; next J6075 after J6072, then independent J6076 and Chief J6077. Criterion 6 FIX-open; no Create or stage PASS; all production and Ben-watch holds preserved.)
 - J6078 done: Verify condition for J6072 (Verified HOS PR #1146 at c4af9fd9ac7c68b19780f354634ac13a6bbfcb60: published by Claude Code, main base, required checks SUCCESS, still OPEN/unmerged. Updated J6072 hold with --recheck J6078; J6079 owns Chief merge and acceptance. Retry preserved at 2026-12-15T18:39:56Z. Original FIX and all generation/film holds unchanged.)
-- J6075 done: HOS 011 P3:08b v07 narrow F1-F3 offline cleanup (done)
