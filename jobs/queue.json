@@ -550558,16 +550558,21 @@
           "at": "2026-12-15T02:50Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T02:51Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: 02:52Z check: 4 roots moved and SHA-verified (J5154/wt, J5158/hos, J5183_wt, J5267-hos; MOVED_TO_NAS.txt left). Copying now: J5207/hos, J5249/hos, J5269/wt, MiniWork J4642-hos-wt. J5171/wt errored at 01:41Z (rsync mkstempat on a ._ sidecar), local kept; to park for Chief. No .done yet."
         }
       ],
-      "remaining_action": "Detached sweep still running (4 tmux lanes, first roots copying); collect results when all .done files exist",
+      "remaining_action": "Wait for the 4 detached sweep lanes to finish, then collect per-root results into jobs/reviews/J5926",
       "kind": "assembly",
       "plain": "Moves old leftover copies of History of Science scripts off the Mac mini into the NAS archive overnight, checking every file",
       "mini_only": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-15T01:34Z",
+        "at": "2026-12-15T02:51Z",
         "by": "claudecode",
         "plan": [
           "Write the guarded sweep script and dry-check it",
@@ -550575,7 +550580,7 @@
           "Collect per-root results into jobs/reviews/J5926",
           "Post results and finish"
         ],
-        "note": "01:35Z check: tmux j5926-lane1..4 alive, each on its first root since 01:17Z (~45 min/root); no .done yet"
+        "note": "02:52Z check: 4 roots moved and SHA-verified (J5154/wt, J5158/hos, J5183_wt, J5267-hos; MOVED_TO_NAS.txt left). Copying "
       }
     },
     {
