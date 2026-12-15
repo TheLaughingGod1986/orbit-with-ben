@@ -551882,23 +551882,28 @@
           "at": "2026-12-15T00:03Z",
           "by": "codex",
           "what": "step 1 of 3 done: Confirmed owner/base and unchanged accepted head; only retained review added after reviewed code."
+        },
+        {
+          "at": "2026-12-15T00:04Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Actual hashes reproduced; registry source_preflight passes; 79 targeted tests and 13 privacy tests passed; local merge b2760cfbd1 committed."
         }
       ],
-      "remaining_action": "Record the exact-cut permission and locally merge the reviewed builder",
+      "remaining_action": "Publish and check the committed duration permission before reopening rendering",
       "due": "2026-12-16T12:00:00Z",
       "kind": "chief",
       "plain": "Finish approving the Pluto replacement builder before rendering can resume",
       "progress": {
         "step": 1,
         "of": 3,
-        "at": "2026-12-15T00:03Z",
+        "at": "2026-12-15T00:04Z",
         "by": "codex",
         "plan": [
           "Verify accepted builder and exact inputs",
           "Enroll duration permission and merge",
           "Reopen render job and report"
         ],
-        "note": "Confirmed owner/base and unchanged accepted head; only retained review added after reviewed code."
+        "note": "Actual hashes reproduced; registry source_preflight passes; 79 targeted tests and 13 privacy tests passed; local merge b"
       },
       "taskKeys": [
         "OWB:034"
