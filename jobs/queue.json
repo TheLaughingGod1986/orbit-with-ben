@@ -1,5 +1,5 @@
 {
-  "next_id": 5984,
+  "next_id": 5985,
   "jobs": [
     {
       "id": "J0001",
@@ -555032,6 +555032,36 @@
       "remaining_action": "Build and test a strict archive verification repair without moving real files",
       "kind": "assembly",
       "plain": "Repairs the checks used to archive old History of Science working copies"
+    },
+    {
+      "id": "J5984",
+      "title": "Independently verify the archive repair and four prior moves",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent non-producer review for J5982/J5926; do not rewrite the producer repair. Read the repair PR and tests against HOS J4981 accepted rules and J5926 stopped-sweep evidence. Independently verify the four prior moved destinations (J5154/wt, J5158/hos, J5183_wt, J5267-hos) read-only: bind each SHA256SUMS.txt to the worker-recorded hash, compare every recorded payload file hash and symlink target, and enumerate all unexpected NAS entries without hiding them. State limitations if source inventories cannot be recovered. Preserve all NAS data. No restart, copy or local removal. NAS scans run in 01:00-06:00 UTC window; if a long scan is needed detach with log and completion receipt and release, never duplicate a running scan. Review exact code head and test results, strict retry preflights, AppleDouble handling and proposed rule amendments. Deliver independent evidence and ACCEPT/FIX recommendation in a HOS PR. No protected approval; elected Chief decides next. J5926 and J4659 remain held.\n",
+      "ref": "J5982",
+      "film": "",
+      "stage": "",
+      "after": "J5983",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-15T03:21Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T03:21Z",
+          "by": "codex",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Independently check the repaired verifier and read-only archive evidence",
+      "for": "gemini",
+      "kind": "review",
+      "plain": "Checks the archive repair and verifies the four History of Science copies already moved"
     }
   ],
   "focus": [
