@@ -111,6 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6023 | mini | claimed | codex | 2026-12-15T11:03Z | review · Verify condition for J4938 |  |
 | J6024 | mini | open | – | – | review · Verify condition for J5972 |  |
 | J6025 | cloud | open | – | – | 011 topic · review · WW2 011 Mustang: record overdue topic and lane re-score | J6023 |
+| J6026 | mini | open | – | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 
 Recently finished:
 
