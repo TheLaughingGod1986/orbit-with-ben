@@ -552262,10 +552262,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "macbook",
-      "since": "2026-12-15T00:32Z",
-      "eta": "2026-12-15T02:32Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-15T00:32Z",
       "result": "",
@@ -552284,6 +552284,11 @@
           "at": "2026-12-15T00:32Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T00:32Z",
+          "by": "macbook",
+          "what": "released: MacBook worker run on claude ended (exit 1) with the job still open; picked up again next run; claude paused on the MacBook until 2026-12-15T02:32:37Z, so the next run uses the next agent in the chain"
         }
       ],
       "remaining_action": "Verify readiness: Recheck floating dry docks search demand at the next weekly research before script lock or voice-over",
