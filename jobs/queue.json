@@ -556924,21 +556924,33 @@
           "at": "2026-12-15T06:11Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T06:11Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Publish the approved local merge to main and verify both pull requests merged",
+      "remaining_action": "Re-checking the Chief approval and PR 2018 head and checks",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Publishes the approved Pluto review and credit rule into the studio records",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-15T06:11Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Re-check approval, PR head and checks",
+          "Privacy-review diff and identities",
+          "Run safe_merge push to main",
+          "Verify merged state and close"
+        ]
+      },
+      "taskKeys": [
+        "OWB:029"
+      ]
     }
   ],
   "focus": [
