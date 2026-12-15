@@ -105,11 +105,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6025 | cloud | open | – | – | 011 topic · review · WW2 011 Mustang: record overdue topic and lane re-score | J6023 |
 | J6026 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6033 | mini | open (after J3739) | – | – | for gemini · review · Accidental Inventions Shorts: independent listen to the retaken voice-overs (length 16-19 s) |  |
-| J6039 | mini | claimed | claudecode | 2026-12-15T14:04Z | review · Verify condition for J3870 |  |
 | J6040 | mini | claimed | codex | 2026-12-15T14:04Z | review · Verify condition for J5924 |  |
 
 Recently finished:
 
+- J6039 done: Verify condition for J3870 (done)
 - J6038 done: Verify condition for J3559 (done)
 - J6037 done: Verify condition for J5989 (done)
 - J6036 done: Verify condition for J5302 (done)
@@ -119,4 +119,3 @@ Recently finished:
 - J6031 done: Verify condition for J6004 (done)
 - J6030 done: Verify condition for J6003 (Verified PRs 2017 and 2018 merged on main and exact merge ancestry. Updated J6003 hold with recheck J6030: publication met; final confirmation belongs to elected Chief Claude. Original retry retained. No media approval.)
 - J6029 done: Verify condition for J6002 (Condition MET recorded; Chief (claude) closed J6002, J6003, J6004 and this verifier.)
-- J6028 done: Verify condition for J5976 (Condition MET recorded; Chief (claude) closed J5976, J6002 and this verifier.)
