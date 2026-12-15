@@ -489126,9 +489126,14 @@
           "at": "2026-12-15T07:32Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T07:35Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done: detail.json now has the 12-13 Dec 48h window; import refused 'Stale Studio read' because a 06:47Z automated read (all null, channel check failed) is newer"
         }
       ],
-      "remaining_action": "Importing the 12-13 Dec read and opening a PR",
+      "remaining_action": "Re-read 12-13 Dec Studio numbers: yesterday's read is older than an automated 06:47Z read, so the importer refuses it as stale",
       "due": "2026-12-15T12:00:00Z",
       "kind": "studio",
       "taskKeys": [
@@ -489137,10 +489142,14 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-15T07:32Z",
+        "at": "2026-12-15T07:35Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Fresh 48h Studio read",
+          "Import into analytics",
+          "Push PR and hold for 7-day read"
+        ],
+        "note": "detail.json now has the 12-13 Dec 48h window; import refused 'Stale Studio read' because a 06:47Z automated read (all nu"
       }
     },
     {
