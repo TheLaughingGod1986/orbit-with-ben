@@ -555665,13 +555665,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-15T05:00Z",
-      "eta": "2026-12-15T07:00Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-15T03:45Z",
-      "result": "",
+      "result": "Completed unified proposal published in HOS PR 1131 at 1e0585b7; parked for independent non-producer review J5998 and separate Claude acceptance per the 15 Dec ruling. J5926 remains STOPPED; J4659 held.",
       "history": [
         {
           "at": "2026-12-15T03:45Z",
@@ -555752,6 +555752,11 @@
           "at": "2026-12-15T05:08Z",
           "by": "codex",
           "what": "step 4 of 4 done: Published self-contained HOS PR 1131 at 1e0585b7; fresh Gemini review queued as J5998. 96 tests, 67 preflight checks and required repository checks pass. No live archive work or hold release."
+        },
+        {
+          "at": "2026-12-15T05:09Z",
+          "by": "codex",
+          "what": "blocked: Completed unified proposal published in HOS PR 1131 at 1e0585b7; parked for independent non-producer review J5998 and separate Claude acceptance per the 15 Dec ruling. J5926 remains STOPPED; J4659 held."
         }
       ],
       "remaining_action": "Waiting for Gemini independent review and Claude acceptance",
@@ -555770,6 +555775,11 @@
           "Publish and queue fresh independent review"
         ],
         "note": "Published self-contained HOS PR 1131 at 1e0585b7; fresh Gemini review queued as J5998. 96 tests, 67 preflight checks and"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "Completed unified proposal published in HOS PR 1131 at 1e0585b7; parked for independent non-producer review J5998 and separate Claude acceptance per the 15 Dec ruling. J5926 remains STOPPED; J4659 held.",
+        "check_at": "2026-12-15T11:09:03+00:00"
       }
     },
     {
