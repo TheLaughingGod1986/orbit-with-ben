@@ -556678,14 +556678,19 @@
           "at": "2026-12-15T05:43Z",
           "by": "codex",
           "what": "step 0 of 3 done: Exact PR head and all five changed files read; Rules check fails only on generated sync"
+        },
+        {
+          "at": "2026-12-15T05:43Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Full five-file review read; generated sync repair adds only the existing scoped ESO exception"
         }
       ],
-      "remaining_action": "Repair generated rules and verify the complete review before merging",
+      "remaining_action": "Verify the generated-rules repair and update the reviewed pull request",
       "for": "codex",
       "kind": "chief",
       "plain": "Repairs the rules check and reviews the Pluto shot review for merging",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
         "at": "2026-12-15T05:43Z",
         "by": "codex",
@@ -556694,7 +556699,7 @@
           "Repair and verify generated rules",
           "Record the merge decision"
         ],
-        "note": "Exact PR head and all five changed files read; Rules check fails only on generated sync"
+        "note": "Full five-file review read; generated sync repair adds only the existing scoped ESO exception"
       },
       "taskKeys": [
         "OWB:034"
