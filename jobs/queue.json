@@ -558801,13 +558801,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-15T09:42Z",
-      "eta": "2026-12-15T11:42Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-15T09:35Z",
-      "result": "",
+      "result": "parked for Chief: J6002 condition MET. PR 2017 MERGED 2026-12-15T06:12:19Z (head 051949abd3, merge 67c04e264c on origin/main); J6004 publication PR 2018 merged (02bf6d7fe5). Recheck recorded on J6002. Chief run: confirm the deliverable, then close J6003, J6002 and J5976 (reopen J6002 first if needed). No duplicates queued; J5999/J6000 chain untouched; J5302 stays held.",
       "history": [
         {
           "at": "2026-12-15T09:35Z",
@@ -558823,6 +558823,11 @@
           "at": "2026-12-15T09:42Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T09:43Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: J6002 condition MET. PR 2017 MERGED 2026-12-15T06:12:19Z (head 051949abd3, merge 67c04e264c on origin/main); J6004 publication PR 2018 merged (02bf6d7fe5). Recheck recorded on J6002. Chief run: confirm the deliverable, then close J6003, J6002 and J5976 (reopen J6002 first if needed). No duplicates queued; J5999/J6000 chain untouched; J5302 stays held."
         }
       ],
       "remaining_action": "Verify readiness: Waiting for Claude Code publication, then verify the merge and release the correction job",
