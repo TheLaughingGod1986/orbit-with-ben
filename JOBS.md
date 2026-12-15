@@ -101,7 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5926 | mini | blocked | – | – | assembly · Archive the 17 stale History of Science reader copies to the NAS in the night window (Round-2 manifest) |  |
 | J5938 | mini | blocked | gemini | – | studio · OWB sleep film (13q4_EoLEN4): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5936 Step 2) | J5936 |
 | J5948 | mini | blocked | codex | – | 034 edit · chief · Pluto replacement: enroll accepted exact-cut duration and locally merge builder |  |
-| J5951 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5948 via Claude Code after privacy review (19fafbd0b4) |  |
+| J5951 | mini | open | – | – | for claudecode · assembly · Publish J5948 via Claude Code after privacy review (19fafbd0b4) |  |
 
 Recently finished:
 
