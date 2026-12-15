@@ -1,5 +1,5 @@
 {
-  "next_id": 5959,
+  "next_id": 5960,
   "jobs": [
     {
       "id": "J0001",
@@ -552797,6 +552797,35 @@
         "OWB:034"
       ],
       "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2009"
+    },
+    {
+      "id": "J5959",
+      "title": "HOS 011 P4:09a: prepare continuity close-up prompt from accepted P4:08a",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief ruling J5956: P4:09a v06 c1b1d304 is REJECT_FIX, unusable as input. Prepare a different approach: subject-continuity close-up from accepted P4:08a v05 f622d64899afce7b2501bc3a002ecec1cdfce372f8f079a9dff3ae9f6bd13294. Preparation ONLY: 0 Creates, 0 credits, GBP 0; no Flow attachment or generation.\n\nRead HOS PR #1114 (merged 540ea30b), J5953 producer draft #1113 (257e360e) and J5932 CHECKS_v05.md section 2. Prepare PROMPTS_v06.json, exact input hashes and order, literal resolved prompt with SHA, and checks for a proposed v07 still of P4:09a ONLY. Proposed order: accepted P4:08a v05 subject/pose anchor, 04_sunny_window_v01.jpg cdb8b421fa121454bb62d9b6dfc1c782c7c95b1634d80c856bb95555cfdc4b45 house finish, P4_09a_guide_clean_v05.png e20b07f645fa07e139554e3b63e9469921f99a83aea8e0206538831343bd4578 framing anchor. Check that all prompt image-slot references match this new order; explicitly expose any conflict with guided_style_lock f64f0247 or J5737 suffix 15a9bea3 for Chief review, do not silently alter either lock. No new polygon guide revision. No paint-patching or cropped output presented as a new generated start.\n\nDescribe a closer low-angle upward shot of the SAME sculpture, preserving low viewer-left thigh near slab and high viewer-right knee behind youth, with the accepted wide shot as pose authority and guide only as framing authority. Remove knees-wide-apart wording and negative left/right reversal phrasing. The proposed cause of prior failures is a hypothesis, not proved model behaviour. Preserve all eight acceptance criteria including fused granite, octagonal oak-leaf capital, chamfered slab underside, touching hands, youth anatomy, Option-B sky/leaves framing and no guide leakage. Include a driver change plan retaining durable SharedFlowAccounting locking, pre-Create accounting, exact prompt/chip assertions, attribution and duplicate rejection. Any future Create remains a separate Chief-authorised one-attempt job after independent review.\n\nNever attach rejected v04 fd8b27fd, v05 5d43fec6 or v06 c1b1d304, labelled guides, or archive photographs. Preserve all producer PRs including #1113 open/unmerged; accepted P5:07b, P4:08a and P5:15a; status.json, stage holds, J5717/J5729/J5924/J5668/J5669/J5678/J4643/J4644 and Ben watch. No stage PASS, video, assembly, upload or scheduling. Deliver a draft HOS PR, report on the desk, and queue an independent non-producer Chief review immediately with dependency on this prep. No timed wait: work is ready after J5956 is recorded.\n",
+      "ref": "J5956",
+      "film": "011",
+      "stage": "picture",
+      "after": "J5956",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-15T01:10Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T01:10Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Prepare the revised monument prompt and exact reference order for independent review",
+      "kind": "review",
+      "plain": "Prepare a closer view of the accepted anaesthesia monument for review"
     }
   ],
   "focus": [
