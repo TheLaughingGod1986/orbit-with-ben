@@ -111,10 +111,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6050 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6046 Chief review from completed Codex branch |  |
 | J6051 | any | open | – | – | 011 picture · chief · HOS 011 P3:08b v05 still (J6046, HOS #1140): elected-Chief image decision after J6048 review | J6046 / J6048 / HOS PR 1140 / OWB PR 2024 |
 | J6053 | any | open | – | – | HOS:011 picture · chief · Merge review: J6046 Chief review PR #2025 | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2025 |
-| J6055 | mini | claimed | claudecode | 2026-12-15T16:04Z | review · Verify condition for J6013 |  |
 
 Recently finished:
 
+- J6055 done: Verify condition for J6013 (done)
 - J6054 done: Verify condition for J6012 (done)
 - J6052 done: Verify condition for J6046 (done)
 - J6048 done: HOS 011 P3:08b v05 still (J6046, HOS #1140): independent non-producer review (done)
@@ -124,4 +124,3 @@ Recently finished:
 - J6042 done: HOS 011 P3:08b v05: Chief decision on J5946 guide after J6041 review (ACCEPT guide/prompt only: HOS PR 1138 merged cb19c506 after green CI and role-identity privacy scan. Two guide builds and prompt rebuild match NAS. J6044 queued for one zero-credit still, independent output review required; J5924 hold updated via J6040, next check 18:15Z. Desk ruling 7736172171. No film-stage PASS or generation.)
 - J6041 done: HOS 011 P3:08b v05: independent review of J5946 guide + prompt (HOS #1111) (done)
 - J6040 done: Verify condition for J5924 (Condition NOT MET: HOS PR #1111 v05 guide remains draft/open at a741bfa7 with no reviews/comments. J5924 remains blocked, repointed to v05 chain with --recheck J6040; next verification 2026-12-15T18:15:00Z. No generation, spend or public changes. HOS desk report 7734362275.)
-- J6039 done: Verify condition for J3870 (done)
