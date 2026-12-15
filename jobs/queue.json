@@ -557311,13 +557311,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "macbook-2",
       "since": "2026-12-15T06:44Z",
-      "eta": "2026-12-15T08:44Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-15T06:41Z",
-      "result": "",
+      "result": "Waiting for: J6012 (Field Order History analytics read 9YeKm3e2xto 48h, claimed by codex at 06:45Z; sibling J5226 PR #2002 date-held to 07:30Z) must finish and merge the dated 2026-12-12..13 Pacific 48h Studio read onto origin/main: channels/ww2/05_Analytics/READS.md 48h row still reads impressions/CTR 'pending' ('No matching dated Studio read') and board.json has impressions/ctr/newViewers/returningViewers/testCompare null. Brief says wait rather than guess.",
       "history": [
         {
           "at": "2026-12-15T06:41Z",
@@ -557338,9 +557338,19 @@
           "at": "2026-12-15T06:46Z",
           "by": "macbook-2",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-15T06:47Z",
+          "by": "macbook-2",
+          "what": "blocked: Waiting for: J6012 (Field Order History analytics read 9YeKm3e2xto 48h, claimed by codex at 06:45Z; sibling J5226 PR #2002 date-held to 07:30Z) must finish and merge the dated 2026-12-12..13 Pacific 48h Studio read onto origin/main: channels/ww2/05_Analytics/READS.md 48h row still reads impressions/CTR 'pending' ('No matching dated Studio read') and board.json has impressions/ctr/newViewers/returningViewers/testCompare null. Brief says wait rather than guess."
+        },
+        {
+          "at": "2026-12-15T06:47Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-12-15T08:00:00Z"
         }
       ],
-      "remaining_action": "Wait for J6012 (Field Order History analytics read 9YeKm3e2xto 48h) to import 2026-12-12..13 Studio numbers into READS.md and board.json",
+      "remaining_action": "After J6012/J5226 merges 9YeKm3e2xto 48h (12-13 Dec PT) Studio numbers into READS.md and board.json, run the Field Order History rules review and open a ww2-channel PR",
       "due": "2026-12-15T05:00:31Z",
       "kind": "review",
       "plain": "Update the channel's rules from what De Havilland Mosquito: Why It Was Made of Wood's first two days taught us",
@@ -557363,6 +557373,11 @@
           "Update RULES.md and LEARNINGS.md",
           "Open ww2-channel PR and report"
         ]
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "J6012 (Field Order History analytics read 9YeKm3e2xto 48h, claimed by codex at 06:45Z; sibling J5226 PR #2002 date-held to 07:30Z) must finish and merge the dated 2026-12-12..13 Pacific 48h Studio read onto origin/main: channels/ww2/05_Analytics/READS.md 48h row still reads impressions/CTR 'pending' ('No matching dated Studio read') and board.json has impressions/ctr/newViewers/returningViewers/testCompare null. Brief says wait rather than guess.",
+        "check_at": "2026-12-15T08:00:00Z"
       }
     },
     {
