@@ -555303,13 +555303,13 @@
       "stage": "",
       "after": "J5983",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-15T03:38Z",
-      "eta": "2026-12-15T05:38Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-15T03:31Z",
-      "result": "",
+      "result": "Independent review recorded: HOS PR 1123 jobs/reviews/J5987/REVIEW.md. REQUEST CHANGES. Tests reproduce (27/27, preflight 67/67, hashes match), and the guards and exact inventory are sound. Blocking B1: rsync -rl and Python writes both get com.apple.provenance on the Mini, and NFS turns that into ._ twins, so the v02 plan would STOP and leave sidecars on the NAS. Non-blocking: N1-N4. Chief decision queued as J5988. No cleanup PASS, no merge, no NAS write; J5926 stays stopped.",
       "history": [
         {
           "at": "2026-12-15T03:31Z",
@@ -555335,6 +555335,11 @@
           "at": "2026-12-15T03:41Z",
           "by": "claudecode",
           "what": "step 5 of 5 done: Review PR HOS #1123 (REQUEST CHANGES, B1 NAS provenance sidecars); Chief decision J5988 queued"
+        },
+        {
+          "at": "2026-12-15T03:41Z",
+          "by": "claudecode",
+          "what": "done: Independent review recorded: HOS PR 1123 jobs/reviews/J5987/REVIEW.md. REQUEST CHANGES. Tests reproduce (27/27, preflight 67/67, hashes match), and the guards and exact inventory are sound. Blocking B1: rsync -rl and Python writes both get com.apple.provenance on the Mini, and NFS turns that into ._ twins, so the v02 plan would STOP and leave sidecars on the NAS. Non-blocking: N1-N4. Chief decision queued as J5988. No cleanup PASS, no merge, no NAS write; J5926 stays stopped."
         }
       ],
       "remaining_action": "None; Chief decision queued as J5988",
@@ -555355,7 +555360,8 @@
           "Request Chief decision"
         ],
         "note": "Review PR HOS #1123 (REQUEST CHANGES, B1 NAS provenance sidecars); Chief decision J5988 queued"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1123"
     },
     {
       "id": "J5988",
