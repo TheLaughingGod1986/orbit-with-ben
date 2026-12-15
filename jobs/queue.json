@@ -555152,16 +555152,21 @@
           "at": "2026-12-15T03:36Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Read HOS PR #1122 (aeb224fb), PR #1121 (J5926 evidence), J4981 RULING.md, r2_preflight.py, and ~/_desk/J5926/sweep.py"
+        },
+        {
+          "at": "2026-12-15T03:38Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Audited PR #1122 (aeb224fb): 12/12 INPUT_HASHES match origin/main, 27/27 test_sweep_v02 pass, 67/67 r2_preflight selftest pass; identified verify() missing require_sums on final check and 1200s rsync timeout risk"
         }
       ],
-      "remaining_action": "Auditing PR #1122 code head, running independent tests, checking preflights, AppleDouble handling, and proposed amendments",
+      "remaining_action": "Checking NAS mount, rsync version, local markers, and read-only verification timing for the four prior moved destinations",
       "for": "gemini",
       "kind": "review",
       "plain": "Checks the archive repair and verifies the four History of Science copies already moved",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-15T03:36Z",
+        "at": "2026-12-15T03:38Z",
         "by": "gemini",
         "plan": [
           "Review J5983 PR, J5926 evidence, and J4981 rules",
@@ -555170,7 +555175,7 @@
           "Write independent evidence report and ACCEPT/FIX recommendation",
           "Open HOS PR and report to desk"
         ],
-        "note": "Read HOS PR #1122 (aeb224fb), PR #1121 (J5926 evidence), J4981 RULING.md, r2_preflight.py, and ~/_desk/J5926/sweep.py"
+        "note": "Audited PR #1122 (aeb224fb): 12/12 INPUT_HASHES match origin/main, 27/27 test_sweep_v02 pass, 67/67 r2_preflight selftes"
       }
     },
     {
