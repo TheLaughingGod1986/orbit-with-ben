@@ -556656,13 +556656,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-15T05:43Z",
-      "eta": "2026-12-15T07:43Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-15T05:43Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J6002-sync codex/J6003-merge",
       "history": [
         {
           "at": "2026-12-15T05:43Z",
@@ -556693,6 +556693,11 @@
           "at": "2026-12-15T05:52Z",
           "by": "codex",
           "what": "step 3 of 3 done: Exact PR head green; local role-identity merge prepared; main push refused by automatic review; Claude Code handoff"
+        },
+        {
+          "at": "2026-12-15T05:52Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J6002-sync codex/J6003-merge"
         }
       ],
       "remaining_action": "Publish the approved local merge through Claude Code and confirm it on main",
@@ -556713,7 +556718,12 @@
       },
       "taskKeys": [
         "OWB:034"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6002-sync codex/J6003-merge",
+        "check_at": "2026-12-15T11:52:42+00:00"
+      }
     }
   ],
   "focus": [
