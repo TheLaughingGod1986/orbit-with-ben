@@ -107,7 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6004 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6003 via Claude Code after privacy review (67c04e264c) |  |
 | J6012 | mini | blocked | codex | – | studio · Field Order History analytics read 9YeKm3e2xto 48h |  |
 | J6013 | mini | blocked | macbook-2 | – | review · Field Order History rules review 9YeKm3e2xto 48h |  |
-| J6024 | mini | open | – | – | review · Verify condition for J5972 |  |
+| J6024 | mini | claimed | claudecode | 2026-12-15T11:10Z | review · Verify condition for J5972 |  |
 | J6025 | cloud | open | – | – | 011 topic · review · WW2 011 Mustang: record overdue topic and lane re-score | J6023 |
 | J6026 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 
