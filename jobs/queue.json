@@ -1,5 +1,5 @@
 {
-  "next_id": 6083,
+  "next_id": 6085,
   "jobs": [
     {
       "id": "J0001",
@@ -528888,6 +528888,11 @@
           "at": "2026-12-14T18:30Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-15T00:30:00Z"
+        },
+        {
+          "at": "2026-12-15T18:34Z",
+          "by": "relay",
+          "what": "condition verification queued: J6083"
         }
       ],
       "remaining_action": "J5713: four starts accepted; await J5717/J5718/J5719 and independent J5720/J5721/J5722. All38 scene corrections still incomplete.",
@@ -528915,10 +528920,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET at 18:31Z 14 Dec (J5919, claudecode). Since J5845: J5718 and J5752 were cancelled, replaced by J5895 (four v04 stills, blocked for Codex review J5909). J5744, J5747 and J5748 are done. J5897, J5898, J5903 and J5905 are done (Simpson/Morton descendant starts). J5912 (Abbott P3:07a/P3:08a) is blocked for independent review. Still blocked: J5717 (7 anchors), J5729 and J5678 (opening retime). Still open: J5720 (anchor review) and J5669 (acceptance). No corrected scene window exists for all 38 rows and none is independently accepted. Reopen J5668 only after all 38 row deliverables exist and are independently accepted.",
-        "check_at": "2026-12-15T00:30:00Z",
+        "check_at": "2026-12-15T19:34:35+00:00",
         "last_recheck": "J5919",
         "checked_at": "2026-12-14T18:30:00+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6083"
       },
       "escalated_at": "2026-12-13T05:46Z"
     },
@@ -556245,6 +556251,11 @@
           "at": "2026-12-15T15:37Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-15T18:30:00Z"
+        },
+        {
+          "at": "2026-12-15T18:34Z",
+          "by": "relay",
+          "what": "condition verification queued: J6084"
         }
       ],
       "remaining_action": "Waiting for Gemini independent review and Claude acceptance",
@@ -556267,10 +556278,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (J6069 check 15 Dec 15:40Z). Part 1 met: independent review J5998 done by gemini 05:20Z (HOS PR #1132 @84ace13b, OPEN) on PR #1131 head 1e0585b7 (OPEN, unchanged since 05:08Z); recommends narrow FIX for defects A-D. Part 2 unmet: no elected-Chief/Claude decision on J5998/#1132 in OWB git log since 11:15Z, jobs/reviews/J5989 (only CHIEF_DECISION_2026-12-15.md), thread #1775, HOS desk #694, or PR comments. Elected Chief is now Codex (Claude down until 19:41Z), so Codex can rule. Waiting for that decision (likely return #1131 to producer for FIX A-D). Note J5996 (older review job) still open, may be superseded by J5998: Chief to cancel or keep. J5926 remains STOPPED; J4659 held.",
-        "check_at": "2026-12-15T18:30:00Z",
+        "check_at": "2026-12-15T19:34:35+00:00",
         "last_recheck": "J6069",
         "checked_at": "2026-12-15T15:37:18+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6084"
       }
     },
     {
@@ -563177,6 +563189,68 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J6083",
+      "title": "Verify condition for J5668",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5668: NOT MET at 18:31Z 14 Dec (J5919, claudecode). Since J5845: J5718 and J5752 were cancelled, replaced by J5895 (four v04 stills, blocked for Codex review J5909). J5744, J5747 and J5748 are done. J5897, J5898, J5903 and J5905 are done (Simpson/Morton descendant starts). J5912 (Abbott P3:07a/P3:08a) is blocked for independent review. Still blocked: J5717 (7 anchors), J5729 and J5678 (opening retime). Still open: J5720 (anchor review) and J5669 (acceptance). No corrected scene window exists for all 38 rows and none is independently accepted. Reopen J5668 only after all 38 row deliverables exist and are independently accepted.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5668 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-15T18:34Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T18:34Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: J5713: four starts accepted; await J5717/J5718/J5719 and independent J5720/J5721/J5722. All38 scene corrections still incomplete.",
+      "kind": "review",
+      "recheck_of": "J5668",
+      "due": "2026-12-13T18:00:00+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6084",
+      "title": "Verify condition for J5989",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5989: NOT MET (J6069 check 15 Dec 15:40Z). Part 1 met: independent review J5998 done by gemini 05:20Z (HOS PR #1132 @84ace13b, OPEN) on PR #1131 head 1e0585b7 (OPEN, unchanged since 05:08Z); recommends narrow FIX for defects A-D. Part 2 unmet: no elected-Chief/Claude decision on J5998/#1132 in OWB git log since 11:15Z, jobs/reviews/J5989 (only CHIEF_DECISION_2026-12-15.md), thread #1775, HOS desk #694, or PR comments. Elected Chief is now Codex (Claude down until 19:41Z), so Codex can rule. Waiting for that decision (likely return #1131 to producer for FIX A-D). Note J5996 (older review job) still open, may be superseded by J5998: Chief to cancel or keep. J5926 remains STOPPED; J4659 held.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5989 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-15T18:34Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T18:34Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Waiting for Gemini independent review and Claude acceptance",
+      "kind": "review",
+      "recheck_of": "J5989",
+      "due": "2026-12-15T19:34:35+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
