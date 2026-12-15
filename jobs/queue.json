@@ -550294,10 +550294,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-15T01:40Z",
-      "eta": "2026-12-15T03:40Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-14T19:53Z",
       "result": "",
@@ -550356,6 +550356,11 @@
           "at": "2026-12-15T01:40Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T01:40Z",
+          "by": "claudecode",
+          "what": "released: 01:43Z check: all 4 tmux lanes j5926-lane1..4 alive, still on first roots (J5154/wt, J5158/hos, J5171/wt, J5183_wt) at ~47% of files each after 25 min (~50 min/root). No .done yet; no second copy started. Logs ~/_desk/logs/J5926-lane<N>.log/.done, state ~/_desk/J5926/state*.json. Parked for Chief unchanged: J5151 + MiniWork scratch file-only rows (AppleDouble ._ sidecars -> dest STOP) and J5133/wt partial copy. Next: when all 4 .done exist, collect results into OWB jobs/reviews/J5926/ PR, post, finish."
         }
       ],
       "remaining_action": "Detached sweep still running (4 tmux lanes, first roots copying); collect results when all .done files exist",
