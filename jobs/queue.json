@@ -560591,7 +560591,7 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
+      "status": "cancelled",
       "by": "",
       "since": "",
       "eta": "",
@@ -560618,6 +560618,11 @@
           "at": "2026-12-15T14:12Z",
           "by": "codex",
           "what": "rerouted to codex: Elected-Chief review verified publication at PR 2025 exact head 5ba3792f31. Transfer this completed publication job for closure only; existing J6053 retains merge decision and J6046 stays held."
+        },
+        {
+          "at": "2026-12-15T14:13Z",
+          "by": "codex",
+          "what": "cancelled: Chief ruling: publication fulfilled and this publication-only task is superseded by existing merge-review J6053. Verified PR #2025 exact head 5ba3792f317b1c0653534f96f6f2866a2490fa04, owner/same-repo/main base, whole 23-line diff privacy-clean, author and committer role identity, 13 privacy tests passed. Queue would not grant Codex a publication-worker claim, so close administratively without impersonating claudecode. J6053 decides merge; no merge approval granted here. J6046 remains held on J6049 after completed J6048, with its existing 2026-12-15T20:10:00Z verification retained. No image acceptance, retry, stage PASS or live action. All J6044/J5924 and film/Ben-watch holds retained."
         }
       ],
       "remaining_action": "Publish J6046 Chief review from completed Codex branch",
