@@ -563524,13 +563524,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-15T20:06Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-15T20:05Z",
-      "result": "parked for Chief: J6012 condition MET. PR #2002 (head 24351709) merged 2026-12-15T19:45:55Z as 72d4f8f0bd; main ww2 READS.md Mosquito 48h row = 50 impr / 2% CTR. Recheck recorded on J6012 (42e3ef7b12). Worker reopen refused (Chief only). Chief run: jobs.py reopen J6012 then close J6012 against the main record; then close J6086.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-15T20:05Z",
@@ -563556,6 +563556,11 @@
           "at": "2026-12-15T20:07Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: J6012 condition MET. PR #2002 (head 24351709) merged 2026-12-15T19:45:55Z as 72d4f8f0bd; main ww2 READS.md Mosquito 48h row = 50 impr / 2% CTR. Recheck recorded on J6012 (42e3ef7b12). Worker reopen refused (Chief only). Chief run: jobs.py reopen J6012 then close J6012 against the main record; then close J6086."
+        },
+        {
+          "at": "2026-12-15T20:14Z",
+          "by": "codex",
+          "what": "reopened: Elected Chief taking assigned verification review. Evidence checked; parent J6012 stays held until ruling recorded."
         }
       ],
       "remaining_action": "Record J6012 hold result",
@@ -563571,18 +563576,6 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 1,
-        "of": 3,
-        "at": "2026-12-15T20:07Z",
-        "by": "claudecode",
-        "plan": [
-          "Check PR #2002 and main record",
-          "Record hold result",
-          "Report"
-        ],
-        "note": "MET: PR #2002 merged 19:45:55Z (72d4f8f0bd, head 24351709); main READS.md Mosquito 48h row = 50 impr / 2% CTR"
-      },
       "taskKeys": [
         "WW2:006"
       ]
