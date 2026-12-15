@@ -553680,9 +553680,14 @@
           "at": "2026-12-15T02:09Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T02:09Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for independent non-producer acceptance of J5754 still-driver repair (J5748 / HOS PR1060) and reviewed corrected Squire and Simpson v03 starts",
+      "remaining_action": "Check whether the History of Science film 11 picture-correction job can restart",
       "kind": "review",
       "recheck_of": "J5729",
       "due": "2026-12-15T02:48:38+00:00",
@@ -553700,9 +553705,15 @@
         "of": 3,
         "at": "2026-12-15T02:09Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read hold and evidence",
+          "Check HOS PRs, NAS and queue",
+          "Record result and finish"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J5967",
