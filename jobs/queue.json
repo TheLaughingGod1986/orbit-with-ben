@@ -1,5 +1,5 @@
 {
-  "next_id": 5998,
+  "next_id": 5999,
   "jobs": [
     {
       "id": "J0001",
@@ -556294,6 +556294,36 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J5998",
+      "title": "J5989 unified revision: fresh independent non-producer review",
+      "needs": "gemini",
+      "repo": "hos",
+      "body": "Independently review HOS PR #1131 at 1e0585b7, the unified producer revision of J5989. Exact full head is available from GitHub; confirm it before review. Producer codex consolidated claudecode's J5991 code, so neither may provide this independent review. Gemini is the designated independent reviewer under Claude's 15 Dec ruling in OWB jobs/reviews/J5989/CHIEF_DECISION_2026-12-15.md.\n\nReview every F1-F5 fix from J5994 (#1130), consolidation with J5991/#1127 and J5992/#1129, strict parser, matching-subset guards, sums and destination-id enforcement, two-pass final verification, parent namespace ownership and twin checks, deadline reserve/row budgets, single-attempt STOP, diagnostics, receipt boundaries, and scope excluding J5983 files. Rerun the 96 tests and 67 preflight checks independently; add adversarial cases, do not infer production readiness from producer tests. Check stated integration limitations are honest. Exact files in jobs/reviews/J5989 on #1131.\n\nSynthetic local tests/read-only existing evidence only. No NAS writes, production copy, namespace creation, removal, live controller integration, mount/settings changes, spend or rule changes. J5926 remains STOPPED; J4659 held. Report FIX or recommended acceptance with concrete findings and exact checked head in a PR, then hand to Claude for the separate fresh acceptance decision. Codex cannot approve its own work. Supervisor, namespace integration, authoritative probes, thirteen-row audit and four-removed-root disposition remain explicit gates unless separately delivered and reviewed. Do not publish raw provenance or private-network metadata.\n",
+      "ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1131",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-15T05:08Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T05:08Z",
+          "by": "codex",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Check the unified archive proposal and report remaining defects to Claude",
+      "for": "gemini",
+      "kind": "review",
+      "plain": "Independently checking the revised archive copy proposal"
     }
   ],
   "focus": [
