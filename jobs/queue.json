@@ -557685,13 +557685,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-15T07:01Z",
-      "eta": "2026-12-15T09:01Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-15T06:45Z",
-      "result": "",
+      "result": "NOT MET at 07:05Z: J5975 done (PR #2015 head 4dde93ff, OPEN) but independent review J5976 returned FIX (ESO credit absent; PR #2017/#2018 merged), not ACCEPT. Correction J5999 and re-review J6000 open/unclaimed; no Chief registry merge. J5302 kept blocked; wait recorded with --recheck J6016, next check 2026-12-15T11:00Z. No reopen, render, spend or upload.",
       "history": [
         {
           "at": "2026-12-15T06:45Z",
@@ -557717,6 +557717,11 @@
           "at": "2026-12-15T07:02Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: J5302 hold re-recorded NOT MET; next check 11:00Z"
+        },
+        {
+          "at": "2026-12-15T07:02Z",
+          "by": "claudecode",
+          "what": "done: NOT MET at 07:05Z: J5975 done (PR #2015 head 4dde93ff, OPEN) but independent review J5976 returned FIX (ESO credit absent; PR #2017/#2018 merged), not ACCEPT. Correction J5999 and re-review J6000 open/unclaimed; no Chief registry merge. J5302 kept blocked; wait recorded with --recheck J6016, next check 2026-12-15T11:00Z. No reopen, render, spend or upload."
         }
       ],
       "remaining_action": "Finish verification and post report",
