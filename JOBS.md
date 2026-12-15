@@ -98,7 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5926 | mini | blocked | codex | – | assembly · Archive the 17 stale History of Science reader copies to the NAS in the night window (Round-2 manifest) |  |
 | J5938 | mini | blocked | gemini | – | studio · OWB sleep film (13q4_EoLEN4): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5936 Step 2) | J5936 |
 | J5972 | mini | blocked | codex | – | 011 picture · assembly · HOS 011 P4:09a: exact oak correction and offline guarded driver prep | J5969 |
-| J5976 | mini | claimed | codex | 2026-12-15T07:11Z | 034 edit · for codex · review · Pluto Short 5: independently review the corrected observatory preparation |  |
+| J5976 | mini | blocked | codex | – | 034 edit · for codex · review · Pluto Short 5: independently review the corrected observatory preparation |  |
 | J5989 | mini | blocked | codex | – | for codex · assembly · J5988: revise J5983 sweep proposal for paired provenance metadata | https://github.com/TheLaughingGod1986/history-of-science/pull/1122 |
 | J5996 | mini | open (after J5989) | – | – | for gemini · review · Archive sweep: independent review of the unified paired-provenance proposal (after the Chief's FIX decision) |  |
 

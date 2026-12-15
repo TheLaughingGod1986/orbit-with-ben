@@ -554723,13 +554723,13 @@
       "stage": "edit",
       "after": "J5975",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-15T05:11Z",
-      "eta": "2026-12-15T07:11Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-15T02:31Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J5976-review codex/J5976-review",
       "history": [
         {
           "at": "2026-12-15T02:31Z",
@@ -554760,6 +554760,11 @@
           "at": "2026-12-15T05:29Z",
           "by": "codex",
           "what": "step 3 of 3 done: FIX review and evidence committed as 4c3d6b4778; automatic review refused push, using authorised Claude Code publication route"
+        },
+        {
+          "at": "2026-12-15T05:29Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J5976-review codex/J5976-review"
         }
       ],
       "remaining_action": "Publishing the completed review through Claude Code for Chief verification",
@@ -554781,7 +554786,12 @@
       },
       "taskKeys": [
         "OWB:034"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J5976-review codex/J5976-review",
+        "check_at": "2026-12-15T11:29:21+00:00"
+      }
     },
     {
       "id": "J5977",
