@@ -562824,16 +562824,28 @@
           "at": "2026-12-15T17:55Z",
           "by": "codex",
           "what": "reopened: Chief ACCEPT recorded after exact-head review: HOS PR #1146 merged and verified at 75a70a412938845a56f1c526b076fe75f7fc1dc7; reopen solely to close completed publication review."
+        },
+        {
+          "at": "2026-12-15T17:55Z",
+          "by": "codex",
+          "what": "rerouted to codex: Elected Chief has reviewed and merged HOS PR #1146; route only completion bookkeeping from publication worker to reviewing Chief."
         }
       ],
       "remaining_action": "Parking the merge of HOS PR #1146 for the Chief",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "publish_key": "hos@c4af9fd9ac",
       "mini_only": true,
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "open",
+        "by": ""
+      }
     }
   ],
   "focus": [
