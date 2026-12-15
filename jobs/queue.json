@@ -558982,9 +558982,14 @@
           "at": "2026-12-15T09:46Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T09:46Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Await the authorised publication in J6006, then verify main and close the review chain",
+      "remaining_action": "Checking whether J6006 published the PR 2018 merge",
       "kind": "review",
       "recheck_of": "J6004",
       "mini_only": true,
@@ -559003,8 +559008,11 @@
         "of": 3,
         "at": "2026-12-15T09:46Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read hold + J6006 evidence",
+          "Check PRs and origin/main",
+          "Record recheck + report"
+        ]
       }
     }
   ],
