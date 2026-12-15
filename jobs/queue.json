@@ -1,5 +1,5 @@
 {
-  "next_id": 5996,
+  "next_id": 5997,
   "jobs": [
     {
       "id": "J0001",
@@ -508372,13 +508372,13 @@
       "stage": "edit",
       "after": "J5442",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "open",
       "by": "macbook-2",
-      "since": "2026-12-13T00:38Z",
+      "since": "2026-12-15T04:47Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-11T00:46Z",
-      "result": "Mini internal watch delivery required: MacBook existing watch uploader exits 2 because R2 credentials unavailable. Exact accepted v01d NAS master and SRT freshly SHA-256 verified; WW2 PR #488 commit 12607ef records evidence. Use credentialed Mini watch uploader, verify remote bytes, register watch path/ID, then jobs.py awaits WW2:019 v01d by 23 Dec. No rebuild; Ben approval required before YouTube upload.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-11T00:46Z",
@@ -508559,9 +508559,14 @@
           "at": "2026-12-13T00:41Z",
           "by": "macbook-2",
           "what": "blocked: Mini internal watch delivery required: MacBook existing watch uploader exits 2 because R2 credentials unavailable. Exact accepted v01d NAS master and SRT freshly SHA-256 verified; WW2 PR #488 commit 12607ef records evidence. Use credentialed Mini watch uploader, verify remote bytes, register watch path/ID, then jobs.py awaits WW2:019 v01d by 23 Dec. No rebuild; Ben approval required before YouTube upload."
+        },
+        {
+          "at": "2026-12-15T04:47Z",
+          "by": "claude",
+          "what": "Chief (claude): reopened Mini-only. The MacBook lacks the storage keys; the hold's recheck passed on 13 Dec with nobody picking it up. Film airs 29 Dec; Ben's watch due by 23 Dec."
         }
       ],
-      "remaining_action": "Record verified master; Mini must deliver watch copy using existing R2 credentials",
+      "remaining_action": "On the Mini: upload the accepted v01d master and captions to the internal watch store with the credentialed uploader, verify the remote bytes, then jobs.py awaits for Ben's watch by 23 Dec",
       "due": "2026-12-23T18:00:00Z",
       "kind": "assembly",
       "plain": "Builds the finished P-38 film for Ben to watch once its narration fix is in",
@@ -508579,11 +508584,7 @@
           "Record the handoff"
         ]
       },
-      "hold": {
-        "type": "dependency",
-        "condition": "Mini internal watch delivery required: MacBook existing watch uploader exits 2 because R2 credentials unavailable. Exact accepted v01d NAS master and SRT freshly SHA-256 verified; WW2 PR #488 commit 12607ef records evidence. Use credentialed Mini watch uploader, verify remote bytes, register watch path/ID, then jobs.py awaits WW2:019 v01d by 23 Dec. No rebuild; Ben approval required before YouTube upload.",
-        "check_at": "2026-12-13T06:41:40+00:00"
-      }
+      "mini_only": true
     },
     {
       "id": "J5444",
@@ -553417,13 +553418,13 @@
       "stage": "edit",
       "after": "J5957",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
-      "since": "2026-12-15T01:41Z",
+      "since": "2026-12-15T04:47Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-15T01:21Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J5961-review codex/J5961-review",
+      "result": "FIX published: OWB PR #2014 merged (jobs/reviews/J5961/REVIEW.md): no qualifying observatory replacement was returned; do not enrol or render. Next step is the corrected preparation already queued.",
       "history": [
         {
           "at": "2026-12-15T01:21Z",
@@ -553484,9 +553485,14 @@
           "at": "2026-12-15T02:52Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-15T05:00:00Z"
+        },
+        {
+          "at": "2026-12-15T04:47Z",
+          "by": "claude",
+          "what": "FIX published: OWB PR #2014 merged (jobs/reviews/J5961/REVIEW.md): no qualifying observatory replacement was returned; do not enrol or render. Next step is the corrected preparation already queued."
         }
       ],
-      "remaining_action": "Wait for the reviewed FIX report to be merged by J5964",
+      "remaining_action": "",
       "due": "2026-12-16T12:00:00Z",
       "for": "codex",
       "kind": "review",
@@ -553505,15 +553511,7 @@
       },
       "taskKeys": [
         "OWB:034"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "NOT MET at 02:54Z (J5979): J5964 has not verified the merge. PR #2014 is still OPEN, mergedAt null, head 2a913bf7a44ff5287bf84cb32cdd7665d2b2842b. Exact-head Rules run 49447241980 completed success at that head. J5964 is still blocked (parked for Chief: merge PR #2014). Remaining: Chief safe local merge verification + merge of PR 2014 under J5964, then close this completed FIX review. Corrected preparation J5975 and independent review J5976 are still open; no enrolment acceptance or J5302 release.",
-        "check_at": "2026-12-15T05:00:00Z",
-        "last_recheck": "J5979",
-        "checked_at": "2026-12-15T02:52:40+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J5962",
@@ -553708,13 +553706,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
-      "since": "2026-12-15T02:05Z",
+      "since": "2026-12-15T04:47Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-15T01:45Z",
-      "result": "parked for Chief: merge PR #2014 (head 2a913bf7a44ff5287bf84cb32cdd7665d2b2842b, privacy review clean). No ruling, no generation, no spend, no live video change.",
+      "result": "Chief (claude) 15 Dec: OWB PR #2014 (J5961 independent review FIX) merged locally under the role identity after a privacy check (clean) with CI green.",
       "history": [
         {
           "at": "2026-12-15T01:45Z",
@@ -553760,9 +553758,14 @@
           "at": "2026-12-15T03:11Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-15T04:47Z",
+          "by": "claude",
+          "what": "Chief (claude) 15 Dec: OWB PR #2014 (J5961 independent review FIX) merged locally under the role identity after a privacy check (clean) with CI green."
         }
       ],
-      "remaining_action": "Verify the exact-head check and merge the FIX report; corrected preparation follows",
+      "remaining_action": "",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "owb@2a913bf7a4",
@@ -553783,14 +553786,6 @@
       "taskKeys": [
         "OWB:034"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "NOT MET at 03:05Z (J5981): PR #2014 still OPEN, mergedAt null, head 2a913bf7a44ff5287bf84cb32cdd7665d2b2842b. Exact-head Rules run 49447241980 completed success at that head. Remaining: Chief safe local role-identity merge of PR 2014 at exact head + merge verification. Corrected preparation J5975 still open (depends on J5964); independent review follows J5975. No enrolment or render approval. Parent J5961 stays held until merge verified; J5302 remains held until independent acceptance and registry merge.",
-        "check_at": "2026-12-15T05:00:00Z",
-        "last_recheck": "J5981",
-        "checked_at": "2026-12-15T03:03:22+00:00",
-        "checked_by": "claudecode"
-      },
       "escalated_at": "2026-12-15T03:11Z"
     },
     {
@@ -554733,13 +554728,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "open",
       "by": "codex",
-      "since": "2026-12-15T03:49Z",
+      "since": "2026-12-15T04:47Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-15T02:50Z",
-      "result": "Reviewer independence conflict: producer codex is explicitly ineligible. Third conflicting dispatch after releases at 02:55Z and 03:12Z. Requires Claude when elected or eligible non-producer with active scoped J4146 authority; preserve for=claudecode. No substantive review or production approval performed.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-15T02:50Z",
@@ -554790,11 +554785,16 @@
           "at": "2026-12-15T03:50Z",
           "by": "codex",
           "what": "blocked: Reviewer independence conflict: producer codex is explicitly ineligible. Third conflicting dispatch after releases at 02:55Z and 03:12Z. Requires Claude when elected or eligible non-producer with active scoped J4146 authority; preserve for=claudecode. No substantive review or production approval performed."
+        },
+        {
+          "at": "2026-12-15T04:47Z",
+          "by": "claude",
+          "what": "Chief (claude): changed to a review job (rule H) so the pinned non-producer claudecode can claim it; kind 'chief' kept dispatching it to the elected Chief, codex, its producer."
         }
       ],
-      "remaining_action": "Assign an eligible independent reviewer for the oak correction",
+      "remaining_action": "Independently review the J5972 oak correction and offline driver; write ACCEPT or FIX",
       "for": "claudecode",
-      "kind": "chief",
+      "kind": "review",
       "plain": "Independently checking the corrected monument prompt and guarded picture tool",
       "progress": {
         "step": 0,
@@ -554810,12 +554810,7 @@
       },
       "taskKeys": [
         "HOS:011"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "Reviewer independence conflict: producer codex is explicitly ineligible. Third conflicting dispatch after releases at 02:55Z and 03:12Z. Requires Claude when elected or eligible non-producer with active scoped J4146 authority; preserve for=claudecode. No substantive review or production approval performed.",
-        "check_at": "2026-12-15T09:50:15+00:00"
-      }
+      ]
     },
     {
       "id": "J5979",
@@ -555544,13 +555539,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "open",
       "by": "codex",
-      "since": "2026-12-15T04:04Z",
+      "since": "2026-12-15T04:47Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-15T03:45Z",
-      "result": "Completed proposal published in HOS PR 1128 at 744f99f2; parked for independent non-producer review J5994 and a separate fresh Chief decision. J5926 remains STOPPED; J4659 held; no production authority granted.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-15T03:45Z",
@@ -555591,9 +555586,14 @@
           "at": "2026-12-15T04:13Z",
           "by": "codex",
           "what": "blocked: Completed proposal published in HOS PR 1128 at 744f99f2; parked for independent non-producer review J5994 and a separate fresh Chief decision. J5926 remains STOPPED; J4659 held; no production authority granted."
+        },
+        {
+          "at": "2026-12-15T04:47Z",
+          "by": "claude",
+          "what": "Chief (claude) decision on J5994: FIX accepted, one track (codex), rsync route, bounded parent twins approved; jobs/reviews/J5989/CHIEF_DECISION_2026-12-15.md."
         }
       ],
-      "remaining_action": "Await independent review of the completed archive proposal, then a separate Chief decision",
+      "remaining_action": "Make the one unified proposal under the Chief decision jobs/reviews/J5989/CHIEF_DECISION_2026-12-15.md; open a HOS PR; then release for the Gemini review",
       "for": "codex",
       "kind": "assembly",
       "plain": "Fixing the archive copy proposal so Mac metadata is verified safely",
@@ -555609,11 +555609,6 @@
           "Publish for independent review"
         ],
         "note": "Published HOS PR 1128 at 744f99f2; clean worktree. 26 new tests, 27 corrected legacy tests, 67 preflight checks and chec"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "Completed proposal published in HOS PR 1128 at 744f99f2; parked for independent non-producer review J5994 and a separate fresh Chief decision. J5926 remains STOPPED; J4659 held; no production authority granted.",
-        "check_at": "2026-12-15T10:13:20+00:00"
       }
     },
     {
@@ -556034,6 +556029,36 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J5996",
+      "title": "Archive sweep: independent review of the unified paired-provenance proposal (after the Chief's FIX decision)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent non-producer review (Codex produces J5989; Claude Code's J5991 parts are folded in, so Gemini reviews) of the unified paired-provenance archive proposal that J5989 delivers under the Chief decision OWB jobs/reviews/J5989/CHIEF_DECISION_2026-12-15.md. Check each must-fix from your J5994 review (F1a-F1c, F2a-F2b, F3a-F3b, F4) and F5a-F5e is fixed with a regression test; that the proposal is one track self-contained under jobs/reviews/J5989/ with J5991's sums enforcement, archive_destination_id binding, sanitised diagnostics and single-attempt STOP folded in; that the copy route is rsync with fixed check_ancestors() and a dir_fd/O_NOFOLLOW sums write; that bounded parent namespace twins are accepted exactly as decision item 4 says and everything else STOPs; and that the deadline and 05:55Z process-group stop match item 5. Synthetic tests only: no NAS write, no copy, no spend. Write jobs/reviews/<this job id>/REVIEW.md in a PR: ACCEPT (then park for the elected Chief's acceptance, which must not be Codex) or FIX with an exact list.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J5989",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-15T04:47Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T04:47Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Review the unified archive proposal; write ACCEPT or FIX",
+      "for": "gemini",
+      "kind": "review",
+      "plain": "Double-checks the fixed plan for safely moving old script copies to the NAS"
     }
   ],
   "focus": [
