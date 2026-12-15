@@ -109,10 +109,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6077 | any | open (after J6076) | – | – | 011 picture · chief · HOS 011 Chief decision after J6075 documentation cleanup |  |
 | J6086 | mini | open | – | – | review · Verify condition for J6012 |  |
 | J6087 | mini | blocked | gemini | – | review · Verify condition for J6013 |  |
-| J6088 | mini | claimed | claudecode | 2026-12-15T22:14Z | review · Verify condition for J6046 |  |
 
 Recently finished:
 
+- J6088 done: Verify condition for J6046 (J6046 condition NOT MET: J6056/J6057/J6058 done but J6058 = FIX (HOS #1143); v07 chain J6075 done, J6076 independent non-Claude check open (awaiting Chief reroute), J6077 Chief decision not started. J6046 kept blocked, wait --recheck J6088 recorded (check 2026-12-16T03:15Z). No Create/acceptance; holds unchanged.)
 - J6085 done: Verify condition for J5302 (Verified NOT MET: PR #2015 open at b2d8066997a0550e097c11805f6161c45b48c11b; J6000 open/unclaimed, no independent ACCEPT or credited v05 registry merge. Updated J5302 via wait --recheck J6085; original retry 20:12:15Z retained. Required source placement also recorded from candidate. No render, spend or live change.)
 - J6084 done: Verify condition for J5989 (Verified NOT MET: J5998 complete with FIX A-D; exact PR heads unchanged. No superseding Claude acceptance. Corrected parent hold to preserve explicit producer-independence restriction; recheck J6084 recorded, next check 2026-12-15T20:00:00Z. J5926 STOPPED and J4659 held.)
 - J6083 done: Verify condition for J5668 (done)
@@ -122,18 +122,3 @@ Recently finished:
 - J6079 done: Publish J6072 via Claude Code after privacy review (c4af9fd9ac) (Chief ACCEPT: full two-file diff privacy-clean, exact c4af9fd9 head and all required checks verified. HOS PR #1146 merged as 75a70a412938845a56f1c526b076fe75f7fc1dc7; GitHub merged state read back. Accept J6072 documentation FIX; next J6075 after J6072, then independent J6076 and Chief J6077. Criterion 6 FIX-open; no Create or stage PASS; all production and Ben-watch holds preserved.)
 - J6078 done: Verify condition for J6072 (Verified HOS PR #1146 at c4af9fd9ac7c68b19780f354634ac13a6bbfcb60: published by Claude Code, main base, required checks SUCCESS, still OPEN/unmerged. Updated J6072 hold with --recheck J6078; J6079 owns Chief merge and acceptance. Retry preserved at 2026-12-15T18:39:56Z. Original FIX and all generation/film holds unchanged.)
 - J6075 done: HOS 011 P3:08b v07 narrow F1-F3 offline cleanup (done)
-- J6074 done: First-day check at 6 h: "What Is a Leyden Jar?" (WRbU25M0joY) ("What Is a Leyden Jar?" (WRbU25M0joY) · History of Science · Short · went live Tue 15 Dec 11:30 London
-At 6 h: views 29 · Studio rank 7 of 10 · shown in feed about 48 (from 29 feed views) · stayed to watch 60.7% · average viewed 64.8%
-Usual for this channel: stayed to watch 29.6%, average viewed 76.6%
-
-Verdict: USUAL
-  - 29 views at 6 h; the last 10 checked at the same age had 49 (median).
-  - Studio ranks it 7 of 10 against our latest videos at the same age.
-
-What is different about this one
-  - The title starts with "What", like 7 earlier Shorts: they had 34 views by the next morning (median), against 72 for all Shorts.
-
-Do now
-  - Nothing to fix.
-
-Step 1 (read-only, HOS Studio on port 9460, 17:35Z): Public; listed in the Shorts tab; Restrictions '-'; not Made for Kids; no age restriction; Related video = Benjamin Franklin's Kite Experiment Explained (YqCWYlv_LCY, as PACKAGE_MANIFEST relatedVideoId); description matches the s07_leyden_jar_v04 package. Faults: none. Quality badges read SD complete / HD processing / 4K complete; older Short TRkMMfqGez4 shows the same three, so treated as Studio display, not a fault. Studio gave no 'more/less than usual' line, so --typical left out. Feed views = Shorts feed 100% of 29.)
