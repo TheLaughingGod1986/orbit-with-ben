@@ -553935,13 +553935,13 @@
       "stage": "picture",
       "after": "J5968",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-15T02:20Z",
-      "eta": "2026-12-15T04:20Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-15T02:00Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/codex-J5969 codex/J5969-review",
       "history": [
         {
           "at": "2026-12-15T02:00Z",
@@ -553987,6 +553987,11 @@
           "at": "2026-12-15T02:23Z",
           "by": "codex",
           "what": "step 2 of 3 done: Evidence verified and exact one-word FIX decided; no generation authorised."
+        },
+        {
+          "at": "2026-12-15T02:24Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/codex-J5969 codex/J5969-review"
         }
       ],
       "remaining_action": "Record the decision and queue the bounded preparation follow-up",
@@ -554014,7 +554019,12 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/codex-J5969 codex/J5969-review",
+        "check_at": "2026-12-15T08:24:44+00:00"
+      }
     },
     {
       "id": "J5970",
