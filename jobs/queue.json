@@ -551892,23 +551892,28 @@
           "at": "2026-12-15T00:04Z",
           "by": "codex",
           "what": "step 1 of 3 done: Actual hashes reproduced; registry source_preflight passes; 79 targeted tests and 13 privacy tests passed; local merge b2760cfbd1 committed."
+        },
+        {
+          "at": "2026-12-15T00:06Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Local merge/enrollment complete; PR 2006 CI and privacy dry run pass. Automatic review rejected main push; no retry."
         }
       ],
-      "remaining_action": "Publish and check the committed duration permission before reopening rendering",
+      "remaining_action": "Publish the completed local merge, then reopen Pluto rendering",
       "due": "2026-12-16T12:00:00Z",
       "kind": "chief",
       "plain": "Finish approving the Pluto replacement builder before rendering can resume",
       "progress": {
         "step": 1,
         "of": 3,
-        "at": "2026-12-15T00:04Z",
+        "at": "2026-12-15T00:06Z",
         "by": "codex",
         "plan": [
           "Verify accepted builder and exact inputs",
           "Enroll duration permission and merge",
           "Reopen render job and report"
         ],
-        "note": "Actual hashes reproduced; registry source_preflight passes; 79 targeted tests and 13 privacy tests passed; local merge b"
+        "note": "Local merge/enrollment complete; PR 2006 CI and privacy dry run pass. Automatic review rejected main push; no retry."
       },
       "taskKeys": [
         "OWB:034"
