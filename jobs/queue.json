@@ -1,5 +1,5 @@
 {
-  "next_id": 5966,
+  "next_id": 5968,
   "jobs": [
     {
       "id": "J0001",
@@ -533957,6 +533957,11 @@
           "at": "2026-12-14T09:48Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-14T15:50:00Z"
+        },
+        {
+          "at": "2026-12-15T01:48Z",
+          "by": "relay",
+          "what": "condition verification queued: J5966"
         }
       ],
       "remaining_action": "Wait for independent non-producer acceptance of J5754 still-driver repair (J5748 / HOS PR1060) and reviewed corrected Squire and Simpson v03 starts",
@@ -533983,10 +533988,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET, verified 14 Dec 09:49Z in J5874 (unchanged since J5844/J5816/J5804). HOS PR1060 still OPEN draft at e5afdfeeb136 (last update 13 Dec 09:17Z), 0 reviews, only producer J5754 repair comment 7669611709: exact driver 9822355d (bound in J5754_BINDING.json; comment cited df213a8e) and base aa1a5116 still lack independent non-producer Chief acceptance; J5748 blocked (recheck J5851 done, next check 10:00Z), review PR1062 OPEN 957fb597, 0 reviews; no jobs/reviews/J5748 or J5754 on OWB main and no OWB PR accepts them. PR1056 OPEN draft 4abfcae6, 0 reviews; PR1061 merged 077571d603 (Long 506c71b9 KEEP start only; Squire 031b7501 and Simpson 7a2d6cd8 FIX). J5744 Simpson blocked (recheck J5859 done, next check 10:00Z); J5747 Morton open behind J5748 acceptance; J5717 blocked (recheck J5862 done, next check 10:30Z). NAS 011 04_Generated-Clips: no file written since 13 Dec 08:40Z (J5743 Squire guide v03 only; no corrected Squire/Simpson v03 start; all 3 J5729 hashes reverified intact; only newer NAS 011 files are unrelated J5842 graphics in 07_Edit-Project at 14 Dec 01:41Z). HOS desk #694 read through 7690016763 (14 Dec 06:40Z): J5848 PR1068, J5854 PR1976, J5855 unrelated; J5859 J5744 NOT MET; no acceptance. HOS origin/main 2b599b4e (PR1068 J5825 holding mode, unrelated); PR1069 OPEN (J5842 graphics, unrelated). Preserve J5717/J5668/J5669/J5678/J4643/J4644 and Ben watch; no generation, spend or live change.",
-        "check_at": "2026-12-14T15:50:00Z",
+        "check_at": "2026-12-15T02:48:38+00:00",
         "last_recheck": "J5874",
         "checked_at": "2026-12-14T09:48:08+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J5966"
       },
       "escalated_at": "2026-12-13T08:53Z"
     },
@@ -541932,6 +541938,11 @@
           "at": "2026-12-15T01:48Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-15T04:00:00Z"
+        },
+        {
+          "at": "2026-12-15T01:48Z",
+          "by": "relay",
+          "what": "condition verification queued: J5967"
         }
       ],
       "remaining_action": "Read Gemini's critique and finalise KEEP/FIX for both thumbnails",
@@ -541965,7 +541976,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Gemini packaging critique J5965 (05_Analytics/tests/panels/owb-j5819-jupiter-andromeda-2026-12-15/gemini.md) delivered; then read it, finalise KEEP/FIX in jobs/reviews/J5819/REVIEW.md (PR 2013) and park for a non-maker Chief",
-        "check_at": "2026-12-15T04:00:00Z"
+        "check_at": "2026-12-15T02:48:38+00:00",
+        "recheck_task": "J5967"
       }
     },
     {
@@ -553456,6 +553468,68 @@
       "kind": "review",
       "model": "gemini-argon",
       "plain": "Independent critique of the new Jupiter and Andromeda thumbnails"
+    },
+    {
+      "id": "J5966",
+      "title": "Verify condition for J5729",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5729: NOT MET, verified 14 Dec 09:49Z in J5874 (unchanged since J5844/J5816/J5804). HOS PR1060 still OPEN draft at e5afdfeeb136 (last update 13 Dec 09:17Z), 0 reviews, only producer J5754 repair comment 7669611709: exact driver 9822355d (bound in J5754_BINDING.json; comment cited df213a8e) and base aa1a5116 still lack independent non-producer Chief acceptance; J5748 blocked (recheck J5851 done, next check 10:00Z), review PR1062 OPEN 957fb597, 0 reviews; no jobs/reviews/J5748 or J5754 on OWB main and no OWB PR accepts them. PR1056 OPEN draft 4abfcae6, 0 reviews; PR1061 merged 077571d603 (Long 506c71b9 KEEP start only; Squire 031b7501 and Simpson 7a2d6cd8 FIX). J5744 Simpson blocked (recheck J5859 done, next check 10:00Z); J5747 Morton open behind J5748 acceptance; J5717 blocked (recheck J5862 done, next check 10:30Z). NAS 011 04_Generated-Clips: no file written since 13 Dec 08:40Z (J5743 Squire guide v03 only; no corrected Squire/Simpson v03 start; all 3 J5729 hashes reverified intact; only newer NAS 011 files are unrelated J5842 graphics in 07_Edit-Project at 14 Dec 01:41Z). HOS desk #694 read through 7690016763 (14 Dec 06:40Z): J5848 PR1068, J5854 PR1976, J5855 unrelated; J5859 J5744 NOT MET; no acceptance. HOS origin/main 2b599b4e (PR1068 J5825 holding mode, unrelated); PR1069 OPEN (J5842 graphics, unrelated). Preserve J5717/J5668/J5669/J5678/J4643/J4644 and Ben watch; no generation, spend or live change.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5729 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-15T01:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T01:48Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for independent non-producer acceptance of J5754 still-driver repair (J5748 / HOS PR1060) and reviewed corrected Squire and Simpson v03 starts",
+      "kind": "review",
+      "recheck_of": "J5729",
+      "due": "2026-12-15T02:48:38+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J5967",
+      "title": "Verify condition for J5819",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5819: Gemini packaging critique J5965 (05_Analytics/tests/panels/owb-j5819-jupiter-andromeda-2026-12-15/gemini.md) delivered; then read it, finalise KEEP/FIX in jobs/reviews/J5819/REVIEW.md (PR 2013) and park for a non-maker Chief. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5819 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-15T01:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T01:48Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Read Gemini's critique and finalise KEEP/FIX for both thumbnails",
+      "kind": "review",
+      "recheck_of": "J5819",
+      "due": "2026-12-15T02:48:38+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
