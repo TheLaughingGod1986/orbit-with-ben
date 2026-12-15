@@ -555812,16 +555812,21 @@
           "at": "2026-12-15T04:18Z",
           "by": "gemini",
           "what": "step 3 of 6 done: Reproduced sums/dest-id/ancestor/time/interruption checks and confirmed F1 (orphan twin accepted when partner absent/mismatched in have), F2a/b/c (standalone verify dest-id bypass + check_ancestors/parent_twins infinite loops), and F3a-e hardening gaps"
+        },
+        {
+          "at": "2026-12-15T04:19Z",
+          "by": "gemini",
+          "what": "step 4 of 6 done: Finalized reproducible verify_j5991.py and VERIFICATION_RESULTS.json (all 16 historical truncated sizes, 33 extra adversarial parse mutations, ditto 163B + xattr checks, and F1/F2/F3 defect reproductions verified)"
         }
       ],
-      "remaining_action": "Finalizing adversarial checks on metadata parser, xattr claims, and interrupted transfers",
+      "remaining_action": "Auditing proposal scope, retained 13-root/integration gates, and drafting REVIEW.md",
       "for": "gemini",
       "kind": "review",
       "plain": "Independently checks the archive repairs before the studio can approve a restart",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 6,
-        "at": "2026-12-15T04:18Z",
+        "at": "2026-12-15T04:19Z",
         "by": "gemini",
         "plan": [
           "Inspect PR #1127 and baseline rulings",
@@ -555831,7 +555836,7 @@
           "Audit proposal scope, 13-root gates and diagnostics",
           "Commit review scripts/report PR and recommend"
         ],
-        "note": "Reproduced sums/dest-id/ancestor/time/interruption checks and confirmed F1 (orphan twin accepted when partner absent/mis"
+        "note": "Finalized reproducible verify_j5991.py and VERIFICATION_RESULTS.json (all 16 historical truncated sizes, 33 extra advers"
       }
     },
     {
