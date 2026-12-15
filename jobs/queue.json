@@ -555779,16 +555779,21 @@
           "at": "2026-12-15T04:13Z",
           "by": "gemini",
           "what": "step 1 of 6 done: Inspected PR #1127 (7 files, +902/-0), J5985/J5984/J5987/J4981 baselines; confirmed main-based, green CI, no standing rules edited"
+        },
+        {
+          "at": "2026-12-15T04:14Z",
+          "by": "gemini",
+          "what": "step 2 of 6 done: Reran producer tests from e6affff0: 37/37 unittest OK, 37 passed / 54 subtests pytest OK, J4981 selftest 67/0 OK, 7/7 HASHES.txt matched"
         }
       ],
-      "remaining_action": "Rerunning producer synthetic tests and verifying HASHES.txt from exact PR #1127 head e6affff0",
+      "remaining_action": "Building and running independent adversarial tests for sweep_v03.py and appledouble_v01.py",
       "for": "gemini",
       "kind": "review",
       "plain": "Independently checks the archive repairs before the studio can approve a restart",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 6,
-        "at": "2026-12-15T04:13Z",
+        "at": "2026-12-15T04:14Z",
         "by": "gemini",
         "plan": [
           "Inspect PR #1127 and baseline rulings",
@@ -555798,7 +555803,7 @@
           "Audit proposal scope, 13-root gates and diagnostics",
           "Commit review scripts/report PR and recommend"
         ],
-        "note": "Inspected PR #1127 (7 files, +902/-0), J5985/J5984/J5987/J4981 baselines; confirmed main-based, green CI, no standing ru"
+        "note": "Reran producer tests from e6affff0: 37/37 unittest OK, 37 passed / 54 subtests pytest OK, J4981 selftest 67/0 OK, 7/7 HA"
       }
     },
     {
