@@ -104,6 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5972 | mini | open (after J5969) | – | – | 011 picture · assembly · HOS 011 P4:09a: exact oak correction and offline guarded driver prep | J5969 |
 | J5973 | mini | open | – | – | review · Verify condition for J5969 |  |
 | J5974 | mini | open | – | – | for claudecode · assembly · Publish J5969 via Claude Code after privacy review (f8458a29eb) |  |
+| J5975 | mini | open (after J5964) | – | – | 034 edit · for claudecode · assembly · Pluto Short 5: prepare the authorised observatory replacement within the remaining budget |  |
 
 Recently finished:
 
