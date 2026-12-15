@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6025 | cloud | open | – | – | 011 topic · review · WW2 011 Mustang: record overdue topic and lane re-score | J6023 |
 | J6026 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6033 | mini | open (after J3739) | – | – | for gemini · review · Accidental Inventions Shorts: independent listen to the retaken voice-overs (length 16-19 s) |  |
-| J6042 | any | open (after J6041) | – | – | 011 picture · chief · HOS 011 P3:08b v05: Chief decision on J5946 guide after J6041 review |  |
+| J6042 | any | claimed | codex | 2026-12-15T15:08Z | 011 picture · chief · HOS 011 P3:08b v05: Chief decision on J5946 guide after J6041 review |  |
 
 Recently finished:
 
