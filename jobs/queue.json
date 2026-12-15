@@ -550486,10 +550486,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-15T02:59Z",
+      "eta": "2026-12-15T04:59Z",
       "created_by": "claude",
       "created_at": "2026-12-14T19:53Z",
       "result": "",
@@ -550568,6 +550568,11 @@
           "at": "2026-12-15T02:51Z",
           "by": "claudecode",
           "what": "released: Sweep still running detached: tmux j5926-lane1..4, logs ~/_desk/logs/J5926-lane<N>.log, exit codes ~/_desk/logs/J5926-lane<N>.done (missing = running; never start a second copy). States ~/_desk/J5926/state_lane<N>.json. 02:52Z: 4 moved, 4 copying, J5171/wt errored (rsync mkstempat on ._ sidecar; local kept). Next run after all 4 .done exist: collect states to OWB jobs/reviews/J5926/ (PR), post, finish."
+        },
+        {
+          "at": "2026-12-15T02:59Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Wait for the 4 detached sweep lanes to finish, then collect per-root results into jobs/reviews/J5926",
