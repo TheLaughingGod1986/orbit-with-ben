@@ -1,5 +1,5 @@
 {
-  "next_id": 5970,
+  "next_id": 5971,
   "jobs": [
     {
       "id": "J0001",
@@ -494230,6 +494230,11 @@
           "at": "2026-12-14T18:09Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-15T00:15:00Z"
+        },
+        {
+          "at": "2026-12-15T02:10Z",
+          "by": "relay",
+          "what": "condition verification queued: J5970"
         }
       ],
       "remaining_action": "Complete independent claims clearance (J5783) and picture-cue consolidation (J5784), then elected-Chief final script review",
@@ -494265,10 +494270,11 @@
       "hold": {
         "type": "input",
         "condition": "J5916 verified 14 Dec 18:10Z: NOT MET. WW2 origin/main (68286895) has PR #490/#491/#492 merged (#492 head 0cf77404c8) and only 023 CLAIMS_CHECK_v01-v03; no CLAIMS_CHECK_v04 on main, remote branches, or open WW2 PRs. J5783 (independent v04 changed-line clearance, pinned for=codex while Codex is out of usage until 19 Dec, writer claudecode excluded) remains open, unclaimed, step 0/5. J5784 (picture-cue alignment and consolidation, after J5783) remains open, unclaimed, not started. Remain held for J5783 (rerouting back to gemini as independent facts checker would unblock it while Codex is down), then J5784, then elected-Chief final script review. No lock, merge, VO, spend or stage PASS; retain 30 Dec voice restriction.",
-        "check_at": "2026-12-15T00:15:00Z",
+        "check_at": "2026-12-15T03:10:39+00:00",
         "last_recheck": "J5916",
         "checked_at": "2026-12-14T18:09:32+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J5970"
       }
     },
     {
@@ -553916,6 +553922,37 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J5970",
+      "title": "Verify condition for J5288",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5288: J5916 verified 14 Dec 18:10Z: NOT MET. WW2 origin/main (68286895) has PR #490/#491/#492 merged (#492 head 0cf77404c8) and only 023 CLAIMS_CHECK_v01-v03; no CLAIMS_CHECK_v04 on main, remote branches, or open WW2 PRs. J5783 (independent v04 changed-line clearance, pinned for=codex while Codex is out of usage until 19 Dec, writer claudecode excluded) remains open, unclaimed, step 0/5. J5784 (picture-cue alignment and consolidation, after J5783) remains open, unclaimed, not started. Remain held for J5783 (rerouting back to gemini as independent facts checker would unblock it while Codex is down), then J5784, then elected-Chief final script review. No lock, merge, VO, spend or stage PASS; retain 30 Dec voice restriction.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5288 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-15T02:10Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T02:10Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Complete independent claims clearance (J5783) and picture-cue consolidation (J5784), then elected-Chief final script review",
+      "kind": "review",
+      "recheck_of": "J5288",
+      "due": "2026-12-13T12:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
