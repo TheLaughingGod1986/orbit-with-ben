@@ -551809,9 +551809,14 @@
           "at": "2026-12-14T23:58Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-15T00:00Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Data API 23:58Z: 87 videos, 56 public, 1 scheduled; only diffs vs J5554 = WFg4FpyoEkE and TRkMMfqGez4 went public as scheduled; 10/10 longs chapters PASS; coolcosmos.ipac.caltech.edu source URL returns 503 (was 200)"
         }
       ],
-      "remaining_action": "Read HOS listings via Data API (delta vs J5554)",
+      "remaining_action": "Studio 9460 read of 22 videos running (tmux J5947-studio)",
       "kind": "listing",
       "backlog": "hos-live-listing-fixes",
       "rerouted_from": {
@@ -551823,16 +551828,17 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-14T23:58Z",
+        "at": "2026-12-15T00:00Z",
         "by": "claudecode",
         "plan": [
           "Data API read + analysis",
           "Studio 9460 read",
           "Compare vs J5554 + channel audit",
           "Report and close"
-        ]
+        ],
+        "note": "Data API 23:58Z: 87 videos, 56 public, 1 scheduled; only diffs vs J5554 = WFg4FpyoEkE and TRkMMfqGez4 went public as sch"
       },
       "taskKeys": [
         "HOS:099"
