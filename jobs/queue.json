@@ -559064,17 +559064,22 @@
           "at": "2026-12-15T09:50Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-15T09:53Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: vo_check norm now spells out decimals, percent, currency, degrees and day-month dates on both sides; 3 new tests (positive + negative), test_vo_check.py 13/13 OK"
         }
       ],
-      "remaining_action": "Reading the Chief ruling and vo_check.py",
+      "remaining_action": "Re-running the repaired checker on the seven v01 takes (tmux J6032-rerun)",
       "due": "2026-12-17T18:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Fixes the voice-over checker so it stops flagging spoken numbers and dates, then re-checks the Accidental Inventions narration",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-15T09:50Z",
+        "at": "2026-12-15T09:53Z",
         "by": "claudecode",
         "plan": [
           "Read ruling + checker",
@@ -559082,7 +559087,8 @@
           "Re-run on seven takes",
           "Record result on J3739/status",
           "HOS PR + report"
-        ]
+        ],
+        "note": "vo_check norm now spells out decimals, percent, currency, degrees and day-month dates on both sides; 3 new tests (positi"
       },
       "taskKeys": [
         "HOS:137"
