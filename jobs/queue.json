@@ -553713,9 +553713,14 @@
           "at": "2026-12-15T01:58Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-15T01:59Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: mkprompts_v07.py portable (repo-relative v06 + --nas-root); PROMPTS_v07 df2e7061, full prompt 4ee514e5, suffix 1c0ad477, lock ca602071; --check rebuild OK"
         }
       ],
-      "remaining_action": "Building portable v07 prompt script with the J5962 wording",
+      "remaining_action": "Writing CHECKS_v07 with exact hashes, slot references and oak leaves restored",
       "kind": "review",
       "plain": "Correct the monument close-up instructions before any picture is made",
       "rerouted_from": {
@@ -553727,16 +553732,17 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-15T01:58Z",
+        "at": "2026-12-15T01:59Z",
         "by": "claudecode",
         "plan": [
           "Build portable v07 prompt script",
           "Regenerate manifest and checks",
           "Draft HOS PR",
           "Queue independent Chief review"
-        ]
+        ],
+        "note": "mkprompts_v07.py portable (repo-relative v06 + --nas-root); PROMPTS_v07 df2e7061, full prompt 4ee514e5, suffix 1c0ad477,"
       },
       "taskKeys": [
         "HOS:011"
