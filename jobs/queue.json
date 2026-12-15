@@ -559612,9 +559612,14 @@
           "at": "2026-12-15T12:02Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T12:02Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Waiting for a recorded Chief 6/6 score decision (rename or re-score) for WW2:017 Pearl Harbor before narration spend",
+      "remaining_action": "Checking whether WW2:017 has a 6/6 Chief score decision",
       "kind": "review",
       "recheck_of": "J3559",
       "mini_only": true,
@@ -559633,8 +559638,11 @@
         "of": 3,
         "at": "2026-12-15T12:02Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J3559 history",
+          "Check re-score and 6/6 decision",
+          "Record wait or reopen"
+        ]
       }
     },
     {
