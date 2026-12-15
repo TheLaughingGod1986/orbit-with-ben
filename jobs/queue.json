@@ -562171,9 +562171,14 @@
           "at": "2026-12-15T16:36Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-15T16:39Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: v07 kit built: R3 blocking relabel (reverse-hash asserted), R4 gaze drop 2 px, folded-corner compress (26 px gap kept); 2-of-2 identical guides c1593c58/5a32857b"
         }
       ],
-      "remaining_action": "Copy the J6056 v06 kit into a v07 correction worktree",
+      "remaining_action": "Run full verifier and fix remaining hypothesis wording",
       "kind": "review",
       "plain": "Correct the surgery picture plan before another review",
       "rerouted_from": {
@@ -562185,16 +562190,17 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-15T16:36Z",
+        "at": "2026-12-15T16:39Z",
         "by": "claudecode",
         "plan": [
           "Copy J6056 kit to v07",
           "Apply R1-R4 + advisories",
           "Rebuild twice, hash, verify",
           "Evidence PR + report"
-        ]
+        ],
+        "note": "v07 kit built: R3 blocking relabel (reverse-hash asserted), R4 gaze drop 2 px, folded-corner compress (26 px gap kept); "
       },
       "taskKeys": [
         "HOS:011"
