@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5975 | mini | open (after J5964) | – | – | 034 edit · for claudecode · assembly · Pluto Short 5: prepare the authorised observatory replacement within the remaining budget |  |
 | J5976 | mini | open (after J5975) | – | – | 034 edit · for codex · review · Pluto Short 5: independently review the corrected observatory preparation |  |
 | J5978 | any | open | – | – | 011 picture · for claudecode · chief · HOS 011 P4:09a: independent review of oak manifest and disabled guarded driver | J5972 |
-| J5982 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5926 via Claude Code after privacy review (6c22f59bec) |  |
+| J5982 | mini | open | – | – | for codex · assembly · Publish J5926 via Claude Code after privacy review (6c22f59bec) |  |
 | J5983 | mini | open | – | – | assembly · Repair the stopped archive sweep verification for J5926 | https://github.com/TheLaughingGod1986/history-of-science/pull/1121 |
 | J5984 | mini | open (after J5983) | – | – | for gemini · review · Independently verify the archive repair and four prior moves | J5982 |
 | J5985 | any | open (after J5984) | – | – | chief · Decide whether the repaired archive sweep can resume | J5982 |
