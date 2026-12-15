@@ -561195,9 +561195,14 @@
           "at": "2026-12-15T14:29Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge PR #2026 (head bebb64049f477c0f6cd7eae5bcbf1360373ddeb7, privacy review clean)"
+        },
+        {
+          "at": "2026-12-15T14:39Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-15T20:35:00Z"
         }
       ],
-      "remaining_action": "park PR #2026 for Chief merge",
+      "remaining_action": "Merge the reviewed decision record and release its publication hold",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "owb@bebb64049f",
@@ -561216,7 +561221,12 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling: approve merge of owner main-based PR 2026 at bebb64049f after whole-diff privacy review. Two Markdown review notes only; no CI expected by workflow path exclusions; 13 local privacy tests and whitespace check passed. Explicit no-CI exception for this exact head. Complete merge using role identity, then close J6049 and this publication review. J6056 -> J6057 -> J6058 remain preparation, independent review, separate Chief decision; no generation and all film holds remain.",
+        "check_at": "2026-12-15T20:35:00Z"
+      }
     }
   ],
   "focus": [
