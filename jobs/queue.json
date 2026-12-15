@@ -1,5 +1,5 @@
 {
-  "next_id": 5977,
+  "next_id": 5978,
   "jobs": [
     {
       "id": "J0001",
@@ -495736,6 +495736,11 @@
           "at": "2026-12-15T02:31Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-15T04:30:00Z"
+        },
+        {
+          "at": "2026-12-15T02:32Z",
+          "by": "relay",
+          "what": "condition verification queued: J5977"
         }
       ],
       "remaining_action": "Wait for corrected telescope preparation, independent acceptance and Chief registry merge",
@@ -495760,7 +495765,8 @@
       "hold": {
         "type": "dependency",
         "condition": "J5964 ruling confirms FIX: no qualifying observatory replacement exists. Corrected preparation J5975 must return a qualifying exact successor head; independent non-producer J5976 must ACCEPT with review path/hash; elected Chief must separately review and locally merge registry entry. Only then may render resume. Original three-asset/20-active-minute observatory budget is cumulative, no reset; all master gates and independent final review and Ben watch remain.",
-        "check_at": "2026-12-15T04:30:00Z"
+        "check_at": "2026-12-15T03:32:54+00:00",
+        "recheck_task": "J5977"
       }
     },
     {
@@ -554371,6 +554377,37 @@
       "for": "codex",
       "kind": "review",
       "plain": "Checks the replacement telescope shot before the Pluto Short can be rendered"
+    },
+    {
+      "id": "J5977",
+      "title": "Verify condition for J5302",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5302: J5964 ruling confirms FIX: no qualifying observatory replacement exists. Corrected preparation J5975 must return a qualifying exact successor head; independent non-producer J5976 must ACCEPT with review path/hash; elected Chief must separately review and locally merge registry entry. Only then may render resume. Original three-asset/20-active-minute observatory budget is cumulative, no reset; all master gates and independent final review and Ben watch remain.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5302 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-15T02:32Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T02:32Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for corrected telescope preparation, independent acceptance and Chief registry merge",
+      "kind": "review",
+      "recheck_of": "J5302",
+      "due": "2026-12-15T03:32:54+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
