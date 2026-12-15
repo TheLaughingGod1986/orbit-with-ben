@@ -564223,9 +564223,14 @@
           "at": "2026-12-15T23:04Z",
           "by": "codex",
           "what": "step 0 of 3 done: Film identified as 018; browser currently shows HOS, so verifying channel before reading figures."
+        },
+        {
+          "at": "2026-12-15T23:05Z",
+          "by": "codex",
+          "what": "step 0 of 3 done: Port 9224 resolves to HOS; FOH channel explicitly denied permission and is absent from account switcher. No FOH numbers or pinned status available."
         }
       ],
-      "remaining_action": "Opening the correct Field Order History channel in Studio",
+      "remaining_action": "Waiting for Field Order History Studio access before reading its launch figures",
       "due": "2026-12-16T01:01:00Z",
       "kind": "studio",
       "launch": "YR4Hbvg5-iw@6",
@@ -564233,14 +564238,14 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-15T23:04Z",
+        "at": "2026-12-15T23:05Z",
         "by": "codex",
         "plan": [
           "Check live setup",
           "Read Studio figures",
           "Record and judge"
         ],
-        "note": "Film identified as 018; browser currently shows HOS, so verifying channel before reading figures."
+        "note": "Port 9224 resolves to HOS; FOH channel explicitly denied permission and is absent from account switcher. No FOH numbers "
       },
       "taskKeys": [
         "WW2:018"
