@@ -112,6 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6053 | any | open | – | – | HOS:011 picture · chief · Merge review: J6046 Chief review PR #2025 | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2025 |
 | J6056 | any | open (after J6049) | – | – | 011 picture · review · HOS 011 P3:08b v06 offline composition correction proposal |  |
 | J6057 | any | open (after J6056) | – | – | 011 picture · review · HOS 011 P3:08b v06 independent offline proposal review |  |
+| J6058 | any | open (after J6057) | – | – | 011 picture · chief · HOS 011 P3:08b v06 offline proposal Chief decision |  |
 
 Recently finished:
 
