@@ -1,5 +1,5 @@
 {
-  "next_id": 5983,
+  "next_id": 5984,
   "jobs": [
     {
       "id": "J0001",
@@ -555003,6 +555003,35 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J5983",
+      "title": "Repair the stopped archive sweep verification for J5926",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief follow-up from J5982: HOS PR #1121 merged as evidence only at 12210587903b58886eb7277e9eb8fd62cc5ef89c. J5926 remains stopped under its existing ruling. Build a versioned repair proposal for the archive sweep; do not run it on real roots or remove/copy any production file. Read HOS jobs/reviews/J5926/* and jobs/reviews/J4981/RULING.md, roots_r2.json and r2_preflight.py; original helper is ~/_desk/J5926/sweep.py (hash c1ae1296b2588249cd1ef51da0af79f05b0b43075f7d36ade378b3ce18b67926).\nFix retries so every attempt repeats current usage, preservation and destination guards; no retry after STOP. Prove strict final inventory and SHA256SUMS equality including symlink targets. Test unexpected AppleDouble entries (including fake magic), changed source, partial copies, failed retry, symlink ancestors, missing mount, file-only rows and interrupted runs. Do not silently exempt sidecars. Either demonstrate metadata-free copies in synthetic fixtures or propose a precise separately reviewed amendment for existing destinations; current STOP rules remain binding until Chief accepts it. Never overwrite/delete/merge NAS data, never use git -C or worktree remove on orphan roots. No spend. Deliver code, tests and exact continuation plan as a HOS PR; retain all original records. Mark preparation complete only, no cleanup PASS. Independent review and Chief decision follow before J5926 resumes.\n",
+      "ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1121",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-15T03:20Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T03:20Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Build and test a strict archive verification repair without moving real files",
+      "kind": "assembly",
+      "plain": "Repairs the checks used to archive old History of Science working copies"
     }
   ],
   "focus": [
