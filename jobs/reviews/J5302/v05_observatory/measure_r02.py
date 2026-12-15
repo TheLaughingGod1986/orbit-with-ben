@@ -2,7 +2,7 @@
 import json, subprocess, sys
 from pathlib import Path
 import numpy as np
-sys.path.insert(0, '/Users/benjaminoats/YouTube/orbit-with-ben/scripts')
+sys.path.insert(0, str(Path(__file__).resolve().parents[3] / 'scripts'))
 import polish_gate as pg
 src, cropx, start, out = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), Path(sys.argv[4])
 VF = (f"select='gte(n\\,{start})',setpts=N/30/TB,scale=3413:1920:flags=lanczos,"
