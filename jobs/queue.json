@@ -557469,9 +557469,14 @@
           "at": "2026-12-15T06:48Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /private/tmp/J6012-work codex/J6012-dated-read"
+        },
+        {
+          "at": "2026-12-15T07:20Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-15T08:00:00Z"
         }
       ],
-      "remaining_action": "Publishing the attempted read record and recording the Studio input hold",
+      "remaining_action": "Verify the existing Mosquito Studio read has been imported and reviewed",
       "due": "2026-12-14T17:00:31Z",
       "kind": "studio",
       "plain": "Read how De Havilland Mosquito: Why It Was Made of Wood performed in its first two days",
@@ -557491,9 +557496,9 @@
         "WW2:006"
       ],
       "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /private/tmp/J6012-work codex/J6012-dated-read",
-        "check_at": "2026-12-15T12:48:53+00:00"
+        "type": "dependency",
+        "condition": "Chief J6017 KEEP: PR 2021 merged at 934b062488e2c4c2c506892bbcb954c66194e3c8 as an attempted read only. J5226 PR 2002 already contains dated 12-13 Dec Pacific Studio evidence and is held until 07:30Z for import. Verify its successful strict import and Chief-reviewed main record at 08:00Z before releasing J6012; preserve valid metrics, never replace them with this failed attempt. If evidence still incomplete, retry only via the configured browser after CHANNEL_ID verification, without account switching or sign-in. J6013 remains dependent on completed evidence.",
+        "check_at": "2026-12-15T08:00:00Z"
       }
     },
     {
