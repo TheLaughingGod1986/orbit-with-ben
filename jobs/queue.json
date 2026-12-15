@@ -552371,16 +552371,21 @@
           "at": "2026-12-15T00:37Z",
           "by": "claudecode",
           "what": "step 0 of 5 done: Fresh job; J5931 kit is the base"
+        },
+        {
+          "at": "2026-12-15T00:38Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: Kit ready: J5931 driver config-only (16/19 fns identical, the 3 differing only in filenames); dry run OK, prompt ae18a64c, guide e20b07f6, 3-chip order asserted"
         }
       ],
-      "remaining_action": "Building the v06 single-row kit from the J5931 driver",
+      "remaining_action": "Upload the v05 guide with no Create, then one zero-credit Create",
       "for": "claudecode",
       "kind": "image",
       "plain": "Create the corrected anaesthesia monument close-up from the approved layout guide",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-15T00:37Z",
+        "at": "2026-12-15T00:38Z",
         "by": "claudecode",
         "plan": [
           "Build v06 kit from J5931 driver",
@@ -552389,7 +552394,7 @@
           "NAS save + attribution checks",
           "Draft HOS PR + review job"
         ],
-        "note": "Fresh job; J5931 kit is the base"
+        "note": "Kit ready: J5931 driver config-only (16/19 fns identical, the 3 differing only in filenames); dry run OK, prompt ae18a64"
       },
       "taskKeys": [
         "HOS:011"
