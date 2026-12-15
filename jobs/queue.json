@@ -550593,9 +550593,14 @@
           "at": "2026-12-15T03:03Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /private/tmp/J5926-hos codex/J5926-stale-readers"
+        },
+        {
+          "at": "2026-12-15T03:21Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-16T01:00:00Z"
         }
       ],
-      "remaining_action": "Repair and independently review the archive verification before removing more local copies",
+      "remaining_action": "Await the repaired verifier, independent archive checks and explicit Chief restart decision",
       "kind": "assembly",
       "plain": "Moves old leftover copies of History of Science scripts off the Mac mini into the NAS archive overnight, checking every file",
       "mini_only": true,
@@ -550613,9 +550618,9 @@
         "note": "Stopped all four cleanup controllers: final comparison silently ignored unexpected AppleDouble entries contrary to accep"
       },
       "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /private/tmp/J5926-hos codex/J5926-stale-readers",
-        "check_at": "2026-12-15T09:03:39+00:00"
+        "type": "dependency",
+        "condition": "J5982 accepted publication only: HOS PR 1121 merged at 12210587903b. Archive STOP remains. J5983 repair, J5984 independent verification of repair and four prior moves, then J5985 explicit Chief acceptance required before restart. No further local removal or NAS changes.",
+        "check_at": "2026-12-16T01:00:00Z"
       }
     },
     {
