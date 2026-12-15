@@ -554677,17 +554677,22 @@
           "at": "2026-12-15T04:57Z",
           "by": "claudecode",
           "what": "step 2 of 4 done: Corrected budget: search 04:54-04:57Z (~4 min), 1 asset. Candidate 1 qualifies: ESO uhd_yb_paranal_02 'Auxiliary Telescope at work at Paranal' (ESO/B. Tafreshi, CC BY 4.0), sha 78865c99; src frames 0-66, scale 0.889 (no upscale), static crop x=1600; bare floor 0/67 fail, min std 32.06, min edge .0669. Search stopped."
+        },
+        {
+          "at": "2026-12-15T05:04Z",
+          "by": "claudecode",
+          "what": "step 4 of 4 done: PR #2015 head 4dde93ff: v05 cuts 42c2d260, decl dd3b4194 (unchanged); bare 0/67, composite 0/67 fail"
         }
       ],
-      "remaining_action": "Build the v05 R02 candidate, recompute declaration/cut hashes, open successor PR",
+      "remaining_action": "Independent non-producer enrolment review of PR #2015",
       "due": "2026-12-16T12:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Finds a suitable moving telescope shot for the Pluto Short",
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-15T04:57Z",
+        "at": "2026-12-15T05:04Z",
         "by": "claudecode",
         "plan": [
           "Reconcile observatory budget log",
@@ -554695,7 +554700,7 @@
           "Build R02 candidate + hashes",
           "Open successor PR and hand off"
         ],
-        "note": "Corrected budget: search 04:54-04:57Z (~4 min), 1 asset. Candidate 1 qualifies: ESO uhd_yb_paranal_02 'Auxiliary Telesco"
+        "note": "PR #2015 head 4dde93ff: v05 cuts 42c2d260, decl dd3b4194 (unchanged); bare 0/67, composite 0/67 fail"
       },
       "taskKeys": [
         "OWB:034"
