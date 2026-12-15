@@ -561028,13 +561028,13 @@
       "stage": "picture",
       "after": "J6049",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-15T14:55Z",
-      "eta": "2026-12-15T16:55Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-15T14:23Z",
-      "result": "",
+      "result": "HOS 011 P3:08b v06 offline composition correction proposal published on main-based HOS PR #1141 (head 44d2290ad31971913ccbbe6b19cbd1f08492f903, 8 files under jobs/reviews/J6056/, 0 media). Proposes 3-image pure-guide-assisted isolation withholding full-scene P3:08a v02 a2172c31 from v06 Flow inputs (preserved untouched on NAS as continuity/likeness benchmark; residual Criterion-6 likeness-drift risk explicitly flagged as automatic FIX), deterministic pure-PIL guide (clean 090fcf37, labelled d7153fe0, 0 gap px, 26 px collar skin gap, 2.986 min adult gallery ratio), PROMPTS_v06.json (b874fd13, resolved prompt 97e2d22c, 6424 chars), verbatim locks (a1757a7c, 36833657, f64f0247, 15a9bea3, window 0.00-7.64 s, taped=0), rejected v05 6d7e26f1 added to never_attach. verify_proposal_v06.py ALL CHECKS PASS. HOS desk #694 (#7739556878) and OWB thread posted. 0 Creates, 0 attachments, 0 NAS writes, 0 credits / GBP 0. Ready for J6057 independent non-producer review (model family != gemini) and J6058 Chief decision; all holds intact.",
       "history": [
         {
           "at": "2026-12-15T14:23Z",
@@ -561080,6 +561080,11 @@
           "at": "2026-12-15T15:10Z",
           "by": "gemini",
           "what": "step 5 of 5 done: Published main-based HOS PR #1141 at 44d2290a (8 files under jobs/reviews/J6056/, 0 media), posted HOS desk #694 (#7739556878) and OWB studio thread report; 0 Creates, 0 credits, GBP 0"
+        },
+        {
+          "at": "2026-12-15T15:10Z",
+          "by": "gemini",
+          "what": "done: HOS 011 P3:08b v06 offline composition correction proposal published on main-based HOS PR #1141 (head 44d2290ad31971913ccbbe6b19cbd1f08492f903, 8 files under jobs/reviews/J6056/, 0 media). Proposes 3-image pure-guide-assisted isolation withholding full-scene P3:08a v02 a2172c31 from v06 Flow inputs (preserved untouched on NAS as continuity/likeness benchmark; residual Criterion-6 likeness-drift risk explicitly flagged as automatic FIX), deterministic pure-PIL guide (clean 090fcf37, labelled d7153fe0, 0 gap px, 26 px collar skin gap, 2.986 min adult gallery ratio), PROMPTS_v06.json (b874fd13, resolved prompt 97e2d22c, 6424 chars), verbatim locks (a1757a7c, 36833657, f64f0247, 15a9bea3, window 0.00-7.64 s, taped=0), rejected v05 6d7e26f1 added to never_attach. verify_proposal_v06.py ALL CHECKS PASS. HOS desk #694 (#7739556878) and OWB thread posted. 0 Creates, 0 attachments, 0 NAS writes, 0 credits / GBP 0. Ready for J6057 independent non-producer review (model family != gemini) and J6058 Chief decision; all holds intact."
         }
       ],
       "remaining_action": "Completed offline proposal PR #1141 and posted reports",
