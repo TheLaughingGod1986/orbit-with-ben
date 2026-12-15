@@ -563622,13 +563622,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-15T20:07Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-15T20:05Z",
-      "result": "parked for Chief: J6013 condition MET. PR #2002 (head 24351709e11f2a241ffa2ac341b39d324c9f6196) merged 2026-12-15T19:45:55Z as 72d4f8f0bd; origin/main channels/ww2/05_Analytics/READS.md, board.json, and studio_read.json carry Mosquito 48h read (50 impr / 2% CTR, 12-13 Dec PT). Recheck recorded on J6013 (0ba2f152d6). Read-only £0 gates valid; worker reopen refused (Chief only). Chief run: jobs.py reopen J6013 with evidence note so rules review can run, then close J6087.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-15T20:05Z",
@@ -563669,6 +563669,11 @@
           "at": "2026-12-15T20:10Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: J6013 condition MET. PR #2002 (head 24351709e11f2a241ffa2ac341b39d324c9f6196) merged 2026-12-15T19:45:55Z as 72d4f8f0bd; origin/main channels/ww2/05_Analytics/READS.md, board.json, and studio_read.json carry Mosquito 48h read (50 impr / 2% CTR, 12-13 Dec PT). Recheck recorded on J6013 (0ba2f152d6). Read-only £0 gates valid; worker reopen refused (Chief only). Chief run: jobs.py reopen J6013 with evidence note so rules review can run, then close J6087."
+        },
+        {
+          "at": "2026-12-15T20:23Z",
+          "by": "codex",
+          "what": "reopened: Chief accepts verified condition MET; J6013 released with evidence and concrete rules-review follow-up. Claiming only this verification to record completion."
         }
       ],
       "remaining_action": "Post report on studio thread and park J6087 for Chief reopen of J6013",
@@ -563684,18 +563689,6 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 2,
-        "of": 3,
-        "at": "2026-12-15T20:10Z",
-        "by": "gemini",
-        "plan": [
-          "Verify PR #2002 merge and origin/main analytics",
-          "Record J6013 hold verification and park reopen for Chief",
-          "Report on studio thread"
-        ],
-        "note": "Recorded J6087 MET verification on J6013 hold; worker cannot run jobs.py reopen (Chief only)"
-      },
       "taskKeys": [
         "WW2:006"
       ]
