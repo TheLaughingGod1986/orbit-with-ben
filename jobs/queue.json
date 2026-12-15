@@ -550273,10 +550273,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-15T01:34Z",
+      "eta": "2026-12-15T03:34Z",
       "created_by": "claude",
       "created_at": "2026-12-14T19:53Z",
       "result": "",
@@ -550315,6 +550315,11 @@
           "at": "2026-12-15T01:19Z",
           "by": "claudecode",
           "what": "released: RUNNING detached: tmux j5926-lane1..4 (sweep ~/_desk/J5926/sweep.py, 14 dir roots in 4 lanes, last start 04:55Z), logs ~/_desk/logs/J5926-lane<N>.log, exit codes ~/_desk/logs/J5926-lane<N>.done, per-lane state ~/_desk/J5926/state_lane<N>.json; parked rows in ~/_desk/J5926/state.json. Do NOT start a second copy. Next run: when all 4 .done exist, collect states into OWB jobs/reviews/J5926/ (PR), post, finish. Parked for Chief so far: J5151 + MiniWork scratch file-only rows (NAS copies byte-correct but macOS AppleDouble ._ sidecars make the ruled dest resume STOP; local kept) and ~/_desk/J5133/wt (copy interrupted at ~95 MB; partial NAS copy left; local kept). NFS copy ~45 min/root."
+        },
+        {
+          "at": "2026-12-15T01:34Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Copying the first worktree root (J5133/wt) to the NAS, then starting the rest detached",
