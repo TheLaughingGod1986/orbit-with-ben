@@ -495991,9 +495991,14 @@
           "at": "2026-12-15T19:12Z",
           "by": "relay",
           "what": "condition verification queued: J6085"
+        },
+        {
+          "at": "2026-12-15T19:19Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-15T20:12:15Z"
         }
       ],
-      "remaining_action": "Wait for corrected telescope preparation, independent acceptance and Chief registry merge",
+      "remaining_action": "Obtain independent credited telescope review, verified source placement and Chief registry merge before rendering",
       "kind": "assembly",
       "plain": "Repairing the ending and number graphic in the Pluto Short",
       "taskKeys": [
@@ -496014,12 +496019,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "NOT MET at 11:12Z (J6036): J5999 done 10:10Z with corrected credited successor PR #2015 head b2d8066997a0550e097c11805f6161c45b48c11b (still OPEN; candidate note jobs/reviews/J5302/v05b_eso_credit/CANDIDATE_R02_CREDIT.md). Independent re-review J6000 is still open and unclaimed: no jobs/reviews/J6000, no review PR, no ACCEPT. No Chief registry merge. Original condition stands: J6000 must return an independent non-producer ACCEPT on exact head b2d80669 with review path/hash; elected Chief must separately review and locally merge the registry entry; only then may render resume. Three-asset/20-active-minute observatory budget cumulative, no reset; all master gates, independent final review and Ben watch remain.",
-        "check_at": "2026-12-15T20:12:15+00:00",
-        "last_recheck": "J6036",
-        "checked_at": "2026-12-15T11:09:55+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6085"
+        "condition": "NOT MET at 19:20Z (J6085): J5999 is done; live PR #2015 is OPEN at unchanged b2d8066997a0550e097c11805f6161c45b48c11b, based on main, with no reviews/comments. J6000 remains open and unclaimed; no review file, review PR or independent ACCEPT found. Main registry still contains v03 only; no credited v05 enrolment or Chief merge. J5999 candidate also requires separately scoped checksum-verified canonical source placement before enrolment. Resume only after exact-head independent non-producer ACCEPT with actual review path/hash, including required bounded moving-video evidence, source placement, and separately reviewed local Chief registry merge. Preserve cumulative three-asset/20-active-minute budget, all master gates, independent final review and Ben watch.",
+        "check_at": "2026-12-15T20:12:15Z",
+        "last_recheck": "J6085",
+        "checked_at": "2026-12-15T19:19:08+00:00",
+        "checked_by": "codex"
       }
     },
     {
