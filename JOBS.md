@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5969 | mini | blocked | codex | – | 011 picture · review · Review HOS 011 P4:09a prep correction v07 (J5968, HOS PR #1118): independent non-producer | J5968 |
 | J5972 | mini | open (after J5969) | – | – | 011 picture · assembly · HOS 011 P4:09a: exact oak correction and offline guarded driver prep | J5969 |
 | J5973 | mini | open | – | – | review · Verify condition for J5969 |  |
-| J5974 | mini | claimed | claudecode | 2026-12-15T03:02Z | for claudecode · assembly · Publish J5969 via Claude Code after privacy review (f8458a29eb) |  |
+| J5974 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5969 via Claude Code after privacy review (f8458a29eb) |  |
 | J5975 | mini | open (after J5964) | – | – | 034 edit · for claudecode · assembly · Pluto Short 5: prepare the authorised observatory replacement within the remaining budget |  |
 | J5976 | mini | open (after J5975) | – | – | 034 edit · for codex · review · Pluto Short 5: independently review the corrected observatory preparation |  |
 | J5977 | mini | open | – | – | review · Verify condition for J5302 |  |
