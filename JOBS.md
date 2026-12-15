@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537, J5956.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -100,13 +100,13 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5924 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 final Ether Dome descendant start P3:08b v01 (from accepted P3:06b v02 + P3:08a v02) | J5920 |
 | J5926 | mini | claimed | claudecode | 2026-12-15T03:03Z | assembly · Archive the 17 stale History of Science reader copies to the NAS in the night window (Round-2 manifest) |  |
 | J5938 | mini | blocked | gemini | – | studio · OWB sleep film (13q4_EoLEN4): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5936 Step 2) | J5936 |
-| J5956 | mini | claimed | codex | 2026-12-15T03:14Z | 011 picture · for codex · review · Review HOS 011 P4:09a v06 still (J5953, HOS PR #1113): independent non-producer | J5953 |
 | J5957 | mini | blocked | macbook-2 | – | 034 edit · for claudecode · assembly · Pluto Short 5: prepare the v04 cut list (drop the low-detail hold, number graphic from 4.70 s) and its new enrolment |  |
 | J5959 | mini | open (after J5956) | – | – | 011 picture · review · HOS 011 P4:09a: prepare continuity close-up prompt from accepted P4:08a | J5956 |
 
 Recently finished:
 
 - J5958 done: Pluto Short 5: independent review of the v04 enrolment (FIX: independent review at 0d78256d24 / PR #2009. Exact digests and 23.667 s band reproduce, but 13 retained R02 composite frames fail both polish floors; incidental R02 metadata also violates literal unchanged-row requirement. J5957 reopened for bounded existing-asset R02 preparation under review scope. J5302 remains blocked from production. No render, enrolment, NAS write, spend or merge.)
+- J5956 done: Review HOS 011 P4:09a v06 still (J5953, HOS PR #1113): independent non-producer (Chief FIX: P4:09a v06 c1b1d304 rejected on knee criterion 4; no reuse. Review #1114 and definitive ruling #1115 merged. J5959 after J5956 prepares continuity close-up from accepted P4:08a, zero Creates/credits; independent review before separate generation. Producer #1113 and stage/Ben holds preserved. Full HOS checks ALL CHECKS PASS.)
 - J5955 done: J5932 publication via Claude Code (Published J5932 Chief review via the authorised PR route (scripts/safe_pr_merge.py, role-identity local merge, plain non-force push; no GitHub merge API, no retry of Codex's rejected HEAD:main push). Privacy review: whole diff = 2 files (jobs/reviews/J5932/CHIEF_REVIEW.md, GUIDE_DECISION.json), 0 media, 0 emails/secrets, 0 personal identities; the only NAS path has precedent in 49 HOS main review files. PR #1112 head bf03306a, checks tests/no-media/no-desk-close green. GitHub main readback: refs/heads/main = 333c9f49e7202eb81fa06085a06febc99f114da2, PR #1112 MERGED 2026-12-15T00:49:34Z, tree 2da14387 identical to Codex local merge bad88db4. Desk ruling 7718905089. Next: Chief releases J5953 (held pending publication).)
 - J5954 cancelled: Publish finished J5932 guide review via Claude Code ()
 - J5953 done: HOS 011 P4:09a v06: one zero-credit still from accepted J5932 guide (1 zero-credit Create (9980->9980, 0 retries): P4_09a_still_v06 c1b1d304 on NAS J5953_guided_stills_v06 (sha ok); attribution ok; HOS draft PR #1113; producer look FIX #4 (left knee high); independent review J5956 queued, no KEEP)
@@ -115,4 +115,3 @@ Recently finished:
 - J5950 done: Verify condition for J5948 (J5948 hold NOT MET: codex/j5948-enroll local head 19fafbd0b4 not pushed (origin/PR #2006 head b2760cfbd1, checks green, open). Recorded wait --type input --recheck J5950, check 04:10Z. Publish belongs to open job J5951; then Chief merge #2006 + reopen/done J5948.)
 - J5949 done: Verify condition for J5302 (J5302 hold NOT MET: origin/main (3afa524416) studio/terminal_loop_durations.json authorizations empty ({}); PR #1946 (01f355b81d) and PR #2006 (origin b2760cfbd1, local 19fafbd0b4) OPEN/unmerged; J5948 blocked awaiting J5951 (claimed by claudecode) publish and Chief merge. Recorded wait --type input --recheck J5949 --check-at 2026-12-15T04:15:00Z; J5302 kept blocked with original 3-step plan intact. Reported on #99.)
 - J5948 done: Pluto replacement: enroll accepted exact-cut duration and locally merge builder (J5951 Chief ACCEPT: PR #2006 merged as 427164120c after exact-head, privacy, Rules check, 79-test and source_preflight verification. J5302 reopened at 2/3 with original plan for rendering and independent master review. Edit remains blocked on that work; no media PASS.)
-- J5947 done: Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) (done)
