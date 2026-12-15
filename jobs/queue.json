@@ -554619,6 +554619,11 @@
           "at": "2026-12-15T09:02Z",
           "by": "relay",
           "what": "condition verification queued: J6024"
+        },
+        {
+          "at": "2026-12-15T09:10Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-15T15:10:00Z"
         }
       ],
       "remaining_action": "Obtain independent review and separate acceptance of the delivered offline repair",
@@ -554641,13 +554646,12 @@
         "HOS:011"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "J6009 delivered HOS draft PR1133 at 2e55b5732dcca9113954ebcc47afe7e368aa079f, still OPEN and unmerged. J6010 independent non-producer review and J6011 separate Chief acceptance/publication remain open. J6008 FIX remains in force; J5972 incomplete. No arming or Create authority.",
-        "check_at": "2026-12-15T10:02:57+00:00",
-        "last_recheck": "J6014",
-        "checked_at": "2026-12-15T06:54:48+00:00",
-        "checked_by": "codex",
-        "recheck_task": "J6024"
+        "type": "input",
+        "condition": "MET (J6024, 09:12Z): every part of the recorded dependency is now satisfied. PR1133 at 2e55b573 MERGED 07:14Z (merge 6a8c6e28); J6010 independent Gemini review done ACCEPT (PR1134 merged b839cbb7); J6011 Chief acceptance done ACCEPT, PR1135 merged at 690b5190, an ancestor of HOS origin/main. J5972's remaining action (independent review + separate acceptance) is complete. Chief to reopen/close J5972; any one-attempt Create authorisation stays a separate Chief job (none granted). Zero Creates/credits.",
+        "check_at": "2026-12-15T15:10:00Z",
+        "last_recheck": "J6024",
+        "checked_at": "2026-12-15T09:10:55+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
