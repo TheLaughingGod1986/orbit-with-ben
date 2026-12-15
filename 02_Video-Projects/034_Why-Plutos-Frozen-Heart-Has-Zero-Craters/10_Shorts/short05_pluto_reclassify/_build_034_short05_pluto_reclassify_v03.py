@@ -291,6 +291,10 @@ def build_exact_contract(film: Path, pool: dict[str, Path], locked: dict[str, Pa
             src_str = str(pool[src_name])
             up = 1.8
             framing = {"offset": shot["offset"], **copy.deepcopy(FRAMING_V2)}
+        elif kind == "native_observatory":
+            src_str = str(pool[src_name])
+            up = R02_OBS_UPSCALE
+            framing = copy.deepcopy(R02_OBS_FRAMING)
         elif kind == "native_strip_part1":
             src_str = str(pool[src_name])
             up = 1.8
@@ -879,6 +883,8 @@ def protected_paths(film: Path, pool: dict[str, Path], locked: dict[str, Path]) 
 def run_prepare_enrollment(film: Path, out: Path) -> dict:
     """Bounded enrollment preparation into a NEW local scratch directory. Zero NAS writes."""
     pool = resolve_pool(film)
+    if R02_OBS_SOURCE is not None:
+        pool[R02_OBS_NAME] = R02_OBS_SOURCE
     locked = verify_locked_inputs(film, pool)
     cuts, decl_unsigned, pool_meta = build_exact_contract(film, pool, locked)
     decl_sha = loop.contract_digest(decl_unsigned)
@@ -1229,10 +1235,39 @@ def configure_v04_preparation() -> None:
     assert sum(s["frames"] for s in SHOT_PLAN) == TOTAL_FRAMES
 
 
+R02_OBS_NAME = "uhd_yb_paranal_02.mp4"
+R02_OBS_SHA = "78865c9938744449f9af1fdf6c7fdb8780ffe944f1f25f19db4af48b7be00937"
+R02_OBS_UPSCALE = round(1920 / 2160, 6)  # 0.888889: downscale only
+R02_OBS_FILTER = "setpts=N/30/TB,scale=3413:1920:flags=lanczos,crop=1080:1920:1600:0,setsar=1/1,fps=30"
+R02_OBS_FRAMING = {
+    "offset": 0.0, "source_frames": [0, 66], "source_fps": 25, "retime": "consecutive native frames at 30 fps (1.2x time-lapse)",
+    "scaled": [3413, 1920], "crop_x": 1600, "crop_y": 0, "output": [1080, 1920], "filter": R02_OBS_FILTER,
+}
+R02_OBS_SOURCE: Path | None = None
+
+
+def configure_v05_preparation(r02_source: Path) -> None:
+    """J5975: v04 plus the observatory R02 replacement (ESO/B. Tafreshi, CC BY 4.0); prep only."""
+    global STEM, AUTH_KEY, R02_OBS_SOURCE
+    configure_v04_preparation()
+    STEM = AUTH_KEY = "034_short05_pluto_reclassify_v05"
+    src = r02_source.resolve(strict=True)
+    if loop.digest(src) != R02_OBS_SHA:
+        raise RuntimeError("R02 observatory source hash mismatch")
+    R02_OBS_SOURCE = src
+    r02 = next(s for s in SHOT_PLAN if s["row"] == "R02")
+    r02.clear()
+    r02.update(row="R02", frames=67, kind="native_observatory", source_name=R02_OBS_NAME, video=True, offset=0.0,
+               title="Auxiliary Telescope at work at Paranal (ESO/B. Tafreshi, CC BY 4.0)",
+               note="ESO uhd_yb_paranal_02 native time-lapse, source frames 0-66 retimed 25->30 fps, static downscale crop x=1600; observation behind 'after astronomers found similar worlds'; credit ESO/B. Tafreshi.")
+    assert sum(s["frames"] for s in SHOT_PLAN) == TOTAL_FRAMES
+
+
 def main() -> None:
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--mode", choices=("prepare-enrollment", "render"), required=True)
-    p.add_argument("--cut-version", choices=("v03", "v04"), default="v03",
+    p.add_argument("--r02-source", type=Path, help="v05 only: local ESO uhd_yb_paranal_02.mp4")
+    p.add_argument("--cut-version", choices=("v03", "v04", "v05"), default="v03",
                    help="v04 is Chief option 1 enrollment preparation only (J5957)")
     p.add_argument("--film", type=Path, required=True)
     p.add_argument("--out", type=Path, help="New local scratch dir (required for prepare-enrollment)")
@@ -1242,6 +1277,10 @@ def main() -> None:
         if args.mode != "prepare-enrollment":
             p.error("v04 is preparation only; independent enrollment review required")
         configure_v04_preparation()
+    if args.cut_version == "v05":
+        if args.mode != "prepare-enrollment" or args.r02_source is None:
+            p.error("v05 is preparation only and needs --r02-source")
+        configure_v05_preparation(args.r02_source)
     film = args.film.resolve(strict=True)
     if args.mode == "prepare-enrollment":
         if args.out is None:

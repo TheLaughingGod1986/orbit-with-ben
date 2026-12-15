@@ -22,8 +22,18 @@ A real time-lapse of ESO VLT Auxiliary Telescope 4 at Paranal working under the 
 ## Phone check (stills only)
 `R02_crop_frames_0_66_phone.jpg` shows frames 0 and 66 at 270x480. The telescope dome and the Milky Way are recognisable at phone size. These are stills only: this session has no moving-video input, so **native motion has not been seen** and must be confirmed by a reviewer with demonstrated moving-video input.
 
-## Still to do (next producer step)
-1. Builder `--cut-version v05`: v04 plus this R02 row (kind native_observatory, upscale 0.889, framing above). Unchanged: R01/R08 loop, R03 4.70-9.30 s, number frames 242/271, title 9.50 s, 710 frames, audio and captions.
-2. Recompute the fresh declaration and cut digests. The cut digest covers the resolved source path, and the film pool is on the NAS (`resolve_pool` only accepts files inside the film). Placing this file in the pool is a NAS write, which the brief forbids. The next step must use a non-NAS source path recorded in the contract, or the Chief must scope the pool placement.
-3. Bounded composite floor sample with captions, using the v03 caption chunks. Then source_preflight, reuse (including the 026 cross-film use) and a contract-delta check.
-4. Write the credit "ESO/B. Tafreshi" into the R02 credit or description, following the channel's credit rules.
+## Composite floor, every frame
+67/67 frames measured: the R02 recipe plus the master's `noise=alls=3:allf=t` grain plus the builder's own v03 caption chunks in this window ("after astronomers", "found similar", "worlds in the"; "reclassify Pluto" ends at 2.58 s). **0 failed**. Min std 34.70, min edge 0.0720. Data: `R02_COMPOSITE_FLOOR.json`. Script: `composite_r02.py`. This window has no hook or title (the hook ends at 2.20 s; the title starts at 9.50 s).
+
+## v05 enrolment candidate (prep only, fresh scratch, no render, no NAS write)
+- Builder: `_build_034_short05_pluto_reclassify_v03.py --mode prepare-enrollment --cut-version v05 --r02-source <ESO file> --film <film> --out <fresh scratch>`. v05 is v04 with only R02 replaced (kind `native_observatory`). It refuses render mode and checks the source sha.
+- Key `034_short05_pluto_reclassify_v05`. **declaration_sha256 `dd3b41947f4d238062bd44dd8cc1684f49324718103c96334a1627a7bbc772ef`**: unchanged from v04, because the terminal-loop declaration covers only the R01/R08 flyby loop and cut index 7. **cuts_sha256 `42c2d260767ccb2f4283f4981dd8650e83c4bcf4303189770ea8db6487a20680`**.
+- source_preflight: eligible_cut 7. Reuse failures on the full cuts: 0. R01 hook and grain MAE 4.9431/1.8670, R08 grain MAE 0.1844/0.2920 (limit 8).
+- Contract delta against v04 `cuts_v04_enrollment.json`: 8 rows each. Only R02 differs (source, upscale, framing, note). Frame boundaries: R01 0-74, R02 74-141, R03 141-279, R04 279-366, R05 366-477, R06 477-588, R07 588-692, R08 692-710. So R03 runs 4.70-9.30 s, the number onsets stay at 242/271 inside R03, the title stays at 9.50 s, and the total is 710. The audio, words and caption inputs are the locked hashes that `verify_locked_inputs` checks. The declaration equals v04 after normalising the film path.
+- Run on the Mini with the film read-only from the NAS studio-live store. Outputs went to fresh `J5975-prep-02` on MiniWork scratch. `J5975-prep-01` stopped before writing any output, because the first framing had no `offset` key; that was fixed.
+
+## Open points for the independent reviewer and Chief
+1. **Source path in the cut digest.** The R02 `source` in `cuts_v05_enrollment.json` is the local MiniWork scratch copy, because the film pool is on the NAS and the brief forbids a NAS write. If J5302 later places the file in the film pool, the cuts digest must be recomputed for that path before registry enrolment.
+2. **Moving-video check.** The producer had stills and measurements only. Native motion, phone recognisability in motion, and whether a 1.2x time-lapse reads honestly must be confirmed by a reviewer with demonstrated moving-video input.
+3. **Credit.** "ESO/B. Tafreshi" must be on screen or in the description, following the channel credit rules and ESO's terms.
+4. **Cross-film reuse.** The same ESO clip was used as night-sky fill in OWB 026. The reviewer should check this against the channel's reuse rules.
