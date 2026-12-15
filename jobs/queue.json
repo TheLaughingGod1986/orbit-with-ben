@@ -559042,13 +559042,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-15T09:50Z",
-      "eta": "2026-12-15T11:50Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-15T09:48Z",
-      "result": "",
+      "result": "vo_check repaired (decimals/percent/currency/degrees/day-month dates both sides, 13/13 tests incl. negatives); final re-run: Parts 02-05 PASS, Part 01 only accepted Åke -> J6027 conditional VO PASS Parts 01-05 v01 took effect; status vo done with hashes; recorded in J3739_RUN.md + RERUN_vo_check.md; Shorts still >19 s (J3739/J6033). PR not merged (Chief).",
       "history": [
         {
           "at": "2026-12-15T09:48Z",
@@ -559079,6 +559079,11 @@
           "at": "2026-12-15T09:59Z",
           "by": "claudecode",
           "what": "step 4 of 5 done: HOS PR #1136 open: checker repair + RERUN_vo_check.md; Parts 01-05 VO PASS took effect, vo stage done with hashes"
+        },
+        {
+          "at": "2026-12-15T10:02Z",
+          "by": "claudecode",
+          "what": "done: vo_check repaired (decimals/percent/currency/degrees/day-month dates both sides, 13/13 tests incl. negatives); final re-run: Parts 02-05 PASS, Part 01 only accepted Åke -> J6027 conditional VO PASS Parts 01-05 v01 took effect; status vo done with hashes; recorded in J3739_RUN.md + RERUN_vo_check.md; Shorts still >19 s (J3739/J6033). PR not merged (Chief)."
         }
       ],
       "remaining_action": "Report on the HOS desk",
@@ -559102,7 +559107,8 @@
       },
       "taskKeys": [
         "HOS:137"
-      ]
+      ],
+      "done_ref": "history-of-science#1136"
     },
     {
       "id": "J6033",
