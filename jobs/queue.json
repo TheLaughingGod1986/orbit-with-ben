@@ -1,5 +1,5 @@
 {
-  "next_id": 6010,
+  "next_id": 6011,
   "jobs": [
     {
       "id": "J0001",
@@ -557140,6 +557140,36 @@
       "remaining_action": "Correct the disabled driver and prove failure paths with offline tests",
       "kind": "assembly",
       "plain": "Fix the safety check that sets aside an unverified surgery image"
+    },
+    {
+      "id": "J6010",
+      "title": "HOS 011: independently check oak attribution quarantine repair",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent non-producer review of J6009 correction, against J6008 and independent J5978. Rerun existing and fault-injection tests at exact published head; verify every post-Create attribution/navigation/balance exception quarantines an existing saved still or fails closed while preserving it and records STOP, no success receipt, no overwrite and no retry/second Create. Verify LIVE_AUTHORIZED=False, environment cannot arm, unchanged oak-only manifests/input hashes/order and retained accounting/lineage guards. No browser, attachment, Create, NAS write, credit, stage PASS, upload or schedule. Deliver reproducible findings in a PR, exact hashes, ACCEPT or FIX recommendation. Producer cannot review its own correction. Acceptance by a separate currently elected non-producer Chief remains required; J5972 stays held.\n",
+      "ref": "J6008",
+      "film": "011",
+      "stage": "picture",
+      "after": "J6009",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-15T06:37Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T06:37Z",
+          "by": "codex",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Rerun offline failure tests on the published correction",
+      "for": "gemini",
+      "kind": "review",
+      "plain": "Independently check the repair that sets aside unverified surgery images"
     }
   ],
   "focus": [
