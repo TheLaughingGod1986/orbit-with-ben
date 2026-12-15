@@ -554718,13 +554718,13 @@
       "stage": "picture",
       "after": "J5969",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-15T15:21Z",
-      "eta": "2026-12-15T17:21Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-15T02:23Z",
-      "result": "",
+      "result": "Closed after Chief reopen. Oak correction v08 + offline guarded driver (Codex, PR1120) carried byte-identical into repaired PR1133, independently reviewed by J6010 (PR1134, ACCEPT) and accepted by Chief J6011 (PR1135 merged 690b5190 on HOS main); all three rechecked MERGED at 15:2xZ. Stacked prep PRs #1116/#1118/#1120 still open as superseded evidence (closing them is Chief's call). Offline preparation only: zero Creates, attachments, credits, GBP 0; any one-attempt Create needs a separate Chief authorisation. J6067 publication handoff is a separate job.",
       "history": [
         {
           "at": "2026-12-15T02:23Z",
@@ -554820,6 +554820,11 @@
           "at": "2026-12-15T15:22Z",
           "by": "claudecode",
           "what": "step 4 of 4 done: Rechecked at claim: HOS PR1133/1134/1135 MERGED (690b5190 on main), J6010 review + J6011 acceptance done; nothing left but closing. Offline prep only, no Create authority."
+        },
+        {
+          "at": "2026-12-15T15:22Z",
+          "by": "claudecode",
+          "what": "done: Closed after Chief reopen. Oak correction v08 + offline guarded driver (Codex, PR1120) carried byte-identical into repaired PR1133, independently reviewed by J6010 (PR1134, ACCEPT) and accepted by Chief J6011 (PR1135 merged 690b5190 on HOS main); all three rechecked MERGED at 15:2xZ. Stacked prep PRs #1116/#1118/#1120 still open as superseded evidence (closing them is Chief's call). Offline preparation only: zero Creates, attachments, credits, GBP 0; any one-attempt Create needs a separate Chief authorisation. J6067 publication handoff is a separate job."
         }
       ],
       "remaining_action": "None; offline preparation complete under the published J6011 acceptance",
@@ -554840,7 +554845,8 @@
           "Publish draft and independent review"
         ],
         "note": "Rechecked at claim: HOS PR1133/1134/1135 MERGED (690b5190 on main), J6010 review + J6011 acceptance done; nothing left b"
-      }
+      },
+      "done_ref": "690b5190"
     },
     {
       "id": "J5973",
