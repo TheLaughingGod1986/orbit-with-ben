@@ -475464,13 +475464,13 @@
       "stage": "",
       "after": "",
       "eta_min": 90,
-      "status": "blocked",
+      "status": "open",
       "by": "",
       "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-07T12:10Z",
-      "result": "Waiting for: a retention curve in Studio for B-29 or St Nazaire",
+      "result": "",
       "history": [
         {
           "at": "2026-12-07T12:10Z",
@@ -475531,19 +475531,16 @@
           "at": "2026-12-15T10:22Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-15T16:20:00Z"
+        },
+        {
+          "at": "2026-12-15T11:51Z",
+          "by": "codex",
+          "what": "reopened: Elected Chief hold release, claimed thread #7733861699 (Re 7709076283). Independently parsed latest J6034 evidence ~/_desk/J6034/curves_2026-12-15T1020.json sha256 2d50bfa804a6c14cd798e8966a84b1938e9d399d62ec0e7605372ade79b3481f: B-29 RqYjADxvJy8 100 valid retention points, control qfc6EBStOfo 100, St Nazaire aW1cF9DPcY8 zero. Either-film condition MET. Resume B-29 read-only analysis under original brief; St Nazaire remains deferred pending its curve. No live changes or spend authorized."
         }
       ],
       "remaining_action": "Chief to reopen: retention curve now exists for B-29; run the drop-off read",
       "due": "2026-12-11T18:00:00Z",
-      "kind": "review",
-      "hold": {
-        "type": "input",
-        "condition": "MET (J6034, claudecode, 15 Dec 10:2xZ; fourth check after J5915/J5930/J5971): Analytics API (WW2, 1 Nov-15 Dec) still returns a 100-point audienceWatchRatio curve for B-29 RqYjADxvJy8 (20 views, avg 5:17, 22.2%). St Nazaire aW1cF9DPcY8 still 0 rows (14 views, 28.7%). Control qfc6EBStOfo 100 rows, same token. Brief needs a curve for either film, so the B-29 read can start; St Nazaire waits. Evidence ~/_desk/J6034/curves_2026-12-15T1020.json. Chief to run: jobs.py reopen J5066 (reopen is Chief-only); further rechecks add nothing until then.",
-        "check_at": "2026-12-15T16:20:00Z",
-        "last_recheck": "J6034",
-        "checked_at": "2026-12-15T10:22:09+00:00",
-        "checked_by": "claudecode"
-      }
+      "kind": "review"
     },
     {
       "id": "J5067",
