@@ -550583,16 +550583,21 @@
           "at": "2026-12-15T03:01Z",
           "by": "codex",
           "what": "step 2 of 4 done: Existing detached sweep found in job history. No second copy started; checking its state files and completion receipts. Restoring the existing four-step plan."
+        },
+        {
+          "at": "2026-12-15T03:03Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: Stopped all four cleanup controllers: final comparison silently ignored unexpected AppleDouble entries contrary to accepted guard. Completion codes 143 are intentional stops, not success. Four prior moves recorded; thirteen roots remain locally. Evidence commit 6c22f59b in /private/tmp/J5926-hos. Publication push rejected; handoff follows."
         }
       ],
-      "remaining_action": "Waiting for the four running archive lanes to finish",
+      "remaining_action": "Repair and independently review the archive verification before removing more local copies",
       "kind": "assembly",
       "plain": "Moves old leftover copies of History of Science scripts off the Mac mini into the NAS archive overnight, checking every file",
       "mini_only": true,
       "progress": {
         "step": 2,
         "of": 4,
-        "at": "2026-12-15T03:01Z",
+        "at": "2026-12-15T03:03Z",
         "by": "codex",
         "plan": [
           "Prepare guarded sweep",
@@ -550600,7 +550605,7 @@
           "Verify final per-root results",
           "Record results and handover"
         ],
-        "note": "Existing detached sweep found in job history. No second copy started; checking its state files and completion receipts. "
+        "note": "Stopped all four cleanup controllers: final comparison silently ignored unexpected AppleDouble entries contrary to accep"
       }
     },
     {
