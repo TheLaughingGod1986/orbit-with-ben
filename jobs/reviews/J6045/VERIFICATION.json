@@ -1,0 +1,40 @@
+{
+  "baseline_sha256": "9822355d569126256d01c4eaeb92f7f2c22f6c893e18830322aa49e3d8cc44ad",
+  "driver_sha256": "fde9a3b84a467e3f9cb06ef8745f0f79e951796b62621f5cdb0793a70521e03f",
+  "guards": {
+    "_sync_dir": true,
+    "_sync_fd": true,
+    "durable_new_file": true,
+    "ensure_durable_dir": true,
+    "gated_create": true,
+    "now": true,
+    "patch_settle": true,
+    "persist_pre_create": true,
+    "recovery_check": true,
+    "setup_paths": true,
+    "sha": true,
+    "stage_prior": true,
+    "tag": true
+  },
+  "receipt_files": {
+    "P3_08b.attempt.json": "cbce213c0ca5e540fcadcf8936e5770723d66c49cfe581be7df02ec7b10ed77e",
+    "P3_08b.pre_ids.json": "f440828c3361f59f4b112141253eb4ff50dc8927ea14146ab7531bce6c2d17bb",
+    "PLAN.json": "dc1c46708735298180058054b70ee79ff9e400d573e0d6a7a3031d259c2bcc78",
+    "dry_run.log": "5fed8d6a43e69e108827ce61f39b1c9e86d3297dd61c49a8fef7f434612c7176",
+    "probe_after_guard_stop.json": "a8301f69e391d1822d8f701c4ef02089961a3991fa923675a0f8b75230ac4a3e",
+    "run_submit.done": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+    "run_submit.log": "e319beda3b39815e359fa86c68100fc5d7e6701eb473220ca4628dac6166b1e2"
+  },
+  "checks": {
+    "baseline_accepted": true,
+    "guards_13_unchanged": true,
+    "prompt_matches": true,
+    "no_precreate_receipts": true,
+    "only_uploaded_guide": true,
+    "counts_consistent": true,
+    "probe_zero": true,
+    "failure_before_gate": true,
+    "base_unchanged": true
+  },
+  "base_sha256": "aa1a51166be7b09e5a9a5034741a1e98438e755ba5375d28f1394fc07202d1ec"
+}
