@@ -561253,10 +561253,10 @@
       "stage": "picture",
       "after": "J6057",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-15T16:28Z",
+      "eta": "2026-12-15T18:28Z",
       "created_by": "codex",
       "created_at": "2026-12-15T14:24Z",
       "result": "",
@@ -561270,13 +561270,26 @@
           "at": "2026-12-15T15:25Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-15T16:28Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "HOS 011 P3:08b v06 offline proposal Chief decision",
       "kind": "chief",
       "plain": "Decide whether the revised surgery picture plan is ready for a separately approved attempt",
       "escalated_at": "2026-12-15T15:25Z",
-      "urgent": 4
+      "urgent": 4,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-15T16:28Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6059",
