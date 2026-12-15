@@ -100,7 +100,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5961 | mini | blocked | codex | – | 034 edit · for codex · review · Pluto Short 5: independently review the replacement observatory shot and enrolment |  |
 | J5964 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5961 via Claude Code after privacy review (2a913bf7a4) |  |
 | J5972 | mini | open (after J5969) | – | – | 011 picture · assembly · HOS 011 P4:09a: exact oak correction and offline guarded driver prep | J5969 |
-| J5973 | mini | open | – | – | review · Verify condition for J5969 |  |
 | J5975 | mini | open (after J5964) | – | – | 034 edit · for claudecode · assembly · Pluto Short 5: prepare the authorised observatory replacement within the remaining budget |  |
 | J5976 | mini | open (after J5975) | – | – | 034 edit · for codex · review · Pluto Short 5: independently review the corrected observatory preparation |  |
 | J5977 | mini | open | – | – | review · Verify condition for J5302 |  |
@@ -108,6 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 Recently finished:
 
 - J5974 done: Publish J5969 via Claude Code after privacy review (f8458a29eb) (Chief review ACCEPT publication: owner PR 1119 exact head f8458a29eb, full 42-line diff privacy-clean, required CI green; role-identity merge 2d55819131c8aed1a170667f7eed7efd1b866f57 confirmed MERGED on main. Existing J5969 oak-only FIX stands. Close J5969 publication hold and release dependent J5972 offline prep; no Create or film-stage PASS.)
+- J5973 cancelled: Verify condition for J5969 ()
 - J5971 done: Verify condition for J5066 (done)
 - J5970 done: Verify condition for J5288 (done)
 - J5969 done: Review HOS 011 P4:09a prep correction v07 (J5968, HOS PR #1118): independent non-producer (Existing oak-only FIX ruling published and checked by elected Chief in J5974: HOS PR 1119 MERGED as 2d55819131c8aed1a170667f7eed7efd1b866f57. Follow-up J5972 after J5969 is ready for offline correction and guarded driver preparation, then independent non-producer review. No Create, still KEEP or stage PASS; all production and Ben-watch holds and PRs 1113/1116/1118 unchanged.)
@@ -116,4 +116,3 @@ Recently finished:
 - J5966 done: Verify condition for J5729 (done)
 - J5965 done: Packaging panel (gemini): J5819 Jupiter and Andromeda thumbnail B candidates (done)
 - J5963 done: Verify condition for J5961 (UNMET: J5961 commit 2a913bf7a4 on codex/J5961-review (/Volumes/MiniWork/scratch/J5961-review, clean) is not on origin or in any PR; publication job J5964 is still open for claudecode. Kept J5961 blocked with updated dependency wait (--recheck J5963, check_at 2026-12-15T02:50:00Z). No push, upload, spend, schedule or approval change.)
-- J5962 done: Review HOS 011 P4:09a continuity prompt prep (J5959, HOS PR #1116): independent non-producer (FIX recorded and merged: HOS PR 1117 a0663502, desk 7720474676. Independent review reproduced hashes and viewed all three NAS inputs. C1 continuity lock accepted; C2 framing-only suffix and C5 explicit octagonal capital required, autumn oak leaves retained. J5968 after J5962 corrects prep and queues independent review. Producer PRs 1113/1116 stay open; generation and all production/Ben-watch holds unchanged. check_all.sh 011 and CI passed; zero Creates/credits.)
