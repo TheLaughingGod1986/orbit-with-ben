@@ -292,7 +292,8 @@ def build_exact_contract(film: Path, pool: dict[str, Path], locked: dict[str, Pa
             up = 1.8
             framing = {"offset": shot["offset"], **copy.deepcopy(FRAMING_V2)}
         elif kind == "native_observatory":
-            src_str = str(pool[src_name])
+            # J5999: the cut binds the canonical film-pool path, not the local read copy.
+            src_str = str(film / R02_OBS_FINAL_REL)
             up = R02_OBS_UPSCALE
             framing = copy.deepcopy(R02_OBS_FRAMING)
         elif kind == "native_strip_part1":
@@ -918,6 +919,9 @@ def run_prepare_enrollment(film: Path, out: Path) -> dict:
 
     cuts_for_qa = copy.deepcopy(cuts)
     next(c for c in cuts_for_qa if c["row"] == "R03")["source"] = str(r03_mp4)
+    if R02_OBS_SOURCE is not None:
+        # Read the hash-verified local copy in place of the not-yet-placed canonical path.
+        next(c for c in cuts_for_qa if c["row"] == "R02")["source"] = str(R02_OBS_SOURCE)
     qa_identities = {k: loop.digest(Path(c["source"]).resolve(strict=True)) for k, c in enumerate(cuts_for_qa)}
     reuse = qa.reuse_checks(cuts_for_qa, intentional_return=len(cuts) - 1, identities=qa_identities)
     reuse_fails = {k: f for k, (f, _) in reuse.items() if f}
@@ -974,6 +978,15 @@ def run_prepare_enrollment(film: Path, out: Path) -> dict:
     for k in ("source", "vo", "words", "prescription"):
         redacted_decl[k]["path"] = redact_path(redacted_decl[k]["path"], film)
 
+    r02_credit_info = None
+    if R02_OBS_SOURCE is not None:
+        r02_credit_info = dict(make_credit(out / "credit_r02.png"))
+        r02_credit_info.update(
+            canonical_source=redact_path(str(film / R02_OBS_FINAL_REL), film),
+            read_copy_sha256=loop.digest(R02_OBS_SOURCE),
+            canonical_source_present=(film / R02_OBS_FINAL_REL).exists(),
+        )
+
     candidate = {
         "status": "ENROLLMENT CANDIDATE ONLY; NOT ENROLLED OR APPROVED; NO PRODUCTION MASTER RENDERED",
         "authorization_key": AUTH_KEY,
@@ -1008,6 +1021,7 @@ def run_prepare_enrollment(film: Path, out: Path) -> dict:
             "overlay_and_grain_correspondence_mae": overlay_mae,
         },
         "r03_composited_graphic": r03_report,
+        "r02_credit": r02_credit_info,
         "hook": hook_info,
         "corrected_metadata_fields": {
             "e1_noun": {"word": "Pluto", "onset_s": 1.88, "end_s": 2.36, "limit_s": 2.5, "pass": True},
@@ -1097,6 +1111,10 @@ def run_render(film: Path, scratch: Path) -> None:
         elif kind == "native_strip_part2":
             assert r02_rendered
             # Included contiguously inside r02_strip (91 frames = 67 + 24)
+        elif kind == "native_observatory":
+            p = scratch / f"piece_{i:02d}_r02_obs.mp4"
+            render_observatory_r02(film / R02_OBS_FINAL_REL, shot["frames"], p)
+            pieces.append(p)
         elif kind == "teach_kuiper_v03":
             teach_report = render_kuiper_v03(shot["frames"], r03_dest, pool, sample_dir=None)
             pieces.append(r03_dest)
@@ -1127,6 +1145,9 @@ def run_render(film: Path, scratch: Path) -> None:
             st = max(HOOK_END, c["s"])
             if c["e"] - st >= 0.18:
                 overlays.append((cap_png, round(st, 2), c["e"], "none"))
+    if any(s["kind"] == "native_observatory" for s in SHOT_PLAN):
+        make_credit(scratch / "credit_r02.png")
+        overlays.append((scratch / "credit_r02.png", R02_CREDIT["start_frame"] / FPS, R02_CREDIT["end_frame_excl"] / FPS, "none"))
 
     inputs = ["-y", "-v", "error", "-i", str(pic)]
     fc = ["[0:v]noise=alls=3:allf=t[base]"]
@@ -1244,6 +1265,42 @@ R02_OBS_FRAMING = {
     "scaled": [3413, 1920], "crop_x": 1600, "crop_y": 0, "output": [1080, 1920], "filter": R02_OBS_FILTER,
 }
 R02_OBS_SOURCE: Path | None = None
+# J5999 final supported source path (relative to the film), chosen before digests. Same pool folder as every
+# other R02-R08 source. Placing the file there is a separately scoped NAS job; the copy must hash to R02_OBS_SHA.
+R02_OBS_FINAL_REL = "07_Edit-Project/harvest_v01/matched/uhd_yb_paranal_02.mp4"
+# J5976 one-off Chief exception: full readable ESO credit throughout R02 (timeline frames 74-140), top-left sky,
+# clear of captions (y >= 1316), Shorts controls (right rail, bottom, top bar) and the telescope (dome top ~y 690).
+R02_CREDIT = {
+    "text": "ESO/B. Tafreshi", "font": "Arial Bold", "font_px": 50, "fill": [255, 255, 255, 255],
+    "stroke_px": 4, "stroke_fill": [16, 26, 46, 255], "x": 64, "y": 300,
+    "start_frame": 74, "end_frame_excl": 141, "position": "top-left sky, static, no fade",
+}
+R02_OBS_FRAMING["credit"] = R02_CREDIT
+
+
+def make_credit(dest: Path) -> dict:
+    """Render the R02 ESO credit layer (transparent 1080x1920 PNG) and return its exact box."""
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    f = ImageFont.truetype(FONT_BOLD, R02_CREDIT["font_px"])
+    xy = (R02_CREDIT["x"], R02_CREDIT["y"])
+    d.text(xy, R02_CREDIT["text"], font=f, fill=tuple(R02_CREDIT["fill"]),
+           stroke_width=R02_CREDIT["stroke_px"], stroke_fill=tuple(R02_CREDIT["stroke_fill"]))
+    im.save(dest)
+    bb = list(d.textbbox(xy, R02_CREDIT["text"], font=f, stroke_width=R02_CREDIT["stroke_px"]))
+    return {"text": R02_CREDIT["text"], "bbox": bb, "cap_height_px": bb[3] - bb[1],
+            "png_sha256": hashlib.sha256(dest.read_bytes()).hexdigest()}
+
+
+def render_observatory_r02(src: Path, frames_n: int, dest: Path) -> None:
+    if loop.digest(src) != R02_OBS_SHA:
+        raise RuntimeError(f"R02 observatory source hash mismatch at {src}")
+    run([
+        "ffmpeg", "-nostdin", "-y", "-v", "error", "-i", str(src),
+        "-vf", R02_OBS_FILTER, "-frames:v", str(frames_n), "-an",
+        "-c:v", "libx264", "-preset", "fast", "-crf", "15",
+        "-pix_fmt", "yuv420p", "-video_track_timescale", "30000", str(dest),
+    ])
 
 
 def configure_v05_preparation(r02_source: Path) -> None:
@@ -1266,7 +1323,7 @@ def configure_v05_preparation(r02_source: Path) -> None:
 def main() -> None:
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--mode", choices=("prepare-enrollment", "render"), required=True)
-    p.add_argument("--r02-source", type=Path, help="v05 only: local ESO uhd_yb_paranal_02.mp4")
+    p.add_argument("--r02-source", type=Path, help="v05 only: hash-verified local read copy of ESO uhd_yb_paranal_02.mp4 (the cut binds <film>/" + R02_OBS_FINAL_REL + ")")
     p.add_argument("--cut-version", choices=("v03", "v04", "v05"), default="v03",
                    help="v04 is Chief option 1 enrollment preparation only (J5957)")
     p.add_argument("--film", type=Path, required=True)

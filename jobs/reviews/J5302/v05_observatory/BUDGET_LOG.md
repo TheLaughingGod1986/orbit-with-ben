@@ -19,3 +19,6 @@ Budget (Chief ruling a7568fe811, jobs/reviews/J5957/CHIEF_RULING.md): 3 distinct
 ## Running total (closed)
 - Search 04:54Z-04:57Z, about 4 active minutes. 1 distinct asset examined in depth. It qualified on the bare floor, so the search stopped (first qualifying candidate). Budget used: 1 of 3 assets, about 4 of 20 minutes. No further searching.
 - Path to the asset: OWB 026 Nearest Star pool_v03.json (id uhd_yb_paranal_02, ESO, CC BY 4.0, used as night-sky fill in 026). The 026 local pool copy is gone, so the file was re-fetched from ESO's official CDN (free, no account, no spend).
+
+## J5999 (claudecode, 15 Dec 2026): credit + source-path correction
+- No search and no new asset. The same uhd_yb_paranal_02 copy was used (sha verified). The cumulative total stays at 1 of 3 assets and about 4 of 20 active minutes. Not reset.
