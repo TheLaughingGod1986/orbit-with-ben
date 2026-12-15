@@ -552163,13 +552163,25 @@
           "at": "2026-12-15T00:19Z",
           "by": "codex",
           "what": "reopened: Chief ACCEPT recorded: PR #2006 exact head 19fafbd0b4 is MERGED as 427164120c after current authority, privacy, required checks, 79 tests and actual source_preflight verification. Reopening only to close this completed publication review; J5948 and J5302 continuation follows."
+        },
+        {
+          "at": "2026-12-15T00:20Z",
+          "by": "codex",
+          "what": "rerouted to codex: Assigned Chief review completed; publication already merged. Route to elected Codex only for recording final review closure."
         }
       ],
       "remaining_action": "Chief merges the pull request",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "publish_key": "owb@19fafbd0b4",
-      "mini_only": true
+      "mini_only": true,
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "open",
+        "by": ""
+      }
     }
   ],
   "focus": [
