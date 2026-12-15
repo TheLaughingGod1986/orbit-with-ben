@@ -104,10 +104,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5976 | mini | open (after J5975) | – | – | 034 edit · for codex · review · Pluto Short 5: independently review the corrected observatory preparation |  |
 | J5978 | any | blocked | codex | – | 011 picture · for claudecode · chief · HOS 011 P4:09a: independent review of oak manifest and disabled guarded driver | J5972 |
 | J5989 | mini | blocked | codex | – | for codex · assembly · J5988: revise J5983 sweep proposal for paired provenance metadata | https://github.com/TheLaughingGod1986/history-of-science/pull/1122 |
-| J5994 | any | claimed | gemini | 2026-12-15T06:26Z | for gemini · review · Independent review of paired-provenance archive revision | https://github.com/TheLaughingGod1986/history-of-science/pull/1128 |
 
 Recently finished:
 
+- J5994 done: Independent review of paired-provenance archive revision (done)
 - J5993 cancelled: Independent review of paired-provenance archive revision ()
 - J5992 done: Independently verify revised archive checks and metadata proposal (done)
 - J5991 done: Fix archive checksum enforcement and propose strict NFS metadata handling (HOS PR #1127 (main-based, head e6affff01701254037b3edfb20633c846f8c4e63, CI green; jobs/reviews/J5991 only): sweep_v03.py requires SHA256SUMS + exact typed inventory, binds dest basename to archive_destination_id before any write, rechecks ancestors before makedirs/copy/sums, controller timeout capped by 06:00 UTC hard stop + latest-start cutoff + sanitized diagnostics, failed copy = terminal STOP (retry only as new invocation on matching subset). appledouble_v01.py strict provenance-twin parser incl. parent-dir twins; builder byte-matches NAS twin ed495ce4. Exact proposed amendment text in REVIEW.md, NOT IN FORCE. xattr claim corrected (provenance on every written file incl. sums; APFS not NFS evidence). 37 synthetic tests + J4981 selftest 67/0. No NAS writes/copy/removal/spend; one read-only read of one NAS sidecar. J5926 stays stopped; J4659 untouched. Next: J5992 independent review, then Chief.)
@@ -117,4 +117,3 @@ Recently finished:
 - J5986 done: Verify condition for J3739 (done)
 - J5985 done: Decide whether the repaired archive sweep can resume (FIX: PR1122 aeb224fb rejected for restart; no metadata or v02 execution amendment. Evidence PR1124 and PR1123 merged; ruling PR1126 merged at 69db304c316b with all required checks green. Four prior payloads verified against reconstruction, strict inventory FAIL retained, archives/markers untouched. J5991 repair -> J5992 independent review queued; J5926 dependency hold and 16 Dec 01:00Z recheck retained; J4659 unchanged. Desk 7722930385; thread 7722930293.)
 - J5984 done: Independently verify the archive repair and four prior moves (done)
-- J5983 done: Repair the stopped archive sweep verification for J5926 (Preparation complete only: HOS PR 1122, commit aeb224fb. 27 synthetic tests, 67 accepted-preflight checks and all repository checks pass. Independent review queued as J5987; no cleanup PASS, no production copy/removal; J5926 remains stopped.)
