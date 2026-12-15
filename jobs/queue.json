@@ -1,5 +1,5 @@
 {
-  "next_id": 6075,
+  "next_id": 6076,
   "jobs": [
     {
       "id": "J0001",
@@ -562528,6 +562528,35 @@
       "taskKeys": [
         "HOS:008"
       ]
+    },
+    {
+      "id": "J6075",
+      "title": "HOS 011 P3:08b v07 narrow F1-F3 offline cleanup",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "# Narrow offline correction\n\nCorrect J6070 HOS PR #1144 exact head 14a856c3308bb2453003dce015ba0155f74634ae in a new main-based evidence PR. Apply J6071 F1–F3 exactly as adopted in J6072 REVIEW.md. Preserve original drafts and all guide/prompt payload bytes. Update GUIDES approval-chain/provenance metadata and verifier assertions, fix the misplaced labelled-guide hash, hedge remaining mechanism/outcome claims, fix the v06 self-reference and include #1141 in holds. Rebuild twice, refresh dependent guide-manifest hashes and VERIFY transcript, and explicitly prove the five invariant payload hashes named in REVIEW.md.\n\nUse actual successor IDs consistently; prior completed jobs remain provenance only. Criterion 6 stays FIX-open. Zero generation, browser sessions, attachments, live driver, NAS writes, credits and GBP 0. Independent different-family review then separate elected-Chief decision. No Create authority, image acceptance, stage PASS or hold changes.\n",
+      "ref": "",
+      "film": "011",
+      "stage": "picture",
+      "after": "J6072",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-15T17:32Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T17:32Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Correct only the proposal documentation and guide-manifest bindings",
+      "kind": "review",
+      "plain": "Correct three notes in the surgery picture plan"
     }
   ],
   "focus": [
