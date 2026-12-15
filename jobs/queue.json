@@ -553177,13 +553177,13 @@
       "stage": "edit",
       "after": "J5957",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-15T01:41Z",
-      "eta": "2026-12-15T03:41Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-15T01:21Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J5961-review codex/J5961-review",
       "history": [
         {
           "at": "2026-12-15T01:21Z",
@@ -553214,6 +553214,11 @@
           "at": "2026-12-15T01:44Z",
           "by": "codex",
           "what": "step 3 of 3 done: Review committed locally as 2a913bf7a4; 13 privacy tests passed. Publication refused; use required Claude Code publication handoff. J5302 stays blocked."
+        },
+        {
+          "at": "2026-12-15T01:44Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J5961-review codex/J5961-review"
         }
       ],
       "remaining_action": "Publish the finished FIX review through Claude Code for Chief handoff",
@@ -553235,7 +553240,12 @@
       },
       "taskKeys": [
         "OWB:034"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J5961-review codex/J5961-review",
+        "check_at": "2026-12-15T07:44:30+00:00"
+      }
     },
     {
       "id": "J5962",
