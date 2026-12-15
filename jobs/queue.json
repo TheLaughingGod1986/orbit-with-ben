@@ -557508,6 +557508,11 @@
           "at": "2026-12-15T08:02Z",
           "by": "relay",
           "what": "condition verification queued: J6020"
+        },
+        {
+          "at": "2026-12-15T08:04Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-15T14:00:00Z"
         }
       ],
       "remaining_action": "Verify the existing Mosquito Studio read has been imported and reviewed",
@@ -557530,10 +557535,12 @@
         "WW2:006"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Chief J6017 KEEP: PR 2021 merged at 934b062488e2c4c2c506892bbcb954c66194e3c8 as an attempted read only. J5226 PR 2002 already contains dated 12-13 Dec Pacific Studio evidence and is held until 07:30Z for import. Verify its successful strict import and Chief-reviewed main record at 08:00Z before releasing J6012; preserve valid metrics, never replace them with this failed attempt. If evidence still incomplete, retry only via the configured browser after CHANNEL_ID verification, without account switching or sign-in. J6013 remains dependent on completed evidence.",
-        "check_at": "2026-12-15T09:02:17+00:00",
-        "recheck_task": "J6020"
+        "type": "input",
+        "condition": "NOT MET at 08:08Z (J6020): J5226 PR #2002 head 24351709 holds the strict-imported dated 12-13 Dec Pacific 48h Studio read (50 impr / 2.0% CTR; re-read 15 Dec 07:37Z after the stale 06:47Z automated read), CI check SUCCESS, based on 934b062488 and merges clean, but it is still OPEN and unmerged: origin/main READS.md Mosquito 48h row still says impressions/CTR pending. Needs Chief review + merge of PR #2002, then J6012 can close against that main record. Do not re-read Studio; never replace PR #2002 metrics with the failed 06:47Z attempt.",
+        "check_at": "2026-12-15T14:00:00Z",
+        "last_recheck": "J6020",
+        "checked_at": "2026-12-15T08:04:20+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
