@@ -557908,6 +557908,11 @@
           "at": "2026-12-15T14:02Z",
           "by": "relay",
           "what": "condition verification queued: J6055"
+        },
+        {
+          "at": "2026-12-15T14:04Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-15T20:05:00Z"
         }
       ],
       "remaining_action": "After the dated Mosquito analytics are reviewed and merged, review the channel rules",
@@ -557936,12 +557941,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "J6021 verified 15 Dec: PR #2002 head 24351709e11f2a241ffa2ac341b39d324c9f6196 remains OPEN and unmerged. Its 12-13 Dec Pacific read has 50 impressions / 2.0% CTR, but origin/main READS.md still says pending and board.json impressions/ctr remain null. J6012 remains held pending Chief acceptance and merge of this dated read. Preserve unavailable audience/test fields with explicit reasons; never infer test state or replace newer metrics with the failed 06:47Z attempt. Recheck main after PR acceptance; do not repeat Studio collection.",
-        "check_at": "2026-12-15T15:02:13+00:00",
-        "last_recheck": "J6021",
-        "checked_at": "2026-12-15T08:07:30+00:00",
-        "checked_by": "codex",
-        "recheck_task": "J6055"
+        "condition": "J6055 verified 15 Dec 14:05Z: PR #2002 head 24351709e11f2a241ffa2ac341b39d324c9f6196 still OPEN and unmerged (mergedAt null). origin/main READS.md Mosquito 48h row still pending/pending; board.json impressions/ctr null. J6013 rules review stays held until Chief accepts and merges the PR #2002 dated read (50 impressions / 2.0% CTR, 12-13 Dec Pacific). Recheck main after merge; do not repeat Studio collection.",
+        "check_at": "2026-12-15T20:05:00Z",
+        "last_recheck": "J6055",
+        "checked_at": "2026-12-15T14:04:48+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
