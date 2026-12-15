@@ -554309,13 +554309,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-15T02:32Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-15T02:26Z",
-      "result": "parked for Chief: merge PR #1119 (head f8458a29ebdf80b0c8e39b535d204e7e48d6733e, privacy review clean). No ruling, no generation, no spend, no live video change.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-15T02:26Z",
@@ -554341,6 +554341,11 @@
           "at": "2026-12-15T02:33Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge PR #1119 (head f8458a29ebdf80b0c8e39b535d204e7e48d6733e, privacy review clean). No ruling, no generation, no spend, no live video change."
+        },
+        {
+          "at": "2026-12-15T02:38Z",
+          "by": "codex",
+          "what": "reopened: Chief publication ruling: PR 1119 merged as 2d55819131c8aed1a170667f7eed7efd1b866f57 after full diff privacy review and green CI. Recording closure and existing J5972 follow-up only."
         }
       ],
       "remaining_action": "Parked for Chief merge",
@@ -554348,18 +554353,6 @@
       "kind": "assembly",
       "publish_key": "hos@f8458a29eb",
       "mini_only": true,
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2026-12-15T02:33Z",
-        "by": "claudecode",
-        "plan": [
-          "Privacy review of diff",
-          "Push branch and open PR",
-          "Park for Chief"
-        ],
-        "note": "Pushed exact SHA; HOS PR #1119 opened."
-      },
       "taskKeys": [
         "HOS:011"
       ]
