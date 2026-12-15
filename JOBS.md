@@ -112,11 +112,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6012 | mini | claimed | codex | 2026-12-15T08:44Z | studio · Field Order History analytics read 9YeKm3e2xto 48h |  |
 | J6013 | mini | claimed | macbook-2 | 2026-12-15T08:44Z | review · Field Order History rules review 9YeKm3e2xto 48h |  |
 | J6014 | mini | open | – | – | review · Verify condition for J5972 |  |
-| J6015 | mini | claimed | claudecode | 2026-12-15T08:46Z | review · Verify condition for J3481 |  |
 | J6016 | mini | open | – | – | review · Verify condition for J5302 |  |
 
 Recently finished:
 
+- J6015 done: Verify condition for J3481 (done)
 - J6008 done: HOS 011: Chief decision on oak driver attribution review (FIX accepted from independent J5978; ruling PR2020 merged at 0b41d76b530cd243a0d366951eae27f8d4592d2e. Queued J6009 offline repair, J6010 independent review, J6011 separate acceptance; J5972 dependency hold retained. Desk 7726186930 posted and original 7724261620 acknowledged. Privacy gates 8+5 tests pass. Zero Create/credits/live changes. One task complete.)
 - J6007 done: Verify condition for J5651 (PR #2019 (macbook/J6007, head c23bb10e17): CONDITION NOT MET (verified 2026-12-15T06:29Z-06:32Z). PR #1929 (macbook/J5651, head 9099a9073932) remains OPEN with 0 reviews and 1 sweep comment (#7711780278, 2026-12-14T19:48:01Z) confirming J5651 stays blocked; PR #1941 (J5701) merged at 2026-12-14T19:46:57Z while #1980, #1988, #1990, #2001 remain OPEN with 0 reviews/comments. Studio thread #1775 (all 226 comments after #7701503111 through #7725546941) has no Chief ruling, Ben comment, scope approval, or runner/reroute change for J5651; across 111 jobs created since J5896 (J5897-J6007), none resolves or reroutes J5651; J5651 remains blocked (kind: assembly, no for: override) and scripts/macbook_worker.py line 451 still runs Codex --approve-for-me. Read-only MacBook check confirms Slot 1 still holds 510 tmp_pack_* files (104528776876 bytes, all >2h old, newest 2026-12-12T15:09:02Z, size-garbage 102078883 KiB), Slot 2 has 0, free space 126433607680 bytes (87% capacity), git fsck --connectivity-only exit 0 (0 active git processes). Kept J5651 blocked via jobs.py wait --type input --recheck J6007 --check-at 2026-12-15T12:35:00Z. Zero files deleted, zero spend, no merge.)
 - J6006 done: Execute J6004 approved local merge publication for PR 2018 (done)
@@ -126,4 +126,3 @@ Recently finished:
 - J5997 done: Verify condition for J5678 (done)
 - J5995 done: Verify condition for J5792 (done)
 - J5994 done: Independent review of paired-provenance archive revision (done)
-- J5993 cancelled: Independent review of paired-provenance archive revision ()
