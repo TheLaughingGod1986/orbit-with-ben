@@ -555330,17 +555330,22 @@
           "at": "2026-12-15T03:39Z",
           "by": "claudecode",
           "what": "step 3 of 5 done: 27/27 synthetic tests and 67/67 preflight self-checks pass again; all 12 input hashes and the old helper hash match. Blocking finding: on this Mini, rsync -rl with COPYFILE_DISABLE still writes com.apple.provenance to every file, and Python's own sums write does too; /Volumes/data is NFS, where those become ._ twins (J5926 state already records ._SHA256SUMS.txt). So the v02 copy would STOP on its first NAS run."
+        },
+        {
+          "at": "2026-12-15T03:41Z",
+          "by": "claudecode",
+          "what": "step 5 of 5 done: Review PR HOS #1123 (REQUEST CHANGES, B1 NAS provenance sidecars); Chief decision J5988 queued"
         }
       ],
-      "remaining_action": "Writing the HOS review PR, then requesting the Chief decision",
+      "remaining_action": "None; Chief decision queued as J5988",
       "for": "claudecode",
       "kind": "review",
       "model": "mini-claude-opus-5-5",
       "plain": "Independently check the archive copy repair before any work resumes",
       "progress": {
-        "step": 3,
+        "step": 5,
         "of": 5,
-        "at": "2026-12-15T03:39Z",
+        "at": "2026-12-15T03:41Z",
         "by": "claudecode",
         "plan": [
           "Read PR 1122 and evidence",
@@ -555349,7 +555354,7 @@
           "Write review PR",
           "Request Chief decision"
         ],
-        "note": "27/27 synthetic tests and 67/67 preflight self-checks pass again; all 12 input hashes and the old helper hash match. Blo"
+        "note": "Review PR HOS #1123 (REQUEST CHANGES, B1 NAS provenance sidecars); Chief decision J5988 queued"
       }
     },
     {
