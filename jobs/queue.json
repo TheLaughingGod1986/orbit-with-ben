@@ -557191,15 +557191,20 @@
           "at": "2026-12-15T06:48Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-15T06:50Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: Read J5978 FIX (OWB PR2016 3d69cef1) and #1120 @4e960a2d; branch claudecode/J6009-oak-quarantine off HOS main with J5959/J5968/J5972 files copied verbatim from 4e960a2d"
         }
       ],
-      "remaining_action": "Reading J5978 FIX and the stacked #1116/#1118/#1120 prep",
+      "remaining_action": "Writing the v09 quarantine wrapper and fault-injection tests",
       "kind": "assembly",
       "plain": "Fix the safety check that sets aside an unverified surgery image",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-15T06:48Z",
+        "at": "2026-12-15T06:50Z",
         "by": "claudecode",
         "plan": [
           "Read review + stacked PRs",
@@ -557207,7 +557212,8 @@
           "Quarantine wrapper + fault tests",
           "Run tests, manifests, repo checks",
           "Main-based PR + park for review"
-        ]
+        ],
+        "note": "Read J5978 FIX (OWB PR2016 3d69cef1) and #1120 @4e960a2d; branch claudecode/J6009-oak-quarantine off HOS main with J5959"
       },
       "taskKeys": [
         "HOS:011"
