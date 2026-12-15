@@ -1,5 +1,5 @@
 {
-  "next_id": 6081,
+  "next_id": 6082,
   "jobs": [
     {
       "id": "J0001",
@@ -494460,6 +494460,11 @@
           "at": "2026-12-15T02:12Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-15T04:30:00Z"
+        },
+        {
+          "at": "2026-12-15T18:12Z",
+          "by": "relay",
+          "what": "condition verification queued: J6081"
         }
       ],
       "remaining_action": "Complete independent claims clearance (J5783) and picture-cue consolidation (J5784), then elected-Chief final script review",
@@ -494495,10 +494500,11 @@
       "hold": {
         "type": "input",
         "condition": "J5970 verified 15 Dec 02:15Z: NOT MET. WW2 origin/main (6828689) has only 023 CLAIMS_CHECK_v01-v03; no CLAIMS_CHECK_v04 on main, remote branches or open WW2 PRs. J5783 (independent v04 changed-line clearance) is now claimed by codex (claim until 03:59Z), step 1/3, Gemini fetching primary histories, no verdict yet. J5784 (picture-cue alignment and consolidation, after J5783) remains open, not started. Remain held for J5783 result, then J5784, then elected-Chief final script review. No lock, merge, VO, spend or stage PASS; retain 30 Dec voice restriction.",
-        "check_at": "2026-12-15T04:30:00Z",
+        "check_at": "2026-12-15T19:12:09+00:00",
         "last_recheck": "J5970",
         "checked_at": "2026-12-15T02:12:05+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6081"
       }
     },
     {
@@ -562998,6 +563004,37 @@
         ],
         "note": "RSI & live readback complete: 199 live Studio impr (176 snapshot), 3.5% top / 2.6% funnel CTR, 23 API / 25 Studio views "
       }
+    },
+    {
+      "id": "J6081",
+      "title": "Verify condition for J5288",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5288: J5970 verified 15 Dec 02:15Z: NOT MET. WW2 origin/main (6828689) has only 023 CLAIMS_CHECK_v01-v03; no CLAIMS_CHECK_v04 on main, remote branches or open WW2 PRs. J5783 (independent v04 changed-line clearance) is now claimed by codex (claim until 03:59Z), step 1/3, Gemini fetching primary histories, no verdict yet. J5784 (picture-cue alignment and consolidation, after J5783) remains open, not started. Remain held for J5783 result, then J5784, then elected-Chief final script review. No lock, merge, VO, spend or stage PASS; retain 30 Dec voice restriction.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5288 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-15T18:12Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T18:12Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Complete independent claims clearance (J5783) and picture-cue consolidation (J5784), then elected-Chief final script review",
+      "kind": "review",
+      "recheck_of": "J5288",
+      "due": "2026-12-13T12:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
