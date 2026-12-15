@@ -109,10 +109,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6075 | mini | open (after J6072) | – | – | 011 picture · review · HOS 011 P3:08b v07 narrow F1-F3 offline cleanup |  |
 | J6076 | mini | open (after J6075) | – | – | 011 picture · review · HOS 011 independent check of J6075 F1-F3 cleanup |  |
 | J6077 | any | open (after J6076) | – | – | 011 picture · chief · HOS 011 Chief decision after J6075 documentation cleanup |  |
-| J6079 | mini | claimed | codex | 2026-12-15T18:27Z | for codex · assembly · Publish J6072 via Claude Code after privacy review (c4af9fd9ac) |  |
 
 Recently finished:
 
+- J6079 done: Publish J6072 via Claude Code after privacy review (c4af9fd9ac) (Chief ACCEPT: full two-file diff privacy-clean, exact c4af9fd9 head and all required checks verified. HOS PR #1146 merged as 75a70a412938845a56f1c526b076fe75f7fc1dc7; GitHub merged state read back. Accept J6072 documentation FIX; next J6075 after J6072, then independent J6076 and Chief J6077. Criterion 6 FIX-open; no Create or stage PASS; all production and Ben-watch holds preserved.)
 - J6078 done: Verify condition for J6072 (Verified HOS PR #1146 at c4af9fd9ac7c68b19780f354634ac13a6bbfcb60: published by Claude Code, main base, required checks SUCCESS, still OPEN/unmerged. Updated J6072 hold with --recheck J6078; J6079 owns Chief merge and acceptance. Retry preserved at 2026-12-15T18:39:56Z. Original FIX and all generation/film holds unchanged.)
 - J6074 done: First-day check at 6 h: "What Is a Leyden Jar?" (WRbU25M0joY) ("What Is a Leyden Jar?" (WRbU25M0joY) · History of Science · Short · went live Tue 15 Dec 11:30 London
 At 6 h: views 29 · Studio rank 7 of 10 · shown in feed about 48 (from 29 feed views) · stayed to watch 60.7% · average viewed 64.8%
@@ -136,4 +136,3 @@ Step 1 (read-only, HOS Studio on port 9460, 17:35Z): Public; listed in the Short
 - J6068 done: Publish J6067 via Claude Code after privacy review (f3d414dd6e) (done)
 - J6067 done: Verify condition for J5972 (J6068 Chief accepted verification; PR2027 merged to main at 1fd30150d644bce5318455f2279b79402fe62aa2. Publication complete. J5972 already closed under existing J6011 offline acceptance. No Create, credit, stage PASS or live change authorised.)
 - J6066 done: Verify condition for J4938 (done)
-- J6065 done: Verify condition for J6046 (done)

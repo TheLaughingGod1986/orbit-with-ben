@@ -562787,13 +562787,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-15T17:57Z",
-      "eta": "2026-12-15T18:27Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-15T17:40Z",
-      "result": "",
+      "result": "Chief ACCEPT: full two-file diff privacy-clean, exact c4af9fd9 head and all required checks verified. HOS PR #1146 merged as 75a70a412938845a56f1c526b076fe75f7fc1dc7; GitHub merged state read back. Accept J6072 documentation FIX; next J6075 after J6072, then independent J6076 and Chief J6077. Criterion 6 FIX-open; no Create or stage PASS; all production and Ben-watch holds preserved.",
       "history": [
         {
           "at": "2026-12-15T17:40Z",
@@ -562839,6 +562839,11 @@
           "at": "2026-12-15T17:57Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T17:57Z",
+          "by": "codex",
+          "what": "done: Chief ACCEPT: full two-file diff privacy-clean, exact c4af9fd9 head and all required checks verified. HOS PR #1146 merged as 75a70a412938845a56f1c526b076fe75f7fc1dc7; GitHub merged state read back. Accept J6072 documentation FIX; next J6075 after J6072, then independent J6076 and Chief J6077. Criterion 6 FIX-open; no Create or stage PASS; all production and Ben-watch holds preserved."
         }
       ],
       "remaining_action": "Parking the merge of HOS PR #1146 for the Chief",
@@ -562864,7 +562869,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1146"
     }
   ],
   "focus": [
