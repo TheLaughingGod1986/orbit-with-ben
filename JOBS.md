@@ -110,7 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6076 | mini | open (after J6075) | – | – | 011 picture · review · HOS 011 independent check of J6075 F1-F3 cleanup |  |
 | J6077 | any | open (after J6076) | – | – | 011 picture · chief · HOS 011 Chief decision after J6075 documentation cleanup |  |
 | J6078 | mini | open | – | – | review · Verify condition for J6072 |  |
-| J6079 | mini | open | – | – | for claudecode · assembly · Publish J6072 via Claude Code after privacy review (c4af9fd9ac) |  |
+| J6079 | mini | claimed | claudecode | 2026-12-15T18:13Z | for claudecode · assembly · Publish J6072 via Claude Code after privacy review (c4af9fd9ac) |  |
 
 Recently finished:
 
