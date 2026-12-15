@@ -555648,15 +555648,20 @@
           "at": "2026-12-15T04:00Z",
           "by": "claudecode",
           "what": "step 0 of 5 done: Claimed; worktree ~/_desk/J5991/wt on aeb224fb"
+        },
+        {
+          "at": "2026-12-15T04:02Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: sweep_v03.py + 28 synthetic tests pass locally (sums required, id binding, ancestor swap, window/timeout, partial/temp STOP, xattr enumeration)"
         }
       ],
-      "remaining_action": "Write sweep_v03 with required sums, id binding and window timeout",
+      "remaining_action": "Write AppleDouble v2 parser and synthetic tests",
       "kind": "assembly",
       "plain": "Fixes the remaining archive checks and tests how Mac metadata can be recorded safely",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-15T04:00Z",
+        "at": "2026-12-15T04:02Z",
         "by": "claudecode",
         "plan": [
           "Read PR1122 and reviews",
@@ -555665,7 +555670,7 @@
           "Proposed rule text + xattr correction",
           "Open PR and hand to J5992"
         ],
-        "note": "Claimed; worktree ~/_desk/J5991/wt on aeb224fb"
+        "note": "sweep_v03.py + 28 synthetic tests pass locally (sums required, id binding, ancestor swap, window/timeout, partial/temp S"
       }
     },
     {
