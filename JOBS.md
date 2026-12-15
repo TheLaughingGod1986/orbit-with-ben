@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5938 | mini | blocked | gemini | – | studio · OWB sleep film (13q4_EoLEN4): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5936 Step 2) | J5936 |
 | J5961 | mini | blocked | codex | – | 034 edit · for codex · review · Pluto Short 5: independently review the replacement observatory shot and enrolment |  |
 | J5964 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5961 via Claude Code after privacy review (2a913bf7a4) |  |
-| J5967 | mini | open | – | – | review · Verify condition for J5819 |  |
+| J5967 | mini | claimed | claudecode | 2026-12-15T04:36Z | review · Verify condition for J5819 |  |
 | J5969 | mini | blocked | codex | – | 011 picture · review · Review HOS 011 P4:09a prep correction v07 (J5968, HOS PR #1118): independent non-producer | J5968 |
 | J5972 | mini | open (after J5969) | – | – | 011 picture · assembly · HOS 011 P4:09a: exact oak correction and offline guarded driver prep | J5969 |
 | J5973 | mini | open | – | – | review · Verify condition for J5969 |  |
