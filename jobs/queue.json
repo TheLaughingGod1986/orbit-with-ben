@@ -541885,13 +541885,13 @@
       "stage": "",
       "after": "J5818",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-15T01:43Z",
-      "eta": "2026-12-15T03:43Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T21:35Z",
-      "result": "",
+      "result": "Waiting for: Gemini packaging critique J5965 (05_Analytics/tests/panels/owb-j5819-jupiter-andromeda-2026-12-15/gemini.md) delivered; then read it, finalise KEEP/FIX in jobs/reviews/J5819/REVIEW.md (PR 2013) and park for a non-maker Chief",
       "history": [
         {
           "at": "2026-12-13T21:35Z",
@@ -541922,9 +541922,19 @@
           "at": "2026-12-15T01:47Z",
           "by": "claudecode",
           "what": "step 2 of 4 done: Reviewer findings in PR 2013: both provisional FIX (Jupiter probe inset unreadable at 168px, Galileo/Galilei ambiguity; Andromeda repeats T031 B hook+plate+band, GALEX inset unreadable, not a scale cue). Codex excluded as maker, Cursor down to 17 Dec; Gemini critic J5965 queued (panel script lacks --film/--stage)."
+        },
+        {
+          "at": "2026-12-15T01:48Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: Gemini packaging critique J5965 (05_Analytics/tests/panels/owb-j5819-jupiter-andromeda-2026-12-15/gemini.md) delivered; then read it, finalise KEEP/FIX in jobs/reviews/J5819/REVIEW.md (PR 2013) and park for a non-maker Chief"
+        },
+        {
+          "at": "2026-12-15T01:48Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-15T04:00:00Z"
         }
       ],
-      "remaining_action": "Waiting for Gemini critique J5965, then final KEEP/FIX",
+      "remaining_action": "Read Gemini's critique and finalise KEEP/FIX for both thumbnails",
       "kind": "review",
       "plain": "Checking the revised Jupiter and Andromeda thumbnails before testing them",
       "rerouted_from": {
@@ -541951,7 +541961,12 @@
       "taskKeys": [
         "OWB:020",
         "OWB:019"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Gemini packaging critique J5965 (05_Analytics/tests/panels/owb-j5819-jupiter-andromeda-2026-12-15/gemini.md) delivered; then read it, finalise KEEP/FIX in jobs/reviews/J5819/REVIEW.md (PR 2013) and park for a non-maker Chief",
+        "check_at": "2026-12-15T04:00:00Z"
+      }
     },
     {
       "id": "J5820",
