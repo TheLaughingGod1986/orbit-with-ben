@@ -109,6 +109,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6057 | mini | open (after J6056) | – | – | 011 picture · review · HOS 011 P3:08b v06 independent offline proposal review |  |
 | J6058 | any | open (after J6057) | – | – | 011 picture · chief · HOS 011 P3:08b v06 offline proposal Chief decision |  |
 | J6062 | mini | blocked | – | – | review · Field Order History: St Nazaire drop-off read once Studio shows its retention curve |  |
+| J6066 | mini | open | – | – | review · Verify condition for J4938 |  |
+| J6067 | mini | open | – | – | review · Verify condition for J5972 |  |
 
 Recently finished:
 

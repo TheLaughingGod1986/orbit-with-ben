@@ -1,5 +1,5 @@
 {
-  "next_id": 6066,
+  "next_id": 6068,
   "jobs": [
     {
       "id": "J0001",
@@ -463928,6 +463928,11 @@
           "at": "2026-12-15T09:05Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-15T15:10:00Z"
+        },
+        {
+          "at": "2026-12-15T15:11Z",
+          "by": "relay",
+          "what": "condition verification queued: J6066"
         }
       ],
       "remaining_action": "Wait for the fresh Mustang re-score in J6025; upload only after 6/6 and a fresh free slot",
@@ -463936,10 +463941,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (J6023, 15 Dec 09:06Z): WW2:011 score is still dated 10 Dec; air null; scorecard.py reports 2/6 with competition 66 and last recorded red lane (9.6 uploads/day plus a large channel). The 14 Dec scores commit b3a2f2d0a7 updates other films only. Accepted v02e and prior approvals remain recorded; no media re-review or live YouTube read claimed. Fresh vidIQ re-score and published lane evidence now queued in J6025; require fresh 6/6 and a new Chief-approved free slot before J4938 can reopen. No upload or schedule authorized.",
-        "check_at": "2026-12-15T15:10:00Z",
+        "check_at": "2026-12-15T16:11:00+00:00",
         "last_recheck": "J6023",
         "checked_at": "2026-12-15T09:05:58+00:00",
-        "checked_by": "codex"
+        "checked_by": "codex",
+        "recheck_task": "J6066"
       },
       "approved_from": {
         "what": "Watch at least the first three minutes on your phone; your watch is the sound and motion check. If you OK it and its checks pass, it can go out Sat 12 or Tue 15 Dec (first ready, first out). Exact v02c SHA-256 6bf23d74d6d4b78404092f07fb296e0750b6676d8788eeab4fa2a90b65f9361b",
@@ -554785,6 +554791,11 @@
           "at": "2026-12-15T09:10Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-15T15:10:00Z"
+        },
+        {
+          "at": "2026-12-15T15:11Z",
+          "by": "relay",
+          "what": "condition verification queued: J6067"
         }
       ],
       "remaining_action": "Obtain independent review and separate acceptance of the delivered offline repair",
@@ -554809,10 +554820,11 @@
       "hold": {
         "type": "input",
         "condition": "MET (J6024, 09:12Z): every part of the recorded dependency is now satisfied. PR1133 at 2e55b573 MERGED 07:14Z (merge 6a8c6e28); J6010 independent Gemini review done ACCEPT (PR1134 merged b839cbb7); J6011 Chief acceptance done ACCEPT, PR1135 merged at 690b5190, an ancestor of HOS origin/main. J5972's remaining action (independent review + separate acceptance) is complete. Chief to reopen/close J5972; any one-attempt Create authorisation stays a separate Chief job (none granted). Zero Creates/credits.",
-        "check_at": "2026-12-15T15:10:00Z",
+        "check_at": "2026-12-15T16:11:00+00:00",
         "last_recheck": "J6024",
         "checked_at": "2026-12-15T09:10:55+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6067"
       }
     },
     {
@@ -561655,6 +561667,68 @@
         ],
         "note": "J6046 hold rechecked NOT MET, next check 20:10Z"
       }
+    },
+    {
+      "id": "J6066",
+      "title": "Verify condition for J4938",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4938: NOT MET (J6023, 15 Dec 09:06Z): WW2:011 score is still dated 10 Dec; air null; scorecard.py reports 2/6 with competition 66 and last recorded red lane (9.6 uploads/day plus a large channel). The 14 Dec scores commit b3a2f2d0a7 updates other films only. Accepted v02e and prior approvals remain recorded; no media re-review or live YouTube read claimed. Fresh vidIQ re-score and published lane evidence now queued in J6025; require fresh 6/6 and a new Chief-approved free slot before J4938 can reopen. No upload or schedule authorized.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4938 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-15T15:11Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T15:11Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for the fresh Mustang re-score in J6025; upload only after 6/6 and a fresh free slot",
+      "kind": "review",
+      "recheck_of": "J4938",
+      "due": "2026-12-10T18:00:00+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6067",
+      "title": "Verify condition for J5972",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5972: MET (J6024, 09:12Z): every part of the recorded dependency is now satisfied. PR1133 at 2e55b573 MERGED 07:14Z (merge 6a8c6e28); J6010 independent Gemini review done ACCEPT (PR1134 merged b839cbb7); J6011 Chief acceptance done ACCEPT, PR1135 merged at 690b5190, an ancestor of HOS origin/main. J5972's remaining action (independent review + separate acceptance) is complete. Chief to reopen/close J5972; any one-attempt Create authorisation stays a separate Chief job (none granted). Zero Creates/credits.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5972 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-15T15:11Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T15:11Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Obtain independent review and separate acceptance of the delivered offline repair",
+      "kind": "review",
+      "recheck_of": "J5972",
+      "due": "2026-12-15T16:11:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
