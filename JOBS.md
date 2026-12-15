@@ -106,6 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6026 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6033 | mini | open (after J3739) | – | – | for gemini · review · Accidental Inventions Shorts: independent listen to the retaken voice-overs (length 16-19 s) |  |
 | J6036 | mini | claimed | claudecode | 2026-12-15T13:09Z | review · Verify condition for J5302 |  |
+| J6037 | mini | open | – | – | review · Verify condition for J5989 |  |
 
 Recently finished:
 
