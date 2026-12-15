@@ -550608,9 +550608,14 @@
           "at": "2026-12-15T03:21Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-16T01:00:00Z"
+        },
+        {
+          "at": "2026-12-15T03:56Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-16T01:00:00Z"
         }
       ],
-      "remaining_action": "Await the repaired verifier, independent archive checks and explicit Chief restart decision",
+      "remaining_action": "Wait for corrected archive checks, independent verification and explicit restart approval",
       "kind": "assembly",
       "plain": "Moves old leftover copies of History of Science scripts off the Mac mini into the NAS archive overnight, checking every file",
       "mini_only": true,
@@ -550629,7 +550634,7 @@
       },
       "hold": {
         "type": "dependency",
-        "condition": "J5982 accepted publication only: HOS PR 1121 merged at 12210587903b. Archive STOP remains. J5983 repair, J5984 independent verification of repair and four prior moves, then J5985 explicit Chief acceptance required before restart. No further local removal or NAS changes.",
+        "condition": "J5985 FIX: PR1122 aeb224fb not accepted; no v02 destination or metadata exemption authorised. J5991 repair then independent verification and explicit Chief acceptance of exact helper/controller required; all 13 retained roots stay local and four prior destinations/markers untouched. No archive restart, copy or local removal. J4659 untouched.",
         "check_at": "2026-12-16T01:00:00Z"
       }
     },
