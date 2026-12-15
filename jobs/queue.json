@@ -551860,13 +551860,13 @@
       "stage": "edit",
       "after": "J5928",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-15T00:01Z",
-      "eta": "2026-12-15T02:01Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-14T23:57Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j5948-enroll codex/j5948-enroll",
       "history": [
         {
           "at": "2026-12-14T23:57Z",
@@ -551897,6 +551897,11 @@
           "at": "2026-12-15T00:06Z",
           "by": "codex",
           "what": "step 1 of 3 done: Local merge/enrollment complete; PR 2006 CI and privacy dry run pass. Automatic review rejected main push; no retry."
+        },
+        {
+          "at": "2026-12-15T00:06Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/j5948-enroll codex/j5948-enroll"
         }
       ],
       "remaining_action": "Publish the completed local merge, then reopen Pluto rendering",
@@ -551917,7 +551922,12 @@
       },
       "taskKeys": [
         "OWB:034"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j5948-enroll codex/j5948-enroll",
+        "check_at": "2026-12-15T06:06:30+00:00"
+      }
     },
     {
       "id": "J5949",
