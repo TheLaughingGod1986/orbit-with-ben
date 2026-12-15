@@ -107,7 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6046 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 P3:08b v05: separately scoped guarded still after pre-Create abort | J6045 / OWB PR 2023 / HOS PR 1139 |
 | J6062 | mini | blocked | – | – | review · Field Order History: St Nazaire drop-off read once Studio shows its retention curve |  |
 | J6072 | any | open (after J6071) | – | – | 011 picture · chief · HOS 011 corrected proposal elected Chief decision after J6058 |  |
-| J6073 | mini | open | – | – | review · Verify condition for J2040 |  |
+| J6073 | mini | claimed | claudecode | 2026-12-15T19:01Z | review · Verify condition for J2040 |  |
 
 Recently finished:
 
