@@ -559852,20 +559852,34 @@
           "at": "2026-12-15T12:17Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T12:18Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J6041; starting independent non-producer review of HOS #1111"
         }
       ],
-      "remaining_action": "Review HOS 011 P3:08b v05 guide and prompt; ACCEPT or FIX",
+      "remaining_action": "Fetching PR #1111 live head, pulling HOS repo, and checking studio rules",
       "for": "gemini",
       "kind": "review",
       "plain": "Independently check the new layout sketch and prompt for the surgery picture",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-15T12:17Z",
+        "of": 5,
+        "at": "2026-12-15T12:18Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect PR 1111 and J5945 rules",
+          "Verify hashes and NAS mirror",
+          "Rerun builder offline",
+          "Visual and prompt audit",
+          "Open review PR and report"
+        ],
+        "note": "Claimed J6041; starting independent non-producer review of HOS #1111"
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J6042",
