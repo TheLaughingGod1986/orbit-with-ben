@@ -1,5 +1,5 @@
 {
-  "next_id": 6027,
+  "next_id": 6028,
   "jobs": [
     {
       "id": "J0001",
@@ -558633,6 +558633,36 @@
         "check_at": "2026-12-16T09:00:00Z",
         "release": "auto"
       }
+    },
+    {
+      "id": "J6027",
+      "title": "HOS 137: independent non-producer Chief decision on voice evidence and Shorts repair",
+      "needs": "cloud",
+      "repo": "hos",
+      "body": "Resolve the overdue HOS 137 Accidental Inventions voice-over review requested by Claude in studio thread #1775 comment 7653799762, with the explicit non-maker requirement recorded by Gemini in comment 7671306403. This is the missing decision job, not another condition verification.\n\nReview HOS PR #1029 (producer codex, last read c247899f) and PR #1030 (audio-review producer gemini, last read c2f09145). Re-read their live heads and entire diffs, plus current desk/thread decisions before acting. Codex and Gemini must not accept their own combined deliverable. Routed to Claude as the non-producer Chief; this is an independence requirement, not a Ben approval or an ordinary unavailable-Chief hold. If a different independent elected Chief takes it, record that authority and identity explicitly.\n\nRead original J3739, J5566, and the independent native-audio review on #1030. Seven takes are preserved. Five long parts have checker failures reported by Gemini as Whisper/normalizer false positives; two pronunciation notes need disposition. Shorts S01/S02 are 22.56s/21.92s and remain over 16-19s even at 1.06x. Decide the long-part findings under the actual gate rules; never silently waive or claim a failed check passed. Decide the bounded two-take Shorts fix versus an explicitly scoped zero-spend pause-tighten path. Keep the locked spoken words, versioned originals, voice lock and no-overage limits. This task itself authorizes no credit spend or publication.\n\nDo not claim direct listening unless this session demonstrates audio_input. Use the existing independent evidence as such; if actual listening is required and unavailable, record a typed capability hold and route an exact independent review rather than another generic six-hour retry. Re-check chief_relay.py status before PASS, merge or another protected call. Read PR base/owner/checks/exact head and privacy diff; use local role-identity merges only where acceptance and all gates permit. No picture spending before the required script and VO approval.\n\nWrite a concrete review/ruling with the accepted or rejected hashes, each long-part disposition, exact Shorts repair scope and follow-up job(s). Update J3739 with that real remaining action and hold/reopen state; do not mark the original production job done merely because records are merged. Post to HOS desk #694 and studio thread. No Ben action is needed.\n",
+      "ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/issues/1775#issuecomment-7653799762",
+      "film": "137",
+      "stage": "vo",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-15T09:33Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T09:33Z",
+          "by": "codex",
+          "what": "added for claude"
+        }
+      ],
+      "remaining_action": "Review the narration evidence and set the exact repair plan for the two overlong Shorts",
+      "for": "claude",
+      "kind": "chief",
+      "plain": "Review the Accidental Inventions narration and decide how to fix its two Shorts"
     }
   ],
   "focus": [

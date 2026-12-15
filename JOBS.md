@@ -109,6 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6013 | mini | blocked | macbook-2 | – | review · Field Order History rules review 9YeKm3e2xto 48h |  |
 | J6025 | cloud | open | – | – | 011 topic · review · WW2 011 Mustang: record overdue topic and lane re-score | J6023 |
 | J6026 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
+| J6027 | cloud | open | – | – | 137 vo · for claude · chief · HOS 137: independent non-producer Chief decision on voice evidence and Shorts repair | https://github.com/TheLaughingGod1986/orbit-with-ben/issues/1775#issuecomment-7653799762 |
 
 Recently finished:
 
