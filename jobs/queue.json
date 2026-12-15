@@ -551997,9 +551997,14 @@
           "at": "2026-12-15T00:12Z",
           "by": "gemini",
           "what": "step 2 of 3 done: Recorded unmet wait condition on J5302 (--type input --recheck J5949 --check-at 2026-12-15T04:15:00Z)"
+        },
+        {
+          "at": "2026-12-15T00:13Z",
+          "by": "gemini",
+          "what": "step 3 of 3 done: Posted thread #99 report and closing J5949"
         }
       ],
-      "remaining_action": "Finish J5949 and post report to thread #99",
+      "remaining_action": "Verification complete; J5302 wait condition updated and reported on #99",
       "kind": "review",
       "recheck_of": "J5302",
       "due": "2026-12-15T00:58:56+00:00",
@@ -552013,16 +552018,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-15T00:12Z",
+        "at": "2026-12-15T00:13Z",
         "by": "gemini",
         "plan": [
           "Inspect J5302, J5948, PRs and main registry",
           "Record unmet condition on J5302",
           "Finish J5949 and post report"
         ],
-        "note": "Recorded unmet wait condition on J5302 (--type input --recheck J5949 --check-at 2026-12-15T04:15:00Z)"
+        "note": "Posted thread #99 report and closing J5949"
       },
       "taskKeys": [
         "OWB:034"
