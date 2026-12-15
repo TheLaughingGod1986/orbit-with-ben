@@ -108,10 +108,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6076 | mini | open (after J6075) | – | – | 011 picture · for codex · review · `gpt-6-astra` · HOS 011 independent check of J6075 F1-F3 cleanup |  |
 | J6077 | any | open (after J6076) | – | – | 011 picture · chief · HOS 011 Chief decision after J6075 documentation cleanup |  |
 | J6080 | mini | **stalled** | gemini | 2026-12-15T18:30Z | review · `gemini-argon` · Retention autopsy (7d): "Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) |  |
-| J6085 | mini | claimed | codex | 2026-12-15T21:14Z | review · Verify condition for J5302 |  |
 
 Recently finished:
 
+- J6085 done: Verify condition for J5302 (Verified NOT MET: PR #2015 open at b2d8066997a0550e097c11805f6161c45b48c11b; J6000 open/unclaimed, no independent ACCEPT or credited v05 registry merge. Updated J5302 via wait --recheck J6085; original retry 20:12:15Z retained. Required source placement also recorded from candidate. No render, spend or live change.)
 - J6084 done: Verify condition for J5989 (Verified NOT MET: J5998 complete with FIX A-D; exact PR heads unchanged. No superseding Claude acceptance. Corrected parent hold to preserve explicit producer-independence restriction; recheck J6084 recorded, next check 2026-12-15T20:00:00Z. J5926 STOPPED and J4659 held.)
 - J6083 done: Verify condition for J5668 (done)
 - J6082 done: Verify condition for J5924 (done)
@@ -135,4 +135,3 @@ Do now
 
 Step 1 (read-only, HOS Studio on port 9460, 17:35Z): Public; listed in the Shorts tab; Restrictions '-'; not Made for Kids; no age restriction; Related video = Benjamin Franklin's Kite Experiment Explained (YqCWYlv_LCY, as PACKAGE_MANIFEST relatedVideoId); description matches the s07_leyden_jar_v04 package. Faults: none. Quality badges read SD complete / HD processing / 4K complete; older Short TRkMMfqGez4 shows the same three, so treated as Studio display, not a fault. Studio gave no 'more/less than usual' line, so --typical left out. Feed views = Shorts feed 100% of 29.)
 - J6073 done: Verify condition for J2040 (done)
-- J6072 done: HOS 011 corrected proposal elected Chief decision after J6058 (J6079 elected-Chief deliverable review ACCEPTED documentation FIX at c4af9fd9; HOS PR #1146 merged and verified at 75a70a412938845a56f1c526b076fe75f7fc1dc7 with required checks passing. Decision complete. Next existing J6075 narrow offline F1-F3 correction -> J6076 independent different-family review -> J6077 separate Chief decision. Criterion 6 remains FIX-open; no Create, image acceptance, film-stage PASS, spend or live change. J6044/J6046/J5924 and Ben-watch holds preserved.)
