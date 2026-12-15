@@ -552700,9 +552700,14 @@
           "at": "2026-12-15T00:58Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T00:59Z",
+          "by": "codex",
+          "what": "step 0 of 3 done: Claimed independent enrolment review; no render or media review is part of this task."
         }
       ],
-      "remaining_action": "Check the v04 enrolment; write ACCEPT or FIX",
+      "remaining_action": "Check the Pluto Short replacement enrolment against the accepted version",
       "due": "2026-12-16T18:00:00Z",
       "for": "codex",
       "kind": "review",
@@ -552710,11 +552715,18 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-15T00:58Z",
+        "at": "2026-12-15T00:59Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read the approved change and candidate",
+          "Verify rows, digests and registry rules",
+          "Record the review and next step"
+        ],
+        "note": "Claimed independent enrolment review; no render or media review is part of this task."
+      },
+      "taskKeys": [
+        "OWB:034"
+      ]
     }
   ],
   "focus": [
