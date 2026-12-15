@@ -1,6 +1,6 @@
 {
   "channelId": "UCu94mInMFosxu3W0H6jlI6Q",
-  "readAt": "2026-12-15T06:47:22.893699Z",
+  "readAt": "2026-12-15T07:37:30Z",
   "eligibleWatchHours": 11,
   "eligibleWatchHoursReadAt": "2026-12-14T06:43:44Z",
   "missing": {
@@ -291,23 +291,50 @@
         "48h": {
           "startDate": "2026-12-12",
           "endDate": "2026-12-13",
-          "impressions": null,
-          "ctr": null,
-          "newViewers": null,
-          "returningViewers": null,
+          "impressions": 50,
+          "ctr": 2,
           "missing": {
-            "impressions": "Configured Studio browser failed CHANNEL_ID verification on reload; collection stopped before video navigation. No account switch or sign-in attempted.",
-            "ctr": "Configured Studio browser failed CHANNEL_ID verification on reload; collection stopped before video navigation. No account switch or sign-in attempted.",
-            "newViewers": "Configured Studio browser failed CHANNEL_ID verification on reload; collection stopped before video navigation. No account switch or sign-in attempted.",
-            "returningViewers": "Configured Studio browser failed CHANNEL_ID verification on reload; collection stopped before video navigation. No account switch or sign-in attempted.",
-            "testCompare": "Configured Studio browser failed CHANNEL_ID verification on reload; collection stopped before video navigation. No account switch or sign-in attempted.",
-            "reachBySource": "Configured Studio browser failed CHANNEL_ID verification on reload; collection stopped before video navigation. No account switch or sign-in attempted.",
-            "searchTerms": "Configured Studio browser failed CHANNEL_ID verification on reload; collection stopped before video navigation. No account switch or sign-in attempted."
+            "external": "No External row in the dated 12-13 Dec 2026 Pacific traffic-source table (Studio Advanced mode, re-read 2026-12-15T07:36:33Z); unavailable, not zero.",
+            "other": "No Other row in the dated 12-13 Dec Pacific table; unavailable, not zero. Channel pages (2 impressions, 0% CTR) has no reachBySource key and is left out of it.",
+            "searchTerms": "Studio itemizes only three terms (1 view each) of 5 YouTube search views in 12-13 Dec Pacific (re-read 2026-12-15T07:37:30Z); 2 search views are not itemized. No terms inferred.",
+            "freshness": "Re-read 15 Dec 2026 07:37Z with the same figures as the 14 Dec 17:15Z read; the 7-day read (12-18 Dec) supersedes it."
           },
-          "testCompare": {
-            "status": "unavailable",
-            "variants": []
-          }
+          "reachBySource": {
+            "search": {
+              "impressions": 44,
+              "ctr": 2.3
+            },
+            "suggested": {
+              "impressions": 2,
+              "ctr": 0
+            },
+            "browse": {
+              "impressions": 2,
+              "ctr": 0
+            },
+            "external": {
+              "impressions": null,
+              "ctr": null
+            },
+            "other": {
+              "impressions": null,
+              "ctr": null
+            }
+          },
+          "searchTerms": [
+            {
+              "term": "carpenters reaction",
+              "views": 1
+            },
+            {
+              "term": "cl 415",
+              "views": 1
+            },
+            {
+              "term": "the carpenters reaction",
+              "views": 1
+            }
+          ]
         }
       }
     }
