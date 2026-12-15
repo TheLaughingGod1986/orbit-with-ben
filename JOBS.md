@@ -112,11 +112,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6027 | cloud | open | – | – | 137 vo · for claude · chief · HOS 137: independent non-producer Chief decision on voice evidence and Shorts repair | https://github.com/TheLaughingGod1986/orbit-with-ben/issues/1775#issuecomment-7653799762 |
 | J6028 | mini | blocked | claudecode | – | review · Verify condition for J5976 |  |
 | J6029 | mini | blocked | claudecode | – | review · Verify condition for J6002 |  |
-| J6030 | mini | claimed | codex | 2026-12-15T11:42Z | review · Verify condition for J6003 |  |
 | J6031 | mini | open | – | – | review · Verify condition for J6004 |  |
 
 Recently finished:
 
+- J6030 done: Verify condition for J6003 (Verified PRs 2017 and 2018 merged on main and exact merge ancestry. Updated J6003 hold with recheck J6030: publication met; final confirmation belongs to elected Chief Claude. Original retry retained. No media approval.)
 - J6024 done: Verify condition for J5972 (J5972 condition MET: PR1133 @2e55b573 merged (6a8c6e28), J6010 ACCEPT (PR1134 merged), J6011 ACCEPT (PR1135 merged 690b5190 on HOS main). Recheck recorded on J5972 hold (wait --type input --recheck J6024). Reopen is Chief-only: Chief to run jobs.py reopen J5972 then close it. No Create/credit authority granted.)
 - J6023 done: Verify condition for J4938 (NOT MET: Mustang score still dated 10 Dec, current recorded score 2/6; 14 Dec commit b3a2f2d0a7 updates other films. J4938 hold updated with recheck J6023, retry 15 Dec 15:10Z. Missing fresh re-score queued as J6025. No upload, schedule, media change or spend.)
 - J6022 done: Verify condition for J5819 (done)
@@ -126,4 +126,3 @@ Recently finished:
 - J6018 done: Verify condition for J5739 (J5739 condition NOT MET: FOH Analytics API last day row is 12 Dec (channel + FY9D-R2ORPo), 13 Dec absent despite snapshot through=2026-12-13 label. wait J5739 --recheck J6018 recorded, check_at 2026-12-16T07:00Z. Read script ~/_desk/J6018/ya.py)
 - J6017 done: Publish J6012 via Claude Code after privacy review (66237a50e9) (Chief KEEP of attempted-read record only. Whole five-file privacy review clean; preservation checks passed. PR 2021 exact head 66237a50e9 merged into main at 934b062488e2c4c2c506892bbcb954c66194e3c8 using safe_pr_merge; Rules check SUCCESS, Studio core SKIPPED. J6012 remains held with 08:00Z dependency verification of J5226 / PR 2002 dated Studio import after its unchanged 07:30Z hold. No packaging approval, YouTube change or spend. No competing ruling found on thread.)
 - J6016 done: Verify condition for J5302 (NOT MET at 07:05Z: J5975 done (PR #2015 head 4dde93ff, OPEN) but independent review J5976 returned FIX (ESO credit absent; PR #2017/#2018 merged), not ACCEPT. Correction J5999 and re-review J6000 open/unclaimed; no Chief registry merge. J5302 kept blocked; wait recorded with --recheck J6016, next check 2026-12-15T11:00Z. No reopen, render, spend or upload.)
-- J6015 done: Verify condition for J3481 (done)
