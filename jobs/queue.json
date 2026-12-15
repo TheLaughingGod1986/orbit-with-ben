@@ -555632,18 +555632,29 @@
           "at": "2026-12-15T03:59Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T04:00Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: Claimed; worktree ~/_desk/J5991/wt on aeb224fb"
         }
       ],
-      "remaining_action": "Repair the copy verifier and submit a narrowly scoped metadata proposal",
+      "remaining_action": "Write sweep_v03 with required sums, id binding and window timeout",
       "kind": "assembly",
       "plain": "Fixes the remaining archive checks and tests how Mac metadata can be recorded safely",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-15T03:59Z",
+        "of": 5,
+        "at": "2026-12-15T04:00Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read PR1122 and reviews",
+          "sweep_v03 sums/id/ancestor/timeout fixes + tests",
+          "AppleDouble parser + synthetic tests",
+          "Proposed rule text + xattr correction",
+          "Open PR and hand to J5992"
+        ],
+        "note": "Claimed; worktree ~/_desk/J5991/wt on aeb224fb"
       }
     },
     {
