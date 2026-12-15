@@ -561105,9 +561105,14 @@
           "at": "2026-12-15T14:33Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T14:33Z",
+          "by": "claudecode",
+          "what": "step 1 of 2 done: Condition MET for the worker part: branch codex/j6049-final-disposition is on origin at bebb64049f and PR #2026 is open (unmerged, no CI checks); merge is the Chief's (J6060 parked)"
         }
       ],
-      "remaining_action": "Verify readiness: Publish the committed final picture decision through Claude Code",
+      "remaining_action": "Record the recheck on J6049 and finish",
       "kind": "review",
       "recheck_of": "J6049",
       "due": "2026-12-15T15:26:09+00:00",
@@ -561121,13 +561126,19 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 1,
+        "of": 2,
         "at": "2026-12-15T14:33Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check publish condition",
+          "Record recheck and finish"
+        ],
+        "note": "Condition MET for the worker part: branch codex/j6049-final-disposition is on origin at bebb64049f and PR #2026 is open "
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J6060",
