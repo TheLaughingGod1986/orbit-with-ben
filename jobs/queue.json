@@ -562404,9 +562404,14 @@
           "at": "2026-12-15T17:39Z",
           "by": "relay",
           "what": "condition verification queued: J6078"
+        },
+        {
+          "at": "2026-12-15T17:48Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-15T18:39:56Z"
         }
       ],
-      "remaining_action": "Publish the finished Chief ruling through Claude Code",
+      "remaining_action": "Accept and merge the published surgery picture ruling through the existing Chief handoff",
       "kind": "chief",
       "plain": "Decide whether the corrected surgery picture plan is ready",
       "urgent": 4,
@@ -562426,10 +562431,12 @@
         "HOS:011"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6072-chief codex/J6072-proposal-decision",
-        "check_at": "2026-12-15T18:39:56+00:00",
-        "recheck_task": "J6078"
+        "type": "input",
+        "condition": "Claude Code published exact ruling c4af9fd9ac7c68b19780f354634ac13a6bbfcb60 as HOS PR #1146; live GitHub read shows OPEN with required checks SUCCESS. Await elected-Chief merge and deliverable acceptance through J6079; original FIX, criterion 6 FIX-open and all production holds remain unchanged.",
+        "check_at": "2026-12-15T18:39:56Z",
+        "last_recheck": "J6078",
+        "checked_at": "2026-12-15T17:48:31+00:00",
+        "checked_by": "codex"
       }
     },
     {
