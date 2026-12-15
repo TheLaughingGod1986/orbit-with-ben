@@ -560329,6 +560329,11 @@
           "at": "2026-12-15T13:54Z",
           "by": "relay",
           "what": "condition verification queued: J6052"
+        },
+        {
+          "at": "2026-12-15T14:01Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-15T20:10:00Z"
         }
       ],
       "remaining_action": "Finish independent check J6048, then correction decision J6049; publish the Chief review via Claude Code",
@@ -560354,10 +560359,12 @@
         "HOS:011"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Chief codex visual FIX: Warren addresses Abbott, eyes appear closed, left-neck linen ambiguous. Await J6048 and successor Chief decision J6049; no acceptance or retry. Review committed 5ba3792f31. Publication handoff: publish via Claude Code: /Volumes/MiniWork/scratch/J6046-chief-review codex/j6046-chief-review. Original and all film/Ben-watch holds remain; HOS drafts unchanged.",
-        "check_at": "2026-12-15T14:54:26+00:00",
-        "recheck_task": "J6052"
+        "type": "input",
+        "condition": "NOT MET (J6052, 14:05Z): J6048 independent review is DONE (gemini, REVIEW.md on OWB PR #2024, open). Successor Chief decision J6049 is still OPEN and unclaimed, so there is no final disposition yet. Chief review PR #2025 (codex/j6046-chief-review, 5ba3792f31) is OPEN, publish job J6050 blocked for Chief. Note: gemini also queued Chief decision J6051, which may duplicate J6049 (Chief to dedupe). No acceptance or retry. Original and all film/Ben-watch holds remain; HOS drafts 1139/1140 unchanged.",
+        "check_at": "2026-12-15T20:10:00Z",
+        "last_recheck": "J6052",
+        "checked_at": "2026-12-15T14:01:43+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
