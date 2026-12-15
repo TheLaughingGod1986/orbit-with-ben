@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537, J6072.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -105,7 +105,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6044 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 P3:08b v05: one guarded zero-credit start still | HOS PR 1138 / J6042 |
 | J6046 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 P3:08b v05: separately scoped guarded still after pre-Create abort | J6045 / OWB PR 2023 / HOS PR 1139 |
 | J6062 | mini | blocked | – | – | review · Field Order History: St Nazaire drop-off read once Studio shows its retention curve |  |
-| J6072 | any | claimed | codex | 2026-12-15T19:57Z | 011 picture · chief · HOS 011 corrected proposal elected Chief decision after J6058 |  |
 | J6075 | mini | open (after J6072) | – | – | 011 picture · review · HOS 011 P3:08b v07 narrow F1-F3 offline cleanup |  |
 | J6076 | mini | open (after J6075) | – | – | 011 picture · review · HOS 011 independent check of J6075 F1-F3 cleanup |  |
 | J6077 | any | open (after J6076) | – | – | 011 picture · chief · HOS 011 Chief decision after J6075 documentation cleanup |  |
@@ -130,9 +129,9 @@ Do now
 
 Step 1 (read-only, HOS Studio on port 9460, 17:35Z): Public; listed in the Shorts tab; Restrictions '-'; not Made for Kids; no age restriction; Related video = Benjamin Franklin's Kite Experiment Explained (YqCWYlv_LCY, as PACKAGE_MANIFEST relatedVideoId); description matches the s07_leyden_jar_v04 package. Faults: none. Quality badges read SD complete / HD processing / 4K complete; older Short TRkMMfqGez4 shows the same three, so treated as Studio display, not a fault. Studio gave no 'more/less than usual' line, so --typical left out. Feed views = Shorts feed 100% of 29.)
 - J6073 done: Verify condition for J2040 (done)
+- J6072 done: HOS 011 corrected proposal elected Chief decision after J6058 (J6079 elected-Chief deliverable review ACCEPTED documentation FIX at c4af9fd9; HOS PR #1146 merged and verified at 75a70a412938845a56f1c526b076fe75f7fc1dc7 with required checks passing. Decision complete. Next existing J6075 narrow offline F1-F3 correction -> J6076 independent different-family review -> J6077 separate Chief decision. Criterion 6 remains FIX-open; no Create, image acceptance, film-stage PASS, spend or live change. J6044/J6046/J5924 and Ben-watch holds preserved.)
 - J6071 done: HOS 011 independent review of J6058 corrected proposal (Independent different-family review (gemini vs claudecode; prior v06 gemini authorship disclosed) of J6070 HOS draft PR #1144 (14a856c3) published on main-based HOS PR #1145 (75eac261, jobs/reviews/J6071/REVIEW.md + VERDICT.json, 0 media; check_all.sh ALL CHECKS PASS). Verdict: FIX (3 narrow manifest/doc consistency fixes F1-F3: stale J6057/J6058 gate IDs + missing J6058 ruling in mkprompts_v07.py -> GUIDES_v07.json; misplaced (5a32857b) hash in CHECKS_v07.md line 11; 4 unhedged mechanism/outcome assertions + 2 typos in PROPOSAL_v07.md). Core payload (draw_p3_08b_guide_v07.py, clean c1593c58, labelled 5a32857b, measure af488ff4, PROMPTS_v07.json fd9af16a, resolved_full_prompt fbd3900b 6425 chars, verbatim locks, exclusions, R1-R4, compress advisory) verified PASS via verify_proposal_v07.py ALL CHECKS PASS, 2-of-2 bit-identical rebuilds, and full + 4x/8x/10x visual inspection (131 px diff vs v06). Posted HOS desk #694 (#7742863210) and OWB #1775 (#7742863618). 0 Creates/attachments/NAS writes/credits/GBP 0; all holds unchanged; ready for J6072 separate elected-Chief decision.)
 - J6070 done: HOS 011 P3:08b corrected offline proposal after J6058 FIX (done)
 - J6069 done: Verify condition for J5989 (done)
 - J6068 done: Publish J6067 via Claude Code after privacy review (f3d414dd6e) (done)
 - J6067 done: Verify condition for J5972 (J6068 Chief accepted verification; PR2027 merged to main at 1fd30150d644bce5318455f2279b79402fe62aa2. Publication complete. J5972 already closed under existing J6011 offline acceptance. No Create, credit, stage PASS or live change authorised.)
-- J6066 done: Verify condition for J4938 (done)
