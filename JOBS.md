@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5924 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 final Ether Dome descendant start P3:08b v01 (from accepted P3:06b v02 + P3:08a v02) | J5920 |
 | J5926 | mini | blocked | – | – | assembly · Archive the 17 stale History of Science reader copies to the NAS in the night window (Round-2 manifest) |  |
 | J5938 | mini | blocked | gemini | – | studio · OWB sleep film (13q4_EoLEN4): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5936 Step 2) | J5936 |
-| J5953 | mini | open | – | – | 011 picture · for claudecode · image · HOS 011 P4:09a v06: one zero-credit still from accepted J5932 guide | J5932 |
+| J5953 | mini | claimed | claudecode | 2026-12-15T02:36Z | 011 picture · for claudecode · image · HOS 011 P4:09a v06: one zero-credit still from accepted J5932 guide | J5932 |
 
 Recently finished:
 
