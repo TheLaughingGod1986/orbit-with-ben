@@ -107,7 +107,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6033 | mini | open (after J3739) | – | – | for gemini · review · Accidental Inventions Shorts: independent listen to the retaken voice-overs (length 16-19 s) |  |
 | J6044 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 P3:08b v05: one guarded zero-credit start still | HOS PR 1138 / J6042 |
 | J6046 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 P3:08b v05: separately scoped guarded still after pre-Create abort | J6045 / OWB PR 2023 / HOS PR 1139 |
-| J6048 | gemini | claimed | gemini | 2026-12-15T15:47Z | 011 picture · for gemini · review · HOS 011 P3:08b v05 still (J6046, HOS #1140): independent non-producer review | J6046 / HOS PR 1140 |
 | J6049 | any | open (after J6048) | – | – | 011 picture · chief · HOS 011 P3:08b: resolve v05 visual FIX after independent review |  |
 | J6050 | mini | open | – | – | for claudecode · assembly · Publish J6046 Chief review from completed Codex branch |  |
 | J6051 | any | open | – | – | 011 picture · chief · HOS 011 P3:08b v05 still (J6046, HOS #1140): elected-Chief image decision after J6048 review | J6046 / J6048 / HOS PR 1140 / OWB PR 2024 |
@@ -115,6 +114,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 Recently finished:
 
+- J6048 done: HOS 011 P3:08b v05 still (J6046, HOS #1140): independent non-producer review (done)
 - J6047 done: Verify condition for J6044 (Condition unmet. Read J6044 history, J6045 REVIEW and VERIFICATION, active J6046 at 2/6, and current HOS draft 1139 at unchanged 183810a7. Replacement Create traces are present but independent non-producer review and separate elected-Chief image acceptance are absent. J6044 remains blocked; --recheck J6047 recorded, original retry 2026-12-16T13:30:00Z preserved. No generation, spend, stage PASS or live changes.)
 - J6045 done: HOS 011: Chief recovery decision after J6044 pre-Create stop (ACCEPT separately scoped fresh attempt J6046 after verified J6044 pre-Create abort. Nine receipt checks and 13 guard AST matches; 13 privacy tests pass. Decision PR 2023 merged 4eb242f183. J6044/J5924 and all image/film-watch holds remain; no spend or generation.)
 - J6043 done: Verify condition for J5792 (done)
@@ -124,4 +124,3 @@ Recently finished:
 - J6039 done: Verify condition for J3870 (done)
 - J6038 done: Verify condition for J3559 (done)
 - J6037 done: Verify condition for J5989 (done)
-- J6036 done: Verify condition for J5302 (done)
