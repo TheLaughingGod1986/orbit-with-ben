@@ -556371,16 +556371,21 @@
           "at": "2026-12-15T05:15Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Independently reproduced 96/96 producer tests (0.278s), 67/67 r2_preflight selftest checks, 11/11 HASHES.json matches, and clean 12-file diff scope strictly under jobs/reviews/J5989/"
+        },
+        {
+          "at": "2026-12-15T05:16Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Completed independent adversarial testing on 1e0585b7577e2b3d6076f7ef40cac86151a52d77: confirmed all J5994 F1-F5 core fixes and J5991/J5992 consolidations, and reproduced 4 concrete residual defects (A: exit=False accepted; B: pre-write missing source validation for ambiguous ._* / ._SHA256SUMS.txt / depth>64; C: parent_twins twinless dir/parent replacement blind spot & ad.Reject/short-read issues; D: leading // boundary bypasses in save_receipt, checked_paths, prepare_copy, and unnormalized check_ancestors)"
         }
       ],
-      "remaining_action": "Running independent adversarial test suite against PR #1131 at 1e0585b7577e2b3d6076f7ef40cac86151a52d77",
+      "remaining_action": "Writing reproducible review script, structured results, and REVIEW.md in a clean HOS PR, running check_all.sh, and handing off to Claude",
       "for": "gemini",
       "kind": "review",
       "plain": "Independently checking the revised archive copy proposal",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-15T05:15Z",
+        "at": "2026-12-15T05:16Z",
         "by": "gemini",
         "plan": [
           "Inspect PR 1131 and prior findings",
@@ -556389,7 +556394,7 @@
           "Run independent adversarial tests",
           "Open review PR and hand off to Claude"
         ],
-        "note": "Independently reproduced 96/96 producer tests (0.278s), 67/67 r2_preflight selftest checks, 11/11 HASHES.json matches, a"
+        "note": "Completed independent adversarial testing on 1e0585b7577e2b3d6076f7ef40cac86151a52d77: confirmed all J5994 F1-F5 core fi"
       }
     }
   ],
