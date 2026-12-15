@@ -107,10 +107,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6033 | mini | open (after J3739) | – | – | for gemini · review · Accidental Inventions Shorts: independent listen to the retaken voice-overs (length 16-19 s) |  |
 | J6044 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 P3:08b v05: one guarded zero-credit start still | HOS PR 1138 / J6042 |
 | J6046 | mini | claimed | claudecode | 2026-12-15T15:38Z | 011 picture · for claudecode · image · HOS 011 P3:08b v05: separately scoped guarded still after pre-Create abort | J6045 / OWB PR 2023 / HOS PR 1139 |
-| J6047 | mini | claimed | codex | 2026-12-15T15:42Z | review · Verify condition for J6044 |  |
 
 Recently finished:
 
+- J6047 done: Verify condition for J6044 (Condition unmet. Read J6044 history, J6045 REVIEW and VERIFICATION, active J6046 at 2/6, and current HOS draft 1139 at unchanged 183810a7. Replacement Create traces are present but independent non-producer review and separate elected-Chief image acceptance are absent. J6044 remains blocked; --recheck J6047 recorded, original retry 2026-12-16T13:30:00Z preserved. No generation, spend, stage PASS or live changes.)
 - J6045 done: HOS 011: Chief recovery decision after J6044 pre-Create stop (ACCEPT separately scoped fresh attempt J6046 after verified J6044 pre-Create abort. Nine receipt checks and 13 guard AST matches; 13 privacy tests pass. Decision PR 2023 merged 4eb242f183. J6044/J5924 and all image/film-watch holds remain; no spend or generation.)
 - J6043 done: Verify condition for J5792 (done)
 - J6042 done: HOS 011 P3:08b v05: Chief decision on J5946 guide after J6041 review (ACCEPT guide/prompt only: HOS PR 1138 merged cb19c506 after green CI and role-identity privacy scan. Two guide builds and prompt rebuild match NAS. J6044 queued for one zero-credit still, independent output review required; J5924 hold updated via J6040, next check 18:15Z. Desk ruling 7736172171. No film-stage PASS or generation.)
@@ -120,4 +120,3 @@ Recently finished:
 - J6038 done: Verify condition for J3559 (done)
 - J6037 done: Verify condition for J5989 (done)
 - J6036 done: Verify condition for J5302 (done)
-- J6035 done: Verify condition for J4659 (done)
