@@ -560360,9 +560360,14 @@
           "at": "2026-12-15T13:42Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T13:43Z",
+          "by": "codex",
+          "what": "step 0 of 2 done"
         }
       ],
-      "remaining_action": "Verify readiness: Await the separately scoped replacement and its independent acceptance",
+      "remaining_action": "Check whether the replacement still has independent review and Chief acceptance",
       "kind": "review",
       "recheck_of": "J6044",
       "due": "2026-12-15T14:37:33+00:00",
@@ -560377,12 +560382,17 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-15T13:42Z",
+        "of": 2,
+        "at": "2026-12-15T13:43Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check replacement evidence and approvals",
+          "Record the condition and close verification"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
