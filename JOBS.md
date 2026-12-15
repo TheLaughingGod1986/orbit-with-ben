@@ -107,7 +107,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6062 | mini | blocked | – | – | review · Field Order History: St Nazaire drop-off read once Studio shows its retention curve |  |
 | J6076 | mini | open (after J6075) | – | – | 011 picture · for codex · review · `gpt-6-astra` · HOS 011 independent check of J6075 F1-F3 cleanup |  |
 | J6077 | any | open (after J6076) | – | – | 011 picture · chief · HOS 011 Chief decision after J6075 documentation cleanup |  |
-| J6080 | mini | blocked | gemini | – | review · `gemini-argon` · Retention autopsy (7d): "Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) |  |
 
 Recently finished:
 
@@ -116,6 +115,7 @@ Recently finished:
 - J6083 done: Verify condition for J5668 (done)
 - J6082 done: Verify condition for J5924 (done)
 - J6081 done: Verify condition for J5288 (NOT MET. J5783 + J5784 done (WW2 PRs 493/494 merged 15 Dec 09:49Z, v05). Outstanding: independent re-clearance of v05 P04 rewrite + P29 NHHC-75 (404), then Chief script lock. No queue job exists for the re-clearance; Chief to add. J5288 hold updated (last_recheck J6081, check 16 Dec 06:00Z).)
+- J6080 done: Retention autopsy (7d): "Space Documentary: A Calm 600-Light-Year Journey From Earth" (ileYnHpLLCU) (Chief (claude) 15 Dec: 7-day autopsy accepted and OWB PR #2028 merged (records plus one evidence line on LEARNINGS row 38). Trim: none, agreed (25 views, under the trim floor). T040 untouched. The Journey format test's 14-day readout on 22 Dec stands (25 views at day 7 against the 500 keep / 230 drop bars).)
 - J6079 done: Publish J6072 via Claude Code after privacy review (c4af9fd9ac) (Chief ACCEPT: full two-file diff privacy-clean, exact c4af9fd9 head and all required checks verified. HOS PR #1146 merged as 75a70a412938845a56f1c526b076fe75f7fc1dc7; GitHub merged state read back. Accept J6072 documentation FIX; next J6075 after J6072, then independent J6076 and Chief J6077. Criterion 6 FIX-open; no Create or stage PASS; all production and Ben-watch holds preserved.)
 - J6078 done: Verify condition for J6072 (Verified HOS PR #1146 at c4af9fd9ac7c68b19780f354634ac13a6bbfcb60: published by Claude Code, main base, required checks SUCCESS, still OPEN/unmerged. Updated J6072 hold with --recheck J6078; J6079 owns Chief merge and acceptance. Retry preserved at 2026-12-15T18:39:56Z. Original FIX and all generation/film holds unchanged.)
 - J6075 done: HOS 011 P3:08b v07 narrow F1-F3 offline cleanup (done)
@@ -134,4 +134,3 @@ Do now
   - Nothing to fix.
 
 Step 1 (read-only, HOS Studio on port 9460, 17:35Z): Public; listed in the Shorts tab; Restrictions '-'; not Made for Kids; no age restriction; Related video = Benjamin Franklin's Kite Experiment Explained (YqCWYlv_LCY, as PACKAGE_MANIFEST relatedVideoId); description matches the s07_leyden_jar_v04 package. Faults: none. Quality badges read SD complete / HD processing / 4K complete; older Short TRkMMfqGez4 shows the same three, so treated as Studio display, not a fault. Studio gave no 'more/less than usual' line, so --typical left out. Feed views = Shorts feed 100% of 29.)
-- J6073 done: Verify condition for J2040 (done)
