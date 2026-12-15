@@ -550486,13 +550486,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-15T02:59Z",
-      "eta": "2026-12-15T04:59Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-14T19:53Z",
-      "result": "",
+      "result": "publish via Claude Code: /private/tmp/J5926-hos codex/J5926-stale-readers",
       "history": [
         {
           "at": "2026-12-14T19:53Z",
@@ -550588,6 +550588,11 @@
           "at": "2026-12-15T03:03Z",
           "by": "codex",
           "what": "step 2 of 4 done: Stopped all four cleanup controllers: final comparison silently ignored unexpected AppleDouble entries contrary to accepted guard. Completion codes 143 are intentional stops, not success. Four prior moves recorded; thirteen roots remain locally. Evidence commit 6c22f59b in /private/tmp/J5926-hos. Publication push rejected; handoff follows."
+        },
+        {
+          "at": "2026-12-15T03:03Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /private/tmp/J5926-hos codex/J5926-stale-readers"
         }
       ],
       "remaining_action": "Repair and independently review the archive verification before removing more local copies",
@@ -550606,6 +550611,11 @@
           "Record results and handover"
         ],
         "note": "Stopped all four cleanup controllers: final comparison silently ignored unexpected AppleDouble entries contrary to accep"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /private/tmp/J5926-hos codex/J5926-stale-readers",
+        "check_at": "2026-12-15T09:03:39+00:00"
       }
     },
     {
