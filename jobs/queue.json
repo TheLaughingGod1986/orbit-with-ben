@@ -1,5 +1,5 @@
 {
-  "next_id": 6063,
+  "next_id": 6064,
   "jobs": [
     {
       "id": "J0001",
@@ -321878,6 +321878,11 @@
           "at": "2026-12-15T06:46Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-15T12:50:00Z"
+        },
+        {
+          "at": "2026-12-15T14:50Z",
+          "by": "relay",
+          "what": "condition verification queued: J6063"
         }
       ],
       "remaining_action": "Recheck floating dry docks search demand at the next weekly research before script lock or voice-over",
@@ -321888,10 +321893,11 @@
       "hold": {
         "type": "input",
         "condition": "UNVERIFIED 15 Dec 06:48Z (J6015, claudecode on Mini): still no vidIQ tool on the Mini (claude mcp list: no MCP servers; no vidIQ in Codex/Gemini config), so the weekly exact-phrase re-read could not run. Last proven reading stays J5412 (10 Dec, PR #1868): floating dry dock, floating dry dock ww2 and ulithi each <750 estimated monthly searches, below the 10000 requirement; markets unknown. Needs a vidIQ-capable worker (J5412 was Codex). Keep WW2 007 undated and production held. All original claims fixes, viewer review and script-lock gates remain.",
-        "check_at": "2026-12-15T12:50:00Z",
+        "check_at": "2026-12-15T15:50:45+00:00",
         "last_recheck": "J6015",
         "checked_at": "2026-12-15T06:46:41+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6063"
       }
     },
     {
@@ -561316,6 +561322,37 @@
         "check_at": "2026-12-22T12:00:00Z",
         "release": "auto"
       }
+    },
+    {
+      "id": "J6063",
+      "title": "Verify condition for J3481",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3481: UNVERIFIED 15 Dec 06:48Z (J6015, claudecode on Mini): still no vidIQ tool on the Mini (claude mcp list: no MCP servers; no vidIQ in Codex/Gemini config), so the weekly exact-phrase re-read could not run. Last proven reading stays J5412 (10 Dec, PR #1868): floating dry dock, floating dry dock ww2 and ulithi each <750 estimated monthly searches, below the 10000 requirement; markets unknown. Needs a vidIQ-capable worker (J5412 was Codex). Keep WW2 007 undated and production held. All original claims fixes, viewer review and script-lock gates remain.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3481 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-15T14:50Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-15T14:50Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Recheck floating dry docks search demand at the next weekly research before script lock or voice-over",
+      "kind": "review",
+      "recheck_of": "J3481",
+      "due": "2026-12-14T18:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [

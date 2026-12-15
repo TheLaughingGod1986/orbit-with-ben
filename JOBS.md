@@ -111,6 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6058 | any | open (after J6057) | – | – | 011 picture · chief · HOS 011 P3:08b v06 offline proposal Chief decision |  |
 | J6061 | any | open | – | – | for claudecode · review · Field Order History: add four picture lessons from the B-29 drop-off read to LEARNINGS |  |
 | J6062 | mini | blocked | – | – | review · Field Order History: St Nazaire drop-off read once Studio shows its retention curve |  |
+| J6063 | any | open | – | – | review · Verify condition for J3481 |  |
 
 Recently finished:
 
