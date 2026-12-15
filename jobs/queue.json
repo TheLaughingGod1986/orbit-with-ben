@@ -557186,19 +557186,32 @@
           "at": "2026-12-15T06:48Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T06:48Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Correct the disabled driver and prove failure paths with offline tests",
+      "remaining_action": "Reading J5978 FIX and the stacked #1116/#1118/#1120 prep",
       "kind": "assembly",
       "plain": "Fix the safety check that sets aside an unverified surgery image",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-15T06:48Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read review + stacked PRs",
+          "Build v09 correction from #1120",
+          "Quarantine wrapper + fault tests",
+          "Run tests, manifests, repo checks",
+          "Main-based PR + park for review"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J6010",
