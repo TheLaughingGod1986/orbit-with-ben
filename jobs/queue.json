@@ -555234,13 +555234,13 @@
       "stage": "",
       "after": "J5984",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-15T03:53Z",
-      "eta": "2026-12-15T05:53Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-15T03:21Z",
-      "result": "",
+      "result": "FIX: PR1122 aeb224fb rejected for restart; no metadata or v02 execution amendment. Evidence PR1124 and PR1123 merged; ruling PR1126 merged at 69db304c316b with all required checks green. Four prior payloads verified against reconstruction, strict inventory FAIL retained, archives/markers untouched. J5991 repair -> J5992 independent review queued; J5926 dependency hold and 16 Dec 01:00Z recheck retained; J4659 unchanged. Desk 7722930385; thread 7722930293.",
       "history": [
         {
           "at": "2026-12-15T03:21Z",
@@ -555271,6 +555271,11 @@
           "at": "2026-12-15T04:01Z",
           "by": "codex",
           "what": "step 3 of 3 done: Ruling PR1126 merged at 69db304c316b; evidence PRs merged, repository checks pass, desk/thread handover posted; repair and independent review queued."
+        },
+        {
+          "at": "2026-12-15T04:01Z",
+          "by": "codex",
+          "what": "done: FIX: PR1122 aeb224fb rejected for restart; no metadata or v02 execution amendment. Evidence PR1124 and PR1123 merged; ruling PR1126 merged at 69db304c316b with all required checks green. Four prior payloads verified against reconstruction, strict inventory FAIL retained, archives/markers untouched. J5991 repair -> J5992 independent review queued; J5926 dependency hold and 16 Dec 01:00Z recheck retained; J4659 unchanged. Desk 7722930385; thread 7722930293."
         }
       ],
       "remaining_action": "Decision complete; archive sweep remains held pending the queued repairs",
@@ -555287,7 +555292,8 @@
           "Publish decision and retain restart hold"
         ],
         "note": "Ruling PR1126 merged at 69db304c316b; evidence PRs merged, repository checks pass, desk/thread handover posted; repair a"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1126"
     },
     {
       "id": "J5986",
