@@ -557466,13 +557466,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-15T06:53Z",
-      "eta": "2026-12-15T08:53Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-15T06:43Z",
-      "result": "",
+      "result": "Verified condition unmet: J6009 delivered draft HOS1133 at 2e55b5732dcca9113954ebcc47afe7e368aa079f, OPEN and unmerged; J6010 independent review and J6011 separate acceptance remain open. J5972 dependency hold refreshed with recheck J6014 and 09:00Z check. HOS desk report 7726491819. No production authority or live changes.",
       "history": [
         {
           "at": "2026-12-15T06:43Z",
@@ -557513,6 +557513,11 @@
           "at": "2026-12-15T06:55Z",
           "by": "codex",
           "what": "step 3 of 3 done: Parent dependency hold updated with recheck J6014 and 09:00Z check; repair delivered but independent review, Chief acceptance and main publication remain unmet."
+        },
+        {
+          "at": "2026-12-15T06:55Z",
+          "by": "codex",
+          "what": "done: Verified condition unmet: J6009 delivered draft HOS1133 at 2e55b5732dcca9113954ebcc47afe7e368aa079f, OPEN and unmerged; J6010 independent review and J6011 separate acceptance remain open. J5972 dependency hold refreshed with recheck J6014 and 09:00Z check. HOS desk report 7726491819. No production authority or live changes."
         }
       ],
       "remaining_action": "Verification complete; parent awaits independent review and acceptance",
@@ -557542,7 +557547,8 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/issues/694#issuecomment-7726491819"
     },
     {
       "id": "J6015",
