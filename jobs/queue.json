@@ -551931,9 +551931,14 @@
           "at": "2026-12-15T00:20Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-15T00:21Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: J5951 review verified PR #2006 merge 427164120c, actual source_preflight, 79 tests; J5302 reopened with original plan at 2/3."
         }
       ],
-      "remaining_action": "Publish the completed local merge, then reopen Pluto rendering",
+      "remaining_action": "Completed enrollment and reopened Pluto rendering",
       "due": "2026-12-16T12:00:00Z",
       "kind": "chief",
       "plain": "Finish approving the Pluto replacement builder before rendering can resume",
@@ -551941,12 +551946,16 @@
         "OWB:034"
       ],
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-15T00:20Z",
+        "at": "2026-12-15T00:21Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify accepted builder and exact inputs",
+          "Enroll duration permission and merge",
+          "Reopen render job and report"
+        ],
+        "note": "J5951 review verified PR #2006 merge 427164120c, actual source_preflight, 79 tests; J5302 reopened with original plan at"
       }
     },
     {
