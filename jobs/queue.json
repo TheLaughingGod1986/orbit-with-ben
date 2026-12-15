@@ -542057,6 +542057,11 @@
           "at": "2026-12-15T01:48Z",
           "by": "relay",
           "what": "condition verification queued: J5967"
+        },
+        {
+          "at": "2026-12-15T02:37Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-15T08:45:00Z"
         }
       ],
       "remaining_action": "Read Gemini's critique and finalise KEEP/FIX for both thumbnails",
@@ -542088,10 +542093,12 @@
         "OWB:019"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Gemini packaging critique J5965 (05_Analytics/tests/panels/owb-j5819-jupiter-andromeda-2026-12-15/gemini.md) delivered; then read it, finalise KEEP/FIX in jobs/reviews/J5819/REVIEW.md (PR 2013) and park for a non-maker Chief",
-        "check_at": "2026-12-15T02:48:38+00:00",
-        "recheck_task": "J5967"
+        "type": "input",
+        "condition": "MET 02:40Z (J5967): Gemini J5965 gemini.md on main 149ad934bd; final verdicts in PR 2013 head 846990bbf7: 020 Jupiter B FIX, 019 Andromeda B FIX (reviewer + Gemini agree). Parked for non-maker Chief: rule on the FIX verdicts, merge PR 2013, then close J5819 (jobs.py reopen J5819 then done) and, if agreed, commission v02 rebuild + fresh independent review. No Studio task, no ledger transition.",
+        "check_at": "2026-12-15T08:45:00Z",
+        "last_recheck": "J5967",
+        "checked_at": "2026-12-15T02:37:35+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
