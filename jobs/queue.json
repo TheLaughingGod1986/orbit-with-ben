@@ -554645,13 +554645,13 @@
       "stage": "edit",
       "after": "J5964",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-15T04:53Z",
-      "eta": "2026-12-15T06:53Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-15T02:30Z",
-      "result": "",
+      "result": "Qualifying R02 candidate for independent non-producer enrolment review: PR #2015 exact head 4dde93ffb7272c6df781542bc68bde6e6f58ede9 (branch claudecode/J5975-observatory, on top of #2010). Budget reconciled: 0 observatory work before J5975 (only post-ruling run macbook 01:24-01:34 committed no replacement sources investigated); this run 1 asset, ~4 active min (04:54-04:57Z), stopped at first qualifier. Asset: ESO uhd_yb_paranal_02 'Auxiliary Telescope at work at Paranal', ESO/B. Tafreshi, CC BY 4.0 (credit must be shown, unaltered), sha 78865c99; already in OWB 026 pool. Source frames 0-66 retimed 25->30 fps, static crop, 0.889x downscale, full bleed. Floors std 13.44/edge .0259 unchanged: bare 0/67 fail (min std 32.06), composited grain+captions 0/67 (min 34.70). v05 prep: decl dd3b41947f4d (unchanged from v04, loop rows untouched), cuts 42c2d260767ccb2f4283f4981dd8650e83c4bcf4303189770ea8db6487a20680, preflight cut 7, 0 reuse fails, only R02 differs. Open for reviewer: moving-video check (producer stills only), R02 source path in cut digest is MiniWork scratch copy (recompute if moved to NAS pool), credit line, 026 cross-film reuse. No generation, spend, NAS write, render, registry or live change. J5302 stays held.",
       "history": [
         {
           "at": "2026-12-15T02:30Z",
@@ -554682,6 +554682,11 @@
           "at": "2026-12-15T05:04Z",
           "by": "claudecode",
           "what": "step 4 of 4 done: PR #2015 head 4dde93ff: v05 cuts 42c2d260, decl dd3b4194 (unchanged); bare 0/67, composite 0/67 fail"
+        },
+        {
+          "at": "2026-12-15T05:04Z",
+          "by": "claudecode",
+          "what": "done: Qualifying R02 candidate for independent non-producer enrolment review: PR #2015 exact head 4dde93ffb7272c6df781542bc68bde6e6f58ede9 (branch claudecode/J5975-observatory, on top of #2010). Budget reconciled: 0 observatory work before J5975 (only post-ruling run macbook 01:24-01:34 committed no replacement sources investigated); this run 1 asset, ~4 active min (04:54-04:57Z), stopped at first qualifier. Asset: ESO uhd_yb_paranal_02 'Auxiliary Telescope at work at Paranal', ESO/B. Tafreshi, CC BY 4.0 (credit must be shown, unaltered), sha 78865c99; already in OWB 026 pool. Source frames 0-66 retimed 25->30 fps, static crop, 0.889x downscale, full bleed. Floors std 13.44/edge .0259 unchanged: bare 0/67 fail (min std 32.06), composited grain+captions 0/67 (min 34.70). v05 prep: decl dd3b41947f4d (unchanged from v04, loop rows untouched), cuts 42c2d260767ccb2f4283f4981dd8650e83c4bcf4303189770ea8db6487a20680, preflight cut 7, 0 reuse fails, only R02 differs. Open for reviewer: moving-video check (producer stills only), R02 source path in cut digest is MiniWork scratch copy (recompute if moved to NAS pool), credit line, 026 cross-film reuse. No generation, spend, NAS write, render, registry or live change. J5302 stays held."
         }
       ],
       "remaining_action": "Independent non-producer enrolment review of PR #2015",
@@ -554704,7 +554709,8 @@
       },
       "taskKeys": [
         "OWB:034"
-      ]
+      ],
+      "done_ref": "4dde93ffb7272c6df781542bc68bde6e6f58ede9"
     },
     {
       "id": "J5976",
