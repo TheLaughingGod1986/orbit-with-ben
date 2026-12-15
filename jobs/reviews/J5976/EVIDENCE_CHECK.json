@@ -1,0 +1,89 @@
+{
+  "head": "4dde93ffb7272c6df781542bc68bde6e6f58ede9",
+  "declaration_digest": "dd3b41947f4d238062bd44dd8cc1684f49324718103c96334a1627a7bbc772ef",
+  "cuts_digest": "42c2d260767ccb2f4283f4981dd8650e83c4bcf4303189770ea8db6487a20680",
+  "changed_rows": [
+    {
+      "row": "R02",
+      "keys": [
+        "upscale",
+        "note",
+        "framing",
+        "source"
+      ]
+    },
+    {
+      "row": "R03",
+      "keys": [
+        "source"
+      ]
+    }
+  ],
+  "frames": [
+    [
+      "R01",
+      0,
+      74
+    ],
+    [
+      "R02",
+      74,
+      141
+    ],
+    [
+      "R03",
+      141,
+      279
+    ],
+    [
+      "R04",
+      279,
+      366
+    ],
+    [
+      "R05",
+      366,
+      477
+    ],
+    [
+      "R06",
+      477,
+      588
+    ],
+    [
+      "R07",
+      588,
+      692
+    ],
+    [
+      "R08",
+      692,
+      710
+    ]
+  ],
+  "R02_BARE_FLOOR.json": {
+    "frames": 67,
+    "failures": 0,
+    "min_std": 32.06,
+    "min_edge": 0.0669
+  },
+  "R02_COMPOSITE_FLOOR.json": {
+    "frames": 67,
+    "failures": 0,
+    "min_std": 34.7,
+    "min_edge": 0.072
+  },
+  "source_sha256": "78865c9938744449f9af1fdf6c7fdb8780ffe944f1f25f19db4af48b7be00937",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "width": 3840,
+        "height": 2160,
+        "r_frame_rate": "25/1",
+        "nb_frames": "270"
+      }
+    ]
+  }
+}
