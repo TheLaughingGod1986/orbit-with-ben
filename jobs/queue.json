@@ -1,5 +1,5 @@
 {
-  "next_id": 6142,
+  "next_id": 6143,
   "jobs": [
     {
       "id": "J0001",
@@ -566552,6 +566552,11 @@
           "at": "2026-12-16T09:22Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-16T12:00:00Z"
+        },
+        {
+          "at": "2026-12-16T10:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J6142"
         }
       ],
       "remaining_action": "Await tested scroll restoration and separate Chief authorization before another attempt",
@@ -566576,7 +566581,8 @@
       "hold": {
         "type": "dependency",
         "condition": "J6132 Chief review accepted diagnostic evidence, HOS PR1156 merged bfa5dd0521f3bfc96fea643fa44490607c043de2. Remain STOP-held pending J6140 offline scroll restoration correction, accepted/merged by elected Chief, plus a separate explicit recommission. No login required by observed diagnostic; no automatic release on J6140 completion. Preserve armed copy and attempt; no attachments/Create/retries/credits. J6116/J6117 remain dependent and criterion 6 FIX-open.",
-        "check_at": "2026-12-16T12:00:00Z"
+        "check_at": "2026-12-16T11:00:23+00:00",
+        "recheck_task": "J6142"
       }
     },
     {
@@ -568464,6 +568470,37 @@
       "remaining_action": "Resolve evidence-only check reporting and merge the completed review record",
       "kind": "chief",
       "plain": "Files the completed phone-link fix review after checking its saved test results"
+    },
+    {
+      "id": "J6142",
+      "title": "Verify condition for J6115",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6115: J6132 Chief review accepted diagnostic evidence, HOS PR1156 merged bfa5dd0521f3bfc96fea643fa44490607c043de2. Remain STOP-held pending J6140 offline scroll restoration correction, accepted/merged by elected Chief, plus a separate explicit recommission. No login required by observed diagnostic; no automatic release on J6140 completion. Preserve armed copy and attempt; no attachments/Create/retries/credits. J6116/J6117 remain dependent and criterion 6 FIX-open.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6115 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-16T10:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T10:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await tested scroll restoration and separate Chief authorization before another attempt",
+      "kind": "review",
+      "recheck_of": "J6115",
+      "due": "2026-12-16T11:00:23+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
