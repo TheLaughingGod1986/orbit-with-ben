@@ -109,7 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6169 | mini | blocked | codex | – | 137 script · review · HOS 137: shorter Shorts script proposal after exhausted retakes | J6168 |
 | J6170 | any | blocked | codex | – | 011 picture · chief · HOS 011: independent Chief review of corrected predecessor proposal | https://github.com/TheLaughingGod1986/history-of-science/pull/180#issuecomment-7779574421 |
 | J6171 | mini | open (after J6170) | – | – | 011 picture · assembly · HOS 011: prepare accepted successor wiring offline |  |
-| J6172 | mini | open | – | – | for claudecode · assembly · Publish J6170 via Claude Code after privacy review (c498e300a9) |  |
+| J6172 | mini | open | – | – | for codex · assembly · Publish J6170 via Claude Code after privacy review (c498e300a9) |  |
 | J6174 | mini | open | – | – | review · Verify condition for J4484 |  |
 | J6175 | mini | blocked | macbook-2 | – | review · Verify condition for J4678 |  |
 | J6176 | mini | open | – | – | review · Verify condition for J4690 |  |
