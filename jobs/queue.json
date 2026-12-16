@@ -573467,13 +573467,13 @@
       "stage": "picture",
       "after": "J6191",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-16T21:32Z",
-      "eta": "2026-12-16T23:32Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-16T21:16Z",
-      "result": "",
+      "result": "Chief ACCEPT: fresh real-lock rerun confirms exact J6191 receipt, 81 of 81 spend matches and v03 predecessor ok. J6180 reopened with evidence solely for existing explicit commission decision after J6171; adapter stays disabled and all production holds preserved. HOS PR1170 merged 8f3ab486; ruling and hash correction PR1171 merged 0fea2db5, required checks green. No spend or media action.",
       "history": [
         {
           "at": "2026-12-16T21:16Z",
@@ -573524,6 +573524,11 @@
           "at": "2026-12-16T21:32Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T21:32Z",
+          "by": "codex",
+          "what": "done: Chief ACCEPT: fresh real-lock rerun confirms exact J6191 receipt, 81 of 81 spend matches and v03 predecessor ok. J6180 reopened with evidence solely for existing explicit commission decision after J6171; adapter stays disabled and all production holds preserved. HOS PR1170 merged 8f3ab486; ruling and hash correction PR1171 merged 0fea2db5, required checks green. No spend or media action."
         }
       ],
       "remaining_action": "Finish recording the accepted accounting check and commission follow-up",
@@ -573548,7 +573553,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1171"
     }
   ],
   "focus": [
