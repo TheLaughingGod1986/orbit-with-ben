@@ -575130,6 +575130,11 @@
           "at": "2026-12-16T23:50Z",
           "by": "relay",
           "what": "condition verification queued: J6220"
+        },
+        {
+          "at": "2026-12-16T23:57Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-17T06:00:00Z"
         }
       ],
       "remaining_action": "Publish the completed decision through Claude Code privacy review",
@@ -575151,10 +575156,12 @@
         "HOS:011"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6214-decision codex/J6214-decision",
-        "check_at": "2026-12-17T00:50:30+00:00",
-        "recheck_task": "J6220"
+        "type": "input",
+        "condition": "MET for publication: branch codex/J6214-decision pushed at 57b817d948497f05511c036b739d695ae0209d38 and HOS PR #1180 is OPEN at that exact head, MERGEABLE (J6221 privacy review clean). Remaining: Chief merges PR #1180 at that head, then reopens/completes J6214 (chief kind, worker cannot reopen).",
+        "check_at": "2026-12-17T06:00:00Z",
+        "last_recheck": "J6220",
+        "checked_at": "2026-12-16T23:57:39+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
