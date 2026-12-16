@@ -535543,19 +535543,33 @@
           "at": "2026-12-16T14:23Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T14:23Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Started J5739 for FOH 015 (FY9D-R2ORPo); verifying existing records before CDP 9222 read"
         }
       ],
-      "remaining_action": "Read the next two complete days of Higgins Boat viewer response once reporting catches up",
+      "remaining_action": "Reviewing prior J5726/J5727 evidence and checking completed 12-13 Dec API snapshot data",
       "kind": "studio",
       "plain": "Check whether new viewers are finding and watching the Higgins Boat film",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-16T14:23Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Review prior FOH 015 evidence and API data",
+          "Read 12-13 Dec Pacific Studio analytics via CDP 9222",
+          "Check title phrase US top-50 rank via vidIQ",
+          "Assess stranger traffic and write dated evidence note and JSON",
+          "Open reviewable PR and post thread report"
+        ],
+        "note": "Started J5739 for FOH 015 (FY9D-R2ORPo); verifying existing records before CDP 9222 read"
+      },
+      "taskKeys": [
+        "WW2:015"
+      ]
     },
     {
       "id": "J5740",
