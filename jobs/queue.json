@@ -1,5 +1,5 @@
 {
-  "next_id": 6099,
+  "next_id": 6100,
   "jobs": [
     {
       "id": "J0001",
@@ -560798,6 +560798,11 @@
           "at": "2026-12-15T20:14Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-16T03:15:00Z"
+        },
+        {
+          "at": "2026-12-16T03:15Z",
+          "by": "relay",
+          "what": "condition verification queued: J6099"
         }
       ],
       "remaining_action": "Wait for the v06 correction, its independent review and the Chief decision",
@@ -560825,10 +560830,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (claudecode J6088, 20:20Z): J6056/J6057/J6058 are done, but J6058 ruled FIX on v06 (HOS #1143), not KEEP. Corrected chain: J6070/J6072 done, J6075 v07 F1-F3 cleanup done; J6076 independent non-Claude check still open (parked for Chief reroute to codex/gemini) and J6077 Chief decision not started. No Create or image acceptance authorised; any new still needs its own bounded one-attempt Chief scope. Preserve J6044/J5924 and film holds.",
-        "check_at": "2026-12-16T03:15:00Z",
+        "check_at": "2026-12-16T04:15:28+00:00",
         "last_recheck": "J6088",
         "checked_at": "2026-12-15T20:14:40+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6099"
       },
       "escalated_at": "2026-12-15T14:50Z"
     },
@@ -564791,6 +564797,37 @@
         "note": "PR 2030 merged as 6f8ace96f0 after green CI; shared checkout updated. Cloudflare board deployment cd02080b completed; ex"
       },
       "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2030"
+    },
+    {
+      "id": "J6099",
+      "title": "Verify condition for J6046",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6046: NOT MET (claudecode J6088, 20:20Z): J6056/J6057/J6058 are done, but J6058 ruled FIX on v06 (HOS #1143), not KEEP. Corrected chain: J6070/J6072 done, J6075 v07 F1-F3 cleanup done; J6076 independent non-Claude check still open (parked for Chief reroute to codex/gemini) and J6077 Chief decision not started. No Create or image acceptance authorised; any new still needs its own bounded one-attempt Chief scope. Preserve J6044/J5924 and film holds.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6046 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-16T03:15Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T03:15Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for the v06 correction, its independent review and the Chief decision",
+      "kind": "review",
+      "recheck_of": "J6046",
+      "due": "2026-12-16T04:15:28+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
