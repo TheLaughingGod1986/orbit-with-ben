@@ -1,5 +1,5 @@
 {
-  "next_id": 6114,
+  "next_id": 6115,
   "jobs": [
     {
       "id": "J0001",
@@ -527532,6 +527532,11 @@
           "at": "2026-12-15T06:32Z",
           "by": "macbook",
           "what": "condition recorded; next verification 2026-12-15T12:35:00Z"
+        },
+        {
+          "at": "2026-12-16T06:35Z",
+          "by": "relay",
+          "what": "condition verification queued: J6114"
         }
       ],
       "remaining_action": "Chief to review PR #1929/#1980/#1988/#1990/#2001/J6007, authorize Slot 1 tmp_pack cleanup scope, and route J5651 off Codex --approve-for-me before re-running cleanup",
@@ -527551,10 +527556,11 @@
       "hold": {
         "type": "input",
         "condition": "Chief review of PR #1929 and authorization for Slot 1 tmp_pack cleanup (explicit approval of git prune --expire=2.hours.ago scope or narrower cleanup command) plus routing J5651 off Codex --approve-for-me (which rejected both rm and git prune)",
-        "check_at": "2026-12-15T12:35:00Z",
+        "check_at": "2026-12-16T07:35:02+00:00",
         "last_recheck": "J6007",
         "checked_at": "2026-12-15T06:32:07+00:00",
-        "checked_by": "macbook"
+        "checked_by": "macbook",
+        "recheck_task": "J6114"
       }
     },
     {
@@ -566118,6 +566124,37 @@
         ],
         "note": "wait --type input --recheck J6113 accepted on J6105 (check_at 12:30Z); Chief reopen command in condition"
       }
+    },
+    {
+      "id": "J6114",
+      "title": "Verify condition for J5651",
+      "needs": "macbook",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5651: Chief review of PR #1929 and authorization for Slot 1 tmp_pack cleanup (explicit approval of git prune --expire=2.hours.ago scope or narrower cleanup command) plus routing J5651 off Codex --approve-for-me (which rejected both rm and git prune). Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5651 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-16T06:35Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T06:35Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Chief to review PR #1929/#1980/#1988/#1990/#2001/J6007, authorize Slot 1 tmp_pack cleanup scope, and route J5651 off Codex --approve-for-me before re-running clea",
+      "kind": "review",
+      "recheck_of": "J5651",
+      "due": "2026-12-16T07:35:02+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
