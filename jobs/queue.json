@@ -567760,16 +567760,21 @@
           "at": "2026-12-16T08:56Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Reproduced exact J6115 stop read-only on Flow project page: session is signed in to required Ultra account (no login needed); attrib.snapshot() leaves gallery scrolled down, auto-hiding flow-tile-view-header > header (visibility:hidden), so BALANCE_EVIDENCE_JS drops the header Google Account aria-label while read_live_balance still clicks hidden Account details and reads ULTRA+balance from the visible Account settings dialog -> accounts=[] -> verify_account_list raises GuardError. Verified scrollTop=0 immediately restores visibility and accounts_count=1."
+        },
+        {
+          "at": "2026-12-16T08:58Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Drafted privacy-clean REPORT.md, DOM_OBSERVATIONS.json, and CORRECTION_AND_TEST_PLAN.md in clean worktree /Volumes/MiniWork/scratch/J6132-hos-diagnostic"
         }
       ],
-      "remaining_action": "Drafting privacy-clean diagnostic evidence report and proposed correction/test plan",
+      "remaining_action": "Running HOS check_all.sh, privacy audit, commit, push, and opening evidence PR for Chief",
       "kind": "studio",
       "plain": "Find why account verification stopped the surgery picture experiment",
       "mini_only": true,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-16T08:56Z",
+        "at": "2026-12-16T08:58Z",
         "by": "gemini",
         "plan": [
           "Read J6115, J6127, J6112 evidence",
@@ -567778,7 +567783,7 @@
           "Draft privacy-clean diagnostic report and fix/test plan",
           "Open privacy-clean evidence PR and park for Chief"
         ],
-        "note": "Reproduced exact J6115 stop read-only on Flow project page: session is signed in to required Ultra account (no login nee"
+        "note": "Drafted privacy-clean REPORT.md, DOM_OBSERVATIONS.json, and CORRECTION_AND_TEST_PLAN.md in clean worktree /Volumes/MiniW"
       },
       "taskKeys": [
         "HOS:011"
