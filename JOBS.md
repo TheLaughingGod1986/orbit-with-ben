@@ -109,7 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6132 | mini | blocked | gemini | – | 011 picture · studio · HOS 011: diagnose J6115 pre-attachment account verification stop |  |
 | J6137 | mini | blocked | codex | – | 005 upload · studio · FOH 005: dated reach and referral reassessment on 19 December | J6131,J5235,7765009145 |
 | J6138 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J6139 | mini | claimed | claudecode | 2026-12-16T11:16Z | for claudecode · assembly · Board: the 'Link this phone' page must not hang on 'One moment' (timeout and Try again) |  |
+| J6139 | mini | blocked | claudecode | – | for claudecode · assembly · Board: the 'Link this phone' page must not hang on 'One moment' (timeout and Try again) |  |
 
 Recently finished:
 

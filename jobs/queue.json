@@ -568244,13 +568244,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-16T09:16Z",
-      "eta": "2026-12-16T11:16Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-16T09:15Z",
-      "result": "",
+      "result": "parked for Chief: review + merge PR #2039, then production deploy (python3 build.py && npx wrangler pages deploy dist --project-name studio-kanban --branch main) and recheck both hosts. Cause proven: J5551's page script was a syntax error (bare quotes from \\\" in a template literal), so it never ran; live board.oppti.dev/api/pair stays on One moment in headless Chrome. Fix adds a 15 s timeout, Try again and one visible retry. 116 board tests OK; 5 new tests fail on the old page. Preview ef06fa92: 200 + noindex on / /tracker /ai /version.json /api/pair. No link minted or used, no #219 write, £0. The unused J5551 link (expires 19 Dec 00:21Z) should work after the deploy.",
       "history": [
         {
           "at": "2026-12-16T09:15Z",
@@ -568276,6 +568276,11 @@
           "at": "2026-12-16T09:19Z",
           "by": "claudecode",
           "what": "step 4 of 5 done: PR #2039 open; preview ef06fa92 checked (200 + noindex on 5 paths; the fixed script runs in headless Chrome); live page reproduced stuck"
+        },
+        {
+          "at": "2026-12-16T09:19Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: review + merge PR #2039, then production deploy (python3 build.py && npx wrangler pages deploy dist --project-name studio-kanban --branch main) and recheck both hosts. Cause proven: J5551's page script was a syntax error (bare quotes from \\\" in a template literal), so it never ran; live board.oppti.dev/api/pair stays on One moment in headless Chrome. Fix adds a 15 s timeout, Try again and one visible retry. 116 board tests OK; 5 new tests fail on the old page. Preview ef06fa92: 200 + noindex on / /tracker /ai /version.json /api/pair. No link minted or used, no #219 write, £0. The unused J5551 link (expires 19 Dec 00:21Z) should work after the deploy."
         }
       ],
       "remaining_action": "Chief: review and merge PR #2039, then production deploy",
