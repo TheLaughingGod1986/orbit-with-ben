@@ -566748,9 +566748,14 @@
           "at": "2026-12-16T16:07Z",
           "by": "relay",
           "what": "condition verification queued: J6157"
+        },
+        {
+          "at": "2026-12-16T16:15Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-16T22:15:00Z"
         }
       ],
-      "remaining_action": "Await tested scroll restoration and separate Chief authorization before another attempt",
+      "remaining_action": "Await the queued Chief decision on the preserved experiment attempt",
       "for": "codex",
       "kind": "image",
       "plain": "Make one carefully limited surgery picture experiment",
@@ -566771,12 +566776,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "NOT MET (J6142, 16 Dec 10:05Z): J6140 offline scroll-restoration fix is HOS PR #1157, OPEN, unmerged, 0 reviews; J6140 blocked parked for elected Chief code review. No separate explicit Chief recommission exists in the queue. Remain STOP-held: needs PR #1157 accepted/merged by elected Chief AND a separate explicit recommission; no automatic release. Preserve armed copy and attempt; no attachments/Create/retries/credits. J6116/J6117 dependent; criterion 6 FIX-open.",
-        "check_at": "2026-12-16T17:07:56+00:00",
-        "last_recheck": "J6142",
-        "checked_at": "2026-12-16T10:04:00+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6157"
+        "condition": "PARTLY MET (J6157, 16 Dec): HOS PR1157 is merged on main at 5d06c29ec5f8369333be851bc006337c44a6b286, 14:46:38Z; Claude independent ACCEPT recorded in J6140. Only separate elected-Chief recommission resolving preserved attempt state remains unmet, now queued as J6158. Keep STOP; no automatic release, attachments, Create, retries or credits. J6116/J6117 dependent; criterion 6 FIX-open. J6157 report committed locally pending Claude Code privacy-reviewed publication.",
+        "check_at": "2026-12-16T22:15:00Z",
+        "last_recheck": "J6157",
+        "checked_at": "2026-12-16T16:15:34+00:00",
+        "checked_by": "codex"
       }
     },
     {
