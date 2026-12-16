@@ -218,6 +218,83 @@ out.push(await call(link, undefined, "studio_ben=" + makeSession("k1")));""")
 
 
 @unittest.skipUnless(shutil.which("node"), "node not installed")
+class PairPageScript(unittest.TestCase):
+    """J6139 (16 Dec 2026): Ben's pair link sat on "One moment." forever. The J5551 page script had \\" inside the
+    template literal, which served bare quotes: a syntax error, so the script never ran. These tests run the served
+    script itself in a fake page with fake timers: it must parse, give up after 15 s with Try again (same POST),
+    retry once on coming back into view, and ignore answers from an abandoned try."""
+    RUN = r"""import vm from "node:vm";
+import pair from "./api/pair.js";
+const out0 = {}; const res = { setHeader() {}, status(c) { out0.status = c; return this; }, send(b) { out0.body = b; return this; } };
+await pair({ method: "GET", headers: {}, query: { n: "N", e: "1", s: "S" } }, res);
+const js = out0.body.match(/<script>([\s\S]*)<\/script>/)[1];
+let clock = 0; const timers = []; const posts = []; const log = []; let replaced = null, path = "/api/pair?n=N&e=1&s=S";
+const el = id => ({ id, textContent: "", innerHTML: "", kids: [], appendChild(k) { this.kids.push(k); } });
+const H = el("h"), P = el("p"); const listeners = {};
+const doc = { visibilityState: "visible", getElementById: id => (id === "h" ? H : P),
+  createElement: () => ({ style: {}, onclick: null }), addEventListener: (t, f) => { listeners[t] = f; } };
+class AC { constructor() { this.signal = { aborted: false }; } abort() { this.signal.aborted = true; } }
+const ctx = { document: doc, AbortController: AC, location: { pathname: "/api/pair", search: "?n=N&e=1&s=S", replace: u => { replaced = u; } },
+  history: { replaceState: (a, b, u) => { path = u; } }, clearTimeout: t => { if (t) t.dead = true; },
+  setTimeout: (f, ms) => { const t = { at: clock + ms, f, dead: false }; timers.push(t); return t; },
+  fetch: (url, opts) => new Promise((ok, no) => { posts.push({ url, opts, ok, no }); }) };
+vm.createContext(ctx); vm.runInContext(js, ctx);
+const flush = () => new Promise(r => setImmediate(r));
+const advance = async ms => { clock += ms; for (const t of timers) if (!t.dead && t.at <= clock) { t.dead = true; t.f(); } await flush(); };
+const answer = async (i, status, j) => { posts[i].ok({ ok: status < 400, status, json: async () => j }); await flush(); await flush(); };
+const snap = what => log.push({ what, h: H.textContent, p: P.textContent, html: P.innerHTML, button: P.kids.length ? P.kids[P.kids.length - 1].textContent : null,
+  posts: posts.length, aborted: posts.map(x => !!(x.opts.signal && x.opts.signal.aborted)), path, replaced });
+__STEPS__
+console.log(JSON.stringify({ status: out0.status, log, urls: posts.map(x => x.url), methods: posts.map(x => x.opts.method) }));"""
+
+    def run_steps(self, steps):
+        r = subprocess.run(["node", "--input-type=module", "-e", self.RUN.replace("__STEPS__", steps)], cwd=SITE,
+                           capture_output=True, text=True)
+        self.assertEqual(r.returncode, 0, r.stderr)
+        return json.loads(r.stdout.strip().splitlines()[-1])
+
+    def test_served_script_parses(self):
+        r = self.run_steps('snap("start");')
+        self.assertEqual(r["status"], 200)
+        self.assertEqual(r["log"][0]["p"], "One moment."); self.assertEqual(r["log"][0]["posts"], 1)
+        self.assertEqual(r["urls"], ["/api/pair?n=N&e=1&s=S"]); self.assertEqual(r["methods"], ["POST"])
+
+    def test_timeout_shows_try_again_which_resends_the_same_post(self):
+        r = self.run_steps("""await advance(14999); snap("14.9s"); await advance(1); snap("15s");
+P.kids[0].onclick(); snap("tapped"); await answer(1, 200, { ok: true, code: "ABCD-EFGH" }); snap("answered");
+await answer(0, 401, { error: "late answer from the abandoned try" }); snap("late");""")
+        a, b, c, d, e = r["log"]
+        self.assertEqual(a["p"], "One moment."); self.assertIsNone(a["button"])
+        self.assertEqual(b["p"], "The board didn't answer. Tap Try again."); self.assertEqual(b["button"], "Try again")
+        self.assertEqual(b["aborted"], [True])
+        self.assertEqual(c["posts"], 2); self.assertEqual(c["p"], "One moment.")
+        self.assertEqual(r["urls"], ["/api/pair?n=N&e=1&s=S"] * 2); self.assertEqual(r["methods"], ["POST"] * 2)
+        self.assertEqual(d["h"], "This browser is linked"); self.assertIn("ABCD-EFGH", d["html"]); self.assertEqual(d["path"], "/api/pair")
+        self.assertEqual(e["h"], "This browser is linked")                                   # the late 401 is ignored
+
+    def test_coming_back_into_view_retries_once_while_waiting(self):
+        r = self.run_steps("""await advance(5000); listeners.visibilitychange(); snap("visible1");
+listeners.visibilitychange(); snap("visible2"); await answer(1, 200, { ok: true, already: true }); snap("ok");
+await advance(1200); snap("later"); listeners.visibilitychange(); snap("visible3");""")
+        a, b, c, d, e = r["log"]
+        self.assertEqual(a["posts"], 2); self.assertEqual(a["aborted"], [True, False])
+        self.assertEqual(b["posts"], 2)                                                      # only once
+        self.assertEqual(c["h"], "This phone is linked"); self.assertEqual(d["replaced"], "/")
+        self.assertEqual(e["posts"], 2)
+
+    def test_no_retry_on_view_when_not_waiting_and_refusals_have_no_button(self):
+        r = self.run_steps("""await answer(0, 401, { error: "This link was already used. Ask the Chief for a new one." }); snap("used");
+listeners.visibilitychange(); await advance(20000); snap("after");""")
+        a, b = r["log"]
+        self.assertEqual(a["h"], "Link not used"); self.assertIn("already used", a["p"]); self.assertIsNone(a["button"])
+        self.assertEqual(b["posts"], 1); self.assertEqual(b["h"], "Link not used")           # the stale 15 s timer is cleared
+
+    def test_network_error_offers_try_again(self):
+        r = self.run_steps("""posts[0].no(new TypeError("Load failed")); await flush(); await flush(); snap("err");""")
+        self.assertEqual(r["log"][0]["p"], "No connection. Tap Try again."); self.assertEqual(r["log"][0]["button"], "Try again")
+
+
+@unittest.skipUnless(shutil.which("node"), "node not installed")
 class BenAuthNode(unittest.TestCase):
     def node(self, code):
         out = subprocess.run(["node", "--input-type=module", "-e", code], cwd=SITE, capture_output=True, text=True, check=True)
