@@ -567647,13 +567647,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-16T09:08Z",
-      "eta": "2026-12-16T11:08Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-16T08:27Z",
-      "result": "",
+      "result": "KEEP corrected evidence. Ruling 17e5898fa9 / 7765009145; OWB 2038 merged 5980939abb, FOH 497 merged 3f40af2. Follow-up J6137 at 19 Dec 10:00Z. Predictions 20/39 inconclusive; seven unitemized sources unknown; no live changes.",
       "history": [
         {
           "at": "2026-12-16T08:27Z",
@@ -567699,6 +567699,11 @@
           "at": "2026-12-16T09:08Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T09:08Z",
+          "by": "codex",
+          "what": "done: KEEP corrected evidence. Ruling 17e5898fa9 / 7765009145; OWB 2038 merged 5980939abb, FOH 497 merged 3f40af2. Follow-up J6137 at 19 Dec 10:00Z. Predictions 20/39 inconclusive; seven unitemized sources unknown; no live changes."
         }
       ],
       "remaining_action": "Await Chief (codex) review and merge decisions on OWB PR #2038 and WW2 PR #497",
@@ -567715,7 +567720,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "17e5898fa9"
     },
     {
       "id": "J6132",
