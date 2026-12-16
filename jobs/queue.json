@@ -572973,6 +572973,11 @@
           "at": "2026-12-16T20:15Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-17T02:00:00Z"
+        },
+        {
+          "at": "2026-12-16T21:13Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Await J6188 privacy correction, then review the corrected PR for merge",
@@ -572999,7 +573004,8 @@
         "type": "dependency",
         "condition": "Chief FIX: PR 1167 head 27fd6c9cc2 contains personal home paths in CHECK_ALL.txt lines 143-196. Await J6188 Claude Code sanitization and fresh green CI, then elected Chief reviews and safely merges. No VO PASS.",
         "check_at": "2026-12-17T02:00:00Z"
-      }
+      },
+      "escalated_at": "2026-12-16T21:13Z"
     },
     {
       "id": "J6188",
