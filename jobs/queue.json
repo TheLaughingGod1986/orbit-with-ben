@@ -571327,15 +571327,20 @@
           "at": "2026-12-16T18:40Z",
           "by": "claudecode",
           "what": "step 2 of 5 done: v03 dir built; accepted diff applied exactly, wired sha 5e6818a2 = J6163 harness patched sha; LIVE_AUTHORIZED False"
+        },
+        {
+          "at": "2026-12-16T18:41Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: Wired module: 117 tests OK, 0 skips; lock-order harness 30/30 on the committed wired driver; submit still STOPs disabled"
         }
       ],
-      "remaining_action": "Rerunning the wired module's suites and lock-order harness",
+      "remaining_action": "Running full HOS check_all.sh on the v03 worktree",
       "kind": "assembly",
       "plain": "Prepare the reviewed safety checks for the anesthesia picture experiment",
       "progress": {
         "step": 2,
         "of": 5,
-        "at": "2026-12-16T18:40Z",
+        "at": "2026-12-16T18:41Z",
         "by": "claudecode",
         "plan": [
           "Read accepted proposal",
@@ -571344,7 +571349,7 @@
           "Hashes + report + PR",
           "Park for Chief wiring review"
         ],
-        "note": "v03 dir built; accepted diff applied exactly, wired sha 5e6818a2 = J6163 harness patched sha; LIVE_AUTHORIZED False"
+        "note": "Wired module: 117 tests OK, 0 skips; lock-order harness 30/30 on the committed wired driver; submit still STOPs disabled"
       },
       "taskKeys": [
         "HOS:011"
