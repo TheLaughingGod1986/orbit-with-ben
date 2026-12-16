@@ -566743,9 +566743,14 @@
           "at": "2026-12-16T07:11Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T07:11Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Recheck floating dry docks search demand at the next weekly research before script lock or voice-over",
+      "remaining_action": "Read J3481 waiting condition and history",
       "kind": "review",
       "recheck_of": "J3481",
       "due": "2026-12-14T18:00:00+00:00",
@@ -566761,11 +566766,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-16T07:00Z",
-        "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "at": "2026-12-16T07:11Z",
+        "by": "claudecode",
+        "plan": [
+          "Read J3481 history",
+          "Check for vidIQ tool",
+          "Record wait + finish"
+        ]
+      },
+      "taskKeys": [
+        "WW2:007"
+      ]
     },
     {
       "id": "J6123",
