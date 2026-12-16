@@ -572340,13 +572340,13 @@
       "stage": "script",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-16T19:17Z",
-      "eta": "2026-12-16T21:17Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-16T19:13Z",
-      "result": "",
+      "result": "Waiting for: Independent Claude cloud reviewer must be available and hold Chief authority to decide the corrected HOS 137 Shorts proposal. At 19:17Z chief_relay status reports Claude unavailable until 2026-12-16T19:41Z; Codex is elected but excluded as take producer, Claude Code as proposal author, and Gemini as audio reviewer. Preserve cloud_only and for claude; no automatic script lock or recording commission. Recheck actual availability and independence.",
       "history": [
         {
           "at": "2026-12-16T19:13Z",
@@ -572367,6 +572367,16 @@
           "at": "2026-12-16T19:18Z",
           "by": "codex",
           "what": "step 1 of 3 done: Authority checked: Codex elected, Claude unavailable until 19:41Z. Brief excludes Codex as take producer; Claude Code and Gemini also excluded. No script lock or commission issued."
+        },
+        {
+          "at": "2026-12-16T19:18Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: Independent Claude cloud reviewer must be available and hold Chief authority to decide the corrected HOS 137 Shorts proposal. At 19:17Z chief_relay status reports Claude unavailable until 2026-12-16T19:41Z; Codex is elected but excluded as take producer, Claude Code as proposal author, and Gemini as audio reviewer. Preserve cloud_only and for claude; no automatic script lock or recording commission. Recheck actual availability and independence."
+        },
+        {
+          "at": "2026-12-16T19:18Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-16T19:45:00Z"
         }
       ],
       "remaining_action": "Await independent Claude cloud script decision and bounded voice allowance",
@@ -572389,7 +572399,12 @@
       },
       "taskKeys": [
         "HOS:137"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Independent Claude cloud reviewer must be available and hold Chief authority to decide the corrected HOS 137 Shorts proposal. At 19:17Z chief_relay status reports Claude unavailable until 2026-12-16T19:41Z; Codex is elected but excluded as take producer, Claude Code as proposal author, and Gemini as audio reviewer. Preserve cloud_only and for claude; no automatic script lock or recording commission. Recheck actual availability and independence.",
+        "check_at": "2026-12-16T19:45:00Z"
+      }
     },
     {
       "id": "J6184",
