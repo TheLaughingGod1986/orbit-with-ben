@@ -567737,16 +567737,21 @@
           "at": "2026-12-16T08:51Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Read J6115_EXEC_v03 report/trace/stop state, J6127 CHIEF_DECISION, and J6112 DECISION; confirmed stop in preupload -> read_live_balance -> verify_account_list"
+        },
+        {
+          "at": "2026-12-16T08:52Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Inspected _mint_flow_v01_pass1.py account extraction (BALANCE_EVIDENCE_JS, CREATE_EVIDENCE_JS, STILL_EVIDENCE_JS, read_live_balance, verify_account_list), still_driver.py preupload, attrib.py, and scrubbed J6115 private traces"
         }
       ],
-      "remaining_action": "Inspecting pinned shared base account verification code and private J6115 trace metadata",
+      "remaining_action": "Inspecting Flow DOM read-only under SharedFlowAccounting writer lock via cdp_tabs",
       "kind": "studio",
       "plain": "Find why account verification stopped the surgery picture experiment",
       "mini_only": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-16T08:51Z",
+        "at": "2026-12-16T08:52Z",
         "by": "gemini",
         "plan": [
           "Read J6115, J6127, J6112 evidence",
@@ -567755,7 +567760,7 @@
           "Draft privacy-clean diagnostic report and fix/test plan",
           "Open privacy-clean evidence PR and park for Chief"
         ],
-        "note": "Read J6115_EXEC_v03 report/trace/stop state, J6127 CHIEF_DECISION, and J6112 DECISION; confirmed stop in preupload -> re"
+        "note": "Inspected _mint_flow_v01_pass1.py account extraction (BALANCE_EVIDENCE_JS, CREATE_EVIDENCE_JS, STILL_EVIDENCE_JS, read_l"
       },
       "taskKeys": [
         "HOS:011"
