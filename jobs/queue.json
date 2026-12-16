@@ -566345,16 +566345,21 @@
           "at": "2026-12-16T06:46Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Read FOH Studio Analytics Overview Lifetime (18 Nov-14 Dec 2026) at 2026-12-16T06:45:43Z: Total subscribers=2 (+2), Watch time (hours)=20.5; verified CHANNEL_ID UCu94mInMFosxu3W0H6jlI6Q and restored dashboard tab"
+        },
+        {
+          "at": "2026-12-16T06:47Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Imported via field-order-studio-import.ts (22/22 field-order tests passed), committed from clean worktree on gemini/J6118-foh-channel-totals-2026-12-16 and opened PR"
         }
       ],
-      "remaining_action": "Importing Lifetime totals (subscribers: 2, watchHours: 20.5) in a clean worktree and opening PR",
+      "remaining_action": "Posting report on studio thread and parking J6118 for Chief review and merge",
       "due": "2026-12-16T06:40:56Z",
       "kind": "studio",
       "plain": "Read Field Order History’s subscribers and watch hours so the board stays current",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-16T06:46Z",
+        "at": "2026-12-16T06:47Z",
         "by": "gemini",
         "plan": [
           "Inspect Studio config and tab",
@@ -566362,7 +566367,7 @@
           "Run strict dated importer and commit",
           "Post report and finish J6118"
         ],
-        "note": "Read FOH Studio Analytics Overview Lifetime (18 Nov-14 Dec 2026) at 2026-12-16T06:45:43Z: Total subscribers=2 (+2), Watc"
+        "note": "Imported via field-order-studio-import.ts (22/22 field-order tests passed), committed from clean worktree on gemini/J611"
       }
     },
     {
