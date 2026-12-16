@@ -204,9 +204,29 @@ class SafeMergeTest(unittest.TestCase):
         gh, _ = self.fake(self.pr())
         self.assertStop([], gh, "no --expect-check given")
 
-    def test_chief_exception_does_not_bypass_final_checks(self):
+    def test_chief_exception_covers_unchanged_empty_rollup(self):
         gh, _ = self.fake(self.pr(statusCheckRollup=[]))
-        self.assertStop(["--chief-exception", "J9999 ruling abc123"], gh, "final checks not green")
+        rc, rec = self.run_sm(["--chief-exception", "J9999 ruling abc123", "--push"], gh)
+        self.assertEqual(rc, 0)
+        self.assertTrue(rec["pushed"])
+        self.assertEqual(rec["final_check_problems_excepted"], ["no checks reported"])
+        self.assertEqual(self.remote_main(), rec["merge"])
+
+    def test_chief_exception_rejects_new_final_check_problems(self):
+        for checks in (GREEN + [{"name": "lint", "conclusion": "FAILURE"}],
+                       [{"name": "tests", "status": "IN_PROGRESS"}]):
+            with self.subTest(checks=checks):
+                gh, _ = self.fake(self.pr(statusCheckRollup=[]), self.pr(statusCheckRollup=checks))
+                self.assertStop(["--chief-exception", "J9999 ruling abc123", "--push"],
+                                gh, "final checks not green")
+
+    def test_chief_exception_preserves_exact_head_and_base_guards(self):
+        for over in ({"headRefOid": "f" * 40}, {"baseRefName": "other"},
+                     {"isCrossRepository": True}, {"author": {"login": "other"}}):
+            with self.subTest(over=over):
+                gh, _ = self.fake(self.pr(statusCheckRollup=[]),
+                                  self.pr(statusCheckRollup=[], **over))
+                self.assertStop(["--chief-exception", "J9999 ruling abc123", "--push"], gh, "STOP:")
 
     def test_final_base_source_and_checks_are_revalidated(self):
         for over in ({"author":{"login":"other"}}, {"baseRefName": "other"}, {"isCrossRepository": True},

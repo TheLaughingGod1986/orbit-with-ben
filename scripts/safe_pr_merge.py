@@ -230,8 +230,15 @@ def main(argv, gh=run_gh, out=sys.stdout):
         (pr2.get("headRepositoryOwner") or {}).get("login", "").lower() != owner.lower() or
         (pr2.get("headRepository") or {}).get("name", "").lower() != name.lower()):
         raise Stop("STOP: PR source changed")
-    if checks_verdict(pr2.get("statusCheckRollup") or [], a.expect_check):
+    final_problems = checks_verdict(pr2.get("statusCheckRollup") or [], a.expect_check)
+    # A recorded exception covers only problems reviewed on this exact head.
+    # Never extend it to a newly failed, pending or missing check at push time.
+    excepted = rec.get("check_problems_excepted", [])
+    if final_problems and (not a.chief_exception or
+                           not set(final_problems).issubset(excepted)):
         raise Stop("STOP: final checks not green")
+    if final_problems:
+        rec["final_check_problems_excepted"] = final_problems
     live = git("ls-remote", a.remote, "refs/heads/main").stdout.decode().split()
     if not live or live[0] != base:
         raise Stop("STOP: remote main moved")
