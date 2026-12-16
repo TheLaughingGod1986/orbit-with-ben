@@ -107,6 +107,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6195 | mini | blocked | codex | – | 011 picture · image · HOS 011 J6158-S1 single bounded zero-credit still execution |  |
 | J6196 | mini | open (after J6195) | – | – | 011 picture · for gemini · review · HOS 011 J6158-S1 independent different-family image review |  |
 | J6197 | mini | open (after J6196) | – | – | 011 picture · chief · HOS 011 J6158-S1 separate non-producer Chief image acceptance |  |
+| J6198 | mini | open | – | – | review · Verify condition for J5819 |  |
+| J6199 | mini | open | – | – | review · Verify condition for J6195 |  |
 
 Recently finished:
 
