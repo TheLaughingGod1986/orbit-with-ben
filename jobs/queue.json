@@ -568333,9 +568333,14 @@
           "at": "2026-12-16T09:34Z",
           "by": "codex",
           "what": "step 1 of 2 done: Merged PR 2039 deployed to production as 7cb9ef05; both hosts pass all ten 200/noindex checks. Real Chrome executes served script without errors, with POST intercepted locally."
+        },
+        {
+          "at": "2026-12-16T09:35Z",
+          "by": "codex",
+          "what": "step 2 of 2 done: Production verified on both hosts; Chrome served-script check clean without real POST. 72 focused tests OK (4 skips); sandbox lock failures resolved by all 9 lock tests passing with process access. Evidence committed a30d21960a."
         }
       ],
-      "remaining_action": "Save verification evidence and close the phone-link fix",
+      "remaining_action": "Publish final review record and close the completed phone-link fix",
       "due": "2026-12-16T18:00:00Z",
       "for": "codex",
       "kind": "assembly",
@@ -568349,15 +568354,15 @@
         "by": ""
       },
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 2,
-        "at": "2026-12-16T09:34Z",
+        "at": "2026-12-16T09:35Z",
         "by": "codex",
         "plan": [
           "Deploy approved fix",
           "Verify and record production result"
         ],
-        "note": "Merged PR 2039 deployed to production as 7cb9ef05; both hosts pass all ten 200/noindex checks. Real Chrome executes serv"
+        "note": "Production verified on both hosts; Chrome served-script check clean without real POST. 72 focused tests OK (4 skips); sa"
       }
     },
     {
