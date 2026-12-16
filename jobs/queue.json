@@ -557173,16 +557173,21 @@
           "at": "2026-12-16T05:01Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Read PR #2015 head b2d80669, J5976/J5957/J5961 rulings, BUDGET_LOG.md, and builder diff; flagged run_render credit enable rounding (2.467s vs frame 74 t=2.4667s) for direct ffmpeg verification"
+        },
+        {
+          "at": "2026-12-16T05:04Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Verified source sha256 78865c99, cuts sha af41681e, decl sha dd3b4194, bare 0/67 & credited 0/67 floors, all-row 710f 0 fails; found run_render credit overlay drops frames 74 and 140 (65/67 present)"
         }
       ],
-      "remaining_action": "Verifying ESO source hash, canonical digests, builder run_render overlay timing, and all-row floors",
+      "remaining_action": "Rendering exact bounded 67-frame R02 moving video and phone-scale clip for direct video review",
       "for": "gemini",
       "kind": "review",
       "plain": "Checks the corrected telescope footage and credit before rendering",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-16T05:01Z",
+        "at": "2026-12-16T05:04Z",
         "by": "gemini",
         "plan": [
           "Inspect PR 2015 and ruling requirements",
@@ -557191,7 +557196,7 @@
           "Write independent review verdict and evidence",
           "Open review PR and post handoff"
         ],
-        "note": "Read PR #2015 head b2d80669, J5976/J5957/J5961 rulings, BUDGET_LOG.md, and builder diff; flagged run_render credit enabl"
+        "note": "Verified source sha256 78865c99, cuts sha af41681e, decl sha dd3b4194, bare 0/67 & credited 0/67 floors, all-row 710f 0 "
       },
       "taskKeys": [
         "OWB:034"
