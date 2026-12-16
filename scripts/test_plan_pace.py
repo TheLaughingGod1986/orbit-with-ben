@@ -118,6 +118,58 @@ class RaiseAndHold(unittest.TestCase):
                          "codex", {"codex", "gemini"}, lambda j, up: "codex",
                          exclude={"busy"}, review_ids=set()))
 
+    def test_elected_chief_duties_are_not_paced_for_that_chief(self):
+        # J6154: J6140 (assembly, parked for Chief) was reopened by the elected
+        # Chief Codex; its early_out forecast then refused the claim for 5 h.
+        plan_pace.use(state_for("codex", "early_out"))
+        parked = job("J6140", kind="assembly", history=[
+            {"at": "2026-12-16T09:21Z", "by": "codex", "what": "added"},
+            {"at": "2026-12-16T09:28Z", "by": "claudecode", "what": "claimed"},
+            {"at": "2026-12-16T09:32Z", "by": "claudecode", "what": "blocked: parked for Chief: code review of HOS PR #1157"},
+            {"at": "2026-12-16T11:02Z", "by": "codex", "what": "reopened: Elected Chief taking the ready offline code review"}])
+        rows = [parked]
+        self.assertTrue(plan_pace.blocks(parked, "codex", AT, rows))  # the forecast itself is unchanged
+        self.assertTrue(workflow.chief_reopened_review(parked, "codex"))
+        self.assertTrue(workflow.claimable(parked, rows, AT, "codex", "codex"))
+        # Not the elected Chief: the same reopened job stays paced.
+        self.assertFalse(workflow.claimable(parked, rows, AT, "codex", ""))
+        # Role work for the elected Chief, low priority on a paced pool.
+        duty = job("duty", kind="chief", model="gpt-6.1-sol")
+        self.assertTrue(plan_pace.blocks(duty, "codex", AT, [duty]))
+        self.assertTrue(workflow.claimable(duty, [duty], AT, "codex", "codex"))
+        # Ordinary low-priority work stays paced even for the Chief.
+        plain = job("plain", kind="assembly", model="gpt-6.1-sol")
+        self.assertFalse(workflow.claimable(plain, [plain], AT, "codex", "codex"))
+
+    def test_chief_duty_keeps_independence_holds_and_capabilities(self):
+        plan_pace.use(state_for("codex", "early_out"))
+        def parked(**kw):
+            history = kw.pop("history", None) or [
+                {"by": "claudecode", "what": "claimed"},
+                {"by": "claudecode", "what": "blocked: parked for Chief: review"},
+                {"by": "codex", "what": "reopened: Chief review"}]
+            return job("P", kind="assembly", history=history, **kw)
+        # The producer reopening its own parked work is no Chief review.
+        own = parked(history=[{"by": "codex", "what": "claimed"},
+                              {"by": "codex", "what": "blocked: parked for Chief: review"},
+                              {"by": "codex", "what": "reopened: Chief review"}])
+        self.assertFalse(workflow.chief_reopened_review(own, "codex"))
+        self.assertFalse(workflow.claimable(own, [own], AT, "codex", "codex"))
+        # A block that is not a Chief park, or a reopen by someone else.
+        other = parked(history=[{"by": "claudecode", "what": "blocked: needs a fresh render"},
+                                {"by": "codex", "what": "reopened"}])
+        self.assertFalse(workflow.chief_reopened_review(other, "codex"))
+        by_gemini = parked(history=[{"by": "claudecode", "what": "blocked: parked for Chief: review"},
+                                    {"by": "gemini", "what": "reopened"}])
+        self.assertFalse(workflow.chief_reopened_review(by_gemini, "codex"))
+        # Holds, dependencies and capabilities still refuse the Chief.
+        for change in ({"hold": {"condition": "wait for exact evidence"}},
+                       {"awaits_ben": {"what": "watch"}}, {"after": "missing"},
+                       {"required_capabilities": ["moving_video_input"]}):
+            with self.subTest(change=change):
+                row = parked(**change)
+                self.assertFalse(workflow.claimable(row, [row], AT, "codex", "codex", capabilities={}))
+
     def test_queue_order_and_claim_follow_the_same_rules(self):
         plan_pace.use(state_for("elevenlabs", "leftovers"))
         voice = job("J1", kind="vo", film="031")

@@ -67,6 +67,33 @@ def normalize_due(value):
 def role_job(j):
     return j.get("kind") == "chief" or j.get("for") == "chief"
 
+CHIEF_PARK = re.compile(r"parked for (?:the )?chief|await(?:s|ing)? (?:the )?chief|needs? (?:the )?chief", re.I)
+
+def chief_reopened_review(j, agent):
+    """J6154: `agent` reopened this job from a parked-for-Chief block to review it, and did not produce it.
+
+    The blocked entry must name the Chief park and come from another agent (never the producer)."""
+    if not agent:
+        return False
+    history = j.get("history") or []
+    for i in range(len(history) - 1, -1, -1):
+        what = str(history[i].get("what") or "")
+        if what.startswith("reopened"):
+            if history[i].get("by") != agent:
+                return False
+            block = next((h for h in reversed(history[:i]) if str(h.get("what") or "").startswith("blocked")), None)
+            return bool(block and CHIEF_PARK.search(str(block.get("what") or ""))
+                        and block.get("by") != agent
+                        and not any(h.get("by") == agent and str(h.get("what") or "").startswith("claimed")
+                                    for h in history[:i]))
+        if what.startswith(("blocked", "done", "cancel")):
+            return False
+    return False
+
+def chief_duty(j, agent, chief):
+    """Role work, or a reopened Chief review, taken by the elected Chief itself (J6154)."""
+    return bool(chief and agent == chief and (role_job(j) or chief_reopened_review(j, agent)))
+
 def dependency_problem(j, by_id):
     path, cur = [j["id"]], j
     while cur.get("after"):
@@ -373,7 +400,10 @@ def claimable(j, rows, at, agent, chief, can=MINI, execution=None, capabilities=
         # fallback pool. Honour that assignment over the soft usage forecast
         # (J6101); holds, capabilities and worker availability still gate it.
         assigned_review = j.get("kind") == "review" and j.get("for") == agent
-        if not assigned_review and plan_pace.blocks(j, agent, at, rows):
+        # J6154: the elected Chief's own duties (role jobs, and a parked review it
+        # reopened to decide) are not low-priority work for that Chief. Pacing
+        # them left reviews waiting hours on an idle Mini.
+        if not assigned_review and not chief_duty(j, agent, chief) and plan_pace.blocks(j, agent, at, rows):
             return False
     except Exception:
         pass

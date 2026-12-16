@@ -534,7 +534,10 @@ def is_macbook(agent: str) -> bool:
 
 
 def claimable(data: dict, job: dict, can: set[str], at: dt.datetime, agent: str = "") -> bool:
-    chief = agent if workflow.role_job(job) and chief_relay.elected_for(agent, at, job) else ""
+    # J6154: a parked review the elected Chief reopened is a Chief duty too; its
+    # chief identity only exempts it from plan pacing (workflow.chief_duty).
+    chief = agent if ((workflow.role_job(job) or workflow.chief_reopened_review(job, agent))
+                      and chief_relay.elected_for(agent, at, job)) else ""
     if is_macbook(agent) and "macbook" in can and macbook_portable(job, data):
         # Same checks as any claim, with the job seen as a MacBook job; an addressed job runs that agent's CLI there.
         job = {k: v for k, v in job.items() if k != "for"} | {"needs": "macbook"}
