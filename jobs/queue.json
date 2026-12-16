@@ -570717,21 +570717,33 @@
           "at": "2026-12-16T17:31Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T17:32Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Read the Short's Studio numbers 6 h after it went live, record them and give the verdict",
+      "remaining_action": "Inspecting upload package and Studio Content/Details for f17XCtUmN-g",
       "due": "2026-12-16T19:31:00Z",
       "kind": "studio",
       "launch": "f17XCtUmN-g@6",
       "plain": "Check how \"What Happens When Gliese 710 Passes Through the Oort Cloud?\" is doing 6 hours after it went live",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-16T17:31Z",
+        "of": 4,
+        "at": "2026-12-16T17:32Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check Studio health vs upload package",
+          "Read 6h Studio Analytics figures",
+          "Record figures and run launch_check judge",
+          "Post report and finish or park J6167"
+        ]
+      },
+      "taskKeys": [
+        "OWB:028"
+      ]
     }
   ],
   "focus": [
