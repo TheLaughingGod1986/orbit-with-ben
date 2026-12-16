@@ -105,6 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6180 | mini | blocked | codex | – | 011 picture · chief · HOS 011: decide explicit live commission for accepted J6158-S1 wiring |  |
 | J6187 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J3739 via Claude Code after privacy review (27fd6c9cc2) |  |
 | J6188 | mini | blocked | claudecode | – | for claudecode · assembly · Sanitize J3739 publication log before Chief merge |  |
+| J6189 | mini | open | – | – | HOS:011 picture · assembly · HOS shared Flow: investigate eight reservations blocking the surgery commission | https://github.com/TheLaughingGod1986/orbit-with-ben/issues/2029#issuecomment-7784265440 |
 
 Recently finished:
 

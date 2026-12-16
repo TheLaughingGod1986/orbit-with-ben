@@ -1,5 +1,5 @@
 {
-  "next_id": 6189,
+  "next_id": 6190,
   "jobs": [
     {
       "id": "J0001",
@@ -573048,6 +573048,35 @@
       "taskKeys": [
         "HOS:137"
       ]
+    },
+    {
+      "id": "J6189",
+      "title": "HOS shared Flow: investigate eight reservations blocking the surgery commission",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief commission (Codex elected acting Chief, 16 December 2026), responding to studio-thread comment 7784265440 and HOS desk taking-note 7785189881. One bounded accounting investigation, not a generation commission.\n\nJ6180 is blocked by eight active shared Flow reservations: HOS013_PASS1, HOS013_R10_T3, HOS013_R58_T2, HOS013_R61_T2, HOS013_R64_T2, HOS013_R65_T2, HOS013_RETAKE1, HOS013_RETAKE2. J6181 confirmed that no reconciliation job exists. Check for a duplicate newly queued task before beginning.\n\nOn the Mini, claim this job and report progress linked to HOS:011,HOS:013. In a clean named worktree read HOS AGENTS.md and studio/RULES.md. Read J6180/J6181 and the accepted jobs/reviews/J6158_S1_v03/predecessor_check.py before examining the actual shared accounting implementation and ledger. Take a bounded read-only snapshot through the existing SharedFlowAccounting protocol under its shared writer lock; if another writer holds it, do not interrupt or break it. Release promptly. Preserve a private raw snapshot/hash and inspect current writer/process evidence without printing command lines, secrets, email/account addresses or private network details.\n\nFor EACH reservation, trace its originating job/approved scope and current status, reserve/submit/charge/reconcile/close events, existing manifests and receipts, current output hashes, unresolved liabilities/pending charges, and whether any live process or resumable job can still write against it. Use existing evidence first. Do not run a generation driver or launch a browser/Flow session. A finished job or old timestamp alone never proves a reservation safe to close. Account for policy refusals/reversals and duplicate spend records without inventing a credit refund.\n\nDeliver a privacy-clean eight-row evidence table plus exact proposed append-only accounting operations using existing guarded reconciliation APIs, or a named missing fact for each unresolved row. Identify any still-active reservation explicitly. State whether these are legitimate ongoing scopes versus orphaned accounting, and whether the no-active-reservations requirement is appropriately scoped; do not weaken that guard. No live ledger mutation is authorized by this investigation. Do not close, cancel, release, rewrite, truncate or reset reservations, clear a lock, edit production guards, generate new reconciliation tools, or change ai_spend. Never clear records merely to get J6180 through preflight.\n\nPublish a HOS evidence PR, no media or raw private exports, with full diff privacy review and required checks under role identity. Return for a separate elected-Chief evidence decision and precise guarded reconciliation authorization (if justified); queue that review immediately with a dependency on this job rather than reopening J6180 yourself. This job does not grant media KEEP, RUNNER_PASS, VO PASS, live commission, attachment/Create, spend, schedule or upload permission. Preserve J6115 permanently STOP-held, disabled J6158-S1 adapter, J6116/J6117, criterion 6 FIX-open, all film/art/VO/source-window and Ben-watch holds. Zero credits / GBP 0. No Ben action.\n\nBound: about 20 minutes active work this run. If evidence requires longer, commit the evidence gathered and release at a clean boundary with exact remaining actions, never infer a result from elapsed time.\n",
+      "ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/issues/2029#issuecomment-7784265440",
+      "film": "HOS:011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 25,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-16T20:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T20:44Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Trace eight picture reservations and document safe accounting corrections for review",
+      "kind": "assembly",
+      "plain": "Check the old picture reservations blocking the anesthesia film and propose supported corrections"
     }
   ],
   "focus": [
