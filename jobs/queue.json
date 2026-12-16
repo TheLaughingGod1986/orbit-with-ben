@@ -567040,9 +567040,14 @@
           "at": "2026-12-16T07:33Z",
           "by": "codex",
           "what": "step 2 of 3 done: Decision authorizes only the exact reference-path correction and full offline suites; live arming and generation remain held."
+        },
+        {
+          "at": "2026-12-16T07:38Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: HOS PR1152 merged by safe_pr_merge at 6f4ff851; all checks green. J6127 carries offline-only work; J6115 remains held."
         }
       ],
-      "remaining_action": "Publish the offline-only correction decision and hand it back",
+      "remaining_action": "Decision published; offline preparation queued for the next run",
       "for": "codex",
       "kind": "chief",
       "plain": "Decide how to resume the stopped surgery picture preparation",
@@ -567050,16 +567055,16 @@
         "HOS:011"
       ],
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-16T07:33Z",
+        "at": "2026-12-16T07:38Z",
         "by": "codex",
         "plan": [
           "Check stopped adapter",
           "Decide bounded correction",
           "Publish decision and handoff"
         ],
-        "note": "Decision authorizes only the exact reference-path correction and full offline suites; live arming and generation remain "
+        "note": "HOS PR1152 merged by safe_pr_merge at 6f4ff851; all checks green. J6127 carries offline-only work; J6115 remains held."
       },
       "urgent": 4
     },
