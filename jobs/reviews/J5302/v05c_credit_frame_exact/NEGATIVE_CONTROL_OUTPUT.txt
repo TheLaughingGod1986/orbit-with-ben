@@ -1,0 +1,102 @@
+test_credit_on_exactly_frames_74_to_140 (test_credit_overlay.CreditOverlayFrameExact.test_credit_on_exactly_frames_74_to_140) ... FAIL
+
+======================================================================
+FAIL: test_credit_on_exactly_frames_74_to_140 (test_credit_overlay.CreditOverlayFrameExact.test_credit_on_exactly_frames_74_to_140)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "jobs/reviews/J5302/test_credit_overlay.py", line 132, in test_credit_on_exactly_frames_74_to_140
+    self.assertEqual(on, list(range(FIRST, LAST + 1)), f"credited frames {on[:3]}..{on[-3:]} n={len(on)}")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: [75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85[252 chars] 139] != [74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84[261 chars] 140]
+
+First differing element 0:
+75
+74
+
+Second list contains 2 additional elements.
+First extra element 65:
+139
+
+- [75,
+?   ^
+
++ [74,
+?   ^
+
++  75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114,
+   115,
+   116,
+   117,
+   118,
+   119,
+   120,
+   121,
+   122,
+   123,
+   124,
+   125,
+   126,
+   127,
+   128,
+   129,
+   130,
+   131,
+   132,
+   133,
+   134,
+   135,
+   136,
+   137,
+   138,
+-  139]
+?     ^
+
++  139,
+?     ^
+
++  140] : credited frames [75, 76, 77]..[137, 138, 139] n=65
+
+----------------------------------------------------------------------
+Ran 1 test in 59.753s
+
+FAILED (failures=1)
+NEGATIVE_CONTROL FAILED_AS_EXPECTED

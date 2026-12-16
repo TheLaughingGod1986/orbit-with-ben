@@ -1049,10 +1049,65 @@ def run_prepare_enrollment(film: Path, out: Path) -> dict:
     return candidate
 
 
-def run_render(film: Path, scratch: Path) -> None:
-    """Render v03 production master ONLY after independent Chief enrollment is merged."""
+def credit_overlay(png: Path) -> tuple:
+    """J6000 FIX: the R02 ESO credit is placed by integer timeline frame, never by rounded seconds.
+
+    Inclusive frames R02_CREDIT["start_frame"] .. R02_CREDIT["end_frame_excl"] - 1 (74..140, 67 frames)."""
+    return (png, R02_CREDIT["start_frame"], R02_CREDIT["end_frame_excl"] - 1, "frames")
+
+
+def overlay_filtergraph(pic: Path, overlays: list) -> tuple[list[str], list[str], str]:
+    """The production overlay filtergraph used by run_render (and exercised as-is by the J6145 regression).
+
+    Timed overlays (hook/title/captions) keep their v03 seconds-based timing unchanged. A "frames" overlay
+    (the R02 credit) uses an explicit FPS image loop with no -t limit (no 25 fps EOF), no setpts offset, and an
+    integer frame-number enable, so it covers exactly frames a..b inclusive; shortest=1 ends it with the picture."""
+    inputs = ["-y", "-v", "error", "-i", str(pic)]
+    fc = ["[0:v]noise=alls=3:allf=t[base]"]
+    cur = "base"
+    for k, (png, a, b, mode) in enumerate(overlays, 1):
+        if mode == "frames":
+            if not (isinstance(a, int) and isinstance(b, int) and 0 <= a <= b < TOTAL_FRAMES):
+                raise ValueError(f"frame overlay needs integer frames 0 <= a <= b < {TOTAL_FRAMES}: {a}, {b}")
+            inputs += ["-loop", "1", "-framerate", str(FPS), "-i", str(png)]
+            fc.append(f"[{k}:v]format=rgba[ov{k}]")
+            fc.append(f"[{cur}][ov{k}]overlay=0:0:format=auto:shortest=1:enable='between(n,{a},{b})'[v{k}]")
+            cur = f"v{k}"
+            continue
+        hold = max(0.18, b - a)
+        inputs += ["-loop", "1", "-t", f"{hold:.3f}", "-i", str(png)]
+        ch = ["format=rgba"]
+        if mode == "hook":
+            ch.append(f"fade=t=out:st={max(0.10, hold - 0.25):.3f}:d=0.25:alpha=1")
+        elif mode == "both" and hold > 0.5:
+            ch += ["fade=t=in:st=0:d=0.22:alpha=1", f"fade=t=out:st={hold - 0.22:.3f}:d=0.22:alpha=1"]
+        ch.append(f"setpts=PTS+{a:.3f}/TB")
+        fc.append(f"[{k}:v]{','.join(ch)}[ov{k}]")
+        fc.append(
+            f"[{cur}][ov{k}]overlay=0:0:format=auto:eof_action=pass:"
+            f"enable='gte(t,{a:.3f})*lt(t,{b - 0.001:.3f})'[v{k}]"
+        )
+        cur = f"v{k}"
+    return inputs, fc, cur
+
+
+def master_mux_cmd(pic: Path, overlays: list, cal_wav: Path, out_mp4: Path) -> list[str]:
+    """The exact production master mux command (picture + overlay graph + calibrated audio)."""
     from orbit_cfr_delivery import shorts_encode_args
 
+    inputs, fc, cur = overlay_filtergraph(pic, overlays)
+    inputs += ["-i", str(cal_wav)]
+    return [
+        "ffmpeg", *inputs, "-filter_complex", ";".join(fc),
+        "-map", f"[{cur}]", "-map", f"{len(overlays) + 1}:a:0",
+        *shorts_encode_args(), "-frames:v", str(TOTAL_FRAMES),
+        "-c:a", "aac", "-b:a", "256k", "-ar", str(SR), "-ac", "2",
+        "-shortest", "-movflags", "+faststart", str(out_mp4),
+    ]
+
+
+def run_render(film: Path, scratch: Path) -> None:
+    """Render v03 production master ONLY after independent Chief enrollment is merged."""
     pool = resolve_pool(film)
     locked = verify_locked_inputs(film, pool)
     cuts, decl_unsigned, pool_meta = build_exact_contract(film, pool, locked)
@@ -1147,37 +1202,11 @@ def run_render(film: Path, scratch: Path) -> None:
                 overlays.append((cap_png, round(st, 2), c["e"], "none"))
     if any(s["kind"] == "native_observatory" for s in SHOT_PLAN):
         make_credit(scratch / "credit_r02.png")
-        overlays.append((scratch / "credit_r02.png", R02_CREDIT["start_frame"] / FPS, R02_CREDIT["end_frame_excl"] / FPS, "none"))
-
-    inputs = ["-y", "-v", "error", "-i", str(pic)]
-    fc = ["[0:v]noise=alls=3:allf=t[base]"]
-    cur = "base"
-    for k, (png, a, b, mode) in enumerate(overlays, 1):
-        hold = max(0.18, b - a)
-        inputs += ["-loop", "1", "-t", f"{hold:.3f}", "-i", str(png)]
-        ch = ["format=rgba"]
-        if mode == "hook":
-            ch.append(f"fade=t=out:st={max(0.10, hold - 0.25):.3f}:d=0.25:alpha=1")
-        elif mode == "both" and hold > 0.5:
-            ch += ["fade=t=in:st=0:d=0.22:alpha=1", f"fade=t=out:st={hold - 0.22:.3f}:d=0.22:alpha=1"]
-        ch.append(f"setpts=PTS+{a:.3f}/TB")
-        fc.append(f"[{k}:v]{','.join(ch)}[ov{k}]")
-        fc.append(
-            f"[{cur}][ov{k}]overlay=0:0:format=auto:eof_action=pass:"
-            f"enable='gte(t,{a:.3f})*lt(t,{b - 0.001:.3f})'[v{k}]"
-        )
-        cur = f"v{k}"
+        overlays.append(credit_overlay(scratch / "credit_r02.png"))
 
     audio_stats, cal_wav = prepare_locked_audio(scratch, locked)
-    inputs += ["-i", str(cal_wav)]
     out_mp4 = exp_dir / f"{STEM}.mp4"
-    run([
-        "ffmpeg", *inputs, "-filter_complex", ";".join(fc),
-        "-map", f"[{cur}]", "-map", f"{len(overlays) + 1}:a:0",
-        *shorts_encode_args(), "-frames:v", str(TOTAL_FRAMES),
-        "-c:a", "aac", "-b:a", "256k", "-ar", str(SR), "-ac", "2",
-        "-shortest", "-movflags", "+faststart", str(out_mp4),
-    ])
+    run(master_mux_cmd(pic, overlays, cal_wav, out_mp4))
 
     cover_jpg = exp_dir / f"{STEM}_cover.jpg"
     cover_info = make_cover(cover_jpg, f0_png)
