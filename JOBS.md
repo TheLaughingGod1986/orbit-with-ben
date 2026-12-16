@@ -107,6 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6188 | mini | blocked | claudecode | – | for claudecode · assembly · Sanitize J3739 publication log before Chief merge |  |
 | J6195 | mini | open (after J6180) | – | – | 011 picture · image · HOS 011 J6158-S1 single bounded zero-credit still execution |  |
 | J6196 | mini | open (after J6195) | – | – | 011 picture · for gemini · review · HOS 011 J6158-S1 independent different-family image review |  |
+| J6197 | mini | open (after J6196) | – | – | 011 picture · chief · HOS 011 J6158-S1 separate non-producer Chief image acceptance |  |
 
 Recently finished:
 
