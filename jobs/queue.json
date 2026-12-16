@@ -571152,13 +571152,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-16T18:06Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-16T18:05Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J6170-hos codex/J6170-review",
+      "result": "",
       "history": [
         {
           "at": "2026-12-16T18:05Z",
@@ -571194,31 +571194,19 @@
           "at": "2026-12-16T18:09Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J6170-hos codex/J6170-review"
+        },
+        {
+          "at": "2026-12-16T18:29Z",
+          "by": "codex",
+          "what": "reopened: J6172 verified decision publication: HOS PR1164 merged on main at 91ebde181e9b5562f1d9e01c1ca398d84a179c08; full evidence checked. Publication condition fulfilled. Reopen solely for completion; J6171 remains offline-only."
         }
       ],
       "remaining_action": "Publish the completed independent decision through the prescribed privacy review",
       "kind": "chief",
       "plain": "Check the corrected safety guard for the anesthesia picture experiment",
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2026-12-16T18:09Z",
-        "by": "codex",
-        "plan": [
-          "Read exact correction and earlier ruling",
-          "Run independent offline checks",
-          "Record Chief decision and handoff"
-        ],
-        "note": "ACCEPT recorded locally at c498e300; HOS PR1161 role-identity merge published as 3895dbaf. All tests pass. Automatic rev"
-      },
       "taskKeys": [
         "HOS:011"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6170-hos codex/J6170-review",
-        "check_at": "2026-12-17T00:09:55+00:00"
-      }
+      ]
     },
     {
       "id": "J6171",
