@@ -571571,9 +571571,14 @@
           "at": "2026-12-16T18:42Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T18:43Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Once the parent film is public, save and verify the Mars Short Related link",
+      "remaining_action": "Inspect J4484/J4471 records and verify whether parent long 7WOH8YGkPgU is live Public",
       "kind": "review",
       "recheck_of": "J4484",
       "due": "2026-12-16T19:16:34+00:00",
@@ -571589,11 +571594,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-16T18:42Z",
+        "at": "2026-12-16T18:43Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check J4484 history & records",
+          "Verify live public status of 7WOH8YGkPgU",
+          "Update J4484 hold & report"
+        ]
+      },
+      "taskKeys": [
+        "OWB:064"
+      ]
     },
     {
       "id": "J6175",
