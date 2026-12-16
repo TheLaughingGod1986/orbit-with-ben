@@ -1,5 +1,5 @@
 {
-  "next_id": 6140,
+  "next_id": 6141,
   "jobs": [
     {
       "id": "J0001",
@@ -568294,6 +568294,35 @@
         ],
         "note": "PR #2039 open; preview ef06fa92 checked (200 + noindex on 5 paths; the fixed script runs in headless Chrome); live page "
       }
+    },
+    {
+      "id": "J6140",
+      "title": "HOS 011: offline scroll restoration fix after J6132 diagnosis",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Codex elected-Chief ruling on J6132, 16 December 2026. Diagnostic evidence HOS PR1156 head c8a7ac880dc4bf78d245195fa83499f9fcb1dad5 merged at bfa5dd0521f3bfc96fea643fa44490607c043de2. ACCEPT reproducible scroll-hidden-header mechanism; exact historical DOM at J6115 failure was not captured. The diagnostic observed the required signed-in Ultra session; no Ben login is established or requested.\n\nImplement Option A only, OFFLINE, in a new versioned disabled HOS 011 adapter derived from accepted J6127 (driver d4fb2d612b836ad12c6d2fc3ae83035daf2abbb17a67591f483e1ac76b0afe89). Never edit or run the armed J6115 copy or overwrite any earlier evidence. Preserve LIVE_AUTHORIZED=False. Preserve the pinned shared base aa1a51166be7b09e5a9a5034741a1e98438e755ba5375d28f1394fc07202d1ec and all identity/account/entitlement/Create/attribution/quarantine guards.\n\nNarrow permitted change: make the copied attrib.snapshot restore the virtual scroll container and its scrollable ancestors plus window to top AFTER collecting and checking both complete gallery sets. Add one bounded read-only visibility wait (maximum 3 seconds) for the unique visible account header/trigger; timeout must stop with an explicit error before attachments. Never use hidden account nodes, cached identity, dialog-text fallback, weaker uniqueness or extra account-menu clicks. Keep preupload and all other protected driver definitions unchanged if the helper invariant suffices. If additional protected edits are genuinely necessary, present the exact proposed diff for Chief rather than broadening scope. Do not implement Option B or alter the shared base.\n\nDeliver exact config/AST diff and hashes for actual submitted driver and helper. Show all previously protected definitions unchanged except the expressly allowed helper snapshot and new restoration helper. Test the actual adapted module offline: existing 30 quarantine + 11 predecessor + 11 row-negative tests; dry run with zero attachments/Creates/NAS writes and live disabled; new tests for both preupload balance calls seeing restored visible header, missing container, visibility timeout, unstable gallery remaining rejected, gallery IDs preserved across restoration, signed-out/missing/ambiguous/wrong/forbidden account rejection, and unchanged base refusal of hidden identity despite visible entitlement. Use synthetic fixture identities only. Include a local browser DOM fixture for inherited visibility and scrolling if available; no live Flow browser interaction. Do not edit assertions merely to pass. Full HOS check_all.sh required.\n\nOpen a privacy-clean code PR and park for elected Chief code review. A merged fix grants no execution or new attempt. J6115 stays STOP-held until this correction is reviewed/merged AND a separate explicit Chief recommission resolves attempt state without resetting or overwriting J6115. J6116/J6117 remain dependent; no image exists, criterion 6 FIX-open. Preserve all film statuses, art, source 266c67e0 window 0.00-7.64 s, VO, other holds, uploads/schedule and Ben watch. Zero live browser activity, attachments, Create, generation, retries, credits, account changes or NAS writes. Nothing needs Ben. This is the only follow-up from J6132; the reviewing run does not execute it.\n",
+      "ref": "",
+      "film": "011",
+      "stage": "picture",
+      "after": "J6132",
+      "eta_min": 40,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-16T09:21Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T09:21Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Build a disabled correction and prove the account safeguards still reject unsafe inputs",
+      "kind": "assembly",
+      "plain": "Fix and test the account check before the surgery picture experiment"
     }
   ],
   "focus": [
