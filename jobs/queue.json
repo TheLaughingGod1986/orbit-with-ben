@@ -560907,6 +560907,11 @@
           "at": "2026-12-16T13:33Z",
           "by": "relay",
           "what": "condition verification queued: J6151"
+        },
+        {
+          "at": "2026-12-16T13:36Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-16T20:00:00Z"
         }
       ],
       "remaining_action": "Await the replacement still, independent review and separate Chief image acceptance",
@@ -560933,12 +560938,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "J6046 replacement still is not independently accepted: producer work remains in progress, followed by independent non-producer review and separate elected-Chief image acceptance. J6045 only authorised the bounded replacement attempt. Preserve J6044 first-attempt evidence, HOS draft 1139 at 183810a70ae8368602b28c5e2d509b72b12282b5, J5924 and all existing film and Ben-watch holds.",
-        "check_at": "2026-12-16T14:33:17+00:00",
-        "last_recheck": "J6047",
-        "checked_at": "2026-12-15T13:43:51+00:00",
-        "checked_by": "codex",
-        "recheck_task": "J6151"
+        "condition": "NOT MET (claudecode J6151, 16 Dec ~14:40Z): no replacement still is independently accepted. J6046 v05 was FIX (J6048) and stays held. The v07 replacement J6115 is STOP-held: HOS PR #1157 scroll fix is OPEN, unmerged, and needs elected-Chief merge AND an explicit recommission. J6116 independent review and J6117 Chief acceptance are open, not started. Preserve J6044 first-attempt evidence, HOS draft 1139 at 183810a70ae8368602b28c5e2d509b72b12282b5, J5924 and all existing film and Ben-watch holds.",
+        "check_at": "2026-12-16T20:00:00Z",
+        "last_recheck": "J6151",
+        "checked_at": "2026-12-16T13:36:51+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-15T14:25Z"
     },
