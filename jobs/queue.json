@@ -566079,6 +566079,11 @@
           "at": "2026-12-16T06:41Z",
           "by": "relay",
           "what": "condition verification queued: J6119"
+        },
+        {
+          "at": "2026-12-16T06:50Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-16T12:50:00Z"
         }
       ],
       "remaining_action": "Publish the completed scope through Claude Code, then have Chief check it",
@@ -566101,10 +566106,12 @@
         "HOS:011"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6112-wt codex/J6112-experiment-scope",
-        "check_at": "2026-12-16T07:41:53+00:00",
-        "recheck_task": "J6119"
+        "type": "input",
+        "condition": "PART MET (J6119, 06:5xZ): publication done by J6120 - branch codex/J6112-experiment-scope pushed at exact head 091861bc624e66dad71453227681f36154fb7c4a, HOS PR #1150 OPEN, not draft, CLEAN/MERGEABLE, checks tests/no-media/no-desk-close SUCCESS. UNMET: elected Chief merge of HOS PR #1150 (safe_pr_merge.py --expect-head 091861bc...), then Chief completes J6112 (jobs.py done J6112). J6115/J6116/J6117 already queued; no spend, Create or NAS write done.",
+        "check_at": "2026-12-16T12:50:00Z",
+        "last_recheck": "J6119",
+        "checked_at": "2026-12-16T06:50:14+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
