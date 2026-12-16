@@ -512106,7 +512106,7 @@
       "stage": "topic",
       "after": "J5476",
       "eta_min": 120,
-      "status": "open",
+      "status": "blocked",
       "by": "",
       "since": "",
       "eta": "",
@@ -512123,12 +512123,22 @@
           "at": "2026-12-11T07:04Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-16T19:54Z",
+          "by": "claude",
+          "what": "held on J5476 (prerequisite not done; not before 18 Dec 06:00Z)"
         }
       ],
-      "remaining_action": "WW2 021: exact package and script lock decision (after text gate + lane refresh)",
+      "remaining_action": "Decide the Atlantic Wall package and script lock once the fresh lane check is in",
       "kind": "chief",
       "plain": "Decide whether the Atlantic Wall title, thumbnail and script can be locked",
-      "escalated_at": "2026-12-11T07:04Z"
+      "escalated_at": "2026-12-11T07:04Z",
+      "hold": {
+        "type": "dependency",
+        "condition": "J5476 (fresh 7-day Atlantic Wall lane and markets refresh) not done: its brief says not before 2026-12-18T06:00Z. J5475 text gate is done (ww2 PR #457).",
+        "check_at": "2026-12-18T07:00:00Z"
+      }
     },
     {
       "id": "J5478",
@@ -567145,7 +567155,7 @@
       "stage": "picture",
       "after": "J6116",
       "eta_min": 120,
-      "status": "open",
+      "status": "blocked",
       "by": "",
       "since": "",
       "eta": "",
@@ -567162,12 +567172,22 @@
           "at": "2026-12-16T07:54Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-16T19:54Z",
+          "by": "claude",
+          "what": "held on J6116 (J6115 unpublished, J6116 not run)"
         }
       ],
-      "remaining_action": "Decide the independently reviewed still without accepting your own image",
+      "remaining_action": "Accept or fix the HOS 011 P3:08b v07 still once its attempt is published and independently reviewed",
       "kind": "chief",
       "plain": "Decide whether the surgery experiment matches the film",
-      "escalated_at": "2026-12-16T07:54Z"
+      "escalated_at": "2026-12-16T07:54Z",
+      "hold": {
+        "type": "dependency",
+        "condition": "Inputs missing: J6115 (the one zero-credit attempt) is still waiting for publication by Claude Code, and J6116 (different-family image review, gemini) has not run.",
+        "check_at": "2026-12-17T12:00:00Z"
+      }
     },
     {
       "id": "J6118",
