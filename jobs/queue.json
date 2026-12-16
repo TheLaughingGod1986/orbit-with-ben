@@ -551130,6 +551130,11 @@
           "at": "2026-12-16T01:06Z",
           "by": "relay",
           "what": "condition verification queued: J6096"
+        },
+        {
+          "at": "2026-12-16T01:09Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-17T01:00:00Z"
         }
       ],
       "remaining_action": "Wait for corrected archive checks, independent verification and explicit restart approval",
@@ -551150,10 +551155,12 @@
         "note": "Stopped all four cleanup controllers: final comparison silently ignored unexpected AppleDouble entries contrary to accep"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "J5985 FIX: PR1122 aeb224fb not accepted; no v02 destination or metadata exemption authorised. J5991 repair then independent verification and explicit Chief acceptance of exact helper/controller required; all 13 retained roots stay local and four prior destinations/markers untouched. No archive restart, copy or local removal. J4659 untouched.",
-        "check_at": "2026-12-16T02:06:25+00:00",
-        "recheck_task": "J6096"
+        "type": "input",
+        "condition": "NOT MET (J6096, 16 Dec 01:15Z). J5991 repair HOS PR 1127 OPEN at e6affff0, unmerged, 0 reviews; independent J5992 PR 1129 OPEN (FIX). Superseding unified proposal J5989 PR 1131 OPEN at 1e0585b7 with independent J5998 PR 1132 OPEN at 84ace13b recommending FIX A-D; J5989 itself still held. No explicit Chief acceptance of an exact helper/controller in PR timelines or queue. All 13 retained roots stay local; four prior destinations/markers untouched; no archive restart, copy or local removal; J4659 untouched. Recheck after J5989 FIX A-D lands, is independently reviewed and Chief-accepted.",
+        "check_at": "2026-12-17T01:00:00Z",
+        "last_recheck": "J6096",
+        "checked_at": "2026-12-16T01:09:49+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
