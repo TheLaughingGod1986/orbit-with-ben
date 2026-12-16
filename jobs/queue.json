@@ -567187,9 +567187,14 @@
           "at": "2026-12-16T08:02Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T08:03Z",
+          "by": "codex",
+          "what": "step 4 of 4 done: Restored completed worker plan after administrative reopen; separate Chief review uses review-progress. PR1153 and ruling PR1154 are on main."
         }
       ],
-      "remaining_action": "Separate Chief preflight check of HOS PR #1153",
+      "remaining_action": "Record the accepted preparation and hand back the separate picture experiment",
       "kind": "assembly",
       "plain": "Fix and test the surgery picture preparation without generating anything",
       "taskKeys": [
@@ -567197,12 +567202,17 @@
       ],
       "urgent": 4,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-16T08:02Z",
+        "step": 4,
+        "of": 4,
+        "at": "2026-12-16T08:03Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Corrected adapter + diffs",
+          "AST + attempt-state + dry run",
+          "30+11 suites + negative tests",
+          "Publish PR and park for Chief"
+        ],
+        "note": "Restored completed worker plan after administrative reopen; separate Chief review uses review-progress. PR1153 and rulin"
       }
     },
     {
