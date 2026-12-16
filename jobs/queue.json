@@ -494638,6 +494638,11 @@
           "at": "2026-12-16T18:14Z",
           "by": "relay",
           "what": "condition verification queued: J6173"
+        },
+        {
+          "at": "2026-12-16T18:15Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-17T18:00:00Z"
         }
       ],
       "remaining_action": "Complete independent claims clearance (J5783) and picture-cue consolidation (J5784), then elected-Chief final script review",
@@ -494672,12 +494677,11 @@
       "for": "codex",
       "hold": {
         "type": "input",
-        "condition": "J6081 verified 15 Dec 18:20Z: NOT MET. J5783 done (WW2 PR 493 merged, verdict FIX: P04 PARTLY, P29 NHHC-75 404). J5784 done: v05 (NARRATION_v05 SHA 5f1ac321..., P04 rewritten only) merged in WW2 PR 494 at 09:49Z. Still outstanding per 023 status.json: independent non-writer re-clearance of changed P04 words and re-open of P29 primary (NHHC-75), then elected-Chief script-lock review. No queue job exists yet for the P04/P29 re-clearance (Chief to add). No lock, VO, spend or stage PASS; retain 30 Dec voice restriction.",
-        "check_at": "2026-12-16T19:14:11+00:00",
-        "last_recheck": "J6081",
-        "checked_at": "2026-12-15T18:13:58+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6173"
+        "condition": "J6173 verified 16 Dec 18:20Z: NOT MET. ww2 main 3f40af2: 023 status.json script stage still review/waiting on independent re-clearance of changed P04 words (v05, SHA 5f1ac321...) and P29 (NHHC-75 404), then elected-Chief script lock. No CLAIMS_CHECK_v05 in 01_Script (latest v04, PR 493); no ww2 PR after 494 touches 023 (495-497 are other films); no queue job for the P04/P29 re-clearance exists (Chief to add). No lock, VO, spend or stage PASS; 30 Dec voice restriction stays.",
+        "check_at": "2026-12-17T18:00:00Z",
+        "last_recheck": "J6173",
+        "checked_at": "2026-12-16T18:15:54+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
