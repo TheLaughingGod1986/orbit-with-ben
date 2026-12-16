@@ -321903,6 +321903,11 @@
           "at": "2026-12-16T07:00Z",
           "by": "relay",
           "what": "condition verification queued: J6122"
+        },
+        {
+          "at": "2026-12-16T07:12Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-16T13:15:00Z"
         }
       ],
       "remaining_action": "Recheck floating dry docks search demand at the next weekly research before script lock or voice-over",
@@ -321912,12 +321917,11 @@
       "cloud_only": true,
       "hold": {
         "type": "input",
-        "condition": "UNVERIFIED 15 Dec 15:00Z (J6063, claudecode on Mini): still no vidIQ tool on the Mini (claude mcp list: no MCP servers; no vidIQ in Codex/Gemini config; none in this Claude session), so the weekly exact-phrase re-read could not run; Data API cannot proxy estimatedMonthlySearch. Last proven reading stays J5412 (10 Dec, PR #1868): floating dry dock, floating dry dock ww2 and ulithi each <750 estimated monthly searches, below the 10000 requirement; markets unknown. Needs a vidIQ-capable worker (J5412 was Codex). Keep WW2 007 undated and production held. All original claims fixes, viewer review and script-lock gates remain.",
-        "check_at": "2026-12-16T08:00:03+00:00",
-        "last_recheck": "J6063",
-        "checked_at": "2026-12-15T14:59:51+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6122"
+        "condition": "UNVERIFIED 16 Dec 07:13Z (J6122, claudecode on Mini): still no vidIQ tool on the Mini (claude mcp list: no MCP servers; no vidIQ in Codex/Gemini config; none in this Claude session), so the exact-phrase demand re-read could not run; Data API cannot proxy estimatedMonthlySearch. Last proven reading stays J5412 (10 Dec, PR #1868): floating dry dock, floating dry dock ww2 and ulithi each <750 estimated monthly searches, below the 10000 requirement; markets unknown. Needs a vidIQ-capable worker (J5412 was Codex). Keep WW2 007 undated and production held. All original claims fixes, viewer review and script-lock gates remain.",
+        "check_at": "2026-12-16T13:15:00Z",
+        "last_recheck": "J6122",
+        "checked_at": "2026-12-16T07:12:27+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
