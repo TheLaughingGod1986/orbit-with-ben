@@ -105,10 +105,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6076 | mini | open (after J6075) | – | – | 011 picture · for codex · review · `gpt-6-astra` · HOS 011 independent check of J6075 F1-F3 cleanup |  |
 | J6077 | any | open (after J6076) | – | – | 011 picture · chief · HOS 011 Chief decision after J6075 documentation cleanup |  |
 | J6092 | mini | blocked | codex | – | studio · First-day check at 6 h: "The Dive Bomber Built to Pull Out Even If Its Pilot Blacked Out" (YR4Hbvg5-iw) |  |
-| J6099 | mini | claimed | claudecode | 2026-12-16T05:18Z | review · Verify condition for J6046 |  |
 
 Recently finished:
 
+- J6099 done: Verify condition for J6046 (done)
 - J6098 done: Studio thread #1775 full (2,500 comments): open new thread issue, update thread.json (Restored studio thread at issue 2029; undelivered J6097 report verified at comment 7757104920. PR 2030 merged as 6f8ace96f0 with green CI and role-identity privacy checks. CLI and board OWB/WW2 routing updated; Cloudflare deployment cd02080b live version dceb9711c2051b03 matches build. Endpoints 200, legacy /board 302, noindex verified. Old issue 1775 remains open. No film or YouTube state changed.)
 - J6097 done: Verify condition for J5729 (done)
 - J6096 done: Verify condition for J5926 (Verified NOT MET: J5991 repair PR1127 open/unreviewed (e6affff0); superseding J5989 PR1131 open at 1e0585b7 with independent J5998 FIX A-D (PR1132 open); no explicit Chief acceptance of an exact helper/controller. J5926 hold updated via --recheck J6096, next check 2026-12-17T01:00Z. Verification only: no restart, copy, NAS write or local removal; J4659 untouched.)
@@ -118,4 +118,3 @@ Recently finished:
 - J6091 done: Verify condition for J5989 (Condition NOT MET. Live proposal PR1131 and independent FIX PR1132 unchanged; no superseding acceptance in PR comments/reviews or current paginated owner thread/desk discussions. Updated J5989 hold using --recheck J6091; next check 2026-12-16T01:00:00Z after recorded Claude return. Producer-independence ruling preserved; J5926 STOPPED, J4659 held, J5996 unchanged. Verification only; no acceptance, merge, copy, NAS mutation, spend or live action.)
 - J6090 done: Verify condition for J5624 (done)
 - J6089 done: Verify condition for J5819 (done)
-- J6088 done: Verify condition for J6046 (J6046 condition NOT MET: J6056/J6057/J6058 done but J6058 = FIX (HOS #1143); v07 chain J6075 done, J6076 independent non-Claude check open (awaiting Chief reroute), J6077 Chief decision not started. J6046 kept blocked, wait --recheck J6088 recorded (check 2026-12-16T03:15Z). No Create/acceptance; holds unchanged.)
