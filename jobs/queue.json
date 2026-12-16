@@ -575219,10 +575219,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-16T23:23Z",
+      "eta": "2026-12-17T01:23Z",
       "created_by": "gemini",
       "created_at": "2026-12-16T23:20Z",
       "result": "",
@@ -575231,12 +575231,25 @@
           "at": "2026-12-16T23:20Z",
           "by": "gemini",
           "what": "added"
+        },
+        {
+          "at": "2026-12-16T23:23Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Wait until 31 Dec 17:05Z (48h post-launch), then collect and import strict 29-30 Dec Pacific read",
       "due": "2027-01-01T12:00:00Z",
       "kind": "studio",
-      "plain": "Reads P-38 Lightning's 48-hour stranger reach, CTR, search terms and retention after 29 Dec launch"
+      "plain": "Reads P-38 Lightning's 48-hour stranger reach, CTR, search terms and retention after 29 Dec launch",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-16T23:23Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
