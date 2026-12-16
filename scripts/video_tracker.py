@@ -1409,6 +1409,23 @@ def handled_checks(checks: dict, alljobs: list[dict]) -> dict:
     return result
 
 
+def drop_superseded_approvals(videos: list[dict]) -> None:
+    """A newer cut waiting for Ben's watch outranks an OK on an older version of the same card.
+
+    16 Dec 2026: Dambusters v11 waited for Ben while the withdrawn v08 OK (J5515) still rode on the card as
+    "approved". Only the approval metadata goes; the original check stays as evidence, and Ben's OK on the
+    new version approves it as usual.
+    """
+    for card in videos:
+        approved = card.get("approved") or {}
+        if not approved or card.get("lane") != "ready" or card.get("readyFor") != "Ben":
+            continue
+        asked = str((card.get("ask") or {}).get("version") or card.get("version") or "")
+        if asked and approved.get("version") and str(approved["version"]) != asked:
+            card.pop("approved", None)
+            card["flags"] = [f for f in card.get("flags") or [] if f.get("kind") != "approved"]
+
+
 def enforce_approval_holds(videos: list[dict], overrides: dict) -> None:
     """Explicit changes holds survive every ask/approval overlay and job retention window.
 
@@ -1676,6 +1693,7 @@ def build_videos(
     overlay_youtube_truth(videos, youtube_states, film_air)
     settle_on_youtube(videos, files, now)
     enforce_approval_holds(videos, overrides)
+    drop_superseded_approvals(videos)
     for video in videos:   # a swap's card takes the real title of the video in its slot (see snapshot_slots)
         real = title_from_slot(video, scheduled_slots) if ":OK:" in str(video.get("key") or "") else ""
         if real:

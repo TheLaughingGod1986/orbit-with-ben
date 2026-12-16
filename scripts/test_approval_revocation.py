@@ -66,6 +66,22 @@ class RevokedApproval(unittest.TestCase):
                         with patch.object(ad.lp, "for_video", return_value={"complete": True}):
                             self.assertEqual(ad.plan_actions(videos, jobs, now=NOW), [])
 
+    def test_a_fresh_cut_after_the_hold_is_cleared_goes_to_ben_not_to_upload(self):
+        # 16 Dec 2026: the hold was cleared for v11. The withdrawn v08 OK must not approve v09-v11; v11 waits for Ben.
+        jobs, checks = records("cancelled")
+        base = {"card": "WW2:014", "channel": "WW2", "number": "014", "type": "long", "title": "Dambusters"}
+        jobs.append({"id": "J5504", "repo": "ww2", "film": "014", "status": "done", "awaits_ben": [
+            dict(base, what="v09", version="v09", file="test/dambusters_final_v09.mp4"),
+            dict(base, what="v10", version="v10", file="test/dambusters_final_v10.mp4"),
+            dict(base, what="v11", version="v11", file="test/dambusters_final_v11.mp4")]})
+        videos = self.build(jobs, checks, overrides={})
+        card = next(v for v in videos if v["key"] == "WW2:014")
+        self.assertEqual((card["lane"], card["readyFor"], card["version"]), ("ready", "Ben", "v11"))
+        self.assertNotIn("approved", card)
+        self.assertEqual(ad.passed_candidates(videos), [])
+        with patch.object(ad.lp, "for_video", return_value={"complete": True}):
+            self.assertEqual(ad.plan_actions(videos, jobs, now=NOW), [])
+
     def test_board_audit_does_not_demand_a_revoked_approval_card(self):
         import board_check
         jobs, checks = records()
