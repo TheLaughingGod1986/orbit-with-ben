@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537, J6139.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -108,11 +108,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6117 | any | open (after J6116) | – | – | 011 picture · chief · HOS 011 P3:08b v07 separate non-producer Chief acceptance |  |
 | J6137 | mini | blocked | codex | – | 005 upload · studio · FOH 005: dated reach and referral reassessment on 19 December | J6131,J5235,7765009145 |
 | J6138 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J6139 | mini | claimed | codex | 2026-12-16T11:32Z | for codex · assembly · Board: the 'Link this phone' page must not hang on 'One moment' (timeout and Try again) |  |
 | J6140 | mini | blocked | claudecode | – | 011 picture · assembly · HOS 011: offline scroll restoration fix after J6132 diagnosis |  |
 
 Recently finished:
 
+- J6139 done: Board: the 'Link this phone' page must not hang on 'One moment' (timeout and Try again) (Chief KEEP; PR 2039 merged c4e29f2ea2ec723454a7c422a5600f9aa506f512 and production deployed 7cb9ef05. Both hosts: 200/noindex on five paths each; pairing script parses; real Chrome check uses locally intercepted POST and has no script errors. 72 focused tests OK (4 skipped); 9 worktree-lock retests OK with process access. No real links, ticks or store writes; zero spend. Review/evidence published in PR 2040; documentation CI requested for guarded merge. Functional work complete; existing unused link can be reopened.)
 - J6136 done: Verify condition for J2537 (done)
 - J6135 done: Verify condition for J6115 (done)
 - J6134 done: Verify condition for J3962 (done)
@@ -122,4 +122,3 @@ Recently finished:
 - J6130 done: Publish J6115 via Claude Code after privacy review (9cd5e634d6) (Chief ruling: ACCEPT failure-evidence publication only. HOS PR1155 head 9cd5e634d64e4de5f3e1fc30f1c2e8cf0a8a71db merged at 703a64264d06054c498b31e501593823758838ef; GitHub MERGED verified. Required CI green, role-identity safe merge privacy checks clean. Independently verified 21 hashes, sole arming-constant diff, 22 protected AST definitions, preserved local attempt byte match and empty output. Pre-attachment account-check STOP: zero images, Creates and credits. Recorded 52 tests apply to disabled preflight, not a new armed-copy run. J6115 remains held on J6132 diagnostic and separate elected-Chief decision, check 2026-12-16T12:00:00Z. J6132 immediately open, Gemini-first, max 20 minutes read-only account diagnosis; no guard edits, login, retry, attachment, Create or spend. J6116/J6117 and criterion 6 FIX-open preserved. No stage PASS or recommission. User explicit J6130 priority applied to clear pacing-only closure barrier; no unrelated hold reopened.)
 - J6129 done: Verify condition for J6101 (done)
 - J6128 done: Verify condition for J6115 (Condition UNMET for J6115: J6126 DECISION.md is merged (HOS PR #1152 @ 6f4ff851) and J6127 parked for Chief with HOS PR #1153 @ c0b8c028 (CI green, LIVE_AUTHORIZED False), but PR #1153 is still OPEN/unmerged with 0 reviews and separate Chief preflight authorization has not occurred. Kept J6115 blocked and updated its dependency hold via --recheck J6128 (next check 2026-12-16T09:00:00Z). No live execution, merge, spend, or hold waiver.)
-- J6127 done: HOS 011 corrected J6115 offline preparation only (ACCEPT offline preparation: HOS PR1153 merged 6c6e6d10; separate Chief ruling PR1154 merged c18f10b9, jobs/reviews/J6127/CHIEF_DECISION.md. Independent 30+11+11 tests, 16 hashes, 22 protected definitions pass. Follow-up J6115 may resume only original J6112 single zero-credit attempt after exact execution-copy diff/hash publication and fresh live preflight. J6116/J6117 and all image/film/watch holds preserved; no live work in review.)
