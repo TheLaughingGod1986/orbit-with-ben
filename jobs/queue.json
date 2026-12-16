@@ -574555,20 +574555,32 @@
           "at": "2026-12-16T22:52Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T22:52Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Repair and publish P-38 watch-delivery records after privacy FIX",
+      "remaining_action": "Rebuild the P-38 watch-delivery records on a clean branch without the private hostname",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Removes a private address from the P-38 delivery record and publishes the corrected record",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-16T22:52Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect rejected commit",
+          "Rebuild records on clean branch",
+          "Privacy and identity review",
+          "Push, open PR, park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "WW2:019"
+      ]
     },
     {
       "id": "J6209",
