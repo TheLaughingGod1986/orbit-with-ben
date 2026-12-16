@@ -565016,13 +565016,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-16T04:55Z",
-      "eta": "2026-12-16T06:55Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-16T04:50Z",
-      "result": "",
+      "result": "parked for Chief: independently review and merge PR #2031 at 489c3431b70dd0eb70146f98e7b9dc5c28c93d39; producer codex has not self-approved the system fix. Investigation and regression evidence are in jobs/reviews/J6101/INVESTIGATION.md.",
       "history": [
         {
           "at": "2026-12-16T04:50Z",
@@ -565053,6 +565053,11 @@
           "at": "2026-12-16T05:02Z",
           "by": "codex",
           "what": "step 3 of 3 done: Opened main-based PR #2031 at 489c3431b70dd0eb70146f98e7b9dc5c28c93d39; 143 related plus 130 relay tests pass, privacy/core/rules pass. Investigation records replay limits. No production assignments changed."
+        },
+        {
+          "at": "2026-12-16T05:02Z",
+          "by": "codex",
+          "what": "blocked: parked for Chief: independently review and merge PR #2031 at 489c3431b70dd0eb70146f98e7b9dc5c28c93d39; producer codex has not self-approved the system fix. Investigation and regression evidence are in jobs/reviews/J6101/INVESTIGATION.md."
         }
       ],
       "remaining_action": "Independent Chief reviews the relay fix before merge",
