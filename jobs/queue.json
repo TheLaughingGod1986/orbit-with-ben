@@ -568831,15 +568831,20 @@
           "at": "2026-12-16T12:05Z",
           "by": "claudecode",
           "what": "step 0 of 4 done: Read J6000 review (sha dc1a2c27 matches) and J5976 ruling; worktree at b2d80669"
+        },
+        {
+          "at": "2026-12-16T12:09Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: run_render now uses shared overlay_filtergraph/master_mux_cmd; credit = 30fps loop + between(n,74,140). New regression test_credit_overlay.py 5/5 OK on actual production mux command"
         }
       ],
-      "remaining_action": "Refactor run_render credit overlay to frame-exact timing",
+      "remaining_action": "Negative control, prepare-enrollment digests, 79 tests, then PR",
       "kind": "assembly",
       "plain": "Fix the telescope credit on the first and last frames of the Pluto Short shot",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-16T12:05Z",
+        "at": "2026-12-16T12:09Z",
         "by": "claudecode",
         "plan": [
           "Refactor run_render overlay graph, frame-exact credit",
@@ -568847,7 +568852,7 @@
           "Verify digests, 79 tests, frame counts",
           "Publish PR + park for re-review"
         ],
-        "note": "Read J6000 review (sha dc1a2c27 matches) and J5976 ruling; worktree at b2d80669"
+        "note": "run_render now uses shared overlay_filtergraph/master_mux_cmd; credit = 30fps loop + between(n,74,140). New regression t"
       },
       "taskKeys": [
         "OWB:034"
