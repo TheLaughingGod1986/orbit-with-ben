@@ -1,5 +1,5 @@
 {
-  "next_id": 6209,
+  "next_id": 6210,
   "jobs": [
     {
       "id": "J0001",
@@ -509364,6 +509364,11 @@
           "at": "2026-12-16T22:47Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-17T06:00:00Z"
+        },
+        {
+          "at": "2026-12-16T22:48Z",
+          "by": "relay",
+          "what": "condition verification queued: J6209"
         }
       ],
       "remaining_action": "Wait for corrected delivery records and Chief verification of their merge",
@@ -509389,7 +509394,8 @@
       "hold": {
         "type": "dependency",
         "condition": "J6208 must publish clean privacy-corrected records and elected Chief must verify their merge before J5443 closes. J6205 privacy FIX upheld; original cd5cba072f must not be published.",
-        "check_at": "2026-12-17T06:00:00Z"
+        "check_at": "2026-12-16T23:48:53+00:00",
+        "recheck_task": "J6209"
       },
       "awaits_was": {
         "what": "Watch the finished P-38 film and flag any picture, narration or caption changes before upload",
@@ -574528,6 +574534,38 @@
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Removes a private address from the P-38 delivery record and publishes the corrected record"
+    },
+    {
+      "id": "J6209",
+      "title": "Verify condition for J5443",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5443: J6208 must publish clean privacy-corrected records and elected Chief must verify their merge before J5443 closes. J6205 privacy FIX upheld; original cd5cba072f must not be published.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5443 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-16T22:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T22:48Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for corrected delivery records and Chief verification of their merge",
+      "kind": "review",
+      "recheck_of": "J5443",
+      "mini_only": true,
+      "due": "2026-12-16T23:48:53+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
