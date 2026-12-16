@@ -98,7 +98,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6044 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 P3:08b v05: one guarded zero-credit start still | HOS PR 1138 / J6042 |
 | J6046 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 P3:08b v05: separately scoped guarded still after pre-Create abort | J6045 / OWB PR 2023 / HOS PR 1139 |
 | J6062 | mini | blocked | – | – | review · Field Order History: St Nazaire drop-off read once Studio shows its retention curve |  |
-| J6092 | mini | claimed | gemini | 2026-12-16T13:13Z | studio · First-day check at 6 h: "The Dive Bomber Built to Pull Out Even If Its Pilot Blacked Out" (YR4Hbvg5-iw) |  |
 | J6108 | mini | open | – | – | 020 thumbs · for codex · thumb · J6103: v02 rebuild of Jupiter and Andromeda thumbnail Bs | PR #2035 |
 | J6109 | mini | open (after J6108) | – | – | 020 thumbs · review · J6103: fresh independent review of Jupiter/Andromeda v02 thumbnail Bs | PR #2035 |
 | J6115 | mini | blocked | codex | – | 011 picture · for codex · image · HOS 011 P3:08b v07 one guarded zero-credit experiment |  |
