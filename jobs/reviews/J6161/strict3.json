@@ -1,0 +1,210 @@
+[
+ {
+  "slug": "mon16_cant_see_nearest_star",
+  "secs": 9.2,
+  "sealed": "sealed_mon16_cant_see_nearest_star.json",
+  "targets": [
+   {
+    "word": "tonight",
+    "start_s": 2.78
+   },
+   {
+    "word": "small",
+    "start_s": 8.84
+   },
+   {
+    "word": "still",
+    "start_s": 16.56
+   }
+  ],
+  "truth_pause": [
+   19.412,
+   20.948
+  ],
+  "returned": {
+   "heard": true,
+   "transcript": "The nearest star to the sun is out there tonight. You can't see it. It's called Proxima Centauri, a small red dwarf. It gives out less than one percent of the sun's light. Its light still takes more than four years to reach you. The full film. How far is the nearest star?",
+   "word_starts": [
+    {
+     "word": "tonight",
+     "start_s": 2.74
+    },
+    {
+     "word": "small",
+     "start_s": 8.68
+    },
+    {
+     "word": "still",
+     "start_s": 16.32
+    }
+   ],
+   "longest_pause": {
+    "start_s": 19.42,
+    "end_s": 20.88
+   }
+  },
+  "tools": [],
+  "word_diffs": [],
+  "abs_errors_s": {
+   "tonight": 0.04,
+   "small": 0.16,
+   "still": 0.24,
+   "pause_start": 0.008,
+   "pause_end": 0.068
+  },
+  "pass": true
+ },
+ {
+  "slug": "wed18_robot_reach_nearest_star",
+  "secs": 8.3,
+  "sealed": "sealed_wed18_robot_reach_nearest_star.json",
+  "targets": [
+   {
+    "word": "solar",
+    "start_s": 1.68
+   },
+   {
+    "word": "system",
+    "start_s": 2.0
+   },
+   {
+    "word": "reach",
+    "start_s": 5.64
+   }
+  ],
+  "truth_pause": [
+   6.979,
+   7.997
+  ],
+  "returned": {
+   "heard": true,
+   "transcript": "Our fastest robot leaving the solar system is Voyager One. Could a robot like it reach the nearest star? Voyager moves seventeen kilometres every second. At that speed, the trip would take about seventy-five thousand years. And Voyager isn't even heading that way. The full film, How Far Is the Nearest Star",
+   "word_starts": [
+    {
+     "word": "solar",
+     "start_s": 1.6
+    },
+    {
+     "word": "system",
+     "start_s": 1.96
+    },
+    {
+     "word": "reach",
+     "start_s": 5.36
+    }
+   ],
+   "longest_pause": {
+    "start_s": 7.04,
+    "end_s": 7.92
+   }
+  },
+  "tools": [],
+  "word_diffs": [
+   [
+    "replace",
+    [
+     "17",
+     "kilometers"
+    ],
+    [
+     "seventeen",
+     "kilometres"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "75",
+     "000"
+    ],
+    [
+     "seventy",
+     "five",
+     "thousand"
+    ]
+   ]
+  ],
+  "abs_errors_s": {
+   "solar": 0.08,
+   "system": 0.04,
+   "reach": 0.28,
+   "pause_start": 0.061,
+   "pause_end": 0.077
+  },
+  "pass": false
+ },
+ {
+  "slug": "fri20_grapefruit_cherry",
+  "secs": 7.6,
+  "sealed": "sealed_fri20_grapefruit_cherry.json",
+  "targets": [
+   {
+    "word": "pinhead",
+    "start_s": 3.82
+   },
+   {
+    "word": "four",
+    "start_s": 10.28
+   },
+   {
+    "word": "past",
+    "start_s": 15.34
+   }
+  ],
+  "truth_pause": [
+   16.187,
+   17.423
+  ],
+  "returned": {
+   "heard": true,
+   "transcript": "Shrink the sun to the size of a grapefruit. Earth is a pinhead fifteen metres away. The nearest star becomes a cherry. Where is it? About four thousand kilometres away. Put the grapefruit in London, and the cherry is past Cairo. The full film, How Far Is the Nearest Star?",
+   "word_starts": [
+    {
+     "word": "pinhead",
+     "start_s": 3.76
+    },
+    {
+     "word": "four",
+     "start_s": 10.16
+    },
+    {
+     "word": "past",
+     "start_s": 15.36
+    }
+   ],
+   "longest_pause": {
+    "start_s": 16.32,
+    "end_s": 17.36
+   }
+  },
+  "tools": [],
+  "word_diffs": [
+   [
+    "replace",
+    [
+     "meters"
+    ],
+    [
+     "metres"
+    ]
+   ],
+   [
+    "replace",
+    [
+     "kilometers"
+    ],
+    [
+     "kilometres"
+    ]
+   ]
+  ],
+  "abs_errors_s": {
+   "pinhead": 0.06,
+   "four": 0.12,
+   "past": 0.02,
+   "pause_start": 0.133,
+   "pause_end": 0.063
+  },
+  "pass": false
+ }
+]

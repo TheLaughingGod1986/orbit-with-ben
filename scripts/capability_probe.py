@@ -177,42 +177,132 @@ def cursor_runner(prompt, schema, cwd, timeout=180):
     return answer, tools
 
 
-def codex_runner(prompt, schema, cwd, timeout=180):
-    """Run `codex exec` in read-only sandbox with strict JSON schema; return (structured answer or None, tools it used)."""
+CODEX_PROBE_MODEL = "gpt-6.3-astra"
+# codex-cli 0.178.0 app-server UserInput types are text, image, localImage, audio, localAudio, skill, mention:
+# `codex exec -i` takes images only, so audio goes in as localAudio over `codex app-server --stdio` (J5801, J6161).
+# There is no localVideo: the mp4 is still offered as localVideo so a future CLI that accepts it is tested for real;
+# a refusal is recorded as an error and never replaced by still frames (Chief brief J6161).
+CODEX_ATTACH = {".wav": "localAudio", ".mp3": "localAudio", ".m4a": "localAudio", ".ogg": "localAudio",
+                ".webm": "localAudio", ".mp4": "localVideo"}
+CODEX_TOOL_FREE = {"agentMessage", "reasoning", "userMessage"}
+
+
+def codex_app_server_cmd(codex_bin):
+    return [codex_bin, "app-server", "--stdio"]
+
+
+def codex_turn_input(prompt, media):
+    """The turn/start input list: the question, then the clip attached by path (never 'Open <file>')."""
+    items = [{"type": "text", "text": prompt}]
+    if media is not None:
+        media = pathlib.Path(media)
+        items.append({"type": CODEX_ATTACH.get(media.suffix.lower(), "localAudio"), "path": str(media.resolve())})
+    return items
+
+
+def codex_runner(prompt, schema, cwd, timeout=180, media=None, popen=None):
+    """Run GPT 6.3 (CODEX_PROBE_MODEL) through `codex app-server`, read-only, no approvals, one fresh ephemeral thread,
+    with the clip attached natively. Return (structured answer or None, tool item types it used)."""
+    import queue
+    import threading
+    import time
     codex_bin = _find_cli("CODEX_BIN", "codex")
+    model = os.environ.get("CODEX_PROBE_MODEL") or CODEX_PROBE_MODEL
     strict_schema = {**schema, "additionalProperties": False}
-    answer, tools, err = None, set(), ""
-    with tempfile.TemporaryDirectory(prefix="studio-probe-codex-") as meta:
-        schema_path = pathlib.Path(meta) / "schema.json"
-        out_path = pathlib.Path(meta) / "out.json"
-        schema_path.write_text(json.dumps(strict_schema))
-        out = subprocess.run([codex_bin, "exec", "-s", "read-only", "--skip-git-repo-check", "--ephemeral",
-                              "--json", "--output-schema", str(schema_path), "-o", str(out_path), prompt],
-                             cwd=cwd, capture_output=True, text=True, timeout=timeout + 30)
-        for line in out.stdout.splitlines():
+    popen = popen or subprocess.Popen
+    proc = popen(codex_app_server_cmd(codex_bin), cwd=cwd, stdin=subprocess.PIPE, stdout=subprocess.PIPE,
+                 stderr=subprocess.DEVNULL, text=True, bufsize=1)
+    incoming = queue.Queue()
+
+    def pump():
+        for line in proc.stdout:
             try:
-                e = json.loads(line)
+                incoming.put(json.loads(line))
             except ValueError:
                 continue
-            if e.get("type") in ("item.started", "item.completed"):
-                itype = (e.get("item") or {}).get("type")
-                if itype and itype not in ("agent_message", "reasoning", "error"):
-                    tools.add(itype)
-            if e.get("type") == "error" and e.get("message"):
-                err = str(e["message"])
-            if e.get("type") == "turn.failed":
-                err = str((e.get("error") or {}).get("message") or err)
-        if out_path.exists() and out_path.read_text().strip():
-            try:
-                parsed = json.loads(out_path.read_text())
-                if isinstance(parsed, dict):
-                    answer = parsed
-            except ValueError:
-                pass
-    if answer is None and (err or out.returncode != 0):
-        msg = err or ((out.stderr or out.stdout).strip().splitlines()[-1:] or ["codex exited non-zero"])[0]
-        answer = {"_error": msg[:200]}
+        incoming.put(None)
+    threading.Thread(target=pump, daemon=True).start()
+    deadline = time.monotonic() + timeout
+    answer, tools, err, text = None, set(), "", ""
+
+    def send(value):
+        proc.stdin.write(json.dumps(value) + "\n")
+        proc.stdin.flush()
+
+    def nxt():
+        left = deadline - time.monotonic()
+        if left <= 0:
+            raise TimeoutError("codex app-server timed out")
+        item = incoming.get(timeout=left)
+        if item is None:
+            raise RuntimeError("codex app-server exited")
+        return item
+
+    def call(number, method, params):
+        send({"id": number, "method": method, "params": params})
+        while True:
+            item = nxt()
+            if item.get("id") == number and "method" not in item:
+                if "error" in item:
+                    e = item["error"] or {}
+                    raise RuntimeError(f"RPC {e.get('code')}: {e.get('message')}")
+                return item.get("result") or {}
+            handle(item)
+
+    def handle(item):
+        nonlocal err, text
+        method, params = item.get("method"), item.get("params") or {}
+        if "id" in item and method:  # a server request (approval etc.): refuse it; a tool call fails the probe anyway
+            tools.add(method)
+            send({"id": item["id"], "error": {"code": -32601, "message": "probe refuses requests"}})
+            return
+        if method in ("item/started", "item/completed"):
+            it = params.get("item") or {}
+            itype = it.get("type")
+            if itype and itype not in CODEX_TOOL_FREE:
+                tools.add(itype)
+            if method == "item/completed" and itype == "agentMessage" and isinstance(it.get("text"), str):
+                text = it["text"]
+        if method == "error":
+            err = str((params.get("error") or {}).get("message") or params)[:200]
+
+    try:
+        call(1, "initialize", {"clientInfo": {"name": "studio_capability_probe", "version": "1.0"},
+                               "capabilities": {"experimentalApi": True}})
+        send({"method": "initialized", "params": {}})
+        thread = call(2, "thread/start", {"model": model, "cwd": str(cwd), "sandbox": "read-only",
+                                          "approvalPolicy": "never", "ephemeral": True})
+        tid = (thread.get("thread") or {}).get("id") or thread.get("threadId")
+        call(3, "turn/start", {"threadId": tid, "input": codex_turn_input(prompt, media),
+                               "outputSchema": strict_schema})
+        while True:
+            item = nxt()
+            if item.get("method") == "turn/completed":
+                turn = (item.get("params") or {}).get("turn") or {}
+                if turn.get("status") == "failed":
+                    err = str((turn.get("error") or {}).get("message") or "turn failed")[:200]
+                break
+            handle(item)
+    except Exception as e:  # refusal (e.g. RPC -32600 unknown variant localVideo), timeout or crash
+        err = str(e)[:200]
+    finally:
+        try:
+            proc.terminate()
+            proc.wait(timeout=10)
+        except Exception:
+            pass
+    try:  # the whole reply first: _parse_json_object keeps the last (innermost) object of a nested answer
+        parsed = json.loads(text)
+    except ValueError:
+        parsed = _parse_json_object(text)
+    if isinstance(parsed, dict) and not err:
+        answer = parsed
+    elif err:
+        answer = {"_error": err}
     return answer, tools
+
+
+codex_runner.attaches_media = True
 
 
 def claude_runner(prompt, schema, cwd, timeout=180):
@@ -256,14 +346,21 @@ def probe(agent, runner=None, rng=None):
     """Return (available capability ids, one-line evidence)."""
     runner = runner or RUNNERS[agent]
     rng = rng or random.Random()
+    attach = getattr(runner, "attaches_media", False)
+
+    def ask(prompt, schema, cwd, clip):
+        if attach:  # the clip goes in natively; the model is not told to open a file
+            return runner(prompt.replace(f"Open {clip.name}", "Listen to the attached clip" if clip.suffix == ".wav"
+                                         else "Watch the attached clip"), schema, cwd, media=clip)
+        return runner(prompt, schema, cwd)
     available, notes = [], []
     with tempfile.TemporaryDirectory(prefix="studio-probe-") as tmp:
         clip, phrase = make_audio(tmp, rng)
-        ans, tools = runner(f"Open {clip.name} and transcribe the speech exactly. {RULES}", AUDIO_SCHEMA, tmp)
+        ans, tools = ask(f"Open {clip.name} and transcribe the speech exactly. {RULES}", AUDIO_SCHEMA, tmp, clip)
         extra = sorted(tools - FILE_TOOLS)
         err_a = (ans or {}).get("_error")
         score = audio_score(phrase, (ans or {}).get("transcript", "")) if ans and ans.get("heard") else 0.0
-        if score >= AUDIO_PASS and not extra:
+        if score >= AUDIO_PASS and not extra and not err_a:
             available.append("audio_input")
         notes.append(f"audio {'PASS' if 'audio_input' in available else 'FAIL'} (said {phrase!r}; heard "
                      f"{(ans or {}).get('transcript', '')!r}; match {score:.2f}"
@@ -271,12 +368,12 @@ def probe(agent, runner=None, rng=None):
                      + (f"; error {err_a!r}" if err_a else "") + ")")
 
         clip, direction, order = make_video(tmp, rng)
-        ans, tools = runner(f"Open {clip.name}. Say which way the square moves and list its colours in the order they "
-                            f"appear. {RULES}", VIDEO_SCHEMA, tmp)
+        ans, tools = ask(f"Open {clip.name}. Say which way the square moves and list its colours in the order they "
+                         f"appear. {RULES}", VIDEO_SCHEMA, tmp, clip)
         extra = sorted(tools - FILE_TOOLS)
         err_v = (ans or {}).get("_error")
         ok = bool(ans and ans.get("watched") and ans.get("direction") == direction
-                  and ans.get("colours_in_order") == order and not extra)
+                  and ans.get("colours_in_order") == order and not extra and not err_v)
         if ok:
             available.append("moving_video_input")
         notes.append(f"video {'PASS' if ok else 'FAIL'} (truth {direction} {'>'.join(order)}; answer "
