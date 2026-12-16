@@ -509157,13 +509157,13 @@
       "stage": "edit",
       "after": "J5442",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-15T04:53Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-11T00:46Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j5443-watch-delivery codex/j5443-watch-delivery",
+      "result": "",
       "history": [
         {
           "at": "2026-12-11T00:46Z",
@@ -509394,6 +509394,11 @@
           "at": "2026-12-16T22:50Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-17T06:00:00Z"
+        },
+        {
+          "at": "2026-12-16T23:23Z",
+          "by": "codex",
+          "what": "reopened: Verified now: GitHub PR499 MERGED at 25d863bf4482d30edccd4f41ee3365a84ca8bcee; corrected delivery receipt on origin/main retains accepted master and SRT hashes. J6208 done; publication condition met."
         }
       ],
       "remaining_action": "Wait for corrected delivery records and Chief verification of their merge",
@@ -509403,27 +509408,7 @@
       "taskKeys": [
         "WW2:019"
       ],
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2026-12-15T04:57Z",
-        "by": "codex",
-        "plan": [
-          "Check the accepted cut",
-          "Verify watch delivery",
-          "Record the handoff"
-        ],
-        "note": "Exact accepted v01d master and SRT uploaded; full remote GET SHA-256 and byte counts match. Existing watch register and "
-      },
       "mini_only": true,
-      "hold": {
-        "type": "input",
-        "condition": "J6208 must publish clean privacy-corrected records and elected Chief must verify their merge before J5443 closes. J6205 privacy FIX upheld; original cd5cba072f must not be published. Checked 16 Dec 22:52Z (J6209): NOT MET, J6208 still open and unclaimed, no corrected-records branch or PR on ww2 origin; cd5cba072f not on origin.",
-        "check_at": "2026-12-17T06:00:00Z",
-        "last_recheck": "J6209",
-        "checked_at": "2026-12-16T22:50:25+00:00",
-        "checked_by": "claudecode"
-      },
       "awaits_was": {
         "what": "Watch the finished P-38 film and flag any picture, narration or caption changes before upload",
         "file": "/Volumes/data/studio-live/ww2/02_Video-Projects/019_P38-Lightning-Twin-Booms-Compressibility-Dive/07_Edit/J5574-cut-v01d/p38_cut_captions_v01d.mp4",
