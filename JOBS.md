@@ -111,6 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6176 | mini | open | – | – | review · Verify condition for J4690 |  |
 | J6177 | mini | open | – | – | 137 script · for claudecode · review · HOS 137: correct Shorts proposal after J6169 documentary FIX | J6169 |
 | J6178 | mini | open | – | – | for claudecode · assembly · Publish J6169 via Claude Code after privacy review (e5165010c6) |  |
+| J6179 | mini | open | – | – | for claudecode · assembly · Publish J6175 via Claude Code after privacy review (ea03e06b60) |  |
 
 Recently finished:
 
