@@ -107,6 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6138 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6153 | mini | open | – | – | 034 edit · assembly · Pluto Short 5: place the checked ESO source file in the film's harvest folder and run its source preflight |  |
 | J6154 | mini | open | – | – | for claudecode · assembly · Relay: stop usage pacing from blocking the elected Chief's own duties (follow-up to the J6101 fix) |  |
+| J6155 | mini | open | – | – | 029 upload · studio · Betelgeuse long: move its private schedule from Wed 23 Dec to Wed 30 Dec (red lane at 7 days) |  |
 
 Recently finished:
 

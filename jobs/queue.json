@@ -1,5 +1,5 @@
 {
-  "next_id": 6155,
+  "next_id": 6156,
   "jobs": [
     {
       "id": "J0001",
@@ -569593,6 +569593,37 @@
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Fixes the Mac mini sitting idle when the acting Chief is being rationed"
+    },
+    {
+      "id": "J6155",
+      "title": "Betelgeuse long: move its private schedule from Wed 23 Dec to Wed 30 Dec (red lane at 7 days)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief (claude) 7-day lane check, 16 Dec ~15:05Z: RED for 029 Betelgeuse (vP1BbqZ_dnM, Private, scheduled Wed 23 Dec 18:00 London). 7-day check (Chief sweep 16 Dec 14:41): vidIQ 'betelgeuse supernova', videos, newest first, saturated at 50 in 1.89 days; 10 longs over 4 min (5.3/day). English longs from 1k+ channels: 5 (2.6/day), including Cosmicus 103k '26 min, Betelgeuse is NOT a Star — It's Something Worse' (15 Dec 23:04Z) and a wave of 1-3k 'James Webb ... Betelgeuse' uploads on 16 Dec. A 100k+ channel long inside 7 days: red. Moved to Wed 30 Dec 18:00 London (J-move below).\nRule: studio/RULES.md 'Busy lane check' (Ben, 30 Nov): red at 7 days swaps with the next ready, not-red film or moves a week back; never touch a live video. No other Orbit long is dated after 23 Dec, so it moves a week back to Wed 30 Dec 18:00 London (2026-12-30T18:00:00Z).\nOn the Mini (pattern J5759):\n1. Reload vP1BbqZ_dnM in Studio and the Data API and read the live state (lesson 8). It must be Private with publishAt 2026-12-23T18:00:00Z. If it is public, or the state differs, change nothing and park for the Chief.\n2. Change publishAt to 2026-12-30T18:00:00Z, staying Private. Change nothing else (title, thumbnail, description, test, end screen). Read it back.\n3. Buffer: move every Buffer post for vP1BbqZ_dnM to the new go-public time with buffer-mirror; read back.\n4. Shorts: check every Betelgeuse Short. None may go public before the long. Any scheduled before 30 Dec 18:00Z moves to a free Orbit Short slot after it (Mon/Wed/Fri/Sat 11:30 London, never two a day), with its Buffer posts and UPLOADS.json entry. Record each move.\n5. Records in the same commit: the film's status.json air and next line; studio/plan.json; UPLOADS.json; and the holds on J0923, J4155 and J5220 (2026-12-23T18:05Z to 2026-12-30T18:05Z). Post one lesson-6 line on the studio thread per video changed (id, old and new state, OK'd by the Chief, claude).\nNo spend.",
+      "ref": "",
+      "film": "029",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-16T14:53Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T14:53Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Move vP1BbqZ_dnM publishAt to 30 Dec 18:00Z with Buffer, Shorts and records",
+      "due": "2026-12-18T12:00:00Z",
+      "kind": "studio",
+      "plain": "Moves the Betelgeuse film back a week, because a big channel has just covered the same topic",
+      "mini_only": true
     }
   ],
   "focus": [
