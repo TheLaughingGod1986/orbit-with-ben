@@ -566330,19 +566330,28 @@
           "at": "2026-12-16T06:43Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T06:43Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Read Field Order History’s subscribers and watch hours so the board stays current",
+      "remaining_action": "Inspecting Field Order History Studio CDP tab configuration and rules",
       "due": "2026-12-16T06:40:56Z",
       "kind": "studio",
       "plain": "Read Field Order History’s subscribers and watch hours so the board stays current",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-16T06:43Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect Studio config and tab",
+          "Read Lifetime subscribers & watch hours",
+          "Run strict dated importer and commit",
+          "Post report and finish J6118"
+        ]
       }
     },
     {
