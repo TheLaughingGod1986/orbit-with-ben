@@ -109,7 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6197 | mini | open (after J6196) | – | – | 011 picture · chief · HOS 011 J6158-S1 separate non-producer Chief image acceptance |  |
 | J6198 | mini | open | – | – | review · Verify condition for J5819 |  |
 | J6199 | mini | open | – | – | review · Verify condition for J6195 |  |
-| J6200 | mini | claimed | claudecode | 2026-12-16T22:22Z | for claudecode · assembly · Publish J6195 via Claude Code after privacy review (33d7fbf503) |  |
+| J6200 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6195 via Claude Code after privacy review (33d7fbf503) |  |
 
 Recently finished:
 
