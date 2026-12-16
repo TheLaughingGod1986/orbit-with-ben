@@ -567744,9 +567744,14 @@
           "at": "2026-12-16T08:46Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T08:46Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Complete the live move through J3962 after seven clean daily checks",
+      "remaining_action": "Check whether the studio move's seven clean days are complete",
       "kind": "review",
       "recheck_of": "J3012",
       "due": "2026-11-27T18:00:00+00:00",
@@ -567764,8 +567769,11 @@
         "of": 3,
         "at": "2026-12-16T08:46Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read hold and history",
+          "Run streak check",
+          "Record recheck and finish"
+        ]
       }
     },
     {
