@@ -110,11 +110,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6117 | any | open (after J6116) | – | – | 011 picture · chief · HOS 011 P3:08b v07 separate non-producer Chief acceptance |  |
 | J6131 | mini | claimed | gemini | 2026-12-16T10:29Z | 005 upload · studio · FOH 005: correct post-swap evidence and referral attribution for J5235 | J5235,OWB#2038,J6062,J5380 |
 | J6132 | mini | open | – | – | 011 picture · studio · HOS 011: diagnose J6115 pre-attachment account verification stop |  |
-| J6133 | mini | claimed | claudecode | 2026-12-16T10:46Z | review · Verify condition for J3012 |  |
 | J6134 | mini | open | – | – | review · Verify condition for J3962 |  |
 
 Recently finished:
 
+- J6133 done: Verify condition for J3012 (done)
 - J6130 done: Publish J6115 via Claude Code after privacy review (9cd5e634d6) (Chief ruling: ACCEPT failure-evidence publication only. HOS PR1155 head 9cd5e634d64e4de5f3e1fc30f1c2e8cf0a8a71db merged at 703a64264d06054c498b31e501593823758838ef; GitHub MERGED verified. Required CI green, role-identity safe merge privacy checks clean. Independently verified 21 hashes, sole arming-constant diff, 22 protected AST definitions, preserved local attempt byte match and empty output. Pre-attachment account-check STOP: zero images, Creates and credits. Recorded 52 tests apply to disabled preflight, not a new armed-copy run. J6115 remains held on J6132 diagnostic and separate elected-Chief decision, check 2026-12-16T12:00:00Z. J6132 immediately open, Gemini-first, max 20 minutes read-only account diagnosis; no guard edits, login, retry, attachment, Create or spend. J6116/J6117 and criterion 6 FIX-open preserved. No stage PASS or recommission. User explicit J6130 priority applied to clear pacing-only closure barrier; no unrelated hold reopened.)
 - J6129 done: Verify condition for J6101 (done)
 - J6128 done: Verify condition for J6115 (Condition UNMET for J6115: J6126 DECISION.md is merged (HOS PR #1152 @ 6f4ff851) and J6127 parked for Chief with HOS PR #1153 @ c0b8c028 (CI green, LIVE_AUTHORIZED False), but PR #1153 is still OPEN/unmerged with 0 reviews and separate Chief preflight authorization has not occurred. Kept J6115 blocked and updated its dependency hold via --recheck J6128 (next check 2026-12-16T09:00:00Z). No live execution, merge, spend, or hold waiver.)
@@ -124,4 +124,3 @@ Recently finished:
 - J6124 done: Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker (24 OWB + 10 HOS longs, 153 Shorts (108 OWB + 45 HOS); CTR hits vs 4%: OWB 4/24 (h8HGfyShEHI 5.2%, 6bbbvfCx6zY 4.8%, Js6EQJ8qDi8 4.8%, -jmMROGoZCM 4.7%), HOS 7/10 (wwcjcFfC-5M 16.0%, wiyfRnsTfTY 11.1%, uAomPaOBrM8 10.0%, VbPubYd6Fbs 6.9%, _C92tIJCk8A 6.0%, YqCWYlv_LCY 5.9%, ETynHpIYLeY 5.1%); committed 3f9cacf871)
 - J6123 done: Verify condition for J5739 (done)
 - J6122 done: Verify condition for J3481 (J3481 condition still UNVERIFIED: no vidIQ tool on the Mini (no MCP servers; none in Codex/Gemini config or this session). Last proven reading J5412 (10 Dec): all keywords <750/month vs 10000 required. J3481 kept blocked; next verification 2026-12-16T13:15Z (6 h retry). Needs a vidIQ-capable worker.)
-- J6121 done: Verify condition for J5989 (done)
