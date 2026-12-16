@@ -110,10 +110,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6117 | any | open (after J6116) | – | – | 011 picture · chief · HOS 011 P3:08b v07 separate non-producer Chief acceptance |  |
 | J6131 | mini | blocked | gemini | – | 005 upload · studio · FOH 005: correct post-swap evidence and referral attribution for J5235 | J5235,OWB#2038,J6062,J5380 |
 | J6132 | mini | blocked | gemini | – | 011 picture · studio · HOS 011: diagnose J6115 pre-attachment account verification stop |  |
-| J6136 | mini | claimed | claudecode | 2026-12-16T11:00Z | review · Verify condition for J2537 |  |
 
 Recently finished:
 
+- J6136 done: Verify condition for J2537 (done)
 - J6135 done: Verify condition for J6115 (done)
 - J6134 done: Verify condition for J3962 (done)
 - J6133 done: Verify condition for J3012 (done)
@@ -123,4 +123,3 @@ Recently finished:
 - J6127 done: HOS 011 corrected J6115 offline preparation only (ACCEPT offline preparation: HOS PR1153 merged 6c6e6d10; separate Chief ruling PR1154 merged c18f10b9, jobs/reviews/J6127/CHIEF_DECISION.md. Independent 30+11+11 tests, 16 hashes, 22 protected definitions pass. Follow-up J6115 may resume only original J6112 single zero-credit attempt after exact execution-copy diff/hash publication and fresh live preflight. J6116/J6117 and all image/film/watch holds preserved; no live work in review.)
 - J6126 done: Chief decision on J6115 offline reference-binding stop (Chief decision published and merged HOS PR1152 at 6f4ff851; actual hash/22-definition checks and repo checks passed; offline-only correction J6127 queued, original J6115 held. HOS desk report posted.)
 - J6125 cancelled: HOS 011 J6115 offline stop: corrected-preparation ruling ()
-- J6124 done: Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker (24 OWB + 10 HOS longs, 153 Shorts (108 OWB + 45 HOS); CTR hits vs 4%: OWB 4/24 (h8HGfyShEHI 5.2%, 6bbbvfCx6zY 4.8%, Js6EQJ8qDi8 4.8%, -jmMROGoZCM 4.7%), HOS 7/10 (wwcjcFfC-5M 16.0%, wiyfRnsTfTY 11.1%, uAomPaOBrM8 10.0%, VbPubYd6Fbs 6.9%, _C92tIJCk8A 6.0%, YqCWYlv_LCY 5.9%, ETynHpIYLeY 5.1%); committed 3f9cacf871)
