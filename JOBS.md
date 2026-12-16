@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6092 | mini | blocked | codex | – | studio · First-day check at 6 h: "The Dive Bomber Built to Pull Out Even If Its Pilot Blacked Out" (YR4Hbvg5-iw) |  |
 | J6101 | mini | blocked | codex | – | assembly · Relay: find why two open reviews pinned to Codex were never dispatched while Codex was up and the Mini idle |  |
 | J6103 | mini | open | – | – | review · Verify condition for J5819 |  |
-| J6104 | any | open | – | – | for claudecode · review · `mini-claude-opus-5-5` · J6101: independent advisory review of pinned-review dispatch fix |  |
+| J6104 | any | claimed | claudecode | 2026-12-16T07:11Z | for claudecode · review · `mini-claude-opus-5-5` · J6101: independent advisory review of pinned-review dispatch fix |  |
 | J6105 | any | open (after J6104) | – | – | chief · J6101: decide dispatch fix after independent code review |  |
 
 Recently finished:
