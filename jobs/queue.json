@@ -574093,22 +574093,28 @@
           "at": "2026-12-16T22:24Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-16T22:25Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Read the full v04 guard, driver insertion, helpers, tests and binding; now checking DOM coverage and offline results."
         }
       ],
-      "remaining_action": "Reviewing the safety checks for the next still-image attempt",
+      "remaining_action": "Checking whether the guard can wrongly report an idle project",
       "kind": "review",
       "model": "gpt-6.1-sol",
       "plain": "Non-Claude review of the offline active-generation guard proposal",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-16T22:24Z",
+        "at": "2026-12-16T22:25Z",
         "by": "codex",
         "plan": [
           "Read the complete change",
           "Review and run offline checks",
           "Publish review and hand off"
-        ]
+        ],
+        "note": "Read the full v04 guard, driver insertion, helpers, tests and binding; now checking DOM coverage and offline results."
       },
       "rerouted_from": {
         "needs": "mini",
