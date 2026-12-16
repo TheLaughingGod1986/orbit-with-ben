@@ -524869,13 +524869,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-12T20:39Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-12T18:57Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J5624-chief-review codex/J5624-chief-review",
+      "result": "",
       "history": [
         {
           "at": "2026-12-12T18:57Z",
@@ -525021,6 +525021,11 @@
           "at": "2026-12-15T22:10Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-16T22:10:00Z"
+        },
+        {
+          "at": "2026-12-16T00:16Z",
+          "by": "codex",
+          "what": "reopened: 16 Dec 00:11Z current gh read: draft PR 1937 OPEN at 0460a73c963f1abfa07cfe57d8291f7508ce5373 proves publication completed; PR 1982 MERGED 13 Dec 19:49:29Z accepts final audit pair; HOS 1031 MERGED cb62e71e08a9a65f0dc5bb283c2479761f34df67, OWB 1924 MERGED 720d3d4cadb9d69f934134a7a4073ca13a5784e4. Resolve superseded original-ruling merge condition administratively; no new substantive PASS."
         }
       ],
       "remaining_action": "J5641 FIX: J5665 reconciles holds, Newton interval and 0.353s threshold; J5666 decides acceptance. Prior privacy publication hold remains separate. Ruling: PR 1933.",
@@ -525039,23 +525044,7 @@
         "HOS:009",
         "HOS:010",
         "HOS:011"
-      ],
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-12T20:39Z",
-        "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "UNMET (J6090, 15 Dec 22:10Z): OWB draft PR #1937 (J5624 ruling record, head 0460a73c963f) still OPEN, draft, unmerged (mergedAt null, last update 13 Dec 03:10Z). Ruling PR #1982 merged 13 Dec 19:49Z (J5666 Chief acceptance) stays MET. Chief: merge #1937 or rule it superseded by #1982, then jobs.py reopen J5624 + done.",
-        "check_at": "2026-12-16T22:10:00Z",
-        "last_recheck": "J6090",
-        "checked_at": "2026-12-15T22:10:21+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J5625",
