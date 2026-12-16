@@ -110,6 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6117 | any | open (after J6116) | – | – | 011 picture · chief · HOS 011 P3:08b v07 separate non-producer Chief acceptance |  |
 | J6131 | mini | blocked | gemini | – | 005 upload · studio · FOH 005: correct post-swap evidence and referral attribution for J5235 | J5235,OWB#2038,J6062,J5380 |
 | J6132 | mini | claimed | gemini | 2026-12-16T10:50Z | 011 picture · studio · HOS 011: diagnose J6115 pre-attachment account verification stop |  |
+| J6135 | mini | open | – | – | review · Verify condition for J6115 |  |
 
 Recently finished:
 
