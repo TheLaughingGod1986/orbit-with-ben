@@ -106,11 +106,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6137 | mini | blocked | codex | – | 005 upload · studio · FOH 005: dated reach and referral reassessment on 19 December | J6131,J5235,7765009145 |
 | J6138 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6157 | mini | blocked | codex | – | review · Verify condition for J6115 |  |
-| J6159 | mini | claimed | codex | 2026-12-16T17:09Z | for codex · chief · Publish J6157 via Claude Code after privacy review (6d5a50e0e2) |  |
 | J6160 | mini | blocked | claudecode | – | 011 picture · assembly · HOS 011: prepare isolated J6158-S1 successor offline |  |
 
 Recently finished:
 
+- J6159 done: Publish J6157 via Claude Code after privacy review (6d5a50e0e2) (Chief ACCEPT ruling 7778228635. PR2047 exact head 6d5a50e0e2 merged on main 9bdd37e2d3103ec387e3fda24364e899c82d95ad. Full diff privacy-clean; email 8 and network 5 tests OK; empty CI expected under jobs/** path filters. J6158 already decided follow-up; J6160 offline preparation depends on it. J6115 permanent STOP, J6116/J6117 and film gates unchanged.)
 - J6158 done: HOS 011: resolve stopped experiment and decide separate recommission (Chief decision published and merged HOS PR1158 at 8efc20eca10c83ec3eece32b8e419a0f799b7bd3. J6115 exhausted invocation permanently STOP-held; immutable evidence verified, zero Create. J6160 queued for isolated disabled J6158-S1 offline preparation only, separate independent review and explicit live commission required. One Create TOTAL/zero retries/zero credits unchanged. J6116/J6117 and all film/watch holds preserved. Full local checks and GitHub checks green; desk ruling posted.)
 - J6156 done: Verify condition for J2537 (done)
 - J6155 done: Betelgeuse long: move its private schedule from Wed 23 Dec to Wed 30 Dec (red lane at 7 days) (done)
@@ -120,4 +120,3 @@ Recently finished:
 - J6151 done: Verify condition for J6044 (Condition NOT MET for J6044: J6046 v05 FIX; v07 J6115 STOP-held (HOS #1157 open/unmerged, needs Chief merge + recommission); J6116/J6117 not started. J6044 kept held, wait recorded with --recheck J6151, next check 2026-12-16T20:00Z.)
 - J6150 done: Verify condition for J5739 (done)
 - J6149 done: Verify condition for J6092 (done)
-- J6148 done: Verify condition for J3870 (Verified J3870 condition still unmet (WW2:016 3/6 fail; no Chief score decision or rename since 8 Dec); kept J3870 blocked with --type input --recheck J6148 --check-at 2026-12-17T12:00:00Z)

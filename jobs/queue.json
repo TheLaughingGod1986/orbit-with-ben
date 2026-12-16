@@ -570057,13 +570057,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-16T16:39Z",
-      "eta": "2026-12-16T17:09Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-16T16:18Z",
-      "result": "",
+      "result": "Chief ACCEPT ruling 7778228635. PR2047 exact head 6d5a50e0e2 merged on main 9bdd37e2d3103ec387e3fda24364e899c82d95ad. Full diff privacy-clean; email 8 and network 5 tests OK; empty CI expected under jobs/** path filters. J6158 already decided follow-up; J6160 offline preparation depends on it. J6115 permanent STOP, J6116/J6117 and film gates unchanged.",
       "history": [
         {
           "at": "2026-12-16T16:18Z",
@@ -570094,6 +570094,11 @@
           "at": "2026-12-16T16:39Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T16:39Z",
+          "by": "codex",
+          "what": "done: Chief ACCEPT ruling 7778228635. PR2047 exact head 6d5a50e0e2 merged on main 9bdd37e2d3103ec387e3fda24364e899c82d95ad. Full diff privacy-clean; email 8 and network 5 tests OK; empty CI expected under jobs/** path filters. J6158 already decided follow-up; J6160 offline preparation depends on it. J6115 permanent STOP, J6116/J6117 and film gates unchanged."
         }
       ],
       "remaining_action": "Record the completed publication review and confirmed merge",
@@ -570115,7 +570120,8 @@
         "model": "",
         "status": "blocked",
         "by": "claudecode"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2047"
     },
     {
       "id": "J6160",
