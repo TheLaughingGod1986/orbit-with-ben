@@ -557157,20 +557157,34 @@
           "at": "2026-12-16T04:58Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T04:59Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J6000; PR #2015 open at exact head b2d8066997a0550e097c11805f6161c45b48c11b"
         }
       ],
-      "remaining_action": "Pluto Short 5: review credited observatory exact preparation",
+      "remaining_action": "Inspecting PR #2015 head b2d80669 and J5976/J5957/J5961 ruling requirements",
       "for": "gemini",
       "kind": "review",
       "plain": "Checks the corrected telescope footage and credit before rendering",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-16T04:58Z",
+        "of": 5,
+        "at": "2026-12-16T04:59Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect PR 2015 and ruling requirements",
+          "Verify source, hashes, invariants and floors",
+          "Render and watch bounded R02 moving video",
+          "Write independent review verdict and evidence",
+          "Open review PR and post handoff"
+        ],
+        "note": "Claimed J6000; PR #2015 open at exact head b2d8066997a0550e097c11805f6161c45b48c11b"
+      },
+      "taskKeys": [
+        "OWB:034"
+      ]
     },
     {
       "id": "J6001",
