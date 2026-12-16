@@ -443518,21 +443518,27 @@
           "at": "2026-12-16T18:29Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-16T18:30Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Verified 7WOH8YGkPgU Public via oEmbed HTTP 200 and watch page (playability OK, isPrivate=false, publishDate 2026-12-16T18:00:05Z); studio lock free"
         }
       ],
-      "remaining_action": "Verify 7WOH8YGkPgU Public status and inspect local 064 records and Studio CDP 9223",
+      "remaining_action": "Read 7WOH8YGkPgU and Short EGSkSBCdQX8 live state in Studio (CDP 9223) before any edit",
       "kind": "studio",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-16T18:29Z",
+        "at": "2026-12-16T18:30Z",
         "by": "gemini",
         "plan": [
           "Verify 064 long Public status",
           "Read Short EGSkSBCdQX8 in Studio & check records",
           "Set Related video to 7WOH8YGkPgU & reload read-back",
           "Reconcile local records if needed & report"
-        ]
+        ],
+        "note": "Verified 7WOH8YGkPgU Public via oEmbed HTTP 200 and watch page (playability OK, isPrivate=false, publishDate 2026-12-16T"
       },
       "taskKeys": [
         "OWB:064"
