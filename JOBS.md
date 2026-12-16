@@ -107,10 +107,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6108 | mini | open | – | – | 020 thumbs · for codex · thumb · J6103: v02 rebuild of Jupiter and Andromeda thumbnail Bs | PR #2035 |
 | J6109 | mini | open (after J6108) | – | – | 020 thumbs · review · J6103: fresh independent review of Jupiter/Andromeda v02 thumbnail Bs | PR #2035 |
 | J6112 | any | open (after J6077) | – | – | 011 picture · chief · HOS 011 separate bounded v07 experiment commission |  |
-| J6113 | mini | claimed | claudecode | 2026-12-16T08:22Z | review · Verify condition for J6105 |  |
 
 Recently finished:
 
+- J6113 done: Verify condition for J6105 (done)
 - J6111 done: Verify condition for J6092 (done)
 - J6110 done: Verify condition for J5924 (done)
 - J6107 done: Verify condition for J6105 (done)
@@ -120,4 +120,3 @@ Recently finished:
 - J6102 done: Verify condition for J5678 (done)
 - J6100 done: Verify condition for J5792 (done)
 - J6099 done: Verify condition for J6046 (done)
-- J6098 done: Studio thread #1775 full (2,500 comments): open new thread issue, update thread.json (Restored studio thread at issue 2029; undelivered J6097 report verified at comment 7757104920. PR 2030 merged as 6f8ace96f0 with green CI and role-identity privacy checks. CLI and board OWB/WW2 routing updated; Cloudflare deployment cd02080b live version dceb9711c2051b03 matches build. Endpoints 200, legacy /board 302, noindex verified. Old issue 1775 remains open. No film or YouTube state changed.)
