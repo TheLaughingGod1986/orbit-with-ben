@@ -564757,6 +564757,11 @@
           "at": "2026-12-16T12:39Z",
           "by": "relay",
           "what": "condition verification queued: J6149"
+        },
+        {
+          "at": "2026-12-16T12:40Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-16T13:45:00Z"
         }
       ],
       "remaining_action": "Read the dive-bomber film’s six-hour figures once FOH Studio access is restored",
@@ -564781,12 +564786,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "MET (claudecode J6111, 2026-12-16 06:25Z, re-verified J6094): FOH Studio browser is CDP 9222, not 9224 (brief is wrong; 9224/9460 are HOS). 9222 tab studio.youtube.com/video/YR4Hbvg5-iw/editor is open, ytcfg CHANNEL_ID UCu94mInMFosxu3W0H6jlI6Q (FOH); oEmbed author Field Order History. Read-only, nothing changed. Chief: jobs.py reopen J6092 --note 'use CDP 9222 for FOH Studio; brief 9224 is wrong' --git; the 6 h read is now ~7.5 h late, take it at once.",
-        "check_at": "2026-12-16T13:39:23+00:00",
-        "last_recheck": "J6111",
-        "checked_at": "2026-12-16T06:21:29+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6149"
+        "condition": "MET (claudecode J6149, 2026-12-16 12:42Z, third check after J6094/J6111): FOH Studio is CDP 9222 (not 9224; 9224/9460 are HOS). 9222 has studio.youtube.com/channel/UCu94mInMFosxu3W0H6jlI6Q (FOH) open; oEmbed for YR4Hbvg5-iw = Field Order History. Read-only, nothing changed. Reopen is Chief-only. Chief: jobs.py reopen J6092 --note 'use CDP 9222 for FOH Studio; brief 9224 is wrong' --git. The 6 h read is now ~13.5 h late; take it at once.",
+        "check_at": "2026-12-16T13:45:00Z",
+        "last_recheck": "J6149",
+        "checked_at": "2026-12-16T12:40:41+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
