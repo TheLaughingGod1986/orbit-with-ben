@@ -569631,13 +569631,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-16T14:59Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-16T14:48Z",
-      "result": "parked for Chief: PR #2046 needs an independent non-claudecode code review, then the Chief's decision. It uses the brief's fallback option (the elected Chief's role jobs, and parked reviews it reopened, never its own work, skip plan pacing for that Chief only). The PR explains why succession hand-off was not chosen: it changes Chief authority, which is the Chief's call. 2 new tests fail on main and pass; 320 related tests pass; the full suite is left to CI.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-16T14:48Z",
@@ -569668,26 +569668,18 @@
           "at": "2026-12-16T15:12Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: PR #2046 needs an independent non-claudecode code review, then the Chief's decision. It uses the brief's fallback option (the elected Chief's role jobs, and parked reviews it reopened, never its own work, skip plan pacing for that Chief only). The PR explains why succession hand-off was not chosen: it changes Chief authority, which is the Chief's call. 2 new tests fail on main and pass; 320 related tests pass; the full suite is left to CI."
+        },
+        {
+          "at": "2026-12-16T15:24Z",
+          "by": "codex",
+          "what": "reopened: Chief PASS recorded on studio thread: independent review of PR 2046 head 15204cb56e; 320 tests pass and CI green. Merge a2089b866ec1819da74d07cfaaf985ffffeefa68 landed on main. Reopening only to record closure of this review."
         }
       ],
       "remaining_action": "Independent review, then the Chief's decision on PR #2046",
       "due": "2026-12-17T18:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
-      "plain": "Fixes the Mac mini sitting idle when the acting Chief is being rationed",
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-16T15:12Z",
-        "by": "claudecode",
-        "plan": [
-          "Find where pacing blocks Chief duties",
-          "Write failing test + fix",
-          "Run tests",
-          "Open PR and park for review"
-        ],
-        "note": "PR #2046 open: fallback option (Chief duties not low priority for the elected Chief); 2 new tests fail on main and pass;"
-      }
+      "plain": "Fixes the Mac mini sitting idle when the acting Chief is being rationed"
     },
     {
       "id": "J6155",
