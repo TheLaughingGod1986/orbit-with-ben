@@ -114,6 +114,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6217 | mini | blocked | gemini | – | 019 upload · studio · FOH 019 P-38 Lightning (ccoolnATNbw): post and pin comment once Public (Tue 29 Dec 17:00Z) |  |
 | J6218 | mini | blocked | gemini | – | 019 upload · studio · Field Order History analytics read ccoolnATNbw 48h |  |
 | J6219 | mini | open (after J6214) | – | – | 011 picture · assembly · HOS 011 correct rejected v05 guard offline after J6214 |  |
+| J6220 | any | open | – | – | review · Verify condition for J6214 |  |
 
 Recently finished:
 
