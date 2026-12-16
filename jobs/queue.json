@@ -566557,6 +566557,11 @@
           "at": "2026-12-16T10:00Z",
           "by": "relay",
           "what": "condition verification queued: J6142"
+        },
+        {
+          "at": "2026-12-16T10:04Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-16T16:00:00Z"
         }
       ],
       "remaining_action": "Await tested scroll restoration and separate Chief authorization before another attempt",
@@ -566579,10 +566584,12 @@
         "note": "Local evidence complete at 9cd5e634; draft HOS #1155 has preflight 4882caef. Pre-attachment account guard STOP, no retry"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "J6132 Chief review accepted diagnostic evidence, HOS PR1156 merged bfa5dd0521f3bfc96fea643fa44490607c043de2. Remain STOP-held pending J6140 offline scroll restoration correction, accepted/merged by elected Chief, plus a separate explicit recommission. No login required by observed diagnostic; no automatic release on J6140 completion. Preserve armed copy and attempt; no attachments/Create/retries/credits. J6116/J6117 remain dependent and criterion 6 FIX-open.",
-        "check_at": "2026-12-16T11:00:23+00:00",
-        "recheck_task": "J6142"
+        "type": "input",
+        "condition": "NOT MET (J6142, 16 Dec 10:05Z): J6140 offline scroll-restoration fix is HOS PR #1157, OPEN, unmerged, 0 reviews; J6140 blocked parked for elected Chief code review. No separate explicit Chief recommission exists in the queue. Remain STOP-held: needs PR #1157 accepted/merged by elected Chief AND a separate explicit recommission; no automatic release. Preserve armed copy and attempt; no attachments/Create/retries/credits. J6116/J6117 dependent; criterion 6 FIX-open.",
+        "check_at": "2026-12-16T16:00:00Z",
+        "last_recheck": "J6142",
+        "checked_at": "2026-12-16T10:04:00+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
