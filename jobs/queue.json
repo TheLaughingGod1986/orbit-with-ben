@@ -573249,23 +573249,29 @@
           "at": "2026-12-16T21:08Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-16T21:11Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Step 1 PASS: 81/81 positive HOS:013 takes (7,720 cr) match 1-to-1 in canonical ai_spend (0 missing, 0 dup, 0 mismatch), 82 balance readings distinguished, 1 zero SESSION_BLOCKED nets to 0, all 25 source files preserved and hashed."
         }
       ],
-      "remaining_action": "Read J6189/J6190 evidence and cross-check 81 charged takes against canonical OWB ai_spend ledger",
+      "remaining_action": "Verify origin jobs remain done and confirm no active or resumable writer owns any of the 8 HOS 013 scopes",
       "kind": "assembly",
       "plain": "Check the recorded picture spending and close the eight exhausted reservations",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-16T21:08Z",
+        "at": "2026-12-16T21:11Z",
         "by": "gemini",
         "plan": [
           "Cross-check 81 takes vs ai_spend",
           "Verify origin jobs and runners",
           "Locked preflight and 8-key release",
           "Publish evidence and queue verification"
-        ]
+        ],
+        "note": "Step 1 PASS: 81/81 positive HOS:013 takes (7,720 cr) match 1-to-1 in canonical ai_spend (0 missing, 0 dup, 0 mismatch), "
       },
       "taskKeys": [
         "HOS:011",
