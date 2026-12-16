@@ -565001,19 +565001,27 @@
           "at": "2026-12-16T04:55Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T04:56Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Read the relay log, find why pinned Codex jobs were skipped, fix with a test",
+      "remaining_action": "Find why ready reviews pinned to Codex were skipped",
       "due": "2026-12-17T18:00:00Z",
       "kind": "assembly",
       "plain": "Finds and fixes why the Mac mini sat idle while two checks were waiting for Codex",
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-16T04:55Z",
+        "at": "2026-12-16T04:56Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Trace missed dispatches",
+          "Fix selection and add regression test",
+          "Validate and submit review"
+        ]
       }
     },
     {
