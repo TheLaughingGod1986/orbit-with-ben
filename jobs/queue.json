@@ -1,5 +1,5 @@
 {
-  "next_id": 6213,
+  "next_id": 6214,
   "jobs": [
     {
       "id": "J0001",
@@ -574864,6 +574864,37 @@
         "check_at": "2027-01-25T09:00:00Z",
         "release": "auto"
       }
+    },
+    {
+      "id": "J6213",
+      "title": "HOS 011 J6207 independent different-family code review (PR #1178, not Claude)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent code review for J6207, by a DIFFERENT model family. The producer is claudecode (Claude/Anthropic), so no Claude-family worker may review it: Codex/GPT preferred, Gemini acceptable. HOS PR #1178, head c87d5e0cc18a3649ef91b9d22e14f983796d9590, directory jobs/reviews/J6158_S1_v05. OFFLINE ONLY: no production browser, attachment, Create, credit, NAS write, arming, execution or merge.\n\nRead J6203/DECISION.md, J6202/REVIEW.md, J6206 (PR #1177) REPORT.md + FIXTURES.json, then the whole PR diff and REPORT.md. Check:\n(1) Fail-closed by default: with COVERAGE_SOURCES == () every live check STOPs unknown with the missing condition recorded; no heuristic passes; a forged/mismatched proof cannot pass.\n(2) The new STATE_JS rules (virtualized, all_media_pressed, orphan_media, unrecognised, video readiness) cannot return inactive for virtualized/unmounted work, unrecognised activity markup, or unloaded/error/no-source VIDEO; look for any remaining path to a false inactive.\n(3) Read-only: no click, type, reload, upload, Create; coverage_proof makes no page call.\n(4) still_driver.py byte-identical to v04 (6e896958...), strip_v04 reproduces v03 5e6818a2..., only submit differs; siblings byte-identical; the test_active_generation.py adaptation (V04_V05.diff: new read() fields + module-scoped test-only proof source) does not weaken any v04 case.\n(5) Rerun: /opt/homebrew/bin/python3 -m unittest discover -v -s jobs/reviews/J6158_S1_v05 -p 'test_*.py' (expect 168, 0 skipped; 12 ActualJS cases need a local headless Chrome, offline context only) and check_all.sh.\n(6) Proposed J6180 binding changes in REPORT.md are complete and correct (active_generation.py v05 pin bad7a6ab... must be copied/verified in the new execution directory because the driver hash alone equals v04).\nWrite REVIEW.md (PASS/FIX with reasons) to a PR, then hand to the separate non-producer elected-Chief acceptance/binding decision. J6195 stays held; old armed hash a470244a... stays revoked; J6115 permanent STOP; one-Create/zero-credit/zero-retry limits unchanged. No technical PASS here grants execution.\n",
+      "ref": "1178",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-16T23:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T23:03Z",
+          "by": "claudecode",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "HOS 011 J6207 independent different-family code review (PR #1178, not Claude)",
+      "for": "codex",
+      "kind": "review",
+      "model": "gpt-6.1-sol",
+      "plain": "Non-Claude review of the fail-closed v05 activity guard"
     }
   ],
   "focus": [

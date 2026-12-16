@@ -114,6 +114,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6210 | mini | open | – | – | review · Verify condition for J5989 |  |
 | J6211 | mini | open (after J5436) | – | – | listing · FOH plan part two: put one title formula on the next six films |  |
 | J6212 | any | blocked | – | – | review · FOH plan part two: read the six formula films and report to Ben |  |
+| J6213 | mini | open | – | – | 011 picture · for codex · review · `gpt-6.1-sol` · HOS 011 J6207 independent different-family code review (PR #1178, not Claude) | 1178 |
 
 Recently finished:
 
