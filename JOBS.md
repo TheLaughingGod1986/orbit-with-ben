@@ -113,7 +113,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6172 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6170 via Claude Code after privacy review (c498e300a9) |  |
 | J6174 | mini | open | – | – | review · Verify condition for J4484 |  |
 | J6175 | mini | claimed | macbook-2 | 2026-12-16T20:17Z | review · Verify condition for J4678 |  |
-| J6176 | mini | claimed | macbook | 2026-12-16T20:17Z | review · Verify condition for J4690 |  |
+| J6176 | mini | open | – | – | review · Verify condition for J4690 |  |
 
 Recently finished:
 
