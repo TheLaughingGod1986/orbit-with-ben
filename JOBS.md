@@ -108,6 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6112 | any | claimed | codex | 2026-12-16T08:35Z | 011 picture · chief · HOS 011 separate bounded v07 experiment commission |  |
 | J6114 | macbook | open | – | – | review · Verify condition for J5651 |  |
 | J6115 | mini | open (after J6112) | – | – | 011 picture · for codex · image · HOS 011 P3:08b v07 one guarded zero-credit experiment |  |
+| J6116 | any | open (after J6115) | – | – | 011 picture · for gemini · qa · HOS 011 P3:08b v07 independent image review |  |
 
 Recently finished:
 

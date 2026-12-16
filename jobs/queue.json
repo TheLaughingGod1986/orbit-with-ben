@@ -1,5 +1,5 @@
 {
-  "next_id": 6116,
+  "next_id": 6117,
   "jobs": [
     {
       "id": "J0001",
@@ -566221,6 +566221,36 @@
       "for": "codex",
       "kind": "image",
       "plain": "Make one carefully limited surgery picture experiment"
+    },
+    {
+      "id": "J6116",
+      "title": "HOS 011 P3:08b v07 independent image review",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Independent non-producer STATIC IMAGE review of the one P3:08b v07 experiment commissioned in J6112. Read published J6112 DECISION.md and DRIVER_BINDING.json, exact producer evidence PR/head and actual output/benchmarks. Reviewer must be a different family from actual producer; intended Codex producer -> Gemini reviewer. If producer was Gemini, do not self-review: reroute before work. Inspect actual full-resolution still and zoom against untouched a2172c31 and 8133e3fb, all six criteria; criterion 6 FIX-open and material likeness drift automatic FIX. Record exact hashes and demonstrated static-image input; no motion/audio claim. Independently verify one Create/no retries/zero credits, all guarded inputs, accounting, attribution, duplicate/quarantine receipts, driver config diff and all 13 AST bindings. Recommend KEEP or FIX only; no image acceptance, new attempt, generation, stage PASS, NAS writes or hold changes. If execution stopped without output, review its STOP evidence and recommend FIX rather than invent image findings. Publish HOS evidence PR for separate non-producer Chief decision.\n",
+      "ref": "",
+      "film": "011",
+      "stage": "picture",
+      "after": "J6115",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-16T06:39Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T06:39Z",
+          "by": "codex",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Inspect the experiment and independently check all six picture requirements",
+      "for": "gemini",
+      "kind": "qa",
+      "plain": "Check the surgery experiment against the accepted characters"
     }
   ],
   "focus": [
