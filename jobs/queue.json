@@ -1,5 +1,5 @@
 {
-  "next_id": 6188,
+  "next_id": 6189,
   "jobs": [
     {
       "id": "J0001",
@@ -572965,6 +572965,36 @@
       "taskKeys": [
         "HOS:137"
       ]
+    },
+    {
+      "id": "J6188",
+      "title": "Sanitize J3739 publication log before Chief merge",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief ruling J6187: FIX before merge of HOS PR #1167, head 27fd6c9cc2fa5af58ade2b1edf4160a154e38a54. CI is green, but J3739_shorts_v03/CHECK_ALL.txt lines 143-196 contain personal home-directory paths. Main precedent is not a privacy waiver. In a clean worktree, preserve the raw log privately and replace personal home prefixes in the proposed public log with $HOME; inspect the complete diff for any other personal paths/details. Preserve all media, scripts, hashes, word timings, measurements and existing failed/successful test outcomes. No regeneration, spend, audio approval or history rewrite. Commit the minimal sanitization under role identity, privacy-review and push without force to the existing PR branch. Check the new head and CI, then return to the elected Chief for safe local role-identity merge. Do not merge autonomously. Reconcile the two uncommitted central ledger rows against GENERATION_LEDGER without duplicates; report whether they need a separate records commit. J3739 remains held; J6033 owns listening, followed by a non-producer Chief VO ruling. Codex and Gemini cannot grant that VO PASS. No Ben action required.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-16T20:15Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T20:15Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Sanitize J3739 publication log before Chief merge",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Remove personal paths from the Accidental Inventions voiceover evidence"
     }
   ],
   "focus": [
