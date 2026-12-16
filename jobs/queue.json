@@ -568271,18 +568271,23 @@
           "at": "2026-12-16T09:18Z",
           "by": "claudecode",
           "what": "step 2 of 5 done: Cause found: the J5551 page script served bare quotes (backslash-quote in a template literal), a syntax error, so it never ran. Fixed with timeout, Try again and one visible retry; 5 new tests fail on the old page and pass now; 116 board tests OK"
+        },
+        {
+          "at": "2026-12-16T09:19Z",
+          "by": "claudecode",
+          "what": "step 4 of 5 done: PR #2039 open; preview ef06fa92 checked (200 + noindex on 5 paths; the fixed script runs in headless Chrome); live page reproduced stuck"
         }
       ],
-      "remaining_action": "Opening the PR and deploying a preview",
+      "remaining_action": "Chief: review and merge PR #2039, then production deploy",
       "due": "2026-12-16T18:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "urgent": 4,
       "plain": "Fixes the phone-linking page so it never gets stuck on 'One moment'",
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-16T09:18Z",
+        "at": "2026-12-16T09:19Z",
         "by": "claudecode",
         "plan": [
           "Fix page script (timeout, Try again, visible retry)",
@@ -568291,7 +568296,7 @@
           "Preview deploy + checks",
           "Park for Chief merge + production deploy"
         ],
-        "note": "Cause found: the J5551 page script served bare quotes (backslash-quote in a template literal), a syntax error, so it nev"
+        "note": "PR #2039 open; preview ef06fa92 checked (200 + noindex on 5 paths; the fixed script runs in headless Chrome); live page "
       }
     }
   ],
