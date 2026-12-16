@@ -573627,20 +573627,32 @@
           "at": "2026-12-16T21:45Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T21:45Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Publish the exact armed-copy preflight, then make the single guarded picture attempt",
+      "remaining_action": "Verify the commissioned still-generation files and tests",
       "kind": "image",
       "plain": "Make the single approved anesthesia picture experiment",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-16T21:45Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify pinned inputs",
+          "Publish execution preflight",
+          "Run single guarded attempt",
+          "Preserve result and hand off"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J6196",
