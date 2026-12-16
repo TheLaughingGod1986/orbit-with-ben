@@ -574056,13 +574056,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-16T22:11Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-16T22:08Z",
-      "result": "parked for Chief: the brief bars Claude from this independent different-family review (the producer, J6201, was done by claudecode), so claudecode cannot review HOS PR #1174. Please send it to codex (preferred) or gemini. No review work done; J6195 stays held.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-16T22:08Z",
@@ -574078,6 +574078,11 @@
           "at": "2026-12-16T22:13Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: the brief bars Claude from this independent different-family review (the producer, J6201, was done by claudecode), so claudecode cannot review HOS PR #1174. Please send it to codex (preferred) or gemini. No review work done; J6195 stays held."
+        },
+        {
+          "at": "2026-12-16T22:20Z",
+          "by": "codex",
+          "what": "rerouted to codex on gpt-6.1-sol: Chief ruling 16 Dec: Claude Code correctly refused self-review; reopen and pin this independent review to Codex/GPT, a different family from producer claudecode. Read REPORT.md at PR1174 head 1fe6cfc893 and J6201/J6202 history; no independent review exists. Complete all eight original offline checks and publish REVIEW.md; no technical PASS granted by this routing ruling. J6203 remains dependent on J6202 for separate publication/binding/execution decision. J6195 stays held with its existing 2026-12-17T03:00Z check; J6115 permanent STOP and all no-browser/no-Create/no-spend/no-NAS-write restrictions remain. Do not hand back to a Claude-family worker."
         }
       ],
       "remaining_action": "HOS 011 J6201 independent different-family code review (PR #1174, not Claude)",
@@ -574091,7 +574096,15 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "gpt-6.1-sol",
+        "status": "blocked",
+        "by": "claudecode"
+      },
+      "for": "codex"
     },
     {
       "id": "J6203",
