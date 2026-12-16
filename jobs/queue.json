@@ -1,5 +1,5 @@
 {
-  "next_id": 6190,
+  "next_id": 6191,
   "jobs": [
     {
       "id": "J0001",
@@ -573110,6 +573110,34 @@
         "HOS:011",
         "HOS:013"
       ]
+    },
+    {
+      "id": "J6190",
+      "title": "HOS shared Flow: Chief evidence decision on J6189 eight-reservation release (PR #1168)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Elected-Chief evidence decision on J6189 (HOS PR #1168, head fbb85b48). Non-producer review: claudecode produced J6189 and must not take this job.\n\nRead the J6189 job body, result and history; jobs/reviews/J6189/REPORT.md and EVIDENCE.json in HOS PR #1168; J6180, J6181; and jobs/reviews/J6158_S1_v03/predecessor_check.py.\n\nFinding to rule on: all eight active shared Flow reservations blocking J6180 (HOS013_PASS1, HOS013_R10_T3, HOS013_R58_T2, HOS013_R61_T2, HOS013_R64_T2, HOS013_R65_T2, HOS013_RETAKE1, HOS013_RETAKE2) are fully used and fully posted (headroom 0, no pending or unposted charge, ledger liability 0). Their origin jobs (J2529, J3747, J3760, J4861) are done and no writer is live. They are orphaned because those runners never call release after a successful charge. Ledger snapshot sha256 bd63b3880c44aed0d2bf064b78a0ee88534d30660eb9a328b86698193e7b6dae, 793 events.\n\nDecide: (1) accept or reject the evidence (you may re-take your own locked read-only snapshot through SharedFlowAccounting; never break a held lock); (2) whether to authorize the eight guarded SharedFlowAccounting.release(key) calls exactly as proposed in REPORT.md, with their preconditions, in one locked process, and who executes them as a separate bounded job with its own dependency; (3) whether the open ai_spend cross-check (one export per charged HOS 013 take) must come first; (4) merge or hold PR #1168.\n\nDo not weaken predecessor_check or any production guard. Releasing grants J6180 nothing: J6180 still needs its own fresh locked predecessor check and explicit commission. Preserve J6115 permanently STOP-held, disabled J6158-S1 adapter, J6116/J6117, criterion 6 FIX-open, and all film/art/VO/source-window and Ben-watch holds. No live action, browser, Flow, Create or spend is authorized by this review itself. Zero credits / GBP 0. No Ben action.\n",
+      "ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1168",
+      "film": "HOS:011",
+      "stage": "picture",
+      "after": "J6189",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-16T20:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T20:52Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS shared Flow: Chief evidence decision on J6189 eight-reservation release (PR #1168)",
+      "kind": "chief"
     }
   ],
   "focus": [
