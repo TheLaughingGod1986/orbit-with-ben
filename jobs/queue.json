@@ -567111,19 +567111,32 @@
           "at": "2026-12-16T07:42Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T07:43Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Corrected adapter J6127/still_driver.py built: single binding change (slots 1/2 -> _GC/_style_refs/basename); diffs vs J6115 stop and J6009 written"
         }
       ],
-      "remaining_action": "Correct the reference folder and publish all required offline checks",
+      "remaining_action": "AST check, attempt-state read and offline dry run",
       "kind": "assembly",
       "plain": "Fix and test the surgery picture preparation without generating anything",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-16T07:42Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-16T07:43Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Corrected adapter + diffs",
+          "AST + attempt-state + dry run",
+          "30+11 suites + negative tests",
+          "Publish PR and park for Chief"
+        ],
+        "note": "Corrected adapter J6127/still_driver.py built: single binding change (slots 1/2 -> _GC/_style_refs/basename); diffs vs J"
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
