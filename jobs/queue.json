@@ -1,5 +1,5 @@
 {
-  "next_id": 6194,
+  "next_id": 6195,
   "jobs": [
     {
       "id": "J0001",
@@ -573448,6 +573448,36 @@
       "taskKeys": [
         "WW2:009"
       ]
+    },
+    {
+      "id": "J6194",
+      "title": "Verify condition for J6180 (independent post-J6191 receipt and locked predecessor check)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent non-producer condition verification for J6180, queued under J6190 Step 6 after J6191.\n\n**Non-producer requirement:** J6191 was executed by `gemini`. This verification MUST be executed by a non-producer (`claudecode`, `claude`, or `codex`, never `gemini`).\n\n**Scope:**\n1. Read J6180, J6181, J6190 (HOS PR #1169), and J6191 evidence PR #1170 (`e81f9ac00b98534236695c45456e024baea2b41b`: `jobs/reviews/J6191/REPORT.md`, `RECEIPT.json`, `CROSS_CHECK.json`).\n2. Independently verify the receipt against the live shared Flow accounting ledger under its real non-blocking `SharedFlowAccounting()` writer lock (pinned base `_mint_flow_v01_pass1.py` sha256 `aa1a51166be7b09e5a9a5034741a1e98438e755ba5375d28f1394fc07202d1ec`):\n   - Live ledger sha256 `c245e1aedd5fb28273fb80deb0f4d44086ac61ee2a3a9b79bf0b9239bfb2597a`, 220,130 bytes, 801 events.\n   - Original 793-event bytes (`bd63b3880c44aed0d2bf064b78a0ee88534d30660eb9a328b86698193e7b6dae`, 219,505 bytes) preserved as an exact unchanged prefix + exactly 8 append-only `release` events in order (`HOS013_PASS1`, `HOS013_R10_T3`, `HOS013_R58_T2`, `HOS013_R61_T2`, `HOS013_R64_T2`, `HOS013_R65_T2`, `HOS013_RETAKE1`, `HOS013_RETAKE2`).\n   - All 207 charges unchanged, 0 active reservations, `pending=False`, `unposted=0`, `liability=0`.\n   - Independent check of `CROSS_CHECK.json` (81/81 positive takes matched 1-to-1 against `orbit-with-ben/05_Analytics/ai_spend/ledger.jsonl`, 82 balance readings distinguished, 1 zero `SESSION_BLOCKED` exception excluded from positive totals).\n3. Rerun the accepted J6158-S1 v03 `predecessor_check.verify` under its real non-blocking `SharedFlowAccounting()` writer lock. Do not run any browser, Flow session, generation entry point, or Create.\n4. **Update J6180:**\n   - If the waiting condition for J6180 is proven satisfied AND all original gates and approvals remain valid, reopen `J6180` with an evidence note referencing this verification job ID and HOS PR #1170 (note: elected Chief may also merge PR #1170 once checks are green).\n   - Otherwise keep `J6180` blocked and run `python3 scripts/jobs.py wait J6180 --agent <your id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck <this verification job id> --git`.\n   - Then finish this verification job.\n\n**Holds preserved:** This is a read-only verification task, not a live commission or permission to spend, upload, or change a schedule. A later explicit Chief commission (`J6180`) is still required; no adapter is armed by reconciliation. `J6115` stays permanently STOP-held with evidence untouched; `J6158-S1` stays disabled; `J6116`/`J6117` and dependencies, criterion 6 FIX-open, all film/art/VO and source-window holds (`266c67e0`, `0.00–7.64 s`), and Ben's final watch remain unchanged. Zero credits, GBP 0.\n",
+      "ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1170",
+      "film": "HOS:011",
+      "stage": "picture",
+      "after": "J6191",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-16T21:16Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T21:16Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Independently verify J6191 receipt (PR #1170) and rerun J6158-S1 locked predecessor check for J6180",
+      "kind": "review",
+      "plain": "Independently check J6191 release receipt and rerun locked predecessor check for J6180",
+      "mini_only": true
     }
   ],
   "focus": [
