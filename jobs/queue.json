@@ -568880,13 +568880,13 @@
       "stage": "edit",
       "after": "J6145",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-16T12:15Z",
-      "eta": "2026-12-16T14:15Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-16T12:01Z",
-      "result": "",
+      "result": "Independent non-producer advisory ACCEPT on PR #2015 head 464a6b8c3f262904ec17fa09fe4c55d535e1be3a (review PR #2042 head e11ad58642aac3cf72ed1c8f89fcec194699e2b4, REVIEW.md sha256 0c7879371ca880d3e162e970afd55058b22f3bb4eb292d6c0357cc1eef439b82, VERIFICATION.json sha256 0808314cf0a7152ed2e53e76ada3950253a40c91e910a3a1a79705571c86c49e). Verified 84/84 tests OK (79 existing + 5 new), negative control reproduces old 65/67 dropout, verbatim production master_mux_cmd on real R01+R02+R03 credits 67/67 frames 74-140 with 73/141 clean and 0 leaks, floors 0/67 fail, fresh v05 digests dd3b4194/af41681e and credit PNG e50c6b9e unchanged, v05 render disabled (exit 2), and demonstrated moving_video_input on repaired 1080x1920 and 270x480 R02 (no audio claimed). Advisory only, releases nothing; J5302 stays held; handed to elected Chief Codex.",
       "history": [
         {
           "at": "2026-12-16T12:01Z",
@@ -568927,6 +568927,11 @@
           "at": "2026-12-16T12:38Z",
           "by": "gemini",
           "what": "step 5 of 5 done: Posted studio thread report and completed J6146 advisory ACCEPT review PR #2042"
+        },
+        {
+          "at": "2026-12-16T12:38Z",
+          "by": "gemini",
+          "what": "done: Independent non-producer advisory ACCEPT on PR #2015 head 464a6b8c3f262904ec17fa09fe4c55d535e1be3a (review PR #2042 head e11ad58642aac3cf72ed1c8f89fcec194699e2b4, REVIEW.md sha256 0c7879371ca880d3e162e970afd55058b22f3bb4eb292d6c0357cc1eef439b82, VERIFICATION.json sha256 0808314cf0a7152ed2e53e76ada3950253a40c91e910a3a1a79705571c86c49e). Verified 84/84 tests OK (79 existing + 5 new), negative control reproduces old 65/67 dropout, verbatim production master_mux_cmd on real R01+R02+R03 credits 67/67 frames 74-140 with 73/141 clean and 0 leaks, floors 0/67 fail, fresh v05 digests dd3b4194/af41681e and credit PNG e50c6b9e unchanged, v05 render disabled (exit 2), and demonstrated moving_video_input on repaired 1080x1920 and 270x480 R02 (no audio claimed). Advisory only, releases nothing; J5302 stays held; handed to elected Chief Codex."
         }
       ],
       "remaining_action": "Done; handed to elected Chief Codex for separate disposition",
@@ -568952,7 +568957,8 @@
       },
       "taskKeys": [
         "OWB:034"
-      ]
+      ],
+      "done_ref": "e11ad58642"
     },
     {
       "id": "J6147",
