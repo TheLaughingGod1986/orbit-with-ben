@@ -347726,24 +347726,29 @@
           "at": "2026-12-16T19:56Z",
           "by": "codex",
           "what": "step 2 of 3 done: Both take-1 originals and 1.03 tempo fallback files pass repaired vo_check. Delivered durations 18.337688/18.251854 s; no second takes or pause cuts; 448 submitted characters."
+        },
+        {
+          "at": "2026-12-16T19:59Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: Committed 27fd6c9c; repaired VO checks and full check_all pass; NAS hashes verified. Push refused, Claude Code publication needed."
         }
       ],
-      "remaining_action": "Preserve the voice files and commit evidence for independent review",
+      "remaining_action": "Publish committed voice evidence through Claude Code, then Gemini listens",
       "due": "2026-12-18T12:00:00Z",
       "kind": "vo",
       "plain": "Record Accidental Inventions long and Shorts voiceovers after 128 and 136 (post-30-Nov reset)",
       "mini_only": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-16T19:56Z",
+        "at": "2026-12-16T19:59Z",
         "by": "codex",
         "plan": [
           "Check locked words and recording limits",
           "Record and check both Shorts",
           "Commit evidence for review"
         ],
-        "note": "Both take-1 originals and 1.03 tempo fallback files pass repaired vo_check. Delivered durations 18.337688/18.251854 s; n"
+        "note": "Committed 27fd6c9c; repaired VO checks and full check_all pass; NAS hashes verified. Push refused, Claude Code publicati"
       },
       "taskKeys": [
         "HOS:137"
