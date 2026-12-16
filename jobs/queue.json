@@ -565144,9 +565144,14 @@
           "at": "2026-12-16T05:11Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-16T08:15:00Z"
+        },
+        {
+          "at": "2026-12-16T05:19Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-16T08:15:00Z"
         }
       ],
-      "remaining_action": "Await independent code review and the dependent Chief merge decision",
+      "remaining_action": "Complete the accepted dispatch fix merge and verify relay deployment",
       "due": "2026-12-17T18:00:00Z",
       "kind": "assembly",
       "plain": "Finds and fixes why the Mac mini sat idle while two checks were waiting for Codex",
@@ -565164,7 +565169,7 @@
       },
       "hold": {
         "type": "dependency",
-        "condition": "Chief ruling 16 Dec: demonstrated soft-pacing cause accepted with historical replay limits; merge approval withheld pending independent review. PR 2031 head 489c3431b70dd0eb70146f98e7b9dc5c28c93d39 passes 10 pacing, 35 workflow and 130 relay tests rerun this session. Non-producer Claude Code advisory review J6104 (due 07:00Z) must finish, then dependent elected-Chief decision J6105 (due 08:00Z) must record acceptance and verified merge or exact repairs. J6101 remains held; J6000/J6076 retain Gemini assignments. No Ben action or content approval.",
+        "condition": "J6105 accepts PR 2031 at 489c3431 after independent J6104 KEEP. Safe merge stopped on concurrent main movement; automatic review rejected retry. Subsequent base review found queue-only progress and no relevant code changes. Decision committed locally at 040bdec426 on codex/j6105-decision for Claude Code publication. Elected Chief must verify merge on main and relay deployment before closing J6101; J6000/J6076 remain assigned to Gemini.",
         "check_at": "2026-12-16T08:15:00Z"
       }
     },
