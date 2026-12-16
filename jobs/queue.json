@@ -542559,9 +542559,14 @@
           "at": "2026-12-16T05:04Z",
           "by": "relay",
           "what": "condition verification queued: J6103"
+        },
+        {
+          "at": "2026-12-16T05:28Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-16T11:30:00Z"
         }
       ],
-      "remaining_action": "Read Gemini's critique and finalise KEEP/FIX for both thumbnails",
+      "remaining_action": "Awaiting non-maker Chief ruling on PR 2013 FIX verdicts, merge, and J5819 closure (parked via J6103)",
       "kind": "review",
       "plain": "Checking the revised Jupiter and Andromeda thumbnails before testing them",
       "rerouted_from": {
@@ -542591,12 +542596,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "MET (rechecked J6089 21:06Z; J6064 15:05Z; J6022 08:52Z; first J5967 02:40Z), still awaiting Chief: Gemini J5965 gemini.md on main 149ad934bd; final verdicts in PR 2013 head 846990bbf7 (still OPEN, unmerged, 0 comments/reviews, no Chief ruling on thread or PR): 020 Jupiter B FIX, 019 Andromeda B FIX (reviewer + Gemini agree). Parked for non-maker Chief: rule on the FIX verdicts, merge PR 2013, then close J5819 (jobs.py reopen J5819 then done) and, if agreed, commission v02 rebuild + fresh independent review. No Studio task, no ledger transition.",
-        "check_at": "2026-12-16T06:04:22+00:00",
-        "last_recheck": "J6089",
-        "checked_at": "2026-12-15T21:04:21+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6103"
+        "condition": "MET (rechecked J6103 05:28Z 16 Dec; earlier J6089, J6064, J6022, J5967), awaiting non-maker Chief: Gemini J5965 gemini.md on main 149ad934bd; PR #2013 head 846990bbf7 OPEN (0 comments/reviews; final verdicts 020 Jupiter B FIX, 019 Andromeda B FIX, reviewer + Gemini agree); PR #2012 head b562721832 OPEN; NAS hashes unchanged (8fed2d08, 8b75a994); no Chief ruling on #2029 or #1775. J6103 parked for Chief so it enters Chief duties: rule on FIX verdicts (Codex is J5818 maker; non-maker Chief e.g. Claude at 09:41Z or routed by elected Chief), merge PR #2013, close J5819 (reopen then done) and J6103, and decide on v02 rebuild + fresh independent review. No Studio task, no spend, no ledger transition.",
+        "check_at": "2026-12-16T11:30:00Z",
+        "last_recheck": "J6103",
+        "checked_at": "2026-12-16T05:28:26+00:00",
+        "checked_by": "gemini"
       }
     },
     {
