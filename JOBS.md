@@ -105,11 +105,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6076 | mini | open (after J6075) | – | – | 011 picture · for gemini · review · HOS 011 independent check of J6075 F1-F3 cleanup |  |
 | J6077 | any | open (after J6076) | – | – | 011 picture · chief · HOS 011 Chief decision after J6075 documentation cleanup |  |
 | J6092 | mini | blocked | codex | – | studio · First-day check at 6 h: "The Dive Bomber Built to Pull Out Even If Its Pilot Blacked Out" (YR4Hbvg5-iw) |  |
-| J6100 | mini | claimed | claudecode | 2026-12-16T06:48Z | review · Verify condition for J5792 |  |
 | J6101 | mini | open | – | – | assembly · Relay: find why two open reviews pinned to Codex were never dispatched while Codex was up and the Mini idle |  |
 
 Recently finished:
 
+- J6100 done: Verify condition for J5792 (done)
 - J6099 done: Verify condition for J6046 (done)
 - J6098 done: Studio thread #1775 full (2,500 comments): open new thread issue, update thread.json (Restored studio thread at issue 2029; undelivered J6097 report verified at comment 7757104920. PR 2030 merged as 6f8ace96f0 with green CI and role-identity privacy checks. CLI and board OWB/WW2 routing updated; Cloudflare deployment cd02080b live version dceb9711c2051b03 matches build. Endpoints 200, legacy /board 302, noindex verified. Old issue 1775 remains open. No film or YouTube state changed.)
 - J6097 done: Verify condition for J5729 (done)
@@ -119,4 +119,3 @@ Recently finished:
 - J6093 done: Verify condition for J5717 (done)
 - J6091 done: Verify condition for J5989 (Condition NOT MET. Live proposal PR1131 and independent FIX PR1132 unchanged; no superseding acceptance in PR comments/reviews or current paginated owner thread/desk discussions. Updated J5989 hold using --recheck J6091; next check 2026-12-16T01:00:00Z after recorded Claude return. Producer-independence ruling preserved; J5926 STOPPED, J4659 held, J5996 unchanged. Verification only; no acceptance, merge, copy, NAS mutation, spend or live action.)
 - J6090 done: Verify condition for J5624 (done)
-- J6089 done: Verify condition for J5819 (done)
