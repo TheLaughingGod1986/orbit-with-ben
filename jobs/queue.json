@@ -570247,13 +570247,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-16T17:26Z",
-      "eta": "2026-12-16T19:26Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-16T16:48Z",
-      "result": "",
+      "result": "Delivered: Codex 0.178.0 on Mini (rollback tested), probe attaches audio to gpt-6.3-astra via app-server, 8/8 audio + 3/3 strict accepted by Chief J6165; video unproven (localVideo refused 0/8). PR #2048 + decision #2049 merged; MacBook upgrade is J6166. Relay records capability from its own probe.",
       "history": [
         {
           "at": "2026-12-16T16:48Z",
@@ -570299,6 +570299,11 @@
           "at": "2026-12-16T17:26Z",
           "by": "claudecode",
           "what": "step 1 of 1 done: Chief J6165 PASS: PR #2048 merged (2d65059444), decision PR #2049 merged; MacBook follow-up queued as J6166"
+        },
+        {
+          "at": "2026-12-16T17:26Z",
+          "by": "claudecode",
+          "what": "done: Delivered: Codex 0.178.0 on Mini (rollback tested), probe attaches audio to gpt-6.3-astra via app-server, 8/8 audio + 3/3 strict accepted by Chief J6165; video unproven (localVideo refused 0/8). PR #2048 + decision #2049 merged; MacBook upgrade is J6166. Relay records capability from its own probe."
         }
       ],
       "remaining_action": "Close the job",
@@ -570317,7 +570322,8 @@
           "Record accepted delivery after Chief review"
         ],
         "note": "Chief J6165 PASS: PR #2048 merged (2d65059444), decision PR #2049 merged; MacBook follow-up queued as J6166"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2048"
     },
     {
       "id": "J6162",
