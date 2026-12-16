@@ -115,6 +115,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6175 | mini | claimed | macbook-2 | 2026-12-16T20:17Z | review · Verify condition for J4678 |  |
 | J6176 | mini | open | – | – | review · Verify condition for J4690 |  |
 | J6177 | mini | open | – | – | 137 script · for claudecode · review · HOS 137: correct Shorts proposal after J6169 documentary FIX | J6169 |
+| J6178 | mini | open | – | – | for claudecode · assembly · Publish J6169 via Claude Code after privacy review (e5165010c6) |  |
 
 Recently finished:
 
