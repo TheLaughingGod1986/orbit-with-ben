@@ -569325,9 +569325,14 @@
           "at": "2026-12-16T13:36Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T13:36Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Await the replacement still, independent review and separate Chief image acceptance",
+      "remaining_action": "Reading J6044/J6046 history",
       "kind": "review",
       "recheck_of": "J6044",
       "due": "2026-12-16T14:33:17+00:00",
@@ -569345,9 +569350,15 @@
         "of": 3,
         "at": "2026-12-16T13:36Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J6044 and J6046 history",
+          "Check condition",
+          "Record wait or reopen"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
