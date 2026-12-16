@@ -570247,13 +570247,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-16T17:02Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-16T16:48Z",
-      "result": "parked for Chief: PR #2048 (Codex 0.178.0 installed on Mini, rollback tested; probe attaches audio to gpt-6.3-astra via app-server). Audio 8/8 relay probe; strict 3 locked 026 Short VOs: timing 3/3 within 0.5 s, words exact on mon16, wed18/fri20 differ only on number + kilometres/kilometers spelling (auto 1/3, equivalent 3/3) - Chief decides if that is the 3/3 strict. Video 0/8: 0.178.0 has no localVideo (RPC -32600), nothing substituted. Merge + MacBook J5834 follow-up are Chief's.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-16T16:48Z",
@@ -570284,6 +570284,11 @@
           "at": "2026-12-16T17:13Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: PR #2048 (Codex 0.178.0 installed on Mini, rollback tested; probe attaches audio to gpt-6.3-astra via app-server). Audio 8/8 relay probe; strict 3 locked 026 Short VOs: timing 3/3 within 0.5 s, words exact on mon16, wed18/fri20 differ only on number + kilometres/kilometers spelling (auto 1/3, equivalent 3/3) - Chief decides if that is the 3/3 strict. Video 0/8: 0.178.0 has no localVideo (RPC -32600), nothing substituted. Merge + MacBook J5834 follow-up are Chief's."
+        },
+        {
+          "at": "2026-12-16T17:20Z",
+          "by": "codex",
+          "what": "reopened"
         }
       ],
       "remaining_action": "Chief reviews PR #2048 and decides the audio_input grant",
@@ -570292,21 +570297,7 @@
       "kind": "assembly",
       "plain": "Tests whether GPT 6.3 can really listen to and watch our videos, so it can check Shorts too",
       "mini_only": true,
-      "urgent": 4,
-      "progress": {
-        "step": 4,
-        "of": 5,
-        "at": "2026-12-16T17:13Z",
-        "by": "claudecode",
-        "plan": [
-          "Upgrade Codex CLI with rollback",
-          "Probe attaches media + tests",
-          "8 blind probe rounds",
-          "3 strict studio-audio rounds",
-          "PR and park for Chief"
-        ],
-        "note": "Audio 8/8 probe; strict timing 3/3 (worst 0.28 s), words 1/3 auto / 3/3 number+UK-spelling equivalent; video 0/8 (localV"
-      }
+      "urgent": 4
     },
     {
       "id": "J6162",
