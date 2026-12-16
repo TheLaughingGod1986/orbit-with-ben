@@ -108,11 +108,25 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6160 | mini | blocked | claudecode | – | 011 picture · assembly · HOS 011: prepare isolated J6158-S1 successor offline |  |
 | J6163 | mini | blocked | claudecode | – | 011 picture · for claudecode · assembly · HOS 011: correct successor predecessor path validation offline | HOS PR 1160 |
 | J6166 | macbook | open | – | – | `gemini-agy` · MacBook Codex 0.178.0 upgrade through idle Gemini maintenance |  |
-| J6167 | mini | claimed | gemini | 2026-12-16T17:51Z | studio · First-day check at 6 h: "What Happens When Gliese 710 Passes Through the Oort Cloud?" (f17XCtUmN-g) |  |
 | J6168 | mini | open | – | – | for claudecode · assembly · Publish J3739 via Claude Code after privacy review (4bfe8c9fa3) |  |
 
 Recently finished:
 
+- J6167 done: First-day check at 6 h: "What Happens When Gliese 710 Passes Through the Oort Cloud?" (f17XCtUmN-g) ("What Happens When Gliese 710 Passes Through the Oort Cloud?" (f17XCtUmN-g) · Orbit With Ben · Short · went live Wed 16 Dec 11:30 London
+At 6 h: views 185 · Studio rank 8 of 10 · shown in feed about 551 (from 177 feed views) · stayed to watch 32.1% · average viewed 75.7%
+Usual for this channel: stayed to watch 33.2%, average viewed 70.5%
+
+Verdict: USUAL
+  - 185 views at 6 h; the last 10 checked at the same age had 394 (median).
+  - 185 views at 6 h; Studio says the usual for us at this age is 280.
+  - Studio ranks it 8 of 10 against our latest videos at the same age.
+
+What is different about this one
+  - "Gliese" was in the title of 3 earlier Shorts: they had 1101 views by the next morning (median), against 255 for all Shorts.
+  - The title starts with "What", like 8 earlier Shorts: they had 519 views by the next morning (median), against 255 for all Shorts.
+
+Do now
+  - Nothing to fix.)
 - J6165 done: Chief review of J6161 Codex media probe (Chief review complete: PR #2048 merged; native GPT 6.3 audio evidence accepted (8/8 plus 3/3 strict by spoken-word equivalence); video remains unproven (0/8 protocol refusals). Decision PR #2049 merged. No manual capability grant or routing change. J6166 queues safe MacBook maintenance; parent J6161 is open for producer closure.)
 - J6164 done: Verify condition for J6160 (Verified UNMET: J6162 FIX merged (HOS PR #1160 dc45bdf4); J6163 remains open/unclaimed with no HOS PR/branch/review dir; HOS PR #1159 remains open draft at 9c0e7f89; no separate independent Chief acceptance or live commission exists; J6115 remains permanently STOP-held and J6116/J6117/film holds preserved. Updated J6160 wait with --recheck J6164 (type dependency, next check 2026-12-19T17:00:00Z).)
 - J6162 done: HOS 011: independent Chief review of disabled J6158-S1 adapter (Independent Chief FIX of HOS PR 1159 at 9c0e7f89. Review PR 1160 merged dc45bdf447e6c1c2f2bd1bb6a73f472c604ce5c1; 90 tests OK, HOS checks PASS, four synthetic false accepts reproduced. Offline correction J6163 queued; original J6160 remains dependency-held. No live commission or production PASS.)
@@ -122,4 +136,3 @@ Recently finished:
 - J6157 done: Verify condition for J6115 (Accepted by Chief review J6159; PR2047 head 6d5a50e0e2 merged on main 9bdd37e2d3103ec387e3fda24364e899c82d95ad. Publication hold satisfied. Historical verification complete; later J6158 ruling governs permanent J6115 STOP and J6160 offline-only successor preparation. No execution or film-stage approval.)
 - J6156 done: Verify condition for J2537 (done)
 - J6155 done: Betelgeuse long: move its private schedule from Wed 23 Dec to Wed 30 Dec (red lane at 7 days) (done)
-- J6154 done: Relay: stop usage pacing from blocking the elected Chief's own duties (follow-up to the J6101 fix) (Chief PASS: independent Codex review of claudecode PR 2046 head 15204cb56e75adb9b4f8629a98cab8b6109edbf2; ruling https://github.com/TheLaughingGod1986/orbit-with-ben/issues/2029#issuecomment-7775956298. Accept fallback: Chief duties bypass soft pacing; succession unchanged, ordinary work still paced, holds/independence/capabilities/hard outages preserved. 320 related tests passed locally; behavioral base-vs-PR and election-loss probes passed; full CI green. Merged a2089b866ec1819da74d07cfaaf985ffffeefa68 using role identity; GitHub confirms MERGED into main. Follow-up complete: checkout updated; relay reloads at normal safe boundary. No external wait or further task.)
