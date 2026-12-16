@@ -566335,23 +566335,29 @@
           "at": "2026-12-16T06:43Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-16T06:45Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Verified CDP 9222 Studio tab holds CHANNEL_ID UCu94mInMFosxu3W0H6jlI6Q (Field Order History); 9223=OWB, 9224/9460=HOS untouched"
         }
       ],
-      "remaining_action": "Inspecting Field Order History Studio CDP tab configuration and rules",
+      "remaining_action": "Reading Lifetime total subscribers and watch time (hours) from Field Order History Studio Analytics Overview on CDP 9222",
       "due": "2026-12-16T06:40:56Z",
       "kind": "studio",
       "plain": "Read Field Order History’s subscribers and watch hours so the board stays current",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-16T06:43Z",
+        "at": "2026-12-16T06:45Z",
         "by": "gemini",
         "plan": [
           "Inspect Studio config and tab",
           "Read Lifetime subscribers & watch hours",
           "Run strict dated importer and commit",
           "Post report and finish J6118"
-        ]
+        ],
+        "note": "Verified CDP 9222 Studio tab holds CHANNEL_ID UCu94mInMFosxu3W0H6jlI6Q (Field Order History); 9223=OWB, 9224/9460=HOS un"
       }
     },
     {
