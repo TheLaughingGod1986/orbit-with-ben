@@ -568504,9 +568504,14 @@
           "at": "2026-12-16T10:03Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T10:03Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Await tested scroll restoration and separate Chief authorization before another attempt",
+      "remaining_action": "Reading J6115 and J6140 history",
       "kind": "review",
       "recheck_of": "J6115",
       "due": "2026-12-16T11:00:23+00:00",
@@ -568524,9 +568529,15 @@
         "of": 3,
         "at": "2026-12-16T10:03Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J6115 and J6140 history",
+          "Check condition",
+          "Record wait and finish"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
