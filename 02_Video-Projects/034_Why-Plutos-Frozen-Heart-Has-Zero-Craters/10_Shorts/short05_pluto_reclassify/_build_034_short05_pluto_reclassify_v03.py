@@ -5,6 +5,9 @@ Portable standalone builder using only existing 034 assets (zero spend, zero gen
 Preserves v01/v02 files, rejected Short 4, manifests and failed-gate evidence untouched.
 
 Modes:
+  --cut-version v04 is preparation only for Chief option 1 (J5957):
+      drops R02b, extends R03 to 4.70-9.30 s and preserves other row contracts.
+
   --mode prepare-enrollment --film FILM --out NEW_DIR
       Does NOT touch the NAS or render a production master.
       Verifies existing source/VO/bed/SFX/words/prescription hashes, renders bounded
@@ -268,7 +271,7 @@ def verify_locked_inputs(film: Path, pool: dict[str, Path]) -> dict[str, Path]:
 
 def build_exact_contract(film: Path, pool: dict[str, Path], locked: dict[str, Path]) -> tuple[list[dict], dict, list[dict]]:
     """Build exact unrounded cuts list, unsigned terminal-loop declaration, and pool metadata."""
-    v03_exp = film / "10_Shorts/short05_pluto_reclassify/06_Final-Exports/v03"
+    v03_exp = film / "10_Shorts/short05_pluto_reclassify/06_Final-Exports" / STEM.rsplit("_", 1)[1]
     graphic_path = v03_exp / GRAPHIC_NAME
     cuts: list[dict] = []
     pool_meta: list[dict] = []
@@ -288,6 +291,11 @@ def build_exact_contract(film: Path, pool: dict[str, Path], locked: dict[str, Pa
             src_str = str(pool[src_name])
             up = 1.8
             framing = {"offset": shot["offset"], **copy.deepcopy(FRAMING_V2)}
+        elif kind == "native_observatory":
+            # J5999: the cut binds the canonical film-pool path, not the local read copy.
+            src_str = str(film / R02_OBS_FINAL_REL)
+            up = R02_OBS_UPSCALE
+            framing = copy.deepcopy(R02_OBS_FRAMING)
         elif kind == "native_strip_part1":
             src_str = str(pool[src_name])
             up = 1.8
@@ -412,9 +420,9 @@ def render_kuiper_v03(
     Uses real NASA discs (PIA01492 Neptune, PIA20291 Pluto) on lifted navy starfield,
     driven by teaching_component.state/draw so 30 AU reveals at frame 242 (8.067 s)
     and 30-50 AU reveals at frame 271 (9.033 s), with continuous animation across all
-    114 frames and zero completed 50 before frame 271.
+    (tc.END - tc.START) frames and zero completed 50 before frame 271.
     """
-    assert frames_n == tc.END - tc.START == 114
+    assert frames_n == tc.END - tc.START
     bg = Image.fromarray(np.clip(get_clean_starfield(), 28, 255).astype(np.uint8)).convert("RGBA")
     g_n = make_disc(pool["PIA01492.jpg"], 156, thresh=30, inset_frac=0.02)
     g_p = make_disc(pool["PIA20291.jpg"], 68, thresh=40, inset_frac=0.03)
@@ -428,7 +436,7 @@ def render_kuiper_v03(
     rng = np.random.default_rng(34)
     belt = [(30.0 + 20.0 * rng.random(), axis_y + rng.normal(0, 74), 2.2 + 3.0 * rng.random()) for _ in range(260)]
 
-    key_frames = {165, 203, 241, 242, 256, 270, 271, 278}
+    key_frames = {tc.START, 203, 241, 242, 256, 270, 271, 278}
     sample_records: list[dict] = []
     frames: list[Image.Image] = []
     prev_arr: np.ndarray | None = None
@@ -445,7 +453,7 @@ def render_kuiper_v03(
         ext = float(st["extent_au"])
         pulse = float(st["pulse"])
 
-        # Continuous subtle starfield push across entire 114-frame window
+        # Continuous subtle starfield push across the entire graphic window
         z = 1.0 + 0.035 * u
         zw, zh = W / z, H / z
         fr = bg.transform(
@@ -876,6 +884,8 @@ def protected_paths(film: Path, pool: dict[str, Path], locked: dict[str, Path]) 
 def run_prepare_enrollment(film: Path, out: Path) -> dict:
     """Bounded enrollment preparation into a NEW local scratch directory. Zero NAS writes."""
     pool = resolve_pool(film)
+    if R02_OBS_SOURCE is not None:
+        pool[R02_OBS_NAME] = R02_OBS_SOURCE
     locked = verify_locked_inputs(film, pool)
     cuts, decl_unsigned, pool_meta = build_exact_contract(film, pool, locked)
     decl_sha = loop.contract_digest(decl_unsigned)
@@ -900,17 +910,20 @@ def run_prepare_enrollment(film: Path, out: Path) -> dict:
         with patch.object(loop, "DURATION_AUTHORIZATIONS", tmp_reg):
             preflight_result = loop.validate(cuts, decl_with_auth, video=None)
     assert preflight_result["status"] == "source_preflight", preflight_result
-    assert preflight_result["eligible_cut"] == 8, preflight_result
+    assert preflight_result["eligible_cut"] == len(cuts) - 1, preflight_result
 
     # 2. Verify picture_qa reuse rules on exact cuts list (with scratch R03 stand-in)
     import picture_qa as qa
     r03_mp4 = out / GRAPHIC_NAME
-    r03_report = render_kuiper_v03(114, r03_mp4, pool, sample_dir=out)
+    r03_report = render_kuiper_v03(tc.END - tc.START, r03_mp4, pool, sample_dir=out)
 
     cuts_for_qa = copy.deepcopy(cuts)
-    cuts_for_qa[3]["source"] = str(r03_mp4)
+    next(c for c in cuts_for_qa if c["row"] == "R03")["source"] = str(r03_mp4)
+    if R02_OBS_SOURCE is not None:
+        # Read the hash-verified local copy in place of the not-yet-placed canonical path.
+        next(c for c in cuts_for_qa if c["row"] == "R02")["source"] = str(R02_OBS_SOURCE)
     qa_identities = {k: loop.digest(Path(c["source"]).resolve(strict=True)) for k, c in enumerate(cuts_for_qa)}
-    reuse = qa.reuse_checks(cuts_for_qa, intentional_return=8, identities=qa_identities)
+    reuse = qa.reuse_checks(cuts_for_qa, intentional_return=len(cuts) - 1, identities=qa_identities)
     reuse_fails = {k: f for k, (f, _) in reuse.items() if f}
     assert not reuse_fails, f"Unexpected reuse failures: {reuse_fails}"
 
@@ -953,9 +966,9 @@ def run_prepare_enrollment(film: Path, out: Path) -> dict:
         overlay_mae[label] = vals
 
     # Save exact untracked runtime JSONs into local scratch
-    (out / "cuts_v03_enrollment.json").write_text(json.dumps(cuts, indent=2) + "\n")
-    (out / "terminal_loop_v03_unsigned.json").write_text(json.dumps(decl_unsigned, indent=2) + "\n")
-    (out / "pool_v03_enrollment.json").write_text(json.dumps(pool_meta, indent=2) + "\n")
+    (out / f"cuts_{STEM.rsplit('_', 1)[1]}_enrollment.json").write_text(json.dumps(cuts, indent=2) + "\n")
+    (out / f"terminal_loop_{STEM.rsplit('_', 1)[1]}_unsigned.json").write_text(json.dumps(decl_unsigned, indent=2) + "\n")
+    (out / f"pool_{STEM.rsplit('_', 1)[1]}_enrollment.json").write_text(json.dumps(pool_meta, indent=2) + "\n")
 
     # Build portable path-redacted enrollment candidate summary (safe for git review PR)
     redacted_cuts = copy.deepcopy(cuts)
@@ -964,6 +977,15 @@ def run_prepare_enrollment(film: Path, out: Path) -> dict:
     redacted_decl = copy.deepcopy(decl_unsigned)
     for k in ("source", "vo", "words", "prescription"):
         redacted_decl[k]["path"] = redact_path(redacted_decl[k]["path"], film)
+
+    r02_credit_info = None
+    if R02_OBS_SOURCE is not None:
+        r02_credit_info = dict(make_credit(out / "credit_r02.png"))
+        r02_credit_info.update(
+            canonical_source=redact_path(str(film / R02_OBS_FINAL_REL), film),
+            read_copy_sha256=loop.digest(R02_OBS_SOURCE),
+            canonical_source_present=(film / R02_OBS_FINAL_REL).exists(),
+        )
 
     candidate = {
         "status": "ENROLLMENT CANDIDATE ONLY; NOT ENROLLED OR APPROVED; NO PRODUCTION MASTER RENDERED",
@@ -999,6 +1021,7 @@ def run_prepare_enrollment(film: Path, out: Path) -> dict:
             "overlay_and_grain_correspondence_mae": overlay_mae,
         },
         "r03_composited_graphic": r03_report,
+        "r02_credit": r02_credit_info,
         "hook": hook_info,
         "corrected_metadata_fields": {
             "e1_noun": {"word": "Pluto", "onset_s": 1.88, "end_s": 2.36, "limit_s": 2.5, "pass": True},
@@ -1017,7 +1040,7 @@ def run_prepare_enrollment(film: Path, out: Path) -> dict:
             },
             "alignment_provenance": "Inherited locked source alignment from v01/v02; no fresh final-stem transcription.",
             "r08_return": "Prescribed native preroll 21.40->22.00 s (0.60 s, 18 f) via identical version-2 Lanczos 1.8x crop.",
-            "teaching_shot": "R03 (5.50-9.30 s, 114 f): Kuiper Belt 30-50 AU scale (NOT orbital-bulge dial).",
+            "teaching_shot": f"R03 ({TEACH_IN:.2f}-9.30 s, {tc.END - tc.START} f): Kuiper Belt 30-50 AU scale (NOT orbital-bulge dial).",
         },
         "cuts_portable_view": redacted_cuts,
         "declaration_portable_view": redacted_decl,
@@ -1026,10 +1049,65 @@ def run_prepare_enrollment(film: Path, out: Path) -> dict:
     return candidate
 
 
-def run_render(film: Path, scratch: Path) -> None:
-    """Render v03 production master ONLY after independent Chief enrollment is merged."""
+def credit_overlay(png: Path) -> tuple:
+    """J6000 FIX: the R02 ESO credit is placed by integer timeline frame, never by rounded seconds.
+
+    Inclusive frames R02_CREDIT["start_frame"] .. R02_CREDIT["end_frame_excl"] - 1 (74..140, 67 frames)."""
+    return (png, R02_CREDIT["start_frame"], R02_CREDIT["end_frame_excl"] - 1, "frames")
+
+
+def overlay_filtergraph(pic: Path, overlays: list) -> tuple[list[str], list[str], str]:
+    """The production overlay filtergraph used by run_render (and exercised as-is by the J6145 regression).
+
+    Timed overlays (hook/title/captions) keep their v03 seconds-based timing unchanged. A "frames" overlay
+    (the R02 credit) uses an explicit FPS image loop with no -t limit (no 25 fps EOF), no setpts offset, and an
+    integer frame-number enable, so it covers exactly frames a..b inclusive; shortest=1 ends it with the picture."""
+    inputs = ["-y", "-v", "error", "-i", str(pic)]
+    fc = ["[0:v]noise=alls=3:allf=t[base]"]
+    cur = "base"
+    for k, (png, a, b, mode) in enumerate(overlays, 1):
+        if mode == "frames":
+            if not (isinstance(a, int) and isinstance(b, int) and 0 <= a <= b < TOTAL_FRAMES):
+                raise ValueError(f"frame overlay needs integer frames 0 <= a <= b < {TOTAL_FRAMES}: {a}, {b}")
+            inputs += ["-loop", "1", "-framerate", str(FPS), "-i", str(png)]
+            fc.append(f"[{k}:v]format=rgba[ov{k}]")
+            fc.append(f"[{cur}][ov{k}]overlay=0:0:format=auto:shortest=1:enable='between(n,{a},{b})'[v{k}]")
+            cur = f"v{k}"
+            continue
+        hold = max(0.18, b - a)
+        inputs += ["-loop", "1", "-t", f"{hold:.3f}", "-i", str(png)]
+        ch = ["format=rgba"]
+        if mode == "hook":
+            ch.append(f"fade=t=out:st={max(0.10, hold - 0.25):.3f}:d=0.25:alpha=1")
+        elif mode == "both" and hold > 0.5:
+            ch += ["fade=t=in:st=0:d=0.22:alpha=1", f"fade=t=out:st={hold - 0.22:.3f}:d=0.22:alpha=1"]
+        ch.append(f"setpts=PTS+{a:.3f}/TB")
+        fc.append(f"[{k}:v]{','.join(ch)}[ov{k}]")
+        fc.append(
+            f"[{cur}][ov{k}]overlay=0:0:format=auto:eof_action=pass:"
+            f"enable='gte(t,{a:.3f})*lt(t,{b - 0.001:.3f})'[v{k}]"
+        )
+        cur = f"v{k}"
+    return inputs, fc, cur
+
+
+def master_mux_cmd(pic: Path, overlays: list, cal_wav: Path, out_mp4: Path) -> list[str]:
+    """The exact production master mux command (picture + overlay graph + calibrated audio)."""
     from orbit_cfr_delivery import shorts_encode_args
 
+    inputs, fc, cur = overlay_filtergraph(pic, overlays)
+    inputs += ["-i", str(cal_wav)]
+    return [
+        "ffmpeg", *inputs, "-filter_complex", ";".join(fc),
+        "-map", f"[{cur}]", "-map", f"{len(overlays) + 1}:a:0",
+        *shorts_encode_args(), "-frames:v", str(TOTAL_FRAMES),
+        "-c:a", "aac", "-b:a", "256k", "-ar", str(SR), "-ac", "2",
+        "-shortest", "-movflags", "+faststart", str(out_mp4),
+    ]
+
+
+def run_render(film: Path, scratch: Path) -> None:
+    """Render v03 production master ONLY after independent Chief enrollment is merged."""
     pool = resolve_pool(film)
     locked = verify_locked_inputs(film, pool)
     cuts, decl_unsigned, pool_meta = build_exact_contract(film, pool, locked)
@@ -1088,6 +1166,10 @@ def run_render(film: Path, scratch: Path) -> None:
         elif kind == "native_strip_part2":
             assert r02_rendered
             # Included contiguously inside r02_strip (91 frames = 67 + 24)
+        elif kind == "native_observatory":
+            p = scratch / f"piece_{i:02d}_r02_obs.mp4"
+            render_observatory_r02(film / R02_OBS_FINAL_REL, shot["frames"], p)
+            pieces.append(p)
         elif kind == "teach_kuiper_v03":
             teach_report = render_kuiper_v03(shot["frames"], r03_dest, pool, sample_dir=None)
             pieces.append(r03_dest)
@@ -1118,36 +1200,13 @@ def run_render(film: Path, scratch: Path) -> None:
             st = max(HOOK_END, c["s"])
             if c["e"] - st >= 0.18:
                 overlays.append((cap_png, round(st, 2), c["e"], "none"))
-
-    inputs = ["-y", "-v", "error", "-i", str(pic)]
-    fc = ["[0:v]noise=alls=3:allf=t[base]"]
-    cur = "base"
-    for k, (png, a, b, mode) in enumerate(overlays, 1):
-        hold = max(0.18, b - a)
-        inputs += ["-loop", "1", "-t", f"{hold:.3f}", "-i", str(png)]
-        ch = ["format=rgba"]
-        if mode == "hook":
-            ch.append(f"fade=t=out:st={max(0.10, hold - 0.25):.3f}:d=0.25:alpha=1")
-        elif mode == "both" and hold > 0.5:
-            ch += ["fade=t=in:st=0:d=0.22:alpha=1", f"fade=t=out:st={hold - 0.22:.3f}:d=0.22:alpha=1"]
-        ch.append(f"setpts=PTS+{a:.3f}/TB")
-        fc.append(f"[{k}:v]{','.join(ch)}[ov{k}]")
-        fc.append(
-            f"[{cur}][ov{k}]overlay=0:0:format=auto:eof_action=pass:"
-            f"enable='gte(t,{a:.3f})*lt(t,{b - 0.001:.3f})'[v{k}]"
-        )
-        cur = f"v{k}"
+    if any(s["kind"] == "native_observatory" for s in SHOT_PLAN):
+        make_credit(scratch / "credit_r02.png")
+        overlays.append(credit_overlay(scratch / "credit_r02.png"))
 
     audio_stats, cal_wav = prepare_locked_audio(scratch, locked)
-    inputs += ["-i", str(cal_wav)]
     out_mp4 = exp_dir / f"{STEM}.mp4"
-    run([
-        "ffmpeg", *inputs, "-filter_complex", ";".join(fc),
-        "-map", f"[{cur}]", "-map", f"{len(overlays) + 1}:a:0",
-        *shorts_encode_args(), "-frames:v", str(TOTAL_FRAMES),
-        "-c:a", "aac", "-b:a", "256k", "-ar", str(SR), "-ac", "2",
-        "-shortest", "-movflags", "+faststart", str(out_mp4),
-    ])
+    run(master_mux_cmd(pic, overlays, cal_wav, out_mp4))
 
     cover_jpg = exp_dir / f"{STEM}_cover.jpg"
     cover_info = make_cover(cover_jpg, f0_png)
@@ -1212,13 +1271,102 @@ def run_render(film: Path, scratch: Path) -> None:
     print(f"Rendered {out_mp4} sha256={meta['sha256']['mp4']}")
 
 
+def configure_v04_preparation() -> None:
+    """Chief option 1 (J5957): prep only; preserve all other row/audio contracts."""
+    global STEM, AUTH_KEY, GRAPHIC_NAME, TEACH_IN, SHOT_PLAN
+    STEM = AUTH_KEY = "034_short05_pluto_reclassify_v04"
+    GRAPHIC_NAME = GRAPHIC_NAME.replace("_v03_", "_v04_")
+    TEACH_IN = 4.70
+    tc.START = 141
+    SHOT_PLAN = [copy.deepcopy(s) for s in SHOT_PLAN if s["row"] != "R02b"]
+    r03 = next(s for s in SHOT_PLAN if s["row"] == "R03")
+    r03.update(frames=138, source_name=GRAPHIC_NAME,
+               note="Own animated Kuiper Belt graphic 4.70-9.30 s: 30 AU at frame 242 (8.067 s), 30-50 AU at frame 271 (9.033 s), 92 px (67 px glyph) KUIPER BELT; exits before 9.50 s title.")
+    assert sum(s["frames"] for s in SHOT_PLAN) == TOTAL_FRAMES
+
+
+R02_OBS_NAME = "uhd_yb_paranal_02.mp4"
+R02_OBS_SHA = "78865c9938744449f9af1fdf6c7fdb8780ffe944f1f25f19db4af48b7be00937"
+R02_OBS_UPSCALE = round(1920 / 2160, 6)  # 0.888889: downscale only
+R02_OBS_FILTER = "setpts=N/30/TB,scale=3413:1920:flags=lanczos,crop=1080:1920:1600:0,setsar=1/1,fps=30"
+R02_OBS_FRAMING = {
+    "offset": 0.0, "source_frames": [0, 66], "source_fps": 25, "retime": "consecutive native frames at 30 fps (1.2x time-lapse)",
+    "scaled": [3413, 1920], "crop_x": 1600, "crop_y": 0, "output": [1080, 1920], "filter": R02_OBS_FILTER,
+}
+R02_OBS_SOURCE: Path | None = None
+# J5999 final supported source path (relative to the film), chosen before digests. Same pool folder as every
+# other R02-R08 source. Placing the file there is a separately scoped NAS job; the copy must hash to R02_OBS_SHA.
+R02_OBS_FINAL_REL = "07_Edit-Project/harvest_v01/matched/uhd_yb_paranal_02.mp4"
+# J5976 one-off Chief exception: full readable ESO credit throughout R02 (timeline frames 74-140), top-left sky,
+# clear of captions (y >= 1316), Shorts controls (right rail, bottom, top bar) and the telescope (dome top ~y 690).
+R02_CREDIT = {
+    "text": "ESO/B. Tafreshi", "font": "Arial Bold", "font_px": 50, "fill": [255, 255, 255, 255],
+    "stroke_px": 4, "stroke_fill": [16, 26, 46, 255], "x": 64, "y": 300,
+    "start_frame": 74, "end_frame_excl": 141, "position": "top-left sky, static, no fade",
+}
+R02_OBS_FRAMING["credit"] = R02_CREDIT
+
+
+def make_credit(dest: Path) -> dict:
+    """Render the R02 ESO credit layer (transparent 1080x1920 PNG) and return its exact box."""
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    f = ImageFont.truetype(FONT_BOLD, R02_CREDIT["font_px"])
+    xy = (R02_CREDIT["x"], R02_CREDIT["y"])
+    d.text(xy, R02_CREDIT["text"], font=f, fill=tuple(R02_CREDIT["fill"]),
+           stroke_width=R02_CREDIT["stroke_px"], stroke_fill=tuple(R02_CREDIT["stroke_fill"]))
+    im.save(dest)
+    bb = list(d.textbbox(xy, R02_CREDIT["text"], font=f, stroke_width=R02_CREDIT["stroke_px"]))
+    return {"text": R02_CREDIT["text"], "bbox": bb, "cap_height_px": bb[3] - bb[1],
+            "png_sha256": hashlib.sha256(dest.read_bytes()).hexdigest()}
+
+
+def render_observatory_r02(src: Path, frames_n: int, dest: Path) -> None:
+    if loop.digest(src) != R02_OBS_SHA:
+        raise RuntimeError(f"R02 observatory source hash mismatch at {src}")
+    run([
+        "ffmpeg", "-nostdin", "-y", "-v", "error", "-i", str(src),
+        "-vf", R02_OBS_FILTER, "-frames:v", str(frames_n), "-an",
+        "-c:v", "libx264", "-preset", "fast", "-crf", "15",
+        "-pix_fmt", "yuv420p", "-video_track_timescale", "30000", str(dest),
+    ])
+
+
+def configure_v05_preparation(r02_source: Path) -> None:
+    """J5975: v04 plus the observatory R02 replacement (ESO/B. Tafreshi, CC BY 4.0); prep only."""
+    global STEM, AUTH_KEY, R02_OBS_SOURCE
+    configure_v04_preparation()
+    STEM = AUTH_KEY = "034_short05_pluto_reclassify_v05"
+    src = r02_source.resolve(strict=True)
+    if loop.digest(src) != R02_OBS_SHA:
+        raise RuntimeError("R02 observatory source hash mismatch")
+    R02_OBS_SOURCE = src
+    r02 = next(s for s in SHOT_PLAN if s["row"] == "R02")
+    r02.clear()
+    r02.update(row="R02", frames=67, kind="native_observatory", source_name=R02_OBS_NAME, video=True, offset=0.0,
+               title="Auxiliary Telescope at work at Paranal (ESO/B. Tafreshi, CC BY 4.0)",
+               note="ESO uhd_yb_paranal_02 native time-lapse, source frames 0-66 retimed 25->30 fps, static downscale crop x=1600; observation behind 'after astronomers found similar worlds'; credit ESO/B. Tafreshi.")
+    assert sum(s["frames"] for s in SHOT_PLAN) == TOTAL_FRAMES
+
+
 def main() -> None:
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--mode", choices=("prepare-enrollment", "render"), required=True)
+    p.add_argument("--r02-source", type=Path, help="v05 only: hash-verified local read copy of ESO uhd_yb_paranal_02.mp4 (the cut binds <film>/" + R02_OBS_FINAL_REL + ")")
+    p.add_argument("--cut-version", choices=("v03", "v04", "v05"), default="v03",
+                   help="v04 is Chief option 1 enrollment preparation only (J5957)")
     p.add_argument("--film", type=Path, required=True)
     p.add_argument("--out", type=Path, help="New local scratch dir (required for prepare-enrollment)")
     p.add_argument("--scratch", type=Path, help="Local scratch dir (required for render)")
     args = p.parse_args()
+    if args.cut_version == "v04":
+        if args.mode != "prepare-enrollment":
+            p.error("v04 is preparation only; independent enrollment review required")
+        configure_v04_preparation()
+    if args.cut_version == "v05":
+        if args.mode != "prepare-enrollment" or args.r02_source is None:
+            p.error("v05 is preparation only and needs --r02-source")
+        configure_v05_preparation(args.r02_source)
     film = args.film.resolve(strict=True)
     if args.mode == "prepare-enrollment":
         if args.out is None:
