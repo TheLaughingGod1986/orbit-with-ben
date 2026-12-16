@@ -107,7 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6103 | mini | open | – | – | review · Verify condition for J5819 |  |
 | J6105 | any | blocked | codex | – | chief · J6101: decide dispatch fix after independent code review |  |
 | J6106 | mini | open | – | – | for claudecode · assembly · Publish J6105 via Claude Code after privacy review (040bdec426) |  |
-| J6107 | any | open | – | – | review · Verify condition for J6105 |  |
+| J6107 | mini | open | – | – | review · Verify condition for J6105 |  |
 
 Recently finished:
 
