@@ -112,6 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6205 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J5443 via Claude Code after privacy review (cd5cba072f) |  |
 | J6206 | mini | claimed | gemini | 2026-12-17T00:41Z | 011 picture · studio · HOS 011 observe Flow activity and virtual-gallery coverage read-only |  |
 | J6207 | mini | open (after J6206) | – | – | 011 picture · assembly · HOS 011 correct activity guard after observed coverage evidence |  |
+| J6208 | mini | open | – | – | 019 edit · for claudecode · assembly · Repair and publish P-38 watch-delivery records after privacy FIX |  |
 
 Recently finished:
 

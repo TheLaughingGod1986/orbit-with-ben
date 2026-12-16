@@ -1,5 +1,5 @@
 {
-  "next_id": 6208,
+  "next_id": 6209,
   "jobs": [
     {
       "id": "J0001",
@@ -574496,6 +574496,36 @@
       "kind": "assembly",
       "plain": "Fix the anesthesia picture safety check so incomplete evidence stops the run",
       "mini_only": true
+    },
+    {
+      "id": "J6208",
+      "title": "Repair and publish P-38 watch-delivery records after privacy FIX",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief ruling J6205: privacy FIX upheld after whole three-file diff review. In WW2 create a clean named worktree/branch from current origin/main. Reapply only J5443 delivery receipt and handoff from local cd5cba072f, changing watch_url to /api/watch?v=ww2-019-v01d-accepted BEFORE committing. Do not cherry-pick, push or retain the rejected commit in published ancestry. Preserve current status.json changes; reconcile next text with J6204 approval rather than restoring stale awaiting-watch state. Original worktree /Volumes/MiniWork/scratch/j5443-watch-delivery is evidence; preserve it. Review WHOLE resulting diff and new commit ancestry for public privacy and studio role identity. Run applicable JSON/privacy checks. Push clean branch, open PR to main, park for elected Chief merge with exact head and checks. No film PASS, media changes, spend or YouTube operations. J5443 remains held until merged records are verified by Chief. This is the concrete follow-up to J6205; no Ben approval required for this records correction.",
+      "ref": "",
+      "film": "019",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-16T22:47Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T22:47Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Repair and publish P-38 watch-delivery records after privacy FIX",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Removes a private address from the P-38 delivery record and publishes the corrected record"
     }
   ],
   "focus": [
