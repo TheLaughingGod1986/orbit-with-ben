@@ -569245,9 +569245,14 @@
           "at": "2026-12-16T13:18Z",
           "by": "claudecode",
           "what": "step 1 of 3 done: Still MET: channel_daily.json (through 2026-12-14, commit da193069d5) has 2026-12-13 row 7 views/53 min"
+        },
+        {
+          "at": "2026-12-16T13:19Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: wait --recheck J6150 recorded on J5739 (MET, check_at 19:20Z)"
         }
       ],
-      "remaining_action": "Record the MET recheck on J5739",
+      "remaining_action": "Post the report on #99",
       "kind": "review",
       "recheck_of": "J5739",
       "due": "2026-12-16T14:15:15+00:00",
@@ -569261,16 +569266,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-16T13:18Z",
+        "at": "2026-12-16T13:19Z",
         "by": "claudecode",
         "plan": [
           "Re-check snapshot for 13 Dec",
           "Record recheck on J5739",
           "Report"
         ],
-        "note": "Still MET: channel_daily.json (through 2026-12-14, commit da193069d5) has 2026-12-13 row 7 views/53 min"
+        "note": "wait --recheck J6150 recorded on J5739 (MET, check_at 19:20Z)"
       },
       "taskKeys": [
         "WW2:015"
