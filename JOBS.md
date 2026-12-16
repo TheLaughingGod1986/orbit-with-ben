@@ -107,10 +107,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6138 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6140 | mini | blocked | claudecode | – | 011 picture · assembly · HOS 011: offline scroll restoration fix after J6132 diagnosis |  |
 | J6147 | any | open (after J6146) | – | – | 034 edit · chief · Pluto Short 5: Chief decision on corrected credit and next prerequisites | https://github.com/TheLaughingGod1986/orbit-with-ben/issues/2029#issuecomment-7769886066 |
-| J6151 | mini | claimed | claudecode | 2026-12-16T15:36Z | review · Verify condition for J6044 |  |
 
 Recently finished:
 
+- J6151 done: Verify condition for J6044 (Condition NOT MET for J6044: J6046 v05 FIX; v07 J6115 STOP-held (HOS #1157 open/unmerged, needs Chief merge + recommission); J6116/J6117 not started. J6044 kept held, wait recorded with --recheck J6151, next check 2026-12-16T20:00Z.)
 - J6150 done: Verify condition for J5739 (done)
 - J6149 done: Verify condition for J6092 (done)
 - J6148 done: Verify condition for J3870 (Verified J3870 condition still unmet (WW2:016 3/6 fail; no Chief score decision or rename since 8 Dec); kept J3870 blocked with --type input --recheck J6148 --check-at 2026-12-17T12:00:00Z)
@@ -120,4 +120,3 @@ Recently finished:
 - J6143 done: Verify condition for J5302 (Verified condition NOT MET: J6000 completed independent FIX in PR2032 bad76140; review SHA256 dc1a2c271d7a8f4203d8430b239333836cd8427dc4c4bd433612643530d9368a checked directly. PR2015 remains open b2d80669; run_render drops ESO credit on frames 74 and 140. Updated J5302 with --recheck J6143, preserving 12:21:29Z retry and 2/3 repair progress. Needs frame-exact correction/regression, independent exact-head ACCEPT, canonical source placement and Chief registry merge. No render, spend, stage PASS or live change.)
 - J6142 done: Verify condition for J6115 (done)
 - J6141 done: J6139 evidence: resolve empty PR check rollup and merge review record (Completed: evidence PR 2040 and tested guard fix PR 2041 are merged on main; full Rules check run 49776378710 successful, 32 focused regressions and privacy tests passed. No deployment, real pairing link, approval tick or spend.)
-- J6139 done: Board: the 'Link this phone' page must not hang on 'One moment' (timeout and Try again) (Chief KEEP; PR 2039 merged c4e29f2ea2ec723454a7c422a5600f9aa506f512 and production deployed 7cb9ef05. Both hosts: 200/noindex on five paths each; pairing script parses; real Chrome check uses locally intercepted POST and has no script errors. 72 focused tests OK (4 skipped); 9 worktree-lock retests OK with process access. No real links, ticks or store writes; zero spend. Review/evidence published in PR 2040; documentation CI requested for guarded merge. Functional work complete; existing unused link can be reopened.)
