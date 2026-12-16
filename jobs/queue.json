@@ -573263,16 +573263,21 @@
           "at": "2026-12-16T21:12Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Step 2 PASS: origin jobs J2529/J3747/J3760/J4861 all done, 0 open HOS:013 queue jobs, 3 pid-file runners dead, retake8 complete (last write 2026-12-14T11:32:58Z), 0 lsof open handles, 0 matching processes/tmux/launchd/cron."
+        },
+        {
+          "at": "2026-12-16T21:13Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Step 3 PASS: locked preflight validated all 8 rows (before sha bd63b388...6dae, 793 events), released all 8 keys in exact J6190 order, post-write verified under lock (after sha c245e1ae...597a, 801 events, exact prefix + 8 releases, 0 active, pending=False, unposted=0, liability=0); private before/after snapshots saved, lock released."
         }
       ],
-      "remaining_action": "Execute locked preflight validation, 8-key release in exact order, and post-release verification",
+      "remaining_action": "Publish privacy-clean evidence PR in HOS, run check_all.sh, queue non-producer condition verification for J6180, and post reports",
       "kind": "assembly",
       "plain": "Check the recorded picture spending and close the eight exhausted reservations",
       "mini_only": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-16T21:12Z",
+        "at": "2026-12-16T21:13Z",
         "by": "gemini",
         "plan": [
           "Cross-check 81 takes vs ai_spend",
@@ -573280,7 +573285,7 @@
           "Locked preflight and 8-key release",
           "Publish evidence and queue verification"
         ],
-        "note": "Step 2 PASS: origin jobs J2529/J3747/J3760/J4861 all done, 0 open HOS:013 queue jobs, 3 pid-file runners dead, retake8 c"
+        "note": "Step 3 PASS: locked preflight validated all 8 rows (before sha bd63b388...6dae, 793 events), released all 8 keys in exac"
       },
       "taskKeys": [
         "HOS:011",
