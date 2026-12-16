@@ -441054,20 +441054,33 @@
           "at": "2026-12-16T19:06Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T19:07Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Verify parent Public, then set and reload-check the Uranus Short Related link",
+      "remaining_action": "Verify parent 7WOH8YGkPgU is Public via YouTube API and Studio",
       "due": "2026-12-17T18:00:00Z",
       "kind": "studio",
       "plain": "Link the Uranus sideways Short to the full planet film once it is public",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-16T19:06Z",
+        "of": 5,
+        "at": "2026-12-16T19:07Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify parent 7WOH8YGkPgU Public via API/Studio",
+          "Reload Studio CDP 9223 & read live hf4CslHYX_M state",
+          "Set Related video to 7WOH8YGkPgU & save",
+          "Hard-reload & verify Related + preserved fields",
+          "Update UPLOADS.json/receipt via PR & report"
+        ]
+      },
+      "taskKeys": [
+        "OWB:064"
+      ]
     },
     {
       "id": "J4691",
