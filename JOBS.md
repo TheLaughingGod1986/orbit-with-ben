@@ -109,10 +109,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6115 | mini | blocked | codex | – | 011 picture · for codex · image · HOS 011 P3:08b v07 one guarded zero-credit experiment |  |
 | J6116 | any | open (after J6115) | – | – | 011 picture · for gemini · qa · HOS 011 P3:08b v07 independent image review |  |
 | J6117 | any | open (after J6116) | – | – | 011 picture · chief · HOS 011 P3:08b v07 separate non-producer Chief acceptance |  |
-| J6125 | any | open | – | – | 011 picture · chief · HOS 011 J6115 offline stop: corrected-preparation ruling |  |
 
 Recently finished:
 
+- J6125 cancelled: HOS 011 J6115 offline stop: corrected-preparation ruling ()
 - J6124 done: Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker (24 OWB + 10 HOS longs, 153 Shorts (108 OWB + 45 HOS); CTR hits vs 4%: OWB 4/24 (h8HGfyShEHI 5.2%, 6bbbvfCx6zY 4.8%, Js6EQJ8qDi8 4.8%, -jmMROGoZCM 4.7%), HOS 7/10 (wwcjcFfC-5M 16.0%, wiyfRnsTfTY 11.1%, uAomPaOBrM8 10.0%, VbPubYd6Fbs 6.9%, _C92tIJCk8A 6.0%, YqCWYlv_LCY 5.9%, ETynHpIYLeY 5.1%); committed 3f9cacf871)
 - J6123 done: Verify condition for J5739 (done)
 - J6122 done: Verify condition for J3481 (J3481 condition still UNVERIFIED: no vidIQ tool on the Mini (no MCP servers; none in Codex/Gemini config or this session). Last proven reading J5412 (10 Dec): all keywords <750/month vs 10000 required. J3481 kept blocked; next verification 2026-12-16T13:15Z (6 h retry). Needs a vidIQ-capable worker.)
@@ -122,4 +122,3 @@ Recently finished:
 - J6118 done: Field Order History channel totals read 2026-12-16 (Chief KEEP. Direct screenshot review confirms 2 subscribers and 20.5 Lifetime all watch hours at 2026-12-16T06:45:43Z (through 14 Dec); eligible hours remain 11. Full four-file diff reviewed, 22/22 tests pass, strict importer replay unchanged and privacy/role-identity checks pass. PR 2036 exact head 874eedfce7 merged on main as 6055b0de03ead7e57f36e28359c8f1ec22d4abd8; GitHub confirms MERGED. Follow-up: existing automatic daily read on 17 Dec; no external wait or corrective task. No YouTube changes or spend.)
 - J6113 done: Verify condition for J6105 (done)
 - J6112 done: HOS 011 separate bounded v07 experiment commission (Completed by J6120 Chief review: exact scope 091861bc merged HOS #1150 at 20843302c68cb3674a9729976743647d9eecfed9 and checked. One zero-credit attempt only via J6115, then different-family J6116 and separate non-producer Chief J6117. Criterion 6 FIX-open; no image or film-stage PASS, generation or spend; all unrelated holds preserved.)
-- J6111 done: Verify condition for J6092 (done)
