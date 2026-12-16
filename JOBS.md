@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6137 | mini | blocked | codex | – | 005 upload · studio · FOH 005: dated reach and referral reassessment on 19 December | J6131,J5235,7765009145 |
 | J6138 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6160 | mini | blocked | claudecode | – | 011 picture · assembly · HOS 011: prepare isolated J6158-S1 successor offline |  |
-| J6163 | mini | blocked | claudecode | – | 011 picture · for claudecode · assembly · HOS 011: correct successor predecessor path validation offline | HOS PR 1160 |
+| J6163 | mini | open (after J6162) | – | – | 011 picture · for claudecode · assembly · HOS 011: correct successor predecessor path validation offline | HOS PR 1160 |
 | J6169 | mini | blocked | codex | – | 137 script · review · HOS 137: shorter Shorts script proposal after exhausted retakes | J6168 |
 | J6171 | mini | open (after J6170) | – | – | 011 picture · assembly · HOS 011: prepare accepted successor wiring offline |  |
 | J6174 | mini | open | – | – | review · Verify condition for J4484 |  |

@@ -570566,13 +570566,13 @@
       "stage": "picture",
       "after": "J6162",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-16T17:15Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-16T16:55Z",
-      "result": "parked for Chief: HOS PR #1161 (draft, head 58faff33) delivers the J6162-ordered offline correction in jobs/reviews/J6158_S1_v02: predecessor_check v02 refuses any linked path component and wrong-type predecessor/successor targets (all 4 J6162 false accepts now STOP), explicit successor_attempt mode, PROPOSED_WIRING.diff runs the second check under the same held lock before sync_playwright (still unapplied, LIVE_AUTHORIZED False). 90 existing + 27 new tests OK, wiring harness 30/30 (clean + 29 mismatches stop before browser), check_all PASS. Needs independent elected-Chief review; no merge, wiring or arming. #1159 and J6115 untouched; no browser/Create/credit/NAS write.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-16T16:55Z",
@@ -570608,26 +570608,17 @@
           "at": "2026-12-16T17:23Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: HOS PR #1161 (draft, head 58faff33) delivers the J6162-ordered offline correction in jobs/reviews/J6158_S1_v02: predecessor_check v02 refuses any linked path component and wrong-type predecessor/successor targets (all 4 J6162 false accepts now STOP), explicit successor_attempt mode, PROPOSED_WIRING.diff runs the second check under the same held lock before sync_playwright (still unapplied, LIVE_AUTHORIZED False). 90 existing + 27 new tests OK, wiring harness 30/30 (clean + 29 mismatches stop before browser), check_all PASS. Needs independent elected-Chief review; no merge, wiring or arming. #1159 and J6115 untouched; no browser/Create/credit/NAS write."
+        },
+        {
+          "at": "2026-12-16T18:30Z",
+          "by": "codex",
+          "what": "reopened: Administrative closure of existing J6170 ACCEPT, now published through J6172: proposal PR1161 and decision PR1164 merged. No new ruling or live authority."
         }
       ],
       "remaining_action": "Parked for independent Chief review of HOS PR #1161",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Fixing the stopped-run safeguards for the anesthesia picture adapter",
-      "progress": {
-        "step": 5,
-        "of": 5,
-        "at": "2026-12-16T17:23Z",
-        "by": "claudecode",
-        "plan": [
-          "Fix predecessor path checks",
-          "Add negative regressions",
-          "Revise proposed wiring",
-          "Offline wiring harness",
-          "Tests, checks, PR"
-        ],
-        "note": "PR #1161 draft: v02 predecessor_check + revised PROPOSED_WIRING.diff + harness 30/30; 117 tests OK; check_all PASS"
-      },
       "taskKeys": [
         "HOS:011"
       ]
