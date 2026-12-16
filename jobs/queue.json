@@ -575187,20 +575187,33 @@
           "at": "2026-12-16T23:37Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T23:38Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J6216 for WW2:019 ccoolnATNbw; read manifest, upload readback, status.json, and UPLOADS.json"
         }
       ],
-      "remaining_action": "Visually verify Altered content=Yes, save B-29 end screen and 18:56 Next card, and record readback PR",
+      "remaining_action": "Inspecting prior Studio receipts, P73 spoken bridge, and checking CDP 9222 under desk-lock studio",
       "due": "2026-12-23T18:00:00Z",
       "kind": "studio",
       "plain": "Finishes P-38 Lightning in Studio with Altered content verification, B-29 end screen and Next card",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-16T23:37Z",
+        "of": 4,
+        "at": "2026-12-16T23:38Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Reload Studio & verify upload/Altered content",
+          "Set End screen (J5072) & 18:56 Next card",
+          "Hard-reload Studio & Data API readback",
+          "Write receipt, update status/UPLOADS & open ww2 PR"
+        ],
+        "note": "Claimed J6216 for WW2:019 ccoolnATNbw; read manifest, upload readback, status.json, and UPLOADS.json"
+      },
+      "taskKeys": [
+        "WW2:019"
+      ]
     },
     {
       "id": "J6217",
