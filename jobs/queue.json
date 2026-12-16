@@ -568359,19 +568359,32 @@
           "at": "2026-12-16T09:28Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T09:28Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Build a disabled correction and prove the account safeguards still reject unsafe inputs",
+      "remaining_action": "building the offline v03 adapter with scroll restoration",
       "kind": "assembly",
       "plain": "Fix and test the account check before the surgery picture experiment",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-16T09:28Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Build v03 adapter + helper",
+          "AST/config/hash evidence",
+          "Run 52 existing + new tests + dry run",
+          "check_all + PR",
+          "Park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
