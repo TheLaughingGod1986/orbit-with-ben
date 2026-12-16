@@ -109,6 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6163 | mini | blocked | claudecode | – | 011 picture · for claudecode · assembly · HOS 011: correct successor predecessor path validation offline | HOS PR 1160 |
 | J6169 | mini | blocked | claudecode | – | 137 script · review · HOS 137: shorter Shorts script proposal after exhausted retakes | J6168 |
 | J6170 | any | claimed | codex | 2026-12-16T20:06Z | 011 picture · chief · HOS 011: independent Chief review of corrected predecessor proposal | https://github.com/TheLaughingGod1986/history-of-science/pull/180#issuecomment-7779574421 |
+| J6171 | mini | open (after J6170) | – | – | 011 picture · assembly · HOS 011: prepare accepted successor wiring offline |  |
 
 Recently finished:
 
