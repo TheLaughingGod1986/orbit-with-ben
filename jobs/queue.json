@@ -1,5 +1,5 @@
 {
-  "next_id": 6143,
+  "next_id": 6145,
   "jobs": [
     {
       "id": "J0001",
@@ -496094,6 +496094,11 @@
           "at": "2026-12-15T19:19Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-15T20:12:15Z"
+        },
+        {
+          "at": "2026-12-16T11:21Z",
+          "by": "relay",
+          "what": "condition verification queued: J6143"
         }
       ],
       "remaining_action": "Obtain independent credited telescope review, verified source placement and Chief registry merge before rendering",
@@ -496118,10 +496123,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET at 19:20Z (J6085): J5999 is done; live PR #2015 is OPEN at unchanged b2d8066997a0550e097c11805f6161c45b48c11b, based on main, with no reviews/comments. J6000 remains open and unclaimed; no review file, review PR or independent ACCEPT found. Main registry still contains v03 only; no credited v05 enrolment or Chief merge. J5999 candidate also requires separately scoped checksum-verified canonical source placement before enrolment. Resume only after exact-head independent non-producer ACCEPT with actual review path/hash, including required bounded moving-video evidence, source placement, and separately reviewed local Chief registry merge. Preserve cumulative three-asset/20-active-minute budget, all master gates, independent final review and Ben watch.",
-        "check_at": "2026-12-15T20:12:15Z",
+        "check_at": "2026-12-16T12:21:29+00:00",
         "last_recheck": "J6085",
         "checked_at": "2026-12-15T19:19:08+00:00",
-        "checked_by": "codex"
+        "checked_by": "codex",
+        "recheck_task": "J6143"
       }
     },
     {
@@ -561084,6 +561090,11 @@
           "at": "2026-12-16T03:19Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-16T09:20:00Z"
+        },
+        {
+          "at": "2026-12-16T11:21Z",
+          "by": "relay",
+          "what": "condition verification queued: J6144"
         }
       ],
       "remaining_action": "Wait for the v06 correction, its independent review and the Chief decision",
@@ -561111,10 +561122,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (claudecode J6099, 03:20Z 16 Dec): J6075 v07 F1-F3 cleanup done, but J6076 independent non-Claude check is still open and unstarted (now routed to gpt-6-astra) and J6077 Chief decision is open and not started. J6058 ruled FIX on v06, not KEEP. No Create or image acceptance authorised; any new still needs its own bounded one-attempt Chief scope. Preserve J6044/J5924 and film holds.",
-        "check_at": "2026-12-16T09:20:00Z",
+        "check_at": "2026-12-16T12:21:29+00:00",
         "last_recheck": "J6099",
         "checked_at": "2026-12-16T03:19:53+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6144"
       },
       "escalated_at": "2026-12-15T14:50Z"
     },
@@ -568591,6 +568603,68 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J6143",
+      "title": "Verify condition for J5302",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5302: NOT MET at 19:20Z (J6085): J5999 is done; live PR #2015 is OPEN at unchanged b2d8066997a0550e097c11805f6161c45b48c11b, based on main, with no reviews/comments. J6000 remains open and unclaimed; no review file, review PR or independent ACCEPT found. Main registry still contains v03 only; no credited v05 enrolment or Chief merge. J5999 candidate also requires separately scoped checksum-verified canonical source placement before enrolment. Resume only after exact-head independent non-producer ACCEPT with actual review path/hash, including required bounded moving-video evidence, source placement, and separately reviewed local Chief registry merge. Preserve cumulative three-asset/20-active-minute budget, all master gates, independent final review and Ben watch.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5302 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-16T11:21Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T11:21Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Obtain independent credited telescope review, verified source placement and Chief registry merge before rendering",
+      "kind": "review",
+      "recheck_of": "J5302",
+      "due": "2026-12-16T12:21:29+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6144",
+      "title": "Verify condition for J6046",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6046: NOT MET (claudecode J6099, 03:20Z 16 Dec): J6075 v07 F1-F3 cleanup done, but J6076 independent non-Claude check is still open and unstarted (now routed to gpt-6-astra) and J6077 Chief decision is open and not started. J6058 ruled FIX on v06, not KEEP. No Create or image acceptance authorised; any new still needs its own bounded one-attempt Chief scope. Preserve J6044/J5924 and film holds.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6046 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-16T11:21Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T11:21Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for the v06 correction, its independent review and the Chief decision",
+      "kind": "review",
+      "recheck_of": "J6046",
+      "due": "2026-12-16T12:21:29+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
