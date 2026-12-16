@@ -111,7 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6117 | any | open (after J6116) | – | – | 011 picture · chief · HOS 011 P3:08b v07 separate non-producer Chief acceptance |  |
 | J6118 | mini | blocked | gemini | – | studio · Field Order History channel totals read 2026-12-16 |  |
 | J6122 | mini | open | – | – | review · Verify condition for J3481 |  |
-| J6123 | mini | open | – | – | review · Verify condition for J5739 |  |
+| J6123 | mini | claimed | claudecode | 2026-12-16T09:07Z | review · Verify condition for J5739 |  |
 | J6124 | mini | claimed | gemini | 2026-12-16T07:48Z | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
 
 Recently finished:
