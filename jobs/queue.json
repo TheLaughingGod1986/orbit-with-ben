@@ -573503,9 +573503,14 @@
           "at": "2026-12-16T21:20Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: Locked read: ledger c245e1ae 801 ev = exact bd63b388 793-ev prefix + 8 releases in order; 207 charges unchanged, 0 active, pending False, liability 0; ai_spend 81/81 1-to-1 (7,720 cr); predecessor_check v03 ok=True under lock"
+        },
+        {
+          "at": "2026-12-16T21:22Z",
+          "by": "claudecode",
+          "what": "step 3 of 3 done: J6180 condition MET; wait --recheck J6194 refused (J6181 is the registered verification task), so parked for Chief with the reopen command"
         }
       ],
-      "remaining_action": "Recording the J6180 hold result for the Chief",
+      "remaining_action": "Parked for Chief: reopen J6180",
       "kind": "review",
       "plain": "Independently check J6191 release receipt and rerun locked predecessor check for J6180",
       "mini_only": true,
@@ -573518,16 +573523,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-16T21:20Z",
+        "at": "2026-12-16T21:22Z",
         "by": "claudecode",
         "plan": [
           "Verify J6191 receipt against locked ledger",
           "Cross-check spend export and rerun predecessor check",
           "Record J6180 hold result"
         ],
-        "note": "Locked read: ledger c245e1ae 801 ev = exact bd63b388 793-ev prefix + 8 releases in order; 207 charges unchanged, 0 activ"
+        "note": "J6180 condition MET; wait --recheck J6194 refused (J6181 is the registered verification task), so parked for Chief with "
       },
       "taskKeys": [
         "HOS:011"
