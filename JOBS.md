@@ -108,6 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6160 | mini | blocked | claudecode | – | 011 picture · assembly · HOS 011: prepare isolated J6158-S1 successor offline |  |
 | J6161 | mini | open | – | – | for claudecode · assembly · GPT 6.3 hearing and watching: upgrade Codex to 0.178.0, let the probe attach media, and blind-test it |  |
 | J6162 | any | claimed | codex | 2026-12-16T18:52Z | 011 picture · for codex · chief · HOS 011: independent Chief review of disabled J6158-S1 adapter | 7778238847 |
+| J6163 | mini | open (after J6162) | – | – | 011 picture · for claudecode · assembly · HOS 011: correct successor predecessor path validation offline | HOS PR 1160 |
 
 Recently finished:
 
