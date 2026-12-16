@@ -534399,6 +534399,11 @@
           "at": "2026-12-16T02:13Z",
           "by": "relay",
           "what": "condition verification queued: J6097"
+        },
+        {
+          "at": "2026-12-16T02:20Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-16T14:00:00Z"
         }
       ],
       "remaining_action": "Wait for independent non-producer acceptance of J5754 still-driver repair (J5748 / HOS PR1060) and reviewed corrected Squire and Simpson v03 starts",
@@ -534424,12 +534429,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "NOT MET, verified 15 Dec 02:1xZ in J5966. Progress since J5874: J5748 Chief ACCEPT (gemini, 14 Dec 13:43Z) of receipt-persistence driver 9822355d via HOS PR1062/1077/1078 merged, so the PR1060 driver acceptance part is satisfied; J5744 Chief ACCEPT P5:04b Simpson v03 KEEP_START_ONLY (HOS PR1082 merged 77c53170, NAS J5744_simpson_cravat_v03 sha 12b2bf4c); J5747 Morton v02 accepted (PR1083). Still missing: an accepted corrected P4:09b Squire start (031b7501 v02 was FIX in PR1061). No queue job commissions a Squire v03/v04 start (newest HOS 011 jobs J5953-J5969 are P4:09a/P3:08b only); NAS 011 has no P4_09b file since J5743 guide v03 + PROMPT_P4_09b_v04 (13 Dec 08:40Z); no Squire commit on HOS origin/main a0663502; PR1056 (J5729 stills) and PR1060 still OPEN draft, 0 reviews. Needs a Chief commission or ruling for the Squire start, then independent acceptance, before J5729 can close. Preserve J5717/J5668/J5669/J5678/J4643/J4644 and Ben watch; no generation, spend or live change.",
-        "check_at": "2026-12-16T03:13:50+00:00",
-        "last_recheck": "J5966",
-        "checked_at": "2026-12-15T02:10:03+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6097"
+        "condition": "NOT MET, verified 16 Dec 02:2xZ in J6097 (prior J5966). Still missing: an accepted corrected P4:09b Squire start (031b7501 v02 was FIX in PR1061). Since J5966: no queue job J5967-J6097 commissions a Squire v03/v04 start (new HOS 011 jobs are P4:09a oak and P3:08b only; J6076/J6077 open on P3:08b); no Squire/P4:09b commit on HOS origin/main 75a70a41 (26 commits since 15 Dec 02:00Z); no P4_09b file on NAS /Volumes/data newer than 15 Dec 02:00Z; PR1056 (J5729 stills) and PR1060 still OPEN draft, 0 reviews. Already satisfied: J5748 driver acceptance (PR1062/1077/1078), J5744 Simpson v03 KEEP_START_ONLY (PR1082), J5747 Morton v02 (PR1083). Needs a Chief commission or ruling for the Squire start, then independent acceptance, before J5729 can close. Preserve J5717/J5668/J5669/J5678/J4643/J4644 and Ben watch; no generation, spend or live change.",
+        "check_at": "2026-12-16T14:00:00Z",
+        "last_recheck": "J6097",
+        "checked_at": "2026-12-16T02:20:57+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-13T08:53Z"
     },
