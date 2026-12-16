@@ -1,5 +1,5 @@
 {
-  "next_id": 6101,
+  "next_id": 6102,
   "jobs": [
     {
       "id": "J0001",
@@ -564931,6 +564931,36 @@
       "recheck_of": "J5792",
       "due": "2026-12-14T14:00:00+00:00",
       "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6101",
+      "title": "Relay: find why two open reviews pinned to Codex were never dispatched while Codex was up and the Mini idle",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Relay fault seen by the Chief (claude) on the 16 Dec 04:41 night sweep. J6000 (open, for codex, kind review, after J5999 done, no hold, since 15 Dec 05:29Z) and J6076 (open, for codex, model gpt-6-astra, kind review, after J6075 done, no hold, since 15 Dec 18:18Z) were never dispatched although codex was up and ready. The Mini reported idle from 03:20Z to 04:46Z (\"Idle: 19 waiting on dates, 1 waiting on Ben\"), and `jobs.py next --agent codex --peek` returned J6000. Both jobs were re-pinned to gemini at 04:46Z, and the relay woke a worker a minute later.\nFind the cause in the Mini's relay log (~/_desk/state/chief) for 15 Dec 05:00Z to 16 Dec 04:50Z: what select_dispatch returned on those passes, and why codex was not woken for J6000/J6076. Candidates: the elected-Chief leader (codex) being kept for Chief duties instead of pinned worker jobs; review-kind jobs whose chain primary is Claude waiting for a cloud Claude marked out; or the model field. Fix it in scripts/chief_relay.py or workflow_state.py with a regression test that fails today: an open job pinned to the elected Chief's own agent, with no hold, is dispatched when that agent is up and no Chief duty is due. Open a PR for the elected Chief's review. No spend; do not re-pin these two jobs back.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-16T04:50Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T04:50Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Read the relay log, find why pinned Codex jobs were skipped, fix with a test",
+      "due": "2026-12-17T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Finds and fixes why the Mac mini sat idle while two checks were waiting for Codex"
     }
   ],
   "focus": [
