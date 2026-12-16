@@ -566311,9 +566311,14 @@
           "at": "2026-12-16T07:04Z",
           "by": "codex",
           "what": "blocked: parked for Chief: J6112 mandatory preflight stop; HOS draft PR 1151 preserves exact adapter diff. Correct _style_refs binding and explicitly authorize resumed offline preparation; no browser, attachment or Create occurred."
+        },
+        {
+          "at": "2026-12-16T07:43Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-16T10:00:00Z"
         }
       ],
-      "remaining_action": "Review the failed offline reference binding before corrected preparation",
+      "remaining_action": "Await corrected offline checks, then a separate Chief decision before generation",
       "for": "codex",
       "kind": "image",
       "plain": "Make one carefully limited surgery picture experiment",
@@ -566332,7 +566337,12 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief review upholds J6126 DECISION.md (HOS PR1152 merged 6f4ff851): keep mandatory STOP; offline-only correction delegated to active J6127. Await J6127 published exact adapter diffs, hashes, 22 AST matches, actual-module 30+11 suites and row-negative tests, then separate Chief preflight authorization before any arming. No live restart, failed-gate waiver or additional Create authorized; all image and film holds preserved.",
+        "check_at": "2026-12-16T10:00:00Z"
+      }
     },
     {
       "id": "J6116",
