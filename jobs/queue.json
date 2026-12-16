@@ -574534,10 +574534,10 @@
       "stage": "picture",
       "after": "J6206",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-16T22:57Z",
+      "eta": "2026-12-17T00:57Z",
       "created_by": "codex",
       "created_at": "2026-12-16T22:33Z",
       "result": "",
@@ -574546,12 +574546,25 @@
           "at": "2026-12-16T22:33Z",
           "by": "codex",
           "what": "added"
+        },
+        {
+          "at": "2026-12-16T22:57Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Prepare and test a disabled correction without generating pictures",
       "kind": "assembly",
       "plain": "Fix the anesthesia picture safety check so incomplete evidence stops the run",
-      "mini_only": true
+      "mini_only": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-16T22:57Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6208",
