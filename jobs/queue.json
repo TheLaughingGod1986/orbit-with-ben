@@ -565588,6 +565588,11 @@
           "at": "2026-12-16T06:21Z",
           "by": "relay",
           "what": "condition verification queued: J6113"
+        },
+        {
+          "at": "2026-12-16T06:23Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-16T12:30:00Z"
         }
       ],
       "remaining_action": "Finish the accepted dispatch fix merge and verify relay deployment after publication is recorded",
@@ -565607,10 +565612,12 @@
         "note": "Decision committed at 040bdec426. Safe merge stopped on moving main; automatic approval rejected retry. Reviewed queue-o"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "J6106 Chief review ACCEPT: decision commit 040bdec426 is now on main via PR 2034 merge 322331fc8041576fa6d1641c2f12e1d21b2d07c9, GitHub verified 05:33:26Z. J6106 returned to Claude Code solely to verify merged state and record publication done; no merge authority delegated. Once that completion is recorded, reopen J6105 for accepted PR 2031 exact 489c3431 merge using current authority/head/base/checks and role identity, then verify relay deployment. J6101 remains held until code merge and deployment verified.",
-        "check_at": "2026-12-16T07:21:57+00:00",
-        "recheck_task": "J6113"
+        "type": "input",
+        "condition": "MET (J6113, 06:23Z): J6106 publication completion recorded done 05:42Z; PR 2034 MERGED 05:33:26Z as 322331fc8041576fa6d1641c2f12e1d21b2d07c9, 040bdec426 is an ancestor of origin/main. PR 2031 still OPEN at exact reviewed head 489c3431b70dd0eb70146f98e7b9dc5c28c93d39, base main, same-repo, not yet on main. Elected Chief to run: jobs.py reopen J6105 --reason \"J6106 publication recorded; proceed with PR 2031 merge at 489c3431 + relay deployment readback\", then re-verify head/base/checks and merge under role identity. J6101 stays held until code merge and deployment verified.",
+        "check_at": "2026-12-16T12:30:00Z",
+        "last_recheck": "J6113",
+        "checked_at": "2026-12-16T06:23:26+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
