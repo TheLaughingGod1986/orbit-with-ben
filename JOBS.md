@@ -107,7 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6108 | mini | open | – | – | 020 thumbs · for codex · thumb · J6103: v02 rebuild of Jupiter and Andromeda thumbnail Bs | PR #2035 |
 | J6109 | mini | open (after J6108) | – | – | 020 thumbs · review · J6103: fresh independent review of Jupiter/Andromeda v02 thumbnail Bs | PR #2035 |
 | J6112 | any | open (after J6077) | – | – | 011 picture · chief · HOS 011 separate bounded v07 experiment commission |  |
-| J6113 | any | open | – | – | review · Verify condition for J6105 |  |
+| J6113 | mini | open | – | – | review · Verify condition for J6105 |  |
 
 Recently finished:
 
