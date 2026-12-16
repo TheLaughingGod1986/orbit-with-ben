@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6160 | mini | blocked | claudecode | – | 011 picture · assembly · HOS 011: prepare isolated J6158-S1 successor offline |  |
 | J6169 | mini | blocked | codex | – | 137 script · review · HOS 137: shorter Shorts script proposal after exhausted retakes | J6168 |
 | J6174 | mini | blocked | gemini | – | review · Verify condition for J4484 |  |
-| J6175 | mini | blocked | codex | – | review · Verify condition for J4678 |  |
+| J6175 | mini | open | – | – | review · Verify condition for J4678 |  |
 | J6176 | mini | blocked | codex | – | review · Verify condition for J4690 |  |
 | J6177 | mini | blocked | claudecode | – | 137 script · for claudecode · review · HOS 137: correct Shorts proposal after J6169 documentary FIX | J6169 |
 | J6180 | mini | blocked | codex | – | 011 picture · chief · HOS 011: decide explicit live commission for accepted J6158-S1 wiring |  |
