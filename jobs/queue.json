@@ -572097,13 +572097,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-16T19:34Z",
-      "eta": "2026-12-16T20:04Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-16T18:39Z",
-      "result": "",
+      "result": "KEEP publication: full three-file diff and existing Chief ruling accepted at ea03e06b60. PR 2057 merged eccda50ef8826430021b13fe094d89567a9755de with studio role identity; included PR 2051 also merged. CI intentionally excludes jobs evidence; 13 privacy tests passed after fixing test import path. J4678 reopened solely for existing Related work, then required 2027-01-13T12:00Z spacing/Buffer wait, due Jan 14 18:00Z; J4761 unchanged. J6175 accepted for verification closeout. No live action or film-stage PASS.",
       "history": [
         {
           "at": "2026-12-16T18:39Z",
@@ -572134,6 +572134,11 @@
           "at": "2026-12-16T19:34Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T19:34Z",
+          "by": "codex",
+          "what": "done: KEEP publication: full three-file diff and existing Chief ruling accepted at ea03e06b60. PR 2057 merged eccda50ef8826430021b13fe094d89567a9755de with studio role identity; included PR 2051 also merged. CI intentionally excludes jobs evidence; 13 privacy tests passed after fixing test import path. J4678 reopened solely for existing Related work, then required 2027-01-13T12:00Z spacing/Buffer wait, due Jan 14 18:00Z; J4761 unchanged. J6175 accepted for verification closeout. No live action or film-stage PASS."
         }
       ],
       "remaining_action": "Privacy-review and publish J6175's commit, then park the PR for merge",
@@ -572155,7 +572160,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "eccda50ef8826430021b13fe094d89567a9755de"
     },
     {
       "id": "J6180",
