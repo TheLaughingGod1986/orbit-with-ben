@@ -557162,16 +557162,21 @@
           "at": "2026-12-16T04:59Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J6000; PR #2015 open at exact head b2d8066997a0550e097c11805f6161c45b48c11b"
+        },
+        {
+          "at": "2026-12-16T05:01Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Read PR #2015 head b2d80669, J5976/J5957/J5961 rulings, BUDGET_LOG.md, and builder diff; flagged run_render credit enable rounding (2.467s vs frame 74 t=2.4667s) for direct ffmpeg verification"
         }
       ],
-      "remaining_action": "Inspecting PR #2015 head b2d80669 and J5976/J5957/J5961 ruling requirements",
+      "remaining_action": "Verifying ESO source hash, canonical digests, builder run_render overlay timing, and all-row floors",
       "for": "gemini",
       "kind": "review",
       "plain": "Checks the corrected telescope footage and credit before rendering",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-16T04:59Z",
+        "at": "2026-12-16T05:01Z",
         "by": "gemini",
         "plan": [
           "Inspect PR 2015 and ruling requirements",
@@ -557180,7 +557185,7 @@
           "Write independent review verdict and evidence",
           "Open review PR and post handoff"
         ],
-        "note": "Claimed J6000; PR #2015 open at exact head b2d8066997a0550e097c11805f6161c45b48c11b"
+        "note": "Read PR #2015 head b2d80669, J5976/J5957/J5961 rulings, BUDGET_LOG.md, and builder diff; flagged run_render credit enabl"
       },
       "taskKeys": [
         "OWB:034"
