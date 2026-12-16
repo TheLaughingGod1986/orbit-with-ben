@@ -566321,9 +566321,14 @@
           "at": "2026-12-16T07:44Z",
           "by": "relay",
           "what": "condition verification queued: J6128"
+        },
+        {
+          "at": "2026-12-16T07:50Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-16T09:00:00Z"
         }
       ],
-      "remaining_action": "Await corrected offline checks, then a separate Chief decision before generation",
+      "remaining_action": "Await separate Chief preflight review and authorization on J6127 / HOS PR #1153 before any arming or generation",
       "for": "codex",
       "kind": "image",
       "plain": "Make one carefully limited surgery picture experiment",
@@ -566345,9 +566350,11 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "Chief review upholds J6126 DECISION.md (HOS PR1152 merged 6f4ff851): keep mandatory STOP; offline-only correction delegated to active J6127. Await J6127 published exact adapter diffs, hashes, 22 AST matches, actual-module 30+11 suites and row-negative tests, then separate Chief preflight authorization before any arming. No live restart, failed-gate waiver or additional Create authorized; all image and film holds preserved.",
-        "check_at": "2026-12-16T08:44:34+00:00",
-        "recheck_task": "J6128"
+        "condition": "J6127 published corrected offline adapter in HOS PR #1153 (c0b8c028f5e1bc14c44a2541c021c400ed9d4015, CI green, LIVE_AUTHORIZED False) and parked for Chief; still awaiting separate Chief preflight review, merge/publication on HOS main, and explicit authorization before any arming or live Create. Keep mandatory STOP and all J6112/J6126 image, review, acceptance, and film holds intact.",
+        "check_at": "2026-12-16T09:00:00Z",
+        "last_recheck": "J6128",
+        "checked_at": "2026-12-16T07:50:27+00:00",
+        "checked_by": "gemini"
       }
     },
     {
