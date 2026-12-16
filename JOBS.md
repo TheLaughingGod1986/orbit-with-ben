@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6077 | any | open (after J6076) | – | – | 011 picture · chief · HOS 011 Chief decision after J6075 documentation cleanup |  |
 | J6092 | mini | blocked | codex | – | studio · First-day check at 6 h: "The Dive Bomber Built to Pull Out Even If Its Pilot Blacked Out" (YR4Hbvg5-iw) |  |
 | J6101 | mini | blocked | codex | – | assembly · Relay: find why two open reviews pinned to Codex were never dispatched while Codex was up and the Mini idle |  |
-| J6103 | mini | claimed | gemini | 2026-12-16T07:24Z | review · Verify condition for J5819 |  |
+| J6103 | mini | blocked | gemini | – | review · Verify condition for J5819 |  |
 | J6105 | any | blocked | codex | – | chief · J6101: decide dispatch fix after independent code review |  |
 | J6106 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6105 via Claude Code after privacy review (040bdec426) |  |
 
