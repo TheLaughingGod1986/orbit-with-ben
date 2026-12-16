@@ -568822,19 +568822,32 @@
           "at": "2026-12-16T12:04Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T12:05Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Read J6000 review (sha dc1a2c27 matches) and J5976 ruling; worktree at b2d80669"
         }
       ],
-      "remaining_action": "Fix the credit timing and test the actual renderer without making a master",
+      "remaining_action": "Refactor run_render credit overlay to frame-exact timing",
       "kind": "assembly",
       "plain": "Fix the telescope credit on the first and last frames of the Pluto Short shot",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-16T12:04Z",
+        "of": 4,
+        "at": "2026-12-16T12:05Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Refactor run_render overlay graph, frame-exact credit",
+          "Regression test on production graph",
+          "Verify digests, 79 tests, frame counts",
+          "Publish PR + park for re-review"
+        ],
+        "note": "Read J6000 review (sha dc1a2c27 matches) and J5976 ruling; worktree at b2d80669"
+      },
+      "taskKeys": [
+        "OWB:034"
+      ]
     },
     {
       "id": "J6146",
