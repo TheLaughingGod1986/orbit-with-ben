@@ -108,7 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6115 | mini | blocked | codex | – | 011 picture · for codex · image · HOS 011 P3:08b v07 one guarded zero-credit experiment |  |
 | J6116 | any | open (after J6115) | – | – | 011 picture · for gemini · qa · HOS 011 P3:08b v07 independent image review |  |
 | J6117 | any | open (after J6116) | – | – | 011 picture · chief · HOS 011 P3:08b v07 separate non-producer Chief acceptance |  |
-| J6129 | mini | open | – | – | review · Verify condition for J6101 |  |
+| J6129 | mini | claimed | claudecode | 2026-12-16T10:16Z | review · Verify condition for J6101 |  |
 | J6130 | mini | open | – | – | for claudecode · assembly · Publish J6115 via Claude Code after privacy review (9cd5e634d6) |  |
 
 Recently finished:
