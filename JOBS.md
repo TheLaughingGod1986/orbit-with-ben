@@ -106,10 +106,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6105 | any | blocked | codex | – | chief · J6101: decide dispatch fix after independent code review |  |
 | J6108 | mini | open | – | – | 020 thumbs · for codex · thumb · J6103: v02 rebuild of Jupiter and Andromeda thumbnail Bs | PR #2035 |
 | J6109 | mini | open (after J6108) | – | – | 020 thumbs · review · J6103: fresh independent review of Jupiter/Andromeda v02 thumbnail Bs | PR #2035 |
-| J6111 | mini | claimed | claudecode | 2026-12-16T08:20Z | review · Verify condition for J6092 |  |
 
 Recently finished:
 
+- J6111 done: Verify condition for J6092 (done)
 - J6110 done: Verify condition for J5924 (done)
 - J6107 done: Verify condition for J6105 (done)
 - J6106 done: Publish J6105 via Claude Code after privacy review (040bdec426) (Publication complete: PR #2034 MERGED 2026-12-16T05:33:26Z (merge 322331fc80); exact reviewed head 040bdec426 is an ancestor of origin/main and jobs/reviews/J6105/REVIEW.md on main matches it byte-for-byte. Privacy review was clean (05:22Z). Deployment and the PR 2031 merge stay with the Chief's J6105 follow-up.)
@@ -119,4 +119,3 @@ Recently finished:
 - J6100 done: Verify condition for J5792 (done)
 - J6099 done: Verify condition for J6046 (done)
 - J6098 done: Studio thread #1775 full (2,500 comments): open new thread issue, update thread.json (Restored studio thread at issue 2029; undelivered J6097 report verified at comment 7757104920. PR 2030 merged as 6f8ace96f0 with green CI and role-identity privacy checks. CLI and board OWB/WW2 routing updated; Cloudflare deployment cd02080b live version dceb9711c2051b03 matches build. Endpoints 200, legacy /board 302, noindex verified. Old issue 1775 remains open. No film or YouTube state changed.)
-- J6097 done: Verify condition for J5729 (done)
