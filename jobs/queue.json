@@ -567219,9 +567219,14 @@
           "at": "2026-12-16T07:50Z",
           "by": "gemini",
           "what": "step 3 of 4 done: Recorded unmet dependency wait on J6115 via --recheck J6128 (next check 2026-12-16T09:00:00Z); J6115 stays blocked awaiting Chief preflight on J6127 / HOS PR #1153."
+        },
+        {
+          "at": "2026-12-16T07:50Z",
+          "by": "gemini",
+          "what": "step 4 of 4 done: Posted J6128 verification report to studio thread; closing J6128."
         }
       ],
-      "remaining_action": "Posting verification report to studio thread and finishing J6128",
+      "remaining_action": "Completing J6128",
       "kind": "review",
       "recheck_of": "J6115",
       "due": "2026-12-16T08:44:34+00:00",
@@ -567235,7 +567240,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
         "at": "2026-12-16T07:50Z",
         "by": "gemini",
@@ -567245,7 +567250,7 @@
           "Update J6115 hold or reopen state and close J6128",
           "Post concise report to studio thread"
         ],
-        "note": "Recorded unmet dependency wait on J6115 via --recheck J6128 (next check 2026-12-16T09:00:00Z); J6115 stays blocked await"
+        "note": "Posted J6128 verification report to studio thread; closing J6128."
       },
       "taskKeys": [
         "HOS:011"
