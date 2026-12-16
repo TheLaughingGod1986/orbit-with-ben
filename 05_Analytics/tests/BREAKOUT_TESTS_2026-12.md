@@ -2,6 +2,16 @@
 
 Ben, 10 Dec 2026: *"Ok let's do some test"*. This came after `05_Analytics/BREAKOUT_CHANNELS_2026-12-10.md`, which found that new faceless channels break out with one repeated title formula and a curiosity or human hook, not a search phrase.
 
+**Plan in force (Ben, 16 Dec 2026, in chat: *"can we remember this plan and not another"*).** For Field Order History these tests are the plan until the Thu 24 Dec readout. No agent proposes or starts another FOH plan before then; the 19 Dec kickstart check (`J5380`) feeds this readout. Recorded in ww2-channel `studio/RULES.md`.
+
+**When the results land (London):**
+- Thu 17 Dec, about 17:10: Stuka 48-hour read (`J5092`).
+- Sat 19 Dec: Torpedoes 7-day read after the relaunch (`J5075`) and Mosquito's first-week views (`J5380`).
+- Mon 21 Dec: Dambusters 48-hour read, if it airs Sat 19 Dec.
+- Tue 22 Dec: Stuka 7-day views.
+- **Thu 24 Dec: Hobart's Funnies 48-hour read and the full readout to Ben (`J5436`).**
+- Later: Dambusters and Hobart's 7-day views (26 and 29 Dec); the storyteller-voice film after the 30 Dec credit reset.
+
 **Question:** do curiosity and human-hook titles, and people-led stories, get our films shown and clicked when search-first titles don't?
 
 **Cost:** £0 beyond credits already on the plans. Dambusters and Hobart's Funnies already have passed narration, so neither needs ElevenLabs credits.
