@@ -112,7 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6206 | mini | claimed | gemini | 2026-12-17T00:41Z | 011 picture · studio · HOS 011 observe Flow activity and virtual-gallery coverage read-only |  |
 | J6207 | mini | open (after J6206) | – | – | 011 picture · assembly · HOS 011 correct activity guard after observed coverage evidence |  |
 | J6208 | mini | open | – | – | 019 edit · for claudecode · assembly · Repair and publish P-38 watch-delivery records after privacy FIX |  |
-| J6209 | mini | open | – | – | review · Verify condition for J5443 |  |
+| J6209 | mini | claimed | claudecode | 2026-12-17T00:49Z | review · Verify condition for J5443 |  |
 
 Recently finished:
 
