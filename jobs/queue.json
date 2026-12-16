@@ -573662,6 +573662,11 @@
           "at": "2026-12-16T21:59Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-17T03:00:00Z"
+        },
+        {
+          "at": "2026-12-16T22:01Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-17T03:00:00Z"
         }
       ],
       "remaining_action": "Wait for the missing safety check and independent review in J6201",
@@ -573685,9 +573690,12 @@
         "HOS:011"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "J6200 ruling: execution readiness FIX; await J6201 offline guard proposal, independent review and separate Chief publication/binding decision. PR1173 unmerged; no live execution.",
-        "check_at": "2026-12-17T03:00:00Z"
+        "type": "input",
+        "condition": "NOT MET (J6199 check 16 Dec 22:05Z): J6200 ruling = execution readiness FIX. J6201 (offline pre-attachment active-generation guard proposal) is open and unclaimed with no output; no independent review and no separate Chief publication/binding decision yet. HOS PR #1173 (head 33d7fbf5) still OPEN, unmerged. No live execution, no Create, no spend.",
+        "check_at": "2026-12-17T03:00:00Z",
+        "last_recheck": "J6199",
+        "checked_at": "2026-12-16T22:01:39+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
