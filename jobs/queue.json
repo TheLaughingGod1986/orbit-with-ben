@@ -572514,25 +572514,30 @@
           "at": "2026-12-16T21:37Z",
           "by": "codex",
           "what": "step 2 of 3 done: Fresh real-lock predecessor check passed: unchanged c245e1ae ledger, 801 events, no pending charge, liability or active reservation; all 18 accepted hashes match; predecessor preserved and successor fresh."
+        },
+        {
+          "at": "2026-12-16T21:40Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: Commission committed at HOS 5564cb68; exact arming-only diff and dependency hashes recorded, all repository checks pass, J6195 execution then J6196 independent image review then J6197 separate acceptance queued."
         }
       ],
-      "remaining_action": "Writing the bounded commission and its execution, image review and acceptance jobs",
+      "remaining_action": "Publish and verify the completed commission decision",
       "kind": "chief",
       "plain": "Decide whether the checked anesthesia picture experiment is ready for its single attempt",
       "taskKeys": [
         "HOS:011"
       ],
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-16T21:37Z",
+        "at": "2026-12-16T21:40Z",
         "by": "codex",
         "plan": [
           "Read accepted wiring and live guards",
           "Check predecessor evidence under writer lock",
           "Record commission decision and follow-up"
         ],
-        "note": "Fresh real-lock predecessor check passed: unchanged c245e1ae ledger, 801 events, no pending charge, liability or active "
+        "note": "Commission committed at HOS 5564cb68; exact arming-only diff and dependency hashes recorded, all repository checks pass,"
       }
     },
     {
