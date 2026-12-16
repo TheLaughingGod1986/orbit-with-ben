@@ -496104,9 +496104,14 @@
           "at": "2026-12-16T11:27Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-16T12:21:29Z"
+        },
+        {
+          "at": "2026-12-16T12:01Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-16T12:21:29Z"
         }
       ],
-      "remaining_action": "Await credit timing correction, independent acceptance, source placement and registry merge",
+      "remaining_action": "Await J6145 credit repair, J6146 independent review and J6147 Chief decision; source placement and registry merge still required",
       "kind": "assembly",
       "plain": "Repairing the ending and number graphic in the Pluto Short",
       "taskKeys": [
@@ -496127,11 +496132,8 @@
       },
       "hold": {
         "type": "input",
-        "condition": "NOT MET (J6143, 16 Dec 11:28Z): J6000 is now done with independent FIX, not ACCEPT. Owner PR2032 OPEN at bad76140adc8922fff490b8da2861ff9e76040da; jobs/reviews/J6000/REVIEW.md SHA256 dc1a2c271d7a8f4203d8430b239333836cd8427dc4c4bd433612643530d9368a verified directly. Candidate PR2015 remains OPEN at b2d8066997a0550e097c11805f6161c45b48c11b. Review found run_render omits ESO/B. Tafreshi on frames 74 and 140: 65/67 credited. Needs bounded frame-exact overlay correction and regression proving all 67 credited with adjacent frames clean, then independent exact-head ACCEPT. Review reports moving-video evidence passed; this verifier claims no motion perception. Canonical source placement with verified SHA256 and separately reviewed Chief registry merge remain required; registry contains v03 only. No new corrective queue task found. Preserve cumulative budget, all master gates, independent final review and Ben watch; no render release.",
-        "check_at": "2026-12-16T12:21:29Z",
-        "last_recheck": "J6143",
-        "checked_at": "2026-12-16T11:27:13+00:00",
-        "checked_by": "codex"
+        "condition": "NOT MET (J6143, 16 Dec 11:28Z): J6000 is now done with independent FIX, not ACCEPT. Owner PR2032 OPEN at bad76140adc8922fff490b8da2861ff9e76040da; jobs/reviews/J6000/REVIEW.md SHA256 dc1a2c271d7a8f4203d8430b239333836cd8427dc4c4bd433612643530d9368a verified directly. Candidate PR2015 remains OPEN at b2d8066997a0550e097c11805f6161c45b48c11b. Review found run_render omits ESO/B. Tafreshi on frames 74 and 140: 65/67 credited. Needs bounded frame-exact overlay correction and regression proving all 67 credited with adjacent frames clean, then independent exact-head ACCEPT. Review reports moving-video evidence passed; this verifier claims no motion perception. Canonical source placement with verified SHA256 and separately reviewed Chief registry merge remain required; registry contains v03 only. Chief scoping completed 16 Dec: J6145 owns bounded frame-exact correction, J6146 the independent non-producer re-review, and J6147 the separate Chief disposition and scoping of canonical source placement/registry prerequisites. These jobs release nothing themselves. Preserve cumulative budget, all master gates, independent final review and Ben watch; no render release.",
+        "check_at": "2026-12-16T12:21:29Z"
       }
     },
     {
