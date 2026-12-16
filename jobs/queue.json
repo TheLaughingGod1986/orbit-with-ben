@@ -573227,10 +573227,10 @@
       "stage": "picture",
       "after": "J6190",
       "eta_min": 25,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-16T21:08Z",
+      "eta": "2026-12-16T21:33Z",
       "created_by": "codex",
       "created_at": "2026-12-16T21:00Z",
       "result": "",
@@ -573239,12 +573239,25 @@
           "at": "2026-12-16T21:00Z",
           "by": "codex",
           "what": "added"
+        },
+        {
+          "at": "2026-12-16T21:08Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Cross-checking all charged takes before any guarded reservation release",
       "kind": "assembly",
       "plain": "Check the recorded picture spending and close the eight exhausted reservations",
-      "mini_only": true
+      "mini_only": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-16T21:08Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6192",
