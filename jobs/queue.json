@@ -573006,20 +573006,32 @@
           "at": "2026-12-16T20:18Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T20:19Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Sanitize J3739 publication log before Chief merge",
+      "remaining_action": "Clean personal paths from the History of Science Shorts check log and hand back to Chief",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Remove personal paths from the Accidental Inventions voiceover evidence",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-16T20:18Z",
+        "of": 4,
+        "at": "2026-12-16T20:19Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read the PR and the log",
+          "Clean the paths and check the diff",
+          "Push and check CI",
+          "Ledger rows and hand back to Chief"
+        ]
+      },
+      "taskKeys": [
+        "HOS:007"
+      ]
     }
   ],
   "focus": [
