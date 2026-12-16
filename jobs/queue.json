@@ -570200,9 +570200,14 @@
           "at": "2026-12-16T17:01Z",
           "by": "relay",
           "what": "condition verification queued: J6164"
+        },
+        {
+          "at": "2026-12-16T17:08Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-19T17:00:00Z"
         }
       ],
-      "remaining_action": "Wait for corrected offline predecessor safeguards and independent review",
+      "remaining_action": "Wait for J6163 corrected offline predecessor safeguards and separate independent Chief acceptance",
       "kind": "assembly",
       "plain": "Prepare a separate surgery picture attempt without generating anything",
       "progress": {
@@ -570224,9 +570229,11 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "J6162 FIX: disabled predecessor proposal requires J6163 correction and separate independent Chief acceptance; no live commission. HOS PR 1159 remains draft; J6115 permanently STOP-held.",
-        "check_at": "2026-12-16T18:01:10+00:00",
-        "recheck_task": "J6164"
+        "condition": "J6162 FIX (HOS PR #1160 merged dc45bdf4): disabled predecessor proposal requires J6163 correction (currently open/unclaimed, no HOS PR/branch yet) and separate independent Chief acceptance; no live commission. HOS PR #1159 remains draft at 9c0e7f89; J6115 permanently STOP-held.",
+        "check_at": "2026-12-19T17:00:00Z",
+        "last_recheck": "J6164",
+        "checked_at": "2026-12-16T17:08:07+00:00",
+        "checked_by": "gemini"
       }
     },
     {
