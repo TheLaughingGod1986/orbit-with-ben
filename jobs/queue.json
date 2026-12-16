@@ -566310,13 +566310,13 @@
       "stage": "picture",
       "after": "J6112",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-16T06:59Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-16T06:39Z",
-      "result": "parked for Chief: J6112 mandatory preflight stop; HOS draft PR 1151 preserves exact adapter diff. Correct _style_refs binding and explicitly authorize resumed offline preparation; no browser, attachment or Create occurred.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-16T06:39Z",
@@ -566362,36 +566362,20 @@
           "at": "2026-12-16T07:50Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-16T09:00:00Z"
+        },
+        {
+          "at": "2026-12-16T08:03Z",
+          "by": "codex",
+          "what": "reopened: Dependency VERIFIED: corrected offline adapter PR1153 is merged 6c6e6d10 and separate Chief ruling PR1154 is merged c18f10b9. Follow jobs/reviews/J6127/CHIEF_DECISION.md on HOS main in full: accepted source d4fb2d61, publish only permitted execution-copy arming diff/hash, fresh attempt/accounting checks, original J6112 one Create TOTAL and zero retries/credits. No expansion; J6116/J6117 review and acceptance dependencies remain."
         }
       ],
       "remaining_action": "Await separate Chief preflight review and authorization on J6127 / HOS PR #1153 before any arming or generation",
       "for": "codex",
       "kind": "image",
       "plain": "Make one carefully limited surgery picture experiment",
-      "progress": {
-        "step": 1,
-        "of": 4,
-        "at": "2026-12-16T07:04Z",
-        "by": "codex",
-        "plan": [
-          "Check frozen scope and driver",
-          "Adapt and publish offline checks",
-          "Run one guarded experiment",
-          "Publish evidence and hand off review"
-        ],
-        "note": "Disabled adapter and exact STOP evidence published as HOS draft PR 1151, head 25982a39. No live attempt; remaining produ"
-      },
       "taskKeys": [
         "HOS:011"
-      ],
-      "hold": {
-        "type": "dependency",
-        "condition": "J6127 published corrected offline adapter in HOS PR #1153 (c0b8c028f5e1bc14c44a2541c021c400ed9d4015, CI green, LIVE_AUTHORIZED False) and parked for Chief; still awaiting separate Chief preflight review, merge/publication on HOS main, and explicit authorization before any arming or live Create. Keep mandatory STOP and all J6112/J6126 image, review, acceptance, and film holds intact.",
-        "check_at": "2026-12-16T09:00:00Z",
-        "last_recheck": "J6128",
-        "checked_at": "2026-12-16T07:50:27+00:00",
-        "checked_by": "gemini"
-      }
+      ]
     },
     {
       "id": "J6116",
