@@ -568836,15 +568836,20 @@
           "at": "2026-12-16T12:09Z",
           "by": "claudecode",
           "what": "step 2 of 4 done: run_render now uses shared overlay_filtergraph/master_mux_cmd; credit = 30fps loop + between(n,74,140). New regression test_credit_overlay.py 5/5 OK on actual production mux command"
+        },
+        {
+          "at": "2026-12-16T12:14Z",
+          "by": "claudecode",
+          "what": "step 4 of 4 done: PR #2015 head 464a6b8c: 67/67 credit, 84/84 tests, digests unchanged"
         }
       ],
-      "remaining_action": "Negative control, prepare-enrollment digests, 79 tests, then PR",
+      "remaining_action": "Done; awaiting independent re-review",
       "kind": "assembly",
       "plain": "Fix the telescope credit on the first and last frames of the Pluto Short shot",
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-16T12:09Z",
+        "at": "2026-12-16T12:14Z",
         "by": "claudecode",
         "plan": [
           "Refactor run_render overlay graph, frame-exact credit",
@@ -568852,7 +568857,7 @@
           "Verify digests, 79 tests, frame counts",
           "Publish PR + park for re-review"
         ],
-        "note": "run_render now uses shared overlay_filtergraph/master_mux_cmd; credit = 30fps loop + between(n,74,140). New regression t"
+        "note": "PR #2015 head 464a6b8c: 67/67 credit, 84/84 tests, digests unchanged"
       },
       "taskKeys": [
         "OWB:034"
