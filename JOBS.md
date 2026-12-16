@@ -107,6 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6103 | mini | claimed | claudecode | 2026-12-16T07:45Z | for claudecode · review · `mini-claude-opus-5-5` · Verify condition for J5819 |  |
 | J6105 | any | blocked | codex | – | chief · J6101: decide dispatch fix after independent code review |  |
 | J6108 | mini | open | – | – | 020 thumbs · for codex · thumb · J6103: v02 rebuild of Jupiter and Andromeda thumbnail Bs | PR #2035 |
+| J6109 | mini | open (after J6108) | – | – | 020 thumbs · review · J6103: fresh independent review of Jupiter/Andromeda v02 thumbnail Bs | PR #2035 |
 
 Recently finished:
 
