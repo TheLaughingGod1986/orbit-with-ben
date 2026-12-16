@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537, J6141.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -107,11 +107,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6137 | mini | blocked | codex | – | 005 upload · studio · FOH 005: dated reach and referral reassessment on 19 December | J6131,J5235,7765009145 |
 | J6138 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6140 | mini | blocked | claudecode | – | 011 picture · assembly · HOS 011: offline scroll restoration fix after J6132 diagnosis |  |
-| J6141 | mini | claimed | codex | 2026-12-16T12:31Z | chief · J6139 evidence: resolve empty PR check rollup and merge review record |  |
 
 Recently finished:
 
 - J6142 done: Verify condition for J6115 (done)
+- J6141 done: J6139 evidence: resolve empty PR check rollup and merge review record (Completed: evidence PR 2040 and tested guard fix PR 2041 are merged on main; full Rules check run 49776378710 successful, 32 focused regressions and privacy tests passed. No deployment, real pairing link, approval tick or spend.)
 - J6139 done: Board: the 'Link this phone' page must not hang on 'One moment' (timeout and Try again) (Chief KEEP; PR 2039 merged c4e29f2ea2ec723454a7c422a5600f9aa506f512 and production deployed 7cb9ef05. Both hosts: 200/noindex on five paths each; pairing script parses; real Chrome check uses locally intercepted POST and has no script errors. 72 focused tests OK (4 skipped); 9 worktree-lock retests OK with process access. No real links, ticks or store writes; zero spend. Review/evidence published in PR 2040; documentation CI requested for guarded merge. Functional work complete; existing unused link can be reopened.)
 - J6136 done: Verify condition for J2537 (done)
 - J6135 done: Verify condition for J6115 (done)
@@ -120,4 +120,3 @@ Recently finished:
 - J6132 done: HOS 011: diagnose J6115 pre-attachment account verification stop (Chief ruling: ACCEPT diagnostic evidence only. HOS PR1156 exact head c8a7ac880dc4bf78d245195fa83499f9fcb1dad5 merged bfa5dd0521f3bfc96fea643fa44490607c043de2, GitHub MERGED verified; required tests/no-media/no-desk-close green, role-identity privacy merge clean. Four evidence hashes and unchanged stopped attempt/log independently checked. Reproduced scroll-hidden header explains missing identity despite visible entitlement; historical failure DOM was not captured, so retain that uncertainty. Diagnostic observed signed-in required Ultra account: no Ben login required. Choose Option A only: J6140 after J6132 commissions disabled versioned adapter, restored scroll/header visibility and targeted offline tests, with pinned shared base and account guards unchanged. Option B not commissioned. J6115 stays STOP-held pending J6140 accepted/merged plus separate explicit Chief recommission; existing 2026-12-16T12:00:00Z verification retained. Never rerun/reset armed copy. J6116/J6117 and criterion 6 FIX-open unchanged. No image acceptance, stage PASS, attachment, Create, retry or spend. User explicit priority resolved pacing-only closure barrier; no unrelated holds touched.)
 - J6131 done: FOH 005: correct post-swap evidence and referral attribution for J5235 (KEEP corrected evidence. Ruling 17e5898fa9 / 7765009145; OWB 2038 merged 5980939abb, FOH 497 merged 3f40af2. Follow-up J6137 at 19 Dec 10:00Z. Predictions 20/39 inconclusive; seven unitemized sources unknown; no live changes.)
 - J6130 done: Publish J6115 via Claude Code after privacy review (9cd5e634d6) (Chief ruling: ACCEPT failure-evidence publication only. HOS PR1155 head 9cd5e634d64e4de5f3e1fc30f1c2e8cf0a8a71db merged at 703a64264d06054c498b31e501593823758838ef; GitHub MERGED verified. Required CI green, role-identity safe merge privacy checks clean. Independently verified 21 hashes, sole arming-constant diff, 22 protected AST definitions, preserved local attempt byte match and empty output. Pre-attachment account-check STOP: zero images, Creates and credits. Recorded 52 tests apply to disabled preflight, not a new armed-copy run. J6115 remains held on J6132 diagnostic and separate elected-Chief decision, check 2026-12-16T12:00:00Z. J6132 immediately open, Gemini-first, max 20 minutes read-only account diagnosis; no guard edits, login, retry, attachment, Create or spend. J6116/J6117 and criterion 6 FIX-open preserved. No stage PASS or recommission. User explicit J6130 priority applied to clear pacing-only closure barrier; no unrelated hold reopened.)
-- J6129 done: Verify condition for J6101 (done)
