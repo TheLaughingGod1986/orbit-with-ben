@@ -106,11 +106,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6092 | mini | blocked | codex | – | studio · First-day check at 6 h: "The Dive Bomber Built to Pull Out Even If Its Pilot Blacked Out" (YR4Hbvg5-iw) |  |
 | J6101 | mini | blocked | codex | – | assembly · Relay: find why two open reviews pinned to Codex were never dispatched while Codex was up and the Mini idle |  |
 | J6103 | mini | open | – | – | review · Verify condition for J5819 |  |
-| J6104 | any | claimed | claudecode | 2026-12-16T07:11Z | for claudecode · review · `mini-claude-opus-5-5` · J6101: independent advisory review of pinned-review dispatch fix |  |
 | J6105 | any | open (after J6104) | – | – | chief · J6101: decide dispatch fix after independent code review |  |
 
 Recently finished:
 
+- J6104 done: J6101: independent advisory review of pinned-review dispatch fix (done)
 - J6102 done: Verify condition for J5678 (done)
 - J6100 done: Verify condition for J5792 (done)
 - J6099 done: Verify condition for J6046 (done)
@@ -120,4 +120,3 @@ Recently finished:
 - J6095 done: Verify condition for J5435 (J5435 condition still UNMET at 00:55Z 16 Dec: vidIQ title score (<=10 cr, new vs current) still not recorded (OWB main BREAKOUT_TESTS_2026-12.md lines 31 and 75 still say pending Claude cloud 0/10 cr; nothing on OWB #1775 or HOS #694/#180; vidIQ MCP unavailable on macbook-2/Mini; Claude cloud out until 16 Dec 04:41Z). HOS PR #1025 (8f90c031) still OPEN, 1 commit, 0 reviews/comments, CONFLICTING/DIRTY against HOS main (75a70a41; PR #1027 merged surgery_long_description_v02.txt; 011 air Thu 24 Dec, Ben watch Tue 22 Dec 18:00, not uploaded). J5435 hold updated via wait --type input --recheck J6095 (last_recheck J6095), next check 2026-12-16T07:00:00Z; report posted OWB #1775 comment 7755143869. No repo files changed outside queue.json (no code PR needed); no live video changed; £0, 0 cr.)
 - J6094 done: Verify condition for J6092 (done)
 - J6093 done: Verify condition for J5717 (done)
-- J6091 done: Verify condition for J5989 (Condition NOT MET. Live proposal PR1131 and independent FIX PR1132 unchanged; no superseding acceptance in PR comments/reviews or current paginated owner thread/desk discussions. Updated J5989 hold using --recheck J6091; next check 2026-12-16T01:00:00Z after recorded Claude return. Producer-independence ruling preserved; J5926 STOPPED, J4659 held, J5996 unchanged. Verification only; no acceptance, merge, copy, NAS mutation, spend or live action.)
