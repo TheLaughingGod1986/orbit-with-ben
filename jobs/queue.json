@@ -570128,15 +570128,20 @@
           "at": "2026-12-16T16:32Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-16T16:33Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: Successor adapter built: bindings only; helper byte-identical; existing 30/11/11/15 tests pass on the actual module"
         }
       ],
-      "remaining_action": "Reading J6140 adapter and J6158 bindings",
+      "remaining_action": "Writing disabled predecessor-check proposal and tests",
       "kind": "assembly",
       "plain": "Prepare a separate surgery picture attempt without generating anything",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-16T16:32Z",
+        "at": "2026-12-16T16:33Z",
         "by": "claudecode",
         "plan": [
           "Read J6140 adapter + J6158 decision",
@@ -570144,7 +570149,8 @@
           "Predecessor-check spec + tests",
           "Run tests, dry run, check_all",
           "PR and park for Chief"
-        ]
+        ],
+        "note": "Successor adapter built: bindings only; helper byte-identical; existing 30/11/11/15 tests pass on the actual module"
       },
       "taskKeys": [
         "HOS:011"
