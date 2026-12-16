@@ -108,11 +108,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6115 | mini | blocked | codex | – | 011 picture · for codex · image · HOS 011 P3:08b v07 one guarded zero-credit experiment |  |
 | J6116 | any | open (after J6115) | – | – | 011 picture · for gemini · qa · HOS 011 P3:08b v07 independent image review |  |
 | J6117 | any | open (after J6116) | – | – | 011 picture · chief · HOS 011 P3:08b v07 separate non-producer Chief acceptance |  |
-| J6129 | mini | claimed | claudecode | 2026-12-16T10:16Z | review · Verify condition for J6101 |  |
 | J6130 | mini | open | – | – | for claudecode · assembly · Publish J6115 via Claude Code after privacy review (9cd5e634d6) |  |
 
 Recently finished:
 
+- J6129 done: Verify condition for J6101 (done)
 - J6128 done: Verify condition for J6115 (Condition UNMET for J6115: J6126 DECISION.md is merged (HOS PR #1152 @ 6f4ff851) and J6127 parked for Chief with HOS PR #1153 @ c0b8c028 (CI green, LIVE_AUTHORIZED False), but PR #1153 is still OPEN/unmerged with 0 reviews and separate Chief preflight authorization has not occurred. Kept J6115 blocked and updated its dependency hold via --recheck J6128 (next check 2026-12-16T09:00:00Z). No live execution, merge, spend, or hold waiver.)
 - J6127 done: HOS 011 corrected J6115 offline preparation only (ACCEPT offline preparation: HOS PR1153 merged 6c6e6d10; separate Chief ruling PR1154 merged c18f10b9, jobs/reviews/J6127/CHIEF_DECISION.md. Independent 30+11+11 tests, 16 hashes, 22 protected definitions pass. Follow-up J6115 may resume only original J6112 single zero-credit attempt after exact execution-copy diff/hash publication and fresh live preflight. J6116/J6117 and all image/film/watch holds preserved; no live work in review.)
 - J6126 done: Chief decision on J6115 offline reference-binding stop (Chief decision published and merged HOS PR1152 at 6f4ff851; actual hash/22-definition checks and repo checks passed; offline-only correction J6127 queued, original J6115 held. HOS desk report posted.)
@@ -122,4 +122,3 @@ Recently finished:
 - J6122 done: Verify condition for J3481 (J3481 condition still UNVERIFIED: no vidIQ tool on the Mini (no MCP servers; none in Codex/Gemini config or this session). Last proven reading J5412 (10 Dec): all keywords <750/month vs 10000 required. J3481 kept blocked; next verification 2026-12-16T13:15Z (6 h retry). Needs a vidIQ-capable worker.)
 - J6121 done: Verify condition for J5989 (done)
 - J6120 done: Publish J6112 via Claude Code after privacy review (091861bc62) (Chief KEEP: whole exact-head 091861bc scope/privacy reviewed; current accepted driver hash and 13 AST bindings verified; required CI green. HOS PR #1150 merged as 20843302c68cb3674a9729976743647d9eecfed9 with safe_pr_merge, zero privacy matches; GitHub MERGED verified. Original J6112 may close after this ruling. Follow-up: J6115 after J6112, independent different-family J6116 after J6115, non-producer Chief J6117 after J6116. Criterion 6 FIX-open; film/watch/VO/window/live holds preserved. No generation or spend.)
-- J6119 done: Verify condition for J6112 (J6112 publication condition MET via J6120 (HOS PR #1150, head 091861bc, CLEAN, checks green); recorded wait --type input --recheck J6119 PART MET; UNMET: Chief merge of #1150 then done J6112.)
