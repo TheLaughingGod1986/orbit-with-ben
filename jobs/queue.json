@@ -566340,16 +566340,21 @@
           "at": "2026-12-16T06:45Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Verified CDP 9222 Studio tab holds CHANNEL_ID UCu94mInMFosxu3W0H6jlI6Q (Field Order History); 9223=OWB, 9224/9460=HOS untouched"
+        },
+        {
+          "at": "2026-12-16T06:46Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Read FOH Studio Analytics Overview Lifetime (18 Nov-14 Dec 2026) at 2026-12-16T06:45:43Z: Total subscribers=2 (+2), Watch time (hours)=20.5; verified CHANNEL_ID UCu94mInMFosxu3W0H6jlI6Q and restored dashboard tab"
         }
       ],
-      "remaining_action": "Reading Lifetime total subscribers and watch time (hours) from Field Order History Studio Analytics Overview on CDP 9222",
+      "remaining_action": "Importing Lifetime totals (subscribers: 2, watchHours: 20.5) in a clean worktree and opening PR",
       "due": "2026-12-16T06:40:56Z",
       "kind": "studio",
       "plain": "Read Field Order History’s subscribers and watch hours so the board stays current",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-16T06:45Z",
+        "at": "2026-12-16T06:46Z",
         "by": "gemini",
         "plan": [
           "Inspect Studio config and tab",
@@ -566357,7 +566362,7 @@
           "Run strict dated importer and commit",
           "Post report and finish J6118"
         ],
-        "note": "Verified CDP 9222 Studio tab holds CHANNEL_ID UCu94mInMFosxu3W0H6jlI6Q (Field Order History); 9223=OWB, 9224/9460=HOS un"
+        "note": "Read FOH Studio Analytics Overview Lifetime (18 Nov-14 Dec 2026) at 2026-12-16T06:45:43Z: Total subscribers=2 (+2), Watc"
       }
     },
     {
