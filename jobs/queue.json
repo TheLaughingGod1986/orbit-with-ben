@@ -572133,9 +572133,14 @@
           "at": "2026-12-16T19:04Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-16T19:05Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: Read-only ledger read 19:10Z: account.jsonl 793 lines sha bd63b388, unchanged since 2026-12-14T11:32Z; all 8 HOS013 reservations still active; no reconciliation job queued"
         }
       ],
-      "remaining_action": "Reading J6180 and its hold evidence",
+      "remaining_action": "Recording the unmet hold on J6180",
       "kind": "review",
       "recheck_of": "J6180",
       "due": "2026-12-16T19:58:16+00:00",
@@ -572149,15 +572154,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-16T19:04Z",
+        "at": "2026-12-16T19:05Z",
         "by": "claudecode",
         "plan": [
           "Read J6180 + evidence",
           "Check reservation ledger",
           "Record recheck + finish"
-        ]
+        ],
+        "note": "Read-only ledger read 19:10Z: account.jsonl 793 lines sha bd63b388, unchanged since 2026-12-14T11:32Z; all 8 HOS013 rese"
       }
     }
   ],
