@@ -95,7 +95,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5989 | mini | blocked | codex | – | for codex · assembly · J5988: revise J5983 sweep proposal for paired provenance metadata | https://github.com/TheLaughingGod1986/history-of-science/pull/1122 |
 | J5996 | mini | open (after J5989) | – | – | for gemini · review · Archive sweep: independent review of the unified paired-provenance proposal (after the Chief's FIX decision) |  |
 | J6025 | cloud | open | – | – | 011 topic · review · WW2 011 Mustang: record overdue topic and lane re-score | J6023 |
-| J6026 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
+| J6026 | mini | open | – | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6033 | mini | open (after J3739) | – | – | for gemini · review · Accidental Inventions Shorts: independent listen to the retaken voice-overs (length 16-19 s) |  |
 | J6044 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 P3:08b v05: one guarded zero-credit start still | HOS PR 1138 / J6042 |
 | J6046 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 P3:08b v05: separately scoped guarded still after pre-Create abort | J6045 / OWB PR 2023 / HOS PR 1139 |
@@ -110,6 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6117 | any | open (after J6116) | – | – | 011 picture · chief · HOS 011 P3:08b v07 separate non-producer Chief acceptance |  |
 | J6131 | mini | blocked | gemini | – | 005 upload · studio · FOH 005: correct post-swap evidence and referral attribution for J5235 | J5235,OWB#2038,J6062,J5380 |
 | J6132 | mini | blocked | gemini | – | 011 picture · studio · HOS 011: diagnose J6115 pre-attachment account verification stop |  |
+| J6136 | any | open | – | – | review · Verify condition for J2537 |  |
 
 Recently finished:
 
