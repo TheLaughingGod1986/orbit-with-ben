@@ -566026,13 +566026,13 @@
       "stage": "picture",
       "after": "J6077",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-16T06:35Z",
-      "eta": "2026-12-16T08:35Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-16T06:21Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J6112-wt codex/J6112-experiment-scope",
       "history": [
         {
           "at": "2026-12-16T06:21Z",
@@ -566063,6 +566063,11 @@
           "at": "2026-12-16T06:40Z",
           "by": "codex",
           "what": "step 3 of 3 done: Scope and validation complete locally at 091861bc; HOS checks pass. Attempt J6115 and independent review J6116 queued; separate acceptance queued. Push refused; ready for prescribed Claude Code publication."
+        },
+        {
+          "at": "2026-12-16T06:40Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J6112-wt codex/J6112-experiment-scope"
         }
       ],
       "remaining_action": "Publish the completed scope through Claude Code, then have Chief check it",
@@ -566083,7 +566088,12 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6112-wt codex/J6112-experiment-scope",
+        "check_at": "2026-12-16T12:40:46+00:00"
+      }
     },
     {
       "id": "J6113",
