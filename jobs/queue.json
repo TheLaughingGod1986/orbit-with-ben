@@ -420041,16 +420041,21 @@
           "at": "2026-12-16T20:07Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Fresh hard-reload Studio readback of parent 7WOH8YGkPgU (VIDEO_PRIVACY_PUBLIC, T045 active) and Short NTVD6GWjVrU (VIDEO_PRIVACY_PRIVATE, scheduled 1799407800 / 2027-01-08T11:30:00Z, Related None, description SHA-256 matches PACKAGE_MANIFEST.json verbatim, no hand edits)."
+        },
+        {
+          "at": "2026-12-16T20:08Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Related video 7WOH8YGkPgU saved on NTVD6GWjVrU (metadata_update HTTP 200 at 20:07:45Z), verified on fresh hard reload (serverAt 20:07:55Z, targetExternalVideoId=7WOH8YGkPgU), and confirmed unchanged via post-edit API read at 20:08:07Z."
         }
       ],
-      "remaining_action": "Set Related video to 7WOH8YGkPgU on NTVD6GWjVrU, save, hard-reload verify, and post-edit API check",
+      "remaining_action": "Create clean worktree, update UPLOADS.json, write sanitized J4484 RECEIPT.json and STUDIO_RECEIPT.md, and open PR",
       "kind": "studio",
       "plain": "Link Why Did Mars Freeze to the full planet film once it is public",
       "mini_only": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-16T20:07Z",
+        "at": "2026-12-16T20:08Z",
         "by": "gemini",
         "plan": [
           "Verify parent long public via API",
@@ -420059,7 +420064,7 @@
           "Commit UPLOADS.json and readback PR",
           "Confirm Buffer and post thread report"
         ],
-        "note": "Fresh hard-reload Studio readback of parent 7WOH8YGkPgU (VIDEO_PRIVACY_PUBLIC, T045 active) and Short NTVD6GWjVrU (VIDEO"
+        "note": "Related video 7WOH8YGkPgU saved on NTVD6GWjVrU (metadata_update HTTP 200 at 20:07:45Z), verified on fresh hard reload (s"
       },
       "taskKeys": [
         "OWB:064"
