@@ -439901,13 +439901,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-16T19:38Z",
-      "eta": "2026-12-16T21:38Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-03T23:45Z",
-      "result": "",
+      "result": "Waiting for: Related LE2AFNPMdGQ->7WOH8YGkPgU saved & hard-reload verified (PR #2061 open for Chief merge). Pre-air Rule 35 & Buffer check per J4759/J6179 waits until 2027-01-13T12:00:00Z (due 2027-01-14T18:00:00Z): verify actual Pluto Short Eb3FWvyzLys airing on 13 Jan, real preceding Shorts sequence, mature Uranus hf4CslHYX_M (>=48h, >=100 views, >=32.5% or two actual qualifying buffers), registration and normal 7-day Buffer mirror state. No spacing PASS claimed.",
       "history": [
         {
           "at": "2026-12-03T23:45Z",
@@ -439973,9 +439973,19 @@
           "at": "2026-12-16T19:54Z",
           "by": "gemini",
           "what": "step 4 of 5 done: Opened PR #2061 (commit 1ef299a717) with UPLOADS.json relatedStatus=set and sanitized J4678 Studio/API receipt; 5/5 privacy tests pass"
+        },
+        {
+          "at": "2026-12-16T19:55Z",
+          "by": "gemini",
+          "what": "blocked: Waiting for: Related LE2AFNPMdGQ->7WOH8YGkPgU saved & hard-reload verified (PR #2061 open for Chief merge). Pre-air Rule 35 & Buffer check per J4759/J6179 waits until 2027-01-13T12:00:00Z (due 2027-01-14T18:00:00Z): verify actual Pluto Short Eb3FWvyzLys airing on 13 Jan, real preceding Shorts sequence, mature Uranus hf4CslHYX_M (>=48h, >=100 views, >=32.5% or two actual qualifying buffers), registration and normal 7-day Buffer mirror state. No spacing PASS claimed."
+        },
+        {
+          "at": "2026-12-16T19:55Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2027-01-13T12:00:00Z"
         }
       ],
-      "remaining_action": "Retain typed input wait to 2027-01-13T12:00:00Z and post studio thread report",
+      "remaining_action": "At 2027-01-13T12:00:00Z (due 2027-01-14T18:00:00Z), verify actual Pluto Eb3FWvyzLys airing, real preceding sequence, mature Uranus hf4CslHYX_M (>=48h/100 views/32.5% or two real buffers), registration and normal Buffer mirror; Chief review/merge PR #2061 for completed Related link.",
       "due": "2027-01-14T18:00:00Z",
       "kind": "studio",
       "plain": "Link the Mercury ice Short to its full film and check its release spacing.",
@@ -439995,7 +440005,12 @@
       },
       "taskKeys": [
         "OWB:064"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "Related LE2AFNPMdGQ->7WOH8YGkPgU saved & hard-reload verified (PR #2061 open for Chief merge). Pre-air Rule 35 & Buffer check per J4759/J6179 waits until 2027-01-13T12:00:00Z (due 2027-01-14T18:00:00Z): verify actual Pluto Short Eb3FWvyzLys airing on 13 Jan, real preceding Shorts sequence, mature Uranus hf4CslHYX_M (>=48h, >=100 views, >=32.5% or two actual qualifying buffers), registration and normal 7-day Buffer mirror state. No spacing PASS claimed.",
+        "check_at": "2027-01-13T12:00:00Z"
+      }
     },
     {
       "id": "J4679",
