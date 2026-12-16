@@ -573657,9 +573657,14 @@
           "at": "2026-12-16T21:49Z",
           "by": "relay",
           "what": "condition verification queued: J6199"
+        },
+        {
+          "at": "2026-12-16T21:59Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-17T03:00:00Z"
         }
       ],
-      "remaining_action": "Publish the preflight findings and resolve the missing active-generation guard before live execution",
+      "remaining_action": "Wait for the missing safety check and independent review in J6201",
       "kind": "image",
       "plain": "Make the single approved anesthesia picture experiment",
       "mini_only": true,
@@ -573681,9 +573686,8 @@
       ],
       "hold": {
         "type": "dependency",
-        "condition": "publish via Claude Code: /private/tmp/hos-J6195 codex/J6195-execution",
-        "check_at": "2026-12-16T22:49:51+00:00",
-        "recheck_task": "J6199"
+        "condition": "J6200 ruling: execution readiness FIX; await J6201 offline guard proposal, independent review and separate Chief publication/binding decision. PR1173 unmerged; no live execution.",
+        "check_at": "2026-12-17T03:00:00Z"
       }
     },
     {
