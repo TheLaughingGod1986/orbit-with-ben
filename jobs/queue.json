@@ -566840,16 +566840,21 @@
           "at": "2026-12-16T07:05Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Checked CDP 9223 (OWB) and 9460 (HOS) tabs, 06:40 snapshots present (24+108 OWB, 10+47 HOS), nas_offload found nothing eligible (10.5 GB free)"
+        },
+        {
+          "at": "2026-12-16T07:06Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Read OWB Studio lifetime analytics on CDP 9223 (UC_esArsDKd3GJvOkeO0DUog, 150 rows)"
         }
       ],
-      "remaining_action": "Read OWB Studio lifetime analytics (read-only) on CDP 9223",
+      "remaining_action": "Finish HOS Studio lifetime analytics read on CDP 9460",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-16T07:05Z",
+        "at": "2026-12-16T07:06Z",
         "by": "gemini",
         "plan": [
           "Check browsers & disk",
@@ -566858,7 +566863,7 @@
           "Run studio_reach & rebuild tracker",
           "Commit & report"
         ],
-        "note": "Checked CDP 9223 (OWB) and 9460 (HOS) tabs, 06:40 snapshots present (24+108 OWB, 10+47 HOS), nas_offload found nothing e"
+        "note": "Read OWB Studio lifetime analytics on CDP 9223 (UC_esArsDKd3GJvOkeO0DUog, 150 rows)"
       }
     }
   ],
