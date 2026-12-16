@@ -572020,13 +572020,13 @@
       "stage": "picture",
       "after": "J6171",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-16T18:55Z",
-      "eta": "2026-12-16T20:55Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-16T18:51Z",
-      "result": "",
+      "result": "Waiting for: Accepted predecessor checker fails under shared writer lock: active HOS013_PASS1, HOS013_R10_T3, HOS013_R58_T2, HOS013_R61_T2, HOS013_R64_T2, HOS013_R65_T2, HOS013_RETAKE1, HOS013_RETAKE2 reservations. Require evidence-based accounting reconciliation, then rerun locked check and complete explicit commission. Never clear merely to proceed; adapter stays disabled.",
       "history": [
         {
           "at": "2026-12-16T18:51Z",
@@ -572047,6 +572047,16 @@
           "at": "2026-12-16T18:57Z",
           "by": "codex",
           "what": "step 2 of 3 done: Accepted predecessor checker run under real shared writer lock stopped on eight active HOS013 reservations; no adapter or browser invoked."
+        },
+        {
+          "at": "2026-12-16T18:57Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: Accepted predecessor checker fails under shared writer lock: active HOS013_PASS1, HOS013_R10_T3, HOS013_R58_T2, HOS013_R61_T2, HOS013_R64_T2, HOS013_R65_T2, HOS013_RETAKE1, HOS013_RETAKE2 reservations. Require evidence-based accounting reconciliation, then rerun locked check and complete explicit commission. Never clear merely to proceed; adapter stays disabled."
+        },
+        {
+          "at": "2026-12-16T18:57Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-17T06:00:00Z"
         }
       ],
       "remaining_action": "Recording the accounting hold before a later commission decision",
@@ -572066,7 +572076,12 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Accepted predecessor checker fails under shared writer lock: active HOS013_PASS1, HOS013_R10_T3, HOS013_R58_T2, HOS013_R61_T2, HOS013_R64_T2, HOS013_R65_T2, HOS013_RETAKE1, HOS013_RETAKE2 reservations. Require evidence-based accounting reconciliation, then rerun locked check and complete explicit commission. Never clear merely to proceed; adapter stays disabled.",
+        "check_at": "2026-12-17T06:00:00Z"
+      }
     }
   ],
   "focus": [
