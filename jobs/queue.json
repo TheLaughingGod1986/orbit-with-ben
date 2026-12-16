@@ -570856,13 +570856,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-16T17:39Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-16T17:36Z",
-      "result": "parked for Chief: merge PR #1162 (head 4bfe8c9fa38c3d42d7c4df93244d1320aff66a56, privacy review clean)",
+      "result": "",
       "history": [
         {
           "at": "2026-12-16T17:36Z",
@@ -570888,6 +570888,11 @@
           "at": "2026-12-16T17:40Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge PR #1162 (head 4bfe8c9fa38c3d42d7c4df93244d1320aff66a56, privacy review clean)"
+        },
+        {
+          "at": "2026-12-16T17:50Z",
+          "by": "codex",
+          "what": "reopened: Chief review completed: PR1162 evidence merged; J6169 follow-up queued and J3739 held. Reopen solely to record elected-Chief disposition and close publication task."
         }
       ],
       "remaining_action": "Park merge for Chief",
@@ -570895,19 +570900,6 @@
       "kind": "assembly",
       "publish_key": "hos@4bfe8c9fa3",
       "mini_only": true,
-      "progress": {
-        "step": 3,
-        "of": 4,
-        "at": "2026-12-16T17:40Z",
-        "by": "claudecode",
-        "plan": [
-          "Read J3739 and check not published",
-          "Privacy review of the diff",
-          "Push branch and open PR",
-          "Park merge for Chief"
-        ],
-        "note": "Privacy review clean; pushed exact SHA 4bfe8c9f; PR #1162 opened"
-      },
       "taskKeys": [
         "HOS:137"
       ]
