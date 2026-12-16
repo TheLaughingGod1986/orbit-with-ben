@@ -369,7 +369,11 @@ def claimable(j, rows, at, agent, chief, can=MINI, execution=None, capabilities=
         return False
     try:
         import plan_pace
-        if plan_pace.blocks(j, agent, at, rows):
+        # An explicitly assigned reviewer cannot silently walk to a healthy
+        # fallback pool. Honour that assignment over the soft usage forecast
+        # (J6101); holds, capabilities and worker availability still gate it.
+        assigned_review = j.get("kind") == "review" and j.get("for") == agent
+        if not assigned_review and plan_pace.blocks(j, agent, at, rows):
             return False
     except Exception:
         pass

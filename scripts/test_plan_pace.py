@@ -70,6 +70,54 @@ class RaiseAndHold(unittest.TestCase):
         self.assertFalse(plan_pace.blocks(rows[1], "claude", AT, rows, state))
         self.assertFalse(plan_pace.blocks(rows[2], "claude", AT, rows, state))
 
+    def test_pinned_review_dispatches_to_elected_chief_despite_soft_pacing(self):
+        # J6101: both real reviews had completed inputs, no holds, and an
+        # explicit Codex reviewer; the local early_out forecast hid them.
+        plan_pace.use(state_for("codex", "early_out"))
+        parent = job("producer", status="done")
+        for model in ("", "gpt-6-astra"):
+            with self.subTest(model=model):
+                review = job("review", kind="review", after="producer",
+                             model=model, **{"for": "codex"})
+                data = {"jobs": [parent, review]}
+                pick = workflow.select_dispatch(data, AT, "codex", {"codex", "gemini"},
+                                                lambda j, workers: "gemini", review_ids=set())
+                self.assertIsNotNone(pick)
+                self.assertEqual((pick["job"]["id"], pick["worker"], pick["mode"]),
+                                 ("review", "codex", "job"))
+                # jobs.py passes no Chief identity for an ordinary worker claim.
+                self.assertTrue(workflow.claimable(review, data["jobs"], AT, "codex", ""))
+
+    def test_pinned_review_preserves_other_gates_and_unassigned_pacing(self):
+        plan_pace.use(state_for("codex", "early_out"))
+        parent = job("producer", status="done")
+        review = job("review", kind="review", after="producer", **{"for": "codex"})
+        def pick(row, workers=None):
+            return workflow.select_dispatch({"jobs": [parent, row]}, AT, "codex",
+                                            {"codex", "gemini"} if workers is None else workers,
+                                            lambda j, up: "codex", review_ids=set())
+        for change in ({"hold": {"condition": "wait for exact evidence"}},
+                       {"awaits_ben": {"what": "watch"}}, {"after": "missing"},
+                       {"required_capabilities": ["moving_video_input"]},
+                       {"dispatch_reservation": {"phase": "serial", "claimant": "gemini"}}):
+            with self.subTest(change=change):
+                self.assertIsNone(pick(dict(review, **change)))
+        self.assertIsNone(pick(review, {"gemini"}))
+        self.assertIsNone(pick(dict(review, **{"for": ""})))
+        self.assertIsNone(pick(dict(review, kind="assembly")))
+        parent["status"] = "open"
+        self.assertEqual(pick(review)["job"]["id"], "producer")
+        self.assertFalse(workflow.claimable(review, [parent, review], AT, "codex", ""))
+        parent["status"] = "done"
+        duty = job("duty", kind="chief", due="2026-11-21T01:30Z")
+        selection = workflow.select_dispatch({"jobs": [parent, review, duty]}, AT,
+                     "codex", {"codex", "gemini"}, lambda j, up: "codex", review_ids=set())
+        self.assertEqual(selection["job"]["id"], "duty")
+        busy = job("busy", status="claimed", by="codex", eta="2026-11-21T02:00Z")
+        self.assertIsNone(workflow.select_dispatch({"jobs": [parent, review, busy]}, AT,
+                         "codex", {"codex", "gemini"}, lambda j, up: "codex",
+                         exclude={"busy"}, review_ids=set()))
+
     def test_queue_order_and_claim_follow_the_same_rules(self):
         plan_pace.use(state_for("elevenlabs", "leftovers"))
         voice = job("J1", kind="vo", film="031")
