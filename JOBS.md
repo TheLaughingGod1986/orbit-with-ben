@@ -110,7 +110,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6200 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6195 via Claude Code after privacy review (33d7fbf503) |  |
 | J6204 | mini | open | – | – | studio · Package and upload WW2 019 long v01d (P-38 Lightning: Why Its Controls Locked in a Dive) Private, 2026-12-29T17:00Z |  |
 | J6208 | mini | blocked | claudecode | – | 019 edit · for claudecode · assembly · Repair and publish P-38 watch-delivery records after privacy FIX |  |
-| J6210 | mini | claimed | claudecode | 2026-12-17T01:07Z | review · Verify condition for J5989 |  |
 | J6211 | mini | open (after J5436) | – | – | listing · FOH plan part two: put one title formula on the next six films |  |
 | J6212 | any | blocked | – | – | review · FOH plan part two: read the six formula films and report to Ben |  |
 | J6213 | mini | open | – | – | 011 picture · for codex · review · `gpt-6.1-sol` · HOS 011 J6207 independent different-family code review (PR #1178, not Claude) | 1178 |
@@ -118,6 +117,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 Recently finished:
 
+- J6210 done: Verify condition for J5989 (Verified NOT MET: HOS PR 1131 open at 1e0585b7, J5998 FIX PR 1132 open at 84ace13b, heads unchanged, 0 comments/reviews; no Claude acceptance on OWB 2029 / HOS 694; Claude out until 17 Dec 00:41Z. J5989 hold updated via --recheck J6210, next check 2026-12-17T01:30Z. J5926 STOPPED, J4659 held. Verification only.)
 - J6209 done: Verify condition for J5443 (done)
 - J6207 done: HOS 011 correct activity guard after observed coverage evidence (Disabled fail-closed v05 guard at HOS PR #1178 (draft, head c87d5e0c, jobs/reviews/J6158_S1_v05). J6206 found no authoritative whole-project coverage source, so COVERAGE_SOURCES is empty and every live check STOPs unknown with the missing condition recorded; virtualized/subset/orphan/unrecognised markup -> unknown, unready/error/no-source VIDEO -> incomplete. 168/168 tests, 0 skipped (149 preserved + 19 new, 12 actual-JS in offline headless Chrome); dry-run live_authorized false; check_all ALL PASS. Driver byte-identical to v04; only active_generation.py (bad7a6ab) changed. Binding changes proposed in REPORT.md, not applied. Review J6213 (codex, non-Claude) then Chief decision J6214 queued. J6195 held, a470244a revoked, no browser/Create/spend/NAS.)
 - J6206 done: HOS 011 observe Flow activity and virtual-gallery coverage read-only (done)
@@ -127,4 +127,3 @@ Recently finished:
 - J6201 done: HOS 011 resolve missing pre-attachment active-generation guard (Offline disabled J6158_S1_v04 with fail-closed lock-held active-generation check before preupload; 149/149 tests; HOS PR #1174 head 1fe6cfc893 (unmerged); J6180 binding changes listed, not applied; PR1173 privacy clean, evidence-only publication proposed; J6202 non-Claude review then J6203 Chief decision queued; J6195 stays held)
 - J6199 done: Verify condition for J6195 (done)
 - J6198 done: Verify condition for J5819 (done)
-- J6194 done: Verify condition for J6180 (independent post-J6191 receipt and locked predecessor check) (Chief ACCEPT: fresh real-lock rerun confirms exact J6191 receipt, 81 of 81 spend matches and v03 predecessor ok. J6180 reopened with evidence solely for existing explicit commission decision after J6171; adapter stays disabled and all production holds preserved. HOS PR1170 merged 8f3ab486; ruling and hash correction PR1171 merged 0fea2db5, required checks green. No spend or media action.)
