@@ -565538,9 +565538,14 @@
           "at": "2026-12-16T05:23Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge PR #2034 (head 040bdec42605361e48891310b66a3d1aa642bd1a, privacy review clean). No ruling, no generation, no spend, no live video change."
+        },
+        {
+          "at": "2026-12-16T05:33Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-16T07:00:00Z"
         }
       ],
-      "remaining_action": "Waiting for the Chief to merge the pull request",
+      "remaining_action": "Merge the reviewed decision note and hand back the deployment work",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "owb@040bdec426",
@@ -565556,6 +565561,11 @@
           "Push and open PR"
         ],
         "note": "Pushed codex/j6105-decision; PR #2034 opened to main at head 040bdec426"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling 16 Dec: ACCEPT publication of the 23-line decision note in PR 2034 at 040bdec42605361e48891310b66a3d1aa642bd1a. Whole diff privacy-clean; independent J6104 review 53933d54 verified. CI absence is expected because rules-check excludes jobs/**; scoped safe-merge no-check exception for this exact documentation-only head, no failed gate waived. Merge this note locally under role identity, verify main ancestry, close J6106, then reopen J6105 for code merge/deployment. J6101 remains held until that work completes.",
+        "check_at": "2026-12-16T07:00:00Z"
       }
     },
     {
