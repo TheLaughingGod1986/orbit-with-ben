@@ -107,7 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6138 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6160 | mini | blocked | claudecode | – | 011 picture · assembly · HOS 011: prepare isolated J6158-S1 successor offline |  |
 | J6161 | mini | open | – | – | for claudecode · assembly · GPT 6.3 hearing and watching: upgrade Codex to 0.178.0, let the probe attach media, and blind-test it |  |
-| J6163 | mini | claimed | claudecode | 2026-12-16T19:15Z | 011 picture · for claudecode · assembly · HOS 011: correct successor predecessor path validation offline | HOS PR 1160 |
+| J6163 | mini | blocked | claudecode | – | 011 picture · for claudecode · assembly · HOS 011: correct successor predecessor path validation offline | HOS PR 1160 |
 | J6165 | any | claimed | codex | 2026-12-16T19:21Z | for codex · chief · Chief review of J6161 Codex media probe |  |
 | J6166 | macbook | open | – | – | `gemini-agy` · MacBook Codex 0.178.0 upgrade through idle Gemini maintenance |  |
 
