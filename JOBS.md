@@ -107,10 +107,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6138 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6140 | mini | blocked | claudecode | – | 011 picture · assembly · HOS 011: offline scroll restoration fix after J6132 diagnosis |  |
 | J6147 | any | open (after J6146) | – | – | 034 edit · chief · Pluto Short 5: Chief decision on corrected credit and next prerequisites | https://github.com/TheLaughingGod1986/orbit-with-ben/issues/2029#issuecomment-7769886066 |
-| J6150 | mini | claimed | claudecode | 2026-12-16T15:18Z | review · Verify condition for J5739 |  |
 
 Recently finished:
 
+- J6150 done: Verify condition for J5739 (done)
 - J6149 done: Verify condition for J6092 (done)
 - J6148 done: Verify condition for J3870 (Verified J3870 condition still unmet (WW2:016 3/6 fail; no Chief score decision or rename since 8 Dec); kept J3870 blocked with --type input --recheck J6148 --check-at 2026-12-17T12:00:00Z)
 - J6146 done: Pluto Short 5: independent frame-exact credit re-review (Independent non-producer advisory ACCEPT on PR #2015 head 464a6b8c3f262904ec17fa09fe4c55d535e1be3a (review PR #2042 head e11ad58642aac3cf72ed1c8f89fcec194699e2b4, REVIEW.md sha256 0c7879371ca880d3e162e970afd55058b22f3bb4eb292d6c0357cc1eef439b82, VERIFICATION.json sha256 0808314cf0a7152ed2e53e76ada3950253a40c91e910a3a1a79705571c86c49e). Verified 84/84 tests OK (79 existing + 5 new), negative control reproduces old 65/67 dropout, verbatim production master_mux_cmd on real R01+R02+R03 credits 67/67 frames 74-140 with 73/141 clean and 0 leaks, floors 0/67 fail, fresh v05 digests dd3b4194/af41681e and credit PNG e50c6b9e unchanged, v05 render disabled (exit 2), and demonstrated moving_video_input on repaired 1080x1920 and 270x480 R02 (no audio claimed). Advisory only, releases nothing; J5302 stays held; handed to elected Chief Codex.)
@@ -120,4 +120,3 @@ Recently finished:
 - J6142 done: Verify condition for J6115 (done)
 - J6141 done: J6139 evidence: resolve empty PR check rollup and merge review record (Completed: evidence PR 2040 and tested guard fix PR 2041 are merged on main; full Rules check run 49776378710 successful, 32 focused regressions and privacy tests passed. No deployment, real pairing link, approval tick or spend.)
 - J6139 done: Board: the 'Link this phone' page must not hang on 'One moment' (timeout and Try again) (Chief KEEP; PR 2039 merged c4e29f2ea2ec723454a7c422a5600f9aa506f512 and production deployed 7cb9ef05. Both hosts: 200/noindex on five paths each; pairing script parses; real Chrome check uses locally intercepted POST and has no script errors. 72 focused tests OK (4 skipped); 9 worktree-lock retests OK with process access. No real links, ticks or store writes; zero spend. Review/evidence published in PR 2040; documentation CI requested for guarded merge. Functional work complete; existing unused link can be reopened.)
-- J6136 done: Verify condition for J2537 (done)
