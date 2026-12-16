@@ -543245,6 +543245,11 @@
           "at": "2026-12-16T21:49Z",
           "by": "relay",
           "what": "condition verification queued: J6198"
+        },
+        {
+          "at": "2026-12-16T21:57Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-17T04:00:00Z"
         }
       ],
       "remaining_action": "Await the delegated independent thumbnail decision and its rebuild follow-up",
@@ -543277,12 +543282,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "MET: J6103 non-maker final disposition recorded (PR #2035, jobs/reviews/J5819/DECISION_J6103.md @ 6e32492307): 020 Jupiter v01 8fed2d08 and 019 Andromeda v01 8b75a994 both REJECTED (FIX); v02 rebuild J6108 (codex) and fresh independent review J6109 (after J6108) queued. Elected Chief to merge PR #2013 + PR #2035, then reopen and close J5819 citing DECISION_J6103.md. No PASS, Studio, ledger or spend.",
-        "check_at": "2026-12-16T22:49:51+00:00",
-        "last_recheck": "J6103",
-        "checked_at": "2026-12-16T05:47:54+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6198"
+        "condition": "MET (rechecked J6198, 16 Dec 22:00Z): J6103 final disposition merged (PR #2035 MERGED, jobs/reviews/J5819/DECISION_J6103.md on main @ 6e32492307): 020 Jupiter v01 8fed2d08 and 019 Andromeda v01 8b75a994 both REJECTED (FIX); v02 rebuild J6108 (codex) and fresh review J6109 queued (both still open). Remaining, Chief only: merge PR #2013 (J5819 REVIEW.md, still OPEN), then jobs.py reopen J5819 and close it citing DECISION_J6103.md. No PASS, Studio, ledger or spend.",
+        "check_at": "2026-12-17T04:00:00Z",
+        "last_recheck": "J6198",
+        "checked_at": "2026-12-16T21:57:59+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
