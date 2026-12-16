@@ -107,13 +107,13 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6137 | mini | blocked | codex | – | 005 upload · studio · FOH 005: dated reach and referral reassessment on 19 December | J6131,J5235,7765009145 |
 | J6138 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6140 | mini | blocked | claudecode | – | 011 picture · assembly · HOS 011: offline scroll restoration fix after J6132 diagnosis |  |
-| J6145 | mini | claimed | claudecode | 2026-12-16T14:04Z | 034 edit · assembly · Pluto Short 5: frame-exact observatory credit repair | https://github.com/TheLaughingGod1986/orbit-with-ben/issues/2029#issuecomment-7769886066 |
 | J6146 | mini | open (after J6145) | – | – | 034 edit · for gemini · review · Pluto Short 5: independent frame-exact credit re-review | https://github.com/TheLaughingGod1986/orbit-with-ben/issues/2029#issuecomment-7769886066 |
 | J6147 | any | open (after J6146) | – | – | 034 edit · chief · Pluto Short 5: Chief decision on corrected credit and next prerequisites | https://github.com/TheLaughingGod1986/orbit-with-ben/issues/2029#issuecomment-7769886066 |
 
 Recently finished:
 
 - J6148 done: Verify condition for J3870 (Verified J3870 condition still unmet (WW2:016 3/6 fail; no Chief score decision or rename since 8 Dec); kept J3870 blocked with --type input --recheck J6148 --check-at 2026-12-17T12:00:00Z)
+- J6145 done: Pluto Short 5: frame-exact observatory credit repair (PR #2015 new head 464a6b8c3f262904ec17fa09fe4c55d535e1be3a: run_render credit = 30fps loop + between(n,74,140) via shared overlay_filtergraph/master_mux_cmd; regression test_credit_overlay.py drives the production mux: 67/67 frames 74-140, 73/141 clean, 710 frames, stable duration; negative control reproduces old 65/67; 84/84 tests OK; v05 prepare digests dd3b4194/af41681e and credit PNG e50c6b9e unchanged, candidate JSONs byte-identical. Needs independent non-producer exact-head re-review; not enrolled/merged; J5302 held.)
 - J6144 done: Verify condition for J6046 (NOT MET: J6076/J6077 done (KEEP offline docs only); v07 replacement J6115 STOP-held (HOS #1157 unmerged, needs recommission), J6116/J6117 not started. J6046 wait recorded with last_recheck J6144, next check 2026-12-16T16:30Z. No Create/acceptance; all holds preserved.)
 - J6143 done: Verify condition for J5302 (Verified condition NOT MET: J6000 completed independent FIX in PR2032 bad76140; review SHA256 dc1a2c271d7a8f4203d8430b239333836cd8427dc4c4bd433612643530d9368a checked directly. PR2015 remains open b2d80669; run_render drops ESO credit on frames 74 and 140. Updated J5302 with --recheck J6143, preserving 12:21:29Z retry and 2/3 repair progress. Needs frame-exact correction/regression, independent exact-head ACCEPT, canonical source placement and Chief registry merge. No render, spend, stage PASS or live change.)
 - J6142 done: Verify condition for J6115 (done)
@@ -122,4 +122,3 @@ Recently finished:
 - J6136 done: Verify condition for J2537 (done)
 - J6135 done: Verify condition for J6115 (done)
 - J6134 done: Verify condition for J3962 (done)
-- J6133 done: Verify condition for J3012 (done)

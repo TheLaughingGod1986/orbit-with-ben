@@ -568809,13 +568809,13 @@
       "stage": "edit",
       "after": "J6000",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-16T12:04Z",
-      "eta": "2026-12-16T14:04Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-16T12:00Z",
-      "result": "",
+      "result": "PR #2015 new head 464a6b8c3f262904ec17fa09fe4c55d535e1be3a: run_render credit = 30fps loop + between(n,74,140) via shared overlay_filtergraph/master_mux_cmd; regression test_credit_overlay.py drives the production mux: 67/67 frames 74-140, 73/141 clean, 710 frames, stable duration; negative control reproduces old 65/67; 84/84 tests OK; v05 prepare digests dd3b4194/af41681e and credit PNG e50c6b9e unchanged, candidate JSONs byte-identical. Needs independent non-producer exact-head re-review; not enrolled/merged; J5302 held.",
       "history": [
         {
           "at": "2026-12-16T12:00Z",
@@ -568841,6 +568841,11 @@
           "at": "2026-12-16T12:14Z",
           "by": "claudecode",
           "what": "step 4 of 4 done: PR #2015 head 464a6b8c: 67/67 credit, 84/84 tests, digests unchanged"
+        },
+        {
+          "at": "2026-12-16T12:14Z",
+          "by": "claudecode",
+          "what": "done: PR #2015 new head 464a6b8c3f262904ec17fa09fe4c55d535e1be3a: run_render credit = 30fps loop + between(n,74,140) via shared overlay_filtergraph/master_mux_cmd; regression test_credit_overlay.py drives the production mux: 67/67 frames 74-140, 73/141 clean, 710 frames, stable duration; negative control reproduces old 65/67; 84/84 tests OK; v05 prepare digests dd3b4194/af41681e and credit PNG e50c6b9e unchanged, candidate JSONs byte-identical. Needs independent non-producer exact-head re-review; not enrolled/merged; J5302 held."
         }
       ],
       "remaining_action": "Done; awaiting independent re-review",
@@ -568861,7 +568866,8 @@
       },
       "taskKeys": [
         "OWB:034"
-      ]
+      ],
+      "done_ref": "464a6b8c3f"
     },
     {
       "id": "J6146",
