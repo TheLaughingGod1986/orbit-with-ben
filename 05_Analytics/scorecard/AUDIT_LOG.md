@@ -163,3 +163,29 @@ never moved silently. The next audit re-checks the change on the newer films and
   - the Mosquito and sleep-film 48 h reads;
   - the stakes-word forward check;
   - a no-credit test of video length against 48 h impressions, using the launch files' seconds.
+
+## 16 Dec 2026: two new reads; video length is a confounded candidate; no change
+
+- **New reads (48 h).**
+  - The sleep film (OWB SLEEP01, 6/6, `13q4_EoLEN4`): 29 impressions, 3.4% click rate, 3 views. That is the 6/6 median.
+  - Mosquito (FOH 006, 6/6, `9YeKm3e2xto`): 50-52 impressions, 1.9-2% click rate, 10 views. FOH is judged apart.
+  - Not yet read: Stuka (aired 15 Dec; reads 17 Dec) and Every Planet (airs 16 Dec; reads 18 Dec).
+- **Benchmark (`scorecard.build`, 32 Orbit + HOS longs with a score and a 48 h read).**
+  - Score vs 48 h impressions **+0.27** (shuffle p 0.07), unchanged; +0.21 to +0.36 leaving out any one film.
+  - By channel: Orbit +0.55 (n 23), HOS -0.30 (n 9), FOH +0.60 (n 7); all three pooled +0.38 (n 39).
+  - By part: competition +0.21, busy +0.19, search -0.04.
+  - Median impressions by step: 2/6 8, 3/6 14.5, 4/6 16, 5/6 19, 6/6 29.
+  - The 4/6 bar keeps 7 of the top 8 (53+) and lets through 13 of 20 flops (under 20).
+  - 28-day views -0.11 (n 15): still no link.
+- **Stakes-word forward check (frozen list, 11 Dec).** Neither new title uses a listed word, so both fill the "no stakes word" side. On the full set the candidate still lifts the score to +0.40, a gain of +0.10 to +0.14 leaving out any one film. But that rests on the same 5 back-catalogue films. The forward list has only one Orbit/HOS read so far (the sleep film). It is still a candidate.
+- **Input tested: video length (no credits; seconds from launch files and snapshots, all 32 films).**
+  - Length against 48 h impressions -0.13; against 48 h click rate -0.27.
+  - Films over 12 min: median 6 impressions (n 7), against 16 for 12 min or less (n 25).
+  - A -1 point for over 12 min lifts the score to **+0.37**, a gain of +0.06 to +0.11 leaving out any one film.
+  - *Confounded:* the 7 long films are the first four Orbit longs (001-004, from the channel's low-reach first weeks) plus the three long-format tests (J01, SLEEP01, HOS 099). Those tests are judged by their own readouts on 22, 26 and 30 Dec (Rule 34). A length penalty now would pre-judge the format test. So it is a candidate, re-checked after those readouts and on new films only.
+- **Last change re-checked.** The 2 Dec 4/6 bar: both new reads are 6/6 passes and landed at or above the 6/6 median. Bar kept.
+- **Change:** none. Neither candidate has 3+ forward Orbit/HOS reads since it was frozen.
+- **Next (Fri 18 Dec):**
+  - the Stuka and Every Planet 48 h reads;
+  - the stakes-word forward check;
+  - video length on new films only.
