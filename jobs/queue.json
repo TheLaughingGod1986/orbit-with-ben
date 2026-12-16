@@ -1,5 +1,5 @@
 {
-  "next_id": 6210,
+  "next_id": 6211,
   "jobs": [
     {
       "id": "J0001",
@@ -557165,6 +557165,11 @@
           "at": "2026-12-16T06:54Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-16T10:00:00Z"
+        },
+        {
+          "at": "2026-12-16T22:55Z",
+          "by": "relay",
+          "what": "condition verification queued: J6210"
         }
       ],
       "remaining_action": "Wait for fresh Claude acceptance of the J5989 archive proposal (HOS PR 1131) after the J5998 FIX review",
@@ -557187,10 +557192,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (J6121, 16 Dec 2026 06:58Z). HOS PR 1131 still OPEN at 1e0585b7577e2b3d6076f7ef40cac86151a52d77 and independent J5998 review PR 1132 still OPEN at 84ace13bc15da67aa8a83c3535610a345849dc1d (FIX A-D); both heads unchanged since 15 Dec 05:20Z, no PR comments or reviews. Owner comments on OWB 1775 after 7752262205 and HOS 694 after 7745222704 hold no J5989/1131/1132 acceptance. Binding CHIEF_DECISION_2026-12-15.md requires fresh Claude acceptance (not producer Codex); chief_relay shows Claude out until 2026-12-16T09:41:00Z. Recheck after Claude returns; never release from time alone. J5926 STOPPED; J4659 held; J5996 unchanged.",
-        "check_at": "2026-12-16T10:00:00Z",
+        "check_at": "2026-12-16T23:55:06+00:00",
         "last_recheck": "J6121",
         "checked_at": "2026-12-16T06:54:41+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6210"
       }
     },
     {
@@ -574678,6 +574684,37 @@
         ],
         "note": "NOT MET: J6208 status open, unclaimed (only 'added for claudecode' 22:47Z); no J6208 branch/PR in ww2; cd5cba072f still "
       }
+    },
+    {
+      "id": "J6210",
+      "title": "Verify condition for J5989",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5989: NOT MET (J6121, 16 Dec 2026 06:58Z). HOS PR 1131 still OPEN at 1e0585b7577e2b3d6076f7ef40cac86151a52d77 and independent J5998 review PR 1132 still OPEN at 84ace13bc15da67aa8a83c3535610a345849dc1d (FIX A-D); both heads unchanged since 15 Dec 05:20Z, no PR comments or reviews. Owner comments on OWB 1775 after 7752262205 and HOS 694 after 7745222704 hold no J5989/1131/1132 acceptance. Binding CHIEF_DECISION_2026-12-15.md requires fresh Claude acceptance (not producer Codex); chief_relay shows Claude out until 2026-12-16T09:41:00Z. Recheck after Claude returns; never release from time alone. J5926 STOPPED; J4659 held; J5996 unchanged.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5989 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-16T22:55Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T22:55Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for fresh Claude acceptance of the J5989 archive proposal (HOS PR 1131) after the J5998 FIX review",
+      "kind": "review",
+      "recheck_of": "J5989",
+      "due": "2026-12-16T23:55:06+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
