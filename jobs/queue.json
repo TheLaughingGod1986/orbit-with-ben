@@ -420031,16 +420031,21 @@
           "at": "2026-12-16T20:04Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-16T20:06Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Parent 7WOH8YGkPgU verified public via YouTube Data API v3 at 2026-12-16T20:05:42Z (publishedAt 18:00:05Z); Short NTVD6GWjVrU private scheduled 2027-01-08T11:30:00Z, description/tags match PACKAGE_MANIFEST.json verbatim."
         }
       ],
-      "remaining_action": "Verify parent long 7WOH8YGkPgU is public via API and inspect existing Short/UPLOADS records",
+      "remaining_action": "Reload Short NTVD6GWjVrU in reused Orbit Studio tab (CDP 9223) and check live state",
       "kind": "studio",
       "plain": "Link Why Did Mars Freeze to the full planet film once it is public",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-16T20:04Z",
+        "at": "2026-12-16T20:06Z",
         "by": "gemini",
         "plan": [
           "Verify parent long public via API",
@@ -420048,7 +420053,8 @@
           "Set Related video, save and verify",
           "Commit UPLOADS.json and readback PR",
           "Confirm Buffer and post thread report"
-        ]
+        ],
+        "note": "Parent 7WOH8YGkPgU verified public via YouTube Data API v3 at 2026-12-16T20:05:42Z (publishedAt 18:00:05Z); Short NTVD6G"
       },
       "taskKeys": [
         "OWB:064"
