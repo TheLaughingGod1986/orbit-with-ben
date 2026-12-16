@@ -567559,16 +567559,28 @@
           "at": "2026-12-16T08:39Z",
           "by": "codex",
           "what": "reopened: Chief ruling recorded: evidence PR1155 merged 703a6426; J6132 diagnostic queued and J6115 held. Reopen publication job solely to claim and record completed Chief review; no production restart."
+        },
+        {
+          "at": "2026-12-16T08:39Z",
+          "by": "codex",
+          "what": "rerouted to codex: Publication is merged; elected Chief takes this job only to record and close its completed review."
         }
       ],
       "remaining_action": "Hand the pull request to the Chief to merge",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "publish_key": "hos@9cd5e634d6",
       "mini_only": true,
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "open",
+        "by": ""
+      }
     },
     {
       "id": "J6131",
