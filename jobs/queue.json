@@ -569630,10 +569630,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-16T14:55Z",
+      "eta": "2026-12-16T16:55Z",
       "created_by": "claude",
       "created_at": "2026-12-16T14:53Z",
       "result": "",
@@ -569642,13 +569642,26 @@
           "at": "2026-12-16T14:53Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-16T14:55Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Move vP1BbqZ_dnM publishAt to 30 Dec 18:00Z with Buffer, Shorts and records",
       "due": "2026-12-18T12:00:00Z",
       "kind": "studio",
       "plain": "Moves the Betelgeuse film back a week, because a big channel has just covered the same topic",
-      "mini_only": true
+      "mini_only": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-16T14:55Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
