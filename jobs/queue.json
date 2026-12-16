@@ -571047,9 +571047,14 @@
           "at": "2026-12-16T18:06Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T18:06Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Review the disabled correction and its offline tests",
+      "remaining_action": "Check the disabled guard and proposed wiring against the earlier FIX",
       "kind": "chief",
       "plain": "Check the corrected safety guard for the anesthesia picture experiment",
       "progress": {
@@ -571057,9 +571062,15 @@
         "of": 3,
         "at": "2026-12-16T18:06Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read exact correction and earlier ruling",
+          "Run independent offline checks",
+          "Record Chief decision and handoff"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
