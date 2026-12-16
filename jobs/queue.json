@@ -573258,16 +573258,21 @@
           "at": "2026-12-16T21:11Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Step 1 PASS: 81/81 positive HOS:013 takes (7,720 cr) match 1-to-1 in canonical ai_spend (0 missing, 0 dup, 0 mismatch), 82 balance readings distinguished, 1 zero SESSION_BLOCKED nets to 0, all 25 source files preserved and hashed."
+        },
+        {
+          "at": "2026-12-16T21:12Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Step 2 PASS: origin jobs J2529/J3747/J3760/J4861 all done, 0 open HOS:013 queue jobs, 3 pid-file runners dead, retake8 complete (last write 2026-12-14T11:32:58Z), 0 lsof open handles, 0 matching processes/tmux/launchd/cron."
         }
       ],
-      "remaining_action": "Verify origin jobs remain done and confirm no active or resumable writer owns any of the 8 HOS 013 scopes",
+      "remaining_action": "Execute locked preflight validation, 8-key release in exact order, and post-release verification",
       "kind": "assembly",
       "plain": "Check the recorded picture spending and close the eight exhausted reservations",
       "mini_only": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-16T21:11Z",
+        "at": "2026-12-16T21:12Z",
         "by": "gemini",
         "plan": [
           "Cross-check 81 takes vs ai_spend",
@@ -573275,7 +573280,7 @@
           "Locked preflight and 8-key release",
           "Publish evidence and queue verification"
         ],
-        "note": "Step 1 PASS: 81/81 positive HOS:013 takes (7,720 cr) match 1-to-1 in canonical ai_spend (0 missing, 0 dup, 0 mismatch), "
+        "note": "Step 2 PASS: origin jobs J2529/J3747/J3760/J4861 all done, 0 open HOS:013 queue jobs, 3 pid-file runners dead, retake8 c"
       },
       "taskKeys": [
         "HOS:011",
