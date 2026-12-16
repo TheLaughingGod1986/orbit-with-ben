@@ -1,5 +1,5 @@
 {
-  "next_id": 6217,
+  "next_id": 6218,
   "jobs": [
     {
       "id": "J0001",
@@ -575116,6 +575116,36 @@
       "due": "2026-12-23T18:00:00Z",
       "kind": "studio",
       "plain": "Finishes P-38 Lightning in Studio with Altered content verification, B-29 end screen and Next card"
+    },
+    {
+      "id": "J6217",
+      "title": "FOH 019 P-38 Lightning (ccoolnATNbw): post and pin comment once Public (Tue 29 Dec 17:00Z)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "**When:** after FOH:019 P-38 Lightning (`ccoolnATNbw`) goes Public normally (scheduled Tue 29 Dec 2026 17:00Z, Field Order History `UCu94mInMFosxu3W0H6jlI6Q`). Check it is Public first (Data API read + reload in FOH Studio CDP 9222 under `desk-lock studio`, Lesson 8). Never change privacy, schedule, title, description, thumbnail, captions, end screen or cards. Never play the public video.\n\n**Do:**\n1. Confirm `ccoolnATNbw` is Public normally (no manual publish action), HD processed (`PT21M37S`), single launch thumbnail B (`LOCKED DIVE`, no Test & Compare, or any Chief-approved post-`J6211` update recorded in `11_Upload-Package/`), en-GB standard captions serving, playlist `PLPPi-oWEDYtA`, End screen (Subscribe + B-29 `RqYjADxvJy8` + Best for viewer), and `18:56` Next card (`RqYjADxvJy8`) intact, with zero unrecorded Ben hand edits.\n2. Post the exact `02_Video-Projects/019_P38-Lightning-Twin-Booms-Compressibility-Dive/11_Upload-Package/PINNED_COMMENT_v01.txt` as `@FieldOrderHistory` (checking first that no duplicate exists), pin it in FOH Studio (CDP 9222, `reuse_page`, under `desk-lock studio`), and verify `Pinned by @FieldOrderHistory` via signed-out read without playing the video.\n3. Record the post-publish receipt in `11_Upload-Package/`, update `status.json` and `00_Brand/Channel-Setup/social/UPLOADS.json` via a clean ww2 PR, and report on the studio thread. £0.\n",
+      "ref": "",
+      "film": "019",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-16T23:20Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T23:20Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Wait for Public on 29 Dec 17:00Z, then post, pin and read back PINNED_COMMENT_v01.txt",
+      "due": "2026-12-30T12:00:00Z",
+      "kind": "studio",
+      "plain": "Posts and pins P-38 Lightning's sourced question comment once it goes Public on 29 Dec"
     }
   ],
   "focus": [
