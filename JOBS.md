@@ -112,7 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6207 | mini | claimed | claudecode | 2026-12-17T00:57Z | 011 picture · assembly · HOS 011 correct activity guard after observed coverage evidence |  |
 | J6208 | mini | blocked | claudecode | – | 019 edit · for claudecode · assembly · Repair and publish P-38 watch-delivery records after privacy FIX |  |
 | J6210 | mini | open | – | – | review · Verify condition for J5989 |  |
-| J6211 | any | open (after J5436) | – | – | listing · FOH plan part two: put one title formula on the next six films |  |
+| J6211 | mini | open (after J5436) | – | – | listing · FOH plan part two: put one title formula on the next six films |  |
 | J6212 | any | blocked | – | – | review · FOH plan part two: read the six formula films and report to Ben |  |
 
 Recently finished:
