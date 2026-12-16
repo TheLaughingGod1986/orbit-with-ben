@@ -108,12 +108,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6196 | mini | open (after J6195) | – | – | 011 picture · for gemini · review · HOS 011 J6158-S1 independent different-family image review |  |
 | J6197 | mini | open (after J6196) | – | – | 011 picture · chief · HOS 011 J6158-S1 separate non-producer Chief image acceptance |  |
 | J6200 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6195 via Claude Code after privacy review (33d7fbf503) |  |
-| J6201 | mini | claimed | claudecode | 2026-12-17T00:03Z | 011 picture · assembly · HOS 011 resolve missing pre-attachment active-generation guard |  |
 | J6202 | mini | open | – | – | 011 picture · review · `gpt-6.1-sol` · HOS 011 J6201 independent different-family code review (PR #1174, not Claude) | 1174 |
 | J6203 | any | open (after J6202) | – | – | 011 picture · chief · HOS 011 Chief decision: J6201 publication, J6180 rebind, v04 execution eligibility | 1174 |
 
 Recently finished:
 
+- J6201 done: HOS 011 resolve missing pre-attachment active-generation guard (Offline disabled J6158_S1_v04 with fail-closed lock-held active-generation check before preupload; 149/149 tests; HOS PR #1174 head 1fe6cfc893 (unmerged); J6180 binding changes listed, not applied; PR1173 privacy clean, evidence-only publication proposed; J6202 non-Claude review then J6203 Chief decision queued; J6195 stays held)
 - J6199 done: Verify condition for J6195 (done)
 - J6198 done: Verify condition for J5819 (done)
 - J6194 done: Verify condition for J6180 (independent post-J6191 receipt and locked predecessor check) (Chief ACCEPT: fresh real-lock rerun confirms exact J6191 receipt, 81 of 81 spend matches and v03 predecessor ok. J6180 reopened with evidence solely for existing explicit commission decision after J6171; adapter stays disabled and all production holds preserved. HOS PR1170 merged 8f3ab486; ruling and hash correction PR1171 merged 0fea2db5, required checks green. No spend or media action.)
@@ -123,4 +123,3 @@ Recently finished:
 - J6190 done: HOS shared Flow: Chief evidence decision on J6189 eight-reservation release (PR #1168) (Accepted J6189 evidence; merged HOS PR1168 e47768f7 and ruling PR1169 7934106e with required checks green. Independent locked snapshot matches 793 events; offline-only release replay preserves charges. J6191 queued after J6190 for spend-export cross-check first, then exactly eight guarded releases if every precondition holds. No live ledger mutation; J6180 remains held for independent verification and explicit commission; all production holds preserved.)
 - J6189 done: HOS shared Flow: investigate eight reservations blocking the surgery commission (Evidence PR HOS #1168 (fbb85b48, no-media/tests/no-desk-close pass, not merged). Locked read-only snapshot (lock free, released at once): ledger sha bd63b388…6dae, 793 events, liability 0, pending False. All 8 active reservations are fully used and posted (headroom 0, no pending/unposted charge); origin jobs J2529/J3747/J3760/J4861 done; no open handle on the shared ledger, runner pids dead. They are orphaned because the pass1/retake1/retake2/retake8 runners never release after a successful charge. Not live scopes; nothing can write against them. Guard stays as it is. Proposed 8 guarded SharedFlowAccounting.release(key) calls with preconditions, NOT executed. Open item: ai_spend cross-check not done. Chief decision queued J6190 --after J6189 (non-producer). No ledger write, no lock cleared, 0 credits, GBP 0.)
 - J6186 done: Verify condition for J6044 (done)
-- J6185 done: Verify condition for J3739 (done)
