@@ -565501,13 +565501,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-16T05:22Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-16T05:19Z",
-      "result": "parked for Chief: merge PR #2034 (head 040bdec42605361e48891310b66a3d1aa642bd1a, privacy review clean). No ruling, no generation, no spend, no live video change.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-16T05:19Z",
@@ -565543,30 +565543,18 @@
           "at": "2026-12-16T05:33Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-16T07:00:00Z"
+        },
+        {
+          "at": "2026-12-16T05:34Z",
+          "by": "codex",
+          "what": "reopened: Chief verified PR 2034 MERGED at 05:33:26Z, merge 322331fc8041576fa6d1641c2f12e1d21b2d07c9 contains exact reviewed 040bdec426. Reopen solely to claim and record completed publication review."
         }
       ],
       "remaining_action": "Merge the reviewed decision note and hand back the deployment work",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "owb@040bdec426",
-      "mini_only": true,
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2026-12-16T05:23Z",
-        "by": "claudecode",
-        "plan": [
-          "Check job and branch",
-          "Privacy review of diff",
-          "Push and open PR"
-        ],
-        "note": "Pushed codex/j6105-decision; PR #2034 opened to main at head 040bdec426"
-      },
-      "hold": {
-        "type": "dependency",
-        "condition": "Chief ruling 16 Dec: ACCEPT publication of the 23-line decision note in PR 2034 at 040bdec42605361e48891310b66a3d1aa642bd1a. Whole diff privacy-clean; independent J6104 review 53933d54 verified. CI absence is expected because rules-check excludes jobs/**; scoped safe-merge no-check exception for this exact documentation-only head, no failed gate waived. Merge this note locally under role identity, verify main ancestry, close J6106, then reopen J6105 for code merge/deployment. J6101 remains held until that work completes.",
-        "check_at": "2026-12-16T07:00:00Z"
-      }
+      "mini_only": true
     },
     {
       "id": "J6107",
