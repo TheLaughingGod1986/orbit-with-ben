@@ -1,0 +1,165 @@
+{
+  "job": "J6000",
+  "reviewer": "gemini",
+  "role": "specialist_worker_independent_non_producer",
+  "pr_number": 2015,
+  "reviewed_head": "b2d8066997a0550e097c11805f6161c45b48c11b",
+  "producer": "claudecode",
+  "verdict": "FIX",
+  "reviewed_at_utc": "2026-12-16T05:08Z",
+  "source": {
+    "asset_id": "uhd_yb_paranal_02",
+    "official_url": "https://www.eso.org/public/videos/uhd_yb_paranal_02/",
+    "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/; https://www.eso.org/public/copyright/)",
+    "read_copy_sha256": "78865c9938744449f9af1fdf6c7fdb8780ffe944f1f25f19db4af48b7be00937",
+    "sha256_matches_expected": true,
+    "ffprobe": {
+      "codec_name": "h264",
+      "width": 3840,
+      "height": 2160,
+      "r_frame_rate": "25/1",
+      "avg_frame_rate": "25/1",
+      "duration": "10.800000",
+      "nb_read_frames": "269"
+    },
+    "canonical_rel_path": "<film>/07_Edit-Project/harvest_v01/matched/uhd_yb_paranal_02.mp4",
+    "canonical_source_present": false
+  },
+  "digests": {
+    "cuts_sha256": "af41681e74b5e01a653aab94d6514217f0b9ad0d1cc4c18b047189b00c8acea8",
+    "declaration_sha256": "dd3b41947f4d238062bd44dd8cc1684f49324718103c96334a1627a7bbc772ef",
+    "recomputed_from_committed_json_match": true,
+    "recomputed_from_fresh_prepare_enrollment_match": true,
+    "evidence_hashes_match": true,
+    "preflight_validation_match": true,
+    "r02_credit_png_sha256": "e50c6b9e5fba4a3135ad6005aa6f159b308d1d845a807e4203b333558f19434a",
+    "r02_credit_png_match": true,
+    "r03_composited_graphic_match": true
+  },
+  "invariants": {
+    "rows_differing_vs_v05_observatory": [
+      "R02"
+    ],
+    "rows_differing_vs_v04_enrolment": [
+      "R02",
+      "R03"
+    ],
+    "r03_diff_vs_v04_version_path_only": true,
+    "total_frames": 710,
+    "row_frame_counts": {
+      "R01": 74,
+      "R02": 67,
+      "R03": 138,
+      "R04": 87,
+      "R05": 111,
+      "R06": 111,
+      "R07": 104,
+      "R08": 18
+    },
+    "r02_upscale": 0.888889,
+    "r03_number_frames": {
+      "30": 242,
+      "50": 271
+    },
+    "title_in_s": 9.5,
+    "unit_tests": {
+      "test_scratch_guard": "15/15 OK",
+      "test_terminal_loop": "64/64 OK",
+      "total": "79/79 OK"
+    }
+  },
+  "floors": {
+    "thresholds": {
+      "STD_FLOOR": 13.44,
+      "EDGE_FLOOR": 0.0259,
+      "rule": "FAIL only when both std < 13.44 and edge < 0.0259"
+    },
+    "fresh_bare_r02": {
+      "frames": 67,
+      "distinct_frames": 67,
+      "failed": 0,
+      "min_std": 32.06,
+      "min_edge": 0.0669,
+      "exact_match_producer_samples": true
+    },
+    "fresh_credited_composite_r02": {
+      "frames": 67,
+      "distinct_frames": 67,
+      "failed": 0,
+      "min_std": 35.72,
+      "max_std": 43.61,
+      "min_edge": 0.0763
+    },
+    "recomputed_full_source_window_floor": {
+      "total_frames": 710,
+      "failed_frames": 0,
+      "rows": [
+        { "row": "R01", "frames": 74, "failed": 0, "min_std": 15.81, "min_edge": 0.0019 },
+        { "row": "R02", "frames": 67, "failed": 0, "min_std": 32.06, "min_edge": 0.0669 },
+        { "row": "R03", "frames": 138, "failed": 0, "min_std": 13.7, "min_edge": 0.0223 },
+        { "row": "R04", "frames": 87, "failed": 0, "min_std": 28.06, "min_edge": 0.0098 },
+        { "row": "R05", "frames": 111, "failed": 0, "min_std": 29.99, "min_edge": 0.0177 },
+        { "row": "R06", "frames": 111, "failed": 0, "min_std": 59.6, "min_edge": 0.2751 },
+        { "row": "R07", "frames": 104, "failed": 0, "min_std": 44.38, "min_edge": 0.6641 },
+        { "row": "R08", "frames": 18, "failed": 0, "min_std": 17.78, "min_edge": 0.0027 }
+      ]
+    }
+  },
+  "moving_video_review": {
+    "demonstrated_capability": "moving_video_input",
+    "audio_perception_claimed": false,
+    "tool": "read_file on fresh 67-frame 30fps MP4 renders",
+    "clips_inspected": [
+      "r02_credited_1080x1920.mp4 (67f, 2.233s, full credited composite with grain + captions + ESO/B. Tafreshi)",
+      "r02_credited_phone_270x480.mp4 (67f, 2.233s, phone-scale credited composite)",
+      "r02_bare_1080x1920.mp4 (67f, 2.233s, bare cropped recipe)",
+      "phone_sheet_f74_f107_f140.png (270x480 3-frame contact sheet)"
+    ],
+    "observations": {
+      "native_motion": "PASS: Milky Way band drifts upper-left while ESO Paranal AT4 open dome and secondary truss rotate/slew smoothly; smooth 1.2x time-lapse, full-bleed 9:16, zero padding/blur/fake pan",
+      "honest_observation_depiction": "PASS: clearly depicts modern ground-based night-sky observation supporting 'after astronomers found similar worlds'; no Pluto-discovery claim, discovery label, or extra overlay",
+      "credit_legibility_and_placement": "PASS: verbatim 'ESO/B. Tafreshi' (Arial Bold 50px white, 4px dark navy stroke, bbox [60,305,442,351]) remains clearly legible in motion at 270x480 phone scale even across the bright Milky Way core; clear of captions (y>=1331), telescope dome/truss (y>=688), and Shorts UI controls"
+    }
+  },
+  "blocking_finding": {
+    "id": "F1_RUN_RENDER_CREDIT_DROPOUT",
+    "location": "02_Video-Projects/034_Why-Plutos-Frozen-Heart-Has-Zero-Craters/10_Shorts/short05_pluto_reclassify/_build_034_short05_pluto_reclassify_v03.py:1148-1163",
+    "summary": "run_render omits the ESO/B. Tafreshi credit on BOTH frame 74 (first frame of R02) and frame 140 (last frame of R02), crediting only 65 of 67 R02 frames (frames 75-139).",
+    "cause": [
+      "start_frame/FPS = 74/30 = 2.466667 rounds UP to 2.467 in f'{a:.3f}', so setpts=PTS+2.467/TB and enable='gte(t,2.467)' exclude frame 74 (t=2.466667).",
+      "'-loop 1 -t 2.233 -i credit_r02.png' omits '-framerate 30', so image2 defaults to 25 fps and hits EOF under eof_action=pass before frame 140 (t=4.666667)."
+    ],
+    "reproduction_on_30fps_h264_timescale_30000": {
+      "expected_frames": [74, 140],
+      "expected_count": 67,
+      "actual_present_count": 65,
+      "actual_first_frame": 75,
+      "actual_last_frame": 139,
+      "missing_frames": [74, 140],
+      "extra_frames": [],
+      "credit_bbox_max_luma": {
+        "frame_73": 3,
+        "frame_74": 3,
+        "frame_75": 255,
+        "frame_139": 255,
+        "frame_140": 3,
+        "frame_141": 3
+      }
+    },
+    "verified_frame_exact_fix": {
+      "input_flags": "-loop 1 -framerate 30 -i credit_r02.png",
+      "filter": "overlay=0:0:format=auto:shortest=1:enable='between(n,74,140)'",
+      "present_count": 67,
+      "first_frame": 74,
+      "last_frame": 140,
+      "missing_frames": [],
+      "extra_frames": []
+    },
+    "contract_digests_unchanged_by_fix": true
+  },
+  "non_blocking_followup_notes": [
+    "Canonical source placement (<film>/07_Edit-Project/harvest_v01/matched/uhd_yb_paranal_02.mp4, sha256 78865c99...) remains separately scoped before registry enrolment/render (canonical_source_present: false).",
+    "When v05 render mode is later unlocked, update run_render hardcoded v03 paths/metadata (06_Final-Exports/v03, cuts_v03.json, pool_v03.json, terminal_loop_v03.json, declaration_file, window_4_8s_audit citing R02b)."
+  ],
+  "thread_read_to": "#7759904463"
+}
