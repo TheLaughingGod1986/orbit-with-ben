@@ -1,5 +1,5 @@
 {
-  "next_id": 6097,
+  "next_id": 6098,
   "jobs": [
     {
       "id": "J0001",
@@ -534394,6 +534394,11 @@
           "at": "2026-12-15T02:10Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-15T08:00:00Z"
+        },
+        {
+          "at": "2026-12-16T02:13Z",
+          "by": "relay",
+          "what": "condition verification queued: J6097"
         }
       ],
       "remaining_action": "Wait for independent non-producer acceptance of J5754 still-driver repair (J5748 / HOS PR1060) and reviewed corrected Squire and Simpson v03 starts",
@@ -534420,10 +534425,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET, verified 15 Dec 02:1xZ in J5966. Progress since J5874: J5748 Chief ACCEPT (gemini, 14 Dec 13:43Z) of receipt-persistence driver 9822355d via HOS PR1062/1077/1078 merged, so the PR1060 driver acceptance part is satisfied; J5744 Chief ACCEPT P5:04b Simpson v03 KEEP_START_ONLY (HOS PR1082 merged 77c53170, NAS J5744_simpson_cravat_v03 sha 12b2bf4c); J5747 Morton v02 accepted (PR1083). Still missing: an accepted corrected P4:09b Squire start (031b7501 v02 was FIX in PR1061). No queue job commissions a Squire v03/v04 start (newest HOS 011 jobs J5953-J5969 are P4:09a/P3:08b only); NAS 011 has no P4_09b file since J5743 guide v03 + PROMPT_P4_09b_v04 (13 Dec 08:40Z); no Squire commit on HOS origin/main a0663502; PR1056 (J5729 stills) and PR1060 still OPEN draft, 0 reviews. Needs a Chief commission or ruling for the Squire start, then independent acceptance, before J5729 can close. Preserve J5717/J5668/J5669/J5678/J4643/J4644 and Ben watch; no generation, spend or live change.",
-        "check_at": "2026-12-15T08:00:00Z",
+        "check_at": "2026-12-16T03:13:50+00:00",
         "last_recheck": "J5966",
         "checked_at": "2026-12-15T02:10:03+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6097"
       },
       "escalated_at": "2026-12-13T08:53Z"
     },
@@ -564636,6 +564642,37 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J6097",
+      "title": "Verify condition for J5729",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5729: NOT MET, verified 15 Dec 02:1xZ in J5966. Progress since J5874: J5748 Chief ACCEPT (gemini, 14 Dec 13:43Z) of receipt-persistence driver 9822355d via HOS PR1062/1077/1078 merged, so the PR1060 driver acceptance part is satisfied; J5744 Chief ACCEPT P5:04b Simpson v03 KEEP_START_ONLY (HOS PR1082 merged 77c53170, NAS J5744_simpson_cravat_v03 sha 12b2bf4c); J5747 Morton v02 accepted (PR1083). Still missing: an accepted corrected P4:09b Squire start (031b7501 v02 was FIX in PR1061). No queue job commissions a Squire v03/v04 start (newest HOS 011 jobs J5953-J5969 are P4:09a/P3:08b only); NAS 011 has no P4_09b file since J5743 guide v03 + PROMPT_P4_09b_v04 (13 Dec 08:40Z); no Squire commit on HOS origin/main a0663502; PR1056 (J5729 stills) and PR1060 still OPEN draft, 0 reviews. Needs a Chief commission or ruling for the Squire start, then independent acceptance, before J5729 can close. Preserve J5717/J5668/J5669/J5678/J4643/J4644 and Ben watch; no generation, spend or live change.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5729 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-16T02:13Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T02:13Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for independent non-producer acceptance of J5754 still-driver repair (J5748 / HOS PR1060) and reviewed corrected Squire and Simpson v03 starts",
+      "kind": "review",
+      "recheck_of": "J5729",
+      "due": "2026-12-16T03:13:50+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
