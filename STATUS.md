@@ -84,6 +84,6 @@ A claim past its ETA counts as stalled; the Mini's watchdog posts it to the thre
 
 | Film | Stage | By | Since (UTC) | ETA (UTC) | Note |
 |---|---|---|---|---|---|
-| 064 | upload | gemini | 2026-12-16T19:38Z | 2026-12-16T21:37Z | J4678 OWB 064 Mercury Short: Related link and pre-air spacing verification |
+| 064 | upload | gemini | 2026-12-16T20:04Z | 2026-12-16T22:03Z | J4484 OWB 064 Short 3: set Related after parent long is public |
 
 Stages: topic, script, sources, vo, shots, picture, edit, thumbs, upload.
