@@ -568008,7 +568008,7 @@
     {
       "id": "J6136",
       "title": "Verify condition for J2537",
-      "needs": "any",
+      "needs": "mini",
       "repo": "owb",
       "body": "Verify the waiting condition for J2537: NOT MET (J5773, 13 Dec 11:36Z): (1) No explicit publication approval or Chief disposition exists for local commit 83f0d2ff5a (codex/j2537-closeout-20261212 at /Volumes/MiniWork/scratch/j2537-closeout-20261212; ahead 1, behind 1002 of origin/main; not pushed to origin; no indirect push dispatched). Both OWB and HOS test_email_ratchet.py pass 8/8 with empty hold lists (9YeKm3e2xto.json already cleaned on OWB main in 046eb825c0), leaving only jobs/reviews/J2537/RECONCILIATION_2026-12-12.md unpublished in 83f0d2ff5a. (2) HOS three-commit repair J5650 is now DONE and ACCEPTED by Chief Claude (13 Dec 09:46Z, OWB #1775 #7670074397; fresh cloud clone 910 heads/tags 0 matches; HOS PR #1058 merged bd12702b; MacBook J5740 and J5757 done, OWB PR #1966 merged; HOS PR #1059 and cloud-ack J5741 still open). HOS jobs/reviews/J3532/SUPPORT_REQUEST.md (updated with 13 Dec addendum) remains NOT SENT (Ben sends himself). (3) Orbit stage 6 still waits on studio move J3012/J3962 (both blocked to 2026-12-16T08:45:00Z; official studio_split streak reads 0, last recorded day 2026-12-11, no 12/13 Dec entries recorded; OWB #1775 #7670074397 also flagged two 13 Dec Orbit API merge commits carrying personal author metadata, with J5758 in progress to block API merges). All prior Ben rewrite approvals remain valid.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J2537 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
       "ref": "",
@@ -568028,13 +568028,26 @@
           "at": "2026-12-16T09:00Z",
           "by": "relay",
           "what": "added"
+        },
+        {
+          "at": "2026-12-16T09:00Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-16T09:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Verify readiness: Decide Chief disposition of unpublished reconciliation note in local commit 83f0d2ff5a (9YeKm3e2xto.json already cleaned in 046eb825c0), track Ben sending HOS SUP",
       "kind": "review",
       "recheck_of": "J2537",
       "due": "2026-11-18T18:00:00+00:00",
-      "due_kind": "condition-verification"
+      "due_kind": "condition-verification",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [
