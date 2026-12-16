@@ -1,5 +1,5 @@
 {
-  "next_id": 6110,
+  "next_id": 6111,
   "jobs": [
     {
       "id": "J0001",
@@ -550932,6 +550932,11 @@
           "at": "2026-12-15T18:19Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-16T06:00:00Z"
+        },
+        {
+          "at": "2026-12-16T06:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J6110"
         }
       ],
       "remaining_action": "Await the independently accepted replacement surgery announcement image from the revised guide",
@@ -550958,10 +550963,11 @@
       "hold": {
         "type": "input",
         "condition": "No replacement P3:08b start still is independently accepted (checked J6082, 15 Dec 18:2xZ). v05 still (J6046, HOS #1140) got FIX in J6048/J6049; J6051 image decision cancelled. Now on the v06/v07 offline route: J6075 F1-F3 cleanup done, J6076 independent non-Claude review still open (rerouted to codex), then J6077 Chief decision; any new zero-credit Create, its independent review and a separate Chief image acceptance follow. J5924 v01 (HOS #1098) stays blocked; all original generation gates and Ben-watch holds remain intact.",
-        "check_at": "2026-12-16T06:00:00Z",
+        "check_at": "2026-12-16T07:00:07+00:00",
         "last_recheck": "J6082",
         "checked_at": "2026-12-15T18:19:56+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6110"
       }
     },
     {
@@ -565774,6 +565780,37 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J6110",
+      "title": "Verify condition for J5924",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5924: No replacement P3:08b start still is independently accepted (checked J6082, 15 Dec 18:2xZ). v05 still (J6046, HOS #1140) got FIX in J6048/J6049; J6051 image decision cancelled. Now on the v06/v07 offline route: J6075 F1-F3 cleanup done, J6076 independent non-Claude review still open (rerouted to codex), then J6077 Chief decision; any new zero-credit Create, its independent review and a separate Chief image acceptance follow. J5924 v01 (HOS #1098) stays blocked; all original generation gates and Ben-watch holds remain intact.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5924 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-16T06:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T06:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await the independently accepted replacement surgery announcement image from the revised guide",
+      "kind": "review",
+      "recheck_of": "J5924",
+      "due": "2026-12-16T07:00:07+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
