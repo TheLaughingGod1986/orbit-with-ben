@@ -565317,6 +565317,11 @@
           "at": "2026-12-16T08:15Z",
           "by": "relay",
           "what": "condition verification queued: J6129"
+        },
+        {
+          "at": "2026-12-16T08:16Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-16T12:45:00Z"
         }
       ],
       "remaining_action": "Complete the accepted dispatch fix merge and verify relay deployment",
@@ -565336,10 +565341,12 @@
         "note": "Opened main-based PR #2031 at 489c3431b70dd0eb70146f98e7b9dc5c28c93d39; 143 related plus 130 relay tests pass, privacy/c"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "J6105 accepts PR 2031 at 489c3431 after independent J6104 KEEP. Safe merge stopped on concurrent main movement; automatic review rejected retry. Subsequent base review found queue-only progress and no relevant code changes. Decision committed locally at 040bdec426 on codex/j6105-decision for Claude Code publication. Elected Chief must verify merge on main and relay deployment before closing J6101; J6000/J6076 remain assigned to Gemini.",
-        "check_at": "2026-12-16T09:15:01+00:00",
-        "recheck_task": "J6129"
+        "type": "input",
+        "condition": "NOT MET (J6129, 08:18Z): PR 2031 still OPEN at exact reviewed head 489c3431b70dd0eb70146f98e7b9dc5c28c93d39, base main, not merged and not an ancestor of origin/main. Decision 040bdec426 is on main (PR 2034, J6106). J6105 is still blocked awaiting the elected Chief: jobs.py reopen J6105, re-verify head/base/checks, merge PR 2031 under role identity, then verify relay deployment. J6101 closes only after merge on main + deployment readback. J6000/J6076 remain assigned to Gemini.",
+        "check_at": "2026-12-16T12:45:00Z",
+        "last_recheck": "J6129",
+        "checked_at": "2026-12-16T08:16:51+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-16T06:02Z"
     },
