@@ -496099,9 +496099,14 @@
           "at": "2026-12-16T11:21Z",
           "by": "relay",
           "what": "condition verification queued: J6143"
+        },
+        {
+          "at": "2026-12-16T11:27Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-16T12:21:29Z"
         }
       ],
-      "remaining_action": "Obtain independent credited telescope review, verified source placement and Chief registry merge before rendering",
+      "remaining_action": "Await credit timing correction, independent acceptance, source placement and registry merge",
       "kind": "assembly",
       "plain": "Repairing the ending and number graphic in the Pluto Short",
       "taskKeys": [
@@ -496122,12 +496127,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "NOT MET at 19:20Z (J6085): J5999 is done; live PR #2015 is OPEN at unchanged b2d8066997a0550e097c11805f6161c45b48c11b, based on main, with no reviews/comments. J6000 remains open and unclaimed; no review file, review PR or independent ACCEPT found. Main registry still contains v03 only; no credited v05 enrolment or Chief merge. J5999 candidate also requires separately scoped checksum-verified canonical source placement before enrolment. Resume only after exact-head independent non-producer ACCEPT with actual review path/hash, including required bounded moving-video evidence, source placement, and separately reviewed local Chief registry merge. Preserve cumulative three-asset/20-active-minute budget, all master gates, independent final review and Ben watch.",
-        "check_at": "2026-12-16T12:21:29+00:00",
-        "last_recheck": "J6085",
-        "checked_at": "2026-12-15T19:19:08+00:00",
-        "checked_by": "codex",
-        "recheck_task": "J6143"
+        "condition": "NOT MET (J6143, 16 Dec 11:28Z): J6000 is now done with independent FIX, not ACCEPT. Owner PR2032 OPEN at bad76140adc8922fff490b8da2861ff9e76040da; jobs/reviews/J6000/REVIEW.md SHA256 dc1a2c271d7a8f4203d8430b239333836cd8427dc4c4bd433612643530d9368a verified directly. Candidate PR2015 remains OPEN at b2d8066997a0550e097c11805f6161c45b48c11b. Review found run_render omits ESO/B. Tafreshi on frames 74 and 140: 65/67 credited. Needs bounded frame-exact overlay correction and regression proving all 67 credited with adjacent frames clean, then independent exact-head ACCEPT. Review reports moving-video evidence passed; this verifier claims no motion perception. Canonical source placement with verified SHA256 and separately reviewed Chief registry merge remain required; registry contains v03 only. No new corrective queue task found. Preserve cumulative budget, all master gates, independent final review and Ben watch; no render release.",
+        "check_at": "2026-12-16T12:21:29Z",
+        "last_recheck": "J6143",
+        "checked_at": "2026-12-16T11:27:13+00:00",
+        "checked_by": "codex"
       }
     },
     {
