@@ -565413,6 +565413,11 @@
           "at": "2026-12-16T05:20Z",
           "by": "relay",
           "what": "condition verification queued: J6107"
+        },
+        {
+          "at": "2026-12-16T05:21Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-16T07:00:00Z"
         }
       ],
       "remaining_action": "Publish the decision, then verify the accepted fix is merged and deployed",
@@ -565432,10 +565437,12 @@
         "note": "Decision committed at 040bdec426. Safe merge stopped on moving main; automatic approval rejected retry. Reviewed queue-o"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j6105-decision codex/j6105-decision",
-        "check_at": "2026-12-16T06:20:04+00:00",
-        "recheck_task": "J6107"
+        "type": "input",
+        "condition": "NOT MET (J6107, 05:2xZ 16 Dec): publish job J6106 still open/unclaimed; branch codex/j6105-decision (040bdec426, local in /Volumes/MiniWork/scratch/j6105-decision) not on origin, no PR; PR #2031 still OPEN at 489c3431, not merged. Reopen J6105 once J6106 is done and the decision commit is on main.",
+        "check_at": "2026-12-16T07:00:00Z",
+        "last_recheck": "J6107",
+        "checked_at": "2026-12-16T05:21:35+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
