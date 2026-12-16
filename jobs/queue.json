@@ -565548,13 +565548,25 @@
           "at": "2026-12-16T05:34Z",
           "by": "codex",
           "what": "reopened: Chief verified PR 2034 MERGED at 05:33:26Z, merge 322331fc8041576fa6d1641c2f12e1d21b2d07c9 contains exact reviewed 040bdec426. Reopen solely to claim and record completed publication review."
+        },
+        {
+          "at": "2026-12-16T05:34Z",
+          "by": "codex",
+          "what": "rerouted to codex: Publication worker finished; elected Chief owns the verified merge completion record for this review."
         }
       ],
       "remaining_action": "Merge the reviewed decision note and hand back the deployment work",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "publish_key": "owb@040bdec426",
-      "mini_only": true
+      "mini_only": true,
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "open",
+        "by": ""
+      }
     },
     {
       "id": "J6107",
