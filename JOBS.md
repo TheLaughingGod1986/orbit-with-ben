@@ -108,6 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6157 | mini | blocked | codex | – | review · Verify condition for J6115 |  |
 | J6158 | any | claimed | codex | 2026-12-16T18:19Z | 011 picture · chief · HOS 011: resolve stopped experiment and decide separate recommission |  |
 | J6159 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6157 via Claude Code after privacy review (6d5a50e0e2) |  |
+| J6160 | mini | open (after J6158) | – | – | 011 picture · assembly · HOS 011: prepare isolated J6158-S1 successor offline |  |
 
 Recently finished:
 
