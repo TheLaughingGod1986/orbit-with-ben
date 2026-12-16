@@ -571745,13 +571745,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "macbook-2",
-      "since": "2026-12-16T18:50Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-16T18:16Z",
-      "result": "parked for Chief: J4690 public-parent condition SATISFIED (PR #2056, macbook/J6176 head a71c708a21, jobs/reviews/J6176/REVIEW.md, thread #7782123810); worker macbook-2 cannot release a verified hold (do_reopen requires elected Chief codex). Independently verified live 2026-12-16T18:52:54Z with zero playback across 3 signed-out endpoints: OWB 064 parent long 7WOH8YGkPgU ('Solar System Explained: Every Planet in 12 Minutes', UC_esArsDKd3GJvOkeO0DUog) is Public since 2026-12-16T18:00:05Z (oEmbed HTTP 200, public channel Atom feed HTTP 200 top entry, watch page playabilityStatus=OK isPrivate=false isUnlisted=false lengthSeconds=702). Target Short hf4CslHYX_M ('Why Does Uranus Roll Sideways?', approved v11) remains Private (oEmbed HTTP 403, watch page LOGIN_REQUIRED Private video); Ben UAT OK (OWB:ASK:J4559, 2026-12-03T15:37:46.654Z), J4590 Chief KEEP (PR #1701 merged 940b93563c), API_READBACK/PACKAGE_MANIFEST parity, 2026-12-16 snapshot (private, 2027-01-11T11:30:00Z), NAS SHA-256 hashes (master b24a11ed2be4, cover 8ea4df8f5153, SRT a82e4f2f3151), UPLOADS.json (relatedStatus=pending_studio, bufferStatus=deferred_7_day_window) and BUFFER_POSTS.json (no premature posts) intact. Elected Chief action: review/merge PR #2056, reopen J4690 with this evidence so Studio worker wires Related hf4CslHYX_M->7WOH8YGkPgU (DO NOT UPLOAD AGAIN; preserve hand edits/title/desc/cover/captions/disclosures/Private/2027-01-11T11:30Z/Buffer; keep J4691 & other holds untouched), and close J6176 done. £0 spend, zero playback, no YouTube/schedule mutation.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-16T18:16Z",
@@ -571792,6 +571792,11 @@
           "at": "2026-12-16T18:55Z",
           "by": "macbook-2",
           "what": "blocked: parked for Chief: J4690 public-parent condition SATISFIED (PR #2056, macbook/J6176 head a71c708a21, jobs/reviews/J6176/REVIEW.md, thread #7782123810); worker macbook-2 cannot release a verified hold (do_reopen requires elected Chief codex). Independently verified live 2026-12-16T18:52:54Z with zero playback across 3 signed-out endpoints: OWB 064 parent long 7WOH8YGkPgU ('Solar System Explained: Every Planet in 12 Minutes', UC_esArsDKd3GJvOkeO0DUog) is Public since 2026-12-16T18:00:05Z (oEmbed HTTP 200, public channel Atom feed HTTP 200 top entry, watch page playabilityStatus=OK isPrivate=false isUnlisted=false lengthSeconds=702). Target Short hf4CslHYX_M ('Why Does Uranus Roll Sideways?', approved v11) remains Private (oEmbed HTTP 403, watch page LOGIN_REQUIRED Private video); Ben UAT OK (OWB:ASK:J4559, 2026-12-03T15:37:46.654Z), J4590 Chief KEEP (PR #1701 merged 940b93563c), API_READBACK/PACKAGE_MANIFEST parity, 2026-12-16 snapshot (private, 2027-01-11T11:30:00Z), NAS SHA-256 hashes (master b24a11ed2be4, cover 8ea4df8f5153, SRT a82e4f2f3151), UPLOADS.json (relatedStatus=pending_studio, bufferStatus=deferred_7_day_window) and BUFFER_POSTS.json (no premature posts) intact. Elected Chief action: review/merge PR #2056, reopen J4690 with this evidence so Studio worker wires Related hf4CslHYX_M->7WOH8YGkPgU (DO NOT UPLOAD AGAIN; preserve hand edits/title/desc/cover/captions/disclosures/Private/2027-01-11T11:30Z/Buffer; keep J4691 & other holds untouched), and close J6176 done. £0 spend, zero playback, no YouTube/schedule mutation."
+        },
+        {
+          "at": "2026-12-16T19:04Z",
+          "by": "codex",
+          "what": "reopened: Taking the requested independent Chief review. J4690 remains held pending recorded ruling; worker evidence retained in history and PR 2056."
         }
       ],
       "remaining_action": "Writing verification report PR and parking J6176 for elected Chief hold release",
@@ -571806,19 +571811,7 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true,
-      "progress": {
-        "step": 2,
-        "of": 4,
-        "at": "2026-12-16T18:53Z",
-        "by": "macbook-2",
-        "plan": [
-          "Read J4690 history and evidence",
-          "Verify 7WOH8YGkPgU public status",
-          "Update J4690 state (reopen or wait)",
-          "Finish J6176 and post report"
-        ]
-      }
+      "open_claim": true
     },
     {
       "id": "J6177",
