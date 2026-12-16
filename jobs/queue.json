@@ -569236,9 +569236,14 @@
           "at": "2026-12-16T13:18Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-16T13:18Z",
+          "by": "claudecode",
+          "what": "step 1 of 3 done: Still MET: channel_daily.json (through 2026-12-14, commit da193069d5) has 2026-12-13 row 7 views/53 min"
         }
       ],
-      "remaining_action": "Re-check the FOH snapshot still holds 13 Dec rows",
+      "remaining_action": "Record the MET recheck on J5739",
       "kind": "review",
       "recheck_of": "J5739",
       "due": "2026-12-16T14:15:15+00:00",
@@ -569252,7 +569257,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
         "at": "2026-12-16T13:18Z",
         "by": "claudecode",
@@ -569260,7 +569265,8 @@
           "Re-check snapshot for 13 Dec",
           "Record recheck on J5739",
           "Report"
-        ]
+        ],
+        "note": "Still MET: channel_daily.json (through 2026-12-14, commit da193069d5) has 2026-12-13 row 7 views/53 min"
       },
       "taskKeys": [
         "WW2:015"
