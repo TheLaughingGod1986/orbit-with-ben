@@ -106,6 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6180 | mini | blocked | codex | – | 011 picture · chief · HOS 011: decide explicit live commission for accepted J6158-S1 wiring |  |
 | J6185 | mini | open | – | – | review · Verify condition for J3739 |  |
 | J6186 | mini | open | – | – | review · Verify condition for J6044 |  |
+| J6187 | mini | open | – | – | for claudecode · assembly · Publish J3739 via Claude Code after privacy review (27fd6c9cc2) |  |
 
 Recently finished:
 
