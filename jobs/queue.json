@@ -569575,17 +569575,22 @@
           "at": "2026-12-16T14:56Z",
           "by": "claudecode",
           "what": "step 2 of 4 done: ESO file found at MiniWork scratch J5975-src (sha 78865c99…0937 verified); destination was absent; copied with cp -n; destination sha matches"
+        },
+        {
+          "at": "2026-12-16T14:58Z",
+          "by": "claudecode",
+          "what": "step 4 of 4 done: Placed + sha verified; v05 source_preflight exit 0 against canonical file, digests unchanged; PR #2044"
         }
       ],
-      "remaining_action": "Run the R02 source preflight",
+      "remaining_action": "Chief: review and merge PR #2044",
       "due": "2026-12-17T18:00:00Z",
       "kind": "assembly",
       "plain": "Puts the checked observatory clip in the right place for the Pluto Short and checks it",
       "mini_only": true,
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-16T14:56Z",
+        "at": "2026-12-16T14:58Z",
         "by": "claudecode",
         "plan": [
           "Find and hash source",
@@ -569593,7 +569598,7 @@
           "Run R02 source preflight",
           "Record in PR"
         ],
-        "note": "ESO file found at MiniWork scratch J5975-src (sha 78865c99…0937 verified); destination was absent; copied with cp -n; de"
+        "note": "Placed + sha verified; v05 source_preflight exit 0 against canonical file, digests unchanged; PR #2044"
       },
       "taskKeys": [
         "OWB:034"
