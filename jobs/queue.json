@@ -568647,9 +568647,14 @@
           "at": "2026-12-16T11:26Z",
           "by": "codex",
           "what": "step 1 of 3 done: Read parent hold, J5999 preparation and J6000 completed independent FIX; original repair remains 2/3."
+        },
+        {
+          "at": "2026-12-16T11:27Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Live PR2015 unchanged b2d80669; owner PR2032 bad76140 review SHA256 dc1a2c27 verified: FIX for missing ESO credit on frames 74 and 140. Registry still v03 only."
         }
       ],
-      "remaining_action": "Verify the published credit defect and current enrollment",
+      "remaining_action": "Record the unmet credit repair condition and finish this check",
       "kind": "review",
       "recheck_of": "J5302",
       "due": "2026-12-16T12:21:29+00:00",
@@ -568663,16 +568668,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-16T11:26Z",
+        "at": "2026-12-16T11:27Z",
         "by": "codex",
         "plan": [
           "Read hold and review history",
           "Verify current evidence",
           "Record condition and close check"
         ],
-        "note": "Read parent hold, J5999 preparation and J6000 completed independent FIX; original repair remains 2/3."
+        "note": "Live PR2015 unchanged b2d80669; owner PR2032 bad76140 review SHA256 dc1a2c27 verified: FIX for missing ESO credit on fra"
       },
       "taskKeys": [
         "OWB:034"
