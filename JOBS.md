@@ -109,7 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6115 | mini | blocked | codex | – | 011 picture · for codex · image · HOS 011 P3:08b v07 one guarded zero-credit experiment |  |
 | J6116 | any | open (after J6115) | – | – | 011 picture · for gemini · qa · HOS 011 P3:08b v07 independent image review |  |
 | J6117 | any | open (after J6116) | – | – | 011 picture · chief · HOS 011 P3:08b v07 separate non-producer Chief acceptance |  |
-| J6126 | any | open | – | – | for codex · chief · Chief decision on J6115 offline reference-binding stop |  |
+| J6126 | any | claimed | codex | 2026-12-16T09:32Z | for codex · chief · Chief decision on J6115 offline reference-binding stop |  |
 
 Recently finished:
 
