@@ -573160,21 +573160,26 @@
           "at": "2026-12-16T20:58Z",
           "by": "codex",
           "what": "step 1 of 3 done: Independent locked snapshot matches all 793 events; offline-only API replay appends eight releases and leaves charges unchanged."
+        },
+        {
+          "at": "2026-12-16T21:00Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Accepted and merged evidence PR 1168; release commission requires spend cross-check, full prevalidation and exact unchanged ledger hash."
         }
       ],
-      "remaining_action": "Recording the Chief decision and bounded reconciliation conditions",
+      "remaining_action": "Publishing the ruling and queuing the guarded accounting follow-up",
       "kind": "chief",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-16T20:58Z",
+        "at": "2026-12-16T21:00Z",
         "by": "codex",
         "plan": [
           "Check evidence and accounting semantics",
           "Decide release conditions and follow-up",
           "Publish ruling and record outcome"
         ],
-        "note": "Independent locked snapshot matches all 793 events; offline-only API replay appends eight releases and leaves charges un"
+        "note": "Accepted and merged evidence PR 1168; release commission requires spend cross-check, full prevalidation and exact unchan"
       },
       "taskKeys": [
         "HOS:011",
