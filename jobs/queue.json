@@ -574438,16 +574438,21 @@
           "at": "2026-12-16T22:42Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Read J6203 DECISION.md, J6202 REVIEW.md, J6158_S1_v04 active_generation.py, attrib.py, and J6180 REVOCATION.json"
+        },
+        {
+          "at": "2026-12-16T22:43Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified WriterLock is non-blocking flock on ~/_desk/state/flow/shared/writer.lock, CDP 9222 Flow tab is on flow.google.com/, and nas_offload PID 19533 is already running (using MiniWork SSD)"
         }
       ],
-      "remaining_action": "Inspecting SharedFlowAccounting lock and current Flow browser tab state",
+      "remaining_action": "Collecting bounded read-only Flow observations under shared writer lock",
       "kind": "studio",
       "plain": "Check how Flow shows unfinished pictures before fixing the anesthesia safety check",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-16T22:42Z",
+        "at": "2026-12-16T22:43Z",
         "by": "gemini",
         "plan": [
           "Inspect lock & browser state",
@@ -574456,7 +574461,7 @@
           "Run HOS repo checks & commit PR",
           "Post report on HOS desk & OWB thread"
         ],
-        "note": "Read J6203 DECISION.md, J6202 REVIEW.md, J6158_S1_v04 active_generation.py, attrib.py, and J6180 REVOCATION.json"
+        "note": "Verified WriterLock is non-blocking flock on ~/_desk/state/flow/shared/writer.lock, CDP 9222 Flow tab is on flow.google."
       },
       "taskKeys": [
         "HOS:011"
