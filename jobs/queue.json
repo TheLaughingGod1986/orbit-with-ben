@@ -565463,9 +565463,14 @@
           "at": "2026-12-16T05:21Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-16T07:00:00Z"
+        },
+        {
+          "at": "2026-12-16T05:35Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-16T07:00:00Z"
         }
       ],
-      "remaining_action": "Publish the decision, then verify the accepted fix is merged and deployed",
+      "remaining_action": "Finish the accepted dispatch fix merge and verify relay deployment after publication is recorded",
       "due": "2026-12-16T08:00:00Z",
       "kind": "chief",
       "plain": "Decides whether the reviewed dispatch fix can be merged",
@@ -565482,12 +565487,9 @@
         "note": "Decision committed at 040bdec426. Safe merge stopped on moving main; automatic approval rejected retry. Reviewed queue-o"
       },
       "hold": {
-        "type": "input",
-        "condition": "NOT MET (J6107, 05:2xZ 16 Dec): publish job J6106 still open/unclaimed; branch codex/j6105-decision (040bdec426, local in /Volumes/MiniWork/scratch/j6105-decision) not on origin, no PR; PR #2031 still OPEN at 489c3431, not merged. Reopen J6105 once J6106 is done and the decision commit is on main.",
-        "check_at": "2026-12-16T07:00:00Z",
-        "last_recheck": "J6107",
-        "checked_at": "2026-12-16T05:21:35+00:00",
-        "checked_by": "claudecode"
+        "type": "dependency",
+        "condition": "J6106 Chief review ACCEPT: decision commit 040bdec426 is now on main via PR 2034 merge 322331fc8041576fa6d1641c2f12e1d21b2d07c9, GitHub verified 05:33:26Z. J6106 returned to Claude Code solely to verify merged state and record publication done; no merge authority delegated. Once that completion is recorded, reopen J6105 for accepted PR 2031 exact 489c3431 merge using current authority/head/base/checks and role identity, then verify relay deployment. J6101 remains held until code merge and deployment verified.",
+        "check_at": "2026-12-16T07:00:00Z"
       }
     },
     {
