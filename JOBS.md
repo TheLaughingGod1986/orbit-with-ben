@@ -111,7 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6178 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6169 via Claude Code after privacy review (e5165010c6) |  |
 | J6179 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6175 via Claude Code after privacy review (ea03e06b60) |  |
 | J6180 | mini | blocked | codex | – | 011 picture · chief · HOS 011: decide explicit live commission for accepted J6158-S1 wiring |  |
-| J6182 | mini | claimed | claudecode | 2026-12-16T19:46Z | for claudecode · assembly · Publish J6176 via Claude Code after privacy review (4d76c612d7) |  |
+| J6182 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6176 via Claude Code after privacy review (4d76c612d7) |  |
 | J6183 | cloud | claimed | codex | 2026-12-16T21:17Z | 137 script · for claude · chief · HOS 137: independent Shorts lock and bounded commission after J6177 | J6177 |
 | J6184 | mini | open | – | – | for claudecode · assembly · Publish completed J6177 documentary Chief ruling after privacy review | J6177 |
 
