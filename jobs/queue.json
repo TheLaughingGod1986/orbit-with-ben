@@ -566830,19 +566830,29 @@
           "at": "2026-12-16T07:03Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T07:04Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Read the latest Studio performance figures",
+      "remaining_action": "Check CDP browsers, disk offload status, and existing Studio read tooling",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-16T07:03Z",
+        "of": 5,
+        "at": "2026-12-16T07:04Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check browsers & disk",
+          "Read OWB Studio metrics",
+          "Read HOS Studio metrics",
+          "Run studio_reach & rebuild tracker",
+          "Commit & report"
+        ]
       }
     }
   ],
