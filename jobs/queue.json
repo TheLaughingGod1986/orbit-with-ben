@@ -575000,13 +575000,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-16T23:45Z",
-      "eta": "2026-12-17T01:45Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-16T23:03Z",
-      "result": "",
+      "result": "Independent review delivered: FIX report and all six evidence files merged in HOS PR 1179, head 82bcee9ee7, merge 66a087b134a5f2fa0b971191f84051452ec2d5d3; publication accepted in J6215 Chief ruling. Two medium DOM-classifier gaps plus missing submit AST binding pin; all four probes remain STOP unknown in shipped disabled guard. Existing J6214 after J6213 now owns separate non-producer Chief acceptance/correction and binding decision. No PR 1178 merge or execution approval; J6195 held, old armed hash revoked and J6115 permanent STOP.",
       "history": [
         {
           "at": "2026-12-16T23:03Z",
@@ -575052,6 +575052,11 @@
           "at": "2026-12-16T23:45Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T23:45Z",
+          "by": "codex",
+          "what": "done: Independent review delivered: FIX report and all six evidence files merged in HOS PR 1179, head 82bcee9ee7, merge 66a087b134a5f2fa0b971191f84051452ec2d5d3; publication accepted in J6215 Chief ruling. Two medium DOM-classifier gaps plus missing submit AST binding pin; all four probes remain STOP unknown in shipped disabled guard. Existing J6214 after J6213 now owns separate non-producer Chief acceptance/correction and binding decision. No PR 1178 merge or execution approval; J6195 held, old armed hash revoked and J6115 permanent STOP."
         }
       ],
       "remaining_action": "Publish the finished review through Claude Code privacy review",
@@ -575069,7 +575074,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "66a087b134a5f2fa0b971191f84051452ec2d5d3"
     },
     {
       "id": "J6214",
