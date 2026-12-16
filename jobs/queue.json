@@ -542569,6 +542569,11 @@
           "at": "2026-12-16T05:42Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-16T11:30:00Z"
+        },
+        {
+          "at": "2026-12-16T05:47Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-16T11:30:00Z"
         }
       ],
       "remaining_action": "Await the delegated independent thumbnail decision and its rebuild follow-up",
@@ -542600,12 +542605,12 @@
         "OWB:019"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "J5965 input is delivered. Await J6103 explicit non-maker decision by delegated reviewer claudecode on PR 2013 head 846990bbf78b0edaf7531fc722caba3719f0fa03: both independent verdicts FIX. Codex producer recused. Require recorded disposition and versioned rebuild plus independent-review dependencies if commissioned, then elected Chief releases this hold and closes J5819. Do not repeat a missing-Gemini check; do not infer approval from reset time.",
+        "type": "input",
+        "condition": "MET: J6103 non-maker final disposition recorded (PR #2035, jobs/reviews/J5819/DECISION_J6103.md @ 6e32492307): 020 Jupiter v01 8fed2d08 and 019 Andromeda v01 8b75a994 both REJECTED (FIX); v02 rebuild J6108 (codex) and fresh independent review J6109 (after J6108) queued. Elected Chief to merge PR #2013 + PR #2035, then reopen and close J5819 citing DECISION_J6103.md. No PASS, Studio, ledger or spend.",
         "check_at": "2026-12-16T11:30:00Z",
         "last_recheck": "J6103",
-        "checked_at": "2026-12-16T05:42:00+00:00",
-        "checked_by": "codex"
+        "checked_at": "2026-12-16T05:47:54+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
