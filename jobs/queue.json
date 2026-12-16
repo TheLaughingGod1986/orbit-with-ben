@@ -509359,9 +509359,14 @@
           "at": "2026-12-16T22:29Z",
           "by": "relay",
           "what": "no longer waits on Ben: OK'd, delivered by J6204"
+        },
+        {
+          "at": "2026-12-16T22:47Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-17T06:00:00Z"
         }
       ],
-      "remaining_action": "Publish the completed watch-delivery records through Claude Code; Ben’s watch card is ready",
+      "remaining_action": "Wait for corrected delivery records and Chief verification of their merge",
       "due": "2026-12-23T18:00:00Z",
       "kind": "assembly",
       "plain": "Builds the finished P-38 film for Ben to watch once its narration fix is in",
@@ -509382,9 +509387,9 @@
       },
       "mini_only": true,
       "hold": {
-        "type": "ben",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j5443-watch-delivery codex/j5443-watch-delivery",
-        "check_at": "2026-12-15T10:57:34+00:00"
+        "type": "dependency",
+        "condition": "J6208 must publish clean privacy-corrected records and elected Chief must verify their merge before J5443 closes. J6205 privacy FIX upheld; original cd5cba072f must not be published.",
+        "check_at": "2026-12-17T06:00:00Z"
       },
       "awaits_was": {
         "what": "Watch the finished P-38 film and flag any picture, narration or caption changes before upload",
