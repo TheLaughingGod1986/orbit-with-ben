@@ -568323,9 +568323,14 @@
           "at": "2026-12-16T09:32Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T09:33Z",
+          "by": "codex",
+          "what": "step 0 of 2 done: Chief review recorded separately in three review steps; production deploy already completed as 7cb9ef05."
         }
       ],
-      "remaining_action": "Chief: review and merge PR #2039, then production deploy",
+      "remaining_action": "Record production verification and close the phone-link fix",
       "due": "2026-12-16T18:00:00Z",
       "for": "codex",
       "kind": "assembly",
@@ -568340,11 +568345,14 @@
       },
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-16T09:32Z",
+        "of": 2,
+        "at": "2026-12-16T09:33Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Deploy approved fix",
+          "Verify and record production result"
+        ],
+        "note": "Chief review recorded separately in three review steps; production deploy already completed as 7cb9ef05."
       }
     },
     {
