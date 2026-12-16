@@ -567122,15 +567122,20 @@
           "at": "2026-12-16T07:43Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: Corrected adapter J6127/still_driver.py built: single binding change (slots 1/2 -> _GC/_style_refs/basename); diffs vs J6115 stop and J6009 written"
+        },
+        {
+          "at": "2026-12-16T07:46Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: Attempt state empty (read-only); dry run zero NAS/browser effects; 22/22 protected AST-identical; suites on actual corrected module: 30/30, 11/11, row-negative 11/11"
         }
       ],
-      "remaining_action": "AST check, attempt-state read and offline dry run",
+      "remaining_action": "Publish evidence PR and park for separate Chief preflight",
       "kind": "assembly",
       "plain": "Fix and test the surgery picture preparation without generating anything",
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-16T07:43Z",
+        "at": "2026-12-16T07:46Z",
         "by": "claudecode",
         "plan": [
           "Corrected adapter + diffs",
@@ -567138,7 +567143,7 @@
           "30+11 suites + negative tests",
           "Publish PR and park for Chief"
         ],
-        "note": "Corrected adapter J6127/still_driver.py built: single binding change (slots 1/2 -> _GC/_style_refs/basename); diffs vs J"
+        "note": "Attempt state empty (read-only); dry run zero NAS/browser effects; 22/22 protected AST-identical; suites on actual corre"
       },
       "taskKeys": [
         "HOS:011"
