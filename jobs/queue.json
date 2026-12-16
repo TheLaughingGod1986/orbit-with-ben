@@ -574964,23 +574964,29 @@
           "at": "2026-12-16T23:12Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-16T23:13Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Read decisions, observation fixtures, complete novel guard/test diff and preserved driver. Offline probes reproduce false DOM-inactive states; final coverage gate still STOPs."
         }
       ],
-      "remaining_action": "Review the disabled activity guard and its tests",
+      "remaining_action": "Verify classifier gaps and write the independent review",
       "for": "codex",
       "kind": "review",
       "model": "gpt-6.1-sol",
       "plain": "Non-Claude review of the fail-closed v05 activity guard",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-16T23:12Z",
+        "at": "2026-12-16T23:13Z",
         "by": "codex",
         "plan": [
           "Read decisions and complete diff",
           "Run offline tests and inspect failure paths",
           "Write independent review and hand off"
-        ]
+        ],
+        "note": "Read decisions, observation fixtures, complete novel guard/test diff and preserved driver. Offline probes reproduce fals"
       },
       "taskKeys": [
         "HOS:011"
