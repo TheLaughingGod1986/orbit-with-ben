@@ -1,5 +1,5 @@
 {
-  "next_id": 6121,
+  "next_id": 6122,
   "jobs": [
     {
       "id": "J0001",
@@ -556447,6 +556447,11 @@
           "at": "2026-12-15T22:47Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-16T01:00:00Z"
+        },
+        {
+          "at": "2026-12-16T06:48Z",
+          "by": "relay",
+          "what": "condition verification queued: J6121"
         }
       ],
       "remaining_action": "Await Claude disposition of the independent archive-repair findings and fresh acceptance",
@@ -556469,10 +556474,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (J6091, 15 Dec 2026). Live HOS PR 1131 remains OPEN at 1e0585b7577e2b3d6076f7ef40cac86151a52d77; independent J5998 review PR 1132 remains OPEN at 84ace13bc15da67aa8a83c3535610a345849dc1d and recommends FIX A-D. Both PR comment and review timelines are empty. Paginated owner comments on OWB 1775 through 7752262205 and HOS 694 through 7745222704 contain no superseding acceptance. Binding CHIEF_DECISION_2026-12-15.md requires fresh Claude acceptance, not producer Codex. Claude remains down until 2026-12-16T00:41:00Z; recheck after return, never release from time alone. J5926 remains STOPPED; J4659 held; J5996 unchanged.",
-        "check_at": "2026-12-16T01:00:00Z",
+        "check_at": "2026-12-16T07:48:51+00:00",
         "last_recheck": "J6091",
         "checked_at": "2026-12-15T22:47:39+00:00",
-        "checked_by": "codex"
+        "checked_by": "codex",
+        "recheck_task": "J6121"
       }
     },
     {
@@ -566489,6 +566495,37 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J6121",
+      "title": "Verify condition for J5989",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5989: NOT MET (J6091, 15 Dec 2026). Live HOS PR 1131 remains OPEN at 1e0585b7577e2b3d6076f7ef40cac86151a52d77; independent J5998 review PR 1132 remains OPEN at 84ace13bc15da67aa8a83c3535610a345849dc1d and recommends FIX A-D. Both PR comment and review timelines are empty. Paginated owner comments on OWB 1775 through 7752262205 and HOS 694 through 7745222704 contain no superseding acceptance. Binding CHIEF_DECISION_2026-12-15.md requires fresh Claude acceptance, not producer Codex. Claude remains down until 2026-12-16T00:41:00Z; recheck after return, never release from time alone. J5926 remains STOPPED; J4659 held; J5996 unchanged.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5989 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-16T06:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T06:48Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await Claude disposition of the independent archive-repair findings and fresh acceptance",
+      "kind": "review",
+      "recheck_of": "J5989",
+      "due": "2026-12-16T07:48:51+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
