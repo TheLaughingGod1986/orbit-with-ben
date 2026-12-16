@@ -570133,15 +570133,20 @@
           "at": "2026-12-16T16:33Z",
           "by": "claudecode",
           "what": "step 2 of 5 done: Successor adapter built: bindings only; helper byte-identical; existing 30/11/11/15 tests pass on the actual module"
+        },
+        {
+          "at": "2026-12-16T16:36Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: Predecessor check proposed (disabled, not wired) + 23 new tests; 30/11/11/15/23 pass; dry run: live off, 0 browser/attachments/Creates/NAS writes"
         }
       ],
-      "remaining_action": "Writing disabled predecessor-check proposal and tests",
+      "remaining_action": "Waiting for full HOS check, then report, PR and park",
       "kind": "assembly",
       "plain": "Prepare a separate surgery picture attempt without generating anything",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-16T16:33Z",
+        "at": "2026-12-16T16:36Z",
         "by": "claudecode",
         "plan": [
           "Read J6140 adapter + J6158 decision",
@@ -570150,7 +570155,7 @@
           "Run tests, dry run, check_all",
           "PR and park for Chief"
         ],
-        "note": "Successor adapter built: bindings only; helper byte-identical; existing 30/11/11/15 tests pass on the actual module"
+        "note": "Predecessor check proposed (disabled, not wired) + 23 new tests; 30/11/11/15/23 pass; dry run: live off, 0 browser/attac"
       },
       "taskKeys": [
         "HOS:011"
