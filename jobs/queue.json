@@ -568944,9 +568944,14 @@
           "at": "2026-12-16T12:06Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T12:06Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Chief score decision: give Battle of the Bulge a 6/6 name or re-score, or shelve it",
+      "remaining_action": "Reading WW2 rules, J3870 history, thread, and scorecard evidence",
       "kind": "review",
       "recheck_of": "J3870",
       "mini_only": true,
@@ -568962,12 +568967,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-16T12:06Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read rules and J3870 state",
+          "Check WW2 016 scorecard and git/thread history",
+          "Update J3870 wait or reopen",
+          "Finish J6148 and post report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:016"
+      ]
     }
   ],
   "focus": [
