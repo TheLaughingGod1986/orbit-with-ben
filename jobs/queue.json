@@ -565006,22 +565006,28 @@
           "at": "2026-12-16T04:56Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-16T04:58Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Reproduced both pinned jobs rejected by plan_pace.blocks; disabling only soft pacing makes shared selector pick J6000. No Chief reservation or cloud/model gate caused this."
         }
       ],
-      "remaining_action": "Find why ready reviews pinned to Codex were skipped",
+      "remaining_action": "Fix the pacing rejection of explicitly assigned reviews and add regression coverage",
       "due": "2026-12-17T18:00:00Z",
       "kind": "assembly",
       "plain": "Finds and fixes why the Mac mini sat idle while two checks were waiting for Codex",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-16T04:56Z",
+        "at": "2026-12-16T04:58Z",
         "by": "codex",
         "plan": [
           "Trace missed dispatches",
           "Fix selection and add regression test",
           "Validate and submit review"
-        ]
+        ],
+        "note": "Reproduced both pinned jobs rejected by plan_pace.blocks; disabling only soft pacing makes shared selector pick J6000. N"
       }
     },
     {
