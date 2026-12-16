@@ -565174,6 +565174,11 @@
           "at": "2026-12-16T05:19Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-16T08:15:00Z"
+        },
+        {
+          "at": "2026-12-16T06:02Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Complete the accepted dispatch fix merge and verify relay deployment",
@@ -565196,7 +565201,8 @@
         "type": "dependency",
         "condition": "J6105 accepts PR 2031 at 489c3431 after independent J6104 KEEP. Safe merge stopped on concurrent main movement; automatic review rejected retry. Subsequent base review found queue-only progress and no relevant code changes. Decision committed locally at 040bdec426 on codex/j6105-decision for Claude Code publication. Elected Chief must verify merge on main and relay deployment before closing J6101; J6000/J6076 remain assigned to Gemini.",
         "check_at": "2026-12-16T08:15:00Z"
-      }
+      },
+      "escalated_at": "2026-12-16T06:02Z"
     },
     {
       "id": "J6102",
