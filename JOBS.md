@@ -109,7 +109,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6197 | mini | open (after J6196) | – | – | 011 picture · chief · HOS 011 J6158-S1 separate non-producer Chief image acceptance |  |
 | J6200 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6195 via Claude Code after privacy review (33d7fbf503) |  |
 | J6204 | mini | blocked | gemini | – | studio · Package and upload WW2 019 long v01d (P-38 Lightning: Why Its Controls Locked in a Dive) Private, 2026-12-29T17:00Z |  |
-| J6207 | mini | claimed | claudecode | 2026-12-17T00:57Z | 011 picture · assembly · HOS 011 correct activity guard after observed coverage evidence |  |
 | J6208 | mini | blocked | claudecode | – | 019 edit · for claudecode · assembly · Repair and publish P-38 watch-delivery records after privacy FIX |  |
 | J6210 | mini | open | – | – | review · Verify condition for J5989 |  |
 | J6211 | mini | open (after J5436) | – | – | listing · FOH plan part two: put one title formula on the next six films |  |
@@ -120,6 +119,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 Recently finished:
 
 - J6209 done: Verify condition for J5443 (done)
+- J6207 done: HOS 011 correct activity guard after observed coverage evidence (Disabled fail-closed v05 guard at HOS PR #1178 (draft, head c87d5e0c, jobs/reviews/J6158_S1_v05). J6206 found no authoritative whole-project coverage source, so COVERAGE_SOURCES is empty and every live check STOPs unknown with the missing condition recorded; virtualized/subset/orphan/unrecognised markup -> unknown, unready/error/no-source VIDEO -> incomplete. 168/168 tests, 0 skipped (149 preserved + 19 new, 12 actual-JS in offline headless Chrome); dry-run live_authorized false; check_all ALL PASS. Driver byte-identical to v04; only active_generation.py (bad7a6ab) changed. Binding changes proposed in REPORT.md, not applied. Review J6213 (codex, non-Claude) then Chief decision J6214 queued. J6195 held, a470244a revoked, no browser/Create/spend/NAS.)
 - J6206 done: HOS 011 observe Flow activity and virtual-gallery coverage read-only (done)
 - J6205 cancelled: Publish J5443 via Claude Code after privacy review (cd5cba072f) ()
 - J6203 done: HOS 011 Chief decision: J6201 publication, J6180 rebind, v04 execution eligibility (Chief FIX upheld; PR1176 merged 0d497fcf with unchanged evidence PR1173 and review PR1175. PR1174 remains unmerged; no v04 rebind/execution. Historical armed hash revoked, J6195 held. J6206 read-only observation then J6207 offline correction queued. Full local and PR checks pass; no generation or spend.)
@@ -128,4 +128,3 @@ Recently finished:
 - J6199 done: Verify condition for J6195 (done)
 - J6198 done: Verify condition for J5819 (done)
 - J6194 done: Verify condition for J6180 (independent post-J6191 receipt and locked predecessor check) (Chief ACCEPT: fresh real-lock rerun confirms exact J6191 receipt, 81 of 81 spend matches and v03 predecessor ok. J6180 reopened with evidence solely for existing explicit commission decision after J6171; adapter stays disabled and all production holds preserved. HOS PR1170 merged 8f3ab486; ruling and hash correction PR1171 merged 0fea2db5, required checks green. No spend or media action.)
-- J6193 done: Verify condition for J4505 (done)

@@ -574545,13 +574545,13 @@
       "stage": "picture",
       "after": "J6206",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-16T22:57Z",
-      "eta": "2026-12-17T00:57Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-16T22:33Z",
-      "result": "",
+      "result": "Disabled fail-closed v05 guard at HOS PR #1178 (draft, head c87d5e0c, jobs/reviews/J6158_S1_v05). J6206 found no authoritative whole-project coverage source, so COVERAGE_SOURCES is empty and every live check STOPs unknown with the missing condition recorded; virtualized/subset/orphan/unrecognised markup -> unknown, unready/error/no-source VIDEO -> incomplete. 168/168 tests, 0 skipped (149 preserved + 19 new, 12 actual-JS in offline headless Chrome); dry-run live_authorized false; check_all ALL PASS. Driver byte-identical to v04; only active_generation.py (bad7a6ab) changed. Binding changes proposed in REPORT.md, not applied. Review J6213 (codex, non-Claude) then Chief decision J6214 queued. J6195 held, a470244a revoked, no browser/Create/spend/NAS.",
       "history": [
         {
           "at": "2026-12-16T22:33Z",
@@ -574582,6 +574582,11 @@
           "at": "2026-12-16T23:04Z",
           "by": "claudecode",
           "what": "step 4 of 4 done: HOS PR #1178 head c87d5e0c (draft); review J6213 (codex) and Chief decision queued after it"
+        },
+        {
+          "at": "2026-12-16T23:04Z",
+          "by": "claudecode",
+          "what": "done: Disabled fail-closed v05 guard at HOS PR #1178 (draft, head c87d5e0c, jobs/reviews/J6158_S1_v05). J6206 found no authoritative whole-project coverage source, so COVERAGE_SOURCES is empty and every live check STOPs unknown with the missing condition recorded; virtualized/subset/orphan/unrecognised markup -> unknown, unready/error/no-source VIDEO -> incomplete. 168/168 tests, 0 skipped (149 preserved + 19 new, 12 actual-JS in offline headless Chrome); dry-run live_authorized false; check_all ALL PASS. Driver byte-identical to v04; only active_generation.py (bad7a6ab) changed. Binding changes proposed in REPORT.md, not applied. Review J6213 (codex, non-Claude) then Chief decision J6214 queued. J6195 held, a470244a revoked, no browser/Create/spend/NAS."
         }
       ],
       "remaining_action": "Independent review J6213, then Chief decision",
@@ -574603,7 +574608,8 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "done_ref": "1178"
     },
     {
       "id": "J6208",
