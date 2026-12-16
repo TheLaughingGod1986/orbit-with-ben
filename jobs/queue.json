@@ -570014,22 +570014,27 @@
           "at": "2026-12-16T16:26Z",
           "by": "codex",
           "what": "step 2 of 3 done: Decision written: J6115 invocation exhausted with zero Creates; isolated offline successor queued J6160 after J6158. All live execution and acceptance remain gated."
+        },
+        {
+          "at": "2026-12-16T16:30Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: HOS PR1158 merged 8efc20ec after all checks green; privacy guard zero matches. J6160 queued for offline preparation; J6115 STOP and J6116/J6117 preserved."
         }
       ],
-      "remaining_action": "Publish the decision and retain the stopped experiment hold",
+      "remaining_action": "Record the published ruling and hand off offline preparation",
       "kind": "chief",
       "plain": "Decide the next safe attempt for the surgery picture",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-16T16:26Z",
+        "at": "2026-12-16T16:30Z",
         "by": "codex",
         "plan": [
           "Review preserved attempt evidence",
           "Decide the separate scope",
           "Publish decision and queue follow-up"
         ],
-        "note": "Decision written: J6115 invocation exhausted with zero Creates; isolated offline successor queued J6160 after J6158. All"
+        "note": "HOS PR1158 merged 8efc20ec after all checks green; privacy guard zero matches. J6160 queued for offline preparation; J61"
       },
       "taskKeys": [
         "HOS:011"
