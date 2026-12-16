@@ -1,5 +1,5 @@
 {
-  "next_id": 6166,
+  "next_id": 6167,
   "jobs": [
     {
       "id": "J0001",
@@ -570592,6 +570592,35 @@
         ],
         "note": "Chief PASS recorded; PR #2048 merged as 2d65059444de with approved role identity. Audio evidence accepted; video remains"
       }
+    },
+    {
+      "id": "J6166",
+      "title": "MacBook Codex 0.178.0 upgrade through idle Gemini maintenance",
+      "needs": "macbook",
+      "repo": "owb",
+      "body": "J6165 Chief-approved follow-up to merged J6161 PR #2048. Run through Gemini only; never Codex self-upgrade or fallback. Follow every pause, both-slot idle, actual-process recheck, try/finally pause restoration, smoke, policy and receipt safeguard in J5834, substituting exact target @openai/codex@0.178.0. Record current version first and test rollback to that version. Never interrupt a running worker or remove a pre-existing pause. If not idle, release cleanly. Smoke gpt-6.1-sol and gpt-6-astra sequentially using current worker flags; verify studio policy and both-slot paths/versions. Check actual gpt-6.3-astra discovery. No API-key, login, plan or money changes. Report final receipt for Chief review. Native audio capability requires fresh relay probes; never manually grant audio or moving-video capabilities. Video localVideo remains unsupported in Mini tests.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-16T17:23Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T17:23Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "MacBook Codex 0.178.0 upgrade through idle Gemini maintenance",
+      "model": "gemini-agy",
+      "plain": "Updates the MacBook Codex tools safely while both workers are idle"
     }
   ],
   "focus": [
