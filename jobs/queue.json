@@ -573060,13 +573060,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 25,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-16T20:47Z",
-      "eta": "2026-12-16T21:12Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-16T20:44Z",
-      "result": "",
+      "result": "Evidence PR HOS #1168 (fbb85b48, no-media/tests/no-desk-close pass, not merged). Locked read-only snapshot (lock free, released at once): ledger sha bd63b388…6dae, 793 events, liability 0, pending False. All 8 active reservations are fully used and posted (headroom 0, no pending/unposted charge); origin jobs J2529/J3747/J3760/J4861 done; no open handle on the shared ledger, runner pids dead. They are orphaned because the pass1/retake1/retake2/retake8 runners never release after a successful charge. Not live scopes; nothing can write against them. Guard stays as it is. Proposed 8 guarded SharedFlowAccounting.release(key) calls with preconditions, NOT executed. Open item: ai_spend cross-check not done. Chief decision queued J6190 --after J6189 (non-producer). No ledger write, no lock cleared, 0 credits, GBP 0.",
       "history": [
         {
           "at": "2026-12-16T20:44Z",
@@ -573092,6 +573092,11 @@
           "at": "2026-12-16T20:54Z",
           "by": "claudecode",
           "what": "step 5 of 5 done: HOS PR #1168 (fbb85b48) checks pass; J6190 chief review queued --after J6189"
+        },
+        {
+          "at": "2026-12-16T20:54Z",
+          "by": "claudecode",
+          "what": "done: Evidence PR HOS #1168 (fbb85b48, no-media/tests/no-desk-close pass, not merged). Locked read-only snapshot (lock free, released at once): ledger sha bd63b388…6dae, 793 events, liability 0, pending False. All 8 active reservations are fully used and posted (headroom 0, no pending/unposted charge); origin jobs J2529/J3747/J3760/J4861 done; no open handle on the shared ledger, runner pids dead. They are orphaned because the pass1/retake1/retake2/retake8 runners never release after a successful charge. Not live scopes; nothing can write against them. Guard stays as it is. Proposed 8 guarded SharedFlowAccounting.release(key) calls with preconditions, NOT executed. Open item: ai_spend cross-check not done. Chief decision queued J6190 --after J6189 (non-producer). No ledger write, no lock cleared, 0 credits, GBP 0."
         }
       ],
       "remaining_action": "Done; Chief decision queued as J6190",
@@ -573114,7 +573119,8 @@
       "taskKeys": [
         "HOS:011",
         "HOS:013"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1168"
     },
     {
       "id": "J6190",
