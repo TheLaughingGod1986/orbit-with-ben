@@ -557141,13 +557141,13 @@
       "stage": "edit",
       "after": "J5999",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-16T04:58Z",
-      "eta": "2026-12-16T06:58Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-15T05:29Z",
-      "result": "",
+      "result": "Independent review published at OWB PR #2032 (commit bad76140ad, jobs/reviews/J6000/REVIEW.md sha256 dc1a2c271d7a8f4203d8430b239333836cd8427dc4c4bd433612643530d9368a) recommending FIX on PR #2015 exact head b2d8066997a0550e097c11805f6161c45b48c11b. Direct demonstrated moving_video_input review of 67-frame 1080x1920 and 270x480 renders, source sha256 78865c99, canonical digests (cuts af41681e, decl dd3b4194), budget (1 asset/~4 active min), bare 0/67 & credited 0/67 & all-row 710/710 floors, and 79/79 unit tests all PASS. Single blocking defect: run_render lines 1148-1163 drops ESO/B. Tafreshi on frames 74 and 140 (65/67 credited) via 2.467 rounding and 25fps -t 2.233 EOF; frame-exact between(n,74,140) fix verified 67/67 without changing digests or budget. Handed to elected Chief (Codex); J5302 stays held; no merge, enrolment, render, spend, NAS write, Short PASS or live action.",
       "history": [
         {
           "at": "2026-12-15T05:29Z",
@@ -557193,6 +557193,11 @@
           "at": "2026-12-16T05:10Z",
           "by": "gemini",
           "what": "step 5 of 5 done: Opened OWB PR #2032 (commit bad76140, jobs/reviews/J6000/REVIEW.md sha dc1a2c27) recommending FIX for run_render credit dropout on frames 74 and 140; moving-video, floors, budget and digests all PASS"
+        },
+        {
+          "at": "2026-12-16T05:10Z",
+          "by": "gemini",
+          "what": "done: Independent review published at OWB PR #2032 (commit bad76140ad, jobs/reviews/J6000/REVIEW.md sha256 dc1a2c271d7a8f4203d8430b239333836cd8427dc4c4bd433612643530d9368a) recommending FIX on PR #2015 exact head b2d8066997a0550e097c11805f6161c45b48c11b. Direct demonstrated moving_video_input review of 67-frame 1080x1920 and 270x480 renders, source sha256 78865c99, canonical digests (cuts af41681e, decl dd3b4194), budget (1 asset/~4 active min), bare 0/67 & credited 0/67 & all-row 710/710 floors, and 79/79 unit tests all PASS. Single blocking defect: run_render lines 1148-1163 drops ESO/B. Tafreshi on frames 74 and 140 (65/67 credited) via 2.467 rounding and 25fps -t 2.233 EOF; frame-exact between(n,74,140) fix verified 67/67 without changing digests or budget. Handed to elected Chief (Codex); J5302 stays held; no merge, enrolment, render, spend, NAS write, Short PASS or live action."
         }
       ],
       "remaining_action": "Completed independent J6000 review PR #2032 recommending FIX and handed off to Chief",
@@ -557215,7 +557220,8 @@
       },
       "taskKeys": [
         "OWB:034"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2032"
     },
     {
       "id": "J6001",
