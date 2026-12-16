@@ -575285,16 +575285,21 @@
           "at": "2026-12-16T23:52Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Saved End screen (Subscribe Field Order History + B-29 RqYjADxvJy8 + Best for viewer, 21:16:02-21:36:02, J5072 centre-clear layout imported from ek9F61FVYqY) and 18:56:00 Next Video card -> RqYjADxvJy8"
+        },
+        {
+          "at": "2026-12-16T23:54Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Hard-reload Studio readback (2026-12-16T23:53:50Z) + Data API readback (23:53:08Z) verified persistence: HD PT21M37S, Altered content=Yes, Not MFK, single thumb B (no T&C), exact title/description/10 tags, Private + 2026-12-29T17:00:00Z (no Premiere), en-GB captions serving, PLPPi-oWEDYtA pos 10, End screen 21:16:02-21:36:02 (Subscribe + B-29 RqYjADxvJy8 + Best for viewer, J5072 centre-clear), Next Video card 18:56:00 -> RqYjADxvJy8"
         }
       ],
-      "remaining_action": "Running hard-reload Studio readback and YouTube Data API readback to verify persistence",
+      "remaining_action": "Writing STUDIO_READBACK_v01d.json, updating status.json and UPLOADS.json in clean ww2 worktree, and opening PR",
       "due": "2026-12-23T18:00:00Z",
       "kind": "studio",
       "plain": "Finishes P-38 Lightning in Studio with Altered content verification, B-29 end screen and Next card",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-16T23:52Z",
+        "at": "2026-12-16T23:54Z",
         "by": "gemini",
         "plan": [
           "Reload Studio & verify upload/Altered content",
@@ -575302,7 +575307,7 @@
           "Hard-reload Studio & Data API readback",
           "Write receipt, update status/UPLOADS & open ww2 PR"
         ],
-        "note": "Saved End screen (Subscribe Field Order History + B-29 RqYjADxvJy8 + Best for viewer, 21:16:02-21:36:02, J5072 centre-cl"
+        "note": "Hard-reload Studio readback (2026-12-16T23:53:50Z) + Data API readback (23:53:08Z) verified persistence: HD PT21M37S, Al"
       },
       "taskKeys": [
         "WW2:019"
