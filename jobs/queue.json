@@ -550942,6 +550942,11 @@
           "at": "2026-12-16T06:00Z",
           "by": "relay",
           "what": "condition verification queued: J6110"
+        },
+        {
+          "at": "2026-12-16T06:03Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-16T12:00:00Z"
         }
       ],
       "remaining_action": "Await the independently accepted replacement surgery announcement image from the revised guide",
@@ -550967,12 +550972,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "No replacement P3:08b start still is independently accepted (checked J6082, 15 Dec 18:2xZ). v05 still (J6046, HOS #1140) got FIX in J6048/J6049; J6051 image decision cancelled. Now on the v06/v07 offline route: J6075 F1-F3 cleanup done, J6076 independent non-Claude review still open (rerouted to codex), then J6077 Chief decision; any new zero-credit Create, its independent review and a separate Chief image acceptance follow. J5924 v01 (HOS #1098) stays blocked; all original generation gates and Ben-watch holds remain intact.",
-        "check_at": "2026-12-16T07:00:07+00:00",
-        "last_recheck": "J6082",
-        "checked_at": "2026-12-15T18:19:56+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6110"
+        "condition": "No replacement P3:08b start still is independently accepted (checked J6110, 16 Dec 06:03Z). J6076 independent review of J6075 cleanup is done (gemini); J6077 elected-Chief decision is still open. HOS origin/main latest P3:08b ruling is J6072 FIX (#1146); no Create commissioned. After J6077: any new zero-credit Create, its independent review and a separate Chief image acceptance. J5924 v01 (HOS #1098) stays blocked; all generation gates and Ben-watch holds intact.",
+        "check_at": "2026-12-16T12:00:00Z",
+        "last_recheck": "J6110",
+        "checked_at": "2026-12-16T06:03:28+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
