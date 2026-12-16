@@ -565090,9 +565090,14 @@
           "at": "2026-12-16T05:02Z",
           "by": "codex",
           "what": "blocked: parked for Chief: independently review and merge PR #2031 at 489c3431b70dd0eb70146f98e7b9dc5c28c93d39; producer codex has not self-approved the system fix. Investigation and regression evidence are in jobs/reviews/J6101/INVESTIGATION.md."
+        },
+        {
+          "at": "2026-12-16T05:11Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-16T08:15:00Z"
         }
       ],
-      "remaining_action": "Independent Chief reviews the relay fix before merge",
+      "remaining_action": "Await independent code review and the dependent Chief merge decision",
       "due": "2026-12-17T18:00:00Z",
       "kind": "assembly",
       "plain": "Finds and fixes why the Mac mini sat idle while two checks were waiting for Codex",
@@ -565107,6 +565112,11 @@
           "Validate and submit review"
         ],
         "note": "Opened main-based PR #2031 at 489c3431b70dd0eb70146f98e7b9dc5c28c93d39; 143 related plus 130 relay tests pass, privacy/c"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling 16 Dec: demonstrated soft-pacing cause accepted with historical replay limits; merge approval withheld pending independent review. PR 2031 head 489c3431b70dd0eb70146f98e7b9dc5c28c93d39 passes 10 pacing, 35 workflow and 130 relay tests rerun this session. Non-producer Claude Code advisory review J6104 (due 07:00Z) must finish, then dependent elected-Chief decision J6105 (due 08:00Z) must record acceptance and verified merge or exact repairs. J6101 remains held; J6000/J6076 retain Gemini assignments. No Ben action or content approval.",
+        "check_at": "2026-12-16T08:15:00Z"
       }
     },
     {
