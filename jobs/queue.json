@@ -420036,16 +420036,21 @@
           "at": "2026-12-16T20:06Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Parent 7WOH8YGkPgU verified public via YouTube Data API v3 at 2026-12-16T20:05:42Z (publishedAt 18:00:05Z); Short NTVD6GWjVrU private scheduled 2027-01-08T11:30:00Z, description/tags match PACKAGE_MANIFEST.json verbatim."
+        },
+        {
+          "at": "2026-12-16T20:07Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Fresh hard-reload Studio readback of parent 7WOH8YGkPgU (VIDEO_PRIVACY_PUBLIC, T045 active) and Short NTVD6GWjVrU (VIDEO_PRIVACY_PRIVATE, scheduled 1799407800 / 2027-01-08T11:30:00Z, Related None, description SHA-256 matches PACKAGE_MANIFEST.json verbatim, no hand edits)."
         }
       ],
-      "remaining_action": "Reload Short NTVD6GWjVrU in reused Orbit Studio tab (CDP 9223) and check live state",
+      "remaining_action": "Set Related video to 7WOH8YGkPgU on NTVD6GWjVrU, save, hard-reload verify, and post-edit API check",
       "kind": "studio",
       "plain": "Link Why Did Mars Freeze to the full planet film once it is public",
       "mini_only": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-16T20:06Z",
+        "at": "2026-12-16T20:07Z",
         "by": "gemini",
         "plan": [
           "Verify parent long public via API",
@@ -420054,7 +420059,7 @@
           "Commit UPLOADS.json and readback PR",
           "Confirm Buffer and post thread report"
         ],
-        "note": "Parent 7WOH8YGkPgU verified public via YouTube Data API v3 at 2026-12-16T20:05:42Z (publishedAt 18:00:05Z); Short NTVD6G"
+        "note": "Fresh hard-reload Studio readback of parent 7WOH8YGkPgU (VIDEO_PRIVACY_PUBLIC, T045 active) and Short NTVD6GWjVrU (VIDEO"
       },
       "taskKeys": [
         "OWB:064"
