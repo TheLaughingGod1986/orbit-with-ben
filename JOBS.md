@@ -107,7 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6188 | mini | blocked | claudecode | – | for claudecode · assembly · Sanitize J3739 publication log before Chief merge |  |
 | J6191 | mini | open (after J6190) | – | – | HOS:011 picture · assembly · HOS shared Flow: cross-check exports and close eight exhausted reservations under J6190 |  |
 | J6192 | mini | open | – | – | review · Verify condition for J3739 |  |
-| J6193 | mini | claimed | macbook | 2026-12-16T23:05Z | review · Verify condition for J4505 |  |
+| J6193 | mini | open | – | – | review · Verify condition for J4505 |  |
 
 Recently finished:
 
