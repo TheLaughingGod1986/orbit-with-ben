@@ -1,5 +1,5 @@
 {
-  "next_id": 6157,
+  "next_id": 6158,
   "jobs": [
     {
       "id": "J0001",
@@ -566743,6 +566743,11 @@
           "at": "2026-12-16T14:48Z",
           "by": "claude",
           "what": "Chief (claude): HOS PR #1157 is now merged (5d06c29e), so half of this hold's condition is met. The separate explicit recommission (attempt state) remains with the elected Chief."
+        },
+        {
+          "at": "2026-12-16T16:07Z",
+          "by": "relay",
+          "what": "condition verification queued: J6157"
         }
       ],
       "remaining_action": "Await tested scroll restoration and separate Chief authorization before another attempt",
@@ -566767,10 +566772,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (J6142, 16 Dec 10:05Z): J6140 offline scroll-restoration fix is HOS PR #1157, OPEN, unmerged, 0 reviews; J6140 blocked parked for elected Chief code review. No separate explicit Chief recommission exists in the queue. Remain STOP-held: needs PR #1157 accepted/merged by elected Chief AND a separate explicit recommission; no automatic release. Preserve armed copy and attempt; no attachments/Create/retries/credits. J6116/J6117 dependent; criterion 6 FIX-open.",
-        "check_at": "2026-12-16T16:00:00Z",
+        "check_at": "2026-12-16T17:07:56+00:00",
         "last_recheck": "J6142",
         "checked_at": "2026-12-16T10:04:00+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6157"
       }
     },
     {
@@ -569864,6 +569870,37 @@
           "Report"
         ]
       }
+    },
+    {
+      "id": "J6157",
+      "title": "Verify condition for J6115",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6115: NOT MET (J6142, 16 Dec 10:05Z): J6140 offline scroll-restoration fix is HOS PR #1157, OPEN, unmerged, 0 reviews; J6140 blocked parked for elected Chief code review. No separate explicit Chief recommission exists in the queue. Remain STOP-held: needs PR #1157 accepted/merged by elected Chief AND a separate explicit recommission; no automatic release. Preserve armed copy and attempt; no attachments/Create/retries/credits. J6116/J6117 dependent; criterion 6 FIX-open.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6115 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-16T16:07Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T16:07Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await tested scroll restoration and separate Chief authorization before another attempt",
+      "kind": "review",
+      "recheck_of": "J6115",
+      "due": "2026-12-16T17:07:56+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
