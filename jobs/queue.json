@@ -347509,13 +347509,13 @@
       "stage": "vo",
       "after": "J5550",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-16T19:52Z",
-      "eta": "2026-12-16T21:52Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-11-25T19:17Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/codex-J3739-v03 codex/J3739-shorts-v03",
       "history": [
         {
           "at": "2026-11-25T19:17Z",
@@ -347731,6 +347731,11 @@
           "at": "2026-12-16T19:59Z",
           "by": "codex",
           "what": "step 3 of 3 done: Committed 27fd6c9c; repaired VO checks and full check_all pass; NAS hashes verified. Push refused, Claude Code publication needed."
+        },
+        {
+          "at": "2026-12-16T20:00Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/codex-J3739-v03 codex/J3739-shorts-v03"
         }
       ],
       "remaining_action": "Publish committed voice evidence through Claude Code, then Gemini listens",
@@ -347756,7 +347761,12 @@
       "required_capabilities": [
         "audio_input"
       ],
-      "for": "codex"
+      "for": "codex",
+      "hold": {
+        "type": "dependency",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/codex-J3739-v03 codex/J3739-shorts-v03",
+        "check_at": "2026-12-17T02:00:06+00:00"
+      }
     },
     {
       "id": "J3740",
