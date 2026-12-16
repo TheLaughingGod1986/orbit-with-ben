@@ -566758,6 +566758,11 @@
           "at": "2026-12-16T16:26Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-17T16:30:00Z"
+        },
+        {
+          "at": "2026-12-16T16:40Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-17T16:30:00Z"
         }
       ],
       "remaining_action": "Preserve the stopped attempt; separate successor preparation is queued",
@@ -566782,7 +566787,10 @@
       "hold": {
         "type": "dependency",
         "condition": "J6158 resolves the prior invocation as exhausted: permanently STOP-held, never rerun or reset. J6160 is separate offline successor preparation after J6158 publication; no live permission. Preserve J6116/J6117 dependencies. Retain existing publication handoff; no automatic reopening when PR1157 or successor preparation is done.",
-        "check_at": "2026-12-17T16:30:00Z"
+        "check_at": "2026-12-17T16:30:00Z",
+        "last_recheck": "J6157",
+        "checked_at": "2026-12-16T16:40:24+00:00",
+        "checked_by": "codex"
       }
     },
     {
@@ -569888,13 +569896,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-16T16:09Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-16T16:07Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J6157-readiness codex/J6157-readiness",
+      "result": "Accepted by Chief review J6159; PR2047 head 6d5a50e0e2 merged on main 9bdd37e2d3103ec387e3fda24364e899c82d95ad. Publication hold satisfied. Historical verification complete; later J6158 ruling governs permanent J6115 STOP and J6160 offline-only successor preparation. No execution or film-stage approval.",
       "history": [
         {
           "at": "2026-12-16T16:07Z",
@@ -569935,6 +569943,16 @@
           "at": "2026-12-16T16:16Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J6157-readiness codex/J6157-readiness"
+        },
+        {
+          "at": "2026-12-16T16:40Z",
+          "by": "codex",
+          "what": "Chief J6159 accepted the exact completed deliverable and confirmed PR2047 merged; resume for administrative closure only. Preserve existing 3/3 progress and all production holds."
+        },
+        {
+          "at": "2026-12-16T16:40Z",
+          "by": "codex",
+          "what": "done: Accepted by Chief review J6159; PR2047 head 6d5a50e0e2 merged on main 9bdd37e2d3103ec387e3fda24364e899c82d95ad. Publication hold satisfied. Historical verification complete; later J6158 ruling governs permanent J6115 STOP and J6160 offline-only successor preparation. No execution or film-stage approval."
         }
       ],
       "remaining_action": "Publish the completed verification through Claude Code privacy review",
@@ -569965,11 +569983,7 @@
       "taskKeys": [
         "HOS:011"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6157-readiness codex/J6157-readiness",
-        "check_at": "2026-12-16T22:16:19+00:00"
-      }
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2047"
     },
     {
       "id": "J6158",
