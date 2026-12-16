@@ -107,6 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6138 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6140 | mini | blocked | claudecode | – | 011 picture · assembly · HOS 011: offline scroll restoration fix after J6132 diagnosis |  |
 | J6147 | any | open (after J6146) | – | – | 034 edit · chief · Pluto Short 5: Chief decision on corrected credit and next prerequisites | https://github.com/TheLaughingGod1986/orbit-with-ben/issues/2029#issuecomment-7769886066 |
+| J6150 | mini | open | – | – | review · Verify condition for J5739 |  |
 
 Recently finished:
 
