@@ -1,5 +1,5 @@
 {
-  "next_id": 6132,
+  "next_id": 6133,
   "jobs": [
     {
       "id": "J0001",
@@ -567633,6 +567633,36 @@
       "taskKeys": [
         "WW2:005"
       ]
+    },
+    {
+      "id": "J6132",
+      "title": "HOS 011: diagnose J6115 pre-attachment account verification stop",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "J6130 Chief ruling, Codex elected, 16 December 2026. HOS evidence PR #1155 head 9cd5e634d64e4de5f3e1fc30f1c2e8cf0a8a71db is merged at 703a64264d06054c498b31e501593823758838ef. J6115 stopped in preupload -> read_live_balance -> verify_account_list before attachments/Create. Root cause remains unknown; do not infer sign-out.\n\nCommission a single bounded diagnostic, at most 20 minutes active investigation. Read J6115_EXEC_v03 report/trace, J6127 CHIEF_DECISION and J6112 scope; inspect the pinned shared base account-reading path and existing private J6115 traces. If static evidence is insufficient, under the existing shared writer lock reuse the existing Flow tab via cdp_tabs; permit only read-only page inspection and opening/closing the account menu needed to observe identity/Ultra entitlement. No account switching, login, sign-out, credentials, attachments, prompt edits, Create, generation, credit spend, attempt reset, NAS writes or live driver submit. Never run the armed J6115 copy. Preserve its attempt and all evidence immutably. No other job execution.\n\nDetermine whether failure is missing/ambiguous DOM evidence, an extraction defect, or an actual login/account problem. Compare the extractor assumptions to observed UI; record public-safe booleans/counts and code locations only. Keep raw account strings, screenshots, balances, cookies and private details out of git, queue, desk and tool output. A diagnostic may be inconclusive; state what remains unknown rather than bypassing verification. No production code or guard changes in this diagnostic.\n\nDeliver a privacy-clean evidence PR and a precise proposed correction/test plan, or evidence that Ben must perform a login. Park for the currently elected Chief. Any guard correction requires separate scoped code review and tests; any renewed attempt requires separate explicit Chief scope after that, never automatic release. J6115 remains STOP-held, J6116 and J6117 remain dependent with no image to review, criterion 6 remains FIX-open. Preserve all film status, accepted/rejected art, other holds, VO/source-window, uploads/schedule and Ben watch. This diagnostic authorizes zero attachments, Creates, retries or credits. Nothing needs Ben unless an actual login requirement is established.\n",
+      "ref": "",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-16T08:38Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T08:38Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Inspect the account-check failure without generating or changing anything",
+      "kind": "studio",
+      "plain": "Find why account verification stopped the surgery picture experiment",
+      "mini_only": true
     }
   ],
   "focus": [
