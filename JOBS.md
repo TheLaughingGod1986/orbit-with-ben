@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537, J6098.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -105,10 +105,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6076 | mini | open (after J6075) | – | – | 011 picture · for codex · review · `gpt-6-astra` · HOS 011 independent check of J6075 F1-F3 cleanup |  |
 | J6077 | any | open (after J6076) | – | – | 011 picture · chief · HOS 011 Chief decision after J6075 documentation cleanup |  |
 | J6092 | mini | blocked | codex | – | studio · First-day check at 6 h: "The Dive Bomber Built to Pull Out Even If Its Pilot Blacked Out" (YR4Hbvg5-iw) |  |
-| J6098 | any | claimed | codex | 2026-12-16T04:33Z | chief · Studio thread #1775 full (2,500 comments): open new thread issue, update thread.json |  |
 
 Recently finished:
 
+- J6098 done: Studio thread #1775 full (2,500 comments): open new thread issue, update thread.json (Restored studio thread at issue 2029; undelivered J6097 report verified at comment 7757104920. PR 2030 merged as 6f8ace96f0 with green CI and role-identity privacy checks. CLI and board OWB/WW2 routing updated; Cloudflare deployment cd02080b live version dceb9711c2051b03 matches build. Endpoints 200, legacy /board 302, noindex verified. Old issue 1775 remains open. No film or YouTube state changed.)
 - J6097 done: Verify condition for J5729 (done)
 - J6096 done: Verify condition for J5926 (Verified NOT MET: J5991 repair PR1127 open/unreviewed (e6affff0); superseding J5989 PR1131 open at 1e0585b7 with independent J5998 FIX A-D (PR1132 open); no explicit Chief acceptance of an exact helper/controller. J5926 hold updated via --recheck J6096, next check 2026-12-17T01:00Z. Verification only: no restart, copy, NAS write or local removal; J4659 untouched.)
 - J6095 done: Verify condition for J5435 (J5435 condition still UNMET at 00:55Z 16 Dec: vidIQ title score (<=10 cr, new vs current) still not recorded (OWB main BREAKOUT_TESTS_2026-12.md lines 31 and 75 still say pending Claude cloud 0/10 cr; nothing on OWB #1775 or HOS #694/#180; vidIQ MCP unavailable on macbook-2/Mini; Claude cloud out until 16 Dec 04:41Z). HOS PR #1025 (8f90c031) still OPEN, 1 commit, 0 reviews/comments, CONFLICTING/DIRTY against HOS main (75a70a41; PR #1027 merged surgery_long_description_v02.txt; 011 air Thu 24 Dec, Ben watch Tue 22 Dec 18:00, not uploaded). J5435 hold updated via wait --type input --recheck J6095 (last_recheck J6095), next check 2026-12-16T07:00:00Z; report posted OWB #1775 comment 7755143869. No repo files changed outside queue.json (no code PR needed); no live video changed; £0, 0 cr.)
@@ -118,4 +118,3 @@ Recently finished:
 - J6090 done: Verify condition for J5624 (done)
 - J6089 done: Verify condition for J5819 (done)
 - J6088 done: Verify condition for J6046 (J6046 condition NOT MET: J6056/J6057/J6058 done but J6058 = FIX (HOS #1143); v07 chain J6075 done, J6076 independent non-Claude check open (awaiting Chief reroute), J6077 Chief decision not started. J6046 kept blocked, wait --recheck J6088 recorded (check 2026-12-16T03:15Z). No Create/acceptance; holds unchanged.)
-- J6087 done: Verify condition for J6013 (Chief condition-verification accepted: PR #2002 merged 2026-12-15T19:45:55Z as 72d4f8f0bd; main ancestry and dated 12-13 Dec Pacific records independently verified (50 impressions, 2% CTR). J6013 reopened with evidence and concrete follow-up: score predictions, preserve missing retention/audience/test values as unknown, propose only supported rules changes in one ww2 PR. No repeat Studio collection, live change, spend or unrelated hold release. J5226 seven-day wait unchanged.)
