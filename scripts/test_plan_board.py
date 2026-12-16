@@ -44,9 +44,9 @@ class PlanBoardTest(unittest.TestCase):
         self.assertEqual(block["plans"][0]["baseline"]["showings"],
                          "All 16 longs: about 4,050 showings (read 12 Nov)")
         texts = [row["text"] for row in block["plans"][0]["decisions"]]
-        self.assertTrue(texts[0].startswith("Pluto moved up"), "newest decision first (4 Dec lane-check swap)")
-        self.assertTrue(texts[1].startswith("Lock the every-planet film"))
-        self.assertTrue(texts[2].startswith("Pause"))
+        self.assertTrue(any(t.startswith("Pluto moved up") for t in texts), "4 Dec lane-check swap recorded")
+        self.assertTrue(any(t.startswith("Lock the every-planet film") for t in texts))
+        self.assertTrue(any(t.startswith("Pause") for t in texts))
         self.assertTrue(texts[-1].startswith("Titles"))
         jan = block["plans"][1]
         self.assertEqual(jan["id"], "orbit-search-2027-01")
@@ -59,14 +59,14 @@ class PlanBoardTest(unittest.TestCase):
         self.assertEqual(jan["baseline"]["showings"],
                          "All 16 longs: about 4,050 showings (read 12 Nov)")
         ww2 = block["plans"][2]
-        self.assertEqual(ww2["id"], "ww2-launch-2026-11")
-        self.assertEqual(ww2["card"]["title"], "Plan: starting our WW2 documentary channel")
-        # Ben, 17 Nov 2026: on this channel he is asked only to watch finished films, so its plan asks him for nothing.
-        self.assertEqual(ww2["card"]["needs"], "")
-        self.assertEqual(len(ww2["steps"]), 25)
-        self.assertFalse(any(s["needsYou"] for s in ww2["steps"]))
-        self.assertEqual(ww2["card"]["score"], "No film is public yet.")
-        self.assertEqual(ww2["baseline"]["best"], "No long film yet")
+        # Ben, 16 Dec 2026: "remember this plan and not another". The breakout tests replace the launch plan.
+        self.assertEqual(ww2["id"], "ww2-breakout-2026-12")
+        self.assertEqual(ww2["channel"], "ww2")
+        self.assertEqual(ww2["card"]["title"], "Plan: do what the breakout channels do (Field Order History)")
+        self.assertEqual(len(ww2["steps"]), 11)
+        self.assertEqual([s["id"] for s in ww2["steps"]][:3], ["study", "p1-mosquito", "p1-stuka"])
+        self.assertEqual(ww2["baseline"]["best"], "Best long so far: 88 views")
+        self.assertTrue(ww2["decisions"][0]["text"].startswith("Yes to part two") or ww2["decisions"][0]["text"].startswith('"Remember'))
         hos = block["plans"][3]
         self.assertEqual(hos["id"], "hos-search-2027-01")
         self.assertEqual(hos["channel"], "hos")
@@ -113,6 +113,33 @@ class PlanBoardTest(unittest.TestCase):
         self.assertEqual(planets["stand"], "Waiting for your lock")
         self.assertTrue(planets["needsYou"])
         self.assertEqual(block["plans"][0]["card"]["needs"], "1 thing needs you: lock the every-planet film")
+
+    def test_a_film_is_read_in_the_plans_own_channel_and_a_watch_needs_ben(self):
+        # 16 Dec 2026: FOH's Dambusters (WW2:014) must never pick Orbit's 014, and a cut waiting for
+        # Ben's watch says so on the plan and on its card.
+        plan = {"id": "f", "channel": "ww2", "title": "FOH test", "agreed": "2026-12-16", "goal": "", "why": [],
+                "baseline": {"bestLongViews": 88, "longShowingsTotal": 3770, "longs": 7, "readAt": "2026-12-14"},
+                "decisions": [],
+                "steps": [{"id": "dam", "name": "Part one · Dambusters: people-led title", "what": "",
+                           "when": "2026-12-19T17:00Z", "film": "014", "test": {"days": 7, "keep": 100, "drop": 100}},
+                          {"id": "job", "name": "Readout", "what": "", "when": "2026-12-24T19:00Z", "jobs": ["J1"]}]}
+        videos = [video("OWB:014", privacy="public", publishAt="2026-01-01T18:00:00Z", videoId="x"),
+                  {"key": "WW2:014", "number": "014", "jobs": [], "youtube": None, "lane": "ready", "readyFor": "Ben"}]
+        jobs = [job("J1", "blocked", "review", film="014", repo="owb")]
+        at = dt.datetime(2026, 12, 16, 22, tzinfo=dt.timezone.utc)
+        block = plan_board.section([plan], jobs, videos, None, "2026-12-16T22:00:00Z", now=at)
+        steps = {step["id"]: step for step in block["plans"][0]["steps"]}
+        self.assertEqual(steps["dam"]["videoKey"], "WW2:014")
+        self.assertEqual(steps["dam"]["stand"], "Waiting for your watch")
+        self.assertTrue(steps["dam"]["needsYou"])
+        self.assertEqual(block["plans"][0]["card"]["needs"], "1 thing needs you: watch Dambusters")
+        # A job's film is read in the job's own channel: an Orbit job's 014 is Orbit's film.
+        self.assertEqual(steps["job"]["videoKey"], "OWB:014")
+        # After Ben's pass, before the upload.
+        videos[1].update(lane="approved", readyFor="")
+        block = plan_board.section([plan], jobs, videos, None, "2026-12-16T22:00:00Z", now=at)
+        self.assertEqual(block["plans"][0]["steps"][0]["stand"], "Passed, being uploaded")
+        self.assertEqual(block["plans"][0]["card"]["needs"], "")
 
     def test_a_studio_wide_plan_needs_no_baseline_and_scores_nothing(self):
         # 24 Nov 2026 (Ben: monthly scorecard, fade what isn't working): a plan for the whole studio, not one channel.

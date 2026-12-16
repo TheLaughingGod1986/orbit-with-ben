@@ -203,362 +203,157 @@
     ]
   },
   {
-    "id": "ww2-launch-2026-11",
+    "id": "ww2-breakout-2026-12",
     "channel": "ww2",
-    "title": "Starting our WW2 documentary channel",
-    "agreed": "2026-11-17",
-    "goal": "Monetised as fast as possible, then a lot of views: three films a week (Tue, Thu, Sat 17:00 London) from Sat 28 Nov 2026, about 25 minutes now (<=21,000 chars) and 35-45 minutes after the voice upgrade, aiming at 1,000 subscribers and 4,000 watch hours before YouTube's bar for new channels doubles to 8,000 hours on 1 Feb 2027.",
+    "title": "Do what the breakout channels do (Field Order History)",
+    "agreed": "2026-12-10",
+    "goal": "Find the titles and format that get our films shown and clicked. Part one tests hooks against search titles (readout Thu 24 Dec). Part two puts one title formula on six films in a row (readout end of January). This is the only FOH plan (Ben, 16 Dec 2026).",
     "why": [
-      "Why this niche (vidIQ, checked against the YouTube API, 17 Nov): WW2 Dossier, started 30 Apr 2026, passed 1,000 subscribers 13 days after its first upload and has 14,300, on 39-56 minute archive-photo films with no Shorts. 'world war 2' gets 564,442 searches a month and 'ww2 documentary' 261,896.",
-      "Its own rules (channels/ww2/studio/RULES.md) and playbook (00_Brand/PLAYBOOK.md), written fresh: Ben is asked only to watch finished films; the Chief locks topics after review.",
-      "Name: Field Order History is the recommendation (its handle was free on 17 Nov). Ben picks when he creates the channel.",
-      "Voice: at most 21,000 ElevenLabs characters a film, and two pilot films voiced, until Ben upgrades the plan.",
-      "Its own repo, TheLaughingGod1986/ww2-channel (made 17 Nov): the channel moves there with its history (J3009), and the board shows it before launch (J3007)."
+      "Seven channels that started this year and took off (study, 10 Dec) share four things: one title formula on every video; a hook about a person or a surprise, not a search phrase; one sharp promise per channel; film length that fits the format.",
+      "Our 7 long films were shown about 3,770 times in their first week or so. The first two were shown 1,000 to 2,000 times; every film since, under 120.",
+      "About 1 in 100 people shown one of our films clicked it. Healthy is about 4 to 6.",
+      "Part one tests the hook. Part two tests the formula, which needs films in a row. Shorts stay paused; films stay about 25 minutes until the voice plan changes."
     ],
     "baseline": {
-      "bestLongViews": null,
-      "longShowingsTotal": null,
-      "longs": 0,
-      "readAt": "2026-11-17"
+      "bestLongViews": 88,
+      "longShowingsTotal": 3770,
+      "longs": 7,
+      "readAt": "2026-12-14"
     },
-    "steps": [
-      {
-        "id": "ww2-setup",
-        "name": "Channel set-up: own repo, on the board, channel kit",
-        "what": "Move into TheLaughingGod1986/ww2-channel with its history, show the channel on the board before launch (films, review, Ben's ticks), and the profile picture, banner, description and upload template ready for Ben.",
-        "when": "",
-        "jobs": [
-          "J3009",
-          "J3007",
-          "J2999"
-        ]
-      },
-      {
-        "id": "ww2-data",
-        "name": "Packaging library and the channel's own numbers",
-        "what": "Which WW2 titles and thumbnails beat their channel's usual views (YouTube API, monthly), and from the first upload the 48-hour and 7-day reads and a card for 1,000 subscribers and 4,000/8,000 watch hours.",
-        "when": "",
-        "jobs": [
-          "J3005",
-          "J3006"
-        ]
-      },
-      {
-        "id": "ww2-001",
-        "name": "Pilot 1: How Britain Built Two Harbours in Secret and Floated Them to Normandy",
-        "what": "Mulberry A & B artificial harbours (65 chars): 212 6,000-ton concrete caissons, floating Whale roadways, the June 1944 gale and PLUTO. IWM + US NARA photos & code maps; 4.88M / 1.94M / 973K neighbours; thumb 'BUILT IN 12 DAYS'; 25 min (~20,000 voice chars, Slot 1 of 2).",
-        "when": "2026-11-22T17:00Z",
-        "film": "001",
-        "jobs": [
-          "J2991",
-          "J2992",
-          "J2993"
-        ],
-        "youtube": {
-          "videoId": "ek9F61FVYqY",
-          "privacy": "private",
-          "publishAt": "2026-11-22T17:00:00Z"
-        }
-      },
-      {
-        "id": "ww2-002",
-        "name": "Pilot 2: How the Allies Closed the U-Boats' Safest Hunting Ground",
-        "what": "Closing the Mid-Atlantic air gap in 'Black May' 1943 (64 chars): VLR B-24 Liberators, escort carriers, 10 cm radar and HF/DF sinking 43 U-boats in one month. IWM Coastal Command + US Navy photos & range-ring maps; 4.13M / 1.59M / 1.30M neighbours; 25 min (~20,000 voice chars, Slot 2 of 2).",
-        "when": "2026-11-24T17:00Z",
-        "film": "002",
-        "jobs": [
-          "J2994",
-          "J2995",
-          "J2996",
-          "J3364",
-          "J3466"
-        ],
-        "youtube": {
-          "videoId": "qfc6EBStOfo",
-          "privacy": "private",
-          "publishAt": "2026-11-24T17:00:00Z"
-        }
-      },
-      {
-        "id": "ww2-003",
-        "name": "Pilot 3: Why America's Most Expensive WW2 Weapon Wasn't the Atomic Bomb",
-        "what": "America's $3.0B bomber gamble vs the $1.9B Manhattan Project (65 chars): pressurised crew tunnels, GE analog gun computers, magnesium R-3350 fires, the snowy 'Battle of Kansas' and Tokyo's 200-mph jet stream. USAAF NARA + LoC colour archive; 4.02M / 1.96M / 1.20M neighbours; thumb '$3 BILLION GAMBLE'; 26 min (~20,800 chars — script & harvest £0 now, voice after ElevenLabs upgrade/renewal).",
-        "when": "2026-11-28T17:00Z",
-        "film": "003",
-        "jobs": [
-          "J2997",
-          "J2998",
-          "J3205",
-          "J3370",
-          "J3371"
-        ]
-      },
-      {
-        "id": "ww2-004",
-        "name": "Film 4: Why America's Submarine Torpedoes Failed for 21 Months in WW2",
-        "what": "The Mark 14 torpedo scandal in the Pacific, Dec 1941 to Sep 1943 (61 chars): running 10 feet too deep, faulty magnetic exploders, crushed contact pins, and unauthorized live tests at Maui and Fremantle. US NHHC + NARA submarine archive; 1.67M / 1.43M / 1.32M neighbours.",
-        "when": "2026-12-01T17:00Z",
-        "film": "004",
-        "jobs": [
-          "J3000",
-          "J3429",
-          "J3430"
-        ]
-      },
-      {
-        "id": "ww2-005",
-        "name": "Film 5: How an Old Destroyer Became a Bomb to Keep Tirpitz Out of the Atlantic",
-        "what": "Operation Chariot at St Nazaire, March 1942 (61 chars): disguising the 1919 destroyer HMS Campbeltown with 4.25 tons of delayed-fuse explosives to deny Tirpitz the Normandie dry dock. UK IWM Admiralty + TNA files; 8.19M / 4.57M / 1.30M neighbours.",
-        "when": "2026-12-03T17:00Z",
-        "film": "005",
-        "jobs": [
-          "J3001",
-          "J3431",
-          "J3432"
-        ]
-      },
-      {
-        "id": "ww2-006",
-        "name": "Film 6: Why Britain Built Its Fastest WW2 Bomber Out of Plywood and Balsa",
-        "what": "The de Havilland DH.98 Mosquito (65 chars): unarmed birch-and-balsa fuselages moulded in furniture workshops, carrying a 4,000-lb Cookie bomb to Berlin at 400 mph with a 0.7% loss rate. UK IWM Air Ministry + TNA archive; 5.39M / 3.11M / 2.39M neighbours.",
-        "when": "2026-12-12T17:00Z",
-        "film": "006",
-        "jobs": [
-          "J3002",
-          "J3433",
-          "J3434"
-        ]
-      },
-      {
-        "id": "ww2-007",
-        "name": "Film 7: How Floating Dry Docks Kept Damaged US Fleets Fighting Off Japan",
-        "what": "Service Squadron 10 and Ulithi Atoll (64 chars): towing sectional floating dry docks able to lift 90,000 tons 5,000 miles west of Pearl Harbor alongside 617 anchored ships. US NHHC + NARA RG 80-G archive; 3.69M / 3.25M / 2.41M neighbours. Held 9 Dec: not scored yet; scored before any date.",
-        "when": "",
-        "film": "007",
-        "jobs": [
-          "J3472",
-          "J3480",
-          "J3481"
-        ]
-      },
-      {
-        "id": "ww2-008",
-        "name": "Film 8: How One Planted Briefcase Pulled German Divisions Away From Sicily",
-        "what": "Operation Mincemeat, spring 1943 (66 chars): building a complete paper life for fictitious 'Major William Martin', drifting fake invasion plans ashore from submarine HMS Seraph, and tracking Hitler's divisions via Ultra. UK TNA CAB 154 / WO 208 + IWM archive; 3.14M / 2.03M / 1.43M neighbours. Held 9 Dec: scored under 6/6, so it does not publish (Rule 6); re-scored each Monday.",
-        "when": "",
-        "film": "008",
-        "jobs": [
-          "J3473",
-          "J3476",
-          "J3477"
-        ]
-      },
-      {
-        "id": "ww2-009",
-        "name": "Film 9: How One Wrecked Oil Tanker Saved Starving Malta in August 1942",
-        "what": "Operation Pedestal and the tanker SS Ohio (62 chars): torpedoed, bombed and broken-backed, yet brought into Valletta's Grand Harbour with 11,500 tons of fuel lashed between two Royal Navy destroyers. UK IWM Admiralty + US Merchant Marine archive; 683K / 570K / 312K neighbours. Held 9 Dec: scored under 6/6, so it does not publish (Rule 6); re-scored each Monday.",
-        "when": "",
-        "film": "009",
-        "jobs": [
-          "J3474",
-          "J3491",
-          "J3492"
-        ]
-      },
-      {
-        "id": "ww2-010",
-        "name": "Film 10: Why Britain Built Flame, Flail and Bridge Tanks After Dieppe Failed",
-        "what": "79th Armoured Division's specialist assault armour (67 chars): turning the 1942 Dieppe beach disaster into Sherman Crab mine-flails, AVRE petard bunker-busters, fascines, bridges and DD swimming tanks on D-Day. UK IWM War Office + TNA WO 205 archive; 3.33M / 1.23M / 701K neighbours. Held 9 Dec: not scored yet; scored before any date.",
-        "when": "",
-        "film": "010",
-        "jobs": [
-          "J3475",
-          "J3493",
-          "J3494",
-          "J3517"
-        ]
-      },
-      {
-        "id": "ww2-011",
-        "name": "Film 11: How a British Engine Made the P-51 Mustang",
-        "what": "Pairing North American Aviation's airframe with the Rolls-Royce Merlin to solve the 1943 bomber-escort range crisis. US NARA RG 342-FH + LoC FSA/OWI + UK IWM; 2.89M / 1.45M neighbours. Held 10 Dec: the Thursday re-check scored 4/6 again and its lane is red, so no date (Rule 6).",
-        "when": "",
-        "film": "011",
-        "jobs": [
-          "J3482",
-          "J3498"
-        ]
-      },
-      {
-        "id": "ww2-012",
-        "name": "Film 12: How America Built a Liberty Ship in Four Days",
-        "what": "Welded pre-fabrication yards building Liberty ships at speed, and the brittle-steel cracking crisis. US NARA RG 178 + LoC FSA/OWI; 4.07M neighbour. Held 9 Dec: scores 6/6 but fails the English-speaking audience check, so no date.",
-        "when": "",
-        "film": "012",
-        "jobs": [
-          "J3483",
-          "J3523",
-          "J3524",
-          "J3536"
-        ]
-      },
-      {
-        "id": "ww2-013",
-        "name": "Film 13: How the WW2 Ghost Army Fooled German Generals",
-        "what": "The 23rd Headquarters Special Troops' inflatable tanks, sound trucks and fake radio traffic. US NARA RG 111-SC + UK IWM; 319K / 131K neighbours. Held 9 Dec: scored under 6/6, so it does not publish (Rule 6); re-scored each Monday.",
-        "when": "",
-        "film": "013",
-        "jobs": [
-          "J3484",
-          "J3525",
-          "J3526",
-          "J3537"
-        ]
-      },
-      {
-        "id": "ww2-014",
-        "name": "Film 14: How the Dambusters Bouncing Bomb Worked",
-        "what": "Barnes Wallis's spinning bouncing bomb and 617 Squadron's low-level run on the Ruhr dams (Boxing Day slot; Christmas Eve skipped). UK IWM Air Ministry; 2.03M / 1.83M neighbours. Held 9 Dec: scored under 6/6, so it does not publish (Rule 6); re-scored each Monday.",
-        "when": "",
-        "film": "014",
-        "jobs": [
-          "J3485"
-        ]
-      },
-      {
-        "id": "ww2-015",
-        "name": "Film 15: How the Higgins Boat Put Armies on Any Beach",
-        "what": "Higgins Boat (LCVP), aired Sat 5 Dec 2026 as FY9D-R2ORPo (replaced the earlier Sherman idea).",
-        "when": "2026-12-05T17:00Z",
-        "film": "015",
-        "jobs": [
-          "J3486"
-        ]
-      },
-      {
-        "id": "ww2-016",
-        "name": "Film 16: Battle of the Bulge, told through one narrow question",
-        "what": "Bletchley got an archive NO-GO (J3541). From the 24 Nov search research: 'battle of the bulge' 135,980 searches a month, 'battle of the bulge documentary' 8,206 at competition 38; one engineering or logistics question (Patton's 48-hour turn north, or the proximity fuze's first use on land), airing in the anniversary. US NARA RG 111 Signal Corps. Held 9 Dec: scored under 6/6, so it does not publish (Rule 6); re-scored each Monday.",
-        "when": "",
-        "film": "016",
-        "jobs": [
-          "J3487",
-          "J3541"
-        ]
-      },
-      {
-        "id": "ww2-017",
-        "name": "Film 17: How the US Raised Pearl Harbor's Sunk Battleships",
-        "what": "From the 24 Nov search research: 'pearl harbor' 267,002 searches a month, 'pearl harbor documentary' 17,726 at competition 44, results-page gap 6 of 10; a 1,410-subscriber channel got 521,874 views on this story in Oct 2026. NHHC post-attack salvage photos + NARA RG 80-G. Held 9 Dec: scored under 6/6, so it does not publish (Rule 6); re-scored each Monday.",
-        "when": "",
-        "film": "017",
-        "jobs": [
-          "J3543"
-        ]
-      },
-      {
-        "id": "ww2-018",
-        "name": "Film 18: Ju 87 Stuka: how the automatic dive pull-out worked",
-        "what": "Scheduled Tue 15 Dec 17:00 London as YR4Hbvg5-iw (moved from 12 Dec to end the double booking with the Mosquito).",
-        "when": "2026-12-15T17:00Z",
-        "film": "018",
-        "jobs": []
-      },
-      {
-        "id": "ww2-022",
-        "name": "Film 22: Yamato Battleship: How Carriers Beat 72,000 Tons",
-        "what": "Script v02 in review; v03 with the search question first is queued. Sat 26 Dec only if every gate passes in time, else January.",
-        "when": "2026-12-26T17:00Z",
-        "film": "022",
-        "jobs": [
-          "J5130",
-          "J5248"
-        ]
-      },
-      {
-        "id": "ww2-019",
-        "name": "Film 19: P-38 Lightning: Why Its Controls Locked in a Dive",
-        "what": "Script v04b passed its claims recheck; Codex's stranger read decides the lock. Tue 29 Dec, or the empty Tue 22 Dec if every gate passes early (first ready, first out).",
-        "when": "2026-12-29T17:00Z",
-        "film": "019",
-        "jobs": [
-          "J5245"
-        ]
-      },
-      {
-        "id": "ww2-021",
-        "name": "Film 21: Atlantic Wall: Why 2,400 Miles Broke in Hours",
-        "what": "Script v01; claims check and stranger read queued 9 Dec (search page: 7 of 10 beatable). January slot once every gate passes.",
-        "when": "",
-        "film": "021",
-        "jobs": [
-          "J5281",
-          "J5282"
-        ]
-      },
-      {
-        "id": "ww2-023",
-        "name": "Film 23: Seabees: How Tradesmen Built 111 Pacific Airstrips",
-        "what": "Script v01; claims check and stranger read queued 9 Dec (7 of 10 beatable). January.",
-        "when": "",
-        "film": "023",
-        "jobs": [
-          "J5283",
-          "J5284"
-        ]
-      },
-      {
-        "id": "ww2-020",
-        "name": "Film 20: Bletchley Park: The 24-Hour Codebreaking Factory",
-        "what": "Script v01; checks queued 9 Dec. Hardest search page of the three (a 22.7M-view Veritasium film), so it goes last. January.",
-        "when": "",
-        "film": "020",
-        "jobs": [
-          "J5285",
-          "J5286"
-        ]
-      }
-    ],
     "decisions": [
       {
-        "at": "2026-11-17",
+        "at": "2026-12-10",
         "by": "Ben",
-        "text": "Start a WW2 documentary channel: long films only, made with our ElevenLabs plan until the upgrade."
+        "text": "\"Ok let's do some test\": run the breakout tests from the study."
       },
       {
-        "at": "2026-11-17",
+        "at": "2026-12-10",
         "by": "Ben",
-        "text": "Ask me only to watch finished films; the studio decides everything else."
+        "text": "Mosquito and Stuka are the last test before any change of strategy."
       },
       {
-        "at": "2026-11-17",
+        "at": "2026-12-11",
         "by": "Ben",
-        "text": "Its own rules and its own ideas, not Orbit's or History of Science's."
+        "text": "Add the storyteller voice test on the next FOH film."
       },
       {
-        "at": "2026-11-17",
+        "at": "2026-12-16",
         "by": "Ben",
-        "text": "Its own GitHub repo, fully decoupled."
+        "text": "\"Remember this plan and not another\": no other FOH plan (Shorts restart, new channel, other formats) before the readouts."
       },
       {
-        "at": "2026-11-21",
+        "at": "2026-12-16",
         "by": "Ben",
-        "text": "Bring both pilots forward to start testing earlier: pilot 1 on Sun 22 Nov at 17:00, pilot 2 on Wed 25 Nov at 17:00 (three days apart for a clean 48-hour read on pilot 1)."
+        "text": "Yes to part two: one title formula on six films in a row from 29 Dec, read at the end of January."
+      }
+    ],
+    "steps": [
+      {
+        "id": "study",
+        "name": "Study of breakout channels",
+        "what": "What seven new channels that took off do differently, and a 10-point breakout score built from it.",
+        "when": "2026-12-10",
+        "jobs": [
+          "J5428",
+          "J5437"
+        ]
       },
       {
-        "at": "2026-11-23",
-        "by": "Ben",
-        "text": "Move pilot 2 (J9WGu8aPnHI) from Wed 25 Nov 17:00 to Sat 28 Nov 17:00 London (17:00Z) to fit the approved new opening on top of the archive upgrade (J3364). Films 003-006 dates unchanged."
+        "id": "p1-mosquito",
+        "name": "Part one · Mosquito: search title (the control)",
+        "what": "\"De Havilland Mosquito: Why It Was Made of Wood\". Breakout score 6/10.",
+        "when": "2026-12-12T17:00Z",
+        "film": "WW2:006",
+        "test": {
+          "days": 7,
+          "keep": 100,
+          "drop": 100
+        }
       },
       {
-        "at": "2026-11-24",
-        "by": "Ben",
-        "text": "Three films a week (Tue, Thu, Sat 17:00 London). Pilot 2 airs Tue 24 Nov, then Sat 28 Nov, Tue 1 Dec, Thu 3 Dec, Sat 5 Dec and so on (in chat ~09:55: \"we're not missing Saturday 28th\"). Ben's watch three days before air; a film that isn't ready skips its slot."
+        "id": "p1-stuka",
+        "name": "Part one · Stuka: curiosity title",
+        "what": "\"The Dive Bomber Built to Pull Out Even If Its Pilot Blacked Out\"; the search name moved to the description. Breakout score 7/10.",
+        "when": "2026-12-15T17:00Z",
+        "film": "WW2:018",
+        "test": {
+          "days": 7,
+          "keep": 100,
+          "drop": 100
+        }
       },
       {
-        "at": "2026-11-24",
-        "by": "Ben",
-        "text": "Christmas left to Claude (\"With the Dambusters film, I'll let you use your own intuition and plan it accordingly\"). Claude: skip Thu 24 Dec; Dambusters on Boxing Day Sat 26 Dec, Sherman Tue 29 Dec, Bulge Thu 31 Dec, Pearl Harbor Sat 2 Jan; films 014 and 015 to Ben's watch by Tue 22 Dec so nothing waits on him 24-27 Dec."
+        "id": "p1-dambusters",
+        "name": "Part one · Dambusters: people-led title",
+        "what": "\"The Engineer Who Tested a Dam-Busting Bomb With His Children's Marbles\". Airs Sat 19 Dec if you pass cut v11 by Thu 17 Dec 18:00, otherwise Sat 2 Jan. Breakout score 6/10.",
+        "when": "2026-12-19T17:00Z",
+        "film": "WW2:014",
+        "test": {
+          "days": 7,
+          "keep": 100,
+          "drop": 100
+        }
+      },
+      {
+        "id": "p1-hobart",
+        "name": "Part one · Hobart's Funnies: people-led title",
+        "what": "\"Britain Forced Out Its Best Tank General. Then It Needed Him for D-Day\". Breakout score 5/10.",
+        "when": "2026-12-22T17:00Z",
+        "film": "WW2:010",
+        "test": {
+          "days": 7,
+          "keep": 100,
+          "drop": 100
+        }
+      },
+      {
+        "id": "p1-torpedoes",
+        "name": "Part one · Torpedoes relaunch",
+        "what": "A dead film given a curiosity title and the 12 HITS thumbnail on 11 Dec. Passes with 300+ showings and a 3%+ click rate in the 7 days after.",
+        "when": "2026-12-19T19:00Z",
+        "jobs": [
+          "J5075"
+        ]
+      },
+      {
+        "id": "p1-readout",
+        "name": "Part one readout",
+        "what": "Which hook works, and so which title formula part two uses. A film passes with 300+ showings in 48 hours, a 3%+ click rate or 100+ views in 7 days; 2 of the 3 test films passing changes the title and topic rules.",
+        "when": "2026-12-24T19:00Z",
+        "jobs": [
+          "J5380",
+          "J5436"
+        ]
+      },
+      {
+        "id": "p2-formula",
+        "name": "Part two · One title formula on six films in a row",
+        "what": "From the P-38 film on Tue 29 Dec, the winning formula and one sharper promise on the next six films, about 25 minutes each.",
+        "when": "2026-12-29T17:00Z",
+        "jobs": [
+          "J6211"
+        ]
+      },
+      {
+        "id": "p2-readout",
+        "name": "Part two readout",
+        "what": "Did the run get shown more with each film? Keep the formula, change it or stop.",
+        "when": "2027-01-26T19:00Z",
+        "jobs": [
+          "J6212"
+        ]
+      },
+      {
+        "id": "voice",
+        "name": "Storyteller voice",
+        "what": "The next FOH film voiced after the 30 Dec credit reset uses the storyteller voice; compared on how many viewers stay to 0:30.",
+        "when": ""
+      },
+      {
+        "id": "length",
+        "name": "Longer films (30 to 45 minutes)",
+        "what": "The WW2 channels that took off run 28 to 48 minutes. Needs a bigger voice plan, which is your money call; until then films stay about 25 minutes.",
+        "when": ""
       }
     ]
   },

@@ -143,18 +143,38 @@ def _until_label(publish_at: str, days: int) -> str:
     return _day_label(start + dt.timedelta(days=max(days, 1) - 1))
 
 
-def _video_for(step: dict, videos: list, jobs_by_id: dict) -> dict | None:
-    films = [str(step.get("film") or "").strip()]
+def _video_for(step: dict, videos: list, jobs_by_id: dict, channel: str = "") -> dict | None:
+    """The tracker video a step is about.
+
+    A film written with its channel (`WW2:014`) is used as written. A bare film number is read in the
+    plan's own channel when one is given, so FOH 014 never picks Orbit's 014 (16 Dec 2026); a job's
+    film is read in the job's own channel. Without a channel, a bare number is tried in every channel,
+    as before.
+    """
     keys = set()
+    bare = []
+
+    def add(film: str, label: str = "") -> None:
+        film = str(film or "").strip()
+        if not film:
+            return
+        if ":" in film:
+            keys.add(film)
+        elif label:
+            keys.add(f"{label}:{film}")
+        else:
+            bare.append(film)
+
+    try:
+        own = channels.label(channel) if channel else ""
+    except (KeyError, TypeError):  # a studio-wide plan, or a channel not plugged in here
+        own = ""
+    add(step.get("film"), own)
     for job_id in step.get("jobs") or []:
         job = jobs_by_id.get(job_id) or {}
-        film = str(job.get("film") or "").strip()
-        if film:
-            films.append(film)
+        add(job.get("film"), channels.label_of_job(job) if job.get("repo") else own)
         keys.update(job_targets(job))
-    for film in films:
-        if not film:
-            continue
+    for film in bare:
         keys.add(film)
         for label in channels.labels():
             keys.add(f"{label}:{film}")
@@ -162,7 +182,7 @@ def _video_for(step: dict, videos: list, jobs_by_id: dict) -> dict | None:
     for video in videos or []:
         if not isinstance(video, dict):
             continue
-        if video.get("key") in keys or str(video.get("number") or "") in keys:
+        if video.get("key") in keys or (bare and str(video.get("number") or "") in keys):
             return video
         ids = {item.get("id") for item in (video.get("jobs") or []) if isinstance(item, dict)}
         if ids & wanted:
@@ -195,6 +215,10 @@ def _progress_phrase(job: dict) -> str:
     return head
 
 
+WATCH = "Waiting for your watch"
+NEEDS_YOU = ("Waiting for your lock", WATCH)
+
+
 def stand_of(step: dict, related: list, video: dict | None, now: dt.datetime) -> str:
     picture = _picture(video)
     youtube = (video or {}).get("youtube") or {}
@@ -212,6 +236,13 @@ def stand_of(step: dict, related: list, video: dict | None, now: dt.datetime) ->
         return "Scheduled"
     if picture == "private":
         return "Uploaded, private"
+    lane = (video or {}).get("lane") or ""
+    if lane == "ready" and (video or {}).get("readyFor") == "Ben":
+        return WATCH
+    if lane == "approved":
+        return "Passed, being uploaded"
+    if lane == "changes":
+        return "Being changed after your notes"
     if step.get("needsBen") and not step.get("when"):
         return "Waiting for your lock"
     claimed = [job for job in related if job.get("status") == "claimed"]
@@ -228,6 +259,9 @@ def stand_of(step: dict, related: list, video: dict | None, now: dt.datetime) ->
 
 
 def _lock_bit(step: dict) -> str:
+    if step.get("stand") == WATCH:
+        name = short_name(step.get("name") or "this film").split("·")[-1].split(":")[0].strip()
+        return "watch " + name
     if "planet" in (step.get("name") or "").lower():
         return "lock the every-planet film"
     name = short_name(step.get("name") or "this film")
@@ -235,7 +269,7 @@ def _lock_bit(step: dict) -> str:
 
 
 def _needs_line(steps: list) -> str:
-    waiting = [step for step in steps if step.get("stand") == "Waiting for your lock"]
+    waiting = [step for step in steps if step.get("stand") in NEEDS_YOU]
     if not waiting:
         return ""
     if len(waiting) == 1:
@@ -365,7 +399,7 @@ def _one(plan: dict, jobs_by_id: dict, videos: list, numbers: dict, now: dt.date
     results = []
     for raw in plan.get("steps") or []:
         related = [jobs_by_id[job_id] for job_id in (raw.get("jobs") or []) if job_id in jobs_by_id]
-        video = _video_for(raw, videos, jobs_by_id)
+        video = _video_for(raw, videos, jobs_by_id, plan.get("channel") or "")
         stand = stand_of(raw, related, video, now)
         built = {
             "id": raw.get("id") or "",
@@ -373,7 +407,7 @@ def _one(plan: dict, jobs_by_id: dict, videos: list, numbers: dict, now: dt.date
             "what": raw.get("what") or "",
             "when": when_label(raw.get("when") or "", with_time=True),
             "stand": stand,
-            "needsYou": stand == "Waiting for your lock",
+            "needsYou": stand in NEEDS_YOU,
             "videoKey": (video or {}).get("key") or "",
             "jobs": list(raw.get("jobs") or []),
         }

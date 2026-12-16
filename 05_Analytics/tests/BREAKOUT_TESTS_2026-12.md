@@ -4,6 +4,8 @@ Ben, 10 Dec 2026: *"Ok let's do some test"*. This came after `05_Analytics/BREAK
 
 **Plan in force (Ben, 16 Dec 2026, in chat: *"can we remember this plan and not another"*).** For Field Order History these tests are the plan until the Thu 24 Dec readout. No agent proposes or starts another FOH plan before then; the 19 Dec kickstart check (`J5380`) feeds this readout. Recorded in ww2-channel `studio/RULES.md`.
 
+**Part two (Ben, 16 Dec 2026: yes).** One title formula on six FOH films in a row, from the P-38 film on Tue 29 Dec, with one sharper channel promise; about 25 minutes each (longer films need the voice-plan upgrade, Ben's money call). The 24 Dec readout names the formula (`J5436`); `J6211` applies it; `J6212` reads the run at the end of January (about Tue 26 Jan). The board shows the whole plan at `#plan` (Overview → Plans).
+
 **When the results land (London):**
 - Thu 17 Dec, about 17:10: Stuka 48-hour read (`J5092`).
 - Sat 19 Dec: Torpedoes 7-day read after the relaunch (`J5075`) and Mosquito's first-week views (`J5380`).

@@ -179,7 +179,7 @@ def section(root, now=None, videos=None):
     jobs = {j['id']: j for j in queue.get('jobs', [])}
     for plan in plans:
         for step in plan.get('steps', []):
-            video = _video_for(step, videos or [], jobs) or {}
+            video = _video_for(step, videos or [], jobs, plan.get('channel') or '') or {}
             youtube = video.get('youtube') or {}
             if youtube.get('videoId'):
                 step['videoId'] = youtube['videoId']
