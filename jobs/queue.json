@@ -574947,13 +574947,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-16T23:11Z",
-      "eta": "2026-12-17T01:11Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-16T23:03Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J6213-review codex/J6213-independent-review",
       "history": [
         {
           "at": "2026-12-16T23:03Z",
@@ -574984,6 +574984,11 @@
           "at": "2026-12-16T23:16Z",
           "by": "codex",
           "what": "step 3 of 3 done: Review committed as 82bcee9e on codex/J6213-independent-review. Auto-review refused push over potential private metadata in evidence; no retry. Ready for mandated publication handoff."
+        },
+        {
+          "at": "2026-12-16T23:16Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J6213-review codex/J6213-independent-review"
         }
       ],
       "remaining_action": "Publish the finished review through Claude Code privacy review",
@@ -575005,7 +575010,12 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6213-review codex/J6213-independent-review",
+        "check_at": "2026-12-17T05:16:30+00:00"
+      }
     },
     {
       "id": "J6214",
