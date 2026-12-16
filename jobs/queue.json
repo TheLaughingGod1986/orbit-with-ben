@@ -568912,9 +568912,14 @@
           "at": "2026-12-16T12:20Z",
           "by": "gemini",
           "what": "step 2 of 5 done: 84/84 unit tests OK (79 existing + 5 new), negative control reproduces 65/67 dropout, v05 render refused (exit 2), fresh prepare-enrollment digests match (dd3b4194/af41681e) and JSONs byte-identical to v05b_eso_credit"
+        },
+        {
+          "at": "2026-12-16T12:36Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Verified real R01+R02+R03 verbatim production mux: 67/67 frames 74-140 credited (min diff 223), 73/141 clean (diff 9/27), 0 leaks, floors 0/67 fail (bare 32.09/0.0665, repaired 33.19/0.0694); demonstrated moving_video_input via read_file on repaired 1080x1920 and 270x480 MP4s + 5-panel boundary sheet"
         }
       ],
-      "remaining_action": "Waiting for repaired production-path bounded R02 full-size/phone clip verification and moving-video perception check",
+      "remaining_action": "Writing independent REVIEW.md and VERIFICATION.json and publishing privacy-clean PR",
       "for": "gemini",
       "kind": "review",
       "required_capabilities": [
@@ -568922,9 +568927,9 @@
       ],
       "plain": "Check the repaired telescope credit in motion and at phone size",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-16T12:20Z",
+        "at": "2026-12-16T12:36Z",
         "by": "gemini",
         "plan": [
           "Inspect J6000 review and PR #2015 head 464a6b8c",
@@ -568933,7 +568938,7 @@
           "Write independent REVIEW.md and open privacy-clean PR",
           "Post studio thread report and complete J6146"
         ],
-        "note": "84/84 unit tests OK (79 existing + 5 new), negative control reproduces 65/67 dropout, v05 render refused (exit 2), fresh"
+        "note": "Verified real R01+R02+R03 verbatim production mux: 67/67 frames 74-140 credited (min diff 223), 73/141 clean (diff 9/27)"
       },
       "taskKeys": [
         "OWB:034"
