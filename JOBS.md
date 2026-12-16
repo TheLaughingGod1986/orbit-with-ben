@@ -112,10 +112,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6206 | mini | claimed | gemini | 2026-12-17T00:41Z | 011 picture · studio · HOS 011 observe Flow activity and virtual-gallery coverage read-only |  |
 | J6207 | mini | open (after J6206) | – | – | 011 picture · assembly · HOS 011 correct activity guard after observed coverage evidence |  |
 | J6208 | mini | open | – | – | 019 edit · for claudecode · assembly · Repair and publish P-38 watch-delivery records after privacy FIX |  |
-| J6209 | mini | claimed | claudecode | 2026-12-17T00:49Z | review · Verify condition for J5443 |  |
 
 Recently finished:
 
+- J6209 done: Verify condition for J5443 (done)
 - J6205 cancelled: Publish J5443 via Claude Code after privacy review (cd5cba072f) ()
 - J6203 done: HOS 011 Chief decision: J6201 publication, J6180 rebind, v04 execution eligibility (Chief FIX upheld; PR1176 merged 0d497fcf with unchanged evidence PR1173 and review PR1175. PR1174 remains unmerged; no v04 rebind/execution. Historical armed hash revoked, J6195 held. J6206 read-only observation then J6207 offline correction queued. Full local and PR checks pass; no generation or spend.)
 - J6202 done: HOS 011 J6201 independent different-family code review (PR #1174, not Claude) (Independent FIX review published as HOS PR #1175: virtual-gallery coverage unproved; synthetic actual-JS unloaded-video false inactive. 149/149 tests, zero skips; repo checks PASS. J6203 separate decision next; J6195 remains held.)
@@ -125,4 +125,3 @@ Recently finished:
 - J6194 done: Verify condition for J6180 (independent post-J6191 receipt and locked predecessor check) (Chief ACCEPT: fresh real-lock rerun confirms exact J6191 receipt, 81 of 81 spend matches and v03 predecessor ok. J6180 reopened with evidence solely for existing explicit commission decision after J6171; adapter stays disabled and all production holds preserved. HOS PR1170 merged 8f3ab486; ruling and hash correction PR1171 merged 0fea2db5, required checks green. No spend or media action.)
 - J6193 done: Verify condition for J4505 (done)
 - J6192 done: Verify condition for J3739 (Condition NOT met (21:10Z): J6188 sanitization done, HOS PR 1167 head cee7f6b37d CI all green, but PR 1167 still OPEN/unmerged (J6187 parked for Chief merge); J6033 listen not started. J3739 kept blocked, wait recorded with --recheck J6192, next check 2026-12-17T02:00Z.)
-- J6191 done: HOS shared Flow: cross-check exports and close eight exhausted reservations under J6190 (Step 1 ai_spend cross-check PASS (81/81 positive takes = 7,720 cr matched 1-to-1, 0 missing/dup/mismatch, 82 balance readings distinguished, 1 zero SESSION_BLOCKED nets 0, 25 source files preserved and hashed). Step 2 origin jobs J2529/J3747/J3760/J4861 done and 0 active/resumable writers. Steps 3-5 locked preflight and 8-key release in exact J6190 order PASS: before bd63b388...6dae (793 events) -> after c245e1ae...597a (801 events, exact prefix + 8 releases, 0 active, pending=False, unposted=0, liability=0, all charges unchanged). Evidence PR HOS #1170 (e81f9ac0, check_all.sh ALL CHECKS PASS, not merged); non-producer condition verification J6194 queued after J6191 for J6180 (J6180 not reopened directly). All holds preserved; 0 credits, GBP 0.)
