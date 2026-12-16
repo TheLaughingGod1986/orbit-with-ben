@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537, J6112.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -105,7 +105,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6105 | any | blocked | codex | – | chief · J6101: decide dispatch fix after independent code review |  |
 | J6108 | mini | open | – | – | 020 thumbs · for codex · thumb · J6103: v02 rebuild of Jupiter and Andromeda thumbnail Bs | PR #2035 |
 | J6109 | mini | open (after J6108) | – | – | 020 thumbs · review · J6103: fresh independent review of Jupiter/Andromeda v02 thumbnail Bs | PR #2035 |
-| J6112 | any | claimed | codex | 2026-12-16T08:56Z | 011 picture · chief · HOS 011 separate bounded v07 experiment commission |  |
 | J6114 | macbook | open | – | – | review · Verify condition for J5651 |  |
 | J6115 | mini | open (after J6112) | – | – | 011 picture · for codex · image · HOS 011 P3:08b v07 one guarded zero-credit experiment |  |
 | J6116 | any | open (after J6115) | – | – | 011 picture · for gemini · qa · HOS 011 P3:08b v07 independent image review |  |
@@ -118,9 +117,9 @@ Recently finished:
 - J6120 done: Publish J6112 via Claude Code after privacy review (091861bc62) (Chief KEEP: whole exact-head 091861bc scope/privacy reviewed; current accepted driver hash and 13 AST bindings verified; required CI green. HOS PR #1150 merged as 20843302c68cb3674a9729976743647d9eecfed9 with safe_pr_merge, zero privacy matches; GitHub MERGED verified. Original J6112 may close after this ruling. Follow-up: J6115 after J6112, independent different-family J6116 after J6115, non-producer Chief J6117 after J6116. Criterion 6 FIX-open; film/watch/VO/window/live holds preserved. No generation or spend.)
 - J6119 done: Verify condition for J6112 (J6112 publication condition MET via J6120 (HOS PR #1150, head 091861bc, CLEAN, checks green); recorded wait --type input --recheck J6119 PART MET; UNMET: Chief merge of #1150 then done J6112.)
 - J6113 done: Verify condition for J6105 (done)
+- J6112 done: HOS 011 separate bounded v07 experiment commission (Completed by J6120 Chief review: exact scope 091861bc merged HOS #1150 at 20843302c68cb3674a9729976743647d9eecfed9 and checked. One zero-credit attempt only via J6115, then different-family J6116 and separate non-producer Chief J6117. Criterion 6 FIX-open; no image or film-stage PASS, generation or spend; all unrelated holds preserved.)
 - J6111 done: Verify condition for J6092 (done)
 - J6110 done: Verify condition for J5924 (done)
 - J6107 done: Verify condition for J6105 (done)
 - J6106 done: Publish J6105 via Claude Code after privacy review (040bdec426) (Publication complete: PR #2034 MERGED 2026-12-16T05:33:26Z (merge 322331fc80); exact reviewed head 040bdec426 is an ancestor of origin/main and jobs/reviews/J6105/REVIEW.md on main matches it byte-for-byte. Privacy review was clean (05:22Z). Deployment and the PR 2031 merge stay with the Chief's J6105 follow-up.)
 - J6104 done: J6101: independent advisory review of pinned-review dispatch fix (done)
-- J6103 done: Verify condition for J5819 (done)
