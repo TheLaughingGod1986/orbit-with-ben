@@ -111,11 +111,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6117 | any | open (after J6116) | – | – | 011 picture · chief · HOS 011 P3:08b v07 separate non-producer Chief acceptance |  |
 | J6118 | mini | blocked | gemini | – | studio · Field Order History channel totals read 2026-12-16 |  |
 | J6122 | mini | open | – | – | review · Verify condition for J3481 |  |
-| J6123 | mini | claimed | claudecode | 2026-12-16T09:07Z | review · Verify condition for J5739 |  |
 
 Recently finished:
 
 - J6124 done: Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker (24 OWB + 10 HOS longs, 153 Shorts (108 OWB + 45 HOS); CTR hits vs 4%: OWB 4/24 (h8HGfyShEHI 5.2%, 6bbbvfCx6zY 4.8%, Js6EQJ8qDi8 4.8%, -jmMROGoZCM 4.7%), HOS 7/10 (wwcjcFfC-5M 16.0%, wiyfRnsTfTY 11.1%, uAomPaOBrM8 10.0%, VbPubYd6Fbs 6.9%, _C92tIJCk8A 6.0%, YqCWYlv_LCY 5.9%, ETynHpIYLeY 5.1%); committed 3f9cacf871)
+- J6123 done: Verify condition for J5739 (done)
 - J6121 done: Verify condition for J5989 (done)
 - J6120 done: Publish J6112 via Claude Code after privacy review (091861bc62) (Chief KEEP: whole exact-head 091861bc scope/privacy reviewed; current accepted driver hash and 13 AST bindings verified; required CI green. HOS PR #1150 merged as 20843302c68cb3674a9729976743647d9eecfed9 with safe_pr_merge, zero privacy matches; GitHub MERGED verified. Original J6112 may close after this ruling. Follow-up: J6115 after J6112, independent different-family J6116 after J6115, non-producer Chief J6117 after J6116. Criterion 6 FIX-open; film/watch/VO/window/live holds preserved. No generation or spend.)
 - J6119 done: Verify condition for J6112 (J6112 publication condition MET via J6120 (HOS PR #1150, head 091861bc, CLEAN, checks green); recorded wait --type input --recheck J6119 PART MET; UNMET: Chief merge of #1150 then done J6112.)
@@ -124,4 +124,3 @@ Recently finished:
 - J6111 done: Verify condition for J6092 (done)
 - J6110 done: Verify condition for J5924 (done)
 - J6107 done: Verify condition for J6105 (done)
-- J6106 done: Publish J6105 via Claude Code after privacy review (040bdec426) (Publication complete: PR #2034 MERGED 2026-12-16T05:33:26Z (merge 322331fc80); exact reviewed head 040bdec426 is an ancestor of origin/main and jobs/reviews/J6105/REVIEW.md on main matches it byte-for-byte. Privacy review was clean (05:22Z). Deployment and the PR 2031 merge stay with the Chief's J6105 follow-up.)
