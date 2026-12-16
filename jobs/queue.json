@@ -574959,9 +574959,14 @@
           "at": "2026-12-16T23:11Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T23:12Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "HOS 011 J6207 independent different-family code review (PR #1178, not Claude)",
+      "remaining_action": "Review the disabled activity guard and its tests",
       "for": "codex",
       "kind": "review",
       "model": "gpt-6.1-sol",
@@ -574969,11 +574974,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-16T23:11Z",
+        "at": "2026-12-16T23:12Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read decisions and complete diff",
+          "Run offline tests and inspect failure paths",
+          "Write independent review and hand off"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J6214",
