@@ -567755,16 +567755,21 @@
           "at": "2026-12-16T08:52Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Inspected _mint_flow_v01_pass1.py account extraction (BALANCE_EVIDENCE_JS, CREATE_EVIDENCE_JS, STILL_EVIDENCE_JS, read_live_balance, verify_account_list), still_driver.py preupload, attrib.py, and scrubbed J6115 private traces"
+        },
+        {
+          "at": "2026-12-16T08:56Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Reproduced exact J6115 stop read-only on Flow project page: session is signed in to required Ultra account (no login needed); attrib.snapshot() leaves gallery scrolled down, auto-hiding flow-tile-view-header > header (visibility:hidden), so BALANCE_EVIDENCE_JS drops the header Google Account aria-label while read_live_balance still clicks hidden Account details and reads ULTRA+balance from the visible Account settings dialog -> accounts=[] -> verify_account_list raises GuardError. Verified scrollTop=0 immediately restores visibility and accounts_count=1."
         }
       ],
-      "remaining_action": "Inspecting Flow DOM read-only under SharedFlowAccounting writer lock via cdp_tabs",
+      "remaining_action": "Drafting privacy-clean diagnostic evidence report and proposed correction/test plan",
       "kind": "studio",
       "plain": "Find why account verification stopped the surgery picture experiment",
       "mini_only": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-16T08:52Z",
+        "at": "2026-12-16T08:56Z",
         "by": "gemini",
         "plan": [
           "Read J6115, J6127, J6112 evidence",
@@ -567773,7 +567778,7 @@
           "Draft privacy-clean diagnostic report and fix/test plan",
           "Open privacy-clean evidence PR and park for Chief"
         ],
-        "note": "Inspected _mint_flow_v01_pass1.py account extraction (BALANCE_EVIDENCE_JS, CREATE_EVIDENCE_JS, STILL_EVIDENCE_JS, read_l"
+        "note": "Reproduced exact J6115 stop read-only on Flow project page: session is signed in to required Ultra account (no login nee"
       },
       "taskKeys": [
         "HOS:011"
