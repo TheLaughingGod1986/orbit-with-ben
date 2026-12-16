@@ -274720,9 +274720,14 @@
           "at": "2026-12-16T08:45Z",
           "by": "relay",
           "what": "condition verification queued: J6133"
+        },
+        {
+          "at": "2026-12-16T08:47Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-23T08:45:00Z"
         }
       ],
-      "remaining_action": "Complete the live move through J3962 after seven clean daily checks",
+      "remaining_action": "Wait for seven clean daily dry runs of the move, then move the studio engine to its own repo",
       "due": "2026-11-27T18:00:00Z",
       "kind": "chief",
       "plain": "Move the studio's own machinery into the new 'studio' repo Ben made, safely, after a clean week",
@@ -274755,12 +274760,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "NOT MET (J5237, 9 Dec 08:5xZ): official studio_split streak (python3 scripts/studio_split.py --streak jobs/reviews/studio_split/history.jsonl) must read 7; it reads 0. The 9 Dec 07:55Z daily run (commit 76d1a81f6c) recorded left=1: tests group \"test_channel_scorecard.py: 1 test\" fails in the split layout (the same file passes 9/9 in the normal checkout, so the failure is split-layout only; 19d1fb434c on 8 Dec 09:49Z did not cure it). 3-8 Dec were clean (6 days), so the streak broke one day short. Earliest seventh clean day is now 16 Dec if 10-16 Dec all pass AND test_channel_scorecard is fixed for the split layout first (Chief: needs a fix job, or the streak stays 0). J3962 still owns the live move and proof; parent stays 3/4; production remains Orbit, no activation. Move authorization and token probe remain valid; the dated day-before notice must be re-set for the new window (no earlier than 15 Dec for a 16 Dec move).",
-        "check_at": "2026-12-16T09:45:20+00:00",
-        "last_recheck": "J5237",
-        "checked_at": "2026-12-09T08:47:05+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6133"
+        "condition": "NOT MET (J6133, claudecode, 16 Dec 08:5xZ): official streak (python3 scripts/studio_split.py --streak jobs/reviews/studio_split/history.jsonl) reads 0, needs 7. Cause: the daily dry run has recorded NO day since 11 Dec. history.jsonl last rows are 10 Dec (left 0, commit 1bd1acb9dd) and 11 Dec (left 0, commit 5f95086cd4, history commit 9da788c74b); nothing for 12-16 Dec, and a missed day ends the streak. So the PR #1833 fix held for the two days that ran, but the 16 Dec move window is lost. Chief: find out why the daily studio_split --git run (Claude-authored commits \"dry run of the move: N left on <day>\") stopped after 11 Dec and restart it. Earliest seventh clean day is 7 days after it resumes (23 Dec if it runs 17-23 Dec). J3962 still owns the live move and proof; parent stays 3/4; move authorization and token probe remain valid; the day-before notice must be re-set for the new window.",
+        "check_at": "2026-12-23T08:45:00Z",
+        "last_recheck": "J6133",
+        "checked_at": "2026-12-16T08:47:14+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
