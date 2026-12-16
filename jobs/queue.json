@@ -569638,20 +569638,29 @@
           "at": "2026-12-16T14:59Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T15:00Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Fix the Chief-duty pacing block with a test and open a PR",
+      "remaining_action": "Find where plan pacing blocks the Chief's own duties",
       "due": "2026-12-17T18:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Fixes the Mac mini sitting idle when the acting Chief is being rationed",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-16T14:59Z",
+        "of": 4,
+        "at": "2026-12-16T15:00Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Find where pacing blocks Chief duties",
+          "Write failing test + fix",
+          "Run tests",
+          "Open PR and park for review"
+        ]
       }
     },
     {
