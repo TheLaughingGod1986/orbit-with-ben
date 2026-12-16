@@ -490059,9 +490059,14 @@
           "at": "2026-12-16T08:18Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: review and merge OWB PR #2038 (9-15 Dec post-swap 7d read for FOH 005 aW1cF9DPcY8: 84 impr, 1.2% CTR [0/81 non-FOH], 8 stranger views, 0.8h, 6:08/41.5%; retention curve now populated; #20 inconclusive <100 impr; #39 qfc6EBStOfo 0 referrals; locked 1-7 Dec studio_read.json preserved)"
+        },
+        {
+          "at": "2026-12-16T08:27Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-16T18:00:00Z"
         }
       ],
-      "remaining_action": "Await Chief review and merge of OWB PR #2038",
+      "remaining_action": "Correct the audience evidence through J6131, then review the revised report",
       "due": "2026-12-16T18:00:00Z",
       "kind": "studio",
       "plain": "Read 7-day post-swap impressions, CTR, traffic sources and views for FOH 005 St Nazaire (aW1cF9DPcY8) on Challenger E v02 '4 TONS' (9-15 Dec Pacific)",
@@ -490080,7 +490085,12 @@
       },
       "taskKeys": [
         "WW2:005"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief FIX 16 Dec: wait for J6131 corrected OWB PR 2038 and subsequent Chief review. Totals verified (84 impressions, 1.2% CTR); unsupported autoplay/self-view inference, missing Suggested evidence, source end-screen/card metrics and rank must be corrected. No merge or live change. J6062 retains 22 Dec retention hold; J5380 retains 19 Dec strategy review; Shorts paused.",
+        "check_at": "2026-12-16T18:00:00Z"
+      }
     },
     {
       "id": "J5236",
