@@ -575142,16 +575142,28 @@
           "at": "2026-12-16T23:43Z",
           "by": "codex",
           "what": "reopened: Chief publication ruling: PR 1179 exact head 82bcee9ee7 merged to main as 66a087b134a5f2fa0b971191f84051452ec2d5d3 after whole-diff review and green checks. Evidence only; J6214 owns technical acceptance and corrections; J6195 hold unchanged."
+        },
+        {
+          "at": "2026-12-16T23:44Z",
+          "by": "codex",
+          "what": "rerouted to codex: Publication already completed by Claude Code; elected Chief takes closure of the recorded merge ruling only."
         }
       ],
       "remaining_action": "Reading the whole J6213 diff for private material",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "publish_key": "hos@82bcee9ee7",
       "mini_only": true,
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "open",
+        "by": ""
+      }
     },
     {
       "id": "J6216",
