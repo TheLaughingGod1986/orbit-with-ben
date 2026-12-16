@@ -574088,19 +574088,27 @@
           "at": "2026-12-16T22:23Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T22:24Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "HOS 011 J6201 independent different-family code review (PR #1174, not Claude)",
+      "remaining_action": "Reviewing the safety checks for the next still-image attempt",
       "kind": "review",
       "model": "gpt-6.1-sol",
       "plain": "Non-Claude review of the offline active-generation guard proposal",
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-16T22:11Z",
-        "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "at": "2026-12-16T22:24Z",
+        "by": "codex",
+        "plan": [
+          "Read the complete change",
+          "Review and run offline checks",
+          "Publish review and hand off"
+        ]
       },
       "rerouted_from": {
         "needs": "mini",
@@ -574109,7 +574117,10 @@
         "status": "blocked",
         "by": "claudecode"
       },
-      "for": "codex"
+      "for": "codex",
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J6203",
