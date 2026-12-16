@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537, J6130.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -108,12 +108,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6115 | mini | blocked | codex | – | 011 picture · for codex · image · HOS 011 P3:08b v07 one guarded zero-credit experiment |  |
 | J6116 | any | open (after J6115) | – | – | 011 picture · for gemini · qa · HOS 011 P3:08b v07 independent image review |  |
 | J6117 | any | open (after J6116) | – | – | 011 picture · chief · HOS 011 P3:08b v07 separate non-producer Chief acceptance |  |
-| J6130 | mini | claimed | codex | 2026-12-16T09:11Z | for codex · assembly · Publish J6115 via Claude Code after privacy review (9cd5e634d6) |  |
 | J6131 | mini | claimed | gemini | 2026-12-16T10:29Z | 005 upload · studio · FOH 005: correct post-swap evidence and referral attribution for J5235 | J5235,OWB#2038,J6062,J5380 |
 | J6132 | mini | open | – | – | 011 picture · studio · HOS 011: diagnose J6115 pre-attachment account verification stop |  |
 
 Recently finished:
 
+- J6130 done: Publish J6115 via Claude Code after privacy review (9cd5e634d6) (Chief ruling: ACCEPT failure-evidence publication only. HOS PR1155 head 9cd5e634d64e4de5f3e1fc30f1c2e8cf0a8a71db merged at 703a64264d06054c498b31e501593823758838ef; GitHub MERGED verified. Required CI green, role-identity safe merge privacy checks clean. Independently verified 21 hashes, sole arming-constant diff, 22 protected AST definitions, preserved local attempt byte match and empty output. Pre-attachment account-check STOP: zero images, Creates and credits. Recorded 52 tests apply to disabled preflight, not a new armed-copy run. J6115 remains held on J6132 diagnostic and separate elected-Chief decision, check 2026-12-16T12:00:00Z. J6132 immediately open, Gemini-first, max 20 minutes read-only account diagnosis; no guard edits, login, retry, attachment, Create or spend. J6116/J6117 and criterion 6 FIX-open preserved. No stage PASS or recommission. User explicit J6130 priority applied to clear pacing-only closure barrier; no unrelated hold reopened.)
 - J6129 done: Verify condition for J6101 (done)
 - J6128 done: Verify condition for J6115 (Condition UNMET for J6115: J6126 DECISION.md is merged (HOS PR #1152 @ 6f4ff851) and J6127 parked for Chief with HOS PR #1153 @ c0b8c028 (CI green, LIVE_AUTHORIZED False), but PR #1153 is still OPEN/unmerged with 0 reviews and separate Chief preflight authorization has not occurred. Kept J6115 blocked and updated its dependency hold via --recheck J6128 (next check 2026-12-16T09:00:00Z). No live execution, merge, spend, or hold waiver.)
 - J6127 done: HOS 011 corrected J6115 offline preparation only (ACCEPT offline preparation: HOS PR1153 merged 6c6e6d10; separate Chief ruling PR1154 merged c18f10b9, jobs/reviews/J6127/CHIEF_DECISION.md. Independent 30+11+11 tests, 16 hashes, 22 protected definitions pass. Follow-up J6115 may resume only original J6112 single zero-credit attempt after exact execution-copy diff/hash publication and fresh live preflight. J6116/J6117 and all image/film/watch holds preserved; no live work in review.)
@@ -123,4 +123,3 @@ Recently finished:
 - J6123 done: Verify condition for J5739 (done)
 - J6122 done: Verify condition for J3481 (J3481 condition still UNVERIFIED: no vidIQ tool on the Mini (no MCP servers; none in Codex/Gemini config or this session). Last proven reading J5412 (10 Dec): all keywords <750/month vs 10000 required. J3481 kept blocked; next verification 2026-12-16T13:15Z (6 h retry). Needs a vidIQ-capable worker.)
 - J6121 done: Verify condition for J5989 (done)
-- J6120 done: Publish J6112 via Claude Code after privacy review (091861bc62) (Chief KEEP: whole exact-head 091861bc scope/privacy reviewed; current accepted driver hash and 13 AST bindings verified; required CI green. HOS PR #1150 merged as 20843302c68cb3674a9729976743647d9eecfed9 with safe_pr_merge, zero privacy matches; GitHub MERGED verified. Original J6112 may close after this ruling. Follow-up: J6115 after J6112, independent different-family J6116 after J6115, non-producer Chief J6117 after J6116. Criterion 6 FIX-open; film/watch/VO/window/live holds preserved. No generation or spend.)
