@@ -1,5 +1,5 @@
 {
-  "next_id": 6127,
+  "next_id": 6128,
   "jobs": [
     {
       "id": "J0001",
@@ -567062,6 +567062,35 @@
         "note": "Decision authorizes only the exact reference-path correction and full offline suites; live arming and generation remain "
       },
       "urgent": 4
+    },
+    {
+      "id": "J6127",
+      "title": "HOS 011 corrected J6115 offline preparation only",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Follow HOS jobs/reviews/J6126/DECISION.md on main in full. Produce only a versioned corrected J6115 adapter: slots 1/2 use _GC / _style_refs / basename; slot 3 unchanged. Keep disabled original and LIVE_AUTHORIZED False. No browser generation session, attachment, Create, NAS write, spend or attempt-state reset. Preserve frozen prompt/reference hashes and all 22 protected definitions. Publish exact diffs, complete hashes, AST report, actual-module 30+11 suites, row-specific negative tests and zero-effects dry run; unknown attempt/accounting state or any other required functional change stops for Chief. Actual producer/model identity required. End parked for a separate Chief preflight check; this job never authorizes live work. J6115 and all downstream production/review/watch holds stay intact. Main-based PR, required repo checks.\n",
+      "ref": "",
+      "film": "011",
+      "stage": "picture",
+      "after": "J6126",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-16T07:35Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T07:35Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Correct the reference folder and publish all required offline checks",
+      "kind": "assembly",
+      "plain": "Fix and test the surgery picture preparation without generating anything"
     }
   ],
   "focus": [
