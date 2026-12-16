@@ -110,10 +110,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6117 | any | open (after J6116) | – | – | 011 picture · chief · HOS 011 P3:08b v07 separate non-producer Chief acceptance |  |
 | J6131 | mini | blocked | gemini | – | 005 upload · studio · FOH 005: correct post-swap evidence and referral attribution for J5235 | J5235,OWB#2038,J6062,J5380 |
 | J6132 | mini | claimed | gemini | 2026-12-16T10:50Z | 011 picture · studio · HOS 011: diagnose J6115 pre-attachment account verification stop |  |
-| J6135 | mini | claimed | claudecode | 2026-12-16T10:55Z | review · Verify condition for J6115 |  |
 
 Recently finished:
 
+- J6135 done: Verify condition for J6115 (done)
 - J6134 done: Verify condition for J3962 (done)
 - J6133 done: Verify condition for J3012 (done)
 - J6130 done: Publish J6115 via Claude Code after privacy review (9cd5e634d6) (Chief ruling: ACCEPT failure-evidence publication only. HOS PR1155 head 9cd5e634d64e4de5f3e1fc30f1c2e8cf0a8a71db merged at 703a64264d06054c498b31e501593823758838ef; GitHub MERGED verified. Required CI green, role-identity safe merge privacy checks clean. Independently verified 21 hashes, sole arming-constant diff, 22 protected AST definitions, preserved local attempt byte match and empty output. Pre-attachment account-check STOP: zero images, Creates and credits. Recorded 52 tests apply to disabled preflight, not a new armed-copy run. J6115 remains held on J6132 diagnostic and separate elected-Chief decision, check 2026-12-16T12:00:00Z. J6132 immediately open, Gemini-first, max 20 minutes read-only account diagnosis; no guard edits, login, retry, attachment, Create or spend. J6116/J6117 and criterion 6 FIX-open preserved. No stage PASS or recommission. User explicit J6130 priority applied to clear pacing-only closure barrier; no unrelated hold reopened.)
@@ -123,4 +123,3 @@ Recently finished:
 - J6126 done: Chief decision on J6115 offline reference-binding stop (Chief decision published and merged HOS PR1152 at 6f4ff851; actual hash/22-definition checks and repo checks passed; offline-only correction J6127 queued, original J6115 held. HOS desk report posted.)
 - J6125 cancelled: HOS 011 J6115 offline stop: corrected-preparation ruling ()
 - J6124 done: Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker (24 OWB + 10 HOS longs, 153 Shorts (108 OWB + 45 HOS); CTR hits vs 4%: OWB 4/24 (h8HGfyShEHI 5.2%, 6bbbvfCx6zY 4.8%, Js6EQJ8qDi8 4.8%, -jmMROGoZCM 4.7%), HOS 7/10 (wwcjcFfC-5M 16.0%, wiyfRnsTfTY 11.1%, uAomPaOBrM8 10.0%, VbPubYd6Fbs 6.9%, _C92tIJCk8A 6.0%, YqCWYlv_LCY 5.9%, ETynHpIYLeY 5.1%); committed 3f9cacf871)
-- J6123 done: Verify condition for J5739 (done)
