@@ -570299,23 +570299,28 @@
           "at": "2026-12-16T16:54Z",
           "by": "codex",
           "what": "step 2 of 3 done: All 90 supplied tests and full HOS checks pass. Independent synthetic probe reproduces four false accepts: symlinked exit/evidence paths and regular-file successor evidence/output collisions."
+        },
+        {
+          "at": "2026-12-16T16:57Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: FIX decision published in HOS PR 1160 and role-identity merge pushed as dc45bdf4 after green checks; correction J6163 queued. PR 1159 remains draft, unchanged and disabled."
         }
       ],
-      "remaining_action": "Publish the FIX decision and queue the disabled guard correction",
+      "remaining_action": "Close the completed review and post its outcome",
       "for": "codex",
       "kind": "chief",
       "plain": "Checking the disabled picture adapter for the anesthesia film before any live run",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-16T16:54Z",
+        "at": "2026-12-16T16:57Z",
         "by": "codex",
         "plan": [
           "Check adapter and predecessor safeguards",
           "Run independent offline checks",
           "Record decision and next work"
         ],
-        "note": "All 90 supplied tests and full HOS checks pass. Independent synthetic probe reproduces four false accepts: symlinked exi"
+        "note": "FIX decision published in HOS PR 1160 and role-identity merge pushed as dc45bdf4 after green checks; correction J6163 qu"
       },
       "taskKeys": [
         "HOS:011"
