@@ -1,0 +1,198 @@
+{
+  "job": "J6146",
+  "reviewer": "gemini",
+  "role": "specialist_worker_independent_non_producer",
+  "elected_chief": "codex",
+  "verdict": "ACCEPT_ADVISORY",
+  "advisory_only": true,
+  "releases_nothing": true,
+  "reviewed_at_utc": "2026-12-16T12:37Z",
+  "pr_number": 2015,
+  "pr_state": "OPEN",
+  "pr_owner_authored_same_repo": true,
+  "producer": "claudecode",
+  "prior_head": "b2d8066997a0550e097c11805f6161c45b48c11b",
+  "reviewed_head": "464a6b8c3f262904ec17fa09fe4c55d535e1be3a",
+  "prior_review": {
+    "job": "J6000",
+    "pr_number": 2032,
+    "head": "bad76140adc8922fff490b8da2861ff9e76040da",
+    "review_path": "jobs/reviews/J6000/REVIEW.md",
+    "review_sha256": "dc1a2c271d7a8f4203d8430b239333836cd8427dc4c4bd433612643530d9368a"
+  },
+  "diff_scope": {
+    "changed_files": [
+      "M 02_Video-Projects/034_Why-Plutos-Frozen-Heart-Has-Zero-Craters/10_Shorts/short05_pluto_reclassify/_build_034_short05_pluto_reclassify_v03.py",
+      "A jobs/reviews/J5302/test_credit_overlay.py",
+      "A jobs/reviews/J5302/v05c_credit_frame_exact/HANDOFF_J6145.md",
+      "A jobs/reviews/J5302/v05c_credit_frame_exact/NEGATIVE_CONTROL_OUTPUT.txt",
+      "A jobs/reviews/J5302/v05c_credit_frame_exact/negative_control.py"
+    ],
+    "builder_sha256": "30ad5be23793810aef9a28ffe4d967f4f094301a8460cb6dfbbae9b402a71f96",
+    "test_credit_overlay_sha256": "aee7dac7d1dbe592e6c0fe5c8f50d8abe0c5d6d3effc6ffec73eeb2a45a352a4",
+    "negative_control_sha256": "881da2b59be8db5e9a0168837d95450f8f70958c3edb7caf84db57ee46628870",
+    "handoff_j6145_sha256": "abae72042690bab9cd32e5fee0fed11fcfa73d28bcf2d8b2a5ceac477bad4c78",
+    "negative_control_output_sha256": "174f895f402197a7160e0170c22cbe939b6efb9b48fc0d4769106d59df02382c"
+  },
+  "v05_render_disabled_check": {
+    "command": "_build_034_short05_pluto_reclassify_v03.py --mode render --cut-version v05 --r02-source <read_copy> --film <film> --scratch <fresh_dir>",
+    "exit_code": 2,
+    "error_message": "v05 is preparation only and needs --r02-source",
+    "scratch_created": false
+  },
+  "unit_tests": {
+    "command": "~/_desk/venvs/owb-cg/bin/python -m unittest jobs/reviews/J5302/test_scratch_guard.py scripts/test_terminal_loop.py jobs/reviews/J5302/test_credit_overlay.py -v",
+    "total": 84,
+    "passed": 84,
+    "duration_s": 122.25,
+    "breakdown": {
+      "test_scratch_guard": "15/15 OK",
+      "test_terminal_loop": "64/64 OK",
+      "test_credit_overlay": "5/5 OK"
+    },
+    "suite_hashes": {
+      "test_scratch_guard.py": "4a25a0355c9ddb78c871ae0c8f242ff0f9f2238da57e21d8dda284419a2b411b",
+      "test_terminal_loop.py": "4afc9c61616923309664a61df89acb354707e8bbc29b8118fff46868c425b58f",
+      "test_credit_overlay.py": "aee7dac7d1dbe592e6c0fe5c8f50d8abe0c5d6d3effc6ffec73eeb2a45a352a4"
+    }
+  },
+  "negative_control": {
+    "command": "~/_desk/venvs/owb-cg/bin/python jobs/reviews/J5302/v05c_credit_frame_exact/negative_control.py",
+    "exit_code": 0,
+    "status": "NEGATIVE_CONTROL FAILED_AS_EXPECTED",
+    "reproduced_old_credited_frames": "75..139 (n=65, frames 74 and 140 missing)",
+    "duration_s": 65.723
+  },
+  "real_r01_r02_r03_production_mux_check": {
+    "pieces": "REAL R01 (74f, tv/bt709) + REAL R02 (67f, tv/bt709) + prep R03 (138f) = 279f concat -c copy",
+    "filtergraph_reconfigurations": 0,
+    "overlays": "hook (0.0..2.20s) + 4 locked R02 captions + credit_overlay(make_credit()) via verbatim master_mux_cmd()",
+    "total_frames_credited": 279,
+    "total_frames_bare": 279,
+    "credited_frame_count": 67,
+    "credited_first": 74,
+    "credited_last": 140,
+    "exact_74_to_140": true,
+    "leak_outside_74_to_140": [],
+    "max_diff_f73": 9,
+    "max_diff_f74": 237,
+    "max_diff_f107": 233,
+    "max_diff_f140": 230,
+    "max_diff_f141": 27,
+    "min_diff_inside_74_to_140": 223,
+    "max_diff_outside_74_to_140": 27
+  },
+  "digests_and_invariants": {
+    "declaration_sha256": "dd3b41947f4d238062bd44dd8cc1684f49324718103c96334a1627a7bbc772ef",
+    "cuts_sha256": "af41681e74b5e01a653aab94d6514217f0b9ad0d1cc4c18b047189b00c8acea8",
+    "credit_png_sha256": "e50c6b9e5fba4a3135ad6005aa6f159b308d1d845a807e4203b333558f19434a",
+    "r02_source_read_copy_sha256": "78865c9938744449f9af1fdf6c7fdb8780ffe944f1f25f19db4af48b7be00937",
+    "canonical_source_rel_path": "<film>/07_Edit-Project/harvest_v01/matched/uhd_yb_paranal_02.mp4",
+    "canonical_source_present": false,
+    "byte_identical_to_v05b_eso_credit": {
+      "ENROLLMENT_CANDIDATE.json": "8bde33fd52d6896f67d700627077fca54d3ce9322a2b433d45f3e1e90f90e90c",
+      "cuts_v05_enrollment.json": "39626446806017b99063baeaf3b43629dd95e128d0f39ba05c2e916d45c87ae5",
+      "pool_v05_enrollment.json": "5e31d43066c3af0cd9f0f09ad9a950304f6b6533139f30b177dcb885dfe4c7c3",
+      "terminal_loop_v05_unsigned.json": "a84cef0a8ec42fd741d1554c5f248e320c3054b1293ab2ca042ac8998b8d4d02"
+    },
+    "locked_input_shas": {
+      "flyby": "993979846dcbf0246a34de47af1bc5e7ed96fd10322e235681af8c8df82269ca",
+      "vo": "259ecfd7515367ac6812d140195d0cbf36082fa925fd4dd226358559461353fb",
+      "bed": "1912d276410f12bd1371316f6a8cfd1e89b68e2c78434bcf8414623a15481146",
+      "sfx": "89f34bc039e5a98d1f30138187de4fc1fda1c662c758e772ff890c7abe6add37",
+      "v02_words": "5300ad6c02995144663bc12d14b5ad1bf1c81043a65470b684779b5bba1b8941",
+      "words": "0adbb0b138eb34890ed8f3007a7d8b78c49929684885cb975537444cecfab580",
+      "prescription": "d57c21d20aa8847cb627fc97fcbf57c53118c60df580da973d3635cf45b70fc5"
+    },
+    "total_frames": 710,
+    "row_boundaries": {
+      "R01": [0, 73],
+      "R02": [74, 140],
+      "R03": [141, 278],
+      "R04": [279, 365],
+      "R05": [366, 476],
+      "R06": [477, 587],
+      "R07": [588, 691],
+      "R08": [692, 709]
+    }
+  },
+  "floors": {
+    "polish_gate_sha256": "61ddff01253c7744570b51c3ca7a728fad177fcdd4dc7a42bd1649d4cbda211d",
+    "thresholds": {
+      "STD_FLOOR": 13.44,
+      "EDGE_FLOOR": 0.0259,
+      "rule": "FAIL only when both std < 13.44 and edge < 0.0259"
+    },
+    "fresh_bare_r02_piece": {
+      "frames": 67,
+      "distinct_frames": 67,
+      "failed": 0,
+      "min_std": 32.09,
+      "max_std": 40.14,
+      "min_edge": 0.0665,
+      "max_edge": 0.0917
+    },
+    "fresh_repaired_production_r02_full": {
+      "frames": 67,
+      "distinct_frames": 67,
+      "failed": 0,
+      "min_std": 33.19,
+      "max_std": 43.71,
+      "min_edge": 0.0694,
+      "max_edge": 0.0999
+    }
+  },
+  "unchanged_j6000_cited_inputs_sha256": {
+    "jobs/reviews/J5302/v05_observatory/BUDGET_LOG.md": "ca71919ac34b20d070f80b7848aa6cb0870a323ce47ed2cbcb2617b498b8f7d4",
+    "jobs/reviews/J5302/v05b_eso_credit/CANDIDATE_R02_CREDIT.md": "4e47f1a361e05dddbc3abcff8e3637d88377d3e218831bf73152f06de750b9fa",
+    "jobs/reviews/J5302/v05b_eso_credit/R02_BARE_FLOOR.json": "a9ff59236f41d009b0952f1f75a0c129363ccd0f046aaca3b4606888dd856d89",
+    "jobs/reviews/J5302/v05b_eso_credit/R02_CREDITED_FLOOR.json": "d886bd358b29d88da2ad32374fe76c284441c09d027047e6f422514751e77b72",
+    "jobs/reviews/J5302/v05b_eso_credit/FULL_SOURCE_WINDOW_FLOOR.json": "6012d79bf1ffb5dfa63fa2a48271981ee0ae5362e0892862a6c0b7f74dc594cc",
+    "jobs/reviews/J5302/v05b_eso_credit/CREDIT_PLACEMENT.json": "125c09720f5bd1bb940a5f8a77c68a164d49353749b8b26642771413922ff5e5"
+  },
+  "moving_video_review": {
+    "demonstrated_capability": "moving_video_input",
+    "audio_perception_claimed": false,
+    "tool": "read_file on fresh silent (-an) repaired production-path MP4 renders + 5-panel boundary sheet",
+    "sampling_note": "read_file on video/mp4 returned 1 fps sampled frames (00:00, 00:01) across each 2.233s clip; exact boundary frames 73, 74, 107, 140, 141 additionally verified visually on the 5-panel phone-scale PNG sheet",
+    "clips_inspected": [
+      {
+        "name": "r02_repaired_full_1080x1920.mp4",
+        "resolution": "1080x1920",
+        "frames": 67,
+        "duration_s": 2.233333,
+        "sha256": "9b80acd07dc972bef91ac076551991668d0b3f2844acdb04801f825ab8769f1b"
+      },
+      {
+        "name": "r02_repaired_phone_270x480.mp4",
+        "resolution": "270x480",
+        "frames": 67,
+        "duration_s": 2.233333,
+        "sha256": "8c08f52a3ba17197c6927a0207696db0785979deab7b4d77f17a7bf83eec67f8"
+      },
+      {
+        "name": "r02_repaired_boundary_f72_f142_270x480.mp4",
+        "resolution": "270x480",
+        "frames": 71,
+        "duration_s": 2.366667,
+        "sha256": "06439f7a3c51c8a4e22b4a2f86e1e74ceebc5e4e4c98b1ed8a2d5644c8b9f183"
+      },
+      {
+        "name": "repaired_phone_sheet_f73_f74_f107_f140_f141.png",
+        "resolution": "1350x480",
+        "sha256": "14a59941ce6dde7c5b1524c20a092b0889fde2ccd18bb5d3ecea8b5d055d5153"
+      }
+    ],
+    "observations": {
+      "native_motion": "PASS: Milky Way band drifts upper-left while ESO Paranal AT4 open dome and secondary optical truss slew/rotate smoothly; full-bleed 9:16 downscale (0.888889x), zero padding, blur fill or fake pan.",
+      "credit_legibility_and_placement": "PASS: verbatim 'ESO/B. Tafreshi' (Arial Bold 50px white, 4px dark navy stroke, bbox [60,305,442,351]) is clearly legible in motion at 1080x1920 and 270x480 even over the bright Milky Way core at frame 74; clear of telescope dome/truss, captions and Shorts UI zones.",
+      "visual_boundaries": "PASS: 5-panel phone sheet confirms frame 73 (R01) clean, frames 74/107/140 (R02) credited, and frame 141 (R03) clean."
+    }
+  },
+  "non_blocking_followup_notes": [
+    "Separately scoped NAS job still required to copy uhd_yb_paranal_02.mp4 to <film>/07_Edit-Project/harvest_v01/matched/uhd_yb_paranal_02.mp4 and verify sha256 78865c9938744449f9af1fdf6c7fdb8780ffe944f1f25f19db4af48b7be00937 before registry enrolment/render.",
+    "When v05 render mode is later unlocked, update run_render hardcoded v03 paths/metadata (06_Final-Exports/v03, cuts_v03.json, pool_v03.json, terminal_loop_v03.json, declaration_file, window_4_8s_audit citing R02b).",
+    "Color-metadata precondition for between(n,74,140): verified safe for current production R01+R02 (both emit tv/bt709, 0 filtergraph reconfigurations across R01+R02+R03); preserve matching bt709 tags if R01 is ever replaced."
+  ],
+  "thread_read_to": "#7770260790"
+}
