@@ -566260,20 +566260,29 @@
           "at": "2026-12-16T07:58Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T08:01Z",
+          "by": "macbook",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Chief to review PR #1929/#1980/#1988/#1990/#2001/J6007, authorize Slot 1 tmp_pack cleanup scope, and route J5651 off Codex --approve-for-me before re-running clea",
+      "remaining_action": "Inspecting J5651 history, PR #1929, studio thread, and approval status",
       "kind": "review",
       "recheck_of": "J5651",
       "due": "2026-12-16T07:35:02+00:00",
       "due_kind": "condition-verification",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-16T07:58Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-16T08:01Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check rules and job records",
+          "Inspect PR 1929, thread and disk state",
+          "Update J5651 state and finish J6114",
+          "Post report on studio thread"
+        ]
       }
     },
     {
