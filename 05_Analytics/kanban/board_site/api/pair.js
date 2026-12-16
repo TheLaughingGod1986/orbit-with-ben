@@ -20,19 +20,49 @@ export default async function handler(req, res) {
   try {
     if (req.method === "GET") {
       res.setHeader("Content-Type", "text/html; charset=utf-8");
+      // J6139 (16 Dec 2026): Ben's Safari sat on "One moment." for good, so the POST now gives up after 15 s with a
+      // Try again button (same POST, same link), and retries once by itself if the page comes back into view while
+      // still waiting (iOS can freeze a background tab mid-request). Answers from an abandoned try are ignored.
       const script = `<script>
-fetch(location.pathname + location.search, { method: "POST", credentials: "same-origin" })
-  .then(r => r.json().then(j => ({ r, j })))
-  .then(({ r, j }) => {
-    if (r.ok && j.ok && j.code) { history.replaceState(null, "", "/api/pair");
-      document.getElementById("h").textContent = "This browser is linked";
-      document.getElementById("p").innerHTML = "If you use the board from the Home Screen app, open it now and type this code in its <b>Link this phone</b> box (works once, for 10 minutes):<br><br><span style=\"font:600 34px ui-monospace,Menlo,monospace;letter-spacing:4px\">" + j.code + "</span><br><br><a href=\"/\">Open the board here instead</a>"; }
-    else if (r.ok && j.ok) { document.getElementById("h").textContent = "This phone is linked";
-      document.getElementById("p").textContent = "Approve and Request changes now work with one tap. Opening the board…";
-      history.replaceState(null, "", "/api/pair"); setTimeout(() => location.replace("/"), 1200); }
-    else { document.getElementById("h").textContent = "Link not used";
-      document.getElementById("p").textContent = (j && j.error) || "Something went wrong."; }
-  }).catch(() => { document.getElementById("p").textContent = "No connection. Open the link again."; });
+(function () {
+  var url = location.pathname + location.search, H = document.getElementById("h"), P = document.getElementById("p");
+  var tryNo = 0, ctl = null, timer = null, waiting = false, finished = false, autoRetried = false;
+  function giveUp(msg) {
+    waiting = false; tryNo++; if (ctl) { try { ctl.abort(); } catch (e) {} } ctl = null; clearTimeout(timer);
+    H.textContent = "Linking this phone…"; P.textContent = msg;
+    var b = document.createElement("button"); b.id = "again"; b.type = "button"; b.textContent = "Try again";
+    b.style.cssText = "display:block;margin:18px auto 0;font:600 17px -apple-system,system-ui,sans-serif;padding:12px 28px;border:0;border-radius:10px;background:#7cc4ff;color:#0f1218";
+    b.onclick = send; P.appendChild(b);
+  }
+  function send() {
+    if (waiting || finished) return;
+    waiting = true; var me = ++tryNo;
+    H.textContent = "Linking this phone…"; P.textContent = "One moment.";
+    ctl = typeof AbortController === "function" ? new AbortController() : null;
+    timer = setTimeout(function () { if (me === tryNo) giveUp("The board didn't answer. Tap Try again."); }, 15000);
+    var opts = { method: "POST", credentials: "same-origin" }; if (ctl) opts.signal = ctl.signal;
+    fetch(url, opts)
+      .then(r => r.json().then(j => ({ r, j })))
+      .then(({ r, j }) => {
+        if (me !== tryNo) return;
+        clearTimeout(timer); waiting = false; finished = true; ctl = null;
+        if (r.ok && j.ok && j.code) { history.replaceState(null, "", "/api/pair");
+          H.textContent = "This browser is linked";
+          P.innerHTML = "If you use the board from the Home Screen app, open it now and type this code in its <b>Link this phone</b> box (works once, for 10 minutes):<br><br><span style=\\"font:600 34px ui-monospace,Menlo,monospace;letter-spacing:4px\\">" + j.code + "</span><br><br><a href=\\"/\\">Open the board here instead</a>"; }
+        else if (r.ok && j.ok) { H.textContent = "This phone is linked";
+          P.textContent = "Approve and Request changes now work with one tap. Opening the board…";
+          history.replaceState(null, "", "/api/pair"); setTimeout(() => location.replace("/"), 1200); }
+        else { H.textContent = "Link not used";
+          P.textContent = (j && j.error) || "Something went wrong."; }
+      }).catch(() => { if (me === tryNo) giveUp("No connection. Tap Try again."); });
+  }
+  document.addEventListener("visibilitychange", function () {
+    if (document.visibilityState !== "visible" || !waiting || autoRetried) return;
+    autoRetried = true; waiting = false; tryNo++; if (ctl) { try { ctl.abort(); } catch (e) {} } ctl = null; clearTimeout(timer);
+    send();
+  });
+  send();
+})();
 </script>`;
       return res.status(200).send(page("Linking this phone…", "One moment.", script));
     }
