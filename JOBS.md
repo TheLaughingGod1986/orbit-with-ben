@@ -107,10 +107,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6138 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6140 | mini | blocked | claudecode | – | 011 picture · assembly · HOS 011: offline scroll restoration fix after J6132 diagnosis |  |
 | J6147 | any | open (after J6146) | – | – | 034 edit · chief · Pluto Short 5: Chief decision on corrected credit and next prerequisites | https://github.com/TheLaughingGod1986/orbit-with-ben/issues/2029#issuecomment-7769886066 |
-| J6152 | mini | claimed | claudecode | 2026-12-16T16:06Z | review · Verify condition for J5924 |  |
 
 Recently finished:
 
+- J6152 done: Verify condition for J5924 (Condition for J5924 NOT MET: J6077 done, J6112 commissioned one v07 Create (J6115), but J6115 is STOP-held before attachment pending PR #1157 + Chief recommission; J6116/J6117 open; no accepted replacement P3:08b still. J5924 kept blocked, wait recorded with --recheck J6152, next check 2026-12-16T20:00Z. No spend, Create or YouTube change.)
 - J6151 done: Verify condition for J6044 (Condition NOT MET for J6044: J6046 v05 FIX; v07 J6115 STOP-held (HOS #1157 open/unmerged, needs Chief merge + recommission); J6116/J6117 not started. J6044 kept held, wait recorded with --recheck J6151, next check 2026-12-16T20:00Z.)
 - J6150 done: Verify condition for J5739 (done)
 - J6149 done: Verify condition for J6092 (done)
@@ -120,4 +120,3 @@ Recently finished:
 - J6144 done: Verify condition for J6046 (NOT MET: J6076/J6077 done (KEEP offline docs only); v07 replacement J6115 STOP-held (HOS #1157 unmerged, needs recommission), J6116/J6117 not started. J6046 wait recorded with last_recheck J6144, next check 2026-12-16T16:30Z. No Create/acceptance; all holds preserved.)
 - J6143 done: Verify condition for J5302 (Verified condition NOT MET: J6000 completed independent FIX in PR2032 bad76140; review SHA256 dc1a2c271d7a8f4203d8430b239333836cd8427dc4c4bd433612643530d9368a checked directly. PR2015 remains open b2d80669; run_render drops ESO credit on frames 74 and 140. Updated J5302 with --recheck J6143, preserving 12:21:29Z retry and 2/3 repair progress. Needs frame-exact correction/regression, independent exact-head ACCEPT, canonical source placement and Chief registry merge. No render, spend, stage PASS or live change.)
 - J6142 done: Verify condition for J6115 (done)
-- J6141 done: J6139 evidence: resolve empty PR check rollup and merge review record (Completed: evidence PR 2040 and tested guard fix PR 2041 are merged on main; full Rules check run 49776378710 successful, 32 focused regressions and privacy tests passed. No deployment, real pairing link, approval tick or spend.)
