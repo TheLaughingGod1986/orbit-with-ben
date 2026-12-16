@@ -1,5 +1,5 @@
 {
-  "next_id": 6201,
+  "next_id": 6202,
   "jobs": [
     {
       "id": "J0001",
@@ -573937,6 +573937,35 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J6201",
+      "title": "HOS 011 resolve missing pre-attachment active-generation guard",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "J6200 Chief ruling: FIX for execution readiness. HOS PR #1173 head 33d7fbf503fbfe907355049f2031603b172c9a17 remains unmerged; preserve it and all evidence. J6195 remains held. Its report and submit call path show no same-writer-lock active-generation clearance before preupload attachments. Green CI does not satisfy that live requirement.\n\nPrepare an OFFLINE ONLY corrective proposal in a new disabled copy, preserving J6158_S1_v03, J6158_S1_EXEC and J6115. Implement a fail-closed read-only current-project active-generation check under the SAME SharedFlowAccounting lock, before clearing or attaching references; unknown, incomplete, ambiguous or active states STOP. Prove order with negative tests and mocks, including active work without new completed gallery IDs, unknown state, wrong project and lock loss. No production browser, attachments, Create, credit, NAS mutation or execution. Preserve all pins, prompt, references, predecessor protections, attribution/quarantine, total one-Create ceiling and zero retries. Produce complete diff and hashes and explicitly identify required changes to J6180 binding; do not silently rebind. Separately review whole PR1173 diff for public privacy and propose evidence-only publication or safe integration, without altering preserved evidence.\n\nAfter preparation queue independent different-family code review, then a separate elected-Chief decision on publication, revised binding and execution eligibility. Neither preparation nor publication resumes J6195. This is the concrete follow-up to J6200; no Ben approval is needed.\n",
+      "ref": "",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-16T21:59Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T21:59Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Prepare and test an offline correction for independent review",
+      "kind": "assembly",
+      "plain": "Prepare the missing safety check before the anesthesia picture experiment"
     }
   ],
   "focus": [
