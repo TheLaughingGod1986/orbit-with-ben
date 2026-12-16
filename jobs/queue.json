@@ -571744,13 +571744,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-16T19:04Z",
-      "eta": "2026-12-16T21:04Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-16T18:16Z",
-      "result": "",
+      "result": "publish via Claude Code: /Users/benjaminoats/_desk/worktrees/J6176-chief codex/J6176-chief",
       "history": [
         {
           "at": "2026-12-16T18:16Z",
@@ -571816,6 +571816,11 @@
           "at": "2026-12-16T19:06Z",
           "by": "codex",
           "what": "step 3 of 3 done: J4690 reopened with the authenticated evidence and Related-only scope. J4691 retains its original hold. Local review complete at 4d76c612d7; direct push rejected, handoff to Claude Code required. PR 2056 remains open until combined evidence is integrated."
+        },
+        {
+          "at": "2026-12-16T19:06Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Users/benjaminoats/_desk/worktrees/J6176-chief codex/J6176-chief"
         }
       ],
       "remaining_action": "Publish the finished Chief review through Claude Code, then merge the evidence and close this review",
@@ -571845,7 +571850,12 @@
       },
       "taskKeys": [
         "OWB:064"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Users/benjaminoats/_desk/worktrees/J6176-chief codex/J6176-chief",
+        "check_at": "2026-12-17T01:06:32+00:00"
+      }
     },
     {
       "id": "J6177",

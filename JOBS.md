@@ -107,7 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6169 | mini | blocked | codex | – | 137 script · review · HOS 137: shorter Shorts script proposal after exhausted retakes | J6168 |
 | J6174 | mini | blocked | gemini | – | review · Verify condition for J4484 |  |
 | J6175 | mini | blocked | codex | – | review · Verify condition for J4678 |  |
-| J6176 | mini | claimed | codex | 2026-12-16T21:04Z | review · Verify condition for J4690 |  |
+| J6176 | mini | blocked | codex | – | review · Verify condition for J4690 |  |
 | J6177 | mini | blocked | claudecode | – | 137 script · for claudecode · review · HOS 137: correct Shorts proposal after J6169 documentary FIX | J6169 |
 | J6178 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6169 via Claude Code after privacy review (e5165010c6) |  |
 | J6179 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6175 via Claude Code after privacy review (ea03e06b60) |  |
