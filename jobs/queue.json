@@ -572437,13 +572437,13 @@
       "stage": "picture",
       "after": "J6171",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-16T18:55Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-16T18:51Z",
-      "result": "Waiting for: Accepted predecessor checker fails under shared writer lock: active HOS013_PASS1, HOS013_R10_T3, HOS013_R58_T2, HOS013_R61_T2, HOS013_R64_T2, HOS013_R65_T2, HOS013_RETAKE1, HOS013_RETAKE2 reservations. Require evidence-based accounting reconciliation, then rerun locked check and complete explicit commission. Never clear merely to proceed; adapter stays disabled.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-16T18:51Z",
@@ -572484,34 +572484,19 @@
           "at": "2026-12-16T19:05Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-17T06:00:00Z"
+        },
+        {
+          "at": "2026-12-16T21:30Z",
+          "by": "codex",
+          "what": "reopened: J6194 independent claudecode verification accepted by Codex Chief after fresh locked rerun: exact c245e1ae ledger 801 events, unchanged prefix and 207 charges, eight releases, zero active/pending/liability, 81 of 81 spend matches; original v03 predecessor_check ok=True. HOS PR1170 merged 8f3ab486; ruling and hash correction PR1171 commit2362dd2e. Existing J6171 dependency retained. Adapter stays disabled; J6115 STOP and all production holds retained; J6180 must complete explicit bounded commission separately."
         }
       ],
       "remaining_action": "Recording the accounting hold before a later commission decision",
       "kind": "chief",
       "plain": "Decide whether the checked anesthesia picture experiment is ready for its single attempt",
-      "progress": {
-        "step": 2,
-        "of": 3,
-        "at": "2026-12-16T18:57Z",
-        "by": "codex",
-        "plan": [
-          "Inspect accepted bindings",
-          "Verify live commission conditions",
-          "Record decision and follow-up"
-        ],
-        "note": "Accepted predecessor checker run under real shared writer lock stopped on eight active HOS013 reservations; no adapter o"
-      },
       "taskKeys": [
         "HOS:011"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "NOT MET at 2026-12-16T19:10Z (J6181, read-only, no lock taken): ~/_desk/state/flow/shared/account.jsonl unchanged since 2026-12-14T11:32Z (793 lines, sha256 bd63b388...); HOS013_PASS1, HOS013_RETAKE1, HOS013_RETAKE2, HOS013_R10_T3, HOS013_R58_T2, HOS013_R61_T2, HOS013_R64_T2, HOS013_R65_T2 reservations all still active, no release events, and no queued HOS013 accounting-reconciliation job. Needs evidence-based reconciliation (Chief to queue it), then the locked predecessor check rerun and explicit commission. Adapter stays disabled.",
-        "check_at": "2026-12-17T06:00:00Z",
-        "last_recheck": "J6181",
-        "checked_at": "2026-12-16T19:05:24+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J6181",
