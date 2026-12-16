@@ -108,10 +108,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6138 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6140 | mini | blocked | claudecode | – | 011 picture · assembly · HOS 011: offline scroll restoration fix after J6132 diagnosis |  |
 | J6141 | mini | open (after J6139) | – | – | chief · J6139 evidence: resolve empty PR check rollup and merge review record |  |
-| J6142 | mini | claimed | claudecode | 2026-12-16T12:03Z | review · Verify condition for J6115 |  |
 
 Recently finished:
 
+- J6142 done: Verify condition for J6115 (done)
 - J6139 done: Board: the 'Link this phone' page must not hang on 'One moment' (timeout and Try again) (Chief KEEP; PR 2039 merged c4e29f2ea2ec723454a7c422a5600f9aa506f512 and production deployed 7cb9ef05. Both hosts: 200/noindex on five paths each; pairing script parses; real Chrome check uses locally intercepted POST and has no script errors. 72 focused tests OK (4 skipped); 9 worktree-lock retests OK with process access. No real links, ticks or store writes; zero spend. Review/evidence published in PR 2040; documentation CI requested for guarded merge. Functional work complete; existing unused link can be reopened.)
 - J6136 done: Verify condition for J2537 (done)
 - J6135 done: Verify condition for J6115 (done)
@@ -121,4 +121,3 @@ Recently finished:
 - J6131 done: FOH 005: correct post-swap evidence and referral attribution for J5235 (KEEP corrected evidence. Ruling 17e5898fa9 / 7765009145; OWB 2038 merged 5980939abb, FOH 497 merged 3f40af2. Follow-up J6137 at 19 Dec 10:00Z. Predictions 20/39 inconclusive; seven unitemized sources unknown; no live changes.)
 - J6130 done: Publish J6115 via Claude Code after privacy review (9cd5e634d6) (Chief ruling: ACCEPT failure-evidence publication only. HOS PR1155 head 9cd5e634d64e4de5f3e1fc30f1c2e8cf0a8a71db merged at 703a64264d06054c498b31e501593823758838ef; GitHub MERGED verified. Required CI green, role-identity safe merge privacy checks clean. Independently verified 21 hashes, sole arming-constant diff, 22 protected AST definitions, preserved local attempt byte match and empty output. Pre-attachment account-check STOP: zero images, Creates and credits. Recorded 52 tests apply to disabled preflight, not a new armed-copy run. J6115 remains held on J6132 diagnostic and separate elected-Chief decision, check 2026-12-16T12:00:00Z. J6132 immediately open, Gemini-first, max 20 minutes read-only account diagnosis; no guard edits, login, retry, attachment, Create or spend. J6116/J6117 and criterion 6 FIX-open preserved. No stage PASS or recommission. User explicit J6130 priority applied to clear pacing-only closure barrier; no unrelated hold reopened.)
 - J6129 done: Verify condition for J6101 (done)
-- J6128 done: Verify condition for J6115 (Condition UNMET for J6115: J6126 DECISION.md is merged (HOS PR #1152 @ 6f4ff851) and J6127 parked for Chief with HOS PR #1153 @ c0b8c028 (CI green, LIVE_AUTHORIZED False), but PR #1153 is still OPEN/unmerged with 0 reviews and separate Chief preflight authorization has not occurred. Kept J6115 blocked and updated its dependency hold via --recheck J6128 (next check 2026-12-16T09:00:00Z). No live execution, merge, spend, or hold waiver.)
