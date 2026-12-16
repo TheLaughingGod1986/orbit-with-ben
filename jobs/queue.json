@@ -568619,13 +568619,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-16T11:22Z",
-      "eta": "2026-12-16T13:22Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-16T11:21Z",
-      "result": "",
+      "result": "Verified condition NOT MET: J6000 completed independent FIX in PR2032 bad76140; review SHA256 dc1a2c271d7a8f4203d8430b239333836cd8427dc4c4bd433612643530d9368a checked directly. PR2015 remains open b2d80669; run_render drops ESO credit on frames 74 and 140. Updated J5302 with --recheck J6143, preserving 12:21:29Z retry and 2/3 repair progress. Needs frame-exact correction/regression, independent exact-head ACCEPT, canonical source placement and Chief registry merge. No render, spend, stage PASS or live change.",
       "history": [
         {
           "at": "2026-12-16T11:21Z",
@@ -568661,6 +568661,11 @@
           "at": "2026-12-16T11:27Z",
           "by": "codex",
           "what": "step 3 of 3 done: J5302 updated via wait --recheck J6143; independent FIX replaces stale review-pending condition. Retry retained 12:21:29Z; repair remains 2/3, no render or approval."
+        },
+        {
+          "at": "2026-12-16T11:27Z",
+          "by": "codex",
+          "what": "done: Verified condition NOT MET: J6000 completed independent FIX in PR2032 bad76140; review SHA256 dc1a2c271d7a8f4203d8430b239333836cd8427dc4c4bd433612643530d9368a checked directly. PR2015 remains open b2d80669; run_render drops ESO credit on frames 74 and 140. Updated J5302 with --recheck J6143, preserving 12:21:29Z retry and 2/3 repair progress. Needs frame-exact correction/regression, independent exact-head ACCEPT, canonical source placement and Chief registry merge. No render, spend, stage PASS or live change."
         }
       ],
       "remaining_action": "Post the verified Pluto repair hold and stop",
@@ -568690,7 +568695,8 @@
       },
       "taskKeys": [
         "OWB:034"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2032"
     },
     {
       "id": "J6144",
