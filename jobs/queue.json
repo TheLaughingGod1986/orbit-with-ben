@@ -564690,13 +564690,13 @@
       "stage": "",
       "after": "",
       "eta_min": 20,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-15T23:02Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-15T23:01Z",
-      "result": "Waiting for: The designated Studio browser can open FOH channel UCu94mInMFosxu3W0H6jlI6Q and video YR4Hbvg5-iw. Tested reload twice, Studio root and account switcher: active HOS channel, FOH permission denied, FOH absent from available channels. Restore authorised FOH session before retry; no figures inferred.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-15T23:01Z",
@@ -564762,6 +564762,11 @@
           "at": "2026-12-16T12:40Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-16T13:45:00Z"
+        },
+        {
+          "at": "2026-12-16T12:52Z",
+          "by": "codex",
+          "what": "reopened: Chief disposition of J6111 and J6149 verified-input handoffs: use CDP 9222 for FOH Studio; brief 9224 is wrong (HOS). Current read-only tab inventory confirms FOH channel UCu94mInMFosxu3W0H6jlI6Q at 9222. Satisfied input hold removed; ordinary read-only first-day check resumes through specialist dispatch. No statistics or PASS inferred and no live change."
         }
       ],
       "remaining_action": "Read the dive-bomber film’s six-hour figures once FOH Studio access is restored",
@@ -564769,29 +564774,9 @@
       "kind": "studio",
       "launch": "YR4Hbvg5-iw@6",
       "plain": "Check how \"The Dive Bomber Built to Pull Out Even If Its Pilot Blacked \" is doing 6 hours after it went live",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-15T23:05Z",
-        "by": "codex",
-        "plan": [
-          "Check live setup",
-          "Read Studio figures",
-          "Record and judge"
-        ],
-        "note": "Port 9224 resolves to HOS; FOH channel explicitly denied permission and is absent from account switcher. No FOH numbers "
-      },
       "taskKeys": [
         "WW2:018"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "MET (claudecode J6149, 2026-12-16 12:42Z, third check after J6094/J6111): FOH Studio is CDP 9222 (not 9224; 9224/9460 are HOS). 9222 has studio.youtube.com/channel/UCu94mInMFosxu3W0H6jlI6Q (FOH) open; oEmbed for YR4Hbvg5-iw = Field Order History. Read-only, nothing changed. Reopen is Chief-only. Chief: jobs.py reopen J6092 --note 'use CDP 9222 for FOH Studio; brief 9224 is wrong' --git. The 6 h read is now ~13.5 h late; take it at once.",
-        "check_at": "2026-12-16T13:45:00Z",
-        "last_recheck": "J6149",
-        "checked_at": "2026-12-16T12:40:41+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J6093",
