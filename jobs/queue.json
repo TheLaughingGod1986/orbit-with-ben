@@ -443528,14 +443528,19 @@
           "at": "2026-12-16T18:31Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Studio CDP 9223 fresh hard-reload verified UC_esArsDKd3GJvOkeO0DUog: 7WOH8YGkPgU Public (18:00:05Z); EGSkSBCdQX8 Private/Scheduled 2027-01-02T11:30:00Z, Related None, title/desc/tags match PACKAGE_MANIFEST.json (desc sha256 df453bcd...)"
+        },
+        {
+          "at": "2026-12-16T18:35Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Set EGSkSBCdQX8 Related video to 7WOH8YGkPgU in Studio (CDP 9223) and hard-reload verified (18:35:10Z API videoLinkageShortsAttribution.links[0].targetExternalVideoId=7WOH8YGkPgU + UI label 'Solar System Explained: Every Planet in 12 Minutes'); all other metadata, privacy, schedule (2027-01-02T11:30:00Z), tags, and description SHA-256 (df453bcd...) verified unchanged"
         }
       ],
-      "remaining_action": "Set EGSkSBCdQX8 Related video to 7WOH8YGkPgU in Studio (CDP 9223), save, and hard-reload read-back",
+      "remaining_action": "Write J4721 receipt, update UPLOADS.json/status records in a clean worktree PR, post thread report, and finish J4721",
       "kind": "studio",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-16T18:31Z",
+        "at": "2026-12-16T18:35Z",
         "by": "gemini",
         "plan": [
           "Verify 064 long Public status",
@@ -443543,7 +443548,7 @@
           "Set Related video to 7WOH8YGkPgU & reload read-back",
           "Reconcile local records if needed & report"
         ],
-        "note": "Studio CDP 9223 fresh hard-reload verified UC_esArsDKd3GJvOkeO0DUog: 7WOH8YGkPgU Public (18:00:05Z); EGSkSBCdQX8 Private"
+        "note": "Set EGSkSBCdQX8 Related video to 7WOH8YGkPgU in Studio (CDP 9223) and hard-reload verified (18:35:10Z API videoLinkageSh"
       },
       "taskKeys": [
         "OWB:064"
