@@ -568389,13 +568389,13 @@
       "stage": "picture",
       "after": "J6132",
       "eta_min": 40,
-      "status": "open",
-      "by": "",
-      "since": "",
+      "status": "blocked",
+      "by": "claudecode",
+      "since": "2026-12-16T09:28Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-16T09:21Z",
-      "result": "",
+      "result": "parked for Chief: code review of HOS PR #1157 remains unperformed. Codex targeted claim refused by current plan pacing; no review, merge or execution. J6115 remains STOP-held pending separate recommission.",
       "history": [
         {
           "at": "2026-12-16T09:21Z",
@@ -568436,6 +568436,11 @@
           "at": "2026-12-16T11:02Z",
           "by": "codex",
           "what": "reopened: Elected Chief taking the ready offline code review of HOS PR1157; no execution authorisation and J6115 STOP remains."
+        },
+        {
+          "at": "2026-12-16T11:04Z",
+          "by": "codex",
+          "what": "restored original Chief-review hold after unclaimed reopen; plan_pace.blocks(J6140,codex) true"
         }
       ],
       "remaining_action": "parked for elected-Chief code review of HOS PR #1157",
