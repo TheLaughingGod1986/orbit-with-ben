@@ -568968,9 +568968,14 @@
           "at": "2026-12-16T12:08Z",
           "by": "gemini",
           "what": "step 3 of 4 done: Recorded J3870 wait (--type input, --recheck J6148, check-at 2026-12-17T12:00:00Z)"
+        },
+        {
+          "at": "2026-12-16T12:09Z",
+          "by": "gemini",
+          "what": "step 4 of 4 done: J3870 wait recorded; ready to close J6148 and post report"
         }
       ],
-      "remaining_action": "Closing J6148 and posting verification report to studio thread",
+      "remaining_action": "Finishing J6148 and posting studio thread report",
       "kind": "review",
       "recheck_of": "J3870",
       "mini_only": true,
@@ -568985,9 +568990,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-16T12:08Z",
+        "at": "2026-12-16T12:09Z",
         "by": "gemini",
         "plan": [
           "Read rules and J3870 state",
@@ -568995,7 +569000,7 @@
           "Update J3870 wait or reopen",
           "Finish J6148 and post report"
         ],
-        "note": "Recorded J3870 wait (--type input, --recheck J6148, check-at 2026-12-17T12:00:00Z)"
+        "note": "J3870 wait recorded; ready to close J6148 and post report"
       },
       "taskKeys": [
         "WW2:016"
