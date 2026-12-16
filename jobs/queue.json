@@ -563158,9 +563158,14 @@
           "at": "2026-12-16T05:16Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Verified 2-of-2 bit-identical rebuilds, ALL CHECKS PASS, all 5 invariant payload hashes unchanged, direct static-image inspection of rebuilt guides, and all holds/ledgers clean; recommending KEEP (Criterion 6 stays FIX-open)"
+        },
+        {
+          "at": "2026-12-16T05:17Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Authored jobs/reviews/J6076/REVIEW.md + VERDICT.json on main-based branch; check_all.sh ALL CHECKS PASS"
         }
       ],
-      "remaining_action": "Author J6076 review evidence PR (REVIEW.md + VERDICT.json) on main-based HOS branch and run check_all.sh",
+      "remaining_action": "Commit and open J6076 HOS evidence PR, post HOS desk and OWB reports, and close J6076",
       "kind": "review",
       "plain": "Independently check the corrected surgery picture notes",
       "rerouted_from": {
@@ -563172,9 +563177,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-16T05:16Z",
+        "at": "2026-12-16T05:17Z",
         "by": "gemini",
         "plan": [
           "Inspect J6072, J6071, and J6075 exact head diff",
@@ -563183,7 +563188,7 @@
           "Author J6076 review evidence PR and run check_all.sh",
           "Push PR, post HOS/OWB reports, and finish J6076"
         ],
-        "note": "Verified 2-of-2 bit-identical rebuilds, ALL CHECKS PASS, all 5 invariant payload hashes unchanged, direct static-image i"
+        "note": "Authored jobs/reviews/J6076/REVIEW.md + VERDICT.json on main-based branch; check_all.sh ALL CHECKS PASS"
       },
       "for": "gemini",
       "taskKeys": [
