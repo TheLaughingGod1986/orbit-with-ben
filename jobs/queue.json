@@ -535528,6 +535528,11 @@
           "at": "2026-12-16T13:15Z",
           "by": "relay",
           "what": "condition verification queued: J6150"
+        },
+        {
+          "at": "2026-12-16T13:19Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-16T19:20:00Z"
         }
       ],
       "remaining_action": "Read the next two complete days of Higgins Boat viewer response once reporting catches up",
@@ -535535,12 +535540,11 @@
       "plain": "Check whether new viewers are finding and watching the Higgins Boat film",
       "hold": {
         "type": "input",
-        "condition": "MET (J6123, 16 Dec 07:12Z), Chief to reopen: 16 Dec 06:40Z FOH snapshot (channels/ww2/05_Analytics, through=2026-12-14) channel_daily rows now include 2026-12-13 (7 views/53 min); direct Analytics API day read (WW2 token) returns 13 Dec for the channel (7 views/53 min) and FY9D-R2ORPo (1 view/22 min, AVD 1361 s). Completed 12-13 Dec FY9D API sources: Suggested 4 views/45 min, Search 1 view/0 min. Studio 12-13 Dec read itself is J5739's own work (9222). Chief run: python3 scripts/jobs.py reopen J5739 --agent codex --reason 'J6123: 13 Dec rows present in snapshot + API' --git",
-        "check_at": "2026-12-16T14:15:15+00:00",
-        "last_recheck": "J6123",
-        "checked_at": "2026-12-16T07:08:29+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6150"
+        "condition": "MET (J6123 16 Dec 07:12Z; re-verified J6150 16 Dec 13:20Z), Chief to reopen: FOH snapshot channels/ww2/05_Analytics/channel_daily.json (through=2026-12-14, commit da193069d5) has the 2026-12-13 row (7 views/53 min); 16 Dec API day read had 13 Dec for FY9D-R2ORPo (1 view/22 min). Completed 12-13 Dec FY9D API sources: Suggested 4 views/45 min, Search 1 view/0 min. The Studio 12-13 Dec read is J5739's own work (9222). Chief run: python3 scripts/jobs.py reopen J5739 --agent codex --reason 'J6123/J6150: 13 Dec rows present in snapshot + API' --git",
+        "check_at": "2026-12-16T19:20:00Z",
+        "last_recheck": "J6150",
+        "checked_at": "2026-12-16T13:19:03+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
