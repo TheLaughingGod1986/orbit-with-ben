@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6115 | mini | blocked | codex | – | 011 picture · for codex · image · HOS 011 P3:08b v07 one guarded zero-credit experiment |  |
 | J6116 | any | open (after J6115) | – | – | 011 picture · for gemini · qa · HOS 011 P3:08b v07 independent image review |  |
 | J6117 | any | open (after J6116) | – | – | 011 picture · chief · HOS 011 P3:08b v07 separate non-producer Chief acceptance |  |
-| J6132 | mini | open | – | – | 011 picture · studio · HOS 011: diagnose J6115 pre-attachment account verification stop |  |
+| J6132 | mini | claimed | codex | 2026-12-16T11:22Z | 011 picture · studio · HOS 011: diagnose J6115 pre-attachment account verification stop |  |
 | J6137 | mini | blocked | codex | – | 005 upload · studio · FOH 005: dated reach and referral reassessment on 19 December | J6131,J5235,7765009145 |
 | J6138 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6139 | mini | blocked | claudecode | – | for claudecode · assembly · Board: the 'Link this phone' page must not hang on 'One moment' (timeout and Try again) |  |
