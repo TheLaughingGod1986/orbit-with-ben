@@ -568385,15 +568385,20 @@
           "at": "2026-12-16T09:31Z",
           "by": "claudecode",
           "what": "step 2 of 5 done: v03 adapter built (attrib.snapshot restore_top + 3 s read-only header wait; driver AST-identical); 30+11+11 existing and 15 new tests pass"
+        },
+        {
+          "at": "2026-12-16T09:32Z",
+          "by": "claudecode",
+          "what": "step 4 of 5 done: PR #1157: v03 adapter, 52 existing + 15 new tests pass, dry run zero effects, check_all ALL PASS"
         }
       ],
-      "remaining_action": "write AST/config/hash evidence, dry run, run full HOS check_all, open PR",
+      "remaining_action": "parked for elected-Chief code review of HOS PR #1157",
       "kind": "assembly",
       "plain": "Fix and test the account check before the surgery picture experiment",
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-16T09:31Z",
+        "at": "2026-12-16T09:32Z",
         "by": "claudecode",
         "plan": [
           "Build v03 adapter + helper",
@@ -568402,7 +568407,7 @@
           "check_all + PR",
           "Park for Chief"
         ],
-        "note": "v03 adapter built (attrib.snapshot restore_top + 3 s read-only header wait; driver AST-identical); 30+11+11 existing and"
+        "note": "PR #1157: v03 adapter, 52 existing + 15 new tests pass, dry run zero effects, check_all ALL PASS"
       },
       "taskKeys": [
         "HOS:011"
