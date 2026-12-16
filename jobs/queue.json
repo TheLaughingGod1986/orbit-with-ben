@@ -573257,13 +573257,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-16T21:06Z",
-      "eta": "2026-12-16T23:06Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-16T21:05Z",
-      "result": "",
+      "result": "Condition NOT met (21:10Z): J6188 sanitization done, HOS PR 1167 head cee7f6b37d CI all green, but PR 1167 still OPEN/unmerged (J6187 parked for Chief merge); J6033 listen not started. J3739 kept blocked, wait recorded with --recheck J6192, next check 2026-12-17T02:00Z.",
       "history": [
         {
           "at": "2026-12-16T21:05Z",
@@ -573279,6 +573279,11 @@
           "at": "2026-12-16T21:06Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T21:07Z",
+          "by": "claudecode",
+          "what": "done: Condition NOT met (21:10Z): J6188 sanitization done, HOS PR 1167 head cee7f6b37d CI all green, but PR 1167 still OPEN/unmerged (J6187 parked for Chief merge); J6033 listen not started. J3739 kept blocked, wait recorded with --recheck J6192, next check 2026-12-17T02:00Z."
         }
       ],
       "remaining_action": "Verify readiness: Await corrected evidence merge and independent listening review",
