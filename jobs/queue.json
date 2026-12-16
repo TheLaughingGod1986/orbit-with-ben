@@ -568477,19 +568477,28 @@
           "at": "2026-12-16T10:31Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T10:32Z",
+          "by": "codex",
+          "what": "step 0 of 3 done: Reviewed all five PR 2040 records; exact-head Rules check run 49765635617 succeeded. Prioritized the active Chief duty over the soft usage forecast; zero spend."
         }
       ],
-      "remaining_action": "Resolve evidence-only check reporting and merge the completed review record",
+      "remaining_action": "Fix the merge guard and verify saved check evidence",
       "kind": "chief",
       "plain": "Files the completed phone-link fix review after checking its saved test results",
       "urgent": 4,
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-16T10:31Z",
+        "at": "2026-12-16T10:32Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Review saved evidence",
+          "Fix and test merge guard",
+          "Merge records and report"
+        ],
+        "note": "Reviewed all five PR 2040 records; exact-head Rules check run 49765635617 succeeded. Prioritized the active Chief duty o"
       }
     },
     {
