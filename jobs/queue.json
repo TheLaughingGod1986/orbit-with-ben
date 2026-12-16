@@ -570702,13 +570702,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook",
       "since": "2026-12-16T17:40Z",
-      "eta": "2026-12-16T19:40Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-16T17:23Z",
-      "result": "",
+      "result": "MacBook Codex CLI upgraded from 0.177.4 to 0.178.0 with tested rollback via idle Gemini (agy) maintenance (GBP 0, no API-key/login/plan change; codex login status unchanged as Logged in using ChatGPT). Created ~/_desk/state/macbook-worker.pause when absent (17:47:21Z), verified slot 2 unlocked and zero active CLI codex/codex exec processes, installed @openai/codex@0.178.0 (exit 0, 4.56s), tested rollback to @openai/codex@0.177.4 (exit 0, 1.57s, codex-cli 0.177.4, studio policy PASS) and reinstall to 0.178.0 (exit 0, 1.43s), passed sequential smoke tests with exact MacBook worker flags both before and after rollback (round 1: gpt-6.1-sol 6.54s SMOKE-OK, gpt-6-astra 4.82s SMOKE-OK; round 2: gpt-6.1-sol 4.47s SMOKE-OK, gpt-6-astra 5.15s SMOKE-OK), verified studio-no-server-merge.rules returns forbidden via policy_check.py across all stages, confirmed codex debug models lists 13 models including gpt-6.3-astra (visibility list, text/image/audio), confirmed both slots (macbook and macbook-2) resolve /opt/homebrew/bin/codex at codex-cli 0.178.0 while paused, and cleanly removed this run pause in finally (17:47:59Z, verified absent). No capabilities manually granted (native audio requires fresh relay probes; localVideo remains unsupported in Mini tests). Receipt in jobs/reviews/J6166/ on PR #2050 (branch macbook/J6166, commit 143118e934). Requesting elected Chief review and merge of PR #2050.",
       "history": [
         {
           "at": "2026-12-16T17:23Z",
@@ -570739,6 +570739,11 @@
           "at": "2026-12-16T17:49Z",
           "by": "macbook",
           "what": "step 4 of 5 done"
+        },
+        {
+          "at": "2026-12-16T17:50Z",
+          "by": "macbook",
+          "what": "done: MacBook Codex CLI upgraded from 0.177.4 to 0.178.0 with tested rollback via idle Gemini (agy) maintenance (GBP 0, no API-key/login/plan change; codex login status unchanged as Logged in using ChatGPT). Created ~/_desk/state/macbook-worker.pause when absent (17:47:21Z), verified slot 2 unlocked and zero active CLI codex/codex exec processes, installed @openai/codex@0.178.0 (exit 0, 4.56s), tested rollback to @openai/codex@0.177.4 (exit 0, 1.57s, codex-cli 0.177.4, studio policy PASS) and reinstall to 0.178.0 (exit 0, 1.43s), passed sequential smoke tests with exact MacBook worker flags both before and after rollback (round 1: gpt-6.1-sol 6.54s SMOKE-OK, gpt-6-astra 4.82s SMOKE-OK; round 2: gpt-6.1-sol 4.47s SMOKE-OK, gpt-6-astra 5.15s SMOKE-OK), verified studio-no-server-merge.rules returns forbidden via policy_check.py across all stages, confirmed codex debug models lists 13 models including gpt-6.3-astra (visibility list, text/image/audio), confirmed both slots (macbook and macbook-2) resolve /opt/homebrew/bin/codex at codex-cli 0.178.0 while paused, and cleanly removed this run pause in finally (17:47:59Z, verified absent). No capabilities manually granted (native audio requires fresh relay probes; localVideo remains unsupported in Mini tests). Receipt in jobs/reviews/J6166/ on PR #2050 (branch macbook/J6166, commit 143118e934). Requesting elected Chief review and merge of PR #2050."
         }
       ],
       "remaining_action": "PR #2050 open on macbook/J6166; closing J6166 and posting studio thread report",
