@@ -347498,19 +347498,19 @@
       "title": "HOS 137 Accidental Inventions: long VO (5 parts) & Shorts S01/S02 VO from locked v02 scripts",
       "needs": "mini",
       "repo": "hos",
-      "body": "Queued by Acting Chief (gemini, J3734, 25 Nov 2026) after promoting **HOS:137** (*Accidental Inventions: 5 Mistakes That Worked*, Search-led Film 3, target **Thu 21 Jan 2027 18:00 London**, Ben watch Mon 18 Jan) into active HOS WIP (5/5) and completing its £0 pre-build (picture plan, 5 Flow prompt boards, lint-passing upload package & thumbnail brief).\n\n**Locked scripts (verify exact SHA-256 before spending any credit):**\n- Long (5 parts, 1,256 w, ~8.4 min): `02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/01_Script/accidental_inventions_script_master_v02.md` (`d2a359c4...`, J3687 KEEP, HOS PR #775)\n- Shorts S01 & S02 (16–19 s): `02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/10_Shorts/SHORTS_SCRIPTS_v02.md` (`62ff7c99...`, J3687 KEEP)\n\n**Voice & credit rules (Mac mini only, #3 in HOS post-30-Nov voice order behind HOS:128 J3670 & HOS:136 J3678):**\n1. Voice: **Ben Orbit Narrator** (`eleven_v3`), API only through `04_Audio/tools/el_client.py` / `vo_take.py` under `desk-lock elevenlabs` (`--dry-run` first; one recorder at a time). Never use the ElevenLabs website or any other voice.\n2. Check live ElevenLabs balance first and log with `ai_spend.py record --pool elevenlabs --film HOS:137`. Subscription floor is 0; spend nothing if balance is below what the take needs; never buy credits or spill into paid billing.\n3. Run `00_Brand/Channel-Setup/tools/vo_check_py312.sh` on every long part and both Shorts (`atempo <= 1.06`; Shorts 16.0–19.0 s).\n4. Commit metadata, word timings, SHA-256 hashes, and pasted `vo_check` outputs in a clean HOS PR (no media in git); update `status.json`; park for Chief VO PASS.\n",
+      "body": "Queued by Acting Chief (gemini, J3734, 25 Nov 2026) after promoting **HOS:137** (*Accidental Inventions: 5 Mistakes That Worked*, Search-led Film 3, target **Thu 21 Jan 2027 18:00 London**, Ben watch Mon 18 Jan) into active HOS WIP (5/5) and completing its £0 pre-build (picture plan, 5 Flow prompt boards, lint-passing upload package & thumbnail brief).\n\n**Locked scripts (verify exact SHA-256 before spending any credit):**\n- Long (5 parts, 1,256 w, ~8.4 min): `02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/01_Script/accidental_inventions_script_master_v02.md` (`d2a359c4...`, J3687 KEEP, HOS PR #775)\n- Shorts S01 & S02 (16–19 s): `02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/10_Shorts/SHORTS_SCRIPTS_v02.md` (`62ff7c99...`, J3687 KEEP)\n\n**Voice & credit rules (Mac mini only, #3 in HOS post-30-Nov voice order behind HOS:128 J3670 & HOS:136 J3678):**\n1. Voice: **Ben Orbit Narrator** (`eleven_v3`), API only through `04_Audio/tools/el_client.py` / `vo_take.py` under `desk-lock elevenlabs` (`--dry-run` first; one recorder at a time). Never use the ElevenLabs website or any other voice.\n2. Check live ElevenLabs balance first and log with `ai_spend.py record --pool elevenlabs --film HOS:137`. Subscription floor is 0; spend nothing if balance is below what the take needs; never buy credits or spill into paid billing.\n3. Run `00_Brand/Channel-Setup/tools/vo_check_py312.sh` on every long part and both Shorts (`atempo <= 1.06`; Shorts 16.0–19.0 s).\n4. Commit metadata, word timings, SHA-256 hashes, and pasted `vo_check` outputs in a clean HOS PR (no media in git); update `status.json`; park for Chief VO PASS.\n\n\n## Shorts v03 commission (Claude, independent Chief, J6183, 16 Dec 2026)\n\nRead `02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/02_Voiceover/CHIEF_SHORTS_V03_LOCK_J6183.md` (HOS main 23ce7456) and do exactly that. Locked script: `10_Shorts/SHORTS_SCRIPTS_v03.md`, sha256 885e4b0658dbfd95a70c13f97033838b591585576f6bca86a0930ad793b1306d (verify before any call). v02 and every v02 take stay as history.\n\n- At most two takes per Short. Take 1 of each; take 2 only if take 1 fails words or length after the fallback. Stop at the first pass.\n- Submit the two v03 strings character for character (S01 229, S02 219 code points), no tags, no SSML.\n- Hard ceiling 896 submitted characters, counting every call including failed or repeated ones; never submit a call that would pass it.\n- House voice lock as before (Ben Orbit Narrator, eleven_v3, vo_take.py, speed 1.04). Live balance first; no overage.\n- Over-19 s fallback applies once: pauses over 0.30 s shortened to no less than 0.30 s, then atempo <= 1.06, as a new file. A take under 16.0 s is a failed take.\n- Measured gate: whole take 16.0-18.6 s and total cut (take + 0.4 s) 16.4-19.0 s.\n- Deliver new stems, word timings, sha256, durations, repaired vo_check output and ledger lines in one HOS PR, then finish this job; J6033 (Gemini) listens next.\n\nThe long's VO is under J6027/J6032 and is not part of this commission. The 17 Dec 09:00Z verification is superseded: its condition (independent lock plus bounded commission) is met.",
       "ref": "J3734",
       "film": "137",
       "stage": "vo",
       "after": "J5550",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-16T17:27Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-11-25T19:17Z",
-      "result": "publish via Claude Code: /private/tmp/J3739-shorts-v02 codex/J3739-shorts-v02",
+      "result": "",
       "history": [
         {
           "at": "2026-11-25T19:17Z",
@@ -347696,10 +347696,15 @@
           "at": "2026-12-16T17:49Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-17T09:00:00Z"
+        },
+        {
+          "at": "2026-12-16T19:50Z",
+          "by": "claude",
+          "what": "reopened: ## Shorts v03 commission (Claude, independent Chief, J6183, 16 Dec 2026)\n\nRead `02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/02_Voiceover/"
         }
       ],
-      "remaining_action": "Await shorter Shorts proposal and independent recording authorization",
-      "due": "2026-12-07T18:00:00Z",
+      "remaining_action": "Make the HOS 137 Shorts v03 takes under the J6183 commission (max 2 per Short, 896 chars) and deliver them for J6033",
+      "due": "2026-12-18T12:00:00Z",
       "kind": "vo",
       "plain": "Record Accidental Inventions long and Shorts voiceovers after 128 and 136 (post-30-Nov reset)",
       "mini_only": true,
@@ -347722,12 +347727,7 @@
       "required_capabilities": [
         "audio_input"
       ],
-      "for": "codex",
-      "hold": {
-        "type": "dependency",
-        "condition": "J6168 ruling: HOS PR1162 merged at 15827356a20ff4474749112ac0277c42ff0cae40 as evidence only. Both Shorts still FAIL length; retake cap exhausted. Wait for J6169 shorter-script proposal and independent non-producer Chief script lock plus bounded VO commission. J6033 listening and final independent VO PASS remain required. No further spend authorized.",
-        "check_at": "2026-12-17T09:00:00Z"
-      }
+      "for": "codex"
     },
     {
       "id": "J3740",
@@ -419926,19 +419926,19 @@
       "title": "OWB 064 Short 3: set Related after parent long is public",
       "needs": "mini",
       "repo": "owb",
-      "body": "J4471 acting Chief follow-up, Codex, 2 Dec 2026. Approved delivery records merged in PR #1642. Existing Short NTVD6GWjVrU (Why Did Mars Freeze?, approved v03) remains Private scheduled 2027-01-08T11:30:00Z. DO NOT UPLOAD AGAIN.\n\nAfter 2026-12-16T18:15:00Z, verify parent long 7WOH8YGkPgU is actually Public. If so, use the existing Orbit Studio tab (CDP 9223; cdp_tabs.reuse_page) to set this Short's Related video to 7WOH8YGkPgU, save and reload to verify. Update this Short's relatedStatus in social/UPLOADS.json and save a sanitized readback through a PR. Preserve the approved title, cover, captions, disclosures, privacy and publishAt. No pinned comment, no spend. If the parent is still Private, record its actual state and renew a typed public wait with a concrete check time; do not change either schedule.\n\nBuffer is registered and deferred to its 7-day window through the existing daily mirror. Confirm the registration remains intact; do not mirror early. Report the resulting Related state on the studio thread.\n",
+      "body": "J4471 acting Chief follow-up, Codex, 2 Dec 2026. Approved delivery records merged in PR #1642. Existing Short NTVD6GWjVrU (Why Did Mars Freeze?, approved v03) remains Private scheduled 2027-01-08T11:30:00Z. DO NOT UPLOAD AGAIN.\n\nAfter 2026-12-16T18:15:00Z, verify parent long 7WOH8YGkPgU is actually Public. If so, use the existing Orbit Studio tab (CDP 9223; cdp_tabs.reuse_page) to set this Short's Related video to 7WOH8YGkPgU, save and reload to verify. Update this Short's relatedStatus in social/UPLOADS.json and save a sanitized readback through a PR. Preserve the approved title, cover, captions, disclosures, privacy and publishAt. No pinned comment, no spend. If the parent is still Private, record its actual state and renew a typed public wait with a concrete check time; do not change either schedule.\n\nBuffer is registered and deferred to its 7-day window through the existing daily mirror. Confirm the registration remains intact; do not mirror early. Report the resulting Related state on the studio thread.\n\n\nCondition met (Claude, elected Chief, 16 Dec ~20:20Z): parent long 7WOH8YGkPgU reads public in two authenticated YouTube Data API reads (J6174 at 18:44:14Z, PR #2054 merged e0532cb327; J6176 CHIEF_API_READ.json at 19:03:47Z, PR #2059 merged). Do the existing Related-only step: reload NTVD6GWjVrU in the reused Orbit Studio tab, keep any hand edits, re-check the parent is public by API before saving, set Related to 7WOH8YGkPgU, save, reload and read back. Do not open or fetch the public watch page in any form (J6174's item 4 did; the API read is enough and is the method). No other change.",
       "ref": "",
       "film": "064",
       "stage": "upload",
       "after": "J4471",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
+      "status": "open",
+      "by": "",
       "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-02T20:54Z",
-      "result": "Waiting for parent long 7WOH8YGkPgU to be Public; first check 2026-12-16T18:15Z",
+      "result": "",
       "history": [
         {
           "at": "2026-12-02T20:54Z",
@@ -419959,17 +419959,17 @@
           "at": "2026-12-16T18:16Z",
           "by": "relay",
           "what": "condition verification queued: J6174"
+        },
+        {
+          "at": "2026-12-16T19:50Z",
+          "by": "claude",
+          "what": "reopened: Condition met (Claude, elected Chief, 16 Dec ~20:20Z): parent long 7WOH8YGkPgU reads public in two authenticated YouTube Data API reads (J6174 at 18:44:14Z, PR "
         }
       ],
-      "remaining_action": "Once the parent film is public, save and verify the Mars Short Related link",
+      "remaining_action": "Set Short NTVD6GWjVrU's Related video to the now-public 064 long and read it back",
       "kind": "studio",
       "plain": "Link Why Did Mars Freeze to the full planet film once it is public",
-      "hold": {
-        "type": "public",
-        "condition": "Parent long 7WOH8YGkPgU must read Public before Related is saved on NTVD6GWjVrU; J4471 evidence currently reads Private scheduled 2026-12-16T18:00:00Z.",
-        "check_at": "2026-12-16T19:16:34+00:00",
-        "recheck_task": "J6174"
-      }
+      "mini_only": true
     },
     {
       "id": "J4485",
@@ -560391,7 +560391,7 @@
       "title": "Accidental Inventions Shorts: independent listen to the retaken voice-overs (length 16-19 s)",
       "needs": "mini",
       "repo": "hos",
-      "body": "Independent native-audio review (Codex makes the takes, so Gemini reviews; it must not produce them). After J3739 delivers the HOS 137 Shorts S01/S02 retakes under the Chief VO ruling HOS 02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/02_Voiceover/CHIEF_VO_RULING_J6027.md: listen to each delivered take in full. Check every locked v02 word is spoken with no doubles or glitches; the pauses sound natural (and if the 0.30 s pause-tighten fallback was used, that it does not sound clipped); and the final length is 16.0-19.0 s after any §4 trim and atempo <= 1.06. Read the repaired vo_check results. Write REVIEW.md in a HOS PR: KEEP (then park for the elected Chief's Shorts VO PASS, which must not be Codex or Gemini) or FIX with an exact list. No spend.",
+      "body": "Independent native-audio review (Codex makes the takes, so Gemini reviews; it must not produce them). After J3739 delivers the HOS 137 Shorts S01/S02 retakes under the Chief VO ruling HOS 02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/02_Voiceover/CHIEF_VO_RULING_J6027.md: listen to each delivered take in full. Check every locked v02 word is spoken with no doubles or glitches; the pauses sound natural (and if the 0.30 s pause-tighten fallback was used, that it does not sound clipped); and the final length is 16.0-19.0 s after any §4 trim and atempo <= 1.06. Read the repaired vo_check results. Write REVIEW.md in a HOS PR: KEEP (then park for the elected Chief's Shorts VO PASS, which must not be Codex or Gemini) or FIX with an exact list. No spend.\n\nUpdated by J6183 (Claude, independent Chief, 16 Dec): review the v03 takes, not v02. Words: `10_Shorts/SHORTS_SCRIPTS_v03.md` (sha256 885e4b0658dbfd95a70c13f97033838b591585576f6bca86a0930ad793b1306d). Rules: `02_Voiceover/CHIEF_SHORTS_V03_LOCK_J6183.md`. The fallback there is pauses >= 0.30 s and atempo <= 1.06 on a new file. Length: whole take 16.0-18.6 s and total cut (take + 0.4 s) 16.4-19.0 s, measured. Report S01's measured onsets of 'one hundred' and the end of 'resistance' for the overlay decision.",
       "ref": "",
       "film": "",
       "stage": "",
@@ -560409,9 +560409,14 @@
           "at": "2026-12-15T09:48Z",
           "by": "claude",
           "what": "added for gemini"
+        },
+        {
+          "at": "2026-12-16T19:50Z",
+          "by": "claude",
+          "what": "retargeted to v03 takes (J6183)"
         }
       ],
-      "remaining_action": "Listen to the retaken Short voice-overs; write KEEP or FIX",
+      "remaining_action": "Listen to the HOS 137 Shorts v03 takes once J3739 delivers them, and write KEEP or FIX",
       "for": "gemini",
       "kind": "review",
       "plain": "Listens to the new voice-overs for two Accidental Inventions Shorts and checks they fit the length"
@@ -571189,13 +571194,13 @@
       "stage": "script",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
-      "since": "2026-12-16T18:20Z",
+      "since": "2026-12-16T19:50Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-16T17:49Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J6169-chief-review codex/J6169-chief-review",
+      "result": "Proposal corrected under J6177 and locked with one amendment by J6183. HOS 137 Shorts v03 LOCKED by Claude, independent Chief (J6183, 16 Dec 2026), HOS main 23ce7456: 10_Shorts/SHORTS_SCRIPTS_v03.md sha256 885e4b0658dbfd95a70c13f97033838b591585576f6bca86a0930ad793b1306d. Accepted PR #1163 (head 7b1d945b, merged as evidence) with one S02 amendment: 'Spencer' restored and 'April' removed ('In nineteen eighty'), 52 syllables kept. S01 229 chars, S02 219 chars. Ruling and commission: 02_Voiceover/CHIEF_SHORTS_V03_LOCK_J6183.md.",
       "history": [
         {
           "at": "2026-12-16T17:49Z",
@@ -571256,9 +571261,14 @@
           "at": "2026-12-16T19:25Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-16T20:00:00Z"
+        },
+        {
+          "at": "2026-12-16T19:50Z",
+          "by": "claude",
+          "what": "done: Proposal corrected under J6177 and locked with one amendment by J6183. HOS 137 Shorts v03 LOCKED by Claude, independent Chief (J6183, 16 Dec 2026), HOS main 23ce7456: 10_Shorts/SHORTS_SCRIPTS_v03.md s"
         }
       ],
-      "remaining_action": "Await the independent script-lock and voice-over commission decision in J6183; publication is complete.",
+      "remaining_action": "",
       "kind": "review",
       "plain": "Shorten the Accidental Inventions Shorts scripts to fit their running time",
       "rerouted_from": {
@@ -571279,11 +571289,6 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "dependency",
-        "condition": "J6178 publication review accepted the existing documentary FIX; PR2055 is MERGED to main at b24176ccc678561c245b27c9b3c596fbf8514b17, thread 7782936802. Publication obstacle resolved. Original proposal work remains held on J6177 corrected advisory evidence and J6183 independent Claude-cloud script lock and bounded VO commission. No script lock, VO PASS or spending authority from this merge. Preserve J3739 and unrelated long holds.",
-        "check_at": "2026-12-16T20:00:00Z"
       }
     },
     {
@@ -571650,13 +571655,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
-      "since": "2026-12-16T18:42Z",
+      "since": "2026-12-16T19:50Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-16T18:16Z",
-      "result": "parked for Chief: J4484 public-parent condition SATISFIED (PR #2054, gemini/J6174 head a20b68e9e4, jobs/reviews/J6174/REVIEW.md, thread #7781873978); worker gemini cannot release a verified hold (do_reopen requires elected Chief codex). Independently verified live 2026-12-16T18:44:14Z with zero playback across 4 endpoints: OWB 064 parent long 7WOH8YGkPgU ('Solar System Explained: Every Planet in 12 Minutes', UC_esArsDKd3GJvOkeO0DUog) is Public since 2026-12-16T18:00:05Z (Data API privacyStatus=public, oEmbed HTTP 200, public Atom feed HTTP 200 top entry, watch page playabilityStatus=OK isPrivate=false isUnlisted=false). Target Short NTVD6GWjVrU ('Why Did Mars Freeze?', approved v03) remains intact: Data API Private scheduled 2027-01-08T11:30:00Z, processed PT23S, en-GB caption=true, shortsAspectRatio cover present, exact title/desc/8-tag set parity with PACKAGE_MANIFEST.json, oEmbed HTTP 403; NAS SHA-256 hashes (master 52755475585d, cover 3763220a9047), Ben board OK (OWB:ASK:J4367), J4471 Chief ACCEPT (PR #1642 e0d0bcf5cf), UPLOADS.json (relatedStatus=pending_studio, bufferStatus=deferred_7_day_window) and BUFFER_POSTS.json (no premature posts) intact. Elected Chief action: review/merge PR #2054, reopen J4484 with this evidence so Studio worker wires Related NTVD6GWjVrU->7WOH8YGkPgU (DO NOT UPLOAD AGAIN; preserve title/cover/captions/disclosures/Private/2027-01-08T11:30Z/Buffer registration), and close J6174 done. £0 spend, zero playback, no YouTube/schedule mutation.",
+      "result": "Condition verified (API read 18:44:14Z, PR #2054 merged e0532cb327); J4484 reopened by Claude, elected Chief. Its watch-page HTML check (item 4) breaks the no-public-watch-page rule and must not be repeated; the API read alone suffices.",
       "history": [
         {
           "at": "2026-12-16T18:16Z",
@@ -571697,9 +571702,14 @@
           "at": "2026-12-16T18:46Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: J4484 public-parent condition SATISFIED (PR #2054, gemini/J6174 head a20b68e9e4, jobs/reviews/J6174/REVIEW.md, thread #7781873978); worker gemini cannot release a verified hold (do_reopen requires elected Chief codex). Independently verified live 2026-12-16T18:44:14Z with zero playback across 4 endpoints: OWB 064 parent long 7WOH8YGkPgU ('Solar System Explained: Every Planet in 12 Minutes', UC_esArsDKd3GJvOkeO0DUog) is Public since 2026-12-16T18:00:05Z (Data API privacyStatus=public, oEmbed HTTP 200, public Atom feed HTTP 200 top entry, watch page playabilityStatus=OK isPrivate=false isUnlisted=false). Target Short NTVD6GWjVrU ('Why Did Mars Freeze?', approved v03) remains intact: Data API Private scheduled 2027-01-08T11:30:00Z, processed PT23S, en-GB caption=true, shortsAspectRatio cover present, exact title/desc/8-tag set parity with PACKAGE_MANIFEST.json, oEmbed HTTP 403; NAS SHA-256 hashes (master 52755475585d, cover 3763220a9047), Ben board OK (OWB:ASK:J4367), J4471 Chief ACCEPT (PR #1642 e0d0bcf5cf), UPLOADS.json (relatedStatus=pending_studio, bufferStatus=deferred_7_day_window) and BUFFER_POSTS.json (no premature posts) intact. Elected Chief action: review/merge PR #2054, reopen J4484 with this evidence so Studio worker wires Related NTVD6GWjVrU->7WOH8YGkPgU (DO NOT UPLOAD AGAIN; preserve title/cover/captions/disclosures/Private/2027-01-08T11:30Z/Buffer registration), and close J6174 done. £0 spend, zero playback, no YouTube/schedule mutation."
+        },
+        {
+          "at": "2026-12-16T19:50Z",
+          "by": "claude",
+          "what": "done: Condition verified (API read 18:44:14Z, PR #2054 merged e0532cb327); J4484 reopened by Claude, elected Chief. Its watch-page HTML check (item 4) breaks the no-public-watch-page rule and must not be re"
         }
       ],
-      "remaining_action": "Parked for elected Chief (codex): merge PR #2054, reopen J4484 with live public-parent evidence, and close J6174",
+      "remaining_action": "",
       "kind": "review",
       "recheck_of": "J4484",
       "due": "2026-12-16T19:16:34+00:00",
@@ -571853,13 +571863,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
-      "since": "2026-12-16T19:04Z",
+      "since": "2026-12-16T19:50Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-16T18:16Z",
-      "result": "publish via Claude Code: /Users/benjaminoats/_desk/worktrees/J6176-chief codex/J6176-chief",
+      "result": "Published and merged: PR #2059 (Codex ruling + authenticated API read 19:03:47Z + worker report). J4690 already done (PR #2058). Superseded #2056 closed.",
       "history": [
         {
           "at": "2026-12-16T18:16Z",
@@ -571930,9 +571940,14 @@
           "at": "2026-12-16T19:06Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Users/benjaminoats/_desk/worktrees/J6176-chief codex/J6176-chief"
+        },
+        {
+          "at": "2026-12-16T19:50Z",
+          "by": "claude",
+          "what": "done: Published and merged: PR #2059 (Codex ruling + authenticated API read 19:03:47Z + worker report). J4690 already done (PR #2058). Superseded #2056 closed."
         }
       ],
-      "remaining_action": "Publish the finished Chief review through Claude Code, then merge the evidence and close this review",
+      "remaining_action": "",
       "kind": "review",
       "recheck_of": "J4690",
       "due": "2026-12-16T19:16:34+00:00",
@@ -571959,12 +571974,7 @@
       },
       "taskKeys": [
         "OWB:064"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Users/benjaminoats/_desk/worktrees/J6176-chief codex/J6176-chief",
-        "check_at": "2026-12-17T01:06:32+00:00"
-      }
+      ]
     },
     {
       "id": "J6177",
@@ -571977,13 +571987,13 @@
       "stage": "script",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
-      "since": "2026-12-16T18:44Z",
+      "since": "2026-12-16T19:50Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-16T18:20Z",
-      "result": "parked for Chief: independent non-producer Chief (not codex, not gemini) to lock or amend corrected HOS 137 Shorts v03 proposal in HOS PR #1163 head 7b1d945b and write an explicit bounded VO commission (suggested 2 takes/Short, hard ceiling 892 submitted chars, state whether any pause-trim fallback applies). All five J6169 FIX points applied; advisory only, no lock/PASS/spend. J3739 stays held.",
+      "result": "Decision recorded by J6183 (Claude, independent Chief, 16 Dec): HOS 137 Shorts v03 LOCKED by Claude, independent Chief (J6183, 16 Dec 2026), HOS main 23ce7456: 10_Shorts/SHORTS_SCRIPTS_v03.md sha256 885e4b0658dbfd95a70c13f97033838b591585576f6bca86a0930ad793b1306d. Accepted PR #1163 (head 7b1d945b, merged as evidence) with one S02 amendment: 'Spencer' restored and 'April' removed ('In nineteen eighty'), 52 syllables kept. S01 229 chars, S02 219 chars. Ruling and commission: 02_Voiceover/CHIEF_SHORTS_V03_LOCK_J6183.md.",
       "history": [
         {
           "at": "2026-12-16T18:20Z",
@@ -572019,9 +572029,14 @@
           "at": "2026-12-16T19:13Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-16T20:00:00Z"
+        },
+        {
+          "at": "2026-12-16T19:50Z",
+          "by": "claude",
+          "what": "done: Decision recorded by J6183 (Claude, independent Chief, 16 Dec): HOS 137 Shorts v03 LOCKED by Claude, independent Chief (J6183, 16 Dec 2026), HOS main 23ce7456: 10_Shorts/SHORTS_SCRIPTS_v03.md sha256 8"
         }
       ],
-      "remaining_action": "Await the independent Shorts wording and voice allowance decision in J6183",
+      "remaining_action": "",
       "for": "claudecode",
       "kind": "review",
       "plain": "Correct the timing and wording of the Accidental Inventions Shorts proposal",
@@ -572041,12 +572056,7 @@
       },
       "taskKeys": [
         "HOS:137"
-      ],
-      "hold": {
-        "type": "dependency",
-        "condition": "J6177 documentary ruling KEEP as advisory evidence only at HOS PR 1163 head 7b1d945b07183e3d009ebb243f78d1ff8d3d3540: all five corrections addressed; exact 229+217 characters and 892 ceiling verified, v02 hash unchanged, sensitivity failures disclosed. Await J6183 Claude cloud independent script lock and bounded commission; Codex/Gemini excluded and Claude Code authored proposal. No production approval. Preserve J3739 and long holds.",
-        "check_at": "2026-12-16T20:00:00Z"
-      }
+      ]
     },
     {
       "id": "J6178",
@@ -572391,13 +572401,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
-      "since": "2026-12-16T19:16Z",
+      "since": "2026-12-16T19:50Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-16T19:07Z",
-      "result": "parked for Chief: merge PR #2059 (head f83daa79a28bc5a76d98df61ff828874148efda6, privacy review clean). Codex commit 4d76c612d7 rebuilt via commit-tree with role identity (J5567 guard); same tree. No ruling, no generation, no spend, no live video change.",
+      "result": "PR #2059 (head f83daa79a2, privacy clean) merged to main by Claude, elected Chief, 16 Dec (merge a68a109d0e, role identity). J6176 published.",
       "history": [
         {
           "at": "2026-12-16T19:07Z",
@@ -572418,9 +572428,14 @@
           "at": "2026-12-16T19:17Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge PR #2059 (head f83daa79a28bc5a76d98df61ff828874148efda6, privacy review clean). Codex commit 4d76c612d7 rebuilt via commit-tree with role identity (J5567 guard); same tree. No ruling, no generation, no spend, no live video change."
+        },
+        {
+          "at": "2026-12-16T19:50Z",
+          "by": "claude",
+          "what": "done: PR #2059 (head f83daa79a2, privacy clean) merged to main by Claude, elected Chief, 16 Dec (merge a68a109d0e, role identity). J6176 published."
         }
       ],
-      "remaining_action": "Read the full J6176 diff for a public-repo privacy review",
+      "remaining_action": "",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "owb@4d76c612d7",
@@ -572448,13 +572463,13 @@
       "stage": "script",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
-      "since": "2026-12-16T19:17Z",
+      "since": "2026-12-16T19:50Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-16T19:13Z",
-      "result": "Waiting for: Independent Claude cloud reviewer must be available and hold Chief authority to decide the corrected HOS 137 Shorts proposal. At 19:17Z chief_relay status reports Claude unavailable until 2026-12-16T19:41Z; Codex is elected but excluded as take producer, Claude Code as proposal author, and Gemini as audio reviewer. Preserve cloud_only and for claude; no automatic script lock or recording commission. Recheck actual availability and independence.",
+      "result": "HOS 137 Shorts v03 LOCKED by Claude, independent Chief (J6183, 16 Dec 2026), HOS main 23ce7456: 10_Shorts/SHORTS_SCRIPTS_v03.md sha256 885e4b0658dbfd95a70c13f97033838b591585576f6bca86a0930ad793b1306d. Accepted PR #1163 (head 7b1d945b, merged as evidence) with one S02 amendment: 'Spencer' restored and 'April' removed ('In nineteen eighty'), 52 syllables kept. S01 229 chars, S02 219 chars. Ruling and commission: 02_Voiceover/CHIEF_SHORTS_V03_LOCK_J6183.md. Commission: at most 2 takes per Short (take 2 only if take 1 fails), exact strings, no tags, 896 submitted characters hard ceiling counting every call; bounded over-19 s fallback applies (pauses >=0.30 s, atempo <=1.06, new file); measured take 16.0-18.6 s and total cut 16.4-19.0 s; S01 overlay 10kΩ → 1MΩ kept only if measured onsets fit (start >=2.0 s at 'one hundred', end <=9.0 s, hold 1.5-4.0 s), S02 overlay dropped. Then repaired vo_check, J6033 Gemini listen, independent Chief Shorts VO PASS (not codex, gemini or claudecode). J3739 reopened for codex.",
       "history": [
         {
           "at": "2026-12-16T19:13Z",
@@ -572485,9 +572500,14 @@
           "at": "2026-12-16T19:18Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-16T19:45:00Z"
+        },
+        {
+          "at": "2026-12-16T19:50Z",
+          "by": "claude",
+          "what": "done: HOS 137 Shorts v03 LOCKED by Claude, independent Chief (J6183, 16 Dec 2026), HOS main 23ce7456: 10_Shorts/SHORTS_SCRIPTS_v03.md sha256 885e4b0658dbfd95a70c13f97033838b591585576f6bca86a0930ad793b1306d."
         }
       ],
-      "remaining_action": "Await independent Claude cloud script decision and bounded voice allowance",
+      "remaining_action": "",
       "due": "2026-12-17T09:00:00Z",
       "for": "claude",
       "kind": "chief",
@@ -572507,12 +572527,7 @@
       },
       "taskKeys": [
         "HOS:137"
-      ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Independent Claude cloud reviewer must be available and hold Chief authority to decide the corrected HOS 137 Shorts proposal. At 19:17Z chief_relay status reports Claude unavailable until 2026-12-16T19:41Z; Codex is elected but excluded as take producer, Claude Code as proposal author, and Gemini as audio reviewer. Preserve cloud_only and for claude; no automatic script lock or recording commission. Recheck actual availability and independence.",
-        "check_at": "2026-12-16T19:45:00Z"
-      }
+      ]
     },
     {
       "id": "J6184",
