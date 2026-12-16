@@ -347756,6 +347756,11 @@
           "at": "2026-12-16T21:05Z",
           "by": "relay",
           "what": "condition verification queued: J6192"
+        },
+        {
+          "at": "2026-12-16T21:07Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-17T02:00:00Z"
         }
       ],
       "remaining_action": "Await corrected evidence merge and independent listening review",
@@ -347783,10 +347788,12 @@
       ],
       "for": "codex",
       "hold": {
-        "type": "dependency",
-        "condition": "Publication remains held by J6187 pending J6188 privacy correction and Chief merge of HOS PR 1167. Then J6033 independent native-audio listen and non-producer Chief decision; no repeat recordings and no VO PASS.",
-        "check_at": "2026-12-16T22:05:05+00:00",
-        "recheck_task": "J6192"
+        "type": "input",
+        "condition": "Checked 16 Dec 21:10Z: J6188 privacy fix done (HOS PR 1167 head cee7f6b37d, all CI green), but PR 1167 is still OPEN, not merged; J6187 parked for Chief merge. Still needed: elected Chief safe merge of PR 1167, then J6033 independent native-audio listen and a non-producer Chief VO decision. No repeat recordings, no VO PASS.",
+        "check_at": "2026-12-17T02:00:00Z",
+        "last_recheck": "J6192",
+        "checked_at": "2026-12-16T21:07:25+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
