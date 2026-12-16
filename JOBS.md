@@ -115,7 +115,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6218 | mini | blocked | gemini | – | 019 upload · studio · Field Order History analytics read ccoolnATNbw 48h |  |
 | J6219 | mini | open (after J6214) | – | – | 011 picture · assembly · HOS 011 correct rejected v05 guard offline after J6214 |  |
 | J6220 | mini | open | – | – | review · Verify condition for J6214 |  |
-| J6221 | mini | claimed | claudecode | 2026-12-17T00:23Z | for claudecode · assembly · Publish J6214 via Claude Code after privacy review (57b817d948) |  |
+| J6221 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6214 via Claude Code after privacy review (57b817d948) |  |
 
 Recently finished:
 
