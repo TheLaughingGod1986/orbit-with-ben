@@ -443523,14 +443523,19 @@
           "at": "2026-12-16T18:30Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Verified 7WOH8YGkPgU Public via oEmbed HTTP 200 and watch page (playability OK, isPrivate=false, publishDate 2026-12-16T18:00:05Z); studio lock free"
+        },
+        {
+          "at": "2026-12-16T18:31Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Studio CDP 9223 fresh hard-reload verified UC_esArsDKd3GJvOkeO0DUog: 7WOH8YGkPgU Public (18:00:05Z); EGSkSBCdQX8 Private/Scheduled 2027-01-02T11:30:00Z, Related None, title/desc/tags match PACKAGE_MANIFEST.json (desc sha256 df453bcd...)"
         }
       ],
-      "remaining_action": "Read 7WOH8YGkPgU and Short EGSkSBCdQX8 live state in Studio (CDP 9223) before any edit",
+      "remaining_action": "Set EGSkSBCdQX8 Related video to 7WOH8YGkPgU in Studio (CDP 9223), save, and hard-reload read-back",
       "kind": "studio",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-16T18:30Z",
+        "at": "2026-12-16T18:31Z",
         "by": "gemini",
         "plan": [
           "Verify 064 long Public status",
@@ -443538,7 +443543,7 @@
           "Set Related video to 7WOH8YGkPgU & reload read-back",
           "Reconcile local records if needed & report"
         ],
-        "note": "Verified 7WOH8YGkPgU Public via oEmbed HTTP 200 and watch page (playability OK, isPrivate=false, publishDate 2026-12-16T"
+        "note": "Studio CDP 9223 fresh hard-reload verified UC_esArsDKd3GJvOkeO0DUog: 7WOH8YGkPgU Public (18:00:05Z); EGSkSBCdQX8 Private"
       },
       "taskKeys": [
         "OWB:064"
