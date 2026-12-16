@@ -566553,9 +566553,14 @@
           "at": "2026-12-16T08:56Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-16T12:00:00Z"
+        },
+        {
+          "at": "2026-12-16T09:22Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-16T12:00:00Z"
         }
       ],
-      "remaining_action": "Await account-check diagnosis and a separate Chief decision before any new attempt",
+      "remaining_action": "Await tested scroll restoration and separate Chief authorization before another attempt",
       "for": "codex",
       "kind": "image",
       "plain": "Make one carefully limited surgery picture experiment",
@@ -566575,12 +566580,9 @@
         "note": "Local evidence complete at 9cd5e634; draft HOS #1155 has preflight 4882caef. Pre-attachment account guard STOP, no retry"
       },
       "hold": {
-        "type": "input",
-        "condition": "NOT MET (J6135 claudecode check 2026-12-16 08:57Z): J6132 account-check diagnostic is still claimed by gemini (step 2/5, eta 10:50Z), no evidence PR yet; no elected-Chief correction/recommission decision recorded. J6130 merged HOS PR1155 at 703a64264d06054c498b31e501593823758838ef as STOP evidence only. Never rerun or reset the armed execution copy; no attachments, Creates or image acceptance authorized. J6116/J6117 and criterion 6 remain held.",
-        "check_at": "2026-12-16T12:00:00Z",
-        "last_recheck": "J6135",
-        "checked_at": "2026-12-16T08:56:01+00:00",
-        "checked_by": "claudecode"
+        "type": "dependency",
+        "condition": "J6132 Chief review accepted diagnostic evidence, HOS PR1156 merged bfa5dd0521f3bfc96fea643fa44490607c043de2. Remain STOP-held pending J6140 offline scroll restoration correction, accepted/merged by elected Chief, plus a separate explicit recommission. No login required by observed diagnostic; no automatic release on J6140 completion. Preserve armed copy and attempt; no attachments/Create/retries/credits. J6116/J6117 remain dependent and criterion 6 FIX-open.",
+        "check_at": "2026-12-16T12:00:00Z"
       }
     },
     {
