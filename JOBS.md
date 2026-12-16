@@ -69,7 +69,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5380 | mini | blocked | claudecode | – | review · Field Order History: did Mosquito and Stuka kickstart growth? If not, strategy review for Ben |  |
 | J5435 | mini | blocked | macbook-2 | – | 011 upload · listing · HOS 011 Anesthesia: human-story test title and description line 1 |  |
 | J5436 | cloud | blocked | – | – | review · Breakout tests: read the results and report to Ben |  |
-| J5443 | mini | blocked | codex | – | 019 edit · assembly · WW2 019 P-38: assemble the film for Ben's watch on the patched narration |  |
 | J5476 | gemini | blocked | claudecode | – | 021 topic · facts · WW2 021: lane, hook and top-market refresh after bigChannelUntil | J5472 ruling; J5471 |
 | J5477 | any | blocked | – | – | 021 topic · chief · WW2 021: exact package and script lock decision (after text gate + lane refresh) | J5472 ruling; J5475; J5476 |
 | J5615 | mini | blocked | gemini | – | 010 upload · studio · FOH 010 Hobart's Funnies (vmGsNriZV4g): post and pin comment once Public (Tue 22 Dec 17:00Z) |  |
@@ -108,17 +107,21 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6196 | mini | open (after J6195) | – | – | 011 picture · for gemini · review · HOS 011 J6158-S1 independent different-family image review |  |
 | J6197 | mini | open (after J6196) | – | – | 011 picture · chief · HOS 011 J6158-S1 separate non-producer Chief image acceptance |  |
 | J6200 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6195 via Claude Code after privacy review (33d7fbf503) |  |
-| J6204 | mini | open | – | – | studio · Package and upload WW2 019 long v01d (P-38 Lightning: Why Its Controls Locked in a Dive) Private, 2026-12-29T17:00Z |  |
-| J6208 | mini | blocked | claudecode | – | 019 edit · for claudecode · assembly · Repair and publish P-38 watch-delivery records after privacy FIX |  |
+| J6204 | mini | blocked | gemini | – | studio · Package and upload WW2 019 long v01d (P-38 Lightning: Why Its Controls Locked in a Dive) Private, 2026-12-29T17:00Z |  |
 | J6211 | mini | open (after J5436) | – | – | listing · FOH plan part two: put one title formula on the next six films |  |
 | J6212 | any | blocked | – | – | review · FOH plan part two: read the six formula films and report to Ben |  |
-| J6213 | mini | open | – | – | 011 picture · for codex · review · `gpt-6.1-sol` · HOS 011 J6207 independent different-family code review (PR #1178, not Claude) | 1178 |
+| J6213 | mini | blocked | codex | – | 011 picture · for codex · review · `gpt-6.1-sol` · HOS 011 J6207 independent different-family code review (PR #1178, not Claude) | 1178 |
 | J6214 | any | open (after J6213) | – | – | 011 picture · chief · HOS 011 Chief decision: J6207 v05 acceptance and J6180 binding (after J6213 review) | 1178 |
+| J6215 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6213 via Claude Code after privacy review (82bcee9ee7) |  |
+| J6216 | mini | open (after J6204) | – | – | 019 upload · studio · FOH 019 P-38 Lightning (ccoolnATNbw): Studio finish: Altered content check, end screen and Next card |  |
+| J6217 | mini | blocked | gemini | – | 019 upload · studio · FOH 019 P-38 Lightning (ccoolnATNbw): post and pin comment once Public (Tue 29 Dec 17:00Z) |  |
+| J6218 | mini | blocked | gemini | – | 019 upload · studio · Field Order History analytics read ccoolnATNbw 48h |  |
 
 Recently finished:
 
 - J6210 done: Verify condition for J5989 (Verified NOT MET: HOS PR 1131 open at 1e0585b7, J5998 FIX PR 1132 open at 84ace13b, heads unchanged, 0 comments/reviews; no Claude acceptance on OWB 2029 / HOS 694; Claude out until 17 Dec 00:41Z. J5989 hold updated via --recheck J6210, next check 2026-12-17T01:30Z. J5926 STOPPED, J4659 held. Verification only.)
 - J6209 done: Verify condition for J5443 (done)
+- J6208 done: Repair and publish P-38 watch-delivery records after privacy FIX (Chief KEEP: approved privacy corrections and withheld storage-key randomness. Preserved current status during conflict resolution. PR499 head ab74e688 merged as 25d863bf; GitHub MERGED, updated check pass, role identities and privacy clean. J5443 publication condition satisfied; J6204 retains subsequent upload work. No new film PASS or live action.)
 - J6207 done: HOS 011 correct activity guard after observed coverage evidence (Disabled fail-closed v05 guard at HOS PR #1178 (draft, head c87d5e0c, jobs/reviews/J6158_S1_v05). J6206 found no authoritative whole-project coverage source, so COVERAGE_SOURCES is empty and every live check STOPs unknown with the missing condition recorded; virtualized/subset/orphan/unrecognised markup -> unknown, unready/error/no-source VIDEO -> incomplete. 168/168 tests, 0 skipped (149 preserved + 19 new, 12 actual-JS in offline headless Chrome); dry-run live_authorized false; check_all ALL PASS. Driver byte-identical to v04; only active_generation.py (bad7a6ab) changed. Binding changes proposed in REPORT.md, not applied. Review J6213 (codex, non-Claude) then Chief decision J6214 queued. J6195 held, a470244a revoked, no browser/Create/spend/NAS.)
 - J6206 done: HOS 011 observe Flow activity and virtual-gallery coverage read-only (done)
 - J6205 cancelled: Publish J5443 via Claude Code after privacy review (cd5cba072f) ()
@@ -126,4 +129,3 @@ Recently finished:
 - J6202 done: HOS 011 J6201 independent different-family code review (PR #1174, not Claude) (Independent FIX review published as HOS PR #1175: virtual-gallery coverage unproved; synthetic actual-JS unloaded-video false inactive. 149/149 tests, zero skips; repo checks PASS. J6203 separate decision next; J6195 remains held.)
 - J6201 done: HOS 011 resolve missing pre-attachment active-generation guard (Offline disabled J6158_S1_v04 with fail-closed lock-held active-generation check before preupload; 149/149 tests; HOS PR #1174 head 1fe6cfc893 (unmerged); J6180 binding changes listed, not applied; PR1173 privacy clean, evidence-only publication proposed; J6202 non-Claude review then J6203 Chief decision queued; J6195 stays held)
 - J6199 done: Verify condition for J6195 (done)
-- J6198 done: Verify condition for J5819 (done)

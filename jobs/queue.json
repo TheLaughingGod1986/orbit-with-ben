@@ -1,5 +1,5 @@
 {
-  "next_id": 6215,
+  "next_id": 6219,
   "jobs": [
     {
       "id": "J0001",
@@ -509157,13 +509157,13 @@
       "stage": "edit",
       "after": "J5442",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
-      "since": "2026-12-15T04:53Z",
+      "since": "2026-12-16T23:23Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-11T00:46Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j5443-watch-delivery codex/j5443-watch-delivery",
+      "result": "Chief verified PR499 merged corrected delivery records at 25d863bf. Publication hold satisfied; accepted hashes preserved. Ben watch OK previously recorded in J6204; upload follow-up stays J6204.",
       "history": [
         {
           "at": "2026-12-11T00:46Z",
@@ -509394,6 +509394,21 @@
           "at": "2026-12-16T22:50Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-17T06:00:00Z"
+        },
+        {
+          "at": "2026-12-16T23:23Z",
+          "by": "codex",
+          "what": "reopened: Verified now: GitHub PR499 MERGED at 25d863bf4482d30edccd4f41ee3365a84ca8bcee; corrected delivery receipt on origin/main retains accepted master and SRT hashes. J6208 done; publication condition met."
+        },
+        {
+          "at": "2026-12-16T23:23Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T23:24Z",
+          "by": "codex",
+          "what": "done: Chief verified PR499 merged corrected delivery records at 25d863bf. Publication hold satisfied; accepted hashes preserved. Ben watch OK previously recorded in J6204; upload follow-up stays J6204."
         }
       ],
       "remaining_action": "Wait for corrected delivery records and Chief verification of their merge",
@@ -509403,27 +509418,7 @@
       "taskKeys": [
         "WW2:019"
       ],
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2026-12-15T04:57Z",
-        "by": "codex",
-        "plan": [
-          "Check the accepted cut",
-          "Verify watch delivery",
-          "Record the handoff"
-        ],
-        "note": "Exact accepted v01d master and SRT uploaded; full remote GET SHA-256 and byte counts match. Existing watch register and "
-      },
       "mini_only": true,
-      "hold": {
-        "type": "input",
-        "condition": "J6208 must publish clean privacy-corrected records and elected Chief must verify their merge before J5443 closes. J6205 privacy FIX upheld; original cd5cba072f must not be published. Checked 16 Dec 22:52Z (J6209): NOT MET, J6208 still open and unclaimed, no corrected-records branch or PR on ww2 origin; cd5cba072f not on origin.",
-        "check_at": "2026-12-17T06:00:00Z",
-        "last_recheck": "J6209",
-        "checked_at": "2026-12-16T22:50:25+00:00",
-        "checked_by": "claudecode"
-      },
       "awaits_was": {
         "what": "Watch the finished P-38 film and flag any picture, narration or caption changes before upload",
         "file": "/Volumes/data/studio-live/ww2/02_Video-Projects/019_P38-Lightning-Twin-Booms-Compressibility-Dive/07_Edit/J5574-cut-v01d/p38_cut_captions_v01d.mp4",
@@ -509435,6 +509430,14 @@
         "title": "P-38: finished film for Ben to watch",
         "number": "019",
         "type": "long"
+      },
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-16T23:23Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
       }
     },
     {
@@ -574297,13 +574300,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
+      "status": "blocked",
+      "by": "gemini",
+      "since": "2026-12-16T23:15Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-16T22:29Z",
-      "result": "",
+      "result": "parked for Chief: UPLOAD DONE, DO NOT UPLOAD AGAIN. WW2 019 P-38 Lightning v01d (SHA 53c46ce5) is live on Field Order History (UCu94mInMFosxu3W0H6jlI6Q) as NEW Private id ccoolnATNbw, publishAt 2026-12-29T17:00:00Z (no Premiere), exact Ben-OK'd title, single launch Thumbnail B LOCKED DIVE (fd1e8e18, no T&C), HD processed PT21M37S, 10 tags, containsSyntheticMedia=true at insert, en-GB captions serving (AUieDabV...), playlist PLPPi-oWEDYtA pos 10, excluded ids untouched. Chief: review and merge WW2 PR #501 (head f52fa8a953d177d90cb88273e827de13c6e485cc, pr_checks clean: UPLOADS.json, status.json, upload result, readback) and mark J6204 done to unblock Studio finish J6216 (pinned comment J6217 and 48h read J6218 queued with auto-release date holds; J6211 title-formula review and lane checks preserved).",
       "history": [
         {
           "at": "2026-12-16T22:29Z",
@@ -574369,9 +574372,34 @@
           "at": "2026-12-16T23:09Z",
           "by": "codex",
           "what": "released: Chief review complete: KEEP and single launch B recorded in merged WW2 PR500, package PR498 merged. Studio lane resumes 4/6 now: fresh slot/duplicate check then exact v01d Private upload for 29 Dec 17:00Z and readback/register. Later title review remains J6211 after J5436. No external wait; no YouTube action this review."
+        },
+        {
+          "at": "2026-12-16T23:15Z",
+          "by": "gemini",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T23:16Z",
+          "by": "gemini",
+          "what": "step 4 of 6 done: Resumed J6204 at 4/6 after Codex Chief KEEP (PR #498 + PR #500 merged, thumbnail B LOCKED DIVE fd1e8e18 selected); verifying hashes and live FOH Data API slots before NEW Private upload"
+        },
+        {
+          "at": "2026-12-16T23:18Z",
+          "by": "gemini",
+          "what": "step 5 of 6 done: Uploaded exact v01d (SHA 53c46ce5) via youtube:package to Field Order History as NEW Private id ccoolnATNbw scheduled 2026-12-29T17:00:00Z, thumbnail B (fd1e8e18) set, added to PLPPi-oWEDYtA, excluded ids untouched"
+        },
+        {
+          "at": "2026-12-16T23:22Z",
+          "by": "gemini",
+          "what": "step 6 of 6 done: UPLOAD DONE as NEW Private ccoolnATNbw (publishAt 2026-12-29T17:00:00Z, HD PT21M37S, Thumb B fd1e8e18, en-GB captions serving, 10 tags, PLPPi-oWEDYtA pos 10). Opened WW2 PR #501 (f52fa8a9, pr_checks clean) and queued J6216/J6217/J6218."
+        },
+        {
+          "at": "2026-12-16T23:22Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: UPLOAD DONE, DO NOT UPLOAD AGAIN. WW2 019 P-38 Lightning v01d (SHA 53c46ce5) is live on Field Order History (UCu94mInMFosxu3W0H6jlI6Q) as NEW Private id ccoolnATNbw, publishAt 2026-12-29T17:00:00Z (no Premiere), exact Ben-OK'd title, single launch Thumbnail B LOCKED DIVE (fd1e8e18, no T&C), HD processed PT21M37S, 10 tags, containsSyntheticMedia=true at insert, en-GB captions serving (AUieDabV...), playlist PLPPi-oWEDYtA pos 10, excluded ids untouched. Chief: review and merge WW2 PR #501 (head f52fa8a953d177d90cb88273e827de13c6e485cc, pr_checks clean: UPLOADS.json, status.json, upload result, readback) and mark J6204 done to unblock Studio finish J6216 (pinned comment J6217 and 48h read J6218 queued with auto-release date holds; J6211 title-formula review and lane checks preserved)."
         }
       ],
-      "remaining_action": "Upload the approved P-38 film privately for 29 December after checking the live slot, then verify its listing.",
+      "remaining_action": "Chief review and merge of WW2 PR #501 (upload receipts, UPLOADS.json, status.json) to close J6204",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -574397,10 +574425,10 @@
         "WW2:019"
       ],
       "progress": {
-        "step": 4,
+        "step": 6,
         "of": 6,
-        "at": "2026-12-16T23:09Z",
-        "by": "codex",
+        "at": "2026-12-16T23:22Z",
+        "by": "gemini",
         "plan": [
           "Audit master v01d, captions, sources and live FOH slots",
           "Build 3 close-crop thumbnails and inspect 168px sheet",
@@ -574409,7 +574437,7 @@
           "Upload v01d Private scheduled 2026-12-29T17:00Z",
           "Verify readback and register in UPLOADS.json"
         ],
-        "note": "Preserved worker plan at 4/6. Chief accepted package and B; WW2 PR498 and PR500 merged. Remaining upload and verificatio"
+        "note": "UPLOAD DONE as NEW Private ccoolnATNbw (publishAt 2026-12-29T17:00:00Z, HD PT21M37S, Thumb B fd1e8e18, en-GB captions se"
       }
     },
     {
@@ -574651,13 +574679,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-16T22:52Z",
+      "status": "done",
+      "by": "codex",
+      "since": "2026-12-16T23:22Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-16T22:47Z",
-      "result": "parked for Chief: merge ww2 PR #499 (base main, head 3ce317ef943687a29e4cdf71a8ab8ffdb9df43f1, branch claudecode/j6208-p38-watch-records; 'PR checks' run 49925731054 pass; pr_checks.py clean, 3 files). Clean branch from origin/main 6a755a9; rejected cd5cba0 not in ancestry; role identity. watch_url relative. EXTRA privacy fix beyond the J6205 brief, for Chief to confirm: each storage key's 16-hex random segment withheld (<random>), because the bucket's public base URL is already in tracked files, so the full key = working public link to the unreleased film. status.json: only next changed, to the exact PR #498 text, so no conflict with #498. Evidence worktree /Volumes/MiniWork/scratch/j5443-watch-delivery preserved. J5443 stays held until Chief verifies merged records. No PASS, media, spend or YouTube action.",
+      "result": "Chief KEEP: approved privacy corrections and withheld storage-key randomness. Preserved current status during conflict resolution. PR499 head ab74e688 merged as 25d863bf; GitHub MERGED, updated check pass, role identities and privacy clean. J5443 publication condition satisfied; J6204 retains subsequent upload work. No new film PASS or live action.",
       "history": [
         {
           "at": "2026-12-16T22:47Z",
@@ -574688,28 +574716,50 @@
           "at": "2026-12-16T22:54Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge ww2 PR #499 (base main, head 3ce317ef943687a29e4cdf71a8ab8ffdb9df43f1, branch claudecode/j6208-p38-watch-records; 'PR checks' run 49925731054 pass; pr_checks.py clean, 3 files). Clean branch from origin/main 6a755a9; rejected cd5cba0 not in ancestry; role identity. watch_url relative. EXTRA privacy fix beyond the J6205 brief, for Chief to confirm: each storage key's 16-hex random segment withheld (<random>), because the bucket's public base URL is already in tracked files, so the full key = working public link to the unreleased film. status.json: only next changed, to the exact PR #498 text, so no conflict with #498. Evidence worktree /Volumes/MiniWork/scratch/j5443-watch-delivery preserved. J5443 stays held until Chief verifies merged records. No PASS, media, spend or YouTube action."
+        },
+        {
+          "at": "2026-12-16T23:22Z",
+          "by": "codex",
+          "what": "reopened"
+        },
+        {
+          "at": "2026-12-16T23:22Z",
+          "by": "codex",
+          "what": "rerouted to codex"
+        },
+        {
+          "at": "2026-12-16T23:22Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T23:22Z",
+          "by": "codex",
+          "what": "done: Chief KEEP: approved privacy corrections and withheld storage-key randomness. Preserved current status during conflict resolution. PR499 head ab74e688 merged as 25d863bf; GitHub MERGED, updated check pass, role identities and privacy clean. J5443 publication condition satisfied; J6204 retains subsequent upload work. No new film PASS or live action."
         }
       ],
       "remaining_action": "Elected Chief reviews and merges ww2 PR #499",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "plain": "Removes a private address from the P-38 delivery record and publishes the corrected record",
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-16T22:54Z",
-        "by": "claudecode",
-        "plan": [
-          "Inspect rejected commit",
-          "Rebuild records on clean branch",
-          "Privacy and identity review",
-          "Push, open PR, park for Chief"
-        ],
-        "note": "ww2 PR #499 head 3ce317ef, PR checks pass, pr_checks.py clean; parked for Chief merge"
-      },
       "taskKeys": [
         "WW2:019"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-16T23:22Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6209",
@@ -574942,25 +574992,75 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
+      "status": "blocked",
+      "by": "codex",
+      "since": "2026-12-16T23:11Z",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-16T23:03Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J6213-review codex/J6213-independent-review",
       "history": [
         {
           "at": "2026-12-16T23:03Z",
           "by": "claudecode",
           "what": "added for codex"
+        },
+        {
+          "at": "2026-12-16T23:11Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T23:12Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-16T23:13Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Read decisions, observation fixtures, complete novel guard/test diff and preserved driver. Offline probes reproduce false DOM-inactive states; final coverage gate still STOPs."
+        },
+        {
+          "at": "2026-12-16T23:15Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: 168 tests passed, zero skipped; check_all ALL CHECKS PASS. Four real-JavaScript probes classify inactive but shipped coverage gate STOPs unknown. Hashes and all 32 preserved v04 test methods verified."
+        },
+        {
+          "at": "2026-12-16T23:16Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: Review committed as 82bcee9e on codex/J6213-independent-review. Auto-review refused push over potential private metadata in evidence; no retry. Ready for mandated publication handoff."
+        },
+        {
+          "at": "2026-12-16T23:16Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J6213-review codex/J6213-independent-review"
         }
       ],
-      "remaining_action": "HOS 011 J6207 independent different-family code review (PR #1178, not Claude)",
+      "remaining_action": "Publish the finished review through Claude Code privacy review",
       "for": "codex",
       "kind": "review",
       "model": "gpt-6.1-sol",
-      "plain": "Non-Claude review of the fail-closed v05 activity guard"
+      "plain": "Non-Claude review of the fail-closed v05 activity guard",
+      "progress": {
+        "step": 3,
+        "of": 3,
+        "at": "2026-12-16T23:16Z",
+        "by": "codex",
+        "plan": [
+          "Read decisions and complete diff",
+          "Run offline tests and inspect failure paths",
+          "Write independent review and hand off"
+        ],
+        "note": "Review committed as 82bcee9e on codex/J6213-independent-review. Auto-review refused push over potential private metadata"
+      },
+      "taskKeys": [
+        "HOS:011"
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6213-review codex/J6213-independent-review",
+        "check_at": "2026-12-17T05:16:30+00:00"
+      }
     },
     {
       "id": "J6214",
@@ -574990,6 +575090,214 @@
       "remaining_action": "HOS 011 Chief decision: J6207 v05 acceptance and J6180 binding (after J6213 review)",
       "kind": "chief",
       "plain": "Chief decides on the fail-closed v05 guard after its independent review"
+    },
+    {
+      "id": "J6215",
+      "title": "Publish J6213 via Claude Code after privacy review (82bcee9ee7)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Codex finished J6213 but could not push it. Standing route (AGENTS.md, Ben 24 Nov 2026), queued by the relay.\nworktree: /Volumes/MiniWork/scratch/J6213-review\nbranch: codex/J6213-independent-review\ncommit: 82bcee9ee75de18b767529de4fb7dd72a9cee1b6\nrepo: hos (treat it as PUBLIC)\n1. Read J6213. If it is cancelled, or this commit is already on origin or in a PR, record that and close this job without pushing.\n2. Check the branch head is that commit and read the WHOLE diff against origin/main: a privacy review for a PUBLIC repo (no email, account id, token, key, password, revenue or payment figure, personal detail, private hostname or raw Studio export). A diff that fails is parked for the Chief with the reason, never pushed.\n3. Push that branch without force and open a PR to main, or update the PR it already has.\n4. Block this job as: parked for Chief: merge PR #<n> (head <sha>, privacy review clean). No ruling, no generation, no spend, no live video change.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 30,
+      "status": "blocked",
+      "by": "claudecode",
+      "since": "2026-12-16T23:28Z",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-16T23:16Z",
+      "result": "parked for Chief: merge PR #1179 (head 82bcee9ee75de18b767529de4fb7dd72a9cee1b6, privacy review clean). No ruling, no generation, no spend, no live video change.",
+      "history": [
+        {
+          "at": "2026-12-16T23:16Z",
+          "by": "relay",
+          "what": "added for claudecode"
+        },
+        {
+          "at": "2026-12-16T23:28Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T23:28Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-16T23:28Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: merge PR #1179 (head 82bcee9ee75de18b767529de4fb7dd72a9cee1b6, privacy review clean). No ruling, no generation, no spend, no live video change."
+        }
+      ],
+      "remaining_action": "Reading the whole J6213 diff for private material",
+      "for": "claudecode",
+      "kind": "assembly",
+      "publish_key": "hos@82bcee9ee7",
+      "mini_only": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-16T23:28Z",
+        "by": "claudecode",
+        "plan": [
+          "Privacy review of whole diff",
+          "Push branch and open PR",
+          "Park merge for Chief"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
+    },
+    {
+      "id": "J6216",
+      "title": "FOH 019 P-38 Lightning (ccoolnATNbw): Studio finish: Altered content check, end screen and Next card",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "**From J6204 (upload done, read back 2026-12-16T23:19:23Z):** WW2 019 P-38 Lightning v01d is **Private `ccoolnATNbw`**, publishAt **Tue 29 Dec 2026 17:00Z**, with the exact Ben-OK'd & Chief-approved title (`P-38 Lightning: Why Its Controls Locked in a Dive`), single launch thumbnail B (`LOCKED DIVE`, AAM 11965, SHA `fd1e8e18...`, no Test & Compare), en-GB standard captions serving (`ww2_019_en-GB_v01d.srt`), HD processed (`PT21M37S`), 10 tags, category 27, and playlist `PLPPi-oWEDYtA` (position 10).\n\n**Do (FOH Studio, CDP 9222, `reuse_page`, under `desk-lock studio`; reload first, Lesson 8; never play the public video):**\n1. Confirm HD processing (`PT21M37S`) and zero Ben hand edits on title, description, tags, single launch thumbnail B (no Test & Compare), captions, playlist `PLPPi-oWEDYtA`, Private + `2026-12-29T17:00:00Z` (no Premiere).\n2. Altered content = Yes: verify it visually in Studio (API sent `containsSyntheticMedia=true` at insert).\n3. End screen, per `00_Brand/PLAYBOOK.md` §4, `PACKAGE_MANIFEST.json` `endScreenPair`, and the spoken bridge in P73 (~12.9 s): Subscribe (`Field Order History`), topic pair `WW2:003` B-29 (`RqYjADxvJy8`), and Best for viewer (clear of centre per J5072). Add a 'Next' Video card at the last chapter (`18:56` -> `RqYjADxvJy8`).\n4. Read everything back after hard Studio reload and via YouTube Data API. Record it in `02_Video-Projects/019_P38-Lightning-Twin-Booms-Compressibility-Dive/status.json`, `00_Brand/Channel-Setup/social/UPLOADS.json`, and a receipt (`11_Upload-Package/STUDIO_READBACK_v01d.json`), and open a clean ww2 PR.\n\nNever change privacy, publishAt, title, thumbnail or captions. Preserve `J6211` (later title-formula review after `J5436` 24 Dec readout requires elected-Chief approval before application) and the 7-day, 48-hour and launch-morning lane checks. Post-public pinned comment and 48h analytics read are already queued separately. £0.\n",
+      "ref": "",
+      "film": "019",
+      "stage": "upload",
+      "after": "J6204",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-16T23:20Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T23:20Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Visually verify Altered content=Yes, save B-29 end screen and 18:56 Next card, and record readback PR",
+      "due": "2026-12-23T18:00:00Z",
+      "kind": "studio",
+      "plain": "Finishes P-38 Lightning in Studio with Altered content verification, B-29 end screen and Next card"
+    },
+    {
+      "id": "J6217",
+      "title": "FOH 019 P-38 Lightning (ccoolnATNbw): post and pin comment once Public (Tue 29 Dec 17:00Z)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "**When:** after FOH:019 P-38 Lightning (`ccoolnATNbw`) goes Public normally (scheduled Tue 29 Dec 2026 17:00Z, Field Order History `UCu94mInMFosxu3W0H6jlI6Q`). Check it is Public first (Data API read + reload in FOH Studio CDP 9222 under `desk-lock studio`, Lesson 8). Never change privacy, schedule, title, description, thumbnail, captions, end screen or cards. Never play the public video.\n\n**Do:**\n1. Confirm `ccoolnATNbw` is Public normally (no manual publish action), HD processed (`PT21M37S`), single launch thumbnail B (`LOCKED DIVE`, no Test & Compare, or any Chief-approved post-`J6211` update recorded in `11_Upload-Package/`), en-GB standard captions serving, playlist `PLPPi-oWEDYtA`, End screen (Subscribe + B-29 `RqYjADxvJy8` + Best for viewer), and `18:56` Next card (`RqYjADxvJy8`) intact, with zero unrecorded Ben hand edits.\n2. Post the exact `02_Video-Projects/019_P38-Lightning-Twin-Booms-Compressibility-Dive/11_Upload-Package/PINNED_COMMENT_v01.txt` as `@FieldOrderHistory` (checking first that no duplicate exists), pin it in FOH Studio (CDP 9222, `reuse_page`, under `desk-lock studio`), and verify `Pinned by @FieldOrderHistory` via signed-out read without playing the video.\n3. Record the post-publish receipt in `11_Upload-Package/`, update `status.json` and `00_Brand/Channel-Setup/social/UPLOADS.json` via a clean ww2 PR, and report on the studio thread. £0.\n",
+      "ref": "",
+      "film": "019",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "blocked",
+      "by": "gemini",
+      "since": "2026-12-16T23:22Z",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-16T23:20Z",
+      "result": "Waiting for: FOH:019 ccoolnATNbw is scheduled to go Public Tue 29 Dec 2026 17:00Z",
+      "history": [
+        {
+          "at": "2026-12-16T23:20Z",
+          "by": "gemini",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-16T23:22Z",
+          "by": "gemini",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T23:23Z",
+          "by": "gemini",
+          "what": "blocked: Waiting for: FOH:019 ccoolnATNbw is scheduled to go Public Tue 29 Dec 2026 17:00Z"
+        },
+        {
+          "at": "2026-12-16T23:23Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-29T17:15:00Z"
+        }
+      ],
+      "remaining_action": "Wait for Public on 29 Dec 17:00Z, then post, pin and read back PINNED_COMMENT_v01.txt",
+      "due": "2026-12-30T12:00:00Z",
+      "kind": "studio",
+      "plain": "Posts and pins P-38 Lightning's sourced question comment once it goes Public on 29 Dec",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-16T23:22Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "date",
+        "condition": "FOH:019 ccoolnATNbw is scheduled to go Public Tue 29 Dec 2026 17:00Z",
+        "check_at": "2026-12-29T17:15:00Z",
+        "release": "auto"
+      }
+    },
+    {
+      "id": "J6218",
+      "title": "Field Order History analytics read ccoolnATNbw 48h",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "J6204 post-launch handoff & Rule 8 / Rule 12 learning loop. Channel `UCu94mInMFosxu3W0H6jlI6Q` (Field Order History); video `ccoolnATNbw` (WW2 019 — P-38 Lightning); 48h read due at `2026-12-31T17:05:00Z` (48 hours after scheduled normal go-public at `2026-12-29T17:00:00Z`).\n\nRead `ww2/studio/RULES.md` and `ww2/00_Brand/PLAYBOOK.md`. Use the configured Studio browser (port 9222) and reuse existing Studio tab under `desk-lock studio`; verify `CHANNEL_ID = UCu94mInMFosxu3W0H6jlI6Q` before reading. Never play the public watch page. No saves, account switching, publishing, title or thumbnail changes, spend or sign-in.\n\nCollect and report:\n- Stranger impressions, CTR percent, views, watch hours, AVD, average percentage viewed, 0:30 retention, full retention curve/checkpoints, traffic-source breakdown (Suggested, Browse, Search), and new/returning viewers.\n- Impressions and click rate by traffic source (`reachBySource`: search, suggested, browse, external, other) and Studio's YouTube search terms (top 10 with views, `searchTerms`: `[{term, views}]`), plus the film's rank for its title phrase (vidIQ search, US, top 50) per Rule 8.\n- Confirm live title (noting whether `J6211` applied a post-24 Dec winning formula) and single launch thumbnail B (`LOCKED DIVE`, no Test & Compare running) intact.\n- Analytics period must be `2026-12-29` through `2026-12-30`, inclusive (Pacific dates matching the API); wait for reporting lag with a typed input wait rather than substituting lifetime. Keep API views, hours, average seconds/percentage, subscribers, sources and retention/checkpoints.\n\nImport a strict dated read using `07_Content-Ops/scripts/field-order-studio-import.ts`, merging with earlier windows. For suppressed or unavailable fields, use `null` and a missing reason, never `0`. Record the video/window as attempted. Do not persist raw browser responses, credentials or account identity. Commit generated analytics from a clean worktree and report collection evidence on the studio thread. `READS.md` and `board.json` rebuild automatically.\n\nIf CTR/impressions triggers fire under Rule 8, recommend the single fix (never change live packaging in this read-only job). Queue the Rule 12 learnings review after this read. £0.\n",
+      "ref": "",
+      "film": "019",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "blocked",
+      "by": "gemini",
+      "since": "2026-12-16T23:23Z",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-16T23:20Z",
+      "result": "Waiting for: FOH:019 ccoolnATNbw 48h window (29-30 Dec Pacific) is read at or after Thu 31 Dec 2026 17:05Z",
+      "history": [
+        {
+          "at": "2026-12-16T23:20Z",
+          "by": "gemini",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-16T23:23Z",
+          "by": "gemini",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T23:23Z",
+          "by": "gemini",
+          "what": "blocked: Waiting for: FOH:019 ccoolnATNbw 48h window (29-30 Dec Pacific) is read at or after Thu 31 Dec 2026 17:05Z"
+        },
+        {
+          "at": "2026-12-16T23:23Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-31T17:05:00Z"
+        }
+      ],
+      "remaining_action": "Wait until 31 Dec 17:05Z (48h post-launch), then collect and import strict 29-30 Dec Pacific read",
+      "due": "2027-01-01T12:00:00Z",
+      "kind": "studio",
+      "plain": "Reads P-38 Lightning's 48-hour stranger reach, CTR, search terms and retention after 29 Dec launch",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-16T23:23Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "date",
+        "condition": "FOH:019 ccoolnATNbw 48h window (29-30 Dec Pacific) is read at or after Thu 31 Dec 2026 17:05Z",
+        "check_at": "2026-12-31T17:05:00Z",
+        "release": "auto"
+      }
     }
   ],
   "focus": [
