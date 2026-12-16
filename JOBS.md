@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6160 | mini | blocked | claudecode | – | 011 picture · assembly · HOS 011: prepare isolated J6158-S1 successor offline |  |
 | J6187 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J3739 via Claude Code after privacy review (27fd6c9cc2) |  |
 | J6188 | mini | blocked | claudecode | – | for claudecode · assembly · Sanitize J3739 publication log before Chief merge |  |
-| J6195 | mini | claimed | codex | 2026-12-16T23:45Z | 011 picture · image · HOS 011 J6158-S1 single bounded zero-credit still execution |  |
+| J6195 | mini | blocked | codex | – | 011 picture · image · HOS 011 J6158-S1 single bounded zero-credit still execution |  |
 | J6196 | mini | open (after J6195) | – | – | 011 picture · for gemini · review · HOS 011 J6158-S1 independent different-family image review |  |
 | J6197 | mini | open (after J6196) | – | – | 011 picture · chief · HOS 011 J6158-S1 separate non-producer Chief image acceptance |  |
 

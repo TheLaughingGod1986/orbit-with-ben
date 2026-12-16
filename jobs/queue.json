@@ -573610,13 +573610,13 @@
       "stage": "picture",
       "after": "J6180",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-16T21:45Z",
-      "eta": "2026-12-16T23:45Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-16T21:38Z",
-      "result": "",
+      "result": "publish via Claude Code: /private/tmp/hos-J6195 codex/J6195-execution",
       "history": [
         {
           "at": "2026-12-16T21:38Z",
@@ -573637,6 +573637,11 @@
           "at": "2026-12-16T21:48Z",
           "by": "codex",
           "what": "step 1 of 4 done: Pins and exact armed-copy hashes verified; offline dry-run and all 117 tests pass with 0 skipped. Mandatory same-lock pre-attachment active-generation check absent from pinned path; live work stopped before production browser use."
+        },
+        {
+          "at": "2026-12-16T21:49Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /private/tmp/hos-J6195 codex/J6195-execution"
         }
       ],
       "remaining_action": "Publish the preflight findings and resolve the missing active-generation guard before live execution",
@@ -573658,7 +573663,12 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "publish via Claude Code: /private/tmp/hos-J6195 codex/J6195-execution",
+        "check_at": "2026-12-17T03:49:27+00:00"
+      }
     },
     {
       "id": "J6196",
