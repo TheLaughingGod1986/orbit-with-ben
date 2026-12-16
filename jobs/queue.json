@@ -563148,9 +563148,14 @@
           "at": "2026-12-16T05:14Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Read J6072 REVIEW.md (75a70a41), J6071 REVIEW.md (75eac261), and full J6070..J6075 diff (d5973377 on main 75a70a41)"
+        },
+        {
+          "at": "2026-12-16T05:15Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Completed line-by-line audit of F1-F3 bindings, assertions, wording, typos, and diffs in J6075 d5973377"
         }
       ],
-      "remaining_action": "Audit F1-F3 bindings, wording, typo, holds, and full contents of J6075 kit",
+      "remaining_action": "Run two independent deterministic rebuilds, verify_proposal_v07.py, full file hashes, and holds audit",
       "kind": "review",
       "plain": "Independently check the corrected surgery picture notes",
       "rerouted_from": {
@@ -563162,9 +563167,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-16T05:14Z",
+        "at": "2026-12-16T05:15Z",
         "by": "gemini",
         "plan": [
           "Inspect J6072, J6071, and J6075 exact head diff",
@@ -563173,7 +563178,7 @@
           "Author J6076 review evidence PR and run check_all.sh",
           "Push PR, post HOS/OWB reports, and finish J6076"
         ],
-        "note": "Read J6072 REVIEW.md (75a70a41), J6071 REVIEW.md (75eac261), and full J6070..J6075 diff (d5973377 on main 75a70a41)"
+        "note": "Completed line-by-line audit of F1-F3 bindings, assertions, wording, typos, and diffs in J6075 d5973377"
       },
       "for": "gemini",
       "taskKeys": [
