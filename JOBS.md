@@ -115,7 +115,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6214 | any | open (after J6213) | – | – | 011 picture · chief · HOS 011 Chief decision: J6207 v05 acceptance and J6180 binding (after J6213 review) | 1178 |
 | J6215 | mini | open | – | – | for claudecode · assembly · Publish J6213 via Claude Code after privacy review (82bcee9ee7) |  |
 | J6216 | mini | open (after J6204) | – | – | 019 upload · studio · FOH 019 P-38 Lightning (ccoolnATNbw): Studio finish: Altered content check, end screen and Next card |  |
-| J6217 | mini | claimed | gemini | 2026-12-17T01:22Z | 019 upload · studio · FOH 019 P-38 Lightning (ccoolnATNbw): post and pin comment once Public (Tue 29 Dec 17:00Z) |  |
+| J6217 | mini | blocked | gemini | – | 019 upload · studio · FOH 019 P-38 Lightning (ccoolnATNbw): post and pin comment once Public (Tue 29 Dec 17:00Z) |  |
 | J6218 | mini | open | – | – | 019 upload · studio · Field Order History analytics read ccoolnATNbw 48h |  |
 
 Recently finished:
