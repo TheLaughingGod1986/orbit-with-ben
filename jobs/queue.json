@@ -1,5 +1,5 @@
 {
-  "next_id": 6129,
+  "next_id": 6130,
   "jobs": [
     {
       "id": "J0001",
@@ -565307,6 +565307,11 @@
           "at": "2026-12-16T06:02Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-16T08:15Z",
+          "by": "relay",
+          "what": "condition verification queued: J6129"
         }
       ],
       "remaining_action": "Complete the accepted dispatch fix merge and verify relay deployment",
@@ -565328,7 +565333,8 @@
       "hold": {
         "type": "dependency",
         "condition": "J6105 accepts PR 2031 at 489c3431 after independent J6104 KEEP. Safe merge stopped on concurrent main movement; automatic review rejected retry. Subsequent base review found queue-only progress and no relevant code changes. Decision committed locally at 040bdec426 on codex/j6105-decision for Claude Code publication. Elected Chief must verify merge on main and relay deployment before closing J6101; J6000/J6076 remain assigned to Gemini.",
-        "check_at": "2026-12-16T08:15:00Z"
+        "check_at": "2026-12-16T09:15:01+00:00",
+        "recheck_task": "J6129"
       },
       "escalated_at": "2026-12-16T06:02Z"
     },
@@ -567392,6 +567398,37 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J6129",
+      "title": "Verify condition for J6101",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6101: J6105 accepts PR 2031 at 489c3431 after independent J6104 KEEP. Safe merge stopped on concurrent main movement; automatic review rejected retry. Subsequent base review found queue-only progress and no relevant code changes. Decision committed locally at 040bdec426 on codex/j6105-decision for Claude Code publication. Elected Chief must verify merge on main and relay deployment before closing J6101; J6000/J6076 remain assigned to Gemini.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6101 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-16T08:15Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T08:15Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Complete the accepted dispatch fix merge and verify relay deployment",
+      "kind": "review",
+      "recheck_of": "J6101",
+      "due": "2026-12-16T09:15:01+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
