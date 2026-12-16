@@ -564585,13 +564585,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-16T01:09Z",
-      "eta": "2026-12-16T03:09Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-16T01:06Z",
-      "result": "",
+      "result": "Verified NOT MET: J5991 repair PR1127 open/unreviewed (e6affff0); superseding J5989 PR1131 open at 1e0585b7 with independent J5998 FIX A-D (PR1132 open); no explicit Chief acceptance of an exact helper/controller. J5926 hold updated via --recheck J6096, next check 2026-12-17T01:00Z. Verification only: no restart, copy, NAS write or local removal; J4659 untouched.",
       "history": [
         {
           "at": "2026-12-16T01:06Z",
@@ -564607,6 +564607,11 @@
           "at": "2026-12-16T01:09Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T01:10Z",
+          "by": "claudecode",
+          "what": "done: Verified NOT MET: J5991 repair PR1127 open/unreviewed (e6affff0); superseding J5989 PR1131 open at 1e0585b7 with independent J5998 FIX A-D (PR1132 open); no explicit Chief acceptance of an exact helper/controller. J5926 hold updated via --recheck J6096, next check 2026-12-17T01:00Z. Verification only: no restart, copy, NAS write or local removal; J4659 untouched."
         }
       ],
       "remaining_action": "Verify readiness: Wait for corrected archive checks, independent verification and explicit restart approval",
