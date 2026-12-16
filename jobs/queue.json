@@ -516326,10 +516326,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-16T18:18Z",
+      "eta": "2026-12-16T20:18Z",
       "created_by": "claude",
       "created_at": "2026-12-11T18:27Z",
       "result": "",
@@ -516343,12 +516343,25 @@
           "at": "2026-12-16T18:16Z",
           "by": "relay",
           "what": "reopened: its start time 2026-12-16T18:15:00Z has come (release-at-time hold)"
+        },
+        {
+          "at": "2026-12-16T18:18Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Wait for Public, then post, pin and read back the comment",
       "due": "2026-12-17T12:00:00Z",
       "kind": "studio",
-      "plain": "Posts and pins the Every Planet film's comment once it goes live on Wednesday"
+      "plain": "Posts and pins the Every Planet film's comment once it goes live on Wednesday",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-16T18:18Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J5527",
