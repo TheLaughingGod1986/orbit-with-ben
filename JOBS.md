@@ -106,6 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6137 | mini | blocked | codex | – | 005 upload · studio · FOH 005: dated reach and referral reassessment on 19 December | J6131,J5235,7765009145 |
 | J6138 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6154 | mini | blocked | claudecode | – | for claudecode · assembly · Relay: stop usage pacing from blocking the elected Chief's own duties (follow-up to the J6101 fix) |  |
+| J6156 | any | open | – | – | review · Verify condition for J2537 |  |
 
 Recently finished:
 
