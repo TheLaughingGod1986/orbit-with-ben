@@ -565267,9 +565267,14 @@
           "at": "2026-12-16T05:11Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T05:11Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Review the exact dispatch patch and record independent findings",
+      "remaining_action": "Reading the proposed queue fix and its notes",
       "due": "2026-12-16T07:00:00Z",
       "for": "claudecode",
       "kind": "review",
@@ -565277,11 +565282,16 @@
       "plain": "Independently checks the fix for reviews left waiting on the Mac mini",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-16T05:11Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read the change and its notes",
+          "Check the gates and claim paths",
+          "Reproduce the new test old vs new",
+          "Run related tests",
+          "Write and publish the review"
+        ]
       }
     },
     {
