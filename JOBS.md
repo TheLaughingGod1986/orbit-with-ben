@@ -108,7 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6196 | mini | open (after J6195) | – | – | 011 picture · for gemini · review · HOS 011 J6158-S1 independent different-family image review |  |
 | J6197 | mini | open (after J6196) | – | – | 011 picture · chief · HOS 011 J6158-S1 separate non-producer Chief image acceptance |  |
 | J6200 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6195 via Claude Code after privacy review (33d7fbf503) |  |
-| J6202 | mini | open | – | – | 011 picture · for codex · review · `gpt-6.1-sol` · HOS 011 J6201 independent different-family code review (PR #1174, not Claude) | 1174 |
+| J6202 | mini | claimed | codex | 2026-12-17T00:23Z | 011 picture · for codex · review · `gpt-6.1-sol` · HOS 011 J6201 independent different-family code review (PR #1174, not Claude) | 1174 |
 | J6203 | any | open (after J6202) | – | – | 011 picture · chief · HOS 011 Chief decision: J6201 publication, J6180 rebind, v04 execution eligibility | 1174 |
 
 Recently finished:
