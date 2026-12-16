@@ -565368,9 +565368,14 @@
           "at": "2026-12-16T05:16Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T05:16Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Read independent findings and decide the dispatch fix",
+      "remaining_action": "Assess the independent review and exact proposed change",
       "due": "2026-12-16T08:00:00Z",
       "kind": "chief",
       "plain": "Decides whether the reviewed dispatch fix can be merged",
@@ -565379,8 +565384,11 @@
         "of": 3,
         "at": "2026-12-16T05:16Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Assess independent review",
+          "Merge accepted change",
+          "Verify deployment and record ruling"
+        ]
       }
     }
   ],
