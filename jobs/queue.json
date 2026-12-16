@@ -574969,24 +574969,29 @@
           "at": "2026-12-16T23:13Z",
           "by": "codex",
           "what": "step 1 of 3 done: Read decisions, observation fixtures, complete novel guard/test diff and preserved driver. Offline probes reproduce false DOM-inactive states; final coverage gate still STOPs."
+        },
+        {
+          "at": "2026-12-16T23:15Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: 168 tests passed, zero skipped; check_all ALL CHECKS PASS. Four real-JavaScript probes classify inactive but shipped coverage gate STOPs unknown. Hashes and all 32 preserved v04 test methods verified."
         }
       ],
-      "remaining_action": "Verify classifier gaps and write the independent review",
+      "remaining_action": "Publish the FIX review for the separate acceptance decision",
       "for": "codex",
       "kind": "review",
       "model": "gpt-6.1-sol",
       "plain": "Non-Claude review of the fail-closed v05 activity guard",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-16T23:13Z",
+        "at": "2026-12-16T23:15Z",
         "by": "codex",
         "plan": [
           "Read decisions and complete diff",
           "Run offline tests and inspect failure paths",
           "Write independent review and hand off"
         ],
-        "note": "Read decisions, observation fixtures, complete novel guard/test diff and preserved driver. Offline probes reproduce fals"
+        "note": "168 tests passed, zero skipped; check_all ALL CHECKS PASS. Four real-JavaScript probes classify inactive but shipped cov"
       },
       "taskKeys": [
         "HOS:011"
