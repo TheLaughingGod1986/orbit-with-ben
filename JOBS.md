@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6101 | mini | blocked | codex | – | assembly · Relay: find why two open reviews pinned to Codex were never dispatched while Codex was up and the Mini idle |  |
 | J6103 | mini | open | – | – | review · Verify condition for J5819 |  |
 | J6105 | any | blocked | codex | – | chief · J6101: decide dispatch fix after independent code review |  |
-| J6106 | mini | claimed | claudecode | 2026-12-16T05:52Z | for claudecode · assembly · Publish J6105 via Claude Code after privacy review (040bdec426) |  |
+| J6106 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6105 via Claude Code after privacy review (040bdec426) |  |
 
 Recently finished:
 
