@@ -109,7 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6200 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6195 via Claude Code after privacy review (33d7fbf503) |  |
 | J6211 | mini | open (after J5436) | – | – | listing · FOH plan part two: put one title formula on the next six films |  |
 | J6212 | any | blocked | – | – | review · FOH plan part two: read the six formula films and report to Ben |  |
-| J6213 | mini | blocked | codex | – | 011 picture · for codex · review · `gpt-6.1-sol` · HOS 011 J6207 independent different-family code review (PR #1178, not Claude) | 1178 |
+| J6213 | mini | open | – | – | 011 picture · for codex · review · `gpt-6.1-sol` · HOS 011 J6207 independent different-family code review (PR #1178, not Claude) | 1178 |
 | J6214 | any | open (after J6213) | – | – | 011 picture · chief · HOS 011 Chief decision: J6207 v05 acceptance and J6180 binding (after J6213 review) | 1178 |
 | J6216 | mini | claimed | gemini | 2026-12-17T01:37Z | 019 upload · studio · FOH 019 P-38 Lightning (ccoolnATNbw): Studio finish: Altered content check, end screen and Next card |  |
 | J6217 | mini | blocked | gemini | – | 019 upload · studio · FOH 019 P-38 Lightning (ccoolnATNbw): post and pin comment once Public (Tue 29 Dec 17:00Z) |  |
