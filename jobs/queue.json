@@ -568897,9 +568897,14 @@
           "at": "2026-12-16T12:15Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T12:16Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Confirmed non-producer independence (J6145 done by claudecode); fetching PR #2015 head 464a6b8c and PR #2032 head bad76140"
         }
       ],
-      "remaining_action": "Independently check the repaired shot and recommend accept or fix",
+      "remaining_action": "Inspecting J6000 review (PR #2032) and J6145 exact head 464a6b8c on PR #2015",
       "for": "gemini",
       "kind": "review",
       "required_capabilities": [
@@ -568908,12 +568913,21 @@
       "plain": "Check the repaired telescope credit in motion and at phone size",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-16T12:15Z",
+        "of": 5,
+        "at": "2026-12-16T12:16Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J6000 review and PR #2015 head 464a6b8c",
+          "Verify tests, digests, and invariants in fresh scratch",
+          "Render bounded R02 previews and verify moving video",
+          "Write independent REVIEW.md and open privacy-clean PR",
+          "Post studio thread report and complete J6146"
+        ],
+        "note": "Confirmed non-producer independence (J6145 done by claudecode); fetching PR #2015 head 464a6b8c and PR #2032 head bad761"
+      },
+      "taskKeys": [
+        "OWB:034"
+      ]
     },
     {
       "id": "J6147",
