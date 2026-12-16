@@ -569997,19 +569997,30 @@
           "at": "2026-12-16T16:19Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T16:21Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Resolve the preserved stopped attempt and write a separate scope decision",
+      "remaining_action": "Review the stopped surgery experiment and its accepted correction",
       "kind": "chief",
       "plain": "Decide the next safe attempt for the surgery picture",
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-16T16:19Z",
+        "at": "2026-12-16T16:21Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Review preserved attempt evidence",
+          "Decide the separate scope",
+          "Publish decision and queue follow-up"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J6159",
