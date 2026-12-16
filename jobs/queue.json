@@ -567432,9 +567432,14 @@
           "at": "2026-12-16T08:16Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T08:16Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Complete the accepted dispatch fix merge and verify relay deployment",
+      "remaining_action": "Reading J6101 history and checking PR 2031",
       "kind": "review",
       "recheck_of": "J6101",
       "due": "2026-12-16T09:15:01+00:00",
@@ -567452,8 +567457,11 @@
         "of": 3,
         "at": "2026-12-16T08:16Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J6101 history + evidence",
+          "Check PR 2031 and decision branch",
+          "Record recheck and report"
+        ]
       }
     },
     {
