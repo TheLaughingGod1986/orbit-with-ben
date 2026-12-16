@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6180 | mini | open (after J6171) | – | – | 011 picture · chief · HOS 011: decide explicit live commission for accepted J6158-S1 wiring |  |
 | J6187 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J3739 via Claude Code after privacy review (27fd6c9cc2) |  |
 | J6188 | mini | blocked | claudecode | – | for claudecode · assembly · Sanitize J3739 publication log before Chief merge |  |
-| J6194 | mini | blocked | claudecode | – | HOS:011 picture · review · Verify condition for J6180 (independent post-J6191 receipt and locked predecessor check) | https://github.com/TheLaughingGod1986/history-of-science/pull/1170 |
+| J6194 | mini | open (after J6191) | – | – | HOS:011 picture · review · Verify condition for J6180 (independent post-J6191 receipt and locked predecessor check) | https://github.com/TheLaughingGod1986/history-of-science/pull/1170 |
 
 Recently finished:
 

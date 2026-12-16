@@ -573467,13 +573467,13 @@
       "stage": "picture",
       "after": "J6191",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-16T21:18Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-16T21:16Z",
-      "result": "parked for Chief: J6180 condition MET (J6194, read-only, 21:30Z). Under the real non-blocking SharedFlowAccounting() lock (base aa1a5116): ledger c245e1ae...597a, 220,130 B, 801 ev = exact bd63b388 793-ev prefix + exactly 8 release events in J6190 order; 207 charges byte-equal, caps/films unchanged, 0 active, pending False, unposted 0, liability 0. ai_spend 10599d56...f441: 81/81 positive takes 1-to-1 (7,720 cr, 0 missing/dup/mismatch), 82 read records distinct, zero SESSION_BLOCKED nets 0. J6158-S1 v03 predecessor_check.verify (6346fc94) under the same lock: ok=True. Minor doc defect: PR1170 REPORT.md quotes wrong ai_spend sha 10599d56d7f57ef08dc8... (CROSS_CHECK.json + live = ...ef052d08...f441). wait J6180 --recheck J6194 refused (registered verifier is J6181), so hold not updated. Chief run: python3 scripts/jobs.py reopen J6180 --agent <chief> --reason \"J6194 verified J6191 reconciliation + locked predecessor check ok (HOS PR1170)\" --git; merge HOS PR1170 (checks green) after fixing or accepting the REPORT.md sha typo; then close J6194. Adapter stays disabled; J6180 commission still needed. Script ~/_desk/J6194/verify.py, output ~/_desk/J6194/private/verify_out.json.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-16T21:16Z",
@@ -573514,6 +573514,11 @@
           "at": "2026-12-16T21:30Z",
           "by": "codex",
           "what": "remaining action: Finish recording the accepted accounting check and commission follow-up"
+        },
+        {
+          "at": "2026-12-16T21:32Z",
+          "by": "codex",
+          "what": "reopened: Chief ACCEPT recorded in merged HOS PR1171 0fea2db5; J6180 condition met and parent reopened with evidence. Reopen this parked verification only to record its final disposition."
         }
       ],
       "remaining_action": "Finish recording the accepted accounting check and commission follow-up",
@@ -573528,18 +573533,6 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2026-12-16T21:22Z",
-        "by": "claudecode",
-        "plan": [
-          "Verify J6191 receipt against locked ledger",
-          "Cross-check spend export and rerun predecessor check",
-          "Record J6180 hold result"
-        ],
-        "note": "J6180 condition MET; wait --recheck J6194 refused (J6181 is the registered verification task), so parked for Chief with "
-      },
       "taskKeys": [
         "HOS:011"
       ]
