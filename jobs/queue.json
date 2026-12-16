@@ -570415,13 +570415,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-16T17:04Z",
-      "eta": "2026-12-16T19:04Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-16T17:01Z",
-      "result": "",
+      "result": "Verified UNMET: J6162 FIX merged (HOS PR #1160 dc45bdf4); J6163 remains open/unclaimed with no HOS PR/branch/review dir; HOS PR #1159 remains open draft at 9c0e7f89; no separate independent Chief acceptance or live commission exists; J6115 remains permanently STOP-held and J6116/J6117/film holds preserved. Updated J6160 wait with --recheck J6164 (type dependency, next check 2026-12-19T17:00:00Z).",
       "history": [
         {
           "at": "2026-12-16T17:01Z",
@@ -570457,6 +570457,11 @@
           "at": "2026-12-16T17:08Z",
           "by": "gemini",
           "what": "step 3 of 3 done: Recorded UNMET condition on J6160 with --recheck J6164 (type dependency, check_at 2026-12-19T17:00:00Z)"
+        },
+        {
+          "at": "2026-12-16T17:08Z",
+          "by": "gemini",
+          "what": "done: Verified UNMET: J6162 FIX merged (HOS PR #1160 dc45bdf4); J6163 remains open/unclaimed with no HOS PR/branch/review dir; HOS PR #1159 remains open draft at 9c0e7f89; no separate independent Chief acceptance or live commission exists; J6115 remains permanently STOP-held and J6116/J6117/film holds preserved. Updated J6160 wait with --recheck J6164 (type dependency, next check 2026-12-19T17:00:00Z)."
         }
       ],
       "remaining_action": "Close J6164 and post studio thread report",
