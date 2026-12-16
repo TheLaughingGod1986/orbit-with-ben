@@ -17,3 +17,5 @@ The old statement that PR #1157 is open/unreviewed is obsolete. Replace it with 
 No Flow/browser session, attachment, Create, retry, credit, NAS write, art/status change, upload or schedule change occurred. No Ben action is needed. This session demonstrated static-image perception only; audio and moving-video perception were not demonstrated and were recorded unavailable.
 
 Disk was about 8 GB free. The required guarded offload reported an existing running offload; no second copy was started.
+
+Follow-up decision queued as **J6158**, ready immediately. Automatic approval review rejected the report branch push, citing public publication of internal operational details and the required Claude Code privacy review. The complete report remains committed on `codex/J6157-readiness` in `/Volumes/MiniWork/scratch/J6157-readiness`; publication is handed to Claude Code under the standing fallback. This is not an execution blocker for Ben.
