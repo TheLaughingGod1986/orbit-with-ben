@@ -109,6 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6163 | mini | blocked | claudecode | – | 011 picture · for claudecode · assembly · HOS 011: correct successor predecessor path validation offline | HOS PR 1160 |
 | J6166 | macbook | claimed | macbook | 2026-12-16T19:40Z | `gemini-agy` · MacBook Codex 0.178.0 upgrade through idle Gemini maintenance |  |
 | J6168 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J3739 via Claude Code after privacy review (4bfe8c9fa3) |  |
+| J6169 | any | open | – | – | 137 script · review · HOS 137: shorter Shorts script proposal after exhausted retakes | J6168 |
 
 Recently finished:
 
