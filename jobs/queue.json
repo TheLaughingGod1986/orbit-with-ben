@@ -571057,22 +571057,27 @@
           "at": "2026-12-16T18:07Z",
           "by": "codex",
           "what": "step 1 of 3 done: Read the exact correction, earlier FIX, all marked test adaptations and proposed lock ordering; no existing later desk ruling found."
+        },
+        {
+          "at": "2026-12-16T18:08Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: 117/117 offline tests OK, 30/30 harness cases, all four false accepts now STOP; 27 hashes and 28 driver functions unchanged; full HOS checks PASS."
         }
       ],
-      "remaining_action": "Verify the guard independently and decide whether the offline proposal is acceptable",
+      "remaining_action": "Publish the offline acceptance and queue the separately reviewed wiring step",
       "kind": "chief",
       "plain": "Check the corrected safety guard for the anesthesia picture experiment",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-16T18:07Z",
+        "at": "2026-12-16T18:08Z",
         "by": "codex",
         "plan": [
           "Read exact correction and earlier ruling",
           "Run independent offline checks",
           "Record Chief decision and handoff"
         ],
-        "note": "Read the exact correction, earlier FIX, all marked test adaptations and proposed lock ordering; no existing later desk r"
+        "note": "117/117 offline tests OK, 30/30 harness cases, all four false accepts now STOP; 27 hashes and 28 driver functions unchan"
       },
       "taskKeys": [
         "HOS:011"
