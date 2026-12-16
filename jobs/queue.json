@@ -347741,6 +347741,11 @@
           "at": "2026-12-16T20:02Z",
           "by": "relay",
           "what": "condition verification queued: J6185"
+        },
+        {
+          "at": "2026-12-16T20:03Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-16T22:15:00Z"
         }
       ],
       "remaining_action": "Publish committed voice evidence through Claude Code, then Gemini listens",
@@ -347768,10 +347773,12 @@
       ],
       "for": "codex",
       "hold": {
-        "type": "dependency",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/codex-J3739-v03 codex/J3739-shorts-v03",
-        "check_at": "2026-12-16T21:02:06+00:00",
-        "recheck_task": "J6185"
+        "type": "input",
+        "condition": "NOT MET (claudecode J6185, 16 Dec 20:06Z): publish via Claude Code of /Volumes/MiniWork/scratch/codex-J3739-v03 branch codex/J3739-shorts-v03 (commit 27fd6c9c, Shorts v03 VO takes for review). git ls-remote in HOS shows no codex/J3739-shorts-v03 on origin (only -hos137-vo and -shorts-v02), no HOS PR for it, and the paired publish job J6187 is open and unclaimed. Met when J6187 has pushed the branch and opened the HOS PR. Paid takes already made (448 chars): DO NOT RECORD AGAIN.",
+        "check_at": "2026-12-16T22:15:00Z",
+        "last_recheck": "J6185",
+        "checked_at": "2026-12-16T20:03:57+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
