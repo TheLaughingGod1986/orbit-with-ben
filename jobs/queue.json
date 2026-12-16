@@ -1,5 +1,5 @@
 {
-  "next_id": 6185,
+  "next_id": 6187,
   "jobs": [
     {
       "id": "J0001",
@@ -347736,6 +347736,11 @@
           "at": "2026-12-16T20:00Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/codex-J3739-v03 codex/J3739-shorts-v03"
+        },
+        {
+          "at": "2026-12-16T20:02Z",
+          "by": "relay",
+          "what": "condition verification queued: J6185"
         }
       ],
       "remaining_action": "Publish committed voice evidence through Claude Code, then Gemini listens",
@@ -347765,7 +347770,8 @@
       "hold": {
         "type": "dependency",
         "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/codex-J3739-v03 codex/J3739-shorts-v03",
-        "check_at": "2026-12-17T02:00:06+00:00"
+        "check_at": "2026-12-16T21:02:06+00:00",
+        "recheck_task": "J6185"
       }
     },
     {
@@ -561353,6 +561359,11 @@
           "at": "2026-12-16T13:37Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-16T20:00:00Z"
+        },
+        {
+          "at": "2026-12-16T20:02Z",
+          "by": "relay",
+          "what": "condition verification queued: J6186"
         }
       ],
       "remaining_action": "Await the replacement still, independent review and separate Chief image acceptance",
@@ -561380,10 +561391,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (claudecode J6151, 16 Dec 13:37Z): no replacement still is independently accepted. J6046 v05 was FIX (J6048) and stays held. The v07 replacement J6115 is STOP-held: HOS PR #1157 scroll fix is OPEN, unmerged, and needs elected-Chief merge AND an explicit recommission. J6116 independent review and J6117 Chief acceptance are open, not started. Preserve J6044 first-attempt evidence, HOS draft 1139 at 183810a70ae8368602b28c5e2d509b72b12282b5, J5924 and all existing film and Ben-watch holds.",
-        "check_at": "2026-12-16T20:00:00Z",
+        "check_at": "2026-12-16T21:02:06+00:00",
         "last_recheck": "J6151",
         "checked_at": "2026-12-16T13:37:05+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6186"
       },
       "escalated_at": "2026-12-15T14:25Z"
     },
@@ -572678,6 +572690,69 @@
           "Return PR ref to J6177/J6183"
         ]
       }
+    },
+    {
+      "id": "J6185",
+      "title": "Verify condition for J3739",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3739: publish via Claude Code: /Volumes/MiniWork/scratch/codex-J3739-v03 codex/J3739-shorts-v03. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3739 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-16T20:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T20:02Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Publish committed voice evidence through Claude Code, then Gemini listens",
+      "kind": "review",
+      "recheck_of": "J3739",
+      "mini_only": true,
+      "due": "2026-12-16T21:02:06+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6186",
+      "title": "Verify condition for J6044",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6044: NOT MET (claudecode J6151, 16 Dec 13:37Z): no replacement still is independently accepted. J6046 v05 was FIX (J6048) and stays held. The v07 replacement J6115 is STOP-held: HOS PR #1157 scroll fix is OPEN, unmerged, and needs elected-Chief merge AND an explicit recommission. J6116 independent review and J6117 Chief acceptance are open, not started. Preserve J6044 first-attempt evidence, HOS draft 1139 at 183810a70ae8368602b28c5e2d509b72b12282b5, J5924 and all existing film and Ben-watch holds.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6044 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-16T20:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T20:02Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await the replacement still, independent review and separate Chief image acceptance",
+      "kind": "review",
+      "recheck_of": "J6044",
+      "due": "2026-12-16T21:02:06+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
