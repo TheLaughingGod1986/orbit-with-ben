@@ -570190,9 +570190,14 @@
           "at": "2026-12-16T16:37Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: J6158-S1 successor adapter ready in HOS draft PR #1159 (offline, LIVE_AUTHORIZED false; bindings only, 22 protected defs AST-identical, helper byte-identical; tests 30/11/11/15 + 23 new pass; dry run 0 browser/attachments/Creates/NAS writes; check_all PASS). Predecessor check is PROPOSED not wired (predecessor_check.py + PROPOSED_WIRING.diff). Needs separate independent elected-Chief adapter review of the diff + marked test adaptations, then explicit live commission. Producer: claudecode, Claude family."
+        },
+        {
+          "at": "2026-12-16T16:56Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-19T17:00:00Z"
         }
       ],
-      "remaining_action": "Park for independent Chief adapter review",
+      "remaining_action": "Wait for corrected offline predecessor safeguards and independent review",
       "kind": "assembly",
       "plain": "Prepare a separate surgery picture attempt without generating anything",
       "progress": {
@@ -570211,7 +570216,12 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "J6162 FIX: disabled predecessor proposal requires J6163 correction and separate independent Chief acceptance; no live commission. HOS PR 1159 remains draft; J6115 permanently STOP-held.",
+        "check_at": "2026-12-19T17:00:00Z"
+      }
     },
     {
       "id": "J6161",
