@@ -563267,9 +563267,14 @@
           "at": "2026-12-16T06:18Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T06:18Z",
+          "by": "codex",
+          "what": "step 0 of 3 done: Claimed overnight production decision; no generation authority in this job."
         }
       ],
-      "remaining_action": "Decide the corrected proposal after its independent documentation review",
+      "remaining_action": "Verify the corrected surgery picture notes and record the decision",
       "kind": "chief",
       "plain": "Decide whether the surgery picture notes are ready",
       "escalated_at": "2026-12-15T18:34Z",
@@ -563279,9 +563284,16 @@
         "of": 3,
         "at": "2026-12-16T06:18Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read exact proposal and independent review",
+          "Verify corrections and decide",
+          "Publish ruling and report"
+        ],
+        "note": "Claimed overnight production decision; no generation authority in this job."
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J6078",
