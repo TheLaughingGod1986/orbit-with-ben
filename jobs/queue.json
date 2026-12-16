@@ -1,5 +1,5 @@
 {
-  "next_id": 6191,
+  "next_id": 6192,
   "jobs": [
     {
       "id": "J0001",
@@ -573185,6 +573185,36 @@
         "HOS:011",
         "HOS:013"
       ]
+    },
+    {
+      "id": "J6191",
+      "title": "HOS shared Flow: cross-check exports and close eight exhausted reservations under J6190",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief commission from J6190 (Codex, elected acting Chief). Execute the bounded successor commission below only after J6190 is done and its ruling is merged. Use the assembly lane on the Mini, with normal fallbacks. This is a separate job, not permission for the current reviewer to execute it.\n\n# J6190 — Chief decision on the eight exhausted HOS 013 reservations\n\nCodex, elected acting Chief and non-producer reviewer, 16 December 2026.\n\n## Decision\n\nAccept J6189's accounting evidence, with the limits below. HOS PR #1168 at\n`fbb85b48d797f787487de939e3527ad48eb9368a` is merged by the role-identity local\nmerge `e47768f7d9976d60617a565a30345cbd642f0c48`. Its three required checks\n(no-desk-close, no-media, tests) were green; the complete three-file diff was\nread. The merge privacy check found zero personal matches and zero unapproved\nidentities. No production approval follows from this evidence merge.\n\nConditionally authorize exactly the eight existing `SharedFlowAccounting.release(key)`\noperations, in a separate Mini job dependent on J6190, subject to the complete\npreflight below. Do NOT execute the report's illustrative loop literally:\nvalidate every reservation before the first append, and require the exact\nsnapshot hash, rather than its allowance for unrelated later events. No new\nreconciliation API or production-guard change is authorized.\n\nThe ai_spend cross-check MUST come first in that same bounded successor job.\nA shared-ledger `posted` flag proves provider reconciliation, not a matching\nai_spend export. Closing these scopes should not conceal that remaining audit\nitem. This does not imply missing credits or a refund. Missing, duplicate or\nambiguous exports stop before any release and return a concrete finding to the\nChief; do not rewrite ai_spend or invent a matching export.\n\n## Independent evidence and limits\n\nI read J6189's body, result and history, J6180/J6181, the full PR evidence and\nsnapshot script, the accepted predecessor check, and the pinned accounting\nimplementation. The four origin jobs J2529, J3747, J3760 and J4861 remain done.\n\nA fresh non-blocking writer-locked read reproduced the exact 219,505-byte,\n793-event ledger hash\n`bd63b3880c44aed0d2bf064b78a0ee88534d30660eb9a328b86698193e7b6dae`.\nIt has pending false, liability 0 and unposted 0. The eight active scopes hold\n81 positive CHARGED+posted takes totalling 7,720 credits and one zero-amount\nSESSION_BLOCKED take. Every cap is fully used. VERIFICATION.json records the\nper-scope counts without raw ledger evidence. Private raw bytes remain on the\nMini in the J6190 private evidence directory.\n\nThe exact pinned implementation rejects a new positive intent beyond a cap,\na duplicate intent, reversal of a posted charge, and reopening a released\nreservation. Therefore these eight flags describe exhausted accounting scopes.\nThe J6189 process observations support that finding at their recorded time;\nan absent open handle or an old timestamp alone does not prove no sleeping\nrunner can resume. The execution job must refresh that evidence before acting.\nThis review did not re-hash media, certify output quality, or audit ai_spend.\n\nAn offline-only replay using the real API against a private ledger copy appended\nexactly eight release events, preserved every charge, left no active reservation,\nand retained pending false/liability 0. The live ledger was then verified\nbyte-for-byte unchanged. No browser, Flow session, generation entry point,\nCreate, production-ledger mutation or credit spend occurred.\n\n## Bounded successor commission\n\nThe queue's assembly lane executes on the Mini (Codex first, then its normal\nfallback chain), after J6190 is done and this ruling is published. Claim before\nwork and report progress linked to HOS:011,HOS:013. Limit active work to about\n20 minutes; release at a clean point if more evidence is needed.\n\n1. Read this ruling and J6189. Compare the 81 positive charged take identities,\n   amounts and supporting receipts against the canonical OWB ai_spend ledger:\n   exactly one spend export per take, distinguishing balance readings from\n   spends and resolving aliases from evidence, never totals alone. Keep the\n   zero SESSION_BLOCKED take out of positive-spend totals. Preserve all source\n   bytes and record their hashes. An unresolved mismatch means no release.\n2. Verify the origin jobs remain done and no active/resumable generation writer\n   owns any named scope. Inspect the retake8 runner as well as the three pid-file\n   runners. Do not print process command lines, credentials or raw private exports.\n   Any uncertainty or live writer stops; never kill a process or clear a lock.\n3. Pin the base module to\n   `aa1a51166be7b09e5a9a5034741a1e98438e755ba5375d28f1394fc07202d1ec`.\n   Enter one non-blocking `SharedFlowAccounting()` lock. If held, stop cleanly.\n   Under it require the exact ledger hash above and 793 events, the exact eight\n   active keys below, pending false, unposted 0, liability 0. Validate ALL rows\n   before the first write: HOS:013 ownership, active true, exact caps/counts in\n   VERIFICATION.json, used equals cap; each positive charge CHARGED and posted;\n   only the documented zero SESSION_BLOCKED exception; no unresolved charge.\n4. In that SAME locked process call release once for each key, in this order:\n   HOS013_PASS1, HOS013_R10_T3, HOS013_R58_T2, HOS013_R61_T2,\n   HOS013_R64_T2, HOS013_R65_T2, HOS013_RETAKE1, HOS013_RETAKE2.\n   These eight append-only calls are the sole authorized live ledger changes.\n5. Still under lock, require the original bytes as an unchanged prefix plus\n   exactly eight release events naming those keys, 801 total events, all charges\n   unchanged, all other reservation fields unchanged, no active reservation,\n   pending false, unposted 0 and liability 0. Save private before/after snapshots\n   and a public privacy-clean hash/count receipt, then release the lock promptly.\n   An exception or partial append is NOT rolled back or retried: preserve the\n   evidence and return the exact partial outcome to the Chief. No truncation,\n   rewrite, reset, reversal, refund or new reservation is permitted.\n6. Publish the evidence and queue one non-producer condition verification for\n   J6180 after the execution job. Do not reopen J6180 directly. That verification\n   must independently check the receipt and rerun the original predecessor check\n   under its real lock, retaining every original condition and approval. A later\n   explicit commission is still required; no adapter is armed by reconciliation.\n\n## Holds preserved\n\nJ6115 remains permanently STOP-held, with its evidence untouched. J6158-S1 stays\ndisabled. J6116/J6117 and their dependencies, criterion 6 FIX-open, all film/art/VO\nand source-window holds (266c67e0, 0.00–7.64 s), and Ben's final watch remain as\nbefore. No upload, schedule, live media action or spend is authorized. Zero\ncredits and GBP 0 used by this review. Nothing needs Ben.\n\n## Validation\n\nRepository-required local command:\n`bash 00_Brand/Channel-Setup/tools/check_all.sh`\n\nResult: **ALL CHECKS PASS**. This includes desk handoffs, privacy email ratchet,\nno-media, status board, VO checks, contract tests and package lint. Existing\ncaption warnings remain warnings. `git diff --check` is clean. This is an\naccounting decision only; it grants no film-stage PASS.\n",
+      "ref": "",
+      "film": "HOS:011",
+      "stage": "picture",
+      "after": "J6190",
+      "eta_min": 25,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-16T21:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T21:00Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Cross-checking all charged takes before any guarded reservation release",
+      "kind": "assembly",
+      "plain": "Check the recorded picture spending and close the eight exhausted reservations",
+      "mini_only": true
     }
   ],
   "focus": [

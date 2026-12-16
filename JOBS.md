@@ -106,6 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6187 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J3739 via Claude Code after privacy review (27fd6c9cc2) |  |
 | J6188 | mini | blocked | claudecode | – | for claudecode · assembly · Sanitize J3739 publication log before Chief merge |  |
 | J6190 | mini | claimed | codex | 2026-12-16T22:56Z | HOS:011 picture · chief · HOS shared Flow: Chief evidence decision on J6189 eight-reservation release (PR #1168) | https://github.com/TheLaughingGod1986/history-of-science/pull/1168 |
+| J6191 | mini | open (after J6190) | – | – | HOS:011 picture · assembly · HOS shared Flow: cross-check exports and close eight exhausted reservations under J6190 |  |
 
 Recently finished:
 
