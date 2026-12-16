@@ -490022,13 +490022,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
+      "status": "done",
+      "by": "codex",
       "since": "2026-12-16T08:06Z",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-09T07:44Z",
-      "result": "parked for Chief: review and merge OWB PR #2038 (9-15 Dec post-swap 7d read for FOH 005 aW1cF9DPcY8: 84 impr, 1.2% CTR [0/81 non-FOH], 8 stranger views, 0.8h, 6:08/41.5%; retention curve now populated; #20 inconclusive <100 impr; #39 qfc6EBStOfo 0 referrals; locked 1-7 Dec studio_read.json preserved)",
+      "result": "Accepted after J6131 corrections and verified merges OWB 2038 / FOH 497. Chief ruling 17e5898fa9 and thread 7765009145. Sparse-data read complete, no thumbnail win or pairing failure. Follow-up J6137 at 19 Dec 10:00Z; packaging, Shorts pause, J5380 and J6062 unchanged.",
       "history": [
         {
           "at": "2026-12-09T07:44Z",
@@ -490094,6 +490094,11 @@
           "at": "2026-12-16T08:27Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-16T18:00:00Z"
+        },
+        {
+          "at": "2026-12-16T09:09Z",
+          "by": "codex",
+          "what": "Chief review disposition: Accepted after J6131 corrections and verified merges OWB 2038 / FOH 497. Chief ruling 17e5898fa9 and thread 7765009145. Sparse-data read complete, no thumbnail win or pairing failure. Follow-up J6137 at 19 Dec 10:00Z; packaging, Shorts pause, J5380 and J6062 unchanged."
         }
       ],
       "remaining_action": "Correct the audience evidence through J6131, then review the revised report",
@@ -490116,11 +490121,7 @@
       "taskKeys": [
         "WW2:005"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Chief FIX 16 Dec: wait for J6131 corrected OWB PR 2038 and subsequent Chief review. Totals verified (84 impressions, 1.2% CTR); unsupported autoplay/self-view inference, missing Suggested evidence, source end-screen/card metrics and rank must be corrected. No merge or live change. J6062 retains 22 Dec retention hold; J5380 retains 19 Dec strategy review; Shorts paused.",
-        "check_at": "2026-12-16T18:00:00Z"
-      }
+      "done_ref": "17e5898fa9"
     },
     {
       "id": "J5236",
@@ -568100,8 +568101,8 @@
       "stage": "upload",
       "after": "J6131",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
+      "status": "blocked",
+      "by": "codex",
       "since": "",
       "eta": "",
       "created_by": "codex",
@@ -568112,11 +568113,22 @@
           "at": "2026-12-16T09:07Z",
           "by": "codex",
           "what": "added"
+        },
+        {
+          "at": "2026-12-16T09:09Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-19T10:00:00Z"
         }
       ],
-      "remaining_action": "Wait for completed Pacific dates, then read audience and referral evidence",
+      "remaining_action": "Read completed audience and referral data on 19 December",
       "kind": "studio",
-      "plain": "Check whether more viewers are finding St Nazaire and following its linked film"
+      "plain": "Check whether more viewers are finding St Nazaire and following its linked film",
+      "hold": {
+        "type": "date",
+        "condition": "Time is the condition: wait until 19 December 10:00Z for completed 18 December Pacific data, checking processing lag when collecting.",
+        "check_at": "2026-12-19T10:00:00Z",
+        "release": "auto"
+      }
     }
   ],
   "focus": [
