@@ -1,5 +1,5 @@
 {
-  "next_id": 6105,
+  "next_id": 6106,
   "jobs": [
     {
       "id": "J0001",
@@ -565260,6 +565260,36 @@
       "kind": "review",
       "model": "mini-claude-opus-5-5",
       "plain": "Independently checks the fix for reviews left waiting on the Mac mini"
+    },
+    {
+      "id": "J6105",
+      "title": "J6101: decide dispatch fix after independent code review",
+      "needs": "any",
+      "repo": "owb",
+      "body": "J6101 Chief ruling follow-up, dependent on independent advisory review J6104. Elected Chief only: re-read chief_relay.py status before decision. Read J6101 body/result/history, PR #2031 whole diff and investigation, and J6104 independent findings. Proposed head is 489c3431b70dd0eb70146f98e7b9dc5c28c93d39; if it moved, require review of the new diff before acceptance.\n\nCurrent ruling accepts the demonstrated soft-pacing diagnosis with historical replay limitations, but does not yet approve merge. Codex produced the patch; independent findings are a prerequisite. Chief reran 10 pacing, 35 workflow and 130 relay tests successfully on the proposed head. Assess the intentional broader scope (all explicitly pinned reviews, not only the elected Chief) and retain hard holds/capabilities/availability/priority.\n\nAfter J6104 KEEP, decide the system change. If accepted, verify same-owner non-fork PR, base main, unchanged reviewed head and green required checks; merge locally under studio role identity, never GitHub merge API, then verify PR merged on main and record the deployed relay reload/readback. Record decision on J6101 and close it only when the deliverable is on main; preserve J6000/J6076 Gemini assignments. If FIX, queue exact repairs, keep J6101 held with dependency and check time, and record why. No spend, live video changes or content approval. Complete this follow-up with the ruling, evidence and concrete disposition of J6101.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J6104",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-16T05:10Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T05:10Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Read independent findings and decide the dispatch fix",
+      "due": "2026-12-16T08:00:00Z",
+      "kind": "chief",
+      "plain": "Decides whether the reviewed dispatch fix can be merged"
     }
   ],
   "focus": [
