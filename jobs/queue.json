@@ -507991,9 +507991,14 @@
           "at": "2026-12-16T00:47Z",
           "by": "relay",
           "what": "condition verification queued: J6095"
+        },
+        {
+          "at": "2026-12-16T00:54Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-12-16T07:00:00Z"
         }
       ],
-      "remaining_action": "Run Claude cloud vidIQ title score (<=10 cr, new vs current), reconcile HOS PR #1025 conflict with merged PR #1027 (surgery_long_description_v02.txt), update BREAKOUT_TESTS_2026-12.md with scores, and get Chief merge before 14 Dec 18:00Z",
+      "remaining_action": "Run Claude cloud vidIQ title score (<=10 cr, new vs current), reconcile HOS PR #1025 conflict with merged PR #1027 (surgery_long_description_v02.txt) and current HOS main, update BREAKOUT_TESTS_2026-12.md with scores, and get Chief merge before HOS 011 upload (Thu 24 Dec air; Ben watch Tue 22 Dec 18:00)",
       "due": "2026-12-14T18:00:00Z",
       "kind": "listing",
       "plain": "Writes a story-style title for the History of Science anesthesia film, as one of the new title tests",
@@ -508020,12 +508025,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Rechecked by claudecode J5838 at 00:45Z 14 Dec: still unmet. vidIQ title score (new vs current title, <=10 cr) not recorded: main 05_Analytics/tests/BREAKOUT_TESTS_2026-12.md lines 31 and 61 still say 'pending Claude cloud (0/10 cr)'; no vidIQ/J5435 entry on OWB #1775; vidIQ MCP unavailable on Mini. HOS PR #1025 still OPEN, 1 commit, 0 reviews/comments, mergeable CONFLICTING / DIRTY against HOS main (PR #1027 description template). Note: HOS main ab38d40d moved 011 air to Thu 24 Dec. Needs: Claude cloud vidIQ run, PR #1025 rebase onto #1027 template, BREAKOUT_TESTS score update, Chief merge before 14 Dec 18:00Z due date. No live video changed.",
-        "check_at": "2026-12-16T01:47:45+00:00",
-        "last_recheck": "J5838",
-        "checked_at": "2026-12-14T00:42:34+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6095"
+        "condition": "Rechecked by macbook-2 J6095 at 00:55Z 16 Dec: still unmet. vidIQ title score (new vs current title, <=10 cr) still not recorded: OWB main 05_Analytics/tests/BREAKOUT_TESTS_2026-12.md lines 31 and 75 still say pending Claude cloud (0/10 cr); no vidIQ/J5435 score on OWB #1775 (2497 comments) or HOS #694/#180; vidIQ MCP unavailable on macbook-2/Mini (Claude cloud out of usage until 16 Dec 04:41Z). HOS PR #1025 (8f90c031) still OPEN, 1 commit, 0 reviews/comments, mergeable CONFLICTING / DIRTY against HOS main (75a70a41; PR #1027 merged surgery_long_description_v02.txt and 011 status.json air moved to Thu 24 Dec, Ben watch Tue 22 Dec 18:00, not uploaded). Needs: Claude cloud vidIQ title score run (<=10 cr), HOS PR #1025 rebase/reconciliation onto PR #1027 description template and current 011 main, BREAKOUT_TESTS_2026-12.md score update, and Chief merge before 011 upload. No live video changed.",
+        "check_at": "2026-12-16T07:00:00Z",
+        "last_recheck": "J6095",
+        "checked_at": "2026-12-16T00:54:28+00:00",
+        "checked_by": "macbook-2"
       }
     },
     {
