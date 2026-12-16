@@ -570267,13 +570267,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-16T16:52Z",
-      "eta": "2026-12-16T18:52Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-16T16:51Z",
-      "result": "",
+      "result": "Independent Chief FIX of HOS PR 1159 at 9c0e7f89. Review PR 1160 merged dc45bdf447e6c1c2f2bd1bb6a73f472c604ce5c1; 90 tests OK, HOS checks PASS, four synthetic false accepts reproduced. Offline correction J6163 queued; original J6160 remains dependency-held. No live commission or production PASS.",
       "history": [
         {
           "at": "2026-12-16T16:51Z",
@@ -570304,6 +570304,11 @@
           "at": "2026-12-16T16:57Z",
           "by": "codex",
           "what": "step 3 of 3 done: FIX decision published in HOS PR 1160 and role-identity merge pushed as dc45bdf4 after green checks; correction J6163 queued. PR 1159 remains draft, unchanged and disabled."
+        },
+        {
+          "at": "2026-12-16T16:58Z",
+          "by": "codex",
+          "what": "done: Independent Chief FIX of HOS PR 1159 at 9c0e7f89. Review PR 1160 merged dc45bdf447e6c1c2f2bd1bb6a73f472c604ce5c1; 90 tests OK, HOS checks PASS, four synthetic false accepts reproduced. Offline correction J6163 queued; original J6160 remains dependency-held. No live commission or production PASS."
         }
       ],
       "remaining_action": "Close the completed review and post its outcome",
@@ -570324,7 +570329,8 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "done_ref": "dc45bdf447e6c1c2f2bd1bb6a73f472c604ce5c1"
     },
     {
       "id": "J6163",
