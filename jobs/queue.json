@@ -572068,6 +572068,11 @@
           "at": "2026-12-16T18:58Z",
           "by": "relay",
           "what": "condition verification queued: J6181"
+        },
+        {
+          "at": "2026-12-16T19:05Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-17T06:00:00Z"
         }
       ],
       "remaining_action": "Recording the accounting hold before a later commission decision",
@@ -572089,10 +572094,12 @@
         "HOS:011"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Accepted predecessor checker fails under shared writer lock: active HOS013_PASS1, HOS013_R10_T3, HOS013_R58_T2, HOS013_R61_T2, HOS013_R64_T2, HOS013_R65_T2, HOS013_RETAKE1, HOS013_RETAKE2 reservations. Require evidence-based accounting reconciliation, then rerun locked check and complete explicit commission. Never clear merely to proceed; adapter stays disabled.",
-        "check_at": "2026-12-16T19:58:16+00:00",
-        "recheck_task": "J6181"
+        "type": "input",
+        "condition": "NOT MET at 2026-12-16T19:10Z (J6181, read-only, no lock taken): ~/_desk/state/flow/shared/account.jsonl unchanged since 2026-12-14T11:32Z (793 lines, sha256 bd63b388...); HOS013_PASS1, HOS013_RETAKE1, HOS013_RETAKE2, HOS013_R10_T3, HOS013_R58_T2, HOS013_R61_T2, HOS013_R64_T2, HOS013_R65_T2 reservations all still active, no release events, and no queued HOS013 accounting-reconciliation job. Needs evidence-based reconciliation (Chief to queue it), then the locked predecessor check rerun and explicit commission. Adapter stays disabled.",
+        "check_at": "2026-12-17T06:00:00Z",
+        "last_recheck": "J6181",
+        "checked_at": "2026-12-16T19:05:24+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
