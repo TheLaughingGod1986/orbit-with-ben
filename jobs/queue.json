@@ -1,5 +1,5 @@
 {
-  "next_id": 6122,
+  "next_id": 6124,
   "jobs": [
     {
       "id": "J0001",
@@ -321898,6 +321898,11 @@
           "at": "2026-12-15T14:59Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-15T21:00:00Z"
+        },
+        {
+          "at": "2026-12-16T07:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J6122"
         }
       ],
       "remaining_action": "Recheck floating dry docks search demand at the next weekly research before script lock or voice-over",
@@ -321908,10 +321913,11 @@
       "hold": {
         "type": "input",
         "condition": "UNVERIFIED 15 Dec 15:00Z (J6063, claudecode on Mini): still no vidIQ tool on the Mini (claude mcp list: no MCP servers; no vidIQ in Codex/Gemini config; none in this Claude session), so the weekly exact-phrase re-read could not run; Data API cannot proxy estimatedMonthlySearch. Last proven reading stays J5412 (10 Dec, PR #1868): floating dry dock, floating dry dock ww2 and ulithi each <750 estimated monthly searches, below the 10000 requirement; markets unknown. Needs a vidIQ-capable worker (J5412 was Codex). Keep WW2 007 undated and production held. All original claims fixes, viewer review and script-lock gates remain.",
-        "check_at": "2026-12-15T21:00:00Z",
+        "check_at": "2026-12-16T08:00:03+00:00",
         "last_recheck": "J6063",
         "checked_at": "2026-12-15T14:59:51+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6122"
       }
     },
     {
@@ -535394,6 +535400,11 @@
           "at": "2026-12-15T07:13Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-16T07:00:00Z"
+        },
+        {
+          "at": "2026-12-16T07:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J6123"
         }
       ],
       "remaining_action": "Read the next two complete days of Higgins Boat viewer response once reporting catches up",
@@ -535402,10 +535413,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (J6018, 15 Dec 07:20Z): completed Pacific 12-13 Dec Studio data and a daily API snapshot whose rows actually include 13 Dec. 15 Dec 06:40Z snapshot labels through=2026-12-13 but FOH channel_daily rows end 2026-12-12; direct Analytics API read at 07:18Z (day dimension, 10-14 Dec) returns 12 Dec as the last row for the channel (13 views/23 min) and for FY9D-R2ORPo (4 views/23 min); no 13 Dec row yet. 12-13 Dec FY9D sources so far: Suggested 3, Search 1. Recheck after the 16 Dec 06:40Z snapshot. Keep the historical 5-11 Dec 7d window separate.",
-        "check_at": "2026-12-16T07:00:00Z",
+        "check_at": "2026-12-16T08:00:03+00:00",
         "last_recheck": "J6018",
         "checked_at": "2026-12-15T07:13:34+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6123"
       }
     },
     {
@@ -566667,6 +566679,68 @@
         ],
         "note": "J5989 hold updated (recheck J6121, next 10:00Z); reported on thread"
       }
+    },
+    {
+      "id": "J6122",
+      "title": "Verify condition for J3481",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3481: UNVERIFIED 15 Dec 15:00Z (J6063, claudecode on Mini): still no vidIQ tool on the Mini (claude mcp list: no MCP servers; no vidIQ in Codex/Gemini config; none in this Claude session), so the weekly exact-phrase re-read could not run; Data API cannot proxy estimatedMonthlySearch. Last proven reading stays J5412 (10 Dec, PR #1868): floating dry dock, floating dry dock ww2 and ulithi each <750 estimated monthly searches, below the 10000 requirement; markets unknown. Needs a vidIQ-capable worker (J5412 was Codex). Keep WW2 007 undated and production held. All original claims fixes, viewer review and script-lock gates remain.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3481 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-16T07:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T07:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Recheck floating dry docks search demand at the next weekly research before script lock or voice-over",
+      "kind": "review",
+      "recheck_of": "J3481",
+      "due": "2026-12-14T18:00:00+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6123",
+      "title": "Verify condition for J5739",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5739: NOT MET (J6018, 15 Dec 07:20Z): completed Pacific 12-13 Dec Studio data and a daily API snapshot whose rows actually include 13 Dec. 15 Dec 06:40Z snapshot labels through=2026-12-13 but FOH channel_daily rows end 2026-12-12; direct Analytics API read at 07:18Z (day dimension, 10-14 Dec) returns 12 Dec as the last row for the channel (13 views/23 min) and for FY9D-R2ORPo (4 views/23 min); no 13 Dec row yet. 12-13 Dec FY9D sources so far: Suggested 3, Search 1. Recheck after the 16 Dec 06:40Z snapshot. Keep the historical 5-11 Dec 7d window separate.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5739 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-16T07:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T07:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Read the next two complete days of Higgins Boat viewer response once reporting catches up",
+      "kind": "review",
+      "recheck_of": "J5739",
+      "due": "2026-12-16T08:00:03+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
