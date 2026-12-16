@@ -107,12 +107,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6195 | mini | blocked | codex | – | 011 picture · image · HOS 011 J6158-S1 single bounded zero-credit still execution |  |
 | J6196 | mini | open (after J6195) | – | – | 011 picture · for gemini · review · HOS 011 J6158-S1 independent different-family image review |  |
 | J6197 | mini | open (after J6196) | – | – | 011 picture · chief · HOS 011 J6158-S1 separate non-producer Chief image acceptance |  |
-| J6198 | mini | claimed | claudecode | 2026-12-16T23:57Z | review · Verify condition for J5819 |  |
 | J6199 | mini | open | – | – | review · Verify condition for J6195 |  |
 | J6200 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6195 via Claude Code after privacy review (33d7fbf503) |  |
 
 Recently finished:
 
+- J6198 done: Verify condition for J5819 (done)
 - J6194 done: Verify condition for J6180 (independent post-J6191 receipt and locked predecessor check) (Chief ACCEPT: fresh real-lock rerun confirms exact J6191 receipt, 81 of 81 spend matches and v03 predecessor ok. J6180 reopened with evidence solely for existing explicit commission decision after J6171; adapter stays disabled and all production holds preserved. HOS PR1170 merged 8f3ab486; ruling and hash correction PR1171 merged 0fea2db5, required checks green. No spend or media action.)
 - J6193 done: Verify condition for J4505 (done)
 - J6192 done: Verify condition for J3739 (Condition NOT met (21:10Z): J6188 sanitization done, HOS PR 1167 head cee7f6b37d CI all green, but PR 1167 still OPEN/unmerged (J6187 parked for Chief merge); J6033 listen not started. J3739 kept blocked, wait recorded with --recheck J6192, next check 2026-12-17T02:00Z.)
@@ -122,4 +122,3 @@ Recently finished:
 - J6186 done: Verify condition for J6044 (done)
 - J6185 done: Verify condition for J3739 (done)
 - J6184 done: Publish completed J6177 documentary Chief ruling after privacy review (done)
-- J6183 done: HOS 137: independent Shorts lock and bounded commission after J6177 (HOS 137 Shorts v03 LOCKED by Claude, independent Chief (J6183, 16 Dec 2026), HOS main 23ce7456: 10_Shorts/SHORTS_SCRIPTS_v03.md sha256 885e4b0658dbfd95a70c13f97033838b591585576f6bca86a0930ad793b1306d. Accepted PR #1163 (head 7b1d945b, merged as evidence) with one S02 amendment: 'Spencer' restored and 'April' removed ('In nineteen eighty'), 52 syllables kept. S01 229 chars, S02 219 chars. Ruling and commission: 02_Voiceover/CHIEF_SHORTS_V03_LOCK_J6183.md. Commission: at most 2 takes per Short (take 2 only if take 1 fails), exact strings, no tags, 896 submitted characters hard ceiling counting every call; bounded over-19 s fallback applies (pauses >=0.30 s, atempo <=1.06, new file); measured take 16.0-18.6 s and total cut 16.4-19.0 s; S01 overlay 10kΩ → 1MΩ kept only if measured onsets fit (start >=2.0 s at 'one hundred', end <=9.0 s, hold 1.5-4.0 s), S02 overlay dropped. Then repaired vo_check, J6033 Gemini listen, independent Chief Shorts VO PASS (not codex, gemini or claudecode). J3739 reopened for codex.)
