@@ -571317,19 +571317,32 @@
           "at": "2026-12-16T18:39Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T18:39Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Apply the accepted safety wiring to a new disabled adapter and test it offline",
+      "remaining_action": "Reading the accepted J6158_S1_v02 proposal and wiring diff",
       "kind": "assembly",
       "plain": "Prepare the reviewed safety checks for the anesthesia picture experiment",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-16T18:39Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read accepted proposal",
+          "Build v03 wired adapter dir",
+          "Rerun suites + lock-order harness",
+          "Hashes + report + PR",
+          "Park for Chief wiring review"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J6172",
