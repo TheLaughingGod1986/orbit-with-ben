@@ -107,7 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6138 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6160 | mini | blocked | claudecode | – | 011 picture · assembly · HOS 011: prepare isolated J6158-S1 successor offline |  |
 | J6163 | mini | blocked | claudecode | – | 011 picture · for claudecode · assembly · HOS 011: correct successor predecessor path validation offline | HOS PR 1160 |
-| J6169 | mini | blocked | claudecode | – | 137 script · review · HOS 137: shorter Shorts script proposal after exhausted retakes | J6168 |
+| J6169 | mini | open | – | – | 137 script · review · HOS 137: shorter Shorts script proposal after exhausted retakes | J6168 |
 | J6170 | any | blocked | codex | – | 011 picture · chief · HOS 011: independent Chief review of corrected predecessor proposal | https://github.com/TheLaughingGod1986/history-of-science/pull/180#issuecomment-7779574421 |
 | J6171 | mini | open (after J6170) | – | – | 011 picture · assembly · HOS 011: prepare accepted successor wiring offline |  |
 | J6172 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6170 via Claude Code after privacy review (c498e300a9) |  |
