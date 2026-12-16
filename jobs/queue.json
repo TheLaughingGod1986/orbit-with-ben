@@ -572125,13 +572125,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-16T19:04Z",
-      "eta": "2026-12-16T21:04Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-16T18:58Z",
-      "result": "",
+      "result": "NOT MET: shared Flow ledger unchanged since 14 Dec 11:32Z; all 8 HOS013 reservations still active; no reconciliation job queued. J6180 hold re-recorded (--recheck J6181), next check 2026-12-17T06:00Z. Read-only; no lock, browser, credit or write outside the queue.",
       "history": [
         {
           "at": "2026-12-16T18:58Z",
@@ -572157,6 +572157,11 @@
           "at": "2026-12-16T19:05Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: Read-only ledger read 19:10Z: account.jsonl 793 lines sha bd63b388, unchanged since 2026-12-14T11:32Z; all 8 HOS013 reservations still active; no reconciliation job queued"
+        },
+        {
+          "at": "2026-12-16T19:05Z",
+          "by": "claudecode",
+          "what": "done: NOT MET: shared Flow ledger unchanged since 14 Dec 11:32Z; all 8 HOS013 reservations still active; no reconciliation job queued. J6180 hold re-recorded (--recheck J6181), next check 2026-12-17T06:00Z. Read-only; no lock, browser, credit or write outside the queue."
         }
       ],
       "remaining_action": "Recording the unmet hold on J6180",
