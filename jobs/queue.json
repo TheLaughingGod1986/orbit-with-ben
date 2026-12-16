@@ -1,5 +1,5 @@
 {
-  "next_id": 6111,
+  "next_id": 6112,
   "jobs": [
     {
       "id": "J0001",
@@ -564536,6 +564536,11 @@
           "at": "2026-12-16T00:08Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-16T06:15:00Z"
+        },
+        {
+          "at": "2026-12-16T06:20Z",
+          "by": "relay",
+          "what": "condition verification queued: J6111"
         }
       ],
       "remaining_action": "Read the dive-bomber film’s six-hour figures once FOH Studio access is restored",
@@ -564561,10 +564566,11 @@
       "hold": {
         "type": "input",
         "condition": "MET (claudecode J6094, 2026-12-16 00:10Z): the FOH Studio browser is CDP 9222, not 9224 (9224 and 9460 are HOS). 9222 is signed in with FOH active: ytcfg CHANNEL_ID UCu94mInMFosxu3W0H6jlI6Q and studio.youtube.com/video/YR4Hbvg5-iw/editor loads (title The Dive Bomber Built to Pull Out...). J6074 report also names 9222 as FOH. Read-only check, nothing changed. Chief: jobs.py reopen J6092 with a note to use CDP 9222 (brief's 9224 is wrong); the 6 h read is now late, so take it as soon as reopened.",
-        "check_at": "2026-12-16T06:15:00Z",
+        "check_at": "2026-12-16T07:20:04+00:00",
         "last_recheck": "J6094",
         "checked_at": "2026-12-16T00:08:52+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6111"
       }
     },
     {
@@ -565899,6 +565905,37 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J6111",
+      "title": "Verify condition for J6092",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6092: MET (claudecode J6094, 2026-12-16 00:10Z): the FOH Studio browser is CDP 9222, not 9224 (9224 and 9460 are HOS). 9222 is signed in with FOH active: ytcfg CHANNEL_ID UCu94mInMFosxu3W0H6jlI6Q and studio.youtube.com/video/YR4Hbvg5-iw/editor loads (title The Dive Bomber Built to Pull Out...). J6074 report also names 9222 as FOH. Read-only check, nothing changed. Chief: jobs.py reopen J6092 with a note to use CDP 9222 (brief's 9224 is wrong); the 6 h read is now late, so take it as soon as reopened.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6092 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-16T06:20Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T06:20Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Read the dive-bomber film’s six-hour figures once FOH Studio access is restored",
+      "kind": "review",
+      "recheck_of": "J6092",
+      "due": "2026-12-16T01:01:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
