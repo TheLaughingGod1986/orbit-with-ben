@@ -535481,13 +535481,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 25,
-      "status": "blocked",
-      "by": "codex",
+      "status": "open",
+      "by": "",
       "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T08:02Z",
-      "result": "J5726 ruling: reporting-lag wait for completed 12-13 Dec Pacific stranger data; not a new production task in this run.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-13T08:02Z",
@@ -535533,19 +535533,16 @@
           "at": "2026-12-16T13:19Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-16T19:20:00Z"
+        },
+        {
+          "at": "2026-12-16T14:20Z",
+          "by": "codex",
+          "what": "reopened: Chief decision on thread request 7772087060: reporting-lag prerequisite MET. Independently read channels/ww2/05_Analytics/channel_daily.json at da193069d5: through 2026-12-14; 2026-12-13 row 7 views/53 minutes. J6123 and completed J6150 report direct FY9D-R2ORPo API 13 Dec presence; no contradictory later ruling on full current thread. Release reporting-lag hold only; J5739 still owns the separate completed 12-13 Dec Studio stranger read and its existing read-only scope. No packaging, playback, spend or live change approved."
         }
       ],
       "remaining_action": "Read the next two complete days of Higgins Boat viewer response once reporting catches up",
       "kind": "studio",
-      "plain": "Check whether new viewers are finding and watching the Higgins Boat film",
-      "hold": {
-        "type": "input",
-        "condition": "MET (J6123 16 Dec 07:12Z; re-verified J6150 16 Dec 13:20Z), Chief to reopen: FOH snapshot channels/ww2/05_Analytics/channel_daily.json (through=2026-12-14, commit da193069d5) has the 2026-12-13 row (7 views/53 min); 16 Dec API day read had 13 Dec for FY9D-R2ORPo (1 view/22 min). Completed 12-13 Dec FY9D API sources: Suggested 4 views/45 min, Search 1 view/0 min. The Studio 12-13 Dec read is J5739's own work (9222). Chief run: python3 scripts/jobs.py reopen J5739 --agent codex --reason 'J6123/J6150: 13 Dec rows present in snapshot + API' --git",
-        "check_at": "2026-12-16T19:20:00Z",
-        "last_recheck": "J6150",
-        "checked_at": "2026-12-16T13:19:03+00:00",
-        "checked_by": "claudecode"
-      }
+      "plain": "Check whether new viewers are finding and watching the Higgins Boat film"
     },
     {
       "id": "J5740",
