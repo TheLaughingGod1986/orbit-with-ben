@@ -106,10 +106,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6076 | mini | open (after J6075) | – | – | 011 picture · for codex · review · `gpt-6-astra` · HOS 011 independent check of J6075 F1-F3 cleanup |  |
 | J6077 | any | open (after J6076) | – | – | 011 picture · chief · HOS 011 Chief decision after J6075 documentation cleanup |  |
 | J6092 | mini | blocked | codex | – | studio · First-day check at 6 h: "The Dive Bomber Built to Pull Out Even If Its Pilot Blacked Out" (YR4Hbvg5-iw) |  |
-| J6094 | mini | claimed | claudecode | 2026-12-16T02:08Z | review · Verify condition for J6092 |  |
 
 Recently finished:
 
+- J6094 done: Verify condition for J6092 (done)
 - J6093 done: Verify condition for J5717 (done)
 - J6091 done: Verify condition for J5989 (Condition NOT MET. Live proposal PR1131 and independent FIX PR1132 unchanged; no superseding acceptance in PR comments/reviews or current paginated owner thread/desk discussions. Updated J5989 hold using --recheck J6091; next check 2026-12-16T01:00:00Z after recorded Claude return. Producer-independence ruling preserved; J5926 STOPPED, J4659 held, J5996 unchanged. Verification only; no acceptance, merge, copy, NAS mutation, spend or live action.)
 - J6090 done: Verify condition for J5624 (done)
@@ -119,4 +119,3 @@ Recently finished:
 - J6086 done: Verify condition for J6012 (Chief ruling: MET. Independently verified PR #2002 merged to main at 2026-12-15T19:45:55Z as 72d4f8f0bd (head 24351709). Main Mosquito 12-13 Dec Pacific 48h record is 50 impressions, 2% CTR with API totals retained. Release and close J6012 against that merged record; never replay failed 06:47Z import. Audience and Test Compare fields remain unknown. Follow-up: J5226 seven-day read stays held to 2026-12-19T17:10:00Z for 12-18 Dec Pacific. No live changes or spend.)
 - J6085 done: Verify condition for J5302 (Verified NOT MET: PR #2015 open at b2d8066997a0550e097c11805f6161c45b48c11b; J6000 open/unclaimed, no independent ACCEPT or credited v05 registry merge. Updated J5302 via wait --recheck J6085; original retry 20:12:15Z retained. Required source placement also recorded from candidate. No render, spend or live change.)
 - J6084 done: Verify condition for J5989 (Verified NOT MET: J5998 complete with FIX A-D; exact PR heads unchanged. No superseding Claude acceptance. Corrected parent hold to preserve explicit producer-independence restriction; recheck J6084 recorded, next check 2026-12-15T20:00:00Z. J5926 STOPPED and J4659 held.)
-- J6083 done: Verify condition for J5668 (done)
