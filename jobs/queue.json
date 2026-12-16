@@ -567600,20 +567600,34 @@
           "at": "2026-12-16T08:29Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T08:29Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J6131; read FOH RULES.md and LEARNINGS.md; inspecting PR #2038 head 50cf8893"
         }
       ],
-      "remaining_action": "Correct the evidence and return the report for review",
+      "remaining_action": "Inspect PR #2038 files, related jobs, and Studio browser state",
       "due": "2026-12-16T18:00:00Z",
       "kind": "studio",
       "plain": "Correct the St Nazaire audience report and check where viewers came from",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-16T08:29Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect existing PR and Studio evidence",
+          "Capture Studio drill-downs and attribution",
+          "Collect Rule 8 vidIQ rank and search context",
+          "Update OWB PR #2038 and WW2 LEARNINGS PR",
+          "Verify screenshots, checks, and report to Chief"
+        ],
+        "note": "Claimed J6131; read FOH RULES.md and LEARNINGS.md; inspecting PR #2038 head 50cf8893"
+      },
+      "taskKeys": [
+        "WW2:005"
+      ]
     }
   ],
   "focus": [
