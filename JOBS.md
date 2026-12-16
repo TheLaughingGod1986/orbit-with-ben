@@ -109,6 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6137 | mini | blocked | codex | – | 005 upload · studio · FOH 005: dated reach and referral reassessment on 19 December | J6131,J5235,7765009145 |
 | J6138 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6140 | mini | blocked | claudecode | – | 011 picture · assembly · HOS 011: offline scroll restoration fix after J6132 diagnosis |  |
+| J6141 | mini | open (after J6139) | – | – | chief · J6139 evidence: resolve empty PR check rollup and merge review record |  |
 
 Recently finished:
 

@@ -1,5 +1,5 @@
 {
-  "next_id": 6141,
+  "next_id": 6142,
   "jobs": [
     {
       "id": "J0001",
@@ -568441,6 +568441,35 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J6141",
+      "title": "J6139 evidence: resolve empty PR check rollup and merge review record",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "J6139 functional work is complete: code PR 2039 merged and production 7cb9ef05 verified. Evidence-only PR 2040 remains open at a30d21960af8cf32deb7d14c68fa48a6e2ae1428. Review and merge its five jobs/reviews/J6139 files via the guarded merge route. Exact-head Rules check workflow_dispatch run 49765635617 succeeded, but GitHub PR statusCheckRollup is empty because jobs-only PRs are path-filtered. safe_pr_merge.py accepts the recorded Chief exception at the first check but unconditionally refuses the final empty rollup (STOP: final checks not green). Resolve this tooling/check-evidence mismatch without bypassing privacy, exact-head, main-base or authority gates; then merge PR 2040. No production redeploy, pairing link, user tick or Ben action is needed. Do not reopen J6139 or repeat its completed deployment. This is a concrete follow-up, not an external wait.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J6139",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-16T09:39Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T09:39Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Resolve evidence-only check reporting and merge the completed review record",
+      "kind": "chief",
+      "plain": "Files the completed phone-link fix review after checking its saved test results"
     }
   ],
   "focus": [
