@@ -565048,23 +565048,28 @@
           "at": "2026-12-16T05:00Z",
           "by": "codex",
           "what": "step 2 of 3 done: Regression fails on original code in both model variants; patched historical queue selects J6000. 143 related tests and 130 relay tests passed. Exact assignments preserved."
+        },
+        {
+          "at": "2026-12-16T05:02Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: Opened main-based PR #2031 at 489c3431b70dd0eb70146f98e7b9dc5c28c93d39; 143 related plus 130 relay tests pass, privacy/core/rules pass. Investigation records replay limits. No production assignments changed."
         }
       ],
-      "remaining_action": "Publish the tested relay fix for independent Chief review",
+      "remaining_action": "Independent Chief reviews the relay fix before merge",
       "due": "2026-12-17T18:00:00Z",
       "kind": "assembly",
       "plain": "Finds and fixes why the Mac mini sat idle while two checks were waiting for Codex",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-16T05:00Z",
+        "at": "2026-12-16T05:02Z",
         "by": "codex",
         "plan": [
           "Trace missed dispatches",
           "Fix selection and add regression test",
           "Validate and submit review"
         ],
-        "note": "Regression fails on original code in both model variants; patched historical queue selects J6000. 143 related tests and "
+        "note": "Opened main-based PR #2031 at 489c3431b70dd0eb70146f98e7b9dc5c28c93d39; 143 related plus 130 relay tests pass, privacy/c"
       }
     },
     {
