@@ -1,5 +1,5 @@
 {
-  "next_id": 6095,
+  "next_id": 6096,
   "jobs": [
     {
       "id": "J0001",
@@ -507986,6 +507986,11 @@
           "at": "2026-12-14T00:42Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-14T06:45:00Z"
+        },
+        {
+          "at": "2026-12-16T00:47Z",
+          "by": "relay",
+          "what": "condition verification queued: J6095"
         }
       ],
       "remaining_action": "Run Claude cloud vidIQ title score (<=10 cr, new vs current), reconcile HOS PR #1025 conflict with merged PR #1027 (surgery_long_description_v02.txt), update BREAKOUT_TESTS_2026-12.md with scores, and get Chief merge before 14 Dec 18:00Z",
@@ -508016,10 +508021,11 @@
       "hold": {
         "type": "input",
         "condition": "Rechecked by claudecode J5838 at 00:45Z 14 Dec: still unmet. vidIQ title score (new vs current title, <=10 cr) not recorded: main 05_Analytics/tests/BREAKOUT_TESTS_2026-12.md lines 31 and 61 still say 'pending Claude cloud (0/10 cr)'; no vidIQ/J5435 entry on OWB #1775; vidIQ MCP unavailable on Mini. HOS PR #1025 still OPEN, 1 commit, 0 reviews/comments, mergeable CONFLICTING / DIRTY against HOS main (PR #1027 description template). Note: HOS main ab38d40d moved 011 air to Thu 24 Dec. Needs: Claude cloud vidIQ run, PR #1025 rebase onto #1027 template, BREAKOUT_TESTS score update, Chief merge before 14 Dec 18:00Z due date. No live video changed.",
-        "check_at": "2026-12-14T06:45:00Z",
+        "check_at": "2026-12-16T01:47:45+00:00",
         "last_recheck": "J5838",
         "checked_at": "2026-12-14T00:42:34+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6095"
       }
     },
     {
@@ -564454,6 +564460,37 @@
         ],
         "note": "FOH Studio is open on CDP 9222: ytcfg CHANNEL_ID UCu94mInMFosxu3W0H6jlI6Q, tab on YR4Hbvg5-iw editor. 9224 = HOS (what c"
       }
+    },
+    {
+      "id": "J6095",
+      "title": "Verify condition for J5435",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5435: Rechecked by claudecode J5838 at 00:45Z 14 Dec: still unmet. vidIQ title score (new vs current title, <=10 cr) not recorded: main 05_Analytics/tests/BREAKOUT_TESTS_2026-12.md lines 31 and 61 still say 'pending Claude cloud (0/10 cr)'; no vidIQ/J5435 entry on OWB #1775; vidIQ MCP unavailable on Mini. HOS PR #1025 still OPEN, 1 commit, 0 reviews/comments, mergeable CONFLICTING / DIRTY against HOS main (PR #1027 description template). Note: HOS main ab38d40d moved 011 air to Thu 24 Dec. Needs: Claude cloud vidIQ run, PR #1025 rebase onto #1027 template, BREAKOUT_TESTS score update, Chief merge before 14 Dec 18:00Z due date. No live video changed.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5435 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-16T00:47Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T00:47Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Run Claude cloud vidIQ title score (<=10 cr, new vs current), reconcile HOS PR #1025 conflict with merged PR #1027 (surgery_long_description_v02.txt), update BREA",
+      "kind": "review",
+      "recheck_of": "J5435",
+      "due": "2026-12-14T18:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
