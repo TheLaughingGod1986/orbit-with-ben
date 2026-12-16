@@ -112,10 +112,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6117 | any | open (after J6116) | – | – | 011 picture · chief · HOS 011 P3:08b v07 separate non-producer Chief acceptance |  |
 | J6118 | mini | blocked | gemini | – | studio · Field Order History channel totals read 2026-12-16 |  |
 | J6120 | mini | open | – | – | for codex · assembly · Publish J6112 via Claude Code after privacy review (091861bc62) |  |
-| J6121 | mini | claimed | claudecode | 2026-12-16T08:53Z | review · Verify condition for J5989 |  |
 
 Recently finished:
 
+- J6121 done: Verify condition for J5989 (done)
 - J6119 done: Verify condition for J6112 (J6112 publication condition MET via J6120 (HOS PR #1150, head 091861bc, CLEAN, checks green); recorded wait --type input --recheck J6119 PART MET; UNMET: Chief merge of #1150 then done J6112.)
 - J6113 done: Verify condition for J6105 (done)
 - J6111 done: Verify condition for J6092 (done)
@@ -125,4 +125,3 @@ Recently finished:
 - J6104 done: J6101: independent advisory review of pinned-review dispatch fix (done)
 - J6103 done: Verify condition for J5819 (done)
 - J6102 done: Verify condition for J5678 (done)
-- J6100 done: Verify condition for J5792 (done)
