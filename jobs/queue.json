@@ -516348,20 +516348,33 @@
           "at": "2026-12-16T18:18Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T18:18Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J5526; inspecting 064 status and Data API privacy status"
         }
       ],
-      "remaining_action": "Wait for Public, then post, pin and read back the comment",
+      "remaining_action": "Verify 7WOH8YGkPgU privacyStatus is public via Data API",
       "due": "2026-12-17T12:00:00Z",
       "kind": "studio",
       "plain": "Posts and pins the Every Planet film's comment once it goes live on Wednesday",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-16T18:18Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check 7WOH8YGkPgU is Public",
+          "Post comment via Data API",
+          "Pin in Studio (CDP 9223) and read back",
+          "Record commentId, commit, and report"
+        ],
+        "note": "Claimed J5526; inspecting 064 status and Data API privacy status"
+      },
+      "taskKeys": [
+        "OWB:064"
+      ]
     },
     {
       "id": "J5527",
