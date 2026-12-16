@@ -570714,18 +570714,28 @@
           "at": "2026-12-16T17:40Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T17:45Z",
+          "by": "macbook",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "MacBook Codex 0.178.0 upgrade through idle Gemini maintenance",
+      "remaining_action": "Pausing MacBook worker and checking both slots and running processes",
       "model": "gemini-agy",
       "plain": "Updates the MacBook Codex tools safely while both workers are idle",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-16T17:40Z",
+        "step": 1,
+        "of": 5,
+        "at": "2026-12-16T17:45Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Pause and verify idle",
+          "Upgrade and test rollback",
+          "Smoke, policy, models, slots",
+          "Write receipt and PR",
+          "Close job and report"
+        ]
       }
     },
     {
