@@ -107,11 +107,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6138 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6160 | mini | blocked | claudecode | – | 011 picture · assembly · HOS 011: prepare isolated J6158-S1 successor offline |  |
 | J6163 | mini | blocked | claudecode | – | 011 picture · for claudecode · assembly · HOS 011: correct successor predecessor path validation offline | HOS PR 1160 |
-| J6168 | mini | claimed | codex | 2026-12-16T18:20Z | for codex · assembly · Publish J3739 via Claude Code after privacy review (4bfe8c9fa3) |  |
 | J6169 | any | open | – | – | 137 script · review · HOS 137: shorter Shorts script proposal after exhausted retakes | J6168 |
 
 Recently finished:
 
+- J6168 done: Publish J3739 via Claude Code after privacy review (4bfe8c9fa3) (Chief ruling: publication evidence accepted; HOS PR1162 merged to main at 15827356a20ff4474749112ac0277c42ff0cae40, exact head 4bfe8c9fa3, six green checks and role-identity privacy guard clean. No Shorts VO PASS. J3739 stays dependency-held for J6169 no-spend shorter-script proposal plus independent non-producer Chief lock and bounded commission; verify 2026-12-17T09:00Z. J6033 native-audio review remains required. No spend or live changes.)
 - J6167 done: First-day check at 6 h: "What Happens When Gliese 710 Passes Through the Oort Cloud?" (f17XCtUmN-g) ("What Happens When Gliese 710 Passes Through the Oort Cloud?" (f17XCtUmN-g) · Orbit With Ben · Short · went live Wed 16 Dec 11:30 London
 At 6 h: views 185 · Studio rank 8 of 10 · shown in feed about 551 (from 177 feed views) · stayed to watch 32.1% · average viewed 75.7%
 Usual for this channel: stayed to watch 33.2%, average viewed 70.5%
@@ -135,4 +135,3 @@ Do now
 - J6159 done: Publish J6157 via Claude Code after privacy review (6d5a50e0e2) (Chief ACCEPT ruling 7778228635. PR2047 exact head 6d5a50e0e2 merged on main 9bdd37e2d3103ec387e3fda24364e899c82d95ad. Full diff privacy-clean; email 8 and network 5 tests OK; empty CI expected under jobs/** path filters. J6158 already decided follow-up; J6160 offline preparation depends on it. J6115 permanent STOP, J6116/J6117 and film gates unchanged.)
 - J6158 done: HOS 011: resolve stopped experiment and decide separate recommission (Chief decision published and merged HOS PR1158 at 8efc20eca10c83ec3eece32b8e419a0f799b7bd3. J6115 exhausted invocation permanently STOP-held; immutable evidence verified, zero Create. J6160 queued for isolated disabled J6158-S1 offline preparation only, separate independent review and explicit live commission required. One Create TOTAL/zero retries/zero credits unchanged. J6116/J6117 and all film/watch holds preserved. Full local checks and GitHub checks green; desk ruling posted.)
 - J6157 done: Verify condition for J6115 (Accepted by Chief review J6159; PR2047 head 6d5a50e0e2 merged on main 9bdd37e2d3103ec387e3fda24364e899c82d95ad. Publication hold satisfied. Historical verification complete; later J6158 ruling governs permanent J6115 STOP and J6160 offline-only successor preparation. No execution or film-stage approval.)
-- J6156 done: Verify condition for J2537 (done)
