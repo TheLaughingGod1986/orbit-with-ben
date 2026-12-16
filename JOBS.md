@@ -50,7 +50,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4659 | mini | blocked | codex | – | chief · J4656 guarded failed-generation accounting apply after reviewed merge | J4656 |
 | J4678 | mini | blocked | codex | – | 064 upload · studio · OWB 064 Mercury Short: Related link and pre-air spacing verification |  |
 | J4684 | mini | blocked | codex | – | 005 upload · studio · Verify St Nazaire Meta Reel publication and AI label from Page admin |  |
-| J4690 | mini | blocked | codex | – | 064 upload · studio · J4590 follow-up: set Uranus Short Related after parent is Public |  |
+| J4690 | mini | open (after J4590) | – | – | 064 upload · studio · J4590 follow-up: set Uranus Short Related after parent is Public |  |
 | J4691 | mini | blocked | codex | – | studio · J4590 pre-air check: actual Uranus Short spacing and Buffer state |  |
 | J4760 | mini | blocked | gemini | – | studio · J4756 pre-air spacing check: Gliese 9 Dec and five later uncovered Shorts | PR #1715 |
 | J4761 | mini | blocked | gemini | – | studio · J4759 Mercury spacing: verify actual Pluto buffer by 6 January | J4759 |
