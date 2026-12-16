@@ -1,5 +1,5 @@
 {
-  "next_id": 6202,
+  "next_id": 6203,
   "jobs": [
     {
       "id": "J0001",
@@ -574032,6 +574032,36 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J6202",
+      "title": "HOS 011 J6201 independent different-family code review (PR #1174, not Claude)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent code review for J6201, by a different model family. The producer is claudecode (Claude/Anthropic), so Claude must not review it: Codex/GPT is preferred, Gemini is acceptable. HOS PR #1174, head 1fe6cfc893e6dd1333d25bdcd1f4f698ccddf9d5, directory jobs/reviews/J6158_S1_v04. OFFLINE ONLY: no production browser, attachment, Create, credit, NAS write, execution or merge.\n\nReview the whole diff and REPORT.md:\n(1) active_generation.check runs under the SAME held SharedFlowAccounting `acc`, after the project page is open and before preupload clears or attaches anything.\n(2) Every non-inactive state STOPs fail-closed and records evidence first: unknown, incomplete (in-flight work with no new completed gallery ID), ambiguous, active, failed, wrong project, ledger, and lock loss before, between and after the reads. There are no retries.\n(3) The check only reads the page. It never clicks, types, reloads or uploads.\n(4) v04 equals v03 plus only the documented insertion (strip_v04 reproduces v03 sha 5e6818a2...), the siblings are byte-identical, and the one test adaptation does not weaken anything.\n(5) Rerun all 149 tests with /opt/homebrew/bin/python3.\n(6) Check whether the DOM markers are a sound fail-closed design, given they have not been verified live.\n(7) Check the J6180 binding changes listed in REPORT.md are complete and correct.\n(8) Confirm the PR #1173 privacy review and the evidence-only publication proposal.\n\nWrite REVIEW.md (PASS/FIX with reasons) to a PR. Then hand off to the separate elected-Chief decision job. No final OK from the reviewer. J6195 stays held.\n",
+      "ref": "1174",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-16T22:08Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T22:08Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 011 J6201 independent different-family code review (PR #1174, not Claude)",
+      "kind": "review",
+      "model": "gpt-6.1-sol",
+      "plain": "Non-Claude review of the offline active-generation guard proposal"
     }
   ],
   "focus": [
