@@ -557178,16 +557178,21 @@
           "at": "2026-12-16T05:04Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Verified source sha256 78865c99, cuts sha af41681e, decl sha dd3b4194, bare 0/67 & credited 0/67 floors, all-row 710f 0 fails; found run_render credit overlay drops frames 74 and 140 (65/67 present)"
+        },
+        {
+          "at": "2026-12-16T05:07Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Watched bounded 67-frame 1080x1920 and 270x480 moving-video renders via read_file: native motion, honest observation, and phone credit legibility PASS; 79/79 tests PASS; confirmed run_render credit overlay drops frames 74 and 140 (65/67 present) -> recommending FIX"
         }
       ],
-      "remaining_action": "Rendering exact bounded 67-frame R02 moving video and phone-scale clip for direct video review",
+      "remaining_action": "Writing independent J6000 REVIEW.md and VERIFICATION.json in clean worktree",
       "for": "gemini",
       "kind": "review",
       "plain": "Checks the corrected telescope footage and credit before rendering",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-16T05:04Z",
+        "at": "2026-12-16T05:07Z",
         "by": "gemini",
         "plan": [
           "Inspect PR 2015 and ruling requirements",
@@ -557196,7 +557201,7 @@
           "Write independent review verdict and evidence",
           "Open review PR and post handoff"
         ],
-        "note": "Verified source sha256 78865c99, cuts sha af41681e, decl sha dd3b4194, bare 0/67 & credited 0/67 floors, all-row 710f 0 "
+        "note": "Watched bounded 67-frame 1080x1920 and 270x480 moving-video renders via read_file: native motion, honest observation, an"
       },
       "taskKeys": [
         "OWB:034"
