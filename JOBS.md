@@ -111,7 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6204 | mini | blocked | gemini | – | studio · Package and upload WW2 019 long v01d (P-38 Lightning: Why Its Controls Locked in a Dive) Private, 2026-12-29T17:00Z |  |
 | J6206 | mini | claimed | gemini | 2026-12-17T00:41Z | 011 picture · studio · HOS 011 observe Flow activity and virtual-gallery coverage read-only |  |
 | J6207 | mini | open (after J6206) | – | – | 011 picture · assembly · HOS 011 correct activity guard after observed coverage evidence |  |
-| J6208 | mini | open | – | – | 019 edit · for claudecode · assembly · Repair and publish P-38 watch-delivery records after privacy FIX |  |
+| J6208 | mini | claimed | claudecode | 2026-12-17T00:52Z | 019 edit · for claudecode · assembly · Repair and publish P-38 watch-delivery records after privacy FIX |  |
 
 Recently finished:
 
