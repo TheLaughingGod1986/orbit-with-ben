@@ -570893,16 +570893,28 @@
           "at": "2026-12-16T17:50Z",
           "by": "codex",
           "what": "reopened: Chief review completed: PR1162 evidence merged; J6169 follow-up queued and J3739 held. Reopen solely to record elected-Chief disposition and close publication task."
+        },
+        {
+          "at": "2026-12-16T17:50Z",
+          "by": "codex",
+          "what": "rerouted to codex: Publication worker finished; elected Chief owns only the completed merge disposition. PR1162 already merged; no further publication."
         }
       ],
       "remaining_action": "Park merge for Chief",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "publish_key": "hos@4bfe8c9fa3",
       "mini_only": true,
       "taskKeys": [
         "HOS:137"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "open",
+        "by": ""
+      }
     },
     {
       "id": "J6169",
