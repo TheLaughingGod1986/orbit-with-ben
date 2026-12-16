@@ -567727,20 +567727,33 @@
           "at": "2026-12-16T08:50Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T08:50Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Inspect the account-check failure without generating or changing anything",
+      "remaining_action": "Reading J6115_EXEC_v03 report/trace, J6127 CHIEF_DECISION, and J6112 scope",
       "kind": "studio",
       "plain": "Find why account verification stopped the surgery picture experiment",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-16T08:50Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J6115, J6127, J6112 evidence",
+          "Inspect pinned base account verification code",
+          "Check private J6115 traces and read-only Flow DOM if needed",
+          "Draft privacy-clean diagnostic report and fix/test plan",
+          "Open privacy-clean evidence PR and park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J6133",
