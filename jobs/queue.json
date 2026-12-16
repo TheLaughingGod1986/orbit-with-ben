@@ -561099,6 +561099,11 @@
           "at": "2026-12-16T11:21Z",
           "by": "relay",
           "what": "condition verification queued: J6144"
+        },
+        {
+          "at": "2026-12-16T11:28Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-16T16:30:00Z"
         }
       ],
       "remaining_action": "Wait for the v06 correction, its independent review and the Chief decision",
@@ -561125,12 +561130,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "NOT MET (claudecode J6099, 03:20Z 16 Dec): J6075 v07 F1-F3 cleanup done, but J6076 independent non-Claude check is still open and unstarted (now routed to gpt-6-astra) and J6077 Chief decision is open and not started. J6058 ruled FIX on v06, not KEEP. No Create or image acceptance authorised; any new still needs its own bounded one-attempt Chief scope. Preserve J6044/J5924 and film holds.",
-        "check_at": "2026-12-16T12:21:29+00:00",
-        "last_recheck": "J6099",
-        "checked_at": "2026-12-16T03:19:53+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6144"
+        "condition": "NOT MET (claudecode J6144, 11:35Z 16 Dec): J6076 done (gemini KEEP) and J6077 Chief KEEP of offline J6075 docs only (HOS #1149, no Create authority). J6112 commissioned one v07 zero-credit attempt as J6115, but J6115 is STOP-held (HOS #1157 scroll fix unmerged; needs Chief merge AND explicit recommission); J6116 independent review and J6117 Chief acceptance not started. J6046 v05 was FIX (J6048); J6046/J6044/J5924 stay held until a replacement still is independently reviewed and Chief-accepted. No Create or acceptance authorised; preserve all film holds.",
+        "check_at": "2026-12-16T16:30:00Z",
+        "last_recheck": "J6144",
+        "checked_at": "2026-12-16T11:28:51+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-15T14:50Z"
     },
