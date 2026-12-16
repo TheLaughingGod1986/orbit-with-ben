@@ -443513,18 +443513,30 @@
           "at": "2026-12-16T18:29Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T18:29Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "OWB 064 Short 2: set Related video to the 064 long once it is public",
+      "remaining_action": "Verify 7WOH8YGkPgU Public status and inspect local 064 records and Studio CDP 9223",
       "kind": "studio",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-16T18:29Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify 064 long Public status",
+          "Read Short EGSkSBCdQX8 in Studio & check records",
+          "Set Related video to 7WOH8YGkPgU & reload read-back",
+          "Reconcile local records if needed & report"
+        ]
+      },
+      "taskKeys": [
+        "OWB:064"
+      ]
     },
     {
       "id": "J4722",
