@@ -110,6 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6200 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6195 via Claude Code after privacy review (33d7fbf503) |  |
 | J6201 | mini | claimed | claudecode | 2026-12-17T00:03Z | 011 picture · assembly · HOS 011 resolve missing pre-attachment active-generation guard |  |
 | J6202 | mini | open | – | – | 011 picture · review · `gpt-6.1-sol` · HOS 011 J6201 independent different-family code review (PR #1174, not Claude) | 1174 |
+| J6203 | any | open (after J6202) | – | – | 011 picture · chief · HOS 011 Chief decision: J6201 publication, J6180 rebind, v04 execution eligibility | 1174 |
 
 Recently finished:
 

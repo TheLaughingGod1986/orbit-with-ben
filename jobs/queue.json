@@ -1,5 +1,5 @@
 {
-  "next_id": 6203,
+  "next_id": 6204,
   "jobs": [
     {
       "id": "J0001",
@@ -574062,6 +574062,35 @@
       "kind": "review",
       "model": "gpt-6.1-sol",
       "plain": "Non-Claude review of the offline active-generation guard proposal"
+    },
+    {
+      "id": "J6203",
+      "title": "HOS 011 Chief decision: J6201 publication, J6180 rebind, v04 execution eligibility",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Separate elected-Chief decision for J6201, made after the J6202 independent review. The producer is claudecode, and the Chief must not be the producer. HOS PR #1174 (head 1fe6cfc893e6dd1333d25bdcd1f4f698ccddf9d5, jobs/reviews/J6158_S1_v04) and HOS PR #1173 (head 33d7fbf503, J6195 evidence).\nDecide:\n(a) Whether to publish PR #1173 as evidence only, unchanged. J6201's privacy review found it clean (only example.test fixtures and a home-path convention already on main).\n(b) Whether to merge PR #1174 and revise the J6180 binding as REPORT.md lists. That means: source directory v04; driver pin 6e896958...; new active_generation.py pin 9a867d4a...; submit is the only changed definition; revoke the J6195 armed hash a470244a...; a new execution directory, not J6158_S1_EXEC; and a new checklist row for the active-generation evidence.\n(c) Whether v04 is eligible for execution, and whether a read-only live DOM observation of in-flight Flow markers (no attachments or Create) must come first.\nNeither the preparation nor any publication resumes J6195. J6115 stays permanently STOP-held, and the total ceiling of one Create, zero credits and zero retries are unchanged.\n",
+      "ref": "1174",
+      "film": "011",
+      "stage": "picture",
+      "after": "J6202",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-16T22:09Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T22:09Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 011 Chief decision: J6201 publication, J6180 rebind, v04 execution eligibility",
+      "kind": "chief",
+      "plain": "Chief rules on PR1173/PR1174 and the revised J6180 binding"
     }
   ],
   "focus": [
