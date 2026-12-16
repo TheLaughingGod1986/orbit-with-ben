@@ -568328,9 +568328,14 @@
           "at": "2026-12-16T09:33Z",
           "by": "codex",
           "what": "step 0 of 2 done: Chief review recorded separately in three review steps; production deploy already completed as 7cb9ef05."
+        },
+        {
+          "at": "2026-12-16T09:34Z",
+          "by": "codex",
+          "what": "step 1 of 2 done: Merged PR 2039 deployed to production as 7cb9ef05; both hosts pass all ten 200/noindex checks. Real Chrome executes served script without errors, with POST intercepted locally."
         }
       ],
-      "remaining_action": "Record production verification and close the phone-link fix",
+      "remaining_action": "Save verification evidence and close the phone-link fix",
       "due": "2026-12-16T18:00:00Z",
       "for": "codex",
       "kind": "assembly",
@@ -568344,15 +568349,15 @@
         "by": ""
       },
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 2,
-        "at": "2026-12-16T09:33Z",
+        "at": "2026-12-16T09:34Z",
         "by": "codex",
         "plan": [
           "Deploy approved fix",
           "Verify and record production result"
         ],
-        "note": "Chief review recorded separately in three review steps; production deploy already completed as 7cb9ef05."
+        "note": "Merged PR 2039 deployed to production as 7cb9ef05; both hosts pass all ten 200/noindex checks. Real Chrome executes serv"
       }
     },
     {
