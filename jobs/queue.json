@@ -570123,19 +570123,32 @@
           "at": "2026-12-16T16:32Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T16:32Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Build and test the isolated disabled adapter, then seek independent review",
+      "remaining_action": "Reading J6140 adapter and J6158 bindings",
       "kind": "assembly",
       "plain": "Prepare a separate surgery picture attempt without generating anything",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-16T16:32Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J6140 adapter + J6158 decision",
+          "Build J6158_S1 adapter (bindings only)",
+          "Predecessor-check spec + tests",
+          "Run tests, dry run, check_all",
+          "PR and park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
