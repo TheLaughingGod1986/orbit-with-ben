@@ -112,7 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6171 | mini | open (after J6170) | – | – | 011 picture · assembly · HOS 011: prepare accepted successor wiring offline |  |
 | J6172 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6170 via Claude Code after privacy review (c498e300a9) |  |
 | J6174 | mini | open | – | – | review · Verify condition for J4484 |  |
-| J6175 | mini | claimed | macbook-2 | 2026-12-16T20:17Z | review · Verify condition for J4678 |  |
+| J6175 | mini | blocked | macbook-2 | – | review · Verify condition for J4678 |  |
 | J6176 | mini | open | – | – | review · Verify condition for J4690 |  |
 | J6177 | mini | open | – | – | 137 script · for claudecode · review · HOS 137: correct Shorts proposal after J6169 documentary FIX | J6169 |
 | J6178 | mini | open | – | – | for claudecode · assembly · Publish J6169 via Claude Code after privacy review (e5165010c6) |  |

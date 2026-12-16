@@ -571418,13 +571418,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "macbook-2",
       "since": "2026-12-16T18:17Z",
-      "eta": "2026-12-16T20:17Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-16T18:16Z",
-      "result": "",
+      "result": "parked for Chief: J4678 public-parent condition SATISFIED (PR #2051, macbook/J6175 head 4610f0bd35, jobs/reviews/J6175/REVIEW.md); worker macbook-2 cannot release a verified hold (do_reopen requires elected Chief). Verified live 2026-12-16T18:19Z-18:20Z with zero playback across 3 signed-out endpoints: OWB 064 parent long 7WOH8YGkPgU ('Solar System Explained: Every Planet in 12 Minutes', UC_esArsDKd3GJvOkeO0DUog) is Public since 2026-12-16T18:00:05Z (watch page ytInitialPlayerResponse playabilityStatus=OK, isPrivate=false, isUnlisted=false, publishDate=2026-12-16T10:00:05-08:00; public channel Atom feed HTTP 200 top entry published 2026-12-16T18:00:05+00:00; oEmbed HTTP 200). Target Short LE2AFNPMdGQ remains Private (oEmbed HTTP 403); exact-v03 cut UAT sign-off (J3903/OWB-J3964, master sha256 538464b9addf4508), J3964 KEEP ruling (PR #1698/#1700), and J4759 spacing ruling (PR #1716) remain intact. Elected Chief action: review/merge PR #2051, reopen J4678 with this evidence so Studio worker can wire Related LE2AFNPMdGQ->7WOH8YGkPgU (retaining J4678 post-Related 2027-01-13T12:00:00Z Rule 35 spacing/Buffer input wait per J4759), and close J6175 done. £0 spend, zero playback, no YouTube/schedule mutation.",
       "history": [
         {
           "at": "2026-12-16T18:16Z",
@@ -571455,6 +571455,11 @@
           "at": "2026-12-16T18:26Z",
           "by": "macbook-2",
           "what": "step 3 of 4 done: PR #2051 opened (macbook/J6175 @ 4610f0bd35) with triple live signed-out Public verification of 7WOH8YGkPgU; checkout back on main"
+        },
+        {
+          "at": "2026-12-16T18:27Z",
+          "by": "macbook-2",
+          "what": "blocked: parked for Chief: J4678 public-parent condition SATISFIED (PR #2051, macbook/J6175 head 4610f0bd35, jobs/reviews/J6175/REVIEW.md); worker macbook-2 cannot release a verified hold (do_reopen requires elected Chief). Verified live 2026-12-16T18:19Z-18:20Z with zero playback across 3 signed-out endpoints: OWB 064 parent long 7WOH8YGkPgU ('Solar System Explained: Every Planet in 12 Minutes', UC_esArsDKd3GJvOkeO0DUog) is Public since 2026-12-16T18:00:05Z (watch page ytInitialPlayerResponse playabilityStatus=OK, isPrivate=false, isUnlisted=false, publishDate=2026-12-16T10:00:05-08:00; public channel Atom feed HTTP 200 top entry published 2026-12-16T18:00:05+00:00; oEmbed HTTP 200). Target Short LE2AFNPMdGQ remains Private (oEmbed HTTP 403); exact-v03 cut UAT sign-off (J3903/OWB-J3964, master sha256 538464b9addf4508), J3964 KEEP ruling (PR #1698/#1700), and J4759 spacing ruling (PR #1716) remain intact. Elected Chief action: review/merge PR #2051, reopen J4678 with this evidence so Studio worker can wire Related LE2AFNPMdGQ->7WOH8YGkPgU (retaining J4678 post-Related 2027-01-13T12:00:00Z Rule 35 spacing/Buffer input wait per J4759), and close J6175 done. £0 spend, zero playback, no YouTube/schedule mutation."
         }
       ],
       "remaining_action": "Park J6175 for elected Chief to release J4678 hold and post studio thread report",
