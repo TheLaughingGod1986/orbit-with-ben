@@ -109,6 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6163 | mini | blocked | claudecode | – | 011 picture · for claudecode · assembly · HOS 011: correct successor predecessor path validation offline | HOS PR 1160 |
 | J6166 | macbook | open | – | – | `gemini-agy` · MacBook Codex 0.178.0 upgrade through idle Gemini maintenance |  |
 | J6167 | mini | claimed | gemini | 2026-12-16T17:51Z | studio · First-day check at 6 h: "What Happens When Gliese 710 Passes Through the Oort Cloud?" (f17XCtUmN-g) |  |
+| J6168 | mini | open | – | – | for claudecode · assembly · Publish J3739 via Claude Code after privacy review (4bfe8c9fa3) |  |
 
 Recently finished:
 
