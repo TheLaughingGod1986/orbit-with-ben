@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6138 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6160 | mini | blocked | claudecode | – | 011 picture · assembly · HOS 011: prepare isolated J6158-S1 successor offline |  |
 | J6169 | mini | blocked | codex | – | 137 script · review · HOS 137: shorter Shorts script proposal after exhausted retakes | J6168 |
-| J6171 | mini | claimed | claudecode | 2026-12-16T20:39Z | 011 picture · assembly · HOS 011: prepare accepted successor wiring offline |  |
+| J6171 | mini | blocked | claudecode | – | 011 picture · assembly · HOS 011: prepare accepted successor wiring offline |  |
 | J6174 | mini | claimed | gemini | 2026-12-16T20:42Z | review · Verify condition for J4484 |  |
 | J6175 | mini | blocked | codex | – | review · Verify condition for J4678 |  |
 | J6176 | mini | open | – | – | review · Verify condition for J4690 |  |

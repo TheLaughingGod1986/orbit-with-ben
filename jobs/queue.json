@@ -571300,13 +571300,13 @@
       "stage": "picture",
       "after": "J6170",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-16T18:39Z",
-      "eta": "2026-12-16T20:39Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-16T18:09Z",
-      "result": "",
+      "result": "parked for Chief: separate independent wiring review of HOS PR #1165 (J6158_S1_v03 = accepted v02 PROPOSED_WIRING.diff applied exactly, wired sha 5e6818a2; 117 tests OK 0 skips; lock-order harness 30/30 on committed wired driver; check_all PASS; LIVE_AUTHORIZED False; no browser/Create/credit/NAS write). Execution still needs an explicit live commission. Producer claudecode: reviewer must not be Claude family.",
       "history": [
         {
           "at": "2026-12-16T18:09Z",
@@ -571337,6 +571337,11 @@
           "at": "2026-12-16T18:42Z",
           "by": "claudecode",
           "what": "step 4 of 5 done: HOS PR #1165: v03 = v02 + accepted diff exactly (5e6818a2), 117 tests OK 0 skips, harness 30/30, check_all PASS, LIVE_AUTHORIZED False"
+        },
+        {
+          "at": "2026-12-16T18:42Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: separate independent wiring review of HOS PR #1165 (J6158_S1_v03 = accepted v02 PROPOSED_WIRING.diff applied exactly, wired sha 5e6818a2; 117 tests OK 0 skips; lock-order harness 30/30 on committed wired driver; check_all PASS; LIVE_AUTHORIZED False; no browser/Create/credit/NAS write). Execution still needs an explicit live commission. Producer claudecode: reviewer must not be Claude family."
         }
       ],
       "remaining_action": "Parked for independent Chief wiring review of HOS PR #1165",
