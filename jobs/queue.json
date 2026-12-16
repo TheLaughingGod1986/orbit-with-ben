@@ -566715,13 +566715,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-16T07:11Z",
-      "eta": "2026-12-16T09:11Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-16T07:00Z",
-      "result": "",
+      "result": "J3481 condition still UNVERIFIED: no vidIQ tool on the Mini (no MCP servers; none in Codex/Gemini config or this session). Last proven reading J5412 (10 Dec): all keywords <750/month vs 10000 required. J3481 kept blocked; next verification 2026-12-16T13:15Z (6 h retry). Needs a vidIQ-capable worker.",
       "history": [
         {
           "at": "2026-12-16T07:00Z",
@@ -566757,6 +566757,11 @@
           "at": "2026-12-16T07:12Z",
           "by": "claudecode",
           "what": "step 2 of 3 done: Rechecked 07:13Z: claude mcp list = no MCP servers; no vidIQ in Codex/Gemini config; no vidIQ tool in this session. Demand re-read cannot run; condition unverified."
+        },
+        {
+          "at": "2026-12-16T07:12Z",
+          "by": "claudecode",
+          "what": "done: J3481 condition still UNVERIFIED: no vidIQ tool on the Mini (no MCP servers; none in Codex/Gemini config or this session). Last proven reading J5412 (10 Dec): all keywords <750/month vs 10000 required. J3481 kept blocked; next verification 2026-12-16T13:15Z (6 h retry). Needs a vidIQ-capable worker."
         }
       ],
       "remaining_action": "Record J3481 hold and finish J6122",
