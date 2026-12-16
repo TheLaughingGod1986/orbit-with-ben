@@ -1,5 +1,5 @@
 {
-  "next_id": 6206,
+  "next_id": 6207,
   "jobs": [
     {
       "id": "J0001",
@@ -574318,6 +574318,36 @@
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "ww2@cd5cba072f",
+      "mini_only": true
+    },
+    {
+      "id": "J6206",
+      "title": "HOS 011 observe Flow activity and virtual-gallery coverage read-only",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "J6203 commissions read-only Flow activity/coverage observation for HOS 011. Read jobs/reviews/J6203/DECISION.md and J6202/REVIEW.md in full. Reuse the existing Flow tab via cdp_tabs; collect bounded read-only observations under the shared writer lock, releasing promptly. Never invoke an adapter, attach/clear references, type, Create, reload an active generation, change accounts or spend. Never interfere with another writer or start generation to produce evidence. Establish actual whole-project activity/coverage semantics, mounted versus virtualized tiles, idle/in-flight markers and loaded/unloaded VIDEO states. Where no naturally occurring in-flight state is available, explicitly report NOT OBSERVED; do not infer inactivity. Keep raw DOM/account data private; publish sanitized structural fixtures, hashes and precise observed limits. No NAS/art writes or binding changes. Preserve J6195 hold, old hash revocation, J6115 permanent STOP, all pins and budgets. Finish with evidence for the dependent offline correction, not execution approval.\n",
+      "ref": "",
+      "film": "011",
+      "stage": "picture",
+      "after": "J6203",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-16T22:32Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T22:32Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Collect read-only activity and gallery coverage evidence",
+      "kind": "studio",
+      "plain": "Check how Flow shows unfinished pictures before fixing the anesthesia safety check",
       "mini_only": true
     }
   ],

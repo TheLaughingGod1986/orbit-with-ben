@@ -111,6 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6203 | any | claimed | codex | 2026-12-17T00:29Z | 011 picture · chief · HOS 011 Chief decision: J6201 publication, J6180 rebind, v04 execution eligibility | 1174 |
 | J6204 | mini | claimed | gemini | 2026-12-17T00:30Z | studio · Package and upload WW2 019 long v01d (P-38 Lightning: Why Its Controls Locked in a Dive) Private, 2026-12-29T17:00Z |  |
 | J6205 | mini | open | – | – | for claudecode · assembly · Publish J5443 via Claude Code after privacy review (cd5cba072f) |  |
+| J6206 | mini | open (after J6203) | – | – | 011 picture · studio · HOS 011 observe Flow activity and virtual-gallery coverage read-only |  |
 
 Recently finished:
 
