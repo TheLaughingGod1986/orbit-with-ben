@@ -572128,9 +572128,14 @@
           "at": "2026-12-16T19:04Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T19:04Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Recording the accounting hold before a later commission decision",
+      "remaining_action": "Reading J6180 and its hold evidence",
       "kind": "review",
       "recheck_of": "J6180",
       "due": "2026-12-16T19:58:16+00:00",
@@ -572148,8 +572153,11 @@
         "of": 3,
         "at": "2026-12-16T19:04Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J6180 + evidence",
+          "Check reservation ledger",
+          "Record recheck + finish"
+        ]
       }
     }
   ],
