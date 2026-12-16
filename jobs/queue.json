@@ -1,5 +1,5 @@
 {
-  "next_id": 6161,
+  "next_id": 6162,
   "jobs": [
     {
       "id": "J0001",
@@ -570212,6 +570212,39 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J6161",
+      "title": "GPT 6.3 hearing and watching: upgrade Codex to 0.178.0, let the probe attach media, and blind-test it",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Ben, 16 Dec 2026, in chat: \"GPT 6.3 can hear and watch now, can we add this feature\". Scoped by the Chief (claude).\nBackground: on 14 Dec J5801 refused GPT 6.3 (gpt-6.3-astra) both media capabilities on codex-cli 0.177.4. audio_input failed 2 of about 6 strict blind rounds (one word error; a silence start 0.6 s off against a 0.5 s limit). moving_video_input failed because localVideo was rejected (RPC -32600; images only). codex-cli 0.178.0 came out on npm on 15 Dec 22:19Z. Its binary now handles attached audio (localAudio; wav/mpeg/mp4/webm/ogg; \"Codex cannot attach audio at ...\"). The Chief found no localVideo string in it, so video may still mean still frames only. Also, scripts/capability_probe.py codex_runner runs Codex on its default model and attaches no media (it only says \"Open <file>\"), so the relay could never show Codex hearing even when the model can.\nDo, on the Mini, with a tested rollback (pattern J5831):\n1. Upgrade the Mini's Codex CLI to 0.178.0 and smoke-test gpt-6.1-sol and gpt-6-astra with the worker flags. The MacBook slots follow via the J5834 pattern (idle Gemini maintenance).\n2. In scripts/capability_probe.py, give codex_runner the model gpt-6.3-astra (env CODEX_PROBE_MODEL) and attach the probe's own clip the way 0.178.0 accepts. Audio goes as an attachment. Try the mp4 as an attachment; if the CLI refuses video, record that and do not substitute frames. The relay's capability stays \"moving_video_input\" only for real moving video. Add tests (mocked CLI) for the command line built, the refusal path, and that a failed attach never records a capability.\n3. Run the probe for codex at least 8 times, with fresh random clips each time, and record every result in jobs/reviews/<this job>/TRIALS.md: phrase, transcript, match, direction and colour order, and errors. Then run 3 stricter rounds on real studio audio with a known transcript (a locked Short VO with its Scribe words), timing each word or silence to 0.5 s, as J5801 did.\n4. Open a PR and park for the elected Chief. Do not edit routing CHAINS or record any capability by hand; the relay records it from its own probes once the change is merged. A grant needs audio 8/8 plus 3/3 strict; video needs 8/8 on the real mp4.\nProducer: claudecode (Codex must not judge its own blind test). No spend beyond plan usage; never top up or upgrade a plan.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-16T16:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T16:48Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Upgrade Codex, teach the probe to attach audio/video for GPT 6.3, run 8+3 blind trials, open a PR",
+      "due": "2026-12-17T18:00:00Z",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Tests whether GPT 6.3 can really listen to and watch our videos, so it can check Shorts too",
+      "mini_only": true,
+      "urgent": 4
     }
   ],
   "focus": [
