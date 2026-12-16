@@ -571155,9 +571155,14 @@
           "at": "2026-12-16T18:12Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T18:12Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Privacy-review and publish J6170's commit, then park the PR for merge",
+      "remaining_action": "Checking J6170 commit and reviewing diff",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "hos@c498e300a9",
@@ -571167,9 +571172,15 @@
         "of": 3,
         "at": "2026-12-16T18:12Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check commit not already pushed",
+          "Privacy review of diff",
+          "Push branch and open PR"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
