@@ -1,5 +1,5 @@
 {
-  "next_id": 6148,
+  "next_id": 6149,
   "jobs": [
     {
       "id": "J0001",
@@ -361898,6 +361898,11 @@
           "at": "2026-12-15T12:05Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-16T12:00:00Z"
+        },
+        {
+          "at": "2026-12-16T12:05Z",
+          "by": "relay",
+          "what": "condition verification queued: J6148"
         }
       ],
       "remaining_action": "Chief score decision: give Battle of the Bulge a 6/6 name or re-score, or shelve it",
@@ -361909,10 +361914,11 @@
       "hold": {
         "type": "input",
         "condition": "FOH 6/6 rule (Ben, 2-3 Dec): 016 Battle of the Bulge needs 6/6 by a recorded Chief score decision (rename or re-score) before any narration spend. Checked 15 Dec 12:10Z (J6039): still unmet. scripts/scorecard.py still gives WW2:016 3/6 fail (search 229,158/mo, comp 54, busy 15.6/day + big channel). scores.json commits 13-15 Dec (28b5b49, b3a2f2d, 2f0f5a9) did not touch 016; no rename or Chief score decision for 016 in OWB/WW2 git or thread since 8 Dec. Still to confirm at release: J3706 Pilot 2 7-day read + Rule-12 review, Rule 6 stranger read, NARRATION_v02 SHA 0f8afe81, live ElevenLabs balance for 18,492 chars plus retakes. Next: a Chief rename/re-score decision for 016 or a re-score reaching 6/6.",
-        "check_at": "2026-12-16T12:00:00Z",
+        "check_at": "2026-12-16T13:05:08+00:00",
         "last_recheck": "J6039",
         "checked_at": "2026-12-15T12:05:12+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6148"
       }
     },
     {
@@ -568891,6 +568897,38 @@
       "remaining_action": "Review the independent result and scope source placement and enrolment prerequisites",
       "kind": "chief",
       "plain": "Decide whether the telescope credit repair is ready for the next checks"
+    },
+    {
+      "id": "J6148",
+      "title": "Verify condition for J3870",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3870: FOH 6/6 rule (Ben, 2-3 Dec): 016 Battle of the Bulge needs 6/6 by a recorded Chief score decision (rename or re-score) before any narration spend. Checked 15 Dec 12:10Z (J6039): still unmet. scripts/scorecard.py still gives WW2:016 3/6 fail (search 229,158/mo, comp 54, busy 15.6/day + big channel). scores.json commits 13-15 Dec (28b5b49, b3a2f2d, 2f0f5a9) did not touch 016; no rename or Chief score decision for 016 in OWB/WW2 git or thread since 8 Dec. Still to confirm at release: J3706 Pilot 2 7-day read + Rule-12 review, Rule 6 stranger read, NARRATION_v02 SHA 0f8afe81, live ElevenLabs balance for 18,492 chars plus retakes. Next: a Chief rename/re-score decision for 016 or a re-score reaching 6/6.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3870 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-16T12:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T12:05Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Chief score decision: give Battle of the Bulge a 6/6 name or re-score, or shelve it",
+      "kind": "review",
+      "recheck_of": "J3870",
+      "mini_only": true,
+      "due": "2026-12-16T13:05:08+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
