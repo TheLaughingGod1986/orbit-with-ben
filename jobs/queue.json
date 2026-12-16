@@ -566502,6 +566502,11 @@
           "at": "2026-12-16T08:52Z",
           "by": "relay",
           "what": "condition verification queued: J6135"
+        },
+        {
+          "at": "2026-12-16T08:56Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-16T12:00:00Z"
         }
       ],
       "remaining_action": "Await account-check diagnosis and a separate Chief decision before any new attempt",
@@ -566524,10 +566529,12 @@
         "note": "Local evidence complete at 9cd5e634; draft HOS #1155 has preflight 4882caef. Pre-attachment account guard STOP, no retry"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "J6130 reviewed and merged HOS PR1155 at 703a64264d06054c498b31e501593823758838ef as STOP evidence only. Await J6132 bounded account-check diagnostic and a separately recorded elected-Chief correction/recommission decision. Never rerun or reset the armed execution copy; no attachments, Creates or image acceptance authorized. J6116/J6117 and criterion 6 remain held.",
-        "check_at": "2026-12-16T09:52:24+00:00",
-        "recheck_task": "J6135"
+        "type": "input",
+        "condition": "NOT MET (J6135 claudecode check 2026-12-16 08:57Z): J6132 account-check diagnostic is still claimed by gemini (step 2/5, eta 10:50Z), no evidence PR yet; no elected-Chief correction/recommission decision recorded. J6130 merged HOS PR1155 at 703a64264d06054c498b31e501593823758838ef as STOP evidence only. Never rerun or reset the armed execution copy; no attachments, Creates or image acceptance authorized. J6116/J6117 and criterion 6 remain held.",
+        "check_at": "2026-12-16T12:00:00Z",
+        "last_recheck": "J6135",
+        "checked_at": "2026-12-16T08:56:01+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
