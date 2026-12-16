@@ -1,5 +1,5 @@
 {
-  "next_id": 6151,
+  "next_id": 6152,
   "jobs": [
     {
       "id": "J0001",
@@ -560902,6 +560902,11 @@
           "at": "2026-12-15T14:25Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-16T13:33Z",
+          "by": "relay",
+          "what": "condition verification queued: J6151"
         }
       ],
       "remaining_action": "Await the replacement still, independent review and separate Chief image acceptance",
@@ -560929,10 +560934,11 @@
       "hold": {
         "type": "input",
         "condition": "J6046 replacement still is not independently accepted: producer work remains in progress, followed by independent non-producer review and separate elected-Chief image acceptance. J6045 only authorised the bounded replacement attempt. Preserve J6044 first-attempt evidence, HOS draft 1139 at 183810a70ae8368602b28c5e2d509b72b12282b5, J5924 and all existing film and Ben-watch holds.",
-        "check_at": "2026-12-16T13:30:00Z",
+        "check_at": "2026-12-16T14:33:17+00:00",
         "last_recheck": "J6047",
         "checked_at": "2026-12-15T13:43:51+00:00",
-        "checked_by": "codex"
+        "checked_by": "codex",
+        "recheck_task": "J6151"
       },
       "escalated_at": "2026-12-15T14:25Z"
     },
@@ -569285,6 +569291,37 @@
       "taskKeys": [
         "WW2:015"
       ]
+    },
+    {
+      "id": "J6151",
+      "title": "Verify condition for J6044",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6044: J6046 replacement still is not independently accepted: producer work remains in progress, followed by independent non-producer review and separate elected-Chief image acceptance. J6045 only authorised the bounded replacement attempt. Preserve J6044 first-attempt evidence, HOS draft 1139 at 183810a70ae8368602b28c5e2d509b72b12282b5, J5924 and all existing film and Ben-watch holds.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6044 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-16T13:33Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T13:33Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await the replacement still, independent review and separate Chief image acceptance",
+      "kind": "review",
+      "recheck_of": "J6044",
+      "due": "2026-12-16T14:33:17+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
