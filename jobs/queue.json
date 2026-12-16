@@ -574001,6 +574001,11 @@
           "at": "2026-12-16T21:59Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-17T03:00:00Z"
+        },
+        {
+          "at": "2026-12-16T23:00Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Wait for the missing safety check and independent review in J6201",
@@ -574028,7 +574033,8 @@
         "type": "dependency",
         "condition": "J6200 ruling: execution readiness FIX; await J6201 offline guard proposal, independent review and separate Chief publication/binding decision. PR1173 unmerged; no live execution.",
         "check_at": "2026-12-17T03:00:00Z"
-      }
+      },
+      "escalated_at": "2026-12-16T23:00Z"
     },
     {
       "id": "J6201",
