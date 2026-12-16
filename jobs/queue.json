@@ -568364,15 +568364,20 @@
           "at": "2026-12-16T09:28Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-16T09:31Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: v03 adapter built (attrib.snapshot restore_top + 3 s read-only header wait; driver AST-identical); 30+11+11 existing and 15 new tests pass"
         }
       ],
-      "remaining_action": "building the offline v03 adapter with scroll restoration",
+      "remaining_action": "write AST/config/hash evidence, dry run, run full HOS check_all, open PR",
       "kind": "assembly",
       "plain": "Fix and test the account check before the surgery picture experiment",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-16T09:28Z",
+        "at": "2026-12-16T09:31Z",
         "by": "claudecode",
         "plan": [
           "Build v03 adapter + helper",
@@ -568380,7 +568385,8 @@
           "Run 52 existing + new tests + dry run",
           "check_all + PR",
           "Park for Chief"
-        ]
+        ],
+        "note": "v03 adapter built (attrib.snapshot restore_top + 3 s read-only header wait; driver AST-identical); 30+11+11 existing and"
       },
       "taskKeys": [
         "HOS:011"
