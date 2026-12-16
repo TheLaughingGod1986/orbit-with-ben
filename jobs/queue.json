@@ -573914,9 +573914,14 @@
           "at": "2026-12-16T21:54Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge PR #1173 (head 33d7fbf503fbfe907355049f2031603b172c9a17, privacy review clean). No ruling, no generation, no spend, no live video change."
+        },
+        {
+          "at": "2026-12-16T21:59Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-17T03:00:00Z"
         }
       ],
-      "remaining_action": "Parked for Chief merge of HOS PR #1173",
+      "remaining_action": "Wait for the missing safety check and independent review in J6201",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "hos@33d7fbf503",
@@ -573936,7 +573941,12 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "J6200 ruling: execution readiness FIX; await J6201 offline guard proposal, independent review and separate Chief publication/binding decision. PR1173 unmerged; no live execution.",
+        "check_at": "2026-12-17T03:00:00Z"
+      }
     },
     {
       "id": "J6201",
