@@ -370802,6 +370802,11 @@
           "at": "2026-12-16T08:45Z",
           "by": "relay",
           "what": "condition verification queued: J6134"
+        },
+        {
+          "at": "2026-12-16T08:49Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-23T09:00:00Z"
         }
       ],
       "remaining_action": "Wait for seven consecutive clean daily studio_split checks (streak 3/7 as of 5 Dec; earliest 9 Dec) and a dated preceding-day notice, then stage the coordinated move",
@@ -370823,12 +370828,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "NOT MET (J5238, 9 Dec 08:5xZ): official studio_split streak (python3 scripts/studio_split.py --streak jobs/reviews/studio_split/history.jsonl) must read 7; it reads 0. 3-8 Dec were clean (6 days), but the 9 Dec 07:55Z daily run (commit 76d1a81f6c) recorded left=1: tests group \"test_channel_scorecard.py: 1 test\" fails in the split layout only (J5237 found it passes in the normal checkout). Earliest seventh clean day is 16 Dec if test_channel_scorecard is fixed for the split layout first and 10-16 Dec all pass (Chief: needs a fix job, else the streak stays 0). Keep production running on Orbit; no coordinator pause or activation until the seven-day clean streak and a fresh dated preceding-day notice (no earlier than 15 Dec for a 16 Dec window). J4077/PR #1448 sanitized publication done; Ben move authorization, token probe, and J3012 3/4 progress remain valid. Same finding recorded on parent J3012 by J5237.",
-        "check_at": "2026-12-16T09:45:20+00:00",
-        "last_recheck": "J5238",
-        "checked_at": "2026-12-09T08:50:46+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6134"
+        "condition": "NOT MET (J6134, 16 Dec 08:5xZ): official streak (studio_split.py --streak jobs/reviews/studio_split/history.jsonl) reads 0, needs 7. history.jsonl last row is 2026-12-11 (left=0); 10-11 Dec clean, but NO daily dry-run rows for 12-16 Dec (last commit 9da788c74b, 11 Dec 07:57Z), so the daily runner appears to have stopped. Chief: the daily studio_split dry run needs restarting; seven clean days after it resumes are needed (earliest 23 Dec if it resumes 17 Dec), plus a fresh preceding-day notice. Production stays on Orbit; earlier gates (J4077/PR #1448, Ben move authorization, token probe, J3012 3/4) unchanged.",
+        "check_at": "2026-12-23T09:00:00Z",
+        "last_recheck": "J6134",
+        "checked_at": "2026-12-16T08:49:57+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
