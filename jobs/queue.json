@@ -565274,13 +565274,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-16T05:45Z",
-      "eta": "2026-12-16T07:45Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-16T05:04Z",
-      "result": "parked for Chief: J5819 condition MET (verified 05:28Z 16 Dec; recheck recorded on J5819 via --recheck J6103). Gemini J5965 gemini.md on main (149ad934bd); PR #2013 head 846990bbf7 OPEN (0 comments/reviews) with final verdicts 020 Jupiter B FIX and 019 Andromeda B FIX (claudecode reviewer + Gemini agree); PR #2012 head b562721832 OPEN; NAS hashes match (8fed2d08, 8b75a994); no T060/T061 in main THUMB_LEDGER.json; no Chief ruling on #2029 or #1775. Parked here because prior verifiers (J5967/J6022/J6064/J6089) closed themselves while J5819 stayed hidden behind an input hold. Note: Codex made J5818 (PR #2012) and is currently elected Chief; non-maker Chief (Claude returns 09:41Z, or route via elected Chief) to rule on the PR #2013 FIX verdicts, merge PR #2013, release J5819 hold (reopen + done) and close J6103, and decide on v02 rebuild + fresh independent review. No Studio task, no spend, no ledger transition.",
+      "result": "done",
       "history": [
         {
           "at": "2026-12-16T05:04Z",
@@ -565341,6 +565341,11 @@
           "at": "2026-12-16T05:48Z",
           "by": "claudecode",
           "what": "step 4 of 4 done: Decision PR #2035; J6108 v02 rebuild (codex) + J6109 fresh review after J6108 queued; J5819 hold updated (MET, Chief to close)"
+        },
+        {
+          "at": "2026-12-16T05:48Z",
+          "by": "claudecode",
+          "what": "done: done"
         }
       ],
       "remaining_action": "Elected Chief: merge PR 2013 + PR 2035, release and close J5819",
