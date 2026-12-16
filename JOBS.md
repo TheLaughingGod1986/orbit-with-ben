@@ -108,7 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6196 | mini | open (after J6195) | – | – | 011 picture · for gemini · review · HOS 011 J6158-S1 independent different-family image review |  |
 | J6197 | mini | open (after J6196) | – | – | 011 picture · chief · HOS 011 J6158-S1 separate non-producer Chief image acceptance |  |
 | J6200 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6195 via Claude Code after privacy review (33d7fbf503) |  |
-| J6204 | mini | claimed | gemini | 2026-12-17T00:30Z | studio · Package and upload WW2 019 long v01d (P-38 Lightning: Why Its Controls Locked in a Dive) Private, 2026-12-29T17:00Z |  |
+| J6204 | mini | blocked | gemini | – | studio · Package and upload WW2 019 long v01d (P-38 Lightning: Why Its Controls Locked in a Dive) Private, 2026-12-29T17:00Z |  |
 | J6205 | mini | claimed | claudecode | 2026-12-16T23:08Z | for claudecode · assembly · Publish J5443 via Claude Code after privacy review (cd5cba072f) |  |
 | J6206 | mini | open (after J6203) | – | – | 011 picture · studio · HOS 011 observe Flow activity and virtual-gallery coverage read-only |  |
 | J6207 | mini | open (after J6206) | – | – | 011 picture · assembly · HOS 011 correct activity guard after observed coverage evidence |  |
