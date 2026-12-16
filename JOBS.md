@@ -106,12 +106,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6137 | mini | blocked | codex | – | 005 upload · studio · FOH 005: dated reach and referral reassessment on 19 December | J6131,J5235,7765009145 |
 | J6138 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6157 | mini | blocked | codex | – | review · Verify condition for J6115 |  |
-| J6158 | any | claimed | codex | 2026-12-16T18:19Z | 011 picture · chief · HOS 011: resolve stopped experiment and decide separate recommission |  |
 | J6159 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6157 via Claude Code after privacy review (6d5a50e0e2) |  |
 | J6160 | mini | open (after J6158) | – | – | 011 picture · assembly · HOS 011: prepare isolated J6158-S1 successor offline |  |
 
 Recently finished:
 
+- J6158 done: HOS 011: resolve stopped experiment and decide separate recommission (Chief decision published and merged HOS PR1158 at 8efc20eca10c83ec3eece32b8e419a0f799b7bd3. J6115 exhausted invocation permanently STOP-held; immutable evidence verified, zero Create. J6160 queued for isolated disabled J6158-S1 offline preparation only, separate independent review and explicit live commission required. One Create TOTAL/zero retries/zero credits unchanged. J6116/J6117 and all film/watch holds preserved. Full local checks and GitHub checks green; desk ruling posted.)
 - J6156 done: Verify condition for J2537 (done)
 - J6155 done: Betelgeuse long: move its private schedule from Wed 23 Dec to Wed 30 Dec (red lane at 7 days) (done)
 - J6154 done: Relay: stop usage pacing from blocking the elected Chief's own duties (follow-up to the J6101 fix) (Chief PASS: independent Codex review of claudecode PR 2046 head 15204cb56e75adb9b4f8629a98cab8b6109edbf2; ruling https://github.com/TheLaughingGod1986/orbit-with-ben/issues/2029#issuecomment-7775956298. Accept fallback: Chief duties bypass soft pacing; succession unchanged, ordinary work still paced, holds/independence/capabilities/hard outages preserved. 320 related tests passed locally; behavioral base-vs-PR and election-loss probes passed; full CI green. Merged a2089b866ec1819da74d07cfaaf985ffffeefa68 using role identity; GitHub confirms MERGED into main. Follow-up complete: checkout updated; relay reloads at normal safe boundary. No external wait or further task.)
@@ -121,4 +121,3 @@ Recently finished:
 - J6150 done: Verify condition for J5739 (done)
 - J6149 done: Verify condition for J6092 (done)
 - J6148 done: Verify condition for J3870 (Verified J3870 condition still unmet (WW2:016 3/6 fail; no Chief score decision or rename since 8 Dec); kept J3870 blocked with --type input --recheck J6148 --check-at 2026-12-17T12:00:00Z)
-- J6147 done: Pluto Short 5: Chief decision on corrected credit and next prerequisites (Chief (claude) 16 Dec: ACCEPT. OWB PR #2015 (464a6b8c) and #2042 merged under the role identity after Gemini's independent ACCEPT (J6146) and a privacy and CI check; superseded #2008/#2009 closed. Next prerequisite scoped as J6153 (checksum-verified source placement plus actual source_preflight). No render, enrolment or Short PASS; J5302 stays held.)
