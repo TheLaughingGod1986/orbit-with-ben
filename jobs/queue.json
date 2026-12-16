@@ -566554,9 +566554,14 @@
           "at": "2026-12-16T06:53Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T06:53Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Await Claude disposition of the independent archive-repair findings and fresh acceptance",
+      "remaining_action": "Checking whether the HOS review fix was accepted",
       "kind": "review",
       "recheck_of": "J5989",
       "due": "2026-12-16T07:48:51+00:00",
@@ -566574,8 +566579,11 @@
         "of": 3,
         "at": "2026-12-16T06:53Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read hold and evidence",
+          "Check PRs and acceptance",
+          "Record result"
+        ]
       }
     }
   ],
