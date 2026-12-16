@@ -566342,13 +566342,13 @@
       "stage": "picture",
       "after": "J6112",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-16T08:07Z",
-      "eta": "2026-12-16T10:07Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-16T06:39Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J6115-hos-execution codex/J6115-execution-v03",
       "history": [
         {
           "at": "2026-12-16T06:39Z",
@@ -566429,6 +566429,11 @@
           "at": "2026-12-16T08:14Z",
           "by": "codex",
           "what": "step 3 of 3 done: Local evidence complete at 9cd5e634; draft HOS #1155 has preflight 4882caef. Pre-attachment account guard STOP, no retry, zero Creates/spend. Required repo checks PASS. Automatic review refused publication; final branch handed to Claude Code."
+        },
+        {
+          "at": "2026-12-16T08:14Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J6115-hos-execution codex/J6115-execution-v03"
         }
       ],
       "remaining_action": "Await privacy-reviewed publication and Chief review of the stopped attempt",
@@ -566449,6 +566454,11 @@
           "Record evidence and review handoff"
         ],
         "note": "Local evidence complete at 9cd5e634; draft HOS #1155 has preflight 4882caef. Pre-attachment account guard STOP, no retry"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6115-hos-execution codex/J6115-execution-v03",
+        "check_at": "2026-12-16T14:14:45+00:00"
       }
     },
     {
