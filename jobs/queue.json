@@ -565371,13 +565371,13 @@
       "stage": "",
       "after": "J6104",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-16T05:16Z",
-      "eta": "2026-12-16T07:16Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-16T05:10Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j6105-decision codex/j6105-decision",
       "history": [
         {
           "at": "2026-12-16T05:10Z",
@@ -565403,6 +565403,11 @@
           "at": "2026-12-16T05:19Z",
           "by": "codex",
           "what": "step 1 of 3 done: Decision committed at 040bdec426. Safe merge stopped on moving main; automatic approval rejected retry. Reviewed queue-only base change; preparing the required Claude Code publication handoff."
+        },
+        {
+          "at": "2026-12-16T05:19Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/j6105-decision codex/j6105-decision"
         }
       ],
       "remaining_action": "Publish the decision, then verify the accepted fix is merged and deployed",
@@ -565420,6 +565425,11 @@
           "Verify deployment and record ruling"
         ],
         "note": "Decision committed at 040bdec426. Safe merge stopped on moving main; automatic approval rejected retry. Reviewed queue-o"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/j6105-decision codex/j6105-decision",
+        "check_at": "2026-12-16T11:19:34+00:00"
       }
     }
   ],
