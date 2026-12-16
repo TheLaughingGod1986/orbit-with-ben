@@ -569914,9 +569914,14 @@
           "at": "2026-12-16T16:13Z",
           "by": "codex",
           "what": "step 1 of 3 done: Read J6115 hold, execution-stop history, J6140 accepted fix and Claude ruling: merge alone grants no new attempt."
+        },
+        {
+          "at": "2026-12-16T16:14Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: GitHub confirms HOS PR1157 merged at 14:46:38Z; Claude ACCEPT recorded. No separate recommission exists. Original STOP remains."
         }
       ],
-      "remaining_action": "Confirm the merged fix and remaining authorization",
+      "remaining_action": "Record the remaining hold and queue its Chief decision",
       "kind": "review",
       "recheck_of": "J6115",
       "due": "2026-12-16T17:07:56+00:00",
@@ -569930,16 +569935,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-16T16:13Z",
+        "at": "2026-12-16T16:14Z",
         "by": "codex",
         "plan": [
           "Read the original hold",
           "Verify the current evidence",
           "Record the outcome"
         ],
-        "note": "Read J6115 hold, execution-stop history, J6140 accepted fix and Claude ruling: merge alone grants no new attempt."
+        "note": "GitHub confirms HOS PR1157 merged at 14:46:38Z; Claude ACCEPT recorded. No separate recommission exists. Original STOP r"
       },
       "taskKeys": [
         "HOS:011"
