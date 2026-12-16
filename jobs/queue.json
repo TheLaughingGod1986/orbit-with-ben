@@ -361903,6 +361903,11 @@
           "at": "2026-12-16T12:05Z",
           "by": "relay",
           "what": "condition verification queued: J6148"
+        },
+        {
+          "at": "2026-12-16T12:08Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-17T12:00:00Z"
         }
       ],
       "remaining_action": "Chief score decision: give Battle of the Bulge a 6/6 name or re-score, or shelve it",
@@ -361913,12 +361918,11 @@
       "not_before": "2026-12-03T18:00Z",
       "hold": {
         "type": "input",
-        "condition": "FOH 6/6 rule (Ben, 2-3 Dec): 016 Battle of the Bulge needs 6/6 by a recorded Chief score decision (rename or re-score) before any narration spend. Checked 15 Dec 12:10Z (J6039): still unmet. scripts/scorecard.py still gives WW2:016 3/6 fail (search 229,158/mo, comp 54, busy 15.6/day + big channel). scores.json commits 13-15 Dec (28b5b49, b3a2f2d, 2f0f5a9) did not touch 016; no rename or Chief score decision for 016 in OWB/WW2 git or thread since 8 Dec. Still to confirm at release: J3706 Pilot 2 7-day read + Rule-12 review, Rule 6 stranger read, NARRATION_v02 SHA 0f8afe81, live ElevenLabs balance for 18,492 chars plus retakes. Next: a Chief rename/re-score decision for 016 or a re-score reaching 6/6.",
-        "check_at": "2026-12-16T13:05:08+00:00",
-        "last_recheck": "J6039",
-        "checked_at": "2026-12-15T12:05:12+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6148"
+        "condition": "FOH 6/6 rule (Ben, 2-3 Dec): 016 Battle of the Bulge needs 6/6 by a recorded Chief score decision (rename or re-score) before any narration spend. Checked 16 Dec 12:08Z (J6148): still unmet. scripts/scorecard.py still gives WW2:016 3/6 fail (7 Dec score: search 229,158/mo, comp 54, busy 15.6/day + big channel). scores.json commits 13-16 Dec (28b5b4966d, b3a2f2d0a7, 2f0f5a97fe, 42ef956079, a92bbe5304) and 16 Dec AUDIT_LOG (c76d1b5e79) did not touch 016; no rename or Chief score decision for 016 in OWB/WW2 git, open PRs, or studio threads #1775/#2029 (read to #7770021754). Still to confirm at release: J3706 Pilot 2 7-day read + Rule-12 review, Rule 6 stranger read, NARRATION_v02 SHA 0f8afe81 (verified unchanged on main), live ElevenLabs balance for 18,492 chars plus retakes. Next: a Chief rename/re-score decision for 016 (6/6) or shelving decision.",
+        "check_at": "2026-12-17T12:00:00Z",
+        "last_recheck": "J6148",
+        "checked_at": "2026-12-16T12:08:18+00:00",
+        "checked_by": "gemini"
       }
     },
     {
