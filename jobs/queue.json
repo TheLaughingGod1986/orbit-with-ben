@@ -565272,18 +565272,23 @@
           "at": "2026-12-16T05:11Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-16T05:12Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: Read the diff; gates checked; new test fails on original source (both model cases) and passes on the PR head"
         }
       ],
-      "remaining_action": "Reading the proposed queue fix and its notes",
+      "remaining_action": "Running the related queue tests",
       "due": "2026-12-16T07:00:00Z",
       "for": "claudecode",
       "kind": "review",
       "model": "mini-claude-opus-5-5",
       "plain": "Independently checks the fix for reviews left waiting on the Mac mini",
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-16T05:11Z",
+        "at": "2026-12-16T05:12Z",
         "by": "claudecode",
         "plan": [
           "Read the change and its notes",
@@ -565291,7 +565296,8 @@
           "Reproduce the new test old vs new",
           "Run related tests",
           "Write and publish the review"
-        ]
+        ],
+        "note": "Read the diff; gates checked; new test fails on original source (both model cases) and passes on the PR head"
       }
     },
     {
