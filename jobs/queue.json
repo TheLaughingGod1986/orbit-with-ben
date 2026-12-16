@@ -572434,9 +572434,14 @@
           "at": "2026-12-16T19:20Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T19:20Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Check the committed review for privacy and open its evidence pull request",
+      "remaining_action": "Reading the J6177 ruling diff for private material",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Publish the completed Accidental Inventions review after checking privacy",
@@ -572445,8 +572450,11 @@
         "of": 3,
         "at": "2026-12-16T19:20Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read full diff for privacy",
+          "Push branch and open PR",
+          "Return PR ref to J6177/J6183"
+        ]
       }
     }
   ],
