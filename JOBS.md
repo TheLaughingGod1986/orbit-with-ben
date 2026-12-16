@@ -110,7 +110,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6211 | mini | open (after J5436) | – | – | listing · FOH plan part two: put one title formula on the next six films |  |
 | J6212 | any | blocked | – | – | review · FOH plan part two: read the six formula films and report to Ben |  |
 | J6214 | any | blocked | codex | – | 011 picture · chief · HOS 011 Chief decision: J6207 v05 acceptance and J6180 binding (after J6213 review) | 1178 |
-| J6216 | mini | claimed | gemini | 2026-12-17T01:37Z | 019 upload · studio · FOH 019 P-38 Lightning (ccoolnATNbw): Studio finish: Altered content check, end screen and Next card |  |
 | J6217 | mini | blocked | gemini | – | 019 upload · studio · FOH 019 P-38 Lightning (ccoolnATNbw): post and pin comment once Public (Tue 29 Dec 17:00Z) |  |
 | J6218 | mini | blocked | gemini | – | 019 upload · studio · Field Order History analytics read ccoolnATNbw 48h |  |
 | J6219 | mini | open (after J6214) | – | – | 011 picture · assembly · HOS 011 correct rejected v05 guard offline after J6214 |  |
@@ -119,6 +118,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 Recently finished:
 
+- J6216 done: FOH 019 P-38 Lightning (ccoolnATNbw): Studio finish: Altered content check, end screen and Next card (done)
 - J6215 done: Publish J6213 via Claude Code after privacy review (82bcee9ee7) (Chief publication ruling: accepted six-file J6213 review evidence and merged HOS PR 1179 exact head 82bcee9ee7 to main as 66a087b134a5f2fa0b971191f84051452ec2d5d3. All required checks green; local role-identity merge privacy counts zero; GitHub confirms merged. Review verdict FIX remains. Next: finish J6213 review-delivery record, enabling existing J6214 dependency for separate non-producer Chief acceptance/correction decision. No approval of PR 1178, binding or execution. J6195 held, old armed hash revoked, J6115 permanent STOP.)
 - J6213 done: HOS 011 J6207 independent different-family code review (PR #1178, not Claude) (Independent review delivered: FIX report and all six evidence files merged in HOS PR 1179, head 82bcee9ee7, merge 66a087b134a5f2fa0b971191f84051452ec2d5d3; publication accepted in J6215 Chief ruling. Two medium DOM-classifier gaps plus missing submit AST binding pin; all four probes remain STOP unknown in shipped disabled guard. Existing J6214 after J6213 now owns separate non-producer Chief acceptance/correction and binding decision. No PR 1178 merge or execution approval; J6195 held, old armed hash revoked and J6115 permanent STOP.)
 - J6210 done: Verify condition for J5989 (Verified NOT MET: HOS PR 1131 open at 1e0585b7, J5998 FIX PR 1132 open at 84ace13b, heads unchanged, 0 comments/reviews; no Claude acceptance on OWB 2029 / HOS 694; Claude out until 17 Dec 00:41Z. J5989 hold updated via --recheck J6210, next check 2026-12-17T01:30Z. J5926 STOPPED, J4659 held. Verification only.)
@@ -128,4 +128,3 @@ Recently finished:
 - J6206 done: HOS 011 observe Flow activity and virtual-gallery coverage read-only (done)
 - J6205 cancelled: Publish J5443 via Claude Code after privacy review (cd5cba072f) ()
 - J6204 done: Package and upload WW2 019 long v01d (P-38 Lightning: Why Its Controls Locked in a Dive) Private, 2026-12-29T17:00Z (Chief ACCEPT: PR501 reviewed at f52fa8a9 and merged 5bab8de7 with green check and clean privacy/identity gates. Private ccoolnATNbw scheduled 2026-12-29T17:00Z matches approved v01d, B thumbnail and captions. J6216 Studio finish proceeds; J6217 Public-check/comment on 2026-12-29T17:15Z; J6218 read on 2026-12-31T17:05Z. J6211 after J5436 and lane checks preserved. No new upload, live change or audiovisual QA this review. Report #7789361990.)
-- J6203 done: HOS 011 Chief decision: J6201 publication, J6180 rebind, v04 execution eligibility (Chief FIX upheld; PR1176 merged 0d497fcf with unchanged evidence PR1173 and review PR1175. PR1174 remains unmerged; no v04 rebind/execution. Historical armed hash revoked, J6195 held. J6206 read-only observation then J6207 offline correction queued. Full local and PR checks pass; no generation or spend.)
