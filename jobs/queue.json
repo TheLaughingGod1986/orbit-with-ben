@@ -568656,9 +568656,14 @@
           "at": "2026-12-16T11:27Z",
           "by": "codex",
           "what": "step 2 of 3 done: Live PR2015 unchanged b2d80669; owner PR2032 bad76140 review SHA256 dc1a2c27 verified: FIX for missing ESO credit on frames 74 and 140. Registry still v03 only."
+        },
+        {
+          "at": "2026-12-16T11:27Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: J5302 updated via wait --recheck J6143; independent FIX replaces stale review-pending condition. Retry retained 12:21:29Z; repair remains 2/3, no render or approval."
         }
       ],
-      "remaining_action": "Record the unmet credit repair condition and finish this check",
+      "remaining_action": "Post the verified Pluto repair hold and stop",
       "kind": "review",
       "recheck_of": "J5302",
       "due": "2026-12-16T12:21:29+00:00",
@@ -568672,7 +568677,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
         "at": "2026-12-16T11:27Z",
         "by": "codex",
@@ -568681,7 +568686,7 @@
           "Verify current evidence",
           "Record condition and close check"
         ],
-        "note": "Live PR2015 unchanged b2d80669; owner PR2032 bad76140 review SHA256 dc1a2c27 verified: FIX for missing ESO credit on fra"
+        "note": "J5302 updated via wait --recheck J6143; independent FIX replaces stale review-pending condition. Retry retained 12:21:29"
       },
       "taskKeys": [
         "OWB:034"
