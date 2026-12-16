@@ -574288,13 +574288,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-16T22:30Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-16T22:29Z",
-      "result": "parked for Chief: review WW2 PR #498 (head 5ae7c8e349db8edb78af2edba6ff8be800fd75f0), select single launch thumbnail from 08_Thumbs/J6204_v01/phone_sheet_ABC_168px_v01.jpg (maker recommends B LOCKED DIVE #26, SHA fd1e8e18), and merge PR #498 into ww2/main before live Private upload scheduled 2026-12-29T17:00:00Z",
+      "result": "",
       "history": [
         {
           "at": "2026-12-16T22:29Z",
@@ -574340,6 +574340,11 @@
           "at": "2026-12-16T22:39Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: review WW2 PR #498 (head 5ae7c8e349db8edb78af2edba6ff8be800fd75f0), select single launch thumbnail from 08_Thumbs/J6204_v01/phone_sheet_ABC_168px_v01.jpg (maker recommends B LOCKED DIVE #26, SHA fd1e8e18), and merge PR #498 into ww2/main before live Private upload scheduled 2026-12-29T17:00:00Z"
+        },
+        {
+          "at": "2026-12-16T23:08Z",
+          "by": "codex",
+          "what": "reopened: Chief KEEP: WW2 PR498 merged fae87ec; selection/ruling PR500 merged 3524b7c, green and privacy checked. Exact B LOCKED DIVE fd1e8e18 selected; master 53c46ce5 and captions d08fdec1 verified. Ben OK 7787794677 stands. Resume 6-step plan at 4/6: fresh slot/duplicate check, NEW Private v01d upload 2026-12-29T17:00Z, verify/register and queue Studio finish, pinned comment and 48h read. J6211 after J5436 retains later Chief title review; J5443/J6208 holds unchanged. Ruling ww2 jobs/reviews/J6204/REVIEW.md."
         }
       ],
       "remaining_action": "Parked for Chief (codex): review WW2 PR #498, pick single launch thumbnail (A/B/C), and merge before live upload",
@@ -574363,21 +574368,6 @@
         "at": "2026-12-16T22:26:11.298Z",
         "version": "v01d",
         "handled": true
-      },
-      "progress": {
-        "step": 4,
-        "of": 6,
-        "at": "2026-12-16T22:39Z",
-        "by": "gemini",
-        "plan": [
-          "Audit master v01d, captions, sources and live FOH slots",
-          "Build 3 close-crop thumbnails and inspect 168px sheet",
-          "Write 11_Upload-Package manifest and run dry-run",
-          "Open clean WW2 PR for Chief review and merge",
-          "Upload v01d Private scheduled 2026-12-29T17:00Z",
-          "Verify readback and register in UPLOADS.json"
-        ],
-        "note": "Opened WW2 PR #498 (head 5ae7c8e349db8edb78af2edba6ff8be800fd75f0, pr_checks.py clean: 14 files, privacy scan clean). Wo"
       },
       "taskKeys": [
         "WW2:019"
