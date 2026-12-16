@@ -569543,13 +569543,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-16T14:54Z",
-      "eta": "2026-12-16T16:54Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-16T14:48Z",
-      "result": "",
+      "result": "ESO uhd_yb_paranal_02.mp4 placed at 034 07_Edit-Project/harvest_v01/matched (destination absent before; cp -n; sha256 78865c99...0937 at source and destination). v05 prepare-enrollment against canonical file: exit 0, terminal_loop validate status source_preflight eligible_cut 7 no errors; declaration dd3b4194 / cuts af41681e unchanged; enrolment files byte-identical except canonical_source_present true. Record jobs/reviews/J5302/v05d_canonical_source (PR #2044, data only, awaiting Chief merge). No enrolment/registry/render/PASS.",
       "history": [
         {
           "at": "2026-12-16T14:48Z",
@@ -569580,6 +569580,11 @@
           "at": "2026-12-16T14:58Z",
           "by": "claudecode",
           "what": "step 4 of 4 done: Placed + sha verified; v05 source_preflight exit 0 against canonical file, digests unchanged; PR #2044"
+        },
+        {
+          "at": "2026-12-16T14:58Z",
+          "by": "claudecode",
+          "what": "done: ESO uhd_yb_paranal_02.mp4 placed at 034 07_Edit-Project/harvest_v01/matched (destination absent before; cp -n; sha256 78865c99...0937 at source and destination). v05 prepare-enrollment against canonical file: exit 0, terminal_loop validate status source_preflight eligible_cut 7 no errors; declaration dd3b4194 / cuts af41681e unchanged; enrolment files byte-identical except canonical_source_present true. Record jobs/reviews/J5302/v05d_canonical_source (PR #2044, data only, awaiting Chief merge). No enrolment/registry/render/PASS."
         }
       ],
       "remaining_action": "Chief: review and merge PR #2044",
@@ -569602,7 +569607,8 @@
       },
       "taskKeys": [
         "OWB:034"
-      ]
+      ],
+      "done_ref": "PR #2044"
     },
     {
       "id": "J6154",
