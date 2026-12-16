@@ -243,14 +243,15 @@ Studio reads for Shorts aired in the last 14 days. Stayed to watch: PASS 60%+, W
 
 | Short | Age | Studio views | Stayed | Verdict | Avg viewed | Verdict |
 |---|---:|---:|---:|---|---:|---|
-| [What If the Solar Wind Blew Earth's Atmosphere Into Space?](https://youtu.be/QEoYKIVvKBA) | 3 d | 713 | 32.5% | MISS | 62.4% | WATCH |
-| [What Did New Horizons Discover Inside Pluto's Frozen Heart?](https://youtu.be/HuPpNmB61HE) | 4 d | 458 | 43.6% | MISS | 74.4% | PASS |
-| [How Many Geminids Can You See on December 13?](https://youtu.be/8A81QH9kNAA) | 5 d | 484 | 35.4% | MISS | 66.5% | WATCH |
-| [What Will the Night Sky Look Like When Gliese 710 Arrives?](https://youtu.be/lsOCcIYCud0) | 6 d | 1234 | 40.1% | MISS | 95.1% | PASS |
+| [Why Is Flying on Titan 28 Times Easier Than on Earth?](https://youtu.be/fZRMJoSjkhs) | 44 h (early) | 268 | 33.0% | MISS | 60.4% | WATCH |
+| [What If the Solar Wind Blew Earth's Atmosphere Into Space?](https://youtu.be/QEoYKIVvKBA) | 3 d | 718 | 32.7% | MISS | 62.3% | WATCH |
+| [What Did New Horizons Discover Inside Pluto's Frozen Heart?](https://youtu.be/HuPpNmB61HE) | 4 d | 459 | 43.6% | MISS | 74.6% | PASS |
+| [How Many Geminids Can You See on December 13?](https://youtu.be/8A81QH9kNAA) | 5 d | 486 | 35.7% | MISS | 66.3% | WATCH |
+| [What Will the Night Sky Look Like When Gliese 710 Arrives?](https://youtu.be/lsOCcIYCud0) | 6 d | 1237 | 40.2% | MISS | 95.2% | PASS |
 | [Was Pluto a Frozen Fossil Where Nothing Changes?](https://youtu.be/fpc_Z3RkN_U) | 8 d | 431 | 33.2% | MISS | 70.5% | PASS |
-| [How Close Will Gliese 710 Come to the Sun?](https://youtu.be/BTuL_QBbEgY) | 10 d | 1300 | 35.4% | MISS | 173.4% | LOOP |
+| [How Close Will Gliese 710 Come to the Sun?](https://youtu.be/BTuL_QBbEgY) | 10 d | 1303 | 35.4% | MISS | 173.4% | LOOP |
 | [What Happens When Earth's Magnetic Field Flips?](https://youtu.be/5qw8oW5Pwpc) | 11 d | 501 | 47.5% | WATCH | 75.8% | PASS |
 | [What Will NASA's Roman Telescope Reveal on Dec 7?](https://youtu.be/71tXqugE-AI) | 12 d | 283 | 30.0% | MISS | 116.4% | LOOP |
 | [Could You Survive Stepping Onto Saturn's Moon Titan?](https://youtu.be/BLCuJ4EKic4) | 13 d | 647 | 11.8% | MISS | 47.2% | MISS |
 
-Stayed to watch: 0 of 9 judged Shorts at 60%+. Average viewed: 6 of 9 at 70%+.
+Stayed to watch: 0 of 10 judged Shorts at 60%+. Average viewed: 6 of 10 at 70%+.

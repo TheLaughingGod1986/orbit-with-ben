@@ -149,9 +149,9 @@ Studio reads for Shorts aired in the last 14 days. Stayed to watch: PASS 60%+, W
 
 | Short | Age | Studio views | Stayed | Verdict | Avg viewed | Verdict |
 |---|---:|---:|---:|---|---:|---|
-| [Why Do Astronauts Float in Space?](https://youtu.be/TRkMMfqGez4) | 2 d | 174 | 30.6% | MISS | 79.8% | PASS |
-| [Who Proved Lightning Is Electricity?](https://youtu.be/WFg4FpyoEkE) | 3 d | 316 | 27.2% | MISS | 472.6% | LOOP |
-| [When Did Halley's Comet Come Back?](https://youtu.be/FZTj5Pt8ae4) | 4 d | 27 | 41.7% | too few to judge | 70.8% | too few to judge |
+| [Why Do Astronauts Float in Space?](https://youtu.be/TRkMMfqGez4) | 2 d | 186 | 31.5% | MISS | 84.6% | PASS |
+| [Who Proved Lightning Is Electricity?](https://youtu.be/WFg4FpyoEkE) | 3 d | 319 | 27.4% | MISS | 467.6% | LOOP |
+| [When Did Halley's Comet Come Back?](https://youtu.be/FZTj5Pt8ae4) | 4 d | 26 | 39.1% | too few to judge | 66.1% | too few to judge |
 | [What Were Franklin's Bells?](https://youtu.be/zNcWUK-9SzU) | 7 d | 44 | 30.0% | too few to judge | 157.9% | too few to judge |
 | [Did an Apple Fall on Newton's Head?](https://youtu.be/3QEIJ2I8q9s) | 9 d | 4 | 100.0% | too few to judge | 63.9% | too few to judge |
 | [How Did Newton Discover Gravity?](https://youtu.be/9ETHUOUH5-A) | 10 d | 211 | 37.7% | MISS | 50.5% | WATCH |
