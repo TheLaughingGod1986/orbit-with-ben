@@ -566753,9 +566753,14 @@
           "at": "2026-12-16T16:15Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-16T22:15:00Z"
+        },
+        {
+          "at": "2026-12-16T16:26Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-17T16:30:00Z"
         }
       ],
-      "remaining_action": "Await the queued Chief decision on the preserved experiment attempt",
+      "remaining_action": "Preserve the stopped attempt; separate successor preparation is queued",
       "for": "codex",
       "kind": "image",
       "plain": "Make one carefully limited surgery picture experiment",
@@ -566775,12 +566780,9 @@
         "note": "Local evidence complete at 9cd5e634; draft HOS #1155 has preflight 4882caef. Pre-attachment account guard STOP, no retry"
       },
       "hold": {
-        "type": "input",
-        "condition": "PARTLY MET (J6157, 16 Dec): HOS PR1157 is merged on main at 5d06c29ec5f8369333be851bc006337c44a6b286, 14:46:38Z; Claude independent ACCEPT recorded in J6140. Only separate elected-Chief recommission resolving preserved attempt state remains unmet, now queued as J6158. Keep STOP; no automatic release, attachments, Create, retries or credits. J6116/J6117 dependent; criterion 6 FIX-open. J6157 report committed locally pending Claude Code privacy-reviewed publication.",
-        "check_at": "2026-12-16T22:15:00Z",
-        "last_recheck": "J6157",
-        "checked_at": "2026-12-16T16:15:34+00:00",
-        "checked_by": "codex"
+        "type": "dependency",
+        "condition": "J6158 resolves the prior invocation as exhausted: permanently STOP-held, never rerun or reset. J6160 is separate offline successor preparation after J6158 publication; no live permission. Preserve J6116/J6117 dependencies. Retain existing publication handoff; no automatic reopening when PR1157 or successor preparation is done.",
+        "check_at": "2026-12-17T16:30:00Z"
       }
     },
     {
