@@ -571576,9 +571576,14 @@
           "at": "2026-12-16T18:43Z",
           "by": "gemini",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-16T18:43Z",
+          "by": "gemini",
+          "what": "step 1 of 3 done: Step 1 done: Verified J4484/J4471/J4367 history, PR #1642 merged (e0d0bcf5cf), NAS v03 master (52755475585d) & cover (3763220a9047) SHA-256 intact, UPLOADS.json registered (NTVD6GWjVrU relatedStatus=pending_studio, bufferStatus=deferred_7_day_window, no premature Buffer posts)."
         }
       ],
-      "remaining_action": "Inspect J4484/J4471 records and verify whether parent long 7WOH8YGkPgU is live Public",
+      "remaining_action": "Verify live public status of parent long 7WOH8YGkPgU and live state of Short NTVD6GWjVrU via YouTube Data API v3 and signed-out public endpoints",
       "kind": "review",
       "recheck_of": "J4484",
       "due": "2026-12-16T19:16:34+00:00",
@@ -571592,7 +571597,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
         "at": "2026-12-16T18:43Z",
         "by": "gemini",
@@ -571600,7 +571605,8 @@
           "Check J4484 history & records",
           "Verify live public status of 7WOH8YGkPgU",
           "Update J4484 hold & report"
-        ]
+        ],
+        "note": "Step 1 done: Verified J4484/J4471/J4367 history, PR #1642 merged (e0d0bcf5cf), NAS v03 master (52755475585d) & cover (37"
       },
       "taskKeys": [
         "OWB:064"
