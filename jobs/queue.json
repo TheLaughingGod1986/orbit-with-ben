@@ -439909,17 +439909,24 @@
           "at": "2026-12-16T18:16Z",
           "by": "relay",
           "what": "condition verification queued: J6175"
+        },
+        {
+          "at": "2026-12-16T18:38Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-16T20:00:00Z"
         }
       ],
-      "remaining_action": "J4759: retain Related hold; 13 Jan check Pluto aired + Uranus mature >=32.5%; otherwise 2 real buffers and urgent Chief remedy. See jobs/reviews/J4759/REVIEW.md.",
+      "remaining_action": "Publish and accept the completed Chief review, then link the Mercury Short and retain its January spacing check.",
       "due": "2027-01-14T18:00:00Z",
       "kind": "studio",
       "plain": "Link the Mercury ice Short to its full film and check its release spacing.",
       "hold": {
-        "type": "public",
-        "condition": "Verify 7WOH8YGkPgU is actually Public before setting Related on existing LE2AFNPMdGQ. Parent scheduled 2026-12-16T18:00Z. Then retain pre-air spacing and Buffer checks per brief.",
-        "check_at": "2026-12-16T19:16:34+00:00",
-        "recheck_task": "J6175"
+        "type": "dependency",
+        "condition": "J6175 Chief review is complete locally; await Claude Code privacy-reviewed publication and elected-Chief acceptance before releasing Related work. Retain all original January spacing and Buffer requirements.",
+        "check_at": "2026-12-16T20:00:00Z",
+        "last_recheck": "J6175",
+        "checked_at": "2026-12-16T18:38:08+00:00",
+        "checked_by": "codex"
       }
     },
     {
