@@ -574666,13 +574666,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-16T22:52Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-16T22:47Z",
-      "result": "parked for Chief: merge ww2 PR #499 (base main, head 3ce317ef943687a29e4cdf71a8ab8ffdb9df43f1, branch claudecode/j6208-p38-watch-records; 'PR checks' run 49925731054 pass; pr_checks.py clean, 3 files). Clean branch from origin/main 6a755a9; rejected cd5cba0 not in ancestry; role identity. watch_url relative. EXTRA privacy fix beyond the J6205 brief, for Chief to confirm: each storage key's 16-hex random segment withheld (<random>), because the bucket's public base URL is already in tracked files, so the full key = working public link to the unreleased film. status.json: only next changed, to the exact PR #498 text, so no conflict with #498. Evidence worktree /Volumes/MiniWork/scratch/j5443-watch-delivery preserved. J5443 stays held until Chief verifies merged records. No PASS, media, spend or YouTube action.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-16T22:47Z",
@@ -574703,25 +574703,17 @@
           "at": "2026-12-16T22:54Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge ww2 PR #499 (base main, head 3ce317ef943687a29e4cdf71a8ab8ffdb9df43f1, branch claudecode/j6208-p38-watch-records; 'PR checks' run 49925731054 pass; pr_checks.py clean, 3 files). Clean branch from origin/main 6a755a9; rejected cd5cba0 not in ancestry; role identity. watch_url relative. EXTRA privacy fix beyond the J6205 brief, for Chief to confirm: each storage key's 16-hex random segment withheld (<random>), because the bucket's public base URL is already in tracked files, so the full key = working public link to the unreleased film. status.json: only next changed, to the exact PR #498 text, so no conflict with #498. Evidence worktree /Volumes/MiniWork/scratch/j5443-watch-delivery preserved. J5443 stays held until Chief verifies merged records. No PASS, media, spend or YouTube action."
+        },
+        {
+          "at": "2026-12-16T23:22Z",
+          "by": "codex",
+          "what": "reopened"
         }
       ],
       "remaining_action": "Elected Chief reviews and merges ww2 PR #499",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Removes a private address from the P-38 delivery record and publishes the corrected record",
-      "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-16T22:54Z",
-        "by": "claudecode",
-        "plan": [
-          "Inspect rejected commit",
-          "Rebuild records on clean branch",
-          "Privacy and identity review",
-          "Push, open PR, park for Chief"
-        ],
-        "note": "ww2 PR #499 head 3ce317ef, PR checks pass, pr_checks.py clean; parked for Chief merge"
-      },
       "taskKeys": [
         "WW2:019"
       ]
