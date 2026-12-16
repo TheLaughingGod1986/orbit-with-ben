@@ -568261,9 +568261,14 @@
           "at": "2026-12-16T09:16Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T09:16Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Add a timeout and Try again to the phone-link page, test and deploy",
+      "remaining_action": "Adding a 15 s timeout and Try again to the pair page script",
       "due": "2026-12-16T18:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -568271,11 +568276,16 @@
       "plain": "Fixes the phone-linking page so it never gets stuck on 'One moment'",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-16T09:16Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Fix page script (timeout, Try again, visible retry)",
+          "Tests",
+          "PR",
+          "Preview deploy + checks",
+          "Park for Chief merge + production deploy"
+        ]
       }
     }
   ],
