@@ -574343,13 +574343,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-16T22:38Z",
-      "eta": "2026-12-16T23:08Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-16T22:29Z",
-      "result": "",
+      "result": "parked for Chief: privacy review FAILED, not pushed. Branch codex/j5443-watch-delivery head cd5cba072f (worktree /Volumes/MiniWork/scratch/j5443-watch-delivery) is not on origin and has no PR. jobs/reviews/J5443/MINI_WATCH_DELIVERY.json line 6 watch_url = https://board.oppti.dev/api/watch?v=ww2-019-v01d-accepted, the private board hostname, which ww2 origin/main has never carried (0 hits; past deliveries write only the relative /api/watch?v=<id>). Everything else is clean: NAS /Volumes/data paths are already on main in 591 files, author is the role identity, no email, token, key, revenue or personal detail. Fix: amend the URL to the relative /api/watch?v=ww2-019-v01d-accepted (status.json also re-escapes an em dash as \\u2014, harmless), then re-queue the push. No push, no ruling, no spend, no live change.",
       "history": [
         {
           "at": "2026-12-16T22:29Z",
@@ -574370,6 +574370,11 @@
           "at": "2026-12-16T22:39Z",
           "by": "claudecode",
           "what": "step 2 of 4 done: J5443 blocked, not cancelled; cd5cba0 not on origin, no PR. Diff (3 files) fails public-repo review: MINI_WATCH_DELIVERY.json watch_url names the private board hostname board.oppti.dev (0 hits on ww2 origin/main; earlier deliveries use only the relative /api/watch?v=... path)."
+        },
+        {
+          "at": "2026-12-16T22:40Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: privacy review FAILED, not pushed. Branch codex/j5443-watch-delivery head cd5cba072f (worktree /Volumes/MiniWork/scratch/j5443-watch-delivery) is not on origin and has no PR. jobs/reviews/J5443/MINI_WATCH_DELIVERY.json line 6 watch_url = https://board.oppti.dev/api/watch?v=ww2-019-v01d-accepted, the private board hostname, which ww2 origin/main has never carried (0 hits; past deliveries write only the relative /api/watch?v=<id>). Everything else is clean: NAS /Volumes/data paths are already on main in 591 files, author is the role identity, no email, token, key, revenue or personal detail. Fix: amend the URL to the relative /api/watch?v=ww2-019-v01d-accepted (status.json also re-escapes an em dash as \\u2014, harmless), then re-queue the push. No push, no ruling, no spend, no live change."
         }
       ],
       "remaining_action": "Parking for Chief: privacy review failed",
