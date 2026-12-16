@@ -1,5 +1,5 @@
 {
-  "next_id": 6218,
+  "next_id": 6219,
   "jobs": [
     {
       "id": "J0001",
@@ -575146,6 +575146,36 @@
       "due": "2026-12-30T12:00:00Z",
       "kind": "studio",
       "plain": "Posts and pins P-38 Lightning's sourced question comment once it goes Public on 29 Dec"
+    },
+    {
+      "id": "J6218",
+      "title": "Field Order History analytics read ccoolnATNbw 48h",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "J6204 post-launch handoff & Rule 8 / Rule 12 learning loop. Channel `UCu94mInMFosxu3W0H6jlI6Q` (Field Order History); video `ccoolnATNbw` (WW2 019 — P-38 Lightning); 48h read due at `2026-12-31T17:05:00Z` (48 hours after scheduled normal go-public at `2026-12-29T17:00:00Z`).\n\nRead `ww2/studio/RULES.md` and `ww2/00_Brand/PLAYBOOK.md`. Use the configured Studio browser (port 9222) and reuse existing Studio tab under `desk-lock studio`; verify `CHANNEL_ID = UCu94mInMFosxu3W0H6jlI6Q` before reading. Never play the public watch page. No saves, account switching, publishing, title or thumbnail changes, spend or sign-in.\n\nCollect and report:\n- Stranger impressions, CTR percent, views, watch hours, AVD, average percentage viewed, 0:30 retention, full retention curve/checkpoints, traffic-source breakdown (Suggested, Browse, Search), and new/returning viewers.\n- Impressions and click rate by traffic source (`reachBySource`: search, suggested, browse, external, other) and Studio's YouTube search terms (top 10 with views, `searchTerms`: `[{term, views}]`), plus the film's rank for its title phrase (vidIQ search, US, top 50) per Rule 8.\n- Confirm live title (noting whether `J6211` applied a post-24 Dec winning formula) and single launch thumbnail B (`LOCKED DIVE`, no Test & Compare running) intact.\n- Analytics period must be `2026-12-29` through `2026-12-30`, inclusive (Pacific dates matching the API); wait for reporting lag with a typed input wait rather than substituting lifetime. Keep API views, hours, average seconds/percentage, subscribers, sources and retention/checkpoints.\n\nImport a strict dated read using `07_Content-Ops/scripts/field-order-studio-import.ts`, merging with earlier windows. For suppressed or unavailable fields, use `null` and a missing reason, never `0`. Record the video/window as attempted. Do not persist raw browser responses, credentials or account identity. Commit generated analytics from a clean worktree and report collection evidence on the studio thread. `READS.md` and `board.json` rebuild automatically.\n\nIf CTR/impressions triggers fire under Rule 8, recommend the single fix (never change live packaging in this read-only job). Queue the Rule 12 learnings review after this read. £0.\n",
+      "ref": "",
+      "film": "019",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-16T23:20Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T23:20Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Wait until 31 Dec 17:05Z (48h post-launch), then collect and import strict 29-30 Dec Pacific read",
+      "due": "2027-01-01T12:00:00Z",
+      "kind": "studio",
+      "plain": "Reads P-38 Lightning's 48-hour stranger reach, CTR, search terms and retention after 29 Dec launch"
     }
   ],
   "focus": [
