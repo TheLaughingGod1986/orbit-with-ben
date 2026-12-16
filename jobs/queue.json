@@ -563153,9 +563153,14 @@
           "at": "2026-12-16T05:15Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Completed line-by-line audit of F1-F3 bindings, assertions, wording, typos, and diffs in J6075 d5973377"
+        },
+        {
+          "at": "2026-12-16T05:16Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Verified 2-of-2 bit-identical rebuilds, ALL CHECKS PASS, all 5 invariant payload hashes unchanged, direct static-image inspection of rebuilt guides, and all holds/ledgers clean; recommending KEEP (Criterion 6 stays FIX-open)"
         }
       ],
-      "remaining_action": "Run two independent deterministic rebuilds, verify_proposal_v07.py, full file hashes, and holds audit",
+      "remaining_action": "Author J6076 review evidence PR (REVIEW.md + VERDICT.json) on main-based HOS branch and run check_all.sh",
       "kind": "review",
       "plain": "Independently check the corrected surgery picture notes",
       "rerouted_from": {
@@ -563167,9 +563172,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-16T05:15Z",
+        "at": "2026-12-16T05:16Z",
         "by": "gemini",
         "plan": [
           "Inspect J6072, J6071, and J6075 exact head diff",
@@ -563178,7 +563183,7 @@
           "Author J6076 review evidence PR and run check_all.sh",
           "Push PR, post HOS/OWB reports, and finish J6076"
         ],
-        "note": "Completed line-by-line audit of F1-F3 bindings, assertions, wording, typos, and diffs in J6075 d5973377"
+        "note": "Verified 2-of-2 bit-identical rebuilds, ALL CHECKS PASS, all 5 invariant payload hashes unchanged, direct static-image i"
       },
       "for": "gemini",
       "taskKeys": [
