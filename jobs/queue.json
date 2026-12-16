@@ -347504,13 +347504,13 @@
       "stage": "vo",
       "after": "J5550",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-16T17:27Z",
-      "eta": "2026-12-16T19:27Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-11-25T19:17Z",
-      "result": "",
+      "result": "publish via Claude Code: /private/tmp/J3739-shorts-v02 codex/J3739-shorts-v02",
       "history": [
         {
           "at": "2026-11-25T19:17Z",
@@ -347686,6 +347686,11 @@
           "at": "2026-12-16T17:35Z",
           "by": "codex",
           "what": "step 3 of 4 done: Local evidence complete and repository check_all ALL CHECKS PASS. Branch codex/J3739-shorts-v02 at 4bfe8c9f in /private/tmp/J3739-shorts-v02. Automatic approval review rejected push; no retry. Both fallback durations FAIL, no VO PASS."
+        },
+        {
+          "at": "2026-12-16T17:35Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /private/tmp/J3739-shorts-v02 codex/J3739-shorts-v02"
         }
       ],
       "remaining_action": "Publishing completed evidence through Claude Code, then independent Chief repair decision",
@@ -347712,7 +347717,12 @@
       "required_capabilities": [
         "audio_input"
       ],
-      "for": "codex"
+      "for": "codex",
+      "hold": {
+        "type": "dependency",
+        "condition": "publish via Claude Code: /private/tmp/J3739-shorts-v02 codex/J3739-shorts-v02",
+        "check_at": "2026-12-16T23:35:55+00:00"
+      }
     },
     {
       "id": "J3740",
