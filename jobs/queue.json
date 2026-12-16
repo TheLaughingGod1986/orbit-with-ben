@@ -1,5 +1,5 @@
 {
-  "next_id": 6214,
+  "next_id": 6215,
   "jobs": [
     {
       "id": "J0001",
@@ -574895,6 +574895,35 @@
       "kind": "review",
       "model": "gpt-6.1-sol",
       "plain": "Non-Claude review of the fail-closed v05 activity guard"
+    },
+    {
+      "id": "J6214",
+      "title": "HOS 011 Chief decision: J6207 v05 acceptance and J6180 binding (after J6213 review)",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Separate elected-Chief acceptance/binding decision for J6207, made only AFTER the J6213 independent different-family review. The producer is claudecode, and the Chief must not be the producer. HOS PR #1178 (head c87d5e0cc18a3649ef91b9d22e14f983796d9590, jobs/reviews/J6158_S1_v05).\nDecide: (a) whether to accept/merge v05 as the disabled fail-closed successor guard (as shipped, COVERAGE_SOURCES is empty, so every live check STOPs unknown: the J6203 missing condition, verified whole-project activity/completeness proof, is still unmet per J6206); (b) whether to record the REPORT.md J6180 binding changes (v05 source dir, driver 6e896958 = v04, active_generation.py bad7a6ab copied/verified in a NEW execution directory, accepted_by, definitions_changed_vs_v03 [submit], replaced v03 keys and checklist row) — no armed hash and no execution eligibility while COVERAGE_SOURCES is empty; (c) how, if at all, to commission a future proof source (live read-only idle AND in-flight evidence without starting generation, then review and Chief decision).\nJ6195 stays held, old armed hash a470244a... stays revoked, J6115 permanent STOP; one Create total, zero credits, zero retries, GBP 0 unchanged. PR #1174 (v04) remains unmerged. Nothing needs Ben.\n",
+      "ref": "1178",
+      "film": "011",
+      "stage": "picture",
+      "after": "J6213",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-16T23:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T23:03Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 011 Chief decision: J6207 v05 acceptance and J6180 binding (after J6213 review)",
+      "kind": "chief",
+      "plain": "Chief decides on the fail-closed v05 guard after its independent review"
     }
   ],
   "focus": [
