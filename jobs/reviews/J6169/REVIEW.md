@@ -18,7 +18,7 @@ Return J6169 to its specialist author for one no-spend revision of the existing 
 
 ## Concrete follow-up and holds
 
-Reopen and route J6169 to claudecode for these advisory corrections on HOS PR #1163. Keep the earlier five-step worker plan; the worker must report the correction work honestly, without treating the earlier draft as completed approval. Return the corrected proposal for independent non-producer lock and a bounded commission. No automatic production resume follows completion of the text edits.
+Follow-up J6177 is open for claudecode to make these advisory corrections on HOS PR #1163. J6169 holds publication of this completed ruling via Claude Code after automatic approval review refused the push as an unverified external remote. The local named branch is codex/J6169-chief-review. J6177 must report its own correction steps honestly, without treating the earlier draft as completed approval. Return the corrected proposal for independent non-producer lock and a bounded commission. No automatic production resume follows completion of the text edits.
 
 J3739 stays on its existing dependency hold: corrected J6169 proposal AND independent script lock/commission, then compliant takes, J6033 native-audio review and independent Shorts VO PASS. Its existing 17 December 2026 09:00Z condition verification remains unchanged. Long J6027/J6032 conditions are separate. No spend, picture generation, upload, schedule or privacy change; no Ben action.
 
