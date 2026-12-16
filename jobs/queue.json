@@ -1,5 +1,5 @@
 {
-  "next_id": 6146,
+  "next_id": 6147,
   "jobs": [
     {
       "id": "J0001",
@@ -568814,6 +568814,39 @@
       "remaining_action": "Fix the credit timing and test the actual renderer without making a master",
       "kind": "assembly",
       "plain": "Fix the telescope credit on the first and last frames of the Pluto Short shot"
+    },
+    {
+      "id": "J6146",
+      "title": "Pluto Short 5: independent frame-exact credit re-review",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Independent non-producer re-review after J6145. Read J6000 review and the exact new submitted PR head; reviewer must not have produced the repair. Verify the actual run_render overlay/filtergraph regression credits frames 74-140 (67/67), leaves 73/141 clean, preserves 710-frame duration and all digests, boundaries, source hash, caption/VO/loop inputs, floor thresholds and existing 79 tests. Require exact reviewed head and command/result/hash evidence. Demonstrate bounded moving_video_input for repaired full-size and phone-scale R02; do not claim audio. Prior J6000 passing evidence may be cited only where its exact inputs are unchanged, with hashes. Keep v05 production render disabled and use fresh exclusive local scratch only. Publish independent ACCEPT/FIX recommendation and exact evidence in a privacy-clean PR; no merge, registry enrolment, full master render, NAS write, spend, Short PASS or live change. J5302 remains held. Hand to elected Chief for separate disposition; ACCEPT is advisory and releases nothing. If this worker produced the repair, release for a genuinely independent reviewer.\n",
+      "ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/issues/2029#issuecomment-7769886066",
+      "film": "034",
+      "stage": "edit",
+      "after": "J6145",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-16T12:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-16T12:01Z",
+          "by": "codex",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Independently check the repaired shot and recommend accept or fix",
+      "for": "gemini",
+      "kind": "review",
+      "required_capabilities": [
+        "moving_video_input"
+      ],
+      "plain": "Check the repaired telescope credit in motion and at phone size"
     }
   ],
   "focus": [
