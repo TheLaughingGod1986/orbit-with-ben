@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6117 | any | open (after J6116) | – | – | 011 picture · chief · HOS 011 P3:08b v07 separate non-producer Chief acceptance |  |
 | J6137 | mini | blocked | codex | – | 005 upload · studio · FOH 005: dated reach and referral reassessment on 19 December | J6131,J5235,7765009145 |
 | J6138 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J6153 | mini | open | – | – | 034 edit · assembly · Pluto Short 5: place the checked ESO source file in the film's harvest folder and run its source preflight |  |
+| J6153 | mini | claimed | claudecode | 2026-12-16T16:54Z | 034 edit · assembly · Pluto Short 5: place the checked ESO source file in the film's harvest folder and run its source preflight |  |
 | J6154 | mini | open | – | – | for claudecode · assembly · Relay: stop usage pacing from blocking the elected Chief's own duties (follow-up to the J6101 fix) |  |
 | J6155 | mini | open | – | – | 029 upload · studio · Betelgeuse long: move its private schedule from Wed 23 Dec to Wed 30 Dec (red lane at 7 days) |  |
 
