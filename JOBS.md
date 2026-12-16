@@ -75,7 +75,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5443 | mini | blocked | codex | – | 019 edit · assembly · WW2 019 P-38: assemble the film for Ben's watch on the patched narration |  |
 | J5476 | gemini | blocked | claudecode | – | 021 topic · facts · WW2 021: lane, hook and top-market refresh after bigChannelUntil | J5472 ruling; J5471 |
 | J5477 | any | open (after J5476) | – | – | 021 topic · chief · WW2 021: exact package and script lock decision (after text gate + lane refresh) | J5472 ruling; J5475; J5476 |
-| J5526 | mini | claimed | gemini | 2026-12-16T20:18Z | 064 upload · studio · OWB 064 Every Planet: post and pin its comment once it is Public (Wed 16 Dec 18:00Z) |  |
 | J5615 | mini | blocked | gemini | – | 010 upload · studio · FOH 010 Hobart's Funnies (vmGsNriZV4g): post and pin comment once Public (Tue 22 Dec 17:00Z) |  |
 | J5643 | mini | blocked | codex | – | 009 thumbs · studio · HOS 009: T052 read-only result check |  |
 | J5651 | macbook | blocked | macbook-2 | – | assembly · MacBook: remove ~100 GB of broken temporary fetch files from the slot 1 Orbit clone (found by J5588) |  |
