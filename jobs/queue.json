@@ -574006,19 +574006,32 @@
           "at": "2026-12-16T22:03Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T22:03Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Prepare and test an offline correction for independent review",
+      "remaining_action": "Reading PR1173 submit call path",
       "kind": "assembly",
       "plain": "Prepare the missing safety check before the anesthesia picture experiment",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-16T22:03Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read PR1173 submit path",
+          "Build disabled copy with lock-held active-generation check",
+          "Negative tests + mocks",
+          "Diff, hashes, J6180 binding changes, PR1173 privacy review",
+          "PR + queue review and Chief decision"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
