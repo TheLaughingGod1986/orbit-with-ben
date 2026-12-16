@@ -573082,15 +573082,20 @@
           "at": "2026-12-16T20:47Z",
           "by": "claudecode",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-16T20:49Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: Locked snapshot taken (ledger sha bd63b388…, 793 lines; lock free, released at once). All 8 reservations fully used: headroom 0, every charge posted, liability 0, nothing pending; no process has the ledger open; runner PIDs dead"
         }
       ],
-      "remaining_action": "Reading J6180/J6181 and the shared Flow accounting code",
+      "remaining_action": "Tracing originating jobs for the 8 reservations, then writing the evidence table and HOS PR",
       "kind": "assembly",
       "plain": "Check the old picture reservations blocking the anesthesia film and propose supported corrections",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-16T20:47Z",
+        "at": "2026-12-16T20:49Z",
         "by": "claudecode",
         "plan": [
           "Read J6180/J6181 + predecessor check",
@@ -573098,7 +573103,8 @@
           "Trace 8 reservations",
           "Evidence table + proposed ops PR",
           "Queue Chief review"
-        ]
+        ],
+        "note": "Locked snapshot taken (ledger sha bd63b388…, 793 lines; lock free, released at once). All 8 reservations fully used: hea"
       },
       "taskKeys": [
         "HOS:011",
