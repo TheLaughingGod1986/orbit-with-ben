@@ -107,10 +107,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6103 | mini | open | – | – | review · Verify condition for J5819 |  |
 | J6105 | any | blocked | codex | – | chief · J6101: decide dispatch fix after independent code review |  |
 | J6106 | mini | open | – | – | for claudecode · assembly · Publish J6105 via Claude Code after privacy review (040bdec426) |  |
-| J6107 | mini | claimed | claudecode | 2026-12-16T07:21Z | review · Verify condition for J6105 |  |
 
 Recently finished:
 
+- J6107 done: Verify condition for J6105 (done)
 - J6104 done: J6101: independent advisory review of pinned-review dispatch fix (done)
 - J6102 done: Verify condition for J5678 (done)
 - J6100 done: Verify condition for J5792 (done)
@@ -120,4 +120,3 @@ Recently finished:
 - J6096 done: Verify condition for J5926 (Verified NOT MET: J5991 repair PR1127 open/unreviewed (e6affff0); superseding J5989 PR1131 open at 1e0585b7 with independent J5998 FIX A-D (PR1132 open); no explicit Chief acceptance of an exact helper/controller. J5926 hold updated via --recheck J6096, next check 2026-12-17T01:00Z. Verification only: no restart, copy, NAS write or local removal; J4659 untouched.)
 - J6095 done: Verify condition for J5435 (J5435 condition still UNMET at 00:55Z 16 Dec: vidIQ title score (<=10 cr, new vs current) still not recorded (OWB main BREAKOUT_TESTS_2026-12.md lines 31 and 75 still say pending Claude cloud 0/10 cr; nothing on OWB #1775 or HOS #694/#180; vidIQ MCP unavailable on macbook-2/Mini; Claude cloud out until 16 Dec 04:41Z). HOS PR #1025 (8f90c031) still OPEN, 1 commit, 0 reviews/comments, CONFLICTING/DIRTY against HOS main (75a70a41; PR #1027 merged surgery_long_description_v02.txt; 011 air Thu 24 Dec, Ben watch Tue 22 Dec 18:00, not uploaded). J5435 hold updated via wait --type input --recheck J6095 (last_recheck J6095), next check 2026-12-16T07:00:00Z; report posted OWB #1775 comment 7755143869. No repo files changed outside queue.json (no code PR needed); no live video changed; £0, 0 cr.)
 - J6094 done: Verify condition for J6092 (done)
-- J6093 done: Verify condition for J5717 (done)
