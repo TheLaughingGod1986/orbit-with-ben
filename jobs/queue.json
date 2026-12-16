@@ -574258,9 +574258,14 @@
           "at": "2026-12-16T22:33Z",
           "by": "gemini",
           "what": "step 1 of 6 done: Verified v01d master SHA 53c46ce5 (166,811,043 B, 1296.08s), v01d SRT SHA d08fdec1 (354 cues, 0 proper-noun ASR errors), 27 used archive IDs, Ben OK #7787794677 (2026-12-16T22:26:13Z), and FOH live Data API (14 uploads; 2026-12-29T17:00:00Z free, no prior 019 upload)"
+        },
+        {
+          "at": "2026-12-16T22:35Z",
+          "by": "gemini",
+          "what": "step 2 of 6 done: Rendered and visually inspected 3 close-crop thumbnails + 168x94 phone sheet on NAS (08_Thumbs/J6204_v01/): A clean #01 (1e7ff03d), B LOCKED DIVE #26 (fd1e8e18, maker pick), C DIVE FLAP #60 (bcbdfda4), sheet (5be92164); all Rule 2 & 13 clean, 0 upscaling"
         }
       ],
-      "remaining_action": "Building 3 close-crop Rule-2/13 thumbnail options (#01, #26, #60) and inspecting 168px phone sheet",
+      "remaining_action": "Writing WW2:019 08_Thumbs scripts and 11_Upload-Package files in clean worktree and running youtube:package dry-run",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -574283,9 +574288,9 @@
         "handled": true
       },
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 6,
-        "at": "2026-12-16T22:33Z",
+        "at": "2026-12-16T22:35Z",
         "by": "gemini",
         "plan": [
           "Audit master v01d, captions, sources and live FOH slots",
@@ -574295,7 +574300,7 @@
           "Upload v01d Private scheduled 2026-12-29T17:00Z",
           "Verify readback and register in UPLOADS.json"
         ],
-        "note": "Verified v01d master SHA 53c46ce5 (166,811,043 B, 1296.08s), v01d SRT SHA d08fdec1 (354 cues, 0 proper-noun ASR errors),"
+        "note": "Rendered and visually inspected 3 close-crop thumbnails + 168x94 phone sheet on NAS (08_Thumbs/J6204_v01/): A clean #01 "
       },
       "taskKeys": [
         "WW2:019"
