@@ -564748,9 +564748,14 @@
           "at": "2026-12-16T02:33Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T02:33Z",
+          "by": "codex",
+          "what": "step 0 of 3 done: Confirmed issue 1775 has 2500 comments; urgent because all worker reports are blocked."
         }
       ],
-      "remaining_action": "Studio thread #1775 full (2,500 comments): open new thread issue, update thread.json",
+      "remaining_action": "Restore the full studio message thread and deliver the missing report",
       "kind": "chief",
       "urgent": 4,
       "progress": {
@@ -564758,8 +564763,12 @@
         "of": 3,
         "at": "2026-12-16T02:33Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Confirm thread limit and preserve handoff",
+          "Open continuation and update routing",
+          "Verify delivery and publish repair"
+        ],
+        "note": "Confirmed issue 1775 has 2500 comments; urgent because all worker reports are blocked."
       }
     }
   ],
