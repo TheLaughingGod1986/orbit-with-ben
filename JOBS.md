@@ -110,7 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6116 | any | open (after J6115) | – | – | 011 picture · for gemini · qa · HOS 011 P3:08b v07 independent image review |  |
 | J6117 | any | open (after J6116) | – | – | 011 picture · chief · HOS 011 P3:08b v07 separate non-producer Chief acceptance |  |
 | J6127 | mini | claimed | claudecode | 2026-12-16T09:42Z | 011 picture · assembly · HOS 011 corrected J6115 offline preparation only |  |
-| J6128 | mini | open | – | – | review · Verify condition for J6115 |  |
+| J6128 | mini | claimed | gemini | 2026-12-16T09:47Z | review · Verify condition for J6115 |  |
 
 Recently finished:
 
