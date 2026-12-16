@@ -105,7 +105,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6160 | mini | blocked | claudecode | – | 011 picture · assembly · HOS 011: prepare isolated J6158-S1 successor offline |  |
 | J6169 | mini | blocked | codex | – | 137 script · review · HOS 137: shorter Shorts script proposal after exhausted retakes | J6168 |
 | J6174 | mini | blocked | gemini | – | review · Verify condition for J4484 |  |
-| J6175 | mini | claimed | codex | 2026-12-16T21:36Z | for codex · review · Verify condition for J4678 |  |
 | J6176 | mini | blocked | codex | – | review · Verify condition for J4690 |  |
 | J6177 | mini | blocked | claudecode | – | 137 script · for claudecode · review · HOS 137: correct Shorts proposal after J6169 documentary FIX | J6169 |
 | J6180 | mini | blocked | codex | – | 011 picture · chief · HOS 011: decide explicit live commission for accepted J6158-S1 wiring |  |
@@ -118,23 +117,9 @@ Recently finished:
 - J6181 done: Verify condition for J6180 (NOT MET: shared Flow ledger unchanged since 14 Dec 11:32Z; all 8 HOS013 reservations still active; no reconciliation job queued. J6180 hold re-recorded (--recheck J6181), next check 2026-12-17T06:00Z. Read-only; no lock, browser, credit or write outside the queue.)
 - J6179 done: Publish J6175 via Claude Code after privacy review (ea03e06b60) (KEEP publication: full three-file diff and existing Chief ruling accepted at ea03e06b60. PR 2057 merged eccda50ef8826430021b13fe094d89567a9755de with studio role identity; included PR 2051 also merged. CI intentionally excludes jobs evidence; 13 privacy tests passed after fixing test import path. J4678 reopened solely for existing Related work, then required 2027-01-13T12:00Z spacing/Buffer wait, due Jan 14 18:00Z; J4761 unchanged. J6175 accepted for verification closeout. No live action or film-stage PASS.)
 - J6178 done: Publish J6169 via Claude Code after privacy review (e5165010c6) (Chief review accepted publication only: PR2055 verified MERGED to main at b24176ccc678561c245b27c9b3c596fbf8514b17, reviewed head e5165010c6. Full diff privacy-clean; safe merger scanned 3 commits, zero personal matches or unapproved identities. No-check exception recorded at thread 7782936802. J6169 remains dependency-held on J6177/J6183 independent script lock and bounded commission; next verification 2026-12-16T20:00:00Z. J3739 and long holds unchanged; no script/VO PASS, spend or live action.)
+- J6175 done: Verify condition for J4678 (J6179 accepted verification deliverable and merged PR 2057 eccda50ef8 including worker PR 2051 and authenticated API proof. J4678 reopened only for existing Related work, then required Jan 13 12:00Z spacing/Buffer input wait; Jan 14 18:00Z deadline and J4761 remain. No live changes or film-stage PASS.)
 - J6173 done: Verify condition for J5288 (done)
 - J6172 done: Publish J6170 via Claude Code after privacy review (c498e300a9) (Chief ACCEPT publication only. Reviewed all six evidence files at c498e300a9; owner PR1164 against main, required CI green. Role-identity merge 91ebde181e9b5562f1d9e01c1ca398d84a179c08 verified MERGED; privacy guards clear. J6170 offline ACCEPT stands; close fulfilled parent publication hold to enable dependent J6171 disabled wiring preparation, then independent wiring review and explicit live commission. J6115 STOP and all film holds preserved; no execution or film PASS.)
 - J6171 done: HOS 011: prepare accepted successor wiring offline (Chief ACCEPT offline wiring only, independent Codex review of claudecode producer eff847d4. HOS PR 1165 merged 7a21b4f6; ruling and independent evidence PR 1166 merged 49772a58. All 18 hashes match, exact accepted patch, 117 tests OK zero skips, harness 30/30, check_all PASS. LIVE_AUTHORIZED False; no execution/image acceptance/stage PASS. Follow-up J6180 depends on J6171: elected-Chief fresh predecessor/accounting check and explicit bounded live-commission decision; separate execution/review/acceptance jobs only after that decision. J6115 permanently STOP-held, J6116/J6117 dependencies and all film holds unchanged. No Ben action.)
 - J6170 done: HOS 011: independent Chief review of corrected predecessor proposal (Publication hold fulfilled and deliverable checked by J6172. Independent offline ACCEPT and evidence on main via HOS PR1164 merge 91ebde181e9b5562f1d9e01c1ca398d84a179c08; corrected proposal PR1161 merged as 3895dbaf. J6171 after J6170 is next: disabled versioned wiring preparation only, followed by independent Chief wiring review and separate explicit live commission. No execution or film PASS; J6115 permanent STOP, J6116/J6117 dependencies, criterion 6 FIX and all film/watch holds preserved.)
 - J6168 done: Publish J3739 via Claude Code after privacy review (4bfe8c9fa3) (Chief ruling: publication evidence accepted; HOS PR1162 merged to main at 15827356a20ff4474749112ac0277c42ff0cae40, exact head 4bfe8c9fa3, six green checks and role-identity privacy guard clean. No Shorts VO PASS. J3739 stays dependency-held for J6169 no-spend shorter-script proposal plus independent non-producer Chief lock and bounded commission; verify 2026-12-17T09:00Z. J6033 native-audio review remains required. No spend or live changes.)
-- J6167 done: First-day check at 6 h: "What Happens When Gliese 710 Passes Through the Oort Cloud?" (f17XCtUmN-g) ("What Happens When Gliese 710 Passes Through the Oort Cloud?" (f17XCtUmN-g) · Orbit With Ben · Short · went live Wed 16 Dec 11:30 London
-At 6 h: views 185 · Studio rank 8 of 10 · shown in feed about 551 (from 177 feed views) · stayed to watch 32.1% · average viewed 75.7%
-Usual for this channel: stayed to watch 33.2%, average viewed 70.5%
-
-Verdict: USUAL
-  - 185 views at 6 h; the last 10 checked at the same age had 394 (median).
-  - 185 views at 6 h; Studio says the usual for us at this age is 280.
-  - Studio ranks it 8 of 10 against our latest videos at the same age.
-
-What is different about this one
-  - "Gliese" was in the title of 3 earlier Shorts: they had 1101 views by the next morning (median), against 255 for all Shorts.
-  - The title starts with "What", like 8 earlier Shorts: they had 519 views by the next morning (median), against 255 for all Shorts.
-
-Do now
-  - Nothing to fix.)
