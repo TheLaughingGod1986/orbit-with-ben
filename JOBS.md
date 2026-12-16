@@ -111,7 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6170 | any | blocked | codex | – | 011 picture · chief · HOS 011: independent Chief review of corrected predecessor proposal | https://github.com/TheLaughingGod1986/history-of-science/pull/180#issuecomment-7779574421 |
 | J6171 | mini | open (after J6170) | – | – | 011 picture · assembly · HOS 011: prepare accepted successor wiring offline |  |
 | J6172 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6170 via Claude Code after privacy review (c498e300a9) |  |
-| J6173 | mini | open | – | – | review · Verify condition for J5288 |  |
+| J6173 | mini | claimed | claudecode | 2026-12-16T20:15Z | review · Verify condition for J5288 |  |
 
 Recently finished:
 
