@@ -570262,9 +570262,14 @@
           "at": "2026-12-16T17:02Z",
           "by": "claudecode",
           "what": "step 0 of 5 done: Claimed; reading J5831/J5801 and the probe"
+        },
+        {
+          "at": "2026-12-16T17:05Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: Codex CLI 0.160->0.178.0 done (rollback: npm i -g @openai/codex@0.177.4); gpt-6.1-sol + gpt-6-astra SMOKE-OK exit 0 with relay flags. Probe now sends the clip to gpt-6.3-astra as localAudio over codex app-server; mp4 as localVideo is refused (RPC -32600); 5 mocked-CLI tests added, 15/15 pass"
         }
       ],
-      "remaining_action": "Upgrade the Mini's Codex CLI to 0.178.0 with a tested rollback",
+      "remaining_action": "Run 8 blind codex probe rounds, then 3 strict rounds on a locked Short VO",
       "due": "2026-12-17T18:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -570272,9 +570277,9 @@
       "mini_only": true,
       "urgent": 4,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-16T17:02Z",
+        "at": "2026-12-16T17:05Z",
         "by": "claudecode",
         "plan": [
           "Upgrade Codex CLI with rollback",
@@ -570283,7 +570288,7 @@
           "3 strict studio-audio rounds",
           "PR and park for Chief"
         ],
-        "note": "Claimed; reading J5831/J5801 and the probe"
+        "note": "Codex CLI 0.160->0.178.0 done (rollback: npm i -g @openai/codex@0.177.4); gpt-6.1-sol + gpt-6-astra SMOKE-OK exit 0 with"
       }
     },
     {
