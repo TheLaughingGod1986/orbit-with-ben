@@ -570257,9 +570257,14 @@
           "at": "2026-12-16T17:02Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-16T17:02Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: Claimed; reading J5831/J5801 and the probe"
         }
       ],
-      "remaining_action": "Upgrade Codex, teach the probe to attach audio/video for GPT 6.3, run 8+3 blind trials, open a PR",
+      "remaining_action": "Upgrade the Mini's Codex CLI to 0.178.0 with a tested rollback",
       "due": "2026-12-17T18:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -570268,11 +570273,17 @@
       "urgent": 4,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-16T17:02Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Upgrade Codex CLI with rollback",
+          "Probe attaches media + tests",
+          "8 blind probe rounds",
+          "3 strict studio-audio rounds",
+          "PR and park for Chief"
+        ],
+        "note": "Claimed; reading J5831/J5801 and the probe"
       }
     },
     {
