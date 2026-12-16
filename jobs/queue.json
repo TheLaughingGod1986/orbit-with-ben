@@ -527547,9 +527547,14 @@
           "at": "2026-12-16T06:35Z",
           "by": "relay",
           "what": "condition verification queued: J6114"
+        },
+        {
+          "at": "2026-12-16T08:03Z",
+          "by": "macbook",
+          "what": "condition recorded; next verification 2026-12-16T14:05:00Z"
         }
       ],
-      "remaining_action": "Chief to review PR #1929/#1980/#1988/#1990/#2001/J6007, authorize Slot 1 tmp_pack cleanup scope, and route J5651 off Codex --approve-for-me before re-running cleanup",
+      "remaining_action": "Chief to review PR #1929/#2019/J6114, authorize Slot 1 tmp_pack cleanup scope, and route J5651 off Codex --approve-for-me before re-running cleanup",
       "kind": "assembly",
       "plain": "Frees about 100 GB on the MacBook by deleting half-finished downloads left behind by a stuck update",
       "progress": {
@@ -527566,11 +527571,10 @@
       "hold": {
         "type": "input",
         "condition": "Chief review of PR #1929 and authorization for Slot 1 tmp_pack cleanup (explicit approval of git prune --expire=2.hours.ago scope or narrower cleanup command) plus routing J5651 off Codex --approve-for-me (which rejected both rm and git prune)",
-        "check_at": "2026-12-16T07:35:02+00:00",
-        "last_recheck": "J6007",
-        "checked_at": "2026-12-15T06:32:07+00:00",
-        "checked_by": "macbook",
-        "recheck_task": "J6114"
+        "check_at": "2026-12-16T14:05:00Z",
+        "last_recheck": "J6114",
+        "checked_at": "2026-12-16T08:03:27+00:00",
+        "checked_by": "macbook"
       }
     },
     {
