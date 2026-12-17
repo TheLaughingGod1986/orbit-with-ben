@@ -584096,9 +584096,14 @@
           "at": "2026-12-17T23:27Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T23:28Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: J5729 recovers Long (P2:08a) without Create and corrects Squire (P4:09b) and Simpson (P5:04b); independent Chief acceptance completes the seven starts",
+      "remaining_action": "Checking HOS 011 P4:09b Squire start evidence",
       "kind": "review",
       "recheck_of": "J5717",
       "due": "2026-12-18T00:25:06+00:00",
@@ -584114,11 +584119,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-17T23:27Z",
+        "at": "2026-12-17T23:28Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J5717 history",
+          "Check Squire P4:09b evidence",
+          "Record wait + finish"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
