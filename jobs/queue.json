@@ -1,5 +1,5 @@
 {
-  "next_id": 6286,
+  "next_id": 6287,
   "jobs": [
     {
       "id": "J0001",
@@ -581301,6 +581301,36 @@
       "due": "2026-12-18T18:00:00Z",
       "kind": "chief",
       "plain": "Deciding which of the last five Evolution shots are usable and how to fix the one broken shot"
+    },
+    {
+      "id": "J6286",
+      "title": "HOS 013 row 64: build the free Route A plate (clean 3.2 s of take 2 + public-domain Spencer portrait)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "HOS 013 row 64 (P6:06b_spencer_coined, film 490.72-496.54 s, 5.82 s) Route A build, £0. Only if the Chief ruling job this follows picked Route A; if it picked Route B (paid retake) or anything else, release with a note and let the Chief cancel this.\n\nMake a 5.82 s silent 1280x720 24 fps plate on the NAS (archive_v01_retake8 sibling, new name ..._t2_routeA_v01.mp4, never overwrite):\n- 0.00-3.20 s: exact frames from P06_06b_spencer_coined_t2.mp4 (sha 270ce75c..., NAS archive_v01_retake8), no speed change.\n- 3.20-5.82 s: the public-domain Herbert Spencer portrait (Commons File:Herbert_Spencer.jpg, already pulled for this shot's WHO overlay; NAS 07_Edit-Project/code_graphics_v01/who_overlays/ and archive_pulls_v01/raw/who_herbert_spencer.jpg) framed in the house style (frame/texture as the film's other archive stills, e.g. 04b_arch_mendel_1866_paper), gentle push no faster than the film's other archive holds, a short dissolve (<=8 frames) at 3.20 s.\n- Run picture_qa / the film's usual gates; record source URL, licence (PD), hashes, recipe and commands in jobs/reviews/<this id>/ROUTE_A.md (HOS PR, no media in git). Do not change the locked VO, the picture plan or receipts keep flags.\nProducer must not review it; an independent review follows. £0, 0 credits.\n",
+      "ref": "J6283",
+      "film": "013",
+      "stage": "picture",
+      "after": "J6285",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-17T14:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-17T14:54Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Build the 5.82 s row 64 plate from take 2 0-3.20 s plus the PD Spencer portrait; record sources and gates",
+      "due": "2026-12-19T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Fixing the broken Herbert Spencer shot with the clean part of the clip and a free portrait"
     }
   ],
   "focus": [
