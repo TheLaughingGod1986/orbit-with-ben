@@ -560726,9 +560726,14 @@
           "at": "2026-12-17T01:02Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: J6033 independent native-audio review complete (KEEP) in HOS PR #1186 (02_Voiceover/J6033/REVIEW.md, check_all.sh ALL CHECKS PASS, HOS desk #694 comment 7791173226). Both v03 take-1 fallbacks clean (S01 18.338s/18.738s cut sha 7e75c5ca..., S02 18.252s/18.652s cut sha d3151d85..., atempo=1.03, no pause cuts, repaired vo_check PASS, S01 'one hundred' 6.32s to 'resistance' 8.29s -> overlay 6.32-8.59s hold 2.27s PASS). Needs independent non-producer Chief (not codex, gemini, or claudecode per J6183 s6.3) to merge PR #1186 and issue HOS 137 Shorts VO PASS."
+        },
+        {
+          "at": "2026-12-17T01:07Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-17T04:45:00Z"
         }
       ],
-      "remaining_action": "Parked for independent Chief Shorts VO PASS and HOS PR #1186 merge",
+      "remaining_action": "Independent Claude decides whether the two Accidental Inventions voice-overs can be approved",
       "for": "gemini",
       "kind": "review",
       "plain": "Listens to the new voice-overs for two Accidental Inventions Shorts and checks they fit the length",
@@ -560748,7 +560753,12 @@
       },
       "taskKeys": [
         "HOS:137"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "J6183 section 6.3 prohibits Codex, Gemini and Claude Code issuing this VO PASS. Gemini KEEP and HOS PR 1186 checks reviewed; no FAIL found in documentary evidence. Independent Claude must review PR 1186, issue or refuse Shorts VO PASS on exact hashes and overlay 6.32-8.59s, then merge via role-identity workflow. Claude availability reset recorded at 2026-12-17T04:41:00Z; recheck then. Keep J6033 and picture spend held until that recorded decision; no new takes authorized.",
+        "check_at": "2026-12-17T04:45:00Z"
+      }
     },
     {
       "id": "J6034",
