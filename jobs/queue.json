@@ -578983,13 +578983,13 @@
       "stage": "thumbs",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-17T10:05Z",
-      "eta": "2026-12-17T12:05Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-17T10:03Z",
-      "result": "",
+      "result": "C v02 RESISTOR/STARTED/HEART (gold HEART) on B plate01, 1.081x crop, 0 gen/0 cr/£0; NAS master sha256 d0f68d32..., preview/style/provisional 8:30 badge sheets; THUMBS_INDEX_v03 (v02 kept) + thumbnails stage waiting in HOS PR #1199 (not merged); check_all 137 ALL PASS; originals hash-verified. Panel J6259/J6260/J6261 (maker claudecode excluded) -> Chief decision J6262. Caveats: B/C share one plate; 'STARTED HEART' overclaim check asked of panel.",
       "history": [
         {
           "at": "2026-12-17T10:03Z",
@@ -579015,6 +579015,11 @@
           "at": "2026-12-17T10:11Z",
           "by": "claudecode",
           "what": "step 5 of 5 done: THUMBS_INDEX_v03 + status in HOS PR #1199; check_all 137 ALL PASS; panel J6259-J6261 + Chief decision J6262 queued"
+        },
+        {
+          "at": "2026-12-17T10:11Z",
+          "by": "claudecode",
+          "what": "done: C v02 RESISTOR/STARTED/HEART (gold HEART) on B plate01, 1.081x crop, 0 gen/0 cr/£0; NAS master sha256 d0f68d32..., preview/style/provisional 8:30 badge sheets; THUMBS_INDEX_v03 (v02 kept) + thumbnails stage waiting in HOS PR #1199 (not merged); check_all 137 ALL PASS; originals hash-verified. Panel J6259/J6260/J6261 (maker claudecode excluded) -> Chief decision J6262. Caveats: B/C share one plate; 'STARTED HEART' overclaim check asked of panel."
         }
       ],
       "remaining_action": "Closing job; Chief decides C v02 after panel (J6262)",
@@ -579037,7 +579042,8 @@
       },
       "taskKeys": [
         "HOS:137"
-      ]
+      ],
+      "done_ref": "1199"
     },
     {
       "id": "J6259",
