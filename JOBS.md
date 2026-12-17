@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6218 | mini | blocked | gemini | – | 019 upload · studio · Field Order History analytics read ccoolnATNbw 48h |  |
 | J6225 | mini | blocked | codex | – | studio · First-day check at 48 h: "Solar System Explained: Every Planet in 12 Minutes" (7WOH8YGkPgU) | J6222 |
 | J6232 | mini | open | – | – | 137 shots · review · HOS 137: re-time the picture plan to the passed voice-overs and price it |  |
-| J6233 | mini | open | – | – | 137 thumbs · thumb · HOS 137: build the long's thumbnail from the brief |  |
+| J6233 | mini | claimed | gemini | 2026-12-17T06:49Z | 137 thumbs · thumb · HOS 137: build the long's thumbnail from the brief |  |
 
 Recently finished:
 
