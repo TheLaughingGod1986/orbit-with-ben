@@ -579532,9 +579532,14 @@
           "at": "2026-12-17T10:56Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T10:56Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Independently verify WW2 PR #503 commit 4f33da1f Sources fix and open review PR",
+      "remaining_action": "Checking PR #503 delta d304f6b6..4f33da1f",
       "due": "2026-12-17T15:00:00Z",
       "for": "claudecode",
       "kind": "review",
@@ -579542,12 +579547,19 @@
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-17T10:56Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Delta + Sources lines",
+          "Sync + invariants",
+          "Checks + mergeability",
+          "Report PR"
+        ]
+      },
+      "taskKeys": [
+        "WW2:014"
+      ]
     },
     {
       "id": "J6266",
