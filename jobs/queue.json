@@ -581657,16 +581657,21 @@
           "at": "2026-12-17T15:48Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Merged claudecode Step-1 records PR #1209 as acting Chief via safe_pr_merge.py (66/66 KEEP manifest on main); inspecting v03f-r4 rough and 007/009 assemblers to build cut v01 assembler"
+        },
+        {
+          "at": "2026-12-17T15:56Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Merged Step-1 PR #1209 (d5e35efb); built & smoke-tested 1920x1080@50fps _assemble_cut_v01.py (4dceb105 on gemini/J6288-hos013-cut-v01); launched full render + £0 synth score + SFX + 5 gates detached in tmux J6288-cut-v01-render"
         }
       ],
-      "remaining_action": "Design and build 1920x1080 cut v01 assembler, overlays, music score and SFX kit",
+      "remaining_action": "Wait for detached tmux render J6288-cut-v01-render (.done file), verify all 5 gates, commit pack metadata to HOS PR, and park for J6289",
       "due": "2026-12-21T18:00:00Z",
       "kind": "assembly",
       "plain": "Putting the finished Evolution film together from every approved shot",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-17T15:48Z",
+        "at": "2026-12-17T15:56Z",
         "by": "gemini",
         "plan": [
           "Record 66 KEEPs + manifest",
@@ -581675,7 +581680,7 @@
           "Run film gates",
           "HOS PR + park for review"
         ],
-        "note": "Merged claudecode Step-1 records PR #1209 as acting Chief via safe_pr_merge.py (66/66 KEEP manifest on main); inspecting"
+        "note": "Merged Step-1 PR #1209 (d5e35efb); built & smoke-tested 1920x1080@50fps _assemble_cut_v01.py (4dceb105 on gemini/J6288-h"
       },
       "taskKeys": [
         "HOS:013"
