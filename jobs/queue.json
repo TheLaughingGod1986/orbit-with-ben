@@ -1,5 +1,5 @@
 {
-  "next_id": 6313,
+  "next_id": 6314,
   "jobs": [
     {
       "id": "J0001",
@@ -583885,6 +583885,35 @@
       "taskKeys": [
         "HOS:013"
       ]
+    },
+    {
+      "id": "J6313",
+      "title": "MacBook: remove 510 orphaned tmp_pack_* files (~104.5 GB) from Slot 1 Orbit clone (supersedes J5651, Gemini maintenance)",
+      "needs": "macbook",
+      "repo": "owb",
+      "body": "Acting Chief ruling (`gemini`, 17 Dec 2026) superseding `J5651` (blocked 13–17 Dec because Codex `--approve-for-me` rejected both manual `rm` and `git prune --expire=2.hours.ago`; blocked inspection report PR `#1929` merged). Routed directly to MacBook Gemini (`--needs macbook --model gemini-agy`, no `--kind`, no `--for`) following the `J5834`/`J6166` precedent so `macbook_worker.py` runs it on `agy` rather than Codex `--approve-for-me`.\n\n**Explicit Acting Chief scope authorization (strictly narrower than `git prune`):**\nRemove **ONLY** orphaned regular files matching `tmp_pack_*` strictly older than 2 hours (`mtime < now - 7200s`) inside the single Slot 1 directory `worker/orbit-with-ben/.git/objects/pack/` (left by aborted fetches on 11–12 Dec; Git `count-objects -v` classifies them as `garbage: 510`, `size-garbage: 102078883` KiB = 104.53 GB, and never reads them). **Do NOT run `git prune`** (do not delete loose unreachable objects). **Never** touch `pack-*.pack`, `pack-*.idx`, any other file, any other clone, or `/Volumes/data` (NAS).\n\n**Required steps:**\n1. Verify zero active `git` processes are running against `worker/orbit-with-ben`. If any `git` process is running there, stop cleanly and release/wait rather than unlinking.\n2. Record **before** measurements:\n   - `df -k` free disk bytes on the MacBook root volume\n   - `git -C <slot1-clone> count-objects -v` (record `garbage` and `size-garbage`)\n   - exact count and total byte size of regular non-symlink `tmp_pack_*` files older than 2 hours in `<slot1-clone>/.git/objects/pack/`\n3. Unlink **only** those verified files via Python (`Path.unlink`) enforcing all four guards per path before unlink:\n   - `p.parent.resolve() == pack_dir.resolve()`\n   - `p.name.startswith(\"tmp_pack_\")`\n   - `p.is_file() and not p.is_symlink()`\n   - `(now - p.stat().st_mtime) > 7200`\n4. Record **after** measurements:\n   - exact count and bytes removed\n   - remaining `tmp_pack_*` count in Slot 1 pack dir\n   - `git -C <slot1-clone> count-objects -v` (confirm `garbage: 0`, `size-garbage: 0`)\n   - `df -k` free disk bytes (before -> after)\n   - `git -C <slot1-clone> fsck --connectivity-only` (must exit 0)\n   - `git -C <slot1-clone> fetch -q origin +refs/heads/main:refs/remotes/origin/main` (must exit 0)\n5. Read-only check on Slot 2 (`worker/slot2/orbit-with-ben/.git/objects/pack/`): record `tmp_pack_*` count (do not modify Slot 2).\n6. Write `jobs/reviews/<this-job-id>/REPORT.md` on branch `macbook/<this-job-id>` (from clean detached worktree, role identity), run `PYTHONPATH=scripts python3 -m unittest scripts/test_no_private_network.py scripts/test_email_ratchet.py` and `python3 scripts/git_identity.py check`, open a PR, and mark this job `done` with before/after measurements and PR ref.\n\nZero spend, zero NAS changes, zero YouTube/Studio changes.\n",
+      "ref": "J5651",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-17T23:06Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-17T23:06Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Unlink only >2h old tmp_pack_* files in Slot 1 .git/objects/pack/, verify fsck/fetch, and report before/after disk space",
+      "model": "gemini-agy",
+      "plain": "Frees about 104 GB on the MacBook by removing only the 510 orphaned tmp_pack_* fetch temp files in the Slot 1 Git clone"
     }
   ],
   "focus": [
