@@ -577639,19 +577639,30 @@
           "at": "2026-12-17T06:02Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T06:04Z",
+          "by": "macbook-2",
+          "what": "step 1 of 6 done"
         }
       ],
-      "remaining_action": "Correcting remaining graphic timing and animation before independent review",
+      "remaining_action": "Inspecting PR 1191 v03 files, J6232 review, locked script, FACT_NOTES and word timings",
       "due": "2026-12-21T18:00:00Z",
       "kind": "review",
       "plain": "Finishing the teaching graphics and title animation for Accidental Inventions",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-17T06:02Z",
+        "step": 1,
+        "of": 6,
+        "at": "2026-12-17T06:04Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect v03 & locked VO/script",
+          "Fix P1/P4 overlay timing",
+          "Complete marker-to-overlay map & timelines",
+          "Fix Shorts title animation",
+          "Build v04 & run audits/CI",
+          "Push PR & report"
+        ]
       }
     },
     {
