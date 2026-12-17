@@ -580116,9 +580116,14 @@
           "at": "2026-12-17T11:42Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T11:43Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Verify WW2 PR #508 @ bfaab3e4 and report PASS or FIX for Chief merge",
+      "remaining_action": "Reading WW2 PR #508 diff",
       "kind": "review",
       "plain": "Independently check WW2 PR #508 (Dambusters Studio finish readback) before Chief merge",
       "rerouted_from": {
@@ -580131,12 +580136,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-17T11:42Z",
+        "of": 4,
+        "at": "2026-12-17T11:43Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read PR diff",
+          "Check readback vs API",
+          "Check status+UPLOADS+CI",
+          "Report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:014"
+      ]
     }
   ],
   "focus": [
