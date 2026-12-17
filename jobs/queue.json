@@ -560681,20 +560681,34 @@
           "at": "2026-12-17T00:56Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T00:56Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J6033; inspecting studio rules, J3739 deliverables, and audio input capability"
         }
       ],
-      "remaining_action": "Listen to the HOS 137 Shorts v03 takes once J3739 delivers them, and write KEEP or FIX",
+      "remaining_action": "Read HOS rules, v03 scripts, Chief rulings, and locate J3739 audio files",
       "for": "gemini",
       "kind": "review",
       "plain": "Listens to the new voice-overs for two Accidental Inventions Shorts and checks they fit the length",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-17T00:56Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read rules and J3739 inputs",
+          "Listen natively to S01 and S02 audio",
+          "Verify timings, sha256, vo_check and S01 onsets",
+          "Write REVIEW.md and open HOS PR",
+          "Report on desk and update job status"
+        ],
+        "note": "Claimed J6033; inspecting studio rules, J3739 deliverables, and audio input capability"
+      },
+      "taskKeys": [
+        "HOS:137"
+      ]
     },
     {
       "id": "J6034",
