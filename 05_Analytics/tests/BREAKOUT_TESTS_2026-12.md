@@ -82,7 +82,7 @@ Scored strictly blind before any 48-hour reads exist (method and validation in `
 |---|---|---:|---:|---:|---|
 | 1 | Stuka `YR4Hbvg5-iw` — "The Dive Bomber Built to Pull Out Even If Its Pilot Blacked Out" (live 11 Dec, `J5430`, WW2 PR #443; `DESCRIPTION_v02` starts "Ju 87 Stuka:"; Studio + Data API verified; scheduled Private Tue 15 Dec 17:00Z, thumbnail unchanged) | | | | pending 48 h read (`J5092`, 17 Dec) |
 | 1c | Mosquito (control) | | | | |
-| 2 | Dambusters | | | | |
+| 2 | Dambusters `-wX7mzNM4DY` — **actual search-title launch** `"Dambusters: How the Bouncing Bomb Worked"` (NOT the children's-marbles person-led-title treatment above; kept exact Ben-OK'd `J6256` brief title; Option A `IT BOUNCED`, SHA `79efa88e`; uploaded Private `J6256` scheduled Sat 19 Dec 17:00Z, HD `PT22M29S`, en-GB captions serving; do not conflate with person-led-title treatment in `J5436` readout) | | | | pending 48 h read (`J6269`, 21 Dec) |
 | 3 | Hobart's Funnies | | | | |
 | 4 | HOS 011 — "The Dentist Who Proved Anesthesia After Students Called It a Fake" (HOS PR #1025; vidIQ score pending Claude cloud, 0/10 cr) | | | | |
 | 5 | SLEEP01 | | | | |
