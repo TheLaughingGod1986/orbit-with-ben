@@ -1,5 +1,5 @@
 {
-  "next_id": 6289,
+  "next_id": 6290,
   "jobs": [
     {
       "id": "J0001",
@@ -581396,6 +581396,36 @@
       "due": "2026-12-21T18:00:00Z",
       "kind": "assembly",
       "plain": "Putting the finished Evolution film together from every approved shot"
+    },
+    {
+      "id": "J6289",
+      "title": "HOS 013: independent review of first cut v01 (J6288) before Ben's watch",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent review of HOS 013 Evolution first cut v01 from the job this follows (reviewer must not be that job's producer). Check the KEEP manifest against every receipt/Chief ruling (66 rows, hashes, windows), sync to the locked VO, overlays/labels spelling, gaps/black frames, gates, and the row 64 fix in context. Write jobs/reviews/<this id>/REVIEW.md (HOS PR): PASS or FIX list. State the input capability you actually used (no claimed playback/audio unless demonstrated). Park for the Chief, who stages the cut for Ben's watch (target Tue 22 Dec, hard cutoff Mon 28 Dec). £0.\n",
+      "ref": "J6283",
+      "film": "013",
+      "stage": "edit",
+      "after": "J6288",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-17T14:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-17T14:54Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Check cut v01 against the KEEP manifest and gates; PASS or FIX for the Chief",
+      "due": "2026-12-22T12:00:00Z",
+      "kind": "review",
+      "plain": "A second agent checks the assembled Evolution film before it goes to Ben"
     }
   ],
   "focus": [
