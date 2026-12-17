@@ -583631,10 +583631,10 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-17T21:45Z",
+      "eta": "2026-12-17T22:45Z",
       "created_by": "refill",
       "created_at": "2026-12-17T21:27Z",
       "result": "",
@@ -583673,6 +583673,11 @@
           "at": "2026-12-17T21:44Z",
           "by": "gemini",
           "what": "reopened"
+        },
+        {
+          "at": "2026-12-17T21:45Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Chief: merge PR #2073 and open a fix job for f17X line 1",
@@ -583681,7 +583686,15 @@
       "taskKeys": [
         "OWB:064",
         "OWB:028"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-17T21:45Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6311",
