@@ -577917,13 +577917,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-17T06:50Z",
-      "eta": "2026-12-17T08:50Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-17T06:33Z",
-      "result": "",
+      "result": "For J6032 (Chief code decision): PR 1194 now at 1e19561a (fix 8761be15), CI all green. vo_check: a replace whose number/date values differ (1928/1929, 25th/24th, 300/200) never counts as sounds-alike; FAILs with 'number/date value differs'. Threshold 0.7 and spelling aliases unchanged. 6 new main() verdict/exit tests (mocked ASR + media): wrong year/day/amount, missing number word, correct forms (1928, May 25, $200,000, 1.8), alias still warns; 22/22 pass, 2 fail on ac4ac946; endpoint 15/15. Seven J3739 v01 WAVs re-run read-only: hashes, verdicts, exit codes and every flag identical to ac4ac946 run (part01 FAIL 2 = megohm insert + Ake/orca; parts 02-05 and s01/s02 PASS); no real diff has a differing number value. RERUN_vo_check.md updated, no listening claimed, no spend, no status change. Not merged; J6032 left blocked for Chief code decision + native-audio listen.",
       "history": [
         {
           "at": "2026-12-17T06:33Z",
@@ -577969,6 +577969,11 @@
           "at": "2026-12-17T06:55Z",
           "by": "claudecode",
           "what": "step 3 of 5 done: Rerun done: 7 WAVs hashes/verdicts/flags identical to ac4ac946 run (Part01 FAIL 2, others PASS); no real diff has differing number values. Pushed 1e19561a to PR 1194"
+        },
+        {
+          "at": "2026-12-17T06:57Z",
+          "by": "claudecode",
+          "what": "done: For J6032 (Chief code decision): PR 1194 now at 1e19561a (fix 8761be15), CI all green. vo_check: a replace whose number/date values differ (1928/1929, 25th/24th, 300/200) never counts as sounds-alike; FAILs with 'number/date value differs'. Threshold 0.7 and spelling aliases unchanged. 6 new main() verdict/exit tests (mocked ASR + media): wrong year/day/amount, missing number word, correct forms (1928, May 25, $200,000, 1.8), alias still warns; 22/22 pass, 2 fail on ac4ac946; endpoint 15/15. Seven J3739 v01 WAVs re-run read-only: hashes, verdicts, exit codes and every flag identical to ac4ac946 run (part01 FAIL 2 = megohm insert + Ake/orca; parts 02-05 and s01/s02 PASS); no real diff has a differing number value. RERUN_vo_check.md updated, no listening claimed, no spend, no status change. Not merged; J6032 left blocked for Chief code decision + native-audio listen."
         }
       ],
       "remaining_action": "Waiting for PR 1194 CI, then report to J6032",
@@ -577991,7 +577996,8 @@
       },
       "taskKeys": [
         "HOS:137"
-      ]
+      ],
+      "done_ref": "history-of-science PR #1194 head 1e19561a2aa7e1010ede47b2c5042dbd9c736082"
     },
     {
       "id": "J6247",
