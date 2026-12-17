@@ -580645,9 +580645,14 @@
           "at": "2026-12-17T13:43Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T13:43Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Brief read; merged DECISION.md (J6280 revision) + Chief reopen corrections: description v02 only"
         }
       ],
-      "remaining_action": "Wait for J6280 revised DECISION.md and Chief merge, then write HOS 137 description v02 only (no Part 01 VO splice or PICTURE_PLAN_v04 re-time)",
+      "remaining_action": "Write HOS 137 description v02 from merged DECISION §4 and open a HOS PR",
       "kind": "script",
       "plain": "Write the new description and record the new opening cut order for Accidental Inventions",
       "rerouted_from": {
@@ -580660,12 +580665,20 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-17T13:43Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read sources and v01",
+          "Write description v02 + manifest",
+          "Run check_all 137",
+          "Open HOS PR for review"
+        ],
+        "note": "Brief read; merged DECISION.md (J6280 revision) + Chief reopen corrections: description v02 only"
+      },
+      "taskKeys": [
+        "HOS:137"
+      ]
     },
     {
       "id": "J6278",
