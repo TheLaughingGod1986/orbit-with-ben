@@ -579864,13 +579864,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-17T11:16Z",
-      "eta": "2026-12-17T13:16Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-17T11:14Z",
-      "result": "",
+      "result": "PASS: WW2 PR #507 (77a0315e) and OWB PR #2064 (5bf3bd84) verified at exact heads. CI green on #507; local pr_checks clean; role identity; no email/secrets; NAS SHAs e5e3d5d1/79efa88e re-hashed match; independent read-only Data API read of -wX7mzNM4DY matches readback (Private, publishAt 2026-12-19T17:00Z, HD PT22M29S, desc byte-equal, 10 tags, en-GB caption serving, playlist pos 11). OWB #2064 row 2 accurate (no CI by design, 05_Analytics paths-ignored). Note: 014 stages.upload.state still 'review' (018/019 use 'done'). Chief: merge both via safe_pr_merge.py and close J6256 to unblock J6267. Report: issue #2029 comment 7804212598.",
       "history": [
         {
           "at": "2026-12-17T11:14Z",
@@ -579896,6 +579896,11 @@
           "at": "2026-12-17T11:18Z",
           "by": "claudecode",
           "what": "step 4 of 4 done: PASS both PRs; independent live read-only Data API check matches all records; report posted issue #2029 comment 7804212598"
+        },
+        {
+          "at": "2026-12-17T11:18Z",
+          "by": "claudecode",
+          "what": "done: PASS: WW2 PR #507 (77a0315e) and OWB PR #2064 (5bf3bd84) verified at exact heads. CI green on #507; local pr_checks clean; role identity; no email/secrets; NAS SHAs e5e3d5d1/79efa88e re-hashed match; independent read-only Data API read of -wX7mzNM4DY matches readback (Private, publishAt 2026-12-19T17:00Z, HD PT22M29S, desc byte-equal, 10 tags, en-GB caption serving, playlist pos 11). OWB #2064 row 2 accurate (no CI by design, 05_Analytics paths-ignored). Note: 014 stages.upload.state still 'review' (018/019 use 'done'). Chief: merge both via safe_pr_merge.py and close J6256 to unblock J6267. Report: issue #2029 comment 7804212598."
         }
       ],
       "remaining_action": "Chief: merge WW2 PR #507 + OWB PR #2064 via safe_pr_merge.py, close J6256",
