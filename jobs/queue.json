@@ -578627,6 +578627,11 @@
           "at": "2026-12-17T13:52Z",
           "by": "relay",
           "what": "condition verification queued: J6281"
+        },
+        {
+          "at": "2026-12-17T13:56Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-17T20:00:00Z"
         }
       ],
       "remaining_action": "Locate unpublished Chief binding evidence; named branch unavailable",
@@ -578645,9 +578650,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Required Chief evidence unavailable: jobs/reviews/HOS011_GRAPHICS_DESK_2026-12-17/REVIEW.md and BINDING_PROBE.json absent locally; git fetch origin codex/hos011-graphics-desk-20261217 reports remote ref not found; ls-remote confirms branch absent. Publish exact evidence and requeue. No media or bindings changed; both checkouts remain main.",
-        "check_at": "2026-12-17T14:52:38+00:00",
-        "recheck_task": "J6281"
+        "condition": "MET 17 Dec 14:05Z (J6281): evidence is now published. HOS branch codex/hos011-graphics-desk-20261217 at 3868a2b17457 (Codex commit, unchanged; it had been only in the Mini worktree /Volumes/MiniWork/scratch/hos011-graphics-desk-20261217) holds jobs/reviews/HOS011_GRAPHICS_DESK_2026-12-17/REVIEW.md and BINDING_PROBE.json. Draft HOS PR #1202. Left for Chief: jobs.py reopen J6252 so it can be requeued (workers cannot reopen).",
+        "check_at": "2026-12-17T20:00:00Z",
+        "last_recheck": "J6281",
+        "checked_at": "2026-12-17T13:56:33+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
