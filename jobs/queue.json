@@ -576698,9 +576698,14 @@
           "at": "2026-12-17T05:17Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: build scope for HOS 137 picture. HOS PR #1189 (ff53a697) has PICTURE_PLAN_v02 (137 cuts on word gaps, long holds 4-6 s, 0 in-word cuts), S01/S02 boards (S02 R4 = 1980 launch; S01 10kΩ→1MΩ 6.32-8.59 s) and SHOT_LIST_v02.md. Price try 1: 654 Flow cr on Lite Lower Priority / 1,134 standard (2x buffer 1,308 / 2,268) vs live 9,980 (read 05:12Z 17 Dec, resets 12 Jan). Chief to set cap + Lite tier, coverage cuts as separate mints or not, and 7 rows drifting 2-3.3 s. No generation done. Flow reading not written to the ai_spend ledger (would dirty the shared checkout)."
+        },
+        {
+          "at": "2026-12-17T05:25Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-18T06:00:00Z"
         }
       ],
-      "remaining_action": "Chief: scope the picture build (credit cap, Lite tier, coverage mints)",
+      "remaining_action": "Fix decision recorded: awaiting corrected picture plan from J6235 and independent review",
       "due": "2026-12-21T18:00:00Z",
       "kind": "review",
       "plain": "Lining up the pictures for the Accidental Inventions film and its two Shorts with the finished narration",
@@ -576728,7 +576733,12 @@
       },
       "taskKeys": [
         "HOS:137"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief FIX 17 Dec (codex): J6235 must deliver corrected v03 overlays synchronized to words, resolved drift and coverage, Shorts joins, chapter timing and complete asset/cost manifest, then independent readiness review. HOS PR 1189 ff53a697 is unmerged; generation cap 0. Ruling: HOS jobs/reviews/J6232/REVIEW.md. Preserve VO locks.",
+        "check_at": "2026-12-18T06:00:00Z"
+      }
     },
     {
       "id": "J6233",
