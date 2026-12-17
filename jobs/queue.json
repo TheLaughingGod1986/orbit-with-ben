@@ -578620,13 +578620,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-17T09:06Z",
-      "eta": "2026-12-17T11:06Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-17T09:04Z",
-      "result": "",
+      "result": "Condition not met: iyvWYFP_ETA 23 Nov anomaly unchanged on 17 Dec read-only YTA (data to 14 Dec): 5v/1 eng/9m/583s/2,242.75% APV; channel vs per-video minute gaps persist (23 Nov 16 vs 13m; last7 483/479/474m; last28 1,726/1,711/1,701m; 0 view gap). J4089 kept blocked, wait recorded with --recheck J6254, next check 2026-12-21T09:00Z. Still needs independent Chief reconciliation ruling. Evidence ~/_desk/J6254/yta_2026-12-17.json. GBP0.",
       "history": [
         {
           "at": "2026-12-17T09:04Z",
@@ -578647,6 +578647,11 @@
           "at": "2026-12-17T09:06Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-17T09:07Z",
+          "by": "claudecode",
+          "what": "done: Condition not met: iyvWYFP_ETA 23 Nov anomaly unchanged on 17 Dec read-only YTA (data to 14 Dec): 5v/1 eng/9m/583s/2,242.75% APV; channel vs per-video minute gaps persist (23 Nov 16 vs 13m; last7 483/479/474m; last28 1,726/1,711/1,701m; 0 view gap). J4089 kept blocked, wait recorded with --recheck J6254, next check 2026-12-21T09:00Z. Still needs independent Chief reconciliation ruling. Evidence ~/_desk/J6254/yta_2026-12-17.json. GBP0."
         }
       ],
       "remaining_action": "Rerun the read-only YouTube Analytics read for the Mars 23 Nov anomaly",
