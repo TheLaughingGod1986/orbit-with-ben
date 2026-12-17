@@ -580565,7 +580565,7 @@
     {
       "id": "J6277",
       "title": "HOS 137: apply J6240 packaging decision (description v02 + Part 01 cold-open cut order)",
-      "needs": "any",
+      "needs": "mini",
       "repo": "hos",
       "body": "**HOS 137: apply the J6240 packaging decision (£0, text only).** Source: Orbit `05_Analytics/tests/panels/hos-137-accidental-inventions-j6234-v02/DECISION.md` (PR #2065). Wait for the Chief to PASS it (PR merged); if the Chief changes it, follow the merged text.\n1. Write `11_Upload-Package/Descriptions/accidental_inventions_long_description_v02.txt` exactly as in DECISION §4: new scene-first first paragraph, keep paragraph 2, delete the `In this film:` bullets, Watch next only with verified PUBLIC matching HOS films (otherwise leave it out), chapter names kept, the comment question, Sources and the made-with line kept, hashtags last. Keep v01 as history. Point PACKAGE_MANIFEST.json at v02 if lint allows.\n2. Record the DECISION §3 Part 01 cold-open cut order (recorded VO lines only, one sentence dropped, no new VO) in the film's edit notes and PICTURE_PLAN Part 01 re-time, for the edit stage.\n3. Run `00_Brand/Channel-Setup/tools/check_all.sh 137` and open a HOS PR for an independent review and the Chief. No Studio, no upload, no spend. Gemini made the thumbnails; a non-Gemini maker is preferred.\n",
       "ref": "",
@@ -580585,11 +580585,24 @@
           "at": "2026-12-17T12:50Z",
           "by": "claudecode",
           "what": "added"
+        },
+        {
+          "at": "2026-12-17T12:50Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-17T14:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "HOS 137: apply J6240 packaging decision (description v02 + Part 01 cold-open cut order)",
       "kind": "script",
-      "plain": "Write the new description and record the new opening cut order for Accidental Inventions"
+      "plain": "Write the new description and record the new opening cut order for Accidental Inventions",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [
