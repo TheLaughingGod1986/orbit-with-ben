@@ -228589,6 +228589,11 @@
           "at": "2026-12-17T09:04Z",
           "by": "relay",
           "what": "condition verification queued: J6253"
+        },
+        {
+          "at": "2026-12-17T09:05Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-18T09:00:00Z"
         }
       ],
       "remaining_action": "Decide Chief disposition of unpublished reconciliation note in local commit 83f0d2ff5a (9YeKm3e2xto.json already cleaned in 046eb825c0), track Ben sending HOS SUPPORT_REQUEST.md, and wait for J3012/J3962 studio move before Orbit history stage 6",
@@ -228618,12 +228623,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "NOT MET (J6156, claudecode, 16 Dec 15:2xZ): (1) local commit 83f0d2ff5a is still only on local branch codex/j2537-closeout-20261212 (git branch -a --contains shows no remote; ls-remote has no j2537 ref; jobs/reviews/J2537/ absent on main bf45a51c60); no Chief publication disposition in queue history, thread or main commits since 09:05Z. (2) HOS PR #1059 merged; cloud-ack J5741 still open; HOS J3532 SUPPORT_REQUEST.md still Ben's to send. (3) Orbit stage 6 still waits on studio move: J3012 and J3962 still blocked, both holds now dated 23 Dec (daily studio_split dry run stopped after 11 Dec, streak 0 of 7). All prior Ben rewrite approvals remain valid.",
-        "check_at": "2026-12-17T10:04:00+00:00",
-        "last_recheck": "J6156",
-        "checked_at": "2026-12-16T15:17:05+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6253"
+        "condition": "NOT MET (J6253, claudecode, 17 Dec 09:0xZ): (1) local commit 83f0d2ff5a still only on local branch codex/j2537-closeout-20261212 (branch -a --contains shows no remote; ls-remote has no j2537 ref; jobs/reviews/J2537/ absent on main); no Chief publication disposition in queue, thread or main commits since 16 Dec 15:17Z. (2) cloud-ack J5741 still open; HOS J3532 SUPPORT_REQUEST.md still Ben's to send. (3) Orbit stage 6 still waits on studio move: J3012 and J3962 blocked, holds dated 23 Dec; studio_split streak still 0 of 7 (history.jsonl last row 11 Dec). All prior Ben rewrite approvals remain valid.",
+        "check_at": "2026-12-18T09:00:00Z",
+        "last_recheck": "J6253",
+        "checked_at": "2026-12-17T09:05:33+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
