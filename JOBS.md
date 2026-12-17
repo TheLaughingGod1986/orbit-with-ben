@@ -112,7 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6217 | mini | blocked | gemini | – | 019 upload · studio · FOH 019 P-38 Lightning (ccoolnATNbw): post and pin comment once Public (Tue 29 Dec 17:00Z) |  |
 | J6218 | mini | blocked | gemini | – | 019 upload · studio · Field Order History analytics read ccoolnATNbw 48h |  |
 | J6219 | mini | claimed | claudecode | 2026-12-17T02:05Z | 011 picture · assembly · HOS 011 correct rejected v05 guard offline after J6214 |  |
-| J6222 | mini | claimed | gemini | 2026-12-17T00:21Z | studio · First-day check at 6 h: "Solar System Explained: Every Planet in 12 Minutes" (7WOH8YGkPgU) |  |
+| J6222 | mini | blocked | gemini | – | studio · First-day check at 6 h: "Solar System Explained: Every Planet in 12 Minutes" (7WOH8YGkPgU) |  |
 
 Recently finished:
 
