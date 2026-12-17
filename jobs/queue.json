@@ -560647,9 +560647,14 @@
           "at": "2026-12-17T06:14Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T06:15Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: Reopened by J6244 FIX (HOS 7f70764f): 6 collisions + status.json conflict"
         }
       ],
-      "remaining_action": "Report on the HOS desk",
+      "remaining_action": "Fixing the checker so missing numbers and wrong dates fail",
       "due": "2026-12-17T18:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -560660,11 +560665,17 @@
       "done_ref": "history-of-science#1136",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-17T06:14Z",
+        "of": 5,
+        "at": "2026-12-17T06:15Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Keep number words in norm",
+          "Full date values + modal may",
+          "Rerun seven takes",
+          "Rebase status.json on main",
+          "Push PR + park for Chief"
+        ],
+        "note": "Reopened by J6244 FIX (HOS 7f70764f): 6 collisions + status.json conflict"
       }
     },
     {
