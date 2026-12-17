@@ -1,5 +1,5 @@
 {
-  "next_id": 6292,
+  "next_id": 6293,
   "jobs": [
     {
       "id": "J0001",
@@ -567549,6 +567549,11 @@
           "at": "2026-12-16T16:40Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-17T16:30:00Z"
+        },
+        {
+          "at": "2026-12-17T16:30Z",
+          "by": "relay",
+          "what": "condition verification queued: J6292"
         }
       ],
       "remaining_action": "Preserve the stopped attempt; separate successor preparation is queued",
@@ -567573,10 +567578,11 @@
       "hold": {
         "type": "dependency",
         "condition": "J6158 resolves the prior invocation as exhausted: permanently STOP-held, never rerun or reset. J6160 is separate offline successor preparation after J6158 publication; no live permission. Preserve J6116/J6117 dependencies. Retain existing publication handoff; no automatic reopening when PR1157 or successor preparation is done.",
-        "check_at": "2026-12-17T16:30:00Z",
+        "check_at": "2026-12-17T17:30:16+00:00",
         "last_recheck": "J6157",
         "checked_at": "2026-12-16T16:40:24+00:00",
-        "checked_by": "codex"
+        "checked_by": "codex",
+        "recheck_task": "J6292"
       }
     },
     {
@@ -581957,6 +581963,37 @@
       "taskKeys": [
         "HOS:013"
       ]
+    },
+    {
+      "id": "J6292",
+      "title": "Verify condition for J6115",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6115: J6158 resolves the prior invocation as exhausted: permanently STOP-held, never rerun or reset. J6160 is separate offline successor preparation after J6158 publication; no live permission. Preserve J6116/J6117 dependencies. Retain existing publication handoff; no automatic reopening when PR1157 or successor preparation is done.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6115 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-17T16:30Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-17T16:30Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Preserve the stopped attempt; separate successor preparation is queued",
+      "kind": "review",
+      "recheck_of": "J6115",
+      "due": "2026-12-17T17:30:16+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
