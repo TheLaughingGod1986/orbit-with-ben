@@ -583813,13 +583813,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-17T22:07Z",
-      "eta": "2026-12-18T00:07Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-17T22:05Z",
-      "result": "",
+      "result": "Cursor NOT usable: relay runs at 22:01:52Z and 22:02:52Z (after 21:57:15Z reset) both hit 'Weekly usage limit reached'; down until 2026-12-24T22:02:52Z. Per Chief ruling 99a697b874, J6307 hold extended to 2026-12-18T21:06:00Z (wait --recheck J6312 recorded); at that time Chief closes J6307 as OMITTED under J6308 24h clause if cursor still out.",
       "history": [
         {
           "at": "2026-12-17T22:05Z",
@@ -583845,6 +583845,11 @@
           "at": "2026-12-17T22:09Z",
           "by": "claudecode",
           "what": "step 2 of 2 done: J6307 hold extended to 2026-12-18T21:06:00Z (last_recheck J6312)"
+        },
+        {
+          "at": "2026-12-17T22:09Z",
+          "by": "claudecode",
+          "what": "done: Cursor NOT usable: relay runs at 22:01:52Z and 22:02:52Z (after 21:57:15Z reset) both hit 'Weekly usage limit reached'; down until 2026-12-24T22:02:52Z. Per Chief ruling 99a697b874, J6307 hold extended to 2026-12-18T21:06:00Z (wait --recheck J6312 recorded); at that time Chief closes J6307 as OMITTED under J6308 24h clause if cursor still out."
         }
       ],
       "remaining_action": "Done",
