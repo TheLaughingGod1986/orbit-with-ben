@@ -580183,13 +580183,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-17T11:46Z",
-      "eta": "2026-12-17T13:46Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-17T11:45Z",
-      "result": "",
+      "result": "Verified J4684 waiting condition remains unmet at 2026-12-17T11:47:59Z: read-only CDP Storage.getCookies (names only, no values) across profiles 9222, 9223, 9224 found no Facebook login cookie (c_user/xs; 9223 holds only datr and sb; 9222/9224 none; no other Chrome CDP ports listening) and no Ben confirmation on studio threads #1775/#2029 since 2026-12-14. Kept J4684 blocked and recorded wait --type input --recheck J6273 with next check 2026-12-20T11:50:00Z. No Meta page opened, no mutations, J4674 and broad switch-on holds preserved, £0 spend.",
       "history": [
         {
           "at": "2026-12-17T11:45Z",
@@ -580225,6 +580225,11 @@
           "at": "2026-12-17T11:48Z",
           "by": "gemini",
           "what": "step 3 of 3 done: Recorded J4684 input wait (--recheck J6273, next check 2026-12-20T11:50:00Z); all holds preserved, £0 spend"
+        },
+        {
+          "at": "2026-12-17T11:49Z",
+          "by": "gemini",
+          "what": "done: Verified J4684 waiting condition remains unmet at 2026-12-17T11:47:59Z: read-only CDP Storage.getCookies (names only, no values) across profiles 9222, 9223, 9224 found no Facebook login cookie (c_user/xs; 9223 holds only datr and sb; 9222/9224 none; no other Chrome CDP ports listening) and no Ben confirmation on studio threads #1775/#2029 since 2026-12-14. Kept J4684 blocked and recorded wait --type input --recheck J6273 with next check 2026-12-20T11:50:00Z. No Meta page opened, no mutations, J4674 and broad switch-on holds preserved, £0 spend."
         }
       ],
       "remaining_action": "Finishing J6273 and posting thread report",
