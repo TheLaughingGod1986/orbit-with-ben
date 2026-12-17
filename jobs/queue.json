@@ -581615,10 +581615,10 @@
       "stage": "edit",
       "after": "J6287",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-17T15:36Z",
-      "eta": "2026-12-17T17:36Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-17T14:54Z",
       "result": "",
@@ -581642,6 +581642,11 @@
           "at": "2026-12-17T15:41Z",
           "by": "claudecode",
           "what": "step 1 of 5 done: Step 1 done: 66/66 KEEP manifest (0 hash errors), J3747 receipt rows 3/24/28/47/54 KEEP, status.json picture done; HOS PR #1209. Flag: plan v03f runs row 3 to 5.68 s (reviewed 0-4.00) and row 28 to 4.64 s (reviewed 0-4.54)"
+        },
+        {
+          "at": "2026-12-17T15:41Z",
+          "by": "claudecode",
+          "what": "released: Step 1 of 5 done (records): HOS PR #1209 (branch claudecode/J6288-hos013-keeps-cut-v01) = jobs/reviews/J6288/KEEP_MANIFEST.json 66/66 Chief KEEP (sha re-hashed from NAS, 0 errors; row 56 pass-1 plate is _t2, t1 SESSION_BLOCKED), J3747 receipt rows 3/24/28/47/54 KEEP + 10/49/63 RETAKE-superseded, status.json picture done 66/66. NAS retake8 receipts left untouched (sha-pinned). FLAG for the cut: plan v03f runs row 3 P1:03a to 5.68 s but J3756 reviewed 0-4.00 s; row 28 P3:05a to 4.64 s vs 0-4.54 s: stay inside or have J6289 check the tails. Next run (steps 2-5): new 1920x1080 cut v01 assembler. _build_v03f_r4.py's rough is a 960x540 diagnostic (watermarks, slates, pass-1 sources hardcoded) - reuse its 35 v03f-r4 free renders (NAS code_graphics_v03f) + plan rows/source_window_s, swap every plate to the manifest file, render WHO/WHEN overlay_cues on plate rows (J6285 note: no duplicate Spencer medallion over row 64 portrait half; one label at a time), music+SFX per HOS rules (pattern: 007 _master_audio_v01.py, 007 _assemble_part_roughs_v01.py), render detached in tmux to NAS, then picture_qa/polish/music/check_all. Not started; nothing running. GBP 0, 0 credits."
         }
       ],
       "remaining_action": "Build cut v01 assembler from the v03f-r4 rough with all 66 KEEP windows",
