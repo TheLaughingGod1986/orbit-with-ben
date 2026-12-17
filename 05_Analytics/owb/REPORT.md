@@ -245,13 +245,13 @@ Studio reads for Shorts aired in the last 14 days. Stayed to watch: PASS 60%+, W
 
 | Short | Age | Studio views | Stayed | Verdict | Avg viewed | Verdict |
 |---|---:|---:|---:|---|---:|---|
-| [Why Is Flying on Titan 28 Times Easier Than on Earth?](https://youtu.be/fZRMJoSjkhs) | 2 d | 268 | 33.0% | MISS | 60.4% | WATCH |
-| [What If the Solar Wind Blew Earth's Atmosphere Into Space?](https://youtu.be/QEoYKIVvKBA) | 4 d | 718 | 32.7% | MISS | 62.3% | WATCH |
-| [What Did New Horizons Discover Inside Pluto's Frozen Heart?](https://youtu.be/HuPpNmB61HE) | 5 d | 459 | 43.6% | MISS | 74.6% | PASS |
-| [How Many Geminids Can You See on December 13?](https://youtu.be/8A81QH9kNAA) | 6 d | 486 | 35.7% | MISS | 66.3% | WATCH |
-| [What Will the Night Sky Look Like When Gliese 710 Arrives?](https://youtu.be/lsOCcIYCud0) | 7 d | 1237 | 40.2% | MISS | 95.2% | PASS |
+| [Why Is Flying on Titan 28 Times Easier Than on Earth?](https://youtu.be/fZRMJoSjkhs) | 2 d | 280 | 31.7% | MISS | 60.3% | WATCH |
+| [What If the Solar Wind Blew Earth's Atmosphere Into Space?](https://youtu.be/QEoYKIVvKBA) | 4 d | 717 | 32.7% | MISS | 62.2% | WATCH |
+| [What Did New Horizons Discover Inside Pluto's Frozen Heart?](https://youtu.be/HuPpNmB61HE) | 5 d | 461 | 43.8% | MISS | 74.7% | PASS |
+| [How Many Geminids Can You See on December 13?](https://youtu.be/8A81QH9kNAA) | 6 d | 488 | 35.7% | MISS | 66.3% | WATCH |
+| [What Will the Night Sky Look Like When Gliese 710 Arrives?](https://youtu.be/lsOCcIYCud0) | 7 d | 1242 | 40.3% | MISS | 94.9% | PASS |
 | [Was Pluto a Frozen Fossil Where Nothing Changes?](https://youtu.be/fpc_Z3RkN_U) | 9 d | 431 | 33.2% | MISS | 70.5% | PASS |
-| [How Close Will Gliese 710 Come to the Sun?](https://youtu.be/BTuL_QBbEgY) | 11 d | 1303 | 35.4% | MISS | 173.4% | LOOP |
+| [How Close Will Gliese 710 Come to the Sun?](https://youtu.be/BTuL_QBbEgY) | 11 d | 1307 | 35.4% | MISS | 173.2% | LOOP |
 | [What Happens When Earth's Magnetic Field Flips?](https://youtu.be/5qw8oW5Pwpc) | 12 d | 501 | 47.5% | WATCH | 75.8% | PASS |
 | [What Will NASA's Roman Telescope Reveal on Dec 7?](https://youtu.be/71tXqugE-AI) | 13 d | 283 | 30.0% | MISS | 116.4% | LOOP |
 
