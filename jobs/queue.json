@@ -579881,21 +579881,34 @@
           "at": "2026-12-17T11:16Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T11:16Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Claimed; read job history (fresh review, no prior work)"
         }
       ],
-      "remaining_action": "Check WW2 PR #507 (77a0315e) and OWB PR #2064 (5bf3bd84) against upload receipts and rules, then post PASS/FIX",
+      "remaining_action": "Fetch WW2 PR #507 and OWB PR #2064 at exact heads and check CI",
       "due": "2026-12-17T18:00:00Z",
       "for": "claudecode",
       "kind": "review",
       "plain": "Independently verifies Dambusters' Private upload record PRs before the Chief merges them",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-17T11:16Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Fetch both PR heads + CI",
+          "Check WW2 PR #507 records vs live readback",
+          "Check OWB PR #2064 breakout row",
+          "Post PASS/FIX + hand back"
+        ],
+        "note": "Claimed; read job history (fresh review, no prior work)"
+      },
+      "taskKeys": [
+        "WW2:014"
+      ]
     }
   ],
   "focus": [
