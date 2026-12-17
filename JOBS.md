@@ -108,7 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6252 | mini | blocked | macbook-2 | – | 011 picture · assembly · HOS 011: bind repaired graphics into the preserved set and cue schedule |  |
 | J6255 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6256 | mini | open | – | – | studio · Package and upload WW2 014 long v11 (Dambusters: How the Bouncing Bomb Worked) Private, 2026-12-19T17:00Z |  |
-| J6257 | mini | claimed | claudecode | 2026-12-17T11:49Z | 137 thumbs · for claudecode · review · HOS 137: pick the long's thumbnail (A, B or C) |  |
+| J6257 | mini | blocked | claudecode | – | 137 thumbs · for claudecode · review · HOS 137: pick the long's thumbnail (A, B or C) |  |
 
 Recently finished:
 
