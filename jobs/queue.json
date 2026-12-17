@@ -582424,9 +582424,14 @@
           "at": "2026-12-17T18:05Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Inspected 7d RSI (Showings 10 [11/0], CTR 10.0% [64/71], Views 2 [31/0], Avg% 0.2% [1/1], 0:30 suppressed, Subs/1k 0.0 [-/0]), 2026-12-17 snapshot/YTA/studio_ctr, and 48h baseline"
+        },
+        {
+          "at": "2026-12-17T18:06Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Cut 3 source-proxy clips (0:00-0:40, 0:40-1:20, 48:38-49:18) via retention_autopsy.py clips plus supplemental Bridge 2 clip (17:42-18:22) on MiniWork scratch"
         }
       ],
-      "remaining_action": "Cutting three 40s watch clips from verified master MP4 on NAS",
+      "remaining_action": "Watching and listening to all four 40s watch clips directly via read_file",
       "due": "2026-12-18T06:01:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -582437,9 +582442,9 @@
       "autopsy": "uAomPaOBrM8@7d",
       "plain": "Analyse why viewers stayed or left on \"Experiments That Changed the World (Blood, Germs and Ato\" (7d) and write up to 3 fixes",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-17T18:05Z",
+        "at": "2026-12-17T18:06Z",
         "by": "gemini",
         "plan": [
           "Inspect metrics and Studio baseline",
@@ -582448,7 +582453,7 @@
           "Write 7d autopsy and learnings",
           "Commit from clean worktree and report"
         ],
-        "note": "Inspected 7d RSI (Showings 10 [11/0], CTR 10.0% [64/71], Views 2 [31/0], Avg% 0.2% [1/1], 0:30 suppressed, Subs/1k 0.0 ["
+        "note": "Cut 3 source-proxy clips (0:00-0:40, 0:40-1:20, 48:38-49:18) via retention_autopsy.py clips plus supplemental Bridge 2 c"
       },
       "taskKeys": [
         "HOS:099"
