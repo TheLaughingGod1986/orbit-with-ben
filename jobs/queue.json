@@ -577786,9 +577786,14 @@
           "at": "2026-12-17T06:11Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T06:11Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Await the independently accepted replacement surgery announcement image from the revised guide",
+      "remaining_action": "Checking whether the P3:08b replacement still is accepted",
       "kind": "review",
       "recheck_of": "J5924",
       "due": "2026-12-17T07:07:24+00:00",
@@ -577806,9 +577811,15 @@
         "of": 3,
         "at": "2026-12-17T06:11Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J5924 history",
+          "Check J6115/J6116/J6117 + PR 1157",
+          "Record wait and finish"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
