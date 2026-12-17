@@ -560691,16 +560691,21 @@
           "at": "2026-12-17T00:57Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Read HOS rules, v03 scripts, J6183/J6027 rulings, and located J3739_shorts_v03 NAS WAVs and metadata"
+        },
+        {
+          "at": "2026-12-17T00:58Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Listened natively to both full NAS fallback WAVs; recorded audio_input capability; verified SHA-256, ffprobe lengths, and exact v03 strings"
         }
       ],
-      "remaining_action": "Listen natively to S01 and S02 fallback audio files and record audio_input capability",
+      "remaining_action": "Verify S01/S02 acoustic word timings, repaired vo_check, and close-listen clips",
       "for": "gemini",
       "kind": "review",
       "plain": "Listens to the new voice-overs for two Accidental Inventions Shorts and checks they fit the length",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-17T00:57Z",
+        "at": "2026-12-17T00:58Z",
         "by": "gemini",
         "plan": [
           "Read rules and J3739 inputs",
@@ -560709,7 +560714,7 @@
           "Write REVIEW.md and open HOS PR",
           "Report on desk and update job status"
         ],
-        "note": "Read HOS rules, v03 scripts, J6183/J6027 rulings, and located J3739_shorts_v03 NAS WAVs and metadata"
+        "note": "Listened natively to both full NAS fallback WAVs; recorded audio_input capability; verified SHA-256, ffprobe lengths, an"
       },
       "taskKeys": [
         "HOS:137"
