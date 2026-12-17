@@ -581637,16 +581637,21 @@
           "at": "2026-12-17T15:37Z",
           "by": "claudecode",
           "what": "step 0 of 5 done: Preconditions met: J6285 Chief KEEP rows 10/58/61/65, J6287 Chief KEEP row 64 Route A (05bc1012)"
+        },
+        {
+          "at": "2026-12-17T15:41Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: Step 1 done: 66/66 KEEP manifest (0 hash errors), J3747 receipt rows 3/24/28/47/54 KEEP, status.json picture done; HOS PR #1209. Flag: plan v03f runs row 3 to 5.68 s (reviewed 0-4.00) and row 28 to 4.64 s (reviewed 0-4.54)"
         }
       ],
-      "remaining_action": "Record the 66 picture KEEPs in receipts, status.json and one manifest",
+      "remaining_action": "Build cut v01 assembler from the v03f-r4 rough with all 66 KEEP windows",
       "due": "2026-12-21T18:00:00Z",
       "kind": "assembly",
       "plain": "Putting the finished Evolution film together from every approved shot",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-17T15:37Z",
+        "at": "2026-12-17T15:41Z",
         "by": "claudecode",
         "plan": [
           "Record 66 KEEPs + manifest",
@@ -581655,7 +581660,7 @@
           "Run film gates",
           "HOS PR + park for review"
         ],
-        "note": "Preconditions met: J6285 Chief KEEP rows 10/58/61/65, J6287 Chief KEEP row 64 Route A (05bc1012)"
+        "note": "Step 1 done: 66/66 KEEP manifest (0 hash errors), J3747 receipt rows 3/24/28/47/54 KEEP, status.json picture done; HOS P"
       },
       "taskKeys": [
         "HOS:013"
