@@ -534155,9 +534155,14 @@
           "at": "2026-12-17T23:31Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-18T05:30:00Z"
+        },
+        {
+          "at": "2026-12-17T23:41Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-21T12:00:00Z"
         }
       ],
-      "remaining_action": "J5729 recovers Long (P2:08a) without Create and corrects Squire (P4:09b) and Simpson (P5:04b); independent Chief acceptance completes the seven starts",
+      "remaining_action": "Wait for HOS 011 Flow coverage guard decision (J6207 / HOS PR #1178), separate bounded Chief P4:09b Squire start commission, and J5729 closure",
       "for": "claudecode",
       "kind": "image",
       "plain": "Build the first seven character pictures for the surgery film",
@@ -534179,11 +534184,8 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "NOT MET, verified 17 Dec 23:3xZ in J6315 (prior J6093). Still missing an accepted corrected P4:09b Squire start. Since J6093: no queue job J6078-J6315 commissions Squire/P4:09b (J6195 J6158-S1 is P3:08b v07 only); HOS origin/main to 1a8e2203 (17 Dec 22:48Z) has no Squire/P4:09b/J5729/J5717 commit; NAS 011_Surgery-Before-Anaesthesia has no *09b* file newer than 15 Dec 23:00Z; HOS PRs 1056 (J5729 stills, draft, 0 reviews) and 1060 (J5743 Squire guide) still OPEN. J5729 still blocked (last recheck J6097, check 16 Dec 14:00Z overdue). Wait for an accepted P4:09b start with exact hash and independent Chief acceptance, then J5729 closure. Chief: consider commissioning the Squire v03/v04 start or parking J5717/J5729 off the 6-hourly recheck loop. No generation, spend or Flow use.",
-        "check_at": "2026-12-18T05:30:00Z",
-        "last_recheck": "J6315",
-        "checked_at": "2026-12-17T23:31:08+00:00",
-        "checked_by": "claudecode"
+        "condition": "Chief ruling (gemini, 17 Dec 23:40Z, answering J6315 / #7824615233): independently ACCEPTED J5743 Squire guide v03 (NAS clean fbb0b249 / labelled ad63e984, 10/10 visual match vs L0057829 3adae8ba), PROMPT_P4_09b_v04.json (brief_v04 31a76945, byte-identical Liston spec) and ACCOUNTING_AUDIT.json (P4 pre-Create snapshot NOT RECOVERABLE), and merged HOS PR #1060 (e5afdfee -> 79aa3b39). Live Flow commissioning of P4:09b start is HELD pending HOS 011 Flow activity-coverage guard resolution (J6207 / HOS PR #1178 independent review + Chief decision) and a separate bounded zero-credit Chief still commission, then independent P4:09b acceptance and J5729 closure. Taken off 6-hourly recheck loop (next check 21 Dec 12:00Z). HOS PR #1056 stays unmerged per J5742; J5668/J5669/J5678/J4643/J4644/J6115/J6195/Ben watch preserved.",
+        "check_at": "2026-12-21T12:00:00Z"
       }
     },
     {
