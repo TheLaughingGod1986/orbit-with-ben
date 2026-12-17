@@ -581541,9 +581541,14 @@
           "at": "2026-12-17T15:26Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T15:28Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J6287 as independent non-maker reviewer (J6286 producer was claudecode)"
         }
       ],
-      "remaining_action": "Review J6286's row 64 plate on 6/12 fps sheets and park for the Chief",
+      "remaining_action": "Verify NAS plate hashes, frame-exact t2 boundary, and Spencer portrait provenance",
       "due": "2026-12-20T12:00:00Z",
       "kind": "qa",
       "plain": "A second agent checks the fixed Spencer shot before the Chief rules on it",
@@ -581559,12 +581564,20 @@
       "model": "gemini-argon",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-17T15:26Z",
+        "of": 4,
+        "at": "2026-12-17T15:28Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify hashes and frame-exact boundary",
+          "Inspect sheets and house style",
+          "Re-run gates independently",
+          "Write REVIEW.md PR and handle Chief step"
+        ],
+        "note": "Claimed J6287 as independent non-maker reviewer (J6286 producer was claudecode)"
+      },
+      "taskKeys": [
+        "HOS:013"
+      ]
     },
     {
       "id": "J6288",
