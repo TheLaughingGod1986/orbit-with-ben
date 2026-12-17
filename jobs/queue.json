@@ -579401,10 +579401,10 @@
       "stage": "upload",
       "after": "J6263",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-17T10:44Z",
+      "eta": "2026-12-17T12:44Z",
       "created_by": "gemini",
       "created_at": "2026-12-17T10:31Z",
       "result": "",
@@ -579413,12 +579413,25 @@
           "at": "2026-12-17T10:31Z",
           "by": "gemini",
           "what": "added"
+        },
+        {
+          "at": "2026-12-17T10:44Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "After J6263 completes, verify independent check, merge WW2 PR #503 via role identity if PASS, and reopen J6256 for live Private upload",
       "due": "2026-12-17T15:00:00Z",
       "kind": "chief",
-      "plain": "Merge the verified Dambusters upload package and release the Private upload"
+      "plain": "Merge the verified Dambusters upload package and release the Private upload",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-17T10:44Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
