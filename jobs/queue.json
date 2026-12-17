@@ -551944,6 +551944,11 @@
           "at": "2026-12-17T01:00Z",
           "by": "relay",
           "what": "condition verification queued: J6228"
+        },
+        {
+          "at": "2026-12-17T01:04Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-17T07:10:00Z"
         }
       ],
       "remaining_action": "Wait for corrected archive checks, independent verification and explicit restart approval",
@@ -551965,12 +551970,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "NOT MET (J6096, 16 Dec 01:15Z). J5991 repair HOS PR 1127 OPEN at e6affff0, unmerged, 0 reviews; independent J5992 PR 1129 OPEN (FIX). Superseding unified proposal J5989 PR 1131 OPEN at 1e0585b7 with independent J5998 PR 1132 OPEN at 84ace13b recommending FIX A-D; J5989 itself still held. No explicit Chief acceptance of an exact helper/controller in PR timelines or queue. All 13 retained roots stay local; four prior destinations/markers untouched; no archive restart, copy or local removal; J4659 untouched. Recheck after J5989 FIX A-D lands, is independently reviewed and Chief-accepted.",
-        "check_at": "2026-12-17T02:00:56+00:00",
-        "last_recheck": "J6096",
-        "checked_at": "2026-12-16T01:09:49+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6228"
+        "condition": "NOT MET (J6228 recheck, 17 Dec 01:08Z): HOS PRs unchanged since 15 Dec - J5991 PR 1127 OPEN e6affff0, J5992 PR 1129 OPEN 986c2783, J5989 unified PR 1131 OPEN 1e0585b7 unmerged, J5998 review PR 1132 OPEN 84ace13b (FIX A-D). J5989 still blocked; FIX A-D not landed, no independent review of a fixed revision, no fresh elected-Chief acceptance, no single-row copy proof (per OWB jobs/reviews/J5989/CHIEF_DECISION_2026-12-15.md). J5926 stays STOPPED; nothing moved. Recheck after J5989 FIX A-D lands, is independently reviewed and Chief-accepted.",
+        "check_at": "2026-12-17T07:10:00Z",
+        "last_recheck": "J6228",
+        "checked_at": "2026-12-17T01:04:27+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
