@@ -1,5 +1,5 @@
 {
-  "next_id": 6256,
+  "next_id": 6257,
   "jobs": [
     {
       "id": "J0001",
@@ -514740,6 +514740,11 @@
           "at": "2026-12-11T20:55Z",
           "by": "codex",
           "what": "waits on Ben: Watch Dambusters v11 with the two corrected bomb-load captions (by 2026-12-17 18:00 London)"
+        },
+        {
+          "at": "2026-12-17T09:31Z",
+          "by": "relay",
+          "what": "no longer waits on Ben (entry 3): OK'd, delivered by J6256"
         }
       ],
       "remaining_action": "Done: v09 on Ben's watch; independent review J5523 queued",
@@ -514798,21 +514803,6 @@
             "Rows 87, 102 and 110: factory filler replaced by ground-operation and bomb-aimer context; factory uses reduced to four",
             "Rows 34, 37, 42 and 50: companion swaps preserve every 60-second reuse gap",
             "Rows 100, 122, 128 and 139: source credits corrected; retained-source provenance logged"
-          ]
-        },
-        {
-          "what": "Watch Dambusters v11 with the two corrected bomb-load captions",
-          "file": "WW2 UAT/014_Dambusters-Bouncing-Bomb-Operation-Chastise/dambusters_final_v11.mp4",
-          "version": "v11",
-          "due": "2026-12-17T18:00Z",
-          "airs": "2026-12-19T17:00Z",
-          "ifNot": "airs Sat 2 Jan instead",
-          "card": "WW2:014",
-          "type": "long",
-          "fixed": [
-            "Row 42: Standard bomb load — not Upkeep clearly distinguishes the conventional load from the bouncing bomb",
-            "Row 87: Lancaster bomb load, 1942 replaces the inaccurate maintenance caption",
-            "Larger phone-readable captions; all 139 timings, source pictures, credits and audio preserved; independent acceptance queued as J5544"
           ]
         }
       ],
@@ -578755,6 +578745,60 @@
         "condition": "Daily Orbit With Ben viewer comments check scheduled for 09:00 London on Fri 18 Dec 2026 (Thu 17 Dec check already completed in J6138 and re-verified empty at 09:12Z)",
         "check_at": "2026-12-18T09:00:00Z",
         "release": "auto"
+      }
+    },
+    {
+      "id": "J6256",
+      "title": "Package and upload WW2 014 long v11 (Dambusters: How the Bouncing Bomb Worked) Private, 2026-12-19T17:00Z",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Ben OK'd this cut on the board, but it has no complete listing package yet (missing: title, thumbnail, description, tags).\n1. Build its own listing package in the channel's repo, in the layout its other films' packages already use: PACKAGE_MANIFEST.json with title, thumbnail (the custom cover), description and tags, by that channel's studio/RULES.md. Keep the title Ben OK'd: \"Dambusters: How the Bouncing Bomb Worked\". Merge it through a pull request.\n2. Upload the file Ben OK'd to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations.\n3. Read back Private + scheduled and record it in the channel's UPLOADS register.\nApproved board card: WW2:014; cut: v11.\nApproval/watch job: J5504.\nWatch file: WW2 UAT/014_Dambusters-Bouncing-Bomb-Operation-Chastise/dambusters_final_v11.mp4.\nListing package: to build in step 1.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-17T09:31Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-17T09:31Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-17T09:31Z",
+          "by": "relay",
+          "what": "approved by Ben: Passed cut — deliver listing package v11 (asked in J5504)"
+        }
+      ],
+      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "kind": "studio",
+      "approved_from": {
+        "what": "Passed cut — deliver listing package",
+        "file": "WW2 UAT/014_Dambusters-Bouncing-Bomb-Operation-Chastise/dambusters_final_v11.mp4",
+        "version": "v11",
+        "airs": "2026-12-19T17:00Z",
+        "card": "WW2:014",
+        "type": "long",
+        "channel": "WW2",
+        "title": "Package and upload WW2 014 long v11 (Dambusters: How the Bouncing Bomb Worked) Private, 2026-12-19T17:00Z",
+        "number": "014",
+        "destination": "youtube",
+        "job": "J5504",
+        "askId": "J5504.3",
+        "okAt": "2026-12-17T09:22:08.248Z"
+      },
+      "board_ok": {
+        "id": "WW2-014",
+        "at": "2026-12-17T09:22:08.248Z",
+        "version": "v11",
+        "handled": true
       }
     }
   ],
