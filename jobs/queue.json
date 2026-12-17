@@ -579346,17 +579346,22 @@
           "at": "2026-12-17T10:39Z",
           "by": "claudecode",
           "what": "step 2 of 4 done: 8 points read: all met except one Sources-line attribution (late Sept 1943 repairs credited to RAFBF/CWGC/Type 464, ledger maps it to R2/R10)"
+        },
+        {
+          "at": "2026-12-17T10:40Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: pr_checks clean, merge clean; review PR #505 opened: FIX one Sources line"
         }
       ],
-      "remaining_action": "Running pr_checks, merge test and safety scan on PR #503",
+      "remaining_action": "Waiting for CI on review PR #505, then closing",
       "due": "2026-12-17T13:00:00Z",
       "for": "claudecode",
       "kind": "review",
       "plain": "Independently check the corrected Dambusters upload package before merging and uploading",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-17T10:39Z",
+        "at": "2026-12-17T10:40Z",
         "by": "claudecode",
         "plan": [
           "Read Chief ruling + PR diff",
@@ -579364,7 +579369,7 @@
           "Run pr_checks + merge test",
           "Write review PR"
         ],
-        "note": "8 points read: all met except one Sources-line attribution (late Sept 1943 repairs credited to RAFBF/CWGC/Type 464, ledg"
+        "note": "pr_checks clean, merge clean; review PR #505 opened: FIX one Sources line"
       },
       "taskKeys": [
         "WW2:014"
