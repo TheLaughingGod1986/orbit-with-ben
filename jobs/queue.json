@@ -575878,22 +575878,27 @@
           "at": "2026-12-17T00:25Z",
           "by": "codex",
           "what": "step 1 of 3 done: Exact proposal 3358acf2 and independent review 30ee5997 checked; 199 tests and hash evidence support disabled-code acceptance only."
+        },
+        {
+          "at": "2026-12-17T00:26Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Accepted disabled v06 and merged exact head in PR 1181; no binding, execution directory or arming. Independent review PR 1182 remains open and cited by exact commit."
         }
       ],
-      "remaining_action": "Recording acceptance of the disabled correction and preserving execution holds",
+      "remaining_action": "Publishing the Chief decision and reporting the remaining proof requirement",
       "kind": "chief",
       "plain": "Chief decides whether the corrected safety checker is accepted",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-17T00:25Z",
+        "at": "2026-12-17T00:26Z",
         "by": "codex",
         "plan": [
           "Check independent review and exact proposal",
           "Decide acceptance and binding",
           "Record ruling and handoff"
         ],
-        "note": "Exact proposal 3358acf2 and independent review 30ee5997 checked; 199 tests and hash evidence support disabled-code accep"
+        "note": "Accepted disabled v06 and merged exact head in PR 1181; no binding, execution directory or arming. Independent review PR"
       },
       "taskKeys": [
         "HOS:011"
