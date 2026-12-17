@@ -113,7 +113,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6269 | mini | blocked | gemini | – | 014 upload · studio · Field Order History analytics read -wX7mzNM4DY 48h |  |
 | J6283 | mini | blocked | claudecode | – | 013 picture · review · HOS 013: list what picture is still missing and queue the next steps |  |
 | J6289 | mini | blocked | claudecode | – | 013 edit · review · HOS 013: independent review of first cut v01 (J6288) before Ben's watch | J6283 |
-| J6291 | mini | open | – | – | review · Verify condition for J6289 |  |
+| J6291 | mini | claimed | claudecode | 2026-12-17T18:21Z | review · Verify condition for J6289 |  |
 
 Recently finished:
 
