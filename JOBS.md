@@ -112,7 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6262 | any | open (after J6261) | – | – | 137 thumbs · chief · Packaging panel decision: HOS 137 corrected thumbnail C v02 RESISTOR / STARTED / HEART (J6258, PR #1199) |  |
 | J6268 | mini | blocked | gemini | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): post and pin comment once Public (Sat 19 Dec 17:00Z) |  |
 | J6269 | mini | blocked | gemini | – | 014 upload · studio · Field Order History analytics read -wX7mzNM4DY 48h |  |
-| J6272 | mini | open | – | – | 014 upload · review · Independent check of J6267 Studio-finish PR (WW2 PR #508, -wX7mzNM4DY) | https://github.com/TheLaughingGod1986/ww2-channel/pull/508 |
+| J6272 | mini | claimed | claudecode | 2026-12-17T13:42Z | 014 upload · review · Independent check of J6267 Studio-finish PR (WW2 PR #508, -wX7mzNM4DY) | https://github.com/TheLaughingGod1986/ww2-channel/pull/508 |
 
 Recently finished:
 
