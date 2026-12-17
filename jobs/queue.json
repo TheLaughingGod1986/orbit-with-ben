@@ -578642,19 +578642,33 @@
           "at": "2026-12-17T14:15Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T14:15Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: Claimed; evidence now on HOS main via PR #1202"
         }
       ],
-      "remaining_action": "Locate unpublished Chief binding evidence; named branch unavailable",
+      "remaining_action": "Read Chief binding evidence and locate loader",
       "kind": "assembly",
       "plain": "Connect the corrected anesthesia graphics to the files the editor will use",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-17T14:15Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read Chief evidence",
+          "Patch versioned loader",
+          "Build new preserved set + schedule",
+          "Regression test + 26-row verify",
+          "Open PR for Chief review"
+        ],
+        "note": "Claimed; evidence now on HOS main via PR #1202"
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J6253",
