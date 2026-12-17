@@ -577354,6 +577354,11 @@
           "at": "2026-12-17T05:47Z",
           "by": "relay",
           "what": "condition verification queued: J6241"
+        },
+        {
+          "at": "2026-12-17T05:51Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-17T11:50:00Z"
         }
       ],
       "remaining_action": "Wait for the Gemini critique, then weigh all three and write the decision",
@@ -577375,10 +577380,12 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Gemini panel critique J6238 (gemini.md) not yet written; codex.md and cursor.md are in. Brief: decide with what's there only after 24 h, i.e. from 2026-12-18T05:29Z. Release when J6238 is done or at that time.",
-        "check_at": "2026-12-17T06:47:58+00:00",
-        "recheck_task": "J6241"
+        "type": "input",
+        "condition": "Gemini panel critique J6238 (gemini.md) not yet written (checked 2026-12-17T05:51Z: J6238 open/unclaimed; panel folder has only codex.md + cursor.md). Release when J6238 is done or from 2026-12-18T05:29Z (24 h) decide with what's there.",
+        "check_at": "2026-12-17T11:50:00Z",
+        "last_recheck": "J6241",
+        "checked_at": "2026-12-17T05:51:19+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
