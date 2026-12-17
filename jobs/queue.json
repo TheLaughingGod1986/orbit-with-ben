@@ -581683,16 +581683,21 @@
           "at": "2026-12-17T16:04Z",
           "by": "claudecode",
           "what": "step 2 of 5 done: Render running (60/104 beats at 16:04Z); not restarting it"
+        },
+        {
+          "at": "2026-12-17T16:12Z",
+          "by": "claudecode",
+          "what": "step 5 of 5 done: Render rc2 read; cuts offset bug fixed (6 false reuse FAILs); check_all PASS in shared checkout; 4 real picture flags + music ear-check left for J6289; PR #1210"
         }
       ],
-      "remaining_action": "Wait for detached render J6288-cut-v01-render, verify 5 gates, PR pack metadata, park for J6289",
+      "remaining_action": "Independent review J6289 of cut v01 (HOS PR #1210)",
       "due": "2026-12-21T18:00:00Z",
       "kind": "assembly",
       "plain": "Putting the finished Evolution film together from every approved shot",
       "progress": {
-        "step": 2,
+        "step": 5,
         "of": 5,
-        "at": "2026-12-17T16:04Z",
+        "at": "2026-12-17T16:12Z",
         "by": "claudecode",
         "plan": [
           "Record 66 KEEPs + manifest",
@@ -581701,7 +581706,7 @@
           "Run film gates",
           "HOS PR + park for review"
         ],
-        "note": "Render running (60/104 beats at 16:04Z); not restarting it"
+        "note": "Render rc2 read; cuts offset bug fixed (6 false reuse FAILs); check_all PASS in shared checkout; 4 real picture flags + "
       },
       "taskKeys": [
         "HOS:013"
