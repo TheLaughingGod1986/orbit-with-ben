@@ -577964,16 +577964,21 @@
           "at": "2026-12-17T06:52Z",
           "by": "claudecode",
           "what": "step 2 of 5 done: Fix committed 8761be15 in worktree; rerun running in tmux J6246-rerun, log ~/_desk/logs/J6246-rerun.log"
+        },
+        {
+          "at": "2026-12-17T06:55Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: Rerun done: 7 WAVs hashes/verdicts/flags identical to ac4ac946 run (Part01 FAIL 2, others PASS); no real diff has differing number values. Pushed 1e19561a to PR 1194"
         }
       ],
-      "remaining_action": "Re-running the seven J3739 v01 WAVs read-only (tmux J6246-rerun)",
+      "remaining_action": "Waiting for PR 1194 CI, then report to J6032",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Fixes the checker so a wrong year or date cannot pass as a similar-sounding word",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-17T06:52Z",
+        "at": "2026-12-17T06:55Z",
         "by": "claudecode",
         "plan": [
           "Fix numeric compare",
@@ -577982,7 +577987,7 @@
           "Update PR + CI",
           "Report to J6032"
         ],
-        "note": "Fix committed 8761be15 in worktree; rerun running in tmux J6246-rerun, log ~/_desk/logs/J6246-rerun.log"
+        "note": "Rerun done: 7 WAVs hashes/verdicts/flags identical to ac4ac946 run (Part01 FAIL 2, others PASS); no real diff has differ"
       },
       "taskKeys": [
         "HOS:137"
