@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6217 | mini | blocked | gemini | – | 019 upload · studio · FOH 019 P-38 Lightning (ccoolnATNbw): post and pin comment once Public (Tue 29 Dec 17:00Z) |  |
 | J6218 | mini | blocked | gemini | – | 019 upload · studio · Field Order History analytics read ccoolnATNbw 48h |  |
 | J6225 | mini | blocked | codex | – | studio · First-day check at 48 h: "Solar System Explained: Every Planet in 12 Minutes" (7WOH8YGkPgU) | J6222 |
-| J6229 | mini | open | – | – | review · Verify condition for J6033 |  |
+| J6229 | mini | claimed | claudecode | 2026-12-17T03:11Z | review · Verify condition for J6033 |  |
 
 Recently finished:
 
