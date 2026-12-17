@@ -581508,10 +581508,10 @@
       "stage": "picture",
       "after": "J6286",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-17T15:26Z",
+      "eta": "2026-12-17T17:26Z",
       "created_by": "claudecode",
       "created_at": "2026-12-17T14:54Z",
       "result": "",
@@ -581530,6 +581530,11 @@
           "at": "2026-12-17T15:25Z",
           "by": "gemini",
           "what": "rerouted to gemini on gemini-argon"
+        },
+        {
+          "at": "2026-12-17T15:26Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Review J6286's row 64 plate on 6/12 fps sheets and park for the Chief",
@@ -581545,7 +581550,15 @@
       },
       "open_claim": true,
       "for": "gemini",
-      "model": "gemini-argon"
+      "model": "gemini-argon",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-17T15:26Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6288",
