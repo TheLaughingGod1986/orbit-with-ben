@@ -577934,19 +577934,27 @@
           "at": "2026-12-17T06:35Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T06:38Z",
+          "by": "macbook-2",
+          "what": "step 1 of 3 done"
         }
       ],
-      "remaining_action": "Repair numeric verdict handling and rerun the seven original takes",
+      "remaining_action": "Numeric shortcut patched; verdict fixtures and seven audio reruns remain",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Fixes the checker so a wrong year or date cannot pass as a similar-sounding word",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-17T06:35Z",
+        "at": "2026-12-17T06:38Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Repair verdict",
+          "Test and rerun",
+          "Open review PR"
+        ]
       }
     },
     {
