@@ -577949,23 +577949,33 @@
           "at": "2026-12-17T06:50Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T06:51Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Numeric shortcut patched; verdict fixtures and seven audio reruns remain",
+      "remaining_action": "Repairing vo_check numeric/date comparison",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Fixes the checker so a wrong year or date cannot pass as a similar-sounding word",
       "progress": {
-        "step": 1,
-        "of": 3,
-        "at": "2026-12-17T06:38Z",
-        "by": "macbook-2",
+        "step": 0,
+        "of": 5,
+        "at": "2026-12-17T06:51Z",
+        "by": "claudecode",
         "plan": [
-          "Repair verdict",
-          "Test and rerun",
-          "Open review PR"
+          "Fix numeric compare",
+          "Verdict-path tests",
+          "Rerun 7 WAVs",
+          "Update PR + CI",
+          "Report to J6032"
         ]
-      }
+      },
+      "taskKeys": [
+        "HOS:137"
+      ]
     },
     {
       "id": "J6247",
