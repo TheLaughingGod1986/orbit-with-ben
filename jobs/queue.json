@@ -1,5 +1,5 @@
 {
-  "next_id": 6246,
+  "next_id": 6247,
   "jobs": [
     {
       "id": "J0001",
@@ -577895,6 +577895,36 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J6246",
+      "title": "J6032 follow-up: fail incorrect numeric values in the final VO verdict",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Acting Chief codex ruling on J6032, HOS PR 1194 at ac4ac946: FIX, no merge. All 16 vo_check and 15 endpoint tests pass, but the actual main() verdict returns PASS when expected 1928 is transcribed 1929, and expected May 25 is transcribed May 24. Canonical numbers differ correctly; the >=0.7 text similarity heuristic demotes numeric substitutions to warnings. See jobs/reviews/J6032/probe.py and PROBE.json in the review branch codex/J6032-chief-ruling. Repair comparison so changed/missing numeric values and dates cannot be accepted by the sounds-alike shortcut; preserve thresholds and ordinary spelling aliases. Add tests through actual verdict/exit path, with isolated ASR and media fixtures, covering wrong year/day/amount, missing number word, and correct equivalent forms. norm() inequality alone is insufficient. Re-run all seven original J3739 v01 WAVs read-only with final code, record every flag and hash, update RERUN_vo_check.md without claiming any listening. Preserve later status and approved replacement Shorts; no VO PASS, generation or spend. Update PR 1194 or create a superseding PR, role identity and green CI. Leave J6032 held for Chief code decision and the separate native-audio listen. This is code work; do not await the audio job to begin. Return exact head and full results to J6032. Do not merge.",
+      "ref": "",
+      "film": "137",
+      "stage": "vo",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-17T06:33Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-17T06:33Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Repair numeric verdict handling and rerun the seven original takes",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Fixes the checker so a wrong year or date cannot pass as a similar-sounding word"
     }
   ],
   "focus": [
