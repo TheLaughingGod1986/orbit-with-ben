@@ -580393,9 +580393,14 @@
           "at": "2026-12-17T12:09Z",
           "by": "claudecode",
           "what": "step 1 of 2 done: NOT MET: J6180 commission done (PR1172) and J6195 ran, but J6195 stopped at preflight with no output; J6196 gemini review FIX (PR1185, unmerged); J6197 Chief FIX/NO IMAGE ACCEPTANCE (PR1187 merged 01:19Z). No replacement still exists or is accepted; no successor production job queued."
+        },
+        {
+          "at": "2026-12-17T12:09Z",
+          "by": "claudecode",
+          "what": "step 2 of 2 done: J6044 wait recorded (--recheck J6275), next check 2026-12-17T18:00Z"
         }
       ],
-      "remaining_action": "Record J6044 wait and finish",
+      "remaining_action": "Finish verification",
       "kind": "review",
       "recheck_of": "J6044",
       "due": "2026-12-17T13:02:14+00:00",
@@ -580409,7 +580414,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 2,
         "at": "2026-12-17T12:09Z",
         "by": "claudecode",
@@ -580417,7 +580422,7 @@
           "Read J6044 chain and HOS records",
           "Record wait and finish"
         ],
-        "note": "NOT MET: J6180 commission done (PR1172) and J6195 ran, but J6195 stopped at preflight with no output; J6196 gemini revie"
+        "note": "J6044 wait recorded (--recheck J6275), next check 2026-12-17T18:00Z"
       },
       "taskKeys": [
         "HOS:011"
