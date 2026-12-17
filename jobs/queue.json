@@ -582965,9 +582965,14 @@
           "at": "2026-12-17T20:14Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J6300; starting verification"
+        },
+        {
+          "at": "2026-12-17T20:15Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified all 4 exact NAS SHA-256 hashes (T060 A/B and T061 A/B) and Orbit Studio CDP 9223 ready"
         }
       ],
-      "remaining_action": "Verifying T060/T061 v02 thumbnail files, SHA-256 hashes, and Orbit Studio CDP 9223",
+      "remaining_action": "Reloading Jupiter (-jmMROGoZCM) on Orbit Studio CDP 9223 and arming thumbnail-only T060 under standing finished-test exception",
       "due": "2026-12-19T18:00:00Z",
       "for": "gemini",
       "kind": "studio",
@@ -582977,9 +582982,9 @@
         "OWB:019"
       ],
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-17T20:14Z",
+        "at": "2026-12-17T20:15Z",
         "by": "gemini",
         "plan": [
           "Verify v02 thumbnail files and CDP 9223",
@@ -582988,7 +582993,7 @@
           "Reload readback and update THUMB_LEDGER.json",
           "Open sanitised readback PR and post report"
         ],
-        "note": "Claimed J6300; starting verification"
+        "note": "Verified all 4 exact NAS SHA-256 hashes (T060 A/B and T061 A/B) and Orbit Studio CDP 9223 ready"
       }
     },
     {
