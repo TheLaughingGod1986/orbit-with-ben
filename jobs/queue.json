@@ -567702,7 +567702,7 @@
       "stage": "picture",
       "after": "J6116",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "cancelled",
       "by": "",
       "since": "",
       "eta": "",
@@ -567734,6 +567734,11 @@
           "at": "2026-12-17T12:10Z",
           "by": "macbook",
           "what": "condition recorded; next verification 2026-12-18T12:15:00Z"
+        },
+        {
+          "at": "2026-12-17T17:53Z",
+          "by": "gemini",
+          "what": "cancelled: Chief resolution (answering #7813036780 / J6292 & J6276): J6115 permanently STOP-held exhausted with 0 attachments, 0 Creates, 0 credits and no candidate image (J6158 HOS PR #1158 merge 8efc20ec; J6197 HOS PR #1187 merge 08d700bd). Cancelling downstream J6117 acceptance (never repointed or approved; criterion 6 stays FIX-open; all J6115/J6158/J6197/J6077 holds and immutable evidence preserved) to end infinite condition-verification churn."
         }
       ],
       "remaining_action": "Hold J6117 acceptance until J6116 independent review completes or an elected Chief explicitly resolves the stopped J6115/J6116/J6117 chain",
