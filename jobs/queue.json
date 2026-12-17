@@ -578677,6 +578677,11 @@
           "at": "2026-12-17T14:57Z",
           "by": "relay",
           "what": "condition verification queued: J6290"
+        },
+        {
+          "at": "2026-12-17T15:01Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-17T21:00:00Z"
         }
       ],
       "remaining_action": "Non-gemini Chief decision and merge (or third-party hold) for HOS PR #1203 (6535319bdd9f), then close J6252 and supersede #1033/#1069",
@@ -578700,10 +578705,12 @@
         "HOS:011"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Independent review J6284 of HOS PR #1203 (gemini, non-producer).",
-        "check_at": "2026-12-17T15:57:46+00:00",
-        "recheck_task": "J6290"
+        "type": "input",
+        "condition": "MET (J6290, 17 Dec 15:1xZ): independent non-producer review J6284 done by macbook-2 (Gemini 4 Neon) = KEEP (integration only), HOS PR #1204 head 577dcee1, CI green; PR #1203 head 6535319b still OPEN, CI green; 4/4 J5842 hashes re-verified on studio-live. Chief to merge HOS #1203 + #1204, then: jobs.py done J6252 (or reopen J6252 --reason ...). Holds J5678/J5669/J4643/J4644/J6115 unchanged.",
+        "check_at": "2026-12-17T21:00:00Z",
+        "last_recheck": "J6290",
+        "checked_at": "2026-12-17T15:01:50+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
