@@ -107,7 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6269 | mini | blocked | gemini | – | 014 upload · studio · Field Order History analytics read -wX7mzNM4DY 48h |  |
 | J6289 | mini | claimed | macbook-2 | 2026-12-17T21:46Z | 013 edit · for gemini · review · HOS 013: independent review of first cut v01 (J6288) before Ben's watch | J6283 |
 | J6295 | mini | open (after J5092) | – | – | review · `gemini-argon` · Retention autopsy (48h): "The Dive Bomber Built to Pull Out Even If Its Pilot Blacked Out" (YR4Hbvg5-iw) |  |
-| J6300 | mini | open | – | – | for gemini · studio · OWB: arm the v02 thumbnail tests on Jupiter and Andromeda (T060, T061) |  |
+| J6300 | mini | claimed | gemini | 2026-12-17T21:48Z | for gemini · studio · OWB: arm the v02 thumbnail tests on Jupiter and Andromeda (T060, T061) |  |
 
 Recently finished:
 
