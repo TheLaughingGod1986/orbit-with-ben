@@ -560736,6 +560736,11 @@
           "at": "2026-12-17T01:07Z",
           "by": "relay",
           "what": "condition verification queued: J6229"
+        },
+        {
+          "at": "2026-12-17T01:11Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-17T04:41:00Z"
         }
       ],
       "remaining_action": "Independent Claude decides whether the two Accidental Inventions voice-overs can be approved",
@@ -560760,10 +560765,12 @@
         "HOS:137"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "J6183 section 6.3 prohibits Codex, Gemini and Claude Code issuing this VO PASS. Gemini KEEP and HOS PR 1186 checks reviewed; no FAIL found in documentary evidence. Independent Claude must review PR 1186, issue or refuse Shorts VO PASS on exact hashes and overlay 6.32-8.59s, then merge via role-identity workflow. Claude availability reset recorded at 2026-12-17T04:41:00Z; recheck then. Keep J6033 and picture spend held until that recorded decision; no new takes authorized.",
-        "check_at": "2026-12-17T02:07:59+00:00",
-        "recheck_task": "J6229"
+        "type": "input",
+        "condition": "Unmet at 2026-12-17T01:11Z (J6229): HOS PR 1186 (J6033 Gemini KEEP on S01/S02 v03 fallback takes) still OPEN, unmerged, 0 comments; no independent Claude Shorts VO PASS/refusal recorded on the exact hashes and overlay 6.32-8.59s. J6183 s6.3 bars Codex, Gemini and Claude Code from issuing it. Claude availability reset recorded 04:41Z. Keep J6033 and picture spend held; no new takes.",
+        "check_at": "2026-12-17T04:41:00Z",
+        "last_recheck": "J6229",
+        "checked_at": "2026-12-17T01:11:23+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
