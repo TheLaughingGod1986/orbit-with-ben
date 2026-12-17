@@ -105,10 +105,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6217 | mini | blocked | gemini | – | 019 upload · studio · FOH 019 P-38 Lightning (ccoolnATNbw): post and pin comment once Public (Tue 29 Dec 17:00Z) |  |
 | J6218 | mini | blocked | gemini | – | 019 upload · studio · Field Order History analytics read ccoolnATNbw 48h |  |
 | J6225 | mini | blocked | codex | – | studio · First-day check at 48 h: "Solar System Explained: Every Planet in 12 Minutes" (7WOH8YGkPgU) | J6222 |
-| J6230 | mini | claimed | claudecode | 2026-12-17T02:19Z | qa · Backlog: QA sweep of the newest packs on both channels (picture_qa, polish_gate, music_gate) |  |
 
 Recently finished:
 
+- J6230 done: Backlog: QA sweep of the newest packs on both channels (picture_qa, polish_gate, music_gate) (Since J5841 (14 Dec): OWB 034 short05 v03 gated at build; picture_qa and polish_gate FAIL on R02b low detail, already in the J5957/J5302 repair chain, so no new job; music/sfx/cfr PASS. HOS 011 J5842 graphics_v05c + archive_composites_v10c (4 plates) re-gated: picture_qa+polish_gate 4/4 PASS. 0 new FAILs, no fix jobs, zero spend. Outputs ~/_desk/J6230/out. Report #2029 7791543693)
 - J6229 done: Verify condition for J6033 (done)
 - J6228 done: Verify condition for J5926 (done)
 - J6227 done: HOS: commit the two J3739 v03 lines to 04_Audio/elevenlabs_ledger.jsonl (Chief PASS: exact two-row match to generation ledger, privacy clean, CI green; PR 1184 merged at 4bbc33e335d79109196d657e7ae0964cd8ae5d06. Ledger complete; no follow-up, spend or film approval. Desk report 7791019775.)
@@ -118,4 +118,3 @@ Recently finished:
 - J6222 done: First-day check at 6 h: "Solar System Explained: Every Planet in 12 Minutes" (7WOH8YGkPgU) (Chief codex: review complete. Retain live package and T045; 0 views from 8 impressions cannot support a packaging or retention diagnosis. No reported faults; rank 4/10. Ruling saved in 05_Analytics/owb/launch/7WOH8YGkPgU.json. J6225 owns read-only 48-hour follow-up on 2026-12-18T18:05:00Z (date auto-release; depends on J6222). Studio/authenticated Data API only: public watch-page verification method is not endorsed. No live changes, spend or new film-stage PASS.)
 - J6221 done: Publish J6214 via Claude Code after privacy review (57b817d948) (Chief review: complete privacy-clean decision diff agrees with independent J6213 FIX. HOS PR 1180 merged at exact head 57b817d948 via role-safe merge 4d6010ef095a6fc6378af077aae61461a1038f33; GitHub confirms MERGED, all required checks successful. Decision only: no v05 acceptance, binding or execution. Follow-up J6219 remains the offline correction, then independent different-family review and separate Chief decision; J6195 and J6115 holds unchanged.)
 - J6220 done: Verify condition for J6214 (done)
-- J6219 done: HOS 011 correct rejected v05 guard offline after J6214 (Offline disabled v06 guard correction proposed in HOS PR #1181 (head 3358acf2, jobs/reviews/J6158_S1_v06): all J6213 findings fixed with actual-JS regressions, INSPECTION_BOUNDARY documented, submit AST pin 3b768707 + canonicalization published (reproduces J6180 map from v03), helper 0476ce44. COVERAGE_SOURCES empty, LIVE_AUTHORIZED False; 199 tests OK 0 skipped; check_all PASS. Not accepted/bound/armed; J6223 different-family review then J6224 non-producer Chief decision queued. Nothing needs Ben.)
