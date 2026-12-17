@@ -111,6 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6259 | mini | open | – | – | 137 thumbs · for codex · review · Packaging panel (codex): HOS 137 corrected thumbnail C v02 RESISTOR / STARTED / HEART (J6258, PR #1199) |  |
 | J6261 | mini | blocked | claudecode | – | 137 thumbs · review · Packaging panel (cursor): HOS 137 corrected thumbnail C v02 RESISTOR / STARTED / HEART (J6258, PR #1199) |  |
 | J6262 | any | open (after J6261) | – | – | 137 thumbs · chief · Packaging panel decision: HOS 137 corrected thumbnail C v02 RESISTOR / STARTED / HEART (J6258, PR #1199) |  |
+| J6267 | mini | open (after J6256) | – | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): Studio finish: Altered content check, end screen and Next card |  |
 
 Recently finished:
 

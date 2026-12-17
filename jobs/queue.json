@@ -1,5 +1,5 @@
 {
-  "next_id": 6267,
+  "next_id": 6268,
   "jobs": [
     {
       "id": "J0001",
@@ -579683,6 +579683,36 @@
         "WW2:014"
       ],
       "done_ref": "WW2 PR #506 (bac1b8aa); WW2 PR #503 (f553dad7); J6256; J6265"
+    },
+    {
+      "id": "J6267",
+      "title": "FOH 014 Dambusters (-wX7mzNM4DY): Studio finish: Altered content check, end screen and Next card",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "**From J6256 (upload done, read back 2026-12-17T11:10Z):** WW2 014 Dambusters v11 is **Private `-wX7mzNM4DY`**, publishAt **Sat 19 Dec 2026 17:00Z**, with the exact Ben-OK'd & Chief-approved title (`Dambusters: How the Bouncing Bomb Worked`), single launch thumbnail A (`IT BOUNCED`, TNA AIR 14/840 / IWM HU 69915, SHA `79efa88e...`, no Test & Compare), en-GB standard captions serving (`ww2_014_en-GB_v11.srt`, track `AUieDaa0MK1HCWQ2nVbqQJdG4O9Pq3n3FJ9LScg4yAnTGchE`), HD processed (`PT22M29S`), 10 tags, category 27, and playlist `PLPPi-oWEDYtA` (position 11).\n\n**Do (FOH Studio, CDP 9222, `reuse_page`, under `desk-lock studio`; reload first, Lesson 8; never play the public video):**\n1. Confirm HD processing (`PT22M29S`) and zero Ben hand edits on title, description, tags, single launch thumbnail A (`IT BOUNCED`, no Test & Compare), captions, playlist `PLPPi-oWEDYtA`, Private + `2026-12-19T17:00:00Z` (no Premiere).\n2. Altered content = Yes: verify it visually in Studio (API sent `containsSyntheticMedia=true` at insert).\n3. End screen, per `00_Brand/PLAYBOOK.md` §4, `PACKAGE_MANIFEST.json` `endScreenPair`, and the spoken bridge in `01_Script/ENDING_PICKUP_J5431.txt` (\"For another wartime engineering problem, watch our B-29 Superfortress film next. Subscribe for more stories about how the Second World War was fought.\"): Subscribe (`Field Order History`), topic pair `WW2:003` B-29 (`RqYjADxvJy8`), and Best for viewer (clear of centre per J5072). Add a 'Next' Video card at the last chapter (`19:01` The Reckoning -> `RqYjADxvJy8`).\n4. Read everything back after hard Studio reload and via YouTube Data API. Record it in `02_Video-Projects/014_Dambusters-Bouncing-Bomb-Operation-Chastise/status.json`, `00_Brand/Channel-Setup/social/UPLOADS.json`, and a receipt (`11_Upload-Package/STUDIO_READBACK_v11.json`), and open a clean ww2 PR.\n\nNever change privacy, publishAt, title, thumbnail or captions. Post-public pinned comment and 48h analytics read are queued separately. £0.\n",
+      "ref": "",
+      "film": "014",
+      "stage": "upload",
+      "after": "J6256",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-17T11:10Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-17T11:10Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify Altered content=Yes, add End screen (Subscribe + B-29 RqYjADxvJy8 + Best for viewer) and 19:01 Next card, and read back",
+      "due": "2026-12-18T18:00:00Z",
+      "kind": "studio",
+      "plain": "Checks Dambusters' altered-content flag and adds its end screen and Next card in Studio before Saturday's launch"
     }
   ],
   "focus": [
