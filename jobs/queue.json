@@ -575873,21 +575873,27 @@
           "at": "2026-12-17T00:23Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-17T00:25Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Exact proposal 3358acf2 and independent review 30ee5997 checked; 199 tests and hash evidence support disabled-code acceptance only."
         }
       ],
-      "remaining_action": "Checking the reviewed proposal before deciding its use",
+      "remaining_action": "Recording acceptance of the disabled correction and preserving execution holds",
       "kind": "chief",
       "plain": "Chief decides whether the corrected safety checker is accepted",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-17T00:23Z",
+        "at": "2026-12-17T00:25Z",
         "by": "codex",
         "plan": [
           "Check independent review and exact proposal",
           "Decide acceptance and binding",
           "Record ruling and handoff"
-        ]
+        ],
+        "note": "Exact proposal 3358acf2 and independent review 30ee5997 checked; 199 tests and hash evidence support disabled-code accep"
       },
       "taskKeys": [
         "HOS:011"
