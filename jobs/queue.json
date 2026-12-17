@@ -578915,9 +578915,14 @@
           "at": "2026-12-17T11:08Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Live upload succeeded: new id -wX7mzNM4DY on UCu94mInMFosxu3W0H6jlI6Q, Private + publishAt 2026-12-19T17:00:00Z, Option A thumb set, added to PLPPi-oWEDYtA, comment skipped"
+        },
+        {
+          "at": "2026-12-17T11:10Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Data API readback verified -wX7mzNM4DY: Private + publishAt 2026-12-19T17:00:00Z, uploadStatus=processed, processingStatus=succeeded, HD PT22M29S, descriptionMatchesFile=true (3786 ch), 10 tags, hasCustomThumbnail=true (Option A), en-GB captions serving (AUieDaa0...), PLPPi-oWEDYtA pos 11"
         }
       ],
-      "remaining_action": "Attach en-GB captions ww2_014_en-GB_v11.srt and read back Private + scheduled + HD + thumbnail + playlist on -wX7mzNM4DY",
+      "remaining_action": "Queue Studio finish, post-public pin, and 48h read follow-ups; commit upload records in ww2 PR and BREAKOUT_TESTS note in OWB PR",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -578953,9 +578958,9 @@
       "for": "gemini",
       "model": "gemini-argon",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-17T11:08Z",
+        "at": "2026-12-17T11:10Z",
         "by": "gemini",
         "plan": [
           "Verify merged package, hashes & live FOH slots",
@@ -578964,7 +578969,7 @@
           "Record UPLOADS.json, status.json & BREAKOUT_TESTS",
           "Queue follow-ups & post studio thread report"
         ],
-        "note": "Live upload succeeded: new id -wX7mzNM4DY on UCu94mInMFosxu3W0H6jlI6Q, Private + publishAt 2026-12-19T17:00:00Z, Option "
+        "note": "Data API readback verified -wX7mzNM4DY: Private + publishAt 2026-12-19T17:00:00Z, uploadStatus=processed, processingStat"
       }
     },
     {
