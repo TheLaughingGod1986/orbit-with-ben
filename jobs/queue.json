@@ -578870,9 +578870,14 @@
           "at": "2026-12-17T10:50Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T10:51Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "After J6263 independent check and J6264 Chief merge of WW2 PR #503 (d304f6b6), recheck live FOH publishAt slots and run live Private upload of WW2:014 v11 scheduled 2026-12-19T17:00:00Z",
+      "remaining_action": "Inspecting WW2 rules, existing upload packages, and WW2 014 assets",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -578909,11 +578914,16 @@
       "model": "gemini-argon",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-17T10:50Z",
+        "of": 5,
+        "at": "2026-12-17T10:51Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect WW2 014 assets, rules, and existing packages",
+          "Build 11_Upload-Package and custom thumbnail",
+          "Open and merge PR for WW2 014 listing package",
+          "Upload v11 Private scheduled for 2026-12-19T17:00Z via youtube:package",
+          "Read back YouTube state and update UPLOADS register and status.json"
+        ]
       }
     },
     {
