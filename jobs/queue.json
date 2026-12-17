@@ -551974,9 +551974,14 @@
           "at": "2026-12-17T07:15Z",
           "by": "relay",
           "what": "condition verification queued: J6251"
+        },
+        {
+          "at": "2026-12-17T07:22Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-18T01:00:00Z"
         }
       ],
-      "remaining_action": "Wait for corrected archive checks, independent verification and explicit restart approval",
+      "remaining_action": "Wait for J5989 FIX A-D, independent non-producer review, fresh Claude Chief acceptance, and bounded 01:00-06:00Z single-row copy proof",
       "kind": "assembly",
       "plain": "Moves old leftover copies of History of Science scripts off the Mac mini into the NAS archive overnight, checking every file",
       "mini_only": true,
@@ -551995,12 +552000,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "NOT MET (J6228 recheck, 17 Dec 01:08Z): HOS PRs unchanged since 15 Dec - J5991 PR 1127 OPEN e6affff0, J5992 PR 1129 OPEN 986c2783, J5989 unified PR 1131 OPEN 1e0585b7 unmerged, J5998 review PR 1132 OPEN 84ace13b (FIX A-D). J5989 still blocked; FIX A-D not landed, no independent review of a fixed revision, no fresh elected-Chief acceptance, no single-row copy proof (per OWB jobs/reviews/J5989/CHIEF_DECISION_2026-12-15.md). J5926 stays STOPPED; nothing moved. Recheck after J5989 FIX A-D lands, is independently reviewed and Chief-accepted.",
-        "check_at": "2026-12-17T08:15:00+00:00",
-        "last_recheck": "J6228",
-        "checked_at": "2026-12-17T01:04:27+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6251"
+        "condition": "NOT MET (J6251 recheck, 17 Dec 2026 07:22Z): HOS PRs unchanged since 15 Dec (0 comments, 0 reviews) - J5991 PR 1127 OPEN e6affff0, J5992 PR 1129 OPEN 986c2783, J5989 unified PR 1131 OPEN 1e0585b7, J5998 independent review PR 1132 OPEN 84ace13b (FIX A-D). HOS main at a73cd63a and OWB jobs/reviews/J5989/ unchanged since CHIEF_DECISION_2026-12-15.md; no superseding Chief acceptance on OWB #2029 (to #7798361336) or HOS #694 (to #7797947596). J5989 remains blocked (Claude out until 17 Dec 09:41Z; J5996 open, J4659 held). FIX A-D has not landed, no independent review of a fixed revision, no fresh Claude acceptance, and no single-row copy proof (01:00-06:00Z NAS window already closed for 17 Dec). J5926 stays STOPPED; zero files moved or touched. Recheck at 2026-12-18T01:00:00Z (next NAS window start); never release from date alone.",
+        "check_at": "2026-12-18T01:00:00Z",
+        "last_recheck": "J6251",
+        "checked_at": "2026-12-17T07:22:08+00:00",
+        "checked_by": "gemini"
       }
     },
     {
