@@ -108,7 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6233 | mini | blocked | gemini | – | 137 thumbs · thumb · HOS 137: build the long's thumbnail from the brief |  |
 | J6240 | mini | blocked | claudecode | – | review · Packaging panel decision: Accidental Inventions (J6234) revised 3-arm long thumbnails (A v02 CRACKED GLASS 0c0158e4, B v01 WRONG RESISTOR 2bc9326b, C v01 100x TOO BIG 3bcf6273; HOS PR #1188 7c8e4fc8) with locked title, opening hook, and description |  |
 | J6243 | any | claimed | macbook-2 | 2026-12-17T08:02Z | 137 shots · review · HOS 137: finish teaching-overlay timing and Shorts title animation |  |
-| J6244 | any | open | – | – | 137 vo · chief · HOS 137: resolve J6032 checker PR 1136 review and publication | history-of-science#1136 |
+| J6244 | any | claimed | codex | 2026-12-17T08:09Z | 137 vo · chief · HOS 137: resolve J6032 checker PR 1136 review and publication | history-of-science#1136 |
 | J6245 | mini | open | – | – | review · Verify condition for J5924 |  |
 
 Recently finished:
