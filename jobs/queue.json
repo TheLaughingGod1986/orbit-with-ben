@@ -578085,16 +578085,21 @@
           "at": "2026-12-17T06:49Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Confirmed 9223=OWB, 9224/9460=HOS, 9222=FOH browser (no conflicting jobs claimed)"
+        },
+        {
+          "at": "2026-12-17T06:50Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Read FOH Lifetime totals on CDP 9222 at 2026-12-17T06:49:48Z: 2 subscribers, 21.2 watch hours (verified in DOM + screenshot)"
         }
       ],
-      "remaining_action": "Open Studio Analytics Overview (Lifetime) on CDP 9222 and verify channel identity",
+      "remaining_action": "Import Lifetime totals into clean worktree and run analytics tests",
       "due": "2026-12-17T06:40:54Z",
       "kind": "studio",
       "plain": "Read Field Order History’s subscribers and watch hours so the board stays current",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-17T06:49Z",
+        "at": "2026-12-17T06:50Z",
         "by": "gemini",
         "plan": [
           "Inspect CDP browser and importer",
@@ -578102,7 +578107,7 @@
           "Import and verify analytics",
           "Commit from worktree and report"
         ],
-        "note": "Confirmed 9223=OWB, 9224/9460=HOS, 9222=FOH browser (no conflicting jobs claimed)"
+        "note": "Read FOH Lifetime totals on CDP 9222 at 2026-12-17T06:49:48Z: 2 subscribers, 21.2 watch hours (verified in DOM + screens"
       }
     }
   ],
