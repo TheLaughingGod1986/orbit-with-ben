@@ -463716,6 +463716,11 @@
           "at": "2026-12-17T00:40Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-18T00:45:00Z"
+        },
+        {
+          "at": "2026-12-17T00:43Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-18T00:45:00Z"
         }
       ],
       "remaining_action": "Wait for independent recipe approval, the corrected Pluto Short and its review",
@@ -463739,10 +463744,10 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "NOT MET (J6226, 17 Dec 00:45Z): since J5837, PR 1946 MERGED (01f355b8, 15 Dec); J6145 frame-exact ESO credit (PR 2015 464a6b8c) + J6146 independent ACCEPT + J6147 Chief ACCEPT done; J6153 placed canonical ESO R02 source (sha 78865c99) with record PR 2044 awaiting Chief merge. J5302 still blocked: v05 enrolment/registry merge, corrected Short 5 master render, unchanged gates, independent media review and explicit Short PASS all still outstanding; no open job yet scoped for them. No master rendered, no Short PASS; rejected Short 4 and 4/4 worker history unchanged.",
+        "condition": "NOT MET (J6226, 17 Dec 00:45Z): since J5837, PR 1946 MERGED (01f355b8, 15 Dec); J6145 frame-exact ESO credit (PR 2015 464a6b8c, merged) + J6146 independent ACCEPT + J6147 Chief ACCEPT done; J6153 placed canonical ESO R02 source (sha 78865c99), record PR 2044 MERGED (be6559fc). J5302 still blocked: v05 enrolment/registry merge, corrected Short 5 master render, unchanged gates, independent media review and explicit Short PASS all still outstanding; no open job yet scoped for them. No master rendered, no Short PASS; rejected Short 4 and 4/4 worker history unchanged.",
         "check_at": "2026-12-18T00:45:00Z",
         "last_recheck": "J6226",
-        "checked_at": "2026-12-17T00:40:36+00:00",
+        "checked_at": "2026-12-17T00:43:54+00:00",
         "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-06T03:04Z"
