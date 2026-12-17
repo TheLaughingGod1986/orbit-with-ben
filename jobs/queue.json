@@ -1,5 +1,5 @@
 {
-  "next_id": 6288,
+  "next_id": 6289,
   "jobs": [
     {
       "id": "J0001",
@@ -581366,6 +581366,36 @@
       "due": "2026-12-20T12:00:00Z",
       "kind": "qa",
       "plain": "A second agent checks the fixed Spencer shot before the Chief rules on it"
+    },
+    {
+      "id": "J6288",
+      "title": "HOS 013: record all 66 picture KEEPs and assemble first cut v01 for Ben's watch",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "HOS 013 Evolution: record every picture KEEP and assemble first cut v01 for Ben's watch (target Tue 22 Dec, hard cutoff Mon 28 Dec; air Thu 31 Dec 18:00).\n\nStarts once the Chief has ruled rows 10, 58, 61, 64, 65 and row 64's fix has a Chief KEEP (see HOS jobs/reviews/J6283/PICTURE_INVENTORY.md for every row's state and source).\n1. Records (no media change): set the Chief KEEPs in the receipts and status.json that still show PENDING_REVIEW: rows 3, 24, 28, 47, 54 take 2 (J3756 Chief ruling 6 Dec, HOS PR #936) in jobs/reviews/J3747/RETAKE1_RECEIPT.json; row 63 take 8 0-5.16 s (J5202 KEEP.json); rows 10/58/61/64/65 per the Chief ruling. Rewrite status.json picture stage to the true count (66/66 KEEP when done). One KEEP manifest (row, file, sha256, in/out) for all 66 plates.\n2. Assemble cut v01 from the J2652/J3737 rough (timing_rough_J2652, PICTURE_PLAN_v03f) with every KEEP window, the locked VO hos_013_vo_v03a, overlays and code graphics; music per HOS rules. Run the film's gates (picture_qa, polish, music, check_all). Render detached in tmux if long; outputs to NAS, not the checkout.\n3. HOS PR with the manifest and gate results; park for the independent review job that follows. Producer must not review. £0, 0 credits.\n",
+      "ref": "J6283",
+      "film": "013",
+      "stage": "edit",
+      "after": "J6287",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-17T14:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-17T14:54Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Record the KEEP manifest for all 66 plates and build cut v01 with gates",
+      "due": "2026-12-21T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Putting the finished Evolution film together from every approved shot"
     }
   ],
   "focus": [
