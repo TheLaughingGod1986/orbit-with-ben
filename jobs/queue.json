@@ -580973,9 +580973,14 @@
           "at": "2026-12-17T13:55Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T13:55Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Locate unpublished Chief binding evidence; named branch unavailable",
+      "remaining_action": "Checking whether the J6252 review evidence is now published",
       "kind": "review",
       "recheck_of": "J6252",
       "due": "2026-12-17T14:52:38+00:00",
@@ -580993,9 +580998,15 @@
         "of": 3,
         "at": "2026-12-17T13:55Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J6252 hold and history",
+          "Check evidence branch and files",
+          "Record recheck and finish"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
