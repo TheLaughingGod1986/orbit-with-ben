@@ -1,5 +1,5 @@
 {
-  "next_id": 6304,
+  "next_id": 6305,
   "jobs": [
     {
       "id": "J0001",
@@ -583189,6 +583189,36 @@
       "for": "claude",
       "kind": "chief",
       "plain": "Non-producer Chief rules on the Evolution cut review and queues the quick v02 polish pass"
+    },
+    {
+      "id": "J6304",
+      "title": "HOS 013: design 3-arm long thumbnail set (A/B/C) + style/168px sheets for packaging panel",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Design a 3-arm long thumbnail set (A, B, C) for **HOS 013** (`013_Darwin-Wallace-Evolution` — *Evolution: The Letter That Forced Darwin to Publish*, Title B *Why Darwin Kept Natural Selection Secret for 20 Years*), airing **Thu 31 Dec 2026 18:00 London** (Ben watch target Tue 22 Dec; `thumbnails` stage due 20 Dec, currently `todo` with no `08_Thumbnails` folder).\n\n**Why now:** Script v02 (92.6 PASS), `FACT_NOTES_v02.md` (30 OK), `PACKAGE_MANIFEST.json`, and all 66 KEEP plates (`d5e35efb`) are locked, so thumbnails can be produced in parallel with the bounded `cut v02` edit polish pass at **£0 cash / 0 credits**.\n\n**Strict HOS rules (`00_Brand/Channel-Setup/THUMBNAIL_AND_TITLE_RULES.md` §2 & §2.B, `studio/RULES.md`):**\n1. **Image route (`picture_route: flow_only`):** Use **Flow Nano Banana 2** on the Mini's Flow browser (CDP `9222`, `0 credits`, `cdp_tabs.reuse_page`, never Vertex, never paid API) attaching a live HOS long thumbnail style reference from `00_Brand/Channel-Setup/style/long/` and the Explorer reference `01_Character/05_Generation-References/hos-explorer-reference-v01.jpg`.\n2. **Painted key art, live HOS family:** Premium 3D cartoon painting, full bleed, warm golden study/library/naturalist light, same world as the film — never a film frame, never flat shapes, never split panels or plain dark background.\n3. **Composition:** One giant hero object (~2/3 of frame, right side) readable at 168x94 phone size; the Explorer small in lower-left looking at it (on model: teal coat, round gold glasses, satchel — garnish only, never filling the right half). Keep subject and lettering clear of bottom-right (duration badge).\n4. **Lettering & distinct 3-arm Test & Compare concepts (A, B, C):**\n   - Generate **blank painted key-art plates** (zero AI-generated text, blank envelope/pages/specimen tags — no garbled letters), then composite crisp serif painted display lettering in cream with **ONE gold punch word** and subtle gold flourishes in a clear left edge / top band, **never over the hero object**.\n   - **2–3 hook words** per arm that name the thing or dare the viewer and **never repeat the title** (*Evolution*, *Forced*, *Publish*, *Secret*, *20 Years* — do not repeat title text). Three visually distinct plates/concepts grounded in locked `FACT_NOTES_v02.md` (e.g., sealed Wallace letter from Ternate / Galapagos finch beak specimen / locked 1844 drawer manuscript).\n5. **Verification & deliverables (zero media in git):**\n   - Save full-res masters and contact sheets to `/Volumes/data/studio-live/History Of Science/02_Video-Projects/013_Darwin-Wallace-Evolution/08_Thumbnails/` with SHA-256 manifest.\n   - Run `python3 00_Brand/Channel-Setup/tools/thumb_preview.py long <thumb.jpg> --out <sheet.jpg>`, `python3 00_Brand/Channel-Setup/tools/style_sheet.py long <thumb.jpg> --out <sheet.jpg>`, and a provisional `8:35` duration-badge corner check for all 3 arms. Visually inspect every output image before finishing.\n   - Commit records/manifest/preview sheets (zero media/large assets violating `no-media`) in a clean HOS PR, run `00_Brand/Channel-Setup/tools/check_all.sh 02_Video-Projects/013_Darwin-Wallace-Evolution` and `status_board.py --check`, and dispatch the 3-critic independent packaging panel (`scripts/packaging_panel.py`) before Chief PASS and Ben's final check-in.\n\n£0 cash, 0 Flow credits, no YouTube upload/change.\n",
+      "ref": "J6289",
+      "film": "013",
+      "stage": "thumbs",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-17T20:43Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-17T20:43Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Generate 3 blank Flow Nano Banana 2 key-art plates, composite HOS serif hook lettering, verify 168x94/style sheets, open HOS PR and launch packaging panel",
+      "due": "2026-12-20T18:00:00Z",
+      "kind": "thumb",
+      "plain": "Design three painted long-thumbnail options for the Evolution film at 0 credits"
     }
   ],
   "focus": [

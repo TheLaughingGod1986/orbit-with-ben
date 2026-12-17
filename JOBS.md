@@ -108,6 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6295 | mini | open (after J5092) | – | – | review · `gemini-argon` · Retention autopsy (48h): "The Dive Bomber Built to Pull Out Even If Its Pilot Blacked Out" (YR4Hbvg5-iw) |  |
 | J6302 | mini | blocked | gemini | – | studio · Read back thumbnail tests T060 and T061 on Jupiter (-jmMROGoZCM) and Andromeda (ojk-dfOpAmw) (14-day) |  |
 | J6303 | any | open | – | – | 013 edit · for claude · chief · HOS 013: non-producer Chief ruling on J6289 cut v01 review (HOS PR #1211 / #1210) and queue v02 polish pass | J6289 |
+| J6304 | mini | open | – | – | 013 thumbs · thumb · HOS 013: design 3-arm long thumbnail set (A/B/C) + style/168px sheets for packaging panel | J6289 |
 
 Recently finished:
 
