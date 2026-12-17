@@ -576628,7 +576628,7 @@
     {
       "id": "J6232",
       "title": "HOS 137: re-time the picture plan to the passed voice-overs and price it",
-      "needs": "any",
+      "needs": "mini",
       "repo": "hos",
       "body": "HOS 137 Accidental Inventions (air Thu 21 Jan 2027; Ben's watch Mon 18 Jan). Its voice is passed: long Parts 01-05 v01 (J6027 / J6032) and the two Shorts (J6033, `02_Voiceover/CHIEF_SHORTS_VO_PASS_J6033.md`). Re-time `07_Edit-Project/PICTURE_PLAN_v01.json` and the five Flow prompt boards (J3734) to the real word timings, and add the two Shorts' boards from `10_Shorts/SHORTS_SCRIPTS_v03.md` (S02 row 4 is now a 1980 launch plate, not Boise offices; S01 keeps the 10kΩ → 1MΩ card at 6.32-8.59 s). Keep the channel's picture rules. Price the build in Flow credits against the live balance, and write PICTURE_PLAN_v02 plus a short shot list for review in a HOS PR. No generation in this job; park for the Chief's scope of the build.",
       "ref": "",
@@ -576648,12 +576648,25 @@
           "at": "2026-12-17T04:45Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-17T04:47Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-17T09:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Re-time PICTURE_PLAN_v01 and the five part boards to the passed long VO and the two Shorts takes, then price the build",
       "due": "2026-12-21T18:00:00Z",
       "kind": "review",
-      "plain": "Lining up the pictures for the Accidental Inventions film and its two Shorts with the finished narration"
+      "plain": "Lining up the pictures for the Accidental Inventions film and its two Shorts with the finished narration",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     },
     {
       "id": "J6233",
