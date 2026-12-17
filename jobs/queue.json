@@ -557450,6 +557450,11 @@
           "at": "2026-12-17T23:09Z",
           "by": "relay",
           "what": "condition verification queued: J6314"
+        },
+        {
+          "at": "2026-12-17T23:12Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-18T01:30:00Z"
         }
       ],
       "remaining_action": "Wait for fresh Claude acceptance of the J5989 archive proposal (HOS PR 1131) after the J5998 FIX review",
@@ -557471,12 +557476,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "NOT MET (J6210, 16 Dec 2026 23:15Z). HOS PR 1131 still OPEN at 1e0585b7577e2b3d6076f7ef40cac86151a52d77 and independent J5998 review PR 1132 still OPEN at 84ace13bc15da67aa8a83c3535610a345849dc1d (FIX A-D); both heads unchanged since 15 Dec 05:20Z, 0 PR comments/reviews. No J5989/1131/1132 acceptance in OWB thread 2029 or HOS 694 owner comments after 16 Dec 06:50Z; jobs/reviews/J5989 unchanged since CHIEF_DECISION_2026-12-15.md. Binding decision requires fresh Claude acceptance (not producer Codex); chief_relay shows Claude out until 2026-12-17T00:41:00Z. Recheck after Claude returns; never release from time alone. J5926 STOPPED; J4659 held; J5996 open, unchanged.",
-        "check_at": "2026-12-18T00:09:06+00:00",
-        "last_recheck": "J6210",
-        "checked_at": "2026-12-16T23:09:02+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6314"
+        "condition": "NOT MET (J6314, 17 Dec 2026 23:15Z): HOS PR 1131 still OPEN at 1e0585b7577e2b3d6076f7ef40cac86151a52d77 and independent J5998 review PR 1132 still OPEN at 84ace13bc15da67aa8a83c3535610a345849dc1d (FIX A-D); heads unchanged since 15 Dec 05:20Z, 0 comments/reviews. No J5989/1131/1132/J5998 acceptance in OWB thread or HOS 694 after 16 Dec 06:50Z; jobs/reviews/J5989 unchanged since CHIEF_DECISION_2026-12-15.md. Binding decision needs fresh Claude acceptance (not producer Codex); chief_relay now shows Claude out until 2026-12-18T00:41:00Z. Recheck after Claude returns; never release from time alone. J5926 STOPPED; J4659 held.",
+        "check_at": "2026-12-18T01:30:00Z",
+        "last_recheck": "J6314",
+        "checked_at": "2026-12-17T23:12:56+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
