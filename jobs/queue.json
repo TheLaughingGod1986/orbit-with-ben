@@ -1,5 +1,5 @@
 {
-  "next_id": 6225,
+  "next_id": 6226,
   "jobs": [
     {
       "id": "J0001",
@@ -575812,6 +575812,40 @@
       "remaining_action": "HOS 011 Chief decision: J6219 v06 acceptance and J6180 binding (after J6223 review)",
       "kind": "chief",
       "plain": "Chief decides whether the corrected safety checker is accepted"
+    },
+    {
+      "id": "J6225",
+      "title": "First-day check at 48 h: \"Solar System Explained: Every Planet in 12 Minutes\" (7WOH8YGkPgU)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "First-day check, 48 hours after it went live (Ben, 10 Nov 2026; scripts/launch_check.py). Read-only: change nothing in Studio. £0. About 15 minutes.\n\nVideo: \"Solar System Explained: Every Planet in 12 Minutes\" (`7WOH8YGkPgU`), Orbit With Ben, a long. It went live Wed 16 Dec 18:00 London. Use its signed-in Studio browser (CDP 9223).\n\n1. Is anything broken? Studio > Content > the video. Visibility is Public. The Restrictions column is empty (no copyright claim, not \"Made for kids\", no age restriction). HD processing has finished. The Related video and the description are as its upload package says. Pinned comment: open the video's Comments in Studio (clear the Unresponded filter) and look for a comment from the channel marked Pinned, the film's question to viewers. Record it with `--pinned yes` or `--pinned no` in step 3 (required at the 6 h check); if it is missing, `judge` reports it as a fault. Write each thing that is wrong as one plain line.\n\n2. Read the numbers. Analytics for the video, period \"Since published\". Overview: views, the line \"N more (or less) than usual\" (give the usual figure: views minus or plus N), and \"Ranking by views N of 10\". Reach: Impressions and Impressions click-through rate. Engagement: Average percentage viewed. Likes. Where Studio has no figure yet, leave that flag out; never guess a number.\n\n3. Store them:\n   `python3 scripts/launch_check.py record 7WOH8YGkPgU --hours 48 --views <n> --rank <N> --of 10 --typical <n> --impressions <n> --ctr <%> --avg-pct <%> --likes <n> --pinned yes|no --by <your agent name> --git`\n   Leave out any flag Studio gives no figure for.\n   Add `--fault \"<what is wrong>\"` once for each thing found in step 1. A missing pinned comment is recorded by `--pinned no`, not as a `--fault`.\n\n4. Paste the whole output of `python3 scripts/launch_check.py judge 7WOH8YGkPgU` as this job's result.\n\n5. If step 1 found a fault, or the verdict is BEHIND, park for the Chief: \"parked for Chief: first-day check, <the verdict line>\". The Chief decides what is changed on the video. Otherwise close the job as done.\n\nNever: edit the video, its title, cover, description, visibility, schedule or any setting. Never delete anything. No spend.\n\nJ6222 Chief follow-up (codex): run at or after 18 Dec 2026 18:05 UTC. At six hours there were 0 views and 8 impressions; do not interpret zero-view APV as retention. Read impressions and views by traffic source and current T045 state where available. Preserve the running test and all live settings. Use Studio and authenticated YouTube Data API only; never open or request the public watch page, use youtubei/v1/next, or play the public video. Save dated evidence in the review folder and distinguish unavailable data from zero. No automatic packaging change; a fault or supported BEHIND finding goes to Chief.",
+      "ref": "J6222",
+      "film": "",
+      "stage": "",
+      "after": "J6222",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-17T00:14Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-17T00:14Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Read the long's Studio numbers 48 h after it went live, record them and give the verdict",
+      "due": "2026-12-18T20:05:00Z",
+      "kind": "studio",
+      "launch": "7WOH8YGkPgU@48",
+      "plain": "Check how \"Solar System Explained: Every Planet in 12 Minutes\" is doing 48 hours after it went live",
+      "taskKeys": [
+        "OWB:064"
+      ]
     }
   ],
   "focus": [
