@@ -567474,8 +567474,8 @@
       "stage": "picture",
       "after": "J6112",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
+      "status": "cancelled",
+      "by": "",
       "since": "2026-12-16T08:07Z",
       "eta": "",
       "created_by": "codex",
@@ -567631,6 +567631,11 @@
           "at": "2026-12-17T16:36Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-19T17:30:00Z"
+        },
+        {
+          "at": "2026-12-17T17:53Z",
+          "by": "gemini",
+          "what": "cancelled: Chief resolution (answering #7813036780 / J6292): cancelling exhausted permanently STOP-held J6115 invocation (NOT done/successful; 0 attachments, 0 Creates, 0 credits, exit 1 at preupload; J6158 HOS PR #1158 merge 8efc20ec; J6197 HOS PR #1187 merge 08d700bd) so the relay stops queuing endless condition-verification jobs. Downstream J6116/J6117 cancelled alongside; immutable attempt/log/armed copy, J6158 STOP, J6197 FIX/no-acceptance, a470244a revocation, J6224 boundary, criterion 6 FIX-open, and all HOS 011 holds remain preserved untouched."
         }
       ],
       "remaining_action": "Preserve the stopped attempt; separate successor preparation is queued",
