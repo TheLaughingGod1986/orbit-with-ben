@@ -1,5 +1,5 @@
 {
-  "next_id": 6272,
+  "next_id": 6273,
   "jobs": [
     {
       "id": "J0001",
@@ -580077,6 +580077,35 @@
       "taskKeys": [
         "OWB:034"
       ]
+    },
+    {
+      "id": "J6272",
+      "title": "Independent check of J6267 Studio-finish PR (WW2 PR #508, -wX7mzNM4DY)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Independent non-producer verification of `gemini`'s Studio-finish readback PR for `J6267` (WW2:014 Dambusters v11, live Private `-wX7mzNM4DY`, scheduled Sat 19 Dec 2026 17:00Z) so elected Chief can merge cleanly without self-reviewing a producer PR. **STUDIO FINISH IS ALREADY DONE — DO NOT MUTATE YOUTUBE OR STUDIO.** Non-producer only (not `gemini`).\n\nCheck exact head of **WW2 PR #508** (`gemini/J6267-014-studio-finish`, head `bfaab3e4d6bbff76a69cb505ad02942cd1cf0c28`, 3 files, CI green):\n1. `02_Video-Projects/014_Dambusters-Bouncing-Bomb-Operation-Chastise/11_Upload-Package/STUDIO_READBACK_v11.json` — post-hard-reload Studio (`2026-12-17T11:37:03Z`) and YouTube Data API (`2026-12-17T11:37:23.663Z`) readbacks consistent: channel `UCu94mInMFosxu3W0H6jlI6Q`, video `-wX7mzNM4DY`, HD `PT22M29S`, Private + `2026-12-19T17:00:00Z` (no Premiere), exact title/description (`3,786` chars)/10 tags, single launch Thumbnail A (`IT BOUNCED`, no Test & Compare), Altered content = Yes visually confirmed, Not made for kids, en-GB standard captions serving (`AUieDaa0...`), playlist `PLPPi-oWEDYtA` pos 11, End screen `22:08:14-22:28:14` (Subscribe `Field Order History` + `B-29` `RqYjADxvJy8` + `Best for viewer`, J5072 centre-clear layout), and `19:01:00` Next Video card (`19:01 The Reckoning` -> `RqYjADxvJy8`).\n2. `02_Video-Projects/014_Dambusters-Bouncing-Bomb-Operation-Chastise/status.json` — `stages.upload`, `next`, and `release.followups` consistent (`stages.upload.state` kept at `review` pending merge; `J6268` and `J6269` preserved).\n3. `00_Brand/Channel-Setup/social/UPLOADS.json` — `-wX7mzNM4DY` note updated with exact J6267 readback details, no other video touched.\n4. Confirm CI green (`PR checks/check`), `pr_checks.py` clean, zero personal email/secrets, and no media in git.\n\nReport PASS or FIX on the studio thread and hand back for Chief merge of WW2 PR #508 (and flipping `stages.upload.state` to `done` if desired at merge or follow-up). No merge, no YouTube/Studio mutation, £0.\n",
+      "ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/508",
+      "film": "014",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-17T11:41Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-17T11:41Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify WW2 PR #508 @ bfaab3e4 and report PASS or FIX for Chief merge",
+      "kind": "review",
+      "plain": "Independently check WW2 PR #508 (Dambusters Studio finish readback) before Chief merge"
     }
   ],
   "focus": [
