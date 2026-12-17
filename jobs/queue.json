@@ -1,5 +1,5 @@
 {
-  "next_id": 6283,
+  "next_id": 6284,
   "jobs": [
     {
       "id": "J0001",
@@ -581095,6 +581095,36 @@
       "kind": "studio",
       "plain": "Giving the Dambusters film its agreed test title before it goes live on Saturday",
       "urgent": 4
+    },
+    {
+      "id": "J6283",
+      "title": "HOS 013: list what picture is still missing and queue the next steps",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "HOS 013 Evolution (airs Thu 31 Dec 18:00; Ben's watch target Tue 22 Dec, hard cutoff Mon 28 Dec) has no live job: the relay flags 'picture has no live job'. Its picture stage is blocked on the row 63 retake path (J5179 Stage-2 authorisation, J5180 mint, J5181 review), row 49 take 3 is KEEP (J5230), and the edit waits on 'J2652 port, 8 retakes, and J3178 10-plate resolution'.\n\nFrom the film's records (status.json, jobs/reviews/J3760 receipts, J5884's retake-8 review HOS PR #1075, the HOS013_* reservations) and the NAS folder: write `jobs/reviews/<this id>/PICTURE_INVENTORY.md` with every row that is not KEEP, why, and the smallest next step for each (re-use, a bounded retake within existing credit, or a cleared still per AGENTS.md 'Missing footage fallback'). Queue those steps as jobs (producer and independent reviewer different), merge-ready, and say plainly whether Ben's watch by 28 Dec is still reachable; if not, park for the Chief with a proposed new air date. No spend in this job.",
+      "ref": "",
+      "film": "013",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-17T14:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-17T14:46Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Inventory HOS 013's picture rows (KEEP, retake, missing) and queue the next bounded steps toward Ben's watch",
+      "due": "2026-12-18T18:00:00Z",
+      "kind": "review",
+      "plain": "Working out which pictures the Evolution film still needs, so it can be finished for Ben's watch"
     }
   ],
   "focus": [
