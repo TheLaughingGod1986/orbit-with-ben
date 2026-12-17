@@ -561866,6 +561866,11 @@
           "at": "2026-12-17T03:33Z",
           "by": "relay",
           "what": "condition verification queued: J6231"
+        },
+        {
+          "at": "2026-12-17T03:38Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-17T09:40:00Z"
         }
       ],
       "remaining_action": "Wait for the v06 correction, its independent review and the Chief decision",
@@ -561892,12 +561897,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "NOT MET (claudecode J6144, 11:35Z 16 Dec): J6076 done (gemini KEEP) and J6077 Chief KEEP of offline J6075 docs only (HOS #1149, no Create authority). J6112 commissioned one v07 zero-credit attempt as J6115, but J6115 is STOP-held (HOS #1157 scroll fix unmerged; needs Chief merge AND explicit recommission); J6116 independent review and J6117 Chief acceptance not started. J6046 v05 was FIX (J6048); J6046/J6044/J5924 stay held until a replacement still is independently reviewed and Chief-accepted. No Create or acceptance authorised; preserve all film holds.",
-        "check_at": "2026-12-17T04:33:07+00:00",
-        "last_recheck": "J6144",
-        "checked_at": "2026-12-16T11:28:51+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6231"
+        "condition": "NOT MET (codex J6231, 17 Dec 03:38Z): J6048 independently FIXed the v05 image. J6196 independent successor review and merged J6197 decision (HOS PR1187, decision 0b4cedc7) confirm no valid attributable replacement output and NO IMAGE ACCEPTANCE. J6224 accepted disabled v06 code only; no rebinding, arming or execution, with whole-project coverage proof missing. J6115 remains permanently STOP-held; J6116/J6117 dependencies and J6044/J5924/all film holds remain. Needs a separately scoped proof-source observation, independent review and Chief decision before any live successor commission, then actual attributable output, independent image review and separate Chief acceptance. No Create, retry, acceptance or stage PASS authorised.",
+        "check_at": "2026-12-17T09:40:00Z",
+        "last_recheck": "J6231",
+        "checked_at": "2026-12-17T03:38:32+00:00",
+        "checked_by": "codex"
       },
       "escalated_at": "2026-12-15T14:50Z"
     },
