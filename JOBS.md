@@ -112,11 +112,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6262 | any | open (after J6261) | – | – | 137 thumbs · chief · Packaging panel decision: HOS 137 corrected thumbnail C v02 RESISTOR / STARTED / HEART (J6258, PR #1199) |  |
 | J6268 | mini | blocked | gemini | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): post and pin comment once Public (Sat 19 Dec 17:00Z) |  |
 | J6269 | mini | blocked | gemini | – | 014 upload · studio · Field Order History analytics read -wX7mzNM4DY 48h |  |
-| J6275 | mini | claimed | claudecode | 2026-12-17T14:05Z | review · Verify condition for J6044 |  |
 | J6276 | mini | claimed | macbook | 2026-12-17T14:03Z | review · Verify condition for J6117 |  |
 
 Recently finished:
 
+- J6275 done: Verify condition for J6044 (NOT MET: no replacement P3:08b still accepted. J6195 stopped at preflight with no output; J6196 review FIX (HOS PR1185); J6197 Chief FIX / NO IMAGE ACCEPTANCE (HOS PR1187 merged 17 Dec 01:19Z). J6044 stays blocked, wait re-recorded (--recheck J6275), next check 2026-12-17T18:00Z. Read-only; all holds preserved.)
 - J6274 done: Verify condition for J6240 (done)
 - J6273 done: Verify condition for J4684 (Verified J4684 waiting condition remains unmet at 2026-12-17T11:47:59Z: read-only CDP Storage.getCookies (names only, no values) across profiles 9222, 9223, 9224 found no Facebook login cookie (c_user/xs; 9223 holds only datr and sb; 9222/9224 none; no other Chrome CDP ports listening) and no Ben confirmation on studio threads #1775/#2029 since 2026-12-14. Kept J4684 blocked and recorded wait --type input --recheck J6273 with next check 2026-12-20T11:50:00Z. No Meta page opened, no mutations, J4674 and broad switch-on holds preserved, £0 spend.)
 - J6272 done: Independent check of J6267 Studio-finish PR (WW2 PR #508, -wX7mzNM4DY) (PASS)
@@ -126,4 +126,3 @@ Recently finished:
 - J6266 done: WW2 014 Dambusters: Chief merge of PR #503 (4f33da1f) and J6256 upload release after J6265 (Chief PASS (Gemini elected Chief): verified J6265 independent PASS (PR #506 / 34ea58be) on PR #503 (4f33da1f), landed PR #506 (bac1b8aa) and PR #503 (f553dad7) onto ww2/main via local role-identity safe_pr_merge.py (0 personal matches, 0 unapproved identities), reopened J6256 for live Private scheduled upload (2026-12-19T17:00:00Z, Option A 79efa88e, v11 master e5e3d5d1) from merged ww2/main, and posted ruling on studio thread. Zero unrelated holds or YouTube mutations touched.)
 - J6265 done: WW2 014 Dambusters: independent non-producer check of PR #503 Sources fix (4f33da1f) (done)
 - J6264 done: WW2 014 Dambusters: Chief merge of PR #503 and J6256 upload release after J6263 independent check (Elected Chief FIX ruling: merged clean J6263 review PR #505 (62612e23) verbatim to ww2/main at 82f44ee1 via role-identity safe_merge.py; kept WW2 PR #503 (d304f6b6) unmerged; reopened J6256 (preserving Ben v11 approval J5504) with exact 1-line Sources attribution fix (C30 late Sept 1943 dam repairs -> Webster R2/R10 line 3, removed from RAFBF/CWGC/Type 464 line 6) before any merge or live Private upload. Zero live YouTube mutations; zero unrelated holds touched.)
-- J6263 done: WW2 014 Dambusters: independent non-producer check of corrected J6256 package PR #503 (d304f6b6) (done)
