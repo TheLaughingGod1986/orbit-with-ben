@@ -111,10 +111,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6262 | any | open (after J6261) | – | – | 137 thumbs · chief · Packaging panel decision: HOS 137 corrected thumbnail C v02 RESISTOR / STARTED / HEART (J6258, PR #1199) |  |
 | J6268 | mini | blocked | gemini | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): post and pin comment once Public (Sat 19 Dec 17:00Z) |  |
 | J6269 | mini | blocked | gemini | – | 014 upload · studio · Field Order History analytics read -wX7mzNM4DY 48h |  |
-| J6281 | mini | claimed | claudecode | 2026-12-17T15:55Z | review · Verify condition for J6252 |  |
 
 Recently finished:
 
+- J6281 done: Verify condition for J6252 (Condition MET: the evidence for J6252 had been only in a Mini worktree. Pushed Codex commit 3868a2b17457 unchanged to HOS codex/hos011-graphics-desk-20261217 (REVIEW.md + BINDING_PROBE.json) and opened draft HOS PR #1202. Recorded wait J6252 --recheck J6281 as MET. Chief: jobs.py reopen J6252. No media, spend or YouTube change.)
 - J6280 done: J6240 follow-up: revise HOS 137 packaging DECISION.md per Chief FIX ruling (OWB PR #2066) (done)
 - J6279 done: Verify condition for J3537 (done)
 - J6278 done: Verify condition for J6277 (done)
@@ -124,4 +124,3 @@ Recently finished:
 - J6274 done: Verify condition for J6240 (done)
 - J6273 done: Verify condition for J4684 (Verified J4684 waiting condition remains unmet at 2026-12-17T11:47:59Z: read-only CDP Storage.getCookies (names only, no values) across profiles 9222, 9223, 9224 found no Facebook login cookie (c_user/xs; 9223 holds only datr and sb; 9222/9224 none; no other Chrome CDP ports listening) and no Ben confirmation on studio threads #1775/#2029 since 2026-12-14. Kept J4684 blocked and recorded wait --type input --recheck J6273 with next check 2026-12-20T11:50:00Z. No Meta page opened, no mutations, J4674 and broad switch-on holds preserved, £0 spend.)
 - J6272 done: Independent check of J6267 Studio-finish PR (WW2 PR #508, -wX7mzNM4DY) (PASS)
-- J6271 done: Verify condition for J5302 (J5302 condition NOT MET; wait recorded with --recheck J6271 (commit 84151d182c), next check 2026-12-18T11:30Z. Met: credit repair PR2015 464a6b8c + review PR2042 merged (J6145/J6146, Chief ACCEPT J6147); ESO source placed sha 78865c99 + v05 source_preflight exit 0, PR2044 merged (J6153). Unmet: registry studio/terminal_loop_durations.json still v03 only; no v05 enrolment review/merge, render-unlock, render, gates, independent media review or Short PASS; no open job owns v05 enrolment/render-unlock (needs Chief scoping).)
