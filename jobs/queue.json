@@ -575489,19 +575489,32 @@
           "at": "2026-12-17T00:05Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T00:06Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Started: J6213 findings read; v05 source from PR #1178 head c87d5e0c"
         }
       ],
-      "remaining_action": "HOS 011 correct rejected v05 guard offline after J6214",
+      "remaining_action": "Build the offline v06 guard correction",
       "kind": "assembly",
       "plain": "Fix the safety checker before it can be reviewed again",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-17T00:05Z",
+        "of": 4,
+        "at": "2026-12-17T00:06Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Build v06 guard fix",
+          "Add regressions and run suite",
+          "Open PR with report",
+          "Queue review and Chief decision"
+        ],
+        "note": "Started: J6213 findings read; v05 source from PR #1178 head c87d5e0c"
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J6220",
