@@ -1,5 +1,5 @@
 {
-  "next_id": 6252,
+  "next_id": 6253,
   "jobs": [
     {
       "id": "J0001",
@@ -578433,6 +578433,35 @@
         ],
         "note": "Updated J5926 hold with --recheck J6251 (NOT MET; next check 2026-12-18T01:00:00Z)"
       }
+    },
+    {
+      "id": "J6252",
+      "title": "HOS 011: bind repaired graphics into the preserved set and cue schedule",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief codex desk disposition 17 Dec 2026, source 7661554269 / claim 7798912496. HOS PR1033 af4f281575016e6fa841fd5b32e5b2d875c8f8f3 plus PR1069 c25c5be2d05d42fbebdbf671ab32ed2570b51e04 deliver nine files but authoritative loader and ASSEMBLY_PRESERVED_SET_v02 still select four rejected J5841 hashes. Bounded no-spend integration repair only: read jobs/reviews/HOS011_GRAPHICS_DESK_2026-12-17/REVIEW.md and BINDING_PROBE.json on codex/hos011-graphics-desk-20261217 until published. Preserve original records/media. Make versioned loader prefer exact v05c/v10c sources, create new preserved-set and unified-schedule artifacts with matching hashes, and regression test the actual loader/builder rejecting old four hashes. Verify all 26 row bindings, exact media hashes and unchanged cues; absent media must not silently pass. Preserve five unchanged repaired rows plus seventeen other preserved rows. No regeneration, credit, narration change, live change or stage PASS. Existing J5678 retains final retime and combined cues; J5669 retains independent exact-window acceptance; J4643/J4644 and J6115 STOP stay held. Open a superseding HOS PR incorporating producer evidence as needed, role identity and green checks; return to independent Chief review, no merge. Do not overwrite old artifacts or treat legacy J2659 times as final retimed approval.\n",
+      "ref": "",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-17T07:43Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-17T07:43Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "HOS 011: bind repaired graphics into the preserved set and cue schedule",
+      "kind": "assembly",
+      "plain": "Connect the corrected anesthesia graphics to the files the editor will use"
     }
   ],
   "focus": [
