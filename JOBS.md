@@ -107,12 +107,13 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6252 | mini | blocked | claudecode | – | 011 picture · assembly · HOS 011: bind repaired graphics into the preserved set and cue schedule |  |
 | J6255 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6259 | mini | open | – | – | 137 thumbs · for codex · review · Packaging panel (codex): HOS 137 corrected thumbnail C v02 RESISTOR / STARTED / HEART (J6258, PR #1199) |  |
-| J6261 | mini | blocked | claudecode | – | 137 thumbs · review · Packaging panel (cursor): HOS 137 corrected thumbnail C v02 RESISTOR / STARTED / HEART (J6258, PR #1199) |  |
+| J6261 | mini | open | – | – | 137 thumbs · for cursor · review · Packaging panel (cursor): HOS 137 corrected thumbnail C v02 RESISTOR / STARTED / HEART (J6258, PR #1199) |  |
 | J6262 | any | open (after J6261) | – | – | 137 thumbs · chief · Packaging panel decision: HOS 137 corrected thumbnail C v02 RESISTOR / STARTED / HEART (J6258, PR #1199) |  |
 | J6268 | mini | blocked | gemini | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): post and pin comment once Public (Sat 19 Dec 17:00Z) |  |
 | J6269 | mini | blocked | gemini | – | 014 upload · studio · Field Order History analytics read -wX7mzNM4DY 48h |  |
 | J6282 | mini | open | – | – | 014 upload · for gemini · studio · FOH 014 Dambusters: set the breakout test title before it airs |  |
 | J6283 | mini | open | – | – | 013 picture · review · HOS 013: list what picture is still missing and queue the next steps |  |
+| J6284 | mini | open | – | – | 011 picture · for gemini · review · HOS 011: independent review of HOS PR #1203 (graphics binding) |  |
 
 Recently finished:
 
