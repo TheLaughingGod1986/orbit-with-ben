@@ -1,5 +1,5 @@
 {
-  "next_id": 6312,
+  "next_id": 6313,
   "jobs": [
     {
       "id": "J0001",
@@ -583475,6 +583475,11 @@
           "at": "2026-12-17T21:26Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-17T22:05:00Z"
+        },
+        {
+          "at": "2026-12-17T22:05Z",
+          "by": "relay",
+          "what": "condition verification queued: J6312"
         }
       ],
       "remaining_action": "Verify Cursor actual availability after 2026-12-17T21:57:15Z reset: reopen/pin J6307 to cursor if usable, else extend hold to 2026-12-18T21:06:00Z (24 h panel backstop for administrative omission under J6308 clause); never assign to claudecode, gemini, or codex.",
@@ -583498,7 +583503,8 @@
       "hold": {
         "type": "input",
         "condition": "Chief gemini assignment ruling (jobs/reviews/J6307/REVIEW.md, 99a697b874): upheld claudecode duplicate-critic objection; J6306 already delivered claudecode.md (5c83f00bd6), gemini is recused maker of J6304, and codex owns J6305. Cursor 7-day weekly reset window is 2026-12-17T21:57:15Z (timestamp alone is not proof; re-pinning while down trips stranded_jobs spin back to claudecode). At 2026-12-17T22:05:00Z verify whether cursor is actually up: if usable, reopen and pin J6307 to cursor for cursor.md; if still out, extend hold to 2026-12-18T21:06:00Z (24 h after panel creation) and apply J6308 24-hour missing-critic clause to close J6307 administratively as OMITTED without writing cursor.md or passing thumbnails. J6304/HOS PR #1212 and J6308 non-maker recusal hold stay untouched.",
-        "check_at": "2026-12-17T22:05:00Z"
+        "check_at": "2026-12-17T23:05:08+00:00",
+        "recheck_task": "J6312"
       }
     },
     {
@@ -583788,6 +583794,37 @@
         "OWB:028"
       ],
       "done_ref": "ca2b860f56"
+    },
+    {
+      "id": "J6312",
+      "title": "Verify condition for J6307",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6307: Chief gemini assignment ruling (jobs/reviews/J6307/REVIEW.md, 99a697b874): upheld claudecode duplicate-critic objection; J6306 already delivered claudecode.md (5c83f00bd6), gemini is recused maker of J6304, and codex owns J6305. Cursor 7-day weekly reset window is 2026-12-17T21:57:15Z (timestamp alone is not proof; re-pinning while down trips stranded_jobs spin back to claudecode). At 2026-12-17T22:05:00Z verify whether cursor is actually up: if usable, reopen and pin J6307 to cursor for cursor.md; if still out, extend hold to 2026-12-18T21:06:00Z (24 h after panel creation) and apply J6308 24-hour missing-critic clause to close J6307 administratively as OMITTED without writing cursor.md or passing thumbnails. J6304/HOS PR #1212 and J6308 non-maker recusal hold stay untouched.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6307 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-17T22:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-17T22:05Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Verify Cursor actual availability after 2026-12-17T21:57:15Z reset: reopen/pin J6307 to cursor if usable, else extend hold to 2026-12-18T21:06:00Z (24 h panel bac",
+      "kind": "review",
+      "recheck_of": "J6307",
+      "due": "2026-12-17T23:05:08+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
