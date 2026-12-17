@@ -1,5 +1,5 @@
 {
-  "next_id": 6315,
+  "next_id": 6316,
   "jobs": [
     {
       "id": "J0001",
@@ -534145,6 +534145,11 @@
           "at": "2026-12-15T23:21Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-16T05:30:00Z"
+        },
+        {
+          "at": "2026-12-17T23:25Z",
+          "by": "relay",
+          "what": "condition verification queued: J6315"
         }
       ],
       "remaining_action": "J5729 recovers Long (P2:08a) without Create and corrects Squire (P4:09b) and Simpson (P5:04b); independent Chief acceptance completes the seven starts",
@@ -534170,10 +534175,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET, verified 15 Dec 23:2xZ in J6093. No change since J5944: still missing an accepted corrected P4:09b Squire start. No queue job since J5966 touches Squire/P4:09b (newest HOS 011 jobs J5968-J6077 are P4:09a oak and P3:08b only); NAS 011 04_Generated-Clips has no *09b* file newer than 13 Dec 09:00Z; HOS origin/main to 75a70a41 (15 Dec 17:54Z) has no Squire/P4:09b commit; HOS PRs 1056 (J5729 stills) and 1060 (J5743 Squire guide) still OPEN. J5729 still blocked (last recheck J5966, check 08:00Z overdue). Wait for an accepted P4:09b start with exact hash and independent Chief acceptance, then J5729 closure. Chief: consider commissioning the Squire v03/v04 start or parking J5717/J5729 off the 6-hourly recheck loop. No generation, spend or Flow use.",
-        "check_at": "2026-12-16T05:30:00Z",
+        "check_at": "2026-12-18T00:25:06+00:00",
         "last_recheck": "J6093",
         "checked_at": "2026-12-15T23:21:22+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6315"
       }
     },
     {
@@ -584056,6 +584062,37 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J6315",
+      "title": "Verify condition for J5717",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5717: NOT MET, verified 15 Dec 23:2xZ in J6093. No change since J5944: still missing an accepted corrected P4:09b Squire start. No queue job since J5966 touches Squire/P4:09b (newest HOS 011 jobs J5968-J6077 are P4:09a oak and P3:08b only); NAS 011 04_Generated-Clips has no *09b* file newer than 13 Dec 09:00Z; HOS origin/main to 75a70a41 (15 Dec 17:54Z) has no Squire/P4:09b commit; HOS PRs 1056 (J5729 stills) and 1060 (J5743 Squire guide) still OPEN. J5729 still blocked (last recheck J5966, check 08:00Z overdue). Wait for an accepted P4:09b start with exact hash and independent Chief acceptance, then J5729 closure. Chief: consider commissioning the Squire v03/v04 start or parking J5717/J5729 off the 6-hourly recheck loop. No generation, spend or Flow use.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5717 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-17T23:25Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-17T23:25Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: J5729 recovers Long (P2:08a) without Create and corrects Squire (P4:09b) and Simpson (P5:04b); independent Chief acceptance completes the seven starts",
+      "kind": "review",
+      "recheck_of": "J5717",
+      "due": "2026-12-18T00:25:06+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
