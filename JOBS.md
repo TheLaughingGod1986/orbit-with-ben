@@ -109,6 +109,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6234 | mini | claimed | gemini | 2026-12-17T07:19Z | 137 thumbs · thumb · HOS 137: fix thumbnail hook and complete packaging panel |  |
 | J6235 | any | open | – | – | 137 shots · review · HOS 137: correct picture timing and complete the build manifest |  |
 | J6236 | mini | open | – | – | for claudecode · assembly · Publish J6232 via Claude Code after privacy review (a40c7343bf) |  |
+| J6237 | mini | open | – | – | for codex · review · Packaging panel (codex): Accidental Inventions (J6234) revised 3-arm long thumbnails (A v02 CRACKED GLASS 0c0158e4, B v01 WRONG RESISTOR 2bc9326b, C v01 100x TOO BIG 3bcf6273; HOS PR #1188 7c8e4fc8) with locked title, opening hook, and description |  |
+| J6238 | mini | open | – | – | for gemini · review · Packaging panel (gemini): Accidental Inventions (J6234) revised 3-arm long thumbnails (A v02 CRACKED GLASS 0c0158e4, B v01 WRONG RESISTOR 2bc9326b, C v01 100x TOO BIG 3bcf6273; HOS PR #1188 7c8e4fc8) with locked title, opening hook, and description |  |
+| J6239 | mini | open | – | – | for cursor · review · Packaging panel (cursor): Accidental Inventions (J6234) revised 3-arm long thumbnails (A v02 CRACKED GLASS 0c0158e4, B v01 WRONG RESISTOR 2bc9326b, C v01 100x TOO BIG 3bcf6273; HOS PR #1188 7c8e4fc8) with locked title, opening hook, and description |  |
+| J6240 | cloud | open (after J6239) | – | – | review · Packaging panel decision: Accidental Inventions (J6234) revised 3-arm long thumbnails (A v02 CRACKED GLASS 0c0158e4, B v01 WRONG RESISTOR 2bc9326b, C v01 100x TOO BIG 3bcf6273; HOS PR #1188 7c8e4fc8) with locked title, opening hook, and description |  |
 
 Recently finished:
 
