@@ -582388,9 +582388,14 @@
           "at": "2026-12-17T18:03Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T18:04Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J6296; relay probe confirmed Gemini audio_input and moving_video_input at 17:55:46Z"
         }
       ],
-      "remaining_action": "Run 7d RSI retention autopsy on uAomPaOBrM8, watch 3 steepest drop windows with video+audio, write 05_Analytics/hos/autopsy/uAomPaOBrM8_7d.md",
+      "remaining_action": "Inspecting 7d RSI metrics, 48h baseline, and Studio/snapshot data for uAomPaOBrM8",
       "due": "2026-12-18T06:01:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -582402,12 +582407,21 @@
       "plain": "Analyse why viewers stayed or left on \"Experiments That Changed the World (Blood, Germs and Ato\" (7d) and write up to 3 fixes",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-17T18:03Z",
+        "of": 5,
+        "at": "2026-12-17T18:04Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect metrics and Studio baseline",
+          "Locate master and cut watch clips",
+          "Watch and listen to all three clips",
+          "Write 7d autopsy and learnings",
+          "Commit from clean worktree and report"
+        ],
+        "note": "Claimed J6296; relay probe confirmed Gemini audio_input and moving_video_input at 17:55:46Z"
+      },
+      "taskKeys": [
+        "HOS:099"
+      ]
     }
   ],
   "focus": [
