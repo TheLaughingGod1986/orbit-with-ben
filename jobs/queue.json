@@ -578647,15 +578647,20 @@
           "at": "2026-12-17T14:15Z",
           "by": "claudecode",
           "what": "step 0 of 5 done: Claimed; evidence now on HOS main via PR #1202"
+        },
+        {
+          "at": "2026-12-17T14:17Z",
+          "by": "claudecode",
+          "what": "step 3 of 5 done: v04 loader + preserved set v03 (26 rows SHA-verified on NAS) + schedule v04 built"
         }
       ],
-      "remaining_action": "Read Chief binding evidence and locate loader",
+      "remaining_action": "Regression test, 26-row verify, open PR for Chief review",
       "kind": "assembly",
       "plain": "Connect the corrected anesthesia graphics to the files the editor will use",
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-17T14:15Z",
+        "at": "2026-12-17T14:17Z",
         "by": "claudecode",
         "plan": [
           "Read Chief evidence",
@@ -578664,7 +578669,7 @@
           "Regression test + 26-row verify",
           "Open PR for Chief review"
         ],
-        "note": "Claimed; evidence now on HOS main via PR #1202"
+        "note": "v04 loader + preserved set v03 (26 rows SHA-verified on NAS) + schedule v04 built"
       },
       "taskKeys": [
         "HOS:011"
