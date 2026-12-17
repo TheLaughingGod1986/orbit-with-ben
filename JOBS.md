@@ -110,6 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6307 | mini | blocked | claudecode | – | HOS:013 thumbs · review · Packaging panel (cursor): HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) | J6304 |
 | J6308 | any | blocked | gemini | – | HOS:013 thumbs · chief · Packaging panel decision: HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) | J6304 |
 | J6313 | macbook | open | – | – | `gemini-agy` · MacBook: remove 510 orphaned tmp_pack_* files (~104.5 GB) from Slot 1 Orbit clone (supersedes J5651, Gemini maintenance) | J5651 |
+| J6314 | mini | open | – | – | review · Verify condition for J5989 |  |
 
 Recently finished:
 
