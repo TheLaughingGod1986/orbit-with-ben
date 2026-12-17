@@ -107,6 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6232 | mini | blocked | claudecode | – | 137 shots · review · HOS 137: re-time the picture plan to the passed voice-overs and price it |  |
 | J6233 | mini | blocked | gemini | – | 137 thumbs · thumb · HOS 137: build the long's thumbnail from the brief |  |
 | J6234 | mini | claimed | gemini | 2026-12-17T07:19Z | 137 thumbs · thumb · HOS 137: fix thumbnail hook and complete packaging panel |  |
+| J6235 | any | open | – | – | 137 shots · review · HOS 137: correct picture timing and complete the build manifest |  |
 
 Recently finished:
 
