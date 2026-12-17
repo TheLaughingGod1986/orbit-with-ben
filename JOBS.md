@@ -118,6 +118,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6287 | mini | open (after J6286) | – | – | 013 picture · qa · HOS 013 row 64: independent review of the Route A plate (J6286) | J6283 |
 | J6288 | mini | open (after J6287) | – | – | 013 edit · assembly · HOS 013: record all 66 picture KEEPs and assemble first cut v01 for Ben's watch | J6283 |
 | J6289 | mini | open (after J6288) | – | – | 013 edit · review · HOS 013: independent review of first cut v01 (J6288) before Ben's watch | J6283 |
+| J6290 | mini | open | – | – | review · Verify condition for J6252 |  |
 
 Recently finished:
 
