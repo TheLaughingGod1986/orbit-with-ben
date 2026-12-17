@@ -569207,9 +569207,14 @@
           "at": "2026-12-17T09:05Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T09:05Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Reply to new viewer comments on Orbit With Ben (daily)",
+      "remaining_action": "Checking new viewer comments",
       "due": "2026-12-17T20:00:00Z",
       "kind": "studio",
       "plain": "Read new Orbit viewer comments and reply to simple questions and thanks",
@@ -569218,8 +569223,11 @@
         "of": 3,
         "at": "2026-12-17T09:05Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check unreplied comments",
+          "Reply or draft and record",
+          "Queue tomorrow and report"
+        ]
       }
     },
     {
