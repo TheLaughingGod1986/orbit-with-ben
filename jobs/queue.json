@@ -581765,6 +581765,11 @@
           "at": "2026-12-17T16:20Z",
           "by": "relay",
           "what": "condition verification queued: J6291"
+        },
+        {
+          "at": "2026-12-17T16:21Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-17T20:00:00Z"
         }
       ],
       "remaining_action": "Hold J6289 for non-producer reviewer (not gemini or claudecode); at 20:00Z elected Chief decides v02 gate-fix path vs wait for codex",
@@ -581788,10 +581793,12 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Non-producer reviewer required for HOS 013 cut v01 (J6288 / HOS PR #1210): both gemini (built _assemble_cut_v01.py, synth score, SFX, rendered hos_013_cut_v01.mp4 sha 2ca6c4e6) and claudecode (PR #1209 66/66 KEEP manifest, PR #1210 framing.offset fix and gate pack) co-produced J6288 and must recuse. Non-producer Mini reviewers are currently down (codex limit until 2026-12-21T23:05Z; cursor weekly limit 7d). Recheck at 2026-12-17T20:00Z after Claude cloud returns (19:41Z) so elected Chief can also decide whether to queue a v02 fix for the 4 logged gate FAILs on PR #1210 before codex resets.",
-        "check_at": "2026-12-17T17:20:11+00:00",
-        "recheck_task": "J6291"
+        "type": "input",
+        "condition": "Non-producer reviewer still unavailable at 16:21Z: gemini and claudecode co-produced J6288 (HOS 013 cut v01, PR #1210) and must recuse; Claude cloud out of usage until 19:41Z; codex limited until 2026-12-21T23:05Z; cursor weekly limit. Recheck 20:00Z once Claude cloud is back; Chief to route the review and decide on a v02 fix for the 4 gate FAILs on PR #1210.",
+        "check_at": "2026-12-17T20:00:00Z",
+        "last_recheck": "J6291",
+        "checked_at": "2026-12-17T16:21:48+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
