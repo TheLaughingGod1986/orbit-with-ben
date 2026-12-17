@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537, J6282.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -111,7 +111,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6262 | any | open (after J6261) | – | – | 137 thumbs · chief · Packaging panel decision: HOS 137 corrected thumbnail C v02 RESISTOR / STARTED / HEART (J6258, PR #1199) |  |
 | J6268 | mini | blocked | gemini | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): post and pin comment once Public (Sat 19 Dec 17:00Z) |  |
 | J6269 | mini | blocked | gemini | – | 014 upload · studio · Field Order History analytics read -wX7mzNM4DY 48h |  |
-| J6282 | mini | claimed | gemini | 2026-12-17T16:49Z | 014 upload · for gemini · studio · FOH 014 Dambusters: set the breakout test title before it airs |  |
 | J6283 | mini | blocked | claudecode | – | 013 picture · review · HOS 013: list what picture is still missing and queue the next steps |  |
 | J6285 | any | open | – | – | 013 picture · chief · HOS 013: Chief rulings on retake-8 rows 10, 58, 61, 64, 65 (merge PR #1075) and row 64 fix route | J6283 |
 | J6286 | mini | open (after J6285) | – | – | 013 picture · assembly · HOS 013 row 64: build the free Route A plate (clean 3.2 s of take 2 + public-domain Spencer portrait) | J6283 |
@@ -123,6 +122,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 Recently finished:
 
 - J6284 done: HOS 011: independent review of HOS PR #1203 (graphics binding) (KEEP (integration only) — independent review of HOS PR #1203 (6535319b) in HOS PR #1204 (macbook/J6284, jobs/reviews/J6284/REVIEW.md). 26/26 NAS files independently re-hashed and ffprobed on studio-live (4 J5842 + 5 unchanged J5662 + 17 KEEP; 0 rejected J5841 hashes); tests OK (test_j6252_binding 8/8, test_j5842_qa_repairs 5/5, test_j5662_graphics_and_schedule 9/9); cues unchanged from v03 (0 overlaps); integration-only, no stage PASS, holds J5678/J5669/J4643/J4644/J6115 untouched, privacy & check_all.sh PASS. Parked for elected Chief to merge HOS PR #1203 and #1204 and close J6252. No spend.)
+- J6282 done: FOH 014 Dambusters: set the breakout test title before it airs (ww2-channel PR #509 (6c5c82e, open for Chief merge; scripts/pr_checks.py clean): FOH 014 Dambusters (-wX7mzNM4DY, UCu94mInMFosxu3W0H6jlI6Q) title updated in FOH Studio (CDP 9222 under desk-lock studio; 9224 was HOS) from 'Dambusters: How the Bouncing Bomb Worked' to Breakout Test 2 title 'The Engineer Who Tested a Dam-Busting Bomb With His Children's Marbles' (70 chars) after confirming 0 Ben hand edits. Saved ('Changes saved' 14:59:07Z) and verified via Studio hard reload (14:59:18Z) + Data API (14:59:21Z): exact 70-char title live; DESCRIPTION_v01.txt (3,786 chars), 10 tags, single Thumb A IT BOUNCED (v=6b23c296), Altered content=Yes, Not MFK, en-GB captions serving, PLPPi-oWEDYtA pos 11, Private publishAt 2026-12-19T17:00:00Z, and End screen all untouched. Updated TITLE_v02.txt (kept v01), J6282_TITLE_TEST_READBACK.json, PACKAGE_MANIFEST.json, status.json and UPLOADS.json. £0 spent.)
 - J6281 done: Verify condition for J6252 (Condition MET: the evidence for J6252 had been only in a Mini worktree. Pushed Codex commit 3868a2b17457 unchanged to HOS codex/hos011-graphics-desk-20261217 (REVIEW.md + BINDING_PROBE.json) and opened draft HOS PR #1202. Recorded wait J6252 --recheck J6281 as MET. Chief: jobs.py reopen J6252. No media, spend or YouTube change.)
 - J6280 done: J6240 follow-up: revise HOS 137 packaging DECISION.md per Chief FIX ruling (OWB PR #2066) (done)
 - J6279 done: Verify condition for J3537 (done)
@@ -131,4 +131,3 @@ Recently finished:
 - J6276 done: Verify condition for J6117 (Verified J6117 condition NOT MET (17 Dec 2026 12:10Z, read-only, £0, no deliverable PR needed). J6115 failure evidence was published/merged via J6130 (HOS PR #1155, merge 703a6426, head 9cd5e634) with 0 attachments, 0 Creates, 0 credits and no image (confirmed NAS 011 04_Generated-Clips has no J6115/v07 folder). J6158 (HOS PR #1158, merge 8efc20ec) and J6197 (HOS PR #1187, merge 08d700bd) permanently STOP-held J6115 (blocked, check_at 2026-12-17T16:30:00Z) and kept J6116 after J6115 and J6117 after J6116; desk ruling #7798980742 preserved J6115 STOP and criterion 6 FIX-open. J6116 (open, for gemini, after J6115) has never been claimed or run and has no review PR. Kept J6117 blocked and recorded updated wait via jobs.py wait --type input --recheck J6276 (commit 1831e6c50a), next check 2026-12-18T12:15:00Z, updated remaining_action. All checkouts remain on main.)
 - J6275 done: Verify condition for J6044 (NOT MET: no replacement P3:08b still accepted. J6195 stopped at preflight with no output; J6196 review FIX (HOS PR1185); J6197 Chief FIX / NO IMAGE ACCEPTANCE (HOS PR1187 merged 17 Dec 01:19Z). J6044 stays blocked, wait re-recorded (--recheck J6275), next check 2026-12-17T18:00Z. Read-only; all holds preserved.)
 - J6274 done: Verify condition for J6240 (done)
-- J6273 done: Verify condition for J4684 (Verified J4684 waiting condition remains unmet at 2026-12-17T11:47:59Z: read-only CDP Storage.getCookies (names only, no values) across profiles 9222, 9223, 9224 found no Facebook login cookie (c_user/xs; 9223 holds only datr and sb; 9222/9224 none; no other Chrome CDP ports listening) and no Ben confirmation on studio threads #1775/#2029 since 2026-12-14. Kept J4684 blocked and recorded wait --type input --recheck J6273 with next check 2026-12-20T11:50:00Z. No Meta page opened, no mutations, J4674 and broad switch-on holds preserved, £0 spend.)
