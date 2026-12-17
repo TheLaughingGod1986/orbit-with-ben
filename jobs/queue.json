@@ -583480,6 +583480,11 @@
           "at": "2026-12-17T22:05Z",
           "by": "relay",
           "what": "condition verification queued: J6312"
+        },
+        {
+          "at": "2026-12-17T22:08Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-18T21:06:00Z"
         }
       ],
       "remaining_action": "Verify Cursor actual availability after 2026-12-17T21:57:15Z reset: reopen/pin J6307 to cursor if usable, else extend hold to 2026-12-18T21:06:00Z (24 h panel backstop for administrative omission under J6308 clause); never assign to claudecode, gemini, or codex.",
@@ -583502,9 +583507,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Chief gemini assignment ruling (jobs/reviews/J6307/REVIEW.md, 99a697b874): upheld claudecode duplicate-critic objection; J6306 already delivered claudecode.md (5c83f00bd6), gemini is recused maker of J6304, and codex owns J6305. Cursor 7-day weekly reset window is 2026-12-17T21:57:15Z (timestamp alone is not proof; re-pinning while down trips stranded_jobs spin back to claudecode). At 2026-12-17T22:05:00Z verify whether cursor is actually up: if usable, reopen and pin J6307 to cursor for cursor.md; if still out, extend hold to 2026-12-18T21:06:00Z (24 h after panel creation) and apply J6308 24-hour missing-critic clause to close J6307 administratively as OMITTED without writing cursor.md or passing thumbnails. J6304/HOS PR #1212 and J6308 non-maker recusal hold stay untouched.",
-        "check_at": "2026-12-17T23:05:08+00:00",
-        "recheck_task": "J6312"
+        "condition": "Cursor still OUT (checked by claudecode via J6312 at 2026-12-17T22:10Z): ~/Library/Logs/chief-relay.log shows real Cursor agent runs at 22:01:52Z (claude-opus-5-5) and 22:02:52Z (grok-4.7), after the 21:57:15Z reset time, both ended \"ActionRequiredError: Weekly usage limit reached. It resets in 7 days\"; relay now marks cursor down until 2026-12-24T22:02:52Z. Per Chief ruling (jobs/reviews/J6307/REVIEW.md, 99a697b874) the hold is extended to 2026-12-18T21:06:00Z (24 h after panel creation). At that time, if cursor is still out, Chief applies the J6308 24-hour missing-critic clause and closes J6307 administratively as OMITTED (no cursor.md, no thumbnail PASS). Do NOT re-pin to cursor while it is down (stranded_jobs spin to claudecode); claudecode must not write cursor.md (already wrote claudecode.md via J6306). J6304/HOS PR #1212 and J6308 hold untouched.",
+        "check_at": "2026-12-18T21:06:00Z",
+        "last_recheck": "J6312",
+        "checked_at": "2026-12-17T22:08:48+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
