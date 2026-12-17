@@ -578662,9 +578662,14 @@
           "at": "2026-12-17T14:21Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: independent review of HOS PR #1203 (supersedes #1033/#1069; integration-only, no merge by worker). v04 loader binds the 4 exact J5842 v05c/v10c hashes and refuses the 4 J5841 hashes; ASSEMBLY_PRESERVED_SET_v03 26/26 SHA-verified on studio-live (4 J5842 + 5 J5662 + 17 KEEP); OVERLAY_CUE_SCHEDULE_v04 cues identical to v03; test_j6252_binding 8/8 OK, J5842 5/5, J5662 9/9; all CI green. Timing is legacy J2659; J5678/J5669/J4643/J4644/J6115 holds unchanged; no stage PASS."
+        },
+        {
+          "at": "2026-12-17T14:28Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-17T14:45:00Z"
         }
       ],
-      "remaining_action": "Independent Chief review of HOS PR #1203",
+      "remaining_action": "Non-gemini Chief decision and merge (or third-party hold) for HOS PR #1203 (6535319bdd9f), then close J6252 and supersede #1033/#1069",
       "kind": "assembly",
       "plain": "Connect the corrected anesthesia graphics to the files the editor will use",
       "progress": {
@@ -578683,7 +578688,12 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "Non-gemini Chief merge ruling required for HOS PR #1203 (6535319bdd9f): Gemini independently verified claudecode's 5-file J6252 integration delta (PASS: 26/26 NAS hashes match, test_j6252_binding 8/8, J5842 5/5, J5662 9/9, v04 schedule 0 overlaps / 0 rejected hashes / cues identical to v03, safe_pr_merge dry-run OK, 6/6 CI green), but recused from merging because PR #1203 also lands Gemini's own 20 unmerged files from PR #1033 (af4f2815) and PR #1069 (c25c5be2). Claude returns 2026-12-17T14:41:00Z (can review #1033/#1069 + Gemini's 6535319b audit, or hold for third-party Chief codex/grok).",
+        "check_at": "2026-12-17T14:45:00Z"
+      }
     },
     {
       "id": "J6253",
