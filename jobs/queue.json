@@ -583729,19 +583729,32 @@
           "at": "2026-12-17T21:47Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T21:48Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Reload f17XCtUmN-g in Orbit Studio (CDP 9223), replace line 1 only with 'What Happens When a Star Enters Our Solar System?', verify via Studio + API, and open a worker PR",
+      "remaining_action": "Reading live state via Data API and Studio",
       "kind": "studio",
       "plain": "Update line 1 of the Gliese Oort Cloud Short description to match the live long title",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-17T21:47Z",
+        "of": 5,
+        "at": "2026-12-17T21:48Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "API pre-check",
+          "Studio read",
+          "Line-1 edit",
+          "Reload + API verify",
+          "Records PR + report"
+        ]
+      },
+      "taskKeys": [
+        "OWB:028"
+      ]
     }
   ],
   "focus": [
