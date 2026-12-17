@@ -579135,20 +579135,33 @@
           "at": "2026-12-17T10:17Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T10:18Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Fixed repo=owb->hos metadata on J6259-J6262 and claimed J6260"
         }
       ],
-      "remaining_action": "Packaging panel (gemini): HOS 137 corrected thumbnail C v02 RESISTOR / STARTED / HEART (J6258, PR #1199)",
+      "remaining_action": "Verify PR #1199 manifest, sha256, script, and locked facts for HOS 137 C v02",
       "for": "gemini",
       "kind": "review",
       "plain": "Independent critique of the corrected third HOS 137 thumbnail",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-17T10:17Z",
+        "of": 4,
+        "at": "2026-12-17T10:18Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify PR #1199 manifest, script, and locked facts",
+          "Inspect C v02, B v01, A v02, C v01, 168px, and family sheets",
+          "Write and commit independent Gemini critique",
+          "Close J6260 and report"
+        ],
+        "note": "Fixed repo=owb->hos metadata on J6259-J6262 and claimed J6260"
+      },
+      "taskKeys": [
+        "HOS:137"
+      ]
     },
     {
       "id": "J6261",
