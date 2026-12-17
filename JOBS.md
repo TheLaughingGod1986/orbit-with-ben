@@ -106,10 +106,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6217 | mini | blocked | gemini | – | 019 upload · studio · FOH 019 P-38 Lightning (ccoolnATNbw): post and pin comment once Public (Tue 29 Dec 17:00Z) |  |
 | J6218 | mini | blocked | gemini | – | 019 upload · studio · Field Order History analytics read ccoolnATNbw 48h |  |
 | J6225 | mini | blocked | codex | – | studio · First-day check at 48 h: "Solar System Explained: Every Planet in 12 Minutes" (7WOH8YGkPgU) | J6222 |
-| J6228 | mini | claimed | claudecode | 2026-12-17T03:03Z | review · Verify condition for J5926 |  |
 
 Recently finished:
 
+- J6228 done: Verify condition for J5926 (done)
 - J6227 done: HOS: commit the two J3739 v03 lines to 04_Audio/elevenlabs_ledger.jsonl (Chief PASS: exact two-row match to generation ledger, privacy clean, CI green; PR 1184 merged at 4bbc33e335d79109196d657e7ae0964cd8ae5d06. Ledger complete; no follow-up, spend or film approval. Desk report 7791019775.)
 - J6226 done: Verify condition for J4931 (J4931 condition NOT MET; recorded wait --recheck J6226 (commit 1bca28d31f), next check 2026-12-18T00:45Z. PR 1946/2015/2044 merged, J6145-J6153 done, but J5302 still blocked: v05 enrolment/registry merge, Short 5 master render, gates, independent media review and Short PASS outstanding.)
 - J6224 done: HOS 011 Chief decision: J6219 v06 acceptance and J6180 binding (after J6223 review) (Accepted disabled v06 at exact reviewed 3358acf2 and merged PR 1181 as 4fa28c69. Decision 80fc331c published in PR 1183. No J6180 rebinding, new execution directory, arming or execution; coverage proof missing and all existing holds retained. All 17 pins verified; check_all PASS; J6223 independent 199 tests zero skips. PR 1182 remains open after automatic review rejected its separate merge.)
@@ -119,4 +119,3 @@ Recently finished:
 - J6220 done: Verify condition for J6214 (done)
 - J6219 done: HOS 011 correct rejected v05 guard offline after J6214 (Offline disabled v06 guard correction proposed in HOS PR #1181 (head 3358acf2, jobs/reviews/J6158_S1_v06): all J6213 findings fixed with actual-JS regressions, INSPECTION_BOUNDARY documented, submit AST pin 3b768707 + canonicalization published (reproduces J6180 map from v03), helper 0476ce44. COVERAGE_SOURCES empty, LIVE_AUTHORIZED False; 199 tests OK 0 skipped; check_all PASS. Not accepted/bound/armed; J6223 different-family review then J6224 non-producer Chief decision queued. Nothing needs Ben.)
 - J6216 done: FOH 019 P-38 Lightning (ccoolnATNbw): Studio finish: Altered content check, end screen and Next card (done)
-- J6215 done: Publish J6213 via Claude Code after privacy review (82bcee9ee7) (Chief publication ruling: accepted six-file J6213 review evidence and merged HOS PR 1179 exact head 82bcee9ee7 to main as 66a087b134a5f2fa0b971191f84051452ec2d5d3. All required checks green; local role-identity merge privacy counts zero; GitHub confirms merged. Review verdict FIX remains. Next: finish J6213 review-delivery record, enabling existing J6214 dependency for separate non-producer Chief acceptance/correction decision. No approval of PR 1178, binding or execution. J6195 held, old armed hash revoked, J6115 permanent STOP.)
