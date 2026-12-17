@@ -582956,9 +582956,14 @@
           "at": "2026-12-17T20:14Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T20:14Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J6300; starting verification"
         }
       ],
-      "remaining_action": "Arm thumbnail-only T060 (-jmMROGoZCM) and T061 (ojk-dfOpAmw) under standing finished-test exception (PR #2071 merged), reload/read back, start ledger rows, open readback PR",
+      "remaining_action": "Verifying T060/T061 v02 thumbnail files, SHA-256 hashes, and Orbit Studio CDP 9223",
       "due": "2026-12-19T18:00:00Z",
       "for": "gemini",
       "kind": "studio",
@@ -582969,11 +582974,17 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-17T20:14Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify v02 thumbnail files and CDP 9223",
+          "Inspect live Studio and arm T060 on Jupiter",
+          "Inspect live Studio and arm T061 on Andromeda",
+          "Reload readback and update THUMB_LEDGER.json",
+          "Open sanitised readback PR and post report"
+        ],
+        "note": "Claimed J6300; starting verification"
       }
     },
     {
