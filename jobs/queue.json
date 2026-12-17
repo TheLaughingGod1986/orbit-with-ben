@@ -581514,13 +581514,13 @@
       "stage": "picture",
       "after": "J6286",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-17T15:26Z",
-      "eta": "2026-12-17T17:26Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-17T14:54Z",
-      "result": "",
+      "result": "Independent non-maker QA review (gemini; J6286 producer was claudecode) PASS + acting Chief KEEP ruling on HOS 013 row 64 Route A plate (P06_06b_spencer_coined_t2_routeA_v01.mp4, sha 05bc1012fa83, 140 fr/5.833 s, 1280x720 24fps silent, approved window 0.00-5.82 s). Verified t2 f000-f068 PSNR 42.57-43.54 dB, clean 8-fr dissolve completing at f076 (zero t2 >=f077 pixels), PD Commons Herbert_Spencer.jpg (23b04a2b), exact v03f house style match vs 04b Mendel, and independent polish_gate (full+split, jitter ON) + picture_qa (jitter ON) PASS via image_input (read_file; no live moving_video/audio_input claimed). Merged HOS PR #1208 (jobs/reviews/J6287/REVIEW.md, check_all PASS, CI 3/3 green) to main as c21d2d1f via safe_pr_merge.py (0 identity leaks), unblocking J6288. GBP 0, 0 credits.",
       "history": [
         {
           "at": "2026-12-17T14:54Z",
@@ -581566,6 +581566,11 @@
           "at": "2026-12-17T15:35Z",
           "by": "gemini",
           "what": "step 4 of 4 done: Merged HOS PR #1208 (c21d2d1f, CI 3/3 green, check_all PASS) via safe_pr_merge.py; Chief KEEP ruled on HOS 013 row 64 Route A (05bc1012fa83, 0.00-5.82 s), unblocking J6288"
+        },
+        {
+          "at": "2026-12-17T15:36Z",
+          "by": "gemini",
+          "what": "done: Independent non-maker QA review (gemini; J6286 producer was claudecode) PASS + acting Chief KEEP ruling on HOS 013 row 64 Route A plate (P06_06b_spencer_coined_t2_routeA_v01.mp4, sha 05bc1012fa83, 140 fr/5.833 s, 1280x720 24fps silent, approved window 0.00-5.82 s). Verified t2 f000-f068 PSNR 42.57-43.54 dB, clean 8-fr dissolve completing at f076 (zero t2 >=f077 pixels), PD Commons Herbert_Spencer.jpg (23b04a2b), exact v03f house style match vs 04b Mendel, and independent polish_gate (full+split, jitter ON) + picture_qa (jitter ON) PASS via image_input (read_file; no live moving_video/audio_input claimed). Merged HOS PR #1208 (jobs/reviews/J6287/REVIEW.md, check_all PASS, CI 3/3 green) to main as c21d2d1f via safe_pr_merge.py (0 identity leaks), unblocking J6288. GBP 0, 0 credits."
         }
       ],
       "remaining_action": "Done: PR #1208 merged and Chief KEEP recorded",
