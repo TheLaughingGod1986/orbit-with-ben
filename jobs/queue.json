@@ -527429,9 +527429,14 @@
           "at": "2026-12-17T18:02Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T18:03Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Wait until 17 December evening, then read the actual thumbnail test result",
+      "remaining_action": "Reading T052 test state in HOS Studio",
       "kind": "studio",
       "plain": "Reading the gravity film thumbnail test result",
       "rerouted_from": {
@@ -527443,12 +527448,19 @@
       },
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-17T18:02Z",
+        "of": 4,
+        "at": "2026-12-17T18:03Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read Studio test state",
+          "Save screenshot + readback",
+          "Ledger PR",
+          "Report HOS desk"
+        ]
+      },
+      "taskKeys": [
+        "HOS:009"
+      ]
     },
     {
       "id": "J5644",
