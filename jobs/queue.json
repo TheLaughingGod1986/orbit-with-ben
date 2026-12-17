@@ -582890,24 +582890,30 @@
           "at": "2026-12-17T19:48Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-17T19:49Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Verified exact NAS sha256s for T060 B (ec5c7a25...76ecde), T061 B (fee26c5f...06af52aad), and live A copies against THUMB_LEDGER.json and J6109"
         }
       ],
-      "remaining_action": "Verify v02 thumbnail files and inspect THUMB_LEDGER.json and existing Studio test scripts",
+      "remaining_action": "Reload Jupiter (-jmMROGoZCM) and Andromeda (ojk-dfOpAmw) on Orbit Studio CDP 9223 and read live state",
       "due": "2026-12-19T18:00:00Z",
       "for": "gemini",
       "kind": "studio",
       "plain": "Starting the new thumbnail tests on the Jupiter and Andromeda films",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-17T19:48Z",
+        "at": "2026-12-17T19:49Z",
         "by": "gemini",
         "plan": [
           "Verify v02 thumbnail files and ledger",
           "Inspect live Studio state for 020 and 019",
           "Arm T060 and T061 tests and read back",
           "Update ledger and open readback PR"
-        ]
+        ],
+        "note": "Verified exact NAS sha256s for T060 B (ec5c7a25...76ecde), T061 B (fee26c5f...06af52aad), and live A copies against THUM"
       },
       "taskKeys": [
         "OWB:020",
