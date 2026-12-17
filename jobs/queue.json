@@ -579761,20 +579761,32 @@
           "at": "2026-12-17T11:32Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T11:32Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Verify Altered content=Yes, add End screen (Subscribe + B-29 RqYjADxvJy8 + Best for viewer) and 19:01 Next card, and read back",
+      "remaining_action": "Inspecting prior Studio finish scripts/receipts and verifying FOH Studio CDP 9222 state for -wX7mzNM4DY",
       "due": "2026-12-18T18:00:00Z",
       "kind": "studio",
       "plain": "Checks Dambusters' altered-content flag and adds its end screen and Next card in Studio before Saturday's launch",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-17T11:32Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify Studio metadata and Altered content",
+          "Set End screen and 19:01 Next card",
+          "Hard-reload Studio and Data API readback",
+          "Write receipt, update records, open PR"
+        ]
+      },
+      "taskKeys": [
+        "WW2:014"
+      ]
     },
     {
       "id": "J6268",
