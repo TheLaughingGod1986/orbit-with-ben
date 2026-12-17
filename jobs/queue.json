@@ -581906,9 +581906,14 @@
           "at": "2026-12-17T16:21Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T16:21Z",
+          "by": "claudecode",
+          "what": "step 0 of 2 done"
         }
       ],
-      "remaining_action": "Verify readiness: Hold J6289 for non-producer reviewer (not gemini or claudecode); at 20:00Z elected Chief decides v02 gate-fix path vs wait for codex",
+      "remaining_action": "Check whether a non-producer reviewer is available for J6289",
       "kind": "review",
       "recheck_of": "J6289",
       "due": "2026-12-17T17:20:11+00:00",
@@ -581923,12 +581928,17 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 2,
         "at": "2026-12-17T16:21Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check J6289 condition",
+          "Record recheck and finish"
+        ]
+      },
+      "taskKeys": [
+        "HOS:013"
+      ]
     }
   ],
   "focus": [
