@@ -579324,6 +579324,11 @@
           "at": "2026-12-17T10:41Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-17T22:05:00Z"
+        },
+        {
+          "at": "2026-12-17T11:28Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Verify cursor UP after 2026-12-17T21:57:15Z reset; hand back J6261 to cursor (never claudecode/gemini), or resolve at 24h cutoff 2026-12-18T10:10Z",
@@ -579349,7 +579354,8 @@
         "type": "credits",
         "condition": "Cursor weekly usage limit resets after 2026-12-17T21:57:15Z (cursor owns cursor.md; claudecode is the J6258 maker and excluded, claude cloud is same family/down/cannot read NAS JPEGs, gemini already wrote gemini.md in J6260, and codex owns J6259). Once cursor is UP, reopen and hand back J6261 to cursor (for=cursor, clear open_claim) so cursor writes cursor.md; if cursor remains down past the 24-hour panel window (2026-12-18T10:10Z), Chief resolves the missing seat so J6262 decides on available critiques.",
         "check_at": "2026-12-17T22:05:00Z"
-      }
+      },
+      "escalated_at": "2026-12-17T11:28Z"
     },
     {
       "id": "J6262",
