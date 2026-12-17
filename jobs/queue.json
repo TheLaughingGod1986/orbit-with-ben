@@ -578205,16 +578205,21 @@
           "at": "2026-12-17T07:05Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-17T07:08Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Read 132 OWB (24 longs, 108 Shorts) and 56 HOS (10 longs, 46 Shorts) lifetime metrics via read-only Studio yta_web/join"
         }
       ],
-      "remaining_action": "Inspect Studio CDP sessions and scripts to read OWB lifetime metrics",
+      "remaining_action": "Verify 3 omitted videos, write studio_ctr.json, and run studio_reach morning",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-17T07:05Z",
+        "at": "2026-12-17T07:08Z",
         "by": "gemini",
         "plan": [
           "Read OWB Studio lifetime metrics",
@@ -578222,7 +578227,8 @@
           "Write studio_ctr.json and run studio_reach",
           "Rebuild analytics report and publish board",
           "Commit, push, and report"
-        ]
+        ],
+        "note": "Read 132 OWB (24 longs, 108 Shorts) and 56 HOS (10 longs, 46 Shorts) lifetime metrics via read-only Studio yta_web/join"
       }
     }
   ],
