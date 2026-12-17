@@ -576636,13 +576636,13 @@
       "stage": "shots",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-17T05:27Z",
-      "eta": "2026-12-17T07:27Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-17T04:45Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J6232-chief-review codex/J6232-chief-review",
       "history": [
         {
           "at": "2026-12-17T04:45Z",
@@ -576713,6 +576713,11 @@
           "at": "2026-12-17T05:27Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T05:27Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J6232-chief-review codex/J6232-chief-review"
         }
       ],
       "remaining_action": "Fix decision recorded: awaiting corrected picture plan from J6235 and independent review",
@@ -576737,6 +576742,11 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6232-chief-review codex/J6232-chief-review",
+        "check_at": "2026-12-17T11:27:22+00:00"
       }
     },
     {
