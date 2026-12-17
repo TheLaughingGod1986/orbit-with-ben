@@ -108,6 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6233 | mini | blocked | gemini | – | 137 thumbs · thumb · HOS 137: build the long's thumbnail from the brief |  |
 | J6234 | mini | claimed | gemini | 2026-12-17T07:19Z | 137 thumbs · thumb · HOS 137: fix thumbnail hook and complete packaging panel |  |
 | J6235 | any | open | – | – | 137 shots · review · HOS 137: correct picture timing and complete the build manifest |  |
+| J6236 | mini | open | – | – | for claudecode · assembly · Publish J6232 via Claude Code after privacy review (a40c7343bf) |  |
 
 Recently finished:
 
