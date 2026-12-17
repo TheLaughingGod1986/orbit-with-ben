@@ -1,5 +1,5 @@
 {
-  "next_id": 6302,
+  "next_id": 6303,
   "jobs": [
     {
       "id": "J0001",
@@ -583084,6 +583084,36 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J6302",
+      "title": "Read back thumbnail tests T060 and T061 on Jupiter (-jmMROGoZCM) and Andromeda (ojk-dfOpAmw) (14-day)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Read-only 14-day Studio readback for thumbnail-only Test & Compare rows T060 and T061 armed by J6300 on 2026-12-17 (20:21Z-20:22Z) under J6109 Chief KEEP PASS (PRs #2069/#2070) and the J6300 standing finished-test exception (PR #2071 merged):\n\n1. T060 — OWB:020 `-jmMROGoZCM` (\"Why You Can't Stand On Jupiter\"), experimentId 5, started 2026-12-17T20:21:45Z.\n   - Arm 1 (A, house): unchanged live thumbnail `NO FLOOR?` (sha256 `b224055115892542042c0faf39a399bef5d7e9a790393c8d31836d95c4f5b816`).\n   - Arm 2 (B, gemini): exact J6109-PASSed `020_jupiter_B_J6108_v02.jpg` (`GALILEO'S LAST MINUTES`, sha256 `ec5c7a256b6aa0614207e5fde757534be11947a58bc6eb6a66653c83c376ecde`).\n2. T061 — OWB:019 `ojk-dfOpAmw` (\"What Happens During the Milky Way Andromeda Collision?\"), experimentId 3, started 2026-12-17T20:22:46Z.\n   - Arm 1 (A, house): unchanged live thumbnail `THIS IS ANDROMEDA` (sha256 `0235611ad8245af815b0e777c01069a188530793c22e3ed5cb2ad3600fd60b90`).\n   - Arm 2 (B, gemini): exact J6109-PASSed `019_andromeda_B_J6108_v02.jpg` (`NIGHT SKY REWRITES`, sha256 `fee26c5fd4f6fce69cc899a13c0ce6ac05616a2ab6076a1580bad1e06af52aad`).\n\nInstructions:\n- Check Studio read-only on Orbit With Ben (`UC_esArsDKd3GJvOkeO0DUog`, CDP 9223 via `cdp_tabs.reuse_page`).\n- If either experiment (Jupiter exp 5 or Andromeda exp 3) is still running, do NOT stop or replace it; re-wait until finished.\n- Once FINISHED, preserve the exact report modal text, `videoCreatorExperiment` API JSON, and finished-report screenshot on NAS; record exact watch-time shares (or null if `NOT_ENOUGH_DATA`), winner/selected arm, and experiment timestamps in `05_Analytics/tests/THUMB_LEDGER.json` via `scripts/thumb_ledger.py result`; run `scripts/thumb_ledger.py verdict`; open a sanitised records PR and post to the studio thread from a file.\n- Zero spend; no YouTube writes.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-17T20:23Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-17T20:23Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Read back finished Studio reports for T060 (-jmMROGoZCM) and T061 (ojk-dfOpAmw), update THUMB_LEDGER.json, and report to studio thread",
+      "due": "2027-01-01T12:00:00Z",
+      "kind": "studio",
+      "plain": "Read back 14-day Studio thumbnail tests T060 and T061 on Jupiter and Andromeda"
     }
   ],
   "focus": [
