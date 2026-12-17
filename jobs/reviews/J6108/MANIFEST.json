@@ -1,0 +1,176 @@
+{
+  "job": "J6108",
+  "decision_ref": "jobs/reviews/J5819/DECISION_J6103.md (PR #2035)",
+  "maker": "gemini",
+  "status": "built; independent review J6109 required; no production PASS; no test started",
+  "generation_spend": 0,
+  "cash_spend_gbp": 0,
+  "youtube_mutations": false,
+  "dependent_review_job": "J6109",
+  "rows": [
+    {
+      "film": "020",
+      "video": "-jmMROGoZCM",
+      "live_title": "Why You Can't Stand On Jupiter",
+      "duration_badge": "9:54",
+      "studio_read_at_utc": "2026-12-17T19:03:11Z",
+      "test_state": "No running test (View test report visible from prior finished experiment 4; no Studio mutation made)",
+      "copy": {
+        "text": "GALILEO'S LAST MINUTES",
+        "yellow_word": "GALILEO'S",
+        "white_words": "LAST MINUTES",
+        "word_count": 3,
+        "approved_by_decision": true
+      },
+      "grade_check": {
+        "tool": "00_Brand/Channel-Setup/tools/thumb_preview.py long --score",
+        "verdict": "PASS",
+        "saturation": 136.7,
+        "near_black_pct": 6
+      },
+      "candidate": {
+        "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/020_What-Would-You-See-If-You-Fell-Into-Jupiter/08_Thumbnails/repackage_2026-12/J6108_v02/020_jupiter_B_J6108_v02.jpg",
+        "sha256": "ec5c7a256b6aa0614207e5fde757534be11947a58bc6eb6a66653c83c376ecde",
+        "bytes": 240163,
+        "dimensions": "1280x720"
+      },
+      "live_a_fresh": {
+        "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/020_What-Would-You-See-If-You-Fell-Into-Jupiter/08_Thumbnails/repackage_2026-12/J6108_v02/-jmMROGoZCM_live.jpg",
+        "url": "https://i.ytimg.com/vi/-jmMROGoZCM/maxresdefault.jpg",
+        "sha256": "b224055115892542042c0faf39a399bef5d7e9a790393c8d31836d95c4f5b816",
+        "bytes": 123299,
+        "note": "Live A unchanged (NO FLOOR?); fetched fresh as maxresdefault.jpg (J5818 cached webp from Studio img tag)"
+      },
+      "rejected_v01": {
+        "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/020_What-Would-You-See-If-You-Fell-Into-Jupiter/08_Thumbnails/repackage_2026-12/J5818_v01/020_jupiter_B_J5818_v01.jpg",
+        "sha256": "8fed2d08a0c0c1b5c053fc4de57faf80d2e6feb342aa0a77fe06769c223a1927"
+      },
+      "comparison_sheets": {
+        "actual_168x94_badge": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/020_What-Would-You-See-If-You-Fell-Into-Jupiter/08_Thumbnails/repackage_2026-12/J6108_v02/comparison_168_badge.png",
+        "actual_168x94_badge_sha256": "86bb29a2e00361436f8230dd266c59a3b00e135d73fb9b53631d2e0dfbe7a889",
+        "inspect_3x_badge": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/020_What-Would-You-See-If-You-Fell-Into-Jupiter/08_Thumbnails/repackage_2026-12/J6108_v02/comparison_168_badge_x3.png",
+        "inspect_3x_badge_sha256": "f9d5ba86ed0868b8bd5b44dae48942d778ec27d662315674fcacdfc1285b2e9d"
+      },
+      "proposed_ledger_id": "T060",
+      "files": [
+        {
+          "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/020_What-Would-You-See-If-You-Fell-Into-Jupiter/08_Thumbnails/repackage_2026-12/J6108_v02/-jmMROGoZCM_live.jpg",
+          "sha256": "b224055115892542042c0faf39a399bef5d7e9a790393c8d31836d95c4f5b816",
+          "bytes": 123299
+        },
+        {
+          "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/020_What-Would-You-See-If-You-Fell-Into-Jupiter/08_Thumbnails/repackage_2026-12/J6108_v02/-jmMROGoZCM_studio.png",
+          "sha256": "4bccab2c11bd2b9ccdfdba991aca7b26b4e1ea177379d61c86d96809720a5bbf",
+          "bytes": 453868
+        },
+        {
+          "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/020_What-Would-You-See-If-You-Fell-Into-Jupiter/08_Thumbnails/repackage_2026-12/J6108_v02/020_jupiter_B_J6108_v02.jpg",
+          "sha256": "ec5c7a256b6aa0614207e5fde757534be11947a58bc6eb6a66653c83c376ecde",
+          "bytes": 240163
+        },
+        {
+          "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/020_What-Would-You-See-If-You-Fell-Into-Jupiter/08_Thumbnails/repackage_2026-12/J6108_v02/PIA00343.jpg",
+          "sha256": "ee5c97581eb92aa7a65b96e970b6befa701d1124997171f9aa4dad5251540e66",
+          "bytes": 47151
+        },
+        {
+          "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/020_What-Would-You-See-If-You-Fell-Into-Jupiter/08_Thumbnails/repackage_2026-12/J6108_v02/comparison_168_badge.png",
+          "sha256": "86bb29a2e00361436f8230dd266c59a3b00e135d73fb9b53631d2e0dfbe7a889",
+          "bytes": 160025
+        },
+        {
+          "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/020_What-Would-You-See-If-You-Fell-Into-Jupiter/08_Thumbnails/repackage_2026-12/J6108_v02/comparison_168_badge_x3.png",
+          "sha256": "f9d5ba86ed0868b8bd5b44dae48942d778ec27d662315674fcacdfc1285b2e9d",
+          "bytes": 230418
+        },
+        {
+          "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/020_What-Would-You-See-If-You-Fell-Into-Jupiter/08_Thumbnails/repackage_2026-12/J6108_v02/jupiter_gate_v02.jpg",
+          "sha256": "f9b92ed023e38a9db59a4ff8ccf86718e57db9585870b8c09996554d8cc3b071",
+          "bytes": 69737
+        }
+      ]
+    },
+    {
+      "film": "019",
+      "video": "ojk-dfOpAmw",
+      "live_title": "What Happens During the Milky Way Andromeda Collision?",
+      "duration_badge": "10:21",
+      "studio_read_at_utc": "2026-12-17T19:03:22Z",
+      "test_state": "No running test (View test report visible from prior finished experiment 2; no Studio mutation made)",
+      "copy": {
+        "text": "NIGHT SKY REWRITES",
+        "yellow_word": "REWRITES",
+        "white_words": "NIGHT SKY",
+        "word_count": 3,
+        "approved_by_decision": true
+      },
+      "grade_check": {
+        "tool": "00_Brand/Channel-Setup/tools/thumb_preview.py long --score",
+        "verdict": "PASS",
+        "saturation": 180.4,
+        "near_black_pct": 7
+      },
+      "candidate": {
+        "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/019_Andromeda-Milky-Way-Collision/08_Thumbnails/repackage_2026-12/J6108_v02/019_andromeda_B_J6108_v02.jpg",
+        "sha256": "fee26c5fd4f6fce69cc899a13c0ce6ac05616a2ab6076a1580bad1e06af52aad",
+        "bytes": 322029,
+        "dimensions": "1280x720"
+      },
+      "live_a_fresh": {
+        "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/019_Andromeda-Milky-Way-Collision/08_Thumbnails/repackage_2026-12/J6108_v02/ojk-dfOpAmw_live.jpg",
+        "url": "https://i.ytimg.com/vi/ojk-dfOpAmw/maxresdefault.jpg",
+        "sha256": "0235611ad8245af815b0e777c01069a188530793c22e3ed5cb2ad3600fd60b90",
+        "bytes": 251249,
+        "note": "Live A unchanged (THIS IS ANDROMEDA); byte-identical SHA-256 to 15 Dec read"
+      },
+      "rejected_v01": {
+        "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/019_Andromeda-Milky-Way-Collision/08_Thumbnails/repackage_2026-12/J5818_v01/019_andromeda_B_J5818_v01.jpg",
+        "sha256": "8b75a994e458257536f4d54f55f0c17fdd7f150aba67e2eaad5b1d5dfde6e7dd"
+      },
+      "comparison_sheets": {
+        "actual_168x94_badge": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/019_Andromeda-Milky-Way-Collision/08_Thumbnails/repackage_2026-12/J6108_v02/comparison_168_badge.png",
+        "actual_168x94_badge_sha256": "86bb29a2e00361436f8230dd266c59a3b00e135d73fb9b53631d2e0dfbe7a889",
+        "inspect_3x_badge": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/019_Andromeda-Milky-Way-Collision/08_Thumbnails/repackage_2026-12/J6108_v02/comparison_168_badge_x3.png",
+        "inspect_3x_badge_sha256": "f9d5ba86ed0868b8bd5b44dae48942d778ec27d662315674fcacdfc1285b2e9d"
+      },
+      "proposed_ledger_id": "T061",
+      "files": [
+        {
+          "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/019_Andromeda-Milky-Way-Collision/08_Thumbnails/repackage_2026-12/J6108_v02/019_andromeda_B_J6108_v02.jpg",
+          "sha256": "fee26c5fd4f6fce69cc899a13c0ce6ac05616a2ab6076a1580bad1e06af52aad",
+          "bytes": 322029
+        },
+        {
+          "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/019_Andromeda-Milky-Way-Collision/08_Thumbnails/repackage_2026-12/J6108_v02/PIA26276.jpg",
+          "sha256": "1b3a0e5d0cf9cccd3615e44b5417670a2ba551b280791c095eb303bd52e9d7b2",
+          "bytes": 8357089
+        },
+        {
+          "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/019_Andromeda-Milky-Way-Collision/08_Thumbnails/repackage_2026-12/J6108_v02/andromeda_gate_v02.jpg",
+          "sha256": "f09daa23fbc5bbbe82dfbe61caac72126b99bb267e7f7156d154f0b8b9c1be10",
+          "bytes": 71214
+        },
+        {
+          "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/019_Andromeda-Milky-Way-Collision/08_Thumbnails/repackage_2026-12/J6108_v02/comparison_168_badge.png",
+          "sha256": "86bb29a2e00361436f8230dd266c59a3b00e135d73fb9b53631d2e0dfbe7a889",
+          "bytes": 160025
+        },
+        {
+          "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/019_Andromeda-Milky-Way-Collision/08_Thumbnails/repackage_2026-12/J6108_v02/comparison_168_badge_x3.png",
+          "sha256": "f9d5ba86ed0868b8bd5b44dae48942d778ec27d662315674fcacdfc1285b2e9d",
+          "bytes": 230418
+        },
+        {
+          "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/019_Andromeda-Milky-Way-Collision/08_Thumbnails/repackage_2026-12/J6108_v02/ojk-dfOpAmw_live.jpg",
+          "sha256": "0235611ad8245af815b0e777c01069a188530793c22e3ed5cb2ad3600fd60b90",
+          "bytes": 251249
+        },
+        {
+          "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/019_Andromeda-Milky-Way-Collision/08_Thumbnails/repackage_2026-12/J6108_v02/ojk-dfOpAmw_studio.png",
+          "sha256": "9656b062a2353d7241733367297ca0acd5adddab67711017212b370d231e3e09",
+          "bytes": 488708
+        }
+      ]
+    }
+  ]
+}
