@@ -580573,13 +580573,13 @@
       "stage": "upload",
       "after": "J6240",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-17T12:51Z",
-      "eta": "2026-12-17T14:51Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-17T12:50Z",
-      "result": "",
+      "result": "Waiting for: Brief says wait for Chief PASS of DECISION.md: Orbit PR #2065 (J6240 HOS 137 packaging decision) still OPEN, not merged, no reviews at 2026-12-17T12:5xZ. Resume once #2065 is merged; follow the merged text.",
       "history": [
         {
           "at": "2026-12-17T12:50Z",
@@ -580595,9 +580595,19 @@
           "at": "2026-12-17T12:51Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T12:52Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: Brief says wait for Chief PASS of DECISION.md: Orbit PR #2065 (J6240 HOS 137 packaging decision) still OPEN, not merged, no reviews at 2026-12-17T12:5xZ. Resume once #2065 is merged; follow the merged text."
+        },
+        {
+          "at": "2026-12-17T12:52Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-17T18:00:00Z"
         }
       ],
-      "remaining_action": "HOS 137: apply J6240 packaging decision (description v02 + Part 01 cold-open cut order)",
+      "remaining_action": "Wait for Chief to merge PR #2065, then write description v02 + Part 01 cut order",
       "kind": "script",
       "plain": "Write the new description and record the new opening cut order for Accidental Inventions",
       "rerouted_from": {
@@ -580615,6 +580625,11 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Brief says wait for Chief PASS of DECISION.md: Orbit PR #2065 (J6240 HOS 137 packaging decision) still OPEN, not merged, no reviews at 2026-12-17T12:5xZ. Resume once #2065 is merged; follow the merged text.",
+        "check_at": "2026-12-17T18:00:00Z"
       }
     }
   ],
