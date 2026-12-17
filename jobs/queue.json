@@ -575868,9 +575868,14 @@
           "at": "2026-12-17T00:23Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T00:23Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "HOS 011 Chief decision: J6219 v06 acceptance and J6180 binding (after J6223 review)",
+      "remaining_action": "Checking the reviewed proposal before deciding its use",
       "kind": "chief",
       "plain": "Chief decides whether the corrected safety checker is accepted",
       "progress": {
@@ -575878,9 +575883,15 @@
         "of": 3,
         "at": "2026-12-17T00:23Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check independent review and exact proposal",
+          "Decide acceptance and binding",
+          "Record ruling and handoff"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J6225",
