@@ -112,6 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6268 | mini | blocked | gemini | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): post and pin comment once Public (Sat 19 Dec 17:00Z) |  |
 | J6269 | mini | blocked | gemini | – | 014 upload · studio · Field Order History analytics read -wX7mzNM4DY 48h |  |
 | J6277 | mini | blocked | claudecode | – | HOS:137 upload · script · HOS 137: apply J6240 packaging decision (description v02 + Part 01 cold-open cut order) |  |
+| J6280 | mini | open | – | – | HOS:137 upload · for claudecode · review · J6240 follow-up: revise HOS 137 packaging DECISION.md per Chief FIX ruling (OWB PR #2066) |  |
 
 Recently finished:
 
