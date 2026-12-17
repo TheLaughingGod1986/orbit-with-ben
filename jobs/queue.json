@@ -581678,17 +581678,22 @@
           "at": "2026-12-17T16:03Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T16:04Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: Render running (60/104 beats at 16:04Z); not restarting it"
         }
       ],
-      "remaining_action": "Wait for detached tmux render J6288-cut-v01-render (.done file), verify all 5 gates, commit pack metadata to HOS PR, and park for J6289",
+      "remaining_action": "Wait for detached render J6288-cut-v01-render, verify 5 gates, PR pack metadata, park for J6289",
       "due": "2026-12-21T18:00:00Z",
       "kind": "assembly",
       "plain": "Putting the finished Evolution film together from every approved shot",
       "progress": {
         "step": 2,
         "of": 5,
-        "at": "2026-12-17T15:56Z",
-        "by": "gemini",
+        "at": "2026-12-17T16:04Z",
+        "by": "claudecode",
         "plan": [
           "Record 66 KEEPs + manifest",
           "Build cut v01 assembler",
@@ -581696,7 +581701,7 @@
           "Run film gates",
           "HOS PR + park for review"
         ],
-        "note": "Merged Step-1 PR #1209 (d5e35efb); built & smoke-tested 1920x1080@50fps _assemble_cut_v01.py (4dceb105 on gemini/J6288-h"
+        "note": "Render running (60/104 beats at 16:04Z); not restarting it"
       },
       "taskKeys": [
         "HOS:013"
