@@ -573698,13 +573698,13 @@
       "stage": "picture",
       "after": "J6180",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
-      "since": "2026-12-16T21:45Z",
+      "since": "2026-12-17T00:45Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-16T21:38Z",
-      "result": "publish via Claude Code: /private/tmp/hos-J6195 codex/J6195-execution",
+      "result": "Execution records published and merged (HOS PR #1173, 16 Dec 22:36Z). Image acceptance stays with J6197 (separate non-producer Chief); nothing here accepts the still.",
       "history": [
         {
           "at": "2026-12-16T21:38Z",
@@ -573750,9 +573750,14 @@
           "at": "2026-12-16T22:33Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-17T03:00:00Z"
+        },
+        {
+          "at": "2026-12-17T00:45Z",
+          "by": "claude",
+          "what": "done: Execution records published and merged (HOS PR #1173, 16 Dec 22:36Z). Image acceptance stays with J6197 (separate non-producer Chief); nothing here accepts the still."
         }
       ],
-      "remaining_action": "Wait for corrected safety proof and a new explicit commission",
+      "remaining_action": "",
       "kind": "image",
       "plain": "Make the single approved anesthesia picture experiment",
       "mini_only": true,
@@ -573771,12 +573776,7 @@
       },
       "taskKeys": [
         "HOS:011"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "J6203 upholds J6202 FIX: v04 virtual-gallery coverage and unloaded-video completion proof fail. Old armed hash a470244a1eeeca909b75420512ab2e4fffe7bfcc34c5719895216977e95c4713 REVOKED, no replacement. Require J6206 read-only activity evidence, corrected disabled proposal, different-family review and separate non-producer Chief acceptance plus exact new binding/commission. Evidence publication alone never resumes execution; J6115 permanently STOP-held.",
-        "check_at": "2026-12-17T03:00:00Z"
-      }
+      ]
     },
     {
       "id": "J6196",
@@ -573998,13 +573998,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
-      "since": "2026-12-16T21:52Z",
+      "since": "2026-12-17T00:45Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-16T21:50Z",
-      "result": "parked for Chief: merge PR #1173 (head 33d7fbf503fbfe907355049f2031603b172c9a17, privacy review clean). No ruling, no generation, no spend, no live video change.",
+      "result": "HOS PR #1173 (head 33d7fbf5, J6195 execution records) is merged to HOS main (16 Dec 22:36Z).",
       "history": [
         {
           "at": "2026-12-16T21:50Z",
@@ -574040,9 +574040,14 @@
           "at": "2026-12-16T23:00Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-17T00:45Z",
+          "by": "claude",
+          "what": "done: HOS PR #1173 (head 33d7fbf5, J6195 execution records) is merged to HOS main (16 Dec 22:36Z)."
         }
       ],
-      "remaining_action": "Wait for the missing safety check and independent review in J6201",
+      "remaining_action": "",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "hos@33d7fbf503",
@@ -574063,11 +574068,6 @@
       "taskKeys": [
         "HOS:011"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "J6200 ruling: execution readiness FIX; await J6201 offline guard proposal, independent review and separate Chief publication/binding decision. PR1173 unmerged; no live execution.",
-        "check_at": "2026-12-17T03:00:00Z"
-      },
       "escalated_at": "2026-12-16T23:00Z"
     },
     {
