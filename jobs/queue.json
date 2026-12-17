@@ -578758,10 +578758,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2026-12-17T09:53Z",
-      "eta": "2026-12-17T11:53Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-17T09:31Z",
       "result": "",
@@ -578830,6 +578830,11 @@
           "at": "2026-12-17T09:55Z",
           "by": "codex",
           "what": "step 3 of 5 done: Chief review complete: FIX on PR 503 at 188fc415; thumbnail A confirmed. Exact corrections committed in WW2 eef3143f on codex/J6256-chief-decision; local PR privacy checks pass. No upload or scheduling."
+        },
+        {
+          "at": "2026-12-17T09:56Z",
+          "by": "codex",
+          "what": "rerouted to gemini on gemini-argon: Chief FIX completed and merged as WW2 PR 504 / c13d79b2. Read jobs/reviews/J6256/CHIEF_REVIEW.md on main: retain A (79efa88e...), exact brief title; correct scene-first description, Watch next, chapter label, viewer question, 4-6 source lines, pinned handoff and synced records. Update producer PR 503, run dry-run/checks, return corrected package for Chief merge before upload. No upload until accepted; Ben v11 approval preserved."
         }
       ],
       "remaining_action": "Correct the Dambusters description and pinned-comment handoff, then return the upload package for Chief acceptance",
@@ -578864,7 +578869,16 @@
         "at": "2026-12-17T09:55Z",
         "by": "codex",
         "note": "Chief review complete: FIX on PR 503 at 188fc415; thumbnail A confirmed. Exact corrections committed in WW2 eef3143f on "
-      }
+      },
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "claimed",
+        "by": "codex"
+      },
+      "for": "gemini",
+      "model": "gemini-argon"
     },
     {
       "id": "J6257",
