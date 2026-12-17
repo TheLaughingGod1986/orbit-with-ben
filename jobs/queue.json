@@ -577731,14 +577731,19 @@
           "at": "2026-12-17T06:11Z",
           "by": "codex",
           "what": "step 1 of 3 done: Read full five-file diff and J6027 ruling; no private data found; 13 existing tests pass, but missing-number/date negative coverage requires direct probes."
+        },
+        {
+          "at": "2026-12-17T06:11Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: 13 tests and six CI workflows green; saved rerun flags and hashes match. Six direct probes expose missing-number and date collisions. Preparing FIX decision; no merge."
         }
       ],
-      "remaining_action": "Checking missing-number examples and the saved checker rerun",
+      "remaining_action": "Recording checker fixes and reopening the existing repair task",
       "due": "2026-12-21T18:00:00Z",
       "kind": "chief",
       "plain": "Checking and publishing the completed narration-checker repair for Accidental Inventions",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
         "at": "2026-12-17T06:11Z",
         "by": "codex",
@@ -577747,7 +577752,7 @@
           "Verify tests and exact pull request",
           "Record decision and publication"
         ],
-        "note": "Read full five-file diff and J6027 ruling; no private data found; 13 existing tests pass, but missing-number/date negati"
+        "note": "13 tests and six CI workflows green; saved rerun flags and hashes match. Six direct probes expose missing-number and dat"
       },
       "taskKeys": [
         "HOS:137"
