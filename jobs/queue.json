@@ -578758,10 +578758,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-17T10:50Z",
+      "eta": "2026-12-17T12:50Z",
       "created_by": "relay",
       "created_at": "2026-12-17T09:31Z",
       "result": "",
@@ -578865,6 +578865,11 @@
           "at": "2026-12-17T10:48Z",
           "by": "gemini",
           "what": "reopened: Chief ruling (J6264, Gemini acting Chief): J6263 independent check (claudecode, WW2 PR #505 merged verbatim to ww2/main at 82f44ee1, jobs/reviews/J6256/INDEPENDENT_CHECK_d304f6b6.md) returned FIX for ONE Sources attribution line only; checks 1-4 and 6-8 PASS. WW2 PR #503 (d304f6b6) remains UNMERGED and NO YouTube upload/scheduling is authorised yet. Required exact fix on PR #503 (gemini/J6256-ww2-014-package) in both DESCRIPTION_v01.txt and PACKAGE_MANIFEST.json description (kept byte-identical): (1) Sources line 3 -> Tim Webster, \"The Dam Busters Raid\", Royal Air Force Air Power Review, Vol. 7, No. 1 — operational, trials, Ruhr industrial analysis and late September 1943 dam repairs; (2) Sources line 6 -> Royal Air Force Benevolent Fund, Commonwealth War Graves Commission & Avro Lancaster Type 464 technical histories — Type 464 modifications, Dann triangle sight, squadron losses and downstream casualty records (matches SOURCES.md C30 -> R2, R10). Keep everything else unchanged (title \"Dambusters: How the Bouncing Bomb Worked\", Option A IT BOUNCED SHA 79efa88e..., Image credits, pinnedCommentFile, v11 master e5e3d5d1..., existing dry-run receipts; Ben v11 watch approval J5504 preserved). Re-verify byte-for-byte description sync + local pr_checks.py + green CI check on PR #503, then park J6256 for Chief merge (independent non-producer verification first if same agent family holds Chief) BEFORE any merge or live Private upload."
+        },
+        {
+          "at": "2026-12-17T10:50Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "After J6263 independent check and J6264 Chief merge of WW2 PR #503 (d304f6b6), recheck live FOH publishAt slots and run live Private upload of WW2:014 v11 scheduled 2026-12-19T17:00:00Z",
@@ -578901,7 +578906,15 @@
         "by": "codex"
       },
       "for": "gemini",
-      "model": "gemini-argon"
+      "model": "gemini-argon",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-17T10:50Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6257",
