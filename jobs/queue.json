@@ -581527,9 +581527,14 @@
           "at": "2026-12-17T15:01Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-17T15:01Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: J6284 done KEEP by macbook-2 (Gemini 4 Neon, non-producer) in HOS PR #1204 (577dcee1, CI green); PR #1203 6535319b open, CI green; 4/4 J5842 NAS hashes re-checked"
         }
       ],
-      "remaining_action": "Read J6252 hold and J6284 review state",
+      "remaining_action": "Record MET condition on J6252 for Chief and finish",
       "kind": "review",
       "recheck_of": "J6252",
       "due": "2026-12-17T15:57:46+00:00",
@@ -581543,7 +581548,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
         "at": "2026-12-17T15:01Z",
         "by": "claudecode",
@@ -581551,8 +581556,12 @@
           "Read J6252 + J6284",
           "Check review result",
           "Record recheck + finish"
-        ]
-      }
+        ],
+        "note": "J6284 done KEEP by macbook-2 (Gemini 4 Neon, non-producer) in HOS PR #1204 (577dcee1, CI green); PR #1203 6535319b open,"
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
