@@ -567096,9 +567096,14 @@
           "at": "2026-12-17T19:00Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T19:01Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done: Claimed J6108 as gemini; starting v02 rebuild for OWB:020 Jupiter and OWB:019 Andromeda"
         }
       ],
-      "remaining_action": "J6103: v02 rebuild of Jupiter and Andromeda thumbnail Bs",
+      "remaining_action": "Inspecting thumbnail rules, J5818/J5819 reviews, live A thumbnails, and existing channel assets",
       "for": "gemini",
       "kind": "thumb",
       "plain": "Rebuild the two rejected thumbnail challengers for Jupiter and Andromeda, no spend",
@@ -567112,12 +567117,23 @@
       "model": "gemini-agy",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-17T19:00Z",
+        "of": 6,
+        "at": "2026-12-17T19:01Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect rules, v01 files, live As, and plates",
+          "Source and rights-check public plates",
+          "Build Jupiter 020 v02 thumbnail",
+          "Build Andromeda 019 v02 thumbnail",
+          "Generate 168 px sheets and verify gates",
+          "Commit provenance, ledger rows, and open PR"
+        ],
+        "note": "Claimed J6108 as gemini; starting v02 rebuild for OWB:020 Jupiter and OWB:019 Andromeda"
+      },
+      "taskKeys": [
+        "OWB:020",
+        "OWB:019"
+      ]
     },
     {
       "id": "J6109",
