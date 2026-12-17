@@ -573961,13 +573961,13 @@
       "stage": "picture",
       "after": "J6196",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-17T01:13Z",
-      "eta": "2026-12-17T03:13Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-16T21:39Z",
-      "result": "",
+      "result": "FIX / NO IMAGE ACCEPTANCE: no valid attributable output. HOS PR1187 merged 08d700bd, exact decision 0b4cedc7; local and GitHub checks pass. Fresh real-lock check preserves ledger c245e1ae (801 events), zero active/pending/liability, predecessor pins and empty successor output. Gemini independent review PR1185 e99bd06d checked; 11 repo hashes and both benchmark hashes match. No image producer ran; all six criteria lack a candidate and criterion 6 remains FIX-open. No retry/rebind/Create/stage PASS. Revocation, J6115 STOP, J6116/J6117 and all film holds preserved. HOS desk ruling 7791499334; next remains J6224 proof-source observation boundary.",
       "history": [
         {
           "at": "2026-12-16T21:39Z",
@@ -573998,6 +573998,11 @@
           "at": "2026-12-17T01:17Z",
           "by": "codex",
           "what": "step 3 of 3 done: FIX / no valid output decision committed 0b4cedc7 and published as HOS PR1187; all local checks pass, pins and held accounting verified."
+        },
+        {
+          "at": "2026-12-17T01:19Z",
+          "by": "codex",
+          "what": "done: FIX / NO IMAGE ACCEPTANCE: no valid attributable output. HOS PR1187 merged 08d700bd, exact decision 0b4cedc7; local and GitHub checks pass. Fresh real-lock check preserves ledger c245e1ae (801 events), zero active/pending/liability, predecessor pins and empty successor output. Gemini independent review PR1185 e99bd06d checked; 11 repo hashes and both benchmark hashes match. No image producer ran; all six criteria lack a candidate and criterion 6 remains FIX-open. No retry/rebind/Create/stage PASS. Revocation, J6115 STOP, J6116/J6117 and all film holds preserved. HOS desk ruling 7791499334; next remains J6224 proof-source observation boundary."
         }
       ],
       "remaining_action": "Verify publication and post the final desk ruling",
@@ -574019,7 +574024,8 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1187"
     },
     {
       "id": "J6198",
