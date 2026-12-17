@@ -581621,13 +581621,13 @@
       "stage": "edit",
       "after": "J6287",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-17T16:03Z",
-      "eta": "2026-12-17T18:03Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-17T14:54Z",
-      "result": "",
+      "result": "Cut v01 rendered to NAS 08_Master-Cut/cut_v01/hos_013_cut_v01.mp4 (515.0 s, 1080p50, sha 2ca6c4e6). HOS PR #1210 (unmerged, not approved) holds the gate pack + an assembler fix (framing.offset was 0.0 -> 6 false picture_qa reuse FAILs; picture_qa rerun on the same master). Gates: music PASS, sfx_level PASS, check_all PASS (shared checkout; worktree lacked node_modules), polish FAIL 3 / picture_qa FAIL 4 on Chief-KEEP plates: P1:05b seam, P3:07a near-black 26.38, P3:09b seam, P6:08a beaks callback same-stretch. Plus row 3 tail 4.00-5.68 s unreviewed and synth music needs an ear check against the music-by-part rule. All for J6289 / Chief. GBP 0, 0 credits.",
       "history": [
         {
           "at": "2026-12-17T14:54Z",
@@ -581688,6 +581688,11 @@
           "at": "2026-12-17T16:12Z",
           "by": "claudecode",
           "what": "step 5 of 5 done: Render rc2 read; cuts offset bug fixed (6 false reuse FAILs); check_all PASS in shared checkout; 4 real picture flags + music ear-check left for J6289; PR #1210"
+        },
+        {
+          "at": "2026-12-17T16:12Z",
+          "by": "claudecode",
+          "what": "done: Cut v01 rendered to NAS 08_Master-Cut/cut_v01/hos_013_cut_v01.mp4 (515.0 s, 1080p50, sha 2ca6c4e6). HOS PR #1210 (unmerged, not approved) holds the gate pack + an assembler fix (framing.offset was 0.0 -> 6 false picture_qa reuse FAILs; picture_qa rerun on the same master). Gates: music PASS, sfx_level PASS, check_all PASS (shared checkout; worktree lacked node_modules), polish FAIL 3 / picture_qa FAIL 4 on Chief-KEEP plates: P1:05b seam, P3:07a near-black 26.38, P3:09b seam, P6:08a beaks callback same-stretch. Plus row 3 tail 4.00-5.68 s unreviewed and synth music needs an ear check against the music-by-part rule. All for J6289 / Chief. GBP 0, 0 credits."
         }
       ],
       "remaining_action": "Independent review J6289 of cut v01 (HOS PR #1210)",
