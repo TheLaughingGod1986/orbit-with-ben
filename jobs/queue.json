@@ -575682,13 +575682,13 @@
       "stage": "",
       "after": "",
       "eta_min": 20,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-17T00:15Z",
-      "eta": "2026-12-17T00:35Z",
+      "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-17T00:01Z",
-      "result": "",
+      "result": "Chief codex: review complete. Retain live package and T045; 0 views from 8 impressions cannot support a packaging or retention diagnosis. No reported faults; rank 4/10. Ruling saved in 05_Analytics/owb/launch/7WOH8YGkPgU.json. J6225 owns read-only 48-hour follow-up on 2026-12-18T18:05:00Z (date auto-release; depends on J6222). Studio/authenticated Data API only: public watch-page verification method is not endorsed. No live changes, spend or new film-stage PASS.",
       "history": [
         {
           "at": "2026-12-17T00:01Z",
@@ -575739,6 +575739,11 @@
           "at": "2026-12-17T00:15Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T00:15Z",
+          "by": "codex",
+          "what": "done: Chief codex: review complete. Retain live package and T045; 0 views from 8 impressions cannot support a packaging or retention diagnosis. No reported faults; rank 4/10. Ruling saved in 05_Analytics/owb/launch/7WOH8YGkPgU.json. J6225 owns read-only 48-hour follow-up on 2026-12-18T18:05:00Z (date auto-release; depends on J6222). Studio/authenticated Data API only: public watch-page verification method is not endorsed. No live changes, spend or new film-stage PASS."
         }
       ],
       "remaining_action": "Waiting on Chief review for J6222 (Verdict: BEHIND, small pool)",
@@ -575756,7 +575761,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "05_Analytics/owb/launch/7WOH8YGkPgU.json"
     },
     {
       "id": "J6223",
@@ -575829,28 +575835,57 @@
       "stage": "",
       "after": "J6222",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
+      "status": "blocked",
+      "by": "codex",
+      "since": "2026-12-17T00:15Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-17T00:14Z",
-      "result": "",
+      "result": "Waiting for: The 48-hour measurement time has arrived: 18 Dec 2026 18:05 UTC",
       "history": [
         {
           "at": "2026-12-17T00:14Z",
           "by": "codex",
           "what": "added"
+        },
+        {
+          "at": "2026-12-17T00:15Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T00:15Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: The 48-hour measurement time has arrived: 18 Dec 2026 18:05 UTC"
+        },
+        {
+          "at": "2026-12-17T00:15Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-18T18:05:00Z"
         }
       ],
-      "remaining_action": "Read the long's Studio numbers 48 h after it went live, record them and give the verdict",
+      "remaining_action": "Read the Solar System film numbers after its first 48 hours",
       "due": "2026-12-18T20:05:00Z",
       "kind": "studio",
       "launch": "7WOH8YGkPgU@48",
       "plain": "Check how \"Solar System Explained: Every Planet in 12 Minutes\" is doing 48 hours after it went live",
       "taskKeys": [
         "OWB:064"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-17T00:15Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "date",
+        "condition": "The 48-hour measurement time has arrived: 18 Dec 2026 18:05 UTC",
+        "check_at": "2026-12-18T18:05:00Z",
+        "release": "auto"
+      }
     }
   ],
   "focus": [
