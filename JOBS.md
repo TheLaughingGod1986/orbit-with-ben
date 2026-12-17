@@ -113,7 +113,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6268 | mini | blocked | gemini | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): post and pin comment once Public (Sat 19 Dec 17:00Z) |  |
 | J6269 | mini | blocked | gemini | – | 014 upload · studio · Field Order History analytics read -wX7mzNM4DY 48h |  |
 | J6275 | mini | open | – | – | review · Verify condition for J6044 |  |
-| J6276 | mini | open | – | – | review · Verify condition for J6117 |  |
+| J6276 | mini | claimed | macbook | 2026-12-17T14:03Z | review · Verify condition for J6117 |  |
 
 Recently finished:
 
