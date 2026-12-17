@@ -109,7 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6269 | mini | blocked | gemini | – | 014 upload · studio · Field Order History analytics read -wX7mzNM4DY 48h |  |
 | J6289 | mini | blocked | claudecode | – | 013 edit · review · HOS 013: independent review of first cut v01 (J6288) before Ben's watch | J6283 |
 | J6295 | mini | open (after J5092) | – | – | review · `gemini-argon` · Retention autopsy (48h): "The Dive Bomber Built to Pull Out Even If Its Pilot Blacked Out" (YR4Hbvg5-iw) |  |
-| J6296 | mini | open | – | – | review · `gemini-argon` · Retention autopsy (7d): "Experiments That Changed the World (Blood, Germs and Atoms)" (uAomPaOBrM8) |  |
+| J6296 | mini | claimed | gemini | 2026-12-17T18:28Z | review · `gemini-argon` · Retention autopsy (7d): "Experiments That Changed the World (Blood, Germs and Atoms)" (uAomPaOBrM8) |  |
 
 Recently finished:
 
