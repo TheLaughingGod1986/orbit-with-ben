@@ -576723,6 +576723,11 @@
           "at": "2026-12-17T05:27Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-18T06:00:00Z"
+        },
+        {
+          "at": "2026-12-17T05:28Z",
+          "by": "codex",
+          "what": "Restored the original worker 5/5 progress after administrative publication re-claim reset it; Chief review has its own separate 3/3 milestones. Correction J6235 and dependency hold unchanged."
         }
       ],
       "remaining_action": "Publish the recorded FIX review, then verify the corrected picture plan from J6235",
@@ -576741,12 +576746,18 @@
         "HOS:137"
       ],
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-17T05:27Z",
-        "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "step": 5,
+        "of": 5,
+        "at": "2026-12-17T05:17Z",
+        "by": "claudecode",
+        "plan": [
+          "Read word timings and boards",
+          "Re-time five long boards",
+          "Add two Shorts boards",
+          "Price against live Flow balance",
+          "Write plan v02, shot list, PR, park"
+        ],
+        "note": "HOS PR #1189 (ff53a697): plan v02, 7 boards, shot list; parked for Chief build scope"
       },
       "hold": {
         "type": "dependency",
