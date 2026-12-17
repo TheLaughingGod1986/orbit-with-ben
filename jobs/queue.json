@@ -581556,9 +581556,14 @@
           "at": "2026-12-17T15:29Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Directly inspected 6/12/24 fps sheets plus independent desk crop and 04b Mendel style comparison via read_file: zero second quill, left hand flat on desk through f075, clean 8-fr dissolve completing at f076, exact v03f house archive style match, no baked text or aspect stretch"
+        },
+        {
+          "at": "2026-12-17T15:30Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Independent polish_gate (full + split, jitter ON) and picture_qa (jitter ON) both PASS (0 fail). Preparing REVIEW.md HOS PR"
         }
       ],
-      "remaining_action": "Re-run polish_gate.py and picture_qa.py independently on the NAS plate",
+      "remaining_action": "Write jobs/reviews/J6287/REVIEW.md, run check_all.sh, open HOS PR, verify CI, and complete Chief ruling/merge if still elected Chief",
       "due": "2026-12-20T12:00:00Z",
       "kind": "qa",
       "plain": "A second agent checks the fixed Spencer shot before the Chief rules on it",
@@ -581573,9 +581578,9 @@
       "for": "gemini",
       "model": "gemini-argon",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-17T15:29Z",
+        "at": "2026-12-17T15:30Z",
         "by": "gemini",
         "plan": [
           "Verify hashes and frame-exact boundary",
@@ -581583,7 +581588,7 @@
           "Re-run gates independently",
           "Write REVIEW.md PR and handle Chief step"
         ],
-        "note": "Directly inspected 6/12/24 fps sheets plus independent desk crop and 04b Mendel style comparison via read_file: zero sec"
+        "note": "Independent polish_gate (full + split, jitter ON) and picture_qa (jitter ON) both PASS (0 fail). Preparing REVIEW.md HOS"
       },
       "taskKeys": [
         "HOS:013"
