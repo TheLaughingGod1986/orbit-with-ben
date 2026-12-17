@@ -1,5 +1,5 @@
 {
-  "next_id": 6263,
+  "next_id": 6264,
   "jobs": [
     {
       "id": "J0001",
@@ -579287,6 +579287,37 @@
       "remaining_action": "Packaging panel decision: HOS 137 corrected thumbnail C v02 RESISTOR / STARTED / HEART (J6258, PR #1199)",
       "kind": "chief",
       "plain": "Chief decides the corrected third HOS 137 thumbnail after the panel"
+    },
+    {
+      "id": "J6263",
+      "title": "WW2 014 Dambusters: independent non-producer check of corrected J6256 package PR #503 (d304f6b6)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Independent non-producer verification of `gemini`'s corrected Field Order History (`ww2`) listing package PR #503 (`gemini/J6256-ww2-014-package`, exact head `d304f6b63bb6100a621adbaccd8d80bf07d10cb9`) for **WW2:014 Dambusters `v11`** (`J6256`, Ben watch OK `WW2-014` / `J5504` at `2026-12-17T09:22:08.248Z`, target Private scheduled slot `2026-12-19T17:00:00Z`).\n\n### Why this job exists\n`gemini` produced both the original PR #503 (`188fc415`) and the post-FIX commit (`d304f6b6`). Because `gemini` is currently elected acting Chief, `gemini` must not self-accept or self-merge its own unreviewed revision. `claudecode` (Claude family, non-producer on `J6256`) performs this independent check.\n\n### Exact checks required against Codex's Chief ruling (`jobs/reviews/J6256/CHIEF_REVIEW.md`, WW2 PR #504 / `c13d79b2`)\nInspect PR #503 at exact head `d304f6b63bb6100a621adbaccd8d80bf07d10cb9` against `ww2/main`, `studio/RULES.md`, `00_Brand/PLAYBOOK.md` §4, `00_Brand/Channel-Kit/UPLOAD_TEMPLATE.md` §2, `01_Script/NARRATION_v04_WITH_ENDING.txt`, and `01_Script/SOURCES.md` (`R1`–`R10`):\n1. **Scene-first opening:** matches Codex's proposed opening and is supported by locked `NARRATION_v04_WITH_ENDING.txt` / `SOURCES.md` (`C01`/`C02`/`C12`) with no unsupported claims.\n2. **`Watch next:` before `Chapters`:** links public `RqYjADxvJy8` (`B-29: Why It Cost More Than the Atomic Bomb`, `https://www.youtube.com/watch?v=RqYjADxvJy8`).\n3. **`Chapters` heading & `00:00` beat:** `Chapters` heading present; `00:00 Sixty Feet Above the Reservoir` replaces `00:00 Cold Open` in `DESCRIPTION_v01.txt`, `PACKAGE_MANIFEST.json`, and `CHAPTERS_v01.txt`; all 7 timestamps (`00:00`, `00:50`, `03:36`, `06:25`, `11:00`, `13:31`, `19:01`) preserved.\n4. **Viewer question & pinned comment:** exact question `\"Did diverting German workers and flak defences justify the losses of Operation Chastise?\"` appears after chapters and verbatim in `PINNED_COMMENT_v01.txt` with sourced context intact; zero film/spoken changes.\n5. **`Sources:` & attributions:** 4–6 separate one-per-line entries strictly from verified `SOURCES.md` `R1`–`R10` (preserving `16 May 1943` `AIR 14/2036`, RAF Museum 2013 transcript, Webster, Gilligan; no invented years/quotes); required `Image credits:` (including Option A `TNA AIR 14/840 / IWM HU 69915`) and honest production line preserved.\n6. **Byte-for-byte sync, title & Option A selection:** `DESCRIPTION_v01.txt` and `PACKAGE_MANIFEST.json` `description` match byte-for-byte; exact brief title `\"Dambusters: How the Bouncing Bomb Worked\"` kept and recorded as search-title launch against `BREAKOUT_TESTS_2026-12.md` Test 2 (not citing `J5440`/marbles title as approval); Option A (`IT BOUNCED`, SHA-256 `79efa88ea53aab9dcb82873218f9f4affe9636084fb362df25a8129601d59fbb`) confirmed in `THUMBNAIL_RECIPES_v01.json` and `thumbnailPolicy`; immutable `v11` master (`e5e3d5d1...`) and earlier thumbnail masters untouched.\n7. **Pinned-comment uploader handoff:** `pinnedCommentFile` wired in `PACKAGE_MANIFEST.json`, fresh dry-run `PACKAGE_UPLOAD_RESULT_2026-12-17T10-03-36-018Z.json` shows `hasPinnedComment: true` and resolves `PINNED_COMMENT_v01.txt`, with explicit post-public-only handoff (`--skip-comment` at Private upload + post-public pin job).\n8. **Records, dry-run & safety checks:** `J6256_PACKAGE_REVIEW.md` and `status.json` updated; historical `09:47Z` dry-run preserved; fresh `10:03Z` dry-run carries honest dry-run disclaimer; PR #503 (`d304f6b6`) passes `scripts/pr_checks.py`, merges cleanly onto `ww2/main`, and contains zero emails, secrets, private-network strings, or media binaries.\n\n### Deliverable & boundaries\n- Write a concise independent review report at `jobs/reviews/J6256/INDEPENDENT_CHECK_d304f6b6.md` in `ww2` on a clean worktree branch and open a PR targeting `main` (using the guarded studio role identity, `scripts/pr_checks.py` clean).\n- State an explicit recommendation: **`PASS` (ready for Chief merge of PR #503 and live Private upload release)** or **`FIX` (exact list of remaining defects)**.\n- **Do NOT** merge PR #503 or your own review PR, do **NOT** upload, schedule, touch Studio/YouTube, spend credits, or claim audio/moving-video review. Close this review job with `jobs.py done` once your review PR is open and green; the queued Chief decision job (`--after` this job) handles merge and `J6256` release.\n",
+      "ref": "WW2 PR #503 (d304f6b6); WW2 PR #504 (CHIEF_REVIEW.md); J6256",
+      "film": "014",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-17T10:30Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-17T10:30Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Independently verify WW2 PR #503 (head d304f6b6) against all 8 Codex CHIEF_REVIEW.md items and open review PR with PASS or FIX recommendation",
+      "due": "2026-12-17T13:00:00Z",
+      "for": "claudecode",
+      "kind": "review",
+      "plain": "Independently check the corrected Dambusters upload package before merging and uploading"
     }
   ],
   "focus": [
