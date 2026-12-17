@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6262 | any | open (after J6261) | – | – | 137 thumbs · chief · Packaging panel decision: HOS 137 corrected thumbnail C v02 RESISTOR / STARTED / HEART (J6258, PR #1199) |  |
 | J6268 | mini | blocked | gemini | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): post and pin comment once Public (Sat 19 Dec 17:00Z) |  |
 | J6269 | mini | blocked | gemini | – | 014 upload · studio · Field Order History analytics read -wX7mzNM4DY 48h |  |
-| J6289 | mini | open (after J6288) | – | – | 013 edit · for gemini · review · HOS 013: independent review of first cut v01 (J6288) before Ben's watch | J6283 |
+| J6289 | mini | claimed | macbook-2 | 2026-12-17T21:46Z | 013 edit · for gemini · review · HOS 013: independent review of first cut v01 (J6288) before Ben's watch | J6283 |
 | J6295 | mini | open (after J5092) | – | – | review · `gemini-argon` · Retention autopsy (48h): "The Dive Bomber Built to Pull Out Even If Its Pilot Blacked Out" (YR4Hbvg5-iw) |  |
 | J6300 | mini | open | – | – | for gemini · studio · OWB: arm the v02 thumbnail tests on Jupiter and Andromeda (T060, T061) |  |
 
