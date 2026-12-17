@@ -578080,23 +578080,29 @@
           "at": "2026-12-17T06:48Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-17T06:49Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Confirmed 9223=OWB, 9224/9460=HOS, 9222=FOH browser (no conflicting jobs claimed)"
         }
       ],
-      "remaining_action": "Inspect configured Field Order Studio CDP port and importer",
+      "remaining_action": "Open Studio Analytics Overview (Lifetime) on CDP 9222 and verify channel identity",
       "due": "2026-12-17T06:40:54Z",
       "kind": "studio",
       "plain": "Read Field Order History’s subscribers and watch hours so the board stays current",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-17T06:48Z",
+        "at": "2026-12-17T06:49Z",
         "by": "gemini",
         "plan": [
           "Inspect CDP browser and importer",
           "Read Studio Lifetime totals",
           "Import and verify analytics",
           "Commit from worktree and report"
-        ]
+        ],
+        "note": "Confirmed 9223=OWB, 9224/9460=HOS, 9222=FOH browser (no conflicting jobs claimed)"
       }
     }
   ],
