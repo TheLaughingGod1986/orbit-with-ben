@@ -534150,6 +534150,11 @@
           "at": "2026-12-17T23:25Z",
           "by": "relay",
           "what": "condition verification queued: J6315"
+        },
+        {
+          "at": "2026-12-17T23:31Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-18T05:30:00Z"
         }
       ],
       "remaining_action": "J5729 recovers Long (P2:08a) without Create and corrects Squire (P4:09b) and Simpson (P5:04b); independent Chief acceptance completes the seven starts",
@@ -534174,12 +534179,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "NOT MET, verified 15 Dec 23:2xZ in J6093. No change since J5944: still missing an accepted corrected P4:09b Squire start. No queue job since J5966 touches Squire/P4:09b (newest HOS 011 jobs J5968-J6077 are P4:09a oak and P3:08b only); NAS 011 04_Generated-Clips has no *09b* file newer than 13 Dec 09:00Z; HOS origin/main to 75a70a41 (15 Dec 17:54Z) has no Squire/P4:09b commit; HOS PRs 1056 (J5729 stills) and 1060 (J5743 Squire guide) still OPEN. J5729 still blocked (last recheck J5966, check 08:00Z overdue). Wait for an accepted P4:09b start with exact hash and independent Chief acceptance, then J5729 closure. Chief: consider commissioning the Squire v03/v04 start or parking J5717/J5729 off the 6-hourly recheck loop. No generation, spend or Flow use.",
-        "check_at": "2026-12-18T00:25:06+00:00",
-        "last_recheck": "J6093",
-        "checked_at": "2026-12-15T23:21:22+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6315"
+        "condition": "NOT MET, verified 17 Dec 23:3xZ in J6315 (prior J6093). Still missing an accepted corrected P4:09b Squire start. Since J6093: no queue job J6078-J6315 commissions Squire/P4:09b (J6195 J6158-S1 is P3:08b v07 only); HOS origin/main to 1a8e2203 (17 Dec 22:48Z) has no Squire/P4:09b/J5729/J5717 commit; NAS 011_Surgery-Before-Anaesthesia has no *09b* file newer than 15 Dec 23:00Z; HOS PRs 1056 (J5729 stills, draft, 0 reviews) and 1060 (J5743 Squire guide) still OPEN. J5729 still blocked (last recheck J6097, check 16 Dec 14:00Z overdue). Wait for an accepted P4:09b start with exact hash and independent Chief acceptance, then J5729 closure. Chief: consider commissioning the Squire v03/v04 start or parking J5717/J5729 off the 6-hourly recheck loop. No generation, spend or Flow use.",
+        "check_at": "2026-12-18T05:30:00Z",
+        "last_recheck": "J6315",
+        "checked_at": "2026-12-17T23:31:08+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
