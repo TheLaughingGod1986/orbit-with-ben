@@ -576725,20 +576725,34 @@
           "at": "2026-12-17T04:49Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T04:50Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Render the Accidental Inventions thumbnail A and B from THUMBNAIL_BRIEF_v01 and check them at 168 px",
+      "remaining_action": "Verify HOS:137 VO PASS / J6032 status, Flow CDP :9222 readiness, and latest HOS thumbnail pipeline",
       "due": "2026-12-22T18:00:00Z",
       "kind": "thumb",
       "plain": "Making the thumbnail for the Accidental Inventions film",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-17T04:49Z",
+        "of": 6,
+        "at": "2026-12-17T04:50Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check VO gate, Flow status & style refs",
+          "Mint Thumb A & B 0-cr Flow plates",
+          "Inspect plates & compose house-style lettering",
+          "Run thumb_preview & style_sheet gates",
+          "Save NAS masters + sha256 & update HOS files",
+          "Open HOS PR, run checks & park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "HOS:137"
+      ]
     }
   ],
   "focus": [
