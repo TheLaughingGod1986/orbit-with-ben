@@ -112,10 +112,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6262 | any | open (after J6261) | – | – | 137 thumbs · chief · Packaging panel decision: HOS 137 corrected thumbnail C v02 RESISTOR / STARTED / HEART (J6258, PR #1199) |  |
 | J6268 | mini | blocked | gemini | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): post and pin comment once Public (Sat 19 Dec 17:00Z) |  |
 | J6269 | mini | blocked | gemini | – | 014 upload · studio · Field Order History analytics read -wX7mzNM4DY 48h |  |
-| J6274 | mini | claimed | claudecode | 2026-12-17T13:54Z | review · Verify condition for J6240 |  |
 
 Recently finished:
 
+- J6274 done: Verify condition for J6240 (done)
 - J6273 done: Verify condition for J4684 (Verified J4684 waiting condition remains unmet at 2026-12-17T11:47:59Z: read-only CDP Storage.getCookies (names only, no values) across profiles 9222, 9223, 9224 found no Facebook login cookie (c_user/xs; 9223 holds only datr and sb; 9222/9224 none; no other Chrome CDP ports listening) and no Ben confirmation on studio threads #1775/#2029 since 2026-12-14. Kept J4684 blocked and recorded wait --type input --recheck J6273 with next check 2026-12-20T11:50:00Z. No Meta page opened, no mutations, J4674 and broad switch-on holds preserved, £0 spend.)
 - J6272 done: Independent check of J6267 Studio-finish PR (WW2 PR #508, -wX7mzNM4DY) (PASS)
 - J6271 done: Verify condition for J5302 (J5302 condition NOT MET; wait recorded with --recheck J6271 (commit 84151d182c), next check 2026-12-18T11:30Z. Met: credit repair PR2015 464a6b8c + review PR2042 merged (J6145/J6146, Chief ACCEPT J6147); ESO source placed sha 78865c99 + v05 source_preflight exit 0, PR2044 merged (J6153). Unmet: registry studio/terminal_loop_durations.json still v03 only; no v05 enrolment review/merge, render-unlock, render, gates, independent media review or Short PASS; no open job owns v05 enrolment/render-unlock (needs Chief scoping).)
@@ -125,4 +125,3 @@ Recently finished:
 - J6265 done: WW2 014 Dambusters: independent non-producer check of PR #503 Sources fix (4f33da1f) (done)
 - J6264 done: WW2 014 Dambusters: Chief merge of PR #503 and J6256 upload release after J6263 independent check (Elected Chief FIX ruling: merged clean J6263 review PR #505 (62612e23) verbatim to ww2/main at 82f44ee1 via role-identity safe_merge.py; kept WW2 PR #503 (d304f6b6) unmerged; reopened J6256 (preserving Ben v11 approval J5504) with exact 1-line Sources attribution fix (C30 late Sept 1943 dam repairs -> Webster R2/R10 line 3, removed from RAFBF/CWGC/Type 464 line 6) before any merge or live Private upload. Zero live YouTube mutations; zero unrelated holds touched.)
 - J6263 done: WW2 014 Dambusters: independent non-producer check of corrected J6256 package PR #503 (d304f6b6) (done)
-- J6260 done: Packaging panel (gemini): HOS 137 corrected thumbnail C v02 RESISTOR / STARTED / HEART (J6258, PR #1199) (Reject C v02 and replace Arm C with a fresh 0-credit Flow Nano Banana 2 plate of Fleming's 1928 Petri dish (SAVED BY / MOULD) so Test & Compare tests three visually distinct, factually accurate 2-line hooks instead of splitting traffic between two near-identical resistor plates.)
