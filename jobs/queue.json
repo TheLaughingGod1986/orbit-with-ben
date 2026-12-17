@@ -581891,13 +581891,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-17T16:21Z",
-      "eta": "2026-12-17T18:21Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-17T16:20Z",
-      "result": "",
+      "result": "J6289 condition not met at 16:21Z: only non-producer reviewers are Claude cloud (out until 19:41Z), codex (limit to 21 Dec) and cursor (weekly limit); gemini and claudecode produced J6288. J6289 stays blocked; wait re-recorded with recheck 2026-12-17T20:00Z. Nothing reopened or changed.",
       "history": [
         {
           "at": "2026-12-17T16:20Z",
@@ -581923,6 +581923,11 @@
           "at": "2026-12-17T16:21Z",
           "by": "claudecode",
           "what": "step 2 of 2 done: Condition unmet at 16:21Z (Claude cloud back 19:41Z; gemini+claudecode recused; codex/cursor limited); J6289 kept blocked, recheck 20:00Z recorded"
+        },
+        {
+          "at": "2026-12-17T16:22Z",
+          "by": "claudecode",
+          "what": "done: J6289 condition not met at 16:21Z: only non-producer reviewers are Claude cloud (out until 19:41Z), codex (limit to 21 Dec) and cursor (weekly limit); gemini and claudecode produced J6288. J6289 stays blocked; wait re-recorded with recheck 2026-12-17T20:00Z. Nothing reopened or changed."
         }
       ],
       "remaining_action": "Finish verification",
