@@ -576773,9 +576773,14 @@
           "at": "2026-12-17T05:07Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: HOS PR #1188 (c569e84c) delivers HOS 137 long thumbs A (NEARLY/TRASHED, 46d533102872497c...) & B (WRONG/RESISTOR, 2bc9326ba3078cb9...) at 0 Flow credits; NAS masters & 168px/style/badge sheets sha256 verified; check_all.sh ALL CHECKS PASS; awaiting elected Chief (Codex) review, pick, and merge."
+        },
+        {
+          "at": "2026-12-17T05:13Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-18T06:00:00Z"
         }
       ],
-      "remaining_action": "Parked for elected Chief (Codex) HOOK/BAND/PHONE/FAMILY review, pick, and PR #1188 merge",
+      "remaining_action": "Await corrected thumbnails and independent packaging review from J6234, then choose and approve the exact set",
       "due": "2026-12-22T18:00:00Z",
       "kind": "thumb",
       "plain": "Making the thumbnail for the Accidental Inventions film",
@@ -576796,7 +576801,12 @@
       },
       "taskKeys": [
         "HOS:137"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief FIX: A NEARLY TRASHED fails HOOK; B preferred provisionally only. J6234 must deliver corrected A, third arm C, hash-verified evidence and independent packaging-panel decision before Chief final pick and PR 1188 merge.",
+        "check_at": "2026-12-18T06:00:00Z"
+      }
     },
     {
       "id": "J6234",
