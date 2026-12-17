@@ -576636,10 +576636,10 @@
       "stage": "shots",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-17T05:27Z",
+      "eta": "2026-12-17T07:27Z",
       "created_by": "claude",
       "created_at": "2026-12-17T04:45Z",
       "result": "",
@@ -576708,6 +576708,11 @@
           "at": "2026-12-17T05:26Z",
           "by": "codex",
           "what": "reopened: Chief FIX ruling is recorded in the dependency hold and queued J6235 body. Completed review is committed locally as a40c7343; all check_all checks pass. Auto-review rejected publication. Reopening only to record the mandated publication handoff, not to approve the plan or authorize generation; J6235 correction dependency will remain."
+        },
+        {
+          "at": "2026-12-17T05:27Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Fix decision recorded: awaiting corrected picture plan from J6235 and independent review",
@@ -576724,7 +576729,15 @@
       "open_claim": true,
       "taskKeys": [
         "HOS:137"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-17T05:27Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6233",
