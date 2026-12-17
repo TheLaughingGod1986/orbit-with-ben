@@ -1,5 +1,5 @@
 {
-  "next_id": 6268,
+  "next_id": 6269,
   "jobs": [
     {
       "id": "J0001",
@@ -579713,6 +579713,36 @@
       "due": "2026-12-18T18:00:00Z",
       "kind": "studio",
       "plain": "Checks Dambusters' altered-content flag and adds its end screen and Next card in Studio before Saturday's launch"
+    },
+    {
+      "id": "J6268",
+      "title": "FOH 014 Dambusters (-wX7mzNM4DY): post and pin comment once Public (Sat 19 Dec 17:00Z)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "**When:** after FOH:014 Dambusters (`-wX7mzNM4DY`) goes Public normally (scheduled Sat 19 Dec 2026 17:00Z, Field Order History `UCu94mInMFosxu3W0H6jlI6Q`). Check it is Public first (Data API read + reload in FOH Studio CDP 9222 under `desk-lock studio`, Lesson 8). Never change privacy, schedule, title, description, thumbnail, captions, end screen or cards. Never play the public video.\n\n**Do:**\n1. Confirm `-wX7mzNM4DY` is Public normally (no manual publish action), HD processed (`PT22M29S`), single launch thumbnail A (`IT BOUNCED`, no Test & Compare), en-GB standard captions serving, playlist `PLPPi-oWEDYtA`, End screen (Subscribe + B-29 `RqYjADxvJy8` + Best for viewer), and `19:01` Next card (`RqYjADxvJy8`) intact, with zero unrecorded Ben hand edits.\n2. Post the exact `02_Video-Projects/014_Dambusters-Bouncing-Bomb-Operation-Chastise/11_Upload-Package/PINNED_COMMENT_v01.txt` as `@FieldOrderHistory` (checking first that no duplicate exists), pin it in FOH Studio (CDP 9222, `reuse_page`, under `desk-lock studio`), and verify `Pinned by @FieldOrderHistory` via signed-out read without playing the video.\n3. Record the post-publish receipt in `11_Upload-Package/`, update `status.json` and `00_Brand/Channel-Setup/social/UPLOADS.json` via a clean ww2 PR, and report on the studio thread. £0.\n",
+      "ref": "",
+      "film": "014",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-17T11:10Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-17T11:10Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Wait for Public on 19 Dec 17:00Z, then post, pin and read back PINNED_COMMENT_v01.txt",
+      "due": "2026-12-20T12:00:00Z",
+      "kind": "studio",
+      "plain": "Posts and pins Dambusters' sourced question comment once it goes Public on 19 Dec"
     }
   ],
   "focus": [
