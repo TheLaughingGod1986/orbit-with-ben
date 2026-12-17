@@ -579537,25 +579537,31 @@
           "at": "2026-12-17T10:56Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-17T10:57Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: Delta 2 files only; Sources lines 3/6 exact; desc==manifest 3786/3808, no <>; pr_checks clean, merge-tree clean, CI check green"
         }
       ],
-      "remaining_action": "Checking PR #503 delta d304f6b6..4f33da1f",
+      "remaining_action": "Writing review report PR",
       "due": "2026-12-17T15:00:00Z",
       "for": "claudecode",
       "kind": "review",
       "plain": "Verify the 1-line Sources fix on the Dambusters upload package PR before Chief merge",
       "mini_only": true,
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-17T10:56Z",
+        "at": "2026-12-17T10:57Z",
         "by": "claudecode",
         "plan": [
           "Delta + Sources lines",
           "Sync + invariants",
           "Checks + mergeability",
           "Report PR"
-        ]
+        ],
+        "note": "Delta 2 files only; Sources lines 3/6 exact; desc==manifest 3786/3808, no <>; pr_checks clean, merge-tree clean, CI chec"
       },
       "taskKeys": [
         "WW2:014"
