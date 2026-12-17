@@ -1,5 +1,5 @@
 {
-  "next_id": 6300,
+  "next_id": 6301,
   "jobs": [
     {
       "id": "J0001",
@@ -567186,13 +567186,13 @@
       "stage": "thumbs",
       "after": "J6108",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
-      "since": "2026-12-17T19:15Z",
+      "since": "2026-12-17T19:45Z",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-16T05:47Z",
-      "result": "parked for Chief: J6109 review in PR #2070 says KEEP for both J6108 v02 files (020 Jupiter ec5c7a25..ecde, 019 Andromeda fee26c5f..aad). Chief to rule PASS/FIX and merge #2069 (optionally after ledger unicode re-escape tidy-up) and #2070. claudecode served only because claude, codex and cursor were all out at claim; no panel critic was available.",
+      "result": "Chief PASS (claude, 17 Dec 19:41 sweep) on claudecode's independent KEEP of both J6108 v02 Bs (020 Jupiter ec5c7a25, 019 Andromeda fee26c5f). Merged PR #2069 (ledger kept in main's formatting; only T060/T061 changed) and PR #2070.",
       "history": [
         {
           "at": "2026-12-16T05:47Z",
@@ -567233,9 +567233,14 @@
           "at": "2026-12-17T19:27Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-17T19:45:00Z"
+        },
+        {
+          "at": "2026-12-17T19:45Z",
+          "by": "claude",
+          "what": "done: Chief PASS (claude, 17 Dec 19:41 sweep) on claudecode's independent KEEP of both J6108 v02 Bs (020 Jupiter ec5c7a25, 019 Andromeda fee26c5f). Merged PR #2069 (ledger kept in main's formatting; only T0"
         }
       ],
-      "remaining_action": "Wait for non-maker Chief (Claude at 19:41Z) to rule PASS/FIX on J6109 (PR #2070) and merge PR #2069/#2070",
+      "remaining_action": "",
       "kind": "review",
       "plain": "Independent check of the rebuilt Jupiter and Andromeda thumbnail challengers",
       "rerouted_from": {
@@ -567263,12 +567268,7 @@
       "taskKeys": [
         "OWB:020",
         "OWB:019"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "Non-maker elected Chief required to rule PASS/FIX on J6109 (PR #2070, claudecode KEEP on both v02 files) and merge PR #2069 + #2070 per DECISION_J6103.md (gemini made J6108 PR #2069 head 28644e0658 and must recuse from self-PASS/self-merge). Claude returns at 2026-12-17T19:41:00Z (Codex limited until 2026-12-21T23:05Z; Cursor weekly limit). Hand back to Claude once UP to rule PASS/FIX, decide on optional THUMB_LEDGER.json unicode-escape tidy-up on #2069 and whether to wait for a packaging panel, merge #2069/#2070, close J6109, and queue per-film Studio A/B jobs if PASS.",
-        "check_at": "2026-12-17T19:45:00Z"
-      }
+      ]
     },
     {
       "id": "J6110",
@@ -582037,19 +582037,19 @@
       "title": "HOS 013: independent review of first cut v01 (J6288) before Ben's watch",
       "needs": "mini",
       "repo": "hos",
-      "body": "Independent review of HOS 013 Evolution first cut v01 from the job this follows (reviewer must not be that job's producer). Check the KEEP manifest against every receipt/Chief ruling (66 rows, hashes, windows), sync to the locked VO, overlays/labels spelling, gaps/black frames, gates, and the row 64 fix in context. Write jobs/reviews/<this id>/REVIEW.md (HOS PR): PASS or FIX list. State the input capability you actually used (no claimed playback/audio unless demonstrated). Park for the Chief, who stages the cut for Ben's watch (target Tue 22 Dec, hard cutoff Mon 28 Dec). £0.\n",
+      "body": "Independent review of HOS 013 Evolution first cut v01 from the job this follows (reviewer must not be that job's producer). Check the KEEP manifest against every receipt/Chief ruling (66 rows, hashes, windows), sync to the locked VO, overlays/labels spelling, gaps/black frames, gates, and the row 64 fix in context. Write jobs/reviews/<this id>/REVIEW.md (HOS PR): PASS or FIX list. State the input capability you actually used (no claimed playback/audio unless demonstrated). Park for the Chief, who stages the cut for Ben's watch (target Tue 22 Dec, hard cutoff Mon 28 Dec). £0.\n\n\nChief (claude, 17 Dec 19:41 sweep): re-pinned to gemini, the non-producer with media input (claudecode made the J6288 cut).",
       "ref": "J6283",
       "film": "013",
       "stage": "edit",
       "after": "J6288",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-17T16:14Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-17T14:54Z",
-      "result": "parked for Chief: reviewer must not be the J6288 producer, and J6288 (HOS 013 first cut v01 + KEEP manifest) is done by claudecode. Please reroute this independent review to gemini, codex or Claude cloud (not claudecode). No review started; nothing changed.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-17T14:54Z",
@@ -582090,6 +582090,11 @@
           "at": "2026-12-17T17:20Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-17T19:45Z",
+          "by": "claude",
+          "what": "re-pinned to gemini (producer was claudecode)"
         }
       ],
       "remaining_action": "Hold J6289 for non-producer reviewer (not gemini or claudecode); at 20:00Z elected Chief decides v02 gate-fix path vs wait for codex",
@@ -582112,15 +582117,8 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       },
-      "hold": {
-        "type": "input",
-        "condition": "Non-producer reviewer still unavailable at 16:21Z: gemini and claudecode co-produced J6288 (HOS 013 cut v01, PR #1210) and must recuse; Claude cloud out of usage until 19:41Z; codex limited until 2026-12-21T23:05Z; cursor weekly limit. Recheck 20:00Z once Claude cloud is back; Chief to route the review and decide on a v02 fix for the 4 gate FAILs on PR #1210.",
-        "check_at": "2026-12-17T20:00:00Z",
-        "last_recheck": "J6291",
-        "checked_at": "2026-12-17T16:21:48+00:00",
-        "checked_by": "claudecode"
-      },
-      "escalated_at": "2026-12-17T17:20Z"
+      "escalated_at": "2026-12-17T17:20Z",
+      "for": "gemini"
     },
     {
       "id": "J6290",
@@ -582837,6 +582835,37 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J6300",
+      "title": "OWB: arm the v02 thumbnail tests on Jupiter and Andromeda (T060, T061)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief PASS 17 Dec (J6109 KEEP, PRs #2069/#2070). For each live long: 020 Jupiter `-jmMROGoZCM` (T060) and 019 Andromeda `ojk-dfOpAmw` (T061), on Orbit Studio (CDP 9223, `cdp_tabs.reuse_page`):\n1. Reload the video's details page and read what is live (lesson 8). If any Test & Compare is set or running, leave it and record that; do not press Continue on 'Run a new test?' (Never list).\n2. If none is set: thumbnail-only test, A = the live thumbnail, B = the J6108 v02 file named in THUMB_LEDGER.json (check its sha256 first). Title, description and everything else untouched.\n3. Reload and read back; `python3 scripts/thumb_ledger.py start T060` / `T061`; a sanitised readback in a PR. No spend.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-17T19:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-17T19:45Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Start thumbnail-only Test & Compare on -jmMROGoZCM and ojk-dfOpAmw with the J6108 v02 Bs, if no test is set",
+      "due": "2026-12-19T18:00:00Z",
+      "for": "gemini",
+      "kind": "studio",
+      "plain": "Starting the new thumbnail tests on the Jupiter and Andromeda films"
     }
   ],
   "focus": [

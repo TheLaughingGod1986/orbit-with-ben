@@ -90,7 +90,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6044 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 P3:08b v05: one guarded zero-credit start still | HOS PR 1138 / J6042 |
 | J6046 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 P3:08b v05: separately scoped guarded still after pre-Create abort | J6045 / OWB PR 2023 / HOS PR 1139 |
 | J6062 | mini | blocked | – | – | review · Field Order History: St Nazaire drop-off read once Studio shows its retention curve |  |
-| J6109 | mini | blocked | claudecode | – | 020 thumbs · review · J6103: fresh independent review of Jupiter/Andromeda v02 thumbnail Bs | PR #2035 |
 | J6137 | mini | blocked | codex | – | 005 upload · studio · FOH 005: dated reach and referral reassessment on 19 December | J6131,J5235,7765009145 |
 | J6160 | mini | blocked | claudecode | – | 011 picture · assembly · HOS 011: prepare isolated J6158-S1 successor offline |  |
 | J6211 | mini | open (after J5436) | – | – | listing · FOH plan part two: put one title formula on the next six films |  |
@@ -106,8 +105,9 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6262 | any | open (after J6261) | – | – | 137 thumbs · chief · Packaging panel decision: HOS 137 corrected thumbnail C v02 RESISTOR / STARTED / HEART (J6258, PR #1199) |  |
 | J6268 | mini | blocked | gemini | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): post and pin comment once Public (Sat 19 Dec 17:00Z) |  |
 | J6269 | mini | blocked | gemini | – | 014 upload · studio · Field Order History analytics read -wX7mzNM4DY 48h |  |
-| J6289 | mini | blocked | claudecode | – | 013 edit · review · HOS 013: independent review of first cut v01 (J6288) before Ben's watch | J6283 |
+| J6289 | mini | open (after J6288) | – | – | 013 edit · for gemini · review · HOS 013: independent review of first cut v01 (J6288) before Ben's watch | J6283 |
 | J6295 | mini | open (after J5092) | – | – | review · `gemini-argon` · Retention autopsy (48h): "The Dive Bomber Built to Pull Out Even If Its Pilot Blacked Out" (YR4Hbvg5-iw) |  |
+| J6300 | mini | open | – | – | for gemini · studio · OWB: arm the v02 thumbnail tests on Jupiter and Andromeda (T060, T061) |  |
 
 Recently finished:
 
