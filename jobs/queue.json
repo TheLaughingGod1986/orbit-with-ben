@@ -1,5 +1,5 @@
 {
-  "next_id": 6247,
+  "next_id": 6248,
   "jobs": [
     {
       "id": "J0001",
@@ -577925,6 +577925,39 @@
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Fixes the checker so a wrong year or date cannot pass as a similar-sounding word"
+    },
+    {
+      "id": "J6247",
+      "title": "J6032 follow-up: independently hear the Part 01 resistor sentence",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Acting Chief codex orders a bounded independent native-audio review for HOS 137 Part 01 v01 only. Source is original J3739_v01 hos137_part01_v01 WAV, SHA256 76fbf98d7c6843c64345076a3252019d3b9443a45447242c6475056ce37bea73 in the film NAS 02_Voiceover folder. Use J3739_RUN.md and existing J5566 audio workflow to locate it. Listen to the whole sentence around 0:30-0:40 (reported flag 0:34.76; alignment index may be approximate). Locked v02 says 'he accidentally grabbed a one-megohm resistor'; faster-whisper reports 'the one mega ohm resistor'. Record exact audible words, timestamp, method and demonstrated native audio input, source hash, and whether article/unit/sentence match. Do not replace listening with transcripts, waveform, metrics or stills. Prior Åke pronunciation acceptance remains unchanged. No retake or spend authorized. If missing/changed speech is real, recommend a one-sentence pickup for Chief; do not waive it or alter the script. Return evidence as HOS PR and desk report linked to J6032. Original J6032 and VO stage remain held until Chief considers this and the code repair. If native audio cannot actually be perceived, record a typed capability hold requiring audio_input and a concrete retry, not an invented listening pass.",
+      "ref": "",
+      "film": "137",
+      "stage": "vo",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-17T06:33Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-17T06:33Z",
+          "by": "codex",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Listen to the original resistor sentence and record the exact audible words",
+      "for": "gemini",
+      "kind": "qa",
+      "required_capabilities": [
+        "audio_input"
+      ],
+      "plain": "Checks the flagged sentence in the Accidental Inventions narration by listening to the recording"
     }
   ],
   "focus": [
