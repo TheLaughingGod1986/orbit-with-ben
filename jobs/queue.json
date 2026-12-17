@@ -582579,13 +582579,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-17T18:41Z",
-      "eta": "2026-12-17T20:41Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-17T18:40Z",
-      "result": "",
+      "result": "NOT MET: J5668 kept blocked; wait recorded with --recheck J6298 (last_recheck set), next check 2026-12-18T18:45Z. Since J6083 the P3:08b successor chain ended in J6197 FIX (no valid output, no image accepted); J5717/J5729/J5678/J5924/J6044/J6046/J6252 blocked, J5669 open; 38-row deliverables neither complete nor accepted.",
       "history": [
         {
           "at": "2026-12-17T18:40Z",
@@ -582606,6 +582606,11 @@
           "at": "2026-12-17T18:42Z",
           "by": "claudecode",
           "what": "step 1 of 2 done: Read J5668 + 30 later HOS 011 jobs: J6076/J6077 done, J6197 FIX no image accepted, J5717/J5729/J5678/J5924/J6044/J6046 still blocked; NOT MET"
+        },
+        {
+          "at": "2026-12-17T18:42Z",
+          "by": "claudecode",
+          "what": "done: NOT MET: J5668 kept blocked; wait recorded with --recheck J6298 (last_recheck set), next check 2026-12-18T18:45Z. Since J6083 the P3:08b successor chain ended in J6197 FIX (no valid output, no image accepted); J5717/J5729/J5678/J5924/J6044/J6046/J6252 blocked, J5669 open; 38-row deliverables neither complete nor accepted."
         }
       ],
       "remaining_action": "Record the J5668 recheck (condition not met) and finish",
