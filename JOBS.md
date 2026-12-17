@@ -109,7 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6255 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6256 | mini | blocked | gemini | – | for gemini · studio · `gemini-argon` · Package and upload WW2 014 long v11 (Dambusters: How the Bouncing Bomb Worked) Private, 2026-12-19T17:00Z |  |
 | J6259 | mini | open | – | – | 137 thumbs · for codex · review · Packaging panel (codex): HOS 137 corrected thumbnail C v02 RESISTOR / STARTED / HEART (J6258, PR #1199) |  |
-| J6261 | mini | claimed | claudecode | 2026-12-17T10:53Z | 137 thumbs · review · Packaging panel (cursor): HOS 137 corrected thumbnail C v02 RESISTOR / STARTED / HEART (J6258, PR #1199) |  |
+| J6261 | mini | blocked | claudecode | – | 137 thumbs · review · Packaging panel (cursor): HOS 137 corrected thumbnail C v02 RESISTOR / STARTED / HEART (J6258, PR #1199) |  |
 | J6262 | any | open (after J6261) | – | – | 137 thumbs · chief · Packaging panel decision: HOS 137 corrected thumbnail C v02 RESISTOR / STARTED / HEART (J6258, PR #1199) |  |
 
 Recently finished:
