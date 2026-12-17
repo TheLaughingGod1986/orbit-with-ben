@@ -575613,21 +575613,33 @@
           "at": "2026-12-17T00:01Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T00:02Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Read the long's Studio numbers 6 h after it went live, record them and give the verdict",
+      "remaining_action": "Inspect YouTube Studio Content, Details, and Comments for 7WOH8YGkPgU on CDP 9223",
       "due": "2026-12-17T02:01:00Z",
       "kind": "studio",
       "launch": "7WOH8YGkPgU@6",
       "plain": "Check how \"Solar System Explained: Every Planet in 12 Minutes\" is doing 6 hours after it went live",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-17T00:01Z",
+        "of": 4,
+        "at": "2026-12-17T00:02Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect Studio Content and Comments",
+          "Read Studio Analytics figures",
+          "Record and judge launch check",
+          "Close or park job and post report"
+        ]
+      },
+      "taskKeys": [
+        "OWB:064"
+      ]
     }
   ],
   "focus": [
