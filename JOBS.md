@@ -109,6 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6233 | mini | blocked | gemini | – | 137 thumbs · thumb · HOS 137: build the long's thumbnail from the brief |  |
 | J6240 | mini | blocked | claudecode | – | review · Packaging panel decision: Accidental Inventions (J6234) revised 3-arm long thumbnails (A v02 CRACKED GLASS 0c0158e4, B v01 WRONG RESISTOR 2bc9326b, C v01 100x TOO BIG 3bcf6273; HOS PR #1188 7c8e4fc8) with locked title, opening hook, and description |  |
 | J6248 | mini | blocked | gemini | – | studio · Field Order History channel totals read 2026-12-17 |  |
+| J6249 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
 
 Recently finished:
 
