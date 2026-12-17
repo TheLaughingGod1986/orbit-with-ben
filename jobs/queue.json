@@ -543249,13 +543249,13 @@
       "stage": "",
       "after": "J5818",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-15T01:43Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T21:35Z",
-      "result": "Waiting for: Gemini packaging critique J5965 (05_Analytics/tests/panels/owb-j5819-jupiter-andromeda-2026-12-15/gemini.md) delivered; then read it, finalise KEEP/FIX in jobs/reviews/J5819/REVIEW.md (PR 2013) and park for a non-maker Chief",
+      "result": "",
       "history": [
         {
           "at": "2026-12-13T21:35Z",
@@ -543366,6 +543366,11 @@
           "at": "2026-12-16T21:57Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-17T04:00:00Z"
+        },
+        {
+          "at": "2026-12-17T16:56Z",
+          "by": "gemini",
+          "what": "reopened: MET (J6198): OWB PR #2013 (jobs/reviews/J5819/REVIEW.md, exact head 846990bbf78b) merged to main at e0f244da7659 via safe_pr_merge.py alongside merged PR #2035 (jobs/reviews/J5819/DECISION_J6103.md at 6e32492307). Reopening to close J5819 per DECISION_J6103.md."
         }
       ],
       "remaining_action": "Await the delegated independent thumbnail decision and its rebuild follow-up",
@@ -543379,31 +543384,10 @@
         "by": ""
       },
       "open_claim": true,
-      "progress": {
-        "step": 2,
-        "of": 4,
-        "at": "2026-12-15T01:47Z",
-        "by": "claudecode",
-        "plan": [
-          "Read J5818 delivery and decision",
-          "Run independent packaging critiques",
-          "Check copy, grade and phone gates",
-          "Record KEEP/FIX and park for Chief"
-        ],
-        "note": "Reviewer findings in PR 2013: both provisional FIX (Jupiter probe inset unreadable at 168px, Galileo/Galilei ambiguity; "
-      },
       "taskKeys": [
         "OWB:020",
         "OWB:019"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "MET (rechecked J6198, 16 Dec 22:00Z): J6103 final disposition merged (PR #2035 MERGED, jobs/reviews/J5819/DECISION_J6103.md on main @ 6e32492307): 020 Jupiter v01 8fed2d08 and 019 Andromeda v01 8b75a994 both REJECTED (FIX); v02 rebuild J6108 (codex) and fresh review J6109 queued (both still open). Remaining, Chief only: merge PR #2013 (J5819 REVIEW.md, still OPEN), then jobs.py reopen J5819 and close it citing DECISION_J6103.md. No PASS, Studio, ledger or spend.",
-        "check_at": "2026-12-17T04:00:00Z",
-        "last_recheck": "J6198",
-        "checked_at": "2026-12-16T21:57:59+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J5820",
