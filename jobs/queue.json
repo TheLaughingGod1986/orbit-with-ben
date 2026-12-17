@@ -578910,9 +578910,14 @@
           "at": "2026-12-17T11:07Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Verified ww2/main f553dad7, exact SHA-256 for v11 master (e5e3d5d1), Option A thumb (79efa88e), SRT (1fe51d43), and live FOH Data API (15 uploads, 0 prior 014, Sat 2026-12-19T17:00:00Z empty)"
+        },
+        {
+          "at": "2026-12-17T11:08Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Live upload succeeded: new id -wX7mzNM4DY on UCu94mInMFosxu3W0H6jlI6Q, Private + publishAt 2026-12-19T17:00:00Z, Option A thumb set, added to PLPPi-oWEDYtA, comment skipped"
         }
       ],
-      "remaining_action": "Execute live Private upload of WW2:014 v11 scheduled 2026-12-19T17:00:00Z via youtube:package --skip-comment and insert en-GB captions",
+      "remaining_action": "Attach en-GB captions ww2_014_en-GB_v11.srt and read back Private + scheduled + HD + thumbnail + playlist on -wX7mzNM4DY",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -578948,9 +578953,9 @@
       "for": "gemini",
       "model": "gemini-argon",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-17T11:07Z",
+        "at": "2026-12-17T11:08Z",
         "by": "gemini",
         "plan": [
           "Verify merged package, hashes & live FOH slots",
@@ -578959,7 +578964,7 @@
           "Record UPLOADS.json, status.json & BREAKOUT_TESTS",
           "Queue follow-ups & post studio thread report"
         ],
-        "note": "Verified ww2/main f553dad7, exact SHA-256 for v11 master (e5e3d5d1), Option A thumb (79efa88e), SRT (1fe51d43), and live"
+        "note": "Live upload succeeded: new id -wX7mzNM4DY on UCu94mInMFosxu3W0H6jlI6Q, Private + publishAt 2026-12-19T17:00:00Z, Option "
       }
     },
     {
