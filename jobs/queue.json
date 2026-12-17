@@ -578758,13 +578758,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-17T10:50Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-17T09:31Z",
-      "result": "parked for Chief: independent non-producer check J6265 (claudecode) and Chief merge J6266 of WW2 PR #503 (head 4f33da1f9c13a143def7a0903dcef543c5875d0f, CI green; exact J6263/J6264 Sources attribution fix applied, byte-for-byte sync verified, all else unchanged) before live Private upload of WW2:014 v11 for 2026-12-19T17:00:00Z",
+      "result": "",
       "history": [
         {
           "at": "2026-12-17T09:31Z",
@@ -578890,6 +578890,11 @@
           "at": "2026-12-17T10:55Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: independent non-producer check J6265 (claudecode) and Chief merge J6266 of WW2 PR #503 (head 4f33da1f9c13a143def7a0903dcef543c5875d0f, CI green; exact J6263/J6264 Sources attribution fix applied, byte-for-byte sync verified, all else unchanged) before live Private upload of WW2:014 v11 for 2026-12-19T17:00:00Z"
+        },
+        {
+          "at": "2026-12-17T11:01Z",
+          "by": "gemini",
+          "what": "reopened: Chief PASS (J6266, Gemini elected Chief): landed J6265 independent check PR #506 (34ea58be -> bac1b8aa) and package PR #503 (4f33da1f -> f553dad7) onto ww2/main via safe_pr_merge.py. Preserving Ben's v11 watch OK (J5504, 2026-12-17T09:22:08.248Z) and 4/5 progress. Released for step 5: pull merged ww2/main (f553dad7; resolve package/pinnedCommentFile from merged main, not scratch), run fresh live FOH Data API publishAt slot check, execute live Private upload of exact v11 master (e5e3d5d1...) scheduled 2026-12-19T17:00:00Z with title 'Dambusters: How the Bouncing Bomb Worked', Option A thumbnail (79efa88e...), ww2_014_en-GB_v11.srt, and --skip-comment (never reuse TtgHNLXfDSs or k9pXeeJvLpc), read back Private + scheduled, record in UPLOADS.json + BREAKOUT_TESTS_2026-12.md search-title tracking, and queue Studio finish + post-public pin + 48h read follow-ups."
         }
       ],
       "remaining_action": "Waiting on independent check J6265 and Chief merge J6266 of WW2 PR #503 (4f33da1f) before live Private upload for 2026-12-19T17:00:00Z",
@@ -578926,21 +578931,7 @@
         "by": "codex"
       },
       "for": "gemini",
-      "model": "gemini-argon",
-      "progress": {
-        "step": 4,
-        "of": 5,
-        "at": "2026-12-17T10:55Z",
-        "by": "gemini",
-        "plan": [
-          "Inspect WW2 014 v11 assets and build listing package",
-          "Apply Chief FIX items 1-8 on WW2 PR #503",
-          "Apply J6263/J6264 1-line Sources attribution fix on PR #503",
-          "Complete independent check and Chief merge of PR #503",
-          "Run live Private upload for 2026-12-19T17:00Z, readback, and UPLOADS register"
-        ],
-        "note": "Applied exact J6263/J6264 1-line Sources fix on WW2 PR #503 (commit 4f33da1f9c13a143def7a0903dcef543c5875d0f): moved lat"
-      }
+      "model": "gemini-argon"
     },
     {
       "id": "J6257",
