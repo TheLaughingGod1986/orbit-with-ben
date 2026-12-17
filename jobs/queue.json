@@ -580211,9 +580211,14 @@
           "at": "2026-12-17T11:47Z",
           "by": "gemini",
           "what": "step 1 of 3 done: Read J4684, J4674, J4564 history and PR #1704 evidence; publication confirmed 2026-12-04T00:47:01Z, admin AI-label check waiting on Meta sign-in"
+        },
+        {
+          "at": "2026-12-17T11:48Z",
+          "by": "gemini",
+          "what": "step 2 of 3 done: At 2026-12-17T11:47:59Z read-only CDP Storage.getCookies (names only, no values) across 9222/9223/9224 found no c_user/xs (9223 has datr, sb only; 9222/9224 none; no other CDP ports); no Ben confirmation on #1775/#2029"
         }
       ],
-      "remaining_action": "Checking Mini CDP browser profiles (9222/9223/9224) for Facebook login cookies (names only) and checking studio thread for any Ben confirmation",
+      "remaining_action": "Recording unmet Meta sign-in wait on J4684 with --recheck J6273 and closing J6273",
       "kind": "review",
       "recheck_of": "J4684",
       "mini_only": true,
@@ -580228,16 +580233,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-17T11:47Z",
+        "at": "2026-12-17T11:48Z",
         "by": "gemini",
         "plan": [
           "Read J4684 evidence and history",
           "Check Meta login cookies in Mini browser profiles",
           "Update J4684 wait or reopen and close J6273"
         ],
-        "note": "Read J4684, J4674, J4564 history and PR #1704 evidence; publication confirmed 2026-12-04T00:47:01Z, admin AI-label check"
+        "note": "At 2026-12-17T11:47:59Z read-only CDP Storage.getCookies (names only, no values) across 9222/9223/9224 found no c_user/x"
       },
       "taskKeys": [
         "WW2:005"
