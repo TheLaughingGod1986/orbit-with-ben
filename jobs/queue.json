@@ -1,5 +1,5 @@
 {
-  "next_id": 6241,
+  "next_id": 6242,
   "jobs": [
     {
       "id": "J0001",
@@ -577339,6 +577339,11 @@
           "at": "2026-12-17T05:47Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-17T08:00:00Z"
+        },
+        {
+          "at": "2026-12-17T05:47Z",
+          "by": "relay",
+          "what": "condition verification queued: J6241"
         }
       ],
       "remaining_action": "Wait for the Gemini critique, then weigh all three and write the decision",
@@ -577362,8 +577367,40 @@
       "hold": {
         "type": "dependency",
         "condition": "Gemini panel critique J6238 (gemini.md) not yet written; codex.md and cursor.md are in. Brief: decide with what's there only after 24 h, i.e. from 2026-12-18T05:29Z. Release when J6238 is done or at that time.",
-        "check_at": "2026-12-17T08:00:00Z"
+        "check_at": "2026-12-17T06:47:58+00:00",
+        "recheck_task": "J6241"
       }
+    },
+    {
+      "id": "J6241",
+      "title": "Verify condition for J6240",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6240: Gemini panel critique J6238 (gemini.md) not yet written; codex.md and cursor.md are in. Brief: decide with what's there only after 24 h, i.e. from 2026-12-18T05:29Z. Release when J6238 is done or at that time.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6240 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-17T05:47Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-17T05:47Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for the Gemini critique, then weigh all three and write the decision",
+      "kind": "review",
+      "recheck_of": "J6240",
+      "due": "2026-12-17T06:47:58+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
