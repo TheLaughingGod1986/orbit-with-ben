@@ -567554,6 +567554,11 @@
           "at": "2026-12-17T16:30Z",
           "by": "relay",
           "what": "condition verification queued: J6292"
+        },
+        {
+          "at": "2026-12-17T16:36Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-19T17:30:00Z"
         }
       ],
       "remaining_action": "Preserve the stopped attempt; separate successor preparation is queued",
@@ -567577,12 +567582,11 @@
       },
       "hold": {
         "type": "dependency",
-        "condition": "J6158 resolves the prior invocation as exhausted: permanently STOP-held, never rerun or reset. J6160 is separate offline successor preparation after J6158 publication; no live permission. Preserve J6116/J6117 dependencies. Retain existing publication handoff; no automatic reopening when PR1157 or successor preparation is done.",
-        "check_at": "2026-12-17T17:30:16+00:00",
-        "last_recheck": "J6157",
-        "checked_at": "2026-12-16T16:40:24+00:00",
-        "checked_by": "codex",
-        "recheck_task": "J6292"
+        "condition": "STANDING STOP (claudecode J6292, 17 Dec 2026 16:5xZ): J6158 done, its decision merged as HOS PR1158 (8efc20ec, 16 Dec 16:30Z, on origin/main): the J6115 invocation is exhausted, permanently STOP-held, never rerun or reset. PR1157 merged 16 Dec 14:46Z. J6160 (separate offline successor prep) still blocked on J6163 correction + independent acceptance, next check 19 Dec 17:00Z; no live permission. J6116 open (after J6115) and J6117 blocked: dependencies preserved. Existing publication handoff kept. No automatic reopening: J6115 must stay blocked; only the Chief closes or cancels it.",
+        "check_at": "2026-12-19T17:30:00Z",
+        "last_recheck": "J6292",
+        "checked_at": "2026-12-17T16:36:57+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
