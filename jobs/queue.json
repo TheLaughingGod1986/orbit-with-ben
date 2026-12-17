@@ -583631,13 +583631,13 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-17T21:45Z",
-      "eta": "2026-12-17T22:45Z",
+      "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-17T21:27Z",
-      "result": "",
+      "result": "Chief ACCEPT of read-only audit; PR #2073 merged to main as c24afd38842cd4579858749a4edd5af8e72e6084 (head 020b9b3c0471ade7450570ddd7db9cfdf79aba3e, J2531 data-only exception). Approved Fix 1 only as J6311 (studio, after J6310): replace f17XCtUmN-g description line 1 with 'What Happens When a Star Enters Our Solar System?' (before sha256 c2ce8327e6167be03d8f5a45dcad4593e6a4a23d9a9e5782d68492714fd5e8bf -> after 6645df7dcb7894d30bf8b6ba77007ef48fe01ba80d4bb489b09795978144f880; tail 8cfbb0a2a9d364615efe85d5a080f8be1f16d59abe894419a046c377419cb4a3 byte-identical; live API independently verified on f17XCtUmN-g and F-jImX5h7ws). Declined 7WOH8YGkPgU pre-11 Dec template note (keep untouched per J5532/J5525). Existing J5023/J5220/J4155 holds untouched. £0, no live Studio mutation in this review.",
       "history": [
         {
           "at": "2026-12-17T21:27Z",
@@ -583678,6 +583678,11 @@
           "at": "2026-12-17T21:45Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T21:45Z",
+          "by": "gemini",
+          "what": "done: Chief ACCEPT of read-only audit; PR #2073 merged to main as c24afd38842cd4579858749a4edd5af8e72e6084 (head 020b9b3c0471ade7450570ddd7db9cfdf79aba3e, J2531 data-only exception). Approved Fix 1 only as J6311 (studio, after J6310): replace f17XCtUmN-g description line 1 with 'What Happens When a Star Enters Our Solar System?' (before sha256 c2ce8327e6167be03d8f5a45dcad4593e6a4a23d9a9e5782d68492714fd5e8bf -> after 6645df7dcb7894d30bf8b6ba77007ef48fe01ba80d4bb489b09795978144f880; tail 8cfbb0a2a9d364615efe85d5a080f8be1f16d59abe894419a046c377419cb4a3 byte-identical; live API independently verified on f17XCtUmN-g and F-jImX5h7ws). Declined 7WOH8YGkPgU pre-11 Dec template note (keep untouched per J5532/J5525). Existing J5023/J5220/J4155 holds untouched. £0, no live Studio mutation in this review."
         }
       ],
       "remaining_action": "Chief: merge PR #2073 and open a fix job for f17X line 1",
