@@ -2851,18 +2851,20 @@
     },
     {
       "id": "T060",
-      "status": "proposed",
-      "started": null,
+      "status": "running",
+      "started": "2026-12-17",
       "channel": "owb",
       "video": "-jmMROGoZCM",
       "film": "020",
       "title": "Why You Can't Stand On Jupiter",
-      "job": "J6108",
+      "job": "J6300",
       "type": "thumbnail_only",
       "a": {
         "maker": "house",
         "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/020_What-Would-You-See-If-You-Fell-Into-Jupiter/08_Thumbnails/repackage_2026-12/J6108_v02/-jmMROGoZCM_live.jpg",
-        "sha256": "b224055115892542042c0faf39a399bef5d7e9a790393c8d31836d95c4f5b816"
+        "sha256": "b224055115892542042c0faf39a399bef5d7e9a790393c8d31836d95c4f5b816",
+        "text": "NO FLOOR?",
+        "evidence": "jobs/reviews/J6300/-jmMROGoZCM_T060_armed_api.json"
       },
       "b": {
         "maker": "gemini",
@@ -2871,22 +2873,48 @@
         "sha256": "ec5c7a256b6aa0614207e5fde757534be11947a58bc6eb6a66653c83c376ecde"
       },
       "result": null,
-      "note": "v02 replacement proposal for J5818 v01 (rejected by J6103). Built only by gemini in J6108; independent review J6109 and non-maker Chief exact-file PASS required. No test started; preserve fresh live A/title and any later Ben edit. Evidence jobs/reviews/J6108/."
+      "note": "J6300 armed 2026-12-17T20:21:45Z (experimentId=5, CREATOR_EXPERIMENT_STATE_STARTED, thumbnail-only, 2 arms: unchanged live A NO FLOOR? sha256 b2240551...c4f5b816 vs J6109-PASSed v02 B GALILEO'S LAST MINUTES sha256 ec5c7a25...c376ecde; hard-reloaded and verified Test running 13d 23h left; title/desc/Public/Not-MFK unchanged; prior FINISHED T030 exp 4 preserved in PR #2071; 14-day readback queued as J6302 for 2026-12-31).",
+      "started_at_utc": "2026-12-17T20:21:45Z",
+      "experiment_id": 5,
+      "experiment_state": "CREATOR_EXPERIMENT_STATE_STARTED",
+      "arm_count": 2,
+      "test_type": "thumbnail_only",
+      "readBack": "2026-12-31",
+      "readback_job": "J6302",
+      "approval": {
+        "by": "claude",
+        "role": "Chief",
+        "job": "J6109",
+        "date": "2026-12-17",
+        "file_sha256": "ec5c7a256b6aa0614207e5fde757534be11947a58bc6eb6a66653c83c376ecde",
+        "evidence": "PRs #2069/#2070 (J6108/J6109)"
+      },
+      "successor_authorization": {
+        "by": "gemini",
+        "role": "elected_acting_chief",
+        "job": "J6300",
+        "prior_test": "T030",
+        "evidence": "jobs/reviews/J6300/REPORT.md (PR #2071 merged a994b3976b; J6300 reopen f230b40347)",
+        "conditions": "AGENTS.md standing finished-test exception met; reloaded Studio page confirmed prior T030 exp 4 FINISHED and zero hand edits; exact J6109-PASSed v02 hash verified; thumbnail-only, 2 arms, live A and title unchanged."
+      },
+      "evidence": "jobs/reviews/J6300/ARM_REPORT.md"
     },
     {
       "id": "T061",
-      "status": "proposed",
-      "started": null,
+      "status": "running",
+      "started": "2026-12-17",
       "channel": "owb",
       "video": "ojk-dfOpAmw",
       "film": "019",
       "title": "What Happens During the Milky Way Andromeda Collision?",
-      "job": "J6108",
+      "job": "J6300",
       "type": "thumbnail_only",
       "a": {
         "maker": "house",
         "file": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/019_Andromeda-Milky-Way-Collision/08_Thumbnails/repackage_2026-12/J6108_v02/ojk-dfOpAmw_live.jpg",
-        "sha256": "0235611ad8245af815b0e777c01069a188530793c22e3ed5cb2ad3600fd60b90"
+        "sha256": "0235611ad8245af815b0e777c01069a188530793c22e3ed5cb2ad3600fd60b90",
+        "text": "THIS IS ANDROMEDA",
+        "evidence": "jobs/reviews/J6300/ojk-dfOpAmw_T061_armed_api.json"
       },
       "b": {
         "maker": "gemini",
@@ -2895,7 +2923,31 @@
         "sha256": "fee26c5fd4f6fce69cc899a13c0ce6ac05616a2ab6076a1580bad1e06af52aad"
       },
       "result": null,
-      "note": "v02 replacement proposal for J5818 v01 (rejected by J6103). Built only by gemini in J6108 (distinct Earth night-sky horizon + Spitzer PIA26276 concept); independent review J6109 and non-maker Chief exact-file PASS required. No test started; preserve fresh live A/title and any later Ben edit. Evidence jobs/reviews/J6108/."
+      "note": "J6300 armed 2026-12-17T20:22:46Z (experimentId=3, CREATOR_EXPERIMENT_STATE_STARTED, thumbnail-only, 2 arms: unchanged live A THIS IS ANDROMEDA sha256 0235611a...00fd60b90 vs J6109-PASSed v02 B NIGHT SKY REWRITES sha256 fee26c5f...06af52aad; hard-reloaded and verified Test running 13d 23h left; title/desc/Public/Not-MFK unchanged; prior FINISHED T031 exp 2 preserved in PR #2071; 14-day readback queued as J6302 for 2026-12-31).",
+      "started_at_utc": "2026-12-17T20:22:46Z",
+      "experiment_id": 3,
+      "experiment_state": "CREATOR_EXPERIMENT_STATE_STARTED",
+      "arm_count": 2,
+      "test_type": "thumbnail_only",
+      "readBack": "2026-12-31",
+      "readback_job": "J6302",
+      "approval": {
+        "by": "claude",
+        "role": "Chief",
+        "job": "J6109",
+        "date": "2026-12-17",
+        "file_sha256": "fee26c5fd4f6fce69cc899a13c0ce6ac05616a2ab6076a1580bad1e06af52aad",
+        "evidence": "PRs #2069/#2070 (J6108/J6109)"
+      },
+      "successor_authorization": {
+        "by": "gemini",
+        "role": "elected_acting_chief",
+        "job": "J6300",
+        "prior_test": "T031",
+        "evidence": "jobs/reviews/J6300/REPORT.md (PR #2071 merged a994b3976b; J6300 reopen f230b40347)",
+        "conditions": "AGENTS.md standing finished-test exception met; reloaded Studio page confirmed prior T031 exp 2 FINISHED and zero hand edits; exact J6109-PASSed v02 hash verified; thumbnail-only, 2 arms, live A and title unchanged."
+      },
+      "evidence": "jobs/reviews/J6300/ARM_REPORT.md"
     }
   ]
 }
