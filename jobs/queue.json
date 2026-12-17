@@ -578758,13 +578758,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-17T09:36Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-17T09:31Z",
-      "result": "parked for Chief: review/merge ww2 PR #503 (head 188fc41) and confirm single launch thumbnail A/B/C on J6256 phone_sheet_ABC_168px_v01.jpg (22:28 badge) before live Private upload for 2026-12-19T17:00:00Z",
+      "result": "",
       "history": [
         {
           "at": "2026-12-17T09:31Z",
@@ -578810,6 +578810,11 @@
           "at": "2026-12-17T09:48Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: review/merge ww2 PR #503 (head 188fc41) and confirm single launch thumbnail A/B/C on J6256 phone_sheet_ABC_168px_v01.jpg (22:28 badge) before live Private upload for 2026-12-19T17:00:00Z"
+        },
+        {
+          "at": "2026-12-17T09:53Z",
+          "by": "codex",
+          "what": "reopened: Chief review claimed next: inspect PR 503, decide single launch thumbnail, verify description contract before upload; no upload authorization until decision."
         }
       ],
       "remaining_action": "Awaiting elected Chief (codex) review/merge of ww2 PR #503 and single launch thumbnail confirmation (A/B/C) before live Private upload for 2026-12-19T17:00:00Z",
@@ -578834,20 +578839,6 @@
         "at": "2026-12-17T09:22:08.248Z",
         "version": "v11",
         "handled": true
-      },
-      "progress": {
-        "step": 3,
-        "of": 5,
-        "at": "2026-12-17T09:48Z",
-        "by": "gemini",
-        "plan": [
-          "Inspect WW2 014 assets and sibling upload packages",
-          "Build 11_Upload-Package manifest, description, tags and thumbnail",
-          "Open PR for package review/merge",
-          "Verify YouTube schedule and upload v11 Private for 2026-12-19T17:00Z",
-          "Read back YouTube state and update UPLOADS register"
-        ],
-        "note": "Built 11_Upload-Package, audited 365-cue en-GB SRT, added Option C (IWM FLM 2340, 60 FEET HIGH) + 3-way 22:28 phone shee"
       },
       "taskKeys": [
         "WW2:014"
