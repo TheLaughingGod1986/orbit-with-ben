@@ -581434,20 +581434,32 @@
           "at": "2026-12-17T15:13Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T15:14Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Build the 5.82 s row 64 plate from take 2 0-3.20 s plus the PD Spencer portrait; record sources and gates",
+      "remaining_action": "Build the Route A plate",
       "due": "2026-12-19T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixing the broken Herbert Spencer shot with the clean part of the clip and a free portrait",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-17T15:13Z",
+        "of": 4,
+        "at": "2026-12-17T15:14Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read recipe + sources",
+          "Build plate on NAS",
+          "Run gates",
+          "ROUTE_A.md PR + park"
+        ]
+      },
+      "taskKeys": [
+        "HOS:013"
+      ]
     },
     {
       "id": "J6287",
