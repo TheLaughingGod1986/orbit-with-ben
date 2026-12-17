@@ -543376,9 +543376,14 @@
           "at": "2026-12-17T16:57Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T16:57Z",
+          "by": "gemini",
+          "what": "step 0 of 2 done: OWB PR #2013 merged to main at e0f244da7659; closing J5819"
         }
       ],
-      "remaining_action": "Await the delegated independent thumbnail decision and its rebuild follow-up",
+      "remaining_action": "Close J5819 citing merged PR #2013 and DECISION_J6103.md",
       "kind": "review",
       "plain": "Checking the revised Jupiter and Andromeda thumbnails before testing them",
       "rerouted_from": {
@@ -543390,16 +543395,19 @@
       },
       "open_claim": true,
       "taskKeys": [
-        "OWB:020",
-        "OWB:019"
+        "OWB:019",
+        "OWB:020"
       ],
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 2,
         "at": "2026-12-17T16:57Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Merge OWB PR #2013 (J5819 REVIEW.md)",
+          "Close J5819 citing DECISION_J6103.md"
+        ],
+        "note": "OWB PR #2013 merged to main at e0f244da7659; closing J5819"
       }
     },
     {
