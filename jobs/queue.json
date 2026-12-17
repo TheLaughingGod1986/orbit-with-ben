@@ -580610,6 +580610,11 @@
           "at": "2026-12-17T12:52Z",
           "by": "relay",
           "what": "condition verification queued: J6278"
+        },
+        {
+          "at": "2026-12-17T12:55Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-17T18:55:00Z"
         }
       ],
       "remaining_action": "Wait for Chief to merge PR #2065, then write description v02 + Part 01 cut order",
@@ -580632,10 +580637,12 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Brief says wait for Chief PASS of DECISION.md: Orbit PR #2065 (J6240 HOS 137 packaging decision) still OPEN, not merged, no reviews at 2026-12-17T12:5xZ. Resume once #2065 is merged; follow the merged text.",
-        "check_at": "2026-12-17T13:52:24+00:00",
-        "recheck_task": "J6278"
+        "type": "input",
+        "condition": "Orbit PR #2065 (J6240 HOS 137 packaging DECISION.md) still OPEN, not merged, no reviews at 2026-12-17T12:55Z; resume once the Chief merges #2065 and follow the merged text",
+        "check_at": "2026-12-17T18:55:00Z",
+        "last_recheck": "J6278",
+        "checked_at": "2026-12-17T12:55:36+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
