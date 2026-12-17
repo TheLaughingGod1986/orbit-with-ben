@@ -1,5 +1,5 @@
 {
-  "next_id": 6258,
+  "next_id": 6259,
   "jobs": [
     {
       "id": "J0001",
@@ -578961,6 +578961,36 @@
       "taskKeys": [
         "HOS:137"
       ]
+    },
+    {
+      "id": "J6258",
+      "title": "HOS 137: correct the third thumbnail after Chief review",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief ruling J6257 (Codex elected, 17 Dec 2026): retain B v01 WRONG RESISTOR as launch/default and A v02 CRACKED GLASS as Test & Compare B. C v01 100x TOO BIG is FIX, not an approved optional third arm: no named-object/dare hook, ambiguous physical-size comparison, and overlapping device/resistor at 168px. HOS rule 2.9 still requires three compliant arms.\nBuild one corrected third option using existing approved source plates and code typography/crop only; zero generation, zero credits, zero cash. Preserve all originals. Prefer the existing B plate with a distinct crop and the 3-word hook RESISTOR / STARTED HEART (gold HEART, cream rest); this names the object and the outcome in the locked story. Check the words at 168x94, keep the resistor and heartbeat recognisable, no physical-size ratio or tiny pacemaker comparison, no title repeat, hero and lettering clear of duration badge. If the existing plate cannot deliver that cleanly, report the exact failure; do not generate a new plate under this brief.\nDeliver versioned NAS master with SHA256, thumb_preview and style_sheet, actual-duration badge preview if known (otherwise explicitly provisional), new THUMBS_INDEX_v03 without overwriting v02, and HOS PR. Update thumbnails stage as waiting for independent corrected-C review; never mark whole stage passed. Run check_all.sh 137. Arrange independent review through normal packaging panel, then elected Chief final decision before use. No upload, schedule, Studio test, voice/script/title change or Ben ask. Existing VO and final-watch holds stand.\n",
+      "ref": "",
+      "film": "137",
+      "stage": "thumbs",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-17T10:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-17T10:03Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Build and check a clearer third thumbnail using the existing artwork",
+      "due": "2026-12-20T18:00:00Z",
+      "kind": "thumb",
+      "plain": "Fixing the third thumbnail option for the Accidental Inventions film"
     }
   ],
   "focus": [
