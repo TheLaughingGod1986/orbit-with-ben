@@ -180653,9 +180653,14 @@
           "at": "2026-12-17T17:05Z",
           "by": "relay",
           "what": "condition verification queued: J6293"
+        },
+        {
+          "at": "2026-12-17T17:12Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-19T17:00:00Z"
         }
       ],
-      "remaining_action": "Wait for operator confirmation and fresh-session acceptance evidence for the Mini allow-list",
+      "remaining_action": "Wait for Ben confirmation at the Mini and fresh-session acceptance evidence for the Codex allow-list (PR #490)",
       "kind": "assembly",
       "urgent": 1,
       "rerouted_from": {
@@ -180676,12 +180681,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "J6073 (15 Dec 17:05Z, claudecode): NOT MET. Codex CLI still 0.177.4; ~/.codex/config.toml (4 Nov), rules/default.rules (4 Nov), studio.rules (6 Nov) unchanged; studio-no-server-merge.rules (13 Dec) is merge-refusal only. PR490 still OPEN draft f521bcd3f1, updated 17 Nov, 0 reviews. OWB/HOS comments since 14 Dec 01:00Z hold only agent reports, no operator confirmation or fresh-session scoped acceptance evidence; no new J2040/allow-list commits. Still needed: Ben at the Mini confirms the allow-list plus fresh-session acceptance evidence before PR490 resolves. Preserve approval controls and fallback routing; never retry cancelled J2007.",
-        "check_at": "2026-12-17T18:05:35+00:00",
-        "last_recheck": "J6073",
-        "checked_at": "2026-12-15T17:01:49+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6293"
+        "condition": "J6293 (17 Dec 17:13Z, gemini): NOT MET. Codex CLI upgraded to 0.178.0 (was 0.177.4; J6161/J6166 only), but ~/.codex/config.toml (4 Nov, efa1987b), rules/default.rules (4 Nov, b6d57758), studio.rules (6 Nov, e3b8c84f), and studio-no-server-merge.rules (13 Dec, 4c42f112, J5758 merge-refusal only) are unchanged. PR490 still OPEN draft f521bcd3f1, updated 17 Nov, 0 reviews. OWB #1775/#2029 and HOS #694 comments since 15 Dec 17:00Z plus OWB/HOS git logs contain no Ben confirmation or fresh-session allow-list acceptance evidence; Codex is also out of usage until 21 Dec 23:05Z. Still needed: Ben at the Mini confirms the allow-list plus fresh-session acceptance evidence before PR490 resolves. Preserve approval controls and fallback routing; never retry cancelled J2007.",
+        "check_at": "2026-12-19T17:00:00Z",
+        "last_recheck": "J6293",
+        "checked_at": "2026-12-17T17:12:27+00:00",
+        "checked_by": "gemini"
       },
       "plain": "Let Codex run the studio's routine commands on the Mac mini without asking each time (needs you at the Mini)"
     },
