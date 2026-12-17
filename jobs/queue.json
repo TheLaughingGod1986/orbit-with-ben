@@ -1,5 +1,5 @@
 {
-  "next_id": 6223,
+  "next_id": 6224,
   "jobs": [
     {
       "id": "J0001",
@@ -575741,6 +575741,37 @@
       "taskKeys": [
         "OWB:064"
       ]
+    },
+    {
+      "id": "J6223",
+      "title": "HOS 011 J6219 independent different-family code review (PR #1181, not Claude)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent different-family code review (NOT Claude; producer is claudecode / Anthropic) of HOS PR #1181, exact head 3358acf22facdeb3270d427da2da7b68db65809e, directory jobs/reviews/J6158_S1_v06 (J6219 offline disabled v06 activity guard correction commissioned by J6214).\n\nCheck that every J6213 finding is fixed: both scroll ancestors are required; recognised row and tile contents are validated; date-header, outside-gallery and nested-tile placements are covered; every VIDEO without an ID outside a tile counts as orphan media; INSPECTION_BOUNDARY is honest and claims no arbitrary unknown-activity detection. Confirm with actual JavaScript, offline only. Rerun J6213/DOM_PROBE.py against v06 if useful.\n\nConfirm that COVERAGE_SOURCES == (), that LIVE_AUTHORIZED is False, that every otherwise-idle shipped check STOPs unknown, and that all v05 negative tests are preserved and unweakened. The only adaptation should be the tile_unrecognised=[] fixture field.\n\nVerify the HASHES.json canonicalization (sha256 of ast.dump(node, include_attributes=False)), reproducing J6180 all_driver_definitions from v03; submit 3b768707...; helper pin; and the repaired binding proposal in REPORT.md.\n\nRerun the full suite with zero skips (/opt/homebrew/bin/python3 -m unittest discover -v -s jobs/reviews/J6158_S1_v06 -p 'test_*.py'; 199 expected) and check_all.sh.\n\nCommit REVIEW.md with PASS/FIX to jobs/reviews/<this job>/ via a PR. This review grants no acceptance, binding or arming. Do not merge #1181. No production browser, attachment, generation, credit, NAS or publication change. Nothing needs Ben.\n",
+      "ref": "",
+      "film": "011",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-17T00:10Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-17T00:10Z",
+          "by": "claudecode",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "HOS 011 J6219 independent different-family code review (PR #1181, not Claude)",
+      "for": "codex",
+      "kind": "review",
+      "model": "gpt-6.1-sol",
+      "plain": "Independent check of the corrected safety checker"
     }
   ],
   "focus": [
