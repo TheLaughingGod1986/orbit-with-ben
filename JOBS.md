@@ -111,6 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6257 | mini | blocked | claudecode | – | 137 thumbs · for claudecode · review · HOS 137: pick the long's thumbnail (A, B or C) |  |
 | J6258 | mini | claimed | claudecode | 2026-12-17T12:05Z | 137 thumbs · thumb · HOS 137: correct the third thumbnail after Chief review |  |
 | J6259 | mini | open | – | – | 137 thumbs · for codex · review · Packaging panel (codex): HOS 137 corrected thumbnail C v02 RESISTOR / STARTED / HEART (J6258, PR #1199) |  |
+| J6260 | mini | open | – | – | 137 thumbs · for gemini · review · Packaging panel (gemini): HOS 137 corrected thumbnail C v02 RESISTOR / STARTED / HEART (J6258, PR #1199) |  |
 
 Recently finished:
 
