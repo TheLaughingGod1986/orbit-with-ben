@@ -577302,13 +577302,13 @@
       "stage": "",
       "after": "J6239",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-17T05:47Z",
-      "eta": "2026-12-17T06:17Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-17T05:29Z",
-      "result": "",
+      "result": "Waiting for: Gemini panel critique J6238 (gemini.md) not yet written; codex.md and cursor.md are in. Brief: decide with what's there only after 24 h, i.e. from 2026-12-18T05:29Z. Release when J6238 is done or at that time.",
       "history": [
         {
           "at": "2026-12-17T05:29Z",
@@ -577324,9 +577324,19 @@
           "at": "2026-12-17T05:47Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T05:47Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: Gemini panel critique J6238 (gemini.md) not yet written; codex.md and cursor.md are in. Brief: decide with what's there only after 24 h, i.e. from 2026-12-18T05:29Z. Release when J6238 is done or at that time."
+        },
+        {
+          "at": "2026-12-17T05:47Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-17T08:00:00Z"
         }
       ],
-      "remaining_action": "Packaging panel decision: Accidental Inventions (J6234) revised 3-arm long thumbnails (A v02 CRACKED GLASS 0c0158e4, B v01 WRONG RESISTOR 2bc9326b, C v01 100x TOO BIG 3bcf6273; HOS",
+      "remaining_action": "Wait for the Gemini critique, then weigh all three and write the decision",
       "kind": "review",
       "rerouted_from": {
         "needs": "cloud",
@@ -577343,6 +577353,11 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Gemini panel critique J6238 (gemini.md) not yet written; codex.md and cursor.md are in. Brief: decide with what's there only after 24 h, i.e. from 2026-12-18T05:29Z. Release when J6238 is done or at that time.",
+        "check_at": "2026-12-17T08:00:00Z"
       }
     }
   ],
