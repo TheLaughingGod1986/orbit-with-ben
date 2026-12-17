@@ -575472,13 +575472,13 @@
       "stage": "picture",
       "after": "J6214",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-17T00:05Z",
-      "eta": "2026-12-17T02:05Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-16T23:49Z",
-      "result": "",
+      "result": "Offline disabled v06 guard correction proposed in HOS PR #1181 (head 3358acf2, jobs/reviews/J6158_S1_v06): all J6213 findings fixed with actual-JS regressions, INSPECTION_BOUNDARY documented, submit AST pin 3b768707 + canonicalization published (reproduces J6180 map from v03), helper 0476ce44. COVERAGE_SOURCES empty, LIVE_AUTHORIZED False; 199 tests OK 0 skipped; check_all PASS. Not accepted/bound/armed; J6223 different-family review then J6224 non-producer Chief decision queued. Nothing needs Ben.",
       "history": [
         {
           "at": "2026-12-16T23:49Z",
@@ -575504,6 +575504,11 @@
           "at": "2026-12-17T00:10Z",
           "by": "claudecode",
           "what": "step 4 of 4 done: HOS PR #1181 head 3358acf2; 199 tests OK 0 skipped; check_all PASS; J6223 review + J6224 Chief queued"
+        },
+        {
+          "at": "2026-12-17T00:10Z",
+          "by": "claudecode",
+          "what": "done: Offline disabled v06 guard correction proposed in HOS PR #1181 (head 3358acf2, jobs/reviews/J6158_S1_v06): all J6213 findings fixed with actual-JS regressions, INSPECTION_BOUNDARY documented, submit AST pin 3b768707 + canonicalization published (reproduces J6180 map from v03), helper 0476ce44. COVERAGE_SOURCES empty, LIVE_AUTHORIZED False; 199 tests OK 0 skipped; check_all PASS. Not accepted/bound/armed; J6223 different-family review then J6224 non-producer Chief decision queued. Nothing needs Ben."
         }
       ],
       "remaining_action": "Waiting on independent review J6223, then Chief decision J6224",
@@ -575524,7 +575529,8 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "done_ref": "hos#1181"
     },
     {
       "id": "J6220",
