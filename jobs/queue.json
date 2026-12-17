@@ -580423,9 +580423,14 @@
           "at": "2026-12-17T12:03Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T12:07Z",
+          "by": "macbook",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Accept or fix the HOS 011 P3:08b v07 still once its attempt is published and independently reviewed",
+      "remaining_action": "Inspecting J6117, J6115, J6116, and evidence",
       "kind": "review",
       "recheck_of": "J6117",
       "due": "2026-12-17T13:02:14+00:00",
@@ -580439,12 +580444,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-17T12:03Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-17T12:07Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J6117 and dependencies",
+          "Verify evidence and git/NAS state",
+          "Update J6117 wait or reopen",
+          "Post report and finish"
+        ]
       }
     }
   ],
