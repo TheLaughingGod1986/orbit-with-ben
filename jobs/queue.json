@@ -1,5 +1,5 @@
 {
-  "next_id": 6303,
+  "next_id": 6304,
   "jobs": [
     {
       "id": "J0001",
@@ -583158,6 +583158,37 @@
         "check_at": "2026-12-31T22:00:00Z",
         "release": "auto"
       }
+    },
+    {
+      "id": "J6303",
+      "title": "HOS 013: non-producer Chief ruling on J6289 cut v01 review (HOS PR #1211 / #1210) and queue v02 polish pass",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Non-producer Chief ruling on HOS 013 Evolution first cut v01 review (`J6289`, HOS PR #1211 by `macbook-2`) and `J6288` cut v01 pack (`HOS PR #1210`).\n\n**Strict recusal:** `gemini` and `claudecode` co-produced `J6288` (`_assemble_cut_v01.py`, render, and PR #1210) and MUST NOT claim this job, rule on the waivers below, or merge HOS PR #1210/#1211. Only a non-producer Chief (`claude`, returning 2026-12-18T00:41:00Z, or `codex`/`grok`) may rule here.\n\n**Schedule:** HOS 013 (`013_Darwin-Wallace-Evolution` — *Evolution: The Letter That Forced Darwin to Publish*) airs **Thu 31 Dec 2026 18:00 London**; early Ben watch target **Tue 22 Dec**; hard cutoff **Mon 28 Dec**.\n\n**Required Chief decisions:**\n1. **Review & merge `HOS PR #1211`** (`jobs/reviews/J6289/REVIEW.md`, CI 3/3 green, `MERGEABLE`) publishing `macbook-2`'s independent FIX LIST verdict.\n2. **Rule on the 4 waivers / sign-offs raised in `J6289`:**\n   - Row 3 tail (`P1:03a_unlabelled_birds` `4.00–5.68 s`, inspected clean on 6 fps strip): extend KEEP window to `0.00–5.68 s` or trim to `4.00 s`?\n   - Three verified tool false-positives (`P1:05b_museum_plaques` cabinet edge `seam 0.653`, `P3:09b_emma_letter_cupboard` cupboard frame `seam 0.416`, `P6:08a_reuse_study_beaks_callback` 0-overlap bookend): grant Chief waivers?\n   - £0 NumPy synth score (`hos_013_score_v01_synth.wav`, `~41.4 BPM`, ear-checked clean ducking & wonder->teach mood shift across chapter cards): usable at £0 for Ben's watch?\n   - Pass-1 KEEP `P3:13b_brass_globe_turn` (`4:30`) minor faint map-ink smudge on Australia (subtle at phone scale) + optional 4-word tightening of plan-locked `TWENTY YEARS IN A DRAWER` (`0:54.50`).\n3. **Decide disposition of `HOS PR #1210`** (`J6288` cut v01 pack, unmerged) and **queue the bounded £0 `cut v02` edit polish pass** (`FIX 1`: gentle shadow/midtone lift on `P3:07a_darwin_afraid_window` beat 46 at `3:42` to clear `near-black mean 26.38`; `FIX 2`: add missing bottom-left white Didot italic archive credit `Wikimedia Commons · Public domain` on `P6:06b_spencer_coined` Route A during `495.54–496.54 s` after WHO card exits; plus any Chief-ordered adjustment), followed by independent non-producer review before Ben's watch.\n\n£0 cash, 0 Flow credits, no YouTube state change.\n",
+      "ref": "J6289",
+      "film": "013",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-17T20:42Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-17T20:42Z",
+          "by": "gemini",
+          "what": "added for claude"
+        }
+      ],
+      "remaining_action": "Rule on J6289 waivers (PR #1211), decide PR #1210, and queue bounded £0 cut v02 polish pass for HOS 013",
+      "due": "2026-12-18T12:00:00Z",
+      "for": "claude",
+      "kind": "chief",
+      "plain": "Non-producer Chief rules on the Evolution cut review and queues the quick v02 polish pass"
     }
   ],
   "focus": [
