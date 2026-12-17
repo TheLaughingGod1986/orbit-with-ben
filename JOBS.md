@@ -105,10 +105,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6217 | mini | blocked | gemini | – | 019 upload · studio · FOH 019 P-38 Lightning (ccoolnATNbw): post and pin comment once Public (Tue 29 Dec 17:00Z) |  |
 | J6218 | mini | blocked | gemini | – | 019 upload · studio · Field Order History analytics read ccoolnATNbw 48h |  |
 | J6225 | mini | blocked | codex | – | studio · First-day check at 48 h: "Solar System Explained: Every Planet in 12 Minutes" (7WOH8YGkPgU) | J6222 |
-| J6231 | mini | claimed | codex | 2026-12-17T05:33Z | review · Verify condition for J6046 |  |
 
 Recently finished:
 
+- J6231 done: Verify condition for J6046 (Condition NOT MET. J6196 independent review and merged J6197 decision (HOS PR1187, 0b4cedc7) confirm no attributable successor output and no image acceptance. J6224 accepts disabled code only, no rebind/arming. J6046 hold refreshed with --recheck J6231 for 17 Dec 09:40Z; J6115 permanent STOP, J6116/J6117 dependencies and all film holds retained. No spend, generation, media, stage or live video changes.)
 - J6230 done: Backlog: QA sweep of the newest packs on both channels (picture_qa, polish_gate, music_gate) (Since J5841 (14 Dec): OWB 034 short05 v03 gated at build; picture_qa and polish_gate FAIL on R02b low detail, already in the J5957/J5302 repair chain, so no new job; music/sfx/cfr PASS. HOS 011 J5842 graphics_v05c + archive_composites_v10c (4 plates) re-gated: picture_qa+polish_gate 4/4 PASS. 0 new FAILs, no fix jobs, zero spend. Outputs ~/_desk/J6230/out. Report #2029 7791543693)
 - J6229 done: Verify condition for J6033 (done)
 - J6228 done: Verify condition for J5926 (done)
@@ -118,4 +118,3 @@ Recently finished:
 - J6223 done: HOS 011 J6219 independent different-family code review (PR #1181, not Claude) (done)
 - J6222 done: First-day check at 6 h: "Solar System Explained: Every Planet in 12 Minutes" (7WOH8YGkPgU) (Chief codex: review complete. Retain live package and T045; 0 views from 8 impressions cannot support a packaging or retention diagnosis. No reported faults; rank 4/10. Ruling saved in 05_Analytics/owb/launch/7WOH8YGkPgU.json. J6225 owns read-only 48-hour follow-up on 2026-12-18T18:05:00Z (date auto-release; depends on J6222). Studio/authenticated Data API only: public watch-page verification method is not endorsed. No live changes, spend or new film-stage PASS.)
 - J6221 done: Publish J6214 via Claude Code after privacy review (57b817d948) (Chief review: complete privacy-clean decision diff agrees with independent J6213 FIX. HOS PR 1180 merged at exact head 57b817d948 via role-safe merge 4d6010ef095a6fc6378af077aae61461a1038f33; GitHub confirms MERGED, all required checks successful. Decision only: no v05 acceptance, binding or execution. Follow-up J6219 remains the offline correction, then independent different-family review and separate Chief decision; J6195 and J6115 holds unchanged.)
-- J6220 done: Verify condition for J6214 (done)
