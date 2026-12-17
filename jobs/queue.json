@@ -1,5 +1,5 @@
 {
-  "next_id": 6287,
+  "next_id": 6288,
   "jobs": [
     {
       "id": "J0001",
@@ -581336,6 +581336,36 @@
       "due": "2026-12-19T18:00:00Z",
       "kind": "assembly",
       "plain": "Fixing the broken Herbert Spencer shot with the clean part of the clip and a free portrait"
+    },
+    {
+      "id": "J6287",
+      "title": "HOS 013 row 64: independent review of the Route A plate (J6286)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent non-maker review of the HOS 013 row 64 Route A plate from the job this follows (reviewer must not be that job's producer, nor gemini if gemini built it). Check: frames 0-3.20 s are byte-for-byte the clean part of take 2 (no second quill, left hand on desk), the PD Spencer still is correctly sourced and credited, the dissolve and push read cleanly at 6 fps/12 fps sheets, no text errors, house-style match with the film's other archive holds, gates pass. Write jobs/reviews/<this id>/REVIEW.md (HOS PR), recommend KEEP or FIX; park for Chief to rule. State the input capability you actually used. £0.\n",
+      "ref": "J6283",
+      "film": "013",
+      "stage": "picture",
+      "after": "J6286",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-17T14:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-17T14:54Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Review J6286's row 64 plate on 6/12 fps sheets and park for the Chief",
+      "due": "2026-12-20T12:00:00Z",
+      "kind": "qa",
+      "plain": "A second agent checks the fixed Spencer shot before the Chief rules on it"
     }
   ],
   "focus": [

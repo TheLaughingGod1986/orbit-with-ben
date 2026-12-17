@@ -116,6 +116,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6284 | mini | claimed | macbook-2 | 2026-12-17T16:48Z | 011 picture · for gemini · review · HOS 011: independent review of HOS PR #1203 (graphics binding) |  |
 | J6285 | any | open | – | – | 013 picture · chief · HOS 013: Chief rulings on retake-8 rows 10, 58, 61, 64, 65 (merge PR #1075) and row 64 fix route | J6283 |
 | J6286 | mini | open (after J6285) | – | – | 013 picture · assembly · HOS 013 row 64: build the free Route A plate (clean 3.2 s of take 2 + public-domain Spencer portrait) | J6283 |
+| J6287 | mini | open (after J6286) | – | – | 013 picture · qa · HOS 013 row 64: independent review of the Route A plate (J6286) | J6283 |
 
 Recently finished:
 
