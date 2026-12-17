@@ -577959,16 +577959,21 @@
           "at": "2026-12-17T06:51Z",
           "by": "claudecode",
           "what": "step 2 of 5 done: Numeric fix: replace with changed number/date values can no longer be sounds-alike; 6 verdict-path tests added, 22/22 pass, 2 fail on ac4ac946 as expected"
+        },
+        {
+          "at": "2026-12-17T06:52Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: Fix committed 8761be15 in worktree; rerun running in tmux J6246-rerun, log ~/_desk/logs/J6246-rerun.log"
         }
       ],
-      "remaining_action": "Re-running the seven J3739 v01 WAVs read-only",
+      "remaining_action": "Re-running the seven J3739 v01 WAVs read-only (tmux J6246-rerun)",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Fixes the checker so a wrong year or date cannot pass as a similar-sounding word",
       "progress": {
         "step": 2,
         "of": 5,
-        "at": "2026-12-17T06:51Z",
+        "at": "2026-12-17T06:52Z",
         "by": "claudecode",
         "plan": [
           "Fix numeric compare",
@@ -577977,7 +577982,7 @@
           "Update PR + CI",
           "Report to J6032"
         ],
-        "note": "Numeric fix: replace with changed number/date values can no longer be sounds-alike; 6 verdict-path tests added, 22/22 pa"
+        "note": "Fix committed 8761be15 in worktree; rerun running in tmux J6246-rerun, log ~/_desk/logs/J6246-rerun.log"
       },
       "taskKeys": [
         "HOS:137"
