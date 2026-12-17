@@ -577990,9 +577990,14 @@
           "at": "2026-12-17T06:38Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T06:38Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Listen to the original resistor sentence and record the exact audible words",
+      "remaining_action": "Locating HOS 137 Part 01 v01 WAV, reading studio rules and J5566 audio workflow",
       "for": "gemini",
       "kind": "qa",
       "required_capabilities": [
@@ -578001,12 +578006,20 @@
       "plain": "Checks the flagged sentence in the Accidental Inventions narration by listening to the recording",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-17T06:38Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Locate WAV & verify SHA256",
+          "Probe native audio capability",
+          "Listen to 0:30-0:40 resistor sentence",
+          "Write evidence report & HOS PR",
+          "Post desk report & finish J6247"
+        ]
+      },
+      "taskKeys": [
+        "HOS:137"
+      ]
     }
   ],
   "focus": [
