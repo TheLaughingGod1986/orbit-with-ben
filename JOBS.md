@@ -111,6 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6268 | mini | blocked | gemini | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): post and pin comment once Public (Sat 19 Dec 17:00Z) |  |
 | J6269 | mini | blocked | gemini | – | 014 upload · studio · Field Order History analytics read -wX7mzNM4DY 48h |  |
 | J6289 | mini | blocked | claudecode | – | 013 edit · review · HOS 013: independent review of first cut v01 (J6288) before Ben's watch | J6283 |
+| J6293 | mini | open | – | – | review · Verify condition for J2040 |  |
 
 Recently finished:
 

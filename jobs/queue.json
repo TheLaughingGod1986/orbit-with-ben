@@ -1,5 +1,5 @@
 {
-  "next_id": 6293,
+  "next_id": 6294,
   "jobs": [
     {
       "id": "J0001",
@@ -180648,6 +180648,11 @@
           "at": "2026-12-15T17:01Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-17T17:00:00Z"
+        },
+        {
+          "at": "2026-12-17T17:05Z",
+          "by": "relay",
+          "what": "condition verification queued: J6293"
         }
       ],
       "remaining_action": "Wait for operator confirmation and fresh-session acceptance evidence for the Mini allow-list",
@@ -180672,10 +180677,11 @@
       "hold": {
         "type": "input",
         "condition": "J6073 (15 Dec 17:05Z, claudecode): NOT MET. Codex CLI still 0.177.4; ~/.codex/config.toml (4 Nov), rules/default.rules (4 Nov), studio.rules (6 Nov) unchanged; studio-no-server-merge.rules (13 Dec) is merge-refusal only. PR490 still OPEN draft f521bcd3f1, updated 17 Nov, 0 reviews. OWB/HOS comments since 14 Dec 01:00Z hold only agent reports, no operator confirmation or fresh-session scoped acceptance evidence; no new J2040/allow-list commits. Still needed: Ben at the Mini confirms the allow-list plus fresh-session acceptance evidence before PR490 resolves. Preserve approval controls and fallback routing; never retry cancelled J2007.",
-        "check_at": "2026-12-17T17:00:00Z",
+        "check_at": "2026-12-17T18:05:35+00:00",
         "last_recheck": "J6073",
         "checked_at": "2026-12-15T17:01:49+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6293"
       },
       "plain": "Let Codex run the studio's routine commands on the Mac mini without asking each time (needs you at the Mini)"
     },
@@ -582067,6 +582073,37 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J6293",
+      "title": "Verify condition for J2040",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J2040: J6073 (15 Dec 17:05Z, claudecode): NOT MET. Codex CLI still 0.177.4; ~/.codex/config.toml (4 Nov), rules/default.rules (4 Nov), studio.rules (6 Nov) unchanged; studio-no-server-merge.rules (13 Dec) is merge-refusal only. PR490 still OPEN draft f521bcd3f1, updated 17 Nov, 0 reviews. OWB/HOS comments since 14 Dec 01:00Z hold only agent reports, no operator confirmation or fresh-session scoped acceptance evidence; no new J2040/allow-list commits. Still needed: Ben at the Mini confirms the allow-list plus fresh-session acceptance evidence before PR490 resolves. Preserve approval controls and fallback routing; never retry cancelled J2007.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J2040 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-17T17:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-17T17:05Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for operator confirmation and fresh-session acceptance evidence for the Mini allow-list",
+      "kind": "review",
+      "recheck_of": "J2040",
+      "due": "2026-12-17T18:05:35+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
