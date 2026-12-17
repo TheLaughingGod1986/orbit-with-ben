@@ -561930,6 +561930,11 @@
           "at": "2026-12-17T20:10Z",
           "by": "relay",
           "what": "condition verification queued: J6301"
+        },
+        {
+          "at": "2026-12-17T20:14Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-18T08:00:00Z"
         }
       ],
       "remaining_action": "Await the replacement still, independent review and separate Chief image acceptance",
@@ -561956,12 +561961,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "No replacement P3:08b still is independently accepted. J6180 commission was published (HOS PR1172) and J6195 executed, but stopped at preflight with no output (zero Creates/credits); J6196 independent review FIX (HOS PR1185) and J6197 Chief ruling FIX / NO IMAGE ACCEPTANCE (HOS PR1187 merged 17 Dec 01:19Z). Old armed hash a470244a revoked; J6224 accepted only a disabled v06 guard with no rebinding or arming; coverage proof still missing. Needs: a new Chief-commissioned successor still produced, independent review, separate Chief acceptance. J6115 STOP, J6116/J6117, J6044 first-attempt evidence, HOS draft 1139 at 183810a7, J5924 and all film/Ben-watch holds preserved.",
-        "check_at": "2026-12-17T21:10:54+00:00",
-        "last_recheck": "J6275",
-        "checked_at": "2026-12-17T12:09:38+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6301"
+        "condition": "No replacement P3:08b still is independently accepted. Rechecked 17 Dec 20:15Z (J6301): no new Chief-commissioned successor job or HOS PR since J6197 Chief FIX / NO IMAGE ACCEPTANCE (HOS PR1187 merged 17 Dec 01:19Z); J6195 produced no output; J6196 FIX (PR1185 unmerged); old hash a470244a revoked; J6224 only a disabled v06 guard, no rebinding/arming; coverage proof missing. Needs: new Chief-commissioned successor still produced, independent review, separate Chief acceptance. J6115 STOP, J6116/J6117, J6044 first-attempt evidence, HOS draft 1139 at 183810a7, J5924 and all film/Ben-watch holds preserved.",
+        "check_at": "2026-12-18T08:00:00Z",
+        "last_recheck": "J6301",
+        "checked_at": "2026-12-17T20:14:41+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-15T14:25Z"
     },
