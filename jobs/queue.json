@@ -560652,9 +560652,14 @@
           "at": "2026-12-17T06:15Z",
           "by": "claudecode",
           "what": "step 0 of 5 done: Reopened by J6244 FIX (HOS 7f70764f): 6 collisions + status.json conflict"
+        },
+        {
+          "at": "2026-12-17T06:18Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: norm() now keeps every number as its full value (1 point 8, 90 percent, 200000 dollars, 1928, the 25th of may); modal 'may first' no longer a date; 16/16 tests incl. all six J6244 probe pairs as negatives; test_vo_endpoint 15/15"
         }
       ],
-      "remaining_action": "Fixing the checker so missing numbers and wrong dates fail",
+      "remaining_action": "Re-running the repaired checker on the seven takes",
       "due": "2026-12-17T18:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -560664,9 +560669,9 @@
       ],
       "done_ref": "history-of-science#1136",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-17T06:15Z",
+        "at": "2026-12-17T06:18Z",
         "by": "claudecode",
         "plan": [
           "Keep number words in norm",
@@ -560675,7 +560680,7 @@
           "Rebase status.json on main",
           "Push PR + park for Chief"
         ],
-        "note": "Reopened by J6244 FIX (HOS 7f70764f): 6 collisions + status.json conflict"
+        "note": "norm() now keeps every number as its full value (1 point 8, 90 percent, 200000 dollars, 1928, the 25th of may); modal 'm"
       }
     },
     {
