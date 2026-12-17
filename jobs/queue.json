@@ -580100,13 +580100,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-17T11:42Z",
-      "eta": "2026-12-17T13:42Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-17T11:41Z",
-      "result": "",
+      "result": "PASS",
       "history": [
         {
           "at": "2026-12-17T11:41Z",
@@ -580132,6 +580132,11 @@
           "at": "2026-12-17T11:46Z",
           "by": "claudecode",
           "what": "step 4 of 4 done: PASS on bfaab3e4: live Data API matches; pr_checks clean; Studio-only fields producer-attested (FOH 9222 tab unresponsive)"
+        },
+        {
+          "at": "2026-12-17T11:46Z",
+          "by": "claudecode",
+          "what": "done: PASS"
         }
       ],
       "remaining_action": "Hand back for Chief merge of WW2 PR #508",
@@ -580160,7 +580165,8 @@
       },
       "taskKeys": [
         "WW2:014"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/508"
     },
     {
       "id": "J6273",
