@@ -577704,13 +577704,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-17T06:09Z",
-      "eta": "2026-12-17T08:09Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-17T06:04Z",
-      "result": "",
+      "result": "FIX: reviewed PR1136 fe40a47f; missing numeric words and wrong dates compare equal, plus status conflict. Reopened J6032 for repair/rerun; J6232 prerequisite retained. Evidence HOS 7f70764f; PR comment 7797068510; desk 7797064115. No merge, new VO, spend or live action.",
       "history": [
         {
           "at": "2026-12-17T06:04Z",
@@ -577741,6 +577741,11 @@
           "at": "2026-12-17T06:14Z",
           "by": "codex",
           "what": "step 3 of 3 done: FIX review published as HOS 7f70764f; J6032 reopened and J6232 prerequisite recorded. PR1136 left unmerged; conditional J6027 and J6033 preserved. Review-record checks ALL CHECKS PASS."
+        },
+        {
+          "at": "2026-12-17T06:14Z",
+          "by": "codex",
+          "what": "done: FIX: reviewed PR1136 fe40a47f; missing numeric words and wrong dates compare equal, plus status conflict. Reopened J6032 for repair/rerun; J6232 prerequisite retained. Evidence HOS 7f70764f; PR comment 7797068510; desk 7797064115. No merge, new VO, spend or live action."
         }
       ],
       "remaining_action": "Review complete; existing checker repair task owns the remaining fixes",
@@ -577761,7 +577766,8 @@
       },
       "taskKeys": [
         "HOS:137"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/issues/694#issuecomment-7797064115"
     },
     {
       "id": "J6245",
