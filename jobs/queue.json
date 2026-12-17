@@ -560595,13 +560595,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-17T06:14Z",
-      "eta": "2026-12-17T08:14Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-15T09:48Z",
-      "result": "",
+      "result": "parked for Chief: HOS PR #1194 (head ac4ac946, CI 6/6 green; supersedes #1136, guard blocks updating its branch) fixes all three J6244 points. Re-run on final checker: Parts 02-05 and S01/S02 0 FAIL; Part 01 has accepted Åke plus one extra word flag, verbatim: \"FAIL insert at ~0:34.76: script 'he accidentally grabbed 1 megohm resistor' / heard 'he accidentally grabbed the 1 mega ohm'\" (script 'a one-megohm', ASR 'the'). The old checker masked it as a sounds-alike warn. So the J6027 conditional VO PASS has NOT taken effect; vo stage left doing. Chief: accept like Åke, order an audio-capable listen at 0:34-0:36, or a one-sentence retake; then review/merge #1194 and close #1136. No listening claimed, zero spend.",
       "history": [
         {
           "at": "2026-12-15T09:48Z",
@@ -560667,6 +560667,11 @@
           "at": "2026-12-17T06:24Z",
           "by": "claudecode",
           "what": "step 4 of 5 done: HOS PR #1194 (ac4ac946, 6/6 CI green) supersedes #1136: numbers kept as values, full-day dates, modal may; 16/16 tests. Re-run: Parts 02-05 + Shorts 0 FAIL; Part 01 = Åke + 'a one-megohm' heard 'the one mega ohm' at 0:34.76 -> J6027 PASS not in effect"
+        },
+        {
+          "at": "2026-12-17T06:24Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: HOS PR #1194 (head ac4ac946, CI 6/6 green; supersedes #1136, guard blocks updating its branch) fixes all three J6244 points. Re-run on final checker: Parts 02-05 and S01/S02 0 FAIL; Part 01 has accepted Åke plus one extra word flag, verbatim: \"FAIL insert at ~0:34.76: script 'he accidentally grabbed 1 megohm resistor' / heard 'he accidentally grabbed the 1 mega ohm'\" (script 'a one-megohm', ASR 'the'). The old checker masked it as a sounds-alike warn. So the J6027 conditional VO PASS has NOT taken effect; vo stage left doing. Chief: accept like Åke, order an audio-capable listen at 0:34-0:36, or a one-sentence retake; then review/merge #1194 and close #1136. No listening claimed, zero spend."
         }
       ],
       "remaining_action": "Chief call on one Part 01 word flag",
