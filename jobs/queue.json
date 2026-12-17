@@ -581728,13 +581728,13 @@
       "stage": "edit",
       "after": "J6288",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-17T16:14Z",
-      "eta": "2026-12-17T18:14Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-17T14:54Z",
-      "result": "",
+      "result": "parked for Chief: reviewer must not be the J6288 producer, and J6288 (HOS 013 first cut v01 + KEEP manifest) is done by claudecode. Please reroute this independent review to gemini, codex or Claude cloud (not claudecode). No review started; nothing changed.",
       "history": [
         {
           "at": "2026-12-17T14:54Z",
@@ -581750,6 +581750,11 @@
           "at": "2026-12-17T16:14Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T16:14Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: reviewer must not be the J6288 producer, and J6288 (HOS 013 first cut v01 + KEEP manifest) is done by claudecode. Please reroute this independent review to gemini, codex or Claude cloud (not claudecode). No review started; nothing changed."
         }
       ],
       "remaining_action": "Check cut v01 against the KEEP manifest and gates; PASS or FIX for the Chief",
