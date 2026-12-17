@@ -575883,22 +575883,27 @@
           "at": "2026-12-17T00:26Z",
           "by": "codex",
           "what": "step 2 of 3 done: Accepted disabled v06 and merged exact head in PR 1181; no binding, execution directory or arming. Independent review PR 1182 remains open and cited by exact commit."
+        },
+        {
+          "at": "2026-12-17T00:28Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: Decision committed 80fc331c and published; PR 1181 merged 4fa28c69. All 17 pins verified and check_all passes. No J6180 binding changes; no arming or generation."
         }
       ],
-      "remaining_action": "Publishing the Chief decision and reporting the remaining proof requirement",
+      "remaining_action": "Chief decision complete; execution awaits separately reviewed whole-project proof",
       "kind": "chief",
       "plain": "Chief decides whether the corrected safety checker is accepted",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-17T00:26Z",
+        "at": "2026-12-17T00:28Z",
         "by": "codex",
         "plan": [
           "Check independent review and exact proposal",
           "Decide acceptance and binding",
           "Record ruling and handoff"
         ],
-        "note": "Accepted disabled v06 and merged exact head in PR 1181; no binding, execution directory or arming. Independent review PR"
+        "note": "Decision committed 80fc331c and published; PR 1181 merged 4fa28c69. All 17 pins verified and check_all passes. No J6180 "
       },
       "taskKeys": [
         "HOS:011"
