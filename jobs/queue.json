@@ -581166,9 +581166,14 @@
           "at": "2026-12-17T14:51Z",
           "by": "claudecode",
           "what": "step 0 of 5 done: Starting inventory of HOS 013 picture rows"
+        },
+        {
+          "at": "2026-12-17T14:52Z",
+          "by": "claudecode",
+          "what": "step 2 of 5 done: Records read: 61/66 plates KEEP; open = rows 10,58,61,65 (J5884 KEEP candidates/Chief call, PR #1075 unmerged, no Chief job) and row 64 (take 2 HARD FAIL). NAS archive_v01_retake8 holds all 5 clips."
         }
       ],
-      "remaining_action": "Read HOS 013 status, retake reviews and NAS picture folder",
+      "remaining_action": "Write the picture inventory and queue the next-step jobs",
       "due": "2026-12-18T18:00:00Z",
       "kind": "review",
       "plain": "Working out which pictures the Evolution film still needs, so it can be finished for Ben's watch",
@@ -581181,9 +581186,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-17T14:51Z",
+        "at": "2026-12-17T14:52Z",
         "by": "claudecode",
         "plan": [
           "Read 013 records",
@@ -581192,7 +581197,7 @@
           "Queue next-step jobs",
           "PR and report"
         ],
-        "note": "Starting inventory of HOS 013 picture rows"
+        "note": "Records read: 61/66 plates KEEP; open = rows 10,58,61,65 (J5884 KEEP candidates/Chief call, PR #1075 unmerged, no Chief "
       },
       "taskKeys": [
         "HOS:013"
