@@ -109,10 +109,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6305 | mini | open | – | – | HOS:013 thumbs · for codex · review · Packaging panel (codex): HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) | J6304 |
 | J6307 | mini | blocked | claudecode | – | HOS:013 thumbs · review · Packaging panel (cursor): HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) | J6304 |
 | J6308 | any | blocked | gemini | – | HOS:013 thumbs · chief · Packaging panel decision: HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) | J6304 |
-| J6315 | mini | claimed | claudecode | 2026-12-18T01:27Z | review · Verify condition for J5717 |  |
 
 Recently finished:
 
+- J6315 done: Verify condition for J5717 (done)
 - J6314 done: Verify condition for J5989 (done)
 - J6313 done: MacBook: remove 510 orphaned tmp_pack_* files (~104.5 GB) from Slot 1 Orbit clone (supersedes J5651, Gemini maintenance) (Removed 510 orphaned tmp_pack_* files (104,528,776,876 B / 104.53 GB) from Slot 1 worker/orbit-with-ben/.git/objects/pack/ under all four per-path guards (0 skipped, 0 remaining, no git prune). Slot 1 count-objects garbage 510->0, size-garbage 102078883->0 KiB. MacBook / df -k avail 127,463,752->229,522,888 KiB (+102,059,136 KiB / +104.51 GB). Slot 1 fsck --connectivity-only exit 0; fetch exit 0 (0 tmp_pack_* post-fetch). Slot 2 read-only: 0 tmp_pack_*. Report PR #2075 (macbook/J6313, commit dcf6ade89a; tests 13/13 OK, git_identity check OK; zero spend/NAS/YouTube changes).)
 - J6312 done: Verify condition for J6307 (Cursor NOT usable: relay runs at 22:01:52Z and 22:02:52Z (after 21:57:15Z reset) both hit 'Weekly usage limit reached'; down until 2026-12-24T22:02:52Z. Per Chief ruling 99a697b874, J6307 hold extended to 2026-12-18T21:06:00Z (wait --recheck J6312 recorded); at that time Chief closes J6307 as OMITTED under J6308 24h clause if cursor still out.)
@@ -122,4 +122,3 @@ Recently finished:
 - J6306 done: Packaging panel (claudecode): HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) (done)
 - J6304 done: HOS 013: design 3-arm long thumbnail set (A/B/C) + style/168px sheets for packaging panel (done)
 - J6301 done: Verify condition for J6044 (done)
-- J6300 done: OWB: arm the v02 thumbnail tests on Jupiter and Andromeda (T060, T061) (Armed and hard-reload verified thumbnail-only Test & Compare T060 on Jupiter -jmMROGoZCM (exp 5 STARTED 2026-12-17T20:21:45Z: live A NO FLOOR? vs exact J6109-PASSed v02 B GALILEO'S LAST MINUTES) and T061 on Andromeda ojk-dfOpAmw (exp 3 STARTED 2026-12-17T20:22:46Z: live A THIS IS ANDROMEDA vs exact J6109-PASSed v02 B NIGHT SKY REWRITES) under standing finished-test exception (PR #2071 merged). Titles, descriptions, Public visibility, and not-Made-for-Kids unchanged. Opened sanitised readback + ledger PR #2072 (head 3847c578d1, 45/45 tests PASS, not self-merged) and queued 14-day readback J6302 for 2026-12-31T22:00:00Z. £0 spend.)
