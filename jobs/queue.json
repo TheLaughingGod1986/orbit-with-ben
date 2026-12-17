@@ -581336,13 +581336,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-17T15:03Z",
-      "eta": "2026-12-17T17:03Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-17T14:53Z",
-      "result": "",
+      "result": "Merged HOS PR #1075 (J5884 non-maker review, e373bd33) and HOS PR #1206 (jobs/reviews/J6285/CHIEF_DECISION.md, 80c7fa28, CI 3/3 green + local check_all.sh PASS) via safe_pr_merge.py. Chief rulings (image_input via read_file on NAS contact sheets, £0, 0 Flow cr): rows 10 (t3, 0fb292fd, 0-2.72 + 2.72-7.90s), 58 (t2, a4754fdb, 0-7.00s), 61 (t2, b7f4cd8f, 0-3.02s), and 65 (t2, ca782403, 0-3.44 + 3.44-7.68s) ruled KEEP; row 64 (t2, 270ce75c) HARD FAIL -> Route A (£0: clean t2 frames f000-f076 + PD who_herbert_spencer.jpg 23b04a2b) selected, unblocking J6286 -> J6287 -> J6288 -> J6289. Receipts/status.json untouched per brief. Posted HOS desk and studio thread reports.",
       "history": [
         {
           "at": "2026-12-17T14:53Z",
@@ -581378,6 +581378,11 @@
           "at": "2026-12-17T15:12Z",
           "by": "gemini",
           "what": "step 4 of 4 done: Merged HOS PR #1075 (e373bd33) and HOS PR #1206 (80c7fa28, CI 3/3 green); posted HOS desk and studio thread reports"
+        },
+        {
+          "at": "2026-12-17T15:13Z",
+          "by": "gemini",
+          "what": "done: Merged HOS PR #1075 (J5884 non-maker review, e373bd33) and HOS PR #1206 (jobs/reviews/J6285/CHIEF_DECISION.md, 80c7fa28, CI 3/3 green + local check_all.sh PASS) via safe_pr_merge.py. Chief rulings (image_input via read_file on NAS contact sheets, £0, 0 Flow cr): rows 10 (t3, 0fb292fd, 0-2.72 + 2.72-7.90s), 58 (t2, a4754fdb, 0-7.00s), 61 (t2, b7f4cd8f, 0-3.02s), and 65 (t2, ca782403, 0-3.44 + 3.44-7.68s) ruled KEEP; row 64 (t2, 270ce75c) HARD FAIL -> Route A (£0: clean t2 frames f000-f076 + PD who_herbert_spencer.jpg 23b04a2b) selected, unblocking J6286 -> J6287 -> J6288 -> J6289. Receipts/status.json untouched per brief. Posted HOS desk and studio thread reports."
         }
       ],
       "remaining_action": "Done: PR #1075 and PR #1206 merged, rulings posted",
