@@ -1,5 +1,5 @@
 {
-  "next_id": 6285,
+  "next_id": 6286,
   "jobs": [
     {
       "id": "J0001",
@@ -581271,6 +581271,36 @@
           "Write REVIEW.md, PR & thread post"
         ]
       }
+    },
+    {
+      "id": "J6285",
+      "title": "HOS 013: Chief rulings on retake-8 rows 10, 58, 61, 64, 65 (merge PR #1075) and row 64 fix route",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Chief ruling for HOS 013 Evolution picture (from J6283 inventory, HOS jobs/reviews/J6283/PICTURE_INVENTORY.md). No live job held this; it is the only thing blocking 4 of the 5 open rows.\n\n1. Review and merge HOS PR #1075 (J5884 non-maker contact-sheet review of retake-8, maker gemini J4861, reviewer claudecode; check_all PASS; sheets on NAS archive_v01_retake8/sheets/).\n2. Rule each row (window = PICTURE_PLAN_v03f use_s):\n   - row 10 P1:07_darwin_1837_desk t3 (sha 0fb292fd...): NO_FAULT_FOUND; note: lit lamp drifts out of frame from ~3.0 s (fragile-light note, not a fault). KEEP candidate, windows 0-2.72 s wide + 2.72-7.90 s detail.\n   - row 58 P5:10_darwin_worried_shelf t2 (a4754fdb...): NO_FAULT_FOUND, used 0-7.0 s. KEEP candidate.\n   - row 61 P6:04a_mendel_pea_garden t2 (b7f4cd8f...): NO_FAULT_FOUND, used 3.02 s. KEEP candidate.\n   - row 65 P6:07_key_in_lock t2 (ca782403...): no hard fail; Chief call on the gold keyhole slot from ~4.0 s (f096) to the end. Beats 1+2 use 3.44 + 4.24 = 7.68 s, so beat 2 sees it. If RETAKE, prefer the cheaper fix: end beat 2 earlier and hold, or re-use take 2 0-4.0 s for both beats.\n   - row 64 P6:06b_spencer_coined t2 (270ce75c...): HARD FAIL (second quill in the left hand f096-f107, left hand off the desk f077-f119 = 3.21-4.96 s, inside the 5.82 s window). Clean 0-3.20 s.\n3. Pick the row 64 route (AGENTS.md \"Missing footage fallback\" step 4/5):\n   Route A (recommended, £0, fastest): take 2 at 0.00-3.20 s, then 2.62 s hold on the public-domain Herbert Spencer portrait already pulled for this shot's WHO overlay (Commons File:Herbert_Spencer.jpg, NAS 07_Edit-Project/code_graphics_v01/who_overlays/who_herbert_spencer_overlay.png), house-style framed. Built by the next queued job, independently reviewed after.\n   Route B: one take-3 on the existing post-5-Dec route (Omni 1.2 Flash 720p 8 s, silent, the J4861 prompt + fix note \"one quill, held in the right hand only; the left hand stays flat on the desk\"), 24 Flow credit hard cap, live balance and floor checked first, named mini worker, non-maker review after. If you pick B, cancel the Route A build job and scope the mint yourself.\n4. Record rulings in jobs/reviews/<this id>/CHIEF_DECISION.md (HOS PR). Do not set keep flags in receipts here; the edit job records them all.\nNo spend in this job. Ben's watch target Tue 22 Dec, hard cutoff Mon 28 Dec.\n",
+      "ref": "J6283",
+      "film": "013",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-17T14:53Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-17T14:53Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Merge PR #1075, rule rows 10/58/61/65, pick row 64 Route A (free still) or B (24-credit retake)",
+      "due": "2026-12-18T18:00:00Z",
+      "kind": "chief",
+      "plain": "Deciding which of the last five Evolution shots are usable and how to fix the one broken shot"
     }
   ],
   "focus": [
