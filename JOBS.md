@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6268 | mini | blocked | gemini | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): post and pin comment once Public (Sat 19 Dec 17:00Z) |  |
 | J6269 | mini | blocked | gemini | – | 014 upload · studio · Field Order History analytics read -wX7mzNM4DY 48h |  |
 | J6295 | mini | open (after J5092) | – | – | review · `gemini-argon` · Retention autopsy (48h): "The Dive Bomber Built to Pull Out Even If Its Pilot Blacked Out" (YR4Hbvg5-iw) |  |
-| J6300 | mini | blocked | gemini | – | for gemini · studio · OWB: arm the v02 thumbnail tests on Jupiter and Andromeda (T060, T061) |  |
+| J6300 | mini | open | – | – | for gemini · studio · OWB: arm the v02 thumbnail tests on Jupiter and Andromeda (T060, T061) |  |
 
 Recently finished:
 
