@@ -1,5 +1,5 @@
 {
-  "next_id": 6231,
+  "next_id": 6232,
   "jobs": [
     {
       "id": "J0001",
@@ -561861,6 +561861,11 @@
           "at": "2026-12-16T11:28Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-16T16:30:00Z"
+        },
+        {
+          "at": "2026-12-17T03:33Z",
+          "by": "relay",
+          "what": "condition verification queued: J6231"
         }
       ],
       "remaining_action": "Wait for the v06 correction, its independent review and the Chief decision",
@@ -561888,10 +561893,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (claudecode J6144, 11:35Z 16 Dec): J6076 done (gemini KEEP) and J6077 Chief KEEP of offline J6075 docs only (HOS #1149, no Create authority). J6112 commissioned one v07 zero-credit attempt as J6115, but J6115 is STOP-held (HOS #1157 scroll fix unmerged; needs Chief merge AND explicit recommission); J6116 independent review and J6117 Chief acceptance not started. J6046 v05 was FIX (J6048); J6046/J6044/J5924 stay held until a replacement still is independently reviewed and Chief-accepted. No Create or acceptance authorised; preserve all film holds.",
-        "check_at": "2026-12-16T16:30:00Z",
+        "check_at": "2026-12-17T04:33:07+00:00",
         "last_recheck": "J6144",
         "checked_at": "2026-12-16T11:28:51+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6231"
       },
       "escalated_at": "2026-12-15T14:50Z"
     },
@@ -576527,6 +576533,37 @@
         "OWB:034",
         "HOS:011"
       ]
+    },
+    {
+      "id": "J6231",
+      "title": "Verify condition for J6046",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6046: NOT MET (claudecode J6144, 11:35Z 16 Dec): J6076 done (gemini KEEP) and J6077 Chief KEEP of offline J6075 docs only (HOS #1149, no Create authority). J6112 commissioned one v07 zero-credit attempt as J6115, but J6115 is STOP-held (HOS #1157 scroll fix unmerged; needs Chief merge AND explicit recommission); J6116 independent review and J6117 Chief acceptance not started. J6046 v05 was FIX (J6048); J6046/J6044/J5924 stay held until a replacement still is independently reviewed and Chief-accepted. No Create or acceptance authorised; preserve all film holds.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6046 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-17T03:33Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-17T03:33Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for the v06 correction, its independent review and the Chief decision",
+      "kind": "review",
+      "recheck_of": "J6046",
+      "due": "2026-12-17T04:33:07+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
