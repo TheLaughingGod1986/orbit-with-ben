@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6225 | mini | blocked | codex | – | studio · First-day check at 48 h: "Solar System Explained: Every Planet in 12 Minutes" (7WOH8YGkPgU) | J6222 |
 | J6232 | mini | blocked | codex | – | 137 shots · review · HOS 137: re-time the picture plan to the passed voice-overs and price it |  |
 | J6233 | mini | blocked | gemini | – | 137 thumbs · thumb · HOS 137: build the long's thumbnail from the brief |  |
-| J6236 | mini | open | – | – | for claudecode · assembly · Publish J6232 via Claude Code after privacy review (a40c7343bf) |  |
+| J6236 | mini | open | – | – | for codex · assembly · Publish J6232 via Claude Code after privacy review (a40c7343bf) |  |
 | J6238 | mini | claimed | gemini | 2026-12-17T06:24Z | for gemini · review · Packaging panel (gemini): Accidental Inventions (J6234) revised 3-arm long thumbnails (A v02 CRACKED GLASS 0c0158e4, B v01 WRONG RESISTOR 2bc9326b, C v01 100x TOO BIG 3bcf6273; HOS PR #1188 7c8e4fc8) with locked title, opening hook, and description |  |
 | J6240 | mini | blocked | claudecode | – | review · Packaging panel decision: Accidental Inventions (J6234) revised 3-arm long thumbnails (A v02 CRACKED GLASS 0c0158e4, B v01 WRONG RESISTOR 2bc9326b, C v01 100x TOO BIG 3bcf6273; HOS PR #1188 7c8e4fc8) with locked title, opening hook, and description |  |
 | J6242 | any | open | – | – | 137 shots · for codex · review · HOS 137: independent readiness review of corrected plan PR 1191 |  |
