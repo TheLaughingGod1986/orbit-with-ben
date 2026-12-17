@@ -582115,13 +582115,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-17T17:07Z",
-      "eta": "2026-12-17T19:07Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-17T17:05Z",
-      "result": "",
+      "result": "Verified J2040 waiting condition NOT MET on 17 Dec 2026: Codex CLI updated to 0.178.0 (J6161/J6166), but ~/.codex/config.toml (4 Nov), default.rules (4 Nov), studio.rules (6 Nov), and studio-no-server-merge.rules (13 Dec, J5758 merge-refusal only) are unchanged; OWB PR #490 still OPEN draft at f521bcd3f1 (17 Nov, 0 reviews); no Ben confirmation or fresh-session acceptance evidence in OWB #1775/#2029, HOS #694, or git logs since 15 Dec 17:00Z; Codex out of usage until 21 Dec 23:05Z. Recorded J2040 hold (type=input, --recheck J6293, check-at 2026-12-19T17:00:00Z). No security settings changed; cancelled J2007 not retried; £0.",
       "history": [
         {
           "at": "2026-12-17T17:05Z",
@@ -582157,6 +582157,11 @@
           "at": "2026-12-17T17:12Z",
           "by": "gemini",
           "what": "step 3 of 4 done: Recorded J2040 unmet condition (type=input, --recheck J6293, next check-at 2026-12-19T17:00:00Z)"
+        },
+        {
+          "at": "2026-12-17T17:12Z",
+          "by": "gemini",
+          "what": "done: Verified J2040 waiting condition NOT MET on 17 Dec 2026: Codex CLI updated to 0.178.0 (J6161/J6166), but ~/.codex/config.toml (4 Nov), default.rules (4 Nov), studio.rules (6 Nov), and studio-no-server-merge.rules (13 Dec, J5758 merge-refusal only) are unchanged; OWB PR #490 still OPEN draft at f521bcd3f1 (17 Nov, 0 reviews); no Ben confirmation or fresh-session acceptance evidence in OWB #1775/#2029, HOS #694, or git logs since 15 Dec 17:00Z; Codex out of usage until 21 Dec 23:05Z. Recorded J2040 hold (type=input, --recheck J6293, check-at 2026-12-19T17:00:00Z). No security settings changed; cancelled J2007 not retried; £0."
         }
       ],
       "remaining_action": "Closing J6293 and posting verification report to OWB studio thread #2029",
