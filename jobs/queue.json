@@ -328159,6 +328159,11 @@
           "at": "2026-12-17T13:02Z",
           "by": "relay",
           "what": "condition verification queued: J6279"
+        },
+        {
+          "at": "2026-12-17T13:04Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-21T13:00:00Z"
         }
       ],
       "remaining_action": "Wait for the Chief's score decision on Ghost Army; narrate only if it reaches 6/6",
@@ -328192,12 +328197,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "FOH 6/6 rule: 013 Ghost Army still held at 5/6. J5894 re-check 14 Dec 13:10Z: no Chief action since J5347 (10 Dec). scores.json WW2:013 unchanged (7 Dec score: competition 54 under 'ghost army' scores 1; audience passes US 22%/IN 12%/BR 9%; only lane check is the 3 Dec red one); the 10 Dec lane check is still not recorded; no re-score under a name with competition <=50; no Chief ruling of 5/6 with an angle; Can-rank gap check (rule 2) not recorded. 14 Dec score audit (f205dc5f60) made no change. Needs the Chief's score decision. No VO spend until then.",
-        "check_at": "2026-12-17T14:02:40+00:00",
-        "last_recheck": "J5894",
-        "checked_at": "2026-12-14T13:05:36+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6279"
+        "condition": "FOH 6/6 rule: 013 Ghost Army still held at 5/6. J6279 re-check 17 Dec 13:10Z: no Chief action since J5347 (10 Dec). scores.json WW2:013 unchanged (score still 7 Dec: competition 54 under 'ghost army' scores 1; audience passes US 22%/IN 12%/BR 9%; only lane check is the 3 Dec red one); scorecard commits since 14 Dec (WW2:010 lane 15 Dec, OWB:064 16 Dec, Betelgeuse 16 Dec, 16 Dec audit c76d1b5e79) do not touch WW2:013; no 10 Dec+ lane check recorded; no re-score under a name with competition <=50; no Chief ruling of 5/6 with an angle; Can-rank gap check (rule 2) not recorded; no #99 post and no ww2 013 commit since 14 Dec. Needs the Chief's score decision (24 Dec slot and 21 Dec watch now at risk). No VO spend until then. Next check after the Mon 21 Dec re-score.",
+        "check_at": "2026-12-21T13:00:00Z",
+        "last_recheck": "J6279",
+        "checked_at": "2026-12-17T13:04:20+00:00",
+        "checked_by": "claudecode"
       },
       "urgent": 3,
       "not_before": "2026-12-03T18:00Z"
