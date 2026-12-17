@@ -478466,20 +478466,34 @@
           "at": "2026-12-17T17:12Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T17:12Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done: Claimed 17:14Z; window 15-16 Dec PT = 1797321600000..1797494400000"
         }
       ],
-      "remaining_action": "Wait until 2026-12-17T17:05Z, then collect and import YR4Hbvg5-iw 48h analytics for Pacific 2026-12-15..2026-12-16",
+      "remaining_action": "Read the 15-16 Dec Pacific window in FOH Studio (9222)",
       "due": "2026-12-17T17:05:00Z",
       "kind": "studio",
       "plain": "Read how Ju 87 Stuka: How Auto Pull-Out Beat 6-G Blackouts performed in its first two days",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-17T17:12Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read reach and sources in Studio",
+          "Read search terms and retention",
+          "Write the dated read file",
+          "Open PR with the read",
+          "Hold for the next detail snapshot, then import"
+        ],
+        "note": "Claimed 17:14Z; window 15-16 Dec PT = 1797321600000..1797494400000"
+      },
+      "taskKeys": [
+        "WW2:018"
+      ]
     },
     {
       "id": "J5093",
