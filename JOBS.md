@@ -111,7 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6305 | mini | open | – | – | HOS:013 thumbs · for codex · review · Packaging panel (codex): HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) | J6304 |
 | J6307 | mini | blocked | claudecode | – | HOS:013 thumbs · review · Packaging panel (cursor): HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) | J6304 |
 | J6308 | any | blocked | gemini | – | HOS:013 thumbs · chief · Packaging panel decision: HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) | J6304 |
-| J6311 | mini | open (after J6310) | – | – | studio · OWB Gliese Oort Cloud Short (f17XCtUmN-g): update description line 1 to live long title (J6310) | J6310 |
+| J6311 | mini | claimed | claudecode | 2026-12-17T23:47Z | studio · OWB Gliese Oort Cloud Short (f17XCtUmN-g): update description line 1 to live long title (J6310) | J6310 |
 
 Recently finished:
 
