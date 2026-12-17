@@ -1,5 +1,5 @@
 {
-  "next_id": 6279,
+  "next_id": 6280,
   "jobs": [
     {
       "id": "J0001",
@@ -328154,6 +328154,11 @@
           "at": "2026-12-14T13:05Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-17T13:00:00Z"
+        },
+        {
+          "at": "2026-12-17T13:02Z",
+          "by": "relay",
+          "what": "condition verification queued: J6279"
         }
       ],
       "remaining_action": "Wait for the Chief's score decision on Ghost Army; narrate only if it reaches 6/6",
@@ -328188,10 +328193,11 @@
       "hold": {
         "type": "input",
         "condition": "FOH 6/6 rule: 013 Ghost Army still held at 5/6. J5894 re-check 14 Dec 13:10Z: no Chief action since J5347 (10 Dec). scores.json WW2:013 unchanged (7 Dec score: competition 54 under 'ghost army' scores 1; audience passes US 22%/IN 12%/BR 9%; only lane check is the 3 Dec red one); the 10 Dec lane check is still not recorded; no re-score under a name with competition <=50; no Chief ruling of 5/6 with an angle; Can-rank gap check (rule 2) not recorded. 14 Dec score audit (f205dc5f60) made no change. Needs the Chief's score decision. No VO spend until then.",
-        "check_at": "2026-12-17T13:00:00Z",
+        "check_at": "2026-12-17T14:02:40+00:00",
         "last_recheck": "J5894",
         "checked_at": "2026-12-14T13:05:36+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6279"
       },
       "urgent": 3,
       "not_before": "2026-12-03T18:00Z"
@@ -580727,6 +580733,38 @@
       "taskKeys": [
         "HOS:137"
       ]
+    },
+    {
+      "id": "J6279",
+      "title": "Verify condition for J3537",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3537: FOH 6/6 rule: 013 Ghost Army still held at 5/6. J5894 re-check 14 Dec 13:10Z: no Chief action since J5347 (10 Dec). scores.json WW2:013 unchanged (7 Dec score: competition 54 under 'ghost army' scores 1; audience passes US 22%/IN 12%/BR 9%; only lane check is the 3 Dec red one); the 10 Dec lane check is still not recorded; no re-score under a name with competition <=50; no Chief ruling of 5/6 with an angle; Can-rank gap check (rule 2) not recorded. 14 Dec score audit (f205dc5f60) made no change. Needs the Chief's score decision. No VO spend until then.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3537 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-17T13:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-17T13:02Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for the Chief's score decision on Ghost Army; narrate only if it reaches 6/6",
+      "kind": "review",
+      "recheck_of": "J3537",
+      "mini_only": true,
+      "due": "2026-12-12T18:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
