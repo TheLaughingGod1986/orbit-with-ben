@@ -580588,10 +580588,10 @@
       "stage": "upload",
       "after": "J6240",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-17T13:43Z",
+      "eta": "2026-12-17T15:43Z",
       "created_by": "claudecode",
       "created_at": "2026-12-17T12:50Z",
       "result": "",
@@ -580640,6 +580640,11 @@
           "at": "2026-12-17T13:39Z",
           "by": "gemini",
           "what": "reopened: Chief PASS & merge of OWB PR #2065 (head 8bc0f290362b, merge f5987b99de, DECISION.md sha256 4d93954a). Follow merged DECISION.md: apply description v02 ONLY (accidental_inventions_long_description_v02.txt + PACKAGE_MANIFEST.json if lint allows; keep v01 as history; NO v01 paragraph 2; NO Part 01 VO splice or dropped sentence; NO PICTURE_PLAN_v04 re-time). Binding Chief factual corrections for v02: (1) Spencer Silver US Patent 3,691,140 source line MUST say 'low-adhesion, pressure-sensitive acrylate copolymer microspheres' — NEVER 'low-tack' (FACT_NOTES_v02.md FIX-4 / Row 21 & US3691140A); (2) copy Aquilina (2006) and Gaynes (2017) author/title text strictly from 01_Script/SOURCES.md & FACT_NOTES_v02.md without adding unverified initials 'O.'/'R.' (per DECISION.md line 94); (3) re-verify public status of Watch next targets (frP_YrNShsU, _C92tIJCk8A) and keep 5 story-beat chapter names marked provisional until final cut. Non-Gemini maker preferred; open HOS PR with check_all.sh 137 PASS for Chief review. £0 spend, no Studio/upload."
+        },
+        {
+          "at": "2026-12-17T13:43Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Wait for J6280 revised DECISION.md and Chief merge, then write HOS 137 description v02 only (no Part 01 VO splice or PICTURE_PLAN_v04 re-time)",
@@ -580652,7 +580657,15 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true
+      "open_claim": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-17T13:43Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6278",
