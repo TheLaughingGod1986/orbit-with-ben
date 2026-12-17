@@ -111,7 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6212 | any | blocked | – | – | review · FOH plan part two: read the six formula films and report to Ben |  |
 | J6217 | mini | blocked | gemini | – | 019 upload · studio · FOH 019 P-38 Lightning (ccoolnATNbw): post and pin comment once Public (Tue 29 Dec 17:00Z) |  |
 | J6218 | mini | blocked | gemini | – | 019 upload · studio · Field Order History analytics read ccoolnATNbw 48h |  |
-| J6222 | mini | open | – | – | studio · First-day check at 6 h: "Solar System Explained: Every Planet in 12 Minutes" (7WOH8YGkPgU) |  |
+| J6222 | mini | claimed | codex | 2026-12-17T00:35Z | studio · First-day check at 6 h: "Solar System Explained: Every Planet in 12 Minutes" (7WOH8YGkPgU) |  |
 | J6223 | mini | open | – | – | 011 picture · for codex · review · `gpt-6.1-sol` · HOS 011 J6219 independent different-family code review (PR #1181, not Claude) |  |
 | J6224 | any | open (after J6223) | – | – | 011 picture · chief · HOS 011 Chief decision: J6219 v06 acceptance and J6180 binding (after J6223 review) |  |
 | J6225 | mini | open (after J6222) | – | – | studio · First-day check at 48 h: "Solar System Explained: Every Planet in 12 Minutes" (7WOH8YGkPgU) | J6222 |
