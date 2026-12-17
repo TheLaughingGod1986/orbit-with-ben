@@ -577736,23 +577736,28 @@
           "at": "2026-12-17T06:11Z",
           "by": "codex",
           "what": "step 2 of 3 done: 13 tests and six CI workflows green; saved rerun flags and hashes match. Six direct probes expose missing-number and date collisions. Preparing FIX decision; no merge."
+        },
+        {
+          "at": "2026-12-17T06:14Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: FIX review published as HOS 7f70764f; J6032 reopened and J6232 prerequisite recorded. PR1136 left unmerged; conditional J6027 and J6033 preserved. Review-record checks ALL CHECKS PASS."
         }
       ],
-      "remaining_action": "Recording checker fixes and reopening the existing repair task",
+      "remaining_action": "Review complete; existing checker repair task owns the remaining fixes",
       "due": "2026-12-21T18:00:00Z",
       "kind": "chief",
       "plain": "Checking and publishing the completed narration-checker repair for Accidental Inventions",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-17T06:11Z",
+        "at": "2026-12-17T06:14Z",
         "by": "codex",
         "plan": [
           "Review checker change and prior ruling",
           "Verify tests and exact pull request",
           "Record decision and publication"
         ],
-        "note": "13 tests and six CI workflows green; saved rerun flags and hashes match. Six direct probes expose missing-number and dat"
+        "note": "FIX review published as HOS 7f70764f; J6032 reopened and J6232 prerequisite recorded. PR1136 left unmerged; conditional "
       },
       "taskKeys": [
         "HOS:137"
