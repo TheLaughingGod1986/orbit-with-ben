@@ -575494,15 +575494,20 @@
           "at": "2026-12-17T00:06Z",
           "by": "claudecode",
           "what": "step 0 of 4 done: Started: J6213 findings read; v05 source from PR #1178 head c87d5e0c"
+        },
+        {
+          "at": "2026-12-17T00:08Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: v06 built: both scroll ancestors required, row/tile contents allowlisted, orphan VIDEO without ID, outside-gallery activity names, INSPECTION_BOUNDARY; 199 tests OK"
         }
       ],
-      "remaining_action": "Build the offline v06 guard correction",
+      "remaining_action": "Run repo checks, write report and open the PR",
       "kind": "assembly",
       "plain": "Fix the safety checker before it can be reviewed again",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-17T00:06Z",
+        "at": "2026-12-17T00:08Z",
         "by": "claudecode",
         "plan": [
           "Build v06 guard fix",
@@ -575510,7 +575515,7 @@
           "Open PR with report",
           "Queue review and Chief decision"
         ],
-        "note": "Started: J6213 findings read; v05 source from PR #1178 head c87d5e0c"
+        "note": "v06 built: both scroll ancestors required, row/tile contents allowlisted, orphan VIDEO without ID, outside-gallery activ"
       },
       "taskKeys": [
         "HOS:011"
