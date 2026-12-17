@@ -578291,9 +578291,14 @@
           "at": "2026-12-17T07:16Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T07:16Z",
+          "by": "claudecode",
+          "what": "step 1 of 2 done: No vidIQ on the Mini: claude mcp list shows no servers; Codex config and Gemini settings.json have no MCP/vidIQ entry"
         }
       ],
-      "remaining_action": "Verify readiness: Recheck floating dry docks search demand at the next weekly research before script lock or voice-over",
+      "remaining_action": "Record the still-unverified vidIQ hold on J3481",
       "kind": "review",
       "recheck_of": "J3481",
       "due": "2026-12-14T18:00:00+00:00",
@@ -578307,12 +578312,15 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 1,
+        "of": 2,
         "at": "2026-12-17T07:16Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check vidIQ access on Mini",
+          "Record hold and finish"
+        ],
+        "note": "No vidIQ on the Mini: claude mcp list shows no servers; Codex config and Gemini settings.json have no MCP/vidIQ entry"
       }
     },
     {
