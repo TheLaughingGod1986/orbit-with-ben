@@ -584175,9 +584175,14 @@
           "at": "2026-12-17T23:59Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T23:59Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Check the chapters, sources and links on HOS videos",
+      "remaining_action": "Reading HOS videos via Data API",
       "kind": "listing",
       "backlog": "hos-live-listing-fixes",
       "rerouted_from": {
@@ -584190,11 +584195,15 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-17T23:59Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "API read + diff vs J5947",
+          "Studio read (9460) + compare",
+          "channel:audit + fix list",
+          "report + close"
+        ]
       }
     }
   ],
