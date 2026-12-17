@@ -88,7 +88,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5989 | mini | blocked | codex | – | for codex · assembly · J5988: revise J5983 sweep proposal for paired provenance metadata | https://github.com/TheLaughingGod1986/history-of-science/pull/1122 |
 | J5996 | mini | open (after J5989) | – | – | for gemini · review · Archive sweep: independent review of the unified paired-provenance proposal (after the Chief's FIX decision) |  |
 | J6025 | cloud | open | – | – | 011 topic · review · WW2 011 Mustang: record overdue topic and lane re-score | J6023 |
-| J6032 | mini | blocked | claudecode | – | 137 vo · for claudecode · assembly · Voice-over checker: match spoken numbers and dates, then re-run it on the seven Accidental Inventions takes |  |
 | J6044 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 P3:08b v05: one guarded zero-credit start still | HOS PR 1138 / J6042 |
 | J6046 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 P3:08b v05: separately scoped guarded still after pre-Create abort | J6045 / OWB PR 2023 / HOS PR 1139 |
 | J6062 | mini | blocked | – | – | review · Field Order History: St Nazaire drop-off read once Studio shows its retention curve |  |
@@ -105,11 +104,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6218 | mini | blocked | gemini | – | 019 upload · studio · Field Order History analytics read ccoolnATNbw 48h |  |
 | J6225 | mini | blocked | codex | – | studio · First-day check at 48 h: "Solar System Explained: Every Planet in 12 Minutes" (7WOH8YGkPgU) | J6222 |
 | J6232 | mini | blocked | codex | – | 137 shots · review · HOS 137: re-time the picture plan to the passed voice-overs and price it |  |
-| J6233 | mini | blocked | gemini | – | 137 thumbs · thumb · HOS 137: build the long's thumbnail from the brief |  |
 | J6240 | mini | blocked | claudecode | – | review · Packaging panel decision: Accidental Inventions (J6234) revised 3-arm long thumbnails (A v02 CRACKED GLASS 0c0158e4, B v01 WRONG RESISTOR 2bc9326b, C v01 100x TOO BIG 3bcf6273; HOS PR #1188 7c8e4fc8) with locked title, opening hook, and description |  |
 | J6252 | mini | blocked | macbook-2 | – | 011 picture · assembly · HOS 011: bind repaired graphics into the preserved set and cue schedule |  |
 | J6255 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6256 | mini | claimed | gemini | 2026-12-17T11:36Z | studio · Package and upload WW2 014 long v11 (Dambusters: How the Bouncing Bomb Worked) Private, 2026-12-19T17:00Z |  |
+| J6257 | mini | open | – | – | 137 thumbs · for claudecode · review · HOS 137: pick the long's thumbnail (A, B or C) |  |
 
 Recently finished:
 
