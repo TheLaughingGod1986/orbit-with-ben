@@ -1,5 +1,5 @@
 {
-  "next_id": 6250,
+  "next_id": 6252,
   "jobs": [
     {
       "id": "J0001",
@@ -321943,6 +321943,11 @@
           "at": "2026-12-16T07:12Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-16T13:15:00Z"
+        },
+        {
+          "at": "2026-12-17T07:15Z",
+          "by": "relay",
+          "what": "condition verification queued: J6250"
         }
       ],
       "remaining_action": "Recheck floating dry docks search demand at the next weekly research before script lock or voice-over",
@@ -321953,10 +321958,11 @@
       "hold": {
         "type": "input",
         "condition": "UNVERIFIED 16 Dec 07:13Z (J6122, claudecode on Mini): still no vidIQ tool on the Mini (claude mcp list: no MCP servers; no vidIQ in Codex/Gemini config; none in this Claude session), so the exact-phrase demand re-read could not run; Data API cannot proxy estimatedMonthlySearch. Last proven reading stays J5412 (10 Dec, PR #1868): floating dry dock, floating dry dock ww2 and ulithi each <750 estimated monthly searches, below the 10000 requirement; markets unknown. Needs a vidIQ-capable worker (J5412 was Codex). Keep WW2 007 undated and production held. All original claims fixes, viewer review and script-lock gates remain.",
-        "check_at": "2026-12-16T13:15:00Z",
+        "check_at": "2026-12-17T08:15:00+00:00",
         "last_recheck": "J6122",
         "checked_at": "2026-12-16T07:12:27+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6250"
       }
     },
     {
@@ -551959,6 +551965,11 @@
           "at": "2026-12-17T01:04Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-17T07:10:00Z"
+        },
+        {
+          "at": "2026-12-17T07:15Z",
+          "by": "relay",
+          "what": "condition verification queued: J6251"
         }
       ],
       "remaining_action": "Wait for corrected archive checks, independent verification and explicit restart approval",
@@ -551981,10 +551992,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (J6228 recheck, 17 Dec 01:08Z): HOS PRs unchanged since 15 Dec - J5991 PR 1127 OPEN e6affff0, J5992 PR 1129 OPEN 986c2783, J5989 unified PR 1131 OPEN 1e0585b7 unmerged, J5998 review PR 1132 OPEN 84ace13b (FIX A-D). J5989 still blocked; FIX A-D not landed, no independent review of a fixed revision, no fresh elected-Chief acceptance, no single-row copy proof (per OWB jobs/reviews/J5989/CHIEF_DECISION_2026-12-15.md). J5926 stays STOPPED; nothing moved. Recheck after J5989 FIX A-D lands, is independently reviewed and Chief-accepted.",
-        "check_at": "2026-12-17T07:10:00Z",
+        "check_at": "2026-12-17T08:15:00+00:00",
         "last_recheck": "J6228",
         "checked_at": "2026-12-17T01:04:27+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6251"
       }
     },
     {
@@ -578245,6 +578257,69 @@
         ],
         "note": "Committed 8ebccf7147 to main and ran board_publish.py"
       }
+    },
+    {
+      "id": "J6250",
+      "title": "Verify condition for J3481",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3481: UNVERIFIED 16 Dec 07:13Z (J6122, claudecode on Mini): still no vidIQ tool on the Mini (claude mcp list: no MCP servers; no vidIQ in Codex/Gemini config; none in this Claude session), so the exact-phrase demand re-read could not run; Data API cannot proxy estimatedMonthlySearch. Last proven reading stays J5412 (10 Dec, PR #1868): floating dry dock, floating dry dock ww2 and ulithi each <750 estimated monthly searches, below the 10000 requirement; markets unknown. Needs a vidIQ-capable worker (J5412 was Codex). Keep WW2 007 undated and production held. All original claims fixes, viewer review and script-lock gates remain.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3481 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-17T07:15Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-17T07:15Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Recheck floating dry docks search demand at the next weekly research before script lock or voice-over",
+      "kind": "review",
+      "recheck_of": "J3481",
+      "due": "2026-12-14T18:00:00+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6251",
+      "title": "Verify condition for J5926",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5926: NOT MET (J6228 recheck, 17 Dec 01:08Z): HOS PRs unchanged since 15 Dec - J5991 PR 1127 OPEN e6affff0, J5992 PR 1129 OPEN 986c2783, J5989 unified PR 1131 OPEN 1e0585b7 unmerged, J5998 review PR 1132 OPEN 84ace13b (FIX A-D). J5989 still blocked; FIX A-D not landed, no independent review of a fixed revision, no fresh elected-Chief acceptance, no single-row copy proof (per OWB jobs/reviews/J5989/CHIEF_DECISION_2026-12-15.md). J5926 stays STOPPED; nothing moved. Recheck after J5989 FIX A-D lands, is independently reviewed and Chief-accepted.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5926 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-17T07:15Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-17T07:15Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for corrected archive checks, independent verification and explicit restart approval",
+      "kind": "review",
+      "recheck_of": "J5926",
+      "mini_only": true,
+      "due": "2026-12-17T08:15:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
