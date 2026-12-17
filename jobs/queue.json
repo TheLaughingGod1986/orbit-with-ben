@@ -1,5 +1,5 @@
 {
-  "next_id": 6264,
+  "next_id": 6265,
   "jobs": [
     {
       "id": "J0001",
@@ -579331,6 +579331,36 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J6264",
+      "title": "WW2 014 Dambusters: Chief merge of PR #503 and J6256 upload release after J6263 independent check",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Elected Chief merge & upload-release decision for **WW2:014 Dambusters `v11`** (`J6256`, `ww2` PR #503 head `d304f6b63bb6100a621adbaccd8d80bf07d10cb9`, Ben watch OK `WW2-014` / `J5504` at `2026-12-17T09:22:08.248Z`, target Private scheduled slot `2026-12-19T17:00:00Z`), running immediately after `claudecode`'s independent non-producer check **`J6263`**.\n\n### Inputs\n- Codex's independent Chief ruling on `ww2/main`: `jobs/reviews/J6256/CHIEF_REVIEW.md` (WW2 PR #504 / `c13d79b2`) confirming single launch thumbnail Option A (`IT BOUNCED`, SHA-256 `79efa88e...`), exact brief title `\"Dambusters: How the Bouncing Bomb Worked\"`, and 8 required fixes.\n- Producer PR #503 (`gemini/J6256-ww2-014-package`, head `d304f6b63bb6100a621adbaccd8d80bf07d10cb9`, CI `check` green).\n- Independent non-producer verification from **`J6263`** (`claudecode`, `jobs/reviews/J6256/INDEPENDENT_CHECK_d304f6b6.md`).\n\n### Action\n1. Check `chief_relay.py status` to confirm elected Chief authority before any merge or hold release.\n2. Read `J6263`'s independent review PR and verify exact heads, green CI checks, and privacy/role-identity cleanliness.\n3. **If `J6263` recommends `PASS` on exact head `d304f6b6`:**\n   - Land `J6263`'s review PR and WW2 PR #503 (`d304f6b6`) onto `ww2/main` verbatim via local role-identity merge (never GitHub merge button/API; zero edits to the independent review or Codex ruling).\n   - Reopen **`J6256`** (`jobs.py reopen J6256 --agent <you> --note ... --git`), preserving Ben's `v11` watch approval and `4/5` progress, to run the fresh live FOH `publishAt` slot check and live Private upload of exact `v11` master (`e5e3d5d1...`) scheduled `2026-12-19T17:00:00Z` with Option A thumbnail (`79efa88e...`), `ww2_014_en-GB_v11.srt`, `--skip-comment`, readback, `UPLOADS.json` + `BREAKOUT_TESTS_2026-12.md` search-title tracking, and Studio finish + post-public pin + 48h read follow-ups.\n4. **If `J6263` recommends `FIX`:**\n   - Keep PR #503 unmerged, merge `J6263`'s review PR if clean, and reopen/route `J6256` with the exact remaining fixes before any merge or upload.\n5. Close this Chief job with `jobs.py done` and post the ruling on the studio thread. Zero unrelated holds touched; zero live YouTube mutations in this Chief merge job itself.\n",
+      "ref": "J6256; J6263; WW2 PR #503 (d304f6b6); WW2 PR #504 (CHIEF_REVIEW.md)",
+      "film": "014",
+      "stage": "upload",
+      "after": "J6263",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-17T10:31Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-17T10:31Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "After J6263 completes, verify independent check, merge WW2 PR #503 via role identity if PASS, and reopen J6256 for live Private upload",
+      "due": "2026-12-17T15:00:00Z",
+      "kind": "chief",
+      "plain": "Merge the verified Dambusters upload package and release the Private upload"
     }
   ],
   "focus": [
