@@ -112,7 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6268 | mini | blocked | gemini | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): post and pin comment once Public (Sat 19 Dec 17:00Z) |  |
 | J6269 | mini | blocked | gemini | – | 014 upload · studio · Field Order History analytics read -wX7mzNM4DY 48h |  |
 | J6282 | mini | claimed | gemini | 2026-12-17T16:49Z | 014 upload · for gemini · studio · FOH 014 Dambusters: set the breakout test title before it airs |  |
-| J6283 | mini | claimed | claudecode | 2026-12-17T16:50Z | 013 picture · review · HOS 013: list what picture is still missing and queue the next steps |  |
+| J6283 | mini | blocked | claudecode | – | 013 picture · review · HOS 013: list what picture is still missing and queue the next steps |  |
 | J6285 | any | open | – | – | 013 picture · chief · HOS 013: Chief rulings on retake-8 rows 10, 58, 61, 64, 65 (merge PR #1075) and row 64 fix route | J6283 |
 | J6286 | mini | open (after J6285) | – | – | 013 picture · assembly · HOS 013 row 64: build the free Route A plate (clean 3.2 s of take 2 + public-domain Spencer portrait) | J6283 |
 | J6287 | mini | open (after J6286) | – | – | 013 picture · qa · HOS 013 row 64: independent review of the Route A plate (J6286) | J6283 |

@@ -581139,13 +581139,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-17T14:50Z",
-      "eta": "2026-12-17T16:50Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-17T14:46Z",
-      "result": "",
+      "result": "parked for Chief: merge HOS PR #1205 (jobs/reviews/J6283/PICTURE_INVENTORY.md; CI tests pending at park, no-media/no-desk-close pass). 61/66 plates KEEP; open rows 10, 58, 61, 65 (J5884 no fault/Chief call, PR #1075 unmerged) and 64 (take 2 HARD FAIL 3.21-4.96 s). Queued J6285 Chief rulings + row 64 route (A: free clean 0-3.20 s + PD Spencer still; B: one 24-cr take) -> J6286 build -> J6287 independent review -> J6288 records 66 KEEPs + cut v01 -> J6289 independent cut review. Ben watch by Mon 28 Dec reachable (22 Dec tight); no new air date. Desk #694 comment 7809998742. GBP 0, 0 credits.",
       "history": [
         {
           "at": "2026-12-17T14:46Z",
@@ -581176,6 +581176,11 @@
           "at": "2026-12-17T14:57Z",
           "by": "claudecode",
           "what": "step 5 of 5 done: Inventory in HOS PR #1205 (61/66 KEEP; rows 10,58,61,65 await Chief ruling; row 64 HARD FAIL, free Route A proposed). Queued J6285-J6289. Watch by 28 Dec reachable. Desk #694 comment 7809998742."
+        },
+        {
+          "at": "2026-12-17T14:57Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: merge HOS PR #1205 (jobs/reviews/J6283/PICTURE_INVENTORY.md; CI tests pending at park, no-media/no-desk-close pass). 61/66 plates KEEP; open rows 10, 58, 61, 65 (J5884 no fault/Chief call, PR #1075 unmerged) and 64 (take 2 HARD FAIL 3.21-4.96 s). Queued J6285 Chief rulings + row 64 route (A: free clean 0-3.20 s + PD Spencer still; B: one 24-cr take) -> J6286 build -> J6287 independent review -> J6288 records 66 KEEPs + cut v01 -> J6289 independent cut review. Ben watch by Mon 28 Dec reachable (22 Dec tight); no new air date. Desk #694 comment 7809998742. GBP 0, 0 credits."
         }
       ],
       "remaining_action": "Chief: merge HOS PR #1205 and rule J6285",
