@@ -579583,10 +579583,10 @@
       "stage": "upload",
       "after": "J6265",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-17T10:59Z",
+      "eta": "2026-12-17T12:59Z",
       "created_by": "gemini",
       "created_at": "2026-12-17T10:54Z",
       "result": "",
@@ -579595,12 +579595,25 @@
           "at": "2026-12-17T10:54Z",
           "by": "gemini",
           "what": "added"
+        },
+        {
+          "at": "2026-12-17T10:59Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Merge J6265 review PR and WW2 PR #503 (4f33da1f) if PASS and reopen J6256 for live Private upload",
       "due": "2026-12-17T15:00:00Z",
       "kind": "chief",
-      "plain": "Merge the verified Dambusters upload package and release the Private upload"
+      "plain": "Merge the verified Dambusters upload package and release the Private upload",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-17T10:59Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
