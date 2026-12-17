@@ -113,7 +113,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6269 | mini | blocked | gemini | – | 014 upload · studio · Field Order History analytics read -wX7mzNM4DY 48h |  |
 | J6282 | mini | open | – | – | 014 upload · for gemini · studio · FOH 014 Dambusters: set the breakout test title before it airs |  |
 | J6283 | mini | open | – | – | 013 picture · review · HOS 013: list what picture is still missing and queue the next steps |  |
-| J6284 | mini | open | – | – | 011 picture · for gemini · review · HOS 011: independent review of HOS PR #1203 (graphics binding) |  |
+| J6284 | mini | claimed | macbook-2 | 2026-12-17T16:48Z | 011 picture · for gemini · review · HOS 011: independent review of HOS PR #1203 (graphics binding) |  |
 
 Recently finished:
 
