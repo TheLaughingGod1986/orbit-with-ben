@@ -1,5 +1,5 @@
 {
-  "next_id": 6291,
+  "next_id": 6292,
   "jobs": [
     {
       "id": "J0001",
@@ -581760,6 +581760,11 @@
           "at": "2026-12-17T16:18Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-17T20:00:00Z"
+        },
+        {
+          "at": "2026-12-17T16:20Z",
+          "by": "relay",
+          "what": "condition verification queued: J6291"
         }
       ],
       "remaining_action": "Hold J6289 for non-producer reviewer (not gemini or claudecode); at 20:00Z elected Chief decides v02 gate-fix path vs wait for codex",
@@ -581785,7 +581790,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Non-producer reviewer required for HOS 013 cut v01 (J6288 / HOS PR #1210): both gemini (built _assemble_cut_v01.py, synth score, SFX, rendered hos_013_cut_v01.mp4 sha 2ca6c4e6) and claudecode (PR #1209 66/66 KEEP manifest, PR #1210 framing.offset fix and gate pack) co-produced J6288 and must recuse. Non-producer Mini reviewers are currently down (codex limit until 2026-12-21T23:05Z; cursor weekly limit 7d). Recheck at 2026-12-17T20:00Z after Claude cloud returns (19:41Z) so elected Chief can also decide whether to queue a v02 fix for the 4 logged gate FAILs on PR #1210 before codex resets.",
-        "check_at": "2026-12-17T20:00:00Z"
+        "check_at": "2026-12-17T17:20:11+00:00",
+        "recheck_task": "J6291"
       }
     },
     {
@@ -581866,6 +581872,37 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J6291",
+      "title": "Verify condition for J6289",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6289: Non-producer reviewer required for HOS 013 cut v01 (J6288 / HOS PR #1210): both gemini (built _assemble_cut_v01.py, synth score, SFX, rendered hos_013_cut_v01.mp4 sha 2ca6c4e6) and claudecode (PR #1209 66/66 KEEP manifest, PR #1210 framing.offset fix and gate pack) co-produced J6288 and must recuse. Non-producer Mini reviewers are currently down (codex limit until 2026-12-21T23:05Z; cursor weekly limit 7d). Recheck at 2026-12-17T20:00Z after Claude cloud returns (19:41Z) so elected Chief can also decide whether to queue a v02 fix for the 4 logged gate FAILs on PR #1210 before codex resets.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6289 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-17T16:20Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-17T16:20Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Hold J6289 for non-producer reviewer (not gemini or claudecode); at 20:00Z elected Chief decides v02 gate-fix path vs wait for codex",
+      "kind": "review",
+      "recheck_of": "J6289",
+      "due": "2026-12-17T17:20:11+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
