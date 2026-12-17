@@ -578445,13 +578445,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "macbook-2",
       "since": "2026-12-17T07:44Z",
-      "eta": "2026-12-17T09:44Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-17T07:43Z",
-      "result": "",
+      "result": "Required Chief evidence unavailable: jobs/reviews/HOS011_GRAPHICS_DESK_2026-12-17/REVIEW.md and BINDING_PROBE.json absent locally; git fetch origin codex/hos011-graphics-desk-20261217 reports remote ref not found; ls-remote confirms branch absent. Publish exact evidence and requeue. No media or bindings changed; both checkouts remain main.",
       "history": [
         {
           "at": "2026-12-17T07:43Z",
@@ -578467,6 +578467,11 @@
           "at": "2026-12-17T07:46Z",
           "by": "macbook-2",
           "what": "step 1 of 3 done"
+        },
+        {
+          "at": "2026-12-17T07:47Z",
+          "by": "macbook-2",
+          "what": "blocked: Required Chief evidence unavailable: jobs/reviews/HOS011_GRAPHICS_DESK_2026-12-17/REVIEW.md and BINDING_PROBE.json absent locally; git fetch origin codex/hos011-graphics-desk-20261217 reports remote ref not found; ls-remote confirms branch absent. Publish exact evidence and requeue. No media or bindings changed; both checkouts remain main."
         }
       ],
       "remaining_action": "Locate unpublished Chief binding evidence; named branch unavailable",
@@ -578482,6 +578487,11 @@
           "Repair and verify",
           "Open review PR"
         ]
+      },
+      "hold": {
+        "type": "input",
+        "condition": "Required Chief evidence unavailable: jobs/reviews/HOS011_GRAPHICS_DESK_2026-12-17/REVIEW.md and BINDING_PROBE.json absent locally; git fetch origin codex/hos011-graphics-desk-20261217 reports remote ref not found; ls-remote confirms branch absent. Publish exact evidence and requeue. No media or bindings changed; both checkouts remain main.",
+        "check_at": "2026-12-17T13:47:31+00:00"
       }
     }
   ],
