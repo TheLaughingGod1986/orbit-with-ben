@@ -1,5 +1,5 @@
 {
-  "next_id": 6253,
+  "next_id": 6255,
   "jobs": [
     {
       "id": "J0001",
@@ -228584,6 +228584,11 @@
           "at": "2026-12-16T15:17Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-17T09:00:00Z"
+        },
+        {
+          "at": "2026-12-17T09:04Z",
+          "by": "relay",
+          "what": "condition verification queued: J6253"
         }
       ],
       "remaining_action": "Decide Chief disposition of unpublished reconciliation note in local commit 83f0d2ff5a (9YeKm3e2xto.json already cleaned in 046eb825c0), track Ben sending HOS SUPPORT_REQUEST.md, and wait for J3012/J3962 studio move before Orbit history stage 6",
@@ -228614,10 +228619,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (J6156, claudecode, 16 Dec 15:2xZ): (1) local commit 83f0d2ff5a is still only on local branch codex/j2537-closeout-20261212 (git branch -a --contains shows no remote; ls-remote has no j2537 ref; jobs/reviews/J2537/ absent on main bf45a51c60); no Chief publication disposition in queue history, thread or main commits since 09:05Z. (2) HOS PR #1059 merged; cloud-ack J5741 still open; HOS J3532 SUPPORT_REQUEST.md still Ben's to send. (3) Orbit stage 6 still waits on studio move: J3012 and J3962 still blocked, both holds now dated 23 Dec (daily studio_split dry run stopped after 11 Dec, streak 0 of 7). All prior Ben rewrite approvals remain valid.",
-        "check_at": "2026-12-17T09:00:00Z",
+        "check_at": "2026-12-17T10:04:00+00:00",
         "last_recheck": "J6156",
         "checked_at": "2026-12-16T15:17:05+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6253"
       }
     },
     {
@@ -382582,6 +382588,11 @@
           "at": "2026-12-14T09:02Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-17T09:00:00Z"
+        },
+        {
+          "at": "2026-12-17T09:04Z",
+          "by": "relay",
+          "what": "condition verification queued: J6254"
         }
       ],
       "remaining_action": "Independent Chief permanent-quarantine/reconciliation ruling on iyvWYFP_ETA 23 Nov anomaly and channel watch-minute gaps (unchanged across 4 reads: 1, 3, 7, 10 Dec; next input check 2026-12-14 09:00Z)",
@@ -382618,10 +382629,11 @@
       "hold": {
         "type": "input",
         "condition": "Observed 2026-12-14 09:05Z (J5868, Mini read-only YTA API, data populated through 2026-12-11): iyvWYFP_ETA 23 Nov anomaly persists unchanged - single day 2026-11-23 = 5v / 1 engaged / 9m / 583s AVD / 2,242.75% APV; lifetime 2026-11-01..12-13 = 1,080v / 442 engaged / 147m / 17s / 67.49% APV (one new view on 11 Dec: 1v / 0m / 5s). Channel 23 Nov = 61v / 20 eng / 16m vs per-video sum 13m (3m gap, 0 view gap). Channel total vs daily-sum vs per-video watch-minute gaps persist with 0 view and 0 engaged-view gap: last7 (12-06..12-12) 425 / 422 / 416m on 2,737v; last28 (11-15..12-12) 1,784 / 1,769 / 1,760m on 11,554v. Across 5 reads over 14 days (1, 3, 7, 10, 14 Dec) settled 23 Nov figures have not moved; un-quarantine or closeout needs an independent Chief reconciliation ruling (J4276 kept the quarantine but did not rule on reconciliation). Quarantine intact; no rule promotion; GBP0 spend.",
-        "check_at": "2026-12-17T09:00:00Z",
+        "check_at": "2026-12-17T10:04:00+00:00",
         "last_recheck": "J5868",
         "checked_at": "2026-12-14T09:02:03+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6254"
       }
     },
     {
@@ -569158,13 +569170,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-16T09:14Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-16T09:14Z",
-      "result": "Waiting for: Daily Orbit With Ben viewer comments check scheduled for 09:00 London on Thu 17 Dec 2026 (Wed 16 Dec check already completed in J6026)",
+      "result": "",
       "history": [
         {
           "at": "2026-12-16T09:14Z",
@@ -569185,26 +569197,17 @@
           "at": "2026-12-16T09:15Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-17T09:00:00Z"
+        },
+        {
+          "at": "2026-12-17T09:04Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-17T09:00:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Reply to new viewer comments on Orbit With Ben (daily)",
       "due": "2026-12-17T20:00:00Z",
       "kind": "studio",
-      "plain": "Read new Orbit viewer comments and reply to simple questions and thanks",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-16T09:14Z",
-        "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "Daily Orbit With Ben viewer comments check scheduled for 09:00 London on Thu 17 Dec 2026 (Wed 16 Dec check already completed in J6026)",
-        "check_at": "2026-12-17T09:00:00Z",
-        "release": "auto"
-      }
+      "plain": "Read new Orbit viewer comments and reply to simple questions and thanks"
     },
     {
       "id": "J6139",
@@ -578493,6 +578496,68 @@
         "condition": "Required Chief evidence unavailable: jobs/reviews/HOS011_GRAPHICS_DESK_2026-12-17/REVIEW.md and BINDING_PROBE.json absent locally; git fetch origin codex/hos011-graphics-desk-20261217 reports remote ref not found; ls-remote confirms branch absent. Publish exact evidence and requeue. No media or bindings changed; both checkouts remain main.",
         "check_at": "2026-12-17T13:47:31+00:00"
       }
+    },
+    {
+      "id": "J6253",
+      "title": "Verify condition for J2537",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J2537: NOT MET (J6156, claudecode, 16 Dec 15:2xZ): (1) local commit 83f0d2ff5a is still only on local branch codex/j2537-closeout-20261212 (git branch -a --contains shows no remote; ls-remote has no j2537 ref; jobs/reviews/J2537/ absent on main bf45a51c60); no Chief publication disposition in queue history, thread or main commits since 09:05Z. (2) HOS PR #1059 merged; cloud-ack J5741 still open; HOS J3532 SUPPORT_REQUEST.md still Ben's to send. (3) Orbit stage 6 still waits on studio move: J3012 and J3962 still blocked, both holds now dated 23 Dec (daily studio_split dry run stopped after 11 Dec, streak 0 of 7). All prior Ben rewrite approvals remain valid.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J2537 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-17T09:04Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-17T09:04Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Decide Chief disposition of unpublished reconciliation note in local commit 83f0d2ff5a (9YeKm3e2xto.json already cleaned in 046eb825c0), track Ben sending HOS SUP",
+      "kind": "review",
+      "recheck_of": "J2537",
+      "due": "2026-11-18T18:00:00+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6254",
+      "title": "Verify condition for J4089",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4089: Observed 2026-12-14 09:05Z (J5868, Mini read-only YTA API, data populated through 2026-12-11): iyvWYFP_ETA 23 Nov anomaly persists unchanged - single day 2026-11-23 = 5v / 1 engaged / 9m / 583s AVD / 2,242.75% APV; lifetime 2026-11-01..12-13 = 1,080v / 442 engaged / 147m / 17s / 67.49% APV (one new view on 11 Dec: 1v / 0m / 5s). Channel 23 Nov = 61v / 20 eng / 16m vs per-video sum 13m (3m gap, 0 view gap). Channel total vs daily-sum vs per-video watch-minute gaps persist with 0 view and 0 engaged-view gap: last7 (12-06..12-12) 425 / 422 / 416m on 2,737v; last28 (11-15..12-12) 1,784 / 1,769 / 1,760m on 11,554v. Across 5 reads over 14 days (1, 3, 7, 10, 14 Dec) settled 23 Nov figures have not moved; un-quarantine or closeout needs an independent Chief reconciliation ruling (J4276 kept the quarantine but did not rule on reconciliation). Quarantine intact; no rule promotion; GBP0 spend.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4089 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-17T09:04Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-17T09:04Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Independent Chief permanent-quarantine/reconciliation ruling on iyvWYFP_ETA 23 Nov anomaly and channel watch-minute gaps (unchanged across 4 reads: 1, 3, 7, 10 De",
+      "kind": "review",
+      "recheck_of": "J4089",
+      "due": "2026-12-01T09:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
