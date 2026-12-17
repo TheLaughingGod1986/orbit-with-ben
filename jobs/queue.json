@@ -581517,9 +581517,14 @@
           "at": "2026-12-17T15:00Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T15:01Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Non-gemini Chief decision and merge (or third-party hold) for HOS PR #1203 (6535319bdd9f), then close J6252 and supersede #1033/#1069",
+      "remaining_action": "Read J6252 hold and J6284 review state",
       "kind": "review",
       "recheck_of": "J6252",
       "due": "2026-12-17T15:57:46+00:00",
@@ -581535,10 +581540,13 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-17T15:00Z",
+        "at": "2026-12-17T15:01Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J6252 + J6284",
+          "Check review result",
+          "Record recheck + finish"
+        ]
       }
     }
   ],
