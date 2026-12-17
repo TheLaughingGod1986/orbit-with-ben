@@ -576998,19 +576998,29 @@
           "at": "2026-12-17T05:32Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T05:33Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Write corrected picture boards, timed teaching overlays and a complete cost plan",
+      "remaining_action": "Inspecting HOS 137 PR #1189, locked script, VO word files, and channel rules",
       "due": "2026-12-21T18:00:00Z",
       "kind": "review",
       "plain": "Fixing the picture timing and cost plan for Accidental Inventions and its two Shorts",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-17T05:28Z",
-        "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "of": 5,
+        "at": "2026-12-17T05:33Z",
+        "by": "gemini",
+        "plan": [
+          "Audit PR #1189, script, audio, and rules",
+          "Design overlay timeline and resolve drift",
+          "Write unique v03 prompts and Shorts timing",
+          "Build full asset manifest, budget, and timing audit",
+          "Verify checks, open HOS PR, and report"
+        ]
       },
       "rerouted_from": {
         "needs": "any",
@@ -577019,7 +577029,10 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true
+      "open_claim": true,
+      "taskKeys": [
+        "HOS:137"
+      ]
     },
     {
       "id": "J6236",
