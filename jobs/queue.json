@@ -478420,7 +478420,7 @@
       "stage": "upload",
       "after": "J5091",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "open",
       "by": "",
       "since": "",
       "eta": "",
@@ -478452,18 +478452,17 @@
           "at": "2026-12-10T19:48Z",
           "by": "claude",
           "what": "Date correction (Chief, claude, 10 Dec): Stuka YR4Hbvg5-iw moved to Tue 15 Dec 2026 17:00Z (J5185). The brief's dates are from the old 12 Dec slot. Read the 48 hours that start at the real go-public: Analytics period 2026-12-15 through 2026-12-16 Pacific; read at or after 2026-12-17T17:05Z. Everything else in the brief stands. J5380's kickstart bar uses this read."
+        },
+        {
+          "at": "2026-12-17T17:11Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-17T17:10:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Wait until 2026-12-17T17:05Z, then collect and import YR4Hbvg5-iw 48h analytics for Pacific 2026-12-15..2026-12-16",
       "due": "2026-12-17T17:05:00Z",
       "kind": "studio",
-      "plain": "Read how Ju 87 Stuka: How Auto Pull-Out Beat 6-G Blackouts performed in its first two days",
-      "hold": {
-        "type": "date",
-        "condition": "Stuka's first 48 hours (Pacific 15-16 Dec) have closed and Studio has reported them (2026-12-17T17:10:00Z)",
-        "check_at": "2026-12-17T17:10:00Z",
-        "release": "auto"
-      }
+      "plain": "Read how Ju 87 Stuka: How Auto Pull-Out Beat 6-G Blackouts performed in its first two days"
     },
     {
       "id": "J5093",
