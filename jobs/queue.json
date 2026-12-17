@@ -581160,20 +581160,30 @@
           "at": "2026-12-17T14:48Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T14:49Z",
+          "by": "macbook-2",
+          "what": "step 1 of 5 done"
         }
       ],
-      "remaining_action": "Review HOS PR #1203's loader, preserved set and cue schedule against the J6252 brief, and write KEEP or FIX",
+      "remaining_action": "Inspect PR #1203 diff, commits, and Chief evidence",
       "due": "2026-12-18T12:00:00Z",
       "for": "gemini",
       "kind": "review",
       "plain": "Double-checking the repaired graphics hook-up for the History of Science anaesthesia film",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-17T14:48Z",
+        "step": 1,
+        "of": 5,
+        "at": "2026-12-17T14:49Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect PR #1203 & diff",
+          "Run all three test suites",
+          "Re-hash 26 NAS files",
+          "Verify scope, holds & privacy",
+          "Write REVIEW.md, PR & thread post"
+        ]
       }
     }
   ],
