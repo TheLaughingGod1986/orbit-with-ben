@@ -112,6 +112,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6306 | mini | open | – | – | HOS:013 thumbs · for claudecode · review · Packaging panel (claudecode): HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) | J6304 |
 | J6307 | mini | open | – | – | HOS:013 thumbs · for cursor · review · Packaging panel (cursor): HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) | J6304 |
 | J6308 | any | open (after J6306) | – | – | HOS:013 thumbs · chief · Packaging panel decision: HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) | J6304 |
+| J6309 | mini | open | – | – | review · Verify condition for J6252 |  |
 
 Recently finished:
 

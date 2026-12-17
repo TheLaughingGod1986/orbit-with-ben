@@ -1,5 +1,5 @@
 {
-  "next_id": 6309,
+  "next_id": 6310,
   "jobs": [
     {
       "id": "J0001",
@@ -578999,6 +578999,11 @@
           "at": "2026-12-17T15:27Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-17T21:07Z",
+          "by": "relay",
+          "what": "condition verification queued: J6309"
         }
       ],
       "remaining_action": "Non-gemini Chief decision and merge (or third-party hold) for HOS PR #1203 (6535319bdd9f), then close J6252 and supersede #1033/#1069",
@@ -579024,10 +579029,11 @@
       "hold": {
         "type": "input",
         "condition": "MET (J6290, 17 Dec 15:1xZ): independent non-producer review J6284 done by macbook-2 (Gemini 4 Neon) = KEEP (integration only), HOS PR #1204 head 577dcee1, CI green; PR #1203 head 6535319b still OPEN, CI green; 4/4 J5842 hashes re-verified on studio-live. Chief to merge HOS #1203 + #1204, then: jobs.py done J6252 (or reopen J6252 --reason ...). Holds J5678/J5669/J4643/J4644/J6115 unchanged.",
-        "check_at": "2026-12-17T21:00:00Z",
+        "check_at": "2026-12-17T22:07:29+00:00",
         "last_recheck": "J6290",
         "checked_at": "2026-12-17T15:01:50+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6309"
       },
       "escalated_at": "2026-12-17T15:27Z"
     },
@@ -583426,6 +583432,37 @@
       ],
       "remaining_action": "Packaging panel decision: HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212)",
       "kind": "chief"
+    },
+    {
+      "id": "J6309",
+      "title": "Verify condition for J6252",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6252: MET (J6290, 17 Dec 15:1xZ): independent non-producer review J6284 done by macbook-2 (Gemini 4 Neon) = KEEP (integration only), HOS PR #1204 head 577dcee1, CI green; PR #1203 head 6535319b still OPEN, CI green; 4/4 J5842 hashes re-verified on studio-live. Chief to merge HOS #1203 + #1204, then: jobs.py done J6252 (or reopen J6252 --reason ...). Holds J5678/J5669/J4643/J4644/J6115 unchanged.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6252 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-17T21:07Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-17T21:07Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Non-gemini Chief decision and merge (or third-party hold) for HOS PR #1203 (6535319bdd9f), then close J6252 and supersede #1033/#1069",
+      "kind": "review",
+      "recheck_of": "J6252",
+      "due": "2026-12-17T22:07:29+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
