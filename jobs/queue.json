@@ -1,5 +1,5 @@
 {
-  "next_id": 6311,
+  "next_id": 6312,
   "jobs": [
     {
       "id": "J0001",
@@ -583690,6 +583690,35 @@
         "OWB:064",
         "OWB:028"
       ]
+    },
+    {
+      "id": "J6311",
+      "title": "OWB Gliese Oort Cloud Short (f17XCtUmN-g): update description line 1 to live long title (J6310)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "[Chief] Gemini elected acting-Chief ruling, 17 December 2026, J6310 (Fix 1). APPROVE ONLY this single bounded live description line-1 edit on OWB 028 Gliese Oort Cloud Short f17XCtUmN-g (\"What Happens When Gliese 710 Passes Through the Oort Cloud?\"). Audit PR #2073 reviewed at 020b9b3c0471ade7450570ddd7db9cfdf79aba3e and merged to main as c24afd38842cd4579858749a4edd5af8e72e6084. Note-only item on 7WOH8YGkPgU (pre-11 Dec description template) is NOT approved for edit (deliberately excluded in J5532, passed pre-air in J5525, and live inside its 48-hour format-test window). This brief authorises only the f17XCtUmN-g line-1 fix and reconciliation of editable local records; no science claim, audiovisual review, or film-stage PASS.\n\n1. Pre-check: authenticated YouTube Data API v3 must confirm BOTH f17XCtUmN-g and F-jImX5h7ws read privacyStatus=public on Orbit With Ben (UC_esArsDKd3GJvOkeO0DUog), and F-jImX5h7ws's exact live title is \"What Happens When a Star Enters Our Solar System?\". If F-jImX5h7ws's live title differs, stop and return both versions to Chief rather than writing a mismatch.\n\n2. Studio reload (AGENTS.md lesson 8): use the Studio specialist lane (Gemini first). Take desk-lock studio (or studio-9223 if HOS 9222 holds studio) and reuse the Orbit Studio tab on CDP 9223 via cdp_tabs.reuse_page. Hard-reload https://studio.youtube.com/video/f17XCtUmN-g/edit. Never open or play any public watch page or Short. Read the live description and all protected fields (Related video F-jImX5h7ws, title, tags, cover, captions, language, audience madeForKids=false, altered-content disclosure, privacy public).\n\n3. Exact approved edit:\n   - Expected live description before: 1,566 chars / 1,575 bytes, SHA-256 c2ce8327e6167be03d8f5a45dcad4593e6a4a23d9a9e5782d68492714fd5e8bf.\n   - Replace ONLY line 1:\n       Old: What Happens When a Star Passes Through Our Solar System?\n       New: What Happens When a Star Enters Our Solar System?\n   - Preserved tail (newline after line 1 through EOF, starting with https://www.youtube.com/watch?v=F-jImX5h7ws on line 2): 1,509 chars / 1,518 bytes, SHA-256 8cfbb0a2a9d364615efe85d5a080f8be1f16d59abe894419a046c377419cb4a3 (byte-identical).\n   - Expected live description after: 1,558 chars / 1,567 bytes, SHA-256 6645df7dcb7894d30bf8b6ba77007ef48fe01ba80d4bb489b09795978144f880.\n   - If already at the exact approved after state: verify and record an idempotent no-op.\n   - If live description differs from both approved before and after states (e.g. a hand edit by Ben): preserve the live edit, reconcile editable local records, and park for Chief with both versions — never overwrite.\n\n4. Protected fields and save route: preserve Related video (F-jImX5h7ws), title, tags, cover, captions, language, audience, disclosure, privacy, and Buffer. Do NOT touch 7WOH8YGkPgU or any other video. No spend, upload, or recut. If Studio #save raises Google's sensitive-action reauth modal, the existing repo YouTube Data API v3 description-update route on the Mini is authorised after the mandatory fresh Studio read, preserving the full live snippet except line 1 (J4864/J5023/J5548/J5939 precedent). Never bypass a real account login or 2FA challenge; on a genuine access failure, record a typed input hold naming the tested failure and retry within six hours.\n\n5. Verification and records: hard-reload Studio and read back via YouTube Data API v3 after saving; prove the exact description delta and unchanged protected fields. Save sanitised before/after/result evidence and receipt in 05_Analytics/live_fixes/. In the same commit, reconcile editable local records: write a new DESCRIPTION_LIVE_<jobId>.txt snapshot alongside 02_Video-Projects/028_A-Star-Is-Coming-Toward-Us/10_Shorts/lift_oort_marbles/11_Upload-Package/ (leave PACKAGE_MANIFEST.json, PACKAGE_UPLOAD_RESULT_2026-10-26T09-54-38-710Z.json, and J0968_READBACK.json untouched per Never list), update 00_Brand/Channel-Setup/social/UPLOADS.json (f17XCtUmN-g live privacy/description metadata only; never alter media sha256, file, thumb, registeredAt, or related* fields) and 02_Video-Projects/028_A-Star-Is-Coming-Toward-Us/status.json (regenerating STATUS.md). Report on the studio thread and open a worker PR for Chief merge.\n",
+      "ref": "J6310",
+      "film": "",
+      "stage": "",
+      "after": "J6310",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-17T21:43Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-17T21:43Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Reload f17XCtUmN-g in Orbit Studio (CDP 9223), replace line 1 only with 'What Happens When a Star Enters Our Solar System?', verify via Studio + API, and open a worker PR",
+      "kind": "studio",
+      "plain": "Update line 1 of the Gliese Oort Cloud Short description to match the live long title"
     }
   ],
   "focus": [
