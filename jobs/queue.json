@@ -567111,9 +567111,14 @@
           "at": "2026-12-17T19:06Z",
           "by": "gemini",
           "what": "step 2 of 6 done: Rights-checked pure US-gov/NASA public-domain plates: PIA00343 (NASA/JPL/USGS, Voyager 2 Jupiter) and PIA26276 (NASA/JPL-Caltech, Spitzer Andromeda); zero third-party credits"
+        },
+        {
+          "at": "2026-12-17T19:11Z",
+          "by": "gemini",
+          "what": "step 4 of 6 done: Built and visually verified both v02 candidates: 020 Jupiter (PIA00343, GALILEO'S LAST MINUTES + in-house probe-under-parachute, sat=136.7, nb=6% PASS) and 019 Andromeda (PIA26276, Earth horizon + NIGHT SKY REWRITES, sat=180.4, nb=7% PASS)"
         }
       ],
-      "remaining_action": "Building Jupiter 020 v02 thumbnail and testing 168 px readability and grade",
+      "remaining_action": "Copying verified v02 deliverables and 168 px sheets to NAS J6108_v02 folders and verifying SHA-256",
       "for": "gemini",
       "kind": "thumb",
       "plain": "Rebuild the two rejected thumbnail challengers for Jupiter and Andromeda, no spend",
@@ -567126,9 +567131,9 @@
       },
       "model": "gemini-agy",
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 6,
-        "at": "2026-12-17T19:06Z",
+        "at": "2026-12-17T19:11Z",
         "by": "gemini",
         "plan": [
           "Inspect rules, v01 files, live As, and plates",
@@ -567138,7 +567143,7 @@
           "Generate 168 px sheets and verify gates",
           "Commit provenance, ledger rows, and open PR"
         ],
-        "note": "Rights-checked pure US-gov/NASA public-domain plates: PIA00343 (NASA/JPL/USGS, Voyager 2 Jupiter) and PIA26276 (NASA/JPL"
+        "note": "Built and visually verified both v02 candidates: 020 Jupiter (PIA00343, GALILEO'S LAST MINUTES + in-house probe-under-pa"
       },
       "taskKeys": [
         "OWB:020",
