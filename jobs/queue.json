@@ -573806,21 +573806,34 @@
           "at": "2026-12-17T00:46Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T00:48Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J6196; inspecting J6195 stopped execution evidence, J6203 revocation, J6224 ruling, and local/NAS/ledger state."
         }
       ],
-      "remaining_action": "Compare the actual still with both character benchmarks and all six picture criteria",
+      "remaining_action": "Verify J6195 execution records, revocation status, filesystem/NAS outputs and shared ledger state",
       "for": "gemini",
       "kind": "review",
       "plain": "Check the new anesthesia picture against the accepted characters",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-17T00:46Z",
+        "of": 4,
+        "at": "2026-12-17T00:48Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify J6195 outcome, producer, revocation and filesystem/ledger state",
+          "Check benchmark files, attribution/accounting records and J6180/J6112 criteria",
+          "Write independent J6196 review report and run HOS repository checks",
+          "Publish review PR and hand off recommendation to non-producer Chief J6197"
+        ],
+        "note": "Claimed J6196; inspecting J6195 stopped execution evidence, J6203 revocation, J6224 ruling, and local/NAS/ledger state."
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J6197",
