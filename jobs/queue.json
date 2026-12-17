@@ -575088,13 +575088,13 @@
       "stage": "picture",
       "after": "J6213",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-16T23:46Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-16T23:03Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J6214-decision codex/J6214-decision",
+      "result": "",
       "history": [
         {
           "at": "2026-12-16T23:03Z",
@@ -575135,34 +575135,19 @@
           "at": "2026-12-16T23:57Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-17T06:00:00Z"
+        },
+        {
+          "at": "2026-12-17T00:03Z",
+          "by": "codex",
+          "what": "reopened: Publication hold verified satisfied: PR 1180 MERGED at 4d6010ef095a6fc6378af077aae61461a1038f33, reviewed decision 57b817d948 on main. J6221 Chief review upheld the complete deliverable. Reopen solely to complete this decision task; J6195/J6115 execution holds remain."
         }
       ],
       "remaining_action": "Publish the completed decision through Claude Code privacy review",
       "kind": "chief",
       "plain": "Chief decides on the fail-closed v05 guard after its independent review",
-      "progress": {
-        "step": 3,
-        "of": 3,
-        "at": "2026-12-16T23:49Z",
-        "by": "codex",
-        "plan": [
-          "Read independent findings",
-          "Decide acceptance and binding",
-          "Record decision and follow-up"
-        ],
-        "note": "Decision committed 57b817d9; FIX upheld, no binding or execution, correction J6219 queued. Push rejected; mandated publi"
-      },
       "taskKeys": [
         "HOS:011"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "MET for publication: branch codex/J6214-decision pushed at 57b817d948497f05511c036b739d695ae0209d38 and HOS PR #1180 is OPEN at that exact head, MERGEABLE (J6221 privacy review clean). Remaining: Chief merges PR #1180 at that head, then reopens/completes J6214 (chief kind, worker cannot reopen).",
-        "check_at": "2026-12-17T06:00:00Z",
-        "last_recheck": "J6220",
-        "checked_at": "2026-12-16T23:57:39+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J6215",
