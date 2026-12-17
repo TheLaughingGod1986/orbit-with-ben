@@ -567074,10 +567074,10 @@
       "stage": "thumbs",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-17T19:00Z",
+      "eta": "2026-12-17T21:00Z",
       "created_by": "claudecode",
       "created_at": "2026-12-16T05:47Z",
       "result": "",
@@ -567091,6 +567091,11 @@
           "at": "2026-12-17T18:57Z",
           "by": "gemini",
           "what": "rerouted to gemini on gemini-agy: Chief (gemini): codex is out of usage until 21 Dec; rerouted to lane 2 of kind=thumb (gemini / gemini-agy), satisfying DECISION_J6103.md (maker not claudecode). Original brief, zero-spend, licence and independent-review (J6109) rules unchanged."
+        },
+        {
+          "at": "2026-12-17T19:00Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "J6103: v02 rebuild of Jupiter and Andromeda thumbnail Bs",
@@ -567104,7 +567109,15 @@
         "status": "open",
         "by": ""
       },
-      "model": "gemini-agy"
+      "model": "gemini-agy",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-17T19:00Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6109",
