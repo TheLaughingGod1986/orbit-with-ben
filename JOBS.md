@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6137 | mini | blocked | codex | – | 005 upload · studio · FOH 005: dated reach and referral reassessment on 19 December | J6131,J5235,7765009145 |
 | J6138 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6160 | mini | blocked | claudecode | – | 011 picture · assembly · HOS 011: prepare isolated J6158-S1 successor offline |  |
-| J6196 | mini | open (after J6195) | – | – | 011 picture · for gemini · review · HOS 011 J6158-S1 independent different-family image review |  |
+| J6196 | mini | claimed | gemini | 2026-12-17T02:46Z | 011 picture · for gemini · review · HOS 011 J6158-S1 independent different-family image review |  |
 | J6197 | mini | open (after J6196) | – | – | 011 picture · chief · HOS 011 J6158-S1 separate non-producer Chief image acceptance |  |
 | J6211 | mini | open (after J5436) | – | – | listing · FOH plan part two: put one title formula on the next six films |  |
 | J6212 | any | blocked | – | – | review · FOH plan part two: read the six formula films and report to Ben |  |
