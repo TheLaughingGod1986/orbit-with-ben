@@ -583840,9 +583840,14 @@
           "at": "2026-12-17T22:08Z",
           "by": "claudecode",
           "what": "step 1 of 2 done: Cursor NOT usable: relay log shows real agent runs at 22:01:52Z (claude-opus-5-5) and 22:02:52Z (grok-4.7) after the 21:57:15Z reset, both 'Weekly usage limit reached'; relay marks cursor down until 2026-12-24T22:02:52Z"
+        },
+        {
+          "at": "2026-12-17T22:09Z",
+          "by": "claudecode",
+          "what": "step 2 of 2 done: J6307 hold extended to 2026-12-18T21:06:00Z (last_recheck J6312)"
         }
       ],
-      "remaining_action": "Extend J6307 hold to 2026-12-18T21:06Z",
+      "remaining_action": "Done",
       "kind": "review",
       "recheck_of": "J6307",
       "due": "2026-12-17T23:05:08+00:00",
@@ -583856,15 +583861,15 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 2,
-        "at": "2026-12-17T22:08Z",
+        "at": "2026-12-17T22:09Z",
         "by": "claudecode",
         "plan": [
           "Check if Cursor is usable",
           "Record hold on J6307"
         ],
-        "note": "Cursor NOT usable: relay log shows real agent runs at 22:01:52Z (claude-opus-5-5) and 22:02:52Z (grok-4.7) after the 21:"
+        "note": "J6307 hold extended to 2026-12-18T21:06:00Z (last_recheck J6312)"
       },
       "taskKeys": [
         "HOS:013"
