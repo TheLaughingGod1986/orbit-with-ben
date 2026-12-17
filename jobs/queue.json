@@ -579336,21 +579336,33 @@
           "at": "2026-12-17T10:37Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T10:38Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Independently verify WW2 PR #503 (head d304f6b6) against all 8 Codex CHIEF_REVIEW.md items and open review PR with PASS or FIX recommendation",
+      "remaining_action": "Reading Codex's Chief ruling and PR #503 diff",
       "due": "2026-12-17T13:00:00Z",
       "for": "claudecode",
       "kind": "review",
       "plain": "Independently check the corrected Dambusters upload package before merging and uploading",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-17T10:31Z",
-        "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "of": 4,
+        "at": "2026-12-17T10:38Z",
+        "by": "claudecode",
+        "plan": [
+          "Read Chief ruling + PR diff",
+          "Check the 8 points",
+          "Run pr_checks + merge test",
+          "Write review PR"
+        ]
+      },
+      "taskKeys": [
+        "WW2:014"
+      ]
     },
     {
       "id": "J6264",
