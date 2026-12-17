@@ -113,7 +113,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6269 | mini | blocked | gemini | – | 014 upload · studio · Field Order History analytics read -wX7mzNM4DY 48h |  |
 | J6282 | mini | claimed | gemini | 2026-12-17T16:49Z | 014 upload · for gemini · studio · FOH 014 Dambusters: set the breakout test title before it airs |  |
 | J6283 | mini | claimed | claudecode | 2026-12-17T16:50Z | 013 picture · review · HOS 013: list what picture is still missing and queue the next steps |  |
-| J6284 | mini | claimed | macbook-2 | 2026-12-17T16:48Z | 011 picture · for gemini · review · HOS 011: independent review of HOS PR #1203 (graphics binding) |  |
 | J6285 | any | open | – | – | 013 picture · chief · HOS 013: Chief rulings on retake-8 rows 10, 58, 61, 64, 65 (merge PR #1075) and row 64 fix route | J6283 |
 | J6286 | mini | open (after J6285) | – | – | 013 picture · assembly · HOS 013 row 64: build the free Route A plate (clean 3.2 s of take 2 + public-domain Spencer portrait) | J6283 |
 | J6287 | mini | open (after J6286) | – | – | 013 picture · qa · HOS 013 row 64: independent review of the Route A plate (J6286) | J6283 |
@@ -122,6 +121,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 Recently finished:
 
+- J6284 done: HOS 011: independent review of HOS PR #1203 (graphics binding) (KEEP (integration only) — independent review of HOS PR #1203 (6535319b) in HOS PR #1204 (macbook/J6284, jobs/reviews/J6284/REVIEW.md). 26/26 NAS files independently re-hashed and ffprobed on studio-live (4 J5842 + 5 unchanged J5662 + 17 KEEP; 0 rejected J5841 hashes); tests OK (test_j6252_binding 8/8, test_j5842_qa_repairs 5/5, test_j5662_graphics_and_schedule 9/9); cues unchanged from v03 (0 overlaps); integration-only, no stage PASS, holds J5678/J5669/J4643/J4644/J6115 untouched, privacy & check_all.sh PASS. Parked for elected Chief to merge HOS PR #1203 and #1204 and close J6252. No spend.)
 - J6281 done: Verify condition for J6252 (Condition MET: the evidence for J6252 had been only in a Mini worktree. Pushed Codex commit 3868a2b17457 unchanged to HOS codex/hos011-graphics-desk-20261217 (REVIEW.md + BINDING_PROBE.json) and opened draft HOS PR #1202. Recorded wait J6252 --recheck J6281 as MET. Chief: jobs.py reopen J6252. No media, spend or YouTube change.)
 - J6280 done: J6240 follow-up: revise HOS 137 packaging DECISION.md per Chief FIX ruling (OWB PR #2066) (done)
 - J6279 done: Verify condition for J3537 (done)
@@ -131,4 +131,3 @@ Recently finished:
 - J6275 done: Verify condition for J6044 (NOT MET: no replacement P3:08b still accepted. J6195 stopped at preflight with no output; J6196 review FIX (HOS PR1185); J6197 Chief FIX / NO IMAGE ACCEPTANCE (HOS PR1187 merged 17 Dec 01:19Z). J6044 stays blocked, wait re-recorded (--recheck J6275), next check 2026-12-17T18:00Z. Read-only; all holds preserved.)
 - J6274 done: Verify condition for J6240 (done)
 - J6273 done: Verify condition for J4684 (Verified J4684 waiting condition remains unmet at 2026-12-17T11:47:59Z: read-only CDP Storage.getCookies (names only, no values) across profiles 9222, 9223, 9224 found no Facebook login cookie (c_user/xs; 9223 holds only datr and sb; 9222/9224 none; no other Chrome CDP ports listening) and no Ben confirmation on studio threads #1775/#2029 since 2026-12-14. Kept J4684 blocked and recorded wait --type input --recheck J6273 with next check 2026-12-20T11:50:00Z. No Meta page opened, no mutations, J4674 and broad switch-on holds preserved, £0 spend.)
-- J6272 done: Independent check of J6267 Studio-finish PR (WW2 PR #508, -wX7mzNM4DY) (PASS)
