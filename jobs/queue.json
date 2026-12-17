@@ -578875,9 +578875,14 @@
           "at": "2026-12-17T10:51Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-17T10:52Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Read J6263 PR #505 (82f44ee1) and J6264 Chief FIX ruling; verifying C30 -> R2/R10 and preparing clean worktree for 1-line Sources fix on PR #503"
         }
       ],
-      "remaining_action": "Inspecting WW2 rules, existing upload packages, and WW2 014 assets",
+      "remaining_action": "Applying J6263/J6264 1-line Sources attribution fix on WW2 PR #503 (DESCRIPTION_v01.txt + PACKAGE_MANIFEST.json)",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -578913,17 +578918,18 @@
       "for": "gemini",
       "model": "gemini-argon",
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-17T10:51Z",
+        "at": "2026-12-17T10:52Z",
         "by": "gemini",
         "plan": [
-          "Inspect WW2 014 assets, rules, and existing packages",
-          "Build 11_Upload-Package and custom thumbnail",
-          "Open and merge PR for WW2 014 listing package",
-          "Upload v11 Private scheduled for 2026-12-19T17:00Z via youtube:package",
-          "Read back YouTube state and update UPLOADS register and status.json"
-        ]
+          "Inspect WW2 014 v11 assets and build listing package",
+          "Apply Chief FIX items 1-8 on WW2 PR #503",
+          "Apply J6263/J6264 1-line Sources attribution fix on PR #503",
+          "Complete independent check and Chief merge of PR #503",
+          "Run live Private upload for 2026-12-19T17:00Z, readback, and UPLOADS register"
+        ],
+        "note": "Read J6263 PR #505 (82f44ee1) and J6264 Chief FIX ruling; verifying C30 -> R2/R10 and preparing clean worktree for 1-lin"
       }
     },
     {
