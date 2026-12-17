@@ -581098,9 +581098,14 @@
           "at": "2026-12-17T14:49Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T14:50Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Starting J6282: brief and ww2 rules checked; reading current 014 records and live Studio/API state"
         }
       ],
-      "remaining_action": "Change the scheduled Dambusters video's title to the people-led test title and record it",
+      "remaining_action": "Read live Studio (CDP 9224) and Data API state of -wX7mzNM4DY before editing title",
       "due": "2026-12-18T18:00:00Z",
       "for": "gemini",
       "kind": "studio",
@@ -581108,12 +581113,20 @@
       "urgent": 4,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-17T14:49Z",
+        "of": 4,
+        "at": "2026-12-17T14:50Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read live Studio & API state",
+          "Set test title in Studio",
+          "Verify via Studio & Data API",
+          "Update ww2 files & open PR"
+        ],
+        "note": "Starting J6282: brief and ww2 rules checked; reading current 014 records and live Studio/API state"
+      },
+      "taskKeys": [
+        "WW2:014"
+      ]
     },
     {
       "id": "J6283",
