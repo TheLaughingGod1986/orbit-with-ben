@@ -111,7 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6259 | mini | open | – | – | 137 thumbs · for codex · review · Packaging panel (codex): HOS 137 corrected thumbnail C v02 RESISTOR / STARTED / HEART (J6258, PR #1199) |  |
 | J6261 | mini | blocked | claudecode | – | 137 thumbs · review · Packaging panel (cursor): HOS 137 corrected thumbnail C v02 RESISTOR / STARTED / HEART (J6258, PR #1199) |  |
 | J6262 | any | open (after J6261) | – | – | 137 thumbs · chief · Packaging panel decision: HOS 137 corrected thumbnail C v02 RESISTOR / STARTED / HEART (J6258, PR #1199) |  |
-| J6263 | mini | open | – | – | 014 upload · for claudecode · review · WW2 014 Dambusters: independent non-producer check of corrected J6256 package PR #503 (d304f6b6) | WW2 PR #503 (d304f6b6); WW2 PR #504 (CHIEF_REVIEW.md); J6256 |
+| J6263 | mini | claimed | claudecode | 2026-12-17T12:37Z | 014 upload · for claudecode · review · WW2 014 Dambusters: independent non-producer check of corrected J6256 package PR #503 (d304f6b6) | WW2 PR #503 (d304f6b6); WW2 PR #504 (CHIEF_REVIEW.md); J6256 |
 | J6264 | mini | open (after J6263) | – | – | 014 upload · chief · WW2 014 Dambusters: Chief merge of PR #503 and J6256 upload release after J6263 independent check | J6256; J6263; WW2 PR #503 (d304f6b6); WW2 PR #504 (CHIEF_REVIEW.md) |
 
 Recently finished:
