@@ -576636,13 +576636,13 @@
       "stage": "shots",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-17T05:10Z",
-      "eta": "2026-12-17T07:10Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-17T04:45Z",
-      "result": "",
+      "result": "parked for Chief: build scope for HOS 137 picture. HOS PR #1189 (ff53a697) has PICTURE_PLAN_v02 (137 cuts on word gaps, long holds 4-6 s, 0 in-word cuts), S01/S02 boards (S02 R4 = 1980 launch; S01 10kΩ→1MΩ 6.32-8.59 s) and SHOT_LIST_v02.md. Price try 1: 654 Flow cr on Lite Lower Priority / 1,134 standard (2x buffer 1,308 / 2,268) vs live 9,980 (read 05:12Z 17 Dec, resets 12 Jan). Chief to set cap + Lite tier, coverage cuts as separate mints or not, and 7 rows drifting 2-3.3 s. No generation done. Flow reading not written to the ai_spend ledger (would dirty the shared checkout).",
       "history": [
         {
           "at": "2026-12-17T04:45Z",
@@ -576693,6 +576693,11 @@
           "at": "2026-12-17T05:17Z",
           "by": "claudecode",
           "what": "step 5 of 5 done: HOS PR #1189 (ff53a697): plan v02, 7 boards, shot list; parked for Chief build scope"
+        },
+        {
+          "at": "2026-12-17T05:17Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: build scope for HOS 137 picture. HOS PR #1189 (ff53a697) has PICTURE_PLAN_v02 (137 cuts on word gaps, long holds 4-6 s, 0 in-word cuts), S01/S02 boards (S02 R4 = 1980 launch; S01 10kΩ→1MΩ 6.32-8.59 s) and SHOT_LIST_v02.md. Price try 1: 654 Flow cr on Lite Lower Priority / 1,134 standard (2x buffer 1,308 / 2,268) vs live 9,980 (read 05:12Z 17 Dec, resets 12 Jan). Chief to set cap + Lite tier, coverage cuts as separate mints or not, and 7 rows drifting 2-3.3 s. No generation done. Flow reading not written to the ai_spend ledger (would dirty the shared checkout)."
         }
       ],
       "remaining_action": "Chief: scope the picture build (credit cap, Lite tier, coverage mints)",
