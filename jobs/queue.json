@@ -561758,6 +561758,11 @@
           "at": "2026-12-17T12:02Z",
           "by": "relay",
           "what": "condition verification queued: J6275"
+        },
+        {
+          "at": "2026-12-17T12:09Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-17T18:00:00Z"
         }
       ],
       "remaining_action": "Await the replacement still, independent review and separate Chief image acceptance",
@@ -561784,12 +561789,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "NOT MET (claudecode J6186, 16 Dec 20:15Z): no replacement still is independently accepted. J6046 v05 FIX (J6048), stays held. HOS PR #1157 is now MERGED (14:46Z) but J6115 v07 is permanently STOP-held (J6158, exhausted, never rerun). Successor J6158-S1 wiring accepted offline (J6171) but live commission J6180 is blocked: Flow HOS013 reservations unreconciled (J6181). J6116 review open/not started, J6117 Chief acceptance blocked. Needs: J6180 commission, successor still produced, independent review, Chief acceptance. Preserve J6044 first-attempt evidence, HOS draft 1139 at 183810a70ae8368602b28c5e2d509b72b12282b5, J5924 and all film and Ben-watch holds.",
-        "check_at": "2026-12-17T13:02:14+00:00",
-        "last_recheck": "J6186",
-        "checked_at": "2026-12-16T20:12:19+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6275"
+        "condition": "No replacement P3:08b still is independently accepted. J6180 commission was published (HOS PR1172) and J6195 executed, but stopped at preflight with no output (zero Creates/credits); J6196 independent review FIX (HOS PR1185) and J6197 Chief ruling FIX / NO IMAGE ACCEPTANCE (HOS PR1187 merged 17 Dec 01:19Z). Old armed hash a470244a revoked; J6224 accepted only a disabled v06 guard with no rebinding or arming; coverage proof still missing. Needs: a new Chief-commissioned successor still produced, independent review, separate Chief acceptance. J6115 STOP, J6116/J6117, J6044 first-attempt evidence, HOS draft 1139 at 183810a7, J5924 and all film/Ben-watch holds preserved.",
+        "check_at": "2026-12-17T18:00:00Z",
+        "last_recheck": "J6275",
+        "checked_at": "2026-12-17T12:09:38+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-15T14:25Z"
     },
