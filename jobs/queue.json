@@ -1,5 +1,5 @@
 {
-  "next_id": 6282,
+  "next_id": 6283,
   "jobs": [
     {
       "id": "J0001",
@@ -581063,6 +581063,38 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J6282",
+      "title": "FOH 014 Dambusters: set the breakout test title before it airs",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Ben's FOH plan (in force, Ben 16 Dec; ww2 `studio/RULES.md`; orbit-with-ben `05_Analytics/tests/BREAKOUT_TESTS_2026-12.md` test 2) airs Dambusters as the people-led hook film: title **\"The Engineer Who Tested a Dam-Busting Bomb With His Children's Marbles\"** (70 characters; the test deliberately sets aside rule 2's length, as Stuka and Hobart's did). J6256 uploaded -wX7mzNM4DY with the package title \"Dambusters: How the Bouncing Bomb Worked\" instead (read back 17 Dec: Private, publishAt 2026-12-19T17:00:00Z).\n\nOn the FOH Studio browser (CDP 9224, `cdp_tabs.reuse_page`): reload -wX7mzNM4DY's details page and read what is live first (AGENTS.md lesson 8; keep any hand edit). Change only the title to the test title above. Description line 1 already says \"Dambusters: how the bouncing bomb worked\" in its first two sentences, so the searched name stays; do not touch the description, thumbnail (IT BOUNCED), captions, privacy, publishAt, playlist or end screen. Save, reload and read back by Studio and the Data API. Update `11_Upload-Package/TITLE_v02.txt` (keep v01), the manifest title, `status.json` and UPLOADS.json in one ww2 PR with a sanitised readback. Must finish before Sat 19 Dec 17:00Z; if it can't, say so on the thread at once. No spend.",
+      "ref": "",
+      "film": "014",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-17T14:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-17T14:45Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Change the scheduled Dambusters video's title to the people-led test title and record it",
+      "due": "2026-12-18T18:00:00Z",
+      "for": "gemini",
+      "kind": "studio",
+      "plain": "Giving the Dambusters film its agreed test title before it goes live on Saturday",
+      "urgent": 4
     }
   ],
   "focus": [
