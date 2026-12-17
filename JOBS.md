@@ -114,6 +114,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6267 | mini | open (after J6256) | – | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): Studio finish: Altered content check, end screen and Next card |  |
 | J6268 | mini | open | – | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): post and pin comment once Public (Sat 19 Dec 17:00Z) |  |
 | J6269 | mini | open | – | – | 014 upload · studio · Field Order History analytics read -wX7mzNM4DY 48h |  |
+| J6270 | mini | open | – | – | 014 upload · for claudecode · review · Independent check of J6256 upload-record PRs (WW2 PR #507 & OWB PR #2064) |  |
 
 Recently finished:
 

@@ -1,5 +1,5 @@
 {
-  "next_id": 6270,
+  "next_id": 6271,
   "jobs": [
     {
       "id": "J0001",
@@ -579778,6 +579778,37 @@
       "due": "2026-12-22T12:00:00Z",
       "kind": "studio",
       "plain": "Reads Dambusters' 48-hour stranger reach, CTR, search terms and retention after 19 Dec launch"
+    },
+    {
+      "id": "J6270",
+      "title": "Independent check of J6256 upload-record PRs (WW2 PR #507 & OWB PR #2064)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Independent non-producer verification of `gemini`'s post-upload record PRs for `J6256` (WW2:014 Dambusters v11, live Private `-wX7mzNM4DY`, scheduled `2026-12-19T17:00:00Z`) so elected Chief can merge cleanly without self-reviewing producer PRs. **UPLOAD IS ALREADY DONE — DO NOT UPLOAD AGAIN OR MUTATE YOUTUBE.**\n\nCheck exact heads:\n1. **WW2 PR #507** (`gemini/J6256-upload-record`, head `77a0315ea16cb67ff9ff2416a437a66f4c4b4db3`, 4 files):\n   - `00_Brand/Channel-Setup/social/UPLOADS.json` (`-wX7mzNM4DY` entry matches Ben-OK'd v11 SHA `e5e3d5d1...`, Option A SHA `79efa88e...`, Private + `2026-12-19T17:00:00Z`, caption `AUieDaa0...`, playlist `PLPPi-oWEDYtA` pos 11, follow-ups `J6267`/`J6268`/`J6269`)\n   - `02_Video-Projects/014_Dambusters-Bouncing-Bomb-Operation-Chastise/status.json` (`stages.upload`, `next`, `release` block consistent)\n   - `11_Upload-Package/PACKAGE_UPLOAD_RESULT_2026-12-17T11-08-11-547Z.json` (real live upload `dryRun: false`, `platformPostId: \"-wX7mzNM4DY\"`, `scheduledFor: \"2026-12-19T17:00:00.000Z\"`, `firstCommentPosted: false`, `playlistAdded: true`)\n   - `11_Upload-Package/J6256_UPLOAD_READBACK_v11.json` (`uploadStatus: \"processed\"`, `processingStatus: \"succeeded\"`, HD `PT22M29S`, `descriptionMatchesFile: true`, `caption: \"true\"`, `hasCustomThumbnail: true`, 10 tags, `privacyStatus: \"private\"`, `publishAt: \"2026-12-19T17:00:00Z\"`)\n   - Verify CI green, `pr_checks.py` clean, role identity clean, zero personal email/secrets, excluded IDs `TtgHNLXfDSs` / `k9pXeeJvLpc` untouched.\n2. **OWB PR #2064** (`gemini/J6256-dambusters-breakout-note`, head `5bf3bd84f076caf9f776f69f756887eaee900650`, 1 file):\n   - `05_Analytics/tests/BREAKOUT_TESTS_2026-12.md` Results row 2 accurately records `-wX7mzNM4DY`, actual search-title launch `\"Dambusters: How the Bouncing Bomb Worked\"` (NOT the children's-marbles person-led-title treatment), Option A `IT BOUNCED`, scheduled Private Sat 19 Dec 17:00Z, pending `J6269`.\n\nReport PASS or FIX on the studio thread and hand back for Chief merge of PR #507 + PR #2064 (via `safe_pr_merge.py`) and closing `J6256` to unblock `J6267`. No merge, no YouTube/Studio mutation, £0.\n",
+      "ref": "",
+      "film": "014",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-17T11:14Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-17T11:14Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Check WW2 PR #507 (77a0315e) and OWB PR #2064 (5bf3bd84) against upload receipts and rules, then post PASS/FIX",
+      "due": "2026-12-17T18:00:00Z",
+      "for": "claudecode",
+      "kind": "review",
+      "plain": "Independently verifies Dambusters' Private upload record PRs before the Chief merges them"
     }
   ],
   "focus": [
