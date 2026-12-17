@@ -578758,13 +578758,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-17T10:50Z",
-      "eta": "2026-12-17T12:50Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-17T09:31Z",
-      "result": "",
+      "result": "parked for Chief: independent non-producer check J6265 (claudecode) and Chief merge J6266 of WW2 PR #503 (head 4f33da1f9c13a143def7a0903dcef543c5875d0f, CI green; exact J6263/J6264 Sources attribution fix applied, byte-for-byte sync verified, all else unchanged) before live Private upload of WW2:014 v11 for 2026-12-19T17:00:00Z",
       "history": [
         {
           "at": "2026-12-17T09:31Z",
@@ -578885,6 +578885,11 @@
           "at": "2026-12-17T10:55Z",
           "by": "gemini",
           "what": "step 4 of 5 done: Applied exact J6263/J6264 1-line Sources fix on WW2 PR #503 (commit 4f33da1f9c13a143def7a0903dcef543c5875d0f): moved late Sept 1943 dam repairs from line 6 to Webster line 3 in DESCRIPTION_v01.txt and PACKAGE_MANIFEST.json (byte-for-byte sync 3786 chars / 3808 bytes); local pr_checks clean (15 files), test_pr_checks 2/2 OK, merge-tree clean, GitHub CI check SUCCESS; queued J6265 (claudecode) and J6266 (Chief merge)"
+        },
+        {
+          "at": "2026-12-17T10:55Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: independent non-producer check J6265 (claudecode) and Chief merge J6266 of WW2 PR #503 (head 4f33da1f9c13a143def7a0903dcef543c5875d0f, CI green; exact J6263/J6264 Sources attribution fix applied, byte-for-byte sync verified, all else unchanged) before live Private upload of WW2:014 v11 for 2026-12-19T17:00:00Z"
         }
       ],
       "remaining_action": "Waiting on independent check J6265 and Chief merge J6266 of WW2 PR #503 (4f33da1f) before live Private upload for 2026-12-19T17:00:00Z",
