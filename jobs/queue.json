@@ -576004,13 +576004,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-17T00:39Z",
-      "eta": "2026-12-17T02:39Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-17T00:36Z",
-      "result": "",
+      "result": "J4931 condition NOT MET; recorded wait --recheck J6226 (commit 1bca28d31f), next check 2026-12-18T00:45Z. PR 1946/2015/2044 merged, J6145-J6153 done, but J5302 still blocked: v05 enrolment/registry merge, Short 5 master render, gates, independent media review and Short PASS outstanding.",
       "history": [
         {
           "at": "2026-12-17T00:36Z",
@@ -576026,6 +576026,11 @@
           "at": "2026-12-17T00:39Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T00:44Z",
+          "by": "claudecode",
+          "what": "done: J4931 condition NOT MET; recorded wait --recheck J6226 (commit 1bca28d31f), next check 2026-12-18T00:45Z. PR 1946/2015/2044 merged, J6145-J6153 done, but J5302 still blocked: v05 enrolment/registry merge, Short 5 master render, gates, independent media review and Short PASS outstanding."
         }
       ],
       "remaining_action": "Verify readiness: Wait for independent recipe approval, the corrected Pluto Short and its review",
