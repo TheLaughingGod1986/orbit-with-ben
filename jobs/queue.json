@@ -582107,9 +582107,14 @@
           "at": "2026-12-17T17:07Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T17:10Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J6293; beginning condition verification for J2040"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for operator confirmation and fresh-session acceptance evidence for the Mini allow-list",
+      "remaining_action": "Inspecting J2040 history, PR #490, and Mini Codex CLI/config/rules",
       "kind": "review",
       "recheck_of": "J2040",
       "due": "2026-12-17T18:05:35+00:00",
@@ -582124,11 +582129,16 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-17T17:07Z",
+        "of": 4,
+        "at": "2026-12-17T17:10Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J2040 history, PR #490, and Mini Codex config/rules",
+          "Check OWB/HOS threads and commits for Ben confirmation or fresh-session evidence",
+          "Update J2040 hold or reopen based on verified evidence",
+          "Finish J6293 and post studio thread report"
+        ],
+        "note": "Claimed J6293; beginning condition verification for J2040"
       }
     },
     {
