@@ -579600,20 +579600,32 @@
           "at": "2026-12-17T10:59Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T10:59Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Merge J6265 review PR and WW2 PR #503 (4f33da1f) if PASS and reopen J6256 for live Private upload",
+      "remaining_action": "Reading WW2 rules, J6265 independent review PR, and PR #503 status",
       "due": "2026-12-17T15:00:00Z",
       "kind": "chief",
       "plain": "Merge the verified Dambusters upload package and release the Private upload",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-17T10:59Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read rules and J6265 independent review",
+          "Verify PR heads, CI, and role-identity rules",
+          "Merge approved PRs via safe_merge.py and reopen J6256",
+          "Close J6266 and post studio thread ruling"
+        ]
+      },
+      "taskKeys": [
+        "WW2:014"
+      ]
     }
   ],
   "focus": [
