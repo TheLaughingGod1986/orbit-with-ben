@@ -583544,10 +583544,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-17T21:16Z",
+      "eta": "2026-12-17T23:16Z",
       "created_by": "relay",
       "created_at": "2026-12-17T21:07Z",
       "result": "",
@@ -583561,6 +583561,11 @@
           "at": "2026-12-17T21:07Z",
           "by": "relay",
           "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-18T00:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-12-17T21:16Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Verify readiness: Non-gemini Chief decision and merge (or third-party hold) for HOS PR #1203 (6535319bdd9f), then close J6252 and supersede #1033/#1069",
@@ -583575,7 +583580,15 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true
+      "open_claim": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-17T21:16Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
