@@ -560672,9 +560672,14 @@
           "at": "2026-12-17T06:24Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: HOS PR #1194 (head ac4ac946, CI 6/6 green; supersedes #1136, guard blocks updating its branch) fixes all three J6244 points. Re-run on final checker: Parts 02-05 and S01/S02 0 FAIL; Part 01 has accepted Åke plus one extra word flag, verbatim: \"FAIL insert at ~0:34.76: script 'he accidentally grabbed 1 megohm resistor' / heard 'he accidentally grabbed the 1 mega ohm'\" (script 'a one-megohm', ASR 'the'). The old checker masked it as a sounds-alike warn. So the J6027 conditional VO PASS has NOT taken effect; vo stage left doing. Chief: accept like Åke, order an audio-capable listen at 0:34-0:36, or a one-sentence retake; then review/merge #1194 and close #1136. No listening claimed, zero spend."
+        },
+        {
+          "at": "2026-12-17T06:34Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-17T12:00:00Z"
         }
       ],
-      "remaining_action": "Chief call on one Part 01 word flag",
+      "remaining_action": "Await corrected numeric verdict tests and independent listening evidence, then Chief review",
       "due": "2026-12-17T18:00:00Z",
       "for": "claudecode",
       "kind": "assembly",
@@ -560696,6 +560701,11 @@
           "Push PR + park for Chief"
         ],
         "note": "HOS PR #1194 (ac4ac946, 6/6 CI green) supersedes #1136: numbers kept as values, full-day dates, modal may; 16/16 tests. "
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief FIX at HOS ac4ac946: wrong year 1928/1929 and day 25/24 return PASS. Await J6246 final checker repair, verdict tests and seven-take rerun, plus J6247 independent native-audio evidence for Part 01 a/the resistor flag. Neither VO PASS nor merge authorized. Preserve J6027 and J6033; independent Chief rules after both outputs.",
+        "check_at": "2026-12-17T12:00:00Z"
       }
     },
     {
