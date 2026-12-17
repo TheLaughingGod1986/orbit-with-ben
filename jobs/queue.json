@@ -578905,9 +578905,14 @@
           "at": "2026-12-17T11:06Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed reopened J6256 after Chief PASS J6266 merged PR #503 (f553dad7) and PR #506 (bac1b8aa)"
+        },
+        {
+          "at": "2026-12-17T11:07Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified ww2/main f553dad7, exact SHA-256 for v11 master (e5e3d5d1), Option A thumb (79efa88e), SRT (1fe51d43), and live FOH Data API (15 uploads, 0 prior 014, Sat 2026-12-19T17:00:00Z empty)"
         }
       ],
-      "remaining_action": "Verify ww2/main head, master/thumb/SRT hashes, youtube:package CLI, and live FOH publishAt slots",
+      "remaining_action": "Execute live Private upload of WW2:014 v11 scheduled 2026-12-19T17:00:00Z via youtube:package --skip-comment and insert en-GB captions",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -578943,9 +578948,9 @@
       "for": "gemini",
       "model": "gemini-argon",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-17T11:06Z",
+        "at": "2026-12-17T11:07Z",
         "by": "gemini",
         "plan": [
           "Verify merged package, hashes & live FOH slots",
@@ -578954,7 +578959,7 @@
           "Record UPLOADS.json, status.json & BREAKOUT_TESTS",
           "Queue follow-ups & post studio thread report"
         ],
-        "note": "Claimed reopened J6256 after Chief PASS J6266 merged PR #503 (f553dad7) and PR #506 (bac1b8aa)"
+        "note": "Verified ww2/main f553dad7, exact SHA-256 for v11 master (e5e3d5d1), Option A thumb (79efa88e), SRT (1fe51d43), and live"
       }
     },
     {
