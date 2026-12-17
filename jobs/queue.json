@@ -583964,9 +583964,14 @@
           "at": "2026-12-17T23:12Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-17T23:12Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for fresh Claude acceptance of the J5989 archive proposal (HOS PR 1131) after the J5998 FIX review",
+      "remaining_action": "Checking HOS PRs 1131/1132 and Claude acceptance",
       "kind": "review",
       "recheck_of": "J5989",
       "due": "2026-12-18T00:09:06+00:00",
@@ -583984,9 +583989,15 @@
         "of": 3,
         "at": "2026-12-17T23:12Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check PRs 1131/1132",
+          "Check Claude acceptance",
+          "Record recheck"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
