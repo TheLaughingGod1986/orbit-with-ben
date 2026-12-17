@@ -581551,9 +581551,14 @@
           "at": "2026-12-17T15:29Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Verified NAS plate sha 05bc1012fa83 (140 fr, 5.833 s, 1280x720 24fps silent), t2 f000-f068 PSNR 42.57-43.54 dB, f076 100% pure portrait (zero t2 >=f077), Spencer portrait sha 23b04a2b"
+        },
+        {
+          "at": "2026-12-17T15:29Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Directly inspected 6/12/24 fps sheets plus independent desk crop and 04b Mendel style comparison via read_file: zero second quill, left hand flat on desk through f075, clean 8-fr dissolve completing at f076, exact v03f house archive style match, no baked text or aspect stretch"
         }
       ],
-      "remaining_action": "Inspect 6/12/24 fps contact sheets and compare house archive style against 04b_arch_mendel_1866_paper",
+      "remaining_action": "Re-run polish_gate.py and picture_qa.py independently on the NAS plate",
       "due": "2026-12-20T12:00:00Z",
       "kind": "qa",
       "plain": "A second agent checks the fixed Spencer shot before the Chief rules on it",
@@ -581568,7 +581573,7 @@
       "for": "gemini",
       "model": "gemini-argon",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
         "at": "2026-12-17T15:29Z",
         "by": "gemini",
@@ -581578,7 +581583,7 @@
           "Re-run gates independently",
           "Write REVIEW.md PR and handle Chief step"
         ],
-        "note": "Verified NAS plate sha 05bc1012fa83 (140 fr, 5.833 s, 1280x720 24fps silent), t2 f000-f068 PSNR 42.57-43.54 dB, f076 100"
+        "note": "Directly inspected 6/12/24 fps sheets plus independent desk crop and 04b Mendel style comparison via read_file: zero sec"
       },
       "taskKeys": [
         "HOS:013"
