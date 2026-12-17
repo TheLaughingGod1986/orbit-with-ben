@@ -578907,10 +578907,10 @@
       "stage": "picture",
       "after": "J6284",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-17T22:03Z",
+      "eta": "2026-12-18T00:03Z",
       "created_by": "codex",
       "created_at": "2026-12-17T07:43Z",
       "result": "",
@@ -579014,6 +579014,11 @@
           "at": "2026-12-17T22:03Z",
           "by": "gemini",
           "what": "reopened: Chief Gemini merged HOS PR #1203 (6535319b -> 79bfa1f829ba1e72c5d30b2b8229b4731af5c27e, 6/6 CI green, test_j6252_binding 8/8 OK live NAS rehash, privacy 5/5 OK, email_ratchet 8/8 OK) and J6284 review PR #1204 (577dcee1 -> a3e9fcde02a6f58e8b75cba5b6bd2cc26e7924f5, KEEP integration-only); GitHub auto-merged superseded #1033 and #1069. Reopening solely to close J6252; all HOS 011 holds (J5678/J5669/J4643/J4644/J6115 STOP, criterion 6 FIX-open, desk ruling 7794198045) remain in force."
+        },
+        {
+          "at": "2026-12-17T22:03Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Non-gemini Chief decision and merge (or third-party hold) for HOS PR #1203 (6535319bdd9f), then close J6252 and supersede #1033/#1069",
@@ -579022,7 +579027,15 @@
       "taskKeys": [
         "HOS:011"
       ],
-      "escalated_at": "2026-12-17T15:27Z"
+      "escalated_at": "2026-12-17T15:27Z",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-17T22:03Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6253",
