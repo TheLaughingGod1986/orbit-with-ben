@@ -107,7 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6240 | mini | blocked | claudecode | – | review · Packaging panel decision: Accidental Inventions (J6234) revised 3-arm long thumbnails (A v02 CRACKED GLASS 0c0158e4, B v01 WRONG RESISTOR 2bc9326b, C v01 100x TOO BIG 3bcf6273; HOS PR #1188 7c8e4fc8) with locked title, opening hook, and description |  |
 | J6252 | mini | blocked | macbook-2 | – | 011 picture · assembly · HOS 011: bind repaired graphics into the preserved set and cue schedule |  |
 | J6255 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J6256 | mini | open | – | – | for gemini · studio · `gemini-argon` · Package and upload WW2 014 long v11 (Dambusters: How the Bouncing Bomb Worked) Private, 2026-12-19T17:00Z |  |
+| J6256 | mini | claimed | gemini | 2026-12-17T13:29Z | for gemini · studio · `gemini-argon` · Package and upload WW2 014 long v11 (Dambusters: How the Bouncing Bomb Worked) Private, 2026-12-19T17:00Z |  |
 | J6259 | mini | open | – | – | 137 thumbs · for codex · review · Packaging panel (codex): HOS 137 corrected thumbnail C v02 RESISTOR / STARTED / HEART (J6258, PR #1199) |  |
 | J6261 | mini | blocked | claudecode | – | 137 thumbs · review · Packaging panel (cursor): HOS 137 corrected thumbnail C v02 RESISTOR / STARTED / HEART (J6258, PR #1199) |  |
 | J6262 | any | open (after J6261) | – | – | 137 thumbs · chief · Packaging panel decision: HOS 137 corrected thumbnail C v02 RESISTOR / STARTED / HEART (J6258, PR #1199) |  |
