@@ -576718,9 +576718,14 @@
           "at": "2026-12-17T05:27Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J6232-chief-review codex/J6232-chief-review"
+        },
+        {
+          "at": "2026-12-17T05:27Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-18T06:00:00Z"
         }
       ],
-      "remaining_action": "Fix decision recorded: awaiting corrected picture plan from J6235 and independent review",
+      "remaining_action": "Publish the recorded FIX review, then verify the corrected picture plan from J6235",
       "due": "2026-12-21T18:00:00Z",
       "kind": "review",
       "plain": "Lining up the pictures for the Accidental Inventions film and its two Shorts with the finished narration",
@@ -576744,9 +576749,9 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6232-chief-review codex/J6232-chief-review",
-        "check_at": "2026-12-17T11:27:22+00:00"
+        "type": "dependency",
+        "condition": "Chief FIX: complete review a40c7343 awaits Claude Code publication after rejected push; J6235 must deliver corrected v03 with word-timed overlays, drift and coverage fixes, Shorts joins, chapter times and complete asset costs, then independent readiness review. PR 1189 remains unmerged and generation cap is 0. Full ruling is in J6235 body and HOS jobs/reviews/J6232/REVIEW.md.",
+        "check_at": "2026-12-18T06:00:00Z"
       }
     },
     {
