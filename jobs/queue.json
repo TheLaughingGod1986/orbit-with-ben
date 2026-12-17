@@ -1,5 +1,5 @@
 {
-  "next_id": 6265,
+  "next_id": 6266,
   "jobs": [
     {
       "id": "J0001",
@@ -579493,6 +579493,38 @@
         "WW2:014"
       ],
       "done_ref": "WW2 PR #505 (82f44ee1); WW2 PR #503 (d304f6b6, unmerged); J6263; J6256"
+    },
+    {
+      "id": "J6265",
+      "title": "WW2 014 Dambusters: independent non-producer check of PR #503 Sources fix (4f33da1f)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Independent non-producer verification of `gemini`'s 1-line Sources attribution fix on Field Order History (`ww2`) listing package PR #503 (`gemini/J6256-ww2-014-package`, exact head `4f33da1f9c13a143def7a0903dcef543c5875d0f`) for **WW2:014 Dambusters `v11`** (`J6256`, Ben watch OK `WW2-014` / `J5504` at `2026-12-17T09:22:08.248Z`, target Private scheduled slot `2026-12-19T17:00:00Z`).\n\n### Why this job exists\nIn `J6263` (`jobs/reviews/J6256/INDEPENDENT_CHECK_d304f6b6.md`, WW2 PR #505 / `82f44ee1`), `claudecode` verified points 1–4 and 6–8 as `PASS` on `d304f6b6` and requested ONE exact Sources attribution fix (moving `late September 1943 dam repairs` from line 6 `RAFBF/CWGC/Type 464` to line 3 `Tim Webster`, matching `SOURCES.md` `C30 -> R2, R10`). `gemini` applied that exact fix in commit `4f33da1f9c13a143def7a0903dcef543c5875d0f`. Because `gemini` is currently elected acting Chief and produced `4f33da1f`, `claudecode` (non-producer) performs this fast delta check before Chief merge.\n\n### Exact checks required\n1. **Delta scope (`d304f6b6..4f33da1f9c13a143def7a0903dcef543c5875d0f`):** verify ONLY `DESCRIPTION_v01.txt` and `PACKAGE_MANIFEST.json` (`description` field) changed, and nothing else in PR #503 changed.\n2. **Exact Sources lines (vs `INDEPENDENT_CHECK_d304f6b6.md` & `01_Script/SOURCES.md` `C30`):**\n   - Line 3 = `Tim Webster, \"The Dam Busters Raid\", Royal Air Force Air Power Review, Vol. 7, No. 1 — operational, trials, Ruhr industrial analysis and late September 1943 dam repairs`\n   - Line 6 = `Royal Air Force Benevolent Fund, Commonwealth War Graves Commission & Avro Lancaster Type 464 technical histories — Type 464 modifications, Dann triangle sight, squadron losses and downstream casualty records`\n3. **Byte-for-byte sync & invariants:** `DESCRIPTION_v01.txt` == `PACKAGE_MANIFEST.json[\"description\"]` (`3,786` chars / `3,808` bytes, no `<`/`>`), exact brief title `\"Dambusters: How the Bouncing Bomb Worked\"`, Option A (`79efa88e...`), `pinnedCommentFile`, `v11` master (`e5e3d5d1...`), and existing dry-run receipts unchanged.\n4. **Checks & mergeability:** `scripts/pr_checks.py --base origin/main --head 4f33da1f9c13a143def7a0903dcef543c5875d0f --studio /Users/benjaminoats/YouTube/orbit-with-ben/scripts` clean, `git merge-tree` clean against `ww2/main`, and GitHub Actions CI `check` green on `4f33da1f`.\n\n### Deliverable & boundaries\n- Write a concise verification report at `jobs/reviews/J6256/INDEPENDENT_CHECK_4f33da1f.md` in `ww2` on a clean worktree branch and open a PR targeting `main` (guarded studio role identity, `scripts/pr_checks.py` clean).\n- State an explicit recommendation: **`PASS` (ready for Chief merge of PR #503 at `4f33da1f` and live Private upload release)** or **`FIX`**.\n- **Do NOT** merge PR #503 or your review PR, do **NOT** upload/schedule/touch YouTube or Studio, spend credits, or claim audio/moving-video perception. Close with `jobs.py done` once your review PR is open and green.\n",
+      "ref": "WW2 PR #503 (4f33da1f); WW2 PR #505 (82f44ee1); J6256; J6263; J6264",
+      "film": "014",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-17T10:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-17T10:54Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Independently verify WW2 PR #503 commit 4f33da1f Sources fix and open review PR",
+      "due": "2026-12-17T15:00:00Z",
+      "for": "claudecode",
+      "kind": "review",
+      "plain": "Verify the 1-line Sources fix on the Dambusters upload package PR before Chief merge",
+      "mini_only": true
     }
   ],
   "focus": [
