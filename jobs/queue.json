@@ -1,5 +1,5 @@
 {
-  "next_id": 6243,
+  "next_id": 6244,
   "jobs": [
     {
       "id": "J0001",
@@ -577605,6 +577605,36 @@
       "taskKeys": [
         "HOS:137"
       ]
+    },
+    {
+      "id": "J6243",
+      "title": "HOS 137: finish teaching-overlay timing and Shorts title animation",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Follow J6242 independent readiness FIX for HOS 137 PR 1191 exact head 9fed99b4b8b5330819318d458aa4390e3961b8e2. Full review: /Volumes/MiniWork/scratch/J6242-review/jobs/reviews/J6242/REVIEW.md (publication follows). Deliver v04 preserving v01/v02/v03, all locked words/VO and exact duration assumptions. No generation, spend or live actions; cap 0.\n1. P1:OV09 shows 1.0 s pause at 52.8-56.0 although pause is spoken at 60.76-63.92. Stage pulse/pause on actual words with no overlay overlap.\n2. P4:OV12 ends 83.60 before four 84.02-84.38; P4:OV13 ends 91.50 before survived 91.60-92.30. Stage proof on spoken words and hold through the result, static <=4 s.\n3. Complete marker-to-overlay map for every locked WHO/WHEN/DATA/SCALE/FACT, including World War I era at P3 83.36-83.96 and explicit incrementally built timelines (Post-it adoption and final summary). Dense comparison/timeline entries need short individual labels and timed states, not a single paragraph appearing all at once.\n4. Both Shorts title banners have static_hold_s 4.4: preserve locked 9-14 s window and words, change animation only (e.g. 0.5 in, 4.0 hold, 0.5 out). Preserve all J6033 locks, cross-cut carry and 18.74/18.65 totals.\n5. Derive overlay counts (v03 actually has 70 long, not 65) and audit static holds across longs AND Shorts. Keep unknown Flow prices explicitly unknown and no authorization. Independent review after revision. PR 1136 resolves separately through J6032 review/publication; do not wait for it to do this no-spend revision. Do not wait on parent J6232, which waits on this correction.\n",
+      "ref": "",
+      "film": "137",
+      "stage": "shots",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-17T06:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-17T06:02Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Correcting remaining graphic timing and animation before independent review",
+      "due": "2026-12-21T18:00:00Z",
+      "kind": "review",
+      "plain": "Finishing the teaching graphics and title animation for Accidental Inventions"
     }
   ],
   "focus": [
