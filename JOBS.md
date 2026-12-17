@@ -80,7 +80,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5729 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011: Recover Long and correct Squire and Simpson anchors | J5717 |
 | J5739 | mini | blocked | gemini | – | 015 upload · studio · FOH 015: assess completed 12-13 Dec stranger traffic after sparse seven-day read |  |
 | J5741 | cloud | open | – | – | assembly · J5650 follow-up: cloud fresh-clone acknowledgement before HOS writes |  |
-| J5819 | mini | open (after J5818) | – | – | review · J5647: independent review of rebuilt Jupiter and Andromeda thumbnails |  |
+| J5819 | mini | claimed | gemini | 2026-12-17T18:57Z | review · J5647: independent review of rebuilt Jupiter and Andromeda thumbnails |  |
 | J5869 | cloud | open | – | – | review · Weekly search research (History of Science): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
 | J5924 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 final Ether Dome descendant start P3:08b v01 (from accepted P3:06b v02 + P3:08a v02) | J5920 |
 | J5926 | mini | blocked | codex | – | assembly · Archive the 17 stale History of Science reader copies to the NAS in the night window (Round-2 manifest) |  |
