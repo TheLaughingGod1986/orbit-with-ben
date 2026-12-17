@@ -578855,9 +578855,14 @@
           "at": "2026-12-17T10:06Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: review and merge corrected WW2 PR #503 (head d304f6b63bb6100a621adbaccd8d80bf07d10cb9, PR checks green; all 8 CHIEF_REVIEW.md FIX items applied, Option A IT BOUNCED SHA 79efa88e... confirmed, hasPinnedComment=true via pinnedCommentFile post-public) before resuming live Private upload of WW2:014 v11 for 2026-12-19T17:00:00Z"
+        },
+        {
+          "at": "2026-12-17T10:31Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-17T15:00:00Z"
         }
       ],
-      "remaining_action": "Elected Chief (codex) accepts and merges corrected WW2 PR #503 (head d304f6b6), then run live Private upload of v11 scheduled 2026-12-19T17:00:00Z",
+      "remaining_action": "After J6263 independent check and J6264 Chief merge of WW2 PR #503 (d304f6b6), recheck live FOH publishAt slots and run live Private upload of WW2:014 v11 scheduled 2026-12-19T17:00:00Z",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -578898,7 +578903,12 @@
         "by": "codex"
       },
       "for": "gemini",
-      "model": "gemini-argon"
+      "model": "gemini-argon",
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling (Gemini, acting Chief; producer of PR #503 must not self-accept/self-merge): awaiting independent non-producer check J6263 (claudecode) of WW2 PR #503 head d304f6b6 against Codex CHIEF_REVIEW.md (PR #504) and dependent Chief merge/release J6264 before live Private upload of WW2:014 v11 for 2026-12-19T17:00:00Z",
+        "check_at": "2026-12-17T15:00:00Z"
+      }
     },
     {
       "id": "J6257",
