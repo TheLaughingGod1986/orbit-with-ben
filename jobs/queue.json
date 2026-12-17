@@ -496566,6 +496566,11 @@
           "at": "2026-12-17T11:28Z",
           "by": "relay",
           "what": "condition verification queued: J6271"
+        },
+        {
+          "at": "2026-12-17T11:32Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-18T11:30:00Z"
         }
       ],
       "remaining_action": "Await J6145 credit repair, J6146 independent review and J6147 Chief decision; source placement and registry merge still required",
@@ -496589,9 +496594,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "NOT MET (J6143, 16 Dec 11:28Z): J6000 is now done with independent FIX, not ACCEPT. Owner PR2032 OPEN at bad76140adc8922fff490b8da2861ff9e76040da; jobs/reviews/J6000/REVIEW.md SHA256 dc1a2c271d7a8f4203d8430b239333836cd8427dc4c4bd433612643530d9368a verified directly. Candidate PR2015 remains OPEN at b2d8066997a0550e097c11805f6161c45b48c11b. Review found run_render omits ESO/B. Tafreshi on frames 74 and 140: 65/67 credited. Needs bounded frame-exact overlay correction and regression proving all 67 credited with adjacent frames clean, then independent exact-head ACCEPT. Review reports moving-video evidence passed; this verifier claims no motion perception. Canonical source placement with verified SHA256 and separately reviewed Chief registry merge remain required; registry contains v03 only. Chief scoping completed 16 Dec: J6145 owns bounded frame-exact correction, J6146 the independent non-producer re-review, and J6147 the separate Chief disposition and scoping of canonical source placement/registry prerequisites. These jobs release nothing themselves. Preserve cumulative budget, all master gates, independent final review and Ben watch; no render release.",
-        "check_at": "2026-12-17T12:28:13+00:00",
-        "recheck_task": "J6271"
+        "condition": "NOT MET (J6271, 17 Dec 11:40Z): met so far: frame-exact credit repair PR2015 head 464a6b8c and independent ACCEPT review PR2042 merged (J6145/J6146, Chief ACCEPT J6147 16 Dec); ESO uhd_yb_paranal_02.mp4 placed in 034 harvest_v01/matched with sha256 78865c99...0937 verified and v05 source_preflight exit 0, PR2044 merged 16 Dec 19:54Z (J6153). Still unmet: studio/terminal_loop_durations.json contains 034_short05_pluto_reclassify_v03 only (last change J5948); no v05 registry enrolment review and Chief merge, no v05 render-unlock (v03 path/metadata cleanup), so no v05 master render, unmodified gates, independent non-producer media review or Short PASS. No open queue job owns the v05 enrolment/render-unlock: needs Chief scoping. Preserve cumulative budget (1 asset / ~4 min of 3 / 20), all master gates, independent final review and Ben watch; no render release.",
+        "check_at": "2026-12-18T11:30:00Z",
+        "last_recheck": "J6271",
+        "checked_at": "2026-12-17T11:32:04+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
