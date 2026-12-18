@@ -590378,9 +590378,14 @@
           "at": "2026-12-18T21:04Z",
           "by": "gemini",
           "what": "step 2 of 6 done: PR #2113 opened (PACKAGE_MANIFEST.json + en-GB SRT); 13/13 privacy/network tests OK; youtube:package --dry-run PASS"
+        },
+        {
+          "at": "2026-12-18T21:05Z",
+          "by": "gemini",
+          "what": "step 3 of 6 done: Merged PR #2113 (2739b03393) cleanly via safe_merge.py; running canonical dry-run then live Private upload"
         }
       ],
-      "remaining_action": "Checking CI and merging PR #2113 (slow_motion_rain listing package) via safe_merge.py",
+      "remaining_action": "Uploading 032 Short 5 v05 Private + publishAt 2026-12-28T11:30Z via youtube:package",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -590403,9 +590408,9 @@
         "handled": true
       },
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 6,
-        "at": "2026-12-18T21:04Z",
+        "at": "2026-12-18T21:05Z",
         "by": "gemini",
         "plan": [
           "Verify v05 master & schedule slot",
@@ -590415,7 +590420,7 @@
           "Verify live read-back, Related video & cover",
           "Record UPLOADS/status & post report"
         ],
-        "note": "PR #2113 opened (PACKAGE_MANIFEST.json + en-GB SRT); 13/13 privacy/network tests OK; youtube:package --dry-run PASS"
+        "note": "Merged PR #2113 (2739b03393) cleanly via safe_merge.py; running canonical dry-run then live Private upload"
       },
       "taskKeys": [
         "OWB:032"
