@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6355 | mini | blocked | gemini | – | studio · Orbit Saturn rings long 55AEQwvs36g: 7-day post-trim readback (J6346) |  |
 | J6356 | mini | blocked | gemini | – | studio · History of Science Periodic Table long AL_-qlWko_g: 7-day post-trim readback (J6347) |  |
 | J6357 | any | open | – | – | review · Verify condition for J6262 |  |
-| J6358 | mini | open | – | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
+| J6358 | mini | claimed | claudecode | 2026-12-18T12:37Z | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 
 Recently finished:
 
