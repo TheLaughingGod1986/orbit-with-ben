@@ -107,6 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6352 | mini | open | – | – | studio · Orbit: read back three finished thumbnail tests (T021 Magnetic Field, T054 Star Enters, T010) and record them in the ledger |  |
 | J6354 | mini | open | – | – | 034 upload · studio · Package and upload OWB 034 short v05 (Watch Pluto Short 5 (v05): question, loop and the 'after astronomers' join) Private, 2026-12-23T11:30Z |  |
 | J6355 | mini | blocked | gemini | – | studio · Orbit Saturn rings long 55AEQwvs36g: 7-day post-trim readback (J6346) |  |
+| J6356 | mini | open | – | – | studio · History of Science Periodic Table long AL_-qlWko_g: 7-day post-trim readback (J6347) |  |
 
 Recently finished:
 

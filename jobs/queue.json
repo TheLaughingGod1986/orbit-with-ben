@@ -1,5 +1,5 @@
 {
-  "next_id": 6356,
+  "next_id": 6357,
   "jobs": [
     {
       "id": "J0001",
@@ -587492,6 +587492,36 @@
         "check_at": "2026-12-25T10:00:00Z",
         "release": "auto"
       }
+    },
+    {
+      "id": "J6356",
+      "title": "History of Science Periodic Table long AL_-qlWko_g: 7-day post-trim readback (J6347)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "**7-day post-trim readback for HOS 002 Periodic Table `AL_-qlWko_g` (*How Did We Discover the Periodic Table?*), trimmed in `J6347` on 18 Dec 2026.**\n\n**What changed in `J6347` (saved `2026-12-18T09:48:33Z`):**\n- Cut A removed `0:06:00–0:26:00` (24 fps, exact `videoSegments` `0–6041 ms` + `26039–540583 ms`, `-19.998 s` / `480` frames): the two extra rhetorical questions (*\"Would you risk a century on a map with holes in it? What happens if the missing metal shows up years later, wearing the properties someone wrote down in advance?\"*) and the *\"We climb inside the moment...\"* promise.\n- Duration changed `9:01` (`541 s` / `540,625 ms`) → `8:41` (`521 s` / `520,583 ms`), `VIDEO_PROCESSING_STATUS_EDITED`, `Public` unchanged.\n- Live chapters updated to `0:00 / 1:05 / 2:29 / 4:01 / 6:11` (`periodic_table_long_description_v03.txt`, reload-verified `2026-12-18T09:56:46Z`, all 4 chapter card starts verified in Studio Editor), and End screen auto-shifted (`500,627 ms`, `20,000 ms`, all 3 elements intact: `frP_YrNShsU`, `PLEbpfUzWzcXU`, Subscribe).\n- No creator manual captions exist (`AL_-qlWko_g:en:asr:` only); automatic captions were still regenerating under `VIDEO_PROCESSING_STATUS_PROCESSING_NON_PRIMARY_ASSETS` right after the trim — confirm regenerated automatic captions in step 2 below.\n\n**Before-trim baseline (18 Dec 2026 snapshot, `jobs/reviews/J6347/CHIEF_RULING.md`):**\n- `162` views, about `1,170` impressions.\n- Retention curve: `102%` at `0:05`, `75%` at `0:10`, `68%` at `0:16`, `61%` at `0:21`, `51%` at `0:27`, `49%` at `0:32`, holding `46–51%` to `0:54`.\n\n**Do not start before `2026-12-25T10:00:00Z` (7 days post-trim).**\n\n**Steps:**\n1. Read YouTube Analytics and live Studio Analytics for `AL_-qlWko_g` covering the 7-day post-trim window (`18–25 Dec 2026`) and lifetime totals: new views, impressions, CTR, average view duration / % viewed, traffic sources, and retention curve (if shown).\n2. Read-only live listing check (lesson 8): confirm duration `8:41`, `Public`, chapters `0:00 / 1:05 / 2:29 / 4:01 / 6:11`, regenerated automatic `en` / `en-GB` captions published on the edited timeline, end screen intact, and whether Ben made any manual Studio edits.\n3. **Low-view rule:** Expect very few new views. Record whatever numbers exist honestly, and **do not judge the trim's effect on under 20 new post-trim views** (mark verdict `insufficient_data` if new views < 20).\n4. Record the 7-day readback in clean worktree PRs:\n   - add a `readback_7d` note under `trim_J6347` in HOS `02_Video-Projects/002_How-Did-We-Discover-The-Periodic-Table/production-status.md`;\n   - add one evidence note to row 55 of OWB `05_Analytics/LEARNINGS.md`.\n5. Post one line on the HOS desk thread (`hos_desk.py post`).\n\n**Never:** re-trim, re-upload, delete, change privacy or schedule, play the public video, or start/change a Test & Compare.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-18T09:58Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-18T09:58Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "After 25 Dec 10:00Z: read 7-day post-trim views, impressions, CTR, retention and regenerated ASR captions for AL_-qlWko_g; record without judging on under 20 new views",
+      "due": "2026-12-26T18:00:00Z",
+      "kind": "studio",
+      "plain": "Checking how the Periodic Table video performs a week after trimming its opening"
     }
   ],
   "focus": [
