@@ -577046,13 +577046,13 @@
       "stage": "",
       "after": "J6222",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
-      "since": "2026-12-17T00:15Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-17T00:14Z",
-      "result": "Waiting for: The 48-hour measurement time has arrived: 18 Dec 2026 18:05 UTC",
+      "result": "",
       "history": [
         {
           "at": "2026-12-17T00:14Z",
@@ -577073,6 +577073,11 @@
           "at": "2026-12-17T00:15Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-18T18:05:00Z"
+        },
+        {
+          "at": "2026-12-18T18:10Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-18T18:05:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Read the Solar System film numbers after its first 48 hours",
@@ -577082,21 +577087,7 @@
       "plain": "Check how \"Solar System Explained: Every Planet in 12 Minutes\" is doing 48 hours after it went live",
       "taskKeys": [
         "OWB:064"
-      ],
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-17T00:15Z",
-        "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "The 48-hour measurement time has arrived: 18 Dec 2026 18:05 UTC",
-        "check_at": "2026-12-18T18:05:00Z",
-        "release": "auto"
-      }
+      ]
     },
     {
       "id": "J6226",
