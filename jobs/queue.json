@@ -589732,9 +589732,14 @@
           "at": "2026-12-18T18:33Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-18T18:33Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Run 48h RSI retention autopsy on 7WOH8YGkPgU, watch 3 steepest drop windows with video+audio, write 05_Analytics/owb/autopsy/7WOH8YGkPgU_48h.md",
+      "remaining_action": "Inspecting RSI, live 48h Studio/API metrics, and locating 064 master MP4",
       "due": "2026-12-19T06:02:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -589746,12 +589751,20 @@
       "plain": "Analyse why viewers stayed or left on \"Solar System Explained: Every Planet in 12 Minutes\" (48h) and write up to 3 fixes",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-18T18:33Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect RSI & live 48h metrics",
+          "Cut 3 watch clips from master",
+          "Watch & listen to all 3 clips",
+          "Write 48h autopsy & learnings",
+          "Commit worktree & post report"
+        ]
+      },
+      "taskKeys": [
+        "OWB:064"
+      ]
     },
     {
       "id": "J6378",
