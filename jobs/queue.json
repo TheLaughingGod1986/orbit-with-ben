@@ -588996,22 +588996,28 @@
           "at": "2026-12-18T15:30Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-18T15:31Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Verified NAS v04 master sha256 6c770730da692e7a5cbb0246f9a4ee3ba3a318e570c17bef169b9f2e8bd99aae (14,191,437 bytes) in both 10_Shorts/ and 06_Final-Exports/v04/, companion files present, v01-v03 untouched"
         }
       ],
-      "remaining_action": "Verifying NAS v04 master SHA-256 and checking watch staging mechanics",
+      "remaining_action": "Copying verified v04 pack to iCloud OWB UAT/033_short04_v04/ and uploading to R2 watch store",
       "kind": "studio",
       "plain": "Stage the Uranus Miranda cliff Short for Ben to watch",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-18T15:30Z",
+        "at": "2026-12-18T15:31Z",
         "by": "gemini",
         "plan": [
           "Verify NAS v04 hash & review pack",
           "Copy to iCloud UAT & upload to R2 watch",
           "Register awaits card & verify Play link",
           "Post thread report & update job state"
-        ]
+        ],
+        "note": "Verified NAS v04 master sha256 6c770730da692e7a5cbb0246f9a4ee3ba3a318e570c17bef169b9f2e8bd99aae (14,191,437 bytes) in bo"
       },
       "taskKeys": [
         "OWB:033"
