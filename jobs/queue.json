@@ -584701,15 +584701,20 @@
           "at": "2026-12-18T02:06Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Verified all pinned SHA-256 hashes, 31/32 unchanged paragraphs byte-identical to v04, only P04 changed (62->45 words), SCRIPT.md 1:1 with NARRATION_v05.txt, and all 78 shots/timings verified programmatically"
+        },
+        {
+          "at": "2026-12-18T02:08Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: P04 VERIFIED live (BB-6, BB-25 HTTP 200); P29 VERIFIED live (NHHC-75 HTTP 200 & NHHC-WWII HTTP 200 with browser UA; reproduced awselb 404 with bare curl UA); BB-20 HTTP 200 verified"
         }
       ],
-      "remaining_action": "Opening BB-6, BB-25, BB-20, and NHHC-75 live to verify P04 and P29",
+      "remaining_action": "Auditing all v05 picture cues, captions, J5783 P4-PIC-1..9, C1..C4, and record consistency",
       "kind": "facts",
       "plain": "Re-check WW2 023 Seabees v05 changed P04 words, P29 live Navy source, and v05 picture cues",
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-18T02:06Z",
+        "at": "2026-12-18T02:08Z",
         "by": "gemini",
         "plan": [
           "Verify v05 hashes & diff",
@@ -584718,7 +584723,7 @@
           "Audit v05 picture cues, captions & records",
           "Write CLAIMS_CHECK_v05.md & open ww2 PR"
         ],
-        "note": "Verified all pinned SHA-256 hashes, 31/32 unchanged paragraphs byte-identical to v04, only P04 changed (62->45 words), S"
+        "note": "P04 VERIFIED live (BB-6, BB-25 HTTP 200); P29 VERIFIED live (NHHC-75 HTTP 200 & NHHC-WWII HTTP 200 with browser UA; repr"
       },
       "taskKeys": [
         "WW2:023"
