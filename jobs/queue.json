@@ -587514,13 +587514,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-18T10:00Z",
-      "eta": "2026-12-18T12:00Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-18T09:58Z",
-      "result": "",
+      "result": "Waiting for: 7-day post-trim readback window opens 2026-12-25T10:00:00Z (7 days after J6347 trim saved 2026-12-18T09:48:33Z)",
       "history": [
         {
           "at": "2026-12-18T09:58Z",
@@ -587531,6 +587531,16 @@
           "at": "2026-12-18T10:00Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-18T10:00Z",
+          "by": "gemini",
+          "what": "blocked: Waiting for: 7-day post-trim readback window opens 2026-12-25T10:00:00Z (7 days after J6347 trim saved 2026-12-18T09:48:33Z)"
+        },
+        {
+          "at": "2026-12-18T10:00Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-25T10:00:00Z"
         }
       ],
       "remaining_action": "After 25 Dec 10:00Z: read 7-day post-trim views, impressions, CTR, retention and regenerated ASR captions for AL_-qlWko_g; record without judging on under 20 new views",
@@ -587544,6 +587554,12 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "date",
+        "condition": "7-day post-trim readback window opens 2026-12-25T10:00:00Z (7 days after J6347 trim saved 2026-12-18T09:48:33Z)",
+        "check_at": "2026-12-25T10:00:00Z",
+        "release": "auto"
       }
     }
   ],
