@@ -590455,7 +590455,7 @@
     {
       "id": "J6386",
       "title": "Verify condition for J6308",
-      "needs": "any",
+      "needs": "mini",
       "repo": "owb",
       "body": "Verify the waiting condition for J6308: Checked 2026-12-18T04:53Z: J6305 (codex seat) still open (Codex on usage limit until Dec 21), only claudecode.md (J6306) in 05_Analytics/tests/panels/hos-013-darwin-thumbs/, J6307 cancelled; no DECISION.md; HOS PR #1212 still OPEN. Needs a non-maker Chief (claude, codex or grok; not gemini) to cancel J6305 now or wait for the 24 h panel fallback at 2026-12-18T21:06Z, then rule on J6308 / PR #1212.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6308 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
       "ref": "",
@@ -590475,13 +590475,26 @@
           "at": "2026-12-18T21:14Z",
           "by": "relay",
           "what": "added"
+        },
+        {
+          "at": "2026-12-18T21:14Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-19T00:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Verify readiness: Non-maker Chief (claude/codex/grok, not gemini) to check J6305/panel state and decide HOS 013 thumbs A/B/C (J6304, PR #1212)",
       "kind": "review",
       "recheck_of": "J6308",
       "due": "2026-12-18T22:14:23+00:00",
-      "due_kind": "condition-verification"
+      "due_kind": "condition-verification",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [
