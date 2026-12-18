@@ -587482,9 +587482,14 @@
           "at": "2026-12-18T10:15Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J6354 as worker (Chief: claude); inspecting v05 assets and live channel state"
+        },
+        {
+          "at": "2026-12-18T10:17Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified NAS & OWB UAT v05 master sha256 8533f8af... (39,962,471 B), cover sha256 5561b617... (1080x1920 NOT A / PLANET?), gate_shorts_open PASS (2026-12-23, 23.67s, 0/24 padded), thumb_preview PASS (near_black 2%), live parent jaAIgi5WuSM Public ('Why Does Pluto Have a Heart? (And Why It Has Zero Craters)'), 0 duplicates, and 2026-12-23T11:30Z slot free"
         }
       ],
-      "remaining_action": "Verify v05 master/cover hashes, gates, live parent jaAIgi5WuSM, and 2026-12-23T11:30Z slot",
+      "remaining_action": "Build and validate Short 5 v05 listing package (PACKAGE_MANIFEST.json + en-GB SRT) in a clean worktree",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -587507,9 +587512,9 @@
         "handled": true
       },
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-18T10:15Z",
+        "at": "2026-12-18T10:17Z",
         "by": "gemini",
         "plan": [
           "Verify v05 master, cover, gates, live parent and slot",
@@ -587518,7 +587523,7 @@
           "Studio finish (cover, Related, Altered, en-GB captions) and read-back",
           "Update UPLOADS/library/status on PR and park for Chief merge"
         ],
-        "note": "Claimed J6354 as worker (Chief: claude); inspecting v05 assets and live channel state"
+        "note": "Verified NAS & OWB UAT v05 master sha256 8533f8af... (39,962,471 B), cover sha256 5561b617... (1080x1920 NOT A / PLANET?"
       },
       "taskKeys": [
         "OWB:034"
