@@ -590226,19 +590226,28 @@
           "at": "2026-12-18T21:05Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-18T21:05Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Fix jobs.py next 4-min CPU scan: skip closed jobs and reuse queue data in elected_for",
+      "remaining_action": "Patch jobs.py and chief_relay.py",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Fix jobs.py next so workers finish claiming in under 5 seconds instead of timing out",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-18T21:05Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Patch claimable/choose_next + chief_relay data param",
+          "Add regression tests",
+          "Run suites + benchmark",
+          "Open PR, post #2029, park for Chief"
+        ]
       }
     },
     {
