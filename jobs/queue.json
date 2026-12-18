@@ -588347,9 +588347,14 @@
           "at": "2026-12-18T12:41Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-18T12:42Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: PR #1216 open (6/6 CI green, head 1f7a63cf) and NAS directory enumerated; checking exact SHA-256 matches and inspecting images"
         }
       ],
-      "remaining_action": "Inspecting NAS files, SHA-256 hashes, and HOS PR #1216 provenance",
+      "remaining_action": "Visually inspecting C v03 master, plate05, and official preview/style/badge sheets",
       "due": "2026-12-20T18:00:00Z",
       "for": "gemini",
       "kind": "review",
@@ -588363,16 +588368,17 @@
       },
       "model": "gemini-agy",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-18T12:41Z",
+        "at": "2026-12-18T12:42Z",
         "by": "gemini",
         "plan": [
           "Inspect NAS hashes & PR #1216 provenance",
           "Visually inspect C v03 & sheets",
           "Verify HOS §2 rules & locked facts",
           "Open OWB review PR & park for Chief"
-        ]
+        ],
+        "note": "PR #1216 open (6/6 CI green, head 1f7a63cf) and NAS directory enumerated; checking exact SHA-256 matches and inspecting "
       },
       "taskKeys": [
         "HOS:137"
