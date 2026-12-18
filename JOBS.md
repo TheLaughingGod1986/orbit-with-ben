@@ -99,16 +99,15 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6232 | mini | blocked | codex | – | 137 shots · review · HOS 137: re-time the picture plan to the passed voice-overs and price it |  |
 | J6255 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6259 | mini | open | – | – | 137 thumbs · for codex · review · Packaging panel (codex): HOS 137 corrected thumbnail C v02 RESISTOR / STARTED / HEART (J6258, PR #1199) |  |
-| J6261 | mini | open | – | – | 137 thumbs · for cursor · review · Packaging panel (cursor): HOS 137 corrected thumbnail C v02 RESISTOR / STARTED / HEART (J6258, PR #1199) |  |
-| J6262 | any | open (after J6261) | – | – | 137 thumbs · chief · Packaging panel decision: HOS 137 corrected thumbnail C v02 RESISTOR / STARTED / HEART (J6258, PR #1199) |  |
+| J6262 | any | open | – | – | 137 thumbs · chief · Packaging panel decision: HOS 137 corrected thumbnail C v02 RESISTOR / STARTED / HEART (J6258, PR #1199) |  |
 | J6268 | mini | blocked | gemini | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): post and pin comment once Public (Sat 19 Dec 17:00Z) |  |
 | J6269 | mini | blocked | gemini | – | 014 upload · studio · Field Order History analytics read -wX7mzNM4DY 48h |  |
 | J6295 | mini | open (after J5092) | – | – | review · `gemini-argon` · Retention autopsy (48h): "The Dive Bomber Built to Pull Out Even If Its Pilot Blacked Out" (YR4Hbvg5-iw) |  |
 | J6302 | mini | blocked | gemini | – | studio · Read back thumbnail tests T060 and T061 on Jupiter (-jmMROGoZCM) and Andromeda (ojk-dfOpAmw) (14-day) |  |
-| J6303 | any | blocked | gemini | – | 013 edit · for claude · chief · HOS 013: non-producer Chief ruling on J6289 cut v01 review (HOS PR #1211 / #1210) and queue v02 polish pass | J6289 |
 | J6305 | mini | open | – | – | HOS:013 thumbs · for codex · review · Packaging panel (codex): HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) | J6304 |
-| J6307 | mini | blocked | claudecode | – | HOS:013 thumbs · review · Packaging panel (cursor): HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) | J6304 |
 | J6308 | any | blocked | gemini | – | HOS:013 thumbs · chief · Packaging panel decision: HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) | J6304 |
+| J6318 | mini | open | – | – | 013 edit · assembly · HOS 013: cut v02 polish pass from the J6303 ruling |  |
+| J6319 | mini | open (after J6318) | – | – | 013 edit · for macbook-2 · review · HOS 013: independent review of cut v02 before Ben's watch |  |
 
 Recently finished:
 
@@ -121,4 +120,4 @@ Recently finished:
 - J6311 done: OWB Gliese Oort Cloud Short (f17XCtUmN-g): update description line 1 to live long title (J6310) (Applied J6310 Fix 1 in Studio CDP 9223 (metadata_update 200 at 2026-12-17T21:49:16Z, no reauth, £0): f17XCtUmN-g line 1 -> 'What Happens When a Star Enters Our Solar System?'. Reload + Data API after = 1,558 chars / 1,567 bytes, SHA-256 6645df7dcb7894d30bf8b6ba77007ef48fe01ba80d4bb489b09795978144f880; tail 8cfbb0a2...a4b3 byte-identical; protected fields diff {} (Related F-jImX5h7ws, privacy public). 7WOH8YGkPgU untouched. Receipts + records in worker PR #2074 (ca2b860f) for Chief merge; thread report posted.)
 - J6310 done: Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) (Chief ACCEPT of read-only audit; PR #2073 merged to main as c24afd38842cd4579858749a4edd5af8e72e6084 (head 020b9b3c0471ade7450570ddd7db9cfdf79aba3e, J2531 data-only exception). Approved Fix 1 only as J6311 (studio, after J6310): replace f17XCtUmN-g description line 1 with 'What Happens When a Star Enters Our Solar System?' (before sha256 c2ce8327e6167be03d8f5a45dcad4593e6a4a23d9a9e5782d68492714fd5e8bf -> after 6645df7dcb7894d30bf8b6ba77007ef48fe01ba80d4bb489b09795978144f880; tail 8cfbb0a2a9d364615efe85d5a080f8be1f16d59abe894419a046c377419cb4a3 byte-identical; live API independently verified on f17XCtUmN-g and F-jImX5h7ws). Declined 7WOH8YGkPgU pre-11 Dec template note (keep untouched per J5532/J5525). Existing J5023/J5220/J4155 holds untouched. £0, no live Studio mutation in this review.)
 - J6309 done: Verify condition for J6252 (done)
-- J6306 done: Packaging panel (claudecode): HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) (done)
+- J6307 cancelled: Packaging panel (cursor): HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) (Cancelled by the Chief (claude, 18 Dec): Cursor is out on its weekly usage limit (J6312, 17 Dec 22:10Z) and no other non-maker critic is free without repeating a seat. The panel decision goes ahead with the critiques it has.)

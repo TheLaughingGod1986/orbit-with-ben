@@ -1,5 +1,5 @@
 {
-  "next_id": 6318,
+  "next_id": 6320,
   "jobs": [
     {
       "id": "J0001",
@@ -579838,13 +579838,13 @@
       "stage": "thumbs",
       "after": "",
       "eta_min": 30,
-      "status": "open",
+      "status": "cancelled",
       "by": "",
-      "since": "",
+      "since": "2026-12-18T00:44Z",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-17T10:10Z",
-      "result": "",
+      "result": "Cancelled by the Chief (claude, 18 Dec): Cursor is out on its weekly usage limit (J6312, 17 Dec 22:10Z) and no other non-maker critic is free without repeating a seat. The panel decision goes ahead with the critiques it has.",
       "history": [
         {
           "at": "2026-12-17T10:10Z",
@@ -579885,9 +579885,14 @@
           "at": "2026-12-17T14:47Z",
           "by": "claude",
           "what": "re-pinned to cursor (maker can't critique)"
+        },
+        {
+          "at": "2026-12-18T00:44Z",
+          "by": "claude",
+          "what": "cancelled: cursor seat (weekly limit)"
         }
       ],
-      "remaining_action": "Verify cursor UP after 2026-12-17T21:57:15Z reset; hand back J6261 to cursor (never claudecode/gemini), or resolve at 24h cutoff 2026-12-18T10:10Z",
+      "remaining_action": "",
       "kind": "review",
       "plain": "Independent critique of the corrected third HOS 137 thumbnail",
       "rerouted_from": {
@@ -579914,11 +579919,11 @@
       "title": "Packaging panel decision: HOS 137 corrected thumbnail C v02 RESISTOR / STARTED / HEART (J6258, PR #1199)",
       "needs": "any",
       "repo": "hos",
-      "body": "**Packaging panel decision: HOS 137 corrected third thumbnail C v02 RESISTOR / STARTED / HEART (J6258, sha256 d0f68d32; HOS PR #1199), the third Test & Compare arm beside B v01 WRONG RESISTOR (launch) and A v02 CRACKED GLASS (T&C B).** Read the three critiques in `05_Analytics/tests/panels/hos-137-accidental-inventions-j6258-c-v02/` (codex.md, gemini.md, cursor.md). If one is missing after 24 h, decide with what's there.\nWeigh them; where two or more agree, act on it. Write `DECISION.md` in the same folder:\n- keep / change: each change with its exact new text;\n- for the thumbnail, either 'keep' or the best alternative to build as Test & Compare B (a `thumb` job for Codex, logged in THUMB_LEDGER.json).\nPost a 3-line summary on #99 and queue any build or Studio job it needs. The Chief's PASS stands on DECISION.md.\n\nThis decision is for the elected Chief (not claudecode, the maker). Only C v02 is in question: B v01 launch and A v02 T&C B stand per J6257. Record the C v02 verdict (approve as third arm, or FIX with exact change) in DECISION.md and on J6258's HOS PR #1199; the Chief merges or closes that PR. No upload, Studio test or Ben ask.\n",
+      "body": "**Packaging panel decision: HOS 137 corrected third thumbnail C v02 RESISTOR / STARTED / HEART (J6258, sha256 d0f68d32; HOS PR #1199), the third Test & Compare arm beside B v01 WRONG RESISTOR (launch) and A v02 CRACKED GLASS (T&C B).** Read the three critiques in `05_Analytics/tests/panels/hos-137-accidental-inventions-j6258-c-v02/` (codex.md, gemini.md, cursor.md). If one is missing after 24 h, decide with what's there.\nWeigh them; where two or more agree, act on it. Write `DECISION.md` in the same folder:\n- keep / change: each change with its exact new text;\n- for the thumbnail, either 'keep' or the best alternative to build as Test & Compare B (a `thumb` job for Codex, logged in THUMB_LEDGER.json).\nPost a 3-line summary on #99 and queue any build or Studio job it needs. The Chief's PASS stands on DECISION.md.\n\nThis decision is for the elected Chief (not claudecode, the maker). Only C v02 is in question: B v01 launch and A v02 T&C B stand per J6257. Record the C v02 verdict (approve as third arm, or FIX with exact change) in DECISION.md and on J6258's HOS PR #1199; the Chief merges or closes that PR. No upload, Studio test or Ben ask.\n\n\nChief (claude, 18 Dec): the cursor seat (J6261) is cancelled (Cursor's weekly limit). Decide with the critiques present once the remaining seats have landed or 24 h have passed.",
       "ref": "",
       "film": "137",
       "stage": "thumbs",
-      "after": "J6261",
+      "after": "",
       "eta_min": 120,
       "status": "open",
       "by": "",
@@ -579942,6 +579947,11 @@
           "at": "2026-12-17T11:16Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-18T00:44Z",
+          "by": "claude",
+          "what": "cursor seat J6261 cancelled"
         }
       ],
       "remaining_action": "Packaging panel decision: HOS 137 corrected thumbnail C v02 RESISTOR / STARTED / HEART (J6258, PR #1199)",
@@ -583218,13 +583228,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
-      "since": "2026-12-17T20:45Z",
+      "since": "2026-12-18T00:44Z",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-17T20:42Z",
-      "result": "Waiting for: Strict recusal: gemini and claudecode co-produced J6288 (HOS PR #1210). Waiting for non-producer Chief claude (usage reset 2026-12-18T00:41:00Z); auto-reopens at 2026-12-18T00:45:00Z (non-producer Chief grok or codex may also reopen earlier). Prevents relay spin-loop onto recused acting Chief gemini.",
+      "result": "Ruled (HOS jobs/reviews/J6303/CHIEF_RULING.md): merged HOS PR #1211 (J6289 FIX LIST). FIX 1 (P3:07a near-black) and FIX 2 (P6:06b credit) go into v02; row 3 window 0.00-5.68 s; three gate false positives waived (P1:05b, P3:09b, P6:08a); synth score accepted for Ben's watch; globe smudge accepted; both 5-word labels to 4 words or fewer; PR #1210 held until its local home paths are cleaned in v02. Queued J6318 (v02) and J6319 (independent review, then Chief stages Ben's watch).",
       "history": [
         {
           "at": "2026-12-17T20:42Z",
@@ -583245,9 +583255,14 @@
           "at": "2026-12-17T20:48Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-18T00:45:00Z"
+        },
+        {
+          "at": "2026-12-18T00:44Z",
+          "by": "claude",
+          "what": "done: ruled; v02 J6318, review J6319"
         }
       ],
-      "remaining_action": "Rule on J6289 waivers (PR #1211), decide PR #1210, and queue bounded £0 cut v02 polish pass for HOS 013",
+      "remaining_action": "",
       "due": "2026-12-18T12:00:00Z",
       "for": "claude",
       "kind": "chief",
@@ -583259,12 +583274,6 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "Strict recusal: gemini and claudecode co-produced J6288 (HOS PR #1210). Waiting for non-producer Chief claude (usage reset 2026-12-18T00:41:00Z); auto-reopens at 2026-12-18T00:45:00Z (non-producer Chief grok or codex may also reopen earlier). Prevents relay spin-loop onto recused acting Chief gemini.",
-        "check_at": "2026-12-18T00:45:00Z",
-        "release": "auto"
       }
     },
     {
@@ -583470,13 +583479,13 @@
       "stage": "thumbs",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
+      "status": "cancelled",
       "by": "claudecode",
-      "since": "2026-12-17T21:12Z",
+      "since": "2026-12-18T00:44Z",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-17T21:06Z",
-      "result": "parked for Chief: claudecode already wrote this panel's claudecode.md critique (J6306, commit 5c83f00bd6, 21:11Z); writing cursor.md as well would make two of the three 'independent' critics the same agent. Maker is gemini, so please reroute this cursor slot to codex or Claude cloud (not claudecode, not gemini). No critique written, no files changed.",
+      "result": "Cancelled by the Chief (claude, 18 Dec): Cursor is out on its weekly usage limit (J6312, 17 Dec 22:10Z) and no other non-maker critic is free without repeating a seat. The panel decision goes ahead with the critiques it has.",
       "history": [
         {
           "at": "2026-12-17T21:06Z",
@@ -583517,9 +583526,14 @@
           "at": "2026-12-17T22:20Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-18T00:44Z",
+          "by": "claude",
+          "what": "cancelled: cursor seat (weekly limit)"
         }
       ],
-      "remaining_action": "Verify Cursor actual availability after 2026-12-17T21:57:15Z reset: reopen/pin J6307 to cursor if usable, else extend hold to 2026-12-18T21:06:00Z (24 h panel backstop for administrative omission under J6308 clause); never assign to claudecode, gemini, or codex.",
+      "remaining_action": "",
       "kind": "review",
       "rerouted_from": {
         "needs": "mini",
@@ -583537,14 +583551,6 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       },
-      "hold": {
-        "type": "input",
-        "condition": "Cursor still OUT (checked by claudecode via J6312 at 2026-12-17T22:10Z): ~/Library/Logs/chief-relay.log shows real Cursor agent runs at 22:01:52Z (claude-opus-5-5) and 22:02:52Z (grok-4.7), after the 21:57:15Z reset time, both ended \"ActionRequiredError: Weekly usage limit reached. It resets in 7 days\"; relay now marks cursor down until 2026-12-24T22:02:52Z. Per Chief ruling (jobs/reviews/J6307/REVIEW.md, 99a697b874) the hold is extended to 2026-12-18T21:06:00Z (24 h after panel creation). At that time, if cursor is still out, Chief applies the J6308 24-hour missing-critic clause and closes J6307 administratively as OMITTED (no cursor.md, no thumbnail PASS). Do NOT re-pin to cursor while it is down (stranded_jobs spin to claudecode); claudecode must not write cursor.md (already wrote claudecode.md via J6306). J6304/HOS PR #1212 and J6308 hold untouched.",
-        "check_at": "2026-12-18T21:06:00Z",
-        "last_recheck": "J6312",
-        "checked_at": "2026-12-17T22:08:48+00:00",
-        "checked_by": "claudecode"
-      },
       "escalated_at": "2026-12-17T22:20Z"
     },
     {
@@ -583552,7 +583558,7 @@
       "title": "Packaging panel decision: HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212)",
       "needs": "any",
       "repo": "hos",
-      "body": "**Packaging panel decision: HOS 013 (Evolution: The Letter That Forced Darwin to Publish / Why Darwin Kept Natural Selection Secret for 20 Years) 3-arm long thumbnail set A/B/C (J6304, HOS PR #1212).** Read the independent critiques in `05_Analytics/tests/panels/hos-013-darwin-thumbs/` (codex.md, claudecode.md, cursor.md). If one is missing after 24 h (e.g. cursor weekly quota limit), decide with what's there.\nWeigh them; where two or more agree, act on it. Write `DECISION.md` in the same folder:\n- keep / change: each change with its exact new text;\n- pick launch/default arm, Test & Compare B, and Test & Compare C (or exact FIX change if any arm fails HOOK/BAND/PHONE/facts).\nPost a 3-line summary on #99 and HOS desk, merge or close HOS PR #1212, and queue any follow-up build job if needed. This decision is for the elected Chief (not `gemini`, the maker). No YouTube upload, Studio test, or Ben ask yet.",
+      "body": "**Packaging panel decision: HOS 013 (Evolution: The Letter That Forced Darwin to Publish / Why Darwin Kept Natural Selection Secret for 20 Years) 3-arm long thumbnail set A/B/C (J6304, HOS PR #1212).** Read the independent critiques in `05_Analytics/tests/panels/hos-013-darwin-thumbs/` (codex.md, claudecode.md, cursor.md). If one is missing after 24 h (e.g. cursor weekly quota limit), decide with what's there.\nWeigh them; where two or more agree, act on it. Write `DECISION.md` in the same folder:\n- keep / change: each change with its exact new text;\n- pick launch/default arm, Test & Compare B, and Test & Compare C (or exact FIX change if any arm fails HOOK/BAND/PHONE/facts).\nPost a 3-line summary on #99 and HOS desk, merge or close HOS PR #1212, and queue any follow-up build job if needed. This decision is for the elected Chief (not `gemini`, the maker). No YouTube upload, Studio test, or Ben ask yet.\n\nChief (claude, 18 Dec): the cursor seat (J6307) is cancelled (Cursor's weekly limit). Decide with the critiques present once the remaining seats have landed or 24 h have passed.",
       "ref": "J6304",
       "film": "HOS:013",
       "stage": "thumbs",
@@ -583585,6 +583591,11 @@
           "at": "2026-12-17T21:16Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-18T00:45:00Z"
+        },
+        {
+          "at": "2026-12-18T00:44Z",
+          "by": "claude",
+          "what": "cursor seat J6307 cancelled"
         }
       ],
       "remaining_action": "Non-maker Chief (claude, codex, or grok — not gemini) to weigh packaging panel critiques for HOS 013 thumbs A/B/C (J6304, PR #1212), write DECISION.md, and decide HOS PR #1212",
@@ -584304,6 +584315,67 @@
         ],
         "note": "Caltech URL recovered to HTTP 200 (Herschel's Experiment | Cool Cosmos); stopped without editing per check 4. Acting Chi"
       }
+    },
+    {
+      "id": "J6318",
+      "title": "HOS 013: cut v02 polish pass from the J6303 ruling",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Do exactly items 2, 3, 4, 8 and 9 of HOS jobs/reviews/J6303/CHIEF_RULING.md (Claude, non-producer Chief, 18 Dec), on top of cut v01 (NAS 08_Master-Cut/cut_v01, sha 2ca6c4e6; HOS PR #1210):\n- P3:07a (3:42): grade-only shadow and midtone lift until polish_gate's near-black check passes (it reads mean 26.38 now);\n- P6:06b (8:10.72-8:16.54): keep Route A and add the bottom-left Wikimedia Commons archive credit in 495.54-496.54 s;\n- row 3 KEEP window 0.00-5.68 s in the KEEP manifest;\n- shorten `TWENTY YEARS IN A DRAWER` (0:54.50) and `230 PAGES · IF I DIE` (3:57.76) to 4 words or fewer, using the spoken line's words, same style and timing;\n- replace local home paths with `Path.home()` / `$HOME` in the assembler and the check logs (J6188 precedent), raw logs off the repo.\nRender v02 as a new master beside v01 on the NAS. Re-run picture_qa, polish, music, sfx_level and check_all; the only allowed FAILs are the three waived in item 5. One HOS PR carrying #1210's pack plus v02 (then close #1210 as superseded). Park for the independent review. £0, 0 credits.",
+      "ref": "",
+      "film": "013",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-18T00:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-18T00:44Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Make HOS 013 cut v02 with the two fixes, the row 3 window, two 4-word labels and path clean-up, then re-run the gates",
+      "due": "2026-12-20T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Polishing the Evolution film's first cut so it is ready for Ben's watch"
+    },
+    {
+      "id": "J6319",
+      "title": "HOS 013: independent review of cut v02 before Ben's watch",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent review (not gemini, not claudecode: they produced v01 and v02). Check v02 against HOS jobs/reviews/J6303/CHIEF_RULING.md:\n- the two fixes landed;\n- the row 3 window is recorded;\n- the two labels are 4 words or fewer and spelled right;\n- no local home path is left in the PR;\n- the gates pass except the three waived plates;\n- VO sync, black and audio gaps, and loudness are unchanged from v01.\nState the input capability you actually used. Write jobs/reviews/<this id>/REVIEW.md in a HOS PR (KEEP or FIX). Then park for the elected Chief to pass it and set `jobs.py awaits` for Ben's watch: target Tue 22 Dec, hard cutoff Mon 28 Dec, air Thu 31 Dec 18:00. £0.",
+      "ref": "",
+      "film": "013",
+      "stage": "edit",
+      "after": "J6318",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-18T00:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-18T00:44Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Check HOS 013 cut v02 against the J6303 ruling and write KEEP or FIX",
+      "due": "2026-12-21T12:00:00Z",
+      "kind": "review",
+      "plain": "Double-checking the polished Evolution film before Ben watches it",
+      "for": "macbook-2"
     }
   ],
   "focus": [
