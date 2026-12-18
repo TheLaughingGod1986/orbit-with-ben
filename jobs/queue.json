@@ -496715,6 +496715,11 @@
           "at": "2026-12-18T03:54Z",
           "by": "relay",
           "what": "condition verification queued: J6331"
+        },
+        {
+          "at": "2026-12-18T03:58Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-18T06:00:00Z"
         }
       ],
       "remaining_action": "Awaiting J6329 media QA and J6330 Chief decision on v05 (PR #2080 merged)",
@@ -496737,10 +496742,12 @@
         "note": "v05 8533f8af rendered; 7/7 gates rc=0; E1/captions/splices/cover/parent title clean; evidence PR #2080"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Chief review (Gemini, 18 Dec 2026): verified NAS v05 hashes (8533f8af...07a8, v01-v03 untouched), independent terminal_loop.validate (rendered_correspondence eligible_cut=7 MAE<=4.94), and local privacy/core checks; locally merged PR #2080 (b0494243c4 -> main 30f7059f05) as evidence only (not Short PASS). Waiting on independent non-producer media QA J6329 (audio_input+moving_video_input; producer claudecode excluded) and dependent independent Chief decision J6330 (preferring claude after 04:41Z) before any Short PASS or Ben UAT watch. J4931 and 034 edit remain held; £0 spend.",
-        "check_at": "2026-12-18T04:54:16+00:00",
-        "recheck_task": "J6331"
+        "type": "input",
+        "condition": "NOT MET at 03:59Z (J6331 check): independent non-producer media QA J6329 still claimed by gemini (step 1 of 4: NAS v05 sha 8533f8af... re-verified, capabilities recorded; watch/listen verdict not yet given) and dependent independent Chief decision J6330 still open. Prior evidence unchanged: NAS v05 hashes, terminal_loop.validate eligible_cut=7 MAE<=4.94, PR #2080 evidence-only merge (not Short PASS). No Short PASS or Ben UAT watch until J6329 verdict + J6330 decision. J4931 and 034 edit remain held; £0 spend.",
+        "check_at": "2026-12-18T06:00:00Z",
+        "last_recheck": "J6331",
+        "checked_at": "2026-12-18T03:58:21+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
