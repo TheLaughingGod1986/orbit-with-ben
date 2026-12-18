@@ -1,0 +1,64 @@
+{
+  "job": "J6346",
+  "video_id": "55AEQwvs36g",
+  "authority": "Ben (18 Dec 2026 in chat) + Chief ruling (claude, jobs/reviews/J6346/CHIEF_RULING.md) for Cut A only",
+  "cut_saved_by": "gemini",
+  "editor_saved_utc": "2026-12-18T09:01:10Z",
+  "removed_seconds": 12.0,
+  "removed_frames_24fps": 288,
+  "original_timecode_24fps": "0:09:12-0:21:12",
+  "before_duration": "PT9M20S",
+  "before_duration_ms": 559125,
+  "after_duration": "PT9M8S",
+  "actual_duration_ms": 547085,
+  "readback_utc": "2026-12-18T09:12:07Z",
+  "processing": "succeeded (VIDEO_PROCESSING_STATUS_EDITED, edit v1)",
+  "privacy": "public (unchanged)",
+  "test": "T048 (experimentId=4) CREATOR_EXPERIMENT_STATE_FINISHED (13 Dec 2026); none running (unchanged)",
+  "before_retention": {
+    "source": "YouTube Analytics (18 Dec 2026 snapshot; 05_Analytics/owb/HOME_TRIALS_SATURN_VENUS_2026-12-18.md)",
+    "views": 218,
+    "impressions_approx": 1270,
+    "curve_pct": {
+      "0:05": 95,
+      "0:11": 75,
+      "0:16": 45,
+      "0:22": 35
+    }
+  },
+  "description_sha256": "78dc2c6198e18827612a7e3f1fbdbb1ff90c3e13e7d0316246f279122f223cfb",
+  "description_file": "11_Upload-Package/Descriptions/saturn_long_description_v05.txt",
+  "chapters": [
+    "0:00 The Rings Are Falling",
+    "1:57 Ice, Not Rock",
+    "3:27 The Rain Into Saturn",
+    "5:45 When the Rings Were New",
+    "7:11 Saturn Without Them"
+  ],
+  "description_change": "Only chapter block shifted; live description text (including Next in the series link to h8HGfyShEHI) preserved byte-for-byte. All 4 shifted chapters verified on their chapter cards in Studio Editor.",
+  "captions": {
+    "language": "en-GB",
+    "status": "serving",
+    "file": "11_Upload-Package/Captions/saturn_long_v03f_en-GB_trimJ6346.srt",
+    "original_file_unchanged": "11_Upload-Package/Captions/saturn_long_v03f_en-GB.srt",
+    "cues": 144,
+    "dropped_cues": "5-7 (Stay with me... and Saturn with nothing around it at all.)",
+    "auto_retime_delta_ms": 2,
+    "correction": "Uploaded prepared 144-cue retimed en-GB SRT (shifted -12000ms from cue 8); read back serving 144 cues matching exact timestamps and text.",
+    "sha256": "6ad7ef4803379989bef9ec369a3894f8587a56eef8a93d0c1040e8789d4808eb"
+  },
+  "end_screen": {
+    "start_ms": 527127,
+    "duration_ms": 20000,
+    "ends_ms": 547127,
+    "targets": [
+      "video:y-SPHQ0-VjQ",
+      "subscribe",
+      "playlist:PLdoEpeiktw_Y"
+    ],
+    "change": "YouTube auto-shifted from 539125ms to 527127ms (-11998ms); all 3 elements intact, no manual edit needed."
+  },
+  "revert_to_original_offered": false,
+  "revert_note": "Studio Save dialog stated edits are permanent and cannot be undone (Google Takeout only); post-edit Editor more menu offers only Keyboard shortcuts (no Revert to original button).",
+  "media_review": "Cut boundaries (0:09:12-0:21:12) verified against master waveform & faster-whisper (zero clipped words), Studio Editor preview jump (9.355s -> 21.547s), and post-edit Studio Editor chapter card frames. No public playback."
+}
