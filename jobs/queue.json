@@ -585923,13 +585923,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-18T06:12Z",
-      "eta": "2026-12-18T08:12Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-18T06:03Z",
-      "result": "",
+      "result": "parked for Chief: J5643 condition MET (T052 finished 17 Dec 18:21Z, no winner, arm 1 live; evidence PR #2082, recheck recorded). Reopen is Chief-only: python3 scripts/jobs.py reopen J5643 --agent <chief> --reason 'J6336: T052 finished, no winner' --git ; then close J6336 and merge PR #2082",
       "history": [
         {
           "at": "2026-12-18T06:03Z",
@@ -585940,6 +585940,11 @@
           "at": "2026-12-18T06:12Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-18T06:13Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: J5643 condition MET (T052 finished 17 Dec 18:21Z, no winner, arm 1 live; evidence PR #2082, recheck recorded). Reopen is Chief-only: python3 scripts/jobs.py reopen J5643 --agent <chief> --reason 'J6336: T052 finished, no winner' --git ; then close J6336 and merge PR #2082"
         }
       ],
       "remaining_action": "Verify readiness: Re-read T052 result read-only on HOS Studio 9460 and record via thumb_ledger.py result",
