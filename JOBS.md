@@ -104,11 +104,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6305 | mini | open | – | – | HOS:013 thumbs · for codex · review · Packaging panel (codex): HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) | J6304 |
 | J6308 | any | blocked | gemini | – | HOS:013 thumbs · chief · Packaging panel decision: HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) | J6304 |
 | J6319 | mini | open (after J6318) | – | – | 013 edit · for macbook-2 · review · HOS 013: independent review of cut v02 before Ben's watch |  |
-| J6341 | mini | claimed | claudecode | 2026-12-18T09:07Z | review · Verify condition for J5477 |  |
 | J6342 | mini | claimed | gemini | 2026-12-18T07:47Z | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
 
 Recently finished:
 
+- J6341 done: Verify condition for J5477 (done)
 - J6340 done: Field Order History channel totals read 2026-12-18 (done)
 - J6339 done: Verify condition for J5924 (done)
 - J6338 done: Verify condition for J6262 (Condition NOT MET for J6262 (HOS:137) at 2026-12-18T06:19Z. Kept J6262 blocked with updated wait (--type input --recheck J6338 --check-at 2026-12-18T10:15:00Z) and refreshed remaining_action: (1) panel dir has only gemini.md (J6260, f37061a175); J6259 (codex) still open with no codex.md/PR/branch (codex down on usage limit until Dec 21 23:05); J6261 (cursor) cancelled; 24 h from 2026-12-17T10:10Z panel creation does not elapse until 2026-12-18T10:10Z; (2) separation of duties stands (claudecode built C v02 in J6258, HOS PR #1199 still OPEN; Claude cloud down since 04:41Z). Posted thread report #7832158668. Zero spend, no media/YouTube/schedule changes.)
@@ -118,4 +118,3 @@ Recently finished:
 - J6334 done: Verify condition for J6308 (J6308 condition still unmet at 04:53Z (J6305 codex seat open, only claudecode.md, no DECISION.md, HOS PR #1212 OPEN); hold re-recorded with --recheck J6334, next check 2026-12-18T21:10Z (after 24 h panel fallback). Chief can cancel J6305 and rule sooner.)
 - J6333 done: OWB 034 Pluto Short 5 v05: stage for Ben's watch (Staged 034_short05_pluto_reclassify_v05.mp4 (sha256 8533f8afc5b3516e26f13004e681de6b8d1eb97da959fff3bbe3120b25f507a8, 39,962,471 bytes) to OWB UAT/034_short05_pluto_reclassify_v05.mp4 and R2 watch store (owb-034-v05-636341cf27673035e0ac, ETag/MD5 c64306525b7d130dd86a49437e79fa39); armed awaits_ben (due 2026-12-21 18:00 London); verified OWB:ASK:J6333 in Needs your review with 302->200 Play link and board_check ok:true. J4931 stays held. GBP 0.)
 - J6332 done: Verify condition for J6330 (Condition verified met: Claude (elected Chief, independent of the producers gemini and claudecode) merged PR #2081 (head 273ee68b50, on main) and closed J6330 as done at 04:44Z with a Short PASS on 034_short05_pluto_reclassify_v05.mp4 sha 8533f8af (jobs/reviews/J6330/CHIEF_DECISION.md). J6330 is already closed, so there is no hold to reopen or recheck. Routing to Ben's watch is queued as J6333.)
-- J6331 done: Verify condition for J5302 (done)
