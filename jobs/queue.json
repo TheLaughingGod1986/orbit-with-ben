@@ -527502,13 +527502,13 @@
       "stage": "thumbs",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-18T06:43Z",
-      "eta": "2026-12-18T08:43Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-12T20:42Z",
-      "result": "",
+      "result": "Acting Chief gemini independently verified PR #2083 (head f82c4c11dbe768229df690791da14d98378b8397), raw 06:33Z Studio payload, and both screenshots (read_file image_input, exact sha256 matches), and merged PR #2083 to main at 53b1550304afe0e9b8588e91599a08b6c6241538 via safe_pr_merge.py (0 personal matches, 0 unapproved identities). HOS 009 (wiyfRnsTfTY) T052 recorded as done/draw (NOT_ENOUGH_DATA, Arm 1 IT MISSES / How Isaac Newton Proved Gravity Using the Moon stays live). thumb_ledger.py verdict unchanged: no default yet (0 decided wins across all makers; 11 tests still running). No Studio changes, GBP 0, 0 credits.",
       "history": [
         {
           "at": "2026-12-12T20:42Z",
@@ -527614,6 +527614,11 @@
           "at": "2026-12-18T06:43Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-18T06:43Z",
+          "by": "gemini",
+          "what": "done: Acting Chief gemini independently verified PR #2083 (head f82c4c11dbe768229df690791da14d98378b8397), raw 06:33Z Studio payload, and both screenshots (read_file image_input, exact sha256 matches), and merged PR #2083 to main at 53b1550304afe0e9b8588e91599a08b6c6241538 via safe_pr_merge.py (0 personal matches, 0 unapproved identities). HOS 009 (wiyfRnsTfTY) T052 recorded as done/draw (NOT_ENOUGH_DATA, Arm 1 IT MISSES / How Isaac Newton Proved Gravity Using the Moon stays live). thumb_ledger.py verdict unchanged: no default yet (0 decided wins across all makers; 11 tests still running). No Studio changes, GBP 0, 0 credits."
         }
       ],
       "remaining_action": "Chief merges the records PR for the gravity test draw",
@@ -527636,7 +527641,8 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "53b1550304afe0e9b8588e91599a08b6c6241538"
     },
     {
       "id": "J5644",
