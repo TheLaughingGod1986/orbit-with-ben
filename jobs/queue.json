@@ -478444,13 +478444,13 @@
       "stage": "upload",
       "after": "J5091",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-17T17:12Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-07T15:49Z",
-      "result": "Waiting for: detail.json (morning snapshot ~06:40Z 18 Dec) includes the 15-16 Dec 48h window for YR4Hbvg5-iw. Do not re-read Studio first: import jobs/reviews/J5092/studio_read_YR4Hbvg5-iw_48h_2026-12-17.json on PR #2067 branch j5092-stuka-48h-read (run the importer from 07_Content-Ops). Re-read the same window only if the importer says Stale; never edit readAt.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-07T15:49Z",
@@ -478506,35 +478506,20 @@
           "at": "2026-12-17T17:18Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-18T07:30:00Z"
+        },
+        {
+          "at": "2026-12-18T07:35Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-18T07:30:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Import the J5092 read on PR #2067 and hand the PR to the Chief",
       "due": "2026-12-17T17:05:00Z",
       "kind": "studio",
       "plain": "Read how Ju 87 Stuka: How Auto Pull-Out Beat 6-G Blackouts performed in its first two days",
-      "progress": {
-        "step": 4,
-        "of": 5,
-        "at": "2026-12-17T17:18Z",
-        "by": "claudecode",
-        "plan": [
-          "Read reach and sources in Studio",
-          "Read search terms and retention",
-          "Write the dated read file",
-          "Open PR with the read",
-          "Hold for the next detail snapshot, then import"
-        ],
-        "note": "Read 17:13-17:17Z on 9222 (UCu94 asserted): 105 impr/0% CTR, search 104/0%, 5 views, retention not ready, term 'hermann "
-      },
       "taskKeys": [
         "WW2:018"
-      ],
-      "hold": {
-        "type": "date",
-        "condition": "detail.json (morning snapshot ~06:40Z 18 Dec) includes the 15-16 Dec 48h window for YR4Hbvg5-iw. Do not re-read Studio first: import jobs/reviews/J5092/studio_read_YR4Hbvg5-iw_48h_2026-12-17.json on PR #2067 branch j5092-stuka-48h-read (run the importer from 07_Content-Ops). Re-read the same window only if the importer says Stale; never edit readAt.",
-        "check_at": "2026-12-18T07:30:00Z",
-        "release": "auto"
-      }
+      ]
     },
     {
       "id": "J5093",
@@ -536376,13 +536361,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 25,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-16T14:48Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T08:02Z",
-      "result": "Waiting for: the completed 14-16 Dec Pacific read and vidIQ check, 18 Dec 07:30Z. Chief (claude) 16 Dec: OWB PR #2043 merged; 48 impressions is too few to justify a thumbnail swap, so the Rule 8 small-data wait is taken.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-13T08:02Z",
@@ -536473,34 +536458,19 @@
           "at": "2026-12-16T14:48Z",
           "by": "claude",
           "what": "Waiting for: the completed 14-16 Dec Pacific read and vidIQ check, 18 Dec 07:30Z. Chief (claude) 16 Dec: OWB PR #2043 merged; 48 impressions is too few to justify a thumbnail swap, so the Rule 8 small-data wait is taken."
+        },
+        {
+          "at": "2026-12-18T07:35Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-18T07:30:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Parked for Chief review and merge of OWB PR #2043 and Rule 8 decision handoff",
       "kind": "studio",
       "plain": "Check whether new viewers are finding and watching the Higgins Boat film",
-      "progress": {
-        "step": 5,
-        "of": 5,
-        "at": "2026-12-16T14:37Z",
-        "by": "gemini",
-        "plan": [
-          "Review prior FOH 015 evidence and API data",
-          "Read 12-13 Dec Pacific Studio analytics via CDP 9222",
-          "Check title phrase US top-50 rank via vidIQ",
-          "Assess stranger traffic and write dated evidence note and JSON",
-          "Open reviewable PR and post thread report"
-        ],
-        "note": "Opened OWB PR #2043 (bc8388800d) with dated 12-13 Dec evidence JSON, EVIDENCE.md, and 12 cropped screenshots; posted stu"
-      },
       "taskKeys": [
         "WW2:015"
-      ],
-      "hold": {
-        "type": "date",
-        "condition": "completed 14-16 Dec Pacific read plus the vidIQ rank check (small-data wait, Rule 8)",
-        "check_at": "2026-12-18T07:30:00Z",
-        "release": "auto"
-      }
+      ]
     },
     {
       "id": "J5740",
