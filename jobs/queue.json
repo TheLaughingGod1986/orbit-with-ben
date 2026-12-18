@@ -586048,10 +586048,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-18T06:15Z",
+      "eta": "2026-12-18T08:15Z",
       "created_by": "relay",
       "created_at": "2026-12-18T06:03Z",
       "result": "",
@@ -586060,13 +586060,26 @@
           "at": "2026-12-18T06:03Z",
           "by": "relay",
           "what": "added"
+        },
+        {
+          "at": "2026-12-18T06:15Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Verify readiness: Chief (codex or Claude cloud, not claudecode) decides C v02 once codex.md lands or 24 h pass",
       "kind": "review",
       "recheck_of": "J6262",
       "due": "2026-12-18T07:03:00+00:00",
-      "due_kind": "condition-verification"
+      "due_kind": "condition-verification",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-18T06:15Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6339",
