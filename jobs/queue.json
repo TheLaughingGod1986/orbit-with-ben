@@ -589596,15 +589596,20 @@
           "at": "2026-12-18T17:56Z",
           "by": "claudecode",
           "what": "step 2 of 4 done: Copied mp4+frame0+cover+en-GB.srt+review/open sheets to iCloud and NAS OWB UAT/032_short05_slow_motion_rain_v05/; both mp4 copies re-hashed = fd6fbe11...c79c25"
+        },
+        {
+          "at": "2026-12-18T17:57Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: R2 watch id owb-032-s5-v05 uploaded; fetched back 200, 18,888,965 bytes, SHA-256 fd6fbe11...c79c25 matches"
         }
       ],
-      "remaining_action": "Uploading v05 to the R2 watch store",
+      "remaining_action": "Registering the watch id and the Needs-your-review card",
       "kind": "studio",
       "plain": "Stage Chief-PASSed OWB 032 Titan Short 5 v05 to iCloud OWB UAT + R2 watch store and arm Ben's watch card",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-18T17:56Z",
+        "at": "2026-12-18T17:57Z",
         "by": "claudecode",
         "plan": [
           "Verify NAS master hash",
@@ -589612,7 +589617,7 @@
           "Upload to R2 watch store",
           "Register awaits + check card"
         ],
-        "note": "Copied mp4+frame0+cover+en-GB.srt+review/open sheets to iCloud and NAS OWB UAT/032_short05_slow_motion_rain_v05/; both m"
+        "note": "R2 watch id owb-032-s5-v05 uploaded; fetched back 200, 18,888,965 bytes, SHA-256 fd6fbe11...c79c25 matches"
       },
       "taskKeys": [
         "OWB:032"
