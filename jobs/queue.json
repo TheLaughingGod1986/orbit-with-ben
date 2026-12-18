@@ -587314,16 +587314,21 @@
           "at": "2026-12-18T10:09Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Read all 3 Studio A/B test reports (CDP 9223, read-only, screenshots saved in ~/_desk/jobs/J6352): T021 (G5uMANXHtNU) FINISHED 2-16 Dec NOT_ENOUGH_DATA (draw, Arm 1 COMPASS REVERSED retained); T054 (F-jImX5h7ws) FINISHED 29 Nov-13 Dec NOT_ENOUGH_DATA (draw, Arm 1 STAR VISITOR retained); T010 (vP1BbqZ_dnM) INITIALIZED/NOT_PUBLIC (Test hasn't started yet; video Private scheduled 30 Dec 2026 18:00Z; left armed)"
+        },
+        {
+          "at": "2026-12-18T10:11Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Updated THUMB_LEDGER.json (T021 & T054 marked done/draw; T010 left running with readBack 2027-01-13), wrote jobs/reviews/J6352/REPORT.md + JSON evidence, ran thumb_ledger.py verdict (9 running, CALL: no default yet) and 19 unit tests PASS"
         }
       ],
-      "remaining_action": "Update THUMB_LEDGER.json, film status notes, and run thumb_ledger.py verdict in a clean worktree",
+      "remaining_action": "Commit ledger updates, status notes, and J6352 evidence in clean worktree and open PR",
       "due": "2026-12-20T18:00:00Z",
       "kind": "studio",
       "plain": "Writing down the results of three finished thumbnail tests on Orbit films",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-18T10:09Z",
+        "at": "2026-12-18T10:11Z",
         "by": "gemini",
         "plan": [
           "Read Studio A/B test reports",
@@ -587331,7 +587336,7 @@
           "Open PR with report and evidence",
           "Post studio thread summary"
         ],
-        "note": "Read all 3 Studio A/B test reports (CDP 9223, read-only, screenshots saved in ~/_desk/jobs/J6352): T021 (G5uMANXHtNU) FI"
+        "note": "Updated THUMB_LEDGER.json (T021 & T054 marked done/draw; T010 left running with readBack 2027-01-13), wrote jobs/reviews"
       },
       "taskKeys": [
         "OWB:028",
