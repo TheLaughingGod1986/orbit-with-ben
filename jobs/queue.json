@@ -589493,20 +589493,33 @@
           "at": "2026-12-18T17:48Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-18T17:48Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Change the Uranus long's title in Studio, read back, update records and Short descriptions",
+      "remaining_action": "Read live Studio and API state for oASsmqZfWU4",
       "due": "2026-12-21T18:00:00Z",
       "kind": "studio",
       "plain": "Giving the Uranus film a fresher title that Ben approved, before it goes live on 27 Dec",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-18T17:48Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read live Studio + API state",
+          "Change title in Studio",
+          "Read back Studio + API",
+          "Update records in a PR",
+          "Shorts desc lines + thread post"
+        ]
+      },
+      "taskKeys": [
+        "OWB:033"
+      ]
     }
   ],
   "focus": [
