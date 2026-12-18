@@ -585094,10 +585094,10 @@
       "stage": "edit",
       "after": "J6326",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-18T03:23Z",
+      "eta": "2026-12-18T05:23Z",
       "created_by": "gemini",
       "created_at": "2026-12-18T02:53Z",
       "result": "",
@@ -585126,6 +585126,11 @@
           "at": "2026-12-18T03:19Z",
           "by": "gemini",
           "what": "released: Pre-call chief_relay.py status returned Chief: Codex (higher-priority Chief returned at 03:17:16Z). Handing back before any merge, registry edit, or J5302 reopen. Independent verification complete: PR #2077 (2356c93ba4, 97/97 tests OK, Rules check green, exact digests dd3b4194/af41681e/e50c6b9e, safe_pr_merge dry run OK) and PR #2078 (ecdeea54ce, REVIEW.md sha 8cb17611efe206144e37164a394f66911198b4b218890808876060378e48c644 ACCEPT, safe_pr_merge dry run OK); NAS v05 absent, v03 untouched, £0 spend."
+        },
+        {
+          "at": "2026-12-18T03:23Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Verifying CI, privacy, exact file hashes, and all 4 test suites on PR #2077 and #2078",
