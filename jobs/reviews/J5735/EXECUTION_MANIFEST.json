@@ -1,0 +1,389 @@
+{
+ "job": "J5735",
+ "film": "HOS:011",
+ "status": "PROPOSED execution manifest for elected-Chief commissioning; not spend authority; no video until a separate explicit commission",
+ "generated_at": "2026-12-13",
+ "ref": "J5718",
+ "source_manifest": {
+  "path": "~/_desk/J5711/ROW_MANIFEST_v02_7e21ac2.json",
+  "sha256": "fa1d4a7fb9d599071f546526628d8baf2ccbb319f71b578d57e094709e9bc680"
+ },
+ "decisions": {
+  "path": "OWB jobs/reviews/J5718/STILL_DECISIONS.json (PR1956, codex/j5718-review, unmerged at prep time)",
+  "accepted": [
+   "P3:10a",
+   "P4:07a",
+   "P4:07b",
+   "P5:09a"
+  ],
+  "excluded_FIX_rows": [
+   "P4:08a",
+   "P4:09a",
+   "P5:07b",
+   "P5:15a"
+  ]
+ },
+ "separate_from": "J5719/J5722 original four (P2:10a, P4:02b, P4:03b, P4:04b; produced by J5724). Not an amendment or expansion of that commission.",
+ "fresh_evidence": {
+  "file": "evidence/FLOW_READ_2026-12-13T0722Z.json",
+  "read_utc": [
+   "2026-12-13T07:22:17+00:00",
+   "2026-12-13T07:22:26+00:00"
+  ],
+  "lock": "SharedFlowAccounting() writer lock held for the whole read",
+  "ultra": true,
+  "balance_credits": 10030,
+  "balance_end": 10030,
+  "pending": false,
+  "liability": 0,
+  "active_reservations": {
+   "HOS013_PASS1": {
+    "cap": 6600,
+    "film": "HOS:013",
+    "active": true
+   },
+   "HOS013_RETAKE1": {
+    "cap": 800,
+    "film": "HOS:013",
+    "active": true
+   },
+   "HOS013_RETAKE2": {
+    "cap": 200,
+    "film": "HOS:013",
+    "active": true
+   },
+   "HOS013_ROW63_T8": {
+    "cap": 24,
+    "film": "HOS:013",
+    "active": true
+   }
+  },
+  "active_reservation_caps_total": 7624,
+  "inactive_reservation_count": 81,
+  "veo_lite_displayed": [
+   "Generating will use 5 credits"
+  ],
+  "settings_read": {
+   "models": [
+    "Veo 3.1 - Lite"
+   ],
+   "outputs": [
+    "x1"
+   ],
+   "durations": [
+    "8s"
+   ],
+   "aspects": [
+    "16:9"
+   ],
+   "selected": [
+    "videocam Video",
+    "crop_free Frames",
+    "crop_16_9 16:9",
+    "8s",
+    "x1"
+   ],
+   "pill": [
+    "Video · 720p · 8s"
+   ]
+  },
+  "create_clicks": 0,
+  "reservations_written": 0,
+  "ledger_unchanged": true
+ },
+ "caps": {
+  "per_row_credits": 5,
+  "batch_total_credits": 20,
+  "takes_per_row": 1,
+  "cash_gbp": 0,
+  "headroom_check": {
+   "balance": 10030,
+   "minus_liability": 0,
+   "minus_active_reservation_caps": 7624,
+   "headroom": 2406,
+   "batch_fits": true
+  },
+  "all32_ceiling": {
+   "ceiling": 350,
+   "note": "candidate ceiling, not authority",
+   "prior_allocation": {
+    "J5722_commission": 20,
+    "J5724_spent": 20,
+    "debits": "10050 -> 10030, reservation HOS011_J5722_FOUR_STARTS released"
+   },
+   "remaining_uncommissioned_before_this": 330,
+   "this_batch": 20,
+   "remaining_after_if_commissioned": 310,
+   "remaining_rows_after": 24,
+   "check": "20 (J5722) + 20 (this) + 310 (other 24 rows v02 caps incl. P4:09a option B) = 350; never over 350"
+  }
+ },
+ "execution_guards": [
+  "explicit Chief commission naming this manifest sha and a new reservation id first (not HOS011_J5722_FOUR_STARTS)",
+  "SharedFlowAccounting().reserve(<id>, cap=20) before the first Create, released/reconciled after all rows settle",
+  "per Create, under the writer lock: Ultra true, live balance, pending false, headroom vs all active reservations, model Veo 3.1 - Lite, x1, 8s, 720p, 16:9, Frames, displayed \"Generating will use 5 credits\" exactly; any other price stops the batch",
+  "upload file hash must equal derived_sha256 before attaching",
+  "one attempt per row, no retries; attempt-without-receipt stops the batch",
+  "debit per row exactly 5 (balance after == before - 5) recorded; any other debit stops the batch",
+  "outputs versioned to NAS 04_Generated-Clips/<commission job>_lite_starts_v01 with sha256; native frame count read from the file, not assumed",
+  "no stretch, loop, freeze or timing shift; used window stays [0, used_duration_s]",
+  "independent motion-capable review before any assembly use"
+ ],
+ "unchanged": "narration, originals, v02 windows, J5668 incomplete, J5669, six opening rows J5663/J5678, J4643/J4644, Ben's watch; J5718 FIX rows held on J5734",
+ "rows": [
+  {
+   "row_id": "P3:10a",
+   "start_image": {
+    "accepted_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5718_corrected_starts_v02/P3_10a_start_v02.png",
+    "accepted_sha256": "c50b5c4d55b88025d2820b05095efc0c8339f46c7d1aad83f92a241b3ec1f904",
+    "live_sha256_2026_12_13": "c50b5c4d55b88025d2820b05095efc0c8339f46c7d1aad83f92a241b3ec1f904",
+    "hash_match": true,
+    "size": [
+     1376,
+     768
+    ],
+    "upload_file": {
+     "recipe": "crop box (8,1,1368,766) -> 1360x765 exact 16:9, no resize/pad/stretch",
+     "derived_sha256": "323ef6a6a23217d4645703a1f225daf9b6cb39767244a02ba16d20f40f4854a2",
+     "note": "re-derive from the accepted PNG at commission time and require this exact hash; original untouched"
+    }
+   },
+   "v02_source_window": {
+    "timeline_s": [
+     263.97,
+     271.88
+    ],
+    "used_window_s": [
+     0.0,
+     7.91
+    ],
+    "used_duration_s": 7.91,
+    "frames_needed_24fps": 189.84,
+    "minimum_native_frames_at_24fps": 190,
+    "native_frames_at_8s_24fps_observed_J5724": 192,
+    "coverage": "OK",
+    "changed": false,
+    "j2659_window_unchanged": true,
+    "coverage_note": "tightest row: 7.91 s needs 190 frames of the 192 observed on J5724 Lite takes; verify native frame count >= 190 before use, no stretch/freeze if short (returns to Chief)"
+   },
+   "route": {
+    "tool": "Flow",
+    "mode": "Frames (start frame only, no end frame)",
+    "model": "Veo 3.1 - Lite",
+    "outputs": "x1",
+    "duration_ui": "8s",
+    "resolution": "720p",
+    "aspect": "16:9",
+    "lower_priority": false
+   },
+   "prompt_proposed": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Daylight ship's cabin table: a leather mail pouch with a brass buckle lies beside two folded journals with plain leather covers and completely blank cream pages; grey Atlantic waves past a round brass porthole. No rolled charts, no maps, no scrolls, no drawings, diagrams, lines or marks on any paper; every page and cover is plain and empty. All paper, labels, books, bottles and documents blank and unlettered. Continuous natural motion from the supplied start frame. Camera: pan-right. Preserve the supplied composition and object identities throughout; no new objects or writing. Keep the hero subjects inside the frame. Continuous slow camera movement, no frozen frames.",
+   "prompt_proposed_sha256": "ff208abdb0313918c6c67ac5f7f5de2f238cfc90d63ae69af4f7252fc907825d",
+   "prompt_basis": {
+    "start_brief": "~/_desk/J5718/BRIEFS_v01.json (brief that produced the accepted v02 still)",
+    "start_brief_sha256": "950776f488ec8d4d11c4b904d067245ecfd8c4923ceb6e4784f3750ea7a5a0eb",
+    "template": "J5722 COMMISSION.json prompt template: start brief minus the J5662 edit clause, then continuity/camera lines",
+    "v01_camera": "pan-right",
+    "v01_video_prompt_sha256": "b37cecb88df3b242554cf21294b54e0d251c5d92912c0a6b196f95a56d6847e1",
+    "why_not_v01_verbatim": "v01 prompt carries the defects v02 removed (dated/printed papers, unpaid legal bills, calibrated-to-fractions flowmeters)"
+   },
+   "clear_air": false,
+   "cap": {
+    "takes": 1,
+    "displayed_price_credits": 5,
+    "row_cap_credits": 5,
+    "retake": "none; a failed take returns to Chief"
+   },
+   "still_decision": "ACCEPT_START (J5718 STILL_DECISIONS.json, codex)"
+  },
+  {
+   "row_id": "P4:07a",
+   "start_image": {
+    "accepted_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5718_corrected_starts_v02/P4_07a_start_v02.png",
+    "accepted_sha256": "2c558b3b6bb732a9e72a89b9915b32ab44632aa81d7a9f625a79377dfcbaacb3",
+    "live_sha256_2026_12_13": "2c558b3b6bb732a9e72a89b9915b32ab44632aa81d7a9f625a79377dfcbaacb3",
+    "hash_match": true,
+    "size": [
+     1376,
+     768
+    ],
+    "upload_file": {
+     "recipe": "crop box (8,1,1368,766) -> 1360x765 exact 16:9, no resize/pad/stretch",
+     "derived_sha256": "f605dfadeb401269b59be9bf000f6636af0c6afdca23abab76765c1deb97adbf",
+     "note": "re-derive from the accepted PNG at commission time and require this exact hash; original untouched"
+    }
+   },
+   "v02_source_window": {
+    "timeline_s": [
+     333.9,
+     339.25
+    ],
+    "used_window_s": [
+     0.0,
+     5.35
+    ],
+    "used_duration_s": 5.35,
+    "frames_needed_24fps": 128.4,
+    "minimum_native_frames_at_24fps": 129,
+    "native_frames_at_8s_24fps_observed_J5724": 192,
+    "coverage": "OK",
+    "changed": false,
+    "j2659_window_unchanged": true
+   },
+   "route": {
+    "tool": "Flow",
+    "mode": "Frames (start frame only, no end frame)",
+    "model": "Veo 3.1 - Lite",
+    "outputs": "x1",
+    "duration_ui": "8s",
+    "resolution": "720p",
+    "aspect": "16:9",
+    "lower_priority": false
+   },
+   "prompt_proposed": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Slow daylight pan over stacks of folded blank broadsheet newspapers and a pile of bound testimony on a dark mahogany table. The testimony is hand-sewn period books: thick leather-bound volumes with raised bands across the spine and plain tooled leather covers, plus a bundle of folded blank papers tied with a cloth ribbon. No spiral binding, no wire coils, no ring binders, no modern notebooks, no staples, no plastic. Every broadsheet and page completely blank: no columns, no headlines, no printed lines. All paper, labels, books, bottles and documents blank and unlettered. Continuous natural motion from the supplied start frame. Camera: pan-right. Preserve the supplied composition and object identities throughout; no new objects or writing. Keep the hero subjects inside the frame. Continuous slow camera movement, no frozen frames.",
+   "prompt_proposed_sha256": "1132368f044806b5ac0027bb162daa01d6e2bb5d11b21ee70852aba6c0a6537e",
+   "prompt_basis": {
+    "start_brief": "~/_desk/J5718/BRIEFS_v01.json (brief that produced the accepted v02 still)",
+    "start_brief_sha256": "03c68b79290c231afe12671f1bb6392720bcf69c2c044b19348ebb1de575c604",
+    "template": "J5722 COMMISSION.json prompt template: start brief minus the J5662 edit clause, then continuity/camera lines",
+    "v01_camera": "pan-right",
+    "v01_video_prompt_sha256": "9814c5a178f15bee63095e3c5220559641dfaad22bad7015c06dc1a8a5330275",
+    "why_not_v01_verbatim": "v01 prompt carries the defects v02 removed (dated/printed papers, unpaid legal bills, calibrated-to-fractions flowmeters)"
+   },
+   "clear_air": false,
+   "cap": {
+    "takes": 1,
+    "displayed_price_credits": 5,
+    "row_cap_credits": 5,
+    "retake": "none; a failed take returns to Chief"
+   },
+   "still_decision": "ACCEPT_START (J5718 STILL_DECISIONS.json, codex)"
+  },
+  {
+   "row_id": "P4:07b",
+   "start_image": {
+    "accepted_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5718_corrected_starts_v02/P4_07b_start_v02.png",
+    "accepted_sha256": "d90586a1d980bbceaff47de61234ef67e2bebe0c96960034c7e09a87c1a9b6f4",
+    "live_sha256_2026_12_13": "d90586a1d980bbceaff47de61234ef67e2bebe0c96960034c7e09a87c1a9b6f4",
+    "hash_match": true,
+    "size": [
+     1376,
+     768
+    ],
+    "upload_file": {
+     "recipe": "crop box (8,1,1368,766) -> 1360x765 exact 16:9, no resize/pad/stretch",
+     "derived_sha256": "bf0014c3204b574c1f3172aff219c9e695a762681ec0650f2d03851d4f4399da",
+     "note": "re-derive from the accepted PNG at commission time and require this exact hash; original untouched"
+    }
+   },
+   "v02_source_window": {
+    "timeline_s": [
+     339.25,
+     342.44
+    ],
+    "used_window_s": [
+     0.0,
+     3.19
+    ],
+    "used_duration_s": 3.19,
+    "frames_needed_24fps": 76.56,
+    "minimum_native_frames_at_24fps": 77,
+    "native_frames_at_8s_24fps_observed_J5724": 192,
+    "coverage": "OK",
+    "changed": false,
+    "j2659_window_unchanged": true
+   },
+   "route": {
+    "tool": "Flow",
+    "mode": "Frames (start frame only, no end frame)",
+    "model": "Veo 3.1 - Lite",
+    "outputs": "x1",
+    "duration_ui": "8s",
+    "resolution": "720p",
+    "aspect": "16:9",
+    "lower_priority": false
+   },
+   "prompt_proposed": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Pull-back over a wooden gavel resting on its round sounding block beside an empty, flattened, worn leather drawstring purse and a few loose blank bills on a law-office table. Every sheet of paper is completely blank cream paper: no writing, no scribbles, no lines, no signatures, no seals, no ruled lines, no marks of any kind. All paper, labels, books, bottles and documents blank and unlettered. Continuous natural motion from the supplied start frame. Camera: pull-back. Preserve the supplied composition and object identities throughout; no new objects or writing. Keep the hero subjects inside the frame. Continuous slow camera movement, no frozen frames.",
+   "prompt_proposed_sha256": "0a9d9d1f8d4d3fe6bec8eeeda406519ad89a70ff38861aa1e584d1e434c5fbef",
+   "prompt_basis": {
+    "start_brief": "~/_desk/J5718/BRIEFS_v01.json (brief that produced the accepted v02 still)",
+    "start_brief_sha256": "d1994c4f1942db2a4d8696a524fde2342d40c646bda1b9568524b1129b82e546",
+    "template": "J5722 COMMISSION.json prompt template: start brief minus the J5662 edit clause, then continuity/camera lines",
+    "v01_camera": "pull-back",
+    "v01_video_prompt_sha256": "b53b7052234a6ccb6b81d71577cc9da2d7fc44b341ffdd67a035f22378910233",
+    "why_not_v01_verbatim": "v01 prompt carries the defects v02 removed (dated/printed papers, unpaid legal bills, calibrated-to-fractions flowmeters)"
+   },
+   "clear_air": false,
+   "cap": {
+    "takes": 1,
+    "displayed_price_credits": 5,
+    "row_cap_credits": 5,
+    "retake": "none; a failed take returns to Chief"
+   },
+   "still_decision": "ACCEPT_START (J5718 STILL_DECISIONS.json, codex)"
+  },
+  {
+   "row_id": "P5:09a",
+   "start_image": {
+    "accepted_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5718_corrected_starts_v02/P5_09a_start_v02.png",
+    "accepted_sha256": "1291d63baf9ba670c6b890e649b3a4dbe321343b8f1d9fb43476fbe192cdd8ce",
+    "live_sha256_2026_12_13": "1291d63baf9ba670c6b890e649b3a4dbe321343b8f1d9fb43476fbe192cdd8ce",
+    "hash_match": true,
+    "size": [
+     1376,
+     768
+    ],
+    "upload_file": {
+     "recipe": "crop box (8,1,1368,766) -> 1360x765 exact 16:9, no resize/pad/stretch",
+     "derived_sha256": "7d6135463ae286acce02c2c71223ab99583ad2d1b28c7e0bc230b38c83303e7d",
+     "note": "re-derive from the accepted PNG at commission time and require this exact hash; original untouched"
+    }
+   },
+   "v02_source_window": {
+    "timeline_s": [
+     451.8,
+     458.5
+    ],
+    "used_window_s": [
+     0.0,
+     6.7
+    ],
+    "used_duration_s": 6.7,
+    "frames_needed_24fps": 160.8,
+    "minimum_native_frames_at_24fps": 161,
+    "native_frames_at_8s_24fps_observed_J5724": 192,
+    "coverage": "OK",
+    "changed": false,
+    "j2659_window_unchanged": true
+   },
+   "route": {
+    "tool": "Flow",
+    "mode": "Frames (start frame only, no end frame)",
+    "model": "Veo 3.1 - Lite",
+    "outputs": "x1",
+    "duration_ui": "8s",
+    "resolution": "720p",
+    "aspect": "16:9",
+    "lower_priority": false
+   },
+   "prompt_proposed": "Stylised 3D animated scene, Pixar-meets-Arcane painterly lighting, finished modern materials, no text, no letters, no numbers, no watermark, 16:9. Close warm-daylight shot of a present-day hospital anaesthesia workstation, recognisably a modern clinical machine, not antique: smooth white and pale-grey moulded housing with rounded corners and brushed-steel trim; on top, two modern vaporiser units side by side, compact upright blocks each with one large round control dial, colour-coded with one purple band and one yellow band; beside them a vertical flowmeter bank of exactly three tall clear glass tubes in a slim steel frame, each tube holding exactly one small float ball at a different height, with modern colour-coded control knobs below the tubes (green, blue, white). Exactly one visible float in each tube. No brass, no wooden bench, no Victorian jars, no glass jars; plain unmarked scales, no numbers, no screens, no emissive text. All paper, labels, books, bottles and documents blank and unlettered. Continuous natural motion from the supplied start frame. Camera: push-in. Preserve the supplied composition and object identities throughout; no new objects or writing. Keep the hero subjects inside the frame. Continuous slow camera movement, no frozen frames.",
+   "prompt_proposed_sha256": "53c5f4089adda0a913d4feb5be11bb04440cc1baf492934ea4a9ef4dcc2cbe0f",
+   "prompt_basis": {
+    "start_brief": "~/_desk/J5718/BRIEFS_v01.json (brief that produced the accepted v02 still)",
+    "start_brief_sha256": "8b1c97bf95468d46befe372711047e750571c13f39ca69007fd08893d6212e60",
+    "template": "J5722 COMMISSION.json prompt template: start brief minus the J5662 edit clause, then continuity/camera lines",
+    "v01_camera": "push-in",
+    "v01_video_prompt_sha256": "736457c83ced4e2de8f2ed3493be2345b00ecab9ade97afcdfb4e6390f7fe558",
+    "why_not_v01_verbatim": "v01 prompt carries the defects v02 removed (dated/printed papers, unpaid legal bills, calibrated-to-fractions flowmeters)"
+   },
+   "clear_air": false,
+   "cap": {
+    "takes": 1,
+    "displayed_price_credits": 5,
+    "row_cap_credits": 5,
+    "retake": "none; a failed take returns to Chief"
+   },
+   "still_decision": "ACCEPT_START (J5718 STILL_DECISIONS.json, codex)",
+   "today_alignment_dependency": "Final alignment of this shot to the narration's Today passage stays with J5678 (v02 corrections; J5718 REVIEW). Video prep uses the unchanged v02 window 451.80-458.50 [0, 6.70]; if J5678 moves the Today passage, the used window/offset is re-derived from the same take with no stretch, and any shortfall returns to Chief. Not a circular wait."
+  }
+ ]
+}
