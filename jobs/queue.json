@@ -587371,13 +587371,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-18T09:25Z",
-      "eta": "2026-12-18T09:55Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-18T09:21Z",
-      "result": "",
+      "result": "Waiting for: 7 days after J6346 live trim of OWB 021 Saturn rings 55AEQwvs36g (saved 2026-12-18T09:01:10Z): 2026-12-25T10:00:00Z.",
       "history": [
         {
           "at": "2026-12-18T09:21Z",
@@ -587388,6 +587388,16 @@
           "at": "2026-12-18T09:25Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-18T09:25Z",
+          "by": "gemini",
+          "what": "blocked: Waiting for: 7 days after J6346 live trim of OWB 021 Saturn rings 55AEQwvs36g (saved 2026-12-18T09:01:10Z): 2026-12-25T10:00:00Z."
+        },
+        {
+          "at": "2026-12-18T09:25Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-25T10:00:00Z"
         }
       ],
       "remaining_action": "After 25 Dec 10:00Z: read 7-day post-trim views, impressions, CTR and retention for Saturn rings; record without judging on under 20 new views",
@@ -587401,6 +587411,12 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "date",
+        "condition": "7 days after J6346 live trim of OWB 021 Saturn rings 55AEQwvs36g (saved 2026-12-18T09:01:10Z): 2026-12-25T10:00:00Z.",
+        "check_at": "2026-12-25T10:00:00Z",
+        "release": "auto"
       }
     }
   ],
