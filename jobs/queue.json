@@ -587827,13 +587827,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-18T10:42Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-18T10:27Z",
-      "result": "parked for Chief: J6262 condition MET at 10:45Z (24 h panel window passed 10:10Z; panel folder has only gemini.md; codex J6259 down until 21 Dec; cursor J6261 cancelled; HOS PR #1199 open). Recheck recorded on J6262 (commit 7bbe588). Chief run: python3 scripts/jobs.py reopen J6262 --agent claude --git, then decide C v02 with gemini.md per the brief.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-18T10:27Z",
@@ -587859,6 +587859,11 @@
           "at": "2026-12-18T10:43Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: J6262 condition MET at 10:45Z (24 h panel window passed 10:10Z; panel folder has only gemini.md; codex J6259 down until 21 Dec; cursor J6261 cancelled; HOS PR #1199 open). Recheck recorded on J6262 (commit 7bbe588). Chief run: python3 scripts/jobs.py reopen J6262 --agent claude --git, then decide C v02 with gemini.md per the brief."
+        },
+        {
+          "at": "2026-12-18T11:32Z",
+          "by": "gemini",
+          "what": "reopened: Elected Acting Chief (gemini) taking parked verification J6357 to close after reopening J6262 and cancelling expired J6259"
         }
       ],
       "remaining_action": "Park for Chief reopen of J6262 and post report",
@@ -587866,18 +587871,6 @@
       "recheck_of": "J6262",
       "due": "2026-12-18T11:27:30+00:00",
       "due_kind": "condition-verification",
-      "progress": {
-        "step": 2,
-        "of": 3,
-        "at": "2026-12-18T10:43Z",
-        "by": "claudecode",
-        "plan": [
-          "Check panel files + seats",
-          "Record recheck on J6262",
-          "Finish and report"
-        ],
-        "note": "Condition MET: 24 h window passed 10:10Z; only gemini.md; Claude Chief UP; recheck recorded on J6262 (7bbe588)"
-      },
       "taskKeys": [
         "HOS:137"
       ]

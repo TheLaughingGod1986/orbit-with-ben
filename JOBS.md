@@ -101,7 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6348 | mini | blocked | – | – | studio · Field Order History Mosquito long 9YeKm3e2xto: swap to the colour NO GUNS thumbnail and name the plane in description line 1 (after its 7-day window) |  |
 | J6355 | mini | blocked | gemini | – | studio · Orbit Saturn rings long 55AEQwvs36g: 7-day post-trim readback (J6346) |  |
 | J6356 | mini | blocked | gemini | – | studio · History of Science Periodic Table long AL_-qlWko_g: 7-day post-trim readback (J6347) |  |
-| J6357 | any | blocked | claudecode | – | review · Verify condition for J6262 |  |
+| J6357 | any | open | – | – | review · Verify condition for J6262 |  |
 | J6358 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6359 | mini | blocked | gemini | – | studio · Field Order History Higgins long FY9D-R2ORPo: post-swap 48h read (19-20 Dec PT) |  |
 
