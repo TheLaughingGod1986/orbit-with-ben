@@ -587360,14 +587360,19 @@
           "at": "2026-12-18T10:42Z",
           "by": "gemini",
           "what": "step 2 of 6 done: Uploaded D1 (WOODEN BOAT) single custom thumbnail in Studio 9222; Save confirmed 2026-12-18T10:42:07Z; reload shows v=6b250dfe (was v=6b11d07e), no Test & Compare"
+        },
+        {
+          "at": "2026-12-18T10:42Z",
+          "by": "gemini",
+          "what": "step 3 of 6 done: Data API + Studio readback PASS: maxres matches D1 (1280x720, MAE 0.33, PSNR 44.02 dB, etag 1797590526), all metadata/privacy/captions byte-identical, screenshots archived on NAS"
         }
       ],
-      "remaining_action": "Read back FY9D-R2ORPo via Data API and verify maxres compares to picked D1",
+      "remaining_action": "Record exact UTC swap time in WW2 015 status.json and receipt via clean worktree PR",
       "due": "2026-12-20T12:00:00Z",
       "kind": "studio",
       "plain": "Putting the new thumbnail on the live Higgins Boat film and checking it took",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 6,
         "at": "2026-12-18T10:42Z",
         "by": "gemini",
@@ -587379,7 +587384,7 @@
           "Update BREAKOUT_TESTS and thread",
           "Queue post-swap read"
         ],
-        "note": "Uploaded D1 (WOODEN BOAT) single custom thumbnail in Studio 9222; Save confirmed 2026-12-18T10:42:07Z; reload shows v=6b"
+        "note": "Data API + Studio readback PASS: maxres matches D1 (1280x720, MAE 0.33, PSNR 44.02 dB, etag 1797590526), all metadata/pr"
       },
       "taskKeys": [
         "WW2:015"
