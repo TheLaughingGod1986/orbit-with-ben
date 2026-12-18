@@ -1,5 +1,5 @@
 {
-  "next_id": 6346,
+  "next_id": 6347,
   "jobs": [
     {
       "id": "J0001",
@@ -586898,6 +586898,36 @@
         "check_at": "2026-12-18T09:43:00Z",
         "release": "auto"
       }
+    },
+    {
+      "id": "J6346",
+      "title": "Orbit Saturn rings long 55AEQwvs36g: trim the stay-with-me promise and chapter card from the live opening (Studio Editor, same video)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "**Why (Ben, 18 Dec 2026, in chat):** \"These two orbit videos that got a trial. Can we fix it as we have a retention graph\". The retention-trim rule (AGENTS.md, Ben 11 Dec 2026) applies. Chief ruling (claude): `jobs/reviews/J6346/CHIEF_RULING.md`.\n\n**The drop:** 55AEQwvs36g *How Long Do Saturn's Rings Have Left?* (218 views, about 1,270 impressions, so it meets the floor).\n- Retention (YouTube Analytics, 18 Dec): 95% at 0:05, 75% at 0:11, 45% at 0:16, 35% at 0:22, then a slow slide.\n- So 40% of viewers left in the 11 seconds that hold the \"Stay with me, and you'll see…\" promise, the 0.65 s breath and the starfield card \"The Rings Are Falling\".\n- The 8 Nov hook audit (J2428, studio/RULES.md lesson 7) independently names this film's \"Stay with me and you'll see\" promise and the starfield card inside the first 30 s as weak.\n\n**Cut A: one cut only.**\n- Remove from the end of \"So how long do the rings have left?\" (about 0:08.9) to just before \"Look along the sheet.\" (about 0:21.5). That is about 12.6 s.\n- It removes three whole caption cues (5–7: \"Stay with me, and you'll see where the ice goes, / what the rings looked like when they were new, / and Saturn with nothing around it at all.\"), the breath and the card.\n- The narration then reads: \"…So how long do the rings have left? Look along the sheet. It is not a solid disc. It is a crowd.\"\n\n**Steps:**\n1. Reload the live Studio page first (lesson 8). Record:\n   - the duration, title, the live description's chapters and the caption tracks;\n   - the end screen and any Test & Compare (T048 finished 13 Dec; none should be running).\n\n   If anything is running, or Studio refuses the edit, stop and park for the Chief.\n2. In Studio Editor > Trim and cut, make Cut A on the original timeline.\n   - Find the exact frames by the audio waveform and the picture: the out-point just after \"left?\", the in-point a few frames before \"Look\".\n   - Never clip a word. Preview the join in the editor only, never the public watch page.\n   - Then save. The music bed will jump at the join. Accept that only if no word is clipped; if a word is clipped, adjust the frames.\n3. After processing, update the chapters and captions:\n   - **Chapters:** shift every description chapter after 0:00 by the removed seconds, rounded to whole seconds. The live v04 has 2:07, 3:37, 5:55, 7:22, which become about 1:54, 3:24, 5:42, 7:09. Each one must still land on its chapter card. Keep \"0:00 The Rings Are Falling\".\n   - **Captions:** upload the en-GB captions retimed. Drop cues 5–7, shift every later cue by the removed seconds, and keep `11_Upload-Package/Captions/saturn_long_v03f_en-GB.srt` unchanged beside a new `_trimJ…` file. Fix the end screen if Studio moved or dropped it.\n4. Read back the new duration, processing state, chapters, captions and end screen.\n   - Record a `trim_<this job>` block in `02_Video-Projects/021_…/status.json` the way J3808/J5489 did: seconds removed, in and out times, new duration, saved time, and whether \"Revert to original\" exists.\n   - Add the before retention numbers above.\n   - Add one line to `05_Analytics/LEARNINGS.md`: the drop was the agenda promise plus an early starfield card. Ten seconds of telling viewers what they will see lost 4 in 10 of them.\n   - Post one line on the studio thread.\n5. Queue a 7-day read (date hold). Expect very few new views: the film gets about one view a week. The read records whatever there is and does not judge on under 20 views.\n\n**Never:** re-upload, delete, change privacy or schedule, play the public video, start or change a Test & Compare, or make a second cut.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-18T08:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-18T08:45Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Trim Saturn's opening in Studio Editor, re-time chapters and captions, record it",
+      "due": "2026-12-19T18:00:00Z",
+      "kind": "studio",
+      "plain": "Cutting a 13-second slow patch from the start of the live Saturn rings film, where 4 in 10 viewers left"
     }
   ],
   "focus": [

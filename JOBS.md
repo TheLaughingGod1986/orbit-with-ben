@@ -102,6 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6308 | any | blocked | gemini | – | HOS:013 thumbs · chief · Packaging panel decision: HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) | J6304 |
 | J6319 | mini | open (after J6318) | – | – | 013 edit · for macbook-2 · review · HOS 013: independent review of cut v02 before Ben's watch |  |
 | J6345 | any | blocked | gemini | – | 015 upload · chief · J5739: non-producer Chief merge and Rule 8 decision on FOH 015 (OWB PR #2086) |  |
+| J6346 | mini | open | – | – | studio · Orbit Saturn rings long 55AEQwvs36g: trim the stay-with-me promise and chapter card from the live opening (Studio Editor, same video) |  |
 
 Recently finished:
 
