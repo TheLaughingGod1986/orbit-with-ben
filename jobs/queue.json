@@ -577046,13 +577046,13 @@
       "stage": "",
       "after": "J6222",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-18T18:11Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-17T00:14Z",
-      "result": "parked for Chief: first-day check, Verdict: BEHIND, small pool",
+      "result": "",
       "history": [
         {
           "at": "2026-12-17T00:14Z",
@@ -577113,6 +577113,11 @@
           "at": "2026-12-18T18:21Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: first-day check, Verdict: BEHIND, small pool"
+        },
+        {
+          "at": "2026-12-18T18:31Z",
+          "by": "gemini",
+          "what": "reopened: Acting Chief ruling recorded in 05_Analytics/owb/launch/7WOH8YGkPgU.json and PR #2108 merged at 79e2a88754: retain live package and T045 unchanged (0 setup faults, 0 views from 32 impressions small-pool). Follow-up J6378 owns the read-only day-7 read & T045 checkpoint (date auto-release 2026-12-23T18:05:00Z). Reopening solely to claim and close this completed review."
         }
       ],
       "remaining_action": "Parking J6225 for Chief per step 5",
@@ -577122,21 +577127,7 @@
       "plain": "Check how \"Solar System Explained: Every Planet in 12 Minutes\" is doing 48 hours after it went live",
       "taskKeys": [
         "OWB:064"
-      ],
-      "progress": {
-        "step": 5,
-        "of": 5,
-        "at": "2026-12-18T18:21Z",
-        "by": "gemini",
-        "plan": [
-          "Verify package, Studio details & pinned comment",
-          "Read 48 h Studio Analytics, traffic sources & T045",
-          "Save dated evidence in review folder",
-          "Record 48 h reading & run launch_check judge",
-          "Close or park for Chief & post thread report"
-        ],
-        "note": "Posted thread report on studio thread and prepared Chief handoff (PR #2108, commit 1094ef3906, Verdict: BEHIND, small po"
-      }
+      ]
     },
     {
       "id": "J6226",
