@@ -1,5 +1,5 @@
 {
-  "next_id": 6329,
+  "next_id": 6330,
   "jobs": [
     {
       "id": "J0001",
@@ -585288,6 +585288,39 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J6329",
+      "title": "Pluto Short 5 v05: independent non-producer media QA review (audio + moving video)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Independent non-producer media QA review (real audio_input and moving_video_input) of OWB 034 Pluto Short 5 v05 master rendered in J5302 step 3 (evidence merged to main in PR #2080 at 30f7059f05, head b0494243c4).\n\n**Independence & separation of duties:**\n- Producer `claudecode` (author of J6325 builder and J5302 step-3 v05 render) is strictly excluded from performing this review.\n- This job requires verified `audio_input` and `moving_video_input` (never infer hearing or moving playback from stills, captions, waveforms, or automated gate metrics). If executed by `gemini`, disclose transparently in `REVIEW.md` that `gemini` selected the Short 5 angle and built the inherited 6 Dec VO stem in J4936 (already independently audited by `codex` in J4944 / PR #1844, while `claudecode` produced all v05 picture/credit/render work), and treat this deliverable strictly as an advisory media-QA recommendation (`KEEP` or `FIX`), NEVER a Short PASS or self-merge. A separate independent Chief decision job handles PR merge and any Short PASS / Ben UAT watch ruling.\n\n**Exact target master & evidence to inspect:**\n- NAS master: `/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/034_Why-Plutos-Frozen-Heart-Has-Zero-Craters/10_Shorts/short05_pluto_reclassify/06_Final-Exports/v05/034_short05_pluto_reclassify_v05.mp4`\n- Expected SHA-256: `8533f8afc5b3516e26f13004e681de6b8d1eb97da959fff3bbe3120b25f507a8` (710 frames, 30 fps, 1080x1920, 23.667 s). Re-hash the NAS file directly and verify exact match before reviewing.\n- Merged render/gate evidence on main: `jobs/reviews/J5302/v05_render/` (`RENDER_HANDOFF.md`, `GATE_REPORT_v05.md`, `TERMINAL_LOOP_RENDERED.json`, `SHA256SUMS_NAS.txt`, `captions.txt`, `splices.txt`, `polish_gate_v05.json`) plus NAS `06_Final-Exports/v05/` (`034_short05_pluto_reclassify_v05_meta.json`, `034_short05_pluto_reclassify_v05_cover_preview.jpg`, `034_short05_pluto_reclassify_v05_open_sheet.jpg`, `picture_qa_v05/picture_qa_review.jpg`).\n\n**Required media QA checks (watch in motion + listen directly + full-size still checks):**\n1. **Real audio playback (`audio_input`):** listen to the full 23.667 s master directly. Check spoken clarity, naturalness, and splice smoothness (especially the inherited S27[:5]+S30[3:] join and question-ending cadence on \"Why did astronomers reclassify Pluto?\"), VO-vs-music-vs-SFX balance, absence of clipping/pops/clicks/artifacts, and smooth music continuity across the 23.667 s -> 0.000 s loop seam.\n2. **Real moving-video playback (`moving_video_input`):** watch the full 23.667 s master in motion (including the 23.07 s -> 23.67 s -> 0.00 s terminal-loop wrap). Verify:\n   - Frame 0 opening flyby motion and hook readability (\"WHY RECLASSIFY / PLUTO?\").\n   - R02 (2.467-4.700 s) ESO/B. Tafreshi Paranal time-lapse native motion and frame-exact static credit legibility (\"ESO/B. Tafreshi\" across frames 74-140, clean start/end, clear of captions/subject).\n   - R03 (4.700-9.300 s) animated Kuiper Belt graphic synchronization with spoken numbers (\"30\" onset ~8.07 s / f242, \"50\" onset ~9.03 s / f271), house-size \"KUIPER BELT\" + \"30-50 AU\" legibility, smooth motion, and clean exit before the 9.50-13.50 s title card.\n   - Full-size visual check of both `picture_qa` WARN rows: R05 Arrokoth composite (`0:14`) and R08 flyby return (`0:23`), plus phone cover preview (`NOT A / PLANET?`).\n   - Captions synchronization, title card accuracy (\"Why Does Pluto Have a Heart? (And Why It Has Zero Craters)\"), zero caption/title overlap, zero black/flash frames, zero padding/letterboxing.\n   - Seamlessness of the R08 -> R01 visual loop return in motion (no jarring jump, flicker, or framing shift).\n3. **Integrity & constraints:** confirm v01/v02/v03 exports and failed-gate records remain untouched. Zero spend (£0), no media edits or re-renders, no YouTube/Studio/Buffer/UAT changes, no self-merge, J4931 remains held.\n\n**Deliverable:**\n- Open a clean OWB PR (role identity, records only, zero tracked media) adding `jobs/reviews/<this-job-id>/REVIEW.md` with:\n  - Exact verified NAS master SHA-256 and file size.\n  - Honest, specific observations from actual audio listening and moving-video viewing (plus full-size WARN/cover still checks).\n  - Transparent independence disclosure.\n  - Explicit recommendation: **KEEP** (ready for independent Chief Short PASS and Ben final UAT watch) or **FIX** (exact timestamped defects and minimal bounded fix scope).\n- Record the PR number, exact head SHA, and SHA-256 of `REVIEW.md` in the job result.\n",
+      "ref": "",
+      "film": "034",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-18T03:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-18T03:52Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Independently review NAS v05 master (8533f8af...) with real audio_input and moving_video_input, then open REVIEW.md PR",
+      "kind": "qa",
+      "required_capabilities": [
+        "audio_input",
+        "moving_video_input"
+      ],
+      "plain": "Watch and listen to Pluto Short 5 v05 to check the loop seam, graphic timing, credit, and audio before Chief PASS"
     }
   ],
   "focus": [
