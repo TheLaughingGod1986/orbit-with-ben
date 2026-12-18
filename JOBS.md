@@ -103,6 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6371 | mini | blocked | gemini | – | chief · Non-gemini Chief decision and merge: OWB PR #2101 and review note PR #2102 (J6370) | PR #2101 (dd01ff9b17) + PR #2102 (b58122435c) |
 | J6373 | mini | blocked | claudecode | – | 032 edit · assembly · OWB 032 Short 5 v04 (J6372 FIX): rebuild slow-motion rain Short fixing back-to-back graphics, title collision, swath edges & SRT |  |
 | J6375 | mini | claimed | claudecode | 2026-12-18T18:18Z | studio · Orbit Uranus long oASsmqZfWU4: change the title to 'Uranus Facts: What Knocked This Planet Onto Its Side?' (Ben OK 18 Dec) |  |
+| J6376 | mini | open | – | – | 032 upload · studio · OWB 032 Short 5 (slow-motion rain) v05: stage for Ben's watch | 7848363907 |
 
 Recently finished:
 

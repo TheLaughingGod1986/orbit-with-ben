@@ -1,5 +1,5 @@
 {
-  "next_id": 6376,
+  "next_id": 6377,
   "jobs": [
     {
       "id": "J0001",
@@ -589531,6 +589531,35 @@
       "taskKeys": [
         "OWB:033"
       ]
+    },
+    {
+      "id": "J6376",
+      "title": "OWB 032 Short 5 (slow-motion rain) v05: stage for Ben's watch",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief Short PASS (gemini, acting Chief, J6373, `jobs/reviews/J6373/CHIEF_RULING.md`; PR #2105 merged to `main` at `f56aa1c6ca`) on `032_short_slow_motion_rain_v05.mp4` (SHA-256 `fd6fbe114ddcd8e578f2306491162e77563d16c4b797d6f09ca2e3ab5ec79c25`, `18,888,965` bytes).\n\nNAS master: `/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/032_What-Would-Happen-If-You-Landed-On-Titan/10_Shorts/032_short_slow_motion_rain_v05.mp4` (and identical copy in `032/10_Shorts/slow_motion_rain/06_Final-Exports/032_short_slow_motion_rain_v05.mp4`).\n\nSteps:\n1. Re-hash the NAS `v05` master and verify exact SHA-256 `fd6fbe114ddcd8e578f2306491162e77563d16c4b797d6f09ca2e3ab5ec79c25`.\n2. Copy that exact verified file (plus `frame0`, `cover`, `en-GB.srt`, and contact sheet as for earlier Shorts) into Ben's iCloud `OWB UAT` folder (`OWB UAT/032_short05_slow_motion_rain_v05/`) and upload to the board's R2 watch store (`watch_upload.mjs`), verifying SHA-256 match. This is a private, reversible copy, not a YouTube upload. Do NOT delete `v01`/`v02`/`v03`/`v04` on the NAS (`v04` is superseded on NAS, leave untouched).\n3. Run `python3 scripts/jobs.py awaits <this id> --what \"Watch Titan Short 5 (slow-motion rain, v05): sound, motion, 6.5 vs 9.5 mm / 9 vs 1.6 m/s graphics, and loop feel\" --file \"OWB UAT/032_short05_slow_motion_rain_v05/032_short_slow_motion_rain_v05.mp4\" --version v05 --due \"2026-12-26 18:00\" --if-not \"stays unscheduled\" --agent <you> --git` and confirm the card appears under Needs your review with a working Play link.\n4. Notes for Ben's watch: Direct moving-video + audio watch-and-listen and full-res 1080x1920 review passed all 6 J6372 fixes and all 7 machine gates. Parent long `T3cBBss1F60` (*What Would Happen If You Landed on Titan? (Seas of Liquid Gas)*) is already Public since 25 Nov 2026. Minor non-blocking context: `S08` (`PIA21902.tif`, 1.24 s) is Cassini's naturally smooth backlit Titan haze limb separating the two code graphics, and duration `26.17 s` is set by the locked 67-word VO stretch.\n5. Never upload, schedule, set Buffer posts, or make any public/YouTube change here. Any future upload/scheduling waits for Ben's watch OK and Shorts spacing rules. Spend £0 / 0 credits.\n",
+      "ref": "7848363907",
+      "film": "032",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-18T17:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-18T17:52Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "OWB 032 Short 5 (slow-motion rain) v05: stage for Ben's watch",
+      "kind": "studio",
+      "plain": "Stage Chief-PASSed OWB 032 Titan Short 5 v05 to iCloud OWB UAT + R2 watch store and arm Ben's watch card"
     }
   ],
   "focus": [
