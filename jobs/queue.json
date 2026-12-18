@@ -589351,15 +589351,20 @@
           "at": "2026-12-18T17:34Z",
           "by": "claudecode",
           "what": "step 2 of 4 done: render8: all 7 gates PASS (open motion 11.26, f0diff 3.39; picture_qa 0 fail); v05 on NAS fd6fbe11"
+        },
+        {
+          "at": "2026-12-18T17:35Z",
+          "by": "claudecode",
+          "what": "step 4 of 4 done: PR #2105 open; v05 on NAS; all 7 gates PASS"
         }
       ],
-      "remaining_action": "Visual check of v05 frames, then PR and park for Chief",
+      "remaining_action": "Parked for Chief: Short PASS",
       "kind": "assembly",
       "plain": "Rebuild OWB 032 Short 5 (slow-motion rain) v04 to fix J6372 Chief review defects",
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-18T17:34Z",
+        "at": "2026-12-18T17:35Z",
         "by": "claudecode",
         "plan": [
           "Edit v04 builder",
@@ -589367,7 +589372,7 @@
           "Visual check + NAS",
           "PR + park"
         ],
-        "note": "render8: all 7 gates PASS (open motion 11.26, f0diff 3.39; picture_qa 0 fail); v05 on NAS fd6fbe11"
+        "note": "PR #2105 open; v05 on NAS; all 7 gates PASS"
       },
       "taskKeys": [
         "OWB:032"
