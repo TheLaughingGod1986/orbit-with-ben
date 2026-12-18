@@ -1,5 +1,5 @@
 {
-  "next_id": 6336,
+  "next_id": 6339,
   "jobs": [
     {
       "id": "J0001",
@@ -512418,13 +512418,13 @@
       "stage": "topic",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-11T06:07Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-11T06:03Z",
-      "result": "Waiting for: Brief (J5472 Chief ruling) says not before 2026-12-18T06:00Z: bigChannelUntil 2026-12-17 must pass before the fresh 7-day atlantic wall lane is valid. Dispatched 11 Dec 06:07Z, 7 days early. No work done.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-11T06:03Z",
@@ -512450,32 +512450,19 @@
           "at": "2026-12-11T06:07Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-18T06:00:00Z"
+        },
+        {
+          "at": "2026-12-18T06:03Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-18T06:00:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Run the 7-day lane, 14-day hook count and vidIQ markets read once 18 Dec 06:00Z passes",
       "kind": "facts",
       "plain": "Re-check competing Atlantic Wall videos and audience countries once the big-channel window ends",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-11T06:07Z",
-        "by": "claudecode",
-        "plan": [
-          "7-day atlantic wall lane",
-          "14-day hook count",
-          "vidIQ markets from 14 Dec re-score"
-        ],
-        "note": "Claimed 11 Dec 06:07Z; brief's not-before 2026-12-18T06:00Z (bigChannelUntil 17 Dec) not reached; parking on a date hold"
-      },
       "taskKeys": [
         "WW2:021"
-      ],
-      "hold": {
-        "type": "date",
-        "condition": "Brief (J5472 Chief ruling) says not before 2026-12-18T06:00Z: bigChannelUntil 2026-12-17 must pass before the fresh 7-day atlantic wall lane is valid. Dispatched 11 Dec 06:07Z, 7 days early. No work done.",
-        "check_at": "2026-12-18T06:00:00Z",
-        "release": "auto"
-      }
+      ]
     },
     {
       "id": "J5477",
@@ -527523,6 +527510,11 @@
           "at": "2026-12-17T18:05Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-18T06:00:00Z"
+        },
+        {
+          "at": "2026-12-18T06:03Z",
+          "by": "relay",
+          "what": "condition verification queued: J6336"
         }
       ],
       "remaining_action": "Re-read T052 result read-only on HOS Studio 9460 and record via thumb_ledger.py result",
@@ -527554,7 +527546,8 @@
       "hold": {
         "type": "test",
         "condition": "T052 (HOS 009 wiyfRnsTfTY) Title+thumbnail test still running at 2026-12-17T18:04Z read: 'Test running…', shares em dash, 'The test will finish soon' (no displayed end; 14 d mark was 18:00:25Z). Re-read read-only after 06:00Z 18 Dec; evidence PR #2068.",
-        "check_at": "2026-12-18T06:00:00Z"
+        "check_at": "2026-12-18T07:03:00+00:00",
+        "recheck_task": "J6336"
       }
     },
     {
@@ -577361,6 +577354,11 @@
           "at": "2026-12-17T13:00Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-18T06:00:00Z"
+        },
+        {
+          "at": "2026-12-18T06:03Z",
+          "by": "relay",
+          "what": "condition verification queued: J6337"
         }
       ],
       "remaining_action": "Resolve J6032 / PR1136 FIX: missing numbers and wrong dates compare equal; status conflict. Checker repair/rerun/publication required separately from J6243 before any commission.",
@@ -577395,7 +577393,8 @@
       "hold": {
         "type": "dependency",
         "condition": "J6243 v04 picture plan PASSED for planning (HOS PR #1193 merged dd0ef898; Chief readiness ruling PR #1200 merged; generation_authorized=false, cap=0 cr). Blocked before any picture spend on: (1) non-gemini Chief long-VO ruling on J6247 / HOS PR #1197 (post-J6246 PR #1194), (2) live Flow UI pricing confirmation (Omni 1.2 Flash 6s/8s, Nano Banana 2.1 16:9/9:16, Veo 3.1 Lite LP) & ai_spend reconciliation, and (3) separate Chief build commission.",
-        "check_at": "2026-12-18T06:00:00Z"
+        "check_at": "2026-12-18T07:03:00+00:00",
+        "recheck_task": "J6337"
       }
     },
     {
@@ -580061,6 +580060,11 @@
           "at": "2026-12-18T00:52Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-18T06:00:00Z"
+        },
+        {
+          "at": "2026-12-18T06:03Z",
+          "by": "relay",
+          "what": "condition verification queued: J6338"
         }
       ],
       "remaining_action": "Chief (codex or Claude cloud, not claudecode) decides C v02 once codex.md lands or 24 h pass",
@@ -580078,7 +580082,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Separation of duties: brief says this decision is for the elected Chief, not claudecode (the maker). claudecode built C v02 in J6258 (done by claudecode), so the delegated-Chief run cannot decide it. Needs reroute to codex or Claude cloud Chief. Panel state 00:53 UTC 18 Dec: only gemini.md present; codex.md not yet landed; cursor seat cancelled (J6261).",
-        "check_at": "2026-12-18T06:00:00Z"
+        "check_at": "2026-12-18T07:03:00+00:00",
+        "recheck_task": "J6338"
       }
     },
     {
@@ -585832,6 +585837,99 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J6336",
+      "title": "Verify condition for J5643",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5643: T052 (HOS 009 wiyfRnsTfTY) Title+thumbnail test still running at 2026-12-17T18:04Z read: 'Test running…', shares em dash, 'The test will finish soon' (no displayed end; 14 d mark was 18:00:25Z). Re-read read-only after 06:00Z 18 Dec; evidence PR #2068.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5643 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-18T06:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-18T06:03Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Re-read T052 result read-only on HOS Studio 9460 and record via thumb_ledger.py result",
+      "kind": "review",
+      "recheck_of": "J5643",
+      "due": "2026-12-18T07:03:00+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6337",
+      "title": "Verify condition for J6232",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6232: J6243 v04 picture plan PASSED for planning (HOS PR #1193 merged dd0ef898; Chief readiness ruling PR #1200 merged; generation_authorized=false, cap=0 cr). Blocked before any picture spend on: (1) non-gemini Chief long-VO ruling on J6247 / HOS PR #1197 (post-J6246 PR #1194), (2) live Flow UI pricing confirmation (Omni 1.2 Flash 6s/8s, Nano Banana 2.1 16:9/9:16, Veo 3.1 Lite LP) & ai_spend reconciliation, and (3) separate Chief build commission.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6232 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-18T06:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-18T06:03Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Resolve J6032 / PR1136 FIX: missing numbers and wrong dates compare equal; status conflict. Checker repair/rerun/publication required separately from J6243 before",
+      "kind": "review",
+      "recheck_of": "J6232",
+      "due": "2026-12-18T07:03:00+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6338",
+      "title": "Verify condition for J6262",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6262: Separation of duties: brief says this decision is for the elected Chief, not claudecode (the maker). claudecode built C v02 in J6258 (done by claudecode), so the delegated-Chief run cannot decide it. Needs reroute to codex or Claude cloud Chief. Panel state 00:53 UTC 18 Dec: only gemini.md present; codex.md not yet landed; cursor seat cancelled (J6261).. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6262 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-18T06:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-18T06:03Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Chief (codex or Claude cloud, not claudecode) decides C v02 once codex.md lands or 24 h pass",
+      "kind": "review",
+      "recheck_of": "J6262",
+      "due": "2026-12-18T07:03:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
