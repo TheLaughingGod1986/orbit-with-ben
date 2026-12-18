@@ -584180,9 +584180,14 @@
           "at": "2026-12-17T23:59Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-18T00:02Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: API 00:00Z: 87 videos, 57 public, 0 scheduled; only diff vs J5947 = WRbU25M0joY went public on schedule; chapters 10/10, MFK/paid false, 45/45 YT links OK; coolcosmos source URL still 503 (2nd check)"
         }
       ],
-      "remaining_action": "Reading HOS videos via Data API",
+      "remaining_action": "Studio read on 9460 running; channel:audit next",
       "kind": "listing",
       "backlog": "hos-live-listing-fixes",
       "rerouted_from": {
@@ -584194,16 +584199,17 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-17T23:59Z",
+        "at": "2026-12-18T00:02Z",
         "by": "claudecode",
         "plan": [
           "API read + diff vs J5947",
           "Studio read (9460) + compare",
           "channel:audit + fix list",
           "report + close"
-        ]
+        ],
+        "note": "API 00:00Z: 87 videos, 57 public, 0 scheduled; only diff vs J5947 = WRbU25M0joY went public on schedule; chapters 10/10,"
       }
     }
   ],
