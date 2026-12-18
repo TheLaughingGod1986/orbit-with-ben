@@ -1,5 +1,5 @@
 {
-  "next_id": 6330,
+  "next_id": 6331,
   "jobs": [
     {
       "id": "J0001",
@@ -585334,6 +585334,35 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J6330",
+      "title": "Pluto Short 5 v05: Chief decision on J6329 media QA, Short PASS and Ben UAT routing",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Elected Chief decision for J5302 (OWB 034 Pluto Short 5 v05 master `034_short05_pluto_reclassify_v05.mp4`, sha256 `8533f8afc5b3516e26f13004e681de6b8d1eb97da959fff3bbe3120b25f507a8`, render/gate evidence merged in PR #2080 at `30f7059f05`) following independent media QA review J6329.\n\n**Authority & separation of duties:**\n- Elected Chief only (`chief_relay.py status` re-verified before any protected call; never self-merge J6329's review PR without independent Chief verification).\n- Prefer an independent elected Chief distinct from BOTH `claudecode` (v05 builder/render producer) AND `gemini` (J4936 inherited VO selector, J6326/J6327 reviewer/Chief, and likely J6329 media reviewer) — specifically `claude` once back online (resets 2026-12-18T04:41:00Z).\n- £0 spend; no YouTube upload, schedule, privacy, Buffer or public change; Ben's final UAT watch remains required for final human approval of sound, motion, question-ending cadence, and loop feel before any upload or scheduling.\n\n**Decision steps:**\n1. Inspect J6329's `jobs/reviews/J6329/REVIEW.md` PR at its exact head commit: confirm privacy/hygiene checks (`test_email_ratchet.py`, `test_no_private_network.py`, `core_sync.py check`), zero tracked media, role-identity commits, exact NAS master SHA-256 (`8533f8afc5b3516e26f13004e681de6b8d1eb97da959fff3bbe3120b25f507a8`) verified, and real `audio_input` + `moving_video_input` observations documented (no inference from stills/metrics).\n2. Locally merge J6329's clean review PR via `jobs/reviews/J5485/safe_merge.py` under studio role identity (never GitHub merge button/API).\n3. **If J6329 recommends FIX (or Chief spots any defect):**\n   - Do NOT grant Short PASS or release to Ben UAT.\n   - Keep `J5302`, `J4931`, and `034 edit` held, and queue a bounded fix + re-review job citing the exact timestamped defects.\n4. **If J6329 recommends KEEP and all gates/evidence verify:**\n   - Record Chief Short PASS for `034_short05_pluto_reclassify_v05.mp4` (`sha256 8533f8afc5b3516e26f13004e681de6b8d1eb97da959fff3bbe3120b25f507a8`).\n   - Route the exact v05 master to Ben's final UAT watch (including staging to iCloud/board watch store as applicable under studio rules, which is an internal/reversible copy, NOT an upload) so Ben can verify sound, motion, cadence, and loop feel.\n   - Reconcile/close `J5302` and update `J4931` and `034` board state (`status.json`) cleanly while preserving `v01`/`v02`/`v03`, rejected Short 4, and all failed-gate records.\n",
+      "ref": "",
+      "film": "034",
+      "stage": "edit",
+      "after": "J6329",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-18T03:53Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-18T03:53Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Awaiting J6329 media QA PR; then verify, merge J6329 PR, and rule Short PASS / Ben UAT or FIX",
+      "kind": "chief",
+      "plain": "Review J6329 media QA of Pluto Short 5 v05 and decide Short PASS and Ben UAT watch"
     }
   ],
   "focus": [

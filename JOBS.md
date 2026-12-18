@@ -109,6 +109,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6319 | mini | open (after J6318) | – | – | 013 edit · for macbook-2 · review · HOS 013: independent review of cut v02 before Ben's watch |  |
 | J6323 | any | blocked | gemini | – | 023 script · chief · WW2 023 Seabees: Chief review and script-lock decision after J6322 v05 claims re-clearance | J5288, J5784, J6322, J5436, J6211 |
 | J6329 | mini | open | – | – | 034 edit · qa · Pluto Short 5 v05: independent non-producer media QA review (audio + moving video) |  |
+| J6330 | any | open (after J6329) | – | – | 034 edit · chief · Pluto Short 5 v05: Chief decision on J6329 media QA, Short PASS and Ben UAT routing |  |
 
 Recently finished:
 
