@@ -585710,13 +585710,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-18T04:52Z",
-      "eta": "2026-12-18T06:52Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-18T04:49Z",
-      "result": "",
+      "result": "J6308 condition still unmet at 04:53Z (J6305 codex seat open, only claudecode.md, no DECISION.md, HOS PR #1212 OPEN); hold re-recorded with --recheck J6334, next check 2026-12-18T21:10Z (after 24 h panel fallback). Chief can cancel J6305 and rule sooner.",
       "history": [
         {
           "at": "2026-12-18T04:49Z",
@@ -585727,6 +585727,11 @@
           "at": "2026-12-18T04:52Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-18T04:52Z",
+          "by": "claudecode",
+          "what": "done: J6308 condition still unmet at 04:53Z (J6305 codex seat open, only claudecode.md, no DECISION.md, HOS PR #1212 OPEN); hold re-recorded with --recheck J6334, next check 2026-12-18T21:10Z (after 24 h panel fallback). Chief can cancel J6305 and rule sooner."
         }
       ],
       "remaining_action": "Verify readiness: Non-maker Chief (claude/codex/grok, not gemini) to check J6305/panel state and decide HOS 013 thumbs A/B/C (J6304, PR #1212)",

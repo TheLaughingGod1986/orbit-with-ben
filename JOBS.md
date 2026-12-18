@@ -106,10 +106,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6308 | any | blocked | gemini | – | HOS:013 thumbs · chief · Packaging panel decision: HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) | J6304 |
 | J6319 | mini | open (after J6318) | – | – | 013 edit · for macbook-2 · review · HOS 013: independent review of cut v02 before Ben's watch |  |
 | J6333 | mini | claimed | gemini | 2026-12-18T06:44Z | 034 upload · studio · OWB 034 Pluto Short 5 v05: stage for Ben's watch |  |
-| J6334 | any | claimed | claudecode | 2026-12-18T06:52Z | review · Verify condition for J6308 |  |
 
 Recently finished:
 
+- J6334 done: Verify condition for J6308 (J6308 condition still unmet at 04:53Z (J6305 codex seat open, only claudecode.md, no DECISION.md, HOS PR #1212 OPEN); hold re-recorded with --recheck J6334, next check 2026-12-18T21:10Z (after 24 h panel fallback). Chief can cancel J6305 and rule sooner.)
 - J6332 done: Verify condition for J6330 (Condition verified met: Claude (elected Chief, independent of the producers gemini and claudecode) merged PR #2081 (head 273ee68b50, on main) and closed J6330 as done at 04:44Z with a Short PASS on 034_short05_pluto_reclassify_v05.mp4 sha 8533f8af (jobs/reviews/J6330/CHIEF_DECISION.md). J6330 is already closed, so there is no hold to reopen or recheck. Routing to Ben's watch is queued as J6333.)
 - J6331 done: Verify condition for J5302 (done)
 - J6330 done: Pluto Short 5 v05: Chief decision on J6329 media QA, Short PASS and Ben UAT routing (Short PASS recorded (jobs/reviews/J6330/CHIEF_DECISION.md); merged PR #2081 (J6329 KEEP). Staging for Ben's watch queued as J6333.)
@@ -119,4 +119,3 @@ Recently finished:
 - J6326 done: Pluto Short 5: independent review of v05 render-unlock PR and exact-cut enrolment candidate (done)
 - J6325 done: Pluto Short 5: v05 render-unlock path and metadata cleanup (fail-closed until enrolled) (done)
 - J6324 done: Verify condition for J5729 (NOT MET. J5729 stays blocked; wait recorded (last_recheck J6324, next check 2026-12-19T02:30Z). Still missing an accepted corrected P4:09b Squire start. Since J6097: no queue job J6098-J6323 commissions one; HOS PR1060 (J5743 Squire guide v03 + driver fix, no image/acceptance) merged 17 Dec 23:40Z 79aa3b39; no other Squire/P4:09b commit on HOS origin/main 54759901; no new P4_09b/Squire file on NAS 011 since 16 Dec 02:00Z; PR1056 still OPEN draft, 0 reviews. Needs a Chief commission of a Squire start from the merged v03 guide.)
-- J6323 done: WW2 023 Seabees: Chief review and script-lock decision after J6322 v05 claims re-clearance (Locked v05 body P02-P32 (NARRATION_v05 sha 5f1ac321...; ww2 02_Video-Projects/023_.../01_Script/CHIEF_LOCK_v05.md). Merged ww2 PR #510 (J6322 claims 32/32 VERIFIED; NHHC-75 live). Accepted archive share 59.3%, P04 Moreell portrait, 7.97 s schematic (re-measure after VO). P01, title and thumbnail provisional for plan part two (J6211); no VO before the 30 Dec reset.)
