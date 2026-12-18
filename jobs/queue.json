@@ -585669,16 +585669,21 @@
           "at": "2026-12-18T04:51Z",
           "by": "gemini",
           "what": "waits on Ben: Watch Pluto Short 5 (v05): question, loop and the 'after astronomers' join (by 2026-12-21 18:00 London)"
+        },
+        {
+          "at": "2026-12-18T04:54Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Set awaits_ben on J6333; board_publish pushed b632dc39; R2 watch store uploaded owb-034-v05-636341cf27673035e0ac (39,962,471 bytes, HTTP 302 -> 200); board_check ok:true with OWB:ASK:J6333 in ready"
         }
       ],
-      "remaining_action": "Setting jobs.py awaits, publishing to board watch store, and verifying Needs your review card and Play link",
+      "remaining_action": "Posting completion report to the studio thread and closing J6333 with awaits_ben active",
       "due": "2026-12-19T12:00:00Z",
       "kind": "studio",
       "plain": "Putting the finished Pluto Short in front of Ben to watch",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-18T04:51Z",
+        "at": "2026-12-18T04:54Z",
         "by": "gemini",
         "plan": [
           "Verify source file & staging paths",
@@ -585686,7 +585691,7 @@
           "Set awaits & verify Play link on board",
           "Post report to studio thread"
         ],
-        "note": "Copied 034_short05_pluto_reclassify_v05.mp4 to OWB UAT/034_short05_pluto_reclassify_v05.mp4; re-hashed exact sha256 8533"
+        "note": "Set awaits_ben on J6333; board_publish pushed b632dc39; R2 watch store uploaded owb-034-v05-636341cf27673035e0ac (39,962"
       },
       "taskKeys": [
         "OWB:034"
