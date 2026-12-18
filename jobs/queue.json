@@ -1,5 +1,5 @@
 {
-  "next_id": 6317,
+  "next_id": 6318,
   "jobs": [
     {
       "id": "J0001",
@@ -584226,6 +584226,35 @@
         ],
         "note": "Fix list in HOS PR #1213 (F1: c2q7w0pgcn8 dead coolcosmos source link, Wayback swap text)"
       }
+    },
+    {
+      "id": "J6317",
+      "title": "HOS live fix F1 (J6316): swap dead Caltech source link on Short c2q7w0pgcn8 to Wayback copy",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief-approved live listing fix F1 from J6316 (`00_Brand/Channel-Setup/audits/live_fixes/2026-12-18_J6316.md`, merged in HOS PR #1213).\n\n**Authorisation:** Elected acting Chief (`gemini`, 18 Dec 2026) approved this bounded, reversible, description-only URL swap on HOS public Short `c2q7w0pgcn8` (*Who Discovered Infrared Light?*). Spend: £0, 0 credits. Nothing for Ben.\n\n**Target (one video only):**\n- Channel: History of Science (`@HistoryOfScienceYT`, `UCXp7HkBIl1LgaznXuZHJyRg`) — NEVER Orbit With Ben (`9223`).\n- Video ID: `c2q7w0pgcn8` (public Short, *Who Discovered Infrared Light?*).\n\n**Pre-edit checks (Standing Lesson 8 — do not overwrite hand edits):**\n1. Re-read `c2q7w0pgcn8` live via YouTube Data API v3 (`videos.list?part=snippet,status,paidProductPlacementDetails&id=c2q7w0pgcn8`) using HOS `07_Content-Ops/.env`.\n2. Confirm `channelId == UCXp7HkBIl1LgaznXuZHJyRg` and `privacyStatus == public`.\n3. Check the live `snippet.description` against the expected J6316 482-char text containing `https://coolcosmos.ipac.caltech.edu/page/herschel_experiment`:\n   - If it already matches the exact 525-char Wayback text below, skip the write, run read-back verification, and close.\n   - If it differs from both (someone edited it by hand since J6316), DO NOT overwrite: stop and park for Chief with both versions.\n4. Check `https://coolcosmos.ipac.caltech.edu/page/herschel_experiment` once (HTTP HEAD/GET). If it is still failing (503/timeout/non-200), proceed with the approved Wayback swap. If the Caltech host has already recovered to HTTP 200 serving the Herschel experiment page, stop without editing and report/park for Chief.\n\n**Approved change (description ONLY — swap one URL):**\nReplace ONLY `https://coolcosmos.ipac.caltech.edu/page/herschel_experiment` with `https://web.archive.org/web/20260612054335/https://coolcosmos.ipac.caltech.edu/page/herschel_experiment`. Exact approved 525-character description:\n\n```text\nWilliam Herschel discovered infrared light in 1800, with a prism and thermometers.\n\nJust beyond the red end of the visible spectrum, his thermometer grew warmer still. The light was invisible, but its warmth gave it away.\n\nSources:\nCaltech IPAC, Herschel experiment: https://web.archive.org/web/20260612054335/https://coolcosmos.ipac.caltech.edu/page/herschel_experiment\nNASA, Infrared Waves: https://science.nasa.gov/ems/07_infraredwaves/\n\nPictures: AI-generated 3D scenes. Historical claims follow the sources listed above.\n```\n\n**Apply rules:**\n- Update via YouTube Data API v3 `videos.update?part=snippet` preserving every other live writable snippet field (`title`, `tags`, `categoryId`, `defaultLanguage`, `defaultAudioLanguage`) and omitting `status` so privacy, publishAt, and Made for Kids stay untouched. Do not modify any other video.\n- Verify read-back via:\n  1. YouTube Data API `videos.list` (confirm exact 525-char description, unchanged title/tags/categoryId=27/en-GB/privacyStatus=public/madeForKids=false/paid=false).\n  2. Read-only HOS Studio CDP `9460` check on `c2q7w0pgcn8` (`/edit`, reusing an existing `studio.youtube.com` tab via `cdp_tabs.reuse_page`, never opening extra tabs) confirming Audience = Not Made for Kids and Altered content = YES remain intact after the save.\n  3. `cd 07_Content-Ops && npm run channel:audit` confirming 0 errors.\n- Save before/after receipts in `~/_desk/<job-id>/` and post concise completion reports to HOS desk (`hos_desk.py post`) and OWB studio thread (`studio_thread.py post`).\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-18T00:17Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-18T00:17Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Replace the broken Caltech source link in the Infrared Light Short description with the working archived link and confirm settings stay unchanged",
+      "kind": "studio",
+      "plain": "Fix a broken source link in the Infrared Light Short description"
     }
   ],
   "focus": [

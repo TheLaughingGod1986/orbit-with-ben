@@ -110,6 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6307 | mini | blocked | claudecode | – | HOS:013 thumbs · review · Packaging panel (cursor): HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) | J6304 |
 | J6308 | any | blocked | gemini | – | HOS:013 thumbs · chief · Packaging panel decision: HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) | J6304 |
 | J6316 | mini | blocked | claudecode | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
+| J6317 | mini | open | – | – | studio · HOS live fix F1 (J6316): swap dead Caltech source link on Short c2q7w0pgcn8 to Wayback copy |  |
 
 Recently finished:
 
