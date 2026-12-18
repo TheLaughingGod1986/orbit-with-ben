@@ -1,5 +1,5 @@
 {
-  "next_id": 6325,
+  "next_id": 6326,
   "jobs": [
     {
       "id": "J0001",
@@ -584924,6 +584924,35 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J6325",
+      "title": "Pluto Short 5: v05 render-unlock path and metadata cleanup (fail-closed until enrolled)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Scope: Chief scoping for J5302 (OWB 034 Pluto Short 5 `v05` render-unlock path/metadata cleanup) after J6145/J6146/J6147 (frame-exact R02 ESO credit merged at PR #2015 / #2042) and J6153 (canonical ESO `uhd_yb_paranal_02.mp4` placed at `07_Edit-Project/harvest_v01/matched/uhd_yb_paranal_02.mp4`, sha256 `78865c9938744449f9af1fdf6c7fdb8780ffe944f1f25f19db4af48b7be00937`, `source_preflight` exit 0, PR #2044 merged).\n\n**Code & tests only — do NOT edit `studio/terminal_loop_durations.json`, do NOT render a production master, do NOT write or delete anything on the NAS, do NOT spend money or credits, and do NOT change any timing, framing, credit, audio, or gate thresholds.**\n\nRead `jobs/reviews/J5302/v05d_canonical_source/PLACEMENT.md`, `jobs/reviews/J5302/v05d_canonical_source/R02_SOURCE_PREFLIGHT.json`, `jobs/reviews/J5302/v05c_credit_frame_exact/HANDOFF_J6145.md`, and `02_Video-Projects/034_Why-Plutos-Frozen-Heart-Has-Zero-Craters/10_Shorts/short05_pluto_reclassify/_build_034_short05_pluto_reclassify_v03.py` (currently sha256 `30ad5be23793810aef9a28ffe4d967f4f094301a8460cb6dfbbae9b402a71f96`).\n\nIn a clean OWB worktree/branch from `origin/main`, update `_build_034_short05_pluto_reclassify_v03.py` so `--mode render --cut-version v05` is cleanly unlocked **and remains fail-closed until `034_short05_pluto_reclassify_v05` is enrolled in `studio/terminal_loop_durations.json`**:\n\n1. **CLI & source binding (`main` / `configure_v05_preparation`):**\n   - Allow `--mode render --cut-version v05`. In render mode, resolve the canonical NAS source `film / R02_OBS_FINAL_REL` (`07_Edit-Project/harvest_v01/matched/uhd_yb_paranal_02.mp4`) and verify its exact sha256 `78865c9938744449f9af1fdf6c7fdb8780ffe944f1f25f19db4af48b7be00937` without requiring `--r02-source` (if `--r02-source` is passed in render mode, either reject or require it to resolve to the canonical path).\n   - Keep `--mode prepare-enrollment --cut-version v05 --r02-source <path>` and `--cut-version v03` / `v04` behaviour unchanged.\n   - **CRITICAL:** Keep `GRAPHIC_NAME = \"code_graphic_034_short5_r03_kuiper_30_50_au_v04_9x16.mp4\"` for `v05` (matching `jobs/reviews/J5302/v05b_eso_credit/cuts_v05_enrollment.json` line 100) so `declaration_sha256` (`dd3b41947f4d238062bd44dd8cc1684f49324718103c96334a1627a7bbc772ef`) and `cuts_sha256` (`af41681e74b5e01a653aab94d6514217f0b9ad0d1cc4c18b047189b00c8acea8`) stay **100% byte-identical**.\n\n2. **Remove hardcoded `v03` assumptions in `run_render()`:**\n   - Check `preflight[\"status\"] != \"source_preflight\" or preflight[\"eligible_cut\"] != len(SHOT_PLAN) - 1` (`8` for `v03`, `7` for `v05`).\n   - Derive `cut_ver = STEM.rsplit(\"_\", 1)[1]` (matching line 274) and set `exp_dir = film / \"10_Shorts/short05_pluto_reclassify/06_Final-Exports\" / cut_ver` (so `v05` writes to `06_Final-Exports/v05` and refuses to overwrite if `v05/` already exists, leaving `v03/` completely untouched).\n   - Write versioned contract files `cuts_{cut_ver}.json`, `pool_{cut_ver}.json`, `terminal_loop_{cut_ver}.json` and set `meta[\"loop_contract\"][\"declaration_file\"] = f\"terminal_loop_{cut_ver}.json\"`.\n   - Set accurate `v05` `meta[\"window_4_8s_audit\"]` (describing `R02 (2.467-4.70 s)` ESO/B. Tafreshi Paranal Auxiliary Telescope + `R03 (4.70-9.30 s)` own animated Kuiper Belt 30-50 AU graphic, and recording the `R02_CREDIT` metadata) while keeping `v03` `meta` unchanged.\n   - Preserve all existing `guard_fresh_scratch` / `create_fresh_scratch` / `protected_paths` checks (including verifying the canonical `R02` source path is protected from deletion/overwrite) and preserve J6145's frame-exact `credit_overlay` (`74..140`) and `master_mux_cmd`.\n\n3. **Focused regression tests (`jobs/reviews/J5302/test_v05_render_unlock.py`):**\n   - Test fail-closed refusal: `--mode render --cut-version v05` against current `studio/terminal_loop_durations.json` (which only enrols `v03`) raises / exits non-zero **before** creating `06_Final-Exports/v05` or creating/mutating scratch.\n   - Test unlocked `v05` path/metadata contract using a temporary test-only registry copy and stubbed ffmpeg/media helpers (never writing to the real NAS or real `studio/terminal_loop_durations.json`): verifies `eligible_cut == 7`, output dir `.../06_Final-Exports/v05` (with `v03` untouched), `cuts_v05.json`, `pool_v05.json`, `terminal_loop_v05.json`, `034_short05_pluto_reclassify_v05_meta.json` (`declaration_file == \"terminal_loop_v05.json\"`, `v05` `window_4_8s_audit`, `R02_CREDIT`), and existing scratch-guard rejections on `v05` (existing `v05/` dir, film-root scratch alias, symlink alias).\n   - Test `v05` hash mismatch refusal on canonical R02 source.\n\n4. **Verification & handoff:**\n   - Run all suites with `~/_desk/venvs/owb-cg/bin/python`: `jobs/reviews/J5302/test_scratch_guard.py`, `scripts/test_terminal_loop.py`, `jobs/reviews/J5302/test_credit_overlay.py`, and `jobs/reviews/J5302/test_v05_render_unlock.py` (all must pass with 0 skips).\n   - Run fresh `--mode prepare-enrollment --cut-version v05 --film <studio-live 034> --r02-source <canonical NAS path> --out /Volumes/MiniWork/scratch/<job-id>-prep` and confirm exact unchanged `declaration_sha256` `dd3b4194...72ef`, `cuts_sha256` `af41681e...cea8`, `credit_r02.png` `e50c6b9e...434a`, and `cuts_v05_enrollment.json` / `pool_v05_enrollment.json` / `terminal_loop_v05_unsigned.json` byte-identical to `jobs/reviews/J5302/v05b_eso_credit/`.\n   - Confirm `git diff studio/terminal_loop_durations.json` is empty and no media files are tracked.\n   - Write a concise handoff in `jobs/reviews/J5302/v05e_render_unlock/HANDOFF.md` recording the new builder sha256, test counts, and reproduced digests, open an OWB PR (do NOT merge), and mark this job done with the PR number and exact head SHA.\n\nBudget invariant: cumulative budget remains 1 asset / ~4 active minutes of 3 / 20; £0 spend; J5302 stays held at 2/3 until independent review and Chief enrolment merge.\n",
+      "ref": "J5302",
+      "film": "034",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-18T02:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-18T02:52Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Update Short 5 builder for fail-closed v05 render paths/metadata, add regression tests, and open OWB PR",
+      "kind": "assembly",
+      "plain": "Clean up the Pluto Short v05 builder paths and tests before enrolment"
     }
   ],
   "focus": [
