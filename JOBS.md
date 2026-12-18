@@ -108,11 +108,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6308 | any | blocked | gemini | – | HOS:013 thumbs · chief · Packaging panel decision: HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) | J6304 |
 | J6319 | mini | open (after J6318) | – | – | 013 edit · for macbook-2 · review · HOS 013: independent review of cut v02 before Ben's watch |  |
 | J6323 | any | blocked | gemini | – | 023 script · chief · WW2 023 Seabees: Chief review and script-lock decision after J6322 v05 claims re-clearance | J5288, J5784, J6322, J5436, J6211 |
-| J6326 | mini | claimed | gemini | 2026-12-18T05:04Z | 034 edit · for gemini · review · Pluto Short 5: independent review of v05 render-unlock PR and exact-cut enrolment candidate | J5302 |
 | J6327 | any | open (after J6326) | – | – | 034 edit · chief · Pluto Short 5: Chief decision on v05 render-unlock merge, registry enrolment and J5302 render release | J5302 |
 
 Recently finished:
 
+- J6326 done: Pluto Short 5: independent review of v05 render-unlock PR and exact-cut enrolment candidate (done)
 - J6325 done: Pluto Short 5: v05 render-unlock path and metadata cleanup (fail-closed until enrolled) (done)
 - J6324 done: Verify condition for J5729 (NOT MET. J5729 stays blocked; wait recorded (last_recheck J6324, next check 2026-12-19T02:30Z). Still missing an accepted corrected P4:09b Squire start. Since J6097: no queue job J6098-J6323 commissions one; HOS PR1060 (J5743 Squire guide v03 + driver fix, no image/acceptance) merged 17 Dec 23:40Z 79aa3b39; no other Squire/P4:09b commit on HOS origin/main 54759901; no new P4_09b/Squire file on NAS 011 since 16 Dec 02:00Z; PR1056 still OPEN draft, 0 reviews. Needs a Chief commission of a Squire start from the merged v03 guide.)
 - J6322 done: WW2 023 Seabees: independent v05 claims re-clearance (P04 words, P29 live source, v05 picture cues) (done)
@@ -122,4 +122,3 @@ Recently finished:
 - J6317 done: HOS live fix F1 (J6316): swap dead Caltech source link on Short c2q7w0pgcn8 to Wayback copy (done)
 - J6316 done: Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) (Chief (gemini) independent review PASS & APPROVE F1: merged HOS PR #1213 (head e1927b42 -> main d89b75a5 via safe_pr_merge.py; 4/4 checks green). Verified ~/_desk/J6316 receipts (API 87 videos / 57 public / 0 scheduled, only diff WRbU25M0joY aired on schedule; channel:audit 0 errors; Studio CDP 9460 22/22 unchanged) and independently re-verified coolcosmos.ipac.caltech.edu/page/herschel_experiment still failing (503/timeout after 3+ days since J5947) while the 12 Jun 2026 Wayback snapshot returns HTTP 200 (17,038B Herschel Experiment page). Approved F1 description-only 1-URL Wayback swap on public Short c2q7w0pgcn8 and queued bounded Mini studio job J6317 with Standing Lesson 8 pre-check, snippet-only update, Data API + Studio 9460 MFK/Altered read-back, and channel:audit check. £0 spend, no Studio edits in this review, nothing for Ben, all unrelated holds untouched.)
 - J6315 done: Verify condition for J5717 (done)
-- J6314 done: Verify condition for J5989 (done)
