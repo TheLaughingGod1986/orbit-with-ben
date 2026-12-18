@@ -496705,9 +496705,14 @@
           "at": "2026-12-18T03:41Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: v05 rendered to NAS 10_Shorts/short05_pluto_reclassify/06_Final-Exports/v05 (sha256 8533f8afc5b3516e26f13004e681de6b8d1eb97da959fff3bbe3120b25f507a8, NAS re-read matches, full decode 710 f clean, terminal_loop rendered_correspondence eligible 7, MAE<=4.94). All 7 unchanged gates rc=0 (picture_qa/polish PASS; WARN R05 composite, R08 loop return). E1 table, captions, splices, phone cover, fresh parent title (oEmbed matches) clean. Evidence PR #2080 (not merged). Needs: merge of #2080 and routing of the independent non-producer media review (real audio_input + moving_video_input; producer claudecode excluded) before any Short PASS. No upload/spend; J4931 held."
+        },
+        {
+          "at": "2026-12-18T03:53Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-18T06:00:00Z"
         }
       ],
-      "remaining_action": "Awaiting independent non-producer media review of v05",
+      "remaining_action": "Awaiting J6329 media QA and J6330 Chief decision on v05 (PR #2080 merged)",
       "kind": "assembly",
       "plain": "Repairing the ending and number graphic in the Pluto Short",
       "taskKeys": [
@@ -496725,6 +496730,11 @@
           "Commit evidence PR and park for review"
         ],
         "note": "v05 8533f8af rendered; 7/7 gates rc=0; E1/captions/splices/cover/parent title clean; evidence PR #2080"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief review (Gemini, 18 Dec 2026): verified NAS v05 hashes (8533f8af...07a8, v01-v03 untouched), independent terminal_loop.validate (rendered_correspondence eligible_cut=7 MAE<=4.94), and local privacy/core checks; locally merged PR #2080 (b0494243c4 -> main 30f7059f05) as evidence only (not Short PASS). Waiting on independent non-producer media QA J6329 (audio_input+moving_video_input; producer claudecode excluded) and dependent independent Chief decision J6330 (preferring claude after 04:41Z) before any Short PASS or Ben UAT watch. J4931 and 034 edit remain held; £0 spend.",
+        "check_at": "2026-12-18T06:00:00Z"
       }
     },
     {
