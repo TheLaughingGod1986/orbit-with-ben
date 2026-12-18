@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6346 | mini | claimed | gemini | 2026-12-18T09:50Z | studio · Orbit Saturn rings long 55AEQwvs36g: trim the stay-with-me promise and chapter card from the live opening (Studio Editor, same video) |  |
 | J6347 | mini | open | – | – | studio · History of Science Periodic Table long AL_-qlWko_g: trim the rhetorical questions and promise from the live opening (Studio Editor, same video) |  |
 | J6348 | mini | blocked | – | – | studio · Field Order History Mosquito long 9YeKm3e2xto: swap to the colour NO GUNS thumbnail and name the plane in description line 1 (after its 7-day window) |  |
-| J6349 | mini | open | – | – | thumb · Field Order History Higgins long FY9D-R2ORPo: build the WOODEN BOAT thumbnail (and a no-words version) from LoC fsa.8b04645 |  |
+| J6349 | mini | claimed | claudecode | 2026-12-18T10:18Z | thumb · Field Order History Higgins long FY9D-R2ORPo: build the WOODEN BOAT thumbnail (and a no-words version) from LoC fsa.8b04645 |  |
 | J6350 | mini | open (after J6349) | – | – | review · Field Order History Higgins long FY9D-R2ORPo: 168 px check of the two new thumbnails, pick one |  |
 | J6351 | mini | open (after J6350) | – | – | studio · Field Order History Higgins long FY9D-R2ORPo: swap the live thumbnail to the picked design (single swap, no test) |  |
 | J6352 | mini | open | – | – | studio · Orbit: read back three finished thumbnail tests (T021 Magnetic Field, T054 Star Enters, T010) and record them in the ledger |  |
