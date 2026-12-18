@@ -101,10 +101,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6305 | mini | open | – | – | HOS:013 thumbs · for codex · review · Packaging panel (codex): HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) | J6304 |
 | J6308 | any | blocked | gemini | – | HOS:013 thumbs · chief · Packaging panel decision: HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) | J6304 |
 | J6319 | mini | open (after J6318) | – | – | 013 edit · for macbook-2 · review · HOS 013: independent review of cut v02 before Ben's watch |  |
-| J6343 | any | claimed | gemini | 2026-12-18T10:04Z | WW2:018 upload · chief · Chief call: Stuka YR4Hbvg5-iw Rule 8 thumbnail swap vs Breakout Test 1 | ww2-channel PR #512 |
 
 Recently finished:
 
+- J6343 done: Chief call: Stuka YR4Hbvg5-iw Rule 8 thumbnail swap vs Breakout Test 1 (done)
 - J6342 done: Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker (25 OWB + 10 HOS longs (155 Shorts: 109 OWB + 46 HOS); CTR hits vs 4%: OWB 4/25 (h8HGfyShEHI 5.2%, 6bbbvfCx6zY 4.8%, Js6EQJ8qDi8 4.8%, -jmMROGoZCM 4.7%), HOS 7/10 (wwcjcFfC-5M 16.0%, wiyfRnsTfTY 10.5%, uAomPaOBrM8 9.1%, VbPubYd6Fbs 7.9%, _C92tIJCk8A 6.0%, YqCWYlv_LCY 5.3%, ETynHpIYLeY 5.1%); OWB 7WOH8YGkPgU (32 impr, 0 views) & f17XCtUmN-g (293 views, 36.5% stayed) now in lifetime range; omitted: HOS OhdDVA9kWBk (0 views). Commit 2c6f0b660e; board published.)
 - J6341 done: Verify condition for J5477 (done)
 - J6340 done: Field Order History channel totals read 2026-12-18 (done)
@@ -114,4 +114,3 @@ Recently finished:
 - J6336 done: Verify condition for J5643 (Condition MET (verified read-only Studio 9460 evidence + visually inspected screenshots in ~/_desk/J5643/ matching merged OWB PR #2082 at 937ec185): T052 on HOS 009 wiyfRnsTfTY finished 2026-12-17T18:21:32Z with Not enough impressions to declare a winner, both watch-time shares em dash, Arm 1 live. Reopened J5643 as elected acting Chief to record draw via thumb_ledger.py result; posted HOS desk #7832410734 and OWB thread #7832411064. £0 spend, no YouTube/Studio changes.)
 - J6335 done: Verify condition for J5678 (done)
 - J6334 done: Verify condition for J6308 (J6308 condition still unmet at 04:53Z (J6305 codex seat open, only claudecode.md, no DECISION.md, HOS PR #1212 OPEN); hold re-recorded with --recheck J6334, next check 2026-12-18T21:10Z (after 24 h panel fallback). Chief can cancel J6305 and rule sooner.)
-- J6333 done: OWB 034 Pluto Short 5 v05: stage for Ben's watch (Staged 034_short05_pluto_reclassify_v05.mp4 (sha256 8533f8afc5b3516e26f13004e681de6b8d1eb97da959fff3bbe3120b25f507a8, 39,962,471 bytes) to OWB UAT/034_short05_pluto_reclassify_v05.mp4 and R2 watch store (owb-034-v05-636341cf27673035e0ac, ETag/MD5 c64306525b7d130dd86a49437e79fa39); armed awaits_ben (due 2026-12-21 18:00 London); verified OWB:ASK:J6333 in Needs your review with 302->200 Play link and board_check ok:true. J4931 stays held. GBP 0.)
