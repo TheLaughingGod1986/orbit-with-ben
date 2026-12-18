@@ -86,7 +86,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6212 | any | blocked | – | – | review · FOH plan part two: read the six formula films and report to Ben |  |
 | J6217 | mini | blocked | gemini | – | 019 upload · studio · FOH 019 P-38 Lightning (ccoolnATNbw): post and pin comment once Public (Tue 29 Dec 17:00Z) |  |
 | J6218 | mini | blocked | gemini | – | 019 upload · studio · Field Order History analytics read ccoolnATNbw 48h |  |
-| J6225 | mini | open (after J6222) | – | – | studio · First-day check at 48 h: "Solar System Explained: Every Planet in 12 Minutes" (7WOH8YGkPgU) | J6222 |
+| J6225 | mini | claimed | gemini | 2026-12-18T20:31Z | studio · First-day check at 48 h: "Solar System Explained: Every Planet in 12 Minutes" (7WOH8YGkPgU) | J6222 |
 | J6232 | mini | blocked | codex | – | 137 shots · review · HOS 137: re-time the picture plan to the passed voice-overs and price it |  |
 | J6268 | mini | blocked | gemini | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): post and pin comment once Public (Sat 19 Dec 17:00Z) |  |
 | J6269 | mini | blocked | gemini | – | 014 upload · studio · Field Order History analytics read -wX7mzNM4DY 48h |  |
