@@ -101,7 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6378 | mini | blocked | gemini | – | 064 upload · studio · OWB 064 Solar System Explained (7WOH8YGkPgU): 7-day read and T045 stalled-test checkpoint | J6225 |
 | J6381 | mini | blocked | gemini | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J6383 | mini | open | – | – | for claudecode · assembly · Fix jobs.py next 4-min CPU scan: skip closed jobs and reuse queue data in elected_for | thread #2029 comment 7852262614 |
-| J6384 | mini | open | – | – | 033 upload · studio · Package and upload OWB 033 short v04 (Watch Uranus Short 4 (Miranda cliff, v04): sound, motion, 12x canyon scale graph) Private, 2026-12-25T11:30Z |  |
+| J6384 | mini | claimed | claudecode | 2026-12-18T22:58Z | 033 upload · studio · Package and upload OWB 033 short v04 (Watch Uranus Short 4 (Miranda cliff, v04): sound, motion, 12x canyon scale graph) Private, 2026-12-25T11:30Z |  |
 | J6385 | mini | open | – | – | 032 upload · studio · Upload OWB 032 short v05 (Watch Titan Short 5 (slow-motion rain, v05): sound, motion, 6.5 vs 9.5 mm / 9 vs) Private, 2026-12-28T11:30Z |  |
 
 Recently finished:
