@@ -1,5 +1,5 @@
 {
-  "next_id": 6366,
+  "next_id": 6367,
   "jobs": [
     {
       "id": "J0001",
@@ -588678,6 +588678,35 @@
       "taskKeys": [
         "OWB:033"
       ]
+    },
+    {
+      "id": "J6366",
+      "title": "OWB 033 Short 4 v04 (J6365 FIX): rebuild Miranda cliff Short fixing M05 9:16 graphic, shadow-key bleed, M07 duration & hygiene",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Rebuild OWB 033 Uranus Short 4 (`033_short04_miranda_cliff_v04`) to fix all defects ruled in `jobs/reviews/J6365/CHIEF_RULING.md`. Spend £0 cash and 0 credits. Never upload. Never delete `v01`/`v02`/`v03` on the NAS.\n\nPreserve the approved locked VO stretch (`uranus_vo_v01.wav` SHA-256 `3d73576e0c20be9030546db7bc71ea0107602d5e5fbdde37cba28c7d5b43f460`: `533.25–540.95`, `552.42–560.10`, `560.85–569.55`; 62 words, `24.80 s` total), exact live long title `\"Uranus Facts: Why This Planet Has 21-Year Winters\"`, own score bed `uranus_score_bed_v01.mp3`, and house SFX kit `kit_v01`.\n\nRequired fixes for `v04`:\n1. **M05 Canyon-Depth Graphic (native 9:16, readable without sound) & Timing:** Replace the broken 16:9 cover-crop of `code_graphic_033_r61_canyon_depth_scale.mp4` (`pan_x=420` cropped off `\"12× GRAND CANYON\"` and sliced the orange Grand Canyon bar off the left edge) with a dedicated native `1080×1920` animated scale-bar code graphic (`code_graphic_033_short04_canyon_depth.mp4`, Python/ffmpeg, £0) over a graded lifted-navy Miranda surface. Both bars and clear large house-type labels (`GRAND CANYON`, `MIRANDA · 12×`, ≤ 4 words each, no seam-tripping box outlines) must sit cleanly inside `1080×1920` above captions (`y < 1260`), animating in time with `\"12 times as deep as Earth's Grand Canyon\"` (`12.42–15.60 s`). Set `TITLE_OUT = 12.35 s` (within `9–14 s`) so the long title never overlaps M05, and cut out of M05 on the sentence 2->3 breath (`15.60 s`, between `\"Canyon.\"` at `15.384 s` and `\"Because\"` at `15.854 s`) instead of `16.79 s` mid-sentence. Keep `studio/RULES.md` (\"Shorts: at most one overlay\"): this native 9:16 `12×` scale-bar graphic is the Short's single Teach-on-screen number object — drop the redundant second `\"10-MIN FALL\"` pill on M07 so Verona Rupes stays clean and unobstructed.\n2. **Remove Starfield Shadow-Key Bleed & Flat Navy Blotches (`M01`, `cover`, `M01_loop`, `M07`, `M02`–`M04`, `M06`):** Do NOT pass greyscale Miranda rock/canyon plates through `_bleed_033_v02.finish_rgb()` or `bleed.lift_navy()`. Their `luma < 64` starfield blend and hard `mx < 54` navy snap punch purple-blue splotches and star dots straight through Miranda's craters (`frame0.jpg`, `cover.jpg`, `M01_loop`) and Verona Rupes cliff shadows (`M07` `PIA00044.jpg`). Use continuous C1 soft-knee shadow lift (`lift_navy_floor`) across Miranda's solid surface with zero interior starfield bleed; restrict any dark-space starfield strictly to exterior space outside the moon's disc (spatial flood-fill/radial exterior mask, clean subtle dark space without blotchy purple-green JWST noise). Fix `M02` (`PIA00042` clipped left limb / low detail) and `M03` (`PIA01354` soft-oval floating slice) so every shot has clean framing without clipped limbs or oval cutout artifacts.\n3. **Shot Hold Ceiling (`<= 4.0 s`):** Keep every shot `<= 3.90 s` (v03 M07 `PIA00044.jpg` ran `4.02 s` from `20.30–24.32 s`, over the 4.0 s limit). Balance cuts on word gaps across `0.00–24.32 s`, keeping `cut1 < 3.0 s` and `0` repeated stills failing `picture_qa`.\n4. **Builder & Staging Hygiene:** Name the builder `_assemble_033_short4_v04.py` (`033_short04_miranda_cliff_v04.mp4`). Fix `summary.json` `\"title.joined\"` to join `TITLE_ROWS` instead of `SHORT_TITLE`; remove stale `short3` copy-paste comments/hacks (`v01`, `S030/S031/S033`, `Celsius,`, `\"11 cut boundaries\"`). Export `v04` to NAS `033/10_Shorts/033_short04_miranda_cliff/06_Final-Exports/v04/` and `033/10_Shorts/` root only — do NOT stage to Ben's iCloud `OWB UAT` before Chief Short PASS.\n5. **Gates & Delivery:** Re-run and PASS all 7 gates (`gate_shorts_open.py`, `thumb_preview.py short` on frame0 and cover, `sfx_kit.py level`, `music_gate.py`, `polish_gate.py`, `picture_qa.py`). Visually check `review_11shots.jpg`, `frame0.jpg`, `cover.jpg`, `picture_qa_review.jpg`, and full-res M05/M07 frames. Open a fresh PR against `main` (`_assemble_033_short4_v04.py` + `SHORT04_BUILD_REPORT_v04.md`, zero media in git), post paths and gate outputs on the studio thread, and block `'parked for Chief: Short PASS'`.\n",
+      "ref": "",
+      "film": "033",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-18T14:15Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-18T14:15Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Rebuild 033_short04_miranda_cliff_v04 fixing M05 9:16 graphic, shadow-key bleed, M07 <=3.9s and builder hygiene, pass all 7 gates, open PR, park for Chief Short PASS",
+      "kind": "assembly",
+      "plain": "Rebuild OWB 033 Short 4 (Miranda cliff) v04 to fix J6365 Chief review defects"
     }
   ],
   "focus": [
