@@ -109,10 +109,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6305 | mini | open | – | – | HOS:013 thumbs · for codex · review · Packaging panel (codex): HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) | J6304 |
 | J6307 | mini | blocked | claudecode | – | HOS:013 thumbs · review · Packaging panel (cursor): HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) | J6304 |
 | J6308 | any | blocked | gemini | – | HOS:013 thumbs · chief · Packaging panel decision: HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) | J6304 |
-| J6317 | mini | claimed | gemini | 2026-12-18T00:52Z | studio · HOS live fix F1 (J6316): swap dead Caltech source link on Short c2q7w0pgcn8 to Wayback copy |  |
 
 Recently finished:
 
+- J6317 done: HOS live fix F1 (J6316): swap dead Caltech source link on Short c2q7w0pgcn8 to Wayback copy (done)
 - J6316 done: Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) (Chief (gemini) independent review PASS & APPROVE F1: merged HOS PR #1213 (head e1927b42 -> main d89b75a5 via safe_pr_merge.py; 4/4 checks green). Verified ~/_desk/J6316 receipts (API 87 videos / 57 public / 0 scheduled, only diff WRbU25M0joY aired on schedule; channel:audit 0 errors; Studio CDP 9460 22/22 unchanged) and independently re-verified coolcosmos.ipac.caltech.edu/page/herschel_experiment still failing (503/timeout after 3+ days since J5947) while the 12 Jun 2026 Wayback snapshot returns HTTP 200 (17,038B Herschel Experiment page). Approved F1 description-only 1-URL Wayback swap on public Short c2q7w0pgcn8 and queued bounded Mini studio job J6317 with Standing Lesson 8 pre-check, snippet-only update, Data API + Studio 9460 MFK/Altered read-back, and channel:audit check. £0 spend, no Studio edits in this review, nothing for Ben, all unrelated holds untouched.)
 - J6315 done: Verify condition for J5717 (done)
 - J6314 done: Verify condition for J5989 (done)
@@ -122,4 +122,3 @@ Recently finished:
 - J6310 done: Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) (Chief ACCEPT of read-only audit; PR #2073 merged to main as c24afd38842cd4579858749a4edd5af8e72e6084 (head 020b9b3c0471ade7450570ddd7db9cfdf79aba3e, J2531 data-only exception). Approved Fix 1 only as J6311 (studio, after J6310): replace f17XCtUmN-g description line 1 with 'What Happens When a Star Enters Our Solar System?' (before sha256 c2ce8327e6167be03d8f5a45dcad4593e6a4a23d9a9e5782d68492714fd5e8bf -> after 6645df7dcb7894d30bf8b6ba77007ef48fe01ba80d4bb489b09795978144f880; tail 8cfbb0a2a9d364615efe85d5a080f8be1f16d59abe894419a046c377419cb4a3 byte-identical; live API independently verified on f17XCtUmN-g and F-jImX5h7ws). Declined 7WOH8YGkPgU pre-11 Dec template note (keep untouched per J5532/J5525). Existing J5023/J5220/J4155 holds untouched. £0, no live Studio mutation in this review.)
 - J6309 done: Verify condition for J6252 (done)
 - J6306 done: Packaging panel (claudecode): HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) (done)
-- J6304 done: HOS 013: design 3-arm long thumbnail set (A/B/C) + style/168px sheets for packaging panel (done)
