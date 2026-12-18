@@ -1,5 +1,5 @@
 {
-  "next_id": 6347,
+  "next_id": 6348,
   "jobs": [
     {
       "id": "J0001",
@@ -586955,6 +586955,36 @@
       "taskKeys": [
         "OWB:021"
       ]
+    },
+    {
+      "id": "J6347",
+      "title": "History of Science Periodic Table long AL_-qlWko_g: trim the rhetorical questions and promise from the live opening (Studio Editor, same video)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "**Why (Ben, 18 Dec 2026, in chat):** \"Can we go through all our channels and any film we can trim and improve let's do so.\" The retention-trim rule (AGENTS.md, Ben 11 Dec 2026) applies. The audit of all three channels and this ruling are in `jobs/reviews/J6347/CHIEF_RULING.md`.\n\n**The drop:** AL_-qlWko_g *How Did We Discover the Periodic Table?* (162 views, about 1,170 impressions, so it meets the floor).\n- Retention (YouTube Analytics, 18 Dec): 102% at 0:05, 75% at 0:10, 68% at 0:16, 61% at 0:21, 51% at 0:27, 49% at 0:32.\n- It then holds at 46–51% to 0:54, from the moment the story starts (\"Look around. Iron in a nail.\").\n- Half the viewers leave during the stretch that is only questions and a promise.\n\n**Cut A: one cut only.** The master is `09_Final-Export/hos_002_periodic_table_full_v02.mp4`; the Part 1 narration is `02_Voiceover/part01_zoo_of_stuff_v02`.\n- Remove from just before \"Would you risk a century on a map with holes in it?\" (about 0:06.1) to just before \"This is how we discovered the periodic table\" (about 0:25.8). That is about 19.7 s.\n- It removes three whole sentences: \"Would you risk a century on a map with holes in it? What happens if the missing metal shows up years later, wearing the properties someone wrote down in advance? We climb inside the moment chemistry stopped being a pile of names and became a pattern you could bet on.\"\n- The narration then reads: \"What if the stuff of your world came with a secret seating plan — and most of the chairs were still empty? This is how we discovered the periodic table — and why the gaps were the cleverest part. Look around. Iron in a nail.\"\n\n**Steps:**\n1. Reload the live Studio page first (lesson 8). Record:\n   - the duration, title, the live description's chapters and the caption tracks;\n   - the end screen and any Test & Compare (T023 finished 29 Oct; none should be running).\n\n   If anything is running, or Studio refuses the edit, stop and park for the Chief.\n2. In Studio Editor > Trim and cut, make Cut A on the original timeline.\n   - Find the exact frames by the audio waveform: the out-point just after \"empty?\", the in-point a few frames before \"This is how\".\n   - Never clip a word. Preview the join in the editor only, never the public watch page.\n   - Then save. The music bed will jump at the join. Accept that only if no word is clipped.\n3. After processing, update the chapters and captions:\n   - **Chapters:** shift every description chapter after 0:00 by the removed seconds, rounded to whole seconds. The package v02 has 1:25, 2:49, 4:21, 6:31, which become about 1:05, 2:29, 4:01, 6:11. Each must still land on its chapter start. Keep \"0:00 Why the Four Elements Failed\".\n   - **Captions:** if creator captions are uploaded, retime and re-upload them. If only automatic captions exist, read back that they regenerated.\n   - **End screen:** fix it if Studio moved or dropped it.\n4. Read back the new duration, processing state, chapters, captions and end screen.\n   - In history-of-science, record a `trim_<this job>` note in `02_Video-Projects/002_How-Did-We-Discover-The-Periodic-Table/production-status.md`, the way J3808/J5489 did: seconds removed, in and out times, new duration, saved time, and whether \"Revert to original\" exists.\n   - Add the before retention numbers above.\n   - Add one line to orbit-with-ben `05_Analytics/LEARNINGS.md`: two extra rhetorical questions and a \"we climb inside the moment\" promise after the hook lost half the viewers before the story began.\n   - Post one line on the HOS desk thread.\n5. Queue a 7-day read (date hold). The film gets few new views, so record what there is and don't judge on under 20 views.\n\n**Never:** re-upload, delete, change privacy or schedule, play the public video, start or change a Test & Compare, or make a second cut.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-18T08:51Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-18T08:51Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Trim the Periodic Table opening in Studio Editor, re-time chapters and captions, record it",
+      "due": "2026-12-19T18:00:00Z",
+      "kind": "studio",
+      "plain": "Cutting 20 seconds of questions from the start of the live Periodic Table film, where half the viewers left"
     }
   ],
   "focus": [
