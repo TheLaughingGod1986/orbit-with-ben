@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6308 | any | blocked | gemini | – | HOS:013 thumbs · chief · Packaging panel decision: HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) | J6304 |
 | J6319 | mini | open (after J6318) | – | – | 013 edit · for macbook-2 · review · HOS 013: independent review of cut v02 before Ben's watch |  |
 | J6348 | mini | blocked | – | – | studio · Field Order History Mosquito long 9YeKm3e2xto: swap to the colour NO GUNS thumbnail and name the plane in description line 1 (after its 7-day window) |  |
-| J6354 | mini | open | – | – | 034 upload · studio · Package and upload OWB 034 short v05 (Watch Pluto Short 5 (v05): question, loop and the 'after astronomers' join) Private, 2026-12-23T11:30Z |  |
+| J6354 | mini | claimed | gemini | 2026-12-18T13:24Z | 034 upload · studio · Package and upload OWB 034 short v05 (Watch Pluto Short 5 (v05): question, loop and the 'after astronomers' join) Private, 2026-12-23T11:30Z |  |
 | J6355 | mini | blocked | gemini | – | studio · Orbit Saturn rings long 55AEQwvs36g: 7-day post-trim readback (J6346) |  |
 | J6356 | mini | blocked | gemini | – | studio · History of Science Periodic Table long AL_-qlWko_g: 7-day post-trim readback (J6347) |  |
 | J6357 | any | blocked | claudecode | – | review · Verify condition for J6262 |  |
