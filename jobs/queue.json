@@ -588746,15 +588746,20 @@
           "at": "2026-12-18T14:41Z",
           "by": "claudecode",
           "what": "step 1 of 5 done: run 2 resumed from handover: render 3 fails only M05 seam at 0.435"
+        },
+        {
+          "at": "2026-12-18T14:42Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: M05 seam fixed: bars capped at 720 px wide; isolated graphic has no seam at 5 sample times"
         }
       ],
-      "remaining_action": "Clear the M05 horizontal seam and re-render",
+      "remaining_action": "Render 4 running (tmux J6366-render4), then gates, PR, post, park",
       "kind": "assembly",
       "plain": "Rebuild OWB 033 Short 4 (Miranda cliff) v04 to fix J6365 Chief review defects",
       "progress": {
         "step": 1,
         "of": 5,
-        "at": "2026-12-18T14:41Z",
+        "at": "2026-12-18T14:42Z",
         "by": "claudecode",
         "plan": [
           "Write v04 builder",
@@ -588763,7 +588768,7 @@
           "Open PR and post on thread",
           "Park for Chief"
         ],
-        "note": "run 2 resumed from handover: render 3 fails only M05 seam at 0.435"
+        "note": "M05 seam fixed: bars capped at 720 px wide; isolated graphic has no seam at 5 sample times"
       },
       "taskKeys": [
         "OWB:033"
