@@ -585044,16 +585044,21 @@
           "at": "2026-12-18T03:08Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Step 3 done: reproduced exact digests (decl dd3b4194..72ef, cuts af41681e..cea8, credit e50c6b9e..434a), 3 JSONs byte-identical to v05b_eso_credit, preflight source_preflight eligible_cut=7 errors=[], CLI render fail-closed exit 1 before v05/scratch creation, NAS v05 absent & v03 untouched"
+        },
+        {
+          "at": "2026-12-18T03:10Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Step 4 done: opened records-only OWB PR #2078 (head ecdeea54ce88aa1ec77bc049adc140cff4fcdcf6, REVIEW.md sha256 8cb17611efe206144e37164a394f66911198b4b218890808876060378e48c644); verdict ACCEPT on PR #2077 (2356c93ba4) and v05 enrolment candidate"
         }
       ],
-      "remaining_action": "Write jobs/reviews/J6326/REVIEW.md and open OWB records-only PR",
+      "remaining_action": "Close J6326 and post review report to studio thread",
       "for": "gemini",
       "kind": "review",
       "plain": "Independently check the Pluto Short v05 builder cleanup and enrolment hashes",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-18T03:08Z",
+        "at": "2026-12-18T03:10Z",
         "by": "gemini",
         "plan": [
           "Inspect J6325 PR and diff",
@@ -585062,7 +585067,7 @@
           "Open J6326 REVIEW.md PR",
           "Close J6326 and post report"
         ],
-        "note": "Step 3 done: reproduced exact digests (decl dd3b4194..72ef, cuts af41681e..cea8, credit e50c6b9e..434a), 3 JSONs byte-id"
+        "note": "Step 4 done: opened records-only OWB PR #2078 (head ecdeea54ce88aa1ec77bc049adc140cff4fcdcf6, REVIEW.md sha256 8cb17611e"
       },
       "taskKeys": [
         "OWB:034"
