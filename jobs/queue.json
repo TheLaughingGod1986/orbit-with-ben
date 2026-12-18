@@ -585950,21 +585950,33 @@
           "at": "2026-12-18T06:31Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-18T06:31Z",
+          "by": "gemini",
+          "what": "step 2 of 3 done: Visually verified both ~/_desk/J5643/ Studio screenshots via read_file matching merged OWB PR #2082 (937ec185); reopened J5643 as elected acting Chief"
         }
       ],
-      "remaining_action": "Verify readiness: Re-read T052 result read-only on HOS Studio 9460 and record via thumb_ledger.py result",
+      "remaining_action": "Post HOS desk and OWB thread reports, then close J6336",
       "kind": "review",
       "recheck_of": "J5643",
       "due": "2026-12-18T07:03:00+00:00",
       "due_kind": "condition-verification",
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
         "at": "2026-12-18T06:31Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify PR #2082 and Studio screenshots",
+          "Reopen J5643 as elected Chief",
+          "Post reports and close J6336"
+        ],
+        "note": "Visually verified both ~/_desk/J5643/ Studio screenshots via read_file matching merged OWB PR #2082 (937ec185); reopened"
+      },
+      "taskKeys": [
+        "HOS:009"
+      ]
     },
     {
       "id": "J6337",
