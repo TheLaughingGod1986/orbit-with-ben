@@ -589305,19 +589305,31 @@
           "at": "2026-12-18T17:05Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-18T17:06Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Rebuild 032 Short 5 v04 fixing J6372 Chief review defects, pass all 7 gates, open PR, park for Chief Short PASS",
+      "remaining_action": "Editing v04 builder for the 7 ruled fixes",
       "kind": "assembly",
       "plain": "Rebuild OWB 032 Short 5 (slow-motion rain) v04 to fix J6372 Chief review defects",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-18T17:05Z",
+        "of": 4,
+        "at": "2026-12-18T17:06Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Edit v04 builder",
+          "Render + 7 gates",
+          "Visual check + NAS",
+          "PR + park"
+        ]
+      },
+      "taskKeys": [
+        "OWB:032"
+      ]
     }
   ],
   "focus": [
