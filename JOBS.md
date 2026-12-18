@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6370 | mini | blocked | claudecode | – | for claudecode · review · Independent review of OWB PR #2101 (fix [alarm buffer] clean-day false alarm & missed_runs pagination) | PR #2101 (dd01ff9b17) |
 | J6371 | mini | blocked | gemini | – | chief · Non-gemini Chief decision and merge: OWB PR #2101 and review note PR #2102 (J6370) | PR #2101 (dd01ff9b17) + PR #2102 (b58122435c) |
 | J6377 | mini | open (after J6225) | – | – | review · `gemini-argon` · Retention autopsy (48h): "Solar System Explained: Every Planet in 12 Minutes" (7WOH8YGkPgU) |  |
-| J6378 | mini | open | – | – | 064 upload · studio · OWB 064 Solar System Explained (7WOH8YGkPgU): 7-day read and T045 stalled-test checkpoint | J6225 |
+| J6378 | mini | claimed | gemini | 2026-12-18T20:30Z | 064 upload · studio · OWB 064 Solar System Explained (7WOH8YGkPgU): 7-day read and T045 stalled-test checkpoint | J6225 |
 
 Recently finished:
 
