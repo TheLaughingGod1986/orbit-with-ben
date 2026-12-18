@@ -1,5 +1,5 @@
 {
-  "next_id": 6355,
+  "next_id": 6356,
   "jobs": [
     {
       "id": "J0001",
@@ -587331,6 +587331,36 @@
         "version": "v05",
         "handled": true
       }
+    },
+    {
+      "id": "J6355",
+      "title": "Orbit Saturn rings long 55AEQwvs36g: 7-day post-trim readback (J6346)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "**7-day post-trim readback for OWB 021 Saturn rings `55AEQwvs36g` (*How Long Do Saturn's Rings Have Left?*), trimmed in `J6346` on 18 Dec 2026.**\n\n**What changed in `J6346` (PR #2088, saved `2026-12-18T09:01:10Z`):**\n- Cut A removed `0:09:12–0:21:12` (24 fps, exact `12.000 s` / 288 frames): the *\"Stay with me, and you'll see…\"* agenda promise, the `0.65 s` breath, and the early *\"The Rings Are Falling\"* starfield card.\n- Duration changed `PT9M20S` (`559.125 s`) → `PT9M8S` (`547.085 s`), `VIDEO_PROCESSING_STATUS_EDITED`, `Public` unchanged.\n- Live chapters updated to `0:00 / 1:57 / 3:27 / 5:45 / 7:11` (`saturn_long_description_v05.txt`), `en-GB` captions retimed (`144` cues, `saturn_long_v03f_en-GB_trimJ6346.srt`, serving), and end screen auto-shifted (`527127 ms`, `20000 ms`, all 3 elements intact).\n\n**Before-trim baseline (18 Dec 2026 snapshot, `05_Analytics/owb/HOME_TRIALS_SATURN_VENUS_2026-12-18.md`):**\n- `218` views, about `1,270` impressions.\n- Retention curve: `95%` at `0:05`, `75%` at `0:11`, `45%` at `0:16`, `35%` at `0:22`.\n\n**Do not start before `2026-12-25T10:00:00Z` (7 days post-trim).**\n\n**Steps:**\n1. Read YouTube Analytics and live Studio Analytics for `55AEQwvs36g` covering the 7-day post-trim window (`18–25 Dec 2026`) and lifetime totals: new views, impressions, CTR, average view duration / % viewed, traffic sources, and retention curve (if shown).\n2. Read-only live listing check (lesson 8): confirm duration `PT9M8S`, `Public`, chapters `0:00 / 1:57 / 3:27 / 5:45 / 7:11`, `en-GB` captions serving, end screen intact, and whether Ben made any manual Studio edits.\n3. **Low-view rule:** Expect very few new views (the film gets about one view a week). Record whatever numbers exist honestly, and **do not judge the trim's effect on under 20 new post-trim views** (mark verdict `insufficient_data` if new views < 20).\n4. Record the 7-day readback in a clean worktree/PR:\n   - add `trim_J6346.readback_7d` to `02_Video-Projects/021_What-Happens-When-Saturn-Loses-Its-Rings/status.json`;\n   - add one evidence note to row 54 of `05_Analytics/LEARNINGS.md`.\n5. Post one line on the studio thread (`studio_thread.py post -f ...`).\n\n**Never:** re-trim, re-upload, delete, change privacy or schedule, play the public video, or start/change a Test & Compare.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-18T09:21Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-18T09:21Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "After 25 Dec 10:00Z: read 7-day post-trim views, impressions, CTR and retention for Saturn rings; record without judging on under 20 new views",
+      "due": "2026-12-26T18:00:00Z",
+      "kind": "studio",
+      "plain": "Checking how the Saturn rings video performs a week after trimming its opening"
     }
   ],
   "focus": [
