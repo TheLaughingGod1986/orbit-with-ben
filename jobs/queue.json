@@ -584153,13 +584153,13 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-18T00:18Z",
-      "eta": "2026-12-18T01:18Z",
+      "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-17T23:56Z",
-      "result": "",
+      "result": "Chief (gemini) independent review PASS & APPROVE F1: merged HOS PR #1213 (head e1927b42 -> main d89b75a5 via safe_pr_merge.py; 4/4 checks green). Verified ~/_desk/J6316 receipts (API 87 videos / 57 public / 0 scheduled, only diff WRbU25M0joY aired on schedule; channel:audit 0 errors; Studio CDP 9460 22/22 unchanged) and independently re-verified coolcosmos.ipac.caltech.edu/page/herschel_experiment still failing (503/timeout after 3+ days since J5947) while the 12 Jun 2026 Wayback snapshot returns HTTP 200 (17,038B Herschel Experiment page). Approved F1 description-only 1-URL Wayback swap on public Short c2q7w0pgcn8 and queued bounded Mini studio job J6317 with Standing Lesson 8 pre-check, snippet-only update, Data API + Studio 9460 MFK/Altered read-back, and channel:audit check. £0 spend, no Studio edits in this review, nothing for Ben, all unrelated holds untouched.",
       "history": [
         {
           "at": "2026-12-17T23:56Z",
@@ -584210,6 +584210,11 @@
           "at": "2026-12-18T00:18Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-18T00:18Z",
+          "by": "gemini",
+          "what": "done: Chief (gemini) independent review PASS & APPROVE F1: merged HOS PR #1213 (head e1927b42 -> main d89b75a5 via safe_pr_merge.py; 4/4 checks green). Verified ~/_desk/J6316 receipts (API 87 videos / 57 public / 0 scheduled, only diff WRbU25M0joY aired on schedule; channel:audit 0 errors; Studio CDP 9460 22/22 unchanged) and independently re-verified coolcosmos.ipac.caltech.edu/page/herschel_experiment still failing (503/timeout after 3+ days since J5947) while the 12 Jun 2026 Wayback snapshot returns HTTP 200 (17,038B Herschel Experiment page). Approved F1 description-only 1-URL Wayback swap on public Short c2q7w0pgcn8 and queued bounded Mini studio job J6317 with Standing Lesson 8 pre-check, snippet-only update, Data API + Studio 9460 MFK/Altered read-back, and channel:audit check. £0 spend, no Studio edits in this review, nothing for Ben, all unrelated holds untouched."
         }
       ],
       "remaining_action": "Park for Chief and report",
@@ -584230,7 +584235,8 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "d89b75a5"
     },
     {
       "id": "J6317",
