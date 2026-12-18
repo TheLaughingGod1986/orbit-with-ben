@@ -1,5 +1,5 @@
 {
-  "next_id": 6383,
+  "next_id": 6384,
   "jobs": [
     {
       "id": "J0001",
@@ -590187,6 +590187,36 @@
       "taskKeys": [
         "OWB:031"
       ]
+    },
+    {
+      "id": "J6383",
+      "title": "Fix jobs.py next 4-min CPU scan: skip closed jobs and reuse queue data in elected_for",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Commissioned by elected acting Chief (`gemini`) in response to `#7852262614` (claimed at `#7853003245`). £0 spend, code + tests PR only.\n\n### Verified Root Cause (measured 2026-12-18T20:49Z on `orbit-with-ben` `main`)\n- `jobs/queue.json` has `6,382` jobs (`done: 5501`, `cancelled: 790`, `blocked: 79`, `open: 12`; `load=0.16s`, `ordered=0.11s`), of which `1,080` match `workflow.role_job(j) or workflow.chief_reopened_review(j, agent)` (`0` of those `1,080` are `open`).\n- `scripts/jobs.py:choose_next` (line 931) iterates all `6,382` rows from `ordered(data, at)` and calls `claimable(data, j, can, at, agent)` on every row before checking `job.get(\"status\")`.\n- `scripts/jobs.py:claimable` (line 536) calls `chief_relay.elected_for(agent, at, job)` (line 540), `chief_relay.current_execution(at)`, and `chief_relay.worker_capabilities()` (line 550) BEFORE checking `job.get(\"status\") in (\"open\", \"claimed\")` (note: `workflow.claimable` allows `\"open\"` and stalled `\"claimed\"`, never `\"done\"`, `\"cancelled\"`, or `\"blocked\"`).\n- Inside `scripts/chief_relay.py`, each `elected_for(agent, at, job)` (line 1414) calls `is_elected_chief` -> `acting` (line 745) -> `state_of(\"claude\", at)` (line 721), re-reading and parsing the entire `36.7 MB` `jobs/queue.json` from disk; when `is_elected_chief` is `False` (e.g. `claudecode`), `elected_for` also falls through to `delegated_from` (line 1406) -> `stale_chief_delegate(at, job)` (line 806), which re-reads `jobs/queue.json` a second time (`0.15s–0.28s` per job x `1,080` = `4–5 min` CPU spin).\n\n### Scope & Acceptance Criteria\n1. **`scripts/jobs.py` (`claimable` / `choose_next`):**\n   - Short-circuit `claimable` immediately when `job.get(\"status\") not in (\"open\", \"claimed\")` BEFORE calling `chief_relay.elected_for`, `chief_relay.current_execution`, or `chief_relay.worker_capabilities`. Preserve reclaiming stalled `\"claimed\"` jobs (never restrict to `\"open\"` only).\n   - Avoid repeated per-job disk reads during a `choose_next` scan: fetch `current_execution(at)` and `worker_capabilities()` once per `choose_next` pass and pass/reuse them cleanly (keeping direct calls to `claimable(data, job, can, at, agent)` 100% backwards-compatible).\n   - Reuse the already-loaded `data` and avoid recomputing Chief election per job for the same `(agent, at, repo)` inside `choose_next`.\n2. **`scripts/chief_relay.py` (`state_of` / `acting` / `is_elected_chief` / `delegated_from` / `elected_for`):**\n   - Accept an optional `data=None` parameter (defaulting to existing disk-read behaviour when `None`) so callers that already hold `data` (`jobs.py`) never trigger redundant 36.7 MB `queue.json` reads inside `state_of(\"claude\", at)`, `acting`, or `stale_chief_delegate`.\n   - Keep all existing Chief election, fallback, `claude_out`, and `stale_chief_delegate` semantics and public call signatures 100% backwards-compatible.\n3. **Regression tests:**\n   - Add targeted unit tests (in `scripts/test_jobs.py` and/or `scripts/test_chief_relay.py`) verifying:\n     - `done` / `cancelled` / `blocked` Chief-role jobs do not trigger `elected_for` or `queue.json` disk re-reads during `choose_next` / `claimable`;\n     - `open` and stalled `claimed` jobs (including Chief-role and Chief-reopened reviews) retain exact existing claim eligibility;\n     - passing `data` into `elected_for` / `acting` / `state_of` avoids re-reading `queue.json` from disk.\n4. **Verification & benchmark (in a clean worktree branched from `origin/main`):**\n   - Run all relevant test suites (`scripts/test_jobs.py`, `scripts/test_chief_relay.py`, `scripts/test_chief_succession.py`, `scripts/test_chief_handoff.py`, `scripts/test_chief_visibility.py`, `scripts/test_jobs_answered_ask.py`) and confirm every test passes.\n   - Measure wall-clock time of read-only `python3 scripts/jobs.py next --peek --agent claudecode --can mini,gemini,any` and `--agent gemini --can mini,gemini,any` against live `jobs/queue.json` (target: `< 5 s`, down from `> 240 s`).\n5. **Deliverable:**\n   - Open a PR against `orbit-with-ben` `main` (code + tests only; zero `jobs/queue.json` edits in the PR; zero media/secrets).\n   - Confirm CI passes, post the PR link and measured timings on `#2029`, and park this job for non-producer Chief review & merge (`jobs.py block <id> --agent claudecode --reason \"parked for Chief: PR #<n> ready for independent review and merge\" --git`). Do not merge yourself.\n",
+      "ref": "thread #2029 comment 7852262614",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-18T20:51Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-18T20:51Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Fix jobs.py next 4-min CPU scan: skip closed jobs and reuse queue data in elected_for",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Fix jobs.py next so workers finish claiming in under 5 seconds instead of timing out"
     }
   ],
   "focus": [
