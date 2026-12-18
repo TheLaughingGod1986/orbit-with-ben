@@ -585660,6 +585660,11 @@
           "at": "2026-12-18T04:51Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Copied 034_short05_pluto_reclassify_v05.mp4 to OWB UAT/034_short05_pluto_reclassify_v05.mp4; re-hashed exact sha256 8533f8afc5b3516e26f13004e681de6b8d1eb97da959fff3bbe3120b25f507a8 (39,962,471 bytes)"
+        },
+        {
+          "at": "2026-12-18T04:51Z",
+          "by": "gemini",
+          "what": "waits on Ben: Watch Pluto Short 5 (v05): question, loop and the 'after astronomers' join (by 2026-12-21 18:00 London)"
         }
       ],
       "remaining_action": "Setting jobs.py awaits, publishing to board watch store, and verifying Needs your review card and Play link",
@@ -585681,7 +585686,14 @@
       },
       "taskKeys": [
         "OWB:034"
-      ]
+      ],
+      "awaits_ben": {
+        "what": "Watch Pluto Short 5 (v05): question, loop and the 'after astronomers' join",
+        "file": "OWB UAT/034_short05_pluto_reclassify_v05.mp4",
+        "version": "v05",
+        "due": "2026-12-21T18:00Z",
+        "ifNot": "stays unscheduled"
+      }
     },
     {
       "id": "J6334",
