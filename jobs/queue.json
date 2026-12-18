@@ -1,5 +1,5 @@
 {
-  "next_id": 6359,
+  "next_id": 6360,
   "jobs": [
     {
       "id": "J0001",
@@ -587903,6 +587903,36 @@
         "condition": "Daily OWB comment check: not before 09:00 London on 19 Dec 2026",
         "check_at": "2026-12-19T09:00:00Z"
       }
+    },
+    {
+      "id": "J6359",
+      "title": "Field Order History Higgins long FY9D-R2ORPo: post-swap 48h read (19-20 Dec PT)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "**Governing Chief ruling:** `jobs/reviews/J6345/CHIEF_RULING.md` (follow-up from `J6351` single-thumbnail swap).\n\n**Swap baseline (verified in `J6351`):**\n- Video: `FY9D-R2ORPo` (*Higgins Boat: How 23,000 Plywood Hulls Made D-Day*, FOH `015`)\n- Exact UTC swap time: `2026-12-18T10:42:07Z` (Save clicked `10:42:06.669Z`, confirmed `10:42:07.315Z` = `2026-12-18 02:42:07 PST`)\n- New single custom thumbnail: `D1` (`ww2_015_thumb_D1_wooden_boat_v01.jpg`, `WOODEN BOAT`, LoC `fsa.8b04645`, Studio version `v=6b250dfe`, Data API maxres etag `\"1797590526\"`, no Test & Compare).\n- Unchanged: title, description, chapters, captions, end screen, privacy, schedule, and cut.\n- Pre-swap baseline (`J5739` / `J6345`): 400 impr / 1.5% CTR since published (funnel 1.4% on 365; 1.0% on 14–16 Dec PT; 0% on 15–16 Dec PT), 22 views, 10:53 / 48.7% avg viewed.\n\n**What to read (Rule 8, read-only, £0):**\n1. Strict completed post-swap Pacific days starting the day after the swap: **Sat 19 Dec – Sun 20 Dec 2026 PT** (`2026-12-19..2026-12-20`), at 48 h or about 1,000 impressions. Never straddle Fri 18 Dec PT. Explicitly state Studio data availability/settlement and confirm no Test & Compare is running. If 20 Dec PT is not yet settled in Studio, park with a typed wait (`jobs.py wait --type input`) rather than judging an incomplete or straddling window.\n2. Record from FOH Studio CDP 9222 (reusing the existing Studio tab) + YouTube Data/Analytics API:\n   - impressions and CTR by traffic source (strangers: Suggested, Browse, YouTube search, plus overall/funnel);\n   - Studio's top 10 YouTube search terms with views;\n   - the vidIQ US top-50 rank for `\"higgins boat\"` in a session that has vidIQ;\n   - views, 0:30 retention, and average viewed alongside lagged API totals.\n3. Write the dated read report in `ww2` `02_Video-Projects/015_Higgins-Boat-LCVP-D-Day-Landing-Craft/12_Analytics/` (and update `status.json`) via PR, and post on the studio thread.\n\n**Decision trigger (Chief ruling `J6345`):**\n- Still under **2% strangers CTR** at 48 h (19–20 Dec PT) or ~1,000 post-swap impressions means the **next single fix, the title, that day (Chief)**. Queue/park for the elected Chief; make **no** live Studio edits in this read job. Never play the public watch page. £0.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-18T10:43Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-18T10:43Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Field Order History Higgins long FY9D-R2ORPo: post-swap 48h read (19-20 Dec PT)",
+      "due": "2026-12-22T12:00:00Z",
+      "kind": "studio",
+      "plain": "Reads Higgins Boat stranger impressions, CTR by source, search terms and vidIQ rank after the 18 Dec D1 thumbnail swap"
     }
   ],
   "focus": [
