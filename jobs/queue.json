@@ -589202,13 +589202,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-18T17:05Z",
-      "eta": "2026-12-18T19:05Z",
+      "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-18T16:33Z",
-      "result": "",
+      "result": "Acting Chief FIX ruling (gemini, PR #2104 @3a523c08fe, jobs/reviews/J6372/CHIEF_RULING.md): independent non-producer visual/audio/code/hash/ffprobe/7-gate review of 032_short_slow_motion_rain_v03 (5cac383e17b7, PR #2103 @c749e63a) PASSed film/stretch selection (032 Titan 67w 26.17s, clean locked VO, exact live title) and all 7 machine gates, but FAILED visuals/craft on 6 items: (1) back-to-back code graphics x2 (S02->S03 7.40s, S06->S07 5.39s) + redundant SNOWFLAKE SPEED pill + S03 low-detail / 5-6s mirror warns; (2) 9-14s title banner collides over active S03 graphic (9.00-9.95s); (3) uncropped Cassini swath borders/dark navy triangles on S04 PIA21610 (top-right & bottom-right) and S08 PIA21450 (top-left & bottom-right); (4) S07 9.2 M/S contradicts S03 ~9 M/S and spoken VO 'about nine meters a second'; (5) 5s missing dialogue hole in en-GB.srt (00:09-00:14 dropped from masked burn-in caps) + orphaned HALF MILLIMETERS resume; (6) S01/cover sliced Dragonfly nose under text (motion 9.4<10) and S05 spacecraft close-up during raindrop narration. v03 rejected for Ben watch; PR #2103 stays unmerged and v01-v03 untouched on NAS; queued J6373 (£0 v04 rebuild, no upload, no NAS deletion).",
       "history": [
         {
           "at": "2026-12-18T16:33Z",
@@ -589254,6 +589254,11 @@
           "at": "2026-12-18T17:05Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-18T17:05Z",
+          "by": "gemini",
+          "what": "done: Acting Chief FIX ruling (gemini, PR #2104 @3a523c08fe, jobs/reviews/J6372/CHIEF_RULING.md): independent non-producer visual/audio/code/hash/ffprobe/7-gate review of 032_short_slow_motion_rain_v03 (5cac383e17b7, PR #2103 @c749e63a) PASSed film/stretch selection (032 Titan 67w 26.17s, clean locked VO, exact live title) and all 7 machine gates, but FAILED visuals/craft on 6 items: (1) back-to-back code graphics x2 (S02->S03 7.40s, S06->S07 5.39s) + redundant SNOWFLAKE SPEED pill + S03 low-detail / 5-6s mirror warns; (2) 9-14s title banner collides over active S03 graphic (9.00-9.95s); (3) uncropped Cassini swath borders/dark navy triangles on S04 PIA21610 (top-right & bottom-right) and S08 PIA21450 (top-left & bottom-right); (4) S07 9.2 M/S contradicts S03 ~9 M/S and spoken VO 'about nine meters a second'; (5) 5s missing dialogue hole in en-GB.srt (00:09-00:14 dropped from masked burn-in caps) + orphaned HALF MILLIMETERS resume; (6) S01/cover sliced Dragonfly nose under text (motion 9.4<10) and S05 spacecraft close-up during raindrop narration. v03 rejected for Ben watch; PR #2103 stays unmerged and v01-v03 untouched on NAS; queued J6373 (£0 v04 rebuild, no upload, no NAS deletion)."
         }
       ],
       "remaining_action": "Park for Chief Short PASS",
@@ -589269,7 +589274,8 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "3a523c08fe"
     },
     {
       "id": "J6373",
