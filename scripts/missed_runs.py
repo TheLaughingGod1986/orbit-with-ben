@@ -114,6 +114,20 @@ def already_posted(key, now, recent_bodies):
     return any(tag in b for b in recent_bodies)
 
 
+def recent_comments(thread, since):
+    """Fetch every trusted comment body since `since`, paginating past GitHub's 100-item page limit."""
+    out, page = [], 1
+    while True:
+        batch = thread.api("GET", f"/issues/{thread.PR}/comments?per_page=100&page={page}&since={since}")
+        if not batch:
+            break
+        out.extend(c.get("body", "") for c in batch if thread.trusted(c))
+        if len(batch) < 100:
+            break
+        page += 1
+    return out
+
+
 def main(argv=None):
     from engine_guard import require_active
     require_active(ROOT)
@@ -133,8 +147,7 @@ def main(argv=None):
     if a.post and found:
         import studio_thread as thread
         since = (now - dt.timedelta(hours=22)).strftime("%Y-%m-%dT%H:%M:%SZ")
-        recent = [c.get("body", "") for c in thread.api("GET", f"/issues/{thread.PR}/comments?per_page=100&since={since}")
-                  if thread.trusted(c)]
+        recent = recent_comments(thread, since)
         for m, l in zip(found, lines):
             if not already_posted(m[0], now, recent):
                 thread.api("POST", f"/issues/{thread.PR}/comments", {"body": l})

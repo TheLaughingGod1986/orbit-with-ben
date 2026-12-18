@@ -44,7 +44,9 @@ if name == 'npx':
     sys.exit(int(os.environ.get('CHECK_EXIT', '0')))
 if name == 'git':
     if 'rev-parse' in args: print('main')
-    if 'status' in args: print(' M 00_Brand/Channel-Setup/social/BUFFER_POSTS.json')
+    if 'status' in args:
+        st = os.environ.get('GIT_STATUS', ' M 00_Brand/Channel-Setup/social/BUFFER_POSTS.json')
+        if st: print(st)
 ''')
             file.chmod(0o755)
         (self.bin / 'python3').symlink_to(sys.executable)
@@ -93,6 +95,26 @@ if name == 'git':
         self.assertEqual(result.returncode, 75)
         self.assertEqual(sum('check' in r['args'] for r in rows), 1)
         self.assertFalse(any('commit' in r['args'] for r in rows))
+
+    def test_clean_run_with_no_social_diff_commits_empty_marker_and_pushes(self):
+        self.env['GIT_STATUS'] = ''
+        result, rows = self.run_timer()
+        self.assertEqual(result.returncode, 0, result.stderr)
+        writes = [r for r in rows if r['tool'] == 'git' and any(x in r['args'] for x in ['add', 'commit', 'push'])]
+        self.assertEqual(len(writes), 2)
+        self.assertIn('--allow-empty', writes[0]['args'])
+        self.assertIn('--only', writes[0]['args'])
+        self.assertTrue(any('clean (no changes)' in a for a in writes[0]['args']))
+        self.assertIn('push', writes[1]['args'])
+        for row in writes:
+            self.assertEqual(row['args'][:2], ['-C', str(self.records)])
+
+    def test_failed_run_with_no_social_diff_never_commits_empty_marker(self):
+        self.env['GIT_STATUS'] = ''
+        self.env['CHECK_EXIT'] = '1'
+        result, rows = self.run_timer()
+        self.assertEqual(result.returncode, 1)
+        self.assertFalse(any('commit' in r['args'] or 'push' in r['args'] for r in rows))
 
 
 if __name__ == '__main__':

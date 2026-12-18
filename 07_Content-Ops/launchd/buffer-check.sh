@@ -74,10 +74,15 @@ main() {
     return 75
   fi
 
-  if [[ $record_branch == main ]] && [[ -n $(git -C "$records" status --porcelain -- "$social") ]]; then
-    git -C "$records" add -- "$social"
-    git -C "$records" commit -q -m "Buffer check $(date +%F): record what Buffer holds" -- "$social" &&
-      { git -C "$records" push -q origin main || echo "record not pushed (it goes with the next push)"; }
+  if [[ $record_branch == main ]]; then
+    if [[ -n $(git -C "$records" status --porcelain -- "$social") ]]; then
+      git -C "$records" add -- "$social"
+      git -C "$records" commit -q -m "Buffer check $(date +%F): record what Buffer holds" -- "$social" &&
+        { git -C "$records" push -q origin main || echo "record not pushed (it goes with the next push)"; }
+    elif (( code == 0 )); then
+      git -C "$records" commit --allow-empty --only -q -m "Buffer check $(date +%F): clean (no changes)" &&
+        { git -C "$records" push -q origin main || echo "record not pushed (it goes with the next push)"; }
+    fi
   fi
 
   if (( code != 0 )); then
