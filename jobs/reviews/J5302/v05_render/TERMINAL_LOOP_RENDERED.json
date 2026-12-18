@@ -1,0 +1,78 @@
+{
+ "status": "rendered_correspondence",
+ "eligible_cut": 7,
+ "errors": [],
+ "evidence": {
+  "source": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/034_Why-Plutos-Frozen-Heart-Has-Zero-Craters/07_Edit-Project/harvest_v01/matched/File_Video_-_Nasa_s_New_Horizons_-_Pluto_Flyby_14_7_2015__51718116305_.webm.webm",
+  "sha256": "993979846dcbf0246a34de47af1bc5e7ed96fd10322e235681af8c8df82269ca",
+  "source_in": 21.4,
+  "source_out": 22.0,
+  "opening_source_in": 22.0,
+  "opening_source_out": 24.46666666666667,
+  "source_duration": 59.687,
+  "framing": {
+   "operations": [
+    {
+     "op": "scale",
+     "width": 3456,
+     "height": 1944,
+     "interpolation": "lanczos"
+    },
+    {
+     "op": "crop",
+     "x": 1180,
+     "y": 12,
+     "width": 1080,
+     "height": 1920
+    },
+    {
+     "op": "setsar",
+     "num": 1,
+     "den": 1
+    },
+    {
+     "op": "fps",
+     "num": 30,
+     "den": 1
+    }
+   ],
+   "output": [
+    1080,
+    1920
+   ],
+   "portrait_width": "exact"
+  },
+  "last_vo_word": 22.94,
+  "words_sha256": "0adbb0b138eb34890ed8f3007a7d8b78c49929684885cb975537444cecfab580",
+  "prescription_sha256": "d57c21d20aa8847cb627fc97fcbf57c53118c60df580da973d3635cf45b70fc5",
+  "source_sample_sha256": [
+   "23b8d35bc04a40c165d886045da3f0329f4e342db3c736c7ecec7fb5c7522a19",
+   "79ad2f025891945f05200a01149b2a7a6ea5f87abba3913c144b7cdb7fc116d0",
+   "45a7c9240b74e31ad3af3c4840a3750a67411eb638b8e1207ca5572b81c973aa",
+   "1fe83bcaec2a6b86e07831ba54ccdfcb25d283930327bfd4f19c67ca5bbd15a8"
+  ],
+  "duration_authorization": {
+   "id": "034_short05_pluto_reclassify_v05",
+   "band": [
+    22,
+    27
+   ],
+   "declaration_sha256": "dd3b41947f4d238062bd44dd8cc1684f49324718103c96334a1627a7bbc772ef",
+   "cuts_sha256": "af41681e74b5e01a653aab94d6514217f0b9ad0d1cc4c18b047189b00c8acea8",
+   "review": {
+    "path": "jobs/reviews/J6326/REVIEW.md",
+    "sha256": "8cb17611efe206144e37164a394f66911198b4b218890808876060378e48c644"
+   }
+  },
+  "rendered_frame_mae": [
+   4.9441,
+   2.6093,
+   1.7751,
+   1.8731
+  ],
+  "render_sha256": "8533f8afc5b3516e26f13004e681de6b8d1eb97da959fff3bbe3120b25f507a8"
+ },
+ "pending": [
+  "human moving/phone and audio review; samples do not establish seamless motion"
+ ]
+}
