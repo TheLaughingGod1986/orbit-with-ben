@@ -586687,19 +586687,31 @@
           "at": "2026-12-18T08:04Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-18T08:04Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Chief call: Stuka YR4Hbvg5-iw Rule 8 thumbnail swap vs Breakout Test 1",
+      "remaining_action": "Reading WW2 rules, PR #512, Breakout Test 1, and thread state",
       "kind": "chief",
       "plain": "Decide whether Stuka gets a new thumbnail now (Rule 8) or keeps it until the 24 Dec test readout",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-18T08:04Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read rules, PR #512 and Breakout Test 1",
+          "Inspect thumbnails and 48h evidence",
+          "Make Chief decision and queue/record outcome",
+          "Post Chief report and close J6343"
+        ]
+      },
+      "taskKeys": [
+        "WW2:018"
+      ]
     }
   ],
   "focus": [
