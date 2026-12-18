@@ -587487,9 +587487,14 @@
           "at": "2026-12-18T10:17Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Verified NAS & OWB UAT v05 master sha256 8533f8af... (39,962,471 B), cover sha256 5561b617... (1080x1920 NOT A / PLANET?), gate_shorts_open PASS (2026-12-23, 23.67s, 0/24 padded), thumb_preview PASS (near_black 2%), live parent jaAIgi5WuSM Public ('Why Does Pluto Have a Heart? (And Why It Has Zero Craters)'), 0 duplicates, and 2026-12-23T11:30Z slot free"
+        },
+        {
+          "at": "2026-12-18T10:19Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Opened PR #2093 (0278a59817) with 11_Upload-Package/PACKAGE_MANIFEST.json + en-GB SRT (title 'Why Did Astronomers Reclassify Pluto?'); listing_package complete=true, 13/13 privacy/network tests + core_sync OK, youtube:package --dry-run PASS"
         }
       ],
-      "remaining_action": "Build and validate Short 5 v05 listing package (PACKAGE_MANIFEST.json + en-GB SRT) in a clean worktree",
+      "remaining_action": "Upload 034_short05_pluto_reclassify_v05.mp4 ONCE via youtube:package as Private scheduled 2026-12-23T11:30Z",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -587512,9 +587517,9 @@
         "handled": true
       },
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-18T10:17Z",
+        "at": "2026-12-18T10:19Z",
         "by": "gemini",
         "plan": [
           "Verify v05 master, cover, gates, live parent and slot",
@@ -587523,7 +587528,7 @@
           "Studio finish (cover, Related, Altered, en-GB captions) and read-back",
           "Update UPLOADS/library/status on PR and park for Chief merge"
         ],
-        "note": "Verified NAS & OWB UAT v05 master sha256 8533f8af... (39,962,471 B), cover sha256 5561b617... (1080x1920 NOT A / PLANET?"
+        "note": "Opened PR #2093 (0278a59817) with 11_Upload-Package/PACKAGE_MANIFEST.json + en-GB SRT (title 'Why Did Astronomers Reclas"
       },
       "taskKeys": [
         "OWB:034"
