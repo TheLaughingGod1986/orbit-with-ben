@@ -584963,15 +584963,20 @@
           "at": "2026-12-18T03:00Z",
           "by": "claudecode",
           "what": "step 3 of 5 done: Builder v05 render path patched; 13 new regression tests pass"
+        },
+        {
+          "at": "2026-12-18T03:02Z",
+          "by": "claudecode",
+          "what": "step 5 of 5 done: PR #2077 head 2356c93b; all suites pass; digests reproduced"
         }
       ],
-      "remaining_action": "Reproducing v05 prepare-enrollment digests, then handoff + PR",
+      "remaining_action": "Done; PR #2077 awaits independent review",
       "kind": "assembly",
       "plain": "Clean up the Pluto Short v05 builder paths and tests before enrolment",
       "progress": {
-        "step": 3,
+        "step": 5,
         "of": 5,
-        "at": "2026-12-18T03:00Z",
+        "at": "2026-12-18T03:02Z",
         "by": "claudecode",
         "plan": [
           "Read builder + handoffs",
@@ -584980,7 +584985,7 @@
           "Run suites + prep repro",
           "Handoff + PR"
         ],
-        "note": "Builder v05 render path patched; 13 new regression tests pass"
+        "note": "PR #2077 head 2356c93b; all suites pass; digests reproduced"
       },
       "taskKeys": [
         "OWB:034"
