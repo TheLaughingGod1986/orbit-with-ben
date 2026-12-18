@@ -106,10 +106,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6357 | any | blocked | claudecode | – | review · Verify condition for J6262 |  |
 | J6358 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6359 | mini | blocked | gemini | – | studio · Field Order History Higgins long FY9D-R2ORPo: post-swap 48h read (19-20 Dec PT) |  |
-| J6360 | mini | claimed | claudecode | 2026-12-18T13:20Z | review · Verify condition for J4659 |  |
 
 Recently finished:
 
+- J6360 done: Verify condition for J4659 (J4659 condition NOT MET: HOS PRs 1127-1132 unchanged/OPEN since 15 Dec, J5989 blocked, J5926 STOPPED, account.jsonl line 423 posted charge unreversed. Hold re-recorded with --recheck J6360, next check 2026-12-19T06:30Z. No spend, no live changes.)
 - J6353 done: Verify condition for J2537 (done)
 - J6352 done: Orbit: read back three finished thumbnail tests (T021 Magnetic Field, T054 Star Enters, T010) and record them in the ledger (done)
 - J6351 done: Field Order History Higgins long FY9D-R2ORPo: swap the live thumbnail to the picked design (single swap, no test) (Swapped FY9D-R2ORPo single custom thumbnail to picked D1 WOODEN BOAT at 2026-12-18T10:42:07Z (no Test & Compare; title/desc/chapters/captions/end screen/cut unchanged). Studio reload v=6b250dfe + Data API maxres verified (MAE 0.33, PSNR 44.02 dB, etag 1797590526). Recorded in ww2-channel PR #514 (status.json + J6351_THUMBNAIL_SWAP_READBACK.json), orbit-with-ben PR #2094 (BREAKOUT_TESTS_2026-12.md), and studio thread. Queued post-swap read J6359 (19-20 Dec PT, date hold 2026-12-21T12:00:00Z). £0.)
@@ -119,4 +119,3 @@ Recently finished:
 - J6346 done: Orbit Saturn rings long 55AEQwvs36g: trim the stay-with-me promise and chapter card from the live opening (Studio Editor, same video) (Live Cut A saved 2026-12-18T09:01:10Z (0:09:12-0:21:12, exact -12.000s / 288f at 24fps; PT9M20S -> PT9M8S, 547085ms, VIDEO_PROCESSING_STATUS_EDITED, Public unchanged, T048 FINISHED, no Revert to original). Chapters (0:00/1:57/3:27/5:45/7:11, saturn_long_description_v05.txt), retimed 144-cue en-GB captions (saturn_long_v03f_en-GB_trimJ6346.srt, serving; original unchanged), and auto-shifted end screen (527127ms, 3 elements) verified. PR #2088 (6238f69353) + PR #2090 (2150648ec3) merged (trim_J6346 receipt, UPLOADS.json, LEARNINGS.md row 54). 7-day post-trim readback queued as J6355 (date hold 2026-12-25T10:00:00Z).)
 - J6345 done: J5739: non-producer Chief merge and Rule 8 decision on FOH 015 (OWB PR #2086) (Chief (claude, non-producer elected): PR #2086 and #2087 KEEP, merged locally as a95e73ba75 / 013d15cf35. Rule 8: single thumbnail swap, Option 1 (fsa.8b04645, WOODEN BOAT or no words). Build J6349, check J6350, swap J6351. No trim (48.7% avg viewed). Ruling jobs/reviews/J6345/CHIEF_RULING.md.)
 - J6344 done: J5739: independent non-producer review of OWB PR #2086 (FOH 015 14-16 Dec read & Rule 8) (done)
-- J6343 done: Chief call: Stuka YR4Hbvg5-iw Rule 8 thumbnail swap vs Breakout Test 1 (done)
