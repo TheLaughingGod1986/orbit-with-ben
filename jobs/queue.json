@@ -1,5 +1,5 @@
 {
-  "next_id": 6357,
+  "next_id": 6358,
   "jobs": [
     {
       "id": "J0001",
@@ -580292,6 +580292,11 @@
           "at": "2026-12-18T06:18Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-18T10:15:00Z"
+        },
+        {
+          "at": "2026-12-18T10:27Z",
+          "by": "relay",
+          "what": "condition verification queued: J6357"
         }
       ],
       "remaining_action": "Non-maker elected Chief (not claudecode) decides HOS 137 C v02 (PR #1199) once codex.md lands or after 2026-12-18T10:10Z (24 h)",
@@ -580309,10 +580314,11 @@
       "hold": {
         "type": "input",
         "condition": "Verified NOT MET at 2026-12-18T06:19Z (J6338): (1) Panel incomplete and 24 h window not yet elapsed — 05_Analytics/tests/panels/hos-137-accidental-inventions-j6258-c-v02/ has only gemini.md (J6260, f37061a175); J6259 (codex) is still open with no codex.md on main or open PR/branch (codex down on usage limit until Dec 21 23:05, relay retry after 06:24Z); J6261 (cursor) cancelled by Claude (18 Dec 00:44Z); 24 h from 2026-12-17T10:10Z panel creation elapses at 2026-12-18T10:10Z. (2) Separation of duties stands: claudecode built C v02 (J6258, HOS PR #1199 still OPEN) and cannot decide J6262; Claude cloud Chief down (heartbeat 04:41Z) and Codex down. Recheck after 24 h window at 2026-12-18T10:15Z.",
-        "check_at": "2026-12-18T10:15:00Z",
+        "check_at": "2026-12-18T11:27:30+00:00",
         "last_recheck": "J6338",
         "checked_at": "2026-12-18T06:18:08+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J6357"
       }
     },
     {
@@ -587666,6 +587672,37 @@
         "check_at": "2026-12-25T10:00:00Z",
         "release": "auto"
       }
+    },
+    {
+      "id": "J6357",
+      "title": "Verify condition for J6262",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6262: Verified NOT MET at 2026-12-18T06:19Z (J6338): (1) Panel incomplete and 24 h window not yet elapsed — 05_Analytics/tests/panels/hos-137-accidental-inventions-j6258-c-v02/ has only gemini.md (J6260, f37061a175); J6259 (codex) is still open with no codex.md on main or open PR/branch (codex down on usage limit until Dec 21 23:05, relay retry after 06:24Z); J6261 (cursor) cancelled by Claude (18 Dec 00:44Z); 24 h from 2026-12-17T10:10Z panel creation elapses at 2026-12-18T10:10Z. (2) Separation of duties stands: claudecode built C v02 (J6258, HOS PR #1199 still OPEN) and cannot decide J6262; Claude cloud Chief down (heartbeat 04:41Z) and Codex down. Recheck after 24 h window at 2026-12-18T10:15Z.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6262 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-18T10:27Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-18T10:27Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Non-maker elected Chief (not claudecode) decides HOS 137 C v02 (PR #1199) once codex.md lands or after 2026-12-18T10:10Z (24 h)",
+      "kind": "review",
+      "recheck_of": "J6262",
+      "due": "2026-12-18T11:27:30+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
