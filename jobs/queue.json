@@ -585338,9 +585338,14 @@
           "at": "2026-12-18T03:55Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-18T03:56Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Independently review NAS v05 master (8533f8af...) with real audio_input and moving_video_input, then open REVIEW.md PR",
+      "remaining_action": "Verify NAS master SHA-256, inspect merged J5302 evidence, and probe real audio_input and moving_video_input capabilities",
       "kind": "qa",
       "required_capabilities": [
         "audio_input",
@@ -585357,12 +585362,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-18T03:55Z",
+        "of": 4,
+        "at": "2026-12-18T03:56Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify master hash, evidence & input capabilities",
+          "Direct audio, moving-video & still QA review",
+          "Draft REVIEW.md with disclosure & verdict",
+          "Open OWB PR and report"
+        ]
+      },
+      "taskKeys": [
+        "OWB:034"
+      ]
     },
     {
       "id": "J6330",
