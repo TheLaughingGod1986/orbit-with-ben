@@ -1107,33 +1107,44 @@ def master_mux_cmd(pic: Path, overlays: list, cal_wav: Path, out_mp4: Path) -> l
 
 
 def run_render(film: Path, scratch: Path) -> None:
-    """Render v03 production master ONLY after independent Chief enrollment is merged."""
+    """Render the configured cut (v03, or v05 via J6325) ONLY after independent Chief enrollment is merged."""
     pool = resolve_pool(film)
+    has_obs = any(s["kind"] == "native_observatory" for s in SHOT_PLAN)
+    extra_protected: list[Path] = []
+    if has_obs:
+        # J6325: v05 render binds ONLY the canonical film-pool R02 source (hash-verified in configure_v05_preparation).
+        canonical = (film / R02_OBS_FINAL_REL).resolve(strict=True)
+        if R02_OBS_SOURCE is None or R02_OBS_SOURCE != canonical:
+            raise RuntimeError(f"v05 render needs the canonical R02 source {canonical}, got {R02_OBS_SOURCE}")
+        pool[R02_OBS_NAME] = R02_OBS_SOURCE
+        extra_protected = [film / R02_OBS_FINAL_REL, canonical]
     locked = verify_locked_inputs(film, pool)
     cuts, decl_unsigned, pool_meta = build_exact_contract(film, pool, locked)
     decl_with_auth = dict(decl_unsigned, duration_authorization=AUTH_KEY)
 
     # Hard fail-closed gate: requires real merged Chief enrollment in studio/terminal_loop_durations.json
     preflight = loop.validate(cuts, decl_with_auth, video=None)
-    if preflight["status"] != "source_preflight" or preflight["eligible_cut"] != 8:
+    if preflight["status"] != "source_preflight" or preflight["eligible_cut"] != len(SHOT_PLAN) - 1:
         raise RuntimeError(
             "Refusing production render: exact-cut duration authorization is not enrolled in "
             f"studio/terminal_loop_durations.json ({preflight['errors']})"
         )
 
-    exp_dir = film / "10_Shorts/short05_pluto_reclassify/06_Final-Exports/v03"
+    cut_ver = STEM.rsplit("_", 1)[1]
+    exp_dir = film / "10_Shorts/short05_pluto_reclassify/06_Final-Exports" / cut_ver
     # All path checks happen before ANY output is created. No recursive cleanup, ever:
     # scratch must be a fresh, exclusively created dir under the local scratch root.
     if os.path.lexists(exp_dir):
-        raise UnsafeScratchError(f"v03 export dir already exists; never overwritten: {exp_dir}")
+        raise UnsafeScratchError(f"{cut_ver} export dir already exists; never overwritten: {exp_dir}")
     exp_parent = exp_dir.parent.resolve(strict=True)
     if not exp_parent.is_relative_to(film):
         raise UnsafeScratchError(f"export dir {exp_parent} resolves outside the film dir {film}")
-    guard_fresh_scratch(scratch, protected_paths(film, pool, locked) + [exp_dir])
-    scratch = create_fresh_scratch(scratch, protected_paths(film, pool, locked) + [exp_dir])
+    protected = protected_paths(film, pool, locked) + extra_protected + [exp_dir]
+    guard_fresh_scratch(scratch, protected)
+    scratch = create_fresh_scratch(scratch, protected)
     exp_dir.mkdir(exist_ok=False)
 
-    # Preserve byte-identical locked stems + v03 words copy inside v03/
+    # Preserve byte-identical locked stems + words copy inside the versioned export dir
     for src_key, dst_name in [
         ("vo", f"{STEM}_stem_vo.wav"),
         ("bed", f"{STEM}_stem_bed.wav"),
@@ -1211,9 +1222,20 @@ def run_render(film: Path, scratch: Path) -> None:
     cover_jpg = exp_dir / f"{STEM}_cover.jpg"
     cover_info = make_cover(cover_jpg, f0_png)
 
-    (exp_dir / "cuts_v03.json").write_text(json.dumps(cuts, indent=2) + "\n")
-    (exp_dir / "pool_v03.json").write_text(json.dumps(pool_meta, indent=2) + "\n")
-    (exp_dir / "terminal_loop_v03.json").write_text(json.dumps(decl_with_auth, indent=2) + "\n")
+    (exp_dir / f"cuts_{cut_ver}.json").write_text(json.dumps(cuts, indent=2) + "\n")
+    (exp_dir / f"pool_{cut_ver}.json").write_text(json.dumps(pool_meta, indent=2) + "\n")
+    (exp_dir / f"terminal_loop_{cut_ver}.json").write_text(json.dumps(decl_with_auth, indent=2) + "\n")
+
+    if has_obs:
+        window_audit = (
+            "R02 (2.467-4.70 s) ESO/B. Tafreshi Paranal Auxiliary Telescope native time-lapse (uhd_yb_paranal_02, "
+            "CC BY 4.0, credit frames 74-140) + R03 (4.70-9.30 s) own animated Kuiper Belt 30-50 AU graphic."
+        )
+    else:
+        window_audit = (
+            "R02 (2.467-4.70 s) + R02b (4.70-5.50 s) contiguous native Lanczos flyby strip + "
+            "R03 (5.50-9.30 s) own animated Kuiper Belt 30-50 AU graphic."
+        )
 
     meta = {
         "id": STEM,
@@ -1241,11 +1263,11 @@ def run_render(film: Path, scratch: Path) -> None:
         "answer_start_s": 17.12,
         "answer_pct": 72.3,
         "causal_payoff": words_doc["real_answer_markers"],
-        "window_4_8s_audit": "R02 (2.467-4.70 s) + R02b (4.70-5.50 s) contiguous native Lanczos flyby strip + R03 (5.50-9.30 s) own animated Kuiper Belt 30-50 AU graphic.",
+        "window_4_8s_audit": window_audit,
         "teaching_shot": teach_report,
         "loop_contract": {
             "authorization_key": AUTH_KEY,
-            "declaration_file": "terminal_loop_v03.json",
+            "declaration_file": f"terminal_loop_{cut_ver}.json",
             "open_source": FLYBY_NAME,
             "open_offset_s": 22.0,
             "return_offset_s": 21.4,
@@ -1267,6 +1289,9 @@ def run_render(film: Path, scratch: Path) -> None:
             "words_json": loop.digest(locked["words"]),
         },
     }
+    if has_obs:
+        meta["r02_credit"] = copy.deepcopy(R02_CREDIT)
+        meta["r02_source"] = {"path": redact_path(str(film / R02_OBS_FINAL_REL), film), "sha256": R02_OBS_SHA}
     (exp_dir / f"{STEM}_meta.json").write_text(json.dumps(meta, indent=2) + "\n")
     print(f"Rendered {out_mp4} sha256={meta['sha256']['mp4']}")
 
@@ -1354,7 +1379,8 @@ def main() -> None:
     p.add_argument("--mode", choices=("prepare-enrollment", "render"), required=True)
     p.add_argument("--r02-source", type=Path, help="v05 only: hash-verified local read copy of ESO uhd_yb_paranal_02.mp4 (the cut binds <film>/" + R02_OBS_FINAL_REL + ")")
     p.add_argument("--cut-version", choices=("v03", "v04", "v05"), default="v03",
-                   help="v04 is Chief option 1 enrollment preparation only (J5957)")
+                   help="v04 is Chief option 1 enrollment preparation only (J5957); v05 render stays fail-closed "
+                        "until its exact cut is enrolled in studio/terminal_loop_durations.json (J6325)")
     p.add_argument("--film", type=Path, required=True)
     p.add_argument("--out", type=Path, help="New local scratch dir (required for prepare-enrollment)")
     p.add_argument("--scratch", type=Path, help="Local scratch dir (required for render)")
@@ -1363,11 +1389,18 @@ def main() -> None:
         if args.mode != "prepare-enrollment":
             p.error("v04 is preparation only; independent enrollment review required")
         configure_v04_preparation()
-    if args.cut_version == "v05":
-        if args.mode != "prepare-enrollment" or args.r02_source is None:
-            p.error("v05 is preparation only and needs --r02-source")
-        configure_v05_preparation(args.r02_source)
     film = args.film.resolve(strict=True)
+    if args.cut_version == "v05":
+        if args.mode == "prepare-enrollment":
+            if args.r02_source is None:
+                p.error("v05 prepare-enrollment needs --r02-source")
+            configure_v05_preparation(args.r02_source)
+        else:
+            # J6325: render binds the canonical film-pool R02 source; any --r02-source must BE that file.
+            canonical = (film / R02_OBS_FINAL_REL).resolve(strict=True)
+            if args.r02_source is not None and args.r02_source.resolve(strict=True) != canonical:
+                p.error(f"v05 render uses only the canonical R02 source <film>/{R02_OBS_FINAL_REL}")
+            configure_v05_preparation(canonical)
     if args.mode == "prepare-enrollment":
         if args.out is None:
             p.error("--out is required for prepare-enrollment")
