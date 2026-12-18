@@ -590149,20 +590149,33 @@
           "at": "2026-12-18T20:36Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-18T20:36Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Independently verify J6381 PR #2110, NAS master SHA-256, 7 gates, SRT/word-gaps and full-res 9-shot stills, then publish KEEP/FIX REVIEW.md PR",
+      "remaining_action": "Reading PR #2110 diff and CI",
       "for": "claudecode",
       "kind": "review",
       "plain": "Independent review of Orbit 031 Short 4 (global auroras) code, gates and full-res frames before Chief Short PASS",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-18T20:36Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "PR diff + CI",
+          "NAS file + probe + loudness",
+          "SRT + gates",
+          "Stills audit",
+          "Review PR + report + close"
+        ]
+      },
+      "taskKeys": [
+        "OWB:031"
+      ]
     }
   ],
   "focus": [
