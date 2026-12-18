@@ -110,10 +110,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6323 | any | blocked | gemini | – | 023 script · chief · WW2 023 Seabees: Chief review and script-lock decision after J6322 v05 claims re-clearance | J5288, J5784, J6322, J5436, J6211 |
 | J6329 | mini | claimed | gemini | 2026-12-18T05:55Z | 034 edit · qa · Pluto Short 5 v05: independent non-producer media QA review (audio + moving video) |  |
 | J6330 | any | open (after J6329) | – | – | 034 edit · chief · Pluto Short 5 v05: Chief decision on J6329 media QA, Short PASS and Ben UAT routing |  |
-| J6331 | mini | claimed | claudecode | 2026-12-18T05:58Z | review · Verify condition for J5302 |  |
 
 Recently finished:
 
+- J6331 done: Verify condition for J5302 (done)
 - J6328 done: Verify condition for J6046 (NOT MET: J6046 kept blocked; wait recorded with --recheck J6328 (last_recheck set), next check 2026-12-18T10:00Z. Since J6231 no queue job commissions a P3:08b successor/proof-source observation; HOS merges (J6224 PR1183 disabled v06, J6058 FIX PR1143, J6252 graphics) give no attributable output or image acceptance. J6115 STOP, J6044/J5924 and all holds preserved. Read-only, £0.)
 - J6327 done: Pluto Short 5: Chief decision on v05 render-unlock merge, registry enrolment and J5302 render release (Acting Chief (Gemini) ACCEPT: merged PR #2077 (781e8143f2), PR #2078 (a24a6c5318), and PR #2079 (c1b93751ab, enrolled 034_short05_pluto_reclassify_v05 in studio/terminal_loop_durations.json sha 9d8932c5...0f53; 64/64 test_terminal_loop.py OK + live source_preflight eligible_cut=7); reopened J5302 strictly for step-3 v05 render + unmodified gates + separate independent media review; 034 edit held blocked pending Short 5 PASS; £0 spend; J4931 held; report posted #7829234042)
 - J6326 done: Pluto Short 5: independent review of v05 render-unlock PR and exact-cut enrolment candidate (done)
@@ -123,4 +123,3 @@ Recently finished:
 - J6321 done: Verify condition for J6308 (done)
 - J6320 done: Verify condition for J5926 (done)
 - J6318 done: HOS 013: cut v02 polish pass from the J6303 ruling (HOS 013 cut v02 rendered to NAS (08_Master-Cut/cut_v02/hos_013_cut_v02.mp4, sha256 64eaed393789f0b49eafd63ffef52e13f3d1da64d73605b0b6b07aa828d67201) with J6303 items 2, 3, 4, 8, 9 applied. HOS PR #1214 opened (sanitized #1210 v01 pack + v02; 0 home-path leaks, 0 media); PR #1210 closed as superseded. Gates: music_gate PASS, sfx_level PASS, 0 unwaived polish_gate/picture_qa FAILs (P3:07a cleared at mean 38.64; only the 3 J6303 item-5 waivers remain), HOS 013 check_all checks PASS (repo-wide check_all rc=1 solely from unrelated 011 schedule.past). HOS desk #180 report posted; parked for J6319 independent review (non-producer). £0, 0 credits.)
-- J6317 done: HOS live fix F1 (J6316): swap dead Caltech source link on Short c2q7w0pgcn8 to Wayback copy (done)
