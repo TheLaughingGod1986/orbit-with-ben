@@ -580289,13 +580289,13 @@
       "stage": "thumbs",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-18T00:52Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-17T10:10Z",
-      "result": "Waiting for: Separation of duties: brief says this decision is for the elected Chief, not claudecode (the maker). claudecode built C v02 in J6258 (done by claudecode), so the delegated-Chief run cannot decide it. Needs reroute to codex or Claude cloud Chief. Panel state 00:53 UTC 18 Dec: only gemini.md present; codex.md not yet landed; cursor seat cancelled (J6261).",
+      "result": "",
       "history": [
         {
           "at": "2026-12-17T10:10Z",
@@ -580351,28 +580351,17 @@
           "at": "2026-12-18T10:42Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-18T12:00:00Z"
+        },
+        {
+          "at": "2026-12-18T11:31Z",
+          "by": "gemini",
+          "what": "reopened: Verified MET (J6357, 2026-12-18T11:31Z): 24h panel window from 2026-12-17T10:10Z elapsed at 2026-12-18T10:10Z. Panel folder 05_Analytics/tests/panels/hos-137-accidental-inventions-j6258-c-v02/ holds only gemini.md (J6260, f37061a175); no codex.md or cursor.md on main or any branch/PR. J6261 cursor seat cancelled by Claude (18 Dec 00:44Z); J6259 codex seat expired/cancelled (Codex usage limit until 21 Dec 23:05). HOS PR #1199 (J6258 C v02, head d227ebb3) still OPEN (6/6 CI green, mergeable CONFLICTING). Per J6262 brief and Claude 18 Dec Chief note, reopened for elected non-maker Chief (not claudecode) to decide C v02 with the critiques present. Unrelated HOS 137 holds (J6247 VO, picture commission, Ben watch) untouched."
         }
       ],
       "remaining_action": "Non-maker elected Chief (not claudecode) decides HOS 137 C v02 (PR #1199) once codex.md lands or after 2026-12-18T10:10Z (24 h)",
       "kind": "chief",
       "plain": "Chief decides the corrected third HOS 137 thumbnail after the panel",
-      "escalated_at": "2026-12-17T11:16Z",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-18T00:52Z",
-        "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "MET at 2026-12-18T10:45Z (J6357): the 24 h panel window (from 2026-12-17T10:10Z) elapsed at 10:10Z, so per the J6262 brief and the Chief 18 Dec note the decision proceeds with the critiques present. Panel folder 05_Analytics/tests/panels/hos-137-accidental-inventions-j6258-c-v02/ holds only gemini.md (J6260); J6259 codex still open, Codex down until 2026-12-21 23:05; J6261 cursor cancelled. HOS PR #1199 (J6258, C v02) still OPEN. Claude Chief is UP (chief_relay status). Waiting only for the elected Chief to reopen J6262 and decide (claudecode built C v02 and cannot decide it).",
-        "check_at": "2026-12-18T12:00:00Z",
-        "last_recheck": "J6357",
-        "checked_at": "2026-12-18T10:42:46+00:00",
-        "checked_by": "claudecode"
-      }
+      "escalated_at": "2026-12-17T11:16Z"
     },
     {
       "id": "J6263",
