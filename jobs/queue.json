@@ -590043,19 +590043,34 @@
           "at": "2026-12-18T19:38Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-18T19:43Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done: Selected OWB 031 (G5uMANXHtNU, 3 built Shorts — fewest among eligible locked/live OWB longs; 033/064 have 4, 032/034 have 5, 021-029 have 6-10)"
         }
       ],
-      "remaining_action": "Prepare the next Orbit Short from approved existing material",
+      "remaining_action": "Inspecting 031 locked VO, existing Shorts stretches, and NAS plates to pick a fresh 22-27 s self-contained stretch",
       "kind": "assembly",
       "backlog": "owb-short-from-locked",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-18T19:38Z",
+        "of": 6,
+        "at": "2026-12-18T19:43Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Select 031 stretch & clean shots",
+          "Build 9:16 Teach graphic",
+          "Assemble 9:16 Short v01",
+          "Run all 7 gates",
+          "Visual & audio QA + fix if needed",
+          "Open PR, report on #99 & park for Chief"
+        ],
+        "note": "Selected OWB 031 (G5uMANXHtNU, 3 built Shorts — fewest among eligible locked/live OWB longs; 033/064 have 4, 032/034 hav"
+      },
+      "taskKeys": [
+        "OWB:031"
+      ]
     }
   ],
   "focus": [
