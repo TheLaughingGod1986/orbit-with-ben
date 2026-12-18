@@ -101,11 +101,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6305 | mini | open | – | – | HOS:013 thumbs · for codex · review · Packaging panel (codex): HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) | J6304 |
 | J6308 | any | blocked | gemini | – | HOS:013 thumbs · chief · Packaging panel decision: HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) | J6304 |
 | J6319 | mini | open (after J6318) | – | – | 013 edit · for macbook-2 · review · HOS 013: independent review of cut v02 before Ben's watch |  |
-| J6344 | mini | claimed | claudecode | 2026-12-18T10:22Z | 015 upload · for claudecode · review · `mini-claude-opus-5-5` · J5739: independent non-producer review of OWB PR #2086 (FOH 015 14-16 Dec read & Rule 8) |  |
 | J6345 | any | open (after J6344) | – | – | 015 upload · chief · J5739: non-producer Chief merge and Rule 8 decision on FOH 015 (OWB PR #2086) |  |
 
 Recently finished:
 
+- J6344 done: J5739: independent non-producer review of OWB PR #2086 (FOH 015 14-16 Dec read & Rule 8) (done)
 - J6343 done: Chief call: Stuka YR4Hbvg5-iw Rule 8 thumbnail swap vs Breakout Test 1 (done)
 - J6342 done: Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker (25 OWB + 10 HOS longs (155 Shorts: 109 OWB + 46 HOS); CTR hits vs 4%: OWB 4/25 (h8HGfyShEHI 5.2%, 6bbbvfCx6zY 4.8%, Js6EQJ8qDi8 4.8%, -jmMROGoZCM 4.7%), HOS 7/10 (wwcjcFfC-5M 16.0%, wiyfRnsTfTY 10.5%, uAomPaOBrM8 9.1%, VbPubYd6Fbs 7.9%, _C92tIJCk8A 6.0%, YqCWYlv_LCY 5.3%, ETynHpIYLeY 5.1%); OWB 7WOH8YGkPgU (32 impr, 0 views) & f17XCtUmN-g (293 views, 36.5% stayed) now in lifetime range; omitted: HOS OhdDVA9kWBk (0 views). Commit 2c6f0b660e; board published.)
 - J6341 done: Verify condition for J5477 (done)
@@ -115,4 +115,3 @@ Recently finished:
 - J6337 done: Verify condition for J6232 (Condition NOT MET for J6232 (HOS:137) at 2026-12-18T06:08Z. Kept J6232 blocked with updated wait (--type input --recheck J6337 --check-at 2026-12-18T12:15:00Z) and refreshed remaining_action: (1) HOS PR #1197 (J6247 Part 01 resistor listen) still OPEN with 0 comments and status.json stages.vo=doing; (2) ai_spend Flow ledger still at 2026-12-14 (9,954 cr vs 17 Dec 9,980 UI) with Omni 1.2 Flash 6s/8s, Nano Banana 2.1 9:16, and Veo 3.1 Lite LP unconfirmed; (3) no separate Chief build commission. Zero spend, no media writes, no schedule/YouTube changes.)
 - J6336 done: Verify condition for J5643 (Condition MET (verified read-only Studio 9460 evidence + visually inspected screenshots in ~/_desk/J5643/ matching merged OWB PR #2082 at 937ec185): T052 on HOS 009 wiyfRnsTfTY finished 2026-12-17T18:21:32Z with Not enough impressions to declare a winner, both watch-time shares em dash, Arm 1 live. Reopened J5643 as elected acting Chief to record draw via thumb_ledger.py result; posted HOS desk #7832410734 and OWB thread #7832411064. £0 spend, no YouTube/Studio changes.)
 - J6335 done: Verify condition for J5678 (done)
-- J6334 done: Verify condition for J6308 (J6308 condition still unmet at 04:53Z (J6305 codex seat open, only claudecode.md, no DECISION.md, HOS PR #1212 OPEN); hold re-recorded with --recheck J6334, next check 2026-12-18T21:10Z (after 24 h panel fallback). Chief can cancel J6305 and rule sooner.)
