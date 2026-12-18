@@ -587304,20 +587304,35 @@
           "at": "2026-12-18T10:01Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-18T10:02Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J6352; checked ledger entries for T021 (OWB:031 G5uMANXHtNU), T054 (OWB:028 F-jImX5h7ws), T010 (OWB:029 vP1BbqZ_dnM)"
         }
       ],
-      "remaining_action": "Read back T021, T054 and T010 results in Studio and record them in the thumbnail ledger",
+      "remaining_action": "Connect to Orbit Studio browser (CDP 9223) and read T021, T054, and T010 A/B test reports",
       "due": "2026-12-20T18:00:00Z",
       "kind": "studio",
       "plain": "Writing down the results of three finished thumbnail tests on Orbit films",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-18T10:01Z",
+        "of": 4,
+        "at": "2026-12-18T10:02Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read Studio A/B test reports",
+          "Update THUMB_LEDGER and verdict",
+          "Open PR with report and evidence",
+          "Post studio thread summary"
+        ],
+        "note": "Claimed J6352; checked ledger entries for T021 (OWB:031 G5uMANXHtNU), T054 (OWB:028 F-jImX5h7ws), T010 (OWB:029 vP1BbqZ_"
+      },
+      "taskKeys": [
+        "OWB:028",
+        "OWB:029",
+        "OWB:031"
+      ]
     },
     {
       "id": "J6353",
