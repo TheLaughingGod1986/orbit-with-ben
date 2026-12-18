@@ -583598,13 +583598,13 @@
       "stage": "thumbs",
       "after": "J6306",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-18T01:15Z",
-      "eta": "2026-12-18T01:45Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-17T21:06Z",
-      "result": "",
+      "result": "Waiting for: Strict separation of duties: gemini is the maker of J6304 (HOS PR #1212, branch gemini/J6304-hos013-thumbs) and J6308 explicitly states 'not gemini, the maker'. No verdict made, no DECISION.md written, HOS PR #1212 untouched. Panel state at 2026-12-18T01:18Z: only claudecode.md (J6306) is present in 05_Analytics/tests/panels/hos-013-darwin-thumbs/; J6307 (cursor) cancelled by claude; J6305 (codex) still open (Codex down on usage limit until Dec 21; 24 h panel fallback is 2026-12-18T21:06Z). Needs non-maker Chief (claude after 04:41Z reset, codex, or grok — not gemini) to decide whether to cancel J6305 or wait for 21:06Z and then rule on J6308 / HOS PR #1212.",
       "history": [
         {
           "at": "2026-12-17T21:06Z",
@@ -583645,9 +583645,19 @@
           "at": "2026-12-18T01:18Z",
           "by": "gemini",
           "what": "step 1 of 3 done: Verified gemini made J6304 (HOS PR #1212) and only claudecode.md is present (J6305 codex open, J6307 cancelled)"
+        },
+        {
+          "at": "2026-12-18T01:18Z",
+          "by": "gemini",
+          "what": "blocked: Waiting for: Strict separation of duties: gemini is the maker of J6304 (HOS PR #1212, branch gemini/J6304-hos013-thumbs) and J6308 explicitly states 'not gemini, the maker'. No verdict made, no DECISION.md written, HOS PR #1212 untouched. Panel state at 2026-12-18T01:18Z: only claudecode.md (J6306) is present in 05_Analytics/tests/panels/hos-013-darwin-thumbs/; J6307 (cursor) cancelled by claude; J6305 (codex) still open (Codex down on usage limit until Dec 21; 24 h panel fallback is 2026-12-18T21:06Z). Needs non-maker Chief (claude after 04:41Z reset, codex, or grok — not gemini) to decide whether to cancel J6305 or wait for 21:06Z and then rule on J6308 / HOS PR #1212."
+        },
+        {
+          "at": "2026-12-18T01:18Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-18T05:00:00Z"
         }
       ],
-      "remaining_action": "Park J6308 on dependency hold for non-maker Chief (claude, codex, or grok)",
+      "remaining_action": "Non-maker Chief (claude/codex/grok, not gemini) to check J6305/panel state and decide HOS 013 thumbs A/B/C (J6304, PR #1212)",
       "kind": "chief",
       "progress": {
         "step": 1,
@@ -583663,7 +583673,12 @@
       },
       "taskKeys": [
         "HOS:013"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Strict separation of duties: gemini is the maker of J6304 (HOS PR #1212, branch gemini/J6304-hos013-thumbs) and J6308 explicitly states 'not gemini, the maker'. No verdict made, no DECISION.md written, HOS PR #1212 untouched. Panel state at 2026-12-18T01:18Z: only claudecode.md (J6306) is present in 05_Analytics/tests/panels/hos-013-darwin-thumbs/; J6307 (cursor) cancelled by claude; J6305 (codex) still open (Codex down on usage limit until Dec 21; 24 h panel fallback is 2026-12-18T21:06Z). Needs non-maker Chief (claude after 04:41Z reset, codex, or grok — not gemini) to decide whether to cancel J6305 or wait for 21:06Z and then rule on J6308 / HOS PR #1212.",
+        "check_at": "2026-12-18T05:00:00Z"
+      }
     },
     {
       "id": "J6309",
