@@ -590057,15 +590057,20 @@
           "at": "2026-12-18T19:48Z",
           "by": "gemini",
           "what": "step 2 of 6 done: Wrote _assemble_031_short4_global_auroras_v01.py in clean worktree; starting full render and gate pass"
+        },
+        {
+          "at": "2026-12-18T19:52Z",
+          "by": "gemini",
+          "what": "step 3 of 6 done: Rendered all 9 shots (upscale 0.29x-1.96x) and calibrated AAC mix (-14.10 LUFS / -2.10 dBTP); running gates"
         }
       ],
-      "remaining_action": "Rendering 031 Short 4 global_auroras v01 (all 9 shots, native 9:16 Teach graphic, audio mix & all 7 gates)",
+      "remaining_action": "Running all 7 Short gates on 031_short_global_auroras_v01.mp4",
       "kind": "assembly",
       "backlog": "owb-short-from-locked",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 6,
-        "at": "2026-12-18T19:48Z",
+        "at": "2026-12-18T19:52Z",
         "by": "gemini",
         "plan": [
           "Select 031 stretch & clean shots",
@@ -590075,7 +590080,7 @@
           "Visual & audio QA + fix if needed",
           "Open PR, report on #99 & park for Chief"
         ],
-        "note": "Wrote _assemble_031_short4_global_auroras_v01.py in clean worktree; starting full render and gate pass"
+        "note": "Rendered all 9 shots (upscale 0.29x-1.96x) and calibrated AAC mix (-14.10 LUFS / -2.10 dBTP); running gates"
       },
       "taskKeys": [
         "OWB:031"
