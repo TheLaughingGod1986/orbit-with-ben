@@ -2519,7 +2519,7 @@
     },
     {
       "id": "T052",
-      "status": "running",
+      "status": "done",
       "started": "2026-12-03",
       "started_at_utc": "2026-12-03T18:00:25Z",
       "channel": "hos",
@@ -2530,9 +2530,10 @@
       "job": "J3501",
       "test_type": "title_and_thumbnail",
       "experiment_id": 1,
-      "experiment_state": "CREATOR_EXPERIMENT_STATE_STARTED",
+      "experiment_state": "CREATOR_EXPERIMENT_STATE_FINISHED",
       "arm_count": 2,
       "readBack": "2026-12-18",
+      "finished_at_utc": "2026-12-17T18:21:32Z",
       "a": {
         "maker": "cursor",
         "file": "02_Video-Projects/009_The-Falling-Moon-Gravity/08_Thumbnail/Selected/hos_009_thumb_A_it_misses_v01.jpg",
@@ -2547,8 +2548,14 @@
         "title": "Why Doesn't the Moon Fall to Earth?",
         "text": "ONE APPLE"
       },
-      "result": null,
-      "note": "HOS 009 Gravity long wiyfRnsTfTY 2-way Title+Thumbnail Test & Compare armed in J3501 (26 Nov 2026, previously proposed as T045 in closed PR #1350; re-numbered T052 as T045 belongs to OWB 064). Started automatically on go-public 2026-12-03T18:00:25Z (experimentId=1, CREATOR_EXPERIMENT_STATE_STARTED, 13d 21h remaining at 2026-12-03T20:07Z Studio read-back). Arm 1: 'How Isaac Newton Proved Gravity Using the Moon' + IT MISSES (J3262 Chief PASS, cd44f056...); Arm 2: 'Why Doesn't the Moon Fall to Earth?' + ONE APPLE (J3262 Chief PASS, 3d116433...). Both thumbs composed by Cursor (PR #705) on £0 Flow Nano Banana 2.1 plates. Expected finish ~2026-12-17 18:00 UTC. Preserve untouched until finished. | J5643 read-back 17 Dec 2026 (18:04Z, HOS Studio CDP 9460, UCXp7HkBIl1LgaznXuZHJyRg verified, full reload before and after): still running, experimentId 1 CREATOR_EXPERIMENT_STATE_STARTED (start 2026-12-03T18:00:25Z), resultsDisplayed=false, selectedArm unspecified. Report: 'Test running…', both watch-time shares em dash, footer 'The test will finish soon. Please check back later.' (no end time displayed). Read-only: no Continue, Set this option, New test, title/thumbnail change or winner. Next read after 2026-12-18T06:00Z. Evidence 05_Analytics/weekly_thumb_audit/HOS/2026-12-17_J5643_readback.json."
+      "result": {
+        "winner": "draw",
+        "read": "2026-12-18",
+        "studio_read_utc": "2026-12-18T06:33Z",
+        "result_state": "CREATOR_EXPERIMENT_RESULT_STATE_NOT_ENOUGH_DATA",
+        "selected_arm": "a"
+      },
+      "note": "HOS 009 Gravity long wiyfRnsTfTY 2-way Title+Thumbnail Test & Compare armed in J3501 (26 Nov 2026, previously proposed as T045 in closed PR #1350; re-numbered T052 as T045 belongs to OWB 064). Started automatically on go-public 2026-12-03T18:00:25Z (experimentId=1, CREATOR_EXPERIMENT_STATE_STARTED, 13d 21h remaining at 2026-12-03T20:07Z Studio read-back). Arm 1: 'How Isaac Newton Proved Gravity Using the Moon' + IT MISSES (J3262 Chief PASS, cd44f056...); Arm 2: 'Why Doesn't the Moon Fall to Earth?' + ONE APPLE (J3262 Chief PASS, 3d116433...). Both thumbs composed by Cursor (PR #705) on £0 Flow Nano Banana 2.1 plates. Expected finish ~2026-12-17 18:00 UTC. Preserve untouched until finished. | J5643 read-back 17 Dec 2026 (18:04Z, HOS Studio CDP 9460, UCXp7HkBIl1LgaznXuZHJyRg verified, full reload before and after): still running, experimentId 1 CREATOR_EXPERIMENT_STATE_STARTED (start 2026-12-03T18:00:25Z), resultsDisplayed=false, selectedArm unspecified. Report: 'Test running…', both watch-time shares em dash, footer 'The test will finish soon. Please check back later.' (no end time displayed). Read-only: no Continue, Set this option, New test, title/thumbnail change or winner. Next read after 2026-12-18T06:00Z. Evidence 05_Analytics/weekly_thumb_audit/HOS/2026-12-17_J5643_readback.json. | J5643 result 18 Dec 2026 (06:33Z read-only re-read, HOS Studio CDP 9460, UCXp7HkBIl1LgaznXuZHJyRg verified; confirms J6336 06:12Z read): FINISHED, COMPLETED, ran 3 Dec 18:00 to 17 Dec 18:21 UTC; 'Not enough impressions to declare a winner'; both watch-time shares em dash; winnerArm unspecified; arm 1 (side a, IT MISSES / How Isaac Newton Proved Gravity Using the Moon) selected and live. Recorded as draw (not decided; no maker counted). No Continue, Set this option, New test or title/thumbnail change. Evidence 05_Analytics/weekly_thumb_audit/HOS/2026-12-18_J6336_readback.json + 2026-12-18_J5643_result.json."
     },
     {
       "id": "T053",
