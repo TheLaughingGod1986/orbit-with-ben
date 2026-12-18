@@ -585420,13 +585420,13 @@
       "stage": "edit",
       "after": "J6329",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-18T04:04Z",
-      "eta": "2026-12-18T06:04Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-18T03:53Z",
-      "result": "",
+      "result": "Separation of duties: recused gemini from self-merging PR #2081 (J6329) and self-approving Short PASS; waiting for independent Chief claude (resets 2026-12-18T04:41Z)",
       "history": [
         {
           "at": "2026-12-18T03:53Z",
@@ -585447,6 +585447,11 @@
           "at": "2026-12-18T04:09Z",
           "by": "gemini",
           "what": "step 1 of 3 done: Verified PR #2081 (273ee68b50) authored by gemini and J5302/v05 produced by claudecode; claude returns 04:41Z"
+        },
+        {
+          "at": "2026-12-18T04:09Z",
+          "by": "gemini",
+          "what": "blocked: Separation of duties: recused gemini from self-merging PR #2081 (J6329) and self-approving Short PASS; waiting for independent Chief claude (resets 2026-12-18T04:41Z)"
         }
       ],
       "remaining_action": "Release 034 edit claim, record structured wait for independent Chief claude (04:41Z reset), and post recusal report",
@@ -585466,7 +585471,12 @@
       },
       "taskKeys": [
         "OWB:034"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "Separation of duties: recused gemini from self-merging PR #2081 (J6329) and self-approving Short PASS; waiting for independent Chief claude (resets 2026-12-18T04:41Z)",
+        "check_at": "2026-12-18T10:09:29+00:00"
+      }
     },
     {
       "id": "J6331",
