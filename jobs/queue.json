@@ -577388,9 +577388,14 @@
           "at": "2026-12-18T06:03Z",
           "by": "relay",
           "what": "condition verification queued: J6337"
+        },
+        {
+          "at": "2026-12-18T06:06Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-18T12:15:00Z"
         }
       ],
-      "remaining_action": "Resolve J6032 / PR1136 FIX: missing numbers and wrong dates compare equal; status conflict. Checker repair/rerun/publication required separately from J6243 before any commission.",
+      "remaining_action": "Await non-gemini Chief ruling on J6247 / HOS PR #1197 (Part 01 VO), live Flow UI pricing & ai_spend reconciliation, and separate Chief build commission",
       "due": "2026-12-21T18:00:00Z",
       "kind": "review",
       "plain": "Lining up the pictures for the Accidental Inventions film and its two Shorts with the finished narration",
@@ -577420,10 +577425,12 @@
         "note": "HOS PR #1189 (ff53a697): plan v02, 7 boards, shot list; parked for Chief build scope"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "J6243 v04 picture plan PASSED for planning (HOS PR #1193 merged dd0ef898; Chief readiness ruling PR #1200 merged; generation_authorized=false, cap=0 cr). Blocked before any picture spend on: (1) non-gemini Chief long-VO ruling on J6247 / HOS PR #1197 (post-J6246 PR #1194), (2) live Flow UI pricing confirmation (Omni 1.2 Flash 6s/8s, Nano Banana 2.1 16:9/9:16, Veo 3.1 Lite LP) & ai_spend reconciliation, and (3) separate Chief build commission.",
-        "check_at": "2026-12-18T07:03:00+00:00",
-        "recheck_task": "J6337"
+        "type": "input",
+        "condition": "J6243 v04 picture plan PASSED for planning (HOS PR #1193 merged dd0ef898; Chief readiness ruling PR #1200 merged; generation_authorized=false, cap=0 cr). Verified NOT MET at 2026-12-18T06:08Z (J6337): (1) non-gemini Chief long-VO ruling on J6247 / HOS PR #1197 still pending (PR #1197 OPEN, 0 comments; status.json stages.vo=doing, J6027 conditional VO PASS not in effect), (2) live Flow UI pricing confirmation (Omni 1.2 Flash 6s/8s, Nano Banana 2.1 16:9/9:16, Veo 3.1 Lite LP) & ai_spend reconciliation still pending (last posted Flow ledger entry 2026-12-14T11:32Z at 9,954 cr vs 17 Dec unposted 9,980 UI), and (3) no separate Chief build commission queued or posted.",
+        "check_at": "2026-12-18T12:15:00Z",
+        "last_recheck": "J6337",
+        "checked_at": "2026-12-18T06:06:26+00:00",
+        "checked_by": "gemini"
       }
     },
     {
