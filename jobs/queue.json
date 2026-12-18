@@ -586927,20 +586927,34 @@
           "at": "2026-12-18T08:50Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-18T08:50Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Trim Saturn's opening in Studio Editor, re-time chapters and captions, record it",
+      "remaining_action": "Inspecting ruling, captions, prior trim scripts, and reloading live Studio page for 55AEQwvs36g",
       "due": "2026-12-19T18:00:00Z",
       "kind": "studio",
       "plain": "Cutting a 13-second slow patch from the start of the live Saturn rings film, where 4 in 10 viewers left",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 6,
         "at": "2026-12-18T08:50Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Reload live Studio state & check exact timestamps",
+          "Trim Cut A in Studio Editor & save",
+          "Wait/check processing & update chapters/captions/end screen",
+          "Read back live state & verify",
+          "Record trim block, LEARNINGS.md & queue 7-day read",
+          "Commit, push & post thread report"
+        ]
+      },
+      "taskKeys": [
+        "OWB:021"
+      ]
     }
   ],
   "focus": [
