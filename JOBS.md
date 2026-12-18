@@ -108,6 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6308 | any | blocked | gemini | – | HOS:013 thumbs · chief · Packaging panel decision: HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) | J6304 |
 | J6319 | mini | open (after J6318) | – | – | 013 edit · for macbook-2 · review · HOS 013: independent review of cut v02 before Ben's watch |  |
 | J6322 | gemini | open | – | – | 023 sources · facts · WW2 023 Seabees: independent v05 claims re-clearance (P04 words, P29 live source, v05 picture cues) | J5288, J5784, ww2 PR #494 (b473d4d) |
+| J6323 | any | open (after J6322) | – | – | 023 script · chief · WW2 023 Seabees: Chief review and script-lock decision after J6322 v05 claims re-clearance | J5288, J5784, J6322, J5436, J6211 |
 
 Recently finished:
 

@@ -1,5 +1,5 @@
 {
-  "next_id": 6323,
+  "next_id": 6324,
   "jobs": [
     {
       "id": "J0001",
@@ -584689,6 +584689,35 @@
       "remaining_action": "Verify v05 P04 live against BB-6/BB-25, re-open P29 primary source live, audit v05 picture cues, and publish CLAIMS_CHECK_v05.md in a ww2 PR",
       "kind": "facts",
       "plain": "Re-check WW2 023 Seabees v05 changed P04 words, P29 live Navy source, and v05 picture cues"
+    },
+    {
+      "id": "J6323",
+      "title": "WW2 023 Seabees: Chief review and script-lock decision after J6322 v05 claims re-clearance",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "Elected Chief (non-producer: not `claudecode`, writer of `J5784` v05; if `gemini` authored `CLAIMS_CHECK_v05.md`, prefer `claude` or `codex` as Chief, or ensure strict separation from `v05` writer `claudecode` and avoid self-merging the review PR without independent verification) review and script-lock decision for **WW2:023 Seabees `v05`** (`02_Video-Projects/023_Seabees-111-Pacific-Airstrips-441-Piers`, `NARRATION_v05.txt` SHA-256 `5f1ac321df273c2e3595bb6e5b1f4649d259503abdf329561182e385a77b8654`) after the independent `v05` claims re-clearance PR lands. £0 spend.\n\n**Required Chief decisions:**\n1. **Claims re-clearance disposition:** Review `CLAIMS_CHECK_v05.md` PR (merge if clean; if `P29` still flags `NHHC-75` HTTP 404 with no live official primary replacement, rule whether to hold lock on `P29` or scope a narrow `P29` rewrite to figures backed by live-opened `BB-28`/`BB-6` + Thumb B reconciliation).\n2. **Open `REVISION_NOTES_v05.md` Chief calls:**\n   - **Archive share:** Rule on `59.3%` archive share (above Rule 1's `50%` floor, below the `66.7%` two-thirds aim after replacing mismatched photos with 5 clause-true maps/reconstructions) — accept `59.3%` or specify matched archive additions.\n   - **`P04` visual:** Rule on keeping the labelled Ben Moreell portrait across `P04` S1–S2 (`\"The 6th Battalion...\"` + `\"Seabee recruits...\"`, noting no 6th Battalion still is in the pool).\n   - **First-minute schematic margin:** Note `7.97 s` at `128 wpm` (`0.03 s` under Rule 1's `8 s` opening schematic cap; must re-verify against actual heard VO before edit).\n3. **Plan in force / packaging boundary (Ben, 16 Dec 2026; `ww2/studio/RULES.md` + `J5436` + `J6211`):**\n   - `WW2:023` targets January 2027 (after `019` P-38 Tue 29 Dec). Do **not** lock a final title or override FOH Plan Part Two (`J6211`, applying the winning hook formula from Thu 24 Dec readout `J5436` to six films starting 29 Dec) before `J5436` reads out. Either lock the verified body prose while keeping title/opening-hook packaging provisional for `J6211`, or defer full script/packaging lock until post-24 Dec readout.\n4. **Preserved holds:** Keep `6/6` lane/scorecard requirement, harvest eye-check requirement, and the hard **30 Dec 2026 ElevenLabs voice reset** restriction (`£0`, no VO spend before lock + 30 Dec reset). Update `J5288` and `023/status.json` accordingly.\n",
+      "ref": "J5288, J5784, J6322, J5436, J6211",
+      "film": "023",
+      "stage": "script",
+      "after": "J6322",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-18T02:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-18T02:01Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Review J6322 CLAIMS_CHECK_v05.md PR, rule on REVISION_NOTES_v05 open calls, and decide WW2 023 lock respecting J5436/J6211 and 30 Dec voice reset",
+      "kind": "chief",
+      "plain": "Review J6322 v05 claims re-clearance, rule on v05 archive share/P04 portrait, and decide WW2 023 script lock under FOH Plan Part Two"
     }
   ],
   "focus": [
