@@ -1,5 +1,5 @@
 {
-  "next_id": 6321,
+  "next_id": 6322,
   "jobs": [
     {
       "id": "J0001",
@@ -583655,6 +583655,11 @@
           "at": "2026-12-18T01:18Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-18T05:00:00Z"
+        },
+        {
+          "at": "2026-12-18T01:19Z",
+          "by": "relay",
+          "what": "condition verification queued: J6321"
         }
       ],
       "remaining_action": "Non-maker Chief (claude/codex/grok, not gemini) to check J6305/panel state and decide HOS 013 thumbs A/B/C (J6304, PR #1212)",
@@ -583677,7 +583682,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Strict separation of duties: gemini is the maker of J6304 (HOS PR #1212, branch gemini/J6304-hos013-thumbs) and J6308 explicitly states 'not gemini, the maker'. No verdict made, no DECISION.md written, HOS PR #1212 untouched. Panel state at 2026-12-18T01:18Z: only claudecode.md (J6306) is present in 05_Analytics/tests/panels/hos-013-darwin-thumbs/; J6307 (cursor) cancelled by claude; J6305 (codex) still open (Codex down on usage limit until Dec 21; 24 h panel fallback is 2026-12-18T21:06Z). Needs non-maker Chief (claude after 04:41Z reset, codex, or grok — not gemini) to decide whether to cancel J6305 or wait for 21:06Z and then rule on J6308 / HOS PR #1212.",
-        "check_at": "2026-12-18T05:00:00Z"
+        "check_at": "2026-12-18T02:19:18+00:00",
+        "recheck_task": "J6321"
       }
     },
     {
@@ -584568,6 +584574,37 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J6321",
+      "title": "Verify condition for J6308",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6308: Strict separation of duties: gemini is the maker of J6304 (HOS PR #1212, branch gemini/J6304-hos013-thumbs) and J6308 explicitly states 'not gemini, the maker'. No verdict made, no DECISION.md written, HOS PR #1212 untouched. Panel state at 2026-12-18T01:18Z: only claudecode.md (J6306) is present in 05_Analytics/tests/panels/hos-013-darwin-thumbs/; J6307 (cursor) cancelled by claude; J6305 (codex) still open (Codex down on usage limit until Dec 21; 24 h panel fallback is 2026-12-18T21:06Z). Needs non-maker Chief (claude after 04:41Z reset, codex, or grok — not gemini) to decide whether to cancel J6305 or wait for 21:06Z and then rule on J6308 / HOS PR #1212.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6308 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-18T01:19Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-18T01:19Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Non-maker Chief (claude/codex/grok, not gemini) to check J6305/panel state and decide HOS 013 thumbs A/B/C (J6304, PR #1212)",
+      "kind": "review",
+      "recheck_of": "J6308",
+      "due": "2026-12-18T02:19:18+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
