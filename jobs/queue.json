@@ -587309,16 +587309,21 @@
           "at": "2026-12-18T10:02Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J6352; checked ledger entries for T021 (OWB:031 G5uMANXHtNU), T054 (OWB:028 F-jImX5h7ws), T010 (OWB:029 vP1BbqZ_dnM)"
+        },
+        {
+          "at": "2026-12-18T10:09Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Read all 3 Studio A/B test reports (CDP 9223, read-only, screenshots saved in ~/_desk/jobs/J6352): T021 (G5uMANXHtNU) FINISHED 2-16 Dec NOT_ENOUGH_DATA (draw, Arm 1 COMPASS REVERSED retained); T054 (F-jImX5h7ws) FINISHED 29 Nov-13 Dec NOT_ENOUGH_DATA (draw, Arm 1 STAR VISITOR retained); T010 (vP1BbqZ_dnM) INITIALIZED/NOT_PUBLIC (Test hasn't started yet; video Private scheduled 30 Dec 2026 18:00Z; left armed)"
         }
       ],
-      "remaining_action": "Connect to Orbit Studio browser (CDP 9223) and read T021, T054, and T010 A/B test reports",
+      "remaining_action": "Update THUMB_LEDGER.json, film status notes, and run thumb_ledger.py verdict in a clean worktree",
       "due": "2026-12-20T18:00:00Z",
       "kind": "studio",
       "plain": "Writing down the results of three finished thumbnail tests on Orbit films",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-18T10:02Z",
+        "at": "2026-12-18T10:09Z",
         "by": "gemini",
         "plan": [
           "Read Studio A/B test reports",
@@ -587326,7 +587331,7 @@
           "Open PR with report and evidence",
           "Post studio thread summary"
         ],
-        "note": "Claimed J6352; checked ledger entries for T021 (OWB:031 G5uMANXHtNU), T054 (OWB:028 F-jImX5h7ws), T010 (OWB:029 vP1BbqZ_"
+        "note": "Read all 3 Studio A/B test reports (CDP 9223, read-only, screenshots saved in ~/_desk/jobs/J6352): T021 (G5uMANXHtNU) FI"
       },
       "taskKeys": [
         "OWB:028",
