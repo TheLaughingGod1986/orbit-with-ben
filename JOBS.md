@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6356 | mini | blocked | gemini | – | studio · History of Science Periodic Table long AL_-qlWko_g: 7-day post-trim readback (J6347) |  |
 | J6358 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6359 | mini | blocked | gemini | – | studio · Field Order History Higgins long FY9D-R2ORPo: post-swap 48h read (19-20 Dec PT) |  |
-| J6362 | mini | open (after J6361) | – | – | 137 thumbs · for gemini · review · `gemini-agy` · HOS 137: independent review of C v03 SAVED BY / MOULD thumbnail (not claudecode) | HOS PR #1216 |
+| J6362 | mini | claimed | gemini | 2026-12-18T14:59Z | 137 thumbs · for gemini · review · `gemini-agy` · HOS 137: independent review of C v03 SAVED BY / MOULD thumbnail (not claudecode) | HOS PR #1216 |
 
 Recently finished:
 
