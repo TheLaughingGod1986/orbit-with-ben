@@ -1,0 +1,194 @@
+{
+  "job": "J5735",
+  "film": "HOS:011",
+  "ruling_date_utc": "2026-12-18",
+  "elected_acting_chief": "gemini",
+  "producer": "claudecode",
+  "producer_pr": 1960,
+  "producer_head": "adac327094de57789124a6dbbceb1ef97c01b7d9",
+  "producer_pr_disposition": "NOT_MERGED (draft PR; 6 hardcoded local home-path references in evidence/derive_hashes_crops.py and evidence/mkmanifest.py)",
+  "prep_verdict": "ACCEPT_PREP_HOLD_COMMISSION",
+  "spend_authorized_credits": 0,
+  "spend_authorized_gbp": 0,
+  "future_batch_cap_credits": 20,
+  "all32_candidate_ceiling_check": {
+    "ceiling": 350,
+    "j5722_j5724_spent": 20,
+    "this_batch_proposed": 20,
+    "remaining_24_rows_v02_caps": 310,
+    "sum": 350
+  },
+  "v02_manifest_sha256": "fa1d4a7fb9d599071f546526628d8baf2ccbb319f71b578d57e094709e9bc680",
+  "j5718_decisions_ref": "jobs/reviews/J5718/STILL_DECISIONS.json",
+  "flow_hold_ref": "HOS jobs/reviews/J6224/DECISION.md (HOS PR #1181 merge 4fa28c69, PR #1183 merge 4358ed3f; COVERAGE_SOURCES empty)",
+  "rows": [
+    {
+      "row_id": "P3:10a",
+      "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5718_corrected_starts_v02/P3_10a_start_v02.png",
+      "accepted_sha256": "c50b5c4d55b88025d2820b05095efc0c8339f46c7d1aad83f92a241b3ec1f904",
+      "dimensions": [
+        1376,
+        768
+      ],
+      "crop_recipe": "PIL Image.crop((8, 1, 1368, 766)) -> 1360x765 exact 16:9; no resize, padding, or stretch",
+      "derived_crop_sha256": "323ef6a6a23217d4645703a1f225daf9b6cb39767244a02ba16d20f40f4854a2",
+      "derived_crop_dimensions": [
+        1360,
+        765
+      ],
+      "v02_timeline_s": [
+        263.97,
+        271.88
+      ],
+      "used_window_s": [
+        0.0,
+        7.91
+      ],
+      "used_duration_s": 7.91,
+      "minimum_native_frames_24fps": 190,
+      "camera": "pan-right",
+      "route": {
+        "tool": "Flow",
+        "mode": "Frames (start frame only, no end frame)",
+        "model": "Veo 3.1 - Lite",
+        "outputs": "x1",
+        "duration_ui": "8s",
+        "resolution": "720p",
+        "aspect": "16:9",
+        "lower_priority": false
+      },
+      "cap_credits": 5,
+      "takes_max": 1,
+      "prompt_proposed": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Daylight ship's cabin table: a leather mail pouch with a brass buckle lies beside two folded journals with plain leather covers and completely blank cream pages; grey Atlantic waves past a round brass porthole. No rolled charts, no maps, no scrolls, no drawings, diagrams, lines or marks on any paper; every page and cover is plain and empty. All paper, labels, books, bottles and documents blank and unlettered. Continuous natural motion from the supplied start frame. Camera: pan-right. Preserve the supplied composition and object identities throughout; no new objects or writing. Keep the hero subjects inside the frame. Continuous slow camera movement, no frozen frames.",
+      "prompt_proposed_sha256": "ff208abdb0313918c6c67ac5f7f5de2f238cfc90d63ae69af4f7252fc907825d",
+      "start_brief_sha256": "950776f488ec8d4d11c4b904d067245ecfd8c4923ceb6e4784f3750ea7a5a0eb",
+      "visual_inspection_read_file": "PASS (clean house 3D cartoon style, zero text/labels, hero objects clear of 8px/1-2px crop edges)"
+    },
+    {
+      "row_id": "P4:07a",
+      "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5718_corrected_starts_v02/P4_07a_start_v02.png",
+      "accepted_sha256": "2c558b3b6bb732a9e72a89b9915b32ab44632aa81d7a9f625a79377dfcbaacb3",
+      "dimensions": [
+        1376,
+        768
+      ],
+      "crop_recipe": "PIL Image.crop((8, 1, 1368, 766)) -> 1360x765 exact 16:9; no resize, padding, or stretch",
+      "derived_crop_sha256": "f605dfadeb401269b59be9bf000f6636af0c6afdca23abab76765c1deb97adbf",
+      "derived_crop_dimensions": [
+        1360,
+        765
+      ],
+      "v02_timeline_s": [
+        333.9,
+        339.25
+      ],
+      "used_window_s": [
+        0.0,
+        5.35
+      ],
+      "used_duration_s": 5.35,
+      "minimum_native_frames_24fps": 129,
+      "camera": "pan-right",
+      "route": {
+        "tool": "Flow",
+        "mode": "Frames (start frame only, no end frame)",
+        "model": "Veo 3.1 - Lite",
+        "outputs": "x1",
+        "duration_ui": "8s",
+        "resolution": "720p",
+        "aspect": "16:9",
+        "lower_priority": false
+      },
+      "cap_credits": 5,
+      "takes_max": 1,
+      "prompt_proposed": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Slow daylight pan over stacks of folded blank broadsheet newspapers and a pile of bound testimony on a dark mahogany table. The testimony is hand-sewn period books: thick leather-bound volumes with raised bands across the spine and plain tooled leather covers, plus a bundle of folded blank papers tied with a cloth ribbon. No spiral binding, no wire coils, no ring binders, no modern notebooks, no staples, no plastic. Every broadsheet and page completely blank: no columns, no headlines, no printed lines. All paper, labels, books, bottles and documents blank and unlettered. Continuous natural motion from the supplied start frame. Camera: pan-right. Preserve the supplied composition and object identities throughout; no new objects or writing. Keep the hero subjects inside the frame. Continuous slow camera movement, no frozen frames.",
+      "prompt_proposed_sha256": "1132368f044806b5ac0027bb162daa01d6e2bb5d11b21ee70852aba6c0a6537e",
+      "start_brief_sha256": "03c68b79290c231afe12671f1bb6392720bcf69c2c044b19348ebb1de575c604",
+      "visual_inspection_read_file": "PASS (clean house 3D cartoon style, zero text/labels, hero objects clear of 8px/1-2px crop edges)"
+    },
+    {
+      "row_id": "P4:07b",
+      "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5718_corrected_starts_v02/P4_07b_start_v02.png",
+      "accepted_sha256": "d90586a1d980bbceaff47de61234ef67e2bebe0c96960034c7e09a87c1a9b6f4",
+      "dimensions": [
+        1376,
+        768
+      ],
+      "crop_recipe": "PIL Image.crop((8, 1, 1368, 766)) -> 1360x765 exact 16:9; no resize, padding, or stretch",
+      "derived_crop_sha256": "bf0014c3204b574c1f3172aff219c9e695a762681ec0650f2d03851d4f4399da",
+      "derived_crop_dimensions": [
+        1360,
+        765
+      ],
+      "v02_timeline_s": [
+        339.25,
+        342.44
+      ],
+      "used_window_s": [
+        0.0,
+        3.19
+      ],
+      "used_duration_s": 3.19,
+      "minimum_native_frames_24fps": 77,
+      "camera": "pull-back",
+      "route": {
+        "tool": "Flow",
+        "mode": "Frames (start frame only, no end frame)",
+        "model": "Veo 3.1 - Lite",
+        "outputs": "x1",
+        "duration_ui": "8s",
+        "resolution": "720p",
+        "aspect": "16:9",
+        "lower_priority": false
+      },
+      "cap_credits": 5,
+      "takes_max": 1,
+      "prompt_proposed": "Stylised 3D animated historical scene, Pixar-meets-Arcane painterly lighting, rich period wood, brass and glass textures, no text, no letters, no numbers, no watermark, 16:9. Pull-back over a wooden gavel resting on its round sounding block beside an empty, flattened, worn leather drawstring purse and a few loose blank bills on a law-office table. Every sheet of paper is completely blank cream paper: no writing, no scribbles, no lines, no signatures, no seals, no ruled lines, no marks of any kind. All paper, labels, books, bottles and documents blank and unlettered. Continuous natural motion from the supplied start frame. Camera: pull-back. Preserve the supplied composition and object identities throughout; no new objects or writing. Keep the hero subjects inside the frame. Continuous slow camera movement, no frozen frames.",
+      "prompt_proposed_sha256": "0a9d9d1f8d4d3fe6bec8eeeda406519ad89a70ff38861aa1e584d1e434c5fbef",
+      "start_brief_sha256": "d1994c4f1942db2a4d8696a524fde2342d40c646bda1b9568524b1129b82e546",
+      "visual_inspection_read_file": "PASS (clean house 3D cartoon style, zero text/labels, hero objects clear of 8px/1-2px crop edges)"
+    },
+    {
+      "row_id": "P5:09a",
+      "nas_path": "/Volumes/data/studio-live/History Of Science/02_Video-Projects/011_Surgery-Before-Anaesthesia/04_Generated-Clips/J5718_corrected_starts_v02/P5_09a_start_v02.png",
+      "accepted_sha256": "1291d63baf9ba670c6b890e649b3a4dbe321343b8f1d9fb43476fbe192cdd8ce",
+      "dimensions": [
+        1376,
+        768
+      ],
+      "crop_recipe": "PIL Image.crop((8, 1, 1368, 766)) -> 1360x765 exact 16:9; no resize, padding, or stretch",
+      "derived_crop_sha256": "7d6135463ae286acce02c2c71223ab99583ad2d1b28c7e0bc230b38c83303e7d",
+      "derived_crop_dimensions": [
+        1360,
+        765
+      ],
+      "v02_timeline_s": [
+        451.8,
+        458.5
+      ],
+      "used_window_s": [
+        0.0,
+        6.7
+      ],
+      "used_duration_s": 6.7,
+      "minimum_native_frames_24fps": 161,
+      "camera": "push-in",
+      "route": {
+        "tool": "Flow",
+        "mode": "Frames (start frame only, no end frame)",
+        "model": "Veo 3.1 - Lite",
+        "outputs": "x1",
+        "duration_ui": "8s",
+        "resolution": "720p",
+        "aspect": "16:9",
+        "lower_priority": false
+      },
+      "cap_credits": 5,
+      "takes_max": 1,
+      "prompt_proposed": "Stylised 3D animated scene, Pixar-meets-Arcane painterly lighting, finished modern materials, no text, no letters, no numbers, no watermark, 16:9. Close warm-daylight shot of a present-day hospital anaesthesia workstation, recognisably a modern clinical machine, not antique: smooth white and pale-grey moulded housing with rounded corners and brushed-steel trim; on top, two modern vaporiser units side by side, compact upright blocks each with one large round control dial, colour-coded with one purple band and one yellow band; beside them a vertical flowmeter bank of exactly three tall clear glass tubes in a slim steel frame, each tube holding exactly one small float ball at a different height, with modern colour-coded control knobs below the tubes (green, blue, white). Exactly one visible float in each tube. No brass, no wooden bench, no Victorian jars, no glass jars; plain unmarked scales, no numbers, no screens, no emissive text. All paper, labels, books, bottles and documents blank and unlettered. Continuous natural motion from the supplied start frame. Camera: push-in. Preserve the supplied composition and object identities throughout; no new objects or writing. Keep the hero subjects inside the frame. Continuous slow camera movement, no frozen frames.",
+      "prompt_proposed_sha256": "53c5f4089adda0a913d4feb5be11bb04440cc1baf492934ea4a9ef4dcc2cbe0f",
+      "start_brief_sha256": "8b1c97bf95468d46befe372711047e750571c13f39ca69007fd08893d6212e60",
+      "visual_inspection_read_file": "PASS (clean house 3D cartoon style, zero text/labels, hero objects clear of 8px/1-2px crop edges)"
+    }
+  ]
+}
