@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6359 | mini | blocked | gemini | – | studio · Field Order History Higgins long FY9D-R2ORPo: post-swap 48h read (19-20 Dec PT) |  |
 | J6378 | mini | blocked | gemini | – | 064 upload · studio · OWB 064 Solar System Explained (7WOH8YGkPgU): 7-day read and T045 stalled-test checkpoint | J6225 |
 | J6381 | mini | blocked | gemini | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
-| J6382 | mini | open | – | – | 031 edit · for claudecode · review · Independent non-producer review of J6381: OWB 031 Short 4 (global_auroras v04, PR #2110) | J6381 / PR #2110 (e6ddbbe083) |
+| J6382 | mini | claimed | claudecode | 2026-12-18T22:36Z | 031 edit · for claudecode · review · Independent non-producer review of J6381: OWB 031 Short 4 (global_auroras v04, PR #2110) | J6381 / PR #2110 (e6ddbbe083) |
 
 Recently finished:
 
