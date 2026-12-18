@@ -590394,10 +590394,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
-      "by": "gemini",
-      "since": "2026-12-18T20:58Z",
-      "eta": "2026-12-18T22:58Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-18T20:56Z",
       "result": "",
@@ -590441,6 +590441,11 @@
           "at": "2026-12-18T21:07Z",
           "by": "gemini",
           "what": "step 4 of 6 done: Uploaded Q-6vXGaL5TA Private scheduled 2026-12-28T11:30Z with thumbnail set; Buffer deferred >7d"
+        },
+        {
+          "at": "2026-12-18T22:21Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Gemini out of usage; next in its chain: claudecode"
         }
       ],
       "remaining_action": "Checking API read-back, uploading en-GB captions if needed, and setting Related video + verifying cover/Altered content in Studio (CDP 9223) for Q-6vXGaL5TA",
@@ -590482,7 +590487,15 @@
       },
       "taskKeys": [
         "OWB:032"
-      ]
+      ],
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "claimed",
+        "by": "gemini"
+      },
+      "open_claim": true
     },
     {
       "id": "J6386",
