@@ -587034,6 +587034,11 @@
           "at": "2026-12-18T09:48Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Step 2 complete: set Cut A 0:06:00-0:26:00 (videoSegments 0-6041ms + 26039-540583ms, -19.998s / 480 frames), verified zero clipped words on waveform and Studio Editor preview jump (5.888s->26.043s), confirmed permanent Save at 2026-12-18T09:48:33Z (HTTP 200, processing in progress)."
+        },
+        {
+          "at": "2026-12-18T09:52Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Heartbeat at 09:52:27Z (~4m after save): Studio reports VIDEO_PROCESSING_STATUS_PROCESSING ('Video editing is in progress...'); re-checking in 3 minutes."
         }
       ],
       "remaining_action": "Waiting for Studio Editor processing of Cut A (0:06:00-0:26:00, -19.998s) to complete, then updating chapters and verifying captions/end screen",
@@ -587043,7 +587048,7 @@
       "progress": {
         "step": 2,
         "of": 5,
-        "at": "2026-12-18T09:48Z",
+        "at": "2026-12-18T09:52Z",
         "by": "gemini",
         "plan": [
           "Reload live Studio and verify exact Cut A timestamps",
@@ -587052,7 +587057,7 @@
           "Read back live state and record docs/learnings/desk post",
           "Queue 7-day post-trim readback"
         ],
-        "note": "Step 2 complete: set Cut A 0:06:00-0:26:00 (videoSegments 0-6041ms + 26039-540583ms, -19.998s / 480 frames), verified ze"
+        "note": "Heartbeat at 09:52:27Z (~4m after save): Studio reports VIDEO_PROCESSING_STATUS_PROCESSING ('Video editing is in progres"
       },
       "taskKeys": [
         "HOS:002"
