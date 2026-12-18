@@ -362092,6 +362092,11 @@
           "at": "2026-12-18T18:41Z",
           "by": "relay",
           "what": "condition verification queued: J6380"
+        },
+        {
+          "at": "2026-12-18T18:42Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-19T18:45:00Z"
         }
       ],
       "remaining_action": "Chief score decision: give Battle of the Bulge a 6/6 name or re-score, or shelve it",
@@ -362102,12 +362107,11 @@
       "not_before": "2026-12-03T18:00Z",
       "hold": {
         "type": "input",
-        "condition": "FOH 6/6 rule (Ben, 2-3 Dec): 016 Battle of the Bulge needs 6/6 by a recorded Chief score decision (rename or re-score) before any narration spend. Checked 17 Dec 18:36Z (J6297): still unmet. scorecard.py gives WW2:016 3/6 fail (search 229,158/mo, comp 54, busy 15.6/day + big). Scores commits since 16 Dec 12:00Z (d34239dd39, 802ac5b871) do not touch 016; WW2 git since then has no 016 rename/score commit (1fcadea RULES part two is the title-formula plan, not 016); no open 016 PR beyond J3830 claims check #201; studio thread has no 016 mention. Still to confirm at release: J3706 Pilot 2 7-day read + Rule-12 review, Rule 6 stranger read, NARRATION_v02 SHA 0f8afe81, live ElevenLabs balance for 18,492 chars plus retakes. Next: a Chief rename/re-score decision for 016 (6/6) or shelving decision.",
-        "check_at": "2026-12-18T19:41:02+00:00",
-        "last_recheck": "J6297",
-        "checked_at": "2026-12-17T18:34:46+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6380"
+        "condition": "FOH 6/6 rule (Ben, 2-3 Dec): 016 Battle of the Bulge needs 6/6 by a recorded Chief score decision (rename or re-score) before any narration spend. Checked 18 Dec 18:42Z (J6380): still unmet. scorecard.py gives WW2:016 3/6 fail (search 229,158/mo, comp 54, busy 15.6/day + big). 18 Dec score audit bb6b50f272 re-scored Hobart's and Atlantic Wall only, not 016; WW2 git since 17 Dec 18:00Z has no 016 rename/score commit; only open 016 PR is #201 (J3830 claims check); studio thread has no 016 mention. Still to confirm at release: J3706 Pilot 2 7-day read + Rule-12 review, Rule 6 stranger read, NARRATION_v02 SHA 0f8afe81, live ElevenLabs balance for 18,492 chars plus retakes. Next: a Chief rename/re-score decision for 016 (6/6) or shelving decision.",
+        "check_at": "2026-12-19T18:45:00Z",
+        "last_recheck": "J6380",
+        "checked_at": "2026-12-18T18:42:37+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
