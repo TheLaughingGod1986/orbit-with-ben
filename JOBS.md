@@ -107,6 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6319 | mini | open (after J6318) | – | – | 013 edit · for macbook-2 · review · HOS 013: independent review of cut v02 before Ben's watch |  |
 | J6336 | mini | claimed | claudecode | 2026-12-18T08:12Z | review · Verify condition for J5643 |  |
 | J6338 | any | open | – | – | review · Verify condition for J6262 |  |
+| J6339 | mini | open | – | – | review · Verify condition for J5924 |  |
 
 Recently finished:
 
