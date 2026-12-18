@@ -588797,10 +588797,10 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-18T15:10Z",
+      "eta": "2026-12-18T15:40Z",
       "created_by": "claude",
       "created_at": "2026-12-18T15:08Z",
       "result": "",
@@ -588809,13 +588809,26 @@
           "at": "2026-12-18T15:08Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-18T15:10Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Move the Uranus long's schedule to 27 Dec 18:00Z in Studio, read back, update records and Buffer",
       "due": "2026-12-19T18:00:00Z",
       "kind": "studio",
       "plain": "Moving the Uranus film's go-live from this Sunday to next Sunday, because a big channel just covered Uranus",
-      "urgent": 4
+      "urgent": 4,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-18T15:10Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
