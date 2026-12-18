@@ -584706,15 +584706,20 @@
           "at": "2026-12-18T02:08Z",
           "by": "gemini",
           "what": "step 3 of 5 done: P04 VERIFIED live (BB-6, BB-25 HTTP 200); P29 VERIFIED live (NHHC-75 HTTP 200 & NHHC-WWII HTTP 200 with browser UA; reproduced awselb 404 with bare curl UA); BB-20 HTTP 200 verified"
+        },
+        {
+          "at": "2026-12-18T02:09Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Completed v05 cue/caption/record audit: all J5783 P4-PIC-1..9 and C1..C4 resolved, 78/78 shots verified, 32/32 spoken paragraphs VERIFIED live; verdict PASS for J6323"
         }
       ],
-      "remaining_action": "Auditing all v05 picture cues, captions, J5783 P4-PIC-1..9, C1..C4, and record consistency",
+      "remaining_action": "Writing CLAIMS_CHECK_v05.md in a clean ww2 worktree and opening ww2 PR",
       "kind": "facts",
       "plain": "Re-check WW2 023 Seabees v05 changed P04 words, P29 live Navy source, and v05 picture cues",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-18T02:08Z",
+        "at": "2026-12-18T02:09Z",
         "by": "gemini",
         "plan": [
           "Verify v05 hashes & diff",
@@ -584723,7 +584728,7 @@
           "Audit v05 picture cues, captions & records",
           "Write CLAIMS_CHECK_v05.md & open ww2 PR"
         ],
-        "note": "P04 VERIFIED live (BB-6, BB-25 HTTP 200); P29 VERIFIED live (NHHC-75 HTTP 200 & NHHC-WWII HTTP 200 with browser UA; repr"
+        "note": "Completed v05 cue/caption/record audit: all J5783 P4-PIC-1..9 and C1..C4 resolved, 78/78 shots verified, 32/32 spoken pa"
       },
       "taskKeys": [
         "WW2:023"
