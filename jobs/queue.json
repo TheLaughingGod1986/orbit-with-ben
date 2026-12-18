@@ -1,5 +1,5 @@
 {
-  "next_id": 6344,
+  "next_id": 6345,
   "jobs": [
     {
       "id": "J0001",
@@ -586738,6 +586738,38 @@
       "taskKeys": [
         "WW2:018"
       ]
+    },
+    {
+      "id": "J6344",
+      "title": "J5739: independent non-producer review of OWB PR #2086 (FOH 015 14-16 Dec read & Rule 8)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Independent non-producer advisory review of OWB PR #2086 (`gemini/J5739-foh-015-14-16-dec`, exact head `f96b87746bfec7e1a07129b78a54317eac8e7ebe`, base `main`, owner-authored non-fork) produced by `gemini` on `J5739`.\n\nContext: `gemini` is both the producer of OWB PR #2086 and currently acting Chief while `claude` is out until `2026-12-18T09:41:00Z` (per `claude-heartbeat`) and `codex` is out of weekly usage until 21 Dec. `gemini` has recused from self-reviewing or self-merging PR #2086 and delegated this independent non-producer review to `claudecode` (different model family, did not produce PR #2086 or PR #2043).\n\nScope (advisory review only — read-only on YouTube, £0 spend, zero live edits, NO merge authority, NO film PASS, NO changes to unrelated holds):\n1. Verify PR #2086 integrity at exact head `f96b87746bfec7e1a07129b78a54317eac8e7ebe` (base `main`, owner non-fork, 12 files all inside `jobs/reviews/J5739/`). Note that GitHub `statusCheckRollup` was empty (`[]`); run `scripts/test_no_private_network.py` and `scripts/test_email_ratchet.py` locally against the PR tree and confirm whether any repo check is missing or failing.\n2. Visually inspect all 10 cropped PNG screenshots in `jobs/reviews/J5739/` (`studio_2026-12-14_12-16_*.png` and `studio_2026-12-18_*.png`) for:\n   - zero personal identity, email, or account avatar exposed;\n   - exact numerical agreement with `jobs/reviews/J5739/EVIDENCE_2026-12-14_2026-12-16.md` and `jobs/reviews/J5739/studio_read_FY9D-R2ORPo_2026-12-14_2026-12-16.json` (`201` impr, `1.0%` CTR, `10` views, `1.3` h, `10:32` AVD / `47.1%`; Suggested `181` @ `1.1%` / `8` views / `1.3` h across `44` external WW2 naval videos; `15–16 Dec` `135` impr @ `0%`; Browse `16` @ `0%`; Search `4` @ `0%` / `0` terms).\n3. Verify rule & historical-record hygiene:\n   - strict completed `14–16 Dec 2026 Pacific` window isolation (not relabeled `48h`/`7d`, never pushed through `field-order-studio-import.ts`, `Since published` context cleanly quarantined);\n   - historical `5–11 Dec` 7d import (`channels/ww2/05_Analytics/studio_read.json`, `J5726`) and PR #2043 `12–13 Dec` files untouched;\n   - suppressed/provisional `newViewers` and `returningViewers` stored `null` (and `5–11 Dec` recheck still dashes);\n   - vidIQ US top-50 rank honestly recorded `unknown` (`null`), never inferred from traffic.\n4. Independently evaluate the Rule 8 options for FOH 015 (`FY9D-R2ORPo`, *Higgins Boat: How 23,000 Plywood Hulls Made D-Day*) against `ww2/studio/RULES.md` (including Ben's 16 Dec breakout plan, `J5380` 19 Dec, `J5436` 24 Dec, `J5726`, `J5727`, and `J6343` — noting 015 Higgins Boat is NOT one of the three December breakout test films):\n   - compare authorizing ONE separately scoped single-variable thumbnail swap (thumbnail only, keep title unchanged, direct single thumbnail, no 3-arm Test & Compare: Option 1 build bright daylight exterior `LoC fsa.8b04645` challenger vs Option 2 existing NAS Arm B `PLYWOOD HULL` steel-ramp caveat) against setting an explicit Chief `date` hold to `2026-12-20T08:00:00Z`.\n5. Publish a durable review record `jobs/reviews/<this-job-id>/REVIEW.md` with an explicit `KEEP` or `FIX` verdict against exact head `f96b87746bfec7e1a07129b78a54317eac8e7ebe` and a clear Rule 8 recommendation for the non-producer Chief decision job. Open a clean main-based PR under the studio role identity (`acct-...@example.invalid`) or commit as instructed by repo rules, and mark this review job `done` with the PR/commit reference. Do NOT merge PR #2086 or close `J5739`.\n",
+      "ref": "",
+      "film": "015",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-18T08:18Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-18T08:18Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Independently review OWB PR #2086 (f96b87746b) privacy, numbers, screenshots, and Rule 8 recommendation; publish KEEP/FIX REVIEW.md",
+      "due": "2026-12-18T09:35:00Z",
+      "for": "claudecode",
+      "kind": "review",
+      "model": "mini-claude-opus-5-5",
+      "plain": "Double-check the Higgins Boat 14-16 December traffic figures and thumbnail recommendation independently"
     }
   ],
   "focus": [
