@@ -585897,9 +585897,14 @@
           "at": "2026-12-18T06:03Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-18T06:04Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done: Starting J6337 condition verification for J6232 (HOS:137)"
         }
       ],
-      "remaining_action": "Verify readiness: Resolve J6032 / PR1136 FIX: missing numbers and wrong dates compare equal; status conflict. Checker repair/rerun/publication required separately from J6243 before",
+      "remaining_action": "Inspect J6232 wait conditions, HOS 137 PRs (#1193-#1201+) and Chief rulings",
       "kind": "review",
       "recheck_of": "J6232",
       "due": "2026-12-18T07:03:00+00:00",
@@ -585907,11 +585912,18 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-18T06:03Z",
+        "at": "2026-12-18T06:04Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J6232 wait conditions and HOS 137 VO/PR rulings",
+          "Verify Flow UI pricing, ai_spend reconciliation and build commission status",
+          "Update J6232 wait or reopen state, finish J6337 and report"
+        ],
+        "note": "Starting J6337 condition verification for J6232 (HOS:137)"
+      },
+      "taskKeys": [
+        "HOS:137"
+      ]
     },
     {
       "id": "J6338",
