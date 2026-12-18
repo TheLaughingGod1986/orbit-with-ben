@@ -105,10 +105,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6305 | mini | open | – | – | HOS:013 thumbs · for codex · review · Packaging panel (codex): HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) | J6304 |
 | J6308 | any | blocked | gemini | – | HOS:013 thumbs · chief · Packaging panel decision: HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) | J6304 |
 | J6319 | mini | open (after J6318) | – | – | 013 edit · for macbook-2 · review · HOS 013: independent review of cut v02 before Ben's watch |  |
-| J6335 | mini | claimed | claudecode | 2026-12-18T06:57Z | review · Verify condition for J5678 |  |
 
 Recently finished:
 
+- J6335 done: Verify condition for J5678 (done)
 - J6334 done: Verify condition for J6308 (J6308 condition still unmet at 04:53Z (J6305 codex seat open, only claudecode.md, no DECISION.md, HOS PR #1212 OPEN); hold re-recorded with --recheck J6334, next check 2026-12-18T21:10Z (after 24 h panel fallback). Chief can cancel J6305 and rule sooner.)
 - J6333 done: OWB 034 Pluto Short 5 v05: stage for Ben's watch (Staged 034_short05_pluto_reclassify_v05.mp4 (sha256 8533f8afc5b3516e26f13004e681de6b8d1eb97da959fff3bbe3120b25f507a8, 39,962,471 bytes) to OWB UAT/034_short05_pluto_reclassify_v05.mp4 and R2 watch store (owb-034-v05-636341cf27673035e0ac, ETag/MD5 c64306525b7d130dd86a49437e79fa39); armed awaits_ben (due 2026-12-21 18:00 London); verified OWB:ASK:J6333 in Needs your review with 302->200 Play link and board_check ok:true. J4931 stays held. GBP 0.)
 - J6332 done: Verify condition for J6330 (Condition verified met: Claude (elected Chief, independent of the producers gemini and claudecode) merged PR #2081 (head 273ee68b50, on main) and closed J6330 as done at 04:44Z with a Short PASS on 034_short05_pluto_reclassify_v05.mp4 sha 8533f8af (jobs/reviews/J6330/CHIEF_DECISION.md). J6330 is already closed, so there is no hold to reopen or recheck. Routing to Ben's watch is queued as J6333.)
@@ -118,4 +118,3 @@ Recently finished:
 - J6328 done: Verify condition for J6046 (NOT MET: J6046 kept blocked; wait recorded with --recheck J6328 (last_recheck set), next check 2026-12-18T10:00Z. Since J6231 no queue job commissions a P3:08b successor/proof-source observation; HOS merges (J6224 PR1183 disabled v06, J6058 FIX PR1143, J6252 graphics) give no attributable output or image acceptance. J6115 STOP, J6044/J5924 and all holds preserved. Read-only, £0.)
 - J6327 done: Pluto Short 5: Chief decision on v05 render-unlock merge, registry enrolment and J5302 render release (Acting Chief (Gemini) ACCEPT: merged PR #2077 (781e8143f2), PR #2078 (a24a6c5318), and PR #2079 (c1b93751ab, enrolled 034_short05_pluto_reclassify_v05 in studio/terminal_loop_durations.json sha 9d8932c5...0f53; 64/64 test_terminal_loop.py OK + live source_preflight eligible_cut=7); reopened J5302 strictly for step-3 v05 render + unmodified gates + separate independent media review; 034 edit held blocked pending Short 5 PASS; £0 spend; J4931 held; report posted #7829234042)
 - J6326 done: Pluto Short 5: independent review of v05 render-unlock PR and exact-cut enrolment candidate (done)
-- J6325 done: Pluto Short 5: v05 render-unlock path and metadata cleanup (fail-closed until enrolled) (done)
