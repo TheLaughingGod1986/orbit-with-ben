@@ -585623,20 +585623,32 @@
           "at": "2026-12-18T04:44Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-18T04:49Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Copy the passed Pluto Short 5 v05 to OWB UAT and the watch store, then set Ben's watch card",
+      "remaining_action": "Locating source mp4, verifying sha256, and checking OWB UAT and watch store conventions",
       "due": "2026-12-19T12:00:00Z",
       "kind": "studio",
       "plain": "Putting the finished Pluto Short in front of Ben to watch",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-18T04:44Z",
+        "of": 4,
+        "at": "2026-12-18T04:49Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify source file & staging paths",
+          "Copy & re-hash to OWB UAT and watch store",
+          "Set awaits & verify Play link on board",
+          "Post report to studio thread"
+        ]
+      },
+      "taskKeys": [
+        "OWB:034"
+      ]
     }
   ],
   "focus": [
