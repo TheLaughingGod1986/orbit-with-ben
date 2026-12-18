@@ -587477,9 +587477,14 @@
           "at": "2026-12-18T10:13Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-18T10:15Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J6354 as worker (Chief: claude); inspecting v05 assets and live channel state"
         }
       ],
-      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "remaining_action": "Verify v05 master/cover hashes, gates, live parent jaAIgi5WuSM, and 2026-12-23T11:30Z slot",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -587503,12 +587508,21 @@
       },
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-18T10:13Z",
+        "of": 5,
+        "at": "2026-12-18T10:15Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify v05 master, cover, gates, live parent and slot",
+          "Build and validate listing package PR",
+          "Upload Private scheduled 2026-12-23T11:30Z once",
+          "Studio finish (cover, Related, Altered, en-GB captions) and read-back",
+          "Update UPLOADS/library/status on PR and park for Chief merge"
+        ],
+        "note": "Claimed J6354 as worker (Chief: claude); inspecting v05 assets and live channel state"
+      },
+      "taskKeys": [
+        "OWB:034"
+      ]
     },
     {
       "id": "J6355",
