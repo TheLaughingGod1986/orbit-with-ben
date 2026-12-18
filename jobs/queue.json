@@ -536382,10 +536382,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 25,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-18T07:37Z",
+      "eta": "2026-12-18T08:02Z",
       "created_by": "codex",
       "created_at": "2026-12-13T08:02Z",
       "result": "",
@@ -536484,6 +536484,11 @@
           "at": "2026-12-18T07:35Z",
           "by": "relay",
           "what": "reopened: its start time 2026-12-18T07:30:00Z has come (release-at-time hold)"
+        },
+        {
+          "at": "2026-12-18T07:37Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Parked for Chief review and merge of OWB PR #2043 and Rule 8 decision handoff",
@@ -536491,7 +536496,15 @@
       "plain": "Check whether new viewers are finding and watching the Higgins Boat film",
       "taskKeys": [
         "WW2:015"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-18T07:37Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J5740",
