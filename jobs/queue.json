@@ -588351,13 +588351,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-18T12:26Z",
-      "eta": "2026-12-18T14:26Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-18T12:20Z",
-      "result": "",
+      "result": "NOT MET: J6044 kept blocked; wait recorded with --recheck J6363 (last_recheck set), next check 2026-12-18T19:00Z. Since J6301 no queue job commissions a P3:08b successor and no HOS PR/merge touches P3:08b (HOS main to 47fcf679; HOS 011 air moved to 11 Feb 2027 provisional by Chief claude). J6160 adapter still blocked; J6115 STOP, J5924 and all holds preserved. Read-only, 0 spend.",
       "history": [
         {
           "at": "2026-12-18T12:20Z",
@@ -588388,6 +588388,11 @@
           "at": "2026-12-18T12:27Z",
           "by": "claudecode",
           "what": "step 3 of 3 done: wait recorded on J6044 (last_recheck J6363, next check 19:00Z)"
+        },
+        {
+          "at": "2026-12-18T12:27Z",
+          "by": "claudecode",
+          "what": "done: NOT MET: J6044 kept blocked; wait recorded with --recheck J6363 (last_recheck set), next check 2026-12-18T19:00Z. Since J6301 no queue job commissions a P3:08b successor and no HOS PR/merge touches P3:08b (HOS main to 47fcf679; HOS 011 air moved to 11 Feb 2027 provisional by Chief claude). J6160 adapter still blocked; J6115 STOP, J5924 and all holds preserved. Read-only, 0 spend."
         }
       ],
       "remaining_action": "Record the unmet condition on the anaesthesia film's still and close this check",
