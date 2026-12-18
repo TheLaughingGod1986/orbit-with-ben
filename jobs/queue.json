@@ -1,5 +1,5 @@
 {
-  "next_id": 6322,
+  "next_id": 6323,
   "jobs": [
     {
       "id": "J0001",
@@ -584660,6 +584660,35 @@
           "Record recheck"
         ]
       }
+    },
+    {
+      "id": "J6322",
+      "title": "WW2 023 Seabees: independent v05 claims re-clearance (P04 words, P29 live source, v05 picture cues)",
+      "needs": "gemini",
+      "repo": "ww2",
+      "body": "Independent non-producer (`not claudecode`, writer of `J5784` v05) claims and picture-cue re-clearance of **WW2:023 Seabees** (`02_Video-Projects/023_Seabees-111-Pacific-Airstrips-441-Piers`) at `v05` (`ww2` main `9dd735cd95bc959d729300ce5afff5d06c4cc038`, PR `#494` `b473d4d`). £0 spend. No narration rewrites, no VO, no script lock, no YouTube/Studio changes.\n\n**Pinned immutable inputs to verify first:**\n- `01_Script/NARRATION_v05.txt`: SHA-256 `5f1ac321df273c2e3595bb6e5b1f4649d259503abdf329561182e385a77b8654` (`32` paragraphs, `1,222` words). Confirm only `P04` changed vs `NARRATION_v04.txt` (`ac2f1a58...`) and all `31` other paragraphs remain byte-identical to `v04`.\n- `01_Script/SCRIPT.md` (`18882d4c...`), `01_Script/SOURCES.md` (`5f271838...`), `01_Script/REVISION_NOTES_v05.md`, `03_Picture/PICTURE_PLAN_v05.md` (`b01b92cd...`), `03_Picture/V05_TIMING_AUDIT.json` (`b916a4cd...`), `03_Picture/ARCHIVE_PROVENANCE.md`.\n\n**Checks to run (via Gemini / `agy`, opening primary URLs live):**\n1. **Changed `P04` spoken words:** Open `BB-6` and `BB-25` live and verify `v05` `P04` (*\"The 6th Battalion were the first Seabees to combine fighting and building in combat. Seabee recruits came from about sixty construction trades. The day after the battalion landed, a detail took over the airfield, and through shelling and bombing, Seabees kept Henderson Field in service.\"*). Confirm the `J5783` `PARTLY` issues (Number One Field implied unit attribution and recruiting/landing subject splice) are cleanly resolved.\n2. **`P29` live primary source re-open (`111` major airstrips across the Pacific; `441` piers):** Attempt to open `NHHC-75` (`https://www.history.navy.mil/browse-by-topic/wars-conflicts-and-operations/world-war-ii/1942/building/Seabees-at-75.html`) live. If `history.navy.mil` still returns HTTP 404 or is unreachable, check whether another official live primary U.S. Navy / NHHC / NARA page verifies both exact totals (`111` Pacific major airstrips, `441` piers); if no official primary source can be opened live, mark `P29` **FLAG (live source unreachable)** honestly — never pretend verification. Note any impact on Thumb B (`111 AIRSTRIPS`).\n3. **`v05` picture-cue, caption and record audit:** Verify `PICTURE_PLAN_v05.md`, `V05_TIMING_AUDIT.json`, `SOURCES.md` v05 addendum (`BB-20`), and `ARCHIVE_PROVENANCE.md` cleanly resolve all `J5783` items (`P4-PIC-1` through `P4-PIC-9`, `C1`–`C4`) and confirm `SCRIPT.md` matches `NARRATION_v05.txt` 1:1.\n\n**Deliverable:**\n- Write `02_Video-Projects/023_Seabees-111-Pacific-Airstrips-441-Piers/01_Script/CLAIMS_CHECK_v05.md` with explicit verdict (`PASS` or `FIX`, keeping spoken truth, live source availability, and visual/cue alignment strictly separated) and live HTTP log in a clean `ww2` PR (no media, no local home paths). Do not rewrite narration or lock the script; hand off to the dependent Chief decision job.\n",
+      "ref": "J5288, J5784, ww2 PR #494 (b473d4d)",
+      "film": "023",
+      "stage": "sources",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-18T02:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-18T02:01Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify v05 P04 live against BB-6/BB-25, re-open P29 primary source live, audit v05 picture cues, and publish CLAIMS_CHECK_v05.md in a ww2 PR",
+      "kind": "facts",
+      "plain": "Re-check WW2 023 Seabees v05 changed P04 words, P29 live Navy source, and v05 picture cues"
     }
   ],
   "focus": [
