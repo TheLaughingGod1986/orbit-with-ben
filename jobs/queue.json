@@ -588726,15 +588726,20 @@
           "at": "2026-12-18T14:24Z",
           "by": "claudecode",
           "what": "step 1 of 5 done: v04 builder written (~/_desk/J6365/v04/_assemble_033_short4_v04.py): native tall canyon graphic 12.42-15.60, title out 12.35, no second overlay, flood-fill exterior stars only, 8 body shots all <=3.70 s; render running in tmux J6366-render"
+        },
+        {
+          "at": "2026-12-18T14:28Z",
+          "by": "claudecode",
+          "what": "step 1 of 5 done: render 1: sfx, music, thumbs PASS; open FAIL (frame-0 diff 1.31<1.50), polish FAIL M01 flat band, M05 bar edge seam, M06 push jitter 0.454. Fixed (bigger linear M01 push, soft bar edges, M06 pure zoom); render 2 in tmux J6366-render2, log ~/_desk/logs/J6366-render2.log, .done ~/_desk/logs/J6366-render2.done"
         }
       ],
-      "remaining_action": "Render v04, then run the 7 gates and look at the frames",
+      "remaining_action": "Render v04 again and run the 7 gates",
       "kind": "assembly",
       "plain": "Rebuild OWB 033 Short 4 (Miranda cliff) v04 to fix J6365 Chief review defects",
       "progress": {
         "step": 1,
         "of": 5,
-        "at": "2026-12-18T14:24Z",
+        "at": "2026-12-18T14:28Z",
         "by": "claudecode",
         "plan": [
           "Write v04 builder",
@@ -588743,7 +588748,7 @@
           "Open PR and post on thread",
           "Park for Chief"
         ],
-        "note": "v04 builder written (~/_desk/J6365/v04/_assemble_033_short4_v04.py): native tall canyon graphic 12.42-15.60, title out 1"
+        "note": "render 1: sfx, music, thumbs PASS; open FAIL (frame-0 diff 1.31<1.50), polish FAIL M01 flat band, M05 bar edge seam, M06"
       },
       "taskKeys": [
         "OWB:033"
