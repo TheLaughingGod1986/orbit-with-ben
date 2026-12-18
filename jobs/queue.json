@@ -588707,19 +588707,32 @@
           "at": "2026-12-18T14:16Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-18T14:17Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Rebuild 033_short04_miranda_cliff_v04 fixing M05 9:16 graphic, shadow-key bleed, M07 <=3.9s and builder hygiene, pass all 7 gates, open PR, park for Chief Short PASS",
+      "remaining_action": "Write the v04 Miranda Short builder with the native tall canyon graphic and clean shadow grading",
       "kind": "assembly",
       "plain": "Rebuild OWB 033 Short 4 (Miranda cliff) v04 to fix J6365 Chief review defects",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-18T14:16Z",
+        "of": 5,
+        "at": "2026-12-18T14:17Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Write v04 builder",
+          "Render v04",
+          "Run the 7 gates and look at frames",
+          "Open PR and post on thread",
+          "Park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "OWB:033"
+      ]
     }
   ],
   "focus": [
