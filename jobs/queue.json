@@ -589083,19 +589083,28 @@
           "at": "2026-12-18T16:01Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-18T16:01Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Independently review OWB PR #2101 (dd01ff9b17), run unit tests, and park for non-gemini Chief merge",
+      "remaining_action": "reading the PR #2101 diff",
       "for": "claudecode",
       "kind": "review",
       "plain": "Review the fix that stops false daily Buffer alarms and repeated alarm messages on the studio thread",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-18T16:01Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read diff + CI + identity",
+          "Run listed tests",
+          "Write review note PR",
+          "Park for Chief"
+        ]
       }
     }
   ],
