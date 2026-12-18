@@ -512418,13 +512418,13 @@
       "stage": "topic",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-18T06:05Z",
-      "eta": "2026-12-18T08:05Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-11T06:03Z",
-      "result": "",
+      "result": "Waiting for: Direct vidIQ topMarkets (top 3) and usMonthly for 'atlantic wall' are recorded in orbit-with-ben 05_Analytics/scorecard/scores.json under WW2:idea-atlanticwall (a Chief re-score or a Chief-authorised vidIQ keyword_research call). On 18 Dec 06:06Z the entry still had only the 1 Dec score and no topMarkets/usMonthly; no vidIQ MCP on the Mini and no rule allows credits for this job. Lane (GREEN) and hook (CLEAR, 0) parts are done in WW2 PR #511.",
       "history": [
         {
           "at": "2026-12-11T06:03Z",
@@ -512480,9 +512480,19 @@
           "at": "2026-12-18T06:09Z",
           "by": "claudecode",
           "what": "step 4 of 5 done: WW2 PR #511 open (LANE_REFRESH_J5476.md + Gemini cross-check): lane GREEN, hook CLEAR (0), markets still missing."
+        },
+        {
+          "at": "2026-12-18T06:09Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: Direct vidIQ topMarkets (top 3) and usMonthly for 'atlantic wall' are recorded in orbit-with-ben 05_Analytics/scorecard/scores.json under WW2:idea-atlanticwall (a Chief re-score or a Chief-authorised vidIQ keyword_research call). On 18 Dec 06:06Z the entry still had only the 1 Dec score and no topMarkets/usMonthly; no vidIQ MCP on the Mini and no rule allows credits for this job. Lane (GREEN) and hook (CLEAR, 0) parts are done in WW2 PR #511."
+        },
+        {
+          "at": "2026-12-18T06:09Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-19T06:00:00Z"
         }
       ],
-      "remaining_action": "Waiting for direct vidIQ topMarkets/usMonthly for 'atlantic wall'",
+      "remaining_action": "Read topMarkets/usMonthly from scores.json and add them to LANE_REFRESH_J5476.md",
       "kind": "facts",
       "plain": "Re-check competing Atlantic Wall videos and audience countries once the big-channel window ends",
       "taskKeys": [
@@ -512501,6 +512511,11 @@
           "WW2 PR + report"
         ],
         "note": "WW2 PR #511 open (LANE_REFRESH_J5476.md + Gemini cross-check): lane GREEN, hook CLEAR (0), markets still missing."
+      },
+      "hold": {
+        "type": "input",
+        "condition": "Direct vidIQ topMarkets (top 3) and usMonthly for 'atlantic wall' are recorded in orbit-with-ben 05_Analytics/scorecard/scores.json under WW2:idea-atlanticwall (a Chief re-score or a Chief-authorised vidIQ keyword_research call). On 18 Dec 06:06Z the entry still had only the 1 Dec score and no topMarkets/usMonthly; no vidIQ MCP on the Mini and no rule allows credits for this job. Lane (GREEN) and hook (CLEAR, 0) parts are done in WW2 PR #511.",
+        "check_at": "2026-12-19T06:00:00Z"
       }
     },
     {
