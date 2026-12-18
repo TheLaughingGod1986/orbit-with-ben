@@ -585650,23 +585650,29 @@
           "at": "2026-12-18T04:49Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-18T04:51Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Verified NAS master sha256 8533f8afc5b3516e26f13004e681de6b8d1eb97da959fff3bbe3120b25f507a8 (39,962,471 bytes) and staging conventions"
         }
       ],
-      "remaining_action": "Locating source mp4, verifying sha256, and checking OWB UAT and watch store conventions",
+      "remaining_action": "Copying 034_short05_pluto_reclassify_v05.mp4 to OWB UAT iCloud folder and verifying SHA-256",
       "due": "2026-12-19T12:00:00Z",
       "kind": "studio",
       "plain": "Putting the finished Pluto Short in front of Ben to watch",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-18T04:49Z",
+        "at": "2026-12-18T04:51Z",
         "by": "gemini",
         "plan": [
           "Verify source file & staging paths",
           "Copy & re-hash to OWB UAT and watch store",
           "Set awaits & verify Play link on board",
           "Post report to studio thread"
-        ]
+        ],
+        "note": "Verified NAS master sha256 8533f8afc5b3516e26f13004e681de6b8d1eb97da959fff3bbe3120b25f507a8 (39,962,471 bytes) and stagi"
       },
       "taskKeys": [
         "OWB:034"
