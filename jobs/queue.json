@@ -585706,10 +585706,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-18T04:52Z",
+      "eta": "2026-12-18T06:52Z",
       "created_by": "relay",
       "created_at": "2026-12-18T04:49Z",
       "result": "",
@@ -585718,13 +585718,26 @@
           "at": "2026-12-18T04:49Z",
           "by": "relay",
           "what": "added"
+        },
+        {
+          "at": "2026-12-18T04:52Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Verify readiness: Non-maker Chief (claude/codex/grok, not gemini) to check J6305/panel state and decide HOS 013 thumbs A/B/C (J6304, PR #1212)",
       "kind": "review",
       "recheck_of": "J6308",
       "due": "2026-12-18T05:49:44+00:00",
-      "due_kind": "condition-verification"
+      "due_kind": "condition-verification",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-18T04:52Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
