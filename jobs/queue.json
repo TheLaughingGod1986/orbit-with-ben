@@ -1,5 +1,5 @@
 {
-  "next_id": 6352,
+  "next_id": 6353,
   "jobs": [
     {
       "id": "J0001",
@@ -587121,6 +587121,36 @@
       "due": "2026-12-20T12:00:00Z",
       "kind": "studio",
       "plain": "Putting the new thumbnail on the live Higgins Boat film and checking it took"
+    },
+    {
+      "id": "J6352",
+      "title": "Orbit: read back three finished thumbnail tests (T021 Magnetic Field, T054 Star Enters, T010) and record them in the ledger",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "**Why:** the 18 Dec channel audit (`05_Analytics/CHANNEL_AUDIT_2026-12-18.md`) found three thumbnail tests still marked running in `05_Analytics/tests/THUMB_LEDGER.json`, although Studio tests end after two weeks:\n- **T021**, `G5uMANXHtNU`: went public 2 Dec, so it ended about 16 Dec.\n- **T054**, `F-jImX5h7ws`: went public 29 Nov, so it ended about 13 Dec.\n- **T010**, `vP1BbqZ_dnM`: armed 25 Oct.\n\n**Steps (Orbit Studio browser, reuse the tab; read-only on YouTube):**\n1. For each video, reload its Studio page and open the A/B test report. Record the state, the run dates, the watch-time share per arm and the winner or \"not enough impressions\". Save a screenshot of each report.\n2. Record each one with `python3 scripts/thumb_ledger.py result <id> --wt-a … --wt-b …` (plus CTR and impressions where Studio shows them), then run `python3 scripts/thumb_ledger.py verdict` and paste the result.\n3. **If a test is somehow still running, leave it.** Never press Continue on \"Run a new test\", never end a test, and never change a thumbnail in this job.\n4. Commit through the normal route and post one line on the studio thread.\n\n£0. No live change.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-18T09:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-18T09:01Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Read back T021, T054 and T010 results in Studio and record them in the thumbnail ledger",
+      "due": "2026-12-20T18:00:00Z",
+      "kind": "studio",
+      "plain": "Writing down the results of three finished thumbnail tests on Orbit films"
     }
   ],
   "focus": [
