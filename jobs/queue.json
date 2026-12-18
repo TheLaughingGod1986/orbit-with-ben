@@ -588428,9 +588428,14 @@
           "at": "2026-12-18T12:22Z",
           "by": "gemini",
           "what": "step 2 of 3 done: Conditions (2) and (3) NOT MET: ai_spend Flow ledger still last posted 2026-12-14T11:32:08Z (9,954 cr vs 17 Dec 9,980 UI), live Flow UI prices unconfirmed, no separate Chief build commission queued or posted"
+        },
+        {
+          "at": "2026-12-18T12:23Z",
+          "by": "gemini",
+          "what": "step 3 of 3 done: Updated J6232 wait hold (--recheck J6364 --check-at 2026-12-18T18:30:00Z); ready to close J6364"
         }
       ],
-      "remaining_action": "Record updated wait hold on J6232 (--recheck J6364) and finish J6364",
+      "remaining_action": "Close J6364 and post report to studio thread",
       "kind": "review",
       "recheck_of": "J6232",
       "due": "2026-12-18T13:20:38+00:00",
@@ -588444,16 +588449,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-18T12:22Z",
+        "at": "2026-12-18T12:23Z",
         "by": "gemini",
         "plan": [
           "Check HOS 137 VO ruling and PR #1197",
           "Check Flow pricing ledger and build commission",
           "Update J6232 hold or reopen and finish J6364"
         ],
-        "note": "Conditions (2) and (3) NOT MET: ai_spend Flow ledger still last posted 2026-12-14T11:32:08Z (9,954 cr vs 17 Dec 9,980 UI"
+        "note": "Updated J6232 wait hold (--recheck J6364 --check-at 2026-12-18T18:30:00Z); ready to close J6364"
       },
       "taskKeys": [
         "HOS:137"
