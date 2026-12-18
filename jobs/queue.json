@@ -585880,10 +585880,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-18T06:03Z",
+      "eta": "2026-12-18T08:03Z",
       "created_by": "relay",
       "created_at": "2026-12-18T06:03Z",
       "result": "",
@@ -585892,13 +585892,26 @@
           "at": "2026-12-18T06:03Z",
           "by": "relay",
           "what": "added"
+        },
+        {
+          "at": "2026-12-18T06:03Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Verify readiness: Resolve J6032 / PR1136 FIX: missing numbers and wrong dates compare equal; status conflict. Checker repair/rerun/publication required separately from J6243 before",
       "kind": "review",
       "recheck_of": "J6232",
       "due": "2026-12-18T07:03:00+00:00",
-      "due_kind": "condition-verification"
+      "due_kind": "condition-verification",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-18T06:03Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6338",

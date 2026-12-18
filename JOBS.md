@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6308 | any | blocked | gemini | – | HOS:013 thumbs · chief · Packaging panel decision: HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) | J6304 |
 | J6319 | mini | open (after J6318) | – | – | 013 edit · for macbook-2 · review · HOS 013: independent review of cut v02 before Ben's watch |  |
 | J6336 | mini | open | – | – | review · Verify condition for J5643 |  |
-| J6337 | mini | open | – | – | review · Verify condition for J6232 |  |
+| J6337 | mini | claimed | gemini | 2026-12-18T08:03Z | review · Verify condition for J6232 |  |
 | J6338 | any | open | – | – | review · Verify condition for J6262 |  |
 
 Recently finished:
