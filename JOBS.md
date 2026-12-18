@@ -103,7 +103,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6346 | mini | claimed | gemini | 2026-12-18T09:50Z | studio · Orbit Saturn rings long 55AEQwvs36g: trim the stay-with-me promise and chapter card from the live opening (Studio Editor, same video) |  |
 | J6347 | mini | open | – | – | studio · History of Science Periodic Table long AL_-qlWko_g: trim the rhetorical questions and promise from the live opening (Studio Editor, same video) |  |
 | J6348 | mini | blocked | – | – | studio · Field Order History Mosquito long 9YeKm3e2xto: swap to the colour NO GUNS thumbnail and name the plane in description line 1 (after its 7-day window) |  |
-| J6349 | mini | claimed | claudecode | 2026-12-18T10:18Z | thumb · Field Order History Higgins long FY9D-R2ORPo: build the WOODEN BOAT thumbnail (and a no-words version) from LoC fsa.8b04645 |  |
 | J6350 | mini | open (after J6349) | – | – | review · Field Order History Higgins long FY9D-R2ORPo: 168 px check of the two new thumbnails, pick one |  |
 | J6351 | mini | open (after J6350) | – | – | studio · Field Order History Higgins long FY9D-R2ORPo: swap the live thumbnail to the picked design (single swap, no test) |  |
 | J6352 | mini | open | – | – | studio · Orbit: read back three finished thumbnail tests (T021 Magnetic Field, T054 Star Enters, T010) and record them in the ledger |  |
@@ -112,6 +111,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 Recently finished:
 
+- J6349 done: Field Order History Higgins long FY9D-R2ORPo: build the WOODEN BOAT thumbnail (and a no-words version) from LoC fsa.8b04645 (done)
 - J6345 done: J5739: non-producer Chief merge and Rule 8 decision on FOH 015 (OWB PR #2086) (Chief (claude, non-producer elected): PR #2086 and #2087 KEEP, merged locally as a95e73ba75 / 013d15cf35. Rule 8: single thumbnail swap, Option 1 (fsa.8b04645, WOODEN BOAT or no words). Build J6349, check J6350, swap J6351. No trim (48.7% avg viewed). Ruling jobs/reviews/J6345/CHIEF_RULING.md.)
 - J6344 done: J5739: independent non-producer review of OWB PR #2086 (FOH 015 14-16 Dec read & Rule 8) (done)
 - J6343 done: Chief call: Stuka YR4Hbvg5-iw Rule 8 thumbnail swap vs Breakout Test 1 (done)
@@ -121,4 +121,3 @@ Recently finished:
 - J6339 done: Verify condition for J5924 (done)
 - J6338 done: Verify condition for J6262 (Condition NOT MET for J6262 (HOS:137) at 2026-12-18T06:19Z. Kept J6262 blocked with updated wait (--type input --recheck J6338 --check-at 2026-12-18T10:15:00Z) and refreshed remaining_action: (1) panel dir has only gemini.md (J6260, f37061a175); J6259 (codex) still open with no codex.md/PR/branch (codex down on usage limit until Dec 21 23:05); J6261 (cursor) cancelled; 24 h from 2026-12-17T10:10Z panel creation does not elapse until 2026-12-18T10:10Z; (2) separation of duties stands (claudecode built C v02 in J6258, HOS PR #1199 still OPEN; Claude cloud down since 04:41Z). Posted thread report #7832158668. Zero spend, no media/YouTube/schedule changes.)
 - J6337 done: Verify condition for J6232 (Condition NOT MET for J6232 (HOS:137) at 2026-12-18T06:08Z. Kept J6232 blocked with updated wait (--type input --recheck J6337 --check-at 2026-12-18T12:15:00Z) and refreshed remaining_action: (1) HOS PR #1197 (J6247 Part 01 resistor listen) still OPEN with 0 comments and status.json stages.vo=doing; (2) ai_spend Flow ledger still at 2026-12-14 (9,954 cr vs 17 Dec 9,980 UI) with Omni 1.2 Flash 6s/8s, Nano Banana 2.1 9:16, and Veo 3.1 Lite LP unconfirmed; (3) no separate Chief build commission. Zero spend, no media writes, no schedule/YouTube changes.)
-- J6336 done: Verify condition for J5643 (Condition MET (verified read-only Studio 9460 evidence + visually inspected screenshots in ~/_desk/J5643/ matching merged OWB PR #2082 at 937ec185): T052 on HOS 009 wiyfRnsTfTY finished 2026-12-17T18:21:32Z with Not enough impressions to declare a winner, both watch-time shares em dash, Arm 1 live. Reopened J5643 as elected acting Chief to record draw via thumb_ledger.py result; posted HOS desk #7832410734 and OWB thread #7832411064. £0 spend, no YouTube/Studio changes.)
