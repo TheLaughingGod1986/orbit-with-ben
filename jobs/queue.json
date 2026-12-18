@@ -585593,10 +585593,10 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-18T04:44Z",
+      "eta": "2026-12-18T06:44Z",
       "created_by": "claude",
       "created_at": "2026-12-18T04:44Z",
       "result": "",
@@ -585605,12 +585605,25 @@
           "at": "2026-12-18T04:44Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-18T04:44Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Copy the passed Pluto Short 5 v05 to OWB UAT and the watch store, then set Ben's watch card",
       "due": "2026-12-19T12:00:00Z",
       "kind": "studio",
-      "plain": "Putting the finished Pluto Short in front of Ben to watch"
+      "plain": "Putting the finished Pluto Short in front of Ben to watch",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-18T04:44Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     }
   ],
   "focus": [
