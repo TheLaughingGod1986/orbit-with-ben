@@ -496363,13 +496363,13 @@
       "stage": "edit",
       "after": "J5301",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-15T00:22Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-10T08:42Z",
-      "result": "Waiting for: J5957 (v04 cut list and enrolment) and J5958 (independent review). Chief ruling jobs/reviews/J5302/CHIEF_RULING_v03_2026-12-15.md: option 1, drop R02b and start the R03 graphic at 4.70 s; render as v04 after ACCEPT.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-10T08:42Z",
@@ -496670,6 +496670,11 @@
           "at": "2026-12-17T11:32Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-18T11:30:00Z"
+        },
+        {
+          "at": "2026-12-18T03:31Z",
+          "by": "gemini",
+          "what": "reopened: Verified 2026-12-18: merged PR #2077 (781e8143f2, J6325 builder sha b1f6aa21...0943, 97/97 tests OK), PR #2078 (a24a6c5318, J6326 ACCEPT REVIEW.md sha 8cb17611...c644), and PR #2079 (c1b93751ab, studio/terminal_loop_durations.json sha 9d8932c5...0f53 enrolling 034_short05_pluto_reclassify_v05 band [22,27] decl dd3b4194...72ef cuts af41681e...cea8, Rules check green, 64/64 test_terminal_loop.py OK, live source_preflight eligible_cut=7 errors=[]). NAS 06_Final-Exports/v05 absent, v01/v02/v03 untouched. Scope strictly step 3: render v05 master into 06_Final-Exports/v05/ via --mode render --cut-version v05 (£0 spend, cumulative budget 1 asset / ~4 active min of 3 / 20 preserved), run all unmodified master gates + E1/caption/splice/phone/fresh-title/full-decode/NAS-checksum evidence, then park for separate independent non-producer media review (including real audio_input and moving_video_input) before any Short PASS or Ben watch. J4931 remains held; no YouTube/Buffer/UAT release."
         }
       ],
       "remaining_action": "Await J6145 credit repair, J6146 independent review and J6147 Chief decision; source placement and registry merge still required",
@@ -496678,27 +496683,7 @@
       "taskKeys": [
         "OWB:034"
       ],
-      "escalated_at": "2026-12-13T07:55Z",
-      "progress": {
-        "step": 2,
-        "of": 3,
-        "at": "2026-12-15T00:29Z",
-        "by": "claudecode",
-        "plan": [
-          "Preflight timing and loop",
-          "Obtain exact-cut review",
-          "Render and verify replacement"
-        ],
-        "note": "v03 rendered (b1e1c80c, NAS v03/), full decode 710f clean, loop validator rendered_correspondence; 5/7 gates pass, pictu"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "NOT MET (J6271, 17 Dec 11:40Z): met so far: frame-exact credit repair PR2015 head 464a6b8c and independent ACCEPT review PR2042 merged (J6145/J6146, Chief ACCEPT J6147 16 Dec); ESO uhd_yb_paranal_02.mp4 placed in 034 harvest_v01/matched with sha256 78865c99...0937 verified and v05 source_preflight exit 0, PR2044 merged 16 Dec 19:54Z (J6153). Still unmet: studio/terminal_loop_durations.json contains 034_short05_pluto_reclassify_v03 only (last change J5948); no v05 registry enrolment review and Chief merge, no v05 render-unlock (v03 path/metadata cleanup), so no v05 master render, unmodified gates, independent non-producer media review or Short PASS. No open queue job owns the v05 enrolment/render-unlock: needs Chief scoping. Preserve cumulative budget (1 asset / ~4 min of 3 / 20), all master gates, independent final review and Ben watch; no render release.",
-        "check_at": "2026-12-18T11:30:00Z",
-        "last_recheck": "J6271",
-        "checked_at": "2026-12-17T11:32:04+00:00",
-        "checked_by": "claudecode"
-      }
+      "escalated_at": "2026-12-13T07:55Z"
     },
     {
       "id": "J5303",
