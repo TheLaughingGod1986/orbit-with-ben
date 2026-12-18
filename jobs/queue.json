@@ -589581,19 +589581,31 @@
           "at": "2026-12-18T17:55Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-18T17:56Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "OWB 032 Short 5 (slow-motion rain) v05: stage for Ben's watch",
+      "remaining_action": "Re-hashing the NAS v05 master",
       "kind": "studio",
       "plain": "Stage Chief-PASSed OWB 032 Titan Short 5 v05 to iCloud OWB UAT + R2 watch store and arm Ben's watch card",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-18T17:55Z",
+        "of": 4,
+        "at": "2026-12-18T17:56Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify NAS master hash",
+          "Copy to iCloud + NAS UAT with extras",
+          "Upload to R2 watch store",
+          "Register awaits + check card"
+        ]
+      },
+      "taskKeys": [
+        "OWB:032"
+      ]
     }
   ],
   "focus": [
