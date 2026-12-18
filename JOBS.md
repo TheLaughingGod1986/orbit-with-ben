@@ -101,6 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6359 | mini | blocked | gemini | – | studio · Field Order History Higgins long FY9D-R2ORPo: post-swap 48h read (19-20 Dec PT) |  |
 | J6366 | mini | blocked | claudecode | – | 033 edit · assembly · OWB 033 Short 4 v04 (J6365 FIX): rebuild Miranda cliff Short fixing M05 9:16 graphic, shadow-key bleed, M07 duration & hygiene |  |
 | J6367 | mini | claimed | gemini | 2026-12-18T15:40Z | studio · Orbit Uranus long oASsmqZfWU4: move its Private schedule from Sun 20 Dec to Sun 27 Dec 18:00 London (red lane at 2 days) |  |
+| J6368 | mini | open | – | – | review · Verify condition for J4938 |  |
 
 Recently finished:
 

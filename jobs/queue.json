@@ -1,5 +1,5 @@
 {
-  "next_id": 6368,
+  "next_id": 6369,
   "jobs": [
     {
       "id": "J0001",
@@ -464535,6 +464535,11 @@
           "at": "2026-12-15T15:12Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-16T09:00:00Z"
+        },
+        {
+          "at": "2026-12-18T15:12Z",
+          "by": "relay",
+          "what": "condition verification queued: J6368"
         }
       ],
       "remaining_action": "Wait for the fresh Mustang re-score in J6025; upload only after 6/6 and a fresh free slot",
@@ -464543,10 +464548,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (J6066, 15 Dec 15:15Z): OWB 05_Analytics/scorecard/scores.json WW2:011 score still dated 2026-12-10 (search 109082, comp 66), air null; scorecard.py at origin/main reports WW2:011 2/6 fail (busy=9.6+big). Last scores.json commits (b3a2f2d0a7, 2f0f5a97fe, 42ef956079) touch other films only. Re-score job J6025 is still open/unclaimed; no PR for it. Need published fresh 6/6 re-score (J6025) plus a new Chief-approved free Tue/Sat slot before J4938 can reopen. Accepted v02e sha 300a6ada... and Ben OK unchanged; no upload/schedule authorized.",
-        "check_at": "2026-12-16T09:00:00Z",
+        "check_at": "2026-12-18T16:12:11+00:00",
         "last_recheck": "J6066",
         "checked_at": "2026-12-15T15:12:30+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6368"
       },
       "approved_from": {
         "what": "Watch at least the first three minutes on your phone; your watch is the sound and motion check. If you OK it and its checks pass, it can go out Sat 12 or Tue 15 Dec (first ready, first out). Exact v02c SHA-256 6bf23d74d6d4b78404092f07fb296e0750b6676d8788eeab4fa2a90b65f9361b",
@@ -588843,6 +588849,37 @@
       "taskKeys": [
         "OWB:033"
       ]
+    },
+    {
+      "id": "J6368",
+      "title": "Verify condition for J4938",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4938: NOT MET (J6066, 15 Dec 15:15Z): OWB 05_Analytics/scorecard/scores.json WW2:011 score still dated 2026-12-10 (search 109082, comp 66), air null; scorecard.py at origin/main reports WW2:011 2/6 fail (busy=9.6+big). Last scores.json commits (b3a2f2d0a7, 2f0f5a97fe, 42ef956079) touch other films only. Re-score job J6025 is still open/unclaimed; no PR for it. Need published fresh 6/6 re-score (J6025) plus a new Chief-approved free Tue/Sat slot before J4938 can reopen. Accepted v02e sha 300a6ada... and Ben OK unchanged; no upload/schedule authorized.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4938 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-18T15:12Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-18T15:12Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for the fresh Mustang re-score in J6025; upload only after 6/6 and a fresh free slot",
+      "kind": "review",
+      "recheck_of": "J4938",
+      "due": "2026-12-10T18:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
