@@ -590112,6 +590112,11 @@
           "at": "2026-12-18T20:35Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-19T00:45:00Z"
+        },
+        {
+          "at": "2026-12-18T21:26Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Wait for J6382 independent claudecode review and non-gemini elected Chief (claude after 00:41Z) Short PASS/FIX ruling on PR #2110",
@@ -590139,7 +590144,8 @@
         "type": "input",
         "condition": "Strict separation of duties / non-self-approval: gemini produced J6381 and OWB PR #2110 (head e6ddbbe083, 031_short_global_auroras_v04.mp4 sha256 11acc68793db) and is recused from Short PASS and PR merge. Independent non-producer review queued for UP specialist claudecode as J6382 (code, gates, SRT, NAS hash, full-res stills). Waiting for J6382 completion and a non-gemini elected Chief (claude usage resets 2026-12-19T00:41:00Z; codex on Dec 21 limit; grok down) to rule Short PASS/FIX and decide PR #2110.",
         "check_at": "2026-12-19T00:45:00Z"
-      }
+      },
+      "escalated_at": "2026-12-18T21:26Z"
     },
     {
       "id": "J6382",
