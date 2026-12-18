@@ -584266,18 +584266,28 @@
           "at": "2026-12-18T00:22Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-18T00:24Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J6317; starting pre-edit checks on HOS Short c2q7w0pgcn8"
         }
       ],
-      "remaining_action": "Replace the broken Caltech source link in the Infrared Light Short description with the working archived link and confirm settings stay unchanged",
+      "remaining_action": "Re-read live c2q7w0pgcn8 metadata and verify Caltech URL status",
       "kind": "studio",
       "plain": "Fix a broken source link in the Infrared Light Short description",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-18T00:22Z",
+        "of": 4,
+        "at": "2026-12-18T00:24Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Pre-edit API and URL checks",
+          "Apply approved description swap",
+          "Verify API, Studio CDP, and audit",
+          "Post reports and close J6317"
+        ],
+        "note": "Claimed J6317; starting pre-edit checks on HOS Short c2q7w0pgcn8"
       }
     }
   ],
