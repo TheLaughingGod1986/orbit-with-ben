@@ -150,10 +150,10 @@ Studio reads for Shorts aired in the last 14 days. Stayed to watch: PASS 60%+, W
 
 | Short | Age | Studio views | Stayed | Verdict | Avg viewed | Verdict |
 |---|---:|---:|---:|---|---:|---|
-| [What Is a Leyden Jar?](https://youtu.be/WRbU25M0joY) | 2 d | 41 | 61.5% | too few to judge | 62.5% | too few to judge |
-| [Why Do Astronauts Float in Space?](https://youtu.be/TRkMMfqGez4) | 4 d | 188 | 31.5% | MISS | 84.3% | PASS |
+| [What Is a Leyden Jar?](https://youtu.be/WRbU25M0joY) | 2 d | 67 | 48.4% | too few to judge | 58.4% | too few to judge |
+| [Why Do Astronauts Float in Space?](https://youtu.be/TRkMMfqGez4) | 4 d | 189 | 31.9% | MISS | 84.3% | PASS |
 | [Who Proved Lightning Is Electricity?](https://youtu.be/WFg4FpyoEkE) | 5 d | 321 | 27.4% | MISS | 467.6% | LOOP |
-| [When Did Halley's Comet Come Back?](https://youtu.be/FZTj5Pt8ae4) | 6 d | 26 | 39.1% | too few to judge | 70.8% | too few to judge |
+| [When Did Halley's Comet Come Back?](https://youtu.be/FZTj5Pt8ae4) | 6 d | 27 | 39.1% | too few to judge | 70.8% | too few to judge |
 | [What Were Franklin's Bells?](https://youtu.be/zNcWUK-9SzU) | 9 d | 44 | 30.0% | too few to judge | 157.9% | too few to judge |
 | [Did an Apple Fall on Newton's Head?](https://youtu.be/3QEIJ2I8q9s) | 11 d | 4 | 100.0% | too few to judge | 63.9% | too few to judge |
 | [How Did Newton Discover Gravity?](https://youtu.be/9ETHUOUH5-A) | 12 d | 211 | 37.7% | MISS | 50.5% | WATCH |

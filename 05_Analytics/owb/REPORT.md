@@ -248,13 +248,14 @@ Studio reads for Shorts aired in the last 14 days. Stayed to watch: PASS 60%+, W
 
 | Short | Age | Studio views | Stayed | Verdict | Avg viewed | Verdict |
 |---|---:|---:|---:|---|---:|---|
-| [Why Is Flying on Titan 28 Times Easier Than on Earth?](https://youtu.be/fZRMJoSjkhs) | 3 d | 280 | 31.7% | MISS | 60.3% | WATCH |
-| [What If the Solar Wind Blew Earth's Atmosphere Into Space?](https://youtu.be/QEoYKIVvKBA) | 5 d | 717 | 32.7% | MISS | 62.2% | WATCH |
-| [What Did New Horizons Discover Inside Pluto's Frozen Heart?](https://youtu.be/HuPpNmB61HE) | 6 d | 461 | 43.8% | MISS | 74.7% | PASS |
-| [How Many Geminids Can You See on December 13?](https://youtu.be/8A81QH9kNAA) | 7 d | 488 | 35.7% | MISS | 66.3% | WATCH |
+| [What Happens When Gliese 710 Passes Through the Oort Cloud?](https://youtu.be/f17XCtUmN-g) | 44 h (early) | 293 | 36.5% | MISS | 73.5% | PASS |
+| [Why Is Flying on Titan 28 Times Easier Than on Earth?](https://youtu.be/fZRMJoSjkhs) | 3 d | 283 | 32.2% | MISS | 60.4% | WATCH |
+| [What If the Solar Wind Blew Earth's Atmosphere Into Space?](https://youtu.be/QEoYKIVvKBA) | 5 d | 722 | 33.0% | MISS | 62.1% | WATCH |
+| [What Did New Horizons Discover Inside Pluto's Frozen Heart?](https://youtu.be/HuPpNmB61HE) | 6 d | 462 | 43.6% | MISS | 74.7% | PASS |
+| [How Many Geminids Can You See on December 13?](https://youtu.be/8A81QH9kNAA) | 7 d | 489 | 35.8% | MISS | 66.3% | WATCH |
 | [What Will the Night Sky Look Like When Gliese 710 Arrives?](https://youtu.be/lsOCcIYCud0) | 8 d | 1242 | 40.3% | MISS | 94.9% | PASS |
 | [Was Pluto a Frozen Fossil Where Nothing Changes?](https://youtu.be/fpc_Z3RkN_U) | 10 d | 431 | 33.2% | MISS | 70.5% | PASS |
-| [How Close Will Gliese 710 Come to the Sun?](https://youtu.be/BTuL_QBbEgY) | 12 d | 1307 | 35.4% | MISS | 173.2% | LOOP |
-| [What Happens When Earth's Magnetic Field Flips?](https://youtu.be/5qw8oW5Pwpc) | 13 d | 501 | 47.5% | WATCH | 75.8% | PASS |
+| [How Close Will Gliese 710 Come to the Sun?](https://youtu.be/BTuL_QBbEgY) | 12 d | 1310 | 35.5% | MISS | 173.1% | LOOP |
+| [What Happens When Earth's Magnetic Field Flips?](https://youtu.be/5qw8oW5Pwpc) | 13 d | 502 | 47.4% | WATCH | 75.8% | PASS |
 
-Stayed to watch: 0 of 8 judged Shorts at 60%+. Average viewed: 5 of 8 at 70%+.
+Stayed to watch: 0 of 9 judged Shorts at 60%+. Average viewed: 6 of 9 at 70%+.
