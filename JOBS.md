@@ -108,10 +108,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6308 | any | blocked | gemini | – | HOS:013 thumbs · chief · Packaging panel decision: HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) | J6304 |
 | J6319 | mini | open (after J6318) | – | – | 013 edit · for macbook-2 · review · HOS 013: independent review of cut v02 before Ben's watch |  |
 | J6323 | any | blocked | gemini | – | 023 script · chief · WW2 023 Seabees: Chief review and script-lock decision after J6322 v05 claims re-clearance | J5288, J5784, J6322, J5436, J6211 |
-| J6324 | mini | claimed | claudecode | 2026-12-18T04:24Z | review · Verify condition for J5729 |  |
 
 Recently finished:
 
+- J6324 done: Verify condition for J5729 (NOT MET. J5729 stays blocked; wait recorded (last_recheck J6324, next check 2026-12-19T02:30Z). Still missing an accepted corrected P4:09b Squire start. Since J6097: no queue job J6098-J6323 commissions one; HOS PR1060 (J5743 Squire guide v03 + driver fix, no image/acceptance) merged 17 Dec 23:40Z 79aa3b39; no other Squire/P4:09b commit on HOS origin/main 54759901; no new P4_09b/Squire file on NAS 011 since 16 Dec 02:00Z; PR1056 still OPEN draft, 0 reviews. Needs a Chief commission of a Squire start from the merged v03 guide.)
 - J6322 done: WW2 023 Seabees: independent v05 claims re-clearance (P04 words, P29 live source, v05 picture cues) (done)
 - J6321 done: Verify condition for J6308 (done)
 - J6320 done: Verify condition for J5926 (done)
@@ -121,4 +121,3 @@ Recently finished:
 - J6315 done: Verify condition for J5717 (done)
 - J6314 done: Verify condition for J5989 (done)
 - J6313 done: MacBook: remove 510 orphaned tmp_pack_* files (~104.5 GB) from Slot 1 Orbit clone (supersedes J5651, Gemini maintenance) (Removed 510 orphaned tmp_pack_* files (104,528,776,876 B / 104.53 GB) from Slot 1 worker/orbit-with-ben/.git/objects/pack/ under all four per-path guards (0 skipped, 0 remaining, no git prune). Slot 1 count-objects garbage 510->0, size-garbage 102078883->0 KiB. MacBook / df -k avail 127,463,752->229,522,888 KiB (+102,059,136 KiB / +104.51 GB). Slot 1 fsck --connectivity-only exit 0; fetch exit 0 (0 tmp_pack_* post-fetch). Slot 2 read-only: 0 tmp_pack_*. Report PR #2075 (macbook/J6313, commit dcf6ade89a; tests 13/13 OK, git_identity check OK; zero spend/NAS/YouTube changes).)
-- J6312 done: Verify condition for J6307 (Cursor NOT usable: relay runs at 22:01:52Z and 22:02:52Z (after 21:57:15Z reset) both hit 'Weekly usage limit reached'; down until 2026-12-24T22:02:52Z. Per Chief ruling 99a697b874, J6307 hold extended to 2026-12-18T21:06:00Z (wait --recheck J6312 recorded); at that time Chief closes J6307 as OMITTED under J6308 24h clause if cursor still out.)
