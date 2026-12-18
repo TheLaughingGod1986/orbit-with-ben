@@ -584953,19 +584953,32 @@
           "at": "2026-12-18T02:56Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-18T02:56Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Update Short 5 builder for fail-closed v05 render paths/metadata, add regression tests, and open OWB PR",
+      "remaining_action": "Reading builder and handoff files",
       "kind": "assembly",
       "plain": "Clean up the Pluto Short v05 builder paths and tests before enrolment",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-18T02:56Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read builder + handoffs",
+          "Patch builder v05 render path",
+          "Write regression tests",
+          "Run suites + prep repro",
+          "Handoff + PR"
+        ]
+      },
+      "taskKeys": [
+        "OWB:034"
+      ]
     },
     {
       "id": "J6326",
