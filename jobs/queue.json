@@ -589346,15 +589346,20 @@
           "at": "2026-12-18T17:30Z",
           "by": "claudecode",
           "what": "step 1 of 4 done: S08 now PIA21902 haze limb (picture_qa repeat fix); S01 tilt+pan probe motion 11.3; render8 in tmux J6373-render8"
+        },
+        {
+          "at": "2026-12-18T17:34Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: render8: all 7 gates PASS (open motion 11.26, f0diff 3.39; picture_qa 0 fail); v05 on NAS fd6fbe11"
         }
       ],
-      "remaining_action": "Rendering v05 (S08 new still, S01 tilt for motion) and running the 7 gates",
+      "remaining_action": "Visual check of v05 frames, then PR and park for Chief",
       "kind": "assembly",
       "plain": "Rebuild OWB 032 Short 5 (slow-motion rain) v04 to fix J6372 Chief review defects",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-18T17:30Z",
+        "at": "2026-12-18T17:34Z",
         "by": "claudecode",
         "plan": [
           "Edit v04 builder",
@@ -589362,7 +589367,7 @@
           "Visual check + NAS",
           "PR + park"
         ],
-        "note": "S08 now PIA21902 haze limb (picture_qa repeat fix); S01 tilt+pan probe motion 11.3; render8 in tmux J6373-render8"
+        "note": "render8: all 7 gates PASS (open motion 11.26, f0diff 3.39; picture_qa 0 fail); v05 on NAS fd6fbe11"
       },
       "taskKeys": [
         "OWB:032"
