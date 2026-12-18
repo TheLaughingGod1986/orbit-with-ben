@@ -472634,9 +472634,14 @@
           "at": "2026-12-09T19:48Z",
           "by": "claude",
           "what": "Uranus now airs Sun 20 Dec 18:00 London (moved 9 Dec, red lane). J5265 sets Pluto's end screen to Best for viewer meanwhile; this job puts Uranus back once it is public."
+        },
+        {
+          "at": "2026-12-18T18:57Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-27T18:05:00Z"
         }
       ],
-      "remaining_action": "Wait for 033 Uranus (oASsmqZfWU4) to be verified Public (scheduled 2026-12-09T18:00:00Z), then update jaAIgi5WuSM series line",
+      "remaining_action": "Wait for 033 Uranus (oASsmqZfWU4) to be verified Public (scheduled 2026-12-27T18:00:00Z), then update jaAIgi5WuSM line 7 to 'Uranus Facts: What Knocked This Planet Onto Its Side?' + link",
       "kind": "studio",
       "plain": "Update the Uranus series title and link in the Pluto long description once Uranus is public",
       "progress": {
@@ -472658,11 +472663,8 @@
       ],
       "hold": {
         "type": "public",
-        "condition": "Authenticated YouTube Data API v3 must confirm oASsmqZfWU4 (OWB 033 Uranus) and jaAIgi5WuSM (OWB 034 Pluto) are both Public on UC_esArsDKd3GJvOkeO0DUog and confirm oASsmqZfWU4 live title matches 'Uranus Facts: Why This Planet Has 21-Year Winters' before updating jaAIgi5WuSM's series line. Evidence 2026-12-09T18:16Z (J5260 Data API read): jaAIgi5WuSM public; oASsmqZfWU4 private, publishAt moved to 2026-12-20T18:00:00Z (J5240 reschedule), live title matches. NOT MET. Calendar date alone never releases this hold.",
-        "check_at": "2026-12-20T18:05:00Z",
-        "last_recheck": "J5260",
-        "checked_at": "2026-12-09T18:14:47+00:00",
-        "checked_by": "claudecode"
+        "condition": "Authenticated YouTube Data API v3 must confirm oASsmqZfWU4 (OWB 033 Uranus) and jaAIgi5WuSM (OWB 034 Pluto) are both Public on UC_esArsDKd3GJvOkeO0DUog and confirm oASsmqZfWU4 live title matches 'Uranus Facts: What Knocked This Planet Onto Its Side?' (J6375, Ben OK 18 Dec; PR #2106 merged 008cda579c) before updating jaAIgi5WuSM's description line 7 to 'More in the Real Worlds series: Uranus Facts: What Knocked This Planet Onto Its Side? (https://www.youtube.com/watch?v=oASsmqZfWU4)'. Evidence 2026-12-18T18:56Z (Data API read): jaAIgi5WuSM public (desc sha256 6add821a8bfa, 4,601 chars, line 7 still names first title); oASsmqZfWU4 private, publishAt 2026-12-27T18:00:00Z (moved by J6367), live title 'Uranus Facts: What Knocked This Planet Onto Its Side?'. NOT MET. Calendar date alone never releases this hold.",
+        "check_at": "2026-12-27T18:05:00Z"
       }
     },
     {
