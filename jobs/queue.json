@@ -1,5 +1,5 @@
 {
-  "next_id": 6375,
+  "next_id": 6376,
   "jobs": [
     {
       "id": "J0001",
@@ -589464,6 +589464,36 @@
       "taskKeys": [
         "OWB:032"
       ]
+    },
+    {
+      "id": "J6375",
+      "title": "Orbit Uranus long oASsmqZfWU4: change the title to 'Uranus Facts: What Knocked This Planet Onto Its Side?' (Ben OK 18 Dec)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "**Ben, 18 Dec 2026, in chat:** \"Ok go with your recommendation\". That is the Chief's recommended title from the 2-day hook check. The current hook '21-year winters' appeared in 23 titles in 14 days, and 'colder than Neptune' in 30+ (`05_Analytics/scorecard/scores.json` OWB:033 `hookChecks`).\n\n**New title:** `Uranus Facts: What Knocked This Planet Onto Its Side?` (53 characters; vidIQ title score 84, against 83 for the current title).\n- It keeps the search phrase 'Uranus Facts' first (rule 26).\n- The film asks this exact question in its opening (script v02 line 7: \"How did an entire giant planet get knocked onto its side…\") and answers it with the giant-impact idea (line 39).\n\n**Steps (Orbit Studio browser on the Mini; any time before go-public, which J6367 moves to Sun 27 Dec 18:00Z; can share J6367's Studio session):**\n1. Reload the video's Studio page and read what is live (lesson 8). It must be Private and scheduled, with the title 'Uranus Facts: Why This Planet Has 21-Year Winters'. If the title differs, someone edited it by hand: keep it and park for the Chief.\n2. **Thumbnail test check.** T033 is a thumbnail-only Test & Compare. If Studio warns that editing the title will delete or end the test, press **Cancel** and park for the Chief. A set test is never deleted.\n3. Change only the title to the new one. Description, tags, thumbnail, schedule (J6367 handles that), end screen and the test stay as they are.\n4. Read back through Studio and the Data API (`snippet.title`). Then update the records in the same commit:\n   - `02_Video-Projects/033_*/11_Upload-Package` title file (new version) and `status.json` `title`;\n   - `05_Analytics/scorecard/scores.json` OWB:033 `title`;\n   - the long's `UPLOADS.json` entry, and any Buffer post copy that names the old title.\n5. **Uranus Shorts:** where an uploaded Uranus Short's description names the long by its old title (for example Short 03's 'Watch the full film: …'), change only that line to the new title (a listing fix). Never re-render or re-upload a Short. Baked-in end cards stay as they are; they already show the original title.\n6. Post one line on the studio thread: the old title, the new title, Ben's OK.\n\n£0. No privacy change, no re-upload, never play the public video.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-18T17:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-18T17:44Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Change the Uranus long's title in Studio, read back, update records and Short descriptions",
+      "due": "2026-12-21T18:00:00Z",
+      "kind": "studio",
+      "plain": "Giving the Uranus film a fresher title that Ben approved, before it goes live on 27 Dec"
     }
   ],
   "focus": [
