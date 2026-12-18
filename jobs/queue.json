@@ -1,5 +1,5 @@
 {
-  "next_id": 6332,
+  "next_id": 6333,
   "jobs": [
     {
       "id": "J0001",
@@ -585457,6 +585457,11 @@
           "at": "2026-12-18T04:09Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-18T04:42:00Z"
+        },
+        {
+          "at": "2026-12-18T04:44Z",
+          "by": "relay",
+          "what": "condition verification queued: J6332"
         }
       ],
       "remaining_action": "Independent Chief claude (after 04:41Z reset) to verify/merge PR #2081, rule Chief Short PASS, and route v05 to Ben UAT watch",
@@ -585480,7 +585485,8 @@
       "hold": {
         "type": "input",
         "condition": "Strict separation of duties / non-self-merge: gemini authored J6329 media QA PR #2081 (273ee68b50, KEEP) plus J4936/J6326/J6327, and claudecode authored J6325/J5302 v05 render; waiting for independent primary Chief claude (usage reset 2026-12-18T04:41:00Z; codex down until Dec 21, grok down, cursor down until Dec 24) to independently verify and locally merge PR #2081, rule Chief Short PASS on 034_short05_pluto_reclassify_v05.mp4 (sha256 8533f8af...07a8), and route v05 to Ben final phone UAT watch.",
-        "check_at": "2026-12-18T04:42:00Z"
+        "check_at": "2026-12-18T05:44:01+00:00",
+        "recheck_task": "J6332"
       }
     },
     {
@@ -585544,6 +585550,37 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J6332",
+      "title": "Verify condition for J6330",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6330: Strict separation of duties / non-self-merge: gemini authored J6329 media QA PR #2081 (273ee68b50, KEEP) plus J4936/J6326/J6327, and claudecode authored J6325/J5302 v05 render; waiting for independent primary Chief claude (usage reset 2026-12-18T04:41:00Z; codex down until Dec 21, grok down, cursor down until Dec 24) to independently verify and locally merge PR #2081, rule Chief Short PASS on 034_short05_pluto_reclassify_v05.mp4 (sha256 8533f8af...07a8), and route v05 to Ben final phone UAT watch.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6330 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-18T04:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-18T04:44Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Independent Chief claude (after 04:41Z reset) to verify/merge PR #2081, rule Chief Short PASS, and route v05 to Ben UAT watch",
+      "kind": "review",
+      "recheck_of": "J6330",
+      "due": "2026-12-18T05:44:01+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
