@@ -586936,16 +586936,21 @@
           "at": "2026-12-18T08:59Z",
           "by": "gemini",
           "what": "step 1 of 6 done: Reloaded live Studio & API for 55AEQwvs36g: PT9M20S (559.125s, 24fps), Public, T048 FINISHED (no test running), live description (differs from v04, preserved) chapters 0:00/2:07/3:37/5:55/7:22, captions en-GB+en-US+en-asr, endscreen startMs 539125 dur 20000 (y-SPHQ0-VjQ + subscribe + PLdoEpeiktw_Y). Verified master waveform & faster-whisper: left? ends 9.25s (/t/ 9.45s), Stay starts 9.875s, Look starts 21.625s -> Cut A 00:09:12-00:21:12 (12.000s, zero clipped words)."
+        },
+        {
+          "at": "2026-12-18T09:01Z",
+          "by": "gemini",
+          "what": "step 2 of 6 done: Saved Cut A (0:09:12-0:21:12, exact 12.000s / 288f at 24fps) in Studio Editor at 2026-12-18T09:01:10Z (edit_video HTTP 200; Adjust video to new length: 9:07; permanent edit acknowledged, no Revert to original). Editor preview verified clean jump 9.355s -> 21.547s (zero clipped words; no public playback)."
         }
       ],
-      "remaining_action": "Setting Cut A (00:09:12-00:21:12, 12.00s) in Studio Editor, previewing join, and saving",
+      "remaining_action": "Waiting for Studio Editor processing (9:20 -> 9:07) and preparing retimed chapters & en-GB captions",
       "due": "2026-12-19T18:00:00Z",
       "kind": "studio",
       "plain": "Cutting a 13-second slow patch from the start of the live Saturn rings film, where 4 in 10 viewers left",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 6,
-        "at": "2026-12-18T08:59Z",
+        "at": "2026-12-18T09:01Z",
         "by": "gemini",
         "plan": [
           "Reload live Studio state & check exact timestamps",
@@ -586955,7 +586960,7 @@
           "Record trim block, LEARNINGS.md & queue 7-day read",
           "Commit, push & post thread report"
         ],
-        "note": "Reloaded live Studio & API for 55AEQwvs36g: PT9M20S (559.125s, 24fps), Public, T048 FINISHED (no test running), live des"
+        "note": "Saved Cut A (0:09:12-0:21:12, exact 12.000s / 288f at 24fps) in Studio Editor at 2026-12-18T09:01:10Z (edit_video HTTP 2"
       },
       "taskKeys": [
         "OWB:021"
