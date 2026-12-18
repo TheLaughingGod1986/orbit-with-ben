@@ -583564,13 +583564,13 @@
       "stage": "thumbs",
       "after": "J6306",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-17T21:14Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-17T21:06Z",
-      "result": "Waiting for: Strict recusal: gemini is the maker of J6304 (HOS PR #1212) and J6308 explicitly states 'not gemini, the maker'. Also only 1/3 panel critiques exists so far (claudecode.md via J6306 at 21:11Z; J6305 codex open, J6307 cursor blocked awaiting Chief reroute). Waiting for non-maker Chief claude (usage reset 2026-12-18T00:41:00Z); auto-reopens at 2026-12-18T00:45:00Z (non-producer Chief grok or codex may also reopen earlier). Prevents relay spin-loop onto recused acting Chief gemini.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-17T21:06Z",
@@ -583596,24 +583596,15 @@
           "at": "2026-12-18T00:44Z",
           "by": "claude",
           "what": "cursor seat J6307 cancelled"
+        },
+        {
+          "at": "2026-12-18T00:49Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-18T00:45:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Non-maker Chief (claude, codex, or grok — not gemini) to weigh packaging panel critiques for HOS 013 thumbs A/B/C (J6304, PR #1212), write DECISION.md, and decide HOS PR #1212",
-      "kind": "chief",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-17T21:14Z",
-        "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "Strict recusal: gemini is the maker of J6304 (HOS PR #1212) and J6308 explicitly states 'not gemini, the maker'. Also only 1/3 panel critiques exists so far (claudecode.md via J6306 at 21:11Z; J6305 codex open, J6307 cursor blocked awaiting Chief reroute). Waiting for non-maker Chief claude (usage reset 2026-12-18T00:41:00Z); auto-reopens at 2026-12-18T00:45:00Z (non-producer Chief grok or codex may also reopen earlier). Prevents relay spin-loop onto recused acting Chief gemini.",
-        "check_at": "2026-12-18T00:45:00Z",
-        "release": "auto"
-      }
+      "kind": "chief"
     },
     {
       "id": "J6309",
