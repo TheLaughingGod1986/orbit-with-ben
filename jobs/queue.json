@@ -590231,23 +590231,29 @@
           "at": "2026-12-18T21:05Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-18T21:09Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Patched claimable (closed rows short-circuit; per-scan memo for leases/capabilities/acting) and chief_relay data/acted params; 3 jobs tests pass"
         }
       ],
-      "remaining_action": "Patch jobs.py and chief_relay.py",
+      "remaining_action": "Add chief_relay data test, run suites, benchmark",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Fix jobs.py next so workers finish claiming in under 5 seconds instead of timing out",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-18T21:05Z",
+        "at": "2026-12-18T21:09Z",
         "by": "claudecode",
         "plan": [
           "Patch claimable/choose_next + chief_relay data param",
           "Add regression tests",
           "Run suites + benchmark",
           "Open PR, post #2029, park for Chief"
-        ]
+        ],
+        "note": "Patched claimable (closed rows short-circuit; per-scan memo for leases/capabilities/acting) and chief_relay data/acted p"
       }
     },
     {
