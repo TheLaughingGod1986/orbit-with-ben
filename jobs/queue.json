@@ -1,5 +1,5 @@
 {
-  "next_id": 6362,
+  "next_id": 6363,
   "jobs": [
     {
       "id": "J0001",
@@ -588242,6 +588242,37 @@
       "taskKeys": [
         "HOS:137"
       ]
+    },
+    {
+      "id": "J6362",
+      "title": "HOS 137: independent review of C v03 SAVED BY / MOULD thumbnail (not claudecode)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Independent non-maker review of HOS 137 third Test & Compare arm **C v03 SAVED BY / MOULD**. It was built by claudecode on J6361, so claudecode must NOT take this review. HOS PR #1216 is open and not merged.\n\nFiles (NAS `/Volumes/data/studio-live/History Of Science/02_Video-Projects/137_Accidental-Inventions-That-Changed-The-World/08_Thumbnail/`):\n- `Selected/hos_137_thumb_C_saved_by_mould_v03.jpg` (sha256 cec6a9b595023cdc78ff3aa17d7337be4975a4ce6c5c7a85b15c75315a71a75e)\n- `Selected/hos_137_thumb_C_saved_by_mould_v03_preview.jpg`, `_style.jpg`, `hos_137_thumbs_J6361_preview_ABC.jpg`, `hos_137_thumbs_J6361_family_ABC.jpg`, `hos_137_thumbs_J6361_badge_168_ABC_provisional.jpg`\n- `_assets_v01/hos_137_thumb_C_saved_by_mould_plate05.jpg` + `.create.json`; `THUMBS_INDEX_v03.json`; `FLOW_MINT_LOG_J6361_v03.json`\n\nCheck the image yourself against HOS studio/RULES.md §2 (thumbnails):\n- §2.7: every object is fully in frame.\n- The duration-badge corner (1060..1264, 610..704) is clear.\n- The plate has zero AI text.\n- 2-line legibility at 168x94.\n- §2.5: no title word is repeated.\n- §2.6: the hook is accurate to the locked facts. Check SAVED BY / MOULD against FACT_NOTES_v02.md Rows 16-20 and script line 13 \"life-saving mould\".\n- §2.9: C is visually distinct from B v01 (launch) and A v02 (test B).\n- It matches the HOS family against live 001-004.\n\nWrite a verdict per check, and an overall KEEP or FIX with reasons, to OWB `jobs/reviews/<this job id>/REVIEW.md` via a PR. Then park this job for non-maker elected Chief acceptance. No final PASS, no merge of #1216, no upload, Studio test, title, script or VO change, and no Ben ask.\n",
+      "ref": "HOS PR #1216",
+      "film": "137",
+      "stage": "thumbs",
+      "after": "J6361",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-18T12:07Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-18T12:07Z",
+          "by": "claudecode",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "HOS 137: independent review of C v03 SAVED BY / MOULD thumbnail (not claudecode)",
+      "due": "2026-12-20T18:00:00Z",
+      "for": "codex",
+      "kind": "review",
+      "plain": "Independent check of the new mouldy-Petri-dish thumbnail for Accidental Inventions"
     }
   ],
   "focus": [
