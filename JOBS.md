@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6305 | mini | open | – | – | HOS:013 thumbs · for codex · review · Packaging panel (codex): HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) | J6304 |
 | J6308 | any | blocked | gemini | – | HOS:013 thumbs · chief · Packaging panel decision: HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) | J6304 |
 | J6319 | mini | open (after J6318) | – | – | 013 edit · for macbook-2 · review · HOS 013: independent review of cut v02 before Ben's watch |  |
-| J6347 | mini | open | – | – | studio · History of Science Periodic Table long AL_-qlWko_g: trim the rhetorical questions and promise from the live opening (Studio Editor, same video) |  |
+| J6347 | mini | claimed | gemini | 2026-12-18T10:40Z | studio · History of Science Periodic Table long AL_-qlWko_g: trim the rhetorical questions and promise from the live opening (Studio Editor, same video) |  |
 | J6348 | mini | blocked | – | – | studio · Field Order History Mosquito long 9YeKm3e2xto: swap to the colour NO GUNS thumbnail and name the plane in description line 1 (after its 7-day window) |  |
 | J6350 | mini | blocked | claudecode | – | review · Field Order History Higgins long FY9D-R2ORPo: 168 px check of the two new thumbnails, pick one |  |
 | J6351 | mini | open (after J6350) | – | – | studio · Field Order History Higgins long FY9D-R2ORPo: swap the live thumbnail to the picked design (single swap, no test) |  |
