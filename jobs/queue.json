@@ -527584,9 +527584,14 @@
           "at": "2026-12-18T06:32Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-18T06:33Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done: Prior J6336 read 06:12Z: T052 finished, not enough impressions, arm 1 live"
         }
       ],
-      "remaining_action": "Re-read T052 result read-only on HOS Studio 9460 and record via thumb_ledger.py result",
+      "remaining_action": "Re-read the finished gravity thumbnail test and record it as a draw",
       "kind": "studio",
       "plain": "Reading the gravity film thumbnail test result",
       "rerouted_from": {
@@ -527602,10 +527607,14 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-18T06:32Z",
+        "at": "2026-12-18T06:33Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Fresh read-only Studio re-read of the finished test",
+          "Record the draw in the thumbnail ledger and open a records PR",
+          "Report on HOS desk and park for Chief merge"
+        ],
+        "note": "Prior J6336 read 06:12Z: T052 finished, not enough impressions, arm 1 live"
       }
     },
     {
