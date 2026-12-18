@@ -587039,16 +587039,21 @@
           "at": "2026-12-18T09:52Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Heartbeat at 09:52:27Z (~4m after save): Studio reports VIDEO_PROCESSING_STATUS_PROCESSING ('Video editing is in progress...'); re-checking in 3 minutes."
+        },
+        {
+          "at": "2026-12-18T09:57Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Step 3 complete: VIDEO_PROCESSING_STATUS_EDITED (8:41 / 520583ms, Public unchanged, End screen auto-shifted -19998ms to 500627ms with all 3 elements intact). Updated live chapters to 0:00/1:05/2:29/4:01/6:11 (saved 09:56:46Z, reload-verified). Non-primary asset (auto-ASR) regeneration in progress; re-checking before close."
         }
       ],
-      "remaining_action": "Waiting for Studio Editor processing of Cut A (0:06:00-0:26:00, -19.998s) to complete, then updating chapters and verifying captions/end screen",
+      "remaining_action": "Writing HOS trim receipt & production-status.md note, OWB LEARNINGS.md row 55, HOS desk post, and queuing 7-day readback",
       "due": "2026-12-19T18:00:00Z",
       "kind": "studio",
       "plain": "Cutting 20 seconds of questions from the start of the live Periodic Table film, where half the viewers left",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-18T09:52Z",
+        "at": "2026-12-18T09:57Z",
         "by": "gemini",
         "plan": [
           "Reload live Studio and verify exact Cut A timestamps",
@@ -587057,7 +587062,7 @@
           "Read back live state and record docs/learnings/desk post",
           "Queue 7-day post-trim readback"
         ],
-        "note": "Heartbeat at 09:52:27Z (~4m after save): Studio reports VIDEO_PROCESSING_STATUS_PROCESSING ('Video editing is in progres"
+        "note": "Step 3 complete: VIDEO_PROCESSING_STATUS_EDITED (8:41 / 520583ms, Public unchanged, End screen auto-shifted -19998ms to "
       },
       "taskKeys": [
         "HOS:002"
