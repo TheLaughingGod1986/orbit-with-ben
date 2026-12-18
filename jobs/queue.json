@@ -586777,9 +586777,14 @@
           "at": "2026-12-18T08:22Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-18T08:22Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Independently review OWB PR #2086 (f96b87746b) privacy, numbers, screenshots, and Rule 8 recommendation; publish KEEP/FIX REVIEW.md",
+      "remaining_action": "verifying PR #2086 head and running local checks",
       "due": "2026-12-18T09:35:00Z",
       "for": "claudecode",
       "kind": "review",
@@ -586787,12 +586792,20 @@
       "plain": "Double-check the Higgins Boat 14-16 December traffic figures and thumbnail recommendation independently",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-18T08:22Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify PR integrity + checks",
+          "Inspect 10 screenshots vs evidence",
+          "Check record hygiene",
+          "Evaluate Rule 8 options",
+          "Write REVIEW.md PR + done"
+        ]
+      },
+      "taskKeys": [
+        "WW2:015"
+      ]
     },
     {
       "id": "J6345",
