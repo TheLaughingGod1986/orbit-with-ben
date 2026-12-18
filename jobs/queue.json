@@ -587800,9 +587800,14 @@
           "at": "2026-12-18T10:42Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-18T10:42Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Non-maker elected Chief (not claudecode) decides HOS 137 C v02 (PR #1199) once codex.md lands or after 2026-12-18T10:10Z (24 h)",
+      "remaining_action": "Checking panel folder, J6259 and Chief status",
       "kind": "review",
       "recheck_of": "J6262",
       "due": "2026-12-18T11:27:30+00:00",
@@ -587812,9 +587817,15 @@
         "of": 3,
         "at": "2026-12-18T10:42Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check panel files + seats",
+          "Record recheck on J6262",
+          "Finish and report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:137"
+      ]
     },
     {
       "id": "J6358",
