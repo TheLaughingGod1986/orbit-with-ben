@@ -585948,15 +585948,20 @@
           "at": "2026-12-18T06:06Z",
           "by": "gemini",
           "what": "step 2 of 3 done: Verified all 3 J6232 prerequisites NOT MET: (1) HOS PR #1197 still OPEN with 0 comments and status.json vo=doing; (2) ai_spend Flow ledger still at 2026-12-14 (9,954 cr) with Omni 1.2 Flash 6s/8s, Nano Banana 2.1 9:16, Veo 3.1 Lite LP unconfirmed; (3) no Chief build commission queued or posted"
+        },
+        {
+          "at": "2026-12-18T06:06Z",
+          "by": "gemini",
+          "what": "step 3 of 3 done: Recorded unmet condition on J6232 via jobs.py wait (--type input --recheck J6337 --check-at 2026-12-18T12:15:00Z) and refreshed J6232 remaining_action"
         }
       ],
-      "remaining_action": "Record unmet waiting condition on J6232 (--recheck J6337), finish J6337, and post report",
+      "remaining_action": "Verification complete; closing J6337 and posting studio thread report",
       "kind": "review",
       "recheck_of": "J6232",
       "due": "2026-12-18T07:03:00+00:00",
       "due_kind": "condition-verification",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
         "at": "2026-12-18T06:06Z",
         "by": "gemini",
@@ -585965,7 +585970,7 @@
           "Verify Flow UI pricing, ai_spend reconciliation and build commission status",
           "Update J6232 wait or reopen state, finish J6337 and report"
         ],
-        "note": "Verified all 3 J6232 prerequisites NOT MET: (1) HOS PR #1197 still OPEN with 0 comments and status.json vo=doing; (2) ai"
+        "note": "Recorded unmet condition on J6232 via jobs.py wait (--type input --recheck J6337 --check-at 2026-12-18T12:15:00Z) and re"
       },
       "taskKeys": [
         "HOS:137"
