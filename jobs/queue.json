@@ -1,5 +1,5 @@
 {
-  "next_id": 6361,
+  "next_id": 6362,
   "jobs": [
     {
       "id": "J0001",
@@ -588158,6 +588158,36 @@
       "taskKeys": [
         "HOS:008"
       ]
+    },
+    {
+      "id": "J6361",
+      "title": "HOS 137: build Arm C v03 thumbnail SAVED BY / MOULD (0-credit Flow Petri dish)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief ruling J6262 (Gemini elected acting Chief, 18 Dec 2026): retain B v01 WRONG / RESISTOR (2bc9326b...) as launch/default and A v02 CRACKED / GLASS (0c0158e4...) as Test & Compare B per J6257. C v02 RESISTOR / STARTED / HEART (d0f68d32..., HOS PR #1199) is FIX and PR #1199 is closed: (1) HOOK fails because RESISTOR STARTED HEART overclaims against locked FACT_NOTES_v02.md Rows 1-7 (the 1956 1 MOhm resistor made an oscillator squeg in a 1.8 ms heartbeat-like pulse; a redesigned pacemaker later paced living hearts in 1958/1960, rather than starting a stopped heart) and uses clunky telegraphese; (2) the 1.081x crop slices off the top oscilloscope bezel, violating §2.7 (every object fully in frame); (3) sharing B's plate makes B and C near-duplicates at 168x94, wasting the third T&C arm (§2.9).\n\nBuild a visually distinct, rule-compliant third arm **C v03: SAVED BY / MOULD** (2 lines, 3 words: SAVED BY cream, MOULD gold, HOS serif display lettering with small gold scroll flourishes):\n1. **Plate (0 Flow credits, £0 cash):** Mint one fresh 16:9 plate via **Flow Image Nano Banana 2.1** on the open Flow browser tab (CDP :9222, `reuse_page`, HOS `picture_route: flow_only`; NEVER Vertex). Hard guard: confirm the Flow UI shows **0 credits** before clicking generate (matching `FLOW_MINT_LOG_J6234_v02.json`: 0 credits, £0). If Flow shows >0 credits, STOP and block for Chief without spending.\n2. **References & Subject:** Attach live style reference `00_Brand/Channel-Setup/style/long/001_how_did_we_discover_germs.jpg` and Explorer reference `01_Character/05_Generation-References/hos-explorer-reference-v01.jpg`. Depict Alexander Fleming's 3 September 1928 Petri dish at St Mary's Hospital, London (`FACT_NOTES_v02.md` Rows 16-20; `accidental_inventions_script_master_v02.md` lines 13 & 91-98): one giant painted 3D cartoon glass Petri dish occupying ~2/3 of the frame on the right on a warm sunlit wooden laboratory bench, holding a distinct fuzzy blue-green Penicillium mould colony ringed by a luminous, crystal-clear bacteria-free halo contrasting clearly against warm golden-cream bacterial colonies outside the halo. Explorer small in the lower left looking in wonder toward the dish (garnish only). Clean dark/warm upper-left band for lettering; bottom-right duration badge corner (`1060..1264, 610..704`) completely clear; **every object fully in frame** (§2.7, zero clipped dish rim or Explorer); **zero AI-generated text** anywhere in the plate.\n3. **Code typography & checks:** Compose `SAVED BY` (cream) / `MOULD` (gold) in the HOS serif lettering style (matching `_compose_hos_137_thumbs_v02.py`) cleanly inside the upper-left band, off the Petri dish and clear of the Explorer and badge. Check big 2-line legibility at 168x94 (`thumb_preview.py`), live HOS family match (`style_sheet.py` vs live 001-004), provisional 8:30 duration-badge ABC 168x94 sheet (B v01 + A v02 + C v03, explicitly provisional until final cut), and ABC family sheet. Verify zero title-word repetition (§2.5) and locked-fact accuracy (§2.6, script line 13 \"life-saving mould\").\n4. **Deliverables & provenance:** Preserve ALL existing NAS originals untouched (`A v01/v02`, `B v01`, `C v01`, `C v02` — never overwrite or delete anything on NAS; hash-verify before and after). Save versioned NAS master `Selected/hos_137_thumb_C_saved_by_mould_v03.jpg`, source plate + `.create.json`, preview/style/ABC sheets, `FLOW_MINT_LOG_J<id>_v03.json`, and `THUMBS_INDEX_v03.json` (preserving `THUMBS_INDEX_v02.json` untouched). Update `status.json` thumbnails stage as `doing` waiting for independent review (never mark the stage `done`). Run `check_all.sh 137` (ALL CHECKS PASS) and `status_board.py --check`, and open a HOS PR (do not merge).\n5. **Independent review & guardrails:** Arrange independent non-maker review (excluding whichever agent builds C v03) and park for non-maker elected Chief acceptance before use. No upload, schedule, Studio test, title/script/VO/description change, or Ben ask. Existing long-VO (J6247 / PR #1197), picture-commission (`generation_authorized: false`), and Ben final-watch holds stand.\n",
+      "ref": "",
+      "film": "137",
+      "stage": "thumbs",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-18T11:55Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-18T11:55Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Mint 0-credit Flow Nano Banana 2.1 Petri-dish plate and compose HOS 137 Arm C v03 SAVED BY / MOULD",
+      "due": "2026-12-20T18:00:00Z",
+      "kind": "thumb",
+      "plain": "Building a distinct third thumbnail (Fleming's mouldy Petri dish) for Accidental Inventions"
     }
   ],
   "focus": [
