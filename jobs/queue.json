@@ -587365,16 +587365,21 @@
           "at": "2026-12-18T10:42Z",
           "by": "gemini",
           "what": "step 3 of 6 done: Data API + Studio readback PASS: maxres matches D1 (1280x720, MAE 0.33, PSNR 44.02 dB, etag 1797590526), all metadata/privacy/captions byte-identical, screenshots archived on NAS"
+        },
+        {
+          "at": "2026-12-18T10:45Z",
+          "by": "gemini",
+          "what": "step 4 of 6 done: Opened ww2-channel PR #514 (f91a07d, pr_checks clean) with status.json exact UTC 2026-12-18T10:42:07Z and J6351_THUMBNAIL_SWAP_READBACK.json"
         }
       ],
-      "remaining_action": "Record exact UTC swap time in WW2 015 status.json and receipt via clean worktree PR",
+      "remaining_action": "Record swap line in BREAKOUT_TESTS_2026-12.md via clean worktree PR and post studio thread line",
       "due": "2026-12-20T12:00:00Z",
       "kind": "studio",
       "plain": "Putting the new thumbnail on the live Higgins Boat film and checking it took",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 6,
-        "at": "2026-12-18T10:42Z",
+        "at": "2026-12-18T10:45Z",
         "by": "gemini",
         "plan": [
           "Verify D1 and Lesson 8 reload",
@@ -587384,7 +587389,7 @@
           "Update BREAKOUT_TESTS and thread",
           "Queue post-swap read"
         ],
-        "note": "Data API + Studio readback PASS: maxres matches D1 (1280x720, MAE 0.33, PSNR 44.02 dB, etag 1797590526), all metadata/pr"
+        "note": "Opened ww2-channel PR #514 (f91a07d, pr_checks clean) with status.json exact UTC 2026-12-18T10:42:07Z and J6351_THUMBNAI"
       },
       "taskKeys": [
         "WW2:015"
