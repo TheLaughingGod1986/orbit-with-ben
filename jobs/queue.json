@@ -590355,9 +590355,14 @@
           "at": "2026-12-18T20:59Z",
           "by": "gemini",
           "what": "step 0 of 6 done: Claimed J6385; noticed approved_deliver matched flying_28x manifest on OWB:ASK:J6376, so slow_motion_rain needs its own package before upload"
+        },
+        {
+          "at": "2026-12-18T21:02Z",
+          "by": "gemini",
+          "what": "step 1 of 6 done: Verified v05 SHA-256 fd6fbe11...9c25, gate_shorts_open PASS (2026-12-28), thumb_preview PASS, Mon 28 Dec 11:30Z empty on live YouTube with 7d gap after Mon 21 Dec Titan Short"
         }
       ],
-      "remaining_action": "Verifying v05 master SHA-256, live YouTube Shorts schedule & spacing, and 032 Short package templates",
+      "remaining_action": "Building slow_motion_rain 11_Upload-Package manifest + en-GB SRT in a clean worktree and running dry-run validation",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -590380,9 +590385,9 @@
         "handled": true
       },
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 6,
-        "at": "2026-12-18T20:59Z",
+        "at": "2026-12-18T21:02Z",
         "by": "gemini",
         "plan": [
           "Verify v05 master & schedule slot",
@@ -590392,7 +590397,7 @@
           "Verify live read-back, Related video & cover",
           "Record UPLOADS/status & post report"
         ],
-        "note": "Claimed J6385; noticed approved_deliver matched flying_28x manifest on OWB:ASK:J6376, so slow_motion_rain needs its own "
+        "note": "Verified v05 SHA-256 fd6fbe11...9c25, gate_shorts_open PASS (2026-12-28), thumb_preview PASS, Mon 28 Dec 11:30Z empty on"
       },
       "taskKeys": [
         "OWB:032"
