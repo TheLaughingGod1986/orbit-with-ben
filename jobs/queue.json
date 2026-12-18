@@ -589601,6 +589601,11 @@
           "at": "2026-12-18T17:57Z",
           "by": "claudecode",
           "what": "step 3 of 4 done: R2 watch id owb-032-s5-v05 uploaded; fetched back 200, 18,888,965 bytes, SHA-256 fd6fbe11...c79c25 matches"
+        },
+        {
+          "at": "2026-12-18T17:57Z",
+          "by": "claudecode",
+          "what": "waits on Ben: Watch Titan Short 5 (slow-motion rain, v05): sound, motion, 6.5 vs 9.5 mm / 9 vs 1.6 m/s graphics, and loop feel (by 2026-12-26 18:00 London)"
         }
       ],
       "remaining_action": "Registering the watch id and the Needs-your-review card",
@@ -589621,7 +589626,14 @@
       },
       "taskKeys": [
         "OWB:032"
-      ]
+      ],
+      "awaits_ben": {
+        "what": "Watch Titan Short 5 (slow-motion rain, v05): sound, motion, 6.5 vs 9.5 mm / 9 vs 1.6 m/s graphics, and loop feel",
+        "file": "OWB UAT/032_short05_slow_motion_rain_v05/032_short_slow_motion_rain_v05.mp4",
+        "version": "v05",
+        "due": "2026-12-26T18:00Z",
+        "ifNot": "stays unscheduled"
+      }
     }
   ],
   "focus": [
