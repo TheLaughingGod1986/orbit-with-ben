@@ -589001,15 +589001,20 @@
           "at": "2026-12-18T15:31Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Verified NAS v04 master sha256 6c770730da692e7a5cbb0246f9a4ee3ba3a318e570c17bef169b9f2e8bd99aae (14,191,437 bytes) in both 10_Shorts/ and 06_Final-Exports/v04/, companion files present, v01-v03 untouched"
+        },
+        {
+          "at": "2026-12-18T15:32Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Copied v04 mp4 + frame0/cover/contact sheet/report/meta to OWB UAT/033_short04_v04/, verified iCloud & R2 (owb-033-v04-3a7e767c0a04cd647577) exact sha256 6c770730...9aae (14,191,437 bytes)"
         }
       ],
-      "remaining_action": "Copying verified v04 pack to iCloud OWB UAT/033_short04_v04/ and uploading to R2 watch store",
+      "remaining_action": "Running jobs.py awaits, publishing board, and verifying Needs your review card and Play link",
       "kind": "studio",
       "plain": "Stage the Uranus Miranda cliff Short for Ben to watch",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-18T15:31Z",
+        "at": "2026-12-18T15:32Z",
         "by": "gemini",
         "plan": [
           "Verify NAS v04 hash & review pack",
@@ -589017,7 +589022,7 @@
           "Register awaits card & verify Play link",
           "Post thread report & update job state"
         ],
-        "note": "Verified NAS v04 master sha256 6c770730da692e7a5cbb0246f9a4ee3ba3a318e570c17bef169b9f2e8bd99aae (14,191,437 bytes) in bo"
+        "note": "Copied v04 mp4 + frame0/cover/contact sheet/report/meta to OWB UAT/033_short04_v04/, verified iCloud & R2 (owb-033-v04-3"
       },
       "taskKeys": [
         "OWB:033"
