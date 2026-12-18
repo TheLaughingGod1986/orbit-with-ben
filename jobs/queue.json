@@ -1,5 +1,5 @@
 {
-  "next_id": 6367,
+  "next_id": 6368,
   "jobs": [
     {
       "id": "J0001",
@@ -588785,6 +588785,37 @@
       "taskKeys": [
         "OWB:033"
       ]
+    },
+    {
+      "id": "J6367",
+      "title": "Orbit Uranus long oASsmqZfWU4: move its Private schedule from Sun 20 Dec to Sun 27 Dec 18:00 London (red lane at 2 days)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "**Why:** the 2-day lane check (Chief sweep, 18 Dec 14:41) is RED. BRIGHT SIDE Series (393k subscribers) posted a Uranus long film, 'Something BAD Is Happening to Uranus's Core', on 17 Dec. The rule: red at 2 days moves the Private schedule back a week. The read is in `05_Analytics/scorecard/scores.json` under OWB:033 `laneChecks`.\n\n**Steps (Orbit Studio browser on the Mini, Studio desk lock; must finish before Sun 20 Dec 17:00Z):**\n1. Reload the video's Studio page and read what is live (lesson 8): privacy, schedule, title, thumbnail and the T033 test state. It must be Private and scheduled for 2026-12-20T18:00:00Z. If it is already Public, stop: never touch a live video.\n2. Change only the scheduled time to **Sun 27 Dec 2026 18:00 London (2026-12-27T18:00:00Z)**. Keep it Private and scheduled, no Premiere. Change nothing else: title (a new title waits on Ben's answer), thumbnail, test, description, end screen.\n3. Read back through Studio and the Data API (`status.publishAt`). Then:\n   - update `02_Video-Projects/033_*/status.json` `air` to 2026-12-27 with a dated note, and regenerate STATUS.md;\n   - update the long's entry in `UPLOADS.json` if it carries the go-public time;\n   - move or cancel any Buffer post set for the old go-public time (AGENTS.md: Buffer follows any hold), with `buffer-mirror.ts check`.\n4. **Lesson 6:** post one line on the studio thread with the id, old and new publishAt, and \"OK'd by Chief claude (red lane rule)\".\n5. **Shorts:** Shorts 1 and 2 are already held until the long is public. Confirm nothing scheduled before 27 Dec points its Related video at this long. If one does, re-point it to a public long and record it.\n\nNever: make it public, delete, re-upload, or touch the test. £0.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-18T15:08Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-18T15:08Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Move the Uranus long's schedule to 27 Dec 18:00Z in Studio, read back, update records and Buffer",
+      "due": "2026-12-19T18:00:00Z",
+      "kind": "studio",
+      "plain": "Moving the Uranus film's go-live from this Sunday to next Sunday, because a big channel just covered Uranus",
+      "urgent": 4
     }
   ],
   "focus": [

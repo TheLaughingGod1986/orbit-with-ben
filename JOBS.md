@@ -5,7 +5,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 **Focus film: 034, OWB:034.** Its jobs go first (Ben, 8 Oct: one film at a time).
 
-**Urgent, in this order: J2040, J3559, J3537.** After recorded deadlines, before other ready work.
+**Urgent, in this order: J2040, J3559, J3537, J6367.** After recorded deadlines, before other ready work.
 
 | Job | Needs | Status | Who | ETA (UTC) | Title | Ref |
 |---|---|---|---|---|---|---|
@@ -100,6 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6358 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6359 | mini | blocked | gemini | – | studio · Field Order History Higgins long FY9D-R2ORPo: post-swap 48h read (19-20 Dec PT) |  |
 | J6366 | mini | blocked | claudecode | – | 033 edit · assembly · OWB 033 Short 4 v04 (J6365 FIX): rebuild Miranda cliff Short fixing M05 9:16 graphic, shadow-key bleed, M07 duration & hygiene |  |
+| J6367 | mini | open | – | – | studio · Orbit Uranus long oASsmqZfWU4: move its Private schedule from Sun 20 Dec to Sun 27 Dec 18:00 London (red lane at 2 days) |  |
 
 Recently finished:
 
