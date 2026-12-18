@@ -584696,15 +584696,20 @@
           "at": "2026-12-18T02:05Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Pinned SHA-256 hashes verified at ww2 HEAD 9dd735cd; beginning diff and claims audit"
+        },
+        {
+          "at": "2026-12-18T02:06Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified all pinned SHA-256 hashes, 31/32 unchanged paragraphs byte-identical to v04, only P04 changed (62->45 words), SCRIPT.md 1:1 with NARRATION_v05.txt, and all 78 shots/timings verified programmatically"
         }
       ],
-      "remaining_action": "Verifying v05 narration diff against v04 and 1:1 SCRIPT.md parity",
+      "remaining_action": "Opening BB-6, BB-25, BB-20, and NHHC-75 live to verify P04 and P29",
       "kind": "facts",
       "plain": "Re-check WW2 023 Seabees v05 changed P04 words, P29 live Navy source, and v05 picture cues",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-18T02:05Z",
+        "at": "2026-12-18T02:06Z",
         "by": "gemini",
         "plan": [
           "Verify v05 hashes & diff",
@@ -584713,7 +584718,7 @@
           "Audit v05 picture cues, captions & records",
           "Write CLAIMS_CHECK_v05.md & open ww2 PR"
         ],
-        "note": "Pinned SHA-256 hashes verified at ww2 HEAD 9dd735cd; beginning diff and claims audit"
+        "note": "Verified all pinned SHA-256 hashes, 31/32 unchanged paragraphs byte-identical to v04, only P04 changed (62->45 words), S"
       },
       "taskKeys": [
         "WW2:023"
