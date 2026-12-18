@@ -189,3 +189,34 @@ never moved silently. The next audit re-checks the change on the newer films and
   - the Stuka and Every Planet 48 h reads;
   - the stakes-word forward check;
   - video length on new films only.
+
+## 18 Dec 2026: no new Orbit or HOS reads; search-first and short titles tested; no change
+
+- **New reads.**
+  - Stuka (FOH 018, 6/6, `YR4Hbvg5-iw`) 48 h: 105 impressions, all Search, 0% click rate. FOH is judged apart.
+  - FOH now: score against 48 h impressions +0.54 (n 8), with the new-channel pilots still in it.
+  - No new Orbit or HOS 48 h read. Every Planet (OWB 064, 6/6) had 32 impressions at about 37 h; its 48 h read is due 18 Dec 18:05Z. HOS 011 did not air: moved to 11 Feb 2027, picture not ready.
+- **Benchmark (`scorecard.build`, 32 Orbit + HOS longs): unchanged.**
+  - Score against 48 h impressions **+0.27** (shuffle p 0.07). Orbit +0.55 (n 23), HOS -0.30 (n 9), all three pooled +0.40 (n 40).
+  - By part: competition +0.21, busy +0.19, search -0.04.
+  - Median impressions by step: 2/6 8, 3/6 14.5, 4/6 16, 5/6 19, 6/6 29.
+  - 28-day views -0.11 (n 15).
+- **Input tested 1: the title starts with the plain search phrase (rule 26 search-first; no credits).**
+  - Only 3 of 32 titles start with it (median 8 impressions, against 16 for the rest).
+  - Adding a point lowers the score's link to **+0.20**, a change of -0.08 to -0.01 leaving out any one film. Rejected.
+  - Caveat: titles are as they are now, and several were retitled after launch.
+- **Input tested 2: a short title, 40 characters or fewer.**
+  - Lifts the link to +0.33, but the gain is only +0.02 to +0.07 leaving out any one film. That is under the 0.05 bar.
+  - All 7 short titles launched before 9 Nov, when the search-first titles began. Within the early films the link is +0.32; there are none late.
+  - Confounded with time. Kept as a candidate for new films only.
+- **Seen in passing.** The four biggest 48 h launches were Saturn 466, Venus 384, Atom 211 and Periodic Table 82. All four are short, plain questions about one famous subject. Saturn and Venus were Home-feed trials that converted at 2% (`05_Analytics/owb/HOME_TRIALS_SATURN_VENUS_2026-12-18.md`).
+- **Re-scores (10 credits):**
+  - Hobart's (FOH 010, airs 22 Dec, breakout test): under 750 searches a month, competition 54, top markets none.
+  - Atlantic Wall (FOH idea, film 021, for J5476/J5477): 58,457 searches a month (-43% trend), competition 51, top markets BD 22%, NL 17%, DE 11%. No English-speaking market in the top 3, and vidIQ gave no US monthly figure. The film's market check fails unless US demand of 3,000+ a month is shown.
+- **Last change re-checked (2 Dec 4/6 bar):** no new Orbit/HOS read against it. Kept.
+- **Change:** none.
+- **Next (Mon 21 Dec):**
+  - the Every Planet 48 h read;
+  - Dambusters (19 Dec) and Uranus (20 Dec) 48 h reads;
+  - stakes words and short titles on new films only;
+  - the format-test readouts on 22, 26 and 30 Dec.
