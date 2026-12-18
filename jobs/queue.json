@@ -588409,9 +588409,14 @@
           "at": "2026-12-18T12:21Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-18T12:21Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Await non-gemini Chief ruling on J6247 / HOS PR #1197 (Part 01 VO), live Flow UI pricing & ai_spend reconciliation, and separate Chief build commission",
+      "remaining_action": "Verify HOS 137 long-VO Chief ruling, PR #1197, and status.json",
       "kind": "review",
       "recheck_of": "J6232",
       "due": "2026-12-18T13:20:38+00:00",
@@ -588429,9 +588434,15 @@
         "of": 3,
         "at": "2026-12-18T12:21Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check HOS 137 VO ruling and PR #1197",
+          "Check Flow pricing ledger and build commission",
+          "Update J6232 hold or reopen and finish J6364"
+        ]
+      },
+      "taskKeys": [
+        "HOS:137"
+      ]
     }
   ],
   "focus": [
