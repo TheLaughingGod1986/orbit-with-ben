@@ -99,6 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6356 | mini | blocked | gemini | – | studio · History of Science Periodic Table long AL_-qlWko_g: 7-day post-trim readback (J6347) |  |
 | J6358 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6359 | mini | blocked | gemini | – | studio · Field Order History Higgins long FY9D-R2ORPo: post-swap 48h read (19-20 Dec PT) |  |
+| J6370 | mini | open | – | – | for claudecode · review · Independent review of OWB PR #2101 (fix [alarm buffer] clean-day false alarm & missed_runs pagination) | PR #2101 (dd01ff9b17) |
 
 Recently finished:
 
