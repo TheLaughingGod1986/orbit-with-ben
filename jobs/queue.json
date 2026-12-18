@@ -589219,19 +589219,32 @@
           "at": "2026-12-18T16:35Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-18T16:36Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Picked 032 Titan (4 Shorts, tied lowest, none in flight; 031 leftovers screened out J4423, 033 has short04 parked). Stretch: VO s06+s39+s40 36.60-38.90, 291.18-313.92 (~24.9 s) 'rain falls in slow motion', teach = CODE rain r28/r29 9 m/s vs 1.6 m/s"
         }
       ],
-      "remaining_action": "Prepare the next Orbit Short from approved existing material",
+      "remaining_action": "Port the 032 Short 3 builder to the rain stretch and render",
       "kind": "assembly",
       "backlog": "owb-short-from-locked",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-18T16:35Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-18T16:36Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Pick film and stretch",
+          "Port builder and render",
+          "Run all gates",
+          "PR, #99 post, park for Chief"
+        ],
+        "note": "Picked 032 Titan (4 Shorts, tied lowest, none in flight; 031 leftovers screened out J4423, 033 has short04 parked). Stre"
+      },
+      "taskKeys": [
+        "OWB:032"
+      ]
     }
   ],
   "focus": [
