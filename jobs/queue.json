@@ -588342,9 +588342,14 @@
           "at": "2026-12-18T12:41Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-18T12:41Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "HOS 137: independent review of C v03 SAVED BY / MOULD thumbnail (not claudecode)",
+      "remaining_action": "Inspecting NAS files, SHA-256 hashes, and HOS PR #1216 provenance",
       "due": "2026-12-20T18:00:00Z",
       "for": "gemini",
       "kind": "review",
@@ -588359,12 +588364,19 @@
       "model": "gemini-agy",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-18T12:41Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect NAS hashes & PR #1216 provenance",
+          "Visually inspect C v03 & sheets",
+          "Verify HOS §2 rules & locked facts",
+          "Open OWB review PR & park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "HOS:137"
+      ]
     },
     {
       "id": "J6363",
