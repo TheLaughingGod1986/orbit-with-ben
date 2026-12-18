@@ -590340,9 +590340,14 @@
           "at": "2026-12-18T20:58Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-18T20:59Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done: Claimed J6385; noticed approved_deliver matched flying_28x manifest on OWB:ASK:J6376, so slow_motion_rain needs its own package before upload"
         }
       ],
-      "remaining_action": "Upload to YouTube Studio as Private",
+      "remaining_action": "Verifying v05 master SHA-256, live YouTube Shorts schedule & spacing, and 032 Short package templates",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -590366,12 +590371,22 @@
       },
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-18T20:58Z",
+        "of": 6,
+        "at": "2026-12-18T20:59Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify v05 master & schedule slot",
+          "Build & verify slow_motion_rain upload package",
+          "Run pre-upload gates & dry-run",
+          "Upload Private + schedule via youtube:package",
+          "Verify live read-back, Related video & cover",
+          "Record UPLOADS/status & post report"
+        ],
+        "note": "Claimed J6385; noticed approved_deliver matched flying_28x manifest on OWB:ASK:J6376, so slow_motion_rain needs its own "
+      },
+      "taskKeys": [
+        "OWB:032"
+      ]
     }
   ],
   "focus": [
