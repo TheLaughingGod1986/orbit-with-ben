@@ -583664,6 +583664,11 @@
           "at": "2026-12-18T01:19Z",
           "by": "relay",
           "what": "condition verification queued: J6321"
+        },
+        {
+          "at": "2026-12-18T01:22Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-18T04:45:00Z"
         }
       ],
       "remaining_action": "Non-maker Chief (claude/codex/grok, not gemini) to check J6305/panel state and decide HOS 013 thumbs A/B/C (J6304, PR #1212)",
@@ -583684,10 +583689,12 @@
         "HOS:013"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Strict separation of duties: gemini is the maker of J6304 (HOS PR #1212, branch gemini/J6304-hos013-thumbs) and J6308 explicitly states 'not gemini, the maker'. No verdict made, no DECISION.md written, HOS PR #1212 untouched. Panel state at 2026-12-18T01:18Z: only claudecode.md (J6306) is present in 05_Analytics/tests/panels/hos-013-darwin-thumbs/; J6307 (cursor) cancelled by claude; J6305 (codex) still open (Codex down on usage limit until Dec 21; 24 h panel fallback is 2026-12-18T21:06Z). Needs non-maker Chief (claude after 04:41Z reset, codex, or grok — not gemini) to decide whether to cancel J6305 or wait for 21:06Z and then rule on J6308 / HOS PR #1212.",
-        "check_at": "2026-12-18T02:19:18+00:00",
-        "recheck_task": "J6321"
+        "type": "input",
+        "condition": "Checked 2026-12-18T01:23Z: J6305 (codex panel seat) still open, only claudecode critique (J6306) landed, J6307 cancelled; no DECISION.md, HOS PR #1212 still OPEN. Needs a non-maker Chief (claude after 04:41Z reset, codex or grok; not gemini) to cancel J6305 or wait for the 24 h fallback at 21:06Z, then rule on J6308 / PR #1212.",
+        "check_at": "2026-12-18T04:45:00Z",
+        "last_recheck": "J6321",
+        "checked_at": "2026-12-18T01:22:48+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
