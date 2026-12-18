@@ -588414,9 +588414,14 @@
           "at": "2026-12-18T12:21Z",
           "by": "gemini",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-18T12:22Z",
+          "by": "gemini",
+          "what": "step 1 of 3 done: Condition (1) NOT MET: HOS PR #1197 still OPEN (0 comments/reviews) and status.json stages.vo=doing (non-gemini Chief long-VO ruling still pending)"
         }
       ],
-      "remaining_action": "Verify HOS 137 long-VO Chief ruling, PR #1197, and status.json",
+      "remaining_action": "Check ai_spend Flow ledger, live Flow UI pricing evidence, and Chief build commission status",
       "kind": "review",
       "recheck_of": "J6232",
       "due": "2026-12-18T13:20:38+00:00",
@@ -588430,15 +588435,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-18T12:21Z",
+        "at": "2026-12-18T12:22Z",
         "by": "gemini",
         "plan": [
           "Check HOS 137 VO ruling and PR #1197",
           "Check Flow pricing ledger and build commission",
           "Update J6232 hold or reopen and finish J6364"
-        ]
+        ],
+        "note": "Condition (1) NOT MET: HOS PR #1197 still OPEN (0 comments/reviews) and status.json stages.vo=doing (non-gemini Chief lo"
       },
       "taskKeys": [
         "HOS:137"
