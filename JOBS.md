@@ -100,6 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6358 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6359 | mini | blocked | gemini | – | studio · Field Order History Higgins long FY9D-R2ORPo: post-swap 48h read (19-20 Dec PT) |  |
 | J6366 | mini | blocked | claudecode | – | 033 edit · assembly · OWB 033 Short 4 v04 (J6365 FIX): rebuild Miranda cliff Short fixing M05 9:16 graphic, shadow-key bleed, M07 duration & hygiene |  |
+| J6369 | mini | open | – | – | 033 upload · studio · OWB 033 Short 4 (Miranda cliff) v04: stage for Ben's watch | 7843874770 |
 
 Recently finished:
 
