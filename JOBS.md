@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6370 | mini | blocked | claudecode | – | for claudecode · review · Independent review of OWB PR #2101 (fix [alarm buffer] clean-day false alarm & missed_runs pagination) | PR #2101 (dd01ff9b17) |
 | J6371 | mini | blocked | gemini | – | chief · Non-gemini Chief decision and merge: OWB PR #2101 and review note PR #2102 (J6370) | PR #2101 (dd01ff9b17) + PR #2102 (b58122435c) |
 | J6373 | mini | blocked | claudecode | – | 032 edit · assembly · OWB 032 Short 5 v04 (J6372 FIX): rebuild slow-motion rain Short fixing back-to-back graphics, title collision, swath edges & SRT |  |
-| J6374 | mini | open | – | – | studio · First-day check at 6 h: "How Would You Light a Fire on Titan?" (McBNig_XScA) |  |
+| J6374 | mini | claimed | gemini | 2026-12-18T17:56Z | studio · First-day check at 6 h: "How Would You Light a Fire on Titan?" (McBNig_XScA) |  |
 
 Recently finished:
 
