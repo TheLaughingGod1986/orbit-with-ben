@@ -685,8 +685,8 @@ def grok_post_age(at: dt.datetime, after=None):
     return int((at - parse(last)).total_seconds() // 60)
 
 
-def state_of(agent: str, at: dt.datetime) -> tuple:
-    """(up, why) for one agent in the chain."""
+def state_of(agent: str, at: dt.datetime, data=None) -> tuple:
+    """(up, why) for one agent in the chain. `data` is the queue a caller already holds (J6383): None reads it."""
     if agent == "claude":
         claude_beat_state(at)  # a newer heartbeat clears its old down mark before election
     mark = read_json(d("down", agent + ".json"))
@@ -718,7 +718,7 @@ def state_of(agent: str, at: dt.datetime) -> tuple:
         return False, "no Grok post on the thread in the last {} h".format(fresh // 60) + (
             f"; last jobs.py run {int((at - beat).total_seconds() // 3600)} h ago" if beat else "")
     if agent == "claude":
-        out, why = claude_out(at, read_json(STUDIO / "jobs" / "queue.json") or {})
+        out, why = claude_out(at, data if data is not None else read_json(STUDIO / "jobs" / "queue.json") or {})
         if out:
             return False, why
         beat = ((read_json(d("claude_beat.json")) or {}).get("beat") or {}).get("at")
@@ -742,18 +742,18 @@ def override(at: dt.datetime):
     return o if o.get("agent") and at < until else None
 
 
-def acting(at: dt.datetime, repo: str | None = None):
+def acting(at: dt.datetime, repo: str | None = None, data=None):
     """The chain with each agent's state, and the first one that's up (or None). Ben's override (a Chief such as
     Claude, who isn't woken on the Mini) comes after Grok and ahead of the Mini CLIs. `repo="hos"` walks the
-    History of Science chain (Grok first)."""
+    History of Science chain (Grok first). `data`: the queue a caller already holds, so it is not re-read (J6383)."""
     order = chain(repo)
-    rows = [(a,) + state_of(a, at) for a in order]
+    rows = [(a,) + state_of(a, at, data) for a in order]
     first = next((a for a, up, _ in rows if up), None)
     o = override(at)
     if o and o.get("agent") in order:
         return rows, first   # already a link in the chain: its own up/down state decides
     if o and o.get("agent") == "claude" and first != "chief":
-        out, why = claude_out(at, read_json(STUDIO / "jobs" / "queue.json") or {})
+        out, why = claude_out(at, data if data is not None else read_json(STUDIO / "jobs" / "queue.json") or {})
         if out:
             # Ben, 14 Oct 2026: while Claude is out of usage the next one down runs as Chief, and Claude takes it back
             # by itself when its heartbeat returns.
@@ -763,10 +763,11 @@ def acting(at: dt.datetime, repo: str | None = None):
     return rows, first
 
 
-def is_elected_chief(agent: str, at: dt.datetime, repo: str | None = None) -> bool:
+def is_elected_chief(agent: str, at: dt.datetime, repo: str | None = None, data=None, acted=None) -> bool:
     """Authority belongs to the elected role, never to a worker merely running a Chief's model.
     `repo="hos"` asks who is Chief for History of Science, which can differ from orbit-with-ben."""
-    return bool(agent and acting(at, repo)[1] == agent)
+    # `data`/`acted`: the queue and an acting(at, repo) result the caller already holds (J6383).
+    return bool(agent and (acted if acted is not None else acting(at, repo, data))[1] == agent)
 
 
 # J3966 (Ben, 27 Nov 2026 23:54: "Nothing running"): Claude is elected while its heartbeat is fresh, but it is a cloud
@@ -833,7 +834,7 @@ def stale_chief_delegate(at, job, data=None, available=None, capabilities=None):
     for agent in ("claudecode", "gemini", "codex"):
         if agent in producers or agent in busy or (available is not None and agent not in available):
             continue
-        if state_of(agent, at)[0] and not workflow.capability_problem(job, agent, at, caps):
+        if state_of(agent, at, data)[0] and not workflow.capability_problem(job, agent, at, caps):
             return agent
     return ""
 
@@ -1376,7 +1377,7 @@ def queue_publish_jobs(at: dt.datetime) -> list:
     return added
 
 
-def delegate_for(at: dt.datetime, job: dict | None, acted=None) -> tuple:
+def delegate_for(at: dt.datetime, job: dict | None, acted=None, data=None) -> tuple:
     """(stand-in, elected Chief) for this role job, or ("", "") when nothing is delegated.
 
     When the elected Chief for the job's chain cannot run the job's `needs` (Claude for a Mini job), the first agent
@@ -1386,14 +1387,14 @@ def delegate_for(at: dt.datetime, job: dict | None, acted=None) -> tuple:
     if job and chief_handoff_excluded(job):
         return "", ""
     if job and (stale_chief_job(job, at) or (job.get("status") == "claimed" and any("delegated_from:" in h.get("what", "") for h in job.get("history", [])))):
-        elected = (acted if acted is not None else acting(at, job_chain(job)))[1]
-        delegate = stale_chief_delegate(at, job)
+        elected = (acted if acted is not None else acting(at, job_chain(job), data))[1]
+        delegate = stale_chief_delegate(at, job, data)
         return (delegate, elected) if delegate and elected else ("", "")
     if not job or not workflow.role_job(job) or job.get("needs") not in DELEGABLE_NEEDS:
         return "", ""
     slug = job_chain(job)
     order = chain(slug)
-    rows, elected = acted if acted is not None else acting(at, slug)
+    rows, elected = acted if acted is not None else acting(at, slug, data)
     if not elected or elected not in CHIEF_RUNS or job.get("needs") in CHIEF_RUNS[elected]:
         return "", ""
     # Below the elected Chief in the chain; a Chief named by Ben's override from outside the chain sits ahead of it all.
@@ -1403,23 +1404,28 @@ def delegate_for(at: dt.datetime, job: dict | None, acted=None) -> tuple:
     return (stand_in, elected) if stand_in else ("", "")
 
 
-def delegated_from(agent: str, at: dt.datetime, job: dict | None) -> str:
-    """The elected Chief that `agent` stands in for on this one role job, or "" (delegate_for)."""
+def delegated_from(agent: str, at: dt.datetime, job: dict | None, data=None, acted=None) -> str:
+    """The elected Chief that `agent` stands in for on this one role job, or "" (delegate_for).
+    `data`/`acted`: the queue and acting(at, job_chain(job)) a caller already holds, so neither is re-read (J6383)."""
     if not agent:
         return ""
-    stand_in, elected = delegate_for(at, job)
+    stand_in, elected = delegate_for(at, job, acted, data)
     return elected if stand_in == agent else ""
 
 
-def elected_for(agent: str, at: dt.datetime, job: dict | None) -> bool:
+def elected_for(agent: str, at: dt.datetime, job: dict | None, data=None, acted=None) -> bool:
     """True when `agent` is the Chief for this job's channel, or its delegated Chief for this job (delegated_from).
-    A home-channel job calls the two-argument check, so existing stand-ins keep working."""
+    A home-channel job calls the two-argument check, so existing stand-ins keep working.
+    `data`: the queue the caller already holds; `acted`: its acting(at, job_chain(job)) result. Both optional: None
+    reads them as before. One `jobs.py next` scan re-read the 36 MB queue twice per Chief-role row (J6383)."""
     slug = job_chain(job)
     if workflow.is_review(job or {}) and stale_chief_job(job, at):
-        return bool(delegated_from(agent, at, job))
-    if (is_elected_chief(agent, at, slug) if slug else is_elected_chief(agent, at)):
+        return bool(delegated_from(agent, at, job, data, acted))
+    # Without data/acted, the call keeps its old shape (code that wraps is_elected_chief(agent, at, repo) still works).
+    extra = {k: v for k, v in (("data", data), ("acted", acted)) if v is not None}
+    if (is_elected_chief(agent, at, slug, **extra) if slug else is_elected_chief(agent, at, **extra)):
         return True
-    return bool(delegated_from(agent, at, job))
+    return bool(delegated_from(agent, at, job, data, acted))
 
 
 def chief_fingerprint(job: dict) -> str:

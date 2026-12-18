@@ -533,11 +533,28 @@ def is_macbook(agent: str) -> bool:
     return bool(re.fullmatch(r"macbook(?:-\d+)?", str(agent or "")))
 
 
-def claimable(data: dict, job: dict, can: set[str], at: dt.datetime, agent: str = "") -> bool:
+def claimable(data: dict, job: dict, can: set[str], at: dt.datetime, agent: str = "", memo: dict | None = None) -> bool:
+    # J6383: only open and (stalled) claimed rows can ever be claimed (workflow.claimable). Say no to the rest before
+    # the Chief election, the leases and the capability reports are read: a done Chief row used to re-read the 36 MB
+    # queue twice, so one `next` scan over ~1,080 such rows spun the CPU for 4-5 min.
+    if job.get("status") not in ("open", "claimed"):
+        return False
+    # One scan at one `at` passes one `memo` (choose_next): the leases, capability reports and acting Chief per chain
+    # are read once, and the queue in hand is reused instead of re-read. None keeps the direct call as it was.
+    memo = {} if memo is None else memo
+
+    def once(key, read):
+        if key not in memo:
+            memo[key] = read()
+        return memo[key]
+
     # J6154: a parked review the elected Chief reopened is a Chief duty too; its
     # chief identity only exempts it from plan pacing (workflow.chief_duty).
-    chief = agent if ((workflow.role_job(job) or workflow.chief_reopened_review(job, agent))
-                      and chief_relay.elected_for(agent, at, job)) else ""
+    chief = ""
+    if workflow.role_job(job) or workflow.chief_reopened_review(job, agent):
+        chain = chief_relay.job_chain(job) or None
+        acted = once(("acting", chain), lambda: chief_relay.acting(at, chain, data))
+        chief = agent if chief_relay.elected_for(agent, at, job, data, acted) else ""
     if is_macbook(agent) and "macbook" in can and macbook_portable(job, data):
         # Same checks as any claim, with the job seen as a MacBook job; an addressed job runs that agent's CLI there.
         job = {k: v for k, v in job.items() if k != "for"} | {"needs": "macbook"}
@@ -547,7 +564,8 @@ def claimable(data: dict, job: dict, can: set[str], at: dt.datetime, agent: str 
             return False
         if not routing.lane_fits(job, agent):
             return False
-    return workflow.claimable(job, data["jobs"], at, agent, chief, can, chief_relay.current_execution(at), chief_relay.worker_capabilities())
+    return workflow.claimable(job, data["jobs"], at, agent, chief, can, once("execution", lambda: chief_relay.current_execution(at)),
+                              once("capabilities", chief_relay.worker_capabilities))
 
 
 def _claude_flagged_out(at: dt.datetime) -> bool:
@@ -929,7 +947,8 @@ def choose_next(data, agent, can, at, job_id=""):
             return None
         held.update(status="open", by="", since="", eta="")
         log(held, at, agent, f"released: {agent} can't resume it ({str(stuck)[:120]}); progress kept")
-    return next((j for j in ordered(data, at) if (not job_id or j["id"] == job_id) and claimable(data,j,can,at,agent)), None)
+    memo = {}  # J6383: one scan at one `at` reads the leases, capabilities and acting Chief once
+    return next((j for j in ordered(data, at) if (not job_id or j["id"] == job_id) and claimable(data,j,can,at,agent,memo)), None)
 
 
 def yield_monthly_for_request(data, request_id, owned, at):
