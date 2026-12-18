@@ -63,7 +63,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5226 | mini | blocked | claudecode | – | 006 upload · studio · FOH 006 Mosquito (9YeKm3e2xto): 48-hour and 7-day reads with impressions by source |  |
 | J5227 | mini | blocked | – | – | 018 upload · studio · FOH 018 Stuka (YR4Hbvg5-iw): 7-day read with impressions by source (15-21 Dec Pacific) |  |
 | J5229 | mini | blocked | gemini | – | studio · Read back Round-1 thumbnail tests T055, T056, T057 on ziKBPJ6FY0U, m09jUdwC5hk and Yk1tLh23rko (14-day) |  |
-| J5288 | mini | blocked | codex | – | 023 script · for codex · script · WW2 023 Seabees: script v02 fixing J5283 claims check, archive #49, SOURCES URLs, Rule 2/4 and J5284 stranger read |  |
 | J5380 | mini | blocked | claudecode | – | review · Field Order History: did Mosquito and Stuka kickstart growth? If not, strategy review for Ben |  |
 | J5435 | mini | blocked | macbook-2 | – | 011 upload · listing · HOS 011 Anesthesia: human-story test title and description line 1 |  |
 | J5436 | cloud | blocked | – | – | review · Breakout tests: read the results and report to Ben |  |
@@ -106,7 +105,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6305 | mini | open | – | – | HOS:013 thumbs · for codex · review · Packaging panel (codex): HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) | J6304 |
 | J6308 | any | blocked | gemini | – | HOS:013 thumbs · chief · Packaging panel decision: HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) | J6304 |
 | J6319 | mini | open (after J6318) | – | – | 013 edit · for macbook-2 · review · HOS 013: independent review of cut v02 before Ben's watch |  |
-| J6323 | any | blocked | gemini | – | 023 script · chief · WW2 023 Seabees: Chief review and script-lock decision after J6322 v05 claims re-clearance | J5288, J5784, J6322, J5436, J6211 |
 | J6332 | any | open | – | – | review · Verify condition for J6330 |  |
 | J6333 | mini | open | – | – | 034 upload · studio · OWB 034 Pluto Short 5 v05: stage for Ben's watch |  |
 
@@ -120,5 +118,5 @@ Recently finished:
 - J6326 done: Pluto Short 5: independent review of v05 render-unlock PR and exact-cut enrolment candidate (done)
 - J6325 done: Pluto Short 5: v05 render-unlock path and metadata cleanup (fail-closed until enrolled) (done)
 - J6324 done: Verify condition for J5729 (NOT MET. J5729 stays blocked; wait recorded (last_recheck J6324, next check 2026-12-19T02:30Z). Still missing an accepted corrected P4:09b Squire start. Since J6097: no queue job J6098-J6323 commissions one; HOS PR1060 (J5743 Squire guide v03 + driver fix, no image/acceptance) merged 17 Dec 23:40Z 79aa3b39; no other Squire/P4:09b commit on HOS origin/main 54759901; no new P4_09b/Squire file on NAS 011 since 16 Dec 02:00Z; PR1056 still OPEN draft, 0 reviews. Needs a Chief commission of a Squire start from the merged v03 guide.)
+- J6323 done: WW2 023 Seabees: Chief review and script-lock decision after J6322 v05 claims re-clearance (Locked v05 body P02-P32 (NARRATION_v05 sha 5f1ac321...; ww2 02_Video-Projects/023_.../01_Script/CHIEF_LOCK_v05.md). Merged ww2 PR #510 (J6322 claims 32/32 VERIFIED; NHHC-75 live). Accepted archive share 59.3%, P04 Moreell portrait, 7.97 s schematic (re-measure after VO). P01, title and thumbnail provisional for plan part two (J6211); no VO before the 30 Dec reset.)
 - J6322 done: WW2 023 Seabees: independent v05 claims re-clearance (P04 words, P29 live source, v05 picture cues) (done)
-- J6321 done: Verify condition for J6308 (done)

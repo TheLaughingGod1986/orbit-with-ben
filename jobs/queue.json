@@ -494865,13 +494865,13 @@
       "stage": "script",
       "after": "J5284",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
-      "since": "",
+      "since": "2026-12-18T04:45Z",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-09T23:10Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/j5288-v03-chief codex/j5288-v03-chief",
+      "result": "Superseded: the script reached v05 and its body is locked (J6323). The codex/j5288-v03-chief branch is older history; nothing to publish.",
       "history": [
         {
           "at": "2026-12-09T23:10Z",
@@ -495122,9 +495122,14 @@
           "at": "2026-12-18T02:02Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-18T12:00:00Z"
+        },
+        {
+          "at": "2026-12-18T04:45Z",
+          "by": "claude",
+          "what": "done: Superseded: the script reached v05 and its body is locked (J6323). The codex/j5288-v03-chief branch is older history; nothing to publish."
         }
       ],
-      "remaining_action": "Wait for J6322 (v05 claims re-clearance) and J6323 (Chief review and script-lock decision)",
+      "remaining_action": "",
       "due": "2026-12-13T12:00:00Z",
       "kind": "script",
       "plain": "Rewriting the Seabees script to fix the fact-check flags and stranger-read notes",
@@ -495153,12 +495158,7 @@
         ],
         "note": "v03 in ww2 PR #490 (5513535): 32/32 parity, 1,234 words, 7,491 chars; picture plan v03 passes holds/archive/first-minute"
       },
-      "for": "codex",
-      "hold": {
-        "type": "dependency",
-        "condition": "Acting Chief (gemini, 18 Dec 02:02Z) scoped and queued the missing v05 re-clearance chain: J6322 (independent facts re-clearance of changed P04 words SHA 5f1ac321..., P29 live Navy source, and v05 picture cues) followed by J6323 (elected-Chief review and script-lock decision respecting J5436/J6211 FOH Plan Part Two and 30 Dec voice reset). J5288 stays held until J6322 and J6323 complete; no lock, VO, or spend.",
-        "check_at": "2026-12-18T12:00:00Z"
-      }
+      "for": "codex"
     },
     {
       "id": "J5289",
@@ -575730,7 +575730,7 @@
       "title": "FOH plan part two: put one title formula on the next six films",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Ben, 16 Dec 2026 (in chat), yes to part two of the FOH plan (orbit-with-ben `05_Analytics/tests/BREAKOUT_TESTS_2026-12.md`, ww2-channel `studio/RULES.md` plan in force).\n\nAfter the 24 Dec readout (J5436) names the winning hook:\n1. Write the one title formula in ww2-channel `00_Brand/PLAYBOOK.md` (e.g. 'The [person] Who [astonishing act]' if Dambusters and Hobart's win, 'The [machine] Built to [astonishing act]' if Stuka wins) and one sharper channel promise.\n2. Retitle the next six FOH films to that formula, starting with the P-38 film (WW2:019, Tue 29 Dec): each title from the film's own narration, the searched name moved to description line 1, the channel's honesty rules kept (no fear framing, no hedges, no copied titles). Record each in its 11_Upload-Package.\n3. If a film is already uploaded, change only the title and description line 1 in Studio, after reloading what is live (lesson 8).\nLength stays about 25 minutes (voice plan). Shorts stay paused. No spend. Park the titles for the elected Chief before any upload.",
+      "body": "Ben, 16 Dec 2026 (in chat), yes to part two of the FOH plan (orbit-with-ben `05_Analytics/tests/BREAKOUT_TESTS_2026-12.md`, ww2-channel `studio/RULES.md` plan in force).\n\nAfter the 24 Dec readout (J5436) names the winning hook:\n1. Write the one title formula in ww2-channel `00_Brand/PLAYBOOK.md` (e.g. 'The [person] Who [astonishing act]' if Dambusters and Hobart's win, 'The [machine] Built to [astonishing act]' if Stuka wins) and one sharper channel promise.\n2. Retitle the next six FOH films to that formula, starting with the P-38 film (WW2:019, Tue 29 Dec): each title from the film's own narration, the searched name moved to description line 1, the channel's honesty rules kept (no fear framing, no hedges, no copied titles). Record each in its 11_Upload-Package.\n3. If a film is already uploaded, change only the title and description line 1 in Studio, after reloading what is live (lesson 8).\nLength stays about 25 minutes (voice plan). Shorts stay paused. No spend. Park the titles for the elected Chief before any upload.\n\nChief (claude, 18 Dec, J6323): WW2 023 Seabees is in the formula run. Its v05 body is locked; rewrite only P01 (the opening line with the title question) and the title to the formula, then queue a claims recheck of the new P01.",
       "ref": "",
       "film": "",
       "stage": "",
@@ -575753,6 +575753,11 @@
           "at": "2026-12-16T23:00Z",
           "by": "relay",
           "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-17T00:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-12-18T04:45Z",
+          "by": "claude",
+          "what": "Seabees P01 + title added to the formula run"
         }
       ],
       "remaining_action": "Apply the formula the 24 Dec readout picks to the P-38 film and the next five FOH films",
@@ -584822,13 +584827,13 @@
       "stage": "script",
       "after": "J6322",
       "eta_min": 45,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
-      "since": "2026-12-18T02:20Z",
+      "since": "2026-12-18T04:45Z",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-18T02:01Z",
-      "result": "Waiting for: Strict separation / non-self-merge: gemini authored J6322 WW2 PR #510 (CLAIMS_CHECK_v05.md) and claudecode authored J5784 v05; no independent verifier or higher Chief is up (codex hit Dec 21 limit, grok down, cursor down until Dec 24). Waiting for preferred independent Chief claude (usage reset 2026-12-18T04:41:00Z); auto-reopens at 2026-12-18T04:45:00Z to avoid self-merging PR #510 without independent verification and prevent a relay spin-loop. WW2:023 targets Jan 2027 (post-J5436 24 Dec readout and 30 Dec voice reset).",
+      "result": "Locked v05 body P02-P32 (NARRATION_v05 sha 5f1ac321...; ww2 02_Video-Projects/023_.../01_Script/CHIEF_LOCK_v05.md). Merged ww2 PR #510 (J6322 claims 32/32 VERIFIED; NHHC-75 live). Accepted archive share 59.3%, P04 Moreell portrait, 7.97 s schematic (re-measure after VO). P01, title and thumbnail provisional for plan part two (J6211); no VO before the 30 Dec reset.",
       "history": [
         {
           "at": "2026-12-18T02:01Z",
@@ -584874,9 +584879,14 @@
           "at": "2026-12-18T02:24Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-18T04:45:00Z"
+        },
+        {
+          "at": "2026-12-18T04:45Z",
+          "by": "claude",
+          "what": "done: Locked v05 body P02-P32 (NARRATION_v05 sha 5f1ac321...; ww2 02_Video-Projects/023_.../01_Script/CHIEF_LOCK_v05.md). Merged ww2 PR #510 (J6322 claims 32/32 VERIFIED; NHHC-75 live). "
         }
       ],
-      "remaining_action": "Preferred independent Chief claude (after 04:41Z reset) to independently review/merge WW2 PR #510, rule on v05 archive share (59.25%), P04 S08 Moreell portrait, 7.97 s @ 128 wpm opening schematic margin, FOH Plan Part Two (J5436/J6211) boundary, and update J5288 + 023/status.json",
+      "remaining_action": "",
       "kind": "chief",
       "plain": "Review J6322 v05 claims re-clearance, rule on v05 archive share/P04 portrait, and decide WW2 023 script lock under FOH Plan Part Two",
       "progress": {
@@ -584895,13 +584905,7 @@
       },
       "taskKeys": [
         "WW2:023"
-      ],
-      "hold": {
-        "type": "date",
-        "condition": "Strict separation / non-self-merge: gemini authored J6322 WW2 PR #510 (CLAIMS_CHECK_v05.md) and claudecode authored J5784 v05; no independent verifier or higher Chief is up (codex hit Dec 21 limit, grok down, cursor down until Dec 24). Waiting for preferred independent Chief claude (usage reset 2026-12-18T04:41:00Z); auto-reopens at 2026-12-18T04:45:00Z to avoid self-merging PR #510 without independent verification and prevent a relay spin-loop. WW2:023 targets Jan 2027 (post-J5436 24 Dec readout and 30 Dec voice reset).",
-        "check_at": "2026-12-18T04:45:00Z",
-        "release": "auto"
-      }
+      ]
     },
     {
       "id": "J6324",
