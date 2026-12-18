@@ -101,7 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6305 | mini | open | – | – | HOS:013 thumbs · for codex · review · Packaging panel (codex): HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) | J6304 |
 | J6308 | any | blocked | gemini | – | HOS:013 thumbs · chief · Packaging panel decision: HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) | J6304 |
 | J6319 | mini | open (after J6318) | – | – | 013 edit · for macbook-2 · review · HOS 013: independent review of cut v02 before Ben's watch |  |
-| J6344 | mini | open | – | – | 015 upload · for claudecode · review · `mini-claude-opus-5-5` · J5739: independent non-producer review of OWB PR #2086 (FOH 015 14-16 Dec read & Rule 8) |  |
+| J6344 | mini | claimed | claudecode | 2026-12-18T10:22Z | 015 upload · for claudecode · review · `mini-claude-opus-5-5` · J5739: independent non-producer review of OWB PR #2086 (FOH 015 14-16 Dec read & Rule 8) |  |
 | J6345 | any | open (after J6344) | – | – | 015 upload · chief · J5739: non-producer Chief merge and Rule 8 decision on FOH 015 (OWB PR #2086) |  |
 
 Recently finished:
