@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6232 | mini | blocked | codex | – | 137 shots · review · HOS 137: re-time the picture plan to the passed voice-overs and price it |  |
 | J6255 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6259 | mini | open | – | – | 137 thumbs · for codex · review · Packaging panel (codex): HOS 137 corrected thumbnail C v02 RESISTOR / STARTED / HEART (J6258, PR #1199) |  |
-| J6262 | any | claimed | claudecode | 2026-12-18T02:52Z | 137 thumbs · chief · Packaging panel decision: HOS 137 corrected thumbnail C v02 RESISTOR / STARTED / HEART (J6258, PR #1199) |  |
+| J6262 | any | blocked | claudecode | – | 137 thumbs · chief · Packaging panel decision: HOS 137 corrected thumbnail C v02 RESISTOR / STARTED / HEART (J6258, PR #1199) |  |
 | J6268 | mini | blocked | gemini | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): post and pin comment once Public (Sat 19 Dec 17:00Z) |  |
 | J6269 | mini | blocked | gemini | – | 014 upload · studio · Field Order History analytics read -wX7mzNM4DY 48h |  |
 | J6295 | mini | open (after J5092) | – | – | review · `gemini-argon` · Retention autopsy (48h): "The Dive Bomber Built to Pull Out Even If Its Pilot Blacked Out" (YR4Hbvg5-iw) |  |
