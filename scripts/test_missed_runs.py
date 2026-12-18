@@ -59,6 +59,49 @@ class Misses(unittest.TestCase):
         self.assertTrue(m.already_posted("buffer", NOW, ["x", "[alarm buffer] buffer missed: ..."]))
         self.assertFalse(m.already_posted("claude", NOW, ["[alarm buffer] buffer missed"]))
 
+    def test_recent_comments_paginates_past_100_items_for_dedupe(self):
+        pages = {
+            1: [{"body": f"note {i}", "trusted": True} for i in range(100)],
+            2: [{"body": "[alarm buffer] untrusted", "trusted": False},
+                {"body": "[alarm buffer] buffer missed: last 30.0 h ago", "trusted": True}],
+        }
+        calls = []
+
+        class FakeThread:
+            PR = 264
+
+            @staticmethod
+            def api(method, path):
+                calls.append((method, path))
+                page = int(path.split("&page=")[1].split("&")[0])
+                return pages.get(page, [])
+
+            @staticmethod
+            def trusted(comment):
+                return bool(comment.get("trusted"))
+
+        bodies = m.recent_comments(FakeThread, "2026-12-17T17:00:00Z")
+        self.assertEqual(len(calls), 2)
+        self.assertIn("page=1&since=2026-12-17T17:00:00Z", calls[0][1])
+        self.assertIn("page=2&since=2026-12-17T17:00:00Z", calls[1][1])
+        self.assertTrue(m.already_posted("buffer", NOW, bodies))
+        self.assertFalse(any("untrusted" in b for b in bodies))
+
+    def test_buffer_check_matches_clean_empty_commit(self):
+        import subprocess, tempfile
+        from pathlib import Path
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            def git(*args):
+                return subprocess.run(['git', '-C', str(root), *args], check=True,
+                                      capture_output=True, text=True).stdout.strip()
+            git('init', '-q')
+            git('-c', 'user.name=Test', '-c', 'user.email=test@example.invalid',
+                'commit', '--allow-empty', '-qm', 'Buffer check 2026-12-18: clean (no changes)')
+            git('update-ref', 'refs/remotes/origin/main', 'HEAD')
+            check = dict(m.CHECKS["buffer"], root=root)
+            self.assertIsNotNone(m.last_seen(check, fetch=False))
+
 
 class TheRelaysFixLine(unittest.TestCase):
     def test_it_names_the_launchd_job_that_is_on_the_mini(self):
