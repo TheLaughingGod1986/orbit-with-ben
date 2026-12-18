@@ -587241,13 +587241,13 @@
       "stage": "",
       "after": "J6349",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-18T10:37Z",
-      "eta": "2026-12-18T11:07Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-18T08:57Z",
-      "result": "",
+      "result": "KEEP — pick D1 (ww2_015_thumb_D1_wooden_boat_v01.jpg, WOODEN BOAT, sha256 6b069d36683e06bd27fe33e5a4b7f65252ce5a63bad61515059900b5525daef7); PR #2089 merged locally (7bd0f813ca); review recorded in jobs/reviews/J6350/REVIEW.md (96f1d063c7). J6351 unlocked for direct single swap (no Test & Compare).",
       "history": [
         {
           "at": "2026-12-18T08:57Z",
@@ -587283,6 +587283,11 @@
           "at": "2026-12-18T10:37Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-18T10:37Z",
+          "by": "gemini",
+          "what": "done: KEEP — pick D1 (ww2_015_thumb_D1_wooden_boat_v01.jpg, WOODEN BOAT, sha256 6b069d36683e06bd27fe33e5a4b7f65252ce5a63bad61515059900b5525daef7); PR #2089 merged locally (7bd0f813ca); review recorded in jobs/reviews/J6350/REVIEW.md (96f1d063c7). J6351 unlocked for direct single swap (no Test & Compare)."
         }
       ],
       "remaining_action": "Check both new Higgins thumbnails at 168 px against Rule 2 and pick one",
@@ -587305,7 +587310,8 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "jobs/reviews/J6350/REVIEW.md"
     },
     {
       "id": "J6351",
