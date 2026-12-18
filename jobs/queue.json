@@ -1,5 +1,5 @@
 {
-  "next_id": 6328,
+  "next_id": 6329,
   "jobs": [
     {
       "id": "J0001",
@@ -562245,6 +562245,11 @@
           "at": "2026-12-17T03:38Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-17T09:40:00Z"
+        },
+        {
+          "at": "2026-12-18T03:41Z",
+          "by": "relay",
+          "what": "condition verification queued: J6328"
         }
       ],
       "remaining_action": "Wait for the v06 correction, its independent review and the Chief decision",
@@ -562272,10 +562277,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (codex J6231, 17 Dec 03:38Z): J6048 independently FIXed the v05 image. J6196 independent successor review and merged J6197 decision (HOS PR1187, decision 0b4cedc7) confirm no valid attributable replacement output and NO IMAGE ACCEPTANCE. J6224 accepted disabled v06 code only; no rebinding, arming or execution, with whole-project coverage proof missing. J6115 remains permanently STOP-held; J6116/J6117 dependencies and J6044/J5924/all film holds remain. Needs a separately scoped proof-source observation, independent review and Chief decision before any live successor commission, then actual attributable output, independent image review and separate Chief acceptance. No Create, retry, acceptance or stage PASS authorised.",
-        "check_at": "2026-12-17T09:40:00Z",
+        "check_at": "2026-12-18T04:41:31+00:00",
         "last_recheck": "J6231",
         "checked_at": "2026-12-17T03:38:32+00:00",
-        "checked_by": "codex"
+        "checked_by": "codex",
+        "recheck_task": "J6328"
       },
       "escalated_at": "2026-12-15T14:50Z"
     },
@@ -585216,6 +585222,37 @@
         "OWB:034"
       ],
       "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/issues/2029#issuecomment-7829234042"
+    },
+    {
+      "id": "J6328",
+      "title": "Verify condition for J6046",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6046: NOT MET (codex J6231, 17 Dec 03:38Z): J6048 independently FIXed the v05 image. J6196 independent successor review and merged J6197 decision (HOS PR1187, decision 0b4cedc7) confirm no valid attributable replacement output and NO IMAGE ACCEPTANCE. J6224 accepted disabled v06 code only; no rebinding, arming or execution, with whole-project coverage proof missing. J6115 remains permanently STOP-held; J6116/J6117 dependencies and J6044/J5924/all film holds remain. Needs a separately scoped proof-source observation, independent review and Chief decision before any live successor commission, then actual attributable output, independent image review and separate Chief acceptance. No Create, retry, acceptance or stage PASS authorised.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6046 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-18T03:41Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-18T03:41Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for the v06 correction, its independent review and the Chief decision",
+      "kind": "review",
+      "recheck_of": "J6046",
+      "due": "2026-12-18T04:41:31+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
