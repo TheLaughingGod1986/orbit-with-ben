@@ -105,12 +105,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6350 | mini | blocked | claudecode | – | review · Field Order History Higgins long FY9D-R2ORPo: 168 px check of the two new thumbnails, pick one |  |
 | J6351 | mini | open (after J6350) | – | – | studio · Field Order History Higgins long FY9D-R2ORPo: swap the live thumbnail to the picked design (single swap, no test) |  |
 | J6352 | mini | open | – | – | studio · Orbit: read back three finished thumbnail tests (T021 Magnetic Field, T054 Star Enters, T010) and record them in the ledger |  |
-| J6353 | mini | claimed | claudecode | 2026-12-18T11:26Z | review · Verify condition for J2537 |  |
 | J6354 | mini | open | – | – | 034 upload · studio · Package and upload OWB 034 short v05 (Watch Pluto Short 5 (v05): question, loop and the 'after astronomers' join) Private, 2026-12-23T11:30Z |  |
 | J6355 | mini | blocked | gemini | – | studio · Orbit Saturn rings long 55AEQwvs36g: 7-day post-trim readback (J6346) |  |
 
 Recently finished:
 
+- J6353 done: Verify condition for J2537 (done)
 - J6349 done: Field Order History Higgins long FY9D-R2ORPo: build the WOODEN BOAT thumbnail (and a no-words version) from LoC fsa.8b04645 (done)
 - J6346 done: Orbit Saturn rings long 55AEQwvs36g: trim the stay-with-me promise and chapter card from the live opening (Studio Editor, same video) (Live Cut A saved 2026-12-18T09:01:10Z (0:09:12-0:21:12, exact -12.000s / 288f at 24fps; PT9M20S -> PT9M8S, 547085ms, VIDEO_PROCESSING_STATUS_EDITED, Public unchanged, T048 FINISHED, no Revert to original). Chapters (0:00/1:57/3:27/5:45/7:11, saturn_long_description_v05.txt), retimed 144-cue en-GB captions (saturn_long_v03f_en-GB_trimJ6346.srt, serving; original unchanged), and auto-shifted end screen (527127ms, 3 elements) verified. PR #2088 (6238f69353) + PR #2090 (2150648ec3) merged (trim_J6346 receipt, UPLOADS.json, LEARNINGS.md row 54). 7-day post-trim readback queued as J6355 (date hold 2026-12-25T10:00:00Z).)
 - J6345 done: J5739: non-producer Chief merge and Rule 8 decision on FOH 015 (OWB PR #2086) (Chief (claude, non-producer elected): PR #2086 and #2087 KEEP, merged locally as a95e73ba75 / 013d15cf35. Rule 8: single thumbnail swap, Option 1 (fsa.8b04645, WOODEN BOAT or no words). Build J6349, check J6350, swap J6351. No trim (48.7% avg viewed). Ruling jobs/reviews/J6345/CHIEF_RULING.md.)
@@ -120,4 +120,3 @@ Recently finished:
 - J6341 done: Verify condition for J5477 (done)
 - J6340 done: Field Order History channel totals read 2026-12-18 (done)
 - J6339 done: Verify condition for J5924 (done)
-- J6338 done: Verify condition for J6262 (Condition NOT MET for J6262 (HOS:137) at 2026-12-18T06:19Z. Kept J6262 blocked with updated wait (--type input --recheck J6338 --check-at 2026-12-18T10:15:00Z) and refreshed remaining_action: (1) panel dir has only gemini.md (J6260, f37061a175); J6259 (codex) still open with no codex.md/PR/branch (codex down on usage limit until Dec 21 23:05); J6261 (cursor) cancelled; 24 h from 2026-12-17T10:10Z panel creation does not elapse until 2026-12-18T10:10Z; (2) separation of duties stands (claudecode built C v02 in J6258, HOS PR #1199 still OPEN; Claude cloud down since 04:41Z). Posted thread report #7832158668. Zero spend, no media/YouTube/schedule changes.)
