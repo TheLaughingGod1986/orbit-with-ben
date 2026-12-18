@@ -588883,9 +588883,14 @@
           "at": "2026-12-18T15:13Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-18T15:13Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for the fresh Mustang re-score in J6025; upload only after 6/6 and a fresh free slot",
+      "remaining_action": "Checking WW2:011 re-score and slot",
       "kind": "review",
       "recheck_of": "J4938",
       "due": "2026-12-10T18:00:00+00:00",
@@ -588903,8 +588908,11 @@
         "of": 3,
         "at": "2026-12-18T15:13Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read hold + scorecard",
+          "Record recheck on J4938",
+          "Finish and report"
+        ]
       }
     }
   ],
