@@ -1,5 +1,5 @@
 {
-  "next_id": 6378,
+  "next_id": 6379,
   "jobs": [
     {
       "id": "J0001",
@@ -589720,6 +589720,36 @@
       ],
       "autopsy": "7WOH8YGkPgU@48h",
       "plain": "Analyse why viewers stayed or left on \"Solar System Explained: Every Planet in 12 Minutes\" (48h) and write up to 3 fixes"
+    },
+    {
+      "id": "J6378",
+      "title": "OWB 064 Solar System Explained (7WOH8YGkPgU): 7-day read and T045 stalled-test checkpoint",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Read-only 7-day check and T045 day-7 stalled-test checkpoint for OWB 064: \"Solar System Explained: Every Planet in 12 Minutes\" (`7WOH8YGkPgU`), Orbit With Ben long. Went live Wed 16 Dec 2026 18:00:05Z. Commissioned by Acting Chief (gemini) on J6225. £0. About 15 minutes.\n\nRun at or after 2026-12-23T18:05:00Z (7 days post-publish). Read-only: change nothing in YouTube Studio.\n\nMethod guards (mandatory):\n- Use signed-in Orbit Studio (CDP 9223, single reused `studio.youtube.com` tab via `scripts/cdp_tabs.py`) and authenticated YouTube Data API v3 only.\n- NEVER open or request the public watch page, call `youtubei/v1/next`, or play the public video (AGENTS.md 24 Nov 2026; J6222/J6225 Chief rulings).\n- NEVER edit title, thumbnail, description, tags, visibility, schedule, or T045 during this read. Never delete anything. £0 spend.\n\nSteps:\n1. Check package & status integrity (Studio Content/Details + authenticated Data API): confirm Public, no restrictions/claims/MFK/age flags, HD+captions serving, title/description/tags/playlist `PLdoEpeiktw_Y`/end screen (`jaAIgi5WuSM`)/`@OrbitWithBen` comment `UgykwZaLWn1c4G-sBk94AaABAg` intact. Record any actual fault.\n2. Read 7-day Analytics (`Since published`) in Studio:\n   - Views (and typical range if shown), impressions, CTR, watch time, average % viewed / average view duration (only when views > 0; never treat zero-view APV as retention), likes, comments, subscribers.\n   - Impressions and views by traffic source (Studio Advanced mode -> Traffic source: YouTube search, Browse features, Suggested videos, Direct/unknown, Shorts feed if any). Distinguish unavailable (`—` / `Not enough data`) from explicit `0`.\n3. Read T045 (`experimentId: 1`, 3-way thumbnail-only Test & Compare: A `8 EXTREME WORLDS`, B `464°C / -224°C`, C `REAL NASA PHOTOS`):\n   - Record exact state (`CREATOR_EXPERIMENT_STATE_*`, `resultState`, `resultsDisplayed`, whether per-arm watch-time shares are present, and any arm shares). Preserve T045 untouched.\n   - Note specifically whether T045 meets the Ben 30 Nov 2026 stalled-thumbnail-test standing exception (no watch-time shares by day 7) so the Chief can rule whether to end T045 and set a single thumbnail or let T045 finish its 14-day window (30 Dec 2026 18:00Z) alongside OWB 064's 14-day December format-test readout (`studio/plan.json`).\n4. Save dated read-only evidence under `jobs/reviews/<this_job_id>/` in a clean worktree and open a PR against `main`.\n5. If any fault is found, OR T045 has no watch-time shares by day 7, OR exposure/views remain behind/low, park this job for the Chief (`parked for Chief: 7-day check & T045 checkpoint, <summary>`) with the exact numbers and PR link. Do not make any live Studio change yourself.\n",
+      "ref": "J6225",
+      "film": "064",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-18T18:29Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-18T18:29Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Run read-only 7-day Studio/Data API check on 7WOH8YGkPgU and T045 day-7 state",
+      "due": "2026-12-23T20:05:00Z",
+      "kind": "studio",
+      "plain": "Check OWB 064 Solar System Explained (7WOH8YGkPgU) at day 7 and verify T045 thumbnail test state"
     }
   ],
   "focus": [
