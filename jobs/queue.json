@@ -586160,9 +586160,14 @@
           "at": "2026-12-18T06:19Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-18T06:19Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Await the independently accepted replacement surgery announcement image from the revised guide",
+      "remaining_action": "Reading J5924 history and successor state",
       "kind": "review",
       "recheck_of": "J5924",
       "due": "2026-12-18T07:12:35+00:00",
@@ -586180,9 +586185,15 @@
         "of": 3,
         "at": "2026-12-18T06:19Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J5924 history",
+          "Check successor jobs and PRs",
+          "Record recheck"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
