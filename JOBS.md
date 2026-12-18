@@ -103,7 +103,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6348 | mini | blocked | – | – | studio · Field Order History Mosquito long 9YeKm3e2xto: swap to the colour NO GUNS thumbnail and name the plane in description line 1 (after its 7-day window) |  |
 | J6350 | mini | blocked | claudecode | – | review · Field Order History Higgins long FY9D-R2ORPo: 168 px check of the two new thumbnails, pick one |  |
 | J6351 | mini | open (after J6350) | – | – | studio · Field Order History Higgins long FY9D-R2ORPo: swap the live thumbnail to the picked design (single swap, no test) |  |
-| J6352 | mini | claimed | gemini | 2026-12-18T10:46Z | studio · Orbit: read back three finished thumbnail tests (T021 Magnetic Field, T054 Star Enters, T010) and record them in the ledger |  |
 | J6354 | mini | open | – | – | 034 upload · studio · Package and upload OWB 034 short v05 (Watch Pluto Short 5 (v05): question, loop and the 'after astronomers' join) Private, 2026-12-23T11:30Z |  |
 | J6355 | mini | blocked | gemini | – | studio · Orbit Saturn rings long 55AEQwvs36g: 7-day post-trim readback (J6346) |  |
 | J6356 | mini | blocked | gemini | – | studio · History of Science Periodic Table long AL_-qlWko_g: 7-day post-trim readback (J6347) |  |
@@ -111,6 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 Recently finished:
 
 - J6353 done: Verify condition for J2537 (done)
+- J6352 done: Orbit: read back three finished thumbnail tests (T021 Magnetic Field, T054 Star Enters, T010) and record them in the ledger (done)
 - J6349 done: Field Order History Higgins long FY9D-R2ORPo: build the WOODEN BOAT thumbnail (and a no-words version) from LoC fsa.8b04645 (done)
 - J6347 done: History of Science Periodic Table long AL_-qlWko_g: trim the rhetorical questions and promise from the live opening (Studio Editor, same video) (Trimmed HOS 002 Periodic Table AL_-qlWko_g in Studio Editor (Cut A 0:06:00-0:26:00, -19.998s, saved 2026-12-18T09:48:33Z, VIDEO_PROCESSING_STATUS_EDITED, 9:01 -> 8:41 / 520583ms, Public unchanged, no Revert to original). Updated & reload-verified chapters (0:00/1:05/2:29/4:01/6:11, all 4 cards verified), End screen auto-shifted intact (500627ms), auto-ASR async regen tracked in J6356, channel:audit 86 videos 0 errors. Opened HOS PR #1215 & OWB PR #2091 for Chief merge; posted HOS desk & OWB thread; queued 7-day readback J6356 (date hold to 2026-12-25T10:00:00Z).)
 - J6346 done: Orbit Saturn rings long 55AEQwvs36g: trim the stay-with-me promise and chapter card from the live opening (Studio Editor, same video) (Live Cut A saved 2026-12-18T09:01:10Z (0:09:12-0:21:12, exact -12.000s / 288f at 24fps; PT9M20S -> PT9M8S, 547085ms, VIDEO_PROCESSING_STATUS_EDITED, Public unchanged, T048 FINISHED, no Revert to original). Chapters (0:00/1:57/3:27/5:45/7:11, saturn_long_description_v05.txt), retimed 144-cue en-GB captions (saturn_long_v03f_en-GB_trimJ6346.srt, serving; original unchanged), and auto-shifted end screen (527127ms, 3 elements) verified. PR #2088 (6238f69353) + PR #2090 (2150648ec3) merged (trim_J6346 receipt, UPLOADS.json, LEARNINGS.md row 54). 7-day post-trim readback queued as J6355 (date hold 2026-12-25T10:00:00Z).)
@@ -119,4 +119,3 @@ Recently finished:
 - J6343 done: Chief call: Stuka YR4Hbvg5-iw Rule 8 thumbnail swap vs Breakout Test 1 (done)
 - J6342 done: Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker (25 OWB + 10 HOS longs (155 Shorts: 109 OWB + 46 HOS); CTR hits vs 4%: OWB 4/25 (h8HGfyShEHI 5.2%, 6bbbvfCx6zY 4.8%, Js6EQJ8qDi8 4.8%, -jmMROGoZCM 4.7%), HOS 7/10 (wwcjcFfC-5M 16.0%, wiyfRnsTfTY 10.5%, uAomPaOBrM8 9.1%, VbPubYd6Fbs 7.9%, _C92tIJCk8A 6.0%, YqCWYlv_LCY 5.3%, ETynHpIYLeY 5.1%); OWB 7WOH8YGkPgU (32 impr, 0 views) & f17XCtUmN-g (293 views, 36.5% stayed) now in lifetime range; omitted: HOS OhdDVA9kWBk (0 views). Commit 2c6f0b660e; board published.)
 - J6341 done: Verify condition for J5477 (done)
-- J6340 done: Field Order History channel totals read 2026-12-18 (done)
