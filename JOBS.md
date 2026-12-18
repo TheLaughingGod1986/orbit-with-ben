@@ -91,7 +91,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6218 | mini | blocked | gemini | – | 019 upload · studio · Field Order History analytics read ccoolnATNbw 48h |  |
 | J6225 | mini | blocked | codex | – | studio · First-day check at 48 h: "Solar System Explained: Every Planet in 12 Minutes" (7WOH8YGkPgU) | J6222 |
 | J6232 | mini | blocked | codex | – | 137 shots · review · HOS 137: re-time the picture plan to the passed voice-overs and price it |  |
-| J6262 | any | claimed | gemini | 2026-12-18T13:52Z | 137 thumbs · chief · Packaging panel decision: HOS 137 corrected thumbnail C v02 RESISTOR / STARTED / HEART (J6258, PR #1199) |  |
 | J6268 | mini | blocked | gemini | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): post and pin comment once Public (Sat 19 Dec 17:00Z) |  |
 | J6269 | mini | blocked | gemini | – | 014 upload · studio · Field Order History analytics read -wX7mzNM4DY 48h |  |
 | J6302 | mini | blocked | gemini | – | studio · Read back thumbnail tests T060 and T061 on Jupiter (-jmMROGoZCM) and Andromeda (ojk-dfOpAmw) (14-day) |  |
