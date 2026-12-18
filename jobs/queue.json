@@ -585343,9 +585343,14 @@
           "at": "2026-12-18T03:56Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-18T03:57Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Verified exact NAS master SHA-256 (8533f8af..., 39,962,471 bytes), inspected merged J5302 v05 evidence, and recorded demonstrated audio_input + moving_video_input capabilities"
         }
       ],
-      "remaining_action": "Verify NAS master SHA-256, inspect merged J5302 evidence, and probe real audio_input and moving_video_input capabilities",
+      "remaining_action": "Listen directly to full master audio & loop seam, watch full moving video & slow-motion seam/R02 clips, and inspect full-size WARN/cover/boundary stills",
       "kind": "qa",
       "required_capabilities": [
         "audio_input",
@@ -585361,16 +585366,17 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-18T03:56Z",
+        "at": "2026-12-18T03:57Z",
         "by": "gemini",
         "plan": [
           "Verify master hash, evidence & input capabilities",
           "Direct audio, moving-video & still QA review",
           "Draft REVIEW.md with disclosure & verdict",
           "Open OWB PR and report"
-        ]
+        ],
+        "note": "Verified exact NAS master SHA-256 (8533f8af..., 39,962,471 bytes), inspected merged J5302 v05 evidence, and recorded dem"
       },
       "taskKeys": [
         "OWB:034"
