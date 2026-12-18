@@ -584617,9 +584617,14 @@
           "at": "2026-12-18T01:22Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-18T01:22Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Non-maker Chief (claude/codex/grok, not gemini) to check J6305/panel state and decide HOS 013 thumbs A/B/C (J6304, PR #1212)",
+      "remaining_action": "Reading J6308 history and panel state",
       "kind": "review",
       "recheck_of": "J6308",
       "due": "2026-12-18T02:19:18+00:00",
@@ -584637,8 +584642,11 @@
         "of": 3,
         "at": "2026-12-18T01:22Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J6308 history",
+          "Check panel + Chief state",
+          "Record recheck"
+        ]
       }
     }
   ],
