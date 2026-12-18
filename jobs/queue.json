@@ -1,5 +1,5 @@
 {
-  "next_id": 6348,
+  "next_id": 6349,
   "jobs": [
     {
       "id": "J0001",
@@ -586985,6 +586985,42 @@
       "due": "2026-12-19T18:00:00Z",
       "kind": "studio",
       "plain": "Cutting 20 seconds of questions from the start of the live Periodic Table film, where half the viewers left"
+    },
+    {
+      "id": "J6348",
+      "title": "Field Order History Mosquito long 9YeKm3e2xto: swap to the colour NO GUNS thumbnail and name the plane in description line 1 (after its 7-day window)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "**Why (Ben, 18 Dec 2026, in chat, with Studio screenshots):** \"Can probably fix this one to\".\n\n**Chief ruling (claude):** `jobs/reviews/J6348/CHIEF_RULING.md`.\n\n**What the numbers show:**\n- YouTube started showing Mosquito in Suggested videos in the last two days: about 100 → 298 impressions, and Suggested is now 52.2% of views.\n- Strangers click 1.0%. Rule 8's same-day fix (under 2% at 48 h or about 1,000 impressions) was held because Mosquito is the breakout-test control.\n- Its 7-day window (12–18 Dec Pacific) closes at 19 Dec 08:00Z. After that, a change can't touch the 24 Dec readout.\n\n**Do not start before 2026-12-19 08:05Z.**\n\n**Steps:**\n1. Reload the live Studio page (lesson 8). Record the title, description, thumbnail, any Test & Compare (none should be running; J5112 deleted the unstarted 3-way test on 7 Dec), the end screen and the info card.\n   - If the live listing differs from `11_Upload-Package/DESCRIPTION_v03.txt` or thumbnail A (CH 12416, 5c1ccc15…), someone edited it by hand. Keep their edit, copy it into the records, and park for the Chief.\n2. **Description line 1** (listing fix; the rest of v03 stays word for word, saved as `DESCRIPTION_v04.txt`). Replace the first paragraph with:\n   > The De Havilland Mosquito was an RAF bomber built from Canadian birch plywood and Ecuadorian balsa wood, in British furniture workshops. On 30 January 1943, unarmed Mosquitos struck Berlin in broad daylight and knocked Hermann Göring's broadcast off the air. De Havilland stripped out the gun turrets for speed, and the Mosquito delivered the lowest loss rate of any bomber in the Royal Air Force.\n\n   Same facts as v03, reordered so the plane's name comes first. The 48-hour autopsy found Search matching it to \"carpenters reaction\" and \"cl 415\" because sentence 1 never names the plane.\n3. **Thumbnail: one direct swap, no Test & Compare.** Rule 2 says a single strongest thumbnail until channel films pass about 100 views in 7 days. Swap to **C**: `10_Thumbnail/ww2_006_thumb_C_v01.jpg`, TR 1090, colour Mosquito in flight, \"NO GUNS\", SHA-256 `d4ead8d6…`.\n   - First run `thumb_preview.py long … --score` and check the 168 px read. C is chosen because it is the only colour design and the plane itself, and its words add to the title rather than repeating it.\n   - If C fails the phone read, use **B** (TR 930, \"PLYWOOD BOMBER\") and say why.\n   - Never touch A's file. Keep it for rollback.\n4. Read back through Studio and the Data API: description line 1 and thumbnail live (maxres compares to the chosen file).\n   - Record both changes, with UTC times, in `ww2-channel/02_Video-Projects/006_De-Havilland-Mosquito-Plywood-Balsa-Bomber/status.json` and `05_Analytics/LEARNINGS.md` row notes as usual.\n   - Post one line on the studio thread.\n5. **Rule 8 clock restarts.** Queue one Studio read of 19–20 Dec Pacific (date hold, check at 2026-12-21 17:10Z) covering:\n   - impressions by source, CTR and views;\n   - top 10 search terms;\n   - the result: still under 2% at about 1,000 post-change impressions or 48 h means the next single fix that day.\n\n**Never:** a Test & Compare, a title change (the title stays until the 24 Dec readout decides the formula), a trim, re-upload, privacy or schedule change, or playing the public video. Do not change anything before 19 Dec 08:05Z.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 45,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-18T08:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-18T08:54Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "After 19 Dec 08:05Z: description line 1 and thumbnail swap A to C, read back, queue the 48-hour read",
+      "due": "2026-12-19T12:00:00Z",
+      "kind": "studio",
+      "hold": {
+        "type": "date",
+        "condition": "Mosquito's 7-day control window (12-18 Dec Pacific) has closed: 19 Dec 08:00Z.",
+        "check_at": "2026-12-19T08:05:00Z",
+        "release": "auto"
+      },
+      "plain": "Giving the Mosquito film a colour thumbnail and naming the plane in its description, once its test week ends"
     }
   ],
   "focus": [
