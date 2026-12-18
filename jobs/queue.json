@@ -447443,9 +447443,14 @@
           "at": "2026-12-18T12:09Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-18T12:09Z",
+          "by": "gemini",
+          "what": "step 1 of 6 done: Starting Check #2 (2026-12-18T12:00Z) for Gliese 19 Dec v6euXX2omz4 (Check #1 cleared 7 Dec)"
         }
       ],
-      "remaining_action": "At 2026-12-18T12:00Z verify McBNig_XScA Public and f17XCtUmN-g 48h stayed-to-watch >= 32.5% before Gliese 19 Dec v6euXX2omz4 airs",
+      "remaining_action": "Verify live OWB Shorts schedule, McBNig_XScA Public status, and f17XCtUmN-g 48h stayed-to-watch >= 32.5% before v6euXX2omz4 (19 Dec)",
       "due": "2026-12-18T18:00:00Z",
       "kind": "studio",
       "plain": "Check 48h stayed-to-watch and intervening Shorts before air for six uncovered OWB Shorts (starting Gliese 9 Dec)",
@@ -447456,12 +447461,19 @@
         "OWB:033"
       ],
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 1,
+        "of": 6,
         "at": "2026-12-18T12:09Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check 1 Gliese 9 Dec",
+          "Check 2 Gliese 19 Dec",
+          "Check 3 Titan 21 Dec",
+          "Check 4 Titan 25 Dec",
+          "Check 5 Betelgeuse 1 Jan",
+          "Check 6 Uranus 6 Jan"
+        ],
+        "note": "Starting Check #2 (2026-12-18T12:00Z) for Gliese 19 Dec v6euXX2omz4 (Check #1 cleared 7 Dec)"
       }
     },
     {
