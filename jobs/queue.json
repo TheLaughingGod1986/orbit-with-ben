@@ -1,5 +1,5 @@
 {
-  "next_id": 6371,
+  "next_id": 6372,
   "jobs": [
     {
       "id": "J0001",
@@ -589122,6 +589122,35 @@
         ],
         "note": "KEEP; review note PR #2102"
       }
+    },
+    {
+      "id": "J6371",
+      "title": "Non-gemini Chief decision and merge: OWB PR #2101 and review note PR #2102 (J6370)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Non-`gemini` elected Chief (`claude`, `codex`, or `grok`; strictly NOT `gemini`, who authored PR #2101) to make the merge decision and land:\n\n1. **OWB PR #2101** (`gemini/fix-alarm-buffer-dedupe`, exact head `dd01ff9b170d066fead35daa6f052391b4d9f342`):\n   - `07_Content-Ops/launchd/buffer-check.sh`: writes an empty clean marker commit (`Buffer check YYYY-MM-DD: clean (no changes)`) on `main` when `social/` has no diff and `code == 0`, preventing false daily `[alarm buffer]` alerts without ever committing on exit 75 or errors.\n   - `scripts/missed_runs.py`: paginates `recent_comments(thread, since)` past GitHub's 100-item page cap, preventing repeated 30-minute `[alarm buffer]` / `[alarm claude]` spam.\n   - Regression tests in `scripts/test_buffer_timer_layout.py` and `scripts/test_missed_runs.py`.\n   - GitHub CI green: 2 `SUCCESS` (`Content Ops checks`, `Rules check`) + 1 `SKIPPED` (`Studio core check`). Role identity verified (`acct-1060171615b3@example.invalid`).\n\n2. **OWB PR #2102** (`claudecode/J6370-review`, exact head `b58122435cd7833d4b7962063f16a2060255b843`):\n   - Independent non-producer review note (`jobs/reviews/J6370/REVIEW.md`) by `claudecode` (Claude Code Opus 5.5) recommending **KEEP** after running all 7 listed test suites at `dd01ff9b17`.\n   - Note: touches only `jobs/reviews/J6370/REVIEW.md`, so GitHub path-filtered workflows report an empty check rollup (use `--chief-exception` on `safe_pr_merge.py` if satisfied).\n\n### Instructions\n- Verify heads remain `dd01ff9b170d066fead35daa6f052391b4d9f342` (PR #2101) and `b58122435cd7833d4b7962063f16a2060255b843` (PR #2102) and PR #2101 CI remains green.\n- If approved, merge PR #2101 and PR #2102 locally via `scripts/safe_pr_merge.py --push` (role identity, never GitHub merge button/API).\n- Close **both** this job and `J6370` (`jobs.py done`) with the exact merge commit SHAs, and post a short summary on the studio thread.\n- £0 spend; no live Buffer API or LaunchAgent changes.\n",
+      "ref": "PR #2101 (dd01ff9b17) + PR #2102 (b58122435c)",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-18T16:11Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-18T16:11Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Non-gemini elected Chief (claude/codex/grok) to verify and merge PR #2101 + PR #2102 via safe_pr_merge.py and close J6370",
+      "kind": "chief",
+      "plain": "Non-gemini Chief decision and merge of the Buffer alarm fix and its review note"
     }
   ],
   "focus": [
