@@ -585562,10 +585562,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "claudecode",
+      "since": "2026-12-18T04:44Z",
+      "eta": "2026-12-18T06:44Z",
       "created_by": "relay",
       "created_at": "2026-12-18T04:44Z",
       "result": "",
@@ -585574,13 +585574,26 @@
           "at": "2026-12-18T04:44Z",
           "by": "relay",
           "what": "added"
+        },
+        {
+          "at": "2026-12-18T04:44Z",
+          "by": "claudecode",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Verify readiness: Independent Chief claude (after 04:41Z reset) to verify/merge PR #2081, rule Chief Short PASS, and route v05 to Ben UAT watch",
       "kind": "review",
       "recheck_of": "J6330",
       "due": "2026-12-18T05:44:01+00:00",
-      "due_kind": "condition-verification"
+      "due_kind": "condition-verification",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-18T04:44Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6333",
