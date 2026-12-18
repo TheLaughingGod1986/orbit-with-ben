@@ -585452,9 +585452,14 @@
           "at": "2026-12-18T04:09Z",
           "by": "gemini",
           "what": "blocked: Separation of duties: recused gemini from self-merging PR #2081 (J6329) and self-approving Short PASS; waiting for independent Chief claude (resets 2026-12-18T04:41Z)"
+        },
+        {
+          "at": "2026-12-18T04:09Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-18T04:42:00Z"
         }
       ],
-      "remaining_action": "Release 034 edit claim, record structured wait for independent Chief claude (04:41Z reset), and post recusal report",
+      "remaining_action": "Independent Chief claude (after 04:41Z reset) to verify/merge PR #2081, rule Chief Short PASS, and route v05 to Ben UAT watch",
       "kind": "chief",
       "plain": "Review J6329 media QA of Pluto Short 5 v05 and decide Short PASS and Ben UAT watch",
       "progress": {
@@ -585474,8 +585479,8 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Separation of duties: recused gemini from self-merging PR #2081 (J6329) and self-approving Short PASS; waiting for independent Chief claude (resets 2026-12-18T04:41Z)",
-        "check_at": "2026-12-18T10:09:29+00:00"
+        "condition": "Strict separation of duties / non-self-merge: gemini authored J6329 media QA PR #2081 (273ee68b50, KEEP) plus J4936/J6326/J6327, and claudecode authored J6325/J5302 v05 render; waiting for independent primary Chief claude (usage reset 2026-12-18T04:41:00Z; codex down until Dec 21, grok down, cursor down until Dec 24) to independently verify and locally merge PR #2081, rule Chief Short PASS on 034_short05_pluto_reclassify_v05.mp4 (sha256 8533f8af...07a8), and route v05 to Ben final phone UAT watch.",
+        "check_at": "2026-12-18T04:42:00Z"
       }
     },
     {
