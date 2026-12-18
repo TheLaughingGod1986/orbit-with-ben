@@ -527569,6 +527569,11 @@
           "at": "2026-12-18T06:03Z",
           "by": "relay",
           "what": "condition verification queued: J6336"
+        },
+        {
+          "at": "2026-12-18T06:13Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-18T07:00:00Z"
         }
       ],
       "remaining_action": "Re-read T052 result read-only on HOS Studio 9460 and record via thumb_ledger.py result",
@@ -527599,9 +527604,11 @@
       ],
       "hold": {
         "type": "test",
-        "condition": "T052 (HOS 009 wiyfRnsTfTY) Title+thumbnail test still running at 2026-12-17T18:04Z read: 'Test running…', shares em dash, 'The test will finish soon' (no displayed end; 14 d mark was 18:00:25Z). Re-read read-only after 06:00Z 18 Dec; evidence PR #2068.",
-        "check_at": "2026-12-18T07:03:00+00:00",
-        "recheck_task": "J6336"
+        "condition": "MET 18 Dec 06:12Z (J6336, Studio 9460 read-only, PR #2082): T052 wiyfRnsTfTY FINISHED/COMPLETED 17 Dec 18:21Z, 'Not enough impressions to declare a winner', winnerArm unspecified, arm 1 (original) live. Chief to reopen J5643 so it records the T052 result as a draw: python3 scripts/jobs.py reopen J5643 --agent <chief> --reason 'J6336: T052 finished, no winner' --git",
+        "check_at": "2026-12-18T07:00:00Z",
+        "last_recheck": "J6336",
+        "checked_at": "2026-12-18T06:13:34+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
