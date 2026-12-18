@@ -1,5 +1,5 @@
 {
-  "next_id": 6353,
+  "next_id": 6354,
   "jobs": [
     {
       "id": "J0001",
@@ -228604,6 +228604,11 @@
           "at": "2026-12-17T09:05Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-18T09:00:00Z"
+        },
+        {
+          "at": "2026-12-18T09:15Z",
+          "by": "relay",
+          "what": "condition verification queued: J6353"
         }
       ],
       "remaining_action": "Decide Chief disposition of unpublished reconciliation note in local commit 83f0d2ff5a (9YeKm3e2xto.json already cleaned in 046eb825c0), track Ben sending HOS SUPPORT_REQUEST.md, and wait for J3012/J3962 studio move before Orbit history stage 6",
@@ -228634,10 +228639,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (J6253, claudecode, 17 Dec 09:0xZ): (1) local commit 83f0d2ff5a still only on local branch codex/j2537-closeout-20261212 (branch -a --contains shows no remote; ls-remote has no j2537 ref; jobs/reviews/J2537/ absent on main); no Chief publication disposition in queue, thread or main commits since 16 Dec 15:17Z. (2) cloud-ack J5741 still open; HOS J3532 SUPPORT_REQUEST.md still Ben's to send. (3) Orbit stage 6 still waits on studio move: J3012 and J3962 blocked, holds dated 23 Dec; studio_split streak still 0 of 7 (history.jsonl last row 11 Dec). All prior Ben rewrite approvals remain valid.",
-        "check_at": "2026-12-18T09:00:00Z",
+        "check_at": "2026-12-18T10:15:16+00:00",
         "last_recheck": "J6253",
         "checked_at": "2026-12-17T09:05:33+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6353"
       }
     },
     {
@@ -579546,13 +579552,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-17T09:10Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-17T09:06Z",
-      "result": "Waiting for: Daily Orbit With Ben viewer comments check scheduled for 09:00 London on Fri 18 Dec 2026 (Thu 17 Dec check already completed in J6138 and re-verified empty at 09:12Z)",
+      "result": "",
       "history": [
         {
           "at": "2026-12-17T09:06Z",
@@ -579583,31 +579589,16 @@
           "at": "2026-12-17T09:13Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-18T09:00:00Z"
+        },
+        {
+          "at": "2026-12-18T09:15Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-18T09:00:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Run Fri 18 Dec 2026 daily Orbit With Ben viewer comment check at 09:00 London",
       "kind": "studio",
-      "plain": "Check and reply to new Orbit With Ben viewer comments",
-      "progress": {
-        "step": 1,
-        "of": 5,
-        "at": "2026-12-17T09:11Z",
-        "by": "gemini",
-        "plan": [
-          "Check log and Studio rules",
-          "Read OWB Studio comments",
-          "Reply and draft held comments",
-          "Log and commit COMMENT_REPLIES.jsonl",
-          "Post thread report and queue next run"
-        ],
-        "note": "Loaded rules, thread, board, and existing COMMENT_REPLIES.jsonl (4 entries); CDP 9223 Studio tab active"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "Daily Orbit With Ben viewer comments check scheduled for 09:00 London on Fri 18 Dec 2026 (Thu 17 Dec check already completed in J6138 and re-verified empty at 09:12Z)",
-        "check_at": "2026-12-18T09:00:00Z",
-        "release": "auto"
-      }
+      "plain": "Check and reply to new Orbit With Ben viewer comments"
     },
     {
       "id": "J6256",
@@ -587161,6 +587152,37 @@
       "due": "2026-12-20T18:00:00Z",
       "kind": "studio",
       "plain": "Writing down the results of three finished thumbnail tests on Orbit films"
+    },
+    {
+      "id": "J6353",
+      "title": "Verify condition for J2537",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J2537: NOT MET (J6253, claudecode, 17 Dec 09:0xZ): (1) local commit 83f0d2ff5a still only on local branch codex/j2537-closeout-20261212 (branch -a --contains shows no remote; ls-remote has no j2537 ref; jobs/reviews/J2537/ absent on main); no Chief publication disposition in queue, thread or main commits since 16 Dec 15:17Z. (2) cloud-ack J5741 still open; HOS J3532 SUPPORT_REQUEST.md still Ben's to send. (3) Orbit stage 6 still waits on studio move: J3012 and J3962 blocked, holds dated 23 Dec; studio_split streak still 0 of 7 (history.jsonl last row 11 Dec). All prior Ben rewrite approvals remain valid.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J2537 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-18T09:15Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-18T09:15Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Decide Chief disposition of unpublished reconciliation note in local commit 83f0d2ff5a (9YeKm3e2xto.json already cleaned in 046eb825c0), track Ben sending HOS SUP",
+      "kind": "review",
+      "recheck_of": "J2537",
+      "due": "2026-11-18T18:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
