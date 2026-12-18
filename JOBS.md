@@ -110,6 +110,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6323 | any | blocked | gemini | – | 023 script · chief · WW2 023 Seabees: Chief review and script-lock decision after J6322 v05 claims re-clearance | J5288, J5784, J6322, J5436, J6211 |
 | J6325 | mini | open | – | – | 034 edit · assembly · Pluto Short 5: v05 render-unlock path and metadata cleanup (fail-closed until enrolled) | J5302 |
 | J6326 | mini | open (after J6325) | – | – | 034 edit · for gemini · review · Pluto Short 5: independent review of v05 render-unlock PR and exact-cut enrolment candidate | J5302 |
+| J6327 | any | open (after J6326) | – | – | 034 edit · chief · Pluto Short 5: Chief decision on v05 render-unlock merge, registry enrolment and J5302 render release | J5302 |
 
 Recently finished:
 

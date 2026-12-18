@@ -1,5 +1,5 @@
 {
-  "next_id": 6327,
+  "next_id": 6328,
   "jobs": [
     {
       "id": "J0001",
@@ -584983,6 +584983,35 @@
       "for": "gemini",
       "kind": "review",
       "plain": "Independently check the Pluto Short v05 builder cleanup and enrolment hashes"
+    },
+    {
+      "id": "J6327",
+      "title": "Pluto Short 5: Chief decision on v05 render-unlock merge, registry enrolment and J5302 render release",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Elected Chief decision for J5302 (OWB 034 Pluto Short 5 `v05` render-unlock merge, registry enrolment in `studio/terminal_loop_durations.json`, and step-3 render release) after J6325 (builder render-unlock PR) and J6326 (independent non-producer review).\n\n**Authority & separation of duties:**\n- Elected Chief only (`chief_relay.py status` re-verified before any protected call; never self-merge J6325; prefer an independent Chief distinct from both J6325's producer and J6326's reviewer — e.g. `claude` after reset).\n- £0 spend; no YouTube upload, schedule, privacy, Buffer or UAT release; `J4931` stays held until final Short PASS.\n\n**Decision steps:**\n1. Inspect J6325's PR and J6326's `jobs/reviews/J6326/REVIEW.md` PR at their exact head commits (confirm CI green, privacy clean, no tracked media, exact hashes reproduced).\n2. If J6326 rules **FIX**: do NOT merge J6325 or edit `studio/terminal_loop_durations.json`; merge the review record if clean, keep `J5302` held, and queue the bounded fix + re-review.\n3. If J6326 rules **ACCEPT** and all checks/pins verify independently:\n   - Merge J6325 (v05 render-unlock) and J6326 (`jobs/reviews/J6326/REVIEW.md`) to OWB `main` at their exact reviewed head SHAs.\n   - Add the exact `034_short05_pluto_reclassify_v05` authorization entry to `studio/terminal_loop_durations.json` (preserving the existing `034_short05_pluto_reclassify_v03` entry untouched):\n     - `\"band\": [22, 27]`\n     - `\"declaration_sha256\": \"dd3b41947f4d238062bd44dd8cc1684f49324718103c96334a1627a7bbc772ef\"`\n     - `\"cuts_sha256\": \"af41681e74b5e01a653aab94d6514217f0b9ad0d1cc4c18b047189b00c8acea8\"`\n     - `\"review\": {\"path\": \"jobs/reviews/J6326/REVIEW.md\", \"sha256\": \"<exact sha256 of merged J6326 REVIEW.md>\"}`\n   - Run `scripts/test_terminal_loop.py` and confirm clean pass on the updated registry.\n   - Reopen `J5302` (`jobs.py reopen J5302 --agent <chief> ... --git`) strictly for step 3 (render the `v05` master into `06_Final-Exports/v05/`, run all unmodified master gates + E1/caption/splice/phone/fresh-title/full-decode/NAS-checksum evidence, then park for separate independent non-producer media review — including real `audio_input` and `moving_video_input` — before any Short PASS or Ben watch).\n\nPreserve cumulative budget (1 asset / ~4 active minutes of 3 / 20), all master gates, old `v01`/`v02`/`v03` media and failed-gate records, and Ben's watch gate.\n",
+      "ref": "J5302",
+      "film": "034",
+      "stage": "edit",
+      "after": "J6326",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-18T02:53Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-18T02:53Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Review J6325 PR and J6326 ACCEPT/FIX, merge and enrol v05 in studio/terminal_loop_durations.json if passed, and reopen J5302 step 3",
+      "kind": "chief",
+      "plain": "Decide whether to merge and enrol the Pluto Short v05 cut for its final render"
     }
   ],
   "focus": [
