@@ -590077,15 +590077,20 @@
           "at": "2026-12-18T20:17Z",
           "by": "gemini",
           "what": "step 4 of 6 done: v03 passed 6/7 gates (polish_gate 0/9, picture_qa 0/9, sfx_level, music_gate, thumb_preview frame0 & cover, full-bleed 0.0-0.5s, motion 22.41); only gate_shorts_open cut1 missed dark-to-dark S01->S02 boundary; rendering v04 with 4K bright solar SVS 20297 on S02"
+        },
+        {
+          "at": "2026-12-18T20:24Z",
+          "by": "gemini",
+          "what": "step 5 of 6 done: 031_short_global_auroras_v04.mp4 passed 7/7 gates (SHA-256 11acc68793db), visually verified all sheets/covers, opened PR #2110 and posted report on studio thread"
         }
       ],
-      "remaining_action": "Rendering v04 with high-contrast S02 cut1=1.80s fix, S01 city-lights framing and S05 truss removal, then verifying all 7 gates",
+      "remaining_action": "Waiting on independent non-producer Chief Short PASS for PR #2110 (031_short_global_auroras_v04.mp4)",
       "kind": "assembly",
       "backlog": "owb-short-from-locked",
       "progress": {
-        "step": 4,
+        "step": 5,
         "of": 6,
-        "at": "2026-12-18T20:17Z",
+        "at": "2026-12-18T20:24Z",
         "by": "gemini",
         "plan": [
           "Select 031 stretch & clean shots",
@@ -590095,7 +590100,7 @@
           "Visual & audio QA + fix if needed",
           "Open PR, report on #99 & park for Chief"
         ],
-        "note": "v03 passed 6/7 gates (polish_gate 0/9, picture_qa 0/9, sfx_level, music_gate, thumb_preview frame0 & cover, full-bleed 0"
+        "note": "031_short_global_auroras_v04.mp4 passed 7/7 gates (SHA-256 11acc68793db), visually verified all sheets/covers, opened PR"
       },
       "taskKeys": [
         "OWB:031"
