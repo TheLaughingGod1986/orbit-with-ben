@@ -530787,6 +530787,11 @@
           "at": "2026-12-18T04:56Z",
           "by": "relay",
           "what": "condition verification queued: J6335"
+        },
+        {
+          "at": "2026-12-18T04:57Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-18T19:00:00Z"
         }
       ],
       "remaining_action": "Retime the anesthesia opening and downstream cues once J5668's corrected scene plates are independently accepted",
@@ -530812,12 +530817,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "J5668 corrected cleared scene plates independently accepted. NOT MET at 04:54Z 16 Dec (J6102): J5668 still blocked for Chief (32/38 rows need new pixels, 6 Part 01 rows deferred; last recheck J6083 15 Dec 18:36Z), J5669 acceptance open with no entry since 12 Dec, HOS PRs #1047/#1050/#1060/#1076 OPEN with 0 reviews. Reopen J5678 only after J5668 plates are accepted.",
-        "check_at": "2026-12-18T05:56:22+00:00",
-        "last_recheck": "J6102",
-        "checked_at": "2026-12-16T04:54:20+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6335"
+        "condition": "J5668 corrected cleared scene plates independently accepted. NOT MET at 04:58Z 18 Dec (J6335, claudecode): J5668 still blocked (last recheck J6298 17 Dec 18:42Z: no corrected window for all 38 rows, none independently accepted; J5717/J5729/J5924/J6044/J6046 still blocked, no accepted P4:09a or P3:08b still; next J5668 check 18 Dec 18:45Z). J5669 acceptance open, no entry since 12 Dec 23:36Z. HOS PRs #1047/#1050/#1076 OPEN with 0 reviews (#1060 merged). Reopen J5678 only after J5668 plates are accepted.",
+        "check_at": "2026-12-18T19:00:00Z",
+        "last_recheck": "J6335",
+        "checked_at": "2026-12-18T04:57:51+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
