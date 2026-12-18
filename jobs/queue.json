@@ -586941,16 +586941,21 @@
           "at": "2026-12-18T09:01Z",
           "by": "gemini",
           "what": "step 2 of 6 done: Saved Cut A (0:09:12-0:21:12, exact 12.000s / 288f at 24fps) in Studio Editor at 2026-12-18T09:01:10Z (edit_video HTTP 200; Adjust video to new length: 9:07; permanent edit acknowledged, no Revert to original). Editor preview verified clean jump 9.355s -> 21.547s (zero clipped words; no public playback)."
+        },
+        {
+          "at": "2026-12-18T09:07Z",
+          "by": "gemini",
+          "what": "step 2 of 6 done: 09:07:41Z heartbeat (+6.5m post-save): Studio Editor still VIDEO_PROCESSING_STATUS_PROCESSING, API still PT9M20S, en-GB/en-US still at 2026-10-03 timestamps (en ASR dropped for regen), endscreen still 539125ms. Prepared retimed chapters (0:00/1:57/3:27/5:45/7:11), en-GB SRT (144 cues), and handoff_state.json on NAS. Next check ~09:11Z."
         }
       ],
-      "remaining_action": "Waiting for Studio Editor processing (9:20 -> 9:07) and preparing retimed chapters & en-GB captions",
+      "remaining_action": "Waiting for YouTube Studio Editor to finish processing Cut A (9:20 -> 9:07)",
       "due": "2026-12-19T18:00:00Z",
       "kind": "studio",
       "plain": "Cutting a 13-second slow patch from the start of the live Saturn rings film, where 4 in 10 viewers left",
       "progress": {
         "step": 2,
         "of": 6,
-        "at": "2026-12-18T09:01Z",
+        "at": "2026-12-18T09:07Z",
         "by": "gemini",
         "plan": [
           "Reload live Studio state & check exact timestamps",
@@ -586960,7 +586965,7 @@
           "Record trim block, LEARNINGS.md & queue 7-day read",
           "Commit, push & post thread report"
         ],
-        "note": "Saved Cut A (0:09:12-0:21:12, exact 12.000s / 288f at 24fps) in Studio Editor at 2026-12-18T09:01:10Z (edit_video HTTP 2"
+        "note": "09:07:41Z heartbeat (+6.5m post-save): Studio Editor still VIDEO_PROCESSING_STATUS_PROCESSING, API still PT9M20S, en-GB/"
       },
       "taskKeys": [
         "OWB:021"
