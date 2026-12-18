@@ -587341,20 +587341,35 @@
           "at": "2026-12-18T10:38Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-18T10:39Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done: Claimed J6351; confirmed J6350 verdict KEEP Pick D1 (ww2_015_thumb_D1_wooden_boat_v01.jpg)"
         }
       ],
-      "remaining_action": "Swap Higgins's live thumbnail to the reviewed pick, read it back, queue the post-swap read",
+      "remaining_action": "Verify picked D1 file hash and reload FY9D-R2ORPo in FOH Studio and Data API (Lesson 8 check)",
       "due": "2026-12-20T12:00:00Z",
       "kind": "studio",
       "plain": "Putting the new thumbnail on the live Higgins Boat film and checking it took",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-18T10:38Z",
+        "of": 6,
+        "at": "2026-12-18T10:39Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify D1 and Lesson 8 reload",
+          "Upload D1 single thumbnail",
+          "Verify Studio and Data API readback",
+          "Update WW2 015 status and receipt",
+          "Update BREAKOUT_TESTS and thread",
+          "Queue post-swap read"
+        ],
+        "note": "Claimed J6351; confirmed J6350 verdict KEEP Pick D1 (ww2_015_thumb_D1_wooden_boat_v01.jpg)"
+      },
+      "taskKeys": [
+        "WW2:015"
+      ]
     },
     {
       "id": "J6352",
