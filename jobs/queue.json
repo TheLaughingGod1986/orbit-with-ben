@@ -586462,16 +586462,21 @@
           "at": "2026-12-18T07:07Z",
           "by": "gemini",
           "what": "step 1 of 5 done: OWB Studio lifetime read complete (9223, UC_esArsDKd3GJvOkeO0DUog): 25/25 longs, 109/109 Shorts; 4/25 longs >= 4% CTR"
+        },
+        {
+          "at": "2026-12-18T07:08Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: HOS Studio lifetime read complete (9460, UCXp7HkBIl1LgaznXuZHJyRg): 10/10 longs, 46/47 Shorts (OhdDVA9kWBk omitted, 0 views); 7/10 longs >= 4% CTR"
         }
       ],
-      "remaining_action": "Read HOS Studio lifetime metrics via CDP 9460",
+      "remaining_action": "Run studio_reach.py morning and rebuild analytics-report in a clean worktree",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-18T07:07Z",
+        "at": "2026-12-18T07:08Z",
         "by": "gemini",
         "plan": [
           "Read OWB Studio metrics",
@@ -586480,7 +586485,7 @@
           "Commit tracker & publish board",
           "Close J6342 & report"
         ],
-        "note": "OWB Studio lifetime read complete (9223, UC_esArsDKd3GJvOkeO0DUog): 25/25 longs, 109/109 Shorts; 4/25 longs >= 4% CTR"
+        "note": "HOS Studio lifetime read complete (9460, UCXp7HkBIl1LgaznXuZHJyRg): 10/10 longs, 46/47 Shorts (OhdDVA9kWBk omitted, 0 vi"
       }
     }
   ],
