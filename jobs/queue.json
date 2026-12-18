@@ -1,5 +1,5 @@
 {
-  "next_id": 6326,
+  "next_id": 6327,
   "jobs": [
     {
       "id": "J0001",
@@ -584953,6 +584953,36 @@
       "remaining_action": "Update Short 5 builder for fail-closed v05 render paths/metadata, add regression tests, and open OWB PR",
       "kind": "assembly",
       "plain": "Clean up the Pluto Short v05 builder paths and tests before enrolment"
+    },
+    {
+      "id": "J6326",
+      "title": "Pluto Short 5: independent review of v05 render-unlock PR and exact-cut enrolment candidate",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Independent non-producer exact-head review of J6325 (Pluto Short 5 `v05` render-unlock PR) and the `034_short05_pluto_reclassify_v05` enrolment candidate (J5302).\n\n**Separation of duties:** You must NOT be the producer of J6325. (This job is routed to `gemini` because `J6325` walks `codex -> claudecode`. If `gemini` somehow produced `J6325`, recuse immediately and park for Chief reroute.)\n\n**Review only — do NOT merge J6325, do NOT edit `studio/terminal_loop_durations.json`, do NOT render a production master, do NOT write or delete anything on the NAS, and spend £0.**\n\nCheck J6325's OWB PR at its exact head commit:\n\n1. **Code & diff inspection:**\n   - Read the full diff of `_build_034_short05_pluto_reclassify_v03.py`, `jobs/reviews/J5302/test_v05_render_unlock.py`, and `jobs/reviews/J5302/v05e_render_unlock/HANDOFF.md`.\n   - Confirm `studio/terminal_loop_durations.json` is untouched, no media files are added, no personal emails/local private leaks are added, and no timing/framing/credit/floor thresholds or J6145 frame-exact credit (`74..140`) or `v03` contracts were altered.\n   - Confirm `run_render()` enforces `eligible_cut == len(SHOT_PLAN) - 1`, writes `v05` only to `06_Final-Exports/v05` (refusing overwrite and never touching `v03`), writes `cuts_v05.json` / `pool_v05.json` / `terminal_loop_v05.json`, records accurate `v05` `declaration_file` and `window_4_8s_audit` / credit metadata, verifies canonical `uhd_yb_paranal_02.mp4` sha256 `78865c9938744449f9af1fdf6c7fdb8780ffe944f1f25f19db4af48b7be00937`, and preserves all scratch-guard protections.\n\n2. **Independent execution checks (on J6325's exact head in a clean worktree, using `~/_desk/venvs/owb-cg/bin/python`):**\n   - Run all four suites: `jobs/reviews/J5302/test_scratch_guard.py`, `scripts/test_terminal_loop.py`, `jobs/reviews/J5302/test_credit_overlay.py`, and `jobs/reviews/J5302/test_v05_render_unlock.py` (verify 0 failures, 0 skips).\n   - Independently run `--mode prepare-enrollment --cut-version v05 --film /Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/034_Why-Plutos-Frozen-Heart-Has-Zero-Craters --r02-source /Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/034_Why-Plutos-Frozen-Heart-Has-Zero-Craters/07_Edit-Project/harvest_v01/matched/uhd_yb_paranal_02.mp4 --out /Volumes/MiniWork/scratch/<this-id>-prep` and confirm:\n     - `declaration_sha256` = `dd3b41947f4d238062bd44dd8cc1684f49324718103c96334a1627a7bbc772ef`\n     - `cuts_sha256` = `af41681e74b5e01a653aab94d6514217f0b9ad0d1cc4c18b047189b00c8acea8`\n     - `credit_r02.png` sha256 = `e50c6b9e5fba4a3135ad6005aa6f159b308d1d845a807e4203b333558f19434a`\n     - `cuts_v05_enrollment.json`, `pool_v05_enrollment.json`, and `terminal_loop_v05_unsigned.json` are byte-identical to `jobs/reviews/J5302/v05b_eso_credit/`.\n     - `terminal_loop.validate` returns `status: source_preflight`, `eligible_cut: 7`, `errors: []`.\n   - Independently verify `--mode render --cut-version v05` against current `studio/terminal_loop_durations.json` fails closed BEFORE creating `06_Final-Exports/v05`.\n   - Confirm `06_Final-Exports/v05` does not exist on the NAS and `v03` is untouched.\n\n3. **Review deliverable:**\n   - Write `jobs/reviews/<this id>/REVIEW.md` in an OWB PR (records only) stating exact reviewed PR number, exact head commit SHA, exact builder SHA256, exact test counts, reproduced digests, and an explicit verdict (`ACCEPT` or `FIX`) for both the `v05` render-unlock code and enrolling `034_short05_pluto_reclassify_v05` (`band: [22, 27]`, `declaration_sha256`, `cuts_sha256`).\n   - Record the review PR number, head SHA, and exact `sha256` of `jobs/reviews/<this id>/REVIEW.md` (needed for the Chief's `studio/terminal_loop_durations.json` entry).\n   - State honestly that this review covers code/contract/static hashes only (no audio or moving-video master review yet — that happens only after step-3 render).\n",
+      "ref": "J5302",
+      "film": "034",
+      "stage": "edit",
+      "after": "J6325",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-18T02:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-18T02:52Z",
+          "by": "gemini",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Review J6325 PR at its exact head, verify fail-closed v05 render-unlock and exact digests, and publish REVIEW.md",
+      "for": "gemini",
+      "kind": "review",
+      "plain": "Independently check the Pluto Short v05 builder cleanup and enrolment hashes"
     }
   ],
   "focus": [
