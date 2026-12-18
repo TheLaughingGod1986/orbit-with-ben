@@ -585034,16 +585034,21 @@
           "at": "2026-12-18T03:05Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Step 1 done: J6325 produced by claudecode (separation verified); full PR #2077 diff inspected (3 files, builder sha256 b1f6aa21...0943, registry untouched, no media/privacy leaks)"
+        },
+        {
+          "at": "2026-12-18T03:07Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Step 2 done: all 4 test suites passed on PR #2077 head 2356c93ba4 (15+64+5+13 = 97 OK, 0 failures, 0 skips)"
         }
       ],
-      "remaining_action": "Run all four unittest suites on PR #2077 exact head 2356c93ba4",
+      "remaining_action": "Reproduce prepare-enrollment digests, byte-identity, preflight, and fail-closed render check",
       "for": "gemini",
       "kind": "review",
       "plain": "Independently check the Pluto Short v05 builder cleanup and enrolment hashes",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-18T03:05Z",
+        "at": "2026-12-18T03:07Z",
         "by": "gemini",
         "plan": [
           "Inspect J6325 PR and diff",
@@ -585052,7 +585057,7 @@
           "Open J6326 REVIEW.md PR",
           "Close J6326 and post report"
         ],
-        "note": "Step 1 done: J6325 produced by claudecode (separation verified); full PR #2077 diff inspected (3 files, builder sha256 b"
+        "note": "Step 2 done: all 4 test suites passed on PR #2077 head 2356c93ba4 (15+64+5+13 = 97 OK, 0 failures, 0 skips)"
       },
       "taskKeys": [
         "OWB:034"
