@@ -1,5 +1,5 @@
 {
-  "next_id": 6379,
+  "next_id": 6380,
   "jobs": [
     {
       "id": "J0001",
@@ -577711,6 +577711,11 @@
           "at": "2026-12-18T12:22Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-18T18:30:00Z"
+        },
+        {
+          "at": "2026-12-18T18:30Z",
+          "by": "relay",
+          "what": "condition verification queued: J6379"
         }
       ],
       "remaining_action": "Await non-gemini Chief ruling on J6247 / HOS PR #1197 (Part 01 VO), live Flow UI pricing & ai_spend reconciliation, and separate Chief build commission",
@@ -577745,10 +577750,11 @@
       "hold": {
         "type": "input",
         "condition": "J6243 v04 picture plan PASSED for planning (HOS PR #1193 merged dd0ef898; Chief readiness ruling PR #1200 merged; generation_authorized=false, cap=0 cr). Verified NOT MET at 2026-12-18T12:23Z (J6364): (1) non-gemini Chief long-VO ruling on J6247 / HOS PR #1197 still pending (PR #1197 OPEN, 0 comments/reviews; status.json stages.vo=doing, J6027 conditional VO PASS not in effect), (2) live Flow UI pricing confirmation (Omni 1.2 Flash 6s/8s, Nano Banana 2.1 16:9/9:16, Veo 3.1 Lite LP) & ai_spend reconciliation still pending (last posted Flow ledger entry 2026-12-14T11:32:08Z at 9,954 cr vs 17 Dec unposted 9,980 UI), and (3) no separate Chief build commission queued or posted.",
-        "check_at": "2026-12-18T18:30:00Z",
+        "check_at": "2026-12-18T19:30:16+00:00",
         "last_recheck": "J6364",
         "checked_at": "2026-12-18T12:22:55+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J6379"
       }
     },
     {
@@ -589779,6 +589785,37 @@
         "check_at": "2026-12-23T18:05:00Z",
         "release": "auto"
       }
+    },
+    {
+      "id": "J6379",
+      "title": "Verify condition for J6232",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6232: J6243 v04 picture plan PASSED for planning (HOS PR #1193 merged dd0ef898; Chief readiness ruling PR #1200 merged; generation_authorized=false, cap=0 cr). Verified NOT MET at 2026-12-18T12:23Z (J6364): (1) non-gemini Chief long-VO ruling on J6247 / HOS PR #1197 still pending (PR #1197 OPEN, 0 comments/reviews; status.json stages.vo=doing, J6027 conditional VO PASS not in effect), (2) live Flow UI pricing confirmation (Omni 1.2 Flash 6s/8s, Nano Banana 2.1 16:9/9:16, Veo 3.1 Lite LP) & ai_spend reconciliation still pending (last posted Flow ledger entry 2026-12-14T11:32:08Z at 9,954 cr vs 17 Dec unposted 9,980 UI), and (3) no separate Chief build commission queued or posted.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6232 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-18T18:30Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-18T18:30Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await non-gemini Chief ruling on J6247 / HOS PR #1197 (Part 01 VO), live Flow UI pricing & ai_spend reconciliation, and separate Chief build commission",
+      "kind": "review",
+      "recheck_of": "J6232",
+      "due": "2026-12-18T19:30:16+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
