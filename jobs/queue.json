@@ -1,5 +1,5 @@
 {
-  "next_id": 6354,
+  "next_id": 6355,
   "jobs": [
     {
       "id": "J0001",
@@ -585981,6 +585981,11 @@
           "at": "2026-12-18T04:55Z",
           "by": "gemini",
           "what": "done: Staged 034_short05_pluto_reclassify_v05.mp4 (sha256 8533f8afc5b3516e26f13004e681de6b8d1eb97da959fff3bbe3120b25f507a8, 39,962,471 bytes) to OWB UAT/034_short05_pluto_reclassify_v05.mp4 and R2 watch store (owb-034-v05-636341cf27673035e0ac, ETag/MD5 c64306525b7d130dd86a49437e79fa39); armed awaits_ben (due 2026-12-21 18:00 London); verified OWB:ASK:J6333 in Needs your review with 302->200 Play link and board_check ok:true. J4931 stays held. GBP 0."
+        },
+        {
+          "at": "2026-12-18T09:14Z",
+          "by": "relay",
+          "what": "no longer waits on Ben: OK'd, delivered by J6354"
         }
       ],
       "remaining_action": "Closing J6333 with awaits_ben active for Ben's watch",
@@ -586003,7 +586008,7 @@
       "taskKeys": [
         "OWB:034"
       ],
-      "awaits_ben": {
+      "awaits_was": {
         "what": "Watch Pluto Short 5 (v05): question, loop and the 'after astronomers' join",
         "file": "OWB UAT/034_short05_pluto_reclassify_v05.mp4",
         "version": "v05",
@@ -587209,6 +587214,59 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J6354",
+      "title": "Package and upload OWB 034 short v05 (Watch Pluto Short 5 (v05): question, loop and the 'after astronomers' join) Private, 2026-12-23T11:30Z",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Ben OK'd this cut on the board, but it has no complete listing package yet (missing: title, thumbnail, description, tags).\n1. Build its own listing package in the channel's repo, in the layout its other Shorts' packages already use: PACKAGE_MANIFEST.json with title, thumbnail (the custom cover), description and tags, by that channel's studio/RULES.md. Keep the title Ben OK'd: \"Watch Pluto Short 5 (v05): question, loop and the 'after astronomers' join\". The description's first line names and links its long, and its Related video is the long. Merge it through a pull request.\n2. Upload the file Ben OK'd to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations.\n3. Read back Private + scheduled and record it in the channel's UPLOADS register.\nApproved board card: OWB:ASK:J6333; cut: v05.\nApproval/watch job: J6333.\nWatch file: OWB UAT/034_short05_pluto_reclassify_v05.mp4.\nListing package: to build in step 1.",
+      "ref": "",
+      "film": "034",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-18T09:14Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-18T09:14Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-18T09:14Z",
+          "by": "relay",
+          "what": "approved by Ben: Passed cut — deliver listing package v05 (asked in J6333)"
+        }
+      ],
+      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "kind": "studio",
+      "approved_from": {
+        "what": "Passed cut — deliver listing package",
+        "file": "OWB UAT/034_short05_pluto_reclassify_v05.mp4",
+        "version": "v05",
+        "airs": "2026-12-23T11:30Z",
+        "channel": "OWB",
+        "type": "short",
+        "title": "Package and upload OWB 034 short v05 (Watch Pluto Short 5 (v05): question, loop and the 'after astronomers' join) Private, 2026-12-23T11:30Z",
+        "number": "034",
+        "card": "OWB:ASK:J6333",
+        "destination": "youtube",
+        "job": "J6333",
+        "okAt": "2026-12-18T09:04:36.703Z"
+      },
+      "board_ok": {
+        "id": "OWB-J6333",
+        "at": "2026-12-18T09:04:36.703Z",
+        "version": "v05",
+        "handled": true
+      }
     }
   ],
   "focus": [
