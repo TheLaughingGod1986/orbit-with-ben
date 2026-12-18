@@ -1,5 +1,5 @@
 {
-  "next_id": 6382,
+  "next_id": 6383,
   "jobs": [
     {
       "id": "J0001",
@@ -590110,6 +590110,36 @@
       "taskKeys": [
         "OWB:031"
       ]
+    },
+    {
+      "id": "J6382",
+      "title": "Independent non-producer review of J6381: OWB 031 Short 4 (global_auroras v04, PR #2110)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Independently review OWB 031 Short 4 (`031_short_global_auroras_v04.mp4`) and OWB PR #2110 built by `gemini` under `J6381` (strict separation of duties: `gemini` is the producer and is recused from self-PASS / self-merge).\n\n### Exact Targets\n- **Original job:** `J6381` (held on structured wait for non-`gemini` elected Chief ruling after `2026-12-19T00:45:00Z`, following `claude`'s `00:41Z` usage reset).\n- **PR:** https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2110 (branch `gemini/J6381-031-global-auroras`, exact head `e6ddbbe0837afc22d8f415b7483f0d9dcc9f2a59`, base `main`).\n- **NAS master (verify identical SHA-256 `11acc68793db3929582c23889f4de5f4bb3659b233962f736d766daac31ecff9`, 50,929,351 bytes):**\n  - `/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/031_What-Happens-When-Earths-Magnetic-Field-Flips/10_Shorts/global_auroras/06_Final-Exports/v04/031_short_global_auroras_v04.mp4`\n  - `/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/031_What-Happens-When-Earths-Magnetic-Field-Flips/10_Shorts/031_short_global_auroras_v04.mp4`\n\n### Independent Review Checklist\n1. **Selection, VO & listing accuracy:** Verify OWB 031 (`G5uMANXHtNU`) has the fewest built Shorts among eligible locked/live OWB longs; verify the Ch6 VO stretch (`s78+s80+s84`, 62 spoken words, 23.00 s) is unused in 031 Shorts 1–3 and derives from locked `magnetic_field_flip_vo_v02a.wav` (SHA-256 `3444635a3efa951a1031d6681390053abd9cdd3cc1ed97d537086ee7de86b3c6`); verify the exact live YouTube title (`\"What Happens When Earth's Magnetic Field Flips? (183 Times So Far)\"`) appears verbatim in the 9–14 s title banner.\n2. **PR #2110 diff, privacy & CI:** Read the full PR #2110 diff at `e6ddbbe0837afc22d8f415b7483f0d9dcc9f2a59`. Verify zero media in git, zero personal email/local home-path/private-network leaks, valid role identity, and green CI (`Rules check` SUCCESS). Confirm no premature iCloud `OWB UAT` staging.\n3. **Technical, SRT & 7-gate check:** Independently verify NAS SHA-256, `ffprobe` streams (`1080x1920`, `25/1` CFR H.264 `bt709`, `48 kHz` AAC, loudness ~−14 LUFS / ≤−1 dBTP), `en-GB.srt` completeness vs `words.json` (zero missing dialogue hole, UK spelling, zero split words on shot cuts, max hold ≤4.0 s), and all 7 unmodified gate outputs (`gate_shorts_open`, `thumb_preview` frame0 & cover, `sfx_kit level`, `music_gate`, `polish_gate`, `picture_qa`), explicitly checking the `S02` low-detail warn (`0.0168 < p5 0.0264`) and the 2 fps `10–11s, 12–13s` full-bleed warn.\n4. **Full-res still visual audit:** Inspect `frame0.jpg`, `cover.jpg`, `review_9shots.jpg`, `open_sheet.jpg`, `picture_qa_review.jpg`, plus extracted full-res `1080x1920` start/mid/end frames of all 9 shots (`S01` ISS aurora uniqueness & framing, `S02` SVS 20297 solar wind, `S04` DSCOVR Pacific orientation, `S05` 9–14 s title banner clearance & ISS truss crop, `S06` Teach-on-screen scale graphic verbatim VO labels, readability without sound, animation progression across start/mid/end frames, and real NASA footage flanking both sides, `S08` HDEV sunlit ocean/clouds, loop seam).\n5. **Honest capabilities:** Record demonstrated tool capabilities honestly via `chief_relay.py capabilities --agent claudecode`. Explicitly state in `REVIEW.md` what was inspected (files/code/gates/full-res stills) and that audio listening and moving-video playback were NOT performed (do not claim to hear audio or judge motion from stills/measurements).\n6. **Publish & close cleanly (no spin-loop):** Write `jobs/reviews/<this-job-id>/REVIEW.md` in a clean PR against `main` with a concrete **KEEP** or **FIX** recommendation (naming exact defects if FIX). Post a short report on the studio thread (`studio_thread.py post -f <file>`). Then **close THIS review job with `jobs.py done`** referencing your review PR + head SHA and leaving `J6381` held for the non-`gemini` elected Chief (`claude` after `2026-12-19T00:41Z`, `codex`, or `grok`) to make the final Short PASS/FIX ruling and merge.\n\n### Hard Boundaries\n- Do NOT merge PR #2110, do NOT issue a final Chief PASS, do NOT reopen `J6381`, do NOT stage to iCloud `OWB UAT` or R2 watch store, do NOT upload or modify YouTube/Buffer, and do NOT delete any files on the NAS. £0 spend.\n",
+      "ref": "J6381 / PR #2110 (e6ddbbe083)",
+      "film": "031",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-18T20:34Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-18T20:34Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Independently verify J6381 PR #2110, NAS master SHA-256, 7 gates, SRT/word-gaps and full-res 9-shot stills, then publish KEEP/FIX REVIEW.md PR",
+      "for": "claudecode",
+      "kind": "review",
+      "plain": "Independent review of Orbit 031 Short 4 (global auroras) code, gates and full-res frames before Chief Short PASS"
     }
   ],
   "focus": [
