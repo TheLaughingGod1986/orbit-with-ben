@@ -64,7 +64,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J5227 | mini | blocked | – | – | 018 upload · studio · FOH 018 Stuka (YR4Hbvg5-iw): 7-day read with impressions by source (15-21 Dec Pacific) |  |
 | J5229 | mini | blocked | gemini | – | studio · Read back Round-1 thumbnail tests T055, T056, T057 on ziKBPJ6FY0U, m09jUdwC5hk and Yk1tLh23rko (14-day) |  |
 | J5288 | mini | blocked | codex | – | 023 script · for codex · script · WW2 023 Seabees: script v02 fixing J5283 claims check, archive #49, SOURCES URLs, Rule 2/4 and J5284 stranger read |  |
-| J5302 | mini | blocked | claudecode | – | 034 edit · assembly · J4944 FIX: repair replacement Pluto Short loop and teaching timing |  |
 | J5380 | mini | blocked | claudecode | – | review · Field Order History: did Mosquito and Stuka kickstart growth? If not, strategy review for Ben |  |
 | J5435 | mini | blocked | macbook-2 | – | 011 upload · listing · HOS 011 Anesthesia: human-story test title and description line 1 |  |
 | J5436 | cloud | blocked | – | – | review · Breakout tests: read the results and report to Ben |  |
@@ -108,12 +107,13 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6308 | any | blocked | gemini | – | HOS:013 thumbs · chief · Packaging panel decision: HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) | J6304 |
 | J6319 | mini | open (after J6318) | – | – | 013 edit · for macbook-2 · review · HOS 013: independent review of cut v02 before Ben's watch |  |
 | J6323 | any | blocked | gemini | – | 023 script · chief · WW2 023 Seabees: Chief review and script-lock decision after J6322 v05 claims re-clearance | J5288, J5784, J6322, J5436, J6211 |
-| J6330 | any | blocked | gemini | – | 034 edit · chief · Pluto Short 5 v05: Chief decision on J6329 media QA, Short PASS and Ben UAT routing |  |
 | J6332 | any | open | – | – | review · Verify condition for J6330 |  |
+| J6333 | mini | open | – | – | 034 upload · studio · OWB 034 Pluto Short 5 v05: stage for Ben's watch |  |
 
 Recently finished:
 
 - J6331 done: Verify condition for J5302 (done)
+- J6330 done: Pluto Short 5 v05: Chief decision on J6329 media QA, Short PASS and Ben UAT routing (Short PASS recorded (jobs/reviews/J6330/CHIEF_DECISION.md); merged PR #2081 (J6329 KEEP). Staging for Ben's watch queued as J6333.)
 - J6329 done: Pluto Short 5 v05: independent non-producer media QA review (audio + moving video) (KEEP (advisory media QA): PR #2081 (branch gemini/J6329-pluto-short5-v05-media-qa, head 273ee68b5018e3a9fa6de0cdd0560f3b7820304d), jobs/reviews/J6329/REVIEW.md sha256 fb4170fcb7cf9691cac81c029b1fc4083a489bb1129b0e449f2f6cdfcb8fd6c4. Re-hashed NAS master 034_short05_pluto_reclassify_v05.mp4 = 8533f8afc5b3516e26f13004e681de6b8d1eb97da959fff3bbe3120b25f507a8 (39,962,471 bytes). Verified via real audio_input + moving_video_input + full-size 1080x1920 WARN/cover checks; transparent J4936/J6326/J6327 disclosure included. No Short PASS, no self-merge, £0 spend, v01-v03 & J4931 untouched; handed off to independent Chief decision J6330.)
 - J6328 done: Verify condition for J6046 (NOT MET: J6046 kept blocked; wait recorded with --recheck J6328 (last_recheck set), next check 2026-12-18T10:00Z. Since J6231 no queue job commissions a P3:08b successor/proof-source observation; HOS merges (J6224 PR1183 disabled v06, J6058 FIX PR1143, J6252 graphics) give no attributable output or image acceptance. J6115 STOP, J6044/J5924 and all holds preserved. Read-only, £0.)
 - J6327 done: Pluto Short 5: Chief decision on v05 render-unlock merge, registry enrolment and J5302 render release (Acting Chief (Gemini) ACCEPT: merged PR #2077 (781e8143f2), PR #2078 (a24a6c5318), and PR #2079 (c1b93751ab, enrolled 034_short05_pluto_reclassify_v05 in studio/terminal_loop_durations.json sha 9d8932c5...0f53; 64/64 test_terminal_loop.py OK + live source_preflight eligible_cut=7); reopened J5302 strictly for step-3 v05 render + unmodified gates + separate independent media review; 034 edit held blocked pending Short 5 PASS; £0 spend; J4931 held; report posted #7829234042)
@@ -122,4 +122,3 @@ Recently finished:
 - J6324 done: Verify condition for J5729 (NOT MET. J5729 stays blocked; wait recorded (last_recheck J6324, next check 2026-12-19T02:30Z). Still missing an accepted corrected P4:09b Squire start. Since J6097: no queue job J6098-J6323 commissions one; HOS PR1060 (J5743 Squire guide v03 + driver fix, no image/acceptance) merged 17 Dec 23:40Z 79aa3b39; no other Squire/P4:09b commit on HOS origin/main 54759901; no new P4_09b/Squire file on NAS 011 since 16 Dec 02:00Z; PR1056 still OPEN draft, 0 reviews. Needs a Chief commission of a Squire start from the merged v03 guide.)
 - J6322 done: WW2 023 Seabees: independent v05 claims re-clearance (P04 words, P29 live source, v05 picture cues) (done)
 - J6321 done: Verify condition for J6308 (done)
-- J6320 done: Verify condition for J5926 (done)

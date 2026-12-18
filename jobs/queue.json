@@ -1,5 +1,5 @@
 {
-  "next_id": 6333,
+  "next_id": 6334,
   "jobs": [
     {
       "id": "J0001",
@@ -496363,13 +496363,13 @@
       "stage": "edit",
       "after": "J5301",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
-      "since": "2026-12-18T03:35Z",
+      "since": "2026-12-18T04:44Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-10T08:42Z",
-      "result": "parked for Chief: v05 rendered to NAS 10_Shorts/short05_pluto_reclassify/06_Final-Exports/v05 (sha256 8533f8afc5b3516e26f13004e681de6b8d1eb97da959fff3bbe3120b25f507a8, NAS re-read matches, full decode 710 f clean, terminal_loop rendered_correspondence eligible 7, MAE<=4.94). All 7 unchanged gates rc=0 (picture_qa/polish PASS; WARN R05 composite, R08 loop return). E1 table, captions, splices, phone cover, fresh parent title (oEmbed matches) clean. Evidence PR #2080 (not merged). Needs: merge of #2080 and routing of the independent non-producer media review (real audio_input + moving_video_input; producer claudecode excluded) before any Short PASS. No upload/spend; J4931 held.",
+      "result": "v05 repaired, gated (PR #2080) and independently reviewed KEEP (J6329); Chief Short PASS (J6330). Ben's watch next via J6333; J4931 held for his OK.",
       "history": [
         {
           "at": "2026-12-10T08:42Z",
@@ -496720,9 +496720,14 @@
           "at": "2026-12-18T03:58Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-18T06:00:00Z"
+        },
+        {
+          "at": "2026-12-18T04:44Z",
+          "by": "claude",
+          "what": "done: v05 repaired, gated (PR #2080) and independently reviewed KEEP (J6329); Chief Short PASS (J6330). Ben's watch next via J6333; J4931 held for his OK."
         }
       ],
-      "remaining_action": "Awaiting J6329 media QA and J6330 Chief decision on v05 (PR #2080 merged)",
+      "remaining_action": "",
       "kind": "assembly",
       "plain": "Repairing the ending and number graphic in the Pluto Short",
       "taskKeys": [
@@ -496740,14 +496745,6 @@
           "Commit evidence PR and park for review"
         ],
         "note": "v05 8533f8af rendered; 7/7 gates rc=0; E1/captions/splices/cover/parent title clean; evidence PR #2080"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "NOT MET at 03:59Z (J6331 check): independent non-producer media QA J6329 still claimed by gemini (step 1 of 4: NAS v05 sha 8533f8af... re-verified, capabilities recorded; watch/listen verdict not yet given) and dependent independent Chief decision J6330 still open. Prior evidence unchanged: NAS v05 hashes, terminal_loop.validate eligible_cut=7 MAE<=4.94, PR #2080 evidence-only merge (not Short PASS). No Short PASS or Ben UAT watch until J6329 verdict + J6330 decision. J4931 and 034 edit remain held; £0 spend.",
-        "check_at": "2026-12-18T06:00:00Z",
-        "last_recheck": "J6331",
-        "checked_at": "2026-12-18T03:58:21+00:00",
-        "checked_by": "claudecode"
       }
     },
     {
@@ -585420,13 +585417,13 @@
       "stage": "edit",
       "after": "J6329",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
-      "since": "2026-12-18T04:04Z",
+      "since": "2026-12-18T04:44Z",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-18T03:53Z",
-      "result": "Separation of duties: recused gemini from self-merging PR #2081 (J6329) and self-approving Short PASS; waiting for independent Chief claude (resets 2026-12-18T04:41Z)",
+      "result": "Short PASS recorded (jobs/reviews/J6330/CHIEF_DECISION.md); merged PR #2081 (J6329 KEEP). Staging for Ben's watch queued as J6333.",
       "history": [
         {
           "at": "2026-12-18T03:53Z",
@@ -585462,9 +585459,14 @@
           "at": "2026-12-18T04:44Z",
           "by": "relay",
           "what": "condition verification queued: J6332"
+        },
+        {
+          "at": "2026-12-18T04:44Z",
+          "by": "claude",
+          "what": "done: Short PASS recorded (jobs/reviews/J6330/CHIEF_DECISION.md); merged PR #2081 (J6329 KEEP). Staging for Ben's watch queued as J6333."
         }
       ],
-      "remaining_action": "Independent Chief claude (after 04:41Z reset) to verify/merge PR #2081, rule Chief Short PASS, and route v05 to Ben UAT watch",
+      "remaining_action": "",
       "kind": "chief",
       "plain": "Review J6329 media QA of Pluto Short 5 v05 and decide Short PASS and Ben UAT watch",
       "progress": {
@@ -585481,13 +585483,7 @@
       },
       "taskKeys": [
         "OWB:034"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "Strict separation of duties / non-self-merge: gemini authored J6329 media QA PR #2081 (273ee68b50, KEEP) plus J4936/J6326/J6327, and claudecode authored J6325/J5302 v05 render; waiting for independent primary Chief claude (usage reset 2026-12-18T04:41:00Z; codex down until Dec 21, grok down, cursor down until Dec 24) to independently verify and locally merge PR #2081, rule Chief Short PASS on 034_short05_pluto_reclassify_v05.mp4 (sha256 8533f8af...07a8), and route v05 to Ben final phone UAT watch.",
-        "check_at": "2026-12-18T05:44:01+00:00",
-        "recheck_task": "J6332"
-      }
+      ]
     },
     {
       "id": "J6331",
@@ -585581,6 +585577,36 @@
       "recheck_of": "J6330",
       "due": "2026-12-18T05:44:01+00:00",
       "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6333",
+      "title": "OWB 034 Pluto Short 5 v05: stage for Ben's watch",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief Short PASS (claude, J6330, jobs/reviews/J6330/CHIEF_DECISION.md) on `034_short05_pluto_reclassify_v05.mp4` (sha256 8533f8afc5b3516e26f13004e681de6b8d1eb97da959fff3bbe3120b25f507a8). Copy that exact file (re-hash it) into the OWB UAT iCloud folder and the board's watch store, as for earlier Shorts: a private, reversible copy, not an upload. Then run `python3 scripts/jobs.py awaits <this id> --what \"Watch Pluto Short 5 (v05): question, loop and the 'after astronomers' join\" --file \"OWB UAT/<path>\" --version v05 --due \"2026-12-21 18:00\" --if-not \"stays unscheduled\" --agent <you> --git`, and check the card shows under Needs your review with a working Play link. J4931 (upload) stays held until Ben's OK. No upload, schedule, Buffer or public change. £0.",
+      "ref": "",
+      "film": "034",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-18T04:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-18T04:44Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Copy the passed Pluto Short 5 v05 to OWB UAT and the watch store, then set Ben's watch card",
+      "due": "2026-12-19T12:00:00Z",
+      "kind": "studio",
+      "plain": "Putting the finished Pluto Short in front of Ben to watch"
     }
   ],
   "focus": [
