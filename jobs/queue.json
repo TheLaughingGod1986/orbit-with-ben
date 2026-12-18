@@ -512556,6 +512556,11 @@
           "at": "2026-12-18T07:00Z",
           "by": "relay",
           "what": "condition verification queued: J6341"
+        },
+        {
+          "at": "2026-12-18T07:07Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-19T07:00:00Z"
         }
       ],
       "remaining_action": "Decide the Atlantic Wall package and script lock once the fresh lane check is in",
@@ -512564,9 +512569,11 @@
       "escalated_at": "2026-12-11T07:04Z",
       "hold": {
         "type": "dependency",
-        "condition": "J5476 (fresh 7-day Atlantic Wall lane and markets refresh) not done: its brief says not before 2026-12-18T06:00Z. J5475 text gate is done (ww2 PR #457).",
-        "check_at": "2026-12-18T08:00:00+00:00",
-        "recheck_task": "J6341"
+        "condition": "J5476 (fresh 7-day Atlantic Wall lane and markets refresh) not done: checked 18 Dec 07:10Z, J5476 is blocked on its own input hold (direct vidIQ topMarkets/usMonthly for 'atlantic wall' still missing from scores.json WW2:idea-atlanticwall, last score 1 Dec; J5476 check_at 19 Dec 06:00Z). Lane GREEN + hook CLEAR done in WW2 PR #511 (OPEN, not merged). J5475 text gate is done (ww2 PR #457).",
+        "check_at": "2026-12-19T07:00:00Z",
+        "last_recheck": "J6341",
+        "checked_at": "2026-12-18T07:07:39+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
