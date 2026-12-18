@@ -48,3 +48,25 @@ The results pages tell a different story from the competition scores. Since Octo
 1. Don't launch the new channel on the obvious "why didn't Hitler…" questions. Wait for the 24 Dec breakout readout as agreed.
 2. If a new channel goes ahead, set it apart by **format and lens**, not just topic. That means a promise no-one in the pile is making, proven on a question the first movers haven't covered.
 3. Before any lock, re-run this check on a shortlist built that way. Demand plus competition score is not enough: count the last 60 days of same-question uploads on the results page.
+
+## Does a channel die if its first films flop? (Ben's question, 18 Dec)
+
+We checked the upload histories of two channels that broke out this autumn (vidIQ, 20 credits). The data says no: YouTube judges each film on its own.
+
+**Wartime Whys** (started 7 Oct 2026, 3k subs, 49 long films):
+- 13 of 49 films passed 10k views (about 1 in 4).
+- 25 of 49 got under 1,000.
+- Eight films in a row (7–15 Nov) got 304–788 views. The next one, on 17 Nov, got 209k.
+
+**Two Sides** (started 9 Oct 2026, 3.6k subs, 15 long films):
+- Its first three films got 90k, 140k and 1.45M views.
+- Since 31 Oct none has passed 2,200, despite that early success.
+
+**What a hit does give a channel is a floor.** Their flops still get a few hundred views, because past viewers and subscribers are shown each new film. Field Order History has 2 subscribers, so a flop gets about 15 views. With no hit yet, the channel has no floor. That is not the same as being dead.
+
+**Shots on goal matter.** Even breakout channels hit about 1 film in 3 or 4, and Wartime Whys posts almost daily. Field Order History has 7 long films.
+
+**So:**
+- A fresh channel resets nothing that YouTube holds against us.
+- What wins is a film with the right topic and packaging, plus enough films to find it.
+- Earlier wording that the first two films "failed YouTube's trial" overstated it. They failed their own tests, not the channel's future.
