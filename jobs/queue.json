@@ -586952,16 +586952,21 @@
           "at": "2026-12-18T09:20Z",
           "by": "gemini",
           "what": "step 5 of 6 done: Verified PR #2088 merged (6238f69353): trim Cut A 0:09:12-0:21:12 (-12.0s), PT9M8S, chapters, 144-cue en-GB captions, end screen, trim_J6346 receipt and LEARNINGS row 54 all landed; only the 7-day readback job queue, UPLOADS.json sync, thread ID correction, and jobs.py done remain"
+        },
+        {
+          "at": "2026-12-18T09:25Z",
+          "by": "gemini",
+          "what": "step 6 of 6 done: PR #2090 merged (2150648ec3): UPLOADS.json synced for 55AEQwvs36g, status.json and LEARNINGS.md row 54 linked to 7-day readback J6355"
         }
       ],
-      "remaining_action": "Queue 7-day post-trim readback (date hold 25 Dec), update UPLOADS.json/status.json with readback job ID, close J6346 and post thread update",
+      "remaining_action": "Close J6346, place 7-day auto-release date hold on J6355 (25 Dec 10:00Z), and post studio thread follow-up",
       "due": "2026-12-19T18:00:00Z",
       "kind": "studio",
       "plain": "Cutting a 13-second slow patch from the start of the live Saturn rings film, where 4 in 10 viewers left",
       "progress": {
-        "step": 5,
+        "step": 6,
         "of": 6,
-        "at": "2026-12-18T09:20Z",
+        "at": "2026-12-18T09:25Z",
         "by": "gemini",
         "plan": [
           "Reload live Studio state & check exact timestamps",
@@ -586971,7 +586976,7 @@
           "Record trim block, LEARNINGS.md & queue 7-day read",
           "Commit, push & post thread report"
         ],
-        "note": "Verified PR #2088 merged (6238f69353): trim Cut A 0:09:12-0:21:12 (-12.0s), PT9M8S, chapters, 144-cue en-GB captions, en"
+        "note": "PR #2090 merged (2150648ec3): UPLOADS.json synced for 55AEQwvs36g, status.json and LEARNINGS.md row 54 linked to 7-day r"
       },
       "taskKeys": [
         "OWB:021"
