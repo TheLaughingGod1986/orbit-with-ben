@@ -1,5 +1,5 @@
 {
-  "next_id": 6349,
+  "next_id": 6352,
   "jobs": [
     {
       "id": "J0001",
@@ -536435,13 +536435,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 25,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
-      "since": "2026-12-18T07:37Z",
+      "since": "2026-12-18T08:57Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-13T08:02Z",
-      "result": "parked for Chief: review and merge OWB PR #2086 (f96b87746b, FOH 015 FY9D-R2ORPo completed 14-16 Dec Pacific read: 201 100%-stranger impr, 1.0% CTR, 10 views, 1.3h, 10:32 AVD / 47.1%; Suggested 181 @ 1.1% across 44 external WW2 naval videos; 15-16 Dec 135 impr @ 0%; Browse 16 @ 0%; Search 4 @ 0% / 0 terms; returning provisional null, new null; 5-11 Dec returning still dashes -> historical 7d preserved untouched; no T&C; retention curve now populated Since published 10:53/48% -> no trim; vidIQ US top-50 rank unknown). Recommends Rule 8 separately scoped single-variable thumbnail swap (keep title, replace ONE RAMP with bright exterior LoC fsa.8b04645 challenger + fresh post-change read) or explicit Chief date hold to 2026-12-20T08:00:00Z.",
+      "result": "Closed by J6345: evidence merged (PR #2086); Rule 8 thumbnail swap queued (J6349 -> J6350 -> J6351).",
       "history": [
         {
           "at": "2026-12-13T08:02Z",
@@ -536577,9 +536577,14 @@
           "at": "2026-12-18T08:20Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-18T10:15:00Z"
+        },
+        {
+          "at": "2026-12-18T08:57Z",
+          "by": "claude",
+          "what": "Closed by J6345: evidence merged (PR #2086); Rule 8 thumbnail swap queued (J6349 -> J6350 -> J6351)."
         }
       ],
-      "remaining_action": "Held pending J6344 independent review and J6345 non-producer Chief merge and Rule 8 ruling on OWB PR #2086",
+      "remaining_action": "",
       "kind": "studio",
       "plain": "Check whether new viewers are finding and watching the Higgins Boat film",
       "taskKeys": [
@@ -536598,11 +536603,6 @@
           "Open reviewable PR & report"
         ],
         "note": "Opened OWB PR #2086 (f96b87746b) with completed 14-16 Dec Pacific evidence, JSON, and 10 privacy-checked cropped screens"
-      },
-      "hold": {
-        "type": "dependency",
-        "condition": "Independent non-producer review (J6344, claudecode) and non-producer elected-Chief merge/Rule 8 decision (J6345, not producer gemini; claude scheduled back 2026-12-18T09:41:00Z) recorded for OWB PR #2086 (f96b87746b)",
-        "check_at": "2026-12-18T10:15:00Z"
       }
     },
     {
@@ -586834,13 +586834,13 @@
       "stage": "upload",
       "after": "J6344",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
-      "since": "2026-12-18T08:27Z",
+      "since": "2026-12-18T08:57Z",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-18T08:19Z",
-      "result": "Waiting for: Strict separation of duties / non-self-merge: gemini produced OWB PR #2086 (f96b87746bfec7e1a07129b78a54317eac8e7ebe) and is recused from J6345. J6344 independent review is complete in OWB PR #2087 (1500efdc53bc019953a21dd0772c7daf9306eb33). Waiting for non-producer elected Chief claude (resets 2026-12-18T09:41:00Z; codex at Dec 21 limit); auto-reopens at 2026-12-18T09:43:00Z (ahead of J5739 10:15Z check and J6345 11:00Z deadline) to prevent a gemini relay spin-loop.",
+      "result": "Chief (claude, non-producer elected): PR #2086 and #2087 KEEP, merged locally as a95e73ba75 / 013d15cf35. Rule 8: single thumbnail swap, Option 1 (fsa.8b04645, WOODEN BOAT or no words). Build J6349, check J6350, swap J6351. No trim (48.7% avg viewed). Ruling jobs/reviews/J6345/CHIEF_RULING.md.",
       "history": [
         {
           "at": "2026-12-18T08:19Z",
@@ -586871,9 +586871,14 @@
           "at": "2026-12-18T08:29Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-18T09:43:00Z"
+        },
+        {
+          "at": "2026-12-18T08:57Z",
+          "by": "claude",
+          "what": "Chief (claude, non-producer elected): PR #2086 and #2087 KEEP, merged locally as a95e73ba75 / 013d15cf35. Rule 8: single thumbnail swap, Option 1 (fsa.8b04645, WOODEN BOAT or no words). Build J6349, check J6350, swap J6351. No trim (48.7% avg viewed). Ruling jobs/reviews/J6345/CHIEF_RULING.md."
         }
       ],
-      "remaining_action": "Non-producer Chief (claude; never producer gemini) reviews J6344 PR #2087 (1500efdc53) + PR #2086 (f96b87746b), merges locally under role identity, rules on FOH 015 Rule 8 swap vs 20 Dec hold, and closes J5739",
+      "remaining_action": "",
       "due": "2026-12-18T11:00:00Z",
       "kind": "chief",
       "plain": "Decide whether to swap the Higgins Boat thumbnail after the independent traffic check",
@@ -586891,13 +586896,7 @@
       },
       "taskKeys": [
         "WW2:015"
-      ],
-      "hold": {
-        "type": "date",
-        "condition": "Strict separation of duties / non-self-merge: gemini produced OWB PR #2086 (f96b87746bfec7e1a07129b78a54317eac8e7ebe) and is recused from J6345. J6344 independent review is complete in OWB PR #2087 (1500efdc53bc019953a21dd0772c7daf9306eb33). Waiting for non-producer elected Chief claude (resets 2026-12-18T09:41:00Z; codex at Dec 21 limit); auto-reopens at 2026-12-18T09:43:00Z (ahead of J5739 10:15Z check and J6345 11:00Z deadline) to prevent a gemini relay spin-loop.",
-        "check_at": "2026-12-18T09:43:00Z",
-        "release": "auto"
-      }
+      ]
     },
     {
       "id": "J6346",
@@ -587021,6 +587020,96 @@
         "release": "auto"
       },
       "plain": "Giving the Mosquito film a colour thumbnail and naming the plane in its description, once its test week ends"
+    },
+    {
+      "id": "J6349",
+      "title": "Field Order History Higgins long FY9D-R2ORPo: build the WOODEN BOAT thumbnail (and a no-words version) from LoC fsa.8b04645",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "**Chief ruling:** `jobs/reviews/J6345/CHIEF_RULING.md` (Rule 8 thumbnail fix; Ben asked 18 Dec, \"Maybe here to?\").\n\n**Build two thumbnails, 1280×720, from the same LoC `fsa.8b04645` frame as the built Arm B.** Arm B is `ww2_015_thumb_B_plywood_hull_v01.jpg` in the film's NAS `10_Thumbnail` folder: the LCVP bow-on, throwing spray.\n- **D1:** band text `WOODEN BOAT`.\n- **D2:** no words.\n\n**Rule 2 (ww2 studio/RULES.md):**\n- one real archive photo filling most of the frame at 168 px;\n- a bright, normal grade;\n- 0–3 words on a solid dark band;\n- 1 arrow at most (none needed);\n- no text over the steel bow ramp.\n\n**Save and record:**\n- Save both in the film's NAS `10_Thumbnail` folder as `ww2_015_thumb_D1_wooden_boat_v01.jpg` and `ww2_015_thumb_D2_nowords_v01.jpg`.\n- Run `00_Brand/Channel-Setup/tools/thumb_preview.py long <file> --out <sheet> --score` for each.\n- Commit the two 168 px preview sheets (small jpgs) and a `BUILD.md` with sha256s, the source credit and the scores to `jobs/reviews/<this job>/`.\n- Never touch the live ONE RAMP file or Arm B. £0. No Studio change; the swap is a separate job.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-18T08:57Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-18T08:57Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Build two 1280x720 Higgins thumbnails from fsa.8b04645 and commit their 168 px preview sheet",
+      "due": "2026-12-19T12:00:00Z",
+      "kind": "thumb",
+      "plain": "Making a brighter thumbnail for the Higgins Boat film from its clearest boat photo"
+    },
+    {
+      "id": "J6350",
+      "title": "Field Order History Higgins long FY9D-R2ORPo: 168 px check of the two new thumbnails, pick one",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "**What to check:** the preview sheets and `BUILD.md` from J6349. Not the builder: a non-producer reviewer who can see images.\n\n**Check:**\n- the 168×94 read (is the boat clearly a boat?);\n- Rule 2: one real archive photo filling most of the frame, bright normal grade, 0–3 words on a solid dark band;\n- the text is accurate and not over the steel ramp;\n- clear of the duration badge.\n\n**Then:**\n- Compare with the live ONE RAMP. It reads as a dark, crowded interior (J6344).\n- Write `jobs/reviews/<this job>/REVIEW.md`: KEEP with the pick (D1 or D2) and why, or FIX with exact changes for J6349.\n- £0. No Studio change.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J6349",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-18T08:57Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-18T08:57Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Check both new Higgins thumbnails at 168 px against Rule 2 and pick one",
+      "due": "2026-12-19T18:00:00Z",
+      "kind": "review",
+      "plain": "Checking the new Higgins Boat thumbnails at phone size and picking the better one"
+    },
+    {
+      "id": "J6351",
+      "title": "Field Order History Higgins long FY9D-R2ORPo: swap the live thumbnail to the picked design (single swap, no test)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "**Chief ruling:** `jobs/reviews/J6345/CHIEF_RULING.md`. Use the design that J6350 picked (KEEP). If J6350 said FIX, stop.\n\n**Steps:**\n1. On the FOH Studio browser, reload `FY9D-R2ORPo` first (lesson 8). If the title, description or thumbnail differs from the records, someone edited it by hand: keep it and park for the Chief. Confirm no Test & Compare is running.\n2. Upload the picked file as the single custom thumbnail. Make no Test & Compare.\n3. Change nothing else: title, description, chapters, captions, end screen and the cut all stay.\n4. Read back through Studio and the Data API (maxres compares to the picked file). Record:\n   - the exact UTC swap time in `ww2-channel` `02_Video-Projects/015_*/status.json`;\n   - a line in orbit-with-ben `05_Analytics/tests/BREAKOUT_TESTS_2026-12.md` beside 015's Test 2 comparison row (015's 48 h figures there are locked and unaffected);\n   - one line on the studio thread.\n5. Queue the post-swap read (date hold): completed Pacific days from the day after the swap, at 48 h or about 1,000 impressions. Record:\n   - impressions and CTR by source, top 10 search terms;\n   - the vidIQ US top-50 rank for \"higgins boat\" in a session that has vidIQ.\n\n   Still under 2% means the next single fix, the title, that day (Chief).\n\n**Never:** a Test & Compare, a title change in this job, re-upload, trim, privacy or schedule change, or playing the public video. £0.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J6350",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-18T08:57Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-18T08:57Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Swap Higgins's live thumbnail to the reviewed pick, read it back, queue the post-swap read",
+      "due": "2026-12-20T12:00:00Z",
+      "kind": "studio",
+      "plain": "Putting the new thumbnail on the live Higgins Boat film and checking it took"
     }
   ],
   "focus": [
