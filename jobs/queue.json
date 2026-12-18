@@ -587029,16 +587029,21 @@
           "at": "2026-12-18T09:45Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Step 1 complete: reloaded live Studio for AL_-qlWko_g (Public, 9:01 / 540625ms, VIDEO_PROCESSING_STATUS_UNEDITED, v02 description exact match, auto-ASR en-GB captions only, T023/exp2 finished with no running test, End screen 520625ms/20000ms [frP_YrNShsU + PLEbpfUzWzcXU + Subscribe]). Verified Cut A boundaries against master waveform & faster-whisper."
+        },
+        {
+          "at": "2026-12-18T09:48Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Step 2 complete: set Cut A 0:06:00-0:26:00 (videoSegments 0-6041ms + 26039-540583ms, -19.998s / 480 frames), verified zero clipped words on waveform and Studio Editor preview jump (5.888s->26.043s), confirmed permanent Save at 2026-12-18T09:48:33Z (HTTP 200, processing in progress)."
         }
       ],
-      "remaining_action": "Executing Cut A trim (0:06:00-0:26:00, -20.0s) in Studio Editor, previewing join, and saving",
+      "remaining_action": "Waiting for Studio Editor processing of Cut A (0:06:00-0:26:00, -19.998s) to complete, then updating chapters and verifying captions/end screen",
       "due": "2026-12-19T18:00:00Z",
       "kind": "studio",
       "plain": "Cutting 20 seconds of questions from the start of the live Periodic Table film, where half the viewers left",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-18T09:45Z",
+        "at": "2026-12-18T09:48Z",
         "by": "gemini",
         "plan": [
           "Reload live Studio and verify exact Cut A timestamps",
@@ -587047,7 +587052,7 @@
           "Read back live state and record docs/learnings/desk post",
           "Queue 7-day post-trim readback"
         ],
-        "note": "Step 1 complete: reloaded live Studio for AL_-qlWko_g (Public, 9:01 / 540625ms, VIDEO_PROCESSING_STATUS_UNEDITED, v02 de"
+        "note": "Step 2 complete: set Cut A 0:06:00-0:26:00 (videoSegments 0-6041ms + 26039-540583ms, -19.998s / 480 frames), verified ze"
       },
       "taskKeys": [
         "HOS:002"
