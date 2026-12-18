@@ -590062,15 +590062,20 @@
           "at": "2026-12-18T19:52Z",
           "by": "gemini",
           "what": "step 3 of 6 done: Rendered all 9 shots (upscale 0.29x-1.96x) and calibrated AAC mix (-14.10 LUFS / -2.10 dBTP); running gates"
+        },
+        {
+          "at": "2026-12-18T20:07Z",
+          "by": "gemini",
+          "what": "step 3 of 6 done: Resumed J6381 in wt_j6381: audited v02 gate failures (S01 eol-aurora split-panel/blur-pad) and review_9shots.jpg visual defects (S04 showed Africa not Pacific, S06 unspoken 1,000-10,000 label); preparing v03"
         }
       ],
-      "remaining_action": "Running all 7 Short gates on 031_short_global_auroras_v01.mp4",
+      "remaining_action": "Fixing S01 full-bleed/split-panel, S04 Pacific framing, S06 VO-exact labels and rendering v03",
       "kind": "assembly",
       "backlog": "owb-short-from-locked",
       "progress": {
         "step": 3,
         "of": 6,
-        "at": "2026-12-18T19:52Z",
+        "at": "2026-12-18T20:07Z",
         "by": "gemini",
         "plan": [
           "Select 031 stretch & clean shots",
@@ -590080,7 +590085,7 @@
           "Visual & audio QA + fix if needed",
           "Open PR, report on #99 & park for Chief"
         ],
-        "note": "Rendered all 9 shots (upscale 0.29x-1.96x) and calibrated AAC mix (-14.10 LUFS / -2.10 dBTP); running gates"
+        "note": "Resumed J6381 in wt_j6381: audited v02 gate failures (S01 eol-aurora split-panel/blur-pad) and review_9shots.jpg visual "
       },
       "taskKeys": [
         "OWB:031"
