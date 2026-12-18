@@ -588419,9 +588419,14 @@
           "at": "2026-12-18T12:22Z",
           "by": "gemini",
           "what": "step 1 of 3 done: Condition (1) NOT MET: HOS PR #1197 still OPEN (0 comments/reviews) and status.json stages.vo=doing (non-gemini Chief long-VO ruling still pending)"
+        },
+        {
+          "at": "2026-12-18T12:22Z",
+          "by": "gemini",
+          "what": "step 2 of 3 done: Conditions (2) and (3) NOT MET: ai_spend Flow ledger still last posted 2026-12-14T11:32:08Z (9,954 cr vs 17 Dec 9,980 UI), live Flow UI prices unconfirmed, no separate Chief build commission queued or posted"
         }
       ],
-      "remaining_action": "Check ai_spend Flow ledger, live Flow UI pricing evidence, and Chief build commission status",
+      "remaining_action": "Record updated wait hold on J6232 (--recheck J6364) and finish J6364",
       "kind": "review",
       "recheck_of": "J6232",
       "due": "2026-12-18T13:20:38+00:00",
@@ -588435,7 +588440,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
         "at": "2026-12-18T12:22Z",
         "by": "gemini",
@@ -588444,7 +588449,7 @@
           "Check Flow pricing ledger and build commission",
           "Update J6232 hold or reopen and finish J6364"
         ],
-        "note": "Condition (1) NOT MET: HOS PR #1197 still OPEN (0 comments/reviews) and status.json stages.vo=doing (non-gemini Chief lo"
+        "note": "Conditions (2) and (3) NOT MET: ai_spend Flow ledger still last posted 2026-12-14T11:32:08Z (9,954 cr vs 17 Dec 9,980 UI"
       },
       "taskKeys": [
         "HOS:137"
