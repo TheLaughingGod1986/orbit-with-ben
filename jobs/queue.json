@@ -552051,6 +552051,11 @@
           "at": "2026-12-18T06:12Z",
           "by": "relay",
           "what": "condition verification queued: J6339"
+        },
+        {
+          "at": "2026-12-18T06:20Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-19T06:20:00Z"
         }
       ],
       "remaining_action": "Await the independently accepted replacement surgery announcement image from the revised guide",
@@ -552076,12 +552081,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "NOT MET (J6245, 17 Dec 06:15Z): no replacement P3:08b start still is independently accepted. J6140 fix PR #1157 merged 16 Dec 14:46Z, but J6158 (done, codex) ruled the J6115 invocation exhausted: J6115 is permanently STOP-held, never rerun. Successor J6160 (offline prep) is blocked: J6162 FIX (HOS #1160) needs J6163 correction plus separate independent Chief acceptance; HOS #1159 still draft; no live recommission. No Create has run; J6116 review not run; J6117 Chief acceptance blocked. Release needs: a Chief-commissioned successor Create, its independent review and separate Chief acceptance. J5924 v01 (HOS #1098) stays blocked; all generation gates and Ben-watch holds intact.",
-        "check_at": "2026-12-18T07:12:35+00:00",
-        "last_recheck": "J6245",
-        "checked_at": "2026-12-17T06:11:49+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6339"
+        "condition": "NOT MET (J6339, 18 Dec 06:25Z): no replacement P3:08b start still is independently accepted. Since J6245: J6162 (codex Chief FIX, HOS #1160 merged 16 Dec 16:57Z) and J6163 (codex correction) are done, but successor prep J6160 is still blocked and HOS #1159 is still a draft; J6115/J6116/J6117 cancelled; no Chief-commissioned successor Create job exists in the queue, so no Create, review or acceptance has run. Release needs: a Chief-commissioned successor Create, its independent review and separate Chief acceptance. J5924 v01 (HOS #1098) stays blocked; all generation gates and Ben-watch holds intact.",
+        "check_at": "2026-12-19T06:20:00Z",
+        "last_recheck": "J6339",
+        "checked_at": "2026-12-18T06:20:27+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
