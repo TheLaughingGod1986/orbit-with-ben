@@ -107,7 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6350 | mini | open (after J6349) | – | – | review · Field Order History Higgins long FY9D-R2ORPo: 168 px check of the two new thumbnails, pick one |  |
 | J6351 | mini | open (after J6350) | – | – | studio · Field Order History Higgins long FY9D-R2ORPo: swap the live thumbnail to the picked design (single swap, no test) |  |
 | J6352 | mini | open | – | – | studio · Orbit: read back three finished thumbnail tests (T021 Magnetic Field, T054 Star Enters, T010) and record them in the ledger |  |
-| J6353 | mini | claimed | macbook-2 | 2026-12-18T11:16Z | review · Verify condition for J2537 |  |
+| J6353 | mini | open | – | – | review · Verify condition for J2537 |  |
 | J6354 | mini | open | – | – | 034 upload · studio · Package and upload OWB 034 short v05 (Watch Pluto Short 5 (v05): question, loop and the 'after astronomers' join) Private, 2026-12-23T11:30Z |  |
 
 Recently finished:
