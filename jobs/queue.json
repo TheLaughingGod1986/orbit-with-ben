@@ -512537,13 +512537,13 @@
       "stage": "topic",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
-      "since": "2026-12-18T06:05Z",
+      "since": "2026-12-18T14:44Z",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-11T06:03Z",
-      "result": "Waiting for: Direct vidIQ topMarkets (top 3) and usMonthly for 'atlantic wall' are recorded in orbit-with-ben 05_Analytics/scorecard/scores.json under WW2:idea-atlanticwall (a Chief re-score or a Chief-authorised vidIQ keyword_research call). On 18 Dec 06:06Z the entry still had only the 1 Dec score and no topMarkets/usMonthly; no vidIQ MCP on the Mini and no rule allows credits for this job. Lane (GREEN) and hook (CLEAR, 0) parts are done in WW2 PR #511.",
+      "result": "Input recorded by the Chief (claude) 18 Dec 11:3xZ in the score audit: vidIQ keyword research 'atlantic wall' 58,457/mo (-43% trend), competition 51, top markets BD 22%, NL 17%, DE 11%; vidIQ returned no US monthly figure (US share under 11%, so at most ~6,400). Recorded in 05_Analytics/scorecard/scores.json WW2:idea-atlanticwall (score at 2026-12-18; usMonthly null). Lane GREEN and hook CLEAR from this job's 18 Dec refresh (ww2 PR #511 merged).",
       "history": [
         {
           "at": "2026-12-11T06:03Z",
@@ -512609,9 +512609,14 @@
           "at": "2026-12-18T06:09Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-19T06:00:00Z"
+        },
+        {
+          "at": "2026-12-18T14:44Z",
+          "by": "claude",
+          "what": "Input recorded by the Chief (claude) 18 Dec 11:3xZ in the score audit: vidIQ keyword research 'atlantic wall' 58,457/mo (-43% trend), competition 51, top markets BD 22%, NL 17%, DE 11%; vidIQ returned no US monthly figure (US share under 11%, so at most ~6,400). Recorded in 05_Analytics/scorecard/scores.json WW2:idea-atlanticwall (score at 2026-12-18; usMonthly null). Lane GREEN and hook CLEAR from this job's 18 Dec refresh (ww2 PR #511 merged)."
         }
       ],
-      "remaining_action": "Read topMarkets/usMonthly from scores.json and add them to LANE_REFRESH_J5476.md",
+      "remaining_action": "",
       "kind": "facts",
       "plain": "Re-check competing Atlantic Wall videos and audience countries once the big-channel window ends",
       "taskKeys": [
@@ -512630,11 +512635,6 @@
           "WW2 PR + report"
         ],
         "note": "WW2 PR #511 open (LANE_REFRESH_J5476.md + Gemini cross-check): lane GREEN, hook CLEAR (0), markets still missing."
-      },
-      "hold": {
-        "type": "input",
-        "condition": "Direct vidIQ topMarkets (top 3) and usMonthly for 'atlantic wall' are recorded in orbit-with-ben 05_Analytics/scorecard/scores.json under WW2:idea-atlanticwall (a Chief re-score or a Chief-authorised vidIQ keyword_research call). On 18 Dec 06:06Z the entry still had only the 1 Dec score and no topMarkets/usMonthly; no vidIQ MCP on the Mini and no rule allows credits for this job. Lane (GREEN) and hook (CLEAR, 0) parts are done in WW2 PR #511.",
-        "check_at": "2026-12-19T06:00:00Z"
       }
     },
     {
@@ -512648,13 +512648,13 @@
       "stage": "topic",
       "after": "J5476",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "",
-      "since": "",
+      "since": "2026-12-18T14:44Z",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-11T06:04Z",
-      "result": "",
+      "result": "Chief ruling (claude, 18 Dec): HOLD, not locked. Lane GREEN (0.14/day strict, no 100k+), hook CLEAR (0 uses), v06 text gate met (J5475, ww2 PR #457 merged). Markets FAIL on the evidence in hand: no US/UK/CA/AU/IE/NZ in vidIQ's top 3 (BD/NL/DE) and no US monthly figure, so 'US >= 3,000/mo' is unproven; demand also trending -43%. Under the brief no lock and no parked loop: the Monday 21 Dec 14:41 re-score (held films) reads a US monthly figure for 'atlantic wall'. US >= 3,000 -> lock the v06 body as with Seabees (J6323): P01, title and thumbnail provisional for the J6211 formula. Under 3,000 or still unknown by 28 Dec -> no-go, script v06 shelved, topic back to ideas. No VO, spend or YouTube change.",
       "history": [
         {
           "at": "2026-12-11T06:04Z",
@@ -512680,20 +512680,17 @@
           "at": "2026-12-18T07:07Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-19T07:00:00Z"
+        },
+        {
+          "at": "2026-12-18T14:44Z",
+          "by": "claude",
+          "what": "Chief ruling (claude, 18 Dec): HOLD, not locked. Lane GREEN (0.14/day strict, no 100k+), hook CLEAR (0 uses), v06 text gate met (J5475, ww2 PR #457 merged). Markets FAIL on the evidence in hand: no US/UK/CA/AU/IE/NZ in vidIQ's top 3 (BD/NL/DE) and no US monthly figure, so 'US >= 3,000/mo' is unproven; demand also trending -43%. Under the brief no lock and no parked loop: the Monday 21 Dec 14:41 re-score (held films) reads a US monthly figure for 'atlantic wall'. US >= 3,000 -> lock the v06 body as with Seabees (J6323): P01, title and thumbnail provisional for the J6211 formula. Under 3,000 or still unknown by 28 Dec -> no-go, script v06 shelved, topic back to ideas. No VO, spend or YouTube change."
         }
       ],
-      "remaining_action": "Decide the Atlantic Wall package and script lock once the fresh lane check is in",
+      "remaining_action": "",
       "kind": "chief",
       "plain": "Decide whether the Atlantic Wall title, thumbnail and script can be locked",
-      "escalated_at": "2026-12-11T07:04Z",
-      "hold": {
-        "type": "dependency",
-        "condition": "J5476 (fresh 7-day Atlantic Wall lane and markets refresh) not done: checked 18 Dec 07:10Z, J5476 is blocked on its own input hold (direct vidIQ topMarkets/usMonthly for 'atlantic wall' still missing from scores.json WW2:idea-atlanticwall, last score 1 Dec; J5476 check_at 19 Dec 06:00Z). Lane GREEN + hook CLEAR done in WW2 PR #511 (OPEN, not merged). J5475 text gate is done (ww2 PR #457).",
-        "check_at": "2026-12-19T07:00:00Z",
-        "last_recheck": "J6341",
-        "checked_at": "2026-12-18T07:07:39+00:00",
-        "checked_by": "claudecode"
-      }
+      "escalated_at": "2026-12-11T07:04Z"
     },
     {
       "id": "J5478",
