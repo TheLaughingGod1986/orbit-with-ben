@@ -582996,9 +582996,14 @@
           "at": "2026-12-18T07:54Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-18T07:55Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J6295 and ran retention_autopsy.py inspect for YR4Hbvg5-iw (WW2:018 Stuka)"
         }
       ],
-      "remaining_action": "Run 48h RSI retention autopsy on YR4Hbvg5-iw, watch 3 steepest drop windows with video+audio, write channels/ww2/05_Analytics/autopsy/YR4Hbvg5-iw_48h.md",
+      "remaining_action": "Check existing WW2 autopsies, 48h readbacks, and locate master MP4 for YR4Hbvg5-iw",
       "due": "2026-12-18T05:05:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -583010,12 +583015,21 @@
       "plain": "Analyse why viewers stayed or left on \"The Dive Bomber Built to Pull Out Even If Its Pilot Blac\" (48h) and write up to 3 fixes",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-18T07:54Z",
+        "of": 5,
+        "at": "2026-12-18T07:55Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect RSI and analytics",
+          "Cut and watch proxy clips",
+          "Check live Studio and readbacks",
+          "Write autopsy and learnings",
+          "Commit, push and report"
+        ],
+        "note": "Claimed J6295 and ran retention_autopsy.py inspect for YR4Hbvg5-iw (WW2:018 Stuka)"
+      },
+      "taskKeys": [
+        "WW2:018"
+      ]
     },
     {
       "id": "J6296",
