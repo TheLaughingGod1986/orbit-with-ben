@@ -1,5 +1,5 @@
 {
-  "next_id": 6373,
+  "next_id": 6374,
   "jobs": [
     {
       "id": "J0001",
@@ -589265,6 +589265,35 @@
       "taskKeys": [
         "OWB:032"
       ]
+    },
+    {
+      "id": "J6373",
+      "title": "OWB 032 Short 5 v04 (J6372 FIX): rebuild slow-motion rain Short fixing back-to-back graphics, title collision, swath edges & SRT",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Rebuild OWB 032 Titan Short 5 (`032_short_slow_motion_rain_v04`) to fix all defects ruled in `jobs/reviews/J6372/CHIEF_RULING.md`. Spend £0 cash and 0 credits. Never upload. Never delete `v01`/`v02`/`v03` on the NAS.\n\nPreserve the verified locked VO stretch (`titan_landing_vo_v02b.wav` SHA-256 `55232eebb76b68639eee0681316a9e90443e36bf42892ba99c9a98735301abc5`: `s06` `36.56–38.96`, `s39` `291.14–298.34`, `s40` `298.90–313.98`; 67 words, `26.167 s`, clean audio mix `-14.1 LUFS / -2.0 dBTP`), exact live long title `\"What Would Happen If You Landed on Titan? (Seas of Liquid Gas)\"`, own score bed `titan_score_bed_v01.mp3`, and house SFX kit `kit_v01`.\n\nRequired fixes for `v04`:\n1. **No Back-to-Back Code Graphics (`studio/RULES.md` *Teach on screen* & Review gate #6 MOTION):** `v03` ran two code graphics back to back twice: `S02_earth_drop` (`2.55–6.42 s`) directly into `S03_earth_fall` (`6.42–9.95 s`) = `7.40 s` straight, and `S06_marble_drop` (`16.81–19.54 s`) directly into `S07_race` (`19.54–22.20 s`) = `5.39 s` straight. Never run two code graphics back to back anywhere in the Short — place real moving 032 imagery between any two code graphics (matching approved `032` Short 3 `flying_28x` v05, which uses 2 separated graphics with 5 real shots between them, or combine into 1 clean rain-speed/size number object separated by real footage). Keep `studio/RULES.md` (\"Shorts: at most one overlay\"): let the rain number object be the Short's single Teach-on-screen overlay and drop the redundant `\"SNOWFLAKE SPEED\"` pill on `S08`. Resolve the `S03` low-detail WARN (`edge density 0.0161 < 0.0202`) and `5–6 s` mirror/padding WARN (`gate_shorts_open.py`).\n2. **Clear the 9–14 s Long-Title Banner (`studio/RULES.md` *Teach on screen* & Review gate #5 STYLE):** In `v03`, the long-title banner (`9.00–14.00 s`) collided directly over `S03_earth_fall`'s falling raindrop and `≈ 9 M/S` label for `0.95 s` (`9.00–9.95 s`). End every code graphic cleanly BEFORE `TITLE_IN` (e.g. cut to real imagery by `<= 8.95 s`, or position the title window strictly within `9–14 s` over real imagery only) so the title banner never overlaps any graphic or label.\n3. **Remove Raw Cassini Swath Borders / Navy Corners (`S04` `PIA21610.jpg` & `S08` `PIA21450.jpg`):** `v03` `S04` (`PIA21610.jpg`) shows unmistakable slanted raw-swath edges and dark navy triangles at both the top-right and bottom-right corners; `S08` (`PIA21450.jpg`) shows a slanted dark border edge at top-left (and thin wedge at bottom-right). Crop strictly inside the clean interior pixels (within `<= 2.35x` upscale) with zero swath edges at any point in the Ken Burns move, OR swap to clean full-bleed existing 032 Cassini/Huygens/SVS Titan cloud/haze/surface plates from `03_Reference-Material/harvest_J2089_v01`.\n4. **Match On-Screen Numbers to the Spoken VO (`studio/RULES.md` *Reference lessons* §6 WORDS):** `v03` showed `≈ 9 M/S` on `S03` then switched to `9.2 M/S` on `S07` while the VO speaks `\"about nine meters a second\"` and `\"one point six meters a second\"`. Display `≈ 9 M/S` vs `1.6 M/S` consistently so on-screen text matches the VO and never contradicts itself.\n5. **Complete `en-GB.srt` (No 5-Second Missing Dialogue Hole):** `v03` passed the 9–14 s title-masked burned-in `caps` list into `write_srt()`, deleting 5 seconds of spoken dialogue (`\"second. On Titan, methane raindrops can grow to about nine and a\"`) from `032_short_slow_motion_rain_v03_en-GB.srt` and stranding broken fragments (`\"nine meters a\"` / `\"half millimeters\"`). Build `en-GB.srt` from the complete word timings across `0.11–25.05 s` (as in approved `032_short_dry_desert_two_oceans_v03_en-GB.srt`, using UK spellings `millimetres`/`metres`/`centimetre`). Keep burned-in captions suppressed during the title banner, aligning pause/resume cleanly on phrase boundaries so orphaned fragments like `\"HALF MILLIMETERS\"` do not pop up mid-number.\n6. **Frame-0 (`S01`), Cover & `S05` Picture-to-Word Fit (`CHANNEL_AUTHORITY.md`):** In `v03`, `frame0.jpg` and `cover.jpg` slice the Dragonfly lander nose awkwardly off the left edge over empty dry dunes, hook `SLOW MOTION` / cover `SLOW-MOTION` touches the cropped white hull, and `gate_shorts_open.py` warns `motion 9.4 < 10`. Also `S05` (`13.41–16.81 s`) shows a Dragonfly spacecraft close-up while talking about `\"methane raindrops can grow to about nine and a half millimeters, nearly a centimeter\"`. Use/reframe a clean full-bleed moving 032 Titan atmosphere/haze/surface shot for `S01`/loop/cover (no sliced spacecraft nose under text, `motion >= 10`, `f0diff >= 1.50`, no opener match against the last 10 Shorts including `flying_28x`), and replace `S05`'s spacecraft close-up with an existing 032 Titan atmosphere/cloud/storm/surface-haze shot matching the rain narration.\n7. **Gates, Hygiene & Delivery:** Name builder `_assemble_032_short5_slow_rain_v04.py` (`032_short_slow_motion_rain_v04.mp4`), keep all shot holds `<= 3.90 s` on word gaps, tag bt709 color metadata if supported, export to NAS `032/10_Shorts/slow_motion_rain/06_Final-Exports/` and `032/10_Shorts/` only (do NOT copy to Ben's iCloud `OWB UAT` prior to Chief PASS). Re-run and PASS all 7 gates (`gate_shorts_open.py`, `thumb_preview.py short` frame0 & cover, `sfx_kit.py level`, `music_gate.py`, `polish_gate.py`, `picture_qa.py`). Visually verify `review_10shots.jpg`, `frame0.jpg`, `cover.jpg`, `open_sheet.jpg`, and full-res corner/title-transition frames. Open a fresh PR against `main` (`_assemble_032_short5_slow_rain_v04.py` + gate evidence/build notes, zero media in git), post paths and gate outputs on the studio thread, and block `'parked for Chief: Short PASS'`.\n",
+      "ref": "",
+      "film": "032",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-18T17:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-18T17:02Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Rebuild 032 Short 5 v04 fixing J6372 Chief review defects, pass all 7 gates, open PR, park for Chief Short PASS",
+      "kind": "assembly",
+      "plain": "Rebuild OWB 032 Short 5 (slow-motion rain) v04 to fix J6372 Chief review defects"
     }
   ],
   "focus": [
