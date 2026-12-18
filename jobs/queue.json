@@ -589828,9 +589828,14 @@
           "at": "2026-12-18T18:31Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-18T18:31Z",
+          "by": "claudecode",
+          "what": "step 1 of 2 done: NOT MET: HOS PR #1197 still OPEN with 0 comments/reviews; 137 status.json vo=doing (J6027 conditional VO PASS not in effect); no HOS 137 build commission in queue"
         }
       ],
-      "remaining_action": "Verify readiness: Await non-gemini Chief ruling on J6247 / HOS PR #1197 (Part 01 VO), live Flow UI pricing & ai_spend reconciliation, and separate Chief build commission",
+      "remaining_action": "Record J6232 hold recheck",
       "kind": "review",
       "recheck_of": "J6232",
       "due": "2026-12-18T19:30:16+00:00",
@@ -589844,13 +589849,19 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 1,
+        "of": 2,
         "at": "2026-12-18T18:31Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check the three conditions",
+          "Record the hold recheck"
+        ],
+        "note": "NOT MET: HOS PR #1197 still OPEN with 0 comments/reviews; 137 status.json vo=doing (J6027 conditional VO PASS not in eff"
+      },
+      "taskKeys": [
+        "HOS:137"
+      ]
     }
   ],
   "focus": [
