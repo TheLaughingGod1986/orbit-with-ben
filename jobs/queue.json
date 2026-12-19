@@ -596503,21 +596503,34 @@
           "at": "2026-12-19T23:02Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-19T23:02Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Read the long's Studio numbers 6 h after it went live, record them and give the verdict",
+      "remaining_action": "Reading WW2:014 upload package and checking CDP 9224",
       "due": "2026-12-20T01:01:00Z",
       "kind": "studio",
       "launch": "-wX7mzNM4DY@6",
       "plain": "Check how \"The Engineer Who Tested a Dam-Busting Bomb With His Children\" is doing 6 hours after it went live",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-19T23:02Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read upload package",
+          "Check Studio content and pinned comment",
+          "Read Studio 6h analytics",
+          "Record numbers and run judge",
+          "Post report and close or park"
+        ]
+      },
+      "taskKeys": [
+        "WW2:014"
+      ]
     }
   ],
   "focus": [
