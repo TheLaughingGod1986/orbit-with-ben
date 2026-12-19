@@ -594236,19 +594236,31 @@
           "at": "2026-12-19T19:43Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-19T19:43Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Apply approved line-1 parent-title fix on v6euXX2omz4 in Studio and reconcile local records",
+      "remaining_action": "API pre-check of both videos",
       "kind": "studio",
       "plain": "Update line 1 of the Gliese Test A Short description to match the live long title",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-19T19:43Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "API pre-check",
+          "Studio read + line-1 edit",
+          "API/Studio readback",
+          "records PR + report"
+        ]
+      },
+      "taskKeys": [
+        "OWB:028"
+      ]
     }
   ],
   "focus": [
