@@ -581259,20 +581259,32 @@
           "at": "2026-12-19T17:18Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-19T17:18Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Wait for Public on 19 Dec 17:00Z, then post, pin and read back PINNED_COMMENT_v01.txt",
+      "remaining_action": "Check -wX7mzNM4DY is Public and intact",
       "due": "2026-12-20T12:00:00Z",
       "kind": "studio",
       "plain": "Posts and pins Dambusters' sourced question comment once it goes Public on 19 Dec",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-19T17:18Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Check video is Public and intact",
+          "Post comment",
+          "Pin and verify signed-out",
+          "Record receipt PR and report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:014"
+      ]
     },
     {
       "id": "J6269",
