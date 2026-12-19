@@ -1,5 +1,5 @@
 {
-  "next_id": 6450,
+  "next_id": 6451,
   "jobs": [
     {
       "id": "J0001",
@@ -595705,6 +595705,37 @@
       "taskKeys": [
         "OWB:031"
       ]
+    },
+    {
+      "id": "J6450",
+      "title": "Quadrantids dated Short: draft tightened v03 script (27-28 pre / 8-9 post) calibrated on v02 pauses",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Draft tightened v03 spoken script for the Quadrantids dated-event Short (2027-01-04) after Acting Chief (`gemini`) rejected all 4 v02 VO takes in `J6445` (`02_Video-Projects/_dated_shorts/2027-01-04_quadrantids_VO_v02.md`, PR `#2138` merged at `ec6876c293`).\n\nWhy v02 missed 4/4 on the >=70.0% answer-share gate (empirical `eleven_v3` data):\n- v02 had 37 words split `26` pre-answer / `11` post-answer (`70.27%` pure word ratio):\n  `Quadrantid meteors peak for hours, not days. They streak in at forty kilometres a second, London to Paris in under nine seconds, but why so brief? Earth crosses a thin stream squarely so mark January third because`\n- On all 4 real takes (`t01–t04`), `eleven_v3` ran `1.98–2.36 w/s` (total `15.68–18.64 s`, `\"Earth\"` `10.90–13.04 s`), and direct `audio_input` listening confirmed British `KWOD-ran-tid` (4/4; Scribe `Quadranted` was ASR-only), British `kilometres`, and verbatim `January third`.\n- However, `eleven_v3` reliably inserted a natural `0.40–0.50 s` clause pause after `\"squarely\"` AND a `0.22–0.34 s` beat before `\"because\"`, pushing post-answer `R` to `4.78–5.62 s` (`30.04–32.08%` of runtime) so all 4 takes missed `>=70.0%` (`69.52%`, `69.96%`, `68.06%`, `67.92%`).\n\nTarget v03 fix (shift word split WITHOUT dropping total duration below 16.0 s):\n- Keep total spoken length around **36–37 words** (`~200–215` chars, single-line input with no `\\n`) so typical `t03`/`t04`-speed `eleven_v3` deliveries (`125–135 wpm`) stay squarely inside **`16.0–19.0 s`**.\n- Shift the pre/post split from `26 / 11` (`70.27%`) to **`27–28` pre-answer words / `8–9` post-answer words** (`~75–77%` word share → **`~72.5–74.5%` empirical time share** EVEN INCLUDING `eleven_v3`'s observed `0.40–0.50 s` mid-clause pause and `0.22–0.34 s` pre-`\"because\"` beat).\n- Calibrate directly against all 4 real v02 Scribe JSONs on NAS (`/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/_dated_shorts/2027-01-04_quadrantids/02_Voiceover/v02/*_TIMING.json`, per-word + pause model) and show a sensitivity table proving that both `t03`-speed and `t04`-speed profiles pass ALL FOUR hard gates simultaneously (`16.0–19.0 s`, `\"Earth\"` `<=13.0 s`, share `>=70.0%` with `>=+2.5 pp` margin, `tail <=0.6 s`).\n- Post-answer tightening: trim 2–3 words from the 11-word tail (`\"Earth crosses a thin stream squarely so mark January third because\"`) down to 8–9 words ending cleanly in `...January third because` with a seamless causal loop into Line 1 (`\"Quadrantid meteors peak for hours, not days.\"`). Keep `\"Earth\"` appearing **exactly once**, as the first word of the answer.\n\nHard locks (ZERO new unverified facts):\n- Every spoken claim/number must already be verified in `02_Video-Projects/_dated_shorts/2027-01-04_quadrantids_FACTS_v01.md` (`e8eef2ff7f`) and `2027-01-04_quadrantids_CLAUDE_QUOTE_CHECK_v01.md` (`9f1bc77106`) so no live facts re-check is needed.\n- Keep `KWOD-ran-tid`, British `\"kilometres\"`, verbatim `\"January third\"` (never `\"January the third\"`), `\"London to Paris in under nine seconds\"` (backing `s03` DATA overlay `344 KM IN 8.5 S`), and frame-0 caption `**HOURS**, NOT DAYS`.\n- Update the shot timing table to honour `J6435` Part 1's locked trim ceilings (`2027-01-04_quadrantids_INPUTS_REVIEW_v01.md`, `13e722525a`): **`s01` `0.00–2.80 s` (hard cap `3.00 s`; NEVER past `3.00 s`, caption seated at `y ~ 52–60%`)**, `s02` `<=4.0 s`, `s03` + `s03b` moving bridge + `s04` unlabelled real SDO Sun/Blue Marble orbit diagram, **`s05` `1.00–5.00 s` (`<=4.0 s` on screen)**, every shot `<=4.0 s`, title banner clear of `0–2 s`, `s03` DATA bar, and `\"Earth\"` start.\n- Keep all non-VO locks from `SCRIPT_LOCK_v01.md` unchanged (Thu 31 Dec 11:30 London slot, Tue 29 Dec fallback, Ben watch Tue 29 Dec, `J6430` Flag #1 description scope, credits, AI disclosure, `containsSyntheticMedia: true`).\n\nDeliverables (£0 spend; no TTS; no self-lock; no self-merge; zero media in git):\n- Commit `02_Video-Projects/_dated_shorts/2027-01-04_quadrantids_SCRIPT_v03.md` via PR from a clean worktree.\n- Park for non-author Chief lock review (note: assigned `--for claudecode` so `gemini` stays strictly non-author and can lock v03 if `claude` is still out; `claude` may also take lock when back).\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-19T21:35Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-19T21:35Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Draft 2027-01-04_quadrantids_SCRIPT_v03.md (36-37 words, 27-28 pre / 8-9 post, calibrated on v02 NAS Scribe pauses, 0 new facts) via PR for non-author Chief lock",
+      "due": "2026-12-21T12:00:00Z",
+      "for": "claudecode",
+      "kind": "script",
+      "plain": "Tighten Quadrantids post-answer script split (v03) so eleven_v3 pauses stay >=70% and 16-19 s"
     }
   ],
   "focus": [
