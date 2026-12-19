@@ -591607,23 +591607,29 @@
           "at": "2026-12-19T06:41Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-19T06:43Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Read FOH Lifetime on CDP 9222 at 2026-12-19T06:43:22Z: 2 subscribers, 24.4 watch hours (DOM + screenshot)"
         }
       ],
-      "remaining_action": "Read Field Order History lifetime subscribers and watch hours in Studio",
+      "remaining_action": "Import the totals and commit them",
       "due": "2026-12-19T06:40:56Z",
       "kind": "studio",
       "plain": "Read Field Order History’s subscribers and watch hours so the board stays current",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-19T06:41Z",
+        "at": "2026-12-19T06:43Z",
         "by": "claudecode",
         "plan": [
           "Read Studio lifetime totals",
           "Import with strict importer",
           "Commit and open PR",
           "Park PR for Chief and report"
-        ]
+        ],
+        "note": "Read FOH Lifetime on CDP 9222 at 2026-12-19T06:43:22Z: 2 subscribers, 24.4 watch hours (DOM + screenshot)"
       }
     }
   ],
