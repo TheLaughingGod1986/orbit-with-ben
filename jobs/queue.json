@@ -595432,9 +595432,14 @@
           "at": "2026-12-19T21:05Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J6447; retention_autopsy inspect ran (56 impr, 1.8% CTR, 7 views, 0.3% AVD, curve suppressed)"
+        },
+        {
+          "at": "2026-12-19T21:07Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: 7d RSI + live Studio 168.1h checked: 67 impr (56 snap), 1.5% CTR, 8 views (2 engaged, 2 unique), 1.8h watch time (54:22 / 50% live AVD vs 23s/0.3% morning snap), 0 curve pts, Search 75% (documentary for sleep 33.3%), Suggested 12.5%, Browse 12.5%"
         }
       ],
-      "remaining_action": "Inspecting 7d RSI, snapshots, live Data/YTA APIs, and read-only Studio CDP 9223",
+      "remaining_action": "Verifying master MP4 and cutting 7d watch clips",
       "due": "2026-12-20T09:00:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -595445,9 +595450,9 @@
       "autopsy": "13q4_EoLEN4@7d",
       "plain": "Analyse why viewers stayed or left on \"Space Documentary for Sleep: A Slow Journey From the Moo\" (7d) and write up to 3 fixes",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-19T21:05Z",
+        "at": "2026-12-19T21:07Z",
         "by": "gemini",
         "plan": [
           "Inspect 7d RSI, live Studio/API state, and YTA data",
@@ -595456,7 +595461,7 @@
           "Write 7d autopsy report and update LEARNINGS",
           "Run checks, commit from clean worktree, and post report"
         ],
-        "note": "Claimed J6447; retention_autopsy inspect ran (56 impr, 1.8% CTR, 7 views, 0.3% AVD, curve suppressed)"
+        "note": "7d RSI + live Studio 168.1h checked: 67 impr (56 snap), 1.5% CTR, 8 views (2 engaged, 2 unique), 1.8h watch time (54:22 "
       }
     },
     {
