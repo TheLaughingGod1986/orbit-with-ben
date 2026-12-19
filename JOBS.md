@@ -101,7 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6384 | mini | blocked | claudecode | – | 033 upload · studio · Package and upload OWB 033 short v04 (Watch Uranus Short 4 (Miranda cliff, v04): sound, motion, 12x canyon scale graph) Private, 2026-12-25T11:30Z |  |
 | J6389 | mini | open | – | – | 013 thumbs · for gemini · thumb · History of Science Darwin long: build thumbnail A v02 (smaller Explorer) and C v02 (locked drawer, DON'T OPEN IT) |  |
 | J6390 | any | open (after J6389) | – | – | 013 thumbs · for claudecode · review · History of Science Darwin long: non-maker 168 px check of thumbnail A v02 and C v02 |  |
-| J6391 | mini | claimed | macbook-2 | 2026-12-19T01:50Z | 033 edit · assembly · Orbit Uranus Short 4 (Miranda cliff): v05 with the title card set to the long's live title |  |
+| J6391 | mini | open (after J6375) | – | – | 033 edit · assembly · Orbit Uranus Short 4 (Miranda cliff): v05 with the title card set to the long's live title |  |
 | J6392 | mini | claimed | claudecode | 2026-12-19T01:29Z | 031 edit · for claudecode · qa · Orbit Magnetic Field Short (global auroras) v04: non-producer QA, then Short PASS |  |
 
 Recently finished:
