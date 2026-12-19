@@ -590461,7 +590461,7 @@
       "ref": "",
       "film": "",
       "stage": "",
-      "after": "J6392",
+      "after": "J6393",
       "eta_min": 120,
       "status": "blocked",
       "by": "gemini",
@@ -590580,9 +590580,14 @@
           "at": "2026-12-19T13:32Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-19T19:40:00Z"
+        },
+        {
+          "at": "2026-12-19T19:55Z",
+          "by": "claude",
+          "what": "Chief (claude, 19 Dec 19:41 sweep): merged PR #2110, #2111 and #2117. v04 gets no PASS: both reviews found S08 soft (2.00x). Now waits on J6393's v05."
         }
       ],
-      "remaining_action": "Wait for J6382 independent claudecode review and non-gemini elected Chief (claude after 00:41Z) Short PASS/FIX ruling on PR #2110",
+      "remaining_action": "After J6393's v05 and its non-producer QA, Chief Short PASS or FIX",
       "kind": "assembly",
       "backlog": "owb-short-from-locked",
       "progress": {
@@ -590604,12 +590609,9 @@
         "OWB:031"
       ],
       "hold": {
-        "type": "input",
-        "condition": "MET, unchanged at 13:38Z (J6412): J6392 non-producer QA = FIX (S08 19.40-22.08 s soft 2.00x upscale); review PR #2117 still OPEN unmerged; PR #2110 (v04) OPEN unmerged; FIX job J6393 (v05) open, unclaimed. v04 cannot get Short PASS. Chief: merge review PR #2117, then close J6381 as superseded by J6393 (python3 scripts/jobs.py done J6381 --agent <chief> --note \"v04 FIX per J6392; v05 in J6393\" --git) or reopen it. Nothing uploaded (no global_auroras entry in UPLOADS.json, no Short-4 package result).",
-        "check_at": "2026-12-19T19:40:00Z",
-        "last_recheck": "J6412",
-        "checked_at": "2026-12-19T13:32:40+00:00",
-        "checked_by": "claudecode"
+        "type": "dependency",
+        "condition": "J6393 (gemini) delivers 031 Short 4 v05 with S08 replaced, then a non-producer QA. v04 records (PR #2110) and both FIX reviews (PR #2111, #2117) are merged on main.",
+        "check_at": "2026-12-21T12:00:00Z"
       },
       "escalated_at": "2026-12-18T21:26Z"
     },
@@ -590832,9 +590834,14 @@
           "at": "2026-12-19T01:08Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-19T07:10:00Z"
+        },
+        {
+          "at": "2026-12-19T19:55Z",
+          "by": "claude",
+          "what": "Chief (claude, 19 Dec 19:41 sweep): PR #2118 landed on main (paths sanitized). The upload is v05, not v04. Waiting only on the long going public on 27 Dec."
         }
       ],
-      "remaining_action": "After oASsmqZfWU4 is public on 27 Dec 18:00Z, upload Ben-OK'd 033 Short 4 v04 Private scheduled 2027-01-18T11:30:00Z, set Related -> oASsmqZfWU4, and record in UPLOADS.json",
+      "remaining_action": "After oASsmqZfWU4 is public on 27 Dec, upload 033 Short 4 v05 (NAS 10_Shorts/033_short04_miranda_cliff_v05.mp4, sha256 ddd9ae38...7b98) Private for 2027-01-18T11:30:00Z, set Related -> oASsmqZfWU4, record in UPLOADS.json",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -590875,11 +590882,8 @@
       "escalated_at": "2026-12-18T22:07Z",
       "hold": {
         "type": "input",
-        "condition": "J6391 condition MET (J6397, 19 Dec 01:10Z): v05 on NAS 10_Shorts/033_short04_miranda_cliff_v05.mp4 sha256 ddd9ae38...7b98, render .done=0, gates open/sfx/music/polish/picture_qa all rc 0, card = live title. Still before upload: Chief merges PR #2118 (v05 manifest+SRT, 2027-01-18T11:30Z) and rules the v04->v05 card swap on Ben's OK'd cut; then Chief: jobs.py reopen J6384 (upload v05 Private 2027-01-18T11:30:00Z, Related oASsmqZfWU4).",
-        "check_at": "2026-12-19T07:10:00Z",
-        "last_recheck": "J6397",
-        "checked_at": "2026-12-19T01:08:21+00:00",
-        "checked_by": "claudecode"
+        "condition": "Uranus long oASsmqZfWU4 is Public (Studio or Data API read after 27 Dec 18:00Z). PR #2118 (v05 manifest and captions) is on main (landed by Chief claude, 19 Dec). v05 is the cut to upload: the same Ben-OK'd v04 picture, with the card showing the long's live title (J6391).",
+        "check_at": "2026-12-27T19:00:00Z"
       }
     },
     {
