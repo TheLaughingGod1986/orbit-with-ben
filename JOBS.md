@@ -55,7 +55,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4834 | mini | blocked | codex | – | 012 vo · vo · WW2 012 Liberty Ships: fix the v03 voice-over (one mis-spoken word, three tight joins) |  |
 | J4938 | mini | blocked | – | – | 011 upload · studio · Package and upload WW2 011 long v02c (P-51 Mustang: Why It Needed a British Engine) Private, Sat 12 Dec 17:00 London |  |
 | J5023 | mini | blocked | gemini | – | 034 upload · studio · OWB 034 Pluto (jaAIgi5WuSM): update Uranus series line + link after oASsmqZfWU4 is public (J5022) | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1784 |
-| J5075 | mini | open (after J5080) | – | – | 004 upload · studio · FOH 004 Torpedoes: 7-day read after the 11 Dec packaging reset | J5071 |
+| J5075 | mini | claimed | claudecode | 2026-12-19T21:07Z | 004 upload · studio · FOH 004 Torpedoes: 7-day read after the 11 Dec packaging reset | J5071 |
 | J5220 | mini | blocked | claudecode | – | studio · OWB J01 (ileYnHpLLCU): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5218 Option A step 2) | J5218 |
 | J5226 | mini | blocked | claudecode | – | 006 upload · studio · FOH 006 Mosquito (9YeKm3e2xto): 48-hour and 7-day reads with impressions by source |  |
 | J5227 | mini | blocked | – | – | 018 upload · studio · FOH 018 Stuka (YR4Hbvg5-iw): 7-day read with impressions by source (15-21 Dec Pacific) |  |
