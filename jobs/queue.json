@@ -596611,13 +596611,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-19T23:11Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-19T23:10Z",
-      "result": "parked for Chief: merge PR #2145 (head 951486a5c0, privacy review clean)",
+      "result": "",
       "history": [
         {
           "at": "2026-12-19T23:10Z",
@@ -596633,10 +596633,15 @@
           "at": "2026-12-19T23:11Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: merge PR #2145 (head 951486a5c0, privacy review clean)"
+        },
+        {
+          "at": "2026-12-19T23:17Z",
+          "by": "codex",
+          "what": "rerouted to codex: Elected-Chief review completed: PR 2145 verified merged at 30a0c60a4d; recording publication completion under J6461 ruling, no worker task repeated."
         }
       ],
       "remaining_action": "Privacy-review and publish J6457's commit, then park the PR for merge",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "publish_key": "owb@951486a5c0",
       "mini_only": true,
@@ -596647,6 +596652,13 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "blocked",
+        "by": "claudecode"
       }
     },
     {
