@@ -1,5 +1,5 @@
 {
-  "next_id": 6429,
+  "next_id": 6430,
   "jobs": [
     {
       "id": "J0001",
@@ -594171,6 +594171,35 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J6429",
+      "title": "OWB Gliese Test A Short (v6euXX2omz4): update description line 1 to live long title (J6417)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "[Chief] Gemini delegated acting-Chief ruling (J4146), 19 December 2026, J6417. APPROVE ONLY this single bounded live description line-1 edit on OWB 028 Gliese Test A opening Short v6euXX2omz4 (\"Is a Star Really Coming Towards Us?\", 028_short_wed02_opening_testA_v04). J6417 6 h first-day check ACCEPTED (commit 03837482ceede5ce977372608bcabed920fd1140; strong start: 1,203 views, rank 1 of 10, 96.2% Shorts feed, 47.2% stayed to watch, 72.3% average viewed, 9 likes, 0 restrictions). Same stale parent-title line-1 fix applied to sibling 028 Shorts in J4864, J5548, and J6311. This brief authorises only the v6euXX2omz4 line-1 fix and reconciliation of editable local records; no science claim, audiovisual review, or film-stage PASS.\n\n1. Pre-check: authenticated YouTube Data API v3 must confirm BOTH v6euXX2omz4 and F-jImX5h7ws read privacyStatus=public on Orbit With Ben (UC_esArsDKd3GJvOkeO0DUog), and F-jImX5h7ws's exact live title is \"What Happens When a Star Enters Our Solar System?\". If F-jImX5h7ws's live title differs, stop and return both versions to Chief rather than writing a mismatch.\n\n2. Studio reload (AGENTS.md lesson 8): use the Studio specialist lane (Gemini first). Take desk-lock studio (or studio-9223 if HOS 9222 holds studio) and reuse the Orbit Studio tab on CDP 9223 via cdp_tabs.reuse_page. Hard-reload https://studio.youtube.com/video/v6euXX2omz4/edit. Never open or play any public watch page or Short. Read the live description and all protected fields (Related video F-jImX5h7ws, title \"Is a Star Really Coming Towards Us?\", tags, cover, captions, language en-GB, audience madeForKids=false, altered-content disclosure, privacy public).\n\n3. Exact approved edit:\n   - Expected live description before: 1,213 chars / 1,224 bytes, SHA-256 224250eb2c0378389335b2d7a5e0e441f136417e918b4ab587563c104be6d432 (matches v04-J1103/PACKAGE_MANIFEST.json byte-for-byte).\n   - Replace ONLY line 1:\n       Old: What Happens When a Star Passes Through Our Solar System?\n       New: What Happens When a Star Enters Our Solar System?\n   - Preserved tail (newline after line 1 through EOF, starting with https://www.youtube.com/watch?v=F-jImX5h7ws on line 2): 1,156 chars / 1,167 bytes, SHA-256 b84e383064210e1729a93c90ff1a2d06930ca2945ba0787eb8252a0dee72d7cf (byte-identical).\n   - Expected live description after: 1,205 chars / 1,216 bytes, SHA-256 085aa05ecaab448d1552409de9b6c079c07eb53c02922347c1d1afa19e5ef855.\n   - If already at the exact approved after state: verify and record an idempotent no-op.\n   - If live description differs from both approved before and after states (e.g. a hand edit by Ben): preserve the live edit, reconcile editable local records, and park for Chief with both versions — never overwrite.\n\n4. Protected fields and save route: preserve Related video (F-jImX5h7ws), title, tags (leave existing tags untouched), cover, captions, language, audience, disclosure, privacy, schedule, and Buffer. Do NOT touch any other video. No spend, upload, or recut. If Studio #save raises Google's sensitive-action reauth modal, the existing repo YouTube Data API v3 description-update route on the Mini is authorised after the mandatory fresh Studio read, preserving the full live snippet except line 1 (J4864/J5023/J5548/J5939/J6311 precedent). Never bypass a real account login or 2FA challenge; on a genuine access failure, record a typed input hold naming the tested failure and retry within six hours.\n\n5. Verification and records: hard-reload Studio and read back via YouTube Data API v3 after saving; prove the exact description delta and unchanged protected fields. Save sanitised before/after/result evidence and receipt in 05_Analytics/live_fixes/. In the same commit, reconcile editable local records:\n   - write a new DESCRIPTION_LIVE_<jobId>.txt snapshot alongside 02_Video-Projects/028_A-Star-Is-Coming-Toward-Us/10_Shorts/wed02_opening_testA/11_Upload-Package/v04-J1103/ (leave PACKAGE_MANIFEST.json, PACKAGE_UPLOAD_RESULT_2026-10-28T16-07-43-345Z.json, PACKAGE_UPLOAD_RESULT_2026-10-28T16-08-05-989Z.json, en-GB.srt, and J3123_SCHEDULE.md untouched per Never list);\n   - update 00_Brand/Channel-Setup/social/UPLOADS.json (v6euXX2omz4 live privacy/description metadata only; never alter sha256, file, thumb, registeredAt, supersedes, or related* fields);\n   - update 02_Video-Projects/028_A-Star-Is-Coming-Toward-Us/status.json (regenerating STATUS.md);\n   - add a completion note to 05_Analytics/owb/launch/v6euXX2omz4.json (via launch_check.py note) once verified live.\n   Report on the studio thread and open a worker PR for Chief merge.\n",
+      "ref": "J6417",
+      "film": "",
+      "stage": "",
+      "after": "J6417",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-19T19:40Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-19T19:40Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Apply approved line-1 parent-title fix on v6euXX2omz4 in Studio and reconcile local records",
+      "kind": "studio",
+      "plain": "Update line 1 of the Gliese Test A Short description to match the live long title"
     }
   ],
   "focus": [
