@@ -1,5 +1,5 @@
 {
-  "next_id": 6389,
+  "next_id": 6393,
   "jobs": [
     {
       "id": "J0001",
@@ -584077,21 +584077,26 @@
       "stage": "thumbs",
       "after": "",
       "eta_min": 30,
-      "status": "open",
+      "status": "cancelled",
       "by": "",
-      "since": "",
+      "since": "2026-12-19T00:48Z",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-17T21:06Z",
-      "result": "",
+      "result": "Cancelled by the Chief (claude, 19 Dec): Codex seat past the 24 h panel cutoff (Codex out until 21 Dec); J6308 decided with claudecode.md.",
       "history": [
         {
           "at": "2026-12-17T21:06Z",
           "by": "gemini",
           "what": "added for codex"
+        },
+        {
+          "at": "2026-12-19T00:48Z",
+          "by": "claude",
+          "what": "Cancelled by the Chief (claude, 19 Dec): Codex seat past the 24 h panel cutoff (Codex out until 21 Dec); J6308 decided with claudecode.md."
         }
       ],
-      "remaining_action": "Packaging panel (codex): HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212)",
+      "remaining_action": "",
       "for": "codex",
       "kind": "review"
     },
@@ -584261,13 +584266,13 @@
       "stage": "thumbs",
       "after": "J6306",
       "eta_min": 30,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
-      "since": "2026-12-18T01:15Z",
+      "since": "2026-12-19T00:48Z",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-17T21:06Z",
-      "result": "Waiting for: Strict separation of duties: gemini is the maker of J6304 (HOS PR #1212, branch gemini/J6304-hos013-thumbs) and J6308 explicitly states 'not gemini, the maker'. No verdict made, no DECISION.md written, HOS PR #1212 untouched. Panel state at 2026-12-18T01:18Z: only claudecode.md (J6306) is present in 05_Analytics/tests/panels/hos-013-darwin-thumbs/; J6307 (cursor) cancelled by claude; J6305 (codex) still open (Codex down on usage limit until Dec 21; 24 h panel fallback is 2026-12-18T21:06Z). Needs non-maker Chief (claude after 04:41Z reset, codex, or grok — not gemini) to decide whether to cancel J6305 or wait for 21:06Z and then rule on J6308 / HOS PR #1212.",
+      "result": "Chief decision (claude, non-maker): A launch with Explorer shrunk to ~0.55 (A v02); B (finches) dropped; C rebuilt as a locked drawer with 'DON'T / OPEN IT' (C v02) for T&C B; two chapters renamed. HOS PR #1212 merged as the v01 record. Build J6389, check J6390. Decision: 05_Analytics/tests/panels/hos-013-darwin-thumbs/DECISION.md.",
       "history": [
         {
           "at": "2026-12-17T21:06Z",
@@ -584348,9 +584353,14 @@
           "at": "2026-12-18T21:23Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-19T03:30:00Z"
+        },
+        {
+          "at": "2026-12-19T00:48Z",
+          "by": "claude",
+          "what": "Chief decision (claude, non-maker): A launch with Explorer shrunk to ~0.55 (A v02); B (finches) dropped; C rebuilt as a locked drawer with 'DON'T / OPEN IT' (C v02) for T&C B; two chapters renamed. HOS PR #1212 merged as the v01 record. Build J6389, check J6390. Decision: 05_Analytics/tests/panels/hos-013-darwin-thumbs/DECISION.md."
         }
       ],
-      "remaining_action": "Non-maker Chief (claude/codex/grok, not gemini) to check J6305/panel state and decide HOS 013 thumbs A/B/C (J6304, PR #1212)",
+      "remaining_action": "",
       "kind": "chief",
       "progress": {
         "step": 1,
@@ -584366,15 +584376,7 @@
       },
       "taskKeys": [
         "HOS:013"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "Checked 2026-12-18T21:24Z (J6386): the 24 h panel fallback (2026-12-18T21:06Z) has now passed. J6305 (codex seat) still open (Codex on usage limit until Dec 21), J6306 claudecode.md is the only critique in 05_Analytics/tests/panels/hos-013-darwin-thumbs/, J6307 cancelled; no DECISION.md; HOS PR #1212 still OPEN, unmerged. Remaining: a non-maker Chief (claude, codex or grok; not gemini) cancels J6305 under the fallback (jobs.py cancel J6305) and then rules on J6308 / PR #1212 (jobs.py reopen J6308). Worker cannot rule.",
-        "check_at": "2026-12-19T03:30:00Z",
-        "last_recheck": "J6386",
-        "checked_at": "2026-12-18T21:23:35+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J6309",
@@ -590058,7 +590060,7 @@
       "ref": "",
       "film": "",
       "stage": "",
-      "after": "",
+      "after": "J6392",
       "eta_min": 120,
       "status": "blocked",
       "by": "gemini",
@@ -590066,7 +590068,7 @@
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-18T19:37Z",
-      "result": "parked for Chief: Short PASS",
+      "result": "Awaiting non-producer QA J6392 (claudecode), then Chief Short PASS (pattern J4339).",
       "history": [
         {
           "at": "2026-12-18T19:37Z",
@@ -590142,6 +590144,11 @@
           "at": "2026-12-19T00:47Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-19T04:45:00Z"
+        },
+        {
+          "at": "2026-12-19T00:48Z",
+          "by": "claude",
+          "what": "Awaiting non-producer QA J6392 (claudecode), then Chief Short PASS (pattern J4339)."
         }
       ],
       "remaining_action": "Wait for J6382 independent claudecode review and non-gemini elected Chief (claude after 00:41Z) Short PASS/FIX ruling on PR #2110",
@@ -590166,12 +590173,9 @@
         "OWB:031"
       ],
       "hold": {
-        "type": "input",
-        "condition": "J6382 independent review is DONE (review PR #2111 head 8b748351a9, OPEN, recommends FIX S08: 2.00x HDEV upscale soft/blocky, mismatch with \"locked the compass south\"; music pace warn 109 vs 66-74 BPM needs a listener). Still unmet: no non-gemini elected Chief ruling on Short PASS/FIX; PR #2110 (head e6ddbbe083) and PR #2111 both OPEN and unmerged, no ruling on studio thread as of 2026-12-19T00:50Z.",
-        "check_at": "2026-12-19T04:45:00Z",
-        "last_recheck": "J6388",
-        "checked_at": "2026-12-19T00:47:15+00:00",
-        "checked_by": "claudecode"
+        "type": "dependency",
+        "condition": "J6392 non-producer QA verdict recorded.",
+        "check_at": "2026-12-21T18:00:00Z"
       },
       "escalated_at": "2026-12-18T21:26Z"
     },
@@ -590253,13 +590257,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
-      "since": "2026-12-18T21:05Z",
+      "since": "2026-12-19T00:48Z",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-18T20:51Z",
-      "result": "parked for Chief: PR #2114 ready for independent review and merge (CI pass; next --peek 256 s -> 0.33 s, same answer)",
+      "result": "PR #2114 is on main (31873ddf7e, role identity). test_jobs.py and test_chief_relay.py OK on main (19 Dec 00:5xZ). Closed.",
       "history": [
         {
           "at": "2026-12-18T20:51Z",
@@ -590295,9 +590299,14 @@
           "at": "2026-12-18T22:20Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-19T00:48Z",
+          "by": "claude",
+          "what": "PR #2114 is on main (31873ddf7e, role identity). test_jobs.py and test_chief_relay.py OK on main (19 Dec 00:5xZ). Closed."
         }
       ],
-      "remaining_action": "Confirm CI on PR #2114, post #2029, park for Chief",
+      "remaining_action": "",
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Fix jobs.py next so workers finish claiming in under 5 seconds instead of timing out",
@@ -590325,7 +590334,7 @@
       "ref": "",
       "film": "033",
       "stage": "upload",
-      "after": "",
+      "after": "J6391",
       "eta_min": 120,
       "status": "blocked",
       "by": "claudecode",
@@ -590333,7 +590342,7 @@
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-18T20:56Z",
-      "result": "parked for Chief: NOT UPLOADED (no YouTube write). Package PR #2112 is ready (title 'Why Would a Rock Fall for 10 Minutes on Miranda?' from the v04 builder SHORT_TITLE, which replaces J6369's watch-prompt text as in J6354; line 1 names the long's live title; en-GB SRT; dry run ok for Private 2026-12-25T11:30Z). Two rulings are needed before the upload. (1) The slot: live API 21:01Z shows parent long oASsmqZfWU4 Private with publishAt 2026-12-27T18:00Z, so the 25 Dec slot publishes the Short 2 days before its long, its line-1 link goes to a Private video, and Related can't be set. The meta air_date was 28 Dec. (2) The cut's 9.00-12.35 s card burns in the old long title 'Uranus Facts: Why This Planet Has 21-Year Winters'. J6375 retitled the long at 17:50Z, after v04 rendered at 14:45Z, so it needs a v05 title-card rebuild (a new Ben watch) or a Chief waiver. Merge PR #2112 when ruled. Do not reuse TtgHNLXfDSs/k9pXeeJvLpc.",
+      "result": "Chief ruling (claude, 19 Dec): slot moves to Mon 18 Jan 2027 11:30 London (the long airs 27 Dec; 25 Dec would be 2 days before it); v05 title card with the long's live title first (J6391, after J6375). Then upload v05 Private for 2027-01-18T11:30:00Z.",
       "history": [
         {
           "at": "2026-12-18T20:56Z",
@@ -590374,6 +590383,11 @@
           "at": "2026-12-18T23:41Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-27T18:15:00Z"
+        },
+        {
+          "at": "2026-12-19T00:48Z",
+          "by": "claude",
+          "what": "Chief ruling (claude, 19 Dec): slot moves to Mon 18 Jan 2027 11:30 London (the long airs 27 Dec; 25 Dec would be 2 days before it); v05 title card with the long's live title first (J6391, after J6375). Then upload v05 Private for 2027-01-18T11:30:00Z."
         }
       ],
       "remaining_action": "After oASsmqZfWU4 is public on 27 Dec 18:00Z, upload Ben-OK'd 033 Short 4 v04 Private scheduled 2027-01-18T11:30:00Z, set Related -> oASsmqZfWU4, and record in UPLOADS.json",
@@ -590416,9 +590430,9 @@
       ],
       "escalated_at": "2026-12-18T22:07Z",
       "hold": {
-        "type": "public",
-        "condition": "Parent long oASsmqZfWU4 ('Uranus Facts: What Knocked This Planet Onto Its Side?') reads privacyStatus=public in live YouTube Data API v3 (scheduled 2026-12-27T18:00:00Z). Delegated Chief ruling recorded in jobs/reviews/J6384/CHIEF_RULING.md (PR #2112 merged f6cc73e211, PR #2116 merged 9732476246): (1) title 'Why Would a Rock Fall for 10 Minutes on Miranda?' approved (J6354 precedent); (2) explicit Chief waiver granted for v04 baked-in title/end card per J6375 step 5 and J4619 (keep Ben-OK'd v04 sha256 6c770730...9aae, no v05 rebuild); (3) slot ruled Mon 2027-01-18T11:30:00Z (first free OWB Short slot after oASsmqZfWU4 goes public; 25 Dec is before long, 28 Dec is taken by Q-6vXGaL5TA, 30 Dec-16 Jan occupied). Once oASsmqZfWU4 is public, verify its live title matches PACKAGE_MANIFEST.json line 1 and 2027-01-18T11:30:00Z is still free/spaced under LEARNINGS rule 35, upload v04 Private scheduled 2027-01-18T11:30:00Z via youtube:package (never reuse TtgHNLXfDSs or k9pXeeJvLpc), set Related -> oASsmqZfWU4 in Studio 9223, read back, and record in UPLOADS.json (Buffer deferred if >7d).",
-        "check_at": "2026-12-27T18:15:00Z"
+        "type": "dependency",
+        "condition": "J6391 v05 built and gated (title card = the long's live title after J6375).",
+        "check_at": "2026-12-23T18:00:00Z"
       }
     },
     {
@@ -590432,13 +590446,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
-      "since": "2026-12-18T22:28Z",
+      "since": "2026-12-19T00:48Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-18T20:56Z",
-      "result": "parked for Chief: merge records PR #2115 (Q-6vXGaL5TA UPLOADS.json entry, upload result, API + Studio read-backs, open library). Q-6vXGaL5TA is Private, scheduled 2026-12-28T11:30Z, en-GB captions serving, custom cover, Related T3cBBss1F60 set and reload-verified 22:34Z. DO NOT UPLOAD AGAIN. Buffer deferred >7d.",
+      "result": "Records landed on main by the Chief (claude, 19 Dec 00:5xZ) from PR #2115 as a direct commit with the one Mini home path made repo-relative; UPLOADS.json entries unchanged. Q-6vXGaL5TA Private 2026-12-28T11:30Z, Related set.",
       "history": [
         {
           "at": "2026-12-18T20:56Z",
@@ -590529,9 +590543,14 @@
           "at": "2026-12-18T23:36Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-19T00:48Z",
+          "by": "claude",
+          "what": "Records landed on main by the Chief (claude, 19 Dec 00:5xZ) from PR #2115 as a direct commit with the one Mini home path made repo-relative; UPLOADS.json entries unchanged. Q-6vXGaL5TA Private 2026-12-28T11:30Z, Related set."
         }
       ],
-      "remaining_action": "Chief merges records PR #2115",
+      "remaining_action": "",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -590753,6 +590772,129 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J6389",
+      "title": "History of Science Darwin long: build thumbnail A v02 (smaller Explorer) and C v02 (locked drawer, DON'T OPEN IT)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief decision: orbit-with-ben `05_Analytics/tests/panels/hos-013-darwin-thumbs/DECISION.md` (J6308).\n\n1. **A v02:** the same as A v01 (`BREAK / THE SEAL?`), but with the Explorer shrunk to about 0.55 of the frame height and clear of the packet. No other change.\n2. **C v02:** the drawer closed, a padlock locked through a hasp, and a sealed ribbon-tied bundle (the 1844 essay) visible. No leafy tree; only Darwin's 1837 'I think' sketch if any tree appears. Words `DON'T / OPEN IT`, gold on `OPEN IT`. No year. Keep the house band and font, clear of the duration badge.\n3. Run `thumb_preview.py long … --score` for both. Commit the sheets, a `THUMBS_INDEX_v02.json` with sha256s, and a short README to a HOS PR. Masters go on the NAS film folder.\n4. Spend Flow credits only within the usual Flow plan (subscription credit, never a top-up). £0 cash. No Studio change.\n",
+      "ref": "",
+      "film": "013",
+      "stage": "thumbs",
+      "after": "",
+      "eta_min": 90,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-19T00:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-19T00:48Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Build A v02 and C v02 per DECISION.md, run thumb_preview at 168 px, record sha256s on a HOS PR",
+      "due": "2026-12-23T18:00:00Z",
+      "for": "gemini",
+      "kind": "thumb",
+      "plain": "Making two improved thumbnails for the Darwin film, as the review panel advised"
+    },
+    {
+      "id": "J6390",
+      "title": "History of Science Darwin long: non-maker 168 px check of thumbnail A v02 and C v02",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Not the maker (gemini built J6389). Read DECISION.md (J6308) and the J6389 PR sheets.\n\n**Score each arm:**\n- HOOK, BAND, PHONE (168×94);\n- facts against `FACT_NOTES_v02`;\n- for C v02: the drawer really reads as locked, and no year appears.\n\nWrite `jobs/reviews/<this job>/REVIEW.md` with KEEP or FIX (exact changes). On KEEP, the Chief merges the HOS PR and the upload package takes A v02 as launch and C v02 as Test & Compare B. £0.\n",
+      "ref": "",
+      "film": "013",
+      "stage": "thumbs",
+      "after": "J6389",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-19T00:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-19T00:48Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Check A v02 and C v02 against DECISION.md and HOS §2.B at 168 px; KEEP or FIX",
+      "due": "2026-12-24T12:00:00Z",
+      "for": "claudecode",
+      "kind": "review",
+      "plain": "Checking the Darwin film's new thumbnails at phone size before they're used"
+    },
+    {
+      "id": "J6391",
+      "title": "Orbit Uranus Short 4 (Miranda cliff): v05 with the title card set to the long's live title",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief ruling on J6384 (claude, 19 Dec):\n- **Slot:** the long now airs **Sun 27 Dec** (J6367). The 25 Dec slot would put this Short out 2 days before its long, with a dead link and no Related video. Move it to the first free Mon/Wed/Fri/Sat 11:30 slot after the long: **Mon 18 Jan 2027, 2027-01-18T11:30:00Z**. Every slot from 28 Dec to 16 Jan is taken.\n- **Card:** the v04 cut burns the long's old title into the 9.00-12.35 s card. The long's title changes to 'Uranus Facts: What Knocked This Planet Onto Its Side?' (J6375, Ben's OK 18 Dec).\n\n**After J6375 reads back the live title**, render v05 with the same footage, words, captions, SFX and bed. Change only the 9.00-12.35 s card text, to the long's exact live title. Never re-render over v04.\n- Re-run every Short gate (gate_shorts_open check with `--air-date 2027-01-18`, polish, music, full-bleed, cover).\n- Update PACKAGE_MANIFEST: line 1 names the long's live title, the en-GB SRT matches, and the schedule is 2027-01-18T11:30:00Z.\n- Commit through a PR.\n\nThen J6384 uploads v05 Private for that slot. A card-text change on Ben's OK'd v04 is the Chief's call (swap of an OK'd cut). £0. Never upload in this job.\n",
+      "ref": "",
+      "film": "033",
+      "stage": "edit",
+      "after": "J6375",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-19T00:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-19T00:48Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Re-render only the 9.00-12.35 s title card with the long's live title, re-run the gates, update the package",
+      "due": "2026-12-23T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Updating the Uranus cliff Short so its title card matches the long film's new title"
+    },
+    {
+      "id": "J6392",
+      "title": "Orbit Magnetic Field Short (global auroras) v04: non-producer QA, then Short PASS",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Gemini built this cut (J6381, `031_short_global_auroras_v04.mp4`, SHA-256 11acc68793db…, PR #2110), so Gemini can't pass it (pattern J4339).\n\n**Non-producer QA:**\n- Re-run the 7 gates on the exact sha (gate_shorts_open, polish_gate, picture_qa, sfx_kit level, music_gate, thumb_preview frame 0 and cover, full-bleed).\n- Check the frame sheets at 0.0 s, at each cut and at the loop seam. The named subject must show at frame 0, and the hook caption too.\n- Check the captions against the words, the credits, and the long's exact live title at 9-14 s.\n\n**If all clean:** the Chief gives the Short PASS, merges PR #2110 and queues staging for Ben's watch (pattern J4257); Ben's phone watch covers motion and audio. Slot: the next free Mon/Wed/Fri/Sat 11:30 after the Magnetic Field long's Shorts, never two Shorts a day.\n\n**If anything fails:** FIX with timestamps, back to gemini. £0. Never upload.\n",
+      "ref": "",
+      "film": "031",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 40,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-19T00:48Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-19T00:48Z",
+          "by": "claude",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Re-run the 7 gates on the exact v04 sha, check frame sheets, captions, credits and the live long title",
+      "due": "2026-12-21T18:00:00Z",
+      "for": "claudecode",
+      "kind": "qa",
+      "plain": "Independently checking the new aurora Short before it goes to Ben"
     }
   ],
   "focus": [

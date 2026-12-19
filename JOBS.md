@@ -90,8 +90,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6268 | mini | blocked | gemini | – | 014 upload · studio · FOH 014 Dambusters (-wX7mzNM4DY): post and pin comment once Public (Sat 19 Dec 17:00Z) |  |
 | J6269 | mini | blocked | gemini | – | 014 upload · studio · Field Order History analytics read -wX7mzNM4DY 48h |  |
 | J6302 | mini | blocked | gemini | – | studio · Read back thumbnail tests T060 and T061 on Jupiter (-jmMROGoZCM) and Andromeda (ojk-dfOpAmw) (14-day) |  |
-| J6305 | mini | open | – | – | HOS:013 thumbs · for codex · review · Packaging panel (codex): HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) | J6304 |
-| J6308 | any | blocked | gemini | – | HOS:013 thumbs · chief · Packaging panel decision: HOS 013 3-arm long thumbnails A/B/C (J6304, PR #1212) | J6304 |
 | J6319 | mini | open (after J6318) | – | – | 013 edit · for macbook-2 · review · HOS 013: independent review of cut v02 before Ben's watch |  |
 | J6348 | mini | blocked | – | – | studio · Field Order History Mosquito long 9YeKm3e2xto: swap to the colour NO GUNS thumbnail and name the plane in description line 1 (after its 7-day window) |  |
 | J6355 | mini | blocked | gemini | – | studio · Orbit Saturn rings long 55AEQwvs36g: 7-day post-trim readback (J6346) |  |
@@ -100,32 +98,21 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6359 | mini | blocked | gemini | – | studio · Field Order History Higgins long FY9D-R2ORPo: post-swap 48h read (19-20 Dec PT) |  |
 | J6378 | mini | blocked | gemini | – | 064 upload · studio · OWB 064 Solar System Explained (7WOH8YGkPgU): 7-day read and T045 stalled-test checkpoint | J6225 |
 | J6381 | mini | blocked | gemini | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
-| J6383 | mini | blocked | claudecode | – | for claudecode · assembly · Fix jobs.py next 4-min CPU scan: skip closed jobs and reuse queue data in elected_for | thread #2029 comment 7852262614 |
 | J6384 | mini | blocked | claudecode | – | 033 upload · studio · Package and upload OWB 033 short v04 (Watch Uranus Short 4 (Miranda cliff, v04): sound, motion, 12x canyon scale graph) Private, 2026-12-25T11:30Z |  |
-| J6385 | mini | blocked | claudecode | – | 032 upload · studio · Upload OWB 032 short v05 (Watch Titan Short 5 (slow-motion rain, v05): sound, motion, 6.5 vs 9.5 mm / 9 vs) Private, 2026-12-28T11:30Z |  |
+| J6389 | mini | open | – | – | 013 thumbs · for gemini · thumb · History of Science Darwin long: build thumbnail A v02 (smaller Explorer) and C v02 (locked drawer, DON'T OPEN IT) |  |
+| J6390 | any | open (after J6389) | – | – | 013 thumbs · for claudecode · review · History of Science Darwin long: non-maker 168 px check of thumbnail A v02 and C v02 |  |
+| J6391 | mini | open (after J6375) | – | – | 033 edit · assembly · Orbit Uranus Short 4 (Miranda cliff): v05 with the title card set to the long's live title |  |
+| J6392 | mini | open | – | – | 031 edit · for claudecode · qa · Orbit Magnetic Field Short (global auroras) v04: non-producer QA, then Short PASS |  |
 
 Recently finished:
 
 - J6388 done: Verify condition for J6381 (Condition NOT met: J6382 review done (PR #2111, FIX S08) but no non-gemini Chief ruling; PR #2110 and #2111 open. J6381 kept blocked, recheck 2026-12-19T04:45Z (last_recheck J6388).)
 - J6387 done: Verify condition for J6232 (J6232 condition verified NOT MET at 00:36Z 19 Dec: PR #1197 open with no review, 137 vo=doing, no Flow pricing/ai_spend reconciliation, no Chief build commission. Hold re-recorded (--recheck J6387), next check 2026-12-19T08:45Z.)
 - J6386 done: Verify condition for J6308 (done)
+- J6385 done: Upload OWB 032 short v05 (Watch Titan Short 5 (slow-motion rain, v05): sound, motion, 6.5 vs 9.5 mm / 9 vs) Private, 2026-12-28T11:30Z (Records landed on main by the Chief (claude, 19 Dec 00:5xZ) from PR #2115 as a direct commit with the one Mini home path made repo-relative; UPLOADS.json entries unchanged. Q-6vXGaL5TA Private 2026-12-28T11:30Z, Related set.)
+- J6383 done: Fix jobs.py next 4-min CPU scan: skip closed jobs and reuse queue data in elected_for (PR #2114 is on main (31873ddf7e, role identity). test_jobs.py and test_chief_relay.py OK on main (19 Dec 00:5xZ). Closed.)
 - J6382 done: Independent non-producer review of J6381: OWB 031 Short 4 (global_auroras v04, PR #2110) (done)
 - J6380 done: Verify condition for J3870 (done)
 - J6379 done: Verify condition for J6232 (done)
 - J6377 done: Retention autopsy (48h): "Solar System Explained: Every Planet in 12 Minutes" (7WOH8YGkPgU) (done)
 - J6376 done: OWB 032 Short 5 (slow-motion rain) v05: stage for Ben's watch (done)
-- J6375 done: Orbit Uranus long oASsmqZfWU4: change the title to 'Uranus Facts: What Knocked This Planet Onto Its Side?' (Ben OK 18 Dec) (oASsmqZfWU4 retitled 'Uranus Facts: Why This Planet Has 21-Year Winters' -> 'Uranus Facts: What Knocked This Planet Onto Its Side?' in Orbit Studio 17:50Z (Studio hard reload + Data API verified; Private, publishAt 2026-12-27T18:00Z, description, tags, T033 thumbnail test unchanged; no test warning). Short 03 69v9sLTwkMI line 1 now names the new title (desc sha 74f0bd46 -> dbd04bb1). Records PR #2106 parked for Chief merge. For Chief: public Pluto long jaAIgi5WuSM desc line 7 still names Uranus by its first title (outside brief, untouched). £0.)
-- J6374 done: First-day check at 6 h: "How Would You Light a Fire on Titan?" (McBNig_XScA) ("How Would You Light a Fire on Titan?" (McBNig_XScA) · Orbit With Ben · Short · went live Fri 18 Dec 11:30 London
-At 6 h: views 1169 · Studio rank 2 of 10 · shown in feed about 3049 (from 1125 feed views) · stayed to watch 36.9% · average viewed 74.3%
-Usual for this channel: stayed to watch 34.0%, average viewed 71.6%
-
-Verdict: AHEAD
-  - 1169 views at 6 h; the last 10 checked at the same age had 358 (median).
-  - 1169 views at 6 h; Studio says the usual for us at this age is 570.
-  - Studio ranks it 2 of 10 against our latest videos at the same age.
-
-Do now
-  - Nothing to fix.
-
-Carry forward
-  - A strong start is a lesson too: note what is different about this one.)
