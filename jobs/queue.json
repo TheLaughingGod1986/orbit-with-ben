@@ -332030,6 +332030,11 @@
           "at": "2026-12-19T12:00Z",
           "by": "relay",
           "what": "condition verification queued: J6408"
+        },
+        {
+          "at": "2026-12-19T12:06Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-24T19:30:00Z"
         }
       ],
       "remaining_action": "Wait for Chief J4101 Shorts-pause lift and WW2:007 6/6 clearance (J3481), script lock, post-reset VO and archive harvest, then cut [S16], assemble 1080x1920 vertical Short, and put on Ben watch",
@@ -332038,12 +332043,11 @@
       "plain": "Build the first floating dry docks Short about hinged 55-foot steel walls folded flat to cross the Pacific",
       "hold": {
         "type": "input",
-        "condition": "Not lifted (J5417 check 10 Dec 20:4xZ): (1) J4101 is now done (claude, 10 Dec 19:47Z, jobs/reviews/J4101/REVIEW.md): verdict \"channel-level problem\"; Ben chose Mosquito (12 Dec) + Stuka as the last test, and the pause on new Field Order History Shorts explicitly stays until the J5380 strategy review (blocked, check_at 19 Dec 07:30Z). So Shorts remain paused. (2) Parent WW2:007 still held with no air date (J3481 blocked to 14 Dec 18:00Z after J5412/J5415, PR #1868: floating dry dock / ulithi under 750/mo, FOH needs 6/6); 007/status.json air is empty; no locked script, post-reset VO/words.srt or archive harvest. Lifts only if J5380 restarts Shorts AND 007 is dated with a locked script and VO.",
-        "check_at": "2026-12-19T13:00:22+00:00",
-        "last_recheck": "J5417",
-        "checked_at": "2026-12-10T20:32:13+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6408"
+        "condition": "Not lifted (J6408 check 19 Dec 12:08Z, claudecode): (1) J5380 done 19 Dec 07:32Z: Mosquito/Stuka kickstart bar missed on all 4 tests; numbers handed to the J5436 breakout readout (blocked, date-held to 24 Dec 19:00Z). Shorts NOT restarted, so the pause on new Field Order History Shorts stands. (2) WW2:007 still undated and held: J3481 blocked (check_at 19 Dec 13:20Z; demand proof <750/mo, FOH needs 6/6); 007 status.json air empty, topic still doing, no 02_Voiceover folder (no post-reset VO or words.srt), so the S16 excerpt cannot be timed. Lifts only if J5436 or Ben restarts Shorts AND 007 is dated with a locked script and post-reset VO.",
+        "check_at": "2026-12-24T19:30:00Z",
+        "last_recheck": "J6408",
+        "checked_at": "2026-12-19T12:06:17+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
