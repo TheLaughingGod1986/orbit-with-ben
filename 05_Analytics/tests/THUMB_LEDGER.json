@@ -305,7 +305,14 @@
       "c": {
         "maker": "house",
         "file": "02_Video-Projects/029_Is-Betelgeuse-About-To-Explode/08_Thumbnail/abc_v01/betelgeuse_thumb_C.jpg"
-      }
+      },
+      "film": "029",
+      "experiment_id": 1,
+      "experiment_state": "CREATOR_EXPERIMENT_STATE_INITIALIZED",
+      "arm_count": 3,
+      "readBack": "2027-01-13",
+      "studio_read_utc": "2026-12-18T10:07:44Z",
+      "note": "J6352 Studio check (2026-12-18T10:07:44Z, CDP 9223, read-only): experimentId=1 CREATOR_EXPERIMENT_STATE_INITIALIZED (ineligibilityReasons: CREATOR_EXPERIMENT_INELIGIBILITY_REASON_TYPE_NOT_PUBLIC; modal 'Test hasn\\'t started yet' / 'Your test will start once your video is eligible'; 3-arm thumbnail-only: A BRIGHT AS MOON, B PAST MARS, C IT WAS DUST). Video vP1BbqZ_dnM is VIDEO_PRIVACY_PRIVATE scheduled for 2026-12-30T18:00:00Z (1798653600, moved in J6155). Left armed/running untouched per J6352 step 3; 14-day readback due ~2027-01-13. Evidence: jobs/reviews/J6352/REPORT.md."
     },
     {
       "id": "T011",
@@ -606,23 +613,41 @@
     },
     {
       "id": "T021",
-      "status": "running",
+      "status": "done",
       "started": "2026-11-08",
       "channel": "owb",
       "film": "031",
       "video": "G5uMANXHtNU",
-      "title": "What Happens When Earth's Magnetic Field Flips?",
+      "title": "What Happens When Earth's Magnetic Field Flips? (183 Times So Far)",
       "job": "J2402",
       "tags": [
         "rule12",
         "rule14",
         "rule19"
       ],
-      "result": null,
-      "readBack": "2026-11-08",
+      "result": {
+        "wt_a": null,
+        "wt_b": null,
+        "wt_c": null,
+        "winner": "draw",
+        "read": "2026-12-18",
+        "result_state": "CREATOR_EXPERIMENT_RESULT_STATE_NOT_ENOUGH_DATA",
+        "finished_reason": "CREATOR_EXPERIMENT_FINISHED_REASON_COMPLETED",
+        "winner_arm": "CREATOR_EXPERIMENT_ARM_UNSPECIFIED",
+        "selected_arm": "CREATOR_EXPERIMENT_ARM_1",
+        "experiment_id": 1,
+        "started_at_utc": "2026-12-02T18:00:13Z",
+        "finished_at_utc": "2026-12-16T18:01:13Z",
+        "studio_read_utc": "2026-12-18T10:06:06Z",
+        "modal_read_utc": "2026-12-18T10:06:13Z",
+        "views_during_test_vidiq": 14,
+        "read_by": "J6352 gemini, Studio A/B test report modal + videoCreatorExperiment (read-only, CDP 9223)",
+        "evidence": "jobs/reviews/J6352/REPORT.md"
+      },
+      "readBack": "2026-12-16",
       "review_status": "keep_j2166",
       "review_file": "jobs/reviews/J2166/REVIEW.md",
-      "note": "Armed 8 Nov 2026 (J2402, after Ben UAT OK J2395.1 and J2166 KEEP): thumbnail-only A/B/C in YouTube Studio on G5uMANXHtNU (private scheduled for 2026-12-02T18:00:00Z). Slot 1: 031_A_compass_v03.jpg (COMPASS REVERSED, sha256 e1d396eb); Slot 2: 031_B_real_v04.jpg (sha256 742c404d); Slot 3: 031_C_bright_v03.jpg (sha256 a4ee140a). Title and Scheduled privacy unchanged.",
+      "note": "Armed 8 Nov 2026 (J2402, after Ben UAT OK J2395.1 and J2166 KEEP): thumbnail-only A/B/C in YouTube Studio on G5uMANXHtNU (private scheduled for 2026-12-02T18:00:00Z). Slot 1: 031_A_compass_v03.jpg (COMPASS REVERSED, sha256 e1d396eb); Slot 2: 031_B_real_v04.jpg (sha256 742c404d); Slot 3: 031_C_bright_v03.jpg (sha256 a4ee140a). Title and Scheduled privacy unchanged. | J6352 readback (2026-12-18T10:06:13Z, CDP 9223, read-only): experimentId=1 FINISHED (COMPLETED, 2026-12-02T18:00:13Z to 2026-12-16T18:01:13Z), NOT_ENOUGH_DATA ('Not enough impressions to declare a winner', watch-time shares '—' / null across all 3 arms; vidIQ badge 14 views during test period), selectedArm=CREATOR_EXPERIMENT_ARM_1 (Arm 1 / Option A COMPASS REVERSED retained, 'Now visible to all viewers'; live maxresdefault.jpg 348,201 B sha256 872a8736...bb22). Title/description/Public unchanged; no new test armed. Evidence: jobs/reviews/J6352/REPORT.md.",
       "a": {
         "maker": "codex",
         "file": "/Users/benjaminoats/_desk/j2143/final/031_A_compass_v03.jpg",
@@ -2593,7 +2618,7 @@
     },
     {
       "id": "T054",
-      "status": "running",
+      "status": "done",
       "started": "2026-11-29",
       "channel": "owb",
       "video": "F-jImX5h7ws",
@@ -2609,15 +2634,33 @@
         "file": "02_Video-Projects/028_A-Star-Is-Coming-Toward-Us/08_Thumbnail/abc_v01/gliese_thumb_B.jpg",
         "text": "COMET NUDGE"
       },
-      "result": null,
+      "result": {
+        "wt_a": null,
+        "wt_b": null,
+        "wt_c": null,
+        "winner": "draw",
+        "read": "2026-12-18",
+        "result_state": "CREATOR_EXPERIMENT_RESULT_STATE_NOT_ENOUGH_DATA",
+        "finished_reason": "CREATOR_EXPERIMENT_FINISHED_REASON_COMPLETED",
+        "winner_arm": "CREATOR_EXPERIMENT_ARM_UNSPECIFIED",
+        "selected_arm": "CREATOR_EXPERIMENT_ARM_1",
+        "experiment_id": 1,
+        "started_at_utc": "2026-11-29T18:00:18Z",
+        "finished_at_utc": "2026-12-13T18:14:42Z",
+        "studio_read_utc": "2026-12-18T10:06:38Z",
+        "modal_read_utc": "2026-12-18T10:06:43Z",
+        "views_during_test_vidiq": 7,
+        "read_by": "J6352 gemini, Studio A/B test report modal + videoCreatorExperiment (read-only, CDP 9223)",
+        "evidence": "jobs/reviews/J6352/REPORT.md"
+      },
       "film": "028",
       "test_type": "thumbnail_only",
       "experiment_id": 1,
-      "experiment_state": "CREATOR_EXPERIMENT_STATE_STARTED",
+      "experiment_state": "CREATOR_EXPERIMENT_STATE_FINISHED",
       "arm_count": 3,
       "started_at_utc": "2026-11-29T18:00:18Z",
       "readBack": "2026-12-13",
-      "studio_read_utc": "2026-12-08T10:20:53Z",
+      "studio_read_utc": "2026-12-18T10:06:38Z",
       "details_screenshot": "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/004_JWST-Discoveries-That-Change-Everything/08_Thumbnails/repackage_2026-12/J4885_v02/studio_finished_reports/F-jImX5h7ws_studio_details_2026-12-08.png",
       "details_sha256": "7b643044cee02a25e13e1c8b58e6fa6887f95b44383fd3afd5df440f7fa4d5cf",
       "c": {
@@ -2625,7 +2668,7 @@
         "file": "02_Video-Projects/028_A-Star-Is-Coming-Toward-Us/08_Thumbnail/abc_v01/gliese_thumb_C.jpg",
         "text": "SUN’S NEIGHBOUR"
       },
-      "note": "Logged via scripts/thumb_ledger.py (J4885 / J5216) from fresh read-only Studio CDP 9223 (2026-12-08T10:20:45Z; details screenshot /Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/004_JWST-Discoveries-That-Change-Everything/08_Thumbnails/repackage_2026-12/J4885_v02/studio_finished_reports/F-jImX5h7ws_studio_details_2026-12-08.png, sha256 7b643044cee02a25): eid=1 CREATOR_EXPERIMENT_STATE_STARTED, 3-arm thumbnail-only test (A STAR VISITOR, B COMET NUDGE, C SUN’S NEIGHBOUR; house code-built via build_gliese_covers_v01.py, approved J0889 / verified J1768), started 2026-11-29T18:00:18Z, 14-day readback due 2026-12-13. Running test left untouched."
+      "note": "Logged via scripts/thumb_ledger.py (J4885 / J5216) from fresh read-only Studio CDP 9223 (2026-12-08T10:20:45Z; details screenshot /Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/004_JWST-Discoveries-That-Change-Everything/08_Thumbnails/repackage_2026-12/J4885_v02/studio_finished_reports/F-jImX5h7ws_studio_details_2026-12-08.png, sha256 7b643044cee02a25): eid=1 CREATOR_EXPERIMENT_STATE_STARTED, 3-arm thumbnail-only test (A STAR VISITOR, B COMET NUDGE, C SUN’S NEIGHBOUR; house code-built via build_gliese_covers_v01.py, approved J0889 / verified J1768), started 2026-11-29T18:00:18Z, 14-day readback due 2026-12-13. Running test left untouched. | J6352 readback (2026-12-18T10:06:43Z, CDP 9223, read-only): experimentId=1 FINISHED (COMPLETED, 2026-11-29T18:00:18Z to 2026-12-13T18:14:42Z), NOT_ENOUGH_DATA ('Not enough impressions to declare a winner', watch-time shares '—' / null across all 3 arms; vidIQ badge 7 views during test period), selectedArm=CREATOR_EXPERIMENT_ARM_1 (Arm 1 / Option A STAR VISITOR retained, 'Now visible to all viewers'; live maxresdefault.jpg 226,452 B sha256 a2f33219...5a04). Title/description/Public unchanged; no new test armed. Evidence: jobs/reviews/J6352/REPORT.md."
     },
     {
       "id": "T055",
