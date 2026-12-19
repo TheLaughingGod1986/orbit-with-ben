@@ -422164,6 +422164,11 @@
           "at": "2026-12-19T21:00Z",
           "by": "relay",
           "what": "condition verification queued: J6446"
+        },
+        {
+          "at": "2026-12-19T21:01Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-22T21:00:00Z"
         }
       ],
       "remaining_action": "WW2 009 Pedestal: non-producer watch and listen of first cut v01",
@@ -422175,12 +422180,11 @@
       "due": "2026-12-06T12:00:00Z",
       "hold": {
         "type": "input",
-        "condition": "Not met (J6193, 16 Dec 21:15Z): Pedestal still 4/6 under the 3 Dec 19:55 Chief correction ('siege of malta' failed search intent; 'operation pedestal' 11,121/mo, competition 60). No ww2 commit touching 009/Pedestal/Malta since 13 Dec 21:00Z (lane checks 15 Dec: Stuka, Hobart's Funnies only), no new score job in the queue, no thread mention. Release this QA only when a fresh research pass puts Pedestal at 6/6 and the Chief re-dates it.",
-        "check_at": "2026-12-19T22:00:01+00:00",
-        "last_recheck": "J6193",
-        "checked_at": "2026-12-16T21:11:35+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6446"
+        "condition": "Not met (J6446, 19 Dec 21:05Z): Pedestal still 4/6 under the 3 Dec 19:55 Chief correction ('siege of malta' failed search intent; 'operation pedestal' 11,121/mo, competition 60). No ww2 or OWB commit touching 009/Pedestal/Malta since 16 Dec 21:00Z (18 Dec score audit re-scored Hobart's and Atlantic Wall only), no new score job in the queue, no thread mention. Release this QA only when a fresh research pass puts Pedestal at 6/6 and the Chief re-dates it.",
+        "check_at": "2026-12-22T21:00:00Z",
+        "last_recheck": "J6446",
+        "checked_at": "2026-12-19T21:01:50+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
