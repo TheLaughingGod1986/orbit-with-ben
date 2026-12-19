@@ -593299,9 +593299,14 @@
           "at": "2026-12-19T17:32Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-19T17:32Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Read the Short's Studio numbers 6 h after it went live, record them and give the verdict",
+      "remaining_action": "Reading Studio for the video",
       "due": "2026-12-19T19:30:00Z",
       "kind": "studio",
       "launch": "v6euXX2omz4@6",
@@ -593316,12 +593321,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-19T17:32Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Studio checks",
+          "Analytics read",
+          "Record",
+          "Judge and close"
+        ]
+      },
+      "taskKeys": [
+        "OWB:034"
+      ]
     }
   ],
   "focus": [
