@@ -596573,20 +596573,35 @@
           "at": "2026-12-19T23:25Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-19T23:27Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J6459; J6458 PR #2147 picked KEEP T2 for 004 Torpedoes and FIX->N3 (J6463) for 005 St Nazaire"
         }
       ],
-      "remaining_action": "Swap the St Nazaire and Torpedoes thumbnails to the picked designs in Studio, read back, and queue 7-day reads",
+      "remaining_action": "Run Lesson 8 pre-check for 004 Torpedoes T2 and check J6463 N3 readiness for 005 St Nazaire",
       "due": "2026-12-20T19:00:00Z",
       "kind": "studio",
       "plain": "Putting the new, clearer thumbnails on the St Nazaire and Torpedoes films in YouTube Studio",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-19T23:25Z",
+        "of": 5,
+        "at": "2026-12-19T23:27Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Lesson 8 pre-checks (Studio and Data API)",
+          "Swap picked thumbnail(s) in FOH Studio",
+          "Verify Studio reload and Data API maxres",
+          "Record swap times in WW2 status and OWB breakout tests",
+          "Queue 7-day post-swap read(s) and report on studio thread"
+        ],
+        "note": "Claimed J6459; J6458 PR #2147 picked KEEP T2 for 004 Torpedoes and FIX->N3 (J6463) for 005 St Nazaire"
+      },
+      "taskKeys": [
+        "WW2:004",
+        "WW2:005"
+      ]
     },
     {
       "id": "J6460",
