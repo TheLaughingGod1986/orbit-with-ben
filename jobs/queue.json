@@ -593761,9 +593761,14 @@
           "at": "2026-12-19T18:38Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-19T18:39Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Chief: rule J4659 (close as superseded by J5249 or queue reviewed posted-charge reversal) after J5989 FIX, Claude acceptance and J5926 single-row proof",
+      "remaining_action": "Check HOS PRs 1127-1132 and J5989/J5926 status",
       "kind": "review",
       "recheck_of": "J4659",
       "mini_only": true,
@@ -593780,10 +593785,13 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-19T18:38Z",
+        "at": "2026-12-19T18:39Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check HOS PRs and J5989/J5926 state",
+          "Check shared account ledger entry",
+          "Record hold recheck"
+        ]
       }
     }
   ],
