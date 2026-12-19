@@ -1,0 +1,41 @@
+{
+  "channelId": "UCu94mInMFosxu3W0H6jlI6Q",
+  "readAt": "2026-12-19T19:10:44Z",
+  "note": "Post-reset week (J5080, verified 2026-12-11T19:39Z), not a launch window. field-order-studio-import.ts only accepts the launch 48h/7d windows from detail.json (004: 30 Nov-1 Dec, 30 Nov-6 Dec), so this file is evidence only and is not imported.",
+  "videos": {
+    "54sAav3iMQw": {
+      "windows": {
+        "reset7d": {
+          "startDate": "2026-12-12",
+          "endDate": "2026-12-18",
+          "impressions": 61,
+          "ctr": 1.6,
+          "views": 1,
+          "averageViewDuration": "2:14",
+          "averageViewPercentage": 10.4,
+          "missing": {
+            "external": "No External row in the 12-18 Dec 2026 Pacific traffic-source table (Studio Advanced mode, read 2026-12-19T19:08:53Z); unavailable, not zero.",
+            "other": "No Other YouTube features row in the same table; unavailable, not zero.",
+            "searchTerms": "YouTube search had 2 impressions and 0 views in 12-18 Dec Pacific; the YT_SEARCH drill-down (read 2026-12-19T19:10:44Z) itemizes no terms."
+          },
+          "reachBySource": {
+            "search": {"impressions": 2, "ctr": 0},
+            "suggested": {"impressions": 56, "ctr": 1.8},
+            "browse": {"impressions": 3, "ctr": 0},
+            "external": {"impressions": null, "ctr": null},
+            "other": {"impressions": null, "ctr": null}
+          },
+          "daily": [
+            {"date": "2026-12-12", "impressions": 19, "ctr": 0},
+            {"date": "2026-12-13", "impressions": 12, "ctr": 0},
+            {"date": "2026-12-14", "impressions": 10, "ctr": 0},
+            {"date": "2026-12-15", "impressions": 11, "ctr": 9.1, "views": 1},
+            {"date": "2026-12-16", "impressions": 4, "ctr": 0},
+            {"date": "2026-12-17", "impressions": 5, "ctr": 0},
+            {"date": "2026-12-18", "impressions": null, "ctr": null, "missing": "No 18 Dec row in the DAY table at 19 Dec 19:09Z: no impressions yet, or the day is still processing."}
+          ]
+        }
+      }
+    }
+  }
+}
