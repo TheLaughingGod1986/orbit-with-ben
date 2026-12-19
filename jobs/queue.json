@@ -569973,8 +569973,8 @@
       "stage": "upload",
       "after": "J6131",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "codex",
+      "status": "open",
+      "by": "",
       "since": "",
       "eta": "",
       "created_by": "codex",
@@ -569990,17 +569990,16 @@
           "at": "2026-12-16T09:09Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-19T10:00:00Z"
+        },
+        {
+          "at": "2026-12-19T10:00Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-19T10:00:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Read completed audience and referral data on 19 December",
       "kind": "studio",
-      "plain": "Check whether more viewers are finding St Nazaire and following its linked film",
-      "hold": {
-        "type": "date",
-        "condition": "Time is the condition: wait until 19 December 10:00Z for completed 18 December Pacific data, checking processing lag when collecting.",
-        "check_at": "2026-12-19T10:00:00Z",
-        "release": "auto"
-      }
+      "plain": "Check whether more viewers are finding St Nazaire and following its linked film"
     },
     {
       "id": "J6138",
