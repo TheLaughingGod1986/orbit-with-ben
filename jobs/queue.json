@@ -1,5 +1,5 @@
 {
-  "next_id": 6408,
+  "next_id": 6411,
   "jobs": [
     {
       "id": "J0001",
@@ -332025,6 +332025,11 @@
           "at": "2026-12-10T20:32Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-19T12:00:00Z"
+        },
+        {
+          "at": "2026-12-19T12:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J6408"
         }
       ],
       "remaining_action": "Wait for Chief J4101 Shorts-pause lift and WW2:007 6/6 clearance (J3481), script lock, post-reset VO and archive harvest, then cut [S16], assemble 1080x1920 vertical Short, and put on Ben watch",
@@ -332034,10 +332039,11 @@
       "hold": {
         "type": "input",
         "condition": "Not lifted (J5417 check 10 Dec 20:4xZ): (1) J4101 is now done (claude, 10 Dec 19:47Z, jobs/reviews/J4101/REVIEW.md): verdict \"channel-level problem\"; Ben chose Mosquito (12 Dec) + Stuka as the last test, and the pause on new Field Order History Shorts explicitly stays until the J5380 strategy review (blocked, check_at 19 Dec 07:30Z). So Shorts remain paused. (2) Parent WW2:007 still held with no air date (J3481 blocked to 14 Dec 18:00Z after J5412/J5415, PR #1868: floating dry dock / ulithi under 750/mo, FOH needs 6/6); 007/status.json air is empty; no locked script, post-reset VO/words.srt or archive harvest. Lifts only if J5380 restarts Shorts AND 007 is dated with a locked script and VO.",
-        "check_at": "2026-12-19T12:00:00Z",
+        "check_at": "2026-12-19T13:00:22+00:00",
         "last_recheck": "J5417",
         "checked_at": "2026-12-10T20:32:13+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6408"
       }
     },
     {
@@ -332128,6 +332134,11 @@
           "at": "2026-12-10T20:35Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-19T12:00:00Z"
+        },
+        {
+          "at": "2026-12-19T12:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J6409"
         }
       ],
       "remaining_action": "Wait for J5380 to lift the Field Order History Shorts pause, a live Short to send 10+ viewers to its long in 7 days, and WW2:007 6/6 clearance (J3481), script lock, post-reset VO and archive harvest; then cut [S18], assemble 1080x1920 vertical Short 007-S2, and put on Ben watch",
@@ -332137,10 +332148,11 @@
       "hold": {
         "type": "input",
         "condition": "Not lifted (J5418 check 10 Dec 20:35Z): (1) J4101 is now done (claude, 10 Dec 19:47Z, jobs/reviews/J4101/REVIEW.md): verdict 'channel-level problem' (004: 6, 005: 28, 015: 52 impr in 48h vs pilots 1,561/1,044); Ben chose Mosquito (12 Dec) + Stuka (15 Dec) as the last test and the pause on new Field Order History Shorts explicitly stays until the J5380 strategy review (date-held to 2026-12-19T07:30:00Z). (2) 007-S2 is a second Short requiring a live Short to send 10+ viewers to its long in 7 days (SHORTS_PLAN s0, LEARNINGS #15): both live pilot Shorts failed 0/10 at 7d (002-S1 ZCnSldSJzME in J4105/J4740, ww2 PR #312; 001-S1 NoQQqrW2meM in J3648/J5049, ww2 PR #351), no newer Short has aired, and 007-S1 (J3577) is blocked to 2026-12-19T12:00:00Z (J5417). (3) Parent WW2:007 remains held with no air date (J3481 blocked to 2026-12-14T18:00:00Z after J5412/J5415, OWB PR #1868 a73af6c584: floating dry dock, floating dry dock ww2 and ulithi each <750/mo vs 10,000 requirement, markets unknown); status.json air is empty, topic/script/sources still doing (J3480 fixes & lock pending), vo/shots/picture/edit todo, and no 02_Voiceover/words.srt or NAS 007 folder exists. Lifts only if J5380 restarts Shorts, the 10+ 7d referral gate is satisfied, and WW2:007 clears demand, script lock, VO and pictures.",
-        "check_at": "2026-12-19T12:00:00Z",
+        "check_at": "2026-12-19T13:00:22+00:00",
         "last_recheck": "J5418",
         "checked_at": "2026-12-10T20:35:12+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J6409"
       }
     },
     {
@@ -332447,6 +332459,11 @@
           "at": "2026-12-10T22:31Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-19T12:00:00Z"
+        },
+        {
+          "at": "2026-12-19T12:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J6410"
         }
       ],
       "remaining_action": "Wait for J4101 004/005/015 Shorts-pause verdict (10 Dec), WW2:009 6/6 clearance/redating and J4505 QA, and Chief title/hook/diagram alignment to locked NARRATION_v06 [S19]-[S20]; then cut 009-S1 from pedestal_vo_v06b, assemble 1080x1920 vertical Short, and stage for Ben watch",
@@ -332456,10 +332473,11 @@
       "hold": {
         "type": "input",
         "condition": "Not lifted (J5424 recheck 10 Dec 22:3xZ): (1) J4101 verdict landed 10 Dec 19:47Z = channel-level problem; Ben chose Mosquito + Stuka as the test, then the J5380 strategy review 19 Dec 07:30Z (blocked). Shorts restart was NOT chosen: jobs/reviews/J4101/REVIEW.md says 'The pause on new Shorts stays until then', and ww2 studio/RULES.md Rule 1 still reads 'New Shorts stay paused'. (2) Parent WW2:009 Pedestal still held: status.json air='', 4/6 score; first-cut QA J4505 blocked to 2026-12-13T21:00Z pending fresh 6/6 research + Chief re-date. (3) J3581 brief/title/hook ('27ft Torpedo Hole', '16 knots', [S26]-[S27], bulkhead diagram) still mismatches locked NARRATION_v06 (sha256 8e670990; plan excerpt [S19]-[S20]), parked for Chief; Fri 11 Dec / Wed 9 Dec watch dates void. Lift only when J5380 (or a Chief/Ben ruling) restarts WW2 Shorts AND 009 has a 6/6 air date AND the brief is re-cut to v06. Next check after the 19 Dec J5380 review.",
-        "check_at": "2026-12-19T12:00:00Z",
+        "check_at": "2026-12-19T13:00:22+00:00",
         "last_recheck": "J5424",
         "checked_at": "2026-12-10T22:31:12+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6410"
       }
     },
     {
@@ -592423,6 +592441,99 @@
         "check_at": "2026-12-22T07:30:00Z",
         "release": "auto"
       }
+    },
+    {
+      "id": "J6408",
+      "title": "Verify condition for J3577",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3577: Not lifted (J5417 check 10 Dec 20:4xZ): (1) J4101 is now done (claude, 10 Dec 19:47Z, jobs/reviews/J4101/REVIEW.md): verdict \"channel-level problem\"; Ben chose Mosquito (12 Dec) + Stuka as the last test, and the pause on new Field Order History Shorts explicitly stays until the J5380 strategy review (blocked, check_at 19 Dec 07:30Z). So Shorts remain paused. (2) Parent WW2:007 still held with no air date (J3481 blocked to 14 Dec 18:00Z after J5412/J5415, PR #1868: floating dry dock / ulithi under 750/mo, FOH needs 6/6); 007/status.json air is empty; no locked script, post-reset VO/words.srt or archive harvest. Lifts only if J5380 restarts Shorts AND 007 is dated with a locked script and VO.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3577 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-19T12:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-19T12:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for Chief J4101 Shorts-pause lift and WW2:007 6/6 clearance (J3481), script lock, post-reset VO and archive harvest, then cut [S16], assemble 1080x1920 verti",
+      "kind": "review",
+      "recheck_of": "J3577",
+      "due": "2026-12-19T13:00:22+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6409",
+      "title": "Verify condition for J3578",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3578: Not lifted (J5418 check 10 Dec 20:35Z): (1) J4101 is now done (claude, 10 Dec 19:47Z, jobs/reviews/J4101/REVIEW.md): verdict 'channel-level problem' (004: 6, 005: 28, 015: 52 impr in 48h vs pilots 1,561/1,044); Ben chose Mosquito (12 Dec) + Stuka (15 Dec) as the last test and the pause on new Field Order History Shorts explicitly stays until the J5380 strategy review (date-held to 2026-12-19T07:30:00Z). (2) 007-S2 is a second Short requiring a live Short to send 10+ viewers to its long in 7 days (SHORTS_PLAN s0, LEARNINGS #15): both live pilot Shorts failed 0/10 at 7d (002-S1 ZCnSldSJzME in J4105/J4740, ww2 PR #312; 001-S1 NoQQqrW2meM in J3648/J5049, ww2 PR #351), no newer Short has aired, and 007-S1 (J3577) is blocked to 2026-12-19T12:00:00Z (J5417). (3) Parent WW2:007 remains held with no air date (J3481 blocked to 2026-12-14T18:00:00Z after J5412/J5415, OWB PR #1868 a73af6c584: floating dry dock, floating dry dock ww2 and ulithi each <750/mo vs 10,000 requirement, markets unknown); status.json air is empty, topic/script/sources still doing (J3480 fixes & lock pending), vo/shots/picture/edit todo, and no 02_Voiceover/words.srt or NAS 007 folder exists. Lifts only if J5380 restarts Shorts, the 10+ 7d referral gate is satisfied, and WW2:007 clears demand, script lock, VO and pictures.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3578 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-19T12:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-19T12:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for J5380 to lift the Field Order History Shorts pause, a live Short to send 10+ viewers to its long in 7 days, and WW2:007 6/6 clearance (J3481), script loc",
+      "kind": "review",
+      "recheck_of": "J3578",
+      "due": "2026-12-19T13:00:22+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6410",
+      "title": "Verify condition for J3581",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3581: Not lifted (J5424 recheck 10 Dec 22:3xZ): (1) J4101 verdict landed 10 Dec 19:47Z = channel-level problem; Ben chose Mosquito + Stuka as the test, then the J5380 strategy review 19 Dec 07:30Z (blocked). Shorts restart was NOT chosen: jobs/reviews/J4101/REVIEW.md says 'The pause on new Shorts stays until then', and ww2 studio/RULES.md Rule 1 still reads 'New Shorts stay paused'. (2) Parent WW2:009 Pedestal still held: status.json air='', 4/6 score; first-cut QA J4505 blocked to 2026-12-13T21:00Z pending fresh 6/6 research + Chief re-date. (3) J3581 brief/title/hook ('27ft Torpedo Hole', '16 knots', [S26]-[S27], bulkhead diagram) still mismatches locked NARRATION_v06 (sha256 8e670990; plan excerpt [S19]-[S20]), parked for Chief; Fri 11 Dec / Wed 9 Dec watch dates void. Lift only when J5380 (or a Chief/Ben ruling) restarts WW2 Shorts AND 009 has a 6/6 air date AND the brief is re-cut to v06. Next check after the 19 Dec J5380 review.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3581 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-19T12:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-19T12:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for J4101 004/005/015 Shorts-pause verdict (10 Dec), WW2:009 6/6 clearance/redating and J4505 QA, and Chief title/hook/diagram alignment to locked NARRATION_",
+      "kind": "review",
+      "recheck_of": "J3581",
+      "due": "2026-12-09T18:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
