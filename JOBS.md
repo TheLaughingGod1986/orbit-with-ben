@@ -103,10 +103,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6383 | mini | blocked | claudecode | – | for claudecode · assembly · Fix jobs.py next 4-min CPU scan: skip closed jobs and reuse queue data in elected_for | thread #2029 comment 7852262614 |
 | J6384 | mini | blocked | claudecode | – | 033 upload · studio · Package and upload OWB 033 short v04 (Watch Uranus Short 4 (Miranda cliff, v04): sound, motion, 12x canyon scale graph) Private, 2026-12-25T11:30Z |  |
 | J6385 | mini | blocked | claudecode | – | 032 upload · studio · Upload OWB 032 short v05 (Watch Titan Short 5 (slow-motion rain, v05): sound, motion, 6.5 vs 9.5 mm / 9 vs) Private, 2026-12-28T11:30Z |  |
-| J6388 | mini | claimed | claudecode | 2026-12-19T02:46Z | review · Verify condition for J6381 |  |
 
 Recently finished:
 
+- J6388 done: Verify condition for J6381 (Condition NOT met: J6382 review done (PR #2111, FIX S08) but no non-gemini Chief ruling; PR #2110 and #2111 open. J6381 kept blocked, recheck 2026-12-19T04:45Z (last_recheck J6388).)
 - J6387 done: Verify condition for J6232 (J6232 condition verified NOT MET at 00:36Z 19 Dec: PR #1197 open with no review, 137 vo=doing, no Flow pricing/ai_spend reconciliation, no Chief build commission. Hold re-recorded (--recheck J6387), next check 2026-12-19T08:45Z.)
 - J6386 done: Verify condition for J6308 (done)
 - J6382 done: Independent non-producer review of J6381: OWB 031 Short 4 (global_auroras v04, PR #2110) (done)
@@ -129,4 +129,3 @@ Do now
 
 Carry forward
   - A strong start is a lesson too: note what is different about this one.)
-- J6373 done: OWB 032 Short 5 v04 (J6372 FIX): rebuild slow-motion rain Short fixing back-to-back graphics, title collision, swath edges & SRT (Acting Chief Short PASS (gemini, PR #2107 @458c9bf76f, jobs/reviews/J6373/CHIEF_RULING.md): independent non-producer direct moving-video + audio watch-and-listen, full-res 1080x1920 start/mid/end frame audit, code/SRT/word-gap/hash/ffprobe/7-gate review of 032_short_slow_motion_rain_v05 (fd6fbe114ddc, PR #2105 merged @f56aa1c6ca; superseded PR #2103 closed) verified all 6 J6372 fixes PASS (separated graphics S07/S09 with S08 PIA21902 haze limb between, SNOWFLAKE SPEED pill dropped, 9-14s title strictly over real stills, zero Cassini swath edges/navy corners, consistent ≈9 vs 1.6 M/S, complete 67-word UK en-GB.srt + clean caption resume, spacecraft-free frame0/cover motion=11.26 f0diff=3.39, 0 split words, Teach on screen + Polish pass PASS, all 7 machine gates PASS). v01-v04 untouched on NAS. Queued J6376 (£0) to stage verified v05 to iCloud OWB UAT + R2 watch store and arm Ben's watch card; no YouTube/Studio/Buffer writes.)
