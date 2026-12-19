@@ -332615,6 +332615,11 @@
           "at": "2026-12-19T18:01Z",
           "by": "relay",
           "what": "condition verification queued: J6420"
+        },
+        {
+          "at": "2026-12-19T18:07Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-25T12:00:00Z"
         }
       ],
       "remaining_action": "Wait for the channel Shorts verdict, referral gate clearance and an approved Operation Pedestal air date before building its reserve Short",
@@ -332623,12 +332628,11 @@
       "plain": "Build the second Operation Pedestal Short about lashing two destroyers alongside broken-backed SS Ohio to push her into Malta",
       "hold": {
         "type": "input",
-        "condition": "J5426 verified 10 Dec 2026 23:15Z: NOT MET. J4101 is now DONE (Claude, 10 Dec 19:47Z) and its verdict keeps the pause: \"The pause on new Shorts stays until then\" (jobs/reviews/J4101/REVIEW.md), meaning until the J5380 strategy review on 19 Dec if Mosquito and Stuka miss. ww2 studio/RULES.md Rule 1 still reads \"New Shorts stay paused\". Referral gate still unmet: J4740 and J5049 closed both pilot Shorts as failed bridges (0 long referrals against the 10+ in 7 days bar). WW2:009 status.json air is still empty and the film is held at 4/6 (J4621). Restart needs all three: a J5380 or Chief ruling that lifts the Shorts pause, the referral gate cleared, and parent 009 at 6/6 with a newly confirmed air date. Existing Ben watch gates still apply.",
-        "check_at": "2026-12-19T19:01:58+00:00",
-        "last_recheck": "J5426",
-        "checked_at": "2026-12-10T23:12:03+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6420"
+        "condition": "J6420 verified 19 Dec 2026 18:15Z: NOT MET. J5380 done 19 Dec 07:32Z: kickstart bar missed (48h shown Mosquito 50 / Stuka 105 vs 300; channel 11.1 views/day vs 20; subs 2 vs 10) and per Ben 16 Dec no separate strategy, numbers go to the J5436 readout (Thu 24 Dec). ww2 studio/RULES.md still reads \"New Shorts stay paused\" and bars any agent proposing a Shorts restart before the J5436 readout. Referral gate still unmet (J4740, J5049: 0 long referrals vs 10+ in 7 days). WW2:009 status.json air still empty; picture/thumbs in review, edit/upload todo, held 4/6 (J4621). Restart needs all three: a J5436 or Chief ruling that lifts the Shorts pause, the referral gate cleared, and parent 009 at 6/6 with a confirmed air date. Ben watch gates still apply.",
+        "check_at": "2026-12-25T12:00:00Z",
+        "last_recheck": "J6420",
+        "checked_at": "2026-12-19T18:07:50+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
