@@ -595256,10 +595256,10 @@
       "stage": "",
       "after": "J6443",
       "eta_min": 30,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "macbook-2",
+      "since": "2026-12-19T21:12Z",
+      "eta": "2026-12-19T21:42Z",
       "created_by": "gemini",
       "created_at": "2026-12-19T20:51Z",
       "result": "",
@@ -595273,6 +595273,11 @@
           "at": "2026-12-19T20:53Z",
           "by": "relay",
           "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-20T00:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-12-19T21:12Z",
+          "by": "macbook-2",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Review J6443 PR (zero new facts, A<=13.0 s & R<=5.0 s / >=70% math), merge via safe_pr_merge.py and unlock v02 VO",
@@ -595286,7 +595291,15 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true
+      "open_claim": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-19T21:12Z",
+        "by": "macbook-2",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6445",

@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6440 | mini | open (after J6439) | – | – | qa · Quadrantids dated Short: independent non-maker review of v01 cut and packaging |  |
 | J6441 | ben | open (after J6440) | – | – | review · Quadrantids dated Short: Ben UAT watch by Tue 29 Dec |  |
 | J6442 | mini | open (after J6441) | – | – | studio · Quadrantids dated Short: upload Private and schedule for Thu 31 Dec 11:30 London |  |
-| J6444 | mini | open (after J6443) | – | – | review · Quadrantids dated Short: non-author Chief lock of v02 script trim (after J6443) |  |
+| J6444 | mini | claimed | macbook-2 | 2026-12-19T21:42Z | review · Quadrantids dated Short: non-author Chief lock of v02 script trim (after J6443) |  |
 | J6445 | mini | open (after J6444) | – | – | for claudecode · vo · Quadrantids dated Short: record locked v02 voice-over and Scribe timing check (after J6444) |  |
 | J6447 | mini | claimed | gemini | 2026-12-19T21:28Z | review · `gemini-argon` · Retention autopsy (7d): "Space Documentary for Sleep: A Slow Journey From the Moon to And" (13q4_EoLEN4) |  |
 
