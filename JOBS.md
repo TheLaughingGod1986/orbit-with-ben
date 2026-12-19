@@ -102,13 +102,13 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6440 | mini | open (after J6439) | – | – | qa · Quadrantids dated Short: independent non-maker review of v01 cut and packaging |  |
 | J6441 | ben | open (after J6440) | – | – | review · Quadrantids dated Short: Ben UAT watch by Tue 29 Dec |  |
 | J6442 | mini | open (after J6441) | – | – | studio · Quadrantids dated Short: upload Private and schedule for Thu 31 Dec 11:30 London |  |
-| J6456 | mini | claimed | gemini | 2026-12-19T23:11Z | studio · Field Order History Dambusters long -wX7mzNM4DY: swap the live thumbnail to the picked design (single swap, no test) |  |
 | J6457 | mini | open | – | – | thumb · Field Order History St Nazaire and Torpedoes longs: build clearer thumbnails in the WOODEN BOAT layout |  |
 | J6458 | mini | open (after J6457) | – | – | review · Field Order History St Nazaire and Torpedoes longs: pick the new thumbnails at 168 px |  |
 | J6459 | mini | open (after J6458) | – | – | studio · Field Order History St Nazaire and Torpedoes longs: swap the live thumbnails to the picked designs (single swaps, no tests) |  |
 
 Recently finished:
 
+- J6456 done: Field Order History Dambusters long -wX7mzNM4DY: swap the live thumbnail to the picked design (single swap, no test) (done)
 - J6455 done: Field Order History Dambusters long -wX7mzNM4DY: pick the new thumbnail at 168 px (KEEP E1 (60 FEET HIGH): NAS 08_Thumbs/J6454_v01/014_J6454_E1_60_feet_high_v01.jpg sha256 a7361763..53e1. REVIEW.md in PR #2143 (unmerged, with J6454 PR #2142; merge for Chief). J6456 swap released.)
 - J6454 done: Field Order History Dambusters long -wX7mzNM4DY: build two clearer thumbnails from the Lancaster-dropping-the-bomb photo (done)
 - J6453 done: Quadrantids dated Short: record locked v03 voice-over and Scribe timing check (after J6452) (Timing-gate PASS candidate: quadrantids_vo_v03_t04 (NAS .../2027-01-04_quadrantids/02_Voiceover/v03/). Scribe: 16.96 s, Earth 12.00 s = 70.755 %, R 4.96 s, tail 0.22 s; vo_check PASS 127 wpm, LUFS -20.3; ends in silence (-75..-84 dBFS). WAV a722904528aeaec49f7ac66ac90fb318fd9fec058090579babeeeb38cf3e45fe, MP3 785a4690c635b80532a2fb07285d97c16eb2d9d538bece791310de536c536da7; SHA256SUMS 54 files OK (manifest 6a4e523f28a3). t01-t03 MISS (Earth 13.46-13.62 s). 840 chars, GBP 0, 52,508 left. Evidence PR #2141 (not merged; Chief). No audio_input: Scribe heard 'Quadranted' on t04; KWOD-ran-tid, kilometres, January third and loop go to J6435 Part 2 listener. No VO KEEP.)
@@ -118,4 +118,3 @@ Recently finished:
 - J6449 done: Orbit Magnetic Field Short (global auroras) v05: independent non-producer QA (PR #2134) (done)
 - J6448 done: Verify condition for J6435 (done)
 - J6447 done: Retention autopsy (7d): "Space Documentary for Sleep: A Slow Journey From the Moon to And" (13q4_EoLEN4) (done)
-- J6446 done: Verify condition for J4505 (Condition NOT met: no Pedestal/Malta/009 research, score job or thread mention since 16 Dec 21:00Z; J4505 kept blocked, wait recorded with --recheck J6446, next check 2026-12-22T21:00Z.)
