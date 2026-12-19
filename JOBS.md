@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6398 | mini | blocked | claudecode | – | studio · Field Order History channel totals read 2026-12-19 |  |
 | J6402 | mini | blocked | claudecode | – | studio · FOH 006 Mosquito (9YeKm3e2xto): Studio read of 19-20 Dec Pacific after the J6348 thumbnail + description fix (Rule 8 restart) |  |
 | J6405 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J6406 | mini | open | – | – | review · Verify condition for J2537 |  |
+| J6406 | mini | claimed | claudecode | 2026-12-19T11:28Z | review · Verify condition for J2537 |  |
 
 Recently finished:
 
