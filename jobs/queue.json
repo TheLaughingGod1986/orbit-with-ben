@@ -596886,22 +596886,28 @@
           "at": "2026-12-19T23:25Z",
           "by": "codex",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-19T23:26Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Source SHA-256 matches; read J6458 exact-crop decision on PR 2147; recipe unchanged."
         }
       ],
-      "remaining_action": "Verify the approved St Nazaire crop and source image",
+      "remaining_action": "Build the St Nazaire thumbnail and check the phone preview",
       "due": "2026-12-20T15:30:00Z",
       "kind": "thumb",
       "plain": "Making the new St Nazaire thumbnail from a sharper crop of the real ship",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-19T23:25Z",
+        "at": "2026-12-19T23:26Z",
         "by": "codex",
         "plan": [
           "Verify source and recipe",
           "Build and check thumbnail",
           "Save and hand off"
-        ]
+        ],
+        "note": "Source SHA-256 matches; read J6458 exact-crop decision on PR 2147; recipe unchanged."
       },
       "taskKeys": [
         "WW2:005"
