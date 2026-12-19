@@ -552582,6 +552582,11 @@
           "at": "2026-12-19T01:05Z",
           "by": "relay",
           "what": "condition verification queued: J6396"
+        },
+        {
+          "at": "2026-12-19T01:20Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-20T01:00:00Z"
         }
       ],
       "remaining_action": "Wait for J5989 FIX A-D, independent non-producer review, fresh Claude Chief acceptance, and bounded 01:00-06:00Z single-row copy proof",
@@ -552603,12 +552608,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "NOT MET (J6320 recheck, 18 Dec 2026 01:20Z): HOS PRs still unchanged since 15 Dec (0 comments, 0 reviews) - J5991 PR 1127 OPEN e6affff0, J5992 PR 1129 OPEN 986c2783, J5989 PR 1128 OPEN, unified PR 1131 OPEN 1e0585b7, J5998 independent review PR 1132 OPEN 84ace13b (FIX A-D). HOS main now 54759901 but no commit since 15 Dec touches jobs/reviews/J4981, J5989 or J5926; OWB jobs/reviews/J5989, J5926, J5296 unchanged; no J5926/J5989 Chief message on the studio thread. J5989 still blocked, J5996 still open. FIX A-D not landed, no independent review of a fixed revision, no fresh Claude/Chief acceptance, no single-row copy proof. NAS mounted but J5926 stays STOPPED; zero files moved or touched. Recheck at next NAS window 2026-12-19T01:00Z; never release from date alone.",
-        "check_at": "2026-12-19T02:05:14+00:00",
-        "last_recheck": "J6320",
-        "checked_at": "2026-12-18T01:19:23+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6396"
+        "condition": "NOT MET (J6396 recheck, 19 Dec 2026 01:21Z): HOS PRs unchanged since 15 Dec (0 comments, 0 reviews) - J5991 PR 1127 OPEN e6affff0, J5992 PR 1129 OPEN 986c2783, J5989 PR 1128 OPEN 744f99f2, unified PR 1131 OPEN 1e0585b7, J5998 review PR 1132 OPEN 84ace13b (FIX A-D). HOS main d4562eb9; no commit since 15 Dec touches jobs/reviews/J4981, J5989 or J5926; OWB jobs/reviews/J5989, J5926, J5296 unchanged; no J5926/J5989 Chief message on the studio thread. J5989 still blocked, J5996 still open. FIX A-D not landed, no independent review of a fixed revision, no fresh Claude/Chief acceptance, no single-row copy proof. NAS mounted but J5926 stays STOPPED; zero files moved or touched. Recheck at next NAS window 2026-12-20T01:00Z; never release from date alone.",
+        "check_at": "2026-12-20T01:00:00Z",
+        "last_recheck": "J6396",
+        "checked_at": "2026-12-19T01:20:10+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
