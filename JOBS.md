@@ -97,7 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6402 | mini | blocked | claudecode | – | studio · FOH 006 Mosquito (9YeKm3e2xto): Studio read of 19-20 Dec Pacific after the J6348 thumbnail + description fix (Rule 8 restart) |  |
 | J6405 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6407 | any | blocked | – | – | review · Field Order History Mosquito long 9YeKm3e2xto: re-read retention once the Suggested views are in, and propose a trim if the opening cliff holds |  |
-| J6430 | gemini | open | – | – | facts · Quadrantids dated Short: Gemini checks the facts and the two flagged lines |  |
+| J6430 | gemini | claimed | gemini | 2026-12-19T20:31Z | facts · Quadrantids dated Short: Gemini checks the facts and the two flagged lines |  |
 | J6431 | mini | open | – | – | review · Quadrantids dated Short: find real meteor footage for the three picture gaps |  |
 | J6432 | cloud | open (after J6430) | – | – | review · Quadrantids dated Short: lock the script and queue the voice and the build |  |
 
