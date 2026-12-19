@@ -103,6 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6390 | any | open (after J6389) | – | – | 013 thumbs · for claudecode · review · History of Science Darwin long: non-maker 168 px check of thumbnail A v02 and C v02 |  |
 | J6391 | mini | open (after J6375) | – | – | 033 edit · assembly · Orbit Uranus Short 4 (Miranda cliff): v05 with the title card set to the long's live title |  |
 | J6392 | mini | claimed | claudecode | 2026-12-19T01:29Z | 031 edit · for claudecode · qa · Orbit Magnetic Field Short (global auroras) v04: non-producer QA, then Short PASS |  |
+| J6393 | mini | open | – | – | 031 edit · for gemini · assembly · 031 Short 4 global_auroras v05: replace soft S08 (FIX from J6392) | PR #2117 |
 
 Recently finished:
 

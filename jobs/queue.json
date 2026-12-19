@@ -1,5 +1,5 @@
 {
-  "next_id": 6393,
+  "next_id": 6394,
   "jobs": [
     {
       "id": "J0001",
@@ -590994,6 +590994,35 @@
       "taskKeys": [
         "OWB:031"
       ]
+    },
+    {
+      "id": "J6393",
+      "title": "031 Short 4 global_auroras v05: replace soft S08 (FIX from J6392)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "FIX from non-producer QA J6392 (PR #2117), agreeing with J6382 (PR #2111). The cut is OWB 031 Short 4 `global_auroras` v04 (sha 11acc687…, PR #2110).\n\n**Change one row only: S08, 19.40–22.08 s** (`hdev_earth_views_orig.mp4`, 2.00x upscale). At full res it is soft and blocky (a crop at 20.70 s shows smeared, purple-cast cloud), and it doesn't fit \"settled and locked the compass south\". Replace it with a sharp shot at 1.5x upscale or less that shows the field settling: for example a 4K SVS dipole or field-line Earth held steady, as in S04/S06, but not a back-to-back code graphic with S06. Keep every other row, the VO, the captions, the title window and the loop card unchanged.\n\nBuild v05 with a new STEM in its own folder, so v04 on the NAS is not overwritten. Re-run the 7 gates (gate_shorts_open, picture_qa, polish_gate, music_gate, sfx_kit level, thumb_preview frame 0 + cover) and attach a full-res crop of the new S08. Update PR #2110, then block \"parked for Chief: Short PASS\". The next QA must be non-gemini. £0. Never upload.\n",
+      "ref": "PR #2117",
+      "film": "031",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-19T00:54Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-19T00:54Z",
+          "by": "claudecode",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "031 Short 4 global_auroras v05: replace soft S08 (FIX from J6392)",
+      "for": "gemini",
+      "kind": "assembly"
     }
   ],
   "focus": [
