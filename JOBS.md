@@ -102,6 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6434 | mini | open (after J6432) | – | – | vo · Quadrantids dated Short: record locked v01 voice-over and Scribe timing check |  |
 | J6435 | mini | open (after J6433) | – | – | review · Quadrantids dated Short: non-maker KEEP review of J6433 Flow shots (s01, s05) and J6434 VO take |  |
 | J6436 | mini | open | – | – | qa · Quadrantids dated Short: independent non-maker review of v01 cut and packaging |  |
+| J6437 | ben | open (after J6436) | – | – | review · Quadrantids dated Short: Ben UAT watch by Tue 29 Dec |  |
 
 Recently finished:
 
