@@ -594812,13 +594812,13 @@
       "stage": "",
       "after": "J6433",
       "eta_min": 45,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-19T20:54Z",
-      "eta": "2026-12-19T21:39Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-19T20:14Z",
-      "result": "",
+      "result": "Waiting for: Wait for J6445 (locked v02 VO take + Scribe timing check, after J6443->J6444) to complete; J6433 Flow s01/s05 already reviewed and ruled KEEP (PR #2133 merged d801bbba59, PR #2135 merged 13e722525a)",
       "history": [
         {
           "at": "2026-12-19T20:14Z",
@@ -594854,9 +594854,19 @@
           "at": "2026-12-19T21:00Z",
           "by": "gemini",
           "what": "step 3 of 4 done: Merged PR #2133 (d801bbba59) for J6433 Flow s01/s05 KEEP; opened PR #2135 (de20c9218a) with 2027-01-04_quadrantids_INPUTS_REVIEW_v01.md Part 1 (VO pending J6445, J6439 remains blocked)"
+        },
+        {
+          "at": "2026-12-19T21:01Z",
+          "by": "gemini",
+          "what": "blocked: Waiting for: Wait for J6445 (locked v02 VO take + Scribe timing check, after J6443->J6444) to complete; J6433 Flow s01/s05 already reviewed and ruled KEEP (PR #2133 merged d801bbba59, PR #2135 merged 13e722525a)"
+        },
+        {
+          "at": "2026-12-19T21:01Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-19T22:30:00Z"
         }
       ],
-      "remaining_action": "Merge PR #2135 after checks pass, park J6435 on J6445 dependency hold, clean worktree, and post thread report",
+      "remaining_action": "After J6445 completes, listen directly (audio_input) to v02 VO for non-maker KEEP/FIX (J6433 s01/s05 already KEEP) before unlocking J6439",
       "due": "2026-12-25T18:00:00Z",
       "kind": "review",
       "required_capabilities": [
@@ -594884,6 +594894,11 @@
           "Park J6435 waiting on J6445 v02 VO (no partial assembly unlock) & report"
         ],
         "note": "Merged PR #2133 (d801bbba59) for J6433 Flow s01/s05 KEEP; opened PR #2135 (de20c9218a) with 2027-01-04_quadrantids_INPUT"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "Wait for J6445 (locked v02 VO take + Scribe timing check, after J6443->J6444) to complete; J6433 Flow s01/s05 already reviewed and ruled KEEP (PR #2133 merged d801bbba59, PR #2135 merged 13e722525a)",
+        "check_at": "2026-12-19T22:30:00Z"
       }
     },
     {
