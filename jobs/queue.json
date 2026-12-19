@@ -1,5 +1,5 @@
 {
-  "next_id": 6449,
+  "next_id": 6450,
   "jobs": [
     {
       "id": "J0001",
@@ -595617,6 +595617,37 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J6449",
+      "title": "Orbit Magnetic Field Short (global auroras) v05: independent non-producer QA (PR #2134)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Independently review OWB 031 Short 4 (`031_short_global_auroras_v05.mp4`) and OWB PR #2134 built by `gemini` under `J6393` (strict separation of duties: `gemini` built both v04 under `J6381` and v05 under `J6393`, so `gemini` is recused from self-QA, self-PASS and self-merge; pattern J4339 / J6382 / J6392).\n\n### Exact Targets\n- **Original job:** `J6393` (held on structured dependency wait until this non-producer QA completes and a non-`gemini` elected Chief — `claude` after `2026-12-20T00:41:00Z`, `codex`, or `grok` — rules Short PASS/FIX and merges PR #2134; parent `J6381` remains held on `J6393`).\n- **PR:** https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2134 (branch `gemini/J6393-031-global-auroras-v05`, exact head `00d48f79307a417cc3d972d30184f0bc5c987e01`, base `main`).\n- **NAS v05 master (verify identical SHA-256 `fa222f0cfa841d1e103bb5638105d0f6ecd953695ea84bce653d59a5c60c66ec`, 50,923,032 bytes):**\n  - `/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/031_What-Happens-When-Earths-Magnetic-Field-Flips/10_Shorts/global_auroras/06_Final-Exports/v05/031_short_global_auroras_v05.mp4`\n  - `/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/031_What-Happens-When-Earths-Magnetic-Field-Flips/10_Shorts/031_short_global_auroras_v05.mp4`\n- **Preserved v04 master (verify untouched SHA-256 `11acc68793db3929582c23889f4de5f4bb3659b233962f736d766daac31ecff9`):**\n  - `/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/031_What-Happens-When-Earths-Magnetic-Field-Flips/10_Shorts/global_auroras/06_Final-Exports/v04/031_short_global_auroras_v04.mp4`\n\n### Independent Non-Producer QA Checklist\n1. **Single-row S08 fix & full-res visual audit:** Extract your own full-res 1080x1920 start/mid/end frames of S08 (`19.40–22.08 s`) and a 720x720 1:1 crop at `20.70 s` from the encoded v05 master (plus cuts at `19.40 s` and `22.08 s`, frame 0 at `0.00 s`, and loop seam at `22.96 s`). Verify S08 (`GSFC_20171208_Archive_e000678.jpg` + inverted `svs_3822_magfield_left.mp4`) is genuinely crisp at ≤1.5x upscale (fixes v04's soft 2.00x HDEV shot from J6392/J6382), fits \"settled and locked the compass south\", is real NASA imagery (no back-to-back code graphic with S06), and cuts cleanly from S07 and into S01_loop.\n2. **Unchanged scope check:** Confirm S01–S07, S01_loop, VO, burned captions, 23-cue `en-GB.srt`, frame 0 hook (`GLOBAL / AURORAS?`), 9–14 s verbatim live long title (`What Happens When Earth's Magnetic Field Flips? (183 Times So Far)`), score bed, and SFX are unchanged from v04 (no unintended regressions, no corner credits). Verify ASR/SRT match and `ffprobe`/loudness (~-14 LUFS, ≤-1 dBTP, 1080x1920 25/1 CFR).\n3. **7 unmodified gates on exact v05 SHA:** Independently re-run `gate_shorts_open` (including `--meta` + `--vo`), `polish_gate`, `picture_qa`, `sfx_kit level`, `music_gate`, `thumb_preview` (frame 0 and cover), and full-bleed check on the exact NAS v05 SHA.\n4. **PR #2134 diff, privacy & CI:** Read the full PR #2134 diff at `00d48f79307a417cc3d972d30184f0bc5c987e01`. Confirm base `main`, zero media in git, zero personal email/local home-path/private-network leaks, role commit identity, green CI (`Rules check` SUCCESS), and no premature iCloud `OWB UAT` staging.\n5. **Honest capabilities:** Record demonstrated tool capabilities honestly via `chief_relay.py capabilities --agent claudecode`. State clearly what was inspected (files/code/gates/ASR/full-res stills) and that audio listening and moving-video playback were not performed (Ben's phone watch covers motion and audio per AGENTS.md).\n6. **Publish & close cleanly:** Write `jobs/reviews/<this-job-id>/REVIEW.md` in a clean PR against `main` with a concrete **KEEP** (ready for non-producer Chief Short PASS, PR #2134 merge, and staging for Ben's watch on the next free Mon/Wed/Fri/Sat 11:30 London slot after 031's existing Shorts, never two Shorts a day) or **FIX** recommendation (naming exact timestamps/defects). Post a short report on the studio thread (`studio_thread.py post -f <file>`), then close THIS QA job with `jobs.py done` referencing your review PR + head SHA, leaving `J6393` held for the non-`gemini` elected Chief (`claude` after `2026-12-20T00:41:00Z`, `codex`, or `grok`).\n\n### Hard Boundaries\n- Do NOT merge PR #2134, do NOT issue a final Chief Short PASS, do NOT reopen `J6393` or `J6381`, do NOT stage to iCloud `OWB UAT` or R2 watch store, do NOT upload or modify YouTube/Buffer, and do NOT delete any files on the NAS. £0 spend.\n",
+      "ref": "J6393 / PR #2134 (00d48f7930)",
+      "film": "031",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-19T21:25Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-19T21:25Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Run independent non-producer QA on OWB 031 Short 4 global_auroras v05 (PR #2134, sha fa222f0c...) and publish REVIEW.md PR",
+      "due": "2026-12-21T18:00:00Z",
+      "for": "claudecode",
+      "kind": "qa",
+      "plain": "Independently checking the rebuilt aurora Short v05 S08 fix before Chief sign-off"
     }
   ],
   "focus": [
