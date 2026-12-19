@@ -595962,13 +595962,13 @@
       "stage": "",
       "after": "J6452",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-19T22:05Z",
-      "eta": "2026-12-20T00:05Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-19T21:36Z",
-      "result": "",
+      "result": "Timing-gate PASS candidate: quadrantids_vo_v03_t04 (NAS .../2027-01-04_quadrantids/02_Voiceover/v03/). Scribe: 16.96 s, Earth 12.00 s = 70.755 %, R 4.96 s, tail 0.22 s; vo_check PASS 127 wpm, LUFS -20.3; ends in silence (-75..-84 dBFS). WAV a722904528aeaec49f7ac66ac90fb318fd9fec058090579babeeeb38cf3e45fe, MP3 785a4690c635b80532a2fb07285d97c16eb2d9d538bece791310de536c536da7; SHA256SUMS 54 files OK (manifest 6a4e523f28a3). t01-t03 MISS (Earth 13.46-13.62 s). 840 chars, GBP 0, 52,508 left. Evidence PR #2141 (not merged; Chief). No audio_input: Scribe heard 'Quadranted' on t04; KWOD-ran-tid, kilometres, January third and loop go to J6435 Part 2 listener. No VO KEEP.",
       "history": [
         {
           "at": "2026-12-19T21:36Z",
@@ -596004,6 +596004,11 @@
           "at": "2026-12-19T22:11Z",
           "by": "claudecode",
           "what": "step 3 of 4 done: PR #2141 open (evidence note + ledgers); parked for Chief merge"
+        },
+        {
+          "at": "2026-12-19T22:11Z",
+          "by": "claudecode",
+          "what": "done: Timing-gate PASS candidate: quadrantids_vo_v03_t04 (NAS .../2027-01-04_quadrantids/02_Voiceover/v03/). Scribe: 16.96 s, Earth 12.00 s = 70.755 %, R 4.96 s, tail 0.22 s; vo_check PASS 127 wpm, LUFS -20.3; ends in silence (-75..-84 dBFS). WAV a722904528aeaec49f7ac66ac90fb318fd9fec058090579babeeeb38cf3e45fe, MP3 785a4690c635b80532a2fb07285d97c16eb2d9d538bece791310de536c536da7; SHA256SUMS 54 files OK (manifest 6a4e523f28a3). t01-t03 MISS (Earth 13.46-13.62 s). 840 chars, GBP 0, 52,508 left. Evidence PR #2141 (not merged; Chief). No audio_input: Scribe heard 'Quadranted' on t04; KWOD-ran-tid, kilometres, January third and loop go to J6435 Part 2 listener. No VO KEEP."
         }
       ],
       "remaining_action": "Post report",
@@ -596024,7 +596029,8 @@
           "Report"
         ],
         "note": "PR #2141 open (evidence note + ledgers); parked for Chief merge"
-      }
+      },
+      "done_ref": "6a4e9a47f7"
     }
   ],
   "focus": [
