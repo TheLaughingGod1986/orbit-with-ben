@@ -104,10 +104,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6414 | mini | open | – | – | review · `gemini-argon` · Retention autopsy (7d): "De Havilland Mosquito: Why It Was Made of Wood" (9YeKm3e2xto) |  |
 | J6417 | mini | blocked | claudecode | – | studio · First-day check at 6 h: "Is a Star Really Coming Towards Us?" (v6euXX2omz4) |  |
 | J6418 | mini | blocked | claudecode | – | review · Weekly OWB audit: our YouTube numbers + competitors -> next-video improvements |  |
-| J6420 | mini | claimed | claudecode | 2026-12-19T20:07Z | review · Verify condition for J3582 |  |
 
 Recently finished:
 
+- J6420 done: Verify condition for J3582 (NOT MET (19 Dec 18:15Z). J5380 kickstart bar missed and folded into the J5436 24 Dec readout; ww2 RULES still pause new Shorts and bar a Shorts restart proposal before that readout; referral gate unmet (J4740/J5049); WW2:009 air empty, held 4/6. J3582 kept blocked, recheck recorded, next check 2026-12-25T12:00Z.)
 - J6419 done: Verify condition for J3579 (J3579 condition not met; wait recorded (last_recheck J6419, next check 25 Dec 15:30Z). FOH Shorts pause stands (no Chief/Ben lift; J5380 kickstart missed, feeds J5436 24 Dec readout); J3823 008 VO still held, lane red until 25 Dec 15:00Z pending Chief ruling.)
 - J6416 done: Verify condition for J2040 (done)
 - J6415 done: Verify condition for J3823 (done)
@@ -117,4 +117,3 @@ Recently finished:
 - J6409 done: Verify condition for J3578 (done)
 - J6408 done: Verify condition for J3577 (done)
 - J6406 done: Verify condition for J2537 (done)
-- J6404 done: Verify condition for J6358 (done)
