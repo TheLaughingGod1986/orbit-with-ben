@@ -593162,9 +593162,14 @@
           "at": "2026-12-19T19:42Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-19T19:43Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Run 7d RSI retention autopsy on 9YeKm3e2xto, watch 3 steepest drop windows with video+audio, write channels/ww2/05_Analytics/autopsy/9YeKm3e2xto_7d.md",
+      "remaining_action": "Reading 48h autopsy, 7d metrics, Studio data, and trim rules for WW2:006 (9YeKm3e2xto)",
       "due": "2026-12-20T05:01:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -593176,12 +593181,19 @@
       "plain": "Analyse why viewers stayed or left on \"De Havilland Mosquito: Why It Was Made of Wood\" (7d) and write up to 3 fixes",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-19T19:42Z",
+        "of": 4,
+        "at": "2026-12-19T19:43Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect metrics and curve",
+          "Cut and watch 3 drop clips",
+          "Write 7d autopsy and learnings",
+          "Commit push and report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:006"
+      ]
     },
     {
       "id": "J6415",
