@@ -594664,20 +594664,31 @@
           "at": "2026-12-19T20:18Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-19T20:19Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Dry-run verified: 263 chars, 46 locked words, Ben Orbit Narrator eleven_v3 legacy Shorts pace (speed 1.04). Max 4 takes within 1,200-char cap."
         }
       ],
-      "remaining_action": "Record locked 46-word VO via vo_take.py (<=1,200 chars, Scribe answer start <=13.0 s & >=70%), save stems/hashes on NAS and open VO_v01 PR",
+      "remaining_action": "Checking live ElevenLabs subscription balance and verifying audio input capability",
       "due": "2026-12-22T18:00:00Z",
       "kind": "vo",
       "plain": "Record the locked 46-word voice-over for the Quadrantids Short and verify KWOD-ran-tid and <=13.0 s answer start",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-19T20:18Z",
+        "of": 5,
+        "at": "2026-12-19T20:19Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check balance and audio capability",
+          "Record VO take and Scribe timing",
+          "Run vo_check and audio listen",
+          "Build SHA-256 manifest on NAS",
+          "Commit evidence note PR and hand off"
+        ],
+        "note": "Dry-run verified: 263 chars, 46 locked words, Ben Orbit Narrator eleven_v3 legacy Shorts pace (speed 1.04). Max 4 takes "
       }
     },
     {
