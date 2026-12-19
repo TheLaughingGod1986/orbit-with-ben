@@ -591953,13 +591953,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-19T08:13Z",
-      "eta": "2026-12-19T10:13Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-19T08:12Z",
-      "result": "",
+      "result": "Waiting for: Pure date hold: Studio read of 19-20 Dec Pacific needs both days complete plus processing lag; per J6348 Chief ruling check at 2026-12-21 17:10Z",
       "history": [
         {
           "at": "2026-12-19T08:12Z",
@@ -591970,6 +591970,16 @@
           "at": "2026-12-19T08:13Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-19T08:13Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: Pure date hold: Studio read of 19-20 Dec Pacific needs both days complete plus processing lag; per J6348 Chief ruling check at 2026-12-21 17:10Z"
+        },
+        {
+          "at": "2026-12-19T08:13Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-21T17:10:00Z"
         }
       ],
       "remaining_action": "FOH 006 Mosquito (9YeKm3e2xto): Studio read of 19-20 Dec Pacific after the J6348 thumbnail + description fix (Rule 8 restart)",
@@ -591982,6 +591992,12 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "date",
+        "condition": "Pure date hold: Studio read of 19-20 Dec Pacific needs both days complete plus processing lag; per J6348 Chief ruling check at 2026-12-21 17:10Z",
+        "check_at": "2026-12-21T17:10:00Z",
+        "release": "auto"
       }
     }
   ],
