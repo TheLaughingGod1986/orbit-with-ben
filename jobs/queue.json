@@ -587451,20 +587451,34 @@
           "at": "2026-12-19T08:06Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-19T08:06Z",
+          "by": "claudecode",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "After 19 Dec 08:05Z: description line 1 and thumbnail swap A to C, read back, queue the 48-hour read",
+      "remaining_action": "Read the live Mosquito listing in Studio and the API",
       "due": "2026-12-19T12:00:00Z",
       "kind": "studio",
       "plain": "Giving the Mosquito film a colour thumbnail and naming the plane in its description, once its test week ends",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 6,
         "at": "2026-12-19T08:06Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read live listing",
+          "Phone read of thumb C",
+          "Write DESCRIPTION_v04",
+          "Apply description + thumbnail",
+          "Read back + records",
+          "Queue 21 Dec read + report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:006"
+      ]
     },
     {
       "id": "J6349",
