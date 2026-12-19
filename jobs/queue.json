@@ -1,5 +1,5 @@
 {
-  "next_id": 6422,
+  "next_id": 6423,
   "jobs": [
     {
       "id": "J0001",
@@ -438546,6 +438546,11 @@
           "at": "2026-12-18T11:21Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-19T06:30:00Z"
+        },
+        {
+          "at": "2026-12-19T18:37Z",
+          "by": "relay",
+          "what": "condition verification queued: J6422"
         }
       ],
       "remaining_action": "Chief: rule J4659 (close as superseded by J5249 or queue reviewed posted-charge reversal) after J5989 FIX, Claude acceptance and J5926 single-row proof",
@@ -438571,10 +438576,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (J6360 recheck, 18 Dec 2026 11:30Z). (1) Per Chief decision jobs/reviews/J5989/CHIEF_DECISION_2026-12-15.md J4659 stays held until unified J5989 proposal (HOS PR 1131) passes independent review, fresh Claude Chief acceptance and a single-row copy proof in the 01:00-06:00Z window. Status: HOS PRs 1127 e6affff0, 1128 744f99f2, 1129 986c2783, 1131 1e0585b7, 1132 84ace13b (Gemini J5998 FIX A-D) all still OPEN, unchanged since 15 Dec; no new commits to OWB or HOS jobs/reviews J5989/J5926/J4659/J4656 since then; no studio thread ruling. J5989 blocked (next check after Claude returns), J5926 STOPPED (next NAS window 2026-12-19T01:00Z). (2) Shared ~/_desk/state/flow/shared/account.jsonl (801 lines, mtime 16 Dec 21:13) line 423 still records HOS:008:P05:13_rods_spread:J2241:t1 posted by J5249 (follow_up J4659); no reversal or generation_failed entry for it; guarded apply refuses posted=True. Chief next: rule J4659 close-as-superseded by J5249 variance note, or queue a reviewed posted-charge reversal path once J5926 proof lands. Never release from date alone. No spend, no live changes.",
-        "check_at": "2026-12-19T06:30:00Z",
+        "check_at": "2026-12-19T19:37:52+00:00",
         "last_recheck": "J6360",
         "checked_at": "2026-12-18T11:21:53+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6422"
       }
     },
     {
@@ -593721,6 +593727,38 @@
         ],
         "note": "PR #2123 (b605da0c): Quadrantids note + evidence; slot Thu 31 Dec 11:30 UTC, fallback Tue 29 Dec."
       }
+    },
+    {
+      "id": "J6422",
+      "title": "Verify condition for J4659",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4659: NOT MET (J6360 recheck, 18 Dec 2026 11:30Z). (1) Per Chief decision jobs/reviews/J5989/CHIEF_DECISION_2026-12-15.md J4659 stays held until unified J5989 proposal (HOS PR 1131) passes independent review, fresh Claude Chief acceptance and a single-row copy proof in the 01:00-06:00Z window. Status: HOS PRs 1127 e6affff0, 1128 744f99f2, 1129 986c2783, 1131 1e0585b7, 1132 84ace13b (Gemini J5998 FIX A-D) all still OPEN, unchanged since 15 Dec; no new commits to OWB or HOS jobs/reviews J5989/J5926/J4659/J4656 since then; no studio thread ruling. J5989 blocked (next check after Claude returns), J5926 STOPPED (next NAS window 2026-12-19T01:00Z). (2) Shared ~/_desk/state/flow/shared/account.jsonl (801 lines, mtime 16 Dec 21:13) line 423 still records HOS:008:P05:13_rods_spread:J2241:t1 posted by J5249 (follow_up J4659); no reversal or generation_failed entry for it; guarded apply refuses posted=True. Chief next: rule J4659 close-as-superseded by J5249 variance note, or queue a reviewed posted-charge reversal path once J5926 proof lands. Never release from date alone. No spend, no live changes.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4659 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-19T18:37Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-19T18:37Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Chief: rule J4659 (close as superseded by J5249 or queue reviewed posted-charge reversal) after J5989 FIX, Claude acceptance and J5926 single-row proof",
+      "kind": "review",
+      "recheck_of": "J4659",
+      "mini_only": true,
+      "due": "2026-12-19T19:37:52+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
