@@ -594685,17 +594685,22 @@
           "at": "2026-12-19T20:20Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Live ElevenLabs balance verified: 53,787/128,179 remaining (matches ledger). Demonstrated audio_input capability recorded. Worktree ready."
+        },
+        {
+          "at": "2026-12-19T20:24Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Recorded 4 takes (1,052/1,200 chars): t01=23.28s (Earth 16.90s), t02=23.76s (Earth 16.54s), t03=24.32s (Earth 17.74s), t04=20.80s (Earth 14.46s). All 4 miss 16.0-19.0s and <=13.0s answer gate; no 5th take permitted inside cap."
         }
       ],
-      "remaining_action": "Recording Quadrantids v01 VO take 1 via vo_take.py under elevenlabs lock and checking Scribe timing",
+      "remaining_action": "Running final audio checks and building NAS timing/SHA-256 manifest (all 4 takes within 1,200-char cap missed timing gate)",
       "due": "2026-12-22T18:00:00Z",
       "kind": "vo",
       "plain": "Record the locked 46-word voice-over for the Quadrantids Short and verify KWOD-ran-tid and <=13.0 s answer start",
       "mini_only": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-19T20:20Z",
+        "at": "2026-12-19T20:24Z",
         "by": "gemini",
         "plan": [
           "Check balance and audio capability",
@@ -594704,7 +594709,7 @@
           "Build SHA-256 manifest on NAS",
           "Commit evidence note PR and hand off"
         ],
-        "note": "Live ElevenLabs balance verified: 53,787/128,179 remaining (matches ledger). Demonstrated audio_input capability recorde"
+        "note": "Recorded 4 takes (1,052/1,200 chars): t01=23.28s (Earth 16.90s), t02=23.76s (Earth 16.54s), t03=24.32s (Earth 17.74s), t"
       }
     },
     {
