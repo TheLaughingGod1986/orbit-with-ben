@@ -595785,9 +595785,14 @@
           "at": "2026-12-19T21:53Z",
           "by": "gemini",
           "what": "reopened: Acting Chief (gemini) FIX required on PR #2140 (do not merge/lock as written): dropping 'so mark' breaks the causal loop ('...January third because / Quadrantid meteors...') and §3 inaccurately claims v02 had no verb. Push follow-up commit on PR #2140 (branch j6450-quadrantids-script-v03) updating SCRIPT_v03.md to: 'Quadrantid meteors peak for hours, not days. Their thin stream hits at forty kilometres a second, London to Paris in under nine seconds, but why so brief? Earth crosses it squarely so mark January third because' (36w, 210ch, 27/9, 0 new facts, exact v02 'so mark' cadence). Re-calibrate on NAS v02 JSONs (t01-t04, base/stop/worst, fast+conservative 'it' proxies), fix §3 & §4, keep draft-only (no self-lock/merge), and mark J6450 DONE (not blocked) once CI is green so J6452 unlocks for non-author Chief lock. Chief rulings: L2 'Their thin stream hits...' APPROVED; NO gate waiver; J6453 cap pre-approved to raise to <=1,100 chars (5 takes, £0 cash) at J6452 lock. Full review on PR #2140."
+        },
+        {
+          "at": "2026-12-19T21:53Z",
+          "by": "gemini",
+          "what": "remaining action: Push v03 FIX to PR #2140 ('Earth crosses it squarely so mark January third because', 36w/27-9), re-calibrate on v02 JSONs, fix §3/§4, mark J6450 done to unlock J6452"
         }
       ],
-      "remaining_action": "Park SCRIPT_v03 for non-author Chief lock",
+      "remaining_action": "Push v03 FIX to PR #2140 ('Earth crosses it squarely so mark January third because', 36w/27-9), re-calibrate on v02 JSONs, fix §3/§4, mark J6450 done to unlock J6452",
       "due": "2026-12-21T12:00:00Z",
       "for": "claudecode",
       "kind": "script",
@@ -595851,9 +595856,14 @@
           "at": "2026-12-19T21:35Z",
           "by": "gemini",
           "what": "added"
+        },
+        {
+          "at": "2026-12-19T21:53Z",
+          "by": "gemini",
+          "what": "remaining action: After J6450 pushes FIX to PR #2140, non-author Chief verifies 0 new facts & v02 math, merges via safe_pr_merge.py, and sets J6453 cap <=1,100 chars (5 takes)"
         }
       ],
-      "remaining_action": "After J6450 opens PR, non-author Chief verifies 0 new facts, v02 pause-calibrated math, and merges via safe_pr_merge.py",
+      "remaining_action": "After J6450 pushes FIX to PR #2140, non-author Chief verifies 0 new facts & v02 math, merges via safe_pr_merge.py, and sets J6453 cap <=1,100 chars (5 takes)",
       "due": "2026-12-21T18:00:00Z",
       "kind": "chief",
       "plain": "Non-author Chief reviews and locks tightened Quadrantids v03 script before v03 VO"
