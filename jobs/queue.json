@@ -477079,13 +477079,13 @@
       "stage": "upload",
       "after": "J5080",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-19T19:07Z",
-      "eta": "2026-12-19T21:07Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-07T12:41Z",
-      "result": "",
+      "result": "FOH 004 54sAav3iMQw, 7 days after J5080 reset (12-18 Dec Pacific, Studio 9222 read 19 Dec 19:08-19:10Z): 61 impressions, 1.6% CTR, 1 view (Suggested 56/1.8%, Browse 3/0%, Search 2/0%; no search terms). Before: 46/2.2%/1 in 11 days. Breakout test 7 FAIL. Not imported (importer takes launch 48h/7d only). PRs for Chief merge: OWB #2125 (evidence + test 7 row), WW2 #517 (report + status.json).",
       "history": [
         {
           "at": "2026-12-07T12:41Z",
@@ -477156,6 +477156,11 @@
           "at": "2026-12-19T19:12Z",
           "by": "claudecode",
           "what": "step 3 of 4 done: Read 12-18 Dec PT: 61 impr, 1.6%, 1 view; test 7 FAIL; OWB PR #2125 + WW2 PR #517"
+        },
+        {
+          "at": "2026-12-19T19:12Z",
+          "by": "claudecode",
+          "what": "done: FOH 004 54sAav3iMQw, 7 days after J5080 reset (12-18 Dec Pacific, Studio 9222 read 19 Dec 19:08-19:10Z): 61 impressions, 1.6% CTR, 1 view (Suggested 56/1.8%, Browse 3/0%, Search 2/0%; no search terms). Before: 46/2.2%/1 in 11 days. Breakout test 7 FAIL. Not imported (importer takes launch 48h/7d only). PRs for Chief merge: OWB #2125 (evidence + test 7 row), WW2 #517 (report + status.json)."
         }
       ],
       "remaining_action": "Hand back: PRs open for the Chief to merge",
@@ -477177,7 +477182,8 @@
       },
       "taskKeys": [
         "WW2:004"
-      ]
+      ],
+      "done_ref": "OWB#2125,WW2#517"
     },
     {
       "id": "J5076",
