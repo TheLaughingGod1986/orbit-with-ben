@@ -152,7 +152,7 @@ Studio reads for Shorts aired in the last 14 days. Stayed to watch: PASS 60%+, W
 | Short | Age | Studio views | Stayed | Verdict | Avg viewed | Verdict |
 |---|---:|---:|---:|---|---:|---|
 | [What Is a Leyden Jar?](https://youtu.be/WRbU25M0joY) | 3 d | 67 | 48.4% | too few to judge | 58.4% | too few to judge |
-| [Why Do Astronauts Float in Space?](https://youtu.be/TRkMMfqGez4) | 5 d | 189 | 31.9% | MISS | 84.3% | PASS |
+| [Why Do Astronauts Float in Space?](https://youtu.be/TRkMMfqGez4) | 5 d | 189 | 32.0% | MISS | 83.3% | PASS |
 | [Who Proved Lightning Is Electricity?](https://youtu.be/WFg4FpyoEkE) | 6 d | 321 | 27.4% | MISS | 467.6% | LOOP |
 | [When Did Halley's Comet Come Back?](https://youtu.be/FZTj5Pt8ae4) | 7 d | 27 | 39.1% | too few to judge | 70.8% | too few to judge |
 | [What Were Franklin's Bells?](https://youtu.be/zNcWUK-9SzU) | 10 d | 44 | 30.0% | too few to judge | 157.9% | too few to judge |
