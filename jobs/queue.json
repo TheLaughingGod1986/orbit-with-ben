@@ -596286,7 +596286,7 @@
     {
       "id": "J6458",
       "title": "Field Order History St Nazaire and Torpedoes longs: pick the new thumbnails at 168 px",
-      "needs": "cloud",
+      "needs": "mini",
       "repo": "ww2",
       "body": "Chief claude (non-producer) picks from the 168 px sheet that J6457 commits, one per film: KEEP N1, N2 or the live one for St Nazaire, and T1, T2 or the live one for Torpedoes, or FIX with exact changes. Checks: does the object read at 168x94? Are the words true for the picture? Is it Rule 2 and Rule 5? Is it at least as clear as WOODEN BOAT? Keep the live one only if nothing beats it. Write `jobs/reviews/<this job>/REVIEW.md`, then release the swap.",
       "ref": "",
@@ -596306,12 +596306,25 @@
           "at": "2026-12-19T22:49Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-19T22:51Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-20T00:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Pick one new thumbnail per film from the 168 px sheet and release the swap",
       "due": "2026-12-20T15:30:00Z",
       "kind": "review",
-      "plain": "Choosing the clearest new thumbnails for the St Nazaire and Torpedoes films at phone size"
+      "plain": "Choosing the clearest new thumbnails for the St Nazaire and Torpedoes films at phone size",
+      "rerouted_from": {
+        "needs": "cloud",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     },
     {
       "id": "J6459",
