@@ -490005,13 +490005,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 25,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-19T17:10Z",
-      "eta": "2026-12-19T17:35Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-09T00:25Z",
-      "result": "",
+      "result": "Waiting for: 7-day read COLLECTED in PR #2121 (12-18 Dec PT: 453 impr/1.1% CTR; suggested 332/1.2%, search 66/1.5%, browse 53/0%, no External/Other; 3 of 7 search views itemized). DO NOT re-read unless the importer says stale. Only the import is left: detail.json (19 Dec, through 17 Dec) has no 7d window. After the 20 Dec snapshot, check detail.json windows.7d = 2026-12-12..18, run the importer from 07_Content-Ops on the PR branch file (command in jobs/reviews/J5226/EVIDENCE.md; worktree needs node_modules symlink), push, park PR for Chief. If 'Stale Studio read': re-read with ~/_desk/J5226c scripts, never edit readAt.",
       "history": [
         {
           "at": "2026-12-09T00:25Z",
@@ -490122,6 +490122,16 @@
           "at": "2026-12-19T17:14Z",
           "by": "claudecode",
           "what": "step 3 of 4 done: 7d read 12-18 Dec PT collected 19 Dec 17:13Z: 453 impr/1.1%; suggested 332/1.2%, search 66/1.5%, browse 53/0%; 3 of 7 search views itemized; PR #2121"
+        },
+        {
+          "at": "2026-12-19T17:14Z",
+          "by": "claudecode",
+          "what": "blocked: Waiting for: 7-day read COLLECTED in PR #2121 (12-18 Dec PT: 453 impr/1.1% CTR; suggested 332/1.2%, search 66/1.5%, browse 53/0%, no External/Other; 3 of 7 search views itemized). DO NOT re-read unless the importer says stale. Only the import is left: detail.json (19 Dec, through 17 Dec) has no 7d window. After the 20 Dec snapshot, check detail.json windows.7d = 2026-12-12..18, run the importer from 07_Content-Ops on the PR branch file (command in jobs/reviews/J5226/EVIDENCE.md; worktree needs node_modules symlink), push, park PR for Chief. If 'Stale Studio read': re-read with ~/_desk/J5226c scripts, never edit readAt."
+        },
+        {
+          "at": "2026-12-19T17:14Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-20T07:30:00Z"
         }
       ],
       "remaining_action": "Import the 7-day read after the 20 Dec detail.json snapshot",
@@ -490142,6 +490152,12 @@
           "import (after detail.json has window)"
         ],
         "note": "7d read 12-18 Dec PT collected 19 Dec 17:13Z: 453 impr/1.1%; suggested 332/1.2%, search 66/1.5%, browse 53/0%; 3 of 7 se"
+      },
+      "hold": {
+        "type": "date",
+        "condition": "7-day read COLLECTED in PR #2121 (12-18 Dec PT: 453 impr/1.1% CTR; suggested 332/1.2%, search 66/1.5%, browse 53/0%, no External/Other; 3 of 7 search views itemized). DO NOT re-read unless the importer says stale. Only the import is left: detail.json (19 Dec, through 17 Dec) has no 7d window. After the 20 Dec snapshot, check detail.json windows.7d = 2026-12-12..18, run the importer from 07_Content-Ops on the PR branch file (command in jobs/reviews/J5226/EVIDENCE.md; worktree needs node_modules symlink), push, park PR for Chief. If 'Stale Studio read': re-read with ~/_desk/J5226c scripts, never edit readAt.",
+        "check_at": "2026-12-20T07:30:00Z",
+        "release": "auto"
       }
     },
     {
