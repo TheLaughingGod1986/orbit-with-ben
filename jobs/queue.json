@@ -1,5 +1,5 @@
 {
-  "next_id": 6444,
+  "next_id": 6445,
   "jobs": [
     {
       "id": "J0001",
@@ -595111,6 +595111,36 @@
       "for": "claudecode",
       "kind": "script",
       "plain": "Tighten Quadrantids Short script to ~35-38 words (both pre-answer and post-answer) so eleven_v3 hits 16-19 s and <=13.0 s / >=70%"
+    },
+    {
+      "id": "J6444",
+      "title": "Quadrantids dated Short: non-author Chief lock of v02 script trim (after J6443)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Non-author Chief review and lock of the tightened Quadrantids dated-event Short v02 script (02_Video-Projects/_dated_shorts/2027-01-04_quadrantids_SCRIPT_v02.md) drafted after J6434 v01 VO timing-gate REJECT (PR #2132 merged at 187f9066a4).\n\nMaker separation & Chief authority:\n- Re-read `python3 scripts/chief_relay.py status` before locking or merging.\n- Reviewer must NOT be the author of the v02 script trim PR (claudecode). If you are the elected non-author Chief, lock the v02 script and merge its PR via `scripts/safe_pr_merge.py`; otherwise write your independent review and park for the elected non-author Chief.\n\nMandatory verification checklist:\n1. Fact & quote lock: confirm ZERO new unverified claims or numbers were added beyond 2027-01-04_quadrantids_FACTS_v01.md and 2027-01-04_quadrantids_CLAUDE_QUOTE_CHECK_v01.md. If any new factual claim was introduced, require a live Gemini facts check before locking.\n2. Timing math at empirical eleven_v3 Shorts pace (2.05–2.20 w/s, per J6434 t01–t04):\n   - Total words ~35–38 (predicted 16.4–17.6 s inside 16.0–19.0 s).\n   - Pre-answer (L1–L3) ~25–27 words (predicted \"Earth\" start A = 11.6–12.4 s <= 13.0 s).\n   - Post-answer (L4a–L4b) ~9–11 words with no heavy mid-L4 sentence stop (predicted remainder R = 4.4–5.0 s <= 5.57 s so A/(A+R) >= 71% >= 70.0%).\n3. Pronunciation & loop locks preserved: KWOD-ran-tid (British), British \"kilometres\", verbatim \"January third\", seamless loop back into Line 1, s03 DATA overlay `344 KM IN 8.5 S` still backed by the spoken line.\n4. Shot windows (s01, s02, s03, s03b, s04, s05) all <= 4.0 s, no back-to-back code graphics, title banner clear of 0–2 s, s03 DATA bar, and \"Earth\" answer start; all J6432 non-VO locks intact (Thu 31 Dec 11:30 slot, real SDO Sun plate, description scope/credits/AI disclosure).\n\nDeliverable (£0 spend; no VO KEEP, no footage KEEP, no YouTube/Studio write):\n- Merge the v02 script PR via `safe_pr_merge.py` (green checks, 0 personal matches), record the exact locked v02 spoken text and lock commit SHA on this job's result so the downstream v02 VO job unlocks cleanly.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J6443",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-19T20:51Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-19T20:51Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Review J6443 PR (zero new facts, A<=13.0 s & R<=5.0 s / >=70% math), merge via safe_pr_merge.py and unlock v02 VO",
+      "due": "2026-12-21T18:00:00Z",
+      "kind": "review",
+      "plain": "Non-author Chief review and lock of tightened Quadrantids v02 script trim"
     }
   ],
   "focus": [

@@ -104,6 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6441 | ben | open (after J6440) | – | – | review · Quadrantids dated Short: Ben UAT watch by Tue 29 Dec |  |
 | J6442 | mini | open (after J6441) | – | – | studio · Quadrantids dated Short: upload Private and schedule for Thu 31 Dec 11:30 London |  |
 | J6443 | mini | open | – | – | for claudecode · script · Quadrantids dated Short: draft tightened v02 script (~35-38 words) for <=13.0 s & >=70% timing gate |  |
+| J6444 | mini | open (after J6443) | – | – | review · Quadrantids dated Short: non-author Chief lock of v02 script trim (after J6443) |  |
 
 Recently finished:
 
