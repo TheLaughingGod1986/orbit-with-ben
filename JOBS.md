@@ -102,6 +102,9 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6440 | mini | open (after J6439) | – | – | qa · Quadrantids dated Short: independent non-maker review of v01 cut and packaging |  |
 | J6441 | ben | open (after J6440) | – | – | review · Quadrantids dated Short: Ben UAT watch by Tue 29 Dec |  |
 | J6442 | mini | open (after J6441) | – | – | studio · Quadrantids dated Short: upload Private and schedule for Thu 31 Dec 11:30 London |  |
+| J6454 | mini | open | – | – | thumb · Field Order History Dambusters long -wX7mzNM4DY: build two clearer thumbnails from the Lancaster-dropping-the-bomb photo |  |
+| J6455 | cloud | open (after J6454) | – | – | review · Field Order History Dambusters long -wX7mzNM4DY: pick the new thumbnail at 168 px |  |
+| J6456 | mini | open (after J6455) | – | – | studio · Field Order History Dambusters long -wX7mzNM4DY: swap the live thumbnail to the picked design (single swap, no test) |  |
 
 Recently finished:
 

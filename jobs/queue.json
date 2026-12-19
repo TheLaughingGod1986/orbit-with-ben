@@ -1,5 +1,5 @@
 {
-  "next_id": 6454,
+  "next_id": 6457,
   "jobs": [
     {
       "id": "J0001",
@@ -581410,6 +581410,11 @@
           "at": "2026-12-17T11:15Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-21T17:05:00Z"
+        },
+        {
+          "at": "2026-12-19T22:38Z",
+          "by": "claude",
+          "what": "Chief (claude, 19 Dec 22:4xZ): the thumbnail is being swapped from A (IT BOUNCED, Lancaster belly) to a clearer design (J6454/J6455/J6456), aimed before 08:00Z 20 Dec. Report 19 Dec PT (old thumbnail) and 20 Dec PT (new) separately, by source, with the swap time. If the swap lands after 08:00Z, the first complete post-swap day is 21 Dec PT: read it on 22 Dec and say so."
         }
       ],
       "remaining_action": "Wait until 21 Dec 17:05Z (48h post-launch), then collect and import strict 19-20 Dec Pacific read",
@@ -596031,6 +596036,96 @@
         "note": "PR #2141 open (evidence note + ledgers); parked for Chief merge"
       },
       "done_ref": "6a4e9a47f7"
+    },
+    {
+      "id": "J6454",
+      "title": "Field Order History Dambusters long -wX7mzNM4DY: build two clearer thumbnails from the Lancaster-dropping-the-bomb photo",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "**Chief ruling:** `jobs/reviews/<this job>/CHIEF_RULING.md`. Ben, 19 Dec 22:32 London, on the FOH Videos list: *\"Not sure the new thumbnail is up to scratch\"*. The Chief agrees. Live Option A (`IT BOUNCED`, TNA AIR 14/840) shows a grey drum under an aircraft belly on a washed-out white sky. At 168 px neither the plane nor the bomb reads, and nothing on it is seen bouncing. It had 0 views 5 hours after going public.\n\n**Photo:** Option C's source, the Reculver trial frame of a Lancaster dropping the Upkeep bomb low over the sea (`IWM FLM 2340`, https://commons.wikimedia.org/wiki/File:Royal_Air_Force_Bomber_Command,_1942-1945._IWMFLM2340.jpg, PD-UKGov; same file and SHA as the Dambusters folder's `08_Thumbs/SOURCES_J6256.md` in ww2-channel). Do not use the aerial of the breached dam (Option B, IWM CH 9687): at 168 px it reads as a grey map.\n\n**Build two, 1280x720:**\n- **E1:** band text `60 FEET HIGH`.\n- **E2:** band text `IT BOUNCED`.\n- **Crop:** tighter than C (`[160, 80, 1890, 872]`). The Lancaster spans about 85-90% of the width, and the falling drum and the sea's horizon are both inside the frame. Keep the drum clear of the band and of the 22:29 duration badge (bottom right).\n- **Grade:** stronger global contrast than C, with a dark plane and a light sky, plus mild sharpening. Normal bright grade, no colourising, and nothing added, removed or reshaped.\n- **Rule 2** (ww2 `studio/RULES.md`): one real archive photo filling most of the frame; 0-3 words on the house solid dark band (`#15191d`, `#fff1c8` Impact, as A and C); no arrow; no title words (Engineer, Tested, Dam-Busting, Bomb, Children's, Marbles). Upscale at most 2.35x.\n\n**Save and record:**\n- Save E1 and E2 in the film's NAS `08_Thumbs/<this job id>_v01/`.\n- Run `00_Brand/Channel-Setup/tools/thumb_preview.py long <file> --out <sheet> --score` on each.\n- Make ONE 168x94 comparison sheet with a 22:29 badge on each: A (live), C (as built), E1, E2, then the channel's live `WOODEN BOAT`, `NO GUNS`, `6-G DIVE` and `4 TONS` at the same size.\n- Commit to orbit-with-ben `jobs/reviews/<this job>/`: the sheet, the 168 px previews of E1 and E2 (small jpgs) and `BUILD.md` (sha256s, source credit, crop boxes, scores).\n\n£0. No Studio change; the swap is a separate job. Never touch the live A file or Options B/C. Due before 00:30Z so the Chief can pick at the 00:41 sweep.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 40,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-19T22:38Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-19T22:38Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Build E1 (60 FEET HIGH) and E2 (IT BOUNCED) from the Reculver trial photo, plus one 168 px comparison sheet",
+      "due": "2026-12-20T00:30:00Z",
+      "kind": "thumb",
+      "plain": "Building a clearer thumbnail for the Dambusters film: the Lancaster dropping the bouncing bomb over the sea"
+    },
+    {
+      "id": "J6455",
+      "title": "Field Order History Dambusters long -wX7mzNM4DY: pick the new thumbnail at 168 px",
+      "needs": "cloud",
+      "repo": "ww2",
+      "body": "Chief claude (non-producer) picks from the 168 px sheet that J6454 commits: KEEP one of E1, E2 or C, or FIX with exact changes. Checks: is a bomber dropping a bomb over water clear at 168x94? Is the band text right and clear of the subject and the duration badge? Is it Rule 2? Is it stronger than the live A and as strong as WOODEN BOAT and 4 TONS? Write `jobs/reviews/<this job>/REVIEW.md`, then release the swap job. If J6454 has not delivered by 03:00Z, release the swap with **C as built** (`014_J6256_C_v01.jpg`, already on the J6256 3-way Rule 2 sheet) so the swap still lands before 08:00Z.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J6454",
+      "eta_min": 15,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-19T22:38Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-19T22:38Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Pick E1, E2 or C from the 168 px sheet and release the swap",
+      "due": "2026-12-20T01:30:00Z",
+      "kind": "review",
+      "plain": "Choosing the clearest of the new Dambusters thumbnails at phone size"
+    },
+    {
+      "id": "J6456",
+      "title": "Field Order History Dambusters long -wX7mzNM4DY: swap the live thumbnail to the picked design (single swap, no test)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "**Chief ruling:** `jobs/reviews/J6454/CHIEF_RULING.md`. Use the design J6455 picked. If it said FIX, stop.\n\n1. On the FOH Studio browser, reload `-wX7mzNM4DY` first (lesson 8). If the title, description or thumbnail differs from the records, someone edited it by hand: keep it and park for the Chief. Confirm no Test & Compare is set.\n2. Upload the picked file as the single custom thumbnail. Make no Test & Compare.\n3. Change nothing else: title, description, chapters, captions, end screen, pinned comment and the cut all stay.\n4. Read back through Studio and the Data API (maxres compared to the picked file).\n5. Record the exact UTC swap time in ww2-channel `02_Video-Projects/014_Dambusters-Bouncing-Bomb-Operation-Chastise/status.json`, in a line beside Test 2's row in orbit-with-ben `05_Analytics/tests/BREAKOUT_TESTS_2026-12.md`, and in one line on the studio thread.\n\n**Aim to swap before 08:00Z on Sun 20 Dec** (midnight Pacific). 20 Dec PT is then the first complete post-swap day, and the 48-hour read J6269 can still read it on Mon 21 Dec. £0. Never play the public video.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J6455",
+      "eta_min": 20,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-19T22:38Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-19T22:38Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Swap the Dambusters thumbnail to the picked design in Studio and read it back",
+      "due": "2026-12-20T07:45:00Z",
+      "kind": "studio",
+      "plain": "Putting the new, clearer thumbnail on the Dambusters film in YouTube Studio"
     }
   ],
   "focus": [
