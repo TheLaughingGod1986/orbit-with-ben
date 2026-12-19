@@ -562432,6 +562432,11 @@
           "at": "2026-12-19T12:27Z",
           "by": "relay",
           "what": "condition verification queued: J6411"
+        },
+        {
+          "at": "2026-12-19T12:29Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-20T06:00:00Z"
         }
       ],
       "remaining_action": "Wait for a new Chief-commissioned replacement P3:08b still, its independent review and separate Chief acceptance",
@@ -562458,12 +562463,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "No replacement P3:08b still is independently accepted. Rechecked 18 Dec 12:30Z (J6363): since J6301 no queue job commissions a P3:08b successor and no HOS PR/merge touches P3:08b (HOS main to 47fcf679: J5754 receipt PR1060, J5988 ruling PR1125, J6252/J6284 graphics binding, HOS 013 work; HOS 011 air moved to 11 Feb 2027 provisional by Chief claude). J6195 no output; J6196 FIX (PR1185 unmerged); J6160 successor adapter still blocked on J6163 + Chief review (HOS draft #1159); old hash a470244a revoked. Needs: new Chief-commissioned successor still produced, independent review, separate Chief acceptance. J6115 STOP, J6116/J6117, J6044 first-attempt evidence, HOS draft 1139 at 183810a7, J5924 and all film/Ben-watch holds preserved.",
-        "check_at": "2026-12-19T13:27:17+00:00",
-        "last_recheck": "J6363",
-        "checked_at": "2026-12-18T12:27:35+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6411"
+        "condition": "No replacement P3:08b still is independently accepted. Rechecked 19 Dec 12:30Z (J6411): since J6363 no queue job commissions a P3:08b successor and no HOS PR/merge touches P3:08b (HOS main 47fcf679..d4562eb9 = HOS 013 thumbnails J6304/J6308 and HOS 137 thumb C v03 J6361/J6362 only). J6195 no output; J6196 FIX (PR1185 still unmerged), J6197 Chief FIX / NO IMAGE ACCEPTANCE (PR1187); J6160 successor adapter still blocked (HOS draft #1159); old hash a470244a revoked. Needs: new Chief-commissioned successor still produced, independent review, separate Chief acceptance. J6115 STOP, J6116/J6117, J6044 first-attempt evidence, HOS draft 1139 at 183810a7, J5924 and all film/Ben-watch holds preserved.",
+        "check_at": "2026-12-20T06:00:00Z",
+        "last_recheck": "J6411",
+        "checked_at": "2026-12-19T12:29:17+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-15T14:25Z"
     },
