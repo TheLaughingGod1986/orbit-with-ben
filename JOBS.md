@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6389 | mini | claimed | claudecode | 2026-12-19T02:39Z | 013 thumbs · thumb · History of Science Darwin long: build thumbnail A v02 (smaller Explorer) and C v02 (locked drawer, DON'T OPEN IT) |  |
 | J6390 | any | open (after J6389) | – | – | 013 thumbs · for claudecode · review · History of Science Darwin long: non-maker 168 px check of thumbnail A v02 and C v02 |  |
 | J6393 | mini | open | – | – | 031 edit · for gemini · assembly · 031 Short 4 global_auroras v05: replace soft S08 (FIX from J6392) | PR #2117 |
-| J6395 | mini | open | – | – | review · Verify condition for J6381 |  |
+| J6395 | mini | claimed | macbook-2 | 2026-12-19T03:13Z | review · Verify condition for J6381 |  |
 | J6396 | mini | open | – | – | review · Verify condition for J5926 |  |
 
 Recently finished:
