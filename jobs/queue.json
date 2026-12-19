@@ -593182,9 +593182,14 @@
           "at": "2026-12-19T17:15Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-19T17:16Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: Codex 0.178.0; config.toml efa1987b, default.rules b6d57758, studio.rules e3b8c84f, no-server-merge 4c42f112 (sha256, unchanged); PR490 OPEN draft f521bcd3f1, 0 reviews, updated 17 Nov; no Ben allow-list confirmation in OWB/HOS comments or git logs since 17 Dec 17:00Z; no Codex rollout since then mentions J2040/allow-list"
         }
       ],
-      "remaining_action": "Checking Codex config, rules and PR490",
+      "remaining_action": "Recording J2040 hold and finishing",
       "kind": "review",
       "recheck_of": "J2040",
       "due": "2026-12-19T18:14:50+00:00",
@@ -593198,15 +593203,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-19T17:15Z",
+        "at": "2026-12-19T17:16Z",
         "by": "claudecode",
         "plan": [
           "Check Codex config and rules",
           "Check PR490 and Ben confirmation",
           "Record hold and finish"
-        ]
+        ],
+        "note": "Codex 0.178.0; config.toml efa1987b, default.rules b6d57758, studio.rules e3b8c84f, no-server-merge 4c42f112 (sha256, un"
       }
     }
   ],
