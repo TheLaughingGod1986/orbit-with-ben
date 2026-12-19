@@ -593052,9 +593052,14 @@
           "at": "2026-12-19T17:07Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-19T17:07Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Record WW2 008's narration in Ben's voice after the 30 Nov ElevenLabs reset",
+      "remaining_action": "Re-reading the Mincemeat lane after the 19 Dec 17:00Z big-channel expiry",
       "kind": "review",
       "recheck_of": "J3823",
       "mini_only": true,
@@ -593073,9 +593078,15 @@
         "of": 3,
         "at": "2026-12-19T17:07Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Re-read lane via Data API",
+          "Record result on J3823",
+          "Report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:008"
+      ]
     }
   ],
   "focus": [
