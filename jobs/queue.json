@@ -593055,6 +593055,11 @@
           "at": "2026-12-19T17:02Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: J6160 condition MET. J6163 done (HOS PR1161 merged 3895dbaf); J6170 independent Chief ACCEPT (PR1164 merged 91ebde18). Recheck recorded on J6160 (last_recheck J6413, commit 3fe7aea8). J6160's own deliverable PR1159 (draft 9c0e7f89, still OPEN) is FIX-superseded and its scope has since run through J6171 (PR1165 accepted) and J6180/J6195/J6197 (all done), so do NOT reopen it (would re-prepare a replaced adapter). Chief run: jobs.py reopen J6160 then done J6160 (or cancel) as superseded by J6163/J6170/J6171; consider closing draft PR1159 unmerged. No browser, Create, credit, NAS write or stage change."
+        },
+        {
+          "at": "2026-12-19T18:06Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Chief to close J6160 as superseded",
@@ -593084,7 +593089,8 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "escalated_at": "2026-12-19T18:06Z"
     },
     {
       "id": "J6414",
