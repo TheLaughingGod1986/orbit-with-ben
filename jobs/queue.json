@@ -438551,6 +438551,11 @@
           "at": "2026-12-19T18:37Z",
           "by": "relay",
           "what": "condition verification queued: J6422"
+        },
+        {
+          "at": "2026-12-19T18:40Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-20T06:30:00Z"
         }
       ],
       "remaining_action": "Chief: rule J4659 (close as superseded by J5249 or queue reviewed posted-charge reversal) after J5989 FIX, Claude acceptance and J5926 single-row proof",
@@ -438575,12 +438580,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "NOT MET (J6360 recheck, 18 Dec 2026 11:30Z). (1) Per Chief decision jobs/reviews/J5989/CHIEF_DECISION_2026-12-15.md J4659 stays held until unified J5989 proposal (HOS PR 1131) passes independent review, fresh Claude Chief acceptance and a single-row copy proof in the 01:00-06:00Z window. Status: HOS PRs 1127 e6affff0, 1128 744f99f2, 1129 986c2783, 1131 1e0585b7, 1132 84ace13b (Gemini J5998 FIX A-D) all still OPEN, unchanged since 15 Dec; no new commits to OWB or HOS jobs/reviews J5989/J5926/J4659/J4656 since then; no studio thread ruling. J5989 blocked (next check after Claude returns), J5926 STOPPED (next NAS window 2026-12-19T01:00Z). (2) Shared ~/_desk/state/flow/shared/account.jsonl (801 lines, mtime 16 Dec 21:13) line 423 still records HOS:008:P05:13_rods_spread:J2241:t1 posted by J5249 (follow_up J4659); no reversal or generation_failed entry for it; guarded apply refuses posted=True. Chief next: rule J4659 close-as-superseded by J5249 variance note, or queue a reviewed posted-charge reversal path once J5926 proof lands. Never release from date alone. No spend, no live changes.",
-        "check_at": "2026-12-19T19:37:52+00:00",
-        "last_recheck": "J6360",
-        "checked_at": "2026-12-18T11:21:53+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6422"
+        "condition": "NOT MET (J6422 recheck, 19 Dec 2026 18:45Z). (1) Per Chief decision jobs/reviews/J5989/CHIEF_DECISION_2026-12-15.md J4659 stays held until unified J5989 proposal (HOS PR 1131) passes independent review, fresh Claude Chief acceptance and a single-row copy proof in the 01:00-06:00Z window. Status: HOS PRs 1127 e6affff0, 1128 744f99f2, 1129 986c2783, 1131 1e0585b7, 1132 84ace13b (Gemini J5998 FIX A-D) all still OPEN, unchanged since 15 Dec; HOS main d4562eb9; no commits to OWB or HOS jobs/reviews J5989/J5926/J4659/J4656 since; no studio thread ruling. J5989 blocked, J5926 STOPPED (next NAS window 2026-12-20T01:00Z). (2) Shared ~/_desk/state/flow/shared/account.jsonl (801 lines, mtime 16 Dec 21:13) line 423 still records HOS:008:P05:13_rods_spread:J2241:t1 posted by J5249 (follow_up J4659); no reversal or generation_failed entry after it. Chief next: rule J4659 close-as-superseded by J5249 variance note, or queue a reviewed posted-charge reversal path once J5926 proof lands. Never release from date alone. No spend, no live changes.",
+        "check_at": "2026-12-20T06:30:00Z",
+        "last_recheck": "J6422",
+        "checked_at": "2026-12-19T18:40:08+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
