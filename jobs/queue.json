@@ -1,5 +1,5 @@
 {
-  "next_id": 6465,
+  "next_id": 6466,
   "jobs": [
     {
       "id": "J0001",
@@ -596983,6 +596983,36 @@
       "due": "2026-12-28T19:00:00Z",
       "kind": "studio",
       "plain": "Reads St Nazaire impressions and CTR by source for 7 days after the N3 thumbnail swap against the 7 days before"
+    },
+    {
+      "id": "J6465",
+      "title": "Field Order History Torpedoes long 54sAav3iMQw: post-swap 7-day read (20-26 Dec PT)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "**Governing Chief ruling:** `jobs/reviews/J6457/CHIEF_RULING.md` (follow-up from `J6459` single-thumbnail swap, pick `J6458` PR #2147, build `J6457` PR #2145).\n\n**Swap baseline (verified in `J6459`):**\n- Video: `54sAav3iMQw` (*Why 15 Torpedoes Couldn't Sink One Japanese Tanker*, FOH `004`)\n- Exact UTC swap time: `2026-12-19T23:31:36Z` (Save clicked `23:31:35.936Z`, confirmed `23:31:36.108Z` = `2026-12-19 15:31:36 PST`)\n- New single custom thumbnail: `T2` (`004_J6457_T2_v01.jpg`, `12 HITS`, US Navy `80-G-468166` Mark 14 torpedo on crane, SHA-256 `e4e091e074d5371ae85bc445444a4569be08a08bc07c5ab0233511e652283c03`, Studio version `v=6b2713da`, Data API maxres ETag `\"1797723098\"`, PSNR `41.13 dB`, no Test & Compare).\n- Unchanged: title, description (2,356 chars), tags (8), chapters, captions (`en-GB` serving), end screen, privacy (`public`), and cut.\n- Pre-swap 7-day baseline (`J5075`, **Sat 12 Dec – Fri 18 Dec 2026 PT**): 61 impressions, 1.6% CTR, 1 view (AVD 2:14, 10.4%) — Suggested 56 / 1.8%, Browse 3 / 0%, Search 2 / 0%, no search terms itemized.\n\n**What to read (Rule 8, read-only, £0):**\n1. Strict **7 completed post-swap Pacific days**: **Sun 20 Dec – Sat 26 Dec 2026 PT** (`2026-12-20..2026-12-26`). Never straddle Sat 19 Dec PT (the swap day). Explicitly state Studio data availability/settlement and confirm no Test & Compare is running. If 26 Dec PT is not yet settled in Studio, park with a typed wait (`jobs.py wait --type input`) rather than judging an incomplete or straddling window.\n2. Compare directly against the 7 completed Pacific days before the swap (**Sat 12 Dec – Fri 18 Dec 2026 PT**, `J5075` baseline above, re-confirming in Studio if helpful).\n3. From FOH Studio CDP 9222 (channel `UCu94mInMFosxu3W0H6jlI6Q`, reuse the existing Studio tab, never play the video) + YouTube Data/Analytics API, record:\n   - impressions and CTR by traffic source (Suggested videos, Browse features, YouTube search, External, Other, plus overall/funnel);\n   - Studio's top 10 YouTube search terms with views (or note hidden/insufficient data);\n   - views, 0:30 retention, and average viewed alongside lagged API totals.\n4. Write the dated read report in `ww2` `02_Video-Projects/004_Why-US-Submarine-Torpedoes-Failed-21-Months/12_Analytics/` and update `status.json` via PR, and post the summary on the studio thread. Read-only, £0, no live Studio edits, never play the public video.\n",
+      "ref": "J6459",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-19T23:33Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-19T23:33Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Wait until Sun 27 Dec 19:00Z (after 20-26 Dec PT complete), then run 7-day post-swap read for 54sAav3iMQw",
+      "due": "2026-12-28T19:00:00Z",
+      "kind": "studio",
+      "plain": "Reads Torpedoes impressions and CTR by source for 7 days after the T2 thumbnail swap against the 7 days before"
     }
   ],
   "focus": [
