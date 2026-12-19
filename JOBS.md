@@ -79,7 +79,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6044 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 P3:08b v05: one guarded zero-credit start still | HOS PR 1138 / J6042 |
 | J6046 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 P3:08b v05: separately scoped guarded still after pre-Create abort | J6045 / OWB PR 2023 / HOS PR 1139 |
 | J6062 | mini | blocked | – | – | review · Field Order History: St Nazaire drop-off read once Studio shows its retention curve |  |
-| J6137 | mini | claimed | claudecode | 2026-12-19T12:00Z | 005 upload · studio · FOH 005: dated reach and referral reassessment on 19 December | J6131,J5235,7765009145 |
+| J6137 | mini | blocked | claudecode | – | 005 upload · studio · FOH 005: dated reach and referral reassessment on 19 December | J6131,J5235,7765009145 |
 | J6160 | mini | blocked | claudecode | – | 011 picture · assembly · HOS 011: prepare isolated J6158-S1 successor offline |  |
 | J6211 | mini | open (after J5436) | – | – | listing · FOH plan part two: put one title formula on the next six films |  |
 | J6212 | any | blocked | – | – | review · FOH plan part two: read the six formula films and report to Ben |  |
