@@ -105,10 +105,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6417 | mini | blocked | claudecode | – | studio · First-day check at 6 h: "Is a Star Really Coming Towards Us?" (v6euXX2omz4) |  |
 | J6418 | mini | blocked | claudecode | – | review · Weekly OWB audit: our YouTube numbers + competitors -> next-video improvements |  |
 | J6421 | mini | blocked | claudecode | – | script · Backlog OWB: this week's dated-event Short (LEARNINGS rule 16 test), script + packaging, park for Chief |  |
-| J6422 | mini | claimed | claudecode | 2026-12-19T20:38Z | review · Verify condition for J4659 |  |
 
 Recently finished:
 
+- J6422 done: Verify condition for J4659 (J4659 condition NOT MET: HOS PRs 1127/1128/1129/1131/1132 OPEN, unchanged since 15 Dec; J5989/J5926 still blocked; account.jsonl line 423 J2241:t1 posted, unreversed. Hold recheck recorded (43bbd67207), next check 2026-12-20T06:30Z. Chief ruling still needed. No spend, no live changes.)
 - J6420 done: Verify condition for J3582 (NOT MET (19 Dec 18:15Z). J5380 kickstart bar missed and folded into the J5436 24 Dec readout; ww2 RULES still pause new Shorts and bar a Shorts restart proposal before that readout; referral gate unmet (J4740/J5049); WW2:009 air empty, held 4/6. J3582 kept blocked, recheck recorded, next check 2026-12-25T12:00Z.)
 - J6419 done: Verify condition for J3579 (J3579 condition not met; wait recorded (last_recheck J6419, next check 25 Dec 15:30Z). FOH Shorts pause stands (no Chief/Ben lift; J5380 kickstart missed, feeds J5436 24 Dec readout); J3823 008 VO still held, lane red until 25 Dec 15:00Z pending Chief ruling.)
 - J6416 done: Verify condition for J2040 (done)
@@ -118,4 +118,3 @@ Recently finished:
 - J6410 done: Verify condition for J3581 (J3581 condition NOT met; hold re-recorded (last_recheck J6410), next check 2026-12-25T12:00Z after the J5436 24 Dec readout. J5380 missed all 4 kickstart tests and per Ben 16 Dec did not restart Shorts; ww2 Rule 1 still 'New Shorts stay paused'; 009 air='' and J4505 still blocked; brief still mismatches v06.)
 - J6409 done: Verify condition for J3578 (done)
 - J6408 done: Verify condition for J3577 (done)
-- J6406 done: Verify condition for J2537 (done)
