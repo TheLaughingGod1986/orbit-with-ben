@@ -477146,20 +477146,32 @@
           "at": "2026-12-19T19:07Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-19T19:08Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Read 54sAav3iMQw impressions, CTR, sources, search terms, AVD, views for Pacific days 12-18 Dec after J5080 reset (11 Dec 19:39Z); note lag; exclude 11 Dec",
+      "remaining_action": "Read 54sAav3iMQw Studio numbers for 12-18 Dec Pacific",
       "due": "2026-12-20T12:00:00Z",
       "kind": "studio",
       "plain": "Checks whether the torpedoes film's new title and thumbnail got it shown and clicked in the week after the change",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-19T19:07Z",
+        "of": 4,
+        "at": "2026-12-19T19:08Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Gather J5080 baseline + reset time",
+          "Read Studio 12-18 Dec Pacific (reach, sources, terms)",
+          "Import + write report, status, test 7 row",
+          "PR and hand back"
+        ]
+      },
+      "taskKeys": [
+        "WW2:004"
+      ]
     },
     {
       "id": "J5076",
