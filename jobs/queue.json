@@ -594838,9 +594838,14 @@
           "at": "2026-12-19T20:55Z",
           "by": "gemini",
           "what": "step 0 of 4 done: Claimed J6435; J6433 Flow PR #2133 ready (maker=claudecode), J6445 v02 VO still pending (J6443 claimed by macbook-2)"
+        },
+        {
+          "at": "2026-12-19T20:58Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Demonstrated moving_video_input & audio_input; watched J6433 s01 & s05 MP4s (4 FPS full 6s + high-res 5/3 FPS), verified SHA256/ffprobe/polish_gate/168px proofs: both s01 (trim 0.00-2.80s, max 3.00s) and s05 (trim 1.00-5.00s, <=4.0s hold) PASS non-maker KEEP"
         }
       ],
-      "remaining_action": "Check J6443-J6445 prerequisites and probe direct video/audio input tools",
+      "remaining_action": "Write non-maker J6433 Flow KEEP review (Part 1 of 2), merge PR #2133 via safe_pr_merge.py, and park J6435 on J6445",
       "due": "2026-12-25T18:00:00Z",
       "kind": "review",
       "required_capabilities": [
@@ -594857,9 +594862,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-19T20:55Z",
+        "at": "2026-12-19T20:58Z",
         "by": "gemini",
         "plan": [
           "Check prerequisites & probe video/audio capabilities",
@@ -594867,7 +594872,7 @@
           "Record non-maker J6433 Flow ruling (and merge PR #2133 if KEEP)",
           "Park J6435 waiting on J6445 v02 VO (no partial assembly unlock) & report"
         ],
-        "note": "Claimed J6435; J6433 Flow PR #2133 ready (maker=claudecode), J6445 v02 VO still pending (J6443 claimed by macbook-2)"
+        "note": "Demonstrated moving_video_input & audio_input; watched J6433 s01 & s05 MP4s (4 FPS full 6s + high-res 5/3 FPS), verified"
       }
     },
     {
