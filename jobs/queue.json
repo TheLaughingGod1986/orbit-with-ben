@@ -1,5 +1,5 @@
 {
-  "next_id": 6453,
+  "next_id": 6454,
   "jobs": [
     {
       "id": "J0001",
@@ -595801,6 +595801,38 @@
       "due": "2026-12-21T18:00:00Z",
       "kind": "chief",
       "plain": "Non-author Chief reviews and locks tightened Quadrantids v03 script before v03 VO"
+    },
+    {
+      "id": "J6453",
+      "title": "Quadrantids dated Short: record locked v03 voice-over and Scribe timing check (after J6452)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Record the locked v03 voice-over for the Quadrantids dated-event Short (2027-01-04) from the Chief-locked v03 script (`02_Video-Projects/_dated_shorts/2027-01-04_quadrantids_SCRIPT_v03.md`, superseding the `J6445` v02 takes rejected in PR `#2138` / `ec6876c293`).\n\nWhy assigned `--for claudecode` (maker separation):\n- Codex is out of usage until 21 Dec 23:05Z; if Codex returns before this job starts, the Chief may hand it back to Codex as primary `vo` worker.\n- Keeping Gemini strictly non-maker of BOTH `J6433` Flow shots (`claudecode`) AND this v03 VO (`claudecode` or `codex`) ensures Gemini (which has demonstrated `audio_input` + `moving_video_input`) can execute the independent non-maker KEEP review `J6435` Part 2 without a maker conflict.\n\nSpoken script & pronunciation locks:\n- Read the exact Chief-locked v03 spoken passage verbatim from `02_Video-Projects/_dated_shorts/2027-01-04_quadrantids_SCRIPT_v03.md` as ONE continuous single line with no `\\n` breaks, looping back to Line 1 (DO NOT change a spoken word).\n- Locks: British `\"Quadrantid\"` (`KWOD-ran-tid`), British `\"kilometres\"`, verbatim `\"January third\"` (never `\"January the third\"`).\n\nTool, route & budget guard:\n- Mac mini only: `/Users/benjaminoats/bin/desk-lock elevenlabs -- python3 04_Audio/tools/vo_take.py --text ... --channel owb --voice-preset legacy` (`eleven_v3`, Ben Orbit Narrator).\n- Run dry-run and check live ElevenLabs `/v1/user/subscription` balance & spend guard first (live balance was `52,899 / 128,179` on 19 Dec 21:25Z after `J6445`); log every take in `scripts/ai_spend.py` and `04_Audio/elevenlabs_ledger.jsonl` immediately.\n- Hard cap: **<= 900 spoken characters TOTAL including retries** (~200–215 chars/take = max 4 takes), `£0` cash beyond existing subscription credits, no top-up or overage. **Stop as soon as a clean take passes every Scribe & `vo_check.py` gate!**\n\nHard Scribe & timing gate (never padded, never spliced, never relabelled, never artificially sped up):\n- Run Scribe (`scribe_v2`) and `vo_check_py312.sh` / `vo_check.py` word timestamps on every take.\n- Total cut runtime: **`16.0–19.0 s`**, loop tail **`<= 0.6 s`**.\n- Answer (`\"Earth...\"`) **MUST start at `<= 13.0 s` AND `>= 70.0%` of total cut runtime**.\n- Never claim to hear pronunciation from Scribe/text alone: if you do not have demonstrated `audio_input`, state honestly that direct audio listening (`KWOD-ran-tid`, British `kilometres`, verbatim `January third`, loop energy) is handed to the independent non-maker KEEP review `J6435` Part 2.\n- If all takes within the 900-char cap miss the timing gate, report honestly and park for Chief (never pad, splice, or speed up).\n\nDeliverables (no media in git; no self-KEEP; no self-merge):\n- Save raw takes, stems, Scribe word-timestamp JSONs, `vo_check` outputs, and verified `SHA256SUMS.txt` on NAS: `/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/_dated_shorts/2027-01-04_quadrantids/02_Voiceover/v03/`.\n- Commit evidence note `02_Video-Projects/_dated_shorts/2027-01-04_quadrantids_VO_v03.md` (+ `04_Audio/elevenlabs_ledger.jsonl` and `05_Analytics/ai_spend/ledger.jsonl` rows) via PR from a clean worktree.\n- On a timing-gate PASS, complete this job (`done`) with the candidate take stem, exact Scribe metrics, NAS SHA-256s, and PR number so `J6435` Part 2 can perform the independent non-maker `audio_input` KEEP review and unlock `J6439` assembly.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J6452",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-19T21:36Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-19T21:36Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "After J6452 locks v03 script, record single-line v03 VO (<=900 chars, £0 cash) on Mini until Scribe passes 16-19 s, Earth <=13.0 s & >=70%, tail <=0.6 s",
+      "due": "2026-12-22T18:00:00Z",
+      "for": "claudecode",
+      "kind": "vo",
+      "plain": "Record locked v03 Quadrantids voice-over (<=900 chars) and pass Scribe 16-19 s / <=13.0 s & >=70% timing gate",
+      "mini_only": true
     }
   ],
   "focus": [
