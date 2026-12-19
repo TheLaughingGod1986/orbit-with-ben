@@ -23,7 +23,7 @@ Ben, 10 Dec 2026: *"Ok let's do some test"*. This came after `05_Analytics/BREAK
 | # | Channel | Film | Air (London) | What changes | Control |
 |---|---|---|---|---|---|
 | 1 | FOH | 018 Stuka `YR4Hbvg5-iw` | Tue 15 Dec 17:00 | Title becomes a curiosity hook. The search phrase moves to description line 1. Thumbnail unchanged. | 006 Mosquito (Sat 12 Dec) keeps its search-led title |
-| 2 | FOH | 014 Dambusters | Sat 19 Dec 17:00 if Ben passes it by Thu 17 Dec; otherwise Sat 2 Jan | Held under the 6/6 search rule; released as a person-led hook film about Barnes Wallis | 004, 005, 015, Mosquito |
+| 2 | FOH | 014 Dambusters | Sat 19 Dec 17:00 if Ben passes it by Thu 17 Dec; otherwise Sat 2 Jan | Held under the 6/6 search rule; released as a person-led hook film about Barnes Wallis | 004, 005, 015 *(Higgins `FY9D-R2ORPo` single-thumbnail swap to D1 `WOODEN BOAT` verified 2026-12-18T10:42:07Z, `J6351`, `ww2-channel` PR #514, no Test & Compare, title unchanged; 015's locked 48 h comparison figures unaffected; post-swap read `J6359`, 19–20 Dec PT)*, Mosquito |
 | 3 | FOH | 010 Hobart's Funnies | Tue 22 Dec 17:00 if Ben passes it by Sun 20 Dec; otherwise Tue 5 Jan | Held under the 6/6 search rule; released as a person-led hook film about Percy Hobart | as above |
 | 4 | HOS | 011 Anesthesia | Thu 17 Dec 18:00 (fallback Thu 24 Dec) | The human story behind the discovery as the title hook, taken from the film's own script | HOS 008 to 010 |
 | 5 | Orbit | SLEEP01 sleep film | Sat 12 Dec 18:00 | Already the sleep-channel format (The Cosmographer, The Sleepy Space Channel) | Orbit's single-question longs |
