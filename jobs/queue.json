@@ -595306,9 +595306,14 @@
           "at": "2026-12-19T21:00Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-19T21:01Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: WW2 009 Pedestal: non-producer watch and listen of first cut v01",
+      "remaining_action": "Checking whether Pedestal research reached 6/6",
       "kind": "review",
       "recheck_of": "J4505",
       "due": "2026-12-06T12:00:00+00:00",
@@ -595324,10 +595329,13 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-19T21:00Z",
+        "at": "2026-12-19T21:01Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J4505 history",
+          "Check ww2 for new Pedestal research",
+          "Record recheck and finish"
+        ]
       }
     },
     {
