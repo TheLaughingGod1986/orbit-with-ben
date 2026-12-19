@@ -1,5 +1,5 @@
 {
-  "next_id": 6457,
+  "next_id": 6460,
   "jobs": [
     {
       "id": "J0001",
@@ -596209,6 +596209,96 @@
       "due": "2026-12-20T07:45:00Z",
       "kind": "studio",
       "plain": "Putting the new, clearer thumbnail on the Dambusters film in YouTube Studio"
+    },
+    {
+      "id": "J6457",
+      "title": "Field Order History St Nazaire and Torpedoes longs: build clearer thumbnails in the WOODEN BOAT layout",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "**Chief ruling:** `jobs/reviews/<this job>/CHIEF_RULING.md`. Ben, 19 Dec 2026, 22:4x London, after the Dambusters fix: *\"Can we do the same for St Nazaire and Torpedoes\"*.\n\n**House layout = the live WOODEN BOAT thumbnail** (Higgins `FY9D-R2ORPo`, +31 views on 19 Dec after its swap): a full-width solid black band across the top, about 19% of the height, with centred bold words, the key word yellow and the rest white; one real photo filling the rest with the object as large as possible; normal bright grade; no arrow. Rule 2 and Rule 5 (ww2 `studio/RULES.md`): US federal public domain or expired UK Crown copyright only, from each film's own `03_Picture/ARCHIVE_PROVENANCE.md`; no Bundesarchiv, agency or private photos (this is why the famous photos of Campbeltown wedged on the dock gate are out); upscale at most 2.35x; clear of the duration badge (bottom right).\n\n**St Nazaire `aW1cF9DPcY8` (live `4 TONS`, a soft side-on 1936 photo of USS Buchanan from a 740 px scan; about 1 click in 99 showings, 9-18 Dec):**\n- **N1:** the same ship (NH 98510, USS Buchanan, which became HMS Campbeltown) from the largest US federal scan you can find (NHHC or NARA; search at most 20 minutes and 3 candidates). Crop tight on the bow and forward funnels so the ship fills the frame; text `4 TONS`. If no scan allows the crop within 2.35x, say so in BUILD.md and skip N1.\n- **N2:** LoC `fsa.8e00843` (sailors inspecting depth charges aboard Wickes-class destroyers, 1940, Buchanan behind; 3510x4481, already in the film's provenance). Crop on the depth charges so they read at 168 px; text `4 TONS`. Campbeltown's charge was 24 Mark VII depth charges, about 4.25 tons of amatol (film narration), so the words now match the picture. Keep the photo's caption limit: nothing on it says it is the raid.\n\n**Torpedoes `54sAav3iMQw` (live `12 HITS` in the boxed top-left style; 61 showings and 1.6% on 12-18 Dec):**\n- **T1:** the same `80-G-468712` submarine photo (C12) in the house layout with `12 HITS`, cropped tighter so the boat and its bow wave fill more of the frame.\n- **T2:** the film's cleared Mark 14 torpedo photo (C24, the torpedo on a crane) in the house layout with `12 HITS`.\n\n**Save and record:** save on the NAS in each film's `08_Thumbs/<this job id>_v01/`. Run `00_Brand/Channel-Setup/tools/thumb_preview.py long <file> --out <sheet> --score` on each. Make ONE 168x94 sheet: the live St Nazaire, N1, N2 (14:47 badge); the live Torpedoes, T1, T2 (21:36 badge); then the live `WOODEN BOAT`, `6-G DIVE` and `NO GUNS` for comparison. Commit the sheet, the 168 px previews and `BUILD.md` (sha256s, sources, crop boxes, scores) to orbit-with-ben `jobs/reviews/<this job>/`. £0. No Studio change. Never touch the live files. Run after the Dambusters thumbnail jobs J6454-J6456.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 50,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-19T22:49Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-19T22:49Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Build N1/N2 (St Nazaire) and T1/T2 (Torpedoes) in the WOODEN BOAT layout, plus one 168 px comparison sheet",
+      "due": "2026-12-20T12:00:00Z",
+      "kind": "thumb",
+      "plain": "Building clearer thumbnails for the St Nazaire and Torpedoes films, in the style of the Higgins Boat one"
+    },
+    {
+      "id": "J6458",
+      "title": "Field Order History St Nazaire and Torpedoes longs: pick the new thumbnails at 168 px",
+      "needs": "cloud",
+      "repo": "ww2",
+      "body": "Chief claude (non-producer) picks from the 168 px sheet that J6457 commits, one per film: KEEP N1, N2 or the live one for St Nazaire, and T1, T2 or the live one for Torpedoes, or FIX with exact changes. Checks: does the object read at 168x94? Are the words true for the picture? Is it Rule 2 and Rule 5? Is it at least as clear as WOODEN BOAT? Keep the live one only if nothing beats it. Write `jobs/reviews/<this job>/REVIEW.md`, then release the swap.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J6457",
+      "eta_min": 15,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-19T22:49Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-19T22:49Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Pick one new thumbnail per film from the 168 px sheet and release the swap",
+      "due": "2026-12-20T15:30:00Z",
+      "kind": "review",
+      "plain": "Choosing the clearest new thumbnails for the St Nazaire and Torpedoes films at phone size"
+    },
+    {
+      "id": "J6459",
+      "title": "Field Order History St Nazaire and Torpedoes longs: swap the live thumbnails to the picked designs (single swaps, no tests)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "**Chief ruling:** `jobs/reviews/J6457/CHIEF_RULING.md`. For each film J6458 picked a new design for (skip a film where it kept the live one; stop on FIX):\n1. On the FOH Studio browser, reload the video first (lesson 8). If the title, description or thumbnail differs from the records, someone edited it by hand: keep it and park for the Chief. Confirm no Test & Compare is set.\n2. Upload the picked file as the single custom thumbnail. Make no Test & Compare. Change nothing else.\n3. Read back through Studio and the Data API (maxres compared to the picked file).\n4. Record the exact UTC swap time in each film's ww2-channel `status.json`, in a line beside its comparison row in orbit-with-ben `05_Analytics/tests/BREAKOUT_TESTS_2026-12.md` (its 48 h figures stay locked), and on the studio thread.\n5. Queue one post-swap read per film (`--type date --release-at-time`) 7 completed Pacific days after the swap, because both get under 15 showings a day: impressions and CTR by source, against the 7 days before.\n£0. Never play the public videos.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J6458",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-19T22:49Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-19T22:49Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Swap the St Nazaire and Torpedoes thumbnails to the picked designs in Studio, read back, and queue 7-day reads",
+      "due": "2026-12-20T19:00:00Z",
+      "kind": "studio",
+      "plain": "Putting the new, clearer thumbnails on the St Nazaire and Torpedoes films in YouTube Studio"
     }
   ],
   "focus": [
