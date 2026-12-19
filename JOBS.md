@@ -101,10 +101,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6402 | mini | blocked | claudecode | – | studio · FOH 006 Mosquito (9YeKm3e2xto): Studio read of 19-20 Dec Pacific after the J6348 thumbnail + description fix (Rule 8 restart) |  |
 | J6405 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6407 | any | blocked | – | – | review · Field Order History Mosquito long 9YeKm3e2xto: re-read retention once the Suggested views are in, and propose a trim if the opening cliff holds |  |
-| J6412 | mini | claimed | claudecode | 2026-12-19T15:31Z | review · Verify condition for J6381 |  |
 
 Recently finished:
 
+- J6412 done: Verify condition for J6381 (done)
 - J6411 done: Verify condition for J6044 (done)
 - J6410 done: Verify condition for J3581 (J3581 condition NOT met; hold re-recorded (last_recheck J6410), next check 2026-12-25T12:00Z after the J5436 24 Dec readout. J5380 missed all 4 kickstart tests and per Ben 16 Dec did not restart Shorts; ww2 Rule 1 still 'New Shorts stay paused'; 009 air='' and J4505 still blocked; brief still mismatches v06.)
 - J6409 done: Verify condition for J3578 (done)
@@ -114,4 +114,3 @@ Recently finished:
 - J6403 done: Verify condition for J6232 (done)
 - J6401 done: Verify condition for J6381 (done)
 - J6400 done: Verify condition for J3481 (done)
-- J6399 done: Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker (25 OWB + 10 HOS longs, 109 OWB + 46 HOS Shorts (fae5975cee); CTR hits vs 4%: OWB 4/25 (h8HGfyShEHI 5.2, 6bbbvfCx6zY 4.8, Js6EQJ8qDi8 4.8, -jmMROGoZCM 4.7); HOS 7/10 (wwcjcFfC-5M 16.0, wiyfRnsTfTY 10.5, uAomPaOBrM8 8.3, VbPubYd6Fbs 7.9, _C92tIJCk8A 6.0, YqCWYlv_LCY 5.3, ETynHpIYLeY 5.1). Omitted: OWB McBNig_XScA (published 18 Dec, past range end), HOS OhdDVA9kWBk (0 views). board_publish ran.)
