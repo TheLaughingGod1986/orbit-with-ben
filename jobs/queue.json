@@ -593177,9 +593177,14 @@
           "at": "2026-12-19T17:15Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-19T17:15Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for Ben confirmation at the Mini and fresh-session acceptance evidence for the Codex allow-list (PR #490)",
+      "remaining_action": "Checking Codex config, rules and PR490",
       "kind": "review",
       "recheck_of": "J2040",
       "due": "2026-12-19T18:14:50+00:00",
@@ -593197,8 +593202,11 @@
         "of": 3,
         "at": "2026-12-19T17:15Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check Codex config and rules",
+          "Check PR490 and Ben confirmation",
+          "Record hold and finish"
+        ]
       }
     }
   ],
