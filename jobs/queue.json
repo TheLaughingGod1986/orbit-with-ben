@@ -490102,9 +490102,14 @@
           "at": "2026-12-19T17:10Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-19T17:11Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "After 19 Dec 17:10Z, read seven-day source impressions/search terms, US top-50 title rank, retention, audience and test availability; apply J6013 carry-forward.",
+      "remaining_action": "Read Studio traffic sources for 12-18 Dec Pacific",
       "due": "2026-12-15T12:00:00Z",
       "kind": "studio",
       "taskKeys": [
@@ -490112,11 +490117,15 @@
       ],
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-19T17:10Z",
+        "of": 4,
+        "at": "2026-12-19T17:11Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Studio 7-day read 12-18 Dec PT",
+          "search terms",
+          "build read JSON + PR",
+          "import (after detail.json has window)"
+        ]
       }
     },
     {
