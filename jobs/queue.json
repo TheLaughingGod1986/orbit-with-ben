@@ -594521,13 +594521,13 @@
       "stage": "",
       "after": "J6430",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-19T20:16Z",
-      "eta": "2026-12-19T20:46Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-19T19:51Z",
-      "result": "",
+      "result": "Acting Chief (gemini, non-author of J6421 script) lock review complete. Merged PR #2129 (e8eef2ff7f, 2027-01-04_quadrantids_FACTS_v01.md) and PR #2131 (ea38fd94dc, 2027-01-04_quadrantids_SCRIPT_LOCK_v01.md) via safe_pr_merge.py (green checks, 0 personal matches). LOCKED: (1) 46 spoken words unchanged (0 spoken FIXes; pronunciation KWOD-ran-tid British, verbatim 'January third', British 'kilometres'; hard Scribe gate: cut 16.0-19.0 s, tail <=0.6 s, answer start <=13.0 s AND >=70%, never padded); (2) publish slot Thu 31 Dec 2026 11:30 London (Tue 29 Dec fallback only if taken; Ben watch due Tue 29 Dec); (3) all 4 non-VO flags resolved in build lock: J6430 Flag #1 description scope wording (UK/W-C Europe/N America), J6430 Flag #2 real NASA SDO Sun plate in s04 (no flat disc, no waiver), J6431 s03b real moving NASA/ESA bridge between s03 and s04 (no back-to-back code graphics), J6430 Flag #3 complete credits + honest AI disclosure line + containsSyntheticMedia=true. Tightened J6433 due to 24 Dec 12:00Z and queued unbroken pipeline: J6434 (VO, after J6432, due 22 Dec, <=1200 chars), J6435 (non-maker audio+video KEEP review of J6433+J6434, after J6433, due 25 Dec), J6439 (v01 assembly+packaging, after J6435, due 27 Dec), J6440 (non-maker QA+watch staging, after J6439, due 28 Dec), J6441 (Ben UAT watch, after J6440, due Tue 29 Dec), J6442 (Private upload+Thu 31 Dec schedule+Buffer+7 Jan readout, after J6441, due 30 Dec). Cancelled unchained J6436-J6438. No footage/VO KEEP or YouTube change; £0 spend; nothing for Ben yet.",
       "history": [
         {
           "at": "2026-12-19T19:51Z",
@@ -594558,6 +594558,11 @@
           "at": "2026-12-19T20:16Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-19T20:16Z",
+          "by": "gemini",
+          "what": "done: Acting Chief (gemini, non-author of J6421 script) lock review complete. Merged PR #2129 (e8eef2ff7f, 2027-01-04_quadrantids_FACTS_v01.md) and PR #2131 (ea38fd94dc, 2027-01-04_quadrantids_SCRIPT_LOCK_v01.md) via safe_pr_merge.py (green checks, 0 personal matches). LOCKED: (1) 46 spoken words unchanged (0 spoken FIXes; pronunciation KWOD-ran-tid British, verbatim 'January third', British 'kilometres'; hard Scribe gate: cut 16.0-19.0 s, tail <=0.6 s, answer start <=13.0 s AND >=70%, never padded); (2) publish slot Thu 31 Dec 2026 11:30 London (Tue 29 Dec fallback only if taken; Ben watch due Tue 29 Dec); (3) all 4 non-VO flags resolved in build lock: J6430 Flag #1 description scope wording (UK/W-C Europe/N America), J6430 Flag #2 real NASA SDO Sun plate in s04 (no flat disc, no waiver), J6431 s03b real moving NASA/ESA bridge between s03 and s04 (no back-to-back code graphics), J6430 Flag #3 complete credits + honest AI disclosure line + containsSyntheticMedia=true. Tightened J6433 due to 24 Dec 12:00Z and queued unbroken pipeline: J6434 (VO, after J6432, due 22 Dec, <=1200 chars), J6435 (non-maker audio+video KEEP review of J6433+J6434, after J6433, due 25 Dec), J6439 (v01 assembly+packaging, after J6435, due 27 Dec), J6440 (non-maker QA+watch staging, after J6439, due 28 Dec), J6441 (Ben UAT watch, after J6440, due Tue 29 Dec), J6442 (Private upload+Thu 31 Dec schedule+Buffer+7 Jan readout, after J6441, due 30 Dec). Cancelled unchained J6436-J6438. No footage/VO KEEP or YouTube change; £0 spend; nothing for Ben yet."
         }
       ],
       "remaining_action": "Lock the Quadrantids Short's words after the facts check, then queue its voice-over, build, review, watch and upload",
@@ -594579,7 +594584,8 @@
         "by": "gemini",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "ea38fd94dc"
     },
     {
       "id": "J6433",
