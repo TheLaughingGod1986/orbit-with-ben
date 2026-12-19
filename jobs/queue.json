@@ -591329,13 +591329,13 @@
       "stage": "thumbs",
       "after": "J6389",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-19T22:50Z",
-      "eta": "2026-12-19T23:20Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-19T00:48Z",
-      "result": "",
+      "result": "Waiting for: HOS PR #1220 at 280c1be3 has a failing release-contract check: unchanged HOS 011 PACKAGE_MANIFEST schedule.past (run 50550621087). HOS 013 package passes. Resolve the HOS 011 schedule record in its authorized work, rerun all PR checks, then elected Chief safely merges PR #1220. Thumbnail KEEP complete; HOS asset PR #1218 already merged as 01fbfcb2. Do not rebuild thumbnails or waive the contract.",
       "history": [
         {
           "at": "2026-12-19T00:48Z",
@@ -591416,9 +591416,19 @@
           "at": "2026-12-19T22:57Z",
           "by": "codex",
           "what": "step 2 of 3 done: Review KEEP and HOS asset PR 1218 merged. Completed records committed at 280c1be3 in HOS PR 1220; CI contract fails on unchanged HOS 011 schedule.past, while HOS 013 passes. Final records merge remains incomplete."
+        },
+        {
+          "at": "2026-12-19T22:57Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: HOS PR #1220 at 280c1be3 has a failing release-contract check: unchanged HOS 011 PACKAGE_MANIFEST schedule.past (run 50550621087). HOS 013 package passes. Resolve the HOS 011 schedule record in its authorized work, rerun all PR checks, then elected Chief safely merges PR #1220. Thumbnail KEEP complete; HOS asset PR #1218 already merged as 01fbfcb2. Do not rebuild thumbnails or waive the contract."
+        },
+        {
+          "at": "2026-12-19T22:57Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-20T01:00:00Z"
         }
       ],
-      "remaining_action": "Merge the Darwin review and package records after the unrelated surgery schedule check is fixed",
+      "remaining_action": "Merge the approved Darwin thumbnail records once the repository package check is green",
       "due": "2026-12-23T18:00:00Z",
       "kind": "review",
       "plain": "Checking the Darwin film's new thumbnails at phone size before they're used",
@@ -591446,7 +591456,12 @@
       "for": "codex",
       "taskKeys": [
         "HOS:013"
-      ]
+      ],
+      "hold": {
+        "type": "test",
+        "condition": "HOS PR #1220 at 280c1be3 has a failing release-contract check: unchanged HOS 011 PACKAGE_MANIFEST schedule.past (run 50550621087). HOS 013 package passes. Resolve the HOS 011 schedule record in its authorized work, rerun all PR checks, then elected Chief safely merges PR #1220. Thumbnail KEEP complete; HOS asset PR #1218 already merged as 01fbfcb2. Do not rebuild thumbnails or waive the contract.",
+        "check_at": "2026-12-20T01:00:00Z"
+      }
     },
     {
       "id": "J6391",
