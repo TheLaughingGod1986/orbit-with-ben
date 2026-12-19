@@ -101,7 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6407 | any | blocked | – | – | review · Field Order History Mosquito long 9YeKm3e2xto: re-read retention once the Suggested views are in, and propose a trim if the opening cliff holds |  |
 | J6413 | mini | blocked | claudecode | – | review · Verify condition for J6160 |  |
 | J6414 | mini | open | – | – | review · `gemini-argon` · Retention autopsy (7d): "De Havilland Mosquito: Why It Was Made of Wood" (9YeKm3e2xto) |  |
-| J6417 | mini | blocked | claudecode | – | studio · First-day check at 6 h: "Is a Star Really Coming Towards Us?" (v6euXX2omz4) |  |
+| J6417 | mini | open | – | – | studio · First-day check at 6 h: "Is a Star Really Coming Towards Us?" (v6euXX2omz4) |  |
 | J6418 | mini | blocked | claudecode | – | review · Weekly OWB audit: our YouTube numbers + competitors -> next-video improvements |  |
 | J6421 | mini | blocked | claudecode | – | script · Backlog OWB: this week's dated-event Short (LEARNINGS rule 16 test), script + packaging, park for Chief |  |
 | J6423 | mini | blocked | claudecode | – | review · Weekly HOS audit: our YouTube numbers + competitors -> next-video improvements |  |
