@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6440 | mini | open (after J6439) | – | – | qa · Quadrantids dated Short: independent non-maker review of v01 cut and packaging |  |
 | J6441 | ben | open (after J6440) | – | – | review · Quadrantids dated Short: Ben UAT watch by Tue 29 Dec |  |
 | J6442 | mini | open (after J6441) | – | – | studio · Quadrantids dated Short: upload Private and schedule for Thu 31 Dec 11:30 London |  |
-| J6450 | any | claimed | claudecode | 2026-12-19T23:38Z | for claudecode · script · Quadrantids dated Short: draft tightened v03 script (27-28 pre / 8-9 post) calibrated on v02 pauses |  |
+| J6450 | any | blocked | claudecode | – | for claudecode · script · Quadrantids dated Short: draft tightened v03 script (27-28 pre / 8-9 post) calibrated on v02 pauses |  |
 | J6452 | mini | open (after J6450) | – | – | chief · Quadrantids dated Short: non-author Chief lock of v03 script split (after J6450) |  |
 | J6453 | mini | open (after J6452) | – | – | for claudecode · vo · Quadrantids dated Short: record locked v03 voice-over and Scribe timing check (after J6452) |  |
 
