@@ -332271,6 +332271,11 @@
           "at": "2026-12-19T18:01Z",
           "by": "relay",
           "what": "condition verification queued: J6419"
+        },
+        {
+          "at": "2026-12-19T18:03Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-25T15:30:00Z"
         }
       ],
       "remaining_action": "Wait for J4101 to resume Shorts and for 008's 6/6 clearance and v02 VO (J3823); then cut [S13]-[S14], assemble the vertical Short, put on Ben watch",
@@ -332279,12 +332284,11 @@
       "plain": "Build the first Operation Mincemeat Short about the fake bills, theatre stubs and worn ID card planted in Major Martin's pockets",
       "hold": {
         "type": "input",
-        "condition": "Not lifted (J5811, 13 Dec 18:45Z). Both still unmet: (1) J4101 is now done (10 Dec 19:47Z) with verdict 'channel-level problem'; its REVIEW.md keeps the pause on new FOH Shorts until the J5380 strategy review (19 Dec, if Mosquito and Stuka miss) and says restarting Shorts is not recommended before that review. No Chief/Ben decision resumes FOH Shorts (J4095 pause stands). (2) Film 008 narration J3823 is still held, now on a red lane (The Movie Recap 227k long, 12 Dec; red until 19 Dec 17:00Z; next recheck 19 Dec 17:05Z); no v02 VO and no air date. The Short can't be built before the long's VO exists. Recheck after the J3823 recheck and the J5380 review.",
-        "check_at": "2026-12-19T19:01:58+00:00",
-        "last_recheck": "J5811",
-        "checked_at": "2026-12-13T18:44:05+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6419"
+        "condition": "Not lifted (J6419, 19 Dec 18:05Z). Both still unmet: (1) No Chief/Ben decision resumes FOH Shorts (Ben 29 Nov 'no more shorts'; J4095 pause stands). J5380 done 19 Dec 07:32Z: kickstart bar missed on all 4 tests; per Ben 16 Dec no separate strategy, numbers feed the J5436 24 Dec breakout readout (J5436 still blocked). (2) Film 008 narration J3823 still held (J6415, 19 Dec 17:08Z): lane red on the literal rule until 25 Dec 15:00Z (OmarTube 106k Arabic Mincemeat long, 18 Dec), pending a Chief ruling; no v02 VO, no air date. The Short can't be built before the long's VO exists. Recheck after the J3823 recheck (25 Dec 15:05Z) and the J5436 readout.",
+        "check_at": "2026-12-25T15:30:00Z",
+        "last_recheck": "J6419",
+        "checked_at": "2026-12-19T18:03:21+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
