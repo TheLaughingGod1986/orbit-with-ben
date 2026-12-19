@@ -594833,9 +594833,14 @@
           "at": "2026-12-19T20:54Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-19T20:55Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J6435; J6433 Flow PR #2133 ready (maker=claudecode), J6445 v02 VO still pending (J6443 claimed by macbook-2)"
         }
       ],
-      "remaining_action": "Wait for J6445 v02 VO (after J6434 REJECT -> J6443 -> J6444); then watch J6433 s01/s05 MP4s & listen to v02 VO for non-maker KEEP/FIX before J6439",
+      "remaining_action": "Check J6443-J6445 prerequisites and probe direct video/audio input tools",
       "due": "2026-12-25T18:00:00Z",
       "kind": "review",
       "required_capabilities": [
@@ -594853,11 +594858,16 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-19T20:54Z",
+        "of": 4,
+        "at": "2026-12-19T20:55Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check prerequisites & probe video/audio capabilities",
+          "Watch J6433 s01/s05 moving MP4s & verify NAS gates",
+          "Record non-maker J6433 Flow ruling (and merge PR #2133 if KEEP)",
+          "Park J6435 waiting on J6445 v02 VO (no partial assembly unlock) & report"
+        ],
+        "note": "Claimed J6435; J6433 Flow PR #2133 ready (maker=claudecode), J6445 v02 VO still pending (J6443 claimed by macbook-2)"
       }
     },
     {
