@@ -90,7 +90,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6269 | mini | blocked | gemini | – | 014 upload · studio · Field Order History analytics read -wX7mzNM4DY 48h |  |
 | J6302 | mini | blocked | gemini | – | studio · Read back thumbnail tests T060 and T061 on Jupiter (-jmMROGoZCM) and Andromeda (ojk-dfOpAmw) (14-day) |  |
 | J6319 | mini | open (after J6318) | – | – | 013 edit · for macbook-2 · review · HOS 013: independent review of cut v02 before Ben's watch |  |
-| J6348 | mini | blocked | – | – | studio · Field Order History Mosquito long 9YeKm3e2xto: swap to the colour NO GUNS thumbnail and name the plane in description line 1 (after its 7-day window) |  |
+| J6348 | mini | open | – | – | studio · Field Order History Mosquito long 9YeKm3e2xto: swap to the colour NO GUNS thumbnail and name the plane in description line 1 (after its 7-day window) |  |
 | J6355 | mini | blocked | gemini | – | studio · Orbit Saturn rings long 55AEQwvs36g: 7-day post-trim readback (J6346) |  |
 | J6356 | mini | blocked | gemini | – | studio · History of Science Periodic Table long AL_-qlWko_g: 7-day post-trim readback (J6347) |  |
 | J6358 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
