@@ -98,7 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6405 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6407 | any | blocked | – | – | review · Field Order History Mosquito long 9YeKm3e2xto: re-read retention once the Suggested views are in, and propose a trim if the opening cliff holds |  |
 | J6433 | mini | open (after J6432) | – | – | video · Quadrantids dated Short: generate native 9:16 Flow Veo 3.1 - Lite shots for GAP A (s01) and GAP C (s05) |  |
-| J6434 | mini | open (after J6432) | – | – | vo · Quadrantids dated Short: record locked v01 voice-over and Scribe timing check |  |
+| J6434 | mini | claimed | gemini | 2026-12-19T21:03Z | vo · Quadrantids dated Short: record locked v01 voice-over and Scribe timing check |  |
 | J6435 | mini | open (after J6433) | – | – | review · Quadrantids dated Short: non-maker KEEP review of J6433 Flow shots (s01, s05) and J6434 VO take |  |
 | J6439 | mini | open (after J6435) | – | – | assembly · Quadrantids dated Short: assemble v01 cut (9:16), graphics, music, SFX and packaging |  |
 | J6440 | mini | open (after J6439) | – | – | qa · Quadrantids dated Short: independent non-maker review of v01 cut and packaging |  |

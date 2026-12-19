@@ -594634,10 +594634,10 @@
       "stage": "",
       "after": "J6432",
       "eta_min": 45,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-19T20:18Z",
+      "eta": "2026-12-19T21:03Z",
       "created_by": "gemini",
       "created_at": "2026-12-19T20:13Z",
       "result": "",
@@ -594646,13 +594646,26 @@
           "at": "2026-12-19T20:13Z",
           "by": "gemini",
           "what": "added"
+        },
+        {
+          "at": "2026-12-19T20:18Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Record locked 46-word VO via vo_take.py (<=1,200 chars, Scribe answer start <=13.0 s & >=70%), save stems/hashes on NAS and open VO_v01 PR",
       "due": "2026-12-22T18:00:00Z",
       "kind": "vo",
       "plain": "Record the locked 46-word voice-over for the Quadrantids Short and verify KWOD-ran-tid and <=13.0 s answer start",
-      "mini_only": true
+      "mini_only": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-19T20:18Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6435",
