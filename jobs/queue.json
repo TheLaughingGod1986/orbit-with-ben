@@ -1,5 +1,5 @@
 {
-  "next_id": 6446,
+  "next_id": 6447,
   "jobs": [
     {
       "id": "J0001",
@@ -422159,6 +422159,11 @@
           "at": "2026-12-16T21:11Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-19T21:00:00Z"
+        },
+        {
+          "at": "2026-12-19T21:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J6446"
         }
       ],
       "remaining_action": "WW2 009 Pedestal: non-producer watch and listen of first cut v01",
@@ -422171,10 +422176,11 @@
       "hold": {
         "type": "input",
         "condition": "Not met (J6193, 16 Dec 21:15Z): Pedestal still 4/6 under the 3 Dec 19:55 Chief correction ('siege of malta' failed search intent; 'operation pedestal' 11,121/mo, competition 60). No ww2 commit touching 009/Pedestal/Malta since 13 Dec 21:00Z (lane checks 15 Dec: Stuka, Hobart's Funnies only), no new score job in the queue, no thread mention. Release this QA only when a fresh research pass puts Pedestal at 6/6 and the Chief re-dates it.",
-        "check_at": "2026-12-19T21:00:00Z",
+        "check_at": "2026-12-19T22:00:01+00:00",
         "last_recheck": "J6193",
         "checked_at": "2026-12-16T21:11:35+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6446"
       }
     },
     {
@@ -595261,6 +595267,37 @@
       "kind": "vo",
       "plain": "Record locked v02 Quadrantids voice-over (<=900 chars) and pass Scribe 16-19 s / <=13.0 s & >=70% timing gate",
       "mini_only": true
+    },
+    {
+      "id": "J6446",
+      "title": "Verify condition for J4505",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4505: Not met (J6193, 16 Dec 21:15Z): Pedestal still 4/6 under the 3 Dec 19:55 Chief correction ('siege of malta' failed search intent; 'operation pedestal' 11,121/mo, competition 60). No ww2 commit touching 009/Pedestal/Malta since 13 Dec 21:00Z (lane checks 15 Dec: Stuka, Hobart's Funnies only), no new score job in the queue, no thread mention. Release this QA only when a fresh research pass puts Pedestal at 6/6 and the Chief re-dates it.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4505 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-19T21:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-19T21:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: WW2 009 Pedestal: non-producer watch and listen of first cut v01",
+      "kind": "review",
+      "recheck_of": "J4505",
+      "due": "2026-12-06T12:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
