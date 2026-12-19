@@ -321988,6 +321988,11 @@
           "at": "2026-12-19T07:18Z",
           "by": "relay",
           "what": "condition verification queued: J6400"
+        },
+        {
+          "at": "2026-12-19T07:19Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-19T13:20:00Z"
         }
       ],
       "remaining_action": "Recheck floating dry docks search demand at the next weekly research before script lock or voice-over",
@@ -321997,12 +322002,11 @@
       "cloud_only": true,
       "hold": {
         "type": "input",
-        "condition": "UNVERIFIED 17 Dec 07:20Z (J6250, claudecode on Mini): still no vidIQ tool on the Mini (claude mcp list: no MCP servers; ~/.codex/config.toml has no mcp entry; ~/.gemini/settings.json mcpServers=None; none in this Claude session), so the exact-phrase demand re-read could not run; Data API cannot proxy estimatedMonthlySearch. Last proven reading stays J5412 (10 Dec, PR #1868): floating dry dock, floating dry dock ww2 and ulithi each <750 estimated monthly searches, below the 10000 requirement; markets unknown. Needs a vidIQ-capable worker (J5412 was Codex). Keep WW2 007 undated and production held. All original claims fixes, viewer review and script-lock gates remain.",
-        "check_at": "2026-12-19T08:18:10+00:00",
-        "last_recheck": "J6250",
-        "checked_at": "2026-12-17T07:16:35+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6400"
+        "condition": "UNVERIFIED 19 Dec 07:19Z (J6400, claudecode on Mini): still no vidIQ tool on the Mini (claude mcp list: no MCP servers; ~/.codex/config.toml and ~/.gemini/settings.json have no vidIQ/MCP entry; none in this Claude session), so the exact-phrase demand re-read could not run; Data API cannot proxy estimatedMonthlySearch. Last proven reading stays J5412 (10 Dec, PR #1868): floating dry dock, floating dry dock ww2 and ulithi each <750 estimated monthly searches, below the 10000 requirement; markets unknown. Needs a vidIQ-capable worker (J5412 was Codex). Keep WW2 007 undated and production held. All original claims fixes, viewer review and script-lock gates remain.",
+        "check_at": "2026-12-19T13:20:00Z",
+        "last_recheck": "J6400",
+        "checked_at": "2026-12-19T07:19:31+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
