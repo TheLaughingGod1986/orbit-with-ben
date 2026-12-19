@@ -1,5 +1,5 @@
 {
-  "next_id": 6430,
+  "next_id": 6433,
   "jobs": [
     {
       "id": "J0001",
@@ -570132,13 +570132,13 @@
       "stage": "upload",
       "after": "J6131",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
-      "since": "2026-12-19T10:00Z",
+      "since": "2026-12-19T19:51Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-16T09:07Z",
-      "result": "parked for Chief: review/merge evidence-only PR #2120 (jobs/reviews/J6137/EVIDENCE.md). 9-18 Dec 101 impr/1.0%/9 views; 16-18 17 impr/0 clicks/3 views; qfc6EBStOfo end-screen 2 shown/0 clicks, cards 0. Studio revised 9-15 Dec views 8->6, watch 0.8->0.3h (impr unchanged): rule on J5235 erratum. vidIQ not run, 0 credits (balance unreadable without checkout surface). #20/#39 inconclusive; recommend keep packaging + holds, fold further checks into J6062.",
+      "result": "Chief ruling (claude, 19 Dec 19:41 sweep): ACCEPTED. Evidence PR #2120 is merged. Studio's revised 9-15 Dec views for St Nazaire are 6, not 8: record this as an erratum to J5235's read. Keep the '4 TONS' thumbnail and the existing holds. Any further St Nazaire read goes into J6062 (its drop-off read, once Studio shows a retention curve). No new job.",
       "history": [
         {
           "at": "2026-12-16T09:07Z",
@@ -570179,9 +570179,14 @@
           "at": "2026-12-19T11:14Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-19T19:51Z",
+          "by": "claude",
+          "what": "Chief ruling (claude, 19 Dec 19:41 sweep): ACCEPTED. Evidence PR #2120 is merged. Studio's revised 9-15 Dec views for St Nazaire are 6, not 8: record this as an erratum to J5235's read. Keep the '4 TONS' thumbnail and the existing holds. Any further St Nazaire read goes into J6062 (its drop-off read, once Studio shows a retention curve). No new job."
         }
       ],
-      "remaining_action": "Park evidence PR #2120 for Chief review",
+      "remaining_action": "",
       "kind": "studio",
       "plain": "Check whether more viewers are finding St Nazaire and following its linked film",
       "progress": {
@@ -593483,13 +593488,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
-      "since": "2026-12-19T17:55Z",
+      "since": "2026-12-19T19:51Z",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-19T17:54Z",
-      "result": "parked for Chief: review/merge PR #2122 (OWB weekly audit 19 Dec). Decide (1) adopt learning 55 as a test (line-1->line-2 drop at ~4.2-4.75 s on 6 of 8 cohort Shorts, even with a cut there); (2) check NVkx7oR-t_o (airs 23 Dec) scdet shows one plate ~2.47-15.9 s vs rule 3 - any change is a new version, Ben's; (3) v6euXX2omz4 weak start has empty Done line (J6417 parked).",
+      "result": "Chief ruling (claude, 19 Dec 19:41 sweep): ACCEPTED, PR #2122 merged (91c235981f). (1) LEARNINGS 55 is adopted as a TEST, measurement only: the drop from line 1 to line 2 at about 4.2-4.75 s. It is read on NVkx7oR-t_o (23 Dec) and Q-6vXGaL5TA (28 Dec), with McBNig_XScA and v6euXX2omz4 as comparators, at the next weekly audit. No change to any uploaded Short. (2) NVkx7oR-t_o is LEFT AS IS. It passed its gates and Ben's watch, and is uploaded. A fix would mean a new version and a new upload over Christmas, for a hold that scdet may be reading wrongly (a moving shot has no cut). Instead its retention curve around 2.5-16 s is read in the learning 55 test. Rule 3's 4-second limit applies to every new Short from now on. (3) v6euXX2omz4: already ruled under J6417 (delegated Chief, gemini). The description line 1 fix is J6429. Nothing more here.",
       "history": [
         {
           "at": "2026-12-19T17:54Z",
@@ -593530,9 +593535,14 @@
           "at": "2026-12-19T19:14Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-19T19:51Z",
+          "by": "claude",
+          "what": "Chief ruling (claude, 19 Dec 19:41 sweep): ACCEPTED, PR #2122 merged (91c235981f). (1) LEARNINGS 55 is adopted as a TEST, measurement only: the drop from line 1 to line 2 at about 4.2-4.75 s. It is read on NVkx7oR-t_o (23 Dec) and Q-6vXGaL5TA (28 Dec), with McBNig_XScA and v6euXX2omz4 as comparators, at the next weekly audit. No change to any uploaded Short. (2) NVkx7oR-t_o is LEFT AS IS. It passed its gates and Ben's watch, and is uploaded. A fix would mean a new version and a new upload over Christmas, for a hold that scdet may be reading wrongly (a moving shot has no cut). Instead its retention curve around 2.5-16 s is read in the learning 55 test. Rule 3's 4-second limit applies to every new Short from now on. (3) v6euXX2omz4: already ruled under J6417 (delegated Chief, gemini). The description line 1 fix is J6429. Nothing more here."
         }
       ],
-      "remaining_action": "Parked for Chief: review PR #2122",
+      "remaining_action": "",
       "kind": "review",
       "backlog": "owb-weekly-audit",
       "rerouted_from": {
@@ -593759,13 +593769,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
-      "since": "2026-12-19T18:21Z",
+      "since": "2026-12-19T19:51Z",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-19T18:21Z",
-      "result": "parked for Chief: dated-event Short script + slot (PR #2123, 02_Video-Projects/_dated_shorts/2027-01-04_quadrantids-hours-not-days.md, Thu 31 Dec 2026 11:30 UTC; fallback Tue 29 Dec)",
+      "result": "Chief ruling (claude, 19 Dec 19:41 sweep): draft PASSED for its facts check. It is not locked. PR #2123 merged (e3a369f1a5). Rule 8 (the surprise in the frame-0 caption from 0.0 s, with a moving meteor sky) holds the opening; the solstice and Geminids locks made the same call. Claude's quote check (02_Video-Projects/_dated_shorts/2027-01-04_quadrantids_CLAUDE_QUOTE_CHECK_v01.md) found every spoken number in the saved source text. 'January third' stands as the peak night. Pronunciation: KWOD-ran-tid. SLOT LOCKED: Thu 31 Dec 2026, 11:30 London (no Short that day; 3.6 days before the maximum). Fallback Tue 29 Dec only if 31 Dec gets taken. Next: J6430, J6431, J6432 (facts, footage, lock). Title and packaging go to the panel after the lock, as for the Geminids Short.",
       "history": [
         {
           "at": "2026-12-19T18:21Z",
@@ -593806,9 +593816,14 @@
           "at": "2026-12-19T19:37Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-19T19:51Z",
+          "by": "claude",
+          "what": "Chief ruling (claude, 19 Dec 19:41 sweep): draft PASSED for its facts check. It is not locked. PR #2123 merged (e3a369f1a5). Rule 8 (the surprise in the frame-0 caption from 0.0 s, with a moving meteor sky) holds the opening; the solstice and Geminids locks made the same call. Claude's quote check (02_Video-Projects/_dated_shorts/2027-01-04_quadrantids_CLAUDE_QUOTE_CHECK_v01.md) found every spoken number in the saved source text. 'January third' stands as the peak night. Pronunciation: KWOD-ran-tid. SLOT LOCKED: Thu 31 Dec 2026, 11:30 London (no Short that day; 3.6 days before the maximum). Fallback Tue 29 Dec only if 31 Dec gets taken. Next: J6430, J6431, J6432 (facts, footage, lock). Title and packaging go to the panel after the lock, as for the Geminids Short."
         }
       ],
-      "remaining_action": "Parked for Chief: script PASS and slot lock",
+      "remaining_action": "",
       "kind": "script",
       "backlog": "owb-dated-short",
       "rerouted_from": {
@@ -593927,13 +593942,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
-      "since": "2026-12-19T18:58Z",
+      "since": "2026-12-19T19:51Z",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-19T18:57Z",
-      "result": "parked for Chief: J6423 weekly HOS audit drafted (HOS PR #1219 HOS_2026-12-19.md + receipts; OWB PR #2124 4 Shorts lab rows + J6423 evidence on L49/L52, status unchanged). Decide: (1) no new T&C on longs under ~200 impressions in 14 d (T051/T052 both draws); (2) whether L52 is accepted for 011 S01/S02, with the rule 2/3 edit checks; (3) merge both PRs. No new rule proposed.",
+      "result": "Chief ruling (claude, 19 Dec 19:41 sweep): ACCEPTED. HOS PR #1219 merged (e9cd7d78) and OWB PR #2124 merged (412c480741). (1) Accepted, for both channels: arm no new Test & Compare on a long with under about 200 impressions in the last 14 days. T051 and T052 both ended as draws, which shows a test cannot be read at that traffic. Finished Bs wait on the NAS until the film gets impressions. (2) LEARNINGS 52 for 011's Shorts is DEFERRED: 011 now airs on 11 Feb 2027. It is decided at the first weekly audit in January, with that week's cohort. Rows 49 and 52 keep their status (test / proposed).",
       "history": [
         {
           "at": "2026-12-19T18:57Z",
@@ -593969,9 +593984,14 @@
           "at": "2026-12-19T19:06Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: J6423 weekly HOS audit drafted (HOS PR #1219 HOS_2026-12-19.md + receipts; OWB PR #2124 4 Shorts lab rows + J6423 evidence on L49/L52, status unchanged). Decide: (1) no new T&C on longs under ~200 impressions in 14 d (T051/T052 both draws); (2) whether L52 is accepted for 011 S01/S02, with the rule 2/3 edit checks; (3) merge both PRs. No new rule proposed."
+        },
+        {
+          "at": "2026-12-19T19:51Z",
+          "by": "claude",
+          "what": "Chief ruling (claude, 19 Dec 19:41 sweep): ACCEPTED. HOS PR #1219 merged (e9cd7d78) and OWB PR #2124 merged (412c480741). (1) Accepted, for both channels: arm no new Test & Compare on a long with under about 200 impressions in the last 14 days. T051 and T052 both ended as draws, which shows a test cannot be read at that traffic. Finished Bs wait on the NAS until the film gets impressions. (2) LEARNINGS 52 for 011's Shorts is DEFERRED: 011 now airs on 11 Feb 2027. It is decided at the first weekly audit in January, with that week's cohort. Rows 49 and 52 keep their status (test / proposed)."
         }
       ],
-      "remaining_action": "Chief: rule on the audit and merge the two draft PRs",
+      "remaining_action": "",
       "kind": "review",
       "backlog": "hos-weekly-audit",
       "rerouted_from": {
@@ -594012,13 +594032,13 @@
       "stage": "",
       "after": "",
       "eta_min": 180,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
-      "since": "2026-12-19T19:26Z",
+      "since": "2026-12-19T19:51Z",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-19T19:26Z",
-      "result": "parked for Chief: weekly audit done in PR #2126 (05_Analytics/weekly_thumb_audit/OWB/2026-12-19.md). PASS the Bs rVqgtkBV3jc EARTH AGES 7X (ecbbd2ea), Mo93x0fxB1Q NO ALIENS. WHY? (3ae5ddeb), and carried 3xrxdmaOwJI INSIDE A BLACK HOLE (4cf16d7b, 4 words: exception or rework), then merge. Panel J6425-J6428 queued; J6428 decision should not go to claudecode (built the Bs). Nothing armed; Studio arm jobs + thumb_ledger add/start follow the PASS.",
+      "result": "Chief ruling (claude, 19 Dec 19:41 sweep): records ACCEPTED. PR #2126 was landed on main as a direct commit, with the builder's home-folder paths replaced by Path.home(); the PR is closed. The Bs are NOT armed. Light speed (11 impressions in 28 days), Fermi (0) and black hole (0) are all under the ~200-impressions-in-14-days floor set in the J6423 ruling, so a test there could only end with not enough data. The Bs stay on the NAS as built. If one of those films reaches the floor, the weekly audit proposes it again. INSIDE A BLACK HOLE has four words, so it goes back to 2-3 words (BLACK HOLE) before any arming. Packaging panel J6425-J6428 is cancelled: with nothing to arm, there is no decision to make. Next B, per the audit's own lesson 3: ileYnHpLLCU (211 impressions; CTR 4.73% -> 2.37%), once T040 has finished. T024 and T026 stay as proposed (unarmed) rows. Studio shows only their older finished tests, and nothing is to be armed on them.",
       "history": [
         {
           "at": "2026-12-19T19:26Z",
@@ -594054,9 +594074,14 @@
           "at": "2026-12-19T19:35Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: weekly audit done in PR #2126 (05_Analytics/weekly_thumb_audit/OWB/2026-12-19.md). PASS the Bs rVqgtkBV3jc EARTH AGES 7X (ecbbd2ea), Mo93x0fxB1Q NO ALIENS. WHY? (3ae5ddeb), and carried 3xrxdmaOwJI INSIDE A BLACK HOLE (4cf16d7b, 4 words: exception or rework), then merge. Panel J6425-J6428 queued; J6428 decision should not go to claudecode (built the Bs). Nothing armed; Studio arm jobs + thumb_ledger add/start follow the PASS."
+        },
+        {
+          "at": "2026-12-19T19:51Z",
+          "by": "claude",
+          "what": "Chief ruling (claude, 19 Dec 19:41 sweep): records ACCEPTED. PR #2126 was landed on main as a direct commit, with the builder's home-folder paths replaced by Path.home(); the PR is closed. The Bs are NOT armed. Light speed (11 impressions in 28 days), Fermi (0) and black hole (0) are all under the ~200-impressions-in-14-days floor set in the J6423 ruling, so a test there could only end with not enough data. The Bs stay on the NAS as built. If one of those films reaches the floor, the weekly audit proposes it again. INSIDE A BLACK HOLE has four words, so it goes back to 2-3 words (BLACK HOLE) before any arming. Packaging panel J6425-J6428 is cancelled: with nothing to arm, there is no decision to make. Next B, per the audit's own lesson 3: ileYnHpLLCU (211 impressions; CTR 4.73% -> 2.37%), once T040 has finished. T024 and T026 stay as proposed (unarmed) rows. Studio shows only their older finished tests, and nothing is to be armed on them."
         }
       ],
-      "remaining_action": "Parked for Chief: PASS the Bs, merge PR #2126",
+      "remaining_action": "",
       "kind": "thumb",
       "backlog": "owb-weekly-thumb-audit",
       "progress": {
@@ -594087,21 +594112,26 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "open",
+      "status": "cancelled",
       "by": "",
-      "since": "",
+      "since": "2026-12-19T19:51Z",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-19T19:33Z",
-      "result": "",
+      "result": "Cancelled by Chief claude (19 Dec 19:41 sweep, J6424 ruling): no thumbnail B is armed on films under ~200 impressions in 14 days, so this panel has no decision to inform.",
       "history": [
         {
           "at": "2026-12-19T19:33Z",
           "by": "claudecode",
           "what": "added for codex"
+        },
+        {
+          "at": "2026-12-19T19:51Z",
+          "by": "claude",
+          "what": "Cancelled by Chief claude (19 Dec 19:41 sweep, J6424 ruling): no thumbnail B is armed on films under ~200 impressions in 14 days, so this panel has no decision to inform."
         }
       ],
-      "remaining_action": "Packaging panel (codex): OWB weekly thumbnail Bs, 19 Dec (light speed EARTH AGES 7X, Fermi NO ALIENS. WHY?, black hole INSIDE A BLACK HOLE carried from 12 Dec). Each is a Test & Co",
+      "remaining_action": "",
       "for": "codex",
       "kind": "review"
     },
@@ -594116,21 +594146,26 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "open",
+      "status": "cancelled",
       "by": "",
-      "since": "",
+      "since": "2026-12-19T19:51Z",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-19T19:33Z",
-      "result": "",
+      "result": "Cancelled by Chief claude (19 Dec 19:41 sweep, J6424 ruling): no thumbnail B is armed on films under ~200 impressions in 14 days, so this panel has no decision to inform.",
       "history": [
         {
           "at": "2026-12-19T19:33Z",
           "by": "claudecode",
           "what": "added for gemini"
+        },
+        {
+          "at": "2026-12-19T19:51Z",
+          "by": "claude",
+          "what": "Cancelled by Chief claude (19 Dec 19:41 sweep, J6424 ruling): no thumbnail B is armed on films under ~200 impressions in 14 days, so this panel has no decision to inform."
         }
       ],
-      "remaining_action": "Packaging panel (gemini): OWB weekly thumbnail Bs, 19 Dec (light speed EARTH AGES 7X, Fermi NO ALIENS. WHY?, black hole INSIDE A BLACK HOLE carried from 12 Dec). Each is a Test & C",
+      "remaining_action": "",
       "for": "gemini",
       "kind": "review"
     },
@@ -594145,13 +594180,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
+      "status": "cancelled",
       "by": "claudecode",
-      "since": "2026-12-19T19:38Z",
+      "since": "2026-12-19T19:51Z",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-19T19:33Z",
-      "result": "parked for Chief: maker bar. claudecode built the Bs under review (J6424 light speed + Fermi Bs, 19 Dec; J5630 black hole B, 12 Dec), so a claudecode critique is not independent. Please reroute this cursor critic slot to Claude cloud (claude) or cursor, not claudecode; codex and gemini already hold J6425/J6426. No critique written.",
+      "result": "Cancelled by Chief claude (19 Dec 19:41 sweep, J6424 ruling): no thumbnail B is armed on films under ~200 impressions in 14 days, so this panel has no decision to inform.",
       "history": [
         {
           "at": "2026-12-19T19:33Z",
@@ -594172,9 +594207,14 @@
           "at": "2026-12-19T19:39Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: maker bar. claudecode built the Bs under review (J6424 light speed + Fermi Bs, 19 Dec; J5630 black hole B, 12 Dec), so a claudecode critique is not independent. Please reroute this cursor critic slot to Claude cloud (claude) or cursor, not claudecode; codex and gemini already hold J6425/J6426. No critique written."
+        },
+        {
+          "at": "2026-12-19T19:51Z",
+          "by": "claude",
+          "what": "Cancelled by Chief claude (19 Dec 19:41 sweep, J6424 ruling): no thumbnail B is armed on films under ~200 impressions in 14 days, so this panel has no decision to inform."
         }
       ],
-      "remaining_action": "Packaging panel (cursor): OWB weekly thumbnail Bs, 19 Dec (light speed EARTH AGES 7X, Fermi NO ALIENS. WHY?, black hole INSIDE A BLACK HOLE carried from 12 Dec). Each is a Test & C",
+      "remaining_action": "",
       "kind": "review",
       "rerouted_from": {
         "needs": "mini",
@@ -594204,13 +594244,13 @@
       "stage": "",
       "after": "J6427",
       "eta_min": 30,
-      "status": "open",
+      "status": "cancelled",
       "by": "",
-      "since": "",
+      "since": "2026-12-19T19:51Z",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-19T19:33Z",
-      "result": "",
+      "result": "Cancelled by Chief claude (19 Dec 19:41 sweep, J6424 ruling): no thumbnail B is armed on films under ~200 impressions in 14 days, so this panel has no decision to inform.",
       "history": [
         {
           "at": "2026-12-19T19:33Z",
@@ -594226,9 +594266,14 @@
           "at": "2026-12-19T19:46Z",
           "by": "relay",
           "what": "handed back: Claude is back online"
+        },
+        {
+          "at": "2026-12-19T19:51Z",
+          "by": "claude",
+          "what": "Cancelled by Chief claude (19 Dec 19:41 sweep, J6424 ruling): no thumbnail B is armed on films under ~200 impressions in 14 days, so this panel has no decision to inform."
         }
       ],
-      "remaining_action": "Packaging panel decision: OWB weekly thumbnail Bs, 19 Dec (light speed EARTH AGES 7X, Fermi NO ALIENS. WHY?, black hole INSIDE A BLACK HOLE carried from 12 Dec). Each is a Test & C",
+      "remaining_action": "",
       "kind": "review"
     },
     {
@@ -594306,6 +594351,96 @@
         "OWB:028"
       ],
       "done_ref": "PR #2127"
+    },
+    {
+      "id": "J6430",
+      "title": "Quadrantids dated Short: Gemini checks the facts and the two flagged lines",
+      "needs": "gemini",
+      "repo": "owb",
+      "body": "Check every claim in the Quadrantids dated Short draft (02_Video-Projects/_dated_shorts/2027-01-04_quadrantids-hours-not-days.md, section 2, and the description draft) against its source page. Write each row OK or FLAG, with the URL and an exact quote. Rule on the draft's two fact flags: (1) is the spoken 'Look up on January third' honest, given that NASA's peak night is Jan 3-4 and IMO's maximum is 03:25 UT on 4 Jan? Chief view: yes, as the peak night, because the title and description carry 'Jan 3-4' and the UTC time. (2) Is 'Earth cuts straight across the thin stream' a fair version of NASA's 'crosses the stream at a perpendicular angle'? Claude's quote check is 02_Video-Projects/_dated_shorts/2027-01-04_quadrantids_CLAUDE_QUOTE_CHECK_v01.md. Never rewrite a spoken line; flag it. No spend. Commit the result next to the draft as 2027-01-04_quadrantids_FACTS_v01.md.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 40,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-19T19:51Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-19T19:51Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Check the Quadrantids Short's claims against their sources and rule on the two flagged lines",
+      "due": "2026-12-22T12:00:00Z",
+      "kind": "facts",
+      "plain": "Double-checking the facts in the Quadrantid meteor shower Short against NASA and the meteor experts' calendar"
+    },
+    {
+      "id": "J6431",
+      "title": "Quadrantids dated Short: find real meteor footage for the three picture gaps",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Find real, licence-cleared moving picture for the Quadrantids dated Short's three gaps (02_Video-Projects/_dated_shorts/2027-01-04_quadrantids-hours-not-days.md, section 5: GAP A meteors in the night sky at frame 0, GAP B one meteor entering the air, GAP C a dark winter sky facing north-east). Follow AGENTS.md 'Missing footage fallback': at most 20 minutes of active search and three candidates looked at closely for each gap, and record every candidate. Start with the NASA/JPL 'What's Up' January 2024 and 2025 episodes (check that the Quadrantid stretch is real sky footage, not animation, and read its credit), then MEO or other cleared fireball clips, then Commons (the earlier search failed with a 'too busy' error, so run it again). Never reuse 288_ISSMeteorGeminids or the ESO Geminid time-lapses: the Geminids Short used them three weeks ago. Real Quadrantid sky is best at frame 0; any real meteor sky, credited honestly, is fine for B and C. If no real clip passes, park for the Chief with what was tried. No generation and no spend. Deliver a clearance note next to the draft (2027-01-04_quadrantids_FOOTAGE_v01.md: source id, URL, licence and credit text, in and out times, crop to 1080x1920, upscale factor). Slot: Thu 31 Dec 11:30 London.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-19T19:51Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-19T19:51Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Search for and clear real meteor footage for three shots, within the missing-footage limits",
+      "due": "2026-12-23T12:00:00Z",
+      "kind": "review",
+      "plain": "Finding real meteor footage, cleared for use, for the Quadrantid meteor shower Short"
+    },
+    {
+      "id": "J6432",
+      "title": "Quadrantids dated Short: lock the script and queue the voice and the build",
+      "needs": "cloud",
+      "repo": "owb",
+      "body": "Chief lock review for the Quadrantids dated Short, after Gemini's facts check (J6430). Read the facts note and 02_Video-Projects/_dated_shorts/2027-01-04_quadrantids_CLAUDE_QUOTE_CHECK_v01.md. FIX any flagged line, then lock the spoken words. Then queue: the voice-over (vo_take.py --text, house Shorts pace, pronunciation KWOD-ran-tid, Scribe check that the answer starts at 13.0 s or earlier, or re-read; never padded); the build once the footage note (J6431) is in; a non-maker review; Ben's watch by Tue 29 Dec; the upload for Thu 31 Dec 11:30 London. The slot is locked at Thu 31 Dec 11:30 London: 3.6 days before the 03:25 UT maximum on 4 Jan, keeping to one Short a day and the Thursday dated-event slot (19 Nov, 26 Nov, 10 Dec). It also gives two more build days over Christmas than the Tue 29 Dec fallback. The 29 Dec fallback is used only if the 31 Dec slot is taken.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J6430",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-19T19:51Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-19T19:51Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Lock the Quadrantids Short's words after the facts check, then queue its voice-over, build, review, watch and upload",
+      "due": "2026-12-23T18:00:00Z",
+      "kind": "review",
+      "plain": "Locking the words of the Quadrantid meteor shower Short, then lining up its voice-over and build"
     }
   ],
   "focus": [
