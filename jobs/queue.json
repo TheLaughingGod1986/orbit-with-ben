@@ -591635,19 +591635,32 @@
           "at": "2026-12-19T20:28Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-19T20:29Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "031 Short 4 global_auroras v05: replace soft S08 (FIX from J6392)",
+      "remaining_action": "Inspecting J6392/J6382 QA notes, v04 builder, and 031 4K assets",
       "for": "gemini",
       "kind": "assembly",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-19T20:28Z",
+        "of": 5,
+        "at": "2026-12-19T20:29Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect v04 reviews and assets",
+          "Select sharp S08 shot",
+          "Build v05 Short in new folder",
+          "Run 7 gates and S08 crop",
+          "Push PR and park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "OWB:031"
+      ]
     },
     {
       "id": "J6394",
