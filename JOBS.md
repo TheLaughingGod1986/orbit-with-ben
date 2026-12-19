@@ -104,6 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6442 | mini | open (after J6441) | – | – | studio · Quadrantids dated Short: upload Private and schedule for Thu 31 Dec 11:30 London |  |
 | J6458 | mini | claimed | claudecode | 2026-12-19T23:34Z | review · Field Order History St Nazaire and Torpedoes longs: pick the new thumbnails at 168 px |  |
 | J6459 | mini | open (after J6458) | – | – | studio · Field Order History St Nazaire and Torpedoes longs: swap the live thumbnails to the picked designs (single swaps, no tests) |  |
+| J6463 | mini | open | – | – | thumb · Field Order History St Nazaire long: build the N3 thumbnail (USS Buchanan bow crop) picked in J6458 |  |
 
 Recently finished:
 

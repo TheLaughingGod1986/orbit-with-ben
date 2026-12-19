@@ -1,5 +1,5 @@
 {
-  "next_id": 6463,
+  "next_id": 6464,
   "jobs": [
     {
       "id": "J0001",
@@ -596828,6 +596828,36 @@
           "Update queue and post studio thread report"
         ]
       }
+    },
+    {
+      "id": "J6463",
+      "title": "Field Order History St Nazaire long: build the N3 thumbnail (USS Buchanan bow crop) picked in J6458",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "**Review:** orbit-with-ben PR #2147, `jobs/reviews/J6458/REVIEW.md` (J6458 picked T2 for Torpedoes and returned FIX for St Nazaire).\n\nBuild **N3** for St Nazaire `aW1cF9DPcY8`. Run J6457's `jobs/reviews/J6457/build.py` recipe unchanged (grade, full-width dark band, Arial Bold 104 px, `4 TONS` with yellow `4`) on the same source, LoC `fsa.8e00843` (`03_Picture/archive/a16b_loc_fsa_8e00843_wickes_transfer.jpg`, SHA-256 `f54b2f43b4ac1c35dde111ad28c3219444299da1f7d6c29a8736b0f3a4be53c4`), with crop box **(1000, 1450, 3510, 2595)**: USS Buchanan (DD-131, later HMS Campbeltown) and DD-134 bows, a 0.51x downscale. The mock at that box is `jobs/reviews/J6458/N3_mock_168.jpg`.\n\nSave it on the NAS in the St Nazaire film's `08_Thumbs/<this job>_v01/` folder, named like J6457's files with `N3`, and record its SHA-256. Checks: source hash matches; at 168x94 with the 14:47 badge, the `131` and the bows sit clear of the badge (if not, shift the box left by up to 200 px, same size, and record the box); near-black at or under 30%. Commit the 168 px preview and a short BUILD.md (box, hashes, checks, verbatim `thumb_preview.py long --score` output) to orbit-with-ben `jobs/reviews/<this job>/`.\n\nIf the checks pass, N3 is the St Nazaire pick (J6458): J6459 swaps it. If a check fails, block for the Chief with the reason. £0. No Studio change in this job. Never touch the live files or the J6457 files.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-19T23:22Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-19T23:22Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Build the N3 St Nazaire thumbnail from the exact crop in the review and save it with its checks",
+      "due": "2026-12-20T15:30:00Z",
+      "kind": "thumb",
+      "plain": "Making the new St Nazaire thumbnail from a sharper crop of the real ship"
     }
   ],
   "focus": [
