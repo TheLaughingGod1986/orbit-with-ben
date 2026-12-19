@@ -590415,6 +590415,11 @@
           "at": "2026-12-19T01:05Z",
           "by": "relay",
           "what": "condition verification queued: J6397"
+        },
+        {
+          "at": "2026-12-19T01:08Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-19T07:10:00Z"
         }
       ],
       "remaining_action": "After oASsmqZfWU4 is public on 27 Dec 18:00Z, upload Ben-OK'd 033 Short 4 v04 Private scheduled 2027-01-18T11:30:00Z, set Related -> oASsmqZfWU4, and record in UPLOADS.json",
@@ -590457,10 +590462,12 @@
       ],
       "escalated_at": "2026-12-18T22:07Z",
       "hold": {
-        "type": "dependency",
-        "condition": "J6391 v05 built and gated (title card = the long's live title after J6375).",
-        "check_at": "2026-12-19T02:05:14+00:00",
-        "recheck_task": "J6397"
+        "type": "input",
+        "condition": "J6391 condition MET (J6397, 19 Dec 01:10Z): v05 on NAS 10_Shorts/033_short04_miranda_cliff_v05.mp4 sha256 ddd9ae38...7b98, render .done=0, gates open/sfx/music/polish/picture_qa all rc 0, card = live title. Still before upload: Chief merges PR #2118 (v05 manifest+SRT, 2027-01-18T11:30Z) and rules the v04->v05 card swap on Ben's OK'd cut; then Chief: jobs.py reopen J6384 (upload v05 Private 2027-01-18T11:30:00Z, Related oASsmqZfWU4).",
+        "check_at": "2026-12-19T07:10:00Z",
+        "last_recheck": "J6397",
+        "checked_at": "2026-12-19T01:08:21+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
