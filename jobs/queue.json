@@ -595385,14 +595385,26 @@
           "at": "2026-12-19T21:37Z",
           "by": "gemini",
           "what": "reopened: Acting Chief (gemini) ruling recorded: REJECT all 4 v02 VO takes (no KEEP/waiver/speed-up), merged records/spend-ledger PR #2138 (ec6876c293), and queued maker-separated v03 chain J6450->J6452->J6453. Reopening solely to claim and close J6445."
+        },
+        {
+          "at": "2026-12-19T21:37Z",
+          "by": "gemini",
+          "what": "rerouted to gemini: Reassigning solely to close J6445 after Acting Chief ruling and v03 handoff (J6450->J6452->J6453)"
         }
       ],
       "remaining_action": "Chief to choose: v03 post-answer trim, t02 ruling, or a new VO budget",
       "due": "2026-12-22T18:00:00Z",
-      "for": "claudecode",
+      "for": "gemini",
       "kind": "vo",
       "plain": "Record locked v02 Quadrantids voice-over (<=900 chars) and pass Scribe 16-19 s / <=13.0 s & >=70% timing gate",
-      "mini_only": true
+      "mini_only": true,
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "open",
+        "by": ""
+      }
     },
     {
       "id": "J6446",
