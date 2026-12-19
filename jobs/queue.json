@@ -1,5 +1,5 @@
 {
-  "next_id": 6402,
+  "next_id": 6403,
   "jobs": [
     {
       "id": "J0001",
@@ -591931,6 +591931,35 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J6402",
+      "title": "FOH 006 Mosquito (9YeKm3e2xto): Studio read of 19-20 Dec Pacific after the J6348 thumbnail + description fix (Rule 8 restart)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "**Why:** J6348 (Chief ruling `jobs/reviews/J6348/CHIEF_RULING.md`) changed Mosquito's packaging on 19 Dec 2026 after its 7-day control window closed: thumbnail A -> C (NO GUNS) at 08:09:37Z and description line 1 now names the plane at 08:09:34Z (records: ww2 PR #515, `11_Upload-Package/J6348_DESC_THUMB_READBACK.json`). Rule 8's clock restarts from the change.\n\n**Do not start before 2026-12-21T17:10Z.**\n\n**Steps:**\n1. Studio read (FOH Studio = CDP 9222, reuse the existing tab) of **19–20 Dec Pacific** for `9YeKm3e2xto`. The change landed 9 minutes into 19 Dec Pacific (08:00Z), so both days are post-change. Reuse the `~/_desk/J5226b` / `~/_desk/J5226` scripts (date-ranged Advanced-mode read).\n   - impressions by traffic source, CTR and views;\n   - the top 10 search terms.\n2. Import and record as for J5226: a PR, with a row note in ww2 `studio/LEARNINGS.md` row 26.\n3. **Result:** if strangers' CTR is still under 2% at about 1,000 post-change impressions or at 48 h, Rule 8 calls for the next single fix that day. Park that call for the Chief with the numbers; don't change the listing in this job.\n\n**Never:** change the title, thumbnail or description, start a Test & Compare, or play the public video.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-19T08:12Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-19T08:12Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "FOH 006 Mosquito (9YeKm3e2xto): Studio read of 19-20 Dec Pacific after the J6348 thumbnail + description fix (Rule 8 restart)",
+      "kind": "studio",
+      "plain": "Check whether Mosquito's new thumbnail and description lifted clicks over 19-20 Dec"
     }
   ],
   "focus": [
