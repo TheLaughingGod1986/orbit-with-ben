@@ -103,6 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6413 | mini | blocked | claudecode | – | review · Verify condition for J6160 |  |
 | J6414 | mini | open | – | – | review · `gemini-argon` · Retention autopsy (7d): "De Havilland Mosquito: Why It Was Made of Wood" (9YeKm3e2xto) |  |
 | J6417 | mini | blocked | claudecode | – | studio · First-day check at 6 h: "Is a Star Really Coming Towards Us?" (v6euXX2omz4) |  |
+| J6418 | any | open | – | – | review · Weekly OWB audit: our YouTube numbers + competitors -> next-video improvements |  |
 
 Recently finished:
 
