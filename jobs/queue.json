@@ -590174,6 +590174,11 @@
           "at": "2026-12-19T00:55Z",
           "by": "relay",
           "what": "condition verification queued: J6395"
+        },
+        {
+          "at": "2026-12-19T01:21Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-19T07:30:00Z"
         }
       ],
       "remaining_action": "Wait for J6382 independent claudecode review and non-gemini elected Chief (claude after 00:41Z) Short PASS/FIX ruling on PR #2110",
@@ -590198,10 +590203,12 @@
         "OWB:031"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "J6392 non-producer QA verdict recorded.",
-        "check_at": "2026-12-19T01:55:15+00:00",
-        "recheck_task": "J6395"
+        "type": "input",
+        "condition": "MET 01:24Z (J6395): J6392 non-producer QA verdict recorded = FIX (S08 19.40-22.08 s soft 2.00x upscale; 7/7 gates rc=0 on sha 11acc687; review PR #2117 open). v04 cannot get Short PASS; FIX job J6393 (v05) is open. Chief: merge review PR #2117, then close J6381 as superseded by J6393 (python3 scripts/jobs.py done J6381 --agent <chief> --note \"v04 FIX per J6392; v05 in J6393\" --git) or reopen it. PR #2110 (v04) stays unmerged. Nothing uploaded.",
+        "check_at": "2026-12-19T07:30:00Z",
+        "last_recheck": "J6395",
+        "checked_at": "2026-12-19T01:21:46+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-18T21:26Z"
     },
