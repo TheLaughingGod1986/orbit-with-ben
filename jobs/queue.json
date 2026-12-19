@@ -1,5 +1,5 @@
 {
-  "next_id": 6419,
+  "next_id": 6421,
   "jobs": [
     {
       "id": "J0001",
@@ -332266,6 +332266,11 @@
           "at": "2026-12-13T18:44Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-19T18:00:00Z"
+        },
+        {
+          "at": "2026-12-19T18:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J6419"
         }
       ],
       "remaining_action": "Wait for J4101 to resume Shorts and for 008's 6/6 clearance and v02 VO (J3823); then cut [S13]-[S14], assemble the vertical Short, put on Ben watch",
@@ -332275,10 +332280,11 @@
       "hold": {
         "type": "input",
         "condition": "Not lifted (J5811, 13 Dec 18:45Z). Both still unmet: (1) J4101 is now done (10 Dec 19:47Z) with verdict 'channel-level problem'; its REVIEW.md keeps the pause on new FOH Shorts until the J5380 strategy review (19 Dec, if Mosquito and Stuka miss) and says restarting Shorts is not recommended before that review. No Chief/Ben decision resumes FOH Shorts (J4095 pause stands). (2) Film 008 narration J3823 is still held, now on a red lane (The Movie Recap 227k long, 12 Dec; red until 19 Dec 17:00Z; next recheck 19 Dec 17:05Z); no v02 VO and no air date. The Short can't be built before the long's VO exists. Recheck after the J3823 recheck and the J5380 review.",
-        "check_at": "2026-12-19T18:00:00Z",
+        "check_at": "2026-12-19T19:01:58+00:00",
         "last_recheck": "J5811",
         "checked_at": "2026-12-13T18:44:05+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6419"
       }
     },
     {
@@ -332600,6 +332606,11 @@
           "at": "2026-12-10T23:12Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-19T18:00:00Z"
+        },
+        {
+          "at": "2026-12-19T18:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J6420"
         }
       ],
       "remaining_action": "Wait for the channel Shorts verdict, referral gate clearance and an approved Operation Pedestal air date before building its reserve Short",
@@ -332609,10 +332620,11 @@
       "hold": {
         "type": "input",
         "condition": "J5426 verified 10 Dec 2026 23:15Z: NOT MET. J4101 is now DONE (Claude, 10 Dec 19:47Z) and its verdict keeps the pause: \"The pause on new Shorts stays until then\" (jobs/reviews/J4101/REVIEW.md), meaning until the J5380 strategy review on 19 Dec if Mosquito and Stuka miss. ww2 studio/RULES.md Rule 1 still reads \"New Shorts stay paused\". Referral gate still unmet: J4740 and J5049 closed both pilot Shorts as failed bridges (0 long referrals against the 10+ in 7 days bar). WW2:009 status.json air is still empty and the film is held at 4/6 (J4621). Restart needs all three: a J5380 or Chief ruling that lifts the Shorts pause, the referral gate cleared, and parent 009 at 6/6 with a newly confirmed air date. Existing Ben watch gates still apply.",
-        "check_at": "2026-12-19T18:00:00Z",
+        "check_at": "2026-12-19T19:01:58+00:00",
         "last_recheck": "J5426",
         "checked_at": "2026-12-10T23:12:03+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6420"
       }
     },
     {
@@ -593427,6 +593439,68 @@
         "OWB:031",
         "OWB:034"
       ]
+    },
+    {
+      "id": "J6419",
+      "title": "Verify condition for J3579",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3579: Not lifted (J5811, 13 Dec 18:45Z). Both still unmet: (1) J4101 is now done (10 Dec 19:47Z) with verdict 'channel-level problem'; its REVIEW.md keeps the pause on new FOH Shorts until the J5380 strategy review (19 Dec, if Mosquito and Stuka miss) and says restarting Shorts is not recommended before that review. No Chief/Ben decision resumes FOH Shorts (J4095 pause stands). (2) Film 008 narration J3823 is still held, now on a red lane (The Movie Recap 227k long, 12 Dec; red until 19 Dec 17:00Z; next recheck 19 Dec 17:05Z); no v02 VO and no air date. The Short can't be built before the long's VO exists. Recheck after the J3823 recheck and the J5380 review.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3579 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-19T18:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-19T18:01Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for J4101 to resume Shorts and for 008's 6/6 clearance and v02 VO (J3823); then cut [S13]-[S14], assemble the vertical Short, put on Ben watch",
+      "kind": "review",
+      "recheck_of": "J3579",
+      "due": "2026-12-07T18:00:00+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6420",
+      "title": "Verify condition for J3582",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3582: J5426 verified 10 Dec 2026 23:15Z: NOT MET. J4101 is now DONE (Claude, 10 Dec 19:47Z) and its verdict keeps the pause: \"The pause on new Shorts stays until then\" (jobs/reviews/J4101/REVIEW.md), meaning until the J5380 strategy review on 19 Dec if Mosquito and Stuka miss. ww2 studio/RULES.md Rule 1 still reads \"New Shorts stay paused\". Referral gate still unmet: J4740 and J5049 closed both pilot Shorts as failed bridges (0 long referrals against the 10+ in 7 days bar). WW2:009 status.json air is still empty and the film is held at 4/6 (J4621). Restart needs all three: a J5380 or Chief ruling that lifts the Shorts pause, the referral gate cleared, and parent 009 at 6/6 with a newly confirmed air date. Existing Ben watch gates still apply.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3582 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-19T18:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-19T18:01Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for the channel Shorts verdict, referral gate clearance and an approved Operation Pedestal air date before building its reserve Short",
+      "kind": "review",
+      "recheck_of": "J3582",
+      "due": "2026-12-11T18:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
