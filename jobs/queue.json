@@ -595666,21 +595666,34 @@
           "at": "2026-12-19T21:28Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-19T21:28Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Run independent non-producer QA on OWB 031 Short 4 global_auroras v05 (PR #2134, sha fa222f0c...) and publish REVIEW.md PR",
+      "remaining_action": "Verifying NAS SHAs and PR #2134 diff",
       "due": "2026-12-21T18:00:00Z",
       "for": "claudecode",
       "kind": "qa",
       "plain": "Independently checking the rebuilt aurora Short v05 S08 fix before Chief sign-off",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-19T21:28Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify NAS SHAs + PR diff/CI",
+          "Full-res frames S08 + cuts",
+          "Rerun 7 gates + ASR/loudness",
+          "Write REVIEW.md PR",
+          "Report + close"
+        ]
+      },
+      "taskKeys": [
+        "OWB:031"
+      ]
     }
   ],
   "focus": [
