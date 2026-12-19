@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6443 | mini | claimed | macbook-2 | 2026-12-19T21:38Z | for claudecode · script · Quadrantids dated Short: draft tightened v02 script (~35-38 words) for <=13.0 s & >=70% timing gate |  |
 | J6444 | mini | open (after J6443) | – | – | review · Quadrantids dated Short: non-author Chief lock of v02 script trim (after J6443) |  |
 | J6445 | mini | open (after J6444) | – | – | for claudecode · vo · Quadrantids dated Short: record locked v02 voice-over and Scribe timing check (after J6444) |  |
-| J6446 | mini | open | – | – | review · Verify condition for J4505 |  |
+| J6446 | mini | claimed | claudecode | 2026-12-19T23:00Z | review · Verify condition for J4505 |  |
 | J6447 | mini | open | – | – | review · `gemini-argon` · Retention autopsy (7d): "Space Documentary for Sleep: A Slow Journey From the Moon to And" (13q4_EoLEN4) |  |
 
 Recently finished:
