@@ -103,10 +103,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6407 | any | blocked | – | – | review · Field Order History Mosquito long 9YeKm3e2xto: re-read retention once the Suggested views are in, and propose a trim if the opening cliff holds |  |
 | J6413 | mini | blocked | claudecode | – | review · Verify condition for J6160 |  |
 | J6414 | mini | open | – | – | review · `gemini-argon` · Retention autopsy (7d): "De Havilland Mosquito: Why It Was Made of Wood" (9YeKm3e2xto) |  |
-| J6416 | mini | claimed | claudecode | 2026-12-19T19:15Z | review · Verify condition for J2040 |  |
 
 Recently finished:
 
+- J6416 done: Verify condition for J2040 (done)
 - J6415 done: Verify condition for J3823 (done)
 - J6412 done: Verify condition for J6381 (done)
 - J6411 done: Verify condition for J6044 (done)
@@ -116,4 +116,3 @@ Recently finished:
 - J6406 done: Verify condition for J2537 (done)
 - J6404 done: Verify condition for J6358 (done)
 - J6403 done: Verify condition for J6232 (done)
-- J6401 done: Verify condition for J6381 (done)
