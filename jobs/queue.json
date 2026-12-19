@@ -595795,20 +595795,30 @@
           "at": "2026-12-19T21:56Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-19T21:56Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Claimed after Chief FIX on PR #2140"
         }
       ],
-      "remaining_action": "Push v03 FIX to PR #2140 ('Earth crosses it squarely so mark January third because', 36w/27-9), re-calibrate on v02 JSONs, fix §3/§4, mark J6450 done to unlock J6452",
+      "remaining_action": "Apply Chief's v03 line and recalibrate",
       "due": "2026-12-21T12:00:00Z",
       "for": "claudecode",
       "kind": "script",
       "plain": "Tighten Quadrantids post-answer script split (v03) so eleven_v3 pauses stay >=70% and 16-19 s",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-19T21:56Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Apply Chief's line fix",
+          "Re-run calibration on v02 timings",
+          "Push to PR #2140 and wait for CI",
+          "Mark done and report"
+        ],
+        "note": "Claimed after Chief FIX on PR #2140"
       }
     },
     {
