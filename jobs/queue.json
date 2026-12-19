@@ -592289,9 +592289,14 @@
           "at": "2026-12-19T09:28Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-19T09:28Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Decide Chief disposition of unpublished reconciliation note in local commit 83f0d2ff5a (9YeKm3e2xto.json already cleaned in 046eb825c0), track Ben sending HOS SUP",
+      "remaining_action": "Checking the three J2537 conditions",
       "kind": "review",
       "recheck_of": "J2537",
       "due": "2026-11-18T18:00:00+00:00",
@@ -592309,8 +592314,11 @@
         "of": 3,
         "at": "2026-12-19T09:28Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check J2537 conditions",
+          "Record wait with recheck",
+          "Finish and report"
+        ]
       }
     }
   ],
