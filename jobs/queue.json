@@ -1,5 +1,5 @@
 {
-  "next_id": 6440,
+  "next_id": 6441,
   "jobs": [
     {
       "id": "J0001",
@@ -594812,6 +594812,40 @@
       "kind": "assembly",
       "plain": "Build the Quadrantids dated Short cut, graphics, music, SFX and upload package",
       "mini_only": true
+    },
+    {
+      "id": "J6440",
+      "title": "Quadrantids dated Short: independent non-maker review of v01 cut and packaging",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Independent non-maker QA review of the assembled Quadrantids dated-event Short v01 cut and upload package before Ben's Tue 29 Dec watch.\n\nInputs:\n- Script & build lock: `02_Video-Projects/_dated_shorts/2027-01-04_quadrantids_SCRIPT_LOCK_v01.md`\n- Build & gate report: `02_Video-Projects/_dated_shorts/2027-01-04_quadrantids_BUILD_v01.md`\n- Master cut & pack on NAS: `/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/_dated_shorts/2027-01-04_quadrantids/09_Delivery/v01/`\n\nMaker separation & required capabilities (`moving_video_input` + `audio_input`):\n- Reviewer must NOT be the builder of v01.\n- Watch the ENTIRE assembled moving v01 MP4 and listen to its ENTIRE audio track directly (never review from stills/transcripts/measurements alone).\n\nCheck EVERY requirement and score PASS or FAIL:\n1. Voice & timing: verbatim 46 locked words, `KWOD-ran-tid` British pronunciation, verbatim \"January third\", British \"kilometres\", total length 16.0–19.0 s, tail <=0.6 s, Scribe answer start <=13.0 s AND >=70% of runtime, clean loop seam back into line 1.\n2. Visuals & rules: full-bleed 9:16 on every frame (zero blurred bars/pillarboxes), every shot <=4.0 s, frame 0 moving meteor sky + `**HOURS**, NOT DAYS` readable at 168 px phone size, `s02` lifted Commons meteor genuinely readable at phone size, `s03` Blue Marble London-Paris graphic + single animated DATA overlay (`344 KM IN 8.5 S`), `s03b` real moving NASA/ESA bridge separating `s03` and `s04` (no two code graphics back to back), `s04` real NASA SDO Sun plate + Blue Marble Earth (no flat Sun disc, unlabelled), `s05` distinct winter sky looping smoothly to `s01`, no end card, no CTA, no on-screen credits, no Orbit at frame 0.\n3. Gates & audio mix: `gate_shorts_open.py`, `picture_qa.py`, `polish_gate`, `music_gate.py`, `sfx_kit.py level`, `thumb_preview.py short` all PASS; own music bed fits by ear; SFX restrained and under VO; fine grain present with no banding.\n4. Packaging & disclosure: Title `Why Is the Quadrantid Peak So Short? Jan 3–4`, cover still `BLINK AND **MISS IT**` readable at 168 px, Description includes J6430 Flag #1 scope wording, complete Sources, complete Credits for every clip (`Bautsch CC0`, `Blue Marble`, `SDO`, `s03b`), honest AI disclosure line, and `containsSyntheticMedia: true`. Run independent packaging critique (`packaging_panel.py` or multi-angle packaging check if time before Tue 29 Dec watch allows).\n\nOutcome:\n- Record full review in `02_Video-Projects/_dated_shorts/2027-01-04_quadrantids_QA_v01.md` (PR).\n- If PASS: copy the verified playable MP4 to Ben's watch store (`OWB UAT` / board watch store — private/internal copy only, never YouTube) and mark the Ben watch job ready (`jobs.py awaits` with Play path + Tue 29 Dec deadline). If FIX: record exact timestamped fixes and block before Ben's watch. No YouTube upload or Studio change.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J6439",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-19T20:15Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-19T20:15Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Watch moving v01 cut and listen to audio, verify all gates/rules/packaging, and stage playable cut for Ben's Tue 29 Dec watch if PASS",
+      "due": "2026-12-28T18:00:00Z",
+      "kind": "qa",
+      "required_capabilities": [
+        "audio_input",
+        "moving_video_input"
+      ],
+      "plain": "Watch and listen to the finished Quadrantids Short cut and check its packaging before Ben's watch"
     }
   ],
   "focus": [
