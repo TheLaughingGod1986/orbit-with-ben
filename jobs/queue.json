@@ -1,5 +1,5 @@
 {
-  "next_id": 6433,
+  "next_id": 6434,
   "jobs": [
     {
       "id": "J0001",
@@ -594559,6 +594559,37 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J6433",
+      "title": "Quadrantids dated Short: generate native 9:16 Flow Veo 3.1 - Lite shots for GAP A (s01) and GAP C (s05)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Acting Chief (gemini) scoped generation job under AGENTS.md \"Missing footage fallback\" steps 4-6, following J6431 / merged PR #2130 (06206d0741, 02_Video-Projects/_dated_shorts/2027-01-04_quadrantids_FOOTAGE_v01.md). Waits on J6432 (script and slot lock) before any Flow generation runs.\n\nRuling summary from J6431:\n- GAP B (s02, 2.79-6.6 s): ACCEPTED conditionally on Commons File:Perseiden.Echtzeit.2020-08-12.webm (CC0, Bautsch, 2.20-6.00 s, crop=608:1080:766:0 -> 1080x1920, 1.776x). Build lifts dark sky for polish_gate and verifies phone readability; do not replace here unless build finds it unreadable.\n- GAP A (s01, 0.00-2.59 s, FRAME 0) & GAP C (s05, 14.5-18.24 s + <=0.6 s tail, looping to s01): No cleared real Quadrantid moving video exists in NASA/JPL, MEO ASGARD, ESO or Commons; Candidate 4 (Polaris Perseid, CC BY 3.0) is REJECTED (still sequence, north August sky, burned-in timestamp, no meteor streak in 17-21 s). Generate two visually distinct native 9:16 visual illustrations below.\n\nTool, route & budget guard (Step 5 scope):\n- Machine: Mac mini only (CDP :9222, cdp_tabs.reuse_page; never ctx.new_page(), never close Chrome).\n- Runner: /Users/benjaminoats/YouTube/History Of Science/04_Audio/tools/orbit_flow_veo_ui.py (post-5-Dec Flow UI runner with native 9:16 and Veo 3.1 - Lite support).\n- Flags: --scenery-only --aspect 9:16 --duration 6 --model \"Veo 3.1 - Lite\". Try --lower-priority first (0 Flow credits on AI Ultra 20x); fall back to standard \"Veo 3.1 - Lite\" (5 Flow credits per take) only if Lower Priority is unavailable or rejected. Never use Omni, Nano Banana, Seedance, Kling, AI Studio billed API, or Vertex paid overage.\n- Hard caps: max 2 takes per shot (4 takes total), hard cap 20 Flow subscription credits, £0 cash. Never buy credits, top up, or upgrade.\n- Live balance & ledger: read live Flow credit balance on :9222 before clicking Create (ledger recorded 9,954 Flow credits on 14 Dec 2026) and log every take in scripts/ai_spend.py immediately.\n- Audio: strip all native video audio (04_Audio/tools/strip_cg_native_audio.py or ffmpeg -an). Silent picture only.\n\nShot specs (two genuinely distinct clips, never reuse the same take):\n1. s01_gapA_quadrantids_open (GAP A, frame 0, 0.00-2.59 s, under \"Quadrantid meteors peak for hours, not days.\" + caption **HOURS**, NOT DAYS):\n   - Deep crisp dark-indigo January night sky filled with pinpoint stars above a very low, dark silhouetted winter ridge at the bottom 15% of the frame. Already moving on frame 0: two to three sharp, bright white-blue meteor streaks dart diagonally across the upper-middle starry sky over 3 seconds, crisp and unmistakably readable on a small phone screen. Camera holds steady or drifts very subtly upward. No Moon, no clouds, no people, no buildings, no text, no logos, no glowing sci-fi orbs or cartoon particles. Keep the upper-middle clear enough for bold caption legibility.\n2. s05_gapC_winter_sky_ne (GAP C, payoff/loop, 14.5-18.24 s + <=0.6 s tail, under \"Look up on January third, because\" -> hard cut to s01 frame 0):\n   - Different composition and horizon from s01: dark crisp winter pine treeline silhouette across the lower 18% of a deep starry winter night sky facing a wide open dark horizon, gentle slow upward tilt as a single bright clean meteor streaks smoothly across the upper-right starfield. Palette-matched dark winter sky so the hard cut back to s01 frame 0 loops smoothly. No Moon, no people, no text, no watermarks, no Orbit character.\n\nDeliverables & acceptance checks (no media in git; no KEEP by producer):\n- Save raw + audio-stripped masters and contact sheets on NAS under /Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/_dated_shorts/2027-01-04_quadrantids/03_Picture/flow_v01/.\n- Produce per-second contact sheets (0.0-6.0 s), 168 px phone-size frame-0 proof for s01 (with **HOURS**, NOT DAYS placement clearance check), and polish_gate near-black/noise measurements for both clips.\n- Record file paths, SHA-256 hashes, exact model/priority used, live Flow balance before/after, trim windows (s01 >=2.6 s with meteor visible on frame 0; s05 >=3.8 s), and honest AI-illustration disclosure line for the description (\"Pictures: AI-generated meteor sky scenes alongside Wikimedia Commons meteor footage and NASA imagery\", YouTube altered-content disclosure ON) in a PR note next to 2027-01-04_quadrantids_FOOTAGE_v01.md (e.g. 2027-01-04_quadrantids_FLOW_v01.md).\n- Park for non-maker review / Chief KEEP before assembly. Do not claim KEEP or merge.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J6432",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-19T20:04Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-19T20:04Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "After J6432 script lock: generate s01 and s05 on Flow Veo 3.1 - Lite (<=20 cr cap, £0 cash), strip audio, deliver phone/polish proofs and park for non-maker KEEP",
+      "due": "2026-12-26T12:00:00Z",
+      "kind": "video",
+      "plain": "Generate two native 9:16 dark winter meteor sky shots for the Quadrantids Short using Flow Veo 3.1 - Lite",
+      "mini_only": true
     }
   ],
   "focus": [
