@@ -593172,9 +593172,14 @@
           "at": "2026-12-19T19:44Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Inspected 7d RSI (Views 39, Avg% 16.03%, 0:30 40.0%, n=10 through-17-Dec curve), reconciled with J5226 PR #2121 (12-18 Dec PT: 453 impr, 1.1% CTR, 45 views, 332 Suggested), J6348 live swap, and J6407 22 Dec re-read; verified v04 master SHA-256"
+        },
+        {
+          "at": "2026-12-19T19:46Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Watched all 3 measured 7d drop clips (0:01-0:41, 1:26-2:06, 16:20-17:00) plus 2:00-2:40 & 22:58-23:38 with moving video+audio; recorded capabilities. Every measured drop lands on a static 3-column dark-navy text slide (G00B, G15, recycled G00B) plus a 1943 Mosquito visual mismatch at 1:55"
         }
       ],
-      "remaining_action": "Cutting and watching three 40 s retention-drop clips from ww2_006_mosquito_v04.mp4",
+      "remaining_action": "Writing 9YeKm3e2xto_7d.md and WW2 LEARNINGS Row #54 in clean worktrees",
       "due": "2026-12-20T05:01:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -593185,9 +593190,9 @@
       "autopsy": "9YeKm3e2xto@7d",
       "plain": "Analyse why viewers stayed or left on \"De Havilland Mosquito: Why It Was Made of Wood\" (7d) and write up to 3 fixes",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-19T19:44Z",
+        "at": "2026-12-19T19:46Z",
         "by": "gemini",
         "plan": [
           "Inspect metrics and curve",
@@ -593195,7 +593200,7 @@
           "Write 7d autopsy and learnings",
           "Commit push and report"
         ],
-        "note": "Inspected 7d RSI (Views 39, Avg% 16.03%, 0:30 40.0%, n=10 through-17-Dec curve), reconciled with J5226 PR #2121 (12-18 D"
+        "note": "Watched all 3 measured 7d drop clips (0:01-0:41, 1:26-2:06, 16:20-17:00) plus 2:00-2:40 & 22:58-23:38 with moving video+"
       },
       "taskKeys": [
         "WW2:006"
@@ -594176,7 +594181,7 @@
     {
       "id": "J6428",
       "title": "Packaging panel decision: OWB weekly thumbnail Bs, 19 Dec (light speed EARTH AGES 7X, Fermi NO ALIENS. WHY?, black hole INSIDE A BLACK HOLE carried from 12 Dec). Each is a Test & Compare B against the live A; judge hook, readability at 168 px, and style rules",
-      "needs": "mini",
+      "needs": "cloud",
       "repo": "owb",
       "body": "**Packaging panel decision: OWB weekly thumbnail Bs, 19 Dec (light speed EARTH AGES 7X, Fermi NO ALIENS. WHY?, black hole INSIDE A BLACK HOLE carried from 12 Dec). Each is a Test & Compare B against the live A; judge hook, readability at 168 px, and style rules.** Read the three critiques in `05_Analytics/tests/panels/owb-weekly-thumbs-2026-12-19/` (codex.md, gemini.md, cursor.md). If one is missing after 24 h, decide with what's there.\nWeigh them; where two or more agree, act on it. Write `DECISION.md` in the same folder:\n- keep / change: each change with its exact new text;\n- for the thumbnail, either 'keep' or the best alternative to build as Test & Compare B (a `thumb` job for Codex, logged in THUMB_LEDGER.json).\nPost a 3-line summary on #99 and queue any build or Studio job it needs. The Chief's PASS stands on DECISION.md.",
       "ref": "",
@@ -594201,18 +594206,15 @@
           "at": "2026-12-19T19:36Z",
           "by": "relay",
           "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (no Claude run for 294 min (heartbeat 2026-12-19T11:54:09Z)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-12-19T19:46Z",
+          "by": "relay",
+          "what": "handed back: Claude is back online"
         }
       ],
       "remaining_action": "Packaging panel decision: OWB weekly thumbnail Bs, 19 Dec (light speed EARTH AGES 7X, Fermi NO ALIENS. WHY?, black hole INSIDE A BLACK HOLE carried from 12 Dec). Each is a Test & C",
-      "kind": "review",
-      "rerouted_from": {
-        "needs": "cloud",
-        "for": "",
-        "model": "",
-        "status": "open",
-        "by": ""
-      },
-      "open_claim": true
+      "kind": "review"
     },
     {
       "id": "J6429",

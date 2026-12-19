@@ -108,7 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6425 | mini | open | – | – | for codex · review · Packaging panel (codex): OWB weekly thumbnail Bs, 19 Dec (light speed EARTH AGES 7X, Fermi NO ALIENS. WHY?, black hole INSIDE A BLACK HOLE carried from 12 Dec). Each is a Test & Compare B against the live A; judge hook, readability at 168 px, and style rules |  |
 | J6426 | mini | open | – | – | for gemini · review · Packaging panel (gemini): OWB weekly thumbnail Bs, 19 Dec (light speed EARTH AGES 7X, Fermi NO ALIENS. WHY?, black hole INSIDE A BLACK HOLE carried from 12 Dec). Each is a Test & Compare B against the live A; judge hook, readability at 168 px, and style rules |  |
 | J6427 | mini | blocked | claudecode | – | review · Packaging panel (cursor): OWB weekly thumbnail Bs, 19 Dec (light speed EARTH AGES 7X, Fermi NO ALIENS. WHY?, black hole INSIDE A BLACK HOLE carried from 12 Dec). Each is a Test & Compare B against the live A; judge hook, readability at 168 px, and style rules |  |
-| J6428 | mini | open (after J6427) | – | – | review · Packaging panel decision: OWB weekly thumbnail Bs, 19 Dec (light speed EARTH AGES 7X, Fermi NO ALIENS. WHY?, black hole INSIDE A BLACK HOLE carried from 12 Dec). Each is a Test & Compare B against the live A; judge hook, readability at 168 px, and style rules |  |
+| J6428 | cloud | open (after J6427) | – | – | review · Packaging panel decision: OWB weekly thumbnail Bs, 19 Dec (light speed EARTH AGES 7X, Fermi NO ALIENS. WHY?, black hole INSIDE A BLACK HOLE carried from 12 Dec). Each is a Test & Compare B against the live A; judge hook, readability at 168 px, and style rules |  |
 
 Recently finished:
 
