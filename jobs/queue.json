@@ -592936,9 +592936,14 @@
           "at": "2026-12-19T17:02Z",
           "by": "claudecode",
           "what": "step 1 of 3 done: J6163 done (PR1161 merged 3895dbaf); J6170 independent Chief ACCEPT (PR1164 merged 91ebde18); successor work continued via J6171/J6195/J6197"
+        },
+        {
+          "at": "2026-12-19T17:02Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: wait J6160 --recheck J6413 accepted (3fe7aea8); condition MET"
         }
       ],
-      "remaining_action": "Record the recheck on J6160 and park the close for Chief",
+      "remaining_action": "Chief to close J6160 as superseded",
       "kind": "review",
       "recheck_of": "J6160",
       "due": "2026-12-19T18:00:44+00:00",
@@ -592952,7 +592957,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
         "at": "2026-12-19T17:02Z",
         "by": "claudecode",
@@ -592961,7 +592966,7 @@
           "Check J6163 and Chief acceptance",
           "Record recheck and park"
         ],
-        "note": "J6163 done (PR1161 merged 3895dbaf); J6170 independent Chief ACCEPT (PR1164 merged 91ebde18); successor work continued v"
+        "note": "wait J6160 --recheck J6413 accepted (3fe7aea8); condition MET"
       },
       "taskKeys": [
         "HOS:011"
