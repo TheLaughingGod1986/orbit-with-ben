@@ -594502,7 +594502,7 @@
     {
       "id": "J6432",
       "title": "Quadrantids dated Short: lock the script and queue the voice and the build",
-      "needs": "cloud",
+      "needs": "mini",
       "repo": "owb",
       "body": "Chief lock review for the Quadrantids dated Short, after Gemini's facts check (J6430). Read the facts note and 02_Video-Projects/_dated_shorts/2027-01-04_quadrantids_CLAUDE_QUOTE_CHECK_v01.md. FIX any flagged line, then lock the spoken words. Then queue: the voice-over (vo_take.py --text, house Shorts pace, pronunciation KWOD-ran-tid, Scribe check that the answer starts at 13.0 s or earlier, or re-read; never padded); the build once the footage note (J6431) is in; a non-maker review; Ben's watch by Tue 29 Dec; the upload for Thu 31 Dec 11:30 London. The slot is locked at Thu 31 Dec 11:30 London: 3.6 days before the 03:25 UT maximum on 4 Jan, keeping to one Short a day and the Thursday dated-event slot (19 Nov, 26 Nov, 10 Dec). It also gives two more build days over Christmas than the Tue 29 Dec fallback. The 29 Dec fallback is used only if the 31 Dec slot is taken.",
       "ref": "",
@@ -594522,12 +594522,25 @@
           "at": "2026-12-19T19:51Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-19T19:59Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-20T00:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Lock the Quadrantids Short's words after the facts check, then queue its voice-over, build, review, watch and upload",
       "due": "2026-12-23T18:00:00Z",
       "kind": "review",
-      "plain": "Locking the words of the Quadrantid meteor shower Short, then lining up its voice-over and build"
+      "plain": "Locking the words of the Quadrantid meteor shower Short, then lining up its voice-over and build",
+      "rerouted_from": {
+        "needs": "cloud",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     }
   ],
   "focus": [
