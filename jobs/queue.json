@@ -594873,6 +594873,11 @@
           "at": "2026-12-19T21:02Z",
           "by": "relay",
           "what": "condition verification queued: J6448"
+        },
+        {
+          "at": "2026-12-19T21:03Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-20T01:00:00Z"
         }
       ],
       "remaining_action": "After J6445 completes, listen directly (audio_input) to v02 VO for non-maker KEEP/FIX (J6433 s01/s05 already KEEP) before unlocking J6439",
@@ -594905,10 +594910,12 @@
         "note": "Merged PR #2133 (d801bbba59) for J6433 Flow s01/s05 KEEP; opened PR #2135 (de20c9218a) with 2027-01-04_quadrantids_INPUT"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "Wait for J6445 (locked v02 VO take + Scribe timing check, after J6443->J6444) to complete; J6433 Flow s01/s05 already reviewed and ruled KEEP (PR #2133 merged d801bbba59, PR #2135 merged 13e722525a)",
-        "check_at": "2026-12-19T22:02:03+00:00",
-        "recheck_task": "J6448"
+        "type": "input",
+        "condition": "NOT MET (J6448 check 19 Dec ~22:1xZ): J6445 (record locked v02 VO + Scribe timing) is still open and unstarted; its chain J6443 (v02 script draft) is claimed by macbook-2 at step 1/4, J6444 (non-author lock) is open. Wait for J6445 done. J6433 Flow s01/s05 already KEEP (PR #2133 d801bbba59, PR #2135 13e722525a).",
+        "check_at": "2026-12-20T01:00:00Z",
+        "last_recheck": "J6448",
+        "checked_at": "2026-12-19T21:03:42+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
