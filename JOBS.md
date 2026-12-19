@@ -105,6 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6457 | mini | blocked | codex | – | thumb · Field Order History St Nazaire and Torpedoes longs: build clearer thumbnails in the WOODEN BOAT layout |  |
 | J6458 | mini | open (after J6457) | – | – | review · Field Order History St Nazaire and Torpedoes longs: pick the new thumbnails at 168 px |  |
 | J6459 | mini | open (after J6458) | – | – | studio · Field Order History St Nazaire and Torpedoes longs: swap the live thumbnails to the picked designs (single swaps, no tests) |  |
+| J6461 | mini | open | – | – | for claudecode · assembly · Publish J6457 via Claude Code after privacy review (951486a5c0) |  |
 
 Recently finished:
 
