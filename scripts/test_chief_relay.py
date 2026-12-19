@@ -1858,5 +1858,41 @@ class ThreadCapWarnings(unittest.TestCase):
                 self.assertEqual(cr.check_thread_caps(T0, fetch=lambda r, n: None, post=lambda m: True), [])
 
 
+class ElectionReusesTheQueueInHand(unittest.TestCase):
+    """J6383: a caller that holds the queue passes it, so the election never re-reads the 36 MB queue.json."""
+
+    def reads(self, data):
+        queue_reads = []
+
+        def read(path):
+            if pathlib.Path(path).name == "queue.json":
+                queue_reads.append(path)
+                return {"jobs": []}
+            return None
+        job = {"id": "J0001", "kind": "chief", "needs": "mini", "status": "open", "history": []}
+        with mock.patch.object(cr, "read_json", side_effect=read), \
+                mock.patch.object(cr, "claude_ledger_note", return_value=None), \
+                mock.patch.object(cr.routing, "read_flags", return_value={}), \
+                mock.patch.object(cr, "override", return_value=None):
+            out = (cr.state_of("claude", T0, data), cr.acting(T0, None, data)[1],
+                   cr.is_elected_chief("claudecode", T0, data=data), cr.elected_for("claudecode", T0, job, data),
+                   cr.delegated_from("claudecode", T0, job, data))
+        return out, queue_reads
+
+    def test_passing_the_queue_reads_no_queue_file_and_decides_the_same(self):
+        with_data, reads = self.reads({"jobs": []})
+        self.assertEqual(reads, [])
+        without, reads = self.reads(None)
+        self.assertTrue(reads)  # None keeps the old disk read
+        self.assertEqual(with_data, without)
+
+    def test_a_given_acting_result_is_used_as_is(self):
+        job = {"id": "J0001", "kind": "chief", "needs": "mini", "status": "open", "history": []}
+        with mock.patch.object(cr, "acting", side_effect=AssertionError("re-elected")), \
+                mock.patch.object(cr, "delegate_for", return_value=("", "")):
+            self.assertTrue(cr.elected_for("gemini", T0, job, {"jobs": []}, ([], "gemini")))
+            self.assertFalse(cr.elected_for("claudecode", T0, job, {"jobs": []}, ([], "gemini")))
+
+
 if __name__ == "__main__":
     unittest.main()

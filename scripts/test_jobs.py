@@ -895,5 +895,76 @@ class PublishQueue(unittest.TestCase):
         self.assertEqual(job["publish_key"], "owb@a5f0ee514b")
 
 
+class NextScanSkipsClosedRows(unittest.TestCase):
+    """J6383 (18 Dec 2026): `jobs.py next` spun the CPU for 4-5 min. Every done Chief row (1,080 of 6,382) asked the
+    Chief election, which re-read the 36 MB queue twice. Closed rows are never claimable, so they ask nothing, and one
+    scan reads the leases, capability reports and acting Chief once, from the queue already in hand."""
+
+    def chief_rows(self, *statuses):
+        d = queue(*[("mini", f"Chief: decide {s}", {"kind": "chief"}) for s in statuses])
+        for row, status in zip(d["jobs"], statuses):
+            row["status"] = status
+        return d
+
+    def test_closed_chief_rows_never_ask_the_election_or_read_the_queue(self):
+        d = self.chief_rows("done", "cancelled", "blocked")
+        d["jobs"].append({**d["jobs"][0], "id": "J0099", "kind": "review", "status": "done",
+                          "history": [{"at": T0.isoformat(), "by": "codex", "what": "blocked: parked for Chief"},
+                                      {"at": T0.isoformat(), "by": "gemini", "what": "reopened: deciding"}]})
+        stop = AssertionError("a closed row must not reach the Chief election or the relay state")
+        with mock.patch.object(jobs.chief_relay, "elected_for", side_effect=stop), \
+                mock.patch.object(jobs.chief_relay, "acting", side_effect=stop), \
+                mock.patch.object(jobs.chief_relay, "current_execution", side_effect=stop), \
+                mock.patch.object(jobs.chief_relay, "worker_capabilities", side_effect=stop), \
+                mock.patch.object(jobs.chief_relay, "read_json", side_effect=stop):
+            for row in d["jobs"]:
+                self.assertFalse(jobs.claimable(d, row, {"mini", "any"}, T0, "gemini"), row["status"])
+                self.assertFalse(jobs.claimable(d, row, {"mini", "any"}, T0, "gemini", {}), row["status"])
+            self.assertIsNone(jobs.choose_next(d, "gemini", {"mini", "any"}, T0))
+
+    def test_one_scan_reads_leases_capabilities_and_the_chief_once(self):
+        d = self.chief_rows(*["done"] * 50, "open", "open")
+        d["jobs"] += queue(("mini", "cut one", {}), ("mini", "cut two", {}))["jobs"]
+        for i, row in enumerate(d["jobs"]):
+            row["id"] = f"J{i + 1:04d}"
+        acted = ([("gemini", True, "ready")], "gemini")
+        with mock.patch.object(jobs.chief_relay, "acting", return_value=acted) as elect, \
+                mock.patch.object(jobs.chief_relay, "current_execution", return_value=None) as lease, \
+                mock.patch.object(jobs.chief_relay, "worker_capabilities", return_value={}) as caps, \
+                mock.patch.object(jobs.chief_relay, "delegated_from", return_value=""), \
+                mock.patch.object(jobs.chief_relay, "read_json", side_effect=AssertionError("queue re-read")), \
+                mock.patch.object(jobs.workflow, "claimable", return_value=False) as rule:
+            self.assertIsNone(jobs.choose_next(d, "gemini", {"mini", "any"}, T0))
+        self.assertEqual(rule.call_count, 4)  # the two open Chief rows and the two open cuts; no closed row
+        self.assertEqual((elect.call_count, lease.call_count, caps.call_count), (1, 1, 1))
+        self.assertIs(elect.call_args.args[2], d)  # the queue in hand, not a re-read
+        self.assertEqual([c.args[4] for c in rule.call_args_list[:2]], ["gemini", "gemini"])
+
+    def test_open_and_stalled_claimed_chief_rows_keep_their_eligibility(self):
+        d = self.chief_rows("open", "claimed")
+        stalled = d["jobs"][1]
+        stalled.update(by="codex", since=(T0 - dt.timedelta(hours=9)).isoformat(),
+                       eta=(T0 - dt.timedelta(hours=6)).isoformat())
+        review = {**queue(("mini", "Review the cut", {"kind": "review"}))["jobs"][0], "id": "J0010",
+                  "history": [{"at": T0.isoformat(), "by": "codex", "what": "blocked: parked for Chief: ready"},
+                              {"at": T0.isoformat(), "by": "gemini", "what": "reopened: deciding"}]}
+        d["jobs"].append(review)
+        for elected in (True, False):
+            acted = ([("gemini", elected, "")], "gemini" if elected else "codex")
+            with mock.patch.object(jobs.chief_relay, "acting", return_value=acted), \
+                    mock.patch.object(jobs.chief_relay, "delegated_from", return_value=""), \
+                    mock.patch.object(jobs.chief_relay, "current_execution", return_value=None), \
+                    mock.patch.object(jobs.chief_relay, "worker_capabilities", return_value={}):
+                for row in d["jobs"]:
+                    want = jobs.workflow.claimable(row, d["jobs"], T0, "gemini", "gemini" if elected else "",
+                                                   {"mini", "any"}, None, {})
+                    self.assertEqual(jobs.claimable(d, row, {"mini", "any"}, T0, "gemini"), want, (row["id"], elected))
+                    self.assertEqual(jobs.claimable(d, row, {"mini", "any"}, T0, "gemini", {}), want, (row["id"], elected))
+                    if elected:
+                        self.assertTrue(want, row["id"])  # open, stalled-claimed and reopened review all stay claimable
+                    elif jobs.workflow.role_job(row):
+                        self.assertFalse(want, row["id"])
+
+
 if __name__ == "__main__":
     unittest.main()
