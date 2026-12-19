@@ -332468,6 +332468,11 @@
           "at": "2026-12-19T12:00Z",
           "by": "relay",
           "what": "condition verification queued: J6410"
+        },
+        {
+          "at": "2026-12-19T12:04Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-25T12:00:00Z"
         }
       ],
       "remaining_action": "Wait for J4101 004/005/015 Shorts-pause verdict (10 Dec), WW2:009 6/6 clearance/redating and J4505 QA, and Chief title/hook/diagram alignment to locked NARRATION_v06 [S19]-[S20]; then cut 009-S1 from pedestal_vo_v06b, assemble 1080x1920 vertical Short, and stage for Ben watch",
@@ -332476,12 +332481,11 @@
       "plain": "Build the first Operation Pedestal Short about how SS Ohio's all-welded bulkheads kept her steaming after a 27-foot torpedo hole",
       "hold": {
         "type": "input",
-        "condition": "Not lifted (J5424 recheck 10 Dec 22:3xZ): (1) J4101 verdict landed 10 Dec 19:47Z = channel-level problem; Ben chose Mosquito + Stuka as the test, then the J5380 strategy review 19 Dec 07:30Z (blocked). Shorts restart was NOT chosen: jobs/reviews/J4101/REVIEW.md says 'The pause on new Shorts stays until then', and ww2 studio/RULES.md Rule 1 still reads 'New Shorts stay paused'. (2) Parent WW2:009 Pedestal still held: status.json air='', 4/6 score; first-cut QA J4505 blocked to 2026-12-13T21:00Z pending fresh 6/6 research + Chief re-date. (3) J3581 brief/title/hook ('27ft Torpedo Hole', '16 knots', [S26]-[S27], bulkhead diagram) still mismatches locked NARRATION_v06 (sha256 8e670990; plan excerpt [S19]-[S20]), parked for Chief; Fri 11 Dec / Wed 9 Dec watch dates void. Lift only when J5380 (or a Chief/Ben ruling) restarts WW2 Shorts AND 009 has a 6/6 air date AND the brief is re-cut to v06. Next check after the 19 Dec J5380 review.",
-        "check_at": "2026-12-19T13:00:22+00:00",
-        "last_recheck": "J5424",
-        "checked_at": "2026-12-10T22:31:12+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6410"
+        "condition": "Not lifted (J6410 recheck 19 Dec 12:1xZ): (1) J5380 closed 19 Dec 07:32Z: all 4 kickstart tests missed; per Ben 16 Dec no separate strategy (no Shorts restart), numbers handed to the J5436 readout, held to 24 Dec 19:00Z, which decides FOH strategy. ww2 studio/RULES.md Rule 1 still reads 'New Shorts stay paused'. (2) Parent WW2:009 Pedestal still held: status.json air='', score unset; first-cut QA J4505 blocked to 19 Dec 21:00Z pending fresh 6/6 research + Chief re-date; no ww2 commit touching 009 since 16 Dec. (3) J3581 brief ('27ft Torpedo Hole', '16 knots', [S26]-[S27]) still mismatches locked NARRATION_v06 (plan [S19]-[S20]), parked for Chief. Lift only when the J5436 readout (or a Chief/Ben ruling) restarts WW2 Shorts AND 009 has a 6/6 air date AND the brief is re-cut to v06. Next check after the 24 Dec J5436 readout.",
+        "check_at": "2026-12-25T12:00:00Z",
+        "last_recheck": "J6410",
+        "checked_at": "2026-12-19T12:04:52+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
