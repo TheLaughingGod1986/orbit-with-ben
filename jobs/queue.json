@@ -590893,21 +590893,33 @@
           "at": "2026-12-19T00:49Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-19T00:50Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Re-run the 7 gates on the exact v04 sha, check frame sheets, captions, credits and the live long title",
+      "remaining_action": "Re-running the 7 Short gates on the v04 sha",
       "due": "2026-12-21T18:00:00Z",
       "for": "claudecode",
       "kind": "qa",
       "plain": "Independently checking the new aurora Short before it goes to Ben",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-19T00:49Z",
+        "of": 4,
+        "at": "2026-12-19T00:50Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify sha + rerun 7 gates",
+          "Frame sheets frame0/cuts/seam",
+          "Captions, credits, live title",
+          "FIX or park for Chief PASS"
+        ]
+      },
+      "taskKeys": [
+        "OWB:031"
+      ]
     }
   ],
   "focus": [
