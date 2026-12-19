@@ -596976,13 +596976,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-19T23:37Z",
-      "eta": "2026-12-20T01:37Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-19T23:33Z",
-      "result": "",
+      "result": "Waiting for: WW2:005 aW1cF9DPcY8 post-swap 7 completed Pacific days (20-26 Dec 2026 PT, after 2026-12-19T23:30:58Z N3 thumbnail swap) ready at or after Sun 27 Dec 2026 19:00Z",
       "history": [
         {
           "at": "2026-12-19T23:33Z",
@@ -596998,6 +596998,16 @@
           "at": "2026-12-19T23:38Z",
           "by": "gemini",
           "what": "step 0 of 3 done: Queued by J6459 after 2026-12-19T23:30:58Z N3 thumbnail swap; placing auto-releasing date hold until 2026-12-27T19:00:00Z"
+        },
+        {
+          "at": "2026-12-19T23:38Z",
+          "by": "gemini",
+          "what": "blocked: Waiting for: WW2:005 aW1cF9DPcY8 post-swap 7 completed Pacific days (20-26 Dec 2026 PT, after 2026-12-19T23:30:58Z N3 thumbnail swap) ready at or after Sun 27 Dec 2026 19:00Z"
+        },
+        {
+          "at": "2026-12-19T23:38Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-27T19:00:00Z"
         }
       ],
       "remaining_action": "Wait until Sun 27 Dec 19:00Z (after 20-26 Dec PT complete), then run 7-day post-swap read for aW1cF9DPcY8",
@@ -597013,7 +597023,13 @@
       },
       "taskKeys": [
         "WW2:005"
-      ]
+      ],
+      "hold": {
+        "type": "date",
+        "condition": "WW2:005 aW1cF9DPcY8 post-swap 7 completed Pacific days (20-26 Dec 2026 PT, after 2026-12-19T23:30:58Z N3 thumbnail swap) ready at or after Sun 27 Dec 2026 19:00Z",
+        "check_at": "2026-12-27T19:00:00Z",
+        "release": "auto"
+      }
     },
     {
       "id": "J6465",
