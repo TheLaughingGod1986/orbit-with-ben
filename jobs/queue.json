@@ -595355,9 +595355,14 @@
           "at": "2026-12-19T21:21Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-19T21:22Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Claimed; J6444 lock confirmed (PR #2136 merged 6c59899193)"
         }
       ],
-      "remaining_action": "Record locked v02 VO via vo_take.py (<=900 chars, £0 cash), verify Scribe/vo_check timing gate, save to NAS v02 + PR for J6435 KEEP",
+      "remaining_action": "Check ElevenLabs balance, then record the v02 takes",
       "due": "2026-12-22T18:00:00Z",
       "for": "claudecode",
       "kind": "vo",
@@ -595365,11 +595370,16 @@
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-19T21:21Z",
+        "of": 4,
+        "at": "2026-12-19T21:22Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check balance and dry run",
+          "Record takes and Scribe-check timing",
+          "Save to NAS with checksums",
+          "Evidence note PR and finish"
+        ],
+        "note": "Claimed; J6444 lock confirmed (PR #2136 merged 6c59899193)"
       }
     },
     {
