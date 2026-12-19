@@ -87,7 +87,7 @@ Scored strictly blind before any 48-hour reads exist (method and validation in `
 | 4 | HOS 011 — "The Dentist Who Proved Anesthesia After Students Called It a Fake" (HOS PR #1025; vidIQ score pending Claude cloud, 0/10 cr) | | | | |
 | 5 | SLEEP01 | | | | |
 | 6 | Every Planet | | | | |
-| 7 | Torpedoes reset (7 d after, not 48 h) | | | | |
+| 7 | Torpedoes reset (7 d after, not 48 h) `54sAav3iMQw` — "Why 15 Torpedoes Couldn't Sink One Japanese Tanker" + `12 HITS` thumb (reset verified 11 Dec 19:39Z, `J5080`) | 61 in 7 d *(12–18 Dec PT; Suggested 56, Browse 3, Search 2; `J5075`)* | 1.6% *(1 click, from Suggested, 15 Dec)* | 1 *(AVD 2:14, 10.4%)* | **FAIL** (61 < 300, 1.6% < 3%). Before the reset: 46 impressions, 2.2%, 1 view in 11 days since publish (J5080 readback). Reach went from ~4/day to ~9/day, but views stayed at 1 and search gave 2 impressions, 0 views. No search terms itemized. |
 | 8 | FOH storyteller voice (0:30 retention vs D films) | | | | |
 
 Test 8 implementation (J5550): `04_Audio/tools/voice_tests.json` starts with one eligible film remaining. The film worker commits its consumed counter after recording; the take receipt records `J5550 test 8`. Existing legacy films are skipped.
