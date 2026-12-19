@@ -90,16 +90,14 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6269 | mini | blocked | gemini | – | 014 upload · studio · Field Order History analytics read -wX7mzNM4DY 48h |  |
 | J6302 | mini | blocked | gemini | – | studio · Read back thumbnail tests T060 and T061 on Jupiter (-jmMROGoZCM) and Andromeda (ojk-dfOpAmw) (14-day) |  |
 | J6319 | mini | open (after J6318) | – | – | 013 edit · for macbook-2 · review · HOS 013: independent review of cut v02 before Ben's watch |  |
-| J6348 | mini | blocked | claudecode | – | studio · Field Order History Mosquito long 9YeKm3e2xto: swap to the colour NO GUNS thumbnail and name the plane in description line 1 (after its 7-day window) |  |
 | J6355 | mini | blocked | gemini | – | studio · Orbit Saturn rings long 55AEQwvs36g: 7-day post-trim readback (J6346) |  |
 | J6356 | mini | blocked | gemini | – | studio · History of Science Periodic Table long AL_-qlWko_g: 7-day post-trim readback (J6347) |  |
 | J6359 | mini | blocked | gemini | – | studio · Field Order History Higgins long FY9D-R2ORPo: post-swap 48h read (19-20 Dec PT) |  |
 | J6378 | mini | blocked | gemini | – | 064 upload · studio · OWB 064 Solar System Explained (7WOH8YGkPgU): 7-day read and T045 stalled-test checkpoint | J6225 |
 | J6381 | mini | blocked | gemini | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J6384 | mini | blocked | claudecode | – | 033 upload · studio · Package and upload OWB 033 short v04 (Watch Uranus Short 4 (Miranda cliff, v04): sound, motion, 12x canyon scale graph) Private, 2026-12-25T11:30Z |  |
-| J6390 | mini | blocked | claudecode | – | 013 thumbs · review · History of Science Darwin long: non-maker 168 px check of thumbnail A v02 and C v02 |  |
+| J6390 | mini | open (after J6389) | claudecode | – | 013 thumbs · for codex · review · History of Science Darwin long: non-maker 168 px check of thumbnail A v02 and C v02 |  |
 | J6393 | mini | open | – | – | 031 edit · for gemini · assembly · 031 Short 4 global_auroras v05: replace soft S08 (FIX from J6392) | PR #2117 |
-| J6398 | mini | blocked | claudecode | – | studio · Field Order History channel totals read 2026-12-19 |  |
 | J6402 | mini | blocked | claudecode | – | studio · FOH 006 Mosquito (9YeKm3e2xto): Studio read of 19-20 Dec Pacific after the J6348 thumbnail + description fix (Rule 8 restart) |  |
 | J6405 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 
@@ -111,7 +109,7 @@ Recently finished:
 - J6401 done: Verify condition for J6381 (done)
 - J6400 done: Verify condition for J3481 (done)
 - J6399 done: Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker (25 OWB + 10 HOS longs, 109 OWB + 46 HOS Shorts (fae5975cee); CTR hits vs 4%: OWB 4/25 (h8HGfyShEHI 5.2, 6bbbvfCx6zY 4.8, Js6EQJ8qDi8 4.8, -jmMROGoZCM 4.7); HOS 7/10 (wwcjcFfC-5M 16.0, wiyfRnsTfTY 10.5, uAomPaOBrM8 8.3, VbPubYd6Fbs 7.9, _C92tIJCk8A 6.0, YqCWYlv_LCY 5.3, ETynHpIYLeY 5.1). Omitted: OWB McBNig_XScA (published 18 Dec, past range end), HOS OhdDVA9kWBk (0 views). board_publish ran.)
+- J6398 done: Field Order History channel totals read 2026-12-19 (Chief (claude): PR #2119 merged locally (role identity); board.json taken from main (generated), studio_read.json clean. FOH totals 19 Dec: 2 subscribers, 24.4 watch hours.)
 - J6397 done: Verify condition for J6384 (J6384 condition MET: J6391 v05 on NAS (sha256 ddd9ae38...7b98, matches J6391 result), render .done=0, all Short gates rc 0. Recheck recorded on J6384 (hold kept, check_at 07:10Z). Upload still waits on Chief: merge PR #2118 + v04->v05 swap ruling, then reopen J6384. No YouTube write.)
 - J6396 done: Verify condition for J5926 (done)
 - J6395 done: Verify condition for J6381 (done)
-- J6394 done: Verify condition for J5435 (Verified J5435 condition still unmet at 01:00Z 19 Dec: BREAKOUT_TESTS_2026-12.md line 87 still 'vidIQ score pending Claude cloud, 0/10 cr'; no vidIQ MCP on Mini; HOS PR #1025 OPEN, CONFLICTING/DIRTY vs HOS main d4562eb9, 0 reviews. HOS 011 status.json air now 2027-02-11. Recorded wait J5435 --recheck J6394, next check 2026-12-19T07:00Z. No live video changed.)
