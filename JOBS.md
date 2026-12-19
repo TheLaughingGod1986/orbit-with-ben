@@ -102,10 +102,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6398 | mini | blocked | claudecode | – | studio · Field Order History channel totals read 2026-12-19 |  |
 | J6402 | mini | blocked | claudecode | – | studio · FOH 006 Mosquito (9YeKm3e2xto): Studio read of 19-20 Dec Pacific after the J6348 thumbnail + description fix (Rule 8 restart) |  |
 | J6405 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J6406 | mini | claimed | claudecode | 2026-12-19T11:28Z | review · Verify condition for J2537 |  |
 
 Recently finished:
 
+- J6406 done: Verify condition for J2537 (done)
 - J6404 done: Verify condition for J6358 (done)
 - J6403 done: Verify condition for J6232 (done)
 - J6401 done: Verify condition for J6381 (done)
@@ -115,4 +115,3 @@ Recently finished:
 - J6396 done: Verify condition for J5926 (done)
 - J6395 done: Verify condition for J6381 (done)
 - J6394 done: Verify condition for J5435 (Verified J5435 condition still unmet at 01:00Z 19 Dec: BREAKOUT_TESTS_2026-12.md line 87 still 'vidIQ score pending Claude cloud, 0/10 cr'; no vidIQ MCP on Mini; HOS PR #1025 OPEN, CONFLICTING/DIRTY vs HOS main d4562eb9, 0 reviews. HOS 011 status.json air now 2027-02-11. Recorded wait J5435 --recheck J6394, next check 2026-12-19T07:00Z. No live video changed.)
-- J6392 done: Orbit Magnetic Field Short (global auroras) v04: non-producer QA, then Short PASS (FIX: S08 19.40-22.08 s soft 2.00x HDEV upscale (agrees with J6382 PR #2111). 7/7 gates rc=0 on sha 11acc687, frame 0 subject+hook OK, cuts/seam clean, ASR=SRT verbatim, live title exact. Review PR #2117; FIX queued J6393 for gemini. Nothing merged/uploaded.)
