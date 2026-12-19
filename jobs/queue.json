@@ -596496,9 +596496,14 @@
           "at": "2026-12-19T23:19Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-19T23:19Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Pick one new thumbnail per film from the 168 px sheet and release the swap",
+      "remaining_action": "Read the 168 px sheet and pick one thumbnail per film",
       "due": "2026-12-20T15:30:00Z",
       "kind": "review",
       "plain": "Choosing the clearest new thumbnails for the St Nazaire and Torpedoes films at phone size",
@@ -596512,11 +596517,15 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-19T23:19Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read the sheet and build notes",
+          "Judge each candidate at 168 px",
+          "Write REVIEW.md and open a PR",
+          "Release the swap"
+        ]
       }
     },
     {
