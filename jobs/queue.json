@@ -595748,13 +595748,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-19T21:56Z",
-      "eta": "2026-12-19T23:56Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-19T21:35Z",
-      "result": "",
+      "result": "Chief FIX applied on PR #2140 (commit 6e35ecca20, CI green, draft only, not merged): SCRIPT_v03 = Chief's line 'Earth crosses it squarely so mark January third because' (36w, 210ch, 27/9, 0 new facts). Recalibrated on NAS v02 t01-t04, it=in/at, base/stop/worst: t03 base 72.53-72.97%, t04 base 73.56-73.73% PASS all gates at +2.5 pp (matches Chief to 0.00); stop case passes 70% only; t01 too short, t02 Earth late (pace band D ~16.0-17.8 s). §3 row fixed, §4 s04/s05 windows updated, Chief rulings in §6. Ready for J6452 non-author lock.",
       "history": [
         {
           "at": "2026-12-19T21:35Z",
@@ -595805,6 +595805,11 @@
           "at": "2026-12-19T21:57Z",
           "by": "claudecode",
           "what": "step 2 of 4 done: Pushed 6e35ecca20 to PR #2140: Chief's 36-word line, recalibrated (t03 base 72.53-72.97%, t04 73.56-73.73%; matches Chief), §3/§4/§6 fixed"
+        },
+        {
+          "at": "2026-12-19T21:59Z",
+          "by": "claudecode",
+          "what": "done: Chief FIX applied on PR #2140 (commit 6e35ecca20, CI green, draft only, not merged): SCRIPT_v03 = Chief's line 'Earth crosses it squarely so mark January third because' (36w, 210ch, 27/9, 0 new facts). Recalibrated on NAS v02 t01-t04, it=in/at, base/stop/worst: t03 base 72.53-72.97%, t04 base 73.56-73.73% PASS all gates at +2.5 pp (matches Chief to 0.00); stop case passes 70% only; t01 too short, t02 Earth late (pace band D ~16.0-17.8 s). §3 row fixed, §4 s04/s05 windows updated, Chief rulings in §6. Ready for J6452 non-author lock."
         }
       ],
       "remaining_action": "Wait for CI on PR #2140, then mark done",
