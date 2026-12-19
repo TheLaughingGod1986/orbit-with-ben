@@ -1,5 +1,5 @@
 {
-  "next_id": 6451,
+  "next_id": 6452,
   "jobs": [
     {
       "id": "J0001",
@@ -595736,6 +595736,36 @@
       "for": "claudecode",
       "kind": "script",
       "plain": "Tighten Quadrantids post-answer script split (v03) so eleven_v3 pauses stay >=70% and 16-19 s"
+    },
+    {
+      "id": "J6451",
+      "title": "Quadrantids dated Short: non-author Chief lock of v03 script split (after J6450)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Independent non-author Chief review and lock of the tightened Quadrantids dated-event Short v03 script (`02_Video-Projects/_dated_shorts/2027-01-04_quadrantids_SCRIPT_v03.md`, drafted in the prerequisite v03 script job after Acting Chief rejected v02 VO 4/4 in `J6445` / PR `#2138`).\n\nMaker separation & authority:\n- Re-read `python3 scripts/chief_relay.py status` before making any protected call; only the elected non-author Chief may lock and merge. Never self-lock.\n\nVerify ALL 4 items before locking:\n1. Fact & quote lock: confirm ZERO new unverified claims or numbers beyond `2027-01-04_quadrantids_FACTS_v01.md` (`e8eef2ff7f`) and `2027-01-04_quadrantids_CLAUDE_QUOTE_CHECK_v01.md` (`9f1bc77106`).\n2. Empirical v02 pause-calibrated timing math: verify against the real v02 NAS Scribe JSONs (`t01–t04` in `2027-01-04_quadrantids_VO_v02.md`) that the shifted pre/post split (`~27–28` pre / `8–9` post, `36–37` words total, single-line input, sole `\"Earth\"` at start of answer) passes ALL FOUR hard gates (`16.0–19.0 s`, `\"Earth\"` `<=13.0 s`, share `>=70.0%` with comfortable pause margin even including `0.40–0.50 s` mid-clause pause and `0.22–0.34 s` pre-`\"because\"` beat, `tail <=0.6 s`) across typical `t03`/`t04` deliveries.\n3. Pronunciation & loop locks: British `KWOD-ran-tid`, British `\"kilometres\"`, verbatim `\"January third\"`, seamless causal loop into Line 1, `s03` DATA overlay `344 KM IN 8.5 S` still backed by the spoken line.\n4. Shot & non-VO locks: `s01` hard cap `0.00–2.80 s` (`<=3.00 s` ceiling, `y ~ 52–60%` caption per `J6435` Part 1 `13e722525a`), `s05` `1.00–5.00 s` (`<=4.0 s` on screen), every shot `<=4.0 s`, no back-to-back code graphics, title banner clear of `0–2 s` / `s03` DATA bar / `\"Earth\"` start, and all `SCRIPT_LOCK_v01.md` non-VO locks intact.\n\nDeliverable (£0 spend; no VO KEEP, no footage KEEP, no YouTube/Studio write):\n- Merge the v03 script PR via `safe_pr_merge.py` (green checks, 0 personal matches, 0 unapproved identities), and record the exact locked v03 spoken text and lock commit SHA on this job's result so the bounded v03 VO job unlocks cleanly.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J6450",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-19T21:35Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-19T21:35Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "After J6450 opens PR, non-author Chief verifies 0 new facts, v02 pause-calibrated math, and merges via safe_pr_merge.py",
+      "due": "2026-12-21T18:00:00Z",
+      "kind": "review",
+      "plain": "Non-author Chief reviews and locks tightened Quadrantids v03 script before v03 VO"
     }
   ],
   "focus": [
