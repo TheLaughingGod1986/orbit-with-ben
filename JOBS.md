@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6441 | ben | open (after J6440) | – | – | review · Quadrantids dated Short: Ben UAT watch by Tue 29 Dec |  |
 | J6442 | mini | open (after J6441) | – | – | studio · Quadrantids dated Short: upload Private and schedule for Thu 31 Dec 11:30 London |  |
 | J6459 | mini | open (after J6458) | – | – | studio · Field Order History St Nazaire and Torpedoes longs: swap the live thumbnails to the picked designs (single swaps, no tests) |  |
-| J6463 | mini | open | – | – | thumb · Field Order History St Nazaire long: build the N3 thumbnail (USS Buchanan bow crop) picked in J6458 |  |
+| J6463 | mini | claimed | codex | 2026-12-20T01:24Z | thumb · Field Order History St Nazaire long: build the N3 thumbnail (USS Buchanan bow crop) picked in J6458 |  |
 
 Recently finished:
 
