@@ -591618,13 +591618,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-19T20:28Z",
-      "eta": "2026-12-19T22:28Z",
+      "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-19T00:54Z",
-      "result": "",
+      "result": "parked for Chief: Short PASS — PR #2134 (updating merged PR #2110); v05 NAS sha fa222f0cfa841d1e103bb5638105d0f6ecd953695ea84bce653d59a5c60c66ec (v04 untouched); 7/7 gates rc=0; S08 replaced with 0.47x NASA GSFC e000678 + settled inverted SVS 3822 dipole; full-res 720x720 S08 crop on NAS (sha 0d01e058...); next QA must be non-gemini",
       "history": [
         {
           "at": "2026-12-19T00:54Z",
@@ -591655,6 +591655,11 @@
           "at": "2026-12-19T20:41Z",
           "by": "gemini",
           "what": "step 5 of 5 done: PR #2134 open, PR #2110 commented, NAS v05 sha fa222f0c... verified, v04 untouched"
+        },
+        {
+          "at": "2026-12-19T20:41Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: Short PASS — PR #2134 (updating merged PR #2110); v05 NAS sha fa222f0cfa841d1e103bb5638105d0f6ecd953695ea84bce653d59a5c60c66ec (v04 untouched); 7/7 gates rc=0; S08 replaced with 0.47x NASA GSFC e000678 + settled inverted SVS 3822 dipole; full-res 720x720 S08 crop on NAS (sha 0d01e058...); next QA must be non-gemini"
         }
       ],
       "remaining_action": "Completed v05 build, 7/7 gates, PR #2134 and PR #2110 update; blocking for non-gemini QA + Chief Short PASS",
