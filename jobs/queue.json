@@ -590939,20 +590939,33 @@
           "at": "2026-12-19T00:58Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-19T00:58Z",
+          "by": "claudecode",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Re-render only the 9.00-12.35 s title card with the long's live title, re-run the gates, update the package",
+      "remaining_action": "Read the long's live title, then build v05 with only the title card changed",
       "due": "2026-12-23T18:00:00Z",
       "kind": "assembly",
       "plain": "Updating the Uranus cliff Short so its title card matches the long film's new title",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-19T00:50Z",
-        "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "of": 5,
+        "at": "2026-12-19T00:58Z",
+        "by": "claudecode",
+        "plan": [
+          "Read live long title",
+          "v05 builder",
+          "Render + gates",
+          "Manifest + SRT",
+          "PR"
+        ]
+      },
+      "taskKeys": [
+        "OWB:033"
+      ]
     },
     {
       "id": "J6392",
