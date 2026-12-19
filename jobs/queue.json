@@ -1,5 +1,5 @@
 {
-  "next_id": 6443,
+  "next_id": 6444,
   "jobs": [
     {
       "id": "J0001",
@@ -595080,6 +595080,37 @@
       "kind": "studio",
       "plain": "Upload and schedule the approved Quadrantids Short for Thu 31 Dec 11:30 London with Buffer mirror",
       "mini_only": true
+    },
+    {
+      "id": "J6443",
+      "title": "Quadrantids dated Short: draft tightened v02 script (~35-38 words) for <=13.0 s & >=70% timing gate",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Draft a tightened v02 spoken script for the Quadrantids dated-event Short (2027-01-04; air Thu 31 Dec 2026 11:30 London), after Acting Chief REJECTED all 4 v01 VO takes in J6434 (PR #2132 merged at 187f9066a4; 02_Video-Projects/_dated_shorts/2027-01-04_quadrantids_VO_v01.md).\n\nWhy v01 failed (empirical eleven_v3 data + algebraic constraint — read carefully):\n- On the 46-word v01 script, Ben Orbit Narrator on eleven_v3 (legacy preset, applied stability 0.5) read at 1.89–2.21 w/s (113–133 wpm), NOT 2.7 w/s:\n  - t01: 23.28 s, \"Earth\" 16.90 s (72.59%), post-answer R = 6.38 s (0.82 s pause after \"stream.\")\n  - t02: 23.76 s, \"Earth\" 16.54 s (69.61%), post-answer R = 7.22 s (1.40 s pause)\n  - t03: 24.32 s, \"Earth\" 17.74 s (72.94%), post-answer R = 6.58 s (1.18 s pause)\n  - t04: 20.80 s, \"Earth\" 14.46 s (69.52%), post-answer R = 6.34 s (0.80 s pause)\n- HARD ALGEBRAIC REQUIREMENT: Simultaneously passing answer start A <= 13.0 s AND answer share A/(A+R) >= 0.70 requires post-answer remainder R = (dur - A) <= (3/7)*A <= 5.57 s! With L4 at 13 words + a full period pause (R = 6.34–7.22 s), passing both gates is mathematically IMPOSSIBLE even if Lines 1–2 are trimmed!\n- Therefore, BOTH pre-answer (L1+L2+L3) AND post-answer (L4a+L4b) MUST be tightened proportionally for empirical eleven_v3 pace (2.05–2.20 w/s):\n  - Pre-answer (L1+L2+L3): trim from 33 words to ~25–27 words (target A = 11.6–12.4 s, safely <= 13.0 s).\n  - Post-answer (L4a+L4b): tighten from 13 words + full sentence break to ~9–11 words with NO heavy mid-L4 full-stop pause (target R = 4.4–5.0 s, safely <= 5.57 s).\n  - Total target: ~35–38 spoken words, predicted cut 16.4–17.6 s (inside 16.0–19.0 s), answer share ~71–74% (>= 70%), tail <= 0.6 s.\n\nHard factual & creative locks (ZERO new unverified facts):\n- Use ONLY facts already verified in 02_Video-Projects/_dated_shorts/2027-01-04_quadrantids_FACTS_v01.md and 02_Video-Projects/_dated_shorts/2027-01-04_quadrantids_CLAUDE_QUOTE_CHECK_v01.md (no new numbers, no new claims).\n- Preserve all verified anchors:\n  1. \"Quadrantid\" (KWOD-ran-tid British) + \"hours, not days\" surprise in Line 1 (frame-0 caption remains **HOURS**, NOT DAYS).\n  2. Verified speed/scale analogy (\"forty kilometres a second\" + \"London to Paris in under nine seconds\", backing s03 DATA overlay `344 KM IN 8.5 S`).\n  3. Answer begins on \"Earth\" (\"Earth cuts straight across a thin stream...\" or tight verified wording matching NASA \"thin stream of particles\" + \"perpendicular angle\", keeping it short enough for R <= 5.0 s).\n  4. \"January third\" verbatim (never \"January the third\") and seamless loop ending (\"because\" -> Line 1 \"Quadrantid meteors...\").\n- Keep all non-VO locks from 02_Video-Projects/_dated_shorts/2027-01-04_quadrantids_SCRIPT_LOCK_v01.md unchanged (Thu 31 Dec 11:30 London slot, Tue 29 Dec fallback, J6430 Flag #1 description wording, real NASA SDO Sun plate in s04, s03b real moving bridge between s03 and s04, credits + honest AI disclosure + containsSyntheticMedia=true).\n- Update the shot timing table (s01, s02, s03, s03b, s04, s05 — every shot <= 4.0 s, title banner clear of 0–2 s, s03 DATA bar, and \"Earth\" answer start) using the empirical 2.05–2.20 w/s model (plus sensitivity table across 1.95–2.30 w/s proving both A <= 13.0 s and A/(A+R) >= 70% hold with margin).\n\nDeliverables (£0 spend; no TTS; no self-lock; no merge):\n- Commit 02_Video-Projects/_dated_shorts/2027-01-04_quadrantids_SCRIPT_v02.md via PR from a clean worktree (zero media in git) and mark done/park for non-author Chief lock.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-19T20:51Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-19T20:51Z",
+          "by": "gemini",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Draft 02_Video-Projects/_dated_shorts/2027-01-04_quadrantids_SCRIPT_v02.md via PR and park for non-author Chief lock",
+      "due": "2026-12-21T12:00:00Z",
+      "for": "claudecode",
+      "kind": "script",
+      "plain": "Tighten Quadrantids Short script to ~35-38 words (both pre-answer and post-answer) so eleven_v3 hits 16-19 s and <=13.0 s / >=70%"
     }
   ],
   "focus": [
