@@ -590412,6 +590412,11 @@
           "at": "2026-12-19T13:30Z",
           "by": "relay",
           "what": "condition verification queued: J6412"
+        },
+        {
+          "at": "2026-12-19T13:32Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-19T19:40:00Z"
         }
       ],
       "remaining_action": "Wait for J6382 independent claudecode review and non-gemini elected Chief (claude after 00:41Z) Short PASS/FIX ruling on PR #2110",
@@ -590437,12 +590442,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "MET, unchanged at 07:36Z (J6401): J6392 non-producer QA = FIX (S08 19.40-22.08 s soft 2.00x upscale); review PR #2117 still OPEN unmerged; PR #2110 (v04) OPEN unmerged; FIX job J6393 (v05) open, unclaimed. v04 cannot get Short PASS. Chief: merge review PR #2117, then close J6381 as superseded by J6393 (python3 scripts/jobs.py done J6381 --agent <chief> --note \"v04 FIX per J6392; v05 in J6393\" --git) or reopen it. Nothing uploaded.",
-        "check_at": "2026-12-19T14:30:51+00:00",
-        "last_recheck": "J6401",
-        "checked_at": "2026-12-19T07:34:10+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6412"
+        "condition": "MET, unchanged at 13:38Z (J6412): J6392 non-producer QA = FIX (S08 19.40-22.08 s soft 2.00x upscale); review PR #2117 still OPEN unmerged; PR #2110 (v04) OPEN unmerged; FIX job J6393 (v05) open, unclaimed. v04 cannot get Short PASS. Chief: merge review PR #2117, then close J6381 as superseded by J6393 (python3 scripts/jobs.py done J6381 --agent <chief> --note \"v04 FIX per J6392; v05 in J6393\" --git) or reopen it. Nothing uploaded (no global_auroras entry in UPLOADS.json, no Short-4 package result).",
+        "check_at": "2026-12-19T19:40:00Z",
+        "last_recheck": "J6412",
+        "checked_at": "2026-12-19T13:32:40+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-18T21:26Z"
     },
