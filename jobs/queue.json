@@ -590936,24 +590936,30 @@
           "at": "2026-12-19T00:50Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-19T00:51Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: 7/7 gates rc=0 on sha 11acc687 (also gate_shorts_open with --meta/--vo); warns: S02 low detail, blur-pad 10-13 s, pace 109 BPM"
         }
       ],
-      "remaining_action": "Re-running the 7 Short gates on the v04 sha",
+      "remaining_action": "Checking frame sheets at frame 0, cuts and loop seam",
       "due": "2026-12-21T18:00:00Z",
       "for": "claudecode",
       "kind": "qa",
       "plain": "Independently checking the new aurora Short before it goes to Ben",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-19T00:50Z",
+        "at": "2026-12-19T00:51Z",
         "by": "claudecode",
         "plan": [
           "Verify sha + rerun 7 gates",
           "Frame sheets frame0/cuts/seam",
           "Captions, credits, live title",
           "FIX or park for Chief PASS"
-        ]
+        ],
+        "note": "7/7 gates rc=0 on sha 11acc687 (also gate_shorts_open with --meta/--vo); warns: S02 low detail, blur-pad 10-13 s, pace 1"
       },
       "taskKeys": [
         "OWB:031"
