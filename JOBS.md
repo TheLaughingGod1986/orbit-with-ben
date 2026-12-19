@@ -105,6 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6457 | mini | open | – | – | thumb · Field Order History St Nazaire and Torpedoes longs: build clearer thumbnails in the WOODEN BOAT layout |  |
 | J6458 | mini | open (after J6457) | – | – | review · Field Order History St Nazaire and Torpedoes longs: pick the new thumbnails at 168 px |  |
 | J6459 | mini | open (after J6458) | – | – | studio · Field Order History St Nazaire and Torpedoes longs: swap the live thumbnails to the picked designs (single swaps, no tests) |  |
+| J6460 | mini | open | – | – | studio · First-day check at 6 h: "The Engineer Who Tested a Dam-Busting Bomb With His Children's Marbles" (-wX7mzNM4DY) |  |
 
 Recently finished:
 
