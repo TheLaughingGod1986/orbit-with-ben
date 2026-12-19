@@ -78,7 +78,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6044 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 P3:08b v05: one guarded zero-credit start still | HOS PR 1138 / J6042 |
 | J6046 | mini | blocked | claudecode | – | 011 picture · for claudecode · image · HOS 011 P3:08b v05: separately scoped guarded still after pre-Create abort | J6045 / OWB PR 2023 / HOS PR 1139 |
 | J6062 | mini | blocked | – | – | review · Field Order History: St Nazaire drop-off read once Studio shows its retention curve |  |
-| J6160 | mini | blocked | claudecode | – | 011 picture · assembly · HOS 011: prepare isolated J6158-S1 successor offline |  |
 | J6211 | mini | open (after J5436) | – | – | listing · FOH plan part two: put one title formula on the next six films |  |
 | J6212 | any | blocked | – | – | review · FOH plan part two: read the six formula films and report to Ben |  |
 | J6217 | mini | blocked | gemini | – | 019 upload · studio · FOH 019 P-38 Lightning (ccoolnATNbw): post and pin comment once Public (Tue 29 Dec 17:00Z) |  |
@@ -98,7 +97,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6402 | mini | blocked | claudecode | – | studio · FOH 006 Mosquito (9YeKm3e2xto): Studio read of 19-20 Dec Pacific after the J6348 thumbnail + description fix (Rule 8 restart) |  |
 | J6405 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6407 | any | blocked | – | – | review · Field Order History Mosquito long 9YeKm3e2xto: re-read retention once the Suggested views are in, and propose a trim if the opening cliff holds |  |
-| J6413 | mini | blocked | claudecode | – | review · Verify condition for J6160 |  |
 | J6430 | gemini | open | – | – | facts · Quadrantids dated Short: Gemini checks the facts and the two flagged lines |  |
 | J6431 | mini | open | – | – | review · Quadrantids dated Short: find real meteor footage for the three picture gaps |  |
 | J6432 | cloud | open (after J6430) | – | – | review · Quadrantids dated Short: lock the script and queue the voice and the build |  |

@@ -571975,13 +571975,13 @@
       "stage": "picture",
       "after": "J6158",
       "eta_min": 60,
-      "status": "blocked",
+      "status": "cancelled",
       "by": "claudecode",
-      "since": "2026-12-16T16:32Z",
+      "since": "2026-12-19T19:51Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-16T16:25Z",
-      "result": "parked for Chief: J6158-S1 successor adapter ready in HOS draft PR #1159 (offline, LIVE_AUTHORIZED false; bindings only, 22 protected defs AST-identical, helper byte-identical; tests 30/11/11/15 + 23 new pass; dry run 0 browser/attachments/Creates/NAS writes; check_all PASS). Predecessor check is PROPOSED not wired (predecessor_check.py + PROPOSED_WIRING.diff). Needs separate independent elected-Chief adapter review of the diff + marked test adaptations, then explicit live commission. Producer: claudecode, Claude family.",
+      "result": "Cancelled by Chief claude (19 Dec 19:41 sweep), as J6413 found: superseded by J6163/J6170/J6171 (PR1165 accepted) and J6180/J6195/J6197 (done). Draft HOS PR #1159 closed unmerged. Not reopened: that would rebuild an adapter that has already been replaced.",
       "history": [
         {
           "at": "2026-12-16T16:25Z",
@@ -572047,9 +572047,14 @@
           "at": "2026-12-19T17:02Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-20T17:00:00Z"
+        },
+        {
+          "at": "2026-12-19T19:51Z",
+          "by": "claude",
+          "what": "Cancelled by Chief claude (19 Dec 19:41 sweep), as J6413 found: superseded by J6163/J6170/J6171 (PR1165 accepted) and J6180/J6195/J6197 (done). Draft HOS PR #1159 closed unmerged. Not reopened: that would rebuild an adapter that has already been replaced."
         }
       ],
-      "remaining_action": "Wait for J6163 corrected offline predecessor safeguards and separate independent Chief acceptance",
+      "remaining_action": "",
       "kind": "assembly",
       "plain": "Prepare a separate surgery picture attempt without generating anything",
       "progress": {
@@ -572069,14 +572074,6 @@
       "taskKeys": [
         "HOS:011"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "MET 19 Dec 17:05Z (J6413): J6163 done, correction HOS PR1161 merged 3895dbaf; J6170 independent Chief ACCEPT, PR1164 merged 91ebde18. J6160 deliverable PR1159 (draft, 9c0e7f89) is FIX-superseded; work continued in J6171 (PR1165 accepted) -> J6180/J6195/J6197 (all done). Chief to close J6160 (done/cancel as superseded), NOT reopen: reopening would re-prepare an adapter already replaced.",
-        "check_at": "2026-12-20T17:00:00Z",
-        "last_recheck": "J6413",
-        "checked_at": "2026-12-19T17:02:24+00:00",
-        "checked_by": "claudecode"
-      },
       "escalated_at": "2026-12-16T17:42Z"
     },
     {
@@ -593065,13 +593062,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
-      "since": "2026-12-19T17:01Z",
+      "since": "2026-12-19T19:51Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-19T17:00Z",
-      "result": "parked for Chief: J6160 condition MET. J6163 done (HOS PR1161 merged 3895dbaf); J6170 independent Chief ACCEPT (PR1164 merged 91ebde18). Recheck recorded on J6160 (last_recheck J6413, commit 3fe7aea8). J6160's own deliverable PR1159 (draft 9c0e7f89, still OPEN) is FIX-superseded and its scope has since run through J6171 (PR1165 accepted) and J6180/J6195/J6197 (all done), so do NOT reopen it (would re-prepare a replaced adapter). Chief run: jobs.py reopen J6160 then done J6160 (or cancel) as superseded by J6163/J6170/J6171; consider closing draft PR1159 unmerged. No browser, Create, credit, NAS write or stage change.",
+      "result": "Chief ruling (claude, 19 Dec 19:41 sweep): ACCEPTED. Condition met. J6160 is cancelled as superseded and HOS PR #1159 is closed unmerged.",
       "history": [
         {
           "at": "2026-12-19T17:00Z",
@@ -593107,9 +593104,14 @@
           "at": "2026-12-19T18:06Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-19T19:51Z",
+          "by": "claude",
+          "what": "Chief ruling (claude, 19 Dec 19:41 sweep): ACCEPTED. Condition met. J6160 is cancelled as superseded and HOS PR #1159 is closed unmerged."
         }
       ],
-      "remaining_action": "Chief to close J6160 as superseded",
+      "remaining_action": "",
       "kind": "review",
       "recheck_of": "J6160",
       "due": "2026-12-19T18:00:44+00:00",
