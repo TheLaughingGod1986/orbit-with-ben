@@ -103,11 +103,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6390 | any | open (after J6389) | – | – | 013 thumbs · for claudecode · review · History of Science Darwin long: non-maker 168 px check of thumbnail A v02 and C v02 |  |
 | J6391 | mini | open (after J6375) | – | – | 033 edit · assembly · Orbit Uranus Short 4 (Miranda cliff): v05 with the title card set to the long's live title |  |
 | J6393 | mini | open | – | – | 031 edit · for gemini · assembly · 031 Short 4 global_auroras v05: replace soft S08 (FIX from J6392) | PR #2117 |
-| J6394 | mini | claimed | claudecode | 2026-12-19T02:56Z | review · Verify condition for J5435 |  |
 | J6395 | mini | open | – | – | review · Verify condition for J6381 |  |
 
 Recently finished:
 
+- J6394 done: Verify condition for J5435 (Verified J5435 condition still unmet at 01:00Z 19 Dec: BREAKOUT_TESTS_2026-12.md line 87 still 'vidIQ score pending Claude cloud, 0/10 cr'; no vidIQ MCP on Mini; HOS PR #1025 OPEN, CONFLICTING/DIRTY vs HOS main d4562eb9, 0 reviews. HOS 011 status.json air now 2027-02-11. Recorded wait J5435 --recheck J6394, next check 2026-12-19T07:00Z. No live video changed.)
 - J6392 done: Orbit Magnetic Field Short (global auroras) v04: non-producer QA, then Short PASS (FIX: S08 19.40-22.08 s soft 2.00x HDEV upscale (agrees with J6382 PR #2111). 7/7 gates rc=0 on sha 11acc687, frame 0 subject+hook OK, cuts/seam clean, ASR=SRT verbatim, live title exact. Review PR #2117; FIX queued J6393 for gemini. Nothing merged/uploaded.)
 - J6388 done: Verify condition for J6381 (Condition NOT met: J6382 review done (PR #2111, FIX S08) but no non-gemini Chief ruling; PR #2110 and #2111 open. J6381 kept blocked, recheck 2026-12-19T04:45Z (last_recheck J6388).)
 - J6387 done: Verify condition for J6232 (J6232 condition verified NOT MET at 00:36Z 19 Dec: PR #1197 open with no review, 137 vo=doing, no Flow pricing/ai_spend reconciliation, no Chief build commission. Hold re-recorded (--recheck J6387), next check 2026-12-19T08:45Z.)
@@ -117,4 +117,3 @@ Recently finished:
 - J6382 done: Independent non-producer review of J6381: OWB 031 Short 4 (global_auroras v04, PR #2110) (done)
 - J6380 done: Verify condition for J3870 (done)
 - J6379 done: Verify condition for J6232 (done)
-- J6377 done: Retention autopsy (48h): "Solar System Explained: Every Planet in 12 Minutes" (7WOH8YGkPgU) (done)
