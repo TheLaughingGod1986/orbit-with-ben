@@ -25,8 +25,8 @@ from PIL import Image, ImageChops, ImageDraw, ImageEnhance, ImageFilter, ImageFo
 
 Image.MAX_IMAGE_PIXELS = None
 
-HERE = Path("/Users/benjaminoats/YouTube/orbit-with-ben/02_Video-Projects/033_Why-This-Planet-Has-21-Year-Winters/10_Shorts")
-REPO = Path("/Users/benjaminoats/YouTube/orbit-with-ben")
+HERE = Path(__file__).resolve().parent
+REPO = HERE.parents[2]
 NAS_FILM = Path(
     "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/"
     "033_Why-This-Planet-Has-21-Year-Winters"

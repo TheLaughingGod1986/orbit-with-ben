@@ -19,8 +19,8 @@ from PIL import Image, ImageChops, ImageDraw, ImageEnhance, ImageFilter, ImageFo
 
 Image.MAX_IMAGE_PIXELS = None
 
-HERE = Path("/Users/benjaminoats/YouTube/orbit-with-ben/02_Video-Projects/033_Why-This-Planet-Has-21-Year-Winters/10_Shorts")
-REPO = Path("/Users/benjaminoats/YouTube/orbit-with-ben")
+HERE = Path(__file__).resolve().parent
+REPO = HERE.parents[2]
 NAS_FILM = Path(
     "/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/"
     "033_Why-This-Planet-Has-21-Year-Winters"
@@ -37,7 +37,7 @@ BED_MP3 = NAS_FILM / "05_Music" / "uranus_score_bed_v01.mp3"
 KIT_DIR = NAS_FILM / "06_Sound-Effects" / "kit_v01"
 
 WORK = Path("/Volumes/MiniWork/scratch/033_short4_miranda_work_v03")
-UAT_ICLOUD = Path("/Users/benjaminoats/Library/Mobile Documents/com~apple~CloudDocs/OWB UAT/033_short04_v03")
+UAT_ICLOUD = Path.home() / "Library/Mobile Documents/com~apple~CloudDocs/OWB UAT/033_short04_v03"
 UAT_NAS = Path("/Volumes/data/mac-mini-archive/OWB UAT/033_short04_v03")
 
 sys.path.insert(0, str(REPO / "04_Audio/tools"))
