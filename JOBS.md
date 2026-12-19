@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6393 | mini | open | – | – | 031 edit · for gemini · assembly · 031 Short 4 global_auroras v05: replace soft S08 (FIX from J6392) | PR #2117 |
 | J6395 | mini | open | – | – | review · Verify condition for J6381 |  |
 | J6396 | mini | open | – | – | review · Verify condition for J5926 |  |
-| J6397 | mini | open | – | – | review · Verify condition for J6384 |  |
+| J6397 | mini | claimed | claudecode | 2026-12-19T03:06Z | review · Verify condition for J6384 |  |
 
 Recently finished:
 
