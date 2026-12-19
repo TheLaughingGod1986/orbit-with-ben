@@ -571918,6 +571918,11 @@
           "at": "2026-12-19T17:00Z",
           "by": "relay",
           "what": "condition verification queued: J6413"
+        },
+        {
+          "at": "2026-12-19T17:02Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-20T17:00:00Z"
         }
       ],
       "remaining_action": "Wait for J6163 corrected offline predecessor safeguards and separate independent Chief acceptance",
@@ -571941,13 +571946,12 @@
         "HOS:011"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "J6162 FIX (HOS PR #1160 merged dc45bdf4): disabled predecessor proposal requires J6163 correction (currently open/unclaimed, no HOS PR/branch yet) and separate independent Chief acceptance; no live commission. HOS PR #1159 remains draft at 9c0e7f89; J6115 permanently STOP-held.",
-        "check_at": "2026-12-19T18:00:44+00:00",
-        "last_recheck": "J6164",
-        "checked_at": "2026-12-16T17:08:07+00:00",
-        "checked_by": "gemini",
-        "recheck_task": "J6413"
+        "type": "input",
+        "condition": "MET 19 Dec 17:05Z (J6413): J6163 done, correction HOS PR1161 merged 3895dbaf; J6170 independent Chief ACCEPT, PR1164 merged 91ebde18. J6160 deliverable PR1159 (draft, 9c0e7f89) is FIX-superseded; work continued in J6171 (PR1165 accepted) -> J6180/J6195/J6197 (all done). Chief to close J6160 (done/cancel as superseded), NOT reopen: reopening would re-prepare an adapter already replaced.",
+        "check_at": "2026-12-20T17:00:00Z",
+        "last_recheck": "J6413",
+        "checked_at": "2026-12-19T17:02:24+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-16T17:42Z"
     },
