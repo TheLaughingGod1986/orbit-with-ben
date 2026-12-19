@@ -1,5 +1,5 @@
 {
-  "next_id": 6434,
+  "next_id": 6435,
   "jobs": [
     {
       "id": "J0001",
@@ -594605,6 +594605,37 @@
       "due": "2026-12-24T12:00:00Z",
       "kind": "video",
       "plain": "Generate two native 9:16 dark winter meteor sky shots for the Quadrantids Short using Flow Veo 3.1 - Lite",
+      "mini_only": true
+    },
+    {
+      "id": "J6434",
+      "title": "Quadrantids dated Short: record locked v01 voice-over and Scribe timing check",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Record the locked v01 voice-over for the Quadrantids dated-event Short (2027-01-04), after Chief script & slot lock J6432 (02_Video-Projects/_dated_shorts/2027-01-04_quadrantids_SCRIPT_LOCK_v01.md).\n\nLocked 46 spoken words (read verbatim as one continuous passage looping back to line 1; DO NOT change a spoken word):\n\"Quadrantid meteors peak for hours, not days. The grit, from one small asteroid, hits our air at forty kilometres a second: that's London to Paris in under nine seconds. So why so brief? Earth cuts straight across the thin stream. Look up on January third, because\"\n\nPronunciation & reading locks:\n- Pronounce \"Quadrantid\" as KWOD-ran-tid (British, per Claude quote check v01 and J6432).\n- Read \"January third\" verbatim (never \"January the third\": adding a word pushes answer start past 13.0 s).\n- Read \"kilometres\" in British English.\n\nTool, route & budget guard:\n- Mac mini only (`04_Audio/tools/vo_take.py --text`, `eleven_v3`, Ben Orbit Narrator, house Shorts pace).\n- Run dry-run and check live ElevenLabs subscription balance & spend guard first (ledger showed 53,787 credits on 19 Dec 2026); log every take in `scripts/ai_spend.py` immediately.\n- Hard cap: 1,200 characters TOTAL including retries (~260 chars/take = max 4 takes), £0 cash beyond existing subscription credits, no top-up or overage.\n\nHard Scribe & timing gate (never padded, never relabelled, never artificially sped up):\n- Run Scribe (`scribe_v2`) and `vo_check.py` word timestamps on every take.\n- Total cut runtime target: 16.0–19.0 s, loop tail <=0.6 s.\n- The answer (\"Earth cuts straight across the thin stream.\") MUST start at <=13.0 s AND >=70% of total cut runtime. Any take that misses is re-read within the 1,200-char cap; if all takes within the cap miss, report honestly and park for Chief (never pad or fudge).\n- Never claim to hear pronunciation from Scribe/text alone: if you have demonstrated `audio_input`, listen to the chosen take and verify KWOD-ran-tid, British \"kilometres\", verbatim \"January third\", and clean loop breath; otherwise note that audio verification is handed to the non-maker KEEP review job.\n\nDeliverables (no media in git; no self-KEEP):\n- Save raw takes, stems, Scribe word-timestamp JSON, and SHA-256 manifest on NAS: `/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/_dated_shorts/2027-01-04_quadrantids/02_Voiceover/v01/`.\n- Commit evidence note `02_Video-Projects/_dated_shorts/2027-01-04_quadrantids_VO_v01.md` (exact take metrics, character spend, Scribe start/end/answer timestamps, hashes, NAS paths) via PR and park for non-maker KEEP review. Do not claim KEEP or merge.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J6432",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-19T20:13Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-19T20:13Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Record locked 46-word VO via vo_take.py (<=1,200 chars, Scribe answer start <=13.0 s & >=70%), save stems/hashes on NAS and open VO_v01 PR",
+      "due": "2026-12-22T18:00:00Z",
+      "kind": "vo",
+      "plain": "Record the locked 46-word voice-over for the Quadrantids Short and verify KWOD-ran-tid and <=13.0 s answer start",
       "mini_only": true
     }
   ],
