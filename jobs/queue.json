@@ -594690,17 +594690,22 @@
           "at": "2026-12-19T20:24Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Recorded 4 takes (1,052/1,200 chars): t01=23.28s (Earth 16.90s), t02=23.76s (Earth 16.54s), t03=24.32s (Earth 17.74s), t04=20.80s (Earth 14.46s). All 4 miss 16.0-19.0s and <=13.0s answer gate; no 5th take permitted inside cap."
+        },
+        {
+          "at": "2026-12-19T20:25Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Audio listening completed on all 4 takes (KWOD-ran-tid, British kilometres, verbatim January third verified; all 4 missed 16-19s and <=13.0s timing bounds). Post-run live balance 53,296/128,179 logged; NAS SHA256SUMS.txt verified (51 files)."
         }
       ],
-      "remaining_action": "Running final audio checks and building NAS timing/SHA-256 manifest (all 4 takes within 1,200-char cap missed timing gate)",
+      "remaining_action": "Writing VO evidence note 2027-01-04_quadrantids_VO_v01.md and preparing PR",
       "due": "2026-12-22T18:00:00Z",
       "kind": "vo",
       "plain": "Record the locked 46-word voice-over for the Quadrantids Short and verify KWOD-ran-tid and <=13.0 s answer start",
       "mini_only": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-19T20:24Z",
+        "at": "2026-12-19T20:25Z",
         "by": "gemini",
         "plan": [
           "Check balance and audio capability",
@@ -594709,7 +594714,7 @@
           "Build SHA-256 manifest on NAS",
           "Commit evidence note PR and hand off"
         ],
-        "note": "Recorded 4 takes (1,052/1,200 chars): t01=23.28s (Earth 16.90s), t02=23.76s (Earth 16.54s), t03=24.32s (Earth 17.74s), t"
+        "note": "Audio listening completed on all 4 takes (KWOD-ran-tid, British kilometres, verbatim January third verified; all 4 misse"
       }
     },
     {
