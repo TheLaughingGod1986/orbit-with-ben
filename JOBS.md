@@ -105,10 +105,18 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6457 | mini | claimed | codex | 2026-12-19T23:54Z | thumb · Field Order History St Nazaire and Torpedoes longs: build clearer thumbnails in the WOODEN BOAT layout |  |
 | J6458 | mini | open (after J6457) | – | – | review · Field Order History St Nazaire and Torpedoes longs: pick the new thumbnails at 168 px |  |
 | J6459 | mini | open (after J6458) | – | – | studio · Field Order History St Nazaire and Torpedoes longs: swap the live thumbnails to the picked designs (single swaps, no tests) |  |
-| J6460 | mini | claimed | gemini | 2026-12-19T23:22Z | studio · First-day check at 6 h: "The Engineer Who Tested a Dam-Busting Bomb With His Children's Marbles" (-wX7mzNM4DY) |  |
 
 Recently finished:
 
+- J6460 done: First-day check at 6 h: "The Engineer Who Tested a Dam-Busting Bomb With His Children's Marbles" (-wX7mzNM4DY) ("The Engineer Who Tested a Dam-Busting Bomb With His Children's Marbles" (-wX7mzNM4DY) · Field Order History · long · went live Sat 19 Dec 17:00 London
+At 6 h: views 1 · Studio rank 3 of 9 · impressions 14 · click rate 0.0% · pinned question there · average viewed 69.0%
+
+Verdict: USUAL
+  - 1 views at 6 h; the last 8 checked at the same age had 1 (median).
+  - Studio ranks it 3 of 9 against our latest videos at the same age.
+
+Do now
+  - Nothing to fix.)
 - J6456 done: Field Order History Dambusters long -wX7mzNM4DY: swap the live thumbnail to the picked design (single swap, no test) (done)
 - J6455 done: Field Order History Dambusters long -wX7mzNM4DY: pick the new thumbnail at 168 px (KEEP E1 (60 FEET HIGH): NAS 08_Thumbs/J6454_v01/014_J6454_E1_60_feet_high_v01.jpg sha256 a7361763..53e1. REVIEW.md in PR #2143 (unmerged, with J6454 PR #2142; merge for Chief). J6456 swap released.)
 - J6454 done: Field Order History Dambusters long -wX7mzNM4DY: build two clearer thumbnails from the Lancaster-dropping-the-bomb photo (done)
@@ -118,4 +126,3 @@ Recently finished:
 - J6450 done: Quadrantids dated Short: draft tightened v03 script (27-28 pre / 8-9 post) calibrated on v02 pauses (Chief FIX applied on PR #2140 (commit 6e35ecca20, CI green, draft only, not merged): SCRIPT_v03 = Chief's line 'Earth crosses it squarely so mark January third because' (36w, 210ch, 27/9, 0 new facts). Recalibrated on NAS v02 t01-t04, it=in/at, base/stop/worst: t03 base 72.53-72.97%, t04 base 73.56-73.73% PASS all gates at +2.5 pp (matches Chief to 0.00); stop case passes 70% only; t01 too short, t02 Earth late (pace band D ~16.0-17.8 s). §3 row fixed, §4 s04/s05 windows updated, Chief rulings in §6. Ready for J6452 non-author lock.)
 - J6449 done: Orbit Magnetic Field Short (global auroras) v05: independent non-producer QA (PR #2134) (done)
 - J6448 done: Verify condition for J6435 (done)
-- J6447 done: Retention autopsy (7d): "Space Documentary for Sleep: A Slow Journey From the Moon to And" (13q4_EoLEN4) (done)
