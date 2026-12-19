@@ -593167,9 +593167,14 @@
           "at": "2026-12-19T19:43Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-19T19:44Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Inspected 7d RSI (Views 39, Avg% 16.03%, 0:30 40.0%, n=10 through-17-Dec curve), reconciled with J5226 PR #2121 (12-18 Dec PT: 453 impr, 1.1% CTR, 45 views, 332 Suggested), J6348 live swap, and J6407 22 Dec re-read; verified v04 master SHA-256"
         }
       ],
-      "remaining_action": "Reading 48h autopsy, 7d metrics, Studio data, and trim rules for WW2:006 (9YeKm3e2xto)",
+      "remaining_action": "Cutting and watching three 40 s retention-drop clips from ww2_006_mosquito_v04.mp4",
       "due": "2026-12-20T05:01:00Z",
       "kind": "review",
       "model": "gemini-argon",
@@ -593180,16 +593185,17 @@
       "autopsy": "9YeKm3e2xto@7d",
       "plain": "Analyse why viewers stayed or left on \"De Havilland Mosquito: Why It Was Made of Wood\" (7d) and write up to 3 fixes",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-19T19:43Z",
+        "at": "2026-12-19T19:44Z",
         "by": "gemini",
         "plan": [
           "Inspect metrics and curve",
           "Cut and watch 3 drop clips",
           "Write 7d autopsy and learnings",
           "Commit push and report"
-        ]
+        ],
+        "note": "Inspected 7d RSI (Views 39, Avg% 16.03%, 0:30 40.0%, n=10 through-17-Dec curve), reconciled with J5226 PR #2121 (12-18 D"
       },
       "taskKeys": [
         "WW2:006"
