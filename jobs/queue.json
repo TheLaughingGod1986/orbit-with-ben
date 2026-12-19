@@ -595899,19 +595899,29 @@
           "at": "2026-12-19T22:00Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-19T22:00Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "After J6450 pushes FIX to PR #2140, non-author Chief verifies 0 new facts & v02 math, merges via safe_pr_merge.py, and sets J6453 cap <=1,100 chars (5 takes)",
+      "remaining_action": "Reading PR #2140 and baseline Quadrantids docs",
       "due": "2026-12-21T18:00:00Z",
       "kind": "chief",
       "plain": "Non-author Chief reviews and locks tightened Quadrantids v03 script before v03 VO",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-19T22:00Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read PR #2140 and baseline docs",
+          "Verify fact, quote, loop, and non-VO locks",
+          "Independently verify v02 NAS timing math",
+          "Verify CI, privacy checks, and merge PR #2140",
+          "Record lock SHA, close J6452, and report"
+        ]
       }
     },
     {
