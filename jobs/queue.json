@@ -1,5 +1,5 @@
 {
-  "next_id": 6401,
+  "next_id": 6402,
   "jobs": [
     {
       "id": "J0001",
@@ -503756,13 +503756,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-10T16:45Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-10T16:44Z",
-      "result": "Waiting for: Time is the whole condition: the kickstart bar (Mosquito 9YeKm3e2xto airs Sat 12 Dec, Stuka YR4Hbvg5-iw Tue 15 Dec) can only be judged on Sat 19 Dec after the 06:40 tracker run. Reopen at 07:30Z 19 Dec, then check the four tests in the brief (300+ impressions in 48 h for either film, 50+ Mosquito views in week 1, 20+ views/day 12-18 Dec, 10 subscribers). If any test passes, post a note to Ben. If none does, write the strategy review by Mon 21 Dec 18:00 London. No vidIQ credits spent so far (0/100).",
+      "result": "",
       "history": [
         {
           "at": "2026-12-10T16:44Z",
@@ -503808,6 +503808,11 @@
           "at": "2026-12-16T22:49Z",
           "by": "claude",
           "what": "Ben 16 Dec: feeds the 24 Dec breakout readout; no separate strategy"
+        },
+        {
+          "at": "2026-12-19T07:30Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-19T07:30:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Judge Mosquito and Stuka against the kickstart bar on Sat 19 Dec; if all four tests miss, write the growth strategy review by Mon 21 Dec",
@@ -503821,25 +503826,7 @@
         "status": "open",
         "by": ""
       },
-      "open_claim": true,
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-10T16:46Z",
-        "by": "claudecode",
-        "plan": [
-          "Wait for Sat 19 Dec tracker run",
-          "Judge Mosquito and Stuka against the kickstart bar",
-          "Note to Ben, or strategy review by Mon 21 Dec"
-        ],
-        "note": "Claimed 16:45Z 10 Dec. Mosquito airs 12 Dec, Stuka 15 Dec; the bar can only be judged on 19 Dec, so this job goes on a d"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "Time is the whole condition: the kickstart bar (Mosquito 9YeKm3e2xto airs Sat 12 Dec, Stuka YR4Hbvg5-iw Tue 15 Dec) can only be judged on Sat 19 Dec after the 06:40 tracker run. Reopen at 07:30Z 19 Dec, then check the four tests in the brief (300+ impressions in 48 h for either film, 50+ Mosquito views in week 1, 20+ views/day 12-18 Dec, 10 subscribers). If any test passes, post a note to Ben. If none does, write the strategy review by Mon 21 Dec 18:00 London. No vidIQ credits spent so far (0/100).",
-        "check_at": "2026-12-19T07:30:00Z",
-        "release": "auto"
-      }
+      "open_claim": true
     },
     {
       "id": "J5381",
@@ -590189,6 +590176,11 @@
           "at": "2026-12-19T01:21Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-19T07:30:00Z"
+        },
+        {
+          "at": "2026-12-19T07:30Z",
+          "by": "relay",
+          "what": "condition verification queued: J6401"
         }
       ],
       "remaining_action": "Wait for J6382 independent claudecode review and non-gemini elected Chief (claude after 00:41Z) Short PASS/FIX ruling on PR #2110",
@@ -590215,10 +590207,11 @@
       "hold": {
         "type": "input",
         "condition": "MET 01:24Z (J6395): J6392 non-producer QA verdict recorded = FIX (S08 19.40-22.08 s soft 2.00x upscale; 7/7 gates rc=0 on sha 11acc687; review PR #2117 open). v04 cannot get Short PASS; FIX job J6393 (v05) is open. Chief: merge review PR #2117, then close J6381 as superseded by J6393 (python3 scripts/jobs.py done J6381 --agent <chief> --note \"v04 FIX per J6392; v05 in J6393\" --git) or reopen it. PR #2110 (v04) stays unmerged. Nothing uploaded.",
-        "check_at": "2026-12-19T07:30:00Z",
+        "check_at": "2026-12-19T08:30:43+00:00",
         "last_recheck": "J6395",
         "checked_at": "2026-12-19T01:21:46+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6401"
       },
       "escalated_at": "2026-12-18T21:26Z"
     },
@@ -591802,6 +591795,37 @@
       "taskKeys": [
         "WW2:007"
       ]
+    },
+    {
+      "id": "J6401",
+      "title": "Verify condition for J6381",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6381: MET 01:24Z (J6395): J6392 non-producer QA verdict recorded = FIX (S08 19.40-22.08 s soft 2.00x upscale; 7/7 gates rc=0 on sha 11acc687; review PR #2117 open). v04 cannot get Short PASS; FIX job J6393 (v05) is open. Chief: merge review PR #2117, then close J6381 as superseded by J6393 (python3 scripts/jobs.py done J6381 --agent <chief> --note \"v04 FIX per J6392; v05 in J6393\" --git) or reopen it. PR #2110 (v04) stays unmerged. Nothing uploaded.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6381 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-19T07:30Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-19T07:30Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for J6382 independent claudecode review and non-gemini elected Chief (claude after 00:41Z) Short PASS/FIX ruling on PR #2110",
+      "kind": "review",
+      "recheck_of": "J6381",
+      "due": "2026-12-19T08:30:43+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
