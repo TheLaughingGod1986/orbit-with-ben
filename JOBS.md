@@ -109,10 +109,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6426 | mini | open | – | – | for gemini · review · Packaging panel (gemini): OWB weekly thumbnail Bs, 19 Dec (light speed EARTH AGES 7X, Fermi NO ALIENS. WHY?, black hole INSIDE A BLACK HOLE carried from 12 Dec). Each is a Test & Compare B against the live A; judge hook, readability at 168 px, and style rules |  |
 | J6427 | mini | blocked | claudecode | – | review · Packaging panel (cursor): OWB weekly thumbnail Bs, 19 Dec (light speed EARTH AGES 7X, Fermi NO ALIENS. WHY?, black hole INSIDE A BLACK HOLE carried from 12 Dec). Each is a Test & Compare B against the live A; judge hook, readability at 168 px, and style rules |  |
 | J6428 | mini | open (after J6427) | – | – | review · Packaging panel decision: OWB weekly thumbnail Bs, 19 Dec (light speed EARTH AGES 7X, Fermi NO ALIENS. WHY?, black hole INSIDE A BLACK HOLE carried from 12 Dec). Each is a Test & Compare B against the live A; judge hook, readability at 168 px, and style rules |  |
-| J6429 | mini | claimed | claudecode | 2026-12-19T21:43Z | studio · OWB Gliese Test A Short (v6euXX2omz4): update description line 1 to live long title (J6417) | J6417 |
 
 Recently finished:
 
+- J6429 done: OWB Gliese Test A Short (v6euXX2omz4): update description line 1 to live long title (J6417) (v6euXX2omz4 description line 1 now 'What Happens When a Star Enters Our Solar System?' (Studio save 200, Studio reload + Data API readback SHA 085aa05e, tail byte-identical, protected fields unchanged). Records + receipt in worker PR #2127 for Chief merge.)
 - J6422 done: Verify condition for J4659 (J4659 condition NOT MET: HOS PRs 1127/1128/1129/1131/1132 OPEN, unchanged since 15 Dec; J5989/J5926 still blocked; account.jsonl line 423 J2241:t1 posted, unreversed. Hold recheck recorded (43bbd67207), next check 2026-12-20T06:30Z. Chief ruling still needed. No spend, no live changes.)
 - J6420 done: Verify condition for J3582 (NOT MET (19 Dec 18:15Z). J5380 kickstart bar missed and folded into the J5436 24 Dec readout; ww2 RULES still pause new Shorts and bar a Shorts restart proposal before that readout; referral gate unmet (J4740/J5049); WW2:009 air empty, held 4/6. J3582 kept blocked, recheck recorded, next check 2026-12-25T12:00Z.)
 - J6419 done: Verify condition for J3579 (J3579 condition not met; wait recorded (last_recheck J6419, next check 25 Dec 15:30Z). FOH Shorts pause stands (no Chief/Ben lift; J5380 kickstart missed, feeds J5436 24 Dec readout); J3823 008 VO still held, lane red until 25 Dec 15:00Z pending Chief ruling.)
@@ -122,4 +122,3 @@ Recently finished:
 - J6412 done: Verify condition for J6381 (done)
 - J6411 done: Verify condition for J6044 (done)
 - J6410 done: Verify condition for J3581 (J3581 condition NOT met; hold re-recorded (last_recheck J6410), next check 2026-12-25T12:00Z after the J5436 24 Dec readout. J5380 missed all 4 kickstart tests and per Ben 16 Dec did not restart Shorts; ww2 Rule 1 still 'New Shorts stay paused'; 009 air='' and J4505 still blocked; brief still mismatches v06.)
-- J6409 done: Verify condition for J3578 (done)
