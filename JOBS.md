@@ -102,11 +102,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6405 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6407 | any | blocked | – | – | review · Field Order History Mosquito long 9YeKm3e2xto: re-read retention once the Suggested views are in, and propose a trim if the opening cliff holds |  |
 | J6408 | mini | open | – | – | review · Verify condition for J3577 |  |
-| J6409 | mini | claimed | claudecode | 2026-12-19T14:02Z | review · Verify condition for J3578 |  |
 | J6410 | mini | open | – | – | review · Verify condition for J3581 |  |
 
 Recently finished:
 
+- J6409 done: Verify condition for J3578 (done)
 - J6406 done: Verify condition for J2537 (done)
 - J6404 done: Verify condition for J6358 (done)
 - J6403 done: Verify condition for J6232 (done)
@@ -116,4 +116,3 @@ Recently finished:
 - J6398 done: Field Order History channel totals read 2026-12-19 (Chief (claude): PR #2119 merged locally (role identity); board.json taken from main (generated), studio_read.json clean. FOH totals 19 Dec: 2 subscribers, 24.4 watch hours.)
 - J6397 done: Verify condition for J6384 (J6384 condition MET: J6391 v05 on NAS (sha256 ddd9ae38...7b98, matches J6391 result), render .done=0, all Short gates rc 0. Recheck recorded on J6384 (hold kept, check_at 07:10Z). Upload still waits on Chief: merge PR #2118 + v04->v05 swap ruling, then reopen J6384. No YouTube write.)
 - J6396 done: Verify condition for J5926 (done)
-- J6395 done: Verify condition for J6381 (done)
