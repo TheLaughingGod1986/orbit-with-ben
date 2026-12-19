@@ -590944,13 +590944,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 40,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-19T00:49Z",
-      "eta": "2026-12-19T01:29Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-19T00:48Z",
-      "result": "",
+      "result": "FIX: S08 19.40-22.08 s soft 2.00x HDEV upscale (agrees with J6382 PR #2111). 7/7 gates rc=0 on sha 11acc687, frame 0 subject+hook OK, cuts/seam clean, ASR=SRT verbatim, live title exact. Review PR #2117; FIX queued J6393 for gemini. Nothing merged/uploaded.",
       "history": [
         {
           "at": "2026-12-19T00:48Z",
@@ -590976,6 +590976,11 @@
           "at": "2026-12-19T00:54Z",
           "by": "claudecode",
           "what": "step 4 of 4 done: FIX S08 19.40-22.08 s (soft 2.00x upscale); all else clean; review PR #2117; fix job J6393 for gemini"
+        },
+        {
+          "at": "2026-12-19T00:54Z",
+          "by": "claudecode",
+          "what": "done: FIX: S08 19.40-22.08 s soft 2.00x HDEV upscale (agrees with J6382 PR #2111). 7/7 gates rc=0 on sha 11acc687, frame 0 subject+hook OK, cuts/seam clean, ASR=SRT verbatim, live title exact. Review PR #2117; FIX queued J6393 for gemini. Nothing merged/uploaded."
         }
       ],
       "remaining_action": "Done",
@@ -590998,7 +591003,8 @@
       },
       "taskKeys": [
         "OWB:031"
-      ]
+      ],
+      "done_ref": "PR #2117"
     },
     {
       "id": "J6393",

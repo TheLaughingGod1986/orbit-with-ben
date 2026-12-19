@@ -102,11 +102,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6389 | mini | open | – | – | 013 thumbs · for gemini · thumb · History of Science Darwin long: build thumbnail A v02 (smaller Explorer) and C v02 (locked drawer, DON'T OPEN IT) |  |
 | J6390 | any | open (after J6389) | – | – | 013 thumbs · for claudecode · review · History of Science Darwin long: non-maker 168 px check of thumbnail A v02 and C v02 |  |
 | J6391 | mini | open (after J6375) | – | – | 033 edit · assembly · Orbit Uranus Short 4 (Miranda cliff): v05 with the title card set to the long's live title |  |
-| J6392 | mini | claimed | claudecode | 2026-12-19T01:29Z | 031 edit · for claudecode · qa · Orbit Magnetic Field Short (global auroras) v04: non-producer QA, then Short PASS |  |
 | J6393 | mini | open | – | – | 031 edit · for gemini · assembly · 031 Short 4 global_auroras v05: replace soft S08 (FIX from J6392) | PR #2117 |
 
 Recently finished:
 
+- J6392 done: Orbit Magnetic Field Short (global auroras) v04: non-producer QA, then Short PASS (FIX: S08 19.40-22.08 s soft 2.00x HDEV upscale (agrees with J6382 PR #2111). 7/7 gates rc=0 on sha 11acc687, frame 0 subject+hook OK, cuts/seam clean, ASR=SRT verbatim, live title exact. Review PR #2117; FIX queued J6393 for gemini. Nothing merged/uploaded.)
 - J6388 done: Verify condition for J6381 (Condition NOT met: J6382 review done (PR #2111, FIX S08) but no non-gemini Chief ruling; PR #2110 and #2111 open. J6381 kept blocked, recheck 2026-12-19T04:45Z (last_recheck J6388).)
 - J6387 done: Verify condition for J6232 (J6232 condition verified NOT MET at 00:36Z 19 Dec: PR #1197 open with no review, 137 vo=doing, no Flow pricing/ai_spend reconciliation, no Chief build commission. Hold re-recorded (--recheck J6387), next check 2026-12-19T08:45Z.)
 - J6386 done: Verify condition for J6308 (done)
@@ -116,4 +116,3 @@ Recently finished:
 - J6380 done: Verify condition for J3870 (done)
 - J6379 done: Verify condition for J6232 (done)
 - J6377 done: Retention autopsy (48h): "Solar System Explained: Every Planet in 12 Minutes" (7WOH8YGkPgU) (done)
-- J6376 done: OWB 032 Short 5 (slow-motion rain) v05: stage for Ben's watch (done)
