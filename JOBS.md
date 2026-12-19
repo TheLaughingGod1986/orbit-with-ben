@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6414 | mini | open | – | – | review · `gemini-argon` · Retention autopsy (7d): "De Havilland Mosquito: Why It Was Made of Wood" (9YeKm3e2xto) |  |
 | J6417 | mini | blocked | claudecode | – | studio · First-day check at 6 h: "Is a Star Really Coming Towards Us?" (v6euXX2omz4) |  |
 | J6418 | mini | blocked | claudecode | – | review · Weekly OWB audit: our YouTube numbers + competitors -> next-video improvements |  |
-| J6420 | mini | open | – | – | review · Verify condition for J3582 |  |
+| J6420 | mini | claimed | macbook-2 | 2026-12-19T20:05Z | review · Verify condition for J3582 |  |
 
 Recently finished:
 
