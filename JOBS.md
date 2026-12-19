@@ -101,6 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6433 | mini | open (after J6432) | – | – | video · Quadrantids dated Short: generate native 9:16 Flow Veo 3.1 - Lite shots for GAP A (s01) and GAP C (s05) |  |
 | J6434 | mini | open (after J6432) | – | – | vo · Quadrantids dated Short: record locked v01 voice-over and Scribe timing check |  |
 | J6435 | mini | open (after J6433) | – | – | review · Quadrantids dated Short: non-maker KEEP review of J6433 Flow shots (s01, s05) and J6434 VO take |  |
+| J6436 | mini | open | – | – | qa · Quadrantids dated Short: independent non-maker review of v01 cut and packaging |  |
 
 Recently finished:
 
