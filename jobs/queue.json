@@ -1,5 +1,5 @@
 {
-  "next_id": 6439,
+  "next_id": 6440,
   "jobs": [
     {
       "id": "J0001",
@@ -594780,6 +594780,37 @@
       "due": "2026-12-30T18:00:00Z",
       "kind": "studio",
       "plain": "Upload and schedule the approved Quadrantids Short for Thu 31 Dec 11:30 London with Buffer mirror",
+      "mini_only": true
+    },
+    {
+      "id": "J6439",
+      "title": "Quadrantids dated Short: assemble v01 cut (9:16), graphics, music, SFX and packaging",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Assemble v01 of the Quadrantids dated-event Short (2027-01-04, 1080x1920 full-bleed 9:16) and build its upload package after Chief script lock J6432 (`02_Video-Projects/_dated_shorts/2027-01-04_quadrantids_SCRIPT_LOCK_v01.md`) and non-maker KEEP on J6433 Flow shots + v01 VO.\n\nSlot lock: Thu 31 Dec 2026 11:30 London (fallback Tue 29 Dec 11:30 London only if 31 Dec is taken). Ben's watch due Tue 29 Dec 2026.\n\nMandatory shot plan (every shot <=4.0 s, full-bleed 1080x1920, ZERO blurred pillarboxes/bars, ZERO two code graphics back to back):\n- s01 (0.00–~2.6 s, FRAME 0, \"Quadrantid meteors peak for hours, not days.\"): J6433 KEEP Flow Veo 3.1 - Lite native 9:16 meteor sky, already moving on frame 0; caption `**HOURS**, NOT DAYS` (3 tokens, yellow `#FFE000` on `HOURS`, clear of meteor streaks).\n- s02 (~2.8–6.6 s, \"The grit, from one small asteroid, hits our air at forty kilometres a second:\"): Commons `File:Perseiden.Echtzeit.2020-08-12.webm` (CC0, Bautsch, 2.20–6.00 s, `crop=608:1080:766:0` -> `1080x1920`, 1.776x). Lift dark sky cleanly to pass `polish_gate` near-black AND verify meteor streak readability at 168 px / 390 px phone size (if unreadable without faking, report honestly and park for Chief).\n- s03 (~6.6–10.9 s, \"that's London to Paris in under nine seconds.\"): Own `code_graphics.py` London-to-Paris scale graphic on real NASA Blue Marble Earth (`NASA/GSFC/Reto Stöckli`) with synced moving dot + the Short's SINGLE animated teaching overlay (`DATA` bar: `344 KM IN 8.5 S`, inside 16:9 centre band, clear of 0–2 s and 9–14 s title banner).\n- s03b (~10.9–12.7 s, \"So why so brief?\" — MANDATORY RULE FIX from J6431): Real moving NASA/ESA orbital or night-Earth footage separating s03 and s04 so NO two code graphics run back to back (`studio/RULES.md`). Clear from `images.nasa.gov` or existing cleared OWB space library; NEVER reuse the NASA ISS Geminids meteor clip (Geminids Short asset) or ESO Geminids; NEVER reuse within 10 s of s01/s02/s05; native 9:16 crop <=2.35x upscale; zero burned-in text/logos. Title banner (~9.0–12.2 s) finishes cleanly >=0.6 s before the answer starts.\n- s04 (~12.8–14.5 s, \"Earth cuts straight across the thin stream.\"): Own `code_graphics.py` 2003 EH1 stream-crossing orbit diagram (read exact JPL SBDB elements for `(196256) 2003 EH1`, `i = 70.9 deg`) using a cleared REAL NASA SDO/SOHO Sun plate + REAL NASA Blue Marble Earth (NO flat Sun disc — J6430 Flag #2, no waiver). Lift dark-navy canvas above `polish_gate` near-black. Keep s04 unlabelled so s03 remains the Short's single teaching overlay.\n- s05 (~14.5–18.24 s + <=0.6 s tail, \"Look up on January third, because\"): J6433 KEEP Flow Veo 3.1 - Lite native 9:16 winter treeline meteor sky, hard-cutting seamlessly back to s01 frame 0 (no end card, no CTA, loop tail <=0.6 s).\n\nAudio, finishing & packaging:\n- Own Short music bed (`04_Audio/tools/generate_music_bed.py`, Pace + NOT brief, subscription credits only, £0 cash; log in `ai_spend.py`; full runtime, `music_gate.py` PASS).\n- House SFX (`scripts/sfx_kit.py make` & `sfx_kit.py level` PASS): frame-0 whoosh/impact + optional subtle tick on s03 DATA bar; zero native video audio.\n- Fine film grain over dark space (`noise=alls=4:allf=t`), full mix ~-14 LUFS / -1 dBTP, CFR delivery.\n- Build `11_Upload-Package/` on NAS using locked copy in `2027-01-04_quadrantids_SCRIPT_LOCK_v01.md` §4 (includes J6430 Flag #1 geographic-scope wording, complete Credits for Bautsch CC0 / NASA Blue Marble / NASA SDO / s03b NASA credit, honest AI disclosure line, `containsSyntheticMedia: true`, cover still `BLINK AND **MISS IT**` verified with `thumb_preview.py short`, social copy, 9 tags, zero on-screen credit labels).\n\nHard gates (ALL must PASS before parking for non-maker review):\n- `gate_shorts_open.py check <short.mp4> --air-date 2026-12-31`\n- `picture_qa.py`, `polish_gate`, `music_gate.py`, `sfx_kit.py level`, `thumb_preview.py short`\n- Verify total cut 16.0–19.0 s, tail <=0.6 s, Scribe answer start <=13.0 s & >=70%.\n\nDeliverables (no media in git; no self-PASS; no YouTube/Studio/Buffer write):\n- Save master MP4, stems, `11_Upload-Package/`, contact sheets, and gate logs on NAS `/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/_dated_shorts/2027-01-04_quadrantids/09_Delivery/v01/`.\n- Commit build & gate report `02_Video-Projects/_dated_shorts/2027-01-04_quadrantids_BUILD_v01.md` via PR and hand off to independent non-maker review.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J6435",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-19T20:15Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-19T20:15Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Assemble 1080x1920 v01 cut (with s03b moving bridge and real SDO Sun plate in s04), run all hard gates and deliver to NAS for review",
+      "due": "2026-12-27T18:00:00Z",
+      "kind": "assembly",
+      "plain": "Build the Quadrantids dated Short cut, graphics, music, SFX and upload package",
       "mini_only": true
     }
   ],
