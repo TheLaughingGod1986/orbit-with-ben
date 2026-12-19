@@ -587429,13 +587429,13 @@
       "stage": "",
       "after": "",
       "eta_min": 45,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-19T08:06Z",
-      "eta": "2026-12-19T08:51Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-18T08:54Z",
-      "result": "",
+      "result": "parked for Chief: work complete and verified (description v04 08:09:34Z + thumbnail A->C 08:09:37Z on 9YeKm3e2xto, Studio + API readback match; records ww2 PR #515; J6402 queued). jobs.py done refuses it as a video swap job: the title '9YeKm3e2xto: swap to the colour NO GUNS thumbnail' matches SWAP_RE, whose verify-swap gate needs the old copy Private + unscheduled, which can't apply to a thumbnail swap on a public long. Chief: close J6348 as done and merge PR #515.",
       "history": [
         {
           "at": "2026-12-18T08:54Z",
@@ -587471,6 +587471,11 @@
           "at": "2026-12-19T08:12Z",
           "by": "claudecode",
           "what": "step 6 of 6 done: Recorded in ww2 PR #515; J6402 queued for the 19-20 Dec read (21 Dec 17:10Z); thread posted."
+        },
+        {
+          "at": "2026-12-19T08:13Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: work complete and verified (description v04 08:09:34Z + thumbnail A->C 08:09:37Z on 9YeKm3e2xto, Studio + API readback match; records ww2 PR #515; J6402 queued). jobs.py done refuses it as a video swap job: the title '9YeKm3e2xto: swap to the colour NO GUNS thumbnail' matches SWAP_RE, whose verify-swap gate needs the old copy Private + unscheduled, which can't apply to a thumbnail swap on a public long. Chief: close J6348 as done and merge PR #515."
         }
       ],
       "remaining_action": "Done; PR #515 waits for Chief merge",
