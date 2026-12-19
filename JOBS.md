@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6407 | any | blocked | – | – | review · Field Order History Mosquito long 9YeKm3e2xto: re-read retention once the Suggested views are in, and propose a trim if the opening cliff holds |  |
 | J6408 | mini | open | – | – | review · Verify condition for J3577 |  |
 | J6409 | mini | claimed | claudecode | 2026-12-19T14:02Z | review · Verify condition for J3578 |  |
-| J6410 | mini | claimed | macbook | 2026-12-19T14:02Z | review · Verify condition for J3581 |  |
+| J6410 | mini | open | – | – | review · Verify condition for J3581 |  |
 
 Recently finished:
 
