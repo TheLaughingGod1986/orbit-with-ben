@@ -596615,13 +596615,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-19T23:17Z",
-      "eta": "2026-12-19T23:47Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-19T23:10Z",
-      "result": "",
+      "result": "Chief publication review accepted. PR 2145 exact head 951486a5c0 merged at 30a0c60a4d; ruling jobs/reviews/J6461/REVIEW.md merged via PR 2146 at f137be5d6c. 13 privacy tests, full diff/image inspection and source/NAS hashes verified. Accept J6457 build completeness; J6458 selects independently, J6459 stays dependent on J6458. No thumbnail KEEP, live change or spend.",
       "history": [
         {
           "at": "2026-12-19T23:10Z",
@@ -596652,6 +596652,11 @@
           "at": "2026-12-19T23:17Z",
           "by": "codex",
           "what": "step 3 of 3 done: Chief review complete: PR 2145 merged at 30a0c60a4d; ruling PR 2146 merged at f137be5d6c. Exact evidence accepted; J6458 retains independent selection and J6459 remains dependent on that ruling."
+        },
+        {
+          "at": "2026-12-19T23:17Z",
+          "by": "codex",
+          "what": "done: Chief publication review accepted. PR 2145 exact head 951486a5c0 merged at 30a0c60a4d; ruling jobs/reviews/J6461/REVIEW.md merged via PR 2146 at f137be5d6c. 13 privacy tests, full diff/image inspection and source/NAS hashes verified. Accept J6457 build completeness; J6458 selects independently, J6459 stays dependent on J6458. No thumbnail KEEP, live change or spend."
         }
       ],
       "remaining_action": "Close the verified publication handoff and release the existing independent selection step",
@@ -596681,7 +596686,8 @@
       "taskKeys": [
         "WW2:004",
         "WW2:005"
-      ]
+      ],
+      "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2146"
     },
     {
       "id": "J6462",

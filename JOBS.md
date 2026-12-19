@@ -105,11 +105,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6457 | mini | blocked | codex | – | thumb · Field Order History St Nazaire and Torpedoes longs: build clearer thumbnails in the WOODEN BOAT layout |  |
 | J6458 | mini | open (after J6457) | – | – | review · Field Order History St Nazaire and Torpedoes longs: pick the new thumbnails at 168 px |  |
 | J6459 | mini | open (after J6458) | – | – | studio · Field Order History St Nazaire and Torpedoes longs: swap the live thumbnails to the picked designs (single swaps, no tests) |  |
-| J6461 | mini | claimed | codex | 2026-12-19T23:47Z | for codex · assembly · Publish J6457 via Claude Code after privacy review (951486a5c0) |  |
 | J6462 | mini | claimed | macbook-2 | 2026-12-20T01:14Z | review · Verify condition for J5989 |  |
 
 Recently finished:
 
+- J6461 done: Publish J6457 via Claude Code after privacy review (951486a5c0) (Chief publication review accepted. PR 2145 exact head 951486a5c0 merged at 30a0c60a4d; ruling jobs/reviews/J6461/REVIEW.md merged via PR 2146 at f137be5d6c. 13 privacy tests, full diff/image inspection and source/NAS hashes verified. Accept J6457 build completeness; J6458 selects independently, J6459 stays dependent on J6458. No thumbnail KEEP, live change or spend.)
 - J6460 done: First-day check at 6 h: "The Engineer Who Tested a Dam-Busting Bomb With His Children's Marbles" (-wX7mzNM4DY) ("The Engineer Who Tested a Dam-Busting Bomb With His Children's Marbles" (-wX7mzNM4DY) · Field Order History · long · went live Sat 19 Dec 17:00 London
 At 6 h: views 1 · Studio rank 3 of 9 · impressions 14 · click rate 0.0% · pinned question there · average viewed 69.0%
 
@@ -127,4 +127,3 @@ Do now
 - J6451 cancelled: Quadrantids dated Short: non-author Chief lock of v03 script split (after J6450) ()
 - J6450 done: Quadrantids dated Short: draft tightened v03 script (27-28 pre / 8-9 post) calibrated on v02 pauses (Chief FIX applied on PR #2140 (commit 6e35ecca20, CI green, draft only, not merged): SCRIPT_v03 = Chief's line 'Earth crosses it squarely so mark January third because' (36w, 210ch, 27/9, 0 new facts). Recalibrated on NAS v02 t01-t04, it=in/at, base/stop/worst: t03 base 72.53-72.97%, t04 base 73.56-73.73% PASS all gates at +2.5 pp (matches Chief to 0.00); stop case passes 70% only; t01 too short, t02 Earth late (pace band D ~16.0-17.8 s). §3 row fixed, §4 s04/s05 windows updated, Chief rulings in §6. Ready for J6452 non-author lock.)
 - J6449 done: Orbit Magnetic Field Short (global auroras) v05: independent non-producer QA (PR #2134) (done)
-- J6448 done: Verify condition for J6435 (done)
