@@ -590901,7 +590901,7 @@
     {
       "id": "J6390",
       "title": "History of Science Darwin long: non-maker 168 px check of thumbnail A v02 and C v02",
-      "needs": "any",
+      "needs": "mini",
       "repo": "hos",
       "body": "Not the maker (gemini built J6389). Read DECISION.md (J6308) and the J6389 PR sheets.\n\n**Score each arm:**\n- HOOK, BAND, PHONE (168×94);\n- facts against `FACT_NOTES_v02`;\n- for C v02: the drawer really reads as locked, and no year appears.\n\nWrite `jobs/reviews/<this job>/REVIEW.md` with KEEP or FIX (exact changes). On KEEP, the Chief merges the HOS PR and the upload package takes A v02 as launch and C v02 as Test & Compare B. £0.\n",
       "ref": "",
@@ -590910,8 +590910,8 @@
       "after": "J6389",
       "eta_min": 30,
       "status": "open",
-      "by": "claudecode",
-      "since": "2026-12-19T01:18Z",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-19T00:48Z",
@@ -590941,11 +590941,15 @@
           "at": "2026-12-19T04:44Z",
           "by": "claude",
           "what": "Chief (claude, 19 Dec 04:5xZ): re-pinned to gemini, which is not the maker (claudecode built J6389, HOS PR #1218). Claude cloud cannot do it: the sheets are on the NAS, not in git. If gemini is still out of usage at the 09:41 sweep, the Chief re-pins it to codex (back 21 Dec). HOS 013 airs Thu 31 Dec, so there is time."
+        },
+        {
+          "at": "2026-12-19T06:14Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred codex): Gemini out of usage; next in its chain: codex"
         }
       ],
       "remaining_action": "Non-maker 168 px check of A v02 and C v02 (HOS PR #1218) against DECISION.md; KEEP or FIX",
       "due": "2026-12-24T12:00:00Z",
-      "for": "gemini",
       "kind": "review",
       "plain": "Checking the Darwin film's new thumbnails at phone size before they're used",
       "progress": {
@@ -590956,7 +590960,15 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       },
-      "escalated_at": "2026-12-19T02:18Z"
+      "escalated_at": "2026-12-19T02:18Z",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "gemini",
+        "model": "",
+        "status": "open",
+        "by": "claudecode"
+      },
+      "open_claim": true
     },
     {
       "id": "J6391",
