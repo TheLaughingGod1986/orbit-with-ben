@@ -1,5 +1,5 @@
 {
-  "next_id": 6407,
+  "next_id": 6408,
   "jobs": [
     {
       "id": "J0001",
@@ -592386,6 +592386,42 @@
           "Record wait with recheck",
           "Finish and report"
         ]
+      }
+    },
+    {
+      "id": "J6407",
+      "title": "Field Order History Mosquito long 9YeKm3e2xto: re-read retention once the Suggested views are in, and propose a trim if the opening cliff holds",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "**Why (Ben, 19 Dec: \"Can we check the retention to see if we can improve the CTR\"):**\n- Retention, YouTube Analytics through 17 Dec: 110% at 0:14 falls to 30% at 1:10, then flat at 20% to 16:19, with an average of 16%. But that curve is only about 10 viewers.\n- The 48 h autopsy found the first 30 s are dark text and diagram slides, and the plane isn't named until 1:07.\n- Views have since jumped (21 to 46, 18–19 Dec, from the Suggested trial), so a readable curve is coming.\n\n**When:** after the 06:40 snapshot of 22 Dec (analytics through about 20 Dec).\n\n**What to do:**\n1. Read the retention curve and lifetime views in `channels/ww2/05_Analytics/snapshots/<22 Dec>.json` (`analytics.retention` for 9YeKm3e2xto). Count the viewers behind the curve from its step size.\n2. Apply the retention-trim rule (AGENTS.md: about 100+ views or 300+ impressions; one clear drop, not a slide; whole sentences).\n3. If a cliff of 30+ points inside 0:00–1:10 holds with 30 or more viewers, map it to the captions (`11_Upload-Package/ww2_006_en-GB_v03.srt`) and the edit plan (`07_Edit/EDIT_PLAN_v03.json`). Propose one cut that keeps whole sentences: for example, start at the first archive photo (about 0:30) or at \"The de Havilland Mosquito carried no gun turrets\" (1:07). Park it for the Chief with the graph, in/out times and the lines removed.\n4. If the curve is still under 30 viewers, record the read and set a new date hold for 3 more days.\n\nRead-only, £0, no Studio change in this job.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 30,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-19T12:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-19T12:00Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Read Mosquito's retention from the 22 Dec snapshot and propose a trim only if the early cliff holds with 30+ viewers",
+      "due": "2026-12-23T12:00:00Z",
+      "kind": "review",
+      "plain": "Checking where viewers leave the Mosquito film once there's enough data, to see if its slow start should be cut",
+      "hold": {
+        "type": "date",
+        "condition": "22 Dec 06:40 snapshot written (analytics through about 20 Dec).",
+        "check_at": "2026-12-22T07:30:00Z",
+        "release": "auto"
       }
     }
   ],
