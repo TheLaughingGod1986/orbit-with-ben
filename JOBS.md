@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6506 | mini | blocked | – | – | thumb · Field Order History B-29 long RqYjADxvJy8: repackage the thumbnail in the house band layout after the readout |  |
 | J6507 | mini | blocked | – | – | studio · Field Order History: check the four rising films' end screens for a TV audience, after the readout |  |
 | J6515 | mini | blocked | codex | – | assembly · Quadrantids dated Short: v02 polish (s04 Sun scale and grade, house encode) |  |
-| J6516 | mini | open (after J6517) | – | – | for gemini · qa · `gemini-argon` · Quadrantids dated Short: non-maker re-check of v02 |  |
+| J6516 | mini | claimed | gemini | 2026-12-20T16:04Z | for gemini · qa · `gemini-argon` · Quadrantids dated Short: non-maker re-check of v02 |  |
 | J6518 | mini | blocked | codex | – | assembly · Validate PR 2169 for safe Chief merge |  |
 | J6519 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6518 via Claude Code after privacy review (510c619608) |  |
 
