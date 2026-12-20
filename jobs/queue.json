@@ -598294,19 +598294,30 @@
           "at": "2026-12-20T05:21Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-20T05:22Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Starting independent synthetic safeguards review of J6476 (HOS PR #1222)"
         }
       ],
-      "remaining_action": "J6476 controller: independent synthetic safeguards review",
+      "remaining_action": "Fetching HOS PR #1222 head eeb89106 and checking helper bindings/hashes",
       "for": "gemini",
       "kind": "review",
       "plain": "Independently check the archive controller proposal and its failure safeguards",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-20T05:21Z",
+        "of": 5,
+        "at": "2026-12-20T05:22Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Fetch PR #1222 and verify bindings/hashes",
+          "Audit controller safeguards and exception paths",
+          "Audit test coverage and 13-row/4-root docs",
+          "Rerun targeted tests and verify schedule.past",
+          "Write review PR and post desk report"
+        ],
+        "note": "Starting independent synthetic safeguards review of J6476 (HOS PR #1222)"
       }
     },
     {
