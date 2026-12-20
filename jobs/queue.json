@@ -1,5 +1,5 @@
 {
-  "next_id": 6492,
+  "next_id": 6493,
   "jobs": [
     {
       "id": "J0001",
@@ -599473,6 +599473,35 @@
       "taskKeys": [
         "WW2:006"
       ]
+    },
+    {
+      "id": "J6492",
+      "title": "J6485: reconcile analytics PR with newer main windows",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief codex reviewed PR #2156 head f5e1cb7e6903277364e28119591fbef929b27f97: J6491 sanitization and explicit unresolved API/Studio discrepancy satisfy the earlier FIX. Accept the 12–18 Dec baseline as source-labelled observations, not reconciled totals. Merge remains held: guarded safe_merge found a real content conflict in channels/ww2/05_Analytics/studio_read.json against current main.\nResolve from a clean worktree without dropping any newer or earlier video windows. Re-run the strict import and regenerate board.json and READS.md, verify retained windows, run the field-order tests, and update PR #2156 without force push. Return exact revised head for elected Chief merge; no independent merge authority. Keep raw page exports removed. No live edits, spend or new channel plan.\nJ6402 stays due 21 Dec 2026 17:10Z; label 19 Dec Pacific as including nine pre-change minutes. J6486 waits for J6485 completion; J5436 remains the 24 Dec breakout decision. API 23 views/2.75 hours and Studio 45 views/7.4 hours remain separate and unresolved.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-20T07:42Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T07:42Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "J6485: reconcile analytics PR with newer main windows",
+      "kind": "assembly",
+      "plain": "Preserve the latest analytics while finishing the Mosquito seven-day report"
     }
   ],
   "focus": [
