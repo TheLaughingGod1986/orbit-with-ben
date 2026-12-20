@@ -603637,16 +603637,21 @@
           "at": "2026-12-20T21:51Z",
           "by": "gemini",
           "what": "step 3 of 4 done: Updated ONLY the Thumbnail credit line in FOH Studio (saved 21:51:13Z, hard-reloaded 21:51:19Z): 'Thumbnail: Sgt J. Mapham / War Office official photographer / Imperial War Museums H 38079, Sherman Crab flail tank of the 79th Armoured Division, 27 April 1944 (UK Crown copyright expired).' Exact 2549-char match; title, thumb B (v=6b27cbb7), Scheduled 22 Dec 17:00Z, Altered=Yes, Not Made for Kids untouched."
+        },
+        {
+          "at": "2026-12-20T21:53Z",
+          "by": "gemini",
+          "what": "step 4 of 4 done: Data API readback verified byte-identical to Studio (2549 chars); opened ww2-channel PR #523 (DESCRIPTION_v02.txt, J6534_DESCRIPTION_CREDIT_READBACK.json, PACKAGE_MANIFEST.json, status.json) for Chief merge; posted one line on studio thread."
         }
       ],
-      "remaining_action": "Verifying Data API readback, saving DESCRIPTION_v02.txt + readback PR in ww2, posting one line on studio thread",
+      "remaining_action": "Finishing J6534",
       "due": "2026-12-22T12:00:00Z",
       "kind": "studio",
       "plain": "Correcting the photo credit in the Hobart's Funnies description to match its new tank thumbnail",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-20T21:51Z",
+        "at": "2026-12-20T21:53Z",
         "by": "gemini",
         "plan": [
           "Inspect local records and thumb sources",
@@ -603654,7 +603659,7 @@
           "Update thumbnail credit line and read back",
           "Save next DESCRIPTION version and report"
         ],
-        "note": "Updated ONLY the Thumbnail credit line in FOH Studio (saved 21:51:13Z, hard-reloaded 21:51:19Z): 'Thumbnail: Sgt J. Maph"
+        "note": "Data API readback verified byte-identical to Studio (2549 chars); opened ww2-channel PR #523 (DESCRIPTION_v02.txt, J6534"
       },
       "taskKeys": [
         "WW2:010"
