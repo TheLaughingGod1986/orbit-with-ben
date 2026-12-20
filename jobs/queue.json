@@ -1,5 +1,5 @@
 {
-  "next_id": 6507,
+  "next_id": 6508,
   "jobs": [
     {
       "id": "J0001",
@@ -509240,6 +509240,11 @@
           "at": "2026-12-20T12:03Z",
           "by": "claude",
           "what": "Higgins FY9D-R2ORPo, Studio since published (Ben's screenshots, 11:58 London 20 Dec): 182 views, 154 engaged, 44.2 h watch time; average view duration 15:28 (69.2% of 22:22); 85% still watching at 0:30 (typical); the curve slides to about 66% by about 2:00, then stays flat at about 50-55% to the end. Impressions 724, CTR 1.8%. Views by source: Suggested 90.1%, Search 5.0%, Browse 2.8%, Other 1.6%, Direct 0.6%. Suggested from: 'The 1976 Nantucket Tanker Wreck' 56.6%, 'Why the Navy's PT Boats Needed a...' 14.0%, Sea Wolves 2.2%, 'Why can nobody find the biggest sh...' 2.2%, D-Day 80 Special 1.5%. Search terms: 'amphibious boat' and 'trap lore ross' (11.1% each). Device: TV 91.7% of watch time. Subscribers gained 0. 48 h real time 160 views. Readings: the hold is excellent; the click rate is the weak spot (it was swapped 18 Dec, so read post-swap days only); maritime-history Suggested is the engine; TV-heavy viewing may explain 0 subscribers."
+        },
+        {
+          "at": "2026-12-20T12:12Z",
+          "by": "claude",
+          "what": "Ben, 20 Dec ~12:10 London, in chat: 'Great good plan' (after the Higgins read): hold Higgins until the readout; the next scripts get into the story within the first 2 minutes (Higgins slides from 85% at 0:30 to about 66% by 2:00) and lean into ship and engineering stories (90% Suggested, from maritime-history videos); subscribers are looked at after the readout, through end screens for a TV-heavy audience (TV is 91.7% of Higgins' watch time, 0 subscribers)."
         }
       ],
       "remaining_action": "Fill the results table from the 48-hour Studio reads, judge each against its pass mark, tell Ben what changes",
@@ -576587,6 +576592,11 @@
           "at": "2026-12-20T12:02Z",
           "by": "claude",
           "what": "Ben agreed 20 Dec ('Great, sounds like a good plan'): part two should lean into WW2 machines with an engineering twist (the family of the four films that took off 19-20 Dec: Higgins, Mosquito, Stuka, Dambusters), subject to the 24 Dec readout (J5436) confirming topic family as a driver. No topic change before the readout."
+        },
+        {
+          "at": "2026-12-20T12:12Z",
+          "by": "claude",
+          "what": "Ben agreed 20 Dec ('Great good plan'): part-two scripts must reach the story inside the first 2 minutes. Higgins keeps 85% at 0:30 but slides to about 66% by 2:00, then holds about 50% to the end. Topic lean: ships and engineering (Higgins' Suggested traffic comes from maritime-history videos). Both apply after the 24 Dec readout."
         }
       ],
       "remaining_action": "Apply the formula the 24 Dec readout picks to the P-38 film and the next five FOH films",
@@ -601117,6 +601127,41 @@
       "hold": {
         "type": "dependency",
         "condition": "J5436 (24 Dec breakout readout) done and it supports packaging or topic family as a driver",
+        "check_at": "2026-12-25T10:00:00Z"
+      }
+    },
+    {
+      "id": "J6507",
+      "title": "Field Order History: check the four rising films' end screens for a TV audience, after the readout",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Ben agreed 20 Dec 2026 ('Great good plan'). After the 24 Dec readout (J5436), check the end screens on Field Order History's four films that took off on 19-20 Dec: Higgins FY9D-R2ORPo, Mosquito 9YeKm3e2xto, Stuka YR4Hbvg5-iw and Dambusters -wX7mzNM4DY. Then check Hobart's Funnies once it is live.\n\n**Why:** TV is 91.7% of Higgins' watch time, and TV viewers rarely press subscribe (0 subscribers from 182 views and 44 h). For them the end screen is the main way to the next film.\n\n**Steps:**\n- Reload each video in Studio first (lesson 8) and record its current end-screen elements.\n- Propose, for the Chief, one 'best for viewer' or specific-video element per film that points to the closest sibling in the same family (a ship film to a ship film, an aircraft film to an aircraft film), plus the subscribe element.\n- Do not change any of the four before the Chief rules: they are being tested. £0. Read-only until then.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J5436",
+      "eta_min": 30,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-20T12:12Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T12:12Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "After the 24 Dec readout, read the four films' end screens and propose sibling links for the Chief",
+      "due": "2026-12-27T18:00:00Z",
+      "kind": "studio",
+      "plain": "Checking where the end screens send viewers on the four Field Order History films that took off",
+      "hold": {
+        "type": "dependency",
+        "condition": "J5436 (24 Dec breakout readout) done",
         "check_at": "2026-12-25T10:00:00Z"
       }
     }
