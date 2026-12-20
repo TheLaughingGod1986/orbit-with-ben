@@ -599323,10 +599323,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "macbook-2",
+      "since": "2026-12-20T12:24Z",
+      "eta": "2026-12-20T14:24Z",
       "created_by": "codex",
       "created_at": "2026-12-20T06:41Z",
       "result": "",
@@ -599395,6 +599395,11 @@
           "at": "2026-12-20T12:24Z",
           "by": "macbook-2",
           "what": "released: MacBook worker run on claude ended (exit 1) with the job still open; picked up again next run; claude paused on the MacBook until 2026-12-20T14:24:41Z, so the next run uses the next agent in the chain"
+        },
+        {
+          "at": "2026-12-20T12:24Z",
+          "by": "macbook-2",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Review the Mosquito seven-day evidence, test the open predictions, and record justified rule changes in a Field Order History pull request.",
