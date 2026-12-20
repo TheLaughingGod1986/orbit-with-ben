@@ -601962,11 +601962,11 @@
       "title": "Quadrantids dated Short: non-maker re-check of v02",
       "needs": "mini",
       "repo": "owb",
-      "body": "Non-maker re-check of the Quadrantids v02 (after J6515): confirm s04 now shows the Sun clearly larger than Earth, with no slate-blue cast, aliasing or double grain; confirm the encode is CRF 18; confirm nothing else changed against v01 (frame-hash the unchanged shots); re-run the gates. KEEP or FIX. Never the v02 maker. If KEEP, stage the playable cut for Ben's watch (J6441, by Tue 29 Dec).",
+      "body": "Independent non-maker re-check of the exact Quadrantids v02 candidate published in PR #2169 (merge a174554e0048414f047613b04a4eee3debcae81f). J6515 explicitly allowed dropping the Sun comparison; its removal is acceptable and is not a missing Sun-size requirement. Review the corrected s04 for honest stream readability, no slate-blue cast, aliasing or double grain, and inspect the low-detail WARN rather than treating gate exit 0 as visual approval. Verify CRF18 house encode, unchanged pre-encode s01/s02/s03/s03b/s05 shot hashes and copied AAC against v01; re-encoding means final delivery pixels are not claimed identical. Re-run all required hard gates and inspect exact moving/phone/loop evidence using demonstrated input capabilities. Reconcile candidate package binding against jobs/reviews/J6515/DELIVERY_BINDING.json: master SHA256 4c612f62636e68b316c82e3672985aa51d0420124e0c18ed0ee0f8ae42912299; historical package still points to v01 and retains an unused Sun credit. Preserve historical files and bind any accepted v02 explicitly before watch staging; no upload authorized. KEEP or FIX by an independent non-maker only (Codex made v02 and cannot supply its KEEP). If KEEP, stage the playable exact cut for Ben's watch in J6441 by Tue 29 Dec. Publication is complete; J6515 remains held until this review and must not be a prerequisite for this review.",
       "ref": "",
       "film": "",
       "stage": "",
-      "after": "J6515",
+      "after": "J6517",
       "eta_min": 30,
       "status": "open",
       "by": "",
@@ -601985,6 +601985,11 @@
           "at": "2026-12-20T14:51Z",
           "by": "relay",
           "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-20T19:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-12-20T15:16Z",
+          "by": "codex",
+          "what": "J6518 elected-Chief correction: accept authorized Sun removal; inspect WARN, CRF18, unchanged shots/AAC and package binding; dependency changed from held maker J6515 to completed publication J6517. No KEEP."
         }
       ],
       "remaining_action": "Re-check the Quadrantids v02 fixes and, if KEEP, stage it for Ben's watch",
@@ -602011,13 +602016,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "blocked",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-20T15:01Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-20T15:00Z",
-      "result": "parked for Chief: merge PR #2169 (head c51f22898e911ab8531488148a905e8c70faa973, privacy review clean)",
+      "result": "Elected Codex closes publication only under J6518: PR2169 exact c51f22898e merged via safe_merge as a174554e0048414f047613b04a4eee3debcae81f; GitHub MERGED verified. J6515 remains held pending independent J6516. No film approval.",
       "history": [
         {
           "at": "2026-12-20T15:00Z",
@@ -602038,9 +602043,14 @@
           "at": "2026-12-20T15:06Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-20T20:00:00Z"
+        },
+        {
+          "at": "2026-12-20T15:16Z",
+          "by": "codex",
+          "what": "J6518 Chief administrative closure of verified merged publication; original publisher claudecode retained. No second task claimed; no film KEEP."
         }
       ],
-      "remaining_action": "Validate the published build records in J6518, then complete the safe merge",
+      "remaining_action": "",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "owb@c51f22898e",
@@ -602052,11 +602062,6 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "dependency",
-        "condition": "Chief ruling: publication confirmed at PR 2169 c51f22898e; merge held for J6518 exact-head validation and elected-Chief safe merge. J6515 remains held for independent J6516; publication is not film approval.",
-        "check_at": "2026-12-20T20:00:00Z"
       }
     },
     {
