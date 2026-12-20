@@ -362222,9 +362222,14 @@
           "at": "2026-12-20T18:42Z",
           "by": "relay",
           "what": "condition verification queued: J6528"
+        },
+        {
+          "at": "2026-12-20T18:47Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-21T18:45:00Z"
         }
       ],
-      "remaining_action": "Chief score decision: give Battle of the Bulge a 6/6 name or re-score, or shelve it",
+      "remaining_action": "Chief score decision: give WW2:016 Battle of the Bulge a 6/6 rename/re-score, or shelve it",
       "due": "2026-12-20T18:00:00Z",
       "kind": "vo",
       "plain": "Record the Battle of the Bulge narration after credits and the earlier film review are ready",
@@ -362232,12 +362237,11 @@
       "not_before": "2026-12-03T18:00Z",
       "hold": {
         "type": "input",
-        "condition": "FOH 6/6 rule (Ben, 2-3 Dec): 016 Battle of the Bulge needs 6/6 by a recorded Chief score decision (rename or re-score) before any narration spend. Checked 18 Dec 18:42Z (J6380): still unmet. scorecard.py gives WW2:016 3/6 fail (search 229,158/mo, comp 54, busy 15.6/day + big). 18 Dec score audit bb6b50f272 re-scored Hobart's and Atlantic Wall only, not 016; WW2 git since 17 Dec 18:00Z has no 016 rename/score commit; only open 016 PR is #201 (J3830 claims check); studio thread has no 016 mention. Still to confirm at release: J3706 Pilot 2 7-day read + Rule-12 review, Rule 6 stranger read, NARRATION_v02 SHA 0f8afe81, live ElevenLabs balance for 18,492 chars plus retakes. Next: a Chief rename/re-score decision for 016 (6/6) or shelving decision.",
-        "check_at": "2026-12-20T19:42:43+00:00",
-        "last_recheck": "J6380",
-        "checked_at": "2026-12-18T18:42:37+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6528"
+        "condition": "FOH 6/6 rule (Ben, 2-3 Dec; ww2 RULES.md Rules 2 & 6): 016 Battle of the Bulge needs 6/6 by a recorded Chief score decision (rename or re-score) before any narration spend. Checked 20 Dec 18:47Z (J6528): still unmet. scorecard.py gives WW2:016 3/6 fail (search 229,158/mo, comp 54, busy 15.6/day + big; scores.json updatedAt 2026-12-18T12:00Z, 016 score still 2026-12-07). OWB commits since J6380 (18 Dec 18:42Z): fa40d0b48e adds a Mon 21 Dec audit note only (no score change) and 845a157013 lane-checks Hobart's/Uranus only. WW2 git (HEAD 62b81a2) has no 016 rename/score/shelving commit; status.json air=null; only open 016 PR is #201 (J3830 claims check); no open OWB PR or studio thread mention of 016. Secondary gates checked: J3706/J4377 Pilot 2 7d read, J4378 Rule-12 review, and J3831 Rule-6 stranger read are done; NARRATION_v02 SHA 0f8afe81 unchanged on disk, but post-lock rules (7 Dec Rule 4 spoken end-screen line absent from v02; 9 Dec Rule 2 can-rank question; 16 Dec breakout readout J5436 / J6211 plan) and live ElevenLabs balance (18,492 chars + retakes) still apply before any recording. Next: recheck after Mon 21 Dec scorecard audit for a Chief rename/re-score (6/6) or shelving decision.",
+        "check_at": "2026-12-21T18:45:00Z",
+        "last_recheck": "J6528",
+        "checked_at": "2026-12-20T18:47:00+00:00",
+        "checked_by": "gemini"
       }
     },
     {
