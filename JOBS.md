@@ -101,6 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6515 | mini | blocked | codex | – | assembly · Quadrantids dated Short: v02 polish (s04 Sun scale and grade, house encode) |  |
 | J6516 | mini | blocked | gemini | – | for gemini · qa · `gemini-argon` · Quadrantids dated Short: non-maker re-check of v02 |  |
 | J6518 | mini | blocked | codex | – | assembly · Validate PR 2169 for safe Chief merge |  |
+| J6521 | mini | open | – | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 
 Recently finished:
 
