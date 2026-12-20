@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6464 | mini | blocked | gemini | – | studio · Field Order History St Nazaire long aW1cF9DPcY8: post-swap 7-day read (20-26 Dec PT) | J6459 |
 | J6465 | mini | blocked | gemini | – | studio · Field Order History Torpedoes long 54sAav3iMQw: post-swap 7-day read (20-26 Dec PT) | J6459 |
 | J6469 | mini | blocked | codex | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
-| J6479 | cloud | open (after J6478) | – | – | for claude · chief · J6476 controller: fresh non-producer Chief preparation decision | https://github.com/TheLaughingGod1986/history-of-science/pull/1222 |
+| J6479 | cloud | claimed | codex | 2026-12-20T07:35Z | for claude · chief · J6476 controller: fresh non-producer Chief preparation decision | https://github.com/TheLaughingGod1986/history-of-science/pull/1222 |
 | J6481 | mini | claimed | gemini | 2026-12-20T07:32Z | review · Quadrantids: non-maker KEEP review of replacement s02 meteor illustration |  |
 
 Recently finished:
