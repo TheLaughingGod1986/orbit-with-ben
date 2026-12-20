@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6464 | mini | blocked | gemini | – | studio · Field Order History St Nazaire long aW1cF9DPcY8: post-swap 7-day read (20-26 Dec PT) | J6459 |
 | J6465 | mini | blocked | gemini | – | studio · Field Order History Torpedoes long 54sAav3iMQw: post-swap 7-day read (20-26 Dec PT) | J6459 |
 | J6469 | mini | blocked | codex | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
-| J6473 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6469 via Claude Code after privacy review (c4c837c4ba) |  |
+| J6473 | mini | open | – | – | for gemini · assembly · Publish J6469 via Claude Code after privacy review (c4c837c4ba) |  |
 
 Recently finished:
 
