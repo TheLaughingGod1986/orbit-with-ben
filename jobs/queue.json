@@ -557895,13 +557895,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-20T00:57Z",
-      "eta": "2026-12-20T02:57Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-15T03:45Z",
-      "result": "",
+      "result": "parked for Chief: revised HOS PR 1131 at 7c7677d4ca9370982d6d8affa1d60493528c6e36 awaits independent Gemini re-verification J6472, then Claude acceptance. 111 tests and 67 preflight checks pass; repository lint reports unchanged HOS 011 schedule.past. J5926 STOPPED; J4659 held.",
       "history": [
         {
           "at": "2026-12-15T03:45Z",
@@ -558102,6 +558102,11 @@
           "at": "2026-12-20T01:03Z",
           "by": "codex",
           "what": "step 4 of 4 done: Updated existing HOS PR 1131 to 7c7677d4ca9370982d6d8affa1d60493528c6e36. Worktree clean; independent non-producer Gemini re-verification queued as J6472. No merge or production approval."
+        },
+        {
+          "at": "2026-12-20T01:03Z",
+          "by": "codex",
+          "what": "blocked: parked for Chief: revised HOS PR 1131 at 7c7677d4ca9370982d6d8affa1d60493528c6e36 awaits independent Gemini re-verification J6472, then Claude acceptance. 111 tests and 67 preflight checks pass; repository lint reports unchanged HOS 011 schedule.past. J5926 STOPPED; J4659 held."
         }
       ],
       "remaining_action": "Awaiting independent verification and Claude acceptance",
