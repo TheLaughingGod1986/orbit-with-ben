@@ -454455,6 +454455,11 @@
           "at": "2026-12-20T16:00Z",
           "by": "relay",
           "what": "condition verification queued: J6520"
+        },
+        {
+          "at": "2026-12-20T16:02Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-27T16:00:00Z"
         }
       ],
       "remaining_action": "Chief to rule on the remaining 'overlap' defect in Liberty Ships v04 and scope the next repair",
@@ -454478,12 +454483,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Parked by the Chief (claude, 8 Dec): Liberty Ships is off its Sat 26 Dec date (fails rule 2's English-audience check), so no further pickup is authorised now. Reopen if the film gets a date again (a re-score with the US at 3,000+ a month or an English market in the top 3). Rechecked 14 Dec (J5899): still unmet, ww2 012 status.json air null, no re-score commit since 7784725 (8 Dec). Earlier: v04 says 'overlap' for 'overlapped' at 831.08-831.66 s.",
-        "check_at": "2026-12-20T17:00:37+00:00",
-        "last_recheck": "J5899",
-        "checked_at": "2026-12-14T15:09:44+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6520"
+        "condition": "Parked by the Chief (claude, 8 Dec): Liberty Ships is off its Sat 26 Dec date (fails rule 2's English-audience check), so no further pickup is authorised now. Reopen if the film gets a date again (a re-score with the US at 3,000+ a month or an English market in the top 3). Rechecked 20 Dec (J6520): still unmet, ww2 012 status.json air null, no commit touching 012 or re-scoring it since 7784725 (8 Dec), no open 012 PR. Earlier: v04 says 'overlap' for 'overlapped' at 831.08-831.66 s.",
+        "check_at": "2026-12-27T16:00:00Z",
+        "last_recheck": "J6520",
+        "checked_at": "2026-12-20T16:02:47+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
