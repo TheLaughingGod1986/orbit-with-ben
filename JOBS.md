@@ -93,7 +93,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6402 | mini | blocked | claudecode | – | studio · FOH 006 Mosquito (9YeKm3e2xto): Studio read of 19-20 Dec Pacific after the J6348 thumbnail + description fix (Rule 8 restart) |  |
 | J6405 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6407 | any | blocked | – | – | review · Field Order History Mosquito long 9YeKm3e2xto: re-read retention once the Suggested views are in, and propose a trim if the opening cliff holds |  |
-| J6439 | mini | claimed | codex | 2026-12-20T07:10Z | assembly · Quadrantids dated Short: assemble v01 cut (9:16), graphics, music, SFX and packaging |  |
+| J6439 | mini | blocked | codex | – | assembly · Quadrantids dated Short: assemble v01 cut (9:16), graphics, music, SFX and packaging |  |
 | J6440 | mini | open (after J6439) | – | – | qa · Quadrantids dated Short: independent non-maker review of v01 cut and packaging |  |
 | J6441 | ben | open (after J6440) | – | – | review · Quadrantids dated Short: Ben UAT watch by Tue 29 Dec |  |
 | J6442 | mini | open (after J6441) | – | – | studio · Quadrantids dated Short: upload Private and schedule for Thu 31 Dec 11:30 London |  |

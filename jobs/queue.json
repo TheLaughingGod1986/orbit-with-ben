@@ -595298,13 +595298,13 @@
       "stage": "",
       "after": "J6435",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-20T05:10Z",
-      "eta": "2026-12-20T07:10Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-19T20:15Z",
-      "result": "",
+      "result": "Waiting for: J6480 replacement s02 generated within scope and J6481 independent non-maker KEEP recorded with exact hash/window; current specified Commons source FAILs polish. Resume from step 2/5 using /Volumes/MiniWork/scratch/J6439-wt branch codex/j6439-quadrantids-v01 checkpoint b31672c810; graphics and evidence SHA256-verified on NAS 07_Edit-Project/J6439_graphics_v01. No gate waiver.",
       "history": [
         {
           "at": "2026-12-19T20:15Z",
@@ -595365,9 +595365,19 @@
           "at": "2026-12-20T05:20Z",
           "by": "codex",
           "what": "step 2 of 5 done: Completed and decoded both graphics; both polish PASS and NAS SHA256 verified. s02 phone-readable but two grades FAIL hard polish. Chief scoped J6480 <=10 Flow credits and non-maker KEEP J6481. No spend or full cut; checkpoint report committed on isolated branch."
+        },
+        {
+          "at": "2026-12-20T05:21Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: J6480 replacement s02 generated within scope and J6481 independent non-maker KEEP recorded with exact hash/window; current specified Commons source FAILs polish. Resume from step 2/5 using /Volumes/MiniWork/scratch/J6439-wt branch codex/j6439-quadrantids-v01 checkpoint b31672c810; graphics and evidence SHA256-verified on NAS 07_Edit-Project/J6439_graphics_v01. No gate waiver."
+        },
+        {
+          "at": "2026-12-20T05:21Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-20T12:00:00Z"
         }
       ],
-      "remaining_action": "Wait for the replacement meteor shot and independent KEEP, then assemble picture and sound",
+      "remaining_action": "Resume picture and sound after the replacement meteor shot passes independent KEEP",
       "due": "2026-12-27T18:00:00Z",
       "kind": "assembly",
       "plain": "Build the Quadrantids dated Short cut, graphics, music, SFX and upload package",
@@ -595385,6 +595395,11 @@
           "Commit report and independent handoff"
         ],
         "note": "Completed and decoded both graphics; both polish PASS and NAS SHA256 verified. s02 phone-readable but two grades FAIL ha"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "J6480 replacement s02 generated within scope and J6481 independent non-maker KEEP recorded with exact hash/window; current specified Commons source FAILs polish. Resume from step 2/5 using /Volumes/MiniWork/scratch/J6439-wt branch codex/j6439-quadrantids-v01 checkpoint b31672c810; graphics and evidence SHA256-verified on NAS 07_Edit-Project/J6439_graphics_v01. No gate waiver.",
+        "check_at": "2026-12-20T12:00:00Z"
       }
     },
     {
