@@ -597556,19 +597556,30 @@
           "at": "2026-12-20T01:03Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-20T01:04Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J6472; resolved origin/codex/J5989-unified-fix to full OID 7c7677d4ca9370982d6d8affa1d60493528c6e36."
         }
       ],
-      "remaining_action": "Reproduce the reviewed archive safeguards against the revised code",
+      "remaining_action": "Inspecting PR #1131 head 7c7677d4ca9370982d6d8affa1d60493528c6e36, diff, and J5998 REVIEW.md",
       "for": "gemini",
       "kind": "review",
       "plain": "Independently checks the archive copy fixes before Claude decides whether to accept them",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-20T01:03Z",
+        "of": 5,
+        "at": "2026-12-20T01:04Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect PR 1131 head, diff, and J5998 review",
+          "Audit Findings A-D and H1-H3 in revised code",
+          "Re-run tests, preflight checks, and artifact hashes",
+          "Reproduce edge-case scenarios and check lint disclosure",
+          "Commit review in clean worktree and report on HOS desk"
+        ],
+        "note": "Claimed J6472; resolved origin/codex/J5989-unified-fix to full OID 7c7677d4ca9370982d6d8affa1d60493528c6e36."
       }
     }
   ],
