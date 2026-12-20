@@ -558081,16 +558081,21 @@
           "at": "2026-12-20T00:59Z",
           "by": "codex",
           "what": "step 1 of 4 done: Read the latest Claude instruction and J5998 review: scope is the four residual defects A-D plus H1-H3 on PR 1131, rather than rebuilding the earlier proposal."
+        },
+        {
+          "at": "2026-12-20T01:00Z",
+          "by": "codex",
+          "what": "step 2 of 4 done: Implemented A-D and monotonic clock injection. Added 15 targeted tests; first run has one fixture setup error in the new file-only test, with the other 110 tests passing."
         }
       ],
-      "remaining_action": "Fixing the four reviewed archive verification defects",
+      "remaining_action": "Correcting the file-only fixture and running repository checks",
       "for": "codex",
       "kind": "assembly",
       "plain": "Fixing the archive copy proposal so Mac metadata is verified safely",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-20T00:59Z",
+        "at": "2026-12-20T01:00Z",
         "by": "codex",
         "plan": [
           "Read proposal and evidence",
@@ -558098,7 +558103,7 @@
           "Test safeguards and update plan",
           "Commit and request independent review"
         ],
-        "note": "Read the latest Claude instruction and J5998 review: scope is the four residual defects A-D plus H1-H3 on PR 1131, rathe"
+        "note": "Implemented A-D and monotonic clock injection. Added 15 targeted tests; first run has one fixture setup error in the new"
       }
     },
     {
