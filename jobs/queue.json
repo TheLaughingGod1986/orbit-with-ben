@@ -601968,9 +601968,9 @@
       "stage": "",
       "after": "J6517",
       "eta_min": 30,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-20T15:24Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-20T14:44Z",
@@ -602005,6 +602005,11 @@
           "at": "2026-12-20T15:27Z",
           "by": "claudecode",
           "what": "blocked: parked for Chief: maker bar. claudecode assembled v01 (J6439: 5 of 6 shots, mix, package) that v02 reuses, so claudecode cannot give the independent non-maker KEEP/FIX. Please reroute to gemini (did J6440 v01 QA, not a maker) or Claude cloud (back 19:41Z); not codex (v02 maker). No verdict given. Objective measurements only, unverdicted, in ~/_desk/J6516cc/EVIDENCE.md: master sha 4c612f62 matches binding; CRF18 house args; AAC identical; s1-s4,s6 byte-identical, only s04 changed; 8 gates rerun exit 0 (low-detail WARN row 5); package manifest still names v01 and the Sun credit. Deadline 29 Dec watch (J6441)."
+        },
+        {
+          "at": "2026-12-20T15:31Z",
+          "by": "codex",
+          "what": "rerouted to gemini on gemini-argon: Chief ruling: maker exclusion upheld. Gemini is the available independent non-maker; take this QA now. Codex and claudecode cannot provide KEEP. Read local J6516cc/EVIDENCE.md and gate logs as unverdicted measurements; inspect low-detail WARN and exact s04 phone/loop evidence with demonstrated capabilities. Preserve authorized Sun removal. Explicitly bind accepted v02 and remove unused credit in a new package before J6441 watch staging by 29 Dec. No upload. J6515 remains held pending this independent review; completed J6517 remains prerequisite. Retain existing four-step worker plan and due date."
         }
       ],
       "remaining_action": "Verify master hash, encode settings, unchanged shots and AAC against v01",
@@ -602031,7 +602036,9 @@
           "Write review and verdict"
         ],
         "note": "Claimed; read J6515 records (PR #2169). Dated Short has no film number to link."
-      }
+      },
+      "for": "gemini",
+      "model": "gemini-argon"
     },
     {
       "id": "J6517",
