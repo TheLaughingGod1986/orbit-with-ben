@@ -600849,9 +600849,14 @@
           "at": "2026-12-20T11:36Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-20T11:36Z",
+          "by": "gemini",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Upload to YouTube Studio as Private",
+      "remaining_action": "Inspecting OWB 031 Short 4 package, master SHA256, live cadence slots, and recent upload jobs",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -600875,12 +600880,21 @@
       },
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 6,
         "at": "2026-12-20T11:36Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify master, gates and slot",
+          "Lint and dry-run upload",
+          "Upload Private with publishAt",
+          "Set Related Video and verify Studio",
+          "Commit records and status PR",
+          "Report on thread and close"
+        ]
+      },
+      "taskKeys": [
+        "OWB:031"
+      ]
     }
   ],
   "focus": [
