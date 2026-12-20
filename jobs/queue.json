@@ -603738,20 +603738,44 @@
           "at": "2026-12-20T22:09Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-20T22:10Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J6536; checking local records, CDP 9222/9224 channel identity, and existing end-screen tooling"
         }
       ],
-      "remaining_action": "Re-point FOH end screens: the four rising films in a loop, the P-38 and older films into it; read back",
+      "remaining_action": "Auditing local records and live FOH Studio state for all 11 films (Lesson 8)",
       "due": "2026-12-21T12:00:00Z",
       "kind": "studio",
       "plain": "Making each Field Order History film's end screen recommend the films people are actually watching",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-20T22:09Z",
+        "of": 5,
+        "at": "2026-12-20T22:10Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Audit records and live Studio state (Lesson 8)",
+          "Update 4 rising-loop films",
+          "Update P-38 and 5 older films plus verify Hobarts",
+          "Reload-verify all 11 films",
+          "Commit receipt JSON and post thread summary"
+        ],
+        "note": "Claimed J6536; checking local records, CDP 9222/9224 channel identity, and existing end-screen tooling"
+      },
+      "taskKeys": [
+        "WW2:001",
+        "WW2:002",
+        "WW2:003",
+        "WW2:004",
+        "WW2:005",
+        "WW2:006",
+        "WW2:010",
+        "WW2:014",
+        "WW2:015",
+        "WW2:018",
+        "WW2:019"
+      ]
     }
   ],
   "focus": [
