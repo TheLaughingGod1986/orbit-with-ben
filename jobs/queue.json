@@ -600645,9 +600645,14 @@
           "at": "2026-12-20T10:58Z",
           "by": "claudecode",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-20T10:58Z",
+          "by": "claudecode",
+          "what": "step 1 of 4 done: Inventory read: J01, 013 Moon, 064 Jupiter excluded; 031 and 033 tie at 4 Short folders"
         }
       ],
-      "remaining_action": "Reading J6500 inventories and rejected passages",
+      "remaining_action": "Screening 031 and 033 recorded VO for question openings with a number payoff",
       "kind": "review",
       "plain": "Find a suitable recorded passage before rebuilding the Jupiter Short",
       "rerouted_from": {
@@ -600659,7 +600664,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
         "at": "2026-12-20T10:58Z",
         "by": "claudecode",
@@ -600668,10 +600673,12 @@
           "Screen up to 3 new passages",
           "Measure timing",
           "Report for Chief"
-        ]
+        ],
+        "note": "Inventory read: J01, 013 Moon, 064 Jupiter excluded; 031 and 033 tie at 4 Short folders"
       },
       "taskKeys": [
-        "OWB:064"
+        "OWB:031",
+        "OWB:033"
       ]
     },
     {
