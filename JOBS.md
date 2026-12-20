@@ -103,6 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6477 | mini | claimed | gemini | 2026-12-20T07:08Z | for gemini · review · Archive controller: independent review before any execution | J5996 |
 | J6478 | gemini | open (after J6476) | – | – | for gemini · review · J6476 controller: independent synthetic safeguards review | https://github.com/TheLaughingGod1986/history-of-science/pull/1222 |
 | J6479 | cloud | open (after J6478) | – | – | for claude · chief · J6476 controller: fresh non-producer Chief preparation decision | https://github.com/TheLaughingGod1986/history-of-science/pull/1222 |
+| J6480 | mini | open | – | – | video · Quadrantids: replace failed s02 real-meteor crop with bounded Flow illustration |  |
 
 Recently finished:
 
