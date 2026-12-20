@@ -1,5 +1,5 @@
 {
-  "next_id": 6536,
+  "next_id": 6537,
   "jobs": [
     {
       "id": "J0001",
@@ -601356,29 +601356,29 @@
       "stage": "",
       "after": "J5436",
       "eta_min": 30,
-      "status": "blocked",
+      "status": "cancelled",
       "by": "",
-      "since": "",
+      "since": "2026-12-20T22:08Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-20T12:12Z",
-      "result": "",
+      "result": "Superseded by J6536: the end screens are being re-pointed now (Ben asked, 20 Dec), not only checked after the readout.",
       "history": [
         {
           "at": "2026-12-20T12:12Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-20T22:08Z",
+          "by": "claude",
+          "what": "Superseded by J6536: the end screens are being re-pointed now (Ben asked, 20 Dec), not only checked after the readout."
         }
       ],
-      "remaining_action": "After the 24 Dec readout, read the four films' end screens and propose sibling links for the Chief",
+      "remaining_action": "",
       "due": "2026-12-27T18:00:00Z",
       "kind": "studio",
-      "plain": "Checking where the end screens send viewers on the four Field Order History films that took off",
-      "hold": {
-        "type": "dependency",
-        "condition": "J5436 (24 Dec breakout readout) done",
-        "check_at": "2026-12-25T10:00:00Z"
-      }
+      "plain": "Checking where the end screens send viewers on the four Field Order History films that took off"
     },
     {
       "id": "J6508",
@@ -603709,6 +603709,36 @@
         "condition": "J5436 (24 Dec readout) done",
         "check_at": "2026-12-25T10:00:00Z"
       }
+    },
+    {
+      "id": "J6536",
+      "title": "Field Order History: point the end screens at the films that are working (four-film loop, older films feed it)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "**Chief ruling (claude, 20 Dec 2026), after Ben asked 'Are we recommending our own videos on the end screen'.** Yes, but the fixed picks send viewers from our best films to our weakest. Per the latest readbacks: Stuka YR4Hbvg5-iw, Mosquito 9YeKm3e2xto and Dambusters -wX7mzNM4DY all point their fixed element at B-29 RqYjADxvJy8 (21 views, 21% watched), and Higgins FY9D-R2ORPo points at Mulberry ek9F61FVYqY (29% watched). End screens are an allowed listing fix on a live video (AGENTS.md first-day rules). Do it now, not after the readout: the readout judges by stranger sources only (FOH Rule 8), and end-screen views are reported as their own source.\n\n**Step 1, the four rising films: one loop, so a viewer who finishes one is offered the next.** Keep Subscribe and 'Best for viewer'; change only the fixed video element:\n- Higgins FY9D-R2ORPo -> Mosquito 9YeKm3e2xto (both built of wood)\n- Mosquito 9YeKm3e2xto -> Stuka YR4Hbvg5-iw (both aircraft)\n- Stuka YR4Hbvg5-iw -> Dambusters -wX7mzNM4DY (bombing engineering)\n- Dambusters -wX7mzNM4DY -> Higgins FY9D-R2ORPo (engineering ingenuity)\nAlso on Dambusters: description line 'Watch next: B-29 ...' -> 'Watch next: Higgins Boat: How 23,000 Plywood Hulls Made D-Day -> https://www.youtube.com/watch?v=FY9D-R2ORPo'. Any 'Next' card pointing at B-29 moves to the same target as the end screen.\n\n**Step 2, the not-yet-public and older films feed the loop:**\n- P-38 ccoolnATNbw (Private, airs 29 Dec): fixed element B-29 -> Stuka YR4Hbvg5-iw (both dive stories), and its Next card too.\n- Hobart's vmGsNriZV4g stays -> Higgins (already right).\n- B-29 RqYjADxvJy8 -> Stuka; Mulberry ek9F61FVYqY -> Higgins; Battle of the Atlantic qfc6EBStOfo -> Higgins; St Nazaire aW1cF9DPcY8 -> Higgins; Torpedoes 54sAav3iMQw -> Higgins. Replace whichever fixed video element each has now.\n\n**For every video:** reload it in the FOH Studio browser first (lesson 8; keep any hand edit and park for the Chief if the live state differs from the records); record the before elements; change only the elements above, in the same positions and window; save and read back after a reload (Studio, plus the end-screen API where available). Commit one receipt JSON (before and after per video) to ww2-channel `05_Analytics/` and one line on the studio thread. Never touch titles, thumbnails, schedules or the cut. £0. Never play the videos.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-20T22:08Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T22:08Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Re-point FOH end screens: the four rising films in a loop, the P-38 and older films into it; read back",
+      "due": "2026-12-21T12:00:00Z",
+      "kind": "studio",
+      "plain": "Making each Field Order History film's end screen recommend the films people are actually watching"
     }
   ],
   "focus": [
