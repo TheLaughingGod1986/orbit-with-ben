@@ -603763,16 +603763,21 @@
           "at": "2026-12-20T22:29Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Step 3 done: updated P-38 (end screen+card->Stuka), B-29 (->Stuka), Atlantic (end screen+B-29 card->Higgins), St Nazaire (->Higgins), Torpedoes (->Higgins)"
+        },
+        {
+          "at": "2026-12-20T22:31Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Clean checkpoint before 25m limit. Lesson 8 audit done (all 11 clean; original before snapshots saved in ~/_desk/J6536/). Already saved & reload-verified: 015 Higgins end screen->Mosquito, 014 Dambusters end screen->Higgins + Watch next desc line->Higgins, 010 Hobarts & 001 Mulberry already->Higgins. Remaining: 7 end screens (006,018,019,003,002,005,004) + 5 B-29 Next cards (006,018,014,019,002) whose Studio modal Save did not persist before navigation."
         }
       ],
-      "remaining_action": "Reload-verifying all 11 FOH videos in Studio CDP 9222 and Data API and assembling receipt JSON",
+      "remaining_action": "Save remaining 7 end screens and 5 B-29 info cards (waiting for save POST 200), reload-verify all 11 films, and commit receipt JSON",
       "due": "2026-12-21T12:00:00Z",
       "kind": "studio",
       "plain": "Making each Field Order History film's end screen recommend the films people are actually watching",
       "progress": {
-        "step": 3,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-20T22:29Z",
+        "at": "2026-12-20T22:31Z",
         "by": "gemini",
         "plan": [
           "Audit records and live Studio state (Lesson 8)",
@@ -603781,7 +603786,7 @@
           "Reload-verify all 11 films",
           "Commit receipt JSON and post thread summary"
         ],
-        "note": "Step 3 done: updated P-38 (end screen+card->Stuka), B-29 (->Stuka), Atlantic (end screen+B-29 card->Higgins), St Nazaire"
+        "note": "Clean checkpoint before 25m limit. Lesson 8 audit done (all 11 clean; original before snapshots saved in ~/_desk/J6536/)"
       },
       "taskKeys": [
         "WW2:001",
