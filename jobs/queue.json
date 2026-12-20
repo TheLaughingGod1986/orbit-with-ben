@@ -591479,6 +591479,11 @@
           "at": "2026-12-20T01:01Z",
           "by": "relay",
           "what": "condition verification queued: J6471"
+        },
+        {
+          "at": "2026-12-20T01:02Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-20T07:00:00Z"
         }
       ],
       "remaining_action": "Merge the approved Darwin thumbnail records once the repository package check is green",
@@ -591511,10 +591516,12 @@
         "HOS:013"
       ],
       "hold": {
-        "type": "test",
-        "condition": "HOS PR #1220 at 280c1be3 has a failing release-contract check: unchanged HOS 011 PACKAGE_MANIFEST schedule.past (run 50550621087). HOS 013 package passes. Resolve the HOS 011 schedule record in its authorized work, rerun all PR checks, then elected Chief safely merges PR #1220. Thumbnail KEEP complete; HOS asset PR #1218 already merged as 01fbfcb2. Do not rebuild thumbnails or waive the contract.",
-        "check_at": "2026-12-20T02:01:01+00:00",
-        "recheck_task": "J6471"
+        "type": "input",
+        "condition": "UNMET at 01:05Z 20 Dec: HOS PR #1220 head still 280c1be3; contract check still FAIL (run 50550621087, [schedule.past]) because origin/main 02_Video-Projects/011_Surgery-Before-Anaesthesia/11_Upload-Package/PACKAGE_MANIFEST.json still has schedule 2026-12-17T18:00:00.000Z (last touched 25 Nov 068e1d87), although the 18 Dec ruling 47fcf679 moved 011 air to 11 Feb 2027 provisional. No queued job fixes the 011 manifest schedule. Needs: authorized HOS 011 manifest schedule update on main (Chief), then rerun PR #1220 checks, then Chief merge. Do not rebuild thumbnails or waive the contract.",
+        "check_at": "2026-12-20T07:00:00Z",
+        "last_recheck": "J6471",
+        "checked_at": "2026-12-20T01:02:26+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
