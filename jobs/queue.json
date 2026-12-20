@@ -1,5 +1,5 @@
 {
-  "next_id": 6532,
+  "next_id": 6533,
   "jobs": [
     {
       "id": "J0001",
@@ -602559,6 +602559,11 @@
           "at": "2026-12-20T16:09Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-20T20:00:00Z"
+        },
+        {
+          "at": "2026-12-20T20:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J6532"
         }
       ],
       "remaining_action": "Prepare the next Orbit Short from approved existing material",
@@ -602575,11 +602580,12 @@
       "hold": {
         "type": "capability",
         "condition": "This session exposes still-image viewing but has no demonstrated audio or moving-video perception; final Short sound and motion review cannot be completed here. No cut or PASS claimed.",
-        "check_at": "2026-12-20T20:00:00Z",
+        "check_at": "2026-12-20T21:00:47+00:00",
         "requires": [
           "audio_input",
           "moving_video_input"
-        ]
+        ],
+        "recheck_task": "J6532"
       },
       "required_capabilities": [
         "audio_input",
@@ -603381,6 +603387,41 @@
         ],
         "note": "Board card OWB:ASK:J6441 ready for Ben, play 302; thread line posted; PR #2172 for Chief merge"
       }
+    },
+    {
+      "id": "J6532",
+      "title": "Verify condition for J6521",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6521: This session exposes still-image viewing but has no demonstrated audio or moving-video perception; final Short sound and motion review cannot be completed here. No cut or PASS claimed.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6521 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-20T20:00Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T20:00Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Prepare the next Orbit Short from approved existing material",
+      "kind": "review",
+      "recheck_of": "J6521",
+      "required_capabilities": [
+        "audio_input",
+        "moving_video_input"
+      ],
+      "due": "2026-12-20T21:00:47+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
