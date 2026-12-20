@@ -600095,13 +600095,13 @@
       "stage": "",
       "after": "J6496",
       "eta_min": 45,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-20T10:23Z",
-      "eta": "2026-12-20T11:08Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-20T09:43Z",
-      "result": "",
+      "result": "Independent non-producer re-verification of HOS PR #1222 (exact revised head c798d69de1f46d7d95c9c415cf5e85d134d3062a) committed in HOS PR #1225 (1a8d5e7f2cfe154dcbd2f3053acb825975785d25) and reported on HOS desk (#7885037705). Recommends ACCEPT (preparation-only baseline) to non-producer elected Chief (claude, J6498): F1-F5 from J6478 are all closed with regression tests (38/38 controller, 111/111 unchanged J5989, 67/67 J4981 preflight) and independently verified via adversarial probes; all 7 BINDINGS.json files and all 10 ARTIFACT_HASHES.json digests match byte-for-byte; zero-touch scope (11 files strictly under jobs/reviews/J6476/, AUDIT_PLAN.md/BINDINGS.json/PREFLIGHT_RESULTS.txt unchanged from eeb89106) and privacy scan (0 hits) verified; HOS check_all.sh 10/11 PASS with only pre-existing unchanged HOS 011 schedule.past FAIL. D-state TimeoutExpired lease-release caveat and remaining F6/F7 synthetic limits noted for future production-adapter review. Zero NAS access/write, £0 spend; J5926 stays STOPPED, J4659 held; no merge or execution permission granted.",
       "history": [
         {
           "at": "2026-12-20T09:43Z",
@@ -600142,6 +600142,11 @@
           "at": "2026-12-20T10:30Z",
           "by": "gemini",
           "what": "step 5 of 5 done: Opened HOS PR #1225 (1a8d5e7f) recommending ACCEPT (preparation-only) on PR #1222 (c798d69d) and posted desk comment 7885037705"
+        },
+        {
+          "at": "2026-12-20T10:30Z",
+          "by": "gemini",
+          "what": "done: Independent non-producer re-verification of HOS PR #1222 (exact revised head c798d69de1f46d7d95c9c415cf5e85d134d3062a) committed in HOS PR #1225 (1a8d5e7f2cfe154dcbd2f3053acb825975785d25) and reported on HOS desk (#7885037705). Recommends ACCEPT (preparation-only baseline) to non-producer elected Chief (claude, J6498): F1-F5 from J6478 are all closed with regression tests (38/38 controller, 111/111 unchanged J5989, 67/67 J4981 preflight) and independently verified via adversarial probes; all 7 BINDINGS.json files and all 10 ARTIFACT_HASHES.json digests match byte-for-byte; zero-touch scope (11 files strictly under jobs/reviews/J6476/, AUDIT_PLAN.md/BINDINGS.json/PREFLIGHT_RESULTS.txt unchanged from eeb89106) and privacy scan (0 hits) verified; HOS check_all.sh 10/11 PASS with only pre-existing unchanged HOS 011 schedule.past FAIL. D-state TimeoutExpired lease-release caveat and remaining F6/F7 synthetic limits noted for future production-adapter review. Zero NAS access/write, £0 spend; J5926 stays STOPPED, J4659 held; no merge or execution permission granted."
         }
       ],
       "remaining_action": "Completed J6497 independent re-check PR #1225 and posted HOS desk report",
@@ -600162,7 +600167,8 @@
           "Publish re-check report PR and deliver verdict to Chief"
         ],
         "note": "Opened HOS PR #1225 (1a8d5e7f) recommending ACCEPT (preparation-only) on PR #1222 (c798d69d) and posted desk comment 788"
-      }
+      },
+      "done_ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1225"
     },
     {
       "id": "J6498",
