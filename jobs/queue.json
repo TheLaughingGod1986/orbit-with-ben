@@ -602883,9 +602883,14 @@
           "at": "2026-12-20T18:39Z",
           "by": "macbook-2",
           "what": "step 1 of 4 done"
+        },
+        {
+          "at": "2026-12-20T18:41Z",
+          "by": "macbook-2",
+          "what": "step 2 of 4 done: Condition NOT MET at 2026-12-20T18:40:39Z: oASsmqZfWU4 oEmbed HTTP 403; Mini Data API v3 at 18:37Z (J6525) confirms private, publishAt=2026-12-27T18:00:00Z (J6367 PR #2099)"
         }
       ],
-      "remaining_action": "Inspecting J4340 history and verifying oASsmqZfWU4 status via Data API v3",
+      "remaining_action": "Recording updated public hold on J4340 until 2026-12-27T18:35:00Z",
       "kind": "review",
       "recheck_of": "J4340",
       "due": "2026-12-20T19:35:57+00:00",
@@ -602899,16 +602904,17 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-20T18:39Z",
+        "at": "2026-12-20T18:41Z",
         "by": "macbook-2",
         "plan": [
           "Inspect J4340 and history",
           "Verify oASsmqZfWU4 public status",
           "Update J4340 state",
           "Report on studio thread"
-        ]
+        ],
+        "note": "Condition NOT MET at 2026-12-20T18:40:39Z: oASsmqZfWU4 oEmbed HTTP 403; Mini Data API v3 at 18:37Z (J6525) confirms priv"
       }
     },
     {
