@@ -447496,13 +447496,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-18T12:09Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "macbook-2",
       "created_at": "2026-12-04T16:20Z",
-      "result": "Waiting for: Check #2 PASS (v6euXX2omz4 19 Dec cleared: McBNig_XScA Public 18 Dec 11:30:34Z 424v; f17XCtUmN-g 48h41m mature 297 Studio views / 36.6% stayed >= 32.5%). Wait until 2026-12-20T12:00Z (48h maturity of McBNig_XScA from 18 Dec 11:30:34Z and post-air of v6euXX2omz4 at 19 Dec 11:30Z) before pre-air Rule 35 Check #3 for Titan 21 Dec yDwDH-MV2wc; zero writes performed",
+      "result": "",
       "history": [
         {
           "at": "2026-12-04T16:20Z",
@@ -447598,6 +447598,11 @@
           "at": "2026-12-18T12:12Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-20T12:00:00Z"
+        },
+        {
+          "at": "2026-12-20T12:01Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-20T12:00:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "At 2026-12-20T12:00Z verify v6euXX2omz4 Public and McBNig_XScA 48h stayed-to-watch >= 32.5% before Titan 21 Dec yDwDH-MV2wc airs",
@@ -447609,28 +447614,7 @@
         "OWB:029",
         "OWB:032",
         "OWB:033"
-      ],
-      "progress": {
-        "step": 2,
-        "of": 6,
-        "at": "2026-12-18T12:12Z",
-        "by": "gemini",
-        "plan": [
-          "Check 1 Gliese 9 Dec",
-          "Check 2 Gliese 19 Dec",
-          "Check 3 Titan 21 Dec",
-          "Check 4 Titan 25 Dec",
-          "Check 5 Betelgeuse 1 Jan",
-          "Check 6 Uranus 6 Jan"
-        ],
-        "note": "Check #2 PASS (2026-12-18T12:11Z): McBNig_XScA Public (2026-12-18T11:30:34Z, 424v), f17XCtUmN-g mature 48h41m (297 Studi"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "Check #2 PASS (v6euXX2omz4 19 Dec cleared: McBNig_XScA Public 18 Dec 11:30:34Z 424v; f17XCtUmN-g 48h41m mature 297 Studio views / 36.6% stayed >= 32.5%). Wait until 2026-12-20T12:00Z (48h maturity of McBNig_XScA from 18 Dec 11:30:34Z and post-air of v6euXX2omz4 at 19 Dec 11:30Z) before pre-air Rule 35 Check #3 for Titan 21 Dec yDwDH-MV2wc; zero writes performed",
-        "check_at": "2026-12-20T12:00:00Z",
-        "release": "auto"
-      }
+      ]
     },
     {
       "id": "J4761",
