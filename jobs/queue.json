@@ -595524,17 +595524,22 @@
           "at": "2026-12-20T09:56Z",
           "by": "claudecode",
           "what": "step 3 of 6 done: Picture v01 rendered: 509 frames 16.967 s, six rows, polish_gate PASS (s04 low-detail WARN only); ~/_desk/J6439cc/v01_picture sha 8ed6f25d"
+        },
+        {
+          "at": "2026-12-20T10:01Z",
+          "by": "claudecode",
+          "what": "step 4 of 6 done: v01 master 16.967 s (sha 2a5e0043) on NAS 09_Delivery/v01: picture_qa, polish_gate, music_gate (own bed v01), sfx level, gate_shorts_open --air-date 2026-12-31 all PASS; -14.1 LUFS / -2.2 dBTP; tail 0.23 s; answer 12.00 s = 70.7 %"
         }
       ],
-      "remaining_action": "Make the Short's own music bed, SFX and mix",
+      "remaining_action": "Make the cover still, build 11_Upload-Package, write the build report PR and hand off for independent review",
       "due": "2026-12-27T18:00:00Z",
       "kind": "assembly",
       "plain": "Build the Quadrantids dated Short cut, graphics, music, SFX and upload package",
       "mini_only": true,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 6,
-        "at": "2026-12-20T09:56Z",
+        "at": "2026-12-20T10:01Z",
         "by": "claudecode",
         "plan": [
           "Verify locked inputs and clear bridge footage",
@@ -595544,7 +595549,7 @@
           "Run gates and build package",
           "Commit report and independent handoff"
         ],
-        "note": "Picture v01 rendered: 509 frames 16.967 s, six rows, polish_gate PASS (s04 low-detail WARN only); ~/_desk/J6439cc/v01_pi"
+        "note": "v01 master 16.967 s (sha 2a5e0043) on NAS 09_Delivery/v01: picture_qa, polish_gate, music_gate (own bed v01), sfx level,"
       }
     },
     {
