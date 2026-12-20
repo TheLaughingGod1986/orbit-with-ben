@@ -602020,9 +602020,14 @@
           "at": "2026-12-20T15:35Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J6516 as independent non-maker reviewer; starting integrity and hash verification"
+        },
+        {
+          "at": "2026-12-20T15:38Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Verified NAS v02 SHA256SUMS (98/98 OK), v01 untouched (39/39 OK), CRF18 house encode (53.40 MiB), 5 unchanged pre-encode shots, exact copied AAC, and independently re-ran all 8 hard gates (all exit 0)"
         }
       ],
-      "remaining_action": "Verify v02 delivery hashes, CRF18 house encode, unchanged shot hashes, and copied AAC",
+      "remaining_action": "Inspect exact v02 moving video, audio, loop seam, 1:1 s04 crops, low-detail WARN and 168px phone strip",
       "due": "2026-12-24T12:00:00Z",
       "kind": "qa",
       "plain": "Double-checking the fixed Quadrantid meteor shower Short, then putting it on Ben's watch list",
@@ -602035,9 +602040,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-20T15:35Z",
+        "at": "2026-12-20T15:38Z",
         "by": "gemini",
         "plan": [
           "Verify v02 integrity, encode & hashes",
@@ -602046,7 +602051,7 @@
           "Reconcile package binding & staging rules",
           "Publish QA report PR & thread update"
         ],
-        "note": "Claimed J6516 as independent non-maker reviewer; starting integrity and hash verification"
+        "note": "Verified NAS v02 SHA256SUMS (98/98 OK), v01 untouched (39/39 OK), CRF18 house encode (53.40 MiB), 5 unchanged pre-encode"
       },
       "for": "gemini",
       "model": "gemini-argon"
