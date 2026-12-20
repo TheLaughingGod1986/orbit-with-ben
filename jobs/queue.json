@@ -597255,9 +597255,14 @@
           "at": "2026-12-20T00:49Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-20T00:50Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done: Claimed J6468; starting verification of J6232 waiting conditions for HOS 137"
         }
       ],
-      "remaining_action": "Verify readiness: Await non-gemini Chief ruling on J6247 / HOS PR #1197 (Part 01 VO), live Flow UI pricing & ai_spend reconciliation, and separate Chief build commission",
+      "remaining_action": "Read J6232 history and studio/HOS rules",
       "kind": "review",
       "recheck_of": "J6232",
       "due": "2026-12-20T01:47:28+00:00",
@@ -597265,11 +597270,18 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-20T00:49Z",
+        "at": "2026-12-20T00:50Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J6232 history and rules",
+          "Check all three waiting conditions",
+          "Update J6232 wait and finish J6468"
+        ],
+        "note": "Claimed J6468; starting verification of J6232 waiting conditions for HOS 137"
+      },
+      "taskKeys": [
+        "HOS:137"
+      ]
     },
     {
       "id": "J6469",
