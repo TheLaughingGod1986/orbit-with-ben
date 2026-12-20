@@ -101,7 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6498 | cloud | blocked | codex | – | for claude · chief · History of Science archive controller: Chief decision after the re-check |  |
 | J6506 | mini | blocked | – | – | thumb · Field Order History B-29 long RqYjADxvJy8: repackage the thumbnail in the house band layout after the readout |  |
 | J6507 | mini | blocked | – | – | studio · Field Order History: check the four rising films' end screens for a TV audience, after the readout |  |
-| J6509 | mini | open | – | – | studio · Field Order History Hobart's Funnies vmGsNriZV4g: launch with the tank thumbnail B (43 STEEL CHAINS) instead of the portrait |  |
+| J6509 | mini | claimed | gemini | 2026-12-20T12:56Z | studio · Field Order History Hobart's Funnies vmGsNriZV4g: launch with the tank thumbnail B (43 STEEL CHAINS) instead of the portrait |  |
 
 Recently finished:
 
