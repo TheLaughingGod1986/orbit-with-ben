@@ -598553,9 +598553,14 @@
           "at": "2026-12-20T05:36Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Directly watched verified 30fps trim (5 FPS med + 2 FPS high) and 6s silent clip (3 FPS), plus 168/390px proofs and KEEP s01/s05"
+        },
+        {
+          "at": "2026-12-20T05:37Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Independent ffprobe, full decode (raw/silent/30fps trim), polish_gate PASS (0 fails, 1 benign p5 warn inspected), clip_full_bleed 8/8 clean, VO SHA-256 unchanged"
         }
       ],
-      "remaining_action": "Run independent ffprobe, full-decode, polish_gate, and privacy/VO-integrity checks",
+      "remaining_action": "Open review PR, verify privacy checks, park J6481 for non-maker Chief KEEP & merge, and report on thread",
       "due": "2026-12-22T18:00:00Z",
       "kind": "review",
       "required_capabilities": [
@@ -598571,9 +598576,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-20T05:36Z",
+        "at": "2026-12-20T05:37Z",
         "by": "gemini",
         "plan": [
           "Verify scope, hashes, prior evidence and budget",
@@ -598581,7 +598586,7 @@
           "Run independent decode and polish checks",
           "Record review PR and hand off"
         ],
-        "note": "Directly watched verified 30fps trim (5 FPS med + 2 FPS high) and 6s silent clip (3 FPS), plus 168/390px proofs and KEEP"
+        "note": "Independent ffprobe, full decode (raw/silent/30fps trim), polish_gate PASS (0 fails, 1 benign p5 warn inspected), clip_f"
       }
     },
     {
