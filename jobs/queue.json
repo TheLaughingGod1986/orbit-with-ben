@@ -552492,6 +552492,11 @@
           "at": "2026-12-20T06:21Z",
           "by": "relay",
           "what": "condition verification queued: J6484"
+        },
+        {
+          "at": "2026-12-20T06:24Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-12-21T06:30:00Z"
         }
       ],
       "remaining_action": "Await the independently accepted replacement surgery announcement image from the revised guide",
@@ -552517,12 +552522,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "NOT MET (J6339, 18 Dec 06:25Z): no replacement P3:08b start still is independently accepted. Since J6245: J6162 (codex Chief FIX, HOS #1160 merged 16 Dec 16:57Z) and J6163 (codex correction) are done, but successor prep J6160 is still blocked and HOS #1159 is still a draft; J6115/J6116/J6117 cancelled; no Chief-commissioned successor Create job exists in the queue, so no Create, review or acceptance has run. Release needs: a Chief-commissioned successor Create, its independent review and separate Chief acceptance. J5924 v01 (HOS #1098) stays blocked; all generation gates and Ben-watch holds intact.",
-        "check_at": "2026-12-20T07:21:14+00:00",
-        "last_recheck": "J6339",
-        "checked_at": "2026-12-18T06:20:27+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6484"
+        "condition": "NOT MET (J6484, 20 Dec 06:25Z): no replacement P3:08b start still is independently accepted. Updated state since J6339: J6160 cancelled as superseded (J6413, 19 Dec) and HOS PR #1159 closed unmerged; J6115/J6116/J6117 cancelled (J6115 STOP-held); successor chain J6180 (HOS PR #1172)->J6195 (HOS PR #1173, stopped at preflight before browser/Create; a470244a REVOKED_NO_REPLACEMENT per J6203)->J6196 (HOS PR #1185)->J6197 (HOS PR #1187, merged 17 Dec) ended in FIX / NO IMAGE ACCEPTANCE (no valid attributable output, Criterion 6 FIX-open); J6224 (HOS PR #1181) accepted disabled v06 only (COVERAGE_SOURCES=(), LIVE_AUTHORIZED=False, no rebinding/arming/execution; J6214 item 4 proof-source observation boundary still unmet). No newer queue job, HOS commit (through 941c3978), HOS desk #694 post (through #7881283560), or NAS folder (latest P3:08b still J6046_p3_08b_v05, 15 Dec, ruled FIX) creates or accepts a replacement still. Release needs: concrete proof-source observation/Chief rebind + Chief-commissioned successor Create, independent different-family review, and separate non-producer Chief acceptance. J5924 v01 (HOS #1098, ruled FIX in HOS #1100), J6044/J6046 holds, generation gates, and Ben-watch holds stay intact.",
+        "check_at": "2026-12-21T06:30:00Z",
+        "last_recheck": "J6484",
+        "checked_at": "2026-12-20T06:24:48+00:00",
+        "checked_by": "macbook-2"
       }
     },
     {
