@@ -603840,9 +603840,14 @@
           "at": "2026-12-20T22:32Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-20T22:34Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Started J6537; confirmed NAS v02 master sha256 4c612f62... and cover sha256 2a0d6d03...; checking locked brief, gates, and live channel"
         }
       ],
-      "remaining_action": "Build the listing package, then upload to YouTube Studio as Private",
+      "remaining_action": "Verify v02 master, cover, gates, Dec 31 slot, and live YouTube channel before packaging",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -603866,11 +603871,17 @@
       },
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-20T22:32Z",
+        "of": 5,
+        "at": "2026-12-20T22:34Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify v02 master, cover, slot & live channel",
+          "Build listing package & en-GB SRT, run gates & dry-run",
+          "Upload once Private 2026-12-31T11:30Z",
+          "Set/verify en-GB captions, cover, settings & Studio readback",
+          "Record UPLOADS/library/readbacks, open PR & park for Chief merge"
+        ],
+        "note": "Started J6537; confirmed NAS v02 master sha256 4c612f62... and cover sha256 2a0d6d03...; checking locked brief, gates, a"
       }
     }
   ],
