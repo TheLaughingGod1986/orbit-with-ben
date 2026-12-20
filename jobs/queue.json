@@ -598101,22 +598101,28 @@
           "at": "2026-12-20T04:59Z",
           "by": "codex",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-20T05:01Z",
+          "by": "codex",
+          "what": "step 1 of 4 done: Bound HOS base 941c3978 and accepted helper hashes; created isolated main-based worktree. No NAS access. No video selected: infrastructure-only job."
         }
       ],
-      "remaining_action": "Inspect the accepted archive helpers and prepare the controller proposal",
+      "remaining_action": "Build and test the synthetic archive controller with unchanged accepted helpers",
       "kind": "assembly",
       "plain": "Building and testing the controller for safely archiving old script copies",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-20T04:59Z",
+        "at": "2026-12-20T05:01Z",
         "by": "codex",
         "plan": [
           "Bind accepted helpers",
           "Build synthetic controller",
           "Test failure safeguards",
           "Publish review proposal"
-        ]
+        ],
+        "note": "Bound HOS base 941c3978 and accepted helper hashes; created isolated main-based worktree. No NAS access. No video select"
       }
     },
     {
