@@ -558092,16 +558092,21 @@
           "at": "2026-12-20T01:00Z",
           "by": "codex",
           "what": "step 2 of 4 done: Implemented A-D and monotonic clock injection. Added 15 targeted tests; first run has one fixture setup error in the new file-only test, with the other 110 tests passing."
+        },
+        {
+          "at": "2026-12-20T01:01Z",
+          "by": "codex",
+          "what": "step 3 of 4 done: 111 test executions (87 unique methods) and 67 preflight checks pass. Repository checks pass except unchanged HOS 011 schedule.past; recorded without editing its schedule. Evidence and digests refreshed."
         }
       ],
-      "remaining_action": "Correcting the file-only fixture and running repository checks",
+      "remaining_action": "Committing the fixes and arranging independent re-verification",
       "for": "codex",
       "kind": "assembly",
       "plain": "Fixing the archive copy proposal so Mac metadata is verified safely",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-20T01:00Z",
+        "at": "2026-12-20T01:01Z",
         "by": "codex",
         "plan": [
           "Read proposal and evidence",
@@ -558109,7 +558114,7 @@
           "Test safeguards and update plan",
           "Commit and request independent review"
         ],
-        "note": "Implemented A-D and monotonic clock injection. Added 15 targeted tests; first run has one fixture setup error in the new"
+        "note": "111 test executions (87 unique methods) and 67 preflight checks pass. Repository checks pass except unchanged HOS 011 sc"
       }
     },
     {
