@@ -1,5 +1,5 @@
 {
-  "next_id": 6508,
+  "next_id": 6509,
   "jobs": [
     {
       "id": "J0001",
@@ -599365,6 +599365,11 @@
           "at": "2026-12-20T09:04Z",
           "by": "macbook-2",
           "what": "condition recorded; next verification 2026-12-20T12:15:00Z"
+        },
+        {
+          "at": "2026-12-20T12:15Z",
+          "by": "relay",
+          "what": "condition verification queued: J6508"
         }
       ],
       "remaining_action": "Run the 9YeKm3e2xto 7d rules review once Chief merges PR #2156 (J6485) and the 12-18 Dec 7d Studio numbers land on main in channels/ww2/05_Analytics/READS.md and board.json",
@@ -599390,10 +599395,11 @@
       "hold": {
         "type": "input",
         "condition": "J6485 / PR #2156 (head 9f5e01d7273340f319f4481bc2eb96a52b924751, 12-18 Dec PT 9YeKm3e2xto 7d Studio read: 453 impr / 1.1% CTR, sanitized by J6491 and reconciled by J6492, Rules check green) reviewed and merged to main by independent elected Chief so channels/ww2/05_Analytics/READS.md and board.json have the 7d Studio numbers (checked 2026-12-20T09:04Z: PR #2156 still OPEN, J6485 blocked/escalated with 12:00Z check, main READS.md 7d row still pending and studio_read.json has 48h only)",
-        "check_at": "2026-12-20T12:15:00Z",
+        "check_at": "2026-12-20T13:15:07+00:00",
         "last_recheck": "J6494",
         "checked_at": "2026-12-20T09:04:33+00:00",
-        "checked_by": "macbook-2"
+        "checked_by": "macbook-2",
+        "recheck_task": "J6508"
       }
     },
     {
@@ -601164,6 +601170,37 @@
         "condition": "J5436 (24 Dec breakout readout) done",
         "check_at": "2026-12-25T10:00:00Z"
       }
+    },
+    {
+      "id": "J6508",
+      "title": "Verify condition for J6486",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6486: J6485 / PR #2156 (head 9f5e01d7273340f319f4481bc2eb96a52b924751, 12-18 Dec PT 9YeKm3e2xto 7d Studio read: 453 impr / 1.1% CTR, sanitized by J6491 and reconciled by J6492, Rules check green) reviewed and merged to main by independent elected Chief so channels/ww2/05_Analytics/READS.md and board.json have the 7d Studio numbers (checked 2026-12-20T09:04Z: PR #2156 still OPEN, J6485 blocked/escalated with 12:00Z check, main READS.md 7d row still pending and studio_read.json has 48h only). Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6486 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-20T12:15Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T12:15Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Run the 9YeKm3e2xto 7d rules review once Chief merges PR #2156 (J6485) and the 12-18 Dec 7d Studio numbers land on main in channels/ww2/05_Analytics/READS.md and ",
+      "kind": "review",
+      "recheck_of": "J6486",
+      "due": "2026-12-20T05:00:31+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
