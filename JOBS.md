@@ -91,21 +91,21 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6390 | mini | blocked | codex | – | 013 thumbs · for codex · review · History of Science Darwin long: non-maker 168 px check of thumbnail A v02 and C v02 |  |
 | J6402 | mini | blocked | claudecode | – | studio · FOH 006 Mosquito (9YeKm3e2xto): Studio read of 19-20 Dec Pacific after the J6348 thumbnail + description fix (Rule 8 restart) |  |
 | J6407 | any | blocked | – | – | review · Field Order History Mosquito long 9YeKm3e2xto: re-read retention once the Suggested views are in, and propose a trim if the opening cliff holds |  |
-| J6440 | mini | blocked | gemini | – | qa · Quadrantids dated Short: independent non-maker review of v01 cut and packaging |  |
-| J6441 | ben | open (after J6440) | – | – | review · Quadrantids dated Short: Ben UAT watch by Tue 29 Dec |  |
+| J6441 | ben | open (after J6516) | – | – | review · Quadrantids dated Short: Ben UAT watch by Tue 29 Dec |  |
 | J6442 | mini | open (after J6441) | – | – | studio · Quadrantids dated Short: upload Private and schedule for Thu 31 Dec 11:30 London |  |
 | J6464 | mini | blocked | gemini | – | studio · Field Order History St Nazaire long aW1cF9DPcY8: post-swap 7-day read (20-26 Dec PT) | J6459 |
 | J6465 | mini | blocked | gemini | – | studio · Field Order History Torpedoes long 54sAav3iMQw: post-swap 7-day read (20-26 Dec PT) | J6459 |
 | J6495 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J6498 | cloud | blocked | codex | – | for claude · chief · History of Science archive controller: Chief decision after the re-check |  |
 | J6506 | mini | blocked | – | – | thumb · Field Order History B-29 long RqYjADxvJy8: repackage the thumbnail in the house band layout after the readout |  |
 | J6507 | mini | blocked | – | – | studio · Field Order History: check the four rising films' end screens for a TV audience, after the readout |  |
-| J6512 | mini | blocked | gemini | – | thumb · Weekly HOS thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest |  |
+| J6515 | mini | open | – | – | assembly · Quadrantids dated Short: v02 polish (s04 Sun scale and grade, house encode) |  |
+| J6516 | mini | open (after J6515) | – | – | qa · Quadrantids dated Short: non-maker re-check of v02 |  |
 
 Recently finished:
 
 - J6514 done: J6512: correct thumbnail audit provenance and pattern counts (done)
 - J6513 done: Publish J6511 via Claude Code after privacy review (2c073e3c45) (Chief review: PR2167 merged b6c938cabf; full diff privacy clean, missing-CI exception recorded for single Markdown record. J6511 cancelled under J6502. Future attempt requires bounded brief and NAS/public-idea inventory. No Short PASS or external wait.)
+- J6512 done: Weekly HOS thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest (Chief (claude, 20 Dec 14:41 sweep): ACCEPTED. The HOS weekly thumbnail audit for 20 Dec was landed on main from PR #2168, with home paths taken out of its evidence files (PR closed). The hold stands: no new Bs and no tests while HOS longs get under ~200 impressions in 14 days (J6423 ruling); the 7-day long max is 24 and the 28-day max 123. £0.)
 - J6511 cancelled: Backlog OWB: next Short cut from a locked long (existing VO + picture only) (publish via Claude Code: /Volumes/MiniWork/scratch/J6511-wt codex/J6511-short)
 - J6510 done: Verify condition for J6390 (done)
 - J6509 done: Field Order History Hobart's Funnies vmGsNriZV4g: launch with the tank thumbnail B (43 STEEL CHAINS) instead of the portrait (Swapped FOH 010 Hobart's Funnies (vmGsNriZV4g) from portrait A (FIRED. RECALLED., v=6b1c430c) to single tank thumbnail B (43 STEEL CHAINS, IWM H 38079, sha f00bf431..., v=6b27cbb7) at 2026-12-20T12:36:07Z after Lesson 8 pre-check (0 hand edits) and 168x94 riser comparison PASS. Verified via Studio hard reload (Altered=Yes, no Test & Compare) and Data API (maxres PSNR 38.95 dB vs B; title/desc/tags/schedule/captions/playlist untouched). Opened ww2-channel PR #522 and orbit-with-ben PR #2166 for Chief merge; posted on studio thread. £0 spent.)
@@ -113,4 +113,3 @@ Recently finished:
 - J6505 done: Verify condition for J4684 (done)
 - J6504 done: Upload OWB 031 short v05 (Watch Magnetic Field Short 4 (global auroras, v05): sound, motion, the new S08 E) Private, 2026-12-25T11:30Z (Chief KEEP: accepted completed upload and all six records files; PR 2164 merged on main 8b3def22fadb14a091a143b7fa8d50f39a30ef77, GitHub MERGED. Ben v05 watch OK 7885888474; readbacks: 2BiLhdzZxIg Private 2026-12-25T11:30:00Z, en-GB captions, Related G5uMANXHtNU, Buffer mirrors. Ruling jobs/reviews/J6504/CHIEF_RULING.md. Next: existing scheduled release and routine snapshot/Buffer readback; no blocker. DO NOT UPLOAD AGAIN.)
 - J6503 done: Publish J6500 via Claude Code after privacy review (f88a4f7d54) (Chief ACCEPT records-only publication: full two-file diff privacy clean and tree-identical to f88a4f7d54. PR2162 exact head abf91297e76b0ba8743cb670e0d1722141fc6b99 merged through safe_pr_merge as 04000be18521fab75527ca45f13a00099d4edd67, confirmed merged on GitHub. No-check exception limited to workflow-excluded prose recorded in thread 7885580511. J6500 remains CANCELLED under J6502 and thread 7885521080; old follow-up brief is historical, no further search/render/PASS/UAT/upload. Preserve v01 and PR2160 unapproved. No external wait or Ben action; close this publication review only.)
-- J6502 done: J6500 follow-up: OWB 064 bounded passage preflight after Chief FIX (Chief ruling PR2163 c90616fdf0: accept bounded preflight cancellation; J6500 cancelled. Preserve v01 and PR2160 unapproved. No new search/render; future attempt needs new bounded brief. No external wait or Ben action.)

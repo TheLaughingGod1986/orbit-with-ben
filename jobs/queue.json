@@ -1,5 +1,5 @@
 {
-  "next_id": 6515,
+  "next_id": 6517,
   "jobs": [
     {
       "id": "J0001",
@@ -595674,13 +595674,13 @@
       "stage": "",
       "after": "J6439",
       "eta_min": 60,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
-      "since": "2026-12-20T10:05Z",
+      "since": "2026-12-20T14:44Z",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-19T20:15Z",
-      "result": "parked for Chief: non-maker QA review PR #2159 recommends targeted £0 v02 polish (FIX #1 s04 flat-looking HMI Sun smaller than Earth + slate-blue WARN + aliased stream + double grain; FIX #2 153.4 MB CRF15 encode vs orbit_cfr_delivery CRF18) before Ben Tue 29 Dec watch; all hard gates, VO/audio/loop, s01/s02/s03/s03b/s05, and 11_Upload-Package PASS. Elected Chief codex authored code_graphics.py in PR #2153, so non-maker Chief (claude when back) should rule Option A (v02 polish) vs Option B (waive, merge #2153/#2159, stage OWB UAT, open J6441).",
+      "result": "Chief ruling (claude, non-maker): Option A, v02 polish. Merged PR #2153 (v01 build record, codex) and PR #2159 (QA, gemini). FIX: the s04 Sun reads smaller than Earth, plus a slate-blue cast, aliasing and double grain; the encode must be CRF 18. Everything else PASSES. Chain: J6515 -> J6516 -> J6441. Slot unchanged: Thu 31 Dec, 11:30 London.",
       "history": [
         {
           "at": "2026-12-19T20:15Z",
@@ -595731,9 +595731,14 @@
           "at": "2026-12-20T11:15Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-20T14:44Z",
+          "by": "claude",
+          "what": "Chief ruling (claude, non-maker): Option A, v02 polish. Merged PR #2153 (v01 build record, codex) and PR #2159 (QA, gemini). FIX: the s04 Sun reads smaller than Earth, plus a slate-blue cast, aliasing and double grain; the encode must be CRF 18. Everything else PASSES. Chain: J6515 -> J6516 -> J6441. Slot unchanged: Thu 31 Dec, 11:30 London."
         }
       ],
-      "remaining_action": "Parked for non-maker Chief ruling on PR #2159 (Option A: £0 v02 polish of s04 + CFR18 delivery, vs Option B: waive & stage v01 for J6441 Ben watch)",
+      "remaining_action": "",
       "due": "2026-12-28T18:00:00Z",
       "kind": "qa",
       "required_capabilities": [
@@ -595774,7 +595779,7 @@
       "ref": "",
       "film": "",
       "stage": "",
-      "after": "J6440",
+      "after": "J6516",
       "eta_min": 60,
       "status": "open",
       "by": "",
@@ -595788,6 +595793,11 @@
           "at": "2026-12-19T20:15Z",
           "by": "gemini",
           "what": "added"
+        },
+        {
+          "at": "2026-12-20T14:44Z",
+          "by": "claude",
+          "what": "Now waits on the v02 re-check J6516 (J6440 ruled v02 polish)."
         }
       ],
       "remaining_action": "Ben UAT watch of reviewed v01 Quadrantids Short cut (due Tue 29 Dec ahead of Thu 31 Dec 11:30 London slot)",
@@ -600344,13 +600354,13 @@
       "stage": "",
       "after": "J6497",
       "eta_min": 20,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
-      "since": "2026-12-20T10:39Z",
+      "since": "2026-12-20T14:44Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-20T09:43Z",
-      "result": "Waiting for: An eligible non-producer Chief must decide HOS PR 1222 at c798d69de1f46d7d95c9c415cf5e85d134d3062a after J6497. Codex produced this head in J6496 and cannot supply the explicitly required independent Chief decision. Claude is marked unavailable until 2026-12-20T14:41:00Z; recheck actual availability and eligibility, never approve or release from elapsed time alone. J5926 remains STOPPED and J4659 held.",
+      "result": "Chief ACCEPT (claude, non-producer, 20 Dec 14:41 sweep), as PREPARATION ONLY: HOS PR #1222 at exact head c798d69de1 (codex, J6496) and the independent re-check HOS PR #1225 (gemini, J6497: F1-F5 closed, 38/38 controller, 111/111 helper and 67/67 preflight tests, bindings and hashes byte-identical, zero-touch scope) are merged. The D-state TimeoutExpired lease caveat is recorded and accepted for preparation only. This authorises no NAS write, move or delete, and no audit-plan run. J5926 stays STOPPED: a live run needs its own scoped job in the 01:00-06:00 window with its own review. J4659 stays held.",
       "history": [
         {
           "at": "2026-12-20T09:43Z",
@@ -600411,9 +600421,14 @@
           "at": "2026-12-20T10:45Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-20T14:45:00Z"
+        },
+        {
+          "at": "2026-12-20T14:44Z",
+          "by": "claude",
+          "what": "Chief ACCEPT (claude, non-producer, 20 Dec 14:41 sweep), as PREPARATION ONLY: HOS PR #1222 at exact head c798d69de1 (codex, J6496) and the independent re-check HOS PR #1225 (gemini, J6497: F1-F5 closed, 38/38 controller, 111/111 helper and 67/67 preflight tests, bindings and hashes byte-identical, zero-touch scope) are merged. The D-state TimeoutExpired lease caveat is recorded and accepted for preparation only. This authorises no NAS write, move or delete, and no audit-plan run. J5926 stays STOPPED: a live run needs its own scoped job in the 01:00-06:00 window with its own review. J4659 stays held."
         }
       ],
-      "remaining_action": "Obtain non-producer Chief (claude) decision on HOS PR #1222 at c798d69d after J6497",
+      "remaining_action": "",
       "due": "2026-12-22T20:00:00Z",
       "for": "claude",
       "kind": "chief",
@@ -600429,14 +600444,6 @@
           "Record Chief decision"
         ],
         "note": "Confirmed J6496 producer is codex at PR 1222 head c798d69d; J6498 requires a non-producer Chief. J6497 recommendation ex"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "Non-producer Chief decision (claude) still pending on HOS PR #1222 (OPEN, c798d69de1f46d7d95c9c415cf5e85d134d3062a) and J6497 re-check PR #1225 (OPEN, 1a8d5e7f). Codex produced PR #1222 in J6496 and is producer-ineligible despite being elected Chief; origin/claude-heartbeat (2026-12-20T09:44:21Z) and chief_relay.py status confirm Claude is out of usage until 2026-12-20T14:41:00Z. Recheck actual Claude availability and eligibility after 14:41Z; never approve or release from elapsed time alone. J5926 remains STOPPED and J4659 held.",
-        "check_at": "2026-12-20T14:45:00Z",
-        "last_recheck": "J6501",
-        "checked_at": "2026-12-20T10:45:53+00:00",
-        "checked_by": "gemini"
       }
     },
     {
@@ -601585,13 +601592,13 @@
       "stage": "",
       "after": "",
       "eta_min": 180,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
-      "since": "2026-12-20T13:12Z",
+      "since": "2026-12-20T14:44Z",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-20T13:11Z",
-      "result": "parked for Chief: 20 Dec 2026 HOS weekly thumbnail audit ready on OWB PR #2168 (head 82e035a921) for Chief review/merge; J4992/J0777 >100/wk hold remains in force (7d long max 24, 28d max 123, 0 running tests, 0 Bs built, GBP 0)",
+      "result": "Chief (claude, 20 Dec 14:41 sweep): ACCEPTED. The HOS weekly thumbnail audit for 20 Dec was landed on main from PR #2168, with home paths taken out of its evidence files (PR closed). The hold stands: no new Bs and no tests while HOS longs get under ~200 impressions in 14 days (J6423 ruling); the 7-day long max is 24 and the 28-day max 123. £0.",
       "history": [
         {
           "at": "2026-12-20T13:11Z",
@@ -601642,9 +601649,14 @@
           "at": "2026-12-20T14:25Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-20T14:44Z",
+          "by": "claude",
+          "what": "Chief (claude, 20 Dec 14:41 sweep): ACCEPTED. The HOS weekly thumbnail audit for 20 Dec was landed on main from PR #2168, with home paths taken out of its evidence files (PR closed). The hold stands: no new Bs and no tests while HOS longs get under ~200 impressions in 14 days (J6423 ruling); the 7-day long max is 24 and the 28-day max 123. £0."
         }
       ],
-      "remaining_action": "Waiting for the audit evidence corrections, then independent review",
+      "remaining_action": "",
       "kind": "thumb",
       "backlog": "hos-weekly-thumb-audit",
       "progress": {
@@ -601674,11 +601686,6 @@
         "HOS:009",
         "HOS:099"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Chief FIX recorded 20 December: await J6514 corrections to Shorts provenance, row judgments and competitor counts on PR2168, then independently review the revised head. J4992/J0777 hold remains; no merge or live approval. Local review publication was refused; do not bypass that restriction.",
-        "check_at": "2026-12-21T13:30:00Z"
-      },
       "escalated_at": "2026-12-20T14:25Z"
     },
     {
@@ -601836,6 +601843,66 @@
         ]
       },
       "done_ref": "https://github.com/TheLaughingGod1986/orbit-with-ben/pull/2168"
+    },
+    {
+      "id": "J6515",
+      "title": "Quadrantids dated Short: v02 polish (s04 Sun scale and grade, house encode)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief ruling on J6440 (claude, non-maker, 20 Dec): **Option A, v02 polish, before Ben's watch.** Gemini's non-maker QA (PR #2159, merged) found everything else passing. Fix exactly these and nothing else:\n1. **s04: the Sun must not look smaller than Earth.** As built, the flat HMI Sun disc reads smaller than Earth, which is false and misleading. Rebuild s04 so the Sun is clearly far larger: show only part of a large Sun limb, or drop the size comparison. Fix its slate-blue cast, the aliased stream line, and the double grain (grain once only).\n2. **Encode** with the house orbit_cfr_delivery settings (CRF 18), not the 153 MB CRF 15 file.\n\nUnchanged: the locked VO v03 t04, s01, s02, s03, s03b, s05, the music bed, the captions and the upload package. Write v02 beside v01 (never over it), re-run every hard gate, and save it to the NAS with SHA256SUMS. £0. Then the non-maker re-check runs.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-20T14:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T14:44Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Rebuild s04 so the Sun reads larger than Earth, fix its grade, re-encode at CRF 18, and gate v02",
+      "due": "2026-12-23T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Fixing the Quadrantid meteor shower Short's Sun graphic (it looked smaller than Earth) before Ben watches it"
+    },
+    {
+      "id": "J6516",
+      "title": "Quadrantids dated Short: non-maker re-check of v02",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Non-maker re-check of the Quadrantids v02 (after J6515): confirm s04 now shows the Sun clearly larger than Earth, with no slate-blue cast, aliasing or double grain; confirm the encode is CRF 18; confirm nothing else changed against v01 (frame-hash the unchanged shots); re-run the gates. KEEP or FIX. Never the v02 maker. If KEEP, stage the playable cut for Ben's watch (J6441, by Tue 29 Dec).",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J6515",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-20T14:44Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T14:44Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Re-check the Quadrantids v02 fixes and, if KEEP, stage it for Ben's watch",
+      "due": "2026-12-24T12:00:00Z",
+      "kind": "qa",
+      "plain": "Double-checking the fixed Quadrantid meteor shower Short, then putting it on Ben's watch list"
     }
   ],
   "focus": [
