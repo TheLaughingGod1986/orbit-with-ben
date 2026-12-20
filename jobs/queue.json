@@ -602857,13 +602857,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-20T18:38Z",
-      "eta": "2026-12-20T20:38Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-20T18:35Z",
-      "result": "",
+      "result": "Condition NOT MET at 2026-12-20T18:40:39Z: live oEmbed HTTP 403 for oASsmqZfWU4 and 69v9sLTwkMI, corroborating Mini authenticated Data API v3 reads at 18:07Z-18:37Z (J6522-J6525), 2026-12-20 snapshot, and UPLOADS.json confirming oASsmqZfWU4 ('Uranus Facts: What Knocked This Planet Onto Its Side?', J6375 PR #2106) is private with publishAt=2026-12-27T18:00:00Z (rescheduled from 20 Dec in J6367 PR #2099, commit 12dbffc96e) and 69v9sLTwkMI is private with publishAt=2027-01-06T11:30:00Z. Updated J4340 hold via jobs.py wait --type public --check-at 2026-12-27T18:35:00Z --recheck J6526 (MacBook has no Data API .env/CDP 9223; next check on Mini must confirm privacyStatus=public via authenticated Data API v3). No YouTube/Studio edits, no PR needed, £0. Reported on studio thread #2029 (issuecomment-7892359498).",
       "history": [
         {
           "at": "2026-12-20T18:35Z",
@@ -602904,6 +602904,11 @@
           "at": "2026-12-20T18:41Z",
           "by": "macbook-2",
           "what": "step 3 of 4 done: Updated J4340 hold via jobs.py wait (--type public --check-at 2026-12-27T18:35:00Z --recheck J6526)"
+        },
+        {
+          "at": "2026-12-20T18:42Z",
+          "by": "macbook-2",
+          "what": "done: Condition NOT MET at 2026-12-20T18:40:39Z: live oEmbed HTTP 403 for oASsmqZfWU4 and 69v9sLTwkMI, corroborating Mini authenticated Data API v3 reads at 18:07Z-18:37Z (J6522-J6525), 2026-12-20 snapshot, and UPLOADS.json confirming oASsmqZfWU4 ('Uranus Facts: What Knocked This Planet Onto Its Side?', J6375 PR #2106) is private with publishAt=2026-12-27T18:00:00Z (rescheduled from 20 Dec in J6367 PR #2099, commit 12dbffc96e) and 69v9sLTwkMI is private with publishAt=2027-01-06T11:30:00Z. Updated J4340 hold via jobs.py wait --type public --check-at 2026-12-27T18:35:00Z --recheck J6526 (MacBook has no Data API .env/CDP 9223; next check on Mini must confirm privacyStatus=public via authenticated Data API v3). No YouTube/Studio edits, no PR needed, £0. Reported on studio thread #2029 (issuecomment-7892359498)."
         }
       ],
       "remaining_action": "Posting report on studio thread and closing J6526",
