@@ -597526,9 +597526,14 @@
           "at": "2026-12-20T01:12Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-20T01:13Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for J5989 FIX A-D, independent non-producer review, fresh Claude Chief acceptance, and bounded 01:00-06:00Z single-row copy proof",
+      "remaining_action": "Inspecting J5926 condition, history, and related jobs",
       "kind": "review",
       "recheck_of": "J5926",
       "mini_only": true,
@@ -597537,10 +597542,13 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-20T01:12Z",
+        "at": "2026-12-20T01:13Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J5926 condition and history",
+          "Check HOS PRs, commits, OWB files, thread, and queue",
+          "Update J5926 wait or reopen and finish J6470"
+        ]
       }
     },
     {
