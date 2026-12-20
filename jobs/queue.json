@@ -602015,9 +602015,14 @@
           "at": "2026-12-20T15:34Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-20T15:35Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J6516 as independent non-maker reviewer; starting integrity and hash verification"
         }
       ],
-      "remaining_action": "Verify master hash, encode settings, unchanged shots and AAC against v01",
+      "remaining_action": "Verify v02 delivery hashes, CRF18 house encode, unchanged shot hashes, and copied AAC",
       "due": "2026-12-24T12:00:00Z",
       "kind": "qa",
       "plain": "Double-checking the fixed Quadrantid meteor shower Short, then putting it on Ben's watch list",
@@ -602031,16 +602036,17 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 4,
-        "at": "2026-12-20T15:24Z",
-        "by": "claudecode",
+        "of": 5,
+        "at": "2026-12-20T15:35Z",
+        "by": "gemini",
         "plan": [
-          "Verify hashes, encode and binding",
-          "Re-run hard gates",
-          "Inspect s04 stills, phone and loop",
-          "Write review and verdict"
+          "Verify v02 integrity, encode & hashes",
+          "Re-run all hard gates independently",
+          "Direct video, audio, loop & s04 frame inspection",
+          "Reconcile package binding & staging rules",
+          "Publish QA report PR & thread update"
         ],
-        "note": "Claimed; read J6515 records (PR #2169). Dated Short has no film number to link."
+        "note": "Claimed J6516 as independent non-maker reviewer; starting integrity and hash verification"
       },
       "for": "gemini",
       "model": "gemini-argon"
