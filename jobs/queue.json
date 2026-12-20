@@ -600054,24 +600054,29 @@
           "at": "2026-12-20T10:19Z",
           "by": "codex",
           "what": "step 2 of 3 done: 38 controller tests pass, including descendant termination, final cutoff/lease, refreshed probes and TimeoutExpired lease release."
+        },
+        {
+          "at": "2026-12-20T10:21Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: Committed and pushed c798d69d to HOS PR 1222. 38 controller and 111 helper tests pass; existing HOS 011 schedule.past remains. Preparing independent Gemini handoff."
         }
       ],
-      "remaining_action": "Checking repository results and preparing independent review handoff",
+      "remaining_action": "Waiting for independent review of the archive controller fixes",
       "due": "2026-12-21T12:00:00Z",
       "for": "codex",
       "kind": "assembly",
       "plain": "Fixing four safety problems a reviewer found in the tool that will tidy old History of Science files on the NAS",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-20T10:19Z",
+        "at": "2026-12-20T10:21Z",
         "by": "codex",
         "plan": [
           "Read defects and controller",
           "Fix controller and regression tests",
           "Verify and hand back for review"
         ],
-        "note": "38 controller tests pass, including descendant termination, final cutoff/lease, refreshed probes and TimeoutExpired leas"
+        "note": "Committed and pushed c798d69d to HOS PR 1222. 38 controller and 111 helper tests pass; existing HOS 011 schedule.past re"
       }
     },
     {
