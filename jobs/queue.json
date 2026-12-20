@@ -600117,17 +600117,22 @@
           "at": "2026-12-20T10:23Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-20T10:24Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Read PR #1222 head c798d69d, diff vs eeb89106, J6478 review, and J6496 brief"
         }
       ],
-      "remaining_action": "Reading PR #1222 commits, J6478 report, and studio rules",
+      "remaining_action": "Auditing F1-F5 code changes and regression tests in controller.py and test_controller.py",
       "due": "2026-12-22T12:00:00Z",
       "for": "gemini",
       "kind": "review",
       "plain": "Double-checking the fixes to the History of Science file-tidying tool",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-20T10:23Z",
+        "at": "2026-12-20T10:24Z",
         "by": "gemini",
         "plan": [
           "Inspect PR 1222 diff and J6478 findings",
@@ -600135,7 +600140,8 @@
           "Verify bindings hashes and zero-touch scope",
           "Run targeted tests and repo checks in isolated worktree",
           "Publish re-check report PR and deliver verdict to Chief"
-        ]
+        ],
+        "note": "Read PR #1222 head c798d69d, diff vs eeb89106, J6478 review, and J6496 brief"
       }
     },
     {
