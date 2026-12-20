@@ -1,5 +1,5 @@
 {
-  "next_id": 6504,
+  "next_id": 6505,
   "jobs": [
     {
       "id": "J0001",
@@ -597699,6 +597699,11 @@
           "at": "2026-12-20T00:56Z",
           "by": "claudecode",
           "what": "done: 031 Short 4 v05 staged for Ben's watch: package PR #2150 (lint ok, dry run Private publishAt 2026-12-25T11:30Z, recorded only), sha fa222f0c verified NAS/UAT iCloud+NAS/R2 owb-031-s4-v05 (register 999313b720 on main), card OWB:ASK:J6467 ready, play 302. Merge parked for Chief; J6384 also names 25 Dec (must move after its 27 Dec long)."
+        },
+        {
+          "at": "2026-12-20T11:35Z",
+          "by": "relay",
+          "what": "no longer waits on Ben: OK'd, delivered by J6504"
         }
       ],
       "remaining_action": "Done",
@@ -597723,7 +597728,8 @@
       "taskKeys": [
         "OWB:031"
       ],
-      "awaits_ben": {
+      "done_ref": "2150",
+      "awaits_was": {
         "what": "Watch Magnetic Field Short 4 (global auroras, v05): sound, motion, the new S08 Earth-in-field shot, 40-400 generations graphic, and loop feel",
         "file": "OWB UAT/031_short04_global_auroras_v05/031_short_global_auroras_v05.mp4",
         "version": "v05",
@@ -597732,8 +597738,7 @@
         "title": "Watch Magnetic Field Short 4 (global auroras, v05): sound, motion, the new S08 Earth-in-field shot, 40-400 generations graphic, and loop feel",
         "number": "031",
         "type": "short"
-      },
-      "done_ref": "2150"
+      }
     },
     {
       "id": "J6468",
@@ -600810,6 +600815,59 @@
         "OWB:064"
       ],
       "done_ref": "04000be18521fab75527ca45f13a00099d4edd67"
+    },
+    {
+      "id": "J6504",
+      "title": "Upload OWB 031 short v05 (Watch Magnetic Field Short 4 (global auroras, v05): sound, motion, the new S08 E) Private, 2026-12-25T11:30Z",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Upload to YouTube Studio as Private and set publishAt in the locked cadence. Use youtube:package on the Mini. Do not swap a file onto an existing id. Do not reuse TtgHNLXfDSs or k9pXeeJvLpc as destinations. Listing package is complete (title, thumbnail, description, tags).\nApproved board card: OWB:ASK:J6467; cut: v05.\nApproval/watch job: J6467.\nWatch file: OWB UAT/031_short04_global_auroras_v05/031_short_global_auroras_v05.mp4.\nListing package: .",
+      "ref": "",
+      "film": "031",
+      "stage": "upload",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-20T11:35Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T11:35Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-20T11:35Z",
+          "by": "relay",
+          "what": "approved by Ben: Passed cut — deliver listing package v05 (asked in J6467)"
+        }
+      ],
+      "remaining_action": "Upload to YouTube Studio as Private",
+      "kind": "studio",
+      "approved_from": {
+        "what": "Passed cut — deliver listing package",
+        "file": "OWB UAT/031_short04_global_auroras_v05/031_short_global_auroras_v05.mp4",
+        "version": "v05",
+        "title": "Upload OWB 031 short v05 (Watch Magnetic Field Short 4 (global auroras, v05): sound, motion, the new S08 E) Private, 2026-12-25T11:30Z",
+        "number": "031",
+        "type": "short",
+        "airs": "2026-12-25T11:30Z",
+        "channel": "OWB",
+        "card": "OWB:ASK:J6467",
+        "destination": "youtube",
+        "job": "J6467",
+        "okAt": "2026-12-20T11:32:15.018Z"
+      },
+      "board_ok": {
+        "id": "OWB-J6467",
+        "at": "2026-12-20T11:32:15.018Z",
+        "version": "v05",
+        "handled": true
+      }
     }
   ],
   "focus": [
