@@ -595268,20 +595268,31 @@
           "at": "2026-12-20T04:46Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-20T04:46Z",
+          "by": "codex",
+          "what": "step 0 of 5 done: Read assembly brief and checked NAS project: 02_Voiceover and 03_Picture exist; no delivery directory. No media changes, spending, generation or render started. Full assembly exceeds this run; releasing at clean pre-build point."
         }
       ],
-      "remaining_action": "Assemble 1080x1920 v01 cut (with s03b moving bridge and real SDO Sun plate in s04), run all hard gates and deliver to NAS for review",
+      "remaining_action": "Verify locked inputs and clear NASA bridge footage before building the Quadrantids cut",
       "due": "2026-12-27T18:00:00Z",
       "kind": "assembly",
       "plain": "Build the Quadrantids dated Short cut, graphics, music, SFX and upload package",
       "mini_only": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-20T04:46Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify locked inputs and clear bridge footage",
+          "Build scale and orbit graphics",
+          "Assemble picture and sound",
+          "Run gates and build package",
+          "Commit report and independent handoff"
+        ],
+        "note": "Read assembly brief and checked NAS project: 02_Voiceover and 03_Picture exist; no delivery directory. No media changes,"
       }
     },
     {
