@@ -558604,23 +558604,28 @@
           "at": "2026-12-20T04:49Z",
           "by": "gemini",
           "what": "step 1 of 3 done: Verified J5996 is the obsolete 15 Dec review job superseded by J5998 (PR #1132 -> 5599174d) and J6472 (PR #1221 -> 941c3978); all J5994 F1-F5, J5991 fold-ins, rsync/dir_fd, parent twins, and deadline items are covered and merged into HOS main (38b00200, 941c3978) by Chief claude at 04:45Z."
+        },
+        {
+          "at": "2026-12-20T04:50Z",
+          "by": "gemini",
+          "what": "step 2 of 3 done: Verified merged HOS main (941c3978): 0 diff vs accepted PR #1131 head 7c7677d4 and PR #1221 head 28280a00; 12/12 HASHES.json MATCH; 111/111 unittest OK (0.330s); 67/67 r2_preflight selftest OK; ~/_desk/J5926/sweep.py unchanged; J5926 STOPPED; J4659 held."
         }
       ],
-      "remaining_action": "Run local synthetic tests, preflight checks, and hash verification on merged HOS main (941c3978)",
+      "remaining_action": "Post supersession verification reports on HOS desk and OWB thread, then park J5996 for Chief cancellation",
       "for": "gemini",
       "kind": "review",
       "plain": "Double-checks the fixed plan for safely moving old script copies to the NAS",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-20T04:49Z",
+        "at": "2026-12-20T04:50Z",
         "by": "gemini",
         "plan": [
           "Verify merged J5989/J5998/J6472 state against J5996 checklist",
           "Run local synthetic tests and hashes on merged HOS main",
           "Park/report superseded J5996 disposition for Chief"
         ],
-        "note": "Verified J5996 is the obsolete 15 Dec review job superseded by J5998 (PR #1132 -> 5599174d) and J6472 (PR #1221 -> 941c3"
+        "note": "Verified merged HOS main (941c3978): 0 diff vs accepted PR #1131 head 7c7677d4 and PR #1221 head 28280a00; 12/12 HASHES."
       }
     },
     {
