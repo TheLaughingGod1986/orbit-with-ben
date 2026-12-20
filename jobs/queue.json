@@ -530494,6 +530494,11 @@
           "at": "2026-12-20T18:42Z",
           "by": "relay",
           "what": "condition verification queued: J6529"
+        },
+        {
+          "at": "2026-12-20T18:44Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-21T18:45:00Z"
         }
       ],
       "remaining_action": "J5713: four starts accepted; await J5717/J5718/J5719 and independent J5720/J5721/J5722. All38 scene corrections still incomplete.",
@@ -530520,12 +530525,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "NOT MET at 18:45Z 17 Dec (J6298, claudecode). Since J6083: J6076 and J6077 done (J6075 F1-F3 cleanup ruled; no Create authorised); P3:08b successor chain J6112-J6224 ran but J6197 Chief ruled FIX / no valid attributable output, no image accepted, criterion 6 FIX-open; J6115-J6117 cancelled. J6252 (graphics binding into preserved set) blocked. Still blocked: J5717 (7 anchors), J5729 (Long/Squire/Simpson), J5678 (opening retime), J5924/J6044/J6046 (P3:08b); no accepted P4:09a or P3:08b still. J5669 (acceptance) still open. No corrected scene window exists for all 38 rows and none is independently accepted. Reopen J5668 only after all 38 row deliverables exist and are independently accepted.",
-        "check_at": "2026-12-20T19:42:43+00:00",
-        "last_recheck": "J6298",
-        "checked_at": "2026-12-17T18:42:32+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6529"
+        "condition": "NOT MET at 18:45Z 20 Dec (J6529, claudecode). Change since J6298: J6252 graphics binding now done (HOS PR #1203, review PR #1204). Still blocked: J5717 (7 anchors, recheck 21 Dec 12:00Z), J5729 (Long/Squire/Simpson), J5678 (opening retime), J5924/J6044/J6046 (P3:08b); no accepted P4:09a or P3:08b still. J5669 (acceptance) still open. No corrected scene window exists for all 38 rows and none is independently accepted. Reopen J5668 only after all 38 row deliverables exist and are independently accepted.",
+        "check_at": "2026-12-21T18:45:00Z",
+        "last_recheck": "J6529",
+        "checked_at": "2026-12-20T18:44:32+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-13T05:46Z"
     },
