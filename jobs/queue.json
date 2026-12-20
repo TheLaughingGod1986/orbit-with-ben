@@ -578056,6 +578056,11 @@
           "at": "2026-12-20T00:47Z",
           "by": "relay",
           "what": "condition verification queued: J6468"
+        },
+        {
+          "at": "2026-12-20T00:52Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-20T07:00:00Z"
         }
       ],
       "remaining_action": "Await non-gemini Chief ruling on J6247 / HOS PR #1197 (Part 01 VO), live Flow UI pricing & ai_spend reconciliation, and separate Chief build commission",
@@ -578089,12 +578094,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Verified NOT MET at 2026-12-19T08:50Z (J6403), unchanged since J6387: (1) non-gemini Chief long-VO ruling on J6247 / HOS PR #1197 still pending (PR #1197 OPEN, 0 comments/reviews; 137 status.json stages.vo=doing, J6027 conditional VO PASS not in effect); (2) live Flow UI pricing confirmation (Omni 1.2 Flash 6s/8s, Nano Banana 2.1 16:9/9:16, Veo 3.1 Lite LP) and ai_spend reconciliation still pending (no #99 messages, no Flow ai_spend lines, no HOS 137 commit since 00:36Z; only HOS commit is PR #1212 for 013); (3) no separate Chief HOS 137 build commission queued or posted (no new 137 queue job since 18 Dec 18:00Z). J6243 v04 picture plan remains PASSED for planning (PR #1193, Chief PR #1200; generation_authorized=false, cap=0 cr).",
-        "check_at": "2026-12-20T01:47:28+00:00",
-        "last_recheck": "J6403",
-        "checked_at": "2026-12-19T08:47:24+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6468"
+        "condition": "Verified NOT MET at 2026-12-20T00:54Z (J6468), unchanged for HOS 137 since J6403: (1) non-gemini Chief long-VO ruling on J6247 / HOS PR #1197 still pending (PR #1197 OPEN at head b1a2289c, 0 comments/reviews, updatedAt 2026-12-17T06:45:31Z; 137 status.json stages.vo=doing, J6027 conditional VO PASS not in effect; 0 HOS #694 posts on 137); (2) live Flow UI pricing confirmation for HOS 137 (Omni 1.2 Flash 6s/8s, Nano Banana 2.1 16:9/9:16, Veo 3.1 Lite LP vs standard — note OWB J6433 on 19 Dec 20:20-20:30Z observed Lower Priority absent from live /video menu and spent 10 cr on OWB Quadrantids leaving live 9,970 vs ledger pre-spend record 9,980) and HOS 137 ai_spend reconciliation still pending (no HOS 137 commit since e62287b9 on 18 Dec; HOS merges since J6403 are PR #1219 audit, PR #1218 HOS 013 thumbs, PR #1132 J5998); (3) no separate Chief HOS 137 build commission queued or posted in QUEUE.json, OWB #2029, or HOS #694. J6243 v04 picture plan remains PASSED for planning only (PR #1193, Chief PR #1200; generation_authorized=false, cap=0 cr).",
+        "check_at": "2026-12-20T07:00:00Z",
+        "last_recheck": "J6468",
+        "checked_at": "2026-12-20T00:52:27+00:00",
+        "checked_by": "gemini"
       }
     },
     {
