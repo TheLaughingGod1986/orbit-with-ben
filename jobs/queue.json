@@ -599402,19 +599402,31 @@
           "at": "2026-12-20T07:26Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-20T07:26Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "J6485: sanitize analytics evidence before Chief merge",
+      "remaining_action": "Removing raw Studio page-text exports from PR #2156",
       "kind": "assembly",
       "plain": "Clean up the Mosquito analytics evidence for review",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-20T07:26Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Drop raw Studio text exports",
+          "Sanitize evidence + mark discrepancy",
+          "Verify windows + run tests",
+          "Push revised head, park for Chief"
+        ]
+      },
+      "taskKeys": [
+        "WW2:006"
+      ]
     }
   ],
   "focus": [
