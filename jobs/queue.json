@@ -602520,9 +602520,14 @@
           "at": "2026-12-20T18:06Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-20T18:06Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: CONDITIONAL 16 Jan 11:30Z: parent Public; J3065 13 Jan + Mercury 15 Jan must air. New package/dry-run; recheck spacing.",
+      "remaining_action": "Reviewing J2896 history, prior checks, and approval evidence",
       "kind": "review",
       "recheck_of": "J2896",
       "due": "2026-12-16T18:00:00+00:00",
@@ -602540,9 +602545,15 @@
         "of": 3,
         "at": "2026-12-20T18:06Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Review J2896 history and gates",
+          "Verify oASsmqZfWU4 live status",
+          "Update J2896, finish J6522, report"
+        ]
+      },
+      "taskKeys": [
+        "OWB:033"
+      ]
     },
     {
       "id": "J6523",
