@@ -99,6 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6486 | mini | blocked | claudecode | – | review · Field Order History rules review 9YeKm3e2xto 7d |  |
 | J6495 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6498 | cloud | blocked | codex | – | for claude · chief · History of Science archive controller: Chief decision after the re-check |  |
+| J6505 | mini | open | – | – | review · Verify condition for J4684 |  |
 
 Recently finished:
 

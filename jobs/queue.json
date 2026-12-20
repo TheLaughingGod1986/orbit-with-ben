@@ -1,5 +1,5 @@
 {
-  "next_id": 6505,
+  "next_id": 6506,
   "jobs": [
     {
       "id": "J0001",
@@ -440960,6 +440960,11 @@
           "at": "2026-12-17T11:48Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-20T11:50:00Z"
+        },
+        {
+          "at": "2026-12-20T11:53Z",
+          "by": "relay",
+          "what": "condition verification queued: J6505"
         }
       ],
       "remaining_action": "Sign in to Meta Business Suite on the Mini so the existing Reel’s AI label can be checked",
@@ -440985,10 +440990,11 @@
       "hold": {
         "type": "input",
         "condition": "Ben's own Meta sign-in on the Mini is still missing: at 2026-12-17T11:47:59Z a read-only CDP Storage.getCookies read (names only, no values) found no Facebook login cookie (c_user/xs) in browser profiles 9222, 9223 or 9224 (9223 holds only datr and sb; 9222/9224 none; no other Chrome CDP ports listening), and no Ben confirmation on studio threads #1775/#2029 since 2026-12-14, so the read-only Page admin AI-label inspection of Reel 2961724417539439 cannot start. Needs Ben to sign in to Meta on the Mini. J4674 and broad switch-on holds preserved; zero spend.",
-        "check_at": "2026-12-20T11:50:00Z",
+        "check_at": "2026-12-20T12:53:59+00:00",
         "last_recheck": "J6273",
         "checked_at": "2026-12-17T11:48:49+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J6505"
       }
     },
     {
@@ -600942,6 +600948,38 @@
         "note": "PR #2164 opened (UPLOADS.json, BUFFER_POSTS.json, library.json, upload result, API + Studio readbacks); no local/worktre"
       },
       "done_ref": "8b3def22fadb14a091a143b7fa8d50f39a30ef77"
+    },
+    {
+      "id": "J6505",
+      "title": "Verify condition for J4684",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4684: Ben's own Meta sign-in on the Mini is still missing: at 2026-12-17T11:47:59Z a read-only CDP Storage.getCookies read (names only, no values) found no Facebook login cookie (c_user/xs) in browser profiles 9222, 9223 or 9224 (9223 holds only datr and sb; 9222/9224 none; no other Chrome CDP ports listening), and no Ben confirmation on studio threads #1775/#2029 since 2026-12-14, so the read-only Page admin AI-label inspection of Reel 2961724417539439 cannot start. Needs Ben to sign in to Meta on the Mini. J4674 and broad switch-on holds preserved; zero spend.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4684 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-20T11:53Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T11:53Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Sign in to Meta Business Suite on the Mini so the existing Reel’s AI label can be checked",
+      "kind": "review",
+      "recheck_of": "J4684",
+      "mini_only": true,
+      "due": "2026-12-04T01:30:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
