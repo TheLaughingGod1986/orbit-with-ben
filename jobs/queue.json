@@ -603217,13 +603217,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-20T19:21Z",
-      "eta": "2026-12-20T21:21Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-20T19:20Z",
-      "result": "",
+      "result": "J4643 condition NOT MET at 19:22Z 20 Dec. J5668 still blocked (own hold NOT MET per J6529 at 18:44Z 20 Dec, next 21 Dec 18:45Z: no corrected window for all 38 rows, none accepted); J5669 acceptance still open, no entry since 12 Dec 23:36Z. Recorded with wait J4643 --recheck J6530 (c2e80610); next check 2026-12-21T19:30Z, after J5668's 18:45Z recheck.",
       "history": [
         {
           "at": "2026-12-20T19:20Z",
@@ -603249,6 +603249,11 @@
           "at": "2026-12-20T19:22Z",
           "by": "claudecode",
           "what": "step 2 of 2 done: wait J4643 --recheck J6530 committed c2e80610 (last_recheck J6530, next check 21 Dec 19:30Z)"
+        },
+        {
+          "at": "2026-12-20T19:23Z",
+          "by": "claudecode",
+          "what": "done: J4643 condition NOT MET at 19:22Z 20 Dec. J5668 still blocked (own hold NOT MET per J6529 at 18:44Z 20 Dec, next 21 Dec 18:45Z: no corrected window for all 38 rows, none accepted); J5669 acceptance still open, no entry since 12 Dec 23:36Z. Recorded with wait J4643 --recheck J6530 (c2e80610); next check 2026-12-21T19:30Z, after J5668's 18:45Z recheck."
         }
       ],
       "remaining_action": "None: hold recorded",
@@ -603277,7 +603282,8 @@
       },
       "taskKeys": [
         "HOS:011"
-      ]
+      ],
+      "done_ref": "c2e80610"
     }
   ],
   "focus": [

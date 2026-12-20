@@ -102,10 +102,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6516 | mini | blocked | gemini | – | for gemini · qa · `gemini-argon` · Quadrantids dated Short: non-maker re-check of v02 |  |
 | J6518 | mini | blocked | codex | – | assembly · Validate PR 2169 for safe Chief merge |  |
 | J6521 | mini | blocked | codex | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
-| J6530 | mini | claimed | claudecode | 2026-12-20T21:21Z | review · Verify condition for J4643 |  |
 
 Recently finished:
 
+- J6530 done: Verify condition for J4643 (J4643 condition NOT MET at 19:22Z 20 Dec. J5668 still blocked (own hold NOT MET per J6529 at 18:44Z 20 Dec, next 21 Dec 18:45Z: no corrected window for all 38 rows, none accepted); J5669 acceptance still open, no entry since 12 Dec 23:36Z. Recorded with wait J4643 --recheck J6530 (c2e80610); next check 2026-12-21T19:30Z, after J5668's 18:45Z recheck.)
 - J6529 done: Verify condition for J5668 (done)
 - J6528 done: Verify condition for J3870 (Condition NOT MET at 2026-12-20T18:47Z. WW2:016 still 3/6 fail in scorecard.py/scores.json (2026-12-07 score); no 016 rename/re-score/shelving decision in OWB/WW2 git, PRs, or studio thread since J6380. Renewed J3870 input wait with --recheck J6528 and check_at 2026-12-21T18:45:00Z; posted studio thread report. £0 spend, no live changes.)
 - J6527 done: Verify condition for J4659 (done)
@@ -115,4 +115,3 @@ Recently finished:
 - J6523 done: Verify condition for J4000 (done)
 - J6522 done: Verify condition for J2896 (Condition NOT MET at 2026-12-20T18:07:47Z: live YouTube Data API confirms 033 Uranus long oASsmqZfWU4 is still private with publishAt=2026-12-27T18:00:00Z on OWB UC_esArsDKd3GJvOkeO0DUog (rescheduled in J6367 PR #2099; retitled 'Uranus Facts: What Knocked This Planet Onto Its Side?' in J6375 PR #2106); public oEmbed HTTP 403 Forbidden. Updated J2896 hold via jobs.py wait --type public --recheck J6522 --check-at 2026-12-27T18:05:00Z (Ben UAT OK J2870 and J4755 16 Jan 2027 slot/package/spacing requirements preserved). No upload, spend, or schedule change (£0). Reported on studio thread #2029 (issuecomment-7891847403).)
 - J6520 done: Verify condition for J4834 (J4834 condition still unmet: ww2 012 air null, no re-score or 012 commit since 7784725 (8 Dec); recheck recorded, next check 27 Dec 16:00Z)
-- J6519 done: Publish J6518 via Claude Code after privacy review (510c619608) (done)
