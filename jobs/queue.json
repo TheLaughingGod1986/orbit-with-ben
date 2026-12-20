@@ -600640,9 +600640,14 @@
           "at": "2026-12-20T10:57Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-20T10:58Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Check up to three unused passages against the opening and timing rules; recommend one or stop",
+      "remaining_action": "Reading J6500 inventories and rejected passages",
       "kind": "review",
       "plain": "Find a suitable recorded passage before rebuilding the Jupiter Short",
       "rerouted_from": {
@@ -600655,12 +600660,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-20T10:57Z",
+        "of": 4,
+        "at": "2026-12-20T10:58Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J6500 inventories",
+          "Screen up to 3 new passages",
+          "Measure timing",
+          "Report for Chief"
+        ]
+      },
+      "taskKeys": [
+        "OWB:064"
+      ]
     },
     {
       "id": "J6503",
