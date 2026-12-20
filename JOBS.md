@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6521 | mini | blocked | codex | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J6535 | mini | blocked | – | – | studio · Field Order History: fix the thumbnail credit line on the five swapped films, after the readout |  |
 | J6536 | mini | open | – | – | studio · Field Order History: point the end screens at the films that are working (four-film loop, older films feed it) |  |
-| J6537 | mini | claimed | gemini | 2026-12-21T00:32Z | studio · Package and upload OWB  short v02 (Quadrantid meteor shower Short (airs Thu 31 Dec)) Private, 2026-12-31T11:30Z |  |
+| J6537 | mini | blocked | gemini | – | studio · Package and upload OWB  short v02 (Quadrantid meteor shower Short (airs Thu 31 Dec)) Private, 2026-12-31T11:30Z |  |
 
 Recently finished:
 
