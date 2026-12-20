@@ -1,5 +1,5 @@
 {
-  "next_id": 6473,
+  "next_id": 6474,
   "jobs": [
     {
       "id": "J0001",
@@ -597662,6 +597662,37 @@
         ],
         "note": "Published HOS PR #1221 (commit 28280a00, branch gemini/J6472-review-j5989-ad-fixes) and posted desk report #7878032320 t"
       }
+    },
+    {
+      "id": "J6473",
+      "title": "Publish J6469 via Claude Code after privacy review (c4c837c4ba)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Codex finished J6469 but could not push it. Standing route (AGENTS.md, Ben 24 Nov 2026), queued by the relay.\nworktree: /Volumes/MiniWork/scratch/J6469-wt\nbranch: codex/J6469-apophis-short\ncommit: c4c837c4ba188d503be5f7e65ad3d0397ecbe38d\nrepo: owb (treat it as PUBLIC)\n1. Read J6469. If it is cancelled, or this commit is already on origin or in a PR, record that and close this job without pushing.\n2. Check the branch head is that commit and read the WHOLE diff against origin/main: a privacy review for a PUBLIC repo (no email, account id, token, key, password, revenue or payment figure, personal detail, private hostname or raw Studio export). A diff that fails is parked for the Chief with the reason, never pushed.\n3. Push that branch without force and open a PR to main, or update the PR it already has.\n4. Block this job as: parked for Chief: merge PR #<n> (head <sha>, privacy review clean). No ruling, no generation, no spend, no live video change.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 30,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-20T01:11Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T01:11Z",
+          "by": "relay",
+          "what": "added for claudecode"
+        }
+      ],
+      "remaining_action": "Privacy-review and publish J6469's commit, then park the PR for merge",
+      "for": "claudecode",
+      "kind": "assembly",
+      "publish_key": "owb@c4c837c4ba",
+      "mini_only": true
     }
   ],
   "focus": [
