@@ -101,7 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6506 | mini | blocked | – | – | thumb · Field Order History B-29 long RqYjADxvJy8: repackage the thumbnail in the house band layout after the readout |  |
 | J6507 | mini | blocked | – | – | studio · Field Order History: check the four rising films' end screens for a TV audience, after the readout |  |
 | J6512 | mini | claimed | gemini | 2026-12-20T16:12Z | thumb · Weekly HOS thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest |  |
-| J6513 | mini | open | – | – | for codex · assembly · Publish J6511 via Claude Code after privacy review (2c073e3c45) |  |
+| J6513 | mini | claimed | codex | 2026-12-20T13:53Z | for codex · assembly · Publish J6511 via Claude Code after privacy review (2c073e3c45) |  |
 
 Recently finished:
 
