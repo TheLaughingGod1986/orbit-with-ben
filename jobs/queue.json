@@ -602588,9 +602588,14 @@
           "at": "2026-12-20T18:06Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-20T18:06Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: After oASsmqZfWU4 reads Public (check 9 Dec 18:05Z), verify vs J2986 and add Uranus end screen and next-film line to Titan T3cBBss1F60",
+      "remaining_action": "Read whether the Uranus film is public and record it on the Titan link job",
       "kind": "review",
       "recheck_of": "J4000",
       "due": "2026-12-20T19:05:08+00:00",
@@ -602608,9 +602613,15 @@
         "of": 3,
         "at": "2026-12-20T18:06Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read Uranus status from the YouTube API",
+          "Record the result on the waiting job",
+          "Report"
+        ]
+      },
+      "taskKeys": [
+        "OWB:033"
+      ]
     }
   ],
   "focus": [
