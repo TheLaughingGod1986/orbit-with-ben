@@ -601427,9 +601427,14 @@
           "at": "2026-12-20T13:00Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-20T13:01Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Merge the approved Darwin thumbnail records once the repository package check is green",
+      "remaining_action": "Checking HOS PR #1220 and the 011 manifest schedule",
       "kind": "review",
       "recheck_of": "J6390",
       "due": "2026-12-20T14:00:03+00:00",
@@ -601445,11 +601450,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-20T13:00Z",
+        "at": "2026-12-20T13:01Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read J6390 history",
+          "Check PR #1220 and 011 manifest",
+          "Record recheck and finish"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     }
   ],
   "focus": [
