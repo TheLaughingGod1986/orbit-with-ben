@@ -1,5 +1,5 @@
 {
-  "next_id": 6525,
+  "next_id": 6527,
   "jobs": [
     {
       "id": "J0001",
@@ -270013,6 +270013,11 @@
           "at": "2026-12-09T18:32Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-20T18:35:00Z"
+        },
+        {
+          "at": "2026-12-20T18:35Z",
+          "by": "relay",
+          "what": "condition verification queued: J6525"
         }
       ],
       "remaining_action": "Pinned comment and Shorts Related once oASsmqZfWU4 is public",
@@ -270053,10 +270058,11 @@
       "hold": {
         "type": "public",
         "condition": "oASsmqZfWU4 (033 Uranus, 'Uranus Facts: Why This Planet Has 21-Year Winters', OWB UC_esArsDKd3GJvOkeO0DUog) is Public; then post+pin the pinned comment and set Related video on Shorts J2895/J2896. NOT MET at 2026-12-09T18:32Z (J5264, Data API): privacy=private, publishAt=2026-12-20T18:00:00Z (air moved from 9 Dec by J5240, PR #1834); oEmbed 403. Everything else done (upload, T&C T033, captions, language, altered content, end screen; read-back e7eac73a64). Do not re-upload or re-arm. Calendar date alone never releases this hold.",
-        "check_at": "2026-12-20T18:35:00Z",
+        "check_at": "2026-12-20T19:35:57+00:00",
         "last_recheck": "J5264",
         "checked_at": "2026-12-09T18:32:15+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6525"
       }
     },
     {
@@ -406359,6 +406365,11 @@
           "at": "2026-12-09T18:34Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-20T18:35:00Z"
+        },
+        {
+          "at": "2026-12-20T18:35Z",
+          "by": "relay",
+          "what": "condition verification queued: J6526"
         }
       ],
       "remaining_action": "Set Related video on 69v9sLTwkMI to oASsmqZfWU4 in Orbit Studio (CDP 9223) once oASsmqZfWU4 reads Public after 2026-12-20T18:00:00Z, and read it back; keep 69v9sLTwkMI Private until its 6 Jan 2027 11:30Z slot",
@@ -406382,7 +406393,8 @@
       "hold": {
         "type": "public",
         "condition": "Authenticated YouTube Data API v3 must show oASsmqZfWU4 (OWB 033 Uranus long, 'Uranus Facts: Why This Planet Has 21-Year Winters', UC_esArsDKd3GJvOkeO0DUog) privacyStatus=public before setting Related video on 69v9sLTwkMI (OWB 033 Short 3, 'What Gives Uranus Its Blue-Green Color?') in Orbit Studio (CDP 9223) and reading it back. NOT MET at 2026-12-09T18:33:41Z (live Data API v3): oASsmqZfWU4 privacyStatus=private, publishAt=2026-12-20T18:00:00Z (rescheduled from Wed 9 Dec 18:00Z in J5240, PR #1834), oEmbed HTTP 403; 69v9sLTwkMI privacyStatus=private, publishAt=2027-01-06T11:30:00Z, untouched. Calendar date alone never releases this hold.",
-        "check_at": "2026-12-20T18:35:00Z"
+        "check_at": "2026-12-20T19:35:57+00:00",
+        "recheck_task": "J6526"
       }
     },
     {
@@ -602750,6 +602762,68 @@
       "taskKeys": [
         "OWB:033"
       ]
+    },
+    {
+      "id": "J6525",
+      "title": "Verify condition for J2986",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J2986: oASsmqZfWU4 (033 Uranus, 'Uranus Facts: Why This Planet Has 21-Year Winters', OWB UC_esArsDKd3GJvOkeO0DUog) is Public; then post+pin the pinned comment and set Related video on Shorts J2895/J2896. NOT MET at 2026-12-09T18:32Z (J5264, Data API): privacy=private, publishAt=2026-12-20T18:00:00Z (air moved from 9 Dec by J5240, PR #1834); oEmbed 403. Everything else done (upload, T&C T033, captions, language, altered content, end screen; read-back e7eac73a64). Do not re-upload or re-arm. Calendar date alone never releases this hold.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J2986 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-20T18:35Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T18:35Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Pinned comment and Shorts Related once oASsmqZfWU4 is public",
+      "kind": "review",
+      "recheck_of": "J2986",
+      "due": "2026-12-07T18:00:00+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6526",
+      "title": "Verify condition for J4340",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4340: Authenticated YouTube Data API v3 must show oASsmqZfWU4 (OWB 033 Uranus long, 'Uranus Facts: Why This Planet Has 21-Year Winters', UC_esArsDKd3GJvOkeO0DUog) privacyStatus=public before setting Related video on 69v9sLTwkMI (OWB 033 Short 3, 'What Gives Uranus Its Blue-Green Color?') in Orbit Studio (CDP 9223) and reading it back. NOT MET at 2026-12-09T18:33:41Z (live Data API v3): oASsmqZfWU4 privacyStatus=private, publishAt=2026-12-20T18:00:00Z (rescheduled from Wed 9 Dec 18:00Z in J5240, PR #1834), oEmbed HTTP 403; 69v9sLTwkMI privacyStatus=private, publishAt=2027-01-06T11:30:00Z, untouched. Calendar date alone never releases this hold.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4340 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-20T18:35Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T18:35Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Set Related video on 69v9sLTwkMI to oASsmqZfWU4 in Orbit Studio (CDP 9223) once oASsmqZfWU4 reads Public after 2026-12-20T18:00:00Z, and read it back; keep 69v9sL",
+      "kind": "review",
+      "recheck_of": "J4340",
+      "due": "2026-12-20T19:35:57+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
