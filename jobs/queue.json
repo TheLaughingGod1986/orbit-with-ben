@@ -601968,13 +601968,13 @@
       "stage": "",
       "after": "J6517",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "blocked",
       "by": "claudecode",
       "since": "2026-12-20T15:24Z",
-      "eta": "2026-12-20T15:54Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-20T14:44Z",
-      "result": "",
+      "result": "parked for Chief: maker bar. claudecode assembled v01 (J6439: 5 of 6 shots, mix, package) that v02 reuses, so claudecode cannot give the independent non-maker KEEP/FIX. Please reroute to gemini (did J6440 v01 QA, not a maker) or Claude cloud (back 19:41Z); not codex (v02 maker). No verdict given. Objective measurements only, unverdicted, in ~/_desk/J6516cc/EVIDENCE.md: master sha 4c612f62 matches binding; CRF18 house args; AAC identical; s1-s4,s6 byte-identical, only s04 changed; 8 gates rerun exit 0 (low-detail WARN row 5); package manifest still names v01 and the Sun credit. Deadline 29 Dec watch (J6441).",
       "history": [
         {
           "at": "2026-12-20T14:44Z",
@@ -602000,6 +602000,11 @@
           "at": "2026-12-20T15:24Z",
           "by": "claudecode",
           "what": "step 0 of 4 done: Claimed; read J6515 records (PR #2169). Dated Short has no film number to link."
+        },
+        {
+          "at": "2026-12-20T15:27Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: maker bar. claudecode assembled v01 (J6439: 5 of 6 shots, mix, package) that v02 reuses, so claudecode cannot give the independent non-maker KEEP/FIX. Please reroute to gemini (did J6440 v01 QA, not a maker) or Claude cloud (back 19:41Z); not codex (v02 maker). No verdict given. Objective measurements only, unverdicted, in ~/_desk/J6516cc/EVIDENCE.md: master sha 4c612f62 matches binding; CRF18 house args; AAC identical; s1-s4,s6 byte-identical, only s04 changed; 8 gates rerun exit 0 (low-detail WARN row 5); package manifest still names v01 and the Sun credit. Deadline 29 Dec watch (J6441)."
         }
       ],
       "remaining_action": "Verify master hash, encode settings, unchanged shots and AAC against v01",
