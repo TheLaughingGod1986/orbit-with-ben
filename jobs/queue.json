@@ -601436,9 +601436,14 @@
           "at": "2026-12-20T13:01Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-20T13:02Z",
+          "by": "claudecode",
+          "what": "step 3 of 3 done: UNMET: #1220 open at 280c1be3, contract FAIL; 011 manifest still 17 Dec on main; recheck on J6390 set, next check 21 Dec 02:40Z"
         }
       ],
-      "remaining_action": "Checking HOS PR #1220 and the 011 manifest schedule",
+      "remaining_action": "Done: recheck recorded",
       "kind": "review",
       "recheck_of": "J6390",
       "due": "2026-12-20T14:00:03+00:00",
@@ -601452,15 +601457,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-20T13:01Z",
+        "at": "2026-12-20T13:02Z",
         "by": "claudecode",
         "plan": [
           "Read J6390 history",
           "Check PR #1220 and 011 manifest",
           "Record recheck and finish"
-        ]
+        ],
+        "note": "UNMET: #1220 open at 280c1be3, contract FAIL; 011 manifest still 17 Dec on main; recheck on J6390 set, next check 21 Dec"
       },
       "taskKeys": [
         "HOS:011"
