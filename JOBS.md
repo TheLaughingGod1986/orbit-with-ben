@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6495 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6497 | gemini | claimed | gemini | 2026-12-20T11:08Z | for gemini · review · History of Science archive controller: independent re-check of the J6478 fixes |  |
 | J6498 | cloud | open (after J6497) | – | – | for claude · chief · History of Science archive controller: Chief decision after the re-check |  |
-| J6500 | mini | claimed | codex | 2026-12-20T12:24Z | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
+| J6500 | mini | open | – | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 
 Recently finished:
 
