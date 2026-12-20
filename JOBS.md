@@ -105,6 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6485 | mini | blocked | gemini | – | studio · Field Order History analytics read 9YeKm3e2xto 7d |  |
 | J6486 | mini | blocked | claudecode | – | review · Field Order History rules review 9YeKm3e2xto 7d |  |
 | J6487 | mini | blocked | gemini | – | studio · Field Order History channel totals read 2026-12-20 |  |
+| J6491 | mini | open | – | – | assembly · J6485: sanitize analytics evidence before Chief merge |  |
 
 Recently finished:
 

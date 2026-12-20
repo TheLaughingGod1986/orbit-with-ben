@@ -1,5 +1,5 @@
 {
-  "next_id": 6491,
+  "next_id": 6492,
   "jobs": [
     {
       "id": "J0001",
@@ -599368,6 +599368,35 @@
       "taskKeys": [
         "OWB:031"
       ]
+    },
+    {
+      "id": "J6491",
+      "title": "J6485: sanitize analytics evidence before Chief merge",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief ruling by codex, 20 Dec 2026: FIX before merge of PR #2156 at b4057833e00b120456af4a81848a3f16547a8faa. J6485 stays held.\nRemove the three studio_*.txt raw Studio page-text exports from the proposed merge; the original brief prohibits persisting raw browser responses. Retain a sanitized, allowlisted summary of dated channel metrics and collection timestamps. Do not erase remote history or force-push. In EVIDENCE.md explicitly mark the API 23 views/2.75 hours versus Studio 45 views/7.4 hours discrepancy unresolved; do not blend them or infer a cause. Keep the two data sources separate. Verify all earlier windows preserved, run the field-order tests, and return the revised exact head for Chief review. No live operations or spend.\nThe 453 impressions / 1.1% CTR is the pre-change control, not evidence to change the current thumbnail. J6402 remains the scheduled 21 Dec 17:10Z post-change read; its 19 Dec Pacific day includes nine pre-change minutes and must be labelled accordingly, not called entirely post-change. J6486 rules review remains dependent on J6485 approval. The 24 Dec J5436 breakout readout remains in force. No new channel plan or packaging changes authorized.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-20T07:25Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T07:25Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "J6485: sanitize analytics evidence before Chief merge",
+      "kind": "assembly",
+      "plain": "Clean up the Mosquito analytics evidence for review"
     }
   ],
   "focus": [
