@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6507 | mini | blocked | – | – | studio · Field Order History: check the four rising films' end screens for a TV audience, after the readout |  |
 | J6511 | mini | blocked | codex | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J6512 | mini | claimed | gemini | 2026-12-20T16:12Z | thumb · Weekly HOS thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest |  |
-| J6513 | mini | open | – | – | for claudecode · assembly · Publish J6511 via Claude Code after privacy review (2c073e3c45) |  |
+| J6513 | mini | claimed | claudecode | 2026-12-20T13:47Z | for claudecode · assembly · Publish J6511 via Claude Code after privacy review (2c073e3c45) |  |
 
 Recently finished:
 
