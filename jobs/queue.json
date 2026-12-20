@@ -438624,6 +438624,11 @@
           "at": "2026-12-20T18:40Z",
           "by": "relay",
           "what": "condition verification queued: J6527"
+        },
+        {
+          "at": "2026-12-20T18:42Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-21T06:30:00Z"
         }
       ],
       "remaining_action": "Chief: rule J4659 (close as superseded by J5249 or queue reviewed posted-charge reversal) after J5989 FIX, Claude acceptance and J5926 single-row proof",
@@ -438648,12 +438653,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "NOT MET (J6422 recheck, 19 Dec 2026 18:45Z). (1) Per Chief decision jobs/reviews/J5989/CHIEF_DECISION_2026-12-15.md J4659 stays held until unified J5989 proposal (HOS PR 1131) passes independent review, fresh Claude Chief acceptance and a single-row copy proof in the 01:00-06:00Z window. Status: HOS PRs 1127 e6affff0, 1128 744f99f2, 1129 986c2783, 1131 1e0585b7, 1132 84ace13b (Gemini J5998 FIX A-D) all still OPEN, unchanged since 15 Dec; HOS main d4562eb9; no commits to OWB or HOS jobs/reviews J5989/J5926/J4659/J4656 since; no studio thread ruling. J5989 blocked, J5926 STOPPED (next NAS window 2026-12-20T01:00Z). (2) Shared ~/_desk/state/flow/shared/account.jsonl (801 lines, mtime 16 Dec 21:13) line 423 still records HOS:008:P05:13_rods_spread:J2241:t1 posted by J5249 (follow_up J4659); no reversal or generation_failed entry after it. Chief next: rule J4659 close-as-superseded by J5249 variance note, or queue a reviewed posted-charge reversal path once J5926 proof lands. Never release from date alone. No spend, no live changes.",
-        "check_at": "2026-12-20T19:40:25+00:00",
-        "last_recheck": "J6422",
-        "checked_at": "2026-12-19T18:40:08+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6527"
+        "condition": "NOT MET (J6527 recheck, 20 Dec 2026 18:50Z). (1) Per Chief decision jobs/reviews/J5989/CHIEF_DECISION_2026-12-15.md J4659 stays held until unified J5989 proposal (HOS PR 1131) passes independent review, fresh Claude Chief acceptance and a single-row copy proof in the 01:00-06:00Z window. Progress: independent review J6472 (Gemini, HOS PR 1221 ACCEPT) and Chief claude ACCEPT 20 Dec 04:45Z as PREPARATION ONLY (PR 1131 merged at head 7c7677d4 as 38b00200; PR 1132 merged 5599174d); archive controller HOS PR 1222/1225 Chief-accepted as preparation only 14:44Z (J6498). Still unmet: no single-row copy proof - J5926 still blocked/STOPPED, next NAS window 2026-12-21T01:00Z; acceptance explicitly authorises no NAS write. Legacy HOS PRs 1127/1128/1129 still OPEN. HOS main 6492b505. (2) Shared ~/_desk/state/flow/shared/account.jsonl (812 lines, mtime 20 Dec 05:27; new lines are OWB quadrantids J6433/J6480 only) line 423 still records HOS:008:P05:13_rods_spread:J2241:t1 posted by J5249 (follow_up J4659); no reversal or generation_failed entry after it. Chief next: rule J4659 close-as-superseded by J5249 variance note, or queue a reviewed posted-charge reversal path once a J5926 copy proof lands. Never release from date alone. No spend, no live changes.",
+        "check_at": "2026-12-21T06:30:00Z",
+        "last_recheck": "J6527",
+        "checked_at": "2026-12-20T18:42:04+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
