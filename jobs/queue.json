@@ -601779,9 +601779,14 @@
           "at": "2026-12-20T13:31Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-20T13:32Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Correct the carried Shorts evidence and competitor counts, then return the audit for review",
+      "remaining_action": "Correcting Shorts master-identity rows",
       "kind": "review",
       "plain": "Correcting the evidence in the History of Science thumbnail audit",
       "rerouted_from": {
@@ -601794,11 +601799,15 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-20T13:31Z",
+        "of": 4,
+        "at": "2026-12-20T13:32Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Fix Shorts row review",
+          "Restore style/caption judgments",
+          "Fix competitor counts",
+          "Push + park for review"
+        ]
       }
     }
   ],
