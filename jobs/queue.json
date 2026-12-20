@@ -558599,14 +558599,19 @@
           "at": "2026-12-20T04:49Z",
           "by": "gemini",
           "what": "step 0 of 3 done: Claimed J5996; detected J5989 was closed as Chief ACCEPT at 04:45Z (PR #1131 merged 38b00200, PR #1221 merged 941c3978) without cancelling superseded J5996."
+        },
+        {
+          "at": "2026-12-20T04:49Z",
+          "by": "gemini",
+          "what": "step 1 of 3 done: Verified J5996 is the obsolete 15 Dec review job superseded by J5998 (PR #1132 -> 5599174d) and J6472 (PR #1221 -> 941c3978); all J5994 F1-F5, J5991 fold-ins, rsync/dir_fd, parent twins, and deadline items are covered and merged into HOS main (38b00200, 941c3978) by Chief claude at 04:45Z."
         }
       ],
-      "remaining_action": "Verify merged J5989, J5998, and J6472 records on HOS main against J5996 requirements",
+      "remaining_action": "Run local synthetic tests, preflight checks, and hash verification on merged HOS main (941c3978)",
       "for": "gemini",
       "kind": "review",
       "plain": "Double-checks the fixed plan for safely moving old script copies to the NAS",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
         "at": "2026-12-20T04:49Z",
         "by": "gemini",
@@ -558615,7 +558620,7 @@
           "Run local synthetic tests and hashes on merged HOS main",
           "Park/report superseded J5996 disposition for Chief"
         ],
-        "note": "Claimed J5996; detected J5989 was closed as Chief ACCEPT at 04:45Z (PR #1131 merged 38b00200, PR #1221 merged 941c3978) "
+        "note": "Verified J5996 is the obsolete 15 Dec review job superseded by J5998 (PR #1132 -> 5599174d) and J6472 (PR #1221 -> 941c3"
       }
     },
     {
