@@ -603069,9 +603069,14 @@
           "at": "2026-12-20T18:46Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Verified scores.json (2026-12-07 score), J3706/J4378 done, NARRATION_v02 SHA 0f8afe81 unchanged (lacks 7 Dec Rule 4 end-screen line), sibling FOH holds point to Mon 21 Dec audit"
+        },
+        {
+          "at": "2026-12-20T18:47Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Renewed J3870 input wait with --recheck J6528 and check_at 2026-12-21T18:45:00Z"
         }
       ],
-      "remaining_action": "Record unmet condition on J3870 with --recheck J6528 and post report",
+      "remaining_action": "Post studio thread report and close J6528",
       "kind": "review",
       "recheck_of": "J3870",
       "mini_only": true,
@@ -603086,9 +603091,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-20T18:46Z",
+        "at": "2026-12-20T18:47Z",
         "by": "gemini",
         "plan": [
           "Inspect J3870, WW2:016 scorecard, git/PRs, and thread",
@@ -603096,7 +603101,7 @@
           "Update J3870 wait or reopen and close J6528",
           "Post studio thread report"
         ],
-        "note": "Verified scores.json (2026-12-07 score), J3706/J4378 done, NARRATION_v02 SHA 0f8afe81 unchanged (lacks 7 Dec Rule 4 end-"
+        "note": "Renewed J3870 input wait with --recheck J6528 and check_at 2026-12-21T18:45:00Z"
       },
       "taskKeys": [
         "WW2:016"
