@@ -598184,16 +598184,21 @@
           "at": "2026-12-20T05:09Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J6477 (infrastructure-only review; no video selected). Producer of J6476 is codex (HOS PR 1222 head eeb89106ba9917d8916adc96ebc799349ea54988); Gemini is independent non-producer reviewer."
+        },
+        {
+          "at": "2026-12-20T05:10Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Read all 10 PR 1222 files at exact head eeb89106ba9917d8916adc96ebc799349ea54988 (main-based on 941c3978), plus accepted J5989/J4981/J5926/J6472 artifacts. Beginning deep safeguard and edge-case audit."
         }
       ],
-      "remaining_action": "Inspecting HOS PR 1222 head eeb89106, helper bindings, and J6476 brief",
+      "remaining_action": "Auditing controller.py and test_controller.py safeguards line by line",
       "for": "gemini",
       "kind": "review",
       "plain": "Independently checking the archive controller before any files can move",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-20T05:09Z",
+        "at": "2026-12-20T05:10Z",
         "by": "gemini",
         "plan": [
           "Inspect PR 1222 and bindings",
@@ -598202,7 +598207,7 @@
           "Audit eligibility plan and checklists",
           "Publish review PR and reports"
         ],
-        "note": "Claimed J6477 (infrastructure-only review; no video selected). Producer of J6476 is codex (HOS PR 1222 head eeb89106ba99"
+        "note": "Read all 10 PR 1222 files at exact head eeb89106ba9917d8916adc96ebc799349ea54988 (main-based on 941c3978), plus accepted"
       }
     },
     {
