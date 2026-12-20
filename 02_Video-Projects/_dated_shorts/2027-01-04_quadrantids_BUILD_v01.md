@@ -49,3 +49,42 @@ Checksum-verified NAS checkpoint: `/Volumes/data/studio-live/orbit-with-ben/02_V
 Scratch `/Volumes/MiniWork/scratch/J6439-build/`; named isolated worktree `/Volumes/MiniWork/scratch/J6439-wt`, branch `codex/j6439-quadrantids-v01`. No detached render remains running. NAS scratch-offload was already running when invoked under the<20GB root-disk rule; do not start a duplicate. MiniWork has ample capacity.
 
 After J6481 KEEP: assemble picture/sound (step3), own film-specific bed through generate_music_bed.py with Pace+NOT and live no-overage guards, house SFX, package/all hard gates(step4), then commit final report and hand off to already queued J6440(step5). Real NASA bridge/source/crop/credit stay as prior `03_Picture/s03b_nasa_v01/S03B_SOURCE.md`. Final media/stems/package/gates go to the specified NAS `09_Delivery/v01/` only when actually built. Never present this checkpoint as that final delivery.
+
+---
+
+## v01 assembly (claudecode, 20 Dec 2026, after J6481 KEEP)
+
+Maker: claudecode. No self-PASS: this goes to the already-queued independent non-maker review **J6440**. No YouTube, Studio or Buffer write.
+
+**Delivery (NAS, `SHA256SUMS.txt` 39 files, all OK):** `/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/_dated_shorts/2027-01-04_quadrantids/09_Delivery/v01/`
+- Master `owb_dated_2027_01_04_quadrantids_v01.mp4`: SHA256 `2a5e004334d4ca72a8a78c46b1fa7101d3e85aaf26530ceb0f0ed7c25866f75d`. 1080x1920, H.264 yuv420p bt709, 30 fps CFR, 509 frames = 16.967 s; AAC 256k 48 kHz.
+- `stems/` (VO, SFX, music, mix WAV), `qa/` (every gate log + exits.txt), `build/` (builder `build_v01.py`, `run_gates.sh`, frame plan, music prompt, s03b source note), `contact_sheet_1fps.jpg`, `cuts.json`, `pool.json`, words + meta JSON, `11_Upload-Package/`.
+
+**Picture (every shot 4.0 s or less, full-bleed, no bars, no back-to-back code graphics):**
+
+| Row | Timeline | Source | Notes |
+|---|---|---|---|
+| s01 | 0.00–2.80 | J6433 KEEP Flow s01 (720x1280 → 1.5x) | moving meteors on frame 0; caption `HOURS, NOT DAYS` (HOURS `#FFE000`), 0.00–2.00 s, at y 794–869 px (gate hook band 8–48 % H), clear of the streaks through 1.8 s (checked on stills) |
+| s02 | 2.80–6.70 | J6480 KEEP trim 0.00–3.90 s `_30fps` (sha `73653aba`) | as kept, no grade |
+| s03 | 6.70–10.00 | Codex `s03_scale_v01.mp4` (99 f) | London–Paris scale on Blue Marble; the single DATA bar `344 KM IN 8.5 S` from 7.62 s |
+| s03b | 10.00–12.00 | NASA JSC `jsc2023m000111` Earth in 4K, source 2540.5 s, crop 608x1080 x=506 → 1.776x | lift `eq=brightness=0.06:contrast=1.08:gamma=1.25`; separates s03 and s04 |
+| s04 | 12.00–13.967 | Codex `s04_orbit_v01.mp4` (59 f) | 2003 EH1 stream crossing, SDO Sun + Blue Marble Earth; unlabelled |
+| s05 | 13.967–16.967 | J6433 KEEP Flow s05 from 1.00 s (3.00 s) | hard cut back to s01 frame 0; no end card or CTA |
+
+Grain `noise=alls=4:allf=t` over the whole cut before the final encode. No drawn title banner: the 9–14 s window holds no teaching overlay (DATA bar ends at 10.00 s).
+
+**Sound:** VO v03 t04 (WAV sha `a7229045…`), untouched, from 0.00 s. Own music bed `05_Music/owb-quadrantids-short_score_bed_v01.mp3` (ElevenLabs music_v2, 20 s, Pace 100–108 BPM and a NOT list naming the standalone-Shorts bed; plan JSON beside it), loudnorm −37 LUFS and side-chained under the VO. House SFX kit: soft whoosh at 0.00 s (−16 dB), UI tick at 7.62 s on the DATA bar (−12 dB). No native video audio. Mix −14.1 LUFS integrated, true peak −2.2 dBTP.
+
+**Spend:** music bed only, about 300 ElevenLabs subscription credits by the 900/min estimate (balance read 52,508 before and after; delta not yet posted), logged in `ai_spend` ledger. £0 cash. No Flow, Vertex or VO credit.
+
+**Hard gates (all exit 0, logs in `qa/`):**
+- `gate_shorts_open.py check --air-date 2026-12-31`: **PASS** (dur 16.97 s, vo_onset 0.13 s, tail 0.23 s, frame-0 hook text found). One warn: motion in the first second 5.7 < 10 (the Flow s01 sky moves slowly at frame 0; meteors are already streaking). The first run FAILed on hook text (caption then sat at 59–62 % H, below the gate's 8–48 % hook band) and true peak −1.4 dBTP; both fixed in this v01.
+- `picture_qa.py`: PASS. `polish_gate.py`: PASS, 0 of 6 rows failed; one look-at: s04 low detail (edge density 0.0202 < film p5 0.0346), as expected for a 6-row film with one diagram.
+- `music_gate.py`: PASS. `sfx_kit.py level`: PASS. Full decode with `-xerror`: clean.
+- Timing (VO v03 t04 Scribe): total 16.967 s (16.0–19.0), last word "because" ends 16.74 s → tail 0.227 s (≤0.6), answer "Earth" at 12.00 s (≤13.0) = 70.73 % (≥70).
+- `thumb_preview.py short` on the cover: PASS (near-black 4 %).
+
+**Package (`09_Delivery/v01/11_Upload-Package/`):** `PACKAGE_MANIFEST.json` (master + cover SHA256, private, publishAt `2026-12-31T11:30:00Z` = 11:30 London, `containsSyntheticMedia: true`, not made for kids), `Titles/` (locked 44-char title), `Descriptions/` (locked §4 copy), `Tags/` (the 9 locked tags), `Social/` (hook, question, alt), cover `quadrantids_cover_v01.jpg` (`BLINK AND` white / `MISS IT` yellow on an s01 frame) and its phone preview. No on-screen credit labels.
+- Description changes from the lock (both recorded in the manifest, and both the correction Codex set out above for J6440 to check): Credits line drops the Bautsch/Commons credit (s02 is now the J6480 Flow shot) and fills the bridge credit as `Earth at night from the ISS: NASA/JSC`; Pictures line becomes `Pictures: AI-generated meteor sky scenes alongside NASA imagery. Facts: every number is checked against the sources listed above.`
+
+**For J6440 to look at hardest:** the s01 caption against the meteor head at 1.8–2.0 s; the s04 Sun reads as a fairly plain orange disc at phone size (it is the real SDO plate, tinted); the 2.80 s cut lands mid-phrase ("for hours, | not days"), because the frame plan was locked to the s02 KEEP length; the caption leaves at 2.0 s while "hours, not days" is spoken 2.10–3.34 s.
