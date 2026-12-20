@@ -1,5 +1,5 @@
 {
-  "next_id": 6470,
+  "next_id": 6472,
   "jobs": [
     {
       "id": "J0001",
@@ -552780,6 +552780,11 @@
           "at": "2026-12-19T01:20Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-20T01:00:00Z"
+        },
+        {
+          "at": "2026-12-20T01:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J6470"
         }
       ],
       "remaining_action": "Wait for J5989 FIX A-D, independent non-producer review, fresh Claude Chief acceptance, and bounded 01:00-06:00Z single-row copy proof",
@@ -552802,10 +552807,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (J6396 recheck, 19 Dec 2026 01:21Z): HOS PRs unchanged since 15 Dec (0 comments, 0 reviews) - J5991 PR 1127 OPEN e6affff0, J5992 PR 1129 OPEN 986c2783, J5989 PR 1128 OPEN 744f99f2, unified PR 1131 OPEN 1e0585b7, J5998 review PR 1132 OPEN 84ace13b (FIX A-D). HOS main d4562eb9; no commit since 15 Dec touches jobs/reviews/J4981, J5989 or J5926; OWB jobs/reviews/J5989, J5926, J5296 unchanged; no J5926/J5989 Chief message on the studio thread. J5989 still blocked, J5996 still open. FIX A-D not landed, no independent review of a fixed revision, no fresh Claude/Chief acceptance, no single-row copy proof. NAS mounted but J5926 stays STOPPED; zero files moved or touched. Recheck at next NAS window 2026-12-20T01:00Z; never release from date alone.",
-        "check_at": "2026-12-20T01:00:00Z",
+        "check_at": "2026-12-20T02:01:01+00:00",
         "last_recheck": "J6396",
         "checked_at": "2026-12-19T01:20:10+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6470"
       }
     },
     {
@@ -591463,6 +591469,11 @@
           "at": "2026-12-19T22:57Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-20T01:00:00Z"
+        },
+        {
+          "at": "2026-12-20T01:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J6471"
         }
       ],
       "remaining_action": "Merge the approved Darwin thumbnail records once the repository package check is green",
@@ -591497,7 +591508,8 @@
       "hold": {
         "type": "test",
         "condition": "HOS PR #1220 at 280c1be3 has a failing release-contract check: unchanged HOS 011 PACKAGE_MANIFEST schedule.past (run 50550621087). HOS 013 package passes. Resolve the HOS 011 schedule record in its authorized work, rerun all PR checks, then elected Chief safely merges PR #1220. Thumbnail KEEP complete; HOS asset PR #1218 already merged as 01fbfcb2. Do not rebuild thumbnails or waive the contract.",
-        "check_at": "2026-12-20T01:00:00Z"
+        "check_at": "2026-12-20T02:01:01+00:00",
+        "recheck_task": "J6471"
       }
     },
     {
@@ -597412,6 +597424,69 @@
       "remaining_action": "Prepare the next Orbit Short from approved existing material",
       "kind": "assembly",
       "backlog": "owb-short-from-locked"
+    },
+    {
+      "id": "J6470",
+      "title": "Verify condition for J5926",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5926: NOT MET (J6396 recheck, 19 Dec 2026 01:21Z): HOS PRs unchanged since 15 Dec (0 comments, 0 reviews) - J5991 PR 1127 OPEN e6affff0, J5992 PR 1129 OPEN 986c2783, J5989 PR 1128 OPEN 744f99f2, unified PR 1131 OPEN 1e0585b7, J5998 review PR 1132 OPEN 84ace13b (FIX A-D). HOS main d4562eb9; no commit since 15 Dec touches jobs/reviews/J4981, J5989 or J5926; OWB jobs/reviews/J5989, J5926, J5296 unchanged; no J5926/J5989 Chief message on the studio thread. J5989 still blocked, J5996 still open. FIX A-D not landed, no independent review of a fixed revision, no fresh Claude/Chief acceptance, no single-row copy proof. NAS mounted but J5926 stays STOPPED; zero files moved or touched. Recheck at next NAS window 2026-12-20T01:00Z; never release from date alone.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5926 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-20T01:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T01:01Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for J5989 FIX A-D, independent non-producer review, fresh Claude Chief acceptance, and bounded 01:00-06:00Z single-row copy proof",
+      "kind": "review",
+      "recheck_of": "J5926",
+      "mini_only": true,
+      "due": "2026-12-20T02:01:01+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6471",
+      "title": "Verify condition for J6390",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6390: HOS PR #1220 at 280c1be3 has a failing release-contract check: unchanged HOS 011 PACKAGE_MANIFEST schedule.past (run 50550621087). HOS 013 package passes. Resolve the HOS 011 schedule record in its authorized work, rerun all PR checks, then elected Chief safely merges PR #1220. Thumbnail KEEP complete; HOS asset PR #1218 already merged as 01fbfcb2. Do not rebuild thumbnails or waive the contract.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6390 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-20T01:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T01:01Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Merge the approved Darwin thumbnail records once the repository package check is green",
+      "kind": "review",
+      "recheck_of": "J6390",
+      "due": "2026-12-20T02:01:01+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
