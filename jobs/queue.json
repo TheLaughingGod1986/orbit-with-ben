@@ -602203,6 +602203,11 @@
           "at": "2026-12-20T15:46Z",
           "by": "codex",
           "what": "remaining action: After publisher closes J6519, reconcile this completed administrative work against merged PR2170; preserve J6515 held for independent J6516 approval."
+        },
+        {
+          "at": "2026-12-20T15:46Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-20T20:00:00Z"
         }
       ],
       "remaining_action": "After publisher closes J6519, reconcile this completed administrative work against merged PR2170; preserve J6515 held for independent J6516 approval.",
@@ -602221,9 +602226,9 @@
         "note": "Completed in local commit 510c619608: corrected J6516 and closed publication J6517 on isolated branch; queue invariants "
       },
       "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6518-admin codex/j6518-admin",
-        "check_at": "2026-12-20T21:17:44+00:00"
+        "type": "dependency",
+        "condition": "PR2170 is merged and accepted (thread 7889310858); remaining condition is original publisher completing J6519, reopened and pinned to claudecode for closure only. Once J6519 is done, verify merged administrative deliverable and close J6518. J6515 remains held for independent J6516; no media approval.",
+        "check_at": "2026-12-20T20:00:00Z"
       }
     },
     {
