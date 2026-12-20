@@ -1,0 +1,168 @@
+{
+  "rule": {
+    "low_detail": "FAIL: luma std < 13.44 and edge density < 0.0259 (absolute floor); WARN: luma std < 18.0 or edge density < film p5",
+    "split_panel": "full-height/width seam or gutter",
+    "split_panel_gutter": "gutter counts only with edge density >= 0.01 in the 10% band on both sides",
+    "near_black": "mean < 28.0 or p95 < 50.0",
+    "noise": "grain std > 6 over structure std < 12, and the 8x-downscaled frame under the low-detail floor (std < 13.44 and edge density < 0.0259)",
+    "jitter": "centre-patch phase correlation: reversal against trend or > 0.35 px off trend"
+  },
+  "low_detail_floor": {
+    "std": 13.44,
+    "edge": 0.0259,
+    "calibration": {
+      "video": "025_MarsRobot_full_rough_v02d.mp4",
+      "factor": 1.2,
+      "frames": [
+        {
+          "source": "PIA22223.jpg",
+          "t": 201.0,
+          "std": 12.1,
+          "edge": 0.0223
+        },
+        {
+          "source": "PIA22223.jpg",
+          "t": 216.3,
+          "std": 11.2,
+          "edge": 0.0216
+        },
+        {
+          "source": "PIA22929.jpg",
+          "t": 297.4,
+          "std": 26.54,
+          "edge": 0.5735
+        }
+      ]
+    }
+  },
+  "video": "/Volumes/MiniWork/scratch/J6515-build/owb_dated_2027_01_04_quadrantids_v02.mp4",
+  "edge_floor": 0.0338,
+  "verdict": "PASS",
+  "failed": [],
+  "warn": [
+    {
+      "row": 5,
+      "cut": 4,
+      "t": 12.98,
+      "source": "code_graphic_quadrantids_s04_orbit_v01",
+      "why": [
+        "low detail: luma std 15.0 < 18.0",
+        "low detail: edge density 0.0193 < film p5 0.0338"
+      ]
+    }
+  ],
+  "reviewed_ok": [],
+  "rows": [
+    {
+      "cut": 0,
+      "row": 1,
+      "source": "J6433_s01_flow",
+      "t": 1.4,
+      "std": 27.9,
+      "mean": 33.24,
+      "p95": 65.0,
+      "edge": 0.1198,
+      "hf": 14.73,
+      "lf": 17.5,
+      "std8": 20.17,
+      "edge8": 0.089,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 1,
+      "row": 2,
+      "source": "J6480_s02_flow",
+      "t": 4.75,
+      "std": 56.29,
+      "mean": 96.08,
+      "p95": 188.0,
+      "edge": 0.2459,
+      "hf": 19.84,
+      "lf": 48.37,
+      "std8": 50.22,
+      "edge8": 0.2456,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 2,
+      "row": 3,
+      "source": "code_graphic_quadrantids_s03_scale_v01",
+      "t": 8.35,
+      "std": 62.06,
+      "mean": 82.49,
+      "p95": 211.0,
+      "edge": 0.0978,
+      "hf": 13.11,
+      "lf": 56.04,
+      "std8": 57.77,
+      "edge8": 0.2694,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 3,
+      "row": 4,
+      "source": "jsc2023m000111_Earth_in_4K",
+      "t": 11.0,
+      "std": 38.06,
+      "mean": 53.65,
+      "p95": 140.0,
+      "edge": 0.0773,
+      "hf": 11.0,
+      "lf": 31.61,
+      "std8": 33.91,
+      "edge8": 0.2408,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 4,
+      "row": 5,
+      "source": "code_graphic_quadrantids_s04_orbit_v01",
+      "t": 12.98,
+      "std": 15.0,
+      "mean": 50.22,
+      "p95": 58.0,
+      "edge": 0.0193,
+      "hf": 6.51,
+      "lf": 10.43,
+      "std8": 11.85,
+      "edge8": 0.06,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": [
+        "low detail: luma std 15.0 < 18.0",
+        "low detail: edge density 0.0193 < film p5 0.0338"
+      ]
+    },
+    {
+      "cut": 5,
+      "row": 6,
+      "source": "J6433_s05_flow",
+      "t": 15.47,
+      "std": 27.81,
+      "mean": 40.75,
+      "p95": 88.0,
+      "edge": 0.2203,
+      "hf": 15.39,
+      "lf": 20.62,
+      "std8": 21.51,
+      "edge8": 0.1096,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    }
+  ]
+}
