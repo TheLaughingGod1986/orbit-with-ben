@@ -98,7 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6465 | mini | blocked | gemini | – | studio · Field Order History Torpedoes long 54sAav3iMQw: post-swap 7-day read (20-26 Dec PT) | J6459 |
 | J6486 | mini | blocked | claudecode | – | review · Field Order History rules review 9YeKm3e2xto 7d |  |
 | J6495 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J6496 | mini | open | – | – | for codex · assembly · History of Science archive controller: fix the four blocking defects J6478 found (HOS PR 1222) |  |
+| J6496 | mini | claimed | codex | 2026-12-20T11:16Z | for codex · assembly · History of Science archive controller: fix the four blocking defects J6478 found (HOS PR 1222) |  |
 | J6497 | gemini | open (after J6496) | – | – | for gemini · review · History of Science archive controller: independent re-check of the J6478 fixes |  |
 | J6498 | cloud | open (after J6497) | – | – | for claude · chief · History of Science archive controller: Chief decision after the re-check |  |
 | J6500 | mini | claimed | claudecode | 2026-12-20T12:16Z | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
