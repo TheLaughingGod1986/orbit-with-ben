@@ -261424,9 +261424,14 @@
           "at": "2026-12-20T18:12Z",
           "by": "relay",
           "what": "condition verification queued: J6524"
+        },
+        {
+          "at": "2026-12-20T18:14Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-27T18:10:00Z"
         }
       ],
-      "remaining_action": "PLANNED 2027-01-22 11:30Z; parent oASsmqZfWU4 must be Public; new package/dry-run + full spacing recheck. CONDITIONAL on two approved non-Uranus buffers after 16 Jan.",
+      "remaining_action": "Upload the Uranus Short once the Uranus long is public (after 27 Dec 18:00), with a fresh package dry run and spacing recheck",
       "due": "2026-12-16T18:00:00Z",
       "kind": "listing",
       "approved_from": {
@@ -261463,12 +261468,11 @@
       ],
       "hold": {
         "type": "public",
-        "condition": "033 Uranus long oASsmqZfWU4 is Public. NOT MET at 2026-12-09T18:07Z (J5257): Data API privacy=private, publishAt=2026-12-20T18:00:00Z (OWB channel UC_esArsDKd3GJvOkeO0DUog); oEmbed Forbidden. Air was moved from 9 Dec to Sun 20 Dec 18:00 London by J5240 (done, PR #1834), so the old \"park for Chief if not public by Fri 11 Dec\" deadline is superseded; recheck after 20 Dec 18:00. Ben watch/approval evidence (J2870 board OK) and J4755 PLANNED 22 Jan slot + buffer condition unchanged; upload still needs the new package/dry-run and full Rule 35 recheck.",
-        "check_at": "2026-12-20T19:12:09+00:00",
-        "last_recheck": "J5257",
-        "checked_at": "2026-12-09T18:07:10+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6524"
+        "condition": "033 Uranus long oASsmqZfWU4 is Public. NOT MET at 2026-12-20T18:13Z (J6524): Data API privacy=private, publishAt=2026-12-27T18:00:00Z (OWB channel UC_esArsDKd3GJvOkeO0DUog), uploadStatus processed; oEmbed 403. Air was moved again from 20 Dec to Sun 27 Dec 18:00 London by J6367 (PR #2099, recorded in commit 12dbffc96e), so recheck after 27 Dec 18:00. Ben watch/approval evidence (J2870 board OK) and J4755 PLANNED 22 Jan slot + buffer condition unchanged; upload still needs the new package/dry-run and full Rule 35 recheck.",
+        "check_at": "2026-12-27T18:10:00Z",
+        "last_recheck": "J6524",
+        "checked_at": "2026-12-20T18:14:07+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
