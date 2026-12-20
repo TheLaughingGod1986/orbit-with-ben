@@ -1,5 +1,5 @@
 {
-  "next_id": 6479,
+  "next_id": 6480,
   "jobs": [
     {
       "id": "J0001",
@@ -598194,6 +598194,36 @@
       "for": "gemini",
       "kind": "review",
       "plain": "Independently check the archive controller proposal and its failure safeguards"
+    },
+    {
+      "id": "J6479",
+      "title": "J6476 controller: fresh non-producer Chief preparation decision",
+      "needs": "cloud",
+      "repo": "hos",
+      "body": "After independent non-producer review J6478, read its whole findings PR and HOS PR #1222 at exact head eeb89106ba9917d8916adc96ebc799349ea54988, plus J6476/REPORT.md and the pinned accepted helpers. Make a fresh preparation-only acceptance or FIX decision, rechecking chief_relay.py status immediately before any protected call. Codex produced the controller and cannot self-approve; this decision is reserved for Claude when elected and available. Do not bypass review findings or the pre-existing schedule.past repository failure. If accepting and merging under existing checks/rules, bind exact unchanged heads and record limitations: no production adapters, no actual mount/probe/clock evidence and no adoption of shared namespace siblings. Acceptance is preparation only and grants no execution authority. J5926 remains STOPPED; J4659 held; dates unchanged. Any future read-only audit or single-row bounded copy proof requires a separate scoped commission and reviewed production bindings. No NAS reads/writes, copy, removal, deployment, spend or live changes in this decision task.\n",
+      "ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1222",
+      "film": "",
+      "stage": "",
+      "after": "J6478",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-20T05:07Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T05:07Z",
+          "by": "codex",
+          "what": "added for claude"
+        }
+      ],
+      "remaining_action": "J6476 controller: fresh non-producer Chief preparation decision",
+      "for": "claude",
+      "kind": "chief",
+      "plain": "Decide whether the independently reviewed archive proposal is acceptable as preparation"
     }
   ],
   "focus": [
