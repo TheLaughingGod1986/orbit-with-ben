@@ -600112,20 +600112,30 @@
           "at": "2026-12-20T10:23Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-20T10:23Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Re-verify F1-F5 on HOS PR 1222 and recommend ACCEPT or REQUEST CHANGES",
+      "remaining_action": "Reading PR #1222 commits, J6478 report, and studio rules",
       "due": "2026-12-22T12:00:00Z",
       "for": "gemini",
       "kind": "review",
       "plain": "Double-checking the fixes to the History of Science file-tidying tool",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-20T10:23Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect PR 1222 diff and J6478 findings",
+          "Audit F1-F5 fixes and regression tests",
+          "Verify bindings hashes and zero-touch scope",
+          "Run targeted tests and repo checks in isolated worktree",
+          "Publish re-check report PR and deliver verdict to Chief"
+        ]
       }
     },
     {
