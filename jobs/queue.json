@@ -440965,6 +440965,11 @@
           "at": "2026-12-20T11:53Z",
           "by": "relay",
           "what": "condition verification queued: J6505"
+        },
+        {
+          "at": "2026-12-20T11:55Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-21T11:55:00Z"
         }
       ],
       "remaining_action": "Sign in to Meta Business Suite on the Mini so the existing Reel’s AI label can be checked",
@@ -440989,12 +440994,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Ben's own Meta sign-in on the Mini is still missing: at 2026-12-17T11:47:59Z a read-only CDP Storage.getCookies read (names only, no values) found no Facebook login cookie (c_user/xs) in browser profiles 9222, 9223 or 9224 (9223 holds only datr and sb; 9222/9224 none; no other Chrome CDP ports listening), and no Ben confirmation on studio threads #1775/#2029 since 2026-12-14, so the read-only Page admin AI-label inspection of Reel 2961724417539439 cannot start. Needs Ben to sign in to Meta on the Mini. J4674 and broad switch-on holds preserved; zero spend.",
-        "check_at": "2026-12-20T12:53:59+00:00",
-        "last_recheck": "J6273",
-        "checked_at": "2026-12-17T11:48:49+00:00",
-        "checked_by": "gemini",
-        "recheck_task": "J6505"
+        "condition": "Ben's own Meta sign-in on the Mini is still missing: at 2026-12-20T11:55:19Z a read-only CDP Storage.getCookies read (names only, no values) found no Facebook login cookie (c_user/xs) in Chrome profiles 9222, 9223, 9224 or 9460 (9223 holds only datr and sb; others none), and no Ben Meta sign-in confirmation on the studio thread, so the read-only Page admin AI-label inspection of Reel 2961724417539439 cannot start. Needs Ben to sign in to Meta on the Mini. J4674 and broad switch-on holds preserved; zero spend.",
+        "check_at": "2026-12-21T11:55:00Z",
+        "last_recheck": "J6505",
+        "checked_at": "2026-12-20T11:55:40+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
