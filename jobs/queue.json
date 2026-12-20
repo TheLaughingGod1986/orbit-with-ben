@@ -602564,9 +602564,14 @@
           "at": "2026-12-20T20:00Z",
           "by": "relay",
           "what": "condition verification queued: J6532"
+        },
+        {
+          "at": "2026-12-20T20:06Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-21T20:00:00Z"
         }
       ],
-      "remaining_action": "Prepare the next Orbit Short from approved existing material",
+      "remaining_action": "Chief to cancel duplicate unscoped refill J6521 per J6502/J6511 rulings (or issue bounded brief + NAS/public-idea inventory)",
       "kind": "assembly",
       "backlog": "owb-short-from-locked",
       "progress": {
@@ -602578,14 +602583,12 @@
         "note": "Starting: check the brief, complete the work, verify the result"
       },
       "hold": {
-        "type": "capability",
-        "condition": "This session exposes still-image viewing but has no demonstrated audio or moving-video perception; final Short sound and motion review cannot be completed here. No cut or PASS claimed.",
-        "check_at": "2026-12-20T21:00:47+00:00",
-        "requires": [
-          "audio_input",
-          "moving_video_input"
-        ],
-        "recheck_task": "J6532"
+        "type": "input",
+        "condition": "Unmet Chief gate (J6502 c90616fdf0 / J6511 PR #2167 2c073e3c45): J6521 is an unchanged owb-short-from-locked refill duplicate with no new bounded brief, NAS/public-idea inventory, or newly locked OWB long since 20 Dec 13:22Z; needs Chief disposition (cancel and pause refill, or issue bounded brief). Capability check: gemini passed audio_input+moving_video_input probe (19:38Z + 20:05Z session); codex has audio_input only; claudecode has neither.",
+        "check_at": "2026-12-21T20:00:00Z",
+        "last_recheck": "J6532",
+        "checked_at": "2026-12-20T20:06:26+00:00",
+        "checked_by": "gemini"
       },
       "required_capabilities": [
         "audio_input",
