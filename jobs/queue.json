@@ -597260,24 +597260,29 @@
           "at": "2026-12-20T00:50Z",
           "by": "gemini",
           "what": "step 0 of 3 done: Claimed J6468; starting verification of J6232 waiting conditions for HOS 137"
+        },
+        {
+          "at": "2026-12-20T00:51Z",
+          "by": "gemini",
+          "what": "step 1 of 3 done: Read J6232 history, hold, prior verifications (J6387/J6403), and rules"
         }
       ],
-      "remaining_action": "Read J6232 history and studio/HOS rules",
+      "remaining_action": "Check all three J6232 waiting conditions against GitHub, HOS status, ai_spend, threads, and queue",
       "kind": "review",
       "recheck_of": "J6232",
       "due": "2026-12-20T01:47:28+00:00",
       "due_kind": "condition-verification",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-20T00:50Z",
+        "at": "2026-12-20T00:51Z",
         "by": "gemini",
         "plan": [
           "Read J6232 history and rules",
           "Check all three waiting conditions",
           "Update J6232 wait and finish J6468"
         ],
-        "note": "Claimed J6468; starting verification of J6232 waiting conditions for HOS 137"
+        "note": "Read J6232 history, hold, prior verifications (J6387/J6403), and rules"
       },
       "taskKeys": [
         "HOS:137"
