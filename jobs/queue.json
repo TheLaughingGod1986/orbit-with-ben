@@ -599238,16 +599238,21 @@
           "at": "2026-12-20T07:17Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-20T07:18Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified CDP 9223 (OWB) and 9460 (HOS) live; 2026-12-20 snapshots present (25 OWB + 10 HOS longs, 111 OWB + 47 HOS Shorts)"
         }
       ],
-      "remaining_action": "Checking CDP browser sessions and Studio analytics reader scripts",
+      "remaining_action": "Reading OWB (CDP 9223) and HOS (CDP 9460) lifetime Studio metrics via yta_web/join",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-20T07:17Z",
+        "at": "2026-12-20T07:18Z",
         "by": "gemini",
         "plan": [
           "Check CDP sessions and reader scripts",
@@ -599255,7 +599260,8 @@
           "Run studio_reach morning check",
           "Rebuild analytics report and publish tracker",
           "Commit updated analytics and finish"
-        ]
+        ],
+        "note": "Verified CDP 9223 (OWB) and 9460 (HOS) live; 2026-12-20 snapshots present (25 OWB + 10 HOS longs, 111 OWB + 47 HOS Short"
       }
     },
     {
