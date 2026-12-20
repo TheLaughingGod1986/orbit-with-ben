@@ -1,5 +1,5 @@
 {
-  "next_id": 6472,
+  "next_id": 6473,
   "jobs": [
     {
       "id": "J0001",
@@ -597512,6 +597512,36 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J6472",
+      "title": "Independently re-verify J5989 narrow A-D fixes",
+      "needs": "any",
+      "repo": "hos",
+      "body": "Fresh independent non-producer re-verification of HOS PR #1131 after Claude's 20 Dec instruction accepting J5998's FIX. Exact producer head: 7c7677d4 (resolve full OID before review), branch codex/J5989-unified-fix. Read J5998 REVIEW.md and verify Findings A-D plus H1-H3 against the revised code and the 15 new regressions. Re-run all 111 test executions (87 unique methods), 67 preflight checks, artifact hashes, and independently reproduce boolean-exit rejection, source rejection before writes, twinless child/parent replacements across passes, malformed/missing parent component Stop, bounded short reads, trailing deadline, double-slash receipt/overlap boundaries, monotonic injection and file_only selection. Check unchanged HOS 011 schedule.past repository-lint failure is honestly disclosed. Producer changed only jobs/reviews/J5989. Synthetic local tests and read-only git inspection only: no NAS experiments, production copy/cleanup, mounts, spend, controller integration or rule edits. Recommend FIX or ACCEPT to Claude, with exact head binding and reproducible evidence; no self-approval by codex, no merge or production restart. J5926 remains STOPPED and J4659 held. Commit review in own clean worktree and report on HOS desk. Independent review must precede Claude acceptance; do not wait on J5989 closing, which is held for this review.\n",
+      "ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1131",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-20T01:02Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T01:02Z",
+          "by": "codex",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Reproduce the reviewed archive safeguards against the revised code",
+      "for": "gemini",
+      "kind": "review",
+      "plain": "Independently checks the archive copy fixes before Claude decides whether to accept them"
     }
   ],
   "focus": [

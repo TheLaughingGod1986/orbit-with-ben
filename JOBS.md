@@ -105,6 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6469 | mini | open | – | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J6470 | mini | open | – | – | review · Verify condition for J5926 |  |
 | J6471 | mini | claimed | claudecode | 2026-12-20T03:01Z | review · Verify condition for J6390 |  |
+| J6472 | any | open | – | – | for gemini · review · Independently re-verify J5989 narrow A-D fixes | https://github.com/TheLaughingGod1986/history-of-science/pull/1131 |
 
 Recently finished:
 
