@@ -601995,9 +601995,14 @@
           "at": "2026-12-20T15:24Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-20T15:24Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Claimed; read J6515 records (PR #2169). Dated Short has no film number to link."
         }
       ],
-      "remaining_action": "Re-check the Quadrantids v02 fixes and, if KEEP, stage it for Ben's watch",
+      "remaining_action": "Verify master hash, encode settings, unchanged shots and AAC against v01",
       "due": "2026-12-24T12:00:00Z",
       "kind": "qa",
       "plain": "Double-checking the fixed Quadrantid meteor shower Short, then putting it on Ben's watch list",
@@ -602011,11 +602016,16 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-20T15:24Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify hashes, encode and binding",
+          "Re-run hard gates",
+          "Inspect s04 stills, phone and loop",
+          "Write review and verdict"
+        ],
+        "note": "Claimed; read J6515 records (PR #2169). Dated Short has no film number to link."
       }
     },
     {
