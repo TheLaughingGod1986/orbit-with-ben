@@ -91,7 +91,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6384 | mini | blocked | claudecode | – | 033 upload · studio · Package and upload OWB 033 short v04 (Watch Uranus Short 4 (Miranda cliff, v04): sound, motion, 12x canyon scale graph) Private, 2026-12-25T11:30Z |  |
 | J6390 | mini | blocked | codex | – | 013 thumbs · for codex · review · History of Science Darwin long: non-maker 168 px check of thumbnail A v02 and C v02 |  |
 | J6402 | mini | blocked | claudecode | – | studio · FOH 006 Mosquito (9YeKm3e2xto): Studio read of 19-20 Dec Pacific after the J6348 thumbnail + description fix (Rule 8 restart) |  |
-| J6405 | mini | open | – | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
+| J6405 | mini | claimed | claudecode | 2026-12-20T11:01Z | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6407 | any | blocked | – | – | review · Field Order History Mosquito long 9YeKm3e2xto: re-read retention once the Suggested views are in, and propose a trim if the opening cliff holds |  |
 | J6439 | mini | blocked | codex | – | assembly · Quadrantids dated Short: assemble v01 cut (9:16), graphics, music, SFX and packaging |  |
 | J6440 | mini | open (after J6439) | – | – | qa · Quadrantids dated Short: independent non-maker review of v01 cut and packaging |  |
