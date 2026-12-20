@@ -436626,6 +436626,11 @@
           "at": "2026-12-20T19:20Z",
           "by": "relay",
           "what": "condition verification queued: J6530"
+        },
+        {
+          "at": "2026-12-20T19:22Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-21T19:30:00Z"
         }
       ],
       "remaining_action": "Await repaired scenes, graphics and opening resolution, then independent acceptance",
@@ -436659,12 +436664,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "NOT MET at 19:2xZ 17 Dec (J6299, claudecode). J5662, J5663, J5667 done. J5668 (38 scoped scene corrections) still blocked: own hold NOT MET at 18:45Z 17 Dec (J6298; next check 18:45Z 18 Dec): no corrected window exists for the 38 rows; J5717, J5729, J5678 and P3:08b jobs J5924/J6044/J6046 blocked; J6197 Chief ruled FIX on P3:08b; J6252 blocked. J5720 done (duplicate). J5669 (independent acceptance of all 38 rows incl. P5:04b, final text/credit cues, no collateral timing change) still open, no entry since 12 Dec. Original condition unchanged: J5667 -> J5668 -> J5669 plus J5662 and J5663 published and accepted before J4643 closes; J4644 after J4643; no assembly release on publication or scope completion.",
-        "check_at": "2026-12-20T20:20:57+00:00",
-        "last_recheck": "J6299",
-        "checked_at": "2026-12-17T19:20:15+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6530"
+        "condition": "NOT MET at 19:2xZ 20 Dec (J6530, claudecode). J5662, J5663, J5667 done. J5668 (38 scoped scene corrections) still blocked: own hold NOT MET at 18:45Z 20 Dec (J6529; next check 18:45Z 21 Dec): no corrected scene window exists for all 38 rows and none is independently accepted; J5717 (recheck 21 Dec 12:00Z), J5729, J5678 and P3:08b jobs J5924/J6044/J6046 still blocked; J6252 graphics binding done (HOS PR #1203/#1204), integration only. J5669 (independent acceptance of all 38 rows incl. P5:04b, final text/credit cues, no collateral timing change) still open, no entry since 12 Dec 23:36Z. Original condition unchanged: J5667 -> J5668 -> J5669 plus J5662 and J5663 published and accepted before J4643 closes; J4644 after J4643; no assembly release on publication or scope completion.",
+        "check_at": "2026-12-21T19:30:00Z",
+        "last_recheck": "J6530",
+        "checked_at": "2026-12-20T19:22:38+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
