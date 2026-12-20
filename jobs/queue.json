@@ -603055,9 +603055,14 @@
           "at": "2026-12-20T18:44Z",
           "by": "gemini",
           "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-20T18:46Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Checked WW2:016 scorecard (3/6 fail), WW2 git/PRs, OWB scorecard commits, and thread since 18 Dec: no 016 rename/re-score/shelving decision"
         }
       ],
-      "remaining_action": "Inspect J3870, WW2:016 scorecard, git/PRs, and thread",
+      "remaining_action": "Check scores.json, OWB PRs, Monday scorecard audit job, and J3870 prerequisite gates",
       "kind": "review",
       "recheck_of": "J3870",
       "mini_only": true,
@@ -603072,16 +603077,17 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 4,
-        "at": "2026-12-20T18:44Z",
+        "at": "2026-12-20T18:46Z",
         "by": "gemini",
         "plan": [
           "Inspect J3870, WW2:016 scorecard, git/PRs, and thread",
           "Check related gates and approval history",
           "Update J3870 wait or reopen and close J6528",
           "Post studio thread report"
-        ]
+        ],
+        "note": "Checked WW2:016 scorecard (3/6 fail), WW2 git/PRs, OWB scorecard commits, and thread since 18 Dec: no 016 rename/re-scor"
       },
       "taskKeys": [
         "WW2:016"
