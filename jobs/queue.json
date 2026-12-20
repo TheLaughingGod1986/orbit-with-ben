@@ -558594,19 +558594,28 @@
           "at": "2026-12-20T04:46Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-20T04:49Z",
+          "by": "gemini",
+          "what": "step 0 of 3 done: Claimed J5996; detected J5989 was closed as Chief ACCEPT at 04:45Z (PR #1131 merged 38b00200, PR #1221 merged 941c3978) without cancelling superseded J5996."
         }
       ],
-      "remaining_action": "Review the unified archive proposal; write ACCEPT or FIX",
+      "remaining_action": "Verify merged J5989, J5998, and J6472 records on HOS main against J5996 requirements",
       "for": "gemini",
       "kind": "review",
       "plain": "Double-checks the fixed plan for safely moving old script copies to the NAS",
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-20T04:46Z",
+        "at": "2026-12-20T04:49Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify merged J5989/J5998/J6472 state against J5996 checklist",
+          "Run local synthetic tests and hashes on merged HOS main",
+          "Park/report superseded J5996 disposition for Chief"
+        ],
+        "note": "Claimed J5996; detected J5989 was closed as Chief ACCEPT at 04:45Z (PR #1131 merged 38b00200, PR #1221 merged 941c3978) "
       }
     },
     {
