@@ -598564,9 +598564,14 @@
           "at": "2026-12-20T05:37Z",
           "by": "gemini",
           "what": "step 3 of 4 done: Independent ffprobe, full decode (raw/silent/30fps trim), polish_gate PASS (0 fails, 1 benign p5 warn inspected), clip_full_bleed 8/8 clean, VO SHA-256 unchanged"
+        },
+        {
+          "at": "2026-12-20T05:39Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Opened PR #2155 (fa47820590) with direct moving-video review: RECOMMEND KEEP on 30fps trim 73653aba... (0.00-3.90s); parked for non-maker Chief (not codex)"
         }
       ],
-      "remaining_action": "Open review PR, verify privacy checks, park J6481 for non-maker Chief KEEP & merge, and report on thread",
+      "remaining_action": "Non-maker Chief to issue formal KEEP, merge PR #2154 & PR #2155, record approved file/hash/window on J6439, and close J6481",
       "due": "2026-12-22T18:00:00Z",
       "kind": "review",
       "required_capabilities": [
@@ -598584,7 +598589,7 @@
       "progress": {
         "step": 3,
         "of": 4,
-        "at": "2026-12-20T05:37Z",
+        "at": "2026-12-20T05:39Z",
         "by": "gemini",
         "plan": [
           "Verify scope, hashes, prior evidence and budget",
@@ -598592,7 +598597,7 @@
           "Run independent decode and polish checks",
           "Record review PR and hand off"
         ],
-        "note": "Independent ffprobe, full decode (raw/silent/30fps trim), polish_gate PASS (0 fails, 1 benign p5 warn inspected), clip_f"
+        "note": "Opened PR #2155 (fa47820590) with direct moving-video review: RECOMMEND KEEP on 30fps trim 73653aba... (0.00-3.90s); par"
       }
     },
     {
