@@ -447608,9 +447608,14 @@
           "at": "2026-12-20T12:01Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-20T12:03Z",
+          "by": "gemini",
+          "what": "step 2 of 6 done: Starting Check #3 (2026-12-20T12:00Z) for Titan 21 Dec yDwDH-MV2wc (Checks #1 and #2 cleared 7 Dec and 18 Dec)"
         }
       ],
-      "remaining_action": "At 2026-12-20T12:00Z verify v6euXX2omz4 Public and McBNig_XScA 48h stayed-to-watch >= 32.5% before Titan 21 Dec yDwDH-MV2wc airs",
+      "remaining_action": "Verify live OWB Shorts schedule, v6euXX2omz4 (19 Dec) Public status, and McBNig_XScA (18 Dec) 48h stayed-to-watch >= 32.5% before Titan 21 Dec yDwDH-MV2wc airs",
       "due": "2026-12-20T18:00:00Z",
       "kind": "studio",
       "plain": "Check 48h stayed-to-watch and intervening Shorts before air for six uncovered OWB Shorts (starting Gliese 9 Dec)",
@@ -447621,12 +447626,19 @@
         "OWB:033"
       ],
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-20T12:01Z",
+        "step": 2,
+        "of": 6,
+        "at": "2026-12-20T12:03Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check 1 Gliese 9 Dec",
+          "Check 2 Gliese 19 Dec",
+          "Check 3 Titan 21 Dec",
+          "Check 4 Titan 25 Dec",
+          "Check 5 Betelgeuse 1 Jan",
+          "Check 6 Uranus 6 Jan"
+        ],
+        "note": "Starting Check #3 (2026-12-20T12:00Z) for Titan 21 Dec yDwDH-MV2wc (Checks #1 and #2 cleared 7 Dec and 18 Dec)"
       }
     },
     {
