@@ -1,5 +1,5 @@
 {
-  "next_id": 6502,
+  "next_id": 6503,
   "jobs": [
     {
       "id": "J0001",
@@ -600601,6 +600601,35 @@
         ],
         "note": "Updated J6498 hold via jobs.py wait --type input --recheck J6501 --check-at 2026-12-20T14:45:00Z (status=blocked, last_r"
       }
+    },
+    {
+      "id": "J6502",
+      "title": "J6500 follow-up: OWB 064 bounded passage preflight after Chief FIX",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "J6500 received Chief FIX; candidate PR 2160 is not approved. Perform source preflight only before another build: at most 20 active minutes and three new recorded passages, no spend or generation. Read the completed local review and FOLLOWUP_BRIEF.md in /Volumes/MiniWork/scratch/j6500-chief-review/jobs/reviews/J6500/. Do not retry previously rejected excerpts. Return one fully compliant existing-media passage with measured opening, answer, cut and loop timing, or recommend cancelling this backlog attempt. No render or public action. J6500 remains held for publication and Chief disposition of this result.",
+      "ref": "",
+      "film": "064",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-20T10:56Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T10:56Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Check up to three unused passages against the opening and timing rules; recommend one or stop",
+      "kind": "review",
+      "plain": "Find a suitable recorded passage before rebuilding the Jupiter Short"
     }
   ],
   "focus": [
