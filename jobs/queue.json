@@ -406374,9 +406374,14 @@
           "at": "2026-12-20T18:35Z",
           "by": "relay",
           "what": "condition verification queued: J6526"
+        },
+        {
+          "at": "2026-12-20T18:41Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-12-27T18:35:00Z"
         }
       ],
-      "remaining_action": "Set Related video on 69v9sLTwkMI to oASsmqZfWU4 in Orbit Studio (CDP 9223) once oASsmqZfWU4 reads Public after 2026-12-20T18:00:00Z, and read it back; keep 69v9sLTwkMI Private until its 6 Jan 2027 11:30Z slot",
+      "remaining_action": "Set Related video on 69v9sLTwkMI to oASsmqZfWU4 ('Uranus Facts: What Knocked This Planet Onto Its Side?') in Orbit Studio (CDP 9223) once authenticated Data API v3 confirms oASsmqZfWU4 is public after 2026-12-27T18:00:00Z, and read it back; keep 69v9sLTwkMI Private until its 6 Jan 2027 11:30Z slot",
       "for": "gemini",
       "kind": "studio",
       "progress": {
@@ -406396,9 +406401,11 @@
       ],
       "hold": {
         "type": "public",
-        "condition": "Authenticated YouTube Data API v3 must show oASsmqZfWU4 (OWB 033 Uranus long, 'Uranus Facts: Why This Planet Has 21-Year Winters', UC_esArsDKd3GJvOkeO0DUog) privacyStatus=public before setting Related video on 69v9sLTwkMI (OWB 033 Short 3, 'What Gives Uranus Its Blue-Green Color?') in Orbit Studio (CDP 9223) and reading it back. NOT MET at 2026-12-09T18:33:41Z (live Data API v3): oASsmqZfWU4 privacyStatus=private, publishAt=2026-12-20T18:00:00Z (rescheduled from Wed 9 Dec 18:00Z in J5240, PR #1834), oEmbed HTTP 403; 69v9sLTwkMI privacyStatus=private, publishAt=2027-01-06T11:30:00Z, untouched. Calendar date alone never releases this hold.",
-        "check_at": "2026-12-20T19:35:57+00:00",
-        "recheck_task": "J6526"
+        "condition": "Authenticated YouTube Data API v3 must show oASsmqZfWU4 (OWB 033 Uranus long, 'Uranus Facts: What Knocked This Planet Onto Its Side?', retitled in J6375 PR #2106, UC_esArsDKd3GJvOkeO0DUog) privacyStatus=public before setting Related video on 69v9sLTwkMI (OWB 033 Short 3, 'What Gives Uranus Its Blue-Green Color?') in Orbit Studio (CDP 9223) and reading it back. NOT MET at 2026-12-20T18:40:39Z: live oEmbed HTTP 403 for oASsmqZfWU4 and 69v9sLTwkMI, corroborating Mini authenticated Data API v3 reads at 2026-12-20T18:07Z-18:37Z (J6522-J6525), 2026-12-20 snapshot, and UPLOADS.json: oASsmqZfWU4 privacyStatus=private, publishAt=2026-12-27T18:00:00Z (rescheduled from Sun 20 Dec 18:00Z in J6367, PR #2099, commit 12dbffc96e); 69v9sLTwkMI privacyStatus=private, publishAt=2027-01-06T11:30:00Z, untouched. (MacBook has no Data API .env or CDP 9223; next check must confirm privacyStatus=public via authenticated Data API v3 on Mini.) Calendar date alone never releases this hold.",
+        "check_at": "2026-12-27T18:35:00Z",
+        "last_recheck": "J6526",
+        "checked_at": "2026-12-20T18:41:37+00:00",
+        "checked_by": "macbook-2"
       }
     },
     {
