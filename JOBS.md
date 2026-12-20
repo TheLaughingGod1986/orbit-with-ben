@@ -29,7 +29,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4089 | mini | blocked | gemini | – | review · Learning 40 December 1 readout and Mars anomaly recheck | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1450 |
 | J4155 | mini | blocked | codex | – | studio · J4151: Gliese description handoff once Betelgeuse is public | J4151 |
 | J4340 | mini | blocked | gemini | – | 033 upload · for gemini · studio · OWB 033 Short 3 (69v9sLTwkMI): set Related video to the 033 long once it is public |  |
-| J4505 | mini | blocked | – | – | 009 picture · qa · WW2 009 Pedestal: non-producer watch and listen of first cut v01 |  |
 | J4643 | mini | blocked | codex | – | 011 picture · for codex · qa · `gpt-6-astra` · HOS 011 / J4636: Review all anesthesia scenes before the final edit | J4636 |
 | J4644 | mini | open (after J4643) | – | – | 011 edit · assembly · HOS 011 / J4636: Build and check the finished anesthesia film for Ben | J4636 |
 | J4659 | mini | blocked | codex | – | chief · J4656 guarded failed-generation accounting apply after reviewed merge | J4656 |
@@ -38,7 +37,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J4760 | mini | blocked | gemini | – | studio · J4756 pre-air spacing check: Gliese 9 Dec and five later uncovered Shorts | PR #1715 |
 | J4761 | mini | blocked | gemini | – | studio · J4759 Mercury spacing: verify actual Pluto buffer by 6 January | J4759 |
 | J4776 | cloud | open | – | – | review · Weekly search research (Orbit + Field Order History): vidIQ demand, Anglosphere adult value, top-10 gap, small-channel outliers |  |
-| J4834 | mini | blocked | codex | – | 012 vo · vo · WW2 012 Liberty Ships: fix the v03 voice-over (one mis-spoken word, three tight joins) |  |
 | J4938 | mini | blocked | – | – | 011 upload · studio · Package and upload WW2 011 long v02c (P-51 Mustang: Why It Needed a British Engine) Private, Sat 12 Dec 17:00 London |  |
 | J5023 | mini | blocked | gemini | – | 034 upload · studio · OWB 034 Pluto (jaAIgi5WuSM): update Uranus series line + link after oASsmqZfWU4 is public (J5022) | https://github.com/TheLaughingGod1986/orbit-with-ben/pull/1784 |
 | J5220 | mini | blocked | claudecode | – | studio · OWB J01 (ileYnHpLLCU): re-add 029 Betelgeuse link with live title once vP1BbqZ_dnM is public (J5218 Option A step 2) | J5218 |
@@ -86,6 +84,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6535 | mini | blocked | – | – | studio · Field Order History: fix the thumbnail credit line on the five swapped films, after the readout |  |
 | J6536 | mini | open | – | – | studio · Field Order History: point the end screens at the films that are working (four-film loop, older films feed it) |  |
 | J6537 | mini | blocked | gemini | – | studio · Package and upload OWB  short v02 (Quadrantid meteor shower Short (airs Thu 31 Dec)) Private, 2026-12-31T11:30Z |  |
+| J6538 | mini | open | – | – | 012 picture · assembly · WW2 012 Liberty Ships: picture package and first cut v01 on the passed v04 voice-over |  |
+| J6539 | any | open (after J6538) | – | – | 012 edit · qa · WW2 012 Liberty Ships: independent QA of first cut v01 (not the builder) |  |
+| J6540 | mini | open | – | – | 022 picture · assembly · WW2 022 Yamato: gather the archive and diagrams for the picture plan, and three thumbnail options |  |
+| J6541 | mini | open | – | – | 022 vo · vo · WW2 022 Yamato: narration in Ben's voice from the locked v06 script |  |
+| J6542 | cloud | open | – | – | review · FOH: next topic search after the vidIQ credit reset (machines with an engineering twist, and ships) |  |
 
 Recently finished:
 

@@ -1,5 +1,5 @@
 {
-  "next_id": 6538,
+  "next_id": 6543,
   "jobs": [
     {
       "id": "J0001",
@@ -422131,13 +422131,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 90,
-      "status": "blocked",
+      "status": "cancelled",
       "by": "",
-      "since": "",
+      "since": "2026-12-20T23:39Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-03T00:56Z",
-      "result": "",
+      "result": "Cancelled 20 Dec (Chief, claude): Pedestal scores 4/6 (competition 60), and rule 6 publishes only 6/6 films, so no QA effort goes into it now. Re-queue the non-producer watch if a re-score reaches 6/6; first cut v01 stays on the NAS.",
       "history": [
         {
           "at": "2026-12-03T00:56Z",
@@ -422193,23 +422193,20 @@
           "at": "2026-12-19T21:01Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-22T21:00:00Z"
+        },
+        {
+          "at": "2026-12-20T23:39Z",
+          "by": "claude",
+          "what": "Cancelled 20 Dec (Chief, claude): Pedestal scores 4/6 (competition 60), and rule 6 publishes only 6/6 films, so no QA effort goes into it now. Re-queue the non-producer watch if a re-score reaches 6/6"
         }
       ],
-      "remaining_action": "WW2 009 Pedestal: non-producer watch and listen of first cut v01",
+      "remaining_action": "",
       "kind": "qa",
       "required_capabilities": [
         "audio_input",
         "moving_video_input"
       ],
-      "due": "2026-12-06T12:00:00Z",
-      "hold": {
-        "type": "input",
-        "condition": "Not met (J6446, 19 Dec 21:05Z): Pedestal still 4/6 under the 3 Dec 19:55 Chief correction ('siege of malta' failed search intent; 'operation pedestal' 11,121/mo, competition 60). No ww2 or OWB commit touching 009/Pedestal/Malta since 16 Dec 21:00Z (18 Dec score audit re-scored Hobart's and Atlantic Wall only), no new score job in the queue, no thread mention. Release this QA only when a fresh research pass puts Pedestal at 6/6 and the Chief re-dates it.",
-        "check_at": "2026-12-22T21:00:00Z",
-        "last_recheck": "J6446",
-        "checked_at": "2026-12-19T21:01:50+00:00",
-        "checked_by": "claudecode"
-      }
+      "due": "2026-12-06T12:00:00Z"
     },
     {
       "id": "J4506",
@@ -454359,13 +454356,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 60,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
-      "since": "2026-12-05T10:07Z",
+      "since": "2026-12-20T23:39Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-05T09:46Z",
-      "result": "Waiting for: Liberty Ships to get a date again (fails the English-audience check, 8 Dec); the overlap/overlapped pickup is not authorised until then.",
+      "result": "Done: the v04 repair was made on 5 Dec (one 118-character pickup, joins re-spaced; ww2 PR #323) and the independent listening review J4841 passed joins and seams. Chief VO PASS 20 Dec (claude) with the spoken 'overlap' accepted: ww2 012 02_Voiceover/CHIEF_RULING_VO_v04.md. Reopen condition met: 'liberty ships' US 6,314 a month, US top market.",
       "history": [
         {
           "at": "2026-12-05T09:46Z",
@@ -454501,9 +454498,14 @@
           "at": "2026-12-20T16:02Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-27T16:00:00Z"
+        },
+        {
+          "at": "2026-12-20T23:39Z",
+          "by": "claude",
+          "what": "Done: the v04 repair was made on 5 Dec (one 118-character pickup, joins re-spaced; ww2 PR #323) and the independent listening review J4841 passed joins and seams. Chief VO PASS 20 Dec (claude) with th"
         }
       ],
-      "remaining_action": "Chief to rule on the remaining 'overlap' defect in Liberty Ships v04 and scope the next repair",
+      "remaining_action": "",
       "due": "2026-12-08T18:00:00Z",
       "kind": "vo",
       "progress": {
@@ -454521,15 +454523,7 @@
       },
       "taskKeys": [
         "WW2:012"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "Parked by the Chief (claude, 8 Dec): Liberty Ships is off its Sat 26 Dec date (fails rule 2's English-audience check), so no further pickup is authorised now. Reopen if the film gets a date again (a re-score with the US at 3,000+ a month or an English market in the top 3). Rechecked 20 Dec (J6520): still unmet, ww2 012 status.json air null, no commit touching 012 or re-scoring it since 7784725 (8 Dec), no open 012 PR. Earlier: v04 says 'overlap' for 'overlapped' at 831.08-831.66 s.",
-        "check_at": "2026-12-27T16:00:00Z",
-        "last_recheck": "J6520",
-        "checked_at": "2026-12-20T16:02:47+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J4835",
@@ -603881,6 +603875,156 @@
         ],
         "note": "Opened PR #2174 (bdde4d5be1: PACKAGE_MANIFEST.json, en-GB SRT, PACKAGE_UPLOAD_RESULT, CAPTIONS_RESULT, API_READBACK, STU"
       }
+    },
+    {
+      "id": "J6538",
+      "title": "WW2 012 Liberty Ships: picture package and first cut v01 on the passed v04 voice-over",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief (claude, 20 Dec): Liberty Ships is back in line. The English-audience check passes again (vidIQ 'liberty ships' US 6,314 a month, US top market) and the v04 voice-over has a Chief VO PASS (ww2 012 02_Voiceover/CHIEF_RULING_VO_v04.md). Master: liberty_vo_v04.wav, SHA-256 2816dc18..., 1114.65 s, on the NAS in the film's 02_Voiceover/J4834_v04 (check the hash first); timed words from its Scribe run in 02_Voiceover/stt/liberty_vo_v04.\n\nBuild it the way J4651 (Mustang) and J4902 (Stuka) did: (1) harvest and verify the archive in 03_Picture/ARCHIVE_PROVENANCE.md (28 verified photos) and add enough rule-5 spares (US federal PD: NARA, Library of Congress OWI/FSA shipyard photos, US Maritime Commission; expired UK Crown) for archive to carry at least half and aim for two-thirds of screen time over 18.5 minutes; (2) code-drawn maps and diagrams only where a beat has no photo (welded vs riveted seam, hatch-corner crack, yard map), no internal IDs or boilerplate; (3) rule 1 in full: first 60 s full-bleed archive, opening schematics 8 s or less, static holds 12 s or less, no asset repeated within 60 s by asset ID, no consecutive text-only cards, last 20 s on clean archive under the end screen; rule 13 ad safety; (4) what is holding viewers on the rising films (20 Dec): audible library music bed from the risers' cohort (not near-silent), real archive moving every few seconds, no long stills or text slides; (5) captions from the passed master: the line at 13:51 is spoken 'plates overlap like fish scales', and the captions say 'overlap'; (6) three close-crop one-ship thumbnail options on a solid dark band, 0-3 words (rule 2); the title stays provisional for plan part two (J6211). Run every house check, record sha256, LUFS and archive share, copy the master to the NAS with a hash check, open a ww2 PR, and park for the QA job. No upload, no date, no Buffer. GBP 0.",
+      "ref": "",
+      "film": "012",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 180,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-20T23:39Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T23:39Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Build the Liberty Ships picture and first cut v01 on the passed v04 voice-over, run the house checks, open a ww2 PR and park for QA",
+      "due": "2027-01-02T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Builds the picture for the Liberty Ships film on its finished narration, ready for checking"
+    },
+    {
+      "id": "J6539",
+      "title": "WW2 012 Liberty Ships: independent QA of first cut v01 (not the builder)",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "After the first-cut job. Not the builder. Check the v01 build record and stills against ww2 studio/RULES.md rules 1, 3, 5 and 13: archive share, holds, repeats by asset ID, first 60 s, captions (13:51 'overlap'), music audible under the voice, loudness, end-screen area, thumbnail options at 168 px. Write jobs/reviews/<this id>/REVIEW.md with KEEP or a FIX list with timestamps. Tool checks and stills only; Ben's watch is the watch-and-listen check (AGENTS.md, 4 Nov). GBP 0.",
+      "ref": "",
+      "film": "012",
+      "stage": "edit",
+      "after": "J6538",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-20T23:39Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T23:39Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Check the Liberty Ships first cut against the house rules and report KEEP or FIX with timestamps",
+      "due": "2027-01-03T12:00:00Z",
+      "kind": "qa",
+      "plain": "Checks the Liberty Ships first cut against the channel's rules before Ben watches it"
+    },
+    {
+      "id": "J6540",
+      "title": "WW2 022 Yamato: gather the archive and diagrams for the picture plan, and three thumbnail options",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief (claude, 20 Dec): Yamato's narration v06 is locked (ww2 022 01_Script/CHIEF_RULING_J5334.md, SHA-256 49f69719...). It scores search 2 (92,553 a month) and competition 2 (43), and the US is a top market (14,461 a month). This week's lane is amber (about 5 English videos a day), so it is checked again 7 days and 2 days before air. Start the picture now so it is ready when the voice-over lands: harvest and verify every photo in the v06 picture plan and 03_Picture/ARCHIVE_PROVENANCE.md, rule 5 only (US federal PD: NHHC and NARA US Navy photos, including the 7 April 1945 air attack series; never agency, Japanese private or museum photos that are not US federal PD), with enough spares for two-thirds archive screen time; build the code diagrams the plan names (no internal IDs, no clipped labels); and make three close-crop one-ship thumbnail options on a solid dark band, 0-3 words (rule 2, rule 13 ad safety). The title stays provisional for plan part two (J6211). Open a ww2 PR with the pool and park; the cut is built after the voice-over. GBP 0.",
+      "ref": "",
+      "film": "022",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 150,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-20T23:39Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T23:39Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Gather Yamato's rule-5 archive and code diagrams for the locked v06 picture plan and build three thumbnail options; open a ww2 PR",
+      "due": "2027-01-04T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Gathers the archive photos and diagrams for the Yamato film and makes three thumbnail options"
+    },
+    {
+      "id": "J6541",
+      "title": "WW2 022 Yamato: narration in Ben's voice from the locked v06 script",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief (claude, 20 Dec): Yamato's narration v06 is locked (ww2 022 01_Script/NARRATION_v06.txt, SHA-256 49f6971947d8a7b8795ff4d56da753981b5bf4f82129e24c52150d6a56de179b, 1,269 words). FOH's direction is settled (plan part two), so its voice-over can go ahead. Read the live ElevenLabs balance first (vo_take.py). The early-refresh rule applies (AGENTS.md, 30 Nov): start as soon as the live balance covers the narration plus the 10,000-character reserve, with no overage, whatever the clock says; otherwise wait for the 30 Dec reset with a structured credits hold. API only (vo_take.py --script), eleven_v3, Ben's voice and the same settings as the other Field Order History films, one take, 21,000 characters or fewer (rule 9). Run Scribe, record the take and ledger row, copy the master to the NAS with a hash check, open a ww2 PR and park for an independent listening review and the Chief's VO decision. Never top up or change the plan.",
+      "ref": "",
+      "film": "022",
+      "stage": "vo",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-20T23:39Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T23:39Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Record Yamato's locked v06 narration once there is ElevenLabs credit for it plus the reserve, then Scribe-check it and park for listening review",
+      "due": "2027-01-02T12:00:00Z",
+      "kind": "vo",
+      "plain": "Records the Yamato film's narration in Ben's voice once there is voice credit for it"
+    },
+    {
+      "id": "J6542",
+      "title": "FOH: next topic search after the vidIQ credit reset (machines with an engineering twist, and ships)",
+      "needs": "cloud",
+      "repo": "ww2",
+      "body": "Chief (claude, 20 Dec), after Ben asked to start searching for new films. Tonight's check (ww2 05_Analytics/search_research/2026-12-20.md) found nothing new at 6/6: the popular WW2 machines are flooded by a few channels posting several films a day. vidIQ has 88 credits left until it resets on 30 Dec (5 a call), so the next batch waits for the reset. Try the narrower engineering subjects from tonight's autocomplete list first (proximity fuze, cavity magnetron, Type XXI U-boat, LST, Bailey bridge, PLUTO pipeline, hedgehog mortar), plus a US-market read for I-400. For each: search, competition, US monthly or top markets, then a busy lane (medium + long) only for those passing the first three. Record in OWB scores.json and start any 6/6 subject as a film folder with a topic job. Use the 24 Dec readout's lessons (J5436).",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-20T23:39Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T23:39Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Score the next batch of FOH machine and ship subjects with vidIQ once its credits reset on 30 Dec, and start the best 6/6 ones",
+      "due": "2026-12-31T14:00:00Z",
+      "kind": "review",
+      "plain": "Looks for the next new Field Order History films once the research tool's credits reset"
     }
   ],
   "focus": [

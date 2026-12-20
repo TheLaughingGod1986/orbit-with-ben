@@ -527,13 +527,12 @@
    "phrase": "liberty ships",
    "air": null,
    "score": {
-    "at": "2026-12-07",
-    "searchMonthly": 25094,
-    "competition": 43,
-    "busyPerDay": 8.3,
-    "bigChannel": false,
-    "topMarkets": "IN 30%, VN 20%, LK 10%",
-    "basis": "Monday re-score, 7 Dec (vidIQ 'liberty ships'; busy from the latest lane check). US volume not reported; fails the English-audience check on today's top markets."
+    "at": "2026-12-20",
+    "searchMonthly": 44199,
+    "competition": 46,
+    "usMonthly": 6314,
+    "topMarkets": "US 15%, BR 15%, GR 8%",
+    "basis": "20 Dec new-film search (vidIQ 'liberty ships', US): demand up 90%; the US is now the top market, so the English-audience check that held it on 8 Dec passes."
    },
    "laneChecks": [
     {
@@ -544,14 +543,15 @@
      "basis": "vidIQ 'liberty ships', last 7 days: 4 English longs from 1k+ channels; no 100k+ channel."
     }
    ],
-   "note": "3 Dec score decision (Chief, claude): 6/6. Keeps Sat 26 Dec 17:00; narration waits on J4461's script read only. 8 Dec (Chief, claude): taken off Sat 26 Dec: fails the English-audience check (IN 30%, VN 20%, LK 10% on top, so the US is under ~2,500 a month, below the 3,000 pass). Held, no date.",
+   "note": "Back in line 20 Dec: audience passes (US 6,314/mo). Chief VO PASS on v04 (ww2 012 02_Voiceover/CHIEF_RULING_VO_v04.md). Picture next; date after Ben's OK and a fresh lane check.",
    "score_previous": {
-    "at": "2026-11-30",
-    "searchMonthly": 24561,
+    "at": "2026-12-07",
+    "searchMonthly": 25094,
     "competition": 43,
     "busyPerDay": 8.3,
     "bigChannel": false,
-    "basis": "Our 'built in 4 days' hook is hot this week."
+    "topMarkets": "IN 30%, VN 20%, LK 10%",
+    "basis": "Monday re-score, 7 Dec (vidIQ 'liberty ships'; busy from the latest lane check). US volume not reported; fails the English-audience check on today's top markets."
    }
   },
   {
@@ -1565,6 +1565,31 @@
    "title": "Yamato: the biggest battleship ever built",
    "phrase": "yamato battleship",
    "score": {
+    "at": "2026-12-20",
+    "searchMonthly": 92553,
+    "competition": 43,
+    "usMonthly": 14461,
+    "topMarkets": "TR 16%, US 16%, PK 16%",
+    "basis": "20 Dec new-film search (vidIQ 'yamato battleship', US). Film 022, script v06 locked 11 Dec."
+   },
+   "laneChecks": [
+    {
+     "at": "2026-12-03",
+     "busyRealPerDay": 1.99,
+     "bigChannel": false,
+     "lane": "green",
+     "basis": "vidIQ 'yamato battleship', last 7 days: about 4 on-topic English longs from 1k+ channels over 3 days. Jevara PH (1.66M) streamed in Tagalog on 3 Dec: not counted (English only); re-check at topic lock."
+    },
+    {
+     "at": "2026-12-20",
+     "busyRealPerDay": 5.1,
+     "bigChannel": false,
+     "lane": "amber",
+     "basis": "vidIQ 'yamato battleship' newest first, long 17-20 Dec and medium 19-20 Dec (both pages filled with 50, mostly Japanese anime and games): English on-topic videos from 1k+ channels: 2 long in 3.1 days and 7 medium in 1.6 days, about 5 a day. No 100k+ English channel (Bensakia 88k, Arabic). Amber this week; production goes on and the lane is checked again 7 days and 2 days before air."
+    }
+   ],
+   "note": "3 Dec score decision (Chief, claude): 6/6 on English longs. Started as WW2 022; re-check busy at its topic lock.",
+   "score_previous": {
     "at": "2026-12-01",
     "searchMonthly": 123636,
     "competition": 45,
@@ -1578,17 +1603,7 @@
      "at": "2026-12-09",
      "basis": "vidIQ YouTube search, US, relevance, top 10 (9 Dec 11:xxZ): 7 of 10 beatable: two 3+ years old (Yarnhub 2022, FRANKIEonPC 2023, both millions of views), four Shorts or a game promo, one 7.9k channel. Strong: House of History 366k (2024), History of Everything 164k (2026), The Operations Room 1.45M (2025)."
     }
-   },
-   "laneChecks": [
-    {
-     "at": "2026-12-03",
-     "busyRealPerDay": 1.99,
-     "bigChannel": false,
-     "lane": "green",
-     "basis": "vidIQ 'yamato battleship', last 7 days: about 4 on-topic English longs from 1k+ channels over 3 days. Jevara PH (1.66M) streamed in Tagalog on 3 Dec: not counted (English only); re-check at topic lock."
-    }
-   ],
-   "note": "3 Dec score decision (Chief, claude): 6/6 on English longs. Started as WW2 022; re-check busy at its topic lock."
+   }
   },
   {
    "id": "HOS:009",
@@ -2153,16 +2168,11 @@
    "phrase": "seabees",
    "air": null,
    "score": {
-    "at": "2026-12-04",
-    "searchMonthly": 14503,
-    "competition": 47,
-    "basis": "FOH topic research 4 Dec (vidIQ). Intent check: top results are WW2 Seabees documentaries and US Navy Seabee life, the same subject.",
-    "gap": {
-     "phrase": "what did the seabees do in ww2",
-     "weak": 7,
-     "at": "2026-12-09",
-     "basis": "vidIQ YouTube search, US, relevance, top 10 (9 Dec 23:xxZ), film 023: 7 of 10 beatable (old or small: Naval History and Heritage 2017 18.6k, Ask About 2021, Vetflix 2013, Nuclear Vault 2010; under 50k: LOGBOOK HISTORY 602, War Movie Channel 10.9k, an AI channel 204). Strong: War Stories 1.38M, The War Channel 225k (1.6M views), ZenosWarbirds 115k."
-    }
+    "at": "2026-12-20",
+    "searchMonthly": 9259,
+    "competition": 66,
+    "topMarkets": "none",
+    "basis": "20 Dec new-film search (vidIQ 'seabees', US): competition up from 47 to 66 and search 9,259, so 3/6 for now. Film 023's body script stays locked; no voice-over unless a Monday re-score reaches 6/6."
    },
    "laneChecks": [
     {
@@ -2173,19 +2183,33 @@
      "basis": "vidIQ 'seabees', last 7 days: 4 results, 1 English long from a 1k+ channel (Naval High Command, 10.7k); no 100k+ channel."
     }
    ],
-   "note": "4 Dec: 6/6. Started as WW2 023; target January (after 020-022)."
+   "note": "4 Dec: 6/6. Started as WW2 023; target January (after 020-022).",
+   "score_previous": {
+    "at": "2026-12-04",
+    "searchMonthly": 14503,
+    "competition": 47,
+    "basis": "FOH topic research 4 Dec (vidIQ). Intent check: top results are WW2 Seabees documentaries and US Navy Seabee life, the same subject.",
+    "gap": {
+     "phrase": "what did the seabees do in ww2",
+     "weak": 7,
+     "at": "2026-12-09",
+     "basis": "vidIQ YouTube search, US, relevance, top 10 (9 Dec 23:xxZ), film 023: 7 of 10 beatable (old or small: Naval History and Heritage 2017 18.6k, Ask About 2021, Vetflix 2013, Nuclear Vault 2010; under 50k: LOGBOOK HISTORY 602, War Movie Channel 10.9k, an AI channel 204). Strong: War Stories 1.38M, The War Channel 225k (1.6M views), ZenosWarbirds 115k."
+    }
+   }
   },
   {
    "id": "WW2:idea-iowa",
    "channel": "ww2",
    "title": "Iowa-class battleships",
-   "phrase": "iowa class battleship",
+   "phrase": "uss iowa",
    "air": null,
    "score": {
-    "at": "2026-12-04",
-    "searchMonthly": 14404,
+    "at": "2026-12-20",
+    "searchMonthly": 37598,
     "competition": 43,
-    "basis": "FOH topic research 4 Dec (vidIQ); searches down 38%. Intent check: real-ship history, some game videos."
+    "usMonthly": 9400,
+    "topMarkets": "US 27%, PE 9%, BR 9%",
+    "basis": "20 Dec new-film search (vidIQ 'uss iowa', US; 'iowa class battleship' 20,176 at 48 with no markets)."
    },
    "laneChecks": [
     {
@@ -2194,9 +2218,23 @@
      "bigChannel": true,
      "lane": "red",
      "basis": "Drachinifel (601k) posted 'USS New Jersey - The longest serving Iowa class battleship' (42 min) on 2 Dec: busy scores 0 until 9 Dec. Panzerknacker (113k) World of Warships video not counted (game)."
+    },
+    {
+     "at": "2026-12-20",
+     "busyRealPerDay": 2.9,
+     "bigChannel": true,
+     "bigChannelUntil": "2026-12-26",
+     "lane": "red",
+     "basis": "vidIQ 'iowa class battleship' medium + long, 14-20 Dec: about 20 English videos from 1k+ channels (The Grey Dispatch alone 8), but Battleship New Jersey (291k) posts an Iowa-class video every few days (16, 17, 19 Dec) and Grim Reapers (467k) posted one on 17 Dec. Red every week while the museum ship's channel posts weekly, so not a new film."
     }
    ],
-   "note": "4 Dec: 4/6 until 9 Dec, then 6/6 if no 100k+ channel posts again. Re-check at the next research."
+   "note": "4 Dec: 4/6 until 9 Dec, then 6/6 if no 100k+ channel posts again. Re-check at the next research.",
+   "score_previous": {
+    "at": "2026-12-04",
+    "searchMonthly": 14404,
+    "competition": 43,
+    "basis": "FOH topic research 4 Dec (vidIQ); searches down 38%. Intent check: real-ship history, some game videos."
+   }
   },
   {
    "id": "OWB:idea-olympus-mons",
@@ -2266,6 +2304,67 @@
     }
    ],
    "note": "Compilation (HOS 099, six experiments films)."
+  },
+  {
+   "id": "WW2:idea-i400",
+   "channel": "ww2",
+   "film": "",
+   "title": "I-400: Japan's submarine aircraft carriers",
+   "phrase": "i-400",
+   "air": null,
+   "score": {
+    "at": "2026-12-20",
+    "searchMonthly": 30536,
+    "competition": 52,
+    "topMarkets": "none",
+    "basis": "20 Dec (vidIQ 'i-400', US; 'i-400 submarine' 17,798 at 41, up 36%, no markets). Audience unproven: no US figure and no top markets."
+   }
+  },
+  {
+   "id": "WW2:idea-norden",
+   "channel": "ww2",
+   "film": "",
+   "title": "Norden bombsight: the pickle-barrel myth",
+   "phrase": "norden bombsight",
+   "air": null,
+   "score": {
+    "at": "2026-12-20",
+    "searchMonthly": 10044,
+    "competition": 57,
+    "topMarkets": "none",
+    "basis": "20 Dec (vidIQ 'norden bombsight', US). Competition 57 and no markets."
+   }
+  },
+  {
+   "id": "WW2:idea-willowrun",
+   "channel": "ww2",
+   "film": "",
+   "title": "Willow Run: a B-24 bomber an hour",
+   "phrase": "willow run",
+   "air": null,
+   "score": {
+    "at": "2026-12-20",
+    "searchMonthly": 20144,
+    "competition": 54,
+    "topMarkets": "none",
+    "basis": "20 Dec (vidIQ 'willow run', US; up 99%). Mixed intent (airport, apartments) and no markets."
+   }
+  },
+  {
+   "id": "WW2:idea-gustav",
+   "channel": "ww2",
+   "film": "",
+   "title": "Schwerer Gustav: the biggest gun ever fired",
+   "phrase": "schwerer gustav",
+   "air": null,
+   "score": {
+    "at": "2026-12-20",
+    "searchMonthly": 92933,
+    "competition": 60,
+    "usMonthly": 5808,
+    "topMarkets": "VN 23%, BR 13%, PK 13%",
+    "basis": "20 Dec (vidIQ 'schwerer gustav', US). Competition 60."
+   }
   }
  ]
 }
