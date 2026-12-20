@@ -595380,6 +595380,11 @@
           "at": "2026-12-20T05:22Z",
           "by": "relay",
           "what": "condition verification queued: J6482"
+        },
+        {
+          "at": "2026-12-20T05:34Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-20T08:00:00Z"
         }
       ],
       "remaining_action": "Resume picture and sound after the replacement meteor shot passes independent KEEP",
@@ -595403,9 +595408,11 @@
       },
       "hold": {
         "type": "dependency",
-        "condition": "J6480 replacement s02 generated within scope and J6481 independent non-maker KEEP recorded with exact hash/window; current specified Commons source FAILs polish. Resume from step 2/5 using /Volumes/MiniWork/scratch/J6439-wt branch codex/j6439-quadrantids-v01 checkpoint b31672c810; graphics and evidence SHA256-verified on NAS 07_Edit-Project/J6439_graphics_v01. No gate waiver.",
-        "check_at": "2026-12-20T06:22:52+00:00",
-        "recheck_task": "J6482"
+        "condition": "NOT MET at 05:35Z (J6482 check): J6480 is done (PR #2154 head 88eb4226d2; silent 031b6f93..., trim 0.00-3.90s 73653aba...; decode + polish PASS), but J6481 independent non-maker KEEP is not recorded yet (claimed by gemini 05:32Z, step 0/3, claim until 07:32Z). Still waiting for: J6481 KEEP recorded with exact hash/window on J6439. Resume from step 2/5 using /Volumes/MiniWork/scratch/J6439-wt branch codex/j6439-quadrantids-v01 checkpoint b31672c810; graphics and evidence SHA256-verified on NAS 07_Edit-Project/J6439_graphics_v01. Current specified Commons source FAILs polish. No gate waiver.",
+        "check_at": "2026-12-20T08:00:00Z",
+        "last_recheck": "J6482",
+        "checked_at": "2026-12-20T05:34:00+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
