@@ -603421,9 +603421,14 @@
           "at": "2026-12-20T20:01Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-20T20:02Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J6532; checking capability state and J6521 hold"
         }
       ],
-      "remaining_action": "Verify readiness: Prepare the next Orbit Short from approved existing material",
+      "remaining_action": "Inspect J6521 history, capability probe state, and studio rules",
       "kind": "review",
       "recheck_of": "J6521",
       "required_capabilities": [
@@ -603442,11 +603447,16 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-20T20:01Z",
+        "of": 4,
+        "at": "2026-12-20T20:02Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J6521 and studio capabilities",
+          "Probe actual audio and moving-video perception",
+          "Verify gates and eligibility for J6521",
+          "Record capability evidence, update J6521, finish J6532 and report"
+        ],
+        "note": "Claimed J6532; checking capability state and J6521 hold"
       }
     }
   ],
