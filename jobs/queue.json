@@ -562883,6 +562883,11 @@
           "at": "2026-12-20T03:45Z",
           "by": "relay",
           "what": "condition verification queued: J6475"
+        },
+        {
+          "at": "2026-12-20T03:47Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-21T04:00:00Z"
         }
       ],
       "remaining_action": "Wait for the v06 correction, its independent review and the Chief decision",
@@ -562909,12 +562914,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "NOT MET (claudecode J6328, 18 Dec 03:50Z): no queue job J6232-J6327 commissions a P3:08b successor or proof-source observation; HOS merges since J6231 are J6224 (PR1183, disabled v06 only, no rebinding/arming), J6058 FIX (PR1143), J6032/J5988 rulings and J6252 graphics binding (PR1203), none an attributable replacement output or image acceptance. J6048 FIX and J6197 NO IMAGE ACCEPTANCE stand; J6115 permanent STOP; J6116/J6117 cancelled; J6044/J5924 and all film/Ben-watch holds remain. Needs a separately scoped proof-source observation, independent review and Chief decision before any live successor commission, then attributable output, independent image review and separate Chief acceptance. No Create, retry, acceptance or stage PASS authorised.",
-        "check_at": "2026-12-20T04:45:45+00:00",
-        "last_recheck": "J6328",
-        "checked_at": "2026-12-18T03:44:57+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6475"
+        "condition": "NOT MET (claudecode J6475, 20 Dec 03:50Z): no queue job J6328-J6475 commissions a P3:08b successor or proof-source observation (only J6363/J6411 J6044 rechecks, J6339 J5924 recheck); HOS merges since 18 Dec (PR1211-1219, J6423 audit, HOS 013/137 thumbs, J6316 listing) and HOS main commits do not touch P3:08b. J6048 FIX and J6197 NO IMAGE ACCEPTANCE stand; J6115 permanent STOP; J6116/J6117 cancelled; J6044/J5924 and all film/Ben-watch holds remain. Needs a separately scoped proof-source observation, independent review and Chief decision before any live successor commission, then attributable output, independent image review and separate Chief acceptance. No Create, retry, acceptance or stage PASS authorised.",
+        "check_at": "2026-12-21T04:00:00Z",
+        "last_recheck": "J6475",
+        "checked_at": "2026-12-20T03:47:23+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-15T14:50Z"
     },
