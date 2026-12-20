@@ -447496,13 +447496,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-20T12:01Z",
-      "eta": "2026-12-20T14:01Z",
+      "eta": "",
       "created_by": "macbook-2",
       "created_at": "2026-12-04T16:20Z",
-      "result": "",
+      "result": "Waiting for: Check #3 PASS (yDwDH-MV2wc 21 Dec cleared: v6euXX2omz4 Public 19 Dec 11:30:32Z 1,221v; McBNig_XScA 48h34m mature 1,250 API / 1.2k Studio views, 472 engaged, 37.0% stayed >= 32.5%). Wait until 2026-12-23T12:00Z (48h maturity of yDwDH-MV2wc from 21 Dec 11:30Z and post-air of NVkx7oR-t_o at 23 Dec 11:30Z) before pre-air Rule 35 Check #4 (noting fZRMJoSjkhs already aired 14 Dec, 2BiLhdzZxIg now holds 25 Dec, and Titan Q-6vXGaL5TA holds 28 Dec); zero writes performed",
       "history": [
         {
           "at": "2026-12-04T16:20Z",
@@ -447623,6 +447623,16 @@
           "at": "2026-12-20T12:05Z",
           "by": "gemini",
           "what": "deadline: 2026-12-23T18:00:00Z"
+        },
+        {
+          "at": "2026-12-20T12:05Z",
+          "by": "gemini",
+          "what": "blocked: Waiting for: Check #3 PASS (yDwDH-MV2wc 21 Dec cleared: v6euXX2omz4 Public 19 Dec 11:30:32Z 1,221v; McBNig_XScA 48h34m mature 1,250 API / 1.2k Studio views, 472 engaged, 37.0% stayed >= 32.5%). Wait until 2026-12-23T12:00Z (48h maturity of yDwDH-MV2wc from 21 Dec 11:30Z and post-air of NVkx7oR-t_o at 23 Dec 11:30Z) before pre-air Rule 35 Check #4 (noting fZRMJoSjkhs already aired 14 Dec, 2BiLhdzZxIg now holds 25 Dec, and Titan Q-6vXGaL5TA holds 28 Dec); zero writes performed"
+        },
+        {
+          "at": "2026-12-20T12:05Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-23T12:00:00Z"
         }
       ],
       "remaining_action": "At 2026-12-23T12:00Z run Check #4: verify NVkx7oR-t_o (23 Dec) Public, live 25 Dec/28 Dec schedule (2BiLhdzZxIg / Q-6vXGaL5TA), and yDwDH-MV2wc (21 Dec) 48h stayed-to-watch",
@@ -447649,6 +447659,12 @@
           "Check 6 Uranus 6 Jan"
         ],
         "note": "Check #3 PASS (2026-12-20T12:04Z): v6euXX2omz4 Public (2026-12-19T11:30:32Z, 1,221v), McBNig_XScA mature 48h34m (1.2k St"
+      },
+      "hold": {
+        "type": "date",
+        "condition": "Check #3 PASS (yDwDH-MV2wc 21 Dec cleared: v6euXX2omz4 Public 19 Dec 11:30:32Z 1,221v; McBNig_XScA 48h34m mature 1,250 API / 1.2k Studio views, 472 engaged, 37.0% stayed >= 32.5%). Wait until 2026-12-23T12:00Z (48h maturity of yDwDH-MV2wc from 21 Dec 11:30Z and post-air of NVkx7oR-t_o at 23 Dec 11:30Z) before pre-air Rule 35 Check #4 (noting fZRMJoSjkhs already aired 14 Dec, 2BiLhdzZxIg now holds 25 Dec, and Titan Q-6vXGaL5TA holds 28 Dec); zero writes performed",
+        "check_at": "2026-12-23T12:00:00Z",
+        "release": "auto"
       }
     },
     {
