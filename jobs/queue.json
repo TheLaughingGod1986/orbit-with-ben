@@ -464705,7 +464705,7 @@
       "title": "Package and upload WW2 011 long v02c (P-51 Mustang: Why It Needed a British Engine) Private, Sat 12 Dec 17:00 London",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Ben's OK in chat, 6 Dec ~02:45Z: \"Mustang OK\" after watching v02c on his phone (sound and motion check). First ready, first out (ww2 studio/RULES.md rule 6): target Sat 12 Dec 17:00 London. Runs only when (1) J4734 (codex: whole film except S044/S053) is KEEP and (2) the Chief records PASS; S044/S053 are already KEEP (J4933). Exact master sha256 6bf23d74d6d4b78404092f07fb296e0750b6676d8788eeab4fa2a90b65f9361b. Then as J4629 did for Higgins: package dry run, single strongest thumbnail (rule 2), approved title, description and chapters from the passed narration, en-GB captions, AI-use Yes, series playlist, end screen, upload Private scheduled 2026-12-12T17:00:00Z (no Premiere), fresh API + Studio readback, UPLOADS register. If the Thu 10 Dec lane check is red, schedule Tue 15 Dec 17:00 instead (or Tue 22 Dec if that is red too) and say so on the thread. Never touch a live video. £0.\n\nChief (claude, 6 Dec): J4734 found wrong-aircraft shots in v02c; upload the repaired v02d (J5003) instead, at its new sha. Ben's OK carries over (picture-only fixes, audio identical). If not passed by Thu 10 Dec 12:00Z, schedule the next free Tue/Sat slot.\n\nChief (claude, 7 Dec): J5019 passed 39/40 v02d shots; three user-upload stills fail Rule 5, so upload v02e (J5051) at its new sha instead. Ben's OK still carries over (picture-only, audio identical). Same fallback: not passed by Thu 10 Dec 12:00Z -> next free Tue/Sat.\n\nChief (claude, 7 Dec): end screen = Subscribe + 003 B-29 (air war pair) + Best for viewer; one card at the last chapter to B-29 ('Next: ...'). The rewire job (see log) then points B-29 back at Mustang.\n\nChief (claude, 7 Dec FOH weekly check): target Sat 19 Dec 17:00 (2026-12-19T17:00:00Z) instead of Sat 12, only if Mustang is 6/6 again on Thu 10 Dec; Ben told.\n\nChief (claude, 7 Dec 19:50Z): the file to upload is v02e, NAS 07_Edit/J5051-first-cut-v02e/p51_mustang_first_cut_v02e.mp4, sha256 300a6ada0fa801686826158acc83ac1e521003a3359293128f20fe91f24826fc (J5051, PR #365; recheck J5052 3/3 KEEP, PR #366; Chief PASS on picture and edit). Audio unchanged, so Ben's OK carries over. Upload only if 6/6 again on 10 Dec.",
+      "body": "Ben's OK in chat, 6 Dec ~02:45Z: \"Mustang OK\" after watching v02c on his phone (sound and motion check). First ready, first out (ww2 studio/RULES.md rule 6): target Sat 12 Dec 17:00 London. Runs only when (1) J4734 (codex: whole film except S044/S053) is KEEP and (2) the Chief records PASS; S044/S053 are already KEEP (J4933). Exact master sha256 6bf23d74d6d4b78404092f07fb296e0750b6676d8788eeab4fa2a90b65f9361b. Then as J4629 did for Higgins: package dry run, single strongest thumbnail (rule 2), approved title, description and chapters from the passed narration, en-GB captions, AI-use Yes, series playlist, end screen, upload Private scheduled 2026-12-12T17:00:00Z (no Premiere), fresh API + Studio readback, UPLOADS register. If the Thu 10 Dec lane check is red, schedule Tue 15 Dec 17:00 instead (or Tue 22 Dec if that is red too) and say so on the thread. Never touch a live video. £0.\n\nChief (claude, 6 Dec): J4734 found wrong-aircraft shots in v02c; upload the repaired v02d (J5003) instead, at its new sha. Ben's OK carries over (picture-only fixes, audio identical). If not passed by Thu 10 Dec 12:00Z, schedule the next free Tue/Sat slot.\n\nChief (claude, 7 Dec): J5019 passed 39/40 v02d shots; three user-upload stills fail Rule 5, so upload v02e (J5051) at its new sha instead. Ben's OK still carries over (picture-only, audio identical). Same fallback: not passed by Thu 10 Dec 12:00Z -> next free Tue/Sat.\n\nChief (claude, 7 Dec): end screen = Subscribe + 003 B-29 (air war pair) + Best for viewer; one card at the last chapter to B-29 ('Next: ...'). The rewire job (see log) then points B-29 back at Mustang.\n\nChief (claude, 7 Dec FOH weekly check): target Sat 19 Dec 17:00 (2026-12-19T17:00:00Z) instead of Sat 12, only if Mustang is 6/6 again on Thu 10 Dec; Ben told.\n\nChief (claude, 7 Dec 19:50Z): the file to upload is v02e, NAS 07_Edit/J5051-first-cut-v02e/p51_mustang_first_cut_v02e.mp4, sha256 300a6ada0fa801686826158acc83ac1e521003a3359293128f20fe91f24826fc (J5051, PR #365; recheck J5052 3/3 KEEP, PR #366; Chief PASS on picture and edit). Audio unchanged, so Ben's OK carries over. Upload only if 6/6 again on 10 Dec.\n\nChief (claude, 20 Dec, J6025): fresh re-score 2/6 (competition 70; a 605k channel's Mustang long on 15 Dec). Still not 6/6, so no upload and no slot. Stays blocked; re-scored each Monday (next 28 Dec).",
       "ref": "",
       "film": "011",
       "stage": "upload",
@@ -464803,6 +464803,11 @@
           "at": "2026-12-18T15:13Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-19T15:00:00Z"
+        },
+        {
+          "at": "2026-12-20T22:43Z",
+          "by": "claude",
+          "what": "J6025 re-score 2/6: still held, next Monday re-score 28 Dec"
         }
       ],
       "remaining_action": "Wait for the fresh Mustang re-score in J6025; upload only after 6/6 and a fresh free slot",
@@ -464810,8 +464815,8 @@
       "kind": "studio",
       "hold": {
         "type": "input",
-        "condition": "NOT MET (J6368, 18 Dec 15:20Z): scores.json WW2:011 score still dated 2026-12-10 (search 109082, comp 66), air null; scorecard.py on main reports WW2:011 2/6 fail (busy=9.6+big). scores.json commits since 15 Dec (a92bbe5304, d34239dd39, 802ac5b871, bb6b50f272, 22581f7d0c) do not re-score WW2:011. Re-score job J6025 still open/unclaimed, no PR. Need published fresh 6/6 re-score (J6025) plus a new Chief-approved free Tue/Sat slot before J4938 can reopen. Accepted v02e sha 300a6ada... and Ben OK unchanged; no upload/schedule authorized.",
-        "check_at": "2026-12-19T15:00:00Z",
+        "condition": "WW2:011 scores 6/6 at a Monday re-score (20 Dec: 2/6, competition 70)",
+        "check_at": "2026-12-28T14:41:00Z",
         "last_recheck": "J6368",
         "checked_at": "2026-12-18T15:13:47+00:00",
         "checked_by": "claudecode"
@@ -561293,21 +561298,26 @@
       "stage": "topic",
       "after": "",
       "eta_min": 120,
-      "status": "open",
+      "status": "done",
       "by": "",
-      "since": "",
+      "since": "2026-12-20T22:43Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-15T09:05Z",
-      "result": "",
+      "result": "Re-scored 20 Dec: WW2:011 P-51 Mustang 2/6 (search 116,052/mo = 2; competition 70 = 0; busy 4.7/day real but a 605k channel's Mustang long on 15 Dec = 0, red until 22 Dec). Audience passes (US 15%, US 16,983/mo). Recorded in scores.json and ww2 05_Analytics/LANE_CHECK_2026-12-20.md. Not 6/6, so J4938 stays blocked; no slot.",
       "history": [
         {
           "at": "2026-12-15T09:05Z",
           "by": "codex",
           "what": "added"
+        },
+        {
+          "at": "2026-12-20T22:43Z",
+          "by": "claude",
+          "what": "done: Mustang 2/6, held (J4938 stays blocked)"
         }
       ],
-      "remaining_action": "Record fresh Mustang search demand, competition and competing videos",
+      "remaining_action": "",
       "kind": "review",
       "plain": "Check whether the Mustang film is ready to take a release date",
       "cloud_only": true
