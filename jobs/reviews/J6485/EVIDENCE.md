@@ -7,6 +7,15 @@ Gemini covering (specialist worker; Codex is Chief for Field Order History). Rea
 - Strict dated Pacific period: `2026-12-12` through `2026-12-18` inclusive (`time_period=1797062400000,1797667200000`; Studio displayed `12 – 18 Dec 2026 Custom`), matching the 20 Dec `detail.json` (`through: 2026-12-18`, `takenAt: 2026-12-20T06:40:35.591Z`) `7d` window.
 - Fresh reads captured `2026-12-20T06:45:19Z`–`06:46:25Z` (superseding the earlier 19 Dec `J5226` read that lacked audience/Test & Compare fields and waited on the 20 Dec `detail.json` snapshot).
 
+## Sanitization (J6491, Chief FIX on PR #2156)
+- The three raw Studio page-text exports (`studio_traffic_source_12-18.txt`, `studio_audience_date_12-18.txt`, `studio_search_terms_12-18.txt`) are removed from this merge: the brief forbids persisting raw browser responses. They remain in the PR branch's earlier commit `b4057833`; history was not rewritten.
+- Replaced by `studio_summary_12-18.json`: an allowlisted summary holding only the dated table values (period, channel and video IDs, per-source and per-day metrics, search terms) and each table's collection timestamp. No page chrome, URLs, account names or other page text.
+
+## Source discrepancy (unresolved)
+- **API** `detail.json` (12–18 Dec PT): **23 views, 2.75 watch hours**.
+- **Studio** Advanced mode (12–18 Dec PT): **45 views, 7.4 watch hours**.
+- The two sources disagree over the same dated window. This is **unresolved**: no cause is inferred, the figures are not blended or averaged, and each source's numbers below are reported only under its own label.
+
 ## Traffic Source (Studio Advanced Mode, `12–18 Dec 2026` PT, read `06:45:19Z`)
 | Source | Impressions | CTR | Studio Views | Studio Watch Hours | Studio AVD | Studio Avg % |
 |---|---:|---:|---:|---:|---:|---:|
@@ -32,4 +41,6 @@ Gemini covering (specialist worker; Codex is Chief for Field Order History). Rea
 ## Triggers & Recommendations (No Packaging Changes Made Here)
 - **Playbook / automated `triggers()`:** `impressions` (`453`) is under the `1,000`-impressions threshold and API `averageViewPercentage` (`38.89%`) exceeds `25%` (with `0:30` retention at `66.67%`, above `60%`), so automated `READS.md` flags are clear.
 - **Rule 8 (`2.0%` CTR bar at 48 h / 7 d):** Stranger CTR across the 7-day window was **`1.1%`** on `453` impressions (`1.2%` Suggested on `332` impr, `1.5%` Search on `66`, `0.0%` Browse on `53`), below Rule 8's `2.0%` bar — while strangers who clicked from Suggested stayed for **`14:18` (`60.5%`)** on Studio and `38.89%` overall on API.
-- **Recommendation:** Thumbnail first (then title if needed). Note that post-window **`J6348`** already executed the single-thumbnail swap `A -> C` (`TR 1090` wartime colour `NO GUNS`) + `DESCRIPTION_v04.txt` on `19 Dec 08:09Z` (leaving the title intact until the `24 Dec` Breakout readout `J5436`), and **`J6402`** (`21 Dec 17:10Z`) is already queued to measure the clean post-swap `19–20 Dec PT` CTR. Do not change packaging again before `J6402` and `J5436`; feed these 7d figures into `J6486` (7d rules review).
+- **Reading:** the `453` impressions / `1.1%` CTR is the **pre-change control** for Design A (the whole 12–18 Dec window predates the swap). It is not evidence to change the current thumbnail. Post-window, **`J6348`** already swapped the single thumbnail `A -> C` (`TR 1090` wartime colour `NO GUNS`) + `DESCRIPTION_v04.txt` on `19 Dec 08:09Z` (00:09 PST), leaving the title intact until the `24 Dec` Breakout readout `J5436`.
+- **`J6402`** (`21 Dec 17:10Z`) is the scheduled post-change read. Its `19 Dec` Pacific day contains **nine pre-change minutes** (00:00–00:09 PST) and must be labelled as such, not called entirely post-change.
+- No packaging change is recommended or authorized by this read. Do not change packaging before `J6402` and `J5436`; `J6486` (7d rules review) waits on J6485 approval.

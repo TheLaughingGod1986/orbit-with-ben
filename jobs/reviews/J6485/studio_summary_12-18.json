@@ -1,0 +1,48 @@
+{
+  "note": "Sanitized allowlisted summary of three Studio Advanced-mode tables (J6491, replacing raw page-text exports). Studio-reported figures only; API detail.json figures are a separate source and are not merged here.",
+  "source": "YouTube Studio Advanced mode (video analytics)",
+  "channelId": "UCu94mInMFosxu3W0H6jlI6Q",
+  "videoId": "9YeKm3e2xto",
+  "period": {"startDate": "2026-12-12", "endDate": "2026-12-18", "timezone": "America/Los_Angeles", "studioLabel": "12 - 18 Dec 2026 Custom"},
+  "tables": {
+    "trafficSource": {
+      "readAt": "2026-12-20T06:45:19Z",
+      "columns": ["impressions", "ctrPercent", "views", "viewsSharePercent", "watchHours", "watchHoursSharePercent", "avgViewDuration", "avgPercentViewed"],
+      "rows": {
+        "total": [453, 1.1, 45, null, 7.4, null, "11:54", 50.3],
+        "suggestedVideos": [332, 1.2, 31, 68.9, 7.2, 97.5, "14:18", 60.5],
+        "youtubeSearch": [66, 1.5, 7, 15.6, 0.0, 0.1, "0:07", 0.5],
+        "browseFeatures": [53, 0, 2, 4.4, 0.0, 0.0, null, null],
+        "channelPages": [2, 0, null, null, null, null, null, null],
+        "directOrUnknown": [null, null, 5, 11.1, 0.2, 2.4, "2:10", 9.2]
+      },
+      "nullMeans": "Studio showed a dash or no value; not zero."
+    },
+    "audienceByDate": {
+      "readAt": "2026-12-20T06:45:27Z",
+      "columns": ["views", "viewsSharePercent", "returningViewers", "newViewers"],
+      "rows": {
+        "total": [45, null, 0, null],
+        "2026-12-12": [7, 15.6, 0, null],
+        "2026-12-13": [3, 6.7, 0, null],
+        "2026-12-14": [1, 2.2, null, null],
+        "2026-12-15": [null, null, null, null],
+        "2026-12-16": [4, 8.9, 0, null],
+        "2026-12-17": [8, 17.8, 0, null],
+        "2026-12-18": [22, 48.9, null, null]
+      },
+      "nullMeans": "Studio showed a dash or no row; not zero. 15 Dec had no row in the table."
+    },
+    "searchTerms": {
+      "readAt": "2026-12-20T06:46:25Z",
+      "columns": ["views", "viewsSharePercent", "watchHours", "watchHoursSharePercent"],
+      "rows": {
+        "total": [7, null, 0.0, null],
+        "carpenters reaction": [1, 14.3, 0.0, 4.3],
+        "cl 415": [1, 14.3, 0.0, 10.3],
+        "the carpenters reaction": [1, 14.3, 0.0, 8.2]
+      },
+      "nullMeans": "Not shown. 4 of 7 search views are not itemized."
+    }
+  }
+}
