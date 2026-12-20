@@ -1,5 +1,5 @@
 {
-  "next_id": 6484,
+  "next_id": 6485,
   "jobs": [
     {
       "id": "J0001",
@@ -552487,6 +552487,11 @@
           "at": "2026-12-18T06:20Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-19T06:20:00Z"
+        },
+        {
+          "at": "2026-12-20T06:21Z",
+          "by": "relay",
+          "what": "condition verification queued: J6484"
         }
       ],
       "remaining_action": "Await the independently accepted replacement surgery announcement image from the revised guide",
@@ -552513,10 +552518,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (J6339, 18 Dec 06:25Z): no replacement P3:08b start still is independently accepted. Since J6245: J6162 (codex Chief FIX, HOS #1160 merged 16 Dec 16:57Z) and J6163 (codex correction) are done, but successor prep J6160 is still blocked and HOS #1159 is still a draft; J6115/J6116/J6117 cancelled; no Chief-commissioned successor Create job exists in the queue, so no Create, review or acceptance has run. Release needs: a Chief-commissioned successor Create, its independent review and separate Chief acceptance. J5924 v01 (HOS #1098) stays blocked; all generation gates and Ben-watch holds intact.",
-        "check_at": "2026-12-19T06:20:00Z",
+        "check_at": "2026-12-20T07:21:14+00:00",
         "last_recheck": "J6339",
         "checked_at": "2026-12-18T06:20:27+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6484"
       }
     },
     {
@@ -598770,6 +598776,37 @@
           "Close J6483 and report"
         ]
       }
+    },
+    {
+      "id": "J6484",
+      "title": "Verify condition for J5924",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5924: NOT MET (J6339, 18 Dec 06:25Z): no replacement P3:08b start still is independently accepted. Since J6245: J6162 (codex Chief FIX, HOS #1160 merged 16 Dec 16:57Z) and J6163 (codex correction) are done, but successor prep J6160 is still blocked and HOS #1159 is still a draft; J6115/J6116/J6117 cancelled; no Chief-commissioned successor Create job exists in the queue, so no Create, review or acceptance has run. Release needs: a Chief-commissioned successor Create, its independent review and separate Chief acceptance. J5924 v01 (HOS #1098) stays blocked; all generation gates and Ben-watch holds intact.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5924 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-20T06:21Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T06:21Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await the independently accepted replacement surgery announcement image from the revised guide",
+      "kind": "review",
+      "recheck_of": "J5924",
+      "due": "2026-12-20T07:21:14+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
