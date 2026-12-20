@@ -597198,20 +597198,34 @@
           "at": "2026-12-20T00:48Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-20T00:49Z",
+          "by": "claudecode",
+          "what": "step 0 of 6 done"
         }
       ],
-      "remaining_action": "Write the upload package, pick a free slot and stage the passed auroras Short for Ben's watch",
+      "remaining_action": "Verifying master sha and reading prior 031 Short packages",
       "due": "2026-12-21T18:00:00Z",
       "kind": "listing",
       "plain": "Getting the northern lights Short ready for Ben to watch: listing text, a free slot, and a copy on the watch page",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-20T00:48Z",
+        "of": 6,
+        "at": "2026-12-20T00:49Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify master sha",
+          "Read live slots",
+          "Write package text",
+          "Lint + PR",
+          "Stage watch copy + awaits",
+          "Report"
+        ]
+      },
+      "taskKeys": [
+        "OWB:031"
+      ]
     },
     {
       "id": "J6468",
