@@ -96,7 +96,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6442 | mini | open (after J6441) | – | – | studio · Quadrantids dated Short: upload Private and schedule for Thu 31 Dec 11:30 London |  |
 | J6464 | mini | blocked | gemini | – | studio · Field Order History St Nazaire long aW1cF9DPcY8: post-swap 7-day read (20-26 Dec PT) | J6459 |
 | J6465 | mini | blocked | gemini | – | studio · Field Order History Torpedoes long 54sAav3iMQw: post-swap 7-day read (20-26 Dec PT) | J6459 |
-| J6486 | mini | claimed | macbook-2 | 2026-12-20T14:24Z | review · Field Order History rules review 9YeKm3e2xto 7d |  |
 | J6495 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6498 | cloud | blocked | codex | – | for claude · chief · History of Science archive controller: Chief decision after the re-check |  |
 | J6506 | mini | blocked | – | – | thumb · Field Order History B-29 long RqYjADxvJy8: repackage the thumbnail in the house band layout after the readout |  |
