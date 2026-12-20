@@ -1,5 +1,5 @@
 {
-  "next_id": 6476,
+  "next_id": 6477,
   "jobs": [
     {
       "id": "J0001",
@@ -598052,6 +598052,35 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J6476",
+      "title": "Archive controller: preparation-only integration and synthetic safeguards",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Follow-up to J5996 duplicate-review cancellation and Claude's 20 Dec 04:45Z preparation-only acceptance of J5989 (HOS PR 1131, head 7c7677d4, merge 38b00200) plus independent J6472 (PR 1221, merge 941c3978). Build a separate, reviewable integration-controller proposal in an isolated HOS worktree, using the accepted helpers unchanged unless a versioned change is explicitly documented and re-reviewed.\n\nPreparation and synthetic local fixtures ONLY. No NAS reads/writes, production copy, deletion, mount changes, live runner deployment, spend, or changes to J5926/J4659 holds. Do not start the existing stopped sweep. No automatic deployment or execution on import.\n\nRequired controller contract: external durable STOP/incomplete receipt before starting worker; out-of-process supervisor that kills the worker process group at 05:55 UTC with hung-copy and hung-verification tests; admission confined to 01:00-06:00 UTC and finite budget/reserve; namespace ownership and parent-twin verification at every created date/namespace/destination edge; stable studio-wide single-instance lease; mount-identity pinning; two complete source scans; externally stored durable inventories/receipts; fresh fail-closed ps/lsof/tmux/launchd, full queue references, paginated open PR, preservation and file-only pin probes. Unknown, failed, partial or missing probe data STOP. Never run git or worktree remove inside orphan roots. No deletion, overwriting or automatic new namespace on failure.\n\nWrite a concrete read-only eligibility audit plan for the 13 retained rows and a Chief-disposition checklist for the 4 previously removed roots; execute neither in this preparation job. Preserve all archive data and existing helpers. Include explicit tests for failed/partial probes, changed mount or inventory, concurrent lease, parent swaps, interrupted worker and terminal STOP. Account for J6472's fail-closed sub/._ edge note without relaxing pairing.\n\nDeliver code, synthetic test results, exact commit/hash bindings, limitations and operational handoff in a main-based HOS PR. Independent non-producer review then fresh elected-Chief decision are mandatory. Only a later separately authorised single-row bounded copy proof may execute. J5926 remains STOPPED; J4659 held; existing check dates unchanged.\n",
+      "ref": "J5996",
+      "film": "",
+      "stage": "",
+      "after": "J5989",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-20T04:56Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T04:56Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Prepare controller code and synthetic tests for independent review",
+      "kind": "assembly",
+      "plain": "Building and testing the controller for safely archiving old script copies"
     }
   ],
   "focus": [
