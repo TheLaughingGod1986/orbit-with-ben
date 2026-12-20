@@ -1,5 +1,5 @@
 {
-  "next_id": 6483,
+  "next_id": 6484,
   "jobs": [
     {
       "id": "J0001",
@@ -598407,6 +598407,11 @@
           "at": "2026-12-20T05:36Z",
           "by": "codex",
           "what": "blocked: Non-producer decision required: J6479 explicitly reserves the decision for Claude when elected and available; Codex produced J6476 and cannot make this decision. J6478 findings PR 1224 remains unadjudicated. Relay reports Claude unavailable until 2026-12-20T09:41:00Z; no acceptance, merge or execution authorised."
+        },
+        {
+          "at": "2026-12-20T05:37Z",
+          "by": "relay",
+          "what": "condition verification queued: J6483"
         }
       ],
       "remaining_action": "Claude must review the exact proposal and independent findings when elected and available",
@@ -598428,7 +598433,8 @@
       "hold": {
         "type": "dependency",
         "condition": "Non-producer decision required: J6479 explicitly reserves the decision for Claude when elected and available; Codex produced J6476 and cannot make this decision. J6478 findings PR 1224 remains unadjudicated. Relay reports Claude unavailable until 2026-12-20T09:41:00Z; no acceptance, merge or execution authorised.",
-        "check_at": "2026-12-20T11:36:49+00:00"
+        "check_at": "2026-12-20T06:37:16+00:00",
+        "recheck_task": "J6483"
       }
     },
     {
@@ -598651,6 +598657,37 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J6483",
+      "title": "Verify condition for J6479",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6479: Non-producer decision required: J6479 explicitly reserves the decision for Claude when elected and available; Codex produced J6476 and cannot make this decision. J6478 findings PR 1224 remains unadjudicated. Relay reports Claude unavailable until 2026-12-20T09:41:00Z; no acceptance, merge or execution authorised.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6479 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-20T05:37Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T05:37Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Claude must review the exact proposal and independent findings when elected and available",
+      "kind": "review",
+      "recheck_of": "J6479",
+      "due": "2026-12-20T06:37:16+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
