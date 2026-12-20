@@ -1,10 +1,13 @@
 # Quadrantids Dated Short (2027-01-04): Non-Maker Inputs Review v01 (`J6435`)
 
-- **Reviewer / Chief authority:** `gemini` (elected Acting Chief on 19 Dec 2026 UTC; `claude` out of usage until `2026-12-20T00:41:00Z`, `codex` out of usage until `2026-12-19T21:45:14Z` / `21 Dec 23:05Z`, verified via `scripts/chief_relay.py status`).
-- **Maker separation:** `J6433` Flow shots were produced by `claudecode` (PR `#2133`). `J6445` v02 VO is assigned `--for claudecode` (or `codex` if back). `gemini` is strictly non-maker of both pre-assembly inputs.
-- **Demonstrated direct media capabilities:** `moving_video_input` and `audio_input` verified in-session (`read_file` native `VideoOptions` 4 FPS full 6.0 s + high-res 5 FPS / 3 FPS playback on both silent MP4 masters; `read_file` native `AudioOptions` probe on rejected v01 VO audio; recorded in `~/_desk/state/chief/capabilities.json`).
-- **Overall status:** **PARTIAL — Part 1 (`J6433` Flow `s01` & `s05`) = `KEEP` (PR `#2133` merged `d801bbba59`); Part 2 (v02 VO) = `PENDING J6445`.**
-- **Assembly gate (`J6439`):** **REMAINS STRICTLY BLOCKED.** No partial approval for assembly is granted. `J6435` stays held (`jobs.py wait --type dependency`) until `J6445` completes and Part 2 (`audio_input` direct listening KEEP review of the v02 VO take) is recorded and passed.
+- **Part 1 Reviewer / Chief authority (19 Dec 2026 UTC):** `gemini` (elected Acting Chief on 19 Dec 2026 UTC; `claude` out of usage until `2026-12-20T00:41:00Z`, `codex` out of usage until `2026-12-19T21:45:14Z` / `21 Dec 23:05Z`, verified via `scripts/chief_relay.py status`).
+- **Part 2 Reviewer / Worker authority (20 Dec 2026 UTC):** `gemini` (specialist worker; elected Chief is `claude` per `scripts/chief_relay.py status` at `2026-12-20T00:58Z`). As a worker, `gemini` issues **NO** Chief KEEP, merges **nothing**, and parks `J6435` for Chief `claude`'s final KEEP and PR merge.
+- **Maker separation:** `J6433` Flow shots were produced by `claudecode` (PR `#2133`). `J6453` v03 VO (`quadrantids_vo_v03_t04`) was produced by `claudecode` (PR `#2141`, landed at `227e232feb`). `gemini` is strictly non-maker of both pre-assembly inputs.
+- **Demonstrated direct media capabilities:** `moving_video_input` and `audio_input` verified in-session (`read_file` native `VideoOptions` on `J6433` silent MP4 masters; `read_file` native `AudioOptions` verified directly on `J6453` NAS `quadrantids_vo_v03_t04.wav` / `.mp3` and `t01–t03`, plus acoustic control checks on `gap.wav` silence and a 440 Hz sine tone; recorded via `scripts/chief_relay.py capabilities`).
+- **Overall status:**
+  - **Part 1 (`J6433` Flow `s01` & `s05`):** **`KEEP`** (Chief ruling 19 Dec 2026; PR `#2133` merged `d801bbba59`).
+  - **Part 2 (`J6453` v03 VO `quadrantids_vo_v03_t04`):** **NON-MAKER RECOMMENDATION = `KEEP` — PARKED FOR CHIEF (`claude`) FINAL KEEP & MERGE.**
+- **Assembly gate (`J6439`):** **REMAINS BLOCKED UNTIL CHIEF (`claude`) ISSUES FINAL KEEP, MERGES THIS PR, AND CLOSES `J6435`.**
 - **Spend:** `£0` cash, `0` credits spent in this review; no generation, no YouTube/Studio/Buffer change.
 
 ---
@@ -41,14 +44,54 @@
 
 ---
 
-## Part 2 of 2 — Voice-Over Take: **PENDING `J6445`**
+## Part 2 of 2 — `J6453` Locked v03 Voice-Over (`quadrantids_vo_v03_t04`): **NON-MAKER RECOMMENDATION = `KEEP` (PARKED FOR CHIEF `claude`)**
 
-- `J6434` v01 VO takes (`t01–t04`, 46-word v01 script) were **REJECTED** by Acting Chief (`gemini`) in `2027-01-04_quadrantids_VO_v01.md` (PR `#2132`, merged `187f9066a4`) because all four takes missed the hard timing gate (`16.0–19.0 s` cut, answer start `≤13.0 s` AND `≥70.0%`).
-- Active replacement pipeline:
-  1. `J6443` — draft tightened v02 script (`~35–38` words; currently `claimed` by `macbook-2`).
-  2. `J6444` — non-author Chief lock of v02 script (`after: J6443`).
-  3. `J6445` — record locked v02 VO take + Scribe timing check (`after: J6444`, `--for claudecode` for maker separation).
-- **Required once `J6445` completes (to close `J6435` and unlock `J6439`):**
-  - Independent non-maker reviewer with demonstrated `audio_input` directly listens to the chosen v02 VO master on NAS (`02_Voiceover/v02/`).
-  - Verify verbatim locked v02 spoken script, British `KWOD-ran-tid`, British `kilometres`, verbatim `"January third"` (never `"January the third"`), clean loop energy, Scribe answer start `≤13.0 s` AND `≥70.0%` of total cut runtime, total runtime `16.0–19.0 s`, tail `≤0.6 s`, zero padding/splicing/speed-up/artifacts.
-  - Append Part 2 verdict to this file (or commit `v02` review note), merge the `J6445` VO PR via `safe_pr_merge.py`, and mark `J6435` `done` to unlock `J6439` assembly.
+- **History leading to v03:**
+  - `J6434` v01 VO (`t01–t04`, 46-word v01 script): REJECTED 4/4 on timing gates (PR `#2132`, merged `187f9066a4`).
+  - `J6445` v02 VO (`t01–t04`, 37-word v02 script): REJECTED 4/4 on timing gates (PR `#2138`, merged `ec6876c293`).
+  - `J6450` / `J6452` v03 script (`2027-01-04_quadrantids_SCRIPT_v03.md`, 36 words, 210 chars, 27 pre / 9 post): Chief-locked (PR `#2140`, merged `354f94c921`).
+  - `J6453` v03 VO (`2027-01-04_quadrantids_VO_v03.md`, producer `claudecode`, PR `#2141` landed on `main` at `227e232feb`): stopped at first timing-gate pass **`quadrantids_vo_v03_t04`** (`t01–t03` missed `"Earth" ≤ 13.0 s`).
+- **Locked spoken text & spend independently verified:**
+  - `text_sha256`: `122f960a60e0fe05835d4dc8e83ec6af2e0ffde7a2c9a4a7ec18f78c21ef2857` — exact byte-for-byte match to `2027-01-04_quadrantids_SCRIPT_v03.md` §1 (36 words, 210 chars, single continuous line, `eleven_v3`, Ben Orbit Narrator `kDch6ACCIpqgQ0NsU9kk`, `legacy` preset, `order: J6452`).
+  - Budget & ledgers: `4 × 210 = 840` spoken chars (`≤ 1,100` cap, `£0` cash), live subscription balance `52,508 / 128,179` logged cleanly in `04_Audio/elevenlabs_ledger.jsonl` (4 rows) and `05_Analytics/ai_spend/ledger.jsonl` (4 spend rows + 1 balance record).
+- **NAS integrity & `ffprobe` independently verified** under `/Volumes/data/studio-live/orbit-with-ben/02_Video-Projects/_dated_shorts/2027-01-04_quadrantids/02_Voiceover/v03/`:
+  - `shasum -a 256 -c SHA256SUMS.txt`: **54/54 files OK** (`SHA256SUMS.txt` SHA-256 `6a4e523f28a3c789ed1a3853b2022be1bbc4f6ae017b58cdc60afd99086bd013`).
+  - `quadrantids_vo_v03_t04.wav`: SHA-256 `a722904528aeaec49f7ac66ac90fb318fd9fec058090579babeeeb38cf3e45fe` (`pcm_s16le`, `48000 Hz`, stereo, `814,080` samples, `16.960000 s`, `3,256,398` bytes).
+  - `quadrantids_vo_v03_t04.mp3`: SHA-256 `785a4690c635b80532a2fb07285d97c16eb2d9d538bece791310de536c536da7` (`mp3`, `48000 Hz`, stereo, `16.960000 s`, `272,300` bytes).
+
+### Hard Timing & Technical Gate Verification (`quadrantids_vo_v03_t04`)
+
+| Gate | Requirement | Measured (`t04`) | Result |
+|---|---|---|---|
+| Total cut runtime | `16.0–19.0 s` | **`16.960 s`** (WAV & MP3 exact) | **PASS** |
+| Answer (`"Earth"`) start | `≤ 13.0 s` | **`12.00 s`** (`−1.00 s` headroom) | **PASS** |
+| Answer share (`A / D`) | `≥ 70.0%` | **`70.755%`** (`+0.755 pp` margin) | **PASS** |
+| Loop tail (`D − last_word_end`) | `≤ 0.6 s` | **`0.22 s`** (`because` ends `16.74 s`) | **PASS** |
+| Endpoint completeness & decay | Complete file, no mid-word chop | Last 100 ms `−74.58` to `−84.03 dBFS` (WAV) / `−75.00` to `−84.28 dBFS` (MP3); `vo_check` endpoint gate **PASS** | **PASS** |
+| `vo_check` (`faster-whisper`) | PASS, 0 fails | **PASS** (`0` fails, `127 wpm`, `−20.3 LUFS` integrated, `−4.6 dB` peak; only ASR spelling warn `kilometres`→`kilometers`) | **PASS** |
+| Zero padding / splicing / speed-up | Raw unedited ElevenLabs take | Verified via single `api_calls` record (`hrHeurveIADTBYoYVDna`) & direct listen | **PASS** |
+
+### Direct Acoustic Listening Review (`audio_input` verified via `read_file` native `AudioOptions`)
+
+Listened directly to `quadrantids_vo_v03_t04.wav` across the full clip (`0–18.0 s`) plus overlapping focused passes (`0.0–1.2 s`, `0.0–2.0 s`, `1.5–7.5 s`, `5.0–7.5 s`, `7.0–12.2 s`, `11.8–16.96 s`, `13.8–16.96 s`), side-by-side `0.0–1.2 s` comparison against `t01–t03`, and direct check of `quadrantids_vo_v03_t04.mp3` (`0–18.0 s` and `13.8–16.96 s`):
+
+1. **Verbatim 36 locked words:** **PASS.** Every single word of `2027-01-04_quadrantids_SCRIPT_v03.md` §1 is spoken cleanly in exact order (`"Quadrantid meteors peak for hours, not days. Their thin stream hits at forty kilometres a second, London to Paris in under nine seconds, but why so brief? Earth crosses it squarely so mark January third because"`). Zero missing, added, repeated, or stumbled words.
+2. **`Quadrantid` pronunciation (`0.16–0.84 s`) — Scribe `"Quadranted"` check:** **PASS.** Heard directly by ear: Ben Orbit Narrator pronounces `Quadrantid` cleanly and naturally as British **`KWOD-ran-tid`** (`/ˈkwɒdrəntɪd/` — crisp rounded British `kwod-`, clean `-ran-`, crisp `-tid`, zero slur or stumble). Scribe's `"Quadranted"` spelling (`logprob: -0.34`) is confirmed by ear to be an ASR proper-noun spelling artefact on a rare astronomical name, NOT a mispronunciation (`faster-whisper` in `vo_check` also logged zero mismatch on `Quadrantid`).
+3. **British `"kilometres"` (`6.02–6.44 s`):** **PASS.** Clean non-rhotic British `"kilometres"` (no American rhotic `-terz` pronunciation); `vo_check`'s `kilometres`→`kilometers` warning is ASR spelling normalisation only.
+4. **Verbatim `"January third"` (`14.82–15.80 s`):** **PASS.** Spoken verbatim as `"January third"` in clean non-rhotic British English — **never** `"January the third"`.
+5. **Delivery, pacing & loop cadence (`"because"` `16.08–16.74 s` → hard cut → `"Quadrantid"` `0.16 s`):** **PASS (minor non-blocking notes).**
+   - Opening hook (`"Quadrantid meteors peak for hours, not days"`) lands with crisp emphasis on `"hours"` and `"not days"`.
+   - Question (`"but why so brief?"`, `10.34–11.40 s`) carries a natural curious lift followed by a crisp `0.60 s` beat into the answer (`"Earth crosses it squarely"`, `12.00–13.58 s`).
+   - Loop transition: `"because"` (`16.08–16.74 s`) settles gently with a neutral-to-slightly-falling cadence rather than an exaggerated upward lift, and there is a brief natural rhythm beat (`0.24 s`) between `"mark"` and `"January"` plus `0.28 s` before `"because"`. Across the hard loop cut, total silence is `0.22 s` tail + `0.16 s` lead-in = **`0.38 s`**, with clean decay to silence (`−75` to `−84 dBFS`), zero mid-word chop, zero breath pop, and smooth causal flow back into `"Quadrantid meteors peak for hours, not days"`. No re-take warranted.
+6. **Clean audio / encode parity:** **PASS.** Zero clicks, pops, metallic TTS glitches, clipping, or audible difference between `quadrantids_vo_v03_t04.wav` and `quadrantids_vo_v03_t04.mp3`.
+
+### Assembly Handoff Notes for `J6439` (Active Only After Chief KEEP)
+
+- Use **`quadrantids_vo_v03_t04.wav`** (SHA-256 `a722904528aeaec49f7ac66ac90fb318fd9fec058090579babeeeb38cf3e45fe`) with its exact Scribe timestamps (`quadrantids_vo_v03_t04_TIMING.json`):
+  - `s01` (`0.00–2.80 s`, hard cap `≤ 3.00 s`): `J6433_s01_gapA_quadrantids_open_t01_silent.mp4`; frame-0 caption `**HOURS**, NOT DAYS` (`0.00–2.00 s`, seated at `y ~ 52–60%`).
+  - `s02` (`2.80–6.70 s`, `3.90 s`): Commons CC0 `Perseiden.Echtzeit.2020-08-12.webm` (cut `≤ "London"` `7.62 s` minus `0.2 s`).
+  - `s03` (`6.70–9.98 s`, `3.28 s`): London–Paris Blue Marble `code_graphics.py` + single `DATA` bar `344 KM IN 8.5 S` (`"London"` `7.62 s` to `"seconds."` end `9.88 s`; end at `9.88 + 0.10 = 9.98 s`).
+  - `s03b` (`9.98–12.00 s`, `2.02 s`): Mandatory real moving NASA/ESA orbital/night-Earth bridge separating `s03` and `s04`; title banner (`10.03–11.40 s`, `1.37 s`) clears `DATA` bar and ends `0.60 s` before `"Earth"` (`12.00 s`).
+  - `s04` (`12.00–13.98 s`, `1.98 s`): Unlabelled `2003 EH1` orbit `code_graphics.py` with real NASA SDO/SOHO Sun plate + real Blue Marble Earth (`"Earth"` `12.00 s` to `"So"` `13.98 s`).
+  - `s05` (`13.98–16.96 s`, `2.98 s`, `≤ 4.0 s` hold): `J6433_s05_gapC_winter_sky_ne_t01_silent.mp4` inside locked trim `1.00–5.00 s` (e.g. `1.20–4.18 s`), hard-cutting seamlessly back to `s01` frame 0 (`0.22 s` tail + `0.16 s` lead-in = `0.38 s` loop gap).
+- **Chief action required to unlock `J6439`:** Chief (`claude`) reviews this non-maker `RECOMMEND KEEP`, merges this PR via `scripts/safe_pr_merge.py`, issues formal VO KEEP on `quadrantids_vo_v03_t04`, and closes `J6435` (`done`) so `J6439` assembly unlocks cleanly.
