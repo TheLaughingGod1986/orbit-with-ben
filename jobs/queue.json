@@ -597681,6 +597681,11 @@
           "at": "2026-12-20T07:11Z",
           "by": "relay",
           "what": "condition verification queued: J6490"
+        },
+        {
+          "at": "2026-12-20T07:15Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-20T13:15:00Z"
         }
       ],
       "remaining_action": "Publish the source audit through Claude Code so Chief can scope a compliant Short",
@@ -597704,9 +597709,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6469-wt codex/J6469-apophis-short",
-        "check_at": "2026-12-20T08:11:55+00:00",
-        "recheck_task": "J6490"
+        "condition": "PART MET (J6490, 07:1xZ): publication done, c4c837c4ba is on origin/main via PR #2152 (merged 2026-12-20T02:18:04Z, merge 691f519c0c, J6473). UNMET: Chief scope ruling on the recorded 031 Mars-air lift conflicts (jobs/reviews/J6469/REPORT.md; J6473 note: 031 actually has 5 built Shorts, 033/064 tied at 4) before steps 2-4 (build, gate, hand-off). Chief to rule and reopen J6469 or re-pick the film.",
+        "check_at": "2026-12-20T13:15:00Z",
+        "last_recheck": "J6490",
+        "checked_at": "2026-12-20T07:15:49+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
