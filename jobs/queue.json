@@ -599243,16 +599243,21 @@
           "at": "2026-12-20T07:18Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Verified CDP 9223 (OWB) and 9460 (HOS) live; 2026-12-20 snapshots present (25 OWB + 10 HOS longs, 111 OWB + 47 HOS Shorts)"
+        },
+        {
+          "at": "2026-12-20T07:20Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Read 25/25 OWB longs, 110/111 OWB Shorts, 10/10 HOS longs, 46/47 HOS Shorts via yta_web/join (range to 18 Dec PT); OWB McBNig_XScA entered range"
         }
       ],
-      "remaining_action": "Reading OWB (CDP 9223) and HOS (CDP 9460) lifetime Studio metrics via yta_web/join",
+      "remaining_action": "Running studio_reach.py morning --channel both",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-20T07:18Z",
+        "at": "2026-12-20T07:20Z",
         "by": "gemini",
         "plan": [
           "Check CDP sessions and reader scripts",
@@ -599261,7 +599266,7 @@
           "Rebuild analytics report and publish tracker",
           "Commit updated analytics and finish"
         ],
-        "note": "Verified CDP 9223 (OWB) and 9460 (HOS) live; 2026-12-20 snapshots present (25 OWB + 10 HOS longs, 111 OWB + 47 HOS Short"
+        "note": "Read 25/25 OWB longs, 110/111 OWB Shorts, 10/10 HOS longs, 46/47 HOS Shorts via yta_web/join (range to 18 Dec PT); OWB M"
       }
     },
     {
