@@ -597212,6 +597212,11 @@
           "at": "2026-12-20T00:51Z",
           "by": "claudecode",
           "what": "step 2 of 6 done: sha fa222f0c verified on NAS master; slot read of 236 uploads: first free Mon/Wed/Fri/Sat 11:30 after 12 Dec is Fri 25 Dec 11:30Z (J6384's blocked 033 Short also names 25 Dec but must move after its 27 Dec long)"
+        },
+        {
+          "at": "2026-12-20T00:53Z",
+          "by": "claudecode",
+          "what": "waits on Ben: Watch Magnetic Field Short 4 (global auroras, v05): sound, motion, the new S08 Earth-in-field shot, 40-400 generations graphic, and loop feel (by 2026-12-24 11:30 London)"
         }
       ],
       "remaining_action": "Writing the upload package text, then lint and PR",
@@ -597235,7 +597240,17 @@
       },
       "taskKeys": [
         "OWB:031"
-      ]
+      ],
+      "awaits_ben": {
+        "what": "Watch Magnetic Field Short 4 (global auroras, v05): sound, motion, the new S08 Earth-in-field shot, 40-400 generations graphic, and loop feel",
+        "file": "OWB UAT/031_short04_global_auroras_v05/031_short_global_auroras_v05.mp4",
+        "version": "v05",
+        "due": "2026-12-24T11:30Z",
+        "ifNot": "stays unscheduled; the 25 Dec slot moves to the next free one",
+        "title": "Watch Magnetic Field Short 4 (global auroras, v05): sound, motion, the new S08 Earth-in-field shot, 40-400 generations graphic, and loop feel",
+        "number": "031",
+        "type": "short"
+      }
     },
     {
       "id": "J6468",
