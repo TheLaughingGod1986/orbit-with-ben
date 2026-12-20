@@ -91,17 +91,15 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6390 | mini | blocked | codex | – | 013 thumbs · for codex · review · History of Science Darwin long: non-maker 168 px check of thumbnail A v02 and C v02 |  |
 | J6402 | mini | blocked | claudecode | – | studio · FOH 006 Mosquito (9YeKm3e2xto): Studio read of 19-20 Dec Pacific after the J6348 thumbnail + description fix (Rule 8 restart) |  |
 | J6407 | any | blocked | – | – | review · Field Order History Mosquito long 9YeKm3e2xto: re-read retention once the Suggested views are in, and propose a trim if the opening cliff holds |  |
-| J6441 | ben | open (after J6516) | – | – | review · Quadrantids dated Short: Ben UAT watch by Tue 29 Dec |  |
+| J6441 | ben | open (after J6531) | – | – | review · Quadrantids dated Short: Ben UAT watch by Tue 29 Dec |  |
 | J6442 | mini | open (after J6441) | – | – | studio · Quadrantids dated Short: upload Private and schedule for Thu 31 Dec 11:30 London |  |
 | J6464 | mini | blocked | gemini | – | studio · Field Order History St Nazaire long aW1cF9DPcY8: post-swap 7-day read (20-26 Dec PT) | J6459 |
 | J6465 | mini | blocked | gemini | – | studio · Field Order History Torpedoes long 54sAav3iMQw: post-swap 7-day read (20-26 Dec PT) | J6459 |
 | J6495 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6506 | mini | blocked | – | – | thumb · Field Order History B-29 long RqYjADxvJy8: repackage the thumbnail in the house band layout after the readout |  |
 | J6507 | mini | blocked | – | – | studio · Field Order History: check the four rising films' end screens for a TV audience, after the readout |  |
-| J6515 | mini | blocked | codex | – | assembly · Quadrantids dated Short: v02 polish (s04 Sun scale and grade, house encode) |  |
-| J6516 | mini | blocked | gemini | – | for gemini · qa · `gemini-argon` · Quadrantids dated Short: non-maker re-check of v02 |  |
-| J6518 | mini | blocked | codex | – | assembly · Validate PR 2169 for safe Chief merge |  |
 | J6521 | mini | blocked | codex | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
+| J6531 | mini | open | – | – | listing · Quadrantids dated Short: stage the kept v02 for Ben's watch |  |
 
 Recently finished:
 

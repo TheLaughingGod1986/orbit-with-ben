@@ -1,5 +1,5 @@
 {
-  "next_id": 6531,
+  "next_id": 6532,
   "jobs": [
     {
       "id": "J0001",
@@ -595882,7 +595882,7 @@
       "ref": "",
       "film": "",
       "stage": "",
-      "after": "J6516",
+      "after": "J6531",
       "eta_min": 60,
       "status": "open",
       "by": "",
@@ -595901,6 +595901,11 @@
           "at": "2026-12-20T14:44Z",
           "by": "claude",
           "what": "Now waits on the v02 re-check J6516 (J6440 ruled v02 polish)."
+        },
+        {
+          "at": "2026-12-20T19:43Z",
+          "by": "claude",
+          "what": "Waits on staging J6531 (v02 KEEP under J6516)."
         }
       ],
       "remaining_action": "Ben UAT watch of reviewed v01 Quadrantids Short cut (due Tue 29 Dec ahead of Thu 31 Dec 11:30 London slot)",
@@ -601958,13 +601963,13 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
-      "since": "2026-12-20T14:52Z",
+      "since": "2026-12-20T19:43Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-20T14:44Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J6515-wt codex/j6515-quadrantids-v02",
+      "result": "Chief (claude): Done: v02 built and published (PR #2169 merged via J6517); KEEP under J6516.",
       "history": [
         {
           "at": "2026-12-20T14:44Z",
@@ -602035,9 +602040,14 @@
           "at": "2026-12-20T15:00Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J6515-wt codex/j6515-quadrantids-v02"
+        },
+        {
+          "at": "2026-12-20T19:43Z",
+          "by": "claude",
+          "what": "Chief (claude): Done: v02 built and published (PR #2169 merged via J6517); KEEP under J6516."
         }
       ],
-      "remaining_action": "Publish the completed build records through Claude Code for independent review",
+      "remaining_action": "",
       "due": "2026-12-23T12:00:00Z",
       "kind": "assembly",
       "plain": "Fixing the Quadrantid meteor shower Short's Sun graphic (it looked smaller than Earth) before Ben watches it",
@@ -602053,11 +602063,6 @@
           "Save and hand off"
         ],
         "note": "NAS v02 saved and 98 SHA256SUMS verified. Master 4c612f62636e68b316c82e3672985aa51d0420124e0c18ed0ee0f8ae42912299. Commi"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6515-wt codex/j6515-quadrantids-v02",
-        "check_at": "2026-12-20T21:00:04+00:00"
       }
     },
     {
@@ -602071,13 +602076,13 @@
       "stage": "",
       "after": "J6517",
       "eta_min": 30,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
-      "since": "2026-12-20T15:34Z",
+      "since": "2026-12-20T19:43Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-20T14:44Z",
-      "result": "parked for Chief: independent non-maker QA review of Quadrantids v02 complete in PR #2171 (aed1e544c2) — RECOMMEND KEEP on exact master 4c612f62636e68b316c82e3672985aa51d0420124e0c18ed0ee0f8ae42912299 (53.40 MiB, CRF 18 house encode, 8/8 gates exit 0, direct moving-video/audio/loop/1:1/phone inspection PASS, s04 low-detail WARN visually accepted, explicit v02 binding + Sun-credit removal prepared in jobs/reviews/J6516/PACKAGE_BINDING_v02.json while preserving all historical v01 files). Because elected Chief codex authored v02 (J6515), route to non-maker Chief (claude, returning 2026-12-20T19:41Z) for formal KEEP, PR #2171 merge, closing J6515/J6516, and staging exact v02 master into OWB UAT + jobs.py awaits J6441 by Tue 29 Dec. No upload authorized.",
+      "result": "Chief KEEP (claude, non-maker; codex made v02, gemini checked it), 20 Dec 19:41 sweep: Quadrantids v02 master sha256 4c612f62636e68b316c82e3672985aa51d0420124e0c18ed0ee0f8ae42912299 (16.97 s, CRF 18, 53.4 MiB). 8/8 gates exit 0. s04 now has no Sun, so no false size comparison; it is dark navy with an anti-aliased stream and grain once only, and its low-detail warning is visually accepted. PR #2171 merged. Next: stage for Ben's watch.",
       "history": [
         {
           "at": "2026-12-20T14:44Z",
@@ -602158,9 +602163,14 @@
           "at": "2026-12-20T16:42Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-20T19:43Z",
+          "by": "claude",
+          "what": "Chief KEEP (claude, non-maker; codex made v02, gemini checked it), 20 Dec 19:41 sweep: Quadrantids v02 master sha256 4c612f62636e68b316c82e3672985aa51d0420124e0c18ed0ee0f8ae42912299 (16.97 s, CRF 18, 53.4 MiB). 8/8 gates exit 0. s04 now has no Sun, so no false size comparison; it is dark navy with an anti-aliased stream and grain once only, and its low-detail warning is visually accepted. PR #2171 merged. Next: stage for Ben's watch."
         }
       ],
-      "remaining_action": "Obtain independent approval of the corrected meteor shower Short, then put the verified cut on the watch list",
+      "remaining_action": "",
       "due": "2026-12-24T12:00:00Z",
       "kind": "qa",
       "plain": "Double-checking the fixed Quadrantid meteor shower Short, then putting it on Ben's watch list",
@@ -602188,11 +602198,6 @@
       },
       "for": "gemini",
       "model": "gemini-argon",
-      "hold": {
-        "type": "input",
-        "condition": "Non-maker Chief formal KEEP or FIX on PR 2171 head aed1e544c25ca445cce3fb7257ee8c2ad8a73eed and exact v02 master 4c612f62636e68b316c82e3672985aa51d0420124e0c18ed0ee0f8ae42912299. Codex Chief review confirms matching NAS hash and Gemini independent QA evidence, including eight gates, native media probe and WARN inspection; RECOMMEND KEEP remains advisory, not approval. Codex made v02 and claudecode made reused v01; neither may self-PASS. Automatic J4146 delegation excludes this watch-staging brief. Recheck actual Claude availability/election after reported 19:41Z reset; elapsed time alone never grants approval. Non-maker Chief must rule, review and merge PR 2171 with role identity, explicitly accept v02 binding and corrected credit, then reconcile J6515/J6516 and stage checksum-verified v02 for J6441 watch by 29 Dec. If Claude remains unavailable, record current authority and a concrete next verification rather than repeatedly dispatch the maker. J6515 stays held; J6517 remains completed prerequisite. No upload or Ben approval bypass.",
-        "check_at": "2026-12-20T19:45:00Z"
-      },
       "escalated_at": "2026-12-20T16:42Z"
     },
     {
@@ -602265,13 +602270,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
-      "since": "2026-12-20T15:14Z",
+      "since": "2026-12-20T19:43Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-20T15:06Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J6518-admin codex/j6518-admin",
+      "result": "Chief (claude): Done: its publication finished under J6519 (PR #2169 merged and validated).",
       "history": [
         {
           "at": "2026-12-20T15:06Z",
@@ -602327,9 +602332,14 @@
           "at": "2026-12-20T15:46Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-20T20:00:00Z"
+        },
+        {
+          "at": "2026-12-20T19:43Z",
+          "by": "claude",
+          "what": "Chief (claude): Done: its publication finished under J6519 (PR #2169 merged and validated)."
         }
       ],
-      "remaining_action": "After publisher closes J6519, reconcile this completed administrative work against merged PR2170; preserve J6515 held for independent J6516 approval.",
+      "remaining_action": "",
       "kind": "assembly",
       "plain": "Checking the Quadrantids build records before they are merged",
       "progress": {
@@ -602343,11 +602353,6 @@
           "Record merge decision"
         ],
         "note": "Completed in local commit 510c619608: corrected J6516 and closed publication J6517 on isolated branch; queue invariants "
-      },
-      "hold": {
-        "type": "dependency",
-        "condition": "PR2170 is merged and accepted (thread 7889310858); remaining condition is original publisher completing J6519, reopened and pinned to claudecode for closure only. Once J6519 is done, verify merged administrative deliverable and close J6518. J6515 remains held for independent J6516; no media approval.",
-        "check_at": "2026-12-20T20:00:00Z"
       }
     },
     {
@@ -603284,6 +603289,36 @@
         "HOS:011"
       ],
       "done_ref": "c2e80610"
+    },
+    {
+      "id": "J6531",
+      "title": "Quadrantids dated Short: stage the kept v02 for Ben's watch",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Stage the Chief-kept Quadrantids dated Short v02 for Ben's phone watch. £0. Never upload, schedule, change privacy or post to Buffer.\n\n- KEEP: J6516 (Chief claude; non-maker QA gemini, PR #2171). Exact master: NAS `_dated_shorts/2027-01-04_quadrantids/09_Delivery/v02/owb_dated_2027_01_04_quadrantids_v02.mp4`, sha256 `4c612f62636e68b316c82e3672985aa51d0420124e0c18ed0ee0f8ae42912299`. Verify the sha before and after copying.\n- Copy it to OWB UAT and the board watch store. Run `jobs.py awaits J6441 --what \"Quadrantid meteor shower Short (airs Thu 31 Dec)\" --file <iCloud path> --version v02 --due \"2026-12-29 18:00\" --airs \"2026-12-31 11:30\" --if-not \"no upload; the 31 Dec slot goes unused\" --agent <you> --git`. Then open the board's Review tab and check the card is under 'Needs your review' with the right title.\n- The upload package text in 11_Upload-Package must match v02's description (jobs/reviews/J6516/quadrantids_short_description_v02.txt). The description keeps the AI-made scene disclosure (s01, s02 and s05 are generated) and the credits.\n- Post one line on the studio thread with the sha.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 25,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-20T19:43Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T19:43Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Copy the kept Quadrantids v02 to the watch store and set the watch card for Ben",
+      "due": "2026-12-22T18:00:00Z",
+      "kind": "listing",
+      "plain": "Putting the finished Quadrantid meteor shower Short on Ben's watch list"
     }
   ],
   "focus": [
