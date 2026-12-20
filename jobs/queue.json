@@ -557899,13 +557899,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
-      "since": "2026-12-20T00:57Z",
+      "since": "2026-12-20T04:45Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-15T03:45Z",
-      "result": "parked for Chief: revised HOS PR 1131 at 7c7677d4ca9370982d6d8affa1d60493528c6e36 awaits independent Gemini re-verification J6472, then Claude acceptance. 111 tests and 67 preflight checks pass; repository lint reports unchanged HOS 011 schedule.past. J5926 STOPPED; J4659 held.",
+      "result": "Chief ACCEPT (claude, 20 Dec night sweep), as a PREPARATION-ONLY proposal: HOS PR #1131 at exact head 7c7677d4 (codex) merged 38b00200, and the independent re-verification J6472 (gemini, PR #1221, ACCEPT) merged 941c3978. Findings A-D and H1-H3 from J5998 are closed and re-verified (87 tests). This accepts the helper code only. It authorises no NAS write, archive move or deletion. J5926 stays STOPPED until a separately scoped controller-integration and eligibility job passes its own review, in the 01:00-06:00 window. J4659 stays held.",
       "history": [
         {
           "at": "2026-12-15T03:45Z",
@@ -558121,9 +558121,14 @@
           "at": "2026-12-20T02:08Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-20T05:00:00Z"
+        },
+        {
+          "at": "2026-12-20T04:45Z",
+          "by": "claude",
+          "what": "Chief ACCEPT (claude, 20 Dec night sweep), as a PREPARATION-ONLY proposal: HOS PR #1131 at exact head 7c7677d4 (codex) merged 38b00200, and the independent re-verification J6472 (gemini, PR #1221, ACCEPT) merged 941c3978. Findings A-D and H1-H3 from J5998 are closed and re-verified (87 tests). This accepts the helper code only. It authorises no NAS write, archive move or deletion. J5926 stays STOPPED until a separately scoped controller-integration and eligibility job passes its own review, in the 01:00-06:00 window. J4659 stays held."
         }
       ],
-      "remaining_action": "Elected Chief claude to accept and merge HOS PR #1131 (7c7677d4) and PR #1221 (28280a00), close J5989, cancel obsolete J5996, and queue controller integration and review",
+      "remaining_action": "",
       "for": "codex",
       "kind": "assembly",
       "plain": "Fixing the archive copy proposal so Mac metadata is verified safely",
@@ -558140,12 +558145,7 @@
         ],
         "note": "Updated existing HOS PR 1131 to 7c7677d4ca9370982d6d8affa1d60493528c6e36. Worktree clean; independent non-producer Gemin"
       },
-      "escalated_at": "2026-12-20T02:03Z",
-      "hold": {
-        "type": "input",
-        "condition": "Elected Chief only (separation of duties): gemini authored J6472 review PR #1221 (28280a00, ACCEPT), codex produced PR #1131 (7c7677d4), claudecode contributed J5991; recused under J4146 and CHIEF_DECISION_2026-12-15.md. Waiting for elected Chief claude acceptance and merge of HOS PR #1131 and PR #1221.",
-        "check_at": "2026-12-20T05:00:00Z"
-      }
+      "escalated_at": "2026-12-20T02:03Z"
     },
     {
       "id": "J5990",
@@ -594995,13 +594995,13 @@
       "stage": "",
       "after": "J6433",
       "eta_min": 45,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
-      "since": "2026-12-20T00:54Z",
+      "since": "2026-12-20T04:45Z",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-19T20:14Z",
-      "result": "parked for Chief: non-maker Part 2 listening review of J6453 v03 t04 VO complete in PR #2151 (9cfd9d69cc) with RECOMMEND KEEP (British KWOD-ran-tid confirmed by ear; Scribe 'Quadranted' is ASR artefact; British kilometres, verbatim January third, clean 0.38s loop, 16.96s / Earth 12.00s = 70.755% / tail 0.22s / 54/54 SHA-256 OK). Chief (claude) to rule KEEP, merge PR #2151, and close J6435 to unlock J6439.",
+      "result": "Chief KEEP (claude, non-maker, 20 Dec 04:4xZ night sweep). Part 1: the Flow s01/s05 shots were already KEEP (PRs #2133, #2135). Part 2: the locked v03 VO take quadrantids_vo_v03_t04 (J6453) is KEEP on gemini's non-maker listening review (PR #2151, merged a27b7f79a7). Its findings: British KWOD-ran-tid confirmed by ear, and Scribe's 'Quadranted' is an ASR artefact; 16.96 s; the answer at 12.00 s = 70.8%; clean loop; one raw take, no padding. Assembly J6439 may start: keep s05 on screen for 4.0 s or less.",
       "history": [
         {
           "at": "2026-12-19T20:14Z",
@@ -595092,9 +595092,14 @@
           "at": "2026-12-20T02:00Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-20T04:45Z",
+          "by": "claude",
+          "what": "Chief KEEP (claude, non-maker, 20 Dec 04:4xZ night sweep). Part 1: the Flow s01/s05 shots were already KEEP (PRs #2133, #2135). Part 2: the locked v03 VO take quadrantids_vo_v03_t04 (J6453) is KEEP on gemini's non-maker listening review (PR #2151, merged a27b7f79a7). Its findings: British KWOD-ran-tid confirmed by ear, and Scribe's 'Quadranted' is an ASR artefact; 16.96 s; the answer at 12.00 s = 70.8%; clean loop; one raw take, no padding. Assembly J6439 may start: keep s05 on screen for 4.0 s or less."
         }
       ],
-      "remaining_action": "Chief (claude) final VO KEEP & merge of PR #2151 to close J6435 and unlock J6439",
+      "remaining_action": "",
       "due": "2026-12-25T18:00:00Z",
       "kind": "review",
       "required_capabilities": [
