@@ -102,6 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6469 | mini | blocked | codex | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J6476 | mini | claimed | codex | 2026-12-20T06:58Z | assembly · Archive controller: preparation-only integration and synthetic safeguards | J5996 |
 | J6477 | mini | open (after J6476) | – | – | for gemini · review · Archive controller: independent review before any execution | J5996 |
+| J6478 | gemini | open (after J6476) | – | – | for gemini · review · J6476 controller: independent synthetic safeguards review | https://github.com/TheLaughingGod1986/history-of-science/pull/1222 |
 
 Recently finished:
 

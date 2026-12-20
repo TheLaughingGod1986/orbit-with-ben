@@ -1,5 +1,5 @@
 {
-  "next_id": 6478,
+  "next_id": 6479,
   "jobs": [
     {
       "id": "J0001",
@@ -598164,6 +598164,36 @@
       "for": "gemini",
       "kind": "review",
       "plain": "Independently checking the archive controller before any files can move"
+    },
+    {
+      "id": "J6478",
+      "title": "J6476 controller: independent synthetic safeguards review",
+      "needs": "gemini",
+      "repo": "hos",
+      "body": "Independently review J6476's preparation-only controller in HOS PR #1222, exact head eeb89106 (resolve and record full commit). Codex is the producer; Gemini is an eligible non-producer. Use an isolated main-based worktree, synthetic local fixtures and read-only git objects only. No NAS access, production execution/copy, deletion, deployment, mount change, spend or hold/date change. Do not start J5926.\n\nRead jobs/reviews/J6476/REPORT.md, BINDINGS.json and ARTIFACT_HASHES.json. Verify unchanged accepted helper bindings to J5989 7c7677d4 and J6472 base 941c3978. Audit independent supervisor/process-group kills and 05:55 cutoff, admission/budget/reserve, external durable STOP/inventories/receipts, persistent studio lease, namespace creation ownership and every edge recheck, mount/source pinning and two scans, strict failed/partial/unknown probe envelopes, terminal STOP and no retry/overwrite. Challenge actual phase coverage in hung tests, exception paths and synthetic limitations; do not treat fixture probes/clock/mount as production proof. Confirm literal sub/._ fails closed without relaxing pairing. Audit the unexecuted 13-row eligibility plan and four removed-root disposition checklist. Rerun targeted tests, disclose repository schedule.past failure and exact hashes. Commit findings in a new HOS PR for a fresh non-producer elected-Chief decision. No acceptance, merge or execution permission is granted by this review.\n",
+      "ref": "https://github.com/TheLaughingGod1986/history-of-science/pull/1222",
+      "film": "",
+      "stage": "",
+      "after": "J6476",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-20T05:06Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T05:06Z",
+          "by": "codex",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "J6476 controller: independent synthetic safeguards review",
+      "for": "gemini",
+      "kind": "review",
+      "plain": "Independently check the archive controller proposal and its failure safeguards"
     }
   ],
   "focus": [
