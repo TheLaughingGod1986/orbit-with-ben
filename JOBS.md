@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6518 | mini | blocked | codex | – | assembly · Validate PR 2169 for safe Chief merge |  |
 | J6521 | mini | blocked | codex | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J6526 | mini | claimed | macbook-2 | 2026-12-20T20:38Z | review · Verify condition for J4340 |  |
-| J6527 | mini | open | – | – | review · Verify condition for J4659 |  |
+| J6527 | mini | claimed | claudecode | 2026-12-20T20:41Z | review · Verify condition for J4659 |  |
 
 Recently finished:
 
