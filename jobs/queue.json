@@ -1,5 +1,5 @@
 {
-  "next_id": 6528,
+  "next_id": 6530,
   "jobs": [
     {
       "id": "J0001",
@@ -362217,6 +362217,11 @@
           "at": "2026-12-18T18:42Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-19T18:45:00Z"
+        },
+        {
+          "at": "2026-12-20T18:42Z",
+          "by": "relay",
+          "what": "condition verification queued: J6528"
         }
       ],
       "remaining_action": "Chief score decision: give Battle of the Bulge a 6/6 name or re-score, or shelve it",
@@ -362228,10 +362233,11 @@
       "hold": {
         "type": "input",
         "condition": "FOH 6/6 rule (Ben, 2-3 Dec): 016 Battle of the Bulge needs 6/6 by a recorded Chief score decision (rename or re-score) before any narration spend. Checked 18 Dec 18:42Z (J6380): still unmet. scorecard.py gives WW2:016 3/6 fail (search 229,158/mo, comp 54, busy 15.6/day + big). 18 Dec score audit bb6b50f272 re-scored Hobart's and Atlantic Wall only, not 016; WW2 git since 17 Dec 18:00Z has no 016 rename/score commit; only open 016 PR is #201 (J3830 claims check); studio thread has no 016 mention. Still to confirm at release: J3706 Pilot 2 7-day read + Rule-12 review, Rule 6 stranger read, NARRATION_v02 SHA 0f8afe81, live ElevenLabs balance for 18,492 chars plus retakes. Next: a Chief rename/re-score decision for 016 (6/6) or shelving decision.",
-        "check_at": "2026-12-19T18:45:00Z",
+        "check_at": "2026-12-20T19:42:43+00:00",
         "last_recheck": "J6380",
         "checked_at": "2026-12-18T18:42:37+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6528"
       }
     },
     {
@@ -530483,6 +530489,11 @@
           "at": "2026-12-17T18:42Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-18T18:45:00Z"
+        },
+        {
+          "at": "2026-12-20T18:42Z",
+          "by": "relay",
+          "what": "condition verification queued: J6529"
         }
       ],
       "remaining_action": "J5713: four starts accepted; await J5717/J5718/J5719 and independent J5720/J5721/J5722. All38 scene corrections still incomplete.",
@@ -530510,10 +530521,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET at 18:45Z 17 Dec (J6298, claudecode). Since J6083: J6076 and J6077 done (J6075 F1-F3 cleanup ruled; no Create authorised); P3:08b successor chain J6112-J6224 ran but J6197 Chief ruled FIX / no valid attributable output, no image accepted, criterion 6 FIX-open; J6115-J6117 cancelled. J6252 (graphics binding into preserved set) blocked. Still blocked: J5717 (7 anchors), J5729 (Long/Squire/Simpson), J5678 (opening retime), J5924/J6044/J6046 (P3:08b); no accepted P4:09a or P3:08b still. J5669 (acceptance) still open. No corrected scene window exists for all 38 rows and none is independently accepted. Reopen J5668 only after all 38 row deliverables exist and are independently accepted.",
-        "check_at": "2026-12-18T18:45:00Z",
+        "check_at": "2026-12-20T19:42:43+00:00",
         "last_recheck": "J6298",
         "checked_at": "2026-12-17T18:42:32+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6529"
       },
       "escalated_at": "2026-12-13T05:46Z"
     },
@@ -603000,6 +603012,69 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J6528",
+      "title": "Verify condition for J3870",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J3870: FOH 6/6 rule (Ben, 2-3 Dec): 016 Battle of the Bulge needs 6/6 by a recorded Chief score decision (rename or re-score) before any narration spend. Checked 18 Dec 18:42Z (J6380): still unmet. scorecard.py gives WW2:016 3/6 fail (search 229,158/mo, comp 54, busy 15.6/day + big). 18 Dec score audit bb6b50f272 re-scored Hobart's and Atlantic Wall only, not 016; WW2 git since 17 Dec 18:00Z has no 016 rename/score commit; only open 016 PR is #201 (J3830 claims check); studio thread has no 016 mention. Still to confirm at release: J3706 Pilot 2 7-day read + Rule-12 review, Rule 6 stranger read, NARRATION_v02 SHA 0f8afe81, live ElevenLabs balance for 18,492 chars plus retakes. Next: a Chief rename/re-score decision for 016 (6/6) or shelving decision.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J3870 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-20T18:42Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T18:42Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Chief score decision: give Battle of the Bulge a 6/6 name or re-score, or shelve it",
+      "kind": "review",
+      "recheck_of": "J3870",
+      "mini_only": true,
+      "due": "2026-12-20T18:00:00+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6529",
+      "title": "Verify condition for J5668",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5668: NOT MET at 18:45Z 17 Dec (J6298, claudecode). Since J6083: J6076 and J6077 done (J6075 F1-F3 cleanup ruled; no Create authorised); P3:08b successor chain J6112-J6224 ran but J6197 Chief ruled FIX / no valid attributable output, no image accepted, criterion 6 FIX-open; J6115-J6117 cancelled. J6252 (graphics binding into preserved set) blocked. Still blocked: J5717 (7 anchors), J5729 (Long/Squire/Simpson), J5678 (opening retime), J5924/J6044/J6046 (P3:08b); no accepted P4:09a or P3:08b still. J5669 (acceptance) still open. No corrected scene window exists for all 38 rows and none is independently accepted. Reopen J5668 only after all 38 row deliverables exist and are independently accepted.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5668 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-20T18:42Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T18:42Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: J5713: four starts accepted; await J5717/J5718/J5719 and independent J5720/J5721/J5722. All38 scene corrections still incomplete.",
+      "kind": "review",
+      "recheck_of": "J5668",
+      "due": "2026-12-13T18:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
