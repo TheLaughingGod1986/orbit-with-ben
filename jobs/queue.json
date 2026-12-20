@@ -598096,18 +598096,27 @@
           "at": "2026-12-20T04:58Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-20T04:59Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Prepare controller code and synthetic tests for independent review",
+      "remaining_action": "Inspect the accepted archive helpers and prepare the controller proposal",
       "kind": "assembly",
       "plain": "Building and testing the controller for safely archiving old script copies",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-20T04:58Z",
+        "of": 4,
+        "at": "2026-12-20T04:59Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Bind accepted helpers",
+          "Build synthetic controller",
+          "Test failure safeguards",
+          "Publish review proposal"
+        ]
       }
     },
     {
