@@ -1,5 +1,5 @@
 {
-  "next_id": 6468,
+  "next_id": 6469,
   "jobs": [
     {
       "id": "J0001",
@@ -578054,6 +578054,11 @@
           "at": "2026-12-19T08:47Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-19T14:50:00Z"
+        },
+        {
+          "at": "2026-12-20T00:47Z",
+          "by": "relay",
+          "what": "condition verification queued: J6468"
         }
       ],
       "remaining_action": "Await non-gemini Chief ruling on J6247 / HOS PR #1197 (Part 01 VO), live Flow UI pricing & ai_spend reconciliation, and separate Chief build commission",
@@ -578088,10 +578093,11 @@
       "hold": {
         "type": "input",
         "condition": "Verified NOT MET at 2026-12-19T08:50Z (J6403), unchanged since J6387: (1) non-gemini Chief long-VO ruling on J6247 / HOS PR #1197 still pending (PR #1197 OPEN, 0 comments/reviews; 137 status.json stages.vo=doing, J6027 conditional VO PASS not in effect); (2) live Flow UI pricing confirmation (Omni 1.2 Flash 6s/8s, Nano Banana 2.1 16:9/9:16, Veo 3.1 Lite LP) and ai_spend reconciliation still pending (no #99 messages, no Flow ai_spend lines, no HOS 137 commit since 00:36Z; only HOS commit is PR #1212 for 013); (3) no separate Chief HOS 137 build commission queued or posted (no new 137 queue job since 18 Dec 18:00Z). J6243 v04 picture plan remains PASSED for planning (PR #1193, Chief PR #1200; generation_authorized=false, cap=0 cr).",
-        "check_at": "2026-12-19T14:50:00Z",
+        "check_at": "2026-12-20T01:47:28+00:00",
         "last_recheck": "J6403",
         "checked_at": "2026-12-19T08:47:24+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6468"
       }
     },
     {
@@ -597196,6 +597202,37 @@
       "due": "2026-12-21T18:00:00Z",
       "kind": "listing",
       "plain": "Getting the northern lights Short ready for Ben to watch: listing text, a free slot, and a copy on the watch page"
+    },
+    {
+      "id": "J6468",
+      "title": "Verify condition for J6232",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6232: Verified NOT MET at 2026-12-19T08:50Z (J6403), unchanged since J6387: (1) non-gemini Chief long-VO ruling on J6247 / HOS PR #1197 still pending (PR #1197 OPEN, 0 comments/reviews; 137 status.json stages.vo=doing, J6027 conditional VO PASS not in effect); (2) live Flow UI pricing confirmation (Omni 1.2 Flash 6s/8s, Nano Banana 2.1 16:9/9:16, Veo 3.1 Lite LP) and ai_spend reconciliation still pending (no #99 messages, no Flow ai_spend lines, no HOS 137 commit since 00:36Z; only HOS commit is PR #1212 for 013); (3) no separate Chief HOS 137 build commission queued or posted (no new 137 queue job since 18 Dec 18:00Z). J6243 v04 picture plan remains PASSED for planning (PR #1193, Chief PR #1200; generation_authorized=false, cap=0 cr).. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6232 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-20T00:47Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T00:47Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await non-gemini Chief ruling on J6247 / HOS PR #1197 (Part 01 VO), live Flow UI pricing & ai_spend reconciliation, and separate Chief build commission",
+      "kind": "review",
+      "recheck_of": "J6232",
+      "due": "2026-12-20T01:47:28+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
