@@ -601855,13 +601855,13 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-20T14:52Z",
-      "eta": "2026-12-20T15:52Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-20T14:44Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J6515-wt codex/j6515-quadrantids-v02",
       "history": [
         {
           "at": "2026-12-20T14:44Z",
@@ -601927,6 +601927,11 @@
           "at": "2026-12-20T14:59Z",
           "by": "codex",
           "what": "step 4 of 4 done: NAS v02 saved and 98 SHA256SUMS verified. Master 4c612f62636e68b316c82e3672985aa51d0420124e0c18ed0ee0f8ae42912299. Commit c51f22898e on codex/j6515-quadrantids-v02. Push rejected by automatic review; complete work preserved for required Claude Code privacy-reviewed publication."
+        },
+        {
+          "at": "2026-12-20T15:00Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J6515-wt codex/j6515-quadrantids-v02"
         }
       ],
       "remaining_action": "Publish the completed build records through Claude Code for independent review",
@@ -601945,6 +601950,11 @@
           "Save and hand off"
         ],
         "note": "NAS v02 saved and 98 SHA256SUMS verified. Master 4c612f62636e68b316c82e3672985aa51d0420124e0c18ed0ee0f8ae42912299. Commi"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6515-wt codex/j6515-quadrantids-v02",
+        "check_at": "2026-12-20T21:00:04+00:00"
       }
     },
     {
