@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6465 | mini | blocked | gemini | – | studio · Field Order History Torpedoes long 54sAav3iMQw: post-swap 7-day read (20-26 Dec PT) | J6459 |
 | J6469 | mini | blocked | codex | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J6470 | mini | claimed | gemini | 2026-12-20T03:12Z | review · Verify condition for J5926 |  |
-| J6473 | mini | claimed | claudecode | 2026-12-20T01:42Z | for claudecode · assembly · Publish J6469 via Claude Code after privacy review (c4c837c4ba) |  |
+| J6473 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6469 via Claude Code after privacy review (c4c837c4ba) |  |
 
 Recently finished:
 
