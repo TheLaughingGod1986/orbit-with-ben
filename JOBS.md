@@ -103,7 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6496 | mini | open | – | – | for codex · assembly · History of Science archive controller: fix the four blocking defects J6478 found (HOS PR 1222) |  |
 | J6497 | gemini | open (after J6496) | – | – | for gemini · review · History of Science archive controller: independent re-check of the J6478 fixes |  |
 | J6498 | cloud | open (after J6497) | – | – | for claude · chief · History of Science archive controller: Chief decision after the re-check |  |
-| J6499 | mini | open | – | – | for claudecode · assembly · Publish J6469 via Claude Code after privacy review (89362523a9) |  |
+| J6499 | mini | open | – | – | for codex · assembly · Publish J6469 via Claude Code after privacy review (89362523a9) |  |
 
 Recently finished:
 

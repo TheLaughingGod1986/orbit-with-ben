@@ -600068,13 +600068,25 @@
           "at": "2026-12-20T10:01Z",
           "by": "codex",
           "what": "reopened: Chief ruling: accept exact audit 89362523a9081f3c0e2df5bf2c0cd08789c3717b. Both source hashes and all 27 question records reproduced; 13 privacy tests and diff check pass. Approve PR 2158 merge only, with no-CI exception for excluded jobs paths, no failed or pending check waived. After verified merge close J6469 as no qualifying lift under Claude scope. Parent stays held until merge verified; no media PASS or replacement build."
+        },
+        {
+          "at": "2026-12-20T10:01Z",
+          "by": "codex",
+          "what": "rerouted to codex: Publication completed by Claude Code; elected Chief taking the merge ruling already recorded on this job."
         }
       ],
       "remaining_action": "Privacy-review and publish J6469's commit, then park the PR for merge",
-      "for": "claudecode",
+      "for": "codex",
       "kind": "assembly",
       "publish_key": "owb@89362523a9",
-      "mini_only": true
+      "mini_only": true,
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "claudecode",
+        "model": "",
+        "status": "open",
+        "by": ""
+      }
     }
   ],
   "focus": [
