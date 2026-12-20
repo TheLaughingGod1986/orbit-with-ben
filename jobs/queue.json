@@ -597238,10 +597238,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-20T00:49Z",
+      "eta": "2026-12-20T02:49Z",
       "created_by": "relay",
       "created_at": "2026-12-20T00:47Z",
       "result": "",
@@ -597250,13 +597250,26 @@
           "at": "2026-12-20T00:47Z",
           "by": "relay",
           "what": "added"
+        },
+        {
+          "at": "2026-12-20T00:49Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Verify readiness: Await non-gemini Chief ruling on J6247 / HOS PR #1197 (Part 01 VO), live Flow UI pricing & ai_spend reconciliation, and separate Chief build commission",
       "kind": "review",
       "recheck_of": "J6232",
       "due": "2026-12-20T01:47:28+00:00",
-      "due_kind": "condition-verification"
+      "due_kind": "condition-verification",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-20T00:49Z",
+        "by": "gemini",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6469",
