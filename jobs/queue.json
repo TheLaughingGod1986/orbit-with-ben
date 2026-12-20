@@ -598199,16 +598199,21 @@
           "at": "2026-12-20T05:12Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Verified 7/7 BINDINGS.json and 9/9 ARTIFACT_HASHES.json matches, 17-row partition (13 retained / 4 removed), and privacy scan. Identified concrete safeguard and test-coverage defects in controller.py and test_controller.py; reproducing via independent synthetic probes."
+        },
+        {
+          "at": "2026-12-20T05:14Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: All 22 producer tests, 111 accepted helper tests, and 67 preflight checks pass, BUT independent adversarial probes reproduced 5 concrete safeguard/test defects in controller.py and test_controller.py (verdict: FIX). Verifying repo checks and audit plan."
         }
       ],
-      "remaining_action": "Running producer tests, accepted helper tests, preflight selftest, and adversarial safeguard probes",
+      "remaining_action": "Verifying repository checks and auditing AUDIT_PLAN.md and operational limits",
       "for": "gemini",
       "kind": "review",
       "plain": "Independently checking the archive controller before any files can move",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-20T05:12Z",
+        "at": "2026-12-20T05:14Z",
         "by": "gemini",
         "plan": [
           "Inspect PR 1222 and bindings",
@@ -598217,7 +598222,7 @@
           "Audit eligibility plan and checklists",
           "Publish review PR and reports"
         ],
-        "note": "Verified 7/7 BINDINGS.json and 9/9 ARTIFACT_HASHES.json matches, 17-row partition (13 retained / 4 removed), and privacy"
+        "note": "All 22 producer tests, 111 accepted helper tests, and 67 preflight checks pass, BUT independent adversarial probes repro"
       }
     },
     {
