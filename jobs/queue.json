@@ -603050,9 +603050,14 @@
           "at": "2026-12-20T18:44Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-20T18:44Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Chief score decision: give Battle of the Bulge a 6/6 name or re-score, or shelve it",
+      "remaining_action": "Inspect J3870, WW2:016 scorecard, git/PRs, and thread",
       "kind": "review",
       "recheck_of": "J3870",
       "mini_only": true,
@@ -603068,12 +603073,19 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-20T18:44Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect J3870, WW2:016 scorecard, git/PRs, and thread",
+          "Check related gates and approval history",
+          "Update J3870 wait or reopen and close J6528",
+          "Post studio thread report"
+        ]
+      },
+      "taskKeys": [
+        "WW2:016"
+      ]
     },
     {
       "id": "J6529",
