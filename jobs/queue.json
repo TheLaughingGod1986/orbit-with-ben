@@ -601627,9 +601627,14 @@
           "at": "2026-12-20T13:24Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: 20 Dec 2026 HOS weekly thumbnail audit ready on OWB PR #2168 (head 82e035a921) for Chief review/merge; J4992/J0777 >100/wk hold remains in force (7d long max 24, 28d max 123, 0 running tests, 0 Bs built, GBP 0)"
+        },
+        {
+          "at": "2026-12-20T13:29Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-21T13:30:00Z"
         }
       ],
-      "remaining_action": "Parked for Chief review on OWB PR #2168",
+      "remaining_action": "Waiting for the audit evidence corrections, then independent review",
       "kind": "thumb",
       "backlog": "hos-weekly-thumb-audit",
       "progress": {
@@ -601658,7 +601663,12 @@
         "HOS:008",
         "HOS:009",
         "HOS:099"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief FIX recorded 20 December: await J6514 corrections to Shorts provenance, row judgments and competitor counts on PR2168, then independently review the revised head. J4992/J0777 hold remains; no merge or live approval. Local review publication was refused; do not bypass that restriction.",
+        "check_at": "2026-12-21T13:30:00Z"
+      }
     },
     {
       "id": "J6513",
