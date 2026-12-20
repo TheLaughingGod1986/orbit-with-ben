@@ -90,10 +90,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6356 | mini | blocked | gemini | – | studio · History of Science Periodic Table long AL_-qlWko_g: 7-day post-trim readback (J6347) |  |
 | J6359 | mini | blocked | gemini | – | studio · Field Order History Higgins long FY9D-R2ORPo: post-swap 48h read (19-20 Dec PT) |  |
 | J6378 | mini | blocked | gemini | – | 064 upload · studio · OWB 064 Solar System Explained (7WOH8YGkPgU): 7-day read and T045 stalled-test checkpoint | J6225 |
-| J6381 | mini | blocked | gemini | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J6384 | mini | blocked | claudecode | – | 033 upload · studio · Package and upload OWB 033 short v04 (Watch Uranus Short 4 (Miranda cliff, v04): sound, motion, 12x canyon scale graph) Private, 2026-12-25T11:30Z |  |
 | J6390 | mini | blocked | codex | – | 013 thumbs · for codex · review · History of Science Darwin long: non-maker 168 px check of thumbnail A v02 and C v02 |  |
-| J6393 | mini | blocked | gemini | – | 031 edit · for gemini · assembly · 031 Short 4 global_auroras v05: replace soft S08 (FIX from J6392) | PR #2117 |
 | J6402 | mini | blocked | claudecode | – | studio · FOH 006 Mosquito (9YeKm3e2xto): Studio read of 19-20 Dec Pacific after the J6348 thumbnail + description fix (Rule 8 restart) |  |
 | J6405 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6407 | any | blocked | – | – | review · Field Order History Mosquito long 9YeKm3e2xto: re-read retention once the Suggested views are in, and propose a trim if the opening cliff holds |  |
@@ -105,6 +103,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6464 | mini | blocked | gemini | – | studio · Field Order History St Nazaire long aW1cF9DPcY8: post-swap 7-day read (20-26 Dec PT) | J6459 |
 | J6465 | mini | blocked | gemini | – | studio · Field Order History Torpedoes long 54sAav3iMQw: post-swap 7-day read (20-26 Dec PT) | J6459 |
 | J6466 | mini | claimed | claudecode | 2026-12-20T02:45Z | review · Verify condition for J6393 |  |
+| J6467 | mini | open | – | – | 031 edit · listing · Orbit Magnetic Field Short global auroras v05: package and stage the passed Short for Ben's watch |  |
 
 Recently finished:
 

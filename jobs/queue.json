@@ -1,5 +1,5 @@
 {
-  "next_id": 6467,
+  "next_id": 6468,
   "jobs": [
     {
       "id": "J0001",
@@ -590488,13 +590488,13 @@
       "stage": "",
       "after": "J6393",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
-      "since": "2026-12-18T19:38Z",
+      "since": "2026-12-20T00:46Z",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-18T19:37Z",
-      "result": "Awaiting non-producer QA J6392 (claudecode), then Chief Short PASS (pattern J4339).",
+      "result": "Closed by Chief claude: its Short (global auroras) passed as v05 under J6393 after the J6392 FIX; staging for Ben's watch is J6467.",
       "history": [
         {
           "at": "2026-12-18T19:37Z",
@@ -590610,9 +590610,14 @@
           "at": "2026-12-19T19:55Z",
           "by": "claude",
           "what": "Chief (claude, 19 Dec 19:41 sweep): merged PR #2110, #2111 and #2117. v04 gets no PASS: both reviews found S08 soft (2.00x). Now waits on J6393's v05."
+        },
+        {
+          "at": "2026-12-20T00:46Z",
+          "by": "claude",
+          "what": "Closed by Chief claude: its Short (global auroras) passed as v05 under J6393 after the J6392 FIX; staging for Ben's watch is J6467."
         }
       ],
-      "remaining_action": "After J6393's v05 and its non-producer QA, Chief Short PASS or FIX",
+      "remaining_action": "",
       "kind": "assembly",
       "backlog": "owb-short-from-locked",
       "progress": {
@@ -590633,11 +590638,6 @@
       "taskKeys": [
         "OWB:031"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "J6393 (gemini) delivers 031 Short 4 v05 with S08 replaced, then a non-producer QA. v04 records (PR #2110) and both FIX reviews (PR #2111, #2117) are merged on main.",
-        "check_at": "2026-12-21T12:00:00Z"
-      },
       "escalated_at": "2026-12-18T21:26Z"
     },
     {
@@ -591690,13 +591690,13 @@
       "stage": "edit",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
-      "since": "2026-12-19T20:28Z",
+      "since": "2026-12-20T00:46Z",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-19T00:54Z",
-      "result": "parked for Chief: Short PASS — PR #2134 (updating merged PR #2110); v05 NAS sha fa222f0cfa841d1e103bb5638105d0f6ecd953695ea84bce653d59a5c60c66ec (v04 untouched); 7/7 gates rc=0; S08 replaced with 0.47x NASA GSFC e000678 + settled inverted SVS 3822 dipole; full-res 720x720 S08 crop on NAS (sha 0d01e058...); next QA must be non-gemini",
+      "result": "Short PASS by Chief claude (non-producer), 20 Dec night sweep: v05 sha fa222f0cfa84; independent QA J6449 KEEP; PRs #2134 and #2139 merged. Ruling jobs/reviews/J6393/CHIEF_RULING.md.",
       "history": [
         {
           "at": "2026-12-19T00:54Z",
@@ -591752,9 +591752,14 @@
           "at": "2026-12-20T00:46Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-20T03:00:00Z"
+        },
+        {
+          "at": "2026-12-20T00:46Z",
+          "by": "claude",
+          "what": "Short PASS by Chief claude (non-producer), 20 Dec night sweep: v05 sha fa222f0cfa84; independent QA J6449 KEEP; PRs #2134 and #2139 merged. Ruling jobs/reviews/J6393/CHIEF_RULING.md."
         }
       ],
-      "remaining_action": "Complete non-producer QA J6449 (claudecode), then non-gemini Chief rules Short PASS/FIX on v05 and merges PR #2134",
+      "remaining_action": "",
       "for": "gemini",
       "kind": "assembly",
       "progress": {
@@ -591774,14 +591779,6 @@
       "taskKeys": [
         "OWB:031"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "Partly met (J6466, 00:50Z): non-producer QA J6449 done KEEP (review PR #2139); PR #2134 merged 2026-12-20T00:44:54Z (f1ddbb2185) by Chief claude night sweep as a records merge. Still unmet: an explicit non-gemini elected Chief (claude/codex/grok) Short PASS or FIX ruling on v05 (NAS sha fa222f0c...) recorded on J6393, then staging for Ben's watch. The sweep merge is not a PASS.",
-        "check_at": "2026-12-20T03:00:00Z",
-        "last_recheck": "J6466",
-        "checked_at": "2026-12-20T00:46:39+00:00",
-        "checked_by": "claudecode"
-      },
       "escalated_at": "2026-12-19T21:46Z"
     },
     {
@@ -597164,6 +597161,36 @@
       "taskKeys": [
         "OWB:031"
       ]
+    },
+    {
+      "id": "J6467",
+      "title": "Orbit Magnetic Field Short global auroras v05: package and stage the passed Short for Ben's watch",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Stage the Chief-passed OWB 031 Short 4 `global_auroras` v05 for Ben's phone watch (pattern J4341). £0. Never upload, schedule, change privacy or post to Buffer.\n\n- Short PASS: J6393 (Chief claude, non-producer; `jobs/reviews/J6393/CHIEF_RULING.md`). Independent QA: J6449 KEEP.\n- Exact master (do NOT re-render or alter): `10_Shorts/global_auroras/06_Final-Exports/v05/031_short_global_auroras_v05.mp4` in the Magnetic Field film's studio-live folder, sha256 `fa222f0cfa841d1e103bb5638105d0f6ecd953695ea84bce653d59a5c60c66ec` (23.000 s, 1080x1920, 25 fps). Verify the sha before and after copying.\n- **Slot:** read every OWB upload's live publishAt (Data API) and pick the first free Mon/Wed/Fri/Sat 11:30 London slot after the Magnetic Field film's existing Shorts. Never two Shorts on a day; never 31 Dec (Quadrantids dated Short) or 1 Jan. Record the slot; schedule nothing.\n- **Upload package text** under the Short's `11_Upload-Package/`: one-question listing title (Keeper score), a description that answers it and links the parent long G5uMANXHtNU by its live title, the NASA credit lines (GSFC, SVS), tags and social copy. Run the package lint, and open a clean text-only PR (no media in git).\n- Copy the exact verified MP4 to OWB UAT / the board watch store, and set `jobs.py awaits` so Ben sees the watch card (check it lands under 'Needs your review' with the right title).\n- Report on the studio thread with the sha.",
+      "ref": "",
+      "film": "031",
+      "stage": "edit",
+      "after": "",
+      "eta_min": 40,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-20T00:46Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T00:46Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Write the upload package, pick a free slot and stage the passed auroras Short for Ben's watch",
+      "due": "2026-12-21T18:00:00Z",
+      "kind": "listing",
+      "plain": "Getting the northern lights Short ready for Ben to watch: listing text, a free slot, and a copy on the watch page"
     }
   ],
   "focus": [
