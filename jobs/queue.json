@@ -597788,13 +597788,13 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "done",
       "by": "claudecode",
       "since": "2026-12-20T01:17Z",
-      "eta": "2026-12-20T02:17Z",
+      "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-20T01:16Z",
-      "result": "",
+      "result": "Since J6230 (17 Dec): every new pack was gated at build, with gate output newer than the render. OWB 031 global_auroras v05, 032 slow_motion_rain v05, 033 short04_miranda_cliff v05 and 034 short05 v05: picture_qa, polish_gate and music_gate all PASS (warnings only; v03's R02b FAIL is gone in v05). HOS 013 cut v02 (J6318): music PASS; the polish/picture_qa rc 1 comes only from the 3 FAILs waived in J6303 (0 unwaived). Noted for the Chief: check_all package-lint 011 schedule.past. 0 new FAILs, no fix jobs, zero spend. Report #2029 7878225935",
       "history": [
         {
           "at": "2026-12-20T01:16Z",
@@ -597815,6 +597815,11 @@
           "at": "2026-12-20T01:26Z",
           "by": "claudecode",
           "what": "step 3 of 3 done: Since J6230: OWB 031/032/033/034 Short v05 gated at build, all PASS; HOS 013 cut v02 FAILs are the 3 waived by J6303. Report #2029 7878225935"
+        },
+        {
+          "at": "2026-12-20T01:26Z",
+          "by": "claudecode",
+          "what": "done: Since J6230 (17 Dec): every new pack was gated at build, with gate output newer than the render. OWB 031 global_auroras v05, 032 slow_motion_rain v05, 033 short04_miranda_cliff v05 and 034 short05 v05: picture_qa, polish_gate and music_gate all PASS (warnings only; v03's R02b FAIL is gone in v05). HOS 013 cut v02 (J6318): music PASS; the polish/picture_qa rc 1 comes only from the 3 FAILs waived in J6303 (0 unwaived). Noted for the Chief: check_all package-lint 011 schedule.past. 0 new FAILs, no fix jobs, zero spend. Report #2029 7878225935"
         }
       ],
       "remaining_action": "none",
