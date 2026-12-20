@@ -595601,9 +595601,14 @@
           "at": "2026-12-20T10:06Z",
           "by": "gemini",
           "what": "step 0 of 5 done: Claimed J6440 (non-maker of codex/claudecode J6439 v01); starting QA review"
+        },
+        {
+          "at": "2026-12-20T10:08Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Step 1 done: verified 39/39 SHA256SUMS, PR #2153 maker separation (codex/claudecode vs gemini), and independently re-ran gate_shorts_open, sfx_kit level, thumb_preview short, music_gate (all PASS)"
         }
       ],
-      "remaining_action": "Verify BUILD_v01, NAS SHA-256, hard gates and maker separation",
+      "remaining_action": "Watch full assembled v01 video across all 6 shots (lossless keyframe splits of 153 MB master)",
       "due": "2026-12-28T18:00:00Z",
       "kind": "qa",
       "required_capabilities": [
@@ -595620,9 +595625,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-20T10:06Z",
+        "at": "2026-12-20T10:08Z",
         "by": "gemini",
         "plan": [
           "Verify inputs, gates & SHA-256",
@@ -595631,7 +595636,7 @@
           "Audit packaging, cover & disclosure",
           "Write QA report PR & handoff"
         ],
-        "note": "Claimed J6440 (non-maker of codex/claudecode J6439 v01); starting QA review"
+        "note": "Step 1 done: verified 39/39 SHA256SUMS, PR #2153 maker separation (codex/claudecode vs gemini), and independently re-ran"
       }
     },
     {
