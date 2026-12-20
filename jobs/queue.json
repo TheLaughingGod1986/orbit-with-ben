@@ -603113,9 +603113,14 @@
           "at": "2026-12-20T18:44Z",
           "by": "claudecode",
           "what": "step 1 of 3 done: Read queue: J5669 open; J5717/J5729/J5678/J5924/J6044/J6046 blocked; J6252 now done (PR #1203). Condition NOT MET."
+        },
+        {
+          "at": "2026-12-20T18:44Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: Wait recorded on J5668 with --recheck J6529; next check 2026-12-21T18:45Z"
         }
       ],
-      "remaining_action": "Record the unmet condition on J5668 and finish this check",
+      "remaining_action": "Finish this check and post the report",
       "kind": "review",
       "recheck_of": "J5668",
       "due": "2026-12-13T18:00:00+00:00",
@@ -603129,7 +603134,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 3,
         "at": "2026-12-20T18:44Z",
         "by": "claudecode",
@@ -603138,7 +603143,7 @@
           "Record wait on J5668",
           "Finish and report"
         ],
-        "note": "Read queue: J5669 open; J5717/J5729/J5678/J5924/J6044/J6046 blocked; J6252 now done (PR #1203). Condition NOT MET."
+        "note": "Wait recorded on J5668 with --recheck J6529; next check 2026-12-21T18:45Z"
       },
       "taskKeys": [
         "HOS:011"
