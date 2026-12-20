@@ -602070,13 +602070,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-20T15:14Z",
-      "eta": "2026-12-20T17:14Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-20T15:06Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J6518-admin codex/j6518-admin",
       "history": [
         {
           "at": "2026-12-20T15:06Z",
@@ -602117,6 +602117,11 @@
           "at": "2026-12-20T15:17Z",
           "by": "codex",
           "what": "step 3 of 3 done: Completed in local commit 510c619608: corrected J6516 and closed publication J6517 on isolated branch; queue invariants and 37 privacy/identity tests pass. Push rejected by automatic review, so live queue unchanged."
+        },
+        {
+          "at": "2026-12-20T15:17Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J6518-admin codex/j6518-admin"
         }
       ],
       "remaining_action": "Publish the completed queue corrections through Claude Code",
@@ -602133,6 +602138,11 @@
           "Record merge decision"
         ],
         "note": "Completed in local commit 510c619608: corrected J6516 and closed publication J6517 on isolated branch; queue invariants "
+      },
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6518-admin codex/j6518-admin",
+        "check_at": "2026-12-20T21:17:44+00:00"
       }
     }
   ],
