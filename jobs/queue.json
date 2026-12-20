@@ -600827,13 +600827,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-20T11:36Z",
+      "status": "done",
+      "by": "codex",
+      "since": "2026-12-20T11:51Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-20T11:35Z",
-      "result": "parked for Chief: merge records PR #2164 (2BiLhdzZxIg UPLOADS.json, BUFFER_POSTS.json, upload result, API + Studio readbacks, open-gate library). 2BiLhdzZxIg is Private, scheduled 2026-12-25T11:30:00Z, en-GB captions serving, custom cover set, Related G5uMANXHtNU set and hard-reload verified 11:44Z, Buffer mirrored IG/FB/Threads. DO NOT UPLOAD AGAIN.",
+      "result": "Chief KEEP: accepted completed upload and all six records files; PR 2164 merged on main 8b3def22fadb14a091a143b7fa8d50f39a30ef77, GitHub MERGED. Ben v05 watch OK 7885888474; readbacks: 2BiLhdzZxIg Private 2026-12-25T11:30:00Z, en-GB captions, Related G5uMANXHtNU, Buffer mirrors. Ruling jobs/reviews/J6504/CHIEF_RULING.md. Next: existing scheduled release and routine snapshot/Buffer readback; no blocker. DO NOT UPLOAD AGAIN.",
       "history": [
         {
           "at": "2026-12-20T11:35Z",
@@ -600884,9 +600884,24 @@
           "at": "2026-12-20T11:45Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: merge records PR #2164 (2BiLhdzZxIg UPLOADS.json, BUFFER_POSTS.json, upload result, API + Studio readbacks, open-gate library). 2BiLhdzZxIg is Private, scheduled 2026-12-25T11:30:00Z, en-GB captions serving, custom cover set, Related G5uMANXHtNU set and hard-reload verified 11:44Z, Buffer mirrored IG/FB/Threads. DO NOT UPLOAD AGAIN."
+        },
+        {
+          "at": "2026-12-20T11:51Z",
+          "by": "codex",
+          "what": "reopened"
+        },
+        {
+          "at": "2026-12-20T11:51Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-20T11:52Z",
+          "by": "codex",
+          "what": "done: Chief KEEP: accepted completed upload and all six records files; PR 2164 merged on main 8b3def22fadb14a091a143b7fa8d50f39a30ef77, GitHub MERGED. Ben v05 watch OK 7885888474; readbacks: 2BiLhdzZxIg Private 2026-12-25T11:30:00Z, en-GB captions, Related G5uMANXHtNU, Buffer mirrors. Ruling jobs/reviews/J6504/CHIEF_RULING.md. Next: existing scheduled release and routine snapshot/Buffer readback; no blocker. DO NOT UPLOAD AGAIN."
         }
       ],
-      "remaining_action": "Posting thread report and parking J6504 for Chief to merge PR #2164",
+      "remaining_action": "Done; existing scheduled release on 25 December at 11:30 UTC, then routine snapshot and Buffer readback",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -600908,6 +600923,9 @@
         "version": "v05",
         "handled": true
       },
+      "taskKeys": [
+        "OWB:031"
+      ],
       "progress": {
         "step": 5,
         "of": 6,
@@ -600923,9 +600941,7 @@
         ],
         "note": "PR #2164 opened (UPLOADS.json, BUFFER_POSTS.json, library.json, upload result, API + Studio readbacks); no local/worktre"
       },
-      "taskKeys": [
-        "OWB:031"
-      ]
+      "done_ref": "8b3def22fadb14a091a143b7fa8d50f39a30ef77"
     }
   ],
   "focus": [
