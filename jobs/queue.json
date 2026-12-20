@@ -600181,13 +600181,13 @@
       "stage": "",
       "after": "J6497",
       "eta_min": 20,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-20T10:39Z",
-      "eta": "2026-12-20T10:59Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-20T09:43Z",
-      "result": "",
+      "result": "Waiting for: An eligible non-producer Chief must decide HOS PR 1222 at c798d69de1f46d7d95c9c415cf5e85d134d3062a after J6497. Codex produced this head in J6496 and cannot supply the explicitly required independent Chief decision. Claude is marked unavailable until 2026-12-20T14:41:00Z; recheck actual availability and eligibility, never approve or release from elapsed time alone. J5926 remains STOPPED and J4659 held.",
       "history": [
         {
           "at": "2026-12-20T09:43Z",
@@ -600228,6 +600228,16 @@
           "at": "2026-12-20T10:40Z",
           "by": "codex",
           "what": "step 1 of 3 done: Confirmed J6496 producer is codex at PR 1222 head c798d69d; J6498 requires a non-producer Chief. J6497 recommendation exists but does not waive independence."
+        },
+        {
+          "at": "2026-12-20T10:41Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: An eligible non-producer Chief must decide HOS PR 1222 at c798d69de1f46d7d95c9c415cf5e85d134d3062a after J6497. Codex produced this head in J6496 and cannot supply the explicitly required independent Chief decision. Claude is marked unavailable until 2026-12-20T14:41:00Z; recheck actual availability and eligibility, never approve or release from elapsed time alone. J5926 remains STOPPED and J4659 held."
+        },
+        {
+          "at": "2026-12-20T10:41Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-20T14:45:00Z"
         }
       ],
       "remaining_action": "Obtain the required non-producer Chief decision",
@@ -600246,6 +600256,11 @@
           "Record Chief decision"
         ],
         "note": "Confirmed J6496 producer is codex at PR 1222 head c798d69d; J6498 requires a non-producer Chief. J6497 recommendation ex"
+      },
+      "hold": {
+        "type": "dependency",
+        "condition": "An eligible non-producer Chief must decide HOS PR 1222 at c798d69de1f46d7d95c9c415cf5e85d134d3062a after J6497. Codex produced this head in J6496 and cannot supply the explicitly required independent Chief decision. Claude is marked unavailable until 2026-12-20T14:41:00Z; recheck actual availability and eligibility, never approve or release from elapsed time alone. J5926 remains STOPPED and J4659 held.",
+        "check_at": "2026-12-20T14:45:00Z"
       }
     },
     {
