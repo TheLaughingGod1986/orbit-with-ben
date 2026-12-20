@@ -148,11 +148,11 @@ Studio reads for Shorts aired in the last 14 days. Stayed to watch: PASS 60%+, W
 
 | Short | Age | Studio views | Stayed | Verdict | Avg viewed | Verdict |
 |---|---:|---:|---:|---|---:|---|
-| [What Is a Leyden Jar?](https://youtu.be/WRbU25M0joY) | 4 d | 67 | 48.4% | too few to judge | 58.4% | too few to judge |
+| [What Is a Leyden Jar?](https://youtu.be/WRbU25M0joY) | 4 d | 68 | 49.2% | too few to judge | 56.6% | too few to judge |
 | [Why Do Astronauts Float in Space?](https://youtu.be/TRkMMfqGez4) | 6 d | 189 | 32.0% | MISS | 83.3% | PASS |
 | [Who Proved Lightning Is Electricity?](https://youtu.be/WFg4FpyoEkE) | 7 d | 321 | 27.4% | MISS | 467.6% | LOOP |
 | [When Did Halley's Comet Come Back?](https://youtu.be/FZTj5Pt8ae4) | 8 d | 27 | 39.1% | too few to judge | 70.8% | too few to judge |
-| [What Were Franklin's Bells?](https://youtu.be/zNcWUK-9SzU) | 11 d | 44 | 30.0% | too few to judge | 157.9% | too few to judge |
+| [What Were Franklin's Bells?](https://youtu.be/zNcWUK-9SzU) | 11 d | 45 | 30.0% | too few to judge | 157.9% | too few to judge |
 | [Did an Apple Fall on Newton's Head?](https://youtu.be/3QEIJ2I8q9s) | 13 d | 4 | 100.0% | too few to judge | 63.9% | too few to judge |
 
 Stayed to watch: 0 of 2 judged Shorts at 60%+. Average viewed: 2 of 2 at 70%+.

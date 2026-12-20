@@ -249,12 +249,13 @@ Studio reads for Shorts aired in the last 14 days. Stayed to watch: PASS 60%+, W
 
 | Short | Age | Studio views | Stayed | Verdict | Avg viewed | Verdict |
 |---|---:|---:|---:|---|---:|---|
-| [What Happens When Gliese 710 Passes Through the Oort Cloud?](https://youtu.be/f17XCtUmN-g) | 3 d | 293 | 36.5% | MISS | 73.5% | PASS |
-| [Why Is Flying on Titan 28 Times Easier Than on Earth?](https://youtu.be/fZRMJoSjkhs) | 5 d | 283 | 32.2% | MISS | 60.4% | WATCH |
-| [What If the Solar Wind Blew Earth's Atmosphere Into Space?](https://youtu.be/QEoYKIVvKBA) | 7 d | 722 | 33.0% | MISS | 62.1% | WATCH |
+| [How Would You Light a Fire on Titan?](https://youtu.be/McBNig_XScA) | 44 h (early) | 1176 | 37.0% | MISS | 74.1% | PASS |
+| [What Happens When Gliese 710 Passes Through the Oort Cloud?](https://youtu.be/f17XCtUmN-g) | 3 d | 303 | 37.0% | MISS | 75.3% | PASS |
+| [Why Is Flying on Titan 28 Times Easier Than on Earth?](https://youtu.be/fZRMJoSjkhs) | 5 d | 288 | 32.4% | MISS | 60.9% | WATCH |
+| [What If the Solar Wind Blew Earth's Atmosphere Into Space?](https://youtu.be/QEoYKIVvKBA) | 7 d | 723 | 33.0% | MISS | 62.1% | WATCH |
 | [What Did New Horizons Discover Inside Pluto's Frozen Heart?](https://youtu.be/HuPpNmB61HE) | 8 d | 462 | 43.6% | MISS | 74.7% | PASS |
 | [How Many Geminids Can You See on December 13?](https://youtu.be/8A81QH9kNAA) | 9 d | 489 | 35.8% | MISS | 66.3% | WATCH |
 | [What Will the Night Sky Look Like When Gliese 710 Arrives?](https://youtu.be/lsOCcIYCud0) | 10 d | 1242 | 40.3% | MISS | 94.9% | PASS |
 | [Was Pluto a Frozen Fossil Where Nothing Changes?](https://youtu.be/fpc_Z3RkN_U) | 12 d | 431 | 33.2% | MISS | 70.5% | PASS |
 
-Stayed to watch: 0 of 7 judged Shorts at 60%+. Average viewed: 4 of 7 at 70%+.
+Stayed to watch: 0 of 8 judged Shorts at 60%+. Average viewed: 5 of 8 at 70%+.
