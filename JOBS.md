@@ -102,6 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6516 | mini | open (after J6515) | – | – | qa · Quadrantids dated Short: non-maker re-check of v02 |  |
 | J6517 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6515 via Claude Code after privacy review (c51f22898e) |  |
 | J6518 | mini | blocked | codex | – | assembly · Validate PR 2169 for safe Chief merge |  |
+| J6519 | mini | open | – | – | for claudecode · assembly · Publish J6518 via Claude Code after privacy review (510c619608) |  |
 
 Recently finished:
 
