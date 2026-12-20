@@ -597704,9 +597704,14 @@
           "at": "2026-12-20T01:12Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-20T01:12Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Privacy-review and publish J6469's commit, then park the PR for merge",
+      "remaining_action": "Check J6469 state and the branch, review the diff, push and open a PR",
       "for": "claudecode",
       "kind": "assembly",
       "publish_key": "owb@c4c837c4ba",
@@ -597716,8 +597721,11 @@
         "of": 3,
         "at": "2026-12-20T01:12Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check job and branch",
+          "Privacy review of diff",
+          "Push and open PR"
+        ]
       }
     }
   ],
