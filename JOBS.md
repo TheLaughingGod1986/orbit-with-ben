@@ -101,7 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6515 | mini | blocked | codex | – | assembly · Quadrantids dated Short: v02 polish (s04 Sun scale and grade, house encode) |  |
 | J6516 | mini | open (after J6515) | – | – | qa · Quadrantids dated Short: non-maker re-check of v02 |  |
 | J6517 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6515 via Claude Code after privacy review (c51f22898e) |  |
-| J6518 | mini | open | – | – | assembly · Validate PR 2169 for safe Chief merge |  |
+| J6518 | mini | claimed | codex | 2026-12-20T17:08Z | assembly · Validate PR 2169 for safe Chief merge |  |
 
 Recently finished:
 
