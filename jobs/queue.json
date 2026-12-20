@@ -603499,13 +603499,13 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-20T21:41Z",
-      "eta": "2026-12-20T22:41Z",
+      "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-20T21:28Z",
-      "result": "",
+      "result": "Chief ACCEPT: PR #2173 confirmed MERGED; audit and ruling on main at 1a2f9bae2e. Ruling jobs/reviews/J6533/REVIEW.md. Zero new live fixes; evidence consistency and 13 privacy tests passed. Expected analytics-only CI exclusion accepted under J2531. Corrected report-only dates: J5023 check 2026-12-27T18:05Z; J5220/J4155 checks 2026-12-30T18:05Z; J4155 dependency J4153 retained. Holds unchanged. No Studio changes, public playback or spend.",
       "history": [
         {
           "at": "2026-12-20T21:28Z",
@@ -603551,6 +603551,11 @@
           "at": "2026-12-20T21:41Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-20T21:41Z",
+          "by": "codex",
+          "what": "done: Chief ACCEPT: PR #2173 confirmed MERGED; audit and ruling on main at 1a2f9bae2e. Ruling jobs/reviews/J6533/REVIEW.md. Zero new live fixes; evidence consistency and 13 privacy tests passed. Expected analytics-only CI exclusion accepted under J2531. Corrected report-only dates: J5023 check 2026-12-27T18:05Z; J5220/J4155 checks 2026-12-30T18:05Z; J4155 dependency J4153 retained. Holds unchanged. No Studio changes, public playback or spend."
         }
       ],
       "remaining_action": "Chief merges PR #2173",
@@ -603576,7 +603581,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "1a2f9bae2e"
     },
     {
       "id": "J6534",

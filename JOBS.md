@@ -99,12 +99,12 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6506 | mini | blocked | – | – | thumb · Field Order History B-29 long RqYjADxvJy8: repackage the thumbnail in the house band layout after the readout |  |
 | J6507 | mini | blocked | – | – | studio · Field Order History: check the four rising films' end screens for a TV audience, after the readout |  |
 | J6521 | mini | blocked | codex | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
-| J6533 | mini | claimed | codex | 2026-12-20T22:41Z | listing · Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) |  |
 | J6534 | mini | open | – | – | studio · Field Order History Hobart's Funnies vmGsNriZV4g: fix the thumbnail credit line before launch |  |
 | J6535 | mini | blocked | – | – | studio · Field Order History: fix the thumbnail credit line on the five swapped films, after the readout |  |
 
 Recently finished:
 
+- J6533 done: Backlog OWB: listing check on the last 10 live videos (chapters, sources, end screens, Related) (Chief ACCEPT: PR #2173 confirmed MERGED; audit and ruling on main at 1a2f9bae2e. Ruling jobs/reviews/J6533/REVIEW.md. Zero new live fixes; evidence consistency and 13 privacy tests passed. Expected analytics-only CI exclusion accepted under J2531. Corrected report-only dates: J5023 check 2026-12-27T18:05Z; J5220/J4155 checks 2026-12-30T18:05Z; J4155 dependency J4153 retained. Holds unchanged. No Studio changes, public playback or spend.)
 - J6532 done: Verify condition for J6521 (J6521 NOT reopened: original Chief gate unmet (unchanged owb-short-from-locked refill duplicate of cancelled J6511 PR #2167 / J6502 c90616fdf0; no new bounded brief, NAS/public-idea inventory, or newly locked OWB long since 20 Dec 13:22Z). Capability check: gemini passed audio_input+moving_video_input probe (19:38Z + 20:05Z session); codex audio-only; claudecode neither. Recorded wait --type input --recheck J6532 on J6521 (next check 2026-12-21T20:00Z) and posted report #7893645740 for Chief disposition. £0 spend, no live/media changes.)
 - J6531 done: Quadrantids dated Short: stage the kept v02 for Ben's watch (done)
 - J6530 done: Verify condition for J4643 (J4643 condition NOT MET at 19:22Z 20 Dec. J5668 still blocked (own hold NOT MET per J6529 at 18:44Z 20 Dec, next 21 Dec 18:45Z: no corrected window for all 38 rows, none accepted); J5669 acceptance still open, no entry since 12 Dec 23:36Z. Recorded with wait J4643 --recheck J6530 (c2e80610); next check 2026-12-21T19:30Z, after J5668's 18:45Z recheck.)
@@ -114,4 +114,3 @@ Recently finished:
 - J6526 done: Verify condition for J4340 (Condition NOT MET at 2026-12-20T18:40:39Z: live oEmbed HTTP 403 for oASsmqZfWU4 and 69v9sLTwkMI, corroborating Mini authenticated Data API v3 reads at 18:07Z-18:37Z (J6522-J6525), 2026-12-20 snapshot, and UPLOADS.json confirming oASsmqZfWU4 ('Uranus Facts: What Knocked This Planet Onto Its Side?', J6375 PR #2106) is private with publishAt=2026-12-27T18:00:00Z (rescheduled from 20 Dec in J6367 PR #2099, commit 12dbffc96e) and 69v9sLTwkMI is private with publishAt=2027-01-06T11:30:00Z. Updated J4340 hold via jobs.py wait --type public --check-at 2026-12-27T18:35:00Z --recheck J6526 (MacBook has no Data API .env/CDP 9223; next check on Mini must confirm privacyStatus=public via authenticated Data API v3). No YouTube/Studio edits, no PR needed, £0. Reported on studio thread #2029 (issuecomment-7892359498).)
 - J6525 done: Verify condition for J2986 (done)
 - J6524 done: Verify condition for J2895 (done)
-- J6523 done: Verify condition for J4000 (done)
