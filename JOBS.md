@@ -106,7 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6486 | mini | blocked | claudecode | – | review · Field Order History rules review 9YeKm3e2xto 7d |  |
 | J6487 | mini | blocked | gemini | – | studio · Field Order History channel totals read 2026-12-20 |  |
 | J6489 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
-| J6490 | mini | open | – | – | review · Verify condition for J6469 |  |
+| J6490 | mini | claimed | claudecode | 2026-12-20T09:14Z | review · Verify condition for J6469 |  |
 
 Recently finished:
 
