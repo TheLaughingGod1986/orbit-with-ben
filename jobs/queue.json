@@ -552785,9 +552785,14 @@
           "at": "2026-12-20T01:01Z",
           "by": "relay",
           "what": "condition verification queued: J6470"
+        },
+        {
+          "at": "2026-12-20T01:15Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-21T01:00:00Z"
         }
       ],
-      "remaining_action": "Wait for J5989 FIX A-D, independent non-producer review, fresh Claude Chief acceptance, and bounded 01:00-06:00Z single-row copy proof",
+      "remaining_action": "Wait for fresh Claude Chief acceptance of HOS PR 1131 (7c7677d4) and PR 1221 (J6472), controller integration/review, and bounded 01:00-06:00Z single-row copy proof",
       "kind": "assembly",
       "plain": "Moves old leftover copies of History of Science scripts off the Mac mini into the NAS archive overnight, checking every file",
       "mini_only": true,
@@ -552806,12 +552811,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "NOT MET (J6396 recheck, 19 Dec 2026 01:21Z): HOS PRs unchanged since 15 Dec (0 comments, 0 reviews) - J5991 PR 1127 OPEN e6affff0, J5992 PR 1129 OPEN 986c2783, J5989 PR 1128 OPEN 744f99f2, unified PR 1131 OPEN 1e0585b7, J5998 review PR 1132 OPEN 84ace13b (FIX A-D). HOS main d4562eb9; no commit since 15 Dec touches jobs/reviews/J4981, J5989 or J5926; OWB jobs/reviews/J5989, J5926, J5296 unchanged; no J5926/J5989 Chief message on the studio thread. J5989 still blocked, J5996 still open. FIX A-D not landed, no independent review of a fixed revision, no fresh Claude/Chief acceptance, no single-row copy proof. NAS mounted but J5926 stays STOPPED; zero files moved or touched. Recheck at next NAS window 2026-12-20T01:00Z; never release from date alone.",
-        "check_at": "2026-12-20T02:01:01+00:00",
-        "last_recheck": "J6396",
-        "checked_at": "2026-12-19T01:20:10+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6470"
+        "condition": "NOT MET (J6470 recheck, 20 Dec 2026 01:15Z): Progress today - HOS PR 1132 (J5998 FIX A-D, 84ace13b) merged to HOS main 5599174d at 00:47Z, unified PR 1131 updated to 7c7677d4 at 01:02Z, and J6472 independent Gemini re-verification opened PR 1221 (28280a00, ACCEPT rec) at 01:10Z. Still unmet - HOS PR 1131 (7c7677d4) and PR 1221 (28280a00) remain OPEN (0 comments, 0 reviews), legacy PRs 1122/1127/1128/1129 remain OPEN, J5989 still blocked (in Chief duties for Claude), J5996 still open, OWB jobs/reviews/J5989 unchanged since c6e49de1c7. No fresh Claude Chief acceptance yet, no controller integration/review (supervisor, namespace wiring, lease, mount pinning, probes, 13-row audit, 4-removed-root disposition), and no separately authorised bounded 01:00-06:00Z single-row copy proof. NAS mounted but J5926 stays STOPPED and J4659 held; zero files moved or touched. Recheck at next NAS window 2026-12-21T01:00Z; never release from date alone.",
+        "check_at": "2026-12-21T01:00:00Z",
+        "last_recheck": "J6470",
+        "checked_at": "2026-12-20T01:15:57+00:00",
+        "checked_by": "gemini"
       }
     },
     {
