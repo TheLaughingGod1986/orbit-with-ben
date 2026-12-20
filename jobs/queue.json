@@ -599900,10 +599900,10 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
-      "by": "codex",
-      "since": "2026-12-20T09:53Z",
-      "eta": "2026-12-20T10:53Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-20T09:43Z",
       "result": "",
@@ -599937,6 +599937,11 @@
           "at": "2026-12-20T09:56Z",
           "by": "codex",
           "what": "step 1 of 3 done: Inspected all review findings; isolated incomplete checkpoint in /Users/benjaminoats/_desk/J6496-hos on codex/J6476-controller; 26 unique tests pass. No NAS operations."
+        },
+        {
+          "at": "2026-12-20T09:56Z",
+          "by": "codex",
+          "what": "released: Incomplete committed checkpoint: /Users/benjaminoats/_desk/J6496-hos branch codex/J6476-controller. Read jobs/reviews/J6476/J6496_CHECKPOINT.md; mandatory live probes, TimeoutExpired handling, full regression coverage, artifact hashes and validation remain. No independent review requested yet; no NAS operations."
         }
       ],
       "remaining_action": "Finish probe enforcement, process cleanup and regression coverage",
