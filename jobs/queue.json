@@ -597810,22 +597810,35 @@
           "at": "2026-12-20T01:17Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-20T01:26Z",
+          "by": "claudecode",
+          "what": "step 3 of 3 done: Since J6230: OWB 031/032/033/034 Short v05 gated at build, all PASS; HOS 013 cut v02 FAILs are the 3 waived by J6303. Report #2029 7878225935"
         }
       ],
-      "remaining_action": "Inventory OWB and HOS renders since 17 Dec",
+      "remaining_action": "none",
       "kind": "qa",
       "backlog": "both-qa-sweep",
       "progress": {
-        "step": 0,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-20T01:17Z",
+        "at": "2026-12-20T01:26Z",
         "by": "claudecode",
         "plan": [
           "Inventory renders since J6230",
           "Run gates on ungated packs",
           "Post report and fix jobs"
-        ]
-      }
+        ],
+        "note": "Since J6230: OWB 031/032/033/034 Short v05 gated at build, all PASS; HOS 013 cut v02 FAILs are the 3 waived by J6303. Re"
+      },
+      "taskKeys": [
+        "OWB:031",
+        "OWB:032",
+        "OWB:033",
+        "OWB:034",
+        "HOS:013"
+      ]
     }
   ],
   "focus": [
