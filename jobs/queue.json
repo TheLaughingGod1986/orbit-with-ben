@@ -1,5 +1,5 @@
 {
-  "next_id": 6509,
+  "next_id": 6510,
   "jobs": [
     {
       "id": "J0001",
@@ -509245,6 +509245,11 @@
           "at": "2026-12-20T12:12Z",
           "by": "claude",
           "what": "Ben, 20 Dec ~12:10 London, in chat: 'Great good plan' (after the Higgins read): hold Higgins until the readout; the next scripts get into the story within the first 2 minutes (Higgins slides from 85% at 0:30 to about 66% by 2:00) and lean into ship and engineering stories (90% Suggested, from maritime-history videos); subscribers are looked at after the readout, through end screens for a TV-heavy audience (TV is 91.7% of Higgins' watch time, 0 subscribers)."
+        },
+        {
+          "at": "2026-12-20T12:30Z",
+          "by": "claude",
+          "what": "Ben, 20 Dec in chat: 'Ok sounds good, let's make sure the views and yt recommendations keep growing and keep improving our videos and stats'. Readout additions: (1) the channel's subscriber rate (subscribers per 1,000 views, and per film where Studio shows it), next to hours. YouTube's lower tier needs 3,000 h plus 500 subscribers, and ads need 4,000 h plus 1,000. The channel has 2 subscribers and about 1 per 650 views, so subscribers, not hours, are the gate. (2) Test 3 (Hobart's) now launches with the machine thumbnail B (J6509); compare it with Dambusters (person title plus machine picture)."
         }
       ],
       "remaining_action": "Fill the results table from the 48-hour Studio reads, judge each against its pass mark, tell Ben what changes",
@@ -601296,6 +601301,36 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J6509",
+      "title": "Field Order History Hobart's Funnies vmGsNriZV4g: launch with the tank thumbnail B (43 STEEL CHAINS) instead of the portrait",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "**Chief ruling (claude, 20 Dec 2026), after Ben: 'let's make sure the views and YT recommendations keep growing'.** Hobart's Funnies vmGsNriZV4g (Private, scheduled Tue 22 Dec 17:00Z) launches with its built Option B, not A.\n\n**Why the change from J5521's pick of A (11 Dec), on data that did not exist then:**\n- The four FOH films that took off on 19-20 Dec all show one clear machine under the band: WOODEN BOAT, NO GUNS, 6-G DIVE, 60 FEET HIGH.\n- Dambusters pairs a person-led title with a machine picture and has the best early click rate yet (2.7% at 16 h).\n- B (IWM H 38079, a Sherman Crab flail tank spinning its chains, hook `43 STEEL CHAINS` from narration line 41) matches that. A is a portrait (`FIRED. RECALLED.`).\n- Breakout Test 3's variable is the person-led **title**, which stays. A machine thumbnail like the other tests' makes the title the cleaner variable.\n\n**Steps (before launch):**\n1. Reload vmGsNriZV4g in the FOH Studio browser (lesson 8). If the title, description, thumbnail or schedule differs from the records (title `Britain Forced Out Its Best Tank General. Then It Needed Him for D-Day`, thumbnail A sha f73c8fab..., Private, publishAt 2026-12-22T17:00:00Z), keep it and park for the Chief. Confirm no Test & Compare is set.\n2. Put B (`010_J5434_B_v01.jpg` on the film's studio-live 08_Thumbs/J5434_v01, sha256 f00bf43161deab5b543315afbe2e5df1c5a6945b48fa173686df0039eee7fdc3) beside the four risers' live thumbnails at 168x94 with the 23:37 badge. If the tank does not read clearly, park for the Chief instead of swapping.\n3. Set B as the single custom thumbnail. Make no Test & Compare. Change nothing else: title, description, schedule, end screen (Subscribe + Higgins), captions, Altered=Yes.\n4. Read back through Studio and the Data API (maxres compared to B). Record the swap time in ww2-channel `02_Video-Projects/010_*/status.json`, beside Test 3's row in orbit-with-ben `05_Analytics/tests/BREAKOUT_TESTS_2026-12.md`, and on the studio thread.\n\n£0. Must be done before 17:00Z Tue 22 Dec; if it cannot be, launch with A and say so. Never play the video.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 25,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-20T12:30Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T12:30Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Before launch, swap Hobart's scheduled thumbnail from the portrait (A) to the flail-tank B and read it back",
+      "due": "2026-12-21T18:00:00Z",
+      "kind": "studio",
+      "plain": "Giving Hobart's Funnies a tank thumbnail before it launches on Tuesday, matching the four films that took off"
     }
   ],
   "focus": [
