@@ -591586,6 +591586,11 @@
           "at": "2026-12-20T07:00Z",
           "by": "relay",
           "what": "condition verification queued: J6488"
+        },
+        {
+          "at": "2026-12-20T07:02Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-20T13:00:00Z"
         }
       ],
       "remaining_action": "Merge the approved Darwin thumbnail records once the repository package check is green",
@@ -591619,12 +591624,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "UNMET at 01:05Z 20 Dec: HOS PR #1220 head still 280c1be3; contract check still FAIL (run 50550621087, [schedule.past]) because origin/main 02_Video-Projects/011_Surgery-Before-Anaesthesia/11_Upload-Package/PACKAGE_MANIFEST.json still has schedule 2026-12-17T18:00:00.000Z (last touched 25 Nov 068e1d87), although the 18 Dec ruling 47fcf679 moved 011 air to 11 Feb 2027 provisional. No queued job fixes the 011 manifest schedule. Needs: authorized HOS 011 manifest schedule update on main (Chief), then rerun PR #1220 checks, then Chief merge. Do not rebuild thumbnails or waive the contract.",
-        "check_at": "2026-12-20T08:00:06+00:00",
-        "last_recheck": "J6471",
-        "checked_at": "2026-12-20T01:02:26+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6488"
+        "condition": "UNMET at 07:02Z 20 Dec (J6488): HOS PR #1220 still OPEN, head still 280c1be3; contract check still FAIL (run 50550621087, [schedule.past]); origin/main 02_Video-Projects/011_Surgery-Before-Anaesthesia/11_Upload-Package/PACKAGE_MANIFEST.json still has schedule 2026-12-17T18:00:00.000Z (last touched 25 Nov 068e1d87), although the 18 Dec ruling 47fcf679 moved 011 air to 11 Feb 2027 provisional. No queued job or open HOS PR fixes the 011 manifest schedule. Needs: authorized HOS 011 manifest schedule update on main (Chief), then rerun PR #1220 checks, then Chief merge. Do not rebuild thumbnails or waive the contract.",
+        "check_at": "2026-12-20T13:00:00Z",
+        "last_recheck": "J6488",
+        "checked_at": "2026-12-20T07:02:34+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
