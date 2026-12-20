@@ -490083,13 +490083,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 25,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-20T07:32Z",
-      "eta": "2026-12-20T07:57Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-09T00:25Z",
-      "result": "",
+      "result": "parked for Chief: review, reconcile and merge open PR #2156 (sibling J6485/J6491 head f5e1cb7e, Rules check green, 22/22 field-order tests), which already imports FOH 006 Mosquito (9YeKm3e2xto) 7d (12-18 Dec 2026 Pacific) including reachBySource (Suggested 332/1.2%, Search 66/1.5%, Browse 53/0%, External/Other null with missing reasons) and searchTerms (carpenters reaction 1, cl 415 1, the carpenters reaction 1 of 7 search views), plus audience/Test & Compare (48h already merged in PR #2002). Independently verified live on FOH Studio CDP 9222 at 2026-12-20T07:36:49Z-07:37:09Z (UCu94mInMFosxu3W0H6jlI6Q, tab reused, video not played) matching PR #2156 verbatim, and verified scorecard.reach() (picks7d=385, picked=yes). Note for Chief: PR #2156 (readAt 06:46:25Z, watchHours 24.4) is now CONFLICTING (DIRTY) against main c3145926 because PR #2157 (J6487 channelTotals readAt 06:52:45Z, watchHours 36) merged at 07:30:01Z; J5226's 19 Dec file is also stale vs main. No duplicate PR opened; reconciling and merging PR #2156 (preserving J6487 06:52:45Z / 36h totals alongside J6485 9YeKm3e2xto 7d) satisfies both J6485 and J5226 and unblocks J6486.",
       "history": [
         {
           "at": "2026-12-09T00:25Z",
@@ -490235,6 +490235,11 @@
           "at": "2026-12-20T07:37Z",
           "by": "gemini",
           "what": "step 3 of 4 done: Independently verified live FOH Studio CDP 9222 (07:36:49Z-07:37:09Z, UCu94mInMFosxu3W0H6jlI6Q, tab reused, video not played) matches open PR #2156 (J6485/J6491 head f5e1cb7e) verbatim: 453 impr / 1.1% CTR (Suggested 332/1.2%, Search 66/1.5%, Browse 53/0%, Ch pages 2/0%, Direct/unknown 5v, External/Other absent); search terms carpenters reaction (1), cl 415 (1), the carpenters reaction (1) of 7 search views. Verified scorecard.reach() (picks7d=385, picked=yes). No duplicate PR opened; PR #2156 is CONFLICTING vs main c3145926 (J6487 06:52:45Z / 36h)."
+        },
+        {
+          "at": "2026-12-20T07:37Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: review, reconcile and merge open PR #2156 (sibling J6485/J6491 head f5e1cb7e, Rules check green, 22/22 field-order tests), which already imports FOH 006 Mosquito (9YeKm3e2xto) 7d (12-18 Dec 2026 Pacific) including reachBySource (Suggested 332/1.2%, Search 66/1.5%, Browse 53/0%, External/Other null with missing reasons) and searchTerms (carpenters reaction 1, cl 415 1, the carpenters reaction 1 of 7 search views), plus audience/Test & Compare (48h already merged in PR #2002). Independently verified live on FOH Studio CDP 9222 at 2026-12-20T07:36:49Z-07:37:09Z (UCu94mInMFosxu3W0H6jlI6Q, tab reused, video not played) matching PR #2156 verbatim, and verified scorecard.reach() (picks7d=385, picked=yes). Note for Chief: PR #2156 (readAt 06:46:25Z, watchHours 24.4) is now CONFLICTING (DIRTY) against main c3145926 because PR #2157 (J6487 channelTotals readAt 06:52:45Z, watchHours 36) merged at 07:30:01Z; J5226's 19 Dec file is also stale vs main. No duplicate PR opened; reconciling and merging PR #2156 (preserving J6487 06:52:45Z / 36h totals alongside J6485 9YeKm3e2xto 7d) satisfies both J6485 and J5226 and unblocks J6486."
         }
       ],
       "remaining_action": "Parking J5226 for Chief (without duplicate PR) and posting studio thread report",
