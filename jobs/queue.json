@@ -1,5 +1,5 @@
 {
-  "next_id": 6475,
+  "next_id": 6476,
   "jobs": [
     {
       "id": "J0001",
@@ -562878,6 +562878,11 @@
           "at": "2026-12-18T03:44Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-18T10:00:00Z"
+        },
+        {
+          "at": "2026-12-20T03:45Z",
+          "by": "relay",
+          "what": "condition verification queued: J6475"
         }
       ],
       "remaining_action": "Wait for the v06 correction, its independent review and the Chief decision",
@@ -562905,10 +562910,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (claudecode J6328, 18 Dec 03:50Z): no queue job J6232-J6327 commissions a P3:08b successor or proof-source observation; HOS merges since J6231 are J6224 (PR1183, disabled v06 only, no rebinding/arming), J6058 FIX (PR1143), J6032/J5988 rulings and J6252 graphics binding (PR1203), none an attributable replacement output or image acceptance. J6048 FIX and J6197 NO IMAGE ACCEPTANCE stand; J6115 permanent STOP; J6116/J6117 cancelled; J6044/J5924 and all film/Ben-watch holds remain. Needs a separately scoped proof-source observation, independent review and Chief decision before any live successor commission, then attributable output, independent image review and separate Chief acceptance. No Create, retry, acceptance or stage PASS authorised.",
-        "check_at": "2026-12-18T10:00:00Z",
+        "check_at": "2026-12-20T04:45:45+00:00",
         "last_recheck": "J6328",
         "checked_at": "2026-12-18T03:44:57+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6475"
       },
       "escalated_at": "2026-12-15T14:50Z"
     },
@@ -597894,6 +597900,37 @@
         "OWB:034",
         "HOS:013"
       ]
+    },
+    {
+      "id": "J6475",
+      "title": "Verify condition for J6046",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6046: NOT MET (claudecode J6328, 18 Dec 03:50Z): no queue job J6232-J6327 commissions a P3:08b successor or proof-source observation; HOS merges since J6231 are J6224 (PR1183, disabled v06 only, no rebinding/arming), J6058 FIX (PR1143), J6032/J5988 rulings and J6252 graphics binding (PR1203), none an attributable replacement output or image acceptance. J6048 FIX and J6197 NO IMAGE ACCEPTANCE stand; J6115 permanent STOP; J6116/J6117 cancelled; J6044/J5924 and all film/Ben-watch holds remain. Needs a separately scoped proof-source observation, independent review and Chief decision before any live successor commission, then attributable output, independent image review and separate Chief acceptance. No Create, retry, acceptance or stage PASS authorised.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6046 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-20T03:45Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T03:45Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for the v06 correction, its independent review and the Chief decision",
+      "kind": "review",
+      "recheck_of": "J6046",
+      "due": "2026-12-20T04:45:45+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
