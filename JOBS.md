@@ -98,7 +98,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6495 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6506 | mini | blocked | – | – | thumb · Field Order History B-29 long RqYjADxvJy8: repackage the thumbnail in the house band layout after the readout |  |
 | J6507 | mini | blocked | – | – | studio · Field Order History: check the four rising films' end screens for a TV audience, after the readout |  |
-| J6515 | mini | open | – | – | assembly · Quadrantids dated Short: v02 polish (s04 Sun scale and grade, house encode) |  |
+| J6515 | mini | claimed | codex | 2026-12-20T15:45Z | assembly · Quadrantids dated Short: v02 polish (s04 Sun scale and grade, house encode) |  |
 | J6516 | mini | open (after J6515) | – | – | qa · Quadrantids dated Short: non-maker re-check of v02 |  |
 
 Recently finished:
