@@ -597429,13 +597429,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-20T01:04Z",
-      "eta": "2026-12-20T03:04Z",
+      "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-20T00:48Z",
-      "result": "",
+      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J6469-wt codex/J6469-apophis-short",
       "history": [
         {
           "at": "2026-12-20T00:48Z",
@@ -597466,6 +597466,11 @@
           "at": "2026-12-20T01:11Z",
           "by": "codex",
           "what": "step 1 of 4 done: Source audit committed locally as c4c837c4ba; selected continuous lift conflicts with opening/payoff rules. No cut rendered or gate PASS claimed. Steps 2-4 await Chief scope. Direct publication rejected; handing the completed audit to Claude Code for privacy review."
+        },
+        {
+          "at": "2026-12-20T01:11Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J6469-wt codex/J6469-apophis-short"
         }
       ],
       "remaining_action": "Publish the source audit through Claude Code so Chief can scope a compliant Short",
@@ -597486,7 +597491,12 @@
       },
       "taskKeys": [
         "OWB:031"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6469-wt codex/J6469-apophis-short",
+        "check_at": "2026-12-20T07:11:11+00:00"
+      }
     },
     {
       "id": "J6470",
