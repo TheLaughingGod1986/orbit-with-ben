@@ -595596,9 +595596,14 @@
           "at": "2026-12-20T10:05Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-20T10:06Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J6440 (non-maker of codex/claudecode J6439 v01); starting QA review"
         }
       ],
-      "remaining_action": "Watch moving v01 cut and listen to audio, verify all gates/rules/packaging, and stage playable cut for Ben's Tue 29 Dec watch if PASS",
+      "remaining_action": "Verify BUILD_v01, NAS SHA-256, hard gates and maker separation",
       "due": "2026-12-28T18:00:00Z",
       "kind": "qa",
       "required_capabilities": [
@@ -595616,11 +595621,17 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-20T10:05Z",
+        "of": 5,
+        "at": "2026-12-20T10:06Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Verify inputs, gates & SHA-256",
+          "Watch full v01 video directly",
+          "Listen to full v01 audio & stems",
+          "Audit packaging, cover & disclosure",
+          "Write QA report PR & handoff"
+        ],
+        "note": "Claimed J6440 (non-maker of codex/claudecode J6439 v01); starting QA review"
       }
     },
     {
