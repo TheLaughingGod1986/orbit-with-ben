@@ -598320,16 +598320,21 @@
           "at": "2026-12-20T05:28Z",
           "by": "gemini",
           "what": "step 3 of 5 done: Reran targeted suites (22/22 controller, 111/111 J5989, 67/67 preflight) and executed 10 independent adversarial probes confirming concrete defects in hung-copy phase coverage, post-exit 05:55 cutoff, double kill_group/lease-release on timeout, static probes, and reserve/timeout wiring"
+        },
+        {
+          "at": "2026-12-20T05:30Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Confirmed repository check_all.sh (10/11 PASS; only pre-existing HOS 011 schedule.past FAIL, unchanged from base 941c3978); prepared J6478 REVIEW.md, verify_j6476_controller.py, and VERIFICATION_RESULTS.json recommending REQUEST CHANGES"
         }
       ],
-      "remaining_action": "Running repository check_all.sh to verify and disclose schedule.past failure",
+      "remaining_action": "Committing J6478 review findings, opening HOS PR, and posting desk report",
       "for": "gemini",
       "kind": "review",
       "plain": "Independently check the archive controller proposal and its failure safeguards",
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 5,
-        "at": "2026-12-20T05:28Z",
+        "at": "2026-12-20T05:30Z",
         "by": "gemini",
         "plan": [
           "Fetch PR #1222 and verify bindings/hashes",
@@ -598338,7 +598343,7 @@
           "Rerun targeted tests and verify schedule.past",
           "Write review PR and post desk report"
         ],
-        "note": "Reran targeted suites (22/22 controller, 111/111 J5989, 67/67 preflight) and executed 10 independent adversarial probes "
+        "note": "Confirmed repository check_all.sh (10/11 PASS; only pre-existing HOS 011 schedule.past FAIL, unchanged from base 941c397"
       }
     },
     {
