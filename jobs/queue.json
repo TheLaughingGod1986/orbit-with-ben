@@ -602702,9 +602702,14 @@
           "at": "2026-12-20T18:13Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-20T18:14Z",
+          "by": "claudecode",
+          "what": "step 1 of 2 done: Data API 18:13Z: oASsmqZfWU4 private, publishAt 2026-12-27T18:00Z (moved by J6367, PR #2099); oEmbed 403"
         }
       ],
-      "remaining_action": "Verify readiness: PLANNED 2027-01-22 11:30Z; parent oASsmqZfWU4 must be Public; new package/dry-run + full spacing recheck. CONDITIONAL on two approved non-Uranus buffers after 16 ",
+      "remaining_action": "Record the unmet public condition on the Uranus Short upload and close this check",
       "kind": "review",
       "recheck_of": "J2895",
       "due": "2026-12-16T18:00:00+00:00",
@@ -602718,13 +602723,19 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-20T18:13Z",
+        "step": 1,
+        "of": 2,
+        "at": "2026-12-20T18:14Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read Uranus long state",
+          "Record recheck and finish"
+        ],
+        "note": "Data API 18:13Z: oASsmqZfWU4 private, publishAt 2026-12-27T18:00Z (moved by J6367, PR #2099); oEmbed 403"
+      },
+      "taskKeys": [
+        "OWB:033"
+      ]
     }
   ],
   "focus": [
