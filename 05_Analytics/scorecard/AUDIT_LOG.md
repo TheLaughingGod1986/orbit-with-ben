@@ -220,3 +220,27 @@ never moved silently. The next audit re-checks the change on the newer films and
   - Dambusters (19 Dec) and Uranus (20 Dec) 48 h reads;
   - stakes words and short titles on new films only;
   - the format-test readouts on 22, 26 and 30 Dec.
+
+## 20 Dec 2026 (note for the Mon 21 Dec audit): what the FOH surge says about the score
+
+Ben, 20 Dec: *"What's this do to the score system"*. This is a note, not a change.
+
+- **The surge (public views, 06:40Z 20 Dec):** every FOH film that took off on 19-20 Dec scored 5 or 6:
+  - Higgins 6/6: 111 views (Studio 182).
+  - Stuka 6/6: 65 (130).
+  - Mosquito 5/6: 65 (82).
+  - Dambusters 5/6: a good start, 2.7% at 16 h.
+
+  The two 4/6 films are the weakest: Torpedoes 2 and B-29 21. So the score worked as a **floor**. It did not separate films inside 5-6: Mulberry (6/6) has 48 views and St Nazaire (5/6) has 21.
+- **The engine was Suggested, not search.**
+  - Higgins: 90% Suggested, 5% Search. Over half came from one maritime-history video (a 1976 tanker wreck) and 14% from a PT-boat video.
+  - The score's strongest part is search demand, which paid little.
+- **The 48 h outcome missed both late risers:**
+  - Higgins at 48 h: 51 impressions, all Search, 0 clicks.
+  - Stuka at 48 h: 105, all Search, 0%.
+  - Both took off at day 5-14, so a 48 h-only outcome labels them flat.
+- **To test on Monday (leave-one-out, adopt only at +0.05 or more):**
+  1. Record a **14-day and 28-day outcome** (impressions and Suggested share) next to the 48 h one. This is data only and changes no score.
+  2. A candidate **Suggested-fit** input: count the high-view videos from the last 12 months on neighbouring subjects that ours could sit beside (ship, aircraft and engineering history for FOH). Higgins' referrers suggest it matters.
+  3. Keep packaging out of the topic score. The thumbnail lessons go to FOH Rule 2 at the 24 Dec readout (J5436).
+- **Watch:** Hobart's Funnies (3/6, airs 22 Dec as breakout Test 3, launching with the tank thumbnail J6509) tests whether the floor holds for a low-search, person-led film.
