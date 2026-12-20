@@ -603855,9 +603855,14 @@
           "at": "2026-12-20T22:37Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Built 11_Upload-Package/PACKAGE_MANIFEST.json + en-GB SRT in wt-J6537; listing_package missing_fields=[], youtube:package --standalone --dry-run PASS (gate_shorts_open PASS, 0 duplicates, Private 2026-12-31T11:30:00Z)"
+        },
+        {
+          "at": "2026-12-20T22:38Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: UPLOADED ONCE as nd3qkDYgvpo (Private, publishAt 2026-12-31T11:30:00.000Z, thumbnail set, standalone registered; Buffer deferred beyond 7-day window for daily check). DO NOT UPLOAD AGAIN."
         }
       ],
-      "remaining_action": "Upload Quadrantids Short v02 once as Private scheduled 2026-12-31T11:30:00Z via youtube:package --standalone",
+      "remaining_action": "Set en-GB languages & upload en-GB SRT captions, verify cover & settings in Studio CDP 9223, read back API + Studio",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -603880,9 +603885,9 @@
         "handled": true
       },
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-20T22:37Z",
+        "at": "2026-12-20T22:38Z",
         "by": "gemini",
         "plan": [
           "Verify v02 master, cover, slot & live channel",
@@ -603891,7 +603896,7 @@
           "Set/verify en-GB captions, cover, settings & Studio readback",
           "Record UPLOADS/library/readbacks, open PR & park for Chief merge"
         ],
-        "note": "Built 11_Upload-Package/PACKAGE_MANIFEST.json + en-GB SRT in wt-J6537; listing_package missing_fields=[], youtube:packag"
+        "note": "UPLOADED ONCE as nd3qkDYgvpo (Private, publishAt 2026-12-31T11:30:00.000Z, thumbnail set, standalone registered; Buffer "
       }
     }
   ],
