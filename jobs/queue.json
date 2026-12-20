@@ -1,5 +1,5 @@
 {
-  "next_id": 6534,
+  "next_id": 6536,
   "jobs": [
     {
       "id": "J0001",
@@ -603573,6 +603573,71 @@
         "OWB:032",
         "OWB:064"
       ]
+    },
+    {
+      "id": "J6534",
+      "title": "Field Order History Hobart's Funnies vmGsNriZV4g: fix the thumbnail credit line before launch",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Hobart's Funnies vmGsNriZV4g (Private, publishAt 2026-12-22T17:00:00Z) now carries thumbnail B (IWM H 38079, a Sherman Crab flail tank; J6509). Its description still names the old portrait as the thumbnail ('Thumbnail: Lt Tanner / War Office official photographer / Imperial War Museums H 20697 ...').\n\nBefore launch:\n1. Reload the video in the FOH Studio browser (lesson 8). Keep any hand edit and park for the Chief if the live description differs from the records.\n2. Change only the thumbnail credit, to: `Thumbnail: War Office official photographer / Imperial War Museums H 38079, Sherman Crab flail tank of the 79th Armoured Division, April 1944 (UK Crown copyright expired).` Take the photographer and date from the film's 08_Thumbs/SOURCES_J5434.md and use them if they differ. H 20697 stays in the image credits only if the film itself shows it.\n3. Read the description back; save it as the next DESCRIPTION version in the upload package; one line on the studio thread.\n\nNothing else changes: title, thumbnail, schedule, end screen. £0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 15,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-20T21:36Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T21:36Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Correct the thumbnail credit in Hobart's description to the flail-tank photo before Tuesday's launch",
+      "due": "2026-12-22T12:00:00Z",
+      "kind": "studio",
+      "plain": "Correcting the photo credit in the Hobart's Funnies description to match its new tank thumbnail"
+    },
+    {
+      "id": "J6535",
+      "title": "Field Order History: fix the thumbnail credit line on the five swapped films, after the readout",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "After the 24 Dec readout (J5436), correct the 'Thumbnail:' credit line in the descriptions of the FOH films whose thumbnails were swapped on 18-19 Dec, so each names the photo now shown. Known so far: Higgins FY9D-R2ORPo still credits '26-G-2343, Omaha Beach' (now LoC fsa.8b04645, WOODEN BOAT); Dambusters -wX7mzNM4DY still credits 'AIR 14/840 / IWM HU 69915' (now IWM FLM 2340, 60 FEET HIGH). Also check Mosquito 9YeKm3e2xto (NO GUNS), St Nazaire aW1cF9DPcY8 (N3, LoC fsa.8e00843) and Torpedoes 54sAav3iMQw (T2, the film's C24 torpedo photo).\n\nFor each: reload in Studio first (lesson 8; keep hand edits and park if they differ); change only that line; read it back; save the new description version in the film's upload package. Held until the readout so nothing touches the rising films during the test. £0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J5436",
+      "eta_min": 40,
+      "status": "blocked",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-20T21:36Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T21:36Z",
+          "by": "claude",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "After the readout, correct each swapped film's thumbnail credit in its description",
+      "due": "2026-12-27T18:00:00Z",
+      "kind": "studio",
+      "plain": "Correcting the photo credits in five Field Order History descriptions to match their new thumbnails",
+      "hold": {
+        "type": "dependency",
+        "condition": "J5436 (24 Dec readout) done",
+        "check_at": "2026-12-25T10:00:00Z"
+      }
     }
   ],
   "focus": [
