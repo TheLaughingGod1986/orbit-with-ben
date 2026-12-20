@@ -598993,6 +598993,11 @@
           "at": "2026-12-20T07:42Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-20T12:00:00Z"
+        },
+        {
+          "at": "2026-12-20T07:49Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
         }
       ],
       "remaining_action": "Chief accepted sanitized baseline; merge held on J6492 conflict repair, then review revised head. J6402 remains due 21 Dec 17:10Z.",
@@ -599020,7 +599025,8 @@
         "type": "dependency",
         "condition": "J6492 completed: PR 2156 reconciled with newer analytics, retained-window verification and field-order tests passed; revised head ready for Chief merge",
         "check_at": "2026-12-20T12:00:00Z"
-      }
+      },
+      "escalated_at": "2026-12-20T07:49Z"
     },
     {
       "id": "J6486",
