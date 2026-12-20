@@ -328132,13 +328132,13 @@
       "stage": "vo",
       "after": "J3526",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "cancelled",
       "by": "gemini",
-      "since": "2026-11-26T07:42Z",
+      "since": "2026-12-20T23:22Z",
       "eta": "",
       "created_by": "macbook",
       "created_at": "2026-11-24T13:23Z",
-      "result": "Waiting for: ElevenLabs monthly credit reset (2026-11-30 10:50Z) confirmed AND Pilot 2 48h/7d Rule-12 check reviewed in ww2/studio/LEARNINGS.md and studio/RULES.md (PR #77/#79/#81 already merged to ww2-channel main, NARRATION_v02.txt SHA-256 verified)",
+      "result": "Cancelled 20 Dec (Chief, claude): Ghost Army (013) scores 3/6, and rule 6 publishes only 6/6 films, so its voice-over would spend the 30 Dec ElevenLabs reset that the 6/6 films (Liberty Ships fix, Yamato, Seabees) need. The locked script stays in the film folder; re-queue the voice-over only if a re-score reaches 6/6.",
       "history": [
         {
           "at": "2026-11-24T13:23Z",
@@ -328244,9 +328244,14 @@
           "at": "2026-12-17T13:04Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-21T13:00:00Z"
+        },
+        {
+          "at": "2026-12-20T23:22Z",
+          "by": "claude",
+          "what": "Cancelled 20 Dec (Chief, claude): Ghost Army (013) scores 3/6, and rule 6 publishes only 6/6 films, so its voice-over would spend the 30 Dec ElevenLabs reset that the 6/6 films (Liberty Ships fix, Yam"
         }
       ],
-      "remaining_action": "Wait for the Chief's score decision on Ghost Army; narrate only if it reaches 6/6",
+      "remaining_action": "",
       "due": "2026-12-12T18:00:00Z",
       "kind": "vo",
       "plain": "Record Ben's narration for WW2 film 013 (Ghost Army) after ElevenLabs resets on 30 Nov and Pilot 2's 48h/7d check",
@@ -328275,14 +328280,6 @@
       "taskKeys": [
         "WW2:013"
       ],
-      "hold": {
-        "type": "input",
-        "condition": "FOH 6/6 rule: 013 Ghost Army still held at 5/6. J6279 re-check 17 Dec 13:10Z: no Chief action since J5347 (10 Dec). scores.json WW2:013 unchanged (score still 7 Dec: competition 54 under 'ghost army' scores 1; audience passes US 22%/IN 12%/BR 9%; only lane check is the 3 Dec red one); scorecard commits since 14 Dec (WW2:010 lane 15 Dec, OWB:064 16 Dec, Betelgeuse 16 Dec, 16 Dec audit c76d1b5e79) do not touch WW2:013; no 10 Dec+ lane check recorded; no re-score under a name with competition <=50; no Chief ruling of 5/6 with an angle; Can-rank gap check (rule 2) not recorded; no #99 post and no ww2 013 commit since 14 Dec. Needs the Chief's score decision (24 Dec slot and 21 Dec watch now at risk). No VO spend until then. Next check after the Mon 21 Dec re-score.",
-        "check_at": "2026-12-21T13:00:00Z",
-        "last_recheck": "J6279",
-        "checked_at": "2026-12-17T13:04:20+00:00",
-        "checked_by": "claudecode"
-      },
       "urgent": 3,
       "not_before": "2026-12-03T18:00Z"
     },
@@ -330292,13 +330289,13 @@
       "stage": "vo",
       "after": "J3557",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "cancelled",
       "by": "claudecode",
-      "since": "2026-11-25T16:13Z",
+      "since": "2026-12-20T23:22Z",
       "eta": "",
       "created_by": "macbook",
       "created_at": "2026-11-24T16:14Z",
-      "result": "Waiting for: ElevenLabs monthly credit reset (2026-11-30 10:50Z) confirmed, Pilot 2 48h/7d Rule-12 check reviewed, AND elected Chief has merged WW2:017 locked script v02 PR (macbook/J3557) to main",
+      "result": "Cancelled 20 Dec (Chief, claude): Pearl Harbor salvage (017) scores 3/6, and rule 6 publishes only 6/6 films, so its voice-over would spend the 30 Dec ElevenLabs reset that the 6/6 films (Liberty Ships fix, Yamato, Seabees) need. The locked script stays in the film folder; re-queue the voice-over only if a re-score reaches 6/6.",
       "history": [
         {
           "at": "2026-11-24T16:14Z",
@@ -330404,9 +330401,14 @@
           "at": "2026-12-15T12:03Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-21T12:00:00Z"
+        },
+        {
+          "at": "2026-12-20T23:22Z",
+          "by": "claude",
+          "what": "Cancelled 20 Dec (Chief, claude): Pearl Harbor salvage (017) scores 3/6, and rule 6 publishes only 6/6 films, so its voice-over would spend the 30 Dec ElevenLabs reset that the 6/6 films (Liberty Ship"
         }
       ],
-      "remaining_action": "Waiting for a recorded Chief 6/6 score decision (rename or re-score) for WW2:017 Pearl Harbor before narration spend",
+      "remaining_action": "",
       "due": "2026-12-15T18:00:00Z",
       "kind": "vo",
       "plain": "Record Ben's voice narration for WW2 film 017 (Pearl Harbor Salvage) after the 30 Nov ElevenLabs reset and Pilot 2 check",
@@ -330419,14 +330421,6 @@
         "by": "claudecode",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "FOH 6/6 rule (Ben, 2-3 Dec; ww2 Rules 2 & 6): 017 Pearl Harbor Salvage needs a recorded Chief score decision giving it 6/6 (rename or re-score) before any narration spend. Checked 15 Dec 12:05Z (J6038): Monday 14 Dec score audit landed (f205dc5f60 'no new scored reads; no change'); scores.json updatedAt still 2026-12-12T19:21Z; scorecard.py prints WW2:017 3/6 fail (search 1,248,578, comp 60, busy 4.9); ww2 017 status.json air=null; no rename or 6/6 Chief decision in OWB/WW2 git since 7 Dec. Still to confirm if ever released: Rule 6 read of first 1,200 words, 7 Dec Rule 4 spoken last line (absent from NARRATION_v02), NARRATION_v02 SHA 8703a537, live ElevenLabs balance for 18,296 chars plus retakes (not read; GBP 0 spend). Next: read the Mon 21 Dec re-score.",
-        "check_at": "2026-12-21T12:00:00Z",
-        "last_recheck": "J6038",
-        "checked_at": "2026-12-15T12:03:00+00:00",
-        "checked_by": "claudecode"
       },
       "not_before": "2026-12-03T18:00Z"
     },
@@ -331998,13 +331992,13 @@
       "stage": "edit",
       "after": "J3542",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "cancelled",
       "by": "claude",
-      "since": "2026-11-29T11:11Z",
+      "since": "2026-12-20T23:22Z",
       "eta": "",
       "created_by": "macbook-2",
       "created_at": "2026-11-24T16:55Z",
-      "result": "Waiting for: Ben, 29 Nov 2026 ~11:10Z: 'no more shorts' (Field Order History), after B-29 got 3 impressions in 17 h (J4081). Held, not cancelled, so the work can restart only if Ben lifts it.",
+      "result": "Cancelled 20 Dec (Chief, claude) in the board clean-up Ben asked for: new Field Order History Shorts stay paused (ww2 studio/RULES.md rule 1, J4095/J4101) and no Shorts restart is started before the 24 Dec readout (plan in force). The Short's script stays in the film folder; re-queue it if Shorts resume.",
       "history": [
         {
           "at": "2026-11-24T16:55Z",
@@ -332075,20 +332069,17 @@
           "at": "2026-12-19T12:06Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-24T19:30:00Z"
+        },
+        {
+          "at": "2026-12-20T23:22Z",
+          "by": "claude",
+          "what": "Cancelled 20 Dec (Chief, claude) in the board clean-up Ben asked for: new Field Order History Shorts stay paused (ww2 studio/RULES.md rule 1, J4095/J4101) and no Shorts restart is started before the 2"
         }
       ],
-      "remaining_action": "Wait for Chief J4101 Shorts-pause lift and WW2:007 6/6 clearance (J3481), script lock, post-reset VO and archive harvest, then cut [S16], assemble 1080x1920 vertical Short, and put on Ben watch",
+      "remaining_action": "",
       "due": "2026-12-26T18:00:00Z",
       "kind": "assembly",
-      "plain": "Build the first floating dry docks Short about hinged 55-foot steel walls folded flat to cross the Pacific",
-      "hold": {
-        "type": "input",
-        "condition": "Not lifted (J6408 check 19 Dec 12:08Z, claudecode): (1) J5380 done 19 Dec 07:32Z: Mosquito/Stuka kickstart bar missed on all 4 tests; numbers handed to the J5436 breakout readout (blocked, date-held to 24 Dec 19:00Z). Shorts NOT restarted, so the pause on new Field Order History Shorts stands. (2) WW2:007 still undated and held: J3481 blocked (check_at 19 Dec 13:20Z; demand proof <750/mo, FOH needs 6/6); 007 status.json air empty, topic still doing, no 02_Voiceover folder (no post-reset VO or words.srt), so the S16 excerpt cannot be timed. Lifts only if J5436 or Ben restarts Shorts AND 007 is dated with a locked script and post-reset VO.",
-        "check_at": "2026-12-24T19:30:00Z",
-        "last_recheck": "J6408",
-        "checked_at": "2026-12-19T12:06:17+00:00",
-        "checked_by": "claudecode"
-      }
+      "plain": "Build the first floating dry docks Short about hinged 55-foot steel walls folded flat to cross the Pacific"
     },
     {
       "id": "J3578",
@@ -332101,13 +332092,13 @@
       "stage": "edit",
       "after": "J3542",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "cancelled",
       "by": "claude",
-      "since": "2026-11-29T11:11Z",
+      "since": "2026-12-20T23:22Z",
       "eta": "",
       "created_by": "macbook-2",
       "created_at": "2026-11-24T16:55Z",
-      "result": "Waiting for: Ben, 29 Nov 2026 ~11:10Z: 'no more shorts' (Field Order History), after B-29 got 3 impressions in 17 h (J4081). Held, not cancelled, so the work can restart only if Ben lifts it.",
+      "result": "Cancelled 20 Dec (Chief, claude) in the board clean-up Ben asked for: new Field Order History Shorts stay paused (ww2 studio/RULES.md rule 1, J4095/J4101) and no Shorts restart is started before the 24 Dec readout (plan in force). The Short's script stays in the film folder; re-queue it if Shorts resume.",
       "history": [
         {
           "at": "2026-11-24T16:55Z",
@@ -332188,20 +332179,17 @@
           "at": "2026-12-19T12:03Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-24T20:00:00Z"
+        },
+        {
+          "at": "2026-12-20T23:22Z",
+          "by": "claude",
+          "what": "Cancelled 20 Dec (Chief, claude) in the board clean-up Ben asked for: new Field Order History Shorts stay paused (ww2 studio/RULES.md rule 1, J4095/J4101) and no Shorts restart is started before the 2"
         }
       ],
-      "remaining_action": "Wait for J5380 to lift the Field Order History Shorts pause, a live Short to send 10+ viewers to its long in 7 days, and WW2:007 6/6 clearance (J3481), script lock, post-reset VO and archive harvest; then cut [S18], assemble 1080x1920 vertical Short 007-S2, and put on Ben watch",
+      "remaining_action": "",
       "due": "2026-12-29T18:00:00Z",
       "kind": "assembly",
-      "plain": "Build the second floating dry docks Short about how a 10-section dock unbolted one piece and lifted itself out of the sea",
-      "hold": {
-        "type": "input",
-        "condition": "Not lifted (J6409 check 19 Dec 12:05Z, claudecode): (1) J5380 is done (claudecode, 19 Dec 07:32Z): Mosquito/Stuka kickstart bar missed on all 4 tests (48h shown 50/105 vs 300; Mosquito week-1 39 vs 50; channel 11.1/day vs 20; subs 2 vs 10); per Ben 16 Dec no separate strategy, numbers handed to the J5436 breakout readout (date-held to 24 Dec 19:00Z). Shorts were NOT restarted, so the pause on new Field Order History Shorts stands. (2) 10+ viewers in 7d referral gate still unmet: no newer Short has aired since the 0/10 pilots (002-S1, 001-S1); 007-S1 J3577 still blocked (its J6408 check open). (3) WW2:007 still undated and held: J3481 blocked (J6400 19 Dec 07:19Z: vidIQ demand re-read UNVERIFIED, last proof J5412 <750/mo vs 10,000); 007 status.json air empty, topic/script/sources doing, vo todo, no 02_Voiceover/words.srt. Lifts only if the J5436 readout or Ben restarts Shorts, the 10+ 7d referral gate is met, and WW2:007 clears demand, script lock, VO and pictures.",
-        "check_at": "2026-12-24T20:00:00Z",
-        "last_recheck": "J6409",
-        "checked_at": "2026-12-19T12:03:06+00:00",
-        "checked_by": "claudecode"
-      }
+      "plain": "Build the second floating dry docks Short about how a 10-section dock unbolted one piece and lifted itself out of the sea"
     },
     {
       "id": "J3579",
@@ -332214,13 +332202,13 @@
       "stage": "edit",
       "after": "J3542",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "cancelled",
       "by": "claude",
-      "since": "2026-11-29T11:11Z",
+      "since": "2026-12-20T23:22Z",
       "eta": "",
       "created_by": "macbook-2",
       "created_at": "2026-11-24T16:55Z",
-      "result": "Waiting for: Ben, 29 Nov 2026 ~11:10Z: 'no more shorts' (Field Order History), after B-29 got 3 impressions in 17 h (J4081). Held, not cancelled, so the work can restart only if Ben lifts it.",
+      "result": "Cancelled 20 Dec (Chief, claude) in the board clean-up Ben asked for: new Field Order History Shorts stay paused (ww2 studio/RULES.md rule 1, J4095/J4101) and no Shorts restart is started before the 24 Dec readout (plan in force). The Short's script stays in the film folder; re-queue it if Shorts resume.",
       "history": [
         {
           "at": "2026-11-24T16:55Z",
@@ -332306,20 +332294,17 @@
           "at": "2026-12-19T18:03Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-25T15:30:00Z"
+        },
+        {
+          "at": "2026-12-20T23:22Z",
+          "by": "claude",
+          "what": "Cancelled 20 Dec (Chief, claude) in the board clean-up Ben asked for: new Field Order History Shorts stay paused (ww2 studio/RULES.md rule 1, J4095/J4101) and no Shorts restart is started before the 2"
         }
       ],
-      "remaining_action": "Wait for J4101 to resume Shorts and for 008's 6/6 clearance and v02 VO (J3823); then cut [S13]-[S14], assemble the vertical Short, put on Ben watch",
+      "remaining_action": "",
       "due": "2026-12-07T18:00:00Z",
       "kind": "assembly",
-      "plain": "Build the first Operation Mincemeat Short about the fake bills, theatre stubs and worn ID card planted in Major Martin's pockets",
-      "hold": {
-        "type": "input",
-        "condition": "Not lifted (J6419, 19 Dec 18:05Z). Both still unmet: (1) No Chief/Ben decision resumes FOH Shorts (Ben 29 Nov 'no more shorts'; J4095 pause stands). J5380 done 19 Dec 07:32Z: kickstart bar missed on all 4 tests; per Ben 16 Dec no separate strategy, numbers feed the J5436 24 Dec breakout readout (J5436 still blocked). (2) Film 008 narration J3823 still held (J6415, 19 Dec 17:08Z): lane red on the literal rule until 25 Dec 15:00Z (OmarTube 106k Arabic Mincemeat long, 18 Dec), pending a Chief ruling; no v02 VO, no air date. The Short can't be built before the long's VO exists. Recheck after the J3823 recheck (25 Dec 15:05Z) and the J5436 readout.",
-        "check_at": "2026-12-25T15:30:00Z",
-        "last_recheck": "J6419",
-        "checked_at": "2026-12-19T18:03:21+00:00",
-        "checked_by": "claudecode"
-      }
+      "plain": "Build the first Operation Mincemeat Short about the fake bills, theatre stubs and worn ID card planted in Major Martin's pockets"
     },
     {
       "id": "J3580",
@@ -332332,13 +332317,13 @@
       "stage": "edit",
       "after": "J3542",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "cancelled",
       "by": "claude",
-      "since": "2026-11-29T11:11Z",
+      "since": "2026-12-20T23:22Z",
       "eta": "",
       "created_by": "macbook-2",
       "created_at": "2026-11-24T16:55Z",
-      "result": "Waiting for: Ben, 29 Nov 2026 ~11:10Z: 'no more shorts' (Field Order History), after B-29 got 3 impressions in 17 h (J4081). Held, not cancelled, so the work can restart only if Ben lifts it.",
+      "result": "Cancelled 20 Dec (Chief, claude) in the board clean-up Ben asked for: new Field Order History Shorts stay paused (ww2 studio/RULES.md rule 1, J4095/J4101) and no Shorts restart is started before the 24 Dec readout (plan in force). The Short's script stays in the film folder; re-queue it if Shorts resume.",
       "history": [
         {
           "at": "2026-11-24T16:55Z",
@@ -332424,20 +332409,17 @@
           "at": "2026-12-12T13:38Z",
           "by": "macbook-2",
           "what": "condition recorded; next verification 2026-12-21T19:00:00Z"
+        },
+        {
+          "at": "2026-12-20T23:22Z",
+          "by": "claude",
+          "what": "Cancelled 20 Dec (Chief, claude) in the board clean-up Ben asked for: new Field Order History Shorts stay paused (ww2 studio/RULES.md rule 1, J4095/J4101) and no Shorts restart is started before the 2"
         }
       ],
-      "remaining_action": "Wait for Chief/Ben decision resuming FOH Shorts (post-J5380), 008 new air slot and v02 VO (J3823), and 008-S1 (J3579) to pass the 7-day 10+ long-view referral check; then cut [S20]+[S28], assemble vertical Short, put on Ben watch",
+      "remaining_action": "",
       "due": "2026-12-10T18:00:00Z",
       "kind": "assembly",
-      "plain": "Build the second Operation Mincemeat Short about the single black eyelash placed inside the letter fold to prove Germany read it",
-      "hold": {
-        "type": "input",
-        "condition": "Not lifted (J5582, 12 Dec ~13:40Z). All three gates remain unmet: (1) New FOH Shorts stay paused (ww2 studio/RULES.md rule 1, main 37b690d): J4101 closed 10 Dec 19:47Z (jobs/reviews/J4101/REVIEW.md) with a channel-level verdict (004: 6, 005: 28, 015: 52 48h impr vs pilots 1,561/1,044); Ben chose to run Mosquito (12 Dec) + Stuka (15 Dec) as the test, then J5380 growth strategy review (reopens 19 Dec 07:30Z, due Mon 21 Dec 18:00 London, building on J5428 WHY_NO_TAKEOFF_2026-12.md), keeping the Shorts pause until then with no Chief/Ben decision resuming Shorts; (2) reserve second-Short 7d 10+ long-view referral gate unmet (008/status.json shorts[1], SHORTS_PLAN_2026-12.md §0, LEARNINGS Row #15): 008-S1 (J3579) is still blocked (last recheck J5400, check_at 12 Dec 13:30Z), unbuilt and unaired (air: null, held_for_vo), and both live pilot Shorts failed 7d referrals 0/10 (002-S1 J4105/J4740; 001-S1 J3648/J5049); (3) 008 post-reset v02 VO (J3823) has not been recorded: J5581 (12 Dec 13:06Z) found the lane busy rule MET pending Chief (busyRealPerDay 0.86, no new 100k+ long since Explained Hub 5 Dec, bigChannelUntil 12 Dec), but J3823 stays blocked (check_at 12 Dec 19:10Z) awaiting Chief scorecard row, new air slot (original 10 Dec passed; status.json air: null), and reopen; zero 02_Voiceover files exist on disk or /Volumes/data/studio-live/ww2/02_Video-Projects/. Recheck after J5380 strategy review deadline (Mon 21 Dec 18:00 London).",
-        "check_at": "2026-12-21T19:00:00Z",
-        "last_recheck": "J5582",
-        "checked_at": "2026-12-12T13:38:29+00:00",
-        "checked_by": "macbook-2"
-      }
+      "plain": "Build the second Operation Mincemeat Short about the single black eyelash placed inside the letter fold to prove Germany read it"
     },
     {
       "id": "J3581",
@@ -332450,13 +332432,13 @@
       "stage": "edit",
       "after": "J3542",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "cancelled",
       "by": "claude",
-      "since": "2026-11-29T11:11Z",
+      "since": "2026-12-20T23:22Z",
       "eta": "",
       "created_by": "macbook-2",
       "created_at": "2026-11-24T16:55Z",
-      "result": "Waiting for: Ben, 29 Nov 2026 ~11:10Z: 'no more shorts' (Field Order History), after B-29 got 3 impressions in 17 h (J4081). Held, not cancelled, so the work can restart only if Ben lifts it.",
+      "result": "Cancelled 20 Dec (Chief, claude) in the board clean-up Ben asked for: new Field Order History Shorts stay paused (ww2 studio/RULES.md rule 1, J4095/J4101) and no Shorts restart is started before the 24 Dec readout (plan in force). The Short's script stays in the film folder; re-queue it if Shorts resume.",
       "history": [
         {
           "at": "2026-11-24T16:55Z",
@@ -332527,20 +332509,17 @@
           "at": "2026-12-19T12:04Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-25T12:00:00Z"
+        },
+        {
+          "at": "2026-12-20T23:22Z",
+          "by": "claude",
+          "what": "Cancelled 20 Dec (Chief, claude) in the board clean-up Ben asked for: new Field Order History Shorts stay paused (ww2 studio/RULES.md rule 1, J4095/J4101) and no Shorts restart is started before the 2"
         }
       ],
-      "remaining_action": "Wait for J4101 004/005/015 Shorts-pause verdict (10 Dec), WW2:009 6/6 clearance/redating and J4505 QA, and Chief title/hook/diagram alignment to locked NARRATION_v06 [S19]-[S20]; then cut 009-S1 from pedestal_vo_v06b, assemble 1080x1920 vertical Short, and stage for Ben watch",
+      "remaining_action": "",
       "due": "2026-12-09T18:00:00Z",
       "kind": "assembly",
-      "plain": "Build the first Operation Pedestal Short about how SS Ohio's all-welded bulkheads kept her steaming after a 27-foot torpedo hole",
-      "hold": {
-        "type": "input",
-        "condition": "Not lifted (J6410 recheck 19 Dec 12:1xZ): (1) J5380 closed 19 Dec 07:32Z: all 4 kickstart tests missed; per Ben 16 Dec no separate strategy (no Shorts restart), numbers handed to the J5436 readout, held to 24 Dec 19:00Z, which decides FOH strategy. ww2 studio/RULES.md Rule 1 still reads 'New Shorts stay paused'. (2) Parent WW2:009 Pedestal still held: status.json air='', score unset; first-cut QA J4505 blocked to 19 Dec 21:00Z pending fresh 6/6 research + Chief re-date; no ww2 commit touching 009 since 16 Dec. (3) J3581 brief ('27ft Torpedo Hole', '16 knots', [S26]-[S27]) still mismatches locked NARRATION_v06 (plan [S19]-[S20]), parked for Chief. Lift only when the J5436 readout (or a Chief/Ben ruling) restarts WW2 Shorts AND 009 has a 6/6 air date AND the brief is re-cut to v06. Next check after the 24 Dec J5436 readout.",
-        "check_at": "2026-12-25T12:00:00Z",
-        "last_recheck": "J6410",
-        "checked_at": "2026-12-19T12:04:52+00:00",
-        "checked_by": "claudecode"
-      }
+      "plain": "Build the first Operation Pedestal Short about how SS Ohio's all-welded bulkheads kept her steaming after a 27-foot torpedo hole"
     },
     {
       "id": "J3582",
@@ -332553,13 +332532,13 @@
       "stage": "edit",
       "after": "J3542",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "cancelled",
       "by": "claude",
-      "since": "2026-11-29T11:11Z",
+      "since": "2026-12-20T23:22Z",
       "eta": "",
       "created_by": "macbook-2",
       "created_at": "2026-11-24T16:55Z",
-      "result": "Waiting for: Ben, 29 Nov 2026 ~11:10Z: 'no more shorts' (Field Order History), after B-29 got 3 impressions in 17 h (J4081). Held, not cancelled, so the work can restart only if Ben lifts it.",
+      "result": "Cancelled 20 Dec (Chief, claude) in the board clean-up Ben asked for: new Field Order History Shorts stay paused (ww2 studio/RULES.md rule 1, J4095/J4101) and no Shorts restart is started before the 24 Dec readout (plan in force). The Short's script stays in the film folder; re-queue it if Shorts resume.",
       "history": [
         {
           "at": "2026-11-24T16:55Z",
@@ -332650,20 +332629,17 @@
           "at": "2026-12-19T18:07Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-25T12:00:00Z"
+        },
+        {
+          "at": "2026-12-20T23:22Z",
+          "by": "claude",
+          "what": "Cancelled 20 Dec (Chief, claude) in the board clean-up Ben asked for: new Field Order History Shorts stay paused (ww2 studio/RULES.md rule 1, J4095/J4101) and no Shorts restart is started before the 2"
         }
       ],
-      "remaining_action": "Wait for the channel Shorts verdict, referral gate clearance and an approved Operation Pedestal air date before building its reserve Short",
+      "remaining_action": "",
       "due": "2026-12-11T18:00:00Z",
       "kind": "assembly",
-      "plain": "Build the second Operation Pedestal Short about lashing two destroyers alongside broken-backed SS Ohio to push her into Malta",
-      "hold": {
-        "type": "input",
-        "condition": "J6420 verified 19 Dec 2026 18:15Z: NOT MET. J5380 done 19 Dec 07:32Z: kickstart bar missed (48h shown Mosquito 50 / Stuka 105 vs 300; channel 11.1 views/day vs 20; subs 2 vs 10) and per Ben 16 Dec no separate strategy, numbers go to the J5436 readout (Thu 24 Dec). ww2 studio/RULES.md still reads \"New Shorts stay paused\" and bars any agent proposing a Shorts restart before the J5436 readout. Referral gate still unmet (J4740, J5049: 0 long referrals vs 10+ in 7 days). WW2:009 status.json air still empty; picture/thumbs in review, edit/upload todo, held 4/6 (J4621). Restart needs all three: a J5436 or Chief ruling that lifts the Shorts pause, the referral gate cleared, and parent 009 at 6/6 with a confirmed air date. Ben watch gates still apply.",
-        "check_at": "2026-12-25T12:00:00Z",
-        "last_recheck": "J6420",
-        "checked_at": "2026-12-19T18:07:50+00:00",
-        "checked_by": "claudecode"
-      }
+      "plain": "Build the second Operation Pedestal Short about lashing two destroyers alongside broken-backed SS Ohio to push her into Malta"
     },
     {
       "id": "J3583",
@@ -332676,13 +332652,13 @@
       "stage": "edit",
       "after": "J3517",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "cancelled",
       "by": "claude",
-      "since": "2026-11-29T11:11Z",
+      "since": "2026-12-20T23:22Z",
       "eta": "",
       "created_by": "macbook-2",
       "created_at": "2026-11-24T16:55Z",
-      "result": "Waiting for: Ben, 29 Nov 2026 ~11:10Z: 'no more shorts' (Field Order History), after B-29 got 3 impressions in 17 h (J4081). Held, not cancelled, so the work can restart only if Ben lifts it.",
+      "result": "Cancelled 20 Dec (Chief, claude) in the board clean-up Ben asked for: new Field Order History Shorts stay paused (ww2 studio/RULES.md rule 1, J4095/J4101) and no Shorts restart is started before the 24 Dec readout (plan in force). The Short's script stays in the film folder; re-queue it if Shorts resume.",
       "history": [
         {
           "at": "2026-11-24T16:55Z",
@@ -332743,20 +332719,17 @@
           "at": "2026-12-11T19:02Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-21T19:00:00Z"
+        },
+        {
+          "at": "2026-12-20T23:22Z",
+          "by": "claude",
+          "what": "Cancelled 20 Dec (Chief, claude) in the board clean-up Ben asked for: new Field Order History Shorts stay paused (ww2 studio/RULES.md rule 1, J4095/J4101) and no Shorts restart is started before the 2"
         }
       ],
-      "remaining_action": "Wait for J4101 verdict resuming FOH Shorts, WW2:010 6/6 clearance with a new air date, and 010 archive picture harvest (J3517 VO is done); then cut Ch 2 Sherman DD excerpt, assemble 1080x1920 vertical Short, and stage for Ben watch",
+      "remaining_action": "",
       "due": "2026-12-12T18:00:00Z",
       "kind": "assembly",
-      "plain": "Build the first Hobart's Funnies Short about the waterproof canvas skirt and stern propellers that let a 30-ton Sherman tank swim",
-      "hold": {
-        "type": "input",
-        "condition": "Not lifted (J5528 recheck 11 Dec 19:10Z): (1) UNMET - ww2 studio/RULES.md rule 1 (main 1e771a4) still keeps new Field Order History Shorts paused. J4101 closed 10 Dec 19:47Z with a channel-level-problem verdict: Ben chose the Mosquito (12 Dec) and Stuka (15 Dec) test, then the J5380 strategy review (reopens 19 Dec 07:30Z, review due Mon 21 Dec 18:00 London); no Chief or Ben ruling resumes Shorts. (2) Mostly moved: WW2:010 picture edit done (J5433) and the long v03 is uploaded Private as vmGsNriZV4g with publishAt 2026-12-22T17:00Z (J5516 read-back; WW2 PR 465 with status.json air still unmerged, main status.json air empty). (3) Picture harvest superseded by the finished J5433 edit. The Short own Mon 14 Dec air and Sat 12 Dec watch dates are void; it needs new dates relative to the 22 Dec long. Needs: a J5380 or Chief/Ben ruling that restarts FOH Shorts, rule 1 amended on ww2 main, and PR 465 merged.",
-        "check_at": "2026-12-21T19:00:00Z",
-        "last_recheck": "J5528",
-        "checked_at": "2026-12-11T19:02:56+00:00",
-        "checked_by": "claudecode"
-      }
+      "plain": "Build the first Hobart's Funnies Short about the waterproof canvas skirt and stern propellers that let a 30-ton Sherman tank swim"
     },
     {
       "id": "J3584",
@@ -332769,13 +332742,13 @@
       "stage": "edit",
       "after": "J3517",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "cancelled",
       "by": "claude",
-      "since": "2026-11-29T11:11Z",
+      "since": "2026-12-20T23:22Z",
       "eta": "",
       "created_by": "macbook-2",
       "created_at": "2026-11-24T16:55Z",
-      "result": "Waiting for: Ben, 29 Nov 2026 ~11:10Z: 'no more shorts' (Field Order History), after B-29 got 3 impressions in 17 h (J4081). Held, not cancelled, so the work can restart only if Ben lifts it.",
+      "result": "Cancelled 20 Dec (Chief, claude) in the board clean-up Ben asked for: new Field Order History Shorts stay paused (ww2 studio/RULES.md rule 1, J4095/J4101) and no Shorts restart is started before the 24 Dec readout (plan in force). The Short's script stays in the film folder; re-queue it if Shorts resume.",
       "history": [
         {
           "at": "2026-11-24T16:55Z",
@@ -332856,20 +332829,17 @@
           "at": "2026-12-11T19:04Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-21T19:00:00Z"
+        },
+        {
+          "at": "2026-12-20T23:22Z",
+          "by": "claude",
+          "what": "Cancelled 20 Dec (Chief, claude) in the board clean-up Ben asked for: new Field Order History Shorts stay paused (ww2 studio/RULES.md rule 1, J4095/J4101) and no Shorts restart is started before the 2"
         }
       ],
-      "remaining_action": "Wait for a J5380 or Chief/Ben ruling resuming FOH Shorts (amending ww2 rule 1), a Chief/Ben ruling satisfying or lifting the second-Short 10+ long-views gate (both pilots closed FAILED 0/10 in J4740/J5049; 010-S1 J3583 still blocked), WW2 PR #465 merge, and updated post-22 Dec dates (J3517 VO and J5433 picture harvest/edit are done; long uploaded Private vmGsNriZV4g publishAt 2026-12-22T17:00Z); then cut Ch 3 Sherman Crab excerpt, assemble 1080x1920 vertical Short 010-S2, and stage for Ben watch",
+      "remaining_action": "",
       "due": "2026-12-13T18:00:00Z",
       "kind": "assembly",
-      "plain": "Build the second Hobart's Funnies Short about the Sherman Crab tank spinning 43 steel chains to detonate mines on D-Day",
-      "hold": {
-        "type": "input",
-        "condition": "Not lifted (J5529 recheck 11 Dec 19:05Z): (1) UNMET - ww2 studio/RULES.md rule 1 (main 1e771a4) still pauses new Field Order History Shorts. J4101 closed 10 Dec 19:47Z (channel-level problem: 004 6 / 005 28 / 015 52 48h impr vs pilots 1,561/1,044); Ben chose Mosquito (12 Dec) and Stuka (15 Dec) test then J5380 growth strategy review (reopens 19 Dec 07:30Z, due Mon 21 Dec 18:00 London), keeping the Shorts pause until then; no Chief/Ben ruling resumes Shorts. (2) UNMET - 010-S2 is a second Short requiring a live Short to send 10+ viewers to its long in 7 days (SHORTS_PLAN s0 / LEARNINGS #15) or a Chief/Ben lift: both pilot 7d reads failed 0/10 and are closed by Chief rulings (002-S1 ZCnSldSJzME J4105/J4740 FAILED; 001-S1 NoQQqrW2meM J3648/J5049 closed 8 Dec failed bridge: 0 Shorts-source views, 0 subs); 010-S1 J3583 also stays blocked (J5528, next check 2026-12-21T19:00:00Z). (3) SUPERSEDED PREREQUISITES - J3517 VO is PASS (30 Nov), WW2:010 picture harvest and cut v03 are now done (J5433, studio-live J5433_harvest + cut v03), and the long is uploaded Private as vmGsNriZV4g with publishAt 2026-12-22T17:00Z under Breakout Test 3 title (J5516; WW2 PR #465 with status.json air still unmerged, main status.json air empty). J3584 old Tue 15 Dec air / Sun 13 Dec watch dates are void and need new post-22 Dec dates if Shorts ever resume. Needs: J5380 or Chief/Ben ruling restarting FOH Shorts + amending ww2 rule 1, a Chief/Ben ruling satisfying or lifting the second-Short 10+ long-views gate, WW2 PR #465 merged, and updated post-22 Dec dates.",
-        "check_at": "2026-12-21T19:00:00Z",
-        "last_recheck": "J5529",
-        "checked_at": "2026-12-11T19:04:59+00:00",
-        "checked_by": "gemini"
-      }
+      "plain": "Build the second Hobart's Funnies Short about the Sherman Crab tank spinning 43 steel chains to detonate mines on D-Day"
     },
     {
       "id": "J3585",
@@ -332882,13 +332852,13 @@
       "stage": "edit",
       "after": "J3517",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "cancelled",
       "by": "claude",
-      "since": "2026-11-29T11:11Z",
+      "since": "2026-12-20T23:22Z",
       "eta": "",
       "created_by": "macbook-2",
       "created_at": "2026-11-24T16:55Z",
-      "result": "Waiting for: Ben, 29 Nov 2026 ~11:10Z: 'no more shorts' (Field Order History), after B-29 got 3 impressions in 17 h (J4081). Held, not cancelled, so the work can restart only if Ben lifts it.",
+      "result": "Cancelled 20 Dec (Chief, claude) in the board clean-up Ben asked for: new Field Order History Shorts stay paused (ww2 studio/RULES.md rule 1, J4095/J4101) and no Shorts restart is started before the 24 Dec readout (plan in force). The Short's script stays in the film folder; re-queue it if Shorts resume.",
       "history": [
         {
           "at": "2026-11-24T16:55Z",
@@ -332969,20 +332939,17 @@
           "at": "2026-12-11T19:06Z",
           "by": "macbook-2",
           "what": "condition recorded; next verification 2026-12-21T19:00:00Z"
+        },
+        {
+          "at": "2026-12-20T23:22Z",
+          "by": "claude",
+          "what": "Cancelled 20 Dec (Chief, claude) in the board clean-up Ben asked for: new Field Order History Shorts stay paused (ww2 studio/RULES.md rule 1, J4095/J4101) and no Shorts restart is started before the 2"
         }
       ],
-      "remaining_action": "Wait for a J5380 or Chief/Ben ruling resuming FOH Shorts (amending ww2 rule 1), a Chief/Ben ruling satisfying or lifting the third-Short 10+ long-views referral gate (both pilots closed FAILED 0/10 in J4740/J5049; 010-S1 J3583 and 010-S2 J3584 still blocked), WW2 PR #465 merge, and updated post-22 Dec dates (J3517 VO and J5433 picture harvest/edit are done; long v03 uploaded Private vmGsNriZV4g publishAt 2026-12-22T17:00Z); then cut Ch 3 Petard mortar excerpt, assemble 1080x1920 vertical Short 010-S3, and stage for Ben watch",
+      "remaining_action": "",
       "due": "2026-12-15T18:00:00Z",
       "kind": "assembly",
-      "plain": "Build the third Hobart's Funnies Short about the Churchill AVRE tank's 290mm spigot mortar firing 40-pound demolition bombs",
-      "hold": {
-        "type": "input",
-        "condition": "Not lifted (J5530 recheck 11 Dec 19:08Z): (1) UNMET - ww2 studio/RULES.md rule 1 (main 1e771a4) still pauses new Field Order History Shorts. J4101 closed 10 Dec 19:47Z with a channel-level-problem verdict (004: 6, 005: 28, 015: 52 48h impr vs pilots 1,561/1,044); Ben chose the Mosquito (12 Dec) and Stuka (15 Dec) test, then the J5380 growth strategy review (reopens 19 Dec 07:30Z, due Mon 21 Dec 18:00 London), explicitly keeping the Shorts pause until then; no Chief or Ben ruling resumes Shorts. (2) UNMET - 010-S3 is a reserve third Short requiring a live Short to send 10+ viewers to its long in 7 days (SHORTS_PLAN s0 / LEARNINGS #15) or a Chief/Ben lift: both pilot 7d reads failed 0/10 and are closed by Chief rulings (002-S1 ZCnSldSJzME J4105/J4740 FAILED; 001-S1 NoQQqrW2meM J3648/J5049 closed 8 Dec failed bridge: 0 Shorts-source views, 0 subs, recommending 0 new Shorts per film); earlier Shorts 010-S1 (J3583, J5528) and 010-S2 (J3584, J5529) also stay blocked to 2026-12-21T19:00:00Z. (3) SUPERSEDED PREREQUISITES - J3517 VO is PASS (30 Nov), WW2:010 picture harvest and cut v03 are now done (J5433, studio-live J5433_harvest + J5433-cut-v03, Ben watch OK'd), and the long v03 is uploaded Private as vmGsNriZV4g with publishAt 2026-12-22T17:00Z under the Breakout Test 3 title (J5516; WW2 PR #465 recording status.json air is still OPEN, so main status.json air is still empty). J3585 old Tue 15 Dec watch / Thu 17 Dec air dates are void and need new post-22 Dec dates if Shorts ever resume. Needs: J5380 or Chief/Ben ruling restarting FOH Shorts + amending ww2 rule 1, a Chief/Ben ruling satisfying or lifting the 10+ long-views referral gate for a third Short, WW2 PR #465 merged, and updated post-22 Dec dates.",
-        "check_at": "2026-12-21T19:00:00Z",
-        "last_recheck": "J5530",
-        "checked_at": "2026-12-11T19:06:43+00:00",
-        "checked_by": "macbook-2"
-      }
+      "plain": "Build the third Hobart's Funnies Short about the Churchill AVRE tank's 290mm spigot mortar firing 40-pound demolition bombs"
     },
     {
       "id": "J3586",
@@ -346807,13 +346774,13 @@
       "stage": "edit",
       "after": "J3559",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "cancelled",
       "by": "claude",
-      "since": "2026-11-29T11:11Z",
+      "since": "2026-12-20T23:22Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-11-25T16:05Z",
-      "result": "Waiting for: Ben, 29 Nov 2026 ~11:10Z: 'no more shorts' (Field Order History), after B-29 got 3 impressions in 17 h (J4081). Held, not cancelled, so the work can restart only if Ben lifts it.",
+      "result": "Cancelled 20 Dec (Chief, claude) in the board clean-up Ben asked for: new Field Order History Shorts stay paused (ww2 studio/RULES.md rule 1, J4095/J4101) and no Shorts restart is started before the 24 Dec readout (plan in force). The Short's script stays in the film folder; re-queue it if Shorts resume. (Its 7 Dec Pearl Harbor anniversary has also passed.)",
       "history": [
         {
           "at": "2026-11-25T16:05Z",
@@ -346869,19 +346836,16 @@
           "at": "2026-12-14T19:04Z",
           "by": "macbook-2",
           "what": "condition recorded; next verification 2026-12-21T19:00:00Z"
+        },
+        {
+          "at": "2026-12-20T23:22Z",
+          "by": "claude",
+          "what": "Cancelled 20 Dec (Chief, claude) in the board clean-up Ben asked for: new Field Order History Shorts stay paused (ww2 studio/RULES.md rule 1, J4095/J4101) and no Shorts restart is started before the 2"
         }
       ],
-      "remaining_action": "Wait for J5380 / Chief+Ben FOH Shorts resumption (or Chief cancellation of passed 7 Dec anniversary brief), WW2:017 6/6 clearance/redating, and completed J3559 narration; then cut 35-45 s salvage Short 017-S1 from 017 narration + verified archive, update SHORTS_PLAN/status.json, and stage for Ben watch",
+      "remaining_action": "",
       "due": "2026-12-26T12:00:00Z",
-      "kind": "assembly",
-      "hold": {
-        "type": "input",
-        "condition": "Not lifted (J5922 recheck 14 Dec 19:05Z): (1) UNMET - FOH Shorts pause stays in force. ww2 studio/RULES.md Rule 1 (main 6828689) still pauses new Field Order History Shorts. J4101 closed 10 Dec 19:47Z (jobs/reviews/J4101/REVIEW.md) with verdict channel-level problem (48h impr: 004 Mark 14 = 6, 005 St Nazaire = 28, 015 Higgins = 52 vs pilots 1,561 and 1,044); Ben chose to run Mosquito (006, 12 Dec) and Stuka (018, 15 Dec) as the test, then the J5380 growth strategy review (date-held to 19 Dec 07:30Z, due Mon 21 Dec 18:00 London), explicitly keeping the pause on new Shorts until J5380 (restarting Shorts not recommended before that review). Both pilot 7d Short reads also closed as failed bridges with 0/10 attributed long views (002-S1 ZCnSldSJzME J4105/J4740; 001-S1 NoQQqrW2meM J3648/J5049 closed 8 Dec, ww2 PR #351 merged b6febf7, recommending 0 new Shorts/film). No Chief or Ben ruling in OWB/WW2 git, open PRs, queue or studio thread #1775 (read through #7710483751) lifts the pause. (2) UNMET - Prerequisite narration J3559 (--after J3559) stays blocked to 2026-12-15T12:00:00Z (J5914 recheck 14 Dec 18:12Z, thread #7709155077); ww2 017 status.json has vo=todo and /Volumes/data/studio-live/ww2/02_Video-Projects/017_Pearl-Harbor-Salvage-Sunk-Battleships/ still has only 03_Picture (no 02_Voiceover). (3) UNMET - Parent film WW2:017 stays held at 3/6 fail with air=null: scores.json (updatedAt 2026-12-12T19:21Z; Mon 14 Dec re-score not landed yet) still holds 7 Dec score (pearl harbor 1,248,578/mo, comp 60 > 50, busy 4.9/d, US 13%/PK 12%/VN 10%), scorecard.py confirms 3/6 fail, and 0 open OWB/WW2 PRs rename, re-score or date 017. (4) STALE BRIEF - J3729 original dates passed (Mon 7 Dec 12:30 London anniversary passed, Sat 5 Dec watch passed, Tue 8 Dec long link invalid); needs Chief cancellation or re-dated brief if Shorts and 017 ever resume. Next check 2026-12-21T19:00:00Z (after J5380 strategy review deadline Mon 21 Dec 18:00 London, matching sibling FOH Short holds).",
-        "check_at": "2026-12-21T19:00:00Z",
-        "last_recheck": "J5922",
-        "checked_at": "2026-12-14T19:04:21+00:00",
-        "checked_by": "macbook-2"
-      }
+      "kind": "assembly"
     },
     {
       "id": "J3730",
@@ -362100,13 +362064,13 @@
       "stage": "vo",
       "after": "J3706",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "cancelled",
       "by": "",
-      "since": "",
+      "since": "2026-12-20T23:22Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-11-27T08:20Z",
-      "result": "",
+      "result": "Cancelled 20 Dec (Chief, claude): Battle of the Bulge (016) scores 3/6, and rule 6 publishes only 6/6 films, so its voice-over would spend the 30 Dec ElevenLabs reset that the 6/6 films (Liberty Ships fix, Yamato, Seabees) need. The locked script stays in the film folder; re-queue the voice-over only if a re-score reaches 6/6.",
       "history": [
         {
           "at": "2026-11-27T08:20Z",
@@ -362227,22 +362191,19 @@
           "at": "2026-12-20T18:47Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-21T18:45:00Z"
+        },
+        {
+          "at": "2026-12-20T23:22Z",
+          "by": "claude",
+          "what": "Cancelled 20 Dec (Chief, claude): Battle of the Bulge (016) scores 3/6, and rule 6 publishes only 6/6 films, so its voice-over would spend the 30 Dec ElevenLabs reset that the 6/6 films (Liberty Ships"
         }
       ],
-      "remaining_action": "Chief score decision: give WW2:016 Battle of the Bulge a 6/6 rename/re-score, or shelve it",
+      "remaining_action": "",
       "due": "2026-12-20T18:00:00Z",
       "kind": "vo",
       "plain": "Record the Battle of the Bulge narration after credits and the earlier film review are ready",
       "mini_only": true,
-      "not_before": "2026-12-03T18:00Z",
-      "hold": {
-        "type": "input",
-        "condition": "FOH 6/6 rule (Ben, 2-3 Dec; ww2 RULES.md Rules 2 & 6): 016 Battle of the Bulge needs 6/6 by a recorded Chief score decision (rename or re-score) before any narration spend. Checked 20 Dec 18:47Z (J6528): still unmet. scorecard.py gives WW2:016 3/6 fail (search 229,158/mo, comp 54, busy 15.6/day + big; scores.json updatedAt 2026-12-18T12:00Z, 016 score still 2026-12-07). OWB commits since J6380 (18 Dec 18:42Z): fa40d0b48e adds a Mon 21 Dec audit note only (no score change) and 845a157013 lane-checks Hobart's/Uranus only. WW2 git (HEAD 62b81a2) has no 016 rename/score/shelving commit; status.json air=null; only open 016 PR is #201 (J3830 claims check); no open OWB PR or studio thread mention of 016. Secondary gates checked: J3706/J4377 Pilot 2 7d read, J4378 Rule-12 review, and J3831 Rule-6 stranger read are done; NARRATION_v02 SHA 0f8afe81 unchanged on disk, but post-lock rules (7 Dec Rule 4 spoken end-screen line absent from v02; 9 Dec Rule 2 can-rank question; 16 Dec breakout readout J5436 / J6211 plan) and live ElevenLabs balance (18,492 chars + retakes) still apply before any recording. Next: recheck after Mon 21 Dec scorecard audit for a Chief rename/re-score (6/6) or shelving decision.",
-        "check_at": "2026-12-21T18:45:00Z",
-        "last_recheck": "J6528",
-        "checked_at": "2026-12-20T18:47:00+00:00",
-        "checked_by": "gemini"
-      }
+      "not_before": "2026-12-03T18:00Z"
     },
     {
       "id": "J3871",
@@ -440886,13 +440847,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
-      "since": "2026-12-04T00:51Z",
+      "since": "2026-12-20T23:22Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-04T00:43Z",
-      "result": "Waiting for: Meta Business Suite admin redirected to login at 00:53:28Z; no Facebook session in browser profiles 9222/9223/9224. Ben must perform his own Meta sign-in on Mini before read-only admin label inspection. Publication confirmed 00:47:01Z. Evidence PR 1704 merged 088607691de890f4b3e66106b97a9f649ad04b44; local screenshot ~/_desk/evidence/J4684/admin-login-required.png. No new approval gate; preserve J4674 and broad switch-on holds.",
+      "result": "Closed 20 Dec (Chief, claude): the St Nazaire Facebook/Instagram clip published on 3 Dec (confirmed 00:47:01Z). Reading its AI label from Meta's Page admin needs Ben's own Meta sign-in on the Mini, which isn't there, and a daily recheck adds nothing. If Ben signs in to Meta on the Mini, a one-off check can be queued then.",
       "history": [
         {
           "at": "2026-12-04T00:43Z",
@@ -441053,9 +441014,14 @@
           "at": "2026-12-20T11:55Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-21T11:55:00Z"
+        },
+        {
+          "at": "2026-12-20T23:22Z",
+          "by": "claude",
+          "what": "Closed 20 Dec (Chief, claude): the St Nazaire Facebook/Instagram clip published on 3 Dec (confirmed 00:47:01Z). Reading its AI label from Meta's Page admin needs Ben's own Meta sign-in on the Mini, wh"
         }
       ],
-      "remaining_action": "Sign in to Meta Business Suite on the Mini so the existing Reel’s AI label can be checked",
+      "remaining_action": "",
       "due": "2026-12-04T01:30:00Z",
       "kind": "studio",
       "plain": "Checking the AI label on the St Nazaire Facebook clip",
@@ -441074,15 +441040,7 @@
       },
       "taskKeys": [
         "WW2:005"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "Ben's own Meta sign-in on the Mini is still missing: at 2026-12-20T11:55:19Z a read-only CDP Storage.getCookies read (names only, no values) found no Facebook login cookie (c_user/xs) in Chrome profiles 9222, 9223, 9224 or 9460 (9223 holds only datr and sb; others none), and no Ben Meta sign-in confirmation on the studio thread, so the read-only Page admin AI-label inspection of Reel 2961724417539439 cannot start. Needs Ben to sign in to Meta on the Mini. J4674 and broad switch-on holds preserved; zero spend.",
-        "check_at": "2026-12-21T11:55:00Z",
-        "last_recheck": "J6505",
-        "checked_at": "2026-12-20T11:55:40+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J4685",

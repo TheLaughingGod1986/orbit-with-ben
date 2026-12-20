@@ -1,5 +1,5 @@
 {
-  "_note": "Optional overrides for the per-video Studio tracker (Ben, 24 Oct 2026). Prefer fixing job taskKeys / film fields over adding rows here. jobFilms: force which video key(s) a job id attaches to. lanes: force a video into a lane id (upcoming|progress|changes|ready|done). youtube: force a long's public video id (HOS 001-003 aired before PIPELINE.json; early OWB longs 001-019 aired before UPLOADS.json/receipts or were retitled on YouTube). retired: hide a private copy that is not work (a duplicate of a public video, or a Short stopped on purpose) from the Videos lanes; value is the reason.",
+  "_note": "Optional overrides for the per-video Studio tracker (Ben, 24 Oct 2026). Prefer fixing job taskKeys / film fields over adding rows here. jobFilms: force which video key(s) a job id attaches to. lanes: force a video into a lane id (upcoming|progress|changes|ready|done). youtube: force a long's public video id (HOS 001-003 aired before PIPELINE.json; early OWB longs 001-019 aired before UPLOADS.json/receipts or were retitled on YouTube). retired: hide a private copy that is not work (a duplicate of a public video, a Short stopped on purpose, or a film held because it cannot publish under its channel's rules) from the Videos lanes; value is the reason.",
   "jobFilms": {
     "J3610": [
       "HOS:OK:J3511"
@@ -33,6 +33,13 @@
     "HOS:OK:J2957": "Stopped on purpose: HOS rule 36, Variolation not fed; sY0PSQFxjp8 unscheduled 25 Nov, open-gate library 'retired'.",
     "HOS:OK:J2958": "Stopped on purpose: HOS rule 36 (vaccine topic stop); jkUZpyO71lU kept private, unscheduled.",
     "HOS:YT:vEg_tLIm0Co": "Duplicate: the public copy is AMSriTQ-lcQ (Are Marie Curie's Notebooks Still Radioactive?, 28 Oct).",
-    "OWB:021:S:Qn56D6TOi0k": "Duplicate: the public copy is Cka7_TVVOUQ (Saturn's Rings Are Already Falling)."
+    "OWB:021:S:Qn56D6TOi0k": "Duplicate: the public copy is Cka7_TVVOUQ (Saturn's Rings Are Already Falling).",
+    "WW2:ASK:J4417": "Done: Facebook/Instagram-only St Nazaire clip, posted through Buffer on 3 Dec (J4417, J4684). Nothing goes to YouTube.",
+    "WW2:003:S:RtEMDrfeKR8": "Stopped on purpose: private B-29 Short, never aired. New FOH Shorts are paused (rule 1); it stays private and comes back only if Shorts resume.",
+    "WW2:004:S:l7P2DdGCr-A": "Stopped on purpose: private Mark 14 Short, never aired. New FOH Shorts are paused (rule 1); it stays private and comes back only if Shorts resume.",
+    "WW2:020": "No-go: Bletchley Park fails rule 2's English-speaking audience check (J5448, J5451); no production. Script drafts kept in the film folder.",
+    "WW2:013": "Held: scores 3/6 (rule 6 publishes only 6/6). Script locked, no voice-over; comes back only if a re-score reaches 6/6.",
+    "WW2:016": "Held: scores 3/6 (rule 6 publishes only 6/6). Script and picture kept; comes back only if a re-score reaches 6/6.",
+    "WW2:017": "Held: scores 3/6 (rule 6 publishes only 6/6). Script locked, no voice-over; comes back only if a re-score reaches 6/6."
   }
 }
