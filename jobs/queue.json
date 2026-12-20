@@ -602603,9 +602603,14 @@
           "at": "2026-12-20T18:06Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-20T18:07Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: Data API 18:07Z: Uranus oASsmqZfWU4 private, publishAt 27 Dec 18:00Z (moved by J6367); J4000 hold rechecked to 27 Dec 18:05Z"
         }
       ],
-      "remaining_action": "Read whether the Uranus film is public and record it on the Titan link job",
+      "remaining_action": "Post the report",
       "kind": "review",
       "recheck_of": "J4000",
       "due": "2026-12-20T19:05:08+00:00",
@@ -602619,15 +602624,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-20T18:06Z",
+        "at": "2026-12-20T18:07Z",
         "by": "claudecode",
         "plan": [
           "Read Uranus status from the YouTube API",
           "Record the result on the waiting job",
           "Report"
-        ]
+        ],
+        "note": "Data API 18:07Z: Uranus oASsmqZfWU4 private, publishAt 27 Dec 18:00Z (moved by J6367); J4000 hold rechecked to 27 Dec 18"
       },
       "taskKeys": [
         "OWB:033"
