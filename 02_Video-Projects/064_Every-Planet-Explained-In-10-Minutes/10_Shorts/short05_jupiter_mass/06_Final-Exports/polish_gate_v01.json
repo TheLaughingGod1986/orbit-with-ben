@@ -1,0 +1,252 @@
+{
+  "rule": {
+    "low_detail": "FAIL: luma std < 13.44 and edge density < 0.0259 (absolute floor); WARN: luma std < 18.0 or edge density < film p5",
+    "split_panel": "full-height/width seam or gutter",
+    "split_panel_gutter": "gutter counts only with edge density >= 0.01 in the 10% band on both sides",
+    "near_black": "mean < 28.0 or p95 < 50.0",
+    "noise": "grain std > 6 over structure std < 12, and the 8x-downscaled frame under the low-detail floor (std < 13.44 and edge density < 0.0259)",
+    "jitter": "centre-patch phase correlation: reversal against trend or > 0.35 px off trend"
+  },
+  "low_detail_floor": {
+    "std": 13.44,
+    "edge": 0.0259,
+    "calibration": {
+      "video": "025_MarsRobot_full_rough_v02d.mp4",
+      "factor": 1.2,
+      "frames": [
+        {
+          "source": "PIA22223.jpg",
+          "t": 201.0,
+          "std": 12.1,
+          "edge": 0.0223
+        },
+        {
+          "source": "PIA22223.jpg",
+          "t": 216.3,
+          "std": 11.2,
+          "edge": 0.0216
+        },
+        {
+          "source": "PIA22929.jpg",
+          "t": 297.4,
+          "std": 26.54,
+          "edge": 0.5735
+        }
+      ]
+    }
+  },
+  "video": "/Users/benjaminoats/_desk/J6500cc/wt/02_Video-Projects/064_Every-Planet-Explained-In-10-Minutes/10_Shorts/short05_jupiter_mass/06_Final-Exports/064_short05_jupiter_mass_v01.mp4",
+  "edge_floor": 0.0207,
+  "verdict": "PASS",
+  "failed": [],
+  "warn": [
+    {
+      "row": "s07_p_grs",
+      "cut": 6,
+      "t": 19.99,
+      "source": "PIA21775.jpg",
+      "why": [
+        "low detail: edge density 0.0125 < film p5 0.0207"
+      ]
+    }
+  ],
+  "reviewed_ok": [],
+  "rows": [
+    {
+      "cut": 0,
+      "row": "s01_g0_jupiter_open",
+      "source": "g0_jupiter_open.mp4",
+      "t": 1.19,
+      "std": 54.85,
+      "mean": 110.03,
+      "p95": 220.0,
+      "edge": 0.0652,
+      "hf": 16.4,
+      "lf": 45.83,
+      "std8": 48.53,
+      "edge8": 0.2241,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 1,
+      "row": "s02_p_swirl",
+      "source": "PIA21972.jpg",
+      "t": 4.02,
+      "std": 40.94,
+      "mean": 68.33,
+      "p95": 148.0,
+      "edge": 0.0865,
+      "hf": 10.69,
+      "lf": 34.94,
+      "std8": 36.81,
+      "edge8": 0.3538,
+      "seams": [],
+      "video": false,
+      "jitter": {
+        "trend_x": 0.0,
+        "trend_y": -0.0,
+        "max_off_trend_px": 0.037,
+        "reversals": 0,
+        "frames": 70,
+        "fail": false
+      },
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 2,
+      "row": "s03_g1_jupiter_distance",
+      "source": "g1_jupiter_distance.mp4",
+      "t": 7.0,
+      "std": 32.66,
+      "mean": 85.66,
+      "p95": 154.0,
+      "edge": 0.0439,
+      "hf": 12.11,
+      "lf": 27.59,
+      "std8": 28.43,
+      "edge8": 0.0761,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 3,
+      "row": "s04_p_cassini",
+      "source": "PIA04866.jpg",
+      "t": 9.85,
+      "std": 65.16,
+      "mean": 137.33,
+      "p95": 212.0,
+      "edge": 0.0431,
+      "hf": 18.24,
+      "lf": 59.01,
+      "std8": 60.18,
+      "edge8": 0.1779,
+      "seams": [],
+      "video": false,
+      "jitter": {
+        "trend_x": -0.0,
+        "trend_y": -0.0,
+        "max_off_trend_px": 0.004,
+        "reversals": 0,
+        "frames": 62,
+        "fail": false
+      },
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 4,
+      "row": "s05_p_voyager",
+      "source": "PIA01384.jpg",
+      "t": 13.14,
+      "std": 36.4,
+      "mean": 98.7,
+      "p95": 150.0,
+      "edge": 0.0418,
+      "hf": 15.95,
+      "lf": 25.64,
+      "std8": 28.85,
+      "edge8": 0.2629,
+      "seams": [],
+      "video": false,
+      "jitter": {
+        "trend_x": -0.0,
+        "trend_y": 0.0,
+        "max_off_trend_px": 0.007,
+        "reversals": 0,
+        "frames": 82,
+        "fail": false
+      },
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 5,
+      "row": "s06_g2_jupiter_mass",
+      "source": "g2_jupiter_mass.mp4",
+      "t": 16.66,
+      "std": 35.66,
+      "mean": 82.32,
+      "p95": 174.0,
+      "edge": 0.0691,
+      "hf": 17.52,
+      "lf": 21.78,
+      "std8": 25.44,
+      "edge8": 0.1734,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 6,
+      "row": "s07_p_grs",
+      "source": "PIA21775.jpg",
+      "t": 19.99,
+      "std": 39.11,
+      "mean": 142.2,
+      "p95": 193.0,
+      "edge": 0.0125,
+      "hf": 9.69,
+      "lf": 35.14,
+      "std8": 36.62,
+      "edge8": 0.0458,
+      "seams": [],
+      "video": false,
+      "jitter": {
+        "trend_x": 0.0,
+        "trend_y": -0.0,
+        "max_off_trend_px": 0.002,
+        "reversals": 0,
+        "frames": 70,
+        "fail": false
+      },
+      "fail": [],
+      "warn": [
+        "low detail: edge density 0.0125 < film p5 0.0207"
+      ]
+    },
+    {
+      "cut": 7,
+      "row": "s08_g3_jupiter_size",
+      "source": "g3_jupiter_size.mp4",
+      "t": 22.86,
+      "std": 38.66,
+      "mean": 90.74,
+      "p95": 185.0,
+      "edge": 0.0331,
+      "hf": 11.06,
+      "lf": 34.55,
+      "std8": 35.44,
+      "edge8": 0.1142,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    },
+    {
+      "cut": 8,
+      "row": "s_loop",
+      "source": "loop_g0_jupiter_open.mp4",
+      "t": 24.55,
+      "std": 42.76,
+      "mean": 95.91,
+      "p95": 196.0,
+      "edge": 0.034,
+      "hf": 8.3,
+      "lf": 40.74,
+      "std8": 41.44,
+      "edge8": 0.112,
+      "seams": [],
+      "video": true,
+      "fail": [],
+      "warn": []
+    }
+  ]
+}
