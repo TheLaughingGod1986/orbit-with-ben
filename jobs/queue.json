@@ -598701,9 +598701,14 @@
           "at": "2026-12-20T05:38Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-20T05:38Z",
+          "by": "macbook-2",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Claude must review the exact proposal and independent findings when elected and available",
+      "remaining_action": "Inspect J6479 queue entry, PR 1222/1224, and Claude availability",
       "kind": "review",
       "recheck_of": "J6479",
       "due": "2026-12-20T06:37:16+00:00",
@@ -598717,12 +598722,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-20T05:37Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-20T05:38Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J6479 history and PRs",
+          "Verify Claude availability and relay state",
+          "Update J6479 wait or reopen",
+          "Close J6483 and report"
+        ]
       }
     }
   ],
