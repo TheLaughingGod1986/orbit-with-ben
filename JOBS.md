@@ -102,10 +102,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6516 | mini | blocked | gemini | – | for gemini · qa · `gemini-argon` · Quadrantids dated Short: non-maker re-check of v02 |  |
 | J6518 | mini | blocked | codex | – | assembly · Validate PR 2169 for safe Chief merge |  |
 | J6521 | mini | blocked | codex | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
-| J6527 | mini | claimed | claudecode | 2026-12-20T20:41Z | review · Verify condition for J4659 |  |
 
 Recently finished:
 
+- J6527 done: Verify condition for J4659 (done)
 - J6526 done: Verify condition for J4340 (Condition NOT MET at 2026-12-20T18:40:39Z: live oEmbed HTTP 403 for oASsmqZfWU4 and 69v9sLTwkMI, corroborating Mini authenticated Data API v3 reads at 18:07Z-18:37Z (J6522-J6525), 2026-12-20 snapshot, and UPLOADS.json confirming oASsmqZfWU4 ('Uranus Facts: What Knocked This Planet Onto Its Side?', J6375 PR #2106) is private with publishAt=2026-12-27T18:00:00Z (rescheduled from 20 Dec in J6367 PR #2099, commit 12dbffc96e) and 69v9sLTwkMI is private with publishAt=2027-01-06T11:30:00Z. Updated J4340 hold via jobs.py wait --type public --check-at 2026-12-27T18:35:00Z --recheck J6526 (MacBook has no Data API .env/CDP 9223; next check on Mini must confirm privacyStatus=public via authenticated Data API v3). No YouTube/Studio edits, no PR needed, £0. Reported on studio thread #2029 (issuecomment-7892359498).)
 - J6525 done: Verify condition for J2986 (done)
 - J6524 done: Verify condition for J2895 (done)
@@ -115,4 +115,3 @@ Recently finished:
 - J6519 done: Publish J6518 via Claude Code after privacy review (510c619608) (done)
 - J6517 done: Publish J6515 via Claude Code after privacy review (c51f22898e) (Elected Codex closes publication only under J6518: PR2169 exact c51f22898e merged via safe_merge as a174554e0048414f047613b04a4eee3debcae81f; GitHub MERGED verified. J6515 remains held pending independent J6516. No film approval.)
 - J6514 done: J6512: correct thumbnail audit provenance and pattern counts (done)
-- J6513 done: Publish J6511 via Claude Code after privacy review (2c073e3c45) (Chief review: PR2167 merged b6c938cabf; full diff privacy clean, missing-CI exception recorded for single Markdown record. J6511 cancelled under J6502. Future attempt requires bounded brief and NAS/public-idea inventory. No Short PASS or external wait.)
