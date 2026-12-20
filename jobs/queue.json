@@ -1,5 +1,5 @@
 {
-  "next_id": 6530,
+  "next_id": 6531,
   "jobs": [
     {
       "id": "J0001",
@@ -436621,6 +436621,11 @@
           "at": "2026-12-17T19:20Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-18T19:30:00Z"
+        },
+        {
+          "at": "2026-12-20T19:20Z",
+          "by": "relay",
+          "what": "condition verification queued: J6530"
         }
       ],
       "remaining_action": "Await repaired scenes, graphics and opening resolution, then independent acceptance",
@@ -436655,10 +436660,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET at 19:2xZ 17 Dec (J6299, claudecode). J5662, J5663, J5667 done. J5668 (38 scoped scene corrections) still blocked: own hold NOT MET at 18:45Z 17 Dec (J6298; next check 18:45Z 18 Dec): no corrected window exists for the 38 rows; J5717, J5729, J5678 and P3:08b jobs J5924/J6044/J6046 blocked; J6197 Chief ruled FIX on P3:08b; J6252 blocked. J5720 done (duplicate). J5669 (independent acceptance of all 38 rows incl. P5:04b, final text/credit cues, no collateral timing change) still open, no entry since 12 Dec. Original condition unchanged: J5667 -> J5668 -> J5669 plus J5662 and J5663 published and accepted before J4643 closes; J4644 after J4643; no assembly release on publication or scope completion.",
-        "check_at": "2026-12-18T19:30:00Z",
+        "check_at": "2026-12-20T20:20:57+00:00",
         "last_recheck": "J6299",
         "checked_at": "2026-12-17T19:20:15+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6530"
       }
     },
     {
@@ -603195,6 +603201,37 @@
       "taskKeys": [
         "HOS:011"
       ]
+    },
+    {
+      "id": "J6530",
+      "title": "Verify condition for J4643",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4643: NOT MET at 19:2xZ 17 Dec (J6299, claudecode). J5662, J5663, J5667 done. J5668 (38 scoped scene corrections) still blocked: own hold NOT MET at 18:45Z 17 Dec (J6298; next check 18:45Z 18 Dec): no corrected window exists for the 38 rows; J5717, J5729, J5678 and P3:08b jobs J5924/J6044/J6046 blocked; J6197 Chief ruled FIX on P3:08b; J6252 blocked. J5720 done (duplicate). J5669 (independent acceptance of all 38 rows incl. P5:04b, final text/credit cues, no collateral timing change) still open, no entry since 12 Dec. Original condition unchanged: J5667 -> J5668 -> J5669 plus J5662 and J5663 published and accepted before J4643 closes; J4644 after J4643; no assembly release on publication or scope completion.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4643 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-20T19:20Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T19:20Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await repaired scenes, graphics and opening resolution, then independent acceptance",
+      "kind": "review",
+      "recheck_of": "J4643",
+      "due": "2026-12-20T20:20:57+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
