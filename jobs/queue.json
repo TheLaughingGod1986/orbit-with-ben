@@ -598310,16 +598310,21 @@
           "at": "2026-12-20T05:23Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Resolved PR #1222 head eeb89106ba9917d8916adc96ebc799349ea54988; verified all 7 BINDINGS.json hashes (incl. J5989 7c7677d4 & base 941c3978) and all 9 ARTIFACT_HASHES.json digests match byte-for-byte"
+        },
+        {
+          "at": "2026-12-20T05:25Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Completed line-by-line code audit of controller.py and J5989 helpers; identified concrete defects in hung-copy phase coverage, post-exit 05:55 cutoff, static probe revalidation, double kill_group PID-reuse/D-state lease release, reserve/timeout disconnect, and exception swallowing"
         }
       ],
-      "remaining_action": "Auditing J6476 controller safeguards, edge rechecks, and exception paths",
+      "remaining_action": "Auditing test coverage, 13-row/4-root plan, and running independent adversarial probes",
       "for": "gemini",
       "kind": "review",
       "plain": "Independently check the archive controller proposal and its failure safeguards",
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-20T05:23Z",
+        "at": "2026-12-20T05:25Z",
         "by": "gemini",
         "plan": [
           "Fetch PR #1222 and verify bindings/hashes",
@@ -598328,7 +598333,7 @@
           "Rerun targeted tests and verify schedule.past",
           "Write review PR and post desk report"
         ],
-        "note": "Resolved PR #1222 head eeb89106ba9917d8916adc96ebc799349ea54988; verified all 7 BINDINGS.json hashes (incl. J5989 7c7677"
+        "note": "Completed line-by-line code audit of controller.py and J5989 helpers; identified concrete defects in hung-copy phase cov"
       }
     },
     {
