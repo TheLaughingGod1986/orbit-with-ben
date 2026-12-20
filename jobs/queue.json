@@ -603244,9 +603244,14 @@
           "at": "2026-12-20T19:22Z",
           "by": "claudecode",
           "what": "step 1 of 2 done: Not met: J5668 blocked (J6529 recheck 18:44Z 20 Dec NOT MET, next 21 Dec 18:45Z); J5669 open, no entry since 12 Dec 23:36Z"
+        },
+        {
+          "at": "2026-12-20T19:22Z",
+          "by": "claudecode",
+          "what": "step 2 of 2 done: wait J4643 --recheck J6530 committed c2e80610 (last_recheck J6530, next check 21 Dec 19:30Z)"
         }
       ],
-      "remaining_action": "Record J4643 hold NOT MET with --recheck J6530",
+      "remaining_action": "None: hold recorded",
       "kind": "review",
       "recheck_of": "J4643",
       "due": "2026-12-20T20:20:57+00:00",
@@ -603260,7 +603265,7 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 2,
         "at": "2026-12-20T19:22Z",
         "by": "claudecode",
@@ -603268,7 +603273,7 @@
           "Read J4643 and its dependency jobs",
           "Record the hold and finish"
         ],
-        "note": "Not met: J5668 blocked (J6529 recheck 18:44Z 20 Dec NOT MET, next 21 Dec 18:45Z); J5669 open, no entry since 12 Dec 23:3"
+        "note": "wait J4643 --recheck J6530 committed c2e80610 (last_recheck J6530, next check 21 Dec 19:30Z)"
       },
       "taskKeys": [
         "HOS:011"
