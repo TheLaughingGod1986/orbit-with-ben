@@ -602872,9 +602872,14 @@
           "at": "2026-12-20T18:38Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-20T18:39Z",
+          "by": "macbook-2",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Set Related video on 69v9sLTwkMI to oASsmqZfWU4 in Orbit Studio (CDP 9223) once oASsmqZfWU4 reads Public after 2026-12-20T18:00:00Z, and read it back; keep 69v9sL",
+      "remaining_action": "Inspecting J4340 history and verifying oASsmqZfWU4 status via Data API v3",
       "kind": "review",
       "recheck_of": "J4340",
       "due": "2026-12-20T19:35:57+00:00",
@@ -602888,12 +602893,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-20T18:38Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-20T18:39Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J4340 and history",
+          "Verify oASsmqZfWU4 public status",
+          "Update J4340 state",
+          "Report on studio thread"
+        ]
       }
     }
   ],
