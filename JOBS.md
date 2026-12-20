@@ -102,11 +102,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6516 | mini | blocked | gemini | – | for gemini · qa · `gemini-argon` · Quadrantids dated Short: non-maker re-check of v02 |  |
 | J6518 | mini | blocked | codex | – | assembly · Validate PR 2169 for safe Chief merge |  |
 | J6521 | mini | blocked | codex | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
-| J6522 | mini | claimed | gemini | 2026-12-20T20:06Z | review · Verify condition for J2896 |  |
 
 Recently finished:
 
 - J6523 done: Verify condition for J4000 (done)
+- J6522 done: Verify condition for J2896 (Condition NOT MET at 2026-12-20T18:07:47Z: live YouTube Data API confirms 033 Uranus long oASsmqZfWU4 is still private with publishAt=2026-12-27T18:00:00Z on OWB UC_esArsDKd3GJvOkeO0DUog (rescheduled in J6367 PR #2099; retitled 'Uranus Facts: What Knocked This Planet Onto Its Side?' in J6375 PR #2106); public oEmbed HTTP 403 Forbidden. Updated J2896 hold via jobs.py wait --type public --recheck J6522 --check-at 2026-12-27T18:05:00Z (Ben UAT OK J2870 and J4755 16 Jan 2027 slot/package/spacing requirements preserved). No upload, spend, or schedule change (£0). Reported on studio thread #2029 (issuecomment-7891847403).)
 - J6520 done: Verify condition for J4834 (J4834 condition still unmet: ww2 012 air null, no re-score or 012 commit since 7784725 (8 Dec); recheck recorded, next check 27 Dec 16:00Z)
 - J6519 done: Publish J6518 via Claude Code after privacy review (510c619608) (done)
 - J6517 done: Publish J6515 via Claude Code after privacy review (c51f22898e) (Elected Codex closes publication only under J6518: PR2169 exact c51f22898e merged via safe_merge as a174554e0048414f047613b04a4eee3debcae81f; GitHub MERGED verified. J6515 remains held pending independent J6516. No film approval.)
@@ -115,4 +115,3 @@ Recently finished:
 - J6512 done: Weekly HOS thumbnail audit: every long + Short thumb vs style, CTR and competitors -> new Test & Compare Bs for the weakest (Chief (claude, 20 Dec 14:41 sweep): ACCEPTED. The HOS weekly thumbnail audit for 20 Dec was landed on main from PR #2168, with home paths taken out of its evidence files (PR closed). The hold stands: no new Bs and no tests while HOS longs get under ~200 impressions in 14 days (J6423 ruling); the 7-day long max is 24 and the 28-day max 123. £0.)
 - J6511 cancelled: Backlog OWB: next Short cut from a locked long (existing VO + picture only) (publish via Claude Code: /Volumes/MiniWork/scratch/J6511-wt codex/J6511-short)
 - J6510 done: Verify condition for J6390 (done)
-- J6509 done: Field Order History Hobart's Funnies vmGsNriZV4g: launch with the tank thumbnail B (43 STEEL CHAINS) instead of the portrait (Swapped FOH 010 Hobart's Funnies (vmGsNriZV4g) from portrait A (FIRED. RECALLED., v=6b1c430c) to single tank thumbnail B (43 STEEL CHAINS, IWM H 38079, sha f00bf431..., v=6b27cbb7) at 2026-12-20T12:36:07Z after Lesson 8 pre-check (0 hand edits) and 168x94 riser comparison PASS. Verified via Studio hard reload (Altered=Yes, no Test & Compare) and Data API (maxres PSNR 38.95 dB vs B; title/desc/tags/schedule/captions/playlist untouched). Opened ww2-channel PR #522 and orbit-with-ben PR #2166 for Chief merge; posted on studio thread. £0 spent.)
