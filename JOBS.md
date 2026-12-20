@@ -100,7 +100,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6507 | mini | blocked | – | – | studio · Field Order History: check the four rising films' end screens for a TV audience, after the readout |  |
 | J6515 | mini | blocked | codex | – | assembly · Quadrantids dated Short: v02 polish (s04 Sun scale and grade, house encode) |  |
 | J6516 | mini | open (after J6515) | – | – | qa · Quadrantids dated Short: non-maker re-check of v02 |  |
-| J6517 | mini | claimed | claudecode | 2026-12-20T15:31Z | for claudecode · assembly · Publish J6515 via Claude Code after privacy review (c51f22898e) |  |
+| J6517 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6515 via Claude Code after privacy review (c51f22898e) |  |
 
 Recently finished:
 
