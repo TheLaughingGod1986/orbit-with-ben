@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6486 | mini | blocked | claudecode | – | review · Field Order History rules review 9YeKm3e2xto 7d |  |
 | J6495 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6498 | cloud | blocked | codex | – | for claude · chief · History of Science archive controller: Chief decision after the re-check |  |
-| J6500 | mini | claimed | codex | 2026-12-20T12:54Z | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
+| J6500 | mini | blocked | codex | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 
 Recently finished:
 
