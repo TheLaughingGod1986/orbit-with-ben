@@ -102,11 +102,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6442 | mini | open (after J6441) | – | – | studio · Quadrantids dated Short: upload Private and schedule for Thu 31 Dec 11:30 London |  |
 | J6464 | mini | blocked | gemini | – | studio · Field Order History St Nazaire long aW1cF9DPcY8: post-swap 7-day read (20-26 Dec PT) | J6459 |
 | J6465 | mini | blocked | gemini | – | studio · Field Order History Torpedoes long 54sAav3iMQw: post-swap 7-day read (20-26 Dec PT) | J6459 |
-| J6466 | mini | claimed | claudecode | 2026-12-20T02:45Z | review · Verify condition for J6393 |  |
 | J6467 | mini | open | – | – | 031 edit · listing · Orbit Magnetic Field Short global auroras v05: package and stage the passed Short for Ben's watch |  |
 
 Recently finished:
 
+- J6466 done: Verify condition for J6393 (done)
 - J6463 done: Field Order History St Nazaire long: build the N3 thumbnail (USS Buchanan bow crop) picked in J6458 (N3 built at exact J6458 crop, saved and hash-verified on NAS; phone badge clear and near-black 18%. Evidence PR 2148, head 35f672bc40. J6459 may use 005_J6463_N3_v01.jpg; no Studio change or spend.)
 - J6462 done: Verify condition for J5989 (Verified NOT MET (19 Dec 2026 23:17Z): HOS PR 1131 still OPEN at 1e0585b7 and independent J5998 FIX review PR 1132 still OPEN at 84ace13b (both unchanged since 15 Dec 05:20Z, 0 comments/reviews). HOS main 01fbfcb2 has no J5989/J5998/J5994/J5926 commits since 15 Dec; OWB jobs/reviews/J5989 unchanged since CHIEF_DECISION_2026-12-15.md (c6e49de1c7). No Claude acceptance on OWB thread 2029 (through #7876475816) or HOS desk 694 (through #7876255655); Claude out of usage until 2026-12-20T00:41:00Z. J5989 kept blocked and updated via jobs.py wait --recheck J6462 (next check 2026-12-20T01:30:00Z). J5996 open, J5926 STOPPED, J4659 held. Verification only; no code PR needed, £0 spent, no NAS/YouTube changes.)
 - J6461 done: Publish J6457 via Claude Code after privacy review (951486a5c0) (Chief publication review accepted. PR 2145 exact head 951486a5c0 merged at 30a0c60a4d; ruling jobs/reviews/J6461/REVIEW.md merged via PR 2146 at f137be5d6c. 13 privacy tests, full diff/image inspection and source/NAS hashes verified. Accept J6457 build completeness; J6458 selects independently, J6459 stays dependent on J6458. No thumbnail KEEP, live change or spend.)
@@ -124,4 +124,3 @@ Do now
 - J6457 done: Field Order History St Nazaire and Torpedoes longs: build clearer thumbnails in the WOODEN BOAT layout (Build accepted by elected Chief in J6461 after publication: PR 2145 merged at 30a0c60a4d, ruling PR 2146 at f137be5d6c. N2/T1/T2 NAS and source hashes verified; N1 permitted skip; scores retained verbatim. J6458 now independently selects under FOH Rules 2/5; J6459 remains dependent on that selection. No thumbnail KEEP or Studio change.)
 - J6456 done: Field Order History Dambusters long -wX7mzNM4DY: swap the live thumbnail to the picked design (single swap, no test) (done)
 - J6455 done: Field Order History Dambusters long -wX7mzNM4DY: pick the new thumbnail at 168 px (KEEP E1 (60 FEET HIGH): NAS 08_Thumbs/J6454_v01/014_J6454_E1_60_feet_high_v01.jpg sha256 a7361763..53e1. REVIEW.md in PR #2143 (unmerged, with J6454 PR #2142; merge for Chief). J6456 swap released.)
-- J6454 done: Field Order History Dambusters long -wX7mzNM4DY: build two clearer thumbnails from the Lancaster-dropping-the-bomb photo (done)
