@@ -598315,16 +598315,21 @@
           "at": "2026-12-20T05:25Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Completed line-by-line code audit of controller.py and J5989 helpers; identified concrete defects in hung-copy phase coverage, post-exit 05:55 cutoff, static probe revalidation, double kill_group PID-reuse/D-state lease release, reserve/timeout disconnect, and exception swallowing"
+        },
+        {
+          "at": "2026-12-20T05:28Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Reran targeted suites (22/22 controller, 111/111 J5989, 67/67 preflight) and executed 10 independent adversarial probes confirming concrete defects in hung-copy phase coverage, post-exit 05:55 cutoff, double kill_group/lease-release on timeout, static probes, and reserve/timeout wiring"
         }
       ],
-      "remaining_action": "Auditing test coverage, 13-row/4-root plan, and running independent adversarial probes",
+      "remaining_action": "Running repository check_all.sh to verify and disclose schedule.past failure",
       "for": "gemini",
       "kind": "review",
       "plain": "Independently check the archive controller proposal and its failure safeguards",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-20T05:25Z",
+        "at": "2026-12-20T05:28Z",
         "by": "gemini",
         "plan": [
           "Fetch PR #1222 and verify bindings/hashes",
@@ -598333,7 +598338,7 @@
           "Rerun targeted tests and verify schedule.past",
           "Write review PR and post desk report"
         ],
-        "note": "Completed line-by-line code audit of controller.py and J5989 helpers; identified concrete defects in hung-copy phase cov"
+        "note": "Reran targeted suites (22/22 controller, 111/111 J5989, 67/67 preflight) and executed 10 independent adversarial probes "
       }
     },
     {
