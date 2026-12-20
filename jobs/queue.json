@@ -1,5 +1,5 @@
 {
-  "next_id": 6522,
+  "next_id": 6524,
   "jobs": [
     {
       "id": "J0001",
@@ -261568,6 +261568,11 @@
           "at": "2026-12-09T18:18Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-20T18:05:00Z"
+        },
+        {
+          "at": "2026-12-20T18:05Z",
+          "by": "relay",
+          "what": "condition verification queued: J6522"
         }
       ],
       "remaining_action": "CONDITIONAL 16 Jan 11:30Z: parent Public; J3065 13 Jan + Mercury 15 Jan must air. New package/dry-run; recheck spacing.",
@@ -261607,10 +261612,11 @@
       "hold": {
         "type": "input",
         "condition": "033 Uranus long oASsmqZfWU4 is Public. NOT MET at 2026-12-09T18:2xZ (J5258): Data API privacy=private, publishAt=2026-12-20T18:00:00Z on OWB UC_esArsDKd3GJvOkeO0DUog; oEmbed 403. Air moved from 9 Dec to Sun 20 Dec 18:00 London by J5240 (PR #1834), so the old 'park by Fri 11 Dec' clause is stale. Short's PLANNED 16 Jan 2027 11:30Z slot is still after the new parent air date; all J4755 package/dry-run/spacing rechecks still required before upload. Calendar date alone never releases this hold.",
-        "check_at": "2026-12-20T18:05:00Z",
+        "check_at": "2026-12-20T19:05:08+00:00",
         "last_recheck": "J5258",
         "checked_at": "2026-12-09T18:18:17+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6522"
       }
     },
     {
@@ -374879,6 +374885,11 @@
           "at": "2026-12-09T18:11Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-20T18:05:00Z"
+        },
+        {
+          "at": "2026-12-20T18:05Z",
+          "by": "relay",
+          "what": "condition verification queued: J6523"
         }
       ],
       "remaining_action": "After oASsmqZfWU4 reads Public (check 9 Dec 18:05Z), verify vs J2986 and add Uranus end screen and next-film line to Titan T3cBBss1F60",
@@ -374908,10 +374919,11 @@
       "hold": {
         "type": "public",
         "condition": "Authenticated YouTube Data API v3 must show oASsmqZfWU4 (OWB 033 Uranus) privacyStatus=public and verify it is the intended OWB 033 Uranus long against J2986 before adding the third end-screen element (keeping Subscribe + PLOw2VKzGCOWU at 565.433-585.433 s, non-overlapping) and Next in the series description line above Sources on Titan T3cBBss1F60. Evidence 2026-12-09T18:11:20Z (J5259, Data API): oASsmqZfWU4 \"Uranus Facts: Why This Planet Has 21-Year Winters\", channel UC_esArsDKd3GJvOkeO0DUog, privacy=private, publishAt=2026-12-20T18:00:00Z (moved from 9 Dec by J5240). NOT MET. Gliese phase on 6bbbvfCx6zY already complete and verified (PR #1467, thread #7260991802); J2986 untouched.",
-        "check_at": "2026-12-20T18:05:00Z",
+        "check_at": "2026-12-20T19:05:08+00:00",
         "last_recheck": "J5259",
         "checked_at": "2026-12-09T18:11:26+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6523"
       }
     },
     {
@@ -602474,6 +602486,68 @@
         "audio_input",
         "moving_video_input"
       ]
+    },
+    {
+      "id": "J6522",
+      "title": "Verify condition for J2896",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J2896: 033 Uranus long oASsmqZfWU4 is Public. NOT MET at 2026-12-09T18:2xZ (J5258): Data API privacy=private, publishAt=2026-12-20T18:00:00Z on OWB UC_esArsDKd3GJvOkeO0DUog; oEmbed 403. Air moved from 9 Dec to Sun 20 Dec 18:00 London by J5240 (PR #1834), so the old 'park by Fri 11 Dec' clause is stale. Short's PLANNED 16 Jan 2027 11:30Z slot is still after the new parent air date; all J4755 package/dry-run/spacing rechecks still required before upload. Calendar date alone never releases this hold.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J2896 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-20T18:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T18:05Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: CONDITIONAL 16 Jan 11:30Z: parent Public; J3065 13 Jan + Mercury 15 Jan must air. New package/dry-run; recheck spacing.",
+      "kind": "review",
+      "recheck_of": "J2896",
+      "due": "2026-12-16T18:00:00+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6523",
+      "title": "Verify condition for J4000",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4000: Authenticated YouTube Data API v3 must show oASsmqZfWU4 (OWB 033 Uranus) privacyStatus=public and verify it is the intended OWB 033 Uranus long against J2986 before adding the third end-screen element (keeping Subscribe + PLOw2VKzGCOWU at 565.433-585.433 s, non-overlapping) and Next in the series description line above Sources on Titan T3cBBss1F60. Evidence 2026-12-09T18:11:20Z (J5259, Data API): oASsmqZfWU4 \"Uranus Facts: Why This Planet Has 21-Year Winters\", channel UC_esArsDKd3GJvOkeO0DUog, privacy=private, publishAt=2026-12-20T18:00:00Z (moved from 9 Dec by J5240). NOT MET. Gliese phase on 6bbbvfCx6zY already complete and verified (PR #1467, thread #7260991802); J2986 untouched.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4000 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-20T18:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T18:05Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: After oASsmqZfWU4 reads Public (check 9 Dec 18:05Z), verify vs J2986 and add Uranus end screen and next-film line to Titan T3cBBss1F60",
+      "kind": "review",
+      "recheck_of": "J4000",
+      "due": "2026-12-20T19:05:08+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
