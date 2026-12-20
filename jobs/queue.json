@@ -598174,19 +598174,30 @@
           "at": "2026-12-20T05:08Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-20T05:09Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J6477 (infrastructure-only review; no video selected). Producer of J6476 is codex (HOS PR 1222 head eeb89106ba9917d8916adc96ebc799349ea54988); Gemini is independent non-producer reviewer."
         }
       ],
-      "remaining_action": "Review the completed controller and its synthetic failure tests",
+      "remaining_action": "Inspecting HOS PR 1222 head eeb89106, helper bindings, and J6476 brief",
       "for": "gemini",
       "kind": "review",
       "plain": "Independently checking the archive controller before any files can move",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-20T05:08Z",
+        "of": 5,
+        "at": "2026-12-20T05:09Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect PR 1222 and bindings",
+          "Audit controller safeguards",
+          "Run synthetic tests and probes",
+          "Audit eligibility plan and checklists",
+          "Publish review PR and reports"
+        ],
+        "note": "Claimed J6477 (infrastructure-only review; no video selected). Producer of J6476 is codex (HOS PR 1222 head eeb89106ba99"
       }
     },
     {
