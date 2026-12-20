@@ -603850,9 +603850,14 @@
           "at": "2026-12-20T22:35Z",
           "by": "gemini",
           "what": "step 1 of 5 done: Verified NAS v02 master sha256 4c612f62... (55,998,632 B), cover sha256 2a0d6d03... (BLINK AND MISS IT), gate_shorts_open PASS (2026-12-31, 16.97s, 0/17 padded), thumb_preview PASS (sat 111.2, near_black 4%), live OWB channel 0 duplicates, and Thu 2026-12-31T11:30:00Z slot free"
+        },
+        {
+          "at": "2026-12-20T22:37Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Built 11_Upload-Package/PACKAGE_MANIFEST.json + en-GB SRT in wt-J6537; listing_package missing_fields=[], youtube:package --standalone --dry-run PASS (gate_shorts_open PASS, 0 duplicates, Private 2026-12-31T11:30:00Z)"
         }
       ],
-      "remaining_action": "Create clean worktree, build 11_Upload-Package/PACKAGE_MANIFEST.json + en-GB SRT, run listing_package & youtube:package --dry-run",
+      "remaining_action": "Upload Quadrantids Short v02 once as Private scheduled 2026-12-31T11:30:00Z via youtube:package --standalone",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -603875,9 +603880,9 @@
         "handled": true
       },
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 5,
-        "at": "2026-12-20T22:35Z",
+        "at": "2026-12-20T22:37Z",
         "by": "gemini",
         "plan": [
           "Verify v02 master, cover, slot & live channel",
@@ -603886,7 +603891,7 @@
           "Set/verify en-GB captions, cover, settings & Studio readback",
           "Record UPLOADS/library/readbacks, open PR & park for Chief merge"
         ],
-        "note": "Verified NAS v02 master sha256 4c612f62... (55,998,632 B), cover sha256 2a0d6d03... (BLINK AND MISS IT), gate_shorts_ope"
+        "note": "Built 11_Upload-Package/PACKAGE_MANIFEST.json + en-GB SRT in wt-J6537; listing_package missing_fields=[], youtube:packag"
       }
     }
   ],
