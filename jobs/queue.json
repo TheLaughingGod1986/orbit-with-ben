@@ -602415,13 +602415,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-20T16:09Z",
-      "eta": "2026-12-20T18:09Z",
+      "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-20T16:08Z",
-      "result": "",
+      "result": "Waiting for: This session exposes still-image viewing but has no demonstrated audio or moving-video perception; final Short sound and motion review cannot be completed here. No cut or PASS claimed.",
       "history": [
         {
           "at": "2026-12-20T16:08Z",
@@ -602432,6 +602432,16 @@
           "at": "2026-12-20T16:09Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-20T16:09Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: This session exposes still-image viewing but has no demonstrated audio or moving-video perception; final Short sound and motion review cannot be completed here. No cut or PASS claimed."
+        },
+        {
+          "at": "2026-12-20T16:09Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-20T20:00:00Z"
         }
       ],
       "remaining_action": "Prepare the next Orbit Short from approved existing material",
@@ -602444,7 +602454,20 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "hold": {
+        "type": "capability",
+        "condition": "This session exposes still-image viewing but has no demonstrated audio or moving-video perception; final Short sound and motion review cannot be completed here. No cut or PASS claimed.",
+        "check_at": "2026-12-20T20:00:00Z",
+        "requires": [
+          "audio_input",
+          "moving_video_input"
+        ]
+      },
+      "required_capabilities": [
+        "audio_input",
+        "moving_video_input"
+      ]
     }
   ],
   "focus": [
