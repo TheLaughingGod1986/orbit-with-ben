@@ -1,5 +1,5 @@
 {
-  "next_id": 6518,
+  "next_id": 6519,
   "jobs": [
     {
       "id": "J0001",
@@ -602048,6 +602048,35 @@
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
       }
+    },
+    {
+      "id": "J6518",
+      "title": "Validate PR 2169 for safe Chief merge",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Chief review J6517: PR #2169 head c51f22898e911ab8531488148a905e8c70faa973 is published, but reports no checks. Validate exact head in isolated clean worktree: whole-diff privacy review, role-identity check, Python syntax, repository privacy tests and applicable workflow checks. Explain path-filter exclusions; do not treat absent checks as green. Record evidence for elected Chief merge using safe_merge.py (no GitHub merge API). Do not regenerate media or spend. After merge, close publication J6517 only; keep J6515 held until independent J6516. Ensure J6516 can run without circular dependency: its brief must accept the expressly authorized removal of Sun comparison, inspect s04 low-detail WARN, CRF18, unchanged pre-encode shots/AAC and reconcile candidate package binding. No film KEEP by maker, no UAT or upload approval from publication. Return concrete validation result to elected Chief.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-20T15:06Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T15:06Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Validate PR 2169 for safe Chief merge",
+      "kind": "assembly",
+      "plain": "Checking the Quadrantids build records before they are merged"
     }
   ],
   "focus": [
