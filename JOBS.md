@@ -104,6 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6479 | cloud | open (after J6478) | – | – | for claude · chief · J6476 controller: fresh non-producer Chief preparation decision | https://github.com/TheLaughingGod1986/history-of-science/pull/1222 |
 | J6480 | mini | open | – | – | video · Quadrantids: replace failed s02 real-meteor crop with bounded Flow illustration |  |
 | J6481 | mini | open (after J6480) | – | – | review · Quadrantids: non-maker KEEP review of replacement s02 meteor illustration |  |
+| J6482 | mini | open | – | – | review · Verify condition for J6439 |  |
 
 Recently finished:
 
