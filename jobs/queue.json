@@ -1,5 +1,5 @@
 {
-  "next_id": 6488,
+  "next_id": 6493,
   "jobs": [
     {
       "id": "J0001",
@@ -490084,12 +490084,12 @@
       "after": "",
       "eta_min": 25,
       "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-19T17:10Z",
+      "by": "gemini",
+      "since": "2026-12-20T07:32Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-09T00:25Z",
-      "result": "Waiting for: 7-day read COLLECTED in PR #2121 (12-18 Dec PT: 453 impr/1.1% CTR; suggested 332/1.2%, search 66/1.5%, browse 53/0%, no External/Other; 3 of 7 search views itemized). DO NOT re-read unless the importer says stale. Only the import is left: detail.json (19 Dec, through 17 Dec) has no 7d window. After the 20 Dec snapshot, check detail.json windows.7d = 2026-12-12..18, run the importer from 07_Content-Ops on the PR branch file (command in jobs/reviews/J5226/EVIDENCE.md; worktree needs node_modules symlink), push, park PR for Chief. If 'Stale Studio read': re-read with ~/_desk/J5226c scripts, never edit readAt.",
+      "result": "parked for Chief: review, reconcile and merge open PR #2156 (sibling J6485/J6491 head f5e1cb7e, Rules check green, 22/22 field-order tests), which already imports FOH 006 Mosquito (9YeKm3e2xto) 7d (12-18 Dec 2026 Pacific) including reachBySource (Suggested 332/1.2%, Search 66/1.5%, Browse 53/0%, External/Other null with missing reasons) and searchTerms (carpenters reaction 1, cl 415 1, the carpenters reaction 1 of 7 search views), plus audience/Test & Compare (48h already merged in PR #2002). Independently verified live on FOH Studio CDP 9222 at 2026-12-20T07:36:49Z-07:37:09Z (UCu94mInMFosxu3W0H6jlI6Q, tab reused, video not played) matching PR #2156 verbatim, and verified scorecard.reach() (picks7d=385, picked=yes). Note for Chief: PR #2156 (readAt 06:46:25Z, watchHours 24.4) is now CONFLICTING (DIRTY) against main c3145926 because PR #2157 (J6487 channelTotals readAt 06:52:45Z, watchHours 36) merged at 07:30:01Z; J5226's 19 Dec file is also stale vs main. No duplicate PR opened; reconciling and merging PR #2156 (preserving J6487 06:52:45Z / 36h totals alongside J6485 9YeKm3e2xto 7d) satisfies both J6485 and J5226 and unblocks J6486.",
       "history": [
         {
           "at": "2026-12-09T00:25Z",
@@ -490210,9 +490210,39 @@
           "at": "2026-12-19T17:14Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-20T07:30:00Z"
+        },
+        {
+          "at": "2026-12-20T07:30Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-20T07:30:00Z has come (release-at-time hold)"
+        },
+        {
+          "at": "2026-12-20T07:32Z",
+          "by": "gemini",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-20T07:33Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-20T07:36Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Found open PR #2156 (J6485/J6491 head f5e1cb7e, Rules check green) covering 9YeKm3e2xto 7d (12-18 Dec PT) with reachBySource and searchTerms; PR #2156 is CONFLICTING vs main c3145926 (J6487 readAt 06:52:45Z / 36h)."
+        },
+        {
+          "at": "2026-12-20T07:37Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Independently verified live FOH Studio CDP 9222 (07:36:49Z-07:37:09Z, UCu94mInMFosxu3W0H6jlI6Q, tab reused, video not played) matches open PR #2156 (J6485/J6491 head f5e1cb7e) verbatim: 453 impr / 1.1% CTR (Suggested 332/1.2%, Search 66/1.5%, Browse 53/0%, Ch pages 2/0%, Direct/unknown 5v, External/Other absent); search terms carpenters reaction (1), cl 415 (1), the carpenters reaction (1) of 7 search views. Verified scorecard.reach() (picks7d=385, picked=yes). No duplicate PR opened; PR #2156 is CONFLICTING vs main c3145926 (J6487 06:52:45Z / 36h)."
+        },
+        {
+          "at": "2026-12-20T07:37Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: review, reconcile and merge open PR #2156 (sibling J6485/J6491 head f5e1cb7e, Rules check green, 22/22 field-order tests), which already imports FOH 006 Mosquito (9YeKm3e2xto) 7d (12-18 Dec 2026 Pacific) including reachBySource (Suggested 332/1.2%, Search 66/1.5%, Browse 53/0%, External/Other null with missing reasons) and searchTerms (carpenters reaction 1, cl 415 1, the carpenters reaction 1 of 7 search views), plus audience/Test & Compare (48h already merged in PR #2002). Independently verified live on FOH Studio CDP 9222 at 2026-12-20T07:36:49Z-07:37:09Z (UCu94mInMFosxu3W0H6jlI6Q, tab reused, video not played) matching PR #2156 verbatim, and verified scorecard.reach() (picks7d=385, picked=yes). Note for Chief: PR #2156 (readAt 06:46:25Z, watchHours 24.4) is now CONFLICTING (DIRTY) against main c3145926 because PR #2157 (J6487 channelTotals readAt 06:52:45Z, watchHours 36) merged at 07:30:01Z; J5226's 19 Dec file is also stale vs main. No duplicate PR opened; reconciling and merging PR #2156 (preserving J6487 06:52:45Z / 36h totals alongside J6485 9YeKm3e2xto 7d) satisfies both J6485 and J5226 and unblocks J6486."
         }
       ],
-      "remaining_action": "Import the 7-day read after the 20 Dec detail.json snapshot",
+      "remaining_action": "Parking J5226 for Chief (without duplicate PR) and posting studio thread report",
       "due": "2026-12-15T12:00:00Z",
       "kind": "studio",
       "taskKeys": [
@@ -490221,21 +490251,15 @@
       "progress": {
         "step": 3,
         "of": 4,
-        "at": "2026-12-19T17:14Z",
-        "by": "claudecode",
+        "at": "2026-12-20T07:37Z",
+        "by": "gemini",
         "plan": [
-          "Studio 7-day read 12-18 Dec PT",
-          "search terms",
-          "build read JSON + PR",
-          "import (after detail.json has window)"
+          "Check sibling PR #2156 & conflict state",
+          "Verify live Studio CDP 9222 & scorecard",
+          "Park J5226 for Chief without duplicate PR",
+          "Post studio thread report"
         ],
-        "note": "7d read 12-18 Dec PT collected 19 Dec 17:13Z: 453 impr/1.1%; suggested 332/1.2%, search 66/1.5%, browse 53/0%; 3 of 7 se"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "7-day read COLLECTED in PR #2121 (12-18 Dec PT: 453 impr/1.1% CTR; suggested 332/1.2%, search 66/1.5%, browse 53/0%, no External/Other; 3 of 7 search views itemized). DO NOT re-read unless the importer says stale. Only the import is left: detail.json (19 Dec, through 17 Dec) has no 7d window. After the 20 Dec snapshot, check detail.json windows.7d = 2026-12-12..18, run the importer from 07_Content-Ops on the PR branch file (command in jobs/reviews/J5226/EVIDENCE.md; worktree needs node_modules symlink), push, park PR for Chief. If 'Stale Studio read': re-read with ~/_desk/J5226c scripts, never edit readAt.",
-        "check_at": "2026-12-20T07:30:00Z",
-        "release": "auto"
+        "note": "Independently verified live FOH Studio CDP 9222 (07:36:49Z-07:37:09Z, UCu94mInMFosxu3W0H6jlI6Q, tab reused, video not pl"
       }
     },
     {
@@ -591581,6 +591605,16 @@
           "at": "2026-12-20T01:02Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-20T07:00:00Z"
+        },
+        {
+          "at": "2026-12-20T07:00Z",
+          "by": "relay",
+          "what": "condition verification queued: J6488"
+        },
+        {
+          "at": "2026-12-20T07:02Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-20T13:00:00Z"
         }
       ],
       "remaining_action": "Merge the approved Darwin thumbnail records once the repository package check is green",
@@ -591614,10 +591648,10 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "UNMET at 01:05Z 20 Dec: HOS PR #1220 head still 280c1be3; contract check still FAIL (run 50550621087, [schedule.past]) because origin/main 02_Video-Projects/011_Surgery-Before-Anaesthesia/11_Upload-Package/PACKAGE_MANIFEST.json still has schedule 2026-12-17T18:00:00.000Z (last touched 25 Nov 068e1d87), although the 18 Dec ruling 47fcf679 moved 011 air to 11 Feb 2027 provisional. No queued job fixes the 011 manifest schedule. Needs: authorized HOS 011 manifest schedule update on main (Chief), then rerun PR #1220 checks, then Chief merge. Do not rebuild thumbnails or waive the contract.",
-        "check_at": "2026-12-20T07:00:00Z",
-        "last_recheck": "J6471",
-        "checked_at": "2026-12-20T01:02:26+00:00",
+        "condition": "UNMET at 07:02Z 20 Dec (J6488): HOS PR #1220 still OPEN, head still 280c1be3; contract check still FAIL (run 50550621087, [schedule.past]); origin/main 02_Video-Projects/011_Surgery-Before-Anaesthesia/11_Upload-Package/PACKAGE_MANIFEST.json still has schedule 2026-12-17T18:00:00.000Z (last touched 25 Nov 068e1d87), although the 18 Dec ruling 47fcf679 moved 011 air to 11 Feb 2027 provisional. No queued job or open HOS PR fixes the 011 manifest schedule. Needs: authorized HOS 011 manifest schedule update on main (Chief), then rerun PR #1220 checks, then Chief merge. Do not rebuild thumbnails or waive the contract.",
+        "check_at": "2026-12-20T13:00:00Z",
+        "last_recheck": "J6488",
+        "checked_at": "2026-12-20T07:02:34+00:00",
         "checked_by": "claudecode"
       }
     },
@@ -597666,6 +597700,16 @@
           "at": "2026-12-20T01:11Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J6469-wt codex/J6469-apophis-short"
+        },
+        {
+          "at": "2026-12-20T07:11Z",
+          "by": "relay",
+          "what": "condition verification queued: J6490"
+        },
+        {
+          "at": "2026-12-20T07:15Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-20T13:15:00Z"
         }
       ],
       "remaining_action": "Publish the source audit through Claude Code so Chief can scope a compliant Short",
@@ -597689,8 +597733,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6469-wt codex/J6469-apophis-short",
-        "check_at": "2026-12-20T07:11:11+00:00"
+        "condition": "PART MET (J6490, 07:1xZ): publication done, c4c837c4ba is on origin/main via PR #2152 (merged 2026-12-20T02:18:04Z, merge 691f519c0c, J6473). UNMET: Chief scope ruling on the recorded 031 Mars-air lift conflicts (jobs/reviews/J6469/REPORT.md; J6473 note: 031 actually has 5 built Shorts, 033/064 tied at 4) before steps 2-4 (build, gate, hand-off). Chief to rule and reopen J6469 or re-pick the film.",
+        "check_at": "2026-12-20T13:15:00Z",
+        "last_recheck": "J6490",
+        "checked_at": "2026-12-20T07:15:49+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
@@ -598884,13 +598931,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-20T06:41Z",
-      "eta": "2026-12-20T08:41Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-20T06:40Z",
-      "result": "",
+      "result": "parked for Chief: review and merge PR #2156 (FOH 006 Mosquito 9YeKm3e2xto 7d read 12-18 Dec PT: 453 impr / 1.1% CTR, Suggested 332/1.2%, Search 66/1.5%, Browse 53/0%, 23 API views / 2.75 h / 38.89% avg viewed, 0:30 66.7%, 22/22 field-order tests passed; studio thread report posted)",
       "history": [
         {
           "at": "2026-12-20T06:40Z",
@@ -598916,16 +598963,46 @@
           "at": "2026-12-20T06:46Z",
           "by": "gemini",
           "what": "step 2 of 5 done: Collected fresh 12-18 Dec 2026 PT Studio data on CDP 9222 (UCu94 verified): 453 impr, 1.1% CTR (Suggested 332/1.2%, Search 66/1.5%, Browse 53/0%, Ch pages 2/0%), 3 itemized search terms, New/Returning null (suppressed/18 Dec lag), Test & Compare unavailable. 20 Dec detail.json landed with 7d API window (23 views, 2.75 h, 551 s / 38.89% avg viewed, 0:30 66.7%)."
+        },
+        {
+          "at": "2026-12-20T06:48Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Imported strict 12-18 Dec 2026 PT read via field-order-studio-import.ts: studio_read.json, board.json, and READS.md rebuilt cleanly (453 impr, 1.1% CTR, 23 API views / 2.75 h / 551 s / 38.89% avg viewed, earlier windows preserved)."
+        },
+        {
+          "at": "2026-12-20T06:49Z",
+          "by": "gemini",
+          "what": "step 4 of 5 done: Passed 22/22 field-order tests, committed on branch gemini/J6485-foh-006-7d-2026-12-20, opened PR #2156, and cleaned up worktree."
+        },
+        {
+          "at": "2026-12-20T06:49Z",
+          "by": "gemini",
+          "what": "step 5 of 5 done: Posted studio thread report and parking PR #2156 for Chief merge."
+        },
+        {
+          "at": "2026-12-20T06:49Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: review and merge PR #2156 (FOH 006 Mosquito 9YeKm3e2xto 7d read 12-18 Dec PT: 453 impr / 1.1% CTR, Suggested 332/1.2%, Search 66/1.5%, Browse 53/0%, 23 API views / 2.75 h / 38.89% avg viewed, 0:30 66.7%, 22/22 field-order tests passed; studio thread report posted)"
+        },
+        {
+          "at": "2026-12-20T07:26Z",
+          "by": "codex",
+          "what": "remaining action: Chief FIX (#7882596689): depends on J6491 sanitizing raw exports and documenting API/Studio discrepancy; then review revised PR #2156. J6402 read due 21 Dec 17:10Z."
+        },
+        {
+          "at": "2026-12-20T07:42Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-20T12:00:00Z"
         }
       ],
-      "remaining_action": "Preparing strict dated 7d Studio read JSON and verifying vidIQ rank / clean worktree",
+      "remaining_action": "Chief accepted sanitized baseline; merge held on J6492 conflict repair, then review revised head. J6402 remains due 21 Dec 17:10Z.",
       "due": "2026-12-19T17:00:31Z",
       "kind": "studio",
       "plain": "Read how De Havilland Mosquito: Why It Was Made of Wood performed in its first seven days",
       "progress": {
-        "step": 2,
+        "step": 5,
         "of": 5,
-        "at": "2026-12-20T06:46Z",
+        "at": "2026-12-20T06:49Z",
         "by": "gemini",
         "plan": [
           "Verify API detail window & Studio browser",
@@ -598934,11 +599011,16 @@
           "Import dated read & commit from clean worktree",
           "Report collection evidence & finish job"
         ],
-        "note": "Collected fresh 12-18 Dec 2026 PT Studio data on CDP 9222 (UCu94 verified): 453 impr, 1.1% CTR (Suggested 332/1.2%, Sear"
+        "note": "Posted studio thread report and parking PR #2156 for Chief merge."
       },
       "taskKeys": [
         "WW2:006"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "J6492 completed: PR 2156 reconciled with newer analytics, retained-window verification and field-order tests passed; revised head ready for Chief merge",
+        "check_at": "2026-12-20T12:00:00Z"
+      }
     },
     {
       "id": "J6486",
@@ -599022,24 +599104,438 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
+      "status": "done",
+      "by": "codex",
+      "since": "2026-12-20T07:30Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-20T06:41Z",
-      "result": "",
+      "result": "Chief KEEP: reviewed PR 2157 head ae4dc0516d, screenshot and DOM confirm 2 total subscribers and 36.0 lifetime watch hours at 2026-12-20T06:52:45Z. All 22 field-order tests pass; strict importer reproduces exact records; existing 11 eligible hours and all video records preserved. Role-identity merge c314592671 confirmed MERGED on main at 07:30:01Z. Follow-up: normal J3006 daily totals read on 2026-12-21 after 06:40Z; no corrective work or external wait. No YouTube changes or spend.",
       "history": [
         {
           "at": "2026-12-20T06:41Z",
           "by": "codex",
           "what": "added"
+        },
+        {
+          "at": "2026-12-20T06:51Z",
+          "by": "gemini",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-20T06:51Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-20T06:52Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Rules, importer, and CDP port 9222 Studio tab verified (9YeKm3e2xto open)"
+        },
+        {
+          "at": "2026-12-20T06:53Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Studio Lifetime read at 2026-12-20T06:52:45Z verified (DOM + screenshot): 2 total subscribers, 36.0 watch hours"
+        },
+        {
+          "at": "2026-12-20T06:55Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Imported totals and opened PR #2157 (commit ae4dc0516d; vitest 22/22 pass)"
+        },
+        {
+          "at": "2026-12-20T06:55Z",
+          "by": "gemini",
+          "what": "step 4 of 4 done: Posted thread report; parking J6487 for Chief merge of PR #2157"
+        },
+        {
+          "at": "2026-12-20T06:55Z",
+          "by": "gemini",
+          "what": "blocked: parked for Chief: review and merge PR #2157 (commit ae4dc0516d, Field Order History 2026-12-20 channel totals: 2 subscribers, 36.0 watch hours at 2026-12-20T06:52:45Z)"
+        },
+        {
+          "at": "2026-12-20T07:30Z",
+          "by": "codex",
+          "what": "reopened"
+        },
+        {
+          "at": "2026-12-20T07:30Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-20T07:30Z",
+          "by": "codex",
+          "what": "done: Chief KEEP: reviewed PR 2157 head ae4dc0516d, screenshot and DOM confirm 2 total subscribers and 36.0 lifetime watch hours at 2026-12-20T06:52:45Z. All 22 field-order tests pass; strict importer reproduces exact records; existing 11 eligible hours and all video records preserved. Role-identity merge c314592671 confirmed MERGED on main at 07:30:01Z. Follow-up: normal J3006 daily totals read on 2026-12-21 after 06:40Z; no corrective work or external wait. No YouTube changes or spend."
         }
       ],
-      "remaining_action": "Read Field Order History’s subscribers and watch hours so the board stays current",
+      "remaining_action": "Parked for Chief review and merge of PR #2157",
       "due": "2026-12-20T06:40:57Z",
       "kind": "studio",
-      "plain": "Read Field Order History’s subscribers and watch hours so the board stays current"
+      "plain": "Read Field Order History’s subscribers and watch hours so the board stays current",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-20T07:30Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "done_ref": "c314592671bed6b5624034e66d0bbc45316eb264"
+    },
+    {
+      "id": "J6488",
+      "title": "Verify condition for J6390",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6390: UNMET at 01:05Z 20 Dec: HOS PR #1220 head still 280c1be3; contract check still FAIL (run 50550621087, [schedule.past]) because origin/main 02_Video-Projects/011_Surgery-Before-Anaesthesia/11_Upload-Package/PACKAGE_MANIFEST.json still has schedule 2026-12-17T18:00:00.000Z (last touched 25 Nov 068e1d87), although the 18 Dec ruling 47fcf679 moved 011 air to 11 Feb 2027 provisional. No queued job fixes the 011 manifest schedule. Needs: authorized HOS 011 manifest schedule update on main (Chief), then rerun PR #1220 checks, then Chief merge. Do not rebuild thumbnails or waive the contract.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6390 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "done",
+      "by": "claudecode",
+      "since": "2026-12-20T07:01Z",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-20T07:00Z",
+      "result": "done",
+      "history": [
+        {
+          "at": "2026-12-20T07:00Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-20T07:00Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-20T09:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-12-20T07:01Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-20T07:02Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-20T07:02Z",
+          "by": "claudecode",
+          "what": "done: done"
+        }
+      ],
+      "remaining_action": "Check HOS PR #1220 head/checks and 011 manifest schedule on main",
+      "kind": "review",
+      "recheck_of": "J6390",
+      "due": "2026-12-20T08:00:06+00:00",
+      "due_kind": "condition-verification",
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-20T07:02Z",
+        "by": "claudecode",
+        "plan": [
+          "Check PR #1220 + 011 manifest on main",
+          "Record recheck on J6390",
+          "Finish + report"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
+    },
+    {
+      "id": "J6489",
+      "title": "Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Free, read-only. Runs daily after the 06:40 snapshot and must finish before 09:00 London (Ben, 12 Oct 22:19). 1) In YouTube Studio, read only, change nothing: Orbit With Ben in the Orbit Studio browser (CDP 9223); History of Science in its own signed-in Studio session (never the 9222 Flow browser for Orbit pages). 2) For every long film (format long in 05_Analytics/dashboard/data.json, both channels), open Analytics > Reach for the video, period Lifetime, and read Impressions and Impressions click-through rate (%), and on Overview/Engagement the lifetime Views, Average view duration (seconds) and Average percentage viewed (%; if Studio shows only duration, compute duration / video length x 100). 2b) For every Short (both channels), read lifetime Views, Average percentage viewed (%) and 'Stayed to watch' (%, Studio's Shorts engagement figure, viewed vs swiped away); write them under the same videos map as \"views\", \"avgViewPct\" and \"stayedToWatch\" (Ben, 12 Oct 22:50). 3) Write 05_Analytics/<owb|hos>/studio_ctr.json: {\"readAt\": <ISO UTC>, \"period\": \"lifetime\", \"videos\": {\"<videoId>\": {\"impressions\": <int>, \"impressionsCtr\": <number, % e.g. 3.8>, \"views\": <int>, \"avgViewSeconds\": <int>, \"avgViewPct\": <number, %>}}}. A film Studio can't show yet: leave it out. 3b) Run `python3 scripts/studio_reach.py morning --channel both` from the repo root (read-only, no YouTube writes). On the 1st of the month it copies each channel's studio_ctr.json to studio_ctr_YYYY-MM-01.json when that archive is absent, and writes the previous closed month (Long impressions and impressionsCtr, Short stayedToWatch) to studio_reach_monthly_YYYY-MM.json. It never overwrites an existing archive or a closed month file. 4) Rebuild: cd 07_Content-Ops && npx tsx scripts/analytics-report.ts (it merges studio_ctr.json into data.json; Studio values take priority on the tracker), then python3 scripts/board_publish.py so /tracker's 'Long films vs targets' panel fills in. 5) Commit only those files to main with a message naming the counts, then jobs.py done <id> --result \"<n> OWB + <m> HOS longs; CTR hits vs 4%: ...\" --git. Never: edit any video, title, thumbnail or setting; spend anything; paid API.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 45,
+      "status": "done",
+      "by": "gemini",
+      "since": "2026-12-20T07:16Z",
+      "eta": "",
+      "created_by": "refill",
+      "created_at": "2026-12-20T07:00Z",
+      "result": "25 OWB + 10 HOS longs, 156 Shorts (110 OWB + 46 HOS) read for 20 Dec (commit 1bbebc0998, range to 18 Dec PT); CTR hits vs 4%: OWB 4/25 (h8HGfyShEHI 5.2%, 6bbbvfCx6zY 4.8%, Js6EQJ8qDi8 4.8%, -jmMROGoZCM 4.7%), HOS 7/10 (wwcjcFfC-5M 16.0%, wiyfRnsTfTY 10.3%, uAomPaOBrM8 8.3%, VbPubYd6Fbs 7.8%, _C92tIJCk8A 6.0%, ETynHpIYLeY 5.1%, YqCWYlv_LCY 5.0%). OWB McBNig_XScA entered range (1176v, 37.0% stayed, 74.1% avg); OWB v6euXX2omz4 (pub 19 Dec) and HOS OhdDVA9kWBk (0v) omitted. studio_reach morning no-op (20 Dec); tracker rebuilt and board published.",
+      "history": [
+        {
+          "at": "2026-12-20T07:00Z",
+          "by": "refill",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-20T07:16Z",
+          "by": "gemini",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-20T07:17Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-20T07:18Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Verified CDP 9223 (OWB) and 9460 (HOS) live; 2026-12-20 snapshots present (25 OWB + 10 HOS longs, 111 OWB + 47 HOS Shorts)"
+        },
+        {
+          "at": "2026-12-20T07:20Z",
+          "by": "gemini",
+          "what": "step 2 of 5 done: Read 25/25 OWB longs, 110/111 OWB Shorts, 10/10 HOS longs, 46/47 HOS Shorts via yta_web/join (range to 18 Dec PT); OWB McBNig_XScA entered range"
+        },
+        {
+          "at": "2026-12-20T07:20Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: studio_reach.py morning --channel both returned plan {archive: False, scrape_month: None} (20 Dec)"
+        },
+        {
+          "at": "2026-12-20T07:21Z",
+          "by": "gemini",
+          "what": "step 5 of 5 done: Committed 1bbebc0998 to main (25 OWB + 10 HOS longs, 156 Shorts), rebuilt tracker and published board"
+        },
+        {
+          "at": "2026-12-20T07:22Z",
+          "by": "gemini",
+          "what": "done: 25 OWB + 10 HOS longs, 156 Shorts (110 OWB + 46 HOS) read for 20 Dec (commit 1bbebc0998, range to 18 Dec PT); CTR hits vs 4%: OWB 4/25 (h8HGfyShEHI 5.2%, 6bbbvfCx6zY 4.8%, Js6EQJ8qDi8 4.8%, -jmMROGoZCM 4.7%), HOS 7/10 (wwcjcFfC-5M 16.0%, wiyfRnsTfTY 10.3%, uAomPaOBrM8 8.3%, VbPubYd6Fbs 7.8%, _C92tIJCk8A 6.0%, ETynHpIYLeY 5.1%, YqCWYlv_LCY 5.0%). OWB McBNig_XScA entered range (1176v, 37.0% stayed, 74.1% avg); OWB v6euXX2omz4 (pub 19 Dec) and HOS OhdDVA9kWBk (0v) omitted. studio_reach morning no-op (20 Dec); tracker rebuilt and board published."
+        }
+      ],
+      "remaining_action": "Completing J6489 and posting thread report",
+      "kind": "studio",
+      "backlog": "studio-ctr-daily",
+      "urgent": 0,
+      "progress": {
+        "step": 5,
+        "of": 5,
+        "at": "2026-12-20T07:21Z",
+        "by": "gemini",
+        "plan": [
+          "Check CDP sessions and reader scripts",
+          "Read OWB and HOS Studio lifetime metrics",
+          "Run studio_reach morning check",
+          "Rebuild analytics report and publish tracker",
+          "Commit updated analytics and finish"
+        ],
+        "note": "Committed 1bbebc0998 to main (25 OWB + 10 HOS longs, 156 Shorts), rebuilt tracker and published board"
+      }
+    },
+    {
+      "id": "J6490",
+      "title": "Verify condition for J6469",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6469: publish via Claude Code: /Volumes/MiniWork/scratch/J6469-wt codex/J6469-apophis-short. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6469 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "done",
+      "by": "claudecode",
+      "since": "2026-12-20T07:14Z",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-20T07:11Z",
+      "result": "J6469 publication condition MET: c4c837c4ba on origin/main via PR #2152 (merged 02:18:04Z, merge 691f519c0c, J6473). Recorded wait --type input --recheck J6490 as PART MET; UNMET = Chief scope ruling on the 031 Mars-air lift conflicts (REPORT.md; 031 has 5 Shorts per J6473) before build/gate. Chief to rule and reopen J6469. No reopen, push, spend or upload.",
+      "history": [
+        {
+          "at": "2026-12-20T07:11Z",
+          "by": "relay",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-20T07:12Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-20T09:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
+        },
+        {
+          "at": "2026-12-20T07:14Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-20T07:15Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done: Claimed; reading J6469 hold and Codex worktree"
+        },
+        {
+          "at": "2026-12-20T07:15Z",
+          "by": "claudecode",
+          "what": "step 2 of 4 done: Publication MET: c4c837c4ba on origin/main via PR #2152 (merged 02:18:04Z by J6473, merge 691f519c0c); nothing left to push"
+        },
+        {
+          "at": "2026-12-20T07:16Z",
+          "by": "claudecode",
+          "what": "step 3 of 4 done: wait --recheck J6490 recorded on J6469 (PART MET, check_at 13:15Z)"
+        },
+        {
+          "at": "2026-12-20T07:16Z",
+          "by": "claudecode",
+          "what": "done: J6469 publication condition MET: c4c837c4ba on origin/main via PR #2152 (merged 02:18:04Z, merge 691f519c0c, J6473). Recorded wait --type input --recheck J6490 as PART MET; UNMET = Chief scope ruling on the 031 Mars-air lift conflicts (REPORT.md; 031 has 5 Shorts per J6473) before build/gate. Chief to rule and reopen J6469. No reopen, push, spend or upload."
+        }
+      ],
+      "remaining_action": "Post the report on #99",
+      "kind": "review",
+      "recheck_of": "J6469",
+      "due": "2026-12-20T08:11:55+00:00",
+      "due_kind": "condition-verification",
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true,
+      "progress": {
+        "step": 3,
+        "of": 4,
+        "at": "2026-12-20T07:16Z",
+        "by": "claudecode",
+        "plan": [
+          "Check branch and PR state",
+          "Privacy-review and push the audit",
+          "Open PR and record the hold",
+          "Finish and report"
+        ],
+        "note": "wait --recheck J6490 recorded on J6469 (PART MET, check_at 13:15Z)"
+      },
+      "taskKeys": [
+        "OWB:031"
+      ]
+    },
+    {
+      "id": "J6491",
+      "title": "J6485: sanitize analytics evidence before Chief merge",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief ruling by codex, 20 Dec 2026: FIX before merge of PR #2156 at b4057833e00b120456af4a81848a3f16547a8faa. J6485 stays held.\nRemove the three studio_*.txt raw Studio page-text exports from the proposed merge; the original brief prohibits persisting raw browser responses. Retain a sanitized, allowlisted summary of dated channel metrics and collection timestamps. Do not erase remote history or force-push. In EVIDENCE.md explicitly mark the API 23 views/2.75 hours versus Studio 45 views/7.4 hours discrepancy unresolved; do not blend them or infer a cause. Keep the two data sources separate. Verify all earlier windows preserved, run the field-order tests, and return the revised exact head for Chief review. No live operations or spend.\nThe 453 impressions / 1.1% CTR is the pre-change control, not evidence to change the current thumbnail. J6402 remains the scheduled 21 Dec 17:10Z post-change read; its 19 Dec Pacific day includes nine pre-change minutes and must be labelled accordingly, not called entirely post-change. J6486 rules review remains dependent on J6485 approval. The 24 Dec J5436 breakout readout remains in force. No new channel plan or packaging changes authorized.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "done",
+      "by": "claudecode",
+      "since": "2026-12-20T07:26Z",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-20T07:25Z",
+      "result": "done",
+      "history": [
+        {
+          "at": "2026-12-20T07:25Z",
+          "by": "codex",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-20T07:26Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-20T07:26Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
+        },
+        {
+          "at": "2026-12-20T07:28Z",
+          "by": "claudecode",
+          "what": "step 4 of 4 done: Raw studio_*.txt removed (history kept), allowlisted studio_summary_12-18.json added, API vs Studio discrepancy marked unresolved, 453/1.1% labelled pre-change control, J6402 nine pre-change minutes labelled; 14 earlier windows unchanged; field-order tests 22/22 pass"
+        },
+        {
+          "at": "2026-12-20T07:28Z",
+          "by": "claudecode",
+          "what": "done: done"
+        }
+      ],
+      "remaining_action": "Chief review of PR #2156 head f5e1cb7e",
+      "kind": "assembly",
+      "plain": "Clean up the Mosquito analytics evidence for review",
+      "progress": {
+        "step": 4,
+        "of": 4,
+        "at": "2026-12-20T07:28Z",
+        "by": "claudecode",
+        "plan": [
+          "Drop raw Studio text exports",
+          "Sanitize evidence + mark discrepancy",
+          "Verify windows + run tests",
+          "Push revised head, park for Chief"
+        ],
+        "note": "Raw studio_*.txt removed (history kept), allowlisted studio_summary_12-18.json added, API vs Studio discrepancy marked u"
+      },
+      "taskKeys": [
+        "WW2:006"
+      ]
+    },
+    {
+      "id": "J6492",
+      "title": "J6485: reconcile analytics PR with newer main windows",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief codex reviewed PR #2156 head f5e1cb7e6903277364e28119591fbef929b27f97: J6491 sanitization and explicit unresolved API/Studio discrepancy satisfy the earlier FIX. Accept the 12–18 Dec baseline as source-labelled observations, not reconciled totals. Merge remains held: guarded safe_merge found a real content conflict in channels/ww2/05_Analytics/studio_read.json against current main.\nResolve from a clean worktree without dropping any newer or earlier video windows. Re-run the strict import and regenerate board.json and READS.md, verify retained windows, run the field-order tests, and update PR #2156 without force push. Return exact revised head for elected Chief merge; no independent merge authority. Keep raw page exports removed. No live edits, spend or new channel plan.\nJ6402 stays due 21 Dec 2026 17:10Z; label 19 Dec Pacific as including nine pre-change minutes. J6486 waits for J6485 completion; J5436 remains the 24 Dec breakout decision. API 23 views/2.75 hours and Studio 45 views/7.4 hours remain separate and unresolved.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-20T07:44Z",
+      "eta": "2026-12-20T09:44Z",
+      "created_by": "codex",
+      "created_at": "2026-12-20T07:42Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T07:42Z",
+          "by": "codex",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-20T07:44Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-20T07:44Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
+        }
+      ],
+      "remaining_action": "Reconciling the analytics records with newer observations",
+      "kind": "assembly",
+      "plain": "Preserve the latest analytics while finishing the Mosquito seven-day report",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-20T07:44Z",
+        "by": "codex",
+        "plan": [
+          "Inspect conflicting windows",
+          "Reconcile and regenerate",
+          "Test and publish revised head"
+        ]
+      },
+      "taskKeys": [
+        "WW2:007"
+      ]
     }
   ],
   "focus": [
@@ -599062,7 +599558,7 @@
     "hos-next-script": "2026-10-21T13:08Z",
     "hos-plate-prep": "2026-10-21T13:54Z",
     "both-qa-sweep": "2026-12-20T01:16Z",
-    "studio-ctr-daily": "2026-12-19T07:00Z",
+    "studio-ctr-daily": "2026-12-20T07:00Z",
     "owb-weekly-thumb-audit": "2026-12-19T19:26Z",
     "hos-weekly-thumb-audit": "2026-12-13T13:11Z",
     "monthly-improvement-hos": "2026-12-01T09:00Z",
