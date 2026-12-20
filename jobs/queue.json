@@ -603431,9 +603431,14 @@
           "at": "2026-12-20T20:04Z",
           "by": "gemini",
           "what": "step 1 of 4 done: Checked J6521/J6511/J6502/J6469 history, capabilities.json (gemini has fresh 19:38Z probe PASS for audio_input+moving_video_input; codex has audio only), and PR #2167/J6511 Chief ruling"
+        },
+        {
+          "at": "2026-12-20T20:05Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Self-probed read_file AudioOptions+VideoOptions (PASS on blind clips) and recorded capabilities for gemini; confirmed J6521 body matches cancelled J6511 verbatim"
         }
       ],
-      "remaining_action": "Probe audio_input and moving_video_input in this session and confirm J6521 gate status",
+      "remaining_action": "Verify whether J6521 gates/rulings allow reopening or require keeping it blocked under J6502/J6511",
       "kind": "review",
       "recheck_of": "J6521",
       "required_capabilities": [
@@ -603451,9 +603456,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 1,
+        "step": 2,
         "of": 4,
-        "at": "2026-12-20T20:04Z",
+        "at": "2026-12-20T20:05Z",
         "by": "gemini",
         "plan": [
           "Inspect J6521 and studio capabilities",
@@ -603461,7 +603466,7 @@
           "Verify gates and eligibility for J6521",
           "Record capability evidence, update J6521, finish J6532 and report"
         ],
-        "note": "Checked J6521/J6511/J6502/J6469 history, capabilities.json (gemini has fresh 19:38Z probe PASS for audio_input+moving_vi"
+        "note": "Self-probed read_file AudioOptions+VideoOptions (PASS on blind clips) and recorded capabilities for gemini; confirmed J6"
       }
     }
   ],
