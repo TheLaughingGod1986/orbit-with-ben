@@ -597446,18 +597446,27 @@
           "at": "2026-12-20T01:04Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-20T01:05Z",
+          "by": "codex",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Prepare the next Orbit Short from approved existing material",
+      "remaining_action": "Finding the eligible long with the fewest Shorts",
       "kind": "assembly",
       "backlog": "owb-short-from-locked",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-20T01:04Z",
+        "of": 4,
+        "at": "2026-12-20T01:05Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Find the least-served eligible long",
+          "Build the vertical Short and cover",
+          "Check the cut and opening gate",
+          "Hand the evidence to Chief"
+        ]
       }
     },
     {
