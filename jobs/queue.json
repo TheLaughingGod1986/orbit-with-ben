@@ -599686,9 +599686,14 @@
           "at": "2026-12-20T09:01Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-20T09:01Z",
+          "by": "macbook-2",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Run the rules review once J6485's 7d row is in READS.md",
+      "remaining_action": "Inspecting J6485/J6486 history, PRs, and analytics files",
       "kind": "review",
       "recheck_of": "J6486",
       "due": "2026-12-20T05:00:31+00:00",
@@ -599702,12 +599707,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-20T09:00Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-20T09:01Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J6485/J6486 history and PRs",
+          "Verify 9YeKm3e2xto 7d read in READS.md and board.json",
+          "Update J6486 wait or reopen",
+          "Finish J6494 and report on studio thread"
+        ]
       }
     }
   ],
