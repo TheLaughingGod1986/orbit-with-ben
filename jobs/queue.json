@@ -1,5 +1,5 @@
 {
-  "next_id": 6524,
+  "next_id": 6525,
   "jobs": [
     {
       "id": "J0001",
@@ -261419,6 +261419,11 @@
           "at": "2026-12-09T18:07Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-20T18:10:00Z"
+        },
+        {
+          "at": "2026-12-20T18:12Z",
+          "by": "relay",
+          "what": "condition verification queued: J6524"
         }
       ],
       "remaining_action": "PLANNED 2027-01-22 11:30Z; parent oASsmqZfWU4 must be Public; new package/dry-run + full spacing recheck. CONDITIONAL on two approved non-Uranus buffers after 16 Jan.",
@@ -261459,10 +261464,11 @@
       "hold": {
         "type": "public",
         "condition": "033 Uranus long oASsmqZfWU4 is Public. NOT MET at 2026-12-09T18:07Z (J5257): Data API privacy=private, publishAt=2026-12-20T18:00:00Z (OWB channel UC_esArsDKd3GJvOkeO0DUog); oEmbed Forbidden. Air was moved from 9 Dec to Sun 20 Dec 18:00 London by J5240 (done, PR #1834), so the old \"park for Chief if not public by Fri 11 Dec\" deadline is superseded; recheck after 20 Dec 18:00. Ben watch/approval evidence (J2870 board OK) and J4755 PLANNED 22 Jan slot + buffer condition unchanged; upload still needs the new package/dry-run and full Rule 35 recheck.",
-        "check_at": "2026-12-20T18:10:00Z",
+        "check_at": "2026-12-20T19:12:09+00:00",
         "last_recheck": "J5257",
         "checked_at": "2026-12-09T18:07:10+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6524"
       }
     },
     {
@@ -602662,6 +602668,37 @@
       "taskKeys": [
         "OWB:033"
       ]
+    },
+    {
+      "id": "J6524",
+      "title": "Verify condition for J2895",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J2895: 033 Uranus long oASsmqZfWU4 is Public. NOT MET at 2026-12-09T18:07Z (J5257): Data API privacy=private, publishAt=2026-12-20T18:00:00Z (OWB channel UC_esArsDKd3GJvOkeO0DUog); oEmbed Forbidden. Air was moved from 9 Dec to Sun 20 Dec 18:00 London by J5240 (done, PR #1834), so the old \"park for Chief if not public by Fri 11 Dec\" deadline is superseded; recheck after 20 Dec 18:00. Ben watch/approval evidence (J2870 board OK) and J4755 PLANNED 22 Jan slot + buffer condition unchanged; upload still needs the new package/dry-run and full Rule 35 recheck.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J2895 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-20T18:12Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T18:12Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: PLANNED 2027-01-22 11:30Z; parent oASsmqZfWU4 must be Public; new package/dry-run + full spacing recheck. CONDITIONAL on two approved non-Uranus buffers after 16 ",
+      "kind": "review",
+      "recheck_of": "J2895",
+      "due": "2026-12-16T18:00:00+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
