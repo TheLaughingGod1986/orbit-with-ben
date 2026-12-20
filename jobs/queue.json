@@ -600243,9 +600243,14 @@
           "at": "2026-12-20T10:41Z",
           "by": "relay",
           "what": "condition verification queued: J6501"
+        },
+        {
+          "at": "2026-12-20T10:45Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-20T14:45:00Z"
         }
       ],
-      "remaining_action": "Obtain the required non-producer Chief decision",
+      "remaining_action": "Obtain non-producer Chief (claude) decision on HOS PR #1222 at c798d69d after J6497",
       "due": "2026-12-22T20:00:00Z",
       "for": "claude",
       "kind": "chief",
@@ -600263,10 +600268,12 @@
         "note": "Confirmed J6496 producer is codex at PR 1222 head c798d69d; J6498 requires a non-producer Chief. J6497 recommendation ex"
       },
       "hold": {
-        "type": "dependency",
-        "condition": "An eligible non-producer Chief must decide HOS PR 1222 at c798d69de1f46d7d95c9c415cf5e85d134d3062a after J6497. Codex produced this head in J6496 and cannot supply the explicitly required independent Chief decision. Claude is marked unavailable until 2026-12-20T14:41:00Z; recheck actual availability and eligibility, never approve or release from elapsed time alone. J5926 remains STOPPED and J4659 held.",
-        "check_at": "2026-12-20T11:41:17+00:00",
-        "recheck_task": "J6501"
+        "type": "input",
+        "condition": "Non-producer Chief decision (claude) still pending on HOS PR #1222 (OPEN, c798d69de1f46d7d95c9c415cf5e85d134d3062a) and J6497 re-check PR #1225 (OPEN, 1a8d5e7f). Codex produced PR #1222 in J6496 and is producer-ineligible despite being elected Chief; origin/claude-heartbeat (2026-12-20T09:44:21Z) and chief_relay.py status confirm Claude is out of usage until 2026-12-20T14:41:00Z. Recheck actual Claude availability and eligibility after 14:41Z; never approve or release from elapsed time alone. J5926 remains STOPPED and J4659 held.",
+        "check_at": "2026-12-20T14:45:00Z",
+        "last_recheck": "J6501",
+        "checked_at": "2026-12-20T10:45:53+00:00",
+        "checked_by": "gemini"
       }
     },
     {
