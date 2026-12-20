@@ -591747,6 +591747,11 @@
           "at": "2026-12-20T00:45Z",
           "by": "relay",
           "what": "condition verification queued: J6466"
+        },
+        {
+          "at": "2026-12-20T00:46Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-20T03:00:00Z"
         }
       ],
       "remaining_action": "Complete non-producer QA J6449 (claudecode), then non-gemini Chief rules Short PASS/FIX on v05 and merges PR #2134",
@@ -591770,10 +591775,12 @@
         "OWB:031"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "Gemini recused as producer of J6393 (and J6381). Awaiting independent non-producer QA J6449 (claudecode) on v05 / PR #2134 (head 00d48f7930, NAS sha fa222f0c...), then non-gemini elected Chief (claude after 2026-12-20T00:41:00Z, codex, or grok) to rule Short PASS/FIX and merge PR #2134.",
-        "check_at": "2026-12-20T01:45:08+00:00",
-        "recheck_task": "J6466"
+        "type": "input",
+        "condition": "Partly met (J6466, 00:50Z): non-producer QA J6449 done KEEP (review PR #2139); PR #2134 merged 2026-12-20T00:44:54Z (f1ddbb2185) by Chief claude night sweep as a records merge. Still unmet: an explicit non-gemini elected Chief (claude/codex/grok) Short PASS or FIX ruling on v05 (NAS sha fa222f0c...) recorded on J6393, then staging for Ben's watch. The sweep merge is not a PASS.",
+        "check_at": "2026-12-20T03:00:00Z",
+        "last_recheck": "J6466",
+        "checked_at": "2026-12-20T00:46:39+00:00",
+        "checked_by": "claudecode"
       },
       "escalated_at": "2026-12-19T21:46Z"
     },
