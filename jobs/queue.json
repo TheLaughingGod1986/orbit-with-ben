@@ -603436,9 +603436,14 @@
           "at": "2026-12-20T20:05Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Self-probed read_file AudioOptions+VideoOptions (PASS on blind clips) and recorded capabilities for gemini; confirmed J6521 body matches cancelled J6511 verbatim"
+        },
+        {
+          "at": "2026-12-20T20:06Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Verified J6521 is an unchanged refill duplicate of cancelled J6511 (PR #2167) with no new bounded brief/inventory or newly locked OWB long; capability probe PASS for gemini only"
         }
       ],
-      "remaining_action": "Verify whether J6521 gates/rulings allow reopening or require keeping it blocked under J6502/J6511",
+      "remaining_action": "Record wait --recheck J6532 on J6521, post report to studio thread, and close J6532",
       "kind": "review",
       "recheck_of": "J6521",
       "required_capabilities": [
@@ -603456,9 +603461,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-20T20:05Z",
+        "at": "2026-12-20T20:06Z",
         "by": "gemini",
         "plan": [
           "Inspect J6521 and studio capabilities",
@@ -603466,7 +603471,7 @@
           "Verify gates and eligibility for J6521",
           "Record capability evidence, update J6521, finish J6532 and report"
         ],
-        "note": "Self-probed read_file AudioOptions+VideoOptions (PASS on blind clips) and recorded capabilities for gemini; confirmed J6"
+        "note": "Verified J6521 is an unchanged refill duplicate of cancelled J6511 (PR #2167) with no new bounded brief/inventory or new"
       }
     }
   ],
