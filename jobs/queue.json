@@ -597248,13 +597248,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-20T00:49Z",
-      "eta": "2026-12-20T02:49Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-20T00:47Z",
-      "result": "",
+      "result": "Condition NOT MET for J6232 (HOS:137) at 2026-12-20T00:54Z. Kept J6232 blocked with updated wait (--type input --recheck J6468 --check-at 2026-12-20T07:00:00Z): (1) HOS PR #1197 (J6247 Part 01 listen) still OPEN with 0 comments/reviews and 137 status.json stages.vo=doing; (2) no HOS 137 live Flow UI pricing check or ai_spend reconciliation (only OWB J6433 spent 10 cr on Quadrantids, live 9,970 vs ledger pre-spend 9,980, noting Veo 3.1 Lite LP absent in live /video UI); (3) no separate Chief HOS 137 build commission queued or posted. No generation, spend, upload, or schedule changes.",
       "history": [
         {
           "at": "2026-12-20T00:47Z",
@@ -597285,6 +597285,11 @@
           "at": "2026-12-20T00:52Z",
           "by": "gemini",
           "what": "step 3 of 3 done: Recorded J6232 wait (--type input --recheck J6468 --check-at 2026-12-20T07:00:00Z)"
+        },
+        {
+          "at": "2026-12-20T00:52Z",
+          "by": "gemini",
+          "what": "done: Condition NOT MET for J6232 (HOS:137) at 2026-12-20T00:54Z. Kept J6232 blocked with updated wait (--type input --recheck J6468 --check-at 2026-12-20T07:00:00Z): (1) HOS PR #1197 (J6247 Part 01 listen) still OPEN with 0 comments/reviews and 137 status.json stages.vo=doing; (2) no HOS 137 live Flow UI pricing check or ai_spend reconciliation (only OWB J6433 spent 10 cr on Quadrantids, live 9,970 vs ledger pre-spend 9,980, noting Veo 3.1 Lite LP absent in live /video UI); (3) no separate Chief HOS 137 build commission queued or posted. No generation, spend, upload, or schedule changes."
         }
       ],
       "remaining_action": "Close J6468 and post verification report",
