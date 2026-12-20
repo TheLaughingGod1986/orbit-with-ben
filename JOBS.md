@@ -99,11 +99,11 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6486 | mini | blocked | claudecode | – | review · Field Order History rules review 9YeKm3e2xto 7d |  |
 | J6495 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6498 | cloud | blocked | codex | – | for claude · chief · History of Science archive controller: Chief decision after the re-check |  |
-| J6502 | mini | claimed | codex | 2026-12-20T13:05Z | 064 edit · review · J6500 follow-up: OWB 064 bounded passage preflight after Chief FIX |  |
 | J6503 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6500 via Claude Code after privacy review (f88a4f7d54) |  |
 
 Recently finished:
 
+- J6502 done: J6500 follow-up: OWB 064 bounded passage preflight after Chief FIX (Chief ruling PR2163 c90616fdf0: accept bounded preflight cancellation; J6500 cancelled. Preserve v01 and PR2160 unapproved. No new search/render; future attempt needs new bounded brief. No external wait or Ben action.)
 - J6501 done: Verify condition for J6498 (Verified NOT MET (2026-12-20T10:45Z): J6498 requires a non-producer Chief decision (claude) on HOS PR #1222 (OPEN, c798d69de1f46d7d95c9c415cf5e85d134d3062a, produced by codex in J6496) after J6497 (HOS PR #1225 OPEN, 1a8d5e7f). origin/claude-heartbeat (09:44:21Z), origin/mini-heartbeat (10:40:42Z) and chief_relay.py status confirm Claude is out of usage until 2026-12-20T14:41:00Z and Codex is currently elected Chief (producer-ineligible). No Chief ruling on PR #1222, HOS desk #694 or studio thread #2029. Kept J6498 blocked and updated hold via jobs.py wait J6498 --type input --recheck J6501 --check-at 2026-12-20T14:45:00Z (clearing the immediate dependency-hold re-trigger since after=J6497 is done). J5926 remains STOPPED and J4659 held; zero spend, merge, NAS or schedule change.)
 - J6500 cancelled: Backlog OWB: next Short cut from a locked long (existing VO + picture only) (publish via Claude Code: /Volumes/MiniWork/scratch/j6500-chief-review codex/j6500-chief-review)
 - J6499 done: Publish J6469 via Claude Code after privacy review (89362523a9) (Chief review accepted exact audit 89362523a9: both source hashes and 27 question records reproduced, 13 privacy tests pass. PR 2158 merged to main as c3678e752eb890ef658fd4259e6bd51615e906df; GitHub MERGED verified. Ruling: close J6469 as no qualifying lift per Claude scope. No media PASS, generation, replacement build or live change. Follow-up: elected Codex closes parent immediately after this publication review.)
@@ -113,4 +113,3 @@ Recently finished:
 - J6493 done: Verify condition for J6439 (done)
 - J6492 done: J6485: reconcile analytics PR with newer main windows (done)
 - J6491 done: J6485: sanitize analytics evidence before Chief merge (done)
-- J6490 done: Verify condition for J6469 (J6469 publication condition MET: c4c837c4ba on origin/main via PR #2152 (merged 02:18:04Z, merge 691f519c0c, J6473). Recorded wait --type input --recheck J6490 as PART MET; UNMET = Chief scope ruling on the 031 Mars-air lift conflicts (REPORT.md; 031 has 5 Shorts per J6473) before build/gate. Chief to rule and reopen J6469. No reopen, push, spend or upload.)
