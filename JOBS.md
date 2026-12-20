@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6469 | mini | blocked | codex | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J6479 | cloud | blocked | codex | – | for claude · chief · J6476 controller: fresh non-producer Chief preparation decision | https://github.com/TheLaughingGod1986/history-of-science/pull/1222 |
 | J6481 | mini | claimed | gemini | 2026-12-20T07:32Z | review · Quadrantids: non-maker KEEP review of replacement s02 meteor illustration |  |
-| J6483 | mini | open | – | – | review · Verify condition for J6479 |  |
+| J6483 | mini | claimed | macbook-2 | 2026-12-20T07:38Z | review · Verify condition for J6479 |  |
 
 Recently finished:
 
