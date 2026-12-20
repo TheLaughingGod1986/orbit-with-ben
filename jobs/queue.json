@@ -598810,9 +598810,14 @@
           "at": "2026-12-20T06:21Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-20T06:21Z",
+          "by": "macbook-2",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Await the independently accepted replacement surgery announcement image from the revised guide",
+      "remaining_action": "Inspect J5924, queue history, and HOS PR/desk state",
       "kind": "review",
       "recheck_of": "J5924",
       "due": "2026-12-20T07:21:14+00:00",
@@ -598826,12 +598831,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
+        "step": 1,
+        "of": 4,
         "at": "2026-12-20T06:21Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J5924 and related jobs",
+          "Check HOS PRs and desk state",
+          "Verify successor Create, review, and acceptance",
+          "Record verdict and update J5924 wait or reopen"
+        ]
       }
     }
   ],
