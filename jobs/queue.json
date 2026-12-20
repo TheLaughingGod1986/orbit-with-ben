@@ -600534,9 +600534,14 @@
           "at": "2026-12-20T10:45Z",
           "by": "gemini",
           "what": "step 2 of 3 done: Verified condition NOT MET: origin/claude-heartbeat (09:44:21Z), origin/mini-heartbeat (10:40:42Z) and chief_relay.py status confirm Claude is out of usage until 2026-12-20T14:41:00Z; Codex is elected Chief but producer-ineligible (J6496); J5926 and J4659 remain blocked."
+        },
+        {
+          "at": "2026-12-20T10:46Z",
+          "by": "gemini",
+          "what": "step 3 of 3 done: Updated J6498 hold via jobs.py wait --type input --recheck J6501 --check-at 2026-12-20T14:45:00Z (status=blocked, last_recheck=J6501)."
         }
       ],
-      "remaining_action": "Record J6498 input hold until 2026-12-20T14:45:00Z and close J6501",
+      "remaining_action": "Close J6501 and post verification report to studio thread",
       "kind": "review",
       "recheck_of": "J6498",
       "due": "2026-12-20T11:41:17+00:00",
@@ -600550,16 +600555,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-20T10:45Z",
+        "at": "2026-12-20T10:46Z",
         "by": "gemini",
         "plan": [
           "Check J6498 brief, PR 1222 and Chief status",
           "Verify non-producer Chief availability and hold",
           "Update J6498 wait condition and finish J6501"
         ],
-        "note": "Verified condition NOT MET: origin/claude-heartbeat (09:44:21Z), origin/mini-heartbeat (10:40:42Z) and chief_relay.py st"
+        "note": "Updated J6498 hold via jobs.py wait --type input --recheck J6501 --check-at 2026-12-20T14:45:00Z (status=blocked, last_r"
       }
     }
   ],
