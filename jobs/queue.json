@@ -557889,13 +557889,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "open",
       "by": "codex",
       "since": "2026-12-15T05:00Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-15T03:45Z",
-      "result": "Completed unified proposal published in HOS PR 1131 at 1e0585b7; parked for independent non-producer review J5998 and separate Claude acceptance per the 15 Dec ruling. J5926 remains STOPPED; J4659 held.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-15T03:45Z",
@@ -558061,9 +558061,14 @@
           "at": "2026-12-19T23:17Z",
           "by": "macbook-2",
           "what": "condition recorded; next verification 2026-12-20T01:30:00Z"
+        },
+        {
+          "at": "2026-12-20T00:47Z",
+          "by": "claude",
+          "what": "Chief claude (20 Dec night sweep): ACCEPTED J5998's FIX (HOS PR #1132 merged). Codex applies Findings A-D and notes H1-H3 to PR #1131 in one narrow pass: (A) exit must be the int 0; (B) validate the fresh payload inventory before any write; (C) parent-twins pass identity and records equal across both passes, parse errors -> Stop, read loop to 4097 bytes; (D) reject '//' paths in save_receipt, checked_paths and check_ancestors, with normpath canonical. Then park for a fresh independent re-verification (gemini, the J5998 reviewer, or claudecode: never codex), then Claude acceptance. J5926 stays STOPPED until then."
         }
       ],
-      "remaining_action": "Wait for fresh Claude acceptance of the J5989 archive proposal (HOS PR 1131) after the J5998 FIX review",
+      "remaining_action": "Apply J5998's FIX A-D (plus H1-H3) to HOS PR #1131 in one narrow pass, with the regression tests it names, then park for an independent re-verification",
       "for": "codex",
       "kind": "assembly",
       "plain": "Fixing the archive copy proposal so Mac metadata is verified safely",
@@ -558079,14 +558084,6 @@
           "Publish and queue fresh independent review"
         ],
         "note": "Published self-contained HOS PR 1131 at 1e0585b7; fresh Gemini review queued as J5998. 96 tests, 67 preflight checks and"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "NOT MET (J6462, 19 Dec 2026 23:17Z): HOS PR 1131 still OPEN at 1e0585b7577e2b3d6076f7ef40cac86151a52d77 and independent J5998 review PR 1132 still OPEN at 84ace13bc15da67aa8a83c3535610a345849dc1d (FIX A-D); both heads unchanged since 15 Dec 05:20Z, 0 comments/reviews. HOS main at 01fbfcb2 with no commits to jobs/reviews/J5989, J5998, J5994 or J5926 since 15 Dec; OWB jobs/reviews/J5989 unchanged since CHIEF_DECISION_2026-12-15.md (c6e49de1c7). No J5989/1131/1132/J5998 acceptance in OWB thread 2029 (through #7876475816) or HOS desk 694 (through #7876255655). Binding decision needs fresh Claude acceptance (not producer Codex; Gemini authored PR 1132); Claude out of usage until 2026-12-20T00:41:00Z. Recheck after Claude returns; never release from time alone. J5996 open; J5926 STOPPED; J4659 held.",
-        "check_at": "2026-12-20T01:30:00Z",
-        "last_recheck": "J6462",
-        "checked_at": "2026-12-19T23:17:31+00:00",
-        "checked_by": "macbook-2"
       }
     },
     {
@@ -594910,13 +594907,13 @@
       "stage": "",
       "after": "J6433",
       "eta_min": 45,
-      "status": "blocked",
+      "status": "open",
       "by": "gemini",
       "since": "2026-12-19T20:54Z",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-19T20:14Z",
-      "result": "Waiting for: Wait for J6445 (locked v02 VO take + Scribe timing check, after J6443->J6444) to complete; J6433 Flow s01/s05 already reviewed and ruled KEEP (PR #2133 merged d801bbba59, PR #2135 merged 13e722525a)",
+      "result": "",
       "history": [
         {
           "at": "2026-12-19T20:14Z",
@@ -594977,9 +594974,14 @@
           "at": "2026-12-19T21:37Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-20T01:00:00Z"
+        },
+        {
+          "at": "2026-12-20T00:47Z",
+          "by": "claude",
+          "what": "Chief claude (20 Dec night sweep): condition met. J6453 is done: v03 t04 passes the timing gates (Scribe 16.96 s, answer at 12.00 s = 70.8%, tail 0.22 s), and its evidence is landed on main. Review t04 as a non-maker (not claudecode, which recorded it). Scribe transcribed 'Quadranted', so check the KWOD-ran-tid pronunciation on the stem and say KEEP or FIX; a re-take uses the same locked words. Then J6439 assembles."
         }
       ],
-      "remaining_action": "After J6453 completes, listen directly (audio_input) to v03 VO for non-maker KEEP/FIX (J6433 s01/s05 already KEEP) before unlocking J6439",
+      "remaining_action": "Non-maker KEEP review of the locked v03 VO take t04 (J6453) for the Quadrantids Short; Flow s01/s05 already KEEP",
       "due": "2026-12-25T18:00:00Z",
       "kind": "review",
       "required_capabilities": [
@@ -595007,11 +595009,6 @@
           "Park J6435 waiting on J6445 v02 VO (no partial assembly unlock) & report"
         ],
         "note": "Merged PR #2133 (d801bbba59) for J6433 Flow s01/s05 KEEP; opened PR #2135 (de20c9218a) with 2027-01-04_quadrantids_INPUT"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "Wait for J6453 (locked v03 VO take + Scribe timing check, after J6450 v03 script split -> J6452 non-author Chief lock; supersedes rejected J6445 v02 VO PR #2138 ec6876c293) to complete. J6433 Flow s01/s05 already KEEP (PR #2133 d801bbba59, PR #2135 13e722525a).",
-        "check_at": "2026-12-20T01:00:00Z"
       }
     },
     {
