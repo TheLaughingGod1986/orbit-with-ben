@@ -104,7 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6481 | mini | blocked | gemini | – | review · Quadrantids: non-maker KEEP review of replacement s02 meteor illustration |  |
 | J6485 | mini | blocked | gemini | – | studio · Field Order History analytics read 9YeKm3e2xto 7d |  |
 | J6486 | mini | blocked | claudecode | – | review · Field Order History rules review 9YeKm3e2xto 7d |  |
-| J6487 | mini | claimed | gemini | 2026-12-20T08:51Z | studio · Field Order History channel totals read 2026-12-20 |  |
+| J6487 | mini | blocked | gemini | – | studio · Field Order History channel totals read 2026-12-20 |  |
 
 Recently finished:
 
