@@ -103,13 +103,13 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6464 | mini | blocked | gemini | – | studio · Field Order History St Nazaire long aW1cF9DPcY8: post-swap 7-day read (20-26 Dec PT) | J6459 |
 | J6465 | mini | blocked | gemini | – | studio · Field Order History Torpedoes long 54sAav3iMQw: post-swap 7-day read (20-26 Dec PT) | J6459 |
 | J6469 | mini | blocked | codex | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
-| J6470 | mini | claimed | gemini | 2026-12-20T03:12Z | review · Verify condition for J5926 |  |
 | J6473 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6469 via Claude Code after privacy review (c4c837c4ba) |  |
 
 Recently finished:
 
 - J6472 done: Independently re-verify J5989 narrow A-D fixes (done)
 - J6471 done: Verify condition for J6390 (done)
+- J6470 done: Verify condition for J5926 (Verified NOT MET (20 Dec 2026 01:15Z): HOS PR 1132 merged (5599174d), PR 1131 updated to 7c7677d4, and J6472 independent re-verification PR 1221 (28280a00, ACCEPT rec) opened, but PR 1131 and PR 1221 remain OPEN (0 comments/reviews) with no fresh Claude Chief acceptance, no controller integration/review, and no bounded 01:00-06:00Z single-row copy proof. J5989 still blocked, J5996 open, J4659 held, J5926 stays STOPPED (NAS mounted; zero files moved/touched). Hold updated via jobs.py wait J5926 --recheck J6470, next check 2026-12-21T01:00:00Z.)
 - J6468 done: Verify condition for J6232 (Condition NOT MET for J6232 (HOS:137) at 2026-12-20T00:54Z. Kept J6232 blocked with updated wait (--type input --recheck J6468 --check-at 2026-12-20T07:00:00Z): (1) HOS PR #1197 (J6247 Part 01 listen) still OPEN with 0 comments/reviews and 137 status.json stages.vo=doing; (2) no HOS 137 live Flow UI pricing check or ai_spend reconciliation (only OWB J6433 spent 10 cr on Quadrantids, live 9,970 vs ledger pre-spend 9,980, noting Veo 3.1 Lite LP absent in live /video UI); (3) no separate Chief HOS 137 build commission queued or posted. No generation, spend, upload, or schedule changes.)
 - J6467 done: Orbit Magnetic Field Short global auroras v05: package and stage the passed Short for Ben's watch (031 Short 4 v05 staged for Ben's watch: package PR #2150 (lint ok, dry run Private publishAt 2026-12-25T11:30Z, recorded only), sha fa222f0c verified NAS/UAT iCloud+NAS/R2 owb-031-s4-v05 (register 999313b720 on main), card OWB:ASK:J6467 ready, play 302. Merge parked for Chief; J6384 also names 25 Dec (must move after its 27 Dec long).)
 - J6466 done: Verify condition for J6393 (done)
@@ -125,4 +125,3 @@ Verdict: USUAL
 
 Do now
   - Nothing to fix.)
-- J6459 done: Field Order History St Nazaire and Torpedoes longs: swap the live thumbnails to the picked designs (single swaps, no tests) (Swapped and verified both FOH single thumbnails (no Test & Compare; Lesson 8 clean; £0): 005 St Nazaire aW1cF9DPcY8 -> N3 (4 TONS, bcce1db2, v=6b2713b3, PSNR 40.05 dB) at 2026-12-19T23:30:58Z; 004 Torpedoes 54sAav3iMQw -> T2 (12 HITS, e4e091e0, v=6b2713da, PSNR 41.13 dB) at 2026-12-19T23:31:36Z. WW2 PR #520, OWB PR #2149, studio thread posted; 7d post-swap reads queued as J6464 and J6465 (20-26 Dec PT, auto-release 2026-12-27T19:00:00Z).)
