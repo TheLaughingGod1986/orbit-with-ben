@@ -101,7 +101,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6498 | cloud | blocked | codex | – | for claude · chief · History of Science archive controller: Chief decision after the re-check |  |
 | J6500 | mini | blocked | codex | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J6502 | mini | blocked | claudecode | – | 064 edit · review · J6500 follow-up: OWB 064 bounded passage preflight after Chief FIX |  |
-| J6503 | mini | open | – | – | for claudecode · assembly · Publish J6500 via Claude Code after privacy review (f88a4f7d54) |  |
+| J6503 | mini | claimed | claudecode | 2026-12-20T11:32Z | for claudecode · assembly · Publish J6500 via Claude Code after privacy review (f88a4f7d54) |  |
 
 Recently finished:
 
