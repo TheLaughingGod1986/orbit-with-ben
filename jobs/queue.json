@@ -261573,9 +261573,14 @@
           "at": "2026-12-20T18:05Z",
           "by": "relay",
           "what": "condition verification queued: J6522"
+        },
+        {
+          "at": "2026-12-20T18:08Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-27T18:05:00Z"
         }
       ],
-      "remaining_action": "CONDITIONAL 16 Jan 11:30Z: parent Public; J3065 13 Jan + Mercury 15 Jan must air. New package/dry-run; recheck spacing.",
+      "remaining_action": "Wait for 033 long oASsmqZfWU4 to go Public (scheduled 2026-12-27T18:00Z), then rebuild package, recheck J4755 gates/spacing, and upload Private for 16 Jan 2027",
       "due": "2026-12-16T18:00:00Z",
       "kind": "listing",
       "approved_from": {
@@ -261610,13 +261615,12 @@
         "OWB:033"
       ],
       "hold": {
-        "type": "input",
-        "condition": "033 Uranus long oASsmqZfWU4 is Public. NOT MET at 2026-12-09T18:2xZ (J5258): Data API privacy=private, publishAt=2026-12-20T18:00:00Z on OWB UC_esArsDKd3GJvOkeO0DUog; oEmbed 403. Air moved from 9 Dec to Sun 20 Dec 18:00 London by J5240 (PR #1834), so the old 'park by Fri 11 Dec' clause is stale. Short's PLANNED 16 Jan 2027 11:30Z slot is still after the new parent air date; all J4755 package/dry-run/spacing rechecks still required before upload. Calendar date alone never releases this hold.",
-        "check_at": "2026-12-20T19:05:08+00:00",
-        "last_recheck": "J5258",
-        "checked_at": "2026-12-09T18:18:17+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6522"
+        "type": "public",
+        "condition": "033 Uranus long oASsmqZfWU4 is Public. NOT MET at 2026-12-20T18:07:47Z (J6522): Data API privacyStatus=private, publishAt=2026-12-27T18:00:00Z on OWB UC_esArsDKd3GJvOkeO0DUog (title 'Uranus Facts: What Knocked This Planet Onto Its Side?', J6375 PR #2106); public oEmbed HTTP 403 Forbidden. Air moved Sun 20 Dec -> Sun 27 Dec 18:00 London by J6367 (PR #2099). Ben UAT OK (J2870, sha256 db6a2342...) and J4755 PLANNED Sat 16 Jan 2027 11:30Z slot remain after parent air date (J3065 Pluto Eb3FWvyzLys uploaded Private 13 Jan 2027 11:30Z); all J4755 new-package (using updated parent title), dry-run, hash, opening gate, language/caption, Related-video and Rule 35 spacing rechecks still required before upload. Calendar date alone never releases this hold.",
+        "check_at": "2026-12-27T18:05:00Z",
+        "last_recheck": "J6522",
+        "checked_at": "2026-12-20T18:08:43+00:00",
+        "checked_by": "gemini"
       }
     },
     {
