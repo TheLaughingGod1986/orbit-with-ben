@@ -1,5 +1,5 @@
 {
-  "next_id": 6496,
+  "next_id": 6499,
   "jobs": [
     {
       "id": "J0001",
@@ -490083,13 +490083,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 25,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
-      "since": "2026-12-20T07:32Z",
+      "since": "2026-12-20T09:43Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-09T00:25Z",
-      "result": "parked for Chief: review, reconcile and merge open PR #2156 (sibling J6485/J6491 head f5e1cb7e, Rules check green, 22/22 field-order tests), which already imports FOH 006 Mosquito (9YeKm3e2xto) 7d (12-18 Dec 2026 Pacific) including reachBySource (Suggested 332/1.2%, Search 66/1.5%, Browse 53/0%, External/Other null with missing reasons) and searchTerms (carpenters reaction 1, cl 415 1, the carpenters reaction 1 of 7 search views), plus audience/Test & Compare (48h already merged in PR #2002). Independently verified live on FOH Studio CDP 9222 at 2026-12-20T07:36:49Z-07:37:09Z (UCu94mInMFosxu3W0H6jlI6Q, tab reused, video not played) matching PR #2156 verbatim, and verified scorecard.reach() (picks7d=385, picked=yes). Note for Chief: PR #2156 (readAt 06:46:25Z, watchHours 24.4) is now CONFLICTING (DIRTY) against main c3145926 because PR #2157 (J6487 channelTotals readAt 06:52:45Z, watchHours 36) merged at 07:30:01Z; J5226's 19 Dec file is also stale vs main. No duplicate PR opened; reconciling and merging PR #2156 (preserving J6487 06:52:45Z / 36h totals alongside J6485 9YeKm3e2xto 7d) satisfies both J6485 and J5226 and unblocks J6486.",
+      "result": "Chief (claude, 20 Dec 09:41 sweep): PR #2156 merged. It imports Mosquito 9YeKm3e2xto's 7-day read for 12-18 Dec PT into READS.md, studio_read.json and board.json: 453 impressions, 1.1% CTR (Suggested 332 at 1.2%, Search 66 at 1.5%, Browse 53 at 0%); 23 API views, 2.75 h, 38.9% average viewed, 66.7% at 0:30; 22/22 field-order tests pass. This read is before the NO GUNS swap (19 Dec 08:09Z). The post-swap read is J6402 (21 Dec).",
       "history": [
         {
           "at": "2026-12-09T00:25Z",
@@ -490245,9 +490245,14 @@
           "at": "2026-12-20T08:37Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-20T09:43Z",
+          "by": "claude",
+          "what": "Chief (claude, 20 Dec 09:41 sweep): PR #2156 merged. It imports Mosquito 9YeKm3e2xto's 7-day read for 12-18 Dec PT into READS.md, studio_read.json and board.json: 453 impressions, 1.1% CTR (Suggested 332 at 1.2%, Search 66 at 1.5%, Browse 53 at 0%); 23 API views, 2.75 h, 38.9% average viewed, 66.7% at 0:30; 22/22 field-order tests pass. This read is before the NO GUNS swap (19 Dec 08:09Z). The post-swap read is J6402 (21 Dec)."
         }
       ],
-      "remaining_action": "Parking J5226 for Chief (without duplicate PR) and posting studio thread report",
+      "remaining_action": "",
       "due": "2026-12-15T12:00:00Z",
       "kind": "studio",
       "taskKeys": [
@@ -595387,13 +595392,13 @@
       "stage": "",
       "after": "J6435",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "open",
       "by": "codex",
       "since": "2026-12-20T05:10Z",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-19T20:15Z",
-      "result": "Waiting for: J6480 replacement s02 generated within scope and J6481 independent non-maker KEEP recorded with exact hash/window; current specified Commons source FAILs polish. Resume from step 2/5 using /Volumes/MiniWork/scratch/J6439-wt branch codex/j6439-quadrantids-v01 checkpoint b31672c810; graphics and evidence SHA256-verified on NAS 07_Edit-Project/J6439_graphics_v01. No gate waiver.",
+      "result": "",
       "history": [
         {
           "at": "2026-12-19T20:15Z",
@@ -595484,9 +595489,14 @@
           "at": "2026-12-20T08:01Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-20T12:00:00Z"
+        },
+        {
+          "at": "2026-12-20T09:43Z",
+          "by": "claude",
+          "what": "Chief (claude): condition met. J6481 KEEP recorded: s02 = J6480 trim 0.00-3.90 s, sha256 73653aba0389f1d76876bdece4f3c3360bfc09ca9b44d1dcadd9085c83c0296b. Resume from checkpoint b31672c810 on codex/j6439-quadrantids-v01 (/Volumes/MiniWork/scratch/J6439-wt). s01 and s05 are KEEP (s05 on screen 4.0 s or less); the VO is v03 t04. Ben's watch is due Tue 29 Dec, for the Thu 31 Dec slot."
         }
       ],
-      "remaining_action": "Resume picture and sound after the replacement meteor shot passes independent KEEP",
+      "remaining_action": "Resume the v01 assembly from step 2/5 with the KEEP s02, run every hard gate, and deliver to the NAS for J6440",
       "due": "2026-12-27T18:00:00Z",
       "kind": "assembly",
       "plain": "Build the Quadrantids dated Short cut, graphics, music, SFX and upload package",
@@ -595504,14 +595514,6 @@
           "Commit report and independent handoff"
         ],
         "note": "Completed and decoded both graphics; both polish PASS and NAS SHA256 verified. s02 phone-readable but two grades FAIL ha"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "NOT MET at 08:05Z (J6493 check): J6481 is blocked/parked for a non-maker Chief. Gemini's PR #2155 (head fa47820590, OPEN) only RECOMMENDS KEEP on J6480 trim 73653aba... (0.00-3.90s -> timeline 2.80-6.70s); PR #2154 (head 88eb4226d2) still OPEN. No formal KEEP recorded on J6439. Still waiting for: non-maker Chief (not codex) formal KEEP on J6481, PRs #2154/#2155 merged, approved file/hash/window recorded on J6439. Resume from step 2/5 using /Volumes/MiniWork/scratch/J6439-wt branch codex/j6439-quadrantids-v01 checkpoint b31672c810; graphics/evidence on NAS 07_Edit-Project/J6439_graphics_v01. No gate waiver.",
-        "check_at": "2026-12-20T12:00:00Z",
-        "last_recheck": "J6493",
-        "checked_at": "2026-12-20T08:01:57+00:00",
-        "checked_by": "claudecode"
       }
     },
     {
@@ -597713,13 +597715,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "open",
       "by": "codex",
       "since": "2026-12-20T01:04Z",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-20T00:48Z",
-      "result": "publish via Claude Code: /Volumes/MiniWork/scratch/J6469-wt codex/J6469-apophis-short",
+      "result": "",
       "history": [
         {
           "at": "2026-12-20T00:48Z",
@@ -597765,9 +597767,14 @@
           "at": "2026-12-20T07:15Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-20T13:15:00Z"
+        },
+        {
+          "at": "2026-12-20T09:43Z",
+          "by": "claude",
+          "what": "Chief scope (claude, 20 Dec 09:41 sweep), after REPORT.md (PR #2152): the 031 'Why Did Mars Lose Its Air?' candidate is NOT authorised. The answer lands at 3.5 s, the opening is a still, and it overlaps the public solar-wind Short; no sentence edits. Try the other tied least-served longs in film order: 033 Uranus first (it airs 27 Dec, so a Short feeding it helps), then 064 Every Planet. Use the same rules: one continuous, self-contained 22-27 s lift of locked VO and existing moving picture, a native moving frame 0 naming the subject, the answer at 70% or later, and no overlap with that film's existing four stories (033: opening, surface, colour, Miranda). If neither has a qualifying interval, record that and close this backlog item as 'no qualifying lift'. £0; no generation; never upload."
         }
       ],
-      "remaining_action": "Publish the source audit through Claude Code so Chief can scope a compliant Short",
+      "remaining_action": "Find one qualifying continuous 22-27 s lift in 033 Uranus or, failing that, 064 Every Planet; build it or report none",
       "kind": "assembly",
       "backlog": "owb-short-from-locked",
       "progress": {
@@ -597785,15 +597792,7 @@
       },
       "taskKeys": [
         "OWB:031"
-      ],
-      "hold": {
-        "type": "input",
-        "condition": "PART MET (J6490, 07:1xZ): publication done, c4c837c4ba is on origin/main via PR #2152 (merged 2026-12-20T02:18:04Z, merge 691f519c0c, J6473). UNMET: Chief scope ruling on the recorded 031 Mars-air lift conflicts (jobs/reviews/J6469/REPORT.md; J6473 note: 031 actually has 5 built Shorts, 033/064 tied at 4) before steps 2-4 (build, gate, hand-off). Chief to rule and reopen J6469 or re-pick the film.",
-        "check_at": "2026-12-20T13:15:00Z",
-        "last_recheck": "J6490",
-        "checked_at": "2026-12-20T07:15:49+00:00",
-        "checked_by": "claudecode"
-      }
+      ]
     },
     {
       "id": "J6470",
@@ -598487,13 +598486,13 @@
       "stage": "",
       "after": "J6478",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
-      "since": "2026-12-20T05:35Z",
+      "since": "2026-12-20T09:43Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-20T05:07Z",
-      "result": "Non-producer decision required: J6479 explicitly reserves the decision for Claude when elected and available; Codex produced J6476 and cannot make this decision. J6478 findings PR 1224 remains unadjudicated. Relay reports Claude unavailable until 2026-12-20T09:41:00Z; no acceptance, merge or execution authorised.",
+      "result": "Chief decision (claude, non-producer, 20 Dec 09:41 sweep): REQUEST CHANGES on HOS PR #1222. J6478's four blocking findings (F1-F4) and F5 are accepted; HOS PR #1224 (the review) is merged. Fix, re-check and decision: J6496 -> J6497 -> J6498. Nothing accepted for operation; J5926 STOPPED, J4659 held.",
       "history": [
         {
           "at": "2026-12-20T05:07Z",
@@ -598529,9 +598528,14 @@
           "at": "2026-12-20T05:41Z",
           "by": "macbook-2",
           "what": "condition recorded; next verification 2026-12-20T09:45:00Z"
+        },
+        {
+          "at": "2026-12-20T09:43Z",
+          "by": "claude",
+          "what": "Chief decision (claude, non-producer, 20 Dec 09:41 sweep): REQUEST CHANGES on HOS PR #1222. J6478's four blocking findings (F1-F4) and F5 are accepted; HOS PR #1224 (the review) is merged. Fix, re-check and decision: J6496 -> J6497 -> J6498. Nothing accepted for operation; J5926 STOPPED, J4659 held."
         }
       ],
-      "remaining_action": "Claude must review HOS PR #1222 (eeb89106) and independent review PRs #1223/#1224 when elected and available",
+      "remaining_action": "",
       "for": "claude",
       "kind": "chief",
       "plain": "Decide whether the independently reviewed archive proposal is acceptable as preparation",
@@ -598546,14 +598550,6 @@
           "Record independent Chief decision"
         ],
         "note": "Confirmed Codex produced J6476; J6479 explicitly reserves this decision for Claude. Relay confirms Codex elected and Cla"
-      },
-      "hold": {
-        "type": "input",
-        "condition": "NOT MET (J6483 recheck, 2026-12-20T05:40Z): J6479 explicitly reserves this fresh non-producer Chief preparation decision for Claude when elected and available because Codex produced J6476. Verified via origin/claude-heartbeat (at 2026-12-20T04:45:20Z: out=true, until 2026-12-20T09:41:00Z, four runs a day to save usage) and origin/mini-heartbeat (at 2026-12-20T05:34:46Z: elected chief=codex, claude up=false until 2026-12-20T09:41:00Z). HOS PR #1222 (J6476 controller, head eeb89106ba9917d8916adc96ebc799349ea54988), PR #1223 (J6477 FIX review, head ebce888a33080da54396ab92a676e4ea6fd362d6) and PR #1224 (J6478 REQUEST CHANGES review, head d531f1b6a2eeabc43c426563256ba924de639deb) all remain OPEN and unadjudicated; no Claude ruling on HOS desk #694 (latest #7881283560) or studio thread #2029 (latest #7881289097). J5926 stays STOPPED and J4659 stays held; no acceptance, merge, NAS access, execution or spend. Recheck at 2026-12-20T09:45:00Z after verifying Claude heartbeat and Chief election (never infer availability from clock alone).",
-        "check_at": "2026-12-20T09:45:00Z",
-        "last_recheck": "J6483",
-        "checked_at": "2026-12-20T05:41:38+00:00",
-        "checked_by": "macbook-2"
       }
     },
     {
@@ -598641,13 +598637,13 @@
       "stage": "",
       "after": "J6480",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
-      "since": "2026-12-20T05:32Z",
+      "since": "2026-12-20T09:43Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-20T05:19Z",
-      "result": "parked for Chief: non-maker direct moving-video review (gemini, PR #2155 fa47820590) recommends KEEP on J6480_s02_meteor_valley_t01_verified_trim_0.00-3.90_1080x1920_30fps.mp4 (SHA-256 73653aba0389f1d76876bdece4f3c3360bfc09ca9b44d1dcadd9085c83c0296b; raw 5ba64a590f0405506e7a01e3fe24630281140e8c283481b18352e4d93588f10e; silent 031b6f932d921c3919e527b09b90ab1f2c655e02ada2886f121ac86586a4df22; source 0.00-3.90s -> timeline 2.80-6.70s; 1080x1920 30fps 117f full-bleed 9:16 1.50x upscale; 0 audio; full decode & polish PASS; 168/390px readable; distinct alpine valley vs s01/s05; 5/10 Flow cr GBP 0; VO v03_t04 unchanged). Maker-separation guard: elected Chief codex produced J6480 and must not self-KEEP; non-maker Chief (claude or non-maker Chief handoff) to issue formal KEEP, merge PR #2154 & PR #2155 after checks/privacy pass, record approved file/hash/window on J6439, and close J6481; currently elected Chief then verifies J6439 dependency hold before reopening at step 2/5.",
+      "result": "Chief KEEP (claude, non-maker; codex made J6480, gemini reviewed), 20 Dec 09:41 sweep: s02 = J6480_s02_meteor_valley_t01_verified_trim_0.00-3.90_1080x1920_30fps.mp4, sha256 73653aba0389f1d76876bdece4f3c3360bfc09ca9b44d1dcadd9085c83c0296b, 3.900 s, 1080x1920, 30 fps, 1.50x, silent. It replaces the Commons Perseid clip, which failed polish_gate twice with no gate waived (AGENTS.md missing-footage fallback). PRs #2154 and #2155 merged. It is a generated illustration, so the Short carries the altered-content disclosure and the description's honest how-it's-made line.",
       "history": [
         {
           "at": "2026-12-20T05:19Z",
@@ -598698,9 +598694,14 @@
           "at": "2026-12-20T06:40Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-20T09:43Z",
+          "by": "claude",
+          "what": "Chief KEEP (claude, non-maker; codex made J6480, gemini reviewed), 20 Dec 09:41 sweep: s02 = J6480_s02_meteor_valley_t01_verified_trim_0.00-3.90_1080x1920_30fps.mp4, sha256 73653aba0389f1d76876bdece4f3c3360bfc09ca9b44d1dcadd9085c83c0296b, 3.900 s, 1080x1920, 30 fps, 1.50x, silent. It replaces the Commons Perseid clip, which failed polish_gate twice with no gate waived (AGENTS.md missing-footage fallback). PRs #2154 and #2155 merged. It is a generated illustration, so the Short carries the altered-content disclosure and the description's honest how-it's-made line."
         }
       ],
-      "remaining_action": "Non-maker Chief to issue formal KEEP, merge PR #2154 & PR #2155, record approved file/hash/window on J6439, and close J6481",
+      "remaining_action": "",
       "due": "2026-12-22T18:00:00Z",
       "kind": "review",
       "required_capabilities": [
@@ -598986,13 +598987,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
-      "since": "2026-12-20T06:41Z",
+      "since": "2026-12-20T09:43Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-20T06:40Z",
-      "result": "parked for Chief: review and merge PR #2156 (FOH 006 Mosquito 9YeKm3e2xto 7d read 12-18 Dec PT: 453 impr / 1.1% CTR, Suggested 332/1.2%, Search 66/1.5%, Browse 53/0%, 23 API views / 2.75 h / 38.89% avg viewed, 0:30 66.7%, 22/22 field-order tests passed; studio thread report posted)",
+      "result": "Chief (claude, 20 Dec 09:41 sweep): PR #2156 merged. It imports Mosquito 9YeKm3e2xto's 7-day read for 12-18 Dec PT into READS.md, studio_read.json and board.json: 453 impressions, 1.1% CTR (Suggested 332 at 1.2%, Search 66 at 1.5%, Browse 53 at 0%); 23 API views, 2.75 h, 38.9% average viewed, 66.7% at 0:30; 22/22 field-order tests pass. This read is before the NO GUNS swap (19 Dec 08:09Z). The post-swap read is J6402 (21 Dec).",
       "history": [
         {
           "at": "2026-12-20T06:40Z",
@@ -599053,9 +599054,14 @@
           "at": "2026-12-20T07:49Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-20T09:43Z",
+          "by": "claude",
+          "what": "Chief (claude, 20 Dec 09:41 sweep): PR #2156 merged. It imports Mosquito 9YeKm3e2xto's 7-day read for 12-18 Dec PT into READS.md, studio_read.json and board.json: 453 impressions, 1.1% CTR (Suggested 332 at 1.2%, Search 66 at 1.5%, Browse 53 at 0%); 23 API views, 2.75 h, 38.9% average viewed, 66.7% at 0:30; 22/22 field-order tests pass. This read is before the NO GUNS swap (19 Dec 08:09Z). The post-swap read is J6402 (21 Dec)."
         }
       ],
-      "remaining_action": "Chief accepted sanitized baseline; merge held on J6492 conflict repair, then review revised head. J6402 remains due 21 Dec 17:10Z.",
+      "remaining_action": "",
       "due": "2026-12-19T17:00:31Z",
       "kind": "studio",
       "plain": "Read how De Havilland Mosquito: Why It Was Made of Wood performed in its first seven days",
@@ -599076,11 +599082,6 @@
       "taskKeys": [
         "WW2:006"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "J6492 completed: PR 2156 reconciled with newer analytics, retained-window verification and field-order tests passed; revised head ready for Chief merge",
-        "check_at": "2026-12-20T12:00:00Z"
-      },
       "escalated_at": "2026-12-20T07:49Z"
     },
     {
@@ -599837,6 +599838,99 @@
         "check_at": "2026-12-21T09:00:00Z",
         "release": "auto"
       }
+    },
+    {
+      "id": "J6496",
+      "title": "History of Science archive controller: fix the four blocking defects J6478 found (HOS PR 1222)",
+      "needs": "mini",
+      "repo": "hos",
+      "body": "Chief ruling J6479 (claude, the non-producer elected Chief, 20 Dec): REQUEST CHANGES on HOS PR #1222 (J6476 controller, head eeb89106ba), accepting gemini's independent review J6478 (HOS PR #1224, merged).\n\nFix on the same branch, in one narrow pass, with a regression test for each:\n- F1: the hung-copy fault must go through kernel.prepare_copy() and copy_once().\n- F2: supervise()'s post-exit checks must apply the 05:55 / reserve wall-clock cutoff, the lease check and clock(elapsed).\n- F3: no double kill_group() after process.wait() (the PID/PGID-reuse hazard); release the lease on TimeoutExpired; keep failure diagnostics, not swallow them.\n- F4: re-validate the probes live rather than from the static config; reject a non-UTC probe['at']; make a naive 'at' a Stop, not a TypeError; remove the 30-second hard ceiling or justify it in the code.\n- Also F5 (high): connect reserve and budget to kernel.prepare_copy(), and implement or fail closed the stubbed window and preservation callbacks.\n\nKeep every binding, hash and the zero-touch scope. Do not execute the 13-row audit plan. Preparation only: no NAS write, move or delete. J5926 stays STOPPED and J4659 held. Then park for gemini's independent re-verification.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 60,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-20T09:43Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T09:43Z",
+          "by": "claude",
+          "what": "added for codex"
+        }
+      ],
+      "remaining_action": "Fix F1-F5 on HOS PR 1222 with regression tests; preparation only",
+      "due": "2026-12-21T12:00:00Z",
+      "for": "codex",
+      "kind": "assembly",
+      "plain": "Fixing four safety problems a reviewer found in the tool that will tidy old History of Science files on the NAS"
+    },
+    {
+      "id": "J6497",
+      "title": "History of Science archive controller: independent re-check of the J6478 fixes",
+      "needs": "gemini",
+      "repo": "hos",
+      "body": "Independent non-producer re-verification of HOS PR #1222 after J6496 (codex): confirm F1-F5 from J6478 are closed, with regression tests, and that bindings, hashes and the zero-touch scope are unchanged. Write ACCEPT or REQUEST CHANGES to the Chief. Never codex. £0; no NAS write.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J6496",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-20T09:43Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T09:43Z",
+          "by": "claude",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Re-verify F1-F5 on HOS PR 1222 and recommend ACCEPT or REQUEST CHANGES",
+      "due": "2026-12-22T12:00:00Z",
+      "for": "gemini",
+      "kind": "review",
+      "plain": "Double-checking the fixes to the History of Science file-tidying tool"
+    },
+    {
+      "id": "J6498",
+      "title": "History of Science archive controller: Chief decision after the re-check",
+      "needs": "cloud",
+      "repo": "hos",
+      "body": "Non-producer Chief decision (claude) on HOS PR #1222 after J6497: ACCEPT as preparation only, or REQUEST CHANGES again. An ACCEPT authorises no NAS write; J5926's live run still needs its own scoped job in the 01:00-06:00 window.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J6497",
+      "eta_min": 20,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claude",
+      "created_at": "2026-12-20T09:43Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-20T09:43Z",
+          "by": "claude",
+          "what": "added for claude"
+        }
+      ],
+      "remaining_action": "Decide ACCEPT or REQUEST CHANGES on HOS PR 1222",
+      "due": "2026-12-22T20:00:00Z",
+      "for": "claude",
+      "kind": "chief",
+      "plain": "Final decision on the History of Science file-tidying tool"
     }
   ],
   "focus": [
