@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6486 | mini | blocked | claudecode | – | review · Field Order History rules review 9YeKm3e2xto 7d |  |
 | J6495 | mini | blocked | claudecode | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6498 | cloud | blocked | codex | – | for claude · chief · History of Science archive controller: Chief decision after the re-check |  |
-| J6504 | mini | claimed | gemini | 2026-12-20T13:36Z | 031 upload · studio · Upload OWB 031 short v05 (Watch Magnetic Field Short 4 (global auroras, v05): sound, motion, the new S08 E) Private, 2026-12-25T11:30Z |  |
+| J6504 | mini | blocked | gemini | – | 031 upload · studio · Upload OWB 031 short v05 (Watch Magnetic Field Short 4 (global auroras, v05): sound, motion, the new S08 E) Private, 2026-12-25T11:30Z |  |
 
 Recently finished:
 
