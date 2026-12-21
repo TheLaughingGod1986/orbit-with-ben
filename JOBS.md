@@ -85,7 +85,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6540 | mini | blocked | macbook-2 | – | 022 picture · assembly · WW2 022 Yamato: gather the archive and diagrams for the picture plan, and three thumbnail options |  |
 | J6541 | mini | blocked | codex | – | 022 vo · vo · WW2 022 Yamato: narration in Ben's voice from the locked v06 script |  |
 | J6542 | mini | blocked | macbook-2 | – | review · FOH: February slate: topic search after the vidIQ credit reset (machines with an engineering twist, and ships) |  |
-| J6544 | mini | claimed | macbook-2 | 2026-12-21T23:41Z | 013 picture · assembly · WW2 013 Ghost Army: gather the archive for the picture plan, and three thumbnail options |  |
+| J6544 | mini | open | – | – | 013 picture · assembly · WW2 013 Ghost Army: gather the archive for the picture plan, and three thumbnail options |  |
 | J6545 | mini | blocked | codex | – | 013 vo · vo · WW2 013 Ghost Army: narration in Ben's voice from the locked v03 script |  |
 | J6546 | mini | blocked | codex | – | studio · Field Order History channel audience read 2026-12-21 |  |
 | J6549 | mini | open (after J6545) | – | – | 021 vo · vo · WW2 021 Atlantic Wall: narration in Ben's voice from the locked v06 script |  |
