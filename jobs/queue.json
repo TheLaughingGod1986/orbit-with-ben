@@ -604396,24 +604396,29 @@
           "at": "2026-12-21T21:54Z",
           "by": "codex",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-21T21:55Z",
+          "by": "codex",
+          "what": "step 0 of 4 done: Restored the earlier four-step count; found checkpoint PR 539 and existing tmux archive lookup. Reusing its clean worktree and acquired media; no duplicate harvest started."
         }
       ],
-      "remaining_action": "Verify the passed voice track and gather the Liberty Ships archive photographs",
+      "remaining_action": "Build the missing engineering diagrams while the existing archive lookup continues",
       "due": "2027-01-02T12:00:00Z",
       "kind": "assembly",
       "plain": "Builds the picture for the Liberty Ships film on its finished narration, ready for checking",
       "progress": {
         "step": 0,
-        "of": 5,
-        "at": "2026-12-21T21:54Z",
+        "of": 4,
+        "at": "2026-12-21T21:55Z",
         "by": "codex",
         "plan": [
-          "Verify voice and gather archive",
-          "Align narration and plan pictures",
-          "Build diagrams and thumbnails",
-          "Render first cut and house checks",
-          "Verify NAS copy and submit for QA"
-        ]
+          "Verify archive inputs",
+          "Build picture package",
+          "Render and run house checks",
+          "Verify NAS master and submit for QA"
+        ],
+        "note": "Restored the earlier four-step count; found checkpoint PR 539 and existing tmux archive lookup. Reusing its clean worktr"
       },
       "taskKeys": [
         "WW2:012"
