@@ -607315,9 +607315,14 @@
           "at": "2026-12-21T20:12Z",
           "by": "relay",
           "what": "condition verification queued: J6583"
+        },
+        {
+          "at": "2026-12-21T21:26Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-22T03:30:00Z"
         }
       ],
-      "remaining_action": "Route Yamato listening review to an independent worker with demonstrated audio input",
+      "remaining_action": "Route Yamato narration to an independent reviewer with demonstrated audio input",
       "kind": "review",
       "required_capabilities": [
         "audio_input"
@@ -607348,12 +607353,14 @@
       ],
       "hold": {
         "type": "capability",
-        "condition": "Independent non-producer reviewer must demonstrate audio_input and listen to yamato_vo_v01. Codex probe on 21 Dec returned audio content omitted because you do not support audio input; Codex also produced J6541 and cannot approve independently. Locked script and NAS MP3 hashes verified; Scribe remains REVIEW, not PASS.",
-        "check_at": "2026-12-21T21:12:30+00:00",
+        "condition": "Independent non-producer listening review remains absent from the original job evidence and approval history. Codex produced J6541 and cannot independently approve it; this session has no demonstrated audio_input. Scribe remains REVIEW, not PASS.",
+        "check_at": "2026-12-22T03:30:00Z",
         "requires": [
           "audio_input"
         ],
-        "recheck_task": "J6583"
+        "last_recheck": "J6583",
+        "checked_at": "2026-12-21T21:26:44+00:00",
+        "checked_by": "codex"
       }
     },
     {
