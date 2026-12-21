@@ -607054,9 +607054,14 @@
           "at": "2026-12-21T21:26Z",
           "by": "gemini",
           "what": "step 3 of 4 done: Verified NOT MET: HOS main unchanged at 6492b505, J5926 still blocked/STOPPED (rechecked J6563, next 2026-12-22T01:00Z), no live copy-proof job queued or NAS output, account.jsonl unchanged at 812 lines (mtime 20 Dec 05:27Z, L423 still posted)"
+        },
+        {
+          "at": "2026-12-21T21:27Z",
+          "by": "gemini",
+          "what": "step 4 of 4 done: Recorded NOT MET hold on J4659 (--type input --recheck J6571 --check-at 2026-12-22T06:30:00Z, commit 15dcb85767)"
         }
       ],
-      "remaining_action": "Update J4659 wait condition with --recheck J6571 and finish J6571",
+      "remaining_action": "Completed condition verification for J4659",
       "kind": "review",
       "recheck_of": "J4659",
       "mini_only": true,
@@ -607071,9 +607076,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 3,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-21T21:26Z",
+        "at": "2026-12-21T21:27Z",
         "by": "gemini",
         "plan": [
           "Inspect J4659 and J5989 decision",
@@ -607081,7 +607086,7 @@
           "Check shared Flow ledger account.jsonl",
           "Update J4659 wait or reopen and finish J6571"
         ],
-        "note": "Verified NOT MET: HOS main unchanged at 6492b505, J5926 still blocked/STOPPED (rechecked J6563, next 2026-12-22T01:00Z),"
+        "note": "Recorded NOT MET hold on J4659 (--type input --recheck J6571 --check-at 2026-12-22T06:30:00Z, commit 15dcb85767)"
       },
       "taskKeys": [
         "HOS:008"
