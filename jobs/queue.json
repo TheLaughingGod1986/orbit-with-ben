@@ -605020,13 +605020,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook",
       "since": "2026-12-21T18:14Z",
-      "eta": "2026-12-21T20:14Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-21T18:01Z",
-      "result": "",
+      "result": "NOT MET (verified 2026-12-21T18:16Z): J5678 kept blocked and wait updated via jobs.py wait --recheck J6560 (commit 434d113244, next check 2026-12-22T19:00:00Z, type=input). J5668 still blocked (J6529 20 Dec 18:44Z, next 21 Dec 18:45Z: no corrected scene window for all 38 rows, none independently accepted; J6252 graphics binding done via HOS PR #1203/#1204 is integration only). Upstream J5717 (J6561 open), J5729 (NOT MET J6562 21 Dec 18:14Z, next 22 Dec 18:15Z), J5924/J6044/J6046 (J6044 NOT MET J6564 21 Dec 18:13Z, next 22 Dec 18:00Z) remain blocked; J5669 still open (no entry since 12 Dec); J4643 still blocked (J6530). HOS PRs #1047/#1050/#1076 remain OPEN with 0 reviews; HOS origin/main 6492b505 has no 011 scene-plate commit (status.json air 2027-02-11 provisional, picture doing 30/93); NAS 011 04_Generated-Clips newest J6046_p3_08b_v05 (15 Dec, FIX). No spend, upload, or schedule change.",
       "history": [
         {
           "at": "2026-12-21T18:01Z",
@@ -605072,6 +605072,11 @@
           "at": "2026-12-21T18:17Z",
           "by": "macbook",
           "what": "step 3 of 4 done"
+        },
+        {
+          "at": "2026-12-21T18:17Z",
+          "by": "macbook",
+          "what": "done: NOT MET (verified 2026-12-21T18:16Z): J5678 kept blocked and wait updated via jobs.py wait --recheck J6560 (commit 434d113244, next check 2026-12-22T19:00:00Z, type=input). J5668 still blocked (J6529 20 Dec 18:44Z, next 21 Dec 18:45Z: no corrected scene window for all 38 rows, none independently accepted; J6252 graphics binding done via HOS PR #1203/#1204 is integration only). Upstream J5717 (J6561 open), J5729 (NOT MET J6562 21 Dec 18:14Z, next 22 Dec 18:15Z), J5924/J6044/J6046 (J6044 NOT MET J6564 21 Dec 18:13Z, next 22 Dec 18:00Z) remain blocked; J5669 still open (no entry since 12 Dec); J4643 still blocked (J6530). HOS PRs #1047/#1050/#1076 remain OPEN with 0 reviews; HOS origin/main 6492b505 has no 011 scene-plate commit (status.json air 2027-02-11 provisional, picture doing 30/93); NAS 011 04_Generated-Clips newest J6046_p3_08b_v05 (15 Dec, FIX). No spend, upload, or schedule change."
         }
       ],
       "remaining_action": "Recording updated wait on J5678 and completing J6560",
