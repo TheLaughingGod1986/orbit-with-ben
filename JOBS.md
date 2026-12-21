@@ -96,7 +96,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6563 | mini | open | – | – | review · Verify condition for J5926 |  |
 | J6569 | mini | open (after J6269) | – | – | review · `gemini-argon` · Retention autopsy (48h): "The Engineer Who Tested a Dam-Busting Bomb With His Children's M" (-wX7mzNM4DY) |  |
 | J6571 | mini | open | – | – | review · Verify condition for J4659 |  |
-| J6573 | mini | claimed | gemini | 2026-12-21T23:12Z | for gemini · assembly · J6541 Yamato: publish narration usage ledger via Claude Code |  |
 | J6574 | mini | blocked | codex | – | 022 vo · review · WW2 022 Yamato: independent listening review of narration v01 |  |
 | J6576 | mini | blocked | codex | – | 021 picture · chart · WW2 021 Atlantic Wall: build code maps for the coast and Normandy beaches | J6548 |
 | J6577 | mini | blocked | codex | – | 021 picture · assembly · WW2 021 Atlantic Wall: harvest and verify US federal PD archive stills (batch 1 of 2) | J6548 |
@@ -118,6 +117,7 @@ Recently finished:
 - J6582 done: Verify condition for J6521 (NOT MET (verified 2026-12-21T20:10Z): J6521 kept blocked; wait recorded via jobs.py wait --type input --recheck J6582 --check-at 2026-12-22T20:00:00Z (commit de8dee223b) and reported on #2029 (#7925057197). Standing Chief gate (J6502 c90616fdf0 / PR #2163 merged b4b785bf19; J6511 2c073e3c45 / PR #2167 merged b6c938cabf) remains unmet: J6521 is still an unchanged owb-short-from-locked refill duplicate (body sha 605823f90a5a == cancelled J6511), with no Chief disposition, no new bounded brief or NAS/public-idea inventory, and no newly locked OWB long since 20 Dec 13:22Z (checked QUEUE.json, backlog.json, plan.json, 02_Video-Projects/*/status.json, NAS studio-live OWB, PRs #2158-#2178, and thread #2029 through #7924972418). Prior Mini capability note (20 Dec) preserved; no code PR needed, GBP 0, zero media/YouTube/Studio changes.)
 - J6581 done: WW2 021: independent review of Atlantic Wall map pool (FIX (5 KEEP / 7 FIX) on WW2 PR #531 (2bb83b5685713b20a99d3b7bc6067f1cc21db638): review in WW2 PR #534 (4249b47b2fe36fcc9b6670f782490946796dd1fe, jobs/reviews/J6581/REVIEW.md); privacy PASS; queued bounded v02 chart repair J6584 (ref J6576) with versioned /Volumes/MiniWork/scratch/ww2-021-code_maps_v02/ outputs and fresh independent review; PR #531 unmerged, J6576 stays held, J6579 retains map prerequisite; GBP 0.)
 - J6575 done: WW2 021 Atlantic Wall: confirm thumbnail B (26-G-2398) and build two close-crop alternatives (Chief ACCEPT delivery. B retained provisionally; A casemate reserve, C softer reserve. Full masters and phone/badge previews inspected; 10 hashes verified. PR530 safely merged 39e991d. J6211 owns final title pairing before package lock. No stage PASS or live action.)
+- J6573 done: J6541 Yamato: publish narration usage ledger via Claude Code (Delegated Chief (gemini, J4146 from codex) PASS and merged PR #2177 (exact head 1ea65793d56727a35a4c918dd36a5293ab9edb09, Codex commit df45b7b72adae2c460a5f051fce5dc221bae468b) via safe_pr_merge to main as c66fd7aae0863bbf1de56838d083b8b8b71e3592 (GitHub MERGED 2026-12-21T21:11:14Z). Independent check: 2 append-only ledger rows (04_Audio/elevenlabs_ledger.jsonl yamato_vo_v01 7,889 nominal chars / 2 API calls 1,913+1,558=3,471 observed charge matching WW2 3ba4a1c2e4 call_receipts byte-for-byte; 05_Analytics/ai_spend/ledger.jsonl spend 7889.0 WW2:022 in time order); privacy/email/network scan 0 findings (safe_pr_merge + test_no_private_network 5/5 OK); Rules check SUCCESS. No VO PASS, no film advancement, no picture spend. Follow-up: J6541 (WW2 evidence codex/J6541-yamato-vo 3ba4a1c2e4 publication hold, check 2026-12-22T00:50:43Z), J6574 (independent listening capability hold) and J6583 (verification) remain untouched under their existing holds.)
 - J6572 done: Verify condition for J6553 (NOT MET (verified 2026-12-21T18:45Z): J6553 kept blocked and wait updated via jobs.py wait --type input --recheck J6572 (commit 58373ee2cb, next check 2026-12-22T18:00:00Z, hold_due=False). (1) WW2 PR #529 (J6552 two Stuka thumbnail options, head 6daedeb, CI check SUCCESS) is still OPEN with 0 reviews/comments and unmerged (ww2 origin/main f4dcc95 lacks J6552_HANDOFF.md/J6552_RECIPES.json; no separate Chief review/merge job queued yet); (2) J5227 (FOH 018 Stuka YR4Hbvg5-iw 7-day read, 15-21 Dec Pacific) is still blocked on date hold (auto-release 2026-12-22T17:10:00Z; window still open at 10:45 PST 21 Dec; channels/ww2/05_Analytics/studio_read.json has only 48h window, no 7d window). Original approvals (Ben watch OK J5077; Ben 21 Dec thumbnail-test OK relayed by Claude) remain valid. GBP 0, no upload, Studio edit, or schedule change.)
 - J6570 done: Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker (25 OWB + 10 HOS longs + 157 Shorts (111 OWB, 46 HOS; HOS OhdDVA9kWBk 0-view omitted); CTR hits vs 4%: OWB 5/25 (7WOH8YGkPgU 7.8%, h8HGfyShEHI 5.2%, 6bbbvfCx6zY 4.8%, Js6EQJ8qDi8 4.8%, -jmMROGoZCM 4.7%), HOS 7/10 (wwcjcFfC-5M 16.0%, wiyfRnsTfTY 10.0%, uAomPaOBrM8 7.7%, VbPubYd6Fbs 7.6%, _C92tIJCk8A 6.0%, ETynHpIYLeY 5.1%, YqCWYlv_LCY 4.8%); commit 405389fa51; studio_reach morning clean; analytics-report + board_publish ran; £0)
 - J6568 done: First-day check at 6 h: "Is Titan Just a Dry Desert?" (yDwDH-MV2wc) ("Is Titan Just a Dry Desert?" (yDwDH-MV2wc) · Orbit With Ben · Short · went live Mon 21 Dec 11:30 London
@@ -131,19 +131,6 @@ Verdict: AHEAD
 
 What is different about this one
   - "Titan" was in the title of 4 earlier Shorts: they had 436 views by the next morning (median), against 266 for all Shorts.
-
-Do now
-  - Nothing to fix.
-
-Carry forward
-  - A strong start is a lesson too: note what is different about this one.)
-- J6567 done: First-day check at 48 h: "The Engineer Who Tested a Dam-Busting Bomb With His Children's Marbles" (-wX7mzNM4DY) ("The Engineer Who Tested a Dam-Busting Bomb With His Children's Marbles" (-wX7mzNM4DY) · Field Order History · long · went live Sat 19 Dec 17:00 London
-At 48 h: views 17 · Studio rank 3 of 9 · impressions 87 · click rate 3.4% · pinned question there · average viewed 47.0%
-
-Verdict: AHEAD
-  - 17 views at 48 h; the last 8 checked at the same age had 4 (median).
-  - Studio ranks it 3 of 9 against our latest videos at the same age.
-  - By the next morning it had 3 views; the 8 before it had 2 (median).
 
 Do now
   - Nothing to fix.

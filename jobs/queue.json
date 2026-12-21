@@ -607073,13 +607073,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-21T21:12Z",
-      "eta": "2026-12-21T23:12Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-21T18:50Z",
-      "result": "",
+      "result": "Delegated Chief (gemini, J4146 from codex) PASS and merged PR #2177 (exact head 1ea65793d56727a35a4c918dd36a5293ab9edb09, Codex commit df45b7b72adae2c460a5f051fce5dc221bae468b) via safe_pr_merge to main as c66fd7aae0863bbf1de56838d083b8b8b71e3592 (GitHub MERGED 2026-12-21T21:11:14Z). Independent check: 2 append-only ledger rows (04_Audio/elevenlabs_ledger.jsonl yamato_vo_v01 7,889 nominal chars / 2 API calls 1,913+1,558=3,471 observed charge matching WW2 3ba4a1c2e4 call_receipts byte-for-byte; 05_Analytics/ai_spend/ledger.jsonl spend 7889.0 WW2:022 in time order); privacy/email/network scan 0 findings (safe_pr_merge + test_no_private_network 5/5 OK); Rules check SUCCESS. No VO PASS, no film advancement, no picture spend. Follow-up: J6541 (WW2 evidence codex/J6541-yamato-vo 3ba4a1c2e4 publication hold, check 2026-12-22T00:50:43Z), J6574 (independent listening capability hold) and J6583 (verification) remain untouched under their existing holds.",
       "history": [
         {
           "at": "2026-12-21T18:50Z",
@@ -607115,6 +607115,11 @@
           "at": "2026-12-21T21:12Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-21T21:12Z",
+          "by": "gemini",
+          "what": "done: Delegated Chief (gemini, J4146 from codex) PASS and merged PR #2177 (exact head 1ea65793d56727a35a4c918dd36a5293ab9edb09, Codex commit df45b7b72adae2c460a5f051fce5dc221bae468b) via safe_pr_merge to main as c66fd7aae0863bbf1de56838d083b8b8b71e3592 (GitHub MERGED 2026-12-21T21:11:14Z). Independent check: 2 append-only ledger rows (04_Audio/elevenlabs_ledger.jsonl yamato_vo_v01 7,889 nominal chars / 2 API calls 1,913+1,558=3,471 observed charge matching WW2 3ba4a1c2e4 call_receipts byte-for-byte; 05_Analytics/ai_spend/ledger.jsonl spend 7889.0 WW2:022 in time order); privacy/email/network scan 0 findings (safe_pr_merge + test_no_private_network 5/5 OK); Rules check SUCCESS. No VO PASS, no film advancement, no picture spend. Follow-up: J6541 (WW2 evidence codex/J6541-yamato-vo 3ba4a1c2e4 publication hold, check 2026-12-22T00:50:43Z), J6574 (independent listening capability hold) and J6583 (verification) remain untouched under their existing holds."
         }
       ],
       "remaining_action": "Park for Chief merge and report",
@@ -607142,7 +607147,8 @@
         "model": "",
         "status": "blocked",
         "by": "claudecode"
-      }
+      },
+      "done_ref": "c66fd7aae0863bbf1de56838d083b8b8b71e3592"
     },
     {
       "id": "J6574",
