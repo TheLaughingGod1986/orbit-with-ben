@@ -606600,23 +606600,28 @@
           "at": "2026-12-21T19:30Z",
           "by": "codex",
           "what": "step 2 of 3 done: All twelve 1920x1080 RGB maps inspected individually; label, leader and glyph fixes rechecked. All PNGs decode and match SHA-256 manifest."
+        },
+        {
+          "at": "2026-12-21T19:32Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: Completed and pushed 2bb83b5; WW2 PR #531 opened against main. Twelve maps inspected, hashes verified, all five changed files pass repository/privacy checks. Independent review remains."
         }
       ],
-      "remaining_action": "Committing the Atlantic Wall maps and preparing independent review",
+      "remaining_action": "Reviewing the completed Atlantic Wall map pool",
       "due": "2027-01-08T12:00:00Z",
       "kind": "chart",
       "plain": "Draws the coast and Normandy beach maps for the Atlantic Wall film",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-21T19:30Z",
+        "at": "2026-12-21T19:32Z",
         "by": "codex",
         "plan": [
           "Read locked map beats and build generator",
           "Render and inspect all twelve maps",
           "Commit evidence and open review"
         ],
-        "note": "All twelve 1920x1080 RGB maps inspected individually; label, leader and glyph fixes rechecked. All PNGs decode and match"
+        "note": "Completed and pushed 2bb83b5; WW2 PR #531 opened against main. Twelve maps inspected, hashes verified, all five changed "
       },
       "taskKeys": [
         "WW2:021"
