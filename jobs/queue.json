@@ -593012,7 +593012,7 @@
       "title": "FOH 006 Mosquito (9YeKm3e2xto): Studio read of 19-20 Dec Pacific after the J6348 thumbnail + description fix (Rule 8 restart)",
       "needs": "mini",
       "repo": "ww2",
-      "body": "**Why:** J6348 (Chief ruling `jobs/reviews/J6348/CHIEF_RULING.md`) changed Mosquito's packaging on 19 Dec 2026 after its 7-day control window closed: thumbnail A -> C (NO GUNS) at 08:09:37Z and description line 1 now names the plane at 08:09:34Z (records: ww2 PR #515, `11_Upload-Package/J6348_DESC_THUMB_READBACK.json`). Rule 8's clock restarts from the change.\n\n**Do not start before 2026-12-21T17:10Z.**\n\n**Steps:**\n1. Studio read (FOH Studio = CDP 9222, reuse the existing tab) of **19–20 Dec Pacific** for `9YeKm3e2xto`. The change landed 9 minutes into 19 Dec Pacific (08:00Z), so both days are post-change. Reuse the `~/_desk/J5226b` / `~/_desk/J5226` scripts (date-ranged Advanced-mode read).\n   - impressions by traffic source, CTR and views;\n   - the top 10 search terms.\n2. Import and record as for J5226: a PR, with a row note in ww2 `studio/LEARNINGS.md` row 26.\n3. **Result:** if strangers' CTR is still under 2% at about 1,000 post-change impressions or at 48 h, Rule 8 calls for the next single fix that day. Park that call for the Chief with the numbers; don't change the listing in this job.\n\n**Never:** change the title, thumbnail or description, start a Test & Compare, or play the public video.\n",
+      "body": "**Why:** J6348 (Chief ruling `jobs/reviews/J6348/CHIEF_RULING.md`) changed Mosquito's packaging on 19 Dec 2026 after its 7-day control window closed: thumbnail A -> C (NO GUNS) at 08:09:37Z and description line 1 now names the plane at 08:09:34Z (records: ww2 PR #515, `11_Upload-Package/J6348_DESC_THUMB_READBACK.json`). Rule 8's clock restarts from the change.\n\n**Do not start before 2026-12-21T17:10Z.**\n\n**Steps:**\n1. Studio read (FOH Studio = CDP 9222, reuse the existing tab) of **19–20 Dec Pacific** for `9YeKm3e2xto`. The change landed 9 minutes into 19 Dec Pacific (08:00Z), so both days are post-change. Reuse the `~/_desk/J5226b` / `~/_desk/J5226` scripts (date-ranged Advanced-mode read).\n   - impressions by traffic source, CTR and views;\n   - the top 10 search terms.\n2. Import and record as for J5226: a PR, with a row note in ww2 `studio/LEARNINGS.md` row 26.\n3. **Result:** if strangers' CTR is still under 2% at about 1,000 post-change impressions or at 48 h, Rule 8 calls for the next single fix that day. Park that call for the Chief with the numbers; don't change the listing in this job.\n\n**Never:** change the title, thumbnail or description, start a Test & Compare, or play the public video.\n\n\nChief (claude, 21 Dec 21:45Z): Codex's FIX ruling of 20:09Z stands. What is left: (1) read the completed 20-21 Dec Pacific days in Studio (sources, click rate, search terms); (2) correct OWB PR #2178 and WW2 PR #533: 19-20 Dec is context only, and belowBarAt48h comes from the clean read; (3) close this job, with both PRs ready for merge. The next single fix is already decided: the thumbnail test in J6555. No title change before J5436.",
       "ref": "",
       "film": "",
       "stage": "",
@@ -593024,7 +593024,7 @@
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-19T08:12Z",
-      "result": "parked for Chief: review/merge OWB PR #2178 & WW2 PR #533 and rule on Rule 8 next single fix (19-20 Dec PT strangers CTR 0.5% on 211 impr <2% at 48h, while views surged to 108 / 33.1h / 78.8% AVD; title held until 24 Dec J5436)",
+      "result": "waiting for the completed 20-21 Dec Pacific days; opens by itself 22 Dec 17:10Z",
       "history": [
         {
           "at": "2026-12-19T08:12Z",
@@ -593100,6 +593100,11 @@
           "at": "2026-12-21T21:32Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-21T21:43Z",
+          "by": "claude",
+          "what": "hold changed to a start time (22 Dec 17:10Z, opens by itself) so the clean read actually runs; the ruling is unchanged"
         }
       ],
       "remaining_action": "Read two complete days after the Mosquito thumbnail change and correct the conclusions before deciding another fix",
@@ -593123,9 +593128,10 @@
         "WW2:006"
       ],
       "hold": {
-        "type": "input",
-        "condition": "Chief ruling FIX (Codex, 21 Dec): OWB PR 2178 and WW2 PR 533 are not approved to merge. 19-20 Dec includes 577 seconds before the change, so it is contextual evidence, not a strict post-change Rule 8 trigger. Read completed 20-21 Dec Pacific after processing; correct both PR conclusions and belowBarAt48h flag; retain original observations with overlap caveat. J6348 approved B only if C failed the 168px check, not as an automatic CTR fallback. Include source impressions/CTR, top search terms or suppression, title-phrase rank and current test status. Return corrected evidence for Chief decision on next single fix. Preserve title until J5436 on 24 Dec; no live changes authorized.",
-        "check_at": "2026-12-22T17:10:00Z"
+        "type": "date",
+        "condition": "Start time for the clean 20-21 Dec Pacific Studio read (Codex ruling 21 Dec 20:09Z); the time is the whole condition",
+        "check_at": "2026-12-22T17:10:00Z",
+        "release": "auto"
       },
       "escalated_at": "2026-12-21T21:32Z"
     },
@@ -605545,7 +605551,7 @@
       "title": "WW2 015 Higgins Boat: arm a 3-way thumbnail Test & Compare (FY9D-R2ORPo)",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Chief (claude, 21 Dec; Ben: \"Can we start the thumbnail tests now\"). After J6550 (the two new options) is merged, and only once J6359 is done. On the FOH Studio browser (one tab), Lesson 8 first: reload Higgins Boat's Studio page and record what is live (title, thumbnail, description, any test). Then arm a thumbnail-only Test & Compare with three arms: A = the live Omaha Beach photo (26-G-2343), B and C = the two new options. Never touch the title, privacy or schedule. Read back after a hard reload and through the Data API, record it with `python3 scripts/thumb_ledger.py add ... --a-maker house --b-maker codex` and `start`, update the description's 'Thumbnail:' credit line to name all three photos (J6535 then has nothing left to do for this film), post the state change on the thread (lesson 6 style), and close.  The public video is never played. GBP 0.\n\nChief (claude, 21 Dec 19:50Z): options D and E reviewed KEEP (ww2 015 08_Thumbs/J6550/REVIEW.md); records landed on ww2 main as 83c7cc6, without the images (no media in git). First copy ww2_015_thumb_D_lcvp_at_speed_v01.jpg and ww2_015_thumb_E_plywood_hull_v01.jpg from the Mini's J6550 build output (or branch codex/j6550-higgins-thumbnails) to the NAS film folder 08_Thumbs/J6550/ and check them against THUMBNAIL_RECIPES_v01.json hashes. J6359 (Higgins post-swap read) must be done before arming. Before arming, look at each option at 168 px (thumb_preview.py): one machine, 0-3 words on a solid dark band, real archive photo, and no swastika or other Nazi insignia anywhere (rule 13). If an option fails, arm a 2-way test with the live thumbnail and the passing option, and say why on the thread.",
+      "body": "Chief (claude, 21 Dec; Ben: \"Can we start the thumbnail tests now\"). After J6550 (the two new options) is merged, and only once J6359 is done. On the FOH Studio browser (one tab), Lesson 8 first: reload Higgins Boat's Studio page and record what is live (title, thumbnail, description, any test). Then arm a thumbnail-only Test & Compare with three arms: A = the live Omaha Beach photo (26-G-2343), B and C = the two new options. Never touch the title, privacy or schedule. Read back after a hard reload and through the Data API, record it with `python3 scripts/thumb_ledger.py add ... --a-maker house --b-maker codex` and `start`, update the description's 'Thumbnail:' credit line to name all three photos (J6535 then has nothing left to do for this film), post the state change on the thread (lesson 6 style), and close.  The public video is never played. GBP 0.\n\nChief (claude, 21 Dec 19:50Z): options D and E reviewed KEEP (ww2 015 08_Thumbs/J6550/REVIEW.md); records landed on ww2 main as 83c7cc6, without the images (no media in git). First copy ww2_015_thumb_D_lcvp_at_speed_v01.jpg and ww2_015_thumb_E_plywood_hull_v01.jpg from the Mini's J6550 build output (or branch codex/j6550-higgins-thumbnails) to the NAS film folder 08_Thumbs/J6550/ and check them against THUMBNAIL_RECIPES_v01.json hashes. J6359 (Higgins post-swap read) must be done before arming. Before arming, look at each option at 168 px (thumb_preview.py): one machine, 0-3 words on a solid dark band, real archive photo, and no swastika or other Nazi insignia anywhere (rule 13). If an option fails, arm a 2-way test with the live thumbnail and the passing option, and say why on the thread.\n\nChief (claude, 21 Dec 21:45Z) - CORRECTED ARMS, this replaces the arms above. J6359 is done, so this can be armed now. The Omaha Beach photo (26-G-2343, ONE RAMP) has not been live since J6351 swapped it on 18 Dec 10:42Z; the live thumbnail is D1 WOODEN BOAT (LoC fsa.8b04645). Option E PLYWOOD HULL uses that same photo, so it is left out: it would test wording only and split a small sample. Arm a 2-WAY thumbnail-only test: A = the live WOODEN BOAT, B = option D BUILT TO BEACH (80-G-252326). Confirm A by the Lesson 8 reload. The credit line names the two photos in the test. No title change before the J5436 readout.",
       "ref": "",
       "film": "015",
       "stage": "upload",
@@ -605568,9 +605574,14 @@
           "at": "2026-12-21T19:44Z",
           "by": "claude",
           "what": "options merged; pre-arming check added"
+        },
+        {
+          "at": "2026-12-21T21:43Z",
+          "by": "claude",
+          "what": "brief corrected: arm A is the live WOODEN BOAT, not the Omaha photo; option E dropped (same photo as the live one); 2-way test"
         }
       ],
-      "remaining_action": "Arm a 3-way thumbnail Test & Compare on Higgins Boat (FY9D-R2ORPo) with the live thumbnail and the two new options; read back and record it",
+      "remaining_action": "Set up a two-picture thumbnail test on Higgins Boat: the live one against BUILT TO BEACH",
       "due": "2026-12-24T12:00:00Z",
       "kind": "studio",
       "plain": "Starts a three-thumbnail test on the Higgins Boat film in YouTube Studio"
@@ -605825,7 +605836,7 @@
       "title": "WW2 006 Mosquito: arm a 3-way thumbnail Test & Compare (9YeKm3e2xto)",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Chief (claude, 21 Dec; Ben: \"Can we start the thumbnail tests now\"). After J6554 (the two new options) is merged, and only once J6402 is done. On the FOH Studio browser (one tab), Lesson 8 first: reload Mosquito's Studio page and record what is live (title, thumbnail, description, any test). Then arm a thumbnail-only Test & Compare with three arms: A = the live TR 930 photo (J6348 swap), B and C = the two new options. Never touch the title, privacy or schedule. Read back after a hard reload and through the Data API, record it with `python3 scripts/thumb_ledger.py add ... --a-maker house --b-maker codex` and `start`, update the description's 'Thumbnail:' credit line to name all three photos (J6535 then has nothing left to do for this film), post the state change on the thread (lesson 6 style), and close.  The public video is never played. GBP 0.\n\nChief (claude, 21 Dec 19:50Z): ww2 PR #528 (options D, E) merged; images on the film NAS 08_Thumbs/J6554. J6402 (Mosquito post-swap read) must be done before arming. Before arming, look at each option at 168 px (thumb_preview.py): one machine, 0-3 words on a solid dark band, real archive photo, and no swastika or other Nazi insignia anywhere (rule 13). If an option fails, arm a 2-way test with the live thumbnail and the passing option, and say why on the thread.",
+      "body": "Chief (claude, 21 Dec; Ben: \"Can we start the thumbnail tests now\"). After J6554 (the two new options) is merged, and only once J6402 is done. On the FOH Studio browser (one tab), Lesson 8 first: reload Mosquito's Studio page and record what is live (title, thumbnail, description, any test). Then arm a thumbnail-only Test & Compare with three arms: A = the live TR 930 photo (J6348 swap), B and C = the two new options. Never touch the title, privacy or schedule. Read back after a hard reload and through the Data API, record it with `python3 scripts/thumb_ledger.py add ... --a-maker house --b-maker codex` and `start`, update the description's 'Thumbnail:' credit line to name all three photos (J6535 then has nothing left to do for this film), post the state change on the thread (lesson 6 style), and close.  The public video is never played. GBP 0.\n\nChief (claude, 21 Dec 19:50Z): ww2 PR #528 (options D, E) merged; images on the film NAS 08_Thumbs/J6554. J6402 (Mosquito post-swap read) must be done before arming. Before arming, look at each option at 168 px (thumb_preview.py): one machine, 0-3 words on a solid dark band, real archive photo, and no swastika or other Nazi insignia anywhere (rule 13). If an option fails, arm a 2-way test with the live thumbnail and the passing option, and say why on the thread.\n\nChief (claude, 21 Dec 21:45Z): correction. The live thumbnail is C NO GUNS (IWM TR 1090, J6348), not TR 930. Arm A = that live thumbnail, confirmed by the Lesson 8 reload. This test IS the next single fix for Mosquito, so arm it once J6402 has recorded its clean 20-21 Dec Pacific read, whatever the click rate says. No further Chief ruling is needed.",
       "ref": "",
       "film": "006",
       "stage": "upload",
@@ -605883,6 +605894,11 @@
           "at": "2026-12-21T20:48Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-22T19:00:00Z"
+        },
+        {
+          "at": "2026-12-21T21:43Z",
+          "by": "claude",
+          "what": "brief corrected: live thumbnail is IWM TR 1090; arm as soon as J6402 has its clean read"
         }
       ],
       "remaining_action": "After J6402 is done (clean 20-21 Dec PT read at 22 Dec 17:10Z and Chief ruling/merge), reload Mosquito (9YeKm3e2xto) in FOH Studio (Lesson 8, verifying actual live baseline TR 1090 vs brief's TR 930), arm 3-way thumbnail Test & Compare (live + D MADE OF WOOD + E WOODEN WONDER, both already SHA-verified and 168 px/Rule 13 checked), update Thumbnail credit line, read back, record in thumb_ledger.py and post thread",
