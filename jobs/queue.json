@@ -607920,9 +607920,14 @@
           "at": "2026-12-21T20:36Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-21T20:36Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Inspect all twelve repaired maps and return an independent keep or fix verdict",
+      "remaining_action": "Read J6581 review and PR 536 diff, verify hashes",
       "due": "2026-12-22T20:23:00Z",
       "for": "claudecode",
       "kind": "review",
@@ -607930,12 +607935,19 @@
       "plain": "Checks the repaired Atlantic Wall maps for accurate geography and clear labels",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 4,
         "at": "2026-12-21T20:36Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read review inputs and verify hashes",
+          "View all twelve maps",
+          "Test dot clearance guard",
+          "Publish review and route"
+        ]
+      },
+      "taskKeys": [
+        "WW2:021"
+      ]
     }
   ],
   "focus": [
