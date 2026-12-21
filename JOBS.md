@@ -102,7 +102,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6555 | mini | open (after J6554) | – | – | 006 upload · studio · WW2 006 Mosquito: arm a 3-way thumbnail Test & Compare (9YeKm3e2xto) |  |
 | J6556 | mini | open | – | – | 001 thumbs · thumb · WW2 001 Mulberry Harbours: two new close-crop thumbnail options for a 3-way Test & Compare |  |
 | J6557 | mini | open (after J6556) | – | – | 001 upload · studio · WW2 001 Mulberry Harbours: arm a 3-way thumbnail Test & Compare (ek9F61FVYqY) |  |
-| J6558 | mini | open | – | – | review · Verify condition for J2537 |  |
+| J6558 | mini | claimed | gemini | 2026-12-21T20:04Z | review · Verify condition for J2537 |  |
 | J6559 | mini | open | – | – | review · Verify condition for J4089 |  |
 | J6560 | mini | open | – | – | review · Verify condition for J5678 |  |
 | J6561 | mini | open | – | – | review · Verify condition for J5717 |  |
