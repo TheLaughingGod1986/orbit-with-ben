@@ -605693,6 +605693,11 @@
           "at": "2026-12-21T20:47Z",
           "by": "relay",
           "what": "condition verification queued: J6590"
+        },
+        {
+          "at": "2026-12-21T20:48Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-22T19:00:00Z"
         }
       ],
       "remaining_action": "After J6402 is done (clean 20-21 Dec PT read at 22 Dec 17:10Z and Chief ruling/merge), reload Mosquito (9YeKm3e2xto) in FOH Studio (Lesson 8, verifying actual live baseline TR 1090 vs brief's TR 930), arm 3-way thumbnail Test & Compare (live + D MADE OF WOOD + E WOODEN WONDER, both already SHA-verified and 168 px/Rule 13 checked), update Thumbnail credit line, read back, record in thumb_ledger.py and post thread",
@@ -605716,10 +605721,12 @@
         "WW2:006"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "J6402 (FOH 006 Mosquito 9YeKm3e2xto post-swap read) is still blocked (OWB PR #2178 and WW2 PR #533 open). Acting Chief Codex ruled FIX/data wait at 2026-12-21T20:09Z (local ruling /private/tmp/j6402-review commit b0040f1cbc, not yet git-published; thread #IC_kwDOTvwbLs8AAAAB2F6tdQ) because 19-20 Dec PT includes 577 pre-change seconds, ordering a clean completed 20-21 Dec PT read on 2026-12-22T17:10Z with no live changes authorised. Reopen J6555 only after J6402 completes (and clean 20-21 Dec PT read is captured and ruled on by Chief).",
-        "check_at": "2026-12-21T21:47:28+00:00",
-        "recheck_task": "J6590"
+        "type": "input",
+        "condition": "J6402 (FOH 006 Mosquito post-swap read) still blocked as of 2026-12-21T20:48Z (rechecked by claudecode J6590). Acting Chief ruled FIX/data wait: clean completed 20-21 Dec PT read ordered for 2026-12-22T17:10Z; OWB PR #2178 / WW2 PR #533 open. Reopen J6555 only after J6402 is done with that read captured and ruled on by Chief.",
+        "check_at": "2026-12-22T19:00:00Z",
+        "last_recheck": "J6590",
+        "checked_at": "2026-12-21T20:48:31+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
