@@ -609191,9 +609191,14 @@
           "at": "2026-12-21T22:35Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-21T22:35Z",
+          "by": "claudecode",
+          "what": "step 0 of 2 done"
         }
       ],
-      "remaining_action": "Verify readiness: Await Claude Code privacy-reviewed publication (ww2 codex/J6545-ghost-vo and owb codex/J6545-ledger), independent listening (J6585), and Chief VO decision",
+      "remaining_action": "Check remote PRs and J6585 listening result for J6545",
       "kind": "review",
       "recheck_of": "J6545",
       "due": "2026-12-21T23:34:34+00:00",
@@ -609208,11 +609213,13 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 2,
         "at": "2026-12-21T22:35Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Check publication, listening and Chief decision",
+          "Record hold and finish"
+        ]
       }
     }
   ],
