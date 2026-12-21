@@ -607417,19 +607417,32 @@
           "at": "2026-12-21T20:16Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-21T20:16Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
         }
       ],
-      "remaining_action": "Repair 7 Atlantic Wall maps in draw_maps_021.py into versioned v02 outputs and park for independent review",
+      "remaining_action": "Inspect PR #534 J6581 review and PR #531 draw_maps_021.py",
       "kind": "chart",
       "plain": "Fix 7 Atlantic Wall maps into v02 and park for fresh independent review",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-21T20:16Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Review J6581 findings & generator",
+          "Implement v02 fixes & collision guardrail",
+          "Generate v02 maps & verify hashes",
+          "Inspect all 12 v02 PNGs natively",
+          "Open WW2 PR & park for review"
+        ]
+      },
+      "taskKeys": [
+        "WW2:021"
+      ]
     }
   ],
   "focus": [
