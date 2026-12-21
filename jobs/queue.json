@@ -1,5 +1,5 @@
 {
-  "next_id": 6573,
+  "next_id": 6582,
   "jobs": [
     {
       "id": "J0001",
@@ -581831,13 +581831,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
+      "status": "blocked",
+      "by": "gemini",
+      "since": "2026-12-21T19:16Z",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-17T11:10Z",
-      "result": "",
+      "result": "Waiting for: channels/ww2/05_Analytics/detail.json is currently through 2026-12-19 (taken 2026-12-21T06:40:38Z); -wX7mzNM4DY 48h API window (2026-12-19..2026-12-20 PT) lands after 2026-12-22 06:40Z daily analytics:snapshot so field-order-studio-import.ts can accept PR #2176 dated read",
       "history": [
         {
           "at": "2026-12-17T11:10Z",
@@ -581873,12 +581873,63 @@
           "at": "2026-12-21T18:01Z",
           "by": "relay",
           "what": "reopened: its start time 2026-12-21T17:05:00Z has come (release-at-time hold)"
+        },
+        {
+          "at": "2026-12-21T19:16Z",
+          "by": "gemini",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-21T19:18Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Started J6269; detail.json is currently through 2026-12-19 (48h window 2026-12-19..20 lands after 22 Dec 06:40Z snapshot)"
+        },
+        {
+          "at": "2026-12-21T19:33Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Collected strict 19-20 Dec PT (89 impr, 3.4% CTR, 17 views, 1.4h, 10:42 / 47.6% AVD; search terms derwent 3, tr 1000 1) + per-day split (19 Dec: 35 impr, 2.9% CTR, 5v; 20 Dec full E1 day: 54 impr, 3.7% CTR, 12v); verified live J6282 person-led title, single E1 60 FEET HIGH maxres sha256 match, and no Test & Compare"
+        },
+        {
+          "at": "2026-12-21T19:35Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Validated studio_read_-wX7mzNM4DY_48h_2026-12-21.json (studioSchema PASS; importer refuses solely on detail.json through 2026-12-19), wrote sanitized studio_summary_19-20.json + EVIDENCE.md, and updated BREAKOUT_TESTS_2026-12.md Test 2 with 48h Studio figures & 19 Dec vs 20 Dec per-day split"
+        },
+        {
+          "at": "2026-12-21T19:36Z",
+          "by": "gemini",
+          "what": "blocked: Waiting for: channels/ww2/05_Analytics/detail.json is currently through 2026-12-19 (taken 2026-12-21T06:40:38Z); -wX7mzNM4DY 48h API window (2026-12-19..2026-12-20 PT) lands after 2026-12-22 06:40Z daily analytics:snapshot so field-order-studio-import.ts can accept PR #2176 dated read"
+        },
+        {
+          "at": "2026-12-21T19:36Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-22T06:55:00Z"
         }
       ],
-      "remaining_action": "Wait until 21 Dec 17:05Z (48h post-launch), then collect and import strict 19-20 Dec Pacific read",
+      "remaining_action": "After 2026-12-22 06:40Z analytics:snapshot populates detail.json through 2026-12-20, run field-order-studio-import.ts for -wX7mzNM4DY 48h (re-reading Studio if stale or 20 Dec audience settled), open import PR, and queue Rule 12 learnings review",
       "due": "2026-12-22T12:00:00Z",
       "kind": "studio",
-      "plain": "Reads Dambusters' 48-hour stranger reach, CTR, search terms and retention after 19 Dec launch"
+      "plain": "Reads Dambusters' 48-hour stranger reach, CTR, search terms and retention after 19 Dec launch",
+      "progress": {
+        "step": 3,
+        "of": 4,
+        "at": "2026-12-21T19:35Z",
+        "by": "gemini",
+        "plan": [
+          "Inspect Studio 19-20 Dec PT & per-day split",
+          "Verify live title, thumbnail E1 & Test-Compare",
+          "Write sanitized evidence & dated JSON",
+          "Push PR, report thread & set API import wait"
+        ],
+        "note": "Validated studio_read_-wX7mzNM4DY_48h_2026-12-21.json (studioSchema PASS; importer refuses solely on detail.json through"
+      },
+      "taskKeys": [
+        "WW2:014"
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "channels/ww2/05_Analytics/detail.json is currently through 2026-12-19 (taken 2026-12-21T06:40:38Z); -wX7mzNM4DY 48h API window (2026-12-19..2026-12-20 PT) lands after 2026-12-22 06:40Z daily analytics:snapshot so field-order-studio-import.ts can accept PR #2176 dated read",
+        "check_at": "2026-12-22T06:55:00Z"
+      }
     },
     {
       "id": "J6270",
@@ -589065,13 +589116,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
+      "status": "done",
+      "by": "gemini",
+      "since": "2026-12-21T19:40Z",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-18T10:43Z",
-      "result": "",
+      "result": "Completed read-only 48h post-swap read for FOH 015 Higgins (FY9D-R2ORPo, strict settled 19-20 Dec 2026 PT in Studio CDP 9222; D1 WOODEN BOAT v=6b250dfe live, no Test & Compare, 0 hand edits): 262 impr / 2.3% CTR overall, 258 stranger impr / 2.33% strangers CTR (Suggested 242 impr / 2.5% CTR / 199 views / 56.3 h / 17:09 / 76.7%, Browse 14 / 0% / 1 view, Search 2 / 0% / 0 terms), 206 views, 57.8 h, 17:04 / 76.3% avg viewed (Since published: 92.5% at 00:30, 72% avg viewed, 91.2% TV watch share; Analytics API lagged through 18 Dec; Data API 250 views; vidIQ US top-50 unknown / 0 cr spent). J6345 <2% title-change trigger did NOT fire (0 live Studio edits). Opened ww2-channel PR #532, archived 10 screenshots on NAS, posted studio thread #7924563075, and queued Chief review/merge job J6580. GBP 0.",
       "history": [
         {
           "at": "2026-12-18T10:43Z",
@@ -589107,15 +589158,60 @@
           "at": "2026-12-21T18:01Z",
           "by": "relay",
           "what": "reopened: its start time 2026-12-21T12:00:00Z has come (release-at-time hold)"
+        },
+        {
+          "at": "2026-12-21T19:40Z",
+          "by": "gemini",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-21T19:40Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-21T19:45Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Studio 9222 verified UCu94mInMFosxu3W0H6jlI6Q; D1 WOODEN BOAT v=6b250dfe live with no Test & Compare and no hand edits; 19-20 Dec PT both settled (0 lag clocks): 262 impr, 2.3% CTR (2.5% Suggested), 206 views, 57.8h, 17:04 / 76.3%."
+        },
+        {
+          "at": "2026-12-21T19:49Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: Collected all Studio 9222 drill-downs (Suggested 242 impr/2.5% CTR/199 views/56.3h/17:09/76.7%; Search 2 impr/0% CTR/0 terms), Reach/Engagement/Audience Since published (92.5% at 0:30, 72% avg viewed, 91.2% TV watch share), Data API (250 views, D1 etag exact match), Analytics API (lagged through 18 Dec), and verified vidIQ MCP unavailable locally (0 cr spent). Strangers CTR 2.33% (6/258) >= 2%: J6345 title-change trigger did NOT fire."
+        },
+        {
+          "at": "2026-12-21T19:53Z",
+          "by": "gemini",
+          "what": "step 5 of 5 done: Opened ww2-channel PR #532 (pr_checks.py PASS), archived 10 privacy-cropped screenshots on NAS, posted studio thread #7924563075, and queued Chief review/merge job J6580."
+        },
+        {
+          "at": "2026-12-21T19:53Z",
+          "by": "gemini",
+          "what": "done: Completed read-only 48h post-swap read for FOH 015 Higgins (FY9D-R2ORPo, strict settled 19-20 Dec 2026 PT in Studio CDP 9222; D1 WOODEN BOAT v=6b250dfe live, no Test & Compare, 0 hand edits): 262 impr / 2.3% CTR overall, 258 stranger impr / 2.33% strangers CTR (Suggested 242 impr / 2.5% CTR / 199 views / 56.3 h / 17:09 / 76.7%, Browse 14 / 0% / 1 view, Search 2 / 0% / 0 terms), 206 views, 57.8 h, 17:04 / 76.3% avg viewed (Since published: 92.5% at 00:30, 72% avg viewed, 91.2% TV watch share; Analytics API lagged through 18 Dec; Data API 250 views; vidIQ US top-50 unknown / 0 cr spent). J6345 <2% title-change trigger did NOT fire (0 live Studio edits). Opened ww2-channel PR #532, archived 10 screenshots on NAS, posted studio thread #7924563075, and queued Chief review/merge job J6580. GBP 0."
         }
       ],
-      "remaining_action": "Wait until Mon 21 Dec 12:00Z (after 19-20 Dec PT complete), then run post-swap read for FY9D-R2ORPo",
+      "remaining_action": "Done: PR #532 opened, studio thread posted, Chief review queued as J6580",
       "due": "2026-12-22T12:00:00Z",
       "kind": "studio",
       "plain": "Reads Higgins Boat stranger impressions, CTR by source, search terms and vidIQ rank after the 18 Dec D1 thumbnail swap",
       "taskKeys": [
         "WW2:015"
-      ]
+      ],
+      "progress": {
+        "step": 5,
+        "of": 5,
+        "at": "2026-12-21T19:53Z",
+        "by": "gemini",
+        "plan": [
+          "Verify Studio settlement & state",
+          "Read Studio CDP 9222 metrics & search terms",
+          "Read Data/Analytics API & vidIQ US rank",
+          "Write dated 19-20 Dec PT report & update status.json PR",
+          "Post studio thread & handoff to Chief if triggered"
+        ],
+        "note": "Opened ww2-channel PR #532 (pr_checks.py PASS), archived 10 privacy-cropped screenshots on NAS, posted studio thread #79"
+      },
+      "done_ref": "ww2-channel PR #532"
     },
     {
       "id": "J6360",
@@ -592907,10 +593003,10 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-21T19:54Z",
+      "eta": "2026-12-21T21:54Z",
       "created_by": "claudecode",
       "created_at": "2026-12-19T08:12Z",
       "result": "",
@@ -592939,11 +593035,43 @@
           "at": "2026-12-21T18:01Z",
           "by": "relay",
           "what": "reopened: its start time 2026-12-21T17:10:00Z has come (release-at-time hold)"
+        },
+        {
+          "at": "2026-12-21T19:54Z",
+          "by": "gemini",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-21T19:55Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-21T19:56Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Checked WW2 rules, J6348/J6485/J5235 conventions, and confirmed FOH Studio tab live on CDP 9222."
         }
       ],
-      "remaining_action": "FOH 006 Mosquito (9YeKm3e2xto): Studio read of 19-20 Dec Pacific after the J6348 thumbnail + description fix (Rule 8 restart)",
+      "remaining_action": "Reading 19-20 Dec Pacific traffic sources, by-day breakdown, audience, Test & Compare, and search terms on FOH Studio CDP 9222",
       "kind": "studio",
-      "plain": "Check whether Mosquito's new thumbnail and description lifted clicks over 19-20 Dec"
+      "plain": "Check whether Mosquito's new thumbnail and description lifted clicks over 19-20 Dec",
+      "progress": {
+        "step": 1,
+        "of": 5,
+        "at": "2026-12-21T19:56Z",
+        "by": "gemini",
+        "plan": [
+          "Check rules & Studio CDP 9222",
+          "Read 19-20 Dec PT traffic & search terms",
+          "Verify & import dated read (PR)",
+          "Update ww2 LEARNINGS.md row 26 (PR)",
+          "Post report & park Chief call"
+        ],
+        "note": "Checked WW2 rules, J6348/J6485/J5235 conventions, and confirmed FOH Studio tab live on CDP 9222."
+      },
+      "taskKeys": [
+        "WW2:006"
+      ]
     },
     {
       "id": "J6403",
@@ -604005,10 +604133,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 180,
-      "status": "claimed",
-      "by": "claudecode",
-      "since": "2026-12-21T18:45Z",
-      "eta": "2026-12-21T21:45Z",
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-20T23:39Z",
       "result": "",
@@ -604022,20 +604150,62 @@
           "at": "2026-12-21T18:45Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-21T18:47Z",
+          "by": "claudecode",
+          "what": "step 1 of 8 done: Step 1 done: NAS liberty_vo_v04.wav SHA-256 2816dc187bdc...a846 matches nas_manifest_v04, 1114.65 s. Provenance table has no Commons titles or URLs, so a read-only title lookup is running (~/_desk/J6538/out/commons_titles_v01.json). Reusing 019 P-38 kit (harvest_archive.py, render_archive_crops.py, build_p38_cut_v01.py)."
+        },
+        {
+          "at": "2026-12-21T18:56Z",
+          "by": "claudecode",
+          "what": "step 1 of 8 done: Step 1 done: NAS liberty_vo_v04.wav SHA-256 2816dc18...a846 matches, 1114.65 s. Step 2 running detached: tmux J6538-titles (Commons title lookup for the 28 active IDs, slowed by cirrussearch-too-busy retries; log ~/_desk/logs/J6538-titles.log, done file J6538-titles.done) chains into tmux J6538-harvest (pick_titles.py then tools/J6538-run.sh: download to /Volumes/MiniWork/scratch/J6538-media, rsync + SHA-256 check to NAS 012 03_Picture; log ~/_desk/logs/J6538-harvest.log, done file J6538-harvest.done). Worktree ~/_desk/J6538/wt, branch claudecode/J6538-liberty-picture (tools commit 1f43aa1, no PR yet). Next run: read the .done files; check ~/_desk/J6538/out/commons_titles_match_v01.json, where weak_first_hit rows (e.g. 8, 9 fsac Palmer colour plates) need a visual/ID check before use; then spares, graphics, picture plan, cut. Never start a second copy while the tmux sessions are alive."
+        },
+        {
+          "at": "2026-12-21T18:57Z",
+          "by": "claudecode",
+          "what": "released: Step 1 done: NAS liberty_vo_v04.wav SHA-256 2816dc18...a846 matches, 1114.65 s. Step 2 running detached: tmux J6538-titles (Commons title lookup for the 28 active IDs, slowed by cirrussearch-too-busy retries; log ~/_desk/logs/J6538-titles.log, done file J6538-titles.done) chains into tmux J6538-harvest (pick_titles.py then tools/J6538-run.sh: download to /Volumes/MiniWork/scratch/J6538-media, rsync + SHA-256 check to NAS 012 03_Picture; log ~/_desk/logs/J6538-harvest.log, done file J6538-harvest.done). Worktree ~/_desk/J6538/wt, branch claudecode/J6538-liberty-picture (tools commit 1f43aa1, no PR yet). Next run: read the .done files; check ~/_desk/J6538/out/commons_titles_match_v01.json, where weak_first_hit rows (e.g. 8, 9 fsac Palmer colour plates) need a visual/ID check before use; then spares, graphics, picture plan, cut. Never start a second copy while the tmux sessions are alive."
+        },
+        {
+          "at": "2026-12-21T19:36Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-21T19:37Z",
+          "by": "codex",
+          "what": "step 1 of 8 done: Resume check: tmux J6538-titles and J6538-harvest alive; neither done file exists. Lookup has reached row 14. Rows 12 NARA 535800 and 13 NARA 535803 return unrelated candidates (cactus/other subjects); never treat first-hit matches as verified assets. Existing process left running; no duplicate started."
+        },
+        {
+          "at": "2026-12-21T19:37Z",
+          "by": "codex",
+          "what": "released: Existing detached work still running: tmux J6538-titles, then J6538-harvest; logs /Users/benjaminoats/_desk/logs/J6538-titles.log and J6538-harvest.log, completion files same stems .done (both absent at check). Do not start duplicates. Worktree /Users/benjaminoats/_desk/J6538/wt branch claudecode/J6538-liberty-picture is clean. Lookup row 14 reached; rows 12/13 NARA 535800/535803 yield unrelated hits, so verify all weak matches against archive IDs before use. Keep 1/8: no new step complete. Next run inspect completion files, title report and verified assets before assembly."
         }
       ],
-      "remaining_action": "Build the Liberty Ships picture and first cut v01 on the passed v04 voice-over, run the house checks, open a ww2 PR and park for QA",
+      "remaining_action": "Wait for the existing archive lookup, then verify source IDs and reject unrelated matches before using photos",
       "due": "2027-01-02T12:00:00Z",
       "kind": "assembly",
       "plain": "Builds the picture for the Liberty Ships film on its finished narration, ready for checking",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-21T18:45Z",
-        "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "step": 1,
+        "of": 8,
+        "at": "2026-12-21T19:37Z",
+        "by": "codex",
+        "plan": [
+          "Verify v04 master hash",
+          "Harvest + verify 28 archive photos",
+          "Add rule-5 spares to reach 2/3 archive",
+          "Code-drawn maps and diagrams",
+          "Timed picture plan + rule-1 checks",
+          "Render cut v01 with music bed + captions",
+          "Three thumbnail options",
+          "House checks, NAS copy, ww2 PR, park for QA"
+        ],
+        "note": "Resume check: tmux J6538-titles and J6538-harvest alive; neither done file exists. Lookup has reached row 14. Rows 12 NA"
+      },
+      "taskKeys": [
+        "WW2:012"
+      ]
     },
     {
       "id": "J6539",
@@ -604091,24 +604261,77 @@
       "stage": "picture",
       "after": "",
       "eta_min": 150,
-      "status": "open",
-      "by": "",
-      "since": "",
+      "status": "blocked",
+      "by": "macbook-2",
+      "since": "2026-12-21T18:54Z",
       "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-20T23:39Z",
-      "result": "",
+      "result": "Retry during 01:00-06:00 London bulk NAS transfer window; 39 scheduled archive photos plus spares. No media changes or PR. Both checkouts on main.",
       "history": [
         {
           "at": "2026-12-20T23:39Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-21T18:50Z",
+          "by": "macbook-2",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-21T18:51Z",
+          "by": "macbook-2",
+          "what": "released"
+        },
+        {
+          "at": "2026-12-21T18:51Z",
+          "by": "macbook-2",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-21T18:52Z",
+          "by": "macbook-2",
+          "what": "released"
+        },
+        {
+          "at": "2026-12-21T18:53Z",
+          "by": "macbook-2",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-21T18:53Z",
+          "by": "macbook-2",
+          "what": "released"
+        },
+        {
+          "at": "2026-12-21T18:54Z",
+          "by": "macbook-2",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-21T18:55Z",
+          "by": "macbook-2",
+          "what": "blocked: Retry during 01:00-06:00 London bulk NAS transfer window; 39 scheduled archive photos plus spares. No media changes or PR. Both checkouts on main."
         }
       ],
       "remaining_action": "Gather Yamato's rule-5 archive and code diagrams for the locked v06 picture plan and build three thumbnail options; open a ww2 PR",
       "due": "2027-01-04T12:00:00Z",
       "kind": "assembly",
-      "plain": "Gathers the archive photos and diagrams for the Yamato film and makes three thumbnail options"
+      "plain": "Gathers the archive photos and diagrams for the Yamato film and makes three thumbnail options",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-21T18:50Z",
+        "by": "macbook-2",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "input",
+        "condition": "Retry during 01:00-06:00 London bulk NAS transfer window; 39 scheduled archive photos plus spares. No media changes or PR. Both checkouts on main.",
+        "check_at": "2026-12-22T00:55:19+00:00"
+      }
     },
     {
       "id": "J6541",
@@ -604121,13 +604344,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-21T18:42Z",
-      "eta": "2026-12-21T19:42Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-20T23:39Z",
-      "result": "",
+      "result": "publish via Claude Code: /private/tmp/J6541-ww2 codex/J6541-yamato-vo",
       "history": [
         {
           "at": "2026-12-20T23:39Z",
@@ -604148,27 +604371,52 @@
           "at": "2026-12-21T18:44Z",
           "by": "codex",
           "what": "step 1 of 3 done: Locked hash and 1269 words verified; live balance 52233 covers 7891 characters plus 10000 reserve. Dry-run passes; FOH natural preset stability 0.5 speed 0.98."
+        },
+        {
+          "at": "2026-12-21T18:49Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: One take recorded: 609.58s, -19.7 LUFS, Scribe 94.84% REVIEW. NAS master hashes verified; 10-file WW2 evidence branch passes privacy/record checks. Publication and independent review handoff remain."
+        },
+        {
+          "at": "2026-12-21T18:50Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: Delivery work complete: one 609.58s take, Scribe REVIEW 94.84%, healthy levels, decode clean, NAS master/receipt hashes match. WW2 evidence 3ba4a1c; ledger df45b7b72a. Privacy-reviewed publication J6573 and independent listening queued; no VO PASS."
+        },
+        {
+          "at": "2026-12-21T18:50Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /private/tmp/J6541-ww2 codex/J6541-yamato-vo"
+        },
+        {
+          "at": "2026-12-21T19:53Z",
+          "by": "codex",
+          "what": "remaining action: Await publication and independent listening in J6574: Codex lacks audio input and produced this take; Scribe remains REVIEW. Chief VO decision follows."
         }
       ],
-      "remaining_action": "Record Yamato once in Ben’s voice, then run Scribe and audio measurements",
+      "remaining_action": "Await publication and independent listening in J6574: Codex lacks audio input and produced this take; Scribe remains REVIEW. Chief VO decision follows.",
       "due": "2027-01-02T12:00:00Z",
       "kind": "vo",
       "plain": "Records the Yamato film's narration in Ben's voice once there is voice credit for it",
       "progress": {
-        "step": 1,
+        "step": 3,
         "of": 3,
-        "at": "2026-12-21T18:44Z",
+        "at": "2026-12-21T18:50Z",
         "by": "codex",
         "plan": [
           "Check locked script and live voice credit",
           "Record and verify narration",
           "Publish evidence for independent review"
         ],
-        "note": "Locked hash and 1269 words verified; live balance 52233 covers 7891 characters plus 10000 reserve. Dry-run passes; FOH n"
+        "note": "Delivery work complete: one 609.58s take, Scribe REVIEW 94.84%, healthy levels, decode clean, NAS master/receipt hashes "
       },
       "taskKeys": [
         "WW2:022"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /private/tmp/J6541-ww2 codex/J6541-yamato-vo",
+        "check_at": "2026-12-22T00:50:43+00:00"
+      }
     },
     {
       "id": "J6542",
@@ -604362,12 +604610,62 @@
           "at": "2026-12-21T00:09Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-21T18:55Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-21T18:56Z",
+          "by": "codex",
+          "what": "step 0 of 4 done: Inspected current provenance ledger: most candidates are UK IWM/TNA; HU 59574 and HU 59572 remain unverified. Job explicitly limits harvest to US federal PD. Full replacement harvest, diagrams and thumbnails exceeds this run window; no media changed."
+        },
+        {
+          "at": "2026-12-21T18:56Z",
+          "by": "codex",
+          "what": "released: Clean stopping point after initial ledger inspection. Full US-federal-only replacement harvest, verification, code diagrams and three thumbnail designs exceeds approximately 20 minutes; released per unattended-run instruction. No render started, media changed, spend, protected approval or publication. Next worker must not treat UK entries or unverified HU candidates as approved under this job brief."
+        },
+        {
+          "at": "2026-12-21T19:42Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-21T19:42Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-21T19:43Z",
+          "by": "codex",
+          "what": "step 0 of 3 done: Intake checkpoint committed at 1d51df0 in /private/tmp/J6544-archive on codex/J6544-archive. UK entries excluded by US-only brief; US candidates still unverified. No harvest or render started."
+        },
+        {
+          "at": "2026-12-21T19:43Z",
+          "by": "codex",
+          "what": "released: Clean checkpoint: /private/tmp/J6544-archive branch codex/J6544-archive commit 1d51df0. Continue original-source verification and harvest; no downloads, diagrams, thumbnails or PR yet. No background process running. GBP 0."
         }
       ],
-      "remaining_action": "Gather and verify Ghost Army's rule-5 archive and build three thumbnail options; open a ww2 PR",
+      "remaining_action": "Verify and download US federal Ghost Army photographs, then build maps and thumbnails",
       "due": "2027-01-06T12:00:00Z",
       "kind": "assembly",
-      "plain": "Gathers the archive photos for the Ghost Army film and makes three thumbnail options"
+      "plain": "Gathers the archive photos for the Ghost Army film and makes three thumbnail options",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-21T19:43Z",
+        "by": "codex",
+        "plan": [
+          "Verify archive pool",
+          "Build maps and thumbnails",
+          "Review and open pull request"
+        ],
+        "note": "Intake checkpoint committed at 1d51df0 in /private/tmp/J6544-archive on codex/J6544-archive. UK entries excluded by US-o"
+      },
+      "taskKeys": [
+        "WW2:013"
+      ]
     },
     {
       "id": "J6545",
@@ -604397,12 +604695,61 @@
           "at": "2026-12-21T00:43Z",
           "by": "claude",
           "what": "Chief lock recorded: ww2 013 01_Script/CHIEF_LOCK_v03.md (NARRATION_v03 f939d766...). Voice after Yamato's (J6541)."
+        },
+        {
+          "at": "2026-12-21T18:52Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-21T18:53Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-21T18:54Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Locked SHA-256 and 2359 words verified; live balance 48576 covers 15372 spoken characters plus 10000 reserve. Four API chunks preserve every word; natural preset matches Yamato. Detached single take started."
+        },
+        {
+          "at": "2026-12-21T18:54Z",
+          "by": "codex",
+          "what": "released: Single take RUNNING detached in tmux J6545-vo; do not start another. Log /Users/benjaminoats/_desk/logs/J6545-vo.log; completion exit code /Users/benjaminoats/_desk/logs/J6545-vo.done (absent means still running). Worktree /private/tmp/J6545-ww2 branch codex/J6545-ghost-vo. Next: inspect completion, Scribe/TAKE and ledger; hash-copy NAS, commit evidence, PR and independent listening review. Preflight balance 48576, reserve 10000; locked script and unchanged spoken text verified."
+        },
+        {
+          "at": "2026-12-21T19:38Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-21T19:39Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-21T19:40Z",
+          "by": "codex",
+          "what": "released: Recovered existing take in /private/tmp/J6545-ww2 on codex/J6545-ghost-vo: ghost_army_vo_v01, 1165.14 seconds, natural preset, automated PASS. No generation this run. Existing untracked evidence preserved. Next verify locked-text equivalence, NAS hashes and ledger, commit evidence and arrange independent listening. No listening or Chief VO PASS claimed."
         }
       ],
-      "remaining_action": "Once the Chief has locked v03, record Ghost Army's narration when credit covers it plus the reserve, Scribe-check it and park for listening review",
+      "remaining_action": "Checking the locked Ghost Army narration and available voice credits",
       "due": "2027-01-04T12:00:00Z",
       "kind": "vo",
-      "plain": "Records the Ghost Army film's narration in Ben's voice once its script is locked and there is credit"
+      "plain": "Records the Ghost Army film's narration in Ben's voice once its script is locked and there is credit",
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-21T19:39Z",
+        "by": "codex",
+        "plan": [
+          "Verify locked script and credits",
+          "Generate and verify narration",
+          "Record take and request listening review"
+        ]
+      },
+      "taskKeys": [
+        "WW2:013"
+      ]
     },
     {
       "id": "J6546",
@@ -604481,13 +604828,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-21T18:12Z",
+      "status": "done",
+      "by": "claudecode",
+      "since": "2026-12-21T19:38Z",
       "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-21T06:41Z",
-      "result": "parked for Chief: review and merge PR #2175 (commit 6f22e70338, Field Order History 2026-12-21 channel totals: 3 subscribers, 189.0 watch hours at 2026-12-21T18:14:33Z)",
+      "result": "Delegated Chief (J4146 from codex) PASS and merged PR #2175 as 41c5a263e1: FOH Studio Lifetime read 2026-12-21T18:14:33Z = 3 subscribers, 189.0 watch hours (screenshot + DOM verified channel UCu94mInMFosxu3W0H6jlI6Q, Lifetime selected). Data-only, privacy scan 0, Rules check green. No follow-up; next daily read comes from J3006.",
       "history": [
         {
           "at": "2026-12-21T06:41Z",
@@ -604528,25 +604875,42 @@
           "at": "2026-12-21T18:17Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: review and merge PR #2175 (commit 6f22e70338, Field Order History 2026-12-21 channel totals: 3 subscribers, 189.0 watch hours at 2026-12-21T18:14:33Z)"
+        },
+        {
+          "at": "2026-12-21T19:22Z",
+          "by": "refill",
+          "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-21T19:38Z",
+          "by": "claudecode",
+          "what": "reopened"
+        },
+        {
+          "at": "2026-12-21T19:38Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-21T19:38Z",
+          "by": "claudecode",
+          "what": "done: Delegated Chief (J4146 from codex) PASS and merged PR #2175 as 41c5a263e1: FOH Studio Lifetime read 2026-12-21T18:14:33Z = 3 subscribers, 189.0 watch hours (screenshot + DOM verified channel UCu94mInMFosxu3W0H6jlI6Q, Lifetime selected). Data-only, privacy scan 0, Rules check green. No follow-up; next daily read comes from J3006."
         }
       ],
       "remaining_action": "Parked for Chief review and merge of PR #2175",
       "due": "2026-12-21T06:41:03Z",
       "kind": "studio",
       "plain": "Read Field Order History’s subscribers and watch hours so the board stays current",
+      "escalated_at": "2026-12-21T19:22Z",
       "progress": {
-        "step": 4,
-        "of": 4,
-        "at": "2026-12-21T18:17Z",
-        "by": "gemini",
-        "plan": [
-          "Read Studio Lifetime totals",
-          "Import via field-order-studio-import.ts",
-          "Commit and push from clean worktree",
-          "Report totals and finish job"
-        ],
-        "note": "Posted thread report; parking J6547 for Chief review and merge of PR #2175"
-      }
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-21T19:38Z",
+        "by": "claudecode",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "done_ref": "41c5a263e1"
     },
     {
       "id": "J6548",
@@ -604559,8 +604923,8 @@
       "stage": "picture",
       "after": "",
       "eta_min": 150,
-      "status": "blocked",
-      "by": "macbook-2",
+      "status": "cancelled",
+      "by": "",
       "since": "2026-12-21T14:50Z",
       "eta": "",
       "created_by": "claude",
@@ -604621,6 +604985,11 @@
           "at": "2026-12-21T18:00Z",
           "by": "refill",
           "what": "escalated to Chief: parked 3 h"
+        },
+        {
+          "at": "2026-12-21T19:05Z",
+          "by": "gemini",
+          "what": "cancelled: Chief review (gemini, delegated J4146): split into 5 bounded <=25-min jobs: J6575 (confirm thumb B 26-G-2398 + 2 Normandy close-crop alternatives), J6576 (coast/beach code maps), J6577 (21 active US Federal PD stills + spares), J6578 (20 active UK Crown IWM stills + 6 <1280px resolutions + spares, after J6577), J6579 (map verified pool + J6576 maps to 119 v06 beats for >=2/3 archive screen time & open ww2 PR, after J6578). No deliverable completed in J6548; title stays provisional (J6211); cut waits for J6549 VO. GBP 0."
         }
       ],
       "remaining_action": "Inspect locked narration and existing pool before archive harvest",
@@ -604746,7 +605115,7 @@
       "title": "WW2 015 Higgins Boat: arm a 3-way thumbnail Test & Compare (FY9D-R2ORPo)",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Chief (claude, 21 Dec; Ben: \"Can we start the thumbnail tests now\"). After J6550 (the two new options) is merged, and only once J6359 is done. On the FOH Studio browser (one tab), Lesson 8 first: reload Higgins Boat's Studio page and record what is live (title, thumbnail, description, any test). Then arm a thumbnail-only Test & Compare with three arms: A = the live Omaha Beach photo (26-G-2343), B and C = the two new options. Never touch the title, privacy or schedule. Read back after a hard reload and through the Data API, record it with `python3 scripts/thumb_ledger.py add ... --a-maker house --b-maker codex` and `start`, update the description's 'Thumbnail:' credit line to name all three photos (J6535 then has nothing left to do for this film), post the state change on the thread (lesson 6 style), and close.  The public video is never played. GBP 0.",
+      "body": "Chief (claude, 21 Dec; Ben: \"Can we start the thumbnail tests now\"). After J6550 (the two new options) is merged, and only once J6359 is done. On the FOH Studio browser (one tab), Lesson 8 first: reload Higgins Boat's Studio page and record what is live (title, thumbnail, description, any test). Then arm a thumbnail-only Test & Compare with three arms: A = the live Omaha Beach photo (26-G-2343), B and C = the two new options. Never touch the title, privacy or schedule. Read back after a hard reload and through the Data API, record it with `python3 scripts/thumb_ledger.py add ... --a-maker house --b-maker codex` and `start`, update the description's 'Thumbnail:' credit line to name all three photos (J6535 then has nothing left to do for this film), post the state change on the thread (lesson 6 style), and close.  The public video is never played. GBP 0.\n\nChief (claude, 21 Dec 19:50Z): options D and E reviewed KEEP (ww2 015 08_Thumbs/J6550/REVIEW.md); records landed on ww2 main as 83c7cc6, without the images (no media in git). First copy ww2_015_thumb_D_lcvp_at_speed_v01.jpg and ww2_015_thumb_E_plywood_hull_v01.jpg from the Mini's J6550 build output (or branch codex/j6550-higgins-thumbnails) to the NAS film folder 08_Thumbs/J6550/ and check them against THUMBNAIL_RECIPES_v01.json hashes. J6359 (Higgins post-swap read) must be done before arming. Before arming, look at each option at 168 px (thumb_preview.py): one machine, 0-3 words on a solid dark band, real archive photo, and no swastika or other Nazi insignia anywhere (rule 13). If an option fails, arm a 2-way test with the live thumbnail and the passing option, and say why on the thread.",
       "ref": "",
       "film": "015",
       "stage": "upload",
@@ -604764,6 +605133,11 @@
           "at": "2026-12-21T16:27Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-21T19:44Z",
+          "by": "claude",
+          "what": "options merged; pre-arming check added"
         }
       ],
       "remaining_action": "Arm a 3-way thumbnail Test & Compare on Higgins Boat (FY9D-R2ORPo) with the live thumbnail and the two new options; read back and record it",
@@ -604852,7 +605226,7 @@
       "title": "WW2 018 Stuka: arm a 3-way thumbnail Test & Compare (YR4Hbvg5-iw)",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Chief (claude, 21 Dec; Ben: \"Can we start the thumbnail tests now\"). After J6552 (the two new options) is merged, and only once J5227 is done. On the FOH Studio browser (one tab), Lesson 8 first: reload Stuka's Studio page and record what is live (title, thumbnail, description, any test). Then arm a thumbnail-only Test & Compare with three arms: A = the live captured Ju 87G at Pilsen (NARA 205002000), B and C = the two new options. Never touch the title, privacy or schedule. Read back after a hard reload and through the Data API, record it with `python3 scripts/thumb_ledger.py add ... --a-maker house --b-maker codex` and `start`, update the description's 'Thumbnail:' credit line to name all three photos (J6535 then has nothing left to do for this film), post the state change on the thread (lesson 6 style), and close. Stuka is breakout Test 1's curiosity-title film: arm only after J5227 has read its 7-day window. The public video is never played. GBP 0.",
+      "body": "Chief (claude, 21 Dec; Ben: \"Can we start the thumbnail tests now\"). After J6552 (the two new options) is merged, and only once J5227 is done. On the FOH Studio browser (one tab), Lesson 8 first: reload Stuka's Studio page and record what is live (title, thumbnail, description, any test). Then arm a thumbnail-only Test & Compare with three arms: A = the live captured Ju 87G at Pilsen (NARA 205002000), B and C = the two new options. Never touch the title, privacy or schedule. Read back after a hard reload and through the Data API, record it with `python3 scripts/thumb_ledger.py add ... --a-maker house --b-maker codex` and `start`, update the description's 'Thumbnail:' credit line to name all three photos (J6535 then has nothing left to do for this film), post the state change on the thread (lesson 6 style), and close. Stuka is breakout Test 1's curiosity-title film: arm only after J5227 has read its 7-day window. The public video is never played. GBP 0.\n\nChief (claude, 21 Dec 19:50Z): ww2 PR #529 (options B PILOT BLACKOUT, C AUTO PULL-OUT) merged. Still wait for J5227 (Stuka 7-day read). Stuka photos often show swastikas on the tail: check both options for rule 13 before arming. Before arming, look at each option at 168 px (thumb_preview.py): one machine, 0-3 words on a solid dark band, real archive photo, and no swastika or other Nazi insignia anywhere (rule 13). If an option fails, arm a 2-way test with the live thumbnail and the passing option, and say why on the thread.",
       "ref": "",
       "film": "018",
       "stage": "upload",
@@ -604895,9 +605269,19 @@
           "at": "2026-12-21T18:43Z",
           "by": "relay",
           "what": "condition verification queued: J6572"
+        },
+        {
+          "at": "2026-12-21T18:46Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-12-22T18:00:00Z"
+        },
+        {
+          "at": "2026-12-21T19:44Z",
+          "by": "claude",
+          "what": "options merged; pre-arming check added"
         }
       ],
-      "remaining_action": "After WW2 PR #529 is merged and J5227 is done, reload Stuka (YR4Hbvg5-iw) in FOH Studio (Lesson 8), arm 3-way thumbnail Test & Compare (A live Pilsen + B PILOT BLACKOUT + C AUTO PULL-OUT), update Thumbnail credit line, read back, record in thumb_ledger.py and post thread",
+      "remaining_action": "After WW2 PR #529 is reviewed/PASSed/merged by Chief and J5227 (7-day read for 15-21 Dec Pacific) is done, reload Stuka (YR4Hbvg5-iw) in FOH Studio (Lesson 8), arm 3-way thumbnail Test & Compare (A live Pilsen + B PILOT BLACKOUT + C AUTO PULL-OUT), update Thumbnail credit line, read back, record in thumb_ledger.py and post thread",
       "due": "2026-12-24T12:00:00Z",
       "kind": "studio",
       "plain": "Starts a three-thumbnail test on the Stuka film in YouTube Studio",
@@ -604917,10 +605301,12 @@
         "WW2:018"
       ],
       "hold": {
-        "type": "dependency",
-        "condition": "WW2 PR #529 (J6552 two Stuka thumbnail options) reviewed, PASSed, and merged by Chief, AND J5227 (FOH 018 Stuka 7-day read for 15-21 Dec Pacific, on date hold until 2026-12-22T17:10:00Z) done so breakout Test 1's 7-day window stays clean",
-        "check_at": "2026-12-21T19:43:06+00:00",
-        "recheck_task": "J6572"
+        "type": "input",
+        "condition": "NOT MET at 2026-12-21T18:45Z (J6572, macbook-2): (1) WW2 PR #529 (J6552 two Stuka thumbnail options, head 6daedeb, CI check SUCCESS) is still OPEN with 0 reviews/comments and unmerged (ww2 origin/main f4dcc95 lacks J6552_HANDOFF.md/J6552_RECIPES.json; no separate Chief review/merge job queued yet; Codex handoff marks options as worker recommendations awaiting independent Chief PASS); (2) J5227 (FOH 018 Stuka YR4Hbvg5-iw 7-day read for 15-21 Dec Pacific) is still blocked on date hold (auto-release 2026-12-22T17:10:00Z) because the 15-21 Dec Pacific window is still open (10:45 PST 21 Dec) and channels/ww2/05_Analytics/studio_read.json has only the 48h window (15-16 Dec), no 7d window. Reopen J6553 only after Chief reviews/PASSes/merges WW2 PR #529 AND J5227 completes so breakout Test 1's 7-day window stays clean.",
+        "check_at": "2026-12-22T18:00:00Z",
+        "last_recheck": "J6572",
+        "checked_at": "2026-12-21T18:46:14+00:00",
+        "checked_by": "macbook-2"
       }
     },
     {
@@ -605009,7 +605395,7 @@
       "title": "WW2 006 Mosquito: arm a 3-way thumbnail Test & Compare (9YeKm3e2xto)",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Chief (claude, 21 Dec; Ben: \"Can we start the thumbnail tests now\"). After J6554 (the two new options) is merged, and only once J6402 is done. On the FOH Studio browser (one tab), Lesson 8 first: reload Mosquito's Studio page and record what is live (title, thumbnail, description, any test). Then arm a thumbnail-only Test & Compare with three arms: A = the live TR 930 photo (J6348 swap), B and C = the two new options. Never touch the title, privacy or schedule. Read back after a hard reload and through the Data API, record it with `python3 scripts/thumb_ledger.py add ... --a-maker house --b-maker codex` and `start`, update the description's 'Thumbnail:' credit line to name all three photos (J6535 then has nothing left to do for this film), post the state change on the thread (lesson 6 style), and close.  The public video is never played. GBP 0.",
+      "body": "Chief (claude, 21 Dec; Ben: \"Can we start the thumbnail tests now\"). After J6554 (the two new options) is merged, and only once J6402 is done. On the FOH Studio browser (one tab), Lesson 8 first: reload Mosquito's Studio page and record what is live (title, thumbnail, description, any test). Then arm a thumbnail-only Test & Compare with three arms: A = the live TR 930 photo (J6348 swap), B and C = the two new options. Never touch the title, privacy or schedule. Read back after a hard reload and through the Data API, record it with `python3 scripts/thumb_ledger.py add ... --a-maker house --b-maker codex` and `start`, update the description's 'Thumbnail:' credit line to name all three photos (J6535 then has nothing left to do for this film), post the state change on the thread (lesson 6 style), and close.  The public video is never played. GBP 0.\n\nChief (claude, 21 Dec 19:50Z): ww2 PR #528 (options D, E) merged; images on the film NAS 08_Thumbs/J6554. J6402 (Mosquito post-swap read) must be done before arming. Before arming, look at each option at 168 px (thumb_preview.py): one machine, 0-3 words on a solid dark band, real archive photo, and no swastika or other Nazi insignia anywhere (rule 13). If an option fails, arm a 2-way test with the live thumbnail and the passing option, and say why on the thread.",
       "ref": "",
       "film": "006",
       "stage": "upload",
@@ -605027,6 +605413,11 @@
           "at": "2026-12-21T16:27Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-21T19:44Z",
+          "by": "claude",
+          "what": "options merged; pre-arming check added"
         }
       ],
       "remaining_action": "Arm a 3-way thumbnail Test & Compare on Mosquito (9YeKm3e2xto) with the live thumbnail and the two new options; read back and record it",
@@ -605115,7 +605506,7 @@
       "title": "WW2 001 Mulberry Harbours: arm a 3-way thumbnail Test & Compare (ek9F61FVYqY)",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Chief (claude, 21 Dec; Ben: \"Can we start the thumbnail tests now\"). After J6556 (the two new options) is merged. On the FOH Studio browser (one tab), Lesson 8 first: reload Mulberry Harbours's Studio page and record what is live (title, thumbnail, description, any test). Mulberry has had a 3-arm Test & Compare running since 22 Nov with no watch-time shares (3 views): it is stalled under Ben's 30 Nov exception. First read and record that test's state and save a screenshot of its report, then end it, then arm the new test. Never end a test that is still collecting shares. Then arm a thumbnail-only Test & Compare with three arms: A = the live thumbnail, B and C = the two new options. Never touch the title, privacy or schedule. Read back after a hard reload and through the Data API, record it with `python3 scripts/thumb_ledger.py add ... --a-maker house --b-maker codex` and `start`, update the description's 'Thumbnail:' credit line to name all three photos (J6535 then has nothing left to do for this film), post the state change on the thread (lesson 6 style), and close.  The public video is never played. GBP 0.",
+      "body": "Chief (claude, 21 Dec; Ben: \"Can we start the thumbnail tests now\"). After J6556 (the two new options) is merged. On the FOH Studio browser (one tab), Lesson 8 first: reload Mulberry Harbours's Studio page and record what is live (title, thumbnail, description, any test). Mulberry has had a 3-arm Test & Compare running since 22 Nov with no watch-time shares (3 views): it is stalled under Ben's 30 Nov exception. First read and record that test's state and save a screenshot of its report, then end it, then arm the new test. Never end a test that is still collecting shares. Then arm a thumbnail-only Test & Compare with three arms: A = the live thumbnail, B and C = the two new options. Never touch the title, privacy or schedule. Read back after a hard reload and through the Data API, record it with `python3 scripts/thumb_ledger.py add ... --a-maker house --b-maker codex` and `start`, update the description's 'Thumbnail:' credit line to name all three photos (J6535 then has nothing left to do for this film), post the state change on the thread (lesson 6 style), and close.  The public video is never played. GBP 0.\n\nChief (claude, 21 Dec 19:50Z): ww2 PR #525 (options F, G) merged; images on the film NAS 08_Thumbs/J6556. Before arming, look at each option at 168 px (thumb_preview.py): one machine, 0-3 words on a solid dark band, real archive photo, and no swastika or other Nazi insignia anywhere (rule 13). If an option fails, arm a 2-way test with the live thumbnail and the passing option, and say why on the thread.",
       "ref": "",
       "film": "001",
       "stage": "upload",
@@ -605133,6 +605524,11 @@
           "at": "2026-12-21T16:27Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-21T19:44Z",
+          "by": "claude",
+          "what": "options merged; pre-arming check added"
         }
       ],
       "remaining_action": "Arm a 3-way thumbnail Test & Compare on Mulberry Harbours (ek9F61FVYqY) with the live thumbnail and the two new options; read back and record it",
@@ -605929,25 +606325,76 @@
       "stage": "",
       "after": "",
       "eta_min": 20,
-      "status": "open",
-      "by": "",
-      "since": "",
+      "status": "done",
+      "by": "gemini",
+      "since": "2026-12-21T19:10Z",
       "eta": "",
       "created_by": "refill",
       "created_at": "2026-12-21T18:03Z",
-      "result": "",
+      "result": "\"Is Titan Just a Dry Desert?\" (yDwDH-MV2wc) · Orbit With Ben · Short · went live Mon 21 Dec 11:30 London\nAt 6 h: views 1075 · Studio rank 3 of 10 · shown in feed about 3328 (from 1035 feed views) · stayed to watch 31.1% · average viewed 61.7%\nUsual for this channel: stayed to watch 34.9%, average viewed 72.7%\n\nVerdict: AHEAD\n  - 1075 views at 6 h; the last 10 checked at the same age had 482 (median).\n  - 1075 views at 6 h; Studio says the usual for us at this age is 710.\n  - Studio ranks it 3 of 10 against our latest videos at the same age.\n\nWhat is different about this one\n  - \"Titan\" was in the title of 4 earlier Shorts: they had 436 views by the next morning (median), against 266 for all Shorts.\n\nDo now\n  - Nothing to fix.\n\nCarry forward\n  - A strong start is a lesson too: note what is different about this one.",
       "history": [
         {
           "at": "2026-12-21T18:03Z",
           "by": "refill",
           "what": "added"
+        },
+        {
+          "at": "2026-12-21T19:10Z",
+          "by": "gemini",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-21T19:11Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J6568 for OWB:032 Short yDwDH-MV2wc; starting read-only Studio CDP 9223 inspection."
+        },
+        {
+          "at": "2026-12-21T19:13Z",
+          "by": "gemini",
+          "what": "step 1 of 4 done: Step 1 complete: yDwDH-MV2wc is Public under Shorts tab, Restrictions empty, HD finished, not Made for Kids, Related video T3cBBss1F60 and description byte-identical to PACKAGE_MANIFEST.json (0 faults)."
+        },
+        {
+          "at": "2026-12-21T19:14Z",
+          "by": "gemini",
+          "what": "step 2 of 4 done: Step 2 complete: Analytics Since published (at 7h 41m) read via CDP 9223 — 1,075 views (365 more than usual 310-710 -> typical 710), rank 3/10, Shorts feed 1,035 (96.3%), 31.1% stayed to watch, 61.7% avg viewed (0:16 AVD, 350 engaged views), 6 likes, +1 sub."
+        },
+        {
+          "at": "2026-12-21T19:15Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Step 3 complete: recorded 05_Analytics/owb/launch/yDwDH-MV2wc.json (commit 622df1c3f6); launch_check judge verdict is AHEAD with 0 faults."
+        },
+        {
+          "at": "2026-12-21T19:15Z",
+          "by": "gemini",
+          "what": "step 4 of 4 done: Step 4 complete: Verdict AHEAD, 0 faults; closing J6568 as done and posting OWB thread report."
+        },
+        {
+          "at": "2026-12-21T19:15Z",
+          "by": "gemini",
+          "what": "done: \"Is Titan Just a Dry Desert?\" (yDwDH-MV2wc) · Orbit With Ben · Short · went live Mon 21 Dec 11:30 London\nAt 6 h: views 1075 · Studio rank 3 of 10 · shown in feed about 3328 (from 1035 feed views) · stayed to watch 31.1% · average viewed 61.7%\nUsual for this channel: stayed to watch 34.9%, average viewed 72.7%\n\nVerdict: AHEAD\n  - 1075 views at 6 h; the last 10 checked at the same age had 482 (median).\n  - 1075 views at 6 h; Studio says the usual for us at this age is 710.\n  - Studio ranks it 3 of 10 against our latest videos at the same age.\n\nWhat is different about this one\n  - \"Titan\" was in the title of 4 earlier Shorts: they had 436 views by the next morning (median), against 266 for all Shorts.\n\nDo now\n  - Nothing to fix.\n\nCarry forward\n  - A strong start is a lesson too: note what is different about this one."
         }
       ],
-      "remaining_action": "Read the Short's Studio numbers 6 h after it went live, record them and give the verdict",
+      "remaining_action": "Done",
       "due": "2026-12-21T20:03:00Z",
       "kind": "studio",
       "launch": "yDwDH-MV2wc@6",
-      "plain": "Check how \"Is Titan Just a Dry Desert?\" is doing 6 hours after it went live"
+      "plain": "Check how \"Is Titan Just a Dry Desert?\" is doing 6 hours after it went live",
+      "progress": {
+        "step": 4,
+        "of": 4,
+        "at": "2026-12-21T19:15Z",
+        "by": "gemini",
+        "plan": [
+          "Read upload package and check Studio Content",
+          "Read Studio Analytics 6h metrics",
+          "Record check and run launch_check judge",
+          "Close or park for Chief and report"
+        ],
+        "note": "Step 4 complete: Verdict AHEAD, 0 faults; closing J6568 as done and posting OWB thread report."
+      },
+      "taskKeys": [
+        "OWB:032"
+      ]
     },
     {
       "id": "J6569",
@@ -606071,13 +606518,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "macbook-2",
       "since": "2026-12-21T18:43Z",
-      "eta": "2026-12-21T20:43Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-21T18:43Z",
-      "result": "",
+      "result": "NOT MET (verified 2026-12-21T18:45Z): J6553 kept blocked and wait updated via jobs.py wait --type input --recheck J6572 (commit 58373ee2cb, next check 2026-12-22T18:00:00Z, hold_due=False). (1) WW2 PR #529 (J6552 two Stuka thumbnail options, head 6daedeb, CI check SUCCESS) is still OPEN with 0 reviews/comments and unmerged (ww2 origin/main f4dcc95 lacks J6552_HANDOFF.md/J6552_RECIPES.json; no separate Chief review/merge job queued yet); (2) J5227 (FOH 018 Stuka YR4Hbvg5-iw 7-day read, 15-21 Dec Pacific) is still blocked on date hold (auto-release 2026-12-22T17:10:00Z; window still open at 10:45 PST 21 Dec; channels/ww2/05_Analytics/studio_read.json has only 48h window, no 7d window). Original approvals (Ben watch OK J5077; Ben 21 Dec thumbnail-test OK relayed by Claude) remain valid. GBP 0, no upload, Studio edit, or schedule change.",
       "history": [
         {
           "at": "2026-12-21T18:43Z",
@@ -606103,9 +606550,24 @@
           "at": "2026-12-21T18:45Z",
           "by": "macbook-2",
           "what": "step 2 of 4 done"
+        },
+        {
+          "at": "2026-12-21T18:45Z",
+          "by": "macbook-2",
+          "what": "step 3 of 4 done"
+        },
+        {
+          "at": "2026-12-21T18:46Z",
+          "by": "macbook-2",
+          "what": "step 4 of 4 done"
+        },
+        {
+          "at": "2026-12-21T18:46Z",
+          "by": "macbook-2",
+          "what": "done: NOT MET (verified 2026-12-21T18:45Z): J6553 kept blocked and wait updated via jobs.py wait --type input --recheck J6572 (commit 58373ee2cb, next check 2026-12-22T18:00:00Z, hold_due=False). (1) WW2 PR #529 (J6552 two Stuka thumbnail options, head 6daedeb, CI check SUCCESS) is still OPEN with 0 reviews/comments and unmerged (ww2 origin/main f4dcc95 lacks J6552_HANDOFF.md/J6552_RECIPES.json; no separate Chief review/merge job queued yet); (2) J5227 (FOH 018 Stuka YR4Hbvg5-iw 7-day read, 15-21 Dec Pacific) is still blocked on date hold (auto-release 2026-12-22T17:10:00Z; window still open at 10:45 PST 21 Dec; channels/ww2/05_Analytics/studio_read.json has only 48h window, no 7d window). Original approvals (Ben watch OK J5077; Ben 21 Dec thumbnail-test OK relayed by Claude) remain valid. GBP 0, no upload, Studio edit, or schedule change."
         }
       ],
-      "remaining_action": "Verifying WW2 PR #529 review/merge status, J5227 completion status, and approval/gate history",
+      "remaining_action": "Closing J6572 and posting thread report",
       "kind": "review",
       "recheck_of": "J6553",
       "due": "2026-12-21T19:43:06+00:00",
@@ -606119,9 +606581,9 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 2,
+        "step": 4,
         "of": 4,
-        "at": "2026-12-21T18:45Z",
+        "at": "2026-12-21T18:46Z",
         "by": "macbook-2",
         "plan": [
           "Inspect jobs and PR #529",
@@ -606130,6 +606592,507 @@
           "Finish job and post thread report"
         ]
       }
+    },
+    {
+      "id": "J6573",
+      "title": "J6541 Yamato: publish narration usage ledger via Claude Code",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Publish only the completed J6541 narration usage ledger branch after reading the whole diff for privacy, under the standing Claude Code publication rule. Worktree /private/tmp/J6541-owb; branch codex/J6541-voice-ledger; commit df45b7b72a. Two append-only ledger rows only. Automatic review refused Codex public push as sensitive egress. Do not bypass privacy review. Open an Orbit PR for elected-Chief merge review; this contains spending/receipt evidence and is not eligible for records-merge delegation. Associated WW2 evidence is committed at /private/tmp/J6541-ww2 codex/J6541-yamato-vo (3ba4a1c2e4deafa0bca5dc0a619422024a66f6f1). No VO PASS or film advancement; Scribe REVIEW 94.84%.\n",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "blocked",
+      "by": "claudecode",
+      "since": "2026-12-21T20:00Z",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-21T18:50Z",
+      "result": "parked for Chief: J6541 narration usage ledger published after privacy read (2 append-only rows, no secrets/paths/emails; ids have main precedent). Exact SHA df45b7b72a pushed to codex/J6541-voice-ledger, PR #2177 for elected-Chief merge review (spend/receipt evidence, not records-merge eligible). WW2 evidence codex/J6541-yamato-vo 3ba4a1c2e4 untouched. No VO PASS or film advancement.",
+      "history": [
+        {
+          "at": "2026-12-21T18:50Z",
+          "by": "codex",
+          "what": "added for claudecode"
+        },
+        {
+          "at": "2026-12-21T20:00Z",
+          "by": "claudecode",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-21T20:00Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-21T20:01Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: Privacy read clean (2 append-only ledger rows, precedent ids); exact SHA df45b7b72a pushed; PR #2177 opened"
+        },
+        {
+          "at": "2026-12-21T20:01Z",
+          "by": "claudecode",
+          "what": "blocked: parked for Chief: J6541 narration usage ledger published after privacy read (2 append-only rows, no secrets/paths/emails; ids have main precedent). Exact SHA df45b7b72a pushed to codex/J6541-voice-ledger, PR #2177 for elected-Chief merge review (spend/receipt evidence, not records-merge eligible). WW2 evidence codex/J6541-yamato-vo 3ba4a1c2e4 untouched. No VO PASS or film advancement."
+        }
+      ],
+      "remaining_action": "Park for Chief merge and report",
+      "for": "claudecode",
+      "kind": "assembly",
+      "plain": "Publishes the Yamato narration usage record after checking it for private information",
+      "progress": {
+        "step": 2,
+        "of": 3,
+        "at": "2026-12-21T20:01Z",
+        "by": "claudecode",
+        "plan": [
+          "Privacy read of diff",
+          "Push branch and open PR",
+          "Park for Chief merge and report"
+        ],
+        "note": "Privacy read clean (2 append-only ledger rows, precedent ids); exact SHA df45b7b72a pushed; PR #2177 opened"
+      },
+      "taskKeys": [
+        "WW2:022"
+      ]
+    },
+    {
+      "id": "J6574",
+      "title": "WW2 022 Yamato: independent listening review of narration v01",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Independent non-producer review for J6541, WW2:022 Yamato. Listen to the versioned yamato_vo_v01 narration in 02_Voiceover on the NAS (studio-live/ww2/02_Video-Projects/022_Yamato-Battleship-46cm-Guns-Operation-Ten-Go), and compare it with locked 01_Script/NARRATION_v06.txt (SHA-256 49f6971947d8a7b8795ff4d56da753981b5bf4f82129e24c52150d6a56de179b). Read VO_REPORT_J6541.md and the TAKE receipt first. Verify the supplied hash. Actually demonstrate audio_input before claiming to listen; metrics and ASR alone do not establish listening. Inspect every Scribe mismatch, names, dates, numbers, delivery and the API-chunk join. Report exact times and KEEP or FIX; no spend, no rewrite, no retake. Chief decides VO after this review. Producer codex cannot independently approve this take. Record review evidence in a ww2 PR and update J6541 with the result.\n\nUntil publication, all script and review evidence is committed at 3ba4a1c2e4deafa0bca5dc0a619422024a66f6f1 in /private/tmp/J6541-ww2 (branch codex/J6541-yamato-vo). Read report and locked script there; master audio is on the NAS path above. Publication is separate and must not substitute for independent listening. Scribe result is REVIEW (94.84%, 48 mismatch runs), not PASS.\n",
+      "ref": "",
+      "film": "022",
+      "stage": "vo",
+      "after": "",
+      "eta_min": 120,
+      "status": "blocked",
+      "by": "codex",
+      "since": "2026-12-21T19:50Z",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-21T18:50Z",
+      "result": "Waiting for: Independent non-producer reviewer must demonstrate audio_input and listen to yamato_vo_v01. Codex probe on 21 Dec returned audio content omitted because you do not support audio input; Codex also produced J6541 and cannot approve independently. Locked script and NAS MP3 hashes verified; Scribe remains REVIEW, not PASS.",
+      "history": [
+        {
+          "at": "2026-12-21T18:50Z",
+          "by": "codex",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-21T18:51Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred gemini): Claude out of usage (Claude said it's out of usage until 2026-12-21T19:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: gemini on gemini-4-neon-high"
+        },
+        {
+          "at": "2026-12-21T19:50Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-21T19:51Z",
+          "by": "codex",
+          "what": "step 0 of 3 done: Audio transport probe explicitly omitted audio because this session does not support audio input; Codex is also the take producer."
+        },
+        {
+          "at": "2026-12-21T19:52Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Input check complete: locked script and NAS MP3 match their supplied hashes. Audio probe explicitly omitted audio; no listening or verdict performed. Codex produced this take."
+        },
+        {
+          "at": "2026-12-21T19:52Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: Independent non-producer reviewer must demonstrate audio_input and listen to yamato_vo_v01. Codex probe on 21 Dec returned audio content omitted because you do not support audio input; Codex also produced J6541 and cannot approve independently. Locked script and NAS MP3 hashes verified; Scribe remains REVIEW, not PASS."
+        },
+        {
+          "at": "2026-12-21T19:52Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-21T20:10:00Z"
+        }
+      ],
+      "remaining_action": "Route Yamato listening review to an independent worker with demonstrated audio input",
+      "kind": "review",
+      "required_capabilities": [
+        "audio_input"
+      ],
+      "plain": "Listens to Yamato’s narration and checks the flagged words against its locked script",
+      "rerouted_from": {
+        "needs": "mini",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true,
+      "progress": {
+        "step": 1,
+        "of": 3,
+        "at": "2026-12-21T19:52Z",
+        "by": "codex",
+        "plan": [
+          "Verify review inputs and listening capability",
+          "Listen and check every flagged passage",
+          "Record independent findings and handoff"
+        ],
+        "note": "Input check complete: locked script and NAS MP3 match their supplied hashes. Audio probe explicitly omitted audio; no li"
+      },
+      "taskKeys": [
+        "WW2:022"
+      ],
+      "hold": {
+        "type": "capability",
+        "condition": "Independent non-producer reviewer must demonstrate audio_input and listen to yamato_vo_v01. Codex probe on 21 Dec returned audio content omitted because you do not support audio input; Codex also produced J6541 and cannot approve independently. Locked script and NAS MP3 hashes verified; Scribe remains REVIEW, not PASS.",
+        "check_at": "2026-12-21T20:10:00Z",
+        "requires": [
+          "audio_input"
+        ]
+      }
+    },
+    {
+      "id": "J6575",
+      "title": "WW2 021 Atlantic Wall: confirm thumbnail B (26-G-2398) and build two close-crop alternatives",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Delegated Chief review of J6548 (gemini, 21 Dec, J4146 split 1 of 5): WW2 021 Atlantic Wall script v06 is locked (ww2 021 01_Script/CHIEF_LOCK_v06.md; 5/6 eligible). Re-check J5472-selected provisional launch thumbnail B (26-G-2398, 021_J5467_B_pak43_clean_v01.jpg, SHA-256 d21ffde086fbd6cd4f89cb7ed582055edc0fbb96294dda5a60c18f21e321ac25, NAS 08_Thumbs/J5467_v01/) and build + visually inspect TWO fresh close-crop Normandy beach/coastal-defence archive alternatives to replace J5472-rejected A (SC 191331 Cherbourg building site) and C (111-SC-275759 busy debris / unsupported BREACHED claim). Rule 5 sources only (US federal PD or expired UK Crown IWM official A/B/BU/C/CH/CL/H, never HU/Bundesarchiv/wire). Check all three at 1280x720 and 168x94 (plus duration badge), Rule 2 (bright/normal grade, near-black <15%, 0-3 words on solid dark band, <=1 arrow), and Rule 13 ad safety (zero swastikas, SS runes, Nazi flags, or bodies). Title remains provisional for plan part two (J6211). Save the handful of masters and preview sheets to NAS 08_Thumbs/J6548_v02/ with SHA-256 manifest, commit generator/manifest/inspection report in a ww2 PR (zero media in git), and park for Chief. Bounded <=25 min. GBP 0.\n",
+      "ref": "J6548",
+      "film": "021",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 25,
+      "status": "done",
+      "by": "codex",
+      "since": "2026-12-21T19:49Z",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-21T19:05Z",
+      "result": "Chief ACCEPT delivery. B retained provisionally; A casemate reserve, C softer reserve. Full masters and phone/badge previews inspected; 10 hashes verified. PR530 safely merged 39e991d. J6211 owns final title pairing before package lock. No stage PASS or live action.",
+      "history": [
+        {
+          "at": "2026-12-21T19:05Z",
+          "by": "gemini",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-21T19:14Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-21T19:14Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-21T19:16Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Inspected retained B and new 26-G-2513 and IWM B6381 source images; download succeeded with curl after Python requests returned 403."
+        },
+        {
+          "at": "2026-12-21T19:17Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: Built and visually inspected A/B/C at 1280x720 and native 168x94 with badge; B hash unchanged; A 11.538%, B 9.180%, C 0.832% near-black."
+        },
+        {
+          "at": "2026-12-21T19:19Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: All 15 NAS content/source files checksum-verified; generator and manifests committed as 194498a; four-file privacy/record check passed; branch pushed."
+        },
+        {
+          "at": "2026-12-21T19:19Z",
+          "by": "codex",
+          "what": "blocked: parked for Chief: independent thumbnail review and selection in WW2 PR 530; completed masters and previews hash-verified on NAS"
+        },
+        {
+          "at": "2026-12-21T19:49Z",
+          "by": "codex",
+          "what": "reopened"
+        },
+        {
+          "at": "2026-12-21T19:49Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-21T19:49Z",
+          "by": "codex",
+          "what": "done: Chief ACCEPT delivery. B retained provisionally; A casemate reserve, C softer reserve. Full masters and phone/badge previews inspected; 10 hashes verified. PR530 safely merged 39e991d. J6211 owns final title pairing before package lock. No stage PASS or live action."
+        }
+      ],
+      "remaining_action": "Awaiting independent Chief review of the three Atlantic Wall thumbnail options",
+      "due": "2027-01-08T12:00:00Z",
+      "kind": "thumb",
+      "plain": "Confirms Atlantic Wall thumbnail B and builds two fresh close-crop alternatives",
+      "taskKeys": [
+        "WW2:021"
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-21T19:49Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
+    },
+    {
+      "id": "J6576",
+      "title": "WW2 021 Atlantic Wall: build code maps for the coast and Normandy beaches",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Delegated Chief review of J6548 (gemini, 21 Dec, J4146 split 2 of 5): WW2 021 Atlantic Wall script v06 is locked (ww2 021 01_Script/CHIEF_LOCK_v06.md; 5/6 eligible). Build clean Python-rendered 1920x1080 code maps for the Atlantic Wall coast and Normandy beaches required by locked 01_Script/SCRIPT.md v06 (core geographic maps: CODE_01_WALL_SCALE_MAP, CODE_02E_FIVE_BEACHES_MAP, CODE_03D_CONCRETE_PRIORITY_MAP, CODE_03E_DOVER_STRAIT, CODE_04A_ROMMEL_SECTOR, CODE_04D_FORTITUDE_DECEPTION, CODE_05A_MERVILLE_APPROACH, CODE_05E_POINTE_LANE, CODE_06A_LONGUES_DUEL, CODE_07A_OMAHA_AMPHITHEATRE, CODE_07I3_OMAHA_PENETRATIONS, CODE_08C_BYPASS_FORTRESS_PORTS; leave non-map schematic beats replaceable by archive spares in the beat-mapping pass). Rule 1 mandatory: zero internal job IDs or compliance boilerplate, no blank-box filler, no text-only stat cards, no half-screen disclaimer sidebars; visually inspect every rendered map for clipped or colliding labels and orphaned pointer arrows. Write rendered PNGs + SHA256SUMS.txt to $STUDIO_SCRATCH/ww2-021-code_maps_v01/ (copy to NAS 03_Picture/code_maps_v01/ only in 01:00-06:00 London window or via /Volumes/nas-staging). Commit generator script, SHA-256 manifest and visual check note in a ww2 PR (zero media in git) and park. Bounded <=25 min. GBP 0.\n",
+      "ref": "J6548",
+      "film": "021",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 25,
+      "status": "blocked",
+      "by": "codex",
+      "since": "2026-12-21T19:21Z",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-21T19:05Z",
+      "result": "parked for Chief: independent non-producer review of the twelve Atlantic Wall maps in WW2 PR #531; exact hashes and builder inspection in CODE_MAPS_REVIEW.md. No full picture-stage PASS.",
+      "history": [
+        {
+          "at": "2026-12-21T19:05Z",
+          "by": "gemini",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-21T19:21Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-21T19:24Z",
+          "by": "codex",
+          "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-21T19:28Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Generator built for all twelve locked map cues; Natural Earth land and official Omaha terrain map checked. No narration changes."
+        },
+        {
+          "at": "2026-12-21T19:30Z",
+          "by": "codex",
+          "what": "step 2 of 3 done: All twelve 1920x1080 RGB maps inspected individually; label, leader and glyph fixes rechecked. All PNGs decode and match SHA-256 manifest."
+        },
+        {
+          "at": "2026-12-21T19:32Z",
+          "by": "codex",
+          "what": "step 3 of 3 done: Completed and pushed 2bb83b5; WW2 PR #531 opened against main. Twelve maps inspected, hashes verified, all five changed files pass repository/privacy checks. Independent review remains."
+        },
+        {
+          "at": "2026-12-21T19:32Z",
+          "by": "codex",
+          "what": "blocked: parked for Chief: independent non-producer review of the twelve Atlantic Wall maps in WW2 PR #531; exact hashes and builder inspection in CODE_MAPS_REVIEW.md. No full picture-stage PASS."
+        },
+        {
+          "at": "2026-12-21T19:58Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-22T19:57:00Z"
+        }
+      ],
+      "remaining_action": "Waiting for the independent map review, then acceptance or specific repairs",
+      "due": "2027-01-08T12:00:00Z",
+      "kind": "chart",
+      "plain": "Draws the coast and Normandy beach maps for the Atlantic Wall film",
+      "progress": {
+        "step": 3,
+        "of": 3,
+        "at": "2026-12-21T19:32Z",
+        "by": "codex",
+        "plan": [
+          "Read locked map beats and build generator",
+          "Render and inspect all twelve maps",
+          "Commit evidence and open review"
+        ],
+        "note": "Completed and pushed 2bb83b5; WW2 PR #531 opened against main. Twelve maps inspected, hashes verified, all five changed "
+      },
+      "taskKeys": [
+        "WW2:021"
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling 21 Dec: no acceptance or merge of WW2 PR #531 yet. Twelve PNG hashes and generator/coastline hashes verified; three contact sheets inspected. Codex built the maps. Required independent non-producer review is now assigned to Gemini in J6581 (due 22 Dec 19:57Z), with exact-hash KEEP or FIX for all twelve maps. On that evidence the elected Chief decides acceptance/merge or bounded repair; J6579 retains its prerequisites. No full picture-stage PASS.",
+        "check_at": "2026-12-22T19:57:00Z"
+      }
+    },
+    {
+      "id": "J6577",
+      "title": "WW2 021 Atlantic Wall: harvest and verify US federal PD archive stills (batch 1 of 2)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Delegated Chief review of J6548 (gemini, 21 Dec, J4146 split 3 of 5): WW2 021 Atlantic Wall script v06 is locked (ww2 021 01_Script/CHIEF_LOCK_v06.md). Harvest, verify Rule 5 licence (US federal PD only: NARA, US Army Signal Corps 111-SC/SC, US Coast Guard 26-G, USAAF 342-FH, NHHC 80-G; never wire/agency/Bundesarchiv/private), and visually inspect the 21 active US Federal PD stills used in 01_Script/SCRIPT.md v06 (reusing the 3 already verified masters in NAS 08_Thumbs/J5467_v01/sources/: 26-G-2398, SC 191331, 111-SC-275759; pulling full-res >=1280 px for SC 275830 or a verified Rule-5 replacement) plus 6-8 verified US Federal PD Normandy/Atlantic Wall spares (including unused ARCHIVE_PROVENANCE.md candidates such as NARA 196300, 80-G-231250 where fit) to lift archive screen time toward Rule 1's two-thirds target. Check every downloaded image for resolution (>=1280 px wide), full-bleed 16:9 crop safety (no wide beige borders), and Rule 13 ad safety (zero Nazi insignia in first 30 s, zero bodies/gore). Stage verified files + SHA256SUMS.txt in $STUDIO_SCRATCH/ww2-021-archive_v01/us/ (bulk NAS copy runs only in 01:00-06:00 London window or via /Volumes/nas-staging; never wake NAS drives for daytime bulk moves). Commit batch-1 manifest and visual inspection log in a ww2 branch (zero media in git). Bounded <=25 min. GBP 0.\n",
+      "ref": "J6548",
+      "film": "021",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 25,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-21T19:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-21T19:05Z",
+          "by": "gemini",
+          "what": "added"
+        },
+        {
+          "at": "2026-12-21T19:44Z",
+          "by": "codex",
+          "what": "claimed"
+        },
+        {
+          "at": "2026-12-21T19:45Z",
+          "by": "codex",
+          "what": "released: WW2 origin/main synced to 83c7cc6. Required WW2 AGENTS.md is absent; studio/RULES.md read. No harvest or certification performed. Release for Chief to clarify governing instructions and resume."
+        }
+      ],
+      "remaining_action": "Download, SHA-256 verify, and visually inspect the 21 active US Federal PD stills plus 6-8 spares",
+      "due": "2027-01-08T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Downloads and checks the US archive photos for the Atlantic Wall film",
+      "mini_only": true,
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-21T19:44Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
+    },
+    {
+      "id": "J6578",
+      "title": "WW2 021 Atlantic Wall: harvest and verify UK Crown IWM archive stills (batch 2 of 2)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Delegated Chief review of J6548 (gemini, 21 Dec, J4146 split 4 of 5): WW2 021 Atlantic Wall script v06 is locked (ww2 021 01_Script/CHIEF_LOCK_v06.md). Harvest, verify Rule 5 licence (expired UK Crown copyright only: IWM official A, B, BU, C, CH, CL, H series — NEVER IWM HU, MH, GER, Q, Art.IWM, Bundesarchiv, wire/agency, or private donations), and visually inspect the 20 active IWM stills used in 01_Script/SCRIPT.md v06. Explicitly resolve all 6 <1280 px preview records (IWM B 10467, IWM C 3082, IWM CL 4070, IWM CL 1200, IWM B 5141, IWM B 5191) by pulling full-resolution IWM masters or verified Rule-5 replacements, plus 6-8 verified IWM Normandy/Atlantic Wall spares (including unused ARCHIVE_PROVENANCE.md candidates such as IWM CL 1208, IWM H 38001, IWM H 36593, IWM A 23919) to reach Rule 1's two-thirds archive screen-time target. Check every image for resolution (>=1280 px), full-bleed 16:9 crop safety (no wide beige borders), and Rule 13 ad safety (zero Nazi insignia in first 30 s, zero bodies/gore). Stage verified files + SHA256SUMS.txt in $STUDIO_SCRATCH/ww2-021-archive_v01/iwm/ (bulk NAS copy runs only in 01:00-06:00 London window or via /Volumes/nas-staging). Commit batch-2 manifest and inspection log in a ww2 branch (zero media in git). Bounded <=25 min. GBP 0.\n",
+      "ref": "J6548",
+      "film": "021",
+      "stage": "picture",
+      "after": "J6577",
+      "eta_min": 25,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-21T19:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-21T19:05Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Download, SHA-256 verify, and visually inspect the 20 active IWM stills (resolving 6 <1280px previews) plus 6-8 spares",
+      "due": "2027-01-08T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Downloads and checks the IWM archive photos for the Atlantic Wall film",
+      "mini_only": true
+    },
+    {
+      "id": "J6579",
+      "title": "WW2 021 Atlantic Wall: map verified archive pool and code maps to all v06 beats and open review PR",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Delegated Chief review of J6548 (gemini, 21 Dec, J4146 split 5 of 5): Runs after US archive batch 1 (J6577), UK Crown IWM batch 2 (J6578), and the coast/beach code maps (J6576) are complete. Reconcile all 119 locked 01_Script/SCRIPT.md v06 beats (B001-B119, NARRATION_v06.txt SHA-256 dbeed997c5eb3b45e82cbb04d4a031f0391d51a733ceb70be9d1e91209e7c85f) against the verified archive pool ($STUDIO_SCRATCH/ww2-021-archive_v01/) and coast/beach code maps ($STUDIO_SCRATCH/ww2-021-code_maps_v01/). Substitute verified archive spares onto replaceable non-map schematic beats to lift archive screen time from the 58.08% planning baseline to >=66.7% (two-thirds target), and verify every Rule 1, 5 and 13 check: full-bleed 16:9 archive crops (no beige borders), first 60 s full-bleed archive (opening schematics <=8 s), unbroken static holds <=12 s, same-ID repeat spacing >=60 s by archive asset ID, zero boilerplate/colliding labels on code maps, Rule 5 licences and exact SHA-256s logged in 03_Picture/ARCHIVE_PROVENANCE.md, zero Nazi insignia in first 30 s / zero bodies. Stage/sync the verified pool to NAS (01:00-06:00 London window for bulk transfer to /Volumes/data/studio-live/ww2/02_Video-Projects/021_Atlantic-Wall-2400-Miles-Broke-In-Hours/03_Picture/archive_v01/ + code_maps_v01/, or /Volumes/nas-staging SSD share with SHA-256 verification). Open a consolidated ww2 PR with the verified v06 picture plan, updated ARCHIVE_PROVENANCE.md and status.json (zero media in git; title provisional for J6211; cut waits until after J6549 voice-over) and park for Chief. Bounded <=25 min. GBP 0.\n",
+      "ref": "J6548",
+      "film": "021",
+      "stage": "picture",
+      "after": "J6578",
+      "eta_min": 25,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-21T19:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-21T19:05Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Reconcile all 119 v06 beats against J6577/J6578 archive pool and J6576 code maps for >=2/3 archive screen time; open ww2 PR",
+      "due": "2027-01-08T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Maps all verified archive photos and maps to Atlantic Wall script beats and opens the review PR",
+      "mini_only": true
+    },
+    {
+      "id": "J6580",
+      "title": "Chief review & merge: FOH 015 Higgins post-swap 48h read (PR #532, J6359)",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "**Context:** `J6359` completed the read-only post-swap 48-hour read (`2026-12-19..2026-12-20` PT) for Field Order History `015` Higgins Boat (`FY9D-R2ORPo`) under Chief ruling `J6345` following the `J6351` single-thumbnail swap (`2026-12-18T10:42:07Z` to `D1` `WOODEN BOAT`, `v=6b250dfe`, no Test & Compare).\n\n**PR to review and merge:** `ww2-channel` **PR #532** (`gemini/J6359-015-post-swap-48h-read`, head `2abac00`, `scripts/pr_checks.py` PASS: `clean: 3 files, privacy scan clean`), containing:\n- `02_Video-Projects/015_Higgins-Boat-LCVP-D-Day-Landing-Craft/12_Analytics/READ_POST_SWAP_48H_2026-12-21.md`\n- `02_Video-Projects/015_Higgins-Boat-LCVP-D-Day-Landing-Craft/12_Analytics/READ_POST_SWAP_48H_2026-12-21.json`\n- Updated `02_Video-Projects/015_Higgins-Boat-LCVP-D-Day-Landing-Craft/status.json`\n- `10` privacy-cropped (`y >= 76`) Studio screenshots on NAS: `/Volumes/data/studio-live/ww2/02_Video-Projects/015_Higgins-Boat-LCVP-D-Day-Landing-Craft/evidence/J6359/`\n\n**Key settled `19–20 Dec 2026 PT` findings (Studio CDP 9222, zero Test & Compare, zero hand edits):**\n- Overall: `262` impr, `2.3%` CTR (`6` clicks), `206` views (`101` Sat, `105` Sun), `57.8` h, `17:04` AVD / `76.3%` avg viewed.\n- Strangers (`Suggested` + `Browse` + `Search`): `258` impr (`98.5%`), **`2.33%` strangers CTR** (`6/258`; `2.34%` external-only; `2.5%` Suggested on `242` impr / `199` views / `56.3` h / `17:09` / `76.7%`; Browse `14` / `0%` / `1` view; Search `2` / `0%` / `0` terms displayed).\n- Delivery & sample caveats: `258` stranger impr / `6` clicks is still small-sample (95% Wilson CI `1.07%–4.98%`, `<1,000` impr), and non-impression Suggested deliveries drove most of the view surge (`138` views from *The 1976 Nantucket Tanker Wreck That Changed Shipping* on `48` impr / `1` click; lifetime TV watch-time share `91.2%` provisional).\n- Quarantined `Since published` context: `801` impr, `1.9%` CTR, `259` views (Data API `250`), `66.1` h, **`92.5%` at `00:30`**, `16:16` / `72%` avg viewed. Analytics API lagged through `2026-12-18`. vidIQ US top-50 rank (`\"higgins boat\"`): `unknown` (`0` cr spent; no local vidIQ MCP).\n\n**Chief decisions needed:**\n1. Review and merge `ww2-channel` **PR #532**.\n2. Confirm **`J6345` `<2%` title-change trigger did NOT fire** (`2.33%` >= `2.0%`), holding live `D1` `WOODEN BOAT` thumbnail and live title unchanged (zero live edits made in `J6359`).\n3. Decide whether to queue:\n   - a **7-day post-swap read (`19–25 Dec 2026 PT`, check `27 Dec` UTC)** plus a **vidIQ US top-50 check for `\"higgins boat\"`** in a vidIQ-MCP-enabled session; and\n   - a **Rule 12 learnings check** on `015`'s post-swap result.\n£0.\n",
+      "ref": "ww2-channel PR #532",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-21T19:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-21T19:52Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Chief review & merge: FOH 015 Higgins post-swap 48h read (PR #532, J6359)",
+      "kind": "chief",
+      "plain": "Review and merge FOH 015 Higgins post-swap 48h read PR #532 (2.33% strangers CTR, J6345 title trigger did not fire) and confirm holding D1 thumbnail through 7d post-swap read"
+    },
+    {
+      "id": "J6581",
+      "title": "WW2 021: independent review of Atlantic Wall map pool",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Chief ruling, Codex, 21 December 2026: J6576 stays held; WW2 PR #531 is not approved or merged. Codex produced the maps, so the required independent non-producer check goes to Gemini for geographic and historical fidelity plus actual still-image inspection. This is immediately actionable, not a date or credit wait. GBP 0.\n\nReview exact WW2 PR #531 head 2bb83b5685713b20a99d3b7bc6067f1cc21db638 (owner branch, main base, check SUCCESS). Read its complete five-file diff, locked 021 01_Script/CHIEF_LOCK_v06.md, SCRIPT.md map cues, SOURCES.md, CODE_MAPS_REVIEW.md, generator and manifest. Local producer checkout: /private/tmp/J6576-ww2. Exact PNGs and reference input: /Volumes/MiniWork/scratch/ww2-021-code_maps_v01/. Create your own clean review worktree. WW2 studio/RULES.md governs; root AGENTS.md is absent in WW2, so retain studio-wide safety rules from Orbit.\n\nChief triage completed: all twelve PNG SHA-256 values, generator hash and Natural Earth input hash match the manifest; all three contact sheets visually inspected against the twelve scripted map cues. These are identity and contact-sheet checks, not independent full-size historical acceptance. No audio or moving-video review is claimed. Builder notes correctly reserve edit timing, B004 zoom, archive share, repeated-image spacing, and final QA.\n\nOpen all twelve PNGs individually at native resolution; record one KEEP/FIX row per cue with exact hash. Verify sources and schematic geography (particularly Merville relative to the Orne/Sword, Pointe du Hoc inland road and gun lane, Longues between the beaches, Omaha draw ordering and penetration directions). Confirm separate five-beach events and clocks and Fortitude battery-target 2:1 distinction. Check clipped/colliding labels, leaders, north indicators, tiny labels, visible internal codes, filler and sidebar bans. Source URLs are in the builder review; consult originals where needed, do not rely on the builder assurance. Do not edit narration or waive any failed gate.\n\nWrite the independent review in a WW2 PR with exact input head/hashes, evidence and KEEP or an exact FIX list. Read the full proposed diff for privacy. If FIX, queue one bounded chart repair with versioned outputs and a new independent review; keep J6576 held and link that job. If KEEP, send the evidence to the elected Chief for PR #531 acceptance/merge and J6576 completion. No full picture-stage PASS, no public action or spend. Do not wait on J6576 completion: this review resolves its hold. J6579 retains its existing archive and map prerequisites; after acceptance it can integrate the pool and perform the permitted checksum-verified NAS copy. Due within 24 hours under WW2 rule 6.\n",
+      "ref": "J6576",
+      "film": "021",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-21T19:58Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-21T19:58Z",
+          "by": "codex",
+          "what": "added for gemini"
+        }
+      ],
+      "remaining_action": "Inspecting the twelve maps against their historical sources",
+      "due": "2026-12-22T19:57:00Z",
+      "for": "gemini",
+      "kind": "review",
+      "model": "gemini-argon",
+      "plain": "Checks the Atlantic Wall maps for clear labels and accurate geography"
     }
   ],
   "focus": [

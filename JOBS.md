@@ -63,16 +63,15 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6217 | mini | blocked | gemini | – | 019 upload · studio · FOH 019 P-38 Lightning (ccoolnATNbw): post and pin comment once Public (Tue 29 Dec 17:00Z) |  |
 | J6218 | mini | blocked | gemini | – | 019 upload · studio · Field Order History analytics read ccoolnATNbw 48h |  |
 | J6232 | mini | blocked | codex | – | 137 shots · review · HOS 137: re-time the picture plan to the passed voice-overs and price it |  |
-| J6269 | mini | open | – | – | 014 upload · studio · Field Order History analytics read -wX7mzNM4DY 48h |  |
+| J6269 | mini | blocked | gemini | – | 014 upload · studio · Field Order History analytics read -wX7mzNM4DY 48h |  |
 | J6302 | mini | blocked | gemini | – | studio · Read back thumbnail tests T060 and T061 on Jupiter (-jmMROGoZCM) and Andromeda (ojk-dfOpAmw) (14-day) |  |
 | J6319 | mini | open (after J6318) | – | – | 013 edit · for macbook-2 · review · HOS 013: independent review of cut v02 before Ben's watch |  |
 | J6355 | mini | blocked | gemini | – | studio · Orbit Saturn rings long 55AEQwvs36g: 7-day post-trim readback (J6346) |  |
 | J6356 | mini | blocked | gemini | – | studio · History of Science Periodic Table long AL_-qlWko_g: 7-day post-trim readback (J6347) |  |
-| J6359 | mini | open | – | – | studio · Field Order History Higgins long FY9D-R2ORPo: post-swap 48h read (19-20 Dec PT) |  |
 | J6378 | mini | blocked | gemini | – | 064 upload · studio · OWB 064 Solar System Explained (7WOH8YGkPgU): 7-day read and T045 stalled-test checkpoint | J6225 |
 | J6384 | mini | blocked | claudecode | – | 033 upload · studio · Package and upload OWB 033 short v04 (Watch Uranus Short 4 (Miranda cliff, v04): sound, motion, 12x canyon scale graph) Private, 2026-12-25T11:30Z |  |
 | J6390 | mini | blocked | codex | – | 013 thumbs · for codex · review · History of Science Darwin long: non-maker 168 px check of thumbnail A v02 and C v02 |  |
-| J6402 | mini | open | – | – | studio · FOH 006 Mosquito (9YeKm3e2xto): Studio read of 19-20 Dec Pacific after the J6348 thumbnail + description fix (Rule 8 restart) |  |
+| J6402 | mini | claimed | gemini | 2026-12-21T21:54Z | studio · FOH 006 Mosquito (9YeKm3e2xto): Studio read of 19-20 Dec Pacific after the J6348 thumbnail + description fix (Rule 8 restart) |  |
 | J6407 | any | blocked | – | – | review · Field Order History Mosquito long 9YeKm3e2xto: re-read retention once the Suggested views are in, and propose a trim if the opening cliff holds |  |
 | J6441 | ben | open (after J6531) | – | – | review · Quadrantids dated Short: Ben UAT watch by Tue 29 Dec |  |
 | J6442 | mini | open (after J6441) | – | – | studio · Quadrantids dated Short: upload Private and schedule for Thu 31 Dec 11:30 London |  |
@@ -82,16 +81,14 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6506 | mini | blocked | – | – | thumb · Field Order History B-29 long RqYjADxvJy8: repackage the thumbnail in the house band layout after the readout |  |
 | J6521 | mini | blocked | codex | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J6535 | mini | blocked | – | – | studio · Field Order History: fix the thumbnail credit line on the five swapped films, after the readout |  |
-| J6538 | mini | claimed | claudecode | 2026-12-21T21:45Z | 012 picture · assembly · WW2 012 Liberty Ships: picture package and first cut v01 on the passed v04 voice-over |  |
+| J6538 | mini | open | – | – | 012 picture · assembly · WW2 012 Liberty Ships: picture package and first cut v01 on the passed v04 voice-over |  |
 | J6539 | mini | open (after J6538) | – | – | 012 edit · qa · WW2 012 Liberty Ships: independent QA of first cut v01 (not the builder) |  |
-| J6540 | mini | open | – | – | 022 picture · assembly · WW2 022 Yamato: gather the archive and diagrams for the picture plan, and three thumbnail options |  |
-| J6541 | mini | claimed | codex | 2026-12-21T19:42Z | 022 vo · vo · WW2 022 Yamato: narration in Ben's voice from the locked v06 script |  |
+| J6540 | mini | blocked | macbook-2 | – | 022 picture · assembly · WW2 022 Yamato: gather the archive and diagrams for the picture plan, and three thumbnail options |  |
+| J6541 | mini | blocked | codex | – | 022 vo · vo · WW2 022 Yamato: narration in Ben's voice from the locked v06 script |  |
 | J6542 | mini | blocked | macbook-2 | – | review · FOH: February slate: topic search after the vidIQ credit reset (machines with an engineering twist, and ships) |  |
 | J6544 | mini | open | – | – | 013 picture · assembly · WW2 013 Ghost Army: gather the archive for the picture plan, and three thumbnail options |  |
 | J6545 | mini | open (after J6543) | – | – | 013 vo · vo · WW2 013 Ghost Army: narration in Ben's voice from the locked v03 script |  |
 | J6546 | mini | blocked | codex | – | studio · Field Order History channel audience read 2026-12-21 |  |
-| J6547 | mini | blocked | gemini | – | studio · Field Order History channel totals read 2026-12-21 |  |
-| J6548 | mini | blocked | macbook-2 | – | 021 picture · assembly · WW2 021 Atlantic Wall: gather the archive for the picture plan and confirm the three thumbnail options |  |
 | J6549 | mini | open (after J6545) | – | – | 021 vo · vo · WW2 021 Atlantic Wall: narration in Ben's voice from the locked v06 script |  |
 | J6551 | mini | open (after J6550) | – | – | 015 upload · studio · WW2 015 Higgins Boat: arm a 3-way thumbnail Test & Compare (FY9D-R2ORPo) |  |
 | J6553 | mini | blocked | gemini | – | 018 upload · studio · WW2 018 Stuka: arm a 3-way thumbnail Test & Compare (YR4Hbvg5-iw) |  |
@@ -99,14 +96,39 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6557 | mini | open (after J6556) | – | – | 001 upload · studio · WW2 001 Mulberry Harbours: arm a 3-way thumbnail Test & Compare (ek9F61FVYqY) |  |
 | J6561 | mini | open | – | – | review · Verify condition for J5717 |  |
 | J6563 | mini | open | – | – | review · Verify condition for J5926 |  |
-| J6568 | mini | open | – | – | studio · First-day check at 6 h: "Is Titan Just a Dry Desert?" (yDwDH-MV2wc) |  |
 | J6569 | mini | open (after J6269) | – | – | review · `gemini-argon` · Retention autopsy (48h): "The Engineer Who Tested a Dam-Busting Bomb With His Children's M" (-wX7mzNM4DY) |  |
 | J6570 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
 | J6571 | mini | open | – | – | review · Verify condition for J4659 |  |
-| J6572 | mini | claimed | macbook-2 | 2026-12-21T20:43Z | review · Verify condition for J6553 |  |
+| J6573 | mini | blocked | claudecode | – | for claudecode · assembly · J6541 Yamato: publish narration usage ledger via Claude Code |  |
+| J6574 | mini | blocked | codex | – | 022 vo · review · WW2 022 Yamato: independent listening review of narration v01 |  |
+| J6576 | mini | blocked | codex | – | 021 picture · chart · WW2 021 Atlantic Wall: build code maps for the coast and Normandy beaches | J6548 |
+| J6577 | mini | open | – | – | 021 picture · assembly · WW2 021 Atlantic Wall: harvest and verify US federal PD archive stills (batch 1 of 2) | J6548 |
+| J6578 | mini | open (after J6577) | – | – | 021 picture · assembly · WW2 021 Atlantic Wall: harvest and verify UK Crown IWM archive stills (batch 2 of 2) | J6548 |
+| J6579 | mini | open (after J6578) | – | – | 021 picture · assembly · WW2 021 Atlantic Wall: map verified archive pool and code maps to all v06 beats and open review PR | J6548 |
+| J6580 | any | open | – | – | chief · Chief review & merge: FOH 015 Higgins post-swap 48h read (PR #532, J6359) | ww2-channel PR #532 |
+| J6581 | mini | open | – | – | 021 picture · for gemini · review · `gemini-argon` · WW2 021: independent review of Atlantic Wall map pool | J6576 |
 
 Recently finished:
 
+- J6575 done: WW2 021 Atlantic Wall: confirm thumbnail B (26-G-2398) and build two close-crop alternatives (Chief ACCEPT delivery. B retained provisionally; A casemate reserve, C softer reserve. Full masters and phone/badge previews inspected; 10 hashes verified. PR530 safely merged 39e991d. J6211 owns final title pairing before package lock. No stage PASS or live action.)
+- J6572 done: Verify condition for J6553 (NOT MET (verified 2026-12-21T18:45Z): J6553 kept blocked and wait updated via jobs.py wait --type input --recheck J6572 (commit 58373ee2cb, next check 2026-12-22T18:00:00Z, hold_due=False). (1) WW2 PR #529 (J6552 two Stuka thumbnail options, head 6daedeb, CI check SUCCESS) is still OPEN with 0 reviews/comments and unmerged (ww2 origin/main f4dcc95 lacks J6552_HANDOFF.md/J6552_RECIPES.json; no separate Chief review/merge job queued yet); (2) J5227 (FOH 018 Stuka YR4Hbvg5-iw 7-day read, 15-21 Dec Pacific) is still blocked on date hold (auto-release 2026-12-22T17:10:00Z; window still open at 10:45 PST 21 Dec; channels/ww2/05_Analytics/studio_read.json has only 48h window, no 7d window). Original approvals (Ben watch OK J5077; Ben 21 Dec thumbnail-test OK relayed by Claude) remain valid. GBP 0, no upload, Studio edit, or schedule change.)
+- J6568 done: First-day check at 6 h: "Is Titan Just a Dry Desert?" (yDwDH-MV2wc) ("Is Titan Just a Dry Desert?" (yDwDH-MV2wc) · Orbit With Ben · Short · went live Mon 21 Dec 11:30 London
+At 6 h: views 1075 · Studio rank 3 of 10 · shown in feed about 3328 (from 1035 feed views) · stayed to watch 31.1% · average viewed 61.7%
+Usual for this channel: stayed to watch 34.9%, average viewed 72.7%
+
+Verdict: AHEAD
+  - 1075 views at 6 h; the last 10 checked at the same age had 482 (median).
+  - 1075 views at 6 h; Studio says the usual for us at this age is 710.
+  - Studio ranks it 3 of 10 against our latest videos at the same age.
+
+What is different about this one
+  - "Titan" was in the title of 4 earlier Shorts: they had 436 views by the next morning (median), against 266 for all Shorts.
+
+Do now
+  - Nothing to fix.
+
+Carry forward
+  - A strong start is a lesson too: note what is different about this one.)
 - J6567 done: First-day check at 48 h: "The Engineer Who Tested a Dam-Busting Bomb With His Children's Marbles" (-wX7mzNM4DY) ("The Engineer Who Tested a Dam-Busting Bomb With His Children's Marbles" (-wX7mzNM4DY) · Field Order History · long · went live Sat 19 Dec 17:00 London
 At 48 h: views 17 · Studio rank 3 of 9 · impressions 87 · click rate 3.4% · pinned question there · average viewed 47.0%
 
@@ -126,6 +148,3 @@ Carry forward
 - J6562 done: Verify condition for J5729 (NOT MET (verified 2026-12-21T18:14Z). J5729 stays blocked; updated wait hold and remaining_action via jobs.py wait --recheck J6562 (commit 5f14230e91, next check 2026-12-22T18:15:00Z). Still missing an accepted corrected HOS 011 P4:09b Squire start (v02 031b7501 was FIX in HOS PR #1061 / J5742). Checked: zero queue jobs J6325-J6570 commission/generate/review a Squire start; HOS origin/main 6492b505 has no Squire/P4:09b commit since 54759901 (only 011 commit is 47fcf679 moving air to 11 Feb 2027 provisional); HOS PR #1056 remains OPEN draft (0 comments, 0 reviews); HOS desk #694 ruling #7824828187 (17 Dec 23:41Z) merged J5743 guide/driver PR #1060 (79aa3b39) and explicitly HELD live Flow P4:09b commission pending coverage-guard resolution (J6207/PR #1178 still OPEN draft, J6224 disabled v06 lacks coverage proof); no newer desk #694 or studio thread #2029 ruling; NAS 011 folder has no Squire/P4_09b file newer than 13 Dec 08:40. No code PR needed; £0, 0 credits, no generation or live change. Preserved J5717/J5668/J5669/J5678/J4643/J4644 and Ben watch.)
 - J6560 done: Verify condition for J5678 (NOT MET (verified 2026-12-21T18:16Z): J5678 kept blocked and wait updated via jobs.py wait --recheck J6560 (commit 434d113244, next check 2026-12-22T19:00:00Z, type=input). J5668 still blocked (J6529 20 Dec 18:44Z, next 21 Dec 18:45Z: no corrected scene window for all 38 rows, none independently accepted; J6252 graphics binding done via HOS PR #1203/#1204 is integration only). Upstream J5717 (J6561 open), J5729 (NOT MET J6562 21 Dec 18:14Z, next 22 Dec 18:15Z), J5924/J6044/J6046 (J6044 NOT MET J6564 21 Dec 18:13Z, next 22 Dec 18:00Z) remain blocked; J5669 still open (no entry since 12 Dec); J4643 still blocked (J6530). HOS PRs #1047/#1050/#1076 remain OPEN with 0 reviews; HOS origin/main 6492b505 has no 011 scene-plate commit (status.json air 2027-02-11 provisional, picture doing 30/93); NAS 011 04_Generated-Clips newest J6046_p3_08b_v05 (15 Dec, FIX). No spend, upload, or schedule change.)
 - J6559 done: Verify condition for J4089 (done)
-- J6558 done: Verify condition for J2537 (NOT MET verified 21 Dec 18:08Z: J2537 hold updated (--type input --recheck J6558, check_at 2026-12-22T18:00:00Z). Local commit 83f0d2ff5a still unpublished (no remote ref, no Chief publication ruling), J5741 still open, HOS SUPPORT_REQUEST.md unsent, J3012/J3962 blocked to 23 Dec with studio_split streak 0/7 (last row 2026-12-11).)
-- J6556 done: WW2 001 Mulberry Harbours: two new close-crop thumbnail options for a 3-way Test & Compare (Built two archive-photo candidates and 168 px preview; sources, hashes and builder in WW2 PR 525. Media on film NAS 08_Thumbs/J6556. Independent review and Studio arming remain; GBP 0.)
-- J6554 done: WW2 006 Mosquito: two new close-crop thumbnail options for a 3-way Test & Compare (Built two archive-photo thumbnail candidates D/E, checked at 168 px; source and delivery hashes verified. PR 528 checks green. Images on shared film store; separate Studio test job follows review.)
