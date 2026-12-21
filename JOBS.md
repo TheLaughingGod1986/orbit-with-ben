@@ -106,6 +106,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6573 | mini | open | – | – | for claudecode · assembly · J6541 Yamato: publish narration usage ledger via Claude Code |  |
 | J6574 | mini | open | – | – | 022 vo · review · WW2 022 Yamato: independent listening review of narration v01 |  |
 | J6575 | mini | open | – | – | 021 picture · thumb · WW2 021 Atlantic Wall: confirm thumbnail B (26-G-2398) and build two close-crop alternatives | J6548 |
+| J6576 | mini | open | – | – | 021 picture · chart · WW2 021 Atlantic Wall: build code maps for the coast and Normandy beaches | J6548 |
 
 Recently finished:
 

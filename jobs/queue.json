@@ -1,5 +1,5 @@
 {
-  "next_id": 6576,
+  "next_id": 6577,
   "jobs": [
     {
       "id": "J0001",
@@ -606423,6 +606423,36 @@
       "due": "2027-01-08T12:00:00Z",
       "kind": "thumb",
       "plain": "Confirms Atlantic Wall thumbnail B and builds two fresh close-crop alternatives"
+    },
+    {
+      "id": "J6576",
+      "title": "WW2 021 Atlantic Wall: build code maps for the coast and Normandy beaches",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Delegated Chief review of J6548 (gemini, 21 Dec, J4146 split 2 of 5): WW2 021 Atlantic Wall script v06 is locked (ww2 021 01_Script/CHIEF_LOCK_v06.md; 5/6 eligible). Build clean Python-rendered 1920x1080 code maps for the Atlantic Wall coast and Normandy beaches required by locked 01_Script/SCRIPT.md v06 (core geographic maps: CODE_01_WALL_SCALE_MAP, CODE_02E_FIVE_BEACHES_MAP, CODE_03D_CONCRETE_PRIORITY_MAP, CODE_03E_DOVER_STRAIT, CODE_04A_ROMMEL_SECTOR, CODE_04D_FORTITUDE_DECEPTION, CODE_05A_MERVILLE_APPROACH, CODE_05E_POINTE_LANE, CODE_06A_LONGUES_DUEL, CODE_07A_OMAHA_AMPHITHEATRE, CODE_07I3_OMAHA_PENETRATIONS, CODE_08C_BYPASS_FORTRESS_PORTS; leave non-map schematic beats replaceable by archive spares in the beat-mapping pass). Rule 1 mandatory: zero internal job IDs or compliance boilerplate, no blank-box filler, no text-only stat cards, no half-screen disclaimer sidebars; visually inspect every rendered map for clipped or colliding labels and orphaned pointer arrows. Write rendered PNGs + SHA256SUMS.txt to $STUDIO_SCRATCH/ww2-021-code_maps_v01/ (copy to NAS 03_Picture/code_maps_v01/ only in 01:00-06:00 London window or via /Volumes/nas-staging). Commit generator script, SHA-256 manifest and visual check note in a ww2 PR (zero media in git) and park. Bounded <=25 min. GBP 0.\n",
+      "ref": "J6548",
+      "film": "021",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 25,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-21T19:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-21T19:05Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Render and inspect the v06 Atlantic Wall coast and beach code maps (Rule 1 clean); open ww2 PR",
+      "due": "2027-01-08T12:00:00Z",
+      "kind": "chart",
+      "plain": "Draws the coast and Normandy beach maps for the Atlantic Wall film"
     }
   ],
   "focus": [
