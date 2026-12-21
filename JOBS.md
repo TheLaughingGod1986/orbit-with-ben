@@ -91,6 +91,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6544 | mini | open | – | – | 013 picture · assembly · WW2 013 Ghost Army: gather the archive for the picture plan, and three thumbnail options |  |
 | J6545 | mini | open (after J6543) | – | – | 013 vo · vo · WW2 013 Ghost Army: narration in Ben's voice from the locked v03 script |  |
 | J6546 | mini | open | – | – | studio · Field Order History channel audience read 2026-12-21 |  |
+| J6547 | mini | open | – | – | studio · Field Order History channel totals read 2026-12-21 |  |
 
 Recently finished:
 
