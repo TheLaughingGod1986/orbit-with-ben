@@ -606754,16 +606754,21 @@
           "at": "2026-12-21T20:34Z",
           "by": "gemini",
           "what": "step 2 of 5 done: OWB read complete via CDP 9223: 25 longs + 111 Shorts (136/136; v6euXX2omz4 now in range)"
+        },
+        {
+          "at": "2026-12-21T20:35Z",
+          "by": "gemini",
+          "what": "step 3 of 5 done: HOS read complete via CDP 9460: 10 longs + 46 Shorts (OhdDVA9kWBk 0 views omitted); both channels validated with 0 drops"
         }
       ],
-      "remaining_action": "Reading HOS long films and Shorts lifetime metrics via Studio CDP 9460 (read-only)",
+      "remaining_action": "Writing studio_ctr.json in clean worktree, running studio_reach morning, rebuilding analytics report and board",
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0,
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 5,
-        "at": "2026-12-21T20:34Z",
+        "at": "2026-12-21T20:35Z",
         "by": "gemini",
         "plan": [
           "Check CDP sessions & video lists",
@@ -606772,7 +606777,7 @@
           "Write studio_ctr, run studio_reach & rebuild tracker/board",
           "Commit, push/PR & report"
         ],
-        "note": "OWB read complete via CDP 9223: 25 longs + 111 Shorts (136/136; v6euXX2omz4 now in range)"
+        "note": "HOS read complete via CDP 9460: 10 longs + 46 Shorts (OhdDVA9kWBk 0 views omitted); both channels validated with 0 drops"
       }
     },
     {
