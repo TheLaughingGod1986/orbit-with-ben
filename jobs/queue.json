@@ -228639,6 +228639,11 @@
           "at": "2026-12-21T18:01Z",
           "by": "relay",
           "what": "condition verification queued: J6558"
+        },
+        {
+          "at": "2026-12-21T18:08Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-22T18:00:00Z"
         }
       ],
       "remaining_action": "Decide Chief disposition of unpublished reconciliation note in local commit 83f0d2ff5a (9YeKm3e2xto.json already cleaned in 046eb825c0), track Ben sending HOS SUPPORT_REQUEST.md, and wait for J3012/J3962 studio move before Orbit history stage 6",
@@ -228668,12 +228673,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "NOT MET (J6406, claudecode, 19 Dec 11:0xZ): (1) local commit 83f0d2ff5a still only on local branch codex/j2537-closeout-20261212 (branch -a --contains shows no remote; ls-remote has no j2537 ref; jobs/reviews/J2537/ absent on main); no Chief publication disposition in queue, thread or main commits since 18 Dec 09:30Z. (2) cloud-ack J5741 still open; HOS J3532 SUPPORT_REQUEST.md still Ben's to send. (3) Orbit stage 6 still waits on studio move: J3012 and J3962 blocked, holds dated 23 Dec; studio_split streak still 0 of 7 (history.jsonl last row 11 Dec). All prior Ben rewrite approvals remain valid.",
-        "check_at": "2026-12-21T19:01:07+00:00",
-        "last_recheck": "J6406",
-        "checked_at": "2026-12-19T09:29:21+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6558"
+        "condition": "NOT MET (J6558, gemini, 21 Dec 18:08Z): (1) local commit 83f0d2ff5a still only on local branch codex/j2537-closeout-20261212 (branch -a --contains shows no remote; ls-remote has no j2537 ref; jobs/reviews/J2537/ absent on main); no Chief publication disposition in queue, thread #2029 (read to #7921835302), HOS #180, open PRs or main commits since 19 Dec 09:29Z. (2) cloud-ack J5741 still open; HOS jobs/reviews/J3532/SUPPORT_REQUEST.md unchanged since 13 Dec (NOT SENT, still Ben's to send). (3) Orbit stage 6 still waits on studio move: J3012 and J3962 still blocked with holds dated 23 Dec (08:45Z / 09:00Z); official studio_split --streak reads 0 of 7 (history.jsonl last row 2026-12-11, commit 5f95086cd4). All prior Ben rewrite approvals remain valid.",
+        "check_at": "2026-12-22T18:00:00Z",
+        "last_recheck": "J6558",
+        "checked_at": "2026-12-21T18:08:10+00:00",
+        "checked_by": "gemini"
       }
     },
     {
