@@ -536017,9 +536017,14 @@
           "at": "2026-12-21T18:01Z",
           "by": "relay",
           "what": "condition verification queued: J6562"
+        },
+        {
+          "at": "2026-12-21T18:14Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-12-22T18:15:00Z"
         }
       ],
-      "remaining_action": "Wait for independent non-producer acceptance of J5754 still-driver repair (J5748 / HOS PR1060) and reviewed corrected Squire and Simpson v03 starts",
+      "remaining_action": "Wait for Flow activity-coverage guard clearance (J6207/J6224), Chief commission of a corrected P4:09b Squire start from merged J5743 v03 guide, and independent non-producer acceptance before J5729 can close",
       "for": "claudecode",
       "kind": "image",
       "plain": "Recover the missing surgery picture and fix two character pictures",
@@ -536042,12 +536047,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "NOT MET, verified 18 Dec 02:2xZ in J6324 (prior J6097). Still missing: an accepted corrected P4:09b Squire start (031b7501 v02 was FIX in PR1061). Since J6097: no queue job J6098-J6323 commissions a Squire start (new HOS 011 jobs are the J6158-S1/P3:08b guard chain, graphics binding J6252/J6284, and verify tasks); HOS PR1060 (J5743 Squire guide v03 + driver fix, scripts/tests only, no image, no acceptance) merged 17 Dec 23:40Z as 79aa3b39; no other Squire/P4:09b commit on HOS origin/main 54759901 (125 commits since 16 Dec 02:00Z); no P4_09b/Squire file on NAS 011 folder newer than 16 Dec 02:00Z; PR1056 (J5729 stills) still OPEN draft, 0 reviews. Already satisfied: J5748 driver acceptance, J5744 Simpson v03 KEEP_START_ONLY, J5747 Morton v02, J5743 guide merged. Needs a Chief commission of a Squire start from the merged v03 guide, then independent acceptance, before J5729 can close. Preserve J5717/J5668/J5669/J5678/J4643/J4644 and Ben watch; no generation, spend or live change.",
-        "check_at": "2026-12-21T19:01:07+00:00",
-        "last_recheck": "J6324",
-        "checked_at": "2026-12-18T02:28:25+00:00",
-        "checked_by": "claudecode",
-        "recheck_task": "J6562"
+        "condition": "NOT MET, verified 21 Dec 18:14Z in J6562 (prior J6324 18 Dec 02:28Z, J6097 16 Dec). Still missing: an accepted corrected P4:09b Squire start (031b7501 v02 was FIX in HOS PR #1061 / J5742). Since J6324: zero queue jobs J6325-J6570 commission, generate, review or accept a Squire start; HOS origin/main 6492b505 (25 commits since 54759901 / 18 Dec 00:00Z) has no Squire/P4:09b commit or review (only HOS 011 main commit is 47fcf679 moving air 24 Dec -> 11 Feb 2027 provisional); HOS PR #1056 (J5729 stills) remains OPEN draft, 0 comments, 0 reviews (last updated 13 Dec 08:08Z); HOS desk #694 ruling #7824828187 (17 Dec 23:41Z, acting Chief gemini) merged J5743 / PR #1060 (79aa3b39, guide/driver/audit only) and explicitly HELD live Flow P4:09b commission while the Flow activity-coverage guard (J6207 / PR #1178 still OPEN draft; J6224 disabled v06 lacks coverage proof) remains unresolved; zero new HOS desk #694 or OWB studio thread #2029 rulings on P4:09b/Squire since 18 Dec 02:28Z; NAS 011_Surgery-Before-Anaesthesia folder has no P4_09b/Squire file newer than 13 Dec 08:40 (only newer files since 16 Dec 02:00Z are 17 Dec J5662 graphics composite checks). Already satisfied: J5748 driver acceptance, J5744 Simpson v03 KEEP_START_ONLY, J5747 Morton v02, J5743 guide v03 merged (79aa3b39). Needs: Flow activity-coverage guard clearance, Chief commission of a corrected P4:09b Squire start from the merged v03 guide, and independent non-producer acceptance before J5729 can close. Preserve J5717/J5668/J5669/J5678/J4643/J4644 and Ben watch; no generation, spend or live change.",
+        "check_at": "2026-12-22T18:15:00Z",
+        "last_recheck": "J6562",
+        "checked_at": "2026-12-21T18:14:18+00:00",
+        "checked_by": "macbook-2"
       },
       "escalated_at": "2026-12-13T08:53Z"
     },
