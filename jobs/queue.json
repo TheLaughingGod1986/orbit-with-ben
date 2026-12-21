@@ -1,5 +1,5 @@
 {
-  "next_id": 6579,
+  "next_id": 6580,
   "jobs": [
     {
       "id": "J0001",
@@ -606514,6 +606514,37 @@
       "due": "2027-01-08T12:00:00Z",
       "kind": "assembly",
       "plain": "Downloads and checks the IWM archive photos for the Atlantic Wall film",
+      "mini_only": true
+    },
+    {
+      "id": "J6579",
+      "title": "WW2 021 Atlantic Wall: map verified archive pool and code maps to all v06 beats and open review PR",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Delegated Chief review of J6548 (gemini, 21 Dec, J4146 split 5 of 5): Runs after US archive batch 1 (J6577), UK Crown IWM batch 2 (J6578), and the coast/beach code maps (J6576) are complete. Reconcile all 119 locked 01_Script/SCRIPT.md v06 beats (B001-B119, NARRATION_v06.txt SHA-256 dbeed997c5eb3b45e82cbb04d4a031f0391d51a733ceb70be9d1e91209e7c85f) against the verified archive pool ($STUDIO_SCRATCH/ww2-021-archive_v01/) and coast/beach code maps ($STUDIO_SCRATCH/ww2-021-code_maps_v01/). Substitute verified archive spares onto replaceable non-map schematic beats to lift archive screen time from the 58.08% planning baseline to >=66.7% (two-thirds target), and verify every Rule 1, 5 and 13 check: full-bleed 16:9 archive crops (no beige borders), first 60 s full-bleed archive (opening schematics <=8 s), unbroken static holds <=12 s, same-ID repeat spacing >=60 s by archive asset ID, zero boilerplate/colliding labels on code maps, Rule 5 licences and exact SHA-256s logged in 03_Picture/ARCHIVE_PROVENANCE.md, zero Nazi insignia in first 30 s / zero bodies. Stage/sync the verified pool to NAS (01:00-06:00 London window for bulk transfer to /Volumes/data/studio-live/ww2/02_Video-Projects/021_Atlantic-Wall-2400-Miles-Broke-In-Hours/03_Picture/archive_v01/ + code_maps_v01/, or /Volumes/nas-staging SSD share with SHA-256 verification). Open a consolidated ww2 PR with the verified v06 picture plan, updated ARCHIVE_PROVENANCE.md and status.json (zero media in git; title provisional for J6211; cut waits until after J6549 voice-over) and park for Chief. Bounded <=25 min. GBP 0.\n",
+      "ref": "J6548",
+      "film": "021",
+      "stage": "picture",
+      "after": "J6578",
+      "eta_min": 25,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-21T19:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-21T19:05Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Reconcile all 119 v06 beats against J6577/J6578 archive pool and J6576 code maps for >=2/3 archive screen time; open ww2 PR",
+      "due": "2027-01-08T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Maps all verified archive photos and maps to Atlantic Wall script beats and opens the review PR",
       "mini_only": true
     }
   ],
