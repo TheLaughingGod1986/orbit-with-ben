@@ -605277,9 +605277,14 @@
           "at": "2026-12-21T18:10Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-21T18:11Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Await non-gemini Chief ruling on J6247 / HOS PR #1197 (Part 01 VO), live Flow UI pricing & ai_spend reconciliation, and separate Chief build commission",
+      "remaining_action": "Check whether HOS 137's VO ruling, Flow pricing and build commission are now in place",
       "kind": "review",
       "recheck_of": "J6232",
       "due": "2026-12-21T18:00:00+00:00",
@@ -605295,11 +605300,17 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-21T18:10Z",
+        "at": "2026-12-21T18:11Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read job history",
+          "Check the three conditions",
+          "Record wait and finish"
+        ]
+      },
+      "taskKeys": [
+        "HOS:137"
+      ]
     },
     {
       "id": "J6566",
