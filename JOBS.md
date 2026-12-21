@@ -99,13 +99,25 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6557 | mini | open (after J6556) | – | – | 001 upload · studio · WW2 001 Mulberry Harbours: arm a 3-way thumbnail Test & Compare (ek9F61FVYqY) |  |
 | J6561 | mini | open | – | – | review · Verify condition for J5717 |  |
 | J6563 | mini | open | – | – | review · Verify condition for J5926 |  |
-| J6567 | mini | claimed | gemini | 2026-12-21T18:51Z | studio · First-day check at 48 h: "The Engineer Who Tested a Dam-Busting Bomb With His Children's Marbles" (-wX7mzNM4DY) |  |
 | J6568 | mini | open | – | – | studio · First-day check at 6 h: "Is Titan Just a Dry Desert?" (yDwDH-MV2wc) |  |
 | J6569 | mini | open (after J6269) | – | – | review · `gemini-argon` · Retention autopsy (48h): "The Engineer Who Tested a Dam-Busting Bomb With His Children's M" (-wX7mzNM4DY) |  |
 | J6570 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
 
 Recently finished:
 
+- J6567 done: First-day check at 48 h: "The Engineer Who Tested a Dam-Busting Bomb With His Children's Marbles" (-wX7mzNM4DY) ("The Engineer Who Tested a Dam-Busting Bomb With His Children's Marbles" (-wX7mzNM4DY) · Field Order History · long · went live Sat 19 Dec 17:00 London
+At 48 h: views 17 · Studio rank 3 of 9 · impressions 87 · click rate 3.4% · pinned question there · average viewed 47.0%
+
+Verdict: AHEAD
+  - 17 views at 48 h; the last 8 checked at the same age had 4 (median).
+  - Studio ranks it 3 of 9 against our latest videos at the same age.
+  - By the next morning it had 3 views; the 8 before it had 2 (median).
+
+Do now
+  - Nothing to fix.
+
+Carry forward
+  - A strong start is a lesson too: note what is different about this one.)
 - J6566 done: Verify condition for J6390 (Condition UNMET at 18:10Z 21 Dec 2026: HOS PR #1220 still OPEN at head 280c1be3; HOS release contract check still FAILURE (run 50550621087, [schedule.past] on 011 manifest; 013 manifest PASSes); HOS origin/main (6492b505) 011 PACKAGE_MANIFEST.json still schedule 2026-12-17T18:00:00.000Z (last touched 068e1d87, 25 Nov) despite 18 Dec Chief ruling 47fcf679 moving 011 air to 11 Feb 2027 provisional. Only open PR touching 011 manifest is #1025 (keeps 17 Dec); no active queue job updates it; no new ruling on #2029 (read to #7921835302) or HOS desk #180. Kept J6390 blocked, recorded wait (--recheck J6566, --type input, --check-at 2026-12-22T01:00:00Z). £0, read-only verification (no PR opened).)
 - J6565 done: Verify condition for J6232 (NOT MET at 18:20Z: HOS PR #1197 (J6247 Part 01 listen) still OPEN at b1a2289c with no Chief ruling; no Flow price check or ai_spend reconciliation for HOS 137 (no 137 commit since 18 Dec); no Chief build commission. J6232 kept blocked, wait --recheck J6565, next check 2026-12-22T06:00Z. No spend, no PR.)
 - J6564 done: Verify condition for J6044 (NOT MET (verified 2026-12-21T18:13Z): J6044 kept blocked; wait recorded via jobs.py wait --recheck J6564 (commit 0a326a90d5, next check 2026-12-22T18:00Z, type=input). Since J6411 (19 Dec 12:30Z): no queue job (J6412..J6566) commissions a replacement HOS 011 P3:08b still or proof-source observation; HOS main d4562eb9..6492b505 touches only HOS 013 thumbs v02 (PR1218), J6423 audit (PR1219), and J5989/J6472/J6476-J6498 archive prep (PR1131/1132/1221/1222/1224/1225); HOS desk #694 (through #7887580115), studio thread #2029 (through #7921907755), and NAS 011 Generated-Clips (newest J6046_p3_08b_v05, 15 Dec, ruled FIX) show no new replacement still or ruling. Updated state: J6160 cancelled as superseded (J6413, 19 Dec) and HOS draft PR #1159 closed unmerged (9c0e7f89). J6195 (0 Creates), J6196 FIX (PR1185 open at e99bd06d), J6197 Chief FIX / NO IMAGE ACCEPTANCE (PR1187 merged), J6224 disabled v06 only (proof-source observation boundary unmet), revoked hash a470244a, J6115 STOP, J6116/J6117, J6044 first-attempt evidence & HOS draft #1139 (183810a7), J5924, J6046, and all film/Ben-watch holds preserved. Verification only; no code PR needed, GBP 0 / 0 credits, no NAS/YouTube changes.)
@@ -115,4 +127,3 @@ Recently finished:
 - J6558 done: Verify condition for J2537 (NOT MET verified 21 Dec 18:08Z: J2537 hold updated (--type input --recheck J6558, check_at 2026-12-22T18:00:00Z). Local commit 83f0d2ff5a still unpublished (no remote ref, no Chief publication ruling), J5741 still open, HOS SUPPORT_REQUEST.md unsent, J3012/J3962 blocked to 23 Dec with studio_split streak 0/7 (last row 2026-12-11).)
 - J6556 done: WW2 001 Mulberry Harbours: two new close-crop thumbnail options for a 3-way Test & Compare (Built two archive-photo candidates and 168 px preview; sources, hashes and builder in WW2 PR 525. Media on film NAS 08_Thumbs/J6556. Independent review and Studio arming remain; GBP 0.)
 - J6554 done: WW2 006 Mosquito: two new close-crop thumbnail options for a 3-way Test & Compare (Built two archive-photo thumbnail candidates D/E, checked at 168 px; source and delivery hashes verified. PR 528 checks green. Images on shared film store; separate Studio test job follows review.)
-- J6552 done: WW2 018 Stuka: two new close-crop thumbnail options for a 3-way Test & Compare (Built B PILOT BLACKOUT and C AUTO PULL-OUT from two USAAF photos; inspected phone sheet; recipes and media paths in WW2 PR 529. No live changes. Test waits for closed 15-21 Dec Pacific window and J5227 read.)
