@@ -608559,17 +608559,26 @@
           "at": "2026-12-21T21:20Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-21T21:21Z",
+          "by": "macbook",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Field Order History rules review FY9D-R2ORPo post-swap 48h",
+      "remaining_action": "Reading LEARNINGS.md and checking J6551 status",
       "kind": "review",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-21T21:20Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-21T21:21Z",
         "by": "macbook",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read RULES, LEARNINGS and 015 post-swap read",
+          "Evaluate open predictions and J6551 status",
+          "Update LEARNINGS.md (and RULES.md if warranted)",
+          "Open ww2-channel PR and report"
+        ]
       }
     }
   ],
