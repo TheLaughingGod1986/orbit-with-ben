@@ -107,7 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6579 | mini | open (after J6578) | – | – | 021 picture · assembly · WW2 021 Atlantic Wall: map verified archive pool and code maps to all v06 beats and open review PR | J6548 |
 | J6580 | any | open | – | – | chief · Chief review & merge: FOH 015 Higgins post-swap 48h read (PR #532, J6359) | ww2-channel PR #532 |
 | J6581 | mini | open | – | – | 021 picture · for gemini · review · `gemini-argon` · WW2 021: independent review of Atlantic Wall map pool | J6576 |
-| J6582 | mini | open | – | – | review · Verify condition for J6521 |  |
+| J6582 | mini | claimed | macbook-2 | 2026-12-21T22:06Z | review · Verify condition for J6521 |  |
 
 Recently finished:
 
