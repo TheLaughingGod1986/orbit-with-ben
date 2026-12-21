@@ -105,6 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6585 | mini | blocked | gemini | – | 013 vo · review · WW2 013 Ghost Army: independent listening and VO recommendation |  |
 | J6587 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6591 | mini | blocked | claudecode | – | for claudecode · assembly · Publish J6577 via Claude Code after privacy review (e545fd089c) |  |
+| J6592 | mini | open | – | – | review · Field Order History rules review FY9D-R2ORPo post-swap 48h | ww2-channel PR #532; J6359; J6580 |
 
 Recently finished:
 
