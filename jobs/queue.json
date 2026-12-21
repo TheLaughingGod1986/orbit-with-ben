@@ -1,5 +1,5 @@
 {
-  "next_id": 6577,
+  "next_id": 6578,
   "jobs": [
     {
       "id": "J0001",
@@ -606453,6 +606453,37 @@
       "due": "2027-01-08T12:00:00Z",
       "kind": "chart",
       "plain": "Draws the coast and Normandy beach maps for the Atlantic Wall film"
+    },
+    {
+      "id": "J6577",
+      "title": "WW2 021 Atlantic Wall: harvest and verify US federal PD archive stills (batch 1 of 2)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Delegated Chief review of J6548 (gemini, 21 Dec, J4146 split 3 of 5): WW2 021 Atlantic Wall script v06 is locked (ww2 021 01_Script/CHIEF_LOCK_v06.md). Harvest, verify Rule 5 licence (US federal PD only: NARA, US Army Signal Corps 111-SC/SC, US Coast Guard 26-G, USAAF 342-FH, NHHC 80-G; never wire/agency/Bundesarchiv/private), and visually inspect the 21 active US Federal PD stills used in 01_Script/SCRIPT.md v06 (reusing the 3 already verified masters in NAS 08_Thumbs/J5467_v01/sources/: 26-G-2398, SC 191331, 111-SC-275759; pulling full-res >=1280 px for SC 275830 or a verified Rule-5 replacement) plus 6-8 verified US Federal PD Normandy/Atlantic Wall spares (including unused ARCHIVE_PROVENANCE.md candidates such as NARA 196300, 80-G-231250 where fit) to lift archive screen time toward Rule 1's two-thirds target. Check every downloaded image for resolution (>=1280 px wide), full-bleed 16:9 crop safety (no wide beige borders), and Rule 13 ad safety (zero Nazi insignia in first 30 s, zero bodies/gore). Stage verified files + SHA256SUMS.txt in $STUDIO_SCRATCH/ww2-021-archive_v01/us/ (bulk NAS copy runs only in 01:00-06:00 London window or via /Volumes/nas-staging; never wake NAS drives for daytime bulk moves). Commit batch-1 manifest and visual inspection log in a ww2 branch (zero media in git). Bounded <=25 min. GBP 0.\n",
+      "ref": "J6548",
+      "film": "021",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 25,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-21T19:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-21T19:05Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Download, SHA-256 verify, and visually inspect the 21 active US Federal PD stills plus 6-8 spares",
+      "due": "2027-01-08T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Downloads and checks the US archive photos for the Atlantic Wall film",
+      "mini_only": true
     }
   ],
   "focus": [
