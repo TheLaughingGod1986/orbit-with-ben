@@ -602789,9 +602789,14 @@
           "at": "2026-12-21T20:02Z",
           "by": "relay",
           "what": "condition verification queued: J6582"
+        },
+        {
+          "at": "2026-12-21T20:09Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-12-22T20:00:00Z"
         }
       ],
-      "remaining_action": "Chief to cancel duplicate unscoped refill J6521 per J6502/J6511 rulings (or issue bounded brief + NAS/public-idea inventory)",
+      "remaining_action": "Chief to cancel duplicate unscoped refill J6521 (and pause owb-short-from-locked refill) per J6502/J6511 rulings, or issue a new bounded brief + NAS/public-idea inventory",
       "kind": "assembly",
       "backlog": "owb-short-from-locked",
       "progress": {
@@ -602804,12 +602809,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Unmet Chief gate (J6502 c90616fdf0 / J6511 PR #2167 2c073e3c45): J6521 is an unchanged owb-short-from-locked refill duplicate with no new bounded brief, NAS/public-idea inventory, or newly locked OWB long since 20 Dec 13:22Z; needs Chief disposition (cancel and pause refill, or issue bounded brief). Capability check: gemini passed audio_input+moving_video_input probe (19:38Z + 20:05Z session); codex has audio_input only; claudecode has neither.",
-        "check_at": "2026-12-21T21:02:48+00:00",
-        "last_recheck": "J6532",
-        "checked_at": "2026-12-20T20:06:26+00:00",
-        "checked_by": "gemini",
-        "recheck_task": "J6582"
+        "condition": "Unmet Chief gate (J6502 c90616fdf0 / PR #2163 merged b4b785bf19; J6511 2c073e3c45 / PR #2167 merged b6c938cabf): verified 2026-12-21T20:10Z — J6521 remains an unchanged owb-short-from-locked refill duplicate (body sha 605823f90a5a == cancelled J6511) with no Chief disposition, no new bounded brief or NAS/public-idea inventory, and no newly locked OWB long since 20 Dec 13:22Z; needs Chief disposition (cancel J6521 and pause owb-short-from-locked refill, or issue bounded brief). Prior Mini capability note (20 Dec): gemini passed audio_input+moving_video_input probe; codex audio_input only; claudecode neither.",
+        "check_at": "2026-12-22T20:00:00Z",
+        "last_recheck": "J6582",
+        "checked_at": "2026-12-21T20:09:30+00:00",
+        "checked_by": "macbook-2"
       },
       "required_capabilities": [
         "audio_input",
