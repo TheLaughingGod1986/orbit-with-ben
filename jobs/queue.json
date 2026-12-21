@@ -605003,9 +605003,14 @@
           "at": "2026-12-21T18:14Z",
           "by": "macbook",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-21T18:15Z",
+          "by": "macbook",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Retime the anesthesia opening and downstream cues once J5668's corrected scene plates are independently accepted",
+      "remaining_action": "Inspecting linked HOS 011 jobs, PRs, and NAS/repo evidence",
       "kind": "review",
       "recheck_of": "J5678",
       "due": "2026-12-14T10:00:00+00:00",
@@ -605019,12 +605024,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-21T18:05Z",
-        "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-21T18:15Z",
+        "by": "macbook",
+        "plan": [
+          "Read rules and inspect J5678/J5668/J5669",
+          "Verify linked jobs, PRs, and HOS evidence",
+          "Update J5678 state and close J6560",
+          "Post studio thread report"
+        ]
       }
     },
     {
