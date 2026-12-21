@@ -94,7 +94,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6553 | mini | blocked | gemini | – | 018 upload · studio · WW2 018 Stuka: arm a 3-way thumbnail Test & Compare (YR4Hbvg5-iw) |  |
 | J6555 | mini | open (after J6554) | – | – | 006 upload · studio · WW2 006 Mosquito: arm a 3-way thumbnail Test & Compare (9YeKm3e2xto) |  |
 | J6557 | mini | open (after J6556) | – | – | 001 upload · studio · WW2 001 Mulberry Harbours: arm a 3-way thumbnail Test & Compare (ek9F61FVYqY) |  |
-| J6561 | mini | open | – | – | review · Verify condition for J5717 |  |
+| J6561 | mini | claimed | claudecode | 2026-12-21T22:04Z | review · Verify condition for J5717 |  |
 | J6563 | mini | open | – | – | review · Verify condition for J5926 |  |
 | J6569 | mini | open (after J6269) | – | – | review · `gemini-argon` · Retention autopsy (48h): "The Engineer Who Tested a Dam-Busting Bomb With His Children's M" (-wX7mzNM4DY) |  |
 | J6570 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
