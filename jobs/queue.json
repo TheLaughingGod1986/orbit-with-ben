@@ -606124,21 +606124,34 @@
           "at": "2026-12-21T19:10Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-21T19:11Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done: Claimed J6568 for OWB:032 Short yDwDH-MV2wc; starting read-only Studio CDP 9223 inspection."
         }
       ],
-      "remaining_action": "Read the Short's Studio numbers 6 h after it went live, record them and give the verdict",
+      "remaining_action": "Reading upload package and inspecting Studio Content for yDwDH-MV2wc",
       "due": "2026-12-21T20:03:00Z",
       "kind": "studio",
       "launch": "yDwDH-MV2wc@6",
       "plain": "Check how \"Is Titan Just a Dry Desert?\" is doing 6 hours after it went live",
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-21T19:10Z",
+        "of": 4,
+        "at": "2026-12-21T19:11Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read upload package and check Studio Content",
+          "Read Studio Analytics 6h metrics",
+          "Record check and run launch_check judge",
+          "Close or park for Chief and report"
+        ],
+        "note": "Claimed J6568 for OWB:032 Short yDwDH-MV2wc; starting read-only Studio CDP 9223 inspection."
+      },
+      "taskKeys": [
+        "OWB:032"
+      ]
     },
     {
       "id": "J6569",
