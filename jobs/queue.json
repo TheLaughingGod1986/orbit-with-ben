@@ -604244,10 +604244,10 @@
       "stage": "picture",
       "after": "",
       "eta_min": 180,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "codex",
+      "since": "2026-12-21T22:03Z",
+      "eta": "2026-12-22T01:03Z",
       "created_by": "claude",
       "created_at": "2026-12-20T23:39Z",
       "result": "",
@@ -604416,6 +604416,11 @@
           "at": "2026-12-21T22:00Z",
           "by": "codex",
           "what": "reopened: Correcting my premature publication hold: this is an unfinished checkpoint, and the explicit instruction says a refused checkpoint push must not stop assembly. Commit 80d2f80 remains only on /Volumes/MiniWork/scratch/J6538-wt branch codex/J6538-liberty-picture; no retry or indirect publication attempted. Three mechanism candidates built and NAS hashes verified. Continue remaining archive verification/allocation and full cut before final publication. Read J6538_HANDOFF_v02.md. Existing tmux J6538-titles and J6538-harvest remain; .done files absent, do not duplicate. Progress remains 0/4."
+        },
+        {
+          "at": "2026-12-21T22:03Z",
+          "by": "codex",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Verify the remaining archive, allocate pictures and assemble the first Liberty Ships cut",
@@ -604424,7 +604429,15 @@
       "plain": "Builds the picture for the Liberty Ships film on its finished narration, ready for checking",
       "taskKeys": [
         "WW2:012"
-      ]
+      ],
+      "progress": {
+        "step": 0,
+        "of": 3,
+        "at": "2026-12-21T22:03Z",
+        "by": "codex",
+        "default_plan": true,
+        "note": "Starting: check the brief, complete the work, verify the result"
+      }
     },
     {
       "id": "J6539",
