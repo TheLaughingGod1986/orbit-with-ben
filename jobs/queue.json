@@ -1,5 +1,5 @@
 {
-  "next_id": 6558,
+  "next_id": 6567,
   "jobs": [
     {
       "id": "J0001",
@@ -228634,6 +228634,11 @@
           "at": "2026-12-19T09:29Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-20T10:00:00Z"
+        },
+        {
+          "at": "2026-12-21T18:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J6558"
         }
       ],
       "remaining_action": "Decide Chief disposition of unpublished reconciliation note in local commit 83f0d2ff5a (9YeKm3e2xto.json already cleaned in 046eb825c0), track Ben sending HOS SUPPORT_REQUEST.md, and wait for J3012/J3962 studio move before Orbit history stage 6",
@@ -228664,10 +228669,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (J6406, claudecode, 19 Dec 11:0xZ): (1) local commit 83f0d2ff5a still only on local branch codex/j2537-closeout-20261212 (branch -a --contains shows no remote; ls-remote has no j2537 ref; jobs/reviews/J2537/ absent on main); no Chief publication disposition in queue, thread or main commits since 18 Dec 09:30Z. (2) cloud-ack J5741 still open; HOS J3532 SUPPORT_REQUEST.md still Ben's to send. (3) Orbit stage 6 still waits on studio move: J3012 and J3962 blocked, holds dated 23 Dec; studio_split streak still 0 of 7 (history.jsonl last row 11 Dec). All prior Ben rewrite approvals remain valid.",
-        "check_at": "2026-12-20T10:00:00Z",
+        "check_at": "2026-12-21T19:01:07+00:00",
         "last_recheck": "J6406",
         "checked_at": "2026-12-19T09:29:21+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6558"
       }
     },
     {
@@ -382758,6 +382764,11 @@
           "at": "2026-12-17T09:07Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-21T09:00:00Z"
+        },
+        {
+          "at": "2026-12-21T18:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J6559"
         }
       ],
       "remaining_action": "Independent Chief permanent-quarantine/reconciliation ruling on iyvWYFP_ETA 23 Nov anomaly and channel watch-minute gaps (unchanged across 4 reads: 1, 3, 7, 10 Dec; next input check 2026-12-14 09:00Z)",
@@ -382794,10 +382805,11 @@
       "hold": {
         "type": "input",
         "condition": "Observed 2026-12-17 09:06Z (J6254, Mini read-only YTA API, data populated through 2026-12-14): iyvWYFP_ETA 23 Nov anomaly persists unchanged - single day 2026-11-23 = 5v / 1 engaged / 9m / 583s AVD / 2,242.75% APV; lifetime 2026-11-01..12-16 = 1,080v / 442 engaged / 147m / 17s / 67.49% APV (no new views since 11 Dec). Channel 23 Nov = 61v / 20 eng / 16m (daily sum 16m) vs per-video sum 13m (3m gap, 0 view gap). Channel total vs daily-sum vs per-video watch-minute gaps persist with 0 view and 0 engaged-view gap: last7 requested 12-09..12-15 (data to 12-14) 483 / 479 / 474m on 3,270v; last28 11-18..12-15 (data to 12-14) 1,726 / 1,711 / 1,701m on 11,729v. Across 6 reads over 17 days (1, 3, 7, 10, 14, 17 Dec) settled 23 Nov figures have not moved; un-quarantine or closeout needs an independent Chief reconciliation ruling (J4276 kept the quarantine but did not rule on reconciliation). Quarantine intact; no rule promotion; GBP0 spend.",
-        "check_at": "2026-12-21T09:00:00Z",
+        "check_at": "2026-12-21T19:01:07+00:00",
         "last_recheck": "J6254",
         "checked_at": "2026-12-17T09:07:30+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6559"
       }
     },
     {
@@ -531438,6 +531450,11 @@
           "at": "2026-12-18T04:57Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-18T19:00:00Z"
+        },
+        {
+          "at": "2026-12-21T18:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J6560"
         }
       ],
       "remaining_action": "Retime the anesthesia opening and downstream cues once J5668's corrected scene plates are independently accepted",
@@ -531464,10 +531481,11 @@
       "hold": {
         "type": "input",
         "condition": "J5668 corrected cleared scene plates independently accepted. NOT MET at 04:58Z 18 Dec (J6335, claudecode): J5668 still blocked (last recheck J6298 17 Dec 18:42Z: no corrected window for all 38 rows, none independently accepted; J5717/J5729/J5924/J6044/J6046 still blocked, no accepted P4:09a or P3:08b still; next J5668 check 18 Dec 18:45Z). J5669 acceptance open, no entry since 12 Dec 23:36Z. HOS PRs #1047/#1050/#1076 OPEN with 0 reviews (#1060 merged). Reopen J5678 only after J5668 plates are accepted.",
-        "check_at": "2026-12-18T19:00:00Z",
+        "check_at": "2026-12-21T19:01:07+00:00",
         "last_recheck": "J6335",
         "checked_at": "2026-12-18T04:57:51+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6560"
       }
     },
     {
@@ -534865,6 +534883,11 @@
           "at": "2026-12-17T23:41Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-21T12:00:00Z"
+        },
+        {
+          "at": "2026-12-21T18:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J6561"
         }
       ],
       "remaining_action": "Wait for HOS 011 Flow coverage guard decision (J6207 / HOS PR #1178), separate bounded Chief P4:09b Squire start commission, and J5729 closure",
@@ -534890,7 +534913,8 @@
       "hold": {
         "type": "input",
         "condition": "Chief ruling (gemini, 17 Dec 23:40Z, answering J6315 / #7824615233): independently ACCEPTED J5743 Squire guide v03 (NAS clean fbb0b249 / labelled ad63e984, 10/10 visual match vs L0057829 3adae8ba), PROMPT_P4_09b_v04.json (brief_v04 31a76945, byte-identical Liston spec) and ACCOUNTING_AUDIT.json (P4 pre-Create snapshot NOT RECOVERABLE), and merged HOS PR #1060 (e5afdfee -> 79aa3b39). Live Flow commissioning of P4:09b start is HELD pending HOS 011 Flow activity-coverage guard resolution (J6207 / HOS PR #1178 independent review + Chief decision) and a separate bounded zero-credit Chief still commission, then independent P4:09b acceptance and J5729 closure. Taken off 6-hourly recheck loop (next check 21 Dec 12:00Z). HOS PR #1056 stays unmerged per J5742; J5668/J5669/J5678/J4643/J4644/J6115/J6195/Ben watch preserved.",
-        "check_at": "2026-12-21T12:00:00Z"
+        "check_at": "2026-12-21T19:01:07+00:00",
+        "recheck_task": "J6561"
       }
     },
     {
@@ -535980,6 +536004,11 @@
           "at": "2026-12-18T02:28Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-19T02:30:00Z"
+        },
+        {
+          "at": "2026-12-21T18:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J6562"
         }
       ],
       "remaining_action": "Wait for independent non-producer acceptance of J5754 still-driver repair (J5748 / HOS PR1060) and reviewed corrected Squire and Simpson v03 starts",
@@ -536006,10 +536035,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET, verified 18 Dec 02:2xZ in J6324 (prior J6097). Still missing: an accepted corrected P4:09b Squire start (031b7501 v02 was FIX in PR1061). Since J6097: no queue job J6098-J6323 commissions a Squire start (new HOS 011 jobs are the J6158-S1/P3:08b guard chain, graphics binding J6252/J6284, and verify tasks); HOS PR1060 (J5743 Squire guide v03 + driver fix, scripts/tests only, no image, no acceptance) merged 17 Dec 23:40Z as 79aa3b39; no other Squire/P4:09b commit on HOS origin/main 54759901 (125 commits since 16 Dec 02:00Z); no P4_09b/Squire file on NAS 011 folder newer than 16 Dec 02:00Z; PR1056 (J5729 stills) still OPEN draft, 0 reviews. Already satisfied: J5748 driver acceptance, J5744 Simpson v03 KEEP_START_ONLY, J5747 Morton v02, J5743 guide merged. Needs a Chief commission of a Squire start from the merged v03 guide, then independent acceptance, before J5729 can close. Preserve J5717/J5668/J5669/J5678/J4643/J4644 and Ben watch; no generation, spend or live change.",
-        "check_at": "2026-12-19T02:30:00Z",
+        "check_at": "2026-12-21T19:01:07+00:00",
         "last_recheck": "J6324",
         "checked_at": "2026-12-18T02:28:25+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6562"
       },
       "escalated_at": "2026-12-13T08:53Z"
     },
@@ -553005,6 +553035,11 @@
           "at": "2026-12-20T01:15Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-21T01:00:00Z"
+        },
+        {
+          "at": "2026-12-21T18:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J6563"
         }
       ],
       "remaining_action": "Wait for fresh Claude Chief acceptance of HOS PR 1131 (7c7677d4) and PR 1221 (J6472), controller integration/review, and bounded 01:00-06:00Z single-row copy proof",
@@ -553027,10 +553062,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (J6470 recheck, 20 Dec 2026 01:15Z): Progress today - HOS PR 1132 (J5998 FIX A-D, 84ace13b) merged to HOS main 5599174d at 00:47Z, unified PR 1131 updated to 7c7677d4 at 01:02Z, and J6472 independent Gemini re-verification opened PR 1221 (28280a00, ACCEPT rec) at 01:10Z. Still unmet - HOS PR 1131 (7c7677d4) and PR 1221 (28280a00) remain OPEN (0 comments, 0 reviews), legacy PRs 1122/1127/1128/1129 remain OPEN, J5989 still blocked (in Chief duties for Claude), J5996 still open, OWB jobs/reviews/J5989 unchanged since c6e49de1c7. No fresh Claude Chief acceptance yet, no controller integration/review (supervisor, namespace wiring, lease, mount pinning, probes, 13-row audit, 4-removed-root disposition), and no separately authorised bounded 01:00-06:00Z single-row copy proof. NAS mounted but J5926 stays STOPPED and J4659 held; zero files moved or touched. Recheck at next NAS window 2026-12-21T01:00Z; never release from date alone.",
-        "check_at": "2026-12-21T01:00:00Z",
+        "check_at": "2026-12-21T19:01:07+00:00",
         "last_recheck": "J6470",
         "checked_at": "2026-12-20T01:15:57+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J6563"
       }
     },
     {
@@ -562901,6 +562937,11 @@
           "at": "2026-12-19T12:29Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-20T06:00:00Z"
+        },
+        {
+          "at": "2026-12-21T18:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J6564"
         }
       ],
       "remaining_action": "Wait for a new Chief-commissioned replacement P3:08b still, its independent review and separate Chief acceptance",
@@ -562928,10 +562969,11 @@
       "hold": {
         "type": "input",
         "condition": "No replacement P3:08b still is independently accepted. Rechecked 19 Dec 12:30Z (J6411): since J6363 no queue job commissions a P3:08b successor and no HOS PR/merge touches P3:08b (HOS main 47fcf679..d4562eb9 = HOS 013 thumbnails J6304/J6308 and HOS 137 thumb C v03 J6361/J6362 only). J6195 no output; J6196 FIX (PR1185 still unmerged), J6197 Chief FIX / NO IMAGE ACCEPTANCE (PR1187); J6160 successor adapter still blocked (HOS draft #1159); old hash a470244a revoked. Needs: new Chief-commissioned successor still produced, independent review, separate Chief acceptance. J6115 STOP, J6116/J6117, J6044 first-attempt evidence, HOS draft 1139 at 183810a7, J5924 and all film/Ben-watch holds preserved.",
-        "check_at": "2026-12-20T06:00:00Z",
+        "check_at": "2026-12-21T19:01:07+00:00",
         "last_recheck": "J6411",
         "checked_at": "2026-12-19T12:29:17+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6564"
       },
       "escalated_at": "2026-12-15T14:25Z"
     },
@@ -578414,6 +578456,11 @@
           "at": "2026-12-20T00:52Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-20T07:00:00Z"
+        },
+        {
+          "at": "2026-12-21T18:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J6565"
         }
       ],
       "remaining_action": "Await non-gemini Chief ruling on J6247 / HOS PR #1197 (Part 01 VO), live Flow UI pricing & ai_spend reconciliation, and separate Chief build commission",
@@ -578448,10 +578495,11 @@
       "hold": {
         "type": "input",
         "condition": "Verified NOT MET at 2026-12-20T00:54Z (J6468), unchanged for HOS 137 since J6403: (1) non-gemini Chief long-VO ruling on J6247 / HOS PR #1197 still pending (PR #1197 OPEN at head b1a2289c, 0 comments/reviews, updatedAt 2026-12-17T06:45:31Z; 137 status.json stages.vo=doing, J6027 conditional VO PASS not in effect; 0 HOS #694 posts on 137); (2) live Flow UI pricing confirmation for HOS 137 (Omni 1.2 Flash 6s/8s, Nano Banana 2.1 16:9/9:16, Veo 3.1 Lite LP vs standard — note OWB J6433 on 19 Dec 20:20-20:30Z observed Lower Priority absent from live /video menu and spent 10 cr on OWB Quadrantids leaving live 9,970 vs ledger pre-spend record 9,980) and HOS 137 ai_spend reconciliation still pending (no HOS 137 commit since e62287b9 on 18 Dec; HOS merges since J6403 are PR #1219 audit, PR #1218 HOS 013 thumbs, PR #1132 J5998); (3) no separate Chief HOS 137 build commission queued or posted in QUEUE.json, OWB #2029, or HOS #694. J6243 v04 picture plan remains PASSED for planning only (PR #1193, Chief PR #1200; generation_authorized=false, cap=0 cr).",
-        "check_at": "2026-12-20T07:00:00Z",
+        "check_at": "2026-12-21T19:01:07+00:00",
         "last_recheck": "J6468",
         "checked_at": "2026-12-20T00:52:27+00:00",
-        "checked_by": "gemini"
+        "checked_by": "gemini",
+        "recheck_task": "J6565"
       }
     },
     {
@@ -581753,13 +581801,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-17T11:15Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-17T11:10Z",
-      "result": "Waiting for: FOH:014 -wX7mzNM4DY 48h window (19-20 Dec Pacific) is read at or after Mon 21 Dec 2026 17:05Z",
+      "result": "",
       "history": [
         {
           "at": "2026-12-17T11:10Z",
@@ -581790,26 +581838,17 @@
           "at": "2026-12-20T09:39Z",
           "by": "claude",
           "what": "16 h read from Ben's Studio screenshots (09:37 London 20 Dec; published 17:00Z 19 Dec, thumbnail swap A -> E1 at 22:57Z, about 6 h in): 37 impressions, 2.7% CTR, 6 views, 1.3 h watch time, average view duration about 16:4x of 22:29 (about 74%). Views by source: Suggested 50%, Browse 33.3%, End screens 16.7%; external sites: not enough data. Most impressions came after the swap (the curve climbs from about 6 h in). The 48 h read should split impressions and CTR before and after 22:57Z where Studio allows."
+        },
+        {
+          "at": "2026-12-21T18:01Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-21T17:05:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Wait until 21 Dec 17:05Z (48h post-launch), then collect and import strict 19-20 Dec Pacific read",
       "due": "2026-12-22T12:00:00Z",
       "kind": "studio",
-      "plain": "Reads Dambusters' 48-hour stranger reach, CTR, search terms and retention after 19 Dec launch",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-17T11:15Z",
-        "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "FOH:014 -wX7mzNM4DY 48h window (19-20 Dec Pacific) is read at or after Mon 21 Dec 2026 17:05Z",
-        "check_at": "2026-12-21T17:05:00Z",
-        "release": "auto"
-      }
+      "plain": "Reads Dambusters' 48-hour stranger reach, CTR, search terms and retention after 19 Dec launch"
     },
     {
       "id": "J6270",
@@ -588996,13 +589035,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "gemini",
-      "since": "2026-12-18T10:47Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-18T10:43Z",
-      "result": "Waiting for: WW2:015 FY9D-R2ORPo post-swap 48h completed Pacific days (19-20 Dec 2026 PT, after 2026-12-18T10:42:07Z D1 thumbnail swap) ready at or after Mon 21 Dec 2026 12:00Z",
+      "result": "",
       "history": [
         {
           "at": "2026-12-18T10:43Z",
@@ -589033,28 +589072,20 @@
           "at": "2026-12-20T12:03Z",
           "by": "claude",
           "what": "Higgins FY9D-R2ORPo, Studio since published (Ben's screenshots, 11:58 London 20 Dec): 182 views, 154 engaged, 44.2 h watch time; average view duration 15:28 (69.2% of 22:22); 85% still watching at 0:30 (typical); the curve slides to about 66% by about 2:00, then stays flat at about 50-55% to the end. Impressions 724, CTR 1.8%. Views by source: Suggested 90.1%, Search 5.0%, Browse 2.8%, Other 1.6%, Direct 0.6%. Suggested from: 'The 1976 Nantucket Tanker Wreck' 56.6%, 'Why the Navy's PT Boats Needed a...' 14.0%, Sea Wolves 2.2%, 'Why can nobody find the biggest sh...' 2.2%, D-Day 80 Special 1.5%. Search terms: 'amphibious boat' and 'trap lore ross' (11.1% each). Device: TV 91.7% of watch time. Subscribers gained 0. 48 h real time 160 views. Readings: the hold is excellent; the click rate is the weak spot (it was swapped 18 Dec, so read post-swap days only); maritime-history Suggested is the engine; TV-heavy viewing may explain 0 subscribers."
+        },
+        {
+          "at": "2026-12-21T18:01Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-21T12:00:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Wait until Mon 21 Dec 12:00Z (after 19-20 Dec PT complete), then run post-swap read for FY9D-R2ORPo",
       "due": "2026-12-22T12:00:00Z",
       "kind": "studio",
       "plain": "Reads Higgins Boat stranger impressions, CTR by source, search terms and vidIQ rank after the 18 Dec D1 thumbnail swap",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-18T10:47Z",
-        "by": "gemini",
-        "note": "Queued by J6351 after 2026-12-18T10:42:07Z D1 thumbnail swap; placing auto-releasing date hold until 2026-12-21T12:00:00"
-      },
       "taskKeys": [
         "WW2:015"
-      ],
-      "hold": {
-        "type": "date",
-        "condition": "WW2:015 FY9D-R2ORPo post-swap 48h completed Pacific days (19-20 Dec 2026 PT, after 2026-12-18T10:42:07Z D1 thumbnail swap) ready at or after Mon 21 Dec 2026 12:00Z",
-        "check_at": "2026-12-21T12:00:00Z",
-        "release": "auto"
-      }
+      ]
     },
     {
       "id": "J6360",
@@ -591836,6 +591867,11 @@
           "at": "2026-12-20T13:01Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-21T02:40:00Z"
+        },
+        {
+          "at": "2026-12-21T18:01Z",
+          "by": "relay",
+          "what": "condition verification queued: J6566"
         }
       ],
       "remaining_action": "Merge the approved Darwin thumbnail records once the repository package check is green",
@@ -591870,10 +591906,11 @@
       "hold": {
         "type": "input",
         "condition": "UNMET at 14:40Z 20 Dec (J6510): HOS PR #1220 still OPEN, head 280c1be3; contract check still FAILURE (run 50550621087, [schedule.past]); origin/main 011 PACKAGE_MANIFEST.json still schedule 2026-12-17T18:00:00.000Z (last touched 068e1d87, 25 Nov) despite 18 Dec ruling 47fcf679 moving 011 air to 11 Feb 2027 provisional. Only open PR touching that manifest is #1025, which keeps 17 Dec. No queued job fixes it. Needs: authorized HOS 011 manifest schedule update on main (Chief), rerun PR #1220 checks, then Chief merge. Do not rebuild thumbnails or waive the contract.",
-        "check_at": "2026-12-21T02:40:00Z",
+        "check_at": "2026-12-21T19:01:07+00:00",
         "last_recheck": "J6510",
         "checked_at": "2026-12-20T13:01:46+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6566"
       }
     },
     {
@@ -592836,13 +592873,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-19T08:13Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-19T08:12Z",
-      "result": "Waiting for: Pure date hold: Studio read of 19-20 Dec Pacific needs both days complete plus processing lag; per J6348 Chief ruling check at 2026-12-21 17:10Z",
+      "result": "",
       "history": [
         {
           "at": "2026-12-19T08:12Z",
@@ -592863,25 +592900,16 @@
           "at": "2026-12-19T08:13Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-21T17:10:00Z"
+        },
+        {
+          "at": "2026-12-21T18:01Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-21T17:10:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "FOH 006 Mosquito (9YeKm3e2xto): Studio read of 19-20 Dec Pacific after the J6348 thumbnail + description fix (Rule 8 restart)",
       "kind": "studio",
-      "plain": "Check whether Mosquito's new thumbnail and description lifted clicks over 19-20 Dec",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-19T08:13Z",
-        "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "Pure date hold: Studio read of 19-20 Dec Pacific needs both days complete plus processing lag; per J6348 Chief ruling check at 2026-12-21 17:10Z",
-        "check_at": "2026-12-21T17:10:00Z",
-        "release": "auto"
-      }
+      "plain": "Check whether Mosquito's new thumbnail and description lifted clicks over 19-20 Dec"
     },
     {
       "id": "J6403",
@@ -600231,13 +600259,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
-      "by": "claudecode",
-      "since": "2026-12-20T09:04Z",
+      "status": "open",
+      "by": "",
+      "since": "",
       "eta": "",
       "created_by": "claudecode",
       "created_at": "2026-12-20T09:03Z",
-      "result": "Waiting for: Daily OWB comment check: not before 09:00 London on 21 Dec 2026",
+      "result": "",
       "history": [
         {
           "at": "2026-12-20T09:03Z",
@@ -600258,24 +600286,15 @@
           "at": "2026-12-20T09:04Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-21T09:00:00Z"
+        },
+        {
+          "at": "2026-12-21T18:01Z",
+          "by": "relay",
+          "what": "reopened: its start time 2026-12-21T09:00:00Z has come (release-at-time hold)"
         }
       ],
       "remaining_action": "Reply to new viewer comments on Orbit With Ben (daily)",
-      "kind": "studio",
-      "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-20T09:04Z",
-        "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      },
-      "hold": {
-        "type": "date",
-        "condition": "Daily OWB comment check: not before 09:00 London on 21 Dec 2026",
-        "check_at": "2026-12-21T09:00:00Z",
-        "release": "auto"
-      }
+      "kind": "studio"
     },
     {
       "id": "J6496",
@@ -604635,6 +604654,286 @@
       "due": "2026-12-24T12:00:00Z",
       "kind": "studio",
       "plain": "Starts a three-thumbnail test on the Mulberry Harbours film in YouTube Studio"
+    },
+    {
+      "id": "J6558",
+      "title": "Verify condition for J2537",
+      "needs": "any",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J2537: NOT MET (J6406, claudecode, 19 Dec 11:0xZ): (1) local commit 83f0d2ff5a still only on local branch codex/j2537-closeout-20261212 (branch -a --contains shows no remote; ls-remote has no j2537 ref; jobs/reviews/J2537/ absent on main); no Chief publication disposition in queue, thread or main commits since 18 Dec 09:30Z. (2) cloud-ack J5741 still open; HOS J3532 SUPPORT_REQUEST.md still Ben's to send. (3) Orbit stage 6 still waits on studio move: J3012 and J3962 blocked, holds dated 23 Dec; studio_split streak still 0 of 7 (history.jsonl last row 11 Dec). All prior Ben rewrite approvals remain valid.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J2537 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-21T18:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-21T18:01Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Decide Chief disposition of unpublished reconciliation note in local commit 83f0d2ff5a (9YeKm3e2xto.json already cleaned in 046eb825c0), track Ben sending HOS SUP",
+      "kind": "review",
+      "recheck_of": "J2537",
+      "due": "2026-11-18T18:00:00+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6559",
+      "title": "Verify condition for J4089",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4089: Observed 2026-12-17 09:06Z (J6254, Mini read-only YTA API, data populated through 2026-12-14): iyvWYFP_ETA 23 Nov anomaly persists unchanged - single day 2026-11-23 = 5v / 1 engaged / 9m / 583s AVD / 2,242.75% APV; lifetime 2026-11-01..12-16 = 1,080v / 442 engaged / 147m / 17s / 67.49% APV (no new views since 11 Dec). Channel 23 Nov = 61v / 20 eng / 16m (daily sum 16m) vs per-video sum 13m (3m gap, 0 view gap). Channel total vs daily-sum vs per-video watch-minute gaps persist with 0 view and 0 engaged-view gap: last7 requested 12-09..12-15 (data to 12-14) 483 / 479 / 474m on 3,270v; last28 11-18..12-15 (data to 12-14) 1,726 / 1,711 / 1,701m on 11,729v. Across 6 reads over 17 days (1, 3, 7, 10, 14, 17 Dec) settled 23 Nov figures have not moved; un-quarantine or closeout needs an independent Chief reconciliation ruling (J4276 kept the quarantine but did not rule on reconciliation). Quarantine intact; no rule promotion; GBP0 spend.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4089 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-21T18:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-21T18:01Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Independent Chief permanent-quarantine/reconciliation ruling on iyvWYFP_ETA 23 Nov anomaly and channel watch-minute gaps (unchanged across 4 reads: 1, 3, 7, 10 De",
+      "kind": "review",
+      "recheck_of": "J4089",
+      "due": "2026-12-01T09:00:00+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6560",
+      "title": "Verify condition for J5678",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5678: J5668 corrected cleared scene plates independently accepted. NOT MET at 04:58Z 18 Dec (J6335, claudecode): J5668 still blocked (last recheck J6298 17 Dec 18:42Z: no corrected window for all 38 rows, none independently accepted; J5717/J5729/J5924/J6044/J6046 still blocked, no accepted P4:09a or P3:08b still; next J5668 check 18 Dec 18:45Z). J5669 acceptance open, no entry since 12 Dec 23:36Z. HOS PRs #1047/#1050/#1076 OPEN with 0 reviews (#1060 merged). Reopen J5678 only after J5668 plates are accepted.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5678 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-21T18:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-21T18:01Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Retime the anesthesia opening and downstream cues once J5668's corrected scene plates are independently accepted",
+      "kind": "review",
+      "recheck_of": "J5678",
+      "due": "2026-12-14T10:00:00+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6561",
+      "title": "Verify condition for J5717",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5717: Chief ruling (gemini, 17 Dec 23:40Z, answering J6315 / #7824615233): independently ACCEPTED J5743 Squire guide v03 (NAS clean fbb0b249 / labelled ad63e984, 10/10 visual match vs L0057829 3adae8ba), PROMPT_P4_09b_v04.json (brief_v04 31a76945, byte-identical Liston spec) and ACCOUNTING_AUDIT.json (P4 pre-Create snapshot NOT RECOVERABLE), and merged HOS PR #1060 (e5afdfee -> 79aa3b39). Live Flow commissioning of P4:09b start is HELD pending HOS 011 Flow activity-coverage guard resolution (J6207 / HOS PR #1178 independent review + Chief decision) and a separate bounded zero-credit Chief still commission, then independent P4:09b acceptance and J5729 closure. Taken off 6-hourly recheck loop (next check 21 Dec 12:00Z). HOS PR #1056 stays unmerged per J5742; J5668/J5669/J5678/J4643/J4644/J6115/J6195/Ben watch preserved.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5717 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-21T18:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-21T18:01Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for HOS 011 Flow coverage guard decision (J6207 / HOS PR #1178), separate bounded Chief P4:09b Squire start commission, and J5729 closure",
+      "kind": "review",
+      "recheck_of": "J5717",
+      "due": "2026-12-21T19:01:07+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6562",
+      "title": "Verify condition for J5729",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5729: NOT MET, verified 18 Dec 02:2xZ in J6324 (prior J6097). Still missing: an accepted corrected P4:09b Squire start (031b7501 v02 was FIX in PR1061). Since J6097: no queue job J6098-J6323 commissions a Squire start (new HOS 011 jobs are the J6158-S1/P3:08b guard chain, graphics binding J6252/J6284, and verify tasks); HOS PR1060 (J5743 Squire guide v03 + driver fix, scripts/tests only, no image, no acceptance) merged 17 Dec 23:40Z as 79aa3b39; no other Squire/P4:09b commit on HOS origin/main 54759901 (125 commits since 16 Dec 02:00Z); no P4_09b/Squire file on NAS 011 folder newer than 16 Dec 02:00Z; PR1056 (J5729 stills) still OPEN draft, 0 reviews. Already satisfied: J5748 driver acceptance, J5744 Simpson v03 KEEP_START_ONLY, J5747 Morton v02, J5743 guide merged. Needs a Chief commission of a Squire start from the merged v03 guide, then independent acceptance, before J5729 can close. Preserve J5717/J5668/J5669/J5678/J4643/J4644 and Ben watch; no generation, spend or live change.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5729 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-21T18:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-21T18:01Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for independent non-producer acceptance of J5754 still-driver repair (J5748 / HOS PR1060) and reviewed corrected Squire and Simpson v03 starts",
+      "kind": "review",
+      "recheck_of": "J5729",
+      "due": "2026-12-21T19:01:07+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6563",
+      "title": "Verify condition for J5926",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J5926: NOT MET (J6470 recheck, 20 Dec 2026 01:15Z): Progress today - HOS PR 1132 (J5998 FIX A-D, 84ace13b) merged to HOS main 5599174d at 00:47Z, unified PR 1131 updated to 7c7677d4 at 01:02Z, and J6472 independent Gemini re-verification opened PR 1221 (28280a00, ACCEPT rec) at 01:10Z. Still unmet - HOS PR 1131 (7c7677d4) and PR 1221 (28280a00) remain OPEN (0 comments, 0 reviews), legacy PRs 1122/1127/1128/1129 remain OPEN, J5989 still blocked (in Chief duties for Claude), J5996 still open, OWB jobs/reviews/J5989 unchanged since c6e49de1c7. No fresh Claude Chief acceptance yet, no controller integration/review (supervisor, namespace wiring, lease, mount pinning, probes, 13-row audit, 4-removed-root disposition), and no separately authorised bounded 01:00-06:00Z single-row copy proof. NAS mounted but J5926 stays STOPPED and J4659 held; zero files moved or touched. Recheck at next NAS window 2026-12-21T01:00Z; never release from date alone.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J5926 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-21T18:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-21T18:01Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for fresh Claude Chief acceptance of HOS PR 1131 (7c7677d4) and PR 1221 (J6472), controller integration/review, and bounded 01:00-06:00Z single-row copy proo",
+      "kind": "review",
+      "recheck_of": "J5926",
+      "mini_only": true,
+      "due": "2026-12-21T19:01:07+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6564",
+      "title": "Verify condition for J6044",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6044: No replacement P3:08b still is independently accepted. Rechecked 19 Dec 12:30Z (J6411): since J6363 no queue job commissions a P3:08b successor and no HOS PR/merge touches P3:08b (HOS main 47fcf679..d4562eb9 = HOS 013 thumbnails J6304/J6308 and HOS 137 thumb C v03 J6361/J6362 only). J6195 no output; J6196 FIX (PR1185 still unmerged), J6197 Chief FIX / NO IMAGE ACCEPTANCE (PR1187); J6160 successor adapter still blocked (HOS draft #1159); old hash a470244a revoked. Needs: new Chief-commissioned successor still produced, independent review, separate Chief acceptance. J6115 STOP, J6116/J6117, J6044 first-attempt evidence, HOS draft 1139 at 183810a7, J5924 and all film/Ben-watch holds preserved.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6044 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-21T18:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-21T18:01Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Wait for a new Chief-commissioned replacement P3:08b still, its independent review and separate Chief acceptance",
+      "kind": "review",
+      "recheck_of": "J6044",
+      "due": "2026-12-21T19:01:07+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6565",
+      "title": "Verify condition for J6232",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6232: Verified NOT MET at 2026-12-20T00:54Z (J6468), unchanged for HOS 137 since J6403: (1) non-gemini Chief long-VO ruling on J6247 / HOS PR #1197 still pending (PR #1197 OPEN at head b1a2289c, 0 comments/reviews, updatedAt 2026-12-17T06:45:31Z; 137 status.json stages.vo=doing, J6027 conditional VO PASS not in effect; 0 HOS #694 posts on 137); (2) live Flow UI pricing confirmation for HOS 137 (Omni 1.2 Flash 6s/8s, Nano Banana 2.1 16:9/9:16, Veo 3.1 Lite LP vs standard — note OWB J6433 on 19 Dec 20:20-20:30Z observed Lower Priority absent from live /video menu and spent 10 cr on OWB Quadrantids leaving live 9,970 vs ledger pre-spend record 9,980) and HOS 137 ai_spend reconciliation still pending (no HOS 137 commit since e62287b9 on 18 Dec; HOS merges since J6403 are PR #1219 audit, PR #1218 HOS 013 thumbs, PR #1132 J5998); (3) no separate Chief HOS 137 build commission queued or posted in QUEUE.json, OWB #2029, or HOS #694. J6243 v04 picture plan remains PASSED for planning only (PR #1193, Chief PR #1200; generation_authorized=false, cap=0 cr).. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6232 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-21T18:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-21T18:01Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Await non-gemini Chief ruling on J6247 / HOS PR #1197 (Part 01 VO), live Flow UI pricing & ai_spend reconciliation, and separate Chief build commission",
+      "kind": "review",
+      "recheck_of": "J6232",
+      "due": "2026-12-21T18:00:00+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6566",
+      "title": "Verify condition for J6390",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6390: UNMET at 14:40Z 20 Dec (J6510): HOS PR #1220 still OPEN, head 280c1be3; contract check still FAILURE (run 50550621087, [schedule.past]); origin/main 011 PACKAGE_MANIFEST.json still schedule 2026-12-17T18:00:00.000Z (last touched 068e1d87, 25 Nov) despite 18 Dec ruling 47fcf679 moving 011 air to 11 Feb 2027 provisional. Only open PR touching that manifest is #1025, which keeps 17 Dec. No queued job fixes it. Needs: authorized HOS 011 manifest schedule update on main (Chief), rerun PR #1220 checks, then Chief merge. Do not rebuild thumbnails or waive the contract.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6390 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-21T18:01Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-21T18:01Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Merge the approved Darwin thumbnail records once the repository package check is green",
+      "kind": "review",
+      "recheck_of": "J6390",
+      "due": "2026-12-21T19:01:07+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
