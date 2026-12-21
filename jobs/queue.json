@@ -606003,20 +606003,34 @@
           "at": "2026-12-21T21:33Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-21T21:33Z",
+          "by": "gemini",
+          "what": "step 0 of 5 done: Claimed J6557"
         }
       ],
-      "remaining_action": "Arm a 3-way thumbnail Test & Compare on Mulberry Harbours (ek9F61FVYqY) with the live thumbnail and the two new options; read back and record it",
+      "remaining_action": "Inspecting live Studio state for ek9F61FVYqY, checking FOH CDP browser, and reviewing J6556 option F and G thumbnails at 168 px",
       "due": "2026-12-24T12:00:00Z",
       "kind": "studio",
       "plain": "Starts a three-thumbnail test on the Mulberry Harbours film in YouTube Studio",
       "progress": {
         "step": 0,
-        "of": 3,
+        "of": 5,
         "at": "2026-12-21T21:33Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Inspect live Studio state and review F/G thumbs at 168px",
+          "Record and end stalled old test",
+          "Arm new thumbnail Test & Compare and update description credits",
+          "Hard reload and Data API readback, update ledger and records",
+          "Post thread report and close J6557"
+        ],
+        "note": "Claimed J6557"
+      },
+      "taskKeys": [
+        "WW2:001"
+      ]
     },
     {
       "id": "J6558",
