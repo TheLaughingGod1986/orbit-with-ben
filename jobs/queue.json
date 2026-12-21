@@ -604724,9 +604724,14 @@
           "at": "2026-12-21T18:04Z",
           "by": "gemini",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-21T18:05Z",
+          "by": "gemini",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Decide Chief disposition of unpublished reconciliation note in local commit 83f0d2ff5a (9YeKm3e2xto.json already cleaned in 046eb825c0), track Ben sending HOS SUP",
+      "remaining_action": "Reading thread, board and J2537 evidence",
       "kind": "review",
       "recheck_of": "J2537",
       "due": "2026-11-18T18:00:00+00:00",
@@ -604741,11 +604746,15 @@
       "open_claim": true,
       "progress": {
         "step": 0,
-        "of": 3,
-        "at": "2026-12-21T18:04Z",
+        "of": 4,
+        "at": "2026-12-21T18:05Z",
         "by": "gemini",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect queue and thread",
+          "Verify git and PR state",
+          "Verify blockers and studio split",
+          "Update J2537 wait and finish J6558"
+        ]
       }
     },
     {
