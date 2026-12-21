@@ -605282,6 +605282,11 @@
           "at": "2026-12-21T22:34Z",
           "by": "relay",
           "what": "condition verification queued: J6594"
+        },
+        {
+          "at": "2026-12-21T22:36Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-22T04:40:00Z"
         }
       ],
       "remaining_action": "Await Claude Code privacy-reviewed publication (ww2 codex/J6545-ghost-vo and owb codex/J6545-ledger), independent listening (J6585), and Chief VO decision",
@@ -605305,12 +605310,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "NOT MET at 2026-12-21T20:24Z (J6586, macbook): publish via Claude Code: /private/tmp/J6545-ww2 codex/J6545-ghost-vo (and shared voice ledger /private/tmp/J6545-owb codex/J6545-ledger) remains unpublished. Verified on remotes: (1) ww2-channel has no remote branch matching *J6545*/*ghost*, commit b722b325574c337f82ac2c69bba5aa33ec3bf303 is absent from origin, gh pr list --search J6545 is empty, and origin/main (39e991d) has no 013 02_Voiceover/ evidence; (2) orbit-with-ben has no remote branch matching *J6545*/*ghost*, commit 644f35cf2e is absent from origin, gh pr list --search J6545 is empty, and 04_Audio/elevenlabs_ledger.jsonl / 05_Analytics/ai_spend/ledger.jsonl on origin/main have no J6545 entry; (3) Mini worktrees /private/tmp/J6545-ww2 and /private/tmp/J6545-owb are local to the Mini (absent on MacBook) and no Claude Code publish job for J6545 is queued yet; (4) independent listening (J6585) is still open with no VO PASS. Original Chief script lock (CHIEF_LOCK_v03.md, NARRATION_v03.txt SHA-256 f939d766...) and NAS deliverables (ghost_army_vo_v01.wav, .mp3 SHA-256 814c6850... matching TAKE.json, _TAKE.json) remain valid and intact.",
-        "check_at": "2026-12-21T23:34:34+00:00",
-        "last_recheck": "J6586",
-        "checked_at": "2026-12-21T20:22:25+00:00",
-        "checked_by": "macbook",
-        "recheck_task": "J6594"
+        "condition": "NOT MET at 2026-12-21T22:40Z (J6594, claudecode): publication is now done but not merged. ww2-channel PR #540 (gemini/J6585-ghost-vo-review: J6545 evidence b722b325 + LISTENING_REVIEW, CI SUCCESS) and orbit-with-ben PR #2179 (codex/J6545-ledger: privacy-reviewed ledger row 644f35cf, CI SUCCESS) are both OPEN, awaiting Chief merge review. Independent listening J6585 is complete but blocked for Chief, recommending FIX (2-sentence ch00 pickup: P09 03:11.62 looks->looked, P10 04:19.18 tank parts->tank parks) or an explicit Chief waiver to KEEP v01. No VO PASS. Still needed: Chief merges of #540 and #2179 plus a Chief VO decision (FIX pickup or KEEP waiver) on J6585.",
+        "check_at": "2026-12-22T04:40:00Z",
+        "last_recheck": "J6594",
+        "checked_at": "2026-12-21T22:36:03+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
