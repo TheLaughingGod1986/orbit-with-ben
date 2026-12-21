@@ -606074,9 +606074,14 @@
           "at": "2026-12-21T18:43Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-21T18:44Z",
+          "by": "macbook-2",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: After WW2 PR #529 is merged and J5227 is done, reload Stuka (YR4Hbvg5-iw) in FOH Studio (Lesson 8), arm 3-way thumbnail Test & Compare (A live Pilsen + B PILOT BL",
+      "remaining_action": "Checking J6553, J5227, J6552 records and WW2 PR #529 status",
       "kind": "review",
       "recheck_of": "J6553",
       "due": "2026-12-21T19:43:06+00:00",
@@ -606090,12 +606095,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-21T18:43Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-21T18:44Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect jobs and PR #529",
+          "Verify waiting conditions",
+          "Update J6553 wait or reopen",
+          "Finish job and post thread report"
+        ]
       }
     }
   ],
