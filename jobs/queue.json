@@ -607215,9 +607215,14 @@
           "at": "2026-12-21T20:06Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-21T20:06Z",
+          "by": "macbook-2",
+          "what": "step 1 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Chief to cancel duplicate unscoped refill J6521 per J6502/J6511 rulings (or issue bounded brief + NAS/public-idea inventory)",
+      "remaining_action": "Inspecting J6521, J6502, J6511, PR #2167, and thread status",
       "kind": "review",
       "recheck_of": "J6521",
       "due": "2026-12-21T21:02:48+00:00",
@@ -607231,12 +607236,15 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
         "at": "2026-12-21T20:06Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J6521 & history",
+          "Verify Chief gate & OWB state",
+          "Update J6521 & finish J6582"
+        ]
       }
     }
   ],
