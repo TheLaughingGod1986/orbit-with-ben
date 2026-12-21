@@ -606425,9 +606425,14 @@
           "at": "2026-12-21T21:21Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-21T21:21Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for fresh Claude Chief acceptance of HOS PR 1131 (7c7677d4) and PR 1221 (J6472), controller integration/review, and bounded 01:00-06:00Z single-row copy proo",
+      "remaining_action": "Checking HOS PRs and job states for J5926",
       "kind": "review",
       "recheck_of": "J5926",
       "mini_only": true,
@@ -606446,8 +606451,11 @@
         "of": 3,
         "at": "2026-12-21T21:21Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Read J5926 history",
+          "Check PRs and jobs",
+          "Record wait + finish"
+        ]
       }
     },
     {
