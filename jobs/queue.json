@@ -606613,9 +606613,14 @@
           "at": "2026-12-21T19:51Z",
           "by": "codex",
           "what": "step 0 of 3 done: Audio transport probe explicitly omitted audio because this session does not support audio input; Codex is also the take producer."
+        },
+        {
+          "at": "2026-12-21T19:52Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: Input check complete: locked script and NAS MP3 match their supplied hashes. Audio probe explicitly omitted audio; no listening or verdict performed. Codex produced this take."
         }
       ],
-      "remaining_action": "Find an independent reviewer who can hear the Yamato narration",
+      "remaining_action": "Await an independent reviewer with demonstrated audio input",
       "kind": "review",
       "required_capabilities": [
         "audio_input"
@@ -606630,16 +606635,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 3,
-        "at": "2026-12-21T19:51Z",
+        "at": "2026-12-21T19:52Z",
         "by": "codex",
         "plan": [
           "Verify review inputs and listening capability",
           "Listen and check every flagged passage",
           "Record independent findings and handoff"
         ],
-        "note": "Audio transport probe explicitly omitted audio because this session does not support audio input; Codex is also the take"
+        "note": "Input check complete: locked script and NAS MP3 match their supplied hashes. Audio probe explicitly omitted audio; no li"
       },
       "taskKeys": [
         "WW2:022"
