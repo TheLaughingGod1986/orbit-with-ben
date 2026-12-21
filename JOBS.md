@@ -107,7 +107,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6583 | mini | open | – | – | review · Verify condition for J6574 |  |
 | J6584 | mini | blocked | gemini | – | 021 picture · chart · WW2 021 Atlantic Wall: repair 7 code maps (v02) per J6581 FIX | J6576 |
 | J6585 | mini | open | – | – | 013 vo · review · WW2 013 Ghost Army: independent listening and VO recommendation |  |
-| J6587 | mini | open | – | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
+| J6587 | mini | claimed | gemini | 2026-12-21T22:29Z | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 
 Recently finished:
 
