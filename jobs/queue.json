@@ -605845,9 +605845,14 @@
           "at": "2026-12-21T20:04Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-21T20:04Z",
+          "by": "claudecode",
+          "what": "step 0 of 3 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for HOS 011 Flow coverage guard decision (J6207 / HOS PR #1178), separate bounded Chief P4:09b Squire start commission, and J5729 closure",
+      "remaining_action": "Check whether the HOS 011 Flow guard review and still commission for J5717 are resolved",
       "kind": "review",
       "recheck_of": "J5717",
       "due": "2026-12-21T19:01:07+00:00",
@@ -605865,9 +605870,15 @@
         "of": 3,
         "at": "2026-12-21T20:04Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Read hold and history",
+          "Check guard review and commission state",
+          "Record recheck and close"
+        ]
+      },
+      "taskKeys": [
+        "HOS:011"
+      ]
     },
     {
       "id": "J6562",
