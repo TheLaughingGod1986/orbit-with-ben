@@ -606586,13 +606586,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-21T19:50Z",
-      "eta": "2026-12-21T21:50Z",
+      "eta": "",
       "created_by": "codex",
       "created_at": "2026-12-21T18:50Z",
-      "result": "",
+      "result": "Waiting for: Independent non-producer reviewer must demonstrate audio_input and listen to yamato_vo_v01. Codex probe on 21 Dec returned audio content omitted because you do not support audio input; Codex also produced J6541 and cannot approve independently. Locked script and NAS MP3 hashes verified; Scribe remains REVIEW, not PASS.",
       "history": [
         {
           "at": "2026-12-21T18:50Z",
@@ -606618,9 +606618,19 @@
           "at": "2026-12-21T19:52Z",
           "by": "codex",
           "what": "step 1 of 3 done: Input check complete: locked script and NAS MP3 match their supplied hashes. Audio probe explicitly omitted audio; no listening or verdict performed. Codex produced this take."
+        },
+        {
+          "at": "2026-12-21T19:52Z",
+          "by": "codex",
+          "what": "blocked: Waiting for: Independent non-producer reviewer must demonstrate audio_input and listen to yamato_vo_v01. Codex probe on 21 Dec returned audio content omitted because you do not support audio input; Codex also produced J6541 and cannot approve independently. Locked script and NAS MP3 hashes verified; Scribe remains REVIEW, not PASS."
+        },
+        {
+          "at": "2026-12-21T19:52Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-21T20:10:00Z"
         }
       ],
-      "remaining_action": "Await an independent reviewer with demonstrated audio input",
+      "remaining_action": "Route Yamato listening review to an independent worker with demonstrated audio input",
       "kind": "review",
       "required_capabilities": [
         "audio_input"
@@ -606648,7 +606658,15 @@
       },
       "taskKeys": [
         "WW2:022"
-      ]
+      ],
+      "hold": {
+        "type": "capability",
+        "condition": "Independent non-producer reviewer must demonstrate audio_input and listen to yamato_vo_v01. Codex probe on 21 Dec returned audio content omitted because you do not support audio input; Codex also produced J6541 and cannot approve independently. Locked script and NAS MP3 hashes verified; Scribe remains REVIEW, not PASS.",
+        "check_at": "2026-12-21T20:10:00Z",
+        "requires": [
+          "audio_input"
+        ]
+      }
     },
     {
       "id": "J6575",
