@@ -608523,13 +608523,13 @@
       "stage": "",
       "after": "",
       "eta_min": 30,
-      "status": "claimed",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-21T21:23Z",
-      "eta": "2026-12-21T21:53Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-21T21:07Z",
-      "result": "",
+      "result": "Chief KEEP for partial records only. Whole 3-file diff and prior thread reviewed; owner PR 537 targeted main at e545fd089cd4193aa2948c95faa5091b1411626c with check SUCCESS. Independently verified 11 staged image hashes, decode, dimensions and crop bounds. Corrected PR description; role-identity merge 793c53d60b0ae26877716eb51f65ccddfc7d85a7 confirmed MERGED on GitHub. Privacy scan zero personal matches/unapproved identities. No picture PASS: 8 active and 3 spare candidates staged; 8 rights holds, 13 active missing incl SC 275830. J6577 remains blocked with source-access recheck 2026-12-22T03:10:00Z; one paced request then reopen original harvest if recovered, otherwise record response and new retry. Rights, crop and coverage gates remain. No spend or live changes.",
       "history": [
         {
           "at": "2026-12-21T21:07Z",
@@ -608560,6 +608560,11 @@
           "at": "2026-12-21T21:23Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-21T21:23Z",
+          "by": "codex",
+          "what": "done: Chief KEEP for partial records only. Whole 3-file diff and prior thread reviewed; owner PR 537 targeted main at e545fd089cd4193aa2948c95faa5091b1411626c with check SUCCESS. Independently verified 11 staged image hashes, decode, dimensions and crop bounds. Corrected PR description; role-identity merge 793c53d60b0ae26877716eb51f65ccddfc7d85a7 confirmed MERGED on GitHub. Privacy scan zero personal matches/unapproved identities. No picture PASS: 8 active and 3 spare candidates staged; 8 rights holds, 13 active missing incl SC 275830. J6577 remains blocked with source-access recheck 2026-12-22T03:10:00Z; one paced request then reopen original harvest if recovered, otherwise record response and new retry. Rights, crop and coverage gates remain. No spend or live changes."
         }
       ],
       "remaining_action": "Privacy-review and publish J6577's commit, then park the PR for merge",
@@ -608581,7 +608586,8 @@
         "by": "codex",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
-      }
+      },
+      "done_ref": "793c53d60b0ae26877716eb51f65ccddfc7d85a7"
     },
     {
       "id": "J6592",
