@@ -604151,13 +604151,13 @@
       "stage": "vo",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "blocked",
       "by": "codex",
       "since": "2026-12-21T18:42Z",
-      "eta": "2026-12-21T19:42Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-20T23:39Z",
-      "result": "",
+      "result": "publish via Claude Code: /private/tmp/J6541-ww2 codex/J6541-yamato-vo",
       "history": [
         {
           "at": "2026-12-20T23:39Z",
@@ -604188,6 +604188,11 @@
           "at": "2026-12-21T18:50Z",
           "by": "codex",
           "what": "step 3 of 3 done: Delivery work complete: one 609.58s take, Scribe REVIEW 94.84%, healthy levels, decode clean, NAS master/receipt hashes match. WW2 evidence 3ba4a1c; ledger df45b7b72a. Privacy-reviewed publication J6573 and independent listening queued; no VO PASS."
+        },
+        {
+          "at": "2026-12-21T18:50Z",
+          "by": "codex",
+          "what": "blocked: publish via Claude Code: /private/tmp/J6541-ww2 codex/J6541-yamato-vo"
         }
       ],
       "remaining_action": "Await privacy-reviewed publication, independent listening and the Chief’s narration decision",
@@ -604208,7 +604213,12 @@
       },
       "taskKeys": [
         "WW2:022"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "publish via Claude Code: /private/tmp/J6541-ww2 codex/J6541-yamato-vo",
+        "check_at": "2026-12-22T00:50:43+00:00"
+      }
     },
     {
       "id": "J6542",
