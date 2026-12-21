@@ -607453,15 +607453,20 @@
           "at": "2026-12-21T20:16Z",
           "by": "gemini",
           "what": "step 0 of 5 done"
+        },
+        {
+          "at": "2026-12-21T20:18Z",
+          "by": "gemini",
+          "what": "step 1 of 5 done: Reviewed PR #534 J6581 findings and inspected v01 maps natively"
         }
       ],
-      "remaining_action": "Inspect PR #534 J6581 review and PR #531 draw_maps_021.py",
+      "remaining_action": "Implement collision guardrail and v02 fixes in draw_maps_021.py",
       "kind": "chart",
       "plain": "Fix 7 Atlantic Wall maps into v02 and park for fresh independent review",
       "progress": {
-        "step": 0,
+        "step": 1,
         "of": 5,
-        "at": "2026-12-21T20:16Z",
+        "at": "2026-12-21T20:18Z",
         "by": "gemini",
         "plan": [
           "Review J6581 findings & generator",
@@ -607469,7 +607474,8 @@
           "Generate v02 maps & verify hashes",
           "Inspect all 12 v02 PNGs natively",
           "Open WW2 PR & park for review"
-        ]
+        ],
+        "note": "Reviewed PR #534 J6581 findings and inspected v01 maps natively"
       },
       "taskKeys": [
         "WW2:021"
