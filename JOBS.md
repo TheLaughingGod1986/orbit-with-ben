@@ -94,7 +94,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6548 | mini | blocked | macbook-2 | – | 021 picture · assembly · WW2 021 Atlantic Wall: gather the archive for the picture plan and confirm the three thumbnail options |  |
 | J6549 | mini | open (after J6545) | – | – | 021 vo · vo · WW2 021 Atlantic Wall: narration in Ben's voice from the locked v06 script |  |
 | J6551 | mini | open (after J6550) | – | – | 015 upload · studio · WW2 015 Higgins Boat: arm a 3-way thumbnail Test & Compare (FY9D-R2ORPo) |  |
-| J6553 | mini | open (after J6552) | – | – | 018 upload · studio · WW2 018 Stuka: arm a 3-way thumbnail Test & Compare (YR4Hbvg5-iw) |  |
+| J6553 | mini | claimed | gemini | 2026-12-21T19:19Z | 018 upload · studio · WW2 018 Stuka: arm a 3-way thumbnail Test & Compare (YR4Hbvg5-iw) |  |
 | J6555 | mini | open (after J6554) | – | – | 006 upload · studio · WW2 006 Mosquito: arm a 3-way thumbnail Test & Compare (9YeKm3e2xto) |  |
 | J6557 | mini | open (after J6556) | – | – | 001 upload · studio · WW2 001 Mulberry Harbours: arm a 3-way thumbnail Test & Compare (ek9F61FVYqY) |  |
 | J6561 | mini | open | – | – | review · Verify condition for J5717 |  |
