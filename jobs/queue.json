@@ -581888,16 +581888,21 @@
           "at": "2026-12-21T19:33Z",
           "by": "gemini",
           "what": "step 2 of 4 done: Collected strict 19-20 Dec PT (89 impr, 3.4% CTR, 17 views, 1.4h, 10:42 / 47.6% AVD; search terms derwent 3, tr 1000 1) + per-day split (19 Dec: 35 impr, 2.9% CTR, 5v; 20 Dec full E1 day: 54 impr, 3.7% CTR, 12v); verified live J6282 person-led title, single E1 60 FEET HIGH maxres sha256 match, and no Test & Compare"
+        },
+        {
+          "at": "2026-12-21T19:35Z",
+          "by": "gemini",
+          "what": "step 3 of 4 done: Validated studio_read_-wX7mzNM4DY_48h_2026-12-21.json (studioSchema PASS; importer refuses solely on detail.json through 2026-12-19), wrote sanitized studio_summary_19-20.json + EVIDENCE.md, and updated BREAKOUT_TESTS_2026-12.md Test 2 with 48h Studio figures & 19 Dec vs 20 Dec per-day split"
         }
       ],
-      "remaining_action": "Write sanitized evidence, dated Studio JSON & BREAKOUT_TESTS Test 2 update, then open PR and set typed wait for 22 Dec 06:40Z API detail.json",
+      "remaining_action": "Push J6269 evidence PR, report on studio thread, and set typed input wait for 2026-12-22T06:55Z API detail.json import",
       "due": "2026-12-22T12:00:00Z",
       "kind": "studio",
       "plain": "Reads Dambusters' 48-hour stranger reach, CTR, search terms and retention after 19 Dec launch",
       "progress": {
-        "step": 2,
+        "step": 3,
         "of": 4,
-        "at": "2026-12-21T19:33Z",
+        "at": "2026-12-21T19:35Z",
         "by": "gemini",
         "plan": [
           "Inspect Studio 19-20 Dec PT & per-day split",
@@ -581905,7 +581910,7 @@
           "Write sanitized evidence & dated JSON",
           "Push PR, report thread & set API import wait"
         ],
-        "note": "Collected strict 19-20 Dec PT (89 impr, 3.4% CTR, 17 views, 1.4h, 10:42 / 47.6% AVD; search terms derwent 3, tr 1000 1) "
+        "note": "Validated studio_read_-wX7mzNM4DY_48h_2026-12-21.json (studioSchema PASS; importer refuses solely on detail.json through"
       },
       "taskKeys": [
         "WW2:014"
