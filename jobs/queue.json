@@ -606855,9 +606855,14 @@
           "at": "2026-12-21T19:32Z",
           "by": "codex",
           "what": "blocked: parked for Chief: independent non-producer review of the twelve Atlantic Wall maps in WW2 PR #531; exact hashes and builder inspection in CODE_MAPS_REVIEW.md. No full picture-stage PASS."
+        },
+        {
+          "at": "2026-12-21T19:58Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-22T19:57:00Z"
         }
       ],
-      "remaining_action": "Reviewing the completed Atlantic Wall map pool",
+      "remaining_action": "Waiting for the independent map review, then acceptance or specific repairs",
       "due": "2027-01-08T12:00:00Z",
       "kind": "chart",
       "plain": "Draws the coast and Normandy beach maps for the Atlantic Wall film",
@@ -606875,7 +606880,12 @@
       },
       "taskKeys": [
         "WW2:021"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "Chief ruling 21 Dec: no acceptance or merge of WW2 PR #531 yet. Twelve PNG hashes and generator/coastline hashes verified; three contact sheets inspected. Codex built the maps. Required independent non-producer review is now assigned to Gemini in J6581 (due 22 Dec 19:57Z), with exact-hash KEEP or FIX for all twelve maps. On that evidence the elected Chief decides acceptance/merge or bounded repair; J6579 retains its prerequisites. No full picture-stage PASS.",
+        "check_at": "2026-12-22T19:57:00Z"
+      }
     },
     {
       "id": "J6577",
