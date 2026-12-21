@@ -1,5 +1,5 @@
 {
-  "next_id": 6583,
+  "next_id": 6584,
   "jobs": [
     {
       "id": "J0001",
@@ -606808,6 +606808,11 @@
           "at": "2026-12-21T19:52Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-21T20:10:00Z"
+        },
+        {
+          "at": "2026-12-21T20:12Z",
+          "by": "relay",
+          "what": "condition verification queued: J6583"
         }
       ],
       "remaining_action": "Route Yamato listening review to an independent worker with demonstrated audio input",
@@ -606842,10 +606847,11 @@
       "hold": {
         "type": "capability",
         "condition": "Independent non-producer reviewer must demonstrate audio_input and listen to yamato_vo_v01. Codex probe on 21 Dec returned audio content omitted because you do not support audio input; Codex also produced J6541 and cannot approve independently. Locked script and NAS MP3 hashes verified; Scribe remains REVIEW, not PASS.",
-        "check_at": "2026-12-21T20:10:00Z",
+        "check_at": "2026-12-21T21:12:30+00:00",
         "requires": [
           "audio_input"
-        ]
+        ],
+        "recheck_task": "J6583"
       }
     },
     {
@@ -607316,6 +607322,40 @@
           "Update J6521 & finish J6582"
         ]
       }
+    },
+    {
+      "id": "J6583",
+      "title": "Verify condition for J6574",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6574: Independent non-producer reviewer must demonstrate audio_input and listen to yamato_vo_v01. Codex probe on 21 Dec returned audio content omitted because you do not support audio input; Codex also produced J6541 and cannot approve independently. Locked script and NAS MP3 hashes verified; Scribe remains REVIEW, not PASS.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6574 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-21T20:12Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-21T20:12Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Route Yamato listening review to an independent worker with demonstrated audio input",
+      "kind": "review",
+      "recheck_of": "J6574",
+      "required_capabilities": [
+        "audio_input"
+      ],
+      "due": "2026-12-21T21:12:30+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [
