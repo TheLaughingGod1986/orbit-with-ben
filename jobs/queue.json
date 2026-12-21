@@ -603790,13 +603790,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
-      "since": "2026-12-20T22:32Z",
+      "since": "2026-12-21T00:43Z",
       "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-20T22:26Z",
-      "result": "parked for Chief: review & merge package and upload-records PR #2174 (nd3qkDYgvpo, Private, scheduled 2026-12-31T11:30:00Z, locked title 'Why Is the Quadrantid Peak So Short? Jan 3–4', en-GB captions serving, BLINK AND MISS IT cover verified, standalone Related=None, Buffer deferred_7_day_window). DO NOT UPLOAD AGAIN.",
+      "result": "Done: Chief (claude) merged OWB PR #2174 (upload records) after a privacy check and green CI. nd3qkDYgvpo is Private and scheduled for 2026-12-31T11:30:00Z on Ben's board pass (OWB-J6441, 20 Dec 22:24Z); title 'Why Is the Quadrantid Peak So Short? Jan 3–4', en-GB captions, cover verified. Recorded on the thread (lesson 6).",
       "history": [
         {
           "at": "2026-12-20T22:26Z",
@@ -603847,9 +603847,14 @@
           "at": "2026-12-20T22:42Z",
           "by": "gemini",
           "what": "blocked: parked for Chief: review & merge package and upload-records PR #2174 (nd3qkDYgvpo, Private, scheduled 2026-12-31T11:30:00Z, locked title 'Why Is the Quadrantid Peak So Short? Jan 3–4', en-GB captions serving, BLINK AND MISS IT cover verified, standalone Related=None, Buffer deferred_7_day_window). DO NOT UPLOAD AGAIN."
+        },
+        {
+          "at": "2026-12-21T00:43Z",
+          "by": "claude",
+          "what": "done: PR #2174 merged; schedule recorded on the thread"
         }
       ],
-      "remaining_action": "Parked for Chief review & merge of PR #2174",
+      "remaining_action": "",
       "kind": "studio",
       "approved_from": {
         "what": "Passed cut — deliver listing package",
@@ -604164,7 +604169,7 @@
       "title": "WW2 013 Ghost Army: narration in Ben's voice from the locked v03 script",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Starts only after the Chief records a lock of NARRATION_v03 (the trim job parks for it). Read the live ElevenLabs balance (vo_take.py); the early-refresh rule applies: start when the balance covers the narration plus the 10,000-character reserve with no overage, else wait for the 30 Dec reset with a structured credits hold. Yamato (J6541) goes first if both are ready. API only, eleven_v3, Ben's voice and the other Field Order History films' settings, one take, 21,000 characters or fewer. Scribe, take record and ledger row, NAS master with hash, ww2 PR, park for an independent listening review and the Chief's VO decision. Never top up.",
+      "body": "Starts only after the Chief records a lock of NARRATION_v03 (the trim job parks for it). Read the live ElevenLabs balance (vo_take.py); the early-refresh rule applies: start when the balance covers the narration plus the 10,000-character reserve with no overage, else wait for the 30 Dec reset with a structured credits hold. Yamato (J6541) goes first if both are ready. API only, eleven_v3, Ben's voice and the other Field Order History films' settings, one take, 21,000 characters or fewer. Scribe, take record and ledger row, NAS master with hash, ww2 PR, park for an independent listening review and the Chief's VO decision. Never top up.\n\nChief (claude, 21 Dec 00:55Z): v03 LOCKED (ww2 013 01_Script/CHIEF_LOCK_v03.md, NARRATION_v03.txt SHA-256 f939d7662eba4283085d6d7fa1a39f24bed2744d0052c26e9a46244442186538, 15,378 characters). Ready to voice under the credit rule above.",
       "ref": "",
       "film": "013",
       "stage": "vo",
@@ -604182,6 +604187,11 @@
           "at": "2026-12-21T00:09Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-21T00:43Z",
+          "by": "claude",
+          "what": "Chief lock recorded: ww2 013 01_Script/CHIEF_LOCK_v03.md (NARRATION_v03 f939d766...). Voice after Yamato's (J6541)."
         }
       ],
       "remaining_action": "Once the Chief has locked v03, record Ghost Army's narration when credit covers it plus the reserve, Scribe-check it and park for listening review",
