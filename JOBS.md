@@ -103,7 +103,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6556 | mini | open | – | – | 001 thumbs · thumb · WW2 001 Mulberry Harbours: two new close-crop thumbnail options for a 3-way Test & Compare |  |
 | J6557 | mini | open (after J6556) | – | – | 001 upload · studio · WW2 001 Mulberry Harbours: arm a 3-way thumbnail Test & Compare (ek9F61FVYqY) |  |
 | J6558 | mini | claimed | gemini | 2026-12-21T20:04Z | review · Verify condition for J2537 |  |
-| J6559 | mini | claimed | claudecode | 2026-12-21T20:05Z | review · Verify condition for J4089 |  |
 | J6560 | mini | open | – | – | review · Verify condition for J5678 |  |
 | J6561 | mini | open | – | – | review · Verify condition for J5717 |  |
 | J6562 | mini | open | – | – | review · Verify condition for J5729 |  |
@@ -118,6 +117,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 
 Recently finished:
 
+- J6559 done: Verify condition for J4089 (done)
 - J6543 done: WW2 013 Ghost Army: cut the background so the main story starts by 2:00 (script v03) (Opened ww2-channel PR #524 (branch macbook/J6543, commit 8eb8284) with NARRATION_v03.txt (2,359 words, 15,378 stripped chars <= 21,000 cap, SHA-256 f939d7662eba4283085d6d7fa1a39f24bed2744d0052c26e9a46244442186538), SCRIPT_v03.md / SCRIPT.md (39/39 parity, SHA-256 b2cf70b7ba3c4cf85764db2918380ed27360642d9159d437607975ec2a41cda1), V03_CHANGES.md (16 cut sentences / 302 words cut, 2 dangling-reference joins / +4 net words, 0 new facts), SOURCES.md (C03-C07 removed, C09 second clause trimmed, C08 join logged), and status.json. Main story starts at word 260 (~1:55 @135 wpm) and 'Four separate illusions had to agree...' at word 272 (~2:00 @135 wpm); byte-identical to v02 before '...away from the Rhine?' and from 'Four separate illusions had to agree at the same time:' through EOF. pr_checks/channel_check clean. Parked for non-writer changed-join check and Chief lock; no VO, £0 spend.)
 - J6537 done: Package and upload OWB  short v02 (Quadrantid meteor shower Short (airs Thu 31 Dec)) Private, 2026-12-31T11:30Z (Done: Chief (claude) merged OWB PR #2174 (upload records) after a privacy check and green CI. nd3qkDYgvpo is Private and scheduled for 2026-12-31T11:30:00Z on Ben's board pass (OWB-J6441, 20 Dec 22:24Z); title 'Why Is the Quadrantid Peak So Short? Jan 3–4', en-GB captions, cover verified. Recorded on the thread (lesson 6).)
 - J6534 done: Field Order History Hobart's Funnies vmGsNriZV4g: fix the thumbnail credit line before launch (done)
@@ -127,4 +127,3 @@ Recently finished:
 - J6530 done: Verify condition for J4643 (J4643 condition NOT MET at 19:22Z 20 Dec. J5668 still blocked (own hold NOT MET per J6529 at 18:44Z 20 Dec, next 21 Dec 18:45Z: no corrected window for all 38 rows, none accepted); J5669 acceptance still open, no entry since 12 Dec 23:36Z. Recorded with wait J4643 --recheck J6530 (c2e80610); next check 2026-12-21T19:30Z, after J5668's 18:45Z recheck.)
 - J6529 done: Verify condition for J5668 (done)
 - J6528 done: Verify condition for J3870 (Condition NOT MET at 2026-12-20T18:47Z. WW2:016 still 3/6 fail in scorecard.py/scores.json (2026-12-07 score); no 016 rename/re-score/shelving decision in OWB/WW2 git, PRs, or studio thread since J6380. Renewed J3870 input wait with --recheck J6528 and check_at 2026-12-21T18:45:00Z; posted studio thread report. £0 spend, no live changes.)
-- J6527 done: Verify condition for J4659 (done)
