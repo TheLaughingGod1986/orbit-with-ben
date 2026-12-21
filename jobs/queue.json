@@ -606608,9 +606608,14 @@
           "at": "2026-12-21T19:50Z",
           "by": "codex",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-21T19:51Z",
+          "by": "codex",
+          "what": "step 0 of 3 done: Audio transport probe explicitly omitted audio because this session does not support audio input; Codex is also the take producer."
         }
       ],
-      "remaining_action": "Listen independently to the full narration and all Scribe flags, then report KEEP or exact fixes for the Chief",
+      "remaining_action": "Find an independent reviewer who can hear the Yamato narration",
       "kind": "review",
       "required_capabilities": [
         "audio_input"
@@ -606627,11 +606632,18 @@
       "progress": {
         "step": 0,
         "of": 3,
-        "at": "2026-12-21T19:50Z",
+        "at": "2026-12-21T19:51Z",
         "by": "codex",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify review inputs and listening capability",
+          "Listen and check every flagged passage",
+          "Record independent findings and handoff"
+        ],
+        "note": "Audio transport probe explicitly omitted audio because this session does not support audio input; Codex is also the take"
+      },
+      "taskKeys": [
+        "WW2:022"
+      ]
     },
     {
       "id": "J6575",
