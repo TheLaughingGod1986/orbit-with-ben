@@ -91,7 +91,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6549 | mini | open (after J6545) | – | – | 021 vo · vo · WW2 021 Atlantic Wall: narration in Ben's voice from the locked v06 script |  |
 | J6551 | mini | open (after J6550) | – | – | 015 upload · studio · WW2 015 Higgins Boat: arm a 3-way thumbnail Test & Compare (FY9D-R2ORPo) |  |
 | J6553 | mini | blocked | gemini | – | 018 upload · studio · WW2 018 Stuka: arm a 3-way thumbnail Test & Compare (YR4Hbvg5-iw) |  |
-| J6555 | mini | claimed | gemini | 2026-12-21T21:23Z | 006 upload · studio · WW2 006 Mosquito: arm a 3-way thumbnail Test & Compare (9YeKm3e2xto) |  |
+| J6555 | mini | blocked | gemini | – | 006 upload · studio · WW2 006 Mosquito: arm a 3-way thumbnail Test & Compare (9YeKm3e2xto) |  |
 | J6557 | mini | open (after J6556) | – | – | 001 upload · studio · WW2 001 Mulberry Harbours: arm a 3-way thumbnail Test & Compare (ek9F61FVYqY) |  |
 | J6563 | mini | open | – | – | review · Verify condition for J5926 |  |
 | J6569 | mini | open (after J6269) | – | – | review · `gemini-argon` · Retention autopsy (48h): "The Engineer Who Tested a Dam-Busting Bomb With His Children's M" (-wX7mzNM4DY) |  |

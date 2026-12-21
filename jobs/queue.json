@@ -605646,13 +605646,13 @@
       "stage": "upload",
       "after": "J6554",
       "eta_min": 40,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-21T20:43Z",
-      "eta": "2026-12-21T21:23Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-21T16:27Z",
-      "result": "",
+      "result": "Waiting for: J6402 (FOH 006 Mosquito 9YeKm3e2xto post-swap read) is still blocked (OWB PR #2178 and WW2 PR #533 open). Acting Chief Codex ruled FIX/data wait at 2026-12-21T20:09Z (local ruling /private/tmp/j6402-review commit b0040f1cbc, not yet git-published; thread #IC_kwDOTvwbLs8AAAAB2F6tdQ) because 19-20 Dec PT includes 577 pre-change seconds, ordering a clean completed 20-21 Dec PT read on 2026-12-22T17:10Z with no live changes authorised. Reopen J6555 only after J6402 completes (and clean 20-21 Dec PT read is captured and ruled on by Chief).",
       "history": [
         {
           "at": "2026-12-21T16:27Z",
@@ -605678,9 +605678,19 @@
           "at": "2026-12-21T20:46Z",
           "by": "gemini",
           "what": "step 2 of 4 done: PR #528 merged and NAS D/E hashes verified; inspected full masters, contact_168px.jpg and phone_preview.jpg (both PASS 168 px and Rule 13). Gate unmet: J6402 is blocked under Codex's 20:09Z FIX/data wait ruling for 20-21 Dec PT (22 Dec 17:10Z), no live changes."
+        },
+        {
+          "at": "2026-12-21T20:46Z",
+          "by": "gemini",
+          "what": "blocked: Waiting for: J6402 (FOH 006 Mosquito 9YeKm3e2xto post-swap read) is still blocked (OWB PR #2178 and WW2 PR #533 open). Acting Chief Codex ruled FIX/data wait at 2026-12-21T20:09Z (local ruling /private/tmp/j6402-review commit b0040f1cbc, not yet git-published; thread #IC_kwDOTvwbLs8AAAAB2F6tdQ) because 19-20 Dec PT includes 577 pre-change seconds, ordering a clean completed 20-21 Dec PT read on 2026-12-22T17:10Z with no live changes authorised. Reopen J6555 only after J6402 completes (and clean 20-21 Dec PT read is captured and ruled on by Chief)."
+        },
+        {
+          "at": "2026-12-21T20:46Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-22T18:00:00Z"
         }
       ],
-      "remaining_action": "Wait for J6402 clean 20-21 Dec Pacific read (22 Dec 17:10Z) and Chief completion before arming 3-way Test & Compare on 9YeKm3e2xto",
+      "remaining_action": "After J6402 is done (clean 20-21 Dec PT read at 22 Dec 17:10Z and Chief ruling/merge), reload Mosquito (9YeKm3e2xto) in FOH Studio (Lesson 8, verifying actual live baseline TR 1090 vs brief's TR 930), arm 3-way thumbnail Test & Compare (live + D MADE OF WOOD + E WOODEN WONDER, both already SHA-verified and 168 px/Rule 13 checked), update Thumbnail credit line, read back, record in thumb_ledger.py and post thread",
       "due": "2026-12-24T12:00:00Z",
       "kind": "studio",
       "plain": "Starts a three-thumbnail test on the Mosquito film in YouTube Studio",
@@ -605699,7 +605709,12 @@
       },
       "taskKeys": [
         "WW2:006"
-      ]
+      ],
+      "hold": {
+        "type": "dependency",
+        "condition": "J6402 (FOH 006 Mosquito 9YeKm3e2xto post-swap read) is still blocked (OWB PR #2178 and WW2 PR #533 open). Acting Chief Codex ruled FIX/data wait at 2026-12-21T20:09Z (local ruling /private/tmp/j6402-review commit b0040f1cbc, not yet git-published; thread #IC_kwDOTvwbLs8AAAAB2F6tdQ) because 19-20 Dec PT includes 577 pre-change seconds, ordering a clean completed 20-21 Dec PT read on 2026-12-22T17:10Z with no live changes authorised. Reopen J6555 only after J6402 completes (and clean 20-21 Dec PT read is captured and ruled on by Chief).",
+        "check_at": "2026-12-22T18:00:00Z"
+      }
     },
     {
       "id": "J6556",
