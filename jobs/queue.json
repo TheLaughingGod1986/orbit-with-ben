@@ -578469,9 +578469,14 @@
           "at": "2026-12-21T18:01Z",
           "by": "relay",
           "what": "condition verification queued: J6565"
+        },
+        {
+          "at": "2026-12-21T18:12Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-22T06:00:00Z"
         }
       ],
-      "remaining_action": "Await non-gemini Chief ruling on J6247 / HOS PR #1197 (Part 01 VO), live Flow UI pricing & ai_spend reconciliation, and separate Chief build commission",
+      "remaining_action": "Wait for the Chief's long-VO ruling on PR 1197, a live Flow price check and a Chief build commission for HOS 137",
       "due": "2026-12-21T18:00:00Z",
       "kind": "review",
       "plain": "Lining up the pictures for the Accidental Inventions film and its two Shorts with the finished narration",
@@ -578502,12 +578507,11 @@
       },
       "hold": {
         "type": "input",
-        "condition": "Verified NOT MET at 2026-12-20T00:54Z (J6468), unchanged for HOS 137 since J6403: (1) non-gemini Chief long-VO ruling on J6247 / HOS PR #1197 still pending (PR #1197 OPEN at head b1a2289c, 0 comments/reviews, updatedAt 2026-12-17T06:45:31Z; 137 status.json stages.vo=doing, J6027 conditional VO PASS not in effect; 0 HOS #694 posts on 137); (2) live Flow UI pricing confirmation for HOS 137 (Omni 1.2 Flash 6s/8s, Nano Banana 2.1 16:9/9:16, Veo 3.1 Lite LP vs standard — note OWB J6433 on 19 Dec 20:20-20:30Z observed Lower Priority absent from live /video menu and spent 10 cr on OWB Quadrantids leaving live 9,970 vs ledger pre-spend record 9,980) and HOS 137 ai_spend reconciliation still pending (no HOS 137 commit since e62287b9 on 18 Dec; HOS merges since J6403 are PR #1219 audit, PR #1218 HOS 013 thumbs, PR #1132 J5998); (3) no separate Chief HOS 137 build commission queued or posted in QUEUE.json, OWB #2029, or HOS #694. J6243 v04 picture plan remains PASSED for planning only (PR #1193, Chief PR #1200; generation_authorized=false, cap=0 cr).",
-        "check_at": "2026-12-21T19:01:07+00:00",
-        "last_recheck": "J6468",
-        "checked_at": "2026-12-20T00:52:27+00:00",
-        "checked_by": "gemini",
-        "recheck_task": "J6565"
+        "condition": "Verified NOT MET at 2026-12-21T18:20Z (J6565), unchanged since J6468: (1) non-gemini Chief long-VO ruling on J6247 / HOS PR #1197 still pending (PR #1197 OPEN at head b1a2289c, 0 comments/reviews, updatedAt 2026-12-17T06:45:31Z; 137 status.json stages.vo=doing, J6027 conditional VO PASS not in effect; no new HOS #694 or OWB #2029 post on 137 since J6468); (2) live Flow UI pricing confirmation for HOS 137 (Omni 1.2 Flash 6s/8s, Nano Banana 2.1 16:9/9:16) and HOS 137 ai_spend reconciliation still pending (no HOS 137 commit on HOS main since e62287b9 on 18 Dec; HOS main at 6492b505; latest OWB Flow reads J6480 20 Dec 05:27-05:29Z: Veo 3.1 Lite standard 5 cr, Lower Priority absent, live 9970 -> 9965, not HOS 137-specific); (3) no Chief HOS 137 build commission in the queue (no open chief job names 137), OWB #2029 or HOS #694. J6243 v04 picture plan remains PASSED for planning only (PR #1193, Chief PR #1200; generation_authorized=false, cap=0 cr).",
+        "check_at": "2026-12-22T06:00:00Z",
+        "last_recheck": "J6565",
+        "checked_at": "2026-12-21T18:12:24+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
