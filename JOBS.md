@@ -105,7 +105,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6580 | any | open | – | – | chief · Chief review & merge: FOH 015 Higgins post-swap 48h read (PR #532, J6359) | ww2-channel PR #532 |
 | J6583 | mini | open | – | – | review · Verify condition for J6574 |  |
 | J6584 | mini | blocked | gemini | – | 021 picture · chart · WW2 021 Atlantic Wall: repair 7 code maps (v02) per J6581 FIX | J6576 |
-| J6585 | mini | claimed | gemini | 2026-12-21T22:49Z | 013 vo · review · WW2 013 Ghost Army: independent listening and VO recommendation |  |
+| J6585 | mini | blocked | gemini | – | 013 vo · review · WW2 013 Ghost Army: independent listening and VO recommendation |  |
 | J6587 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
 | J6589 | any | open | – | – | 021 picture · chief · WW2 021: accept Atlantic Wall maps v02 (J6588 KEEP 12/12) and merge PR 536 | J6588 |
 
