@@ -605287,9 +605287,14 @@
           "at": "2026-12-21T18:11Z",
           "by": "claudecode",
           "what": "step 0 of 3 done"
+        },
+        {
+          "at": "2026-12-21T18:12Z",
+          "by": "claudecode",
+          "what": "step 2 of 3 done: All three NOT MET at 18:20Z: PR #1197 still OPEN at b1a2289c, 0 comments/reviews; no HOS 137 commit since 18 Dec; no Chief 137 build commission"
         }
       ],
-      "remaining_action": "Check whether HOS 137's VO ruling, Flow pricing and build commission are now in place",
+      "remaining_action": "Record the unmet condition on the parked picture-plan job and close this check",
       "kind": "review",
       "recheck_of": "J6232",
       "due": "2026-12-21T18:00:00+00:00",
@@ -605303,15 +605308,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
+        "step": 2,
         "of": 3,
-        "at": "2026-12-21T18:11Z",
+        "at": "2026-12-21T18:12Z",
         "by": "claudecode",
         "plan": [
           "Read job history",
           "Check the three conditions",
           "Record wait and finish"
-        ]
+        ],
+        "note": "All three NOT MET at 18:20Z: PR #1197 still OPEN at b1a2289c, 0 comments/reviews; no HOS 137 commit since 18 Dec; no Chi"
       },
       "taskKeys": [
         "HOS:137"
