@@ -89,6 +89,9 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6540 | mini | open | – | – | 022 picture · assembly · WW2 022 Yamato: gather the archive and diagrams for the picture plan, and three thumbnail options |  |
 | J6541 | mini | open | – | – | 022 vo · vo · WW2 022 Yamato: narration in Ben's voice from the locked v06 script |  |
 | J6542 | cloud | open | – | – | review · FOH: February slate: topic search after the vidIQ credit reset (machines with an engineering twist, and ships) |  |
+| J6543 | any | open | – | – | 013 script · script · WW2 013 Ghost Army: cut the background so the main story starts by 2:00 (script v03) |  |
+| J6544 | mini | open | – | – | 013 picture · assembly · WW2 013 Ghost Army: gather the archive for the picture plan, and three thumbnail options |  |
+| J6545 | mini | open (after J6543) | – | – | 013 vo · vo · WW2 013 Ghost Army: narration in Ben's voice from the locked v03 script |  |
 
 Recently finished:
 
