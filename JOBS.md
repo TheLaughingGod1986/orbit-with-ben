@@ -90,7 +90,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6542 | mini | claimed | macbook-2 | 2026-12-21T19:06Z | review · FOH: February slate: topic search after the vidIQ credit reset (machines with an engineering twist, and ships) |  |
 | J6544 | mini | open | – | – | 013 picture · assembly · WW2 013 Ghost Army: gather the archive for the picture plan, and three thumbnail options |  |
 | J6545 | mini | open (after J6543) | – | – | 013 vo · vo · WW2 013 Ghost Army: narration in Ben's voice from the locked v03 script |  |
-| J6546 | mini | open | – | – | studio · Field Order History channel audience read 2026-12-21 |  |
+| J6546 | mini | claimed | codex | 2026-12-21T20:08Z | studio · Field Order History channel audience read 2026-12-21 |  |
 | J6547 | mini | open | – | – | studio · Field Order History channel totals read 2026-12-21 |  |
 | J6548 | mini | blocked | macbook-2 | – | 021 picture · assembly · WW2 021 Atlantic Wall: gather the archive for the picture plan and confirm the three thumbnail options |  |
 | J6549 | mini | open (after J6545) | – | – | 021 vo · vo · WW2 021 Atlantic Wall: narration in Ben's voice from the locked v06 script |  |
