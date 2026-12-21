@@ -1,5 +1,5 @@
 {
-  "next_id": 6571,
+  "next_id": 6573,
   "jobs": [
     {
       "id": "J0001",
@@ -438627,6 +438627,11 @@
           "at": "2026-12-20T18:42Z",
           "by": "claudecode",
           "what": "condition recorded; next verification 2026-12-21T06:30:00Z"
+        },
+        {
+          "at": "2026-12-21T18:43Z",
+          "by": "relay",
+          "what": "condition verification queued: J6571"
         }
       ],
       "remaining_action": "Chief: rule J4659 (close as superseded by J5249 or queue reviewed posted-charge reversal) after J5989 FIX, Claude acceptance and J5926 single-row proof",
@@ -438652,10 +438657,11 @@
       "hold": {
         "type": "input",
         "condition": "NOT MET (J6527 recheck, 20 Dec 2026 18:50Z). (1) Per Chief decision jobs/reviews/J5989/CHIEF_DECISION_2026-12-15.md J4659 stays held until unified J5989 proposal (HOS PR 1131) passes independent review, fresh Claude Chief acceptance and a single-row copy proof in the 01:00-06:00Z window. Progress: independent review J6472 (Gemini, HOS PR 1221 ACCEPT) and Chief claude ACCEPT 20 Dec 04:45Z as PREPARATION ONLY (PR 1131 merged at head 7c7677d4 as 38b00200; PR 1132 merged 5599174d); archive controller HOS PR 1222/1225 Chief-accepted as preparation only 14:44Z (J6498). Still unmet: no single-row copy proof - J5926 still blocked/STOPPED, next NAS window 2026-12-21T01:00Z; acceptance explicitly authorises no NAS write. Legacy HOS PRs 1127/1128/1129 still OPEN. HOS main 6492b505. (2) Shared ~/_desk/state/flow/shared/account.jsonl (812 lines, mtime 20 Dec 05:27; new lines are OWB quadrantids J6433/J6480 only) line 423 still records HOS:008:P05:13_rods_spread:J2241:t1 posted by J5249 (follow_up J4659); no reversal or generation_failed entry after it. Chief next: rule J4659 close-as-superseded by J5249 variance note, or queue a reviewed posted-charge reversal path once a J5926 copy proof lands. Never release from date alone. No spend, no live changes.",
-        "check_at": "2026-12-21T06:30:00Z",
+        "check_at": "2026-12-21T19:43:06+00:00",
         "last_recheck": "J6527",
         "checked_at": "2026-12-20T18:42:04+00:00",
-        "checked_by": "claudecode"
+        "checked_by": "claudecode",
+        "recheck_task": "J6571"
       }
     },
     {
@@ -604854,6 +604860,11 @@
           "at": "2026-12-21T18:42Z",
           "by": "gemini",
           "what": "condition recorded; next verification 2026-12-22T18:00:00Z"
+        },
+        {
+          "at": "2026-12-21T18:43Z",
+          "by": "relay",
+          "what": "condition verification queued: J6572"
         }
       ],
       "remaining_action": "After WW2 PR #529 is merged and J5227 is done, reload Stuka (YR4Hbvg5-iw) in FOH Studio (Lesson 8), arm 3-way thumbnail Test & Compare (A live Pilsen + B PILOT BLACKOUT + C AUTO PULL-OUT), update Thumbnail credit line, read back, record in thumb_ledger.py and post thread",
@@ -604878,7 +604889,8 @@
       "hold": {
         "type": "dependency",
         "condition": "WW2 PR #529 (J6552 two Stuka thumbnail options) reviewed, PASSed, and merged by Chief, AND J5227 (FOH 018 Stuka 7-day read for 15-21 Dec Pacific, on date hold until 2026-12-22T17:10:00Z) done so breakout Test 1's 7-day window stays clean",
-        "check_at": "2026-12-22T18:00:00Z"
+        "check_at": "2026-12-21T19:43:06+00:00",
+        "recheck_task": "J6572"
       }
     },
     {
@@ -605972,6 +605984,69 @@
       "kind": "studio",
       "backlog": "studio-ctr-daily",
       "urgent": 0
+    },
+    {
+      "id": "J6571",
+      "title": "Verify condition for J4659",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J4659: NOT MET (J6527 recheck, 20 Dec 2026 18:50Z). (1) Per Chief decision jobs/reviews/J5989/CHIEF_DECISION_2026-12-15.md J4659 stays held until unified J5989 proposal (HOS PR 1131) passes independent review, fresh Claude Chief acceptance and a single-row copy proof in the 01:00-06:00Z window. Progress: independent review J6472 (Gemini, HOS PR 1221 ACCEPT) and Chief claude ACCEPT 20 Dec 04:45Z as PREPARATION ONLY (PR 1131 merged at head 7c7677d4 as 38b00200; PR 1132 merged 5599174d); archive controller HOS PR 1222/1225 Chief-accepted as preparation only 14:44Z (J6498). Still unmet: no single-row copy proof - J5926 still blocked/STOPPED, next NAS window 2026-12-21T01:00Z; acceptance explicitly authorises no NAS write. Legacy HOS PRs 1127/1128/1129 still OPEN. HOS main 6492b505. (2) Shared ~/_desk/state/flow/shared/account.jsonl (812 lines, mtime 20 Dec 05:27; new lines are OWB quadrantids J6433/J6480 only) line 423 still records HOS:008:P05:13_rods_spread:J2241:t1 posted by J5249 (follow_up J4659); no reversal or generation_failed entry after it. Chief next: rule J4659 close-as-superseded by J5249 variance note, or queue a reviewed posted-charge reversal path once a J5926 copy proof lands. Never release from date alone. No spend, no live changes.. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J4659 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-21T18:43Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-21T18:43Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: Chief: rule J4659 (close as superseded by J5249 or queue reviewed posted-charge reversal) after J5989 FIX, Claude acceptance and J5926 single-row proof",
+      "kind": "review",
+      "recheck_of": "J4659",
+      "mini_only": true,
+      "due": "2026-12-21T19:43:06+00:00",
+      "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6572",
+      "title": "Verify condition for J6553",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Verify the waiting condition for J6553: WW2 PR #529 (J6552 two Stuka thumbnail options) reviewed, PASSed, and merged by Chief, AND J5227 (FOH 018 Stuka 7-day read for 15-21 Dec Pacific, on date hold until 2026-12-22T17:10:00Z) done so breakout Test 1's 7-day window stays clean. Read the original job, latest result, evidence and approval history. This is a verification task, not permission to upload, spend or change a schedule. If the condition is proven satisfied, and all original gates/Ben approvals remain valid, reopen the original job with an evidence note. Otherwise keep it blocked and run jobs.py wait J6553 --agent <your agent id> --condition '<actual unmet condition>' --check-at '<next sensible UTC time>' --type input --recheck RECHECK_ID. Use this task's actual id for RECHECK_ID. Then finish this verification task. Never infer test completion, public status or restored credits from a date alone. If you cannot verify, record why and follow the original recorded retry date, or retry in six hours when none is specified. Update --action with the actual unfinished action if needed.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "relay",
+      "created_at": "2026-12-21T18:43Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-21T18:43Z",
+          "by": "relay",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Verify readiness: After WW2 PR #529 is merged and J5227 is done, reload Stuka (YR4Hbvg5-iw) in FOH Studio (Lesson 8), arm 3-way thumbnail Test & Compare (A live Pilsen + B PILOT BL",
+      "kind": "review",
+      "recheck_of": "J6553",
+      "due": "2026-12-21T19:43:06+00:00",
+      "due_kind": "condition-verification"
     }
   ],
   "focus": [

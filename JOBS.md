@@ -102,6 +102,8 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6568 | mini | open | – | – | studio · First-day check at 6 h: "Is Titan Just a Dry Desert?" (yDwDH-MV2wc) |  |
 | J6569 | mini | open (after J6269) | – | – | review · `gemini-argon` · Retention autopsy (48h): "The Engineer Who Tested a Dam-Busting Bomb With His Children's M" (-wX7mzNM4DY) |  |
 | J6570 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
+| J6571 | mini | open | – | – | review · Verify condition for J4659 |  |
+| J6572 | mini | open | – | – | review · Verify condition for J6553 |  |
 
 Recently finished:
 
