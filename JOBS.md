@@ -63,7 +63,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6217 | mini | blocked | gemini | – | 019 upload · studio · FOH 019 P-38 Lightning (ccoolnATNbw): post and pin comment once Public (Tue 29 Dec 17:00Z) |  |
 | J6218 | mini | blocked | gemini | – | 019 upload · studio · Field Order History analytics read ccoolnATNbw 48h |  |
 | J6232 | mini | blocked | codex | – | 137 shots · review · HOS 137: re-time the picture plan to the passed voice-overs and price it |  |
-| J6269 | mini | open | – | – | 014 upload · studio · Field Order History analytics read -wX7mzNM4DY 48h |  |
+| J6269 | mini | claimed | gemini | 2026-12-21T21:16Z | 014 upload · studio · Field Order History analytics read -wX7mzNM4DY 48h |  |
 | J6302 | mini | blocked | gemini | – | studio · Read back thumbnail tests T060 and T061 on Jupiter (-jmMROGoZCM) and Andromeda (ojk-dfOpAmw) (14-day) |  |
 | J6319 | mini | open (after J6318) | – | – | 013 edit · for macbook-2 · review · HOS 013: independent review of cut v02 before Ben's watch |  |
 | J6355 | mini | blocked | gemini | – | studio · Orbit Saturn rings long 55AEQwvs36g: 7-day post-trim readback (J6346) |  |
