@@ -1,5 +1,5 @@
 {
-  "next_id": 6578,
+  "next_id": 6579,
   "jobs": [
     {
       "id": "J0001",
@@ -606483,6 +606483,37 @@
       "due": "2027-01-08T12:00:00Z",
       "kind": "assembly",
       "plain": "Downloads and checks the US archive photos for the Atlantic Wall film",
+      "mini_only": true
+    },
+    {
+      "id": "J6578",
+      "title": "WW2 021 Atlantic Wall: harvest and verify UK Crown IWM archive stills (batch 2 of 2)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Delegated Chief review of J6548 (gemini, 21 Dec, J4146 split 4 of 5): WW2 021 Atlantic Wall script v06 is locked (ww2 021 01_Script/CHIEF_LOCK_v06.md). Harvest, verify Rule 5 licence (expired UK Crown copyright only: IWM official A, B, BU, C, CH, CL, H series — NEVER IWM HU, MH, GER, Q, Art.IWM, Bundesarchiv, wire/agency, or private donations), and visually inspect the 20 active IWM stills used in 01_Script/SCRIPT.md v06. Explicitly resolve all 6 <1280 px preview records (IWM B 10467, IWM C 3082, IWM CL 4070, IWM CL 1200, IWM B 5141, IWM B 5191) by pulling full-resolution IWM masters or verified Rule-5 replacements, plus 6-8 verified IWM Normandy/Atlantic Wall spares (including unused ARCHIVE_PROVENANCE.md candidates such as IWM CL 1208, IWM H 38001, IWM H 36593, IWM A 23919) to reach Rule 1's two-thirds archive screen-time target. Check every image for resolution (>=1280 px), full-bleed 16:9 crop safety (no wide beige borders), and Rule 13 ad safety (zero Nazi insignia in first 30 s, zero bodies/gore). Stage verified files + SHA256SUMS.txt in $STUDIO_SCRATCH/ww2-021-archive_v01/iwm/ (bulk NAS copy runs only in 01:00-06:00 London window or via /Volumes/nas-staging). Commit batch-2 manifest and inspection log in a ww2 branch (zero media in git). Bounded <=25 min. GBP 0.\n",
+      "ref": "J6548",
+      "film": "021",
+      "stage": "picture",
+      "after": "J6577",
+      "eta_min": 25,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-21T19:05Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-21T19:05Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Download, SHA-256 verify, and visually inspect the 20 active IWM stills (resolving 6 <1280px previews) plus 6-8 spares",
+      "due": "2027-01-08T12:00:00Z",
+      "kind": "assembly",
+      "plain": "Downloads and checks the IWM archive photos for the Atlantic Wall film",
       "mini_only": true
     }
   ],
