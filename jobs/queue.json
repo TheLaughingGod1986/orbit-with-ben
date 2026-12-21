@@ -1,5 +1,5 @@
 {
-  "next_id": 6574,
+  "next_id": 6575,
   "jobs": [
     {
       "id": "J0001",
@@ -606217,6 +606217,38 @@
       "for": "claudecode",
       "kind": "assembly",
       "plain": "Publishes the Yamato narration usage record after checking it for private information"
+    },
+    {
+      "id": "J6574",
+      "title": "WW2 022 Yamato: independent listening review of narration v01",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Independent non-producer review for J6541, WW2:022 Yamato. Listen to the versioned yamato_vo_v01 narration in 02_Voiceover on the NAS (studio-live/ww2/02_Video-Projects/022_Yamato-Battleship-46cm-Guns-Operation-Ten-Go), and compare it with locked 01_Script/NARRATION_v06.txt (SHA-256 49f6971947d8a7b8795ff4d56da753981b5bf4f82129e24c52150d6a56de179b). Read VO_REPORT_J6541.md and the TAKE receipt first. Verify the supplied hash. Actually demonstrate audio_input before claiming to listen; metrics and ASR alone do not establish listening. Inspect every Scribe mismatch, names, dates, numbers, delivery and the API-chunk join. Report exact times and KEEP or FIX; no spend, no rewrite, no retake. Chief decides VO after this review. Producer codex cannot independently approve this take. Record review evidence in a ww2 PR and update J6541 with the result.\n\nUntil publication, all script and review evidence is committed at 3ba4a1c2e4deafa0bca5dc0a619422024a66f6f1 in /private/tmp/J6541-ww2 (branch codex/J6541-yamato-vo). Read report and locked script there; master audio is on the NAS path above. Publication is separate and must not substitute for independent listening. Scribe result is REVIEW (94.84%, 48 mismatch runs), not PASS.\n",
+      "ref": "",
+      "film": "022",
+      "stage": "vo",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "codex",
+      "created_at": "2026-12-21T18:50Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-21T18:50Z",
+          "by": "codex",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Listen independently to the full narration and all Scribe flags, then report KEEP or exact fixes for the Chief",
+      "kind": "review",
+      "required_capabilities": [
+        "audio_input"
+      ],
+      "plain": "Listens to Yamato’s narration and checks the flagged words against its locked script"
     }
   ],
   "focus": [

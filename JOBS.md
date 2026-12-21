@@ -104,6 +104,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6570 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
 | J6571 | mini | open | – | – | review · Verify condition for J4659 |  |
 | J6573 | mini | open | – | – | for claudecode · assembly · J6541 Yamato: publish narration usage ledger via Claude Code |  |
+| J6574 | mini | open | – | – | 022 vo · review · WW2 022 Yamato: independent listening review of narration v01 |  |
 
 Recently finished:
 
