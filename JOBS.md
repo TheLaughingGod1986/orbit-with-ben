@@ -103,10 +103,10 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6569 | mini | open (after J6269) | – | – | review · `gemini-argon` · Retention autopsy (48h): "The Engineer Who Tested a Dam-Busting Bomb With His Children's M" (-wX7mzNM4DY) |  |
 | J6570 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
 | J6571 | mini | open | – | – | review · Verify condition for J4659 |  |
-| J6572 | mini | claimed | macbook-2 | 2026-12-21T20:43Z | review · Verify condition for J6553 |  |
 
 Recently finished:
 
+- J6572 done: Verify condition for J6553 (NOT MET (verified 2026-12-21T18:45Z): J6553 kept blocked and wait updated via jobs.py wait --type input --recheck J6572 (commit 58373ee2cb, next check 2026-12-22T18:00:00Z, hold_due=False). (1) WW2 PR #529 (J6552 two Stuka thumbnail options, head 6daedeb, CI check SUCCESS) is still OPEN with 0 reviews/comments and unmerged (ww2 origin/main f4dcc95 lacks J6552_HANDOFF.md/J6552_RECIPES.json; no separate Chief review/merge job queued yet); (2) J5227 (FOH 018 Stuka YR4Hbvg5-iw 7-day read, 15-21 Dec Pacific) is still blocked on date hold (auto-release 2026-12-22T17:10:00Z; window still open at 10:45 PST 21 Dec; channels/ww2/05_Analytics/studio_read.json has only 48h window, no 7d window). Original approvals (Ben watch OK J5077; Ben 21 Dec thumbnail-test OK relayed by Claude) remain valid. GBP 0, no upload, Studio edit, or schedule change.)
 - J6567 done: First-day check at 48 h: "The Engineer Who Tested a Dam-Busting Bomb With His Children's Marbles" (-wX7mzNM4DY) ("The Engineer Who Tested a Dam-Busting Bomb With His Children's Marbles" (-wX7mzNM4DY) · Field Order History · long · went live Sat 19 Dec 17:00 London
 At 48 h: views 17 · Studio rank 3 of 9 · impressions 87 · click rate 3.4% · pinned question there · average viewed 47.0%
 
@@ -128,4 +128,3 @@ Carry forward
 - J6559 done: Verify condition for J4089 (done)
 - J6558 done: Verify condition for J2537 (NOT MET verified 21 Dec 18:08Z: J2537 hold updated (--type input --recheck J6558, check_at 2026-12-22T18:00:00Z). Local commit 83f0d2ff5a still unpublished (no remote ref, no Chief publication ruling), J5741 still open, HOS SUPPORT_REQUEST.md unsent, J3012/J3962 blocked to 23 Dec with studio_split streak 0/7 (last row 2026-12-11).)
 - J6556 done: WW2 001 Mulberry Harbours: two new close-crop thumbnail options for a 3-way Test & Compare (Built two archive-photo candidates and 168 px preview; sources, hashes and builder in WW2 PR 525. Media on film NAS 08_Thumbs/J6556. Independent review and Studio arming remain; GBP 0.)
-- J6554 done: WW2 006 Mosquito: two new close-crop thumbnail options for a 3-way Test & Compare (Built two archive-photo thumbnail candidates D/E, checked at 168 px; source and delivery hashes verified. PR 528 checks green. Images on shared film store; separate Studio test job follows review.)
