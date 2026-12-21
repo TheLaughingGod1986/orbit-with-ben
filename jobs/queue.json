@@ -604022,20 +604022,37 @@
           "at": "2026-12-21T18:45Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-21T18:47Z",
+          "by": "claudecode",
+          "what": "step 1 of 8 done: Step 1 done: NAS liberty_vo_v04.wav SHA-256 2816dc187bdc...a846 matches nas_manifest_v04, 1114.65 s. Provenance table has no Commons titles or URLs, so a read-only title lookup is running (~/_desk/J6538/out/commons_titles_v01.json). Reusing 019 P-38 kit (harvest_archive.py, render_archive_crops.py, build_p38_cut_v01.py)."
         }
       ],
-      "remaining_action": "Build the Liberty Ships picture and first cut v01 on the passed v04 voice-over, run the house checks, open a ww2 PR and park for QA",
+      "remaining_action": "Harvest the 28 listed archive photos (Commons title lookup running in tmux J6538-titles)",
       "due": "2027-01-02T12:00:00Z",
       "kind": "assembly",
       "plain": "Builds the picture for the Liberty Ships film on its finished narration, ready for checking",
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-21T18:45Z",
+        "step": 1,
+        "of": 8,
+        "at": "2026-12-21T18:47Z",
         "by": "claudecode",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
-      }
+        "plan": [
+          "Verify v04 master hash",
+          "Harvest + verify 28 archive photos",
+          "Add rule-5 spares to reach 2/3 archive",
+          "Code-drawn maps and diagrams",
+          "Timed picture plan + rule-1 checks",
+          "Render cut v01 with music bed + captions",
+          "Three thumbnail options",
+          "House checks, NAS copy, ww2 PR, park for QA"
+        ],
+        "note": "Step 1 done: NAS liberty_vo_v04.wav SHA-256 2816dc187bdc...a846 matches nas_manifest_v04, 1114.65 s. Provenance table ha"
+      },
+      "taskKeys": [
+        "WW2:012"
+      ]
     },
     {
       "id": "J6539",
