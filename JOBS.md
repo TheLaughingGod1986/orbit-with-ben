@@ -94,7 +94,6 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6548 | mini | blocked | macbook-2 | – | 021 picture · assembly · WW2 021 Atlantic Wall: gather the archive for the picture plan and confirm the three thumbnail options |  |
 | J6549 | mini | open (after J6545) | – | – | 021 vo · vo · WW2 021 Atlantic Wall: narration in Ben's voice from the locked v06 script |  |
 | J6551 | mini | open (after J6550) | – | – | 015 upload · studio · WW2 015 Higgins Boat: arm a 3-way thumbnail Test & Compare (FY9D-R2ORPo) |  |
-| J6552 | mini | claimed | codex | 2026-12-21T20:03Z | 018 thumbs · thumb · WW2 018 Stuka: two new close-crop thumbnail options for a 3-way Test & Compare |  |
 | J6553 | mini | open (after J6552) | – | – | 018 upload · studio · WW2 018 Stuka: arm a 3-way thumbnail Test & Compare (YR4Hbvg5-iw) |  |
 | J6555 | mini | open (after J6554) | – | – | 006 upload · studio · WW2 006 Mosquito: arm a 3-way thumbnail Test & Compare (9YeKm3e2xto) |  |
 | J6557 | mini | open (after J6556) | – | – | 001 upload · studio · WW2 001 Mulberry Harbours: arm a 3-way thumbnail Test & Compare (ek9F61FVYqY) |  |
@@ -116,4 +115,4 @@ Recently finished:
 - J6558 done: Verify condition for J2537 (NOT MET verified 21 Dec 18:08Z: J2537 hold updated (--type input --recheck J6558, check_at 2026-12-22T18:00:00Z). Local commit 83f0d2ff5a still unpublished (no remote ref, no Chief publication ruling), J5741 still open, HOS SUPPORT_REQUEST.md unsent, J3012/J3962 blocked to 23 Dec with studio_split streak 0/7 (last row 2026-12-11).)
 - J6556 done: WW2 001 Mulberry Harbours: two new close-crop thumbnail options for a 3-way Test & Compare (Built two archive-photo candidates and 168 px preview; sources, hashes and builder in WW2 PR 525. Media on film NAS 08_Thumbs/J6556. Independent review and Studio arming remain; GBP 0.)
 - J6554 done: WW2 006 Mosquito: two new close-crop thumbnail options for a 3-way Test & Compare (Built two archive-photo thumbnail candidates D/E, checked at 168 px; source and delivery hashes verified. PR 528 checks green. Images on shared film store; separate Studio test job follows review.)
-- J6550 done: WW2 015 Higgins Boat: two new close-crop thumbnail options for a 3-way Test & Compare (Built two archive-only candidates and opened WW2 PR 526 with phone previews, source credits and checksum recipe. Studio test arming remains with the separate Studio job; no live changes or spend.)
+- J6552 done: WW2 018 Stuka: two new close-crop thumbnail options for a 3-way Test & Compare (Built B PILOT BLACKOUT and C AUTO PULL-OUT from two USAAF photos; inspected phone sheet; recipes and media paths in WW2 PR 529. No live changes. Test waits for closed 15-21 Dec Pacific window and J5227 read.)
