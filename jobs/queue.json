@@ -1,5 +1,5 @@
 {
-  "next_id": 6589,
+  "next_id": 6590,
   "jobs": [
     {
       "id": "J0001",
@@ -607969,6 +607969,35 @@
       "taskKeys": [
         "WW2:021"
       ]
+    },
+    {
+      "id": "J6589",
+      "title": "WW2 021: accept Atlantic Wall maps v02 (J6588 KEEP 12/12) and merge PR 536",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "Chief acceptance needed for the WW2 021 Atlantic Wall code maps v02, after the independent review J6588 by claudecode, a non-producer.\n\nJ6588 verdict: KEEP 12/12 on WW2 PR #536 at exact head 6e2d59e0c21c08431ef204175d6d0e09a760cf64. Every J6581 FIX item is resolved, and the optional polish on 04A, 07A and 07I3 is fine. All 12 PNG hashes in $STUDIO_SCRATCH/ww2-021-code_maps_v02/ match CODE_MAPS_SHA256SUMS.txt. The generator 9860d099..., Natural Earth 1ac90796... and the font all match the manifest. A fresh re-render was byte-identical. The dot-label guard rejects both v01 collisions and any gap under 8 px. The privacy read of the full #536 diff passes. Review record: WW2 PR #538 (jobs/reviews/J6588/REVIEW.md, head ee0ab056586009a6c70a0504688c88a4616f250f).\n\nChief to do:\n(1) Accept and merge WW2 PR #536.\n(2) Merge the review record PR #538.\n(3) Close WW2 PR #531 (stale v01) as superseded. Do not merge it over v02.\n(4) Release or close the held J6584 and J6576.\n(5) J6579 can then use the v02 maps. Its NAS copy and integration still need your acceptance.\n\nThere are two non-blocking notes and neither needs a repair: on 05E the cliff hachure ticks sit on the landward side, and on 08C the Saint-Nazaire label straddles the coastline (unchanged from v01). This is not a picture-stage PASS. GBP 0.\n",
+      "ref": "J6588",
+      "film": "021",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "claudecode",
+      "created_at": "2026-12-21T20:40Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-21T20:40Z",
+          "by": "claudecode",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "WW2 021: accept Atlantic Wall maps v02 (J6588 KEEP 12/12) and merge PR 536",
+      "kind": "chief",
+      "plain": "Chief accepts the reviewed Atlantic Wall maps so the film can use them"
     }
   ],
   "focus": [
