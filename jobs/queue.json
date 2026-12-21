@@ -1,5 +1,5 @@
 {
-  "next_id": 6567,
+  "next_id": 6571,
   "jobs": [
     {
       "id": "J0001",
@@ -605127,6 +605127,134 @@
         "by": ""
       },
       "open_claim": true
+    },
+    {
+      "id": "J6567",
+      "title": "First-day check at 48 h: \"The Engineer Who Tested a Dam-Busting Bomb With His Children's Marbles\" (-wX7mzNM4DY)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "First-day check, 48 hours after it went live (Ben, 10 Nov 2026; scripts/launch_check.py). Read-only: change nothing in Studio. £0. About 15 minutes.\n\nVideo: \"The Engineer Who Tested a Dam-Busting Bomb With His Children's Marbles\" (`-wX7mzNM4DY`), Field Order History, a long. It went live Sat 19 Dec 17:00 London. Use its signed-in Studio browser (CDP 9224).\n\n1. Is anything broken? Studio > Content > the video. Visibility is Public. The Restrictions column is empty (no copyright claim, not \"Made for kids\", no age restriction). HD processing has finished. The Related video and the description are as its upload package says. Pinned comment: open the video's Comments in Studio (clear the Unresponded filter) and look for a comment from the channel marked Pinned, the film's question to viewers. Record it with `--pinned yes` or `--pinned no` in step 3 (required at the 6 h check); if it is missing, `judge` reports it as a fault. Write each thing that is wrong as one plain line.\n\n2. Read the numbers. Analytics for the video, period \"Since published\". Overview: views, the line \"N more (or less) than usual\" (give the usual figure: views minus or plus N), and \"Ranking by views N of 10\". Reach: Impressions and Impressions click-through rate. Engagement: Average percentage viewed. Likes. Where Studio has no figure yet, leave that flag out; never guess a number.\n\n3. Store them:\n   `python3 scripts/launch_check.py record -wX7mzNM4DY --hours 48 --views <n> --rank <N> --of 10 --typical <n> --impressions <n> --ctr <%> --avg-pct <%> --likes <n> --pinned yes|no --by <your agent name> --git`\n   Leave out any flag Studio gives no figure for.\n   Add `--fault \"<what is wrong>\"` once for each thing found in step 1. A missing pinned comment is recorded by `--pinned no`, not as a `--fault`.\n\n4. Paste the whole output of `python3 scripts/launch_check.py judge -wX7mzNM4DY` as this job's result.\n\n5. If step 1 found a fault, or the verdict is BEHIND, park for the Chief: \"parked for Chief: first-day check, <the verdict line>\". The Chief decides what is changed on the video. Otherwise close the job as done.\n\nNever: edit the video, its title, cover, description, visibility, schedule or any setting. Never delete anything. No spend.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 20,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "refill",
+      "created_at": "2026-12-21T18:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-21T18:03Z",
+          "by": "refill",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Read the long's Studio numbers 48 h after it went live, record them and give the verdict",
+      "due": "2026-12-21T20:03:00Z",
+      "kind": "studio",
+      "launch": "-wX7mzNM4DY@48",
+      "plain": "Check how \"The Engineer Who Tested a Dam-Busting Bomb With His Children\" is doing 48 hours after it went live"
+    },
+    {
+      "id": "J6568",
+      "title": "First-day check at 6 h: \"Is Titan Just a Dry Desert?\" (yDwDH-MV2wc)",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "First-day check, 6 hours after it went live (Ben, 10 Nov 2026; scripts/launch_check.py). Read-only: change nothing in Studio. £0. About 15 minutes.\n\nVideo: \"Is Titan Just a Dry Desert?\" (`yDwDH-MV2wc`), Orbit With Ben, a Short. It went live Mon 21 Dec 11:30 London. Use its signed-in Studio browser (CDP 9223).\n\n1. Is anything broken? Studio > Content > the video. Visibility is Public. It is listed under the Shorts tab. The Restrictions column is empty (no copyright claim, not \"Made for kids\", no age restriction). HD processing has finished. The Related video and the description are as its upload package says. Write each thing that is wrong as one plain line.\n\n2. Read the numbers. Analytics for the video, period \"Since published\". Overview: views, the line \"N more (or less) than usual\" (give the usual figure: views minus or plus N), and \"Ranking by views N of 10\" (it may only be on the channel dashboard's latest-Short card). Reach: the views that came from the Shorts feed (traffic sources), and Shown in feed if Studio has that card. Engagement: Viewed vs swiped away (the % who stayed), Average percentage viewed. Likes. Where Studio has no figure yet, leave that flag out; never guess a number.\n\n3. Store them:\n   `python3 scripts/launch_check.py record yDwDH-MV2wc --hours 6 --views <n> --rank <N> --of 10 --typical <n> --feed-views <n> --stayed <%> --avg-pct <%> --likes <n>` (add `--shown <n>` if Studio shows it) ` --by <your agent name> --git`\n   Leave out any flag Studio gives no figure for.\n   Add `--fault \"<what is wrong>\"` once for each thing found in step 1.\n\n4. Paste the whole output of `python3 scripts/launch_check.py judge yDwDH-MV2wc` as this job's result.\n\n5. If step 1 found a fault, or the verdict is BEHIND, park for the Chief: \"parked for Chief: first-day check, <the verdict line>\". The Chief decides what is changed on the video. Otherwise close the job as done.\n\nNever: edit the video, its title, cover, description, visibility, schedule or any setting. Never delete anything. No spend.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 20,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "refill",
+      "created_at": "2026-12-21T18:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-21T18:03Z",
+          "by": "refill",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Read the Short's Studio numbers 6 h after it went live, record them and give the verdict",
+      "due": "2026-12-21T20:03:00Z",
+      "kind": "studio",
+      "launch": "yDwDH-MV2wc@6",
+      "plain": "Check how \"Is Titan Just a Dry Desert?\" is doing 6 hours after it went live"
+    },
+    {
+      "id": "J6569",
+      "title": "Retention autopsy (48h): \"The Engineer Who Tested a Dam-Busting Bomb With His Children's M\" (-wX7mzNM4DY)",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Retention autopsy at 48h (48 h after publish; Ben, 20 Nov 2026; J3256). Read-only on YouTube except listing fixes our rules already allow (Test & Compare only where none is running). £0.\n\nVideo: \"The Engineer Who Tested a Dam-Busting Bomb With His Children's Marbles\" (`-wX7mzNM4DY`), Field Order History, long. Went live Sat 19 Dec 17:00 London.\n\n1. Run the RSI & funnel inspector:\n   `python3 scripts/retention_autopsy.py inspect -wX7mzNM4DY --window 48h --channel ww2`\n   Verify all six metrics (showings, CTR, views, average % viewed, 0:30 retention, subscribers per 1,000 views) against both the channel's own same-age median and the niche's small-channel outliers from search research. Show the one-line RSI summary with arrows.\n\n2. Diagnose the funnel in strict order:\n   (1) Showings (topic/search) -> (2) Click-through (title & thumbnail) -> (3) First 30 seconds (hook) -> (4) Mid-film cliffs (pacing/picture) -> (5) End (end screen & next-video handoff).\n\n3. Watch the film at the three steepest retention drops (20 s either side of each drop):\n   Locate the uploaded master MP4 (from UPLOADS.json or NAS archive), cut the three 40 s watch clips with:\n   `python3 scripts/retention_autopsy.py clips -wX7mzNM4DY --video <master.mp4> --out-dir <scratch> --window 48h --channel ww2`\n   Gemini 4 Neon (moving video + audio input demonstrated) watches every clip with audio on and records what happens on screen and in the voice at each drop. If YouTube suppressed the curve at low views, say so honestly and watch the three proxy windows (0:00-0:40, typical exit, final 40 s). Never claim to watch or hear from stills or text alone.\n\n4. Write `channels/ww2/05_Analytics/autopsy/-wX7mzNM4DY_48h.md` from a clean worktree: RSI one-liner + table, funnel diagnosis, watched drop-point findings, and at most three concrete fixes each marked `this video` (title/thumbnail Test & Compare only if none is running, description, end screen) or `next film` (hook, pacing, picture, length). Add any repeatable lesson with evidence to `05_Analytics/LEARNINGS.md` (or the channel's own LEARNINGS).\n\n5. Retention trim (AGENTS.md, \"Retention trims on live longs\"; Ben, 11 Dec 2026): propose one ONLY when all three hold: (a) about 100+ views, or 300+ impressions in this window; (b) one clear drop in the graph (a cliff in the first 60 s, a dead stretch, or viewers leaving through the outro), not a slow slide; (c) the cut removes whole sentences and the narration still reads across it. Write `Trim proposal:` in the report with the graph's drop, the exact in and out times, the lines removed, and what the chapters, captions and end screen need. Then block this job with `parked for Chief: trim proposal`. Never trim yourself. If any of (a)-(c) fails, write `Trim: none (reason)`.\n\nGuards: Never replace a running Test & Compare, never edit privacy/schedule, never edit the video except a Chief-approved trim in a separate job, never delete anything, £0.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "J6269",
+      "eta_min": 25,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "refill",
+      "created_at": "2026-12-21T18:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-21T18:03Z",
+          "by": "refill",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Run 48h RSI retention autopsy on -wX7mzNM4DY, watch 3 steepest drop windows with video+audio, write channels/ww2/05_Analytics/autopsy/-wX7mzNM4DY_48h.md",
+      "due": "2026-12-22T06:03:00Z",
+      "kind": "review",
+      "model": "gemini-argon",
+      "required_capabilities": [
+        "audio_input",
+        "moving_video_input"
+      ],
+      "autopsy": "-wX7mzNM4DY@48h",
+      "plain": "Analyse why viewers stayed or left on \"The Engineer Who Tested a Dam-Busting Bomb With His Chil\" (48h) and write up to 3 fixes"
+    },
+    {
+      "id": "J6570",
+      "title": "Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker",
+      "needs": "mini",
+      "repo": "owb",
+      "body": "Free, read-only. Runs daily after the 06:40 snapshot and must finish before 09:00 London (Ben, 12 Oct 22:19). 1) In YouTube Studio, read only, change nothing: Orbit With Ben in the Orbit Studio browser (CDP 9223); History of Science in its own signed-in Studio session (never the 9222 Flow browser for Orbit pages). 2) For every long film (format long in 05_Analytics/dashboard/data.json, both channels), open Analytics > Reach for the video, period Lifetime, and read Impressions and Impressions click-through rate (%), and on Overview/Engagement the lifetime Views, Average view duration (seconds) and Average percentage viewed (%; if Studio shows only duration, compute duration / video length x 100). 2b) For every Short (both channels), read lifetime Views, Average percentage viewed (%) and 'Stayed to watch' (%, Studio's Shorts engagement figure, viewed vs swiped away); write them under the same videos map as \"views\", \"avgViewPct\" and \"stayedToWatch\" (Ben, 12 Oct 22:50). 3) Write 05_Analytics/<owb|hos>/studio_ctr.json: {\"readAt\": <ISO UTC>, \"period\": \"lifetime\", \"videos\": {\"<videoId>\": {\"impressions\": <int>, \"impressionsCtr\": <number, % e.g. 3.8>, \"views\": <int>, \"avgViewSeconds\": <int>, \"avgViewPct\": <number, %>}}}. A film Studio can't show yet: leave it out. 3b) Run `python3 scripts/studio_reach.py morning --channel both` from the repo root (read-only, no YouTube writes). On the 1st of the month it copies each channel's studio_ctr.json to studio_ctr_YYYY-MM-01.json when that archive is absent, and writes the previous closed month (Long impressions and impressionsCtr, Short stayedToWatch) to studio_reach_monthly_YYYY-MM.json. It never overwrites an existing archive or a closed month file. 4) Rebuild: cd 07_Content-Ops && npx tsx scripts/analytics-report.ts (it merges studio_ctr.json into data.json; Studio values take priority on the tracker), then python3 scripts/board_publish.py so /tracker's 'Long films vs targets' panel fills in. 5) Commit only those files to main with a message naming the counts, then jobs.py done <id> --result \"<n> OWB + <m> HOS longs; CTR hits vs 4%: ...\" --git. Never: edit any video, title, thumbnail or setting; spend anything; paid API.",
+      "ref": "",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 45,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "refill",
+      "created_at": "2026-12-21T18:03Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-21T18:03Z",
+          "by": "refill",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Read the latest Studio performance figures",
+      "kind": "studio",
+      "backlog": "studio-ctr-daily",
+      "urgent": 0
     }
   ],
   "focus": [
@@ -605149,7 +605277,7 @@
     "hos-next-script": "2026-10-21T13:08Z",
     "hos-plate-prep": "2026-10-21T13:54Z",
     "both-qa-sweep": "2026-12-20T01:16Z",
-    "studio-ctr-daily": "2026-12-20T07:00Z",
+    "studio-ctr-daily": "2026-12-21T18:03Z",
     "owb-weekly-thumb-audit": "2026-12-19T19:26Z",
     "hos-weekly-thumb-audit": "2026-12-20T13:11Z",
     "monthly-improvement-hos": "2026-12-01T09:00Z",
