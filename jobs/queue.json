@@ -581831,13 +581831,13 @@
       "stage": "upload",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "blocked",
       "by": "gemini",
       "since": "2026-12-21T19:16Z",
-      "eta": "2026-12-21T21:16Z",
+      "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-17T11:10Z",
-      "result": "",
+      "result": "Waiting for: channels/ww2/05_Analytics/detail.json is currently through 2026-12-19 (taken 2026-12-21T06:40:38Z); -wX7mzNM4DY 48h API window (2026-12-19..2026-12-20 PT) lands after 2026-12-22 06:40Z daily analytics:snapshot so field-order-studio-import.ts can accept PR #2176 dated read",
       "history": [
         {
           "at": "2026-12-17T11:10Z",
@@ -581893,9 +581893,19 @@
           "at": "2026-12-21T19:35Z",
           "by": "gemini",
           "what": "step 3 of 4 done: Validated studio_read_-wX7mzNM4DY_48h_2026-12-21.json (studioSchema PASS; importer refuses solely on detail.json through 2026-12-19), wrote sanitized studio_summary_19-20.json + EVIDENCE.md, and updated BREAKOUT_TESTS_2026-12.md Test 2 with 48h Studio figures & 19 Dec vs 20 Dec per-day split"
+        },
+        {
+          "at": "2026-12-21T19:36Z",
+          "by": "gemini",
+          "what": "blocked: Waiting for: channels/ww2/05_Analytics/detail.json is currently through 2026-12-19 (taken 2026-12-21T06:40:38Z); -wX7mzNM4DY 48h API window (2026-12-19..2026-12-20 PT) lands after 2026-12-22 06:40Z daily analytics:snapshot so field-order-studio-import.ts can accept PR #2176 dated read"
+        },
+        {
+          "at": "2026-12-21T19:36Z",
+          "by": "gemini",
+          "what": "condition recorded; next verification 2026-12-22T06:55:00Z"
         }
       ],
-      "remaining_action": "Push J6269 evidence PR, report on studio thread, and set typed input wait for 2026-12-22T06:55Z API detail.json import",
+      "remaining_action": "After 2026-12-22 06:40Z analytics:snapshot populates detail.json through 2026-12-20, run field-order-studio-import.ts for -wX7mzNM4DY 48h (re-reading Studio if stale or 20 Dec audience settled), open import PR, and queue Rule 12 learnings review",
       "due": "2026-12-22T12:00:00Z",
       "kind": "studio",
       "plain": "Reads Dambusters' 48-hour stranger reach, CTR, search terms and retention after 19 Dec launch",
@@ -581914,7 +581924,12 @@
       },
       "taskKeys": [
         "WW2:014"
-      ]
+      ],
+      "hold": {
+        "type": "input",
+        "condition": "channels/ww2/05_Analytics/detail.json is currently through 2026-12-19 (taken 2026-12-21T06:40:38Z); -wX7mzNM4DY 48h API window (2026-12-19..2026-12-20 PT) lands after 2026-12-22 06:40Z daily analytics:snapshot so field-order-studio-import.ts can accept PR #2176 dated read",
+        "check_at": "2026-12-22T06:55:00Z"
+      }
     },
     {
       "id": "J6270",
