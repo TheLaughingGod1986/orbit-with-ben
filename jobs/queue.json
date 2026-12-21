@@ -534906,9 +534906,14 @@
           "at": "2026-12-21T18:01Z",
           "by": "relay",
           "what": "condition verification queued: J6561"
+        },
+        {
+          "at": "2026-12-21T20:05Z",
+          "by": "claudecode",
+          "what": "condition recorded; next verification 2026-12-22T20:00:00Z"
         }
       ],
-      "remaining_action": "Wait for HOS 011 Flow coverage guard decision (J6207 / HOS PR #1178), separate bounded Chief P4:09b Squire start commission, and J5729 closure",
+      "remaining_action": "Commission and accept a corrected Squire anchor start once the Flow guard is cleared",
       "for": "claudecode",
       "kind": "image",
       "plain": "Build the first seven character pictures for the surgery film",
@@ -534930,9 +534935,11 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "Chief ruling (gemini, 17 Dec 23:40Z, answering J6315 / #7824615233): independently ACCEPTED J5743 Squire guide v03 (NAS clean fbb0b249 / labelled ad63e984, 10/10 visual match vs L0057829 3adae8ba), PROMPT_P4_09b_v04.json (brief_v04 31a76945, byte-identical Liston spec) and ACCOUNTING_AUDIT.json (P4 pre-Create snapshot NOT RECOVERABLE), and merged HOS PR #1060 (e5afdfee -> 79aa3b39). Live Flow commissioning of P4:09b start is HELD pending HOS 011 Flow activity-coverage guard resolution (J6207 / HOS PR #1178 independent review + Chief decision) and a separate bounded zero-credit Chief still commission, then independent P4:09b acceptance and J5729 closure. Taken off 6-hourly recheck loop (next check 21 Dec 12:00Z). HOS PR #1056 stays unmerged per J5742; J5668/J5669/J5678/J4643/J4644/J6115/J6195/Ben watch preserved.",
-        "check_at": "2026-12-21T19:01:07+00:00",
-        "recheck_task": "J6561"
+        "condition": "NOT MET, verified 21 Dec 20:10Z in J6561 (prior J6315 17 Dec). Live Flow commissioning of P4:09b Squire start stays HELD: the HOS 011 Flow activity-coverage guard is still unresolved - J6214 rejected v05 (PR #1178 still OPEN draft, 0 reviews, last update 16 Dec); J6224 (codex, 17 Dec) accepted v06 only as DISABLED (PR #1181 merged 4fa28c69; COVERAGE_SOURCES empty, LIVE_AUTHORIZED False, coverage proof missing, no binding or arming). No queue job J6225-J6570 commissions a zero-credit Chief still for P4:09b; HOS origin/main has no Squire/P4:09b commit since 79aa3b39 (J5743 guide v03 merge); HOS PR #1056 still OPEN draft. Sibling J5729 check J6562 (21 Dec 18:14Z) agrees NOT MET. Needs: guard clearance with coverage proof + Chief decision, then a bounded zero-credit Chief still commission, independent P4:09b acceptance and J5729 closure. Preserved: J5743/PROMPT_P4_09b_v04/ACCOUNTING_AUDIT acceptance (gemini 17 Dec), J5742 PR #1056 unmerged, J5668/J5669/J5678/J4643/J4644/J6115/J6195/Ben watch.",
+        "check_at": "2026-12-22T20:00:00Z",
+        "last_recheck": "J6561",
+        "checked_at": "2026-12-21T20:05:43+00:00",
+        "checked_by": "claudecode"
       }
     },
     {
