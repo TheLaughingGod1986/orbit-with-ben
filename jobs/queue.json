@@ -604081,13 +604081,13 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "claimed",
+      "status": "blocked",
       "by": "macbook-2",
       "since": "2026-12-21T18:06Z",
-      "eta": "2026-12-21T19:06Z",
+      "eta": "",
       "created_by": "claude",
       "created_at": "2026-12-20T23:39Z",
-      "result": "",
+      "result": "Waiting for: Verify vidIQ credit renewal to 2,000 credits on 30 Dec 2026 (only 88 credits remained on 20 Dec; 25+ subjects plus lane checks need ~150 credits and the brief explicitly waits for the reset), confirm J5436 (24 Dec breakout readout, held to 2026-12-24T19:00Z) is done so its rebuilt topic score/title formula/score bar applies, and route back to a vidIQ-capable worker (Claude cloud; macbook-2 has no vidIQ MCP). Opened early on 21 Dec because J6542 had no structured hold or --after J5436.",
       "history": [
         {
           "at": "2026-12-20T23:39Z",
@@ -604113,9 +604113,19 @@
           "at": "2026-12-21T18:06Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-21T18:09Z",
+          "by": "macbook-2",
+          "what": "blocked: Waiting for: Verify vidIQ credit renewal to 2,000 credits on 30 Dec 2026 (only 88 credits remained on 20 Dec; 25+ subjects plus lane checks need ~150 credits and the brief explicitly waits for the reset), confirm J5436 (24 Dec breakout readout, held to 2026-12-24T19:00Z) is done so its rebuilt topic score/title formula/score bar applies, and route back to a vidIQ-capable worker (Claude cloud; macbook-2 has no vidIQ MCP). Opened early on 21 Dec because J6542 had no structured hold or --after J5436."
+        },
+        {
+          "at": "2026-12-21T18:09Z",
+          "by": "macbook-2",
+          "what": "condition recorded; next verification 2026-12-30T09:00:00Z"
         }
       ],
-      "remaining_action": "Score the next batch of FOH machine and ship subjects with vidIQ once its credits reset on 30 Dec, and start the best 6/6 ones",
+      "remaining_action": "Wait for 30 Dec vidIQ credit reset and J5436 readout, then run 25+ FOH topic scores on a vidIQ-capable worker and start up to 6 qualifying films by 2 Jan",
       "due": "2026-12-31T14:00:00Z",
       "kind": "review",
       "plain": "Finds and starts the Field Order History films for February once the research tool's credits renew",
@@ -604134,6 +604144,11 @@
         "by": "macbook-2",
         "default_plan": true,
         "note": "Starting: check the brief, complete the work, verify the result"
+      },
+      "hold": {
+        "type": "credits",
+        "condition": "Verify vidIQ credit renewal to 2,000 credits on 30 Dec 2026 (only 88 credits remained on 20 Dec; 25+ subjects plus lane checks need ~150 credits and the brief explicitly waits for the reset), confirm J5436 (24 Dec breakout readout, held to 2026-12-24T19:00Z) is done so its rebuilt topic score/title formula/score bar applies, and route back to a vidIQ-capable worker (Claude cloud; macbook-2 has no vidIQ MCP). Opened early on 21 Dec because J6542 had no structured hold or --after J5436.",
+        "check_at": "2026-12-30T09:00:00Z"
       }
     },
     {
