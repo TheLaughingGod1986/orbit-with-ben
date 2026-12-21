@@ -97,7 +97,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6551 | mini | open (after J6550) | – | – | 015 upload · studio · WW2 015 Higgins Boat: arm a 3-way thumbnail Test & Compare (FY9D-R2ORPo) |  |
 | J6552 | mini | open | – | – | 018 thumbs · thumb · WW2 018 Stuka: two new close-crop thumbnail options for a 3-way Test & Compare |  |
 | J6553 | mini | open (after J6552) | – | – | 018 upload · studio · WW2 018 Stuka: arm a 3-way thumbnail Test & Compare (YR4Hbvg5-iw) |  |
-| J6554 | mini | open | – | – | 006 thumbs · thumb · WW2 006 Mosquito: two new close-crop thumbnail options for a 3-way Test & Compare |  |
+| J6554 | mini | claimed | codex | 2026-12-21T19:57Z | 006 thumbs · thumb · WW2 006 Mosquito: two new close-crop thumbnail options for a 3-way Test & Compare |  |
 | J6555 | mini | open (after J6554) | – | – | 006 upload · studio · WW2 006 Mosquito: arm a 3-way thumbnail Test & Compare (9YeKm3e2xto) |  |
 | J6557 | mini | open (after J6556) | – | – | 001 upload · studio · WW2 001 Mulberry Harbours: arm a 3-way thumbnail Test & Compare (ek9F61FVYqY) |  |
 | J6561 | mini | open | – | – | review · Verify condition for J5717 |  |
