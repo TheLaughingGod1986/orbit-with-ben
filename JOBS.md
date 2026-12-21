@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6579 | mini | open (after J6578) | – | – | 021 picture · assembly · WW2 021 Atlantic Wall: map verified archive pool and code maps to all v06 beats and open review PR | J6548 |
 | J6585 | mini | blocked | gemini | – | 013 vo · review · WW2 013 Ghost Army: independent listening and VO recommendation |  |
 | J6587 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J6593 | any | claimed | macbook-2 | 2026-12-21T22:33Z | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
+| J6593 | mini | open | – | – | listing · Backlog HOS: listing check on live videos (chapters, sources, end screens, Related) |  |
 
 Recently finished:
 
