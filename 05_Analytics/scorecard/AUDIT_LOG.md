@@ -244,3 +244,27 @@ Ben, 20 Dec: *"What's this do to the score system"*. This is a note, not a chang
   2. A candidate **Suggested-fit** input: count the high-view videos from the last 12 months on neighbouring subjects that ours could sit beside (ship, aircraft and engineering history for FOH). Higgins' referrers suggest it matters.
   3. Keep packaging out of the topic score. The thumbnail lessons go to FOH Rule 2 at the 24 Dec readout (J5436).
 - **Watch:** Hobart's Funnies (3/6, airs 22 Dec as breakout Test 3, launching with the tank thumbnail J6509) tests whether the floor holds for a low-search, person-led film.
+
+## 21 Dec 2026: FOH later views follow the score; Suggested-fit test waits for vidIQ credit; no change
+
+- **New reads since 18 Dec:** Every Planet (OWB 064, 6/6) 48 h = 32 impressions, worse than predicted (busy 11.3 at launch). HOS 011, Dambusters and Uranus have no 48 h read yet: the Mini's relay has been down since 20 Dec 22:41Z, so Studio reads are waiting.
+- **Benchmark (scorecard.py):** score against 48 h impressions +0.41 (41 films, same as 20 Dec); against 28-day views +0.04 (17 films; was -0.11 on 15).
+- **Test 1 (from the 20 Dec note): a later outcome for FOH.** These are public views at 08:55Z today (vidIQ read made for Ben, no extra credits). Films 001-006, 015 and 018; Dambusters is too young.
+
+  | Film | Score | 48 h impr | Age (days) | Views now |
+  |---|---|---|---|---|
+  | 018 Stuka | 6 | 105 | 6 | 318 |
+  | 015 Higgins | 6 | 52 | 16 | 255 |
+  | 006 Mosquito | 6 | 50 | 9 | 131 |
+  | 002 Atlantic | 5 | 1,044 | 27 | 88 |
+  | 001 Mulberry | 6 | 1,561 | 29 | 49 |
+  | 005 St Nazaire | 6 | 28 | 20 | 21 |
+  | 003 B-29 | 4 | 11 | 23 | 21 |
+  | 004 Torpedoes | 4 | 6 | 21 | 2 |
+
+  - Score against views now: **+0.64** (n 8; leave-one-out +0.45 to +0.80), and **+0.74** without the two pilots (which rode the new-channel trial). The newest films have the most views, so this is not just older films having had more time.
+  - **Correction to the 20 Dec note:** without the pilots, 48 h impressions rank later views almost exactly (+0.99, n 6). The late risers were small at 48 h but already ahead of the films that stayed flat. So the 48 h outcome ranks FOH films correctly, even though its numbers are small; late growth (Suggested) multiplies them.
+  - **Reading:** on FOH the score is a working floor and a fair ranker; 4/6 films stay flat. This supports Ben's 21 Dec rule 6 change (5/6 with one near point may publish) and gives no reason to lower the bar further.
+- **Test 2 (Suggested-fit): not run.** It needs a vidIQ outlier search per film (about 45 credits for 9 films), and 68 credits are left until the 30 Dec renewal, kept for lane checks and Monday re-scores. First test after the renewal, with the 24 Dec readout's results.
+- **Change:** none to scorecard.py. README notes FOH's new 5/6 allowance (a rule change by Ben, not a score change).
+- **Next (Wed 23 Dec):** the 48 h reads for HOS 011, Dambusters and Uranus, once the Mini is back; Hobart's (22 Dec) at 48 h; the 24 Dec readout (J5436) rebuilds the score with the shadow Breakout Score.
