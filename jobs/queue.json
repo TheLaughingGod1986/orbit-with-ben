@@ -607022,13 +607022,13 @@
       "stage": "",
       "after": "",
       "eta_min": 120,
-      "status": "claimed",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-21T21:24Z",
-      "eta": "2026-12-21T23:24Z",
+      "eta": "",
       "created_by": "relay",
       "created_at": "2026-12-21T18:43Z",
-      "result": "",
+      "result": "NOT MET (verified 2026-12-21T21:28Z): J4659 kept blocked and wait updated via jobs.py wait --type input --recheck J6571 --check-at 2026-12-22T06:30:00Z (commit 15dcb85767). (1) HOS main unchanged at 6492b505 (PRs 1131/1132/1221/1222/1225 preparation-only; zero NAS writes authorised); J5926 still blocked/STOPPED (rechecked NOT MET in J6563 at 21:22Z, next window 2026-12-22T01:00Z); no live single-row copy-proof job queued and NAS mini-tmp-scratch has no 2026-12-21 dir or J5296-stale-readers-r2 copy under 2026-12-20; legacy HOS PRs 1122/1127/1128/1129 and PR 1223 still OPEN. (2) Shared ~/_desk/state/flow/shared/account.jsonl unchanged (812 lines, mtime 20 Dec 05:27:21Z): L423 still records HOS:008:P05:13_rods_spread:J2241:t1 posted by J5249 (follow_up J4659) with no reversal or generation_failed entry; 05_Analytics/ai_spend/ledger.jsonl L677-678 unchanged. No spend, no live changes.",
       "history": [
         {
           "at": "2026-12-21T18:43Z",
@@ -607059,6 +607059,11 @@
           "at": "2026-12-21T21:27Z",
           "by": "gemini",
           "what": "step 4 of 4 done: Recorded NOT MET hold on J4659 (--type input --recheck J6571 --check-at 2026-12-22T06:30:00Z, commit 15dcb85767)"
+        },
+        {
+          "at": "2026-12-21T21:27Z",
+          "by": "gemini",
+          "what": "done: NOT MET (verified 2026-12-21T21:28Z): J4659 kept blocked and wait updated via jobs.py wait --type input --recheck J6571 --check-at 2026-12-22T06:30:00Z (commit 15dcb85767). (1) HOS main unchanged at 6492b505 (PRs 1131/1132/1221/1222/1225 preparation-only; zero NAS writes authorised); J5926 still blocked/STOPPED (rechecked NOT MET in J6563 at 21:22Z, next window 2026-12-22T01:00Z); no live single-row copy-proof job queued and NAS mini-tmp-scratch has no 2026-12-21 dir or J5296-stale-readers-r2 copy under 2026-12-20; legacy HOS PRs 1122/1127/1128/1129 and PR 1223 still OPEN. (2) Shared ~/_desk/state/flow/shared/account.jsonl unchanged (812 lines, mtime 20 Dec 05:27:21Z): L423 still records HOS:008:P05:13_rods_spread:J2241:t1 posted by J5249 (follow_up J4659) with no reversal or generation_failed entry; 05_Analytics/ai_spend/ledger.jsonl L677-678 unchanged. No spend, no live changes."
         }
       ],
       "remaining_action": "Completed condition verification for J4659",
