@@ -108,7 +108,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6584 | mini | blocked | gemini | – | 021 picture · chart · WW2 021 Atlantic Wall: repair 7 code maps (v02) per J6581 FIX | J6576 |
 | J6585 | mini | open | – | – | 013 vo · review · WW2 013 Ghost Army: independent listening and VO recommendation |  |
 | J6587 | mini | blocked | gemini | – | studio · Reply to new viewer comments on Orbit With Ben (daily) |  |
-| J6588 | mini | open | – | – | 021 picture · for claudecode · review · `mini-claude-opus-5-5` · WW2 021: independent third-party review of repaired Atlantic Wall maps | J6584 |
+| J6588 | mini | claimed | claudecode | 2026-12-21T21:01Z | 021 picture · for claudecode · review · `mini-claude-opus-5-5` · WW2 021: independent third-party review of repaired Atlantic Wall maps | J6584 |
 
 Recently finished:
 
