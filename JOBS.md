@@ -99,7 +99,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6569 | mini | open (after J6269) | – | – | review · `gemini-argon` · Retention autopsy (48h): "The Engineer Who Tested a Dam-Busting Bomb With His Children's M" (-wX7mzNM4DY) |  |
 | J6570 | mini | open | – | – | studio · Daily Studio read: long films (impressions, CTR, views, avg % viewed) + Shorts (views, avg % viewed, stayed to watch) -> tracker |  |
 | J6571 | mini | open | – | – | review · Verify condition for J4659 |  |
-| J6573 | mini | claimed | claudecode | 2026-12-21T22:00Z | for claudecode · assembly · J6541 Yamato: publish narration usage ledger via Claude Code |  |
+| J6573 | mini | blocked | claudecode | – | for claudecode · assembly · J6541 Yamato: publish narration usage ledger via Claude Code |  |
 | J6574 | mini | blocked | codex | – | 022 vo · review · WW2 022 Yamato: independent listening review of narration v01 |  |
 | J6576 | mini | blocked | codex | – | 021 picture · chart · WW2 021 Atlantic Wall: build code maps for the coast and Normandy beaches | J6548 |
 | J6577 | mini | open | – | – | 021 picture · assembly · WW2 021 Atlantic Wall: harvest and verify US federal PD archive stills (batch 1 of 2) | J6548 |
