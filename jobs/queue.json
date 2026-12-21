@@ -608890,19 +608890,26 @@
           "at": "2026-12-21T21:39Z",
           "by": "claudecode",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-21T21:40Z",
+          "by": "claudecode",
+          "what": "step 0 of 4 done"
         }
       ],
-      "remaining_action": "Reroute J6593 to Mini for HOS Data API, channel:audit, and Studio CDP 9460 read",
+      "remaining_action": "Read HOS Data API and diff against J6316",
       "kind": "listing",
       "backlog": "hos-live-listing-fixes",
       "progress": {
-        "step": 1,
-        "of": 2,
-        "at": "2026-12-21T21:37Z",
-        "by": "macbook-2",
+        "step": 0,
+        "of": 4,
+        "at": "2026-12-21T21:40Z",
+        "by": "claudecode",
         "plan": [
-          "Verify MacBook HOS API and Studio CDP access",
-          "Reroute J6593 to Mini and post handoff"
+          "Data API read + diff",
+          "channel:audit",
+          "Studio 9460 read + compare",
+          "Fix list, report, close"
         ]
       },
       "rerouted_from": {
