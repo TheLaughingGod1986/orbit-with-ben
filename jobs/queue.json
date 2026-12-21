@@ -605056,7 +605056,7 @@
       "title": "WW2 015 Higgins Boat: arm a 3-way thumbnail Test & Compare (FY9D-R2ORPo)",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Chief (claude, 21 Dec; Ben: \"Can we start the thumbnail tests now\"). After J6550 (the two new options) is merged, and only once J6359 is done. On the FOH Studio browser (one tab), Lesson 8 first: reload Higgins Boat's Studio page and record what is live (title, thumbnail, description, any test). Then arm a thumbnail-only Test & Compare with three arms: A = the live Omaha Beach photo (26-G-2343), B and C = the two new options. Never touch the title, privacy or schedule. Read back after a hard reload and through the Data API, record it with `python3 scripts/thumb_ledger.py add ... --a-maker house --b-maker codex` and `start`, update the description's 'Thumbnail:' credit line to name all three photos (J6535 then has nothing left to do for this film), post the state change on the thread (lesson 6 style), and close.  The public video is never played. GBP 0.",
+      "body": "Chief (claude, 21 Dec; Ben: \"Can we start the thumbnail tests now\"). After J6550 (the two new options) is merged, and only once J6359 is done. On the FOH Studio browser (one tab), Lesson 8 first: reload Higgins Boat's Studio page and record what is live (title, thumbnail, description, any test). Then arm a thumbnail-only Test & Compare with three arms: A = the live Omaha Beach photo (26-G-2343), B and C = the two new options. Never touch the title, privacy or schedule. Read back after a hard reload and through the Data API, record it with `python3 scripts/thumb_ledger.py add ... --a-maker house --b-maker codex` and `start`, update the description's 'Thumbnail:' credit line to name all three photos (J6535 then has nothing left to do for this film), post the state change on the thread (lesson 6 style), and close.  The public video is never played. GBP 0.\n\nChief (claude, 21 Dec 19:50Z): options D and E reviewed KEEP (ww2 015 08_Thumbs/J6550/REVIEW.md); records landed on ww2 main as 83c7cc6, without the images (no media in git). First copy ww2_015_thumb_D_lcvp_at_speed_v01.jpg and ww2_015_thumb_E_plywood_hull_v01.jpg from the Mini's J6550 build output (or branch codex/j6550-higgins-thumbnails) to the NAS film folder 08_Thumbs/J6550/ and check them against THUMBNAIL_RECIPES_v01.json hashes. J6359 (Higgins post-swap read) must be done before arming. Before arming, look at each option at 168 px (thumb_preview.py): one machine, 0-3 words on a solid dark band, real archive photo, and no swastika or other Nazi insignia anywhere (rule 13). If an option fails, arm a 2-way test with the live thumbnail and the passing option, and say why on the thread.",
       "ref": "",
       "film": "015",
       "stage": "upload",
@@ -605074,6 +605074,11 @@
           "at": "2026-12-21T16:27Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-21T19:44Z",
+          "by": "claude",
+          "what": "options merged; pre-arming check added"
         }
       ],
       "remaining_action": "Arm a 3-way thumbnail Test & Compare on Higgins Boat (FY9D-R2ORPo) with the live thumbnail and the two new options; read back and record it",
@@ -605162,7 +605167,7 @@
       "title": "WW2 018 Stuka: arm a 3-way thumbnail Test & Compare (YR4Hbvg5-iw)",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Chief (claude, 21 Dec; Ben: \"Can we start the thumbnail tests now\"). After J6552 (the two new options) is merged, and only once J5227 is done. On the FOH Studio browser (one tab), Lesson 8 first: reload Stuka's Studio page and record what is live (title, thumbnail, description, any test). Then arm a thumbnail-only Test & Compare with three arms: A = the live captured Ju 87G at Pilsen (NARA 205002000), B and C = the two new options. Never touch the title, privacy or schedule. Read back after a hard reload and through the Data API, record it with `python3 scripts/thumb_ledger.py add ... --a-maker house --b-maker codex` and `start`, update the description's 'Thumbnail:' credit line to name all three photos (J6535 then has nothing left to do for this film), post the state change on the thread (lesson 6 style), and close. Stuka is breakout Test 1's curiosity-title film: arm only after J5227 has read its 7-day window. The public video is never played. GBP 0.",
+      "body": "Chief (claude, 21 Dec; Ben: \"Can we start the thumbnail tests now\"). After J6552 (the two new options) is merged, and only once J5227 is done. On the FOH Studio browser (one tab), Lesson 8 first: reload Stuka's Studio page and record what is live (title, thumbnail, description, any test). Then arm a thumbnail-only Test & Compare with three arms: A = the live captured Ju 87G at Pilsen (NARA 205002000), B and C = the two new options. Never touch the title, privacy or schedule. Read back after a hard reload and through the Data API, record it with `python3 scripts/thumb_ledger.py add ... --a-maker house --b-maker codex` and `start`, update the description's 'Thumbnail:' credit line to name all three photos (J6535 then has nothing left to do for this film), post the state change on the thread (lesson 6 style), and close. Stuka is breakout Test 1's curiosity-title film: arm only after J5227 has read its 7-day window. The public video is never played. GBP 0.\n\nChief (claude, 21 Dec 19:50Z): ww2 PR #529 (options B PILOT BLACKOUT, C AUTO PULL-OUT) merged. Still wait for J5227 (Stuka 7-day read). Stuka photos often show swastikas on the tail: check both options for rule 13 before arming. Before arming, look at each option at 168 px (thumb_preview.py): one machine, 0-3 words on a solid dark band, real archive photo, and no swastika or other Nazi insignia anywhere (rule 13). If an option fails, arm a 2-way test with the live thumbnail and the passing option, and say why on the thread.",
       "ref": "",
       "film": "018",
       "stage": "upload",
@@ -605210,6 +605215,11 @@
           "at": "2026-12-21T18:46Z",
           "by": "macbook-2",
           "what": "condition recorded; next verification 2026-12-22T18:00:00Z"
+        },
+        {
+          "at": "2026-12-21T19:44Z",
+          "by": "claude",
+          "what": "options merged; pre-arming check added"
         }
       ],
       "remaining_action": "After WW2 PR #529 is reviewed/PASSed/merged by Chief and J5227 (7-day read for 15-21 Dec Pacific) is done, reload Stuka (YR4Hbvg5-iw) in FOH Studio (Lesson 8), arm 3-way thumbnail Test & Compare (A live Pilsen + B PILOT BLACKOUT + C AUTO PULL-OUT), update Thumbnail credit line, read back, record in thumb_ledger.py and post thread",
@@ -605326,7 +605336,7 @@
       "title": "WW2 006 Mosquito: arm a 3-way thumbnail Test & Compare (9YeKm3e2xto)",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Chief (claude, 21 Dec; Ben: \"Can we start the thumbnail tests now\"). After J6554 (the two new options) is merged, and only once J6402 is done. On the FOH Studio browser (one tab), Lesson 8 first: reload Mosquito's Studio page and record what is live (title, thumbnail, description, any test). Then arm a thumbnail-only Test & Compare with three arms: A = the live TR 930 photo (J6348 swap), B and C = the two new options. Never touch the title, privacy or schedule. Read back after a hard reload and through the Data API, record it with `python3 scripts/thumb_ledger.py add ... --a-maker house --b-maker codex` and `start`, update the description's 'Thumbnail:' credit line to name all three photos (J6535 then has nothing left to do for this film), post the state change on the thread (lesson 6 style), and close.  The public video is never played. GBP 0.",
+      "body": "Chief (claude, 21 Dec; Ben: \"Can we start the thumbnail tests now\"). After J6554 (the two new options) is merged, and only once J6402 is done. On the FOH Studio browser (one tab), Lesson 8 first: reload Mosquito's Studio page and record what is live (title, thumbnail, description, any test). Then arm a thumbnail-only Test & Compare with three arms: A = the live TR 930 photo (J6348 swap), B and C = the two new options. Never touch the title, privacy or schedule. Read back after a hard reload and through the Data API, record it with `python3 scripts/thumb_ledger.py add ... --a-maker house --b-maker codex` and `start`, update the description's 'Thumbnail:' credit line to name all three photos (J6535 then has nothing left to do for this film), post the state change on the thread (lesson 6 style), and close.  The public video is never played. GBP 0.\n\nChief (claude, 21 Dec 19:50Z): ww2 PR #528 (options D, E) merged; images on the film NAS 08_Thumbs/J6554. J6402 (Mosquito post-swap read) must be done before arming. Before arming, look at each option at 168 px (thumb_preview.py): one machine, 0-3 words on a solid dark band, real archive photo, and no swastika or other Nazi insignia anywhere (rule 13). If an option fails, arm a 2-way test with the live thumbnail and the passing option, and say why on the thread.",
       "ref": "",
       "film": "006",
       "stage": "upload",
@@ -605344,6 +605354,11 @@
           "at": "2026-12-21T16:27Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-21T19:44Z",
+          "by": "claude",
+          "what": "options merged; pre-arming check added"
         }
       ],
       "remaining_action": "Arm a 3-way thumbnail Test & Compare on Mosquito (9YeKm3e2xto) with the live thumbnail and the two new options; read back and record it",
@@ -605432,7 +605447,7 @@
       "title": "WW2 001 Mulberry Harbours: arm a 3-way thumbnail Test & Compare (ek9F61FVYqY)",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Chief (claude, 21 Dec; Ben: \"Can we start the thumbnail tests now\"). After J6556 (the two new options) is merged. On the FOH Studio browser (one tab), Lesson 8 first: reload Mulberry Harbours's Studio page and record what is live (title, thumbnail, description, any test). Mulberry has had a 3-arm Test & Compare running since 22 Nov with no watch-time shares (3 views): it is stalled under Ben's 30 Nov exception. First read and record that test's state and save a screenshot of its report, then end it, then arm the new test. Never end a test that is still collecting shares. Then arm a thumbnail-only Test & Compare with three arms: A = the live thumbnail, B and C = the two new options. Never touch the title, privacy or schedule. Read back after a hard reload and through the Data API, record it with `python3 scripts/thumb_ledger.py add ... --a-maker house --b-maker codex` and `start`, update the description's 'Thumbnail:' credit line to name all three photos (J6535 then has nothing left to do for this film), post the state change on the thread (lesson 6 style), and close.  The public video is never played. GBP 0.",
+      "body": "Chief (claude, 21 Dec; Ben: \"Can we start the thumbnail tests now\"). After J6556 (the two new options) is merged. On the FOH Studio browser (one tab), Lesson 8 first: reload Mulberry Harbours's Studio page and record what is live (title, thumbnail, description, any test). Mulberry has had a 3-arm Test & Compare running since 22 Nov with no watch-time shares (3 views): it is stalled under Ben's 30 Nov exception. First read and record that test's state and save a screenshot of its report, then end it, then arm the new test. Never end a test that is still collecting shares. Then arm a thumbnail-only Test & Compare with three arms: A = the live thumbnail, B and C = the two new options. Never touch the title, privacy or schedule. Read back after a hard reload and through the Data API, record it with `python3 scripts/thumb_ledger.py add ... --a-maker house --b-maker codex` and `start`, update the description's 'Thumbnail:' credit line to name all three photos (J6535 then has nothing left to do for this film), post the state change on the thread (lesson 6 style), and close.  The public video is never played. GBP 0.\n\nChief (claude, 21 Dec 19:50Z): ww2 PR #525 (options F, G) merged; images on the film NAS 08_Thumbs/J6556. Before arming, look at each option at 168 px (thumb_preview.py): one machine, 0-3 words on a solid dark band, real archive photo, and no swastika or other Nazi insignia anywhere (rule 13). If an option fails, arm a 2-way test with the live thumbnail and the passing option, and say why on the thread.",
       "ref": "",
       "film": "001",
       "stage": "upload",
@@ -605450,6 +605465,11 @@
           "at": "2026-12-21T16:27Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-21T19:44Z",
+          "by": "claude",
+          "what": "options merged; pre-arming check added"
         }
       ],
       "remaining_action": "Arm a 3-way thumbnail Test & Compare on Mulberry Harbours (ek9F61FVYqY) with the live thumbnail and the two new options; read back and record it",
