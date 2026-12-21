@@ -607457,9 +607457,14 @@
           "at": "2026-12-21T21:03Z",
           "by": "codex",
           "what": "step 1 of 3 done: Recovered existing five-image checkpoint; archive image endpoint now returns a valid additional source after earlier rate limit."
+        },
+        {
+          "at": "2026-12-21T21:05Z",
+          "by": "codex",
+          "what": "step 1 of 3 done: 11 staged images decoded and SHA256 checked: 8 active, 3 spare candidates. Six new images visually inspected; rights holds and SC 275830 resolution hold retained. Remaining downloads returned HTTP 429."
         }
       ],
-      "remaining_action": "Downloading and checking Atlantic Wall archive stills",
+      "remaining_action": "Preserving the archive checkpoint while source downloads are rate-limited",
       "due": "2027-01-08T12:00:00Z",
       "kind": "assembly",
       "plain": "Downloads and checks the US archive photos for the Atlantic Wall film",
@@ -607467,14 +607472,14 @@
       "progress": {
         "step": 1,
         "of": 3,
-        "at": "2026-12-21T21:03Z",
+        "at": "2026-12-21T21:05Z",
         "by": "codex",
         "plan": [
           "Check locked archive list",
           "Download and inspect stills",
           "Commit manifest and report"
         ],
-        "note": "Recovered existing five-image checkpoint; archive image endpoint now returns a valid additional source after earlier rat"
+        "note": "11 staged images decoded and SHA256 checked: 8 active, 3 spare candidates. Six new images visually inspected; rights hol"
       },
       "taskKeys": [
         "WW2:021"
