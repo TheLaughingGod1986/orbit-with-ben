@@ -94,6 +94,14 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6547 | mini | open | – | – | studio · Field Order History channel totals read 2026-12-21 |  |
 | J6548 | mini | blocked | macbook-2 | – | 021 picture · assembly · WW2 021 Atlantic Wall: gather the archive for the picture plan and confirm the three thumbnail options |  |
 | J6549 | mini | open (after J6545) | – | – | 021 vo · vo · WW2 021 Atlantic Wall: narration in Ben's voice from the locked v06 script |  |
+| J6550 | mini | open | – | – | 015 thumbs · thumb · WW2 015 Higgins Boat: two new close-crop thumbnail options for a 3-way Test & Compare |  |
+| J6551 | mini | open (after J6550) | – | – | 015 upload · studio · WW2 015 Higgins Boat: arm a 3-way thumbnail Test & Compare (FY9D-R2ORPo) |  |
+| J6552 | mini | open | – | – | 018 thumbs · thumb · WW2 018 Stuka: two new close-crop thumbnail options for a 3-way Test & Compare |  |
+| J6553 | mini | open (after J6552) | – | – | 018 upload · studio · WW2 018 Stuka: arm a 3-way thumbnail Test & Compare (YR4Hbvg5-iw) |  |
+| J6554 | mini | open | – | – | 006 thumbs · thumb · WW2 006 Mosquito: two new close-crop thumbnail options for a 3-way Test & Compare |  |
+| J6555 | mini | open (after J6554) | – | – | 006 upload · studio · WW2 006 Mosquito: arm a 3-way thumbnail Test & Compare (9YeKm3e2xto) |  |
+| J6556 | mini | open | – | – | 001 thumbs · thumb · WW2 001 Mulberry Harbours: two new close-crop thumbnail options for a 3-way Test & Compare |  |
+| J6557 | mini | open (after J6556) | – | – | 001 upload · studio · WW2 001 Mulberry Harbours: arm a 3-way thumbnail Test & Compare (ek9F61FVYqY) |  |
 
 Recently finished:
 
