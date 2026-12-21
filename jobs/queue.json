@@ -607556,9 +607556,14 @@
           "at": "2026-12-21T21:06Z",
           "by": "codex",
           "what": "blocked: publish via Claude Code: /Volumes/MiniWork/scratch/J6577-worktree codex/J6577-archive"
+        },
+        {
+          "at": "2026-12-21T21:21Z",
+          "by": "codex",
+          "what": "condition recorded; next verification 2026-12-22T03:10:00Z"
         }
       ],
-      "remaining_action": "Preserving the archive checkpoint while source downloads are rate-limited",
+      "remaining_action": "Waiting for archive access to recover before finishing the Atlantic Wall photo harvest",
       "due": "2027-01-08T12:00:00Z",
       "kind": "assembly",
       "plain": "Downloads and checks the US archive photos for the Atlantic Wall film",
@@ -607580,8 +607585,8 @@
       ],
       "hold": {
         "type": "input",
-        "condition": "publish via Claude Code: /Volumes/MiniWork/scratch/J6577-worktree codex/J6577-archive",
-        "check_at": "2026-12-22T03:06:23+00:00"
+        "condition": "J6591 Chief ruling: PR 537 merged as partial records at 793c53d60b0ae26877716eb51f65ccddfc7d85a7. Publication hold resolved; harvest remains incomplete. At recheck test one previously blocked archive source with a paced request, honoring Retry-After; no batch retries while HTTP 429 persists. If access recovers, reopen original J6577 for the assembly lane: finish 13 active stills including SC 275830 resolution/replacement, verify federal authorship for 8 held staged files and reach 6-8 cleared spares. Preserve all rights and visual holds; no picture-stage PASS. Use existing manifest and hashes to avoid duplicates. If still blocked record response and a new evidence-based retry.",
+        "check_at": "2026-12-22T03:10:00Z"
       }
     },
     {
