@@ -607371,13 +607371,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 25,
-      "status": "blocked",
+      "status": "done",
       "by": "codex",
       "since": "2026-12-21T19:21Z",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-21T19:05Z",
-      "result": "parked for Chief: independent non-producer review of the twelve Atlantic Wall maps in WW2 PR #531; exact hashes and builder inspection in CODE_MAPS_REVIEW.md. No full picture-stage PASS.",
+      "result": "J6589 Chief acceptance by codex: v02 maps accepted after independent J6588 KEEP 12/12; WW2 PR 536 merged at 85077eba85294b6f80e8dbf41eb2a8b8586ba9ab and review PR 538 at a0be79385251b87ddb9001f71731710b2d6fcb04. PR 531 closed superseded, never merged. Map-pool acceptance only; NAS integration and picture-stage approval remain with J6579.",
       "history": [
         {
           "at": "2026-12-21T19:05Z",
@@ -607428,9 +607428,14 @@
           "at": "2026-12-21T20:35Z",
           "by": "refill",
           "what": "escalated to Chief: parked 1 h"
+        },
+        {
+          "at": "2026-12-21T21:16Z",
+          "by": "codex",
+          "what": "closed by Chief acceptance J6589: J6589 Chief acceptance by codex: v02 maps accepted after independent J6588 KEEP 12/12; WW2 PR 536 merged at 85077eba85294b6f80e8dbf41eb2a8b8586ba9ab and review PR 538 at a0be79385251b87ddb9001f71731710b2d6fcb04. PR 531 closed superseded, never merged. Map-pool acceptance only; NAS integration and picture-stage approval remain with J6579."
         }
       ],
-      "remaining_action": "Await J6588 independent v02 map review and Chief acceptance of PR 536",
+      "remaining_action": "None: reviewed v02 map pool accepted in J6589",
       "due": "2027-01-08T12:00:00Z",
       "kind": "chart",
       "plain": "Draws the coast and Normandy beach maps for the Atlantic Wall film",
@@ -607449,12 +607454,8 @@
       "taskKeys": [
         "WW2:021"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Chief J6584 ruling: v01 remains rejected by J6581. Repaired v02 PR 536 at 6e2d59e0c21c08431ef204175d6d0e09a760cf64 awaits independent non-producer J6588 review and subsequent elected Chief acceptance. Keep J6576 held; J6584 is also held on J6588. J6579 map-acceptance and archive prerequisites unchanged.",
-        "check_at": "2026-12-22T20:23:00Z"
-      },
-      "escalated_at": "2026-12-21T20:35Z"
+      "escalated_at": "2026-12-21T20:35Z",
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/536"
     },
     {
       "id": "J6577",
@@ -607603,7 +607604,7 @@
       "title": "WW2 021 Atlantic Wall: map verified archive pool and code maps to all v06 beats and open review PR",
       "needs": "mini",
       "repo": "ww2",
-      "body": "Delegated Chief review of J6548 (gemini, 21 Dec, J4146 split 5 of 5): Runs after US archive batch 1 (J6577), UK Crown IWM batch 2 (J6578), and the coast/beach code maps (J6576) are complete. Reconcile all 119 locked 01_Script/SCRIPT.md v06 beats (B001-B119, NARRATION_v06.txt SHA-256 dbeed997c5eb3b45e82cbb04d4a031f0391d51a733ceb70be9d1e91209e7c85f) against the verified archive pool ($STUDIO_SCRATCH/ww2-021-archive_v01/) and coast/beach code maps ($STUDIO_SCRATCH/ww2-021-code_maps_v01/). Substitute verified archive spares onto replaceable non-map schematic beats to lift archive screen time from the 58.08% planning baseline to >=66.7% (two-thirds target), and verify every Rule 1, 5 and 13 check: full-bleed 16:9 archive crops (no beige borders), first 60 s full-bleed archive (opening schematics <=8 s), unbroken static holds <=12 s, same-ID repeat spacing >=60 s by archive asset ID, zero boilerplate/colliding labels on code maps, Rule 5 licences and exact SHA-256s logged in 03_Picture/ARCHIVE_PROVENANCE.md, zero Nazi insignia in first 30 s / zero bodies. Stage/sync the verified pool to NAS (01:00-06:00 London window for bulk transfer to /Volumes/data/studio-live/ww2/02_Video-Projects/021_Atlantic-Wall-2400-Miles-Broke-In-Hours/03_Picture/archive_v01/ + code_maps_v01/, or /Volumes/nas-staging SSD share with SHA-256 verification). Open a consolidated ww2 PR with the verified v06 picture plan, updated ARCHIVE_PROVENANCE.md and status.json (zero media in git; title provisional for J6211; cut waits until after J6549 voice-over) and park for Chief. Bounded <=25 min. GBP 0.\n",
+      "body": "Delegated Chief review of J6548 (gemini, 21 Dec, J4146 split 5 of 5): Runs after US archive batch 1 (J6577), UK Crown IWM batch 2 (J6578), and the coast/beach code maps (J6576) are complete. Reconcile all 119 locked 01_Script/SCRIPT.md v06 beats (B001-B119, NARRATION_v06.txt SHA-256 dbeed997c5eb3b45e82cbb04d4a031f0391d51a733ceb70be9d1e91209e7c85f) against the verified archive pool ($STUDIO_SCRATCH/ww2-021-archive_v01/) and coast/beach code maps ($STUDIO_SCRATCH/ww2-021-code_maps_v02/). Substitute verified archive spares onto replaceable non-map schematic beats to lift archive screen time from the 58.08% planning baseline to >=66.7% (two-thirds target), and verify every Rule 1, 5 and 13 check: full-bleed 16:9 archive crops (no beige borders), first 60 s full-bleed archive (opening schematics <=8 s), unbroken static holds <=12 s, same-ID repeat spacing >=60 s by archive asset ID, zero boilerplate/colliding labels on code maps, Rule 5 licences and exact SHA-256s logged in 03_Picture/ARCHIVE_PROVENANCE.md, zero Nazi insignia in first 30 s / zero bodies. Stage/sync the verified pool to NAS (01:00-06:00 London window for bulk transfer to /Volumes/data/studio-live/ww2/02_Video-Projects/021_Atlantic-Wall-2400-Miles-Broke-In-Hours/03_Picture/archive_v01/ + code_maps_v02/, or /Volumes/nas-staging SSD share with SHA-256 verification). Open a consolidated ww2 PR with the verified v06 picture plan, updated ARCHIVE_PROVENANCE.md and status.json (zero media in git; title provisional for J6211; cut waits until after J6549 voice-over) and park for Chief. Bounded <=25 min. GBP 0.\n\nJ6589 Chief acceptance (21 December 2026, codex): use v02 maps only, accepted after independent J6588 KEEP 12/12. WW2 PRs 536 and 538 are merged; stale PR 531 is closed. Verify exact CODE_MAPS_SHA256SUMS.txt on main. Map acceptance prerequisite is satisfied; J6577/J6578 archive prerequisites, NAS checksum-copy rules, integration review and final picture-stage gates remain unchanged. No narration change or picture-stage PASS.\n",
       "ref": "J6548",
       "film": "021",
       "stage": "picture",
@@ -607621,9 +607622,14 @@
           "at": "2026-12-21T19:05Z",
           "by": "gemini",
           "what": "added"
+        },
+        {
+          "at": "2026-12-21T21:16Z",
+          "by": "codex",
+          "what": "J6589: accepted v02 replaces v01 map input; archive prerequisites and NAS/integration review remain"
         }
       ],
-      "remaining_action": "Reconcile all 119 v06 beats against J6577/J6578 archive pool and J6576 code maps for >=2/3 archive screen time; open ww2 PR",
+      "remaining_action": "Map all 119 beats using the accepted v02 maps and verified archive pool; verify NAS copies and submit integration for review",
       "due": "2027-01-08T12:00:00Z",
       "kind": "assembly",
       "plain": "Maps all verified archive photos and maps to Atlantic Wall script beats and opens the review PR",
@@ -607909,13 +607915,13 @@
       "stage": "picture",
       "after": "",
       "eta_min": 25,
-      "status": "blocked",
+      "status": "done",
       "by": "gemini",
       "since": "2026-12-21T20:16Z",
       "eta": "",
       "created_by": "gemini",
       "created_at": "2026-12-21T20:14Z",
-      "result": "parked for Chief: WW2 PR #536 (CI green, head 6e2d59e0c21c08431ef204175d6d0e09a760cf64) delivers repaired v02 code maps ($STUDIO_SCRATCH/ww2-021-code_maps_v02/, generator_sha256 9860d099c2e50633f4bd3b64442c6df41d896a120cbe3f410e55bcdc6bfcf887); requires fresh independent non-producer review (non-Gemini) of exact v02 hashes and Chief acceptance. PR #531 stays unmerged; J6576 stays held; J6579 retains map-acceptance prerequisite.",
+      "result": "J6589 Chief acceptance by codex: v02 maps accepted after independent J6588 KEEP 12/12; WW2 PR 536 merged at 85077eba85294b6f80e8dbf41eb2a8b8586ba9ab and review PR 538 at a0be79385251b87ddb9001f71731710b2d6fcb04. PR 531 closed superseded, never merged. Map-pool acceptance only; NAS integration and picture-stage approval remain with J6579.",
       "history": [
         {
           "at": "2026-12-21T20:14Z",
@@ -607956,9 +607962,14 @@
           "at": "2026-12-21T20:32Z",
           "by": "codex",
           "what": "condition recorded; next verification 2026-12-22T20:23:00Z"
+        },
+        {
+          "at": "2026-12-21T21:16Z",
+          "by": "codex",
+          "what": "closed by Chief acceptance J6589: J6589 Chief acceptance by codex: v02 maps accepted after independent J6588 KEEP 12/12; WW2 PR 536 merged at 85077eba85294b6f80e8dbf41eb2a8b8586ba9ab and review PR 538 at a0be79385251b87ddb9001f71731710b2d6fcb04. PR 531 closed superseded, never merged. Map-pool acceptance only; NAS integration and picture-stage approval remain with J6579."
         }
       ],
-      "remaining_action": "Await J6588 independent map review, then Chief acceptance or a bounded repair",
+      "remaining_action": "None: reviewed v02 map pool accepted in J6589",
       "kind": "chart",
       "plain": "Fix 7 Atlantic Wall maps into v02 and park for fresh independent review",
       "progress": {
@@ -607978,11 +607989,7 @@
       "taskKeys": [
         "WW2:021"
       ],
-      "hold": {
-        "type": "dependency",
-        "condition": "Chief ruling 21 Dec: v02 identity and generator checks verified, but independent non-producer acceptance is outstanding. J6588 assigned to Claude Code must inspect all twelve exact-hash maps and return KEEP/FIX; elected Chief then decides PR 536 acceptance. Neither producer may supply this independent check. PRs 531/536 remain unmerged; J6576 held and J6579 prerequisites unchanged.",
-        "check_at": "2026-12-22T20:23:00Z"
-      }
+      "done_ref": "https://github.com/TheLaughingGod1986/ww2-channel/pull/536"
     },
     {
       "id": "J6585",
