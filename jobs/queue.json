@@ -605075,9 +605075,14 @@
           "at": "2026-12-21T18:09Z",
           "by": "macbook-2",
           "what": "claimed"
+        },
+        {
+          "at": "2026-12-21T18:10Z",
+          "by": "macbook-2",
+          "what": "step 1 of 4 done"
         }
       ],
-      "remaining_action": "Verify readiness: Wait for independent non-producer acceptance of J5754 still-driver repair (J5748 / HOS PR1060) and reviewed corrected Squire and Simpson v03 starts",
+      "remaining_action": "Inspect J5729 history and prior verification checks",
       "kind": "review",
       "recheck_of": "J5729",
       "due": "2026-12-21T19:01:07+00:00",
@@ -605091,12 +605096,16 @@
       },
       "open_claim": true,
       "progress": {
-        "step": 0,
-        "of": 3,
-        "at": "2026-12-21T18:09Z",
+        "step": 1,
+        "of": 4,
+        "at": "2026-12-21T18:10Z",
         "by": "macbook-2",
-        "default_plan": true,
-        "note": "Starting: check the brief, complete the work, verify the result"
+        "plan": [
+          "Inspect J5729 history",
+          "Check queue, git, PRs, desk",
+          "Check NAS 011 files",
+          "Update J5729, finish & post"
+        ]
       }
     },
     {
