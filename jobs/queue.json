@@ -1,5 +1,5 @@
 {
-  "next_id": 6584,
+  "next_id": 6585,
   "jobs": [
     {
       "id": "J0001",
@@ -607361,6 +607361,35 @@
       ],
       "due": "2026-12-21T21:12:30+00:00",
       "due_kind": "condition-verification"
+    },
+    {
+      "id": "J6584",
+      "title": "WW2 021 Atlantic Wall: repair 7 code maps (v02) per J6581 FIX",
+      "needs": "mini",
+      "repo": "ww2",
+      "body": "Independent review J6581 (gemini, 21 Dec 2026; WW2 PR #534, head `04871deef8c07ec3ac33146fe3151f7ae982c37d`, `jobs/reviews/J6581/REVIEW.md`) returned **FIX** (5 KEEP / 7 FIX) on WW2 PR #531 (`2bb83b5685713b20a99d3b7bc6067f1cc21db638`, J6576). PR #531 stays unmerged and J6576 stays held.\n\nRepair the seven flagged maps from `draw_maps_021.py` into **versioned outputs** at `$STUDIO_SCRATCH/ww2-021-code_maps_v02/` (do NOT overwrite `v01`):\n\n1. **Generator guardrail (`draw_maps_021.py`):** Add an automated dot-vs-label bounding-box collision check (with >= 8 px clearance padding) in `Map.finish()` so dot-to-label overlaps fail loudly at build time.\n2. **`CODE_01_WALL_SCALE_MAP.png`:** Move `NORWAY` off Russia (Kola/White Sea) into clean space off western Norway; center `FRANCE` inside France (clear of Alps/Adriatic) and `BRITAIN` over Great Britain (clear of Ireland).\n3. **`CODE_02E_FIVE_BEACHES_MAP.png`:** Reposition the three event blocks (`UTAH`, `GOLD - La Rivière`, `JUNO - Courseulles`) so `JUNO - Courseulles` does NOT sit beneath/east of unlabelled `SWORD`, and reposition `UTAH`'s label/leader so it does not bisect the Cotentin Peninsula. Keep separate sourced events/clocks and no Sword claim.\n4. **`CODE_03D_CONCRETE_PRIORITY_MAP.png`:** Fix the `Saint-Nazaire` dot-to-label collision (`(848.9, 924.2)` overlapping text box) with a clean short leader; move `ENGLAND` east onto England proper (off Wales/Bristol Channel).\n5. **`CODE_03E_DOVER_STRAIT.png`:** Move `STRAIT OF DOVER` off southern England land into open blue water of the Strait; shift `CALAIS` off the French coastline edge ~25 km northeast of the dot.\n6. **`CODE_05A_MERVILLE_APPROACH.png`:** Fix the `MERVILLE BATTERY` dot-to-label collision (`(1261.3, 674.0)` overlapping `M`); stop the `ORNE` river line cleanly at the estuary mouth (must not jut into open sea); align `SWORD BEACH` cleanly on the shoreline without a coast-crossing leader (a clean schematic local coastline like Omaha is acceptable if 1:10m Natural Earth is too coarse at 30 km zoom; document in review note).\n7. **`CODE_05E_POINTE_LANE.png`:** Move cliff hachures to the seaward cliff edge **north of** the empty casemates (currently inverted south/inland of them); clearly associate `EMPTY CASEMATES` with the cliff-top symbols; add a text label (`INLAND LANE` or `LANE OFF MAIN ROAD`) to the gold lane; include the standard north indicator (`north=True`).\n8. **`CODE_08C_BYPASS_FORTRESS_PORTS.png`:** Move `NORMANDY / Beach supply` off southwest England into open Channel water or beside Normandy; place `BREAKOUT INLAND` directly beside the inland breakout arrow; stop the incoming sea-supply arrowhead cleanly short of the Normandy dot.\n\nOptional non-blocking polish while `draw_maps_021.py` is open: nudge `BRITAIN` east off the Welsh coast on `04A`, align `D-3`/`E-1` uniformly above the shoreline on `07A`/`07I3` (matching Map II), and start the left penetration arrow on the sand consistently on `07I3`. Do NOT alter narration, claims, five-beach event wording, or the Fortitude 2:1 coastal-battery target-selection inset.\n\nInspect all twelve regenerated `v02` PNGs individually at native 1920x1080 (not contact sheets alone), verify SHA-256 sums, commit updated `draw_maps_021.py`, `CODE_MAPS_MANIFEST.json` (`$STUDIO_SCRATCH/ww2-021-code_maps_v02`), `CODE_MAPS_SHA256SUMS.txt`, and `CODE_MAPS_REVIEW.md` (use `$STUDIO_SCRATCH/...` paths, zero media in git) in a WW2 PR, and **park for a new independent non-producer review** of the exact `v02` hashes. J6576 stays held and J6579 retains its map-acceptance prerequisite until `v02` passes fresh independent review and Chief acceptance. Bounded <=25 min. GBP 0.\n",
+      "ref": "J6576",
+      "film": "021",
+      "stage": "picture",
+      "after": "",
+      "eta_min": 25,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-21T20:14Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-21T20:14Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Repair 7 Atlantic Wall maps in draw_maps_021.py into versioned v02 outputs and park for independent review",
+      "kind": "chart",
+      "plain": "Fix 7 Atlantic Wall maps into v02 and park for fresh independent review"
     }
   ],
   "focus": [
