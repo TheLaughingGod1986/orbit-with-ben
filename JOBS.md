@@ -84,7 +84,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6535 | mini | blocked | – | – | studio · Field Order History: fix the thumbnail credit line on the five swapped films, after the readout |  |
 | J6536 | mini | open | – | – | studio · Field Order History: point the end screens at the films that are working (four-film loop, older films feed it) |  |
 | J6538 | mini | open | – | – | 012 picture · assembly · WW2 012 Liberty Ships: picture package and first cut v01 on the passed v04 voice-over |  |
-| J6539 | any | open (after J6538) | – | – | 012 edit · qa · WW2 012 Liberty Ships: independent QA of first cut v01 (not the builder) |  |
+| J6539 | mini | open (after J6538) | – | – | 012 edit · qa · WW2 012 Liberty Ships: independent QA of first cut v01 (not the builder) |  |
 | J6540 | mini | open | – | – | 022 picture · assembly · WW2 022 Yamato: gather the archive and diagrams for the picture plan, and three thumbnail options |  |
 | J6541 | mini | open | – | – | 022 vo · vo · WW2 022 Yamato: narration in Ben's voice from the locked v06 script |  |
 | J6542 | cloud | open | – | – | review · FOH: February slate: topic search after the vidIQ credit reset (machines with an engineering twist, and ships) |  |

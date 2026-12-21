@@ -603958,7 +603958,7 @@
     {
       "id": "J6539",
       "title": "WW2 012 Liberty Ships: independent QA of first cut v01 (not the builder)",
-      "needs": "any",
+      "needs": "mini",
       "repo": "ww2",
       "body": "After the first-cut job. Not the builder. Check the v01 build record and stills against ww2 studio/RULES.md rules 1, 3, 5 and 13: archive share, holds, repeats by asset ID, first 60 s, captions (13:51 'overlap'), music audible under the voice, loudness, end-screen area, thumbnail options at 168 px. Write jobs/reviews/<this id>/REVIEW.md with KEEP or a FIX list with timestamps. Tool checks and stills only; Ben's watch is the watch-and-listen check (AGENTS.md, 4 Nov). GBP 0.",
       "ref": "",
@@ -603978,12 +603978,25 @@
           "at": "2026-12-20T23:39Z",
           "by": "claude",
           "what": "added"
+        },
+        {
+          "at": "2026-12-21T18:01Z",
+          "by": "relay",
+          "what": "opened to any worker in its chain (preferred claudecode): Claude out of usage (Claude said it's out of usage until 2026-12-21T19:41:00Z: four runs a day to save usage (Ben, 11 Nov)); next in its chain: claudecode on its default"
         }
       ],
       "remaining_action": "Check the Liberty Ships first cut against the house rules and report KEEP or FIX with timestamps",
       "due": "2027-01-03T12:00:00Z",
       "kind": "qa",
-      "plain": "Checks the Liberty Ships first cut against the channel's rules before Ben watches it"
+      "plain": "Checks the Liberty Ships first cut against the channel's rules before Ben watches it",
+      "rerouted_from": {
+        "needs": "any",
+        "for": "",
+        "model": "",
+        "status": "open",
+        "by": ""
+      },
+      "open_claim": true
     },
     {
       "id": "J6540",
