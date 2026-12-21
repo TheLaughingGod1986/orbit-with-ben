@@ -80,7 +80,7 @@ Any agent able to do a job may claim it: `jobs.py next --agent <you> --can <what
 | J6506 | mini | blocked | – | – | thumb · Field Order History B-29 long RqYjADxvJy8: repackage the thumbnail in the house band layout after the readout |  |
 | J6521 | mini | blocked | codex | – | assembly · Backlog OWB: next Short cut from a locked long (existing VO + picture only) |  |
 | J6535 | mini | blocked | – | – | studio · Field Order History: fix the thumbnail credit line on the five swapped films, after the readout |  |
-| J6538 | mini | open | – | – | 012 picture · assembly · WW2 012 Liberty Ships: picture package and first cut v01 on the passed v04 voice-over |  |
+| J6538 | mini | claimed | codex | 2026-12-22T00:28Z | 012 picture · assembly · WW2 012 Liberty Ships: picture package and first cut v01 on the passed v04 voice-over |  |
 | J6539 | mini | open (after J6538) | – | – | 012 edit · qa · WW2 012 Liberty Ships: independent QA of first cut v01 (not the builder) |  |
 | J6540 | mini | blocked | macbook-2 | – | 022 picture · assembly · WW2 022 Yamato: gather the archive and diagrams for the picture plan, and three thumbnail options |  |
 | J6541 | mini | blocked | codex | – | 022 vo · vo · WW2 022 Yamato: narration in Ben's voice from the locked v06 script |  |
