@@ -603760,10 +603760,10 @@
       "stage": "",
       "after": "",
       "eta_min": 60,
-      "status": "open",
-      "by": "",
-      "since": "",
-      "eta": "",
+      "status": "claimed",
+      "by": "gemini",
+      "since": "2026-12-21T18:18Z",
+      "eta": "2026-12-21T19:18Z",
       "created_by": "claude",
       "created_at": "2026-12-20T22:08Z",
       "result": "",
@@ -603807,6 +603807,11 @@
           "at": "2026-12-20T22:31Z",
           "by": "gemini",
           "what": "released: Clean handoff before 25m cap. Original BEFORE snapshots (Data API + Studio CDP 9222) saved in ~/_desk/J6536/{api_before.json,studio_before.json}. Lesson 8 clean across all 11 films (FOH Studio is on CDP 9222, UCu94mInMFosxu3W0H6jlI6Q). Already saved & reload-verified: 015 Higgins end screen->9YeKm3e2xto; 014 Dambusters end screen->FY9D-R2ORPo + description Watch next line->FY9D-R2ORPo; 010 Hobarts & 001 Mulberry verified already->FY9D-R2ORPo. Remaining (7 end screens + 5 B-29 cards): 006 Mosquito (ES+card->YR4Hbvg5-iw), 018 Stuka (ES+card->-wX7mzNM4DY), 014 Dambusters (card->FY9D-R2ORPo), 019 P-38 (ES+card->YR4Hbvg5-iw), 003 B-29 (ES->YR4Hbvg5-iw), 002 Atlantic (ES+B-29 card->FY9D-R2ORPo), 005 St Nazaire (ES->FY9D-R2ORPo), 004 Torpedoes (ES->FY9D-R2ORPo). Important: wait explicitly for the Studio Save POST 200 (EDIT_EXECUTION_STATUS_DONE) / modal close after clicking #save-button before navigating away — the previous batch navigated before save committed on those 7 ES + 5 cards."
+        },
+        {
+          "at": "2026-12-21T18:18Z",
+          "by": "gemini",
+          "what": "claimed"
         }
       ],
       "remaining_action": "Save remaining 7 end screens and 5 B-29 info cards (waiting for save POST 200), reload-verify all 11 films, and commit receipt JSON",
