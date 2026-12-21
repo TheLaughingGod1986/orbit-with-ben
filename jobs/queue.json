@@ -1,5 +1,5 @@
 {
-  "next_id": 6580,
+  "next_id": 6581,
   "jobs": [
     {
       "id": "J0001",
@@ -606939,6 +606939,35 @@
       "kind": "assembly",
       "plain": "Maps all verified archive photos and maps to Atlantic Wall script beats and opens the review PR",
       "mini_only": true
+    },
+    {
+      "id": "J6580",
+      "title": "Chief review & merge: FOH 015 Higgins post-swap 48h read (PR #532, J6359)",
+      "needs": "any",
+      "repo": "ww2",
+      "body": "**Context:** `J6359` completed the read-only post-swap 48-hour read (`2026-12-19..2026-12-20` PT) for Field Order History `015` Higgins Boat (`FY9D-R2ORPo`) under Chief ruling `J6345` following the `J6351` single-thumbnail swap (`2026-12-18T10:42:07Z` to `D1` `WOODEN BOAT`, `v=6b250dfe`, no Test & Compare).\n\n**PR to review and merge:** `ww2-channel` **PR #532** (`gemini/J6359-015-post-swap-48h-read`, head `2abac00`, `scripts/pr_checks.py` PASS: `clean: 3 files, privacy scan clean`), containing:\n- `02_Video-Projects/015_Higgins-Boat-LCVP-D-Day-Landing-Craft/12_Analytics/READ_POST_SWAP_48H_2026-12-21.md`\n- `02_Video-Projects/015_Higgins-Boat-LCVP-D-Day-Landing-Craft/12_Analytics/READ_POST_SWAP_48H_2026-12-21.json`\n- Updated `02_Video-Projects/015_Higgins-Boat-LCVP-D-Day-Landing-Craft/status.json`\n- `10` privacy-cropped (`y >= 76`) Studio screenshots on NAS: `/Volumes/data/studio-live/ww2/02_Video-Projects/015_Higgins-Boat-LCVP-D-Day-Landing-Craft/evidence/J6359/`\n\n**Key settled `19–20 Dec 2026 PT` findings (Studio CDP 9222, zero Test & Compare, zero hand edits):**\n- Overall: `262` impr, `2.3%` CTR (`6` clicks), `206` views (`101` Sat, `105` Sun), `57.8` h, `17:04` AVD / `76.3%` avg viewed.\n- Strangers (`Suggested` + `Browse` + `Search`): `258` impr (`98.5%`), **`2.33%` strangers CTR** (`6/258`; `2.34%` external-only; `2.5%` Suggested on `242` impr / `199` views / `56.3` h / `17:09` / `76.7%`; Browse `14` / `0%` / `1` view; Search `2` / `0%` / `0` terms displayed).\n- Delivery & sample caveats: `258` stranger impr / `6` clicks is still small-sample (95% Wilson CI `1.07%–4.98%`, `<1,000` impr), and non-impression Suggested deliveries drove most of the view surge (`138` views from *The 1976 Nantucket Tanker Wreck That Changed Shipping* on `48` impr / `1` click; lifetime TV watch-time share `91.2%` provisional).\n- Quarantined `Since published` context: `801` impr, `1.9%` CTR, `259` views (Data API `250`), `66.1` h, **`92.5%` at `00:30`**, `16:16` / `72%` avg viewed. Analytics API lagged through `2026-12-18`. vidIQ US top-50 rank (`\"higgins boat\"`): `unknown` (`0` cr spent; no local vidIQ MCP).\n\n**Chief decisions needed:**\n1. Review and merge `ww2-channel` **PR #532**.\n2. Confirm **`J6345` `<2%` title-change trigger did NOT fire** (`2.33%` >= `2.0%`), holding live `D1` `WOODEN BOAT` thumbnail and live title unchanged (zero live edits made in `J6359`).\n3. Decide whether to queue:\n   - a **7-day post-swap read (`19–25 Dec 2026 PT`, check `27 Dec` UTC)** plus a **vidIQ US top-50 check for `\"higgins boat\"`** in a vidIQ-MCP-enabled session; and\n   - a **Rule 12 learnings check** on `015`'s post-swap result.\n£0.\n",
+      "ref": "ww2-channel PR #532",
+      "film": "",
+      "stage": "",
+      "after": "",
+      "eta_min": 120,
+      "status": "open",
+      "by": "",
+      "since": "",
+      "eta": "",
+      "created_by": "gemini",
+      "created_at": "2026-12-21T19:52Z",
+      "result": "",
+      "history": [
+        {
+          "at": "2026-12-21T19:52Z",
+          "by": "gemini",
+          "what": "added"
+        }
+      ],
+      "remaining_action": "Chief review & merge: FOH 015 Higgins post-swap 48h read (PR #532, J6359)",
+      "kind": "chief",
+      "plain": "Review and merge FOH 015 Higgins post-swap 48h read PR #532 (2.33% strangers CTR, J6345 title trigger did not fire) and confirm holding D1 thumbnail through 7d post-swap read"
     }
   ],
   "focus": [
